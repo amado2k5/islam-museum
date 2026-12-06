@@ -21,6 +21,7 @@ wings: []
 periods: [period/crusades-ayyubid-mamluk]
 regions: [persia-central-asia, south-asia]
 relations:
+- { type: participated_in, target: event/battle-of-bagar-1192, note: "the event record's sides field lists this participant (event/battle-of-bagar-1192)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: founded_by
   target: person/ala-al-din-husayn-ghuri
   sources:

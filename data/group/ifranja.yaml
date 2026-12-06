@@ -18,5 +18,7 @@ provenance:
   source: "مروج الذهب للمسعودي ⁦(ط الدار الإفريقية/الشركة العالمية)⁩ ج1 ص 357–359"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-muruj-dhahab-batch-3
+relations:
+  - { type: participated_in, target: event/battle-of-al-qaymun-615, note: "the event record's sides field lists this participant (event/battle-of-al-qaymun-615)", sources: [source/mirat-al-zaman-risala-2013-v22] }
 sources: [source/muruj-al-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

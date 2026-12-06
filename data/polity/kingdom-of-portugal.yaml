@@ -11,6 +11,8 @@ summary:
   tr: "Güneybatı Avrupa'da bir krallık (1139–1910)."
   id: "Sebuah kerajaan di Eropa Barat Daya (1139–1910)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-alcacer-do-sal-1161, note: "the event record's sides field lists this participant (event/battle-of-alcacer-do-sal-1161)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q45670" }
 provenance:

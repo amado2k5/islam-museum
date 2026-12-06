@@ -22,6 +22,8 @@ themes: [muslim-minorities-under-non-muslim-rule, islam-and-christianity]
 regions: [andalus-europe]
 periods: [period/crusades-ayyubid-mamluk, period/gunpowder-empires]
 external_ids: { wikidata: "Q329759" }
+relations:
+  - { type: participated_in, target: event/battle-of-alcoy-1276, note: "the event record's sides field lists this participant (event/battle-of-alcoy-1276)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/nafh-tib-maqqari, source/assabile-tareq-al-suwaidan]
 provenance:
   layer: own-research

@@ -21,6 +21,7 @@ story_roles:
   - { role: protector, toward: group/muhajirun, start: { edtf: "0622" }, status: historical, note: "Sheltered the Meccan refugees; the Prophet paired them with the emigrants in the brotherhood pact.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { role: ally, toward: person/muhammad, start: { edtf: "0622" }, end: { edtf: "0632" }, status: historical, note: "Supplied the bulk of the community's fighters at Badr, Uhud and after.", sources: [source/watt-1956-medina] }
 relations:
+  - { type: participated_in, target: event/battle-of-badr, note: "the event record's sides field lists this participant (event/battle-of-badr)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-ishaq-guillaume, source/watt-1956-medina, source/lings-1983, source/muhammad-qaid-al-aala-azhar, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/sira-nabawiyya-sallabi, source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/medina }
   - { type: allied_with, target: group/muhajirun, start: { edtf: "0622" }, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: protected, target: group/muhajirun, start: { edtf: "0622" }, sources: [source/ibn-sad-tabaqat-bewley] }

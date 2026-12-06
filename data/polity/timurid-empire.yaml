@@ -40,6 +40,9 @@ end:
   - source/wikidata
 external_ids:
   wikidata: Q484195
+relations:
+  - { type: participated_in, target: event/battle-of-alinja-1399, note: "the event record's sides field lists this participant (event/battle-of-alinja-1399)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-algami-canal-1402, note: "the event record's sides field lists this participant (event/battle-of-algami-canal-1402)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/wikidata
 - source/encyclopaedia-of-islam-2

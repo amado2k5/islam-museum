@@ -28,6 +28,7 @@ start:
   status: debated
   note: قيام جنكزخان واجتماع المغل عليه؛ سنة تقريبية.
 relations:
+- { type: participated_in, target: event/battle-of-amroha-1305, note: "the event record's sides field lists this participant (event/battle-of-amroha-1305)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - type: founded_by
   target: person/genghis-khan
   sources:

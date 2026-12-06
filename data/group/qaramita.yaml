@@ -17,5 +17,7 @@ provenance:
   source: "المنتظم لابن الجوزي ⁦(ط دائرة المعارف، حيدر آباد)⁩ ج٥/٢"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-muntazam-batch-3
+relations:
+  - { type: participated_in, target: event/battle-of-baghdad-946, note: "the event record's sides field lists this participant (event/battle-of-baghdad-946)", sources: [source/tajarib-al-umam-surush-v6, source/muntazam-ibn-al-jawzi] }
 sources: [source/muntazam-ibn-al-jawzi]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }

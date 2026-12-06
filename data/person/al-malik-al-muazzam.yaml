@@ -23,5 +23,6 @@ provenance:
 sources: [source/kamil-ibn-al-athir, source/shadharat-dhahab, source/wikidata-al-malik-al-muazzam, source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/battle-of-al-qaymun-615, note: "the event record's sides field names this commander (event/battle-of-al-qaymun-615)", sources: [source/mirat-al-zaman-risala-2013-v22] }
   - { type: born_in, target: place/cairo, note: "From text: born in Cairo", sources: [source/kamil-ibn-al-athir, source/shadharat-dhahab] }
 external_ids: { wikidata: "Q286553" }

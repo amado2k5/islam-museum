@@ -24,6 +24,7 @@ periods:
 regions:
 - arabia
 relations:
+- { type: participated_in, target: event/battle-of-al-rahba-288, note: "the event record's sides field names this commander (event/battle-of-al-rahba-288)", sources: [source/sira-hadi-ila-al-haqq] }
 - type: member_of
   target: group/banu-tarif
   sources: &id001

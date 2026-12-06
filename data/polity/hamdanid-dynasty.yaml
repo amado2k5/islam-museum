@@ -21,6 +21,8 @@ wings: []
 periods: [period/abbasid-fragmentation, period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 relations:
+- { type: participated_in, target: event/battle-of-baghdad-946, note: "the event record's sides field lists this participant (event/battle-of-baghdad-946)", sources: [source/tajarib-al-umam-surush-v6, source/muntazam-ibn-al-jawzi] }
+- { type: participated_in, target: event/battle-of-andrassos-960, note: "the event record's sides field lists this participant (event/battle-of-andrassos-960)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - type: founded_by
   target: person/abu-l-hayja-ibn-hamdan
   sources:

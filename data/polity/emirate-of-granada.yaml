@@ -41,6 +41,7 @@ end:
 capitals:
 - place: place/granada
 relations:
+- { type: participated_in, target: event/battle-of-arjona, note: "the event record's sides field lists this participant (event/battle-of-arjona)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: successor_of
   target: polity/almohad-caliphate
   sources:

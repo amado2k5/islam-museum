@@ -11,6 +11,8 @@ summary:
   tr: "Pers karakterli bir Türkmen Müslüman monarşisi (1374–1468)."
   id: "Monarki Muslim Turkmen berkarakter Persia (1374–1468)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-algami-canal-1402, note: "the event record's sides field lists this participant (event/battle-of-algami-canal-1402)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/nomisma, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q324470", nomisma: "qara_qoyunlu" }
 provenance:

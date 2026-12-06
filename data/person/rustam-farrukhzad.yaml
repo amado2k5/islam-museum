@@ -20,4 +20,5 @@ status:
 
 died: { edtf: "636", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Rustam b. Farrokh-Hormozd)" }
 relations:
+  - { type: participated_in, target: event/battle-of-al-qadisiyya, note: "the event record's sides field lists this participant (event/battle-of-al-qadisiyya)", sources: [source/tabari-tarikh-abu-al-fadl, source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/assabile-omar-abdelkafy, source/akhbar-tiwal-amir, source/tarikh-khalifa-umari-1985, source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/fars, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/tabari-tarikh-abu-al-fadl] }

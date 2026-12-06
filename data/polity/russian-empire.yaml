@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kekaisaran yang muncul di Eurasia dan Amerika Utara (1721–1917)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-bodrum-1774, note: "the event record's sides field lists this participant (event/battle-of-bodrum-1774)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-akhaltsikhe-1853, note: "the event record's sides field lists this participant (event/battle-of-akhaltsikhe-1853)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q34266" }

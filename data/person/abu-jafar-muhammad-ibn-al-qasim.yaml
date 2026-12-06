@@ -21,4 +21,5 @@ sources: [source/kamil-ibn-al-athir]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "938~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Suli, Akhbar al-Radi; Ibn al-Athir, al-Kamil" }
 relations:
+  - { type: participated_in, target: event/battle-of-aror-712, note: "the event record's sides field names this commander (event/battle-of-aror-712)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/baghdad, note: "Ibn Muqla's counsellor made vizier by al-Qahir in Sha'ban 321; the court sat in Baghdad.", sources: [source/kamil-ibn-al-athir], confidence: medium }

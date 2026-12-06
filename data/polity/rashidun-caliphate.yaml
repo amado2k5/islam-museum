@@ -45,6 +45,9 @@ capitals:
 external_ids:
   wikidata: Q12490507
 relations:
+  - { type: participated_in, target: event/battle-of-balanjar-652, note: "the event record's sides field lists this participant (event/battle-of-balanjar-652)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-artsap-647, note: "the event record's sides field lists this participant (event/battle-of-artsap-647)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-al-kiryawn, note: "the event record's sides field lists this participant (event/battle-of-al-kiryawn)", sources: [source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/battle-of-abraq-632, note: "the event record's sides field lists this participant (event/battle-of-abraq-632)", sources: [source/tarikh-al-tabari, source/wikidata] }
 sources:
 - source/wikidata

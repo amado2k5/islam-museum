@@ -11,6 +11,9 @@ summary:
   tr: "Halep'teki Hamdanid Emirliği."
   id: "Emirat Hamdanid di Aleppo."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-arghana-956, note: "the event record's sides field lists this participant (event/battle-of-arghana-956)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-amida-972, note: "the event record's sides field lists this participant (event/battle-of-amida-972)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q99469759" }
 provenance:

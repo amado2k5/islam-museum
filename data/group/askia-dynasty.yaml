@@ -20,6 +20,8 @@ summary:
 wings: [people]
 regions: [west-africa-sahel]
 periods: [period/gunpowder-empires]
+relations:
+  - { type: participated_in, target: event/battle-of-anfao-1493, note: "the event record's sides field lists this participant (event/battle-of-anfao-1493)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q731557

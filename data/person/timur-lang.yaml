@@ -17,6 +17,7 @@ regions: [persia-central-asia]
 born: { edtf: "1336~", hijri: "0736", precision: year, status: tradition, derived: true, note: "ولد بكش نحو سنة 736هـ", sources: [source/shadharat-dhahab] }
 died: { edtf: "1405-02~", hijri: "0807-08-17", calendar: julian, precision: day, status: tradition, derived: true, note: "هلك ليلة الأربعاء سابع عشر شعبان سنة سبع وثمانمائة {cite:tarikh-khulafa-minhaj-1434 p. 758}." }
 relations:
+  - { type: participated_in, target: event/battle-of-aleppo-1400, note: "the event record's sides field lists this participant (event/battle-of-aleppo-1400)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/timur-delhi-801, role: "القائد الغازي", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/timur-sack-damascus-803, role: "القائد", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/battle-ankara-804, role: "الغالب", sources: [source/dawlat-uthmaniyya-salabi] }

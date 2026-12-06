@@ -11,6 +11,9 @@ summary:
   tr: "Afrika Boynuzu'nda bir ülke (1270–1974)."
   id: "Sebuah negara di Tanduk Afrika (1270–1974)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-badeqe-1528, note: "the event record's sides field lists this participant (event/battle-of-badeqe-1528)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-antukyah-1531, note: "the event record's sides field lists this participant (event/battle-of-antukyah-1531)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q207521" }
 provenance:

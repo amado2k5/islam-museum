@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/battle-of-anandpur-1700, note: "the event record's sides field lists this participant (event/battle-of-anandpur-1700)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/ahmad-ii-uthmani, sources: [source/sicill-i-osmani] }
   - { type: child_of, target: person/mehmed-iv-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }

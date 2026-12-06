@@ -12,6 +12,8 @@ summary:
   tr: "Mezopotamya'nın yerli halklarından biri."
   id: "Suatu kelompok masyarakat adat di Mesopotamia."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-aqra-dagh-1920, note: "the event record's sides field lists this participant (event/battle-of-aqra-dagh-1920)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q377085" }
 provenance:

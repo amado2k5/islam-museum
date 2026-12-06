@@ -43,6 +43,7 @@ capitals:
 external_ids:
   wikidata: Q229411
 relations:
+- { type: participated_in, target: event/battle-of-amroha-1305, note: "the event record's sides field lists this participant (event/battle-of-amroha-1305)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - { type: had_capital, target: place/delhi, sources: [source/wikidata] }
 sources:
 - source/wikidata

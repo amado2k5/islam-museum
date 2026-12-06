@@ -11,6 +11,8 @@ summary:
   tr: "Polonya Tacı ve Litvanya Dükalığı'nı da içeren Doğu Avrupa'da tarihi çok etnikli bir monarşi."
   id: "Monarki multi-etnis bersejarah di Eropa Timur yang mencakup Mahkota Polandia dan Kadipaten Lithuania."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-baranow-1656, note: "the event record's sides field lists this participant (event/battle-of-baranow-1656)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q172107" }
 provenance:

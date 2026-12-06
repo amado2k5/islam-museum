@@ -41,6 +41,7 @@ end:
   sources:
   - source/tarikh-ibn-khaldun-ibar
 relations:
+- { type: participated_in, target: event/battle-of-baghdad-946, note: "the event record's sides field lists this participant (event/battle-of-baghdad-946)", sources: [source/tajarib-al-umam-surush-v6, source/muntazam-ibn-al-jawzi] }
 - type: founded_by
   target: person/ali-ibn-buya
   sources:

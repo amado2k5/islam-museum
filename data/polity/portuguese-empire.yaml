@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kekaisaran global yang berbasis di Portugal (1415–1999)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-bacente-1542, note: "the event record's sides field lists this participant (event/battle-of-bacente-1542)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/attack-on-bintan, note: "the event record's sides field lists this participant (event/attack-on-bintan)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/acehnese-portuguese-conflicts, note: "the event record's sides field lists this participant (event/acehnese-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
