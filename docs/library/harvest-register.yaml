@@ -7924,6 +7924,28 @@ books:
     - physical.offset
     - year
     notes: needs OCR zip (ocr_archive none)
+  - id: ashbah-nazair-suyuti
+    title: "الأشباه والنظائر في قواعد وفروع فقه الشافعية"
+    author: "جلال الدين عبد الرحمن بن أبي بكر السيوطي; Jalal al-Din al-Suyuti"
+    editor_translator: "محمد حسن محمد حسن إسماعيل الشافعي"
+    edition: "2010م"
+    publisher: "دار الكتب العلمية، بيروت"
+    year: {ce: '2010'}
+    language: ar
+    category: fiqh
+    volumes: 1 file(s)
+    files:
+    - {name: ashbah-nazair-suyuti-ilmiyya.pdf, bytes: 18080351, pages: 765, ocr_pages: 764, sha256: 91291512064968bfccc7e99445354e3c4e5903430955e9d86a4158643f1b9a57, part: "whole work in one file", archive_org: Pdf0722}
+    acquisition: {source: 'archive.org: https://archive.org/details/Pdf0722', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 18080351, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 765}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/fiqh/ashbah-nazair-suyuti/, pages_with_text: 764, pages_without_text: 1}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none, graph_ids: [source/ashbah-nazair-suyuti-ilmiyya-2010]}
+    completion: ocr_done
+    unverified:
+    - physical.offset
+    notes: "Editor, publisher and year read from the title page and the imprint page (which gives 768 pages; the PDF has 765). File renamed on the drive from its Arabic archive.org name. From PDF page 4 the printed page number equals the PDF page on the pages sampled (4, 5, 256, 511). OCR good, fully vowelled text. A modern edition; the archive.org item states no licence, so facts are taken and the wording is rewritten (docs/sources-policy.md). Fetched with the orchestrator's yes of 6 Dec 2026. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:fiqh
   # BEGIN books:geography
   - id: ahsan-taqasim
@@ -11826,6 +11848,29 @@ books:
     - physical.offset
     - year
     notes: needs OCR zip (ocr_archive none)
+  - id: jami-akhlaq-rawi
+    title: "الجامع لأخلاق الراوي وآداب السامع"
+    author: "أبو بكر أحمد بن علي بن ثابت الخطيب البغدادي; al-Khatib al-Baghdadi"
+    editor_translator: "أبو عبد الله أحمد بن إبراهيم بن أبي العينين"
+    edition: "1440هـ / 2019م"
+    publisher: "دار اللؤلؤة للنشر والتوزيع، المنصورة"
+    year: {hijri: '1440', ce: '2019'}
+    language: ar
+    category: hadith-sciences
+    volumes: 1 file(s)
+    files:
+    - {name: jami-akhlaq-rawi-abu-al-aynayn.pdf, bytes: 35061567, pages: 1581, ocr_pages: 1580, sha256: b3b14217dfc0b2fb0316e5d3e2e484e973d50103138f8806d41ff6c2711e56b5, part: "whole work in one file", archive_org: algame3-lakhlak-alrawi-alo2lo2a}
+    acquisition: {source: 'archive.org: https://archive.org/details/algame3-lakhlak-alrawi-alo2lo2a', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 35061567, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 1581}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/hadith-sciences/jami-akhlaq-rawi/, pages_with_text: 1580, pages_without_text: 1}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none, graph_ids: [source/jami-akhlaq-rawi-abu-al-aynayn-2019]}
+    completion: ocr_done
+    unverified:
+    - physical.offset
+    - volumes
+    notes: "Editor, publisher and year read from the title page and the imprint page. The title page says 'part one'; how many parts the single PDF of 1,581 pages holds was not checked. File renamed on the drive from its Arabic archive.org name. OCR good on sample pages 528 and 1055; the running head is misread. A modern edition; the archive.org item states no licence, so facts are taken and the wording is rewritten (docs/sources-policy.md). Fetched with the orchestrator's yes of 6 Dec 2026. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:hadith-sciences
   # BEGIN books:islamic-economics
   - id: 0628ZPdf
@@ -16263,17 +16308,17 @@ books:
     category: tafsir
     volumes: 17 volumes, 1 file(s)
     files:
-    - {name: 20191231_20191231_1328.pdf, bytes: 195639871, pages: 12844, ocr_pages: 0, sha256: 7af52dd94a35e613544e0d5b33a87c8b2f0895d6a997333cf1948cb40993eb64, part: "17 volumes in one file", archive_org: 20191231_20191231_1328}
+    - {name: 20191231_20191231_1328.pdf, bytes: 195639871, pages: 12844, ocr_pages: 12816, sha256: 7af52dd94a35e613544e0d5b33a87c8b2f0895d6a997333cf1948cb40993eb64, part: "17 volumes in one file", archive_org: 20191231_20191231_1328}
     acquisition: {source: 'archive.org: https://archive.org/details/20191231_20191231_1328', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 195639871, sha256_status: computed, sha1_matches_archive_org: true}
     physical: {pages: 12844}
-    ocr: {state: none, note: 'queued on the Mac (Apple Vision)'}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/tafsir/durr-manthur-suyuti/, pages_with_text: 12816, pages_without_text: 28}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none, graph_ids: [source/durr-manthur-turki-2003]}
-    completion: downloaded
+    completion: ocr_done
     unverified:
     - physical.offset
-    notes: "Edition details from the title page and the archive.org description (17 volumes, 12,844 pages). OCR with Apple Vision started on the Mac on 6 Dec 2026 at 09:27 and was still running when this entry was written. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
+    notes: "Edition details from the title page and the archive.org description (17 volumes, 12,844 pages). OCR with Apple Vision ran on the Mac on 6 Dec 2026 from 09:27 to 11:05; sample pages 701, 6001 and 12001 read well, vowel marks included. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:tafsir
   # BEGIN books:tareekh
   - id: ajaib-athar-jabarti
@@ -17688,34 +17733,39 @@ books:
     physical: {pages: 2302}
     ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/tareekh/khitat-sham-kurd-ali/, pages_with_text: 1938, pages_without_text: 78}
     ocr_archive: {state: none}
-    mining: {state: none}
+    mining: {state: in_progress, note: '298 of 987 windows (2-156, 158-302) queued on the Mac miner mac1 on 6 Dec 2026; windows 1, 157, 326, 463, 622 and 781 are front matter and are left out'}
     ingestion: {state: none, graph_ids: [source/khitat-sham-kurd-ali-1925]}
-    completion: ocr_done
+    completion: mining
     unverified:
     - physical.missing_or_duplicate
     notes: "Volume of each file read from its title page. PDF page minus printed page: v1 7, v2 4, v3 1, v4 9, v5 5, v6 5 (mode over the running heads). No Bibliotheca Alexandrina scan of volume 2 was found among 12 items; volume 2 is the American University in Cairo copy (archive.org public-domain mark). Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   - id: wuzara-kuttab-jahshiyari
     title: "Das Kitāb al-Wuzarāʼ wa-l-Kuttāb (كتاب الوزراء والكتاب)"
     author: "محمد بن عبدوس الجهشياري; al-Jahshiyari"
-    editor_translator: "Hans von Mžik"
-    edition: "facsimile of the unique manuscript, Vienna Nationalbibliothek Cod. Mixt. 916"
-    publisher: "Otto Harrassowitz, Leipzig"
-    year: {ce: '1926'}
+    editor_translator: "Hans von Mžik (facsimile); عبد الله إسماعيل الصاوي ⁦(طبعة 1938)⁩"
+    edition: "facsimile of the unique manuscript, Vienna Nationalbibliothek Cod. Mixt. 916 (1926); also the printed first edition of 1357/1938, ed. Abd Allah Isma'il al-Sawi"
+    publisher: "Otto Harrassowitz, Leipzig (1926); مطبعة عبد الحميد أحمد حنفي، القاهرة ⁦(1938)⁩"
+    year: {ce: '1926; 1938'}
     language: ar
     category: tareekh
-    volumes: 1 file(s)
+    volumes: "5 file(s), the facsimile and the 1938 print in 4 parts"
     files:
     - {name: das-kitab-al-wuzara-wa-l-kuttab.pdf, bytes: 78901481, pages: 534, ocr_pages: 0, sha256: 52d6e6668a32da9de7c590b0900f51d8eac9e711427e130995a636086b082408, part: "facsimile", archive_org: das-kitab-al-wuzara-wa-l-kuttab}
-    acquisition: {source: 'archive.org: https://archive.org/details/das-kitab-al-wuzara-wa-l-kuttab', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 78901481, sha256_status: computed, sha1_matches_archive_org: true}
-    physical: {pages: 534}
-    ocr: {state: none, note: 'not suitable for OCR, see notes'}
+    - {name: sawi-1938/wuzara-1.pdf, bytes: 10772705, pages: 76, ocr_pages: 76, sha256: a559eed2a6623c8af4da2c7fb6dbc5853cd432f9de7a6c1a1ec5a21a19a628f6, part: "1938 print, printed pp. 2-59", archive_org: 3_20221202}
+    - {name: sawi-1938/wuzara-2.pdf, bytes: 10700863, pages: 74, ocr_pages: 74, sha256: 373777ce809e44a7d86410e576fc75278f04214e859e7d9ad14623794518c227, part: "1938 print, printed pp. 60-133", archive_org: 3_20221202}
+    - {name: sawi-1938/wuzara-3.pdf, bytes: 22508971, pages: 159, ocr_pages: 159, sha256: fc101009291db7449d63febb9bdaa7923c588599e44d3661eb341a8944d4e717, part: "1938 print, printed pp. 134-218, then part 2 again (PDF pp. 86-159)", archive_org: 3_20221202}
+    - {name: sawi-1938/wuzara-4.pdf, bytes: 8870631, pages: 66, ocr_pages: 64, sha256: c5060b363f97e483e9ecaf4b146b54bcf387815601bbdfa8840ef2ffeeec0e79, part: "1938 print, printed pp. 219 to about 296, the last pages two to a frame", archive_org: 3_20221202}
+    acquisition: {source: 'archive.org: https://archive.org/details/das-kitab-al-wuzara-wa-l-kuttab https://archive.org/details/3_20221202', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 131754651, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 909}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/tareekh/wuzara-kuttab-jahshiyari/sawi-1938/, pages_with_text: 373, pages_without_text: 2, note: 'the 1938 print only; the facsimile is not suitable for OCR, see notes'}
     ocr_archive: {state: none}
     mining: {state: none}
-    ingestion: {state: none}
-    completion: downloaded
+    ingestion: {state: none, graph_ids: [source/wuzara-kuttab-jahshiyari-sawi-1938]}
+    completion: ocr_done
     unverified:
     - physical.offset
-    notes: "A photographic facsimile of a handwritten manuscript, not a printed text. Apple Vision on pages 10, 61 and 201 gave mean confidence 0.37 to 0.45 and unreadable text, so the book is not OCRed and not mined; a printed edition is needed. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
+    - physical.missing_or_duplicate
+    notes: "A photographic facsimile of a handwritten manuscript, not a printed text. Apple Vision on pages 10, 61 and 201 gave mean confidence 0.37 to 0.45 and unreadable text, so the facsimile is not OCRed and not mined. The printed edition added on 6 Dec 2026 with the orchestrator's yes (archive.org item 3_20221202, four PDFs) is the first edition of 1357/1938 edited by Abd Allah Isma'il al-Sawi, Cairo, printed at the expense of al-Maktaba al-Arabiyya in Baghdad (title page); it is not the al-Saqqa, al-Abyari and Shalabi edition of the same year. It is a camera-photographed copy: Apple Vision gave mean confidence 0.98, 0.98 and 0.88 on pages 20, 40 and 60 of part 1 and the OCR is fair, with misread names. Printed page ranges of the parts are read from the OCR of the page heads; part 3 repeats the whole of part 2 after its own pages. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:tareekh
   # BEGIN books:travel
   - id: evliya-celebi-hammer-1834
@@ -18065,6 +18115,36 @@ books:
     - publisher
     - year
     notes: needs OCR zip (ocr_archive none)
+  - id: bahr-muhit-zarkashi
+    title: "البحر المحيط في أصول الفقه"
+    author: "بدر الدين محمد بن بهادر الزركشي; Badr al-Din al-Zarkashi"
+    editor_translator: "عبد القادر عبد الله العاني ⁦(تحرير)⁩، عمر سليمان الأشقر ⁦(مراجعة)⁩"
+    edition: "الطبعة الثانية، 1413هـ / 1992م، ستة أجزاء"
+    publisher: "وزارة الأوقاف والشئون الإسلامية بالكويت ⁦(إعادة طبع: دار الصفوة، الغردقة)⁩"
+    year: {hijri: '1413', ce: '1992'}
+    language: ar
+    category: usul
+    volumes: 6 volumes, 8 file(s)
+    files:
+    - {name: bmoheet0.pdf, bytes: 18329, pages: 1, ocr_pages: 0, sha256: 9647c4580bef0341eb115072738cbf6a93c87c21155afb6a4ae3ae62948d28c4, part: "cover image, not OCRed", archive_org: AlbahrAlmuhitZarkashi}
+    - {name: bmoheet1p.pdf, bytes: 725248, pages: 40, ocr_pages: 37, sha256: b7527f440f6d49c2bae77b2c55e75899b5859a8a33ee5bac2b736c8a04895ef1, part: "v1 front matter and editor's introduction", archive_org: AlbahrAlmuhitZarkashi}
+    - {name: bmoheet1.pdf, bytes: 8024775, pages: 495, ocr_pages: 484, sha256: 960d4e6e5513a5f7075eb444f3e6b7d18c8d3abb19c39c00cacee47d73d51d4f, part: "v1", archive_org: AlbahrAlmuhitZarkashi}
+    - {name: bmoheet2.pdf, bytes: 8034285, pages: 463, ocr_pages: 460, sha256: 85574dfcd885ca31de03a8c09eada385334af888d647907581acd8b2567ff214, part: "v2", archive_org: AlbahrAlmuhitZarkashi}
+    - {name: bmoheet3.pdf, bytes: 9309996, pages: 515, ocr_pages: 513, sha256: 8eb639c98d288e838c5810d8e1e07b5cf3ba869aabc67f40c4e74759929c0f8d, part: "v3", archive_org: AlbahrAlmuhitZarkashi}
+    - {name: bmoheet4.pdf, bytes: 9771624, pages: 560, ocr_pages: 552, sha256: 5a0e7b521e41733a3cc7077491d662fa1fdf06b9f2eded1008b533a84e0b7cf1, part: "v4", archive_org: AlbahrAlmuhitZarkashi}
+    - {name: bmoheet5.pdf, bytes: 6439945, pages: 376, ocr_pages: 374, sha256: 3c06652090a395a9e0d3fd542f4698e1686a3149e518dd2df0b364115e94cc3d, part: "v5", archive_org: AlbahrAlmuhitZarkashi}
+    - {name: bmoheet6.pdf, bytes: 9969010, pages: 704, ocr_pages: 697, sha256: 9c676e89792497fc73ee0e9cfc8e77b20be51b9767bb25a59e341af7f5c27b0e, part: "v6", archive_org: AlbahrAlmuhitZarkashi}
+    acquisition: {source: 'archive.org: https://archive.org/details/AlbahrAlmuhitZarkashi', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 52293212, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 3154}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/usul/bahr-muhit-zarkashi/, pages_with_text: 3117, pages_without_text: 37}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none, graph_ids: [source/bahr-muhit-zarkashi-kuwait-1992]}
+    completion: ocr_done
+    unverified:
+    - physical.offset
+    - files.part
+    notes: "Edition read from the title page and the rights page of volume 1; the volume of files 2 to 6 is taken from the file names, not from their title pages. The page total counts the one-page cover file. OCR good on sample pages of volumes 1 and 2. A modern edition; the archive.org item states no licence, so facts are taken and the wording is rewritten (docs/sources-policy.md). Fetched with the orchestrator's yes of 6 Dec 2026. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:usul
   # BEGIN books:older-lanes
   - id: durus-fatawa-haramayn
