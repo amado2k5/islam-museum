@@ -16,6 +16,8 @@ disciplines: [law]
 language: language/arabic
 editions:
   - "Printed by Dar al-Basa'ir and Maktabat Wahba, 1434 AH, according to the list of his works in the editors' biography (source/durari-bahiyya-ahsan-al-qira-azhar-2025, p. 24, no. 29)"
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
 sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025]
 provenance:
   layer: own-research

@@ -18,6 +18,8 @@ editions: [source/daw-lami-jil-1992]
 wings: []
 periods: [period/mongol-post-mongol]
 regions: [egypt-nile]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/shadharat-dhahab, source/openiti-corpus] }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد ص 432"

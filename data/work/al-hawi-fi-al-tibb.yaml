@@ -19,6 +19,8 @@ wings: []
 regions: [persia-central-asia]
 editions: ["Beirut printing, Dar al-Kutub al-Ilmiyya, volume 1 (printing year and reviser's details not verified; see source/hawi-razi-dar-kutub-ilmiyya)"]
 tags: [tibb-browser, tibb-tibb]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/hawi-razi-dar-kutub-ilmiyya] }
 sources: [source/hawi-razi-dar-kutub-ilmiyya]
 provenance:
   layer: own-research

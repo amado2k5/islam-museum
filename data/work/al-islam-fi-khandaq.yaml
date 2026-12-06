@@ -19,6 +19,8 @@ themes: [islam-and-secular-thought, politics-governance-and-authority, modern-co
 periods: [period/contemporary-era]
 regions: [egypt-nile]
 sensitivity: contested
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/mm-islam-fi-khandaq-akhbar-1994] }
 provenance:
   layer: own-research
   source: "source/mm-islam-fi-khandaq-akhbar-1994 (pages cited in the prose)"

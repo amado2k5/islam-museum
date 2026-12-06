@@ -18,6 +18,8 @@ wings: [words]
 themes: [literature, humour-and-everyday-life, ethics-and-character]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/mustatraf-bulac-lithograph, source/al-mustatraf-abshihi-scan-vol1] }
 provenance:
   layer: own-research
   source: "المستطرف، نسخة بولاك الحجرية، ص 7-14 و698 ⁦(مقروءة بعكس أسطر القراءة الآلية)⁩؛ والجزء الأول الممسوح (source/al-mustatraf-abshihi-scan-vol1) ص 1-3"
