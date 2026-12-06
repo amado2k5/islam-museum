@@ -1,0 +1,12 @@
+---
+id: person/al-katiri
+lang: ar
+source_lang: ar
+translators: []
+provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-1", source: "al-Zirikli, al-A'lam" }
+---
+## التعريف
+كان الكثيري أحد سلاطين حضرموت. {cite:al-aalam vol. 5 p. 43}
+
+## أخباره
+تولى الكثيري السلطنة سنة 990 بعد مقتل السلطان جعفر ابن عبد الله. {cite:al-aalam vol. 5 p. 43}
