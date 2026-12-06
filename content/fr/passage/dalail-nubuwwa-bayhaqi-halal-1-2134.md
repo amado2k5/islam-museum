@@ -1,0 +1,9 @@
+---
+id: passage/dalail-nubuwwa-bayhaqi-halal-1-2134
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/dalail-nubuwwa-bayhaqi-halal-1-2134.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/dalail-al-nubuwwa-bayhaqi|Signes de la prophétie]], et sa référence figure dans ses archives 1:2134. {cite:dalail-al-nubuwwa-bayhaqi 1:2134} Le registre du musée le classe comme un fragment d'un livre. {cite:dalail-al-nubuwwa-bayhaqi 1:2134} Son texte dans les archives du musée est un court extrait lisible par machine à partir de la page 2134 d'une copie numérisée du livre, qui n'a pas été corrigée. {cite:dalail-al-nubuwwa-bayhaqi 1:2134}
