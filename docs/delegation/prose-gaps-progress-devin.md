@@ -670,3 +670,4 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-05 packet devin-building-43: 25 Archnet-sourced building pages in Arabic; translation debt reported for the six other languages.
 - - 2026-12-05 packet devin-building-44: 13 Archnet-sourced building pages in Arabic; translation debt reported for the six other languages.
 - - 2026-12-05 packet devin-building-45: 13 TEI-sourced building pages in Arabic; translation debt reported for the six other languages.
+- - 2026-12-05 packet devin-building-23: 3 building pages rewritten in Arabic from Archnet, TEI epigraphy and Mujam al-Buldan dossiers; other languages left to the document translation pipeline.

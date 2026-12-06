@@ -21,6 +21,10 @@ links: { official: "https://www.kazi.org" }
 languages: [en]
 made: { by_muslims: false, basis: unverified }
 sources: [source/thenational-kazi-publications, source/kazi-publications-about, source/gloqur-hilali-khan-part-1]
+relations:
+  - { type: publishes, target: work/noble-quran-hilali-khan, note: "publisher field of the work record", sources: [source/gloqur-hilali-khan-part-1, source/gloqur-hilali-khan-part-2] }
+  - { type: publishes, target: work/sublime-quran-bakhtiar, note: "publisher field of the work record", sources: [source/gloqur-bakhtiar-sublime-quran, source/thenational-kazi-publications] }
+
 provenance:
   layer: own-research
   source: "David Lepeska's report in The National (about 2011), Kazi's About page and the GloQur post #102 for the 1977 Hilali–Khan edition, read in Chrome on the founder's Mac on 6 November 2026. Enriches the listings-lane draft card (Devin, 16 October 2026) in place; made is recorded as unverified because no source reached states the founders' faith."

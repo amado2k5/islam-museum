@@ -33,6 +33,9 @@ made:
   - source/official-website
 external_ids:
   official: https://www.darululoom-deoband.com
+relations:
+  - { type: publishes, target: work/darulifta-deoband, note: "publisher field of the work record", sources: [source/wikipedia-darulifta-deoband-en, source/wikidata-darulifta-deoband] }
+
 sources: *id001
 status:
   review: draft
