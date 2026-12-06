@@ -26,6 +26,7 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave"
     sources: [source/al-islam-kama-yarahu-al-urubiyyun-azhar]
 relations:
+  - { type: spoke, target: language/arabic, sources: [source/al-islam-kama-yarahu-al-urubiyyun-azhar] }
   - { type: lived_in, target: place/algeria, confidence: low, note: "French writer and administrator long resident in Algeria.", sources: [source/al-islam-kama-yarahu-al-urubiyyun-azhar] }
 sources: [source/al-islam-kama-yarahu-al-urubiyyun-azhar]
 status:

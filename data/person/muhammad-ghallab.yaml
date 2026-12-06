@@ -20,6 +20,7 @@ occupations:
     note: "merge-map link from role 'philosopher', Job Browser linking wave 46"
     sources: [source/al-islam-kama-yarahu-al-urubiyyun-azhar]
 relations:
+  - { type: spoke, target: language/arabic, sources: [source/al-islam-kama-yarahu-al-urubiyyun-azhar] }
   - { type: lived_in, target: place/misr, sources: [source/wikidata], confidence: low, note: "Nisba مصري attested in the record." }
 sources: [source/al-islam-kama-yarahu-al-urubiyyun-azhar]
 status:
