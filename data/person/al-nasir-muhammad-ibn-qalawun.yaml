@@ -17,6 +17,7 @@ regions: [egypt-nile]
 born: { edtf: "1285", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i Confirmed on 13 November 2026 against Wikidata Q293505 (P569, a statement with a reference), item revision 2565542170.", sources: [source/wikidata] }
 died: { edtf: "1341", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i Confirmed on 13 November 2026 against Wikidata Q293505 (P570, a statement with a reference), item revision 2565542170.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/ibn-taymiyya-shaqhab-702, note: "the event record's sides field lists this participant (event/ibn-taymiyya-shaqhab-702)", sources: [source/encyclopaedia-of-islam-2, source/shadharat-dhahab] }
   - { type: participated_in, target: event/ghazan-syria-700, note: "the event record's sides field lists this participant (event/ghazan-syria-700)", sources: [source/shadharat-dhahab] }
   - { type: patron_of, target: building/ablaq-palace-cairo, note: "the building record's patron field names this record (building/ablaq-palace-cairo)", sources: [source/tarikh-islam-hasan-ibrahim, source/yeomans-islamic-cairo-2006] }
   - { type: patron_of, target: building/madrasa-of-al-nasir-muhammad, note: "the building record's patron field names this record (building/madrasa-of-al-nasir-muhammad)", sources: [source/yeomans-islamic-cairo-2006, source/tei-epigraphie] }

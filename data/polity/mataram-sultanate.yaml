@@ -18,6 +18,8 @@ regions:
 - southeast-asia
 external_ids:
   wikidata: Q402145
+relations:
+  - { type: participated_in, target: event/mataram-conquest-of-surabaya, note: "the event record's sides field lists this participant (event/mataram-conquest-of-surabaya)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/bosworth-new-islamic-dynasties-1996
 - source/encyclopaedia-of-islam-2

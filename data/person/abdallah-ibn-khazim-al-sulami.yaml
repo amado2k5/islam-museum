@@ -19,5 +19,6 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "692", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala)" }
 relations:
+  - { type: participated_in, target: event/ibn-khazim-khurasan-civil-war, note: "the event record's sides field names this commander (event/ibn-khazim-khurasan-civil-war)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/basra, note: "His Basra house came as a qati'a from his aunt Dajaja, Abdallah ibn Amir's mother.", sources: [source/futuh-buldan-maarif-1407], confidence: medium }
   - { type: ruled_over, target: place/khurasan, note: "Seized control of Khurasan after Ziyad's death and ruled it until his fall at Marw.", sources: [source/futuh-buldan-maarif-1407, source/ibn-hajar-isaba], confidence: medium }

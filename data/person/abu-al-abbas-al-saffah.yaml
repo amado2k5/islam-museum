@@ -27,6 +27,7 @@ status: { review: published, completeness: 2, generated_by: "body pages read; Cl
 born: { edtf: "721", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh) Confirmed on 13 November 2026 against Wikidata Q252087 (P569, a statement with a reference), item revision 2567449235.", sources: [source/wikidata] }
 died: { edtf: "754", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh) Confirmed on 13 November 2026 against Wikidata Q252087 (P570, a statement with a reference), item revision 2567449235.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/mount-lebanon-revolts-752, note: "the event record's sides field lists this participant (event/mount-lebanon-revolts-752)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-talas-133, note: "the event record's sides field lists this participant (event/battle-of-talas-133)", sources: [source/tarikh-al-tabari] }
   - { type: participated_in, target: event/abd-allah-ibn-ali-revolt-754, note: "the event record's sides field lists this participant (event/abd-allah-ibn-ali-revolt-754)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }

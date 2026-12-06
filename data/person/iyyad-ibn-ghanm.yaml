@@ -27,6 +27,7 @@ regions:
 - levant-iraq
 died: { edtf: "641", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba fi Tamyiz al-Sahaba / Ibn Hajar" }
 relations:
+  - { type: participated_in, target: event/iyad-incursion-into-armenia, note: "the event record's sides field names this commander (event/iyad-incursion-into-armenia)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-ruha, note: "the event record's sides field names this commander (event/conquest-of-ruha)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-raqqa, note: "the event record's sides field names this commander (event/conquest-of-raqqa)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-jazira, note: "the event record's sides field names this commander (event/conquest-of-jazira)", sources: [source/futuh-buldan-maarif-1407] }

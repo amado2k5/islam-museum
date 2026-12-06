@@ -20,6 +20,7 @@ external_ids:
   wikidata: Q2629418
 died: { edtf: "1172", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Agrees with Wikidata Q2629418 (P570, a statement without a reference), item revision 2446023433, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/khita-jayhun-568, note: "the event record's sides field names this commander (event/khita-jayhun-568)", sources: [source/kamil-ibn-al-athir] }
   - { type: died_in, target: place/k-ne-rgen, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: ruler_of, target: polity/anushtegin-dynasty, sources: [source/ismoilov-xorazmshohlar-tangalari-2025] }
   - { type: child_of, target: person/atsiz-khwarazmshah, sources: [source/ismoilov-xorazmshohlar-tangalari-2025] }

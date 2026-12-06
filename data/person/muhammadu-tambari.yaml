@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/sokoto-caliphate, start: { edtf: "1924", calendar: julian, precision: year }, end: { edtf: "1931", calendar: julian, precision: year }, status: historical, sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/iraqi-shia-revolts-1935, note: "the event record's sides field lists this participant (event/iraqi-shia-revolts-1935)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/hejaz-rebellion-1932, note: "the event record's sides field lists this participant (event/hejaz-rebellion-1932)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/sokoto-caliphate, sources: [source/wikidata] }
   - { type: successor_of, target: person/muhammadu-mai-turare, sources: [source/wikidata] }

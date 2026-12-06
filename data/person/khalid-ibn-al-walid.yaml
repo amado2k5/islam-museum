@@ -41,6 +41,8 @@ occupations:
     note: "merge-map link from role 'general', Job Browser linking wave"
     sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/ibn-ishaq-guillaume, source/watt-1956-medina, source/sahih-al-bukhari, source/nihayat-al-arab-nuwayri-vol3-scan, source/assabile-omar-abdelkafy, source/fadail-sahaba-ahmad-wasi-allah-1999, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata]
 relations:
+  - { type: participated_in, target: event/khandama-skirmish, note: "the event record's sides field names this commander (event/khandama-skirmish)", sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume] }
+  - { type: participated_in, target: event/khalid-march-to-syria, note: "the event record's sides field names this commander (event/khalid-march-to-syria)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/demolition-of-al-uzza-and-idols, note: "the event record's sides field lists this participant (event/demolition-of-al-uzza-and-idols)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/conquest-of-qinnasrin, note: "the event record's sides field names this commander (event/conquest-of-qinnasrin)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-jerusalem, note: "the event record's sides field lists this participant (event/conquest-of-jerusalem)", sources: [source/tabari-tarikh-abu-al-fadl, source/futuh-al-sham-ilmiyya-1997-v1, source/encyclopaedia-of-islam-2] }

@@ -16,6 +16,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [anatolia-balkans]
 died: { edtf: "1211", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi" }
 relations:
+  - { type: participated_in, target: event/kaykhusraw-restoration-600, note: "the event record's sides field names this commander (event/kaykhusraw-restoration-600)", sources: [source/kamil-ibn-al-athir] }
   - { type: lived_in, target: place/konya, confidence: low, note: "Associated with قونية per the record's own summary text; relation type pending review.", sources: [source/kamil-ibn-al-athir] }
 sources: [source/kamil-ibn-al-athir]
 provenance:

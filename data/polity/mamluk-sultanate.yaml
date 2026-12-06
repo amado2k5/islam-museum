@@ -45,6 +45,7 @@ external_ids:
   nomisma: "mamluks_cairo"
   wikidata: Q282428
 relations:
+  - { type: participated_in, target: event/mamluk-portuguese-conflicts, note: "the event record's sides field lists this participant (event/mamluk-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/capture-of-aleppo-1516, note: "the event record's sides field lists this participant (event/capture-of-aleppo-1516)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-dongola-1276, note: "the event record's sides field lists this participant (event/battle-of-dongola-1276)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-al-kura-1251, note: "the event record's sides field lists this participant (event/battle-of-al-kura-1251)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

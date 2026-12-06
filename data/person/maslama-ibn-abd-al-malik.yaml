@@ -13,6 +13,7 @@ wings: [people]
 periods: [period/umayyad]
 died: { edtf: "738", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q31974 (P570, a statement without a reference), item revision 2561686165, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/maslama-khazar-campaign, note: "the event record's sides field names this commander (event/maslama-khazar-campaign)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: born_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: child_of, target: person/abd-al-malik-ibn-marwan, sources: [source/futuh-buldan-maarif-1407] }
   - { type: member_of, target: group/banu-umayya, sources: [source/futuh-buldan-maarif-1407] }

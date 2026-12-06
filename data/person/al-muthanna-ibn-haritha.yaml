@@ -13,6 +13,7 @@ wings: [people]
 gender: male
 died: { edtf: "635", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba (Ibn Hajar)" }
 relations:
+  - { type: participated_in, target: event/khalid-march-to-syria, note: "the event record's sides field lists this participant (event/khalid-march-to-syria)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/khaffan, note: "From text: نزل خفان ودعا قومه فأسلموا وك", sources: [source/tabari-tarikh-abu-al-fadl, source/futuh-buldan-maarif-1407], confidence: low }
   - { type: participated_in, target: event/muthanna-commission, role: "المعاهَد الغازي", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-al-hira, role: "ملاقي جابان", sources: [source/futuh-buldan-maarif-1407] }

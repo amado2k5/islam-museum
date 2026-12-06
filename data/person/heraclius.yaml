@@ -27,6 +27,7 @@ story_roles:
 faith:
   - { value: christian, basis: documented, note: "Byzantine emperor and defender of Chalcedonian Orthodoxy.", sources: [source/kaegi-2003] }
 relations:
+  - { type: participated_in, target: event/khalid-march-to-syria, note: "the event record's sides field lists this participant (event/khalid-march-to-syria)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-jerusalem, note: "the event record's sides field lists this participant (event/conquest-of-jerusalem)", sources: [source/tabari-tarikh-abu-al-fadl, source/futuh-al-sham-ilmiyya-1997-v1, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/conquest-of-hims, note: "the event record's sides field lists this participant (event/conquest-of-hims)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-damascus, note: "the event record's sides field lists this participant (event/conquest-of-damascus)", sources: [source/futuh-buldan-maarif-1407] }

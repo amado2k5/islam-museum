@@ -14,6 +14,7 @@ periods: [period/abbasid-early]
 born: { edtf: "796", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
 died: { edtf: "842", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
 relations:
+  - { type: participated_in, target: event/imran-sind-rule, note: "the event record's sides field names this commander (event/imran-sind-rule)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/al-qatul, note: "From text: نزل البراذان ثم القاطول ثم سا", sources: [source/futuh-buldan-maarif-1407, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab], confidence: low }
   - { type: participated_in, target: event/sack-of-zibatra, role: "المغتاظ الغازي إلى عمورية", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-amorium, role: "أمير الجيش", sources: [source/futuh-buldan-maarif-1407] }

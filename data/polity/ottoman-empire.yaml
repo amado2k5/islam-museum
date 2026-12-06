@@ -71,6 +71,8 @@ status:
   completeness: 1
   generated_by: Claude Sonnet 5.5; facts (label, dates, capitals, predecessors) read from the local Wikidata CC0 subset; no prose yet, needs a cited narrative from a history book
 relations:
+  - { type: participated_in, target: event/moldavian-campaign-1684, note: "the event record's sides field lists this participant (event/moldavian-campaign-1684)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/liberation-of-kruje-1443, note: "the event record's sides field lists this participant (event/liberation-of-kruje-1443)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/greco-turkish-war-1897, note: "the event record's sides field lists this participant (event/greco-turkish-war-1897)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/franco-turkish-war-1798, note: "the event record's sides field lists this participant (event/franco-turkish-war-1798)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/first-battle-of-qunfudhah-1803, note: "the event record's sides field lists this participant (event/first-battle-of-qunfudhah-1803)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

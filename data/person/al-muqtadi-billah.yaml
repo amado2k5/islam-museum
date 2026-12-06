@@ -32,6 +32,7 @@ born: { edtf: "1056-07-24", hijri: "0448-05-08", calendar: julian, precision: da
 sources: [source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi, source/shadharat-dhahab, source/wikidata-al-muqtadi-billah]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/muslim-ibn-quraysh-aleppo-472, note: "the event record's sides field lists this participant (event/muslim-ibn-quraysh-aleppo-472)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-qaim-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: born_in, target: place/bust, note: "From text: ولد بعد وفاة أبيه بستة أشهر وأمه أم", sources: [source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi, source/shadharat-dhahab] }

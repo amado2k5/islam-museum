@@ -10,6 +10,7 @@ wings: [people]
 gender: male
 died: { edtf: "674~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isti'ab / al-A'lam" }
 relations:
+  - { type: participated_in, target: event/killing-of-al-aswad-al-ansi, note: "the event record's sides field lists this participant (event/killing-of-al-aswad-al-ansi)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-hulwan, note: "the event record's sides field names this commander (event/conquest-of-hulwan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-hamadhan, note: "the event record's sides field names this commander (event/conquest-of-hamadhan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-al-anbar, note: "the event record's sides field names this commander (event/conquest-of-al-anbar)", sources: [source/futuh-buldan-maarif-1407] }

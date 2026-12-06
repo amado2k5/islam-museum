@@ -30,6 +30,7 @@ story_roles:
   - { role: companion, start: { edtf: "0610~", calendar: julian, precision: year }, status: tradition, sources: [source/ibn-ishaq-guillaume] }
   - { role: ruler, toward: polity/rashidun-caliphate, start: { edtf: "0632", calendar: julian, precision: year }, end: { edtf: "0634", calendar: julian, precision: year }, status: historical, sources: [source/watt-1956-medina] }
 relations:
+  - { type: participated_in, target: event/khalid-kills-ukaydir, note: "the event record's sides field lists this participant (event/khalid-kills-ukaydir)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-damascus-13, note: "the event record's sides field lists this participant (event/conquest-of-damascus-13)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/al-nusayr-tikrit-raid, note: "the event record's sides field lists this participant (event/al-nusayr-tikrit-raid)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: polity/rashidun-caliphate, sources: [source/tarikh-khulafa-minhaj-1434, source/watt-1956-medina] }

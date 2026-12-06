@@ -13,6 +13,7 @@ periods: [period/abbasid-early]
 wings: [people]
 died: { edtf: "758", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari; Tarikh al-Islam" }
 relations:
+  - { type: participated_in, target: event/mansur-jawhur-musa-kab, note: "the event record's sides field names this commander (event/mansur-jawhur-musa-kab)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: place/sind, sources: [source/futuh-buldan-maarif-1407] }
 sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: published, completeness: 1 }

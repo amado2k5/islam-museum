@@ -13,6 +13,7 @@ periods: [period/umayyad]
 wings: [people]
 died: { edtf: "683", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari" }
 relations:
+  - { type: participated_in, target: event/kabul-revolt-yazid-death, note: "the event record's sides field names this commander (event/kabul-revolt-yazid-death)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: died_in, target: place/junza, sources: [source/futuh-buldan-maarif-1407] }
   - { type: traveled_to, target: place/kabul, sources: [source/futuh-buldan-maarif-1407] }
 sources: [source/futuh-buldan-maarif-1407]

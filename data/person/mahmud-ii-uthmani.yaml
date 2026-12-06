@@ -19,6 +19,8 @@ regions: [anatolia-balkans]
 born: { edtf: "1785", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q174791 (P569, a statement with a reference), item revision 2565581006.", sources: [source/wikidata] }
 died: { edtf: "1839", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q174791 (P570, a statement with a reference), item revision 2565581006.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/mir-muhammed-rebellion-1830, note: "the event record's sides field lists this participant (event/mir-muhammed-rebellion-1830)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/laz-rebellion-1832, note: "the event record's sides field lists this participant (event/laz-rebellion-1832)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/hadzi-prodans-rebellion-1814, note: "the event record's sides field lists this participant (event/hadzi-prodans-rebellion-1814)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/greek-revolt-morea, note: "the event record's sides field lists this participant (event/greek-revolt-morea)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/first-siege-of-missolonghi-1822, note: "the event record's sides field lists this participant (event/first-siege-of-missolonghi-1822)", sources: [source/dawlat-uthmaniyya-salabi] }

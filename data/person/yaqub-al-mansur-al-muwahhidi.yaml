@@ -26,6 +26,7 @@ provenance:
   run: prose-fill-persons-batch50
 external_ids: { wikidata: "Q455739", nomisma: "abu_yusuf_ya'qub", viaf: "55199128" }
 relations:
+  - { type: participated_in, target: event/mahdiyya-revolt-594, note: "the event record's sides field lists this participant (event/mahdiyya-revolt-594)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/ibn-ghaniya-ifriqiya-581, note: "the event record's sides field lists this participant (event/ibn-ghaniya-ifriqiya-581)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-alarcos-591, note: "the event record's sides field names this commander (event/battle-of-alarcos-591)", sources: [source/nafh-tib-maqqari, source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari, source/encyclopaedia-of-islam-2] }

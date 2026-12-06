@@ -28,6 +28,7 @@ faith:
   - { value: arabian-polytheism, basis: documented, end: { edtf: "0630" }, sources: [source/watt-1956-medina] }
   - { value: sunni, basis: tradition, start: { edtf: "0630" }, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/khandama-skirmish, note: "the event record's sides field names this commander (event/khandama-skirmish)", sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/suhayl-ibn-amr-speech-in-mecca, role: "قام بكلمة ردت أهل مكة عن الردة", sources: [source/ibn-hisham-saqqa] }
   - { type: born_in, target: place/mecca }
   - { type: died_in, target: place/amwas }

@@ -21,6 +21,7 @@ died:
   derived: true
   note: "نزل ببحيرة مازندران هارباً من التتار ثم مرض بالإسهال وطلب الدواء فأعوزه ومات وحُمل إلى دهستان في البحر؛ التحويل مشتق {cite:shadharat-dhahab p. 73, tarikh-khulafa-minhaj-1434 p. 713-714}."
 relations:
+  - { type: participated_in, target: event/khwarazmshah-khita-escape-604, note: "the event record's sides field names this commander (event/khwarazmshah-khita-escape-604)", sources: [source/shadharat-dhahab] }
   - { type: child_of, target: person/terken-khatun }
 
   - { type: died_in, target: place/dihistan, confidence: low, note: "Place named in the record's date note; the specific connection is as stated there.", sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir] }

@@ -23,6 +23,7 @@ periods: [period/buyid-seljuk-fatimid-era, period/crusades-ayyubid-mamluk]
 regions: [maghreb, egypt-nile]
 external_ids: { wikidata: "Q2456206" }
 relations:
+  - { type: participated_in, target: event/incident-of-bir-mauna, note: "the event record's sides field lists this participant (event/incident-of-bir-mauna)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-sira] }
   - { type: participated_in, target: event/expedition-of-buhran, note: "the event record's sides field lists this participant (event/expedition-of-buhran)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
   - { type: participated_in, target: event/expedition-of-al-kudr, note: "the event record's sides field lists this participant (event/expedition-of-al-kudr)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
 sources:

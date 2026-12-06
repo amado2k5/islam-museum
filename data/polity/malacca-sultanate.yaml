@@ -19,6 +19,7 @@ regions:
 external_ids:
   wikidata: Q46652
 relations:
+  - { type: participated_in, target: event/malacca-majapahit-conflict, note: "the event record's sides field lists this participant (event/malacca-majapahit-conflict)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/attack-on-bintan, note: "the event record's sides field lists this participant (event/attack-on-bintan)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/bosworth-new-islamic-dynasties-1996

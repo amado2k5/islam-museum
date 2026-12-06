@@ -22,6 +22,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb, andalus-europe]
 died: { edtf: "1184~", hijri: "0580", calendar: julian, precision: month, status: tradition, derived: true, note: "مات في شهر ربيع الأول سنة ٥٨٠هـ محاصراً شنترين {cite:wafayat-ayan p. 132}؛ التحويل مشتق." }
 relations:
+  - { type: participated_in, target: event/ibn-ghaniya-takes-bejaia-580, note: "the event record's sides field lists this participant (event/ibn-ghaniya-takes-bejaia-580)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/conquest-of-cuenca-1177, note: "the event record's sides field lists this participant (event/conquest-of-cuenca-1177)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/capture-of-juromenha-1170, note: "the event record's sides field lists this participant (event/capture-of-juromenha-1170)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari, source/encyclopaedia-of-islam-2] }

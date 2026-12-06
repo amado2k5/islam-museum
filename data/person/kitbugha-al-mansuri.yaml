@@ -15,6 +15,7 @@ periods: [period/mongol-post-mongol]
 born: { edtf: "1294", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / al-Durar al-Kamina" }
 died: { edtf: "1297", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / al-Durar al-Kamina" }
 relations:
+  - { type: participated_in, target: event/lajin-coup-696, note: "the event record's sides field lists this participant (event/lajin-coup-696)", sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/misr, confidence: low, note: "Mamluk sultan (Kitbugha al-Mansuri) of Egypt per the record's own summary.", sources: [source/tarikh-khulafa-minhaj-1434] }
   - {type: lived_in, target: place/egypt, confidence: low, note: Mamluk sultan (Kitbugha al-Mansuri) of Egypt per the record's own summary., sources: [source/tarikh-khulafa-minhaj-1434]}
 provenance:
