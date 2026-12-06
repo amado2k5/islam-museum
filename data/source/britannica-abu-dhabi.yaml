@@ -1,0 +1,34 @@
+id: source/britannica-abu-dhabi
+class: source
+kind: tertiary
+type: webpage
+label:
+  ar: "«Abu Dhabi | City, History, Economy, Map, & Facts | Britannica»، Encyclopaedia Britannica"
+  en: "Abu Dhabi | City, History, Economy, Map, & Facts | Britannica (Encyclopaedia Britannica)"
+  ur: "«Abu Dhabi | City, History, Economy, Map, & Facts | Britannica»، Encyclopaedia Britannica"
+  fr: "Abu Dhabi | City, History, Economy, Map, & Facts | Britannica (Encyclopaedia Britannica)"
+  es: "Abu Dhabi | City, History, Economy, Map, & Facts | Britannica (Encyclopaedia Britannica)"
+  tr: "Abu Dhabi | City, History, Economy, Map, & Facts | Britannica (Encyclopaedia Britannica)"
+  id: "Abu Dhabi | City, History, Economy, Map, & Facts | Britannica (Encyclopaedia Britannica)"
+summary:
+  ar: "صفحة «Abu Dhabi» على موقع Encyclopaedia Britannica؛ قُرئت في 6 ديسمبر 2026، في موضوع: عاصمة إمارة أبوظبي والعاصمة الوطنية للإمارات، من استيطان آل بو فلاح 1761 إلى عاصمة الاتحاد 1971."
+  en: "The page \"Abu Dhabi\" on the Encyclopaedia Britannica website; read on 6 December 2026 for: capital of the emirate of Abu Dhabi and national capital of the UAE, from the Al Bu Falah settlement of 1761 to the federation's capital in 1971."
+  ur: "Encyclopaedia Britannica کی ویب سائٹ پر صفحہ «Abu Dhabi»؛ 6 دسمبر 2026 کو پڑھا گیا، ابوظبی امارت کے دارالحکومت اور متحدہ عرب امارات کے قومی دارالحکومت کے لیے: 1761 میں آل بو فلاح کی آبادکاری سے 1971 میں فیڈریشن کے دارالحکومت تک۔"
+  fr: "La page « Abu Dhabi » du site de l'Encyclopaedia Britannica ; lue le 6 décembre 2026 pour : capitale de l'émirat d'Abou Dhabi et capitale nationale des Émirats arabes unis, de l'implantation des Al Bu Falah en 1761 à la capitale de la fédération en 1971."
+  es: "La página «Abu Dhabi» del sitio de la Encyclopaedia Britannica; leída el 6 de diciembre de 2026 para: capital del emirato de Abu Dabi y capital nacional de los EAU, del asentamiento de los Al Bu Falah en 1761 a la capital de la federación en 1971."
+  tr: "Encyclopaedia Britannica web sitesindeki \"Abu Dabi\" sayfası; 6 Aralık 2026'da Abu Dabi şeyhliğinin ve BAE'nin ulusal başkentinin başkenti için okundu: 1761'deki Al Bu Falah iskânından 1971'de federasyon başkenti olmasına."
+  id: "Halaman \"Abu Dhabi\" di situs web Encyclopaedia Britannica; dibaca pada 6 Desember 2026 untuk: ibu kota emirat Abu Dhabi dan ibu kota nasional UAE, dari permukiman Al Bu Falah 1761 hingga ibu kota federasi pada 1971."
+title: "Abu Dhabi"
+publisher: "Encyclopaedia Britannica"
+issued: { date-parts: [[2026]] }
+language: en
+URL: "https://www.britannica.com/place/Abu-Dhabi"
+reliability_note: "Read on 6 Dec 2026 in a real browser (Playwright) after direct fetches returned HTTP 403; article text captured from the rendered page. A reference page revised over time; statements are given as the page stated them on that day."
+open_access: true
+provenance:
+  source: "https://www.britannica.com/place/Abu-Dhabi, read on 6 Dec 2026"
+  generated_by: "Devin (SWE-2 Flash)"
+  model: "SWE-2 Flash"
+  run: devin-enrich-queue-batch-2
+status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Flash)" }
+sources: [source/britannica-abu-dhabi]
