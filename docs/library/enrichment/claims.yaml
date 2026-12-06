@@ -1369,3 +1369,20 @@ claims:
     state: done
     date: 2026-12-06
     note: "Arabic pages written from each record's own cited sources; run prose-enrich-2026-12-06-person-13"
+  - id: c-20261206-deepseek-person-14
+    gap: prose.missing.ar
+    class: person
+    slugs: [haydar-al-razi, izz-al-din-talib-dalqandi, ibrahim-ibn-sad-ibn-abi-waqqas, hamdun-ibn-ammara, abu-urwa-al-bahili, jafar-ibn-shuayb-al-shashi, ayyub-ibn-abi-al-walid-al-darir, muhammad-ibn-al-hasan-al-asbahani, amir-ibn-judhaima, lala-mehmed-pasha, diya-al-din-al-khazraji, jafar-ibn-muhammad-al-thaqafi, al-shinhaji-al-fishtali]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: 2026-12-06
+    note: "Arabic pages written from each record's own cited sources; run prose-enrich-2026-12-06-person-14"
+  - id: c-20261206-devin-enrich-place-batch2
+    gap: prose.missing.ar
+    class: place
+    slugs: [ottoman-empire, doha, lucknow, yogyakarta, abu-dhabi, ethiopia]
+    agent: "Devin (SWE-2 Flash, prose-gaps lane worker)"
+    state: done
+    date: "2026-12-06"
+    prs: [9771]
+    note: "Arabic pages from Encyclopaedia Britannica place articles fetched via Playwright; new source records source/britannica-<slug> created per article"
