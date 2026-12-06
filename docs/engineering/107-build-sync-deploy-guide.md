@@ -370,14 +370,14 @@ Last done: 6 December 2026, for the sync of 5 December (95,118 nodes, 131,759 re
 |---|---|---|
 | The Developers page's paragraph on the live graph | `developers.livegraph_1` in the seven `i18n/*.yaml` | The two counts, each in its language's own numerals and separators (Arabic-Indic digits in `ar`; a space in `fr`; a full stop in `es`, `tr`, `id`), and the number of relation types if it moved. Swapping a numeral is not translation. It reaches the site with the next build started after the merge and the deploy of that build |
 | The LinkedIn post and its notes | `docs/strategy/OUTREACH_AND_NEO4J_SHOWCASE.md`, sections 2, 3.1 and 7 | The counts, the Free-tier shares, the counts by kind behind each "More than", the teacher-to-student count, and the date read. A post already published is the founder's to edit |
-| The film | `marketing/neo4j-film/` | Capture, voice and render again (below); its README's table of claims |
+| The film | `marketing/neo4j-film/` | **Nothing, as a rule** (founder, 6 December 2026): a film need not match the day's totals. Its counts carry their date on screen, and the museum says publicly that data is loaded continuously. Record it again only when the founder asks or when something other than a total is wrong |
 | The runbook's measurement | `docs/engineering/93-neo4j-graph-api.md`, section 2 | Add a dated line; keep the older ones |
 | The state sections | Section 15 of this guide, `docs/status.md` | A dated line |
 | The claims ledger | `docs/audit/public-claims-audit-2026-11-15.md`, item R22 | What was read, when, and what was changed |
 
 Left as they are, because each is a dated record of what was true on its day: ADR 0003, `docs/developers/GRAPH_SCHEMA_AND_INGESTION.md`, the two workbench guides, `marketing/graph-launch/README.md`, `docs/guides/GRAPH_UAT_TEST_SCRIPT.md` (it describes UAT), the decision record and the past entries of `CANARY.md`.
 
-**The film again.** It needs the live site and service, Node, ffmpeg and the local voice (`marketing/neo4j-film/.venv-voice`); about twenty minutes. From the repository root:
+**The film again, when the founder asks for it.** It needs the live site and service, Node, ffmpeg and the local voice (`marketing/neo4j-film/.venv-voice`); about twenty minutes. From the repository root:
 
 ```bash
 node marketing/neo4j-film/scripts/capture.mjs --site https://islam.museum

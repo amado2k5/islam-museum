@@ -1,0 +1,9 @@
+---
+id: passage/muslim-api-2006
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-06, source: content/ar/passage/muslim-api-2006.md}
+---
+## Hadise Giriş
+Bu pasaj, 2006 sayısı hadisidir [[work/sahih-muslim|Sahih Muslim]] Hadis-api'nin depo numaralandırmasına göre. {cite:hadith-api-fawazahmed0 ara-muslim 2006} Depo bölümüne göre 'Cuma Kitabı'nda yer almakta olup, o bölümdeki numarası 56'dır. {cite:hadith-api-fawazahmed0 ara-muslim 2006} Numara kodundaki adı Muhammad Fouad Abdul Baqi 867'dir. {cite:hadith-api-fawazahmed0 ara-muslim 2006}

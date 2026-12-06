@@ -1,0 +1,12 @@
+---
+id: passage/ibnmajah-api-3856
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-06, source: content/ar/passage/ibnmajah-api-3856.md}
+---
+## Hadise Giriş
+Bu pasaj, 3856 numaralı hadis sayısıdır [[work/sunan-ibn-majah|Sünnet İbn Majah]] Hadis-api'nin depo numaralandırmasına göre. {cite:hadith-api-fawazahmed0 ara-ibnmajah 3856} Depo bölümüne göre 'Yalvarmalar Kitabı'nda yer almakta olup, o bölümdeki sayısı 30'dur. {cite:hadith-api-fawazahmed0 ara-ibnmajah 3856}
+
+## Scholars Dereceleri
+Alimlerin dereceleri, kendilerinden aktarılabildiği kadar, her âlimin kendi adıyla yayımlanan Hadis-API veri deposu verileriyle birlikte yazarlarının kararlarıdır, müze kararı değil: Al-Albani: Hasan; Zubair Ali Zai: Hasan. {cite:hadith-api-fawazahmed0 ara-ibnmajah 3856}
