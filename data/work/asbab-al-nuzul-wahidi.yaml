@@ -34,3 +34,5 @@ provenance:
   run: "lib-kashf-batch-15; ocr-harvest-2026-11-04"
 status: { review: published, completeness: 3, generated_by: "Devin (SWE-2 High); Claude Code (OCR-harvest worker J)" }
 aliases: [work/asbab-nuzul-wahidi]
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kashf-zunun-furqan] }

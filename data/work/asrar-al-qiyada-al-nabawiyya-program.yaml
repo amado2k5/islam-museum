@@ -27,6 +27,7 @@ delivered: { by: person/tariq-al-suwaidan }
 language: language/arabic
 delivery_date_status: uploaded
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-qiyada, note: "ep01-ep02 and throughout", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-qiyada-al-sayyia, note: "ep03-ep04", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/ilm-al-atba, note: "ep05-ep08", sources: [source/assabile-tareq-al-suwaidan] }

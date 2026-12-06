@@ -24,6 +24,7 @@ made: { by_muslims: true, basis: documented, sources: [source/tafsir-tantawi-was
 composed: { edtf: "1986-11-28", hijri: "1407-03-26", calendar: gregorian, precision: day, status: historical, note: "Completion date as printed by the author: «صباح الجمعة 26 من ربيع الأول سنة 1407هـ، 28 من نوفمبر 1986م»، القاهرة – مدينة نصر (PDF p. 6903). He says the writing took about fifteen years; the earliest dated preface is that of al-Tawba, 19 Shawwal 1395 / 24 October 1975 (PDF p. 2496).", sources: [source/tafsir-tantawi-wasit] }
 structure: "15 مجلدًا: (1) الفاتحة والبقرة؛ (2) آل عمران؛ (3) النساء؛ (4) المائدة؛ (5) الأنعام والأعراف؛ (6) الأنفال والتوبة؛ (7) من يونس إلى إبراهيم؛ (8) الحجر والنحل والإسراء والكهف؛ (9) مريم وطه والأنبياء والحج؛ (10) المؤمنون والنور والفرقان والشعراء والنمل والقصص؛ (11) من العنكبوت إلى فاطر؛ (12) يس والصافات وص والزمر وغافر وفصلت؛ (13) من الشورى إلى ق؛ (14) من الذاريات إلى التحريم؛ (15) جزءا تبارك وعم."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tafsir-tantawi-wasit] }
   - { type: relies_on, target: work/tafsir-ibn-kathir, sources: [source/tafsir-tantawi-wasit] }
   - { type: relies_on, target: work/tafsir-al-manar, sources: [source/tafsir-tantawi-wasit] }
   - { type: relies_on, target: work/tafsir-al-kabir-razi, sources: [source/tafsir-tantawi-wasit] }

@@ -26,6 +26,7 @@ themes: [scripture-and-its-sciences, development-of-law-theology-institutions]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tamhid-furqan-2017-v1] }
   - { type: commentary_on, target: work/muwatta-malik, sources: [source/tamhid-furqan-2017-v1, source/tamhid-awqaf-maghrib-1967] }
   - { type: made_in, target: place/al-andalus, sources: [source/tamhid-furqan-2017-v1] }
   - { type: mentions, target: person/malik-ibn-anas, sources: [source/tamhid-furqan-2017-v1] }

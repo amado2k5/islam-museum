@@ -1,0 +1,12 @@
+---
+id: passage/muwatta-api-1724
+lang: ur
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/passage/muwatta-api-1724.md}
+---
+## حدیث کا تعارف
+یہ اقتباس حدیث نمبر 1724 ہے۔ [[work/muwatta-malik|المواطہ]] حدیث-api کے ذخیرے کی نمبرنگ کے مطابق۔ {cite:hadith-api-fawazahmed0 ara-malik 1724} یہ 'بک آف آئی' میں ریپوزٹری کی تقسیم کے مطابق واقع ہے، جس کا نمبر سیکشن 14 میں ہے۔ {cite:hadith-api-fawazahmed0 ara-malik 1724}
+
+## اسکالرز ڈگریاں
+علماء کی ڈگریاں، جتنی ان سے منتقل کی جا سکتی ہیں، ہر عالم کے نام سے حدیث ابی ذخیرے کے ذریعے شائع کی جاتی ہیں، جو ان کے مصنفین کے فیصلے ہیں، نہ کہ میوزیم کے حکم: سلیم الہلالی: مواقف صحیح۔ {cite:hadith-api-fawazahmed0 ara-malik 1724}
