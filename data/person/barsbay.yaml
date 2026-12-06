@@ -22,6 +22,8 @@ provenance:
 sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/daw-lami-jil-1992, source/yeomans-islamic-cairo-2006]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: patron_of, target: building/khanqah-mausoleum-of-sultan-barsbay, note: "the building record's patron field names this record (building/khanqah-mausoleum-of-sultan-barsbay)", sources: [source/tarikh-islam-hasan-ibrahim, source/yeomans-islamic-cairo-2006] }
+  - { type: patron_of, target: building/al-ashraf-barsbay-complex, note: "the building record's patron field names this record (building/al-ashraf-barsbay-complex)", sources: [source/al-aalam, source/yeomans-islamic-cairo-2006, source/archnet] }
   - { type: lived_in, target: place/malatya, confidence: low, note: "Associated with ملطية per the record's own summary text; relation type pending review.", sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: built, target: building/khanqah-mausoleum-of-sultan-barsbay, sources: [source/yeomans-islamic-cairo-2006] }
   - {type: commissioned, target: building/al-ashraf-barsbay-complex, sources: [source/al-aalam], note: 'Stated in the summary of building/al-ashraf-barsbay-complex: "The complex of Sultan al-Ashraf Barsbay in Cairo"'}

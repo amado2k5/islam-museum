@@ -19,6 +19,7 @@ summary:
   id: "Sultan Humayun bin Babur Shah, Raja India; penyebab kematiannya adalah jatuh dari atap. Ia menulis seorang kronikus Persia tentang kematiannya: \"Humayun Badshah Erbam jatuh,\" katanya dalam Al-Nur {cite:shadharat-dhahab hlm. 333-334}."
 died: { edtf: "1555~", hijri: "0962", calendar: julian, precision: year, status: tradition, derived: true, note: "وفيها (962)؛ مات بسقوطه من سقف؛ التحويل مشتق {cite:shadharat-dhahab p. 333}", sources: [source/shadharat-dhahab] }
 relations:
+  - { type: patron_of, target: building/purana-qila-delhi, note: "the building record's patron field names this record (building/purana-qila-delhi)", sources: [source/nath-history-of-mughal-architecture-1-1982] }
   - { type: born_in, target: place/kabul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/delhi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: building/humayun-tomb, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

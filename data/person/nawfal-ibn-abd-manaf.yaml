@@ -8,6 +8,7 @@ themes: [family-marriage-kinship]
 born: { edtf: "500~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hisham (al-Sira al-Nabawiyya)" }
 died: { edtf: "550~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hisham (al-Sira al-Nabawiyya)" }
 relations:
+  - { type: participated_in, target: event/recovery-of-abd-al-muttalib-rights, note: "the event record's participants field names this record (event/recovery-of-abd-al-muttalib-rights)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
   - { type: lived_in, target: place/mecca, sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
   - { type: child_of, target: person/abd-manaf-ibn-qusayy }
   - { type: member_of, target: group/quraysh }

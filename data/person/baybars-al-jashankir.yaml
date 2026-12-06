@@ -22,5 +22,6 @@ sources: [source/tarikh-khulafa-minhaj-1434, source/durar-kamina-jil-1993, sourc
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "1310", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Maqrizi (al-Suluk)" }
 relations:
+  - { type: patron_of, target: building/khanqah-of-baybars-al-gashankir, note: "the building record's patron field names this record (building/khanqah-of-baybars-al-gashankir)", sources: [source/khitat-maqrizi-1998, source/yeomans-islamic-cairo-2006] }
   - { type: lived_in, target: place/al-karak, confidence: low, note: "Associated with الكرك per the record's own summary text; relation type pending review.", sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: built, target: building/khanqah-of-baybars-al-gashankir, sources: [source/yeomans-islamic-cairo-2006] }

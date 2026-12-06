@@ -52,6 +52,7 @@ occupations:
     note: "merge-map link from role 'governor', Job Browser linking wave"
     sources: [source/wikipedia-shaista-khan-en, source/wikipedia-shaista-khan-ar, source/wikipedia-shaista-khan-ur, source/wikidata-shaista-khan, source/banglapedia-shaista-khan, source/banglapedia-islam-bengal]
 relations:
+  - { type: patron_of, target: building/bibi-maryam-complex-narayanganj, note: "the building record's patron field names this record (building/bibi-maryam-complex-narayanganj)", sources: [source/documentation-conservation-bibi-maryam-ijltemas-2023] }
   - { type: child_of, target: person/asaf-khan-iv, sources: [source/wikipedia-shaista-khan-en, source/wikipedia-shaista-khan-ar, source/banglapedia-shaista-khan, source/wikidata-shaista-khan] }
   - { type: born_in, target: place/delhi, sources: [source/wikipedia-shaista-khan-en, source/wikipedia-shaista-khan-ar] }
   - { type: died_in, target: place/delhi, sources: [source/wikipedia-shaista-khan-en, source/wikipedia-shaista-khan-ar] }

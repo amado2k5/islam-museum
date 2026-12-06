@@ -23,5 +23,7 @@ status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"
 born: { edtf: "1369", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Mu'ayyad Shaykh'; Mamluk sultan; 770–824 AH)" }
 died: { edtf: "1421", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Mu'ayyad Shaykh'; Mamluk sultan; 770–824 AH)" }
 relations:
+  - { type: patron_of, target: building/al-muayyad-mosque-cairo, note: "the building record's patron field names this record (building/al-muayyad-mosque-cairo)", sources: [source/khitat-maqrizi-1998, source/yeomans-islamic-cairo-2006, source/tei-epigraphie] }
+  - { type: patron_of, target: building/sabil-of-al-muayyad-shaykh-mecca, note: "the building record's patron field names this record (building/sabil-of-al-muayyad-shaykh-mecca)", sources: [source/haddad-asbila-makka-madina-2004] }
   - { type: lived_in, target: place/turkistan, note: "From text: Circassian (nationality adjective); broad association, flagged for review.", sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434, source/daw-lami-jil-1992, source/yeomans-islamic-cairo-2006], confidence: low }
   - { type: built, target: building/al-muayyad-mosque-cairo, sources: [source/yeomans-islamic-cairo-2006] }

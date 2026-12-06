@@ -62,6 +62,7 @@ regions:
   - south-asia
   - persia-central-asia
 relations:
+  - { type: patron_of, target: building/nishat-bagh, note: "the building record's patron field names this record (building/nishat-bagh)", sources: [source/brookes-gardens-of-paradise-1987] }
   - {type: child_of, target: person/mirza-ghiyas-beg, sources: [source/wikipedia-asaf-khan-iv-en, source/wikidata-asaf-khan-iv]}
   - {type: sibling_of, target: person/nur-jahan, sources: [source/wikipedia-asaf-khan-iv-en, source/wikidata-asaf-khan-iv]}
   - {type: buried_in, target: place/lahore, sources: [source/wikipedia-asaf-khan-iv-en]}
