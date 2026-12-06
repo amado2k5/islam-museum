@@ -27,3 +27,5 @@ provenance:
   run: ocr-harvest-2026-11-04
 sources: [source/mm-ruh-wal-jasad-maarif-ed7, source/mm-ruh-wal-jasad-nahda-ed1]
 status: { review: published, completeness: 3, generated_by: "Claude Code (OCR-harvest worker G)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mm-ruh-wal-jasad-maarif-ed7] }

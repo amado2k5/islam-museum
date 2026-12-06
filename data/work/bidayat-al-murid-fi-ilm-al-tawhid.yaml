@@ -18,6 +18,7 @@ composed: { hijri: "1220-05-28", precision: day, status: historical, note: "Frid
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat al-Buhuth al-Islamiyya, year 57, book 4, ed. Muhammad Abd al-Dayim al-Jundi, first edition, Cairo 1447 AH / 2025 CE, 72 pp., legal deposit 2025/5007; edited from two al-Azhar Library manuscripts copied by Abd al-Karim Ahmad (Imran) al-Mallawi, MS A dated 3 Rabi' al-Akhir 1256 AH"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/bidayat-al-murid-azhar-2025] }
   - { type: mentions, target: concept/tawhid, sources: [source/bidayat-al-murid-azhar-2025] }
   - { type: mentions, target: concept/ilm-al-kalam, sources: [source/bidayat-al-murid-azhar-2025] }
   - { type: mentions, target: concept/ruyat-allah, sources: [source/bidayat-al-murid-azhar-2025] }

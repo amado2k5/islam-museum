@@ -21,6 +21,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/amali-ibn-al-shajari-tanahi-khanji-1992] }
   - { type: mentions, target: person/al-mutanabbi, sources: [source/amali-ibn-al-shajari-tanahi-khanji-1992], note: "ذكره في خمسة وثمانين موضعاً، وأفرد له المجلس الأخير، الدراسة ص 10" }
 provenance:
   layer: own-research

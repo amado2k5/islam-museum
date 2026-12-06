@@ -23,6 +23,7 @@ editions:
   - "The Clear Quran Series: many formats and versions, including The Clear Quran Series for Kids (2020) and The Clear Quran Series Dictionary (2021)"
   - "Default English translation on quran.com from 2020"
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/gloqur-clear-and-easy-translations] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-clear-and-easy-translations] }
 sources: [source/gloqur-clear-and-easy-translations, source/wikipedia-khattab-en]
 provenance:

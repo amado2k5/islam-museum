@@ -15,6 +15,7 @@ authors: [person/al-baydawi-abd-allah-ibn-umar]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/anwar-al-tanzil-fleischer-v1] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kashf-zunun-furqan] }
   - { type: about, target: question/is-the-basmala-a-verse-of-al-fatiha, sources: [source/anwar-al-tanzil-fleischer-v1] }
 wings: [words, ideas]
 themes: [scripture-and-its-sciences]

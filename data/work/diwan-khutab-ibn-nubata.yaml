@@ -21,6 +21,7 @@ themes: [worship-and-the-pillars, ethics-and-character]
 periods: [period/abbasid-fragmentation]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/diwan-khutab-ibn-nubata-beirut-1319] }
   - { type: mentions, target: person/sayf-al-dawla, sources: [source/diwan-khutab-ibn-nubata-beirut-1319] }
   - { type: mentions, target: place/aleppo, sources: [source/diwan-khutab-ibn-nubata-beirut-1319], note: "خطبة الجهاد عند فتح العدو حلب سنة 351هـ، ص 191" }
 provenance:

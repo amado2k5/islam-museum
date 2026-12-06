@@ -26,3 +26,5 @@ provenance:
 openiti_uri: "0538JarAllahZamakhshari.AsasBalagha"
 sources: [source/kashf-zunun-furqan, source/dia-esasul-belaga, source/arabica-arabic-dictionaries, source/wikipedia-asas-al-balagha-en, source/shamela-asas-al-balagha, source/openiti-corpus]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kashf-zunun-furqan] }

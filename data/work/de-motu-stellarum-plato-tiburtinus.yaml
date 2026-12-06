@@ -19,6 +19,7 @@ disciplines: [concept/astronomy]
 editions:
   - "Rudimenta astronomica Alfragrani. Item Albategnius astronomus peritissimus de motu stellarum ... cum demonstrationibus geometricis et additionibus Ioannis de Regiomonte, Norimbergae 1537 (Albategnius in 90 separately numbered folios; scan p. 59)."
 relations:
+  - { type: wrote_in, target: language/latin, sources: [source/nallino-albatenii-opus-astronomicum] }
   - { type: translation_of, target: work/al-zij-al-sabi, sources: [source/nallino-albatenii-opus-astronomicum] }
 sources: [source/nallino-albatenii-opus-astronomicum]
 provenance:

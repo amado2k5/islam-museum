@@ -23,6 +23,7 @@ themes: [prophets]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sira-nabawiyya-sallabi] }
   - { type: about, target: person/muhammad, sources: [source/sira-nabawiyya-sallabi] }
   - { type: mentions, target: work/fiqh-al-sira-al-buti, role: "يذكره المؤلف بين الدراسات السابقة المختصرة", sources: [source/sira-nabawiyya-sallabi] }
 provenance:

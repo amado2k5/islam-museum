@@ -22,6 +22,7 @@ themes: [prophets, ethics-and-character]
 periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/shamail-kushak-2012] }
   - { type: commentary_on, target: work/al-mawahib-al-laduniyya-ala-al-shamail, note: "the record's commentaries field names work/al-mawahib-al-laduniyya-ala-al-shamail", sources: [source/shamail-kushak-2012, source/shamail-bajuri-awwama-2001] }
   - { type: commentary_on, target: work/ashraf-al-wasail-ila-fahm-al-shamail, note: "the record's commentaries field names work/ashraf-al-wasail-ila-fahm-al-shamail", sources: [source/shamail-kushak-2012, source/shamail-bajuri-awwama-2001] }
   - { type: commentary_on, target: work/jam-wasail-shamail, note: "the record's commentaries field names work/jam-wasail-shamail", sources: [source/shamail-kushak-2012, source/shamail-bajuri-awwama-2001] }

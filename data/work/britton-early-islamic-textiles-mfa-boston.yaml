@@ -15,6 +15,7 @@ themes: [arts-of-the-book, dress]
 regions: [levant-iraq, egypt-nile, arabia, persia-central-asia]
 language: language/english
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/britton-early-islamic-textiles-mfa-boston-1938] }
   - { type: about, target: concept/tiraz, sources: [source/britton-early-islamic-textiles-mfa-boston-1938] }
 sources: [source/britton-early-islamic-textiles-mfa-boston-1938]
 provenance:

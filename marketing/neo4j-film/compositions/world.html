@@ -4,7 +4,7 @@
     #world-canvas { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
   </style>
   <div id="root" data-composition-id="world" data-width="1920" data-height="1080">
-    <canvas id="world-canvas" class="clip" data-start="0" data-duration="65.5" width="1920" height="1080" data-layout-ignore></canvas>
+    <canvas id="world-canvas" class="clip" data-start="0" data-duration="66" width="1920" height="1080" data-layout-ignore></canvas>
   </div>
   <script>
     (function () {
@@ -14,7 +14,7 @@
       // museum's own graph is shown from 18 s on, from its real pages. From 18 s this layer is only the ground, and
       // from 55.6 s it opens to ivory for the end card.
       // Its moments are in T, which scripts/retime.mjs writes from the recorded voice.
-      const T = /*T*/{"neo":2.52,"dim":5.02,"road":9.4,"pull":11.25,"drop":20,"end":55.75,"dur":65.5}/*T*/;
+      const T = /*T*/{"neo":2.52,"dim":5.02,"road":9.4,"pull":11.25,"drop":20.22,"end":55.97,"dur":66}/*T*/;
       const W = 1920, H = 1080;
       const cv = document.getElementById("world-canvas"), ctx = cv.getContext("2d");
       let seed = 1447;

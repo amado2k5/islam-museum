@@ -15,6 +15,7 @@ language: language/arabic
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, al-Silsila al-Ilmiyya, supervised by Muhyi al-Din Afifi Ahmad, Cairo, 106 pp., 20 cm, legal deposit 2017/27359; with an analytic study of the author by Muhammad Rajab al-Bayyumi and a foreword by the Academy's Secretary-General"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/buhuth-islamiyya-draz-azhar-2017] }
   - { type: mentions, target: person/muhammad-mustafa-al-maraghi, note: "Al-Bayyumi says Shaykh al-Azhar al-Maraghi delegated Draz to give al-Azhar's address at the Paris conference of religions in 1939 (pp. 18-19).", sources: [source/buhuth-islamiyya-draz-azhar-2017] }
   - { type: mentions, target: work/al-muwafaqat, note: "Draz supervised its printing with his father's commentary, in four parts (p. 18).", sources: [source/buhuth-islamiyya-draz-azhar-2017] }
   - { type: mentions, target: concept/riba, note: "Subject of the third paper (pp. 70-105).", sources: [source/buhuth-islamiyya-draz-azhar-2017] }

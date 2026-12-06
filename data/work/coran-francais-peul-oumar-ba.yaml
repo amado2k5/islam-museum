@@ -21,6 +21,7 @@ composed: { edtf: "1982", hijri: "1402", calendar: gregorian, precision: year, s
 editions:
   - "Le Coran: Français–Peul. Paris: L'Harmattan with A.C.C.T., 1982; typewritten typesetting; reprinted 2001"
 relations:
+  - { type: wrote_in, target: language/fula, sources: [source/gloqur-oumar-ba-fula] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-oumar-ba-fula] }
 sources: [source/gloqur-oumar-ba-fula]
 provenance:
