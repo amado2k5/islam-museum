@@ -36,6 +36,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md). He is also the third Imam of Twelver Shia; see perspectives." }
 relations:
+  - { type: participated_in, target: event/battle-of-karbala, note: "the event record's sides field lists this participant (event/battle-of-karbala)", sources: [source/umayyad-birth-to-fall-2006, source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/tarikh-khalifa-umari-1985, source/assabile-tareq-al-suwaidan] }
   - { type: buried_in, target: building/imam-husayn-shrine, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: born_in, target: place/medina, sources: [source/tdv-huseyin] }
   - { type: died_in, target: place/karbala, sources: [source/tdv-huseyin] }

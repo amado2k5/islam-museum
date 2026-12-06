@@ -64,6 +64,9 @@ provenance:
     source: Urdu label and concise summary restated from this existing Arabic/English museum record and its defined sources; no new facts or source-page research.
   oxford_captures: "t125/e1573: http://www.oxfordislamicstudies.com/article/opr/t125/e1573 ; https://web.archive.org/web/20161001114411/http://www.oxfordislamicstudies.com:80/article/opr/t125/e1573"
 relations:
+  - { type: participated_in, target: event/battle-of-kiratpur, note: "the event record's sides field lists this participant (event/battle-of-kiratpur)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-khyber-pass-1738, note: "the event record's sides field lists this participant (event/battle-of-khyber-pass-1738)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-kartarpur-1635, note: "the event record's sides field lists this participant (event/battle-of-kartarpur-1635)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-chappar-chiri-1710, note: "the event record's sides field lists this participant (event/battle-of-chappar-chiri-1710)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-amritsar-1634, note: "the event record's sides field lists this participant (event/battle-of-amritsar-1634)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - {type: ruled_over, target: place/amarkot, sources: [source/encyclopaedia-of-islam-2], note: 'Stated in the summary of place/amarkot: "became part of the Mughal empire in 999/1590"'}

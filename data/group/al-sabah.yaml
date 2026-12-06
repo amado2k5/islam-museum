@@ -20,6 +20,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/colonial-era]
+relations:
+  - { type: participated_in, target: event/battle-of-jahra-1920, note: "the event record's sides field lists this participant (event/battle-of-jahra-1920)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q291639

@@ -25,6 +25,7 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1170", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Afdal Confirmed on 13 November 2026 against Wikidata Q767220 (P569, a statement with a reference), item revision 2557034212.", sources: [source/wikidata] }
 died: { edtf: "1225", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Afdal Agrees with Wikidata Q767220 (P570, a statement without a reference), item revision 2557034212, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/battle-of-hattin-583, note: "the event record's sides field lists this participant (event/battle-of-hattin-583)", sources: [source/kamil-ibn-al-athir, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/battle-of-buzaa-615, note: "the event record's sides field names this commander (event/battle-of-buzaa-615)", sources: [source/mirat-al-zaman-risala-2013-v22] }
   - { type: participated_in, target: event/aziz-damascus-siege-590, note: "the event record's sides field names this commander (event/aziz-damascus-siege-590)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/afdal-damascus-596, note: "the event record's sides field names this commander (event/afdal-damascus-596)", sources: [source/kamil-ibn-al-athir] }

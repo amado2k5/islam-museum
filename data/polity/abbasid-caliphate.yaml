@@ -42,6 +42,7 @@ capitals:
 - place: place/baghdad
 - place: place/cairo
 relations:
+- { type: participated_in, target: event/battle-of-hama-903, note: "the event record's sides field lists this participant (event/battle-of-hama-903)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - { type: participated_in, target: event/battle-of-cilician-gates-807, note: "the event record's sides field lists this participant (event/battle-of-cilician-gates-807)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-chrysoboullon-883, note: "the event record's sides field lists this participant (event/battle-of-chrysoboullon-883)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-chonarion-860, note: "the event record's sides field lists this participant (event/battle-of-chonarion-860)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

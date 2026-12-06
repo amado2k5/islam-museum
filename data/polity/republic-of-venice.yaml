@@ -11,6 +11,9 @@ summary:
   tr: "Zaman zaman kuzeydoğu İtalya ve Balkanlar'ın bazı bölgelerini kontrol eden eski bir devlet (697–1797)."
   id: "Sebuah negara bekas (697–1797) yang kadang-kadang menguasai sebagian timur laut Italia dan Balkan."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-kalamata-1685, note: "the event record's sides field lists this participant (event/battle-of-kalamata-1685)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-gradac-1666, note: "the event record's sides field lists this participant (event/battle-of-gradac-1666)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/nomisma, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q4948", nomisma: "republic_of_venice" }
 provenance:

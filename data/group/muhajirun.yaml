@@ -20,6 +20,7 @@ story_roles:
   - { role: victim, start: { edtf: "0615~" }, end: { edtf: "0622" }, status: historical, note: "Driven out by the Meccan persecution; left property and kin behind.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { role: companion, start: { edtf: "0622" }, end: { edtf: "0632" }, status: tradition, note: "The tradition ranks the Muhajirun — above all the earliest — as the first layer of the companions.", sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/battle-of-khaybar, note: "the event record's sides field lists this participant (event/battle-of-khaybar)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1, source/assabile-abla-al-kahlawi, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/battle-of-badr, note: "the event record's sides field lists this participant (event/battle-of-badr)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-ishaq-guillaume, source/watt-1956-medina, source/lings-1983, source/muhammad-qaid-al-aala-azhar, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/sira-nabawiyya-sallabi, source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/mecca, end: { edtf: "0622" } }
   - { type: lived_in, target: place/medina, start: { edtf: "0622" } }

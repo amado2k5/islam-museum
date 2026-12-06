@@ -12,6 +12,7 @@ summary:
   id: "Entitas Yunani (1822–1833)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-kompoti-1822, note: "the event record's sides field lists this participant (event/battle-of-kompoti-1822)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-dervenakia-1822, note: "the event record's sides field lists this participant (event/battle-of-dervenakia-1822)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-arachova-1826, note: "the event record's sides field lists this participant (event/battle-of-arachova-1826)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-agios-vlasios-1823, note: "the event record's sides field lists this participant (event/battle-of-agios-vlasios-1823)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

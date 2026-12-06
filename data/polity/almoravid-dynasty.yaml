@@ -28,6 +28,7 @@ regions:
 start: { edtf: "1042~", hijri: "0435~", calendar: julian, precision: decade, status: tradition, derived: true, note: "خرج ابن ياسين بألف من الرجالات من الرباط نحو سنة 435هـ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 end: { edtf: "1147", hijri: "0541", calendar: julian, precision: year, status: historical, derived: true, note: "استولى عبد المؤمن والموحدون على المغرب وقتلوا إسحاق بن علي آخر ملوكهم سنة 541هـ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 relations:
+- { type: participated_in, target: event/battle-of-guadalquivir-1138, note: "the event record's sides field lists this participant (event/battle-of-guadalquivir-1138)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-fraga-1134, note: "the event record's sides field lists this participant (event/battle-of-fraga-1134)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
 - { type: participated_in, target: event/battle-of-badajoz-1134, note: "the event record's sides field lists this participant (event/battle-of-badajoz-1134)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-arnisol-1126, note: "the event record's sides field lists this participant (event/battle-of-arnisol-1126)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

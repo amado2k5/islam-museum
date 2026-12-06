@@ -21,6 +21,7 @@ provenance:
 born: { edtf: "1125~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Oxford Dictionary of the Middle Ages" }
 died: { edtf: "1187", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Oxford Dictionary of the Middle Ages" }
 relations:
+  - { type: participated_in, target: event/battle-of-hattin-583, note: "the event record's sides field lists this participant (event/battle-of-hattin-583)", sources: [source/kamil-ibn-al-athir, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2] }
   - { type: ruled_over, target: place/tayma, sources: [source/kamil-ibn-al-athir], confidence: low, note: "ar: 'البرنس أرناط صاحب الكرك، يصفه ابن الأثير بأنه كان من شياطين الفرنج ومردتهم وأشدهم عداوة للمسلمين؛ عزم سنة" }
   - { type: lived_in, target: place/al-karak, sources: [source/kamil-ibn-al-athir], confidence: low, note: "105}، وسنة ثمان وسبعين عمل أسطولاً بالكرك فُرّغ قطعاً وحُمل إلى بحر أيلة فجمعها وأقلع بها فرقتين، فحصرت إحداهم" }
   - { type: traveled_to, target: place/yemen, sources: [source/kamil-ibn-al-athir], confidence: low, note: "105}، وسنة ثمان وسبعين عمل أسطولاً بالكرك فُرّغ قطعاً وحُمل إلى بحر أيلة فجمعها وأقلع بها فرقتين، فحصرت إحداهم" }

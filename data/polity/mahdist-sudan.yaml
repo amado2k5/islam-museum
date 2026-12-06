@@ -12,6 +12,9 @@ summary:
   id: "Sebuah negara yang didirikan di Afrika pada tahun 1880-an."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-kassala-1894, note: "the event record's sides field lists this participant (event/battle-of-kassala-1894)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-gute-dili-1888, note: "the event record's sides field lists this participant (event/battle-of-gute-dili-1888)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-gallabat-1889, note: "the event record's sides field lists this participant (event/battle-of-gallabat-1889)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-abu-klea-1885, note: "the event record's sides field lists this participant (event/battle-of-abu-klea-1885)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/islamenc]
 external_ids: { wikidata: "Q3125368" }

@@ -12,6 +12,7 @@ summary:
   id: "Kepemilikan luar negeri Inggris dan kemudian Inggris (1607–1997)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-kano-1903, note: "the event record's sides field lists this participant (event/battle-of-kano-1903)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-burmi-1903, note: "the event record's sides field lists this participant (event/battle-of-burmi-1903)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-al-khader-1936, note: "the event record's sides field lists this participant (event/battle-of-al-khader-1936)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/anglo-turkish-war-1807, note: "the event record's sides field lists this participant (event/anglo-turkish-war-1807)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

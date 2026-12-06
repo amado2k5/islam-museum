@@ -12,6 +12,7 @@ summary:
   id: "Sebuah negara bekas (abad ke-16–18) di Asia Tengah berpusat di sekitar Bukhara."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-ghazdewan-1512, note: "the event record's sides field lists this participant (event/battle-of-ghazdewan-1512)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-balkh-1602, note: "the event record's sides field lists this participant (event/battle-of-balkh-1602)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/oxford-dictionary-of-islam]
 external_ids: { wikidata: "Q577668" }

@@ -26,6 +26,7 @@ regions:
 start: { edtf: "1235~", hijri: "0632~", calendar: julian, precision: year, status: tradition, derived: true, note: "غلب ماري جاطة على صوصو وملك جميع ما بأيديهم من ملك أهل غانة القديم؛ التاريخ تقريبي والتحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 end: { edtf: "1610~", calendar: julian, precision: year, status: debated, note: "لم يضبط ابن خلدون نهاية الملك؛ تداعى في القرن الحادي عشر الهجري أمام أهل كوكو ⁦(غاو)⁩.", sources: [source/tarikh-ibn-khaldun-ibar] }
 relations:
+- { type: participated_in, target: event/battle-of-jenne-1599, note: "the event record's sides field lists this participant (event/battle-of-jenne-1599)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
 - type: successor_of
   target: polity/ghana-empire
   sources:

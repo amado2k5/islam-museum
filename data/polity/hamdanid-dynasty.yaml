@@ -21,6 +21,7 @@ wings: []
 periods: [period/abbasid-fragmentation, period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 relations:
+- { type: participated_in, target: event/battle-of-hadath-954, note: "the event record's sides field lists this participant (event/battle-of-hadath-954)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-charpete-938, note: "the event record's sides field lists this participant (event/battle-of-charpete-938)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-baghdad-946, note: "the event record's sides field lists this participant (event/battle-of-baghdad-946)", sources: [source/tajarib-al-umam-surush-v6, source/muntazam-ibn-al-jawzi] }
 - { type: participated_in, target: event/battle-of-andrassos-960, note: "the event record's sides field lists this participant (event/battle-of-andrassos-960)", sources: [source/tarikh-al-tabari, source/wikidata] }
