@@ -38,6 +38,7 @@ died:
   note: "He died in his sleep of a heart attack at Shubra Palace in Taif on 9 November 1953 (English article; Wikidata place Taif, Q182640), and was buried in Al Oud cemetery at Riyadh next to his sister Noura (English article). The Arabic article pairs the date with 2 Rabi' al-Awwal 1373 AH, which agrees with tabular conversion, so the Hijri year (1373) is recorded as derived from the same date."
   sources: [source/wikipedia-ibn-saud-en, source/wikipedia-ibn-saud-ar, source/wikidata-ibn-saud]
 relations:
+  - { type: patron_of, target: building/sabils-of-king-abd-al-aziz-mecca-jeddah, note: "the building record's patron field names this record (building/sabils-of-king-abd-al-aziz-mecca-jeddah)", sources: [source/haddad-asbila-makka-madina-2004] }
   - { type: born_in, target: place/riyadh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ibn-saud] }
   - { type: died_in, target: place/taif, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ibn-saud] }
   - { type: buried_in, target: place/al-oud-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ibn-saud] }

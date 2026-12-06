@@ -21,6 +21,7 @@ external_ids:
   nomisma: "mehmed_(muhammad)_ali"
   viaf: "29512610"
 relations:
+  - { type: patron_of, target: building/mosque-of-muhammad-ali-cairo, note: "the building record's patron field names this record (building/mosque-of-muhammad-ali-cairo)", sources: [source/yeomans-islamic-cairo-2006] }
   - { type: born_in, target: place/kavala, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q187352)" }
   - { type: died_in, target: place/alexandria, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q87)" }
   - { type: buried_in, target: place/muhammad-ali-mosque, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q652046)" }

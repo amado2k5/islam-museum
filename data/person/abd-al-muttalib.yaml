@@ -37,6 +37,8 @@ story_roles:
 faith:
   - { value: other, basis: debated, note: "Most sources place him in Mecca's polytheist milieu; some reports in tradition call him a hanif who rejected idols. Recorded as debated.", sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca] }
 relations:
+  - { type: participated_in, target: event/death-of-abd-al-muttalib, note: "the event record's participants field names this record (event/death-of-abd-al-muttalib); role: المتوفى", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/talqih-fuhum-ahl-al-athr] }
+  - { type: participated_in, target: event/death-of-abdullah-ibn-abd-al-muttalib, note: "the event record's participants field names this record (event/death-of-abdullah-ibn-abd-al-muttalib); role: الأب الذي أرسله", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/fiqh-al-sira-al-ghazali, source/rahma-lil-alamin, source/tabaqat-ibn-sad, source/mukhtasar-sirat-al-rasul-al-najdi, source/talqih-fuhum-ahl-al-athr, source/sahih-muslim] }
   - { type: participated_in, target: event/recovery-of-abd-al-muttalib-rights }
   - { type: participated_in, target: event/vow-and-lot-of-abd-al-muttalib }
   - { type: participated_in, target: event/redigging-of-zamzam }

@@ -31,6 +31,9 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md). She predates the Sunni-Shia division." }
 relations:
+  - { type: participated_in, target: event/prophet-aisha-race-outbound, note: "the event record's participants field names this record (event/prophet-aisha-race-outbound); role: the winner", sources: [source/sunan-abi-dawud, source/musnad-ahmad] }
+  - { type: participated_in, target: event/habasha-spear-play-mosque, note: "the event record's participants field names this record (event/habasha-spear-play-mosque); role: the watcher and narrator", sources: [source/sahih-al-bukhari, source/sahih-muslim] }
+  - { type: participated_in, target: event/prophet-aisha-race-return, note: "the event record's participants field names this record (event/prophet-aisha-race-return); role: raced him", sources: [source/sunan-abi-dawud, source/musnad-ahmad] }
   - { type: participated_in, target: event/sariyya-of-uyayna-to-banu-tamim, role: "طلبت رقبة من ولد إسماعيل فأعطاها النبي من سبي بني العنبر", sources: [source/ibn-hisham-saqqa] }
   - { type: born_in, target: place/mecca, sources: [source/tdv-aise] }
   - { type: died_in, target: place/medina, sources: [source/tdv-aise] }

@@ -39,6 +39,8 @@ themes:
 regions:
 - south-asia
 relations:
+- { type: patron_of, target: building/agra-fort, note: "the building record's patron field names this record (building/agra-fort)", sources: [source/brookes-gardens-of-paradise-1987] }
+- { type: patron_of, target: building/tomb-of-akbar-sikandra, note: "the building record's patron field names this record (building/tomb-of-akbar-sikandra)", sources: [source/brookes-gardens-of-paradise-1987] }
 - { type: born_in, target: place/umarkot-fort, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 - { type: died_in, target: place/fatehpur-sikri, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 - { type: buried_in, target: place/akbar-s-tomb, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

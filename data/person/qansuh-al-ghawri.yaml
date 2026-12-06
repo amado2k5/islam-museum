@@ -14,6 +14,9 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 died: { hijri: "0922-07-15", edtf: "1516-08-24~", calendar: julian, precision: day, status: tradition, derived: true, note: "قتل بمرج دابق 15 رجب 922؛ التحويل مشتق {cite:shadharat-dhahab p. 531}." }
 relations:
+  - { type: patron_of, target: building/mausoleum-sabil-kuttab-al-ghouri, note: "the building record's patron field names this record (building/mausoleum-sabil-kuttab-al-ghouri)", sources: [source/tarikh-islam-hasan-ibrahim, source/yeomans-islamic-cairo-2006] }
+  - { type: patron_of, target: building/wakala-of-al-ghuri, note: "the building record's patron field names this record (building/wakala-of-al-ghuri)", sources: [source/yeomans-islamic-cairo-2006] }
+  - { type: patron_of, target: building/madrasa-of-sultan-al-ghuri, note: "the building record's patron field names this record (building/madrasa-of-sultan-al-ghuri)", sources: [source/yeomans-islamic-cairo-2006] }
   - { type: ruler_of, target: place/cairo, note: "سلطان مصر والشام" }
   - { type: participated_in, target: event/ghuri-accession-906, role: "السلطان الجديد", sources: [source/shadharat-dhahab, source/dawlat-uthmaniyya-salabi] }
   - { type: built, target: building/madrasa-of-sultan-al-ghuri, sources: [source/yeomans-islamic-cairo-2006] }
