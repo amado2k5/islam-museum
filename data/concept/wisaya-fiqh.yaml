@@ -25,6 +25,9 @@ periods:
 - period/prophetic-era
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/al-wasiyya, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الوصية» — ص 17216", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/wakala-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الوكالة» — ص 17216", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وِصاية»، ص 17216-17237 من المسح ⁦(صفحات المسح لا المطبوع)⁩"

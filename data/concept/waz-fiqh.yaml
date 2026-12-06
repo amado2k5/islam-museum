@@ -24,6 +24,8 @@ periods:
 - period/prophetic-era
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/nasiha, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «النصيحة» — ص 17551", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وَعْظ»، ص 17551-17555 من المسح ⁦(صفحات المسح لا المطبوع)⁩"

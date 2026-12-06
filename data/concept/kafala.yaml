@@ -23,6 +23,9 @@ themes:
 - trade-and-finance
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/ibra, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الإبراء» — ص 13305", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/hawala-debt-transfer, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الحوالة» — ص 13305", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كفالة»، ص 13304-13337 من المسح"

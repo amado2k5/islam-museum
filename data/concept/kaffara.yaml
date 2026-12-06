@@ -23,6 +23,10 @@ themes:
 - family-marriage-kinship
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/istighfar, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الاستغفار» — ص 13409", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/tawba, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «التوبة» — ص 13409", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/uquba, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «العقوبة» — ص 13409", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كفارة»، ص 13409-13477 من المسح ⁦(مكتمل)⁩"
