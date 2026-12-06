@@ -26,6 +26,7 @@ wings: [people]
 periods: [period/abbasid-fragmentation]
 regions: [arabia]
 relations:
+- { type: participated_in, target: event/battle-of-al-rahba-288, note: "the event record's sides field names this commander (event/battle-of-al-rahba-288)", sources: [source/sira-hadi-ila-al-haqq] }
 - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/tarikh-ibn-khaldun-ibar, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/sira-hadi-ila-al-haqq], confidence: low }
 - { type: "founder_of", target: "polity/rassid-dynasty", note: "أول الداعين بصعدة للإمامة الزيدية", sources: [source/tarikh-ibn-khaldun-ibar] }
 - { type: "member_of", target: "group/zaydiyya", note: "إمام الزيدية بصعدة", sources: [source/tarikh-ibn-khaldun-ibar] }

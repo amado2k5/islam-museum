@@ -42,6 +42,8 @@ capitals:
 - place: place/baghdad
 - place: place/cairo
 relations:
+- { type: participated_in, target: event/battle-of-baghdad-932, note: "the event record's sides field lists this participant (event/battle-of-baghdad-932)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-al-mubarakah-1123, note: "the event record's sides field lists this participant (event/battle-of-al-mubarakah-1123)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: successor_of
   target: polity/umayyad-caliphate
   sources:

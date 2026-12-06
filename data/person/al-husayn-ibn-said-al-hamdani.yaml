@@ -24,4 +24,5 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: participated_in, target: event/battle-of-baghdad-946, note: "the event record's sides field names this commander (event/battle-of-baghdad-946)", sources: [source/tajarib-al-umam-surush-v6, source/muntazam-ibn-al-jawzi] }
   - { type: ruler_of, target: place/aleppo, note: "From text: ولي حلب من بني حمدان تسامها ف", sources: [source/wafayat-ayan], confidence: low }

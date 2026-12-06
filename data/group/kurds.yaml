@@ -17,6 +17,8 @@ provenance:
   source: "مروج الذهب للمسعودي ⁦(ط الدار الإفريقية/الشركة العالمية)⁩ ج1 ص 439–440"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-muruj-dhahab-batch-12
+relations:
+  - { type: participated_in, target: event/battle-of-aqra-dagh-1920, note: "the event record's sides field lists this participant (event/battle-of-aqra-dagh-1920)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/muruj-al-dhahab]
 external_ids: { wikidata: "Q12223" }
 importance: 2

@@ -42,6 +42,8 @@ end:
 capitals:
 - place: place/cairo
 relations:
+- { type: participated_in, target: event/battle-of-apamea-998, note: "the event record's sides field lists this participant (event/battle-of-apamea-998)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
+- { type: participated_in, target: event/battle-of-alexandretta-971, note: "the event record's sides field lists this participant (event/battle-of-alexandretta-971)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - type: successor_of
   target: polity/abbasid-caliphate
   sources:

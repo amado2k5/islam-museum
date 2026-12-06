@@ -34,6 +34,7 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: participated_in, target: event/battle-of-barcelona-935, note: "the event record's sides field lists this participant (event/battle-of-barcelona-935)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/umayyads-of-cordoba, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
   - { type: ruler_of, target: place/al-andalus, note: "From text: صاحب الأندلس", sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/nafh-tib-maqqari, source/shadharat-dhahab], confidence: low }
 story_roles:

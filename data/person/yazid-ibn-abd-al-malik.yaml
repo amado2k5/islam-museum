@@ -31,6 +31,7 @@ wings: [people]
 periods: [period/umayyad]
 regions: [levant-iraq]
 relations:
+  - { type: participated_in, target: event/battle-of-balanjar-723, note: "the event record's sides field lists this participant (event/battle-of-balanjar-723)", sources: [source/tarikh-al-tabari] }
   - { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: child_of, target: person/abd-al-malik-ibn-marwan, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/umar-ibn-abd-al-aziz, sources: [source/tarikh-khulafa-minhaj-1434] }

@@ -40,6 +40,8 @@ end:
   - source/wikidata
 external_ids:
   wikidata: Q63134381
+relations:
+  - { type: participated_in, target: event/battle-of-bolnisi-1228, note: "the event record's sides field lists this participant (event/battle-of-bolnisi-1228)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 sources:
 - source/wikidata
 - source/encyclopaedia-of-islam-2

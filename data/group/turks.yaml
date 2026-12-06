@@ -20,6 +20,8 @@ summary:
   id: "Bangsa Turki, penduduk Asia Tengah, yang etnisitas, raja, dan wilayahnya menjadi subjek bab-bab dalam kitab *Padang Rumput Emas* karya al-Mas'udi. Ini adalah entri pendahuluan dari referensi terbuka (Wikidata) dan belum ditinjau di halaman sumber."
 wings: [people]
 regions: [persia-central-asia, china-east-asia]
+relations:
+  - { type: participated_in, target: event/battle-of-baghdad-946, note: "the event record's sides field lists this participant (event/battle-of-baghdad-946)", sources: [source/tajarib-al-umam-surush-v6, source/muntazam-ibn-al-jawzi] }
 sources: [source/muruj-al-dhahab]
 external_ids:
   wikidata: Q83328

@@ -42,6 +42,8 @@ end:
 external_ids:
   nomisma: "almohads"
   wikidata: Q199688
+relations:
+  - { type: participated_in, target: event/battle-of-alcacer-do-sal-1161, note: "the event record's sides field lists this participant (event/battle-of-alcacer-do-sal-1161)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/wikidata
 - source/nomisma

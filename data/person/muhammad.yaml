@@ -33,6 +33,7 @@ sensitivity: figurative-prophet
 story_roles:
   - { role: prophet-figure, start: { edtf: "0610~", calendar: julian, precision: year }, status: tradition, sources: [source/ibn-ishaq-guillaume] }
 relations:
+  - { type: participated_in, target: event/battle-of-badr, note: "the event record's sides field names this commander (event/battle-of-badr)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-ishaq-guillaume, source/watt-1956-medina, source/lings-1983, source/muhammad-qaid-al-aala-azhar, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/sira-nabawiyya-sallabi, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/prophet-aisha-race-outbound, note: "the event record's participants field names this record (event/prophet-aisha-race-outbound); role: raced her", sources: [source/sunan-abi-dawud, source/musnad-ahmad] }
   - { type: participated_in, target: event/prophet-rukana-wrestling, note: "the event record's participants field names this record (event/prophet-rukana-wrestling); role: the winner", sources: [source/sira-ibn-ishaq-zakkar, source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/habasha-spear-play-mosque, note: "the event record's participants field names this record (event/habasha-spear-play-mosque); role: allowed the play", sources: [source/sahih-al-bukhari, source/sahih-muslim] }

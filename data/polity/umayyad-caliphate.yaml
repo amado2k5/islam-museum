@@ -41,6 +41,7 @@ end:
 capitals:
 - place: place/damascus
 relations:
+- { type: participated_in, target: event/battle-of-al-qarn-742, note: "the event record's sides field lists this participant (event/battle-of-al-qarn-742)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - { type: participated_in, target: event/arab-siege-of-constantinople-667, note: "the event record's sides field lists this participant (event/arab-siege-of-constantinople-667)", sources: [source/umayyad-birth-to-fall-2006, source/stoddard-arslan-hadir-1923, source/encyclopaedia-of-islam-2] }
 - type: successor_of
   target: polity/rashidun-caliphate

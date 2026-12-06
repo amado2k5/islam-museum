@@ -43,6 +43,7 @@ occupations:
     sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
 died: { edtf: "1639-01-20", hijri: "1048-09-15", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q174798 (P570, a statement with a reference: P248=Q36578), item revision 2576027247, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
+- { type: participated_in, target: event/battle-of-anjar-1623, note: "the event record's sides field lists this participant (event/battle-of-anjar-1623)", sources: [source/dawlat-uthmaniyya-salabi] }
 - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
 - { type: successor_of, target: person/ahmad-i-uthmani, sources: [source/sicill-i-osmani] }
 - type: born_in

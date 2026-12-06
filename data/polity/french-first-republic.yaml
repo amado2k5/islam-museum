@@ -11,6 +11,8 @@ summary:
   tr: "Cumhuriyet Fransa'yı yönetti (1792–1804)."
   id: "Republik memerintah Prancis (1792–1804)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-al-khankah-1801, note: "the event record's sides field lists this participant (event/battle-of-al-khankah-1801)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q58296" }
 provenance:

@@ -21,6 +21,8 @@ wings: []
 periods: [period/buyid-seljuk-fatimid-era, period/crusades-ayyubid-mamluk]
 regions: [maghreb, egypt-nile]
 external_ids: { wikidata: "Q790108" }
+relations:
+  - { type: participated_in, target: event/battle-of-al-musalla, note: "the event record's sides field lists this participant (event/battle-of-al-musalla)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/tarikh-ibn-khaldun-ibar
 provenance:

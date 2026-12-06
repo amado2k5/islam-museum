@@ -18,6 +18,8 @@ regions:
 - arabia
 external_ids:
   wikidata: Q146871
+relations:
+  - { type: participated_in, target: event/battle-of-al-mawiyya, note: "the event record's sides field lists this participant (event/battle-of-al-mawiyya)", sources: [source/tarikh-islam-hasan-ibrahim] }
 sources:
 - source/bosworth-new-islamic-dynasties-1996
 provenance:

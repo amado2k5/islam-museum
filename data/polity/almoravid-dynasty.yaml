@@ -28,6 +28,10 @@ regions:
 start: { edtf: "1042~", hijri: "0435~", calendar: julian, precision: decade, status: tradition, derived: true, note: "خرج ابن ياسين بألف من الرجالات من الرباط نحو سنة 435هـ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 end: { edtf: "1147", hijri: "0541", calendar: julian, precision: year, status: historical, derived: true, note: "استولى عبد المؤمن والموحدون على المغرب وقتلوا إسحاق بن علي آخر ملوكهم سنة 541هـ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 relations:
+- { type: participated_in, target: event/battle-of-badajoz-1134, note: "the event record's sides field lists this participant (event/battle-of-badajoz-1134)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-arnisol-1126, note: "the event record's sides field lists this participant (event/battle-of-arnisol-1126)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-almosala-1145, note: "the event record's sides field lists this participant (event/battle-of-almosala-1145)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-alamin-1131, note: "the event record's sides field lists this participant (event/battle-of-alamin-1131)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/almoravid-ghanaian-war-1054, note: "the event record's sides field lists this participant (event/almoravid-ghanaian-war-1054)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: successor_of
   target: polity/ghana-empire

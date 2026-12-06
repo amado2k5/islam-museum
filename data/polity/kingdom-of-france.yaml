@@ -11,6 +11,9 @@ summary:
   tr: "Fransa'yı yöneten bir monarşi (1792–987, ardından 1814–1848)."
   id: "Monarki yang memerintah Prancis (1792–987, kemudian 1814–1848)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-besalu-1285, note: "the event record's sides field lists this participant (event/battle-of-besalu-1285)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-beirut-1520, note: "the event record's sides field lists this participant (event/battle-of-beirut-1520)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/nomisma]
 external_ids: { wikidata: "Q70972", nomisma: "kingdom_of_france" }
 provenance:

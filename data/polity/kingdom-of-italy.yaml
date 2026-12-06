@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan di Eropa Selatan (1861–1946)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-bir-tabraz-1911, note: "the event record's sides field lists this participant (event/battle-of-bir-tabraz-1911)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-al-asabaa-1913, note: "the event record's sides field lists this participant (event/battle-of-al-asabaa-1913)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q172579" }

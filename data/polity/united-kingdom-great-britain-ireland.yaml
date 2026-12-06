@@ -12,6 +12,8 @@ summary:
   id: "Sebuah negara berdaulat (1801–1922) yang berasal dari Persatuan Britania Raya dan Irlandia."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-arara-1918, note: "the event record's sides field lists this participant (event/battle-of-arara-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-alma-1854, note: "the event record's sides field lists this participant (event/battle-of-alma-1854)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-abukir-1801, note: "the event record's sides field lists this participant (event/battle-of-abukir-1801)", sources: [source/al-aalam, source/wikidata] }
   - { type: participated_in, target: event/battle-of-abu-tellul-1918, note: "the event record's sides field lists this participant (event/battle-of-abu-tellul-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-abu-klea-1885, note: "the event record's sides field lists this participant (event/battle-of-abu-klea-1885)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

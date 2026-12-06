@@ -15,6 +15,8 @@ wings: []
 periods: [period/abbasid-fragmentation, period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 external_ids: { wikidata: "Q3303168" }
+relations:
+  - { type: participated_in, target: event/battle-of-al-mubarakah-1123, note: "the event record's sides field lists this participant (event/battle-of-al-mubarakah-1123)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/muntazam-ibn-al-jawzi, source/encyclopaedia-of-islam-2]
 provenance:
   layer: own-research
