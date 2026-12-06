@@ -22,6 +22,7 @@ structure: "Vol. 1 (pp. 5-306): the mustering of the troops and Abu Bakr's charg
 editions:
   - "Beirut, Dar al-Kutub al-Ilmiyya (Muhammad Ali Baydun), 1st ed. 1417/1997, 2 vols, established and corrected by Abd al-Latif Abd al-Rahman (source/futuh-al-sham-ilmiyya-1997-v1, source/futuh-al-sham-ilmiyya-1997-v2)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/futuh-al-sham-ilmiyya-1997-v1] }
   - { type: about, target: event/conquest-of-jerusalem, sources: [source/futuh-al-sham-ilmiyya-1997-v1] }
   - { type: about, target: event/conquest-of-al-bahnasa, sources: [source/futuh-al-sham-ilmiyya-1997-v2] }
   - { type: about, target: person/khawla-bint-al-azwar, sources: [source/futuh-al-sham-ilmiyya-1997-v1] }

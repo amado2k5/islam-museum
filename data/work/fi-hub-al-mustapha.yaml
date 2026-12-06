@@ -34,6 +34,7 @@ composed:
   note: "The Arabic Wikipedia article says the programme was broadcast during Ramadan 1428 AH on the al-Risala channel; the Gregorian range is the derived conversion of that month. The Assabile episode pages give no recording dates."
   sources: [source/wikipedia-abla-al-kahlawi-ar]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-abla-al-kahlawi] }
   - { type: about, target: concept/hubb-allah, sources: [source/assabile-abla-al-kahlawi] }
   - { type: about, target: person/amina-bint-wahb, sources: [source/assabile-abla-al-kahlawi] }
   - { type: about, target: person/thuwayba, sources: [source/assabile-abla-al-kahlawi] }

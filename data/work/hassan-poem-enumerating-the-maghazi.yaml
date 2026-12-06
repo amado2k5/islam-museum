@@ -20,6 +20,7 @@ themes: [literature, battles]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: group/ansar, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/battle-of-badr, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/battle-of-uhud, sources: [source/ibn-hisham-saqqa] }

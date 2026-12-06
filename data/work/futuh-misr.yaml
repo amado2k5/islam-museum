@@ -24,3 +24,5 @@ provenance: { layer: own-research, source: "Futuh Misr, ed. Abd al-Mun'im Amir (
 openiti_uri: "0257IbnCabdHakam.FutuhMisr"
 sources: [source/futuh-misr-amir-1999, source/openiti-corpus]
 status: { review: published, completeness: 2, generated_by: "Claude Opus 5.5 from Apple Vision OCR" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/futuh-misr-amir-1999] }
