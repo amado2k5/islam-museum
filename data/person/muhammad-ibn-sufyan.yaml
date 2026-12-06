@@ -1,0 +1,10 @@
+id: person/muhammad-ibn-sufyan
+class: person
+label: { ar: "محمد بن سفيان" }
+summary:
+  ar: "محمد بن سفيان القيرواني، أبو عبد الله، كان مقرئًا من أهل القيروان. حج وتوفي في المدينة ودفن بالبقيع، وله كتاب بعنوان الهادي في القراءات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-54" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/mdina, note: "شاهد المصدر: حج، وتوفي بالمدينة، — vol. 6 p. 146", sources: [source/al-aalam] }

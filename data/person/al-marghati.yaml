@@ -1,0 +1,11 @@
+id: person/al-marghati
+class: person
+label: { ar: "المرغتي" }
+summary:
+  ar: "كان المرغتي ميقاتياً من فضلاء المغرب، من أهل قرية مرغت من قرى السوس، سكن مراكش وتوفي بها. عني بالأدب والإنشاء واستكتبه بعض أمراء الدولة السعدية، ثم ترك العلاج وانقطع للعبادة والتأليف، وله رجز في التوقيت اسمه المقنع وشرح على رجز ابن سعيد العباسي اسمه المفيد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-53" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/marrakesh, note: "شاهد المصدر: سكن مراكش وتوفي بها — vol. 6 p. 139", sources: [source/al-aalam] }
+  - { type: died_in, target: place/marrakesh, note: "شاهد المصدر: سكن مراكش وتوفي بها — vol. 6 p. 139", sources: [source/al-aalam] }

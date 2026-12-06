@@ -20,6 +20,7 @@ periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
 tags: [qiraat-browser, qiraat-works, qiraat-readers, qiraat-readings, tajwid-browser, tajwid-mutun, tajwid-qurra]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: about, target: concept/qiraat, sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: mentions, target: person/abu-amr-al-dani, sources: [source/nashr-dahman-damascus-1345-v1] }
 sources: [source/nashr-dahman-damascus-1345-v1, source/itqan-suyuti]

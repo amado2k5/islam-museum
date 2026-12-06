@@ -19,6 +19,7 @@ themes: [literature, converts-and-leavers]
 periods: [period/prophetic-era]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/martyrdom-of-farwa-al-judhami, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: place/afra, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 p. 238", generated_by: "Claude Code", model: "claude-fable-5-1", run: "ibn-hisham-batch-9b" }

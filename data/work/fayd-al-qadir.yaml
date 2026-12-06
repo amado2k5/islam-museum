@@ -26,6 +26,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/gunpowder-empires]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: commentary_on, target: work/al-jami-al-saghir-suyuti, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
 provenance:
   layer: own-research

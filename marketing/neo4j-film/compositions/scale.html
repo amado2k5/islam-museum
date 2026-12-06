@@ -22,19 +22,19 @@
       <div id="sc-a2" class="abs">of Islamic history</div>
       <div id="sc-a3" class="abs">in one graph.</div>
     </div>
-    <!-- 13.7 s: "Ninety-three thousand nodes. A hundred and thirty thousand relationships." -->
-    <div id="sc-b" class="clip" data-start="3.94" data-duration="5.01">
-      <div id="sc-b1" class="abs">93,517</div>
+    <!-- 13.7 s: "Ninety-five thousand nodes. A hundred and thirty-one thousand relationships." -->
+    <div id="sc-b" class="clip" data-start="3.94" data-duration="5.23">
+      <div id="sc-b1" class="abs">95,118</div>
       <div id="sc-b2" class="abs gold">nodes</div>
-      <div id="sc-b3" class="abs">130,565</div>
+      <div id="sc-b3" class="abs">131,759</div>
       <div id="sc-b4" class="abs gold">relationships</div>
-      <div id="sc-b5" class="abs">Read from the graph's own health report, 4 December 2026.</div>
+      <div id="sc-b5" class="abs">Read from the graph's own health report, 6 December 2026.</div>
     </div>
   </div>
   <script>
     (function () {
       // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
-      const T = /*T*/{"a1":0.74,"a2":1.8,"a3":2.73,"b0":3.94,"n1":4.13,"n1d":1.24,"n1l":5.47,"n2":6.09,"n2d":1.19,"n2l":7.38,"dur":8.95}/*T*/;
+      const T = /*T*/{"a1":0.74,"a2":1.8,"a3":2.73,"b0":3.94,"n1":4.13,"n1d":1.31,"n1l":5.54,"n2":6.11,"n2d":1.29,"n2l":7.5,"dur":9.17}/*T*/;
       const tl = gsap.timeline({ paused: true });
       const num = (n) => Math.round(n).toLocaleString("en-US");
       const punch = (id, t, from = 1.5) => tl.fromTo(id, { scale: from, opacity: 0, filter: "blur(12px)", transformOrigin: "0% 60%" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "expo.out" }, t);
@@ -43,8 +43,8 @@
       punch("#sc-a1", T.a1); wipe("#sc-a2", T.a2, 0.4); wipe("#sc-a3", T.a3, 0.4);
       // the counts run up while their number is said and stop on the true figure
       const count = (id, to, t, d) => { const el = document.getElementById(id), o = { v: 0 }; tl.fromTo(o, { v: 0 }, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = num(o.v); } }, t); tl.fromTo("#" + id, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, t); };
-      count("sc-b1", 93517, T.n1, T.n1d); punch("#sc-b2", T.n1l, 1.4);
-      count("sc-b3", 130565, T.n2, T.n2d); punch("#sc-b4", T.n2l, 1.4);
+      count("sc-b1", 95118, T.n1, T.n1d); punch("#sc-b2", T.n1l, 1.4);
+      count("sc-b3", 131759, T.n2, T.n2d); punch("#sc-b4", T.n2l, 1.4);
       show("#sc-b5", T.n1l + 0.15);
       window.__timelines = window.__timelines || {};
       window.__timelines["scale"] = tl;

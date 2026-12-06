@@ -26,3 +26,5 @@ provenance:
 openiti_uri: "0902Sakhawi.FathMughith"
 sources: [source/shadharat-dhahab, source/openiti-corpus]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/shadharat-dhahab] }

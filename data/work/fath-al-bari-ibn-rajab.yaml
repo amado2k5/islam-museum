@@ -18,6 +18,7 @@ wings: []
 themes: [scripture-and-its-sciences]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/fath-al-bari-ibn-rajab-1417] }
   - { type: commentary_on, target: work/sahih-al-bukhari, sources: [source/fath-al-bari-ibn-rajab-1417] }
 openiti_uri: "0795IbnRajabHanbali.FathBariFiSharhSahihBukhari"
 sources: [source/fath-al-bari-ibn-rajab-1417, source/fath-al-bari-ibn-rajab-1417-vol3, source/fath-al-bari-ibn-rajab-1413-vol10-index, source/openiti-corpus]
