@@ -15,6 +15,8 @@ authors: [person/ibn-sida]
 language: language/arabic
 tags: [maajim-browser, maajim-thematic, arabiyya-browser, arabiyya-books]
 wings: [words]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/dia-el-muhassas, source/arabica-arabic-dictionaries, source/wikipedia-al-mukhassas-en] }
 sources: [source/dia-el-muhassas, source/arabica-arabic-dictionaries, source/wikipedia-al-mukhassas-en]
 provenance:
   layer: own-research

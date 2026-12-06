@@ -196,3 +196,5 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **5 Dec 2026, packet `deepseek-rel-work-5` (25 authored edges).** Graph form of `authors` entity references already on the work records; cited to those works' sources; check_relations passes.
 - **5 Dec 2026, packet `deepseek-rel-work-6` (25 authored edges).** Graph form of `authors` entity references already on the work records; cited to those works' sources; check_relations passes.
 - **5 Dec 2026, packet `deepseek-rel-work-7` (9 authored edges).** Graph form of `authors` entity references already on the work records; cited to those works' sources; check_relations passes.
+**5 Dec 2026, packet `deepseek-rel-work-8` (25 works, 25 wrote_in edges, landed via PR on its own after the train left it out).** The graph form of each record's `language:` entity reference; one pre-existing ellipsis in ahsan-al-taqasim's composed note reworded to remove it (data note, no fact changed).
+**5 Dec 2026, packet `deepseek-rel-work-9` (25 works, 25 wrote_in edges).** Same basis; every target language record and every source resolves. check:packet 0 errors on both.

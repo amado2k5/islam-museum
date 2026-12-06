@@ -16,6 +16,8 @@ genre: [adab]
 wings: []
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/kashf-zunun-furqan] }
 provenance:
   layer: own-research
   source: "كشف الظنون عن أسامي الكتب والفنون ⁦(ط. الفرقان 2004)⁩ ج1"

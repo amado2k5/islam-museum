@@ -17,6 +17,8 @@ language: language/arabic
 composed: { edtf: "1985", hijri: "1405", calendar: gregorian, precision: year, status: historical, derived: true }
 editions:
   - "Cairo: Dar al-Salam, 1405/1985, 11 vols (first edition)"
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/shamela-al-asas-fi-al-tafsir] }
 sources: [source/shamela-al-asas-fi-al-tafsir]
 provenance:
   layer: own-research

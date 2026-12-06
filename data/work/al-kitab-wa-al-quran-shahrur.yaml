@@ -17,6 +17,8 @@ language: language/arabic
 composed: { edtf: "1990", calendar: gregorian, precision: year, status: historical }
 editions:
   - "1990"
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/wikipedia-muhammad-shahrur-ar, source/archive-org-al-kitab-wa-al-quran-shahrur] }
 sources: [source/wikipedia-muhammad-shahrur-ar, source/archive-org-al-kitab-wa-al-quran-shahrur]
 provenance:
   layer: own-research
