@@ -28,6 +28,7 @@ story_roles:
 faith:
   - { value: arabian-polytheism, basis: documented, sources: [source/watt-1953-mecca] }
 relations:
+  - { type: participated_in, target: event/badr-duel, note: "the event record's sides field lists this participant (event/badr-duel)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mishkat-al-masabih, source/muhammad-qaid-al-aala-azhar, source/sallabi-ali-vol1] }
   - { type: born_in, target: place/mecca }
   - { type: died_in, target: place/badr, sources: [source/tdv-utbe-b-rebia] }
   - { type: member_of, target: group/banu-abd-shams }

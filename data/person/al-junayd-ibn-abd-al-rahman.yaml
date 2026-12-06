@@ -19,5 +19,6 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "734", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh 7/92; d. 116 AH)" }
 relations:
+  - { type: participated_in, target: event/al-junayd-turk-war, note: "the event record's sides field names this commander (event/al-junayd-turk-war)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: died_in, target: place/marw, note: "From text: died at Marw.", sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/shadharat-dhahab] }
   - {type: died_in, target: place/tukharistan, note: 'From text: توفي بمرو وردت نواح من طخارستان كان ', sources: [source/futuh-buldan-maarif-1407]}

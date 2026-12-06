@@ -25,4 +25,5 @@ status: { review: published, completeness: 2, generated_by: "body pages read; Cl
 born: { edtf: "718~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Tabari (Tarikh) Agrees with Wikidata Q335210 (P569, a statement without a reference), item revision 2564816593, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "755", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Tabari (Tarikh) Agrees with Wikidata Q335210 (P570, a statement without a reference), item revision 2564816593, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/abbasid-dawa-in-khurasan, note: "the event record's sides field names this commander (event/abbasid-dawa-in-khurasan)", sources: [source/akhbar-tiwal-amir] }
   - { type: ruler_of, target: place/khurasan, note: "From text: ruler of Khurasan", sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/tarikh-dawla-abbasiyya-taqqush, source/encyclopaedia-of-islam-2, source/akhbar-tiwal-amir] }

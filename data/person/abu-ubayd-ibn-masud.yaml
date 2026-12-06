@@ -29,4 +29,5 @@ provenance:
 sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/abu-ubayd-iraq-campaign, note: "the event record's sides field names this commander (event/abu-ubayd-iraq-campaign)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/taif, note: "Place association from the person's nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.", sources: [source/futuh-buldan-maarif-1407], confidence: low }

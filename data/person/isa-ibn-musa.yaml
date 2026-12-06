@@ -16,6 +16,7 @@ regions: [levant-iraq]
 born: { edtf: "721", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala / al-Dhahabi" }
 died: { edtf: "783", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala / al-Dhahabi" }
 relations:
+  - { type: participated_in, target: event/alid-revolt-762, note: "the event record's sides field names this commander (event/alid-revolt-762)", sources: [source/tarikh-al-tabari] }
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/futuh-buldan-maarif-1407] }
 provenance:
   layer: own-research

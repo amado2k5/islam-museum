@@ -19,6 +19,8 @@ regions: [anatolia-balkans]
 born: { edtf: "1761", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q199633 (P569, a statement with a reference), item revision 2568329472.", sources: [source/wikidata] }
 died: { edtf: "1808", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q199633 (P570, a statement with a reference), item revision 2568329472.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/babanzade-rebellions-1806, note: "the event record's sides field lists this participant (event/babanzade-rebellions-1806)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/alemdar-incident-1807, note: "the event record's sides field lists this participant (event/alemdar-incident-1807)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/abd-al-hamid-i-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }

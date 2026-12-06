@@ -23,6 +23,7 @@ occupations:
     note: "merge-map link from role 'agent', Job Browser linking wave"
     sources: [source/tarikh-dawla-abbasiyya-taqqush, source/akhbar-tiwal-amir]
 relations:
+  - { type: participated_in, target: event/abbasid-dawa-in-khurasan, note: "the event record's sides field lists this participant (event/abbasid-dawa-in-khurasan)", sources: [source/akhbar-tiwal-amir] }
   - { type: lived_in, target: place/al-abbasiyya, confidence: low, note: "Associated with العباسية per the record's own summary text; relation type pending review.", sources: [source/tarikh-dawla-abbasiyya-taqqush] }
 sources: [source/tarikh-dawla-abbasiyya-taqqush, source/akhbar-tiwal-amir]
 provenance:

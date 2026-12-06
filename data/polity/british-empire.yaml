@@ -11,6 +11,8 @@ summary:
   tr: "İngiltere'nin ve ardından Birleşik Krallık'ın denizaşırı mülkleri (1607–1997)."
   id: "Kepemilikan luar negeri Inggris dan kemudian Inggris (1607–1997)."
 wings: []
+relations:
+  - { type: participated_in, target: event/anglo-turkish-war-1807, note: "the event record's sides field lists this participant (event/anglo-turkish-war-1807)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q8680" }
 provenance:

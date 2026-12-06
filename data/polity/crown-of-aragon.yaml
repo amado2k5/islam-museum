@@ -11,6 +11,8 @@ summary:
   tr: "(1137–1715) arasında var olan karmaşık bir mülk."
   id: "Properti kompleks yang ada antara (1137–1715)."
 wings: []
+relations:
+  - { type: participated_in, target: event/assault-on-alaro-castle-1285, note: "the event record's sides field lists this participant (event/assault-on-alaro-castle-1285)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q204920" }
 provenance:

@@ -19,4 +19,5 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "718~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari; Ansab al-Ashraf (al-Baladhuri: d. c. 100 AH)" }
 relations:
+  - { type: participated_in, target: event/abbad-qandahar, note: "the event record's sides field names this commander (event/abbad-qandahar)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/sijistan, note: "From text: from Sijistan", sources: [source/futuh-buldan-maarif-1407], confidence: low }

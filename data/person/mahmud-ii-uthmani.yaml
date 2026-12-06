@@ -19,6 +19,7 @@ regions: [anatolia-balkans]
 born: { edtf: "1785", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q174791 (P569, a statement with a reference), item revision 2565581006.", sources: [source/wikidata] }
 died: { edtf: "1839", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q174791 (P570, a statement with a reference), item revision 2565581006.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/abaza-uprisings, note: "the event record's sides field lists this participant (event/abaza-uprisings)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/mustafa-iv-uthmani, sources: [source/sicill-i-osmani] }
   - { type: born_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

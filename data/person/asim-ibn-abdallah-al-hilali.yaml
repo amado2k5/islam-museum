@@ -19,4 +19,5 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "735~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh)" }
 relations:
+  - { type: participated_in, target: event/al-junayd-turk-war, note: "the event record's sides field names this commander (event/al-junayd-turk-war)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruler_of, target: place/khurasan, note: "From text: governor of Khurasan", sources: [source/futuh-buldan-maarif-1407, source/salabi-umayyad-state-2020] }

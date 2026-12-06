@@ -12,5 +12,6 @@ provenance: { source: "Sources cited in the record (tabari-tarikh-abu-al-fadl, a
 status: { review: published, completeness: 2, generated_by: "body pages read; Claude (Haiku 5.5)" }
 died: { edtf: "749", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Rusul wa-l-Muluk (al-Tabari)" }
 relations:
+  - { type: participated_in, target: event/abbasid-dawa-in-khurasan, note: "the event record's sides field names this commander (event/abbasid-dawa-in-khurasan)", sources: [source/akhbar-tiwal-amir] }
   - { type: lived_in, target: place/khurasan, confidence: low, note: "Commander of the Hashimiyya armies from Khurasan (al-Tabari).", sources: [source/tabari-tarikh-abu-al-fadl, source/akhbar-tiwal-amir] }
   - { type: died_in, target: place/iraq, confidence: low, note: "Killed in Iraq at the end of his westward march (al-Tabari).", sources: [source/tabari-tarikh-abu-al-fadl, source/akhbar-tiwal-amir] }

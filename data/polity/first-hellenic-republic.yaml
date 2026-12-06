@@ -11,6 +11,8 @@ summary:
   tr: "Yunan varlığı (1822–1833)."
   id: "Entitas Yunani (1822–1833)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-agios-vlasios-1823, note: "the event record's sides field lists this participant (event/battle-of-agios-vlasios-1823)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q528546" }
 provenance:

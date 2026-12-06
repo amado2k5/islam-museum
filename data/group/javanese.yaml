@@ -11,6 +11,8 @@ summary:
   tr: "Cava halkı aslen Cava adasının orta ve doğu bölgelerinden gelmektedir."
   id: "Orang Jawa berasal dari bagian tengah dan timur pulau Jawa."
 wings: []
+relations:
+  - { type: participated_in, target: event/attack-on-selarong, note: "the event record's sides field lists this participant (event/attack-on-selarong)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q49209" }
 provenance:

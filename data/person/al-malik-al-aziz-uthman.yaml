@@ -45,6 +45,7 @@ provenance:
     source: Urdu title and concise summary restated from the existing Arabic and English record and its defined sources; no
       new facts or source-page research.
 relations:
+- { type: participated_in, target: event/aziz-damascus-siege-590, note: "the event record's sides field names this commander (event/aziz-damascus-siege-590)", sources: [source/kamil-ibn-al-athir] }
 - type: ruled_over
   target: place/misr
   note: Egypt settled for him on his father Salah al-Din's death in 589.

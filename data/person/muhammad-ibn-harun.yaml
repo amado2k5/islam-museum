@@ -13,6 +13,7 @@ periods: [period/umayyad]
 wings: [people]
 died: { edtf: "840~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (Tahdhib al-Tahdhib)" }
 relations:
+  - { type: participated_in, target: event/allafi-revolt-makran, note: "the event record's sides field names this commander (event/allafi-revolt-makran)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: traveled_to, target: place/makran, sources: [source/wikidata], confidence: low, note: "ar: 'محمد بن هارون بن ذرع النمري؛ استعمله الحجاج على ثغر مكران بعد مجاعة فأهدى إلى الحجاج في ولايته ملك جزيرة " }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1 }

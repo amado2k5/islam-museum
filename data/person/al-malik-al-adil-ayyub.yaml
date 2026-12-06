@@ -39,6 +39,7 @@ died:
   derived: true
   note: "سابع جمادى الآخرة 615هـ بعلاقين وهو في نوبة دمياط وعمره خمس وسبعون سنة وشهور وحُمل فدفن بتربته بدمشق {cite:kamil-ibn-al-athir}؛ وتذكر الشذرات أنه توفي في سابع جمادى الآخرة وله بضع وسبعون سنة {cite:shadharat-dhahab p. 64}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'el-MELİKÜ’l-ÂDİL I' by Ramazan Şeşen (https://islamansiklopedisi.org.tr/el-melikul-adil-i, read 1 December 2026) gives the same Hijri day, 7 Jumada al-Akhira 615, as 31 August 1218, at the Alikin camp near Damascus while Damietta was under siege; he was buried the next day in the citadel of Damascus and later in his tomb in the garden of the Adiliyya madrasa. The value here is kept, the place of death linked here is kept, and the article's reading is recorded beside it."
 relations:
+  - { type: participated_in, target: event/afdal-damascus-596, note: "the event record's sides field names this commander (event/afdal-damascus-596)", sources: [source/kamil-ibn-al-athir] }
   - { type: born_in, target: place/baalbek, note: "From text: ولد ببعلبك حال ولاية أبيه عليها", sources: [source/khitat-maqrizi-1998, source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/dimyat, sources: [source/shadharat-dhahab] }
   - { type: buried_in, target: place/damascus, sources: [source/shadharat-dhahab, source/tdv-el-melikul-adil-i] }

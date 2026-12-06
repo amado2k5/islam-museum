@@ -19,6 +19,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/battle-lepanto-978, note: "the event record's sides field lists this participant (event/battle-lepanto-978)", sources: [source/dawlat-uthmaniyya-salabi, source/oxford-dictionary-of-islam] }
+  - { type: participated_in, target: event/alpujarras-rebellion-1568, note: "the event record's sides field lists this participant (event/alpujarras-rebellion-1568)", sources: [source/tarikh-ibn-khaldun-ibar, source/assabile-tareq-al-suwaidan] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: child_of, target: person/sulayman-al-qanuni, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: successor_of, target: person/sulayman-al-qanuni, sources: [source/dawlat-uthmaniyya-salabi] }

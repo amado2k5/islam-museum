@@ -19,4 +19,5 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "695", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ansab al-Ashraf" }
 relations:
+  - { type: participated_in, target: event/allafi-revolt-makran, note: "the event record's sides field names this commander (event/allafi-revolt-makran)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/makran, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407] }

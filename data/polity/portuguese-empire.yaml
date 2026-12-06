@@ -11,6 +11,9 @@ summary:
   tr: "Portekiz merkezli küresel bir imparatorluk (1415–1999)."
   id: "Sebuah kekaisaran global yang berbasis di Portugal (1415–1999)."
 wings: []
+relations:
+  - { type: participated_in, target: event/attack-on-bintan, note: "the event record's sides field lists this participant (event/attack-on-bintan)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/acehnese-portuguese-conflicts, note: "the event record's sides field lists this participant (event/acehnese-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q200464" }
 provenance:

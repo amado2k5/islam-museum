@@ -100,6 +100,7 @@ occupations:
     note: "One of the Prophet's scribes before he was governor and caliph."
     sources: [source/tdv-katip]
 relations:
+- { type: participated_in, target: event/arab-siege-of-constantinople-667, note: "the event record's sides field names this commander (event/arab-siege-of-constantinople-667)", sources: [source/umayyad-birth-to-fall-2006, source/stoddard-arslan-hadir-1923, source/encyclopaedia-of-islam-2] }
 - type: ruled_over
   target: polity/umayyad-caliphate
   sources:

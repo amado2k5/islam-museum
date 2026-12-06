@@ -24,6 +24,7 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1380", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 died: { edtf: "1441", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 relations:
+  - { type: participated_in, target: event/attack-of-lalish-1415, note: "the event record's sides field lists this participant (event/attack-of-lalish-1415)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mustain-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: ruler_of, target: place/cairo, note: "From text: خليفة القاهرة [٨١٥–٨٤٥هـ]", sources: [source/tarikh-khulafa-minhaj-1434], confidence: low }

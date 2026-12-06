@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/ottoman-empire, start: { edtf: "1909", calendar: julian, precision: year }, end: { edtf: "1918", calendar: julian, precision: year }, status: historical, sources: [source/sicill-i-osmani] }
 relations:
+  - { type: participated_in, target: event/albanian-revolt-1912, note: "the event record's sides field lists this participant (event/albanian-revolt-1912)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/abd-al-hamid-ii-uthmani, sources: [source/sicill-i-osmani] }
 sources: [source/sicill-i-osmani, source/encyclopaedia-of-islam-2]

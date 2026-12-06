@@ -11,6 +11,8 @@ summary:
   tr: "Birinci İspanyol Cumhuriyeti'nin sonu ile İkinci Cumhuriyet'in başlangıcı arasındaki dönem (1874–1931)."
   id: "Periode (1874–1931) antara berakhirnya Republik Spanyol Pertama dan awal Republik Kedua."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-abarran-1921, note: "the event record's sides field lists this participant (event/battle-of-abarran-1921)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q1044536" }
 provenance:

@@ -11,6 +11,8 @@ summary:
   tr: "Fas'a verilen tarihi isim."
   id: "Nama historis yang diberikan kepada Maroko."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-agueddin-1847, note: "the event record's sides field lists this participant (event/battle-of-agueddin-1847)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q12183875" }
 provenance:

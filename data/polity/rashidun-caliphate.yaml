@@ -44,6 +44,8 @@ capitals:
 - place: place/medina
 external_ids:
   wikidata: Q12490507
+relations:
+  - { type: participated_in, target: event/battle-of-abraq-632, note: "the event record's sides field lists this participant (event/battle-of-abraq-632)", sources: [source/tarikh-al-tabari, source/wikidata] }
 sources:
 - source/wikidata
 provenance:

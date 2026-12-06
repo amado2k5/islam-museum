@@ -26,6 +26,7 @@ faith:
   - { value: sunni, basis: tradition, start: { edtf: "0630~" }, note: "أسلم عام الفتح/حنين." }
 died: { edtf: "0645~", hijri: "0025~", calendar: julian, precision: year, status: debated, derived: true, note: "Struck down at al-Jawzjan in Uthman's time on Abdallah ibn Amir's Khurasan expedition; Ibn al-Kalbi instead has him killed at al-Yarmuk with ten sons (al-Isaba p. 79); CE year approximated to 25 AH", sources: [source/ibn-hajar-isaba] }
 relations:
+  - { type: participated_in, target: event/aqra-juzjan, note: "the event record's sides field names this commander (event/aqra-juzjan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/mecca, note: "From text: of Mecca", sources: [source/ibn-hisham-saqqa], confidence: low }
   - { type: participated_in, target: event/raid-of-ibn-abi-hadrad-on-batn-idam, role: "دفع عن محلّم لمكانه من خندف، ثم حمل قيساً على قبول الدية", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/sariyya-of-uyayna-to-banu-tamim, role: "من وفد تميم الثمانية الذين كلّموا النبي في سبي بني العنبر", sources: [source/ibn-hisham-saqqa] }
