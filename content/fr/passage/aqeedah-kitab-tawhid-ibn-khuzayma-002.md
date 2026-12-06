@@ -1,0 +1,9 @@
+---
+id: passage/aqeedah-kitab-tawhid-ibn-khuzayma-002
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/aqeedah-kitab-tawhid-ibn-khuzayma-002.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/tawhid-ibn-khuzayma|Ce livre]], et sa référence figure dans ses archives 281. {cite:kitab-al-tawhid-ibn-khuzayma-shahwan-1988-study 281} Le registre du musée le classe comme un fragment d'un livre. {cite:kitab-al-tawhid-ibn-khuzayma-shahwan-1988-study 281}
