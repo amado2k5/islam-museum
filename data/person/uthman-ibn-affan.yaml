@@ -32,6 +32,7 @@ faith:
 labelled:
   - { label: { en: "Dhu al-Nurayn (Possessor of the Two Lights)", ar: "ذو النورين" }, by: "Islamic tradition, for marrying two daughters of the Prophet in succession", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/battle-of-sufetula-647, note: "the event record's sides field lists this participant (event/battle-of-sufetula-647)", sources: [source/futuh-buldan-maarif-1407, source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/ali-defends-uthman-during-siege, note: "the event record's sides field lists this participant (event/ali-defends-uthman-during-siege)", sources: [source/sallabi-ali-vol1] }
   - { type: ruled_over, target: polity/rashidun-caliphate, sources: [source/tarikh-khulafa-minhaj-1434, source/watt-1956-medina] }
   - { type: born_in, target: place/taif }

@@ -16,6 +16,9 @@ periods: [period/rashidun]
 regions: [maghreb]
 themes: [indigenous-peoples]
 relations:
+  - { type: participated_in, target: event/battle-of-zayan-1818, note: "the event record's sides field lists this participant (event/battle-of-zayan-1818)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-the-nobles-740, note: "the event record's sides field lists this participant (event/battle-of-the-nobles-740)", sources: [source/tarikh-ibn-khaldun-ibar, source/futuh-misr-amir-1999, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tabarka-700, note: "the event record's sides field lists this participant (event/battle-of-tabarka-700)", sources: [source/tarikh-al-tabari, source/wikidata] }
   - { type: participated_in, target: event/battle-of-sebou-740, note: "the event record's sides field lists this participant (event/battle-of-sebou-740)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-meskiana-698, note: "the event record's sides field lists this participant (event/battle-of-meskiana-698)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
   - { type: participated_in, target: event/battle-of-al-qarn-742, note: "the event record's sides field lists this participant (event/battle-of-al-qarn-742)", sources: [source/tarikh-al-tabari, source/wikidata] }

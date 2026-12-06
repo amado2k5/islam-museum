@@ -22,6 +22,7 @@ periods: [period/buyid-seljuk-fatimid-era, period/crusades-ayyubid-mamluk]
 regions: [maghreb, egypt-nile]
 external_ids: { wikidata: "Q790108" }
 relations:
+  - { type: participated_in, target: event/battle-of-yawm-al-nahr, note: "the event record's sides field lists this participant (event/battle-of-yawm-al-nahr)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kairouan-1053, note: "the event record's sides field lists this participant (event/battle-of-kairouan-1053)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-haydaran-1052, note: "the event record's sides field lists this participant (event/battle-of-haydaran-1052)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-al-musalla, note: "the event record's sides field lists this participant (event/battle-of-al-musalla)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

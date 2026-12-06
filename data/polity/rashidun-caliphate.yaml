@@ -45,6 +45,8 @@ capitals:
 external_ids:
   wikidata: Q12490507
 relations:
+  - { type: participated_in, target: event/battle-of-yeghbark-sarak-643, note: "the event record's sides field lists this participant (event/battle-of-yeghbark-sarak-643)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-the-river-633, note: "the event record's sides field lists this participant (event/battle-of-the-river-633)", sources: [source/futuh-buldan-maarif-1407, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kom-sharik, note: "the event record's sides field lists this participant (event/battle-of-kom-sharik)", sources: [source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/battle-of-caesarea-654, note: "the event record's sides field lists this participant (event/battle-of-caesarea-654)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-balanjar-652, note: "the event record's sides field lists this participant (event/battle-of-balanjar-652)", sources: [source/kamil-ibn-al-athir, source/wikidata] }

@@ -45,6 +45,8 @@ external_ids:
   wikidata: Q3708094
   nomisma: "seljuqs"
 relations:
+- { type: participated_in, target: event/battle-of-vaspurakan-1046, note: "the event record's sides field lists this participant (event/battle-of-vaspurakan-1046)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-the-bridge-gate-1098, note: "the event record's sides field lists this participant (event/battle-of-the-bridge-gate-1098)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-ray-1194, note: "the event record's sides field lists this participant (event/battle-of-ray-1194)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-nishapur-1038, note: "the event record's sides field lists this participant (event/battle-of-nishapur-1038)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-kerj-abu-dulaf-1073, note: "the event record's sides field lists this participant (event/battle-of-kerj-abu-dulaf-1073)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

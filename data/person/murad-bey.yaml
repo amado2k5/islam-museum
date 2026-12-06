@@ -24,6 +24,8 @@ provenance:
   generated_by: "Claude Sonnet 5.5"
   run: canon-missing-3
   canon: "Encyclopaedia of Islam 2nd ed., vol. 4 p. 891 (Kazdughliyya); vol. 6 p. 345 (Mamluks); vol. 7 p. 472 (Muhammad Bey Abu'l-Dhahab); vol. 9 p. 238; vol. 10 p. 889 (Umar Makram). The al-Jabarti citation is taken from the existing event record, not re-read."
+relations:
+  - { type: participated_in, target: event/battle-of-the-pyramids-1213, note: "the event record's sides field names this commander (event/battle-of-the-pyramids-1213)", sources: [source/ajaib-al-athar-moreh-v3] }
 sources: [source/encyclopaedia-of-islam-2, source/ajaib-al-athar-moreh-v3]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Claude Sonnet 5.5" }

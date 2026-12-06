@@ -15,6 +15,7 @@ periods: [period/mongol-post-mongol]
 born: { edtf: "1217-02-21", hijri: "0613-11-13", calendar: julian, precision: day, status: historical, derived: true, note: "From Wikidata (Q177320, revision 2551228801, read 2026-11-14): date of birth as stored by the item (julian calendar model). The Hijri value is an arithmetical conversion, approximate to a day.", sources: [source/wikidata-hulagu] }
 died: { edtf: "1265-02-08", hijri: "0663-04-19", calendar: julian, precision: day, status: historical, derived: true, note: "From Wikidata (Q177320, revision 2551228801, read 2026-11-14): date of death as stored by the item (julian calendar model). The Hijri value is an arithmetical conversion, approximate to a day.", sources: [source/wikidata-hulagu] }
 relations:
+  - { type: participated_in, target: event/berke-hulagu-war-663, note: "the event record's sides field lists this participant (event/berke-hulagu-war-663)", sources: [source/shadharat-dhahab] }
   - { type: patron_of, target: building/maragha-observatory, note: "the building record's patron field names this record (building/maragha-observatory)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/baghdad, confidence: low, note: "Associated with بغداد per the record's own summary text; relation type pending review.", sources: [source/tarikh-ibn-khaldun-ibar] }
 provenance:

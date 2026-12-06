@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/battle-of-suez-1541, note: "the event record's sides field lists this participant (event/battle-of-suez-1541)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-antipaxos-1537, note: "the event record's sides field lists this participant (event/battle-of-antipaxos-1537)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-amba-sel-1531, note: "the event record's sides field lists this participant (event/battle-of-amba-sel-1531)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/attack-on-sousse-1537, note: "the event record's sides field lists this participant (event/attack-on-sousse-1537)", sources: [source/tarikh-islam-hasan-ibrahim] }

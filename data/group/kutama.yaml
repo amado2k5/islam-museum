@@ -18,5 +18,7 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-ibar-batch-1
 external_ids: { wikidata: "Q2427023" }
+relations:
+  - { type: participated_in, target: event/battle-of-tabrashq-908, note: "the event record's sides field lists this participant (event/battle-of-tabrashq-908)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/tarikh-ibn-khaldun-ibar, source/encyclopaedia-of-islam-2]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }

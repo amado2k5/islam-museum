@@ -23,6 +23,7 @@ story_roles:
   - { role: ruler, toward: polity/ottoman-empire, start: { edtf: "1512", calendar: julian, precision: year }, end: { edtf: "1520", calendar: julian, precision: year }, status: historical, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
 died: { edtf: "1520-09-22~", hijri: "0926-10-09", calendar: julian, precision: day, status: tradition, derived: true, note: "في التاسع من شوال ٩٢٦هـ ليلة السبت، عن أربع وخمسين سنة، ومدة ملكه تسعة أعوام وثمانية أشهر {cite:dawlat-uthmaniyya-salabi p. 198-199}. The Encyclopaedia of Islam (2nd ed., vol. 9 p. 130) gives 8 Shawwal 926/21 September 1520 for the day; the two accounts differ by one day and both are kept.", sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2] }
 relations:
+  - { type: participated_in, target: event/battle-of-yaunis-khan-1516, note: "the event record's sides field names this commander (event/battle-of-yaunis-khan-1516)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-gaza-1516, note: "the event record's sides field lists this participant (event/battle-of-gaza-1516)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
   - { type: child_of, target: person/bayazid-ii, sources: [source/dawlat-uthmaniyya-salabi] }

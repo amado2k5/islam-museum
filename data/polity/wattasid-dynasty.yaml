@@ -30,6 +30,9 @@ end:
   precision: year
   status: tradition
   derived: true
+relations:
+  - { type: participated_in, target: event/battle-of-the-alcaides-1514, note: "the event record's sides field lists this participant (event/battle-of-the-alcaides-1514)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tangier-1502, note: "the event record's sides field lists this participant (event/battle-of-tangier-1502)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/tarikh-ibn-khaldun-ibar]
 external_ids:
   wikidata: Q970799

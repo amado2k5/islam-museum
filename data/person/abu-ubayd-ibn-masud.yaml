@@ -29,6 +29,7 @@ provenance:
 sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/battle-of-the-bridge, note: "the event record's sides field names this commander (event/battle-of-the-bridge)", sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/akhbar-tiwal-amir] }
   - { type: participated_in, target: event/battle-of-saqatiyya, note: "the event record's sides field names this commander (event/battle-of-saqatiyya)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-namarq, note: "the event record's sides field names this commander (event/battle-of-namarq)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/abu-ubayd-iraq-campaign, note: "the event record's sides field names this commander (event/abu-ubayd-iraq-campaign)", sources: [source/futuh-buldan-maarif-1407] }

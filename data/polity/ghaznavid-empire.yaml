@@ -43,6 +43,10 @@ external_ids:
   nomisma: "ghaznavids"
   wikidata: Q249578
 relations:
+  - { type: participated_in, target: event/battle-of-the-ramganga-1020, note: "the event record's sides field lists this participant (event/battle-of-the-ramganga-1020)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-the-indus-1027, note: "the event record's sides field lists this participant (event/battle-of-the-indus-1027)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tausi-1014, note: "the event record's sides field lists this participant (event/battle-of-tausi-1014)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-somnath-1026, note: "the event record's sides field lists this participant (event/battle-of-somnath-1026)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-peshawar-1001, note: "the event record's sides field lists this participant (event/battle-of-peshawar-1001)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nisa-1035, note: "the event record's sides field lists this participant (event/battle-of-nisa-1035)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ghazni-1151, note: "the event record's sides field lists this participant (event/battle-of-ghazni-1151)", sources: [source/kamil-ibn-al-athir, source/wikidata] }

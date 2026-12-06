@@ -23,6 +23,7 @@ story_roles:
 labelled:
   - { label: { en: "Quraysh — 'the tribe' par excellence in the sources", ar: "قريش" }, by: "the Islamic sources", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/battle-of-the-trench, note: "the event record's sides field lists this participant (event/battle-of-the-trench)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/assabile-abu-ishaq-alheweny, source/sira-nabawiyya-sallabi, source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/mecca }
   - { type: fought, target: group/early-muslims, start: { edtf: "0624" }, end: { edtf: "0628" }, sources: [source/watt-1956-medina] }
   - { type: persecuted, target: group/early-muslims, start: { edtf: "0614~" }, end: { edtf: "0622" }, sources: [source/ibn-sad-tabaqat-bewley] }
