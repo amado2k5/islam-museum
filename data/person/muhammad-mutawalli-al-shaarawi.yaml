@@ -43,6 +43,8 @@ faith:
     note: "The Arabic article's infobox gives his sect as Ahl al-Sunna wa'l-Jama'a and his creed as Ash'ari, citing a peer-reviewed study of his positions on creed (Islamic University of Gaza journal, 1423 AH/2002, pp. 35–36); Wikidata's religion statements are Sunni Islam and Ash'ari. Two sources independently give the school."
     sources: [source/wikipedia-muhammad-mutawalli-al-shaarawi-ar, source/wikidata-muhammad-mutawalli-al-shaarawi]
 relations:
+  - { type: authored, target: work/likaa-al-iman, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
+  - { type: authored, target: work/fi-rihab-al-hadith-al-qudsiyyah, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-muhammad-mutawalli-al-shaarawi-en, source/wikipedia-muhammad-mutawalli-al-shaarawi-ar] }
   - { type: lived_in, target: place/mecca, sources: [source/wikipedia-muhammad-mutawalli-al-shaarawi-en, source/wikipedia-muhammad-mutawalli-al-shaarawi-ar] }
   - { type: lived_in, target: place/algiers, sources: [source/wikipedia-muhammad-mutawalli-al-shaarawi-en, source/wikipedia-muhammad-mutawalli-al-shaarawi-ar] }

@@ -24,6 +24,7 @@ story_roles:
   - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q293578", biblissima: "Q12215", viaf: "76600419" }
 relations:
+  - { type: authored, target: work/al-shamail-al-muhammadiyya, sources: [source/shamail-kushak-2012] }
   - { type: born_in, target: place/tirmidh, sources: [source/mawsuat-a3lam-ulama-adaba], note: "قرية بوغ من أحواز ترمذ، أو ترمذ نفسها {cite:mawsuat-a3lam-ulama-adaba p. 450}" }
   - { type: died_in, target: place/tirmidh, sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2] }
   - { type: student_of, target: person/al-bukhari, sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2] }

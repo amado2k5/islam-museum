@@ -56,5 +56,6 @@ status:
   completeness: 1
   generated_by: Claude Haiku 5.5; from pp. 124, 411 of the book
 relations:
+  - { type: authored, target: work/kitab-al-sunnah-khallal, sources: [source/kitab-al-sunna-khallal-al-hamdan-2018] }
   - { type: born_in, target: place/baghdad, note: "Wikidata Q1530 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }

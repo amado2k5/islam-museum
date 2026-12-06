@@ -19,6 +19,7 @@ periods: [period/mongol-post-mongol]
 born: { edtf: "1372-02-18~", hijri: "0773-08-12", calendar: julian, precision: day, status: tradition, derived: true, note: "ولد بمصر ثاني عشر شعبان سنة 773 {cite:shadharat-dhahab p. 270}؛ وعند دائرة المعارف ٢٢ شعبان ٧٧٣/٢٨ فبراير ١٣٧٢م {cite:encyclopaedia-of-islam-2 vol. 3 p. 808}؛ التحويل مشتق.", sources: [source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }
 died: { edtf: "1449-02-22~", hijri: "0852-12-18", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة السبت ثامن عشر ذي الحجة 852 ودفن بالرميلة وكانت جنازته حافلة مشهورة {cite:shadharat-dhahab p. 273} ≈ ٢٢ فبراير ١٤٤٩م {cite:encyclopaedia-of-islam-2 vol. 3 p. 810}؛ التحويل مشتق.", sources: [source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }
 relations:
+  - { type: authored, target: work/intiqad-al-itirad, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: born_in, target: place/cairo, sources: [source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/cairo, sources: [source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/birth-ibn-hajar-773, sources: [source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }

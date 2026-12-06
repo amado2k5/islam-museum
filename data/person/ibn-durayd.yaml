@@ -20,6 +20,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch38
 relations:
+  - { type: authored, target: work/jamharat-al-lugha, sources: [source/dia-el-cemhere] }
   - { type: lived_in, target: place/al-khalil, confidence: low, note: "Associated with الخليل per the record's own summary text; relation type pending review.", sources: [source/muruj-al-dhahab] }
   - { type: authored, target: work/amali-ibn-durayd, sources: [source/kashf-zunun-furqan] }
   - {type: lived_in, target: place/hebron, confidence: low, note: Associated with الخليل per the record's own summary text; relation type pending review., sources: [source/muruj-al-dhahab]}

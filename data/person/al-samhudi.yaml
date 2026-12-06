@@ -23,6 +23,8 @@ regions: [arabia]
 story_roles:
   - { role: historian, status: tradition, sources: [source/samhudi-wafa-al-wafa] }
 relations:
+  - { type: authored, target: work/khulasat-al-wafa, sources: [source/samhudi-wafa-al-wafa] }
+  - { type: authored, target: work/iqtifa-al-wafa, sources: [source/samhudi-wafa-al-wafa] }
   - { type: lived_in, target: place/medina, sources: [source/samhudi-wafa-al-wafa] }
 external_ids: { openiti: "0911Samhudi" }
 sources: [source/samhudi-wafa-al-wafa, source/openiti-corpus]
