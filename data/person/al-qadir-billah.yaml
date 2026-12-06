@@ -30,6 +30,7 @@ education:
   flagged_for_kids: true
   provenance: { generated_by: "Devin", model: "Devin (Cognition)", run: "education-E5-leveled-b4", note: "Leveled texts restated from this record's own prose in ar, en and ur; draft, pending the founder's review and scholar review of the child levels." }
 relations:
+  - { type: participated_in, target: event/baghdad-sectarian-war-422, note: "the event record's sides field lists this participant (event/baghdad-sectarian-war-422)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-tai-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/herat, note: "Place association from the person's nisba/name ⁦(الهروي)⁩; denotes association, not proven residence.", sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/muntazam-ibn-al-jawzi], confidence: low }

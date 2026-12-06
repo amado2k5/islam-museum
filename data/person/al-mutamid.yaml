@@ -20,6 +20,8 @@ status: { review: published, completeness: 2, generated_by: "body pages read; Cl
 born: { edtf: "842", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Confirmed on 13 November 2026 against Wikidata Q284721 (P569, a statement with a reference), item revision 2553832838.", sources: [source/wikidata] }
 died: { edtf: "892", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Confirmed on 13 November 2026 against Wikidata Q284721 (P570, a statement with a reference), item revision 2553832838.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/battle-of-al-baida-874, note: "the event record's sides field lists this participant (event/battle-of-al-baida-874)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/abbas-ibn-tulun-revolt-265, note: "the event record's sides field lists this participant (event/abbas-ibn-tulun-revolt-265)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-muhtadi, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/kufa, note: "From text: from Kufa", sources: [source/tarikh-ibn-khaldun-ibar, source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi, source/tarikh-yaqubi-houtsma-1883], confidence: low }

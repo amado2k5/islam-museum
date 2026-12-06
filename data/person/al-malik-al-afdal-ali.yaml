@@ -25,6 +25,8 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1170", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Afdal Confirmed on 13 November 2026 against Wikidata Q767220 (P569, a statement with a reference), item revision 2557034212.", sources: [source/wikidata] }
 died: { edtf: "1225", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Afdal Agrees with Wikidata Q767220 (P570, a statement without a reference), item revision 2557034212, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/aziz-damascus-siege-590, note: "the event record's sides field names this commander (event/aziz-damascus-siege-590)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/afdal-damascus-596, note: "the event record's sides field names this commander (event/afdal-damascus-596)", sources: [source/kamil-ibn-al-athir] }
   - { type: born_in, target: place/cairo, note: "Wikidata Q85 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/sumaysat, note: "Wikidata Q1026347 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: lived_in, target: place/ayyubid-dynasty, note: "Wikidata Q180114 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }

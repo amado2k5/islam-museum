@@ -45,6 +45,8 @@ occupations:
     note: "merge-map link from role 'military-commander', Job Browser linking wave"
     sources: [source/britannica-saladin, source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/tarikh-ibn-khaldun-ibar, source/assabile-omar-abdelkafy, source/yeomans-islamic-cairo-2006, source/wikidata-salah-al-din-yusuf-ibn-ayyub]
 relations:
+  - { type: participated_in, target: event/battle-ford-of-sorrows-575, note: "the event record's sides field lists this participant (event/battle-ford-of-sorrows-575)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/acre-great-battle-587, note: "the event record's sides field names this commander (event/acre-great-battle-587)", sources: [source/kamil-ibn-al-athir] }
   - { type: patron_of, target: building/citadel-of-cairo, note: "the building record's patron field names this record (building/citadel-of-cairo)", sources: [source/yeomans-islamic-cairo-2006, source/tei-epigraphie, source/archnet] }
   - { type: patron_of, target: building/al-madrasa-al-salahiyya-jerusalem, note: "the building record's patron field names this record (building/al-madrasa-al-salahiyya-jerusalem)", sources: [source/tarikh-islam-hasan-ibrahim, source/tei-epigraphie] }
   - { type: patron_of, target: building/bir-yusuf-cairo, note: "the building record's patron field names this record (building/bir-yusuf-cairo)", sources: [source/yeomans-islamic-cairo-2006] }

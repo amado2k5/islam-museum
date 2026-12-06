@@ -27,6 +27,7 @@ status:
 born: { edtf: "914", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
 died: { edtf: "974", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
 relations:
+  - { type: participated_in, target: event/bab-al-taq-fitna-348, note: "the event record's sides field lists this participant (event/bab-al-taq-fitna-348)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mustakfi-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/daylam, note: "Place association from the person's nisba/name ⁦(الديلمي)⁩; denotes association, not proven residence.", sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/shadharat-dhahab], confidence: low }

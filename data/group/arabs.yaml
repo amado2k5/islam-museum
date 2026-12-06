@@ -21,6 +21,7 @@ summary:
 wings: [people]
 regions: [arabia]
 relations:
+  - { type: participated_in, target: event/battle-of-abraq-632, note: "the event record's sides field lists this participant (event/battle-of-abraq-632)", sources: [source/tarikh-al-tabari, source/wikidata] }
   - { type: lived_in, target: place/jazirat-al-arab, sources: [source/encyclopaedia-of-islam-2] }
   - { type: has_part, target: group/banu-hilal, sources: [source/encyclopaedia-of-islam-2] }
   - { type: has_part, target: group/banu-sulaym, sources: [source/encyclopaedia-of-islam-2] }

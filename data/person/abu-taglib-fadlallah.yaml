@@ -21,5 +21,6 @@ sources: [source/kamil-ibn-al-athir]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "979", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar" }
 relations:
+  - { type: participated_in, target: event/adud-conquest-of-mosul-367, note: "the event record's sides field names this commander (event/adud-conquest-of-mosul-367)", sources: [source/kamil-ibn-al-athir] }
   - { type: traveled_to, target: place/misr, note: "From text: went to Egypt", sources: [source/kamil-ibn-al-athir] }
   - { type: ruler_of, target: place/jazira, note: "From text: amir of the Jazira", sources: [source/kamil-ibn-al-athir] }

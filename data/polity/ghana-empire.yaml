@@ -27,6 +27,8 @@ start: { edtf: "0300~", calendar: julian, precision: century, status: tradition,
 end: { edtf: "1235~", hijri: "0633~", calendar: julian, precision: year, status: tradition, derived: true, note: "اضمحل ملك أصحاب غانة وتغلب عليهم أهل صوصو ثم أهل مالي فملكوا جميع ما بأيديهم من ملكهم القديم؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 external_ids:
   wikidata: Q206789
+relations:
+  - { type: participated_in, target: event/almoravid-ghanaian-war-1054, note: "the event record's sides field lists this participant (event/almoravid-ghanaian-war-1054)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/tarikh-ibn-khaldun-ibar
 provenance:

@@ -71,4 +71,13 @@ status:
   completeness: 1
   generated_by: Claude Sonnet 5.5; facts (label, dates, capitals, predecessors) read from the local Wikidata CC0 subset; no prose yet, needs a cited narrative from a history book
 relations:
+  - { type: participated_in, target: event/battle-of-akhaltsikhe-1853, note: "the event record's sides field lists this participant (event/battle-of-akhaltsikhe-1853)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-akcay-1398, note: "the event record's sides field lists this participant (event/battle-of-akcay-1398)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-agios-vlasios-1823, note: "the event record's sides field lists this participant (event/battle-of-agios-vlasios-1823)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-aga-cayiri-1488, note: "the event record's sides field lists this participant (event/battle-of-aga-cayiri-1488)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-abukir-1801, note: "the event record's sides field lists this participant (event/battle-of-abukir-1801)", sources: [source/al-aalam, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-abu-tellul-1918, note: "the event record's sides field lists this participant (event/battle-of-abu-tellul-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/austro-turkish-war-1788, note: "the event record's sides field lists this participant (event/austro-turkish-war-1788)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/attack-on-modon, note: "the event record's sides field lists this participant (event/attack-on-modon)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/anglo-turkish-war-1807, note: "the event record's sides field lists this participant (event/anglo-turkish-war-1807)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - {type: ruled_over, target: place/vlora, sources: [source/encyclopaedia-of-islam-2], note: 'Stated in the summary of place/vlora: "The Ottomans occupied it in June 1417"'}

@@ -19,4 +19,5 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "826", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/ahmad-ushrusana-conquest, note: "the event record's sides field names this commander (event/ahmad-ushrusana-conquest)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/baghdad, note: "Al-Ma'mun's katib sent against Ushrusana; the court he served sat in Baghdad.", sources: [source/futuh-buldan-maarif-1407], confidence: medium }

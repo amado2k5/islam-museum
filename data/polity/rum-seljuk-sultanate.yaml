@@ -30,6 +30,7 @@ start:
   sources:
   - source/tarikh-ibn-khaldun-ibar
 relations:
+- { type: participated_in, target: event/battle-of-acroenus-1146, note: "the event record's sides field lists this participant (event/battle-of-acroenus-1146)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: founded_by
   target: person/sulayman-ibn-qutlumush
   sources:

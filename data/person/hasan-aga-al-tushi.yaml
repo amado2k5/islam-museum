@@ -18,6 +18,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [maghreb]
 relations:
+  - { type: participated_in, target: event/algiers-expedition-1541, note: "the event record's sides field names this commander (event/algiers-expedition-1541)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: place/algiers, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: related_to, target: person/khayr-al-din-barbarossa, role: "نائبه في الجزائر", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: fought, target: person/charles-v, sources: [source/dawlat-uthmaniyya-salabi] }

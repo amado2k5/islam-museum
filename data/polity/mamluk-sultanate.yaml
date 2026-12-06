@@ -44,6 +44,8 @@ end:
 external_ids:
   nomisma: "mamluks_cairo"
   wikidata: Q282428
+relations:
+  - { type: participated_in, target: event/battle-of-aga-cayiri-1488, note: "the event record's sides field lists this participant (event/battle-of-aga-cayiri-1488)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources:
 - source/petry-mamluk-sultanate-2022
 - source/nomisma

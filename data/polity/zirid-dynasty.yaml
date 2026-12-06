@@ -42,6 +42,8 @@ end:
   - source/tarikh-ibn-khaldun-ibar
 external_ids:
   wikidata: Q205718
+relations:
+  - { type: participated_in, target: event/battle-of-achir-1016, note: "the event record's sides field lists this participant (event/battle-of-achir-1016)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/tarikh-ibn-khaldun-ibar
 provenance:

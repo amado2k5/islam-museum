@@ -19,6 +19,7 @@ story_roles:
 faith:
   - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-hisham-saqqa] }
 relations:
+  - { type: participated_in, target: event/badr-duel, note: "the event record's sides field lists this participant (event/badr-duel)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mishkat-al-masabih, source/muhammad-qaid-al-aala-azhar, source/sallabi-ali-vol1] }
   - { type: born_in, target: place/mecca, confidence: medium, note: "Of Banu Abd Shams of Quraysh in Mecca.", sources: [source/ibn-hisham-saqqa] }
   - { type: died_in, target: place/badr, sources: [source/ibn-hisham-saqqa] }
   - { type: child_of, target: person/utba-ibn-rabia }

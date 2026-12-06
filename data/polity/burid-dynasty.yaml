@@ -39,6 +39,7 @@ end:
   derived: true
   note: دخول نور الدين دمشق سنة 549هـ؛ التحويل مشتق.
 relations:
+- { type: participated_in, target: event/battle-of-akkum-1108, note: "the event record's sides field lists this participant (event/battle-of-akkum-1108)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: founded_by
   target: person/tughtakin-zahir-al-din
   sources:

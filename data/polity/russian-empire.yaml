@@ -11,6 +11,8 @@ summary:
   tr: "Avrasya ve Kuzey Amerika'da ortaya çıkan bir imparatorluk (1721–1917)."
   id: "Sebuah kekaisaran yang muncul di Eurasia dan Amerika Utara (1721–1917)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-akhaltsikhe-1853, note: "the event record's sides field lists this participant (event/battle-of-akhaltsikhe-1853)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q34266" }
 provenance:

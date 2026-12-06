@@ -15,6 +15,9 @@ roles: [caliph]
 born: { edtf: "691", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 died: { edtf: "743", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/battle-of-al-asnam-742, note: "the event record's sides field lists this participant (event/battle-of-al-asnam-742)", sources: [source/tarikh-al-tabari] }
+  - { type: participated_in, target: event/battle-of-akroinon-740, note: "the event record's sides field lists this participant (event/battle-of-akroinon-740)", sources: [source/tarikh-al-tabari] }
+  - { type: participated_in, target: event/al-junayd-turk-war, note: "the event record's sides field names this commander (event/al-junayd-turk-war)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/yazid-ibn-abd-al-malik, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with دمشق per the record's own summary text; relation type pending review.", sources: [source/umayyad-birth-to-fall-2006] }

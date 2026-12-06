@@ -22,6 +22,7 @@ periods: [period/umayyad, period/abbasid-early]
 born: { edtf: "701", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q3827910 (P569, a statement with a reference), item revision 2509029931.", sources: [source/wikidata] }
 died: { edtf: "749", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q3827910 (P570, a statement with a reference), item revision 2509029931.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/abbasid-dawa-in-khurasan, note: "the event record's sides field lists this participant (event/abbasid-dawa-in-khurasan)", sources: [source/akhbar-tiwal-amir] }
   - { type: born_in, target: place/humayma, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: born_in, target: place/buhran, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/harran, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

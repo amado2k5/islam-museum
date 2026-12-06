@@ -11,6 +11,8 @@ summary:
   tr: "1815'ten 1839'a kadar Hollanda Krallığı."
   id: "Kerajaan Belanda dari tahun 1815 hingga 1839."
 wings: []
+relations:
+  - { type: participated_in, target: event/attack-on-selarong, note: "the event record's sides field lists this participant (event/attack-on-selarong)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q15864" }
 provenance:

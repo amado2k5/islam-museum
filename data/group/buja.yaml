@@ -13,6 +13,7 @@ summary:
 wings: []
 regions: [east-africa, egypt-nile]
 relations:
+  - { type: participated_in, target: event/al-qummi-buja-war, note: "the event record's sides field lists this participant (event/al-qummi-buja-war)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: located_in, target: place/bilad-al-buja, sources: [source/futuh-buldan-maarif-1407] }
 provenance:
   layer: own-research

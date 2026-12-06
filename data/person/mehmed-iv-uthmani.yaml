@@ -19,6 +19,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/bakhtrioni-uprising-1659, note: "the event record's sides field lists this participant (event/bakhtrioni-uprising-1659)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/austro-turkish-war-1663, note: "the event record's sides field lists this participant (event/austro-turkish-war-1663)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/ibrahim-i-uthmani, sources: [source/sicill-i-osmani] }
   - { type: born_in, target: place/constantinople, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mehmed-iv] }

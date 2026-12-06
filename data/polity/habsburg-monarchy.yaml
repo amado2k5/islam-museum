@@ -11,6 +11,8 @@ summary:
   tr: "Avrupa'da Monarşi (1282–1918)."
   id: "Monarki di Eropa (1282–1918)."
 wings: []
+relations:
+  - { type: participated_in, target: event/austro-turkish-war-1788, note: "the event record's sides field lists this participant (event/austro-turkish-war-1788)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q153136" }
 provenance:

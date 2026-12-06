@@ -24,4 +24,7 @@ sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/encycl
 status: { review: published, completeness: 2, generated_by: "Devin (SWE-2 High); EI2 account added in part 3cs" }
 died: { edtf: "687", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar)" }
 relations:
+  - { type: participated_in, target: event/aqra-juzjan, note: "the event record's sides field names this commander (event/aqra-juzjan)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/ahnaf-tukharistan-battle, note: "the event record's sides field names this commander (event/ahnaf-tukharistan-battle)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/ahnaf-balkh-khwarizm, note: "the event record's sides field names this commander (event/ahnaf-balkh-khwarizm)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/encyclopaedia-of-islam-2, source/assabile-omar-abdelkafy], confidence: low }

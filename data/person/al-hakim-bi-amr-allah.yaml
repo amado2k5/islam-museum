@@ -31,6 +31,7 @@ education:
 born: { edtf: "985", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Hakim bi-Amr Allah' / Heinz Halm)" }
 died: { edtf: "1021", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Hakim bi-Amr Allah' / Heinz Halm)" }
 relations:
+  - { type: participated_in, target: event/abu-rakwa-revolt, note: "the event record's sides field lists this participant (event/abu-rakwa-revolt)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: patron_of, target: building/mosque-of-al-hakim, note: "the building record's patron field names this record (building/mosque-of-al-hakim)", sources: [source/yeomans-islamic-cairo-2006] }
   - { type: ruled_over, target: polity/fatimid-caliphate, sources: [source/khitat-maqrizi-1998, source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-aziz-fatimid, sources: [source/khitat-maqrizi-1998, source/tarikh-khulafa-minhaj-1434] }

@@ -19,6 +19,10 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/attack-on-sousse-1537, note: "the event record's sides field lists this participant (event/attack-on-sousse-1537)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/arghun-multan-1526, note: "the event record's sides field lists this participant (event/arghun-multan-1526)", sources: [source/encyclopaedia-of-islam-2] }
+  - { type: participated_in, target: event/algiers-expedition-1541, note: "the event record's sides field names this commander (event/algiers-expedition-1541)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/ahmad-gran-harar-934, note: "the event record's sides field lists this participant (event/ahmad-gran-harar-934)", sources: [source/shadharat-dhahab] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
   - { type: successor_of, target: person/selim-i-uthmani, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
   - { type: child_of, target: person/selim-i-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }

@@ -41,6 +41,7 @@ faith:
 labelled:
   - { label: { en: "Master of the Martyrs", ar: "سيد الشهداء" }, by: "Islamic tradition", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/badr-duel, note: "the event record's sides field lists this participant (event/badr-duel)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mishkat-al-masabih, source/muhammad-qaid-al-aala-azhar, source/sallabi-ali-vol1] }
   - { type: died_in, target: place/uhud, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: born_in, target: place/mecca, sources: [source/tdv-hamza] }
   - { type: died_in, target: place/uhud }

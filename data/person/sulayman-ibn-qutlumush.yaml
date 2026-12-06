@@ -21,4 +21,5 @@ sources: [source/tarikh-khulafa-minhaj-1434]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "1086", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam (EI2)" }
 relations:
+  - { type: participated_in, target: event/antioch-sulayman-477, note: "the event record's sides field names this commander (event/antioch-sulayman-477)", sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/konya, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/tarikh-khulafa-minhaj-1434] }

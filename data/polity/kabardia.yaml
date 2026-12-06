@@ -11,6 +11,8 @@ summary:
   tr: "Kuzey Kafkasya'da tarihi bir ülke."
   id: "Negara bersejarah di Kaukasus Utara."
 wings: []
+relations:
+  - { type: participated_in, target: event/bakhchisarai-war-1525, note: "the event record's sides field lists this participant (event/bakhchisarai-war-1525)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q2640598" }
 provenance:
