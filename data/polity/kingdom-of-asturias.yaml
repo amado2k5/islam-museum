@@ -11,6 +11,10 @@ summary:
   tr: "İber Yarımadası'nda eski bir krallık."
   id: "Sebuah kerajaan lama di Semenanjung Iberia."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-cellorigo-882, note: "the event record's sides field lists this participant (event/battle-of-cellorigo-882)", sources: [source/tarikh-al-tabari, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-campo-da-matanza-795, note: "the event record's sides field lists this participant (event/battle-of-campo-da-matanza-795)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-burbia-791, note: "the event record's sides field lists this participant (event/battle-of-burbia-791)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q231392" }
 provenance:

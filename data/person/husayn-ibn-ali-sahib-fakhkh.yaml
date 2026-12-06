@@ -14,6 +14,7 @@ wings: [people]
 born: { edtf: "745", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Fakhkh)" }
 died: { edtf: "786", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Fakhkh)" }
 relations:
+  - { type: participated_in, target: event/battle-of-fakhkh, note: "the event record's sides field names this commander (event/battle-of-fakhkh)", sources: [source/muruj-al-dhahab] }
   - { type: lived_in, target: place/mecca, confidence: low, note: "Associated with Mecca per the record's own summary text; relation type pending review.", sources: [source/muruj-al-dhahab] }
 provenance:
   layer: own-research

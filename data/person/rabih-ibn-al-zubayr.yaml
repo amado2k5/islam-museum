@@ -21,6 +21,7 @@ regions: [west-africa-sahel]
 periods: [period/colonial-era]
 died: { edtf: "1900", precision: year, status: tradition, derived: true }
 relations:
+  - { type: participated_in, target: event/battle-of-dimurwa-1894, note: "the event record's sides field lists this participant (event/battle-of-dimurwa-1894)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-amja-1893, note: "the event record's sides field lists this participant (event/battle-of-amja-1893)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: born_in, target: place/khartoum, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1963)" }
   - { type: died_in, target: place/kouss-ri, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q697662)" }

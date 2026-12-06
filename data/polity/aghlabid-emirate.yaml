@@ -30,6 +30,10 @@ end:
   precision: year
   status: tradition
   derived: true
+relations:
+  - { type: participated_in, target: event/battle-of-fahs-al-riyah-907, note: "the event record's sides field lists this participant (event/battle-of-fahs-al-riyah-907)", sources: [source/tarikh-al-tabari, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-enna-835, note: "the event record's sides field lists this participant (event/battle-of-enna-835)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-butera-845, note: "the event record's sides field lists this participant (event/battle-of-butera-845)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/tarikh-ibn-khaldun-ibar, source/nomisma, source/oxford-dictionary-of-islam]
 external_ids:
   nomisma: "aghlabids"

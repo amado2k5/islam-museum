@@ -12,6 +12,7 @@ summary:
   id: "Sebuah negara abad pertengahan dan awal modern di Semenanjung Iberia (1035–1707)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-fraga-1134, note: "the event record's sides field lists this participant (event/battle-of-fraga-1134)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
   - { type: participated_in, target: event/battle-of-arnisol-1126, note: "the event record's sides field lists this participant (event/battle-of-arnisol-1126)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q199442" }

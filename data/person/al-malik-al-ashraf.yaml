@@ -24,4 +24,5 @@ external_ids: { wikidata: Q287826 }
 sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/wikidata-al-malik-al-ashraf, source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/battle-of-buzaa-615, note: "the event record's sides field names this commander (event/battle-of-buzaa-615)", sources: [source/mirat-al-zaman-risala-2013-v22] }
   - { type: lived_in, target: place/damascus, note: "From text: أهل دمشق الفرجة ببستانه بالني", sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab], confidence: low }

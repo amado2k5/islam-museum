@@ -26,6 +26,7 @@ external_ids:
   nomisma: "umayyads_spain"
   wikidata: Q171740
 relations:
+  - { type: participated_in, target: event/battle-of-estercuel-975, note: "the event record's sides field lists this participant (event/battle-of-estercuel-975)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-alhandega-939, note: "the event record's sides field lists this participant (event/battle-of-alhandega-939)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/glick-islamic-christian-spain-1979

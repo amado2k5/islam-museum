@@ -12,6 +12,7 @@ summary:
   id: "Taifa Murcia adalah kerajaan kecil di tenggara al-Andalus yang diperintah Ibnu Mardanisy sejak pertengahan abad ke-6 H/ke-12 M hingga wafatnya pada 567 H/1172 M, setelah itu ia jatuh ke tangan kaum Muwahhidun."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-fahs-al-jullab-1165, note: "the event record's sides field lists this participant (event/battle-of-fahs-al-jullab-1165)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-almosala-1145, note: "the event record's sides field lists this participant (event/battle-of-almosala-1145)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q104178103" }

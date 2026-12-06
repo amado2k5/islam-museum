@@ -11,6 +11,9 @@ summary:
   tr: "Kuzey Afrika'da özerk bir devlet (1516–1830)."
   id: "Sebuah negara otonom di Afrika Utara (1516–1830)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-djidioua-1694, note: "the event record's sides field lists this participant (event/battle-of-djidioua-1694)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-djebel-amour-1679, note: "the event record's sides field lists this participant (event/battle-of-djebel-amour-1679)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q3045696" }
 provenance:

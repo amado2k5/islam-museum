@@ -20,6 +20,7 @@ provenance:
   run: lib-tarikh-khulafa-batch-49
 died: { edtf: "1406", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Inba al-Ghumr" }
 relations:
+  - { type: participated_in, target: event/battle-of-cairo-1367, note: "the event record's sides field lists this participant (event/battle-of-cairo-1367)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mutadid-billah-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/cairo, note: "Sixth Abbasid caliph of Cairo, 763-808.", sources: [source/tarikh-khulafa-minhaj-1434], confidence: high }

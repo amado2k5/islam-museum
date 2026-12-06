@@ -12,6 +12,7 @@ summary:
   id: "Sebuah negara di Asia Barat (1751–1794)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-chamchamal-1774, note: "the event record's sides field lists this participant (event/battle-of-chamchamal-1774)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-baneh-1777, note: "the event record's sides field lists this participant (event/battle-of-baneh-1777)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/nomisma, source/encyclopaedia-of-islam-2, source/oxford-dictionary-of-islam]
 external_ids: { wikidata: "Q146597", nomisma: "zand" }

@@ -49,6 +49,7 @@ occupations:
     note: "The Prophet's envoy to Jayfar and Abd, the two rulers of Uman."
     sources: [source/tdv-elci]
 relations:
+  - { type: participated_in, target: event/battle-of-dathin, note: "the event record's sides field names this commander (event/battle-of-dathin)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-al-kiryawn, note: "the event record's sides field names this commander (event/battle-of-al-kiryawn)", sources: [source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/battle-of-ajnadayn, note: "the event record's sides field names this commander (event/battle-of-ajnadayn)", sources: [source/futuh-buldan-maarif-1407, source/encyclopaedia-of-islam-2, source/tarikh-khalifa-umari-1985] }
   - { type: participated_in, target: event/alexandria-unrest-25, note: "the event record's sides field names this commander (event/alexandria-unrest-25)", sources: [source/kamil-ibn-al-athir] }

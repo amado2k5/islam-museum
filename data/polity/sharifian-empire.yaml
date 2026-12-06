@@ -12,6 +12,9 @@ summary:
   id: "Nama historis yang diberikan kepada Maroko."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-djidioua-1694, note: "the event record's sides field lists this participant (event/battle-of-djidioua-1694)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-djebel-amour-1679, note: "the event record's sides field lists this participant (event/battle-of-djebel-amour-1679)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-chelif-1701, note: "the event record's sides field lists this participant (event/battle-of-chelif-1701)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-agueddin-1847, note: "the event record's sides field lists this participant (event/battle-of-agueddin-1847)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q12183875" }

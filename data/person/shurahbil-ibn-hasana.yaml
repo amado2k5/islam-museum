@@ -27,6 +27,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "ذُكر في أصحاب النبي المهاجرين إلى الحبشة؛ مسجّل في الإطار السني للمتحف" }
 relations:
+  - { type: participated_in, target: event/battle-of-fahl-13, note: "the event record's sides field lists this participant (event/battle-of-fahl-13)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: child_of, target: person/hasana-umm-shurahbil, sources: [source/ibn-hisham-saqqa] }
   - { type: sibling_of, target: person/junada-ibn-sufyan, sources: [source/ibn-hisham-saqqa] }
   - { type: sibling_of, target: person/jabir-ibn-sufyan, sources: [source/ibn-hisham-saqqa] }

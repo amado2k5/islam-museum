@@ -45,6 +45,7 @@ external_ids:
   wikidata: Q3708094
   nomisma: "seljuqs"
 relations:
+- { type: participated_in, target: event/battle-of-didgori-1121, note: "the event record's sides field lists this participant (event/battle-of-didgori-1121)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - { type: participated_in, target: event/battle-of-ayn-saylam-1086, note: "the event record's sides field lists this participant (event/battle-of-ayn-saylam-1086)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - { type: had_capital, target: place/nishapur, sources: [source/wikidata] }
 - {type: participated_in, target: event/battle-of-dandanqan-1040, sources: [source/encyclopaedia-of-islam-2], note: 'The record''s own prose: with Mas''ud''s defeat at Dandanqan in 431/1040 the Seljuks took Khurasan (EI2 vol. 8 p. 1004). Audit S12, 13 Nov 2026.'}

@@ -40,6 +40,8 @@ end:
   - source/wikidata
 external_ids:
   wikidata: Q600524
+relations:
+  - { type: participated_in, target: event/battle-of-burmi-1903, note: "the event record's sides field lists this participant (event/battle-of-burmi-1903)", sources: [source/tarikh-islam-hasan-ibrahim] }
 sources:
 - source/wikidata
 - source/oxford-dictionary-of-islam

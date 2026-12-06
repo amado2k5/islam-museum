@@ -17,6 +17,7 @@ died:
   derived: true
   note: "شوال 615هـ مات فجأة مخموراً فيما ذكر ابن العماد عن العبر؛ التحويل مشتق {cite:shadharat-dhahab p. 64}."
 relations:
+  - { type: participated_in, target: event/battle-of-buzaa-615, note: "the event record's sides field names this commander (event/battle-of-buzaa-615)", sources: [source/mirat-al-zaman-risala-2013-v22] }
   - { type: ruler_of, target: place/konya, sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research

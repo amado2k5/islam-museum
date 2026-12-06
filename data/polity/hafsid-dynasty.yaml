@@ -39,6 +39,7 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/battle-of-fajj-al-naam-1318, note: "the event record's sides field lists this participant (event/battle-of-fajj-al-naam-1318)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-biskra-1401, note: "the event record's sides field lists this participant (event/battle-of-biskra-1401)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: successor_of
   target: polity/almohad-caliphate

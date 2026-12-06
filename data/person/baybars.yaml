@@ -24,6 +24,7 @@ external_ids: { wikidata: "Q192960", nomisma: "baybars_i", viaf: "23581685" }
 born: { edtf: "1223~", precision: year, status: tradition, derived: true, note: "ولد نحو سنة 620هـ", sources: [source/shadharat-dhahab] }
 died: { edtf: "1277", hijri: "0676", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي بدمشق سنة 676هـ {cite:shadharat-dhahab}", sources: [source/shadharat-dhahab] }
 relations:
+  - { type: participated_in, target: event/battle-of-elbistan-1277, note: "the event record's sides field names this commander (event/battle-of-elbistan-1277)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: patron_of, target: building/mosque-of-al-zahir-baybars, note: "the building record's patron field names this record (building/mosque-of-al-zahir-baybars)", sources: [source/yeomans-islamic-cairo-2006] }
   - { type: born_in, target: place/unknown, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: born_in, target: place/cumania, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

@@ -12,6 +12,10 @@ summary:
   id: "Sebuah entitas multi-etnis yang kompleks di Eropa Barat dan Tengah (800/962–1806)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-eperjes-1685, note: "the event record's sides field lists this participant (event/battle-of-eperjes-1685)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-dorylaeum-1147, note: "the event record's sides field lists this participant (event/battle-of-dorylaeum-1147)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-djakovo-1537, note: "the event record's sides field lists this participant (event/battle-of-djakovo-1537)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-cenei-1696, note: "the event record's sides field lists this participant (event/battle-of-cenei-1696)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-batocina-1689, note: "the event record's sides field lists this participant (event/battle-of-batocina-1689)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-banja-luka-1737, note: "the event record's sides field lists this participant (event/battle-of-banja-luka-1737)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata, source/nomisma, source/encyclopaedia-of-islam-2]
