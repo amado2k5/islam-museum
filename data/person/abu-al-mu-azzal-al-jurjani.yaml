@@ -1,0 +1,10 @@
+id: person/abu-al-mu-azzal-al-jurjani
+class: person
+label: { ar: "أبو المُعَذَّل الجُرْجَاني" }
+summary:
+  ar: "روى أبو المعذل الجرجاني عن زكريا بن أبي زائدة وغيره، وروى عنه محبوب بن مسعود البجلي. كما خرج إلى مكة مع جماعة."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-7" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/zakria-ibn-abi-zaidh, note: "شاهد المصدر: حدث عن زكريا بن أبي زَائِدَة، وغيره. — reader page 962", sources: [source/mutanif-khatib-shamela-1603] }

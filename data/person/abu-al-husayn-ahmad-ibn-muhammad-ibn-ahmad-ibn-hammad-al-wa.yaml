@@ -1,0 +1,13 @@
+id: person/abu-al-husayn-ahmad-ibn-muhammad-ibn-ahmad-ibn-hammad-al-wa
+class: person
+label: { ar: "أبو الحُسَين أحمد بن محمد بن أحمد بن حماد الوَاعِظ" }
+summary:
+  ar: "هو مولى بني هاشم، روى عن القاضي أبي عبد الله المحاملي، ويوسف بن يعقوب بن إسحاق بن البهلول، وعلي بن محمد بن عبيد، وحمزة بن القاسم الهاشمي."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-8" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/bani-hasham, note: "شاهد المصدر: مولى بني هاشم — reader page 974", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/al-qadi-abi-abd-allah-al-mahamli, note: "شاهد المصدر: حدث عن القاضي أبي عبد الله المَحَامِلِي — reader page 974", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/yusuf-ibn-yqub-ibn-ishaq-ibn-al-bahlul, note: "شاهد المصدر: ويوسف بن يعقوب بن إسحاق بن البُهْلُول — reader page 974", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/ali-ibn-muhammad-ibn-ubayd, note: "شاهد المصدر: وعلي بن محمد بن عُبَيْد — reader page 974", sources: [source/mutanif-khatib-shamela-1603] }

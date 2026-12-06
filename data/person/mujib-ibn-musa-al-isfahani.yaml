@@ -1,0 +1,10 @@
+id: person/mujib-ibn-musa-al-isfahani
+class: person
+label: { ar: "مُجِيْبُ بن مُوسى الأصبهاني" }
+summary:
+  ar: "كان مُجِيْبُ بن مُوسى الأصبهاني خادمًا لسفيان الثوري وروى عنه، كما روى عنه عبد الرحمن بن عمر رسته وأحمد بن عصام."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-8" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/sufyan-al-thawri, note: "شاهد المصدر: خَادِمُ سُفيانَ الثَوري، حدث عن الثوري — reader page 985", sources: [source/mutanif-khatib-shamela-1603] }
