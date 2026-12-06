@@ -1,0 +1,9 @@
+---
+id: passage/hamasa-abu-tammam-ritha-306
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/hamasa-abu-tammam-ritha-306.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/hamasa-abu-tammam|L'enthousiasme d'Abi Tammam]], et sa référence figure dans ses archives 306. {cite:hamasa-abu-tammam-ed-1916 306} Le registre du musée le classe comme un fragment d'un livre. {cite:hamasa-abu-tammam-ed-1916 306} Son texte dans les archives du musée est un court extrait lisible par machine à partir de la page 306 d'un exemplaire numérisé du livre, qui n'a pas été corrigé. {cite:hamasa-abu-tammam-ed-1916 306}
