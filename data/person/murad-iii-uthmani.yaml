@@ -19,6 +19,13 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-veszprem, note: "the event record's sides field lists this participant (event/siege-of-veszprem)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-varpalota-1593, note: "the event record's sides field lists this participant (event/siege-of-varpalota-1593)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-tbilisi-1582, note: "the event record's sides field lists this participant (event/siege-of-tbilisi-1582)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-tbilisi-1579, note: "the event record's sides field lists this participant (event/siege-of-tbilisi-1579)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-tata-1593, note: "the event record's sides field lists this participant (event/siege-of-tata-1593)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-szekesfehervar-1593, note: "the event record's sides field lists this participant (event/siege-of-szekesfehervar-1593)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-shamakhi-1578, note: "the event record's sides field lists this participant (event/siege-of-shamakhi-1578)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-malacca-1575, note: "the event record's sides field lists this participant (event/siege-of-malacca-1575)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-johor-1587, note: "the event record's sides field lists this participant (event/siege-of-johor-1587)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-gyor-1594, note: "the event record's sides field lists this participant (event/siege-of-gyor-1594)", sources: [source/tarikh-islam-hasan-ibrahim] }

@@ -12,6 +12,8 @@ summary:
   id: "Sebuah negara abad pertengahan di Eropa Timur."
 wings: []
 relations:
+  - { type: participated_in, target: event/siege-of-tbilisi-1386, note: "the event record's sides field lists this participant (event/siege-of-tbilisi-1386)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/siege-of-tbilisi-1226, note: "the event record's sides field lists this participant (event/siege-of-tbilisi-1226)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/inal-campaign-to-abkhazia-1414, note: "the event record's sides field lists this participant (event/inal-campaign-to-abkhazia-1414)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-didgori-1121, note: "the event record's sides field lists this participant (event/battle-of-didgori-1121)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
   - { type: participated_in, target: event/battle-of-bolnisi-1228, note: "the event record's sides field lists this participant (event/battle-of-bolnisi-1228)", sources: [source/kamil-ibn-al-athir, source/wikidata] }

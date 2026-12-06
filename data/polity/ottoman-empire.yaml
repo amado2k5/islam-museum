@@ -71,6 +71,7 @@ status:
   completeness: 1
   generated_by: Claude Sonnet 5.5; facts (label, dates, capitals, predecessors) read from the local Wikidata CC0 subset; no prose yet, needs a cited narrative from a history book
 relations:
+  - { type: participated_in, target: event/siege-of-thessalonica-1383, note: "the event record's sides field lists this participant (event/siege-of-thessalonica-1383)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/second-battle-of-krithia-1915, note: "the event record's sides field lists this participant (event/second-battle-of-krithia-1915)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/second-battle-of-gaza-1917, note: "the event record's sides field lists this participant (event/second-battle-of-gaza-1917)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/second-battle-of-amman-1918, note: "the event record's sides field lists this participant (event/second-battle-of-amman-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

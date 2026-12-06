@@ -30,6 +30,7 @@ start:
   sources:
   - source/tarikh-ibn-khaldun-ibar
 relations:
+- { type: participated_in, target: event/siege-of-zovk, note: "the event record's sides field lists this participant (event/siege-of-zovk)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/siege-of-erzurum-1243, note: "the event record's sides field lists this participant (event/siege-of-erzurum-1243)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/siege-of-cotyaeum-1182, note: "the event record's sides field lists this participant (event/siege-of-cotyaeum-1182)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/siege-of-antalya-1207, note: "the event record's sides field lists this participant (event/siege-of-antalya-1207)", sources: [source/kamil-ibn-al-athir, source/wikidata] }

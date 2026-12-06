@@ -24,6 +24,8 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1416", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami" }
 died: { edtf: "1497", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami" }
 relations:
+  - { type: participated_in, target: event/siege-of-szekesfehervar-1490, note: "the event record's sides field lists this participant (event/siege-of-szekesfehervar-1490)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-samarkand-1494, note: "the event record's sides field lists this participant (event/siege-of-samarkand-1494)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-malaga-892, note: "the event record's sides field lists this participant (event/siege-of-malaga-892)", sources: [source/nafh-tib-maqqari] }
   - { type: participated_in, target: event/siege-of-malaga-1487, note: "the event record's sides field lists this participant (event/siege-of-malaga-1487)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/siege-of-loja-1482, note: "the event record's sides field lists this participant (event/siege-of-loja-1482)", sources: [source/tarikh-islam-hasan-ibrahim] }

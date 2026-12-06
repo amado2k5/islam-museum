@@ -50,6 +50,9 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata]
 relations:
+  - { type: participated_in, target: event/siege-of-yerevan-1616, note: "the event record's sides field lists this participant (event/siege-of-yerevan-1616)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-van-1605, note: "the event record's sides field lists this participant (event/siege-of-van-1605)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-shamakhi-1607, note: "the event record's sides field lists this participant (event/siege-of-shamakhi-1607)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-ganja-1606, note: "the event record's sides field lists this participant (event/siege-of-ganja-1606)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-esztergom-1605, note: "the event record's sides field lists this participant (event/siege-of-esztergom-1605)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-dimdim, note: "the event record's sides field lists this participant (event/siege-of-dimdim)", sources: [source/tarikh-islam-hasan-ibrahim] }

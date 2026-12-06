@@ -18,4 +18,5 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "652~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari / Tarikh-i Sistan" }
 relations:
+  - { type: participated_in, target: event/sijistan-campaign-rabi, note: "the event record's sides field names this commander (event/sijistan-campaign-rabi)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/zaranj, note: "From text: of Zaranj", sources: [source/futuh-buldan-maarif-1407], confidence: low }

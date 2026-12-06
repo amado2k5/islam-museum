@@ -42,6 +42,7 @@ capitals:
 - place: place/baghdad
 - place: place/cairo
 relations:
+- { type: participated_in, target: event/siege-of-shushtar-1225, note: "the event record's sides field lists this participant (event/siege-of-shushtar-1225)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/sack-of-erbil-1236, note: "the event record's sides field lists this participant (event/sack-of-erbil-1236)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/capture-of-loulon-879, note: "the event record's sides field lists this participant (event/capture-of-loulon-879)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-the-cilician-gates-878, note: "the event record's sides field lists this participant (event/battle-of-the-cilician-gates-878)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

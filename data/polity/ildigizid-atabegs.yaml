@@ -41,6 +41,8 @@ end:
   sources:
   - source/tarikh-islam-hasan-ibrahim
 external_ids: { wikidata: "Q428400" }
+relations:
+  - { type: participated_in, target: event/siege-of-tabriz-1225, note: "the event record's sides field lists this participant (event/siege-of-tabriz-1225)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/tarikh-islam-hasan-ibrahim
 provenance:

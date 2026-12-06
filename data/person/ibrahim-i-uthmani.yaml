@@ -19,6 +19,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-thodorou-1645, note: "the event record's sides field lists this participant (event/siege-of-thodorou-1645)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-rethymno-1646, note: "the event record's sides field lists this participant (event/siege-of-rethymno-1646)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-chania-1645, note: "the event record's sides field lists this participant (event/siege-of-chania-1645)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-candia-1648, note: "the event record's sides field lists this participant (event/siege-of-candia-1648)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }

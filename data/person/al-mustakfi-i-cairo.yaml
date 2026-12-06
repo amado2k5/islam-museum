@@ -17,6 +17,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1303", calendar: julian, precision: year }, end: { edtf: "1340", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
 relations:
+  - { type: participated_in, target: event/siege-of-tlemcen-1335, note: "the event record's sides field lists this participant (event/siege-of-tlemcen-1335)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-patras-1338, note: "the event record's sides field lists this participant (event/siege-of-patras-1338)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-oujda-1314, note: "the event record's sides field lists this participant (event/siege-of-oujda-1314)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-mudanya-1321, note: "the event record's sides field lists this participant (event/siege-of-mudanya-1321)", sources: [source/tarikh-islam-hasan-ibrahim] }

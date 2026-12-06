@@ -34,6 +34,7 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: participated_in, target: event/siege-of-toledo-930, note: "the event record's sides field lists this participant (event/siege-of-toledo-930)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-naples-958, note: "the event record's sides field lists this participant (event/siege-of-naples-958)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-madrid-932, note: "the event record's sides field lists this participant (event/siege-of-madrid-932)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-lerida-942, note: "the event record's sides field lists this participant (event/siege-of-lerida-942)", sources: [source/tarikh-islam-hasan-ibrahim] }

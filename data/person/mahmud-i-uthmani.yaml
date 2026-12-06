@@ -19,6 +19,9 @@ regions: [anatolia-balkans]
 born: { edtf: "1696", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Agrees with Wikidata Q199481 (P569, a statement without a reference), item revision 2565443611, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1754", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q199481 (P570, a statement with a reference), item revision 2565443611.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/sieges-of-tiberias-1742, note: "the event record's sides field lists this participant (event/sieges-of-tiberias-1742)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-uzice-1737, note: "the event record's sides field lists this participant (event/siege-of-uzice-1737)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-urmia-1731, note: "the event record's sides field lists this participant (event/siege-of-urmia-1731)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-perekop-1736, note: "the event record's sides field lists this participant (event/siege-of-perekop-1736)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-ochakov-1737, note: "the event record's sides field lists this participant (event/siege-of-ochakov-1737)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-mosul-1743, note: "the event record's sides field lists this participant (event/siege-of-mosul-1743)", sources: [source/dawlat-uthmaniyya-salabi] }

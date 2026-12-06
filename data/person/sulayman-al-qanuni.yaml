@@ -19,6 +19,12 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/sieges-of-oran-mers-el-kebir-1563, note: "the event record's sides field lists this participant (event/sieges-of-oran-mers-el-kebir-1563)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-vienna-935, note: "the event record's sides field lists this participant (event/siege-vienna-935)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-van-1548, note: "the event record's sides field lists this participant (event/siege-of-van-1548)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-temesvar-1552, note: "the event record's sides field lists this participant (event/siege-of-temesvar-1552)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-szigetvar-1566, note: "the event record's sides field lists this participant (event/siege-of-szigetvar-1566)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-sambhal-1526, note: "the event record's sides field lists this participant (event/siege-of-sambhal-1526)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-qatif-1551, note: "the event record's sides field lists this participant (event/siege-of-qatif-1551)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-pest-1542, note: "the event record's sides field lists this participant (event/siege-of-pest-1542)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-pest-1541, note: "the event record's sides field lists this participant (event/siege-of-pest-1541)", sources: [source/tarikh-islam-hasan-ibrahim] }

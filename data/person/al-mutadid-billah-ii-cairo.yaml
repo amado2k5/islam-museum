@@ -24,6 +24,7 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1380", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 died: { edtf: "1441", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 relations:
+  - { type: participated_in, target: event/siege-of-samsun-1420, note: "the event record's sides field lists this participant (event/siege-of-samsun-1420)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-patras-1429, note: "the event record's sides field lists this participant (event/siege-of-patras-1429)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-mukha-1423, note: "the event record's sides field lists this participant (event/siege-of-mukha-1423)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-malta-1429, note: "the event record's sides field lists this participant (event/siege-of-malta-1429)", sources: [source/tarikh-ibn-khaldun-ibar] }
