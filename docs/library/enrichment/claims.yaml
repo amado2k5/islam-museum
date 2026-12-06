@@ -1298,34 +1298,41 @@ claims:
     agent: "Claude Code subagent (prose-gaps assembler, Sonnet 5.5)"
     state: done
     date: "2026-12-03"
+  - id: c-20261205-prose-gaps-devin-building-44
+    gap: prose.missing.ar
+    class: building
+    slugs: [saiyad-usman-mosque-tomb, sarkhej-roza, shah-e-alam-roza, shahpur-mosque-ahmedabad, sheikh-ali-al-bakka-mosque, shurbagi-mosque-alexandria, sidi-bashir-mosque, sidi-saiyyed-mosque, sinan-pasha-mosque-cairo, sulayman-agha-al-silahdar-mosque, sulayman-pasha-mosque-citadel, tarabay-al-sharifi-mausoleum, zeenat-ul-masajid]
+    agent: "Devin (prose-gaps building, Archnet dossiers)"
+    state: done       
+    date: "2026-12-05"
+  - id: c-20261205-prose-gaps-devin-building-45
+    gap: prose.missing.ar
+    class: building
+    slugs: [ahi-yusuf-mosque-tomb, arap-baba-mescidi, cifte-minareli-madrasa, derbent-juma-mosque, elvan-celebi-mosque, ennejma-ezzahra, madrasa-bu-inaniyya-miknas, mosque-of-cristo-de-la-luz, parizad-madrasa, qasr-al-hayr-al-gharbi, qasr-al-hayr-al-sharqi, seyyid-battal-gazi-tomb, tomb-of-mustafa-turabi, yakutiye-madrasa, yesil-mosque-iznik]
+    agent: "Devin (prose-gaps building, TEI epigraphie fiches)"
+    state: in_progress
+    date: "2026-12-05"
   - id: c-20261204-prose-gaps-claude-claude-person-cdx-1
     gap: prose
     class: person
     slugs: [abd-al-rahman-ibn-al-harith, abdallah-ibn-abdallah-ibn-umar, abdallah-ibn-utba-ibn-masud, abu-al-ghazi-bahadur, ageng-tirtayasa, al-hajj-umar-tal, al-mundhir-ibn-imri-al-qays, al-qasim-ibn-hammud, alaeddin-pasha, ali-ibn-hammud-al-nasir]
     agent: "Claude Code subagent (prose-gaps cdx drafter, Sonnet 5.5)"
-    state: done
     date: "2026-12-04"
   - id: c-20261205-deepseek-event-samani-first-rihla
     gap: prose
     class: event
     slugs: [samani-first-rihla-529]
     agent: "DeepSeek prose-gaps"
-    state: done
-    date: "2026-12-05"
     note: "packet deepseek-event-41; page drafted from al-Dhahabi, vol. 39 pp. 119-121, with a quote-checked dossier"
   - id: c-20261205-deepseek-concept-lion
     gap: prose
     class: concept
     slugs: [lion]
     agent: "DeepSeek prose-gaps"
-    state: done
-    date: "2026-12-05"
     note: "packet deepseek-concept-12; page drafted from Ibn Kathir p. 4809 with a quote-checked dossier"
   - id: c-20261205-deepseek-work-hayat-al-hayawan
     gap: prose
     class: work
     slugs: [hayat-al-hayawan]
     agent: "DeepSeek prose-gaps"
-    state: done
-    date: "2026-12-05"
     note: "packet deepseek-work-74; page drafted from EI2 vol. 2 pp. 121-122 with a quote-checked dossier"
