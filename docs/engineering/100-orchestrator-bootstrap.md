@@ -72,3 +72,5 @@ A box whose heartbeat is older than **20 minutes** while it has waiting work get
 ## 8. Read this next
 
 [Doc 105](105-fleet-findings-5-dec-2026.md) lists what went wrong on 5 December and the fixes (git fetch time, heartbeats, the feeder, the OCR out-of-memory retry bug, miner gates). Apply its rules before you trust any box's heartbeat.
+
+[Doc 106](106-fleet-updates-5-6-dec-2026.md) adds the later changes: two OCR A100s (`vast16`, `vast17`, two books each), four Shamela crawl sessions on `vast11`, how to rent and bring up a box, and the rule to estimate OCR time from pages that need OCR.
