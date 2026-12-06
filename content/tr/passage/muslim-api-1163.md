@@ -1,0 +1,12 @@
+---
+id: passage/muslim-api-1163
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-06, source: content/ar/passage/muslim-api-1163.md}
+---
+## Hadise Giriş
+Bu pasaj, 1163 numaralı hadislerdir [[work/sahih-muslim|Sahih Muslim]] Hadis-api'nin depo numaralandırmasına göre. {cite:hadith-api-fawazahmed0 ara-muslim 1163} Depo bölümüne göre "Camiler ve Namaz Yerler Kitabı"nda yer almakta olup, o bölümdeki numarası 3'tür. {cite:hadith-api-fawazahmed0 ara-muslim 1163} Muhammed Fouad Abdul Baqi'nin numaralarında sayısı 521'dir. {cite:hadith-api-fawazahmed0 ara-muslim 1163}
+
+## Peygamberlik Hadisleri Ansiklopedisi'nin Çevrilmiş Ansiklopedisi'nde
+Çevrilmiş Peygamberlik Hadisleri Ansiklopedisi bu hadisi özgün olarak tanımlar, doğruluğunu 'üzerinde anlaşılmış' olarak gösterir ve kaynaklarında Sahih al-Bukhari'nin 335 numarası ile Sahih Müslüman 521'i belirtir; bu ansiklopedinin kendisidir, müzenin hükümüdür değil. {cite:hadeethenc 3503 v1.8.0} Bölümün ansiklopedideki 3503 numaralı hadis ile bağlantısı, numaranın referanslarındaki uyumu ve bölümün metnindeki ayırt edici kelimelerin ansiklopedi metni ile uyumuna dayanır. {cite:hadeethenc 3503 v1.8.0}
