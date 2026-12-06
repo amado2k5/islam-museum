@@ -1,0 +1,12 @@
+---
+id: passage/tirmidhi-api-1467
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/tirmidhi-api-1467.md}
+---
+## Introduction au Hadith
+Ce passage est le hadith numéro 1467 dans [[work/jami-al-tirmidhi|Mosquée Al-Tirmidhi]] Selon la numérotation du référentiel de Hadith-API. {cite:hadith-api-fawazahmed0 ara-tirmidhi 1467} Il se trouve dans le « Livre de la chasse et de l'abattage du Messager d'Allah » selon la division du dépôt, et son numéro dans cette section est 5. {cite:hadith-api-fawazahmed0 ara-tirmidhi 1467}
+
+## Diplômes d'études
+Les diplômes des érudits, autant que possible, sont publiés par le dépôt Hadith-API pour chaque érudit sous leur nom. Ce sont les décisions de leurs auteurs, et non celles du musée : Al-Albani : Munkar ; Zubair Ali Zai : Sahih Mutawah. {cite:hadith-api-fawazahmed0 ara-tirmidhi 1467}
