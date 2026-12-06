@@ -25,4 +25,5 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: authored, target: work/al-targhib-wa-al-tarhib-mundhiri, note: "the work record's authors field names this record", sources: [source/targhib-tarhib-qayyima] }
   - { type: lived_in, target: place/misr, note: "From text: of Egypt", sources: [source/wafayat-ayan, source/targhib-tarhib-qayyima], confidence: low }

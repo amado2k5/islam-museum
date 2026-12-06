@@ -26,6 +26,7 @@ roles: [scholar, translator]
 regions: [egypt-nile, andalus-europe]
 wings: [people, living]
 relations:
+  - { type: authored, target: work/quran-new-translation-abdel-haleem, note: "the work record's authors field names this record", sources: [source/oup-abdel-haleem-quran, source/wikipedia-abdel-haleem-en] }
   - { type: lived_in, target: place/london, confidence: low, note: "Associated with London per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
 faith:
   - value: unknown

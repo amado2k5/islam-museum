@@ -32,6 +32,7 @@ faith:
     sources: [source/wikipedia-ragheb-al-sergani-en, source/wikipedia-ragheb-al-sergani-ar, source/wikidata-ragheb-al-sergani]
 external_ids: { wikidata: "Q7282965" }
 relations:
+  - { type: authored, target: work/what-did-muslims-bring-to-the-world, note: "the work record's authors field names this record", sources: [source/assabile-ragheb-el-sergani, source/wikipedia-ragheb-al-sergani-ar] }
   - { type: born_in, target: place/el-mahalla-el-kubra, sources: [source/wikidata-ragheb-al-sergani], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q312723)" }
 sources: [source/wikipedia-ragheb-al-sergani-en, source/wikipedia-ragheb-al-sergani-ar, source/wikidata-ragheb-al-sergani, source/youtube-raghebelserganyst, source/assabile-ragheb-el-sergani, source/wikipedia-ragheb-al-sirjani]
 provenance:

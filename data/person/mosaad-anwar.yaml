@@ -25,6 +25,8 @@ regions: [egypt-nile]
 periods: [period/contemporary-era]
 born: { edtf: "1964~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Contemporary directory" }
 relations:
+  - { type: authored, target: work/hamasat-mosaad-anwar, note: "the work record's authors field names this record", sources: [source/assabile-mosaad-anwar] }
+  - { type: authored, target: work/the-ten-promised-paradise-mosaad-anwar, note: "the work record's authors field names this record", sources: [source/assabile-mosaad-anwar] }
   - { type: lived_in, target: place/misr, sources: [source/wikipedia-mosaad-anwar-ar, source/wikidata-mosaad-anwar, source/assabile-mosaad-anwar] }
 faith:
   - value: unknown

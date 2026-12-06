@@ -25,6 +25,7 @@ story_roles:
   - { role: poet, status: tradition, sources: [source/nihayat-al-arab-nuwayri-vol3-scan] }
 died: { edtf: "630~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba)" }
 relations:
+  - { type: authored, target: work/khutbat-aktham-ibn-sayfi, note: "the work record's authors field names this record", sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: lived_in, target: place/najd, note: "Tamim sage of the Najd/Yamama milieu per the pre-Islamic tradition; flagged for review.", sources: [source/encyclopaedia-of-islam-2], confidence: low }
 external_ids: { wikidata: Q6825435 }
 sources: [source/nihayat-al-arab-nuwayri-vol3-scan, source/encyclopaedia-of-islam-2, source/wikidata-aktham-ibn-sayfi]

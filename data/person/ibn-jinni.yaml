@@ -14,6 +14,7 @@ themes: [literature]
 died:
   { edtf: "1002-01-22~", hijri: "0392-02-28", calendar: julian, precision: day, status: tradition, derived: true, note: "يوم الجمعة لليلتين بقيتا من صفر 392 ببغداد، دفن بالخيزرانية؛ التحويل مشتق {cite:muntazam-ibn-al-jawzi j.7 p.221}" }
 relations:
+  - { type: authored, target: work/al-muhtasab-fi-tabyin-wujuh-shawadhdh-al-qiraat, note: "the work record's authors field names this record", sources: [source/itqan-suyuti] }
   - { type: died_in, target: place/baghdad, sources: [source/muntazam-ibn-al-jawzi] }
 provenance:
   layer: own-research
