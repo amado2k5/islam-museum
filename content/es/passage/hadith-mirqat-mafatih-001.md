@@ -1,0 +1,9 @@
+---
+id: passage/hadith-mirqat-mafatih-001
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-06, source: content/en/passage/hadith-mirqat-mafatih-001.md}
+---
+## Introducción a la sección
+Este clip está grabado en el museo desde [[work/mirqat-al-mafatih|Mirqat al-Mafatih Explicación de Mishkat al-Masabih]], y su referencia figura en sus registros 365. {cite:mirqat-al-mafatih-dar-kitab-vol7 365} El registro del museo lo clasifica como un fragmento de un libro. {cite:mirqat-al-mafatih-dar-kitab-vol7 365}
