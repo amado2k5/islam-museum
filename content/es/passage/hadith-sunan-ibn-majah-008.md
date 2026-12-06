@@ -1,0 +1,9 @@
+---
+id: passage/hadith-sunan-ibn-majah-008
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-06, source: content/en/passage/hadith-sunan-ibn-majah-008.md}
+---
+## Introducción a la sección
+Este clip está grabado en el museo desde [[work/sunan-ibn-majah|Sunnah Ibn Majah]], y su referencia está en sus registros 190. {cite:sunan-ibn-majah 190} El registro del museo lo clasifica como un fragmento de un libro. {cite:sunan-ibn-majah 190}
