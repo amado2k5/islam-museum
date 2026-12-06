@@ -524,6 +524,7 @@ open a new block on top with the new version and today's date.
 ### Data
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
+- 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
 - 18 new thin records from Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir), every sentence cited to its page; duplicate records the miner drafted (al-Ma'mun, al-Mu'tasim, Ali al-Sulayhi, Urwa ibn Mas'ud) were merged into the richer record as aliases and their prose appended.
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
 - 150 participated_in edges from the events' own sides field: each participant and commander the event record lists now carries the edge to that event, with the event's cited sources; no new fact.

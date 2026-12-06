@@ -21,6 +21,7 @@ summary:
 wings: [people]
 regions: [arabia]
 relations:
+  - { type: participated_in, target: event/battle-of-medina-elvira-899, note: "the event record's sides field lists this participant (event/battle-of-medina-elvira-899)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-fajj-al-naam-1318, note: "the event record's sides field lists this participant (event/battle-of-fajj-al-naam-1318)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-dhat-irq, note: "the event record's sides field lists this participant (event/battle-of-dhat-irq)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-buzaa-615, note: "the event record's sides field lists this participant (event/battle-of-buzaa-615)", sources: [source/mirat-al-zaman-risala-2013-v22] }

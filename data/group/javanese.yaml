@@ -12,6 +12,8 @@ summary:
   id: "Orang Jawa berasal dari bagian tengah dan timur pulau Jawa."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-nanggulon, note: "the event record's sides field lists this participant (event/battle-of-nanggulon)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-kroya, note: "the event record's sides field lists this participant (event/battle-of-kroya)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-gawok, note: "the event record's sides field lists this participant (event/battle-of-gawok)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-fort-vredeburg, note: "the event record's sides field lists this participant (event/battle-of-fort-vredeburg)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/attack-on-selarong, note: "the event record's sides field lists this participant (event/attack-on-selarong)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

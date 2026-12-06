@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/battle-of-nicopolis-1396, note: "the event record's sides field names this commander (event/battle-of-nicopolis-1396)", sources: [source/stoddard-arslan-hadir-1923] }
   - { type: born_in, target: place/edirne, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/aksehir, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-bayezid-i] }
   - { type: buried_in, target: place/bursa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

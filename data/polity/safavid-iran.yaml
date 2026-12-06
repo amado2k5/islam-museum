@@ -39,6 +39,16 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/battle-of-nahavand-1730, note: "the event record's sides field lists this participant (event/battle-of-nahavand-1730)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-murche-khort, note: "the event record's sides field lists this participant (event/battle-of-murche-khort)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-merv-1510, note: "the event record's sides field lists this participant (event/battle-of-merv-1510)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-mayan-1585, note: "the event record's sides field lists this participant (event/battle-of-mayan-1585)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-martqopi-1625, note: "the event record's sides field lists this participant (event/battle-of-martqopi-1625)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-marivan-1636, note: "the event record's sides field lists this participant (event/battle-of-marivan-1636)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-marabda-1625, note: "the event record's sides field lists this participant (event/battle-of-marabda-1625)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+- { type: participated_in, target: event/battle-of-kuskunkiran-1633, note: "the event record's sides field lists this participant (event/battle-of-kuskunkiran-1633)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-kurijan-1731, note: "the event record's sides field lists this participant (event/battle-of-kurijan-1731)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-koyun-gecidi-1578, note: "the event record's sides field lists this participant (event/battle-of-koyun-gecidi-1578)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 - { type: participated_in, target: event/battle-of-kochisar-1516, note: "the event record's sides field lists this participant (event/battle-of-kochisar-1516)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 - { type: participated_in, target: event/battle-of-kerh-1516, note: "the event record's sides field lists this participant (event/battle-of-kerh-1516)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 - { type: participated_in, target: event/battle-of-kemah-1548, note: "the event record's sides field lists this participant (event/battle-of-kemah-1548)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

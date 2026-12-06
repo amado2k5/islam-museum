@@ -41,6 +41,7 @@ end:
 external_ids:
   wikidata: Q600524
 relations:
+  - { type: participated_in, target: event/battle-of-kwatarkwashi-1903, note: "the event record's sides field lists this participant (event/battle-of-kwatarkwashi-1903)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-kano-1903, note: "the event record's sides field lists this participant (event/battle-of-kano-1903)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-burmi-1903, note: "the event record's sides field lists this participant (event/battle-of-burmi-1903)", sources: [source/tarikh-islam-hasan-ibrahim] }
 sources:

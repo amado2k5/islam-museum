@@ -12,6 +12,9 @@ summary:
   id: "Periode entitas Yunani (1832–1924 dan 1935–1973)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-livadeia-1897, note: "the event record's sides field lists this participant (event/battle-of-livadeia-1897)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-lesbos-1912, note: "the event record's sides field lists this participant (event/battle-of-lesbos-1912)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-lemnos-1913, note: "the event record's sides field lists this participant (event/battle-of-lemnos-1913)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-domokos-1897, note: "the event record's sides field lists this participant (event/battle-of-domokos-1897)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q209065" }

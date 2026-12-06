@@ -43,6 +43,7 @@ external_ids:
   nomisma: "ghaznavids"
   wikidata: Q249578
 relations:
+  - { type: participated_in, target: event/battle-of-nisa-1035, note: "the event record's sides field lists this participant (event/battle-of-nisa-1035)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ghazni-1151, note: "the event record's sides field lists this participant (event/battle-of-ghazni-1151)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ghazni-1148, note: "the event record's sides field lists this participant (event/battle-of-ghazni-1148)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ghazni-1117, note: "the event record's sides field lists this participant (event/battle-of-ghazni-1117)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

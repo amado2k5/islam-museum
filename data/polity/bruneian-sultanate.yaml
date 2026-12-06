@@ -12,6 +12,7 @@ summary:
   id: "Sebuah Kesultanan Melayu yang berbasis di Brunei di pantai utara Kalimantan."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-membakut-1846, note: "the event record's sides field lists this participant (event/battle-of-membakut-1846)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kota-batu-1578, note: "the event record's sides field lists this participant (event/battle-of-kota-batu-1578)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q887803" }
