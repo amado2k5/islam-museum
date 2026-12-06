@@ -20,6 +20,7 @@ periods: [period/abbasid-early]
 regions: [global]
 tags: [qiraat-browser, qiraat-works, qiraat-codex, qiraat-naqt, qiraat-khatt]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/itqan-suyuti] }
   - { type: about, target: concept/rasm-al-quran, sources: [source/itqan-suyuti] }
   - { type: mentions, target: person/abu-ubayd-al-qasim-ibn-sallam, sources: [source/itqan-suyuti] }
 sources: [source/itqan-suyuti]

@@ -25,6 +25,7 @@ authors: [person/wagdy-ghoneim]
 delivered: { by: person/wagdy-ghoneim }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-wagdy-ghoneim] }
   - { type: about, target: concept/trade-in-islam, sources: [source/assabile-wagdy-ghoneim] }
   - { type: about, target: concept/ihtikar, sources: [source/assabile-wagdy-ghoneim] }
   - { type: about, target: concept/najsh, sources: [source/assabile-wagdy-ghoneim] }

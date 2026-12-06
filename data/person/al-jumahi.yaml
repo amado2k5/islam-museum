@@ -1,0 +1,12 @@
+id: person/al-jumahi
+class: person
+label: { ar: "الجمحي" }
+summary:
+  ar: "كان الجمحي إماماً في الأدب، من أهل البصرة ومات ببغداد. ألف كتباً منها طبقات الشعراء الجاهليين والإسلاميين، وبيوتات العرب، وغريب القرآن. كان يقول بالقدر، وقال أهل الحديث إنه يُكتب عنه الشعر لا الحديث."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-54" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tabqat-al-shra-al-jahaliin-walasalamiin-447e08e05c6f, note: "شاهد المصدر: منها ⁦(طبقات الشعراء الجاهليين والإسلاميين - ط)⁩ — vol. 6 p. 146", sources: [source/al-aalam] }
+  - { type: authored, target: work/biutat-al-rb-d10082e17f87, note: "شاهد المصدر: و ⁦(بيوتات العرب)⁩ — vol. 6 p. 146", sources: [source/al-aalam] }
+  - { type: authored, target: work/gharib-al-qaran-3d6b0a567f39, note: "شاهد المصدر: و ⁦(غريب القرآن)⁩ — vol. 6 p. 146", sources: [source/al-aalam] }

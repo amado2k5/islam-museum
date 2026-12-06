@@ -22,6 +22,7 @@ structure: "Foreword of the Minister of Islamic Affairs as general supervisor of
 editions:
   - "Medina, King Fahd Complex for the Printing of the Holy Qur'an, 1433 AH, 632 pp., ISBN 978-603-8095-44-7 (source/muyassar-gharib-quran-king-fahd-1433)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/muyassar-gharib-quran-king-fahd-1433] }
   - { type: relies_on, target: work/al-tafsir-al-muyassar, sources: [source/muyassar-gharib-quran-king-fahd-1433] }
   - { type: about, target: concept/gharib-al-quran, sources: [source/muyassar-gharib-quran-king-fahd-1433] }
 sources: [source/muyassar-gharib-quran-king-fahd-1433]

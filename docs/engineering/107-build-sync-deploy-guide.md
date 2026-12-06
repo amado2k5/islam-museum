@@ -58,7 +58,7 @@ Started by GitHub, not by hand:
 - **Build islam.museum** (`build.yml`): the older one-job build, started by every push to `main`. It publishes nothing. It takes runners the founder's build may be waiting for (section 5).
 - **Validate** (`validate.yml`): the checks on every pull request.
 
-A trial build exists beside these since 6 December 2026: **Build islam.museum by language (fast)** (`build-fast.yml`, with its own `build-fast-rerun.yml`). It makes the same artifacts in a shorter order of work, has not run yet, and its runs cannot be deployed until the deploy workflows are told to accept them. See [108](108-build-speed-and-reliability.md).
+A trial build exists beside these since 6 December 2026: **Build islam.museum by language (fast)** (`build-fast.yml`, with its own `build-fast-rerun.yml`). It makes the same artifacts in a shorter order of work, has not run yet, and its runs are deployed only by its own deploys, **Deploy all parts to UAT (fast)** (`deploy-fast-uat-all-parts.yml`) and **Deploy all parts to production (fast)** (`deploy-fast-all-parts.yml`), which take the same inputs as the experimental ones. Neither has run yet. See [108](108-build-speed-and-reliability.md).
 
 The older paths still exist and are in section 14: the one-job build with `deploy.yml` / `deploy-uat.yml`, and the first by-language trial (`build-lang.yml`, `deploy-all-parts.yml`, `deploy-uat-all-parts.yml`, and one workflow per language and environment).
 
@@ -334,7 +334,7 @@ Read from the live addresses and the run list at that time. These figures go out
 - Graph database: synced 5 December 2026, 18:42 UTC (run 47554820681, incremental), from commit `6de036ee3929`; 95,118 nodes and 131,759 relationships; 47.6% and 32.9% of the Free tier.
 - So the graph is one day of `main` ahead of the site: records added on 5 December may be in the graph without a page yet. The next site deploy closes that; the sync after it, from the deployed commit, makes the two agree.
 - Graph API Worker: released 4 December 2026; health `ok`; last keep-alive write 5 December, 03:17 UTC.
-- The counts 93,517 nodes and 130,565 relationships, quoted on the Developers page, in the outreach post and in the film, were read before that sync and are now behind (ledger: `docs/audit/public-claims-audit-2026-11-15.md`).
+- The counts 93,517 nodes and 130,565 relationships, quoted on the Developers page, in the outreach post and in the film, were read before that sync. **Brought in line on 6 December 2026, 13:17 UTC** (section 17): the Developers paragraph in `main` (it reaches the site with the next build and deploy), the post's text and the film now say 95,118 and 131,759. No deploy and no sync had run between 02:10 and 13:17 UTC.
 
 **UAT**
 
@@ -359,3 +359,44 @@ Read from the live addresses and the run list at that time. These figures go out
 | The workbench's graph address | `site/src/pages/[lang]/graph/workbench/index.astro`, `site/src/lib/graph-views.ts` |
 | Times of the build, the deploy and the sync | runs 47356901336, 47404660894 and 47554820681 |
 | The state in section 15 | the deploy stamps and health addresses of section 9, and the list of hand-started runs, on 6 December 2026 between 02:05 and 02:15 UTC |
+
+## 17. After a production sync: the texts that quote the graph's size
+
+Every sync of the production database moves the two counts, and several texts a reader sees quote them. After a sync, read `https://api.islam.museum/v1/graph/health` (nodes, relationships, commit, time of sync) and `https://api.islam.museum/v1/graph/shape` (records, classes, relation types), then bring these in line. An agent can do all of it in one pull request; none of it is a deploy.
+
+Last done: 6 December 2026, for the sync of 5 December (95,118 nodes, 131,759 relationships, 78 relation types, commit `6de036ee3929`).
+
+| Text | Where | What to change |
+|---|---|---|
+| The Developers page's paragraph on the live graph | `developers.livegraph_1` in the seven `i18n/*.yaml` | The two counts, each in its language's own numerals and separators (Arabic-Indic digits in `ar`; a space in `fr`; a full stop in `es`, `tr`, `id`), and the number of relation types if it moved. Swapping a numeral is not translation. It reaches the site with the next build started after the merge and the deploy of that build |
+| The LinkedIn post and its notes | `docs/strategy/OUTREACH_AND_NEO4J_SHOWCASE.md`, sections 2, 3.1 and 7 | The counts, the Free-tier shares, the counts by kind behind each "More than", the teacher-to-student count, and the date read. A post already published is the founder's to edit |
+| The film | `marketing/neo4j-film/` | Capture, voice and render again (below); its README's table of claims |
+| The runbook's measurement | `docs/engineering/93-neo4j-graph-api.md`, section 2 | Add a dated line; keep the older ones |
+| The state sections | Section 15 of this guide, `docs/status.md` | A dated line |
+| The claims ledger | `docs/audit/public-claims-audit-2026-11-15.md`, item R22 | What was read, when, and what was changed |
+
+Left as they are, because each is a dated record of what was true on its day: ADR 0003, `docs/developers/GRAPH_SCHEMA_AND_INGESTION.md`, the two workbench guides, `marketing/graph-launch/README.md`, `docs/guides/GRAPH_UAT_TEST_SCRIPT.md` (it describes UAT), the decision record and the past entries of `CANARY.md`.
+
+**The film again.** It needs the live site and service, Node, ffmpeg and the local voice (`marketing/neo4j-film/.venv-voice`); about twenty minutes. From the repository root:
+
+```bash
+node marketing/neo4j-film/scripts/capture.mjs --site https://islam.museum
+```
+
+Then read every figure on the captured pages (the status lines of the 3D, whole-graph, matrix and shape pages; Baghdad's panel) and write them into `compositions/scale.html`, `v3d.html`, `whole.html`, `grid.html`, `agents.html` and `end.html` with the day's date; write the rounded counts into line `l05` of `script/en.json`. Then, inside `marketing/neo4j-film/`:
+
+```bash
+HYPERFRAMES_PYTHON="$PWD/.venv-voice/bin/python" node scripts/voice.mjs --only l05
+```
+
+```bash
+node scripts/retime.mjs && node scripts/build-beat.mjs && node scripts/build-audio.mjs && npm run check
+```
+
+```bash
+npm run render -- --quality delivery --video-frame-format png -o renders/islam-museum-neo4j-film-en.mp4
+```
+
+Look at a frame of every scene before the file is used, keep the earlier file beside the new one, and update the README's table. The footage, the audio and the renders are not kept in git. The finished files are in `~/Movies/islam-museum/neo4j-film/` on the founder's Mac.
+
+If the production site was deployed since the last capture, the pages themselves may have changed: look at each captured page, and at the positions the script clicks, before trusting the timing.

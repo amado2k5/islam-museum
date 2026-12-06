@@ -19,6 +19,7 @@ themes: [worship-and-the-pillars, zakat-and-sadaqa, non-muslim-minorities-under-
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/mission-of-amr-ibn-hazm-to-najran, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/amr-ibn-hazm, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: concept/jizya, sources: [source/ibn-hisham-saqqa] }

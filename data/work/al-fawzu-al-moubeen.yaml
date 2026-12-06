@@ -24,6 +24,7 @@ authors: [person/omar-abdelkafy]
 delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/al-fawz-al-mubin, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/mahabbat-al-nabi-lil-kawn, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: person/umar-ibn-al-khattab, sources: [source/assabile-omar-abdelkafy] }

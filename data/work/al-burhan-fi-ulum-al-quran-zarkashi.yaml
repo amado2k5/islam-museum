@@ -16,6 +16,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/burhan-dar-al-hadith-2006] }
 structure: "47 types (anwa'), listed in the author's preface: 1 occasions of revelation … 9 Meccan and Medinan … 13 collection … 23 grounds of the readings … 34 abrogation … 37 ambiguous verses on the attributes … 38 inimitability … 47 particles."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: about, target: concept/ulum-al-quran, sources: [source/burhan-dar-al-hadith-2006] }
   - { type: about, target: question/is-al-itqan-an-abridgement-of-al-burhan, sources: [source/burhan-dar-al-hadith-2006, source/thaqafat-al-mufassir-zarkashi-alexandria] }
   - { type: influenced, target: work/al-itqan-fi-ulum-al-quran, sources: [source/thaqafat-al-mufassir-zarkashi-alexandria] }

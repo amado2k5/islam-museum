@@ -1,0 +1,10 @@
+id: person/muhammad-ibn-zayd
+class: person
+label: { ar: "محمد بن زيد" }
+summary:
+  ar: "كان محمد بن زيد العلوي الحسني صاحب طبرستان والديلم، وولي الإمرة بعد وفاة أخيه الحسن بن زيد سنة 270 هـ. كان شجاعاً فاضلاً عارفاً بالأدب والشعر والتاريخ، وأصابته جراحات في واقعة مع محمد بن هارون."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-51" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/tabaristan, note: "شاهد المصدر: صاحب طبرستان والديلم — vol. 6 p. 132", sources: [source/al-aalam] }

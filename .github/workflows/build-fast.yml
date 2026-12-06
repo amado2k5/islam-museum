@@ -5,9 +5,8 @@ name: Build islam.museum by language (fast)
 # runs the same checks; what changes is the order of the work and how a runner is protected. The measurements and the
 # reasons are in docs/engineering/108-build-speed-and-reliability.md. It is manual-only and never touches Cloudflare.
 #
-# IT CANNOT BE DEPLOYED YET: the deploy workflows accept runs of build-lang.yml or build-exp.yml by name
-# (deploy-lang-env.yml, deploy-shared-env.yml). Until the founder has tried this build and asks for the deploys to
-# accept it, a run of it is a trial to compare with build-exp.yml, and nothing else.
+# Its runs are deployed only by the fast deploys, "Deploy all parts to UAT (fast)" and "Deploy all parts to production
+# (fast)" (deploy-fast-uat-all-parts.yml, deploy-fast-all-parts.yml); the other deploys refuse them by name.
 #
 # Differences from build-exp.yml:
 #
@@ -455,7 +454,7 @@ jobs:
             echo "- Pages: $(find "dist/$BUILD_LANG" -name '*.html' | wc -l)"
             echo "- Files: $(find "dist/$BUILD_LANG" "dist/pagefind-$BUILD_LANG" -type f | wc -l), $(du -sm "dist/$BUILD_LANG" "dist/pagefind-$BUILD_LANG" | awk '{s+=$1} END {print s}') MB unpacked"
             echo
-            echo "A trial build: the deploy workflows do not accept runs of this workflow yet."
+            echo "Deploy it with **Deploy all parts to UAT (fast)** or **Deploy all parts to production (fast)**, build_run_id \`${{ github.run_id }}\`."
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload this language's pages and search index
         if: steps.want.outputs.go == 'true'
@@ -582,7 +581,7 @@ jobs:
             echo "- Commit: \`${{ github.sha }}\` (${{ github.ref_name }})"
             echo "- Files: $(find dist -type f | wc -l), $(du -sm dist | cut -f1) MB unpacked"
             echo
-            echo "A trial build: the deploy workflows do not accept runs of this workflow yet."
+            echo "Deploy it with **Deploy all parts to UAT (fast)** or **Deploy all parts to production (fast)**, build_run_id \`${{ github.run_id }}\`."
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload the shared parts
         if: steps.want.outputs.go == 'true'

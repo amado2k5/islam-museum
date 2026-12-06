@@ -27,6 +27,7 @@ periods: [period/contemporary-era]
 regions: [egypt-nile]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/iqtisad-fikr-islami-shalabi-1993] }
   - { type: about, target: question/shahadat-al-istithmar, sources: [source/iqtisad-fikr-islami-shalabi-1993] }
   - { type: about, target: concept/riba, sources: [source/iqtisad-fikr-islami-shalabi-1993] }
 sources: [source/iqtisad-fikr-islami-shalabi-1993]

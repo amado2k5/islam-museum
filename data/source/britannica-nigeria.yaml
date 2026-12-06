@@ -1,0 +1,29 @@
+id: source/britannica-nigeria
+class: source
+kind: tertiary
+type: webpage
+label:
+  ar: "«Nigeria»، Encyclopaedia Britannica"
+  en: "Nigeria (Encyclopaedia Britannica)"
+summary:
+  ar: "صفحة «Nigeria» على موقع Encyclopaedia Britannica؛ قُرئت في 6 ديسمبر 2026، في موضوع: دولة غرب أفريقيا المطلة على خليج غينيا، أكثر دول أفريقيا سكاناً، استقلت عن بريطانيا سنة 1960 وعاصمتها أبوجا."
+  en: "The page \"Nigeria\" on the Encyclopaedia Britannica website; read on 6 December 2026 for: the West African state on the Gulf of Guinea, Africa's most populous country, independent from Britain in 1960 with capital Abuja."
+  ur: "Encyclopaedia Britannica کی ویب سائٹ پر صفحہ «Nigeria»؛ 6 دسمبر 2026 کو پڑھا گیا، اس موضوع کے لیے: مغربی افریقہ میں خلیج گنیہ کے کنارے واقع ریاست، افریقہ کی سب سے زیادہ آبادی والی ملک، 1960 میں برطانیہ سے آزادی، دارالحکومت ابوجا۔"
+  fr: "La page « Nigeria » du site de l'Encyclopaedia Britannica ; lue le 6 décembre 2026 pour : l'État ouest-africain sur le golfe de Guinée, le pays le plus peuplé d'Afrique, indépendant du Royaume-Uni en 1960, capitale Abuja."
+  es: "La página «Nigeria» del sitio de la Encyclopaedia Britannica; leída el 6 de diciembre de 2026 para: el Estado de África occidental en el golfo de Guinea, el país más poblado de África, independiente del Reino Unido en 1960, capital Abuya."
+  tr: "Encyclopaedia Britannica web sitesindeki \"Nijerya\" sayfası; 6 Aralık 2026'da şu konuda okundu: Gine Körfezi kıyısındaki Batı Afrika devleti, Afrika'nın en kalabalık ülkesi, 1960'ta Birleşik Krallık'tan bağımsız, başkent Abuja."
+  id: "Halaman \"Nigeria\" di situs web Encyclopaedia Britannica; dibaca pada 6 Desember 2026, dengan topik: negara Afrika Barat di Teluk Guinea, negara terpadat di Afrika, merdeka dari Inggris pada 1960, ibu kota Abuja."
+title: "Nigeria"
+publisher: "Encyclopaedia Britannica"
+issued: { date-parts: [[2026]] }
+language: en
+URL: "https://www.britannica.com/place/Nigeria"
+reliability_note: "Read on 6 Dec 2026 in a real browser (Playwright) after direct fetches returned HTTP 403; article text captured from the rendered page. A reference page revised over time; statements are given as the page stated them on that day."
+open_access: true
+provenance:
+  source: "https://www.britannica.com/place/Nigeria, read on 6 Dec 2026"
+  generated_by: "Devin (SWE-2 Flash)"
+  model: "SWE-2 Flash"
+  run: devin-enrich-queue-batch-1
+status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Flash)" }
+sources: [source/britannica-nigeria]

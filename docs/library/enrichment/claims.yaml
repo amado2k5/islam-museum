@@ -1343,3 +1343,29 @@ claims:
     slugs: [hayat-al-hayawan]
     agent: "DeepSeek prose-gaps"
     note: "packet deepseek-work-74; page drafted from EI2 vol. 2 pp. 121-122 with a quote-checked dossier"
+  - id: c-20261206-devin-enrich-place-batch1
+    gap: prose.missing.ar
+    class: place
+    slugs: [saudi-arabia, kuwait, sudan, united-arab-emirates, nigeria, kuala-lumpur]
+    agent: "Devin (SWE-2 Flash, prose-gaps lane worker)"
+    state: done
+    date: "2026-12-06"
+    prs: [9767]
+    note: "Arabic pages from Encyclopaedia Britannica country/city articles; new source records created where none existed (united-arab-emirates, nigeria, kuala-lumpur)"
+  - id: c-20261206-devin-enrich-building-salah-tomb
+    gap: prose.missing.ar
+    class: building
+    slugs: [mazar-salah-al-din]
+    agent: "Devin (SWE-2 Flash, prose-gaps lane worker)"
+    state: done
+    date: "2026-12-06"
+    prs: [9767]
+    note: "Arabic page from source/kamil-ibn-al-athir dossier facts (death of Saladin at Damascus, Safar 589 AH); the dossier warns the mausoleum building itself is not described in that source, so the page will state only what is attested"
+  - id: c-20261206-deepseek-person-13
+    gap: prose.missing.ar
+    class: person
+    slugs: [suwayd-ibn-rabia, ibn-mattawayh, yahya-ibn-abi-nasr-al-harawi, mardi-ibn-ali-al-tarsusi, hafiz-abru, sadr-jahan-zanjani, zayn-al-abidin-work-14608, abu-hansh-al-lai, mirkhwand, ibn-juljul, khwandamir, al-shamidhar-al-harithi]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: 2026-12-06
+    note: "Arabic pages written from each record's own cited sources; run prose-enrich-2026-12-06-person-13"

@@ -1,0 +1,12 @@
+id: person/ibn-abi-umayr
+class: person
+label: { ar: "ابن أبي عمير" }
+summary:
+  ar: "كان فقيهاً إمامياً من أهل بغداد، وجده من موالي المهلب. حبسه الرشيد ليدل على مواضع الشيعة وأصحاب موسى بن جعفر، ثم حبسه المأمون وولاه القضاء في بعض البلاد. صنف 94 كتاباً تلف معظمها أيام حبسه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-51" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-maarif-ibn-qutayba, note: "شاهد المصدر: منها ⁦(المغازي)⁩ و ⁦(المعارف)⁩ و ⁦(اختلاف الحديث)⁩ و ⁦(المتعة)⁩ و ⁦(فضائل الحج)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: authored, target: work/ikhtilaf-al-hadith-shafii, note: "شاهد المصدر: و ⁦(اختلاف الحديث)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: authored, target: work/fadail-al-haj-5a5e06045e1f, note: "شاهد المصدر: و ⁦(فضائل الحج)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }

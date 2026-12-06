@@ -19,6 +19,7 @@ themes: [astronomy-and-timekeeping, history-writing-and-social-thought]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/athar-baqiya-thaqafa-2008] }
   - { type: mentions, target: concept/nasi, sources: [source/athar-baqiya-thaqafa-2008] }
   - { type: mentions, target: concept/hijri-calendar, sources: [source/athar-baqiya-thaqafa-2008] }
   - { type: mentions, target: concept/manazil-al-qamar, sources: [source/athar-baqiya-thaqafa-2008] }

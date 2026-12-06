@@ -19,6 +19,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 composed: { edtf: "1045/1046", hijri: "0437", calendar: julian, precision: year, derived: true, status: tradition, sources: [source/risala-qushayriyya-minhaj-2017], note: "The author dates the epistle to 437 AH {cite:risala-qushayriyya-minhaj-2017 p. 80}; Gregorian range derived." }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/risala-qushayriyya-minhaj-2017] }
   - { type: relies_on, target: work/kitab-al-luma-fi-al-tasawwuf, sources: [source/risala-qushayriyya-minhaj-2017] }
   - { type: mentions, target: person/abu-ali-al-daqqaq, sources: [source/risala-qushayriyya-minhaj-2017] }
   - { type: mentions, target: person/al-sulami, sources: [source/risala-qushayriyya-minhaj-2017] }

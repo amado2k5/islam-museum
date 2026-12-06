@@ -20,6 +20,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 sensitivity: polemical
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/farq-bayn-al-firaq-khisht-ibn-sina] }
   - { type: about, target: concept/al-iftiraq-al-ummah, sources: [source/farq-bayn-al-firaq-khisht-ibn-sina] }
   - { type: mentions, target: group/khawarij, sources: [source/farq-bayn-al-firaq-khisht-ibn-sina] }
   - { type: mentions, target: group/mutazila, sources: [source/farq-bayn-al-firaq-khisht-ibn-sina] }

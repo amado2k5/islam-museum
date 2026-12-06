@@ -19,6 +19,7 @@ made: { by_muslims: true, basis: documented, sources: [source/heinen-islamic-cos
 editions:
   - "Manuscripts named by Heinen under various titles (scan pp. 17–19): Bursa, Haraççıoğlu 1213 (Kitab ilm al-hay'a ala i'tiqad ahl al-sunna wa-l-jama'a dun al-falasifa); Istanbul, Fatih 3393/1 (al-Hay'a al-ilahiyya, copied 1137 AH); Istanbul, Esad Ef. 3533/4 and University A. 2952 (al-Hay'a al-islamiyya); Heidelberg, Cod. Heid. Or. 317 (Risala fi al-hay'a al-mabniyya ala al-ahadith wa-l-athar); Istanbul, University A. 3778 (Risala fi al-hay'a al-shar'iyya); and Turkish translations, among them Husayn Murtaza Nazmizade's."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/heinen-islamic-cosmology] }
   - { type: relies_on, target: work/al-haya-al-saniyya-suyuti, sources: [source/heinen-islamic-cosmology] }
   - { type: exemplifies, target: concept/al-haya-al-sunniyya, sources: [source/heinen-islamic-cosmology] }
 sources: [source/heinen-islamic-cosmology]

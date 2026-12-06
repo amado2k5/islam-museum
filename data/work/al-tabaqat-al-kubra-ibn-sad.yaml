@@ -22,6 +22,7 @@ themes: [history-writing-and-social-thought, scripture-and-its-sciences]
 periods: [period/abbasid-early]
 regions: [levant-iraq, arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tabaqat-ibn-sad-qism-mutammim-mansur-1987] }
   - { type: mentions, target: person/muhammad-ibn-shihab-al-zuhri, sources: [source/tabaqat-ibn-sad-qism-mutammim-mansur-1987], note: "الترجمة 70، أطول تراجم هذا القسم، ص 157–187" }
   - { type: mentions, target: person/rabia-al-ray, sources: [source/tabaqat-ibn-sad-qism-mutammim-mansur-1987] }
   - { type: mentions, target: person/ibn-abi-dhib, sources: [source/tabaqat-ibn-sad-qism-mutammim-mansur-1987] }

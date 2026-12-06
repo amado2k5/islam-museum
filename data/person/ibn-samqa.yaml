@@ -1,0 +1,10 @@
+id: person/ibn-samqa
+class: person
+label: { ar: "ابن سمقة" }
+summary:
+  ar: "هو مؤرخ من أهل خوارزم، وله كتاب أخبار خوارزم، وصفه الصفدي بأنه يدل على كمال فضله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-53" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/akhbar-khuarzam-6a3af6c84fb3, note: "شاهد المصدر: له كتاب ⁦(أخبار خوارزم)⁩ — vol. 6 p. 138", sources: [source/al-aalam] }

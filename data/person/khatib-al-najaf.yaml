@@ -1,0 +1,13 @@
+id: person/khatib-al-najaf
+class: person
+label: { ar: "خطيب النجف" }
+summary:
+  ar: "محمد سعيد بن محسن بن مصطفى ابن محمد، من أهل بغداد مولداً ووفاة، له كتب منها زبدة البيان في شعب الإيمان، وكتاب في التجويد منظوم اسمه نجاة المبتدي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-53" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/baghdad, note: "شاهد المصدر: من أهل بغداد، مولدا ووفاة — vol. 6 p. 141", sources: [source/al-aalam] }
+  - { type: died_in, target: place/baghdad, note: "شاهد المصدر: من أهل بغداد، مولدا ووفاة — vol. 6 p. 141", sources: [source/al-aalam] }
+  - { type: authored, target: work/zabdah-al-bian-fi-shb-al-aiman-89ebb44d2c74, note: "شاهد المصدر: له كتب، منها ⁦(زبدة البيان في شعب الإيمان)⁩ — vol. 6 p. 141", sources: [source/al-aalam] }
+  - { type: authored, target: work/najah-al-mabtadi-1c6b04ac4a5e, note: "شاهد المصدر: و ⁦(نجاة المبتدي)⁩ في التجويد، منظومة — vol. 6 p. 141", sources: [source/al-aalam] }

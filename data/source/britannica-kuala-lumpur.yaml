@@ -1,0 +1,29 @@
+id: source/britannica-kuala-lumpur
+class: source
+kind: tertiary
+type: webpage
+label:
+  ar: "«Kuala Lumpur»، Encyclopaedia Britannica"
+  en: "Kuala Lumpur (Encyclopaedia Britannica)"
+summary:
+  ar: "صفحة «Kuala Lumpur» على موقع Encyclopaedia Britannica؛ قُرئت في 6 ديسمبر 2026، في موضوع: عاصمة ماليزيا على التقاء نهري كلانغ وغومباك، نشأت مستوطنة تعدين قصديرية سنة 1857 وصارت عاصمة الاتحاد الفيدرالي للولايات الملايوية سنة 1895."
+  en: "The page \"Kuala Lumpur\" on the Encyclopaedia Britannica website; read on 6 December 2026 for: the capital of Malaysia at the confluence of the Klang and Gombak rivers, founded as a tin-mining settlement in 1857 and made capital of the Federated Malay States in 1895."
+  ur: "Encyclopaedia Britannica کی ویب سائٹ پر صفحہ «Kuala Lumpur»؛ 6 دسمبر 2026 کو پڑھا گیا، اس موضوع کے لیے: ملائیشیا کا دارالحکومت جو کلانگ اور گومبک دریاؤں کے سنگم پر ہے، 1857 میں ٹن کی کانوں کی بستی کے طور پر آباد ہوا اور 1895 میں فیڈریٹڈ ملے قبائل کا دارالحکومت بنا۔"
+  fr: "La page « Kuala Lumpur » du site de l'Encyclopaedia Britannica ; lue le 6 décembre 2026 pour : la capitale de la Malaisie au confluent des rivières Klang et Gombak, fondée comme comptoir minier de l'étain en 1857 et devenue capitale des États fédérés malais en 1895."
+  es: "La página «Kuala Lumpur» del sitio de la Encyclopaedia Britannica; leída el 6 de diciembre de 2026 para: la capital de Malasia en la confluencia de los ríos Klang y Gombak, fundada como asentamiento minero de estaño en 1857 y capital de los Estados Federados Malayos en 1895."
+  tr: "Encyclopaedia Britannica web sitesindeki \"Kuala Lumpur\" sayfası; 6 Aralık 2026'da şu konuda okundu: Malezya'nın başkenti, Klang ve Gombak nehirlerinin birleştiği yerde, 1857'de kalay madenciliği yerleşimi olarak kuruldu ve 1895'te Birleşik Malay Devletleri'nin başkenti oldu."
+  id: "Halaman \"Kuala Lumpur\" di situs web Encyclopaedia Britannica; dibaca pada 6 Desember 2026, dengan topik: ibu kota Malaysia di pertemuan sungai Klang dan Gombak, didirikan sebagai permukiman tambang timah pada 1857 dan menjadi ibu kota Negara Bagian Melayu Bersekutu pada 1895."
+title: "Kuala Lumpur"
+publisher: "Encyclopaedia Britannica"
+issued: { date-parts: [[2026]] }
+language: en
+URL: "https://www.britannica.com/place/Kuala-Lumpur"
+reliability_note: "Read on 6 Dec 2026 in a real browser (Playwright) after direct fetches returned HTTP 403; article text captured from the rendered page. A reference page revised over time; statements are given as the page stated them on that day."
+open_access: true
+provenance:
+  source: "https://www.britannica.com/place/Kuala-Lumpur, read on 6 Dec 2026"
+  generated_by: "Devin (SWE-2 Flash)"
+  model: "SWE-2 Flash"
+  run: devin-enrich-queue-batch-1
+status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Flash)" }
+sources: [source/britannica-kuala-lumpur]

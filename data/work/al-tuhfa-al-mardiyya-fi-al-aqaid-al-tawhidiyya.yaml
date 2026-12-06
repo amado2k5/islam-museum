@@ -18,6 +18,7 @@ composed: { edtf: "1930-10", hijri: "1349-06", calendar: gregorian, precision: m
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath, year 7, book 17, first edition, Cairo 1447 AH / 2025 CE, 48 pp., legal deposit 2025/20347; foreword by the Academy's Secretary-General dated 8 Rabi' al-Awwal 1447 / 31 August 2025"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tuhfa-mardiyya-azhar-2025] }
   - { type: mentions, target: concept/tawhid, sources: [source/tuhfa-mardiyya-azhar-2025] }
   - { type: mentions, target: concept/mujiza, sources: [source/tuhfa-mardiyya-azhar-2025] }
   - { type: mentions, target: concept/ruyat-allah, sources: [source/tuhfa-mardiyya-azhar-2025] }

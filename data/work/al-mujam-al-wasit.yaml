@@ -16,6 +16,7 @@ tags: [maajim-browser, maajim-modern, arabiyya-browser, arabiyya-books]
 wings: [words]
 sources: [source/dia-el-mucemul-vasit, source/wikipedia-al-mujam-al-wasit-ar, source/shamela-al-mujam-al-wasit]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/dia-el-mucemul-vasit] }
   - { type: authored_by, target: group/majma-al-lugha-al-arabiyya-bi-al-qahira, sources: [source/wikipedia-al-mujam-al-wasit-ar] }
 provenance:
   layer: own-research

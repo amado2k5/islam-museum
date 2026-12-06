@@ -25,6 +25,7 @@ themes: [law-and-courts, development-of-law-theology-institutions]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [persia-central-asia, levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/badai-sanai-ilmiyya-v1] }
   - { type: relies_on, target: work/tuhfat-al-fuqaha, sources: [source/badai-sanai-ilmiyya-v1] }
 sources: [source/badai-sanai-ilmiyya-v1, source/al-aalam]
 external_ids: { wikidata: "Q25549812" }

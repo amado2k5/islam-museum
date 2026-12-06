@@ -19,6 +19,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 composed: { edtf: "1388-03~", hijri: "0790-03", calendar: julian, precision: month, status: historical, derived: true, note: "إتمام تبييض المختصر «يوم الاثنين 12 من شهر ربيع الأول سنة 790» كما في خاتمته بطبعة كتاب الشعب ص 712؛ والشهر الميلادي مشتق تقريباً", sources: [source/ihya-kitab-al-shab-pts13-16] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ihya-shamela-dar-al-marifa] }
   - { type: commentary_on, target: work/ihya-ulum-al-din, sources: [source/ihya-shamela-dar-al-marifa, source/ihya-dar-al-marifa-1982-v3] }
 provenance:
   layer: own-research

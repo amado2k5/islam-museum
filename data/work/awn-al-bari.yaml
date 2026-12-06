@@ -20,6 +20,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/colonial-era]
 regions: [south-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nayl-awtar-awn-bari-hamish] }
   - { type: commentary_on, target: work/al-tajrid-al-sarih, sources: [source/nayl-awtar-awn-bari-hamish] }
 provenance:
   layer: own-research

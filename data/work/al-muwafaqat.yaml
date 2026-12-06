@@ -20,6 +20,7 @@ themes: [development-of-law-theology-institutions, law-and-courts]
 periods: [period/mongol-post-mongol]
 regions: [andalus-europe]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/muwafaqat-draz-ilmiyya] }
   - { type: mentions, target: concept/madhhab, sources: [source/muwafaqat-draz-ilmiyya] }
   - { type: mentions, target: group/hanafi-madhhab, sources: [source/muwafaqat-draz-ilmiyya] }
   - { type: mentions, target: group/maliki-madhhab, sources: [source/muwafaqat-draz-ilmiyya] }

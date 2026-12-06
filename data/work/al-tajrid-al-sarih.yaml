@@ -18,6 +18,7 @@ wings: [words]
 themes: [scripture-and-its-sciences]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nayl-awtar-awn-bari-hamish] }
   - { type: relies_on, target: work/sahih-al-bukhari, sources: [source/nayl-awtar-awn-bari-hamish] }
 provenance:
   layer: own-research

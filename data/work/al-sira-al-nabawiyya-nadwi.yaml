@@ -22,6 +22,7 @@ themes: [prophets, history-writing-and-social-thought]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-sira-al-nabawiyya-nadwi-ibn-kathir-2004] }
   - { type: mentions, target: event/hilf-al-fudul, sources: [source/al-sira-al-nabawiyya-nadwi-ibn-kathir-2004], note: "ص 174–175" }
   - { type: mentions, target: person/rashid-rida, sources: [source/al-sira-al-nabawiyya-nadwi-ibn-kathir-2004], note: "نشر أول مقال للمؤلف في المنار، ترجمة المؤلف ص 30" }
 provenance:

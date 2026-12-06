@@ -29,6 +29,7 @@ themes: [scripture-and-its-sciences, sects-and-schools]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
   - { type: mentions, target: group/sahaba, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
   - { type: mentions, target: person/abu-bakr, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
   - { type: mentions, target: person/umar-ibn-al-khattab, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }

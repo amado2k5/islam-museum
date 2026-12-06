@@ -11370,7 +11370,7 @@ books:
     - {name: smss0_201908.pdf, bytes: 12521763, pages: 578, ocr_pages: 578, sha256: 8cd94ac73af498c3170655ffe2841b8ca7bd9a1a4b861811dafbd13c7926135a}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 668071146, sha256_status: computed}
     physical: {pages: 4347}
-    ocr: {state: partial, date: '2026-12-06', engine: qari, pages_done: 1136, note: "OCR stopped when the Vast credit ended; box_books.py need_pages resumes from the first page not stored. Per-volume pages are in prose-gaps/vast-bridge/ocr_partial.json."}
+    ocr: {state: complete, date: '2026-12-06', engine: qari and apple-vision, pages_done: 4347, note: "File 6-sunanibbn-maajahra.pdf (1,841 pages, a bilingual edition: odd pages are the facing English translation): pages 1-1136 by Qari on the Vast fleet, pages 1137-1841 by Apple Vision on the Mac on 6 Dec 2026 (ocrmac accurate ar-SA, 220 dpi) after the Vast credit ended. ocr-vast/ holds the assembled text (meta-assembled json gives the engine of each page range); the engine copies are in ocr-vast-qari/ and ocr-vast-apple/, and the 3 Dec tesseract text was moved intact to ocr-vast-tesseract/. The other three files keep their October text. box_books.py need_pages: 0 pages left.", unzipped_location: books/hadith/sunan-ibn-majah/}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 322 data files cite source/sunan-ibn-majah}
     ingestion: {state: partial, prs: [1554, 3194, 5975, 6063, 6066], ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/sunan-ibn-majah, work/sunan-ibn-majah]}
@@ -16904,7 +16904,7 @@ books:
     - {name: hamlaenglish_gmail_20180324_0626.pdf, bytes: 2752340, pages: 299, ocr_pages: 299, sha256: 7b7bcf3a4baec3b059c76026e0fd47b5f47af12640b6bd0407843e055fe409e6}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 53080827, sha256_status: computed}
     physical: {pages: 1777}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-13', failed_pages: 3, unzipped_location: books/tareekh/muqaddima-ibn-khaldun/}
+    ocr: {state: complete, engine: apple-vision, date: '2026-12-06', note: "The 15 pages of 20250305_20250305_1943.pdf that had no usable text (1, 2, 5, 17, 47, 57, 113, 143, 333, 335, 355, 374, 508, 547, 557) were OCRed with Apple Vision on the Mac on 6 Dec 2026 and are in 20250305_20250305_1943/ocr-vast/ with a meta-apple json; pages 2, 5 and 335 came out empty (not opened to confirm they are blank). The rest is the October 2026 text. box_books.py need_pages: 0 pages left.", unzipped_location: books/tareekh/muqaddima-ibn-khaldun/}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '530 data files cite source/muqaddima-ibn-khaldun,tarikh-ibn-khaldun-ibar; 37 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts)'}
     ingestion: {state: partial, ledger: [docs/delegation/library/muqaddima-ibn-khaldun.md, docs/delegation/library/tarikh-ibn-khaldun-ibar.md], graph_ids: [source/muqaddima-ibn-khaldun, source/tarikh-ibn-khaldun-ibar]}
@@ -18700,7 +18700,7 @@ books:
     - {name: tarikh-hukama-qifti-1.pdf, bytes: 14391883, pages: 536, ocr_pages: 0, sha256: 63e7e25cce37666093681d706696f76bcfc3326f5332878c795ab8a63aef7853}
     acquisition: {source: 'archive.org item https://archive.org/details/TarikhAlHukama', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 14391883, sha256_status: computed}
     physical: {pages: 536}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: apple-vision, pages_done: 536, note: "All 536 pages by Apple Vision on the Mac on 6 Dec 2026 (ocrmac accurate ar-SA, 220 dpi); the Vast fleet had stored none. Lippert's edition scanned by Google: pages 1-22 are scan covers and the German introduction, then Arabic indexes with Latin page references, then the text; 1 page empty. Text in tarikh-hukama-qifti-1/ocr-vast/ with a meta-apple json. box_books.py need_pages: 0 pages left.", unzipped_location: books/rijal/tarikh-hukama-qifti/}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18737,7 +18737,7 @@ books:
     - {name: dhakhira-ibn-bassam-4.pdf, bytes: 14303305, pages: 713, ocr_pages: 0, sha256: de13cd0d7ab6fcc0f67eb7e1a724a20ca4f960cc15484fe01706090bc3916e48}
     acquisition: {source: 'archive.org item https://archive.org/details/zakhera_mahasen_jazeera', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 74948902, sha256_status: computed}
     physical: {pages: 3758}
-    ocr: {state: partial, date: '2026-12-06', engine: qari, pages_done: 3032, note: "OCR stopped when the Vast credit ended; box_books.py need_pages resumes from the first page not stored. Per-volume pages are in prose-gaps/vast-bridge/ocr_partial.json."}
+    ocr: {state: complete, date: '2026-12-06', engine: qari and apple-vision, pages_done: 3758, note: "3,032 pages by Qari on the Vast fleet (volumes 1-2 and volume 3 pages 1-989); 726 pages by Apple Vision on the Mac on 6 Dec 2026 after the Vast credit ended (volume 3 pages 990-1002, volume 4 pages 1-713; ocrmac accurate ar-SA, 220 dpi; 8 pages came out empty, not opened one by one). All pages are in <volume>/ocr-vast/; the meta-apple json files there list the Apple pages. box_books.py need_pages: 0 pages left.", unzipped_location: books/tareekh/dhakhira-ibn-bassam/}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18794,7 +18794,7 @@ books:
     - {name: tarikh-turath-arabi-sezgin-9.pdf, bytes: 5203803, pages: 330, ocr_pages: 0, sha256: 6b367aacabbd818d2166631fb528d2716ecab0f5777df106d889d24c110faf7c}
     acquisition: {source: 'archive.org item https://archive.org/details/tatoar', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 71796028, sha256_status: computed}
     physical: {pages: 3517}
-    ocr: {state: partial, date: '2026-12-06', engine: qari, pages_done: 2984, note: "OCR stopped when the Vast credit ended; box_books.py need_pages resumes from the first page not stored. Per-volume pages are in prose-gaps/vast-bridge/ocr_partial.json."}
+    ocr: {state: complete, date: '2026-12-06', engine: qari and apple-vision, pages_done: 3517, note: "2,984 pages by Qari on the Vast fleet (volumes 1-7 and 10, volume 8 pages 1-86); 533 pages by Apple Vision on the Mac on 6 Dec 2026 after the Vast credit ended (volume 8 pages 87-289, volume 9 pages 1-330; ocrmac accurate ar-SA, 220 dpi; 13 pages came out empty, not opened one by one). All pages are in <volume>/ocr-vast/; the meta-apple json files there list the Apple pages. box_books.py need_pages: 0 pages left.", unzipped_location: books/tareekh/tarikh-turath-arabi-sezgin/}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}

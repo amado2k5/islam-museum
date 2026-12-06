@@ -24,6 +24,7 @@ authors: [person/omar-abdelkafy]
 delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/huquq-al-zawjayn, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/rahma, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/al-muasharah-bil-maruf, sources: [source/assabile-omar-abdelkafy] }

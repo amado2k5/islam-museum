@@ -1,0 +1,11 @@
+id: person/al-muradabadi
+class: person
+label: { ar: "المرادآبادي" }
+summary:
+  ar: "ولد المرادآبادي في مرادآباد ونسبته إليها، وتوفي في رامفور بالهند. من مؤلفاته القول المأنوس في صفات القاموس، وميزان الأفكار شرح معيار الأشعار، ونوادر الوصول في شرح الفصول. كانت الكتابة متصلة بينه وبين صديقه صديق حسن خان دون أن يجتمعا."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-52" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/maradabad, note: "شاهد المصدر: مولده في مرادآباد — vol. 6 p. 137", sources: [source/al-aalam] }
+  - { type: died_in, target: place/ramafur, note: "شاهد المصدر: وفاته في ⁦(رامفور)⁩ بالهند — vol. 6 p. 137", sources: [source/al-aalam] }

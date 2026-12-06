@@ -24,6 +24,7 @@ authors: [person/abu-ishaq-al-heweny]
 delivered: { by: person/abu-ishaq-al-heweny }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-abu-ishaq-alheweny] }
   - { type: about, target: person/al-albani-muhammad-nasir-al-din, sources: [source/assabile-abu-ishaq-alheweny] }
   - { type: about, target: person/abdul-hamid-kishk, sources: [source/assabile-abu-ishaq-alheweny] }
   - { type: about, target: person/ahmad-muhammad-shakir, sources: [source/assabile-abu-ishaq-alheweny] }

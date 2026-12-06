@@ -25,6 +25,7 @@ delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/hasad, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/hasad-envy, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/tatayyur-omens, sources: [source/assabile-omar-abdelkafy] }

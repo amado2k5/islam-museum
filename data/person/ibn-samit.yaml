@@ -1,0 +1,11 @@
+id: person/ibn-samit
+class: person
+label: { ar: "ابن سميط" }
+summary:
+  ar: "فاضل حضرمي من أهل تريم، انتقل إلى شبام وتوفي فيها. له كتاب غاية القصد والمراد في مناقب شيخه عبد الله بن علوي الحداد، ونظم في ديوان."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-51" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/ghaih-al-qasd-walamrad-12483d963eff, note: "شاهد المصدر: له ⁦(غاية القصد والمراد - خ)⁩ في مناقب شيخه — vol. 6 p. 133", sources: [source/al-aalam] }
+  - { type: authored, target: work/qarh-al-in-fe0ebec57d7d, note: "شاهد المصدر: و ⁦(قرة العين - خ)⁩ في مكتبة عبد الله — vol. 6 p. 133", sources: [source/al-aalam] }

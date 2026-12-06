@@ -22,6 +22,7 @@ periods: [period/modern-era]
 regions: [egypt-nile]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/fajr-al-islam-dar-al-kitab-al-arabi-1969] }
   - { type: mentions, target: group/khawarij, sources: [source/fajr-al-islam-dar-al-kitab-al-arabi-1969] }
   - { type: mentions, target: group/murjia, sources: [source/fajr-al-islam-dar-al-kitab-al-arabi-1969] }
   - { type: mentions, target: group/mutazila, sources: [source/fajr-al-islam-dar-al-kitab-al-arabi-1969] }
