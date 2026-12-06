@@ -19,6 +19,14 @@ regions: [anatolia-balkans]
 born: { edtf: "1785", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q174791 (P569, a statement with a reference), item revision 2565581006.", sources: [source/wikidata] }
 died: { edtf: "1839", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q174791 (P570, a statement with a reference), item revision 2565581006.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-patras-1821, note: "the event record's sides field lists this participant (event/siege-of-patras-1821)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-neokastro-1821, note: "the event record's sides field lists this participant (event/siege-of-neokastro-1821)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-mpeki-1821, note: "the event record's sides field lists this participant (event/siege-of-mpeki-1821)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-monemvasia-1821, note: "the event record's sides field lists this participant (event/siege-of-monemvasia-1821)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-mendenitsa-1821, note: "the event record's sides field lists this participant (event/siege-of-mendenitsa-1821)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-livadia-1821, note: "the event record's sides field lists this participant (event/siege-of-livadia-1821)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-kars-1828, note: "the event record's sides field lists this participant (event/siege-of-kars-1828)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-jerusalem-1834, note: "the event record's sides field lists this participant (event/siege-of-jerusalem-1834)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-chlemoutsi-1821, note: "the event record's sides field lists this participant (event/siege-of-chlemoutsi-1821)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-brailov-1828, note: "the event record's sides field lists this participant (event/siege-of-brailov-1828)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-baghdad-1821, note: "the event record's sides field lists this participant (event/siege-of-baghdad-1821)", sources: [source/dawlat-uthmaniyya-salabi] }

@@ -19,6 +19,20 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-pecs-1686, note: "the event record's sides field lists this participant (event/siege-of-pecs-1686)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-patras-1687, note: "the event record's sides field lists this participant (event/siege-of-patras-1687)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-panhala-1660, note: "the event record's sides field lists this participant (event/siege-of-panhala-1660)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-ochakov, note: "the event record's sides field lists this participant (event/siege-of-ochakov)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-nauplia-1686, note: "the event record's sides field lists this participant (event/siege-of-nauplia-1686)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-monemvasia-1655, note: "the event record's sides field lists this participant (event/siege-of-monemvasia-1655)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-lviv-1672, note: "the event record's sides field lists this participant (event/siege-of-lviv-1672)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-leva-1664, note: "the event record's sides field lists this participant (event/siege-of-leva-1664)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-lemnos-1657, note: "the event record's sides field lists this participant (event/siege-of-lemnos-1657)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-kayseri-1651, note: "the event record's sides field lists this participant (event/siege-of-kayseri-1651)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-kandahar, note: "the event record's sides field lists this participant (event/siege-of-kandahar)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-kamenets-1672, note: "the event record's sides field lists this participant (event/siege-of-kamenets-1672)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-kamenets-1655, note: "the event record's sides field lists this participant (event/siege-of-kamenets-1655)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-kamenets-1651, note: "the event record's sides field lists this participant (event/siege-of-kamenets-1651)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-ersekujvar-1663, note: "the event record's sides field lists this participant (event/siege-of-ersekujvar-1663)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-coron-1686, note: "the event record's sides field lists this participant (event/siege-of-coron-1686)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-coron-1685, note: "the event record's sides field lists this participant (event/siege-of-coron-1685)", sources: [source/dawlat-uthmaniyya-salabi] }

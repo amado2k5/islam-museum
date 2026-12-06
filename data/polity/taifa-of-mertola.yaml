@@ -18,6 +18,8 @@ regions:
 - andalus-europe
 external_ids:
   wikidata: Q2436604
+relations:
+  - { type: participated_in, target: event/siege-of-mertola-1144, note: "the event record's sides field lists this participant (event/siege-of-mertola-1144)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/bosworth-new-islamic-dynasties-1996
 provenance:

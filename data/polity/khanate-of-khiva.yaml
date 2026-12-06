@@ -19,6 +19,7 @@ regions:
 external_ids:
   wikidata: Q491106
 relations:
+  - { type: participated_in, target: event/siege-of-khiva-1920, note: "the event record's sides field lists this participant (event/siege-of-khiva-1920)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-sarahs-1855, note: "the event record's sides field lists this participant (event/battle-of-sarahs-1855)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/bosworth-new-islamic-dynasties-1996

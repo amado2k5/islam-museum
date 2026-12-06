@@ -25,6 +25,7 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: participated_in, target: event/siege-of-peniscola-1225, note: "the event record's sides field lists this participant (event/siege-of-peniscola-1225)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-jaen-1225, note: "the event record's sides field lists this participant (event/siege-of-jaen-1225)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/loja-sack-622, note: "the event record's sides field lists this participant (event/loja-sack-622)", sources: [source/nafh-tib-maqqari] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari] }

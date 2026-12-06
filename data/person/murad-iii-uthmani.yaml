@@ -19,6 +19,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-malacca-1575, note: "the event record's sides field lists this participant (event/siege-of-malacca-1575)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-johor-1587, note: "the event record's sides field lists this participant (event/siege-of-johor-1587)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-gyor-1594, note: "the event record's sides field lists this participant (event/siege-of-gyor-1594)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-esztergom-1595, note: "the event record's sides field lists this participant (event/siege-of-esztergom-1595)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-daman-1581, note: "the event record's sides field lists this participant (event/siege-of-daman-1581)", sources: [source/tarikh-islam-hasan-ibrahim] }

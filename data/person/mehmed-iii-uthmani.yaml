@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-nagykanizsa-1601, note: "the event record's sides field lists this participant (event/siege-of-nagykanizsa-1601)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-hubat-1600, note: "the event record's sides field lists this participant (event/siege-of-hubat-1600)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-gyor-1598, note: "the event record's sides field lists this participant (event/siege-of-gyor-1598)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-gori-1598, note: "the event record's sides field lists this participant (event/siege-of-gori-1598)", sources: [source/dawlat-uthmaniyya-salabi] }

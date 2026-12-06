@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-oran-1693, note: "the event record's sides field lists this participant (event/siege-of-oran-1693)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-chania-1692, note: "the event record's sides field lists this participant (event/siege-of-chania-1692)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-belgrade-1693, note: "the event record's sides field lists this participant (event/siege-of-belgrade-1693)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }

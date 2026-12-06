@@ -19,6 +19,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-mombasa-1696, note: "the event record's sides field lists this participant (event/siege-of-mombasa-1696)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-melilla-1697, note: "the event record's sides field lists this participant (event/siege-of-melilla-1697)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/edirne-incident-1703, note: "the event record's sides field names this commander (event/edirne-incident-1703)", sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/battle-of-zenta-1697, note: "the event record's sides field names this commander (event/battle-of-zenta-1697)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-anandpur-1700, note: "the event record's sides field lists this participant (event/battle-of-anandpur-1700)", sources: [source/tarikh-islam-hasan-ibrahim] }

@@ -50,6 +50,8 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
 relations:
+  - { type: participated_in, target: event/siege-of-patani-1632, note: "the event record's sides field lists this participant (event/siege-of-patani-1632)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-kirkuk-1635, note: "the event record's sides field lists this participant (event/siege-of-kirkuk-1635)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-hooghly-1632, note: "the event record's sides field lists this participant (event/siege-of-hooghly-1632)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-erzurum-1627, note: "the event record's sides field lists this participant (event/siege-of-erzurum-1627)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-daman-1638, note: "the event record's sides field lists this participant (event/siege-of-daman-1638)", sources: [source/tarikh-islam-hasan-ibrahim] }

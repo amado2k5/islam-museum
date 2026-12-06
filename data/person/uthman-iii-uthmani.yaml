@@ -35,6 +35,7 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
 relations:
+  - { type: participated_in, target: event/siege-of-nishapur-1755, note: "the event record's sides field lists this participant (event/siege-of-nishapur-1755)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/mahmud-i-uthmani, sources: [source/sicill-i-osmani] }
   - { type: born_in, target: place/edirne, sources: [source/wikidata, source/tdv-osman-iii], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q43387)" }

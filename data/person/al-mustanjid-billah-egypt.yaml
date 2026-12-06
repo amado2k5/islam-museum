@@ -24,6 +24,9 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1390", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i" }
 died: { edtf: "1479", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i" }
 relations:
+  - { type: participated_in, target: event/siege-of-mytilene-1464, note: "the event record's sides field lists this participant (event/siege-of-mytilene-1464)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-kruje-1467, note: "the event record's sides field lists this participant (event/siege-of-kruje-1467)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-kastritza-1460, note: "the event record's sides field lists this participant (event/siege-of-kastritza-1460)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-gerger, note: "the event record's sides field lists this participant (event/siege-of-gerger)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-gardiki-1460, note: "the event record's sides field lists this participant (event/siege-of-gardiki-1460)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-caffa-1475, note: "the event record's sides field lists this participant (event/siege-of-caffa-1475)", sources: [source/dawlat-uthmaniyya-salabi] }

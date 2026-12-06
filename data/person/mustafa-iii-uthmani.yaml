@@ -41,6 +41,12 @@ periods:
 regions:
 - anatolia-balkans
 relations:
+- { type: participated_in, target: event/siege-of-poti, note: "the event record's sides field lists this participant (event/siege-of-poti)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-modon-1770, note: "the event record's sides field lists this participant (event/siege-of-modon-1770)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-lesbos-1771, note: "the event record's sides field lists this participant (event/siege-of-lesbos-1771)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-lemnos-1770, note: "the event record's sides field lists this participant (event/siege-of-lemnos-1770)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-kinburn-1771, note: "the event record's sides field lists this participant (event/siege-of-kinburn-1771)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-khotyn-1769, note: "the event record's sides field lists this participant (event/siege-of-khotyn-1769)", sources: [source/dawlat-uthmaniyya-salabi] }
 - { type: participated_in, target: event/siege-of-giurgiu-1771, note: "the event record's sides field lists this participant (event/siege-of-giurgiu-1771)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-daria-1765, note: "the event record's sides field lists this participant (event/siege-of-daria-1765)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-atskuri-1770, note: "the event record's sides field lists this participant (event/siege-of-atskuri-1770)", sources: [source/tarikh-islam-hasan-ibrahim] }
