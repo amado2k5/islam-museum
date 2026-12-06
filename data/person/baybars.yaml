@@ -24,6 +24,11 @@ external_ids: { wikidata: "Q192960", nomisma: "baybars_i", viaf: "23581685" }
 born: { edtf: "1223~", precision: year, status: tradition, derived: true, note: "ولد نحو سنة 620هـ", sources: [source/shadharat-dhahab] }
 died: { edtf: "1277", hijri: "0676", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي بدمشق سنة 676هـ {cite:shadharat-dhahab}", sources: [source/shadharat-dhahab] }
 relations:
+  - { type: participated_in, target: event/first-battle-of-homs-1260, note: "the event record's sides field lists this participant (event/first-battle-of-homs-1260)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/fall-of-montfort-castle-1271, note: "the event record's sides field lists this participant (event/fall-of-montfort-castle-1271)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/fall-of-jaffa-1268, note: "the event record's sides field lists this participant (event/fall-of-jaffa-1268)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/fall-of-haifa-1265, note: "the event record's sides field lists this participant (event/fall-of-haifa-1265)", sources: [source/shadharat-dhahab] }
+  - { type: participated_in, target: event/fall-of-caesarea-1265, note: "the event record's sides field lists this participant (event/fall-of-caesarea-1265)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-mari-1266, note: "the event record's sides field lists this participant (event/battle-of-mari-1266)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-mansurah-1250, note: "the event record's sides field lists this participant (event/battle-of-mansurah-1250)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-elbistan-1277, note: "the event record's sides field names this commander (event/battle-of-elbistan-1277)", sources: [source/tarikh-ibn-khaldun-ibar] }

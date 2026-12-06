@@ -24,6 +24,7 @@ faith:
   - { value: sunni, basis: tradition, note: "صحابي شهيد يوم الفتح." }
 died: { edtf: "630", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isti'ab" }
 relations:
+  - { type: participated_in, target: event/expedition-of-safwan, note: "the event record's sides field names this commander (event/expedition-of-safwan)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira, source/sallabi-ali-vol1] }
   - { type: lived_in, target: place/mecca, confidence: low, note: "Associated with Mecca per the record's own summary text; relation type pending review.", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar, role: "أمير الطلب؛ لحق القوم وأتى بهم", sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/quraysh }

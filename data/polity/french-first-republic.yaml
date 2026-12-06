@@ -12,6 +12,7 @@ summary:
   id: "Republik memerintah Prancis (1792–1804)."
 wings: []
 relations:
+  - { type: participated_in, target: event/franco-turkish-war-1798, note: "the event record's sides field lists this participant (event/franco-turkish-war-1798)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nazareth-1799, note: "the event record's sides field lists this participant (event/battle-of-nazareth-1799)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-el-salheya-1798, note: "the event record's sides field lists this participant (event/battle-of-el-salheya-1798)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-el-lahun-1798, note: "the event record's sides field lists this participant (event/battle-of-el-lahun-1798)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

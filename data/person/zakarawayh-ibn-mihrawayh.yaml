@@ -20,4 +20,5 @@ status:
 
 died: { edtf: "907", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Rusul wa-al-Muluk (al-Tabari)" }
 relations:
+  - { type: participated_in, target: event/hajj-caravan-massacre-294, note: "the event record's sides field names this commander (event/hajj-caravan-massacre-294)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: lived_in, target: place/khaffan, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/tabari-tarikh-abu-al-fadl, source/muntazam-ibn-al-jawzi] }

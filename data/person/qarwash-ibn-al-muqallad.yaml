@@ -22,6 +22,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 died: { edtf: "1050~", hijri: "0442", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة ٤٤٢ {cite:muntazam-ibn-al-jawzi j.8 p.489-490}" }
 relations:
+  - { type: participated_in, target: event/ghuzz-sack-mosul-435, note: "the event record's sides field names this commander (event/ghuzz-sack-mosul-435)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: participated_in, target: event/fatimid-khutba-iraq-401, role: "الذي أقام الدعوة ثم اعتذر", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: ruler_of, target: polity/uqaylid-dynasty, sources: [source/muntazam-ibn-al-jawzi] }
   - { type: ruler_of, target: place/mosul, sources: [source/muntazam-ibn-al-jawzi] }

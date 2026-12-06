@@ -26,6 +26,7 @@ faith:
   - { value: sunni, basis: tradition, start: { edtf: "0630-12~" } }
 died: { edtf: "671", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal; Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q7902730 (P570, a statement with a reference), item revision 2546040827.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/fars-joint-conquests, note: "the event record's sides field names this commander (event/fars-joint-conquests)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-tawwaj, note: "the event record's sides field names this commander (event/conquest-of-tawwaj)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-sabur, note: "the event record's sides field names this commander (event/conquest-of-sabur)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: member_of, target: group/thaqif }

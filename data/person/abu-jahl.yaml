@@ -31,6 +31,7 @@ faith:
 labelled:
   - { label: { en: "Abu Jahl ('Father of Ignorance') — the Muslims' name for him; his own people called him Abu al-Hakam, 'Father of Wisdom'", ar: "أبو جهل" }, by: "the Muslim community, polemically reversing his honorific", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/expedition-of-sif-al-bahr, note: "the event record's sides field names this commander (event/expedition-of-sif-al-bahr)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira] }
   - { type: born_in, target: place/mecca, sources: [source/tdv-ebu-cehil] }
   - { type: died_in, target: place/badr, sources: [source/tdv-ebu-cehil] }
   - { type: child_of, target: person/hisham-ibn-al-mughira }

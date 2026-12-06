@@ -14,6 +14,7 @@ summary:
 wings: []
 periods: [period/rashidun]
 relations:
+  - { type: participated_in, target: event/harith-ghassani-taghlib-war, note: "the event record's sides field lists this participant (event/harith-ghassani-taghlib-war)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/treaty-with-taghlib, role: "أهل الصلح على ضعف الصدقة", sources: [source/futuh-buldan-maarif-1407] }
 provenance:
   layer: own-research

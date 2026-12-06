@@ -45,6 +45,8 @@ occupations:
     note: "merge-map link from role 'military-commander', Job Browser linking wave"
     sources: [source/britannica-saladin, source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/tarikh-ibn-khaldun-ibar, source/assabile-omar-abdelkafy, source/yeomans-islamic-cairo-2006, source/wikidata-salah-al-din-yusuf-ibn-ayyub]
 relations:
+  - { type: participated_in, target: event/franks-siege-damietta-564, note: "the event record's sides field lists this participant (event/franks-siege-damietta-564)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/fall-of-acre-587, note: "the event record's sides field names this commander (event/fall-of-acre-587)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/conquest-of-ayla-566, note: "the event record's sides field lists this participant (event/conquest-of-ayla-566)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-ramla-573, note: "the event record's sides field names this commander (event/battle-of-ramla-573)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-marj-ayyun-1179, note: "the event record's sides field names this commander (event/battle-of-marj-ayyun-1179)", sources: [source/kamil-ibn-al-athir] }

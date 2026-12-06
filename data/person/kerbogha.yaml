@@ -27,6 +27,7 @@ died:
   sources:
   - source/tarikh-ibn-khaldun-ibar
 relations:
+- { type: participated_in, target: event/franks-antioch-491, note: "the event record's sides field names this commander (event/franks-antioch-491)", sources: [source/shadharat-dhahab] }
 - { type: lived_in, target: place/mosul, confidence: low, note: "Associated with الموصل per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
 - type: fought
   target: person/sukman-ibn-artuq
