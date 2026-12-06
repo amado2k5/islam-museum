@@ -43,3 +43,20 @@ Continues doc 105. Orchestrator (Claude, Mac) notes for whoever takes over. Figu
 - Ship the finished crawled Shamela books to the A100s as windows (nothing from the crawl is mined yet) and queue 14 more books on `vast11` as the four sessions drain.
 - Refill `mac1`'s queue from its own session; fix `vast_monitor.py`.
 - When OCR ends: register PR, then stop `vast16` and `vast17` or turn them into miners, destroy the A6000s per doc 100 section 6.
+
+## 7. End-of-credit plan (founder, 6 December 2026: "plan that this is the last credit we will have")
+
+Credit was $55 at about 00:15 on 6 December with 13 machines (seven A100, five A6000 OCR, vast11 crawl): a burn of about $12.5 an hour, so about 4.4 hours to zero and about 3.4 hours to a $12 floor. Every machine must have its work saved before the money ends, because a box that runs out of credit is stopped and its disk is lost. The thresholds below are read from the console credit, not from the clock; the hourly and half-hourly monitors check them.
+
+| Credit | Action |
+|---|---|
+| $40 | No new rentals or experiments. Re-read what is open (OCR parts, mine queues, crawl). Tell the founder the plan is running. |
+| $30 | The OCR feeder sends nothing new. Anything that cannot finish by $16 at its box's real rate (A6000 about 300 pages an hour, A100 about 230) is split across free boxes now or left for a later credit; its books stay pending in the register. Finished A6000s are destroyed as they finish (standing order). |
+| $20 | Tell the founder at once (rule R7). Crawl: no new Shamela books on vast11; the four sessions finish their pages. |
+| $16 | **Cut-off.** Stop queueing. On every miner: let the current window finish, then `git add`, commit and push the box's bridge folders, check `git log origin/main..HEAD` is empty. OCR boxes: a book that finished is received on the Mac; a book that did not is recorded as pending (its finished pages are not usable until the order ends, so a part still running at the cut-off is lost: this is why long books were split). vast11: pull the crawled pages to the Mac drive with `rsync` (`raw/shamela/crawl-<id>/`) before anything is destroyed. |
+| $14 | Mac: `vast_sync.py sync`, `vast_mine_book.py ingest --push`, land the packets through the usual train (PRs merged by the lander), run the register PR for every received book, merge. |
+| $12 | Destroy the boxes one at a time after the box's last push and the Mac's confirmation: A6000s first, then the A100s, vast11 last (only after its pages are on the drive). Remove each from the feeder, `vast_sync.py` and the idle watcher. Report the final state to the founder: windows mined, packets landed, books OCRed and still pending, pages crawled, money left. |
+
+The boxes hold no clone of the museum repository: they push to the private bridge repository (straight to `main`, there is no pull request there), and the Mac raises and merges every museum pull request (packets by the lander, the register by a docs PR). "Commit, push, raise the pull request and merge" therefore means: each box pushes the bridge, the Mac ingests and merges.
+
+Open risks at the time of writing: Dhakhira with Tarikh al-Hukama on vast8 (about 8 hours at 315 pages an hour), Sezgin on vast6 (about 5 hours) and Sunan Ibn Majah on vast5 (about 5 hours) cannot all finish before the cut-off at the current rate; Zad al-Masir was split into four parts on vast16, vast17, vast13 and vast15 (`--part K/N`, ids `zad-masir--pK`, about 3.6 hours) for that reason. If two of the three long books are not finished by $30, split them the same way on the free A100s.
