@@ -22,6 +22,8 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 wings: [people]
 relations:
+  - { type: authored, target: work/al-jami-al-saghir-suyuti, note: "the work record's authors field names this record", sources: [source/sahih-jami-saghir-maktab-islami-1988, source/jami-saghir-khayriyya-v1, source/fath-kabir-halabi-v1] }
+  - { type: authored, target: work/al-haya-al-saniyya-suyuti, note: "the work record's authors field names this record", sources: [source/heinen-islamic-cosmology] }
   - { type: authored, target: work/al-itqan-fi-ulum-al-quran, sources: [source/kashf-zunun-furqan] }
   - { type: born_in, target: place/cairo, sources: [source/encyclopaedia-of-islam-2, source/tdv-suyuti] }
   - { type: participated_in, target: event/birth-al-suyuti-849, role: "المولود", sources: [source/encyclopaedia-of-islam-2] }

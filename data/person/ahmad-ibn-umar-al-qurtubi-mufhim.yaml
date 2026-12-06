@@ -34,6 +34,7 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mufhim-qurtubi-v7]
 relations:
+  - { type: authored, target: work/al-mufhim-qurtubi, note: "the work record's authors field names this record", sources: [source/mufhim-qurtubi-v7] }
   - { type: born_in, target: place/cordoba, note: "al-Zirikli: his birthplace was Cordoba.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/alexandria, note: "al-Zirikli: taught in Alexandria.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: died_in, target: place/alexandria, note: "al-Zirikli: died in Alexandria.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }

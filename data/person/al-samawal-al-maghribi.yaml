@@ -66,5 +66,6 @@ occupations:
     sources: [source/sezgin-gas-v-mathematik, source/samawal-mactutor, source/samawal-dsb, source/karaji-mactutor]
 
 relations:
+  - { type: authored, target: work/al-bahir-fi-al-jabr, note: "the work record's authors field names this record", sources: [source/samawal-mactutor, source/samawal-dsb, source/karaji-mactutor] }
   - { type: lived_in, target: place/maghreb, note: "Place association from the person's nisba/name ⁦(المغربي)⁩; denotes association, not proven residence.", sources: [source/sezgin-gas-v-mathematik, source/samawal-mactutor, source/samawal-dsb, source/karaji-mactutor], confidence: low }
   - { type: died_in, target: place/maragha, sources: [source/tdv-semevel-el-magribi] }

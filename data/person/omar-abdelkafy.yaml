@@ -31,6 +31,14 @@ faith:
     sources: [source/wikipedia-omar-abdelkafy-ar, source/wikidata-omar-abdelkafy]
 external_ids: { wikidata: "Q12228454", viaf: "44721042" }
 relations:
+  - { type: authored, target: work/al-manjeyat, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/al-hoquq, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/al-fawzu-al-moubeen, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/al-dinu-al-qayem, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/al-dar-al-akhera, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/ajaeb-al-kulub, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/ahl-al-hikma, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/aadau-al-islam, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
   - { type: born_in, target: place/minya-governorate, sources: [source/wikidata-omar-abdelkafy], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q30675)" }
   - { type: lived_in, target: place/turkey, sources: [source/wikidata-omar-abdelkafy], confidence: low, note: "Wikidata P551 residence (Wikidata Q43)" }
   - { type: lived_in, target: place/united-arab-emirates, sources: [source/wikidata-omar-abdelkafy], confidence: low, note: "Wikidata P551 residence (Wikidata Q878)" }

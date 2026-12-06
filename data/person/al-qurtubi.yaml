@@ -27,6 +27,7 @@ wings: [people]
 regions: [andalus-europe, egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
+  - { type: authored, target: work/al-jami-li-ahkam-al-quran, note: "the work record's authors field names this record", sources: [source/jami-ahkam-quran-resala-v1, source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: born_in, target: place/cordoba, sources: [source/encyclopaedia-of-islam-2, source/nafh-tib-maqqari, source/tdv-kurtubi-muhammed-b-ahmed] }
   - { type: died_in, target: place/munyat-ibn-al-khasib, sources: [source/nafh-tib-maqqari, source/shadharat-dhahab, source/siyar-alam-nubala, source/tdv-kurtubi-muhammed-b-ahmed] }
   - { type: participated_in, target: event/al-qurtubi-departs-andalus, sources: [source/nafh-tib-maqqari, source/encyclopaedia-of-islam-2] }

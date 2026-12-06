@@ -32,6 +32,7 @@ died: { edtf: "0850", hijri: "0235", calendar: julian, precision: year, status: 
 themes: [mathematics, astronomy-and-timekeeping, geography-and-cartography]
 regions: [persia-central-asia]
 relations:
+  - { type: authored, target: work/al-jabr-wal-muqabala, note: "the work record's authors field names this record", sources: [source/khwarizmi-jabr-cairo-1939, source/khwarizmi-jabr-rosen-1831] }
   - { type: lived_in, target: place/baghdad, sources: [source/britannica-al-khwarizmi] }
   - { type: participated_in, target: event/kitab-al-jabr-composed-820, role: "المؤلف", sources: [source/britannica-al-khwarizmi] }
   - { type: participated_in, target: event/meridian-degree-sinjar-827, role: "العالم المشارك", sources: [source/britannica-al-khwarizmi] }

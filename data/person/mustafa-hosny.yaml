@@ -54,6 +54,7 @@ occupations:
     note: "Preacher who built his following primarily on digital platforms."
     sources: [source/tdv-matbuat]
 relations:
+  - { type: authored, target: work/ahl-al-jannah, note: "the work record's authors field names this record", sources: [source/assabile-mustafa-hosny, source/wikipedia-mustafa-hosny-ar] }
   - { type: born_in, target: place/cairo, sources: [source/wikidata-mustafa-hosny] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-mustafa-hosny-ar] }
 external_ids: { wikidata: "Q6943266" }

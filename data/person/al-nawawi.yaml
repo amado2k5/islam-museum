@@ -23,6 +23,8 @@ wings: [people]
 themes: [scripture-and-its-sciences, development-of-law-theology-institutions]
 regions: [levant-iraq]
 relations:
+  - { type: authored, target: work/al-minhaj-sharh-sahih-muslim, note: "the work record's authors field names this record", sources: [source/sharh-nawawi-misriyya-1347-v1, source/sahih-muslim] }
+  - { type: authored, target: work/al-majmu-sharh-al-muhadhdhab, note: "the work record's authors field names this record", sources: [source/majmu-irshad-v8, source/al-aalam] }
   - { type: born_in, target: place/nawa, note: "Wikidata Q1758024 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/nawa, note: "Wikidata Q1758024 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: authored, target: work/arbaun-nawawi, sources: [source/ibn-rajab-jami-ulum-hikam] }
