@@ -19,6 +19,7 @@ periods: [period/contemporary-era]
 regions: [egypt-nile]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mm-quran-muhawala-digital] }
   - { type: mentions, target: concept/al-ijaz-al-ilmi, sources: [source/mm-quran-muhawala-digital] }
 provenance:
   layer: own-research

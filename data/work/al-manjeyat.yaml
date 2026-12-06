@@ -24,6 +24,7 @@ authors: [person/omar-abdelkafy]
 delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/tawba, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/minor-sins-saghair, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: person/adam, sources: [source/assabile-omar-abdelkafy] }

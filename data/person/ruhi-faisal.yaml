@@ -1,0 +1,13 @@
+id: person/ruhi-faisal
+class: person
+label: { ar: "روحي فيصل" }
+summary:
+  ar: "روحي فيصل من أهل حمص، توفي قبل بلوغ الستين. من كتبه ⁦(من النقد الفرنسي)⁩ و⁦(تحت المبضع)⁩ و⁦(مذهب في الشعر)⁩."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-50" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/homs, note: "شاهد المصدر: من أهل حمص — vol. 6 p. 129", sources: [source/al-aalam] }
+  - { type: authored, target: work/man-al-naqd-al-farnasi-41ed7f9fd141, note: "شاهد المصدر: منها ⁦(من النقد الفرنسي - ط)⁩ — vol. 6 p. 129", sources: [source/al-aalam] }
+  - { type: authored, target: work/taht-al-mabd-17a157fca3df, note: "شاهد المصدر: و ⁦(تحت المبضع - ط)⁩ — vol. 6 p. 129", sources: [source/al-aalam] }
+  - { type: authored, target: work/madhhab-fi-al-shr-4bc95583d835, note: "شاهد المصدر: و ⁦(مذهب في الشعر - ط)⁩ — vol. 6 p. 129", sources: [source/al-aalam] }

@@ -21,6 +21,7 @@ themes: [history-writing-and-social-thought]
 periods: [period/abbasid-fragmentation]
 regions: [andalus-europe]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa] }
   - { type: mentions, target: place/cordoba, sources: [source/al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa] }
 provenance:
   layer: own-research

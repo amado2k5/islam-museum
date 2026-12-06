@@ -26,6 +26,7 @@ editions:
   - "Dar al-Kutub al-Ilmiyya, Beirut, ed. Abd al-Karim Sami al-Jundi (source/qanun-masudi-jundi-v1)."
   - "Manuscripts named by the editor (scan p. 37): Bodleian, Oxford (copied 475 AH); Bibliothèque nationale, Paris (501 AH); Millet library, Istanbul (531 AH); Bayezid library, Istanbul (before 536 AH); Tübingen (before 562 AH); British Museum, London (570 AH); Dar al-Kutub, Cairo (Jumada II 673 AH, copied by Muhammad ibn Mas'ud ibn Muhammad al-Sinjari the astrologer)."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/qanun-masudi-jundi-v1] }
   - { type: patronized_by, target: person/masud-ibn-mahmud, role: "أهدي إليه وسمي باسمه", sources: [source/qanun-masudi-jundi-v1] }
   - { type: relies_on, target: work/al-majisti, sources: [source/qanun-masudi-jundi-v1] }
 sources: [source/qanun-masudi-jundi-v1]

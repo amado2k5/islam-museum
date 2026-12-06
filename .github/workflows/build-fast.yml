@@ -1,0 +1,729 @@
+name: Build islam.museum by language (fast)
+
+# A NEW build, written beside build-exp.yml (the build in use) and build-lang.yml, which are not changed. It makes the
+# same artifacts with the same names (dist-lang-<lang>, sitemap-lang-<lang>, dist-shared, dist-sitemap, site-pages) and
+# runs the same checks; what changes is the order of the work and how a runner is protected. The measurements and the
+# reasons are in docs/engineering/108-build-speed-and-reliability.md. It is manual-only and never touches Cloudflare.
+#
+# Its runs are deployed only by the fast deploys, "Deploy all parts to UAT (fast)" and "Deploy all parts to production
+# (fast)" (deploy-fast-uat-all-parts.yml, deploy-fast-all-parts.yml); the other deploys refuse them by name.
+#
+# Differences from build-exp.yml:
+#
+# 1. The prebuild is split by what waits for it. `prebuild` now only compiles (graph, time-browser, derive, the daily
+#    schedule: about 10 minutes) and the language jobs start as soon as it ends. The content validation (`validate`,
+#    about 9 minutes) and the API export (`api`, about 34 minutes) run beside them instead of in front of them: no
+#    language job reads the API files, only the shared build does. In build-exp.yml the languages waited 57 minutes.
+# 2. Nothing is deployable without them all the same: the job named `test` (the name the deploys look for) passes
+#    only when the unit tests, the validation, the compile and the API export all passed.
+# 3. The unit tests run in four jobs (vitest --shard), each still one test file at a time, the limit that keeps a
+#    16 GB runner alive. The graph is compiled first in each, as validate.yml does, so the tests that read it never
+#    skip.
+# 4. A swap file is added before the language builds. The runners that died in run 47639475640 died one to two
+#    minutes into Pagefind, with free memory falling from 11.5 GB to 2.8 GB in a minute; swap lets the peak pass.
+# 5. Pagefind is its own command with its own retry, so a failed index is made again in minutes without rendering
+#    the language again; the resource report names the largest process of any kind, not only node.
+# 6. Only the history that is needed is fetched: the language, test, validate and api jobs take a shallow checkout
+#    (they read no history: the dates are in the compiled cache); `prebuild` and `shared` fetch the whole history of
+#    the built commit and nothing else (build-exp.yml fetched 808 branches and every tag in six jobs).
+# 7. The "free runner disk" step stays only in the whole-site check, the one job that needs the room (about 66 GB).
+#    A language build uses about 20 GB of the 87 GB a runner has free.
+# 8. The whole-site check unpacks the eight archives three at a time.
+# 9. There is no `single` mode here; build-exp.yml keeps it.
+on:
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: "Parts to build, separated by spaces: ar en ur fr es tr id shared. Empty: all of them."
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+# One run at a time per branch; a later run waits, none is cancelled. Its own group: it does not wait behind
+# build-exp.yml runs, nor they behind it.
+concurrency:
+  group: build-fast-${{ github.ref }}
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  # The unit tests, in four parts. Each part runs its share of the test files one after the other (vitest.config.ts,
+  # one fork in CI). Not the job the deploys read: that is `test`, below, which needs all four.
+  unit:
+    name: unit tests (${{ matrix.shard }} of 4)
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        run: npm ci && npm ci --prefix site && npm ci --prefix workers/r2-sync
+      # As validate.yml does before its tests: with the graph in place, no test that reads it skips, whichever part
+      # it falls in.
+      - name: Compile the graph for the tests that read it
+        run: npm run graph
+      - name: Test (part ${{ matrix.shard }} of 4)
+        run: npm test -- --shard=${{ matrix.shard }}/4
+        env:
+          NODE_OPTIONS: --max-old-space-size=12288
+      - name: Worker unit tests (site routing and rules; R2 publish diff, resume and retry)
+        if: matrix.shard == 1
+        run: node --test 'workers/site/test/*.test.mjs' workers/r2-sync/test/publish.test.mjs
+        env:
+          NODE_OPTIONS: --max-old-space-size=12288
+
+  # The content validation, beside the build instead of in front of it. `test` below fails when it fails.
+  validate:
+    name: validate (content rules)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        run: npm ci && npm ci --prefix site
+      # The heap limit comes from .npmrc (12288); NODE_OPTIONS would be ignored under npm.
+      - name: Validate the content
+        run: npm run validate
+
+  # The compile only: the graph, the time browser, the derived data and the daily schedule. Everything astro reads at
+  # build time. The language jobs wait for this job and for nothing else.
+  prebuild:
+    name: prebuild (graph, derived data)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v7
+      # Full history: the entity citation date comes from each file's last commit (scripts/git-dates.ts), and the
+      # commit and pull-request counts from the whole log (build-graph.ts repoStats). Only this commit's history is
+      # fetched; if that is refused, every branch is fetched as build-exp.yml does. A checkout that is still shallow
+      # fails here, because the dates would silently fall back to today's commit.
+      - name: Fetch the whole history of the built commit (no other branch, no tag)
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --no-recurse-submodules --unshallow origin "$GITHUB_SHA" \
+            || git fetch --no-tags --no-recurse-submodules --unshallow origin '+refs/heads/*:refs/remotes/origin/*'
+          [ "$(git rev-parse --is-shallow-repository)" = "false" ] || { echo "::error::the checkout is still shallow"; exit 1; }
+          echo "history: $(git rev-list --count HEAD) commits"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        run: npm ci && npm ci --prefix site
+      - name: Compile the graph, the time browser, the derived data and the daily schedule
+        run: |
+          report() {
+            disk=$(df -BM --output=avail "$GITHUB_WORKSPACE" | tail -1 | tr -dc '0-9')
+            mem=$(free -m | awk '/^Mem:/ {print $7}')
+            swap=$(free -m | awk '/^Swap:/ {print $3}')
+            top=$(ps -eo rss,comm --sort=-rss | awk 'NR==2 {printf "%s %d MB", $2, $1/1024}')
+            line="runner resources $(date -u +%H:%M:%S) UTC: disk free ${disk} MB, memory available ${mem} MB, swap used ${swap} MB, largest process ${top}"
+            if [ "${disk:-0}" -lt 4096 ] || [ "${mem:-0}" -lt 1024 ]; then echo "::warning title=Runner nearly out of disk or memory::${line}"; else echo "$line"; fi
+          }
+          echo "cores: $(nproc)"; df -h "$GITHUB_WORKSPACE"; free -m
+          report
+          ( while sleep 60; do report; done ) &
+          reporter=$!
+          trap 'pkill -P "$reporter" 2>/dev/null || true; kill "$reporter" 2>/dev/null || true' EXIT
+          npm run prebuild:compile
+          report
+      - name: Pack the compile outputs
+        run: |
+          set -euo pipefail
+          test -f .cache/graph.json
+          # The cache archive carries everything astro reads at BUILD time: .cache/ plus the daily schedule
+          # (site/src/pages/[lang]/learn/daily and shabab/daily readFileSync it while rendering).
+          mkdir -p pack-cache/site/public
+          cp -r site/public/edu pack-cache/site/public/
+          tar --use-compress-program='zstd -T0 -3' -cf prebuild-cache.tar.zst .cache -C pack-cache site
+          # The generated public files that are not the API: the shared build ships them.
+          mkdir -p pack-public/site/public
+          cp -r site/public/edu pack-public/site/public/
+          cp site/public/search-synonyms*.json pack-public/site/public/
+          tar --use-compress-program='zstd -T0 -3' -cf prebuild-public.tar.zst -C pack-public site
+          ls -l prebuild-cache.tar.zst prebuild-public.tar.zst
+          echo "## Compile of fast build ${{ github.run_id }}: $(du -sm .cache | cut -f1) MB cache" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the compiled cache (.cache)
+        uses: actions/upload-artifact@v7
+        with:
+          name: prebuild-cache
+          path: prebuild-cache.tar.zst
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+      - name: Upload the generated public files (edu, search synonyms)
+        uses: actions/upload-artifact@v7
+        with:
+          name: prebuild-public
+          path: prebuild-public.tar.zst
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
+  # The static API (site/public/api/v1), from the compiled graph. Beside the language jobs: only the shared build
+  # ships these files. `test` below fails when this fails.
+  api:
+    name: api (static API export)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    needs: prebuild
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        run: npm ci && npm ci --prefix site
+      - name: Download the compiled cache of the prebuild job
+        uses: actions/download-artifact@v8
+        with:
+          name: prebuild-cache
+      - name: Restore the compiled cache
+        run: |
+          set -euo pipefail
+          tar --use-compress-program=unzstd -xf prebuild-cache.tar.zst
+          rm prebuild-cache.tar.zst
+          test -f .cache/graph.json && test -f .cache/time-browser/explorer-index.json && echo ".cache restored: $(du -sm .cache | cut -f1) MB"
+      - name: Export the API
+        run: npm run api
+      - name: Pack the API
+        run: |
+          set -euo pipefail
+          test -d site/public/api/v1
+          tar --use-compress-program='zstd -T0 -3' -cf prebuild-api.tar.zst site/public/api
+          ls -l prebuild-api.tar.zst
+          echo "## API of fast build ${{ github.run_id }}: $(du -sm site/public/api | cut -f1) MB, $(find site/public/api -type f | wc -l) files" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the API
+        uses: actions/upload-artifact@v7
+        with:
+          name: prebuild-api
+          path: prebuild-api.tar.zst
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
+  # The job the deploys read ("test" must be success). It passes only when every part of the unit tests, the content
+  # validation, the compile and the API export passed: what build-exp.yml guaranteed by running them in front.
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    needs: [unit, validate, prebuild, api]
+    if: ${{ always() }}
+    steps:
+      - name: Did the unit tests, the validation, the compile and the API export all pass?
+        env:
+          UNIT: ${{ needs.unit.result }}
+          VALIDATE: ${{ needs.validate.result }}
+          PREBUILD: ${{ needs.prebuild.result }}
+          API: ${{ needs.api.result }}
+        run: |
+          bad=0
+          for pair in "unit tests:$UNIT" "validate:$VALIDATE" "prebuild:$PREBUILD" "api:$API"; do
+            echo "${pair%%:*}: ${pair##*:}"
+            [ "${pair##*:}" = success ] || { echo "::error::${pair%%:*} did not pass (${pair##*:})"; bad=1; }
+          done
+          exit "$bad"
+
+  build:
+    # The job name is what the deploy looks for: "build (es)".
+    name: build (${{ matrix.lang }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: prebuild
+    if: ${{ always() && !cancelled() }}
+    strategy:
+      # One language failing does not stop the others: each keeps its own artifact.
+      fail-fast: false
+      matrix:
+        lang: [ar, en, ur, fr, es, tr, id]
+    env:
+      BUILD_LANG: ${{ matrix.lang }}
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      # Shallow: a language build reads no history. The file dates and the commit counts are in the compiled cache,
+      # and the one page that reads git (feed.xml) belongs to the shared build.
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Is this language asked for, and does this branch have it?
+        id: want
+        env:
+          ASKED: ${{ inputs.languages }}
+          PREBUILD_RESULT: ${{ needs.prebuild.result }}
+        run: |
+          set -euo pipefail
+          go=true
+          if [ "$PREBUILD_RESULT" != success ]; then
+            echo "::error::prebuild did not pass"; exit 1
+          elif [ -n "${ASKED// /}" ] && ! grep -qw -- "$BUILD_LANG" <<<"$ASKED"; then
+            go=false; echo "::notice::$BUILD_LANG was not asked for (languages: $ASKED); nothing is built."
+          elif ! grep -E '^export const ALL_LANGS' site/src/lib/i18n.ts | grep -q "\"$BUILD_LANG\""; then
+            go=false; echo "::notice::This branch has no $BUILD_LANG language (site/src/lib/i18n.ts); nothing is built."
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+      # Pagefind reads a whole language into memory within a minute (free memory fell from 11.5 GB to 2.8 GB before the
+      # runners of run 47639475640 were shut down). Swap gives that peak somewhere to go. Never a reason to fail: if
+      # the file cannot be made, the build goes on as build-exp.yml does.
+      - name: Add 12 GB of swap
+        if: steps.want.outputs.go == 'true'
+        run: |
+          free -m; sudo swapon --show || true
+          dir=/mnt; { mountpoint -q /mnt && [ "$(df -BG --output=avail /mnt | tail -1 | tr -dc '0-9')" -ge 20 ]; } || dir=/
+          file="${dir%/}/swap-build"
+          if { sudo fallocate -l 12G "$file" || sudo dd if=/dev/zero of="$file" bs=1M count=12288 status=none; } \
+            && sudo chmod 600 "$file" && sudo mkswap "$file" > /dev/null && sudo swapon "$file"; then
+            echo "swap added at $file"
+          else
+            echo "::warning::could not add swap at $file; the build goes on without it"
+            sudo rm -f "$file" || true
+          fi
+          free -m
+      - uses: actions/setup-node@v7
+        if: steps.want.outputs.go == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        if: steps.want.outputs.go == 'true'
+        run: npm ci && npm ci --prefix site
+      - name: Download the compiled cache of the prebuild job
+        if: steps.want.outputs.go == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          name: prebuild-cache
+      - name: Restore the compiled cache
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          tar --use-compress-program=unzstd -xf prebuild-cache.tar.zst
+          rm prebuild-cache.tar.zst
+          test -f .cache/graph.json && test -f site/public/edu/daily-schedule.json && echo ".cache restored: $(du -sm .cache | cut -f1) MB"
+      # astro (this language's pages) → pagefind (this language) → books. Astro retries up to 3 times, as in
+      # build-exp.yml. Pagefind is its own command (site/package.json build:lang:search) and retries up to 3 times
+      # from a clean index folder, without rendering again.
+      - name: Build one language (astro, pagefind, books)
+        if: steps.want.outputs.go == 'true'
+        run: |
+          report() {
+            disk=$(df -BM --output=avail "$GITHUB_WORKSPACE" | tail -1 | tr -dc '0-9')
+            mem=$(free -m | awk '/^Mem:/ {print $7}')
+            swap=$(free -m | awk '/^Swap:/ {print $3}')
+            top=$(ps -eo rss,comm --sort=-rss | awk 'NR==2 {printf "%s %d MB", $2, $1/1024}')
+            line="runner resources $(date -u +%H:%M:%S) UTC: disk free ${disk} MB, memory available ${mem} MB, swap used ${swap} MB, largest process ${top}"
+            if [ "${disk:-0}" -lt 4096 ] || [ "${mem:-0}" -lt 1024 ]; then echo "::warning title=Runner nearly out of disk or memory::${line}"; else echo "$line"; fi
+          }
+          echo "cores: $(nproc)"; df -h "$GITHUB_WORKSPACE"; free -m
+          report
+          ( while sleep 60; do report; done ) &
+          reporter=$!
+          trap 'pkill -P "$reporter" 2>/dev/null || true; kill "$reporter" 2>/dev/null || true' EXIT
+          ok=false
+          for attempt in 1 2 3; do
+            if npm --prefix site run build:lang:pages; then ok=true; break; fi
+            echo "::warning::astro build failed on attempt $attempt of 3; starting over"
+          done
+          if [ "$ok" != true ]; then echo "::error::astro build failed 3 times"; exit 1; fi
+          report
+          # Every 10 seconds while Pagefind runs: its memory peak comes and goes inside a minute.
+          ( while sleep 10; do report; done ) &
+          fast=$!
+          ok=false
+          for attempt in 1 2 3; do
+            rm -rf "dist/pagefind-$BUILD_LANG"
+            if npm --prefix site run build:lang:search; then ok=true; break; fi
+            echo "::warning::pagefind failed on attempt $attempt of 3; indexing again"
+          done
+          pkill -P "$fast" 2>/dev/null || true; kill "$fast" 2>/dev/null || true
+          if [ "$ok" != true ]; then echo "::error::pagefind failed 3 times"; exit 1; fi
+          npm run books
+          report
+        env:
+          PUBLIC_PAGEFIND_BASE: ${{ vars.PAGEFIND_BASE_URL }}
+          NODE_OPTIONS: --max-old-space-size=6144
+      - name: No runtime AI or compute (guard)
+        if: steps.want.outputs.go == 'true'
+        run: npm run check:static
+      - name: Pack this language's pages and search index into one file
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          test -f "dist/$BUILD_LANG/index.html"
+          test -d "dist/pagefind-$BUILD_LANG"
+          tar --use-compress-program='zstd -T0 -3' -cf "dist-lang-$BUILD_LANG.tar.zst" -C dist "$BUILD_LANG" "pagefind-$BUILD_LANG"
+          # This language's own sitemap files, for the `sitemap` job: the page addresses of this build.
+          mkdir "sitemap-lang-$BUILD_LANG"
+          cp dist/sitemap-[0-9]*.xml "sitemap-lang-$BUILD_LANG/"
+          ls -l "dist-lang-$BUILD_LANG.tar.zst"
+          {
+            echo "## Language build ${{ github.run_id }} (fast): $BUILD_LANG"
+            echo
+            echo "- Commit: \`${{ github.sha }}\` (${{ github.ref_name }})"
+            echo "- Pages: $(find "dist/$BUILD_LANG" -name '*.html' | wc -l)"
+            echo "- Files: $(find "dist/$BUILD_LANG" "dist/pagefind-$BUILD_LANG" -type f | wc -l), $(du -sm "dist/$BUILD_LANG" "dist/pagefind-$BUILD_LANG" | awk '{s+=$1} END {print s}') MB unpacked"
+            echo
+            echo "Deploy it with **Deploy all parts to UAT (fast)** or **Deploy all parts to production (fast)**, build_run_id \`${{ github.run_id }}\`."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload this language's pages and search index
+        if: steps.want.outputs.go == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: dist-lang-${{ matrix.lang }}
+          path: dist-lang-${{ matrix.lang }}.tar.zst
+          if-no-files-found: error
+          # Already zstd: do not compress it again.
+          compression-level: 0
+          retention-days: 5
+      - name: Upload this language's sitemap files (for the whole-site sitemap)
+        if: steps.want.outputs.go == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: sitemap-lang-${{ matrix.lang }}
+          path: sitemap-lang-${{ matrix.lang }}/
+          if-no-files-found: error
+          retention-days: 5
+
+  # Everything that belongs to no language, except the sitemap. It ships the API, so it waits for the `api` job.
+  shared:
+    name: build (shared)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    needs: [prebuild, api]
+    if: ${{ always() && !cancelled() }}
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Are the shared parts asked for, and can this branch build them?
+        id: want
+        env:
+          ASKED: ${{ inputs.languages }}
+          PREBUILD_RESULT: ${{ needs.prebuild.result }}
+          API_RESULT: ${{ needs.api.result }}
+        run: |
+          set -euo pipefail
+          go=true
+          if [ "$PREBUILD_RESULT" != success ]; then
+            echo "::error::prebuild did not pass"; exit 1
+          elif [ "$API_RESULT" != success ]; then
+            echo "::error::the API export did not pass"; exit 1
+          elif [ -n "${ASKED// /}" ] && ! grep -qw -- shared <<<"$ASKED"; then
+            go=false; echo "::notice::The shared parts were not asked for (parts: $ASKED); nothing is built."
+          elif ! grep -q '"build:shared"' package.json; then
+            go=false; echo "::notice::This branch has no shared build (package.json has no build:shared); nothing is built."
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+      # The feed (site/src/pages/feed.xml.ts) lists the last 40 commits that touched data/: it needs history.
+      - name: Fetch the whole history of the built commit (no other branch, no tag)
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --no-recurse-submodules --unshallow origin "$GITHUB_SHA" \
+            || git fetch --no-tags --no-recurse-submodules --unshallow origin '+refs/heads/*:refs/remotes/origin/*'
+          [ "$(git rev-parse --is-shallow-repository)" = "false" ] || { echo "::error::the checkout is still shallow"; exit 1; }
+      - uses: actions/setup-node@v7
+        if: steps.want.outputs.go == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        if: steps.want.outputs.go == 'true'
+        run: npm ci && npm ci --prefix site
+      - name: Download the prebuild outputs (cache, public files, API)
+        if: steps.want.outputs.go == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          pattern: prebuild-*
+      - name: Restore the prebuild outputs
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          tar --use-compress-program=unzstd -xf prebuild-cache/prebuild-cache.tar.zst
+          tar --use-compress-program=unzstd -xf prebuild-public/prebuild-public.tar.zst
+          tar --use-compress-program=unzstd -xf prebuild-api/prebuild-api.tar.zst
+          rm -rf prebuild-cache prebuild-public prebuild-api
+          test -f .cache/graph.json && test -d site/public/api/v1 && test -f site/public/edu/daily-schedule.json && echo "prebuild outputs restored"
+      - name: Build the shared parts (astro)
+        if: steps.want.outputs.go == 'true'
+        run: |
+          ok=false
+          for attempt in 1 2 3; do
+            if npm --prefix site run build:shared; then ok=true; break; fi
+            echo "::warning::shared astro build failed on attempt $attempt of 3; starting over"
+          done
+          if [ "$ok" != true ]; then echo "::error::shared astro build failed 3 times"; exit 1; fi
+        env:
+          PUBLIC_PAGEFIND_BASE: ${{ vars.PAGEFIND_BASE_URL }}
+          NODE_OPTIONS: --max-old-space-size=6144
+      - name: No runtime AI or compute (guard)
+        if: steps.want.outputs.go == 'true'
+        run: npm run check:static
+      - name: Pack the shared parts into one file (no language's pages, no search index, no sitemap)
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          test -f dist/index.html
+          test -d dist/api
+          test -d dist/_astro
+          # A few pages are written for fixed languages whatever is asked; they belong to their language's job.
+          rm -rf dist/ar dist/en dist/ur dist/fr dist/es dist/pagefind-* dist/sitemap*.xml
+          tar --use-compress-program='zstd -T0 -3' -cf dist-shared.tar.zst -C dist .
+          ls -l dist-shared.tar.zst
+          {
+            echo "## Shared build ${{ github.run_id }} (fast)"
+            echo
+            echo "- Commit: \`${{ github.sha }}\` (${{ github.ref_name }})"
+            echo "- Files: $(find dist -type f | wc -l), $(du -sm dist | cut -f1) MB unpacked"
+            echo
+            echo "Deploy it with **Deploy all parts to UAT (fast)** or **Deploy all parts to production (fast)**, build_run_id \`${{ github.run_id }}\`."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the shared parts
+        if: steps.want.outputs.go == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: dist-shared
+          path: dist-shared.tar.zst
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 5
+
+  # The whole site's sitemap, from the languages' own sitemaps. Only when every language of this branch was built in
+  # this run: a sitemap that misses a language would take its pages out of the search engines' list.
+  sitemap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs: build
+    if: ${{ !cancelled() }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Download the languages' sitemap files
+        uses: actions/download-artifact@v8
+        with:
+          pattern: sitemap-lang-*
+          path: sitemaps
+      - name: Is every language of this branch here?
+        id: want
+        run: |
+          set -euo pipefail
+          go=true
+          test -f scripts/merge-sitemaps.mjs || { go=false; echo "::notice::This branch has no scripts/merge-sitemaps.mjs; no sitemap is made."; }
+          for lang in $(grep -E '^export const ALL_LANGS' site/src/lib/i18n.ts | grep -oE '"[a-z]+"' | tr -d '"'); do
+            if ! ls "sitemaps/sitemap-lang-$lang"/sitemap-*.xml > /dev/null 2>&1; then
+              go=false; echo "::notice::$lang was not built in this run: no whole-site sitemap is made, and a shared deploy of this run leaves the published sitemap as it is."
+            fi
+          done
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v7
+        if: steps.want.outputs.go == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Install (the sitemap writer of the site build)
+        if: steps.want.outputs.go == 'true'
+        run: npm ci --prefix site
+      - name: Join the languages' sitemaps into the whole site's sitemap
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          mkdir dist-sitemap
+          node scripts/merge-sitemaps.mjs --out dist-sitemap sitemaps/sitemap-lang-*
+          ls -l dist-sitemap
+          echo "## Sitemap of fast build ${{ github.run_id }}: $(cat dist-sitemap/sitemap-[0-9]*.xml | grep -o '<url>' | wc -l) page addresses" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the sitemap
+        if: steps.want.outputs.go == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: dist-sitemap
+          path: dist-sitemap/
+          if-no-files-found: error
+          retention-days: 5
+
+  check:
+    # The checks the one-job build ran on the finished site (check:site and check:weight), which no language job can
+    # run alone. This job puts the shared parts and every language together again, runs both checks on the whole, and
+    # counts the pages the way the one-job deploy stamped them.
+    name: check (whole site)
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    needs: [build, shared, sitemap]
+    if: ${{ !cancelled() }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Download the shared parts, every language and the sitemap
+        uses: actions/download-artifact@v8
+        with:
+          pattern: dist-*
+          path: artifacts
+      - name: Is every language of this branch here?
+        id: want
+        run: |
+          set -euo pipefail
+          go=true
+          test -f artifacts/dist-shared/dist-shared.tar.zst || { go=false; echo "::notice::No shared parts in this run: no whole-site check."; }
+          for lang in $(grep -E '^export const ALL_LANGS' site/src/lib/i18n.ts | grep -oE '"[a-z]+"' | tr -d '"'); do
+            test -f "artifacts/dist-lang-$lang/dist-lang-$lang.tar.zst" || { go=false; echo "::notice::$lang was not built in this run: no whole-site check (check:site needs every language's pages)."; }
+          done
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+      # The one job that needs the room: the whole site is about 66 GB on disk.
+      - name: Free runner disk the build does not use (Android SDK, .NET, Haskell, CodeQL, Swift, Docker images)
+        if: steps.want.outputs.go == 'true'
+        run: |
+          echo "before: $(df -BM --output=avail / | tail -1 | tr -dc '0-9') MB free"
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup \
+            /opt/hostedtoolcache/CodeQL /usr/share/swift || true
+          sudo docker image prune --all --force > /dev/null 2>&1 || true
+          echo "after: $(df -BM --output=avail / | tail -1 | tr -dc '0-9') MB free"
+      - uses: actions/setup-node@v7
+        if: steps.want.outputs.go == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        if: steps.want.outputs.go == 'true'
+        run: npm ci && npm ci --prefix site
+      - name: Put the whole site together again
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          mkdir dist
+          # Three archives at a time (the archives together are under 4 GB; the unpacked site is about 66 GB). Each
+          # language unpacks into its own folders, the shared parts into the rest, so nothing is written twice.
+          ls artifacts/dist-shared/dist-shared.tar.zst artifacts/dist-lang-*/dist-lang-*.tar.zst \
+            | xargs -P 3 -I{} sh -c 'tar --use-compress-program=unzstd -xf "$1" -C dist && rm "$1" && echo "unpacked $1"' _ {}
+          echo "$(df -BM --output=avail / | tail -1 | tr -dc '0-9') MB free"
+          if ls artifacts/dist-sitemap/sitemap*.xml > /dev/null 2>&1; then cp artifacts/dist-sitemap/sitemap*.xml dist/; fi
+          echo "dist: $(find dist -type f | wc -l) files"
+      - name: Count the pages (the way the one-job deploy stamped them)
+        if: steps.want.outputs.go == 'true'
+        run: |
+          set -euo pipefail
+          mkdir site-pages
+          pages=$(find dist -name '*.html' -not -path '*/pagefind*' | wc -l | tr -d ' ')
+          echo "$pages" > site-pages/pages.txt
+          echo "## Whole site of fast build ${{ github.run_id }}: $pages pages" >> "$GITHUB_STEP_SUMMARY"
+      - name: Site checks (rendered pages)
+        if: steps.want.outputs.go == 'true'
+        run: npm run check:site
+      - name: Page-weight budgets
+        if: steps.want.outputs.go == 'true'
+        run: npm run check:weight
+      - name: Upload the page count
+        if: steps.want.outputs.go == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: site-pages
+          path: site-pages/
+          if-no-files-found: error
+          retention-days: 5

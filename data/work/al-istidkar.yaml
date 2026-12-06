@@ -25,6 +25,7 @@ themes: [scripture-and-its-sciences, sects-and-schools, development-of-law-theol
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/istidhkar-qalaji-1993-v1] }
   - { type: commentary_on, target: work/muwatta-malik, sources: [source/istidhkar-qalaji-1993-v1] }
   - { type: relies_on, target: work/al-tamhid-ibn-abd-al-barr, sources: [source/istidhkar-qalaji-1993-v1] }
 sources: [source/istidhkar-qalaji-1993-v1]

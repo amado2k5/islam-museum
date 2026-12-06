@@ -20,3 +20,5 @@ editions: ["J M Millas Vallicrosa and Muhammad Aziman, Libro de Agricultura, Tet
 sources: [source/ibn-bassal-qasd-filaha, source/ibn-bassal-filaha-profile, source/tdv-ibn-bassal]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b54", source: "Actual contents/chapters1–2, selected10 opening and scholarly transmission accounts. Abridgement distinguished from original compendium; complete work/editions/manuscripts not read, exact composition year not guessed." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-bassal-qasd-filaha] }

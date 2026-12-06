@@ -27,6 +27,7 @@ themes: [law-and-courts, development-of-law-theology-institutions]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hidaya-bakdash-v1] }
   - { type: mentions, target: group/hanafi-madhhab, sources: [source/hidaya-bakdash-v1] }
   - { type: commentary_on, target: work/bidayat-al-mubtadi, sources: [source/hidaya-bakdash-v1] }
   - { type: relies_on, target: work/kifayat-al-muntahi, sources: [source/hidaya-bakdash-v1] }

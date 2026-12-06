@@ -26,6 +26,7 @@ themes: [mathematics]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/khwarizmi-jabr-cairo-1939] }
   - { type: about, target: concept/algebra, sources: [source/khwarizmi-jabr-cairo-1939] }
   - { type: about, target: concept/al-durub-al-sitta, sources: [source/khwarizmi-jabr-cairo-1939] }
   - { type: about, target: concept/hisab-al-dawr, sources: [source/khwarizmi-jabr-cairo-1939] }

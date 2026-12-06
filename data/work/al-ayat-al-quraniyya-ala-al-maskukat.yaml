@@ -18,6 +18,7 @@ authors: [person/farajallah-ahmad-yusuf]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/yusuf-ayat-quraniyya-maskukat-2003] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/yusuf-ayat-quraniyya-maskukat-2003] }
   - { type: about, target: concept/quranic-inscriptions-on-coins, sources: [source/yusuf-ayat-quraniyya-maskukat-2003] }
 sources: [source/yusuf-ayat-quraniyya-maskukat-2003]
 provenance:

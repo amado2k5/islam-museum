@@ -20,6 +20,7 @@ themes: [law-and-courts, politics-governance-and-authority, trade-and-finance]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hisba-ibn-taymiyya-ilmiyya] }
   - { type: about, target: concept/hisba, sources: [source/hisba-ibn-taymiyya-ilmiyya] }
   - { type: rules_on, target: concept/tasir-price-fixing, sources: [source/hisba-ibn-taymiyya-ilmiyya] }
   - { type: rules_on, target: concept/ihtikar, sources: [source/hisba-ibn-taymiyya-ilmiyya] }

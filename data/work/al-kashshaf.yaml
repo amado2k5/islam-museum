@@ -15,6 +15,7 @@ authors: [person/al-zamakhshari]
 genre: [tafsir]
 composed: { edtf: "1134-01", hijri: "0528-04-02", calendar: julian, precision: month, status: historical, derived: true, note: "«ضحوة الاثنين الثاني من ربيع الآخر في عام ثمان وعشرين وخمسمائة» at Mecca (author's colophon as quoted by the editor, PDF p. 12); Gregorian month derived.", sources: [source/kashshaf-dar-al-marifa-shiha-2009] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/shadharat-dhahab] }
   - { type: about, target: question/how-did-sunni-scholars-read-al-kashshaf, sources: [source/kashshaf-dar-al-marifa-shiha-2009] }
   - { type: about, target: question/does-lan-tarani-deny-that-god-can-be-seen, sources: [source/kashshaf-dar-al-marifa-shiha-2009] }
   - { type: about, target: question/who-seals-the-hearts-in-al-baqara-7, sources: [source/kashshaf-dar-al-marifa-shiha-2009] }

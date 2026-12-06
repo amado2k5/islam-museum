@@ -1,0 +1,10 @@
+id: person/muhammad-sadi
+class: person
+label: { ar: "محمد سعدي" }
+summary:
+  ar: "تولى محمد سعدي منصب مفتي حماة بسورية، وله رسالة مطبوعة بعنوان ضم الأزهار إلى تحفة الأبرار، وكتب رسالة في ذرية السيد عبد القادر الجيلاني القاطنين بحماة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-52" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/dam-al-azhar-ali-tahfah-al-abrar-d9dbe61065b5, note: "شاهد المصدر: له ⁦(ضم الأزهار إلى تحفة الأبرار - ط)⁩ — vol. 6 p. 138", sources: [source/al-aalam] }

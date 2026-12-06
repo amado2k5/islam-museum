@@ -23,6 +23,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/jami-ahkam-quran-resala-v1] }
 structure: "مقدمة المصنف وأبوابها: فضائل القرآن؛ كيفية التلاوة؛ ما ينبغي لصاحب القرآن؛ إعراب القرآن؛ فضل التفسير؛ حامل القرآن؛ الوعيد في التفسير بالرأي؛ تبيين الكتاب بالسنة؛ كيفية التعلم؛ معنى حديث الأحرف السبعة وحديث عمر وهشام؛ جمع القرآن؛ ترتيب السور والآيات وشكله ونقطه وتحزيبه وتعشيره؛ معنى السورة والآية؛ الكلمات غير العربية؛ الإعجاز؛ الأحاديث الموضوعة في فضل السور؛ الرد على من طعن في القرآن؛ ثم تفسير السور على ترتيب المصحف، وفيه كل آية ذات حكم مقسمة إلى مسائل."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/jami-ahkam-quran-resala-v1] }
   - { type: relies_on, target: work/tafsir-ibn-atiyya, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: about, target: concept/wad-al-hadith, sources: [source/jami-ahkam-quran-resala-v1] }
   - { type: about, target: concept/tafsir-bil-raay, sources: [source/jami-ahkam-quran-resala-v1] }

@@ -2,11 +2,12 @@
 // The two closing sections of the landing page: the gift shop carousel (eight Shopify collections, hover to auto-slide, click to visit the shop)
 // and "Donate and support us" (the same options as the support page). Layout follows the landing's section rhythm and the site tokens.
 import { ui, type Lang } from "../lib/i18n";
-import { SHOP, PATREON, PAYPAL, LAUNCHGOOD, GITHUB_SPONSORS, RAISELY, GOFUNDME, BUYMEACOFFEE } from "../lib/links";
+import { shopForLang, PATREON, PAYPAL, LAUNCHGOOD, GITHUB_SPONSORS, RAISELY, GOFUNDME, BUYMEACOFFEE } from "../lib/links";
 
 const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang);
 const L = T.landing;
+const SHOP_URL = shopForLang(lang);
 // Category order follows the store's own navigation; each image is the museum's own photograph in public/gift-shop/.
 const CATS: { key: keyof typeof L.shop_cats; file: string }[] = [
   { key: "apparel", file: "apparel.png" },
@@ -36,7 +37,7 @@ const GIVE = [
         <ul class="track" role="list" data-track>
           {CATS.map((c) => (
             <li class="slide">
-              <a class="card" href={SHOP} rel="noopener">
+              <a class="card" href={SHOP_URL} rel="noopener">
                 <img src={`/gift-shop/${c.file}`} alt={L.shop_cats[c.key]} loading="lazy" decoding="async" />
                 <span class="cap">{L.shop_cats[c.key]}</span>
                 <span class="go ui">{L.shop_cta} <span class="flip" aria-hidden="true">→</span></span>

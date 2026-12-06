@@ -1,0 +1,10 @@
+id: person/muhammad-zaytuna
+class: person
+label: { ar: "محمد زيتونة" }
+summary:
+  ar: "كان محمد زيتونة المنستيري عالماً ومفتياً في تونس، وُلد بالمنستير وأصيب بفقد بصره في صغره. تفقه بالقيروان وتونس وحج ومر بمصر، وتخرج على يده كثير من علماء تونس، ومن كتبه شرح منظومة البيقوني وشرح السلم وحاشية على تفسير أبي السعود."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-51" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/tunis, note: "شاهد المصدر: فاستقر بتونس، وتخرج به كثير من علمائها، وتوفي بها. — vol. 6 p. 132", sources: [source/al-aalam] }
