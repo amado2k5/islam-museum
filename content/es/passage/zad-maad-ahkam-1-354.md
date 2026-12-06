@@ -1,0 +1,9 @@
+---
+id: passage/zad-maad-ahkam-1-354
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-06, source: content/en/passage/zad-maad-ahkam-1-354.md}
+---
+## Introducción a la sección
+Este clip está grabado en el museo desde [[work/zad-al-maad|El tiempo ha ido pasando bajo la guía de los mejores sirvientes]], y su referencia está en sus registros 1:354. {cite:zad-al-maad 1:354} El registro del museo lo clasifica como un fragmento de un libro. {cite:zad-al-maad 1:354} Su texto en el registro del museo es un breve extracto legible por máquina de la página 354 de una fotocopia del libro y no ha sido corregido. {cite:zad-al-maad 1:354}
