@@ -655,3 +655,11 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-05 packet devin-building-43 repaired: 25 Archnet-sourced Arabic building pages; fixed mistranslations (tank/qubba) and unwrapped parentheses; check:packet PASS with 150 translation-debt warnings only; quote_check PASS 25/25; awaiting independent verification.
 
 - - 2026-12-05 packet devin-building-44 claimed and drafting: 13 remaining Archnet-matched no-Arabic buildings, Arabic only per instruction.
+
+- - 2026-12-05 packet devin-building-23 verified and moved to verified/: 3 Arabic correction pages (qarawiyyin, jame-masjid-isfahan, shaykhu-complex-cairo); independent subagent verification PASS 3/3 with two small fixes; check:packet PASS 0 errors 0 warnings.
+
+- - 2026-12-05 packet devin-building-43 verified and moved to verified/: 25 Archnet-sourced Arabic building pages; independent subagent verification PASS 25/25 after fixes (systematic mistranslations corrected); check:packet PASS 0 errors, 150 translation-debt warnings.
+
+- - 2026-12-05 packet devin-building-44 verified and moved to verified/: 13 Archnet-sourced Arabic building pages completing the 38 Archnet-matched no-Arabic buildings; verification PASS 13/13 after fixes; check:packet PASS 0 errors, 78 translation-debt warnings. Remote vast GPU endpoint stopped generating mid-run; drafting completed on local Ollama gemma3:27b.
+
+- - 2026-12-05 packet devin-building-45 claimed and drafting: 15 TEI-fiche buildings, Arabic only.
