@@ -1,1 +1,2 @@
 - vastminer-khitat-sham-kurd-ali-1: 23 records, 57 sentences from windows 100,101,102,103,104,105,106,107,108 of khitat-sham-kurd-ali; funnel in verification/funnel.json
+- vastminer-khitat-sham-kurd-ali-2: 25 records, 78 sentences from windows 109,110,111,112,113,114 of khitat-sham-kurd-ali; funnel in verification/funnel.json
