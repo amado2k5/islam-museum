@@ -869,6 +869,31 @@ books:
     - publisher
     - year
     notes: 'needs OCR zip (ocr_archive none); ocr_pages 2409 of 2644 pages (pages without text may be blank); other source ids: zuhd-ibn-mubarak-farid-1995-v1, zuhd-ibn-mubarak-murshid-2022-v2, zuhd-ibn-mubarak-shamela'
+  - id: iqd-farid
+    title: "العقد الفريد"
+    author: "أحمد بن محمد بن عبد ربه الأندلسي; Ibn Abd Rabbih"
+    edition: "الطبعة الأولى بالمطبعة الجمالية، 1331هـ / 1913م، أربعة أجزاء; also Bulaq 1293 AH volume 1"
+    publisher: "المطبعة الجمالية، القاهرة"
+    year: {hijri: '1331', ce: '1913'}
+    language: ar
+    category: adab-zuhd
+    volumes: 4 volumes (1913) in 3 files, plus 2 other file(s)
+    files:
+    - {name: AAlexandrina-145068.pdf, bytes: 51638425, pages: 384, ocr_pages: 374, sha256: ea5812915aed361c7c0b44c4fcfadc9b136ebcd42095625dc5bcdfe96ac226aa, part: "1913 v1", archive_org: AAlexandrina-145068}
+    - {name: AAlexandrina-145069.pdf, bytes: 34103402, pages: 418, ocr_pages: 409, sha256: 91f51997de4a025ad13df8a7db6b6a3ad2d40720aa0fa2ac71320e2acc83cced, part: "1913 v2", archive_org: AAlexandrina-145069}
+    - {name: AAlexandrina-141614.pdf, bytes: 103533834, pages: 864, ocr_pages: 852, sha256: b451e0ee13f7539712423ae578ef1f0087d74ea27dcace05f09395afce6af164, part: "1913 v3 (PDF pp. 1-452) and v4 (PDF pp. 453-864) bound together", archive_org: AAlexandrina-141614}
+    - {name: AAlexandrina-145070.pdf, bytes: 59232352, pages: 456, ocr_pages: 0, sha256: e0aa6b8ae8b7776dadf2bee084ab6ab5e04e2b6843bf7dc4214b06f410ddbc1f, part: "1913 v3, duplicate, not OCRed", archive_org: AAlexandrina-145070}
+    - {name: rbsc_isl_004079090.pdf, bytes: 74118880, pages: 416, ocr_pages: 0, sha256: ece390ef8844c8b4b9f489dfe521355c616b797253129f2e65ff06e7c3d677da, part: "Bulaq 1293 AH, volume 1 only, another work in the margins, not OCRed", archive_org: McGillLibrary-rbsc_isl_004079090-18626}
+    acquisition: {source: 'archive.org: https://archive.org/details/AAlexandrina-145068 https://archive.org/details/AAlexandrina-145069 https://archive.org/details/AAlexandrina-141614 https://archive.org/details/AAlexandrina-145070 https://archive.org/details/McGillLibrary-rbsc_isl_004079090-18626', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 322626893, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 2538}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/adab-zuhd/iqd-farid/, pages_with_text: 1635, pages_without_text: 31}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none, graph_ids: [source/iqd-farid-jamaliyya-1913]}
+    completion: ocr_done
+    unverified:
+    - physical.offset
+    notes: "The McGill Bulaq scan (416 pp.) ends with the close of volume 1 and prints a second work in the margins, so the Cairo 1913 edition is the one OCRed and mined. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:adab-zuhd
   # BEGIN books:al-azhar-magmaa
   - id: azhar-001
@@ -3843,6 +3868,28 @@ books:
     - physical.offset
     - year
     notes: 'needs OCR zip (ocr_archive none); other source ids: talbis-iblis-critical-noor'
+  - id: kitab-al-ruh
+    title: "كتاب الروح"
+    author: "ابن قيم الجوزية; Ibn Qayyim al-Jawziyya"
+    editor_translator: "محمد أجمل أيوب الإصلاحي، كمال بن محمد قالمي"
+    publisher: "دار عطاءات العلم / دار ابن حزم"
+    language: ar
+    category: aqeedah
+    volumes: 1 file(s)
+    files:
+    - {name: arroh.pdf, bytes: 11241528, pages: 884, ocr_pages: 884, sha256: 23dbccd8fe741239b8af58e1b359b71b289f02814a2514eceee26e17ff72e9c8, archive_org: arroh}
+    acquisition: {source: 'archive.org: https://archive.org/details/arroh', date: '2026-11-15', by: 'c2-work-3 / lane C2 (per WORK-REGISTRY.md)', bytes: 11241528, sha256_status: computed}
+    physical: {pages: 884}
+    ocr: {state: complete, date: '2026-11-15', engine: 'apple vision (work/c2-ocr-tools/ocr.swift)', unzipped_location: books/aqeedah/kitab-al-ruh/ocr/, note: '884 page files counted on the drive on 2026-12-06; the PDF sits beside them in books/, not in raw/library'}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: partial, graph_ids: [source/kitab-al-ruh-atta-2019, work/kitab-al-ruh]}
+    completion: ocr_done
+    unverified:
+    - mining.ranges_mined
+    - ocr.quality
+    - ingestion.prs
+    notes: "Entry added on 6 Dec 2026 by mac-books: the book was held since 15 Nov 2026 but had no register entry, which made it look missing when the 6 Dec book list was drawn up. Not downloaded again."
   # END books:aqeedah
   # BEGIN books:colocr
   - id: colocr-20191216-20191216-1124
@@ -12333,6 +12380,30 @@ books:
     - physical.offset
     - year
     notes: 'needs OCR zip (ocr_archive none); other source ids: sihah-attar-1979-scan-b, sihah-tamir-dar-al-hadith-2009'
+  - id: sharh-mufassal-ibn-yaish
+    title: "شرح المفصل (Ibn Jaʻîś Commentar zu Zamachśarî's Mufaṣṣal)"
+    author: "موفق الدين يعيش بن علي بن يعيش; Ibn Ya'ish"
+    editor_translator: "G. Jahn"
+    edition: "Jahn edition, 2 volumes, 1876-1886"
+    publisher: "F. A. Brockhaus (in Commission), Leipzig"
+    year: {ce: '1876-1886'}
+    language: ar
+    category: lugha
+    volumes: 2 volumes, 2 file(s)
+    files:
+    - {name: ibnjacommentarz00zamagoog.pdf, bytes: 50701906, pages: 1002, ocr_pages: 987, sha256: 45d5d9904065ef9346fac21daa317a6ada2690cc38d9dcf271196e9d92a332de, part: "Band 1", archive_org: ibnjacommentarz00zamagoog}
+    - {name: ibnjacommentarz01zamagoog.pdf, bytes: 30821793, pages: 638, ocr_pages: 621, sha256: a03060757f2ddc9331bcc31b0a84fe7a198a66baa662d0d527501dd4c59f780b, part: "Band 2", archive_org: ibnjacommentarz01zamagoog}
+    acquisition: {source: 'archive.org: https://archive.org/details/ibnjacommentarz00zamagoog https://archive.org/details/ibnjacommentarz01zamagoog', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 81523699, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 1640}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/lugha/sharh-mufassal-ibn-yaish/, pages_with_text: 1608, pages_without_text: 32}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none, graph_ids: [source/sharh-mufassal-ibn-yaish-jahn-1876]}
+    completion: ocr_done
+    unverified:
+    - physical.offset
+    - year
+    notes: "Google Books scans; the first page of each file is the Google notice. Title pages: Band 1 dated 1882 (first Heft 1876), Band 2 first Heft 1883. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:lugha
   # BEGIN books:medicine-science
   - id: athar-baqiya-biruni
@@ -16181,6 +16252,28 @@ books:
     - physical.offset
     - year
     notes: 'needs OCR zip (ocr_archive none); ocr_pages 1140 of 4436 pages (pages without text may be blank); other source ids: zad-al-masir-dar-al-kitab-al-arabi-2001-v1'
+  - id: durr-manthur-suyuti
+    title: "الدر المنثور في التفسير بالمأثور"
+    author: "جلال الدين عبد الرحمن بن أبي بكر السيوطي; Jalal al-Din al-Suyuti"
+    editor_translator: "عبد الله بن عبد المحسن التركي"
+    edition: "الطبعة الأولى، 1424هـ / 2003م، 17 مجلدا"
+    publisher: "مركز هجر للبحوث والدراسات العربية والإسلامية، القاهرة"
+    year: {hijri: '1424', ce: '2003'}
+    language: ar
+    category: tafsir
+    volumes: 17 volumes, 1 file(s)
+    files:
+    - {name: 20191231_20191231_1328.pdf, bytes: 195639871, pages: 12844, ocr_pages: 0, sha256: 7af52dd94a35e613544e0d5b33a87c8b2f0895d6a997333cf1948cb40993eb64, part: "17 volumes in one file", archive_org: 20191231_20191231_1328}
+    acquisition: {source: 'archive.org: https://archive.org/details/20191231_20191231_1328', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 195639871, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 12844}
+    ocr: {state: none, note: 'queued on the Mac (Apple Vision)'}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none, graph_ids: [source/durr-manthur-turki-2003]}
+    completion: downloaded
+    unverified:
+    - physical.offset
+    notes: "Edition details from the title page and the archive.org description (17 volumes, 12,844 pages). OCR with Apple Vision started on the Mac on 6 Dec 2026 at 09:27 and was still running when this entry was written. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:tafsir
   # BEGIN books:tareekh
   - id: ajaib-athar-jabarti
@@ -17574,6 +17667,55 @@ books:
     - title
     - year
     notes: 'title unknown: label is the archive.org or folder identifier'
+  - id: khitat-sham-kurd-ali
+    title: "خطط الشام"
+    author: "محمد كرد علي; Muhammad Kurd Ali"
+    edition: "الطبعة الأولى، ستة أجزاء، 1343-1347هـ / 1925-1928م"
+    publisher: "المطبعة الحديثة ثم مطبعة الترقي، دمشق"
+    year: {hijri: '1343-1347', ce: '1925-1928'}
+    language: ar
+    category: tareekh
+    volumes: 6 volumes, 7 file(s)
+    files:
+    - {name: AAlexandrina-033429.pdf, bytes: 30881508, pages: 328, ocr_pages: 305, sha256: b1adeb957147036b965aa3c091dfc8f0b61fc881b1dbab69a9865f15aa461b68, part: "v1", archive_org: AAlexandrina-033429}
+    - {name: 2_20241128_20241128_2224.pdf, bytes: 56681872, pages: 332, ocr_pages: 319, sha256: 96e11a7d2048971819cff01a958aeabb1faf54783d100748a231bdb9c2748ee9, part: "v2", archive_org: 2_20241128_20241128_2224}
+    - {name: AAlexandrina-154284.pdf, bytes: 34344204, pages: 278, ocr_pages: 272, sha256: 4a8d4f46afb2f397ab4572f2ecfe2236013305af3e6368c541bb8c3dc497c663, part: "v3", archive_org: AAlexandrina-154284}
+    - {name: AAlexandrina-027720.pdf, bytes: 28296185, pages: 286, ocr_pages: 0, sha256: cf659b8ec087c8238ed595cc93469d7d7d51898ec5d0c160dbe52667b482f662, part: "v3 second scan, not OCRed", archive_org: AAlexandrina-027720}
+    - {name: AAlexandrina-027722.pdf, bytes: 34510931, pages: 326, ocr_pages: 313, sha256: db93a75712220a2fd8ec329fe0c5b43101cbb1026d0f1934d9938b448df15b4a, part: "v4", archive_org: AAlexandrina-027722}
+    - {name: AAlexandrina-064383.pdf, bytes: 39010170, pages: 316, ocr_pages: 306, sha256: 8c2bc4ccf36b24a403a198de4af1b0ab4436bf80e15187c54dadd8c3650b7716, part: "v5", archive_org: AAlexandrina-064383}
+    - {name: AAlexandrina-148745.pdf, bytes: 49370132, pages: 436, ocr_pages: 423, sha256: 87a46e6ef3ccd564ae86933d0226c94f23a372ac3db6d18bb45eced0d1800d93, part: "v6", archive_org: AAlexandrina-148745}
+    acquisition: {source: 'archive.org: https://archive.org/details/AAlexandrina-033429 https://archive.org/details/2_20241128_20241128_2224 https://archive.org/details/AAlexandrina-154284 https://archive.org/details/AAlexandrina-027720 https://archive.org/details/AAlexandrina-027722 https://archive.org/details/AAlexandrina-064383 https://archive.org/details/AAlexandrina-148745', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 273095002, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 2302}
+    ocr: {state: complete, date: '2026-12-06', engine: 'apple vision (ocrmac, ocr_book.py)', unzipped_location: books/tareekh/khitat-sham-kurd-ali/, pages_with_text: 1938, pages_without_text: 78}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none, graph_ids: [source/khitat-sham-kurd-ali-1925]}
+    completion: ocr_done
+    unverified:
+    - physical.missing_or_duplicate
+    notes: "Volume of each file read from its title page. PDF page minus printed page: v1 7, v2 4, v3 1, v4 9, v5 5, v6 5 (mode over the running heads). No Bibliotheca Alexandrina scan of volume 2 was found among 12 items; volume 2 is the American University in Cairo copy (archive.org public-domain mark). Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
+  - id: wuzara-kuttab-jahshiyari
+    title: "Das Kitāb al-Wuzarāʼ wa-l-Kuttāb (كتاب الوزراء والكتاب)"
+    author: "محمد بن عبدوس الجهشياري; al-Jahshiyari"
+    editor_translator: "Hans von Mžik"
+    edition: "facsimile of the unique manuscript, Vienna Nationalbibliothek Cod. Mixt. 916"
+    publisher: "Otto Harrassowitz, Leipzig"
+    year: {ce: '1926'}
+    language: ar
+    category: tareekh
+    volumes: 1 file(s)
+    files:
+    - {name: das-kitab-al-wuzara-wa-l-kuttab.pdf, bytes: 78901481, pages: 534, ocr_pages: 0, sha256: 52d6e6668a32da9de7c590b0900f51d8eac9e711427e130995a636086b082408, part: "facsimile", archive_org: das-kitab-al-wuzara-wa-l-kuttab}
+    acquisition: {source: 'archive.org: https://archive.org/details/das-kitab-al-wuzara-wa-l-kuttab', date: '2026-12-06', by: 'mac-books (Claude Code, claude-fable-5-2) through the Mac Chrome', bytes: 78901481, sha256_status: computed, sha1_matches_archive_org: true}
+    physical: {pages: 534}
+    ocr: {state: none, note: 'not suitable for OCR, see notes'}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified:
+    - physical.offset
+    notes: "A photographic facsimile of a handwritten manuscript, not a printed text. Apple Vision on pages 10, 61 and 201 gave mean confidence 0.37 to 0.45 and unreadable text, so the book is not OCRed and not mined; a printed edition is needed. Gemini check of 6 Dec 2026 (founder instruction): book and author Sunni or Sunni-leaning. Pages without text are blank leaves, covers and plates."
   # END books:tareekh
   # BEGIN books:travel
   - id: evliya-celebi-hammer-1834
