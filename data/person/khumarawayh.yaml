@@ -16,6 +16,8 @@ periods: [period/abbasid-early]
 born: { edtf: "864", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Tarikh al-Tabari" }
 died: { edtf: "896", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Tarikh al-Tabari" }
 relations:
+  - { type: child_of, target: person/ahmad-ibn-tulun, note: "Khitat al-Sham vol. 1 p. 204: خلف أحمد بن طولون ابنه أبا الجيش خمارويه", sources: [source/khitat-sham-kurd-ali-1925] }
+  - { type: member_of, target: group/al-tulunih, note: "Khitat al-Sham vol. 1 p. 206: وفي أيام الأمير خمارويه بن أحمد بن طولون القرامطة وانقراض الطولونية", sources: [source/khitat-sham-kurd-ali-1925] }
   - { type: lived_in, target: place/iraq, confidence: low, note: "Associated with العراق per the record's own summary text; relation type pending review.", sources: [source/muntazam-ibn-al-jawzi] }
 provenance:
   layer: own-research
@@ -23,5 +25,5 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-31
   extra_runs: ["ocr-harvest-2026-11-04: Claude Code (OCR-harvest worker H), claude-opus-5-5, from Yeomans 2006 pp. 39-41"]
-sources: [source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/yeomans-islamic-cairo-2006]
+sources: [source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/yeomans-islamic-cairo-2006, source/khitat-sham-kurd-ali-1925]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }

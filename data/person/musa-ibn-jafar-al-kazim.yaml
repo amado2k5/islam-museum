@@ -25,7 +25,7 @@ relations:
   - { type: born_in, target: place/al-abwa, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1051781)" }
   - { type: died_in, target: place/kadhimiya, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q311315)" }
   - { type: buried_in, target: building/al-kadhimiya-mosque, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q154116)" }
-sources: [source/muruj-al-dhahab, source/wikidata, source/oxford-dictionary-of-islam]
+sources: [source/muruj-al-dhahab, source/wikidata, source/oxford-dictionary-of-islam, source/al-aalam]
 status:
   review: published
   completeness: 3
