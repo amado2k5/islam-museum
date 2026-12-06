@@ -1,2 +1,3 @@
 - vastminer-khitat-sham-kurd-ali-1: 23 records, 57 sentences from windows 100,101,102,103,104,105,106,107,108 of khitat-sham-kurd-ali; funnel in verification/funnel.json
 - vastminer-khitat-sham-kurd-ali-2: 25 records, 78 sentences from windows 109,110,111,112,113,114 of khitat-sham-kurd-ali; funnel in verification/funnel.json
+- vastminer-khitat-sham-kurd-ali-3: 17 records (15 new) from windows 115-121 of khitat-sham-kurd-ali; the lander excluded group/al-dulah-al-fatamih (same state as polity/fatimid-caliphate), group/al-rum, person/bakjur, place/halab (Aleppo exists) and place/hims-2 (Homs exists).
