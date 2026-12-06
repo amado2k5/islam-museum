@@ -1,0 +1,16 @@
+id: person/al-arifi
+class: person
+label: { ar: "العرفي" }
+summary:
+  ar: "كان العرفي كاتباً من العلماء اشتغل بالأدب والتفسير والتاريخ، وُلد في دير الزور وتعلم بمدرستها الرشدية العثمانية. انضم للمجمع العلمي العربي والحركة الوطنية، وتولى نيابة المحكمة الشرعية عام 1918. قاوم الاحتلال الفرنسي فنُفي إلى أنطاكية مرتين، ثم أخرج من البلاد ليقضي سبع سنوات في مصر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-54" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/deir-ez-zor, note: "شاهد المصدر: ولد في ⁦(دير الزور)⁩ — vol. 6 p. 144", sources: [source/al-aalam] }
+  - { type: member_of, target: group/al-majm-al-lmi-al-rbi, note: "شاهد المصدر: من أعضاء المجمع العلمي العربي — vol. 6 p. 144", sources: [source/al-aalam] }
+  - { type: authored, target: work/mujaz-sirah-khalid-ibn-al-walid-37eb3f254df5, note: "شاهد المصدر: منها ⁦(موجز سيرة خالد بن الوليد - ط)⁩ — vol. 6 p. 144", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-laghh-al-rbih-rabath-al-shub-al-aslam-aef1d48820ee, note: "شاهد المصدر: و ⁦(اللغة العربية رابطة الشعوب الإسلامية - ط)⁩ — vol. 6 p. 144", sources: [source/al-aalam] }
+  - { type: authored, target: work/tafsir-al-qaran-d77cb71cc48f, note: "شاهد المصدر: و ⁦(تفسير القرآن - خ)⁩ — vol. 6 p. 144", sources: [source/al-aalam] }
+  - { type: authored, target: work/hayat-al-bukhari, note: "شاهد المصدر: و ⁦(حياة البخاري - ط)⁩ — vol. 6 p. 144", sources: [source/al-aalam] }
+  - { type: authored, target: work/principles-of-islamic-jurisprudence-kamali, note: "شاهد المصدر: و ⁦(مبادئ الفقه الإسلامي - ط)⁩ — vol. 6 p. 144", sources: [source/al-aalam] }

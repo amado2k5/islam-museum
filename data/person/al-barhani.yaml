@@ -1,0 +1,10 @@
+id: person/al-barhani
+class: person
+label: { ar: "البرهاني" }
+summary:
+  ar: "كان البرهاني متصوفاً من أصل داغستاني وُلد وتوفي في دمشق، نشأ جندياً من ضباط الاحتياط في الجيش العثماني واستمر في ذلك حتى العهد الفيصلي. حضر وقعة ميسلون ثم عمل في التدريس الابتدائي وتصدر للتدريس العام، ولديه تعليقات على كتب ورسائل صغيرة في مواضيع مختلفة منها البلاغة وأسماء رجال الحديث والمنطق."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-54" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: مولده ووفاته بدمشق — vol. 6 p. 145", sources: [source/al-aalam] }
