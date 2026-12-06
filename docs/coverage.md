@@ -234,7 +234,7 @@ Average sources per entity: **1.4** · Women share of persons with a recorded ge
 |---|---|
 | en | 53565 |
 | ar | 64978 |
-| ur | 52183 |
+| ur | 53293 |
 | fr | 39900 |
 | es | 39909 |
 | tr | 52253 |

@@ -645,3 +645,25 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-04 packet devin-building-31: 25 entities, languages ar,en,ur,fr,es,tr,id
 - - 2026-12-04 packet devin-building-32: 25 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-04 packet devin-place-48: 25 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+
+- - 2026-12-05 packets devin-building-33..42 (250 thin Wikidata-stub pages) rejected before verification by this lane: the prose was drawn almost wholly from Wikidata entity facts, which AGENTS.md forbids as prose sources, and the pages were explicitly sparse rather than rich first-pass prose. The records stay open for future packets built from independent readable sources; two overlaps (al-mahmudiya-mosque-cairo, al-uwaysiyat-mosque) are superseded by the Archnet dossier packet devin-building-43.
+
+- - 2026-12-05 packet devin-building-24-staging rejected before verification: malformed staging directory without a manifest, and the building already has Arabic and English prose on main.
+
+- - 2026-12-05 packet devin-building-23 rewritten as an Arabic-only correction packet (qarawiyyin, jame-masjid-isfahan, shaykhu-complex-cairo) enriching the thin pages already on main from Archnet sites 1730/1621/1508+2210, mujam-al-buldan and tei-epigraphie; check:packet PASS; awaiting independent verification.
+
+- - 2026-12-05 packet devin-building-43 repaired: 25 Archnet-sourced Arabic building pages; fixed mistranslations (tank/qubba) and unwrapped parentheses; check:packet PASS with 150 translation-debt warnings only; quote_check PASS 25/25; awaiting independent verification.
+
+- - 2026-12-05 packet devin-building-44 claimed and drafting: 13 remaining Archnet-matched no-Arabic buildings, Arabic only per instruction.
+
+- - 2026-12-05 packet devin-building-23 verified and moved to verified/: 3 Arabic correction pages (qarawiyyin, jame-masjid-isfahan, shaykhu-complex-cairo); independent subagent verification PASS 3/3 with two small fixes; check:packet PASS 0 errors 0 warnings.
+
+- - 2026-12-05 packet devin-building-43 verified and moved to verified/: 25 Archnet-sourced Arabic building pages; independent subagent verification PASS 25/25 after fixes (systematic mistranslations corrected); check:packet PASS 0 errors, 150 translation-debt warnings.
+
+- - 2026-12-05 packet devin-building-44 verified and moved to verified/: 13 Archnet-sourced Arabic building pages completing the 38 Archnet-matched no-Arabic buildings; verification PASS 13/13 after fixes; check:packet PASS 0 errors, 78 translation-debt warnings. Remote vast GPU endpoint stopped generating mid-run; drafting completed on local Ollama gemma3:27b.
+
+- - 2026-12-05 packet devin-building-45 claimed and drafting: 15 TEI-fiche buildings, Arabic only.
+
+- - 2026-12-05 packet devin-building-45 drafting in progress (unattended, resumable): 15 TEI-fiche buildings, Arabic only. Early verification caught and fixed systematic prompt defects (Current-location misread, construction/fondation mistranslation, leading-zero years, dropped inscriptions). Local Ollama crashed under memory pressure from another tenant; run moved to the recovered vast endpoint. Handoff on the prose-gaps board.
+
+- - 2026-12-05 packet devin-building-45 end-of-session state: 14 of 15 TEI building pages drafted in Arabic (ennejma-ezzahra failed validation twice — 42 fiches exceed single-pass drafting; needs sectional drafting or manual work); all 14 verified or corrected by independent verification subagents; packet remains in drafting/ pending ennejma, final manifest rewrite (re-run the script once — it skips existing files), lint and check:packet. Handoff details on the prose-gaps board.
