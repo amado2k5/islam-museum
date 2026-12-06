@@ -10,7 +10,7 @@ vision, content model, editorial policy and roadmap.
 Founded and owned by [Ahmed Abdel Aal](https://www.linkedin.com/in/ahmadit2017/),
 a Canadian of Egyptian origin, resident in Oakville, Ontario (`@amado2k5`).
 
-There are 125 files here. This page says what each one is **for**, in groups.
+There are 126 files here. This page says what each one is **for**, in groups.
 Numbers are not unique in the browser specifications (several were written in
 parallel), so always link by file name. A document marked *record* is a dated
 account of work done; read it for history and lessons, and re-read its figures
@@ -53,6 +53,7 @@ from their source before you repeat them.
 | [90 · API tightening analysis](90-api-tightening-analysis.md) | Analysis and design for tightening the static API; a proposal awaiting the founder, nothing implemented |
 | [93 · The Neo4j projection and the graph API](93-neo4j-graph-api.md) | Runbook of the graph query service: what the database holds, the sync and its guards, the two environments, credentials, the API |
 | [107 · Build, sync and deploy: the founder's guide](107-build-sync-deploy-guide.md) | One path through every founder-started step for production and UAT: the build, both site deploys, the Neo4j sync and the graph API release |
+| [108 · Build speed and reliability: findings and the fast build](108-build-speed-and-reliability.md) | Where the build spends its time and why runners die (measured on runs of 6 December 2026), what GitHub documents, the new trial workflow `build-fast.yml` and what is recommended next. |
 | [53 · Scholarly record](53-scholarly-record.md) | Zenodo archiving, the concept-DOI citation policy, the description paper, ORCID, and which indexes carry the dataset |
 
 ## 3. Local models, decisions and how the content is made

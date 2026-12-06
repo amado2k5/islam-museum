@@ -58,6 +58,8 @@ Started by GitHub, not by hand:
 - **Build islam.museum** (`build.yml`): the older one-job build, started by every push to `main`. It publishes nothing. It takes runners the founder's build may be waiting for (section 5).
 - **Validate** (`validate.yml`): the checks on every pull request.
 
+A trial build exists beside these since 6 December 2026: **Build islam.museum by language (fast)** (`build-fast.yml`, with its own `build-fast-rerun.yml`). It makes the same artifacts in a shorter order of work, has not run yet, and its runs cannot be deployed until the deploy workflows are told to accept them. See [108](108-build-speed-and-reliability.md).
+
 The older paths still exist and are in section 14: the one-job build with `deploy.yml` / `deploy-uat.yml`, and the first by-language trial (`build-lang.yml`, `deploy-all-parts.yml`, `deploy-uat-all-parts.yml`, and one workflow per language and environment).
 
 ## 4. What changed decides what to run
