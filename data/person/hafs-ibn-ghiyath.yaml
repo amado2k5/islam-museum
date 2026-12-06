@@ -30,6 +30,7 @@ relations:
   - { type: student_of, target: person/abdullah-ibn-umar, note: "شاهد المصدر: سمح عبد الله بن عمر العمري وهشام بن عمرو — vol. 2 p. 198", sources: [source/wafayat-ihsan-abbas] }
   - { type: student_of, target: person/hisham-ibn-amr, note: "شاهد المصدر: سمح عبد الله بن عمر العمري وهشام بن عمرو — vol. 2 p. 198", sources: [source/wafayat-ihsan-abbas] }
   - { type: student_of, target: person/ismail-ibn-abi-khalid, note: "شاهد المصدر: وهشام بن عمرو وإسماعيل بن أبي خالد — vol. 2 p. 198", sources: [source/wafayat-ihsan-abbas] }
+  - { type: member_of, target: group/qada-al-kufah, note: "شاهد المصدر: حفص بن غياث ثقة مأمون فقيه وكان على قضاء الكوفة — vol. 2 p. 201", sources: [source/wafayat-ihsan-abbas] }
 sources: [source/al-aalam, source/tdv-hafs-b-giyas, source/wafayat-ihsan-abbas]
 external_ids:
   wikidata: Q31305113
