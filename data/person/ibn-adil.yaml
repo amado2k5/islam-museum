@@ -1,0 +1,11 @@
+id: person/ibn-adil
+class: person
+label: { ar: "ابن عادل" }
+summary:
+  ar: "هو عمر بن علي بن عادل الحنبلي الدمشقي، أبو حفص، سراج الدين، صاحب كتاب التفسير الكبير المسمى اللباب في علوم الكتاب، فرغ من تفسير سورة طه في الخامس عشر من رمضان سنة 880 هـ، وله حاشية على كتاب المحرر في الفقه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-49" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-labab-fi-lum-al-katab-26a03f777694, note: "شاهد المصدر: صاحب التفسير الكبير \" اللباب في علوم الكتاب - خ \" — vol. 5 p. 58", sources: [source/al-aalam] }
+  - { type: authored, target: work/hashih-ali-al-mahrar-fi-al-faqh-c3d029566a38, note: "شاهد المصدر: له \" حاشية على المحرر في الفقه، ولم أجد له ترجمة \" — vol. 5 p. 58", sources: [source/al-aalam] }
