@@ -1,0 +1,14 @@
+id: person/ibn-al-arabi
+class: person
+label: { ar: "ابن الأعرابي" }
+summary:
+  ar: "كان ابن الأعرابي راوياً وناسباً وعلامة باللغة من أهل الكوفة، وأبوه مولى للعباس بن محمد بن علي الهاشمي. شهد ثعلب مجلسه الذي كان يحضره زهاء مئة إنسان، ولزمه بضع عشرة سنة لم ير بيده كتاباً قط."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-51" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/asma-al-khil-wafrasanha-f184dbe4b690, note: "شاهد المصدر: منها ⁦(أسماء الخيل وفرسانها - خ)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarikh-al-qabail-1fa99d83c3c8, note: "شاهد المصدر: و ⁦(تاريخ القبائل)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: authored, target: work/tafsir-al-amthal-cba2b6d73ea1, note: "شاهد المصدر: و ⁦(تفسير الأمثال)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: authored, target: work/shr-al-akhtal-335bc96f1e52, note: "شاهد المصدر: و ⁦(شعر الأخطل - ط)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: authored, target: work/mani-al-shr-02d1df0a82fd, note: "شاهد المصدر: و ⁦(معاني الشعر)⁩ — vol. 6 p. 131", sources: [source/al-aalam] }

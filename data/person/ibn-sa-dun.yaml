@@ -1,0 +1,10 @@
+id: person/ibn-sa-dun
+class: person
+label: { ar: "ابن سعدون" }
+summary:
+  ar: "كان ابن سعدون عالمًا بالفروع والأصول من فقهاء المالكية، ورحل إلى المشرق وطاف بلاد المغرب والأندلس للتجارة. ألف كتاب تأسي أهل الإيمان بما طرأ على مدينة القيروان، وكان أبو بكر بن عبد الرحمن من شيوخه، وتوفي في أغمات بالمغرب الأقصى."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-52" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/qayrawan, note: "شاهد المصدر: ولد بالقيروان، ورحل — vol. 6 p. 137", sources: [source/al-aalam] }

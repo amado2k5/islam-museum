@@ -1,0 +1,11 @@
+id: person/al-hafni
+class: person
+label: { ar: "الحفني" }
+summary:
+  ar: "هو فقيه شافعي وعالم في اللغة العربية، وُلد في حفنة التابعة لبلبيس بمصر. تلقى تعليمه في الأزهر وتولى التدريس فيه، ومن كتبه حواشٍ على شرح الأشموني في النحو، وشرح الهمزية لابن حجر الهيتمي، والجامع الصغير للسيوطي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-52" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/hafnah, note: "شاهد المصدر: ولد بحفنة ⁦(من أعمال بلبيس بمصر)⁩ — vol. 6 p. 135", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: الأزهر، وتولى التدريس فيه، وتوفي بالقاهرة. — vol. 6 p. 135", sources: [source/al-aalam] }
