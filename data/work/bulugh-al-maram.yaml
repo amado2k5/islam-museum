@@ -20,3 +20,5 @@ external_ids:
 sources: [source/bulugh-al-maram]
 provenance: { layer: own-research, source: "Source record in data/source (see sources); Wikidata pointer only", generated_by: "Claude Haiku 5.5 (Wikidata insertion S8)", run: "wikidata-insertion-s8" }
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5 (Wikidata insertion S8); structure only, no quotations" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/bulugh-al-maram] }

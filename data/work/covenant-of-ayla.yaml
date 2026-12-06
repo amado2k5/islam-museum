@@ -17,6 +17,7 @@ wings: []
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/treaty-of-ayla, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: place/ayla, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/yuhanna-ibn-rubah, sources: [source/ibn-hisham-saqqa] }

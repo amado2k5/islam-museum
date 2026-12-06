@@ -22,6 +22,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/targhib-tarhib-qayyima] }
   - { type: relies_on, target: work/al-targhib-wa-al-tarhib-asbahani, note: "استوعب ما فيه مما ليس في الكتب المذكورة", sources: [source/targhib-tarhib-qayyima] }
   - { type: relies_on, target: work/sahih-al-bukhari, sources: [source/targhib-tarhib-qayyima] }
   - { type: relies_on, target: work/sahih-muslim, sources: [source/targhib-tarhib-qayyima] }

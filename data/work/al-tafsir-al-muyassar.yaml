@@ -14,6 +14,7 @@ genre: [tafsir]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/tafsir-muyassar-king-fahd-1430] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tafsir-muyassar-king-fahd-1430] }
   - { type: about, target: concept/tafsir-bil-mathur, sources: [source/tafsir-muyassar-king-fahd-1430] }
 wings: [words, ideas]
 themes: [scripture-and-its-sciences]

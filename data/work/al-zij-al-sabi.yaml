@@ -33,6 +33,7 @@ editions:
   - "Reprint of Nallino's Arabic text by Dar wa-Maktabat Byblion, Jbeil, 2005 (source/zij-sabi-nallino-byblion, scan pp. 2–4)."
   - "Manuscript: El Escorial, Real Biblioteca, Arabic MS 908 (formerly 903): 245 folios, 26.5 × 19 cm, 19 lines a page, thick cotton paper, Maghribi script, chapter titles in red; no title or colophon; ff. 244v–245 in another hand contain hadith; Nallino dates the hand to the end of the eleventh or start of the twelfth century CE (scan p. 70)."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nallino-albatenii-opus-astronomicum] }
   - { type: relies_on, target: work/al-majisti, sources: [source/nallino-albatenii-opus-astronomicum] }
   - { type: translated_as, target: work/de-motu-stellarum-plato-tiburtinus, sources: [source/nallino-albatenii-opus-astronomicum] }
   - { type: has_commentary, target: work/jala-al-adhhan-fi-zij-al-battani, sources: [source/nallino-albatenii-opus-astronomicum] }

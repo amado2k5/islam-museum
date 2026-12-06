@@ -17,6 +17,7 @@ genre: [survey, catalogue]
 authors: [person/mark-zebrowski]
 language: language/english
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/zebrowski-deccani-painting-1983] }
   - { type: about, target: concept/deccani-painting, sources: [source/zebrowski-deccani-painting-1983] }
 sources: [source/zebrowski-deccani-painting-1983]
 provenance:

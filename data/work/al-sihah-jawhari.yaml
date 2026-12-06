@@ -16,6 +16,7 @@ authors: [person/al-jawhari-abu-nasr-ismail-ibn-hammad]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/sihah-attar-1979-scan-b] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sihah-attar-1979-v1] }
   - { type: influenced, target: work/lisan-al-arab, sources: [source/sihah-attar-1979-v1] }
   - { type: influenced, target: work/al-qamus-al-muhit, sources: [source/sihah-attar-1979-v1] }
   - { type: about, target: question/did-al-jawhari-originate-the-method-of-al-sihah, sources: [source/sihah-attar-1979-v1] }

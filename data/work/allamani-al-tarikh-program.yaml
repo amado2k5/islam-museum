@@ -27,6 +27,7 @@ language: language/arabic
 delivery_date_status: uploaded
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/sunan-allah-fi-al-umam, note: "ep01 and throughout", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: place/al-andalus, note: "ep02-ep09", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/muhammad-i-ibn-al-ahmar, note: "ep02-ep03", sources: [source/assabile-tareq-al-suwaidan] }

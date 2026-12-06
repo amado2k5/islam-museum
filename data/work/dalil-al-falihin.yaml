@@ -18,6 +18,7 @@ wings: []
 themes: [scripture-and-its-sciences, worship-and-the-pillars]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/dalil-al-falihin-dar-al-marifa-vol1-2004] }
   - { type: commentary_on, target: work/riyad-al-salihin, sources: [source/dalil-al-falihin-dar-al-marifa-vol1-2004] }
 sources: [source/dalil-al-falihin-dar-al-marifa-vol1-2004, source/dalil-al-falihin-dar-al-kitab-vol8]
 provenance:
