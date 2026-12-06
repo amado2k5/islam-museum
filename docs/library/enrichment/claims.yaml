@@ -1386,3 +1386,11 @@ claims:
     date: "2026-12-06"
     prs: [9771]
     note: "Arabic pages from Encyclopaedia Britannica place articles fetched via Playwright; new source records source/britannica-<slug> created per article"
+  - id: c-20261206-deepseek-person-15
+    gap: prose.missing.ar
+    class: person
+    slugs: [umar-ibn-ibrahim-abu-al-adhan, muhammad-abd-al-khaliq-udayma, al-hadira, asim-ibn-wahb-ibn-al-barajim, jundala-bint-al-harith, hamza-ibn-bay-al-hanafi, hanzala-ibn-malik, safa-khulusi, al-qattal-al-kilabi, abu-sadaqa-miskin-ibn-sadaqa, abdallah-ibn-al-saqr-al-sakari, amr-ibn-uds, khalf-ibn-rabia, mutiy-ibn-iyas-al-kinani, al-harith-ibn-wala-al-jarmi]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: 2026-12-06
+    note: "Arabic pages written from each record's own cited sources; run prose-enrich-2026-12-06-person-15"
