@@ -524,6 +524,7 @@ open a new block on top with the new version and today's date.
 - Ten documents that still said the graph service was "not deployed" or "not live" now say what has been true since 4 December 2026: live in production, not released to UAT, and holding the graph as loaded on 3 December until the next sync. They are the decision record (ADR 0003), the runbook, the two developer guides, the visitor's and the scholar's guides in Arabic and English, the browsers register and the landscape brief (a dated note under its own statement). They were missed when the status page was brought up to date on 4 December. One mismatch is recorded and not yet repaired: the developers page, which the service names as its guide, does not describe the service (claims ledger, open item R21).
 
 ### Data
+- 19 new thin records from al-Zirikli, al-A'lam, every sentence cited to its page, and Ibn al-Mulaqqin gains the source and relations the same source states.
 - Four more Arabic pages for figures whose records carried the facts but had no page: محمد بن سعيد الذبهاني، أبو القاسم الكاشاني، عبد الرحمن حبنكة الميداني، إبراهيم الفقي. From each record's cited sources, no new fact; translations remain debt.
 - 21 new thin records from al-Zirikli, al-A'lam with per-page citations; duplicate drafts the miner made (Fez and Siwun) were merged as aliases.
 - No new record survived the Mac re-gate (both drafts already existed); the packet is empty and nothing was added.
