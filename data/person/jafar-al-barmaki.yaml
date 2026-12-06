@@ -1,0 +1,11 @@
+id: person/jafar-al-barmaki
+aliases: [person/jafar-al-barmaki-2]
+class: person
+label: { ar: "جعفر البرمكي" }
+summary:
+  ar: "كان جعفر البرمكي وزير هارون الرشيد، ومن ذوي الفصاحة والمشهورين باللسن والبلاغة. ضمه أبوه إلى القاضي أبي يوسف الحنفي حتى علمه وفقهه، وأشار على هارون الرشيد بقتل منجم يهودي كذب في أمد عمره."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-9" }
+relations:
+  - { type: member_of, target: group/al-barmak, note: "شاهد المصدر: جعفر بن يحيى بن خالد بن برمك البرمكي — vol. 1 p. 342", sources: [source/wafayat-ihsan-abbas] }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

@@ -47,3 +47,13 @@ translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 وقصته مع المنصور والذباب — جوابه البديهي «ليذلّ الله به الجبابرة» — وقصة استدعاء المنصور له بقصد قتله فدخل يتمتم بدعائه فقام له المنصور وأجلسه على سرير الملك وطيّبه بالغالية ⁦(بسند الذهبي إلى الفضل بن الربيع)⁩ {cite:assabile-tareq-al-suwaidan al-mubdioune/ep02 00:16:00} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep02 00:18:00}.
 ومن شهادات العلماء التي ينقلها: قول ابن حجر «صدوق فقيه إمام»، وتوثيق الشافعي وابن معين وابن حبان، وقول ابن تيمية إنه من أئمة الدين باتفاق أهل السنة، وقول أبي حنيفة «ما رأيت أحداً أفقه من جعفر بن محمد» — مع قصة المسائل الأربعين التي أجاب فيها بأقوال الأحناف وأهل المدينة وأهل البيت {cite:assabile-tareq-al-suwaidan al-mubdioune/ep02 00:23:00} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep02 00:24:30} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep02 00:25:00}.
 ويطبّق عليه [[concept/rubaiyyat-sinaat-al-mubdiin|رباعياته]]: أسرة أهل البيت بداية خاصة، لكنه برز بينهم بجهد غير عادي في التعلم وبتأديب نفسه {cite:assabile-tareq-al-suwaidan al-mubdioune/ep02 00:26:00} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep02 00:26:30}.
+
+## من «وفيات الأعيان»
+## التعريف
+جعفر الصادق أحد الأئمة الاثني عشر على مذهب الإمامية. {cite:wafayat-ihsan-abbas vol. 1 p. 327} لُقِّب جعفر الصادق بالصادق لصدقه في مقالته. {cite:wafayat-ihsan-abbas vol. 1 p. 327} أم جعفر الصادق أم فروة بنت القاسم بن محمد بن أبي بكر الصديق. {cite:wafayat-ihsan-abbas vol. 1 p. 328}
+
+## مؤلفاته
+لجعفر الصادق كلام في صنعة الكيمياء والزجر والفأل. {cite:wafayat-ihsan-abbas vol. 1 p. 327}
+
+## وفاته
+توفي جعفر الصادق في شوال سنة ثمان وأربعين ومائة بالمدينة. {cite:wafayat-ihsan-abbas vol. 1 p. 327} دُفن جعفر الصادق بالبقيع في قبر فيه أبوه محمد الباقر وجده علي زين العابدين. {cite:wafayat-ihsan-abbas vol. 1 p. 327}
