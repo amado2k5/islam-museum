@@ -12,6 +12,8 @@ summary:
   id: "Monarki akhir abad pertengahan di Kaukasus."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-samadlo-1568, note: "the event record's sides field lists this participant (event/battle-of-samadlo-1568)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-partskhisi-1569, note: "the event record's sides field lists this participant (event/battle-of-partskhisi-1569)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nakhiduri-1599, note: "the event record's sides field lists this participant (event/battle-of-nakhiduri-1599)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-martqopi-1625, note: "the event record's sides field lists this participant (event/battle-of-martqopi-1625)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-marabda-1625, note: "the event record's sides field lists this participant (event/battle-of-marabda-1625)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

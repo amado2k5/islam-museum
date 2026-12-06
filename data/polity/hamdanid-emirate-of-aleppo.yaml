@@ -12,6 +12,7 @@ summary:
   id: "Emirat Hamdanid di Aleppo."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-raban-958, note: "the event record's sides field lists this participant (event/battle-of-raban-958)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
   - { type: participated_in, target: event/battle-of-lycus-950, note: "the event record's sides field lists this participant (event/battle-of-lycus-950)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-darb-al-kankarun, note: "the event record's sides field lists this participant (event/battle-of-darb-al-kankarun)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-bouqa-949, note: "the event record's sides field lists this participant (event/battle-of-bouqa-949)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

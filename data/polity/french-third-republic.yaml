@@ -12,6 +12,7 @@ summary:
   id: "Bangsa Prancis (1870–1940)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-oum-souigh-1915, note: "the event record's sides field lists this participant (event/battle-of-oum-souigh-1915)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-gaouz-1918, note: "the event record's sides field lists this participant (event/battle-of-gaouz-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q70802" }

@@ -32,6 +32,7 @@ sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/wik
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/battle-of-ramla-1102, note: "the event record's sides field lists this participant (event/battle-of-ramla-1102)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-muqtadi-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: born_in, target: place/baghdad, note: "Wikidata Q1530 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }

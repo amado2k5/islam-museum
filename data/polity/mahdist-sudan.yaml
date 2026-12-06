@@ -12,6 +12,8 @@ summary:
   id: "Sebuah negara yang didirikan di Afrika pada tahun 1880-an."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-sar-weha-1888, note: "the event record's sides field lists this participant (event/battle-of-sar-weha-1888)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-rejaf-1897, note: "the event record's sides field lists this participant (event/battle-of-rejaf-1897)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-madana-1888, note: "the event record's sides field lists this participant (event/battle-of-madana-1888)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kufit-1885, note: "the event record's sides field lists this participant (event/battle-of-kufit-1885)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kassala-1894, note: "the event record's sides field lists this participant (event/battle-of-kassala-1894)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

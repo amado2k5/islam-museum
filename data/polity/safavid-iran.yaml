@@ -39,6 +39,14 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/battle-of-sinjar-1516, note: "the event record's sides field lists this participant (event/battle-of-sinjar-1516)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-sharur-1501, note: "the event record's sides field lists this participant (event/battle-of-sharur-1501)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-shanb-ghazan-1585, note: "the event record's sides field lists this participant (event/battle-of-shanb-ghazan-1585)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-samarra-1733, note: "the event record's sides field lists this participant (event/battle-of-samarra-1733)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-samadlo-1568, note: "the event record's sides field lists this participant (event/battle-of-samadlo-1568)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-salmas-1616, note: "the event record's sides field lists this participant (event/battle-of-salmas-1616)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-partskhisi-1569, note: "the event record's sides field lists this participant (event/battle-of-partskhisi-1569)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-ovacik-1515, note: "the event record's sides field lists this participant (event/battle-of-ovacik-1515)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 - { type: participated_in, target: event/battle-of-nahavand-1730, note: "the event record's sides field lists this participant (event/battle-of-nahavand-1730)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-murche-khort, note: "the event record's sides field lists this participant (event/battle-of-murche-khort)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-merv-1510, note: "the event record's sides field lists this participant (event/battle-of-merv-1510)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

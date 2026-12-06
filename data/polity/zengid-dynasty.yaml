@@ -43,6 +43,7 @@ capitals:
 external_ids:
   wikidata: Q189545
 relations:
+  - { type: participated_in, target: event/battle-of-rafaniyya-1133, note: "the event record's sides field lists this participant (event/battle-of-rafaniyya-1133)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-marash, note: "the event record's sides field lists this participant (event/battle-of-marash)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-lake-huleh-1157, note: "the event record's sides field lists this participant (event/battle-of-lake-huleh-1157)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 sources:

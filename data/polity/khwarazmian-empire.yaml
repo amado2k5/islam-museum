@@ -41,6 +41,8 @@ end:
 external_ids:
   wikidata: Q63134381
 relations:
+  - { type: participated_in, target: event/battle-of-shirkabut-1231, note: "the event record's sides field lists this participant (event/battle-of-shirkabut-1231)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-ray-1194, note: "the event record's sides field lists this participant (event/battle-of-ray-1194)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-gorgan-1223, note: "the event record's sides field lists this participant (event/battle-of-gorgan-1223)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-bolnisi-1228, note: "the event record's sides field lists this participant (event/battle-of-bolnisi-1228)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 sources:

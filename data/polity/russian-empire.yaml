@@ -12,6 +12,8 @@ summary:
   id: "Sebuah kekaisaran yang muncul di Eurasia dan Amerika Utara (1721–1917)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-shekvetili-1853, note: "the event record's sides field lists this participant (event/battle-of-shekvetili-1853)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-shamkir-1826, note: "the event record's sides field lists this participant (event/battle-of-shamkir-1826)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nigoiti-1854, note: "the event record's sides field lists this participant (event/battle-of-nigoiti-1854)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kos-1773, note: "the event record's sides field lists this participant (event/battle-of-kos-1773)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kinburn-1787, note: "the event record's sides field lists this participant (event/battle-of-kinburn-1787)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

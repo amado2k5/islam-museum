@@ -18,6 +18,8 @@ regions:
 - persia-central-asia
 external_ids:
   wikidata: Q491106
+relations:
+  - { type: participated_in, target: event/battle-of-sarahs-1855, note: "the event record's sides field lists this participant (event/battle-of-sarahs-1855)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/bosworth-new-islamic-dynasties-1996
 - source/encyclopaedia-of-islam-2

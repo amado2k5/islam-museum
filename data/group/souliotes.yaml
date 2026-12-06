@@ -11,6 +11,9 @@ summary:
   tr: "Seul'de yaşayan ve Arnavutça konuşan bir Arnavut Ortodoks topluluğu."
   id: "Sebuah komunitas Ortodoks Albania yang berbicara bahasa Albania dari Seoul."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-seltsou-1804, note: "the event record's sides field lists this participant (event/battle-of-seltsou-1804)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-pente-pigadia-1821, note: "the event record's sides field lists this participant (event/battle-of-pente-pigadia-1821)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q1679837" }
 provenance:

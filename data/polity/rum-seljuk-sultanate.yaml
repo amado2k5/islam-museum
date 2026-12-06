@@ -30,6 +30,8 @@ start:
   sources:
   - source/tarikh-ibn-khaldun-ibar
 relations:
+- { type: participated_in, target: event/battle-of-philomelion-1190, note: "the event record's sides field lists this participant (event/battle-of-philomelion-1190)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
+- { type: participated_in, target: event/battle-of-philomelion-1116, note: "the event record's sides field lists this participant (event/battle-of-philomelion-1116)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - { type: participated_in, target: event/battle-of-laodicea-1147, note: "the event record's sides field lists this participant (event/battle-of-laodicea-1147)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-kurzahil-1085, note: "the event record's sides field lists this participant (event/battle-of-kurzahil-1085)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-keban-1218, note: "the event record's sides field lists this participant (event/battle-of-keban-1218)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
