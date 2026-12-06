@@ -19,6 +19,7 @@ themes: [literature, battles]
 periods: [period/pre-islamic-arabia, period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/battle-of-al-radm, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/delegation-of-farwa-ibn-musayk, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: group/banu-hamdan, sources: [source/ibn-hisham-saqqa] }

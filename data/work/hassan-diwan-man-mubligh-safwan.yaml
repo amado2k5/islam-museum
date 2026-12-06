@@ -21,4 +21,5 @@ provenance: { layer: own-research, source: "البرقوقي، شرح ديوان
 sources: [source/sharh-diwan-hassan-barquqi-1929]
 status: { review: published, completeness: 2 }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sharh-diwan-hassan-barquqi-1929] }
   - {type: mentions, target: person/safwan-ibn-umayya, sources: [source/sharh-diwan-hassan-barquqi-1929], note: 'Stated in the summary of work/hassan-diwan-man-mubligh-safwan: "Hassan''s satire of Safwan ibn Umayya"'}

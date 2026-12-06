@@ -16,6 +16,7 @@ language: language/arabic
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, al-Silsila al-Ilmiyya, reprint under the supervision of the Secretary General Muhyi al-Din Afifi Ahmad, Cairo, legal deposit 2017/27487, ISBN 978-977-5001-77-1, 152 pp. (card; the PDF has 153 pages), 20 cm; undated foreword by the Secretary General; no year of first writing given; annotator of the added footnotes not named."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/fi-rihab-al-sunna-azhar-2017] }
   - { type: about, target: concept/kutub-al-sitta, note: "A treatise introducing the six books and their authors (edition p. 13).", sources: [source/fi-rihab-al-sunna-azhar-2017] }
   - { type: about, target: concept/sunna, note: "Opening studies on the place of the Sunna in law and beside the Qur'an (pp. 14-23).", sources: [source/fi-rihab-al-sunna-azhar-2017] }
   - { type: mentions, target: work/sahih-al-bukhari, note: "Described pp. 64-86.", sources: [source/fi-rihab-al-sunna-azhar-2017] }

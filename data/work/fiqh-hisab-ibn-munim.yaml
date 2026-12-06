@@ -21,3 +21,5 @@ editions: ["Idriss Lamrabet, Dar al-Aman,Rabat2005, reported by Arrabita; editio
 sources: [source/djebbar-ibn-munim-combinatoire, source/arrabita-ibn-munim-naqr, source/arrabita-fiqh-hisab]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b62", source: "Actual selected secondary analysis/overview; original Arabic/2005 edition not read. Tentative composition, later copy and modern symbolic translations distinct." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/djebbar-ibn-munim-combinatoire] }

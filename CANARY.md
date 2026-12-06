@@ -532,6 +532,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - A further 100 works now carry a `wrote_in` edge to the language named in their own `language` field, each written once with the work's cited source.
+- A further 100 works now carry a `wrote_in` edge to the language named in their own `language` field, each written once with the work's cited source.
 - 229 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

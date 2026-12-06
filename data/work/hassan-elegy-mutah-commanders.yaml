@@ -20,6 +20,7 @@ themes: [battles, literature]
 periods: [period/prophetic-era]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/jafar-ibn-abi-talib, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/zayd-ibn-haritha, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/abd-allah-ibn-rawaha, sources: [source/ibn-hisham-saqqa] }
