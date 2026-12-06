@@ -1,0 +1,10 @@
+id: person/umar-lutfi
+class: person
+label: { ar: "عمر لطفي" }
+summary:
+  ar: "عمر لطفي من علماء القانون، أصله من المغرب ومولده بالإسكندرية. أسس النهضة التعاونية وأنشأ نادي المدارس العليا في مصر، وناب عن مصر في مؤتمر المستشرقين بجنيف سنة 1894م. ألف كتابي الإمتيازات الأجنبية وإنشاء شركات التعاون."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-49" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: أصله من المغرب ومولده بالإسكندرية، ووفاته بالقاهرة. — vol. 5 p. 59", sources: [source/al-aalam] }

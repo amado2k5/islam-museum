@@ -46,3 +46,4 @@
 - vastminer-alam-zirikli-46: 24 records, 70 sentences from windows 2341,2342,2343,2344,2345 of alam-zirikli; funnel in verification/funnel.json
 - vastminer-alam-zirikli-47: 21 records, 59 sentences from windows 2346,2347,2348,2349 of alam-zirikli; funnel in verification/funnel.json
 - vastminer-alam-zirikli-48: 19 records, 44 sentences from windows 2350,2352,2355,2356 of alam-zirikli; funnel in verification/funnel.json
+- vastminer-alam-zirikli-49: 8 records, 26 sentences from windows 2357,2359 of alam-zirikli; funnel in verification/funnel.json
