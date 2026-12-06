@@ -17,6 +17,9 @@ regions: [egypt-nile]
 born: { edtf: "1285", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i Confirmed on 13 November 2026 against Wikidata Q293505 (P569, a statement with a reference), item revision 2565542170.", sources: [source/wikidata] }
 died: { edtf: "1341", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i Confirmed on 13 November 2026 against Wikidata Q293505 (P570, a statement with a reference), item revision 2565542170.", sources: [source/wikidata] }
 relations:
+  - { type: patron_of, target: building/ablaq-palace-cairo, note: "the building record's patron field names this record (building/ablaq-palace-cairo)", sources: [source/tarikh-islam-hasan-ibrahim, source/yeomans-islamic-cairo-2006] }
+  - { type: patron_of, target: building/madrasa-of-al-nasir-muhammad, note: "the building record's patron field names this record (building/madrasa-of-al-nasir-muhammad)", sources: [source/yeomans-islamic-cairo-2006, source/tei-epigraphie] }
+  - { type: patron_of, target: building/al-nasir-muhammad-mosque, note: "the building record's patron field names this record (building/al-nasir-muhammad-mosque)", sources: [source/duha-islam, source/yeomans-islamic-cairo-2006, source/archnet, source/tei-epigraphie] }
   - { type: lived_in, target: place/al-karak, note: "From text: أقام بالكرك وكتب بعزل نفسه عن المملك", sources: [source/khitat-maqrizi-1998, source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/durar-kamina-jil-1993, source/yeomans-islamic-cairo-2006] }
   - { type: child_of, target: person/qalawun, sources: [source/shadharat-dhahab] }
   - { type: sibling_of, target: person/al-ashraf-khalil, sources: [source/shadharat-dhahab] }

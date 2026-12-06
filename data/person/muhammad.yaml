@@ -33,6 +33,9 @@ sensitivity: figurative-prophet
 story_roles:
   - { role: prophet-figure, start: { edtf: "0610~", calendar: julian, precision: year }, status: tradition, sources: [source/ibn-ishaq-guillaume] }
 relations:
+  - { type: participated_in, target: event/prophet-aisha-race-outbound, note: "the event record's participants field names this record (event/prophet-aisha-race-outbound); role: raced her", sources: [source/sunan-abi-dawud, source/musnad-ahmad] }
+  - { type: participated_in, target: event/prophet-rukana-wrestling, note: "the event record's participants field names this record (event/prophet-rukana-wrestling); role: the winner", sources: [source/sira-ibn-ishaq-zakkar, source/ibn-hajar-isaba] }
+  - { type: participated_in, target: event/habasha-spear-play-mosque, note: "the event record's participants field names this record (event/habasha-spear-play-mosque); role: allowed the play", sources: [source/sahih-al-bukhari, source/sahih-muslim] }
   - { type: participated_in, target: event/prophet-aisha-race-return, note: "the event record's participants field names this record (event/prophet-aisha-race-return); role: the winner", sources: [source/sunan-abi-dawud, source/musnad-ahmad] }
   - { type: participated_in, target: event/horse-race-musalla-al-ghaba, note: "the event record's participants field names this record (event/horse-race-musalla-al-ghaba); role: held the race", sources: [source/sahih-al-bukhari, source/sahih-muslim] }
   - { type: participated_in, target: event/istisqa-abi-talib-bi-al-nabi, note: "the event record's participants field names this record (event/istisqa-abi-talib-bi-al-nabi); role: الغلام الذي استُسقي به", sources: [source/mubarakpuri-raheeq, source/mukhtasar-sirat-al-rasul-al-najdi] }
