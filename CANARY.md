@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Three Arabic pages for figures whose records carried the facts but had no page: يوسف بن هرون الرمادي، تاج الدين أبو الفضل محمد، محمد الحافظ التيجاني. From each record's cited sources, no new fact; translations remain debt.
 - Seven Arabic pages for scholars and engineers whose records carried the facts but had no page: محمد عطا الله، طاهر الجمل، أيوب خان أُميّة، داون كانغ، محمد زكي إبراهيم، پێشەوا قادر الكردي، عبد الصادق مصطفى سلامة. From each record's cited sources, no new fact; translations remain debt.
 - Seven Arabic pages for events and places whose records carried the facts but had no page: حريق خيمة طيفور، عودة السمعاني إلى مرو، حمله ابنه إلى نيسابور، رحلته الثالثة، بداية طلبه للعلم، خنساي، الربع الرشيدي بتبريز. From each record's cited sources, no new fact; translations remain debt.
 - Seven more Arabic pages for historians and officials whose records carried the facts but had no page: نارين طاغاي، إبراهيم بن رشيد الدين، علي شاه جيلان، مؤيد الدين العرضي، البناكتي، عبد الله الوصاف، علي يزدي. From each record's cited sources, no new fact; translations remain debt.
