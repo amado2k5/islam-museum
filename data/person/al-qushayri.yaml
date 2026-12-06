@@ -1,0 +1,11 @@
+id: person/al-qushayri
+class: person
+label: { ar: "القشيري" }
+summary:
+  ar: "القشيري مؤرخ ومن حفاظ الحديث، من أهل حران وسكن الرقة. ذكره الصفدي بأنه نزيل الرقة ومؤرخها، وله كتاب في تاريخ الرقة ومن نزلها من أصحاب رسول الله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-53" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/raqqa, note: "شاهد المصدر: من أهل حران، سكن الرقة. — vol. 6 p. 138", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarikh-al-raqh-wamn-nazlaha-man-ashab-ra-9a14e0c2b52d, note: "شاهد المصدر: له (تاريخ الرقة ومن نزلها من أصحاب رسول الله — vol. 6 p. 138", sources: [source/al-aalam] }

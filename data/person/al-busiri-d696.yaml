@@ -1,0 +1,10 @@
+id: person/al-busiri-d696
+class: person
+label: { ar: "البوصيري" }
+summary:
+  ar: "كان البوصيري شاعرًا مصريًا، ونسبته إلى بوصير من أعمال بني سويف، وأصله من المغرب من قلعة حماد، وُلد في بهشيم من أعما البهنساوية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-53" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/bahshim, note: "شاهد المصدر: ومولده في بهشيم من أعما البهنساوية — vol. 6 p. 139", sources: [source/al-aalam] }
