@@ -1348,14 +1348,16 @@ claims:
     class: place
     slugs: [saudi-arabia, kuwait, sudan, united-arab-emirates, nigeria, kuala-lumpur]
     agent: "Devin (SWE-2 Flash, prose-gaps lane worker)"
-    state: claimed
+    state: done
     date: "2026-12-06"
+    prs: [9767]
     note: "Arabic pages from Encyclopaedia Britannica country/city articles; new source records created where none existed (united-arab-emirates, nigeria, kuala-lumpur)"
   - id: c-20261206-devin-enrich-building-salah-tomb
     gap: prose.missing.ar
     class: building
     slugs: [mazar-salah-al-din]
     agent: "Devin (SWE-2 Flash, prose-gaps lane worker)"
-    state: claimed
+    state: done
     date: "2026-12-06"
+    prs: [9767]
     note: "Arabic page from source/kamil-ibn-al-athir dossier facts (death of Saladin at Damascus, Safar 589 AH); the dossier warns the mausoleum building itself is not described in that source, so the page will state only what is attested"
