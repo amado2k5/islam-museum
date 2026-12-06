@@ -1,0 +1,9 @@
+---
+id: passage/khutab-khutab-ibn-uthaymin-001
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/khutab-khutab-ibn-uthaymin-001.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/diwan-khutab-ibn-uthaymin|La Lumière Éclatante des Sermons — Ibn Uthaymeen]], et sa référence figure dans ses archives 2744. {cite:diwan-khutab-ibn-uthaymin-dar-al-thuraya 2744} Le registre du musée le classe comme un fragment d'un livre. {cite:diwan-khutab-ibn-uthaymin-dar-al-thuraya 2744}
