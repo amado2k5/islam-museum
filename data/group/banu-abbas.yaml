@@ -21,6 +21,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/abbasid-early]
+relations:
+  - { type: participated_in, target: event/friday-battle-748, note: "the event record's sides field lists this participant (event/friday-battle-748)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/ansab-al-ashraf]
 external_ids:
   wikidata: Q4437641

@@ -17,6 +17,7 @@ periods: [period/prophetic-era]
 regions: [arabia]
 made: { by_muslims: false, basis: unverified }
 relations:
+  - { type: participated_in, target: event/expedition-to-awtas, note: "the event record's sides field lists this participant (event/expedition-to-awtas)", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/raid-of-ibn-abi-hadrad-on-al-ghaba, role: "بطن عظيم منهم نزل بالغابة مع رفاعة بن قيس", sources: [source/ibn-hisham-saqqa] }
   - { type: part_of, target: group/hawazin, note: "بطن من هوازن." }
   - { type: participated_in, target: event/battle-of-hunayn, role: confederation-clan, sources: [source/ibn-hisham-saqqa] }

@@ -23,6 +23,7 @@ sources: [source/tarikh-khulafa-minhaj-1434, source/wikidata-al-mutadid-billah-c
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "1362", hijri: "0763-05", calendar: julian, precision: month, derived: true, note: "مات في جمادى الأولى سنة 763هـ {cite:tarikh-khulafa-minhaj-1434 p. 755}؛ السنة الميلادية مشتقة، وهي سنة نهاية خلافته في هذا السجل.", sources: [source/tarikh-khulafa-minhaj-1434] }
 relations:
+  - { type: participated_in, target: event/fall-of-gallipoli-1354, note: "the event record's sides field lists this participant (event/fall-of-gallipoli-1354)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/abu-hammu-tlemcen-760, note: "the event record's sides field lists this participant (event/abu-hammu-tlemcen-760)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-hakim-bi-amr-illah-ii, sources: [source/tarikh-khulafa-minhaj-1434] }

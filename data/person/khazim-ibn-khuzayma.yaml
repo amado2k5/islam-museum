@@ -12,6 +12,7 @@ summary:
 periods: [period/abbasid-early]
 died: { edtf: "785", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari" }
 relations:
+  - { type: participated_in, target: event/ibadi-revolt-oman-134, note: "the event record's sides field names this commander (event/ibadi-revolt-oman-134)", sources: [source/duha-islam] }
   - { type: lived_in, target: place/tabaristan, confidence: low, note: "Associated with طبرستان per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/marzuq-ispahbadh-ruse }
   - { type: child_of, target: person/khuzayma-ibn-khazim }

@@ -25,6 +25,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "هاشمي مهاجري؛ يسجَّل في الإطار السني للمتحف." }
 relations:
+  - { type: participated_in, target: event/expedition-of-rabigh, note: "the event record's sides field names this commander (event/expedition-of-rabigh)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira] }
   - { type: member_of, target: group/banu-hashim }
   - { type: member_of, target: group/muhajirun }
   - { type: participated_in, target: event/badr-duel, role: "بارز عتبة بن ربيعة — على رواية ابن إسحاق", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }

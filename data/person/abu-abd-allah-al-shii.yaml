@@ -21,4 +21,5 @@ sources: [source/tarikh-ibn-khaldun-ibar, source/tarikh-khulafa-minhaj-1434, sou
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "911", hijri: "0298", calendar: gregorian, precision: year, derived: true, note: "Ibn al-Imad vol. 3 p. 415 lists the killing of Abu Abd Allah and his brother Abu al-Abbas among the events of 298 AH, in Jumada al-Akhira; the Encyclopaedia of Islam gives 1 Dhu al-Hijja 298 (31 July 911); al-Zirikli's heading prints 289 AH beside 911 CE. {cite:shadharat-dhahab vol. 3 p. 415}", sources: [source/shadharat-dhahab, source/encyclopaedia-of-islam-2, source/al-aalam] }
 relations:
+  - { type: participated_in, target: event/fall-of-raqqada-296, note: "the event record's sides field names this commander (event/fall-of-raqqada-296)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: ruler_of, target: place/morocco, note: "From text: صاحب المغرب {cite:muruj-al-dha", sources: [source/tarikh-ibn-khaldun-ibar, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/encyclopaedia-of-islam-2, source/al-aalam, source/shadharat-dhahab], confidence: low }

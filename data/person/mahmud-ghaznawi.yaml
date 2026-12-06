@@ -17,6 +17,7 @@ wings: [people]
 periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia, south-asia]
 relations:
+  - { type: participated_in, target: event/ghaznavid-rayy-420, note: "the event record's sides field names this commander (event/ghaznavid-rayy-420)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: born_in, target: place/ghazna, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/ghazna, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 external_ids: { wikidata: "Q189271", nomisma: "mahmud", viaf: "77557786" }

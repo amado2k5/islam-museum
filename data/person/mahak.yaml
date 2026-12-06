@@ -12,6 +12,7 @@ summary:
 periods: [period/rashidun]
 wings: [people]
 relations:
+  - { type: participated_in, target: event/fall-of-istakhr, note: "the event record's sides field names this commander (event/fall-of-istakhr)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/istakhr, confidence: low, note: "Associated with Istakhr per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1 }

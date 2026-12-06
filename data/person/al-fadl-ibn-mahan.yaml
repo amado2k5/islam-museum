@@ -20,4 +20,5 @@ provenance:
 born: { edtf: "815~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Tarikh)" }
 died: { edtf: "850~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Tarikh)" }
 relations:
+  - { type: participated_in, target: event/fadl-ibn-mahan-sindan, note: "the event record's sides field names this commander (event/fadl-ibn-mahan-sindan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: place/sindan, note: "Conqueror who took Sindan (Sistan) and held it, building a congregational mosque there.", sources: [source/futuh-buldan-maarif-1407], confidence: medium }

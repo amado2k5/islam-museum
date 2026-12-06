@@ -15,6 +15,7 @@ wings: []
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: participated_in, target: event/harith-ghassani-taghlib-war, note: "the event record's sides field lists this participant (event/harith-ghassani-taghlib-war)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/ghassan-kings-letter-to-kaab, role: "صاحب الكتاب", sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 179", generated_by: "Claude Code", model: "claude-sonnet-5-5", run: "ibn-hisham-batch-7c" }
 sources: [source/ibn-hisham-saqqa, source/muruj-al-dhahab, source/mubarakpuri-raheeq]

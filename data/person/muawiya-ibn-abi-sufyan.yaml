@@ -100,6 +100,7 @@ occupations:
     note: "One of the Prophet's scribes before he was governor and caliph."
     sources: [source/tdv-katip]
 relations:
+- { type: participated_in, target: event/first-raid-on-sicily, note: "the event record's sides field names this commander (event/first-raid-on-sicily)", sources: [source/futuh-buldan-maarif-1407] }
 - { type: participated_in, target: event/conquest-of-rhodes, note: "the event record's sides field names this commander (event/conquest-of-rhodes)", sources: [source/futuh-buldan-maarif-1407] }
 - { type: participated_in, target: event/conquest-of-kamkh, note: "the event record's sides field lists this participant (event/conquest-of-kamkh)", sources: [source/futuh-buldan-maarif-1407] }
 - { type: participated_in, target: event/conquest-of-ascalon, note: "the event record's sides field names this commander (event/conquest-of-ascalon)", sources: [source/kamil-ibn-al-athir] }

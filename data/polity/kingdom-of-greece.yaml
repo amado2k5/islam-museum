@@ -12,6 +12,7 @@ summary:
   id: "Periode entitas Yunani (1832–1924 dan 1935–1973)."
 wings: []
 relations:
+  - { type: participated_in, target: event/greco-turkish-war-1897, note: "the event record's sides field lists this participant (event/greco-turkish-war-1897)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-voukolies-1897, note: "the event record's sides field lists this participant (event/battle-of-voukolies-1897)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-velestino-1897, note: "the event record's sides field lists this participant (event/battle-of-velestino-1897)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-pente-pigadia-1897, note: "the event record's sides field lists this participant (event/battle-of-pente-pigadia-1897)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

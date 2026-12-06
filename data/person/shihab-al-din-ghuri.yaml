@@ -24,6 +24,8 @@ provenance:
   localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-40-subjects-2026-11-04","source":"Urdu title and concise summary restated from this record’s existing Arabic and English metadata and cited sources; no new factual claims."}
 external_ids: { wikidata: "Q1647182", viaf: "50628517" }
 relations:
+  - { type: participated_in, target: event/ghurid-multan-571, note: "the event record's sides field names this commander (event/ghurid-multan-571)", sources: [source/encyclopaedia-of-islam-2] }
+  - { type: participated_in, target: event/ghurid-banaras-590, note: "the event record's sides field names this commander (event/ghurid-banaras-590)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-tarain-588, note: "the event record's sides field names this commander (event/battle-tarain-588)", sources: [source/kamil-ibn-al-athir] }
   - { type: born_in, target: place/ghor, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q23884786)" }
   - { type: died_in, target: place/dhamiak, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q5268827)" }

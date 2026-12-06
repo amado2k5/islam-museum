@@ -16,6 +16,7 @@ periods: [period/pre-islamic-arabia, period/prophetic-era]
 regions: [arabia]
 died: { edtf: "622", hijri: "0001", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 211: died in Medina in 1 AH = 622 CE (the CE year is the author's conversion), before accepting Islam. {cite:al-aalam vol. 3 p. 211}", sources: [source/al-aalam] }
 relations:
+  - { type: participated_in, target: event/fijar-al-ansar-1, note: "the event record's sides field names this commander (event/fijar-al-ansar-1)", sources: [source/kamil-ibn-al-athir] }
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/samhudi-wafa-al-wafa, source/isti-ab-ibn-abd-al-barr], confidence: low }
   - { type: member_of, target: group/al-aws, sources: [source/samhudi-wafa-al-wafa, source/isti-ab-ibn-abd-al-barr] }
   - { type: member_of, target: group/ansar, note: "al-Sayfi ibn al-Aslat, of the Aws — died before the Hijra (al-Isti'ab p. 845); al-Zirikli, al-A'lam vol. 3 p. 211, calls him al-Ausi al-Ansari by nisba and says he died in Medina before accepting Islam, so this edge records descent and not membership of the Helpers as Muslims.", sources: [source/isti-ab-ibn-abd-al-barr] }

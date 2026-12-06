@@ -39,6 +39,8 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/hafsid-zayyanid-war, note: "the event record's sides field lists this participant (event/hafsid-zayyanid-war)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/hafsid-daouaouida-war, note: "the event record's sides field lists this participant (event/hafsid-daouaouida-war)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-monastir-1540, note: "the event record's sides field lists this participant (event/battle-of-monastir-1540)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-gabes-1387, note: "the event record's sides field lists this participant (event/battle-of-gabes-1387)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-fajj-al-naam-1318, note: "the event record's sides field lists this participant (event/battle-of-fajj-al-naam-1318)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

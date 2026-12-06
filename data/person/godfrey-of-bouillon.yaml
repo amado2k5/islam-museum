@@ -16,6 +16,7 @@ wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: participated_in, target: event/godfrey-killed-acre-494, note: "the event record's sides field names this commander (event/godfrey-killed-acre-494)", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/battle-of-dorylaeum-490, note: "the event record's sides field lists this participant (event/battle-of-dorylaeum-490)", sources: [source/kamil-ibn-al-athir] }
   - { type: lived_in, target: place/jerusalem, confidence: low, note: "Associated with Jerusalem per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 provenance:

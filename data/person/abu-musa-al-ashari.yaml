@@ -28,6 +28,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition }
 relations:
+  - { type: participated_in, target: event/fars-joint-conquests, note: "the event record's sides field names this commander (event/fars-joint-conquests)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-tustar, note: "the event record's sides field names this commander (event/conquest-of-tustar)", sources: [source/kamil-ibn-al-athir, source/akhbar-tiwal-amir, source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-sabur, note: "the event record's sides field names this commander (event/conquest-of-sabur)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-ras-al-ayn, note: "the event record's sides field names this commander (event/conquest-of-ras-al-ayn)", sources: [source/futuh-buldan-maarif-1407] }

@@ -24,6 +24,7 @@ occupations:
     note: "merge-map link from role 'emir', Job Browser linking wave 33"
     sources: [source/kamil-ibn-al-athir]
 relations:
+  - { type: participated_in, target: event/harith-ghassani-taghlib-war, note: "the event record's sides field names this commander (event/harith-ghassani-taghlib-war)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruler_of, target: place/al-sham, note: "From text: king of Syria", sources: [source/kamil-ibn-al-athir] }
   - { type: member_of, target: group/ghassan, sources: [source/kamil-ibn-al-athir] }
 sources: [source/kamil-ibn-al-athir]
