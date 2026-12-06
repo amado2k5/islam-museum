@@ -16,7 +16,9 @@ captured again from `https://islam.museum`, reading `https://api.islam.museum/v1
 load of 3 December (graph commit `84d77a90f5b`), so every figure is the one of the first cut: five of the six still
 pages came out byte for byte the same as from the local build, and the sixth differs only in how the page happened to
 lay out five points. The voice, the music and the timing are unchanged. **After the production database is synced
-again, the figures move:** capture the film again and read every line of the table below before it is posted.
+again, the figures move.** The film is not recorded again for that alone (founder, 6 December 2026: a video need not
+always match the live totals, since the museum says publicly that data is loaded continuously). Each count on screen
+carries the date it was read, and that date must stay beside it.
 
 **Recorded again from the live site on 6 December 2026**, after the founder's production sync of 5 December 2026
 (run 47554820681, graph commit `6de036ee3929`): the database then held 95,118 nodes and 131,759 relationships, so
