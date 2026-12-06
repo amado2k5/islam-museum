@@ -31,6 +31,8 @@ end:
   status: tradition
   derived: true
 relations:
+  - { type: participated_in, target: event/battle-of-tabrashq-908, note: "the event record's sides field lists this participant (event/battle-of-tabrashq-908)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-syracuse-859, note: "the event record's sides field lists this participant (event/battle-of-syracuse-859)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-reggio-901, note: "the event record's sides field lists this participant (event/battle-of-reggio-901)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-polizzi-882, note: "the event record's sides field lists this participant (event/battle-of-polizzi-882)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-mazara-827, note: "the event record's sides field lists this participant (event/battle-of-mazara-827)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

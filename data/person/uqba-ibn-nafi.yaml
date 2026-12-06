@@ -14,6 +14,7 @@ periods: [period/rashidun]
 born: { edtf: "622~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Tarikh al-Islam (al-Dhahabi) Agrees with Wikidata Q423772 (P569, a statement without a reference), item revision 2567914408, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "683", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Tarikh al-Islam (al-Dhahabi) Confirmed on 13 November 2026 against Wikidata Q423772 (P570, a statement with a reference), item revision 2567914408.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/battle-of-tahudha, note: "the event record's sides field names this commander (event/battle-of-tahudha)", sources: [source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/uqba-zawila-appointment, role: "المولّى المغرب", sources: [source/futuh-buldan-maarif-1407] }
   - { type: member_of, target: group/quraysh, sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/founding-of-qayrawan, role: "الفاتح والمختطّ", sources: [source/futuh-buldan-maarif-1407] }

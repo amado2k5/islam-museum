@@ -12,6 +12,9 @@ summary:
   id: "Sebuah entitas multi-etnis yang kompleks di Eropa Barat dan Tengah (800/962–1806)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-vac-1684, note: "the event record's sides field lists this participant (event/battle-of-vac-1684)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-stip-1689, note: "the event record's sides field lists this participant (event/battle-of-stip-1689)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-sisak-1593, note: "the event record's sides field lists this participant (event/battle-of-sisak-1593)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-philomelion-1190, note: "the event record's sides field lists this participant (event/battle-of-philomelion-1190)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nis-1689, note: "the event record's sides field lists this participant (event/battle-of-nis-1689)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-lugos-1695, note: "the event record's sides field lists this participant (event/battle-of-lugos-1695)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

@@ -12,6 +12,7 @@ summary:
   id: "Periode (1874–1931) antara berakhirnya Republik Spanyol Pertama dan awal Republik Kedua."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-wolf-ravine-1909, note: "the event record's sides field lists this participant (event/battle-of-wolf-ravine-1909)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-abarran-1921, note: "the event record's sides field lists this participant (event/battle-of-abarran-1921)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q1044536" }

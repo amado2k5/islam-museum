@@ -41,6 +41,11 @@ end:
 capitals:
 - place: place/damascus
 relations:
+- { type: participated_in, target: event/battle-of-volga-river-737, note: "the event record's sides field lists this participant (event/battle-of-volga-river-737)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-vardanakert-702, note: "the event record's sides field lists this participant (event/battle-of-vardanakert-702)", sources: [source/tarikh-al-tabari, source/wikidata] }
+- { type: participated_in, target: event/battle-of-the-nobles-740, note: "the event record's sides field lists this participant (event/battle-of-the-nobles-740)", sources: [source/tarikh-ibn-khaldun-ibar, source/futuh-misr-amir-1999, source/wikidata] }
+- { type: participated_in, target: event/battle-of-tabarka-700, note: "the event record's sides field lists this participant (event/battle-of-tabarka-700)", sources: [source/tarikh-al-tabari, source/wikidata] }
+- { type: participated_in, target: event/battle-of-sis-705, note: "the event record's sides field lists this participant (event/battle-of-sis-705)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-sebou-740, note: "the event record's sides field lists this participant (event/battle-of-sebou-740)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-sebastopolis-692, note: "the event record's sides field lists this participant (event/battle-of-sebastopolis-692)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - { type: participated_in, target: event/battle-of-olalies-722, note: "the event record's sides field lists this participant (event/battle-of-olalies-722)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

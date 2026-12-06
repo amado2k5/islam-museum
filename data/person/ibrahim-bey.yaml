@@ -25,6 +25,8 @@ provenance:
   generated_by: "Claude Sonnet 5.5"
   run: canon-missing-5
   canon: "Encyclopaedia of Islam 2nd ed., vol. 3 p. 1024 (Ibrahim Bey, article by P.M. Holt; the OCR page ends mid-article, so the end of his life is not read); vol. 4 p. 891 (Kazdughliyya); vol. 7 p. 472 (Muhammad Abu 'l-Dhahab); vol. 10 p. 889 (Umar Makram)"
+relations:
+  - { type: participated_in, target: event/battle-of-the-pyramids-1213, note: "the event record's sides field names this commander (event/battle-of-the-pyramids-1213)", sources: [source/ajaib-al-athar-moreh-v3] }
 sources: [source/encyclopaedia-of-islam-2, source/ajaib-al-athar-moreh-v3, source/wikidata]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Claude Sonnet 5.5" }

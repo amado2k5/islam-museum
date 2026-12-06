@@ -12,6 +12,8 @@ summary:
   id: "Negara Rusia (1547–1721)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-yuraktau-1707, note: "the event record's sides field lists this participant (event/battle-of-yuraktau-1707)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-the-irtysh-1582, note: "the event record's sides field lists this participant (event/battle-of-the-irtysh-1582)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-chuvash-cape-1582, note: "the event record's sides field lists this participant (event/battle-of-chuvash-cape-1582)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q186096" }

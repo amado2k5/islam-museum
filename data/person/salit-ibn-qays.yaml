@@ -28,4 +28,5 @@ status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"
 external_ids:
   wikidata: Q12216604
 relations:
+  - { type: participated_in, target: event/battle-of-the-bridge, note: "the event record's sides field lists this participant (event/battle-of-the-bridge)", sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/akhbar-tiwal-amir] }
   - { type: lived_in, target: place/iraq, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab] }

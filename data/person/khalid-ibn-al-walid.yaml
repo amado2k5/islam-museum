@@ -41,6 +41,9 @@ occupations:
     note: "merge-map link from role 'general', Job Browser linking wave"
     sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/ibn-ishaq-guillaume, source/watt-1956-medina, source/sahih-al-bukhari, source/nihayat-al-arab-nuwayri-vol3-scan, source/assabile-omar-abdelkafy, source/fadail-sahaba-ahmad-wasi-allah-1999, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata]
 relations:
+  - { type: participated_in, target: event/battle-of-zafar-632, note: "the event record's sides field names this commander (event/battle-of-zafar-632)", sources: [source/tarikh-al-tabari] }
+  - { type: participated_in, target: event/battle-of-ullays, note: "the event record's sides field names this commander (event/battle-of-ullays)", sources: [source/kamil-ibn-al-athir, source/tarikh-khalifa-umari-1985] }
+  - { type: participated_in, target: event/battle-of-ubulla, note: "the event record's sides field names this commander (event/battle-of-ubulla)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-musayyakh, note: "the event record's sides field names this commander (event/battle-of-musayyakh)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-fahl-13, note: "the event record's sides field names this commander (event/battle-of-fahl-13)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-dawmat-al-jandal-633, note: "the event record's sides field lists this participant (event/battle-of-dawmat-al-jandal-633)", sources: [source/futuh-buldan-maarif-1407] }

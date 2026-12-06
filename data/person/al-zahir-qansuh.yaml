@@ -21,6 +21,7 @@ sources: [source/al-aalam, source/shadharat-dhahab]
 status: {review: published, completeness: 3}
 died: {edtf: "1500", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i"}
 relations:
+- { type: participated_in, target: event/battle-of-yaunis-khan-1516, note: "the event record's sides field lists this participant (event/battle-of-yaunis-khan-1516)", sources: [source/dawlat-uthmaniyya-salabi] }
 - type: ruler_of
   target: polity/mamluk-sultanate
   sources:

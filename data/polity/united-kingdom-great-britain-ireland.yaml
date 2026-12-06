@@ -12,6 +12,12 @@ summary:
   id: "Sebuah negara berdaulat (1801–1922) yang berasal dari Persatuan Britania Raya dan Irlandia."
 wings: []
 relations:
+  - { type: participated_in, target: event/battles-of-ramadi-1917, note: "the event record's sides field lists this participant (event/battles-of-ramadi-1917)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-wadi-1916, note: "the event record's sides field lists this participant (event/battle-of-wadi-1916)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tulkarm-1918, note: "the event record's sides field lists this participant (event/battle-of-tulkarm-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tell-asur-1918, note: "the event record's sides field lists this participant (event/battle-of-tell-asur-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tel-el-khuweilfe-1917, note: "the event record's sides field lists this participant (event/battle-of-tel-el-khuweilfe-1917)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tafilah-1918, note: "the event record's sides field lists this participant (event/battle-of-tafilah-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-sheikh-saad-1916, note: "the event record's sides field lists this participant (event/battle-of-sheikh-saad-1916)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-sharon-1918, note: "the event record's sides field lists this participant (event/battle-of-sharon-1918)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-shaiba-1915, note: "the event record's sides field lists this participant (event/battle-of-shaiba-1915)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

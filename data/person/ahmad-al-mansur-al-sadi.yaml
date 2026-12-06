@@ -19,6 +19,7 @@ periods: [period/gunpowder-empires]
 born: { edtf: "1549", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Ifrani (Nuzhat al-Hadi)" }
 died: { edtf: "1603", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Ifrani (Nuzhat al-Hadi)" }
 relations:
+  - { type: participated_in, target: event/battle-of-wadi-al-makhazin-1578, note: "the event record's sides field names this commander (event/battle-of-wadi-al-makhazin-1578)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: lived_in, target: place/marrakesh, note: "From text: of Marrakesh", sources: [source/dawlat-uthmaniyya-salabi], confidence: low }
   - { type: child_of, target: person/muhammad-al-shaykh-al-sadi, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: sibling_of, target: person/abd-al-malik-al-sadi, sources: [source/dawlat-uthmaniyya-salabi] }

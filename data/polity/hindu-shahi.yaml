@@ -31,6 +31,8 @@ end:
   status: tradition
   derived: true
 relations:
+  - { type: participated_in, target: event/battle-of-the-ramganga-1020, note: "the event record's sides field lists this participant (event/battle-of-the-ramganga-1020)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-tausi-1014, note: "the event record's sides field lists this participant (event/battle-of-tausi-1014)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-peshawar-1001, note: "the event record's sides field lists this participant (event/battle-of-peshawar-1001)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
   - { type: participated_in, target: event/battle-of-chach-1009, note: "the event record's sides field lists this participant (event/battle-of-chach-1009)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 sources: [source/tarikh-ibn-khaldun-ibar, source/encyclopaedia-of-islam-2]
