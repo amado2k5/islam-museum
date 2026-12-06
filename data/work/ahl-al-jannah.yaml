@@ -24,6 +24,7 @@ authors: [person/mustafa-hosny]
 delivered: { by: person/mustafa-hosny }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/assabile-mustafa-hosny, source/wikipedia-mustafa-hosny-ar] }
   - { type: about, target: concept/jannah, sources: [source/assabile-mustafa-hosny] }
   - { type: about, target: concept/jinn, sources: [source/assabile-mustafa-hosny] }
   - { type: about, target: concept/amana, sources: [source/assabile-mustafa-hosny] }

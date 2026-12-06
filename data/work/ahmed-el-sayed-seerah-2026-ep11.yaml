@@ -24,6 +24,7 @@ duration: 70
 delivery_date_status: uploaded
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/podcast-ahmed-el-sayed] }
   - { type: part_of, target: work/ahmed-el-sayed-seerah-2026, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: person/ibn-ishaq, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: person/abu-bakr, sources: [source/podcast-ahmed-el-sayed] }

@@ -18,6 +18,7 @@ themes: [literature]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/raid-of-zayd-on-judham, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: group/judham, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 264-265", generated_by: "Claude Code", model: "claude-fable-5-1", run: "ibn-hisham-batch-13" }
