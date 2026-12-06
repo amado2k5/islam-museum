@@ -42,6 +42,8 @@ external_ids:
   nomisma: al-kufa
   idai: "2733318"
   althurayya: "KUFA_443E320N_S"
+relations:
+  - { type: capital_of, target: polity/rashidun-caliphate, note: "the polity record's capitals field gives this place (polity/rashidun-caliphate)", sources: [source/wikidata] }
 sources:
 - source/muntazam-ibn-al-jawzi
 - source/geonames-gazetteer

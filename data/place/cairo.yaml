@@ -47,4 +47,7 @@ kids:
   en: "Cairo, founded by Jawhar al-Siqilli for the Fatimids — it holds al-Azhar, both mosque and university."
   ur: "قاہرہ جسے جوہر صقلی نے فاطمیوں کے لیے بنایا — اس میں الأزہر ہے جو مسجد بھی اور جامعہ بھی۔"
 relations:
+  - { type: capital_of, target: polity/abbasid-caliphate-cairo, note: "the polity record's capitals field gives this place (polity/abbasid-caliphate-cairo)", sources: [source/tarikh-khulafa-minhaj-1434, source/suluk-maqrizi, source/encyclopaedia-of-islam-2] }
+  - { type: capital_of, target: polity/fatimid-caliphate, note: "the polity record's capitals field gives this place (polity/fatimid-caliphate)", sources: [source/encyclopaedia-of-islam-2, source/khitat-maqrizi-1998, source/nomisma, source/wikidata, source/oxford-dictionary-of-islam] }
+  - { type: capital_of, target: polity/abbasid-caliphate, note: "the polity record's capitals field gives this place (polity/abbasid-caliphate)", sources: [source/wikidata, source/nomisma, source/encyclopaedia-of-islam-2] }
   - {type: capital_of, target: polity/ayyubid-dynasty, sources: [source/khitat-maqrizi-1998], note: 'The Ayyubid record''s own prose: a ruling house founded in 1171 CE with its capital at Cairo (Khitat p. 290). Audit S12, 13 Nov 2026.'}

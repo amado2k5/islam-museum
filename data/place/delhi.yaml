@@ -29,6 +29,8 @@ external_ids:
   geonames: '1273294'
   wikidata: Q1353
   nomisma: delhi
+relations:
+  - { type: capital_of, target: polity/delhi-sultanate, note: "the polity record's capitals field gives this place (polity/delhi-sultanate)", sources: [source/wikidata, source/encyclopaedia-of-islam-2] }
 sources:
 - source/geonames-gazetteer
 - source/rihla-ibn-battuta-khayriyya-1904

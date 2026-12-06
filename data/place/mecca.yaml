@@ -15,6 +15,10 @@ wings: [place]
 regions: [arabia]
 coordinates: [21.4225, 39.8262]
 external_ids: { wikidata: Q5806, geonames: "104515", nomisma: "mecca", idai: "2283160" }
+relations:
+  - { type: capital_of, target: polity/emirate-of-hijaz, note: "the polity record's capitals field gives this place (polity/emirate-of-hijaz)", sources: [source/mubarakpuri-raheeq, source/qalb-jazirat-al-arab, source/ibn-hisham-sira] }
+  - { type: capital_of, target: polity/zubayrid-caliphate, note: "the polity record's capitals field gives this place (polity/zubayrid-caliphate)", sources: [source/tarikh-khulafa-minhaj-1434, source/madelung-1997] }
+  - { type: capital_of, target: polity/sharifian-caliphate, note: "the polity record's capitals field gives this place (polity/sharifian-caliphate)", sources: [source/encyclopaedia-of-islam-2, source/wikidata] }
 sources: [source/bakr-umayyad-state-1134715, source/rihla-ibn-battuta-1958, source/apd, source/nomisma, source/idai-gazetteer, source/encyclopaedia-of-islam-2, source/islamenc]
 education:
   did_you_know:

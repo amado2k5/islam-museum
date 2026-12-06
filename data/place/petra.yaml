@@ -30,6 +30,8 @@ coordinates:
 - 30.3285
 - 35.4444
 coordinate_precision: site
+relations:
+  - { type: capital_of, target: polity/nabataean-kingdom, note: "the polity record's capitals field gives this place (polity/nabataean-kingdom)", sources: [source/mubarakpuri-raheeq, source/tarikh-ard-al-quran] }
 sources:
 - source/mubarakpuri-raheeq
 - source/tarikh-ard-al-quran

@@ -15,6 +15,8 @@ regions: [anatolia-balkans]
 coordinates: [41.008, 28.978]
 coordinate_precision: site
 external_ids: { wikidata: "Q16869" }
+relations:
+  - { type: capital_of, target: polity/ottoman-empire, note: "the polity record's capitals field gives this place (polity/ottoman-empire)", sources: [source/wikidata, source/nomisma, source/encyclopaedia-of-islam-2] }
 sources: [source/geonames-gazetteer, source/encyclopaedia-of-islam-2, source/wikidata]
 provenance:
   layer: own-research
