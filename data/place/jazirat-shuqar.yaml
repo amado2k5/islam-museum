@@ -1,0 +1,10 @@
+id: place/jazirat-shuqar
+aliases: [place/jazirat-shuqar]
+class: place
+kind: island
+label: { ar: "جزيرة شقر" }
+summary:
+  ar: "جزيرة شقر بليدة تقع بين شاطبة وبلنسية، وسُميت جزيرة لأن الماء محيط بها."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-2" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

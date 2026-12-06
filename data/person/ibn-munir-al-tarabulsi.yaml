@@ -1,4 +1,5 @@
 id: person/ibn-munir-al-tarabulsi
+aliases: [person/ibn-munir]
 class: person
 label: { ar: "ابن منير الطرابلسي" }
 names:
@@ -33,14 +34,15 @@ died:
   derived: true
   note: "توفي في جمادى الآخرة سنة ثمان وأربعين وخمسمائة بحلب ودفن بجبل جوشن {cite:shadharat-dhahab p. 627}؛ التحويل مشتق."
 relations:
-  - { type: died_in, target: place/aleppo, sources: [source/shadharat-dhahab] }
+  - { type: died_in, target: place/aleppo, sources: [source/shadharat-dhahab, source/wafayat-ihsan-abbas] }
+  - { type: buried_in, target: place/jabl-jushan, note: "شاهد المصدر: ودفن في جبل جوشن، بقرب المشهد الذي هناك — vol. 1 p. 159", sources: [source/wafayat-ihsan-abbas] }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch128
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ihsan-abbas]
 status:
   review: published
   completeness: 3

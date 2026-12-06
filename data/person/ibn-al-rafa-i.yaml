@@ -1,0 +1,10 @@
+id: person/ibn-al-rafa-i
+class: person
+label: { ar: "ابن الرفاعي" }
+summary:
+  ar: "كان ابن الرفاعي فقيهاً شافعياً من أصل عربي، سكن قرية أم عبيدة بالبطائح. انضم إليه عدد كبير من الفقراء، ومنسوبة إليه الطائفتان الرفاعية والبطائحية. لم يكن له عقب، وتوفي في العقد السابع من عمره."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-5" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/umm-bidh, note: "شاهد المصدر: توفي يوم الخمسين الثاني والعشرين من جمادى الأولى سنة ثمان وسبعين وخمسمائة بأم عبيدة — vol. 1 p. 172", sources: [source/wafayat-ihsan-abbas] }

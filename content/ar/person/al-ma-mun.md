@@ -1,0 +1,12 @@
+---
+id: person/al-ma-mun
+lang: ar
+source_lang: ar
+translators: []
+provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-6", source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)" }
+---
+## سيرته
+كان المأمون في خراسان وقت بيعة إبراهيم بن المهدي. {cite:wafayat-ihsan-abbas vol. 1 p. 39}
+
+## أخباره
+جعل المأمون علي بن موسى الرضا ولي عهده. {cite:wafayat-ihsan-abbas vol. 1 p. 39} أمر المأمون الناس بترك لباس السواد ولبس الخضرة. {cite:wafayat-ihsan-abbas vol. 1 p. 40} شاور المأمون أحمد بن أبي خلد في أمر إبراهيم بن المهدي. {cite:wafayat-ihsan-abbas vol. 1 p. 41}

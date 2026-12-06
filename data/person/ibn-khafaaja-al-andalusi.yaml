@@ -1,0 +1,10 @@
+id: person/ibn-khafaaja-al-andalusi
+class: person
+label: { ar: "ابن خفاجة الأندلسي" }
+summary:
+  ar: "ولد ابن خفاجة بجزيرة شقر من أعمال بلنسية في سنة خمسين وأربعمائة، ومات بها سنة ثلاث وثلاثين وخمسمائة. كان مقيما بشرق الأندلس ولم يتعرض لاستمالة ملوك الطوائف، وله ديوان شعر أحسن فيه كل الإحسان."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-2" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/jazirat-shuqar, note: "شاهد المصدر: ولد أبو إسحاق المذكور بجزيرة شقر من أعمال بلنسية — vol. 1 p. 57", sources: [source/wafayat-ihsan-abbas] }

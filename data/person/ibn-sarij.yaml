@@ -1,0 +1,9 @@
+id: person/ibn-sarij
+aliases: [person/ibn-sarij]
+class: person
+label: { ar: "ابن سريج" }
+summary:
+  ar: "شخصية ورد ذكره في Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir) ضمن ترجمة ابن القاص."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-3" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

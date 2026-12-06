@@ -1,0 +1,9 @@
+id: place/al-salamiyya
+class: place
+kind: town
+label: { ar: "السلامية" }
+summary:
+  ar: "تقع السلامية على شط الموصل من الجانب الشرقي أسفلها بمسافة يوم. خربت السلامية القديمة التي كان الظهير قاضيها، وأنشئت أخرى مكانها."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-6" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

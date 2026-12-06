@@ -18,8 +18,11 @@ provenance:
   generated_by: "Devin (SWE-2 Flash High)"
   model: "SWE-2 Flash High"
   run: prose-fill-persons-batch50
-sources: [source/wafayat-ayan, source/shadharat-dhahab]
+sources: [source/wafayat-ayan, source/shadharat-dhahab, source/wafayat-ihsan-abbas]
 status: { review: published, completeness: 3 }
 died: { edtf: "1333", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar" }
 relations:
   - { type: lived_in, target: place/irbil, confidence: low, note: "Association inferred from the nisba in the name 'Salah al-Din al-Irbili'; specific residence not individually documented.", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
+  - { type: born_in, target: place/irbil, note: "شاهد المصدر: وقفت على تاريخ مولده في شهر ربيع الآخر سنة اثنتين وسبعين وخمسمائة بإربل — vol. 1 p. 187", sources: [source/wafayat-ihsan-abbas] }
+  - { type: authored, target: work/diuan-shr-745e0fe997c1, note: "شاهد المصدر: وللصلاح المذكور ديوان شعر وديوان دوبيت — vol. 1 p. 186", sources: [source/wafayat-ihsan-abbas] }
+  - { type: authored, target: work/diuan-dubit-1c2bcb5d3d02, note: "شاهد المصدر: وللصلاح المذكور ديوان شعر وديوان دوبيت — vol. 1 p. 186", sources: [source/wafayat-ihsan-abbas] }

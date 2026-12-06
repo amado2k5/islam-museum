@@ -14,3 +14,10 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## بين بيت عباد
 قدم أول تفاحة في الموسم إلى المعتد، والد المعتمد. {cite:nafh-tib-maqqari p.209-210}
+
+## من «وفيات الأعيان»
+## التعريف
+كان ابن زيدون شاعراً مشهوراً من قرطبة. {cite:wafayat-ihsan-abbas vol. 1 p. 139}
+
+## سيرته
+كان ابن زيدون من خواص المعتضد عباد ويجالسه في خلواته. {cite:wafayat-ihsan-abbas vol. 1 p. 140}

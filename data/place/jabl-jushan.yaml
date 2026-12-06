@@ -1,0 +1,9 @@
+id: place/jabl-jushan
+class: place
+kind: mountain
+label: { ar: "جبل جوشن" }
+summary:
+  ar: "موضع ورد ذكره في Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir) ضمن ترجمة ابن منير الطرابلسي."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-5" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

@@ -21,7 +21,8 @@ born: { edtf: "726", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "802", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (Tahdhib al-Tahdhib)" }
 relations:
   - { type: lived_in, target: place/basra, note: "Al-Mansur's study-friend, sent for from Basra.", sources: [source/muruj-al-dhahab], confidence: medium }
-sources: [source/muruj-al-dhahab]
+  - { type: student_of, target: person/humayd-al-tawil, note: "شاهد المصدر: روى الحديث عن حميد الطويل — vol. 1 p. 194", sources: [source/wafayat-ihsan-abbas] }
+sources: [source/muruj-al-dhahab, source/wafayat-ihsan-abbas]
 status:
   review: published
   completeness: 3
