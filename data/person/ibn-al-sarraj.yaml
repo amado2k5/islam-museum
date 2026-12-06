@@ -1,4 +1,5 @@
 id: person/ibn-al-sarraj
+aliases: [person/ibn-al-sarraj-d500]
 class: person
 label: { ar: "ابن السراج", en: "Ibn al-Sarraj", es: "Ibn al-Sarraj", fr: "Ibn al-Sarraj", ur: "ابن السراج" }
 summary:
@@ -15,6 +16,10 @@ periods: [period/abbasid-fragmentation]
 born: { edtf: "0875", calendar: julian, precision: year, note: "From Wikidata Q26849011 (P569, a statement with a reference: P248=Q113869358), item revision 2535304335, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "929", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam Confirmed on 13 November 2026 against Wikidata Q26849011 (P570, a statement with a reference), item revision 2535304335.", sources: [source/wikidata] }
 relations:
+  - { type: student_of, target: person/abi-ali-ibn-shadhan, note: "شاهد المصدر: حدث عن أبي علي بن شاذان — vol. 1 p. 357", sources: [source/wafayat-ihsan-abbas] }
+  - { type: student_of, target: person/abi-al-qasam-ibn-shahin, note: "شاهد المصدر: وأبي القاسم ابن شاهين — vol. 1 p. 357", sources: [source/wafayat-ihsan-abbas] }
+  - { type: student_of, target: person/al-khalili-abu-ya-la-al-khalil-ibn-abd-allah, note: "شاهد المصدر: والقزويني، وابن غيلان — vol. 1 p. 357", sources: [source/wafayat-ihsan-abbas] }
+  - { type: student_of, target: person/ibn-ghilan, note: "شاهد المصدر: وابن غيلان، وغيرهم — vol. 1 p. 357", sources: [source/wafayat-ihsan-abbas] }
   - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 provenance:

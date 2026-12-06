@@ -1,0 +1,10 @@
+id: person/mohabbuba
+class: person
+label: { ar: "محبوبة" }
+summary:
+  ar: "جارية نشأت بالطائف وبرعت في الأدب والغناء، أهداها ابن طاهر إلى المتوكل. غلبت على قلبه وكانت لا تفارق مجلسه، ثم انتقلت إلى وصيف الكبير بعد تفرق جواريه."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-9" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/taif, note: "شاهد المصدر: قد نشأت بالطائف وبرعت في الأدب — vol. 1 p. 356", sources: [source/wafayat-ihsan-abbas] }

@@ -1,4 +1,5 @@
 id: person/jafar-al-sadiq
+aliases: [person/jafar-al-sadiq-d148]
 class: person
 tags: [madhahib-browser, mh-ukhra, bayt-browser, bayt-ahl]
 label: { ar: "جعفر بن محمد الصادق", en: "Ja'far ibn Muhammad al-Sadiq", es: "Ja'far ibn Muhammad al-Sadiq", fr: "Ja'far ibn Muhammad al-Sadiq", ur: "جعفر بن محمد الصادق" }
@@ -16,8 +17,8 @@ born: { edtf: "702", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "765", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam Confirmed on 13 November 2026 against Wikidata Q170046 (P570, a statement with a reference), item revision 2564295310.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: buried_in, target: place/al-baqi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; the Wafayat entry also gives his death at Medina in Shawwal 148 AH (vol. 1 p. 327).", sources: [source/wikidata, source/wafayat-ihsan-abbas] }
+  - { type: buried_in, target: place/al-baqi, confidence: medium, note: "Place link from Wikidata; the Wafayat entry also gives his burial at al-Baqi in his father's grave (vol. 1 p. 327).", sources: [source/wikidata, source/wafayat-ihsan-abbas] }
   - { type: related_to, target: group/jafari-madhhab, note: "Named after him in the Twelver tradition; Sunni sources record him as a Medinan scholar, not a school founder.", sources: [source/duha-islam] }
 provenance:
   layer: own-research
@@ -27,7 +28,7 @@ provenance:
   run: prose-fill-persons-batch41
   canon: "EI2 vol. 2, article Djafar al-Sadik, PDF pages 399-400, written by Claude Sonnet 5.5, run canon-cornerstones-21"
 external_ids: { wikidata: "Q170046", viaf: "100648969" }
-sources: [source/muruj-al-dhahab, source/duha-islam, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/muruj-al-dhahab, source/duha-islam, source/encyclopaedia-of-islam-2, source/wikidata, source/wafayat-ihsan-abbas]
 importance: 1
 status:
   review: published
