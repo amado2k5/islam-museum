@@ -12,6 +12,8 @@ summary:
   id: "Emirat Hamdanid di Aleppo."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-darb-al-kankarun, note: "the event record's sides field lists this participant (event/battle-of-darb-al-kankarun)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-bouqa-949, note: "the event record's sides field lists this participant (event/battle-of-bouqa-949)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-arghana-956, note: "the event record's sides field lists this participant (event/battle-of-arghana-956)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-amida-972, note: "the event record's sides field lists this participant (event/battle-of-amida-972)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/encyclopaedia-of-islam-2]

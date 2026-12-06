@@ -11,6 +11,8 @@ summary:
   tr: "Yunan entitesi dönemi (1832–1924 ve 1935–1973)."
   id: "Periode entitas Yunani (1832–1924 dan 1935–1973)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-domokos-1897, note: "the event record's sides field lists this participant (event/battle-of-domokos-1897)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q209065" }
 provenance:

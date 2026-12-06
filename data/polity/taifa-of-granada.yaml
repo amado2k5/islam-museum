@@ -12,6 +12,7 @@ summary:
   id: "Taifa Granada adalah sebuah kerajaan kecil Berber di al-Andalus yang didirikan oleh Zawi bin Ziri dari dinasti Zirid Sanhaja; ia bertahan hampir delapan puluh tahun di bawah empat amir (403-483 H/1013-1090 M)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-cabra-1079, note: "the event record's sides field lists this participant (event/battle-of-cabra-1079)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
   - { type: participated_in, target: event/battle-of-arjona-1041, note: "the event record's sides field lists this participant (event/battle-of-arjona-1041)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q205708" }

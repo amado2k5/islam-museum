@@ -20,6 +20,8 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/crusades-ayyubid-mamluk]
+relations:
+  - { type: participated_in, target: event/battle-of-gabes-1387, note: "the event record's sides field lists this participant (event/battle-of-gabes-1387)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/tarikh-islam-hasan-ibrahim]
 external_ids:
   wikidata: Q116763663

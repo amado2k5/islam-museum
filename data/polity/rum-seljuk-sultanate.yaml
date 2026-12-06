@@ -30,6 +30,10 @@ start:
   sources:
   - source/tarikh-ibn-khaldun-ibar
 relations:
+- { type: participated_in, target: event/battle-of-dorylaeum-1147, note: "the event record's sides field lists this participant (event/battle-of-dorylaeum-1147)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
+- { type: participated_in, target: event/battle-of-cotyaeum-1113, note: "the event record's sides field lists this participant (event/battle-of-cotyaeum-1113)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-buzaa-615, note: "the event record's sides field lists this participant (event/battle-of-buzaa-615)", sources: [source/mirat-al-zaman-risala-2013-v22] }
+- { type: participated_in, target: event/battle-of-bolvadin-1116, note: "the event record's sides field lists this participant (event/battle-of-bolvadin-1116)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-ayn-saylam-1086, note: "the event record's sides field lists this participant (event/battle-of-ayn-saylam-1086)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - { type: participated_in, target: event/battle-of-acroenus-1146, note: "the event record's sides field lists this participant (event/battle-of-acroenus-1146)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: founded_by

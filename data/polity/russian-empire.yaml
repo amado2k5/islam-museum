@@ -12,6 +12,10 @@ summary:
   id: "Sebuah kekaisaran yang muncul di Eurasia dan Amerika Utara (1721–1917)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-enguri-1855, note: "the event record's sides field lists this participant (event/battle-of-enguri-1855)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-derbent-1796, note: "the event record's sides field lists this participant (event/battle-of-derbent-1796)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-choloki-1854, note: "the event record's sides field lists this participant (event/battle-of-choloki-1854)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-chechen-aul-1732, note: "the event record's sides field lists this participant (event/battle-of-chechen-aul-1732)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-bodrum-1774, note: "the event record's sides field lists this participant (event/battle-of-bodrum-1774)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-akhaltsikhe-1853, note: "the event record's sides field lists this participant (event/battle-of-akhaltsikhe-1853)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]

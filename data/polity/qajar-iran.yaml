@@ -40,6 +40,9 @@ end:
   - source/wikidata
 external_ids:
   wikidata: Q63158027
+relations:
+  - { type: participated_in, target: event/battle-of-diyala-river-1822, note: "the event record's sides field lists this participant (event/battle-of-diyala-river-1822)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-derbent-1796, note: "the event record's sides field lists this participant (event/battle-of-derbent-1796)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
 - source/wikidata
 provenance:

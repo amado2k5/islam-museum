@@ -27,6 +27,8 @@ story_roles:
 faith:
   - { value: christian, basis: documented, note: "Byzantine emperor and defender of Chalcedonian Orthodoxy.", sources: [source/kaegi-2003] }
 relations:
+  - { type: participated_in, target: event/battle-of-fahl-13, note: "the event record's sides field lists this participant (event/battle-of-fahl-13)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/battle-of-dathin, note: "the event record's sides field lists this participant (event/battle-of-dathin)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-ajnadayn, note: "the event record's sides field lists this participant (event/battle-of-ajnadayn)", sources: [source/futuh-buldan-maarif-1407, source/encyclopaedia-of-islam-2, source/tarikh-khalifa-umari-1985] }
   - { type: born_in, target: place/cappadocia, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/constantinople, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

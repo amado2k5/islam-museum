@@ -39,6 +39,7 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/battle-of-erzincan-1507, note: "the event record's sides field lists this participant (event/battle-of-erzincan-1507)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-balkh-1602, note: "the event record's sides field lists this participant (event/battle-of-balkh-1602)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-bakhtrioni, note: "the event record's sides field lists this participant (event/battle-of-bakhtrioni)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-alvar-1585, note: "the event record's sides field lists this participant (event/battle-of-alvar-1585)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
