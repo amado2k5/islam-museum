@@ -1374,6 +1374,7 @@ claims:
     class: place
     slugs: [ottoman-empire, doha, lucknow, yogyakarta, abu-dhabi, ethiopia]
     agent: "Devin (SWE-2 Flash, prose-gaps lane worker)"
-    state: in_progress
+    state: done
     date: "2026-12-06"
+    prs: [9771]
     note: "Arabic pages from Encyclopaedia Britannica place articles fetched via Playwright; new source records source/britannica-<slug> created per article"
