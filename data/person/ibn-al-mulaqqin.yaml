@@ -36,6 +36,11 @@ occupations:
     note: "merge-map link from role 'jurist', Job Browser linking wave 32"
     sources: [source/viaf-cluster-90050738, source/shadharat-dhahab, source/durar-kamina-jil-1993, source/biblissima]
 relations:
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: وفاته في القاهرة — vol. 5 p. 57", sources: [source/al-aalam] }
+  - { type: authored, target: work/akmal-tahdhib-al-kamal-fi-asma-al-rajal-ed97e7029d67, note: "شاهد المصدر: إكمال تهذيب الكمال في أسماء الرجال — vol. 5 p. 57", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-tadhkira-fi-ulum-al-hadith, note: "شاهد المصدر: التذكرة في علوم الحديث — vol. 5 p. 57", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-tudih-lashrah-al-jam-al-sahih-3ee8e10445b9, note: "شاهد المصدر: التوضيح لشرح الجامع الصحيح — vol. 5 p. 57", sources: [source/al-aalam] }
+  - { type: authored, target: work/tabqat-al-aulia-f42023eb9c6b, note: "شاهد المصدر: طبقات الأولياء — vol. 5 p. 57", sources: [source/al-aalam] }
   - { type: born_in, target: place/cairo, sources: [source/shadharat-dhahab], note: "فولد له بها سراج الدين هذا {cite:shadharat-dhahab 7/44}" }
   - { type: died_in, target: place/cairo, sources: [source/shadharat-dhahab], note: "مات بالقاهرة ودفن بحوش الصوفية خارج باب النصر {cite:shadharat-dhahab 7/45}" }
   - { type: child_of, target: person/nur-al-din-ali-ibn-al-mulaqqin, sources: [source/shadharat-dhahab], note: "رحل أبوه نور الدين من الأندلس إلى بلاد الترك وأقرأ أهلها القرآن فحصل له مال ثم قدم به إلى القاهرة {cite:shadharat-dhahab 7/44}" }
@@ -57,7 +62,7 @@ relations:
   - { type: participated_in, target: event/barquq-accession-784, sources: [source/durar-kamina-jil-1993], role: "من أصحاب برقوق", note: "كان يصحب برقوق {cite:durar-kamina-jil-1993 dhayl p. 123}" }
   - { type: participated_in, target: event/ibn-al-mulaqqin-fire-803, sources: [source/durar-kamina-jil-1993, source/shadharat-dhahab] }
   - { type: participated_in, target: event/ibn-al-mulaqqin-death-804, sources: [source/shadharat-dhahab, source/durar-kamina-jil-1993] }
-sources: [source/viaf-cluster-90050738, source/shadharat-dhahab, source/durar-kamina-jil-1993, source/biblissima, source/openiti-corpus, source/islamenc]
+sources: [source/viaf-cluster-90050738, source/shadharat-dhahab, source/durar-kamina-jil-1993, source/biblissima, source/openiti-corpus, source/islamenc, source/al-aalam]
 external_ids:
   viaf: "90050738"
   wikidata: Q6534585
