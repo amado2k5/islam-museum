@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-algiers-1598, note: "the event record's sides field lists this participant (event/siege-of-algiers-1598)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/first-tarnovo-uprising-1598, note: "the event record's sides field lists this participant (event/first-tarnovo-uprising-1598)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: born_in, target: place/manisa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

@@ -18,6 +18,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [maghreb, anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-bejaia, note: "the event record's sides field lists this participant (event/siege-of-bejaia)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: sibling_of, target: person/khayr-al-din-barbarossa, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: born_in, target: place/mytilene, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q189059)" }
   - { type: died_in, target: place/tlemcen, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q185134)" }

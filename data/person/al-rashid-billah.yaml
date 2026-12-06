@@ -31,6 +31,7 @@ died:
   derived: true
   note: "قال ابن العماد قتلته الباطنية بأصبهان وهو صائم في رمضان سنة اثنتين وثلاثين وخمسمائة {cite:shadharat-dhahab p. 581}؛ وقال السيوطي قتله فراشوه العجم سنة اثنتين وثلاثين {cite:tarikh-khulafa-minhaj-1434 p. 670}؛ التحويل مشتق."
 relations:
+  - { type: participated_in, target: event/siege-of-baghdad-1136, note: "the event record's sides field lists this participant (event/siege-of-baghdad-1136)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mustarshid-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: died_in, target: place/isfahan, sources: [source/shadharat-dhahab] }

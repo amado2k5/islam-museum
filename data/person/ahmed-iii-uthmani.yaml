@@ -23,6 +23,7 @@ regions: [anatolia-balkans]
 born: { edtf: "1673", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q199482 (P569, a statement with a reference), item revision 2565496515.", sources: [source/wikidata] }
 died: { edtf: "1736", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q199482 (P570, a statement with a reference), item revision 2565496515.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-belgrade-1717, note: "the event record's sides field lists this participant (event/siege-of-belgrade-1717)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/edirne-incident-1703, note: "the event record's sides field names this commander (event/edirne-incident-1703)", sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/capture-of-tbilisi-1723, note: "the event record's sides field lists this participant (event/capture-of-tbilisi-1723)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/capture-of-rasht-1723, note: "the event record's sides field lists this participant (event/capture-of-rasht-1723)", sources: [source/tarikh-islam-hasan-ibrahim] }

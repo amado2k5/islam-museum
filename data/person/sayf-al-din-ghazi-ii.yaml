@@ -32,6 +32,7 @@ provenance:
   explorer_localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-fifth-40-stories-2026-11-04","source":"Missing English/Urdu labels and concise summaries restated from this existing Arabic museum record and its defined sources; no new facts or source-page research."}
   model: "unknown"
 relations:
+  - { type: participated_in, target: event/sayf-al-din-sinjar-573, note: "the event record's sides field names this commander (event/sayf-al-din-sinjar-573)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruler_of, target: place/mosul, sources: [source/shadharat-dhahab], confidence: low, note: "ar: 'السلطان سيف الدين غازي صاحب الموصل ابن قطب الدين مودود بن أتابك زنكي؛ توفي في صفر سنة ست وسبعين وخمسمائة " }
 sources: [source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

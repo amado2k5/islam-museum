@@ -25,6 +25,8 @@ periods:
 regions:
 - levant-iraq
 - arabia
+relations:
+  - { type: participated_in, target: event/sariyya-of-al-dahhak-to-banu-kilab, note: "the event record's sides field lists this participant (event/sariyya-of-al-dahhak-to-banu-kilab)", sources: [source/mubarakpuri-raheeq] }
 sources:
 - source/tarikh-ibn-khaldun-ibar
 - source/encyclopaedia-of-islam-2

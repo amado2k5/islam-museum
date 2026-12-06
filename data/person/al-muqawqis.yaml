@@ -15,6 +15,7 @@ periods: [period/rashidun]
 born: { edtf: "628~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Mukawkis' / K. Ohlig; fl. Byzantine Egypt 628–641 CE)" }
 died: { edtf: "641~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Mukawkis' / K. Ohlig; fl. Byzantine Egypt 628–641 CE)" }
 relations:
+  - { type: participated_in, target: event/siege-of-babylon-fortress-640, note: "the event record's sides field names this commander (event/siege-of-babylon-fortress-640)", sources: [source/futuh-misr-amir-1999, source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/misr, note: "From text: of Egypt", sources: [source/futuh-buldan-maarif-1407, source/futuh-misr-amir-1999], confidence: low }
   - { type: participated_in, target: event/conquest-of-alexandria, role: "صاحب الصلح المرفوض", sources: [source/futuh-buldan-maarif-1407] }
 provenance:

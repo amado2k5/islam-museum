@@ -20,6 +20,7 @@ story_roles:
   - { role: opponent, toward: group/early-muslims, start: { edtf: "0624" }, end: { edtf: "0624" }, status: historical, note: "Clashed with the Muslim market after Badr; besieged fifteen days and expelled.", sources: [source/ibn-ishaq-guillaume, source/watt-1956-medina] }
   - { role: victim, start: { edtf: "0624" }, status: historical, note: "Expelled from Medina to Syria, leaving their property and weapons — the first of the three expulsions.", sources: [source/ibn-ishaq-guillaume] }
 relations:
+  - { type: participated_in, target: event/siege-of-banu-qaynuqa, note: "the event record's sides field lists this participant (event/siege-of-banu-qaynuqa)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad, source/watt-1956-medina] }
   - { type: lived_in, target: place/medina, end: { edtf: "0624" } }
   - { type: fought, target: group/early-muslims, start: { edtf: "0624" }, end: { edtf: "0624" }, sources: [source/ibn-ishaq-guillaume] }
 sources: [source/ibn-ishaq-guillaume, source/watt-1956-medina, source/ibn-sad-tabaqat-bewley, source/mubarakpuri-raheeq, source/qalb-jazirat-al-arab]

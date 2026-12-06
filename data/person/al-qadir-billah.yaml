@@ -30,6 +30,7 @@ education:
   flagged_for_kids: true
   provenance: { generated_by: "Devin", model: "Devin (Cognition)", run: "education-E5-leveled-b4", note: "Leveled texts restated from this record's own prose in ar, en and ur; draft, pending the founder's review and scholar review of the child levels." }
 relations:
+  - { type: participated_in, target: event/siege-of-aleppo-994, note: "the event record's sides field lists this participant (event/siege-of-aleppo-994)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/revolt-of-tyre-996, note: "the event record's sides field lists this participant (event/revolt-of-tyre-996)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/baghdad-sectarian-war-422, note: "the event record's sides field lists this participant (event/baghdad-sectarian-war-422)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }

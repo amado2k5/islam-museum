@@ -20,6 +20,7 @@ story_roles:
   - { role: opponent, toward: group/early-muslims, start: { edtf: "0627" }, end: { edtf: "0627" }, status: historical, note: "In the sources' account, broke their neutrality during the siege of the Trench and treated with the confederates.", sources: [source/ibn-ishaq-guillaume, source/watt-1956-medina] }
   - { role: victim, start: { edtf: "0627" }, status: historical, note: "Surrendered on the arbitration of Sa'd ibn Mu'adh; the tradition records some hundreds of men executed and the women and children taken captive.", sources: [source/ibn-ishaq-guillaume, source/watt-1956-medina] }
 relations:
+  - { type: participated_in, target: event/siege-of-banu-qurayza, note: "the event record's sides field lists this participant (event/siege-of-banu-qurayza)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1] }
   - { type: lived_in, target: place/medina, end: { edtf: "0627" } }
   - { type: fought, target: group/early-muslims, start: { edtf: "0627" }, end: { edtf: "0627" }, sources: [source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/battle-of-the-trench, role: accused-of-treating-with-the-besiegers, sources: [source/ibn-ishaq-guillaume, source/watt-1956-medina] }

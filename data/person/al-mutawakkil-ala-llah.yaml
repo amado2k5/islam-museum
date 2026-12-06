@@ -20,6 +20,10 @@ provenance:
   run: lib-tarikh-khulafa-batch-49
 died: { edtf: "1406", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Inba al-Ghumr" }
 relations:
+  - { type: participated_in, target: event/siege-of-balkh-1370, note: "the event record's sides field lists this participant (event/siege-of-balkh-1370)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-baghdad-1401, note: "the event record's sides field lists this participant (event/siege-of-baghdad-1401)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-ankara-1402, note: "the event record's sides field lists this participant (event/siege-of-ankara-1402)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-algeciras-1369, note: "the event record's sides field lists this participant (event/siege-of-algeciras-1369)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/marinid-dual-state-776, note: "the event record's sides field lists this participant (event/marinid-dual-state-776)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/fall-of-sis-1375, note: "the event record's sides field lists this participant (event/fall-of-sis-1375)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/capture-of-tlemcen-1393, note: "the event record's sides field lists this participant (event/capture-of-tlemcen-1393)", sources: [source/tarikh-islam-hasan-ibrahim] }

@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan di Eropa Selatan (1861–1946)."
 wings: []
 relations:
+  - { type: participated_in, target: event/second-battle-of-agordat-1893, note: "the event record's sides field lists this participant (event/second-battle-of-agordat-1893)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/first-battle-of-agordat-1890, note: "the event record's sides field lists this participant (event/first-battle-of-agordat-1890)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-rhodes-1912, note: "the event record's sides field lists this participant (event/battle-of-rhodes-1912)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-misrata-1912, note: "the event record's sides field lists this participant (event/battle-of-misrata-1912)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

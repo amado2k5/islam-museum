@@ -24,6 +24,7 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1416", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami" }
 died: { edtf: "1497", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami" }
 relations:
+  - { type: participated_in, target: event/siege-of-baza-894, note: "the event record's sides field lists this participant (event/siege-of-baza-894)", sources: [source/nafh-tib-maqqari] }
   - { type: participated_in, target: event/fall-of-velez-892, note: "the event record's sides field lists this participant (event/fall-of-velez-892)", sources: [source/nafh-tib-maqqari] }
   - { type: participated_in, target: event/capture-of-velez-malaga-1487, note: "the event record's sides field lists this participant (event/capture-of-velez-malaga-1487)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/albanian-rebellion-1481, note: "the event record's sides field lists this participant (event/albanian-rebellion-1481)", sources: [source/tarikh-islam-hasan-ibrahim] }

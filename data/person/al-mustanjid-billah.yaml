@@ -25,6 +25,7 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1116", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q293448 (P569, a statement with a reference), item revision 2553833662.", sources: [source/wikidata] }
 died: { edtf: "1170", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q293448 (P570, a statement with a reference), item revision 2553833662.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-ayla-1170, note: "the event record's sides field lists this participant (event/siege-of-ayla-1170)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-muqtafi-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: born_in, target: place/baghdad, note: "Wikidata Q1530 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }

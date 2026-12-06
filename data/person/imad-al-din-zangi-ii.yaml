@@ -12,6 +12,7 @@ regions: [levant-iraq]
 roles: [ruler]
 died: { edtf: "1197", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Kamil fi al-Tarikh / Ibn al-Athir" }
 relations:
+  - { type: participated_in, target: event/sayf-al-din-sinjar-573, note: "the event record's sides field names this commander (event/sayf-al-din-sinjar-573)", sources: [source/kamil-ibn-al-athir] }
   - { type: lived_in, target: place/sinjar, confidence: low, note: "Associated with سنجار per the record's own summary text; relation type pending review.", sources: [source/kamil-ibn-al-athir] }
 provenance:
   layer: own-research

@@ -21,6 +21,11 @@ story_roles:
   - { role: convert, start: { edtf: "0610~" }, status: historical, note: "The community's own story-role: the converts who crossed over one household at a time.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { role: military-opponent, start: { edtf: "0624" }, end: { edtf: "0630" }, status: historical, note: "The community at war, from Badr to the conquest.", sources: [source/ibn-ishaq-guillaume] }
 relations:
+  - { type: participated_in, target: event/siege-of-banu-qaynuqa, note: "the event record's sides field lists this participant (event/siege-of-banu-qaynuqa)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad, source/watt-1956-medina] }
+  - { type: participated_in, target: event/sariyya-of-uyayna-to-banu-tamim, note: "the event record's sides field lists this participant (event/sariyya-of-uyayna-to-banu-tamim)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-saqqa] }
+  - { type: participated_in, target: event/sariyya-of-qutba-to-khatham, note: "the event record's sides field lists this participant (event/sariyya-of-qutba-to-khatham)", sources: [source/mubarakpuri-raheeq] }
+  - { type: participated_in, target: event/sariyya-of-alqama-to-jeddah, note: "the event record's sides field lists this participant (event/sariyya-of-alqama-to-jeddah)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-saqqa] }
+  - { type: participated_in, target: event/sariyya-of-al-dahhak-to-banu-kilab, note: "the event record's sides field lists this participant (event/sariyya-of-al-dahhak-to-banu-kilab)", sources: [source/mubarakpuri-raheeq] }
   - { type: participated_in, target: event/preparation-for-uhud, note: "the event record's sides field lists this participant (event/preparation-for-uhud)", sources: [source/mubarakpuri-raheeq] }
   - { type: participated_in, target: event/khandama-skirmish, note: "the event record's sides field lists this participant (event/khandama-skirmish)", sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/expedition-to-awtas, note: "the event record's sides field lists this participant (event/expedition-to-awtas)", sources: [source/ibn-hisham-saqqa] }

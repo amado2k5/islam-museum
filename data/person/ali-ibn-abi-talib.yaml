@@ -27,6 +27,8 @@ story_roles:
   - { role: companion, status: tradition, sources: [source/ibn-ishaq-guillaume] }
   - { role: ruler, toward: polity/rashidun-caliphate, start: { edtf: "0656", calendar: julian, precision: year }, end: { edtf: "0661", calendar: julian, precision: year }, status: historical, sources: [source/watt-1956-medina] }
 relations:
+  - { type: participated_in, target: event/siege-of-banu-qurayza, note: "the event record's sides field names this commander (event/siege-of-banu-qurayza)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1] }
+  - { type: participated_in, target: event/sariyya-of-ali-to-al-fals, note: "the event record's sides field names this commander (event/sariyya-of-ali-to-al-fals)", sources: [source/sallabi-ali-vol1] }
   - { type: participated_in, target: event/khirrit-ibn-rashid-revolt, note: "the event record's sides field names this commander (event/khirrit-ibn-rashid-revolt)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/khirit-revolt-38, note: "the event record's sides field lists this participant (event/khirit-revolt-38)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-siffin, note: "the event record's sides field lists this participant (event/battle-of-siffin)", sources: [source/sallabi-ali-vol2, source/sallabi-ali-tawzi-2004, source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/tarikh-khalifa-umari-1985, source/encyclopaedia-of-islam-2] }

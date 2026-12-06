@@ -71,6 +71,9 @@ status:
   completeness: 1
   generated_by: Claude Sonnet 5.5; facts (label, dates, capitals, predecessors) read from the local Wikidata CC0 subset; no prose yet, needs a cited narrative from a history book
 relations:
+  - { type: participated_in, target: event/second-battle-of-krithia-1915, note: "the event record's sides field lists this participant (event/second-battle-of-krithia-1915)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/second-battle-of-gaza-1917, note: "the event record's sides field lists this participant (event/second-battle-of-gaza-1917)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/second-battle-of-amman-1918, note: "the event record's sides field lists this participant (event/second-battle-of-amman-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/safavid-capture-of-tabriz-1603, note: "the event record's sides field lists this participant (event/safavid-capture-of-tabriz-1603)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/russo-turkish-war-1828, note: "the event record's sides field lists this participant (event/russo-turkish-war-1828)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/russo-turkish-war-1568, note: "the event record's sides field lists this participant (event/russo-turkish-war-1568)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
