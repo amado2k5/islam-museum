@@ -663,3 +663,5 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-05 packet devin-building-44 verified and moved to verified/: 13 Archnet-sourced Arabic building pages completing the 38 Archnet-matched no-Arabic buildings; verification PASS 13/13 after fixes; check:packet PASS 0 errors, 78 translation-debt warnings. Remote vast GPU endpoint stopped generating mid-run; drafting completed on local Ollama gemma3:27b.
 
 - - 2026-12-05 packet devin-building-45 claimed and drafting: 15 TEI-fiche buildings, Arabic only.
+
+- - 2026-12-05 packet devin-building-45 drafting in progress (unattended, resumable): 15 TEI-fiche buildings, Arabic only. Early verification caught and fixed systematic prompt defects (Current-location misread, construction/fondation mistranslation, leading-zero years, dropped inscriptions). Local Ollama crashed under memory pressure from another tenant; run moved to the recovered vast endpoint. Handoff on the prose-gaps board.
