@@ -1,0 +1,14 @@
+id: person/al-jarisi
+class: person
+label: { ar: "الجرسيفي" }
+summary:
+  ar: "فقيه مالكي من أهل كرسيف بالكاف المعقودة بسوس المغرب، وله شرح لمنظومة الفرائض للدفلاوي في الرباط، وكتاب عنوان الإبانة والتبيان في نقض فتوى الرجراجي التملي ابن ساسان، ورسالة في كيفية قسم التركة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-46" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-malakih, note: "شاهد المصدر: : فقيه مالكي، من أهل \" كرسيف \" بالكاف المعقودة. — vol. 5 p. 51", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/karsif, note: "شاهد المصدر: من أهل \" كرسيف \" — vol. 5 p. 51", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-manzumah-al-faraid-70acc20d8dd9, note: "شاهد المصدر: \" شرح منظومة الفرائض للدفلاوي - خ \" — vol. 5 p. 51", sources: [source/al-aalam] }
+  - { type: authored, target: work/nuan-al-abanh-walatbian-fb85e4fbbfbe, note: "شاهد المصدر: \" عنوان الإبانة والتبيان في نقض فتوى الرجراجي التملي ابن ساسان - خ \" — vol. 5 p. 51", sources: [source/al-aalam] }
+  - { type: authored, target: work/kifih-qasm-al-tarkah-7e915b9f5ce9, note: "شاهد المصدر: ورسالة في \" كيفية قسم التركة - خ \" — vol. 5 p. 51", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/ibn-asi
+class: person
+label: { ar: "ابن عاصم" }
+summary:
+  ar: "كان ابن عاصم فقيهاً له علم باللغة والحديث والشعر، وانتهت إليه رياسة الفتوى في زبيد، وألف كتاب زوائد البيان على المهذب في فقه الشافعية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-46" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/zuaid-al-bian-ali-al-mahdhab-408e2eaa92a6, note: "شاهد المصدر: من كتبه \" زوائد البيان على المهذب \" في فقه الشافعية. — vol. 5 p. 49", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/al-tuqadi
+class: person
+label: { ar: "التوقادي" }
+summary:
+  ar: "كان التوقادي مدرسا في بلده تووقات، وصنف حواشي منها \"الدر الناجي\" على متن إيساغوجي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-45" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/tuqat, note: "شاهد المصدر: كان مدرسا في بلده ⁦(توقات)⁩ — vol. 5 p. 48", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/umar-al-baghdadi
+class: person
+label: { ar: "عمر البغدادي" }
+summary:
+  ar: "كان فقيهاً حنفياً من الفضلاء، وُلد ونشأ ببغداد وسكن دمشق حتى توفي. ألف شرح القدوري في الفقه وحاشية على المغني في النحو."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-46" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-qaduri-58651aa277ff, note: "شاهد المصدر: من كتبه \" شرح القدوري \" فقه — vol. 5 p. 49", sources: [source/al-aalam] }
