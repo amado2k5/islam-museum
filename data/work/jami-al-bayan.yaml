@@ -16,6 +16,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/qiraat-inda-al-tabari-thesis-umm-al-qura] }
 structure: "An introduction (on the language in which the Qur'an was revealed, the seven ahruf, the names of the Qur'an and the merit of tafsir), then the commentary verse by verse from al-Fatiha to al-Nas; for each passage the variant interpretations with their chains, the readings and their grounds in language and grammar, and al-Tabari's own preference."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/encyclopaedia-of-islam-2] }
   - { type: about, target: concept/tafsir-bil-mathur, sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: about, target: concept/qiraat, sources: [source/qiraat-inda-al-tabari-thesis-umm-al-qura] }
   - { type: about, target: concept/al-ahruf-al-sabaa, sources: [source/qiraat-inda-al-tabari-thesis-umm-al-qura] }

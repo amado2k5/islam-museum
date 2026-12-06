@@ -73,6 +73,7 @@ perspectives:
     holders: [person/al-nazzam, person/al-sharif-al-murtada]
     sources: [source/hawl-ijaz-al-quran-azhar-2017]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hawl-ijaz-al-quran-azhar-2017] }
   - { type: about, target: concept/ijaz-al-quran, note: "The book's subject: three studies on the inimitability of the Qur'an (pp. 4-6, 10-15, 104).", sources: [source/hawl-ijaz-al-quran-azhar-2017] }
   - { type: about, target: concept/al-ijaz-binafsih-am-bi-al-sarfa, note: "The doctrine of al-sarfa, its holders, origin and readings (pp. 64-103).", sources: [source/hawl-ijaz-al-quran-azhar-2017] }
   - { type: mentions, target: concept/ilm-al-balagha, note: "Rhetoric born to serve the study of inimitability; its three methods (pp. 12, 16-29, 70-71).", sources: [source/hawl-ijaz-al-quran-azhar-2017] }

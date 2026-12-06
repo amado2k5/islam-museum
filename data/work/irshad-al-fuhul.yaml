@@ -24,6 +24,7 @@ themes: [development-of-law-theology-institutions, renewal-and-reform]
 periods: [period/modern-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/irshad-al-fuhul-dar-al-fikr] }
   - { type: about, target: concept/ijtihad, sources: [source/irshad-al-fuhul-dar-al-fikr] }
   - { type: about, target: concept/taqlid, sources: [source/irshad-al-fuhul-dar-al-fikr] }
   - { type: about, target: concept/qiyas, sources: [source/irshad-al-fuhul-dar-al-fikr] }

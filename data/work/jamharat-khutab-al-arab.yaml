@@ -19,3 +19,5 @@ composed: { edtf: "1933", precision: "year", derived: true, note: "أول طبع
 sources: [source/jamharat-khutab-al-arab-safwat-1352, source/al-aalam]
 provenance: { layer: pd, source: "printing 1352/1933, archive.org 2_20231016_202310", generated_by: "Devin (SWE-2 Medium)", model: "SWE-2 Medium", run: khutab-durus-batch-1 }
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/jamharat-khutab-al-arab-safwat-1352] }

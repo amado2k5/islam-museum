@@ -24,3 +24,5 @@ regions: [persia-central-asia]
 sources: [source/aramco-bilkadi-oil-weapons-1995]
 provenance: { layer: own-research, generated_by: devin-drafter-w2-21, model: SWE-2, run: inventions-w2-21, source: "Bilkadi 'The Oil Weapons' account of al-Razi's Kitab al-Asrar, read 2026-11-16; no page of the Arabic text itself was read" }
 status: { review: published, completeness: 1 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/aramco-bilkadi-oil-weapons-1995] }

@@ -17,6 +17,7 @@ language: language/arabic
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat al-Buhuth al-Islamiyya 57/2 (year fifty-seven, book two), foreword by Muhammad Abd al-Dayim al-Jundi dated 25 Rabi' al-Awwal 1447 AH / 17 September 2025, first edition, Cairo 1447 AH / 2025 CE, 120 pp., 17.5 x 25 cm, legal deposit 2025/23098; edited from the author's autograph, Faculty of Usul al-Din library, Cairo, special no. 18, general no. 4030, 63 pages, 15-17 lines"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hidayat-al-milla-al-hanifiyya-azhar-2025] }
   - { type: mentions, target: concept/nikah-fiqh, sources: [source/hidayat-al-milla-al-hanifiyya-azhar-2025] }
   - { type: mentions, target: concept/usra, sources: [source/hidayat-al-milla-al-hanifiyya-azhar-2025] }
   - { type: mentions, target: concept/huquq-al-zawjayn, sources: [source/hidayat-al-milla-al-hanifiyya-azhar-2025] }

@@ -24,3 +24,5 @@ regions: [levant-iraq]
 sources: [source/wellcome-hunayn-ten-treatises-eye-1928]
 provenance: { layer: own-research, generated_by: devin-drafter-w2-21, model: SWE-2, run: inventions-w2-21, source: "Meyerhof 1928 edition title page, contributors and table of contents via Wellcome Collection and archive.org text, read 2026-11-16" }
 status: { review: published, completeness: 2 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/wellcome-hunayn-ten-treatises-eye-1928] }

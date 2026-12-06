@@ -47,6 +47,7 @@ perspectives:
     holders: [person/abu-hanifa]
     sources: [source/hujjat-allah-ala-khaliqatihi-azhar-2025]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hujjat-allah-ala-khaliqatihi-azhar-2025] }
   - { type: about, target: concept/quran-translation-debate, note: "The book's subject: whether a translation is the Qur'an and what may be written or recited in other languages (pp. 33-36, 69-101).", sources: [source/hujjat-allah-ala-khaliqatihi-azhar-2025] }
   - { type: about, target: concept/qiraat-al-quran-bil-tarjama-fi-al-salat, note: "Chapter four and pp. 79-85 on reciting in another language in prayer.", sources: [source/hujjat-allah-ala-khaliqatihi-azhar-2025] }
   - { type: about, target: concept/al-ahruf-al-sabaa, note: "Chapter eight: the seven ahruf are aspects of the Arabic wording, not translations (pp. 99-101).", sources: [source/hujjat-allah-ala-khaliqatihi-azhar-2025] }
