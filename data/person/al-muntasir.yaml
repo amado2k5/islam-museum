@@ -15,6 +15,7 @@ roles: [caliph]
 born: { edtf: "837", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Muntasir' / H. Kennedy; caliph 247–248 AH)" }
 died: { edtf: "862", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Muntasir' / H. Kennedy; caliph 247–248 AH)" }
 relations:
+  - { type: participated_in, target: event/capture-of-farurriyah-862, note: "the event record's sides field lists this participant (event/capture-of-farurriyah-862)", sources: [source/tarikh-al-tabari] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mutawakkil, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: died_in, target: place/samarra, note: "Proclaimed at al-Ja'fari in the Samarra period and died in 248.", sources: [source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab], confidence: medium }

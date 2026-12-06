@@ -24,6 +24,7 @@ provenance:
   model: "unknown"
 died: { edtf: "1194", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica" }
 relations:
+  - { type: participated_in, target: event/caliph-army-tughril-586, note: "the event record's sides field names this commander (event/caliph-army-tughril-586)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruler_of, target: place/hamadhan, sources: [source/kamil-ibn-al-athir], confidence: low, note: "ar: 'السلطان طغرل بن أرسلان بن طغرل بن محمد بن ملكشاه بن ألب أرسلان السلجوقي، آخر سلاطين السلاجقة بالعراق والج" }
 sources: [source/kamil-ibn-al-athir, source/wikidata-tughril-iii]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

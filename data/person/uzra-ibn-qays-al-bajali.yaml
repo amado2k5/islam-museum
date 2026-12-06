@@ -19,6 +19,7 @@ provenance:
   run: lib-futuh-buldan-batch-41
 died: { edtf: "656~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: ~685, Tarikh al-Tabari; Waq'at Siffin" }
 relations:
+  - { type: participated_in, target: event/conquest-of-hulwan, note: "the event record's sides field names this commander (event/conquest-of-hulwan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: place/qarmasin, sources: [source/wikidata], confidence: low, note: "ar: 'عزرة بن قيس بن غزية البجلي؛ عند البلاذري خلفه جرير بن عبد الله على حلوان حين مضى نحو الدينور وفتح قرماسين" }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

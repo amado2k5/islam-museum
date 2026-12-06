@@ -21,6 +21,8 @@ wings: [place]
 regions: [andalus-europe]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
+  - { type: participated_in, target: event/capture-of-lisbon-1094, note: "the event record's sides field lists this participant (event/capture-of-lisbon-1094)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/capture-of-aceca-1130, note: "the event record's sides field lists this participant (event/capture-of-aceca-1130)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-montiel-1143, note: "the event record's sides field lists this participant (event/battle-of-montiel-1143)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-monteagudo-1190, note: "the event record's sides field lists this participant (event/battle-of-monteagudo-1190)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-guadalquivir-1138, note: "the event record's sides field lists this participant (event/battle-of-guadalquivir-1138)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

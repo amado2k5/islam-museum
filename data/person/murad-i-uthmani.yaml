@@ -18,6 +18,7 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/conquest-of-edirne-763, note: "the event record's sides field names this commander (event/conquest-of-edirne-763)", sources: [source/encyclopaedia-of-islam-2, source/dawlat-uthmaniyya-salabi, source/freely-ottoman-architecture-2011] }
   - { type: participated_in, target: event/battle-kosovo-791, note: "the event record's sides field names this commander (event/battle-kosovo-791)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: child_of, target: person/urkhan-ibn-uthman, sources: [source/dawlat-uthmaniyya-salabi] }
 

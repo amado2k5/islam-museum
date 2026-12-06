@@ -19,6 +19,9 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/conquest-neuhausl-1074, note: "the event record's sides field lists this participant (event/conquest-neuhausl-1074)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/cinar-incident-1656, note: "the event record's sides field lists this participant (event/cinar-incident-1656)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-muscat-1649, note: "the event record's sides field lists this participant (event/capture-of-muscat-1649)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/bakhtrioni-uprising-1659, note: "the event record's sides field lists this participant (event/bakhtrioni-uprising-1659)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/austro-turkish-war-1663, note: "the event record's sides field lists this participant (event/austro-turkish-war-1663)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }

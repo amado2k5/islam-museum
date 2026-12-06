@@ -71,6 +71,13 @@ status:
   completeness: 1
   generated_by: Claude Sonnet 5.5; facts (label, dates, capitals, predecessors) read from the local Wikidata CC0 subset; no prose yet, needs a cited narrative from a history book
 relations:
+  - { type: participated_in, target: event/charge-at-kaukab-1918, note: "the event record's sides field lists this participant (event/charge-at-kaukab-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/capture-of-tabriz-1514, note: "the event record's sides field lists this participant (event/capture-of-tabriz-1514)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/capture-of-muscat-1581, note: "the event record's sides field lists this participant (event/capture-of-muscat-1581)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/capture-of-giurgiu-1771, note: "the event record's sides field lists this participant (event/capture-of-giurgiu-1771)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/capture-of-erzincan-1918, note: "the event record's sides field lists this participant (event/capture-of-erzincan-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/capture-of-aleppo-1516, note: "the event record's sides field lists this participant (event/capture-of-aleppo-1516)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/bosnian-battle-of-kosovo-1831, note: "the event record's sides field lists this participant (event/bosnian-battle-of-kosovo-1831)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battles-of-ramadi-1917, note: "the event record's sides field lists this participant (event/battles-of-ramadi-1917)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-zvornik-1464, note: "the event record's sides field lists this participant (event/battle-of-zvornik-1464)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-yeghevard-1735, note: "the event record's sides field lists this participant (event/battle-of-yeghevard-1735)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

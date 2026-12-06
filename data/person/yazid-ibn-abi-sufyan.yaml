@@ -27,6 +27,8 @@ regions:
 - arabia
 - levant-iraq
 relations:
+  - { type: participated_in, target: event/conquest-of-damascus, note: "the event record's sides field lists this participant (event/conquest-of-damascus)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-busra, note: "the event record's sides field lists this participant (event/conquest-of-busra)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/mobilisation-for-syria, sources: [source/futuh-buldan-maarif-1407] }
   - { type: member_of, target: group/sahaba, sources: [source/futuh-buldan-maarif-1407]}
   - { type: died_in, target: place/amwas, sources: [source/futuh-buldan-maarif-1407] }

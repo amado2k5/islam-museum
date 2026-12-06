@@ -50,6 +50,10 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
 relations:
+  - { type: participated_in, target: event/capture-of-tabriz-1635, note: "the event record's sides field lists this participant (event/capture-of-tabriz-1635)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-julfar-1633, note: "the event record's sides field lists this participant (event/capture-of-julfar-1633)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/capture-of-baghdad-1638, note: "the event record's sides field lists this participant (event/capture-of-baghdad-1638)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-baghdad-1624, note: "the event record's sides field lists this participant (event/capture-of-baghdad-1624)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-anjar-1623, note: "the event record's sides field lists this participant (event/battle-of-anjar-1623)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-aghaiani-1625, note: "the event record's sides field lists this participant (event/battle-of-aghaiani-1625)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/abaza-rebellions-1624, note: "the event record's sides field lists this participant (event/abaza-rebellions-1624)", sources: [source/tarikh-islam-hasan-ibrahim] }

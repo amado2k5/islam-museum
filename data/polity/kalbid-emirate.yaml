@@ -30,6 +30,8 @@ end:
   precision: year
   status: tradition
   derived: true
+relations:
+  - { type: participated_in, target: event/capture-of-messina-1038, note: "the event record's sides field lists this participant (event/capture-of-messina-1038)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/tarikh-ibn-khaldun-ibar, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q919971

@@ -27,6 +27,9 @@ story_roles:
 faith:
   - { value: christian, basis: documented, note: "Byzantine emperor and defender of Chalcedonian Orthodoxy.", sources: [source/kaegi-2003] }
 relations:
+  - { type: participated_in, target: event/conquest-of-hims, note: "the event record's sides field lists this participant (event/conquest-of-hims)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-damascus, note: "the event record's sides field lists this participant (event/conquest-of-damascus)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-busra, note: "the event record's sides field lists this participant (event/conquest-of-busra)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-marj-al-suffar, note: "the event record's sides field lists this participant (event/battle-of-marj-al-suffar)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-heliopolis-640, note: "the event record's sides field lists this participant (event/battle-of-heliopolis-640)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-fahl-13, note: "the event record's sides field lists this participant (event/battle-of-fahl-13)", sources: [source/futuh-buldan-maarif-1407] }

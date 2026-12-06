@@ -36,6 +36,7 @@ died:
   note: "At Göynük (in modern Bolu province), where his tomb still stands; no place entity exists for Göynük, so no died_in or buried_in edge is written. The TDV encyclopedia gives the end of Rabi II 863 (February 1459), noting that his tomb inscription carries the same date; the day, 16 February, follows the Wikipedia articles and Wikidata."
   sources: [source/tdv-aksemseddin, source/wikipedia-aq-shams-al-din-en, source/wikipedia-aq-shams-al-din-tr, source/wikidata-aq-shams-al-din]
 relations:
+  - { type: participated_in, target: event/conquest-constantinople-857, note: "the event record's sides field names this commander (event/conquest-constantinople-857)", sources: [source/shadharat-dhahab, source/dawlat-uthmaniyya-salabi, source/stoddard-arslan-hadir-1923, source/assabile-tareq-al-suwaidan, source/silsila-sahiha-maarif-v1, source/encyclopaedia-of-islam-2] }
   - { type: born_in, target: place/damascus, sources: [source/tdv-aksemseddin, source/wikipedia-aq-shams-al-din-en, source/wikipedia-aq-shams-al-din-tr, source/wikidata-aq-shams-al-din] }
   - { type: student_of, target: person/haci-bayram-veli, sources: [source/tdv-aksemseddin, source/wikipedia-aq-shams-al-din-tr, source/wikipedia-aq-shams-al-din-ur, source/wikipedia-aq-shams-al-din-en] }
   - { type: member_of, target: group/bayramiyya, sources: [source/tdv-aksemseddin, source/wikipedia-aq-shams-al-din-en] }

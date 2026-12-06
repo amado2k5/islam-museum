@@ -22,6 +22,7 @@ sources: [source/futuh-buldan-maarif-1407, source/sallabi-ali-vol2, source/al-aa
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "657", hijri: "0037", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 73: 000 - 37 AH = 000 - 657 CE; killed at Siffin. {cite:al-aalam vol. 4 p. 73}", sources: [source/al-aalam] }
 relations:
+  - { type: participated_in, target: event/conquest-of-isbahan, note: "the event record's sides field names this commander (event/conquest-of-isbahan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/al-yahudiyya, note: "From text: أهل بلده فوفى وأخذ اليهودية و", sources: [source/futuh-buldan-maarif-1407], confidence: low }
   - {confidence: medium, note: Killed commanding Ali's right wing at Siffin on the second day., sources: [source/sallabi-ali-vol2], target: place/siffin, type: traveled_to}
   - {role: قائد الميمنة في اليوم الثاني، استُشهد, sources: [source/sallabi-ali-vol2], target: event/battle-of-siffin, type: participated_in}
