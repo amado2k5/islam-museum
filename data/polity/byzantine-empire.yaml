@@ -15,6 +15,7 @@ themes: [wars-and-campaigns]
 periods: [period/pre-islamic-arabia]
 regions: [levant-iraq, egypt-nile]
 relations:
+  - { type: participated_in, target: event/battle-of-kom-sharik, note: "the event record's sides field lists this participant (event/battle-of-kom-sharik)", sources: [source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/battle-of-al-kiryawn, note: "the event record's sides field lists this participant (event/battle-of-al-kiryawn)", sources: [source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/abyssinian-occupation-of-yemen, note: "the event record's sides field lists this participant (event/abyssinian-occupation-of-yemen)", sources: [source/mubarakpuri-raheeq, source/tafhim-al-quran] }
 sources: [source/mubarakpuri-raheeq, source/tafhim-al-quran]

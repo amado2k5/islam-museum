@@ -41,6 +41,9 @@ end:
 capitals:
 - place: place/granada
 relations:
+- { type: participated_in, target: event/battle-of-hellin-1448, note: "the event record's sides field lists this participant (event/battle-of-hellin-1448)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-guadix-1362, note: "the event record's sides field lists this participant (event/battle-of-guadix-1362)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/battle-of-guadalhorce-1326, note: "the event record's sides field lists this participant (event/battle-of-guadalhorce-1326)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-castril-1438, note: "the event record's sides field lists this participant (event/battle-of-castril-1438)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-arjona, note: "the event record's sides field lists this participant (event/battle-of-arjona)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: successor_of

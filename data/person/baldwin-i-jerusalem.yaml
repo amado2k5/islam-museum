@@ -25,6 +25,7 @@ died:
   derived: true
   note: "مات عليلاً عائداً من مسيره نحو مصر سنة 511 ودفن ببيت المقدس {cite:shadharat-dhahab p. 510}؛ التحويل مشتق."
 relations:
+  - { type: participated_in, target: event/battle-of-jaffa-1102, note: "the event record's sides field lists this participant (event/battle-of-jaffa-1102)", sources: [source/kamil-ibn-al-athir] }
   - { type: lived_in, target: place/jerusalem, confidence: low, note: "Associated with القدس per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research

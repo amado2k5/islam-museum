@@ -43,6 +43,8 @@ end:
 external_ids:
   wikidata: Q205718
 relations:
+  - { type: participated_in, target: event/battle-of-kairouan-1053, note: "the event record's sides field lists this participant (event/battle-of-kairouan-1053)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-haydaran-1052, note: "the event record's sides field lists this participant (event/battle-of-haydaran-1052)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-dranginai-1040, note: "the event record's sides field lists this participant (event/battle-of-dranginai-1040)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-arjona-1041, note: "the event record's sides field lists this participant (event/battle-of-arjona-1041)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-al-musalla, note: "the event record's sides field lists this participant (event/battle-of-al-musalla)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

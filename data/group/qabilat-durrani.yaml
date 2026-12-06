@@ -20,6 +20,8 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
+relations:
+  - { type: participated_in, target: event/battle-of-herat-1729, note: "the event record's sides field lists this participant (event/battle-of-herat-1729)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 sources: [source/al-aalam, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q1433670

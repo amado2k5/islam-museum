@@ -19,6 +19,7 @@ summary:
 wings: [people]
 periods: [period/abbasid-early]
 relations:
+  - { type: participated_in, target: event/battle-of-hamadan-843, note: "the event record's sides field lists this participant (event/battle-of-hamadan-843)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mutasim, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: born_in, target: place/mecca, note: "Wikidata Q5806 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }

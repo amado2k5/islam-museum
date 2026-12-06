@@ -12,6 +12,7 @@ summary:
   id: "Sebuah negara bekas di Afrika Barat."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-guemoukoura-1872, note: "the event record's sides field lists this participant (event/battle-of-guemoukoura-1872)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-cayawal-1862, note: "the event record's sides field lists this participant (event/battle-of-cayawal-1862)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q536476" }

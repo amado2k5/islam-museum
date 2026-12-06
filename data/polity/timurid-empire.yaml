@@ -41,6 +41,7 @@ end:
 external_ids:
   wikidata: Q484195
 relations:
+  - { type: participated_in, target: event/battle-of-khankala-1395, note: "the event record's sides field lists this participant (event/battle-of-khankala-1395)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ercis-1395, note: "the event record's sides field lists this participant (event/battle-of-ercis-1395)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-chapakchur-1387, note: "the event record's sides field lists this participant (event/battle-of-chapakchur-1387)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-alinja-1399, note: "the event record's sides field lists this participant (event/battle-of-alinja-1399)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

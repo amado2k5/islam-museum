@@ -18,6 +18,7 @@ regions: [levant-iraq]
 born: { edtf: "0642", hijri: "0021", calendar: julian, precision: year, note: "From Wikidata Q11926382 (P569, a statement with a reference: P854=https://web.archive.org/web/20181013174625/http://mzarat.net/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A8%D9%86-%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1_1250.htm), item revision 2438940085, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died: { edtf: "691", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q11926382 (P570, a statement without a reference), item revision 2438940085, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/battle-of-khazir, note: "the event record's sides field names this commander (event/battle-of-khazir)", sources: [source/bakr-umayyad-state-1134715, source/khudari-umayyad-state, source/akhbar-tiwal-amir] }
   - { type: born_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/dayr-al-jathaliq, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: lived_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
