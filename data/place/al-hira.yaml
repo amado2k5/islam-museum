@@ -14,6 +14,7 @@ wings: [place]
 periods: [period/pre-islamic-arabia]
 regions: [levant-iraq]
 relations:
+  - { type: capital_of, target: polity/lakhmid-kingdom, note: "the polity record's capitals field gives this place (polity/lakhmid-kingdom)", sources: [source/mubarakpuri-raheeq, source/muhadarat-tarikh-al-umam-al-islamiyya] }
   - { type: site_of, target: event/conquest-of-al-hira, sources: [source/futuh-buldan-maarif-1407] }
 coordinates: [31.89, 44.5]
 coordinate_precision: site

@@ -17,6 +17,8 @@ coordinates: [24.4686, 39.6142]
 historical_names:
   - { name: Yathrib, lang: ar-Latn, until: { edtf: "0622" } }
 external_ids: { wikidata: Q35484, pleiades: "814688", geonames: "109223", idai: "2043268" }
+relations:
+  - { type: capital_of, target: polity/rashidun-caliphate, note: "the polity record's capitals field gives this place (polity/rashidun-caliphate)", sources: [source/wikidata] }
 sources: [source/bakr-umayyad-state-1134715, source/samhudi-wafa-al-wafa, source/sahih-al-bukhari, source/wikidata, source/idai-gazetteer, source/encyclopaedia-of-islam-2, source/islamenc]
 education:
   did_you_know:

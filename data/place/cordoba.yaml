@@ -46,6 +46,8 @@ external_ids:
   wikidata: Q25528561
   nomisma: cordoba
   idai: '2361201'
+relations:
+  - { type: capital_of, target: polity/hammudid-caliphate, note: "the polity record's capitals field gives this place (polity/hammudid-caliphate)", sources: [source/bayan-mughrib-idhari, source/encyclopaedia-of-islam-2] }
 sources:
 - source/nafh-tib-maqqari
 - source/geonames-gazetteer
