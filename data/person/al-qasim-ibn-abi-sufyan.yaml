@@ -1,0 +1,10 @@
+id: person/al-qasim-ibn-abi-sufyan
+class: person
+label: { ar: "القاسم بن أبي سفيان" }
+summary:
+  ar: "القاسم بن أبي سفيان، واسم أبيه محمد بن حميد المَعْمَري، يكنى أبا محمد. روى عن عبد الرحمن بن حبيب بن أبي حبيب، وروى عنه قتيبة بن سعيد ومحمد بن أبي عتاب الأعين، وذكره المؤلف في كتاب التاريخ."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-8" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/abd-al-rahman-ibn-habib-ibn-abi-habib, note: "شاهد المصدر: حدث عن عبد الرحمن بن حبيب بن أبي حبيب — reader page 991", sources: [source/mutanif-khatib-shamela-1603] }

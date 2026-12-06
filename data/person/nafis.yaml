@@ -1,0 +1,10 @@
+id: person/nafis
+class: person
+label: { ar: "نَفِيْس" }
+summary:
+  ar: "نَفِيْس، ولقبه أبو الرضا، كان خادماً خصىً، وروى عن محمد بن مصعب القرقساني."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-8" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/muhammad-ibn-masab-al-qarqasani, note: "شاهد المصدر: حدث عن محمد بن مُصعب القَرْقَسَانِي — reader page 1004", sources: [source/mutanif-khatib-shamela-1603] }

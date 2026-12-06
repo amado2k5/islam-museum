@@ -1,0 +1,13 @@
+id: person/hammad-ibn-muhammad-ibn-abd-allah-ibn-mujib-ibn-harimi-ibn-a
+class: person
+label: { ar: "حماد بن محمد بن عبد الله بن مجيب بن حرمي بن أيوب" }
+summary:
+  ar: "كان حماد بن محمد من أهل الكوفة وسكن بغداد وحدث بها. روى عن مقاتل بن سليمان وفرج بن فضالة وأيوب بن عتبة وسوار بن مصعب، وروى عنه عباس الدوري وأبو بكر بن أبي الدنيا."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-8" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: سكن بغداد وحدث بها — reader page 987", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/muqatil-ibn-sulayman, note: "شاهد المصدر: وحدث بها عن مُقَاتِل بن سُلَيمان — reader page 987", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/farj-ibn-fadalh, note: "شاهد المصدر: وفَرج بن فَضَالة — reader page 987", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/ayyub-ibn-tbah, note: "شاهد المصدر: وأيوب بن عُتْبة — reader page 987", sources: [source/mutanif-khatib-shamela-1603] }

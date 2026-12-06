@@ -1,0 +1,11 @@
+id: person/ali-ibn-hassan-al-marbadi
+class: person
+label: { ar: "علي بن حسان المربدي" }
+summary:
+  ar: "روى علي بن حسان عن عبد الرحمن بن مهدي، وحدث في البصرة سنة خمسين ومائتين."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-8" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/basra, note: "شاهد المصدر: بالبصرة سنة خمسين ومائتين — reader page 989", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/abd-al-rahman-ibn-mahdi, note: "شاهد المصدر: حدث عن عبد الرحمن بن مَهْدِي — reader page 989", sources: [source/mutanif-khatib-shamela-1603] }
