@@ -1,0 +1,10 @@
+id: person/abu-muhammad-al-askari
+class: person
+label: { ar: "أبو محمد العسكري" }
+summary:
+  ar: "يُعدّ أبو محمد العسكري أحد الأئمة الاثني عشر على اعتقاد الإمامية، وهو والد المنتظر صاحب السرداب. وُلد في سنة إحدى وثلاثين أو اثنتين وثلاثين ومائتين، وتوفي في ربيع الأول أو جمادى الأولى سنة ستين ومائتين، ودفن بجانب قبر أبيه في سر من رأى، نسبةً لإقامتها."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-16" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/sar-ma-ra, note: "شاهد المصدر: وتوفي يوم الجمعة، وقيل يوم الأربعاء لثماني ليال خلون من شهر ربيع الأول، وقيل جمادى الأولى سنة ستين ومائتين بسر من رأى — vol. 2 p. 94", sources: [source/wafayat-ihsan-abbas] }

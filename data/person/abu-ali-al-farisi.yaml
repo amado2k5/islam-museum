@@ -1,4 +1,5 @@
 id: person/abu-ali-al-farisi
+aliases: [person/abu-ali-al-farsi]
 class: person
 tags: [qiraat-browser, qiraat-people, qiraat-readers, qiraat-readings, arabiyya-browser, arabiyya-scholars]
 label: { ar: "أبو علي الفارسي النحوي", en: "Abu Ali al-Farisi", fr: "Abu Ali al-Farisi", es: "Abu Ali al-Farisi", ur: "ابو علی الفارسی" }
@@ -24,6 +25,10 @@ sources: [source/shadharat-dhahab, source/wikidata, source/wafayat-ayan]
 external_ids: { wikidata: "Q12178297", viaf: "90052628" }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: authored, target: work/al-uaml-al-maih-b244439a84fa, note: "شاهد المصدر: وكتاب العوامل المائة — vol. 2 p. 81", sources: [source/wafayat-ihsan-abbas] }
+  - { type: authored, target: work/al-maqsur-walammadud-bc9de2a12f98, note: "شاهد المصدر: وكتاب المقصور والممدود — vol. 2 p. 81", sources: [source/wafayat-ihsan-abbas] }
+  - { type: lived_in, target: place/aleppo, note: "شاهد المصدر: دار البلاد وأقام بحلب عند سيف الدولة بن حمدان — vol. 2 p. 80", sources: [source/wafayat-ihsan-abbas] }
+  - { type: born_in, target: place/fasa, note: "شاهد المصدر: ولد بمدينة فسا — vol. 2 p. 80", sources: [source/wafayat-ihsan-abbas] }
   - { type: authored, target: work/al-hujja-lil-qurra-al-saba, note: "the work record's authors field names this record", sources: [source/al-aalam, source/itqan-suyuti] }
   - { type: lived_in, target: place/humdan, note: "From text: أقام بحلب عند سيف الدولة بن حمدان مد", sources: [source/shadharat-dhahab] }
   - { type: traveled_to, target: place/fars, note: "From text: انتقل إلى بلاد فارس وحظي عند عضد الدولة ", sources: [source/shadharat-dhahab] }
