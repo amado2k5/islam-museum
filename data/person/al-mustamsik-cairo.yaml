@@ -17,6 +17,7 @@ story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1497", calendar: julian, precision: year }, end: { edtf: "1517", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1516", calendar: julian, precision: year }, end: { edtf: "1517", calendar: julian, precision: year }, status: historical, sources: [source/suluk-maqrizi] }
 relations:
+  - { type: participated_in, target: event/siege-of-durazzo-1501, note: "the event record's sides field lists this participant (event/siege-of-durazzo-1501)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-baku-1501, note: "the event record's sides field lists this participant (event/siege-of-baku-1501)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/marj-dabiq-922, note: "the event record's sides field lists this participant (event/marj-dabiq-922)", sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab] }
   - { type: participated_in, target: event/fall-of-navarino-1501, note: "the event record's sides field lists this participant (event/fall-of-navarino-1501)", sources: [source/tarikh-islam-hasan-ibrahim] }

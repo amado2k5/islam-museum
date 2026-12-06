@@ -41,6 +41,8 @@ periods:
 regions:
 - anatolia-balkans
 relations:
+- { type: participated_in, target: event/siege-of-giurgiu-1771, note: "the event record's sides field lists this participant (event/siege-of-giurgiu-1771)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-daria-1765, note: "the event record's sides field lists this participant (event/siege-of-daria-1765)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-atskuri-1770, note: "the event record's sides field lists this participant (event/siege-of-atskuri-1770)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/forana-revolt, note: "the event record's sides field lists this participant (event/forana-revolt)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }

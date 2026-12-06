@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-constantinople-1422, note: "the event record's sides field names this commander (event/siege-of-constantinople-1422)", sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2] }
   - { type: child_of, target: person/muhammad-i-jalabi, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: related_to, target: person/mustafa-ibn-bayezid, role: "قضى على تمرد عمه", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-varna-848, role: "القائد الغالب", sources: [source/dawlat-uthmaniyya-salabi] }

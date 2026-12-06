@@ -25,4 +25,5 @@ status:
 
 died: { edtf: "240~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/siege-of-hadra, note: "the event record's sides field lists this participant (event/siege-of-hadra)", sources: [source/muruj-al-dhahab] }
   - { type: ruler_of, target: place/hadra, note: "From text: ملك ديار الحضر بعد ملوك السري", sources: [source/muruj-al-dhahab], confidence: low }

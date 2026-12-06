@@ -21,6 +21,7 @@ provenance:
 born: { edtf: "1096", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi)" }
 died: { edtf: "1160", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi)" }
 relations:
+  - { type: participated_in, target: event/siege-of-edessa-1144, note: "the event record's sides field lists this participant (event/siege-of-edessa-1144)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/siege-of-baghdad-1157, note: "the event record's sides field lists this participant (event/siege-of-baghdad-1157)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/siege-of-baalbek-1139, note: "the event record's sides field lists this participant (event/siege-of-baalbek-1139)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-aleppo-1138, note: "the event record's sides field lists this participant (event/siege-of-aleppo-1138)", sources: [source/tarikh-islam-hasan-ibrahim] }

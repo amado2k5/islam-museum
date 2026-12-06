@@ -24,6 +24,7 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1388", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 died: { edtf: "1451", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 relations:
+  - { type: participated_in, target: event/siege-of-hexamilion-wall-1446, note: "the event record's sides field lists this participant (event/siege-of-hexamilion-wall-1446)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/janissary-mutiny-edirne-850, note: "the event record's sides field lists this participant (event/janissary-mutiny-edirne-850)", sources: [source/encyclopaedia-of-islam-2, source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/bucuktepe-rebellion-1446, note: "the event record's sides field lists this participant (event/bucuktepe-rebellion-1446)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }

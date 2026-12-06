@@ -19,6 +19,10 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-gyor-1594, note: "the event record's sides field lists this participant (event/siege-of-gyor-1594)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-esztergom-1595, note: "the event record's sides field lists this participant (event/siege-of-esztergom-1595)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-daman-1581, note: "the event record's sides field lists this participant (event/siege-of-daman-1581)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-bihac-1592, note: "the event record's sides field lists this participant (event/siege-of-bihac-1592)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/shahoglu-revolt-1578, note: "the event record's sides field lists this participant (event/shahoglu-revolt-1578)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/celali-revolts, note: "the event record's sides field lists this participant (event/celali-revolts)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/capture-of-tbilisi-1578, note: "the event record's sides field lists this participant (event/capture-of-tbilisi-1578)", sources: [source/tarikh-islam-hasan-ibrahim] }

@@ -28,6 +28,10 @@ start:
   status: debated
   note: قيام جنكزخان واجتماع المغل عليه؛ سنة تقريبية.
 relations:
+- { type: participated_in, target: event/siege-of-jand-1221, note: "the event record's sides field lists this participant (event/siege-of-jand-1221)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/siege-of-gurganj-1220, note: "the event record's sides field lists this participant (event/siege-of-gurganj-1220)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
+- { type: participated_in, target: event/siege-of-ghazni-1222, note: "the event record's sides field lists this participant (event/siege-of-ghazni-1222)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/siege-of-erzurum-1243, note: "the event record's sides field lists this participant (event/siege-of-erzurum-1243)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/siege-of-bamyan-1221, note: "the event record's sides field lists this participant (event/siege-of-bamyan-1221)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/sack-of-erbil-1236, note: "the event record's sides field lists this participant (event/sack-of-erbil-1236)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/mongol-invasion-of-khwarazm, note: "the event record's sides field lists this participant (event/mongol-invasion-of-khwarazm)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }

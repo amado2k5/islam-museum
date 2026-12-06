@@ -58,6 +58,7 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/futuh-buldan-maarif-1407, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/farghani-elements-astronomy, source/tarikh-khalifa-umari-1985, source/tdv-bagdat-duri, source/lestrange-baghdad-1900, source/baladhuri-hitti-1916, source/commons-round-city-lestrange, source/nomisma, source/wikidata]
 relations:
+  - { type: participated_in, target: event/siege-of-carmona-763, note: "the event record's sides field lists this participant (event/siege-of-carmona-763)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/nafs-al-zakiyya-revolt, note: "the event record's sides field lists this participant (event/nafs-al-zakiyya-revolt)", sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab] }
   - { type: participated_in, target: event/musafir-revolt-armenia, note: "the event record's sides field names this commander (event/musafir-revolt-armenia)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/hisham-taghlibi-sind, note: "the event record's sides field names this commander (event/hisham-taghlibi-sind)", sources: [source/futuh-buldan-maarif-1407] }

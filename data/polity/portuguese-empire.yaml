@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kekaisaran global yang berbasis di Portugal (1415–1999)."
 wings: []
 relations:
+  - { type: participated_in, target: event/siege-of-goa-1517, note: "the event record's sides field lists this participant (event/siege-of-goa-1517)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/portuguese-ottoman-war-1509, note: "the event record's sides field lists this participant (event/portuguese-ottoman-war-1509)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/ottoman-portuguese-wars, note: "the event record's sides field lists this participant (event/ottoman-portuguese-wars)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/mughal-portuguese-war-1692, note: "the event record's sides field lists this participant (event/mughal-portuguese-war-1692)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

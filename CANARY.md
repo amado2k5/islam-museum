@@ -525,6 +525,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
+- 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
 - Four more Arabic pages for figures whose records carried the facts but had no page: عبد العزيز محمد عيسى، محمد ملا فائق شارەزووری، مامۆستا صباح کفری، علي العماري. From each record's cited sources, no new fact; translations remain debt.
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
 - 8 new thin records from Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir), every sentence cited to its page; duplicate records the miner drafted (al-Amin, al-Mahdi) were merged into the richer record as aliases and their prose appended.

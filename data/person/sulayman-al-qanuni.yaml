@@ -19,6 +19,18 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-guns-1532, note: "the event record's sides field lists this participant (event/siege-of-guns-1532)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-esztergom-1543, note: "the event record's sides field lists this participant (event/siege-of-esztergom-1543)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-eger-1552, note: "the event record's sides field lists this participant (event/siege-of-eger-1552)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-dregely-1544, note: "the event record's sides field lists this participant (event/siege-of-dregely-1544)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-coron, note: "the event record's sides field lists this participant (event/siege-of-coron)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-corfu-1537, note: "the event record's sides field lists this participant (event/siege-of-corfu-1537)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-castelnuovo-1539, note: "the event record's sides field lists this participant (event/siege-of-castelnuovo-1539)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-campar-1543, note: "the event record's sides field lists this participant (event/siege-of-campar-1543)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-buda-1540, note: "the event record's sides field lists this participant (event/siege-of-buda-1540)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-buda-1530, note: "the event record's sides field lists this participant (event/siege-of-buda-1530)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-buda-1529, note: "the event record's sides field lists this participant (event/siege-of-buda-1529)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-benambre-1527, note: "the event record's sides field lists this participant (event/siege-of-benambre-1527)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-bahrain-1559, note: "the event record's sides field lists this participant (event/siege-of-bahrain-1559)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-agadir-1533, note: "the event record's sides field lists this participant (event/siege-of-agadir-1533)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/lahore-humayun-reoccupies-962, note: "the event record's sides field lists this participant (event/lahore-humayun-reoccupies-962)", sources: [source/encyclopaedia-of-islam-2] }

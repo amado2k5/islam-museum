@@ -79,6 +79,8 @@ status:
   completeness: 1
   generated_by: Devin (SWE-2 High)
 relations:
+- { type: participated_in, target: event/siege-of-damietta-1169, note: "the event record's sides field lists this participant (event/siege-of-damietta-1169)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-bilbeis-1168, note: "the event record's sides field lists this participant (event/siege-of-bilbeis-1168)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-alexandria-1167, note: "the event record's sides field lists this participant (event/siege-of-alexandria-1167)", sources: [source/kamil-ibn-al-athir] }
 - { type: ruled_over, target: polity/fatimid-caliphate, sources: [source/khitat-maqrizi-1998, source/encyclopaedia-of-islam-2] }
 - { type: successor_of, target: person/al-faiz-fatimid, sources: [source/khitat-maqrizi-1998, source/encyclopaedia-of-islam-2] }
