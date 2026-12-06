@@ -47,6 +47,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch47
 relations:
+  - { type: founder_of, target: group/qadiriyya, sources: [source/trimingham-sufi-orders-1998] }
   - { type: lived_in, target: place/gilan, note: "Place association from the person's nisba/name ⁦(الجيلاني)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/assabile-tareq-al-suwaidan], confidence: low }
   - { type: born_in, target: place/gilan, sources: [source/tdv-abdulkadir-i-geylani] }
   - { type: died_in, target: place/baghdad, sources: [source/tdv-abdulkadir-i-geylani] }
