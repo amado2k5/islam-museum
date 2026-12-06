@@ -13,6 +13,7 @@ summary:
   id: "Suatu kelompok masyarakat adat di Mesopotamia."
 wings: []
 relations:
+  - { type: participated_in, target: event/defense-of-jujar-1920, note: "the event record's sides field lists this participant (event/defense-of-jujar-1920)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-lezan, note: "the event record's sides field lists this participant (event/battle-of-lezan)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-dayrabun-1933, note: "the event record's sides field lists this participant (event/battle-of-dayrabun-1933)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-aqra-dagh-1920, note: "the event record's sides field lists this participant (event/battle-of-aqra-dagh-1920)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

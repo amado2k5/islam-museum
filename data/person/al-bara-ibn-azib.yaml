@@ -49,6 +49,7 @@ faith:
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
 died: { edtf: "0691~", hijri: "0072", calendar: julian, precision: year, status: tradition, derived: true, note: "Died in the governorship of Mus'ab ibn al-Zubayr; Ibn Hibban dates it to 72 AH (al-Isaba p. 137); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
+- { type: participated_in, target: event/conquest-of-qazwin, note: "the event record's sides field names this commander (event/conquest-of-qazwin)", sources: [source/futuh-buldan-maarif-1407] }
 - type: lived_in
   target: place/kufa
   note: "From text: settled in Kufa"

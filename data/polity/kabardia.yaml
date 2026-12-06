@@ -12,6 +12,7 @@ summary:
   id: "Negara bersejarah di Kaukasus Utara."
 wings: []
 relations:
+  - { type: participated_in, target: event/crimean-circassian-war-1569, note: "the event record's sides field lists this participant (event/crimean-circassian-war-1569)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kanzhal-1708, note: "the event record's sides field lists this participant (event/battle-of-kanzhal-1708)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/bakhchisarai-war-1525, note: "the event record's sides field lists this participant (event/bakhchisarai-war-1525)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata, source/encyclopaedia-of-islam-2]

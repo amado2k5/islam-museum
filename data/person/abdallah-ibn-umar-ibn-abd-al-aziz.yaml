@@ -12,6 +12,7 @@ summary:
 periods: [period/umayyad]
 died: { edtf: "750", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala)" }
 relations:
+  - { type: participated_in, target: event/dahhak-takes-kufa-127, note: "the event record's sides field names this commander (event/dahhak-takes-kufa-127)", sources: [source/tabari-khayyat-part2] }
   - { type: ruled_over, target: place/basra, note: "Yazid ibn al-Walid's governor over the districts; he dug Nahr Ibn Umar at Basra for its brackish water.", sources: [source/futuh-buldan-maarif-1407], confidence: medium }
   - { type: child_of, target: person/umar-ibn-abd-al-aziz }
 wings: [people]

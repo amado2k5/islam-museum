@@ -15,6 +15,10 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/ottoman-empire, start: { edtf: "1909", calendar: julian, precision: year }, end: { edtf: "1918", calendar: julian, precision: year }, status: historical, sources: [source/sicill-i-osmani] }
 relations:
+  - { type: participated_in, target: event/euphrates-rebellion-1913, note: "the event record's sides field lists this participant (event/euphrates-rebellion-1913)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/defense-of-van-1915, note: "the event record's sides field lists this participant (event/defense-of-van-1915)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/defense-of-azakh-1915, note: "the event record's sides field lists this participant (event/defense-of-azakh-1915)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/defence-of-iwardo-1915, note: "the event record's sides field lists this participant (event/defence-of-iwardo-1915)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/capture-of-trabzon-1918, note: "the event record's sides field lists this participant (event/capture-of-trabzon-1918)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/capture-of-lemnos-1912, note: "the event record's sides field lists this participant (event/capture-of-lemnos-1912)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/capture-of-damascus-1918, note: "the event record's sides field lists this participant (event/capture-of-damascus-1918)", sources: [source/dawlat-uthmaniyya-salabi] }

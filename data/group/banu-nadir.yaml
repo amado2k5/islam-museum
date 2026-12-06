@@ -21,6 +21,7 @@ story_roles:
   - { role: opponent, toward: group/early-muslims, start: { edtf: "0625" }, end: { edtf: "0628" }, status: historical, note: "The tradition accuses their chiefs of plotting against the Prophet's life; after exile at Khaybar the sources credit them with encouraging the confederates.", sources: [source/ibn-ishaq-guillaume, source/watt-1956-medina] }
   - { role: victim, start: { edtf: "0625" }, status: historical, note: "Besieged, then expelled — leaving their palms and much property, carrying away what the camels bore.", sources: [source/ibn-ishaq-guillaume] }
 relations:
+  - { type: participated_in, target: event/expedition-of-banu-al-nadir, note: "the event record's sides field lists this participant (event/expedition-of-banu-al-nadir)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1] }
   - { type: lived_in, target: place/medina, end: { edtf: "0625" } }
   - { type: lived_in, target: place/khaybar, start: { edtf: "0625" } }
   - { type: member_of, target: group/jews-of-khaybar, start: { edtf: "0625" } }

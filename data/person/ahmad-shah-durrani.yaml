@@ -47,5 +47,6 @@ occupations:
     sources: [source/tarikh-islam-hasan-ibrahim, source/encyclopaedia-of-islam-2, source/wikidata]
 
 relations:
+  - { type: participated_in, target: event/durrani-multan-1752, note: "the event record's sides field names this commander (event/durrani-multan-1752)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/ahmad-shah-lahore-1161, note: "the event record's sides field names this commander (event/ahmad-shah-lahore-1161)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/tarikh-islam-hasan-ibrahim, source/encyclopaedia-of-islam-2], confidence: low }

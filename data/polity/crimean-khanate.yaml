@@ -19,6 +19,7 @@ regions:
 external_ids:
   wikidata: Q160440
 relations:
+  - { type: participated_in, target: event/crimean-circassian-war-1569, note: "the event record's sides field lists this participant (event/crimean-circassian-war-1569)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-zynkow-1683, note: "the event record's sides field lists this participant (event/battle-of-zynkow-1683)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ust-labinsk-1761, note: "the event record's sides field lists this participant (event/battle-of-ust-labinsk-1761)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-orynin-1618, note: "the event record's sides field lists this participant (event/battle-of-orynin-1618)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

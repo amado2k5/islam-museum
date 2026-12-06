@@ -41,6 +41,7 @@ end:
 capitals:
 - place: place/damascus
 relations:
+- { type: participated_in, target: event/day-of-thirst-724, note: "the event record's sides field lists this participant (event/day-of-thirst-724)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - { type: participated_in, target: event/battle-of-volga-river-737, note: "the event record's sides field lists this participant (event/battle-of-volga-river-737)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-vardanakert-702, note: "the event record's sides field lists this participant (event/battle-of-vardanakert-702)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - { type: participated_in, target: event/battle-of-the-nobles-740, note: "the event record's sides field lists this participant (event/battle-of-the-nobles-740)", sources: [source/tarikh-ibn-khaldun-ibar, source/futuh-misr-amir-1999, source/wikidata] }

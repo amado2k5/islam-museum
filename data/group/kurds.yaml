@@ -18,6 +18,7 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-muruj-dhahab-batch-12
 relations:
+  - { type: participated_in, target: event/defense-of-jujar-1920, note: "the event record's sides field lists this participant (event/defense-of-jujar-1920)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-oramar-1917, note: "the event record's sides field lists this participant (event/battle-of-oramar-1917)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-miandoab-1921, note: "the event record's sides field lists this participant (event/battle-of-miandoab-1921)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-chamba, note: "the event record's sides field lists this participant (event/battle-of-chamba)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

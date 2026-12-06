@@ -37,6 +37,7 @@ occupations:
     note: "merge-map link from role 'general', Job Browser linking wave"
     sources: [source/shadharat-dhahab]
 relations:
+  - { type: participated_in, target: event/damascus-ismaili-massacre-523, note: "the event record's sides field names this commander (event/damascus-ismaili-massacre-523)", sources: [source/shadharat-dhahab] }
   - { type: ruler_of, target: polity/burid-dynasty, sources: [source/shadharat-dhahab] }
   - { type: ruler_of, target: place/damascus, sources: [source/shadharat-dhahab] }
 provenance:

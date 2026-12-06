@@ -35,6 +35,7 @@ faith:
 born: { edtf: "600~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Mughira b. Shu'ba' / Henri Lammens; d. 50 AH) Agrees with Wikidata Q1050575 (P569, a statement without a reference), item revision 2536405558, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "670", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Mughira b. Shu'ba' / Henri Lammens; d. 50 AH) Agrees with Wikidata Q1050575 (P570, a statement without a reference), item revision 2536405558, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/conquest-of-maysan, note: "the event record's sides field names this commander (event/conquest-of-maysan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-hamadhan, note: "the event record's sides field names this commander (event/conquest-of-hamadhan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruler_of, target: place/al-sarir, note: "From text: ملك على سريره فلما لكزوه قال إنا لا نف", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/muruj-al-dhahab, source/sahih-muslim] }
   - { type: member_of, target: group/thaqif }

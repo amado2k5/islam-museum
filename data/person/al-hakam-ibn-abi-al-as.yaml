@@ -27,6 +27,7 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 born: { edtf: "569~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isabah); al-Zirikli (al-A'lam 2/266)" }
 relations:
+  - { type: participated_in, target: event/conquest-of-tawwaj, note: "the event record's sides field names this commander (event/conquest-of-tawwaj)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-rayshahr, note: "the event record's sides field names this commander (event/battle-of-rayshahr)", sources: [source/futuh-buldan-maarif-1407] }
   - {type: lived_in, target: place/taif, note: 'Place association from the person''s nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.', sources: [source/futuh-buldan-maarif-1407, source/ibn-sad-tabaqat-bewley], confidence: low}
   - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Umayya of Quraysh in Mecca., sources: [source/ibn-sad-tabaqat-bewley]}

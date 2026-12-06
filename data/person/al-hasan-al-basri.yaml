@@ -21,6 +21,7 @@ periods: [period/rashidun, period/umayyad]
 born: { edtf: "0642", calendar: gregorian, precision: year, note: "From Wikidata Q293500 (P569, a statement with a reference: P248=Q1165538, P248=Q1340194, P248=Q36578, P248=Q237227, P248=Q1139550), item revision 2567332291, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { hijri: "0110", edtf: "0728~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات بالبصرة سنة عشر ومائة وهو ابن ثمان وثمانين سنة ⁦(PDF ص46)⁩. الملخص أعلاه يقول ابن تسع وثمانين؛ الاختلاف في العمر مسجل.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 relations:
+  - { type: participated_in, target: event/conquest-of-maysan, note: "the event record's sides field lists this participant (event/conquest-of-maysan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: member_of, target: group/tabiun, note: "شاهد المصدر: كان من سادات التابعين وكبرائهم — vol. 2 p. 69", sources: [source/wafayat-ihsan-abbas] }
   - { type: died_in, target: place/basra, note: "From text: died at Basra", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: participated_in, target: event/raid-of-ibn-abi-hadrad-on-batn-idam, role: "راوي خبر موت محلّم ولفظ الأرض له ⁦(مرسلاً)⁩", sources: [source/ibn-hisham-saqqa] }

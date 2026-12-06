@@ -28,6 +28,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "من العشرة المبشرين عند أهل السنة؛ يسجَّل في الإطار السني للمتحف." }
 relations:
+  - { type: participated_in, target: event/conquest-of-mecca, note: "the event record's sides field names this commander (event/conquest-of-mecca)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/zad-al-maad, source/ibn-hisham-saqqa, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/sira-nabawiyya-sallabi, source/encyclopaedia-of-islam-2] }
   - { type: child_of, target: person/safiyya-bint-abd-al-muttalib, sources: [source/ibn-hisham-sira] }
   - { type: member_of, target: group/quraysh }
   - { type: member_of, target: group/muhajirun }

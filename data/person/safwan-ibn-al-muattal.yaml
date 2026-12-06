@@ -26,6 +26,7 @@ faith:
   - { value: sunni, basis: tradition, start: { edtf: "0624~" }, note: "صحابي بدري برأه الله في القرآن." }
 died: { edtf: "0678", hijri: "0058", calendar: julian, precision: year, status: debated, derived: true, note: "Died 58 AH per one report; Ibn Ishaq gives 19 AH and al-Tabari fixes 60 at Sumaysat (al-Isaba p. 699); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
+  - { type: participated_in, target: event/conquest-of-shimshat, note: "the event record's sides field names this commander (event/conquest-of-shimshat)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: born_in, target: place/medina }
   - { type: member_of, target: group/ansar }
   - { type: participated_in, target: event/incident-of-the-slander, role: "الصحابي الساقة الذي وجد عائشة وحملها", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari] }

@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/conquest-of-rhodes-928, note: "the event record's sides field names this commander (event/conquest-of-rhodes-928)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/conquest-of-buda-1541, note: "the event record's sides field lists this participant (event/conquest-of-buda-1541)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/capture-of-penon-de-velez-1522, note: "the event record's sides field lists this participant (event/capture-of-penon-de-velez-1522)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/capture-of-muscat-1552, note: "the event record's sides field lists this participant (event/capture-of-muscat-1552)", sources: [source/dawlat-uthmaniyya-salabi] }

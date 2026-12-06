@@ -36,6 +36,18 @@ faith:
 labelled:
   - { label: { en: "al-Faruq (the one who distinguishes truth from falsehood)", ar: "الفاروق" }, by: "Islamic tradition", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/conquest-of-tripoli-west, note: "the event record's sides field lists this participant (event/conquest-of-tripoli-west)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-takrit, note: "the event record's sides field lists this participant (event/conquest-of-takrit)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-sus, note: "the event record's sides field lists this participant (event/conquest-of-sus)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-rayy, note: "the event record's sides field lists this participant (event/conquest-of-rayy)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-rayy-qumis, note: "the event record's sides field names this commander (event/conquest-of-rayy-qumis)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-qazvin, note: "the event record's sides field lists this participant (event/conquest-of-qazvin)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-qarqisiya, note: "the event record's sides field lists this participant (event/conquest-of-qarqisiya)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-marash, note: "the event record's sides field lists this participant (event/conquest-of-marash)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-ladhiqiyya, note: "the event record's sides field lists this participant (event/conquest-of-ladhiqiyya)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-jundishapur, note: "the event record's sides field lists this participant (event/conquest-of-jundishapur)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-isfahan, note: "the event record's sides field lists this participant (event/conquest-of-isfahan)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-isbahan, note: "the event record's sides field names this commander (event/conquest-of-isbahan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-hamadan, note: "the event record's sides field lists this participant (event/conquest-of-hamadan)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/conquest-of-dinawar, note: "the event record's sides field lists this participant (event/conquest-of-dinawar)", sources: [source/kamil-ibn-al-athir, source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-caesarea, note: "the event record's sides field lists this participant (event/conquest-of-caesarea)", sources: [source/futuh-buldan-maarif-1407] }
