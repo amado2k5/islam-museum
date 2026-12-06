@@ -10,3 +10,10 @@ provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); ge
 
 ## مؤلفاته
 ذكر عزيز الدين في أكثر تواليفه. {cite:wafayat-ihsan-abbas vol. 1 p. 189}
+
+## من «وفيات الأعيان»
+## سيرته
+أقام العماد الكاتب بواسط زمناً طويلاً متولياً الديوان بها. {cite:wafayat-ihsan-abbas vol. 1 p. 290}
+
+## مؤلفاته
+ذكر العماد الكاتب في الخريدة أن الصلح نهر كبير. {cite:wafayat-ihsan-abbas vol. 1 p. 290}
