@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
 
@@ -60,6 +60,34 @@ describe("the fast build's pieces", () => {
     const all = Object.values(workflow.jobs).flatMap((j: any) => j.steps.map((x: any) => x.run ?? "")).join("\n");
     for (const check of ["npm run validate", "npm run check:static", "npm run check:site", "npm run check:weight", "npm run books", "npm run api"]) {
       expect(all).toContain(check);
+    }
+  });
+
+  it("the fast deploys accept the fast build and nothing else, and the other deploys never accept it", () => {
+    const dir = join(root, ".github/workflows");
+    const name = (parse(readFileSync(join(dir, "build-fast.yml"), "utf8")) as any).name as string;
+    for (const env of ["deploy-lang-env.yml", "deploy-shared-env.yml"]) {
+      const text = readFileSync(join(dir, env), "utf8");
+      expect(text).toContain(`wf_file=build-fast.yml; wf_name="${name}"`);
+      expect(text).toContain('if [ "$BUILDER" = "fast" ]; then');
+      // production stays main-only for the fast builder: only the experimental flag lifts that rule
+      expect(text).toContain('[ "$SOURCE_BRANCH" != "main" ] && [ "$EXPERIMENTAL" != "true" ]');
+    }
+    for (const [file, environment] of [["deploy-fast-all-parts.yml", "production"], ["deploy-fast-uat-all-parts.yml", "uat"]] as const) {
+      const wf = parse(readFileSync(join(dir, file), "utf8")) as any;
+      expect(Object.keys(wf.on ?? wf.true)).toEqual(["workflow_dispatch"]);
+      const calls = Object.entries(wf.jobs).filter(([, j]: any) => /deploy-(lang|shared)-env\.yml$/.test(j.uses ?? ""));
+      expect(calls.map(([k]) => k).sort()).toEqual(["ar", "en", "es", "fr", "id", "shared", "tr", "ur"]);
+      for (const [, j] of calls as any) {
+        expect(j.with.builder).toBe("fast");
+        expect(j.with.experimental).toBeUndefined();
+        expect(j.with.environment).toBe(environment);
+        expect(j.with.build_run_id).toBe("${{ inputs.build_run_id }}");
+      }
+    }
+    for (const file of readdirSync(dir)) {
+      if (!file.startsWith("deploy") || file.startsWith("deploy-fast-")) continue;
+      expect(readFileSync(join(dir, file), "utf8").includes("builder: fast"), file).toBe(false);
     }
   });
 
