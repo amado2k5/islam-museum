@@ -41,7 +41,7 @@ def mirrored():
     return set(open(STATE, encoding="utf8").read().split()) if os.path.exists(STATE) else set()
 
 
-SERVERS = ["vast", "vast2", "vast3", "vast5", "vast6", "vast7", "vast8", "vast9", "vast10", "vast11", "vast12", "vast13", "vast14", "vast15", "vast16", "vast17", "mac1"]  # mac1 = the founder's Mac running the same miner worker on local Ollama models (sixth miner, 5 Dec 2026); vast = first server (A6000), vast2 = H100 NVL, vast3, vast5 and vast6 = more A6000 rented 4 Dec 2026 (vast4 deleted 4 Dec 2026, Cloudflare-blocked IP; vast6 = Romania) for the Assabile audio transcription
+SERVERS = ["vast", "vast2", "vast3", "vast5", "vast6", "vast7", "vast8", "vast9", "vast10", "vast11", "vast12", "vast13", "vast14", "vast15", "vast16", "vast17", "vast18", "mac1"]  # mac1 = the founder's Mac running the same miner worker on local Ollama models (sixth miner, 5 Dec 2026); vast = first server (A6000), vast2 = H100 NVL, vast3, vast5 and vast6 = more A6000 rented 4 Dec 2026 (vast4 deleted 4 Dec 2026, Cloudflare-blocked IP; vast6 = Romania) for the Assabile audio transcription
 KEEP1, FILL2 = 0, 2000      # balance(): the first server keeps at least KEEP1 waiting orders; the second is topped up to FILL2
 
 
