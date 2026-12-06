@@ -290,6 +290,24 @@ class TestLocalBook(unittest.TestCase):
         self.assertIn("{cite:fakebook p. 1}", md)            # bare page numbers 1..6 on scan pages 3..8: offset -2, entries on scan 3 = printed 1
         self.assertNotIn("scan p.", md)
 
+    def test_leads_for_every_linked_entity_thin_or_not(self):
+        w = json.load(open(os.path.join(os.environ["BRIDGE"], "from-%s" % BOX, "mine", "fakebook", "w00001.json"), encoding="utf8"))
+        leads, f = w["leads"], w["funnel"]
+        self.assertEqual((f["leads_existing"], f["leads_new"]), (f["link_match"], f["link_new"]))       # every match and every new one; never an ambiguous one
+        self.assertEqual({l["status"] for l in leads}, {"existing_thin", "existing_not_thin", "new"})
+        self.assertEqual(f["facts_in_leads"], sum(len(l["facts"]) for l in leads))
+        tn = M.norm(BOOK)
+        for l in leads:
+            self.assertEqual((l["book"], l["window"]), ("fakebook", 1))
+            if l["status"] == "new":
+                self.assertTrue(l["entity"]["proposed_id"].startswith(l["entity"]["class"] + "/") and l["entity"]["label_ar"])
+            else:
+                self.assertTrue(os.path.exists(os.path.join(self.repo, "data", l["entity"] + ".yaml")))
+            for x in l["facts"]:
+                self.assertEqual(M.gate_fact(dict(x), tn), "")                                            # only facts that pass the gate
+                self.assertEqual(x["source"], "fakebook")
+                self.assertIn("page", x)
+
     def test_funnel_counts(self):
         f = self.res["funnel"]
         self.assertEqual((f["windows"], f["entities_extracted"], f["facts_extracted"], f["facts_gate_pass"]), (1, 6, 11, 11))
@@ -674,6 +692,58 @@ class TestShippedWindowAndMacSide(unittest.TestCase):
 
 
 @unittest.skipUnless(HAVE_BOX, "bridge tools not found")
+@unittest.skipUnless(HAVE_BOX, "the bridge tools are not on this machine")
+class TestLeads(unittest.TestCase):
+    """The Mac side of the leads for prose enrichment: the duplicate filter, the read-back of older results, and the counts."""
+    def setUp(self):
+        self.root = tempfile.mkdtemp(prefix="leads-", dir=ROOT)
+        self.repo = os.path.join(self.root, "repo")
+        os.makedirs(os.path.join(self.repo, "data", "person"))
+        os.makedirs(os.path.join(self.repo, "content", "ar", "person"))
+        open(os.path.join(self.repo, "data", "person", "a.yaml"), "w", encoding="utf8").write("summary:\n  ar: كان فقيها من أهل بغداد.\n")
+        open(os.path.join(self.repo, "content", "ar", "person", "a.md"), "w", encoding="utf8").write("ولد في مدينة بغداد سنة مئتين، ثم رحل إلى الشام.\n")
+        self.old = V.LEADS
+        V.LEADS = os.path.join(self.root, "leads")
+
+    def tearDown(self):
+        V.LEADS = self.old
+
+    def fact(self, claim, quote):
+        return {"claim": claim, "quote": quote, "source": "fakebook", "page": 3, "loc": "p. 3"}
+
+    def test_duplicate_filter_keeps_only_what_the_record_does_not_say(self):
+        lead = {"book": "fakebook", "window": 1, "entity": "person/a", "status": "existing_not_thin", "facts": [
+            self.fact("كان فقيها من أهل بغداد.", "وكان فقيها من اهل بغداد معروفا"),            # the claim is already in the data
+            self.fact("مولده ببغداد.", "ولد في مدينة بغداد سنة مئتين"),                          # the quote is already in the page
+            self.fact("سمع الحديث بالكوفة.", "وسمع الحديث بالكوفة من شيوخها"),                  # new: kept
+            self.fact("له كتاب.", "له كتاب")]}                                                  # a quote under three words is never written
+        kept = V.filter_lead(lead, self.repo, {})["facts"]
+        self.assertEqual([f["claim"] for f in kept], ["سمع الحديث بالكوفة."])
+        new = dict(lead, entity={"proposed_id": "person/b", "class": "person", "label_ar": "ب"}, status="new")
+        self.assertEqual(len(V.filter_lead(new, self.repo, {})["facts"]), 3)                    # a new record has nothing to compare with
+
+    def test_write_once_per_entity_and_window_with_counts(self):
+        mined = {"id": "fakebook-w1", "book": "fakebook", "window": 1, "model": "m", "leads": [
+            {"book": "fakebook", "window": 1, "entity": "person/a", "status": "existing_not_thin",
+             "facts": [self.fact("سمع الحديث بالكوفة.", "وسمع الحديث بالكوفة من شيوخها"), self.fact("مولده ببغداد.", "ولد في مدينة بغداد سنة مئتين")]},
+            {"book": "fakebook", "window": 1, "entity": "person/a", "status": "existing_not_thin", "facts": [self.fact("كان فقيها من أهل بغداد.", "وكان فقيها من اهل بغداد معروفا")]}]}
+        older = {"id": "fakebook-w2", "book": "fakebook", "window": 2, "model": "m", "entities": [
+            {"record": "person/c", "class": "person", "new": True, "label_ar": "ج", "source_id": "fakebook", "summary_ar": "ملخص",
+             "facts": [{"claim": "مات بمكة.", "quote": "ومات بمكة في تلك السنة", "page": 4, "loc": "p. 4"}]},
+            {"record": "work/w", "class": "work", "new": True, "label_ar": "كتاب", "source_id": "fakebook", "summary_ar": "عمل ذكر", "card_only": True,
+             "facts": [{"claim": "عمل ذكر", "quote": "وله كتاب في الفقه", "page": 4, "loc": "p. 4"}]},
+            {"record": "person/a", "class": "person", "relation_only": True, "facts": []}]}
+        n = V.write_leads(self.repo, [mined, older])
+        self.assertEqual((n["leads_existing"], n["leads_new"], n["facts_in_leads"], n["facts_dropped_duplicate_or_rule"]), (1, 1, 2, 2))
+        lines = [json.loads(x) for x in open(os.path.join(V.LEADS, "fakebook.jsonl"), encoding="utf8")]
+        self.assertEqual([(d["window"], d["status"], len(d["facts"])) for d in lines], [(1, "existing_not_thin", 1), (2, "new", 1)])
+        self.assertTrue(lines[1]["backfilled"])
+        self.assertEqual(lines[1]["facts"][0]["source"], "fakebook")
+        self.assertEqual(sum(V.write_leads(self.repo, [mined, older]).values()), 0)             # a result is read once
+        t = V.leads_totals()
+        self.assertEqual((t["leads_existing"], t["leads_existing_not_thin"], t["leads_new"], t["facts_in_leads"]), (1, 1, 1, 2))
+
+
 class TestOcrYield(unittest.TestCase):
     """The OCR gives way to any other work at a page batch, saves its place, reports, and resumes at the right page (founder, 5 Dec 2026)."""
 

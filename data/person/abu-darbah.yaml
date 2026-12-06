@@ -1,0 +1,10 @@
+id: person/abu-darbah
+class: person
+label: { ar: "أبو ضربة" }
+summary:
+  ar: "كان أبو ضربة من ملوك الدولة الحفصية في تونس، واعتقل فيها أثناء استقرار أبيه. بايعه أهل تونس سنة 717 هـ، ونشبت حروب بينه وبين المتوكل الحفصي، فخرج بعد تسعة أشهر ونصف، واستقر في تلمسان منهزماً ومات فيها."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-50" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: ruler_of, target: polity/hafsid-dynasty, note: "شاهد المصدر: من ملوك الدولة الحفصية في تونس — vol. 6 p. 130", sources: [source/al-aalam] }

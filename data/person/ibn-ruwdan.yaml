@@ -1,0 +1,13 @@
+id: person/ibn-ruwdan
+class: person
+label: { ar: "ابن رضوان" }
+summary:
+  ar: "ابن رضوان من أهل وادي آش بالأندلس، كان حاسباً ولغوياً وعالماً بالأنساب. تولى قضاء وادي آش وبرشانة، وأقام في غرناطة، وتوفي في بلده. من كتبه شجرة في أنساب العرب، وتقاييد في علم النجوم، ورسالة في الأسطرلاب الخطي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-50" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/shajrah-fi-ansab-al-rb-a0dbafc4f081, note: "شاهد المصدر: منها ⁦(شجرة في أنساب العرب)⁩ — vol. 6 p. 128", sources: [source/al-aalam] }
+  - { type: authored, target: work/taqaiid-manthur-wamnazum-fi-lm-al-najum-ee2ab8f1e105, note: "شاهد المصدر: و ⁦(تقاييد منثور ومنظوم في علم النجوم)⁩ — vol. 6 p. 128", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-astarlab-al-khati-walmal-bah-2e29fe69d4a7, note: "شاهد المصدر: ورسالة في ⁦(الأسطرلاب الخطي والعمل به)⁩ — vol. 6 p. 128", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-ahtafal-fi-astifa-ma-lalkhil-man-al-a-c65fdc9df7df, note: "شاهد المصدر: وكتاب ضخم سماه ⁦(الاحتفال في استيفاء ما للخيل من الأحوال - خ)⁩ — vol. 6 p. 128", sources: [source/al-aalam] }
