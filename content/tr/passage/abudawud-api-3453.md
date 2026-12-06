@@ -1,0 +1,12 @@
+---
+id: passage/abudawud-api-3453
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-06, source: content/ar/passage/abudawud-api-3453.md}
+---
+## Hadise Giriş
+Bu pasaj, 3453 numaralı hadislerdir [[work/sunan-abi-dawud|Sunan Abi Davud]] Hadis-api'nin depo numaralandırmasına göre. {cite:hadith-api-fawazahmed0 ara-abudawud 3453} Depo bölümüne göre "İjara Kitabı"nda yer almakta olup, o bölümdeki numarası 38'dir. {cite:hadith-api-fawazahmed0 ara-abudawud 3453}
+
+## Scholars Dereceleri
+Alimlerin dereceleri, her âlimin kendi adıyla yayımlanan hadis-api deposunda yayımlanan veriler, müzenin hükümleri değil, yazarlarının kararlarıdır: Al-Albani: Zincir özgün ve bağlantısızdır; Zubair Ali Zai: Zinciri gerçektir. {cite:hadith-api-fawazahmed0 ara-abudawud 3453}
