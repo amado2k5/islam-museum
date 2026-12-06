@@ -48,6 +48,11 @@ on:
         required: false
         type: boolean
         default: false
+      builder:
+        description: "Which build to accept when not the default: 'fast' accepts runs of build-fast.yml ('Build islam.museum by language (fast)') and nothing else. Only the fast deploy callers set this. Production stays main-only."
+        required: false
+        type: string
+        default: ""
 
 jobs:
   deploy:
@@ -126,6 +131,7 @@ jobs:
           REQUESTED: ${{ inputs.build_run_id }}
           SOURCE_BRANCH: ${{ inputs.source_branch }}
           EXPERIMENTAL: ${{ inputs.experimental }}
+          BUILDER: ${{ inputs.builder }}
         run: |
           set -euo pipefail
           # Production is main-only, whoever calls this workflow and whatever they pass.
@@ -133,7 +139,15 @@ jobs:
             echo "::error::Production deploys build from main only; source_branch \"$SOURCE_BRANCH\" is refused."
             exit 1
           fi
-          if [ "$EXPERIMENTAL" = "true" ]; then
+          if [ -n "$BUILDER" ] && [ "$BUILDER" != "fast" ]; then
+            echo "::error::Unknown builder \"$BUILDER\"."; exit 1
+          fi
+          if [ "$BUILDER" = "fast" ] && [ "$EXPERIMENTAL" = "true" ]; then
+            echo "::error::builder \"fast\" and experimental cannot both be set."; exit 1
+          fi
+          if [ "$BUILDER" = "fast" ]; then
+            wf_file=build-fast.yml; wf_name="Build islam.museum by language (fast)"
+          elif [ "$EXPERIMENTAL" = "true" ]; then
             wf_file=build-exp.yml; wf_name="Build islam.museum by language (experimental)"
           else
             wf_file=build-lang.yml; wf_name="Build islam.museum by language"
