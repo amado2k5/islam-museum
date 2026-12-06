@@ -667,3 +667,7 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-05 packet devin-building-45 drafting in progress (unattended, resumable): 15 TEI-fiche buildings, Arabic only. Early verification caught and fixed systematic prompt defects (Current-location misread, construction/fondation mistranslation, leading-zero years, dropped inscriptions). Local Ollama crashed under memory pressure from another tenant; run moved to the recovered vast endpoint. Handoff on the prose-gaps board.
 
 - - 2026-12-05 packet devin-building-45 end-of-session state: 14 of 15 TEI building pages drafted in Arabic (ennejma-ezzahra failed validation twice — 42 fiches exceed single-pass drafting; needs sectional drafting or manual work); all 14 verified or corrected by independent verification subagents; packet remains in drafting/ pending ennejma, final manifest rewrite (re-run the script once — it skips existing files), lint and check:packet. Handoff details on the prose-gaps board.
+- - 2026-12-05 packet devin-building-43: 25 Archnet-sourced building pages in Arabic; translation debt reported for the six other languages.
+- - 2026-12-05 packet devin-building-44: 13 Archnet-sourced building pages in Arabic; translation debt reported for the six other languages.
+- - 2026-12-05 packet devin-building-45: 13 TEI-sourced building pages in Arabic; translation debt reported for the six other languages.
+- - 2026-12-05 packet devin-building-23: 3 building pages rewritten in Arabic from Archnet, TEI epigraphy and Mujam al-Buldan dossiers; other languages left to the document translation pipeline.

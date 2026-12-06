@@ -28,6 +28,33 @@ status:
   review: published
   completeness: 2
   generated_by: Claude Code (claude-sonnet-5-5)
+relations:
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-bank-banning-resale-of-a-financed-car, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-brokers-fee-on-inherited-land, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-buy-local-initiative, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-canteen-manager-taking-supplier-bonuses, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-car-raffle-at-a-charity-bazaar, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-charity-thanking-a-bank-sponsor, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-charity-using-zakat-to-treat-patients, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-charitys-unspent-vow-and-expiation-funds, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-child-eating-at-an-open-buffet, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-contracting-company-supplying-workers-abroad, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-cooperative-car-warranty-fund, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-delivery-workers-pay-when-he-is-late, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-driver-taking-paid-fares-during-work, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-father-taking-back-a-gift-to-his-child, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-free-wheel-of-fortune-prize-draw, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-friday-prayer-held-on-a-weekly-outing, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-garage-liable-for-damage-to-a-car, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-grandmothers-gift-and-a-grandchild-born-later, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-husband-reclaiming-wedding-gold, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-loan-whose-interest-is-paid-by-another-party, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-mother-paying-zakat-to-her-children, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-new-muslim-afraid-of-circumcision, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-nursery-selling-snacks-to-young-children, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-partners-non-compete-clause, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+  - { type: publishes, target: work/fatwa-aliftaa-jo-a-principal-and-surplus-school-books, note: "publisher field of the work record", sources: [source/aliftaa-jo] }
+
 provenance:
   layer: own-research
   source: The record of the source itself, data/source/aliftaa-jo.yaml (the official site of the department, aliftaa.jo), and the fatwa pages that name the department as their issuer; no date of founding or other fact is stated because none is yet cited

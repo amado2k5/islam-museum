@@ -1,0 +1,10 @@
+id: person/abu-al-jaysh
+class: person
+label: { ar: "أبي الجيش" }
+summary:
+  ar: "وُلي أبي الجيش دمشق وطبرية مع أبيه طغج، وتولى طغج دمشق وطبرية بعد بيع هرون بن أبي الجيش."
+provenance: { layer: own-research, source: "Muhammad Kurd Ali, Khitat al-Sham", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-khitat-sham-kurd-ali-1" }
+sources: [source/khitat-sham-kurd-ali-1925]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: child_of, target: person/tughj, note: "شاهد المصدر: صار طغج مع ابنه أبي الجيش — vol. 1 p. 212", sources: [source/khitat-sham-kurd-ali-1925] }

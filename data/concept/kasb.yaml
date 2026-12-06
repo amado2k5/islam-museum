@@ -24,6 +24,10 @@ themes:
 - ethics-and-character
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/hirfa-crafts, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الحرفة» — ص 13251", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/ribh-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الربح» — ص 13251", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/asma-al-ghaniyy, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الغنى» — ص 13251", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كسب»، ص 13251-13263 من المسح"

@@ -27,6 +27,7 @@ relations:
   - { type: participated_in, target: event/battle-of-haydaran-1052, note: "the event record's sides field lists this participant (event/battle-of-haydaran-1052)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-al-musalla, note: "the event record's sides field lists this participant (event/battle-of-al-musalla)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources:
+- source/al-aalam
 - source/tarikh-ibn-khaldun-ibar
 provenance:
   layer: own-research

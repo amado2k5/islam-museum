@@ -25,6 +25,9 @@ periods:
 - period/abbasid-early
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/itq-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «العتق» — ص 17834", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/aql, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «العقل» — ص 17835", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وكالة»، ص 17719-17728 من المسح ⁦(صفحات المسح لا المطبوع)⁩"

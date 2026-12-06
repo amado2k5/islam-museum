@@ -25,6 +25,8 @@ periods:
 - period/prophetic-era
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/nikah-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «النُّكاح» — ص 17483", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وَطْء»، ص 17482-17486 من المسح ⁦(صفحات المسح لا المطبوع)⁩"
