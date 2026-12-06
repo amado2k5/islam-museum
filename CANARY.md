@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- `scripts/research/vast_sync.py` now syncs the OCR boxes `vast7`, `vast8`, `vast16` and `vast17` too, so their orders and results are mirrored like every other box's.
 - `docs/engineering/105-fleet-findings-5-dec-2026.md`: what the GPU fleet taught us on 5 December 2026 (the bridge repository's 104-second fetches idling the miners and the main-only refspec fix, heartbeats that lie, three OCR feeder stalls, the out-of-memory retry bug in `ocr_job.py`, miner gate fixes, relations and nodes from mining, shipping crawled books, optional verification), with the rules added that day.
 - The packet lander no longer refuses a packet for lacking a named second-agent verifier: it prints a note and lands it on the scoped check and the train's full validate, because verification by Gemini or ChatGPT is optional and never a blocker (founder, 5 December 2026; `scripts/research/land_train.py`).
 - An Arabic page for al-Damiri's Hayat al-Hayawan al-Kubra: its author's life from tailoring to the Subki circle, the work's purpose as a correction of false animal lore, its draft completion in 773 AH, its alphabetical arrangement and its seven-fold article scheme, from the EI2 article on al-Damiri.
