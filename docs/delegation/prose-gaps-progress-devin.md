@@ -645,3 +645,13 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-04 packet devin-building-31: 25 entities, languages ar,en,ur,fr,es,tr,id
 - - 2026-12-04 packet devin-building-32: 25 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-04 packet devin-place-48: 25 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+
+- - 2026-12-05 packets devin-building-33..42 (250 thin Wikidata-stub pages) rejected before verification by this lane: the prose was drawn almost wholly from Wikidata entity facts, which AGENTS.md forbids as prose sources, and the pages were explicitly sparse rather than rich first-pass prose. The records stay open for future packets built from independent readable sources; two overlaps (al-mahmudiya-mosque-cairo, al-uwaysiyat-mosque) are superseded by the Archnet dossier packet devin-building-43.
+
+- - 2026-12-05 packet devin-building-24-staging rejected before verification: malformed staging directory without a manifest, and the building already has Arabic and English prose on main.
+
+- - 2026-12-05 packet devin-building-23 rewritten as an Arabic-only correction packet (qarawiyyin, jame-masjid-isfahan, shaykhu-complex-cairo) enriching the thin pages already on main from Archnet sites 1730/1621/1508+2210, mujam-al-buldan and tei-epigraphie; check:packet PASS; awaiting independent verification.
+
+- - 2026-12-05 packet devin-building-43 repaired: 25 Archnet-sourced Arabic building pages; fixed mistranslations (tank/qubba) and unwrapped parentheses; check:packet PASS with 150 translation-debt warnings only; quote_check PASS 25/25; awaiting independent verification.
+
+- - 2026-12-05 packet devin-building-44 claimed and drafting: 13 remaining Archnet-matched no-Arabic buildings, Arabic only per instruction.
