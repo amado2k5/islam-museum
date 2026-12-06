@@ -22,6 +22,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb, andalus-europe]
 died: { edtf: "1184~", hijri: "0580", calendar: julian, precision: month, status: tradition, derived: true, note: "مات في شهر ربيع الأول سنة ٥٨٠هـ محاصراً شنترين {cite:wafayat-ayan p. 132}؛ التحويل مشتق." }
 relations:
+  - { type: participated_in, target: event/siege-of-moya-1183, note: "the event record's sides field lists this participant (event/siege-of-moya-1183)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-huete-1172, note: "the event record's sides field lists this participant (event/siege-of-huete-1172)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-evora-1181, note: "the event record's sides field lists this participant (event/siege-of-evora-1181)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-badajoz-1169, note: "the event record's sides field lists this participant (event/siege-of-badajoz-1169)", sources: [source/tarikh-islam-hasan-ibrahim] }

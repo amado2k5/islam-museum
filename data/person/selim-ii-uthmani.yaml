@@ -19,6 +19,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-nicosia-1570, note: "the event record's sides field lists this participant (event/siege-of-nicosia-1570)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-navarino-1572, note: "the event record's sides field lists this participant (event/siege-of-navarino-1572)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-honavar-1571, note: "the event record's sides field lists this participant (event/siege-of-honavar-1571)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-goa-1570, note: "the event record's sides field lists this participant (event/siege-of-goa-1570)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-famagusta-1570, note: "the event record's sides field lists this participant (event/siege-of-famagusta-1570)", sources: [source/dawlat-uthmaniyya-salabi] }

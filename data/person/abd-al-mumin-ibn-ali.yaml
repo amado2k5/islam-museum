@@ -26,6 +26,7 @@ status: { review: draft, completeness: 1, generated_by: "en label draft (Claude 
 born: { edtf: "1094", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Almohad Caliph Confirmed on 13 November 2026 against Wikidata Q307312 (P569, a statement with a reference), item revision 2567428605.", sources: [source/wikidata] }
 died: { edtf: "1163", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Almohad Caliph Confirmed on 13 November 2026 against Wikidata Q307312 (P570, a statement with a reference), item revision 2567428605.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-mahon-1147, note: "the event record's sides field lists this participant (event/siege-of-mahon-1147)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-almeria-1157, note: "the event record's sides field lists this participant (event/siege-of-almeria-1157)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/conquest-of-santarem-1147, note: "the event record's sides field lists this participant (event/conquest-of-santarem-1147)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/conquest-of-almeria-1147, note: "the event record's sides field lists this participant (event/conquest-of-almeria-1147)", sources: [source/tarikh-islam-hasan-ibrahim] }

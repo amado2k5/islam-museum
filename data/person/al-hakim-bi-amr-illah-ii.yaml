@@ -23,6 +23,8 @@ sources: [source/tarikh-khulafa-minhaj-1434, source/wikidata-al-hakim-bi-amr-ill
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "1352", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Maqrizi (al-Suluk li-Ma'rifat Duwal al-Muluk; d. 753 AH)" }
 relations:
+  - { type: participated_in, target: event/siege-of-oran-1349, note: "the event record's sides field lists this participant (event/siege-of-oran-1349)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-oran-1348, note: "the event record's sides field lists this participant (event/siege-of-oran-1348)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-caffa-1346, note: "the event record's sides field lists this participant (event/siege-of-caffa-1346)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-algeciras-1350, note: "the event record's sides field lists this participant (event/siege-of-algeciras-1350)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/marinid-entry-tunis-748, note: "the event record's sides field lists this participant (event/marinid-entry-tunis-748)", sources: [source/tarikh-ibn-khaldun-ibar] }

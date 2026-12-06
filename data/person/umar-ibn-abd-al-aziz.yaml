@@ -22,6 +22,7 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/umayyad-birth-to-fall-2006, source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/tabari-khayyat-part2, source/khudari-umayyad-state, source/bakr-umayyad-state-1134715, source/salabi-umayyad-state-2020, source/assabile-omar-abdelkafy, source/tarikh-khalifa-umari-1985, source/assabile-ragheb-el-sergani, source/assabile-tareq-al-suwaidan, source/encyclopaedia-of-islam-2, source/wikidata]
 relations:
+  - { type: participated_in, target: event/siege-of-narbonne-719, note: "the event record's sides field lists this participant (event/siege-of-narbonne-719)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/revolt-of-yazid-muhallab-101, note: "the event record's sides field lists this participant (event/revolt-of-yazid-muhallab-101)", sources: [source/tabari-khayyat-part2, source/bakr-umayyad-state-1134715] }
   - { type: participated_in, target: event/pelayo-revolt-asturias, note: "the event record's sides field lists this participant (event/pelayo-revolt-asturias)", sources: [source/nafh-tib-maqqari, source/salabi-umayyad-state-2020] }
   - { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }

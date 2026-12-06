@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan di Eropa Barat Daya (1139–1910)."
 wings: []
 relations:
+  - { type: participated_in, target: event/siege-of-lisbon-1142, note: "the event record's sides field lists this participant (event/siege-of-lisbon-1142)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/mamluk-portuguese-conflicts, note: "the event record's sides field lists this participant (event/mamluk-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/maldivian-portuguese-conflicts, note: "the event record's sides field lists this participant (event/maldivian-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/demak-portuguese-conflicts, note: "the event record's sides field lists this participant (event/demak-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

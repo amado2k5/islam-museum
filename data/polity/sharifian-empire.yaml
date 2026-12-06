@@ -12,6 +12,8 @@ summary:
   id: "Nama historis yang diberikan kepada Maroko."
 wings: []
 relations:
+  - { type: participated_in, target: event/siege-of-melilla-1774, note: "the event record's sides field lists this participant (event/siege-of-melilla-1774)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
+  - { type: participated_in, target: event/siege-of-melilla-1694, note: "the event record's sides field lists this participant (event/siege-of-melilla-1694)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/dutch-moroccan-war, note: "the event record's sides field lists this participant (event/dutch-moroccan-war)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-zayan-1818, note: "the event record's sides field lists this participant (event/battle-of-zayan-1818)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-oued-aslaf-1847, note: "the event record's sides field lists this participant (event/battle-of-oued-aslaf-1847)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

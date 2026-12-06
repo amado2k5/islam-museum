@@ -20,6 +20,9 @@ provenance:
   run: lib-tarikh-khulafa-batch-49
 died: { edtf: "1406", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Inba al-Ghumr" }
 relations:
+  - { type: participated_in, target: event/siege-of-ohrid-1395, note: "the event record's sides field lists this participant (event/siege-of-ohrid-1395)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-multan-1398, note: "the event record's sides field lists this participant (event/siege-of-multan-1398)", sources: [source/tarikh-islam-hasan-ibrahim, source/encyclopaedia-of-islam-2] }
+  - { type: participated_in, target: event/siege-of-moncao-1369, note: "the event record's sides field lists this participant (event/siege-of-moncao-1369)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-damascus-1400, note: "the event record's sides field lists this participant (event/siege-of-damascus-1400)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/siege-of-constantinople-1397, note: "the event record's sides field lists this participant (event/siege-of-constantinople-1397)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-constantinople-1394, note: "the event record's sides field lists this participant (event/siege-of-constantinople-1394)", sources: [source/dawlat-uthmaniyya-salabi] }

@@ -23,5 +23,6 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "673", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba" }
 relations:
+  - { type: participated_in, target: event/siege-of-manadhir, note: "the event record's sides field names this commander (event/siege-of-manadhir)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/rutbil-rabi-war, note: "the event record's sides field names this commander (event/rutbil-rabi-war)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/futuh-buldan-maarif-1407, source/ibn-hajar-isaba, source/suwar-min-hayat-al-sahaba-nafais-1992], confidence: low }

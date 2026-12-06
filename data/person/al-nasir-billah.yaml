@@ -67,6 +67,7 @@ status:
 born: { edtf: "1158", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284750 (P569, a statement with a reference), item revision 2553916148.", sources: [source/wikidata] }
 died: { edtf: "1225", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284750 (P570, a statement with a reference), item revision 2553916148.", sources: [source/wikidata] }
 relations:
+- { type: participated_in, target: event/siege-of-laodicea-1188, note: "the event record's sides field lists this participant (event/siege-of-laodicea-1188)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-aleppo-1183, note: "the event record's sides field lists this participant (event/siege-of-aleppo-1183)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-acre-1189, note: "the event record's sides field lists this participant (event/siege-of-acre-1189)", sources: [source/kamil-ibn-al-athir] }
 - { type: participated_in, target: event/shaqif-arnun-587, note: "the event record's sides field lists this participant (event/shaqif-arnun-587)", sources: [source/kamil-ibn-al-athir] }

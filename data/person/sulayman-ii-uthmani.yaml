@@ -19,6 +19,9 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-negroponte-1688, note: "the event record's sides field lists this participant (event/siege-of-negroponte-1688)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-larache-1689, note: "the event record's sides field lists this participant (event/siege-of-larache-1689)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-knin-1688, note: "the event record's sides field lists this participant (event/siege-of-knin-1688)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-belgrade-1690, note: "the event record's sides field lists this participant (event/siege-of-belgrade-1690)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-belgrade-1688, note: "the event record's sides field lists this participant (event/siege-of-belgrade-1688)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-asilah-1690, note: "the event record's sides field lists this participant (event/siege-of-asilah-1690)", sources: [source/tarikh-islam-hasan-ibrahim] }

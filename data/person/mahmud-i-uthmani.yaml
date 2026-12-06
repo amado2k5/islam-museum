@@ -19,6 +19,12 @@ regions: [anatolia-balkans]
 born: { edtf: "1696", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Agrees with Wikidata Q199481 (P569, a statement without a reference), item revision 2565443611, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1754", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q199481 (P570, a statement with a reference), item revision 2565443611.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-perekop-1736, note: "the event record's sides field lists this participant (event/siege-of-perekop-1736)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-ochakov-1737, note: "the event record's sides field lists this participant (event/siege-of-ochakov-1737)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-mosul-1743, note: "the event record's sides field lists this participant (event/siege-of-mosul-1743)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-mashhad, note: "the event record's sides field lists this participant (event/siege-of-mashhad)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-kars-1744, note: "the event record's sides field lists this participant (event/siege-of-kars-1744)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-kars-1735, note: "the event record's sides field lists this participant (event/siege-of-kars-1735)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-ganja-1734, note: "the event record's sides field lists this participant (event/siege-of-ganja-1734)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-bender-1738, note: "the event record's sides field lists this participant (event/siege-of-bender-1738)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-baghdad-1733, note: "the event record's sides field lists this participant (event/siege-of-baghdad-1733)", sources: [source/tarikh-islam-hasan-ibrahim] }

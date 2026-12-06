@@ -19,6 +19,14 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-qatif-1551, note: "the event record's sides field lists this participant (event/siege-of-qatif-1551)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-pest-1542, note: "the event record's sides field lists this participant (event/siege-of-pest-1542)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-pest-1541, note: "the event record's sides field lists this participant (event/siege-of-pest-1541)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-perpignan-1542, note: "the event record's sides field lists this participant (event/siege-of-perpignan-1542)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-oran-1556, note: "the event record's sides field lists this participant (event/siege-of-oran-1556)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-nagykanizsa, note: "the event record's sides field lists this participant (event/siege-of-nagykanizsa)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-mazagan-1562, note: "the event record's sides field lists this participant (event/siege-of-mazagan-1562)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-malta-1565, note: "the event record's sides field lists this participant (event/siege-of-malta-1565)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-guns-1532, note: "the event record's sides field lists this participant (event/siege-of-guns-1532)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-esztergom-1543, note: "the event record's sides field lists this participant (event/siege-of-esztergom-1543)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-eger-1552, note: "the event record's sides field lists this participant (event/siege-of-eger-1552)", sources: [source/dawlat-uthmaniyya-salabi] }

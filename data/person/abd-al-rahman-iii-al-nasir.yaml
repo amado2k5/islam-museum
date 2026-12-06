@@ -34,6 +34,9 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: participated_in, target: event/siege-of-naples-958, note: "the event record's sides field lists this participant (event/siege-of-naples-958)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-madrid-932, note: "the event record's sides field lists this participant (event/siege-of-madrid-932)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-lerida-942, note: "the event record's sides field lists this participant (event/siege-of-lerida-942)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-samura-327, note: "the event record's sides field names this commander (event/battle-of-samura-327)", sources: [source/muruj-al-dhahab] }
   - { type: participated_in, target: event/battle-of-barcelona-935, note: "the event record's sides field lists this participant (event/battle-of-barcelona-935)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/umayyads-of-cordoba, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }

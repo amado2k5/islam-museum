@@ -15,6 +15,8 @@ roles: [caliph]
 born: { edtf: "691", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 died: { edtf: "743", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/siege-of-pelayo-735, note: "the event record's sides field lists this participant (event/siege-of-pelayo-735)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-nicaea-727, note: "the event record's sides field lists this participant (event/siege-of-nicaea-727)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/siege-of-gafsa-741, note: "the event record's sides field lists this participant (event/siege-of-gafsa-741)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-bilistan-738, note: "the event record's sides field lists this participant (event/siege-of-bilistan-738)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-anakopia, note: "the event record's sides field lists this participant (event/siege-of-anakopia)", sources: [source/tarikh-islam-hasan-ibrahim] }
