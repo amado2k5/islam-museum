@@ -25,3 +25,10 @@ provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); ge
 ## من «وفيات الأعيان»
 ## أخباره
 سار المأمون إلى بلاد الشام يريد غزو الروم. {cite:wafayat-ihsan-abbas vol. 2 p. 19} مدحه أبو تمام بقصيدتين. {cite:wafayat-ihsan-abbas vol. 2 p. 19}
+
+## من «وفيات الأعيان»
+## سيرته
+لم يدخل عليه الخليع ولم يختلط به. {cite:wafayat-ihsan-abbas vol. 2 p. 162}
+
+## أخباره
+أمر المأمون بكتابة من يصلح لمنادمته من أهل الأدب عند ورود بغداد. {cite:wafayat-ihsan-abbas vol. 2 p. 163}
