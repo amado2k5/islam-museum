@@ -24,7 +24,9 @@ below is sent until every line here is ticked, by the founder or with evidence h
       views. UAT has had no release of the graph API and no sync.)
 - [x] `GET /v1/graph/health` answers 200 on the production address, with the node and relationship counts expected.
       (4 December 2026, 20:04 UTC: status ok, 93,517 nodes and 130,565 relationships, graph commit `84d77a90f5b`,
-      synced 3 December. The production database has not been synced since; a sync will raise both counts.)
+      synced 3 December. The production database has not been synced since; a sync will raise both counts.
+      6 December 2026, 13:17 UTC: the founder synced it on 5 December at 18:42 UTC, run 47554820681; status ok,
+      95,118 nodes and 131,759 relationships, graph commit `6de036ee3929`.)
 - [ ] The five benchmark requests timed at the edge, cached and uncached, and written into the runbook with the date.
 - [ ] The keep-alive seen to run for seven days (the `Heartbeat` time in `/health` moves every day).
 - [ ] The workbench and the views opened in all seven languages on the live site, on a phone and on a desktop.
@@ -56,7 +58,7 @@ One paragraph that every text below is cut from. Figures are of 3 December 2026.
 > tools. The Living Archive is the page that uses it: five curated exhibits, a step-by-step Chain of Evidence view, a
 > Hijri-century filter, a map of journeys, and a researcher's canvas with exports, in seven interface languages. Five
 > further views draw the same graph with open-source libraries: in three dimensions, along the Hijri years, as a grid,
-> by what it is made of, and whole; each opens in Gephi Lite with one press. The graph holds 93,517 nodes and 130,565
+> by what it is made of, and whole; each opens in Gephi Lite with one press. The graph holds 95,118 nodes and 131,759
 > relationships. The service runs no AI model. The records themselves were
 > drafted by AI agents under one person's direction, from sources each record names; about three in four are drafts
 > not yet read by a human editor, and the site says so on each page. Data is CC0, prose CC BY-SA 4.0, code MIT.
@@ -86,7 +88,7 @@ tools used. Use no logo without permission.
 Query API with no driver, with a capacity gate, a keep-alive and an MCP endpoint, all reproducible from a public
 repository. Neo4j's Graphs4Good page already carries one heritage case study (the Rijksmuseum), read 3 December 2026.
 
-*What is honest to offer.* A small, complete, reproducible example: 93,517 nodes is 46.8% of the Free tier's node
+*What is honest to offer.* A small, complete, reproducible example: 95,118 nodes is 47.6% of the Free tier's node
 limit. It is not a large deployment and should not be pitched as one. The interesting parts for a Neo4j audience are
 in `docs/developers/GRAPH_SCHEMA_AND_INGESTION.md`: git as the source of truth with content hashes for incremental
 sync, registered predicates as relationship types, positions on contested questions modelled as nodes, a two-tier path
@@ -110,7 +112,7 @@ proposal → a note to developer relations that links to all three. One contact 
 *Why they might care.* CC0 data with stable identifiers, exports a researcher already uses (GraphML for Gephi and
 Cytoscape, JSON-LD, CSV, BibTeX), a shareable address for any view, and a local mirror a class can run.
 
-*What to say plainly.* The graph is broad, not deep in transmission data: 689 teacher-student relations against the
+*What to say plainly.* The graph is broad, not deep in transmission data: 706 teacher-student relations (6 December 2026) against the
 77,797 narrator links of Multi-IsnadSet for one book. Most records are AI-drafted and unread by a human editor. It is
 a finding aid and a teaching tool with sources attached, not an authority.
 
@@ -197,15 +199,17 @@ Drafts, not sent. Each is cut from section 2. Re-read every figure on the day.
 ### 7.1 LinkedIn post, to go with the film
 
 Rewritten on 3 December 2026 at the founder's request for a livelier post. **It says "live": it is for the day every
-line of section 1's gate that concerns the addresses is ticked, not before.** Read the two graph counts again from
-`/v1/graph/health` on that day; a sync will have raised them. The counts by kind are those of the graph as loaded on
-3 December (`/v1/graph/shape`: 12,253 people, 5,794 buildings, 5,671 events, 5,081 concepts, 4,004 places, 4,219
-works, 78 relation types in use), each rounded down.
+line of section 1's gate that concerns the addresses is ticked, not before.** The two graph counts were read again
+from `/v1/graph/health` on 6 December 2026, after the production sync of 5 December (18:42 UTC, graph commit
+`6de036ee3929`): 95,118 nodes and 131,759 relationships. Read them again on the day the post goes up, or is edited:
+every sync moves them. The counts by kind were read the same day from `/v1/graph/shape` (12,339 people, 5,793
+buildings, 5,671 events, 5,321 concepts, 4,023 places, 4,856 works, 78 relation types in use); each figure the post
+gives after "More than" is below its count.
 
 ```text
 Fourteen centuries of Islamic history are now one graph you can query.
 
-islam.museum's knowledge graph is live on Neo4j as a public graph service: 93,517 nodes and 130,565 relationships. More than 12,000 people, 5,700 buildings, 5,600 events, 5,000 concepts, 4,000 places and 4,000 works, joined by 78 kinds of relationship.
+islam.museum's knowledge graph is live on Neo4j as a public graph service: 95,118 nodes and 131,759 relationships. More than 12,000 people, 5,700 buildings, 5,600 events, 5,000 concepts, 4,000 places and 4,000 works, joined by 78 kinds of relationship.
 
 Free. Open source. No sign-up, no API key.
 
@@ -249,7 +253,8 @@ Developer guide: https://github.com/amado2k5/islam-museum/blob/main/docs/develop
 ```
 
 It does not say "first" (an earlier project shipped MCP tools for Islamic sources) and gives no speed (none has been
-measured at the edge). "It fits on the Free tier" is 93,517 of 200,000 nodes and 130,565 of 400,000 relationships.
+measured at the edge). "It fits on the Free tier" is 95,118 of 200,000 nodes and 131,759 of 400,000 relationships
+(read 6 December 2026).
 
 ### 7.2 Post for the Neo4j community forum
 
@@ -261,7 +266,7 @@ We added a query service beside it and would value this community's eyes on the 
 
 - Projection: one script compiles the repository and writes a property graph: one :Entity node per record plus its
   class label, relationship types taken from a registered predicate list, and each recorded position on a contested
-  question as its own node. 93,517 nodes and 130,565 relationships, 46.8% and 32.6% of the Free tier.
+  question as its own node. 95,118 nodes and 131,759 relationships, 47.6% and 32.9% of the Free tier.
 - Sync: content hashes on nodes make the sync incremental; a full reconcile is a flag; a guard refuses a run that
   would delete more than 2% of the graph; a capacity gate warns at 90% and trims to a priority subgraph past 100%.
 - Serving: a Cloudflare Worker calls the Query API over HTTPS with fixed, parameterised Cypher only, caches at the
@@ -279,12 +284,12 @@ across seven label fields.
 islam.museum, an open museum of Islam (data CC0, prose CC BY-SA 4.0, code MIT), has opened its knowledge graph as a
 research workbench, The Living Archive: (address).
 
-It joins people, works, places, events, groups and concepts in one graph (93,517 nodes on 3 December 2026) and lets a
+It joins people, works, places, events, groups and concepts in one graph (95,118 nodes on 6 December 2026) and lets a
 reader explore a record's neighbourhood, trace the road between two records, filter by Hijri century, and export the
 view as GraphML, JSON-LD, CSV or BibTeX. Any view has a stable address.
 
 Its limits, stated plainly: the records were drafted by AI agents from sources each record names, and most have not
-been read by a human editor; the teacher-student network is thin (689 relations); it is a finding aid with sources
+been read by a human editor; the teacher-student network is thin (706 relations); it is a finding aid with sources
 attached, not an authority. Corrections are welcome through the repository.
 ```
 
