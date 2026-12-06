@@ -1,0 +1,10 @@
+id: person/al-khal-i
+class: person
+label: { ar: "الخلعي" }
+summary:
+  ar: "موسيقي مصري من المشتغلين بالأدب، لحن خمسًا وثلاثين رواية مسرحية وجمع تلاحينها في كتاب مطبوع، وألف كتابين هما الموسيقى الشرقي ونيل الأماني في ضروب الأغاني، وكان حلو الصوت ويضرب على العود."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-41" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: وتوفي بالقاهرة (2) . — vol. 7 p. 12", sources: [source/al-aalam] }

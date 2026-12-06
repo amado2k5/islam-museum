@@ -23,7 +23,9 @@ born: { edtf: "1218", hijri: "0615", calendar: gregorian, precision: year, deriv
 died: { edtf: "1296", hijri: "0695", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Fawat al-Wafayat. al-Zirikli prints 695 AH = 1296 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}, agreeing with the card.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: born_in, target: place/cairo, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q85)" }
-  - { type: died_in, target: place/cairo, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 5 p. 63: died in Cairo" }
+  - { type: died_in, target: place/cairo, sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam], confidence: high, note: "al-Zirikli, al-A'lam, vol. 5 p. 63: died in Cairo" }
+  - { type: authored, target: work/diuan-shr-24934286ea06, note: "شاهد المصدر: له \" ديوان شعر \" كبير، في سبعة مجلدات — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: authored, target: work/nazm-darh-al-ghuas-94f9ffece322, note: "شاهد المصدر: وله \" نظم درة الغواص - خ \". و \" شرحه - خ \" — vol. 5 p. 63", sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q12215647

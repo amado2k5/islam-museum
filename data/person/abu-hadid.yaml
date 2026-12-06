@@ -1,0 +1,13 @@
+id: person/abu-hadid
+class: person
+label: { ar: "أبو حديد" }
+summary:
+  ar: "تخرج في القسم الأدبي من مدرسة المعلمين العليا عام 1914، واشتغل في التعليم بمصر وليبيا والمغرب. كان من أعضاء المجمع اللغوي بالقاهرة، ومن دعاة إطلاق النظم من قيود القوافي، وله نحو ثلاثين كتابا أكثرها قصص، وترجم كتاب دعائم السلام عن الإنكليزية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-39" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-majm-al-laghui, note: "شاهد المصدر: من أعضاء المجمع اللغوي بالقاهرة — vol. 6 p. 329", sources: [source/al-aalam] }
+  - { type: authored, target: work/sahaif-man-hiah-73e23319ddba, note: "شاهد المصدر: منها الكتب المطبوعة الآتية: ⁦(صحائف من حياة)⁩ — vol. 6 p. 329", sources: [source/al-aalam] }
+  - { type: authored, target: work/maqtal-sidana-uthman-aab7147d862d, note: "شاهد المصدر: ⁦(مقتل سيدنا عثمان)⁩ — vol. 6 p. 329", sources: [source/al-aalam] }
+  - { type: authored, target: work/sirah-umar-makram-661c758bf21f, note: "شاهد المصدر: ⁦(سيرة عمر مكرم)⁩ — vol. 6 p. 329", sources: [source/al-aalam] }

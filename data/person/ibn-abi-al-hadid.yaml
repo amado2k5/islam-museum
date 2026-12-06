@@ -15,9 +15,10 @@ gender: male
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
-  - { type: born_in, target: place/al-madain, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/al-madain, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/al-aalam] }
   - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - {type: born_in, target: place/ctesiphon, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - { type: authored, target: work/sharh-nahj-al-balaghh-87d3a398092b, note: "شاهد المصدر: له ⁦(شرح نهج البلاغة - ط)⁩ — vol. 3 p. 289", sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "وفيات الأعيان لابن خلكان — الجزء الخامس ⁦(عارضة داخل ترجمة ابن الأثير)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
@@ -28,7 +29,7 @@ external_ids:
   wikidata: Q3777146
   biblissima: "Q16803"
   viaf: "69031653"
-sources: [source/wafayat-ayan, source/biblissima, source/wikidata]
+sources: [source/wafayat-ayan, source/biblissima, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3

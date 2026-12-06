@@ -1,0 +1,14 @@
+id: person/abu-nasr-ahmad-ibn-muhammad-ibn-ahmad-ibn-hassanun-al-narsi
+class: person
+label: { ar: "أبو نَصْر أحمد بن محمد بن أحمد بن حَسْنون النَرْسِي" }
+summary:
+  ar: "سمع أبو نَصْر أحمد بن محمد بن أحمد بن حَسْنون النَرْسِي من أبي جعفر محمد بن عمرو الرزاز، وأبي عمرو بن السمّاك، وأحمد بن سلمان النجّاد، ومحمد بن عثمان بن ثابت الصيدلاني، وعلي بن إدريس السُتوري، وأحمد بن عثمان بن بويان المقرئ."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-1" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/aba-jafar-muhammad-ibn-mru-al-razaz, note: "شاهد المصدر: سمع أبا جعفر محمد بن عمرو الرَزَّاز — reader page 241", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/aba-mru-ibn-al-samak, note: "شاهد المصدر: وأبا عَمرو بن السَمَّاك — reader page 241", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/ahmad-ibn-salman-al-najad, note: "شاهد المصدر: وأحمد ابن سَلْمَان النَجَّاد — reader page 241", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/muhammad-ibn-uthman-ibn-thabit-al-sidalani, note: "شاهد المصدر: ومحمد بن عثمان بن ثابت الصَيْدَلاني — reader page 241", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/ali-ibn-idris-al-saturi, note: "شاهد المصدر: وعَلِي بن إدْرِيس السُتُوري — reader page 241", sources: [source/mutanif-khatib-shamela-1603] }

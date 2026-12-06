@@ -24,7 +24,8 @@ died: { edtf: "540~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: traveled_to, target: place/al-qays, note: "From text: سافر إلى بيزنطة مع امرئ القيس", sources: [source/encyclopaedia-of-islam-2] }
   - { type: related_to, target: person/imru-al-qays-ibn-hujr, note: "Travelled with him to Byzantium.", sources: [source/encyclopaedia-of-islam-2] }
-sources: [source/encyclopaedia-of-islam-2]
+  - { type: lived_in, target: place/al-hira, note: "شاهد المصدر: وأقام في الحيرة مدة — vol. 5 p. 83", sources: [source/al-aalam] }
+sources: [source/encyclopaedia-of-islam-2, source/al-aalam]
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam, 2nd ed. (Brill), vol. 1, PDF p. 474, entry 'AL-DUBAI' (signed Ch. Pellat; the headword is printed AI-DUBAI in the harvest) (EI2 entry, batch ei2-b012 seq 280)"

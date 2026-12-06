@@ -1,0 +1,11 @@
+id: person/abu-bakr-al-khatib
+class: person
+label: { ar: "أبو بكر الخطيب" }
+summary:
+  ar: "حكم أبو بكر الخطيب بتزوير كتاب ادّعى يهودي أنه من رسول الله بإسقاط الجزية عن خيبر، مستنداً إلى شهادة معاوية بن أبي سفيان وسعد بن معاذ. كما أقام في دمشق بالمئذنة الشرقية من الجامع يقرأ على الناس الحديث بصوت مسموع في أرجائه."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-1" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: عاد الخطيب مرة أخرى إلى بغداد — reader page 48", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: فأقام بدمشق بالمئذنة الشرقية من جامعها — reader page 49", sources: [source/mutanif-khatib-shamela-1603] }

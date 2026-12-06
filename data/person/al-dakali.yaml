@@ -1,0 +1,13 @@
+id: person/al-dakali
+class: person
+label: { ar: "الدكالي" }
+summary:
+  ar: "الدكالي مغربي وُلد وتوفي في سلا، تولى أعمالا كتابية وقضائية وكان من مراجع المستشرقين. من كتبه أدواح البستان في أخبار العدوتين، وهو مخطوط عند ورثته في 80 كراسة، وإتحاف الملا بأخبار الرباط وسلا وهو أرجوزة في ثلاثة آلاف بيت."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-35" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/sal, note: "شاهد المصدر: مولده ووفاته في ⁦(سلا)⁩ — vol. 6 p. 305", sources: [source/al-aalam] }
+  - { type: died_in, target: place/sal, note: "شاهد المصدر: مولده ووفاته في ⁦(سلا)⁩ — vol. 6 p. 305", sources: [source/al-aalam] }
+  - { type: authored, target: work/aduah-al-bastan-fi-akhbar-al-dutin-25a91e08a55a, note: "شاهد المصدر: من كتبه (أدواح البستان في أخبار العدوتين — vol. 6 p. 305", sources: [source/al-aalam] }
+  - { type: authored, target: work/athaf-al-mala-bakhabar-al-rabat-wasla-3ce470c388c2, note: "شاهد المصدر: و ⁦(إتحاف الملا بأخبار الرباط وسلا - خ)⁩ — vol. 6 p. 305", sources: [source/al-aalam] }

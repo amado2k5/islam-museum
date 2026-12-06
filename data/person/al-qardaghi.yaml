@@ -1,0 +1,10 @@
+id: person/al-qardaghi
+class: person
+label: { ar: "القرداغي" }
+summary:
+  ar: "فاضل من أهل قره داغ من أعمال السليمانية بالعراق، ولد بها وقرأ على أبيه الذي كان فقيهاً لكردستان العراق. انتقل إلى بغداد سنة 1275 هـ وتردد بينها وبين بلده، وله كتب في النحو والبيان والمنطق."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-23" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/qarh-dagh, note: "شاهد المصدر: من أهل ⁦(قره داغ)⁩ من أعمال السليمانية بالعراق. ولد بها — vol. 3 p. 334", sources: [source/al-aalam] }

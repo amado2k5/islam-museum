@@ -1,0 +1,10 @@
+id: person/al-bahili-d300
+class: person
+label: { ar: "الباهلي" }
+summary:
+  ar: "هو واعظ من كبار المعتزلة ومن أهل البصرة، كان مقدما في علم الكلام والأخبار والأشعار. له كتب منها إعجاز القرآن والتوحيد والأصول، وكان يحفظ شعر بشر بن المعتمر كله ويستعين به في قصصه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-36" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/basra, note: "شاهد المصدر: من أهل البصرة — vol. 6 p. 311", sources: [source/al-aalam] }

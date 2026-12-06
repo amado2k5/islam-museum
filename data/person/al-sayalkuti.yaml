@@ -1,0 +1,12 @@
+id: person/al-sayalkuti
+class: person
+label: { ar: "السيالكوتي" }
+summary:
+  ar: "فاضل من أهل سيالكوت التابعة للاهور بالهند، اتصل بالسلطان شاه جهان فأكرمه وأنعم عليه بضياع تكفيه مؤنة العيش. ألّف حاشية على تفسير البيضاوي لم تكمل، وحاشية على شرح العقائد النسفية بعنوان زبدة الأفكار، وحاشية على الجرجاني في المنطق، وحاشية على المطول في البلاغة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-15" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/sialkot, note: "شاهد المصدر: من أهل سيالكوت التابعة للاهور — vol. 3 p. 283", sources: [source/al-aalam] }
+  - { type: authored, target: work/zabdah-al-afkar-d86d484d48a9, note: "شاهد المصدر: و ⁦(زبدة الأفكار - ط)⁩ حاشية على شرح العقائد النسفية — vol. 3 p. 283", sources: [source/al-aalam] }
+  - { type: authored, target: work/hashih-ali-tafsir-al-bidaui-d527d74b9e7d, note: "شاهد المصدر: و ⁦(حاشية على تفسير البيضاوي - ط)⁩ لم تكمل — vol. 3 p. 283", sources: [source/al-aalam] }

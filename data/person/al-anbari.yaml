@@ -33,3 +33,4 @@ status:
   completeness: 1
 relations:
   - { type: lived_in, target: place/al-anbar, note: "Place association from the person's nisba/name (anbari); denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: من أهل بغداد — vol. 6 p. 312", sources: [source/al-aalam] }

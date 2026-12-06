@@ -19,3 +19,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## وفاته
 ذكر ابن القادسي أن وفاة خالد كانت سنة ثلاث وستين ومائة. {cite:wafayat-ihsan-abbas vol. 1 p. 332} ذكر ابن عساكر أن خالداً توفي سنة خمس وستين ومائة. {cite:wafayat-ihsan-abbas vol. 1 p. 332}
+
+## التعريف
+كان أبوه برمك من مجوس بلخ. {cite:al-aalam vol. 2 p. 295}
+
+## سيرته
+تقلد خالد قسمة الغنائم بين الجند في عسكر قحطبة ابن شبيب بخراسان. {cite:al-aalam vol. 2 p. 295} أقره السفاح على الغنائم وجعل إليه ديوان الخراج وديوان الجند. {cite:al-aalam vol. 2 p. 295}
+
+## ما ورد في المصدر
+قال المسعودي: لم يبلغ مبلغ خالد أحد من ولده. {cite:al-aalam vol. 2 p. 295}

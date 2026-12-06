@@ -1,0 +1,12 @@
+id: person/muhammad-al-sunusi
+class: person
+label: { ar: "محمد السنوسي" }
+summary:
+  ar: "هو من شعراء تهامة، سكن جازان وتوفي بها، واشتغل بالأدب والقضاء. ذكرت مجلة المنهل أنه نفخ في صور الأدب الحديث في جازان، وأورد كتاب شعراء الجنوب نماذج من نظمه الذي أكثره مديح وإطراء للقائمين بالإصلاح في تلك البلاد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-35" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/mecca, note: "شاهد المصدر: تهامة ⁦(على البحر الأحمر في جنوب المملكة العربية السعودية)⁩ ولد بمكة، — vol. 6 p. 305", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/jazan, note: "شاهد المصدر: وسكن ⁦(جازان)⁩ وتوفي بها — vol. 6 p. 305", sources: [source/al-aalam] }
+  - { type: died_in, target: place/jazan, note: "شاهد المصدر: وسكن ⁦(جازان)⁩ وتوفي بها — vol. 6 p. 305", sources: [source/al-aalam] }

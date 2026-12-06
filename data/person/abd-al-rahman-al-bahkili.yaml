@@ -1,0 +1,10 @@
+id: person/abd-al-rahman-al-bahkili
+class: person
+label: { ar: "عبد الرحمن البهكلي" }
+summary:
+  ar: "مؤرخ يمني وُلد في صبيا وتنقل بينها وبين صنعاء، وعيّنه المنصور حاكماً في بيت الفقيه. له كتاب نفح العود بذكر دولة الشريف حمود، ذكر فيه الحوادث بتهامة اليمن إلى سنة 1225 هـ، ومات متأثراً من سم دُس له."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-18" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/sabia, note: "شاهد المصدر: ولد بمدينة صبيا — vol. 3 p. 298", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/mudrik-ibn-hawt
+class: person
+label: { ar: "مُدْرك بن حَوْط" }
+summary:
+  ar: "سمع مُدرك بن حوط من عبد الله بن مسعود، وروى عنه الحسن البصري. وقد حدث الحسن عن عبد الله بن مسعود في موضوع الدجال."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-2" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/abdullah-ibn-masud, note: "شاهد المصدر: سمع عبدَ الله بن مسعُود — reader page 275", sources: [source/mutanif-khatib-shamela-1603] }

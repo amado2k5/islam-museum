@@ -30,3 +30,4 @@ provenance:
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/cairo, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }
+  - { type: born_in, target: place/cairo, note: "شاهد المصدر: ولد في القاهرة — vol. 6 p. 328", sources: [source/al-aalam] }

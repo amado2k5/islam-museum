@@ -1,0 +1,10 @@
+id: person/rabah-ibn-al-walid-ibn-yazid-al-dimari
+class: person
+label: { ar: "رَبَاح بن الوَلِيد بن يَزيد الذِمَارِي" }
+summary:
+  ar: "روى عن إبراهيم بن أبي عبلة، وذكر يحيى بن حسن التنيسي أنه سماه الوليد بن رباح في رواياته."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-5" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/ibrahim-ibn-abi-abla, note: "شاهد المصدر: حدث عن إبراهيم بن أبي عَبْلَة — reader page 367", sources: [source/mutanif-khatib-shamela-1603] }

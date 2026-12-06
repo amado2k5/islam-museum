@@ -1,0 +1,10 @@
+id: person/al-jashatimi
+class: person
+label: { ar: "الجشتيمي" }
+summary:
+  ar: "مؤرخ من فقهاء المالكية، ونسبته إلى أجشتيم من قرى السوس في المغرب. من كتبه كتاب الحضيكيون في التاريخ، وله كتاب بعنوان إعراب القرآن."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-20" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-hadikiun-fi-al-tarikh-6ef6f4e37fd9, note: "شاهد المصدر: من كتبه ⁦(الحضيكيون في التاريخ - خ)⁩ — vol. 3 p. 314", sources: [source/al-aalam] }

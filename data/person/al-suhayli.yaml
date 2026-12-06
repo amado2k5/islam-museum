@@ -24,8 +24,9 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-30
 external_ids: { wikidata: "Q4703267", viaf: "90041432" }
-sources: [source/shadharat-dhahab, source/wikidata]
+sources: [source/shadharat-dhahab, source/wikidata, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: authored, target: work/al-rawd-al-unuf, note: "the work record's authors field names this record", sources: [source/rawd-unuf-wakil-v6, source/al-rawd-al-unf, source/shadharat-dhahab] }
   - { type: lived_in, target: place/al-andalus, note: "Place association from the person's nisba/name ⁦(الأندلسي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: born_in, target: place/malaga, note: "شاهد المصدر: ولد في مالقة، وعمي وعمره 17 سنة — vol. 3 p. 313", sources: [source/al-aalam] }

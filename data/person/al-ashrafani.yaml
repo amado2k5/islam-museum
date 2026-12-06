@@ -1,0 +1,11 @@
+id: person/al-ashrafani
+class: person
+label: { ar: "الأشرفاني" }
+summary:
+  ar: "مؤرخ قصصي من علماء بني معروف ⁦(الدروز)⁩، نسبته إلى الأشرفية من قرى الغوطة بدمشق. كان معاصراً للإمارة المعنية في لبنان بعد مقتل الأمير فخر الدين، وقام برحلات كثيرة، وفرغ من تصنيف كتابه سنة 1070 هـ، ولم يعرف تاريخ وفاته ولا مولده."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-42" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/bani-mruf, note: "شاهد المصدر: مؤرخ قصصي من علماء بني معروف ⁦(الدروز)⁩ — vol. 7 p. 17", sources: [source/al-aalam] }
+  - { type: authored, target: work/mdah-al-arafin-fi-qass-al-nabiin-walamam-73c576edf4c3, note: "شاهد المصدر: وصنف كتاب ⁦(عمدة العارفين في قصص النبيين والأمم السالفين - خ)⁩ — vol. 7 p. 17", sources: [source/al-aalam] }

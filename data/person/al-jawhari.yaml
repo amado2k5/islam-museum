@@ -1,0 +1,10 @@
+id: person/al-jawhari
+class: person
+label: { ar: "الجوهري" }
+summary:
+  ar: "وُلد الجوهري في سامراء، وكان قاضياً وفقيهاً حاسباً عاقلاً. تولى القضاء في مصر سنة 313هـ، وصُرف عنه سنة 314هـ، ولديه كتاب في الحساب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-18" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/samarra, note: "شاهد المصدر: ولد في سامراء — vol. 3 p. 299", sources: [source/al-aalam] }

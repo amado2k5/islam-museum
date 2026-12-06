@@ -1,0 +1,10 @@
+id: person/ibn-zakur
+class: person
+label: { ar: "ابن زاكور" }
+summary:
+  ar: "هو محمد بن قاسم الفاسي، أديب فاس في عصره، وُلد وتوفي فيها. من كتبه المعرب المبين، وإيضاح المبهم من لامية العجم، ونشر أزاهر البستان، وعنوان النفاسة، والروض الأريض، وأنفع الوسائل."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-41" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/fez, note: "شاهد المصدر: أديب فاس في عصره، مولده ووفاته فيها — vol. 7 p. 7", sources: [source/al-aalam] }

@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam, source/wikidata, source/tahdhib-al-kamal-mizzi, source/siyar-alam-nubala]
+sources: [source/al-aalam, source/wikidata, source/tahdhib-al-kamal-mizzi, source/siyar-alam-nubala, source/tarikh-fallas-shamela-30111]
 external_ids:
   wikidata: Q12228530
   viaf: "15149717458910951934"
@@ -32,6 +32,7 @@ relations:
   - { type: lived_in, target: place/basra, note: "Place association from the person's nisba/name ⁦(البصري)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
   - { type: lived_in, target: place/baghdad, note: "Al-Zirikli, al-A'lam vol. 5 p. 82: he settled in Baghdad.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
   - { type: died_in, target: place/samarra, note: "Al-Zirikli, al-A'lam vol. 5 p. 82: died at Surra man Ra'a (Samarra).", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - { type: born_in, target: place/basra, note: "شاهد المصدر: ولد عمرو الباهلي في مدينة البصرة — reader page 1", sources: [source/tarikh-fallas-shamela-30111] }
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, 15th ed. 2002, entry read in full from the local OpenITI text"

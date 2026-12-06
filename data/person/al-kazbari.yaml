@@ -1,0 +1,11 @@
+id: person/al-kazbari
+class: person
+label: { ar: "الكزبري" }
+summary:
+  ar: "كان الكزبري عالماً بالحديث على المذهب الشافعي من أهل دمشق، وصفه البيطار بمحدث الديار الشامية، وتوفي في مكة وهو حاج."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-22" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: من أهل دمشق — vol. 3 p. 333", sources: [source/al-aalam] }
+  - { type: died_in, target: place/mecca, note: "شاهد المصدر: توفي بمكة حاجا — vol. 3 p. 333", sources: [source/al-aalam] }

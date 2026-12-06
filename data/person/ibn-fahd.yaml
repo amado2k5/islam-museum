@@ -1,0 +1,11 @@
+id: person/ibn-fahd
+class: person
+label: { ar: "ابن فهد" }
+summary:
+  ar: "ابن فهد مؤرخ من بيت علم، وُلد وتوفي في مكة، ورحل إلى مصر والشام وغيرهما. من كتبه: إتحاف الورى بأخبار أم القرى، والتبيين في تراجم الطبريين، وذيل تاريخ مكة للتقي الفاسي، وبذل الجهد في من سمي بفهد، والمشارق المنيرة في ذكر بني ظهيرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-26" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/mecca, note: "شاهد المصدر: مولده ووفاته بمكة — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: died_in, target: place/mecca, note: "شاهد المصدر: مولده ووفاته بمكة — vol. 5 p. 63", sources: [source/al-aalam] }

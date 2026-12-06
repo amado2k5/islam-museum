@@ -1,0 +1,11 @@
+id: person/shahrdar-ibn-shiruyiyya
+class: person
+label: { ar: "شهردار بن شيروية" }
+summary:
+  ar: "هو من أهل همذان ورجال الحديث، ويتصل نسبه بالضحاك بن فيروز الديلمي الصحابي. له كتاب مسند الفردوس في 407 ورقات، واختصر كتاب فردوس الأخيار لوالده شيروية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-10" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/hamadhan, note: "شاهد المصدر: من أهل همذان — vol. 3 p. 179", sources: [source/al-aalam] }
+  - { type: authored, target: work/masnad-al-fardus, note: "شاهد المصدر: له ⁦(مسند الفردوس - خ)⁩ في 407 ورقات — vol. 3 p. 179", sources: [source/al-aalam] }

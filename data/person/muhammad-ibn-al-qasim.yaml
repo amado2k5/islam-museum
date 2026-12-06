@@ -14,8 +14,6 @@ periods: [period/umayyad]
 born: { edtf: "695", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Baladhuri (Futuh al-Buldan) Agrees with Wikidata Q32991 (P569, a statement without a reference), item revision 2555860859, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "715", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Baladhuri (Futuh al-Buldan) Agrees with Wikidata Q32991 (P570, a statement without a reference), item revision 2555860859, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
-  - { type: participated_in, target: event/daybul-siege, note: "the event record's sides field names this commander (event/daybul-siege)", sources: [source/futuh-buldan-maarif-1407] }
-  - { type: participated_in, target: event/dahir-battle, note: "the event record's sides field names this commander (event/dahir-battle)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-sind-89, role: "القائد الفاتح", sources: [source/umayyad-birth-to-fall-2006] }
   - { type: born_in, target: place/taif, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q182640)" }
   - { type: died_in, target: place/damascus, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q3766)" }
@@ -26,6 +24,6 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-12
 external_ids: { wikidata: "Q32991", viaf: "297309011" }
-sources: [source/futuh-buldan-maarif-1407, source/umayyad-birth-to-fall-2006, source/salabi-umayyad-state-2020, source/wikidata]
+sources: [source/futuh-buldan-maarif-1407, source/umayyad-birth-to-fall-2006, source/salabi-umayyad-state-2020, source/wikidata, source/al-aalam]
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

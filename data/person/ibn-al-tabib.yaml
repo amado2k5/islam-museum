@@ -1,0 +1,10 @@
+id: person/ibn-al-tabib
+class: person
+label: { ar: "ابن الطبيب" }
+summary:
+  ar: "كان ابن الطبيب شيخ أطباء دمشق ورئيسهم في عصره، ولديه رياسة الأطباء بمصر والشام. خدم الملك العادل وعالج الكامل، وله تصانيف في الطب منها اختصار الحاوي ومسائل في الطب. وُلد وتوفي في دمشق، وعرض له ثقل في لسانه ثم خرس."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-20" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/damascus, note: "شاهد المصدر: مولده ووفاته في دمشق — vol. 3 p. 317", sources: [source/al-aalam] }

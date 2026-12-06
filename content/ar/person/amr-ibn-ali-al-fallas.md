@@ -10,3 +10,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مكانته في الأحاديث وأعماله
 كان من المحفوظين الموثوقين للأحاديث، ويذكر الزركلي أن هناك من يضعه فوق ابن المديني دون ذكر أي منها {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}. كتب "مسند"، وعملا عن العيوب، و"الإلال"، و"الطريقة"، وكتابا من التفسيرات القرآنية "التفسير". {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}.
+
+## التعريف
+يُعدّ عمرو بن علي الفلاس من روّاد المدرسة النقدية البصرية. {cite:tarikh-fallas-shamela-30111 reader page 1}
+
+## سيرته
+وُلد عمرو بن علي الفلاس في مدينة البصرة. {cite:tarikh-fallas-shamela-30111 reader page 1} وُلد عمرو بن علي الفلاس بعد الستين ومئة هجرية. {cite:tarikh-fallas-shamela-30111 reader page 1} حضر عمرو بن علي الفلاس مجلس حماد بن زيد وهو صبي. {cite:tarikh-fallas-shamela-30111 reader page 2}
+
+## مؤلفاته
+ألف عمرو بن علي الفلاس كتاب التاريخ الذي سمعه منه عبد الله بن مسرة. {cite:tarikh-fallas-shamela-30111 reader page 2}

@@ -1,0 +1,10 @@
+id: person/al-faiz-bin-nasr-allah
+class: person
+label: { ar: "الفائز بنصر الله" }
+summary:
+  ar: "كان الفائز بنصر الله من ملوك الدولة الفاطمية بمصر، وبويع له بالخلافة بعد وفاة أبيه وهو طفل. تولى عباس بن أبي الفتوح تدبير شؤونه، ومات صغيرا في القاهرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-32" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/cairo, note: "شاهد المصدر: مولده ووفاته في القاهرة — vol. 5 p. 101", sources: [source/al-aalam] }

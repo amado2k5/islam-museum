@@ -1,0 +1,1 @@
+- vastminer-tarikh-fallas-1: 25 records, 40 sentences from windows 1,10,11,100,102,104,106,107,108 of tarikh-fallas; funnel in verification/funnel.json

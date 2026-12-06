@@ -1,0 +1,11 @@
+id: person/al-nawjabadhi
+class: person
+label: { ar: "النوجاباذي" }
+summary:
+  ar: "فقيه من علماء الحنفية، من أهل بخارى ونسبته إلى النوجاباذ. زار دمشق واستقر ببغداد إماماً للمستنصرية، ومن كتبه كشف الأسرار في الإبهام لرفع الأوهام وتلخيص القدوري."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-36" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/kashf-al-asrar, note: "شاهد المصدر: من كتبه ⁦(كشف الأسرار)⁩ في الإبهام لرفع الأوهام — vol. 6 p. 313", sources: [source/al-aalam] }
+  - { type: authored, target: work/talkhis-al-qaduri-c6a920c25735, note: "شاهد المصدر: و ⁦(تلخيص القدوري)⁩ — vol. 6 p. 314", sources: [source/al-aalam] }

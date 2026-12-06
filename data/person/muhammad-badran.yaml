@@ -1,0 +1,10 @@
+id: person/muhammad-badran
+class: person
+label: { ar: "محمد بدران" }
+summary:
+  ar: "محمد بدران أستاذ الفلسفة بكلية أصول الدين بجامعة الأزهر ومصري، أحرز الدكتوراه بأطروحة عن كتاب الملل والنحل للشهرستاني. له كتاب الفلسفة الحديثة في الميزان وتأسيس القواعد من القرآن، وشارك عبد الحميد العبادي في ترجمة تاريخ المسألة المصرية، وتوفي في القاهرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-39" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: وتوفي بالقاهرة (1) — vol. 6 p. 327", sources: [source/al-aalam] }

@@ -1,0 +1,11 @@
+id: person/muhammad-ali-al-abbad
+class: person
+label: { ar: "محمد علي العابد" }
+summary:
+  ar: "ولد محمد علي العابد في دمشق، وعمل وزيرا مفوضا بواشنطن بين 1905 و1908 م. عين وزيرا للمالية في سورية بعد الحرب العالمية الأولى، ثم تولى رئاسة الجمهورية السورية بين 1932 و1936 م، وهو أول من سمي بهذا المنصب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-35" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/damascus, note: "شاهد المصدر: ولد في دمشق — vol. 6 p. 304", sources: [source/al-aalam] }
+  - { type: buried_in, target: place/damascus, note: "شاهد المصدر: بباريس، ودفن بدمشق (1) . — vol. 6 p. 304", sources: [source/al-aalam] }

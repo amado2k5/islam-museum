@@ -1,0 +1,14 @@
+id: person/al-zarqani
+class: person
+label: { ar: "الزرقاني" }
+summary:
+  ar: "وُلد ومات في مصر، ومن كتبه شرح مختصر سيدي خليل في الفقه، وشرح العزية، وله رسالة في الكلام على إذا."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-14" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/misr, note: "شاهد المصدر: ولد ومات بمصر — vol. 3 p. 272", sources: [source/al-aalam] }
+  - { type: died_in, target: place/misr, note: "شاهد المصدر: ولد ومات بمصر — vol. 3 p. 272", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-makhtasr-sidi-khalil-2ff97e835e56, note: "شاهد المصدر: من كتبه ⁦(شرح مختصر سيدي خليل - ط)⁩ فقه — vol. 3 p. 272", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-zih-684f3a2c7530, note: "شاهد المصدر: و ⁦(شرح العزية - خ)⁩ — vol. 3 p. 272", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-kalam-ali-adha-d88bfaf7a2d8, note: "شاهد المصدر: ورسالة في ⁦(الكلام على إذا - خ)⁩ — vol. 3 p. 272", sources: [source/al-aalam] }

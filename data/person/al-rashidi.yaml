@@ -1,0 +1,10 @@
+id: person/al-rashidi
+class: person
+label: { ar: "الرشتي" }
+summary:
+  ar: "ولد في كربلاء وتعلّم في رشت وطهران، ثم استقر في النجف حتى وفاته. من كتبه كشف الاشتباه والبيان في تفسير القرآن."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-15" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/karbala, note: "شاهد المصدر: ولد في كربلاء — vol. 3 p. 278", sources: [source/al-aalam] }

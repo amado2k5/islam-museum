@@ -1,0 +1,15 @@
+id: person/ibn-rashid
+class: person
+label: { ar: "ابن رشيد" }
+summary:
+  ar: "رحالة وعالم بالأدب عارف بالتفسير والتاريخ، ولد في سبتة وتولى الخطابة بجامع غرناطة الأعظم. رحل إلى مصر والشام والحرمين سنة 683 هـ، وصنف رحلة سماها ملء العيبة في ستة مجلدات، ومن كتبه تلخيص القوانين والسنن الأبين، وله كتاب ترجمان التراجم على أبواب البخاري لم يتمه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-37" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/ceuta, note: "شاهد المصدر: ولد بسبتة، وولي الخطابة بجامع غرناطة الأعظم — vol. 6 p. 314", sources: [source/al-aalam] }
+  - { type: died_in, target: place/fez, note: "شاهد المصدر: وولي الخطابة بجامع غرناطة الأعظم، ومات بفاس. — vol. 6 p. 314", sources: [source/al-aalam] }
+  - { type: authored, target: work/mal-al-ibah-7ee8b5d036a9, note: "شاهد المصدر: وصنف رحلة سماها (ملء العيبة فيما جمع بطول الغيبة — vol. 6 p. 314", sources: [source/al-aalam] }
+  - { type: authored, target: work/talkhis-al-quanin-b0dd30a4714c, note: "شاهد المصدر: ومن كتبه ⁦(تلخيص القوانين)⁩ نحو — vol. 6 p. 314", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-sann-al-abin-fa9d0c98f131, note: "شاهد المصدر: و (السنن الأبين، والمورد الأمعن، في المحاكمة بين الإمامين — vol. 6 p. 314", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarjaman-al-tarajm-be30d75412e3, note: "شاهد المصدر: و ⁦(ترجمان التراجم)⁩ على أبواب البخاري، لم يتمه — vol. 6 p. 314", sources: [source/al-aalam] }

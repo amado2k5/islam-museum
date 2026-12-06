@@ -13,3 +13,12 @@ provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model:
 
 ## وفاته
 يجعل الزركلي وفاته سنة 1198هـ ⁦(1784م)⁩ دون ذكر لمولده. {cite:al-aalam vol. 3 p. 302}
+
+## التعريف
+هو فقيه أصولي مغربي. {cite:al-aalam vol. 3 p. 302}
+
+## سيرته
+قدم إلى مصر وجاور بالأزهر. {cite:al-aalam vol. 3 p. 302}
+
+## مؤلفاته
+له حاشية على شرح المحلى في أصول الفقه في جزأين. {cite:al-aalam vol. 3 p. 302}

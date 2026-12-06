@@ -1,0 +1,10 @@
+id: person/al-nasir-ibn-al-hanbali
+class: person
+label: { ar: "الناصح ابن الحنبلي" }
+summary:
+  ar: "هو عبد الرحمن بن نجم بن عبد الوهاب الجزري، أصله من شيراز وُلد وتوفي في دمشق. عالم بفقه الحنابلة ومؤرخ، رحل إلى العراق ومصر والحجاز وفلسطين، وحضر فتح القدس مع صلاح الدين، ومن كتبه أسباب الحديث."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-23" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/damascus, note: "شاهد المصدر: ومولده ووفاته بدمشق — vol. 3 p. 340", sources: [source/al-aalam] }

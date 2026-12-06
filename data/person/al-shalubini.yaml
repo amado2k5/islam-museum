@@ -1,0 +1,10 @@
+id: person/al-shalubini
+class: person
+label: { ar: "الشلوبيني" }
+summary:
+  ar: "هو عمر بن محمد بن عمر بن عبد الله الأزدي، أبو علي، نسبة إلى حصن الشلوبين أو شلوبينية بجنوب الأندلس. وُلد وتوفي في إشبيلية، ويُعد من كبار العلماء في النحو واللغة، وألف كتاب القوانين ومختصره التوطئة، وشرح المقدمة الجزولية كبيراً وصغيراً، واشتهر بحدة المزاج."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-26" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-maqdamh-al-jazulih-6eb602148994, note: "شاهد المصدر: و \" شرح المقدمة الجزولية \" في النحو، كبير وصغير — vol. 5 p. 62", sources: [source/al-aalam] }

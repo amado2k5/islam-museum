@@ -20,7 +20,7 @@ relations:
   - { type: lived_in, target: place/nawbahar, confidence: low, note: "Associated with النوبهار per the record's own summary text; relation type pending review.", sources: [source/tarikh-dawla-abbasiyya-taqqush] }
   - { type: member_of, target: group/barmakids, sources: [source/tarikh-dawla-abbasiyya-taqqush] }
   - { type: member_of, target: group/al-barmak, note: "شاهد المصدر: وأول من وزر من آل برمك خالد بن برمك — vol. 1 p. 332", sources: [source/wafayat-ihsan-abbas] }
-sources: [source/tarikh-dawla-abbasiyya-taqqush, source/wafayat-ihsan-abbas]
+sources: [source/tarikh-dawla-abbasiyya-taqqush, source/wafayat-ihsan-abbas, source/al-aalam]
 provenance:
   layer: own-research
   source: "تاريخ الدولة العباسية لمحمد سهيل طقّوش ⁦(ط7)⁩ ص 97"

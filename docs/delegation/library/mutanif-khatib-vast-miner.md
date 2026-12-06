@@ -1,0 +1,6 @@
+- vastminer-mutanif-khatib-1: 25 records, 74 sentences from windows 1,10,11,12,100,101,102,103,104,105,107,108 of mutanif-khatib; funnel in verification/funnel.json
+- vastminer-mutanif-khatib-2: 25 records, 84 sentences from windows 109,112,113,114,115,116,117,118,119,120,121,122,123,124 of mutanif-khatib; funnel in verification/funnel.json
+- vastminer-mutanif-khatib-3: 25 records, 87 sentences from windows 13,14,126,127,129,130,131,132,133,134,136,137,138,139,140,141 of mutanif-khatib; funnel in verification/funnel.json
+- vastminer-mutanif-khatib-4: 25 records, 88 sentences from windows 16,142,143,144,145,147,148,150,151,152,153,154,155,156,158,159 of mutanif-khatib; funnel in verification/funnel.json
+- vastminer-mutanif-khatib-5: 25 records, 87 sentences from windows 17,161,162,163,164,165,166,168,169,170,171,172,173,174,175,176 of mutanif-khatib; funnel in verification/funnel.json
+- vastminer-mutanif-khatib-6: 25 records, 95 sentences from windows 18,19,178,179,180,181,182,183,184,186,187,188,189,191,192,193,195 of mutanif-khatib; funnel in verification/funnel.json

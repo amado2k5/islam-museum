@@ -1,0 +1,10 @@
+id: person/ibn-asbagh-d620
+class: person
+label: { ar: "ابن أصبغ" }
+summary:
+  ar: "قاضٍ متفنن في العلوم، ولي قضاء بلنسية ثم مرسية ثم صُرف فسكن قرطبة. حج وأقام بمصر قليلاً ثم عاد ومات بمراكش. له كتب في الحلي وسيرة القضاة وأصول الدين والسيرة النبوية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-38" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-madhhabh-fi-al-hali-walashiat-d29cfaaff09c, note: "شاهد المصدر: له ⁦(المذهبة في الحلي والشيات - خ)⁩ — vol. 6 p. 323", sources: [source/al-aalam] }

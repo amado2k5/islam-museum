@@ -1,0 +1,15 @@
+id: person/al-sakuni
+class: person
+label: { ar: "السكوني" }
+summary:
+  ar: "هو مقرئ ومن فقهاء المالكية، شبيلي نزل بتونس. له عدة كتب منها التمييز والأربعين مسألة، واطلع المقري على فهرسته ونقل عنه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-26" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/tunis, note: "شاهد المصدر: شبيلي نزل بتونس — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-tamiiz-lama-audh-al-zamkhashri-man-al-e4ff4e5d394b, note: "شاهد المصدر: منها \" التمييز لما أودعه الزمخشري من الاعتزالات في تفسير الكتاب العزيز - خ \" — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-arbin-masalh-fi-asul-din-ali-madhhab-35dc9f04042f, note: "شاهد المصدر: و \" كتاب الأربعين مسألة في أصول الدين على مذهب أهل السنة - خ \" — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: authored, target: work/lahn-al-uam-fima-yatalq-blam-al-kalam-c6bcb9e19cbb, note: "شاهد المصدر: و \" لحن العوام فيما يتعلق بعلم الكلام - ط \" — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-ali-manzumah-al-aqsari-fi-al-tuhid-effdb891233d, note: "شاهد المصدر: و \" شرح على منظومة الأقصري في التوحيد - خ \" — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-manhaj-al-mashraq-fi-al-atarad-ali-ka-0aaab5923a29, note: "شاهد المصدر: و \" المنهج المشرق في الاعتراض على كثير من أهل المنطق - خ \" — vol. 5 p. 63", sources: [source/al-aalam] }

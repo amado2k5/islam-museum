@@ -1,0 +1,10 @@
+id: person/nawawi-al-jawi
+class: person
+label: { ar: "نووي الجاوي" }
+summary:
+  ar: "هو مفسر ومتصوف ومن فقهاء الشافعية، هاجر إلى مكة وتوفي بها، وعرفه تيمور بعالم الحجاز. له مصنفات كثيرة، من بينها مراح لبيد لكشف معنى القرآن المجيد، ومراقي تأليفه سنة 1289 هـ، وقمع الطغيان على منظومة شعب الإيمان، وقطر الغيث في شرح مسائل أبي الليث."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-37" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/mecca, note: "شاهد المصدر: هاجر إلى مكة، وتوفي بها — vol. 6 p. 318", sources: [source/al-aalam] }

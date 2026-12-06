@@ -24,7 +24,8 @@ died: { edtf: "1041", precision: year, status: tradition, derived: true }
 relations:
   - { type: died_in, target: place/nasaf, note: "The entry: preacher of Nasaf, died there.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
   - { type: died_in, target: place/transoxiana, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+  - { type: student_of, target: person/ibn-al-niazki, note: "شاهد المصدر: وكان المُسْتَغْفِريُّ كتب عن ابن النِيَازَكي وهو كَبير مُحَصِّل — reader page 293", sources: [source/mutanif-khatib-shamela-1603] }
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/mutanif-khatib-shamela-1603]
 external_ids:
   wikidata: Q25513062
 provenance:

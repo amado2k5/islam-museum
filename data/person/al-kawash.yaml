@@ -1,0 +1,10 @@
+id: person/al-kawash
+class: person
+label: { ar: "الكواش" }
+summary:
+  ar: "فاضل تونسي من الكاف له نظم، رحل متنكرا إلى طرابلس فالقسطنطينية هربا من اتهام الباشا علي، وعاد إلى تونس بعد زوال دولته، وله شرح الصلاة المشيشية مطبوع."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-12" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-salah-al-mashishih-6d4455cdd0f9, note: "شاهد المصدر: له ⁦(شرح الصلاة المشيشية - ط)⁩ — vol. 3 p. 190", sources: [source/al-aalam] }

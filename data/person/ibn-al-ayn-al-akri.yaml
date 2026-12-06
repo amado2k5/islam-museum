@@ -1,0 +1,15 @@
+id: person/ibn-al-ayn-al-akri
+class: person
+label: { ar: "ابن العماد العكري" }
+summary:
+  ar: "مؤرخ وفقيه وعالم بالأدب، ولد في صالحية دمشق وأقام في القاهرة مدة طويلة، ومات بمكة حاجا. له كتاب شذرات الذهب في ثمانية أجزاء، وشرح متن المنتهى في فقه الحنابلة، وشرح من حنث الأيمان بخطه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-16" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/salahih-damshaq, note: "شاهد المصدر: ولد في صالحية دمشق، وأقام في القاهرة مدة طويلة — vol. 3 p. 290", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/cairo, note: "شاهد المصدر: ولد في صالحية دمشق، وأقام في القاهرة مدة طويلة — vol. 3 p. 290", sources: [source/al-aalam] }
+  - { type: died_in, target: place/mecca, note: "شاهد المصدر: ومات بمكة حاجا — vol. 3 p. 290", sources: [source/al-aalam] }
+  - { type: authored, target: work/shadharat-al-dhahab, note: "شاهد المصدر: له ⁦(شذرات الذهب في أخبار من ذهب - ط)⁩ ثمانية أجزاء — vol. 3 p. 290", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-matn-al-mantahi-f268649b5363, note: "شاهد المصدر: و ⁦(شرح متن المنتهى)⁩ في فقه الحنابلة — vol. 3 p. 290", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-man-hanth-al-aiman-f24d80eb93ca, note: "شاهد المصدر: و ⁦(شرح من حنث الأيمان - خ)⁩ بخطه — vol. 3 p. 290", sources: [source/al-aalam] }
