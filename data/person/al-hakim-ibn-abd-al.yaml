@@ -1,0 +1,10 @@
+id: person/al-hakim-ibn-abd-al
+class: person
+label: { ar: "الحكم بن عبدل" }
+summary:
+  ar: "كان الحكم بن عبدل شاعرا أسديا من شعراء الدولة الأموية، أعرج وأحدب، ومنزله ومنشؤه الكوفة. ترك الوقوف بأبواب الملوك بسبب عرجه، وكتب حاجته على عصاه، وأخذ أربعة آلاف درهم من ابن هبيرة في واسط."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-19" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/kufa, note: "شاهد المصدر: وكان أعرج أحدب، ومنزله ومنشؤه الكوفة. — vol. 2 p. 201", sources: [source/wafayat-ihsan-abbas] }

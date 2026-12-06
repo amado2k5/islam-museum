@@ -14,5 +14,5 @@ died: { edtf: "704", calendar: gregorian, precision: year, derived: true, note: 
 relations:
   - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 external_ids: { wikidata: "Q4165518", viaf: "100626021" }
-sources: [source/fihrist-ibn-al-nadim, source/wikidata]
+sources: [source/fihrist-ibn-al-nadim, source/wikidata, source/wafayat-ihsan-abbas]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

@@ -16,3 +16,9 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## حكاية شخصية
 يروي أحمد أمين أن الشعراء مدحوا المهدي، وعندما انتهى مطي، بدأ خطابا بسلسلة متواصلة من نقل النبي عن المهدي. {cite:duha-islam p.304}
+
+## سيرته
+قدم مطيع بن إياس الكناني إلى بغداد في أيام المهدي مع حماد عجرد. {cite:wafayat-ihsan-abbas vol. 2 p. 211}
+
+## أخباره
+وقيل إن حماد عجرد أهدى إلى مطيع بن إياس غلاماً. {cite:wafayat-ihsan-abbas vol. 2 p. 212}
