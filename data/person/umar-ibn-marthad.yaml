@@ -13,6 +13,7 @@ periods: [period/umayyad]
 wings: [people]
 died: { edtf: "685~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: ~720, al-Shi'r wa'l-Shu'ara (Ibn Qutayba)" }
 relations:
+  - { type: participated_in, target: event/ibn-khazim-khurasan-civil-war, note: "the event record's sides field names this commander (event/ibn-khazim-khurasan-civil-war)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: died_in, target: place/talaqan, sources: [source/futuh-buldan-maarif-1407] }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1 }

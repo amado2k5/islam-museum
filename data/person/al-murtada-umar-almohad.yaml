@@ -26,6 +26,8 @@ external_ids: { wikidata: Q2822085 }
 sources: [source/wafayat-ayan, source/wikidata-al-murtada-umar-almohad]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/mudejar-revolt-1264, note: "the event record's sides field lists this participant (event/mudejar-revolt-1264)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/mongols-take-raqqa-658, note: "the event record's sides field lists this participant (event/mongols-take-raqqa-658)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari] }
   - { type: successor_of, target: person/said-al-mutadid-almohad, sources: [source/bayan-mughrib-idhari] }
   - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/wafayat-ayan], confidence: low }

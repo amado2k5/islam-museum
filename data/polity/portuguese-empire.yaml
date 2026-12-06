@@ -12,6 +12,9 @@ summary:
   id: "Sebuah kekaisaran global yang berbasis di Portugal (1415–1999)."
 wings: []
 relations:
+  - { type: participated_in, target: event/mughal-portuguese-war-1692, note: "the event record's sides field lists this participant (event/mughal-portuguese-war-1692)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/mughal-portuguese-conflicts, note: "the event record's sides field lists this participant (event/mughal-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/luso-adil-shahi-war, note: "the event record's sides field lists this participant (event/luso-adil-shahi-war)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/capture-of-muscat-1581, note: "the event record's sides field lists this participant (event/capture-of-muscat-1581)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ugentana-1536, note: "the event record's sides field lists this participant (event/battle-of-ugentana-1536)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-tednest-1514, note: "the event record's sides field lists this participant (event/battle-of-tednest-1514)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }

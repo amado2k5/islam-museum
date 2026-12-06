@@ -19,6 +19,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/lahore-humayun-reoccupies-962, note: "the event record's sides field lists this participant (event/lahore-humayun-reoccupies-962)", sources: [source/encyclopaedia-of-islam-2] }
+  - { type: participated_in, target: event/kalender-celebi-rebellion, note: "the event record's sides field lists this participant (event/kalender-celebi-rebellion)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/conquest-of-rhodes-928, note: "the event record's sides field names this commander (event/conquest-of-rhodes-928)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/conquest-of-buda-1541, note: "the event record's sides field lists this participant (event/conquest-of-buda-1541)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/capture-of-penon-de-velez-1522, note: "the event record's sides field lists this participant (event/capture-of-penon-de-velez-1522)", sources: [source/tarikh-islam-hasan-ibrahim] }

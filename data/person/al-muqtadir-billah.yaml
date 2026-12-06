@@ -25,6 +25,7 @@ faith:
     note: "Abbasid caliph; Sunni is the museum's explicit default frame for the caliphate."
     sources: [source/tarikh-khulafa-minhaj-1434]
 relations:
+  - { type: participated_in, target: event/muqtadir-deposition-restoration-317, note: "the event record's sides field lists this participant (event/muqtadir-deposition-restoration-317)", sources: [source/muntazam-ibn-al-jawzi, source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434] }
   - { type: participated_in, target: event/ibn-al-mutazz-caliphate-296, note: "the event record's sides field lists this participant (event/ibn-al-mutazz-caliphate-296)", sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-muktafi-billah, sources: [source/tarikh-khulafa-minhaj-1434] }

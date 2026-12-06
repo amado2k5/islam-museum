@@ -18,6 +18,7 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [persia-central-asia, anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/jalaluddin-takes-tiflis-623, note: "the event record's sides field names this commander (event/jalaluddin-takes-tiflis-623)", sources: [source/kamil-ibn-al-athir] }
   - { type: lived_in, target: place/khwarizm, confidence: low, note: "Associated with خوارزم per the record's own summary text; relation type pending review.", sources: [source/kamil-ibn-al-athir] }
   - {type: lived_in, target: place/khwarazm, confidence: low, note: Associated with خوارزم per the record's own summary text; relation type pending review., sources: [source/kamil-ibn-al-athir]}
 provenance:

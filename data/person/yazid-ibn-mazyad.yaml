@@ -13,6 +13,7 @@ periods: [period/abbasid-early]
 wings: [people]
 died: { edtf: "801", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Wafayat al-A'yan (Ibn Khallikan)" }
 relations:
+  - { type: participated_in, target: event/man-ibn-zaida-sijistan, note: "the event record's sides field names this commander (event/man-ibn-zaida-sijistan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: traveled_to, target: place/rukhkhaj, sources: [source/wikidata], confidence: low, note: "ar: 'يزيد بن مزيد؛ كان على مقدمة معن بن زائدة إلى الرخج ولما قتل الخوارج معناً ببست قتلهم فلم ينج منهم أحد ثم " }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1 }

@@ -21,6 +21,7 @@ story_roles:
   - { role: military-opponent, toward: group/early-muslims, start: { edtf: "0628" }, end: { edtf: "0628" }, status: historical, note: "Defended their fortresses through the Khaybar campaign until terms.", sources: [source/ibn-ishaq-guillaume] }
   - { role: collaborator, toward: polity/rashidun-caliphate, start: { edtf: "0628" }, end: { edtf: "0642~" }, status: historical, note: "Remained farming the oasis on a share of the crop until Umar moved them out in his caliphate.", sources: [source/watt-1956-medina, source/tabari-donner-1993] }
 relations:
+  - { type: participated_in, target: event/killing-of-al-yasir-ibn-rizam, note: "the event record's sides field lists this participant (event/killing-of-al-yasir-ibn-rizam)", sources: [source/ibn-hisham-saqqa] }
   - { type: lived_in, target: place/khaybar }
   - { type: has_member, target: group/banu-nadir, note: "The exiles of Banu Nadir resettled largely at Khaybar.", sources: [source/watt-1956-medina] }
   - { type: fought, target: group/early-muslims, start: { edtf: "0628" }, end: { edtf: "0628" }, sources: [source/ibn-ishaq-guillaume] }

@@ -12,6 +12,7 @@ summary:
 periods: [period/umayyad]
 died: { edtf: "730~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari" }
 relations:
+  - { type: participated_in, target: event/muhammad-qasim-appointment, note: "the event record's sides field names this commander (event/muhammad-qasim-appointment)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/gorgan, confidence: low, note: "Associated with جرجان per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/yazid-jurjan-campaign }
 wings: [people]

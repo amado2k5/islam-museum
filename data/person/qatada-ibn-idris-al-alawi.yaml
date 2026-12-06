@@ -22,6 +22,7 @@ died:
   derived: true
   note: "قيل في موته سنة ثمان عشرة وستمائة إن ابنه الحسن خنقه {cite:kamil-ibn-al-athir p. 426-427}؛ وأوردته الشذرات في سنة سبع عشرة وقد عاش أكثر من ثمانين سنة {cite:shadharat-dhahab p. 76}؛ التحويل مشتق."
 relations:
+  - { type: participated_in, target: event/mecca-medina-war-601, note: "the event record's sides field lists this participant (event/mecca-medina-war-601)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruler_of, target: place/mecca, sources: [source/kamil-ibn-al-athir] }
 provenance:
   layer: own-research

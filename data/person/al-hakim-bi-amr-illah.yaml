@@ -21,6 +21,7 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-47
 relations:
+  - { type: participated_in, target: event/konya-jimri-karamanid-675, note: "the event record's sides field lists this participant (event/konya-jimri-karamanid-675)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/djerba-capture-683, note: "the event record's sides field lists this participant (event/djerba-capture-683)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/burning-of-peralada-1285, note: "the event record's sides field lists this participant (event/burning-of-peralada-1285)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }

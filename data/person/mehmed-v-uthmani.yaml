@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/ottoman-empire, start: { edtf: "1909", calendar: julian, precision: year }, end: { edtf: "1918", calendar: julian, precision: year }, status: historical, sources: [source/sicill-i-osmani] }
 relations:
+  - { type: participated_in, target: event/kurdish-rebellions-ww1, note: "the event record's sides field lists this participant (event/kurdish-rebellions-ww1)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/fao-landing-1914, note: "the event record's sides field lists this participant (event/fao-landing-1914)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/euphrates-rebellion-1913, note: "the event record's sides field lists this participant (event/euphrates-rebellion-1913)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/defense-of-van-1915, note: "the event record's sides field lists this participant (event/defense-of-van-1915)", sources: [source/dawlat-uthmaniyya-salabi] }

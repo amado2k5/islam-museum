@@ -15,6 +15,7 @@ roles: [caliph]
 born: { edtf: "691", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 died: { edtf: "743", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/maslama-khazar-campaign, note: "the event record's sides field names this commander (event/maslama-khazar-campaign)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-kharistan-737, note: "the event record's sides field lists this participant (event/battle-of-kharistan-737)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-baykand-729, note: "the event record's sides field lists this participant (event/battle-of-baykand-729)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-balanjar-732, note: "the event record's sides field lists this participant (event/battle-of-balanjar-732)", sources: [source/tarikh-al-tabari] }

@@ -20,4 +20,5 @@ provenance:
 born: { edtf: "680~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ansab al-Ashraf" }
 died: { edtf: "710~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ansab al-Ashraf" }
 relations:
+  - { type: participated_in, target: event/kabul-revolt-yazid-death, note: "the event record's sides field lists this participant (event/kabul-revolt-yazid-death)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/kabul, note: "From text: أهل كابل لما نكثوا ففداه طلحة", sources: [source/futuh-buldan-maarif-1407], confidence: low }

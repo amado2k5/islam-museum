@@ -10,6 +10,7 @@ gender: male
 born: { edtf: "640~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Musa b. Nusayr); al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q301261 (P569, a statement with a reference), item revision 2553827614.", sources: [source/wikidata] }
 died: { edtf: "716", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Musa b. Nusayr); al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q301261 (P570, a statement with a reference), item revision 2553827614.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/musa-tirmidh-wars, note: "the event record's sides field lists this participant (event/musa-tirmidh-wars)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-al-andalus, note: "the event record's sides field names this commander (event/conquest-of-al-andalus)", sources: [source/umayyad-birth-to-fall-2006, source/tabari-tarikh-abu-al-fadl, source/futuh-buldan-maarif-1407, source/salabi-umayyad-state-2020, source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/conquest-of-tanja, role: "الفاتح والمختطّ", sources: [source/futuh-buldan-maarif-1407] }
   - { type: born_in, target: place/al-khalil, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q168225)" }

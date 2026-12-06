@@ -33,6 +33,7 @@ status:
   completeness: 1
 died: { edtf: "1248", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Ibar Agrees with Wikidata Q1361266 (P570, a statement without a reference), item revision 2555608544, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/murcia-surrender-643, note: "the event record's sides field lists this participant (event/murcia-surrender-643)", sources: [source/nafh-tib-maqqari] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari] }
   - { type: successor_of, target: person/al-rashid-almohad, sources: [source/bayan-mughrib-idhari] }
   - { type: lived_in, target: place/seville, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/bosworth-new-islamic-dynasties-1996] }

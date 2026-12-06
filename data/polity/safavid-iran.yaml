@@ -39,6 +39,9 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/mughal-safavid-war-1637, note: "the event record's sides field lists this participant (event/mughal-safavid-war-1637)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/mughal-safavid-war-1622, note: "the event record's sides field lists this participant (event/mughal-safavid-war-1622)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/mughal-safavid-conflict-1540, note: "the event record's sides field lists this participant (event/mughal-safavid-conflict-1540)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/capture-of-tabriz-1514, note: "the event record's sides field lists this participant (event/capture-of-tabriz-1514)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 - { type: participated_in, target: event/capture-of-baghdad-1508, note: "the event record's sides field lists this participant (event/capture-of-baghdad-1508)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-yeghevard-1735, note: "the event record's sides field lists this participant (event/battle-of-yeghevard-1735)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

@@ -25,6 +25,7 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: participated_in, target: event/loja-sack-622, note: "the event record's sides field lists this participant (event/loja-sack-622)", sources: [source/nafh-tib-maqqari] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari] }
   - { type: successor_of, target: person/abd-al-wahid-al-makhlu-almohad, sources: [source/bayan-mughrib-idhari] }
   - { type: lived_in, target: place/murcia, note: "Held out at Murcia in al-Andalus when Abd al-Wahid took power at Marrakesh.", sources: [source/wafayat-ayan], confidence: medium }

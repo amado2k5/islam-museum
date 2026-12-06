@@ -21,6 +21,7 @@ external_ids:
   nomisma: "mehmed_(muhammad)_ali"
   viaf: "29512610"
 relations:
+  - { type: participated_in, target: event/massacre-of-the-citadel-1226, note: "the event record's sides field names this commander (event/massacre-of-the-citadel-1226)", sources: [source/ajaib-al-athar-moreh-2013-v4, source/ajaib-al-athar-moreh-2013-v1] }
   - { type: patron_of, target: building/mosque-of-muhammad-ali-cairo, note: "the building record's patron field names this record (building/mosque-of-muhammad-ali-cairo)", sources: [source/yeomans-islamic-cairo-2006] }
   - { type: born_in, target: place/kavala, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q187352)" }
   - { type: died_in, target: place/alexandria, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q87)" }

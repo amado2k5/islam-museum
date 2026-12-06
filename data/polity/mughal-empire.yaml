@@ -64,6 +64,11 @@ provenance:
     source: Urdu label and concise summary restated from this existing Arabic/English museum record and its defined sources; no new facts or source-page research.
   oxford_captures: "t125/e1573: http://www.oxfordislamicstudies.com/article/opr/t125/e1573 ; https://web.archive.org/web/20161001114411/http://www.oxfordislamicstudies.com:80/article/opr/t125/e1573"
 relations:
+  - { type: participated_in, target: event/mughal-safavid-war-1637, note: "the event record's sides field lists this participant (event/mughal-safavid-war-1637)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/mughal-safavid-war-1622, note: "the event record's sides field lists this participant (event/mughal-safavid-war-1622)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/mughal-safavid-conflict-1540, note: "the event record's sides field lists this participant (event/mughal-safavid-conflict-1540)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/mughal-portuguese-war-1692, note: "the event record's sides field lists this participant (event/mughal-portuguese-war-1692)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/mughal-portuguese-conflicts, note: "the event record's sides field lists this participant (event/mughal-portuguese-conflicts)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/dano-mughal-war, note: "the event record's sides field lists this participant (event/dano-mughal-war)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/childs-war-1686, note: "the event record's sides field lists this participant (event/childs-war-1686)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-sirhind-1710, note: "the event record's sides field lists this participant (event/battle-of-sirhind-1710)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

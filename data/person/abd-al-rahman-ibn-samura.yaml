@@ -19,4 +19,6 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "670", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: d. 50 AH)" }
 relations:
+  - { type: participated_in, target: event/march-on-kabul, note: "the event record's sides field names this commander (event/march-on-kabul)", sources: [source/futuh-buldan-maarif-1407, source/mujam-al-buldan-yaqut] }
+  - { type: participated_in, target: event/ibn-samura-zur-idol, note: "the event record's sides field names this commander (event/ibn-samura-zur-idol)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruler_of, target: place/sijistan, note: "From text: governor of Sijistan", sources: [source/futuh-buldan-maarif-1407] }

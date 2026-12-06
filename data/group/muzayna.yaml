@@ -20,5 +20,7 @@ provenance:
   source: "ansab-browser lane — tribes and peoples"
   generated_by: "Devin (SWE-2 Medium); ansab-browser lane"
   run: ansab-browser-1
+relations:
+  - { type: participated_in, target: event/khandama-skirmish, note: "the event record's sides field lists this participant (event/khandama-skirmish)", sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume] }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tarikh-al-tabari, source/kamil-ibn-al-athir]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium); ansab-browser lane" }

@@ -10,6 +10,7 @@ gender: male
 born: { edtf: "669", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Kutayba b. Muslim)" }
 died: { edtf: "715", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Kutayba b. Muslim)" }
 relations:
+  - { type: participated_in, target: event/madinat-fil-qutayba, note: "the event record's sides field names this commander (event/madinat-fil-qutayba)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruler_of, target: place/khwarizm, sources: [source/tabari-tarikh-abu-al-fadl], confidence: medium, note: "ذكر الطبري صلحه مع ملك خوارزم وفتحه سمرقند {cite:tabari-tarikh-abu-al-fadl j.6 p.471} {cite:tabari-tarikh-abu-" }
   - { type: ruled_over, target: place/bukhara, sources: [source/tabari-tarikh-abu-al-fadl], confidence: medium, note: "ذكر الطبري صلحه مع ملك خوارزم وفتحه سمرقند {cite:tabari-tarikh-abu-al-fadl j.6 p.471} {cite:tabari-tarikh-abu-" }
   - { type: ruled_over, target: place/samarqand, sources: [source/tabari-tarikh-abu-al-fadl], confidence: medium, note: "ذكر الطبري صلحه مع ملك خوارزم وفتحه سمرقند {cite:tabari-tarikh-abu-al-fadl j.6 p.471} {cite:tabari-tarikh-abu-" }

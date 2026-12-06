@@ -17,6 +17,8 @@ periods: [period/buyid-seljuk-fatimid-era, period/crusades-ayyubid-mamluk]
 external_ids:
   wikidata: Q486918
   nomisma: "khwarazmians"
+relations:
+  - { type: participated_in, target: event/mongol-invasion-of-khwarazm, note: "the event record's sides field lists this participant (event/mongol-invasion-of-khwarazm)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
 sources: [source/ismoilov-xorazmshohlar-tangalari-2025, source/bosworth-new-islamic-dynasties-1996, source/nomisma]
 provenance:
   layer: own-research

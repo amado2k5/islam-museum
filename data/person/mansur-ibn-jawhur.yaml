@@ -13,6 +13,7 @@ periods: [period/abbasid-early]
 wings: [people]
 died: { edtf: "750~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/mansur-jawhur-musa-kab, note: "the event record's sides field lists this participant (event/mansur-jawhur-musa-kab)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/sind, confidence: low, note: "Associated with السند per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1 }

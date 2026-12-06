@@ -23,6 +23,8 @@ story_roles:
 labelled:
   - { label: { en: "Quraysh — 'the tribe' par excellence in the sources", ar: "قريش" }, by: "the Islamic sources", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/khuzaa-bakr-clash-al-watir, note: "the event record's sides field lists this participant (event/khuzaa-bakr-clash-al-watir)", sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume] }
+  - { type: participated_in, target: event/khandama-skirmish, note: "the event record's sides field lists this participant (event/khandama-skirmish)", sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/harb-al-fijar, note: "the event record's sides field lists this participant (event/harb-al-fijar)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/muruj-al-dhahab, source/qalb-jazirat-al-arab, source/muhadarat-tarikh-al-umam-al-islamiyya] }
   - { type: participated_in, target: event/hamra-al-asad, note: "the event record's sides field lists this participant (event/hamra-al-asad)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sallabi-ali-vol1, source/assabile-mustafa-hosny] }
   - { type: participated_in, target: event/expedition-of-sif-al-bahr, note: "the event record's sides field lists this participant (event/expedition-of-sif-al-bahr)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira] }

@@ -11,6 +11,7 @@ summary:
   id: "Dawud ibn Isa, saudara Emir Mukathir; khalifah memerintahkan agar kediaman saudaranya didirikan di kediaman Mekah untuk membangun benteng Mukathir di Gunung Abu Qubays. Ia mengambil alih kebangkitan setelah gejolak Dhu al-Hijjah pada tahun 571 H, dan setelah Mukathir melarikan diri dari Madinah {cite:kamil-ibn-al-athir hlm. 77-78}."
 gender: male
 relations:
+- { type: participated_in, target: event/makkah-fitna-571, note: "the event record's sides field names this commander (event/makkah-fitna-571)", sources: [source/kamil-ibn-al-athir] }
 - { type: lived_in, target: place/jabal-abi-qubays, confidence: low, note: "Associated with جبل أبي قبيس per the record's own summary text; relation type pending review.", sources: [source/kamil-ibn-al-athir] }
 - type: sibling_of
   target: person/mukaththir-ibn-isa

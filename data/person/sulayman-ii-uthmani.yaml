@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/karposh-rebellion-1689, note: "the event record's sides field lists this participant (event/karposh-rebellion-1689)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/mehmed-iv-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: born_in, target: place/constantinople, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q16869)" }

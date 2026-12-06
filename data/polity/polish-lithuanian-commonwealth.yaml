@@ -12,6 +12,7 @@ summary:
   id: "Monarki multi-etnis bersejarah di Eropa Timur yang mencakup Mahkota Polandia dan Kadipaten Lithuania."
 wings: []
 relations:
+  - { type: participated_in, target: event/moldavian-campaign-1684, note: "the event record's sides field lists this participant (event/moldavian-campaign-1684)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-zynkow-1683, note: "the event record's sides field lists this participant (event/battle-of-zynkow-1683)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-trembowla-1675, note: "the event record's sides field lists this participant (event/battle-of-trembowla-1675)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-orynin-1618, note: "the event record's sides field lists this participant (event/battle-of-orynin-1618)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

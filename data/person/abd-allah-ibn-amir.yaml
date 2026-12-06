@@ -22,6 +22,7 @@ education:
   provenance: { generated_by: "Devin", model: "Devin (Cognition)", run: "education-E5-leveled-b6", note: "Leveled texts restated from this record's own prose in ar, en and ur; draft, pending the founder's review and scholar review of the child levels." }
 died: { edtf: "678", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: 4–59 AH) Agrees with Wikidata Q3595521 (P570, a statement without a reference), item revision 2550510450, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/kirman-conquest, note: "the event record's sides field names this commander (event/kirman-conquest)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/ibn-amir-khurasan-opening, note: "the event record's sides field names this commander (event/ibn-amir-khurasan-opening)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/fall-of-naysabur, note: "the event record's sides field names this commander (event/fall-of-naysabur)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/fall-of-istakhr, note: "the event record's sides field names this commander (event/fall-of-istakhr)", sources: [source/futuh-buldan-maarif-1407] }

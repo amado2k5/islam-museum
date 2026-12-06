@@ -40,6 +40,7 @@ died:
   note: "EI2: died 6 Jumada I 937/26 December 1530 at Agra; body later moved to its present grave. The TDV İslâm Ansiklopedisi article 'BÂBÜR' by Enver Konukçu (https://islamansiklopedisi.org.tr/babur, read 1 December 2026) gives the same date, 6 Jumada al-Ula 937 (26 December 1530), at Agra; the tabular conversion confirms the Julian date."
   sources: [source/tdv-babur, source/encyclopaedia-of-islam-2]
 relations:
+  - { type: participated_in, target: event/lahore-mughal-occupation-930, note: "the event record's sides field names this commander (event/lahore-mughal-occupation-930)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/battle-of-panipat-932, note: "the event record's sides field names this commander (event/battle-of-panipat-932)", sources: [source/akbarnama] }
   - { type: patron_of, target: building/bagh-i-nilufar-dholpur, note: "the building record's patron field names this record (building/bagh-i-nilufar-dholpur)", sources: [source/nath-history-of-mughal-architecture-1-1982] }
   - { type: patron_of, target: building/ram-bagh-agra, note: "the building record's patron field names this record (building/ram-bagh-agra)", sources: [source/brookes-gardens-of-paradise-1987, source/rezavi-iranian-influence-indian-architecture-2002, source/nath-history-of-mughal-architecture-1-1982] }
