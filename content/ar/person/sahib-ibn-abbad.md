@@ -16,3 +16,10 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## ملاحظات للباحثين
 - الأرقام مقتبسة من التقرير. يحتاج المدخل إلى مصدر إضافي.
+
+## من «وفيات الأعيان»
+## التعريف
+أصل الصاحب من طالقان قزوين لا طالقان خراسان. {cite:wafayat-ihsan-abbas vol. 1 p. 233}
+
+## وفاته
+أغلقت مدينة الري أبوابها عند وفاة الصاحب وانتظر الناس جنازته. {cite:wafayat-ihsan-abbas vol. 1 p. 232} حضر فخر الدولة جنازة الصاحب وغيّر لباسه. {cite:wafayat-ihsan-abbas vol. 1 p. 232} مشى فخر الدولة أمام جنازة الصاحب وقعد للعزاء أياماً. {cite:wafayat-ihsan-abbas vol. 1 p. 232} رثى أبو سعيد الرستمي الصاحب بقصيدة. {cite:wafayat-ihsan-abbas vol. 1 p. 232}

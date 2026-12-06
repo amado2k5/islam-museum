@@ -1,0 +1,10 @@
+id: person/abu-al-tahir-al-saraqusti
+class: person
+label: { ar: "أبو الطاهر السرقسطي" }
+summary:
+  ar: "أبو الطاهر السرقسطي، نسبة إلى سرقسطة في شرق الأندلس، كان إماماً في علوم الآداب ومتقناً للقراءات. صنف كتاب العنوان واختصر كتاب الحجة لأبي علي الفارسي، وذكره ابن بشكوال في الصلة. توفي مستهل المحرم سنة خمس وخمسين وأربعمائة."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-8" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-nuan-fi-al-qaraat-edb1131a0b2f, note: "شاهد المصدر: وصنف كتاب العنوان في القراءات — vol. 1 p. 233", sources: [source/wafayat-ihsan-abbas] }

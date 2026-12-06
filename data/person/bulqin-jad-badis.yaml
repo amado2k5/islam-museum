@@ -1,0 +1,10 @@
+id: person/bulqin-jad-badis
+class: person
+label: { ar: "بلكين جد باديس" }
+summary:
+  ar: "بلكين جد باديس، ويُسمى أيضًا يوسف، استخلفه المعز بن المنصور العبيدي على إفريقية عند توجهه إلى مصر، وأوصاه بعدم رفع الجباية عن أهل البادية والسيف عن البربر. كانت علته القولنج، وقيل مات من بثرة خرجت في يده."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-8" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/waraklan, note: "شاهد المصدر: توفي يوم الأحد لسبع بقين من ذي الحجة سنة ثلاث وسبعين، بموضع يقال له: واركلان — vol. 1 p. 286", sources: [source/wafayat-ihsan-abbas] }

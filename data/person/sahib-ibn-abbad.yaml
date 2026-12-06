@@ -1,4 +1,5 @@
 id: person/sahib-ibn-abbad
+aliases: [person/al-sahib]
 class: person
 label: { ar: "الصاحب بن عباد" }
 names:
@@ -24,10 +25,11 @@ provenance:
 born: { edtf: "938", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Mu'jam al-Udaba Confirmed on 13 November 2026 against Wikidata Q7531254 (P569, a statement with a reference), item revision 2564308540.", sources: [source/wikidata] }
 died: { edtf: "995", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Mu'jam al-Udaba Confirmed on 13 November 2026 against Wikidata Q7531254 (P570, a statement with a reference), item revision 2564308540.", sources: [source/wikidata] }
 relations:
+  - { type: lived_in, target: place/talaqan-qazuin, note: "شاهد المصدر: والصاحب المذكور أصله من طالقان قزوين — vol. 1 p. 233", sources: [source/wafayat-ihsan-abbas] }
   - { type: authored, target: work/akhbar-al-wuzara-sahib, sources: [source/kashf-zunun-furqan] }
   - { type: died_in, target: place/rayy, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q636188)" }
 external_ids: { wikidata: "Q7531254", viaf: "35260387" }
-sources: [source/kashf-zunun-furqan, source/muntazam-ibn-al-jawzi, source/wikidata]
+sources: [source/kashf-zunun-furqan, source/muntazam-ibn-al-jawzi, source/wikidata, source/wafayat-ihsan-abbas]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/vizier

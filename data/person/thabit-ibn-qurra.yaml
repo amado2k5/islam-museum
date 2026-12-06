@@ -1,4 +1,5 @@
 id: person/thabit-ibn-qurra
+aliases: [person/thabit-ibn-qorra]
 class: person
 label: { ar: "ثابت بن قرة الحراني", en: "Thabit ibn Qurra", es: "Thabit ibn Qurra", fr: "Thabit ibn Qurra", ur: "ثابت بن قرہ" }
 summary:
@@ -26,4 +27,5 @@ status:
 external_ids: { wikidata: Q250568, biblissima: Q271, viaf: "55563658" }
 died: { edtf: "901", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Uyun al-Anba fi Tabaqat al-Atibba (Ibn Abi Usaybi'a) Confirmed on 13 November 2026 against Wikidata Q250568 (P570, a statement with a reference), item revision 2553956597.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/harran, confidence: low, note: "Association inferred from the nisba 'الحراني'; specific birthplace or residence is not individually documented.", sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/kashf-zunun-furqan] }
+  - { type: lived_in, target: place/harran, confidence: low, note: "Association inferred from the nisba 'الحراني'; specific birthplace or residence is not individually documented.", sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/kashf-zunun-furqan, source/wafayat-ihsan-abbas] }
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: فسكن بغداد وأولد الأولاد وعقبه بها إلى الآن — vol. 1 p. 313", sources: [source/wafayat-ihsan-abbas] }

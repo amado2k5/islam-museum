@@ -15,7 +15,8 @@ periods: [period/abbasid-early]
 born: { edtf: "798", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala) Agrees with Wikidata Q20420218 (P569, a statement without a reference), item revision 2533201325, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "884", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala) Agrees with Wikidata Q20420218 (P570, a statement without a reference), item revision 2533201325, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
-  - { type: born_in, target: place/basra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/basra, confidence: medium, note: "Place link from Wikidata; the source also gives his birth at Basra in 182 AH — vol. 1 p. 280.", sources: [source/wikidata, source/wafayat-ihsan-abbas] }
+  - { type: student_of, target: person/halal-ibn-yahya, note: "شاهد المصدر: أخذ الفقه عن هلال بن يحيى بالبصرة — vol. 1 p. 280", sources: [source/wafayat-ihsan-abbas] }
   - { type: died_in, target: place/misr, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - {type: died_in, target: place/egypt, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 provenance:
@@ -24,5 +25,5 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-31
 external_ids: { wikidata: "Q20420218" }
-sources: [source/tarikh-khulafa-minhaj-1434, source/wafayat-ayan]
+sources: [source/tarikh-khulafa-minhaj-1434, source/wafayat-ayan, source/wafayat-ihsan-abbas]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
