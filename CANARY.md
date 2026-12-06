@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- **Shop** is now in the top navigation and the footer of every page, and every shop link on the site — the navigation, the footer and the landing page's gift-shop carousel cards — opens the Shopify storefront in the language the visitor is reading the museum in (Arabic, English, Urdu, French, Spanish, Turkish or Indonesian), so a reader browsing in Arabic lands in the Arabic shop.
 - `scripts/research/vast_sync.py` now also syncs the rented A100 `vast20`.
 - `scripts/research/vast_sync.py` now also syncs the rented A100 `vast19`.
 - Two deploy workflows for the fast build: **Deploy all parts to UAT (fast)** and **Deploy all parts to production (fast)** (`deploy-fast-uat-all-parts.yml`, `deploy-fast-all-parts.yml`). They run the same chain as the experimental deploys and accept only runs of `build-fast.yml` (a new `builder: fast` option of the two reusable deploy files; the existing deploys behave as before and still refuse a fast-build run). The production one is counted by the hourly spacing guard. Started by the founder only; none has run yet.
@@ -531,6 +532,21 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - A further 100 works now carry a `wrote_in` edge to the language named in their own `language` field, each written once with the work's cited source.
+- 229 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- Twelve Arabic pages for figures whose records carried the facts but had no page: سويد بن ربيعة، ابن متويه، الهروي، الطرسوسي، حافظ أبرو، صدر جهان الزنجاني، زين العابدين التبريزي، أبو حنش اللائي، ميرخواند، ابن جلجل، خواندمير، الشيمذر الحارثي. Each page is written from its record's own cited sources and adds no fact the record did not already carry.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 100 works now carry a `wrote_in` edge to the language record named in their own `language` field (Arabic, Ottoman Turkish, Persian, English and others), each written once with the work's cited source, so a reader can move from a book to the language it was composed in. Coverage regenerated.
 - 138 pages in English (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in English (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

@@ -1,0 +1,12 @@
+---
+id: passage/abudawud-api-1538
+lang: ur
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/passage/abudawud-api-1538.md}
+---
+## حدیث کا تعارف
+یہ اقتباس حدیث نمبر 1538 میں ہے [[work/sunan-abi-dawud|سنان ابی داؤد]] حدیث-api کے ذخیرے کی نمبرنگ کے مطابق۔ {cite:hadith-api-fawazahmed0 ara-abudawud 1538} یہ 'بک آف وتر' میں ریپوزٹری کی تقسیم کے مطابق واقع ہے، اور اس سیکشن میں اس کا نمبر 123 ہے۔ {cite:hadith-api-fawazahmed0 ara-abudawud 1538}
+
+## اسکالرز ڈگریاں
+علماء کی ڈگریاں، جتنی ان سے منتقل کی جا سکتی ہیں، ہر عالم کے نام سے حدیث اپی ذخیرے کے ذریعے شائع کی جاتی ہیں، جو ان کے مصنفین کے احکام ہیں، نہ کہ میوزیم کے احکام: الالبانی: صحیح؛ شعیب الارنوت: صحیح۔ {cite:hadith-api-fawazahmed0 ara-abudawud 1538} حدیث-API ذخیرے سے حاصل شدہ ڈیٹا، جسے نامزد علماء سے منسوب کیا گیا ہے، تصدیق کے حوالوں کی طرف اشارہ کرتا ہے، نہ کہ درجے کی: زبیر علی زئی: صحیح البخاری، نمبر 1162۔ {cite:hadith-api-fawazahmed0 ara-abudawud 1538}
