@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- `scripts/research/vast_sync.py` now also syncs the rented A100 `vast20`.
 - `scripts/research/vast_sync.py` now also syncs the rented A100 `vast19`.
 - Two deploy workflows for the fast build: **Deploy all parts to UAT (fast)** and **Deploy all parts to production (fast)** (`deploy-fast-uat-all-parts.yml`, `deploy-fast-all-parts.yml`). They run the same chain as the experimental deploys and accept only runs of `build-fast.yml` (a new `builder: fast` option of the two reusable deploy files; the existing deploys behave as before and still refuse a fast-build run). The production one is counted by the hourly spacing guard. Started by the founder only; none has run yet.
 - Mining now leaves leads for prose enrichment (founder, 6 December 2026): every linked entity's gated facts, for new and existing records, thin or not, are written by the Mac ingest to the drive (`prose-gaps/vast/leads/<book>.jsonl`, never into the repository) after a duplicate filter drops what a record already says; `report` counts them. Older results are read back where their facts were stored. `scripts/research/vast_mine_book.py`, tests in `test_vast_mine.py`, and a section in `docs/engineering/96-autonomous-vast-miner.md`.
