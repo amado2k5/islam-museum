@@ -16,6 +16,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/athar-shinqiti-adwa-ataat-2019-v1] }
 structure: "In the series edition, seven volumes (vol. 1: al-Fatiha to al-Nisa'); the older printing has nine parts, of which parts 8 and 9 are Atiyya Salim's completion (tatimma), part 9 beginning with al-Naba'."
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/al-aalam, source/athar-shinqiti-adwa-ataat-2019-v1, source/tatimmat-adwa-al-bayan-1400-j9] }
   - { type: about, target: concept/tafsir-bil-mathur, sources: [source/athar-shinqiti-adwa-ataat-2019-v1] }
 wings: [words, ideas]
 themes: [scripture-and-its-sciences]

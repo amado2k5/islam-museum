@@ -18,6 +18,7 @@ wings: []
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/khalid-ibn-said-ibn-al-as, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/amr-ibn-said-ibn-al-as, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/said-ibn-al-as-abu-uhayha, sources: [source/ibn-hisham-saqqa] }

@@ -20,6 +20,7 @@ themes: [literature, battles]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/ibn-hisham-saqqa] }
   - { type: part_of, target: event/distribution-of-hunayn-spoils }
   - { type: mentions, target: person/uyayna-ibn-hisn, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/al-aqra-ibn-habis, sources: [source/ibn-hisham-saqqa] }

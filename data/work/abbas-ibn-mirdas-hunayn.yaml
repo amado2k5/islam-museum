@@ -20,6 +20,7 @@ themes: [literature, battles]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/ibn-hisham-saqqa] }
   - { type: part_of, target: event/battle-of-hunayn }
   - { type: mentions, target: event/battle-of-hunayn, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: group/banu-sulaym, sources: [source/ibn-hisham-saqqa] }

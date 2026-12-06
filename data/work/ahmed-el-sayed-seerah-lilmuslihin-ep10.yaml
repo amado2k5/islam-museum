@@ -24,6 +24,7 @@ duration: 43
 delivery_date_status: uploaded
 sensitivity: polemical
 relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/podcast-ahmed-el-sayed] }
   - { type: part_of, target: work/ahmed-el-sayed-seerah-lilmuslihin, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: place/abyssinia, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: event/first-migration-to-abyssinia, sources: [source/podcast-ahmed-el-sayed] }
