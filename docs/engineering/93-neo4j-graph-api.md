@@ -6,6 +6,8 @@ Runbook for the graph query service (decision: `docs/adr/0003-graph-query-servic
 
 **State on 4 December 2026:** the founder released the Worker to production (13:14 UTC, run 47341492785) and deployed the site (finished 22:07 UTC), so `https://api.islam.museum/v1/graph/` answers and the workbench and the views are on the live site in seven languages. Not done: the UAT release, and a sync of production since the load of 3 December. The current state is kept in `docs/status.md`.
 
+**State on 6 December 2026, 02:10 UTC:** the founder synced production on 5 December ("Sync Neo4j from git", run 47554820681, incremental, 18:37 to 18:42 UTC, from commit `6de036ee3929`); `/v1/graph/health` reports 95,118 nodes and 131,759 relationships, 47.6% and 32.9% of the Free tier, and a keep-alive write on 5 December at 03:17 UTC, so the scheduled keep-alive works in production. Still not done: any sync or release for UAT (`https://uat-api.islam.museum/v1/graph/health` answers 404). The founder's step-by-step path through the sync, the release and the site's build and deploys is `107-build-sync-deploy-guide.md`.
+
 ## 1. What it is
 
 ```

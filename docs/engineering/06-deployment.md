@@ -1,8 +1,10 @@
-`gift-shop/`, `brand/`, `openapi/`, and the root data files: `sitemap*.xml`, `feed.xml`, `llms*.txt`, `search-synonyms.*.json`, `favicon*`, `apple-touch-icon.png` |# 06 · Deployment
+# 06 · Deployment
 
 _Canonical rules: `AGENTS.md` ("Deployment is manual and the founder's
 alone"), `docs/agents/workflow.md` §9, `workers/r2-sync/README.md`, and the
 workflow files in `.github/workflows/`._
+
+_The founder's step-by-step path through the build, both deploys and the graph sync, with the chain in use today: `107-build-sync-deploy-guide.md`._
 
 ## 1. Environments
 
@@ -15,7 +17,7 @@ workflow files in `.github/workflows/`._
 
 | Goes to Cloudflare Pages / Worker assets | Goes to Cloudflare R2 |
 |---|---|
-| `_astro/` (built JS and CSS), `vendor/`, `_headers`, `_redirects`, root `index.html` and `404.html` | `ar/`, `en/`, `ur/` (HTML pages), `pagefind-*` (search), `api/` (open data), `media/` (images, maps, cards, Explorer images), `edu/`, `timeline-data/`, `gift-shop/`, `brand/`, `openapi/` |
+| `_astro/` (built JS and CSS), `vendor/`, `_headers`, `_redirects`, root `index.html` and `404.html` | `ar/`, `en/`, `ur/` (HTML pages), `pagefind-*` (search), `api/` (open data), `media/` (images, maps, cards, Explorer images), `edu/`, `timeline-data/`, `gift-shop/`, `brand/`, `openapi/`, and the root data files: `sitemap*.xml`, `feed.xml`, `llms*.txt`, `search-synonyms.*.json`, `favicon*`, `apple-touch-icon.png` |
 
 Adding a new data or media folder: add it to `R2_DATA_DIRS` (`workers/site/src/route.js`), the publish list (`workers/r2-sync/batch/publish.mjs`), `run_worker_first` (`workers/site/wrangler.production.toml`) and the exclude list of the assets-only step in `deploy-env.yml` (one `rsync` list since 13 November 2026; it replaced the two `rm -rf` lines). A new root-level data file: add its pattern to `R2_ROOT_FILES` (`route.js`) and `ROOT_FILES` (`publish.mjs`), to `run_worker_first`, and to both `rm -f` lines in `deploy.yml`. Only `robots.txt`, the search-engine verification files, `_headers` and `_redirects` stay at the root on Pages, because they are configuration.
 | Search + API | R2 bucket `islam-museum-search`; `api.islam.museum` custom domain; public R2 URL for pagefind base | r2-sync worker in `deploy.yml` |
