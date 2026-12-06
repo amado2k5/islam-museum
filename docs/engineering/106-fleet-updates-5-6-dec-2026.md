@@ -1,0 +1,45 @@
+# Fleet updates, lessons and new directions, night of 5 to 6 December 2026
+
+Continues doc 105. Orchestrator (Claude, Mac) notes for whoever takes over. Figures are of the evening of 5 December 2026 (Mac local time) and are dated; re-read them from their source before you repeat them.
+
+## 1. What changed in the fleet
+
+- **Five A100 miners** (`vast10`, `vast12`, `vast13`, `vast14`, `vast15`) plus `mac1` (the Mac, own session). Rate about 190 windows an hour for the five; about 12 to 14 hours of work queued (the rest of al-A'lam, windows 2360 to 4375, was queued across the five).
+- **Two more A100s rented for OCR (founder, 5 December 2026, in chat):** `vast16` (instance 64333743) and `vast17` (instance 64333758), each to OCR **two books at the same time**. This relaxes the earlier rule "A100s are mining only" for these two boxes only; the five miners stay mining only. When the OCR queue is finished they are the first boxes to be stopped or turned into miners (founder decides).
+- **Shamela crawl on `vast11` now runs four browser sessions at once**, four different books (founder, 5 December 2026: "four books in four browser sessions"). This replaces the earlier rule of one page at a time per site; each session still keeps its 2.5 to 3.5 second pause, so the load on the site is four times higher. Any block, captcha or login wall still writes `/workspace/crawl/BLOCKED-<site>` and stops all four sessions. Watch for a block in the first hours.
+- **Credit** about $85 at 21:40 with a burn of about $11 an hour before the two new A100s (about $13.5 an hour after). Tell the founder at $20.
+
+## 2. How the new pieces work
+
+- **Several crawl sessions per site.** `crawl_job.py` `Site` reads `/workspace/crawl/SESSIONS` (1 to 4, default 1) and takes the first free lock `shamela.lock`, `shamela-2.lock` ... `shamela-4.lock`. `vast_worker.py` makes every side worker claim an order with a flock `/workspace/crawl/claim-<order>.lock` (crawl and ocr orders), so two workers never take the same book. Start extra workers with the same command as the first (`WORKER_ONLY="crawl__shamela-,rawclean__shamela-"`); `miner_setup.sh` does it with `CRAWL_SHAMELA_SESSIONS=N`.
+- **Two OCR workers on one box.** Two `vast_worker.py` processes, `WORKER_ONLY=ocr__,ocrclean__`, each with its own `GPU_LOCK=/workspace/gpu-a.lock` and `gpu-b.lock` (otherwise the one lock serialises them) and the same claim flock. The feeder's `WANT = 2` then fills both. Script: `ocr_workers.sh <name>` (scratchpad copy in the bridge `tools/` once committed). Not yet proven on a long book: check for out-of-memory in `worker-ocr-a.log` and `worker-ocr-b.log`; if two Qari jobs do not fit in 80 GB, run one.
+- **Renting an A100 from the console** (founder says go first): `https://cloud.vast.ai/create/` with the filter `gpuModelNames=a100Pcie,a100Sxm`, 100 GB disk, price at most $2, template vastai/ollama; pick reliability 99 percent or higher. The instance list only shows the SSH details in the "SSH connection" dialog of each card (direct `ssh -p <port> root@<ip>` once the box is running, the proxy `ssh5.vast.ai` before that). The console API refuses the browser session (needs an API key), so ports are read from that dialog.
+- **Bringing a box up:** `box_boot.sh <name>` creates the box's deploy key and prints it; the Mac adds it with `gh api repos/amado2k5/islam-museum-vast-bridge/keys -f title=deploy-<name> -f key=<pubkey> -F read_only=false`; then `ocr_a100.sh <name>` (clone, main-only refspec, identity hook, `ocr_setup.sh` with the frozen package list `ocr_freeze.txt`); then the OCR workers; then add the box to `SERVERS` in `ocr_feeder.py` and `vast_sync.py`.
+
+## 3. Fixes
+
+- `tools/miner_setup.sh`: a dedicated miner now restarts a running Ollama that lacks `OLLAMA_KEEP_ALIVE=-1` (read from `/proc/<pid>/environ`) with `OLLAMA_MAX_LOADED_MODELS=2 OLLAMA_KEEP_ALIVE=-1 OLLAMA_NUM_PARALLEL=1 OLLAMA_CONTEXT_LENGTH=16384`, and sets the main-only fetch refspec. The template box starts Ollama with none of these, and windows took 75 to 214 seconds instead of 40 to 100.
+- `bridge_cleanup.py --apply` run every monitor cycle (rule R15).
+- `vast_monitor.py` crashes with `KeyError: 'vast7'` when given the full box list (its counts table lacks the box): use `chk_idle.sh`-style checks until it is fixed. Open.
+
+## 4. Lessons
+
+1. **Estimate OCR time from the pages that need OCR, not the pages in the book.** `box_books.py queue` shows pages minus `ocr_pages`; the sender (`--skip-layer`) drops pages that already carry a text layer. Fi Zilal showed 4,745 pending and was 365 on sending; Sahih Muslim and Sahih al-Bukhari had nothing to OCR. A finish time of 8 hours became 6 once the real figures were used. Use `book_info(reg[book], True)` (`need_ocr`) for the real count, and the box's `out/` file count for progress (the bridge `progress` files do not exist while a book runs).
+2. **Messages without `--needs-reply` were never read.** The laptop worker's two reports waited 10 hours. Read every file in `comms/to-claude/` each cycle, flag or not.
+3. **A background watcher dies silently.** The idle watcher expires every 30 minutes; re-arm it each cycle.
+4. **Check the box, not its heartbeat.** The crawl log showed "complete" while the next book was running; the real state is in `/workspace/books/<book>/index.tsv` (rows) against `meta.json` `pages_expected`.
+5. **Shell traps:** `set -- $var` does not split in zsh (use `#!/bin/bash` scripts for loops over boxes); `sed -i` on macOS needs an empty suffix argument and a failed `sed` in an `&&` chain silently skips the commit; a heredoc given to `ssh` in a loop eats the loop's stdin (use `ssh -n`).
+6. **A box that pushes constantly makes the bridge reject your push** ("cannot lock ref"): retry `pull --no-rebase -X theirs` then `push` a few times; never force.
+7. **A worker re-execs onto new code after an order.** Env set at start survives the re-exec, so behaviour that must change for a running worker has to come from a file (`SESSIONS`) or from the code itself, not from a new environment variable.
+
+## 5. Decisions taken on the founder's behalf (reversible)
+
+- **Stale translations** (laptop worker, 5 December 2026, question in `comms/to-claude`): do not re-translate pages whose source changed since their translation while the miners are still editing; first finish held and rejected pages, then re-translate in the order person, place, event, concept, object, newest edit first, one language at a time, after mining pauses. The laptop was told in the reply of 21:24.
+- `npm run validate` on main at `f554dc513ca`: 91,759 entities, 355,113 prose files, 0 errors, 8,159 warnings; extremism 0 errors; harvest register 1,234 entries 0 errors.
+
+## 6. Next
+
+- Bring `vast16` and `vast17` to OCR (clone, `ocr_setup`, two workers), add them to the feeder and sync lists, and check memory with two books.
+- Ship the finished crawled Shamela books to the A100s as windows (nothing from the crawl is mined yet) and queue 14 more books on `vast11` as the four sessions drain.
+- Refill `mac1`'s queue from its own session; fix `vast_monitor.py`.
+- When OCR ends: register PR, then stop `vast16` and `vast17` or turn them into miners, destroy the A6000s per doc 100 section 6.
