@@ -4,7 +4,7 @@
 # Unknown values are null or "unknown"; never invent. Fields not checked are listed in `unverified`.
 # Each segment owner appends only inside its own BEGIN/END block, so parallel PRs do not collide.
 schema_version: 1
-updated: "2026-11-14"
+updated: "2026-12-06"
 
 books:
   # BEGIN books
@@ -42,7 +42,7 @@ books:
     - {name: al-aghani-05.pdf, bytes: 24180700, pages: 286, ocr_pages: 213, sha256: 502a88fad5368151ec0763a5f0662c0b77e99d6cf585bf74799dbfa0a90bacb7}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 44824360, sha256_status: computed}
     physical: {pages: 541}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 142, unzipped_location: books/adab-zuhd/aghani-isfahani/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -65,7 +65,7 @@ books:
     - {name: alaghani19abaluoft.pdf, bytes: 40370815, pages: 576, ocr_pages: 6, sha256: 316539def7901671ebe3b9f9c4927a53df96f58c4fc5a94e11bccf37a19a4fa3}
     acquisition: {file_name: alaghani19abaluoft.pdf, bytes: 40370815, sha256: 316539def7901671ebe3b9f9c4927a53df96f58c4fc5a94e11bccf37a19a4fa3, sha256_status: computed}
     physical: {pages: 576}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 570, unzipped_location: books/adab-zuhd/alaghani19abaluoft/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -117,7 +117,7 @@ books:
     - {name: BULAC_RES_MON_8_62.pdf, bytes: 1173173259, pages: 698, ocr_pages: 13}
     acquisition: {file_name: BULAC_RES_MON_8_62.pdf, bytes: 1173173259, sha256_status: pending}
     physical: {pages: 698}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 685, unzipped_location: books/adab-zuhd/bulac-mustatraf/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -329,7 +329,7 @@ books:
     - {name: Library.mmn_20150920.pdf, bytes: 1938040, pages: 176, ocr_pages: 1, sha256: 4e4cb5e5c1e9efce397a53846dc059152df8befc7af0f01a871b527051e9fc2f}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 23072236, sha256_status: computed}
     physical: {pages: 484}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 175, unzipped_location: books/adab-zuhd/hikam-ibn-ataillah/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '10 data files cite source/hikam-ibn-abbad-haykal-ahram-1988,minah-qudsiyya-sharqawi-ilmiyya'}
     ingestion: {state: partial, prs: [3470], ledger: [docs/delegation/library/hikam-ibn-ataillah.md], graph_ids: [source/hikam-ibn-abbad-haykal-ahram-1988, source/minah-qudsiyya-sharqawi-ilmiyya]}
@@ -357,7 +357,7 @@ books:
     - {name: phptop_gmail.pdf, bytes: 18360478, pages: 8992, ocr_pages: 0, sha256: 39a67f318a90d63a40814a64041e7aab3933557ad74b3139de109c8ef3157f2e}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 199954330, sha256_status: computed}
     physical: {pages: 10758}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 8992, unzipped_location: books/adab-zuhd/ihya-ulum-din/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '30 data files cite source/ihya-shamela-dar-al-marifa,ihya-dar-al-marifa-1982-v3,ihya-kitab-al-shab-pts13-16; 29 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: partial, prs: [3427, 3428], ledger: [docs/delegation/library/ihya-ulum-din.md], graph_ids: [source/ihya-shamela-dar-al-marifa, source/ihya-dar-al-marifa-1982-v3, source/ihya-kitab-al-shab-pts13-16, source/ihya-tabana-v4]}
@@ -451,7 +451,7 @@ books:
     - {name: 41193.pdf, bytes: 26863098, pages: 424, ocr_pages: 4, sha256: 41a0b38bff550e03d3f68d47af8ff0a22e705a81aa048d9b7b28af6380221d6f}
     acquisition: {file_name: 41193.pdf, bytes: 26863098, sha256: 41a0b38bff550e03d3f68d47af8ff0a22e705a81aa048d9b7b28af6380221d6f, sha256_status: computed}
     physical: {pages: 424}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 420, unzipped_location: books/adab-zuhd/india.history.resource.41193/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -475,7 +475,7 @@ books:
     - {name: 53365.pdf, bytes: 55524646, pages: 466, ocr_pages: 7, sha256: e6b2eec421401b2d56917ae3a5ecc9253a962cfbc07d6bf9e7a37673fc2fba64}
     acquisition: {file_name: 53365.pdf, bytes: 55524646, sha256: e6b2eec421401b2d56917ae3a5ecc9253a962cfbc07d6bf9e7a37673fc2fba64, sha256_status: computed}
     physical: {pages: 466}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 459, unzipped_location: books/adab-zuhd/india.history.resource.53365/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -505,7 +505,7 @@ books:
     - {name: elshandawily519.pdf, bytes: 9550265, pages: 402, ocr_pages: 402, sha256: 502e128027a88f1779fd38fc0b48cd767cae18918a627b5ad68a0f20ef6fc027}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 17855724, sha256_status: computed}
     physical: {pages: 804}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 1, unzipped_location: books/adab-zuhd/kashf-mahjub-hujwiri/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 4 data files cite source/kashf-al-mahjub-qandil-2007-v1}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/kashf-mahjub-hujwiri.md], graph_ids: [source/kashf-al-mahjub-qandil-2007-v1]}
@@ -527,7 +527,7 @@ books:
     - {name: laifihcanareddn00narauoft.pdf, bytes: 13195666, pages: 264, ocr_pages: 5, sha256: 1da3aa0dc72d395f4d574cd522d11426afc516605a8642903a5257227ab97264}
     acquisition: {file_name: laifihcanareddn00narauoft.pdf, bytes: 13195666, sha256: 1da3aa0dc72d395f4d574cd522d11426afc516605a8642903a5257227ab97264, sha256_status: computed}
     physical: {pages: 264}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 259, unzipped_location: books/adab-zuhd/laifihcanareddn00narauoft/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -579,7 +579,7 @@ books:
     - {name: idmehmedefend-147.pdf, bytes: 208594150, pages: 375, ocr_pages: 375, sha256: b1208cd8bcf27608128d4358f2ea8e95fdd728110bfe460e48b9a34ad6e2e0f9}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 214383445, sha256_status: computed}
     physical: {pages: 715}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 336, unzipped_location: books/adab-zuhd/maqamat-hariri/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -744,7 +744,7 @@ books:
     - {name: rquchairya.pdf, bytes: 32820399, pages: 994, ocr_pages: 994, sha256: 896ede986cccabbad345021193c3dd9ddb119db8b49d814d8e3a1d8291cfd1e9}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 51300616, sha256_status: computed}
     physical: {pages: 1449}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 245, unzipped_location: books/adab-zuhd/risalat-qushayri/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '16 data files cite source/risala-qushayriyya-minhaj-2017,risala-qushayriyya-jawami-al-kalim'}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/risalat-qushayri.md], graph_ids: [source/risala-qushayriyya-minhaj-2017, source/risala-qushayriyya-jawami-al-kalim]}
@@ -854,7 +854,7 @@ books:
     - {name: zhdrqmobarak.pdf, bytes: 10284500, pages: 590, ocr_pages: 590, sha256: 32a0fa2546025bc90cac282a2cfd5aec204ddb01622db185f812044f47fdd943}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 55375593, sha256_status: computed}
     physical: {pages: 2644}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 235, unzipped_location: books/adab-zuhd/zuhd-ibn-mubarak/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '23 data files cite source/zuhd-ibn-mubarak-azami-scan,zuhd-ibn-mubarak-farid-1995-v1,zuhd-ibn-mubarak-murshid-2022-v2; 20 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: partial, prs: [3434], ledger: [docs/delegation/library/zuhd-ibn-mubarak.md], graph_ids: [source/zuhd-ibn-mubarak-azami-scan, source/zuhd-ibn-mubarak-farid-1995-v1, source/zuhd-ibn-mubarak-murshid-2022-v2, source/zuhd-ibn-mubarak-shamela]}
@@ -3272,7 +3272,7 @@ books:
     - {name: alfirdwsiy2018_gmail_0490_201810.pdf, bytes: 883439, pages: 48, ocr_pages: 48, sha256: 3f0768a996a46e1de2409235c35931d512619d42ce77f6e3762096e79242b807}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 19102130, sha256_status: computed}
     physical: {pages: 569}
-    ocr: {state: partial, date: '2026-10-12', failed_pages: 152, unzipped_location: books/aqeedah/aqida-wasitiyya/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '38 data files cite source/aqida-wasitiyya,lumat-al-itiqad'}
     ingestion: {state: partial, ledger: [docs/delegation/library/lumat-al-itiqad.md], graph_ids: [source/aqida-wasitiyya, source/lumat-al-itiqad, work/aqida-wasitiyya]}
@@ -3383,7 +3383,7 @@ books:
     - {name: AAlexandrina-169158.pdf, bytes: 127647856, pages: 736, ocr_pages: 736, sha256: 91ccc6e607e7bbed834c70a5c1a5b78253b5ba041e911d98863817dcb87ed9d1}
     acquisition: {source: '5 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 340117341, sha256_status: computed}
     physical: {pages: 4166}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 1929, unzipped_location: books/aqeedah/fisal-ibn-hazm/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "Qari pages are in ocr-vast-qari; a 3 Dec tesseract text is also in ocr-vast."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '16 data files cite source/fisal-ibn-hazm,fisal-ibn-hazm-kotobarabia,fisal-ibn-hazm-salam-v1'}
     ingestion: {state: partial, prs: [3466, 5642], ledger: [docs/delegation/library/fisal-ibn-hazm.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/fisal-ibn-hazm, source/fisal-ibn-hazm-kotobarabia, source/fisal-ibn-hazm-salam-v1]}
@@ -3409,7 +3409,7 @@ books:
     - {name: iqhatha_lahfane_Ibn_Qaem.pdf, bytes: 24647581, pages: 1396, ocr_pages: 7, sha256: ee0fa35a6a100a2d7b7756b1e3d836e91c70b14181087053c4a7b4344a54b8f8}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 91659734, sha256_status: computed}
     physical: {pages: 1921}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 1389, unzipped_location: books/aqeedah/ighathat-lahfan/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -3573,7 +3573,7 @@ books:
     - {name: shamse_20170630.pdf, bytes: 501884, pages: 50, ocr_pages: 50, sha256: a898c00db17fb1f6c808195f976119edb55191c24f2ef54f46d6591460f2b919}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 24662903, sha256_status: computed}
     physical: {pages: 368}
-    ocr: {state: partial, date: '2026-10-12', failed_pages: 173, unzipped_location: books/aqeedah/lumat-itiqad/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '31 data files cite source/lumat-al-itiqad,lumat-al-itiqad-ibn-uraiyir-2022'}
     ingestion: {state: partial, ledger: [docs/delegation/library/lumat-al-itiqad.md, docs/delegation/library/lumat-itiqad.md], graph_ids: [source/lumat-al-itiqad, source/lumat-al-itiqad-ibn-uraiyir-2022]}
@@ -3603,7 +3603,7 @@ books:
     - {name: madsal.pdf, bytes: 16624596, pages: 640, ocr_pages: 640, sha256: 50aaabb75934c776502db6c50649b192eec3e79e357edd30b6c59535ce75f62c}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 52083417, sha256_status: computed}
     physical: {pages: 2409}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 615, unzipped_location: books/aqeedah/madarij-salikin/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '21 data files cite source/madarij-salikin-sumayi-q1,madarij-salikin-mukhtar-v1'}
     ingestion: {state: partial, prs: [3434, 3449, 3466, 3470], ledger: [docs/delegation/library/madarij-salikin.md], graph_ids: [source/madarij-salikin-sumayi-q1, source/madarij-salikin-mukhtar-v1]}
@@ -3632,7 +3632,7 @@ books:
     - {name: majmou3_alfatawa.pdf, bytes: 12745690, pages: 792, ocr_pages: 792, sha256: 34654c1c778010e7acec3300d740888935321685450c7b72fc487d9af8df534f}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 52134913, sha256_status: computed}
     physical: {pages: 2208}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 37, unzipped_location: books/aqeedah/majmu-fatawa/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '26 data files cite source/majmu-fatawa-qasim-v10,majmu-fatawa-wafa-v7,majmu-fatawa-wafa-v8'}
     ingestion: {state: partial, prs: [378, 3438, 3449, 3466], ledger: [docs/delegation/library/majmu-fatawa.md], graph_ids: [source/majmu-fatawa-qasim-v10, source/majmu-fatawa-wafa-v7, source/majmu-fatawa-wafa-v8, source/majmu-fatawa-wafa-v37]}
@@ -3742,7 +3742,7 @@ books:
     - {name: minhaj_sona.pdf, bytes: 12101029, pages: 599, ocr_pages: 599, sha256: f78fc2ca58f5829340f80bb3438814c2efe580b5310c3cfff52b9c6996487af5}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 140174766, sha256_status: computed}
     physical: {pages: 4240}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 2540, unzipped_location: books/aqeedah/minhaj-sunna/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '52 data files cite source/minhaj-sunna-shamela,minhaj-sunna-bulaq-v2,minhaj-sunna-salim-v4'}
     ingestion: {state: partial, prs: [3424, 3428, 3438, 3459, 3466, 3470], ledger: [docs/delegation/library/minhaj-sunna.md], graph_ids: [source/minhaj-sunna-shamela, source/minhaj-sunna-bulaq-v2, source/minhaj-sunna-salim-v4, source/minhaj-sunna-salim-v8]}
@@ -3771,7 +3771,7 @@ books:
     - {name: 20240905_20240905_0236.pdf, bytes: 19612546, pages: 1316, ocr_pages: 1316, sha256: 2047045c900a7df9a6891f4ec7a713c3b9d8a53e4180a7da539f151a15334649}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 35473690, sha256_status: computed}
     physical: {pages: 2081}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 85, unzipped_location: books/aqeedah/sawaiq-mursala/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '21 data files cite source/sawaiq-mursala-ataat-v1,sawaiq-mursala-ataat-text'}
     ingestion: {state: partial, prs: [3444, 3470], ledger: [docs/delegation/library/sawaiq-mursala.md], graph_ids: [source/sawaiq-mursala-ataat-v1, source/sawaiq-mursala-ataat-text]}
@@ -4064,7 +4064,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_10_T-U.pdf, bytes: 53610224, pages: 1024, sha256: 6817bdc0ce49d38e9e316bb4c69282de12f31af0baf25f3f94b0f60af0aa2f48}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_10_T-U.pdf, bytes: 53610224, sha256: 6817bdc0ce49d38e9e316bb4c69282de12f31af0baf25f3f94b0f60af0aa2f48, sha256_status: computed}
     physical: {pages: 1024}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4088,7 +4088,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_11_W-Z.pdf, bytes: 31373338, pages: 604, sha256: 4057fd17e17b1a51a79cb2956b170dfa53fdf39d97c259d06b9e9b354243d425}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_11_W-Z.pdf, bytes: 31373338, sha256: 4057fd17e17b1a51a79cb2956b170dfa53fdf39d97c259d06b9e9b354243d425, sha256_status: computed}
     physical: {pages: 604}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4112,7 +4112,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_12_Supplement.pdf, bytes: 55765693, pages: 921, sha256: 7f086978814f709e968ce471a5f1b15034938aabacc24a396528205227842a2f}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_12_Supplement.pdf, bytes: 55765693, sha256: 7f086978814f709e968ce471a5f1b15034938aabacc24a396528205227842a2f, sha256_status: computed}
     physical: {pages: 921}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4136,7 +4136,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_13_Index.pdf, bytes: 14899217, pages: 587, sha256: 851311efe389b00e051dd7468981c2fef4bae859d88e38e9aea059831bb63578}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_13_Index.pdf, bytes: 14899217, sha256: 851311efe389b00e051dd7468981c2fef4bae859d88e38e9aea059831bb63578, sha256_status: computed}
     physical: {pages: 587}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4160,7 +4160,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_1_A-B.pdf, bytes: 81094075, pages: 1423, sha256: 4bbe98a1f0b91f6efca2f3a6e18a3b65870c2c996747c4c4d5ecfbd5a4754020}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_1_A-B.pdf, bytes: 81094075, sha256: 4bbe98a1f0b91f6efca2f3a6e18a3b65870c2c996747c4c4d5ecfbd5a4754020, sha256_status: computed}
     physical: {pages: 1423}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4184,7 +4184,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_2_C-G.pdf, bytes: 56617786, pages: 1197, sha256: cfe677f233fce300e97e46fc122e9f4029a5cbf174fe66f40427c817ffd24b9d}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_2_C-G.pdf, bytes: 56617786, sha256: cfe677f233fce300e97e46fc122e9f4029a5cbf174fe66f40427c817ffd24b9d, sha256_status: computed}
     physical: {pages: 1197}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4208,7 +4208,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_3_H-Iram.pdf, bytes: 67762586, pages: 1304, sha256: 099b4c1c3651d8ce5cb12f4eac96e41a0ed6c2df557559038b3fb4e878455814}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_3_H-Iram.pdf, bytes: 67762586, sha256: 099b4c1c3651d8ce5cb12f4eac96e41a0ed6c2df557559038b3fb4e878455814, sha256_status: computed}
     physical: {pages: 1304}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4232,7 +4232,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_4_Iran-Kha.pdf, bytes: 66923537, pages: 1249, sha256: 5a0a9be3b46a68769bd44d600629d538fb6c6362f1dafd3be56c845bea517b82}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_4_Iran-Kha.pdf, bytes: 66923537, sha256: 5a0a9be3b46a68769bd44d600629d538fb6c6362f1dafd3be56c845bea517b82, sha256_status: computed}
     physical: {pages: 1249}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4256,7 +4256,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_5_1.pdf, bytes: 95389367, pages: 600, sha256: e4046d9d0b92d6b3facaf368ecc3745cb80cf0b2634580d7534b7ec346b648c7}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_5_1.pdf, bytes: 95389367, sha256: e4046d9d0b92d6b3facaf368ecc3745cb80cf0b2634580d7534b7ec346b648c7, sha256_status: computed}
     physical: {pages: 600}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4280,7 +4280,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_5_2.pdf, bytes: 62787682, pages: 400, sha256: 62699cc669b16e6fdd2ae3f5285e2297f2ac72d7eff184489872b5f80a9e9c44}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_5_2.pdf, bytes: 62787682, sha256: 62699cc669b16e6fdd2ae3f5285e2297f2ac72d7eff184489872b5f80a9e9c44, sha256_status: computed}
     physical: {pages: 400}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4328,7 +4328,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_6_Mahk-Mid.pdf, bytes: 47275465, pages: 1071, sha256: d9fea759dd083a426aa99c63f0b4910a7260395dc7075567f91ef2c3f1f06515}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_6_Mahk-Mid.pdf, bytes: 47275465, sha256: d9fea759dd083a426aa99c63f0b4910a7260395dc7075567f91ef2c3f1f06515, sha256_status: computed}
     physical: {pages: 1071}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4352,7 +4352,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_7_Mif-Naz.pdf, bytes: 55400179, pages: 1113, sha256: 35cb37280851a88be87cbd4c30f49f45f883a6a70c730b298439828ac3eed1ed}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_7_Mif-Naz.pdf, bytes: 55400179, sha256: 35cb37280851a88be87cbd4c30f49f45f883a6a70c730b298439828ac3eed1ed, sha256_status: computed}
     physical: {pages: 1113}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4376,7 +4376,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_8_Ned-Sam.pdf, bytes: 58331613, pages: 1136, sha256: b697092ce67083d8bc680111244f8c30299efc531bb0365dc9427d0d6a0e9f97}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_8_Ned-Sam.pdf, bytes: 58331613, sha256: b697092ce67083d8bc680111244f8c30299efc531bb0365dc9427d0d6a0e9f97, sha256_status: computed}
     physical: {pages: 1136}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4400,7 +4400,7 @@ books:
     - {name: Encyclopaedia_of_Islam_vol_9_San-Sze.pdf, bytes: 45253007, pages: 946, sha256: 6a758b11f194dad7dec79c7deb4df6bd8cae943c365c96d6a47e7f9abfd3481a}
     acquisition: {file_name: Encyclopaedia_of_Islam_vol_9_San-Sze.pdf, bytes: 45253007, sha256: 6a758b11f194dad7dec79c7deb4df6bd8cae943c365c96d6a47e7f9abfd3481a, sha256_status: computed}
     physical: {pages: 946}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -4426,7 +4426,7 @@ books:
     - {name: 158361engo.pdf, bytes: 25692886, pages: 207, ocr_pages: 19, sha256: 3aa26c72987b1a1c8485f72634a328dc596b479d53b04e23def314e136c77608}
     acquisition: {file_name: 158361engo.pdf, bytes: 25692886, sha256: 3aa26c72987b1a1c8485f72634a328dc596b479d53b04e23def314e136c77608, sha256_status: computed}
     physical: {pages: 207}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 188, unzipped_location: books/extra-architecture/158361engo/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -4477,7 +4477,7 @@ books:
     - {name: A_History_of_Ottoman_Architecture_J._Freely_WIT_2011_BBS.pdf, bytes: 34689379, pages: 457, ocr_pages: 16, sha256: 271eef4cf8d8015d42c7dbba4893f691daffa2247e29b7f1cc0d26c5512b4eb6}
     acquisition: {file_name: A_History_of_Ottoman_Architecture_J._Freely_WIT_2011_BBS.pdf, bytes: 34689379, sha256: 271eef4cf8d8015d42c7dbba4893f691daffa2247e29b7f1cc0d26c5512b4eb6, sha256_status: computed}
     physical: {pages: 457}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 441, unzipped_location: books/extra-architecture/A_History_of_Ottoman_Architecture_J._Freely_WIT_2011_BBS/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -4530,7 +4530,7 @@ books:
     - {name: Kiliseye_Cevrilen_Turk_Eserleri_1_Cilt_T.pdf, bytes: 65692487, pages: 402, ocr_pages: 30, sha256: af4ff6ee0369a37525da2b293dd04ddd916f097d65d1a0e166a7f85125118c46}
     acquisition: {file_name: Kiliseye_Cevrilen_Turk_Eserleri_1_Cilt_T.pdf, bytes: 65692487, sha256: af4ff6ee0369a37525da2b293dd04ddd916f097d65d1a0e166a7f85125118c46, sha256_status: computed}
     physical: {pages: 402}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 372, unzipped_location: books/extra-architecture/KCTE1/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 12 data files cite source/yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/KCTE1.md], graph_ids: [source/yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023]}
@@ -4556,7 +4556,7 @@ books:
     - {name: 2-2020KiliseyeCevrilenTurkEserleri.pdf, bytes: 73059236, pages: 450, ocr_pages: 16, sha256: 80287f6ab037cc0aacc6e6ba787eeebd77f578cdcf5e109e37dd09317d86433b}
     acquisition: {file_name: 2-2020KiliseyeCevrilenTurkEserleri.pdf, bytes: 73059236, sha256: 80287f6ab037cc0aacc6e6ba787eeebd77f578cdcf5e109e37dd09317d86433b, sha256_status: computed}
     physical: {pages: 450}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 434, unzipped_location: books/extra-architecture/KCTE2/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 6 data files cite source/yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/KCTE2.md], graph_ids: [source/yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023]}
@@ -4582,7 +4582,7 @@ books:
     - {name: Kiliseye_Cevrilen_Turk_Eserleri_3_Cilt_T.pdf, bytes: 86981109, pages: 580, ocr_pages: 20, sha256: 7c36b129a6da7b859648c41ea0f5ab11e9e04cf11877137dde1f22ab4f7a18fe}
     acquisition: {file_name: Kiliseye_Cevrilen_Turk_Eserleri_3_Cilt_T.pdf, bytes: 86981109, sha256: 7c36b129a6da7b859648c41ea0f5ab11e9e04cf11877137dde1f22ab4f7a18fe, sha256_status: computed}
     physical: {pages: 580}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 560, unzipped_location: books/extra-architecture/KCTE3/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 7 data files cite source/yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/KCTE3.md], graph_ids: [source/yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023]}
@@ -4634,7 +4634,7 @@ books:
     - {name: Mosque, bytes: 26593659}
     acquisition: {bytes: 53187318, sha256_status: computed}
     physical: {pages: 362}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 344, unzipped_location: books/extra-architecture/MosqueArchitectureUnderFiruzshahTughlaq/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 11 data files cite source/seema-khan-mosque-architecture-firuzshah-tughlaq-2011}
     ingestion: {state: partial, prs: [3470], ledger: [docs/delegation/library/MosqueArchitectureUnderFiruzshahTughlaq.md], graph_ids: [source/seema-khan-mosque-architecture-firuzshah-tughlaq-2011]}
@@ -4659,7 +4659,7 @@ books:
     - {name: Mosques_in_the_United_States_of_America_and_Canada_R20070913E.pdf, bytes: 4928467, pages: 15, ocr_pages: 0, sha256: f869f7151fea59adbd8b5fcb8f5a24fbf3bc76e96c86cc15c271d5f0ff83bb02}
     acquisition: {file_name: Mosques_in_the_United_States_of_America_and_Canada_R20070913E.pdf, bytes: 4928467, sha256: f869f7151fea59adbd8b5fcb8f5a24fbf3bc76e96c86cc15c271d5f0ff83bb02, sha256_status: computed}
     physical: {pages: 15}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 15, unzipped_location: books/extra-architecture/Mosques_in_the_United_States_of_America_and_Canada_R20070913E/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 11 data files cite source/khalidi-donnellon-mosques-usa-canada-catalogue}
     ingestion: {state: partial, prs: [3470], ledger: [docs/delegation/library/Mosques_in_the_United_States_of_America_and_Canada_R20070913E.md], graph_ids: [source/khalidi-donnellon-mosques-usa-canada-catalogue]}
@@ -4707,7 +4707,7 @@ books:
     - {name: Mughal, bytes: 18858261}
     acquisition: {bytes: 37716522, sha256_status: computed}
     physical: {pages: 770}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 620, unzipped_location: books/extra-architecture/MughalArchitectureInThePunjab15261707AD/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -4757,7 +4757,7 @@ books:
     - {name: Ancient, bytes: 4493349}
     acquisition: {bytes: 8986698, sha256_status: computed}
     physical: {pages: 40}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 40, unzipped_location: books/extra-architecture/ancient-khizirpur-fort-research-paper-ar.-md.-afnan-hossain/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -4812,7 +4812,7 @@ books:
     - {name: Art, bytes: 22128658}
     acquisition: {bytes: 44257316, sha256_status: computed}
     physical: {pages: 572}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 554, unzipped_location: books/extra-architecture/artandarchitectureofislamiccairo/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 113 data files cite source/yeomans-islamic-cairo-2006}
     ingestion: {state: partial, prs: [3424, 3427, 3428, 3431, 3438], ledger: [docs/delegation/library/artandarchitectureofislamiccairo.md], graph_ids: [source/yeomans-islamic-cairo-2006]}
@@ -4835,7 +4835,7 @@ books:
     - {name: Bursa, bytes: 10560545}
     acquisition: {bytes: 21121090, sha256_status: computed}
     physical: {pages: 1184}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 1088, unzipped_location: books/extra-architecture/bursa-19.-yuzyil-mi-marlik-ortami/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -4859,7 +4859,7 @@ books:
     - {name: diefelsenkuppel00ingegoog.pdf, bytes: 5166308, pages: 213, ocr_pages: 211, sha256: 8d821edbe8d93f918f2e6c3bfe6a408ef249fc86db314192e6c6de403faadeb1}
     acquisition: {file_name: diefelsenkuppel00ingegoog.pdf, bytes: 5166308, sha256: 8d821edbe8d93f918f2e6c3bfe6a408ef249fc86db314192e6c6de403faadeb1, sha256_status: computed}
     physical: {pages: 213}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 2, unzipped_location: books/extra-architecture/diefelsenkuppel00ingegoog/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -4910,7 +4910,7 @@ books:
     - {name: Documentation, bytes: 4375695}
     acquisition: {bytes: 8751390, sha256_status: computed}
     physical: {pages: 52}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 52, unzipped_location: books/extra-architecture/documentation-and-conservation-of-mughal-architectural-pattern-bibi-maraim-mauso/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none, prs: [1246]}
@@ -4959,7 +4959,7 @@ books:
     - {name: Great, bytes: 164958169}
     acquisition: {bytes: 329916338, sha256_status: computed}
     physical: {pages: 536}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 492, unzipped_location: books/extra-architecture/great-monuments-of-india_202602/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -5239,7 +5239,7 @@ books:
     - {name: Macaristanda, bytes: 35330782}
     acquisition: {bytes: 70661564, sha256_status: computed}
     physical: {pages: 414}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 388, unzipped_location: books/extra-architecture/macaristanda-osmanli-mimarisi-rehberi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 29 data files cite source/yilmaz-ottoman-architecture-hungary-2024}
     ingestion: {state: partial, prs: [3328, 3470], ledger: [docs/delegation/library/macaristanda-osmanli-mimarisi-rehberi.md], graph_ids: [source/yilmaz-ottoman-architecture-hungary-2024]}
@@ -5337,7 +5337,7 @@ books:
     - {name: History, bytes: 108890489}
     acquisition: {bytes: 217780978, sha256_status: computed}
     physical: {pages: 592}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 592, unzipped_location: books/extra-architecture/ujoq_history-of-decorative-art-in-mughal-architecture-by-r-nath-1975-delhi-motilal-banarsidas/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -5704,7 +5704,7 @@ books:
     - {name: Monumental_Calligraphy_in_Fatimid_Egypt.pdf, bytes: 9593005, pages: 34, ocr_pages: 0, sha256: 17a4f0facd264fe7a2221d392e39f98f16c6564c66abae069725672e6ab6944f}
     acquisition: {file_name: Monumental_Calligraphy_in_Fatimid_Egypt.pdf, bytes: 9593005, sha256: 17a4f0facd264fe7a2221d392e39f98f16c6564c66abae069725672e6ab6944f, sha256_status: computed}
     physical: {pages: 34}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 34, unzipped_location: books/extra-calligraphy/MonumentalCalligraphyInFatimidEgypt/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 10 data files cite source/okane-monumental-calligraphy-fatimid-egypt}
     ingestion: {state: partial, prs: [3459], ledger: [docs/delegation/library/MonumentalCalligraphyInFatimidEgypt.md], graph_ids: [source/okane-monumental-calligraphy-fatimid-egypt]}
@@ -5778,7 +5778,7 @@ books:
     - {name: Rare, bytes: 13380159}
     acquisition: {bytes: 26760318, sha256_status: computed}
     physical: {pages: 64}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 64, unzipped_location: books/extra-calligraphy/USap_rare-manuscripts-islamic-calligraphy-and-paintings-rampur-raza-library/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -5861,7 +5861,7 @@ books:
     - {name: HOW, bytes: 33350132}
     acquisition: {bytes: 66700264, sha256_status: computed}
     physical: {pages: 296}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 216, unzipped_location: books/extra-calligraphy/how-to-read-islamic-calligraphy-by-maryam-d-ekhtiar/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 31 data files cite source/ekhtiar-how-to-read-islamic-calligraphy-2018}
     ingestion: {state: partial, prs: [3441], ledger: [docs/delegation/library/how-to-read-islamic-calligraphy-by-maryam-d-ekhtiar.md], graph_ids: [source/ekhtiar-how-to-read-islamic-calligraphy-2018]}
@@ -5883,7 +5883,7 @@ books:
     - {name: كفاية_الحفاظ_لشرح_الالحاظ_في_علم_ما_يرسم_من_الالفاظ.pdf, bytes: 2814077, pages: 62, ocr_pages: 0, sha256: 76bf2da50f7be1dcc99975160f7f7e24d221961e3c2182404cdf230ffecc19f9}
     acquisition: {file_name: كفاية_الحفاظ_لشرح_الالحاظ_في_علم_ما_يرسم_من_الالفاظ.pdf, bytes: 2814077, sha256: 76bf2da50f7be1dcc99975160f7f7e24d221961e3c2182404cdf230ffecc19f9, sha256_status: computed}
     physical: {pages: 62}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 62, unzipped_location: books/extra-calligraphy/kafayat-al-huffaz-2018/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -5908,7 +5908,7 @@ books:
     - {name: Khat, bytes: 358001801}
     acquisition: {bytes: 716003602, sha256_status: pending}
     physical: {pages: 360}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 360, unzipped_location: books/extra-calligraphy/khat-ki-kahani-tasveeron-ki-zubani-by-syed-ahmad-rampuri-artist-and-calligrapher-year-1997-urdu/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -6106,7 +6106,7 @@ books:
     - {name: Tareekh, bytes: 117961416}
     acquisition: {bytes: 235922832, sha256_status: computed}
     physical: {pages: 946}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 2, unzipped_location: books/extra-calligraphy/tareekhkhatwakhataten/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 9 data files cite source/salim-tarikh-khatt-o-khattatin-2001}
     ingestion: {state: partial, prs: [3459], ledger: [docs/delegation/library/tareekhkhatwakhataten.md], graph_ids: [source/salim-tarikh-khatt-o-khattatin-2001]}
@@ -6184,7 +6184,7 @@ books:
     - {name: 200290-PoteriesFaiences_reduced.pdf, bytes: 30358416, pages: 72, ocr_pages: 27, sha256: 80867592bfcfd46477720e23658260de135da3628bd82e77339aa28c781b6d92}
     acquisition: {file_name: 200290-PoteriesFaiences_reduced.pdf, bytes: 30358416, sha256: 80867592bfcfd46477720e23658260de135da3628bd82e77339aa28c781b6d92, sha256_status: computed}
     physical: {pages: 72}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 45, unzipped_location: books/extra-crafts/PoteriesFaiences/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 4 data files cite source/marcais-poteries-faiences-bougie-1916}
     ingestion: {state: partial, prs: [3470], ledger: [docs/delegation/library/PoteriesFaiences.md], graph_ids: [source/marcais-poteries-faiences-bougie-1916]}
@@ -6339,7 +6339,7 @@ books:
     - {name: 'Nishapur, Pottery of the Early Islamic Period.pdf', bytes: 121865016, pages: 418, ocr_pages: 93, sha256: 3d50ea3ab9ffbc003d132d2104eb7bb762d2a1f9db30f7b4cfb8ac8bc1b445d8}
     acquisition: {file_name: 'Nishapur, Pottery of the Early Islamic Period.pdf', bytes: 121865016, sha256: 3d50ea3ab9ffbc003d132d2104eb7bb762d2a1f9db30f7b4cfb8ac8bc1b445d8, sha256_status: computed}
     physical: {pages: 418}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 325, unzipped_location: books/extra-crafts/nishapurpotteryoftheearlyislamicperiod_202003/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 18 data files cite source/wilkinson-nishapur-pottery}
     ingestion: {state: partial, prs: [3431], ledger: [docs/delegation/library/nishapurpotteryoftheearlyislamicperiod_202003.md], graph_ids: [source/wilkinson-nishapur-pottery]}
@@ -6365,7 +6365,7 @@ books:
     - {name: 9789461664419.pdf, bytes: 5569824, pages: 263, ocr_pages: 10, sha256: 193fbfa92715e6829417f129ae8e22295437eb3419e938971568caf15e0e93ee}
     acquisition: {file_name: 9789461664419.pdf, bytes: 5569824, sha256: 193fbfa92715e6829417f129ae8e22295437eb3419e938971568caf15e0e93ee, sha256_status: computed}
     physical: {pages: 263}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 253, unzipped_location: books/extra-crafts/oapen-20.500.12657-52933/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 17 data files cite source/schibille-islamic-glass-2022}
     ingestion: {state: partial, prs: [3434], ledger: [docs/delegation/library/oapen-20.500.12657-52933.md], graph_ids: [source/schibille-islamic-glass-2022]}
@@ -6423,7 +6423,7 @@ books:
     - {name: The Decorative Tiles of North Africa.pdf, bytes: 6481278, pages: 42, ocr_pages: 4, sha256: d1f8b28df04cfe7d51f2b59a9cfaeddec30c5f8106a025a34ec3dee9edfb1402}
     acquisition: {file_name: The Decorative Tiles of North Africa.pdf, bytes: 6481278, sha256: d1f8b28df04cfe7d51f2b59a9cfaeddec30c5f8106a025a34ec3dee9edfb1402, sha256_status: computed}
     physical: {pages: 42}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 38, unzipped_location: books/extra-geometry_ornament/the-decorative-tiles-of-north-africa/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: mined, entities: 19 data files cite source/newcomb-decorative-tiles-north-africa-1929}
     ingestion: {state: ingested, prs: [3449], ledger: [docs/delegation/library/the-decorative-tiles-of-north-africa.md], graph_ids: [source/newcomb-decorative-tiles-north-africa-1929]}
@@ -6556,7 +6556,7 @@ books:
     - {name: cataloguedesmon01lavogoog.pdf, bytes: 14439785, pages: 670, ocr_pages: 669, sha256: 60736a9274bab0d2361d0d9cb854f44aa7f2188969954f6729a17376e9561452}
     acquisition: {file_name: cataloguedesmon01lavogoog.pdf, bytes: 14439785, sha256: 60736a9274bab0d2361d0d9cb854f44aa7f2188969954f6729a17376e9561452, sha256_status: computed}
     physical: {pages: 670}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 1, unzipped_location: books/extra-numismatics_science/cataloguedesmon01lavogoog/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 6 data files cite source/lavoix-catalogue-monnaies-musulmanes-bn-1887}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/cataloguedesmon01lavogoog.md], graph_ids: [source/lavoix-catalogue-monnaies-musulmanes-bn-1887]}
@@ -6582,7 +6582,7 @@ books:
     - {name: chmfraehniirece00muzegoog.pdf, bytes: 23925162, pages: 915, ocr_pages: 914, sha256: 6ce0c9e34010a8f6df4d1d2efcc1c22df8799fc9c040b36f54a2c198f7c9a345}
     acquisition: {file_name: chmfraehniirece00muzegoog.pdf, bytes: 23925162, sha256: 6ce0c9e34010a8f6df4d1d2efcc1c22df8799fc9c040b36f54a2c198f7c9a345, sha256_status: computed}
     physical: {pages: 915}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 1, unzipped_location: books/extra-numismatics_science/chmfraehniirece00muzegoog/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 3 data files cite source/fraehn-recensio-numorum-muhammedanorum-1826}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/chmfraehniirece00muzegoog.md], graph_ids: [source/fraehn-recensio-numorum-muhammedanorum-1826]}
@@ -6604,7 +6604,7 @@ books:
     - {name: dixnoonwebb03062020.pdf, bytes: 22578439, pages: 98, ocr_pages: 2, sha256: 34cbb0a9238a17081e7c94c0ddb68ec606d99131ee021e43c48d152799a67088}
     acquisition: {file_name: dixnoonwebb03062020.pdf, bytes: 22578439, sha256: 34cbb0a9238a17081e7c94c0ddb68ec606d99131ee021e43c48d152799a67088, sha256_status: computed}
     physical: {pages: 98}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 96, unzipped_location: books/extra-numismatics_science/dixnoonwebb03062020/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [3466], ledger: [docs/delegation/library/dix-noonan-webb-catalogues.md]}
@@ -6657,7 +6657,7 @@ books:
     - {name: Islamic cosmology.pdf, bytes: 83070268, pages: 392, ocr_pages: 96, sha256: 9ac890780411a28ec768cfc80f508e1ccb6a53e72c09682c1a7a4e0a4bbb17a7}
     acquisition: {file_name: Islamic cosmology.pdf, bytes: 83070268, sha256: 9ac890780411a28ec768cfc80f508e1ccb6a53e72c09682c1a7a4e0a4bbb17a7, sha256_status: computed}
     physical: {pages: 392}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 296, unzipped_location: books/extra-numismatics_science/islamic-cosmology_202608/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 15 data files cite source/heinen-islamic-cosmology}
     ingestion: {state: partial, prs: [3431], ledger: [docs/delegation/library/islamic-cosmology_202608.md], graph_ids: [source/heinen-islamic-cosmology]}
@@ -6710,7 +6710,7 @@ books:
     - {name: Nallino_Al-Battini_Opus_astronomicum_Pars1-3_1899.pdf, bytes: 80946704, pages: 1162, ocr_pages: 34, sha256: 544c16b6355c9b74e281aded657d657224bff738366d5260e1a610d31b0d6297}
     acquisition: {file_name: Nallino_Al-Battini_Opus_astronomicum_Pars1-3_1899.pdf, bytes: 80946704, sha256: 544c16b6355c9b74e281aded657d657224bff738366d5260e1a610d31b0d6297, sha256_status: computed}
     physical: {pages: 1162}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 1128, unzipped_location: books/extra-numismatics_science/nallino-al-battini-opus-astronomicium-pars-1-3-1899/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 17 data files cite source/nallino-albatenii-opus-astronomicum}
     ingestion: {state: partial, prs: [3424, 3428, 4220], ledger: [docs/delegation/library/nallino-al-battini-opus-astronomicium-pars-1-3-1899.md], graph_ids: [source/nallino-albatenii-opus-astronomicum]}
@@ -6732,7 +6732,7 @@ books:
     - {name: worldislamiccoins2013dixn.pdf, bytes: 4800075, pages: 41, ocr_pages: 0, sha256: a4dd14a2f2209470f3c6613574dd0141a4de56d317b16e70b765f0f99e86fbb1}
     acquisition: {file_name: worldislamiccoins2013dixn.pdf, bytes: 4800075, sha256: a4dd14a2f2209470f3c6613574dd0141a4de56d317b16e70b765f0f99e86fbb1, sha256_status: computed}
     physical: {pages: 41}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 41, unzipped_location: books/extra-numismatics_science/worldislamiccoins2013dixn/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [3466], ledger: [docs/delegation/library/dix-noonan-webb-catalogues.md]}
@@ -6760,7 +6760,7 @@ books:
     - {name: Xorazmshohlar davri tangalari (VIII-XIII asr boshlarida). Ismoilov Sh._compressed.pdf, bytes: 12566048, pages: 237, ocr_pages: 2, sha256: 923b4e345c69ca4f5a586c9d50d6306f1dd356e66781dc33080efdafb983e0d6}
     acquisition: {file_name: Xorazmshohlar davri tangalari (VIII-XIII asr boshlarida). Ismoilov Sh._compressed.pdf, bytes: 12566048, sha256: 923b4e345c69ca4f5a586c9d50d6306f1dd356e66781dc33080efdafb983e0d6, sha256_status: computed}
     physical: {pages: 237}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 235, unzipped_location: books/extra-numismatics_science/xorazmshohlar-davri-tangalari-viii-xiii-asr-boshlarida.-ismoilov-sh.-compressed/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 20 data files cite source/ismoilov-xorazmshohlar-tangalari-2025}
     ingestion: {state: partial, prs: [3466], ledger: [docs/delegation/library/xorazmshohlar-davri-tangalari-viii-xiii-asr-boshlarida.-ismoilov-sh.-compressed.md], graph_ids: [source/ismoilov-xorazmshohlar-tangalari-2025]}
@@ -6955,7 +6955,7 @@ books:
     - {name: The Technique Of Mughal Painting By Moti Chandra Mughal Art Illustrated Lucknow 1949 - The U P Historical Society.pdf, bytes: 56219162, pages: 140, ocr_pages: 0, sha256: b9736aa1645fad9a0c0fb94ef04af2b55a4d9c088d12ed4f50e33a5189624d47}
     acquisition: {file_name: The Technique Of Mughal Painting By Moti Chandra Mughal Art Illustrated Lucknow 1949 - The U P Historical Society.pdf, bytes: 56219162, sha256: b9736aa1645fad9a0c0fb94ef04af2b55a4d9c088d12ed4f50e33a5189624d47, sha256_status: computed}
     physical: {pages: 140}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 140, unzipped_location: books/extra-painting_manuscripts/jmfq-the-technique-of-mughal-painting-by-moti-chandra-m/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -6979,7 +6979,7 @@ books:
     - {name: 4169650.pdf, bytes: 1811758, pages: 8, ocr_pages: 0, sha256: 2a6ed49fb16a9b4f26d8c6c44733102051d9d3b9a779c659c914cab8b434eed8}
     acquisition: {file_name: 4169650.pdf, bytes: 1811758, sha256: 2a6ed49fb16a9b4f26d8c6c44733102051d9d3b9a779c659c914cab8b434eed8, sha256_status: computed}
     physical: {pages: 8}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 8, unzipped_location: books/extra-painting_manuscripts/jstor-4169650/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -7075,7 +7075,7 @@ books:
     - {name: TVA_BOK_0018774_The_Technique_of_Mughal_Painting.pdf, bytes: 40578767, pages: 121, ocr_pages: 1, sha256: 29982e4e1cc4c909c7d98b43b54e7d80612085a2c22391066ec1dade17bdb1a0}
     acquisition: {file_name: TVA_BOK_0018774_The_Technique_of_Mughal_Painting.pdf, bytes: 40578767, sha256: 29982e4e1cc4c909c7d98b43b54e7d80612085a2c22391066ec1dade17bdb1a0, sha256_status: computed}
     physical: {pages: 121}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 120, unzipped_location: books/extra-painting_manuscripts/tdl.18774-the-technique-of-mughal-painting/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -7176,7 +7176,7 @@ books:
     - {name: TVA_BOK_0018774_The_Technique_of_Mughal_Painting.pdf, bytes: 40578767, pages: 121, ocr_pages: 1, sha256: 29982e4e1cc4c909c7d98b43b54e7d80612085a2c22391066ec1dade17bdb1a0}
     acquisition: {file_name: TVA_BOK_0018774_The_Technique_of_Mughal_Painting.pdf, bytes: 40578767, sha256: 29982e4e1cc4c909c7d98b43b54e7d80612085a2c22391066ec1dade17bdb1a0, sha256_status: computed}
     physical: {pages: 121}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 120, unzipped_location: books/extra-painting_manuscripts/tva-bok-0018774-the-technique-of-mughal-painting/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -7200,7 +7200,7 @@ books:
     - {name: Persian Miniature Painting By Laurence Binyon J V S Wilkinson And Basil Gray Art Illustrated London 1933 - Oxford University Press.pdf, bytes: 252108102, pages: 478, ocr_pages: 0}
     acquisition: {file_name: Persian Miniature Painting By Laurence Binyon J V S Wilkinson And Basil Gray Art Illustrated London 1933 - Oxford University Press.pdf, bytes: 252108102, sha256_status: pending}
     physical: {pages: 478}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 478, unzipped_location: books/extra-painting_manuscripts/yjzc-persian-miniature-painting-by-laurence-binyon-j-v-/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -7223,7 +7223,7 @@ books:
     - {name: The Faber Gallery Of Oriental Art Mughal Painting by J. V. S. Wilkinson Mughal Painting London 1948 - Faber And Faber Limited.pdf, bytes: 19483415, pages: 27, ocr_pages: 0, sha256: bb88634f8e2d499aa88f58402c7ff1f3358df0841b2afbcf8f73794d12e170c2}
     acquisition: {file_name: The Faber Gallery Of Oriental Art Mughal Painting by J. V. S. Wilkinson Mughal Painting London 1948 - Faber And Faber Limited.pdf, bytes: 19483415, sha256: bb88634f8e2d499aa88f58402c7ff1f3358df0841b2afbcf8f73794d12e170c2, sha256_status: computed}
     physical: {pages: 27}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 27, unzipped_location: books/extra-painting_manuscripts/yyen_the-faber-gallery-of-oriental-art-mughal-painting-by-j.-v.-s.-wilkinson-mughal-p/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -7249,7 +7249,7 @@ books:
     - {name: bub_gb_OvWTSYvB0TYC.pdf, bytes: 29434561, pages: 577, sha256: 1c3fe61a09cbc4453e00a5ae61815185554f1c19f306b171895bd10b41478bcf}
     acquisition: {file_name: bub_gb_OvWTSYvB0TYC.pdf, bytes: 29434561, sha256: 1c3fe61a09cbc4453e00a5ae61815185554f1c19f306b171895bd10b41478bcf, sha256_status: computed}
     physical: {pages: 577}
-    ocr: {state: partial, failed_pages: 577, unzipped_location: ocr/farghani-elements-astronomy/bub_gb_OvWTSYvB0TYC.txt}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, prs: [1884], ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -7301,7 +7301,7 @@ books:
     - {name: hm5515.pdf, bytes: 8811452, pages: 376, ocr_pages: 376, sha256: 5e5ca14e3211013c6cd28620a9db56050b5fd76c41f6e8472a76f2702a6494dd}
     acquisition: {source: '6 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-21', by: library harvest (library/manifest.jsonl), bytes: 59555811, sha256_status: computed}
     physical: {pages: 2432}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 1158, unzipped_location: books/fiqh/ahkam-sultaniyya/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "Earlier full OCR is complete; a later volume run on the Vast fleet was stopped by the credit end, and its pages done are in prose-gaps/vast-bridge/ocr_partial.json."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -7491,7 +7491,7 @@ books:
     - {name: AAlexandrina-196871.pdf, bytes: 45544102, pages: 784, ocr_pages: 784, sha256: cdbf8744040d7c1866635a1a587c6a597fd9ccd67f6bef081c3c8c31a365af41}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 114225453, sha256_status: computed}
     physical: {pages: 2005}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 725, unzipped_location: books/fiqh/fiqh-sunna/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none, entities: '9 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: none}
@@ -7735,7 +7735,7 @@ books:
     - {name: rain_bow2020_yahoo_20180716.pdf, bytes: 2257789, pages: 102, ocr_pages: 102, sha256: 820c589964b47fc56ab3bfde3f26d65f44e51337c1f88fba25435f370747e6ac}
     acquisition: {source: '6 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 146423848, sha256_status: computed}
     physical: {pages: 8209}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 1, unzipped_location: books/fiqh/mughni-ibn-qudama/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '22 data files cite source/mughni-ibn-qudama; 20 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: partial, prs: [5642], ledger: [docs/delegation/library/mughni-ibn-qudama.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/mughni-ibn-qudama]}
@@ -7890,7 +7890,7 @@ books:
     - {name: ar120vieux99.pdf, bytes: 14873653, pages: 513, ocr_pages: 513, sha256: 4519ee2b5bc9973e5720c33d98f7f60c41e7408a3bf3889844d06978aab7197e}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 43439870, sha256_status: computed}
     physical: {pages: 1709}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 827, unzipped_location: books/geography/ahsan-taqasim/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -7914,7 +7914,7 @@ books:
     - {name: ar120vieux99.pdf, bytes: 14873653, pages: 513, ocr_pages: 513, sha256: 4519ee2b5bc9973e5720c33d98f7f60c41e7408a3bf3889844d06978aab7197e}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 30684966, sha256_status: computed}
     physical: {pages: 1031}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 505, unzipped_location: books/geography/ahsan-taqasim-maqdisi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -8020,7 +8020,7 @@ books:
     - {name: hadir.al.aalm.al.islami.t.s01.pdf, bytes: 24505238, pages: 447, ocr_pages: 446, sha256: 11a187c46e31f689a0e8ad79f90876ea948c58bd18f2f5563a7b6a47ec9b68f7}
     acquisition: {bytes: 106768150, sha256_status: computed}
     physical: {pages: 2075}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 5, unzipped_location: books/geography/hadir-arslan-stoddard/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -9788,7 +9788,7 @@ books:
     - {name: jaloute2003_yahoo.pdf, bytes: 2443876, pages: 257, ocr_pages: 9, sha256: a3e7706a060a77235e7bdc4011d8385e64c3d3975cf64064b4ced544df541d2d}
     acquisition: {source: '7 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 103653381, sha256_status: computed}
     physical: {pages: 4095}
-    ocr: {state: partial, date: '2026-10-13', failed_pages: 752, unzipped_location: books/geography/rihla-ibn-battuta/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '45 data files cite source/rihla-ibn-battuta,rihla-ibn-battuta-1958'}
     ingestion: {state: partial, prs: [39, 302, 3431, 3470, 5642], ledger: [docs/delegation/library/rihla-ibn-battuta.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/rihla-ibn-battuta, source/rihla-ibn-battuta-1958, work/rihla-ibn-battuta]}
@@ -9813,7 +9813,7 @@ books:
     - {name: travelsibnjubay00goejgoog_text.pdf, bytes: 7819872, pages: 433, ocr_pages: 433, sha256: adda47ca59478c0a198481497d8c1e4b9ee864c8c7a513cdad55f63890f55cdf}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 36264462, sha256_status: computed}
     physical: {pages: 879}
-    ocr: {state: partial, date: '2026-10-13', failed_pages: 426, unzipped_location: books/geography/rihla-ibn-jubayr/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -9894,7 +9894,7 @@ books:
     - {name: 20260503_20260503_0818.pdf, bytes: 8150798, pages: 432, ocr_pages: 4, sha256: 04c394f678bc0a6e94d83b8be8e4cabcfceacd00131080f28296e16e7dbd528b}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 76170383, sha256_status: computed}
     physical: {pages: 1799}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 428, unzipped_location: books/hadith/adab-mufrad/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -9970,7 +9970,7 @@ books:
     - {name: 978_20200521.pdf, bytes: 4364629, pages: 70, ocr_pages: 70, sha256: 58545ea3eae96971cf40e2dbd38e1f070f3137ca3feb83bca0b89d43887685f8}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 8302612, sha256_status: computed}
     physical: {pages: 179}
-    ocr: {state: partial, date: '2026-10-12', failed_pages: 35, unzipped_location: books/hadith/arbaun-nawawi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 4 data files cite source/arbaun-nawawi}
     ingestion: {state: partial, prs: [2815, 5642, 5975, 6036, 6219], ledger: [docs/delegation/library/arbaun-nawawi.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/arbaun-nawawi, work/arbaun-nawawi]}
@@ -10021,7 +10021,7 @@ books:
     - {name: 20221222_20221222_0758.pdf, bytes: 10690377, pages: 737, ocr_pages: 737, sha256: 38468fbb6d4870b4cf6a883704f65dc93d0a9b58439de14da625579d180ae2ee}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 62847494, sha256_status: computed}
     physical: {pages: 2290}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 977, unzipped_location: books/hadith/bulugh-maram/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "Qari pages are in ocr-vast-qari; a 3 Dec tesseract text is also in ocr-vast."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -10126,7 +10126,7 @@ books:
     - {name: 5_20240201_202402.pdf, bytes: 9994937, pages: 624, ocr_pages: 624, sha256: e7a71679382b39196fbe6d2b5fe07216ba5327b740602cedc48d38af50ecfc74}
     acquisition: {source: '3 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-24', by: library harvest (library/manifest.jsonl), bytes: 57792004, sha256_status: computed}
     physical: {pages: 2365}
-    ocr: {state: partial, date: '2026-10-31', failed_pages: 688, unzipped_location: books/hadith/ibn-uthaymin-riyad/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -10158,7 +10158,7 @@ books:
     - {name: alfirdwsiy2018_gmail_2677.pdf, bytes: 149256832, pages: 2398, ocr_pages: 2398, sha256: 496fbf1a59d2c65648b1a1f62c9e7b214646aebad3b16f354d6786cb4b4d2c3e}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 837181643, sha256_status: computed}
     physical: {pages: 3757}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 135, unzipped_location: books/hadith/irshad-sari/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '15 data files cite source/irshad-sari-amiriyya-1323,irshad-sari-bulaq-1304'}
     ingestion: {state: partial, prs: [3431, 3444], ledger: [docs/delegation/library/irshad-sari.md], graph_ids: [source/irshad-sari-amiriyya-1323, source/irshad-sari-bulaq-1304]}
@@ -10188,7 +10188,7 @@ books:
     - {name: estzkar01.pdf, bytes: 9522152, pages: 439, ocr_pages: 439, sha256: 021564d3c3061f57f7568af2085164f759d1e28ec35bda4fd214fc6b42da5391}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 227466135, sha256_status: computed}
     physical: {pages: 1599}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 73, unzipped_location: books/hadith/istidhkar/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 7 data files cite source/istidhkar-qalaji-1993-v1}
     ingestion: {state: partial, prs: [3449], ledger: [docs/delegation/library/istidhkar.md], graph_ids: [source/istidhkar-qalaji-1993-v1]}
@@ -10245,7 +10245,7 @@ books:
     - {name: Sunane-Tirmizi-Mukammal.pdf, bytes: 2777591, pages: 400, ocr_pages: 1, sha256: 461537730a3054bf76d43f7bfa9724a1e7fd9de0db08b93dcaa695f80508865c}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 85134293, sha256_status: computed}
     physical: {pages: 3436}
-    ocr: {state: partial, date: '2026-10-13', failed_pages: 399, unzipped_location: books/hadith/jami-tirmidhi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '436 data files cite source/jami-al-tirmidhi; 20 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts); 15 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: partial, prs: [7, 5642], ledger: [docs/delegation/library/jami-tirmidhi.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/jami-al-tirmidhi]}
@@ -10485,7 +10485,7 @@ books:
     - {name: tafarrud-according-to-imam-ut-tabarani-applied-study-in-his-book-al-mujam-al-awsat.pdf, bytes: 579439, pages: 16, ocr_pages: 0, sha256: a40ccefb258cd89c19b848dab83fb778371e15a93e7a307ac15587afcda64f6b}
     acquisition: {source: '3 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 8234862, sha256_status: computed}
     physical: {pages: 464}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 28, unzipped_location: books/hadith/muallam-awsat-tabarani/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -10877,7 +10877,7 @@ books:
     - {name: sahih-al-bukhar2018_202511.pdf, bytes: 33863909, pages: 1745, ocr_pages: 1745, sha256: 3db2f5b817a88069d8a8847b03df2546068f385e77e3440b11e1a84b219c011a}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 231193050, sha256_status: computed}
     physical: {pages: 9425}
-    ocr: {state: partial, date: '2026-10-12', failed_pages: 3322, unzipped_location: books/hadith/sahih-bukhari/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 1037 data files cite source/sahih-al-bukhari}
     ingestion: {state: partial, prs: [7, 1525, 1529, 5642], ledger: [docs/delegation/library/sahih-bukhari.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/sahih-al-bukhari]}
@@ -10962,7 +10962,7 @@ books:
     - {name: sa71mir_gmail_20160501.pdf, bytes: 31071508, pages: 1302, ocr_pages: 1302, sha256: 745cad878c5419aa81680e5edced5c290b0bdbabee04ecf2e5003da6b17b4345}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 405330996, sha256_status: computed}
     physical: {pages: 6522}
-    ocr: {state: partial, date: '2026-10-12', failed_pages: 2646, unzipped_location: books/hadith/sahih-muslim/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 852 data files cite source/sahih-muslim}
     ingestion: {state: partial, prs: [7, 270, 1554, 1735, 3194, 3434, 5975, 6036, 6219, 6255], ledger: [docs/delegation/library/sahih-muslim.md], graph_ids: [source/sahih-muslim, work/sahih-muslim]}
@@ -11323,7 +11323,7 @@ books:
     - {name: smss0_201908.pdf, bytes: 12521763, pages: 578, ocr_pages: 578, sha256: 8cd94ac73af498c3170655ffe2841b8ca7bd9a1a4b861811dafbd13c7926135a}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 668071146, sha256_status: computed}
     physical: {pages: 4347}
-    ocr: {state: partial, date: '2026-10-13', failed_pages: 1841, unzipped_location: books/hadith/sunan-ibn-majah/}
+    ocr: {state: partial, date: '2026-12-06', engine: qari, pages_done: 1136, note: "OCR stopped when the Vast credit ended; box_books.py need_pages resumes from the first page not stored. Per-volume pages are in prose-gaps/vast-bridge/ocr_partial.json."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 322 data files cite source/sunan-ibn-majah}
     ingestion: {state: partial, prs: [1554, 3194, 5975, 6063, 6066], ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/sunan-ibn-majah, work/sunan-ibn-majah]}
@@ -11348,7 +11348,7 @@ books:
     - {name: Sunane-Nisai-Mukammal.pdf, bytes: 3339566, pages: 516, ocr_pages: 1, sha256: dde7366497832e29da18eae07f62b0891e33e4db7e06dae15ae6d5d3c391f12c}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 78700963, sha256_status: computed}
     physical: {pages: 3360}
-    ocr: {state: partial, date: '2026-10-13', failed_pages: 516, unzipped_location: books/hadith/sunan-nasai/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -11406,7 +11406,7 @@ books:
     - {name: alfirdwsiy2018_gmail_1571_201808.pdf, bytes: 133930906, pages: 10441, ocr_pages: 10441, sha256: 574f163065fc1498ff1f37e479fdcf719ca305236ad7aaa4370333db32a8b996}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 335763115, sha256_status: computed}
     physical: {pages: 22132}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 516, unzipped_location: books/hadith/tamhid-ibn-abd-al-barr/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '26 data files cite source/tamhid-furqan-2017-v1,tamhid-awqaf-maghrib-1967'}
     ingestion: {state: partial, prs: [3424, 3428], ledger: [docs/delegation/library/tamhid-ibn-abd-al-barr.md], graph_ids: [source/tamhid-furqan-2017-v1, source/tamhid-awqaf-maghrib-1967]}
@@ -11460,7 +11460,7 @@ books:
     - {name: fresh_soul2030_yahoo_1_201701.pdf, bytes: 18370322, pages: 752, ocr_pages: 752, sha256: 947e3d455514605bb158a52e265ee225b1f22ff2ba17a8bed832e6ad14f39e0c}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 50884039, sha256_status: computed}
     physical: {pages: 1766}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 4, unzipped_location: books/hadith/tuhfat-ahwadhi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress}
     ingestion: {state: none, ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
@@ -11605,7 +11605,7 @@ books:
     - {name: 20260216_20260216_0313.pdf, bytes: 18224455, pages: 1224, ocr_pages: 1224, sha256: 6df0847a718cb4ca016670c1d051163a20091ef7dec7806b7beedd63c3510022}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 83851288, sha256_status: computed}
     physical: {pages: 2356}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 256, unzipped_location: books/hadith-sciences/kifaya-khatib/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 16 data files cite source/kifaya-khatib-hyderabad-1357}
     ingestion: {state: partial, prs: [3434, 3463], ledger: [docs/delegation/library/kifaya-khatib.md], graph_ids: [source/kifaya-khatib-hyderabad-1357]}
@@ -11789,7 +11789,7 @@ books:
     - {name: 0628 - الموازنة العامة في الاقتصاد الإسلامي  z    اقرا اونلاين  كتاب       pdf  .pdf, bytes: 1867978, pages: 423, ocr_pages: 44, sha256: 08926f3c0c0381852e711bf11c2f99232edc879231719b04bef19cf0d9e51f7c}
     acquisition: {file_name: 0628 - الموازنة العامة في الاقتصاد الإسلامي  z    اقرا اونلاين  كتاب       pdf  .pdf, bytes: 1867978, sha256: 08926f3c0c0381852e711bf11c2f99232edc879231719b04bef19cf0d9e51f7c, sha256_status: computed}
     physical: {pages: 423}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 379, unzipped_location: books/islamic-economics/0628ZPdf/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -11813,7 +11813,7 @@ books:
     - {name: 0660 - أصول الاقتصاد الإسلامي كتاب صيغة بي دي اف اقرا اونلاين  pdf     1283.pdf, bytes: 9629301, pages: 395, ocr_pages: 7, sha256: 63d362b52cd77d5cfc14f61f3efd38c8e26032974ac481e3021e6aaba64e62bc}
     acquisition: {file_name: 0660 - أصول الاقتصاد الإسلامي كتاب صيغة بي دي اف اقرا اونلاين  pdf     1283.pdf, bytes: 9629301, sha256: 63d362b52cd77d5cfc14f61f3efd38c8e26032974ac481e3021e6aaba64e62bc, sha256_status: computed}
     physical: {pages: 395}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 388, unzipped_location: books/islamic-economics/0660pdf1283/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -11888,7 +11888,7 @@ books:
     - {name: 1747 - التمويل في الاقتصاد الإسلامي – المفهوم والمبادئ – أ.د. قدي عبد المجيد و بوزيد عصام كتاب صيغة بي دي اف اقرا اونلاين  pdf     2971.pdf, bytes: 566110, pages: 24, ocr_pages: 0, sha256: 0d82a7e122d0bb60fe2be46e60e98f22906499de5f48707eaeb7adf0409581fc}
     acquisition: {file_name: 1747 - التمويل في الاقتصاد الإسلامي – المفهوم والمبادئ – أ.د. قدي عبد المجيد و بوزيد عصام كتاب صيغة بي دي اف اقرا اونلاين  pdf     2971.pdf, bytes: 566110, sha256: 0d82a7e122d0bb60fe2be46e60e98f22906499de5f48707eaeb7adf0409581fc, sha256_status: computed}
     physical: {pages: 24}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 24, unzipped_location: books/islamic-economics/1747--..pdf2971/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -11916,7 +11916,7 @@ books:
     - {name: 1978 - الدور التوزيعي للملكية في الاقتصاد الإسلامي دراسة مقارنة – رسالة ماجستير الطاهر قانة كتاب صيغة بي دي اف اقرا اونلاين  pdf     3176.pdf, bytes: 1463647, pages: 220, ocr_pages: 1, sha256: 06668bc6405550a980c9b4034e9f0168f395551206e6fdeae092f2197d45c067}
     acquisition: {file_name: 1978 - الدور التوزيعي للملكية في الاقتصاد الإسلامي دراسة مقارنة – رسالة ماجستير الطاهر قانة كتاب صيغة بي دي اف اقرا اونلاين  pdf     3176.pdf, bytes: 1463647, sha256: 06668bc6405550a980c9b4034e9f0168f395551206e6fdeae092f2197d45c067, sha256_status: computed}
     physical: {pages: 220}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 219, unzipped_location: books/islamic-economics/1978-pdf3176/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 7 data files cite source/dawr-tawzii-milkiyya-qana-2007}
     ingestion: {state: partial, prs: [3444], ledger: [docs/delegation/library/1978-pdf3176.md], graph_ids: [source/dawr-tawzii-milkiyya-qana-2007]}
@@ -12757,7 +12757,7 @@ books:
     - {name: book138.pdf, bytes: 1559380, pages: 165, ocr_pages: 165, sha256: 9020f30a1a72910e5a89f2a5560870fbf9749ec8094afcb0ca4084c391e56cc3}
     acquisition: {source: '3 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-15', by: library harvest (library/manifest.jsonl), bytes: 4856230, sha256_status: computed}
     physical: {pages: 423}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 94, unzipped_location: books/mostafa-mahmoud/mm-hiwar-sadiqi-almulhid/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -12877,7 +12877,7 @@ books:
     - {name: mohamed92salama_gmail_20180627.pdf, bytes: 494010, pages: 84, ocr_pages: 0, sha256: f7377b3524f7e3505ab631b6483ab3d622c8e5cefd938f650d8f32ac362d508a}
     acquisition: {source: '3 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-15', by: library harvest (library/manifest.jsonl), bytes: 11064490, sha256_status: computed}
     physical: {pages: 320}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 84, unzipped_location: books/mostafa-mahmoud/mm-lughz-almawt/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -12951,7 +12951,7 @@ books:
     - {name: elshandawily14347.pdf, bytes: 520727, pages: 68, ocr_pages: 0, sha256: df1df4e12cb09ea2e7a93baab75123239c06bef8ac1532d722e3d0dd81280c30}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-15', by: library harvest (library/manifest.jsonl), bytes: 1607295, sha256_status: computed}
     physical: {pages: 75}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 68, unzipped_location: books/mostafa-mahmoud/mm-quran-mahawla/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -13162,7 +13162,7 @@ books:
     - {name: alfirdwsiy2018_gmail_1110_201809.pdf, bytes: 3396158, pages: 613, ocr_pages: 0, sha256: a82711d844c321a6146df0e9c404ee0cbf73bc2cba81b302d7e5bf982e38cbd7}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 79979047, sha256_status: computed}
     physical: {pages: 5119}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 613, unzipped_location: books/quran-sciences/itqan/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '60 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts)'}
     ingestion: {state: none}
@@ -13237,7 +13237,7 @@ books:
     - {name: TheCopyistAndCopied1.pdf, bytes: 10264192, pages: 656, ocr_pages: 655, sha256: 5ee0d112b5ae01a3781bec8c1ce627ea5b7aa1fd42ae51039d38c9c446199c12}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 42285652, sha256_status: computed}
     physical: {pages: 2313}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 1, unzipped_location: books/quran-sciences/nasikh-mansukh/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -13291,7 +13291,7 @@ books:
     - {name: rain_bow2020_yahoo_20180509_0702.pdf, bytes: 9164527, pages: 842, ocr_pages: 1, sha256: 117b5c59d52c74022e9e0a1c45d50082e414ed7f26514c58c73f4f7941b9c971}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 18829284, sha256_status: computed}
     physical: {pages: 1365}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 1316, unzipped_location: books/rijal/jarh-tadil/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -13453,7 +13453,7 @@ books:
     - {name: AAlexandrina-149193.pdf, bytes: 26096064, pages: 483, ocr_pages: 483, sha256: 4c2a5f73c9c14fd6d3c34e50a5b209beac5f7c703ac73611e8b0addce5c680cd}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 74987516, sha256_status: computed}
     physical: {pages: 2025}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 240, unzipped_location: books/rijal/tarikh-kabir-bukhari/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '22 data files cite source/tarikh-kabir-dabbasi-v1,tarikh-kabir-hyderabad-3-1,zuhd-ahmad-dkim-1983'}
     ingestion: {state: partial, prs: [3434, 3438, 3470], ledger: [docs/delegation/library/tarikh-kabir-bukhari.md], graph_ids: [source/tarikh-kabir-dabbasi-v1, source/tarikh-kabir-hyderabad-3-1, source/zuhd-ahmad-dkim-1983]}
@@ -13480,7 +13480,7 @@ books:
     - {name: RouatIbnhebban-khalatWaKhaflah-pr-mobarak.pdf, bytes: 378591, pages: 72, ocr_pages: 5, sha256: 78588739902233852c899956efa5e4417f70d607d0c9e1396a422bf6be078041}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 57812725, sha256_status: computed}
     physical: {pages: 2433}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 67, unzipped_location: books/rijal/thiqat-ibn-hibban/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 8 data files cite source/thiqat-ibn-hibban}
     ingestion: {state: partial, prs: [1042], graph_ids: [source/thiqat-ibn-hibban]}
@@ -13844,7 +13844,7 @@ books:
     - {name: 20251231_20251231_0821.pdf, bytes: 7204752, pages: 511, ocr_pages: 511, sha256: b74476839bc334e40a01c2a4557df5ab4db22e98df2a4cb507d17462a1492836}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 38145040, sha256_status: computed}
     physical: {pages: 2182}
-    ocr: {state: partial, date: '2026-10-12', failed_pages: 1148, unzipped_location: books/sahaba/suwar-hayat-sahaba/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 13 data files cite source/suwar-min-hayat-al-sahaba-nafais-1992}
     ingestion: {state: partial, prs: [3459, 5662], ledger: [docs/delegation/library/suwar-hayat-sahaba.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/suwar-min-hayat-al-sahaba-nafais-1992]}
@@ -13932,7 +13932,7 @@ books:
     - {name: hessenmar_yahoo.pdf, bytes: 592014, pages: 125, ocr_pages: 4, sha256: c12a48effc346f3ff5d5c637e714e19febe4be7fe00998a5405ad5dfde771068}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 64853391, sha256_status: computed}
     physical: {pages: 925}
-    ocr: {state: partial, date: '2026-10-11', failed_pages: 121, unzipped_location: books/sahabiyat/azwaj-nabi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 22 data files cite source/azwaj-nabi}
     ingestion: {state: partial, prs: [1118, 5642], ledger: [docs/delegation/library/azwaj-nabi.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/azwaj-nabi]}
@@ -14015,7 +14015,7 @@ books:
     - {name: en_Great_Women_of_Islam.pdf, bytes: 65968345, pages: 267, ocr_pages: 43, sha256: b9f3b0be5a9a3c71f126431521d77a297d1731c141d35c0043e5a1386a0ed8f7}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 68641656, sha256_status: computed}
     physical: {pages: 616}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 573, unzipped_location: books/sahabiyat/sahabiyyat-mawsua/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 8 data files cite source/great-women-of-islam-ghadanfar-darussalam}
     ingestion: {state: partial, prs: [3449], ledger: [docs/delegation/library/sahabiyyat-mawsua.md], graph_ids: [source/great-women-of-islam-ghadanfar-darussalam]}
@@ -14075,7 +14075,7 @@ books:
     - {name: qayyumzamman_gmail_20160909_1515.pdf, bytes: 11530388, pages: 436, ocr_pages: 436, sha256: c920d562e4131aa2694ad23f0fa171491046f966a469879a735707a12c2e1652}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 40281067, sha256_status: computed}
     physical: {pages: 2752}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 780, unzipped_location: books/seerah/asma-ul-husna-ibn-qayyim-jala/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 2 data files cite source/jala-al-afham-nushayri-atat}
     ingestion: {state: partial, prs: [3441], ledger: [docs/delegation/library/asma-ul-husna-ibn-qayyim-jala.md], graph_ids: [source/jala-al-afham-nushayri-atat]}
@@ -14257,7 +14257,7 @@ books:
     - {name: prophet00005.pdf, bytes: 25985355, pages: 542, ocr_pages: 29, sha256: 8f18bf6b6a511a74ec2c3c4c8625c740f59d4521620d067f48b907c7ae566d68}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 92983171, sha256_status: computed}
     physical: {pages: 1189}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 513, unzipped_location: books/seerah/muhammad-haykal/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 5 data files cite source/hayat-muhammad-haykal-hindawi}
     ingestion: {state: partial, prs: [3438], ledger: [docs/delegation/library/muhammad-haykal.md], graph_ids: [source/hayat-muhammad-haykal-hindawi]}
@@ -14388,7 +14388,7 @@ books:
     - {name: al_rahiq_al_makhtoum_20260704_20260704.pdf, bytes: 2572834, pages: 344, ocr_pages: 0, sha256: 575d42dcd0ee12417040cb9b074a925ccc1a1418cf0a7eb36cac4a0744610710}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 17303259, sha256_status: computed}
     physical: {pages: 1499}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 1492, unzipped_location: books/seerah/raheeq-makhtum/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -14417,7 +14417,7 @@ books:
     - {name: al-rozul-unf.pdf, bytes: 10478420, pages: 496, ocr_pages: 0, sha256: 3e2d989ecc0e7900cafb785b41a9e5afc314a821876eb5240ab1a1570f987353}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 82216420, sha256_status: computed}
     physical: {pages: 1450}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 535, unzipped_location: books/seerah/rawd-unuf/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '12 data files cite source/rawd-unuf-wakil-v6,al-rawd-al-unf; 2 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts); 16 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: partial, prs: [3470], ledger: [docs/delegation/library/rawd-unuf.md], graph_ids: [source/rawd-unuf-wakil-v6, source/al-rawd-al-unf]}
@@ -14493,7 +14493,7 @@ books:
     - {name: 20251231_20251231_0914.pdf, bytes: 22366654, pages: 726, ocr_pages: 724, sha256: e2df47db8924a8a92356a7219cd14bef9a616c703a91bf2787f4ab9431eba986}
     acquisition: {source: 'https://archive.org/details/20251231_20251231_0914', date: '2026-10-12', by: library harvest (library/manifest.jsonl), file_name: 20251231_20251231_0914.pdf, bytes: 22366654, sha256: e2df47db8924a8a92356a7219cd14bef9a616c703a91bf2787f4ab9431eba986, sha256_status: computed}
     physical: {pages: 726}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 2, unzipped_location: books/seerah/sira-ibn-hisham/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '4 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts); 37 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: none}
@@ -14714,7 +14714,7 @@ books:
     - {name: azm101010_gmail_20180330_2149.pdf, bytes: 2847831, pages: 226, ocr_pages: 0, sha256: 0b884a923711ffb2a665e8bf3881cf062802514199e9aa443eecd9b29abbc56e}
     acquisition: {source: '3 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-24', by: library harvest (library/manifest.jsonl), bytes: 29504593, sha256_status: computed}
     physical: {pages: 1346}
-    ocr: {state: partial, date: '2026-10-31', failed_pages: 1344, unzipped_location: books/shamail/jam-wasail-shamail/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 4 data files cite source/jam-wasail-thesis-qwayfili}
     ingestion: {state: partial, prs: [2768, 3462], ledger: [docs/delegation/library/jam-wasail-shamail.md], graph_ids: [source/jam-wasail-thesis-qwayfili, work/jam-wasail-shamail]}
@@ -14773,7 +14773,7 @@ books:
     - {name: bensaoud_gmail_20170321_1517.pdf, bytes: 19738626, pages: 952, ocr_pages: 1, sha256: 73a88778d1c991302ce15a0d58ba340180760ad72ff1df5244f300fb3dffb93e}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 169603299, sha256_status: computed}
     physical: {pages: 2528}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 952, unzipped_location: books/shamail/shifa-qadi-iyad/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 7 data files cite source/al-shifa-ilmiyya-shumunni}
     ingestion: {state: partial, prs: [3444], ledger: [docs/delegation/library/shifa-qadi-iyad.md], graph_ids: [source/al-shifa-ilmiyya-shumunni]}
@@ -14935,7 +14935,7 @@ books:
     - {name: k-459.pdf, bytes: 2150026, pages: 364, ocr_pages: 0, sha256: 6fc2b5198bdd0841e2e6a3903935540109be243057247ada88b663dc63ac5709}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 11971469, sha256_status: computed}
     physical: {pages: 1051}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 364, unzipped_location: books/sunnah-aqeedah/kitab-sunnah-ibn-abi-asim/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 7 data files cite source/sunna-ibn-abi-asim-albani-1400}
     ingestion: {state: partial, prs: [3444, 3466], ledger: [docs/delegation/library/kitab-sunnah-ibn-abi-asim.md], graph_ids: [source/sunna-ibn-abi-asim-albani-1400]}
@@ -14962,7 +14962,7 @@ books:
     - {name: 20210227_20210227_0936.pdf, bytes: 33329815, pages: 1337, ocr_pages: 1336, sha256: dab7b4231a37c98636b58bf1a3df20d79f19805b384e78fac7dc0ac402383061}
     acquisition: {file_name: 20210227_20210227_0936.pdf, bytes: 33329815, sha256: dab7b4231a37c98636b58bf1a3df20d79f19805b384e78fac7dc0ac402383061, sha256_status: computed}
     physical: {pages: 1337}
-    ocr: {state: partial, date: '2026-11-04', failed_pages: 1, unzipped_location: books/sunnah-aqeedah/kitab-sunnah-khallal/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 6 data files cite source/kitab-al-sunna-khallal-al-hamdan-2018}
     ingestion: {state: partial, prs: [3444], ledger: [docs/delegation/library/kitab-sunnah-khallal.md], graph_ids: [source/kitab-al-sunna-khallal-al-hamdan-2018]}
@@ -15222,7 +15222,7 @@ books:
     - {name: talib-al-ilm-d11a0455-affe-46b3-83b8-6bd4d2abfb3c.pdf, bytes: 407423, pages: 39, ocr_pages: 39, sha256: c216f4d87f2baef750c5f133498a399fdbc7909a7d626d927d38006118f66e44}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 46211642, sha256_status: computed}
     physical: {pages: 2613}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 1806, unzipped_location: books/tafsir/adwa-bayan/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '16 data files cite source/athar-shinqiti-adwa-ataat-2019-v1,tatimmat-adwa-al-bayan-1400-j9'}
     ingestion: {state: partial, prs: [3449], ledger: [docs/delegation/library/adwa-bayan.md], graph_ids: [source/athar-shinqiti-adwa-ataat-2019-v1, source/tatimmat-adwa-al-bayan-1400-j9]}
@@ -15280,7 +15280,7 @@ books:
     - {name: FithilalQuran.pdf, bytes: 19390728, pages: 792, ocr_pages: 792, sha256: 84d95ec06f3405fe6a9d58ea495c8f96cbc0b1af34366d0592425488a2d9d49f}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 162863022, sha256_status: computed}
     physical: {pages: 10351}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 4745, unzipped_location: books/tafsir/fi-zilal/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -15311,7 +15311,7 @@ books:
     - {name: roohulmani.pdf, bytes: 13077220, pages: 616, ocr_pages: 616, sha256: cc4083a86a22335fd6e6e8139dba02b94c0c408d0a5f9e4645d7163399bbc30d}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 46101394, sha256_status: computed}
     physical: {pages: 1913}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 324, unzipped_location: books/tafsir/tafsir-alusi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '14 data files cite source/ruh-al-maani-ilmiyya-1994-v1,juhud-al-alusi-al-balaghiyya-thesis'}
     ingestion: {state: partial, prs: [3444], ledger: [docs/delegation/library/tafsir-alusi.md], graph_ids: [source/ruh-al-maani-ilmiyya-1994-v1, source/juhud-al-alusi-al-balaghiyya-thesis]}
@@ -16037,7 +16037,7 @@ books:
     - {name: k-514_20240822.pdf, bytes: 3013706, pages: 525, ocr_pages: 0, sha256: 2b1f1872908a94489d2c71385d4c6bd073de1b2dcd2ac557686b97e803c332e6}
     acquisition: {source: '3 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-11', by: library harvest (library/manifest.jsonl), bytes: 68178942, sha256_status: computed}
     physical: {pages: 3529}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 525, unzipped_location: books/tafsir/tafsir-tabari/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '153 data files cite source/qiraat-inda-al-tabari-thesis-umm-al-qura,muharrar-wajiz-dar-ibn-hazm,tafsir-tabari-shakir-v01'}
     ingestion: {state: partial, prs: [3431, 3449, 3462, 3486, 3489, 3490, 3494, 3498, 3500, 3503, 3505, 5553, 5554, 5555, 5556, 5558, 5559, 5560, 5562, 5563, 5564, 5565, 5566, 5567, 5569, 5571, 5572, 5573, 5574, 5575, 5576, 5577, 5578, 5579, 5580, 5582, 5583, 5585, 5586, 5587], ledger: [docs/delegation/library/tafsir-tabari.md, docs/delegation/library/tafsir-tabari-shakir.md], graph_ids: [source/qiraat-inda-al-tabari-thesis-umm-al-qura, source/muharrar-wajiz-dar-ibn-hazm, source/tafsir-tabari-shakir-v01], prs_total: 59}
@@ -16109,7 +16109,7 @@ books:
     - {name: tafseer-sourat-almolk-altantawi.pdf, bytes: 27159763, pages: 780, ocr_pages: 47, sha256: 53564a6a0f14e40ab6ca7a18093e846c4ffcabf51334771d81a00c3a41c3dd43}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 368380342, sha256_status: computed}
     physical: {pages: 21498}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 733, unzipped_location: books/tafsir/tafsir-tantawi-wasit/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 36 data files cite source/tafsir-tantawi-wasit}
     ingestion: {state: partial, prs: [3427, 3428, 3431], ledger: [docs/delegation/library/tafsir-tantawi-wasit.md], graph_ids: [source/tafsir-tantawi-wasit]}
@@ -16167,7 +16167,7 @@ books:
     - {name: zadelmaseer.pdf, bytes: 8316815, pages: 534, ocr_pages: 534, sha256: ba58389ad4d01aa5d5d3e3e053f946e2f8b53c0141c7598657797f41fc62c8c5}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 159689885, sha256_status: computed}
     physical: {pages: 4436}
-    ocr: {state: partial, date: '2026-10-15', failed_pages: 3296, unzipped_location: books/tafsir/zad-masir/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "Earlier full OCR is complete; a later volume run on the Vast fleet was stopped by the credit end, and its pages done are in prose-gaps/vast-bridge/ocr_partial.json."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '14 data files cite source/zad-al-masir-maktab-islami-v1,zad-al-masir-dar-al-kitab-al-arabi-2001-v1'}
     ingestion: {state: partial, prs: [3449, 3466], ledger: [docs/delegation/library/zad-masir.md], graph_ids: [source/zad-al-masir-maktab-islami-v1, source/zad-al-masir-dar-al-kitab-al-arabi-2001-v1]}
@@ -16230,7 +16230,7 @@ books:
     - {name: SOURCE.txt, bytes: 336}
     acquisition: {bytes: 28647687, sha256_status: computed}
     physical: {pages: 502}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 4, unzipped_location: books/tareekh/akhbar-tiwal/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 49 data files cite source/akhbar-tiwal-amir}
     ingestion: {state: partial, prs: [2647, 2780], ledger: [docs/delegation/library/akhbar-tiwal.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/akhbar-tiwal-amir]}
@@ -16384,7 +16384,7 @@ books:
     - {name: SOURCE.txt, bytes: 1585}
     acquisition: {bytes: 92599467, sha256_status: computed}
     physical: {pages: 3957}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 9, unzipped_location: books/tareekh/daw-lami/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 36 data files cite source/daw-lami-jil-1992}
     ingestion: {state: partial, prs: [2650, 2780], ledger: [docs/delegation/library/daw-lami.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/daw-lami-jil-1992]}
@@ -16444,7 +16444,7 @@ books:
     - {name: ar116relig20.pdf, bytes: 7907640, pages: 967, ocr_pages: 33, sha256: 0c4df0938a1c978bb4d2f4776a3022abb1e0fcfc1ba075ba95b2b135c7d19e10}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 44367376, sha256_status: computed}
     physical: {pages: 2225}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 1360, unzipped_location: books/tareekh/duha-islam/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 158 data files cite source/duha-islam}
     ingestion: {state: partial, graph_ids: [source/duha-islam]}
@@ -16479,7 +16479,7 @@ books:
     - {name: SOURCE.txt, bytes: 1446}
     acquisition: {bytes: 60711694, sha256_status: computed}
     physical: {pages: 2495}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 9, unzipped_location: books/tareekh/durar-kamina/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 115 data files cite source/durar-kamina-jil-1993}
     ingestion: {state: partial, prs: [2648, 2780], ledger: [docs/delegation/library/durar-kamina.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/durar-kamina-jil-1993]}
@@ -16532,7 +16532,7 @@ books:
     - {name: hm1941.pdf, bytes: 14095729, pages: 545, ocr_pages: 545, sha256: a6d4d29d67bd6277d835e740e12b084f6ca9f083b70407a0b70ba9fea0c4eb48}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 108156021, sha256_status: computed}
     physical: {pages: 2071}
-    ocr: {state: partial, date: '2026-10-13', failed_pages: 1, unzipped_location: books/tareekh/fihrist-ibn-nadim/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '40 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts)'}
     ingestion: {state: none, ledger: [docs/delegation/library/fihrist-ibn-nadim.md]}
@@ -16592,7 +16592,7 @@ books:
     - {name: SOURCE.txt, bytes: 430}
     acquisition: {bytes: 8326067, sha256_status: computed}
     physical: {pages: 336}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 3, unzipped_location: books/tareekh/futuh-misr/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 61 data files cite source/futuh-misr-amir-1999}
     ingestion: {state: partial, prs: [2642, 2649, 2780], ledger: [docs/delegation/library/futuh-misr.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/futuh-misr-amir-1999, work/futuh-misr]}
@@ -16622,7 +16622,7 @@ books:
     - {name: SOURCE.txt, bytes: 899}
     acquisition: {bytes: 20759427, sha256_status: computed}
     physical: {pages: 608}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 5, unzipped_location: books/tareekh/futuh-sham/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '26 data files cite source/futuh-al-sham-ilmiyya-1997-v1,futuh-al-sham-ilmiyya-1997-v2,dehghani-farsani-futuh-al-sham-thesis'}
     ingestion: {state: partial, prs: [3444, 3463, 3470], ledger: [docs/delegation/library/futuh-sham.md], graph_ids: [source/futuh-al-sham-ilmiyya-1997-v1, source/futuh-al-sham-ilmiyya-1997-v2, source/dehghani-farsani-futuh-al-sham-thesis]}
@@ -16756,7 +16756,7 @@ books:
     - {name: SOURCE.txt, bytes: 2752}
     acquisition: {bytes: 202080035, sha256_status: computed}
     physical: {pages: 11577}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 22, unzipped_location: books/tareekh/mirat-zaman/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 38 data files cite source/mirat-al-zaman-risala-2013-v1}
     ingestion: {state: partial, prs: [3459, 3470], ledger: [docs/delegation/library/mirat-zaman.md], graph_ids: [source/mirat-al-zaman-risala-2013-v1]}
@@ -16968,7 +16968,7 @@ books:
     - {name: SOURCE.txt, bytes: 2124}
     acquisition: {bytes: 106894070, sha256_status: computed}
     physical: {pages: 7317}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 50, unzipped_location: books/tareekh/nujum-zahira/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 42 data files cite source/nujum-zahira}
     ingestion: {state: partial, prs: [3196, 3283], graph_ids: [source/nujum-zahira]}
@@ -17065,7 +17065,7 @@ books:
     - {name: SOURCE.txt, bytes: 1238}
     acquisition: {bytes: 169108516, sha256_status: computed}
     physical: {pages: 6643}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 57, unzipped_location: books/tareekh/subh-asha/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '29 data files cite source/subh-al-asha-cairo-v1,subh-al-asha-cairo-v14; 40 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts)'}
     ingestion: {state: partial, prs: [3449, 3470], ledger: [docs/delegation/library/subh-asha.md], graph_ids: [source/subh-al-asha-cairo-v1, source/subh-al-asha-cairo-v14]}
@@ -17106,7 +17106,7 @@ books:
     - {name: SOURCE.txt, bytes: 1491}
     acquisition: {bytes: 276712293, sha256_status: computed}
     physical: {pages: 4990}
-    ocr: {state: partial, engine: apple-vision, date: '2026-11-01', failed_pages: 41, unzipped_location: books/tareekh/suluk-maqrizi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 28 data files cite source/suluk-maqrizi}
     ingestion: {state: partial, prs: [3196, 6059], graph_ids: [source/suluk-maqrizi, work/suluk-maqrizi]}
@@ -17169,7 +17169,7 @@ books:
     - {name: elshandawily10039.pdf, bytes: 6104004, pages: 281, ocr_pages: 281, sha256: 154cfba70ac4f3601b8c9157be1a2dd40a6ff703929cc375f323a96db3a2eae2}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 33230824, sha256_status: computed}
     physical: {pages: 1311}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 514, unzipped_location: books/tareekh/tarikh-abbasid-salabi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -17338,7 +17338,7 @@ books:
     - {name: SOURCE.txt, bytes: 19349}
     acquisition: {bytes: 462019308, sha256_status: computed}
     physical: {pages: 31540}
-    ocr: {state: partial, engine: apple-vision, date: '2026-11-01', failed_pages: 240, unzipped_location: books/tareekh/tarikh-islam-dhahabi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '270 data files cite source/tarikh-islam-dhahabi,dhayl-tarikh-islam-bawazir,durar-kamina-jil-1993; 25 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts); 40 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: partial, prs: [2648, 3111, 3249, 6059], ledger: [docs/delegation/library/tarikh-islam-dhahabi.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/tarikh-islam-dhahabi, source/dhayl-tarikh-islam-bawazir, source/durar-kamina-jil-1993, work/tarikh-islam-dhahabi]}
@@ -17398,7 +17398,7 @@ books:
     - {name: SOURCE.txt, bytes: 114}
     acquisition: {bytes: 10701283, sha256_status: computed}
     physical: {pages: 628}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 6, unzipped_location: books/tareekh/tarikh-khalifa/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 61 data files cite source/tarikh-khalifa-umari-1985}
     ingestion: {state: partial, prs: [2646, 2756, 2764], ledger: [docs/delegation/library/tarikh-khalifa.md], graph_ids: [source/tarikh-khalifa-umari-1985]}
@@ -17454,7 +17454,7 @@ books:
     - {name: AAlexandrina-224137.pdf, bytes: 69502798, pages: 826, ocr_pages: 812, sha256: aa13f6eba555fc9f40d96cfd7c89d0c17d1645b2d0bc8de5b2c463aa288cd712}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 285925807, sha256_status: computed}
     physical: {pages: 2884}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 44, unzipped_location: books/tareekh/tarikh-tabari/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '24 passages mined for the qiraat browser (scripts/harvest-qiraat-ocr.ts); 48 passages mined for the wasaya browser (scripts/harvest-wasaya-ocr.ts)'}
     ingestion: {state: none, prs: [1600]}
@@ -17481,7 +17481,7 @@ books:
     - {name: BBib-Alex-03999.pdf, bytes: 13095385, pages: 376, ocr_pages: 376, sha256: c16b342a4934c1fe983e1597115ca55b619f932a6e0ca7c022f66d6491889a0a}
     acquisition: {source: '4 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-12', by: library harvest (library/manifest.jsonl), bytes: 64716482, sha256_status: computed}
     physical: {pages: 1500}
-    ocr: {state: partial, date: '2026-10-14', failed_pages: 592, unzipped_location: books/tareekh/tarikh-umayyad-salabi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -17511,7 +17511,7 @@ books:
     - {name: SOURCE.txt, bytes: 158}
     acquisition: {bytes: 28592999, sha256_status: computed}
     physical: {pages: 1104}
-    ocr: {state: partial, engine: apple-vision, date: '2026-10-31', failed_pages: 5, unzipped_location: books/tareekh/tarikh-yaqubi/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: 31 data files cite source/tarikh-yaqubi-houtsma-1883}
     ingestion: {state: partial, prs: [2785, 2788, 2810], ledger: [docs/delegation/library/tarikh-yaqubi.md], graph_ids: [source/tarikh-yaqubi-houtsma-1883]}
@@ -17592,7 +17592,7 @@ books:
     - {name: narrative-vol02_djvu.txt, bytes: 849560}
     acquisition: {bytes: 32636451, sha256_status: computed}
     physical: {pages: 478}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 464, unzipped_location: books/travel/evliya-celebi-hammer-1834/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '11 data files cite source/evliya-narrative-hammer-v1,evliya-narrative-hammer-v2'}
     ingestion: {state: partial, prs: [3434], ledger: [docs/delegation/library/evliya-celebi-hammer-1834.md], graph_ids: [source/evliya-narrative-hammer-v1, source/evliya-narrative-hammer-v2]}
@@ -17745,7 +17745,7 @@ books:
     - {name: Pdf0881.pdf, bytes: 2708760, pages: 855, ocr_pages: 0, sha256: 1fee937aa7d6f15170237a5e43765212eb0029d7bae5eed94fe225173c9afcc5}
     acquisition: {source: '2 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-18', by: library harvest (library/manifest.jsonl), bytes: 5417520, sha256_status: computed}
     physical: {pages: 1710}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 1710, unzipped_location: books/usul/burhan-juwayni/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '30 data files cite source/burhan-juwayni-mostafa,burhan-dar-al-hadith-2006'}
     ingestion: {state: partial, prs: [3441, 3463], ledger: [docs/delegation/library/burhan-juwayni.md], graph_ids: [source/burhan-juwayni-mostafa, source/burhan-dar-al-hadith-2006]}
@@ -17800,7 +17800,7 @@ books:
     - {name: mostasfa_min_3ilm_ossol.pdf, bytes: 9549511, pages: 778, ocr_pages: 778, sha256: 5c1770695f13af15a9ab441e609cc94105470fbc7c1648194f255a6f2a132467}
     acquisition: {source: '6 archive.org items, see files (library/manifest.jsonl)', date: '2026-10-21', by: library harvest (library/manifest.jsonl), bytes: 128040318, sha256_status: computed}
     physical: {pages: 2856}
-    ocr: {state: partial, date: '2026-10-22', failed_pages: 728, unzipped_location: books/usul/mustasfa/}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "Qari pages are in ocr-vast-qari; a 3 Dec tesseract text is also in ocr-vast."}
     ocr_archive: {state: none}
     mining: {state: in_progress, entities: '21 data files cite source/mustasfa,mustasfa-hafiz-v1,mustasfa-hafiz-v3'}
     ingestion: {state: partial, prs: [3438, 3463, 5642], ledger: [docs/delegation/library/mustasfa.md, docs/delegation/library/mustasfa-ghazali.md, docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/mustasfa, source/mustasfa-hafiz-v1, source/mustasfa-hafiz-v3, source/mustasfa-tijariyya-1356-v1]}
@@ -18493,7 +18493,7 @@ books:
     - {name: uyun-anba-ibn-abi-usaybia-1.pdf, bytes: 210375624, pages: 431, ocr_pages: 0, sha256: 6cd4f4e1e393508516d29ef54edfa2b3dd748a1a8dc8927933b538d5f740b5fa}
     acquisition: {source: 'archive.org item https://archive.org/details/IbnAbiUsaybiaUyunAlAnbaFiTabaqatAlAtibaed.Rida', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 210375624, sha256_status: computed}
     physical: {pages: 431}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18509,7 +18509,7 @@ books:
     - {name: mujam-udaba-yaqut-1.pdf, bytes: 40692998, pages: 3557, ocr_pages: 0, sha256: b82a03016afc956d5effa47bf81b02a82068d79ad993fce78e4543fe8f05fbc9}
     acquisition: {source: 'archive.org item https://archive.org/details/Mu3jam_Udaba', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 40692998, sha256_status: computed}
     physical: {pages: 3557}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18525,7 +18525,7 @@ books:
     - {name: kitab-itibar-usama-1.pdf, bytes: 90874340, pages: 305, ocr_pages: 0, sha256: 47061e628352dfe01852375cc1d7e95ad6923da3f97f3a88f7c62129581de63b}
     acquisition: {source: 'archive.org item https://archive.org/details/UsamaKitabalItibarArabic', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 90874340, sha256_status: computed}
     physical: {pages: 305}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18542,7 +18542,7 @@ books:
     - {name: kitab-amwal-abu-ubayd-2.pdf, bytes: 9990255, pages: 486, ocr_pages: 0, sha256: 2d0c5bf7f5ace78175aa57209987c49100902b5e97b9bb5ad540dcefa5dfdaae}
     acquisition: {source: 'archive.org item https://archive.org/details/1_20210609_20210609_2332', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 21625143, sha256_status: computed}
     physical: {pages: 986}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18576,7 +18576,7 @@ books:
     - {name: khasais-ibn-jinni-3.pdf, bytes: 6692881, pages: 354, ocr_pages: 0, sha256: 37d4277dccb7016ed40fe3f6daa4806d197c3956fd909184b2fe2d12ea27599e}
     acquisition: {source: 'archive.org item https://archive.org/details/khassais-ibn-jiny', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 26431634, sha256_status: computed}
     physical: {pages: 1351}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18595,7 +18595,7 @@ books:
     - {name: dhakhira-ibn-bassam-4.pdf, bytes: 14303305, pages: 713, ocr_pages: 0, sha256: de13cd0d7ab6fcc0f67eb7e1a724a20ca4f960cc15484fe01706090bc3916e48}
     acquisition: {source: 'archive.org item https://archive.org/details/zakhera_mahasen_jazeera', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 74948902, sha256_status: computed}
     physical: {pages: 3758}
-    ocr: {state: none}
+    ocr: {state: partial, date: '2026-12-06', engine: qari, pages_done: 3032, note: "OCR stopped when the Vast credit ended; box_books.py need_pages resumes from the first page not stored. Per-volume pages are in prose-gaps/vast-bridge/ocr_partial.json."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18611,7 +18611,7 @@ books:
     - {name: hayat-hayawan-damiri-1.pdf, bytes: 23835505, pages: 984, ocr_pages: 0, sha256: 3b4dafec21fadda10c4229385b954eaab0be6c97c27cebd85816fc60390f2000}
     acquisition: {source: 'archive.org item https://archive.org/details/1-4_20260605', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 23835505, sha256_status: computed}
     physical: {pages: 984}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18627,7 +18627,7 @@ books:
     - {name: miftah-saada-tashkubrizada-1.pdf, bytes: 25717776, pages: 1093, ocr_pages: 0, sha256: f5fa06a447b5f2baf8e4540fe80ecbe30d2ec900d893d9e79eba7a541e942cae}
     acquisition: {source: 'archive.org item https://archive.org/details/miftah_sada', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 25717776, sha256_status: computed}
     physical: {pages: 1093}
-    ocr: {state: none}
+    ocr: {state: complete, date: '2026-12-06', engine: qari, note: "OCR done on the Vast fleet (Qari engine); pages stored on the Mac drive under the book's ocr-vast-qari folder."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
@@ -18652,7 +18652,7 @@ books:
     - {name: tarikh-turath-arabi-sezgin-9.pdf, bytes: 5203803, pages: 330, ocr_pages: 0, sha256: 6b367aacabbd818d2166631fb528d2716ecab0f5777df106d889d24c110faf7c}
     acquisition: {source: 'archive.org item https://archive.org/details/tatoar', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 71796028, sha256_status: computed}
     physical: {pages: 3517}
-    ocr: {state: none}
+    ocr: {state: partial, date: '2026-12-06', engine: qari, pages_done: 2984, note: "OCR stopped when the Vast credit ended; box_books.py need_pages resumes from the first page not stored. Per-volume pages are in prose-gaps/vast-bridge/ocr_partial.json."}
     ocr_archive: {state: none}
     mining: {state: none}
     ingestion: {state: none}
