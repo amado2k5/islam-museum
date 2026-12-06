@@ -21,6 +21,7 @@ import { Stage } from "./stage";
 import { startGamepad } from "@im/platform/gamepad";
 import { installKeymap, type Action } from "@im/platform/keymap";
 import { keymapPanel } from "@im/platform/keymap-panel";
+import { walkthroughLink } from "@im/platform/walkthrough";
 import { TEXT_SIZES, applyTextSize, readTextSize, type TextSize } from "./text-size";
 import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
 import { museumBase, resolveLang } from "@im/platform/host";
@@ -144,7 +145,8 @@ async function main(): Promise<void> {
   const music = new MusicPlayer({ base: MUSIC_BASE, first: "the-first-light", forceOff: query.get("music") === "off" || !MUSIC_AVAILABLE });
   const planButton = el("button", { type: "button", id: "btn-plan", ariaPressed: "false", title: t("plan"), ariaLabel: t("plan"), onclick: () => togglePlan() }, icon("plan"), el("span", { textContent: t("plan") }));
   const helpButton = el("button", { type: "button", id: "btn-help", title: t("help"), ariaLabel: t("help"), onclick: () => showHelp() }, icon("help"), el("span", { textContent: t("help") }));
-  const menu = el("div", { class: "menu" }, planButton, helpButton);
+  const walk = walkthroughLink("golden-age", lang);
+  const menu = el("div", { class: "menu" }, ...(walk ? [walk] : []), planButton, helpButton);
   if (MUSIC_AVAILABLE) menu.prepend(musicControl(music, await loadMusicStrings(lang), `${museumBase()}/${lang}/backstage/`));
   bar.append(barMain, menu);
   const side = el("aside", { class: "side", id: "side" });
