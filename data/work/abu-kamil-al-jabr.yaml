@@ -17,6 +17,8 @@ regions: [egypt-nile]
 periods: [period/abbasid-early]
 made: { by_muslims: true, basis: documented, sources: [source/abu-kamil-mactutor] }
 editions: ["Fuat Sezgin1986 Arabic facsimile and modern Hebrew/Latin studies reported in Aydin TDV; not independently read or collated in this run"]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/abu-kamil-mactutor, source/tdv-abu-kamil, source/dosay-abu-kamil-1990] }
 sources: [source/abu-kamil-mactutor, source/tdv-abu-kamil, source/dosay-abu-kamil-1990]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b56", source: "Actual scholarship describes three-part work, irrational coefficients and transmission; primary witnesses/editions not read, composition date not guessed." }

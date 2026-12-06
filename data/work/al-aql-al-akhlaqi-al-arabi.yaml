@@ -18,6 +18,8 @@ language: language/arabic
 composed: { edtf: "2001", calendar: gregorian, precision: year, status: historical }
 editions:
   - "Beirut: Markaz Dirasat al-Wahda al-Arabiyya, 2001, 640 pp."
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/wikipedia-al-aql-al-akhlaqi-al-arabi-ar, source/archive-org-al-aql-al-akhlaqi-al-arabi-scan] }
 sources: [source/wikipedia-al-aql-al-akhlaqi-al-arabi-ar, source/archive-org-al-aql-al-akhlaqi-al-arabi-scan]
 provenance:
   layer: own-research

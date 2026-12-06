@@ -16,6 +16,8 @@ genre: [fiqh]
 language: language/arabic
 editions:
   - "Damascus: Dar al-Qalam, 4th ed., 1413/1992, 8 parts"
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/shamela-al-fiqh-al-manhaji] }
 sources: [source/shamela-al-fiqh-al-manhaji]
 provenance:
   layer: own-research
