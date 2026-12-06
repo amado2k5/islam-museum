@@ -13,3 +13,7 @@ provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); ge
 
 ## وفاته
 نُقل جثمان إبراهيم الغزي إلى بلخ ودفن بها. {cite:wafayat-ihsan-abbas vol. 1 p. 60}
+
+## من «وفيات الأعيان»
+## مؤلفاته
+يذكر إبراهيم الغزي في شعره فتية من كماة الترك. {cite:wafayat-ihsan-abbas vol. 1 p. 396} يصف إبراهيم الغزي في شعره قومًا يكونون ملائكة حسنا عند المقابلة وعفاريت عند القتال. {cite:wafayat-ihsan-abbas vol. 1 p. 396}

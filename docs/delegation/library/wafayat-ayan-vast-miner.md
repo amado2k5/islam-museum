@@ -8,3 +8,6 @@
 - vastminer-wafayat-ayan-8: 16 records, 73 sentences from windows 86,105,106,108,109,110,111,112,114,116 of wafayat-ayan; funnel in verification/funnel.json
 - vastminer-wafayat-ayan-9: 15 records, 71 sentences from windows 117,119,120,121,122,125,128,130,131,133 of wafayat-ayan; funnel in verification/funnel.json
 - vastminer-wafayat-ayan-10: 10 records, 53 sentences from windows 134,135,136,137,138,139,140,141 of wafayat-ayan; funnel in verification/funnel.json
+- vastminer-wafayat-ayan-11: 12 records, 69 sentences from windows 87,145,146,147,149,151,152 of wafayat-ayan; funnel in verification/funnel.json
+- vastminer-wafayat-ayan-12: 16 records, 79 sentences from windows 153,154,155,156,158,159,161,163,164,167 of wafayat-ayan; funnel in verification/funnel.json
+- vastminer-wafayat-ayan-13: 2 records, 33 sentences from windows 168,169,170,171,172,173,174,178,181,183 of wafayat-ayan; funnel in verification/funnel.json

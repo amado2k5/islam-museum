@@ -1,0 +1,8 @@
+id: person/bushar
+class: person
+label: { ar: "بشار" }
+summary:
+  ar: "قال بشار إن الصبر لا يكون إلا عن ثلاثة، وإن بيض البزاة أثمن من سود الغربان، وإن المرأة التي سألته عن شعره هي التي أفحمته."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-12" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

@@ -1,4 +1,5 @@
 id: person/badi-al-zaman-al-hamadhani
+aliases: [person/badi-al-zaman-al-hadhani]
 class: person
 label: { ar: "بديع الزمان الهمذاني" }
 names:
@@ -22,6 +23,8 @@ relations:
   - { type: lived_in, target: place/harat, note: "شاهد المصدر: وسكن هراة من بلاد خراسان — vol. 1 p. 128", sources: [source/wafayat-ihsan-abbas] }
   - { type: died_in, target: place/harat, note: "شاهد المصدر: وكانت وفاته سنة ثمان وتسعين وثلثمائة مسموما بمدينة هراة — vol. 1 p. 129", sources: [source/wafayat-ihsan-abbas] }
   - { type: student_of, target: person/abi-al-husayn-ahmad-ibn-faras, note: "شاهد المصدر: روى عن أبي الحسين احمد بن فارس صاحب \" المجمل \" في اللغة — vol. 1 p. 128", sources: [source/wafayat-ihsan-abbas] }
+
+  - { type: lived_in, target: place/harat, note: "شاهد المصدر: وألقى عصاه بهراة واتخذها دار قراره ومجمع أسبابه — vol. 1 p. 402", sources: [source/wafayat-ihsan-abbas] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج3، سنين 350–600)⁩"

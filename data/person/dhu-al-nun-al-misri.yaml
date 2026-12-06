@@ -1,4 +1,5 @@
 id: person/dhu-al-nun-al-misri
+aliases: [person/dhi-al-nun-al-misri]
 class: person
 label: { ar: "ذو النون المصري" }
 summary:
@@ -15,6 +16,7 @@ periods: [period/abbasid-early]
 born: { edtf: "796", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q981803 (P569, a statement with a reference), item revision 2550774300.", sources: [source/wikidata] }
 died: { edtf: "859", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q981803 (P570, a statement with a reference), item revision 2550774300.", sources: [source/wikidata] }
 relations:
+  - { type: lived_in, target: place/al-jizah, note: "شاهد المصدر: وكان ذو النون يسكن الجيزة — vol. 1 p. 428", sources: [source/wafayat-ihsan-abbas] }
   - { type: born_in, target: place/akhmim, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/al-jizah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
@@ -26,6 +28,6 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-28
 external_ids: { wikidata: "Q981803", viaf: "57425216" }
-sources: [source/fihrist-ibn-al-nadim, source/tarikh-khulafa-minhaj-1434, source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988, source/wikidata]
+sources: [source/fihrist-ibn-al-nadim, source/tarikh-khulafa-minhaj-1434, source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988, source/wikidata, source/wafayat-ihsan-abbas]
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
