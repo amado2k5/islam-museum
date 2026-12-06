@@ -18,6 +18,7 @@ themes: [spirituality-and-sufism]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb, andalus-europe]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hikam-ibn-abbad-haykal-ahram-1988] }
   - { type: commentary_on, target: work/hikam-al-ataiyya, sources: [source/hikam-ibn-abbad-haykal-ahram-1988] }
 provenance:
   layer: own-research

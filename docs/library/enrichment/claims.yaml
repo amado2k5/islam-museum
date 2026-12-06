@@ -1369,3 +1369,11 @@ claims:
     state: done
     date: 2026-12-06
     note: "Arabic pages written from each record's own cited sources; run prose-enrich-2026-12-06-person-13"
+  - id: c-20261206-devin-enrich-place-batch2
+    gap: prose.missing.ar
+    class: place
+    slugs: [ottoman-empire, doha, lucknow, yogyakarta, abu-dhabi, ethiopia]
+    agent: "Devin (SWE-2 Flash, prose-gaps lane worker)"
+    state: in_progress
+    date: "2026-12-06"
+    note: "Arabic pages from Encyclopaedia Britannica place articles fetched via Playwright; new source records source/britannica-<slug> created per article"

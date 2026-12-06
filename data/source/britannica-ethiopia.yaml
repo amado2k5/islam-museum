@@ -1,0 +1,34 @@
+id: source/britannica-ethiopia
+class: source
+kind: tertiary
+type: webpage
+label:
+  ar: "«Ethiopia | Country, Religion, Addis Ababa, Map, & People | Britannica»، Encyclopaedia Britannica"
+  en: "Ethiopia | Country, Religion, Addis Ababa, Map, & People | Britannica (Encyclopaedia Britannica)"
+  ur: "«Ethiopia | Country, Religion, Addis Ababa, Map, & People | Britannica»، Encyclopaedia Britannica"
+  fr: "Ethiopia | Country, Religion, Addis Ababa, Map, & People | Britannica (Encyclopaedia Britannica)"
+  es: "Ethiopia | Country, Religion, Addis Ababa, Map, & People | Britannica (Encyclopaedia Britannica)"
+  tr: "Ethiopia | Country, Religion, Addis Ababa, Map, & People | Britannica (Encyclopaedia Britannica)"
+  id: "Ethiopia | Country, Religion, Addis Ababa, Map, & People | Britannica (Encyclopaedia Britannica)"
+summary:
+  ar: "صفحة «Ethiopia» على موقع Encyclopaedia Britannica مع صفحاتها الفرعية عن الدين والتاريخ؛ قُرئت في 6 ديسمبر 2026، في موضوع: دولة غير ساحلية في القرن الأفريقي، أقدم دول العالم، ربع سكانها تقريباً مسلمون."
+  en: "The page \"Ethiopia\" on the Encyclopaedia Britannica website with its Religion and History subpages; read on 6 December 2026 for: the landlocked country on the Horn of Africa, one of the world's oldest states, with about one-third Muslim population."
+  ur: "Encyclopaedia Britannica کی ویب سائٹ پر صفحہ «Ethiopia» اس کے مذہب اور تاریخ کے ذیلی صفحات کے ساتھ؛ 6 دسمبر 2026 کو پڑھا گیا، افریقہ کے ہارن میں واقع زمین گیر ملک، دنیا کی قدیم ترین ریاستوں میں سے ایک، جس کا تقریباً ایک تہائی مسلمان آبادی ہے۔"
+  fr: "La page « Ethiopia » du site de l'Encyclopaedia Britannica avec ses sous-pages Religion et Histoire ; lue le 6 décembre 2026 pour : le pays enclavé de la Corne de l'Afrique, l'un des plus anciens États du monde, dont environ un tiers de la population est musulman."
+  es: "La página «Ethiopia» del sitio de la Encyclopaedia Britannica con sus subpáginas de Religión e Historia; leída el 6 de diciembre de 2026 para: el país sin litoral del Cuerno de África, uno de los más antiguos del mundo, con cerca de un tercio de población musulmana."
+  tr: "Encyclopaedia Britannica web sitesindeki \"Ethiopia\" sayfası; Din ve Tarih alt sayfalarıyla birlikte 6 Aralık 2026'da Afrika Boynuzu'ndaki kara ülkesi, dünyanın en eski devletlerinden biri, nüfusunun yaklaşık üçte biri Müslüman için okundu."
+  id: "Halaman \"Ethiopia\" di situs web Encyclopaedia Britannica beserta subhalaman Agama dan Sejarah; dibaca pada 6 Desember 2026 untuk: negara tak berpantai di Tanduk Afrika, salah satu negara tertua dunia, sekitar sepertiga penduduknya Muslim."
+title: "Ethiopia"
+publisher: "Encyclopaedia Britannica"
+issued: { date-parts: [[2026]] }
+language: en
+URL: "https://www.britannica.com/place/Ethiopia"
+reliability_note: "Read on 6 Dec 2026 in a real browser (Playwright) after direct fetches returned HTTP 403; article text captured from the rendered page, including the subpages /Religion, /The-Zagwe-and-Solomonic-dynasties, /Settlement-patterns and /Economy leads. A reference page revised over time; statements are given as the page stated them on that day."
+open_access: true
+provenance:
+  source: "https://www.britannica.com/place/Ethiopia and its Religion and History subpages, read on 6 Dec 2026"
+  generated_by: "Devin (SWE-2 Flash)"
+  model: "SWE-2 Flash"
+  run: devin-enrich-queue-batch-2
+status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Flash)" }
+sources: [source/britannica-ethiopia]

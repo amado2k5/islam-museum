@@ -10,3 +10,5 @@ wings: [words, ideas]
 sources: [source/farisi-mactutor, source/tdv-farisi-bozhuyuk]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b84", source: "Actual MacTutor and TDV work5; no original manuscript or Rashed1982edition/full Hogendijk paper read." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/farisi-mactutor] }
