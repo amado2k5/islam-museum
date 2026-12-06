@@ -46,7 +46,9 @@ const T = {};
 T.open = { a1: film("l01", "most"), a2: film("l01", "store"), a3: film("l01", "rows"), b0: r2(at.l02 - 0.08), b1: film("l02", "neo.*"), b2: film("l02", "stores"), b3: film("l02", "relationships"),
   c0: r2(at.l03 - 0.1), c1: film("l03", "how"), c2: film("l03", "think"), d0: r2(film("l03", "and") - 0.06), d1: film("l03", "what"), d2: film("l03", "and", 2), d3: film("l03", "facts"), dur: len("open") };
 T.world = { neo: T.open.b1, dim: r2(T.open.c0 - 0.05), road: T.open.d3, pull: at.l04, drop: DROP, end: cut.end, dur: DUR };
-{ const n1 = local("scale", "l05", "93.*|ninety.*"), nodes = local("scale", "l05", "nodes"), n2 = local("scale", "l05", "130.*|a|one|hundred"), rels = local("scale", "l05", "relationships");
+// The two counts are heard as figures ("95,000") or as words, and they change with every sync of the database:
+// match any ninety-something thousand and any hundred-and-something thousand, not one day's figure.
+{ const n1 = local("scale", "l05", "9\\d.*|ninety.*"), nodes = local("scale", "l05", "nodes"), n2 = local("scale", "l05", "1\\d\\d.*|a|one|hundred"), rels = local("scale", "l05", "relationships");
   T.scale = { a1: local("scale", "l04", "14|fourteen"), a2: local("scale", "l04", "of"), a3: r2(local("scale", "l04", "into") - 0.25), b0: r2(at.l05 - 0.15 - cut.scale), n1, n1d: r2(Math.max(0.5, nodes - 0.1 - n1)), n1l: nodes, n2, n2d: r2(Math.max(0.5, rels - 0.1 - n2)), n2l: rels, dur: len("scale") }; }
 { const fact = r2(at.l06 - DROP + word("l06", "in") + 0.3), leg = r2(fact + 0.5);
   T.v3d = { click: 0.3, push: 0.75, h1: r2(at.l06 - DROP), h2: local("v3d", "l06", "in"), fact, leg, legStep: r2(Math.min(0.5, Math.max(0.12, (len("v3d") - 0.35 - leg) / 4))), dur: len("v3d") }; }
