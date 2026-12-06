@@ -1,0 +1,9 @@
+---
+id: passage/bukhari-api-1839
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-06, source: content/en/passage/bukhari-api-1839.md}
+---
+## Introducción al Hadiz
+Este pasaje es el hadiz número 1839 en [[work/sahih-al-bukhari|Sahih al-Bukhari]] Según la numeración de repositorios de la api hadith. {cite:hadith-api-fawazahmed0 ara-bukhari 1839} Está ubicado en el 'Libro de Penalizaciones por Caza' según la división del almacén, con su número en esa sección 19. {cite:hadith-api-fawazahmed0 ara-bukhari 1839}
