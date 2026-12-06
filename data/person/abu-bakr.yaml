@@ -30,6 +30,8 @@ story_roles:
   - { role: companion, start: { edtf: "0610~", calendar: julian, precision: year }, status: tradition, sources: [source/ibn-ishaq-guillaume] }
   - { role: ruler, toward: polity/rashidun-caliphate, start: { edtf: "0632", calendar: julian, precision: year }, end: { edtf: "0634", calendar: julian, precision: year }, status: historical, sources: [source/watt-1956-medina] }
 relations:
+  - { type: authored, target: work/khutbat-abi-bakr-yawm-wafat-al-nabi, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
+  - { type: authored, target: work/khutbat-abi-bakr-baad-al-baya, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: participated_in, target: event/siege-of-al-nujayr, note: "the event record's sides field lists this participant (event/siege-of-al-nujayr)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/ridda-wars, note: "the event record's sides field names this commander (event/ridda-wars)", sources: [source/futuh-buldan-maarif-1407, source/sallabi-abu-bakr-tawzi-2003, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/persian-rule-of-yemen, note: "the event record's sides field lists this participant (event/persian-rule-of-yemen)", sources: [source/mubarakpuri-raheeq, source/tafhim-al-quran] }

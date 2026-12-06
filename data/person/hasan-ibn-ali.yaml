@@ -35,6 +35,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md). He is also the second Imam of Twelver Shia; see perspectives." }
 relations:
+  - { type: authored, target: work/khutbat-al-hasan-ibn-ali-sulh, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: ruled_over, target: polity/rashidun-caliphate, sources: [source/madelung-1997] }
   - { type: successor_of, target: person/ali-ibn-abi-talib, sources: [source/madelung-1997] }
   - { type: buried_in, target: place/al-baqi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

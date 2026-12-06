@@ -17,6 +17,7 @@ wings: [people]
 periods: [period/abbasid-fragmentation]
 regions: [andalus-europe]
 relations:
+  - { type: authored, target: work/al-muhalla-ibn-hazm, sources: [source/muhalla-dar-ibn-hazm-2016-v1] }
   - { type: authored, target: work/al-fisal-ibn-hazm, note: "the work record's authors field names this record", sources: [source/fisal-ibn-hazm-kotobarabia, source/fisal-ibn-hazm-salam-v1, source/al-aalam] }
   - { type: lived_in, target: place/al-andalus, confidence: low, note: "Associated with الأندلس per the record's own summary text; relation type pending review.", sources: [source/nafh-tib-maqqari] }
   - { type: authored, target: work/tawq-al-hamama, sources: [source/nafh-tib-maqqari] }

@@ -28,6 +28,7 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
 relations:
+  - { type: authored, target: work/fayd-al-qadir, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: lived_in, target: place/cairo, note: "Place association from the person's nisba/name ⁦(القاهري)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }
   - {type: authored, target: work/kunuz-al-haqaiq, sources: [source/jami-saghir-khayriyya-v1], note: 'Stated in the summary of work/kunuz-al-haqaiq: "''Abd al-Ra''uf al-Munawi''s collection of short hadiths"'}
   - { type: died_in, target: place/cairo, confidence: high, note: "Al-Zirikli, al-A'lam vol. 6 p. 204: lived in Cairo and died there.", sources: [source/al-aalam] }

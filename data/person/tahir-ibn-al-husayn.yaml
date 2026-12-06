@@ -11,6 +11,7 @@ gender: male
 born: { edtf: "775", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi)" }
 died: { edtf: "822", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi)" }
 relations:
+  - { type: authored, target: work/khutbat-tahir-ibn-al-husayn-baghdad, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: participated_in, target: event/battle-of-rayy-195, note: "the event record's sides field names this commander (event/battle-of-rayy-195)", sources: [source/tarikh-khulafa-minhaj-1434, source/akhbar-tiwal-amir] }
   - { type: participated_in, target: event/battle-of-hamadhan-195, note: "the event record's sides field names this commander (event/battle-of-hamadhan-195)", sources: [source/akhbar-tiwal-amir] }
   - { type: ruled_over, target: place/baghdad, sources: [source/tabari-tarikh-abu-al-fadl], confidence: medium, note: "ar: 'قائد عباسي، استولى على بغداد في سنة ثمان وتسعين ومائة {cite:tabari-tarikh-abu-al-fadl j.8 p.472}، وولي خر" }

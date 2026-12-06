@@ -29,6 +29,7 @@ provenance:
   run: lib-tarikh-khulafa-batch-8
 external_ids: { wikidata: "Q264210", viaf: "37271988" }
 relations:
+  - { type: authored, target: work/khutbat-muawiya-ibn-yazid, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/yazid-ibn-muawiya, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: born_in, target: place/damascus, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3766)" }

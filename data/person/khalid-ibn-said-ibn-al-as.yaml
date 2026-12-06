@@ -24,6 +24,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "ذُكر في أصحاب النبي المهاجرين إلى الحبشة؛ مسجّل في الإطار السني للمتحف" }
 relations:
+  - { type: authored, target: work/khalid-ibn-said-reply-to-aban, sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/battle-of-marj-al-suffar, note: "the event record's sides field names this commander (event/battle-of-marj-al-suffar)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: born_in, target: place/mecca, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: participated_in, target: event/delegation-of-thaqif, role: "وسيط الوفد وكاتب كتابه", sources: [source/ibn-hisham-saqqa] }

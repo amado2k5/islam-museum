@@ -35,6 +35,7 @@ died:
   note: "Died of a heart attack in Riyadh, Saudi Arabia, and was buried in Medina. Gregorian date from English Wikipedia and Wikidata; the Arabic Wikipedia article gives the Hijri date as 24 Rabi' al-awwal 1431 AH."
   sources: [source/wikipedia-muhammad-sayyid-tantawi-en, source/wikipedia-muhammad-sayyid-tantawi-ar, source/wikidata-muhammad-sayyid-tantawi]
 relations:
+  - { type: authored, target: work/al-tafsir-al-wasit, sources: [source/tafsir-tantawi-wasit] }
   - { type: lived_in, target: place/medina, sources: [source/wikipedia-muhammad-sayyid-tantawi-en, source/wikipedia-muhammad-sayyid-tantawi-ar, source/tafsir-tantawi-wasit] }
   - { type: lived_in, target: place/cairo, sources: [source/tafsir-tantawi-wasit] }
   - { type: buried_in, target: place/medina, sources: [source/wikipedia-muhammad-sayyid-tantawi-en, source/wikipedia-muhammad-sayyid-tantawi-ar, source/wikidata-muhammad-sayyid-tantawi] }

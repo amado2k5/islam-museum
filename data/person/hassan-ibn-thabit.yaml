@@ -35,6 +35,7 @@ faith:
   - { value: sunni, basis: tradition, start: { edtf: "0622~" }, note: "صحابي وشاعر النبي." }
 died: { edtf: "0674~", hijri: "0054", calendar: julian, precision: year, status: debated, derived: true, note: "Ibn Hisham gives 54 AH; Khalifa gives before 40, others 40 or 50 (al-Isaba p. 312); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
+  - { type: authored, target: work/hassan-elegy-mutah-commanders, sources: [source/ibn-hisham-saqqa] }
   - { type: died_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: authored, target: work/hassan-elegy-for-the-prophet, sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/killing-of-asma-bint-marwan, role: "أجاب شعر عصماء", sources: [source/ibn-hisham-saqqa] }

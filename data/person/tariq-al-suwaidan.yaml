@@ -31,6 +31,12 @@ faith:
     note: "No source names a school for him. The English article has no denomination field; the Arabic article's infobox gives his religion as Islam only, and its party field records the Muslim Brotherhood, which is a movement affiliation, not a school attestation. The English article's categories ('Kuwaiti Sunni clerics', 'Kuwaiti Sunni Muslims') are category labels, not two independent attestations. Not recorded as sunni."
     sources: [source/wikipedia-tariq-al-suwaidan-en, source/wikipedia-tariq-al-suwaidan-ar]
 relations:
+  - { type: authored, target: work/leadership-development-academy-2-program, sources: [source/assabile-tareq-al-suwaidan] }
+  - { type: authored, target: work/leadership-development-academy-1-program, sources: [source/assabile-tareq-al-suwaidan] }
+  - { type: authored, target: work/kissa-wa-fikra-program, sources: [source/assabile-tareq-al-suwaidan] }
+  - { type: authored, target: work/asrar-al-qiyada-al-nabawiyya-program, sources: [source/assabile-tareq-al-suwaidan] }
+  - { type: authored, target: work/allamani-al-tarikh-program, sources: [source/assabile-tareq-al-suwaidan] }
+  - { type: authored, target: work/al-wasatiyya-program, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: authored, target: work/al-mubdioune-program, note: "the work record's authors field names this record", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: authored, target: work/al-idara-al-amaliyya-course, note: "the work record's authors field names this record", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: born_in, target: place/kuwait-city, sources: [source/wikidata], confidence: low, note: "Born in Kuwait in 1953 per the record text." }

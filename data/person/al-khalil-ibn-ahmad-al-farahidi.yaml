@@ -46,5 +46,6 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch53
 relations:
+  - { type: authored, target: work/kitab-al-ayn, sources: [source/duha-islam] }
   - { type: lived_in, target: place/basra, note: "From text: نشأ في البصرة", sources: [source/mawsuat-a3lam-ulama-adaba, source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/umayyad-birth-to-fall-2006] }
   - { type: born_in, target: place/oman, sources: [source/dia-halil-b-ahmed] }
