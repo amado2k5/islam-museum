@@ -14,6 +14,8 @@ genre: [lexicon]
 language: language/arabic
 tags: [maajim-browser, maajim-historical]
 wings: [words]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/dia-el-mucemul-vasit, source/wikidata] }
 sources: [source/dia-el-mucemul-vasit, source/wikidata]
 external_ids: { wikidata: Q12193383 }
 provenance:

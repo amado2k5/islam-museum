@@ -17,6 +17,8 @@ wings: [words, today]
 themes: [literature, afterlife-and-eschatology]
 periods: [period/contemporary-era]
 regions: [egypt-nile]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/mm-insan-wal-zill-maarif-ed2] }
 provenance:
   layer: own-research
   source: "source/mm-insan-wal-zill-maarif-ed2 (pages cited in the prose)"

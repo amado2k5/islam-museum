@@ -15,12 +15,14 @@ language: language/arabic
 genre: [geography]
 wings: [place, ideas]
 themes: [geography-and-cartography, travel]
-composed: { edtf: "0985~", hijri: "0375", calendar: julian, precision: year, status: tradition, derived: true, note: "«واتفق وفاء ذلك بمصر فارس في دولة أمير المؤمنين أبي بكر عبد الكريم الطائع لله... سنة 375» when the author had reached forty (BGA III scan pp. 18-19); Gregorian derived" }
+composed: { edtf: "0985~", hijri: "0375", calendar: julian, precision: year, status: tradition, derived: true, note: "the author says he completed it in Egypt under the Fatimid caliph al-Tai‘ li-llah in 375 AH, when he had reached forty (BGA III scan pp. 18-19); Gregorian derived" }
 structure: "Preface and introductory sections (BGA III scan pp. 11-72: the seas and rivers p. 20; names and their variants p. 34; peculiarities of the regions p. 42; the schools and the dhimma p. 47; what he witnessed p. 53; disputed places p. 56; the climes of the world and the qibla p. 68; the realm of Islam p. 72); then the fourteen regions: the Arab regions Jazirat al-Arab, Iraq (p. 123), Aqur (p. 146), Sham (p. 161), Misr (p. 203), Maghrib (p. 225), with the desert of the Arabs (p. 258); the non-Arab regions al-Mashriq (p. 270), al-Daylam (p. 363), al-Rihab, al-Jibal (p. 394), Khuzistan (p. 412), Fars (p. 430), Kirman and al-Sind (p. 484). Scan pages."
 editions:
   - "Leiden, Brill, 1877, ed. M. J. de Goeje, BGA III (source/muqaddasi-ahsan-taqasim-bga-1877)"
 periods: [period/abbasid-fragmentation]
 regions: [global]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/kashf-zunun-furqan, source/muqaddasi-ahsan-taqasim-bga-1877] }
 provenance:
   layer: own-research
   source: "كشف الظنون لحاجي خليفة ⁦(ط الفرقان)⁩ ج١ ص 206 مدخل 117; source/muqaddasi-ahsan-taqasim-bga-1877 scan pp. 9-73"

@@ -33,6 +33,8 @@ editions:
 wings: []
 themes: []
 regions: [global]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/akhbar-tiwal-amir] }
 sources: &id001
 - source/akhbar-tiwal-amir
 provenance:

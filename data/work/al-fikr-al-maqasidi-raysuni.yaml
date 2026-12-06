@@ -17,6 +17,8 @@ authors: [person/ahmed-raissouni]
 language: language/arabic
 editions:
   - "First edition, Manshurat al-Zaman, Rabat, Kitab al-Jayb no. 9, December 1999"
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/raissouni-al-fikr-al-maqasidi-pdf] }
 sources: [source/raissouni-al-fikr-al-maqasidi-pdf]
 provenance:
   layer: own-research

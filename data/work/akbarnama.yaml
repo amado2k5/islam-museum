@@ -16,6 +16,8 @@ language: language/arabic
 wings: []
 external_ids:
   wikidata: Q2577614
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/akbarnama] }
 sources: [source/akbarnama]
 provenance: { layer: own-research, source: "Source record in data/source (see sources); Wikidata pointer only", generated_by: "Claude Haiku 5.5 (Wikidata insertion S8)", run: "wikidata-insertion-s8" }
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5 (Wikidata insertion S8); structure only, no quotations" }

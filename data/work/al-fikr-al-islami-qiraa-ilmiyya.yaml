@@ -18,6 +18,8 @@ language: language/arabic
 composed: { edtf: "1987", calendar: gregorian, precision: year, status: historical }
 editions:
   - "Beirut: Markaz al-Inma' al-Qawmi, 1987"
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/wikipedia-al-fikr-al-islami-qiraa-ilmiyya-ar, source/archive-org-al-fikr-al-islami-arkoun-1987] }
 sources: [source/wikipedia-al-fikr-al-islami-qiraa-ilmiyya-ar, source/archive-org-al-fikr-al-islami-arkoun-1987]
 provenance:
   layer: own-research

@@ -15,6 +15,8 @@ authors: [person/ibn-al-athir-al-jazri]
 language: language/arabic
 tags: [maajim-browser, maajim-hadith]
 wings: [words]
+relations:
+  - { type: wrote_in, target: language/arabic, note: "the record's language field gives language/arabic", sources: [source/dia-en-nihaye, source/arabica-gharib-al-hadith] }
 sources: [source/dia-en-nihaye, source/arabica-gharib-al-hadith]
 provenance:
   layer: own-research
