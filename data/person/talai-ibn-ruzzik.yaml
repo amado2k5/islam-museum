@@ -23,6 +23,7 @@ provenance:
 sources: [source/wafayat-ayan, source/yeomans-islamic-cairo-2006]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: patron_of, target: building/mosque-of-al-salih-talai, note: "the building record's patron field names this record (building/mosque-of-al-salih-talai)", sources: [source/yeomans-islamic-cairo-2006, source/tei-epigraphie] }
   - { type: built, target: building/mosque-of-al-salih-talai, sources: [source/yeomans-islamic-cairo-2006] }
 
   - { type: lived_in, target: place/cairo, sources: [source/wafayat-ayan, source/yeomans-islamic-cairo-2006] }

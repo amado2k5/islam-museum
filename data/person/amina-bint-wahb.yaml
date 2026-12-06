@@ -30,6 +30,7 @@ story_roles:
 faith:
   - { value: arabian-polytheism, basis: tradition, note: "ماتت قبل البعثة؛ حالها الإيماني موضع خلاف لاهوتي لا يحسمه هذا القسم من الكتاب." }
 relations:
+  - { type: participated_in, target: event/death-of-abdullah-ibn-abd-al-muttalib, note: "the event record's participants field names this record (event/death-of-abdullah-ibn-abd-al-muttalib); role: الزوجة التي رثته", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/fiqh-al-sira-al-ghazali, source/rahma-lil-alamin, source/tabaqat-ibn-sad, source/mukhtasar-sirat-al-rasul-al-najdi, source/talqih-fuhum-ahl-al-athr, source/sahih-muslim] }
   - {type: died_in, target: place/al-abwa, sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]}
   - { type: member_of, target: group/quraysh }
   - { type: spouse_of, target: person/abdullah-ibn-abd-al-muttalib }

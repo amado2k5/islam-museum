@@ -48,6 +48,7 @@ faith:
 honours:
   - { award: award/dubai-islamic-personality-of-the-year, result: honoured, date: { edtf: "1999/2000", hijri: "1420", calendar: gregorian, precision: year, derived: true }, note: "Islamic Personality of the Year, Dubai International Holy Quran Award, 1420 AH (third session); the Gregorian range is converter-derived", sources: [source/wikipedia-dubai-quran-award-ar] }
 relations:
+  - { type: patron_of, target: building/shaykh-zayid-mosque, note: "the building record's patron field names this record (building/shaykh-zayid-mosque)", sources: [source/wikipedia-sheikh-zayed-grand-mosque-en, source/wikidata] }
   - { type: born_in, target: place/abu-dhabi, sources: [source/wikidata-zayed-bin-sultan-al-nahyan], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1519)" }
   - { type: buried_in, target: building/shaykh-zayid-mosque, sources: [source/wikidata-zayed-bin-sultan-al-nahyan], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q695604)" }
 sources:

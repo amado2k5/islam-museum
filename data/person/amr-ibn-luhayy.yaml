@@ -9,6 +9,7 @@ themes: [tradition-versus-culture]
 born: { edtf: "250~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hisham" }
 died: { edtf: "300~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hisham" }
 relations:
+  - { type: participated_in, target: event/introduction-of-idolatry-to-mecca, note: "the event record's participants field names this record (event/introduction-of-idolatry-to-mecca)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari] }
   - { type: member_of, target: group/khuzaa }
   - { type: made, target: object/hubal }
   - { type: influenced, target: concept/sacred-livestock-jahiliyya }

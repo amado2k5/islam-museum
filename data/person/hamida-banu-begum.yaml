@@ -24,6 +24,7 @@ periods: [period/gunpowder-empires]
 born: { edtf: "1527", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam Agrees with Wikidata Q3299940 (P569, a statement without a reference), item revision 2537108028, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1604", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam Agrees with Wikidata Q3299940 (P570, a statement without a reference), item revision 2537108028, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: patron_of, target: building/humayun-tomb, note: "the building record's patron field names this record (building/humayun-tomb)", sources: [source/tarikh-islam-hasan-ibrahim, source/rezavi-iranian-influence-indian-architecture-2002, source/brookes-gardens-of-paradise-1987, source/nath-history-of-mughal-architecture-1-1982, source/tei-epigraphie, source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/agra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: building/humayun-tomb, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/delhi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

@@ -23,5 +23,6 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1336", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam)" }
 died: { edtf: "1399", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam)" }
 relations:
+  - { type: patron_of, target: building/complex-sultan-barquq, note: "the building record's patron field names this record (building/complex-sultan-barquq)", sources: [source/al-aalam, source/yeomans-islamic-cairo-2006, source/tei-epigraphie, source/archnet] }
   - { type: lived_in, target: place/daher, confidence: low, note: "Associated with الظاهر per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
   - { type: built, target: building/complex-sultan-barquq, sources: [source/yeomans-islamic-cairo-2006] }

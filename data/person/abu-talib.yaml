@@ -35,6 +35,8 @@ story_roles:
 faith:
   - { value: other, basis: debated, note: "Whether Abu Talib died a Muslim is contested: Sunni tradition holds that he did not declare Islam; Twelver Shia tradition holds that he believed and concealed it. See perspectives.", sources: [source/madelung-1997, source/momen-1985] }
 relations:
+  - { type: participated_in, target: event/istisqa-abi-talib-bi-al-nabi, note: "the event record's participants field names this record (event/istisqa-abi-talib-bi-al-nabi); role: المستسقي", sources: [source/mubarakpuri-raheeq, source/mukhtasar-sirat-al-rasul-al-najdi] }
+  - { type: participated_in, target: event/death-of-abd-al-muttalib, note: "the event record's participants field names this record (event/death-of-abd-al-muttalib); role: الكافل بعده", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/talqih-fuhum-ahl-al-athr] }
   - { type: born_in, target: place/mecca }
   - { type: died_in, target: place/mecca, sources: [source/tdv-ebu-talib] }
   - { type: child_of, target: person/abd-al-muttalib }

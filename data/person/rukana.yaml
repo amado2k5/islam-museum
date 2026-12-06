@@ -26,6 +26,7 @@ provenance:
 status: { review: published, completeness: 3, generated_by: "Claude Code (claude-haiku-5-5)", ai_unread: "The ar, en and ur prose sections citing Ibn Hajar, al-Isaba (pp. 481-482) and Abu Nu'aym, Ma'rifat al-Sahaba (printed pp. 1113-1117) were added on 14 November 2026 (Lane B2, run web-b2-isaba-2026-11-14), and the card summary and places were corrected from them; AI text awaiting a human read. The card keeps its status." }
 died: { edtf: "662~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isti'ab (Ibn Abd al-Barr)" }
 relations:
+  - { type: participated_in, target: event/prophet-rukana-wrestling, note: "the event record's participants field names this record (event/prophet-rukana-wrestling); role: the wrestler thrown", sources: [source/sira-ibn-ishaq-zakkar, source/ibn-hajar-isaba] }
   - { type: lived_in, target: place/mecca, confidence: medium, note: "al-Zubayr, quoted by Ibn Hajar, al-Isaba p. 481: he was in Mecca before Islam", sources: [source/ibn-hajar-isaba] }
   - { type: died_in, target: place/medina, confidence: medium, note: "al-Zubayr, quoted by Ibn Hajar, al-Isaba p. 482: he died in Medina in the caliphate of Mu'awiya; Abu Nu'aym says in the caliphate of Uthman", sources: [source/ibn-hajar-isaba] }
   - {type: lived_in, target: place/sind, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/marifat-sahaba-abu-nuaym, source/ibn-hajar-isaba]}

@@ -23,6 +23,7 @@ external_ids: { wikidata: "Q698037", nomisma: "faraj_b_barquq", viaf: "397916617
 sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/yeomans-islamic-cairo-2006, source/nomisma, source/wikidata]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: patron_of, target: building/farag-ibn-barquq-complex, note: "the building record's patron field names this record (building/farag-ibn-barquq-complex)", sources: [source/tarikh-islam-hasan-ibrahim, source/yeomans-islamic-cairo-2006, source/tei-epigraphie, source/archnet] }
   - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/bab-al-faradis-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: built, target: building/farag-ibn-barquq-complex, sources: [source/yeomans-islamic-cairo-2006] }

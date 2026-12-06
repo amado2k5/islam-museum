@@ -29,6 +29,7 @@ occupations:
     note: "merge-map link from role 'agent', Job Browser linking wave"
     sources: [source/tarikh-ibn-khaldun-ibar, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/muruj-al-dhahab]
 relations:
+  - { type: participated_in, target: event/trade-journey-to-syria-for-khadija, note: "the event record's participants field names this record (event/trade-journey-to-syria-for-khadija); role: غلام خديجة المرافق", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
   - { type: lived_in, target: place/syria, confidence: low, note: "Associated with Syria per the record's own summary text; relation type pending review.", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/marriage-to-khadija, role: "نقل شهادته في التجارة إلى خديجة", sources: [source/mubarakpuri-raheeq] }
   - {type: lived_in, target: place/mecca, note: Slave and caravan-agent of Khadija in Mecca., sources: [source/mubarakpuri-raheeq]}

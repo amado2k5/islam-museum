@@ -25,6 +25,7 @@ status: { review: published, completeness: 3, generated_by: "Claude Haiku 5.5; t
 born: { edtf: "1222~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Kalawun) Confirmed on 13 November 2026 against Wikidata Q249121 (P569, a statement with a reference), item revision 2565557654.", sources: [source/wikidata] }
 died: { edtf: "1290", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Kalawun) Confirmed on 13 November 2026 against Wikidata Q249121 (P570, a statement with a reference), item revision 2565557654.", sources: [source/wikidata] }
 relations:
+  - { type: patron_of, target: building/qalawun-complex, note: "the building record's patron field names this record (building/qalawun-complex)", sources: [source/wikidata, source/yeomans-islamic-cairo-2006, source/tei-epigraphie, source/archnet] }
   - { type: built, target: building/qalawun-complex, sources: [source/yeomans-islamic-cairo-2006] }
 
   - { type: ruler_of, target: place/al-karak, sources: [source/tarikh-khulafa-minhaj-1434], confidence: low, note: "ar: 'أتابك الملك العادل بدر الدين سلامش وله سبع سنين لما خلع أخوه الملك السعيد وسير إلى الكرك، ثم نزع سلامش من" }
