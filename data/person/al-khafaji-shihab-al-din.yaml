@@ -13,6 +13,8 @@ summary:
   id: "Shihab al-Din al-Khafaji, lahir pada tahun 977 H, 1569–1570 M, di Syriaqus dekat Kairo, dikaitkan dengan suku Khafaja, dan yang pertama belajar darinya adalah pamannya Abu Bakr al-Shanawani. Penulis 'Shifa' al-Ghaleel fima fi Kalam al-Arab min al-Dakhil' dan komentar atas 'Durrat al-Ghawas'."
 wings: [people]
 born: { edtf: "1569", hijri: "0977", calendar: gregorian, precision: year, sources: [source/dia-hafaci, source/al-aalam] }
+relations:
+  - { type: authored, target: work/shifa-al-ghalil, note: "author of the work Shifa' al-Ghalil fima fi Kalam al-Arab min al-Dakhil; the work record's authors field names this record", sources: [source/dia-hafaci] }
 sources: [source/dia-hafaci, source/al-aalam]
 provenance:
   layer: own-research

@@ -45,3 +45,4 @@ relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/shadharat-dhahab], confidence: low }
   - { type: born_in, target: place/kazarun, sources: [source/dia-firuzabadi] }
   - { type: died_in, target: place/zabid, sources: [source/dia-firuzabadi] }
+  - { type: authored, target: work/al-qamus-al-muhit, note: "author of the work al-Qamus al-Muhit; the work record's authors field names this record", sources: [source/al-aalam, source/al-mutun-al-ilmiyya-azhar, source/dia-firuzabadi, source/dia-tacul-arus, source/bnt-al-qamus-al-muhit-bulaq-1856, source/arabica-arabic-dictionaries, source/arabica-mujam, source/wikipedia-al-qamus-al-muhit-en, source/shamela-al-qamus-al-muhit] }

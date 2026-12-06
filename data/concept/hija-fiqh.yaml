@@ -14,6 +14,9 @@ wings: [words]
 themes: [ethics-and-character, crime-and-punishment, dissent-heresy-freethought]
 periods: [period/prophetic-era]
 regions: [arabia]
+relations:
+  - { type: related_to, target: concept/lan-cursing-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «اللعن» — ص 16810", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/ghayba, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الغيبة» — ص 16811", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
 provenance:
   layer: own-research

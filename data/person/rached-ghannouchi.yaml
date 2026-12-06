@@ -50,3 +50,4 @@ provenance:
 status: { review: published, generated_by: "Muse (Muse Spark 1.3)" }
 relations:
   - { type: born_in, target: place/gabes, confidence: low, note: "Place named in the record's date note; the specific connection is as stated there.", sources: [source/wikipedia-rached-ghannouchi-en, source/wikipedia-rached-ghannouchi-ar, source/wikipedia-rached-ghannouchi-ur, source/wikidata-rached-ghannouchi] }
+  - { type: authored, target: work/al-hurriyyat-al-amma-fi-al-dawla-al-islamiyya, note: "author of the work al-Hurriyyat al-'Amma fi al-Dawla al-Islamiyya (Public Liberties in the Islamic Polity); the work record's authors field names this record", sources: [source/openlibrary-al-hurriyyat-al-amma-ghannouchi-1993, source/mominoun-paper-2017-majaal, source/archive-org-al-hurriyyat-al-amma-1993] }

@@ -37,6 +37,8 @@ relations:
   - { type: participated_in, target: event/al-suyuti-rawda-retreat-906, role: "المعتزِل", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/death-al-suyuti-911, role: "المتوفَّى", sources: [source/encyclopaedia-of-islam-2, source/shadharat-dhahab] }
   - { type: died_in, target: place/cairo, sources: [source/tdv-suyuti] }
+  - { type: authored, target: work/jam-al-jawami-suyuti, note: "author of the work Jam' al-Jawami' (al-Jami' al-Kabir) of al-Suyuti; the work record's authors field names this record", sources: [source/fath-kabir-halabi-v1, source/jami-saghir-khayriyya-v1] }
+  - { type: authored, target: work/lubab-al-nuqul-suyuti, note: "author of the work Lubab al-Nuqul fi Asbab al-Nuzul; the work record's authors field names this record", sources: [source/lubab-nuqul-shamela-2247] }
 external_ids:
   wikidata: Q468432
   openiti: "0911Suyuti"

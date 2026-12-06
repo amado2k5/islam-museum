@@ -26,3 +26,4 @@ status:
   completeness: 3
 relations:
   - { type: lived_in, target: place/mecca, note: "From text: settled in Mecca", sources: [source/wafayat-ayan, source/encyclopaedia-of-islam-2, source/talbis-iblis-muniriyya-1928] }
+  - { type: authored, target: work/qut-al-qulub, note: "author of the work Qut al-Qulub; the work record's authors field names this record", sources: [source/majmu-fatawa-qasim-v10, source/talbis-iblis-muniriyya-1928] }

@@ -21,6 +21,8 @@ born: { edtf: "1304~", calendar: gregorian, precision: year, derived: true, note
 died: { edtf: "1375", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2" }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/kashf-zunun-furqan] }
+  - { type: authored, target: work/al-naf-al-amm-shatir, note: "author of the work General Benefit on Operations with the Complete Quadrant; the work record's authors field names this record", sources: [source/fathi-perfect-quadrant-2015, source/tdv-ibn-shatir-dizer] }
+  - { type: authored, target: work/nihayat-sul-ibn-shatir, note: "author of the work Nihayat al-sul fi tashih al-usul; the work record's authors field names this record", sources: [source/roberts-shatir-1957, source/king-ibn-shatir-bea, source/tdv-ibn-shatir-dizer] }
 provenance:
   layer: own-research
   source: "كشف الظنون عن أسامي الكتب والفنون ⁦(ط. الفرقان 2004)⁩ ج1"

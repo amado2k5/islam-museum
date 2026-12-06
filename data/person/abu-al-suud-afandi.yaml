@@ -40,3 +40,4 @@ occupations:
     sources: [source/tdv-seyhulislam]
 relations:
   - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/kashf-zunun-furqan, source/shadharat-dhahab, source/sicill-i-osmani], confidence: low }
+  - { type: authored, target: work/irshad-al-aql-al-salim, note: "author of the work Irshad al-'Aql al-Salim ila Mazaya al-Qur'an al-Karim; the work record's authors field names this record", sources: [source/kashf-zunun-furqan] }

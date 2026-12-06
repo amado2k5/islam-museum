@@ -15,6 +15,8 @@ themes: [family-marriage-kinship]
 periods: [period/abbasid-early]
 regions: [global]
 sensitivity: mature
+relations:
+  - { type: related_to, target: concept/khitan-circumcision, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الختان» — ص 7099", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «حشفة»، ص 7099-7104 من المسح"

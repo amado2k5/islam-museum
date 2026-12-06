@@ -34,7 +34,9 @@ died:
   derived: true
   note: "Day from the TDV İslâm Ansiklopedisi article 'FAZLURRAHMAN' by Alparslan Açıkgenç (https://islamansiklopedisi.org.tr/fazlurrahman, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
   sources: [source/tdv-fazlurrahman, source/wikipedia-fazlur-rahman-malik]
-relations: []
+relations:
+  - { type: authored, target: work/islam-and-modernity-fazlur-rahman, note: "author of the work Islam and Modernity: Transformation of an Intellectual Tradition; the work record's authors field names this record", sources: [source/google-books-islam-and-modernity-fazlur-rahman, source/openlibrary-islam-and-modernity-1984] }
+  - { type: authored, target: work/major-themes-of-the-quran, note: "author of the work Major Themes of the Qur'an; the work record's authors field names this record", sources: [source/openlibrary-major-themes-of-the-quran-1980, source/monthly-renaissance-major-themes-review, source/archive-org-major-themes-of-the-quran-2009] }
 faith:
   - value: unknown
     basis: unknown

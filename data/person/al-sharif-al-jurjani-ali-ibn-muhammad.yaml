@@ -46,3 +46,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba, source/biblissima]
 relations:
   - { type: born_in, target: place/jurjan, note: "From text: ولد في تاجو ويعرف بالشريف الجرجاني", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: authored, target: work/kitab-al-tarifat, note: "author of the work Kitab al-Ta'rifat; the work record's authors field names this record", sources: [source/dia-et-tarifat] }

@@ -25,6 +25,7 @@ died: { edtf: "0849-08-02", hijri: "0235-01-08", calendar: julian, precision: da
 relations:
   - { type: born_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibn-ebu-seybe-ebu-bekir] }
   - { type: died_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: authored, target: work/al-musannaf-ibn-abi-shayba, note: "author of the work al-Musannaf — Ibn Abi Shayba; the work record's authors field names this record", sources: [source/al-musannaf-ibn-abi-shayba] }
 sources: [source/wafayat-ayan, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-seybe-ebu-bekir, source/islamenc]
 external_ids:
   wikidata: Q6532914

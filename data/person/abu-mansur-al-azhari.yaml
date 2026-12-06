@@ -59,3 +59,5 @@ relations:
   - { type: born_in, target: place/harat, note: "Wikidata Q45313 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/harat, note: "Wikidata Q45313 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: lived_in, target: place/abbasid-caliphate, note: "Wikidata Q12536 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: authored, target: work/al-zahir-fi-gharib-alfaz-al-shafii, note: "author of the work al-Zahir fi Gharib Alfaz al-Shafi'i; the work record's authors field names this record", sources: [source/dia-ezheri] }
+  - { type: authored, target: work/tahdhib-al-lugha, note: "author of the work Tahdhib al-Lugha; the work record's authors field names this record", sources: [source/dia-tehzibul-luga, source/wikipedia-tahdhib-al-lugha-en, source/shamela-tahdhib-al-lugha] }

@@ -30,6 +30,7 @@ died:
 relations:
   - { type: born_in, target: place/asyut, sources: [source/wikipedia-sayyid-qutb-en] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-sayyid-qutb-en] }
+  - { type: authored, target: work/fi-zilal-al-quran, note: "author of the work Fi Zilal al-Quran; the work record's authors field names this record", sources: [source/fi-zilal-al-quran] }
 faith:
   - value: unknown
     basis: unknown

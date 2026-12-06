@@ -8,6 +8,8 @@ roles: [mathematician]
 traditions: [sunni]
 relations:
   - { type: lived_in, target: place/khurasan, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/farisi-mactutor] }
+  - { type: authored, target: work/farisi-tadhkirat-al-ahbab, note: "author of the work Memorandum for friends on amicability; the work record's authors field names this record", sources: [source/farisi-mactutor, source/tdv-farisi-bozhuyuk] }
+  - { type: authored, target: work/tanqih-al-manazir-farisi, note: "author of the work Al-Farisi's Revision of the Optics; the work record's authors field names this record", sources: [source/farisi-mactutor, source/russell-faresi-iranica] }
 faith:
   - value: sunni
     basis: documented

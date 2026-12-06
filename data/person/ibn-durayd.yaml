@@ -23,6 +23,7 @@ relations:
   - { type: lived_in, target: place/al-khalil, confidence: low, note: "Associated with الخليل per the record's own summary text; relation type pending review.", sources: [source/muruj-al-dhahab] }
   - { type: authored, target: work/amali-ibn-durayd, sources: [source/kashf-zunun-furqan] }
   - {type: lived_in, target: place/hebron, confidence: low, note: Associated with الخليل per the record's own summary text; relation type pending review., sources: [source/muruj-al-dhahab]}
+  - { type: authored, target: work/kitab-al-khayl-ibn-durayd, note: "author of the work Kitab al-Khayl; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
 external_ids: { wikidata: "Q788374", viaf: "34606830" }
 sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/kashf-zunun-furqan, source/wikidata, source/al-aalam]
 status:

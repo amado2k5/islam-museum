@@ -45,6 +45,8 @@ died: { edtf: "1585", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/damascus, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3766)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
+  - { type: authored, target: work/jaridat-al-durar, note: "author of the work Jaridat al-durar wa-kharidat al-fikar; the work record's authors field names this record", sources: [source/taqi-fazlioglu-bea, source/tdv-takiyyuddin-er-rasid, source/tekeli-trigonometry-1986, source/commons-trigonometry-triangle] }
+  - { type: authored, target: work/turuq-saniyya-taqi, note: "author of the work Al-Turuq al-saniyya fi al-alat al-ruhaniyya; the work record's authors field names this record", sources: [source/taqi-turuq-hasan-1976, source/cabeza-pump-2021, source/tdv-takiyyuddin-er-rasid] }
 sources: [source/al-aalam, source/taqi-fazlioglu-bea, source/tdv-takiyyuddin-er-rasid, source/tekeli-trigonometry-1986, source/taqi-turuq-hasan-1976, source/cabeza-pump-2021, source/wikidata]
 external_ids:
   wikidata: Q1379164

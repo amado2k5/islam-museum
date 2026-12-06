@@ -14,6 +14,9 @@ wings: [ideas]
 themes: [health-body-death, law-and-courts, ethics-and-character]
 periods: [period/abbasid-early]
 regions: [arabia]
+relations:
+  - { type: related_to, target: concept/laghw-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «اللغو» — ص 16517", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/lagh-noise-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «اللغط» — ص 16518", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
 provenance:
   layer: own-research

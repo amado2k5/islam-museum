@@ -35,6 +35,10 @@ died:
 relations:
   - { type: born_in, target: place/figuig, sources: [source/tdv-cabiri-muhammed-abid] }
   - { type: died_in, target: place/casablanca, sources: [source/tdv-cabiri-muhammed-abid] }
+  - { type: authored, target: work/al-aql-al-akhlaqi-al-arabi, note: "author of the work al-'Aql al-Akhlaqi al-'Arabi (Arab Ethical Reason); the work record's authors field names this record", sources: [source/wikipedia-al-aql-al-akhlaqi-al-arabi-ar, source/archive-org-al-aql-al-akhlaqi-al-arabi-scan] }
+  - { type: authored, target: work/al-din-wa-al-dawla-wa-tatbiq-al-sharia, note: "author of the work al-Din wa-l-Dawla wa-Tatbiq al-Shari'a (Religion, the State and the Application of Sharia); the work record's authors field names this record", sources: [source/openlibrary-al-din-wa-al-dawla-jabri-1996, source/wikipedia-al-din-wa-al-dawla-jabri-ar, source/archive-org-al-din-wa-al-dawla-jabri-1996] }
+  - { type: authored, target: work/binyat-al-aql-al-arabi, note: "author of the work Binyat al-'Aql al-'Arabi (The Structure of Arab Reason); the work record's authors field names this record", sources: [source/wikipedia-binyat-al-aql-al-arabi-ar, source/archive-org-binyat-al-aql-al-arabi-scan] }
+  - { type: authored, target: work/takwin-al-aql-al-arabi, note: "author of the work Takwin al-'Aql al-'Arabi (The Formation of Arab Reason); the work record's authors field names this record", sources: [source/wikipedia-takwin-al-aql-al-arabi-ar, source/archive-org-takwin-al-aql-al-arabi-1991] }
 faith:
   - value: unknown
     basis: unknown

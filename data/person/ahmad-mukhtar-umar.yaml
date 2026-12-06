@@ -14,6 +14,8 @@ summary:
 wings: [people]
 born: { edtf: "1933-03-17", calendar: gregorian, precision: day, note: "Wikidata Q28531157 (P569), item revision 2517688866, read on 20 November 2026.", sources: [source/wikidata] }
 died: { edtf: "2003-04-04", calendar: gregorian, precision: day, note: "Wikidata Q28531157 (P570), item revision 2517688866, read on 20 November 2026.", sources: [source/wikidata] }
+relations:
+  - { type: authored, target: work/mujam-al-lugha-al-arabiyya-al-muasira, note: "author of the work Mu'jam al-Lugha al-Arabiyya al-Mu'asira; the work record's authors field names this record", sources: [source/wikidata, source/wikipedia-mujam-al-lugha-al-arabiyya-al-muasira-ar] }
 sources: [source/wikidata, source/waqfeya-ahmad-mukhtar-umar, source/alaraby-ahmad-mukhtar-umar-2021, source/wikipedia-ahmad-mukhtar-umar-ar]
 external_ids: { wikidata: Q28531157 }
 provenance:

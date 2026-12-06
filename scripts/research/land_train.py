@@ -57,7 +57,8 @@ def packet_files(pdir):
 def check(pdir, m):
     verifier = m.get("verifier_agent") or (m.get("checks") or {}).get("verifier_agent")
     if not verifier or "pending" in str(verifier):
-        return "no verifier named"
+        # founder, 5 Dec 2026: a second-agent verification (Gemini, ChatGPT) is optional and never a blocker; the scoped check and the train's full validate still run
+        print("note: %s has no named verifier; landing it on the scoped check and the train's validate (verification is optional)" % pdir)
     ents = m.get("entities") or []
     if len(ents) > 25:
         return "more than 25 entities"

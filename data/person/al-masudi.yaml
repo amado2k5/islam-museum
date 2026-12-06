@@ -38,3 +38,14 @@ born: { edtf: "896~", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "956", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Mas'udi' / Ch. Pellat; d. 345 AH)" }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/muruj-al-dhahab], confidence: low }
+  - { type: authored, target: work/akhbar-al-zaman, note: "author of the work Akhbar al-Zaman; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-istibsar, note: "author of the work al-Istibsar; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-kitab-al-awsat, note: "author of the work al-Kitab al-Awsat; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-mabadi-wa-al-tarakib, note: "author of the work al-Mabadi' wal-Tarakib; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-maqalat-fi-usul-al-diyanat, note: "author of the work al-Maqalat fi Usul al-Diyanat; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-safwa, note: "author of the work al-Safwa; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-tanbih-wal-ishraf, note: "author of the work Kitab al-Tanbih wa-al-Ishraf; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-zulaf, note: "author of the work al-Zulaf; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/kitab-al-ibana, note: "author of the work Kitab al-Ibana; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/kitab-al-ruus-al-saba, note: "author of the work al-Ru'us al-Sab'a fi al-Ihata bi-Siyasat al-'Alam wa-Asrarih; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/muruj-al-dhahab, note: "author of the work Muruj al-Dhahab wa-Ma'adin al-Jawhar; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }

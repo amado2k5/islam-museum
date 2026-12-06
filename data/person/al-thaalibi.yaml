@@ -33,6 +33,7 @@ relations:
   - { type: participated_in, target: event/thaalibi-return-nishapur-1020, role: "العائد", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/thaalibi-tatimmat-al-yatima-1029, role: "المؤلف", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/death-al-thaalibi-429, role: "المتوفَّى", sources: [source/wafayat-ayan, source/encyclopaedia-of-islam-2] }
+  - { type: authored, target: work/fiqh-al-lugha-wa-sirr-al-arabiyya, note: "author of the work Fiqh al-Lugha wa-Sirr al-Arabiyya; the work record's authors field names this record", sources: [source/dia-sealibi] }
 provenance:
   layer: own-research
   source: "وفيات الأعيان لابن خلكان — الجزء الثالث ⁦(ترجمة الثعالبي)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org; Encyclopaedia of Islam 2nd ed. vol. 10 (T-U), PDF pp. 450-452; shadharat-dhahab vol. 3 s.a. 429, printed pp. 246-247"

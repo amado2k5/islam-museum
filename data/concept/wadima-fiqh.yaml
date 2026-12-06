@@ -25,6 +25,8 @@ periods:
 - period/abbasid-early
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/khars-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الخُرْس» — ص 17478", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وَضِيمة»، ص 17478-17481 من المسح ⁦(صفحات المسح لا المطبوع)⁩"

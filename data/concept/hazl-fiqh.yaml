@@ -16,6 +16,8 @@ themes: [ethics-and-character, law-and-courts, dissent-heresy-freethought]
 periods: [period/abbasid-early]
 regions: [arabia]
 sensitivity: contested
+relations:
+  - { type: related_to, target: concept/laib-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «اللعب» — ص 16525", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
 provenance:
   layer: own-research

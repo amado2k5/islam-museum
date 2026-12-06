@@ -45,6 +45,7 @@ relations:
   - { type: child_of, target: person/muhammad-ilyas-kandhlawi, sources: [source/wikipedia-muhammad-yusuf-kandhlawi-en, source/wikipedia-muhammad-yusuf-kandhlawi-ur, source/wikipedia-muhammad-yusuf-kandhlawi-ar] }
   - { type: died_in, target: place/lahore, sources: [source/wikipedia-muhammad-yusuf-kandhlawi-en, source/wikipedia-muhammad-yusuf-kandhlawi-ur] }
   - { type: buried_in, target: place/delhi, sources: [source/wikipedia-muhammad-yusuf-kandhlawi-en, source/wikipedia-muhammad-yusuf-kandhlawi-ar] }
+  - { type: authored, target: work/hayat-al-sahaba, note: "author of the work Hayat al-Sahaba; the work record's authors field names this record", sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
 external_ids: { wikidata: "Q6932805", viaf: "68775565" }
 sources: [source/wikipedia-muhammad-yusuf-kandhlawi-en, source/wikipedia-muhammad-yusuf-kandhlawi-ur, source/wikipedia-muhammad-yusuf-kandhlawi-ar, source/wikidata-muhammad-yusuf-kandhlawi, source/wikidata]
 provenance:

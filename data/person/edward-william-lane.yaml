@@ -14,6 +14,8 @@ summary:
 wings: [people]
 born: { edtf: "1801-09-17", calendar: gregorian, precision: day, note: "Wikidata Q981894 (P569, a statement with references), item revision 2563767963, read on 20 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1876-08-10", calendar: gregorian, precision: day, note: "Wikidata Q981894 (P570, a statement with references), item revision 2563767963, read on 20 November 2026.", sources: [source/wikidata] }
+relations:
+  - { type: authored, target: work/lane-arabic-english-lexicon, note: "author of the work An Arabic-English Lexicon (Lane); the work record's authors field names this record", sources: [source/wikidata, source/digitalorientalist-lane-2014, source/archive-org-lane-digitized-text] }
 sources: [source/wikidata]
 external_ids: { wikidata: Q981894 }
 provenance:

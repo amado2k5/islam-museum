@@ -56,6 +56,7 @@ relations:
   - { type: died_in, target: place/nishapur, sources: [source/mawsuat-a3lam-ulama-adaba] }
   - { type: participated_in, target: event/khayyam-algebra-treatise, role: "المؤلف", sources: [source/mawsuat-a3lam-ulama-adaba] }
   - { type: participated_in, target: event/jalali-calendar-reform-467, role: "رئيس فريق التقويم", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: authored, target: work/khayyam-euclid-commentary, note: "author of the work Commentary on Difficulties in Euclid's Postulates — Khayyam; the work record's authors field names this record", sources: [source/vahabzadeh-khayyam-mathematician, source/sep-umar-khayyam, source/tdv-omer-hayyam-unat] }
 story_roles:
   - { role: scientist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 inventions:

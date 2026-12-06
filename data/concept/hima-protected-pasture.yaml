@@ -14,6 +14,10 @@ wings: [ideas]
 themes: [law-and-courts]
 periods: [period/abbasid-early]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/ihya-al-mawat, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «إحياء الموات» — ص 7284", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/iqta, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الإقطاع» — ص 7284", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/irsad-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الإرصاد» — ص 7284", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «حمى»، ص 7283-7288 من المسح"

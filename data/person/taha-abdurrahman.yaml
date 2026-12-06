@@ -27,6 +27,9 @@ faith:
     basis: unknown
     note: "public figure within the Muslim world; no sourced renunciation. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-taha-abdurrahman]
+relations:
+  - { type: authored, target: work/ruh-al-hadatha, note: "author of the work Ruh al-Hadatha (The Spirit of Modernity); the work record's authors field names this record", sources: [source/wikipedia-ruh-al-hadatha-ar, source/archive-org-ruh-al-hadatha-scan] }
+  - { type: authored, target: work/sual-al-akhlaq, note: "author of the work Su'al al-Akhlaq (The Question of Ethics); the work record's authors field names this record", sources: [source/wikipedia-sual-al-akhlaq-ar, source/archive-org-sual-al-akhlaq-2000] }
 sources: [source/wikipedia-taha-abdurrahman]
 provenance:
   layer: own-research

@@ -37,3 +37,4 @@ status:
 relations:
   - { type: lived_in, target: place/sanaa, note: "Place association from the person's nisba/name ⁦(الصنعاني)⁩; denotes association, not proven residence.", sources: [source/siyar-alam-nubala-abyari, source/taqrib-al-tahdhib, source/thiqat-ibn-hibban], confidence: low }
   - { type: born_in, target: place/sanaa, sources: [source/tdv-abdurrezzak-es-sanani] }
+  - { type: authored, target: work/al-musannaf-abd-al-razzaq, note: "author of the work al-Musannaf — Abd al-Razzaq al-San'ani; the work record's authors field names this record", sources: [source/musannaf-abd-al-razzaq] }

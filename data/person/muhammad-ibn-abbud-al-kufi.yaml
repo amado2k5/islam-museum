@@ -16,6 +16,8 @@ summary:
   tr: "Necef tarihçisi Muhammed bin Ebûd el-Kufi (ö. 1352 Hicri), 'Nuzhat al-Ghari fi Tarikh al-Najaf' adlı kitabın yazarı; onun kopyası hasat rafında silinmiştir."
   id: "Sejarawan Najaf, Muhammad ibn Aboud al-Kufi (wafat 1352 H), penulis 'Nuzhat al-Ghari fi Tarikh al-Najaf'; salinannya dihapus di rak panen."
 wings: [people]
+relations:
+  - { type: authored, target: work/nuzhat-al-ghari, note: "author of the work Nuzhat al-Ghari fi Tarikh al-Najaf; the work record's authors field names this record", sources: [source/nuzhat-ghari-najaf] }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Flash High)" }
 provenance:
   layer: own-research

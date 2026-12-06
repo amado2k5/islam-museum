@@ -52,6 +52,7 @@ relations:
   - {type: authored, target: work/al-sunnah-ibn-hanbal, sources: [source/sunna-abdullah-ahmad-hamdan-1441], note: 'Stated in the summary of work/al-sunnah-ibn-hanbal: "by Abu Abd al-Rahman Abd Allah, son of Imam Ahmad ibn Hanbal"'}
   - { type: born_in, target: place/baghdad, sources: [source/tdv-abdullah-b-ahmed-b-hanbel] }
   - { type: died_in, target: place/baghdad, sources: [source/tdv-abdullah-b-ahmed-b-hanbel] }
+  - { type: authored, target: work/kitab-al-sunnah-abdullah-ibn-ahmad, note: "author of the work Kitab al-Sunna — Abdullah ibn Ahmad; the work record's authors field names this record", sources: [source/kitab-al-sunnah-abdullah-ibn-ahmad] }
 sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/al-aalam, source/wikidata, source/openiti-corpus, source/tdv-abdullah-b-ahmed-b-hanbel]
 external_ids:
   wikidata: Q12223448

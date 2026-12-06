@@ -23,6 +23,7 @@ regions: [persia-central-asia]
 relations:
   - { type: lived_in, target: place/isfahan, note: "From text: from Isfahan", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/muntazam-ibn-al-jawzi, source/encyclopaedia-of-islam-2, source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988], confidence: low }
   - { type: authored, target: work/marifat-al-sahaba-abi-nuaym, sources: [source/kashf-zunun-furqan] }
+  - { type: authored, target: work/dalail-al-nubuwwa-abu-nuaym, note: "author of the work Dalail al-Nubuwwa — Abu Nu'aym al-Isbahani; the work record's authors field names this record", sources: [source/dalail-al-nubuwwa-abu-nuaym] }
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q2822174", viaf: "100164597", openiti: "0430AbuNucaymIsbahani" }

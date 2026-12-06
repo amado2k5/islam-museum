@@ -25,6 +25,7 @@ faith:
 relations:
   - { type: died_in, target: place/mecca, sources: [source/shadharat-dhahab] }
   - { type: buried_in, target: place/mecca, sources: [source/shadharat-dhahab] }
+  - { type: authored, target: work/irshad-al-sari, note: "author of the work Irshad al-Sari — al-Qastallani; the work record's authors field names this record", sources: [source/irshad-sari-bulaq-1304] }
 sources: [source/shadharat-dhahab, source/wafayat-ayan]
 status:
   review: published

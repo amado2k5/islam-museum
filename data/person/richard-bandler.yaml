@@ -28,6 +28,9 @@ summary:
   id: "Rekan pencipta neuro-linguistic programming di Universitas California, Santa Cruz, pada 1970-an; ia bekerja dengan ahli linguistik John Grinder memodelkan Fritz Perls, Virginia Satir, dan Milton Erickson, menulis bersama teks-teks dasar, lalu mengajar secara internasional melalui Society of NLP."
 roles: [coach, writer, influencer]
 regions: [americas-oceania]
+relations:
+  - { type: authored, target: work/frogs-into-princes, note: "author of the work Frogs into Princes; the work record's authors field names this record", sources: [source/wikipedia-frogs-into-princes] }
+  - { type: authored, target: work/the-structure-of-magic, note: "author of the work The Structure of Magic I; the work record's authors field names this record", sources: [source/wikipedia-the-structure-of-magic] }
 sources: [source/wikipedia-richard-bandler-en, source/wikipedia-nlp-en, source/goodtherapy-richard-bandler]
 provenance:
   layer: own-research

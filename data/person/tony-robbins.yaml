@@ -24,6 +24,9 @@ summary:
   fr: "Conférencier motivationnel, auteur et entrepreneur du coaching de vie qui s'est formé directement à la PNL auprès du cofondateur John Grinder ; il a transformé ses techniques en grands événements de stade sous la marque Neuro-Associative Conditioning, et des best-sellers comme Unlimited Power et Awaken the Giant Within, parus en arabe, ont fait de lui l'un des auteurs d'auto-développement les plus lus du monde arabe."
   tr: "John Grinder ile doğrudan NLP eğitimi alan motivasyonel konuşmacı, yazar ve yaşam koçluğu girişimcisi; teknikleri Neuro-Associative Conditioning markasıyla dev stadyum etkinliklerine dönüştürdü ve Arapçaya çevrilen Unlimited Power ile Awaken the Giant Within gibi çok satanlar onu Arap dünyasında en çok okunan kişisel gelişim yazarlarından biri yaptı."
   id: "Pembicara motivasi, penulis dan pengusaha life coaching yang belajar NLP langsung dari salah satu pendiri John Grinder; ia mengubah teknik-tekniknya menjadi acara stadion besar bermerek Neuro-Associative Conditioning, dan buku terlaris seperti Unlimited Power serta Awaken the Giant Within yang diterbitkan dalam bahasa Arab menjadikannya salah satu penulis pengembangan diri paling banyak dibaca di dunia Arab."
+relations:
+  - { type: authored, target: work/awaken-the-giant-within, note: "author of the work Awaken the Giant Within; the work record's authors field names this record", sources: [source/wikipedia-awaken-the-giant-within] }
+  - { type: authored, target: work/unlimited-power, note: "author of the work Unlimited Power; the work record's authors field names this record", sources: [source/wikipedia-unlimited-power] }
 sources: [source/wikipedia-tony-robbins, source/tony-robbins-com, source/wikipedia-awaken-giant-arabic]
 provenance:
   layer: own-research

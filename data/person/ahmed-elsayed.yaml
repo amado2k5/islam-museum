@@ -29,6 +29,8 @@ relations:
   - { type: born_in, target: place/yanbu, note: "From text: born in Yanbu", sources: [source/wikipedia-ahmed-elsayed-ar, source/wikidata-ahmed-elsayed] }
   - { type: born_in, target: place/yanbu, sources: [source/wikipedia-ahmed-elsayed-ar, source/wikidata-ahmed-elsayed] }
   - { type: lived_in, target: place/medina, sources: [source/wikipedia-ahmed-elsayed-ar] }
+  - { type: authored, target: work/ahmed-el-sayed-seerah-2026, note: "author of the work The Biography of the Messenger of God by Ahmed Elsayed, 2026 series; the work record's authors field names this record", sources: [source/podcast-ahmed-el-sayed] }
+  - { type: authored, target: work/ahmed-el-sayed-seerah-lilmuslihin, note: "author of the work The Prophetic Biography for Reformers by Ahmed Elsayed; the work record's authors field names this record", sources: [source/podcast-ahmed-el-sayed] }
 faith:
   - value: unknown
     basis: unknown

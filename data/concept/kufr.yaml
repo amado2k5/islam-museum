@@ -24,6 +24,9 @@ themes:
 - family-marriage-kinship
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/ridda-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الردة» — ص 13386", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/ilhad, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الإلحاد» — ص 13386", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كفر»، ص 13385-13400 من المسح"

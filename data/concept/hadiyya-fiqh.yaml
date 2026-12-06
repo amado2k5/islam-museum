@@ -15,6 +15,9 @@ wings: [ideas]
 themes: [ethics-and-character, law-and-courts, family-marriage-kinship]
 periods: [period/abbasid-early]
 regions: [arabia]
+relations:
+  - { type: related_to, target: concept/al-wasiyya, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الوصية» — ص 16905", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/waqf, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الوقف» — ص 16905", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/assabile-abd-al-rahman-mansour]
 provenance:
   layer: own-research

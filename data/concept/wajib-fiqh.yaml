@@ -14,6 +14,9 @@ wings: [ideas]
 themes: [worship-and-the-pillars, law-and-courts, ethics-and-character]
 periods: [period/abbasid-early]
 regions: [arabia]
+relations:
+  - { type: related_to, target: concept/fard, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الفرض» — ص 16981", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/makruh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «المكروه» — ص 16982", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/mustasfa]
 provenance:
   layer: own-research
