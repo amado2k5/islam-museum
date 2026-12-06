@@ -533,6 +533,7 @@ open a new block on top with the new version and today's date.
 ### Data
 - 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Urdu (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 100 works now carry a `wrote_in` edge to the language record named in their own `language` field (Arabic, Ottoman Turkish, Persian, English and others), each written once with the work's cited source, so a reader can move from a book to the language it was composed in. Coverage regenerated.
 - 138 pages in English (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in English (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
