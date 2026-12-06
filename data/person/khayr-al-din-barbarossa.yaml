@@ -18,6 +18,8 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [maghreb, anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/conquest-of-tunis-1535, note: "the event record's sides field lists this participant (event/conquest-of-tunis-1535)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/conquest-of-tunis-1534, note: "the event record's sides field lists this participant (event/conquest-of-tunis-1534)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: sibling_of, target: person/uruj-barbarossa, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruler_of, target: place/algiers, sources: [source/dawlat-uthmaniyya-salabi] }
 external_ids: { wikidata: "Q200582", nomisma: "barbarossa", viaf: "3264597" }

@@ -39,6 +39,7 @@ faith:
 labelled:
   - { label: { en: "Amin al-Umma (the trustworthy man of this community)", ar: "أمين الأمة" }, by: "a saying attributed to the Prophet in the tradition", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/conquest-of-jerusalem, note: "the event record's sides field lists this participant (event/conquest-of-jerusalem)", sources: [source/tabari-tarikh-abu-al-fadl, source/futuh-al-sham-ilmiyya-1997-v1, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/conquest-of-hims, note: "the event record's sides field names this commander (event/conquest-of-hims)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-damascus, note: "the event record's sides field names this commander (event/conquest-of-damascus)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-busra, note: "the event record's sides field lists this participant (event/conquest-of-busra)", sources: [source/futuh-buldan-maarif-1407] }

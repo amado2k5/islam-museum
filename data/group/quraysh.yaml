@@ -23,6 +23,14 @@ story_roles:
 labelled:
   - { label: { en: "Quraysh — 'the tribe' par excellence in the sources", ar: "قريش" }, by: "the Islamic sources", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/expedition-of-dhu-al-ushayra, note: "the event record's sides field lists this participant (event/expedition-of-dhu-al-ushayra)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira, source/sallabi-ali-vol1] }
+  - { type: participated_in, target: event/expedition-of-buwat, note: "the event record's sides field lists this participant (event/expedition-of-buwat)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira] }
+  - { type: participated_in, target: event/expedition-of-buhran, note: "the event record's sides field lists this participant (event/expedition-of-buhran)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
+  - { type: participated_in, target: event/expedition-of-badr-al-mawida, note: "the event record's sides field lists this participant (event/expedition-of-badr-al-mawida)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
+  - { type: participated_in, target: event/expedition-of-al-sawiq, note: "the event record's sides field lists this participant (event/expedition-of-al-sawiq)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
+  - { type: participated_in, target: event/expedition-of-al-qarada, note: "the event record's sides field lists this participant (event/expedition-of-al-qarada)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
+  - { type: participated_in, target: event/expedition-of-al-kharrar, note: "the event record's sides field lists this participant (event/expedition-of-al-kharrar)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira] }
+  - { type: participated_in, target: event/demolition-of-al-uzza-and-idols, note: "the event record's sides field lists this participant (event/demolition-of-al-uzza-and-idols)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/battle-of-the-trench, note: "the event record's sides field lists this participant (event/battle-of-the-trench)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/assabile-abu-ishaq-alheweny, source/sira-nabawiyya-sallabi, source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/mecca }
   - { type: fought, target: group/early-muslims, start: { edtf: "0624" }, end: { edtf: "0628" }, sources: [source/watt-1956-medina] }

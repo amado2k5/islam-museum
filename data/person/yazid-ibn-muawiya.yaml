@@ -15,6 +15,7 @@ periods: [period/umayyad]
 born: { edtf: "646", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Agrees with Wikidata Q217442 (P569, a statement without a reference), item revision 2553823569, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "683", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Agrees with Wikidata Q217442 (P570, a statement without a reference), item revision 2553823569, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/conquest-of-rhodes, note: "the event record's sides field names this commander (event/conquest-of-rhodes)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/muawiya-ibn-abi-sufyan, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: child_of, target: person/muawiya-ibn-abi-sufyan, sources: [source/futuh-buldan-maarif-1407] }

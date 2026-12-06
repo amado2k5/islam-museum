@@ -40,6 +40,8 @@ occupations:
     note: "merge-map link from role 'general', Job Browser linking wave 22"
     sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/sahih-al-bukhari, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-muslim, source/ibn-hajar-isaba, source/assabile-omar-abdelkafy, source/assabile-abu-ishaq-alheweny, source/assabile-mosaad-anwar, source/encyclopaedia-of-islam-2]
 relations:
+  - { type: participated_in, target: event/expedition-of-al-kharrar, note: "the event record's sides field names this commander (event/expedition-of-al-kharrar)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira] }
+  - { type: participated_in, target: event/conquest-of-madain, note: "the event record's sides field names this commander (event/conquest-of-madain)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/conquest-of-hulwan, note: "the event record's sides field names this commander (event/conquest-of-hulwan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: born_in, target: place/mecca, sources: [source/tdv-sad-b-ebu-vakkas] }
   - { type: died_in, target: place/medina }

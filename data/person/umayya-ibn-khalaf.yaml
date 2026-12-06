@@ -28,6 +28,7 @@ story_roles:
 faith:
   - { value: arabian-polytheism, basis: documented, note: "Of the Meccan elite and its traditional cult.", sources: [source/watt-1953-mecca] }
 relations:
+  - { type: participated_in, target: event/expedition-of-buwat, note: "the event record's sides field names this commander (event/expedition-of-buwat)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira] }
   - {type: lived_in, target: place/mecca, sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume]}
   - { type: born_in, target: place/mecca }
   - { type: died_in, target: place/badr }

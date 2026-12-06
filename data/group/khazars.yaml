@@ -13,6 +13,7 @@ summary:
 wings: []
 periods: [period/umayyad]
 relations:
+  - { type: participated_in, target: event/conquest-of-qaliqala, note: "the event record's sides field lists this participant (event/conquest-of-qaliqala)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/death-of-al-jarrah, role: "الجيش الجائش عابر الرس", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/marwan-caucasus-expedition, role: "خاقانهم المُظهر للإسلام الموادَع على مملكته", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/maslama-khazar-campaign, role: "المحاصَرون في قلعة الباب", sources: [source/futuh-buldan-maarif-1407] }

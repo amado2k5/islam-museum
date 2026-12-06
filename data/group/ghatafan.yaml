@@ -17,6 +17,8 @@ themes: [family-marriage-kinship, wars-and-campaigns]
 periods: [period/pre-islamic-arabia, period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: participated_in, target: event/expedition-of-dhat-al-riqa, note: "the event record's sides field lists this participant (event/expedition-of-dhat-al-riqa)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/zad-al-maad] }
+  - { type: participated_in, target: event/expedition-of-al-kudr, note: "the event record's sides field lists this participant (event/expedition-of-al-kudr)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
   - { type: part_of, target: group/mudar-ibn-nizar, note: "من قيس عيلان بن مضر.", sources: [source/mubarakpuri-raheeq, source/muhadarat-tarikh-al-umam-al-islamiyya] }
 provenance:
   layer: own-research

@@ -49,6 +49,8 @@ occupations:
     note: "The Prophet's envoy to Jayfar and Abd, the two rulers of Uman."
     sources: [source/tdv-elci]
 relations:
+  - { type: participated_in, target: event/conquest-of-tripoli-libya, note: "the event record's sides field names this commander (event/conquest-of-tripoli-libya)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-jerusalem, note: "the event record's sides field lists this participant (event/conquest-of-jerusalem)", sources: [source/tabari-tarikh-abu-al-fadl, source/futuh-al-sham-ilmiyya-1997-v1, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/conquest-of-damascus, note: "the event record's sides field lists this participant (event/conquest-of-damascus)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-alexandria, note: "the event record's sides field names this commander (event/conquest-of-alexandria)", sources: [source/futuh-buldan-maarif-1407, source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/conquest-of-al-fayyum, note: "the event record's sides field names this commander (event/conquest-of-al-fayyum)", sources: [source/futuh-misr-amir-1999] }

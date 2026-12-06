@@ -38,6 +38,7 @@ regions:
 - levant-iraq
 died: { edtf: "645~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Usd al-Ghaba; Siyar A'lam al-Nubala" }
 relations:
+- { type: participated_in, target: event/conquest-of-ras-al-ayn, note: "the event record's sides field names this commander (event/conquest-of-ras-al-ayn)", sources: [source/futuh-buldan-maarif-1407] }
 - type: participated_in
   target: event/battle-of-yarmuk
   note: الصائفة الأولى في سياق أخبار جبلة بعد اليرموك

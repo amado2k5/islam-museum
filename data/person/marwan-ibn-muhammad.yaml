@@ -20,6 +20,7 @@ gender: male
 roles: [caliph]
 died: { edtf: "750", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Agrees with Wikidata Q128371 (P570, a statement without a reference), item revision 2567713438, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/dahhak-takes-kufa-127, note: "the event record's sides field names this commander (event/dahhak-takes-kufa-127)", sources: [source/tabari-khayyat-part2] }
   - { type: participated_in, target: event/battle-of-jurjan-748, note: "the event record's sides field lists this participant (event/battle-of-jurjan-748)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/ibrahim-ibn-al-walid, sources: [source/tarikh-khulafa-minhaj-1434] }

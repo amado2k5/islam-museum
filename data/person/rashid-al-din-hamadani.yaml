@@ -57,6 +57,7 @@ occupations:
     note: "merge-map link from role 'physician', Job Browser linking wave"
     sources: [source/wikipedia-rashid-al-din-hamadani-en, source/wikipedia-rashid-al-din-hamadani-ar, source/wikipedia-rashid-al-din-hamadani-ur, source/wikidata-rashid-al-din-hamadani, source/biblissima, source/wikidata]
 relations:
+  - { type: participated_in, target: event/execution-of-taj-al-din-naqib-700, note: "the event record's sides field lists this participant (event/execution-of-taj-al-din-naqib-700)", sources: [source/jami-al-tawarikh-khashshab-1960] }
   - { type: born_in, target: place/hamadan, sources: [source/wikipedia-rashid-al-din-hamadani-ar, source/wikipedia-rashid-al-din-hamadani-ur] }
 
 faith:

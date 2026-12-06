@@ -73,6 +73,7 @@ faith:
   sources:
   - source/ibn-hisham-saqqa
 relations:
+- { type: participated_in, target: event/expedition-of-banu-al-nadir, note: "the event record's sides field names this commander (event/expedition-of-banu-al-nadir)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1] }
 - type: lived_in
   target: place/medina
   end:

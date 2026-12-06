@@ -15,5 +15,8 @@ wings: []
 periods: [period/prophetic-era]
 regions: [arabia]
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 4, 11", generated_by: "Claude Sonnet 5.5", run: "ibn-hisham-batch-5c-i" }
+relations:
+  - { type: participated_in, target: event/expedition-of-dhat-al-salasil, note: "the event record's sides field lists this participant (event/expedition-of-dhat-al-salasil)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/zad-al-maad, source/ibn-hisham-saqqa] }
+  - { type: participated_in, target: event/expedition-of-banu-al-mustaliq, note: "the event record's sides field lists this participant (event/expedition-of-banu-al-mustaliq)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad, source/sahih-al-bukhari] }
 sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq]
 status: { review: draft, completeness: 1, generated_by: "Claude Sonnet 5.5; mined from Ibn Hisham juz' 4 pp. 3-11" }

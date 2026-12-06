@@ -47,6 +47,8 @@ faith:
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
 died: { edtf: "0650~", hijri: "0030~", calendar: julian, precision: year, status: debated, derived: true, note: "Died before Uthman per one report; another has him live into Ali's time (al-Isaba p. 696); CE year approximated to 30 AH", sources: [source/ibn-hajar-isaba] }
 relations:
+- { type: participated_in, target: event/expedition-of-al-qarada, note: "the event record's sides field names this commander (event/expedition-of-al-qarada)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }
+- { type: participated_in, target: event/conquest-of-mecca, note: "the event record's sides field names this commander (event/conquest-of-mecca)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/zad-al-maad, source/ibn-hisham-saqqa, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/sira-nabawiyya-sallabi, source/encyclopaedia-of-islam-2] }
 - type: member_of
   target: group/quraysh
   sources:
