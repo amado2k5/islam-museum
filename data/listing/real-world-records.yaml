@@ -24,6 +24,12 @@ footprint:
   wikidata: "Q325866"
 external_ids: { wikidata: "Q325866", official: "https://realworldrecords.com" }
 sources: [source/wikipedia-real-world-records-en, source/wikidata-real-world-records, source/wikipedia-dust-to-gold-nusrat-en]
+relations:
+  - { type: publishes, target: work/dust-to-gold-nusrat, note: "publisher field of the work record", sources: [source/wikipedia-dust-to-gold-nusrat-en, source/wikidata-dust-to-gold-nusrat] }
+  - { type: publishes, target: work/mustt-mustt-nusrat, note: "publisher field of the work record", sources: [source/wikipedia-mustt-mustt-en, source/wikidata-mustt-mustt] }
+  - { type: publishes, target: work/night-song-nusrat, note: "publisher field of the work record", sources: [source/wikipedia-night-song-nusrat-en, source/wikidata-night-song-nusrat] }
+  - { type: publishes, target: work/star-rise-nusrat, note: "publisher field of the work record", sources: [source/wikipedia-star-rise-en, source/wikidata-star-rise] }
+
 provenance:
   layer: own-research
   source: "English Wikipedia 'Real World Records' (revision 1381597576 of 23 October 2026, citing Music & Media, Billboard, All About Jazz and the label) and Wikidata Q325866 (revision 2534544116), read in Chrome on the founder's Mac on 7 November 2026. `made` is false with basis unverified: the label is in the museum as the publisher of Muslim artists' works, and no source read speaks of its founders' faith, which is never inferred"

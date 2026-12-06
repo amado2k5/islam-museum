@@ -25,6 +25,18 @@ footprint:
   wikidata: "Q4120526"
 external_ids: { wikidata: "Q4120526", official: "https://www.awakening.org" }
 sources: [source/wikipedia-awakening-music-en, source/wikipedia-awakening-music-ar, source/wikidata-awakening-music, source/guardian-awakening-islamic-singers-2012, source/official-website]
+relations:
+  - { type: publishes, target: work/al-muallim-sami-yusuf, note: "publisher field of the work record", sources: [source/wikidata-al-muallim, source/guardian-awakening-islamic-singers-2012] }
+  - { type: publishes, target: work/dunya-nazeel-azami, note: "publisher field of the work record", sources: [source/wikipedia-dunya-nazeel-azami-en, source/wikidata-dunya-nazeel-azami] }
+  - { type: publishes, target: work/forgive-me-maher-zain, note: "publisher field of the work record", sources: [source/wikipedia-forgive-me-maher-zain-en, source/wikipedia-forgive-me-maher-zain-ar] }
+  - { type: publishes, target: work/i-believe-irfan-makki, note: "publisher field of the work record", sources: [source/wikipedia-i-believe-irfan-makki-en, source/wikidata-i-believe-irfan-makki] }
+  - { type: publishes, target: work/insan-hamza-namira, note: "publisher field of the work record", sources: [source/wikipedia-insan-hamza-namira-ar, source/wikidata-insan-hamza-namira] }
+  - { type: publishes, target: work/my-ummah-sami-yusuf, note: "publisher field of the work record", sources: [source/wikipedia-my-ummah-en, source/wikipedia-my-ummah-ar] }
+  - { type: publishes, target: work/one-maher-zain, note: "publisher field of the work record", sources: [source/wikipedia-one-maher-zain-en, source/wikipedia-one-maher-zain-ar] }
+  - { type: publishes, target: work/something-about-life-hamza-robertson, note: "publisher field of the work record", sources: [source/wikipedia-something-about-life-en, source/wikidata-something-about-life] }
+  - { type: publishes, target: work/thank-you-allah-maher-zain, note: "publisher field of the work record", sources: [source/wikipedia-thank-you-allah-en, source/wikipedia-thank-you-allah-ar] }
+  - { type: publishes, target: work/without-you-sami-yusuf, note: "publisher field of the work record", sources: [source/wikipedia-without-you-sami-yusuf-en, source/wikipedia-without-you-sami-yusuf-ar] }
+
 provenance:
   layer: own-research
   source: "Rewritten in place from the culture lane's draft of 16 October 2026 (kind media, official website only): English Wikipedia 'Awakening Music' (revision 1381779306 of 24 October 2026, citing The Guardian, HuffPost and Jonas Otterberg, The Awakening of Islamic Pop Music, 2021), Arabic Wikipedia «تسجيلات أوايكننغ» (revision 76076125 of 3 August 2026) and Wikidata Q4120526 (revision 2395121286), read in Chrome on the founder's Mac on 6 November 2026. plus Omar Shahid's Guardian report of 13 April 2012, read in full, for the label's own account of its aim (faith-inspired music for a Muslim audience, in the co-founder's words), which is the basis of `made`"
