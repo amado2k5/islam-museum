@@ -11,11 +11,15 @@ import { scan } from "./check-static";
 const FIXTURE = { onlyExtra: true } as const;
 beforeEach(() => new Promise<void>((resolve) => setTimeout(resolve, 0)));
 
+// The whole-repository validation grows with the graph: on the CI runner it took 294 s on 5 December 2026 against the
+// global limit of 300 s and then passed it (founder, 5 December 2026: allow more time). It still has to find zero errors.
+const WHOLE_REPOSITORY_TIMEOUT = 1_800_000;
+
 describe("validate", () => {
   it("the repository content has no errors", () => {
     const { issues } = validateAll();
     expect(issues.filter((i) => i.level === "error")).toEqual([]);
-  });
+  }, WHOLE_REPOSITORY_TIMEOUT);
   it("rejects malformed Hijri dates", () => {
     expect(hijriProblem("0428-09")).toBeNull();
     expect(hijriProblem("0370~")).toBeNull();
