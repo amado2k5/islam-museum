@@ -525,6 +525,8 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - 16 new thin records from al-Zirikli, al-A'lam, every sentence cited to its page; duplicate records the miner drafted (al-Farqi, Fez) were merged into the richer record as aliases and their prose appended.
+- 355 pages in Indonesian (group, listing, object, polity, question, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Indonesian (concept, event, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
 - 150 more participated_in edges from the events' own sides field, written once on each participant or commander with the event's cited sources; no new fact.
