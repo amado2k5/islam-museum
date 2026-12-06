@@ -28,3 +28,5 @@ provenance:
   run: ocr-harvest-2026-11-04
 sources: [source/khutab-al-ghazali-dar-al-itisam-vol1]
 status: { review: published, completeness: 3, generated_by: "Claude Code (OCR-harvest worker K)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/khutab-al-ghazali-dar-al-itisam-vol1] }

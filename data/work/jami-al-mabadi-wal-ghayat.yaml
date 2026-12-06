@@ -22,3 +22,5 @@ provenance:
   model: claude-opus-5-5
   run: ocr-harvest-2026-11-04
 status: { review: published, completeness: 2 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/bibalex-azhar-astronomy-manuscripts-2006] }

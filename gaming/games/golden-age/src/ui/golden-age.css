@@ -83,6 +83,8 @@ button.linklike:hover { background: none; color: var(--accent); }
 .stock.tone-bad { border-color: var(--bad); background: rgba(255, 138, 117, 0.12); }
 .stock.tone-bad .icon { color: var(--bad); }
 .menu { display: flex; gap: 6px; align-items: center; }
+.menu .walkthrough { color: var(--accent); font-size: 0.85rem; display: inline-flex; align-items: center; min-height: 40px; padding: 0 8px; text-decoration: none; white-space: nowrap; }
+.menu .walkthrough:hover, .menu .walkthrough:focus-visible { text-decoration: underline; }
 .menu button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
 
 /* ---- Side panel ---- */

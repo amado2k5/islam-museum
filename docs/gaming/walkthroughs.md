@@ -34,6 +34,8 @@ Nothing is deployed by an agent: both the games and the website go live at the f
 | Game | English | Arabic |
 |---|---|---|
 | Hudhud | `_-NxBchrjfA` (30 November 2026; was `IlKEojtJHnQ`) | `Yi7-P6x9CXI` (30 November 2026; was `x96seYo6TAQ`) |
+| Granada | `xb5dkDu7470` (3 December 2026, the short film; was `22BQfNurrSk`, the first) | — |
+| The Golden Age | `AQ_BdvEnzvU` (3 December 2026) | — |
 | The Thread of Time | `mz6xCBB_Fqs` | — |
 | The Lantern | `_UtvhuDqDDs` | — |
 | Five Questions | `H5s2vZn5NHM` | — |

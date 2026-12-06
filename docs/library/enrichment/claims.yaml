@@ -1386,3 +1386,75 @@ claims:
     date: "2026-12-06"
     prs: [9771]
     note: "Arabic pages from Encyclopaedia Britannica place articles fetched via Playwright; new source records source/britannica-<slug> created per article"
+  - id: c-20261206-deepseek-person-15
+    gap: prose.missing.ar
+    class: person
+    slugs: [umar-ibn-ibrahim-abu-al-adhan, muhammad-abd-al-khaliq-udayma, al-hadira, asim-ibn-wahb-ibn-al-barajim, jundala-bint-al-harith, hamza-ibn-bay-al-hanafi, hanzala-ibn-malik, safa-khulusi, al-qattal-al-kilabi, abu-sadaqa-miskin-ibn-sadaqa, abdallah-ibn-al-saqr-al-sakari, amr-ibn-uds, khalf-ibn-rabia, mutiy-ibn-iyas-al-kinani, al-harith-ibn-wala-al-jarmi]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: 2026-12-06
+    note: "Arabic pages written from each record's own cited sources; run prose-enrich-2026-12-06-person-15"
+  - id: c-20261205-deepseek-work-fatwa-iifa-113-children-elderl
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-113-children-elderly-rights]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"
+  - id: c-20261205-deepseek-work-fatwa-iifa-170-timesharing
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-170-timesharing]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"
+  - id: c-20261205-deepseek-work-fatwa-iifa-177-sharia-supervis
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-177-sharia-supervision]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"
+  - id: c-20261205-deepseek-work-fatwa-iifa-225-halal-smiic-que
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-225-halal-smiic-queries]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"
+  - id: c-20261205-deepseek-work-fatwa-iifa-226-predominance-su
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-226-predominance-subordination-financial-transactions]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"
+  - id: c-20261205-deepseek-work-fatwa-iifa-231-inflation-curre
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-231-inflation-currency-value]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"
+  - id: c-20261205-deepseek-work-fatwa-iifa-s3-iiit-answers
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-s3-iiit-answers]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"
+  - id: c-20261205-deepseek-work-fatwa-iifa-s6-contracts-modern
+    gap: prose
+    class: work
+    slugs: [fatwa-iifa-s6-contracts-modern-communication]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-05"
+    note: "packet deepseek-work-75; Arabic page built from the dossier and the cited source"

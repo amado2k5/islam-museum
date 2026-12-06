@@ -25,3 +25,5 @@ provenance:
   run: "farghani-elements-p1-100"
 sources: [source/farghani-elements-astronomy]
 status: { review: draft, completeness: 2, generated_by: "Claude Code (claude-haiku-5-5)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/farghani-elements-astronomy] }

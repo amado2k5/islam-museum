@@ -1,0 +1,11 @@
+id: person/muhammad-ibn-mushkan
+class: person
+label: { ar: "محمد بن مُشْكَان" }
+summary:
+  ar: "محمد بن مُشْكَان، أبو عبد الله الأنطاكي، روى عن عبد الرحمن بن سعيد بن أيوب البلخي ومحمد بن غالب الأنطاكي، وروى عنه محمد بن حمدون بن خالد."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-7" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/abd-al-rahman-ibn-said-ibn-ayyub, note: "شاهد المصدر: حدث عن عبد الرحمن بن سَعِيد بن أيوب البَلْخِي — reader page 949", sources: [source/mutanif-khatib-shamela-1603] }
+  - { type: student_of, target: person/muhammad-ibn-ghalab, note: "شاهد المصدر: ومحمد بن غالب الأَنْطَاكِي — reader page 949", sources: [source/mutanif-khatib-shamela-1603] }

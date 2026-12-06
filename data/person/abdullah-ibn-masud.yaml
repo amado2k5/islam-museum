@@ -33,6 +33,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md)." }
 relations:
+  - { type: authored, target: work/khutbat-abdullah-ibn-masud-kufa, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: born_in, target: place/mecca }
   - { type: died_in, target: place/medina, sources: [source/tdv-abdullah-b-mesud] }
   - { type: member_of, target: group/early-muslims }

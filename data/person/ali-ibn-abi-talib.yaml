@@ -27,6 +27,7 @@ story_roles:
   - { role: companion, status: tradition, sources: [source/ibn-ishaq-guillaume] }
   - { role: ruler, toward: polity/rashidun-caliphate, start: { edtf: "0656", calendar: julian, precision: year }, end: { edtf: "0661", calendar: julian, precision: year }, status: historical, sources: [source/watt-1956-medina] }
 relations:
+  - { type: authored, target: work/khutbat-ali-al-kufa, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: participated_in, target: event/siege-of-banu-qurayza, note: "the event record's sides field names this commander (event/siege-of-banu-qurayza)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-sira, source/zad-al-maad, source/sallabi-ali-vol1] }
   - { type: participated_in, target: event/sariyya-of-ali-to-al-fals, note: "the event record's sides field names this commander (event/sariyya-of-ali-to-al-fals)", sources: [source/sallabi-ali-vol1] }
   - { type: participated_in, target: event/khirrit-ibn-rashid-revolt, note: "the event record's sides field names this commander (event/khirrit-ibn-rashid-revolt)", sources: [source/kamil-ibn-al-athir] }

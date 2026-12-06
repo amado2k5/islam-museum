@@ -1,0 +1,12 @@
+---
+id: passage/tirmidhi-api-198
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-06, source: content/ar/passage/tirmidhi-api-198.md}
+---
+## Pendahuluan Hadis
+Bagian ini adalah hadis ke-198 dalam [[work/jami-al-tirmidhi|Masjid Al-Tirmidhi]] Menurut penomoran repositori hadith-api. {cite:hadith-api-fawazahmed0 ara-tirmidhi 198} Buku ini terletak di 'Kitab Doa' sesuai dengan pembagian tempat simpanan, dan jumlahnya di bagian tersebut adalah 50. {cite:hadith-api-fawazahmed0 ara-tirmidhi 198}
+
+## Gelar Sarjana
+Derajat ulama, sebanyak yang dapat ditransfer dari mereka, sebagaimana diterbitkan oleh data repositori Hadith-API untuk setiap ulama atas nama mereka, yang merupakan keputusan penulisnya, bukan keputusan museum: Al-Albani: lemah; Zubair Ali Zai: lemah. {cite:hadith-api-fawazahmed0 ara-tirmidhi 198}

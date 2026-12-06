@@ -25,6 +25,7 @@ themes: [law-and-courts, development-of-law-theology-institutions]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kitab-al-umm-wafa-v8] }
   - { type: part_of, target: work/kitab-al-umm, sources: [source/kitab-al-umm-wafa-v8] }
   - { type: about, target: person/ali-ibn-abi-talib, sources: [source/kitab-al-umm-wafa-v8] }
   - { type: about, target: person/abdullah-ibn-masud, sources: [source/kitab-al-umm-wafa-v8] }

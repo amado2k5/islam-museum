@@ -25,6 +25,9 @@ periods:
 - period/abbasid-early
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/wilaya-ala-al-nafs, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الولاية على النفس» — ص 17900", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: part_of, target: concept/wilaya-fiqh, note: "من تعريف المادة في الموسوعة الفقهية الكويتية، مادة «الولاية» — ص 17901", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وكالة»، ص 17719-17728 من المسح ⁦(صفحات المسح لا المطبوع)⁩"

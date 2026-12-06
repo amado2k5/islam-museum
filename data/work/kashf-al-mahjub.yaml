@@ -20,6 +20,7 @@ regions: [south-asia]
 translations:
   - "Arabic, by Is'ad 'Abd al-Hadi Qandil (Cairo: Supreme Council for Culture, 2007); English, by R. A. Nicholson (London), as reported by Badi' Jum'a's introduction"
 relations:
+  - { type: wrote_in, target: language/persian, sources: [source/kashf-al-mahjub-qandil-2007-v1] }
   - { type: relies_on, target: work/kitab-al-luma-fi-al-tasawwuf, sources: [source/kashf-al-mahjub-qandil-2007-v1] }
   - { type: relies_on, target: work/al-risala-al-qushayriyya, sources: [source/kashf-al-mahjub-qandil-2007-v1] }
   - { type: relies_on, target: work/tabaqat-al-sufiyya-sulami, sources: [source/kashf-al-mahjub-qandil-2007-v1] }

@@ -23,6 +23,8 @@ themes:
 - trade-and-finance
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/rikaz-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الركاز» — ص 13513", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كنز»، ص 13513-13537 من المسح"

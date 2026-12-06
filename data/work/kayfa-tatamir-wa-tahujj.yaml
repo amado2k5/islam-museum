@@ -18,6 +18,7 @@ composed: { edtf: "1956-04", hijri: "1375-09", calendar: gregorian, precision: m
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Majma' al-Buhuth al-Islamiyya, year forty-nine, 1439 AH / 2018 CE, supervised by Muhyi al-Din Afifi Ahmad, secretary-general of the Academy, Cairo, 86 pp., 20 cm, legal deposit 2017/27767, ISBN 978-977-205-237-0; with maps and diagrams of the hajj stations"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018] }
   - { type: about, target: practice/hajj, sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018] }
   - { type: about, target: practice/umrah, sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018] }
   - { type: mentions, target: concept/ihram, sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018] }

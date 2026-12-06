@@ -16,7 +16,12 @@ describe("walkthrough", () => {
   });
   it("shows nothing for a game with no film", () => {
     expect(walkthrough("atlas", "en")).toBeNull();
-    expect(walkthrough("golden-age", "ar")).toBeNull();
+    expect(walkthrough("atlas", "ar")).toBeNull();
+  });
+  it("links the Golden Age's English film on every page, the Arabic page included, as it has no Arabic film", () => {
+    expect(walkthrough("golden-age", "en")!.url).toContain("AQ_BdvEnzvU");
+    expect(walkthrough("golden-age", "ar")!.url).toContain("AQ_BdvEnzvU");
+    expect(walkthrough("golden-age", "ar")!.label).toContain("⁦(بالإنجليزية)⁩");
   });
   it("links only to the museum's YouTube films", () => {
     for (const films of Object.values(WALKTHROUGHS)) for (const url of Object.values(films)) expect(url).toMatch(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/);

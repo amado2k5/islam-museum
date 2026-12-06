@@ -26,6 +26,7 @@ themes: [law-and-courts, development-of-law-theology-institutions]
 periods: [period/abbasid-early]
 regions: [arabia, egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kitab-al-umm-wafa-v8] }
   - { type: part_of, target: work/kitab-al-umm, sources: [source/kitab-al-umm-wafa-v8] }
   - { type: critic_of, target: person/malik-ibn-anas, sources: [source/kitab-al-umm-wafa-v8] }
   - { type: about, target: person/malik-ibn-anas, sources: [source/kitab-al-umm-wafa-v8] }

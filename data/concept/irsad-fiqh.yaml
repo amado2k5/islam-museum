@@ -21,6 +21,9 @@ wings: ['ideas']
 themes: ['law-and-courts']
 periods: ['period/prophetic-era']
 regions: [global]
+relations:
+  - { type: related_to, target: concept/waqf, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الوقف» — ص 2188", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/iqta, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الإقطاع» — ص 2189", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «إرصاد» ص 2188-2193 من المسح"

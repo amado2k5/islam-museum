@@ -19,6 +19,7 @@ themes: [literature]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: responded_to, target: work/zibriqan-second-boast, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/delegation-of-banu-tamim, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: group/banu-darim, sources: [source/ibn-hisham-saqqa] }

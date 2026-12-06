@@ -19,6 +19,7 @@ themes: [cities, sacred-space-and-pilgrimage]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/samhudi-wafa-al-wafa] }
   - { type: about, target: place/medina, sources: [source/samhudi-wafa-al-wafa] }
 sources: [source/samhudi-wafa-al-wafa]
 provenance:

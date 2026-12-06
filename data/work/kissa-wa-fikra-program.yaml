@@ -27,6 +27,7 @@ delivered: { by: person/tariq-al-suwaidan }
 language: language/arabic
 delivery_date_status: uploaded
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/salman-al-farisi, note: "ep01", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/malcolm-x, note: "ep02", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/al-mutanabbi, note: "ep04", sources: [source/assabile-tareq-al-suwaidan] }

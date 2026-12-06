@@ -40,6 +40,7 @@ perspectives:
     sources: [source/arabica-kitab-al-ayn]
 sources: [source/duha-islam, source/dia-kitabul-ayn, source/dia-halil-b-ahmed, source/arabica-kitab-al-ayn, source/wikipedia-kitab-al-ayn-en, source/shamela-kitab-al-ayn]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/duha-islam] }
   - { type: influenced, target: work/jamharat-al-lugha, sources: [source/dia-el-cemhere] }
   - { type: influenced, target: work/maqayis-al-lugha, sources: [source/dia-mucemu-mekayisil-luga] }
   - { type: influenced, target: work/al-muhkam-ibn-sida, sources: [source/dia-el-muhkem] }

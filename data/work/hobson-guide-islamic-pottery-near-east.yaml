@@ -15,6 +15,7 @@ themes: [arts-of-the-book, engineering-and-technology]
 regions: [global]
 language: language/english
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/hobson-guide-islamic-pottery-near-east-1932] }
   - { type: about, target: concept/iznik-pottery, sources: [source/hobson-guide-islamic-pottery-near-east-1932] }
   - { type: mentions, target: object/dome-of-the-rock-mosque-lamp-956, sources: [source/hobson-guide-islamic-pottery-near-east-1932] }
 sources: [source/hobson-guide-islamic-pottery-near-east-1932]

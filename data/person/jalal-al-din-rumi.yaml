@@ -48,6 +48,7 @@ regions:
 - persia-central-asia
 - anatolia-balkans
 relations:
+- { type: founder_of, target: group/mawlawiyya, sources: [source/trimingham-sufi-orders-1998] }
 - { type: born_in, target: place/balkh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 - { type: born_in, target: place/vakhsh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 - { type: buried_in, target: building/turbat-mawlana-konya, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
