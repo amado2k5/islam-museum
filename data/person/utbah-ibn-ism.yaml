@@ -1,0 +1,10 @@
+id: person/utbah-ibn-ism
+class: person
+label: { ar: "عتبة بن عصيم" }
+summary:
+  ar: "كان عتبة بن عصيم كلبيًّا من قضاعة، وأديبًا شاعرًا. أمر بإخراج أبي تمام من بلده."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-14" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/qudaa, note: "شاهد المصدر: وهو كلبي من قضاعة — vol. 2 p. 21", sources: [source/wafayat-ihsan-abbas] }

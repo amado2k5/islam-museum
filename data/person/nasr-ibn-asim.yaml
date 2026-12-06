@@ -16,7 +16,8 @@ died: { edtf: "708", calendar: gregorian, precision: year, derived: true, note: 
 relations:
   - { type: student_of, target: person/abu-al-aswad-al-duali, confidence: high, note: "Ibn al-Jazari, al-Nashr, p. 143: Nasr ibn Asim and Yahya ibn Yamur read on Abu al-Aswad.", sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: died_in, target: place/basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q48195)" }
-sources: [source/fihrist-ibn-al-nadim, source/burhan-dar-al-hadith-2006, source/itqan-suyuti-calcutta-1852, source/nashr-dahman-damascus-1345-v1]
+  - { type: child_of, target: person/hajaj-ibn-lat, note: "شاهد المصدر: ونصر المذكور ابن حجاج بن علاط السلمي — vol. 2 p. 32", sources: [source/wafayat-ihsan-abbas] }
+sources: [source/fihrist-ibn-al-nadim, source/burhan-dar-al-hadith-2006, source/itqan-suyuti-calcutta-1852, source/nashr-dahman-damascus-1345-v1, source/wafayat-ihsan-abbas]
 status:
   review: published
   completeness: 3

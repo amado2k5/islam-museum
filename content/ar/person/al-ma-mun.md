@@ -21,3 +21,7 @@ provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); ge
 
 ## أخباره
 أمر المأمون أن يقعد إبراهيم على هيئته إلى غد ليراه بنو هاشم والقواد والجند. {cite:wafayat-ihsan-abbas vol. 1 p. 386}
+
+## من «وفيات الأعيان»
+## أخباره
+سار المأمون إلى بلاد الشام يريد غزو الروم. {cite:wafayat-ihsan-abbas vol. 2 p. 19} مدحه أبو تمام بقصيدتين. {cite:wafayat-ihsan-abbas vol. 2 p. 19}
