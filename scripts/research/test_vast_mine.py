@@ -744,6 +744,45 @@ class TestLeads(unittest.TestCase):
         self.assertEqual((t["leads_existing"], t["leads_existing_not_thin"], t["leads_new"], t["facts_in_leads"]), (1, 1, 1, 2))
 
 
+@unittest.skipUnless(HAVE_BOX, "the bridge tools are not on this machine")
+class TestLeadAnchor(unittest.TestCase):
+    """Homonyms are never joined by label (DeepSeek's report of 6 Dec 2026: four Wasitis under person/al-wasiti, three Hamidis under person/al-hamidi)."""
+    INDEX = {"person/al-wasiti": ({"الواسطي", "علي", "الحسين"}, "733"), "person/al-hamidi": ({"الحميدي", "عبدالله", "الزبير"}, "219")}
+
+    def lead(self, entity, headword, died, window, page, status="existing_thin"):
+        return {"book": "alam-zirikli", "window": window, "entity": entity, "status": status,
+                "anchor": {"headword": headword, "heading": "", "died_ah": died, "page": page, "loc": "vol. 3 p. %d" % page},
+                "facts": [{"claim": "ادعاء", "quote": "نص من الكتاب هنا", "source": "al-aalam", "page": page, "loc": "vol. 3 p. %d" % page}]}
+
+    def test_a_match_stays_only_when_name_and_death_year_fit_the_entry(self):
+        same = V.anchor_lead(self.lead("person/al-hamidi", "عبد الله بن الزبير الحميدي", 219, 1810, 87), self.INDEX)
+        self.assertEqual((same["entity"], same["status"], same["entry"]), ("person/al-hamidi", "existing_thin", "alam-zirikli:w1810:p87"))
+        fasi = V.anchor_lead(self.lead("person/al-hamidi", "الحميدي", 1003, 1972, 174), self.INDEX)          # the Maliki judge of Fas: same nisba, another man
+        self.assertEqual((fasi["status"], fasi["entity"]["was_linked_to"], fasi["entity"]["why"]), ("new", "person/al-hamidi", "death_year_differs"))
+        other = V.anchor_lead(self.lead("person/al-hamidi", "محمد بن أحمد الفاسي", None, 3306, 296), self.INDEX)
+        self.assertEqual((other["status"], other["entity"]["why"]), ("new", "headword_not_in_record_names"))
+        self.assertNotEqual(fasi["entity"]["entry_id"], other["entity"]["entry_id"])
+        unknown = V.anchor_lead(self.lead("person/not-indexed", "فلان", None, 5, 9), self.INDEX)
+        self.assertEqual((unknown["entity"], unknown["link_unverified"]), ("person/not-indexed", "record not in the museum index"))
+
+    def test_new_leads_are_keyed_by_entry_not_by_the_proposed_id(self):
+        wasitis = [V.anchor_lead(self.lead({"proposed_id": "person/al-wasiti", "class": "person", "label_ar": "الواسطي", "drafted": True}, "الواسطي", None, w, p, "new"),
+                                 self.INDEX) for w, p in ((1596, 314), (2156, 274), (2114, 251), (2969, 87))]
+        self.assertEqual(len({l["entity"]["entry_id"] for l in wasitis}), 4)                                 # four entries, four men
+        self.assertEqual(len({V.lead_key(l) for l in wasitis}), 4)
+        self.assertTrue(all(l["entity"]["proposed_id"] == "person/al-wasiti" and l["anchor"]["page"] for l in wasitis))
+
+    def test_the_miner_writes_the_anchor(self):
+        text = "## أحمد بن علي الواسطي\nكان فقيها من أهل واسط وتوفي سنة ثلاثمئة.\n"
+        order = {"book": "b", "window": 7, "text": text, "source_id": "s", "loc_style": "p. {p}"}
+        e = {"name": "أحمد بن علي الواسطي", "class": "person", "died_ah": 300, "link": {"decision": "match", "id": "person/x"},
+             "facts": [{"claim": "كان فقيها.", "quote": "كان فقيها من أهل واسط", "page": 12}]}
+        import collections
+        l = M.window_leads(order, [e], {"person/x": {"ar_bytes": 0, "en_bytes": 0}}, {"entities": []}, collections.Counter())[0]
+        self.assertEqual((l["anchor"]["headword"], l["anchor"]["heading"], l["anchor"]["died_ah"], l["anchor"]["page"], l["anchor"]["loc"]),
+                         ("أحمد بن علي الواسطي", "أحمد بن علي الواسطي", 300, 12, "p. 12"))
+
+
 class TestOcrYield(unittest.TestCase):
     """The OCR gives way to any other work at a page batch, saves its place, reports, and resumes at the right page (founder, 5 Dec 2026)."""
 
