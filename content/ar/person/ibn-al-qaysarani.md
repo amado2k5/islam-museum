@@ -19,3 +19,10 @@ provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: c
 
 ## النسبة
 القيسراني نسبة إلى قيسرية، وهي بليدة بالشام على ساحل البحر. {cite:wafayat-ayan vol. 4 p. 288}
+
+## من «وفيات الأعيان»
+## سيرته
+كان ابن القيسراني مقيما بحلب ومتنافسا مع ابن منير في صناعته. {cite:wafayat-ihsan-abbas vol. 1 p. 156}
+
+## أخباره
+قال ابن القيسراني لابن منير عند دخوله حلب صحبة العسكر: هذه بجميع ما كانت تبكتني به. {cite:wafayat-ihsan-abbas vol. 1 p. 159}

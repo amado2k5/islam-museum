@@ -16,8 +16,9 @@ died: { hijri: "0096", edtf: "0714~", calendar: julian, precision: year, status:
 relations:
   - { type: born_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: member_of, target: group/al-nakha, note: "شاهد المصدر: ونسبته إلى النخع - بفتح النون والخاء المعجمة وبعدها عين مهملة - وهي قبيلة كبيرة — vol. 1 p. 25", sources: [source/wafayat-ihsan-abbas] }
 external_ids: { wikidata: "Q6957308", viaf: "1438498" }
-sources: [source/tabaqat-fuqaha-abbas-1981, source/wikidata, source/islamenc]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/wikidata, source/islamenc, source/wafayat-ihsan-abbas]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص44–47"

@@ -1,0 +1,3 @@
+- vastminer-alam-zirikli-1: 3 records, 8 sentences from windows 6 of alam-zirikli; funnel in verification/funnel.json
+- vastminer-alam-zirikli-2: 1 records, 3 sentences from windows 12 of alam-zirikli; funnel in verification/funnel.json
+- vastminer-alam-zirikli-3: 6 records, 23 sentences from windows 2,5 of alam-zirikli; funnel in verification/funnel.json

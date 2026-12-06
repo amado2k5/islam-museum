@@ -12,3 +12,18 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## أعمال في مدونة OpenITI
 يحتوي مجموعة OpenITI على عملين تحت المعرف المؤلف 0398BadicZamanHamadhani، من بينهما: Diwan; Maqamat. {cite:openiti-corpus 0398BadicZamanHamadhani}
+
+## التعريف
+هو أبو الفضل أحمد بن الحسين بن يحيى بن سعيد الهمذاني الحافظ. {cite:wafayat-ihsan-abbas vol. 1 p. 127}
+
+## سيرته
+سكن هراة من بلاد خراسان. {cite:wafayat-ihsan-abbas vol. 1 p. 128}
+
+## شيوخه
+روى عن أبي الحسين أحمد بن فارس صاحب المجمل. {cite:wafayat-ihsan-abbas vol. 1 p. 128}
+
+## مؤلفاته
+هو صاحب الرسائل الرائقة والمقامات الفائقة. {cite:wafayat-ihsan-abbas vol. 1 p. 127} نسج الحريري مقاماته على منواله واقتفى أثره. {cite:wafayat-ihsan-abbas vol. 1 p. 127}
+
+## وفاته
+توفي مسموما بمدينة هراة سنة ثمان وتسعين وثلاثمائة. {cite:wafayat-ihsan-abbas vol. 1 p. 129} توفي يوم الجمعة الحادي عشر من جمادى الآخرة سنة ثمان وتسعين وثلاثمائة. {cite:wafayat-ihsan-abbas vol. 1 p. 129} يروي الثقات أنه مات من السكنة وأفاق في قبره. {cite:wafayat-ihsan-abbas vol. 1 p. 129}

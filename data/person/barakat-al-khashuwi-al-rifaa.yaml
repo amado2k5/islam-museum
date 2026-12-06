@@ -1,0 +1,11 @@
+id: person/barakat-al-khashuwi-al-rifaa
+class: person
+label: { ar: "بركات الخشوعي الرفاء" }
+summary:
+  ar: "ولد بركات الخشوعي الرفاء بدمشق في رجب سنة عشر وخمسمائة، وتوفي بها في صفر سنة ثمان وتسعين وخمسمائة، ودفن في باب الفراديس على قبر والده. كان آخر من روى بالإجازة عن القاسم الحريري، وانفرد بالسماع والإجازة من هبة الله بن الأكفاني."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-6" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/damascus, note: "شاهد المصدر: وكان مولد أبي الطاهر المذكور بدمشق في رجب سنة عشر وخمسمائة — vol. 1 p. 269", sources: [source/wafayat-ihsan-abbas] }
+  - { type: buried_in, target: place/bab-al-faradis, note: "شاهد المصدر: ودفن من الغد بباب الفراديس على والده — vol. 1 p. 269", sources: [source/wafayat-ihsan-abbas] }

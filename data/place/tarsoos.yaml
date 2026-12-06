@@ -1,0 +1,9 @@
+id: place/tarsoos
+class: place
+kind: city
+label: { ar: "طرسوس" }
+summary:
+  ar: "طرسوس مدينة في الثغور الرومية عند المصيصة وأذنة، وتضم قبر المأمون بن هارون الرشيد."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-3" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

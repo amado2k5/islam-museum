@@ -1,0 +1,9 @@
+id: place/maris
+class: place
+kind: site
+label: { ar: "مريس" }
+summary:
+  ar: "مريس قرية بمصر تنسب إليها النسبة المريسي، كما ذكر الوزير أبو سعد في كتابه النتف والطرف."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-6" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }

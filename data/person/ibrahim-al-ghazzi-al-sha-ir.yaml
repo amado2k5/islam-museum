@@ -1,0 +1,13 @@
+id: person/ibrahim-al-ghazzi-al-sha-ir
+class: person
+label: { ar: "ابراهيم الغزي الشاعر" }
+summary:
+  ar: "أقام إبراهيم الغزي بالمدرسة النظامية في بغداد سنين كثيرة، ثم رحل إلى خراسان وامتدح رؤسائها. وله ديوان شعر اختاره بنفسه ويبلغ ألف بيت، ومدح فيه ناصر الدين مكرم بن العلاء. نُقل جثمانه إلى بلخ ودفن بها."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-2" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/gaza, note: "شاهد المصدر: ولد الغزي المذكور بغزة — vol. 1 p. 60", sources: [source/wafayat-ihsan-abbas] }
+  - { type: died_in, target: place/marw, note: "شاهد المصدر: وتوفي سنة أربع وعشرين وخمسمائة مابين مرو وبلخ — vol. 1 p. 60", sources: [source/wafayat-ihsan-abbas] }
+  - { type: buried_in, target: place/balkh, note: "شاهد المصدر: ونقل إلى بلخ ودفن بها — vol. 1 p. 60", sources: [source/wafayat-ihsan-abbas] }
+  - { type: student_of, target: person/nasr-al-maqdisi, note: "شاهد المصدر: سمع بها من الفقيه نصر المقدسي — vol. 1 p. 58", sources: [source/wafayat-ihsan-abbas] }
