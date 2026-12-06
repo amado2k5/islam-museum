@@ -32,6 +32,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "من مهاجرة السابقين؛ يسجَّل في الإطار السني للمتحف." }
 relations:
+  - { type: participated_in, target: event/conquest-of-dimyat-futuh-al-sham, note: "the event record's sides field names this commander (event/conquest-of-dimyat-futuh-al-sham)", sources: [source/futuh-al-sham-ilmiyya-1997-v2] }
   - { type: died_in, target: place/al-jurf, note: "From text: مات بالجرف قرب المدينة سنة ثلاث وثل", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad, source/tdv-mikdad-b-amr] }
   - { type: member_of, target: group/muhajirun }
   - { type: member_of, target: group/early-muslims }

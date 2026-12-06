@@ -12,6 +12,8 @@ summary:
   id: "Sebuah county di Eropa Barat Daya (868–1139), pendahulu Kerajaan Portugal."
 wings: []
 relations:
+  - { type: participated_in, target: event/capture-of-santarem-1111, note: "the event record's sides field lists this participant (event/capture-of-santarem-1111)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/capture-of-leiria-1137, note: "the event record's sides field lists this participant (event/capture-of-leiria-1137)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-vatalandi-1110, note: "the event record's sides field lists this participant (event/battle-of-vatalandi-1110)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-arouca-1102, note: "the event record's sides field lists this participant (event/battle-of-arouca-1102)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]

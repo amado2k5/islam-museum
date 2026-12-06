@@ -36,6 +36,11 @@ faith:
 labelled:
   - { label: { en: "al-Faruq (the one who distinguishes truth from falsehood)", ar: "الفاروق" }, by: "Islamic tradition", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/conquest-of-hamadan, note: "the event record's sides field lists this participant (event/conquest-of-hamadan)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/conquest-of-dinawar, note: "the event record's sides field lists this participant (event/conquest-of-dinawar)", sources: [source/kamil-ibn-al-athir, source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-caesarea, note: "the event record's sides field lists this participant (event/conquest-of-caesarea)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-antioch, note: "the event record's sides field lists this participant (event/conquest-of-antioch)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-ahwaz, note: "the event record's sides field lists this participant (event/conquest-of-ahwaz)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-nihawand, note: "the event record's sides field names this commander (event/battle-of-nihawand)", sources: [source/futuh-buldan-maarif-1407, source/akhbar-tiwal-amir, source/tarikh-khalifa-umari-1985] }
   - { type: participated_in, target: event/alqama-abyssinia-raid, note: "the event record's sides field lists this participant (event/alqama-abyssinia-raid)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/rashidun-caliphate, sources: [source/tarikh-khulafa-minhaj-1434, source/watt-1956-medina] }

@@ -39,6 +39,10 @@ faith:
 labelled:
   - { label: { en: "Amin al-Umma (the trustworthy man of this community)", ar: "أمين الأمة" }, by: "a saying attributed to the Prophet in the tradition", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/conquest-of-hims, note: "the event record's sides field names this commander (event/conquest-of-hims)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-damascus, note: "the event record's sides field names this commander (event/conquest-of-damascus)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-busra, note: "the event record's sides field lists this participant (event/conquest-of-busra)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-aleppo, note: "the event record's sides field names this commander (event/conquest-of-aleppo)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-marj-al-rum, note: "the event record's sides field names this commander (event/battle-of-marj-al-rum)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-fahl-13, note: "the event record's sides field names this commander (event/battle-of-fahl-13)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/sariyya-of-abu-ubayda-to-sif-al-bahr, role: "أمير السرية؛ قسم التمر تمرة تمرة", sources: [source/ibn-hisham-saqqa] }

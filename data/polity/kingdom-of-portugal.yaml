@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan di Eropa Barat Daya (1139–1910)."
 wings: []
 relations:
+  - { type: participated_in, target: event/capture-of-soure-1144, note: "the event record's sides field lists this participant (event/capture-of-soure-1144)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-trancoso-1140, note: "the event record's sides field lists this participant (event/battle-of-trancoso-1140)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-the-alcaides-1514, note: "the event record's sides field lists this participant (event/battle-of-the-alcaides-1514)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-tangier-1437, note: "the event record's sides field lists this participant (event/battle-of-tangier-1437)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

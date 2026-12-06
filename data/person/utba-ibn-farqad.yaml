@@ -19,6 +19,7 @@ provenance:
   run: lib-futuh-buldan-batch-29
 died: { edtf: "644~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal; al-Isaba" }
 relations:
+  - { type: participated_in, target: event/conquest-of-azerbaijan, note: "the event record's sides field names this commander (event/conquest-of-azerbaijan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: place/al-tayrahan, sources: [source/wikidata], confidence: low, note: "ar: 'قائد فتوح الجزيرة؛ عند البلاذري فتح الطيرهان والموصل وأنفذ لأهل تكريت كتاب الأمان الذي كتبه لهم التسير وح" }
   - { type: ruled_over, target: place/mosul, sources: [source/wikidata], confidence: low, note: "ar: 'قائد فتوح الجزيرة؛ عند البلاذري فتح الطيرهان والموصل وأنفذ لأهل تكريت كتاب الأمان الذي كتبه لهم التسير وح" }
   - { type: ruled_over, target: place/tikrit, sources: [source/wikidata], confidence: low, note: "ar: 'قائد فتوح الجزيرة؛ عند البلاذري فتح الطيرهان والموصل وأنفذ لأهل تكريت كتاب الأمان الذي كتبه لهم التسير وح" }

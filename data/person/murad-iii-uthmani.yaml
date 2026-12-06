@@ -19,6 +19,9 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/celali-revolts, note: "the event record's sides field lists this participant (event/celali-revolts)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-tbilisi-1578, note: "the event record's sides field lists this participant (event/capture-of-tbilisi-1578)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/capture-of-tabriz-1585, note: "the event record's sides field lists this participant (event/capture-of-tabriz-1585)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: child_of, target: person/selim-ii-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: successor_of, target: person/selim-ii-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }

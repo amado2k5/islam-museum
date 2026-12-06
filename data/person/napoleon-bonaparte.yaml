@@ -21,6 +21,7 @@ regions: [egypt-nile]
 born: { edtf: "1769", precision: year, status: historical, note: "years 1769 and 1821 read in the Wikidata description of Q517", sources: [source/encyclopaedia-of-islam-2] }
 died: { edtf: "1821", precision: year, status: historical, note: "years 1769 and 1821 read in the Wikidata description of Q517", sources: [source/encyclopaedia-of-islam-2] }
 relations:
+  - { type: participated_in, target: event/capture-of-alexandria-1798, note: "the event record's sides field names this commander (event/capture-of-alexandria-1798)", sources: [source/ajaib-al-athar-moreh-v3] }
   - { type: participated_in, target: event/french-campaign-egypt-1213, role: "commander of the expedition", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/battle-of-the-pyramids-1213, role: "commander", sources: [source/encyclopaedia-of-islam-2] }
   - { type: related_to, target: person/murad-bey, note: "opponent at the battle of the Pyramids", sources: [source/encyclopaedia-of-islam-2] }

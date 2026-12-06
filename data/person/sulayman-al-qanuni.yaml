@@ -19,6 +19,15 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/conquest-of-buda-1541, note: "the event record's sides field lists this participant (event/conquest-of-buda-1541)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-penon-de-velez-1522, note: "the event record's sides field lists this participant (event/capture-of-penon-de-velez-1522)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/capture-of-muscat-1552, note: "the event record's sides field lists this participant (event/capture-of-muscat-1552)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-mahdia-1550, note: "the event record's sides field lists this participant (event/capture-of-mahdia-1550)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-bizerte-1557, note: "the event record's sides field lists this participant (event/capture-of-bizerte-1557)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/capture-of-bejaia-1555, note: "the event record's sides field lists this participant (event/capture-of-bejaia-1555)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-of-baghdad-1524, note: "the event record's sides field lists this participant (event/capture-of-baghdad-1524)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/capture-of-algiers-1529, note: "the event record's sides field lists this participant (event/capture-of-algiers-1529)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/capture-fez-964, note: "the event record's sides field lists this participant (event/capture-fez-964)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-suez-1541, note: "the event record's sides field lists this participant (event/battle-of-suez-1541)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-antipaxos-1537, note: "the event record's sides field lists this participant (event/battle-of-antipaxos-1537)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-of-amba-sel-1531, note: "the event record's sides field lists this participant (event/battle-of-amba-sel-1531)", sources: [source/tarikh-islam-hasan-ibrahim] }

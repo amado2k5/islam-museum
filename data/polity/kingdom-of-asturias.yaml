@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan lama di Semenanjung Iberia."
 wings: []
 relations:
+  - { type: participated_in, target: event/capture-of-oviedo-795, note: "the event record's sides field lists this participant (event/capture-of-oviedo-795)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-the-nalon-river-795, note: "the event record's sides field lists this participant (event/battle-of-the-nalon-river-795)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-rio-quiros-795, note: "the event record's sides field lists this participant (event/battle-of-rio-quiros-795)", sources: [source/tarikh-al-tabari, source/wikidata] }
   - { type: participated_in, target: event/battle-of-olalies-722, note: "the event record's sides field lists this participant (event/battle-of-olalies-722)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

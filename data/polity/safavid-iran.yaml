@@ -39,6 +39,8 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/capture-of-tabriz-1514, note: "the event record's sides field lists this participant (event/capture-of-tabriz-1514)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+- { type: participated_in, target: event/capture-of-baghdad-1508, note: "the event record's sides field lists this participant (event/capture-of-baghdad-1508)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-yeghevard-1735, note: "the event record's sides field lists this participant (event/battle-of-yeghevard-1735)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-urmia-1605, note: "the event record's sides field lists this participant (event/battle-of-urmia-1605)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - { type: participated_in, target: event/battle-of-tsitsamuri-1615, note: "the event record's sides field lists this participant (event/battle-of-tsitsamuri-1615)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

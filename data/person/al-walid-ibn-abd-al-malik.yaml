@@ -34,6 +34,9 @@ status: { review: published, completeness: 2, generated_by: "body pages read; Cl
 born: { edtf: "668", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Agrees with Wikidata Q284003 (P569, a statement without a reference), item revision 2567316897, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "715", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Agrees with Wikidata Q284003 (P570, a statement without a reference), item revision 2567316897, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/capture-of-oriola-713, note: "the event record's sides field lists this participant (event/capture-of-oriola-713)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/capture-of-malaga-713, note: "the event record's sides field lists this participant (event/capture-of-malaga-713)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/capture-of-ecija-713, note: "the event record's sides field lists this participant (event/capture-of-ecija-713)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/abd-al-malik-ibn-marwan, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/sabur, note: "From text: of Sabur", sources: [source/umayyad-birth-to-fall-2006, source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/salabi-umayyad-state-2020, source/khudari-umayyad-state, source/bakr-umayyad-state-1134715, source/tarikh-khalifa-umari-1985, source/tarikh-khulafa-minhaj-1434, source/khitat-maqrizi-1998, source/bidaya-ilmiyya-v5, source/tdv-bimaristan], confidence: low }

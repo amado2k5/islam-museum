@@ -67,6 +67,7 @@ status:
 born: { edtf: "1158", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284750 (P569, a statement with a reference), item revision 2553916148.", sources: [source/wikidata] }
 died: { edtf: "1225", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284750 (P570, a statement with a reference), item revision 2553916148.", sources: [source/wikidata] }
 relations:
+- { type: participated_in, target: event/caliph-army-tughril-586, note: "the event record's sides field names this commander (event/caliph-army-tughril-586)", sources: [source/kamil-ibn-al-athir] }
 - { type: participated_in, target: event/banu-amir-sack-basra-588, note: "the event record's sides field lists this participant (event/banu-amir-sack-basra-588)", sources: [source/kamil-ibn-al-athir] }
 - { type: participated_in, target: event/baghdad-quarter-wars-601, note: "the event record's sides field lists this participant (event/baghdad-quarter-wars-601)", sources: [source/kamil-ibn-al-athir] }
 - { type: participated_in, target: event/al-adil-takes-jaffa-593, note: "the event record's sides field lists this participant (event/al-adil-takes-jaffa-593)", sources: [source/kamil-ibn-al-athir] }

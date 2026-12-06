@@ -10,6 +10,9 @@ wings: [people]
 gender: male
 died: { edtf: "674~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isti'ab / al-A'lam" }
 relations:
+  - { type: participated_in, target: event/conquest-of-hulwan, note: "the event record's sides field names this commander (event/conquest-of-hulwan)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-hamadhan, note: "the event record's sides field names this commander (event/conquest-of-hamadhan)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/conquest-of-al-anbar, note: "the event record's sides field names this commander (event/conquest-of-al-anbar)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/qarqisiya, confidence: low, note: "Associated with قرقيسيا per the record's own summary text; relation type pending review.", sources: [source/tabari-tarikh-abu-al-fadl] }
 external_ids: { wikidata: Q12205311 }
 sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/sahih-al-bukhari, source/sallabi-ali-vol1, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata-jarir-ibn-abd-allah-al-bajali]

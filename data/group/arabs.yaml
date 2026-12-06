@@ -21,6 +21,7 @@ summary:
 wings: [people]
 regions: [arabia]
 relations:
+  - { type: participated_in, target: event/capture-of-alexandria-1798, note: "the event record's sides field lists this participant (event/capture-of-alexandria-1798)", sources: [source/ajaib-al-athar-moreh-v3] }
   - { type: participated_in, target: event/battle-of-the-pyramids-1213, note: "the event record's sides field lists this participant (event/battle-of-the-pyramids-1213)", sources: [source/ajaib-al-athar-moreh-v3] }
   - { type: participated_in, target: event/battle-of-medina-elvira-899, note: "the event record's sides field lists this participant (event/battle-of-medina-elvira-899)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-fajj-al-naam-1318, note: "the event record's sides field lists this participant (event/battle-of-fajj-al-naam-1318)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
