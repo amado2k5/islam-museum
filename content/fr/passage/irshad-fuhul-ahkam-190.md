@@ -1,0 +1,9 @@
+---
+id: passage/irshad-fuhul-ahkam-190
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/irshad-fuhul-ahkam-190.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/irshad-al-fuhul|Guider les taureaux pour atteindre la vérité à partir de la science des principes]], et sa référence figure dans ses archives 190. {cite:irshad-al-fuhul-dar-al-fikr 190} Le registre du musée le classe comme un fragment d'un livre. {cite:irshad-al-fuhul-dar-al-fikr 190} Son texte dans le registre du musée est un court extrait lisible par machine à partir de la page 190 d'un exemplaire illustré du livre, qui n'a pas été corrigé. {cite:irshad-al-fuhul-dar-al-fikr 190}
