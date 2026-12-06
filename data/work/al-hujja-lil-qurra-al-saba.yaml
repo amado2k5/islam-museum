@@ -20,6 +20,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 tags: [qiraat-browser, qiraat-works, qiraat-readings]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: about, target: concept/qiraat, sources: [source/itqan-suyuti] }
   - { type: related_to, target: work/kitab-al-sabaa-ibn-mujahid, sources: [source/itqan-suyuti] }
 sources: [source/al-aalam, source/itqan-suyuti]

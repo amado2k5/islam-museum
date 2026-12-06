@@ -17,6 +17,7 @@ themes: [scripture-and-its-sciences]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/istiab-alam-2002] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/istiab-alam-2002] }
   - { type: related_to, target: concept/adalat-al-sahaba, note: "يقرر في مقدمته ثبوت عدالة جميع الصحابة {cite:istiab-alam-2002 p. 15}", sources: [source/istiab-alam-2002] }
 periods: [period/abbasid-fragmentation]
 regions: [andalus-europe]

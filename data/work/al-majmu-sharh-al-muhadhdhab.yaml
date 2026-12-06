@@ -26,6 +26,7 @@ themes: [law-and-courts, worship-and-the-pillars]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/majmu-irshad-v8] }
   - { type: mentions, target: group/shafii-madhhab, sources: [source/majmu-irshad-v8] }
   - { type: commentary_on, target: work/al-muhadhdhab-fiqh-shafii, sources: [source/majmu-irshad-v8] }
   - { type: rules_on, target: practice/tawaf, sources: [source/majmu-irshad-v8] }

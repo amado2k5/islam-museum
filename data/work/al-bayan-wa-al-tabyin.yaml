@@ -20,6 +20,7 @@ themes: [literature, linguistics, philosophy-and-logic]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/bayan-tabyin-harun-khanji-1998] }
   - { type: mentions, target: person/wasil-ibn-ata, sources: [source/bayan-tabyin-harun-khanji-1998] }
   - { type: mentions, target: person/bishr-ibn-al-mutamir, sources: [source/bayan-tabyin-harun-khanji-1998] }
   - { type: mentions, target: work/sahifat-bishr-ibn-al-mutamir, sources: [source/bayan-tabyin-harun-khanji-1998] }

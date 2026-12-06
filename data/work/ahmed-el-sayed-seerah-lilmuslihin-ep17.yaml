@@ -24,6 +24,7 @@ duration: 50
 delivery_date_status: uploaded
 sensitivity: polemical
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/podcast-ahmed-el-sayed] }
   - { type: part_of, target: work/ahmed-el-sayed-seerah-lilmuslihin, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: person/asad-ibn-zurara, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: person/muhammad, sources: [source/podcast-ahmed-el-sayed] }

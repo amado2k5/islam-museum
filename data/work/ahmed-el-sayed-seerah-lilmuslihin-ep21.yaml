@@ -24,6 +24,7 @@ duration: 65
 delivery_date_status: uploaded
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/podcast-ahmed-el-sayed] }
   - { type: part_of, target: work/ahmed-el-sayed-seerah-lilmuslihin, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: event/battle-of-uhud, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: person/aisha, sources: [source/podcast-ahmed-el-sayed] }

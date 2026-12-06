@@ -19,6 +19,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 tags: [qiraat-browser, qiraat-works, qiraat-readings, qiraat-rasm, qiraat-naqt, qiraat-khatt, qiraat-codex]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kashf-zunun-furqan] }
   - { type: about, target: concept/qiraat, sources: [source/itqan-suyuti] }
   - { type: about, target: concept/rasm-al-quran, sources: [source/itqan-suyuti] }
   - { type: about, target: concept/al-ahruf-al-sabaa, sources: [source/itqan-suyuti] }

@@ -22,6 +22,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kifaya-khatib-hyderabad-1357] }
   - { type: mentions, target: concept/adalat-al-sahaba, sources: [source/kifaya-khatib-hyderabad-1357] }
   - { type: mentions, target: concept/jarh-wa-tadil, sources: [source/kifaya-khatib-hyderabad-1357] }
   - { type: mentions, target: concept/khabar-al-ahad, sources: [source/kifaya-khatib-hyderabad-1357] }
