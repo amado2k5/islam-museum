@@ -19,6 +19,7 @@ provenance:
   run: prose-fill-persons-batch31
 died: { edtf: "683", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Muslim b. 'Ukba); al-Tabari" }
 relations:
+  - { type: participated_in, target: event/muslim-ibn-uqba-dumat-39, note: "the event record's sides field names this commander (event/muslim-ibn-uqba-dumat-39)", sources: [source/kamil-ibn-al-athir] }
   - { type: died_in, target: place/mecca, sources: [source/muruj-al-dhahab], confidence: low, note: "en: 'Yazid's commander who 'shocked' Medina — its people forced to swear as slaves, the Prophet's 'Tayba' rena" }
 sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715]
 status:

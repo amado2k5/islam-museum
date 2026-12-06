@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan di Eropa Tenggara (1310–1859)."
 wings: []
 relations:
+  - { type: participated_in, target: event/night-attack-targoviste-1462, note: "the event record's sides field lists this participant (event/night-attack-targoviste-1462)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-turnu-1462, note: "the event record's sides field lists this participant (event/battle-of-turnu-1462)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-sirp-sindigi-1364, note: "the event record's sides field lists this participant (event/battle-of-sirp-sindigi-1364)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-saint-gotthard-1664, note: "the event record's sides field lists this participant (event/battle-of-saint-gotthard-1664)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }

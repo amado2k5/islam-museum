@@ -32,6 +32,9 @@ faith:
 labelled:
   - { label: { en: "Dhu al-Nurayn (Possessor of the Two Lights)", ar: "ذو النورين" }, by: "Islamic tradition, for marrying two daughters of the Prophet in succession", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/salman-arran-campaign, note: "the event record's sides field names this commander (event/salman-arran-campaign)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/salman-armenia-reinforcement, note: "the event record's sides field lists this participant (event/salman-armenia-reinforcement)", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: participated_in, target: event/qarin-revolt-khurasan-32, note: "the event record's sides field lists this participant (event/qarin-revolt-khurasan-32)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/habib-armenia-circuit, note: "the event record's sides field lists this participant (event/habib-armenia-circuit)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/first-raid-on-ifriqiya, note: "the event record's sides field names this commander (event/first-raid-on-ifriqiya)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/first-raid-on-cyprus, note: "the event record's sides field lists this participant (event/first-raid-on-cyprus)", sources: [source/futuh-buldan-maarif-1407, source/tarikh-khulafa-minhaj-1434] }

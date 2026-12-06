@@ -24,6 +24,7 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1390", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i" }
 died: { edtf: "1479", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i" }
 relations:
+  - { type: participated_in, target: event/ottoman-annexation-konya-880, note: "the event record's sides field lists this participant (event/ottoman-annexation-konya-880)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-qaim-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: ruler_of, target: place/cairo, note: "From text: خليفة القاهرة [٨٥٩–٨٨٤هـ] وهو خ", sources: [source/tarikh-khulafa-minhaj-1434], confidence: low }

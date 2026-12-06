@@ -43,6 +43,8 @@ provenance:
     run: explorer-sixth-40-stories-2026-11-04
     source: Additive metadata from the existing Arabic museum record and its defined citations. Original facts, dates, relations, statuses and attribution are preserved; no new source-page research.
 relations:
+  - { type: participated_in, target: event/normans-take-tripoli-541, note: "the event record's sides field names this commander (event/normans-take-tripoli-541)", sources: [source/shadharat-dhahab] }
+  - { type: participated_in, target: event/norman-capture-mahdiyya-543, note: "the event record's sides field names this commander (event/norman-capture-mahdiyya-543)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: lived_in, target: place/al-mahdiyya, sources: [source/tarikh-ibn-khaldun-ibar], confidence: low, note: "ar: 'صاحب صقلية أيام دولة المعز بن باديس وولده؛ نزلت أساطيله إلى المهدية في ثلاثمائة مركب وعليها جرجي بن ميخائ" }
 sources: [source/tarikh-ibn-khaldun-ibar, source/shadharat-dhahab, source/nuzhat-al-mushtaq-2002, source/cambridge-king-idrisi-intro-2024, source/alukah-hifnawi-zirids-normans-2014]
 status: { review: published, completeness: 2, generated_by: "Devin (SWE-2 High)" }

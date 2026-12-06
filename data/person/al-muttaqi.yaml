@@ -29,6 +29,7 @@ status:
 born: { edtf: "908", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa" }
 died: { edtf: "968", hijri: "0357", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa. The TDV İslâm Ansiklopedisi article 'MÜTTAKĪ-LİLLÂH' by Ahmet Güner (https://islamansiklopedisi.org.tr/muttaki-lillah, read 1 December 2026) gives Sha'ban 357 (July 968), after twenty-five years in custody following his removal, with burial at Harim al-Tahiri in western Baghdad; the Hijri year is the one the article prints.", sources: [source/tdv-muttaki-lillah] }
 relations:
+  - { type: participated_in, target: event/muttaqi-blinding-333, note: "the event record's sides field lists this participant (event/muttaqi-blinding-333)", sources: [source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-radi-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/raqqa, note: "Place association from the person's nisba/name ⁦(الرقي)⁩; denotes association, not proven residence.", sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi], confidence: low }

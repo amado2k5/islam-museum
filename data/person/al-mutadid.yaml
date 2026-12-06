@@ -32,6 +32,9 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi, source/nomisma, source/wikidata]
 relations:
+  - { type: participated_in, target: event/mutadid-siege-amid-286, note: "the event record's sides field names this commander (event/mutadid-siege-amid-286)", sources: [source/muntazam-ibn-al-jawzi] }
+  - { type: participated_in, target: event/mutadid-mosul-campaign-281, note: "the event record's sides field names this commander (event/mutadid-mosul-campaign-281)", sources: [source/muntazam-ibn-al-jawzi] }
+  - { type: participated_in, target: event/mutadid-banu-shayban-raid-280, note: "the event record's sides field names this commander (event/mutadid-banu-shayban-raid-280)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: participated_in, target: event/abu-abd-allah-shii-maghreb-288, note: "the event record's sides field lists this participant (event/abu-abd-allah-shii-maghreb-288)", sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mutamid, sources: [source/tarikh-khulafa-minhaj-1434] }

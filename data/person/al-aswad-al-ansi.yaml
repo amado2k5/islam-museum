@@ -28,6 +28,7 @@ story_roles:
 faith:
   - { value: arabian-polytheism, basis: debated, note: "A kahin (soothsayer) claiming prophecy; the religious content of his movement is thinly documented.", sources: [source/watt-1956-medina] }
 relations:
+  - { type: participated_in, target: event/ridda-wars, note: "the event record's sides field lists this participant (event/ridda-wars)", sources: [source/futuh-buldan-maarif-1407, source/sallabi-abu-bakr-tawzi-2003, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/killing-of-al-aswad-al-ansi, note: "the event record's sides field names this commander (event/killing-of-al-aswad-al-ansi)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/the-prophets-dream-of-the-two-gold-bracelets, role: "صاحب اليمن في تأويل الرؤيا", sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/banu-ans }

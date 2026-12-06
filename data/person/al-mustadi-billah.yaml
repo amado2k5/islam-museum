@@ -25,6 +25,8 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1142", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Agrees with Wikidata Q293646 (P569, a statement without a reference), item revision 2553922387, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1180", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Agrees with Wikidata Q293646 (P570, a statement without a reference), item revision 2553922387, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/saladin-homs-hama-573, note: "the event record's sides field lists this participant (event/saladin-homs-hama-573)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/nur-al-din-mosul-567, note: "the event record's sides field lists this participant (event/nur-al-din-mosul-567)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mustanjid-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/yemen, note: "From text: from Yemen", sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab], confidence: low }

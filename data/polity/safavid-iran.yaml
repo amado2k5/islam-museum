@@ -39,6 +39,11 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/safavid-capture-of-tabriz-1603, note: "the event record's sides field lists this participant (event/safavid-capture-of-tabriz-1603)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+- { type: participated_in, target: event/ottoman-safavid-war-1623, note: "the event record's sides field lists this participant (event/ottoman-safavid-war-1623)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+- { type: participated_in, target: event/ottoman-safavid-war-1603, note: "the event record's sides field lists this participant (event/ottoman-safavid-war-1603)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+- { type: participated_in, target: event/ottoman-safavid-war-1548, note: "the event record's sides field lists this participant (event/ottoman-safavid-war-1548)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/ottoman-safavid-war-1532, note: "the event record's sides field lists this participant (event/ottoman-safavid-war-1532)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 - { type: participated_in, target: event/mughal-safavid-war-1637, note: "the event record's sides field lists this participant (event/mughal-safavid-war-1637)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/mughal-safavid-war-1622, note: "the event record's sides field lists this participant (event/mughal-safavid-war-1622)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/mughal-safavid-conflict-1540, note: "the event record's sides field lists this participant (event/mughal-safavid-conflict-1540)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

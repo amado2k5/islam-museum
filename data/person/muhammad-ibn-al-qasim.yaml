@@ -14,6 +14,7 @@ periods: [period/umayyad]
 born: { edtf: "695", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Baladhuri (Futuh al-Buldan) Agrees with Wikidata Q32991 (P569, a statement without a reference), item revision 2555860859, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "715", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Baladhuri (Futuh al-Buldan) Agrees with Wikidata Q32991 (P570, a statement without a reference), item revision 2555860859, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/rawar-brahmanabadh, note: "the event record's sides field names this commander (event/rawar-brahmanabadh)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/multan-siege, note: "the event record's sides field names this commander (event/multan-siege)", sources: [source/futuh-buldan-maarif-1407, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/muhammad-qasim-appointment, note: "the event record's sides field names this commander (event/muhammad-qasim-appointment)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/daybul-siege, note: "the event record's sides field names this commander (event/daybul-siege)", sources: [source/futuh-buldan-maarif-1407] }

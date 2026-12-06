@@ -33,6 +33,8 @@ sensitivity: figurative-prophet
 story_roles:
   - { role: prophet-figure, start: { edtf: "0610~", calendar: julian, precision: year }, status: tradition, sources: [source/ibn-ishaq-guillaume] }
 relations:
+  - { type: participated_in, target: event/preparation-for-uhud, note: "the event record's sides field names this commander (event/preparation-for-uhud)", sources: [source/mubarakpuri-raheeq] }
+  - { type: participated_in, target: event/muslim-quraysh-war, note: "the event record's sides field names this commander (event/muslim-quraysh-war)", sources: [source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/hamra-al-asad, note: "the event record's sides field names this commander (event/hamra-al-asad)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sallabi-ali-vol1, source/assabile-mustafa-hosny] }
   - { type: participated_in, target: event/expedition-of-safwan, note: "the event record's sides field names this commander (event/expedition-of-safwan)", sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira, source/sallabi-ali-vol1] }
   - { type: participated_in, target: event/expedition-of-dumat-al-jandal, note: "the event record's sides field names this commander (event/expedition-of-dumat-al-jandal)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }

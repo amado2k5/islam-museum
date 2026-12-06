@@ -9,6 +9,7 @@ wings: [people]
 gender: male
 died: { edtf: "902", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/rafi-ibn-harthama-defeat-283, note: "the event record's sides field names this commander (event/rafi-ibn-harthama-defeat-283)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: ruled_over, target: place/sijistan, note: "Saffarid amir invested beyond the Balkh river.", sources: [source/muntazam-ibn-al-jawzi], confidence: high }
   - { type: traveled_to, target: place/balkh, note: "Defeated and taken at Balkh in 287.", sources: [source/muntazam-ibn-al-jawzi], confidence: medium }
   - { type: traveled_to, target: place/baghdad, note: "Brought to Baghdad a prisoner; his gifts had been paraded there earlier.", sources: [source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi], confidence: medium }

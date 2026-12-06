@@ -13,6 +13,7 @@ gender: male
 wings: [people]
 died: { edtf: "895", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/mutadid-mosul-campaign-281, note: "the event record's sides field names this commander (event/mutadid-mosul-campaign-281)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: lived_in, target: place/humdan, confidence: low, note: "Associated with حمدان per the record's own summary text; relation type pending review.", sources: [source/muruj-al-dhahab] }
 external_ids: { wikidata: "Q16199373" }
 provenance:

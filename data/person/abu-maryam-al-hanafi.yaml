@@ -20,4 +20,5 @@ provenance:
 born: { edtf: "630~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba" }
 died: { edtf: "650~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba" }
 relations:
+  - { type: participated_in, target: event/ramhurmuz-betrayal, note: "the event record's sides field names this commander (event/ramhurmuz-betrayal)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/ramhurmuz, note: "From text: أهل رامهرمز بعد نقضهم الهدنة ", sources: [source/futuh-buldan-maarif-1407], confidence: low }

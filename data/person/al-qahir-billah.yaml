@@ -25,6 +25,8 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/muntazam-ibn-al-jawzi, source/kamil-ibn-al-athir, source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/wikidata-al-qahir-billah]
 relations:
+  - { type: participated_in, target: event/qahir-blinding-deposition, note: "the event record's sides field lists this participant (event/qahir-blinding-deposition)", sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab] }
+  - { type: participated_in, target: event/mutanabbi-revolt-hims-322, note: "the event record's sides field lists this participant (event/mutanabbi-revolt-hims-322)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-muqtadir-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/khurasan, note: "Place association from the person's nisba/name ⁦(الخراساني)⁩; denotes association, not proven residence.", sources: [source/muntazam-ibn-al-jawzi, source/kamil-ibn-al-athir, source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab], confidence: low }

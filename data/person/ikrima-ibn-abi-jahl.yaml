@@ -130,6 +130,7 @@ occupations:
     note: "merge-map link from role 'general', Job Browser linking wave 48"
     sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/mubarakpuri-raheeq, source/ibn-hisham-saqqa, source/ibn-hajar-isaba]
 relations:
+- { type: participated_in, target: event/ridda-wars, note: "the event record's sides field lists this participant (event/ridda-wars)", sources: [source/futuh-buldan-maarif-1407, source/sallabi-abu-bakr-tawzi-2003, source/encyclopaedia-of-islam-2] }
 - { type: participated_in, target: event/battle-of-ajnadayn, note: "the event record's sides field lists this participant (event/battle-of-ajnadayn)", sources: [source/futuh-buldan-maarif-1407, source/encyclopaedia-of-islam-2, source/tarikh-khalifa-umari-1985] }
 - type: born_in
   target: place/mecca

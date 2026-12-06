@@ -28,6 +28,7 @@ faith:
   - { value: arabian-polytheism, basis: debated, note: "His prophetic claim is the only certain datum; the tradition treats him as an apostate claimant.", sources: [source/watt-1956-medina] }
   - { value: sunni, basis: tradition, start: { edtf: "0633~" }, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/ridda-wars, note: "the event record's sides field lists this participant (event/ridda-wars)", sources: [source/futuh-buldan-maarif-1407, source/sallabi-abu-bakr-tawzi-2003, source/encyclopaedia-of-islam-2] }
   - { type: member_of, target: group/banu-asad-ibn-khuzayma }
   - { type: fought, target: person/khalid-ibn-al-walid, start: { edtf: "0632" }, end: { edtf: "0632" }, sources: [source/tabari-donner-1993] }
   - { type: participated_in, target: event/battle-of-buzakha, role: defeated-commander, sources: [source/tabari-donner-1993] }

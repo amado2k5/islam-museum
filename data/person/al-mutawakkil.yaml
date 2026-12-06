@@ -26,6 +26,7 @@ education:
 born: { edtf: "822", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Confirmed on 13 November 2026 against Wikidata Q220789 (P569, a statement with a reference), item revision 2567121817.", sources: [source/wikidata] }
 died: { edtf: "861", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Agrees with Wikidata Q220789 (P570, a statement without a reference), item revision 2567121817, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/sack-of-damietta-238, note: "the event record's sides field lists this participant (event/sack-of-damietta-238)", sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: participated_in, target: event/majus-raid-nekour-244, note: "the event record's sides field lists this participant (event/majus-raid-nekour-244)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/majus-raid-andalus-245, note: "the event record's sides field lists this participant (event/majus-raid-andalus-245)", sources: [source/nafh-tib-maqqari] }
   - { type: participated_in, target: event/conquest-of-barah, note: "the event record's sides field names this commander (event/conquest-of-barah)", sources: [source/futuh-buldan-maarif-1407] }

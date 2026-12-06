@@ -12,6 +12,7 @@ summary:
 periods: [period/umayyad]
 wings: [people]
 relations:
+  - { type: participated_in, target: event/said-bukhara-host, note: "the event record's sides field names this commander (event/said-bukhara-host)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: died_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q35484)" }
 sources: [source/futuh-buldan-maarif-1407]
 external_ids: { wikidata: "Q20382853" }

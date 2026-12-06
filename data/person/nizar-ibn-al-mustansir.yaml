@@ -16,6 +16,7 @@ wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [egypt-nile]
 relations:
+  - { type: participated_in, target: event/nizar-rebellion-alexandria-495, note: "the event record's sides field names this commander (event/nizar-rebellion-alexandria-495)", sources: [source/shadharat-dhahab] }
   - { type: child_of, target: person/al-mustansir-billah-egypt, sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/alexandria, sources: [source/shadharat-dhahab] }
 provenance:

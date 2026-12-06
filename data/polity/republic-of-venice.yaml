@@ -12,6 +12,7 @@ summary:
   id: "Sebuah negara bekas (697–1797) yang kadang-kadang menguasai sebagian timur laut Italia dan Balkan."
 wings: []
 relations:
+  - { type: participated_in, target: event/ottoman-venetian-war-1423, note: "the event record's sides field lists this participant (event/ottoman-venetian-war-1423)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-perast-1654, note: "the event record's sides field lists this participant (event/battle-of-perast-1654)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-patras-1466, note: "the event record's sides field lists this participant (event/battle-of-patras-1466)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-mystras-1464, note: "the event record's sides field lists this participant (event/battle-of-mystras-1464)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
