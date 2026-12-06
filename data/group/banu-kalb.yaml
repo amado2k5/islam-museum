@@ -14,6 +14,7 @@ wings: []
 periods: [period/pre-islamic-arabia, period/prophetic-era]
 regions: [arabia]
 relations:
+- { type: participated_in, target: event/sariyya-of-abd-al-rahman-ibn-awf-to-dumat-al-jandal, note: "the event record's sides field lists this participant (event/sariyya-of-abd-al-rahman-ibn-awf-to-dumat-al-jandal)", sources: [source/ibn-hisham-saqqa] }
 - {type: participated_in, target: event/offering-islam-to-the-tribes, role: "عُرض عليهم الإسلام فلم يقبلوا", sources: [source/mubarakpuri-raheeq]}
 provenance:
   layer: own-research

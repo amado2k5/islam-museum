@@ -56,6 +56,8 @@ status:
 born: { edtf: "787", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Confirmed on 13 November 2026 against Wikidata Q293495 (P569, a statement with a reference), item revision 2553832822.", sources: [source/wikidata] }
 died: { edtf: "813", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Confirmed on 13 November 2026 against Wikidata Q293495 (P570, a statement with a reference), item revision 2553832822.", sources: [source/wikidata] }
 relations:
+- { type: participated_in, target: event/siege-of-baghdad-813, note: "the event record's sides field lists this participant (event/siege-of-baghdad-813)", sources: [source/kamil-ibn-al-athir] }
+- { type: participated_in, target: event/siege-of-baghdad-198, note: "the event record's sides field lists this participant (event/siege-of-baghdad-198)", sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab] }
 - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
 - { type: successor_of, target: person/harun-al-rashid, sources: [source/tarikh-khulafa-minhaj-1434] }
 - type: born_in

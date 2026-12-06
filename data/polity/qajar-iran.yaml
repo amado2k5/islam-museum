@@ -41,6 +41,7 @@ end:
 external_ids:
   wikidata: Q63158027
 relations:
+  - { type: participated_in, target: event/second-herat-war-1856, note: "the event record's sides field lists this participant (event/second-herat-war-1856)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/ottoman-invasion-of-persia-1906, note: "the event record's sides field lists this participant (event/ottoman-invasion-of-persia-1906)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-tupraq-qaleh-1821, note: "the event record's sides field lists this participant (event/battle-of-tupraq-qaleh-1821)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-shamkir-1826, note: "the event record's sides field lists this participant (event/battle-of-shamkir-1826)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

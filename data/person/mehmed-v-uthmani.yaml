@@ -15,6 +15,10 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/ottoman-empire, start: { edtf: "1909", calendar: julian, precision: year }, end: { edtf: "1918", calendar: julian, precision: year }, status: historical, sources: [source/sicill-i-osmani] }
 relations:
+  - { type: participated_in, target: event/siege-of-adrianople-1913, note: "the event record's sides field lists this participant (event/siege-of-adrianople-1913)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-adrianople-1912, note: "the event record's sides field lists this participant (event/siege-of-adrianople-1912)", sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2] }
+  - { type: participated_in, target: event/shabin-karahisar-uprising-1915, note: "the event record's sides field lists this participant (event/shabin-karahisar-uprising-1915)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/second-battle-of-kut-1917, note: "the event record's sides field lists this participant (event/second-battle-of-kut-1917)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/kurdish-rebellions-ww1, note: "the event record's sides field lists this participant (event/kurdish-rebellions-ww1)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/fao-landing-1914, note: "the event record's sides field lists this participant (event/fao-landing-1914)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/euphrates-rebellion-1913, note: "the event record's sides field lists this participant (event/euphrates-rebellion-1913)", sources: [source/tarikh-islam-hasan-ibrahim] }

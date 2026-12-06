@@ -17,6 +17,10 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1303", calendar: julian, precision: year }, end: { edtf: "1340", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
 relations:
+  - { type: participated_in, target: event/siege-of-bejaia-1331, note: "the event record's sides field lists this participant (event/siege-of-bejaia-1331)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-bejaia-1326, note: "the event record's sides field lists this participant (event/siege-of-bejaia-1326)", sources: [source/tarikh-ibn-khaldun-ibar] }
+  - { type: participated_in, target: event/siege-of-almeria-1309, note: "the event record's sides field lists this participant (event/siege-of-almeria-1309)", sources: [source/tarikh-ibn-khaldun-ibar] }
+  - { type: participated_in, target: event/siege-of-algeciras-1309, note: "the event record's sides field lists this participant (event/siege-of-algeciras-1309)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-hakim-bi-amr-illah, sources: [source/tarikh-khulafa-minhaj-1434] }
 external_ids: { wikidata: Q285426 }

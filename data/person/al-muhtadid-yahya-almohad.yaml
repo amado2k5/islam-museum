@@ -26,6 +26,7 @@ status:
   review: published
   completeness: 3
 relations:
+  - { type: participated_in, target: event/siege-of-alaro-1229, note: "the event record's sides field lists this participant (event/siege-of-alaro-1229)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/loss-of-merida-626, note: "the event record's sides field lists this participant (event/loss-of-merida-626)", sources: [source/nafh-tib-maqqari] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari] }
   - { type: successor_of, target: person/al-adil-abdallah-almohad, sources: [source/bayan-mughrib-idhari] }

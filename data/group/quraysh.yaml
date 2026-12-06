@@ -23,6 +23,7 @@ story_roles:
 labelled:
   - { label: { en: "Quraysh — 'the tribe' par excellence in the sources", ar: "قريش" }, by: "the Islamic sources", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: participated_in, target: event/sariyya-of-abu-ubayda-to-sif-al-bahr, note: "the event record's sides field lists this participant (event/sariyya-of-abu-ubayda-to-sif-al-bahr)", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/qusayy-takes-mecca, note: "the event record's sides field lists this participant (event/qusayy-takes-mecca)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/qalb-jazirat-al-arab, source/ikhbar-al-kiram] }
   - { type: participated_in, target: event/preparation-for-uhud, note: "the event record's sides field lists this participant (event/preparation-for-uhud)", sources: [source/mubarakpuri-raheeq] }
   - { type: participated_in, target: event/muslim-quraysh-war, note: "the event record's sides field lists this participant (event/muslim-quraysh-war)", sources: [source/ibn-ishaq-guillaume] }

@@ -12,6 +12,7 @@ summary:
   id: "Sebuah negara yang didirikan di Afrika pada tahun 1880-an."
 wings: []
 relations:
+  - { type: participated_in, target: event/second-battle-of-agordat-1893, note: "the event record's sides field lists this participant (event/second-battle-of-agordat-1893)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/first-battle-of-agordat-1890, note: "the event record's sides field lists this participant (event/first-battle-of-agordat-1890)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-sar-weha-1888, note: "the event record's sides field lists this participant (event/battle-of-sar-weha-1888)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-rejaf-1897, note: "the event record's sides field lists this participant (event/battle-of-rejaf-1897)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

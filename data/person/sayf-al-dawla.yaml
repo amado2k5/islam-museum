@@ -23,6 +23,8 @@ external_ids: { wikidata: "Q2544585" }
 born: { edtf: "916", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q2544585 (P569, a statement with a reference), item revision 2568778477.", sources: [source/wikidata] }
 died: { edtf: "967", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q2544585 (P570, a statement with a reference), item revision 2568778477.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/sayf-dawla-domesticos-342, note: "the event record's sides field names this commander (event/sayf-dawla-domesticos-342)", sources: [source/muntazam-ibn-al-jawzi] }
+  - { type: participated_in, target: event/sayf-dawla-disaster-339, note: "the event record's sides field names this commander (event/sayf-dawla-disaster-339)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: born_in, target: place/aleppo, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q41183)" }
 sources: [source/shadharat-dhahab, source/muntazam-ibn-al-jawzi, source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab]
 status:

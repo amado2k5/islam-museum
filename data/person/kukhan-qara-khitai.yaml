@@ -25,6 +25,7 @@ died:
   derived: true
   note: "توفي في رجب سنة سبع وثلاثين وخمسمائة {cite:shadharat-dhahab p. 594}؛ التحويل مشتق."
 relations:
+  - { type: participated_in, target: event/sanjar-qara-khitai-defeat-536, note: "the event record's sides field names this commander (event/sanjar-qara-khitai-defeat-536)", sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/fars, confidence: low, note: "Associated with فارس per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research

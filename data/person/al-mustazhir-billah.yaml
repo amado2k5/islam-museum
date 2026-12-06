@@ -32,6 +32,9 @@ sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/wik
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/siege-of-arqa-1099, note: "the event record's sides field lists this participant (event/siege-of-arqa-1099)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-acre-1104, note: "the event record's sides field lists this participant (event/siege-of-acre-1104)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/siege-of-acre-1103, note: "the event record's sides field lists this participant (event/siege-of-acre-1103)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/franks-tripoli-503, note: "the event record's sides field lists this participant (event/franks-tripoli-503)", sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: participated_in, target: event/franks-jerusalem-492, note: "the event record's sides field names this commander (event/franks-jerusalem-492)", sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab] }
   - { type: participated_in, target: event/battle-of-ramla-1102, note: "the event record's sides field lists this participant (event/battle-of-ramla-1102)", sources: [source/kamil-ibn-al-athir] }

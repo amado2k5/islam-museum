@@ -12,6 +12,7 @@ summary:
   id: "Cañan (1479–1716) adalah entitas yang menganeksasi tanah-tanah yang tersebar di seluruh dunia dan diperintah secara setara oleh raja-raja Spanyol."
 wings: []
 relations:
+  - { type: participated_in, target: event/siege-of-bejaia, note: "the event record's sides field lists this participant (event/siege-of-bejaia)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/castille-war-1578, note: "the event record's sides field lists this participant (event/castille-war-1578)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/capture-of-la-mamora-1614, note: "the event record's sides field lists this participant (event/capture-of-la-mamora-1614)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-saint-monica-1561, note: "the event record's sides field lists this participant (event/battle-of-saint-monica-1561)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

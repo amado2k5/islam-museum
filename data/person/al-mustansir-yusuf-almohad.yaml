@@ -21,6 +21,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch99
 relations:
+  - { type: participated_in, target: event/siege-of-alcacer-do-sal-1217, note: "the event record's sides field lists this participant (event/siege-of-alcacer-do-sal-1217)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari, source/encyclopaedia-of-islam-2] }
   - { type: successor_of, target: person/muhammad-al-nasir-almohad, sources: [source/bayan-mughrib-idhari, source/encyclopaedia-of-islam-2] }
   - { type: ruled_over, target: place/maghreb, note: "Almohad caliph succeeding his father al-Nasir.", sources: [source/wafayat-ayan], confidence: high }

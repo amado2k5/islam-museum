@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-bar-1674, note: "the event record's sides field lists this participant (event/siege-of-bar-1674)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/great-siege-of-tangier-1684, note: "the event record's sides field lists this participant (event/great-siege-of-tangier-1684)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/fall-of-plered-1677, note: "the event record's sides field lists this participant (event/fall-of-plered-1677)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/conquest-neuhausl-1074, note: "the event record's sides field lists this participant (event/conquest-neuhausl-1074)", sources: [source/dawlat-uthmaniyya-salabi] }
