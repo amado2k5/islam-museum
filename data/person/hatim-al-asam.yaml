@@ -1,0 +1,12 @@
+id: person/hatim-al-asam
+class: person
+label: { ar: "حاتم الأصم" }
+summary:
+  ar: "حاتم بن عنوان الأصم من أهل بلخ، اشتهر بالورع والتقشف والزهد والتقلل. أسند الحديث عن شقيق البلخي وشداد بن حكيم، وروى عنه حمدان بن ذي النون ومحمد بن فارس. قدم بغداد واجتمع بأحمد بن حنبل، وغلب عليه اسم الصمم."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-14" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/balkh, note: "شاهد المصدر: من أهل بلخ — vol. 2 p. 26", sources: [source/wafayat-ihsan-abbas] }
+  - { type: student_of, target: person/shaqiq-al-balkhi, note: "شاهد المصدر: واسند الحديث عن شقيق البلخي — vol. 2 p. 26", sources: [source/wafayat-ihsan-abbas] }
+  - { type: student_of, target: person/shadad-ibn-hakim, note: "شاهد المصدر: وشداد بن حكيم البلخي — vol. 2 p. 26", sources: [source/wafayat-ihsan-abbas] }

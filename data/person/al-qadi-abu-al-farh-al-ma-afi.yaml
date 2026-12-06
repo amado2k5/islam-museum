@@ -1,0 +1,10 @@
+id: person/al-qadi-abu-al-farh-al-ma-afi
+class: person
+label: { ar: "القاضي أبو الفرح المعافى" }
+summary:
+  ar: "حكى القاضي أبو الفرح المعافى في كتابه الجليس والأنيس خطبة للحجاج بن يوسف عند إرادته الخروج."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-14" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-jalis-walanis-f28f7b537fbf, note: "شاهد المصدر: حكى القاضي أبو الفرح المعافى في كتاب الجليس والأنيس — vol. 2 p. 32", sources: [source/wafayat-ihsan-abbas] }
