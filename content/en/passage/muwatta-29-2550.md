@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2550
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2550.md}
 ---
-## Summary
-Malik said: the practice among us is that when a slain person is found among a people in a village or elsewhere, the nearest people to him in house or place are not held liable, because a slain person may be killed and then placed at the door of a people to smear them with it; no one should be held liable for such a thing. {cite:muwatta-maruf-1997 p.443}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qawad|retaliation (qawad)]].
+## Summary
+Malik said: Our ruling is that if the slain person is found among a group in a village or elsewhere, the closest people to him are not taken from a home or place; because the victim may be killed and then thrown at the door of a group to be stained, so no one should be held accountable for such a thing. {cite:muwatta-maruf-1997 p.443}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qawad|qawad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 2550. {cite:muwatta-maruf-1997 2550} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2550}

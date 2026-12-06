@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2754
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2754.md}
 ---
-## Summary
-Malik transmits from Nafi, from Abdullah ibn Umar, that when he found any of his household playing backgammon, he struck them and broke it. {cite:muwatta-maruf-1997 p.548}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]]. Built on in the chapters on [[concept/nard|backgammon (nard)]].
+## Summary
+Malik narrates from Nafi' from Abdullah ibn Umar that whenever he found someone from his family playing the dice, he would hit and break it. {cite:muwatta-maruf-1997 p.548}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]. And it is built on it in doors [[concept/nard|nard]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2754. {cite:muwatta-maruf-1997 2754} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2754}

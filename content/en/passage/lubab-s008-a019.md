@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a019
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s008-a019.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Anfal 8:19, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "If you seek a revelation" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «إن تستفتحوا».
+If you seek the opening of the verse, Al-Hakim narrated from Abdullah ibn Tha'labah ibn Saghir who said: The opener was Abu Jahl, for when the people met, he said: O Allah, wherever He severs family ties and brings what he does not know, then he will bring it tomorrow. That was an opening (Istiftah), and Allah revealed: If you seek opening, then victory has come to you up to His saying, 'And Allah is with the believers.' [19] Ibn Abi Hatim narrated from Atiyah who said: Abu Jahl said: O Allah, grant victory to the two groups and honor the two divisions, so it was revealed.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Anfal, verse 19. The verse [[passage/quran-8-19|8-19]].
 
-إن تستفتحوا الآية روى الحاكم عن عبد الله بن ثعلبة ابن صغير قال كان المستفتح أبا جهل فإنه قال حين التقى القوم اللهم أينا كان أقطع لرحم وأتى بما لا يعرف فاحنه الغداة وكان ذلك استفتاحا فأنزل الله إن تستفتحوا فقد جاءكم الفتح إلى قوله وأن الله مع المؤمنين [19] أخرج ابن أبي حاتم عن عطية قال قال أبو جهل اللهم انصر أعز الفئتين وأكرم الفرقتين فنزلت
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-8-19|Qur'an 8-19]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 8:19. {cite:lubab-nuqul-shamela-2247 8:19} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 8:19}

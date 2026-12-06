@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1803
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1803.md}
 ---
-## موجز
-مالک نے اس شخص کے بارے میں کہا جس نے لونڈی اس شرط پر خریدی کہ وہ اسے نہ بیچے گا، نہ ہبہ کرے گا، یا اس جیسی کوئی شرط: خریدار کے لیے اس سے ہم بستری مناسب نہیں، کیونکہ اس کے لیے اسے بیچنا یا ہبہ کرنا جائز نہیں۔ جب وہ اس پر ایسا اختیار نہیں رکھتا تو وہ اس کا مکمل مالک نہیں، کیونکہ اس میں اس پر ایسی چیز مستثنیٰ کی گئی جو دوسرے کے ہاتھ میں ہے۔ جب یہ شرط داخل ہو جائے تو معاملہ درست نہیں، اور وہ مکروہ بیع ہے۔ {cite:muwatta-maruf-1997 p.138} {cite:muwatta-maruf-1997 p.139}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے کہا کہ جو شخص غلام لڑکی کو اس شرط پر خریدتا ہے کہ وہ اسے نہ بیچے یا دے یا اسی طرح کی شرائط پر ہو: خریدار کو اس کے ساتھ جنسی تعلق نہ رکھنا چاہیے۔ کیونکہ اس کے لیے اسے بیچنا یا دینا جائز نہیں۔ اگر وہ مالک نہ ہو تو وہ مکمل مالک نہیں ہے کیونکہ اسے کسی اور نے اپنی ملکیت سے محروم کر دیا ہے۔ اگر یہ شرط شامل کی جائے تو یہ جائز نہیں اور اسے ناپسندیدہ فروخت سمجھا جاتا ہے۔ {cite:muwatta-maruf-1997 p.138} {cite:muwatta-maruf-1997 p.139}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1803 میں موجود ہے۔ {cite:muwatta-maruf-1997 1803} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1803}

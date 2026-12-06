@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1508
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1508.md}
 ---
-## موجز
-مالک، ابن شہاب سے روایت کرتے ہیں کہ زید بن ثابت نے کہا: جب مرد اپنی بیوی سے ہم بستری کرے اور ان دونوں پر پردے لٹکا دیے جائیں تو مہر واجب ہو جاتا ہے۔ {cite:muwatta-maruf-1997 p.33}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/zayd-ibn-thabit|زید بن ثابت]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک ابن شہاب سے روایت کرتے ہیں کہ زید بن ثابت نے فرمایا: اگر مرد اپنی بیوی کے ساتھ داخل ہو اور اس پر پردے ڈال دیے جائیں تو جہیز واجب ہو جاتا ہے۔ {cite:muwatta-maruf-1997 p.33}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/zayd-ibn-thabit|زید بن ثابت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1508 میں موجود ہے۔ {cite:muwatta-maruf-1997 1508} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1508}

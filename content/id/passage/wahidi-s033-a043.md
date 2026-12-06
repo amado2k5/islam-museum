@@ -2,17 +2,17 @@
 id: passage/wahidi-s033-a043
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s033-a043.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Ahzab 33:43, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dialah yang mengirimkan berkat kepadamu dan para malaikat-Nya" — disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «هو الذي يصلي عليكم وملائكته».
+Mujahid berkata: Ketika ayat itu diwahyukan: {Memang, Allah dan malaikat-Nya mengirimkan berkah kepada Nabi} Abu Bakr berkata: Allah tidak memberikan apa pun yang baik kepadamu kecuali kita bersekutu dengan-Nya, maka terlihat: {Dialah yang mengirimkan berkah kepadamu dan para malaikat-Nya}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Ahzab, ayat 43. Ayat [[passage/quran-33-43|33-43]].
 
-قال مجاهد: لما نزلت: {إن الله وملائكته يصلون على النبي} الآية قال أبو بكر: ما أعطاك الله من خير إلا أشركنا فيه، فنزلت: {هو الذي يصلي عليكم وملائكته}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-33-43|Al-Qur'an 33-43]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 33:43. {cite:asbab-nuzul-wahidi-shamela-11314 33:43} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 33:43}

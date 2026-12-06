@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2615
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2615.md}
 ---
-## موجز
-مالک کا قول: مجھے پہنچا کہ عمر بن الخطاب نے فرمایا: ركبہ میں ایک رات مجھے شام کے دس گھروں سے زیادہ محبوب ہے۔ مالک کہتے ہیں: ان کی مراد عمر اور بقا کی درازی تھی، اور شام میں طاعون کی شدت۔ محقق ذکر کرتے ہیں کہ رکبہ طائف کی وادیوں میں سے ایک وادی ہے۔ {cite:muwatta-maruf-1997 p.477}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[place/rukba|رکبہ]]، و[[place/al-sham|بلادِ شام]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/taun|طاعون]]۔
+## خلاصہ
+مالک نے فرمایا: میں نے سنا ہے کہ عمر بن خطاب نے فرمایا: میرے پاس رکبہ میں ایک رات ہے جو میرے لیے شام کی دس آیات سے زیادہ محبوب ہے۔ مالک نے فرمایا: اس کا مطلب ہے طویل عمر اور بقا کے لیے، اور لیونٹ میں وبا کی شدت کی وجہ سے۔ تصدیق کنندہ میں ذکر ہے کہ رکبہ طائف کی وادیوں میں سے ایک وادی ہے۔ {cite:muwatta-maruf-1997 p.477}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/rukba|rukba]]، و [[place/al-sham|لیوانت]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/taun|taun]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 2615 میں موجود ہے۔ {cite:muwatta-maruf-1997 2615} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2615}

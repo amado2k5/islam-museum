@@ -2,17 +2,17 @@
 id: passage/wahidi-s041-a030
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s041-a030.md}
 ---
 
-## Summary
-Fussilat 41:30 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Gerçekten de, 'Rabbimiz Allah'tır' diyen ve sonra da yerinde duranlar" — El-Vahidi'nin 'Kur'an'ın Vahyinin Nedenleri'nde buradan yer alır:
 
-The verse, in al-Wahidi's heading: «إن الذين قالوا ربنا الله ثم استقاموا».
+Ata, İbn Abbas'tan şöyle dedi: Bu ayet Ebu Bekir el-Siddik hakkında indirilmiştir—çünkü karikçiler şöyle dediler: Rabbimiz Allah'tır, melekler O'nun kızlarıdır ve bunlar Allah'ın nezdinde aracılarımızdır, fakat doğru kalmadılar. Yahudiler dediler ki: Rabbimiz Allah'tır, Uzair onun oğludur, Muhammed peygamber değildir, ama onlar dik kaldılar. Ebu Bekir dedi ki: Rabbimiz yalnızca Allah'tır, ortağı yoktur, Muhammed O'nun kulu, elçisidir ve sağlamdır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Fussilat suresi, 30. ayet. Ayet [[passage/quran-41-30|41-30]].
 
-قال عطاء عن ابن عباس: نزلت هذه الآية في أبي بكر الصديق- وذلك أن المشركين قالوا: ربنا الله والملائكة بناته وهؤلاء شفعاؤنا عند الله فلم يستقيموا، وقالت اليهود: ربنا الله وعزير ابنه ومحمد - ليس بنبي فلم يستقيموا، وقال أبو بكر- ربنا الله وحده لا شريك له، ومحمد- عبده ورسوله واستقام.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-41-30|Kur'an 41-30]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 41:30'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 41:30} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 41:30}

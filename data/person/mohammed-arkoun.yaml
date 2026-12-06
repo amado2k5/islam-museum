@@ -33,6 +33,8 @@ died:
   sources: [source/tdv-arkoun-muhammed, source/wikipedia-mohammed-arkoun]
 relations:
   - { type: died_in, target: place/casablanca, sources: [source/tdv-arkoun-muhammed] }
+  - { type: authored, target: work/al-fikr-al-islami-qiraa-ilmiyya, note: "author of the work al-Fikr al-Islami: Qira'a 'Ilmiyya (Islamic Thought: A Scientific Reading); the work record's authors field names this record", sources: [source/wikipedia-al-fikr-al-islami-qiraa-ilmiyya-ar, source/archive-org-al-fikr-al-islami-arkoun-1987] }
+  - { type: authored, target: work/pour-une-critique-de-la-raison-islamique, note: "author of the work Pour une critique de la raison islamique; the work record's authors field names this record", sources: [source/openlibrary-pour-une-critique-raison-islamique-1984, source/wikipedia-mohamed-arkoun-fr, source/openlibrary-min-al-ijtihad-arkoun-1991] }
 faith:
   - value: unknown
     basis: unknown

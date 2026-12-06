@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a142
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a142.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:142, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Orang bodoh di antara umat akan berkata" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «سيقول السفهاء من الناس».
+Muhammad ibn Ahmad ibn Ja'far berkata kepada kita, ia berkata: Zahir ibn Ahmad berkata kepada kita, dia berkata: Al-Hasan ibn Muhammad ibn Mus'ab berkata kepada kita: Yahya ibn Hakim berkata kepada kita: Abdullah ibn Raja' berkata kepada kita: Isra'il memberitahu kita dari Abu Ishaq dari Al-Bara' yang berkata: Ketika Rasulullah tiba—dia berdoa ke Yerusalem selama enam belas atau tujuh belas bulan, dan Rasulullah suka menghadapi Ka'bah. Maka Allah mewahyukan: {Kami pasti akan melihat wajahmu berubah di langit} dan seterusnya di akhir ayat itu. Orang bodoh di antara umat—siapa orang Yahudi—berkata: Mengapa mereka berpaling dari kibla yang mereka jalani? Allah berfirman: {Katakan, kepada Allah timur dan barat} hingga akhir ayat yang diceritakan oleh al-Bukhari dari Abdullah ibn Raja'.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 142. Ayat [[passage/quran-2-142|2-142]].
 
-أخبرنا محمد بن أحمد بن جعفر قال: أخبرنا زاهر بن أحمد قال: أخبرنا الحسن بن محمد بن مصعب قال: حدثنا يحيى بن حكيم قال: حدثنا عبد الله بن رجاء قال: حدثنا إسرائيل عن أبي إسحاق عن البراء قال: لما قدم رسول الله - فصلى نحو بيت المقدس ستة عشر شهرا أو سبعة عشر شهرا وكان رسول الله- يحب أن يتوجه نحو الكعبة، فأنزل الله: {قد نرى تقلب وجهك في السماء} إلى آخر الآية، فقال السفهاء من الناس - وهم اليهود - ما ولاهم عن قبلتهم التي كانوا عليها؟ قال الله: {قل لله المشرق والمغرب} إلى آخر الآية، رواه البخاري عن عبد الله بن رجاء.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-142|Al-Qur'an 2-142]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 2:142. {cite:asbab-nuzul-wahidi-shamela-11314 2:142} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:142}

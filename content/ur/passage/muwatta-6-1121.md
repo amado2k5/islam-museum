@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1121
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1121.md}
 ---
-## موجز
-مالک، ابن شہاب سے، وہ سعید بن المسیب سے روایت کرتے ہیں کہ انہوں نے کہا: جو نفلی بدنہ ہانکے پھر وہ زخمی ہو جائے اور وہ اسے ذبح کر کے لوگوں کے درمیان چھوڑ دے کہ وہ اسے کھائیں، تو اس پر کچھ نہیں۔ اور اگر وہ خود اس میں سے کھائے یا کسی کو کھانے کا حکم دے تو وہ اس کا تاوان دے گا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1216) اور سوید (527) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.512} {cite:muwatta-maruf-1997 p.513}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]۔
+## خلاصہ
+مالک نے ابن شہاب سے سعید بن المسیب سے روایت کی ہے کہ انہوں نے فرمایا: جو شخص اپنی مرضی سے لاش بھیجے اور وہ خراب ہو جائے اور اسے ذبح کر دے اور پھر اسے لوگوں کے درمیان چھوڑ دے کہ وہ کھائیں، تو اس پر کچھ ادا کرنے کی ضرورت نہیں۔ اگر وہ اس سے کھاتا ہے یا کسی کو کھانے کا حکم دیتا ہے تو اسے جرمانہ ادا کرنا ہوگا۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت ملک ابو مصعب (1216) اور سوید (527) سے کی ہے۔ {cite:muwatta-maruf-1997 p.512} {cite:muwatta-maruf-1997 p.513}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1121 میں موجود ہے۔ {cite:muwatta-maruf-1997 1121} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1121}

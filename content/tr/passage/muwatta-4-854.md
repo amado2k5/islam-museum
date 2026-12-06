@@ -2,12 +2,15 @@
 id: passage/muwatta-4-854
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-4-854.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-4-854.md}
 ---
 
 ## Özet
-Malik'e bir ifade: Ve alimler bunu kaçırılmış bir namaz olarak görürler, tıpkı Allah'ın dediği gibi: 'Yani aranızda kim hasta ya da yolculukta ise, o zaman son günlerin 'iddesi [[passage/quran-2-184|'dir (El-Bakarah 184]]) ve bunu onun soyunun korkusuyla bir hastalık olarak görürler. Doğrulayıcı, bunu Malik, Ebu Musab ve Suveyd'den (467) anlattığını belirtir. {cite:muwatta-maruf-1997 p.413}
+Malik'e bir söz: Ve alimler bunu bir yargı meselesi olarak görürler, Allah'ın dediği gibi: Aranızda kim hastaysa ya da yolculuktasa, eşit sayıda diğer gün [[passage/quran-2-184|El-Bekarah 184]], ve bunu onun çocukları için korkuyla bir hastalık olarak görürler. Doğrulayıcı, bunu Malik, Abu Mus'ab ve Suwayd'den anlattığını belirtir (467). {cite:muwatta-maruf-1997 p.413}
 
 ## Müzedeki konumu
-Oruç Kitabı olan Muwatta [[passage/muwatta-kitab-04-siyam|'da yer]] almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahseder. Ayrıca Fidya [[concept/fidya|ve]] Qada al [[concept/qada-al-sawm|Sawm bölümlerinde de üzerine inşa]] edilmiştir.
+içine girer [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Oruç Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/fidya|fidya]]، و [[concept/qada-al-sawm|qada al sawm]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 854 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 854} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 854}

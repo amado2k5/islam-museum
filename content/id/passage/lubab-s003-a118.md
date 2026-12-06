@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a118
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s003-a118.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Al 'Imran 3:118, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Wahai kalian yang telah percaya, janganlah menerima [wahyu]" — hal ini muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang topik ini:
 
-The verse, in al-Suyuti's heading: «يا أيها الذين آمنوا لا تتخذوا».
+Wahai kalian yang telah beriman, janganlah mereka mengambil. Ibn Jarir dan Ibn Ishaq menceritakan dari Ibn Abbas: Dia berkata: Dulu ada pria di antara Muslim yang mengikuti sesama orang Yahudi karena kebaikan dan persahabatan mereka di masa pra-Islam, maka Allah mewahyukan kepada mereka dengan melarang mereka dari perpecahan batin dan takut akan perpecahan terhadap mereka. Wahai kamu yang beriman, janganlah kamu mengambil sahabat dekat selain diri sendiri. Ayat
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Imran, ayat 118. Ayat [[passage/quran-3-118|3-118]].
 
-يا أيها الذين آمنوا لا تتخذوا أخرج ابن جرير وابن أسحق عن ابن عباس قال كان رجال من المسلمين يواصلون رجالا من يهود لما كان بينهم من الجوار والحلف في الجاهلية فأنزل الله فيهم ينهاهم عن مباطنتهم تخوف الفتنة عليهم يا أيها الذين آمنوا لا تتخذوا بطانة من دونكم الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-3-118|Al-Qur'an 3-118]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 3:118. {cite:lubab-nuqul-shamela-2247 3:118} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 3:118}

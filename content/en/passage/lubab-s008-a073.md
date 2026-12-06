@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a073
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s008-a073.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Anfal 8:73, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And those who disbelieve" — is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «والذين كفروا».
+And those who disbelieved, the verse was narrated by Ibn Jarir and Abu al-Sheikh from Al-Suddi from Abu Malik who said: A man said, We inherit our kinship ties to the polytheists, so it was revealed. And those who disbelieve, some of them are allies of one another.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Anfal, verse 73. The verse [[passage/quran-8-73|8-73]].
 
-والذين كفروا الآية أخرج ابن جرير وأبو الشيخ عن السدي عن أبي مالك قال قال رجل نورث أرحامنا المشركين فنزلت والذين كفروا بعضهم أولياء بعض ك
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-8-73|Qur'an 8-73]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 8:73. {cite:lubab-nuqul-shamela-2247 8:73} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 8:73}

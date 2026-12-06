@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1956
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1956.md}
 ---
-## Summary
-Malik says: the practice among us about a group who buy goods, cloth or slaves, and a man hears of it and says to one of them: I have heard the nature and the state of the cloth you bought from so-and-so; would you accept that I profit you by so much on your share? He says yes. He profits him, and becomes a partner of the group in his place. When he looks at it, he finds it ugly and overpriced. Malik said: that binds him, and he has no option in it, if he bought it according to a known sample and description. {cite:muwatta-maruf-1997 p.200}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/bay|sale]].
+## Summary
+Malik said: The matter among our people is to buy goods, whether slaves or slaves. A man hears this and says to one of them: The sheep I bought from so-and-so has reached me in his nature and order. May I grant you such and such a share in your share? He says: Yes. He will earn it and become a partner for the people in his place. If he sees it, he sees it as ugly and exploits it. Malik said: That is necessary for him, and he has no choice in it, if he buys it according to a known and proper method. {cite:muwatta-maruf-1997 p.200}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1956. {cite:muwatta-maruf-1997 1956} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1956}

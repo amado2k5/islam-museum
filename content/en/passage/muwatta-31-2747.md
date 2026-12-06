@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2747
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2747.md}
 ---
-## Summary
-Malik transmits from Abu al-Zinad, from al-A'raj, from Abu Hurayra, from the Messenger of God, the same. {cite:muwatta-maruf-1997 p.545}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan, Abu al-Zinad]], [[person/al-araj|al-A'raj]], [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[concept/ruya|dreams (ruya)]].
+## Summary
+Malik narrates from Abu al-Zinad from al-Araj from Abu Huraira from the Messenger of Allah with something similar. {cite:muwatta-maruf-1997 p.545}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/al-araj|al araj]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[concept/ruya|ruya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2747. {cite:muwatta-maruf-1997 2747} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2747}

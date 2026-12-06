@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1409
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-10-1409.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id from Sa'id ibn al-Musayyab, who used to say: whatever pierces the animal, there is no harm in it when you are compelled to it. {cite:muwatta-maruf-1997 p.632}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-10-dhaba-ih|the Muwatta, Book of Slaughtering]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]] and [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]]. Built on in the chapters on [[practice/dhabh|slaughtering]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Sa'id ibn Al-Musayyib that he used to say: What is slaughtered with it is a little, there is no harm in it, if you are compelled to do so. {cite:muwatta-maruf-1997 p.632}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-10-dhaba-ih|Al-Muwatta, Book of Sacrifices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1409. {cite:muwatta-maruf-1997 1409} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1409}

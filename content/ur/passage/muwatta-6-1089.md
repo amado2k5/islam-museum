@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1089
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1089.md}
 ---
-## موجز
-سعی میں صفا سے آغاز کے باب کی پہلی حدیث۔ مالک، جعفر بن محمد بن علی سے، وہ اپنے والد سے، وہ جابر بن عبداللہ سے روایت کرتے ہیں کہ انہوں نے رسول اللہ کو سنا جب آپ مسجد سے نکل کر صفا کی طرف جا رہے تھے، آپ فرما رہے تھے: ہم اسی سے شروع کریں گے جس سے اللہ نے شروع کیا، پس آپ نے صفا سے آغاز کیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1311) نے روایت کیا، اور یہ جابر کے طویل حج والے حدیث کے مسلم وغیرہ کے طرق میں ہے۔ {cite:muwatta-maruf-1997 p.499}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و[[person/jafar-al-sadiq|جعفر بن محمد الصادق]]، و[[person/muhammad-al-baqir|محمد بن علی بن الحسین ⁦(الباقر)⁩]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]۔ ویُبنی علیه فی ابواب [[practice/sai|سعی]]۔
+## خلاصہ
+پہلا حدیث صاعی میں صفا سے شروع ہونے کے بارے میں ہے۔ مالک نے یہ حدیث جعفر بن محمد بن علی سے ان کے والد سے جابر بن عبداللہ سے بیان کی ہے، جنہوں نے فرمایا: میں نے رسول اللہ کو مسجد سے نکلتے ہوئے سنا کہ صفا نے کہا: ہم اس سے شروع کرتے ہیں جو اللہ نے شروع کیا، تو انہوں نے صفا سے آغاز کیا۔ مصدق میں ذکر ہے کہ انہوں نے یہ ملک ابو مصعب (1311) سے روایت کی، اور یہ کہ یہ مسلم اور جابر کی زنجیروں سے طویل حج کی حدیث میں ہے۔ {cite:muwatta-maruf-1997 p.499}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و [[person/jafar-al-sadiq|جعفر بن محمد الصادق]]، و [[person/muhammad-al-baqir|محمد بن علی ابن حسین ابن علی ابن ابی طالب ⁦(الباقر)⁩]]، و [[person/muslim-ibn-al-hajjaj|مسلم ابن الحجاج]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sai|sai]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1089 میں موجود ہے۔ {cite:muwatta-maruf-1997 1089} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1089}

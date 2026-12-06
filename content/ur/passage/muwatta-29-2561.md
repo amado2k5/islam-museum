@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2561
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2561.md}
 ---
-## موجز
-مالک کا قول اس شخص کے بارے میں جو کسی آدمی کو پکڑے اور دوسرا اسے مارے تو وہ وہیں مر جائے: اگر اس نے اسے پکڑا اور وہ جانتا تھا کہ وہ اسے قتل کرنا چاہتا ہے تو دونوں قتل کیے جائیں گے۔ اور اگر اس نے اسے پکڑا اور وہ سمجھتا تھا کہ وہ صرف وہ مار مارنا چاہتا ہے جو لوگ مارتے ہیں، جسے قتل کا ارادہ نہ سمجھا جائے، تو قاتل قتل کیا جائے گا، اور پکڑنے والے کو سخت ترین سزا دی جائے گی اور ایک سال قید کیا جائے گا، اور اس پر قتل نہیں ہوگا۔ {cite:muwatta-maruf-1997 p.446}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/qisas|قصاص]]۔
+## خلاصہ
+مالک نے کہا کہ ایک آدمی نے ایک آدمی کو پکڑ کر مارا، اور وہ اس کی جگہ مر گیا: اگر وہ اسے یہ سوچتے ہوئے پکڑے کہ وہ سب کے ساتھ اسے مارنا چاہتا ہے۔ اور اگر وہ اسے یہ سوچتے ہوئے پکڑے کہ وہ صرف لوگوں کو مارنا چاہتا ہے، تو وہ نہیں دیکھتا کہ وہ اسے مارنے کا ارادہ رکھتا ہے، کیونکہ وہ قاتل کو مار دیتا ہے، اور جو اسے پکڑے ہوئے ہے اسے سخت ترین سزا اور ایک سال قید کی سزا دی جاتی ہے، اور وہ قتل کرنے کا ذمہ دار نہیں ہوتا۔ {cite:muwatta-maruf-1997 p.446}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qisas|qisas]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2561 میں موجود ہے۔ {cite:muwatta-maruf-1997 2561} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2561}

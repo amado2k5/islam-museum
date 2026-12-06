@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2812
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2812.md}
 ---
-## موجز
-مالک، محمد بن المنکدر سے، وہ امیمہ بنت رقیقہ سے روایت کرتے ہیں کہ انہوں نے کہا: میں کچھ عورتوں کے ساتھ رسول اللہ کے پاس آئی تاکہ اسلام پر بیعت کریں، تو ہم نے شرط رکھی کہ ہم اللہ کے ساتھ کسی کو شریک نہیں کریں گی، چوری نہیں کریں گی، زنا نہیں کریں گی، اپنی اولاد قتل نہیں کریں گی، کوئی جھوٹا بہتان نہیں باندھیں گی، اور کسی معروف کام میں آپ کی نافرمانی نہیں کریں گی۔ آپ نے فرمایا: جس کی تم میں طاقت ہو اور جتنی تم استطاعت رکھو۔ پھر انہوں نے ہاتھ سے بیعت کرنے کی پیشکش کی تو آپ نے فرمایا: میں عورتوں سے مصافحہ نہیں کرتا، اور سو عورتوں سے میرا کہنا ایک عورت سے کہنے کی مانند ہے۔ {cite:muwatta-maruf-1997 p.578}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/muhammad-ibn-al-munkadir|محمد بن المنکدر]]، و[[person/umayma-bint-ruqayqa|امیمہ بنت رقیقہ]]۔
+## خلاصہ
+مالک محمد بن المنقادر ⁦(امیمہ بنت رقہ)⁩ سے روایت کرتے ہیں کہ انہوں نے فرمایا: میں رسول اللہ کے پاس ایسی عورتوں کے ساتھ آئی ہوں جو اسلام کے لیے بیعت کر رہی تھیں، اور انہوں نے شرط رکھی کہ وہ اللہ سے کوئی تعلق نہیں رکھیں گی، چوری نہیں کریں گی، نہیں کریں گی، اپنے بچوں کو قتل نہیں کریں گی، جھوٹے الزامات نہیں لائیں گی، اور اس کی نافرمانی نہیں کریں گی۔ انہوں نے فرمایا: جتنا آپ کر سکتے ہیں اور جتنا آپ کر سکتے ہیں۔ پھر انہوں نے ان سے ہاتھ سے بیعت کی پیشکش کی، اور انہوں نے کہا کہ وہ عورتوں سے ہاتھ نہیں ملاتے، اور ان کا سو عورتوں کے بارے میں کہنا ایک عورت کے بارے میں کہنے جیسا ہے۔ {cite:muwatta-maruf-1997 p.578}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muhammad-ibn-al-munkadir|muhammad ibn al munkadir]]، و [[person/umayma-bint-ruqayqa|umayma bint ruqayqa]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2812 میں موجود ہے۔ {cite:muwatta-maruf-1997 2812} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2812}

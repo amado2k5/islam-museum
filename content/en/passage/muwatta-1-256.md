@@ -2,10 +2,15 @@
 id: passage/muwatta-1-256
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-256.md}
 ---
-## Summary
-The first hadith in the chapter on one who stands up after completing a prayer or after two rak'as. Yahya transmits from Malik from Ibn Shihab from al-A'raj from Abdullah ibn Buhayna: the Prophet led them in prayer for two rak'as, then stood without sitting for the testimony. The people stood with him, and when he finished his prayer and they waited for his salam, he said the takbir, made two prostrations while seated before the salam, and then gave salam. The editor cites al-Bukhari, Abu Dawud, al-Nasa'i, Ahmad, al-Darimi and al-Shafi'i, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.152}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abdallah-ibn-buhayna|Abdallah ibn Buhayna]], [[person/abd-al-rahman-ibn-hormoz-al-araj|Abd al-Rahman ibn Hormuz al-A'raj]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith is in the chapter on those who stand after completing the prayers or in the two rak'ahs. Yahya narrates it from Malik from Ibn Shihab from al-A'raj from Abdullah ibn Buhaynah: The Prophet prayed two rak'ahs with them, then stood and did not sit for the tashahhud, so the people stood with him. When he finished his prayer and they awaited his tasleem, he said the takbir and prostrated two prostrations while sitting before the tasleem, then he concluded. It is also narrated by the researcher in al-Bukhari (1224), Abu Dawood (1034), al-Nasa'i (3/19), Ahmad, al-Darimi, and al-Shafi'i from the chains of Malik's companions, and he refers to al-Tamhid (10/183). {cite:muwatta-maruf-1997 p.152}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdallah-ibn-buhayna|abdallah ibn buhayna]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|Abdulrahman bin Hormoz Al-Araj]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,256. {cite:muwatta-maruf-1997 1.256} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.256}

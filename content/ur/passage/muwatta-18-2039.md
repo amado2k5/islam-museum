@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2039
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-18-2039.md}
 ---
-## موجز
-یحییٰ نے کہا: مالک نے اس شخص کے بارے میں کہا جسے کسی نے مال قراض دیا، اس نے اس میں کام کیا اور نفع کمایا، پھر وہ اپنا نفع کا حصہ لینا چاہتا ہے، جبکہ مال کا مالک غائب ہے: کہا: اس کے لیے مناسب نہیں کہ وہ مال کے مالک کی موجودگی کے بغیر اس میں سے کچھ لے، اور اگر وہ کچھ لے لے تو وہ اس کا ضامن ہے، یہاں تک کہ جب وہ دونوں اسے تقسیم کریں تو وہ اسے مال کے ساتھ حساب میں شمار کیا جائے۔ {cite:muwatta-maruf-1997 p.233}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-18-qiraad|الموطأ، کتاب القراض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qiradh|القراض]]۔
+## خلاصہ
+یحییٰ نے فرمایا: مالک نے ایک شخص کے بارے میں کہا جس نے دوسرے شخص کو قرض پر پیسے دیے، اور اس نے اس پر عمل کیا اور فائدہ اٹھایا۔ وہ اپنا حصہ لینا چاہتا تھا، اور پیسے کا مالک غیر حاضر تھا۔ انہوں نے کہا: اس کے لیے مناسب نہیں کہ وہ اس سے کچھ لے لے سوائے اس کے مالک کی موجودگی کے، اور اگر وہ کچھ لے لے تو اس کا مقروض ہے، جب تک کہ وہ رقم کے ساتھ گنی نہ جائے اگر تقسیم ہو جائے۔ {cite:muwatta-maruf-1997 p.233}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-18-qiraad|الموطا، کتاب القرد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qiradh|qiradh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2039 میں موجود ہے۔ {cite:muwatta-maruf-1997 2039} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2039}

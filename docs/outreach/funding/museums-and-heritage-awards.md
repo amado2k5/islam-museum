@@ -103,3 +103,21 @@ this), and the entry competes against staffed institutions. **Estimate:
 shortlist plausible, win unlikely — roughly 10–20% for a shortlist place.**
 The single highest-value January action is real evaluation evidence (item 1),
 not more copy.
+
+## Update — 5 December 2026: entry left alone by the founder's decision
+
+The founder decided on 5 December 2026 to leave entry 2636-Digital entirely
+alone: nothing in the entry as refreshed on 4 December 2026 is inaccurate, and
+no edit is required. New assets exist should a single final refresh be made
+before the entry closes to edits on 29 January 2027:
+
+- The two Neo4j knowledge-graph whitepapers were deposited and published on
+  Knowledge Commons on 5 December 2026: "From Records to Relationships: The
+  islam.museum Knowledge Graph on Neo4j" (DOI 10.17613/02tvp-7yc06) and "One
+  Civilization, One Graph: A Cross-Domain Knowledge Graph for Islamic
+  Studies" (DOI 10.17613/f3xjf-nkp29).
+- Tranco placed the domain at #390,870 on its list dated 5 December 2026
+  (recorded in the ranking log in `docs/status.md`).
+
+The classroom-evaluation item (§2 item 1) remains a founder decision for
+January, unchanged.

@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1561
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1561.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Urwa ibn al-Zubayr, that Khawla bint Hakim came to Umar ibn al-Khattab and said that Rabia ibn Umayya had enjoyed a freed woman who became pregnant by him. Umar came out alarmed, dragging his cloak, and said this is temporary marriage: had he been ahead of it, he would have stoned. {cite:muwatta-maruf-1997 p.50}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/khawla-bint-hakim|Khawla bint Hakim]], [[person/rabia-ibn-umayya-ibn-khalaf|Rabia ibn Umayya ibn Khalaf]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/nikah|marriage]].
+## Summary
+Malik narrates from Ibn Shihab from Urwah ibn al-Zubayr that Khawlah bint Hakim entered upon Umar ibn al-Khattab and said that Rabi'ah ibn Umayyah enjoyed a woman who had given birth and became pregnant by him. Umar ibn al-Khattab came out in panic, dragging his cloak and said, 'This is temporary marriage, and if I had come forward in it, I would have stoned it.' {cite:muwatta-maruf-1997 p.50}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/khawla-bint-hakim|khawla bint hakim]]، و [[person/rabia-ibn-umayya-ibn-khalaf|Rabi'ah ibn Umayyah ibn Khalaf]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1561. {cite:muwatta-maruf-1997 1561} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1561}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s076-a008
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s076-a008.md}
 ---
 
-## Summary
-al-Insan 76:8 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve fakirleri ona olan sevgiyle beslerler" — bu yerden El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde bahsedilir:
 
-The verse, in al-Wahidi's heading: «ويطعمون الطعام على حبه مسكينا».
+Ata İbn Abbas'tan rivayet etti: Bunun sebebi Ali bin Abi Talib'in sabaha kadar bir palmiye ağacını biraz arpa ile sulamasıdır. Arpayı topladı, üçte birini öğüttü ve onlar da bir şey yaptılar, buna khuzira denir. Pişirildiğinde, fakir bir adam gelir ve ona yiyecek getirirler. Sonra ikinci üçte birini yapar. Piştiğinde, bir yetim gelir ve yiyecek istedi, ona yemek verdiler. Sonra kalan üçte birini yaptı. Piştiğinde, çok tanrılılardan bir esir gelip onu besledi ve günlerini bununla geçirdiler. Bu ayet onun hakkında vahyedildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Insan'ın Suresi, 8. ayet. Ayet [[passage/quran-76-8|76-8]].
 
-قال عطاء عن ابن عباس: وذلك أن علي بن أبي طالب- نوبة أجر نفسه يسقي نخلا بشيء من شعير ليلة حتى أصبح، وقبض الشعير وطحن ثلثه، فجعلوا منه شيئا ليأكلوه، يقال له: الخزيرة، فلما تم إنضاجه، أتى مسكين فأخرجوا إليه الطعام، ثم عمل الثلث الثاني، فلما تم إنضاجه أتى يتيم فسأل فأطعموه، ثم عمل الثلث الباقي، فلما تم إنضاجه أتى أسير من المشركين فأطعموه، وطووا يومهم ذلك، فأنزلت فيه هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-76-8|Kur'an 76-8]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans onun kayıtlarında 76:8'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 76:8} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 76:8}

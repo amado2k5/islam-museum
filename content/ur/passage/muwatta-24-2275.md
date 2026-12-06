@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2275
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2275.md}
 ---
-## موجز
-مالک نے اس لونڈی کے بارے میں کہا جو حاملہ ہو اور آزاد کی جائے، اور اس کا حمل کسی غلام شوہر سے ہو، پھر اس کا شوہر آزاد ہو جائے، بچے کی ولادت سے پہلے یا بعد میں: حمل کا ولاء اس کا ہے جس نے اس کی ماں کو آزاد کیا، کیونکہ حمل پر غلامی اس کی ماں کی آزادی سے پہلے آ چکی تھی، برخلاف اس حمل کے جو ماں آزادی کے بعد اٹھائے۔ {cite:muwatta-maruf-1997 p.338}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/wala|ولاء]]۔
+## خلاصہ
+مالک نے ایک غلام عورت کے بارے میں کہا جو غلام شوہر سے حاملہ ہوتی ہے، پھر اس کے شوہر کو بچے کی پیدائش سے پہلے یا بعد میں آزاد کیا جاتا ہے: جنین کی وفاداری اس کے لیے ہے جس نے اپنی ماں کو آزاد کیا، کیونکہ حمل غلامی سے متاثر تھا اس سے پہلے کہ ماں آزاد ہوئی، برخلاف اس کے کہ ماں مخطوطے کے بعد جو ماں رکھتی ہے۔ {cite:muwatta-maruf-1997 p.338}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/wala|wala]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2275 میں موجود ہے۔ {cite:muwatta-maruf-1997 2275} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2275}

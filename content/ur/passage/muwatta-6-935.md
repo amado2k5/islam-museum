@@ -2,10 +2,15 @@
 id: passage/muwatta-6-935
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-935.md}
 ---
-## موجز
-مالک سعید بن ابی سعید المقبری سے، وہ عبید بن جریج سے روایت کرتے ہیں کہ انہوں نے عبداللہ بن عمر سے کہا: میں نے آپ کو چار کام کرتے دیکھا ہے جو آپ کے ساتھیوں میں سے کسی کو کرتے نہیں دیکھا: آپ حجرِ اسود اور رکنِ یمانی کے سوا کسی رکن کو ہاتھ نہیں لگاتے، سبتی جوتے پہنتے ہیں، زرد رنگ سے خضاب کرتے ہیں، اور جب آپ مکہ میں ہوتے ہیں تو لوگ ہلال دیکھ کر اہلال کر لیتے ہیں، مگر آپ یوم الترویہ تک اہلال نہیں کرتے۔ ابن عمر نے ہر ایک بات کا جواب دیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1068)، اسحاق الطباع، سوید، عبداللہ بن ادریس اور دوسروں نے روایت کیا۔ {cite:muwatta-maruf-1997 p.448}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/ubayd-ibn-jurayj|عبید بن جریج]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/ihlal|اہلال]]، و[[practice/tawaf|طواف]]۔
+## خلاصہ
+مالک نے سعید بن ابی سعید المقبری سے روایت کی ہے جو عبید بن جریج سے ہیں، جنہوں نے عبداللہ بن عمر سے کہا: میں نے تمہیں چار ایسی باتیں کرتے دیکھا جو تمہارے کسی ساتھی نے نہیں دیکھی: یمنی کے علاوہ کسی ستون کو نہ چھوؤ، سبتیہ کے چپل پہنو اور پیلا رنگ کرو۔ اگر تم مکہ میں ہو تو لوگ ہلال دیکھ لیں گے اور تم ہلال تک پہنچنے کے دن تک نہیں پہنچو گے۔ ابن عمر نے ہر ایک کے بارے میں جواب دیا۔ مصدق کا ذکر ہے کہ انہوں نے یہ کہانی ملک ابو مصعب (1068)، اسحاق الطباع، سوید، عبداللہ بن ادریس اور دیگر سے روایت کی۔ {cite:muwatta-maruf-1997 p.448}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/ubayd-ibn-jurayj|ubayd ibn jurayj]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihlal|ihlal]]، و [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 935 میں موجود ہے۔ {cite:muwatta-maruf-1997 935} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 935}

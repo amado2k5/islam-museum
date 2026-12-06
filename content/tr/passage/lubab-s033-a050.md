@@ -2,17 +2,17 @@
 id: passage/lubab-s033-a050
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s033-a050.md}
 ---
 
-## Summary
-al-Ahzab 33:50 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ey Peygamber, gerçekten de Senin için yasal kıldık" — bu söz El-Süyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «يا أيها النبي إنا أحللنا لك».
+Ey Peygamber, ayeti senin için yasal kıldık. El-Tirmidi bunu güzelce anlattı ve El-Hakim bunu El-Süddi aracılığıyla, Ebu Salih'ten, İbn Abbas'tan, Um Hani bint Ebi Talib'den doğruladı; Ebi Süddi şöyle dedi: "Allah'ın Elçisi bana evlenme teklif etti, ben de ondan özür diledim, o da beni affetti, böylece Allah, bizim senin için yasal kıldığımızı vahyetti: "Sizinle birlikte göç edenler, ben de onun için yasal kılmazdım, çünkü ben göç etmedim." İbn Ebi Hatim, İsmail bin Ebu Halid aracılığıyla Ebu Hani'den rivayet edilmiştir; Ebu Salih şöyle demiştir: "Ve kuzenlerin, annenin teyzeleri, annenin teyzeleri, seninle göç eden kızlar." Peygamber benimle evlenmek istedi, bu yüzden göç etmediğim için bana izin vermedi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Ahzab Suresi, 50. ayet. Ayet [[passage/quran-33-50|33-50]].
 
-يا أيها النبي إنا أحللنا لك الآية أخرج الترمذي وحسنه والحاكم وصححه من طريق السدي عن أبي صالح عن ابن عباس عن أم هانئ بنت أبي طالب قالت خطبني رسول الله فاعتذرت إليه فعذرني فأنزل الله إنا أحللنا لك إلى قوله اللاتي هاجرن معك فلم أكن أحل له لأني لم أهاجر وأخرج ابن أبي حاتم من طريق إسماعيل بن أبي خالد عن أبي صالح عن أم هانئ قالت نزلت في هذه الآية وبنات عمك وبنات عماتك وبنات خالك وبنات خالاتك اللاتي هاجرن معك أراد النبي أن يتزوجني فنهي عني إذ لم أهاجر
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-33-50|Kur'an 33-50]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 33:50'de yer alır. {cite:lubab-nuqul-shamela-2247 33:50} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 33:50}

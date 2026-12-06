@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2315
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2315.md}
 ---
-## موجز
-مالک کا قول: مکاتب کی کسی قسط کو بیچنا حلال نہیں، کیونکہ یہ دھوکا ہے: اگر مکاتب عاجز ہو جائے تو اس پر جو کچھ ہے وہ باطل ہو جاتا ہے، اور اگر وہ مر جائے یا دیوالیہ ہو جائے اور اس پر قرض ہوں تو قسط خریدنے والا قرض خواہوں کے ساتھ اپنے حصے میں سے کچھ نہیں لے گا۔ اور قسط خریدنے والا اپنے آقا کی مانند ہے، پس وہ مکاتب کے قرض خواہوں کے ساتھ اپنے غلام کی کتابت میں شریک نہیں ہوگا، اور اسی طرح وہ خراج بھی جو غلام پر مجتمع ہو۔ {cite:muwatta-maruf-1997 p.355}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے فرمایا: دفاتر سے ستارہ بیچنا جائز نہیں کیونکہ اسے غرار سمجھا جاتا ہے: اگر ستارے معذور ہو جائیں تو ان کی ذمہ داریاں منسوخ ہو جاتی ہیں، لیکن اگر وہ مر جائیں یا دیوالیہ ہو جائیں اور قرض دار ہوں تو ستارے کے خریدار کو اس کا حصہ اور مقروض نہیں ملتا۔ ستارے کا خریدار دفاتر کے مالک کی طرح ہے؛ عہدے کے مقروضوں سے اپنے خادم کو خط لکھنے کا چارج نہیں لیا جاتا، اور نہ ہی غلام پر ٹیکس لیا جاتا ہے۔ {cite:muwatta-maruf-1997 p.355}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2315 میں موجود ہے۔ {cite:muwatta-maruf-1997 2315} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2315}

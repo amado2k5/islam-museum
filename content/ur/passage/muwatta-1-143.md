@@ -2,10 +2,15 @@
 id: passage/muwatta-1-143
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-143.md}
 ---
-## موجز
-باب تیمم الجنب کا پہلا اثر۔ یحییٰ مالک سے، وہ عبدالرحمن بن حرملہ سے روایت کرتے ہیں کہ ایک شخص نے سعید بن المسیب سے پوچھا کہ جنبی تیمم کرے پھر پانی پا لے تو کیا حکم ہے؟ تو انہوں نے کہا: جب وہ پانی پائے تو آئندہ کے لیے اس پر غسل لازم ہے۔ محقق بیہقی کی سند سے ابو الزناد سے نقل کرتے ہیں کہ مدینہ کے سات فقہاء، جن میں سعید بن المسیب بھی تھے، کہتے تھے: جس نے تیمم کر کے نماز پڑھی پھر پانی پا لیا تو اس پر نماز دوبارہ نہیں، وہ آئندہ کے لیے وضو اور غسل کرے گا، اور جنابت کا تیمم اور وضو کا تیمم برابر ہیں۔ {cite:muwatta-maruf-1997 p.101} {cite:muwatta-maruf-1997 p.102}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/abd-al-rahman-ibn-harmala-al-aslami|عبدالرحمن بن حرملہ الاسلمی]]، و[[person/abu-al-zinad|عبداللہ بن ذکوان ابو الزناد]]۔ ویُبنی علیه فی ابواب [[concept/tayammum|التیمم]]۔
+## خلاصہ
+تیمم کے بارے میں پہلی روایت بڑی ناپاکی کے بارے میں۔ یحییٰ نے عبد الرحمن بن حرمالہ سے مالک سے روایت کی کہ ایک شخص نے سعید بن المسیب سے پوچھا کہ کیا وہ تیمم کرتا ہے اور پھر پانی کو چھوتا ہے، تو اس نے کہا: اگر وہ پانی تک پہنچتا ہے تو اسے جس چیز کا سامنا ہے اس کے لیے غسل کرنا چاہیے۔ المحقق نے البیحقی سے ابو الزیناد کو اپنی نقل کے سلسلے کے ذریعے روایت کی کہ مدینہ کے سات فقہاء، جن میں سعید بن المسیب بھی شامل ہیں، کہتے تھے: جو کوئی تیمم پڑھے اور پھر پانی پائے، اس پر کوئی تکرار نہیں، اور اسے وضو کرنا چاہیے جو اس کے سامنے ہو اور دھوئے۔ تیموم ایک بڑی نجاست اور وضو دونوں کی ایک قسم ہے۔ {cite:muwatta-maruf-1997 p.101} {cite:muwatta-maruf-1997 p.102}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/abd-al-rahman-ibn-harmala-al-aslami|abd al rahman ibn harmala al aslami]]، و [[person/abu-al-zinad|عبداللہ بن دھکوان ابو الزناد]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tayammum|tayammum]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,143 ہے۔ {cite:muwatta-maruf-1997 1.143} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.143}

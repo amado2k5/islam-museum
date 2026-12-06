@@ -2,10 +2,15 @@
 id: passage/muwatta-30-2584
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-30-2584.md}
 ---
-## موجز
-مالک: اور جب کچھ لوگ کسی شخص کو مارتے ہیں یہاں تک کہ وہ ان کے ہاتھوں میں مر جائے تو وہ سب اس کے بدلے قتل کیے جائیں گے۔ اور اگر وہ ان کی مار کے بعد مرے تو قسامہ ہوگا۔ اور جب قسامہ صرف ایک ہی شخص پر ہو اور اس کے سوا کوئی قتل نہ کیا جائے، اور ہمیں کوئی ایسا قسامہ معلوم نہیں جو کبھی ایک شخص کے سوا پر ہوا ہو۔ {cite:muwatta-maruf-1997 p.456} {cite:muwatta-maruf-1997 p.457}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-30-qasama|الموطأ، كتاب القسامة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qasama|قسامہ]]، و[[concept/qawad|قصاص]]۔
+## خلاصہ
+مالک نے فرمایا: اور اگر گروہ کسی آدمی کو اس وقت تک مارے جب تک وہ ان کے ہاتھ میں نہ مارا جائے، تو وہ سب کو اس کے ساتھ مار دیتے ہیں۔ اگر وہ ان پر حملہ کرنے کے بعد مر جائے تو وہ قاسمہ ہے۔ اور اگر قاسمہ صرف ایک آدمی کے لیے تھا، اور کوئی اور نہیں مارا گیا، اور ہم قصمہ کے بارے میں صرف ایک آدمی کے بارے میں جانتے ہیں۔ {cite:muwatta-maruf-1997 p.456} {cite:muwatta-maruf-1997 p.457}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-30-qasama|الموطع، کتاب تقسیمات]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qasama|qasama]]، و [[concept/qawad|qawad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2584 میں موجود ہے۔ {cite:muwatta-maruf-1997 2584} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2584}

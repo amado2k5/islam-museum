@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2139
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2139.md}
 ---
-## Summary
-Yahya said: I also heard Malik say of a slave whose master pledges him, while the slave has property: the slave's property is not part of the pledge, unless the pledgee stipulates it. {cite:muwatta-maruf-1997 p.274}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/rahn|pledge (rahn)]].
+## Summary
+He said: I heard an owner say about a servant that his master mortgages him, and the slave has wealth: the slave's wealth is not a mortgage unless stipulated by the mortgagor. {cite:muwatta-maruf-1997 p.274}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/rahn|rahn]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2139. {cite:muwatta-maruf-1997 2139} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2139}

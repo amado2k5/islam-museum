@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1652
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1652.md}
 ---
-## موجز
-مالک کہتے ہیں: اس شخص کے بارے میں جو اپنی بیوی کو طلاق دے، پھر جب تین ماہ گزر جائیں تو عورت کہے: میں حاملہ ہوں، اگر شوہر اس کے حمل کا انکار کرے تو وہ اس سے لعان کرے گا۔ {cite:muwatta-maruf-1997 p.80}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/lian|اللعان]]۔
+## خلاصہ
+ملک ایک ایسے مرد کے بارے میں کہتا ہے جو اپنی بیوی سے طلاق لے لیتا ہے۔ تین ماہ گزرنے پر عورت کہتی ہے، 'میں حاملہ ہوں۔' اگر اس کا شوہر اس کی حمل سے انکار کرے تو وہ اسے لعنت دیتا ہے۔ {cite:muwatta-maruf-1997 p.80}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/lian|lian]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1652 میں موجود ہے۔ {cite:muwatta-maruf-1997 1652} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1652}

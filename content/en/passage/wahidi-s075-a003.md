@@ -2,17 +2,17 @@
 id: passage/wahidi-s075-a003
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s075-a003.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Qiyama 75:3, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "3" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «3».
+It was revealed about 'Adi ibn Rabi'ah, because he came to the Prophet and said: Tell me about the Day of Resurrection, when it will be, and how will its affairs and condition be? The Prophet informed him of this, saying: If I had witnessed that day, I would not have believed you, O Muhammad, nor believed in it, nor would God gather these bones. So Allah revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Qiyamah, verse 3. The verse [[passage/quran-75-3|75-3]].
 
-نزلت في عدي بن ربيعة، وذلك أنه أتى النبي- فقال: حدثني عن يوم القيامة متى يكون وكيف يكون أمرها وحالها؟ فأخبره النبي - بذلك، فقال: لو عاينت ذلك اليوم لم أصدقك يا محمد ولم أؤمن به، أو يجمع الله هذه العظام، فأنزل الله هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-75-3|Qur'an 75-3]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his Records 75:3. {cite:asbab-nuzul-wahidi-shamela-11314 75:3} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 75:3}

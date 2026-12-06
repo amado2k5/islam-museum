@@ -2,17 +2,17 @@
 id: passage/lubab-s033-a050-r2
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s033-a050-r2.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Ahzab 33:50, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And a believing woman" — is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti on this topic:
 
-The verse, in al-Suyuti's heading: «وامرأة مؤمنة».
+And a believing woman. The verse was narrated by Ibn Sa'd from Ikrimah regarding the verse: 'And a believing woman.' The verse was revealed about the mother of Sharik al-Dusiyah. Ibn Sa'd narrated from Munir ibn Abdullah al-Du'ali that the mother of Sharik Ghaziyyah bint Jabir ibn Hakim al-Dawsiyah presented herself to the Prophet and was beautiful, but he accepted her. Aisha said, 'There is no woman who would give herself to a good man.' Umm Sharik said, 'I am that one.' Allah named her a believer. He said, 'And a believing woman, if she dedicates herself to the Prophet.' When the verse was revealed, Aisha said, 'Allah hastens for you in your desire.'
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ahzab, verse 50. The verse [[passage/quran-33-50|33-50]].
 
-وامرأة مؤمنة الآية أخرج ابن سعد عن عكرمة في قوله وامرأة مؤمنة الآية قال نزلت في أم شريك الدوسية وأخرج ابن سعد عن منير بن عبد الله الدؤلي أن أم شريك غزية بنت جابر ابن حكيم الدوسية عرضت نفسها على النبي وكانت جميلة فقبلها فقالت عائشة ما في امرأة حيث تهب نفسها لرجل خير قالت أم شريك فأنا تلك فسماها الله مؤمنة فقال وامرأة مؤمنة إن وهبت نفسها للنبي فلما نزلت الآية قالت عائشة إن الله يسرع لك في هواك
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-33-50|Qur'an 33-50]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 33:50. {cite:lubab-nuqul-shamela-2247 33:50} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 33:50}

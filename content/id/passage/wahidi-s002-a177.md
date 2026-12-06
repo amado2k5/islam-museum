@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a177
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a177.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:177, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Tidaklah benar jika memalingkan wajahmu" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang hal ini:
 
-The verse, in al-Wahidi's heading: «ليس البر أن تولوا وجوهكم».
+Qatadah berkata: Disebutkan kepada kita bahwa seorang pria bertanya kepada Nabi Allah tentang kebenaran, dan Allah mewahyukan ayat ini. Dia berkata: Sebelum solat wajib, seorang pria akan bersaksi bahwa tidak ada Tuhan selain Allah dan Muhammad adalah hamba dan Rasul-Nya, lalu mati demi itu, dan Surga menjadi hak baginya, maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 177. Ayat [[passage/quran-2-177|2-177]].
 
-قال قتادة: ذكر لنا أن رجلا سأل نبي الله- عن البر، فأنزل الله هذه الآية. قال: وقد كان الرجل قبل الفرائض إذا شهد أن لا إله إلا الله، وأن محمدا عبده ورسوله، ثم مات على ذلك، وجبت له الجنة، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-177|Al-Qur'an 2-177]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:177. {cite:asbab-nuzul-wahidi-shamela-11314 2:177} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:177}

@@ -2,17 +2,17 @@
 id: passage/lubab-s033-a005
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s033-a005.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Ahzab 33:5, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "Call them after their fathers" — It is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this source:
 
-The verse, in al-Suyuti's heading: «ادعوهم لآبائهم».
+Call them after their fathers. The verse Al-Bukhari narrated from Ibn Umar who said: We used to call upon Zaid bin Haritha except Zaid bin Muhammad. It was revealed in the Qur'an: Call them after their fathers; it is more just in the sight of Allah.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ahzab, verse 5. The verse [[passage/quran-33-5|33-5]].
 
-ادعوهم لآبائهم الآية أخرج البخاري عن ابن عمر قال ما كنا ندعو زيد بن حارثة إلا زيد بن محمد جتى نزل في القرآن ادعوهم لآبائهم هو أقسط عند الله
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-33-5|Qur'an 33-5]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his Records 33:5. {cite:lubab-nuqul-shamela-2247 33:5} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 33:5}

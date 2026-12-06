@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a130
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a130.md}
 ---
 
-## Summary
-al-Baqara 2:130 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve İbrahim'in dinini isteyen kimse" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «ومن يرغب عن ملة إبراهيم».
+İbrahim'in dinini isteyen varsa, İbn Uyaynah ayetinde şöyle der: Abdullah bin Salam'ın iki yeğenim Salama ve Muhacir'i İslam'a davet ettiği ve onlara şöyle dediği rivayet edilir: "Kudret'in Tevrat'ta şöyle olduğunu biliyorsunuz: 'İsmail'in soyundan Ahmed adında bir peygamber gönderiyorum. Ona inanan yol yoluyla yönlendirilmiştir, inanmayan lanetlidir.' Böylece Salama ve Ebu Muhacir İslam'ı benimsediler ve onun ayeti indirildi."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakkara suresi, 130. ayet. Ayet [[passage/quran-2-130|2-130]].
 
-ومن يرغب عن ملة إبراهيم الآية قال ابن عيينة روي أن عبد الله بن سلام دعا ابني أخي سلمة ومهاجرا إلى الإسلام فقال لهما قد علمتما أن الله تعالى قال في التوراة إني باعث من ولد إسماعيل نبيا اسمه أحمد فمن آمن به فقد اهتدى ورشد ومن لم يؤمن به فهو ملعون فأسلم سلمة وأبي مهاجر فنزلت فيه الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-130|Kur'an 2-130]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtlarında 2:130'da yer alır. {cite:lubab-nuqul-shamela-2247 2:130} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:130}

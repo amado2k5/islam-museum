@@ -22,6 +22,7 @@ periods: [period/crusades-ayyubid-mamluk]
 died: { edtf: "1295~", hijri: "0695~", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli gives his death as about 695 AH (about 1295 CE); the conversion is derived.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/morocco, confidence: low, note: "Associated with المغرب per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
+  - { type: authored, target: work/bayan-mughrib-idhari, note: "author of the work al-Bayan al-Mughrib fi Akhbar al-Andalus wa'l-Maghrib; the work record's authors field names this record", sources: [source/bayan-mughrib-idhari] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q508501

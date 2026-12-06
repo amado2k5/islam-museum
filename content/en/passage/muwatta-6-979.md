@@ -2,10 +2,15 @@
 id: passage/muwatta-6-979
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-979.md}
 ---
-## Summary
-Malik transmits from Sadaqa ibn Yasar from Abdullah ibn Umar that he said: by God, that I make the lesser pilgrimage before the pilgrimage and offer is more beloved to me than that I make the lesser pilgrimage after the pilgrimage in Dhu al-Hijja. The editor notes that Abu Musab (1108), Suwayd (519) and al-Shafii (in al-Bayhaqi) transmitted it from Malik. {cite:muwatta-maruf-1997 p.462}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/sadaqa-ibn-yasar|Sadaqa ibn Yasar]]. Built on in the chapters on [[practice/umrah|the lesser pilgrimage (umrah)]] and [[practice/hady|the offering (hady)]].
+## Summary
+Malik narrates it from Sadaqah ibn Yasar from Abdullah ibn Umar, who said: By Allah, performing Umrah before Hajj and giving gifts is more beloved to me than performing Umrah after Hajj in Dhu al-Hijjah. The verifier mentions that he narrated it from Malik, Abu Mus'ab (1108), Suwayd (519), and Al-Shafi'i according to Al-Bayhaqi. {cite:muwatta-maruf-1997 p.462}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/sadaqa-ibn-yasar|sadaqa ibn yasar]]. And it is built on it in doors [[practice/umrah|umrah]]، و [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 979. {cite:muwatta-maruf-1997 979} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 979}

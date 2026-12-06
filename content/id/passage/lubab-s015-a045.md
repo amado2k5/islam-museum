@@ -2,17 +2,17 @@
 id: passage/lubab-s015-a045
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s015-a045.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Hijr 15:45, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, yang Maha Agung: "Sesungguhnya, orang benar" — disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti mengenai tempat ini:
 
-The verse, in al-Suyuti's heading: «إن المتقين».
+Memang, orang benar memiliki ayat itu. Al-Thalabi menceritakan dari Salman al-Farsi ketika mendengar ayat itu: "Dan Neraka adalah waktu yang ditetapkan bagi mereka semua." Dia melarikan diri selama tiga hari, melarikan diri dari ketakutan dan ketidakjelasan. Nabi datang kepadanya dan bertanya, berkata, "Wahai Rasulullah, ayat ini telah diwahyukan, dan memang Neraka adalah tujuan yang telah ditetapkan mereka. Maka Dia yang mengutus kamu dengan kebenaran, kamu telah merobek hatiku, demikianlah Allah mewahyukan: Sesungguhnya, orang benar ada di taman dan mata air."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Hijr, ayat 45. Ayat [[passage/quran-15-45|15-45]].
 
-إن المتقين الآية أخرج الثعلبي عن سلمان الفارسي لما سمع قوله تعالى وان جهنم لموعد هم أجمعين فر ثلاثة أيام هاربا من الخوف لا يعقل فجئ به النبي فسأله فقال يا رسول الله أنزلت هذه الآية وإن جهنم لموعدهم أجمعين فوالذي بعثك بالحق لقد قطعت قلبي فأنزل الله إن المتقين في جنات وعيون
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-15-45|Al-Qur'an 15-45]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 15:45. {cite:lubab-nuqul-shamela-2247 15:45} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 15:45}

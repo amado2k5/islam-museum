@@ -2,10 +2,15 @@
 id: passage/muwatta-1-249
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-249.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Abu Bakr ibn Sulayman ibn Abi Hathma as a report without a full chain, in the chapter on one who ends the prayer after two rak'as by forgetfulness: the Prophet bowed two rak'as in one of the daytime prayers, noon or afternoon, and gave salam after two. Dhu al-Shimalayn, a man of the Banu Zuhra ibn Kilab, asked whether the prayer was shortened or whether he forgot. The Prophet said it was not shortened and he had not forgotten. Dhu al-Shimalayn said some of it had happened. The Prophet turned to the people and asked whether Dhu al-Yadayn spoke the truth; they said yes, and he completed what remained of the prayer and then gave salam. The editor notes that Abu Mus'ab and Suwayd transmitted it, and that the report is broken in all of the Muwatta's transmitters. {cite:muwatta-maruf-1997 p.148}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/dhu-al-shimalayn|Dhu al-Shimalayn]], [[person/abu-bakr-ibn-sulayman-ibn-abi-hathma|Abu Bakr ibn Sulayman ibn Abi Hathma]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Ibn Shihab from Abu Bakr ibn Sulayman ibn Abi Hathmah in a conveyance regarding what one should do when he prays two units of the Sahih prayer: The Prophet prayed two rak'ahs of one of the daytime prayers, Dhuhr or Asr, and he concluded two rak'ahs. Dhu al-Shamalayn, a man from Banu Zuhrah ibn Kilab, asked him: Did you shorten the prayer or forget it? He said: I neither shortened the prayer nor forgot. Dhu al-Shamalayn said: Some of that happened. The Prophet went to the people and asked them who was most truthful of Dhu al-Yadayn. They said yes. He completed the remaining prayer and then concluded. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and the hadith is cut off among all narrators of the Muwatta. {cite:muwatta-maruf-1997 p.148}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/dhu-al-shimalayn|dhu al shimalayn]]، و [[person/abu-bakr-ibn-sulayman-ibn-abi-hathma|abu bakr ibn sulayman ibn abi hathma]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,249. {cite:muwatta-maruf-1997 1.249} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.249}

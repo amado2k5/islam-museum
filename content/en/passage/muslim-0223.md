@@ -2,10 +2,15 @@
 id: passage/muslim-0223
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-0223.md}
 ---
-## Summary
-A report of Abu Malik al-Ash'ari, the first hadith in the Book of Purity of Sahih Muslim: the measure of deeds in the scale is purity, praise, prayer, charity, patience and the Qur'an. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[concept/tahara|purity]] and [[person/abu-malik-al-ashari|Abu Malik al-Ash'ari]].
+## Summary
+Narration of Abu Malik al-Ash'ari, the first hadith in the Book of Purification from Sahih Muslim; the measure of deeds on the scale: purity, praise, prayer, charity, patience, and the Qur'an. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[concept/tahara|Purity]]، و [[person/abu-malik-al-ashari|Abu Malik al-Ash'ari]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in its records 223. {cite:sahih-muslim 223} The museum record classifies it as modern or relic. {cite:sahih-muslim 223} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 223}

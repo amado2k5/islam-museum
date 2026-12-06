@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a194
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a194.md}
 ---
 
-## Summary
-al-Baqara 2:194 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Tanrı'nın sözü: "Kutsal ay, kutsal aydır" — bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında yer alır:
 
-The verse, in al-Wahidi's heading: «الشهر الحرام بالشهر الحرام».
+Katadah şöyle dedi: Allah'ın Peygamberi ve sahabeleri Zhudüd-Qi'dah'ta geldiler ve Hudeybiye'deyken, kafirler onları geri püskürttü. Ertesi yıl Mekke'ye girdiler, Zulü Ki'de Umresini kustunca kurdular ve üç gece orada kaldılar. Düzenbazlar Hudeybiye günü geri döndüğünde onunla övünmüşlerdi, fakat Allah onu onlardan dışladı ve Allah vahyetti: {Kutsal ay, kutsal aydır} (ayet).
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakkara suresi, 194. ayet. Ayet [[passage/quran-2-194|2-194]].
 
-قال قتادة: أقبل نبي الله- وأصحابه في ذي القعدة، حتى إذا كانوا بالحديبية صدهم المشركون، فلما كان العام المقبل دخلوا مكة، فاعتمروا في ذي القعدة، وأقاموا بها ثلاث ليال، وكان المشركون قد فخروا عليه حين ردوه يوم الحديبية، فأقصه الله منهم، فأنزل الله: {الشهر الحرام بالشهر الحرام} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-194|Kur'an 2-194]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:194'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:194} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:194}

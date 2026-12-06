@@ -2,10 +2,15 @@
 id: passage/muwatta-1-022
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-022.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id al-Ansari, in the chapter on the general rules of times: Umar ibn al-Khattab left the afternoon prayer and met a man who had not attended it. He asked what had kept him, the man gave an excuse, and Umar said, "You have cheated", meaning he fell short. Yahya says that Malik reported that everything has its fulfilment and its shortfall. The editor notes that the chain is broken because Yahya ibn Sa'id did not meet Umar, and that Abu Mus'ab, Suwayd and Muhammad ibn al-Hasan transmitted it. {cite:muwatta-maruf-1997 p.43} {cite:muwatta-maruf-1997 p.44}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] and [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Yahya ibn Sa'id al-Ansari, in the chapter on Jami' al-Waqwat: Umar ibn al-Khattab left the Asr prayer and met a man who had not witnessed it. He asked him about what had imprisoned him, and the man apologized to him. Umar replied: 'I have diminished,' meaning I have diminished. Yahya narrates from Malik that everything has its fulfillment and its mitigation. The verifier mentions that the chain of transmission is broken because Yahya ibn Sa'id did not meet Umar, and that he narrated it from Malik, Abu Mus'ab, Suwayd, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.43} {cite:muwatta-maruf-1997 p.44}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.22. {cite:muwatta-maruf-1997 1.22} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.22}

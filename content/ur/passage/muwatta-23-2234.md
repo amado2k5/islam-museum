@@ -2,10 +2,15 @@
 id: passage/muwatta-23-2234
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-23-2234.md}
 ---
-## موجز
-کہا: اور میں نے مالک کو اس غلام کے بارے میں کہتے سنا جس کا کچھ حصہ آزاد ہو اور کچھ غلام: اس کا مال اس کے ہاتھ میں روکا جائے گا، اور اسے اس میں کوئی تصرف کرنے کا حق نہیں، لیکن وہ اس میں سے بھلائی کے ساتھ کھا اور پہن سکتا ہے۔ پھر جب وہ مر جائے تو اس کا مال اس کے لیے ہے جس کا اس میں غلامی کا حصہ باقی ہو۔ {cite:muwatta-maruf-1997 p.319}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-23-wasiyya|الموطأ، كتاب الوصية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qada|قضاء]]۔
+## خلاصہ
+انہوں نے فرمایا: میں نے مالک کو غلام کے بارے میں کہتے سنا کہ اس کا ایک حصہ آزاد ہے اور کچھ غلام: وہ اپنی دولت اپنے ہاتھوں سے عطا کرتا ہے، اور اسے اس سے کچھ بدلنے کا حق نہیں، بلکہ وہ اس سے کھاتا ہے اور مہربانی سے لباس پہنتا ہے۔ اگر وہ مر جائے تو اس کی دولت اس میں غلامی کے باقی ماندہ حصے کی ہے۔ {cite:muwatta-maruf-1997 p.319}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-23-wasiyya|المواطہ، وصیت نامے کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qada|qada]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2234 میں موجود ہے۔ {cite:muwatta-maruf-1997 2234} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2234}

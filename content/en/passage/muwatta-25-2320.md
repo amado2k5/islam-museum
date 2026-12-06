@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2320
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2320.md}
 ---
-## Summary
-Malik said: if they are young and cannot bear to work, one does not wait for them to grow up, and they remain slaves to their father's master, unless the contract slave left what would pay their instalments on their behalf until they undertake to work; if they pay, they are freed, and if they become unable, they are enslaved. {cite:muwatta-maruf-1997 p.357}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Malik said: Even though they were young and could not endure Sa'i, it was not expected that they would grow up, and they were submissive to their father's master, unless the maktabs were abandoned for what their stars were paid for so they could take on the effort; if they performed, they were freed; if they were unable to do so, they were slaves. {cite:muwatta-maruf-1997 p.357}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2320. {cite:muwatta-maruf-1997 2320} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2320}

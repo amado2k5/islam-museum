@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1499
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1499.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id from Sa'id ibn al-Musayyab, who said Umar ibn al-Khattab said: any man who marries a woman who has madness, leprosy or vitiligo, and then has relations with her, she has her full dowry, and that is a debt for her husband to claim from her guardian. Malik says it is a debt on her guardian only when the guardian who married her out is her father or brother, or someone who is thought to know of this condition. If the guardian is a paternal cousin, a client or a clan member who could not know, there is no debt, and the woman returns what she took of the dowry. {cite:muwatta-maruf-1997 p.31}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]] and [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/nikah|marriage]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Sa'id ibn Al-Musayyib that he said: Umar ibn Al-Khattab said: Any man who marries a woman who is mentally ill, leprosy, or leprosy, and touches her, she has full dowry, and that is due to her husband and a fine on her guardian. Malik said: This is only a fine on her guardian for her husband, if it is her guardian who married her to her father or brother, or someone who thinks he knows about it from her. But if her guardian is a cousin, freedman, or from a clan who does not know about it, then he is not liable to pay a lien, and that woman must return what she received from her dowry. {cite:muwatta-maruf-1997 p.31}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1499. {cite:muwatta-maruf-1997 1499} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1499}

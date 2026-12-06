@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1979
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1979.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ ابن شہاب سے، وہ ابو بکر بن عبدالرحمن بن الحارث بن ہشام سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جس شخص نے کوئی سامان بیچا، پھر جس نے اسے خریدا وہ دیوالیہ ہو گیا، اور بیچنے والے نے اس کی قیمت میں سے کچھ وصول نہ کیا تھا، پھر اس نے اپنا سامان بعینہ پا لیا، تو وہ اس کا زیادہ حق دار ہے۔ اور اگر خریدار فوت ہو جائے تو سامان کا مالک قرض خواہوں کے برابر ہوگا۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر نے کہا کہ یہ حدیث تمام موطاؤں میں مالک کے نزدیک مرسل ہے، اور عبدالرزاق نے اسے مالک سے ابو ہریرہ تک مسند روایت کیا۔ {cite:muwatta-maruf-1997 p.209} {cite:muwatta-maruf-1997 p.210}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith-ibn-hisham|ابو بکر بن عبدالرحمن بن الحارث بن ہشام]]۔ ویُبنی علیه فی ابواب [[concept/iflas|الافلاس]]۔
+## خلاصہ
+یحییٰ مالک سے ابن شہاب سے ابو بکر بن عبدالرحمن بن الحارث بن ہشام سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جو مال بیچتا ہے اور جس نے اس سے خریدا وہ دیوالیہ ہو جاتا ہے، اور جو اسے بیچتا ہے وہ اس کی قیمت سے کچھ نہیں لیتا، اور اگر اسے اسی قیمت پر پاتا ہے تو وہ اس کا زیادہ حق دار ہے۔ اور اگر خریدنے والا فوت ہو جائے تو مال کا مالک مقروض کی طرح ہے۔ تصدیق کنندہ کا ذکر ہے کہ ابن عبد البر نے کہا کہ تمام مواطات میں حدیث مالک کی طرف سے منتقل ہوتی ہے، اور عبد الرزاق نے مالک سے ابو ہریرہ کے مسند کے ساتھ روایت کی ہے۔ {cite:muwatta-maruf-1997 p.209} {cite:muwatta-maruf-1997 p.210}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith-ibn-hisham|abu bakr ibn abd al rahman ibn al harith ibn hisham]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/iflas|iflas]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1979 میں موجود ہے۔ {cite:muwatta-maruf-1997 1979} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1979}

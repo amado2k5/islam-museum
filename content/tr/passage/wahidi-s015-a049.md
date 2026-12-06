@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a049
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s015-a049.md}
 ---
 
-## Summary
-al-Hijr 15:49 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Yüce Olan'ın sözü: "Kullarıma bildirin ki ben Bağışlayan, Merhametliyim" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer almaktadır:
 
-The verse, in al-Wahidi's heading: «نبئ عبادي أني أنا الغفور الرحيم».
+İbn el-Mübarek, Peygamber'in sahabelerinden birinin zinciriyle rivayet etti: Allah'ın Resulu, Banu Şeybe'nin girdiği kapıdan üzerimize göründü, gülerek: "Güldüğünü görmüyor muyum!" Sonra arkasını döndü, taşa yaklaştığında bize döndü ve dedi ki: "Ben ayrıldığımda Cebrail geldi ve dedi ki: Ey Muhammed, Allah der ki—neden benim kullarımdan umutsuzluğa düştün? {Kullarıma bildir ki ben Bağışlayan, Merhametli'yim}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Hicr suresi, 49. ayet. Ayet [[passage/quran-15-49|15-49]].
 
-روى ابن المبارك بإسناده عن رجل من أصحاب النبي- أنه قال: طلع علينا رسول الله- من الباب الذي دخل منه بنو شيبة ونحن نضحك فقال: "ألا أراكم تضحكون! " ثم أدبر حتى إذا كان عند الحجر رجع إلينا القهقرى، فقال: "إني لما خرجت جاء جبريل فقال: يا محمد يقول الله- لم تقنط عبادي؟ {نبئ عبادي أني أنا الغفور الرحيم}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-15-49|Kur'an 15-49]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 15:49'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 15:49} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 15:49}

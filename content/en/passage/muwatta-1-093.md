@@ -2,10 +2,15 @@
 id: passage/muwatta-1-093
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-093.md}
 ---
-## Summary
-The first hadith in the chapter on how to deal with someone overcome by blood from a wound or a nosebleed. Yahya transmits from Malik from Hisham ibn Urwa from his father that al-Miswar ibn Makhrama told him he entered on Umar ibn al-Khattab on the night he was stabbed. Umar woke him for the dawn prayer, saying yes, and that there is no share in Islam for one who leaves prayer; he prayed while his wound was bleeding. The editor notes that Abd al-Razzaq transmitted it through several chains that do not go through Malik, including that al-Miswar and Ibn Abbas entered on Umar when he was stabbed. {cite:muwatta-maruf-1997 p.81}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/al-miswar-ibn-makhrama|al-Miswar ibn Makhrama]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]] and [[event/death-of-umar|the death of Umar ibn al-Khattab]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith in the chapter on action concerns one who is overwhelmed by bleeding from wounds or oomphiscus. Yahya narrates it from Malik from Hisham ibn Urwah from his father that Al-Maswar ibn Mukharmah told him that he entered upon Umar ibn Al-Khattab on the night he was stabbed and woke him up for the dawn prayer. Umar said: Yes, and there is no share in Islam for one who abandons prayer, prays, and his wound is bleeding. The investigator mentions that Abd al-Razzaq narrated it with chains of transmission other than through Malik from Al-Maswar that he and Ibn Abbas entered upon Umar when he was stabbed. {cite:muwatta-maruf-1997 p.81}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/al-miswar-ibn-makhrama|Al-Maswar bin Makhrama]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[event/death-of-umar|The Death of Umar ibn al-Khattab]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.93. {cite:muwatta-maruf-1997 1.93} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.93}

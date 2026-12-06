@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1986
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1986.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ زید بن اسلم سے، وہ عطاء بن یسار سے، وہ ابو رافع مولیٰ رسول اللہ سے روایت کرتے ہیں کہ انہوں نے کہا: رسول اللہ نے ایک جوان اونٹ قرض لیا، پھر صدقے کے اونٹ آئے، ابو رافع نے کہا: رسول اللہ نے مجھے حکم دیا کہ میں اس شخص کا قرض اس کے جوان اونٹ سے ادا کروں۔ میں نے کہا: مجھے اونٹوں میں صرف ایک عمدہ چار دانتوں والا اونٹ ملا ہے؛ تو رسول اللہ نے فرمایا: وہ اسے دے دو، کیونکہ لوگوں میں سب سے بہتر وہ ہے جو قرض اچھی طرح ادا کرے۔ {cite:muwatta-maruf-1997 p.213}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/ata-ibn-yasar|عطاء بن یسار]]، و[[person/abu-rafi-mawla-rasul-allah|ابو رافع مولیٰ رسول اللہ]]۔ ویُبنی علیه فی ابواب [[concept/salaf|السلف]]۔
+## خلاصہ
+یحییٰ مالک سے زید بن اسلم سے آتا بن یاسر سے ابو رفیع، رسول اللہ کے آزاد کردہ شخص سے روایت کرتے ہیں کہ انہوں نے فرمایا: رسول اللہ نے ایک کنواری ادھار لی اور اونٹ ان کے پاس صدقہ کے طور پر آئے۔ ابو رفیع نے کہا: رسول اللہ نے مجھے حکم دیا کہ میں اس آدمی کو کنواری کے طور پر ادائیگی کروں، تو میں نے کہا: میں نے اونٹوں میں صرف چار گنا آپشن دیکھا۔ رسول اللہ نے فرمایا: اسے دے دو، کیونکہ بہترین لوگ بہترین فیصلہ کرنے والے ہوتے ہیں۔ {cite:muwatta-maruf-1997 p.213}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/ata-ibn-yasar|عطا بن یاسر]]، و [[person/abu-rafi-mawla-rasul-allah|abu rafi mawla rasul allah]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/salaf|salaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1986 میں موجود ہے۔ {cite:muwatta-maruf-1997 1986} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1986}

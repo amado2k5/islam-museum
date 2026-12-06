@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a055
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s005-a055.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Ma'ida 5:55, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "Your guardian is only Allah" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «إنما وليكم الله».
+The verse is only 'Allah is your guardian.' Al-Tabarani narrated in the middle with a chain containing unknown narrations, from Ammar ibn Yasir, who said: A questioner stood upon Ali ibn Abi Talib while he was bowing voluntarily, then removed his ring and gave it to the questioner. Then it was revealed: 'Your guardian is Allah and His Messenger.' The verse was revealed, and it has a witness. Abdul Razzaq said: Abdul Wahhab ibn Mujahid narrated to us from his father from Ibn Abbas: 'Your guardian is Allah and His Messenger.' The verse was revealed: 'It was revealed about Ali ibn Abi Talib.' Ibn Mardawayh narrated from another chain from Ibn Abbas a similar source, and he also narrated from Ali the same. Ibn Jarir narrated from Mujahid, and Ibn Abi Hatim from Salamah ibn Kuhayl the same. These are evidences that reinforce each other.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ma'idah, verse 55. The verse [[passage/quran-5-55|5-55]].
 
-إنما وليكم الله الآية أخرج الطبراني في الأوسط بسند فيه مجاهيل عن عمار بن ياسر قال وقف على علي بن أبي طالب سائل وهو راكع في تطوع فنزع خاتمه فأعطاه السائل فنزلت إنما وليكم الله وسوله الآية وله شاهد قال عبد الرازق حدثنا عبد الوهاب بن مجاهد عن أبيه عن ابن عباس إنما وليكم الله ورسوله الآية قال نزلت في علي بن أبي طالب وروى ابن مردويه عن وجه آخر عن ابن عباس مثله وأخرج أيضا عن علي مثله وأخرج ابن جرير عن مجاهد وابن أبي حاتم عن سلمة بن كهيل مثله فهذه شواهد يقوي بعضها بعضا
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-5-55|Qur'an 5-55]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 5:55. {cite:lubab-nuqul-shamela-2247 5:55} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 5:55}

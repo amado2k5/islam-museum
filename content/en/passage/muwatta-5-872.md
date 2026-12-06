@@ -2,10 +2,15 @@
 id: passage/muwatta-5-872
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-5-872.md}
 ---
-## Summary
-A saying of Malik: the one in seclusion sleeps only in the mosque in which he is in seclusion, unless his tent is in an open courtyard of the mosque. Nothing is heard of a one in seclusion who builds a structure to sleep in except in the mosque or in a courtyard of it, which supports Aisha's saying: when the Messenger of God was in seclusion he did not enter the house except for a human need. Malik says: nor should one in seclusion be on the roof of the mosque or in the minaret, meaning the tower. The editor notes that Abu Musab transmitted it from Malik (871 and 872). {cite:muwatta-maruf-1997 p.421}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-05-itikaf|the Muwatta, Book of Seclusion (itikaf)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/aisha|Aisha bint Abi Bakr]]. Built on in the chapters on [[concept/itikaf|seclusion (itikaf)]].
+## Summary
+Malik's statement: The one seeking i'tikaf should only spend the night in the mosque where he performed i'tikaf, unless his hiding place is in a spacious part of the mosque. He did not hear that the one seeking i'tikaf would strike a building where he would spend the night except in the mosque or in a spacious part of its courtyard. This indicates Aisha's statement: When the Messenger of Allah performed i'tikaf, he would only enter the house for human needs. Malik says: He does not perform i'tikaf on the back of the mosque or in the minaret, meaning the minaret. The verifier mentions that he narrated it from Malik Abu Mus'ab (871 and 872). {cite:muwatta-maruf-1997 p.421}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', The Book of I'tikaf]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/aisha|Aisha bint Abi Bakr]]. And it is built on it in doors [[concept/itikaf|itikaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 872. {cite:muwatta-maruf-1997 872} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 872}

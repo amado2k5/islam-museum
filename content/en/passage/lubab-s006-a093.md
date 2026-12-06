@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a093
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s006-a093.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-An'am 6:93, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And who is more unjust"—it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ومن أظلم».
+And who is the most unjust of the verse? Ibn Jarir narrated from Ikrimah regarding the verse: And who is more unjust than one who fabricates a lie against Allah or says, 'It was revealed to me and nothing was revealed to him?' He said, 'Musaylimah was revealed.' And whoever said, 'I will reveal like what Allah has revealed,' said, 'It was revealed about Abdullah ibn Sa'd ibn Abi Sarh.' He used to write to the Prophet, and he would dictate to him a mighty and wise man, and he would write 'Forgiving and Merciful,' then read to him and say, 'Yes, equal.' So he turned away from Islam, followed Quraysh, and from Al-Suddi similar to him, and he added: If Muhammad was revealed to him, then he was revealed to me, and if Allah sent him down, then I revealed what Allah revealed. He said, 'Muhammad is All-Hearing, All-Knowing.' So I said, 'I am All-Knowing, All-Wise.'
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-An'am, verse 93. The verse [[passage/quran-6-93|6-93]].
 
-ومن أظلم الآية أخرج ابن جرير عن عكرمة في قوله ومن أظلم ممن افترى على الله كذبا أو قال أوحي إلي ولم يوح إليه شئ قال نزلت مسيلمة ومن قال سأنزل مثل ما أنزل الله قال نزلت في عبد الله بن سعد بي أبي سرح كان يكتب للنبي فيملي عليه عزيز حكيم فيكتب غفور رحيم ثم يقرأ عليه فيقول نعم سواء فرجع عن الإسلام ولحق بقريش وأخرج عن السدي نحوه وزاد قال إن كان محمد يوحى إليه فقد أوحي إلي وإن كان الله ينزله فقد أنزلت مثل ما أنزل الله قال محمد سميعا عليما فقلت أنا عليما حكيما
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-6-93|Qur'an 6-93]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 6:93. {cite:lubab-nuqul-shamela-2247 6:93} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 6:93}

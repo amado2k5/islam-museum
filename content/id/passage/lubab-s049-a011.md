@@ -2,17 +2,17 @@
 id: passage/lubab-s049-a011
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s049-a011.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Hijr 15, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, yang Tertinggi: "Dan jangan berdebat dengan gelar" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «ولا تنابزوا بالألقاب».
+Dan jangan saling memanggil dengan gelar. Ayat ini diceritakan oleh para penulis Empat Sunnah dari Abu Jubayr ibn al-Dahhak: Seorang pria di antara kita dulu memiliki dua dan tiga nama dan dia dipanggil oleh beberapa dari mereka, jadi mungkin dia tidak menyukainya. Maka diungkapkan, dan jangan bertarung dengan julukan. Al-Tirmidhi berkata itu baik, dan Al-Hakim serta lainnya juga menceritakan dari haditsnya, yang berkata: Abqab diceritakan pada era pra-Islam, demikian maka Nabi memanggil salah satunya dengan julukan, dan dikatakan kepadanya, wahai Rasulullah, bahwa dia membencinya, maka Allah mewahyukan dan jangan bertarung dengan gelar. Ahmad menceritakan darinya, berkata: Engkau telah mewahyukan tentang kami Banu Salamah, dan janganlah bertarung dengan gelar. Nabi datang ke Madinah dan tidak ada seorang pun di antara kami kecuali dia memiliki dua atau tiga nama. Jadi ketika salah satu dari mereka dipanggil dengan nama itu, mereka berkata, wahai Rasulullah, dia marah atas hal ini, maka terungkap.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Hujurat, ayat 11. Ayat [[passage/quran-49-11|49-11]].
 
-ولا تنابزوا بالألقاب الآية أخرج أصحاب السنن الأربعة عن أبي جبير بن الضحاك قال كان الرجل منا يكون له الأسمان والثلاثة فيدعي ببعضها فعسى أن يكرهه فنزلت ولا تنابزوا بالألقاب قال الترمذي حسن وأخرج الحاكم وغيره من حديثه أيضا قال كانت الأبقاب ثنا في الجاهلية فدعا النبي رجلا منهم بلقبه فقيل له يا رسول الله إنه يكرهه فأنزل الله ولا تنابزوا بالألقاب ولفظ أحمد عنه قال فينا نزلت في بني سلمة ولا تنابزوا بالألقاب قدم النبي المدينة وليس فينا رجل إلا وله اسمان أو ثلاثة فكان إذا دعا أحدأ منهم بأسم من تلك الأسماء قالوا يا رسول الله إنه يغضب من هذا فنزلت
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-49-11|Al-Qur'an 49-11]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan-nya 49:11. {cite:lubab-nuqul-shamela-2247 49:11} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 49:11}

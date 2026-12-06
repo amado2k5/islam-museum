@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a180
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a180.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:180, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan mereka yang menahan apa yang Allah berikan tidak memikirkannya" — hal ini muncul dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «ولا يحسبن الذين يبخلون بما آتاهم الله».
+. Mayoritas komentator sepakat bahwa ayat itu diwahyukan tentang mereka yang menahan zakat. Atiyah al-'Awfi menceritakan dari Ibn Abbas: bahwa ayat itu diwahyukan tentang para rabbi orang Yahudi yang menyembunyikan deskripsi Muhammad dan kenabiannya, dan dengan kepelitan ia maksudkan menyembunyikan pengetahuan yang telah diberikan Allah kepada mereka.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 180. Ayat [[passage/quran-3-180|3-180]].
 
-. أجمع جمهور المفسرين على أنها نزلت في مانعي الزكاة. وروى عطية العوفي عن ابن عباس: أن الآية نزلت في أحبار اليهود الذين كتموا صفة محمد- ونبوته، وأراد بالبخل: كتمان العلم الذي آتاهم الله.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-180|Al-Qur'an 3-180]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 3:180. {cite:asbab-nuzul-wahidi-shamela-11314 3:180} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:180}

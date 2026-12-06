@@ -2,10 +2,15 @@
 id: passage/muwatta-2-625
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-2-625.md}
 ---
-## Summary
-Malik transmits from Hisham ibn Urwa, from his father, that he said: I do not like to be buried in al-Baqi; I would rather be buried elsewhere, because whoever is in it is one of two men: either a wrongdoer, with whom I would not like to be buried, or a righteous man, whose bones I would not like to be disturbed. The editor notes that Abu Musab and al-Shafii transmitted it from Malik, and Abd al-Razzaq transmitted it from Ibn Jurayj from Hisham. {cite:muwatta-maruf-1997 p.318}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-02-janaza|the Muwatta, Book of Funerals]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[place/al-baqia|al-Baqi cemetery]]. Built on in the chapters on [[practice/dafn|burial]].
+## Summary
+Malik narrates it from Hisham ibn Urwah from his father, who said: I do not like to be buried in Al-Baqi', and to be buried elsewhere is more beloved to me, because whoever has one of two men is either an oppressor, so I do not want to be buried with him, or Salih, whose bones I do not want to be exhumed. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Al-Shafi'i with Al-Bayhaqi (4/58), and that Abdul Razzaq (6735) narrated it from Ibn Jurayj from Hisham. {cite:muwatta-maruf-1997 p.318}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-02-janaza|Al-Muwatta, Book of Funerals]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[place/al-baqia|al baqia]]. And it is built on it in doors [[practice/dafn|dafn]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 625. {cite:muwatta-maruf-1997 625} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 625}

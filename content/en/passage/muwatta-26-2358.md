@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2358
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-26-2358.md}
 ---
-## Summary
-Malik said of a man who made conditionally freed all his slaves together in his health, when he has no other property: if he made some of them conditionally free before others, the first is given priority, in order, until it reaches the third. If he made them all conditionally free during his illness, or said in a single sentence: so-and-so is free, so-and-so is free, so-and-so is free, if something happens to me from this illness of mine, or he conditionally freed them in one phrase, then they share the third among them and none of them takes priority over the others, because it is a bequest; the third is divided among them by shares. {cite:muwatta-maruf-1997 p.372}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-26-mudabbar|the Muwatta, Book of the Conditionally Freed Slave (mudabbar)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/tadbir|conditional freedom (tadbir)]] and [[concept/wasiyya|bequest (wasiyya)]].
+## Summary
+Malik said about a man who has a delicate bond for him in health and has no wealth other than others: If some of them are separated before others, he starts with the first, then the first until he reaches one-third. And if he shares them all during his illness, or says: So-and-so is free, so-and-so is free, and so-and-so is free in one speech, if it happens to me, death occurs in my illness, or he shares them in one word, they are divided in one-third, and none of them started before the other, because it is a will. He divides one-third among them by shares. {cite:muwatta-maruf-1997 p.372} {cite:muwatta-maruf-1997 p.373}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-26-mudabbar|Al-Muwatta, Kitab al-Mudabber]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/tadbir|tadbir]]، و [[concept/wasiyya|wasiyya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2358. {cite:muwatta-maruf-1997 2358} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2358}

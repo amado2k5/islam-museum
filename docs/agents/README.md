@@ -10,6 +10,7 @@ These documents apply to every agent, whichever vendor, product or model it is, 
 | [`workflow.md`](workflow.md) | You are about to set up, edit, commit, push, merge or hand off. |
 | [`pipeline.md`](pipeline.md) | You produce lane content (mining, enrichment, corrections, harvests, translations): the packet pipeline, the manifest, the scoped check, the lander's train. Lane workers no longer open or merge pull requests. |
 | [`../engineering/92-prose-enrichment-operating-model.md`](../engineering/92-prose-enrichment-operating-model.md) | You start, join or orchestrate a prose-filling effort with several agents: roles, ownership, the mailbox, the screen lock, research routes, quality rules, how to begin. |
+| [`../engineering/95-orchestrator-handbook.md`](../engineering/95-orchestrator-handbook.md) | You are started as the prose-gaps orchestrator (or take over from one): the first 30 minutes, the recurring monitor and status duties, the Vast boxes and the OCR feeder, verification by Gemini and ChatGPT, harvesting sites through the Mac browser, mine-then-delete, the roster and the traps. |
 | [`orchestration.md`](orchestration.md) | You coordinate other agents, write a wave brief, or want to know how the fleet's work is decomposed, gated and merged. |
 | [`content-standards.md`](content-standards.md) | You write or change any entity (data or prose). |
 | [`publication-standard.md`](publication-standard.md) | Always: the publication bar — citations to defined sources plus provenance; no review; one source is enough. |

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-933
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-933.md}
 ---
-## موجز
-مالک ہشام بن عروہ سے، وہ اپنے والد سے روایت کرتے ہیں کہ رسول اللہ ذو الحلیفہ کی مسجد میں دو رکعت نماز پڑھتے، پھر جب آپ کی سواری آپ کو لے کر سیدھی ہوتی تو اہلال کرتے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1066) اور سوید (498) نے روایت کیا، اور ابن عبدالبر نے کہا کہ مالک سے راویوں نے اس سند کے ساتھ اس کے ارسال میں اختلاف نہیں کیا، اور اس کا معنی ابن عمر اور انس کی ثابت سندوں سے مسند ہے، اور یہ صحیحین میں ہے۔ {cite:muwatta-maruf-1997 p.447}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/urwa-ibn-al-zubayr|عروہ بن الزبیر]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]، و[[place/dhu-al-hulayfa|ذو الحلیفہ]]، و[[person/ibn-abd-al-barr|ابن عبدالبر]]۔ ویُبنی علیه فی ابواب [[practice/ihlal|اہلال]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+مالک نے ہشام بن اروہ سے اپنے والد سے روایت کی ہے کہ رسول اللہ ذوالحلیفہ کی مسجد میں دو رکعہ پڑھتے تھے، اور جب ان کا گھوڑا ان کے پاس پہنچتا تو وہ ایک خاندان بن جاتے تھے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مصعب (1066)، سوید (498) سے سنائی ہے، اور ابن عبد البار نے کہا کہ راوی مالک سے اس زنجیر کے ذریعے بھیجنے میں اختلاف نہیں کرتے، اور اس کا مطلب ابن عمر کے حدیث اور انس کے مستند ماخذوں سے ایک مسند ہے، اور یہ دونوں صحیح میں ہے۔ {cite:muwatta-maruf-1997 p.447}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/urwa-ibn-al-zubayr|اروہ ابن الزبیر]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[place/dhu-al-hulayfa|ذو الحلیفہ]]، و [[person/ibn-abd-al-barr|ابن عبد البار]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihlal|ihlal]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 933 میں موجود ہے۔ {cite:muwatta-maruf-1997 933} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 933}

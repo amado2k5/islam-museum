@@ -2,17 +2,17 @@
 id: passage/wahidi-s042-a051
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s042-a051.md}
 ---
 
-## Summary
-ash-Shura 42:51 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩۔
+## خلاصہ
+ان کا قول اعلیٰ: "اور کسی انسان کے لیے اللہ سے صرف وحی کے طور پر بات کرنا چاہیے" — یہ الوحیدی کی کتاب "قرآن کی نزول کی وجوہات" میں اس موضوع پر ملتا ہے:
 
-The verse, in al-Wahidi's heading: «وما كان لبشر أن يكلمه الله إلا وحيا».
+یہودیوں نے نبی سے کہا—کیا تم خدا سے بات نہیں کرو گے اور اس کی طرف نہیں دیکھو گے جیسے موسیٰ نے کہا اور اسے دیکھا؟ ہم تم پر یقین نہیں کریں گے جب تک تم ایسا نہ کرو۔ اس نے کہا: "موسیٰ نے خدا کو نہیں دیکھا،" اور یہ آیت نازل ہوئی۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ الشوریٰ، آیت 51۔ آیت [[passage/quran-42-51|42-51]].
 
-وذلك أن اليهود قالوا للنبي- ألا تكلم الله وتنظر إليه إن كنت نبيا كما كلمه موسى ونظر إليه؟ فإنا لن نؤمن لك حتى تفعل ذلك، فقال: "لم ينظر موسى إلى الله"، وأنزلت هذه الآية.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-42-51|قرآن 42-51]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ اس کے ریکارڈز 42:51 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 42:51} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 42:51}

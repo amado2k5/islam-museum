@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2182
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2182.md}
 ---
-## Summary
-Yahya said: I heard Malik say of someone who hands a cloth to a dyer to dye, and he dyes it, and the owner of the cloth says: I did not order this dye; the dyer says: rather you ordered it. The dyer is believed in this, and the tailor and the goldsmith likewise, and they swear to it, unless they bring a matter that is not used in the like, in which case their word is not accepted in that. The owner of the cloth swears; if he refuses and declines to swear, the dyer swears. {cite:muwatta-maruf-1997 p.295}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qada|judgment (qada)]].
+## Summary
+Yahya said: I heard Malik say: Whoever gives a garment to the washer to dye it, he dyes it. The owner of the garment said: I did not order you to dye it, and the washer said: Rather, you ordered me to do so. The washer is a believer in that, the tailor is like that, and the jeweler is like that, and they swear by it, unless they bring something they do not use in such matters, so it is not permissible for them to say so. The owner of the garment should swear; if he refuses to swear it, the dyer swears. {cite:muwatta-maruf-1997 p.295} {cite:muwatta-maruf-1997 p.296}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qada|qada]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2182. {cite:muwatta-maruf-1997 2182} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2182}

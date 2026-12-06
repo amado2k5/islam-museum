@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a114
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a114.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:114, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "And who is more unjust"—it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ومن أظلم».
+And who is the most unjust [114] of the verse. Ibn Abi Hatim narrated from the mentioned route that Quraysh prevented the Prophet from praying at the Kaaba in the Sacred Mosque, so Allah revealed: And who is more unjust than those who forbade the mosques of Allah? The verse was also narrated by Ibn Jarir from Zaid: It was revealed about the polytheists when they prevented the Messenger of Allah from Mecca on the day of Hudaybiyyah.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 114. The verse [[passage/quran-2-114|2-114]].
 
-ومن أظلم [114] الآية أخرج ابن أبي حاتم من الطريق المذكور أن قريشا منعوا النبي الصلاة عند الكعبة في المسجد الحرام فانزل الله ومن أظلم ممن منع مساجد الله الآية وأخرج ابن جرير عن زيد قال نزلت في المشركين حين صدوا رسول الله عن مكة يوم الحديبية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-114|Qur'an 2-114]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:114. {cite:lubab-nuqul-shamela-2247 2:114} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:114}

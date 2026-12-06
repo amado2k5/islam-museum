@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a118
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a118.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:118, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And those who do not know" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «وقال الذين لا يعلمون».
+And those who do not know the verse said: Ibn Jarir and Ibn Abi Hatim narrated through Saeed or Ikrimah from Ibn Abbas who said: Rafi' ibn Khuzaymah said to the Messenger of Allah, 'If you are a Messenger from Allah, as you say, then speak to Allah, and He will speak to us until we hear His words.' So Allah revealed about that, and those who do not know the verse said:
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 118. The verse [[passage/quran-2-118|2-118]].
 
-وقال الذين لا يعلمون الآية أخرج ابن جرير وابن أبي حاتم من طريق سعيد أو عكرمة عن ابن عباس قال قال رافع بن خزيمة لرسول لله إن كنت رسولا من الله كما تقول فقل لله فيكلمنا حتى نسمع كلامه فأنزل الله في ذلك وقال الذين لا يعلمون الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-118|Qur'an 2-118]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:118. {cite:lubab-nuqul-shamela-2247 2:118} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:118}

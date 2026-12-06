@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a214
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s002-a214.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Baqara 2:214, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Or did you think that you would enter Paradise?" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «أم حسبتم أن تدخلوا الجنة».
+Qatadah and Al-Suddi said: This verse was revealed during the Battle of the Trench when the Muslims were afflicted with hardship, hardship, heat, fear, cold, poor life, and various harms. As Allah said: {And hearts reached the throats}. Ata said: When the Messenger of Allah and his companions entered Medina, the harm was severe for them, as they left without money, leaving their homes and wealth in the hands of the polytheists, preferring the pleasure of Allah and His Messenger. The Jews showed enmity towards the Messenger of Allah, and captured a group of wealthy hypocrites. Allah revealed to purify their hearts: {Have you thought}?
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Baqarah, verse 214. The verse [[passage/quran-2-214|2-214]].
 
-قال قتادة والسدي: نزلت هذه الآية في غزوة الخندق حين أصاب المسلمين ما أصابهم من الجهد والشدة والحر والخوف والبرد وسوء العيش وأنواع الأذى، وكان كما قال الله: {وبلغت القلوب الحناجر} وقال عطاء: لما دخل رسول الله- وأصحابه المدينة اشتد الضر عليهم، بأنهم خرجوا بلا مال وتركوا ديارهم وأموالهم بأيدي المشركين، وآثروا رضا الله ورسوله، وأظهرت اليهود العداوة لرسول الله- وأسر قوم من الأغنياء النفاق، فأنزل الله تطييبا لقلوبهم {أم حسبتم} الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-2-214|Qur'an 2-214]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 2:214. {cite:asbab-nuzul-wahidi-shamela-11314 2:214} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 2:214}

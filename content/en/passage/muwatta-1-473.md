@@ -2,10 +2,12 @@
 id: passage/muwatta-1-473
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-473.md}
 ---
-## Summary
-A report that Malik transmits from Hisham ibn Urwa from his father from Aisha, in the chapter on practice in the congregational prayer: in his last illness the Prophet ordered that Abu Bakr be told to lead the people in prayer. Aisha said that when Abu Bakr stands in his place people cannot hear him for weeping, so let Umar lead. He repeated his order, and Aisha told Hafsa to say the same, and she did. He said, "You are like the women of Joseph; order Abu Bakr to lead the people in prayer". Hafsa told Aisha she would never get any good from her. The editor cites al-Bukhari, al-Tirmidhi, Abu Awana and al-Bayhaqi from Malik's transmitters, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.242}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/hafsa|Hafsa bint Umar]], [[person/abu-bakr|Abu Bakr al-Siddiq]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]] and [[person/hisham-ibn-urwa|Hisham ibn Urwa]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Hisham ibn Urwah from his father from Aisha, in the chapter on the prayer mosque: The Prophet ordered during his illness that Abu Bakr be ordered to lead the people in prayer. Aisha said that when Abu Bakr stood in his place and the people did not hear the people crying, he ordered Umar. He repeated the order. Aisha told Hafsa to say the same to him, and she did. The Prophet said: You are indeed the companions of Joseph. Command Abu Bakr to lead the people. Hafsa said to Aisha, 'She would not have done any good from her.' It is also narrated by the verifiers with al-Bukhari (679, 7303), al-Tirmidhi (3672), Abu 'Awanah, and al-Bayhaqi from the chains of Malik's companions, and he refers to al-Tamhid (22/123). {cite:muwatta-maruf-1997 p.242}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/hafsa|Hafsa bint Omar]]، و [[person/abu-bakr|Abu Bakr al-Siddiq]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]. And it is built on it in doors [[practice/salah|Prayer]].

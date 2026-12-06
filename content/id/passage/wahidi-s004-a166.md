@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a166
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a166.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:166, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Tetapi Allah bersaksi atas apa yang telah diwahyukan kepadamu" — tercantum dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «لكن الله يشهد بما أنزل إليك».
+Al-Kalbi berkata: Para pemimpin umat Mekah datang kepada Rasulullah dan berkata: Kami bertanya kepada orang Yahudi tentang kamu, tetapi mereka mengaku tidak mengenalmu. Jadi bawakan seseorang yang akan bersaksi bahwa Allah mengutus kamu kepada kami sebagai utusan. Kemudian ayat ini diwahyukan: {Tetapi Allah menjadi saksi}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 166. Ayat [[passage/quran-4-166|4-166]].
 
-قال الكلبي: إن رؤساء أهل مكة أتوا رسول الله- فقالوا: سألنا عنك اليهود فزعموا أنهم لا يعرفونك، فأتنا بمن يشهد لك أن الله بعثك إلينا رسولا، فنزلت هذه الآية: {لكن الله يشهد}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-166|Al-Qur'an 4-166]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 4:166. {cite:asbab-nuzul-wahidi-shamela-11314 4:166} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:166}

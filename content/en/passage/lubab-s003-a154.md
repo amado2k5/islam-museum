@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a154
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s003-a154.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Al 'Imran 3:154, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "Then He revealed to you the verses" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti on this matter:
 
-The verse, in al-Suyuti's heading: «ثم أنزل عليكم الآيات».
+Then He revealed to you the verses. Ibn Rahwayh narrated from Al-Zubayr: "I saw myself on the day of Uhud when fear intensified upon us and sent us to sleep, and none of us had his chin in his chest. By God, I hear like a dream the words of Mu'tab ibn Qushayr. If we had any doubt of the matter, we would have killed here, so I memorized it." Then Allah revealed to you, then sent down to you after distress a safe and sleepy tranquility, until His saying: And Allah is Knowing of the hearts.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Imran, verse 154. The verse [[passage/quran-3-154|3-154]].
 
-ثم أنزل عليكم الآيات أخرج ابن راهويه عن الزبير قال لقد رأيتني يوم أحد حين اشتد علينا الخوف وأرسل علينا النوم فما منا أحد إلا ذقنه في صدره فوالله إني لأسمع كالحلم قول معتب بن قشير لو كان لنا من الأمر شما قتلنا ههنا فحفظتها فأنزل الله في ذلك ثم أنزل عليكم من بعد الغم أمنة نعاسا إلى قوله والله عليم بذات الصدور
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-3-154|Qur'an 3-154]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 3:154. {cite:lubab-nuqul-shamela-2247 3:154} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 3:154}

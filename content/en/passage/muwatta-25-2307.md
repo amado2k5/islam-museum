@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2307
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2307.md}
 ---
-## Summary
-Malik said: a contract of manumission slave may not settle with his master, when he owes debts to people, so that he is freed and nothing remains for him, because the creditors have a better right to his property than his master; so that is not lawful for him. {cite:muwatta-maruf-1997 p.351}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Malik said: It is not permissible for the clerks to boycott his master if he owes a debt owed to others, so he is freed and nothing remains for him, because the people of religion are more entitled to his property than his master, so it is not permissible for him. {cite:muwatta-maruf-1997 p.351}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2307. {cite:muwatta-maruf-1997 2307} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2307}

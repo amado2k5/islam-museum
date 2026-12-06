@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Stub candidates for TerminologyEnc terms that matched no museum record -> one packet, one file data/_stubs.d/enc-family.yaml.
+"""Slug policy (founder delegation, 5 Dec 2026): the id slug is the standard Latin transliteration of the vowelled Arabic title (translit.py), never an English gloss; a slug that already exists as an id or an alias of any class is skipped (a duplicate is an alias of the richer record, found by hand); a title without vowels is skipped.
+Stub candidates for TerminologyEnc terms that matched no museum record -> one packet, one file data/_stubs.d/enc-family.yaml.
 A stub is {id, label} only (the museum's stub format): the Arabic title and the title translations the site gives in the museum's
 languages. Records are written later from sources; nothing here is prose. Run from a checkout of origin/main."""
-import csv, glob, json, os, re, subprocess, yaml
+import csv, glob, json, os, re, subprocess, sys, yaml
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import translit
 ROOT = "/Volumes/exmicroSD/islam-museum-harvest"; R = f"{ROOT}/sources/enc-family/terminologyenc/"
 HON = re.compile(r"صلى الله|صلّى الله|عليه السلام|عليهم السلام|رضي الله|رضى الله|رحمه الله|ﷺ|sallallah|ṣall|peace be|paix et|may allah|alayhi|alaihi|\(pbuh\)|selam", re.I)
 ELL = re.compile(r"\.\.\.|…")
@@ -25,21 +28,48 @@ def top(tid):
 def slugify(s):
     s = re.sub(r"[ʿʾ‘’'`]", "", s.lower()); s = re.sub(r"^(the|al|an)[- ]+", "", s.strip()); s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     return s[:60].strip("-")
-out = []; used = set(); skipped = {"no_en": 0, "exists": 0, "hon": 0}
+def vocal_title(tid):
+    t = open(R + f"raw/ar/browse_term_{tid}.html", encoding="utf-8").read()
+    x = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)))
+    m = re.search(r"اتصل بنا[^؟]*?\s(.+?) الرئيسية أقسام الموسوعة", x)
+    if not m: return ""
+    s = m.group(1); s = s.split(" اللغة العربية ")[-1] if " اللغة العربية " in s else s
+    s = re.sub(r"^(?:.*?\b(?:中文|Русский)\s)", "", s)
+    return s.strip()
+SLUGMAP = {}
+for f_ in sorted(glob.glob('/private/tmp/claude-501/s/269988260588/scratchpad/slugs/out-*.tsv')):
+    for l_ in open(f_, encoding='utf-8').read().splitlines()[1:]:
+        a1, _, a2 = l_.partition('\t'); SLUGMAP[a1] = a2.strip()
+sys.path.insert(0, 'scripts/research')
+from safe_slug import safe_slug
+aliases = set()
+for f in glob.glob("data/*/*.yaml"):
+    if "/_" in f: continue
+    try: d = yaml.safe_load(open(f, encoding="utf-8")) or {}
+    except Exception: continue
+    al = d.get("aliases") or []
+    for a_ in (al if isinstance(al, list) else []):
+        if isinstance(a_, str) and "/" in a_: aliases.add(a_.split("/")[1])
+COLL = []
+out = []; used = set(); skipped = {"no_slug_or_skip": 0, "exists_as_id_or_alias": 0, "homonym_of_another_stub": 0, "honorific_or_ellipsis": 0}
 for r in csv.DictReader(open(R + "matches.tsv", encoding="utf-8"), delimiter="\t"):
     if r["match_ids"]: continue
-    tid = r["term_id"]; t = terms[tid]["tr"].get("title", {}); en = t.get("en", "").strip().rstrip(".")
-    ar = r["ar_title"].strip()
-    if not en: skipped["no_en"] += 1; continue
-    lab = {"ar": ar, "en": en}
-    for k in ("ur", "fr", "es", "tr", "id"):
+    tid = r["term_id"]; t = terms[tid]["tr"].get("title", {}); ar = r["ar_title"].strip()
+    lab = {"ar": ar}
+    for k in ("en", "ur", "fr", "es", "tr", "id"):
         v = t.get(k, "").strip().rstrip(".")
         if v: lab[k] = v
-    if any(HON.search(v) or ELL.search(v) or len(v) > 100 for v in lab.values()): skipped["hon"] += 1; continue
-    cls = CLS.get(top(tid), "concept"); s = slugify(en)
-    if not s or s in slugs or s in used: skipped["exists"] += 1; continue
+    if any(HON.search(v) or ELL.search(v) or len(v) > 100 for v in lab.values()): skipped["honorific_or_ellipsis"] += 1; continue
+    s = SLUGMAP.get(tid)
+    if not s or s == 'SKIP': skipped["no_slug_or_skip"] += 1; continue
+    s = safe_slug(s)
+    cls = CLS.get(top(tid), "concept")
+    if s in slugs or s in aliases or len(s) < 3:
+        skipped["exists_as_id_or_alias"] += 1; COLL.append((tid, s, ar)); continue
+    if s in used: skipped["homonym_of_another_stub"] += 1; continue
     used.add(s); out.append({"id": f"{cls}/{s}", "label": lab, "note": f"terminologyenc {tid}"})
 print(len(out), skipped)
+open(R + "stub-collisions.tsv", "w", encoding="utf-8").write("term_id\tslug\tarabic_title\n" + "\n".join("\t".join(c) for c in COLL) + "\n")
 ARP = re.compile(r"\(([^()\n]*[؀-ۿ][^()\n]*)\)")
 txt = "# Stubs from TerminologyEnc terms that matched no museum record (lane enc-family, 5 Dec 2026): Arabic title and the title translations the site gives; each note names the term page ({cite:terminologyenc <id>}).\n"
 for e in out:

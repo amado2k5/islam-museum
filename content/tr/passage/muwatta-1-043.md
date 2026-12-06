@@ -2,12 +2,15 @@
 id: passage/muwatta-1-043
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-043.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-043.md}
 ---
 
 ## Özet
-Yahya'nın, namaz için uyanan bir kişinin abdesti hakkındaki bölümünde, Malik'e atfedilen bir ifade şöyledir: Medine halkı arasında yaygın uygulama şudur ki, burun kanaması, kan veya vücuttan akan irin için abdest gerekmez. Abdest ancak iki açıklıktan birinden çıkan veya uykudan kaynaklanan bir kirlilik için gereklidir. Araştırmacı, burun kanamasını burundan gelen kan olarak açıklıyor ve Tirmizi'deki fıkıhçıların farklı görüşlerine değiniyor. {cite:muwatta-maruf-1997 p.55}
+Yahya'nın uyuyan kişinin namaz kılmak için kalktığı bölümde anlattığı Malik'in bir ifadesi: Medine halkı arasında hüküm, burun kanaması, kan veya irin akmasının vücuttan akmadığı; aksine, yollardan birinden çıkan ya da uykudan çıkan kişinin abdest aldığı yönünde olur. Araştırmacı, burun kanamasını burundan kan olarak yorumlar ve El-Tirmidhi'ye göre farklı hukukçulara atıfta bulunur. {cite:muwatta-maruf-1997 p.55}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]] ve [[place/medina|El-Medine-i Müne]]'den bahsetmektedir. [[practice/wudu|Abdest]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/medina|Medine]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/wudu|wudu]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.43'tür. {cite:muwatta-maruf-1997 1.43} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.43}

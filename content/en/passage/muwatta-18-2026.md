@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2026
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-18-2026.md}
 ---
-## Summary
-Yahya said Malik said of a man who gave another money for profit-sharing, who worked with it and made a profit, then bought from the profit or the whole of it a slave-girl, had intercourse with her, and she became pregnant by him, then the money was lost. Malik said: if he has money, the value of the slave-girl is taken from his money, and the money is restored with it. If there is an excess after the money is repaid, it is divided between them according to the first profit-sharing. If he has no money to repay it, the slave-girl is sold until the money is restored from her price. {cite:muwatta-maruf-1997 p.229}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-18-qiraad|the Muwatta, Book of Profit-Sharing (qiradh)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qiradh|profit-sharing (qiradh)]].
+## Summary
+Yahya said: Malik said about a man who gave another man a loan of money, and he acted on it and made a profit, then he bought from the profit of the money or from it a slave girl, and he intercourse with her, and she was pregnant from him, then the money decreased. Malik said: If he has money, the value of the slave girl is taken from his money, and the money is compensated with it. If it is surplus after the money is fulfilled, then he is between them on the first loan. If he does not have a repayment, the slave girl is sold until the money is recovered from her price. {cite:muwatta-maruf-1997 p.229}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-18-qiraad|Al-Muwatta, Kitab al-Qarad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qiradh|qiradh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2026. {cite:muwatta-maruf-1997 2026} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2026}

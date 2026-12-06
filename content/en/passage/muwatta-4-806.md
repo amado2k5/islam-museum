@@ -2,10 +2,12 @@
 id: passage/muwatta-4-806
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-806.md}
 ---
-## Summary
-The first hadith in the chapter on fasting while travelling. Malik transmits from Ibn Shihab, from Ubaydallah ibn Abdallah ibn Utba ibn Masud, from Abdullah ibn Abbas, that the Messenger of God set out for Mecca in the year of the conquest in Ramadan and fasted until he reached al-Kudayd, then broke his fast; the people broke their fasts too, and they followed the latest of the Messenger of God's orders, one after another. The editor notes that Abu Musab transmitted it from Malik, and through him Ibn Hibban and al-Baghawi; Suwayd, al-Qa'nabi (al-Bukhari 1944 and Abu Dawud), al-Tinnisi (al-Bukhari 1944), al-Shafii and Yahya ibn Yahya al-Nisaburi (Muslim) also; and refers to al-Tamhid (9/64). {cite:muwatta-maruf-1997 p.395}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]], [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubaydallah ibn Abdallah ibn Utba]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[place/mecca|Mecca]], [[event/conquest-of-mecca|the Conquest of Mecca]], [[place/al-kudayd|al-Kudayd]]. Built on in the chapters on [[practice/sawm-tatawwu|voluntary fasting (sawm tatawwu)]].
+## Summary
+The first hadith is in the chapter on what has been reported about fasting while traveling. Malik narrates it from Ibn Shihab from Ubaydullah ibn Abdullah ibn Utbah ibn Mas'ud from Abdullah ibn Abbas, that the Messenger of Allah went to Mecca in the year of the conquest in Ramadan, fasted until he reached the peak of hunger, then broke his fast. People broke their fast, and they used to take the latest reports, for the most recent is from the command of the Messenger of Allah. The verifier mentions that he narrated it from Malik Abu Mus'ab, through his chains Ibn Hibban, Al-Baghawi, Suwayd, Al-Qa'nabi in Al-Bukhari (1944), Abu Dawood, Al-Tunisi in Al-Bukhari (1944), Al-Shafi'i, Yahya ibn Yahya Al-Nisaburi in Muslim, and refers to Al-Tamhid (9/64). {cite:muwatta-maruf-1997 p.395}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]، و [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubaydullah bin Abdullah bin Utbah]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[place/mecca|Mecca]]، و [[event/conquest-of-mecca|The Conquest of Mecca (The Great Conquest)]]، و [[place/al-kudayd|Al-Kadeed]]. And it is built on it in doors [[practice/sawm-tatawwu|sawm tatawwu]].

@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1945
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1945.md}
 ---
-## موجز
-مالک نے کہا: زیتون کو زیتون کے تیل کے بدلے، تل کو تل کے تیل کے بدلے، اور مکھن کو گھی کے بدلے بیچنا حلال نہیں، کیونکہ اس میں مزابنہ داخل ہو جاتا ہے۔ اور اس لیے بھی کہ جو شخص اناج اور اس جیسی چیزیں خریدے، کسی معین قیمت پر جو اس میں سے نکلے، وہ نہیں جانتا کہ اس میں سے اس سے کم نکلے گا یا زیادہ، تو یہ غرر اور خطرہ ہے۔ اور اسی میں سے بان کے بیج کو سلیخہ کے بدلے خریدنا بھی ہے، کیونکہ بان کے بیج میں سے جو نکلتا ہے وہ سلیخہ ہے، تو یہ غرر ہے۔ اور خوشبو دار بان کے بیج کو خوشبو دار بان کے بدلے لینے میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.195} {cite:muwatta-maruf-1997 p.196}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/muzabana|المزابنہ]]، و[[concept/gharar|الغرر]]۔
+## خلاصہ
+مالک نے فرمایا: زیتون کو تیل کے ساتھ بیچنا جائز نہیں، نہ تل کے بیج دو تل کے تیل کے ساتھ، اور نہ ہی گھی کے ساتھ مکھن بیچنا جائز ہے کیونکہ اس میں موزبانہ شامل ہے۔ اور اگر کوئی شخص مخصوص چیز سے اناج یا اسی طرح کے اناج خریدتا ہے تو اسے معلوم نہیں کہ اس سے کم یا زیادہ نکلے گا، یہ دھوکہ اور خطرہ ہے۔ ان میں سے ایک دودھ کے دانے سالیخہ کے ساتھ خریدنا بھی ہے، جو غرار ہے؛ کیونکہ دودھ کے اناج سے جو ملتا ہے وہ سلیخہ ہے۔ خوشبودار دودھ سے محبت کرنے میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.195} {cite:muwatta-maruf-1997 p.196}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/muzabana|muzabana]]، و [[concept/gharar|gharar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1945 میں موجود ہے۔ {cite:muwatta-maruf-1997 1945} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1945}

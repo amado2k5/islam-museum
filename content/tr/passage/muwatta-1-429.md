@@ -2,12 +2,15 @@
 id: passage/muwatta-1-429
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-429.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-429.md}
 ---
 
 ## Özet
-Malik'in İbn Şihab'tan, o da Salim ibn Abdullah'tan rivayet ettiği bir rivayete göre, Abdullah ibn Ömer, namaz kılan bir kişinin önünden geçen hiçbir şeyin namazı bozmadığını söylerdi; bu, namaz kılan bir kişinin önünden geçmenin caizliği bölümündedir. Araştırmacı, bunun Malik'ten Ebu Musab, Suveyd, Muhammed ibn el-Hasan ve Yahya ibn Bukayr tarafından rivayet edildiğini ve el-Beyhaki tarafından kaydedildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.222} {cite:muwatta-maruf-1997 p.223}
+Malik'in Salim ibn Abdullah'dan İbn Şihab'dan aktardığı bir haberde, Abdullah ibn Ömer ibadet edenin önünden geçen hiçbir şeyin namazı bölmediğini söylerdi; bu, ibadet edenin önünden geçme izni bölümünde yer alır. Doğrulayıcı, bunu Malik, Ebu Mus'ab, Suveyd, Muhammed bin Hasan ve Yahya ibn Bukayr'dan rivayet ettiğini belirtir, el-Bayhaqi'ye göre. {cite:muwatta-maruf-1997 p.222} {cite:muwatta-maruf-1997 p.223}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-01-salat|El-Muwatta, Dua Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Hattab]], [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdullah ibn Umar ibn al-Hattab]] ve [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Shihab al-Zuhri]]'den bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Ömer bin El-Hattab]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.429'dur. {cite:muwatta-maruf-1997 1.429} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.429}

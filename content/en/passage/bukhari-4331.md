@@ -2,10 +2,15 @@
 id: passage/bukhari-4331
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-4331.md}
 ---
-## Summary
-In the Book of Campaigns: Anas ibn Malik reports the Ansar's grievance when the Prophet gave Quraysh hundreds of camels while their swords still dripped with Hawazin's blood. He gathered only the Ansar in a leather tent, until they said they were content, and told them that favouritism would come after him. Anas notes their lack of patience: "They were not patient". {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[group/ansar|the Ansar]], [[event/distribution-of-hunayn-spoils|the distribution of the spoils of Hunayn and the gifts to the hearts at al-Ji'rana]] and [[person/anas-ibn-malik|Anas ibn Malik]].
+## Summary
+In the book Al-Maghazi; the narration of Anas ibn Malik in Wajd al-Ansar when the Prophet gave Quraysh hundreds of camels and left them and their swords dripping from the blood of Hawazin, gathered them in the dome of Adam excluding others until they said, 'We are content,' and informing them of the aftermath and leaving it a sign of impatience with Anas: 'But they did not endure.' {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[group/ansar|Al-Ansar]]، و [[event/distribution-of-hunayn-spoils|Division of the spoils of longing and gifts composed in Al-Ja'ranah]]، و [[person/anas-ibn-malik|Anas bin Malik]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference is in its records 4331. {cite:sahih-al-bukhari 4331} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 4331} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 4331}

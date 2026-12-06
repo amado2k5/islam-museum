@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2430
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2430.md}
 ---
-## Summary
-Malik said of a small child and a non-Arab who does not speak clearly: if they are stolen from their protected place or lock, the one who stole them owes the cutting. If they leave their protected place and lock, the one who stole them owes no cutting; they are like the game of the mountain and the fruit on the palm. {cite:muwatta-maruf-1997 p.402}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Malik said about the young boy and the non-Arab who does not speak out: If they steal from their safekeeping or their locks, the one who steals them must cut off. If they leave their safekeeping and close them, the one who steals them is not liable to pay; rather, they are like a mountain guard and a hanging fruit. {cite:muwatta-maruf-1997 p.402} {cite:muwatta-maruf-1997 p.403}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2430. {cite:muwatta-maruf-1997 2430} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2430}

@@ -1,0 +1,21 @@
+---
+id: event/battle-of-basra-871
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-05, source: content/en/event/battle-of-basra-871.md}
+---
+## Résumé
+La révolution de Zanj eut lieu dans les marais s'étendant entre les deux [[place/basra|Bassorah]] و [[place/wasit|Intermédiaire]], et il fut dirigé par Ali ibn Muhammad, un homme issu du peuple de Talqan, et dura plus de quatorze ans. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 216} Les Zanj entrèrent à Bassorah en l'an 257 H, massacrèrent de nombreux habitants, détruisirent sa grande mosquée et mit le feu à la ville. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218} Puis leurs troupes entrèrent dans Wasit et Ramhormoz, et nombre de commandants d'Al-Mu'tamid marchèrent vers eux. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 219}
+
+## L'actualité
+Les Ninj étaient un groupe d'esclaves africains, rejoints par des groupes d'esclaves fuyant des villages et villes voisins. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 216} Ils ne recevaient aucun salaire, mais vivaient avec un peu de farine, de dattes et de couture. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 216} Ils étaient dirigés par un homme persan nommé Ali ibn Muhammad, issu du peuple de Talqan, qui prétendait être un descendant d'Ali Zain al-Abidin ibn al-Husayn ibn Ali. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 216}
+
+Puis Ali ibn Muhammad marcha en 249 H vers Bahreïn, appelant à la libération des esclaves de Bassorah et de ses banlieues et conquérant leurs cœurs, puis il entreprit sa mission [[place/baghdad|Bagdad]] En l'an 254 H, il y resta un an. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 217}
+
+Il arriva rapidement à Bassorah, et certains de ses serviteurs se précipitèrent vers lui avec empressement pour se libérer de l'esclavage. Ibn al-Athir raconte que leurs affranchis lui donnaient cinq dinars pour que chaque esclave lui se rende à lui. Il ordonna à leurs serviteurs ou agents de recevoir cinq cents coups de fouet chacun, puis les libéra. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218} Il utilisa sa ville, qu'il construisit et nomma Al-Mukhtara, comme chaire sur laquelle il grimpait, maudit Uthman, Alia, Muawiya, Talha, Al-Zubair et Aisha. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218}
+
+Ses armées se dispersèrent à travers l'Irak, le Khuzestan et Bahreïn, pillèrent Al-Qadisiyyah, vainquirent le peuple de Bassorah et s'emparèrent de 1 900 navires transportant quelques pèlerins vers [[place/mecca|La Mecque]]. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218} Et quand il devint [[person/al-mutamid|Certifié]] Le califat nomma un commandant turc pour combattre les Zanj à Bassorah. Des combats éclatèrent entre les deux camps, les Zanj remportèrent la victoire et le chef fut tué. Ils s'emparèrent ensuite de Bassorah en 257 H, massacrèrent de nombreux habitants, détruisirent sa grande mosquée et mit le feu à la ville. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218} Après cela, leurs groupes entrèrent à Wasit et Ramhormoz, ainsi que nombre des commandants célèbres d'Al-Mu'tamid, tels que [[person/musa-ibn-bugha|Musa bin Bagha]]. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 219}
+
+## Ce que disent les actualités
+L'auteur mentionne que les Zanj ont saisi Bassorah en 257 H, et ne mentionne ni le mois ni le jour de cette prise dans ces pages, ni le nombre des pertes de la ville. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218} Ses chiffres sur ces pages sont peu nombreux : cinq dinars pour chaque esclave, cinq cents fouets et mille neuf cents navires, dont la plupart furent transmis depuis Ibn al-Athir. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218} L'auteur présente la revendication de lignée d'Ali ibn Muhammad à Ali Zain al-Abidin sous la forme d'une allégation, et non comme une confirmation. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 216} Le rapport ne précise pas qui a mené la défense du peuple de Bassorah, ni comment les Zanj sont entrés dans la ville. {cite:tarikh-islam-hasan-ibrahim vol. 3 p. 218}

@@ -2,12 +2,15 @@
 id: passage/muwatta-1-241
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-241.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-241.md}
 ---
 
 ## Özet
-Yahya'nın, Malik'ten, o da Nafi'den rivayet ettiği, namazdaki teşehhüd ile ilgili bir rivayet: Abdullah ibn Umar, teşehhüdü Besmele (Rahman ve Rahim olan Allah'ın adıyla) ile başlayıp, ardından "Bütün selamlar, dualar ve temiz şeyler Allah'a aittir" diyerek okurdu. Bunu ilk iki rekatta söyler, sonra dilediği gibi dua ederdi. Namazın sonunda oturduğunda da aynı şekilde teşehhüdü okur ve dua ederdi. Selam vermek istediğinde, sağındaki kişiye "Peygambere selam olsun, Allah'ın rahmeti ve bereketi üzerimize olsun. Bize ve Allah'ın salih kullarına selam olsun. Size selam olsun" derdi. Sonra imama selam verirdi. Solundan biri kendisine selam verirse, o da selamı iade ederdi. Araştırmacı, bunun Malik'in rivayetiyle Ebu Mus'ab, Suveyd, Muhammed ibn el-Hasan ve Yahya ibn Bukayr tarafından, el-Beyhaki'nin kaydettiği şekilde nakledildiğini belirtiyor. {cite:muwatta-maruf-1997 p.144} {cite:muwatta-maruf-1997 p.145}
+Yehya'nın Nafi'den Malik'ten anlattığı bir haber, namazdaki teshehhud bölümünde: Abdullah ibn Ömer teşedadı, önce Temele ile başlar, sonra Allah'a selamlar, Allah'a dualar ve Allah'a saf dualar ederdi. İlk iki rekatta bunu söyler, sonra istediğini dilenirdi. Namaz sonunda oturduğunda aynı teşekhüdü söyler, sonra dua ederdi. Selam etmek istediğinde şöyle derdi: Peygamber'e ve Allah'ın rahmeti ve bereketi üzerine selam. Bize ve Allah'ın doğru ehliyetlerine selam. Sağında selam, sonra imama cevap verirdi. Biri solundan selam verirse, o da cevap verirdi. Doğrulayıcı, bunu Malik, Ebu Musab, Suveyd, Muhammed bin Hasan ve Yahya bin Bukayr'dan al-Bayhaki'de anlattığını belirtir. {cite:muwatta-maruf-1997 p.144} {cite:muwatta-maruf-1997 p.145}
 
 ## Müzedeki konumu
-Bu metin [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] ve [[person/nafi-mawla-ibn-umar|Nafi Mawla ibn Umar]]'dan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.241'dir. {cite:muwatta-maruf-1997 1.241} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.241}

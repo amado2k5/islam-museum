@@ -2,17 +2,17 @@
 id: passage/wahidi-s013-a038
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s013-a038.md}
 ---
 
-## Summary
-ar-Ra'd 13:38 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve kesinlikle önce elçiler gönderdik ve onlara eşler yaptık" — El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında bu yer hakkında şöyle anılır:
 
-The verse, in al-Wahidi's heading: «ولقد أرسلنا رسلا من قبلك وجعلنا لهم أزواجا».
+El-Kalbi şöyle dedi: Yahudiler Allah'ın Elçisi ile alay ettiler ve dediler ki: Bu adam için kadınlar ve evlilik dışında hiçbir hırs görmüyoruz. Eğer iddia edildiği gibi bir peygamber olsaydı, kadınlar üzerindeki peygamberlik meselesiyle meşgul olurdu. Böylece Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Â-Rād Suresi, 38. ayet. Ayet [[passage/quran-13-38|13-38]].
 
-قال الكلبي: عيرت اليهود رسول الله- وقالت: ما نرى لهذا الرجل همة إلا النساء والنكاح، ولو كان نبيا كما زعم لشغله أمر النبوة عن النساء، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-13-38|Kur'an 13-38]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 13:38'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 13:38} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 13:38}

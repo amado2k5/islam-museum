@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a008
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a008.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:204, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan di antara umat adalah dia yang kata-katanya menyenangkan engkau dalam kehidupan duniawi ini" — Tercantum dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «ومن الناس من يعجبك قوله في الحياة الدنيا».
+{204}. Al-Suddi berkata: Wahyukan tentang Al-Akhnas ibn Shurayq Al-Thaqafi, sekutu Banu Zuhra, yang datang kepada Nabi—ke Madinah, dan Islam menjadi jelas baginya, dan Nabi terkejut akan hal itu. Dia berkata: Aku datang hanya dengan niat Islam, dan Allah tahu bahwa Aku benar. Inilah firman-Nya: {Dan Allah bersaksi atas apa yang ada di hatinya} Lalu dia meninggalkan Rasulullah, melewati tanaman milik sekelompok Muslim dan keledai, membakar tanaman dan mencabut keledai-keledai itu. Allah mewahyukan tentang dia: {Dan ketika dia berbalik, dia akan berusaha di seluruh tanah untuk menimbulkan kerusakan dan menghancurkan tanaman serta keturunannya}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 204. Ayat [[passage/quran-2-204|2-204]].
 
-{204}. قال السدي نزلت في الأخنس بن شريق الثقفي، وهو حليف بني زهرة أقبل إلى النبي- إلى المدينة، فأظهر له الإسلام وأعجب النبي- ذلك منه، وقال: إنما جئت أريد الإسلام، والله يعلم إني صادق، وذلك قوله: {ويشهد الله على ما في قلبه} ثم خرج من عند رسول الله- فمر بزرع لقوم من المسلمين وحمر فأحرق الزرع وعقر الحمر فأنزل الله فيه: {وإذا تولى سعى في الأرض ليفسد فيها ويهلك الحرث والنسل}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-204|Al-Qur'an 2-204]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:204. {cite:asbab-nuzul-wahidi-shamela-11314 2:204} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:204}

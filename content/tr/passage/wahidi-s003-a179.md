@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a179
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a179.md}
 ---
 
-## Summary
-Al 'Imran 3:179 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Allah müminleri senin yaşadığına bırakmaz" — El-Vahidi'nin "Kur'an'ın Vahiyinin Nedenleri" adlı eserinde bu yer hakkında şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «ما كان الله ليذر المؤمنين على ما أنتم عليه».
+El-Suddi şöyle dedi: Allah'ın Elçisi dedi ki, "Semletim bana Adem'e sunulduğu gibi biçimde sunuldu ve kim bana inanacak, kim inkar edecek biliyordum." Münafıklar bunu duyunca ona alay ettiler ve dediler: Muhammed kimin kendisine inandığını ve kimin kâr ettiğini bildiğini iddia eder, biz de onunla birlikteyiz ama o bizi tanımıyor. Böylece Allah bu ayeti indirdi. El-Kalbi dedi ki: Ey Muhammed, sana karşı çıkan herkesin ateşte olacağını, Allah ona kızgın olduğunu ve dininde seni takip edenin cennet halkından olduğunu ve Allah ondan memnun olduğunu iddia ediyorsun. Peki bize söyle bakalım, kim sana inanıyor, kim inanmıyor? İşte Allah bu ayeti indirdi. Ebu Aliya dedi ki: İnananlar inananla münafıkı ayırt etmek için bir işaret istediler, bu yüzden Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 179. ayet. Ayet [[passage/quran-3-179|3-179]].
 
-قال السدي: قال رسول الله- "عرضت علي أمتي في صورها كما عرضت على آدم، وأعلمت من يؤمن لي ومن يكفر"، فبلغ ذلك المنافقين فاستهزأوا وقالوا: يزعم محمد أنه يعلم من يؤمن به ومن يكفر، ونحن معه ولا يعرفنا، فأنزل الله هذه الآية. وقال الكلبي: قالت قريش: تزعم يا محمد أن من خالفك فهو في النار والله عليه غضبان، وأن من اتبعك على دينك فهو من أهل الجنة والله عنه راض، فأخبرنا بمن يؤمن بك ومن لا يؤمن بك؟ فأنزل الله هذه الآية. وقال أبو العالية: سأل المؤمنون أن يعطوا علامة يفرق بها بين المؤمن والمنافق، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-179|Kur'an 3-179]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 3:179'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 3:179} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:179}

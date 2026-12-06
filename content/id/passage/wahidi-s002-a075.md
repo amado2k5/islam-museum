@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a075
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a075.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:75, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Tertinggi: "Apakah kamu berharap mereka akan percaya kepada-Mu?" — Itu disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «أفتطمعون أن يؤمنوا لكم».
+Ibn Abbas dan Muqatil berkata: Wahyukan tentang tujuh puluh orang yang dipilih Musa untuk pergi bersamanya kepada Allah. Ketika mereka pergi bersamanya ke Miqat dan mendengar firman Allah yang memerintahkan dan melarangnya, mereka kembali kepada umat mereka. Adapun yang benar, mereka memenuhi apa yang mereka dengar. Sekelompok dari mereka berkata: Kami mendengar Allah di akhir pidato-Nya: Jika kamu mampu melakukan hal-hal ini, maka lakukanlah; dan jika kamu mau, janganlah melakukannya, maka tidak ada bahaya. Menurut sebagian besar komentator: Ayat itu diwahyukan tentang mereka yang mengubah ayat rajam dan deskripsi tentang Muhammad.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 75. Ayat [[passage/quran-2-75|2-75]].
 
-قال ابن عباس ومقاتل: نزلت في السبعين الذين اختارهم موسى ليذهبوا معه إلى الله، فلما ذهبوا معه إلى الميقات وسمعوا كلام الله وهو يأمره وينهاه، رجعوا إلى قومهم، فأما الصادقون فأدوا ما سمعوا، وقالت طائفة منهم: سمعنا الله في آخر كلامه يقول: إن استطعتم أن تفعلوا هذه الأشياء فافعلوا، وإن شئتم فلا تفعلوا ولا بأس. وعند أكثر المفسرين: نزلت الآية في الذين غيروا آية الرجم وصفة محمد-.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-75|Al-Qur'an 2-75]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:75. {cite:asbab-nuzul-wahidi-shamela-11314 2:75} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:75}

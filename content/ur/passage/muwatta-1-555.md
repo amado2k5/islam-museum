@@ -2,10 +2,15 @@
 id: passage/muwatta-1-555
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-555.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: مالک سے پوچھا گیا کہ جس نے سجدے کی آیت پڑھی اور وہاں حائضہ عورت سن رہی ہے، کیا اس پر سجدہ لازم ہے؟ تو مالک نے کہا: نہ مرد سجدہ کرے نہ عورت، مگر یہ کہ وہ دونوں طاہر ہوں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.284} {cite:muwatta-maruf-1997 p.285}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/sujud-al-tilawa|سجود التلاوہ]]، و[[concept/hayd|الحیض]]، و[[concept/tahara|الطہارۃ]]۔
+## خلاصہ
+یحییٰ فرماتے ہیں: مالک سے پوچھا گیا کہ کوئی شخص سجدہ پڑھتا ہے جبکہ حیض والی عورت سنتی ہے، کیا اسے سجدہ کرنے کی اجازت ہے؟ مالک نے فرمایا: مرد یا عورت کو سجدہ نہیں کرنا چاہیے جب وہ پاک ہوں۔ مصدق نے ذکر کیا کہ اس نے یہ روایت مالک، ابو مصعب اور سوید سے کی۔ {cite:muwatta-maruf-1997 p.284} {cite:muwatta-maruf-1997 p.285}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sujud-al-tilawa|sujud al tilawa]]، و [[concept/hayd|hayd]]، و [[concept/tahara|پاکیزگی]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.555 ہے۔ {cite:muwatta-maruf-1997 1.555} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.555}

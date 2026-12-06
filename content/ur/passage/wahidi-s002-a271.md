@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a271
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s002-a271.md}
 ---
 
-## Summary
-al-Baqara 2:271 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩ — تابعین کی نسل سے۔
+## خلاصہ
+ان کا قول، عظیم: "اگر محبت ظاہر ہو" — یہ الوحیدی کی کتاب "اسماع نزول القرآن" میں اس جگہ سے ملتا ہے:
 
-The verse, in al-Wahidi's heading: «إن تبدوا الصدقات».
+الکلبی نے فرمایا: جب آیت نازل ہوئی: {اور جو تم نے صدقہ خرچ کیا} نازل ہوئی، تو انہوں نے کہا: اے رسول اللہ، کیا خفیہ صدقہ بہتر ہے یا عوامی صدقہ؟ تو اللہ نے یہ آیت نازل کی۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ البقرة، آیت 271۔ آیت [[passage/quran-2-271|2-271]].
 
-قال الكلبي: لما نزل قوله: {وما أنفقتم من نفقة} الآية، قالوا: يا رسول الله صدقة السر أفضل أم صدقة العلانية؟ فأنزل الله هذه الآية.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-2-271|قرآن 2-271]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ ان کے ریکارڈز 2:271 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 2:271} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 2:271}

@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a079
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s009-a079.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Bara'a (at-Tawba) 9, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, yang Tertinggi: "Mereka yang berpegang pada Mutawati" — Tertulis dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «الذين يلزمون المطوعين».
+Mereka yang mengikuti mutawwiyyin. Kedua Shaykh itu bercerita dari Abu Mas'ud yang berkata: Ketika ayat amal diwahyukan, kami menjadi sombong di punggung kami. Kemudian seorang pria datang dan memberikan banyak amal. Mereka berkata, 'Mara', dan seorang pria datang dan memberikan sa' amal. Mereka berkata, 'Allah bebas dari kebutuhan akan sedekah.' Jadi mereka yang menyentuh mutawwi'in mengungkapkan ayat tersebut. Cerita serupa telah dilaporkan dari Abu Huraira, Abu Aqil, Abu Sa'id al-Khudri, Ibn Abbas, dan 'Umayrah bint Suhail ibn Rafi'. Semua cerita itu diceritakan oleh Ibn Mardawayh (K).
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Bara'ah, ayat 79. Ayat [[passage/quran-9-79|9-79]].
 
-الذين يلزمون المطوعين الآية روى الشيخان عن أبي مسعود قال لما نزلت آية الصدقة كنا نتحامل على ظهورنا فجاء رجل فتصدق بشئ كثير فقالوا مراء وجاء رجل فتصدق بصاع فقالوا إن الله لغني عن صدقة هذا فنزل الذين يلمزون المطوعين الآية وورد نحو هذا من حديث أبي هريرة وأبي عقيل وأبي سعيد الخدري وابن عباس وعميرة بنت سهيل بن رافع أخرجها كلها ابن مردويه ⁦(ك)⁩
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-9-79|Al-Qur'an 9-79]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 9:79. {cite:lubab-nuqul-shamela-2247 9:79} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 9:79}

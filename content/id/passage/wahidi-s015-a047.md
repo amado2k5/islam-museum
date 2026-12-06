@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a047
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s015-a047.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Hijr 15:47, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan Kami mengambil apa yang ada di dada mereka" — tertulis dalam "Asbab Nuzul al-Qur'an" karya Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «ونزعنا ما في صدورهم».
+Abd al-Rahman ibn Hamdan al-Adl berkata kepada kami: Ahmad ibn Ja'far ibn Malik berkata kepada kami: Abdullah ibn Ahmad ibn Hanbal berkata kepada kami: Muhammad ibn Sulayman ibn Khalid al-Fahham berkata kepadaku: Ali ibn Hashim menceritakan dari Kathir al-Nawa, yang berkata: Aku berkata kepada Abu Ja'far, bahwa si anu memberitahuku dari Ali ibn al-Husayn bahwa ayat ini telah diwahyukan tentang Abu Bakr, Umar, dan Ali: {Dan Kami mengambil apa yang ada di dada mereka dengan kemarahan dge, saudara di ranjang berlawanan}. Dia berkata: Demi Tuhan, itu telah diwahyukan kepada mereka, dan kepada siapa itu diwahyukan selain tentang mereka? Saya berkata: Dan dendam seperti apa itu? Dia berkata: Dendam dari era pra-Islam. Banu Taym, Uday, dan Banu Hashim memiliki dendam di antara mereka pada era pra-Islam. Ketika orang-orang ini memeluk Islam, mereka menjadi bersatu, dan Abu Bakr mengambil sisi sayap, dan Ali menghangatkan tangannya dan mencengkeram pinggang Abu Bakr. Ayat ini diungkapkan.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Hijr, ayat 47. Ayat [[passage/quran-15-47|15-47]].
 
-أخبرنا عبد الرحمن بن حمدان العدل قال: أخبرنا أحمد بن جعفر بن مالك قال: أخبرنا عبد الله بن أحمد بن حنبل قال: حدثني محمد بن سليمان بن خالد الفحام قال: حدثنا علي بن هاشم عن كثير النواء قال: قلت لأبي جعفر إن فلانا حدثني عن علي بن الحسين أن هذه الآية نزلت في أبي بكر وعمر وعلي : {ونزعنا ما في صدورهم من غل إخوانا على سرر متقابلين} قال: والله إنها لفيهم نزلت وفيمن تنزل إلا فيهم؟، قلت: وأي غل هو؟ قال: غل الجاهلية، إن بني تيم وعدي وبني هاشم كان بينهم في الجاهلية غل، فلما أسلم هؤلاء القوم تحابوا فأخذت أبا بكر الخاصرة، فجعل علي- يسخن يده فيكمد بها خاصرة أبي بكر، فنزلت هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-15-47|Al-Qur'an 15-47]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 15:47. {cite:asbab-nuzul-wahidi-shamela-11314 15:47} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 15:47}

@@ -42,6 +42,7 @@ occupations:
 relations:
   - { type: born_in, target: place/jerusalem, sources: [source/wikipedia-edward-said-en, source/britannica-edward-said] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-edward-said-en, source/britannica-edward-said] }
+  - { type: authored, target: work/orientalism-said, note: "author of the work Orientalism; the work record's authors field names this record", sources: [source/openlibrary-orientalism-1978, source/wikipedia-orientalism-book-en, source/archive-org-orientalism-said-1978, source/archive-org-orientalism-said-1979] }
 faith:
   - value: christian
     basis: documented

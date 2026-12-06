@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1208
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1208.md}
 ---
-## Summary
-Malik transmits from Nafi from Abdullah ibn Umar that Umar ibn al-Khattab said: none of the pilgrims shall spend the nights of Mina from behind the pass. {cite:muwatta-maruf-1997 p.542}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[place/mina|Mina]].
+## Summary
+Malik narrates from Nafi' from Abdullah ibn Umar that Umar ibn Al-Khattab said: None of the pilgrims spend the nights of Mina behind the Aqaba. {cite:muwatta-maruf-1997 p.542}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[place/mina|Mona]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1208. {cite:muwatta-maruf-1997 1208} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1208}

@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a234
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a234.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:240, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And those of you who die and leave behind wives" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «والذين يتوفون منكم ويذرون أزواجا».
+And those of you who die and leave behind wives, the verse Ishaq ibn Rahwayh narrated in his Tafsir from Muqatil ibn Hibban that a man from the people of Taif came to Medina with children, men and women, and with him his parents and wife. He died in Medina, and this was reported to the Prophet, who gave to his parents and children in kindness. He did not give his wife anything except that they were commanded to spend her husband's estate on her until the year of the year, and in this was revealed. And those of you who die and leave behind wives, the verse
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 240. The verse [[passage/quran-2-240|2-240]].
 
-والذين يتوفون منكم ويذرون أزواجا الآية أخرج إسحق ابن راهويه في تفسيره عن مقاتل بن حبان أن رجلا من أهل الطائف قدم المدينة وله أولاد رجال ونساء ومعه أبواه وامرأته فمات بالمدينة فرفع ذلك إلى النبي فأعطى الوالدين وأعطى أولاده بالمعروف ولم يعط امرأته شيئا غير أنهم أمروا أن ينفقوا عليها تركة زوجها إلى الحول وفيه نزلت والذين يتوفون منكم ويذرون أزواجا الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-240|Qur'an 2-240]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:240. {cite:lubab-nuqul-shamela-2247 2:240} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:240}

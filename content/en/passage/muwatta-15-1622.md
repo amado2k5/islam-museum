@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1622
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1622.md}
 ---
-## Summary
-Malik transmits that he asked Ibn Shihab about zihar by a slave, and he said it is like the zihar of a free man. Malik said he meant that it applies to him as it applies to a free man. {cite:muwatta-maruf-1997 p.71}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/zihar|zihar]].
+## Summary
+Malik narrates that he asked Ibn Shihab about the zihar of a slave, and he said it is like the zihar of the free. Malik said he means it falls on him as it does on the heat. {cite:muwatta-maruf-1997 p.71}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/zihar|zihar]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1622. {cite:muwatta-maruf-1997 1622} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1622}

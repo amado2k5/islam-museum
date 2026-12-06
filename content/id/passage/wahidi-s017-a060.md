@@ -2,17 +2,17 @@
 id: passage/wahidi-s017-a060
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s017-a060.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Bani Isra'il 17:60, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "60" — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «60».
+Isma'il ibn Abd al-Rahman ibn Ahmad al-Wa'iz berkata kepada kita: Muhammad ibn Muhammad al-Faqih berkata kepada kita, dia berkata: Muhammad ibn al-Husayn al-Qattan berkata kepada kita: Ishaq ibn Abdullah ibn Zurair berkata kepada kita: Hafs ibn Abd al-Rahman menceritakan dari Muhammad ibn Ishaq, dari Hakim ibn 'Abbad ibn Hunayf, dari Ikrimah dari Ibn Abbas bahwa dia berkata: Ketika Allah Menyebutkan Zaqqum dalam Al-Qur'an, makhluk hidup ini takut kepada Qur'an. Abu Jahl berkata: Apakah kamu tahu apa yang Zaqqum ini menakutkanmu? Mereka berkata: Tidak. Dia berkata: Disiram dengan mentega. Demi Allah, jika Kami mampu karenanya, kami akan menderita karenanya. Kemudian Allah mewahyukan: {Dan pohon terkutuk dalam Al-Qur'an}, yang berarti: yang bersalah {Dan Kami akan menakuti mereka, tetapi hanya akan menambah dosa besar mereka}.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Bani Isra'il, ayat 60. Ayat [[passage/quran-17-60|17-60]].
 
-أخبرنا إسماعيل بن عبد الرحمن بن أحمد الواعظ قال: أخبرنا محمد بن محمد الفقيه قال: أخبرنا محمد بن الحسين القطان قال: حدثنا إسحاق بن عبد الله بن زرير قال: حدثنا حفص بن عبد الرحمن عن محمد بن إسحاق، عن حكيم بن عباد بن حنيف، عن عكرمة عن ابن عباس أنه قال: لما ذكر الله الزقوم في القرآن خوف به هذا الحي من قريش، فقال أبو جهل: هل تدرون ما هذا الزقوم الذي يخوفكم به محمد؟ قالوا: لا، قال: الثريد بالزبد، أما والله لئن أمكننا منه لنتزقمنه تزقما، فأنزل الله: {والشجرة الملعونة في القرآن} يقول: المذمومة {ونخوفهم فما يزيدهم إلا طغيانا كبيرا}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-17-60|Al-Qur'an 17-60]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 17:60. {cite:asbab-nuzul-wahidi-shamela-11314 17:60} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 17:60}

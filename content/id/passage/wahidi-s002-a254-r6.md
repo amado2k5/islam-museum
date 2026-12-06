@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a254-r6
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a254-r6.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:208, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Wahai kalian yang telah percaya, masuklah ke dalam damai bersama-sama" — disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi mengenai topik ini:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا ادخلوا في السلم كافة».
+{208}. Abu Nu'aym al-Isfahani memberitahuku dalam apa yang diizinkan dalam riwayatnya: Sulayman ibn Ahmad memberitahu kami, Bakr ibn Sahl menceritakan kepada kami, Abd al-Ghani ibn Sa'id menceritakan kepada kami, dari Musa ibn Abd al-Rahman al-San'ani, dari Ibn Jurayj, dari Ata, dari Ibn Abbas, yang berkata: Ayat ini diwahyukan tentang Abdullah ibn Salam dan para sahabatnya, karena ketika mereka percaya kepada Nabi, mereka mengikuti hukum-hukumnya dan hukum Musa. Mereka menghormati hari Sabat dan tidak menyukai daging serta susu unta setelah mereka memeluk Islam. Orang Muslim menolak, berkata: Kami kuat dalam ini dan itu. Mereka berkata kepada Nabi, 'Memang, Taurat adalah Kitab Allah, maka marilah kita bertindak sesuai dengannya.' Maka Allah mewahdayakan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 208. Ayat [[passage/quran-2-208|2-208]].
 
-{208}. أخبرني أبو نعيم الأصبهاني فيما أذن لي في روايته عنه: أخبرنا سليمان بن أحمد حدثنا بكر بن سهل حدثنا عبد الغني بن سعيد عن موسى بن عبد الرحمن الصنعاني عن ابن جريج عن عطاء عن ابن عباس قال: نزلت هذه الآية في عبد الله بن سلام وأصحابه، وذلك أنهم حين آمنوا بالنبي- قاموا بشرائعه وشرائع موسى، فعظموا السبت وكرهوا لحمان الإبل وألبانها بعدما أسلموا، فأنكر ذلك عليهم المسلمون، فقالوا: إنا نقوى على هذا وهذا وقالوا للنبي لله- إن التوراة كتاب الله فدعنا فلنعمل بها، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-208|Al-Qur'an 2-208]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:208. {cite:asbab-nuzul-wahidi-shamela-11314 2:208} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:208}

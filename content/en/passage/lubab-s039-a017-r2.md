@@ -2,17 +2,17 @@
 id: passage/lubab-s039-a017-r2
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s039-a017-r2.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of az-Zumar 39, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "So give glad tidings to My servants" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «فبشر عبادي».
+So give glad tidings to My servants the verse. Juwaybir narrated with his chain from Jabir ibn Abdullah who said: When seven doors were revealed to it, a man from the Ansar came to the Prophet and said, O Messenger of Allah, I have seven mamluks and that I have freed a mamluk for each of them. So this verse was revealed in it. So give glad tidings to My servants who listen to the word and follow the best of it.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Az-Zumar, verse 18. The verse [[passage/quran-39-18|39-18]].
 
-فبشر عبادي الآية أخرج جويبر بسنده عن جابر ابن عبد الله قال لما نزلت لها سبعة أبواب الآية أتى رجل من الأنصار النبي فقال يا رسول الله أن لي سبعة مماليك وأني قد عتقت لكل باب منها مملوكا فنزلت فيه هذه الآية فبشر عبادي الذين يستمعون القول فيتبعون أحسنه
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-39-18|Qur'an 39-18]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 39:18. {cite:lubab-nuqul-shamela-2247 39:18} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 39:18}

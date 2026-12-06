@@ -2,10 +2,12 @@
 id: passage/muwatta-1-346
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-346.md}
 ---
-## Summary
-A report that Malik transmits from Sumayy, client of Abu Bakr, from Abu Salih from Abu Hurayra, in the chapter on the night and dawn prayers, three hadiths in one context: a man removed a thorn branch from the road and God thanked him and forgave him; the martyrs are five: the one who dies of plague, the one who dies of a stomach disease, the drowned, the one killed by a collapse, and the one who dies in God's path; and if people knew the merit of the call and the first row they would draw lots for them, if they knew the merit of coming early they would race to it, and if they knew what the night and dawn prayers hold they would come to them even crawling. The editor notes that the third part appeared earlier as number 174, and that Ibn Abd al-Barr counted them as three hadiths in one report. He cites al-Bukhari, al-Tirmidhi, al-Nasa'i and Ibn Hibban for the thorn branch, and al-Bukhari, Muslim and al-Tirmidhi for the martyrs, and notes that al-Bukhari and al-Jawhari transmitted only two parts. {cite:muwatta-maruf-1997 p.190} {cite:muwatta-maruf-1997 p.191}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/sumayy-mawla-abi-bakr|Sumayy, client of Abu Bakr]] and [[person/abu-salih-al-samman|Abu Salih al-Samman]]. Built on in the chapters on [[practice/salah|prayer]] and [[concept/maghfira|forgiveness]].
+## Summary
+Malik narrates it from Sami the freedman of Abu Bakr from Abu Salih from Abu Huraira, in the chapter on what was reported about darkness and dawn, three hadiths in one context: that another man was thorned by a branch from the road, so Allah thanked him and forgave him; and that the martyrs are five: the stabbed, the hidden, the drowned, the one who demolished, and the martyr in the way of Allah; and that if people knew what is in the call and the front row, they would be inspired by it; if they knew what is in the displacement, they would have rushed to it; and if they knew what was in Isha and Fajr, they would have come to them even if they loved. The editor mentions that the third section was previously mentioned under number 174, and that Ibn Abd al-Barr counted it as three hadiths in one. He also includes the hadith of Ghosn al-Shwak in al-Bukhari (2472), al-Tirmidhi (1958), Ibn Hibban, and the hadith of the martyrs in al-Bukhari (2829, 5733), Muslim (6/51), al-Tirmidhi (1063), and al-Nasa'i, and that al-Bukhari (720, 721) and al-Jawhari limited them to two pieces. {cite:muwatta-maruf-1997 p.190} {cite:muwatta-maruf-1997 p.191}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/sumayy-mawla-abi-bakr|sumayy mawla abi bakr]]، و [[person/abu-salih-al-samman|abu salih al samman]]. And it is built on it in doors [[practice/salah|Prayer]]، و [[concept/maghfira|forgiveness]].

@@ -2,10 +2,15 @@
 id: passage/muwatta-16-1779
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-16-1779.md}
 ---
-## Summary
-Malik transmits from Muhammad ibn Abd al-Rahman ibn Nawfal that Urwa ibn al-Zubayr told him, from Aisha, mother of the believers, from Judamah bint Wahb al-Asadiyya, that she heard the Messenger say: I was about to forbid ghila, until I remembered that the Romans and the Persians practise it, and it does their children no harm. Malik said: ghila is that a man touches his wife while she is nursing. {cite:muwatta-maruf-1997 p.127}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-16-radaa|the Muwatta, Book of Fosterage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/muhammad-ibn-abd-al-rahman-ibn-nawfal|Muhammad ibn Abd al-Rahman ibn Nawfal]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/aisha|Aisha bint Abi Bakr]], [[person/judamah-bint-wahb-al-asadiyya|Judamah bint Wahb al-Asadiyya]]. Built on in the chapters on [[concept/radaa|fosterage]].
+## Summary
+Malik narrates from Muhammad ibn Abd al-Rahman ibn Nawfal that he said: Urwah ibn al-Zubayr told me from Aisha, the Mother of the Believers, from Judama bint Wahb al-Asadiyah, that she told her that she heard the Messenger of Allah say: I intended to forbid ghaylah, until I mentioned that the Romans and Persians do that, so it does not harm their children. Malik said: Ghilah is when a man touches his wife while she is breastfeeding. {cite:muwatta-maruf-1997 p.127}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-16-radaa|Al-Muwatta, Book of Breastfeeding]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/muhammad-ibn-abd-al-rahman-ibn-nawfal|muhammad ibn abd al rahman ibn nawfal]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/judamah-bint-wahb-al-asadiyya|judamah bint wahb al asadiyya]]. And it is built on it in doors [[concept/radaa|radaa]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1779. {cite:muwatta-maruf-1997 1779} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1779}

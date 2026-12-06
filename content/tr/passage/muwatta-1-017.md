@@ -2,12 +2,15 @@
 id: passage/muwatta-1-017
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-017.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-017.md}
 ---
 
 ## Özet
-Namazın bir rekatı yakalayan kimseyle ilgili bir rivayet: Malik, Abdullah ibn Umar ve Zeyd ibn Sabit'in, namazın bir rekatı yakalayanın secdeye yetişmiş sayıldığını, yani imamla birlikte rükûya yetişmenin tüm rekatı yakalamak olarak kabul edildiğini söylediklerini işittiğini rivayet eder. Araştırmacı, bunun Malik'ten Ebu Mus'ab, Suveyd ve Yahya ibn Bukayr tarafından rivayet edildiğini ve el-Beyhaki tarafından kaydedildiğini belirtir. {cite:muwatta-maruf-1997 p.42}
+Namaz rekatı kimin tuttuğu bölümdeki bir mesaj: Malik, Abdullah ibn Ömer ve Zayd ibn Tebit'in rekatı tutanın secde ettiğini söylediklerini duyduğunu anlatır; yani imamla birlikte eğilmenin tüm rekatı anlamak olduğunu belirtir. Doğrulayıcı, bunu El-Bayhaki'ye göre Malik, Ebu Musab, Suveyd ve Yahya ibn Bukayr'dan rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.42}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] ve [[person/zayd-ibn-thabit|Zayd ibn Sabit]]'tan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı kayıtlarında 1.17'de yer almaktadır. {cite:muwatta-maruf-1997 1.17} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.17}

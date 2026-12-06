@@ -36,6 +36,7 @@ relations:
   - { type: born_in, target: place/mumbai, sources: [source/wikidata-salman-rushdie], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1156)" }
   - { type: lived_in, target: place/cambridge, sources: [source/wikidata-salman-rushdie], confidence: low, note: "Wikidata P937 work location (Wikidata Q350)" }
   - { type: lived_in, target: place/new-york-city, sources: [source/wikidata-salman-rushdie], confidence: low, note: "Wikidata P937 work location (Wikidata Q60)" }
+  - { type: authored, target: work/ayat-shaytaniyya, note: "author of the work The Satanic Verses; the work record's authors field names this record", sources: [source/wikidata] }
 sources: [source/wikipedia-salman-rushdie-en, source/wikipedia-salman-rushdie-ar, source/wikipedia-salman-rushdie-ur, source/wikidata-salman-rushdie, source/wikidata]
 provenance:
   layer: own-research

@@ -30,6 +30,8 @@ relations:
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.", sources: [source/sezgin-gas-v-mathematik, source/khwarizmi-jabr-cairo-1939, source/abu-kamil-mactutor, source/tdv-abu-kamil, source/dosay-abu-kamil-1990], confidence: low }
   - { type: influenced_by, target: person/al-khwarizmi, sources: [source/khwarizmi-jabr-cairo-1939] }
   - {type: lived_in, target: place/khwarazm, note: 'Place association from the person''s nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.', sources: [source/sezgin-gas-v-mathematik, source/khwarizmi-jabr-cairo-1939, source/abu-kamil-mactutor, source/tdv-abu-kamil, source/dosay-abu-kamil-1990], confidence: low}
+  - { type: authored, target: work/abu-kamil-al-jabr, note: "author of the work Abu Kamil's Book of Algebra; the work record's authors field names this record", sources: [source/abu-kamil-mactutor, source/tdv-abu-kamil, source/dosay-abu-kamil-1990] }
+  - { type: authored, target: work/abu-kamil-taraif, note: "author of the work Abu Kamil's Rare Things in Calculation; the work record's authors field names this record", sources: [source/tdv-abu-kamil, source/abu-kamil-mactutor] }
 external_ids:
   wikidata: Q335103
   viaf: "5318491"

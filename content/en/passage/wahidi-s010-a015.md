@@ -2,17 +2,17 @@
 id: passage/wahidi-s010-a015
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s010-a015.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Yunus 10:15, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And when Our clear verses are recited to them, those who do not hope to meet Us say" — It is mentioned in "The Causes of the Revelation of the Qur'an" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «وإذا تتلى عليهم آياتنا بينات قال الذين لا يرجون لقاءنا».
+Verse {15}. Mujahid said: It was revealed about the polytheists of Mecca. Muqatil said: They are five people: Abdullah ibn Abi Umayyah al-Makhzumi, al-Walid ibn al-Mughira, Makraz ibn Hafs, Amr ibn Abdullah ibn Abi Qays al-Amiri, and al-As ibn 'Amir. They said to the Prophet—Bring a Quran that does not abandon the worship of al-Lat and al-Uzza. Al-Kalbi said: It was revealed about the mockers; they said: O Muhammad, bring a Quran other than this in which we ask you.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Yunus, verse 15. The verse [[passage/quran-10-15|10-15]].
 
-الآية {15}. قال مجاهد: نزلت في مشركي مكة. قال مقاتل: وهم خمسة نفر: عبد الله بن أبي أمية المخزومي والوليد بن المغيرة ومكرز بن حفص وعمرو بن عبد الله بن أبي قيس العامري والعاص بن عامر قالوا للنبي- ائت بقرآن ليس فيه ترك عبادة اللات والعزى. وقال الكلبي: نزلت في المستهزئين، قالوا: يا محمد ائت بقرآن غير هذا فيه ما نسألك.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-10-15|Qur'an 10-15]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 10:15. {cite:asbab-nuzul-wahidi-shamela-11314 10:15} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 10:15}

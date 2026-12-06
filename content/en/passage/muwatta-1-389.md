@@ -2,10 +2,12 @@
 id: passage/muwatta-1-389
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-389.md}
 ---
-## Summary
-The first hadith in the chapter on shortening the prayer on a journey. Yahya transmits from Malik from Ibn Shihab from a man of the family of Khalid ibn Usayd: he asked Abdullah ibn Umar that they find the prayer of fear and the prayer at home in the Qur'an, but do not find the prayer of travel. Ibn Umar said God sent Muhammad to them when they knew nothing, so they do as they saw him do. The editor notes that Malik did not name the questioner and dropped a man from the chain. Ibn Abd al-Barr says the questioner was Umayya ibn Abdullah ibn Khalid ibn Usayd, transmitted by Ibn Shihab from Abdullah ibn Abi Bakr from Abd al-Rahman ibn al-Harith from Umayya from Ibn Umar. The editor holds that Zuhri's report through Abdullah ibn Abi Bakr is weak because of Abdullah's weakness, and cites Abd al-Razzaq, Ahmad, Ibn Majah, al-Nasa'i, Ibn Khuzayma, Ibn Hibban and al-Hakim. {cite:muwatta-maruf-1997 p.209}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/umayya-ibn-abdallah-ibn-khalid|Umayya ibn Abdullah ibn Khalid ibn Usayd]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith on the chapter on shortening the prayer during travel. Yahya narrates it from Malik from Ibn Shihab from a man from the family of Khalid ibn Asid: Abdullah ibn Umar was asked if they find the prayer of fear and the prayer of the city in the Qur'an but not the prayer of travel. Ibn Umar said: Allah sent Muhammad to them while they knew nothing; they only do as they saw him do. The researcher reports from Ibn Abd al-Barr that Malik did not name the questioner and omitted a man from the chain, and that the questioner was Umayyah ibn Abdullah ibn Khalid ibn Asid, and that Ibn Shihab narrated it from Abdullah ibn Abi Bakr ibn Abd al-Rahman ibn al-Harith from Umayyah from Ibn Umar (Al-Tamhid 11/161). The verifier considers al-Zuhri's hadith from Abdullah ibn Abi Bakr weak due to the weakness of Abdullah, and he narrates it from Abd al-Razzaq, Ahmad, Ibn Majah (1066), al-Nasa'i, Ibn Khuzaymah, Ibn Hibban, and al-Hakim. {cite:muwatta-maruf-1997 p.209}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/umayya-ibn-abdallah-ibn-khalid|Umayya bin Abdullah bin Khalid bin Asid]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].

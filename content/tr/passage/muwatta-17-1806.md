@@ -2,12 +2,15 @@
 id: passage/muwatta-17-1806
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-17-1806.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-17-1806.md}
 ---
 
 ## Özet
-Yahya, Malik'ten, o da Nafi'den, o da Abdullah bin Umar'dan rivayetle, Allah Resulü'nün şöyle buyurduğunu nakletmiştir: "Kim döllenmiş bir hurma ağacını satarsa, alıcı aksini şart koşmadıkça, meyvesi satıcıya aittir." {cite:muwatta-maruf-1997 p.139}
+Yahya, Malik'ten Nafi'den Abdullah ibn Umar'dan rivayet eder ki, Allah'ın Elçisi şöyle demiştir: Kesilmiş palmiye ağaçlarını ve meyvelerini satarsa, alıcı aksi belirtmedikçe satıcıya verilir. {cite:muwatta-maruf-1997 p.139}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-17-buyu|Al-Muwatta, Satış Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/malik-ibn-anas|Malik ibn Enes]], [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/nafi-al-madani|Nafi' al-Medani]] ve [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Hattab]]'tan bahsediliyor. [[concept/bay|bay]]'ın bölümleri için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/bay|bay]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1806 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1806} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1806}

@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1538
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1538.md}
 ---
-## Summary
-Malik transmits that Said ibn al-Musayyab and Sulayman ibn Yasar were asked about a man who gave his slave his slave-woman in marriage; the slave divorced her irrevocably, then her master gave her to him. Could he have her by ownership? They said no, not until she marries another. {cite:muwatta-maruf-1997 p.44}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]]. Built on in the chapters on [[concept/nikah|marriage]].
+## Summary
+Malik narrates that he heard that Sa'id ibn al-Musayyib and Sulayman ibn Yasar were asked about a man who married a slave to his slave, his slave, and the slave divorced her altogether, then her master gifted her to him. Is it lawful for him to take ownership of the oath? They said: It is not lawful for him until she marries another husband. {cite:muwatta-maruf-1997 p.44}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1538. {cite:muwatta-maruf-1997 1538} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1538}

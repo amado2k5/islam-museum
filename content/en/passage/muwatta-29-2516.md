@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2516
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2516.md}
 ---
-## Summary
-Yahya transmits from Malik that it reached him that Said ibn al-Musayyab and Sulayman ibn Yasar used to say: for the head wound of a slave, a twentieth of its price. {cite:muwatta-maruf-1997 p.433}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Yahya narrated from Malik that he heard that Sa'id ibn al-Musayyib and Sulayman ibn Yasar used to say: In the clarification of the servant, half a tenth of its price. {cite:muwatta-maruf-1997 p.433}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2516. {cite:muwatta-maruf-1997 2516} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2516}

@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1431
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-11-1431.md}
 ---
-## موجز
-مالک کہتے ہیں: مچھلیوں کے کھانے میں کوئی حرج نہیں جنہیں مجوسی شکار کرے، کیونکہ رسول اللہ نے سمندر کے بارے میں فرمایا: اس کا پانی پاک کرنے والا ہے اور اس کا مردار حلال ہے۔ {cite:muwatta-maruf-1997 p.640}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، کتاب الصید]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[group/majus|المجوس]]۔ ویُبنی علیه فی ابواب [[practice/sayd|الصید]]۔
+## خلاصہ
+مالک فرماتے ہیں: مجوسیوں کے شکار کیے جانے والے وہیلز کھانے میں کوئی حرج نہیں، کیونکہ رسول اللہ نے فرمایا کہ سمندر میں پاکیزگی ہے؛ اس کا پانی جائز ہے اور اس کا مردہ ہونا اس کی موت ہے۔ {cite:muwatta-maruf-1997 p.640}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-11-sayd|المواطہ، کتاب شکار]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[group/majus|majus]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sayd|sayd]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1431 میں موجود ہے۔ {cite:muwatta-maruf-1997 1431} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1431}

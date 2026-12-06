@@ -2,10 +2,15 @@
 id: passage/muwatta-1-528
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-528.md}
 ---
-## Summary
-A report that Malik transmits from Khubayb ibn Abd al-Rahman from Hafs ibn Asim, from Abu Hurayra or Abu Sa'id al-Khudri, in doubt, that the Prophet said what lies between his house and his pulpit is a garden of the gardens of Paradise, and that his pulpit is over his pool. The editor cites Ibn Abd al-Barr (al-Tamhid) that most Muwatta transmitters gave it with the doubt, while Rawh ibn al-Qasim and Ma'n gave it from both Companions together, and Ibn Mahdi gave it from Abu Hurayra alone in al-Bukhari (7335). {cite:muwatta-maruf-1997 p.272} {cite:muwatta-maruf-1997 p.273}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/abu-said-al-khudri|Abu Sa'id al-Khudri]], [[person/khubayb-ibn-abd-al-rahman|Khubayb ibn Abd al-Rahman]], [[person/hafs-ibn-asim-ibn-umar|Hafs ibn Asim ibn Umar]], [[building/prophets-mosque|the Prophet's Mosque]], [[person/ibn-abd-al-barr|Ibn Abd al-Barr]] and [[person/al-bukhari|Muhammad ibn Isma'il al-Bukhari]].
+## Summary
+Malik narrates it from Khubaib ibn Abd al-Rahman from Hafs ibn Asim, from Abu Huraira, or from Abu Sa'id al-Khudri with doubt, that the Prophet said that what is between his house and his pulpit is a garden from the gardens of Paradise, and that his pulpit is on his basin. The verifier mentions, quoting Ibn Abd al-Barr (Al-Tamhid 2/285), that most narrators of the Muwatta' narrated it with doubt, and that Ruh ibn al-Qasim and us narrated it from all the Companions, and that Ibn Mahdi narrated it from Abu Huraira alone in Al-Bukhari (7335). {cite:muwatta-maruf-1997 p.272} {cite:muwatta-maruf-1997 p.273}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/abu-said-al-khudri|Abu Saeed Al-Khudri]]، و [[person/khubayb-ibn-abd-al-rahman|khubayb ibn abd al rahman]]، و [[person/hafs-ibn-asim-ibn-umar|hafs ibn asim ibn umar]]، و [[building/prophets-mosque|The Prophet's Mosque]]، و [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,528. {cite:muwatta-maruf-1997 1.528} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.528}

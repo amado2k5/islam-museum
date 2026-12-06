@@ -2,12 +2,15 @@
 id: passage/muwatta-3-738
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-738.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-738.md}
 ---
 
 ## Özet
-Malik, En'am Suresi'nde Allah'ın hasadın yapıldığı gün ürünün hakkının verilmesiyle ilgili sözüne (En'am [[passage/quran-6-141|141]]) ilişkin olarak şöyle demiştir: "Bu zekâttır ve Allah en iyisini bilir." Ayrıca bunu bir başkasından da işitmiştir. Editör, "ve Allah en iyisini bilir" ifadesinin M el yazmasında bulunmadığını, ancak diğer el yazmalarında ve Ebu Mus'ab'ın rivayetinde mevcut olduğunu ve Ebu Mus'ab'ın bunu Malik'ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.368}
+Malik'e, hasat gününde ürün hakkı verilmesi hakkında Allah'ın An'suresinde sözleriyle söyle [[passage/quran-6-141|Al-An'141]]: Bu zekattır ve Allah en iyisini bilir, başkalarının da bunu söylediğini duymuştur. Doğrulayıcı, 'Ve Allah en iyisini bilir' ifadesinin el yazmasında M el yazmasında çıkarıldığını ve Abu Mus'ab'ın kopyalanmasında ve rivayetinde yer aldığını, ayrıca bunu Malik Abu Mus'ab'tan anlattığını belirtir. {cite:muwatta-maruf-1997 p.368}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-03-zakat|, Zekat Kitabı olan El-Muvatta'da]] yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta'dır]]. [[person/malik-ibn-anas|Malik bin Anas'tan]] bahsedilir ve [[practice/zakat|Zekat ile ilgili]] bölümlerde ona dayanmaktadır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/zakat|Zekat]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 738 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 738} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 738}

@@ -2,10 +2,15 @@
 id: passage/muwatta-3-678
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-678.md}
 ---
-## Summary
-Malik transmits from Abd al-Rahman ibn al-Qasim, from his father, that he said: Aisha took charge of me and of a brother of mine, two orphans, in her care, and she paid zakat from our property. The editor notes that Abu Musab, al-Shafii and al-Bayhaqi transmitted it from Malik, and that Abu Ubayd and Abd al-Razzaq transmitted it from Yahya ibn Said, Humayd and Ayyub from al-Qasim in similar words. {cite:muwatta-maruf-1997 p.342}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/aisha|Aisha bint Abi Bakr]], [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]], [[person/abd-al-rahman-ibn-al-qasim-ibn-muhammad|Abd al-Rahman ibn al-Qasim ibn Muhammad]]. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+Malik narrates it from Abd al-Rahman ibn al-Qasim from his father, who said: Aisha used to give me a mother, and my brother were orphans in her care, so zakat was paid from our wealth. The verifier mentions that the word 'I' is not in copy M, and that it was narrated from Malik Abu Mus'ab, al-Shafi'i, and through his chain al-Bayhaqi, and that Abu Ubayd in al-Amwal (1307) and Abd al-Razzaq (6984) narrated it through Yahya ibn Sa'id, Humayd, and Ayyub from al-Qasim in a similar way. {cite:muwatta-maruf-1997 p.342}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/aisha|Aisha bint Abi Bakr]]، و [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/abd-al-rahman-ibn-al-qasim-ibn-muhammad|abd al rahman ibn al qasim ibn muhammad]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 678. {cite:muwatta-maruf-1997 678} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 678}

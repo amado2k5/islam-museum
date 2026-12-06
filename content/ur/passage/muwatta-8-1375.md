@@ -2,10 +2,15 @@
 id: passage/muwatta-8-1375
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-8-1375.md}
 ---
-## موجز
-مالک کہتے ہیں: رہی تاکید، تو وہ یہ ہے کہ انسان ایک ہی چیز پر قسم کو دہرائے، ایک قسم کے بعد دوسری قسم کھائے، جیسے کہے: اللہ کی قسم میں اسے فلاں فلاں سے کم نہیں کروں گا، اور اس طرح کئی بار، تین بار یا اس سے زیادہ قسم کھائے، تو اس کا کفارہ ایک ہی ہے، قسم کے کفارے جیسا۔ {cite:muwatta-maruf-1997 p.614}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]۔
+## خلاصہ
+مالک فرماتے ہیں: جہاں تک زور دینے کا تعلق ہے، یہ ایک شخص کا ایک ہی چیز کے بارے میں قسم ہے، جس میں وہ ایک کے بعد ایک قسم دہراتا ہے، جیسے کہ 'اللہ کی قسم، میں فلاں قسم کو کم نہیں کرتا'، وہ تین بار یا اس سے زیادہ قسم کھاتا ہے، اس لیے کفارہ ایک قسم ہے، جیسے قسم کا کفارہ۔ {cite:muwatta-maruf-1997 p.614}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-08-nudhur|المواطہ، عہد و عہد کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1375 میں موجود ہے۔ {cite:muwatta-maruf-1997 1375} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1375}

@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2517
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2517.md}
 ---
-## Summary
-Malik transmits that it reached him that Marwan ibn al-Hakam used to rule in the case of a slave who is struck by wounds: the wounder owes the amount by which the slave's price decreased. {cite:muwatta-maruf-1997 p.433}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/marwan-ibn-al-hakam|Marwan ibn al-Hakam]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Malik narrated that he heard that Marwan ibn al-Hakam used to judge a slave who was wounded, and whoever wounded him would be liable for the amount of the slave's price less. {cite:muwatta-maruf-1997 p.433}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/marwan-ibn-al-hakam|Marwan bin Al-Hakam]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2517. {cite:muwatta-maruf-1997 2517} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2517}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a014
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s015-a014.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Hujurat 49:14, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "The Bedouins said, 'We believe'" — It appears in "Reasons for the Revelation of the Qur'an" by Al-Wahidi from this place:
 
-The verse, in al-Wahidi's heading: «قالت الأعراب آمنا».
+It was revealed about Bedouins from Banu Asad ibn Khuzaymah who came to the Messenger of Allah in Medina in the year of Jubbah, and they revealed the two testimonies and were not believers in secret. They corrupted the roads of Medina with excuses and raised their prices. They said to the Messenger of Allah, 'We have brought you the burdens and children, but we did not fight you as the sons of so-and-so fought you.' So give us some of the charity, and they began to favor him. So Allah revealed this verse about them.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Hujurat, verse 14. The verse [[passage/quran-49-14|49-14]].
 
-نزلت في أعراب من بني أسد بن خزيمة قدموا على رسول الله - المدينة في سنة جدبة فأظهروا الشهادتين ولم يكونوا مؤمنين في السر، وأفسدوا طرق المدينة بالعذرات وأغلوا أسعارها، وكانوا يقولون لرسول الله- أتيناك بالأثقال والعيال ولم نقاتلك كما قاتلك بنو فلان، فأعطنا من الصدقة، وجعلوا يمنون عليه، فأنزل الله فيهم هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-49-14|Qur'an 49-14]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 49:14. {cite:asbab-nuzul-wahidi-shamela-11314 49:14} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 49:14}

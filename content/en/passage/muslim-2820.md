@@ -2,10 +2,15 @@
 id: passage/muslim-2820
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2820.md}
 ---
-## Summary
-A report of al-Mughira ibn Shu'ba in the Book of the Prayer of Travellers, in Sahih Muslim: the Prophet stood in the night until his feet swelled, and when asked answered, "Shall I not be a grateful servant?" It is the root of worship as thanks, not as a way of seeking forgiveness. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/al-mughira-ibn-shuba|al-Mughira ibn Shu'ba]] and [[concept/zuhd|asceticism]].
+## Summary
+Narration of Al-Mughira ibn Shu'bah in the Book of Travelers' Prayer / Sahih Muslim; The Prophet's night prayer until his feet swell, and his answer is, "Should I not be a grateful servant?" — the essence of worship is gratitude, not seeking forgiveness. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/al-mughira-ibn-shuba|Al-Mughira ibn Shu'ba]]، و [[concept/zuhd|Asceticism]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in his records 2820. {cite:sahih-muslim 2820} The museum record classifies it as modern or relic. {cite:sahih-muslim 2820} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 2820}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a060
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a060.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:49, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Tidakkah kamu melihat mereka yang menyucikan diri mereka?" — Tertulis dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «ألم تر إلى الذين يزكون أنفسهم».
+Al-Kalbi bersabda: Wahyu adalah tentang orang-orang Yahudi yang datang kepada Rasulullah bersama anak-anak mereka dan berkata: Wahai Muhammad. Apakah ada dosa atas anak-anak kita ini? Dia berkata: Tidak. Mereka berkata: Dengan apa yang kita sumpahkan, kita hanya menjadi seperti mereka. Tidak ada dosa yang kita lakukan di siang hari kecuali menebus kita di malam hari, dan tidak ada dosa yang kita lakukan di malam hari kecuali menebus kita di siang hari. Inilah yang mereka sucikan diri.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 49. Ayat [[passage/quran-4-49|4-49]].
 
-قال الكلبي: نزلت في رجال من اليهود أتوا رسول الله بأطفالهم وقالوا: يا محمد. هل على أولادنا هؤلاء من ذنب؟ قال: لا، فقالوا: والذي نحلف به ما نحن إلا كهيئتهم، ما من ذنب نعمله بالنهار إلا كفر عنا بالليل، وما من ذنب نعمله بالليل إلا كفر عنا بالنهار، فهذا الذين زكوا به أنفسهم.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-49|Al-Qur'an 4-49]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 4:49. {cite:asbab-nuzul-wahidi-shamela-11314 4:49} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:49}

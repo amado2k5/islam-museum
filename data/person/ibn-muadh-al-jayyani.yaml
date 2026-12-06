@@ -8,6 +8,7 @@ roles: [mathematician, astronomer]
 traditions: [sunni]
 relations:
   - { type: lived_in, target: place/jaen, confidence: low, note: "Associated with جيان per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: authored, target: work/ibn-muadh-twilight, note: "author of the work Ibn Muadh's treatise on twilight; the work record's authors field names this record", sources: [source/calvo-ibn-muadh-bea, source/tdv-ibn-muadh-dizer, source/smith-muadh-twilight-1992] }
 faith:
   - value: sunni
     basis: documented

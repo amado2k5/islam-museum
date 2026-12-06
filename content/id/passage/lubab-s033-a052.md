@@ -2,17 +2,17 @@
 id: passage/lubab-s033-a052
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s033-a052.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Ahzab 33:52, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Perempuan tidak akan dihukum lagi bagimu setelah itu" — Disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «لا يحل لك النساء من بعد».
+Tidak sah bagi kamu untuk memiliki wanita setelah jarak jauh. Ibn Saad menceritakan dari Ikrimah bahwa yang terbaik dari Rasulullah adalah istri-Nya, maka pilihlah Allah dan Rasul-Nya. Maka Allah berfirman: Tidak sah bagimu untuk menikahi wanita dari jauh, juga tidak boleh menukar mereka dengan suami mereka.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Ahzab, ayat 52. Ayat [[passage/quran-33-52|33-52]].
 
-لا يحل لك النساء من بعد أخرج ابن سعد عن عكرمة قال خير رسول الله أزواجه فاخترن الله ورسوله فأنزل الله لا يحل لك النساء من بعد ولا أن تبدل بهن من أزواج
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-33-52|Al-Qur'an 33-52]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 33:52. {cite:lubab-nuqul-shamela-2247 33:52} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 33:52}

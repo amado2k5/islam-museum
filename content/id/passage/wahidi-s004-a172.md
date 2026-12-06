@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a172
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a172.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:172, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Mesias tidak akan menolak" — disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang hal ini:
 
-The verse, in al-Wahidi's heading: «لن يستنكف المسيح».
+Al-Kalbi berkata: Delegasi Najran berkata: Wahai Muhammad, apakah engkau mengkritik sahabat kami? Dia berkata: "Dan siapa sahabatmu?" Mereka berkata: Yesus. Dia berkata: "Dan apa yang bisa aku katakan tentang dia?" Mereka berkata, "Kamu bilang dia adalah hamba Allah dan rasul-Nya." Dia berkata kepada mereka: "Tidak memalukan bagi Yesus menjadi hamba Allah." Mereka berkata: Ya. Maka terungkap: {Mesias tidak akan pernah menolak menjadi hamba Allah} (ayat itu).
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 172. Ayat [[passage/quran-4-172|4-172]].
 
-قال الكلبي: إن وفد نجران قالوا: يا محمد تعيب صاحبنا؟ قال: "ومن صاحبكم؟ " قالوا: عيسى، قال: "وأي شيء أقول فيه؟ " قالوا تقول إنه عبد الله ورسوله، فقال لهم: "إنه ليس بعار لعيسى أن يكون عبد الله"، قالوا: بلى، فنزلت: {لن يستنكف المسيح أن يكون عبدا لله} الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-172|Al-Qur'an 4-172]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 4:172. {cite:asbab-nuzul-wahidi-shamela-11314 4:172} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:172}

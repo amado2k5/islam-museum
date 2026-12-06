@@ -2,17 +2,17 @@
 id: passage/wahidi-s005-a049
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s005-a049.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Ma'ida 5:49, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "49" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «49».
+Ibn Abbas berkata: Sekelompok orang Yahudi, di antaranya Ka'b ibn Asad, Abdullah ibn Suriya, dan Shas ibn Qays, saling berkata: Bawa kami kepada Muhammad agar kami menggoda dia dari agamanya. Dia datang kepadanya dan berkata: Wahai Muhammad, aku tahu bahwa aku adalah para rabbi dan orang Yahudi yang terhormat, dan jika kami mengikutiMu, orang Yahudi akan mengikuti kami dan mereka tidak akan melawan kami. Ada perselisihan antara kami dan suatu bangsa dan kami akan mengadili mereka di hadapanmu. Engkau akan menghakimi mereka atas nama kami, dan kami percaya kepada-Mu. Rasulullah menolak ini, maka Allah mewahyukan kepada mereka: {Dan berhati-hatilah dengan mereka agar tidak menggoda kalian dari sebagian apa yang Allah wahyukan kepadamu}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Ma'idah, ayat 49. Ayat [[passage/quran-5-49|5-49]].
 
-قال ابن عباس: إن جماعة من اليهود منهم كعب بن أسد وعبد الله بن صوريا وشاس بن قيس قال بعضهم لبعض: اذهبوا بنا إلى محمد لعلنا نفتنه عن دينه فأتوه فقال: يا محمد قد عرفت أنا أحبار اليهود وأشرافهم، وأنا إن اتبعناك اتبعنا اليهود ولن يخالفونا، وإن بيننا وبين قوم خصومة ونحاكمهم إليك، فتقضي لنا عليهم ونحن نؤمن بك ونصدقك، فأبى ذلك رسول الله - فأنزل الله فيهم: {واحذرهم أن يفتنوك عن بعض ما أنزل الله إليك}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-5-49|Al-Qur'an 5-49]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 5:49. {cite:asbab-nuzul-wahidi-shamela-11314 5:49} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 5:49}

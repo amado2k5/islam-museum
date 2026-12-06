@@ -2,17 +2,17 @@
 id: passage/wahidi-s046-a009
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s046-a009.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Ahqaf 46:9, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And I do not know what will be done to me or to you" — it appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «وما أدري ما يفعل بي ولا بكم».
+Al-Kalbi said, from Abu Salih, from Ibn Abbas: When the affliction of the companions of the Messenger of Allah became severe, he saw in a dream that he was migrating to a land with palm trees, trees, and water, so he told his companions about it. They rejoiced and saw relief from the harm they suffered from the polytheists. Then they stayed for a while without seeing it, so they said: O Messenger of Allah, when will we migrate to the land I saw? The Messenger of Allah fell silent, and Allah revealed: {And I do not know what will be done to me or to you}, meaning I do not know whether I should go to the place I saw in my dream or not. Then he said: "It is only something I saw in my dream; I follow only what is revealed to me."
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Ahqaf, verse 9. The verse [[passage/quran-46-9|46-9]].
 
-قال الكلبي، عن أبي صالح، عن ابن عباس: لما اشتد البلاء بأصحاب رسول الله- رأى في المنام أنه يهاجر إلى أرض ذات نخل وشجر وماء، فقصها على أصحابه، فاستبشروا بذلك ورأوا فيها فرجا مما هم فيه من أذى المشركين، ثم إنهم مكثوا برهة لا يرون ذلك، فقالوا: يا رسول الله متى نهاجر إلى الأرض التي رأيت؟ فسكت رسول الله- فأنزل الله: {وما أدري ما يفعل بي ولا بكم} يعني لا أدري أخرج إلى الموضع الذي رأيته في منامي أو لا؟ ثم قال: "إنما هو شيء رأيته في منامي ما أتبع إلا ما يوحى إلي".
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-46-9|Qur'an 46-9]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his Records 46:9. {cite:asbab-nuzul-wahidi-shamela-11314 46:9} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 46:9}

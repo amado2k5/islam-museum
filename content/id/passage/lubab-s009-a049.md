@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a049
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s009-a049.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Bara'a (at-Tawba) 9:49, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, yang Maha Agung: "Dan di antara mereka adalah dia yang berkata, 'Izinkan aku'" — Tertulis dalam "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «ومنهم من يقول ائذن لي».
+Beberapa berkata, 'Izinkan aku.' Ayat ini diceritakan oleh Al-Tabarani, Abu Nu'aym, dan Ibn Mardawayh dari Ibn Abbas: Ketika Nabi ingin pergi ke Pertempuran Tabuk, ia berkata kepada kakek Qais, 'Wahai kakek Qays, apa yang kau katakan tentang melawan Banu al-Asfar?' Ia berkata, 'Wahai Rasulullah, aku adalah seorang pria yang menjadi sahabat wanita. Ketika aku melihat wanita Banu Asfar, berikan izin dan jangan mengadili aku.' Allah telah mewahyukan dan di antara mereka adalah mereka yang berkata, 'Izinkan aku dan jangan mengadili aku.' Ayat itu diceritakan oleh Ibn Bayt Hatim dan Ibn Mardawayh, dan Ibn Mardawiyah menceritakan dari Jabir ibn Abdullah hadits serupa. Al-Tabarani menceritakan dari rantai lain dari Ibn Abbas bahwa Nabi berkata, 'Serbu dan rampas putri-putri Banu al-Asfar.' Beberapa munafik berkata, 'Dia akan menggoda kalian dengan wanita.' Maka Allah mewahyukan, dan di antara mereka adalah 'Izinkan aku dan jangan goda aku.' (K)
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Bara'ah, ayat 49. Ayat [[passage/quran-9-49|9-49]].
 
-ومنهم من يقول ائذن لي الآية أخرج الطبراني وأبو نعيم وابن مردوية عن ابن عباس قال لما أراد النبي أن يخرج إلى غزوة تبوك فقال للجد بن قيس يا جد بن قيس ما تقول في مجاهدة بني الآصفر غير فقال يا رسول الله إني امرؤ صاحب نساء ومتى أرى نساء بني الأصفر أفتتن فائذن لي ولا تفتني فأنزل الله ومنهم من يقول ائذن لي ولا تفتني الآية وأخرج ابن بي حاتم وابن مردويه من حديث جابر بن عبد الله مثله وأخرج الطبراني من وجه آخر عن ابن عباس أن النبي قال أغزو تغنموا بنات بني الأصفر فقال ناس من المنافقين إنه ليفتنكم بالنساء فأنزل الله ومنهم من يقول ائذن لي ولا تفتني ⁦(ك)⁩
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-9-49|Al-Qur'an 9-49]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan-nya 9:49. {cite:lubab-nuqul-shamela-2247 9:49} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 9:49}

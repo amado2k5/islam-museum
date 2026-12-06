@@ -2,17 +2,17 @@
 id: passage/lubab-s028-a057
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s028-a057.md}
 ---
 
-## Summary
-al-Qasas 28:57 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve dediler ki, 'Gerçekten, sizinle birlikte rehberlik edeceğiz'" — El-Süyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında şöyle belirtilir:
 
-The verse, in al-Suyuti's heading: «وقالوا إن نتبع الهدى معك».
+Ve onlar, 'Seninle birlikte rehberliği takip edeceğiz' dediler. İbn Cerrah tarafından Al-'Awfi zinciri aracılığıyla İbn Abbas'tan ayet edilmiştir; Kureyşli bazı kişiler Peygamber'e, 'Seni takip edersek, insanlar tarafından kaçırılacağız.' demiştir. Böylece vahy edilmiştir. El-Nasai, İbn Abbas'tan Al-Haris bin Emir ibn Nevfal'in bunu söylediğini rivayet etmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Kasas suresi, 57. ayet. Ayet [[passage/quran-28-57|28-57]].
 
-وقالوا إن نتبع الهدى معك الآية أخرج ابن جرير من طريق العوفي عن ابن عباس أن أناسا من قريش قالوا للنبي إن نتبعك تخطفنا الناس فنزلت وأخرج النسائي عن ابن عباس أن الحرث بن عامر بن نوفل هو الذي قال ذلك
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-28-57|Kur'an 28-57]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 28:57'de yer alır. {cite:lubab-nuqul-shamela-2247 28:57} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 28:57}

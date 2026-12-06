@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a244
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a244.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:190, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan berperanglah di jalan Allah mereka yang melawanmu" — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «وقاتلوا في سبيل الله الذين يقاتلونكم».
+Al-Kalbi berkata dari Abu Salih, dari Ibn Abbas: Ayat-ayat ini diwahyukan mengenai Perjanjian Hudaybiyyah, karena ketika Rasulullah—ketika dia dan para sahabatnya dilarang meninggalkan Rumah—dia mengorbankan hewan korban di Hudaybiyyah, maka para musyrik berdamai dengannya dengan syarat dia kembali ke Mekah, kemudian datang ke Qabil dengan syarat mereka meninggalkan Mekah selama tiga hari, sehingga dia akan mengelilingi Rumah dan melakukan apa yang dia kehendaki. Rasulullah berdamai dengan mereka. Ketika tahun berikutnya mendekat, Rasulullah dan para sahabatnya bersiap untuk Umrah Qada, takut bahwa Quraysh tidak akan menepati ini bagi mereka, bahwa mereka akan dilarang masuk ke Masjid Suci dan bertarung dengan mereka. Para sahabatnya tidak suka berperang dengan mereka di bulan suci, di bulan suci, sehingga Allah mewahyukan: {Dan berperanglah di jalan Allah mereka yang melawanmu} yang berarti Quraisy.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 190. Ayat [[passage/quran-2-190|2-190]].
 
-قال الكلبي عن أبي صالح، عن ابن عباس: نزلت هذه الآيات في صلح الحديبية، وذلك أن رسول الله- لما صد عن البيت هو وأصحابه، نحر الهدي بالحديبية، ثم صالحه المشركون على أن يرجع عامه، ثم يأتي القابل على أن يخلوا له مكة ثلاثة أيام، فيطوف بالبيت ويفعل ما شاء، وصالحهم رسول الله؛ فلما كان العام المقبل تجهز رسول الله - وأصحابه لعمرة القضاء، وخافوا أن لا تفي لهم قريش بذلك، وأن يصدوهم عن المسجد الحرام ويقاتلوهم، وكره أصحابه قتالهم في الشهر الحرام، في الحرام فأنزل الله: {وقاتلوا في سبيل الله الذين يقاتلونكم} يعني قريشا.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-190|Al-Qur'an 2-190]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:190. {cite:asbab-nuzul-wahidi-shamela-11314 2:190} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:190}

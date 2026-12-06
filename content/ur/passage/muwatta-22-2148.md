@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2148
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2148.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: میں نے مالک کو کہتے سنا: ہمارے ہاں اس شخص کے بارے میں جو کسی کا جانور اس کی اجازت کے بغیر ہلاک کر دے: اس پر اس دن کی اس جانور کی قیمت لازم ہے جس دن اس نے ہلاک کیا۔ اس پر یہ لازم نہیں کہ اس جیسا جانور دے، اور نہ اسے یہ حق ہے کہ جانور کے بدلے جانور دے۔ قیمت ہی ان کے درمیان زیادہ منصفانہ ہے، جانوروں اور سامان میں۔ {cite:muwatta-maruf-1997 p.278}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qada|قضاء]]۔
+## خلاصہ
+یحییٰ نے فرمایا: میں نے مالک کو کہتے سنا: ہمارا حکم ہے کہ جو شخص جانور سے کچھ بغیر مالک کی اجازت کے کھاتا ہے وہ اس دن اس کی قیمت ادا کرے جس دن اس نے اسے کھایا؛ اسے جانور سے اس کی قیمت لینے کی ضرورت نہیں، اور نہ ہی اسے اپنے مالک کو اس کی قیمت دینے کی اجازت نہیں، بلکہ اسے اس دن اس کی قیمت ادا کرنی ہوگی جس دن اس نے اسے کھایا ہو۔ قیمت ان میں سب سے زیادہ ہے، چاہے وہ جانوروں میں ہو یا نذرانے میں۔ {cite:muwatta-maruf-1997 p.278}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qada|qada]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2148 میں موجود ہے۔ {cite:muwatta-maruf-1997 2148} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2148}

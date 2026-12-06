@@ -2,10 +2,15 @@
 id: passage/muwatta-3-721
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-721.md}
 ---
-## موجز
-مالک، زید بن اسلم سے روایت کرتے ہیں کہ عمر بن الخطاب نے دودھ پیا تو وہ انہیں پسند آیا، پس انہوں نے اس شخص سے پوچھا جس نے انہیں پلایا کہ یہ دودھ کہاں سے ہے؟ اس نے بتایا کہ وہ ایک ایسے پانی پر پہنچا جس کا نام اس نے لیا تو وہاں صدقے کے مویشیوں میں سے کچھ اونٹ تھے اور وہ انہیں پانی پلا رہے تھے، تو انہوں نے اس کے لیے کچھ دودھ دوہا اور اسے اپنے مشکیزے میں ڈال دیا۔ پس عمر نے اپنا ہاتھ ڈالا اور اسے قے کر دی۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.362}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکات]]۔
+## خلاصہ
+مالک زید ابن اسلم سے روایت کرتے ہیں، جنہوں نے فرمایا: عمر بن خطاب نے دودھ پیا اور متاثر ہوئے۔ انہوں نے جس نے اسے پانی دیا اسے پانی پینے کو کہا۔ انہوں نے کہا کہ جب وہ پانی ملا جسے اس نے 'نیکا' کہا تو اسے برکت پایا۔ انہوں نے اسے دودھ سے دودھ نکالا اور اس نے اسے پانی کے پیالے میں ڈال دیا۔ عمر نے ہاتھ ڈالا اور اسے نکالا۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ ملک ابو مصعب سے روایت کی۔ {cite:muwatta-maruf-1997 p.362}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]], اور اس کا حوالہ ان کے ریکارڈز میں 721 ہے۔ {cite:muwatta-maruf-1997 721} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 721}

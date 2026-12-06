@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1656
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1656.md}
 ---
-## Summary
-Malik says that it reached him from Sulayman ibn Yasar, the same, and that is what he found the scholars of our city following. {cite:muwatta-maruf-1997 p.81}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik says, and I heard from Sulayman ibn Yasar, something similar, and based on that, I reached the scholars of our town. {cite:muwatta-maruf-1997 p.81}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1656. {cite:muwatta-maruf-1997 1656} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1656}

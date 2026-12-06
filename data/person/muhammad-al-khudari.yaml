@@ -38,6 +38,7 @@ occupations:
 relations:
   - { type: authored, target: work/nur-al-yaqin, sources: [source/nur-al-yaqin-tijariyya-1926] }
   - { type: lived_in, target: place/jur, sources: [source/wikidata], confidence: low, note: "Nisba جوري attested in the record." }
+  - { type: authored, target: work/al-dawla-al-umawiyya-khudari, note: "author of the work Mahadir fi Tarikh al-Umam al-Islamiyya: al-Dawla al-Umawiyya; the work record's authors field names this record", sources: [source/khudari-umayyad-state] }
 provenance: { layer: own-research, source: "source/nur-al-yaqin-tijariyya-1926 pp. 1, 3; source/muhadarat-tarikh-al-umam-al-islamiyya (title)", generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04 }
 sources: [source/nur-al-yaqin-tijariyya-1926, source/muhadarat-tarikh-al-umam-al-islamiyya]
 status: { review: published, completeness: 2 }

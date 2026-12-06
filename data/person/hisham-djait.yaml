@@ -28,7 +28,8 @@ died:
   precision: year
   status: historical
   sources: [source/wikipedia-hisham-djait]
-relations: []
+relations:
+  - { type: authored, target: work/la-grande-discorde-djait, note: "author of the work La Grande Discorde: Religion et politique dans l'Islam des origines; the work record's authors field names this record", sources: [source/openlibrary-la-grande-discorde-1989, source/wikipedia-al-fitna-djait-ar, source/archive-org-al-fitna-djait-arabic-scan] }
 faith:
   - value: unknown
     basis: unknown

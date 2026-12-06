@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1247
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1247.md}
 ---
-## Summary
-Malik says that whatever is subject to ransom has the same ruling in its young as in its adults, just as the blood-money of the young free man and the adult is the same; they are equal in standing. {cite:muwatta-maruf-1997 p.555}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[concept/kaffara|expiation (kaffara)]].
+## Summary
+Malik says that everything is a ransom for its young, just like it is for its adults, and that is like the blood money for both the young and the elderly, so they are equal in status. {cite:muwatta-maruf-1997 p.555}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[concept/kaffara|kaffara]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1247. {cite:muwatta-maruf-1997 1247} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1247}

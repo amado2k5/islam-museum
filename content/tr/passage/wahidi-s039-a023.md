@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a023
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s039-a023.md}
 ---
 
-## Summary
-az-Zumar 39:23 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Allah en iyisini indirdi" — Bu konuda El-Vahidi'nin "Esbab Nuzul el-Kur'an"ında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «الله نزل أحسن الحديث».
+Abd al-Qahir bin Tahir el-Bağdadi bize şöyle dedi: Ebu Emr ibn Metar bize şöyle dedi: Cefer ibn Muhammed el-Feryabi bize şöyle dedi: İshaq ibn Rahvey bize şöyle dedi: Amr ibn Muhammed el-Kuraşi bize şöyle dedi: Amr ibn Kays al-Mullaei, Amr bin Kays al-Mullaei, Mus'ab ibn Sa'd, Sa'd'dan şöyle dedi: Ey Allah'ın Elçisi, eğer bize söyleseydin ve Allah Yüce Allah vahiy etti: {Allah en iyisini indirdi}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Suresi Az-Zumar, ayet 23. Ayet [[passage/quran-39-23|39-23]].
 
-أخبرنا عبد القاهر بن طاهر البغدادي قال: أخبرنا أبو عمرو بن مطر قال: أخبرنا جعفر بن محمد الفريابي قال: أخبرنا إسحاق بن راهويه قال: أخبرنا عمرو بن محمد القرشي قال: أخبرنا خلاد الصفار عن عمرو بن قيس الملائي، عن عمرو بن مرة، عن مصعب بن سعد، عن سعد قالوا: يا رسول الله لو حدثتنا فأنزل الله تعالى: {الله نزل أحسن الحديث}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-39-23|Kur'an 39-23]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 39:23'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 39:23} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 39:23}

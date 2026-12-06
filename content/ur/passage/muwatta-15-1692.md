@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1692
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1692.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے، وہ انصار کے ایک شخص سے روایت کرتے ہیں کہ اس کی بیوی نے اس سے طلاق مانگی، تو اس نے کہا: جب تم حائضہ ہو تو مجھے بتانا؛ جب وہ حائضہ ہوئی تو اس نے اسے بتایا، تو اس نے کہا: جب تم پاک ہو جاؤ تو مجھے بتانا؛ جب وہ پاک ہوئی تو اس نے اسے بتایا اور اسے طلاق دی۔ مالک نے کہا: اس بارے میں یہ میں نے سنی ہوئی سب سے بہتر بات ہے۔ {cite:muwatta-maruf-1997 p.92}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/talaq|الطلاق]]۔
+## خلاصہ
+مالک یحییٰ بن سعید سے انصار کے ایک آدمی سے روایت کرتے ہیں کہ اس کی بیوی نے طلاق مانگی، اور اس نے کہا، 'جب وہ حیض ہو تو مجھے نماز کے لیے بلاؤ۔' جب وہ حیض ہوئی تو اس نے اسے بلایا۔ اس نے کہا، 'اگر تم پاک ہو گئے تو مجھے پکار لو۔' جب وہ پاک ہوئی تو اس نے اسے نماز کے لیے بلایا، اور مالک نے طلاق دے دی۔ مالک نے کہا: یہ سب سے اچھی بات ہے جو میں نے اس بارے میں سنی ہے۔ {cite:muwatta-maruf-1997 p.92}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talaq|talaq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1692 میں موجود ہے۔ {cite:muwatta-maruf-1997 1692} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1692}

@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1530
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1530.md}
 ---
-## موجز
-مالک، عبدالرحمن بن القاسم سے، وہ اپنے والد سے، وہ عبدالرحمن اور مجمع، دونوں یزید بن جاریہ انصاری کے بیٹوں سے، وہ خنساء بنت خدام انصاریہ سے روایت کرتے ہیں کہ ان کے والد نے انہیں ثیبہ ہوتے ہوئے نکاح پر مجبور کیا، تو انہوں نے اسے ناپسند کیا، پس وہ رسول اللہ کے پاس آئیں تو آپ نے ان کا نکاح رد کر دیا۔ {cite:muwatta-maruf-1997 p.41}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/khansa-bint-khidam|خنساء بنت خدام]]، و[[person/abd-al-rahman-ibn-al-qasim|عبدالرحمن بن القاسم]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک عبدالرحمن بن قاسم سے اپنے والد سے عبدالرحمن اور جامعہ ابن یزید بن جریہ الانصاری سے خانسہ بنت خدام الانصاریہ سے روایت کرتے ہیں کہ ان کے والد نے ان کی شادی جوانی میں کر دی، اس لیے وہ اس بات کو ناپسند کرتی تھیں، اس لیے وہ رسول اللہ کے پاس آئیں اور صلح کر لی۔ {cite:muwatta-maruf-1997 p.41}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/khansa-bint-khidam|khansa bint khidam]]، و [[person/abd-al-rahman-ibn-al-qasim|عبدالرحمن ابن القاسم]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1530 میں موجود ہے۔ {cite:muwatta-maruf-1997 1530} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1530}

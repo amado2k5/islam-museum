@@ -22,6 +22,7 @@ relations:
   - { type: born_in, target: place/dibbiyeh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/dia-bustani] }
   - { type: died_in, target: place/bayrut, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/dia-bustani] }
   - {type: died_in, target: place/beirut, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - { type: authored, target: work/muhit-al-muhit, note: "author of the work Muhit al-Muhit; the work record's authors field names this record", sources: [source/al-aalam, source/dia-bustani, source/arabica-butrus-al-bustani] }
 external_ids:
   wikidata: Q710866
   viaf: "79119650"

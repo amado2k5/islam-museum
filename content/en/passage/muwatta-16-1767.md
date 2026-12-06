@@ -2,10 +2,15 @@
 id: passage/muwatta-16-1767
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-16-1767.md}
 ---
-## Summary
-Malik transmits from Nafi that Abdullah ibn Umar used to say there is no fosterage except for one who was nursed in infancy, and there is no fosterage for an adult. {cite:muwatta-maruf-1997 p.121}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-16-radaa|the Muwatta, Book of Fosterage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]]. Built on in the chapters on [[concept/radaa|fosterage]].
+## Summary
+Malik narrates from Nafi' that Abdullah ibn Umar used to say: There is no nursing except for those who breastfeed in childhood, and no nursing for adults. {cite:muwatta-maruf-1997 p.121}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-16-radaa|Al-Muwatta, Book of Breastfeeding]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]. And it is built on it in doors [[concept/radaa|radaa]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1767. {cite:muwatta-maruf-1997 1767} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1767}

@@ -50,6 +50,7 @@ relations:
   - { type: participated_in, target: event/ibn-qayyim-musabaqa-746, role: "المفتي الطرف في الخلاف", sources: [source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993] }
   - { type: participated_in, target: event/al-subki-ibn-qayyim-sulh-750, role: "المصالَح صاحب الفتيا", sources: [source/al-bidaya-wal-nihaya] }
   - { type: participated_in, target: event/death-ibn-qayyim-751, role: "المتوفّى", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
+  - { type: authored, target: work/zad-al-maad, note: "author of the work Zad al-Ma'ad fi Hady Khayr al-Ibad; the work record's authors field names this record", sources: [source/zad-al-maad] }
 external_ids:
   wikidata: Q119679
   viaf: "56722174"

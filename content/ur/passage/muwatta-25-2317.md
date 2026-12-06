@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2317
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2317.md}
 ---
-## موجز
-مالک نے اس مکاتب کے بارے میں کہا جو مر جائے اور اس کی ام ولد اور اس سے یا کسی اور سے چھوٹے بچے چھوڑے جو کمانے کی طاقت نہ رکھتے ہوں اور ان کے عاجز ہونے کا خطرہ ہو: ان کے باپ کی ام ولد بیچی جائے گی اگر اس کی قیمت سے ساری کتابت ادا ہو سکتی ہو، کیونکہ ان کا باپ عاجزی کے اندیشے میں اس کے بیچنے سے منع نہیں کرتا تھا۔ اور اگر اس کی قیمت کافی نہ ہو، اور نہ وہ اور نہ وہ بچے کمانے کی طاقت رکھتے ہوں، تو وہ سب اپنے آقا کے غلام ہو جائیں گے۔ {cite:muwatta-maruf-1997 p.356}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]، و[[concept/umm-walad|ام ولد]]۔
+## خلاصہ
+مالک نے 'مکتب یعلہ' میں کہا اور ایک بچے کی ماں اور چھوٹے بچوں کو چھوڑ کر جو کوشش کرنے سے قاصر ہوں اور نااہلی کے خوف میں مبتلا ہوں: اگر ان کے والد کے بچوں کی ماں ان کی تمام تحریروں کے لیے کافی ہو تو بیچ دی جاتی ہے، کیونکہ ان کے والد نے نااہلی کے خوف میں اسے فروخت کرنے سے نہیں روکا۔ اگر قیمت کافی نہ ہو اور نہ وہ اور نہ بچے کوشش کر سکے، تو وہ سب غلام بن کر اپنے مالک کے پاس واپس چلے گئے۔ {cite:muwatta-maruf-1997 p.356}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]]، و [[concept/umm-walad|umm walad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2317 میں موجود ہے۔ {cite:muwatta-maruf-1997 2317} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2317}

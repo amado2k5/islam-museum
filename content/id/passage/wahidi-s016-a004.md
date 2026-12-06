@@ -2,17 +2,17 @@
 id: passage/wahidi-s016-a004
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s016-a004.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nahl 16:4, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Ia menciptakan manusia dari setetes cairan, dan lihatlah, ia adalah musuh yang jelas" — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «خلق الإنسان من نطفة فإذا هو خصيم مبين».
+Ayat ini diwahyukan tentang Ubayy ibn Khalaf al-Jumahi ketika ia membawa tulang yang membusuk kepada Rasulullah—ia berkata: Wahai Muhammad, apakah kau pikir Allah akan menghidupkan kembali ini setelah ia dilempar?' Ayat serupa dengan ayat ini adalah perkataan-Nya dalam Surah Ya-Sin: {Bukankah manusia melihat bahwa Kami menciptakannya dari setetes cairan, dan lihatlah, ia adalah musuh yang jelas} hingga akhir surat, yang diwahyukan dalam cerita ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nahl, ayat 4. Ayat [[passage/quran-16-4|16-4]].
 
-نزلت الآية في أبي بن خلف الجمحي حين جاء بعظم رميم إلى رسول الله - فقال: يا محمد أترى الله يحيي هذا بعدما قد رم؟. نظير هذه الآية قوله في سورة يس: {أولم ير الإنسان أنا خلقناه من نطفة فإذا هو خصيم مبين} إلى آخر السورة، نازلة في هذه القصة.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-16-4|Al-Qur'an 16-4]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 16:4. {cite:asbab-nuzul-wahidi-shamela-11314 16:4} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 16:4}

@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1288
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1288.md}
 ---
-## موجز
-مالک زید بن اسلم سے روایت کرتے ہیں کہ ابو عبیدہ بن الجراح نے عمر بن الخطاب کو لکھا اور رومیوں کے بڑے لشکروں اور ان سے جو خطرہ تھا اس کا ذکر کیا۔ عمر نے انہیں لکھا کہ اللہ کے مومن بندے پر جب بھی کوئی سختی کا مقام آتا ہے تو اللہ اس کے بعد کشادگی پیدا کرتا ہے، اور دشواری دو آسانیوں پر غالب نہیں آتی، اور انہوں نے صبر، ثابت قدمی، سرحد کی حفاظت اور تقویٰ پر سورۃ آل عمران کی ایک آیت سے استدلال کیا۔ {cite:muwatta-maruf-1997 p.574}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/abu-ubaydah-ibn-al-jarrah|ابو عبیدہ بن الجراح]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[practice/jihad|جہاد]]۔
+## خلاصہ
+مالک زید بن اسلم سے روایت کرتے ہیں کہ ابو عبیدہ بن جراح نے عمر بن خطاب کو خط لکھا اور رومیوں کے عوام اور ان میں سے ان کے خوف کا ذکر کیا۔ عمر نے انہیں لکھا کہ چاہے کوئی مومن خادم کسی مشکل مقام سے کتنا ہی نیچے آئے، اللہ اس کے بعد راحت دے گا، اور وہ دو یا زیادہ آسانی کی مشکلات پر قابو نہیں پا سکے گا۔ انہوں نے سورۃ عمران میں صبر، استقامت، ثابت قدمی اور پرہیزگاری کے بارے میں ایک آیت کا حوالہ دیا۔ {cite:muwatta-maruf-1997 p.574}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/abu-ubaydah-ibn-al-jarrah|abu ubaydah ibn al jarrah]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/jihad|jihad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1288 میں موجود ہے۔ {cite:muwatta-maruf-1997 1288} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1288}

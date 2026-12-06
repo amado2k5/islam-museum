@@ -1,0 +1,19 @@
+---
+id: event/battle-of-al-buhayra-1130
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/event/battle-of-al-buhayra-1130.md}
+---
+## Ringkasan
+Pertempuran Lake terjadi antara [[person/ibn-tumart|Mehdi Ben Tomart]] Tentara Almoravid dipimpin oleh Abu Muhammad al-Bashir al-Wansharishi, dan Almoravid dipimpin oleh Abu Bakr Ali ibn Tashfin. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288} Peristiwa itu berakhir dengan pembunuhan pemimpin Almohad dan kekalahan pasukan mereka. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288} Buku ini menganggapnya sebagai salah satu situs terpenting dan menganggap kekalahan itu sebagai guncangan berat bagi Ibn Tumart, yang kemudian jatuh sakit dan meninggal pada tahun 524 H. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288}
+
+## Berita
+Serangan Ibn Tumart yang mendahului Pertempuran Danau merupakan penaklukan terhadap suku-suku yang menolak bergabung dengan panggilan Almohad secara sukarela dan atas pilihan sendiri. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 287} Ia melawan suku-suku Rajraja dan suku Jabal Darn, membunuh mereka yang membangkang, mempercayai mereka yang mengikutinya, dan tunduk padanya. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 287} Dengan demikian, ia menaklukkan semua kastil, benteng, dan lembah di Gunung Derne, dan suku-suku Hentata, Janfisa, Hargha, dan lainnya mematuhinya. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 287}
+
+Kemudian terjadi Pertempuran Danau, yang dianggap sebagai situs terpenting yang terjadi antara Ibn Tumart dan tentara Almoravid. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288} Tentara Almohad dipimpin oleh Abu Muhammad al-Bashir al-Wansharishi, dan tentara Almorahid dipimpin oleh Abu Bakr Ali ibn Tashfin. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288} Pertempuran berakhir dengan pembunuhan pemimpin Almohad dan kekalahan pasukan mereka. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288} Kekalahan itu menjadi kejutan besar bagi Ibn Tumart, yang jatuh sakit dan meninggal pada tahun 524 H. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288}
+
+Buku tersebut menyebutkan di tempat lain bahwa Ibn Tumart mulai melawan Sultan Almoravid pada tahun 516 H, dan bahwa Pertempuran Beheira terjadi antara kedua pihak selama peristiwa tersebut. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 124} Ia menambahkan bahwa kekalahan itu membuatnya kehilangan sebagian besar dari sepuluh rekan dan ribuan prajurit terbaiknya, lalu penyakitnya memburuk dan ia meninggal pada tahun 524 H. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 124} Di tempat ketiga, ia menggambarkan danau itu sebagai pertempuran terkenal di mana Almohad mengalami kekalahan memalukan, di mana Ibn Tumart kehilangan sebagian besar rekannya dan meninggal tak lama setelahnya. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 352}
+
+## Apa yang dikatakan berita
+Laporan tersebut tidak menyebutkan lokasi danau, jumlah pejuang, atau durasi pertempuran, juga tidak menyebutkan anggota tentara Almoravid kecuali komandannya. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288} Ia tidak menyebutkan tahun pasti insiden tersebut, melainkan mempertimbangkan awal perlawanan Ibn Tumart terhadap Sultan Almoravid pada tahun 516 H, dan kematian Ibn Tumart pada tahun 524 H. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 124} Tahun ini sesuai dengan tahun 524 H di tempat lain, yaitu 1128 M. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 227} Laporan ini terbatas pada dampak kekalahan pada Ibn Tumart sendiri, sehingga menjadi kejutan parah, penyakit, dan kematian pada tahun 524 H. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 288}

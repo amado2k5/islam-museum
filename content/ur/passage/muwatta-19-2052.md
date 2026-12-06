@@ -2,10 +2,15 @@
 id: passage/muwatta-19-2052
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-19-2052.md}
 ---
-## موجز
-مالک نے کہا: اور اگر وہ دونوں کاشت آپس میں شرط کر لیں تو اس میں کوئی حرج نہیں، جب سارا خرچ مال میں داخل ہونے والے پر ہو، یعنی بیج، سیرابی اور سارا علاج۔ اور اگر مال میں داخل ہونے والا مال کے مالک سے شرط رکھے کہ بیج اس پر ہوگا، تو یہ جائز نہیں، کیونکہ اس نے مال کے مالک پر ایسی زیادتی کی شرط رکھی جو اس پر اضافہ ہوئی۔ مساقات تو اسی پر ہوتی ہے کہ مال میں داخل ہونے والا ساری مؤنت اور خرچ اٹھائے، اور مال کے مالک پر اس میں سے کچھ نہ ہو۔ مساقات کی یہی معروف صورت ہے۔ {cite:muwatta-maruf-1997 p.240}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-19-musaqat|الموطأ، کتاب المساقاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/musaqat|المساقاۃ]]۔
+## خلاصہ
+مالک نے فرمایا: اگر ان کے درمیان پودے لگانے کا وقت مقرر بھی ہو تو اس میں کوئی حرج نہیں، بشرطیکہ تمام رہائی اس شخص پر ہو جو مال، بوئے، آبپاشی اور تمام علاج میں شامل ہو۔ اگر دولت میں شامل شخص شرط رکھے کہ بوائی مالک پر ہو، تو یہ جائز نہیں کیونکہ اس نے مالک پر اضافی رقم مقرر کی ہے۔ مشقہ صرف اس صورت میں لاگو ہوتی ہے جب تمام خوراک اور اخراجات دولت میں شامل ہوں، اور مالک کے پاس اس میں سے کوئی نہ ہو۔ یہ مسقرہ کا معروف پہلو ہے۔ {cite:muwatta-maruf-1997 p.240}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-19-musaqat|الموطع، کتاب مسقا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/musaqat|musaqat]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2052 میں موجود ہے۔ {cite:muwatta-maruf-1997 2052} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2052}

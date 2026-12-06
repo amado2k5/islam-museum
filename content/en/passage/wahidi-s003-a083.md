@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a083
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s003-a083.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Al 'Imran 3:83, narrated from the Companion generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Do they seek other than the religion of Allah?" — It appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «أفغير دين الله يبغون».
+Ibn Abbas said: The People of the Two Scriptures disputed with the Messenger of Allah regarding the religion of Abraham, each group claiming to be more entitled to his religion. The Prophet said, "Both parties are innocent of the religion of Abraham," which angered them and said: By Allah, we are not pleased with your judgment nor will we follow your religion. So Allah revealed: {Do they seek other than the religion of Allah?}
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Imran, verse 83. The verse [[passage/quran-3-83|3-83]].
 
-قال ابن عباس: اختصم أهل الكتابين إلى رسول الله- فيما اختلفوا بينهم من دين إبراهيم، كل فرقة زعمت أنها أولى بدينه، فقال النبي- "كلا الفريقين بريء من دين إبراهيم" فغضبوا، وقالوا: والله ما نرضى بقضائك ولا نأخذ بدينك، فأنزل الله: {أفغير دين الله يبغون}
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-3-83|Qur'an 3-83]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 3:83. {cite:asbab-nuzul-wahidi-shamela-11314 3:83} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 3:83}

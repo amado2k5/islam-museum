@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a054
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s006-a054.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-An'am 6:54, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan ketika mereka yang percaya pada ayat-ayat Kami datang kepadamu, berkatalah, 'Salam sejahtera ke atas kamu'" — Itu disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «وإذا جاءك الذين يؤمنون بآياتنا فقل سلام عليكم».
+. Ikrimah bersabda: Wahyukan tentang mereka yang dilarang Allah untuk diusir oleh Nabi-Nya. Ketika Nabi melihat mereka, ia menyapa mereka dengan damai dan berkata: "Puji Allah yang telah memerintahkan aku menyambut mereka di bangsaku." Mahan al-Hanafi berkata: Umat Nabi datang dan berkata: Kami telah melakukan dosa besar, dan Dia tidak berpikir untuk membalas mereka dengan apa pun. Ketika mereka pergi dan berpaling, ayat ini diwahyukan: {Dan ketika mereka yang percaya pada ayat-ayat Kami datang kepadamu}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-An'am, ayat 54. Ayat [[passage/quran-6-54|6-54]].
 
-. قال عكرمة: نزلت في الذين نهى الله نبيه- عن طردهم، فكان إذا رآهم النبي- بدأهم بالسلام وقال: "الحمد لله الذي جعل في أمتي من أمرني أن أبدأهم بالسلام". وقال ماهان الحنفي: أتى قوم النبي- فقالوا: إنا أصبنا ذنوبا عظاما، فما إخاله رد عليهم بشيء، فلما ذهبوا وتولوا نزلت هذه الآية: {وإذا جاءك الذين يؤمنون بآياتنا}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-6-54|Al-Qur'an 6-54]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 6:54. {cite:asbab-nuzul-wahidi-shamela-11314 6:54} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 6:54}

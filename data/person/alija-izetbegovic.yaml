@@ -49,6 +49,7 @@ relations:
   - { type: died_in, target: place/sarajevo, note: "From text: died at Sarajevo", sources: [source/wikipedia-alija-izetbegovic-en, source/wikipedia-alija-izetbegovic-ar, source/wikidata-alija-izetbegovic] }
   - { type: died_in, target: place/sarajevo, sources: [source/wikipedia-alija-izetbegovic-en, source/wikidata-alija-izetbegovic] }
   - { type: lived_in, target: place/sarajevo, sources: [source/wikipedia-alija-izetbegovic-en, source/wikipedia-alija-izetbegovic-ar] }
+  - { type: authored, target: work/islam-between-east-and-west, note: "author of the work Islam Between East and West; the work record's authors field names this record", sources: [source/archive-islam-between-east-and-west, source/openlibrary-islam-between-east-and-west-1985] }
 faith:
   - value: unknown
     basis: unknown

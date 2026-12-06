@@ -2,17 +2,17 @@
 id: passage/lubab-s024-a055
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s024-a055.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya an-Nur 24:55, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Allah telah berjanji kepada mereka yang beriman" — Tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «وعد الله الذين آمنوا».
+Allah berjanji kepada mereka yang beriman. Ayat itu dibacakan oleh Al-Hakim dan disahkan, dan Al-Tabarani diceritakan dari Abu ibn Ka'b yang berkata: Ketika Rasulullah dan para sahabatnya tiba di Madinah dan para Ansar memberi mereka tempat berlindung, orang Arab melempar mereka dari satu busur, dan mereka tidak mau bermalam kecuali bersenjata dan tidak tidur kecuali di dalamnya. Mereka berkata, "Kamu lihat, kami akan hidup sampai kami tidur dengan aman dan nyaman, tidak takut pada siapa pun selain Allah." Maka janji Allah diwahyukan: Kalian yang beriman telah diwahyukan. Ayat itu diwahyukan. Ibn Abi Hatim mengalamkan dari Al-Bara', yang berkata: Ayat ini diwahyukan tentang kami saat kami dalam ketakutan yang besar.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah An-Nur, ayat 55. Ayat [[passage/quran-24-55|24-55]].
 
-وعد الله الذين آمنوا الآية أخرج الحاكم وصححه والطبراني عن أبي بن كعب قال لما قدم رسول الله وأصحابه المدينة وآوتهم الأنصار رمتهم العرب عن قوس واحدة وكانوا لا يبيتون الا بالسلاح ولا يصبحون إلا فيه فقالوا ترون أنا نعيش حتى نبيت آمنين مطمئنين لا نخاف إلا الله فنزلت وعد الله الذين آمنوا منكم الآية وأخرج ابن أبي حاتم عن البراء قال فينا نزلت هذه الآية ونحن في خوف شديد
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-24-55|Al-Qur'an 24-55]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 24:55. {cite:lubab-nuqul-shamela-2247 24:55} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 24:55}

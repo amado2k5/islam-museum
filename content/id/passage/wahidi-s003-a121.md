@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a121
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a121.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:121, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan ketika kamu pergi ke keluargamu di pagi hari" — itu muncul dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi dari tempat ini:
 
-The verse, in al-Wahidi's heading: «وإذ غدوت من أهلك».
+Ayat ini diungkapkan dalam Pertempuran Uhud. Sa'id ibn Muhammad al-Zahid menceritakan kepada kita, mengatakan: Abu Ali al-Faqih berkata kepada kita, dia berkata: Abu al-Qasim al-Baghawi memberitahu kita: Yahya ibn Abd al-Hamid al-Hamani memberitahu kita, dia berkata: Abdullah ibn Ja'far al-Makhzami memberitahu kita, dari Ibn 'Awn dari al-Masawwar ibn Mukharmah, yang berkata: Aku berkata kepada Abd al-Rahman ibn 'Awf: Paman mana yang memberitahuku tentang kisahmu pada hari Uhud? Dia berkata: Bacalah dua puluh seratus dari keluarga Imran dan kamu akan menemukan {Dan ketika kamu keluar dari keluargamu di pagi hari, kamu akan menemukan para mukminmin} sampai kata-Nya: {Kemudian Dia menurunkan seseorang yang aman dan mengantuk kepadamu setelah dalam kesusahan}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 121. Ayat [[passage/quran-3-121|3-121]].
 
-نزلت هذه الآية في غزوة أحد، أخبرنا سعيد بن محمد الزاهد قال: أخبرنا أبو علي الفقيه قال: أخبرنا أبو القاسم البغوي قال: حدثنا يحيى بن عبد الحميد الحماني قال: حدثنا عبد الله بن جعفر المخزمي، عن ابن عون عن المسور بن مخرمة قال: قلت لعبد الرحمن بن عوف: أي خالي أخبرني عن قصتكم يوم أحد، فقال: اقرأ العشرين ومائة من آل عمران تجد {وإذ غدوت من أهلك تبوئ المؤمنين} إلى قوله: {ثم أنزل عليكم من بعد الغم أمنة نعاسا}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-121|Al-Qur'an 3-121]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 3:121. {cite:asbab-nuzul-wahidi-shamela-11314 3:121} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:121}

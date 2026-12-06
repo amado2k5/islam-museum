@@ -2,10 +2,15 @@
 id: passage/muwatta-1-099
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-099.md}
 ---
-## موجز
-صلت بن زبید سے مالک کا روایت کردہ اثر، باب الرخصۃ فی ترک الوضوء من المذی میں: صلت نے سلیمان بن یسار سے تری کے بارے میں پوچھا جو وہ محسوس کرتا ہے، تو انہوں نے کہا: اپنے کپڑے کے نیچے پانی چھڑک دو اور اس کی طرف توجہ نہ دو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور محمد بن الحسن نے روایت کیا۔ {cite:muwatta-maruf-1997 p.84}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[person/al-salt-ibn-zubayd|صلت بن زبید]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+مالک نے السلت ابن زبید کی روایت میں شکاری ⁦(مذحی)⁩ سے وضو کی غفلت کی رعایت کے باب میں کہا: السلطان نے سلیمان ابن یسار سے نمی کے بارے میں پوچھا، تو اس نے اسے پایا، اور اس نے کہا: اپنے لباس کے نیچے پانی چھڑک دو اور اس کی طرف دھیان نہ دو۔ مصدق کا ذکر ہے کہ اس نے یہ کہانی ملک ابو مضرب، سوید، اور محمد بن الحسن سے روایت کی۔ {cite:muwatta-maruf-1997 p.84}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[person/al-salt-ibn-zubayd|al salt ibn zubayd]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.99 ہے۔ {cite:muwatta-maruf-1997 1.99} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.99}

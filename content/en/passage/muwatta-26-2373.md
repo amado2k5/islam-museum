@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2373
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-26-2373.md}
 ---
-## Summary
-Malik said of an umm walad who wounds: her master is liable for the blood-money of that wound from his property, unless the blood-money of the wound is greater than the value of the umm walad; then the master owes no more than her value. If the master hands over his umm walad for the wound, it is as if he handed her over, and he owes nothing more. This is the best that has been heard, and he owes no more for her offence than her value. {cite:muwatta-maruf-1997 p.377}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-26-mudabbar|the Muwatta, Book of the Conditionally Freed Slave (mudabbar)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/umm-walad|umm walad]].
+## Summary
+Malik said regarding the mother of the child: The mind behind that wound is liable for her master's wealth, unless the wound is worth more than the mother of the child, in which case the master is not required to pay more than her value. If the master accepts the mother of his child with the wound, it is as if he has handed her over, and he is not required to pay more than that. This is the best thing he has heard, and he is not required to bear more of her crime than its value. {cite:muwatta-maruf-1997 p.377} {cite:muwatta-maruf-1997 p.378}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-26-mudabbar|Al-Muwatta, Kitab al-Mudabber]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/umm-walad|umm walad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2373. {cite:muwatta-maruf-1997 2373} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2373}

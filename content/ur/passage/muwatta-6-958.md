@@ -2,10 +2,15 @@
 id: passage/muwatta-6-958
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-958.md}
 ---
-## موجز
-مکہ والوں اور وہاں کے دوسرے لوگوں کے اہلال کے باب میں پہلی حدیث۔ مالک عبدالرحمن بن القاسم سے، وہ اپنے والد سے روایت کرتے ہیں کہ عمر بن الخطاب نے کہا: اے اہل مکہ! کیا معاملہ ہے کہ لوگ بکھرے بالوں کے ساتھ آتے ہیں اور تم تیل لگائے ہوئے ہو؟ جب ہلال دیکھو تو اہلال کرو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1083) اور سوید (500) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.456}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/ihlal|اہلال]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+پہلی حدیث مکہ کے لوگوں اور دیگر لوگوں کے ہلال چاند کے بارے میں ہے۔ مالک نے یہ حدیث عبدالرحمن بن قاسم سے اپنے والد سے بیان کی ہے کہ عمر بن خطاب نے فرمایا: اے مکہ کے لوگو، لوگوں کو بے ترتیب آنے میں کیا مسئلہ ہے جبکہ تم چکنا ہو؟ اہلی جب تم ہلال دیکھو۔ تصدیق کرنے والے نے ذکر کیا ہے کہ انہوں نے یہ مالک، ابو مصعب (1083) اور سوید (500) سے روایت کی۔ {cite:muwatta-maruf-1997 p.456}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihlal|ihlal]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 958 میں موجود ہے۔ {cite:muwatta-maruf-1997 958} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 958}

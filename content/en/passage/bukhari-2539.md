@@ -2,10 +2,15 @@
 id: passage/bukhari-2539
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-2539.md}
 ---
-## Summary
-In the Book of the Obligation of the Fifth: according to Urwa, from Marwan and al-Miswar ibn Makhrama, the delegation of Hawazin asked the Prophet to return their property or their captives. He gave them the choice, and they chose their captives. He then asked people to release them, and they agreed. He had waited for them some ten nights when he returned from Ta'if. {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[group/hawazin|Hawazin]], [[event/distribution-of-hunayn-spoils|the distribution of the spoils of Hunayn and the gifts to the hearts at al-Ji'rana]], [[place/al-jirana|al-Ji'rana]] and [[person/al-miswar-ibn-makhrama|al-Miswar ibn Makhrama]].
+## Summary
+In the Book of the Fifth Decree; Urwah narrated from Marwan and Al-Masur ibn Mukhramah that the delegation of Hawazin asked the Prophet for the return of money or captivity, and they were given the choice and they chose their captives. Then the people asked for perfume, and they permitted their return. The Prophet had waited for them for a few ten nights when he was locked away from Taif. {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[group/hawazin|Fan]]، و [[event/distribution-of-hunayn-spoils|Division of the spoils of longing and gifts composed in Al-Ja'ranah]]، و [[place/al-jirana|Al-Ja'rana]]، و [[person/al-miswar-ibn-makhrama|Al-Maswar bin Makhrama]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference in its records is 2539. {cite:sahih-al-bukhari 2539} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 2539} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 2539}

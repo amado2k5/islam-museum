@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1569
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1569.md}
 ---
-## موجز
-مالک کہتے ہیں: اور جب مرد اپنی بیوی سے پہلے مسلمان ہو جائے تو ان دونوں میں جدائی واقع ہو جاتی ہے، جب اس پر اسلام پیش کیا جائے اور وہ مسلمان نہ ہو، کیونکہ اللہ تعالیٰ اپنی کتاب میں فرماتا ہے: وَلَا تُمْسِكُوا بِعِصَمِ الْكَوَافِرِ ⁦(اور کافر عورتوں کے نکاح کے بندھن نہ روکے رکھو)⁩۔ {cite:muwatta-maruf-1997 p.53}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک فرماتے ہیں: اگر مرد اپنی بیوی کے سامنے اسلام قبول کرے تو ان کے درمیان جدائی ہو جاتی ہے۔ اگر اسے اسلام پیش کیا جائے تو وہ مسلمان نہیں بنتی، کیونکہ اللہ تعالیٰ اپنی کتاب میں فرماتا ہے: "اور کافروں کی حفاظت کو مضبوطی سے نہ تھامے رکھو۔" {cite:muwatta-maruf-1997 p.53}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1569 میں موجود ہے۔ {cite:muwatta-maruf-1997 1569} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1569}

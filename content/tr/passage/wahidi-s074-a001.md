@@ -2,17 +2,17 @@
 id: passage/wahidi-s074-a001
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s074-a001.md}
 ---
 
-## Summary
-al-Muddaththir 74:1 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ey saran sizler" — bu yerden Al-Wahidi'nin "Asbab Nuzul al-Qur'an"da anılır:
 
-The verse, in al-Wahidi's heading: «يا أيها المدثر».
+Ebu İshaq Ahmed bin İbrahim el-Muqri bize anlattı. Abd al-Malik ibn al-Walid bize şöyle dedi: Babam bana söyledi, al-Awza'i bize anlattı, Yahya ibn Ebi Kathir bize şöyle dedi: Ebu Selamı Cabir'den duydum, o da şöyle dedi: Allah'ın Elçisi bize dedi ki: "Hira yakınlarında bir ay yaşadım, hizmetçilerimi bitirince aşağı indim ve vadide saklandım. Götürüldüm ve önüme, arkama, sağıma ve soluma baktı, kimseyi görmedim. Sonra çağrıldım, başımı kaldırdım ve onu havada tahtta—yani Cebrail—buldum ve dedim ki: Beni ört, beni koru." Üzerime su döktüler ve Allah vahyetti: {Ey örtülü olanlar, kalk, Rabbinizi uyarın, büyüyüp kendinizi arındırın}; bu, Müslüman'ın Zuhayr ibn Harb'dan, el-Vecid bin Müslim'den, el-Avzai'den anlattığı bir ayet.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Sürehir Suresi, 1. ayet. Ayet [[passage/quran-74-1|74-1]].
 
-أخبرنا أبو إسحاق أحمد بن إبراهيم المقرئ. أخبرنا عبد الملك بن الوليد قال: أخبرني أبي، أخبرنا الأوزاعي، أخبرنا يحيى بن أبي كثير قال: سمعت أبا سلمة عن جابر قال: حدثنا رسول الله- فقال: "جاورت بحراء شهرا فلما قضيت جواري نزلت فاستبطنت بطن الوادي، فنوديت فنظرت أمامي وخلفي وعن يميني وعن شمالي فلم أر أحدا، ثم نوديت، فرفعت رأسي فإذا هو على العرش في الهواء - يعني جبريل- فقلت: دثروني دثروني"، فصبوا علي ماء، فأنزل الله- {يا أيها المدثر قم فأنذر وربك فكبر وثيابك فطهر} رواه مسلم عن زهير بن حرب، عن الوليد بن مسلم، عن الأوزاعي.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-74-1|Kur'an 74-1]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtlar 74:1'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 74:1} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 74:1}

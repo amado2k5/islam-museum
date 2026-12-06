@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a014
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s015-a014.md}
 ---
 
-## Summary
-al-Hujurat 49:14 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Onun sözü, Yüce Olan: "Bedeviler 'İnanıyoruz' dedi" — Bu, Al-Wahidi'nin "Kur'an'ın Vahiy Nedenleri" adlı eserinde buradan yer alır:
 
-The verse, in al-Wahidi's heading: «قالت الأعراب آمنا».
+Bedeviler hakkında, Banu Asad bin Huzeymah'tan vahyedilmiştir; onlar Cumbe yılında Medine'de Allah'ın Elçisine geldiler ve iki şahitliği gizli olarak indirdiler. Medine yollarını bahanelerle bozdular ve fiyatlarını artırdılar. Allah'ın Elçisi'ne şöyle dediler: 'Sana yük ve çocuk getirdik, ama sizinle falanların çocukları gibi savaşmadık.' Bize biraz sadaka ver, onlar da ona lütuf etmeye başladılar. Böylece Allah onlar hakkında bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Hüjurat Suresi, 14. ayet. Ayet [[passage/quran-49-14|49-14]].
 
-نزلت في أعراب من بني أسد بن خزيمة قدموا على رسول الله - المدينة في سنة جدبة فأظهروا الشهادتين ولم يكونوا مؤمنين في السر، وأفسدوا طرق المدينة بالعذرات وأغلوا أسعارها، وكانوا يقولون لرسول الله- أتيناك بالأثقال والعيال ولم نقاتلك كما قاتلك بنو فلان، فأعطنا من الصدقة، وجعلوا يمنون عليه، فأنزل الله فيهم هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-49-14|Kur'an 49-14]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlar 49:14'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 49:14} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 49:14}

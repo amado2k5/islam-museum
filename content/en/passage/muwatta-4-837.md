@@ -2,10 +2,15 @@
 id: passage/muwatta-4-837
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-837.md}
 ---
-## Summary
-Malik transmits from Zayd ibn Aslam, from his brother Khalid ibn Aslam, that Umar ibn al-Khattab broke his fast one day in Ramadan on a cloudy day, thinking that evening had come and the sun had set. A man came and said: Commander of the Faithful, the sun has risen. Umar said: the matter is light, and we have striven. Malik said: Umar meant by 'the matter is light' the making up, in our view, because of its lightness and his wealth; he means: we fast a day in its place. The editor notes that Suwayd and al-Shafii transmitted the name Khalid ibn Aslam from Malik, that Abu Musab transmitted it from Malik from Zayd ibn Aslam from his father, and that al-Shaybani transmitted it with the wording from Zayd ibn Aslam that Umar. {cite:muwatta-maruf-1997 p.407}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/zayd-ibn-aslam|Zayd ibn Aslam]], [[person/khalid-ibn-aslam|Khalid ibn Aslam]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qada-al-sawm|making up fasts (qada al-sawm)]].
+## Summary
+Malik narrates it from Zayd ibn Aslam, from his brother Khalid ibn Aslam, that Umar ibn al-Khattab broke his fast one day in Ramadan on a cloudy day, and saw that evening had passed and the sun had set. A man came to him and said: O Commander of the Faithful, the sun has risen. Umar said: The sermons are minor, and we have exerted effort. Malik said: Umar means, as we see, by 'the burdens are light,' to make up the fast, as we see, because of his light and left hand, he means: we will fast one day in his place. The verifier mentions that this name is 'Khalid ibn Aslam' narrated by Suwayd and Al-Shafi'i from Malik, and Abu Mus'ab from Malik from Zayd ibn Aslam from his father, and that Al-Shaybani narrated it with the wording: 'from Zayd ibn Aslam that Umar.' {cite:muwatta-maruf-1997 p.407} {cite:muwatta-maruf-1997 p.408}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/khalid-ibn-aslam|khalid ibn aslam]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qada-al-sawm|qada al sawm]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 837. {cite:muwatta-maruf-1997 837} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 837}

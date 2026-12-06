@@ -2,10 +2,15 @@
 id: passage/muwatta-3-721
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-721.md}
 ---
-## Summary
-Malik transmits from Zayd ibn Aslam that Umar ibn al-Khattab drank milk and liked it, and asked the one who gave it to him where this milk was from. He told him it came from a water-point, where he found camels of the charity herd being watered, and they milked some for him and he put it in his waterskin. Umar put his hand in and vomited it out. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.362}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/zayd-ibn-aslam|Zayd ibn Aslam]], Malik ibn Anas. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+Malik narrates it from Zayd ibn Aslam, who said: Umar ibn al-Khattab drank milk and was impressed. He asked the one who gave him the water to drink from it. He told him that he came upon water he named 'Good' and found it a blessing while they were giving it water. They milked him from its milk, and he put it in his watering bowl. Umar put his hand in and drew it. The verifier mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.362}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in his records is 721. {cite:muwatta-maruf-1997 721} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 721}

@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1748
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1748.md}
 ---
-## Summary
-Zaynab bint Abi Salama said: then I entered upon Zaynab bint Jahsh, wife of the Prophet, when her brother died. She called for perfume and touched some, then said: by God, I have no need of perfume, but I heard the Messenger say the same. {cite:muwatta-maruf-1997 p.113}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/zaynab-bint-abi-salama|Zaynab bint Abi Salama]], [[person/zaynab-bint-jahsh|Zaynab bint Jahsh]]. Built on in the chapters on [[concept/ihdad|mourning]].
+## Summary
+Zaynab bint Abi Salamah said: Then I entered upon Zaynab bint Jahsh, the Prophet's husband, when her brother passed away. She prayed for perfume and touched it, then said: By Allah, I have no need for perfume, except that I heard the Messenger of Allah say something similar. {cite:muwatta-maruf-1997 p.112} {cite:muwatta-maruf-1997 p.113}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/zaynab-bint-abi-salama|Zainab bint Abi Salama]]، و [[person/zaynab-bint-jahsh|Zainab bint Jahsh]]. And it is built on it in doors [[concept/ihdad|ihdad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and his reference is in his records 1748. {cite:muwatta-maruf-1997 1748} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1748}

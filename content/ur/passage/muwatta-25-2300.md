@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2300
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2300.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں متفقہ معاملہ یہ ہے کہ مکاتب کے آقا کے لیے یہ مناسب نہیں کہ کوئی شخص اس کے غلام کی کتابت کا ضامن بنے، اگر غلام مر جائے یا عاجز ہو جائے؛ کیونکہ کتابت ایسا ثابت قرض نہیں جس کی ضمانت لی جا سکے۔ اور اگر مکاتب عاجز ہو جائے تو وہ دوبارہ اپنے آقا کا غلام ہو جائے گا، اور اگر مر جائے اور اس پر قرض ہو تو اس کا آقا اپنی کتابت کے ساتھ قرض خواہوں میں حصہ دار نہیں ہوگا، اور قرض خواہ اس کے مال پر اس کے آقا سے زیادہ حق رکھتے ہیں۔ {cite:muwatta-maruf-1997 p.348}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارے درمیان اتفاق رائے یہ ہے کہ اگر خادم فوت ہو جائے یا معذور ہو جائے تو عہدے کے مالک کو یہ ذمہ داری نہیں دینی چاہیے کہ وہ اپنے خادم کو خط لکھے، کیونکہ لکھنا کوئی مقررہ قرض نہیں ہے۔ اگر عہدہ دار اسے برداشت نہ کر سکے تو وہ غلام بن کر اپنے مالک کے پاس واپس آتا ہے۔ اگر وہ قرض کے ساتھ مر جائے تو اس کا مالک اپنے قرض دہندگان کو اس کی تحریر کا ذمہ دار نہیں ٹھہراتا اور مقروض اس کی ملکیت کے حق دار ہیں۔ {cite:muwatta-maruf-1997 p.348}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کے ریکارڈز میں اس کا حوالہ 2300 ہے۔ {cite:muwatta-maruf-1997 2300} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2300}

@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a057
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s005-a057.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Ma'ida 5:51, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "O you who have believed, do not take [[the revelation]" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti on this topic:
 
-The verse, in al-Suyuti's heading: «يا أيها الذين آمنوا لا تتخذوا».
+O you who have believed, do not take the verse as a sign Ibn Ishaq, Ibn Jarir, Ibn Abi Hatim, and Al-Bayhaqi narrated from Ubadah ibn al-Samit: When I fought Banu Qaynuqa, he clung to their commands, Abdullah ibn Ubayy ibn Salul stood by them, and Ubadah ibn al-Samit went to the Messenger of Allah and disassociated himself before Allah and His Messenger from their alliance. He was one of Banu Awf ibn al-Khazraj and had from their alliance similar to what they had from Abdullah ibn Ubayy. He allied with them to the Messenger of Allah and disavowed the alliance of the disbelievers and their allegiance. He said, 'In it, and in Abdullah ibn Ubayy, the story was revealed at the table: O you who have believed, do not take the Jews and Christians as the allies of the verse.'
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ma'idah, verse 51. The verse [[passage/quran-5-51|5-51]].
 
-يا أيها الذين آمنوا لا تتخذوا الآية أخرج ابن إسحق وابن جرير وابن ابي حاتم والبيهقي عن عبادة بن الصامت قال لما حاربت بنو قينقاع تشبث بأمرهم عبد الله بن أبي بن سلول وقام دونهم ومشى عبادة بن الصامت إلى رسول الله وتبرأ إلى الله والى رسوله من حلفهم وكان أحد بني عوف بن الخزرج وله من حلفهم مثل الذي لهم من عبد الله بن أبي فحالفهم إلى رسول الله وتبرأ من حلف الكفار وولايتهم قال ففيه وفي عبد الله بن أبي نزلت القصة في المائدة يا أيها الذين آمنوا لا تتخذوا اليهود والنصارى أولياء الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-5-51|Qur'an 5-51]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 5:51. {cite:lubab-nuqul-shamela-2247 5:51} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 5:51}

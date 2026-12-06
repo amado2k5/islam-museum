@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a096
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s003-a096.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Al 'Imran 3:96, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Indeed, the first House established for mankind" — is mentioned in "Reasons for the Revelation of the Quran" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «إن أول بيت وضع للناس».
+Mujahid said: Muslims and Jews boasted, and the Jews said: Jerusalem is better and greater than the Kaaba because it is the emigration of the prophets and in the Holy Land. The Muslims said: Rather, the Kaaba is better. So Allah revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Imran, verse 96. The verse [[passage/quran-3-96|3-96]].
 
-قال مجاهد: تفاخر المسلمون واليهود، فقالت اليهود: بيت المقدس أفضل وأعظم من الكعبة لأنه مهاجر الأنبياء وفي الأرض المقدسة، وقال المسلمون: بل الكعبة أفضل، فأنزل الله هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-3-96|Qur'an 3-96]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 3:96. {cite:asbab-nuzul-wahidi-shamela-11314 3:96} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 3:96}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s017-a059
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s017-a059.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Bani Isra'il 17:59, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And We did not prevent Us from sending down the verses" — it is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «وما منعنا أن نرسل بالآيات».
+Sa'id ibn Muhammad ibn Ahmad ibn Ja'far told us: Zahir ibn Ahmad told us: Abu al-Qasim al-Baghawi told us, he said: Uthman ibn Abi Shaybah told us: Jarir ibn Abd al-Hamid told us from al-A'mash, from Ja'far ibn Iyas from Sa'id ibn Jubayr, from Ibn Abbas who said: The people of Mecca asked the Prophet to make al-Safa gold and to remove the mountains from them so they could cultivate. He was told: If you wish, you may take advantage of them, so that we may choose from them, and if you wish, you can grant them what they asked. If they disbelieve, they will be destroyed as those before them were destroyed. He said: "No, rather, I will take refuge with them." Then Allah revealed: {And We did not prevent sending the verses except that the former people denied them}. We narrated the statement of al-Zubayr ibn al-Awwam regarding the reason for the revelation of this verse when he said: {And if there were a Qur'an, the mountains could be moved by it}
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Bani Isra'il, verse 59. The verse [[passage/quran-17-59|17-59]].
 
-أخبرنا سعيد بن محمد بن أحمد بن جعفر قال: أخبرنا زاهر بن أحمد قال: أخبرنا أبو القاسم البغوي، قال حدثنا عثمان بن أبي شيبة قال: حدثنا جرير بن عبد الحميد عن الأعمش، عن جعفر بن إياس عن سعيد بن جبير، عن ابن عباس قال: سأل أهل مكة النبي- أن يجعل الصفا ذهبا وأن ينحي عنهم الجبال فيزرعون، فقيل له: إن شئت أن تستأني بهم لعلنا نجتبي منهم، وإن شئت أن تؤتيهم الذي سألوا، فإن كفروا أهلكوا كما أهلك من قبلهم، قال: "لا، بل أستأني بهم"، فأنزل الله- {وما منعنا أن نرسل بالآيات إلا أن كذب بها الأولون}. وروينا قول الزبير بن العوام في سبب نزول هذه الآية عند قوله: {ولو أن قرآنا سيرت به الجبال}
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-17-59|Qur'an 17-59]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 17:59. {cite:asbab-nuzul-wahidi-shamela-11314 17:59} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 17:59}

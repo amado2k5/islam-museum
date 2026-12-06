@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1455
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1455.md}
 ---
-## Summary
-A report that Yahya transmits from Malik from Yahya ibn Sa'id, that Mu'awiya ibn Abi Sufyan wrote to Zayd ibn Thabit asking about the grandfather. Zayd wrote back: you wrote asking me about the grandfather, and God knows best. This is a matter on which only the commanders, meaning the caliphs, judged, and I attended the two caliphs before you, who gave him half with one brother and a third with two. If the brothers increased, they did not reduce his third. {cite:muwatta-maruf-1997 p.11}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]] and [[person/zayd-ibn-thabit|Zayd ibn Thabit]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Yahya narrates from Malik from Yahya ibn Sa'id that he heard that Muawiyah ibn Abi Sufyan wrote to Zayd ibn Thabit asking him about the grandfather. Zayd ibn Thabit wrote to him, saying, 'You wrote to me asking me about the grandfather.' And Allah knows best. This was something only the princes, meaning the caliphs, used to judge on it. The two caliphs before you were present, giving him half with one brother and one-third with both. If there were many brothers, they did not deduct from the third. {cite:muwatta-maruf-1997 p.11}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1455. {cite:muwatta-maruf-1997 1455} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1455}

@@ -28,7 +28,10 @@ died:
   precision: year
   status: historical
   sources: [source/wikipedia-hasan-hanafi]
-relations: []
+relations:
+  - { type: authored, target: work/al-turath-wa-al-tajdid, note: "author of the work al-Turath wa-l-Tajdid (Heritage and Renewal); the work record's authors field names this record", sources: [source/wikipedia-al-turath-wa-al-tajdid-ar, source/archive-org-al-turath-wa-al-tajdid-hindawi] }
+  - { type: authored, target: work/min-al-aqida-ila-al-thawra, note: "author of the work Min al-'Aqida ila al-Thawra (From Creed to Revolution); the work record's authors field names this record", sources: [source/wikipedia-min-al-aqida-ila-al-thawra-ar, source/archive-org-min-al-aqida-ila-al-thawra-vol1] }
+  - { type: authored, target: work/muqaddima-fi-ilm-al-istighrab, note: "author of the work Muqaddima fi 'Ilm al-Istighrab (Introduction to Occidentalism); the work record's authors field names this record", sources: [source/wikipedia-muqaddima-fi-ilm-al-istighrab-ar, source/mtafsir-hassan-hanafi-thread, source/archive-org-muqaddima-fi-ilm-al-istighrab-1991] }
 faith:
   - value: unknown
     basis: unknown

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-452
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-452.md}
 ---
-## موجز
-ایک اثر جو مالک نافع سے روایت کرتے ہیں کہ ابن عمر نماز میں مڑ کر نہیں دیکھتے تھے؛ یہ باب الالتفات والتصفیق عند الحاجۃ فی الصلاۃ میں ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.232}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک کی طرف سے نافع سے روایت میں کہا گیا ہے کہ ابن عمر نے اپنی نماز میں پلٹ کر نہیں مڑا؛ یہ اس باب میں ہے کہ نماز کے دوران ضرورت پڑنے پر مڑنا اور تالیاں بجانا۔ مصدق میں ذکر ہے کہ اس نے یہ روایت مالک، ابو مصعب اور سوید سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.232}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,452 ہے۔ {cite:muwatta-maruf-1997 1.452} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.452}

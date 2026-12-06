@@ -2,12 +2,15 @@
 id: passage/muwatta-17-1805
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-17-1805.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-17-1805.md}
 ---
 
 ## Özet
-Malik, İbn Şihab'ın, Ebu Salama bin Abdülrahman bin Avf'tan rivayet ettiğine göre, Abdülrahman bin Avf bir cariye satın almış, sonra onun bir kocası olduğunu öğrenince onu geri vermiştir. {cite:muwatta-maruf-1997 p.139}
+Malik, Ebu Selama ibn Abd al-Rahman ibn Awf'tan İbn Şihab'dan rivayet eder ki, Abd al-Rahman ibn Awf bir velidah satın almış ve onu koca olarak görmüş, bu yüzden geri vermiştir. {cite:muwatta-maruf-1997 p.139}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muwatta’]]’dır. Burada [[person/malik-ibn-anas|Malik ibn Enes]], [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab el-Zuhri]], [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]] ve [[person/abu-salama-ibn-abd-al-rahman-ibn-awf|Ebu Seleme ibn Abd al-Rahman ibn Awf]]'tan bahsediliyor. [[concept/bay|bay]]'ın bölümleri için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]، و [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]]، و [[person/abu-salama-ibn-abd-al-rahman-ibn-awf|abu salama ibn abd al rahman ibn awf]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/bay|bay]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1805 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1805} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1805}

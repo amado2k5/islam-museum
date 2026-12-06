@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a002
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a002.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:2, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "2" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang hal ini:
 
-The verse, in al-Wahidi's heading: «2».
+Muqatil dan Al-Kalbi berkata: Terungkap tentang seorang pria dari Ghatafan yang memiliki banyak kekayaan untuk keponakannya yang yatim piatu. Ketika anak yatim itu mencapai usia mencari uang, pamannya menghalanginya, sehingga mereka berdebat dengan Nabi. Ayat ini diwahyukan. Ketika paman mendengarnya, dia berkata: Kami taat kepada Allah dan taat kepada Rasulullah, mencari perlindungan kepada Allah dengan kasih yang besar. Dia memberikan uangnya. Nabi bersabda, "Siapa yang melindungi dirinya dari keserakahan sendiri dan kembali seperti ini, dia akan diberikan rumahnya," yang berarti Surga. Ketika anak itu menerima hartanya, dia menghabiskannya di jalan Allah. Nabi bersabda: "Ganjaran sudah tetap dan beban tetap ada." Mereka berkata: Wahai Rasulullah, kami tahu bahwa ganjaran sudah tetap, jadi bagaimana beban itu bisa tetap ada saat menghabiskan di jalan Allah? Dia berkata: "Ganjaran ditetapkan untuk anak itu, tetapi beban tetap ada pada ayahnya."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 2. Ayat [[passage/quran-4-2|4-2]].
 
-قال مقاتل والكلبي: نزلت في رجل من غطفان كان عنده مالك كثير لابن أخ له يتيم، فلما بلغ اليتيم طلب المال، فمنعه عمه، فترافعا إلى النبي - فنزلت هذه الآية، فلما سمعها العم قال: أطعنا الله وأطعنا الرسول، نعوذ بالله من الحوب الكبير، فدفع إليه ماله، فقال النبي - "من يوق شح نفسه ورجع به هكذا فإنه يحل داره"، يعني جنته، فلما قبض الفتى ماله أنفقه في سبيل الله، فقال النبي - "ثبت الأجر وبقي الوزر" فقالوا: يا رسول الله، قد عرفنا أنه ثبت الأجر، فكيف بقي الوزر وهو ينفق في سبيل الله؟ فقال: "ثبت الأجر للغلام وبقي الوزر على والده".
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-2|Al-Qur'an 4-2]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Tawarikh 4:2. {cite:asbab-nuzul-wahidi-shamela-11314 4:2} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:2}

@@ -2,10 +2,15 @@
 id: passage/muwatta-3-733
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-733.md}
 ---
-## Summary
-A saying of Malik: the Sunna among us regarding grains that people store and eat is that a tenth is taken from what the sky waters, springs and rain-fed land irrigate of such grain, and half a tenth from what is watered by hand-carried water, when it reaches five wasqs by the first sa', the Prophet's sa'; what exceeds five wasqs owes zakat in proportion. {cite:muwatta-maruf-1997 p.367}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]] and [[concept/ushr|tithe (ushr)]] and [[concept/nisab|minimum threshold (nisab)]].
+## Summary
+Malik's statement: Our Sunnah regarding the grains that people store and eat is that they take from what the sky waters of that and the springs, and what is watered with a tenth, and what is irrigated by spraying half a tenth. If it reaches five wasqs in the first sa', it is the Prophet's sa', and if it exceeds five wasqs, zakat is due accordingly. The researcher mentions the differences in abrogation in the wording, and that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.366} {cite:muwatta-maruf-1997 p.367}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]]، و [[concept/ushr|ushr]]، و [[concept/nisab|nisab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 733. {cite:muwatta-maruf-1997 733} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 733}

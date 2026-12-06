@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2201
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2201.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے، وہ عبدالرحمن بن القاسم سے روایت کرتے ہیں کہ انہوں نے مکحول الدمشقی کو قاسم بن محمد سے عمریٰ کے بارے میں اور لوگ اس کے بارے میں کیا کہتے ہیں، پوچھتے سنا۔ قاسم بن محمد نے کہا: میں نے لوگوں کو اسی حال میں پایا کہ وہ اپنے مالوں میں اور جو کچھ انہوں نے دیا اس میں اپنی شرطوں پر قائم رہتے تھے۔ {cite:muwatta-maruf-1997 p.302} {cite:muwatta-maruf-1997 p.303}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/makhul-al-dimashqi|مکحول الدمشقی]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]۔ ویُبنی علیه فی ابواب [[concept/hiba|ہبہ]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے عبدالرحمن بن القاسم سے روایت کی ہے کہ انہوں نے سنا کہ مخول الدمشقی نے القاسم بن محمد سے العمری کے بارے میں پوچھا اور لوگ اس کے بارے میں کیا کہتے ہیں۔ القاسم بن محمد نے فرمایا: میں نے لوگوں سے صرف اس وقت ملاقات کی جب وہ اپنی دولت اور دی گئی باتوں کے بارے میں اپنی شرائط پر تھے۔ {cite:muwatta-maruf-1997 p.302} {cite:muwatta-maruf-1997 p.303}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/makhul-al-dimashqi|makhul al dimashqi]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hiba|hiba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 2201 ہے۔ {cite:muwatta-maruf-1997 2201} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2201}

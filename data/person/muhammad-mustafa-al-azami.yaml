@@ -33,6 +33,8 @@ external_ids: { wikidata: "Q13403447", viaf: "12359557" }
 relations:
   - { type: born_in, target: place/mau, sources: [source/wikidata-muhammad-mustafa-al-azami], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q493091)" }
   - { type: died_in, target: place/riyadh, sources: [source/wikidata-muhammad-mustafa-al-azami], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q3692)" }
+  - { type: authored, target: work/on-schachts-origins-of-muhammadan-jurisprudence, note: "author of the work On Schacht's Origins of Muhammadan Jurisprudence; the work record's authors field names this record", sources: [source/archive-on-schachts-origins-azami] }
+  - { type: authored, target: work/studies-in-hadith-methodology-and-literature, note: "author of the work Studies in Hadith Methodology and Literature; the work record's authors field names this record", sources: [source/google-books-studies-in-hadith-methodology, source/archive-org-studies-in-hadith-methodology-azami-scan] }
 sources: [source/wikipedia-muhammad-mustafa-al-azami-en, source/wikidata-muhammad-mustafa-al-azami, source/wikipedia-king-faisal-prize-en, source/wikidata]
 provenance: { layer: own-research, source: "English Wikipedia 'Muhammad Mustafa Azmi' (revision 1359332538, 14 June 2026), Wikidata Q13403447 (revision 2557348865) and the King Faisal Prize list (revision 1382965005), read in Chrome on 7 November 2026", generated_by: "Claude Code", model: "claude-opus-5-5", run: modern-w1 }
 status: { review: published, completeness: 3, generated_by: "Claude Code" }

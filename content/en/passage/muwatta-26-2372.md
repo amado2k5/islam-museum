@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2372
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-26-2372.md}
 ---
-## Summary
-Malik said of a conditionally freed slave who wounds, and has property, and his master refuses to ransom him: the wounded man takes the property of the conditionally freed slave for the blood-money of his wound. If it covers the blood-money, he takes the full blood-money and returns the conditionally freed slave to his master; if it does not cover it, he takes what it covers from the blood-money of his wound and puts the conditionally freed slave to service for the rest of the blood-money. {cite:muwatta-maruf-1997 p.377}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-26-mudabbar|the Muwatta, Book of the Conditionally Freed Slave (mudabbar)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/tadbir|conditional freedom (tadbir)]].
+## Summary
+Malik said regarding the manager: If he is injured and has wealth, and his master refuses to ransom him: the injured person takes the money of the manager as blood money for his wound; if there is compensation, he pays the blood money for his injury and the manager returns it to his master. If there is no compensation, he must pay the blood money for his injury, and the manager uses what remains of the blood money for his injury. {cite:muwatta-maruf-1997 p.377}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-26-mudabbar|Al-Muwatta, Kitab al-Mudabber]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/tadbir|tadbir]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2372. {cite:muwatta-maruf-1997 2372} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2372}

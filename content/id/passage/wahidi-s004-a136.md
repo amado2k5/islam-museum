@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a136
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a136.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:43, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Wahai kalian yang telah beriman, janganlah mendekati shalat saat kalian mabuk" — Tercantum dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai topik ini:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا لا تقربوا الصلاة وأنتم سكارى».
+{43} diwahyukan tentang beberapa sahabat Rasulullah—yang minum anggur dan salat saat mereka mabuk, sehingga mereka tidak tahu seberapa banyak mereka berdoa atau apa yang mereka katakan dalam doa mereka. Abu Bakr al-Asfahani menceritakan kepada kita, dia berkata: Abu al-Sheikh al-Hafiz memberitahu kami, dia berkata: Abu Yahya memberitahu kami: Sahl ibn Uthman memberitahu kami, dia berkata: Abu Abd al-Rahman al-Ifriqi memberitahu kami, dia berkata: Ata memberitahu kami, dari Abu Abdur Rahman berkata: Abd al-Rahman ibn Awf menyiapkan makanan dan mengundang beberapa sahabat Rasulullah—mereka makan dan minum. Ketika doa Maghrib tiba, beberapa orang maju dan memimpin doa Maghrib, dan dia mengucapkan: {Katakan, wahai kafir}, tetapi dia tidak melakukannya. Kemudian Allah mewahyukan: {Wahai kalian yang telah beriman, janganlah mendekati shalat saat kamu mabuk}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 43. Ayat [[passage/quran-4-43|4-43]].
 
-{43} نزلت في أناس من أصحاب رسول الله- كانوا يشربون الخمر ويحضرون الصلاة وهم نشاوى، فلا يدرون كم يصلون ولا ما يقولون في صلاتهم. أخبرنا أبو بكر الأصفهاني قال: أخبرنا أبو الشيخ الحافظ قال: حدثنا أبو يحيى قال: حدثنا سهل بن عثمان قال: حدثنا أبو عبد الرحمن الأفريقي قال: حدثنا عطاء، عن أبي عبد الرحمن قال: صنع عبد الرحمن بن عوف طعاما ودعا أناسا من أصحاب رسول الله- فطعموا وشربوا، وحضرت صلاة المغرب فتقدم بعض القوم فصلى بهم المغرب، فقرأ: {قل يا أيها الكافرون} فلم يقمها، فأنزل الله: {يا أيها الذين آمنوا لا تقربوا الصلاة وأنتم سكارى حتى تعلموا ما تقولون}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-43|Al-Qur'an 4-43]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 4:43. {cite:asbab-nuzul-wahidi-shamela-11314 4:43} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:43}

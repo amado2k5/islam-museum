@@ -2,10 +2,15 @@
 id: passage/muwatta-1-304
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-304.md}
 ---
-## Summary
-A report that Malik transmits from Dawud ibn al-Husayn, who heard al-A'raj say, in the chapter on night prayer in Ramadan: people were only ever found calling down curses on the unbelievers in the qunut of Ramadan, and the reader would recite the surah of al-Baqara in eight rak'as, and when he recited it in twelve rak'as people thought he had lightened it. The editor notes that Abu Mus'ab and Abd al-Razzaq transmitted it from Malik. {cite:muwatta-maruf-1997 p.172}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abd-al-rahman-ibn-hormoz-al-araj|Abd al-Rahman ibn Hormuz al-A'raj]] and [[person/dawud-ibn-al-husayn|Dawud ibn al-Husayn]]. Built on in the chapters on [[practice/salah|prayer]] and [[practice/sawm-ramadan|fasting Ramadan]].
+## Summary
+A report narrated by Malik from Dawud ibn al-Husayn that he heard al-A'raj say, in the chapter on what was narrated about standing in Ramadan: People only met while they were calling upon the disbelievers in the Ramadan Qunoot. The reciter would recite Surah Al-Baqarah in eight rak'ahs, and when he performed it in twelve rak'ahs, people would see that it had been lightened. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Abd al-Razzaq. {cite:muwatta-maruf-1997 p.172}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abd-al-rahman-ibn-hormoz-al-araj|Abdulrahman bin Hormoz Al-Araj]]، و [[person/dawud-ibn-al-husayn|dawud ibn al husayn]]. And it is built on it in doors [[practice/salah|Prayer]]، و [[practice/sawm-ramadan|Fasting Ramadan]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,304. {cite:muwatta-maruf-1997 1.304} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.304}

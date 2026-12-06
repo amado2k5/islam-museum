@@ -2,17 +2,17 @@
 id: passage/wahidi-s033-a059
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s033-a059.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Ahzab 33:59 in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "O Prophet, tell your wives and your daughters and the women of the believers to draw down over themselves from their cloaks" — It is mentioned in "Reasons for the Revelation of the Qur'an" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «يا أيها النبي قل لأزواجك وبناتك ونساء المؤمنين يدنين عليهن من جلابيبهن».
+Sa'id ibn Muhammad al-Mu'adhdin told us: Abu Ali al-Faqih told us: Ahmad ibn al-Husayn ibn al-Junayd told us: Ziyad ibn Ayyub told us: Hishim told us from Husayn, from Abu Malik, who said: The women of the believers used to go out at night to relieve their needs, and the hypocrites would harass and harm them, so this verse was revealed. Al-Suddi said: Medina had narrow houses, and women would go out at night to relieve themselves, and some of the immoral people of Medina would go out. When they saw a woman wearing a mask, they would say: This is free, so leave her. When they saw a woman without a mask, they said: This is a slave, so they would seek her. So Allah Almighty revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Ahzab, verse 59. The verse [[passage/quran-33-59|33-59]].
 
-أخبرنا سعيد بن محمد المؤذن قال: أخبرنا أبو علي الفقيه قال: أخبرنا أحمد بن الحسين بن الجنيد قال: أخبرنا زياد بن أيوب قال: أخبرنا هشيم عن حصين، عن أبي مالك قال: كانت نساء المؤمنين يخرجن بالليل إلى حاجاتهن، وكان المنافقون يتعرضون لهن ويؤذونهن، فنزلت هذه الآية. وقال السدي: كانت المدينة ضيقة المنازل، وكان النساء إذا كان الليل خرجن، يقضين الحاجة وكان فساق من فساق المدينة يخرجون، فإذا رأوا المرأة عليها قناع قالوا: هذه حرة فتركوها، وإذا رأوا المرأة بغير قناع قالوا: هذه أمة، فكانوا يراودونها، فأنزل الله تعالى هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-33-59|Qur'an 33-59]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 33:59. {cite:asbab-nuzul-wahidi-shamela-11314 33:59} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 33:59}

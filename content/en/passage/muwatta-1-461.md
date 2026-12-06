@@ -2,10 +2,15 @@
 id: passage/muwatta-1-461
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-461.md}
 ---
-## Summary
-A report that Malik transmits from Nafi' from Abdullah ibn Umar, in the chapter on practice in the congregational prayer: the Prophet came to the mosque of Quba riding and on foot. The editor notes Ibn Abd al-Barr's view that Yahya, al-Qa'nabi, al-Tiba' and Ibn Wahb and Ibn Nafi' transmitted it from Malik from Nafi', while most Muwatta transmitters gave it from Malik from Abdullah ibn Dinar, and the hadith is sound for Malik through both (al-Tamhid). He cites Ahmad and al-Jawhari from Nafi', and Muslim, al-Nasa'i, Ibn Hibban and Ahmad from Abdullah ibn Dinar. {cite:muwatta-maruf-1997 p.236} {cite:muwatta-maruf-1997 p.237}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi', client of Ibn Umar]], [[person/abdallah-ibn-dinar|Abdallah ibn Dinar]], [[place/quba|Quba]] and [[building/masjid-quba|the Quba Mosque]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Nafi' from Abdullah ibn Umar, in the chapter on the work in the prayer mosque: The Prophet used to come to the Quba Mosque riding and walking. The researcher reports from Ibn Abd al-Barr that Yahya, al-Qa'nabi, al-Tabba', Ibn Wahb, and Ibn Nafi' narrated it from Malik from Nafi', and that most narrators of the Muwatta' narrated from Malik from Abdullah ibn Dinar. The hadith is authentic for Malik from all of them from Ibn Umar (Al-Tamhid 13/261), and he also narrates Nafi' with Ahmad (2/65), al-Jawhari, and narrated by Abdullah ibn Dinar from Muslim (4/127), al-Nasa'i (2/37), Ibn Hibban, and Ahmad. {cite:muwatta-maruf-1997 p.236} {cite:muwatta-maruf-1997 p.237}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[place/quba|Domes]]، و [[building/masjid-quba|Quba Mosque]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,461. {cite:muwatta-maruf-1997 1.461} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.461}

@@ -37,6 +37,8 @@ relations:
   - { type: born_in, target: place/cairo, sources: [source/wikipedia-naguib-mahfouz-en, source/nobelprize-naguib-mahfouz-facts] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-naguib-mahfouz-en, source/nobelprize-naguib-mahfouz-facts] }
   - { type: died_in, target: place/cairo, sources: [source/wikipedia-naguib-mahfouz-en, source/nobelprize-naguib-mahfouz-facts, source/wikidata-naguib-mahfouz] }
+  - { type: authored, target: work/al-thulathiyya, note: "author of the work The Cairo Trilogy; the work record's authors field names this record", sources: [source/wikidata] }
+  - { type: authored, target: work/awlad-haratina, note: "author of the work Children of Gebelawi; the work record's authors field names this record", sources: [source/wikidata] }
 faith:
   - value: unknown
     basis: unknown

@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2518
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2518.md}
 ---
-## Summary
-Malik said: the practice among us is that for a head wound on a slave, a twentieth of its price; for its munqila, a tenth and a half-tenth of its price; for its ma'mumah and jaifah, a third of its price each. For any other kind of wound a slave may receive besides these four, the amount by which his price fell is judged after he recovers and is healed: how much is between his value after the wound and his sound value before it, and then the wounder pays the difference between the two values. {cite:muwatta-maruf-1997 p.433}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Malik said: The matter for us is that in the slave's muwaddah, half a tenth of its price, in his muqallah it is one-tenth and a half of his price, and in his mawma'mah and ja'ifat in each one, one-third of his price. Regarding other than these four qualities that afflict the servant, what is reduced in its value, it is considered after the servant recovers and recovers, how much is the difference between the wound and its value valid before it, then the one who was injured is fined what is between the two costs. {cite:muwatta-maruf-1997 p.433} {cite:muwatta-maruf-1997 p.434}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2518. {cite:muwatta-maruf-1997 2518} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2518}

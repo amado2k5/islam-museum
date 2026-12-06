@@ -2,10 +2,15 @@
 id: passage/muwatta-2-593
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-2-593.md}
 ---
-## موجز
-مالک، عبداللہ بن ابی بکر سے روایت کرتے ہیں کہ اسماء بنت عمیس، ابو بکر صدیق کی بیوی، نے ابو بکر کو ان کی وفات کے بعد غسل دیا، پھر نکلیں اور ان مہاجرین سے پوچھا جو وہاں موجود تھے: میں روزے سے ہوں اور آج کا دن سخت سردی کا ہے، کیا مجھ پر غسل ہے؟ انہوں نے کہا: نہیں۔ محقق ذکر کرتے ہیں کہ «امرأة أبي بكر الصديق» کا جملہ نسخہ م سے ساقط ہے، اور اسے مالک سے ابو مصعب، سوید، عبدالرزاق (6123) اور محمد بن الحسن الشیبانی (304) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.306}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، کتاب الجنائز]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abu-bakr|ابو بکر صدیق]]، و[[person/asma-bint-umays|اسماء بنت عمیس]]، و[[person/abdallah-ibn-abi-bakr-hazm|عبداللہ بن ابی بکر بن حزم]]، و[[event/death-of-abu-bakr|وفاتِ ابو بکر صدیق]]۔ ویُبنی علیه فی ابواب [[practice/ghusl-al-mayyit|غسل الميت]]، و[[practice/ghusl|الغسل]]۔
+## خلاصہ
+مالک عبداللہ ابن ابی بکر سے روایت کرتے ہیں کہ ابو بکر الصدیق کی بیوی اسماء بنت امیس نے ابو بکر کو اس کی وفات کے بعد دھویا، پھر باہر گئی اور وہاں موجود ہجرت کرنے والوں سے پوچھا: میں روزہ رکھ رہی ہوں اور آج بہت سرد دن ہے، تو کیا مجھے نہانا ضروری ہے؟ انہوں نے کہا: نہیں۔ تصدیق کنندہ میں ذکر ہے کہ "ابو بکر الصدیق کی بیوی" کا فقرہ نقل M سے حذف کیا گیا تھا، اور اس نے یہ نقل ملک ابو مسعب، سوید، عبد الرزاق (6123)، اور محمد بن الحسن الشیبانی (304) سے بیان کی ہے۔ {cite:muwatta-maruf-1997 p.306}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-02-janaza|المواطہ، کتاب جنازے]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abu-bakr|ابو بکر الصدیق]]، و [[person/asma-bint-umays|اسما بنت اومس]]، و [[person/abdallah-ibn-abi-bakr-hazm|عبداللہ بن ابی بکر بن حازم]]، و [[event/death-of-abu-bakr|ابو بکر الصدیق کی موت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ghusl-al-mayyit|ghusl al mayyit]]، و [[practice/ghusl|ghusl]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 593 میں موجود ہے۔ {cite:muwatta-maruf-1997 593} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 593}

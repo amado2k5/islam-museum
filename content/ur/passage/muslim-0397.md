@@ -2,10 +2,15 @@
 id: passage/muslim-0397
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-0397.md}
 ---
-## موجز
-صحیح مسلم کے کتاب الصلاۃ میں باب الطمأنينة في الصلاة کی ابو ہریرہ کی روایت — بد نماز شخص کی مشہور حدیث: نماز میں اطمینان کو ایک ایک رکن کے ساتھ سکھانا۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+صحیح مسلم میں کتاب نماز میں سکون کے باب میں ابو ہریرہ کی روایت — جو شخص اپنی نماز میں غلط کرتا ہے اس کی مشہور حدیث: سکون کی تعلیم ستون بہ ستون۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+اسلامی مواد انسائیکلوپیڈیا کارڈ میں اس حدیث کو 'شریعت کی درجہ بندی' کے تحت ذکر کیا گیا ہے: فقہ، نماز، نماز کی تفصیل۔ کارڈ میں اس کی تصدیق کا ذکر ہے: متفقہ۔ یہ اسے یوں بیان کرتا ہے: ایک صحیح حدیث۔ {cite:islamenc 101/8218}

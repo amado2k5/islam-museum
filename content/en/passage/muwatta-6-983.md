@@ -2,10 +2,15 @@
 id: passage/muwatta-6-983
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-983.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said that he heard Said ibn al-Musayyab say: whoever makes the lesser pilgrimage in Shawwal, Dhu al-Qadda or Dhu al-Hijja, then stays in Mecca until the pilgrimage reaches him, is an enjoyer if he makes the pilgrimage, and owes what is feasible of an offering; if he cannot find one, fasting three days in the pilgrimage and seven when he returns. The editor notes that Abu Musab (1110) transmitted it from Malik. {cite:muwatta-maruf-1997 p.463}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/umrah|the lesser pilgrimage (umrah)]] and [[practice/hady|the offering (hady)]].
+## Summary
+Malik narrates it from Yahya ibn Sa'id that he heard Sa'id ibn al-Musayyib say: Whoever performs Umrah in Shawwal, Dhu al-Qi'dah, or Dhu al-Hijjah, and then stays in Mecca until Hajj reaches him, he is considered a Mu'tamattu' if he performs Hajj, and he is obligated to do whatever he can from the sacrificial animals. Whoever cannot find it, he must fast three days during Hajj and seven days if he returns. The verifier mentions that he narrated it from Malik Abu Mus'ab (1110). {cite:muwatta-maruf-1997 p.463}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/umrah|umrah]]، و [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 983. {cite:muwatta-maruf-1997 983} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 983}

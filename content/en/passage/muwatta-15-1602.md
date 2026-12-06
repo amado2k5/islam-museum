@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1602
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1602.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab that Said ibn al-Musayyab and Abu Bakr ibn Abd al-Rahman used to say of a man who makes ila against his wife that when the four months pass it counts as one divorce, and he has the right of return while she is in her waiting period. {cite:muwatta-maruf-1997 p.65}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/abu-bakr-ibn-abd-al-rahman|Abu Bakr ibn Abd al-Rahman]]. Built on in the chapters on [[concept/ila|ila]].
+## Summary
+Malik narrates from Ibn Shihab that Sa'id ibn al-Musayyib and Abu Bakr ibn Abd al-Rahman used to say about a man who would give his wife a divorce if the four months had passed, and her husband would have to return as long as she was in the waiting period. {cite:muwatta-maruf-1997 p.65}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/abu-bakr-ibn-abd-al-rahman|abu bakr ibn abd al rahman]]. And it is built on it in doors [[concept/ila|ila]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1602. {cite:muwatta-maruf-1997 1602} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1602}

@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2008
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-18-2008.md}
 ---
-## موجز
-مالک، علاء بن عبدالرحمن سے، وہ اپنے والد سے، وہ ان کے دادا سے روایت کرتے ہیں کہ عثمان بن عفان نے انہیں قراض کے طور پر مال دیا تاکہ وہ اس میں کام کریں، اس شرط پر کہ نفع دونوں کے درمیان ہوگا۔ {cite:muwatta-maruf-1997 p.222}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-18-qiraad|الموطأ، کتاب القراض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/al-ala-ibn-abd-al-rahman|علاء بن عبدالرحمن]]، و[[person/uthman-ibn-affan|عثمان بن عفان]]۔ ویُبنی علیه فی ابواب [[concept/qiradh|القراض]]۔
+## خلاصہ
+مالک نے العلاء بن عبدالرحمن سے اپنے والد سے دادا سے روایت کی کہ عثمان بن عفان نے اسے کام کرنے کے لیے قرض دیا، شرط یہ تھی کہ منافع ان کے درمیان ہو۔ {cite:muwatta-maruf-1997 p.222}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-18-qiraad|الموطا، کتاب القرد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/al-ala-ibn-abd-al-rahman|al ala ibn abd al rahman]]، و [[person/uthman-ibn-affan|عثمان بن عفان]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qiradh|qiradh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 2008 میں موجود ہے۔ {cite:muwatta-maruf-1997 2008} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2008}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-387
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-387.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab that he asked Salim ibn Abdullah whether the noon and afternoon prayers may be combined on a journey. He said yes, there is no harm, and cited the people's prayer at Arafat. In the chapter on combining two prayers at home and on a journey. The editor notes that Abu Mus'ab, Suwayd and Abd al-Razzaq transmitted it. {cite:muwatta-maruf-1997 p.208}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdullah ibn Umar ibn al-Khattab]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]] and [[practice/hajj|the pilgrimage]].
+## Summary
+Malik narrates from Ibn Shihab that he asked Salim ibn Abdullah whether he combines Dhuhr and Asr prayers while traveling, and he said: Yes, there is no harm in that. He cited the people's prayer at Arafah; this is in the chapter on combining the two prayers in both the city and travel. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Abd al-Razzaq. {cite:muwatta-maruf-1997 p.208}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]]، و [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,387. {cite:muwatta-maruf-1997 1.387} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.387}

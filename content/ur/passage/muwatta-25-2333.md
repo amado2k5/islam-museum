@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2333
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2333.md}
 ---
-## موجز
-مالک کا قول: مکاتب کا اپنے غلام کو آزاد کرنا اس کے لیے جائز نہیں سوائے اس کے آقا کی اجازت کے۔ اگر آقا اجازت دے اور پھر مکاتب آزاد ہو جائے تو اس آزاد کردہ کا ولاء مکاتب کا ہوگا۔ اور اگر مکاتب آزاد ہونے سے پہلے مر جائے تو آزاد کردہ کا ولاء مکاتب کے آقا کا ہوگا، اور اگر آزاد کردہ مکاتب کے آزاد ہونے سے پہلے مر جائے تو اس کا وارث مکاتب کا آقا ہوگا۔ {cite:muwatta-maruf-1997 p.361}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/wala|ولاء]]۔
+## خلاصہ
+مالک نے فرمایا: اگر عہدوں کے غلام کو اپنے غلام کو آزاد کرنے کی اجازت صرف مالک کی اجازت دی جائے۔ اگر مالک اجازت دے اور پھر عہدے آزاد کرے، تو اس کی وفاداری دفاتر کے ساتھ ہے۔ اگر عہدے آزاد ہونے سے پہلے مر جائیں تو آزاد شدہ کی وفاداری عہدے کے مالک کے لیے ہے؛ اگر آزاد شدہ شخص عہدے آزاد کرنے سے پہلے فوت ہو جائے تو وہ عہدے کے مالک کو وراثت میں ملے گا۔ {cite:muwatta-maruf-1997 p.361}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/wala|wala]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2333 میں موجود ہے۔ {cite:muwatta-maruf-1997 2333} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2333}

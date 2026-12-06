@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2342
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2342.md}
 ---
-## موجز
-مالک نے اس مکاتب کے بارے میں کہا جس پر اس کے آقا کے دس ہزار درہم ہوں، اور آقا موت کے وقت اس سے ایک ہزار درہم معاف کر دے: مکاتب کی قیمت لگائی جائے گی تاکہ دیکھا جائے کہ اس کی قیمت کتنی ہے؛ اگر اس کی قیمت ایک ہزار درہم ہو تو جو معاف کیا گیا وہ کتابت کا دسواں حصہ ہے، اور قیمت کے حساب سے وہ سو درہم ہے، پس وہ قیمت کے دسویں حصے کی طرح نقد بن جائے گا۔ اور اگر ایسا کیا جائے تو میت کے تہائی مال میں صرف مکاتب کی قیمت ہی شمار ہوگی، اور اگر معاف کیا گیا کتابت کا آدھا ہو تو قیمت کا آدھا شمار ہوگا۔ {cite:muwatta-maruf-1997 p.366}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]، و[[concept/wasiyya|وصیت]]۔
+## خلاصہ
+مالک نے اپنی کتاب 'اپنے مالک کے لیے عہد' میں کہا کہ وہ دس ہزار درہم کا مقروض ہے، اور اپنی موت پر اس کے حساب میں ہزار درہم رکھتا ہے: وہ کھڑا ہوتا ہے اور دیکھتا ہے کہ اس کی مالیت کتنی ہے؛ اگر اس کی قیمت ایک ہزار درہم ہے تو رقم تحریر کا دسواں حصہ ہے، جو کہ ایک سو درہم کی قیمت ہے، اس لیے یہ نقد قیمت کا دسواں حصہ بن جاتا ہے۔ اگر وہ ایسا کرتا تو وہ مرحوم کی دولت کا ایک تہائی حصہ صرف نوٹ بکس کی قیمت کے حساب سے شمار کرتا، چاہے موضوع آدھی قیمت کے مطابق تحریر کا آدھا ہی کیوں نہ ہو۔ {cite:muwatta-maruf-1997 p.366}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]]، و [[concept/wasiyya|wasiyya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2342 میں موجود ہے۔ {cite:muwatta-maruf-1997 2342} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2342}

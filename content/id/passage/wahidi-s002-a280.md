@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a280
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a280.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:280, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Meskipun dia dalam kesulitan" — itu muncul dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi dari tempat ini:
 
-The verse, in al-Wahidi's heading: «وإن كان ذو عسرة».
+Al-Kalbi berkata: Banu Amr ibn Umair berkata kepada Banu al-Mughira: Bawa ibu kota kami, tapi kami serahkan riba padamu. Banu al-Mughira berkata: Hari ini kami adalah orang yang menderita, jadi tunda kami sampai buahnya matang. Tetapi mereka menolak menunda, maka Allah berfirman: {Dan jika dia sedang dalam kesulitan} (ayat itu).
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 280. Ayat [[passage/quran-2-280|2-280]].
 
-قال الكلبي: قالت بنو عمرو بن عمير لبني المغيرة: هاتوا رؤوس أموالنا ولكن الربا ندعه لكم، فقالت بنو المغيرة: نحن اليوم أهل عسرة فأخرونا إلى أن تدرك الثمرة، فأبوا أن يؤخروهم فأنزل الله: {وإن كان ذو عسرة} الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-280|Al-Qur'an 2-280]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:280. {cite:asbab-nuzul-wahidi-shamela-11314 2:280} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:280}

@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1975
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1975.md}
 ---
-## موجز
-مالک نے کہا: ہمارے ہاں معمول یہ ہے کہ غذائی اجناس وغیرہ میں شرکت، تولیہ اور اقالہ میں کوئی حرج نہیں، خواہ اس پر قبضہ ہوا ہو یا نہ ہوا ہو، جب یہ نقد ہو اور اس میں نہ نفع ہو، نہ نقصان، نہ تاخیر۔ اور اگر ان میں سے کسی ایک کی طرف سے نفع، نقصان یا تاخیر داخل ہو جائے تو وہ ایک بیع بن جاتی ہے، جسے وہ حلال کرتی ہے جو بیع کو حلال کرتا ہے، اور وہ حرام کرتی ہے جو بیع کو حرام کرتا ہے، اور وہ شرکت، تولیہ یا اقالہ نہیں رہتی۔ {cite:muwatta-maruf-1997 p.208}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/iqala|الاقالہ]]، و[[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارا حکم یہ ہے کہ کھانے اور دیگر معاملات میں شرک، منتقلی یا استعفیٰ میں کوئی حرج نہیں، چاہے وہ لیا جائے یا نہ لیا جائے، بشرطیکہ وہ نقد میں ہو، اور کوئی منافع، سودے بازی یا تاخیر نہ ہو۔ اگر اس میں منافع، نقصان یا تاخیر شامل ہو تو یہ فروخت ہے، جو فروخت کی اجازت کے مطابق جائز ہے اور جس چیز نے فروخت کو منع کیا ہے، وہ ممنوع ہے۔ یہ شرک، تولیہ یا منتقلی نہیں ہے۔ {cite:muwatta-maruf-1997 p.208}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/iqala|iqala]]، و [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1975 میں موجود ہے۔ {cite:muwatta-maruf-1997 1975} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1975}

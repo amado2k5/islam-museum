@@ -2,10 +2,15 @@
 id: passage/muwatta-6-914
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-914.md}
 ---
-## موجز
-احرام باندھنے والے کے چہرہ ڈھانپنے کے باب میں پہلی حدیث۔ مالک یحییٰ بن سعید سے، وہ قاسم بن محمد سے روایت کرتے ہیں کہ انہوں نے کہا: مجھے فرافصہ بن عمیر الحنفی نے خبر دی کہ انہوں نے عثمان بن عفان کو عرج میں دیکھا کہ وہ احرام کی حالت میں اپنا چہرہ ڈھانپے ہوئے تھے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1047) اور سوید (494) نے روایت کیا، اور بیہقی (5/54) نے قعنبی سے، انہوں نے سلیمان بن بلال سے، انہوں نے یحییٰ بن سعید سے روایت کیا۔ {cite:muwatta-maruf-1997 p.440}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/uthman-ibn-affan|عثمان بن عفان]]، و[[person/al-furafisa-ibn-umayr|فرافصہ بن عمیر]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[place/al-arj|العرج]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]۔
+## خلاصہ
+محرم کے چہرے کو ڈھانپنے والے باب کی پہلی حدیث ہے۔ مالک نے یہ حدیث یحییٰ ابن سعید سے القاسم بن محمد سے بیان کی ہے، جنہوں نے فرمایا: الفراشہ بن عمیر الحنفی نے مجھے بتایا کہ انہوں نے عثمان بن عفان کو احرام میں لنگڑاتے ہوئے چہرہ ڈھانپتے ہوئے دیکھا۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت ملک ابو مصعب (1047) اور سوید (494) سے کی ہے، اور یہ کہ البیحقی (5/54) نے یہ حدیث القانابی سے سلیمان بن بلال سے یحییٰ بن سعید سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.440}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/uthman-ibn-affan|عثمان بن عفان]]، و [[person/al-furafisa-ibn-umayr|al furafisa ibn umayr]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[place/al-arj|لنگڑانا]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 914 میں موجود ہے۔ {cite:muwatta-maruf-1997 914} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 914}

@@ -25,6 +25,7 @@ regions: [africa, south-asia, americas-oceania]
 wings: [people, living]
 relations:
   - { type: lived_in, target: place/lucknow, confidence: low, note: "Associated with Lucknow per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
+  - { type: authored, target: work/what-is-a-madrasa, note: "author of the work What Is a Madrasa?; the work record's authors field names this record", sources: [source/openlibrary-what-is-a-madrasa-2015, source/archive-org-what-is-a-madrasa-moosa-2015] }
 faith:
   - value: unknown
     basis: unknown

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-081
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-081.md}
 ---
-## موجز
-نافع سے مالک کا روایت کردہ اثر، باب ما جاء فی المسح علی الخفین میں: عبداللہ بن عمر بازار میں پیشاب کر کے وضو کرنے لگے، اپنا چہرہ اور ہاتھ دھوئے اور سر کا مسح کیا، پھر جب وہ مسجد میں داخل ہوئے تو انہیں ایک جنازے کی نماز کے لیے بلایا گیا، تو انہوں نے اپنے موزوں پر مسح کیا اور اس پر نماز پڑھی۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور محمد بن الحسن نے روایت کیا۔ {cite:muwatta-maruf-1997 p.78}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+مالک کی روایت جو نفعی سے بیان کی گئی ہے، چمڑے کے موزے صاف کرنے کے باب میں: عبداللہ ابن عمر نے بازار میں فوری طور پر وضو کیا، چہرہ اور ہاتھ دھوئے، سر صاف کیا، پھر مسجد میں داخل ہوتے ہی جنازے میں مدعو کیا گیا، اپنے چمڑے کے موزے صاف کیے اور پھر ان پر نماز پڑھی۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ واقعہ مالک، ابو مشعب، سوید، اور محمد ابن الحسن سے روایت کی۔ {cite:muwatta-maruf-1997 p.78}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.81 ہے۔ {cite:muwatta-maruf-1997 1.81} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.81}

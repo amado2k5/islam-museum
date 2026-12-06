@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a092
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s004-a092.md}
 ---
 
-## Summary
-an-Nisa 4:92 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve bir müminin içindir" — Al-Suyuti'nin bu yer hakkında yazdığı "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «وما كان لمؤمن».
+İkrime'den rivayet edilen müminin için ne oldu? İkrime'den rivayet edilen Al-Haris bin Yezid, Banu Emir bin Lu'ayy'den Eyyş bin Ebi Rabiye'yi Ebu Cehl ile işkence ederdi. Sonra El-Haris Peygamber'e göçmen olarak çıktı ve Ayyiş onu Harrah'ta karşıladı, onu kâfir sanıp kılıçla vurdu. Sonra Peygamber'e geldi, ona haber verdi ve vahiy edildi. Bir müminin bir müminini öldürmesi ayetin hatası dışında bir şey değildir. Mücahid, El-Suddi ve İbn İshaq, Ebu Ya'li, El-Haris bin Abi Usama ve Ebu Müslim El-Kaci'den benzer rivayetler vermiştir; İbn Ebi Hatim ise Seyid bin Cübeyr aracılığıyla İbn Abbas'tan benzer rivayet edilmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An-Nisa suresi, 92. ayet. Ayet [[passage/quran-4-92|4-92]].
 
-وما كان لمؤمن الآية أخرج ابن جرير عن عكرمة قال كان الحرث بن يزيد من بني عامر بن لؤي يعذب عياش بن أبي ربيعة مع أبي جهل ثم خرج الحرث مهاجرا إلى النبي فلقيه عياش بالحرة فعلاه بالسيف وهو يحسب انه كافر ثم جاء إلى النبي فأخبره فنزلت وما كان لمؤمن أن يقتل مؤمنا إلا خطأ الآية وأخرج نحوه عن مجاهد والسدي وأخرج ابن إسحق وأبو يعلي والحرث بن أبي أسامة وأبو مسلم الكجي عن القاسم بن محمد نحوه وأخرج ابن أبي حاتم من طريق سعيد بن جبير عن ابن عباس نحوه
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-4-92|Kur'an 4-92]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 4:92'de geçer. {cite:lubab-nuqul-shamela-2247 4:92} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 4:92}

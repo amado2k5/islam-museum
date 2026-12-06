@@ -2,10 +2,15 @@
 id: passage/muslim-1864
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-1864.md}
 ---
-## Summary
-A report of Aisha in Sahih Muslim: a question about migration after the conquest of Mecca, answered that it has ended, and that jihad and intention remain. It is the text on the change the conquest brought to the relation between Mecca and Medina. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[event/conquest-of-mecca|the conquest of Mecca (the Great Conquest)]] and [[event/hijra|the Prophetic emigration]].
+## Summary
+Narration of Aisha in Sahih Muslim; the question of migration after the conquest of Mecca and the answer to its cessation and the continuation of jihad and intention — the text of the transformation that the conquest brought to the relationship between Mecca and Medina. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[event/conquest-of-mecca|The Conquest of Mecca (The Great Conquest)]]، و [[event/hijra|The Prophetic Migration]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in his records 1864. {cite:sahih-muslim 1864} The museum record classifies it as modern or relic. {cite:sahih-muslim 1864} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 1864}

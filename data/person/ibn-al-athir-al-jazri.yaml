@@ -39,6 +39,7 @@ relations:
   - { type: authored, target: work/al-lubab-fil-ansab, sources: [source/kashf-zunun-furqan] }
   - { type: sibling_of, target: person/ibn-al-athir-izz-al-din, sources: [source/mawsuat-a3lam-ulama-adaba] }
   - { type: sibling_of, target: person/ibn-al-athir-diya-al-din, sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: authored, target: work/al-nihaya-ibn-al-athir, note: "author of the work al-Nihaya fi Gharib al-Hadith wa-l-Athar; the work record's authors field names this record", sources: [source/dia-en-nihaye, source/arabica-gharib-al-hadith] }
 external_ids:
   wikidata: Q334854
   viaf: "54439868"

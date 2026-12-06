@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1944
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1944.md}
 ---
-## موجز
-مالک نے کہا: مادہ جانور بیچنا اور اس کے پیٹ کا حمل مستثنیٰ کرنا جائز نہیں۔ اور وہ یہ کہ آدمی دوسرے سے کہے: میری دودھ والی بکری کی قیمت تین دینار ہے، وہ تمہیں دو دینار میں ملے گی، اور اس کے پیٹ کا بچہ میرا ہوگا۔ یہ مکروہ ہے، کیونکہ یہ غرر اور خطرہ ہے۔ {cite:muwatta-maruf-1997 p.195}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/gharar|الغرر]]۔
+## خلاصہ
+مالک نے فرمایا: عورتوں کو بیچنا یا ان کے پیٹ میں موجود چیز کو خارج کرنا مناسب نہیں، کیونکہ مرد مرد سے کہہ سکتا ہے: میری وافر بھیڑوں کی قیمت تین دینار ہے، تو یہ تمہاری ہے دو دینار میں، اور میرے پاس اس کے پیٹ میں جو ہے وہ ہے۔ یہ ناپسند ہے کیونکہ یہ غیر یقینی اور خطرہ ہے۔ {cite:muwatta-maruf-1997 p.195}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/gharar|gharar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1944 میں موجود ہے۔ {cite:muwatta-maruf-1997 1944} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1944}

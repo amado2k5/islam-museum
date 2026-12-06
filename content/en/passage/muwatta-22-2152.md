@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2152
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2152.md}
 ---
-## Summary
-Malik transmits from Abd al-Rahman ibn Muhammad ibn Abdallah ibn Abd al-Qari, from his father, that a man came to Umar ibn al-Khattab from the side of Abu Musa al-Ashari. Umar asked him about the people, and he informed him. Then Umar said: was there any strange news among you? He said yes: a man who disbelieved after his Islam. Umar asked: what did you do with him? He said: we brought him close and struck his neck. Umar said: would you not have imprisoned him for three days, fed him one loaf each day, and asked him to repent, perhaps he would repent and return to God's command? Then Umar said: O God, I was not present, I did not order it, I was not pleased when it reached me. {cite:muwatta-maruf-1997 p.280}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abd-al-rahman-ibn-muhammad-ibn-abdallah-ibn-abd-al-qari|Abd al-Rahman ibn Muhammad ibn Abdallah ibn Abd al-Qari]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/abu-musa-al-ashari|Abu Musa al-Ashari]]. Built on in the chapters on [[concept/riddah|apostasy (riddah)]].
+## Summary
+Malik narrates from Abdur Rahman ibn Muhammad ibn Abdullah ibn Abd al-Qari from his father that he said: A man from Abu Musa al-Ash'ari came to Umar ibn al-Khattab before Abu Musa al-Ash'ari and asked him about the people, and he informed him. Then Umar said to him: Was there any news of Maghribah among you? He said: Yes, a man who disbelieved after embracing Islam. He said: What did you do with him? He said: We brought him close and struck his neck. Umar said: Did you not imprison him for three days, feed him daily with loaf of bread, and keep him steadfast so that he might repent and return to Allah's command? Then Umar said: O Allah, I did not attend, nor command, nor did I accept when I heard it. {cite:muwatta-maruf-1997 p.280} {cite:muwatta-maruf-1997 p.281}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abd-al-rahman-ibn-muhammad-ibn-abdallah-ibn-abd-al-qari|abd al rahman ibn muhammad ibn abdallah ibn abd al qari]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]]. And it is built on it in doors [[concept/riddah|riddah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2152. {cite:muwatta-maruf-1997 2152} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2152}

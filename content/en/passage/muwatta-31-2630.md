@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2630
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2630.md}
 ---
-## Summary
-Malik transmits from his uncle Abu Suhayl ibn Malik, from his father, from Kab al-Ahbar, that he said: if you want to know what a servant has with his Lord, look at the good praise that follows him. {cite:muwatta-maruf-1997 p.489}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-suhayl-ibn-malik|Abu Suhayl ibn Malik]], [[person/kab-al-ahbar|Kab al-Ahbar]]. Built on in the chapters on [[concept/husn-al-khuluq|good character (husn al-khuluq)]].
+## Summary
+Malik narrates from his uncle Abu Suhail ibn Malik from his father from Ka'b al-Ahbar that he said: If you wish to know what the servant has with his Lord, then see what good praise follows for him. {cite:muwatta-maruf-1997 p.489}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-suhayl-ibn-malik|abu suhayl ibn malik]]، و [[person/kab-al-ahbar|ink heel]]. And it is built on it in doors [[concept/husn-al-khuluq|husn al khuluq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2630. {cite:muwatta-maruf-1997 2630} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2630}

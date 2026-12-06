@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a064
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s003-a064.md}
 ---
 
-## Summary
-Al 'Imran 3:28 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Yüce Adam'ın "Alınmadı" sözü — bu yer hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle geçmektedir:
 
-The verse, in al-Suyuti's heading: «لا يتخذ».
+Bu ayet bağlı olarak alınmaz. İbn Cerrah, İbn Abbas'tan Said veya İkrime aracılığıyla rivayet etmiştir; Abbas şöyle demiştir: El-Hacı bin Amr, Ka'b ibn al-Ashraf, İbn Ebi Hakiq ve Qays ibn Zayd'in müttefikiydi; bu gruplar Ensar'ı dinlerinden vazgeçirmek için bir grup kurmuşlardır. Rifa'ah ibn al-Mundhir, Abdullah ibn Jubeyr ve Sa'd ibn Hathmah o askerlere şöyle dediler: 'Bu Yahudilerden uzak durun ve içlerinden sakının ki sizi dininizden uzaklaştırsınlar.' Ama reddettiler, Allah onlara şöyle buyurdu: 'İnananlar O'nun sözünü takip etmezler: Allah her şeyin üstündedir.' [29]
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], İmran Suresi, 28. ayet. Ayet [[passage/quran-3-28|3-28]].
 
-لا يتخذ الآية أخرج ابن جرير من طريق سعيد أو عكرمة عن ابن عباس قال كان الحجاج بن عمرو حليف كعب بن الأشرف وابن أبي الحقيق وقيس بن زيد قد بطنوا بنفر من الأنصار ليفتنوهم عن دينهم فقال رفاعة بن المنذر وعبد الله بن جبير وسعد بن حثمة لأولئك النفر اجتنبوا هؤلاء النفر من يهود واحذروا مباطنتهم لا يفتنوكم عن دينكم فأبوا فأنزل الله فيهم لا يتخذ المؤمنون إلى قوله والله على كل شئ قدير [29]
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-3-28|Kur'an 3-28]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtlar 3:28'de geçer. {cite:lubab-nuqul-shamela-2247 3:28} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 3:28}

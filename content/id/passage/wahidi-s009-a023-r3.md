@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a023-r3
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s009-a023-r3.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Bara'a (at-Tawba) 9:38, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Wahai kamu yang telah beriman, apa salahmu jika dikatakan kepada kamu untuk berpaling?" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا ما لكم إذا قيل لكم انفروا».
+. Wahyukan itu mendesak Pertempuran Tabuk, karena ketika Rasul Allah kembali dari Ta'if dan Pertempuran Hunayn, ia memerintahkan jihad untuk menyerang Romawi, di masa kesulitan, kekeringan, dan panas yang parah, ketika pohon palem layu dan buahnya matang. Invasi Romawi sangat berat bagi rakyat, dan mereka menyukai tempat berlindung, tinggal di tempat tinggal dan kekayaan, sehingga sulit bagi mereka untuk keluar berperang. Ketika Allah menyadari beratnya rakyat, Ia mengungkapkan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Bara'ah, ayat 38. Ayat [[passage/quran-9-38|9-38]].
 
-. نزلت في الحث على غزوة تبوك، وذلك أن رسول الله- لما رجع من الطائف وغزوة حنين أمر بالجهاد لغزو الروم، وذلك في زمان عسرة من الناس وجدب من البلاد وشدة من الحر، حين أخرفت النخل وطابت الثمار، فعظم على الناس غزوة الروم وأحبوا الظلال والمقام في المساكن والمال، وشق عليهم الخروج إلى القتال، فلما علم الله تثاقل الناس أنزل هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-9-38|Al-Qur'an 9-38]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 9:38. {cite:asbab-nuzul-wahidi-shamela-11314 9:38} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 9:38}

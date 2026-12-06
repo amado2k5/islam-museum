@@ -84,11 +84,13 @@ describe("check-packet", () => {
     expect(r.errors).toEqual([]);
     expect(r.warnings.some((w) => /no provenance block/.test(w))).toBe(true);
   });
-  it("fails when a language of new prose is missing", () => {
+  it("accepts Arabic-first prose and reports missing translations as debt", () => {
     const id = "place/zz-test-town";
-    const f = { [`data/${id}.yaml`]: dataYaml(id), [`content/ar/${id}.md`]: prose(id, "ar", "نص"), [`content/en/${id}.md`]: `---\nid: ${id}\nlang: en\n---\nText\n` };
+    const f = { [`data/${id}.yaml`]: dataYaml(id), [`content/ar/${id}.md`]: prose(id, "ar", "نص") };
     const r = checkPacket(packet(f, MANIFEST([id])));
-    expect(has(r, /no ur file/)).toBe(true);
+    expect(r.errors).toEqual([]);
+    expect(r.warnings.filter((w) => /translation debt/.test(w))).toHaveLength(6);
+    expect(r.warnings.some((w) => /no ur file/.test(w))).toBe(true);
   });
   it("fails on an unresolved link and an unresolved citation", () => {
     const r = checkPacket(good(" [[person/zz-nobody-here]] {cite:zz-no-such-source}"));

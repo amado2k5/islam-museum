@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a033
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a033.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:33, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan untuk setiap orang Kami telah menetapkan seorang penjaga" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «ولكل جعلنا موالي».
+Abu Abdullah Muhammad ibn Abdullah al-Farsi berkata kepada kita: Muhammad ibn Abdullah ibn Hamawayh al-Harawi berkata kepada kita: Ali ibn Muhammad al-Khuza'i berkata kepada kita: Abu al-Yaman al-Hakam ibn Nafi' berkata kepada kita: Shu'ayb ibn Abi Hamzah memberitahuku dari al-Zuhri, yang berkata: Sa'id ibn al-Musayyib berkata: Ayat ini diwahyukan: {Dan untuk setiap orang Kami telah menetapkan mawwali dari apa yang ditinggalkan orang tua dan kerabat} mengenai mereka yang mengadopsi orang selain anak-anak mereka sendiri dan mewariskan mereka. Maka Allah menyatakan tentang mereka bahwa Dia akan memberikan mereka bagian dalam wasiat, dan Allah akan mengembalikan warisan itu kepada mawali dari kerabat dan kerabat, tetapi Dia menolak memberikan warisan kepada para penuntut dari klaim dan pengangkat mereka, tetapi Dia memberikan mereka bagian dalam wasiat itu.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 33. Ayat [[passage/quran-4-33|4-33]].
 
-أخبرنا أبو عبد الله محمد بن عبد الله الفارسي قال: حدثنا محمد بن عبد الله بن حمويه الهروي قال: أخبرنا علي بن محمد الخزاعي قال: حدثنا أبو اليمان الحكم بن نافع قال: أخبرني شعيب بن أبي حمزة عن الزهري قال: قال سعيد بن المسيب: نزلت هذه الآية: {ولكل جعلنا موالي مما ترك الوالدان والأقربون} في الذين كانوا يتبنون رجالا غير أبنائهم ويورثونهم، فأنزل الله فيهم: أن يجعل لهم نصيب في الوصية ورد الله الميراث إلى الموالي من ذوي الرحم والعصبة، وأبى أن يجعل للمدعين ميراث من ادعاهم ويتبناهم، ولكن جعل لهم نصيبا في الوصية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-33|Al-Qur'an 4-33]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 4:33. {cite:asbab-nuzul-wahidi-shamela-11314 4:33} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:33}

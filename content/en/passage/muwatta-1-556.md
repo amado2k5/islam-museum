@@ -2,10 +2,15 @@
 id: passage/muwatta-1-556
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-556.md}
 ---
-## Summary
-A saying transmitted by Yahya: Malik was asked about a woman who recited a prostration while a man was with her and listening, whether he must prostrate with her. Malik said he need not. The prostration is due only to the people who are with the man and follow him as their imam: he recites a prostration and they prostrate with him. Whoever merely hears a prostration from a person reciting it, who is not his imam, need not prostrate that prostration. The editor notes that Abu Mus'ab and Suwayd transmitted it, with slight differences in wording between copies. {cite:muwatta-maruf-1997 p.285}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/sujud-al-tilawa|the prostration of recitation]].
+## Summary
+Yahya says: Malik was asked about a woman who recited a prostration and a man with her listening; should he prostrate with her? Malik said: That is not obligatory; prostration is only obligatory for those who are with the man to perform it, so he recites a prostration and prostrates with him. Whoever hears a prostration from a person recites it and has no imam is required to prostrate to it. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and he notes slight differences between the abrogations in wording. {cite:muwatta-maruf-1997 p.285}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/sujud-al-tilawa|sujud al tilawa]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,556. {cite:muwatta-maruf-1997 1.556} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.556}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1158
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1158.md}
 ---
-## موجز
-مالک کہتے ہیں کہ غلام اگر عرفات کے موقف میں آزاد ہو تو یہ اس کے اسلام کے حج کے لیے کافی نہیں، الا یہ کہ اس نے ابھی احرام نہ باندھا ہو تو آزاد ہونے کے بعد احرام باندھے، پھر اس رات فجر سے پہلے عرفات میں ٹھہرے، تو اگر وہ ایسا کرے تو کافی ہے۔ اور اگر وہ فجر طلوع ہونے تک احرام نہ باندھے تو وہ اس شخص کی مانند ہے جس کا حج فوت ہو گیا، اور اس پر اسلام کا حج لازم ہے جس کی وہ قضا کرے۔ {cite:muwatta-maruf-1997 p.524}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[place/arafat|عرفات]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+مالک فرماتے ہیں کہ اگر کوئی خادم عرفات کے اسٹیشن پر آزاد ہو جائے تو اس کے لیے حج کافی نہیں، جب تک کہ وہ احرام میں داخل نہ ہو، جس صورت میں وہ آزاد ہو جاتا ہے اور اس رات طلوع آفتاب سے پہلے عرفات میں کھڑا ہو جاتا ہے۔ اگر وہ داخل ہو جائے تو یہ اس کے لیے کافی ہے۔ اگر وہ صبح تک احرام میں داخل نہ ہو تو اسے حج سے محروم سمجھا جاتا ہے اور اسے اسلام کی زیارت کرنی ہوتی ہے۔ {cite:muwatta-maruf-1997 p.524}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[place/arafat|عرفات]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1158 میں موجود ہے۔ {cite:muwatta-maruf-1997 1158} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1158}

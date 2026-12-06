@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a176
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s004-a176.md}
 ---
 
-## Summary
-an-Nisa 4:176 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Sizden fetva istiyorlar. De ki, 'Allah size Kur'an meselesiyle ilgili bir hüküm verecek'" — Bu konuda Al-Wahidi'nin 'Asbab Nuzul al-Qur'an'ında şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «يستفتونك قل الله يفتيكم في الكلالة».
+Ebu Abd Rahman ibn Ebu Hamid bize şöyle dedi: Zahir ibn Ahmed bize şöyle dedi: El-Hüseyin bin Muhammed ibn Musab bize şöyle dedi: Yahya ibn Hakim bize şöyle dedi: İbn Ebi Adi bize şöyle dedi: Hisam ibn Ebu Abdullah'tan, Ebu el-Ebu Zubeyr'den, Cabir'den şöyle dedi: Şikayet ettim ve yedi kız kardeşi olan Allah'ın Elçisi yanıma geldi, yüzüme üfledi ve ben uyandım. Dedim ki: Ey Allah'ın Elçisi, kız kardeşlerime üçte ikisini bırakıyorum. O dedi ki: "Sakla." Yarı yolda dedim, o da "Sakla," dedi, sonra ayrıldı ve beni bıraktı. Dedi ki: Sonra bana geldi ve dedi ki: "Ey Cabir, seni bu acından ölerken görmüyorum. Allah vahiy etti, bu yüzden kardeşlerinin işini üçte ikisine yaptı." Jabir derdi: Bu ayet {Senden bir fatul istiyorlar, de ki: Allah sana yoksulluğun hakkında bir hüküm verir} şeklinde indirilmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An-Nisa suresi, 176. ayet. Ayet [[passage/quran-4-176|4-176]].
 
-أخبرنا أبو عبد الرحمن بن أبي حامد قال: حدثنا زاهر بن أحمد قال: حدثنا الحسين بن محمد بن مصعب قال: حدثنا يحيى بن حكيم قال: حدثنا ابن أبي عدي، عن هشام بن أبي عبد الله، عن أبي الزبير، عن جابر قال: اشتكيت فدخل علي رسول الله- وعندي سبع أخوات، فنفخ في وجهي فأفقت، فقلت: يا رسول الله أوصي لأخواتي بالثلثين، قال: "احبس"، فقلت الشطر، قال: "احبس"، ثم خرج فتركني. قال: ثم دخل علي وقال: "يا جابر إني لا أراك تموت في وجعك هذا، إن الله قد أنزل، فبين الذي لأخواتك، جعل لأخواتك الثلثين"، وكان جابر يقول: نزلت هذه الآية في {يستفتونك قل الله يفتيكم في الكلالة}.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-4-176|Kur'an 4-176]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 4:176'da geçmektedir. {cite:asbab-nuzul-wahidi-shamela-11314 4:176} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 4:176}

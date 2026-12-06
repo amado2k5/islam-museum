@@ -43,6 +43,7 @@ occupations:
 relations:
   - { type: born_in, target: place/merv, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: authored, target: work/zij-habash-al-hasib, note: "author of the work The Zij of Habash al-Hasib; the work record's authors field names this record", sources: [source/habash-charette-bea, source/tdv-habash-fazlioglu] }
 faith:
   - value: sunni
     basis: documented

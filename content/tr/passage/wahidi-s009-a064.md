@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a064
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s009-a064.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:64 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Münafıklar, kendilerine bildiren bir surenin inkarı gerektiği konusunda uyarır" — Bu konuda El-Vahidi'nin "Kur'an'ın İnkinin Nedenleri" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Wahidi's heading: «يحذر المنافقون أن تنزل عليهم سورة تنبئهم».
+Al-Suddi dedi ki: Bazı münafıklar şöyle dedi: "Allah'a yemin ederim, keşke gelip yüz kez kırbaçlansaydım, ama bizi utandıracak hiçbir şey gelmez." Böylece Allah bu ayeti indirdi. Mücahidler dedi ki: Kendi aralarında konuşurlar ve sonra derlerdi: Belki Allah sırrımızı bize açıklamaz.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bara'ah suresi, 64. ayet. Ayet [[passage/quran-9-64|9-64]].
 
-قال السدي: قال بعض المنافقين: والله لوددت أني قدمت فجلدت مائة ولا ينزل فينا شيء يفضحنا، فأنزل الله هذه الآية. وقال مجاهد: كانوا يقولون القول بينهم ثم يقولون: عسى الله أن لا يفشي علينا سرنا.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-9-64|Kur'an 9-64]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 9:64'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 9:64} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 9:64}

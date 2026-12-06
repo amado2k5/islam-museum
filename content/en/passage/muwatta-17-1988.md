@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1988
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1988.md}
 ---
-## Summary
-Malik says there is no harm in the lender receiving something better than what he lent, whether gold, silver, food or animals, if that was not by stipulation or custom. If it was by stipulation, promise or custom, that is disliked and there is no good in it. The Messenger repaid a choice four-year-old camel in place of a young camel he had borrowed, and Abdullah ibn Umar borrowed dirhams and repaid better ones. If it was with the borrower's full consent, and was not by stipulation, promise or custom, it is lawful and not harmful. {cite:muwatta-maruf-1997 p.214}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/salaf|advance purchase (salaf)]] and [[concept/riba|riba]].
+## Summary
+Malik said: There is no harm in receiving from the borrower something of gold, paper, food, or animals better than what was previously done, provided it is not a condition or custom. If this is on a condition, promise, or custom, then it is disliked and there is no good in it. This is because the Messenger of Allah recited a quadrilateral prayer in place of a bakr he borrowed, and Abdullah ibn Umar borrowed dirhams and settled a better amount. If this was done willingly by the borrower, and it was not on a condition, promise, or custom, then that is lawful and permissible. {cite:muwatta-maruf-1997 p.214}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/salaf|salaf]]، و [[concept/riba|riba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1988. {cite:muwatta-maruf-1997 1988} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1988}

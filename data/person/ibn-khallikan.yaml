@@ -38,6 +38,7 @@ relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with Damascus per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
   - { type: born_in, target: place/irbil, sources: [source/tdv-ibn-hallikan] }
   - { type: died_in, target: place/damascus, sources: [source/tdv-ibn-hallikan] }
+  - { type: authored, target: work/wafayat-al-ayan, note: "author of the work Wafayat al-A'yan wa-Anba' Abna' al-Zaman; the work record's authors field names this record", sources: [source/shadharat-dhahab, source/wafayat-ayan] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج5، سنين 601–700)⁩"

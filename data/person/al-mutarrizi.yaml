@@ -14,6 +14,8 @@ summary:
 wings: [people]
 born: { edtf: "1143", calendar: gregorian, precision: year, sources: [source/dia-mutarrizi] }
 died: { edtf: "1213-10-08", calendar: gregorian, precision: day, sources: [source/dia-mutarrizi] }
+relations:
+  - { type: authored, target: work/al-mughrib-fi-tartib-al-muarrab, note: "author of the work al-Mughrib fi Tartib al-Mu'rib; the work record's authors field names this record", sources: [source/dia-mutarrizi] }
 sources: [source/dia-mutarrizi, source/al-aalam, source/wafayat-ayan]
 provenance:
   layer: own-research

@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a047
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s004-a047.md}
 ---
 
-## Summary
-an-Nisa 4:47 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ey Kutsal Kitap verilenler" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" adlı eserinde bu yer hakkında:
 
-The verse, in al-Suyuti's heading: «يا أيها الذين أوتوا الكتاب».
+Ey Kutsal Kitap verilenler, ayet İbn Abbas'tan İbn İshaq tarafından rivayet edilmiştir; Abbas şöyle dedi: Allah'ın Elçisi Yahudilerin baş hahamlarına, aralarında Abdullah ibn Surya ve Ka'b ibn Asid'e konuştu ve onlara dedi ki, Ey Yahudiler, Allah'tan korkun ve teslim olun, çünkü Allah aşkına, size getirdiklerimin doğru olduğunu mutlaka bileceksiniz. Onlar da: 'Biz bunu bilmiyoruz, ey Muhammed.' dediler. Allah onlara vahyetti: Ey Kutsal Kitap'a gelenler, bizim vahyettiğimize inanın.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An-Nisa suresi, 47. ayet. Ayet [[passage/quran-4-47|4-47]].
 
-يا أيها الذين أوتوا الكتاب الآية أخرج ابن أسحق عن ابن عباس قال كلم رسول الله رؤساء أحبار اليهود منهم عبد الله بن صوريا وكعب بن أسيد فقال لهم يا معشر يهود اتقوا الله وأسلموا فو الله إنكم لتعلمون أن الذي جئتكم به الحق فقالوا ما نعرف ذلك يا محمد فأنزل الله فيهم يا أيها الذين أتوا الكتاب آمنوا بما نزلنا الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-4-47|Kur'an 4-47]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 4:47'de geçer. {cite:lubab-nuqul-shamela-2247 4:47} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 4:47}

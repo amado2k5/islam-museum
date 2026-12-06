@@ -2,10 +2,15 @@
 id: passage/muslim-2581
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-2581.md}
 ---
-## موجز
-صحیح مسلم کے کتاب البر میں ابو ہریرہ کی روایت: حقیقی مفلس وہ ہے جو اعمال لے کر آئے مگر اس نے لوگوں کے حقوق ضائع کیے ہوں — قیامت کے حساب کے مشہور ترین نصوص میں سے۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]۔
+## خلاصہ
+صحیح مسلم کی کتاب راستبازی میں ابو ہریرہ کی روایت: حقیقی دیوالیہ وہ ہے جو اعمال کرے اور لوگوں کے حقوق کو تباہ کرے — جو قیامت کے دن کے حساب کتاب کے سب سے مشہور متون میں سے ایک ہے۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]].
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+انسائیکلوپیڈیا آف اسلامک کنٹینٹ اس حدیث کو درج ذیل حصوں میں تقسیم کرتا ہے: فضائل اور آداب، فقہ اخلاقیات، قابل الزام اخلاق؛ عقیدہ، آخری دن پر ایمان، اور آخرت کے بعد۔ کارڈ کی تصدیق میں مسلمانوں کی روایت کا ذکر ہے۔ یہ اسے ایک مستند حدیث کے طور پر بیان کرتا ہے۔ {cite:islamenc 101/8688}

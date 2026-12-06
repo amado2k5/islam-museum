@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1972
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1972.md}
 ---
-## موجز
-مالک نے کہا: کسی غائب یا حاضر شخص پر کوئی دین نہ خریدا جائے، مگر یہ کہ جس پر دین ہو وہ اس کا اقرار کرے، اور نہ کسی میت پر، خواہ میت کے ترکے کو جاننے والا ہو، کیونکہ ایسا خریدنا غرر ہے، معلوم نہیں کہ وہ پورا وصول ہوگا یا نہیں۔ اور جو مکروہ ہے اس کی تفسیر یہ ہے کہ جب آدمی غائب یا میت پر دین خریدے تو معلوم نہیں کہ میت پر کون سا ایسا دین آئے گا جس کا اسے علم نہیں۔ پس اگر میت پر کوئی دین لاحق ہو گیا تو خریدار کی دی ہوئی قیمت باطل ہو جائے گی۔ {cite:muwatta-maruf-1997 p.207}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/gharar|الغرر]]۔
+## خلاصہ
+مالک نے فرمایا: مقروض یا موجود شخص سے قرض خریدنا صرف مقروض کی تصدیق کے ساتھ مناسب ہے، نہ ہی مرحوم سے۔ اگر مرحوم کو معلوم ہو، چونکہ اسے خریدنا غرار ہے، تو یہ معلوم نہیں کہ یہ مکمل ہوا ہے یا نہیں۔ ناپسندیدگی کی وضاحت یہ ہے کہ اگر وہ کسی غیر حاضر یا مرحوم شخص سے قرض خریدتا ہے تو یہ معلوم نہیں کہ مرحوم سے کون سا قرض وراثت میں ملے گا جو اسے معلوم نہ ہو۔ اگر مرحوم کا قرض ہے تو خریدار کو دی گئی قیمت کالعدم ہو جاتی ہے۔ {cite:muwatta-maruf-1997 p.207}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/gharar|gharar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1972 میں موجود ہے۔ {cite:muwatta-maruf-1997 1972} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1972}

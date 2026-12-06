@@ -2,10 +2,15 @@
 id: passage/muwatta-1-201
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-201.md}
 ---
-## Summary
-A report that Yahya transmits from Malik from Nafi', in the chapter on opening the prayer: Abdullah ibn Umar, when he opened the prayer, raised his hands level with his shoulders, and when he raised his head from bowing he raised them less than that. The editor notes that Abu Mus'ab, Suwayd and Muhammad ibn al-Hasan transmitted it from Malik. {cite:muwatta-maruf-1997 p.126}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] and [[person/nafi-mawla-ibn-umar|Nafi', client of Ibn Umar]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Yahya from Malik from Nafi', in the chapter on opening the prayer: When Abdullah ibn Umar opened the prayer, he would raise his hands to his shoulders, and when he raised his head from bowing, he would raise them below that. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.126}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.201. {cite:muwatta-maruf-1997 1.201} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.201}

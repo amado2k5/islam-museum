@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1492
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1492.md}
 ---
-## Summary
-A report that Malik transmits from Abd al-Rahman ibn al-Qasim from his father, who used to say, about the verse of al-Baqara on hinting at proposing to women: a man may say to a woman who is in her waiting period after her husband's death, "You are noble to me, I am eager for you, and God will bring you good and provision", and similar words. {cite:muwatta-maruf-1997 p.28}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]] and [[person/abd-al-rahman-ibn-al-qasim|Abd al-Rahman ibn al-Qasim]]. Built on in the chapters on [[concept/nikah|marriage]]. Qur'anic reference: al-Baqara 235.
+## Summary
+Malik narrates from Abd al-Rahman ibn al-Qasim from his father that he used to say in the verse of Al-Baqarah regarding the exposure to women's engagements, that a man should say to a woman while she is in her waiting period after her husband's death, 'You are a generous one to me, I am eager for you, and Allah is a driver for you with good and provision,' and similar statements. {cite:muwatta-maruf-1997 p.28}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/abd-al-rahman-ibn-al-qasim|Abd al-Rahman ibn al-Qasim]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1492. {cite:muwatta-maruf-1997 1492} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1492}

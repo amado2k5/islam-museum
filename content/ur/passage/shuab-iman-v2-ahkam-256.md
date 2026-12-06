@@ -1,0 +1,9 @@
+---
+id: passage/shuab-iman-v2-ahkam-256
+lang: ur
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/shuab-iman-v2-ahkam-256.md}
+---
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/shuab-al-iman|ایمان رکھنے والے لوگ]]، اور اس کا حوالہ اس کے ریکارڈز 256 میں موجود ہے۔ {cite:shuab-iman-dki-zaghlul-v2 256} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:shuab-iman-dki-zaghlul-v2 256} اس کا متن میوزیم کے ریکارڈ میں ایک مختصر اقتباس ہے جو کتاب کی تصویری کاپی کے صفحہ 256 سے مشین سے پڑھا جا سکتا ہے اور اسے درست نہیں کیا گیا۔ {cite:shuab-iman-dki-zaghlul-v2 256}

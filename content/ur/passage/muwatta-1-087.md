@@ -2,10 +2,15 @@
 id: passage/muwatta-1-087
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-087.md}
 ---
-## موجز
-مالک روایت کرتے ہیں کہ انہوں نے ابن شہاب الزہری سے موزوں پر مسح کی کیفیت پوچھی تو ابن شہاب نے ایک ہاتھ موزے کے نیچے اور دوسرا اوپر رکھ کر دونوں کو چلایا؛ اور یحییٰ مالک سے روایت کرتے ہیں کہ ابن شہاب کا یہ قول اس بارے میں ان کے نزدیک سب سے پسندیدہ تھا۔ یہ باب العمل فی المسح علی الخفین میں ہے۔ محقق ابن ابی شیبہ کی سعید بن عبدالعزیز سے روایت ذکر کرتے ہیں کہ انہوں نے زہری سے پوچھا تو انہوں نے ایسا ہی بیان کیا۔ {cite:muwatta-maruf-1997 p.79}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+مالک روایت کرتے ہیں کہ انہوں نے ابن شہاب الزهری سے چمڑے کے موزوں کو صاف کرنے کی وضاحت پوچھی، تو ابن شہاب نے ایک ہاتھ چمڑے کے نیچے اور دوسرا اوپر رکھا، پھر انہیں حکم دیا؛ یحییٰ مالک سے روایت کرتے ہیں کہ ابن شہاب کا بیان سب سے محبوب ہے جو انہوں نے اس کے بارے میں سنا۔ یہ چمڑے کے موزوں کو صاف کرنے کے باب میں ہے۔ محقق ابن ابی شیبہ کی سعید بن عبدالعزیز کی روایت کا ذکر کرتا ہے کہ انہوں نے الزهری سے پوچھا اور انہوں نے بھی یہی بیان کیا۔ {cite:muwatta-maruf-1997 p.79}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.87 ہے۔ {cite:muwatta-maruf-1997 1.87} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.87}

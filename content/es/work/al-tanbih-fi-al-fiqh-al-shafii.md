@@ -1,0 +1,12 @@
+---
+id: work/al-tanbih-fi-al-fiqh-al-shafii
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-05, source: content/en/work/al-tanbih-fi-al-fiqh-al-shafii.md}
+---
+## Visión general
+La Admonición en la Ley Shafii es el breve manual de derecho de Abu Ishaq al-Shirazi. {cite:encyclopaedia-of-islam-2 vol. 9 p. 495}
+
+## Sus comentarios
+La compuso entre 452 y 453 H, y se escribieron más de setenta comentarios sobre ella. {cite:encyclopaedia-of-islam-2 vol. 9 p. 495}

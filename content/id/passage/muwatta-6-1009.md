@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1009
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/passage/muwatta-6-1009.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/muwatta-6-1009.md}
 ---
 
 ## Ringkasan
-Malik meriwayatkannya dari Yahya ibn Sa'id, yang mendengar Sa'id ibn al-Musayyab meriwayatkan dari Abu Hurayrah bahwa ia datang dari Bahrain hingga sampai di al-Rabadhah, di mana ia menemukan sekelompok orang dari Irak dalam keadaan ihram. Mereka bertanya kepadanya tentang daging buruan yang mereka temukan bersama penduduk al-Rabadhah, dan ia memerintahkan mereka untuk memakannya. Kemudian ia ragu tentang apa yang telah ia perintahkan kepada mereka. Ketika ia tiba di Madinah, ia menceritakan hal ini kepada Umar ibn al-Khattab, yang bertanya, "Apa yang kau perintahkan kepada mereka?" Ia menjawab, "Aku memerintahkan mereka untuk memakannya." Umar berkata, "Jika kau memerintahkan mereka melakukan hal lain, aku akan menghukummu dengan berat." Peneliti menyebutkan bahwa riwayat ini dinarasikan dari Malik oleh Abu Mus'ab (1140) dan Suwayd (573). {cite:muwatta-maruf-1997 p.473}
+Malik menceritakan dari Yahya ibn Sa'id bahwa ia mendengar Sa'id ibn al-Musayyib menceritakan dari Abu Huraira bahwa ia datang dari Bahrain hingga berada di Rabadha, di mana ia menemukan sekelompok orang dari Irak di ihram. Mereka bertanya tentang daging buruan yang mereka temukan bersama rakyat Rabdha, dan ia memerintahkan mereka untuk memakannya. Kemudian ia meragukan apa yang telah diperintahkan kepada mereka. Ketika tiba di Madinah, ia menyebutkan hal ini kepada Umar ibn al-Khattab. Umar berkata: Apa yang kau perintahkan mereka makan? Ia berkata: Aku memerintahkan mereka untuk memakannya. Umar berkata: Jika kau memerintahkan sebaliknya, aku akan menyakitimu. Pemverifikasi menyebutkan bahwa ia menceritakannya dari Malik, Abu Mus'ab (1140) dan Suwayd (573). {cite:muwatta-maruf-1997 p.473}
 
-## Lokasinya di dalam museum
-Kitab ini termasuk dalam [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Kitab Haji]]. Sumbernya adalah [[work/muwatta-malik|Al-Muwatta]]. Kitab ini menyebutkan [[person/abu-hurayra|Abu Hurairah]], [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyab]], [[person/umar-ibn-al-khattab|Umar bin Al-Khattab]], dan [[place/medina|Madinah]]. Kitab ini digunakan sebagai dasar untuk bab-bab tentang [[practice/ihram|Ihram]].
+## Lokasinya di museum
+jatuh ke dalam [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Kitab Haji]]. Sumber [[work/muwatta-malik|Al-Muwatta]]. Sebutan [[person/abu-hurayra|Abu Huraira]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[place/medina|Madinah]]. Dan dibangun di atasnya di dalam pintu [[practice/ihram|ihram]].
+
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/muwatta-malik|Al-Muwatta]], dan referensinya terdapat dalam catatan 1009-nya. {cite:muwatta-maruf-1997 1009} Catatan museum mengklasifikasikannya sebagai novel di Muwatta. {cite:muwatta-maruf-1997 1009}

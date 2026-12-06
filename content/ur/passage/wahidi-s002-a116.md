@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a116
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s002-a116.md}
 ---
 
-## Summary
-al-Baqara 2:116 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩۔
+## خلاصہ
+ان کا قول، حضرت علے: "اور انہوں نے کہا، 'اللہ نے بیٹا لیا ہے'" — اس معاملے پر الوحیدی کی کتاب "قرآن کی نزول کی وجوہات" میں ذکر ہے:
 
-The verse, in al-Wahidi's heading: «وقالوا اتخذ الله ولدا».
+یہودیوں کے بارے میں نازل ہوا جہاں انہوں نے کہا: عزیر اللہ کا بیٹا ہے، نجران کے عیسائیوں کے بارے میں جہاں انہوں نے کہا: مسیح اللہ کا بیٹا ہے، اور عرب مشرکوں کے بارے میں جہاں انہوں نے کہا: فرشتے اللہ کی بیٹیاں ہیں۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ البقرہ، آیت 116۔ آیت [[passage/quran-2-116|2-116]].
 
-نزلت في اليهود حيث قالوا: عزير ابن الله، وفي نصارى نجران حيث قالوا: المسيح ابن الله، وفي مشركي العرب حيث قالوا: الملائكة بنات الله.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-2-116|قرآن 2-116]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ ان کے ریکارڈز 2:116 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 2:116} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 2:116}

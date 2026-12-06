@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a038
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s005-a038.md}
 ---
 
-## Summary
-al-Ma'ida 5:38 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Onun sözü, Yüce Olan: "Hırsız ve hırsız adına" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «والسارق والسارقة».
+Hırsız ve kadın hırsız ise ayet (K). Ahmed ve diğerleri, Abdullah ibn Amr'den, Allah'ın Elçisi zamanında bir kadının çaldığını ve sağ elinin kesildiğini rivayet ettiler; 'Ey Allah'ın Elçisi, tövbe edebilecek biri var mı?' Allah Medye Suresi'nde vazgeçti: 'Eğer ona haksızlık ettikten sonra tövbe eden ve ayeti düzelten'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Mezide suresi, 38. ayet. Ayet [[passage/quran-5-38|5-38]].
 
-والسارق والسارقة الآية ⁦(ك)⁩ أخرج أحمد وغيره عن عبد الله بن عمرو أن امرأة سرقت على عهد رسول الله فقطعت يدها اليمنى فقالت هل لي من توبة يا رسول الله فأنزل الله في سورة المائدة فمن تاب من بعد ظلمه وأصلح الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-5-38|Kur'an 5-38]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans 5:38 kayıtlarında yer alır. {cite:lubab-nuqul-shamela-2247 5:38} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 5:38}

@@ -2,17 +2,17 @@
 id: passage/lubab-s015-a047
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s015-a047.md}
 ---
 
-## Summary
-al-Hijr 15:47 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Yüce Olan'ın sözü: "Ve onların kötülüklerinden kalktığını kaldırdık" — bu yer al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında:
 
-The verse, in al-Suyuti's heading: «ونزعنا ما في صدورهم من غل».
+Ve kalplerinde kin olanı sildik. İbn Ebi Hatim, Ali ibn al-Hüseyin'den bu ayetin Ebu Bekir ve Ömer hakkında indirildiğini anlattı ve biz onların kalplerindeki kin içini sildik. Söylendi, ve İslam öncesi dönemin kin ne idi? Banu Tamim, Banu Adi ve Banu Haşim'in İslam öncesi dönemde aralarında düşmanlık olduğunu söyledi. Bu insanlar İslam'ı benimsediklerinde aşık oldular. Ebu Bekir yanını tuttu, Ali elini ısıttı ve Ebu Bekir'in beline bastırdı. Böylece bu ayet ortaya çıktı.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Hicr suresi, 47. ayet. Ayet [[passage/quran-15-47|15-47]].
 
-ونزعنا ما في صدورهم من غل الآية أخرج ابن أبي حاتم عن علي بن الحسين أن هذه الآية نزلت في أبي بكر وعمر ونزعنا ما في صدورهم من غل قيل وأي غل قال غل الجاهلية إن بني تميم وبني عدي وبني هاشم كان بينهم في الجاهلية عداوة فلما أسلم هؤلاء القوم تحابوا فأخذت أبا بكر الخاصرة فجعل علي يسخن يده فيكمد بها خاصرة أبي بكر فنزلت هذه الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-15-47|Kur'an 15-47]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 15:47'de yer alır. {cite:lubab-nuqul-shamela-2247 15:47} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 15:47}

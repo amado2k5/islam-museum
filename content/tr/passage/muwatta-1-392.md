@@ -2,12 +2,15 @@
 id: passage/muwatta-1-392
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-392.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-392.md}
 ---
 
 ## Özet
-Namazın kısaltılmasını gerektiren hususlar bölümündeki ilk hadis. Yahya'nın Malik'ten, o da Nafi'den rivayet ettiğine göre, Abdullah ibn Umar, Hac veya Umre için yola çıktığında Zül-Hüleyfe'de namazı kısaltırdı. Araştırmacı, bunun Malik'ten Ebu Mus'ab, Suveyd, Abdül-Razzak ve Muhammed ibn el-Hasan tarafından rivayet edildiğini belirtiyor. {cite:muwatta-maruf-1997 p.210}
+İlk rivayet, namazın kısaltılması için neler gerektiğiyle ilgili bölümde yer alır. Yahya, Nafi'den Malik'ten Abdullah ibn Ömer'in hacı veya umre olarak dışarı çıktığında Zhuleyfe'de namazı kısalttığını anlatır. Doğrulayıcı, bunu Malik, Ebu Mus'ab, Suveyd, Abdülrezzak ve Muhammed bin el-Hasan'dan rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.210}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-01-salat|El-Muwatta, Dua Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Hattab]], [[person/nafi-mawla-ibn-umar|Nafi Mawla ibn Umar]] ve [[place/dhu-al-hulayfa|Zu al-Hulayfah]]'tan bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[place/dhu-al-hulayfa|Dhu al-Hulayfah]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.392'dir. {cite:muwatta-maruf-1997 1.392} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.392}

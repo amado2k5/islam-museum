@@ -2,10 +2,15 @@
 id: passage/muwatta-3-765
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-765.md}
 ---
-## Summary
-Malik says he asked Ibn Shihab in what way Umar ibn al-Khattab took the tenth from the Nabat. Ibn Shihab said: it was taken from them in the time of ignorance, and Umar required it of them. The editor notes that Abu Musab and Ishaq al-Tabba' transmitted it from Malik. {cite:muwatta-maruf-1997 p.378}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[group/nabat|the Nabat]]. Built on in the chapters on [[concept/ushr|ushr]].
+## Summary
+Malik narrates that he asked Ibn Shihab in what way Umar ibn al-Khattab used to take ten from the Nabateans, and Ibn Shihab said: That was taken from them in the pre-Islamic period, so Umar compelled them to do so. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Ishaq al-Tiba'a with Abu Ubaid in Al-Amwal (1669). {cite:muwatta-maruf-1997 p.378}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[group/nabat|nabat]]. And it is built on it in doors [[concept/ushr|ushr]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 765. {cite:muwatta-maruf-1997 765} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 765}

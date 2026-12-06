@@ -1,0 +1,9 @@
+---
+id: passage/hadith-sunan-abi-dawud-007
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/hadith-sunan-abi-dawud-007.md}
+---
+## Introduction to the section
+This clip is recorded in the museum from [[work/sunan-abi-dawud|Sunan Abi Dawood]], and its reference is in its records 223. {cite:sunan-abi-dawud 223} The museum record classifies it as a fragment from a book. {cite:sunan-abi-dawud 223}

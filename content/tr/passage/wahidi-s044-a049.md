@@ -2,17 +2,17 @@
 id: passage/wahidi-s044-a049
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s044-a049.md}
 ---
 
-## Summary
-ad-Dukhan 44:49 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Tat; gerçekten de Sen kudretle yüce, en cömertsin" — bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında yer alır:
 
-The verse, in al-Wahidi's heading: «ذق إنك أنت العزيز الكريم».
+Qatadah şöyle dedi: Allah'ın düşmanı Ebu Cahl hakkında vahyedilmiştir, çünkü şöyle dedi: Ebu Adani Muhammed, Allah'a yemin ederim, dağlarından daha onurluyum, Allah bu ayeti indirdi. Ebu Bekir el-Hariti bize şöyle dedi: Abdullah bin Muhammed bin Hayyan bize şöyle dedi: Ebu Yahya el-Razi bize şöyle dedi: Ehl bin Osman bize şöyle dedi: Ebu Bekir el-Hudhali İkrime'den dedi ki: Peygamber Ebu Cahl ile görüştü ve Ebu Cahl dedi ki: Ben Bata halkının en güçlüsü olduğumu ve Kudretli, Cömert olduğumu biliyorum. Dedi ki: Allah onu Bedr gününde öldürdü, küçük düşürdü, sözü ile azarladı ve hakkında vahyetti: {Tadına bak, gerçekten de Sen Kudretli, Cömertsin}.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Dudhan Suresi, 49. ayet. Ayet [[passage/quran-44-49|44-49]].
 
-قال قتادة: نزلت في عدو الله أبي جهل، وذلك أنه قال: أبو عدني محمد والله إني لأنا أعز من بين جبليها، فأنزل الله هذه الآية. أخبرنا أبو بكر الحارثي قال: أخبرنا عبد الله بن محمد بن حيان قال: حدثنا أبو يحيى الرازي قال: حدثنا سهل بن عثمان قال: حدثنا أسباط، عن أبي بكر الهذلي عن عكرمة قال: لقي النبي- أبا جهل فقال أبو جهل: لقد علمت أني أمنع أهل البطحاء، وأنا العزيز الكريم، قال: فقتله الله يوم بدر وأذله وعيره بكلمته، ونزل فيه: {ذق إنك أنت العزيز الكريم}.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-44-49|Kur'an 44-49]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 44:49'da yer almaktadır. {cite:asbab-nuzul-wahidi-shamela-11314 44:49} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 44:49}

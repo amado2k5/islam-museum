@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1082
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1082.md}
 ---
-## موجز
-مالک، ہشام بن عروہ سے، وہ اپنے والد سے روایت کرتے ہیں کہ انہوں نے کہا: جو شخص افاضہ ⁦(میدان سے واپسی)⁩ کر لے تو اللہ نے اس کا حج پورا کر دیا، کیونکہ اگر اسے کوئی چیز نہ روکے تو اس کے لیے یہ لائق ہے کہ اس کا آخری عمل بیت اللہ کا طواف ہو، اور اگر اسے کوئی چیز روک لے یا پیش آ جائے تو اللہ نے اس کا حج پورا کر دیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1445) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.497}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/hisham-ibn-urwa|ہشام بن عروہ]]، و[[person/urwa-ibn-al-zubayr|عروہ بن الزبیر]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک نے یہ روایت ہشام بن اروہ سے اپنے والد سے سنائی، جنہوں نے فرمایا: جو اسے حد سے زیادہ محدود کرے تو اللہ نے حج مکمل کر لیا ہے۔ اگر کوئی چیز اسے روک نہیں رہی تو اس کا آخری عمل گھر کے گرد چکر لگا سکتا ہے۔ اگر کوئی چیز اسے روکے یا اس پر مجبور کرے تو اللہ نے حج مکمل کر لیا ہے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت ملک ابو مصعب (1445) سے کی ہے۔ {cite:muwatta-maruf-1997 p.497}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|اروہ ابن الزبیر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1082 میں موجود ہے۔ {cite:muwatta-maruf-1997 1082} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1082}

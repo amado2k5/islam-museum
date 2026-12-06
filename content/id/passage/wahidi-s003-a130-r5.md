@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a130-r5
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a130-r5.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:200, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Maha Agung: "Wahai kalian yang telah beriman, bertahanlah dan bertahanlah" — hal ini muncul dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi mengenai topik ini:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا اصبروا وصابروا».
+Sa'id ibn Abi Amr al-Hafiz memberitahu kita: Abu Ali al-Faqih memberitahu kita: Muhammad ibn Mu'adh al-Malini memberitahu kita: al-Husayn ibn al-Hasan ibn Harb al-Marwazi memberitahu kita: Ibn al-Mubarak memberitahu kita: Mus'ab ibn Thabit ibn Abdullah ibn al-Zubayr memberitahu kita: Dawud ibn Salih berkata kepadaku: Abu Salamah ibn Abd al-Rahman berkata: Ya ampun keponakan, tahukah kamu dalam konteks apa ayat ini diwahyukan: {Wahai kamu yang telah beriman, bertahanlah dan bertahan, dan tetap teguh}? Saya berkata: Tidak. Dia berkata: Wahai keponakan, tidak ada pertempuran pada zaman Nabi, melainkan menunggu doa di balik doa. Cerita oleh al-Hakim Abu Abdullah dalam Sahih-nya, dari Abu Muhammad al-Muzani, dari Ahmad ibn Najda, dari Sa'id ibn Mansur, dari Ibn al-Mubarak.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 200. Ayat [[passage/quran-3-200|3-200]].
 
-أخبرنا سعيد بن أبي عمرو الحافظ قال: أخبرنا أبو علي الفقيه قال: حدثنا محمد بن معاذ الماليني قال: حدثنا الحسين بن الحسن بن حرب المروزي قال: حدثنا ابن المبارك قال: أخبرنا مصعب بن ثابت بن عبد الله بن الزبير قال: حدثني داود بن صالح فال: قال أبو سلمة بن عبد الرحمن: يا ابن أخي هل تدري في أي شيء نزلت هذه الآية: {يا أيها الذين آمنوا اصبروا وصابروا ورابطوا}؟ قال: قلت: لا، قال: إنه يا ابن أخي لم يكن في زمان النبي - غزو يرابط فيه، ولكن انتظار الصلاة خلف الصلاة، رواه الحاكم أبو عبد الله في صحيحه، عن أبي محمد المزني، عن أحمد بن نجدة، عن سعيد بن منصور، عن ابن المبارك.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-200|Al-Qur'an 3-200]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 3:200. {cite:asbab-nuzul-wahidi-shamela-11314 3:200} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:200}

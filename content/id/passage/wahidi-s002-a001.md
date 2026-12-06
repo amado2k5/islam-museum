@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a001
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a001.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:1, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "1, 2" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «1، 2».
+Abu Uthman al-Thaqafi al-Za'farani memberitahu kita: Abu Amr ibn Matar menceritakan kepada kita: Ja'far ibn Muhammad ibn al-Layth menceritakan kepada kita: Abu Hudhayfah menceritakan kepada kita: Shibl menceritakan dari Ibn Abi Nujayh, dari Mujahid yang berkata: Empat ayat dari awal surah ini diwahyukan tentang orang beriman, dua ayat setelahnya tentang orang kafir, dan tiga belas setelahnya tentang orang munafik.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 1. Ayat [[passage/quran-2-1|2-1]].
 
-أخبرنا أبو عثمان الثقفي الزعفراني قال: أخبرنا أبو عمرو بن مطر قال: أخبرنا جعفر بن محمد بن الليث قال: أخبرنا أبو حذيفة قال: حدثنا شبل عن ابن أبي نجيح، عن مجاهد قال: أربع آيات من أول هذه السورة نزلت في المؤمنين، وآيتان بعدها نزلتا في الكافرين، وثلاث عشرة بعدها نزلت في المنافقين.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-1|Al-Qur'an 2-1]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 2:1. {cite:asbab-nuzul-wahidi-shamela-11314 2:1} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:1}

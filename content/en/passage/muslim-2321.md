@@ -2,10 +2,15 @@
 id: passage/muslim-2321
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2321.md}
 ---
-## Summary
-A report of Abdullah ibn Amr in the chapter on his smile and good companionship, in the Book of Virtues of Sahih Muslim. It is a close testimony on his character: he was neither foul nor abusive, and the best of people are those with the best character. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]] and [[person/abdullah-ibn-amr-ibn-al-as|Abdullah ibn Amr ibn al-As]].
+## Summary
+The narration of Abdullah ibn Amr in the chapter on his indulgence and good companionship from the Book of Virtues in Sahih Muslim; a close testimony to the Prophet's character — neither obscenity nor obscenity, and that the best of people are the best in character. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-amr-ibn-al-as|Abdullah bin Amr bin Al-As]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in its records 2321. {cite:sahih-muslim 2321} The museum record classifies it as modern or relic. {cite:sahih-muslim 2321} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 2321}

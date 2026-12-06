@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a163
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s004-a163.md}
 ---
 
-## Summary
-an-Nisa 4:163 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Gerçekten de size İbn İshaq'ın rivayetini İbn'den vahyettik" — El-Süyuti'nin "Lubab el-Nuqul fi Asbab el-Nuzul" adlı eserinde bu kaynak hakkında bahsedilmiştir:
 
-The verse, in al-Suyuti's heading: «إنا أوحينا إليك روى ابن أسحق عن ابن».
+Gerçekten de biz size vahyettik. İbn İshak, İbn Abbas'tan rivayet etti: 'Adi ibn Zayd şöyle dedi: 'Biz Allah'ın Musa'dan sonra hiçbir insana bir şey indirdiğini bilmiyoruz, bu yüzden Allah ayeti indirdi.'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An-Nisa suresi, 163. ayet. Ayet [[passage/quran-4-163|4-163]].
 
-إنا أوحينا إليك روى ابن أسحق عن ابن عباس قال قال عدي بن زيد ما نعلم أن الله أنزل على بشر من شئ من بعد موسى فأنزل الله الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-4-163|Kur'an 4-163]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans onun kayıtları 4:163'te yer alır. {cite:lubab-nuqul-shamela-2247 4:163} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 4:163}

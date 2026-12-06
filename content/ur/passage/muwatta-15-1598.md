@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1598
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1598.md}
 ---
-## موجز
-یحییٰ، مالک سے روایت کرتے ہیں، وہ سعید بن المسیب سے، انہوں نے کہا: جب آدمی اپنی بیوی کو اس کا اختیار دے، تو وہ اس سے جدا نہ ہو اور اس کے پاس رہنے پر راضی ہو جائے، تو یہ طلاق نہیں۔ {cite:muwatta-maruf-1997 p.64}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]۔ ویُبنی علیه فی ابواب [[concept/talaq|الطلاق]]۔
+## خلاصہ
+یحییٰ مالک سے سعید بن المسیب سے روایت کرتے ہیں کہ انہوں نے فرمایا: اگر مرد اپنی بیوی کا مالک ہو تو اسے اجازت دینی چاہیے، اور وہ اسے چھوڑتی نہیں، اور وہ اس سے مطمئن ہوتی ہے، اس لیے یہ طلاق نہیں سمجھا جاتا۔ {cite:muwatta-maruf-1997 p.64}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talaq|talaq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1598 میں موجود ہے۔ {cite:muwatta-maruf-1997 1598} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1598}

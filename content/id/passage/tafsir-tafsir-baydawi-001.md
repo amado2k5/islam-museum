@@ -1,0 +1,9 @@
+---
+id: passage/tafsir-tafsir-baydawi-001
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/tafsir-tafsir-baydawi-001.md}
+---
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/anwar-al-tanzil|Cahaya Wahyu dan Rahasia Interpretasi]], dan referensinya terdapat dalam catatannya 152. {cite:anwar-al-tanzil-fleischer-v1 152} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:anwar-al-tanzil-fleischer-v1 152}

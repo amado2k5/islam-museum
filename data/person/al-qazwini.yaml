@@ -26,3 +26,5 @@ sources: [source/kashf-zunun-furqan]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/qazwin, note: "Place association from the person's nisba/name ⁦(القزويني)⁩; denotes association, not proven residence.", sources: [source/kashf-zunun-furqan], confidence: low }
+  - { type: authored, target: work/ajaib-al-makhluqat, note: "author of the work Aja'ib al-Makhluqat wa-Ghara'ib al-Mawjudat (The Wonders of Creation); the work record's authors field names this record", sources: [source/ajaib-al-makhluqat-qazwini] }
+  - { type: authored, target: work/athar-al-bilad, note: "author of the work Athar al-Bilad wa-Akhbar al-'Ibad; the work record's authors field names this record", sources: [source/kashf-zunun-furqan] }

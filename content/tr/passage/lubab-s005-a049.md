@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a049
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s005-a049.md}
 ---
 
-## Summary
-al-Ma'ida 5:49 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve aralarında Allah'ın vahyettiği doğrultusunda yargıla," İbn tarafından anlatıldı" — Bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «وأن احكم بينهم بما أنزل الله روى ابن».
+Ve aralarında Allah'ın vahyettiği şeylerle yargıladığımı söyledi. İbn İshak, İbn Abbas'tan rivayet etti; Abbas şöyle dedi: Kabil ibn Asid, Abdullah ibn Surya, ve Şas bin Kays şöyle dedi: Bizi Muhammed'e götür ki onu dininden uzaklaştıralım. Sonra geldiler ve dediler ki, 'Ey Muhammed, bildin ki ben Yahudilerin hahamları, soyluları ve liderleriyim. Seni takip edersek, Yahudiler de bizi takip eder ve bize karşı çıkmazlar. Aramızda bir anlaşmazlık var, bu yüzden onları Sana yargılayacağız, Sen de bizim için yargılayacaksın ve biz Sana inanacağız.' Ama o bunu reddetti ve Allah onlara vahyetti, aralarında Allah'ın kesin bir koluma vahyettiği şeyle yargılamalarını söyledi [50].
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Mezide suresi, 49. ayet. Ayet [[passage/quran-5-49|5-49]].
 
-وأن احكم بينهم بما أنزل الله روى ابن إسحق عن ابن عباس قال قال كعب بن أسيد وعبد الله بن صوريا وشاس بن قيس اذهبوا بنا إلى محمد لعلنا نفتنه عن دينه فجاؤا فقالوا يا محمد إنك قد عرفت أنا أحبار يهود وأشرافهم وساداتهم وأنا إن اتبعناك اتبعتنا يهود ولم يخالفونا وأن بيننا وبين قومنا خصومة فنحاكمهم إليك فتقضي لنا عليهم ونؤمن بك فأبى ذلك وأنزل الله فيهم وأن احكم بينهم بما أنزل الله إلى قوله لقوم يوقنون [50]
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-5-49|Kur'an 5-49]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 5:49'da yer alır. {cite:lubab-nuqul-shamela-2247 5:49} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 5:49}

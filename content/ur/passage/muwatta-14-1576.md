@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1576
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1576.md}
 ---
-## موجز
-مالک، ابو الزبیر المکی سے روایت کرتے ہیں کہ ایک شخص نے ایک آدمی سے اس کی بہن کا پیغام دیا، تو اس نے ذکر کیا کہ وہ ⁦(کسی بات سے)⁩ بدل گئی تھی؛ یہ بات عمر بن الخطاب تک پہنچی تو انہوں نے اسے مارا یا قریب تھا کہ مارتے، پھر مالک نے کہا: خبر سے کیا تعلق؟ {cite:muwatta-maruf-1997 p.57}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abu-al-zubayr-al-makki|ابو الزبیر المکی]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک ابو الزبیر المکی سے روایت کرتے ہیں کہ ایک آدمی نے اپنی بہن کے شوہر کو شادی کی پیشکش کی، اور اس نے کہا کہ اس نے یہ سب گھڑا۔ عمر بن خطاب نے یہ سنا، تو اس نے اسے مارا یا تقریبا مارا، پھر مالک نے کہا، 'اور خبر یہ ہے۔' {cite:muwatta-maruf-1997 p.57}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abu-al-zubayr-al-makki|abu al zubayr al makki]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1576 میں موجود ہے۔ {cite:muwatta-maruf-1997 1576} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1576}

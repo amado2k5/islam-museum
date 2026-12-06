@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1000
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1000.md}
 ---
-## Summary
-A report that Malik says reached him: Said ibn al-Musayyab, Salim ibn Abdallah and Sulayman ibn Yasar were asked about marriage by the one in the state of ihram, and they said: the one in ihram does not marry, nor is he married to. The editor notes that Abu Musab transmitted it from Malik (1180). {cite:muwatta-maruf-1997 p.469}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdallah ibn Umar ibn al-Khattab]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]]. Built on in the chapters on [[practice/ihram|the state of ihram]].
+## Summary
+A report narrated by Malik that he heard that Sa'id ibn al-Musayyib, Salim ibn Abdullah, and Sulayman ibn Yasar were asked about the marriage of a mahram, and they said: A mahram is neither married nor married. The verifier mentions that he narrated it from Malik Abu Mus'ab (1180). {cite:muwatta-maruf-1997 p.469}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]. And it is built on it in doors [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1000. {cite:muwatta-maruf-1997 1000} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1000}

@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2838
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2838.md}
 ---
-## موجز
-مالک کو پہنچا کہ قاسم بن محمد کہتے تھے: میں نے لوگوں کو اس حال میں پایا کہ وہ قول سے متاثر نہیں ہوتے تھے۔ مالک نے کہا: ان کی مراد عمل ہے، آدمی کے عمل کو دیکھا جاتا ہے نہ کہ اس کے قول کو۔ {cite:muwatta-maruf-1997 p.591}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/qasim-ibn-muhammad-ibn-abi-bakr|قاسم بن محمد بن ابی بکر]]۔
+## خلاصہ
+مالک نے سنا کہ القاسم بن محمد کہتے تھے: میں نے لوگوں کو پکڑ لیا ہے اور مجھے یہ الفاظ پسند نہیں۔ مالک نے کہا: اس سے مراد عمل ہے؛ وہ صرف اپنے اعمال کو دیکھتا ہے، اپنے الفاظ کو نہیں۔ {cite:muwatta-maruf-1997 p.591}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/qasim-ibn-muhammad-ibn-abi-bakr|qasim ibn muhammad ibn abi bakr]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2838 میں موجود ہے۔ {cite:muwatta-maruf-1997 2838} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2838}

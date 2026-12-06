@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1815
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1815.md}
 ---
-## موجز
-مالک نے کہا: عرایا کی بیع کھجور میں اس کے اندازے کے ساتھ ہی ہوتی ہے، درختوں کے سروں پر اندازہ لگایا جاتا ہے، اور اس کا کوئی پیمانہ نہیں ہوتا۔ اس کی رخصت اس لیے دی گئی کہ وہ توليہ، اقالہ اور شرکت کے درجے میں ہے۔ اگر وہ دوسری بیعوں کی طرح ہوتی تو کوئی شخص کسی کو غذائی چیز میں شریک نہ کرتا جب تک وہ اسے پورا وصول نہ کر لے، اور نہ کسی سے اقالہ کرتا اور نہ کسی کو توليہ کرتا جب تک خریدار اس پر قبضہ نہ کر لے۔ {cite:muwatta-maruf-1997 p.143}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/ariyya|العریہ]]۔
+## خلاصہ
+مالک نے فرمایا: برہنہ اشیاء صرف ان کے کھجور کے درختوں سے فروخت ہوتی ہیں؛ یہ بہت احتیاط سے کیا جاتا ہے اور کھجور کے درخت کاٹ دیے جاتے ہیں، اور کوئی پیمانہ نہیں ہوتا۔ یہ سستا ہے کیونکہ اسے منتقلی، تسلیم اور شرک کے طور پر ظاہر کیا گیا ہے۔ اگر یہ دوسری فروخت کی طرح بھی ہو، تو کوئی بھی کسی کو کھانے سے منسلک نہیں کرے گا جب تک کہ وہ اسے مکمل نہ کر لے، نہ ہی اسے اس سے ہٹاتا ہے، اور نہ ہی کسی کو تفویض کرتا ہے جب تک خریدار اسے نہ لے لے۔ {cite:muwatta-maruf-1997 p.143}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ariyya|ariyya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1815 میں موجود ہے۔ {cite:muwatta-maruf-1997 1815} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1815}

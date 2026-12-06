@@ -2,10 +2,15 @@
 id: passage/muwatta-19-2050
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-19-2050.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ ابن شہاب سے، وہ سلیمان بن یسار سے روایت کرتے ہیں کہ رسول اللہ عبداللہ بن رواحہ کو خیبر بھیجتے تھے، تو وہ ان کے اور خیبر کے یہودیوں کے درمیان اندازہ لگاتے۔ کہا: انہوں نے ان کے لیے اپنی عورتوں کے زیورات میں سے زیور جمع کیے اور کہا: یہ آپ کے لیے ہے، ہم پر تخفیف کریں اور تقسیم میں درگزر کریں۔ عبداللہ بن رواحہ نے کہا: اے یہود کی جماعت، اللہ کی قسم تم مجھے اللہ کی مخلوق میں سب سے زیادہ ناپسند ہو، اور یہ مجھے تم پر ظلم کرنے پر آمادہ نہیں کرے گا۔ جہاں تک وہ رشوت ہے جو تم نے پیش کی تو وہ حرام ہے، اور ہم اسے نہیں کھاتے۔ انہوں نے کہا: اسی سے آسمان اور زمین قائم ہیں۔ {cite:muwatta-maruf-1997 p.240}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-19-musaqat|الموطأ، کتاب المساقاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[person/abd-allah-ibn-rawaha|عبداللہ بن رواحہ]]۔ ویُبنی علیه فی ابواب [[concept/musaqat|المساقاۃ]]۔
+## خلاصہ
+مالک ابن شہاب سے سلیمان ابن یاسر سے روایت کرتے ہیں کہ رسول اللہ اللہ عبداللہ ابن روہا کو خیبر بھیجتے تھے تاکہ وہ خیبر کے یہودیوں سے مذاکرات کریں۔ انہوں نے کہا: انہوں نے اپنی عورتوں کے زیورات سے زیورات جمع کیے اور کہا: یہ تمہارے لیے ہے، ہم سے ہلکا کر دو، اور قسم سے تجاوز کرو۔ عبداللہ ابن روہا نے فرمایا: اے یہودیو، اللہ کی قسم، تم اللہ کی مخلوق میں سب سے زیادہ نفرت کرنے والوں میں سے ہو، اور یہ میرا حامل نہیں کہ تم مجھے توہین کرے۔ جہاں تک تم نے دی گئی رشوت حرام ہے اور ہم اسے استعمال نہیں کرتے۔ انہوں نے کہا: اس سے آسمان اور زمین قائم ہوئے۔ {cite:muwatta-maruf-1997 p.240}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-19-musaqat|الموطع، کتاب مسقا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[person/abd-allah-ibn-rawaha|عبداللہ بن رواحہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/musaqat|musaqat]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2050 میں موجود ہے۔ {cite:muwatta-maruf-1997 2050} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2050}

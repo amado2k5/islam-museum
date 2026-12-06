@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2496
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2496.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ یحییٰ بن سعید سے روایت کرتے ہیں کہ انہوں نے سلیمان بن یسار کو ذکر کرتے سنا کہ چہرے کا موضحہ سر کے موضحہ کی مانند ہے، سوائے اس کے کہ چہرے کو عیب لگے تو اس کی دیت میں اتنا اضافہ کیا جائے گا جو اس کی اور سر کے آدھے موضحہ کی دیت کے درمیان ہے، پس اس میں پچھتر دینار ہوں گے۔ {cite:muwatta-maruf-1997 p.428}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]۔ ویُبنی علیه فی ابواب [[concept/shajja|شجہ]]۔
+## خلاصہ
+یحییٰ نے مالک سے یحییٰ ابن سعید سے روایت کی کہ انہوں نے سلیمان بن یاسر کو کہتے سنا کہ جو چہرہ صاف کرتا ہے وہ سر دکھانے والے کی طرح ہوتا ہے، سوائے اس کے کہ چہرہ خراب ہو، تو اس کے اور سر پر بیان کیے گئے نصف کے دماغ کے درمیان جو ہے وہ بڑھ جاتا ہے، اس لیے اس کی قیمت پچھتر دینار بنتی ہے۔ {cite:muwatta-maruf-1997 p.428}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/shajja|shajja]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2496 میں موجود ہے۔ {cite:muwatta-maruf-1997 2496} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2496}

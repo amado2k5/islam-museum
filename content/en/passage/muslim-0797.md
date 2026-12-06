@@ -2,10 +2,15 @@
 id: passage/muslim-0797
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-0797.md}
 ---
-## Summary
-A report of Abu Musa al-Ash'ari in the chapter on the merit of the reciter of the Qur'an, in the Book of the Prayer of Travellers in Sahih Muslim. A simile compares the believer and the hypocrite to a citron, a date, basil and bitter colocynth. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]] and [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]].
+## Summary
+The narration of Abu Musa al-Ash'ari in the chapter on the virtue of the Quran reciter from the Book of Travelers' Prayer in Sahih Muslim; like a boat that meets the believer and the hypocrite with atarja, dates, basil, and ginger. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in his records 797. {cite:sahih-muslim 797} The museum record classifies it as modern or relic. {cite:sahih-muslim 797} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 797}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-215
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-215.md}
 ---
-## Summary
-A report that Malik transmits from his paternal uncle Abu Suhayl ibn Malik from his father Malik ibn Abi Amir, in the chapter on what is done in recitation: people heard Umar ibn al-Khattab's recitation in the prayer near the house of Abu Jahm at al-Balat, because of how loud and high his voice was. The editor explains al-Balat as a paved place in Medina between the mosque and the market, and notes that Abu Mus'ab, Suwayd, Abd al-Razzaq, Muhammad ibn al-Hasan and Yahya ibn Bukayr transmitted it. {cite:muwatta-maruf-1997 p.132}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/malik-ibn-abi-amir-al-asbahi|Malik ibn Abi Amir al-Asbahi]], [[person/abu-suhayl-nafi-ibn-malik|Abu Suhayl Nafi' ibn Malik]], [[person/abu-jahm-ibn-hudhayfa|Abu Jahm ibn Hudhayfa]], [[place/al-balat-medina|al-Balat]] and [[place/medina|Medina]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from his uncle Abu Suhail bin Malik from his father Malik bin Abi Amir, regarding the practice of recitation: They used to hear Umar bin Al-Khattab recite in prayer at Abu Jahm's house in the court, because of his loudness and raising his voice. The researcher defines the court as a place in Medina between the mosque and the paved market, and it is mentioned that he narrated it from Malik, Abu Mus'ab, Suwayd, Abd al-Razzaq, Muhammad bin al-Hasan, and Yahya bin Bukayr. {cite:muwatta-maruf-1997 p.132}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/malik-ibn-abi-amir-al-asbahi|malik ibn abi amir al asbahi]]، و [[person/abu-suhayl-nafi-ibn-malik|abu suhayl nafi ibn malik]]، و [[person/abu-jahm-ibn-hudhayfa|abu jahm ibn hudhayfa]]، و [[place/al-balat-medina|al balat medina]]، و [[place/medina|Medina]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,215. {cite:muwatta-maruf-1997 1.215} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.215}

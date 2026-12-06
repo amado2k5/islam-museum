@@ -26,6 +26,8 @@ born:
   sources: [source/wikipedia-gilles-kepel-en, source/wikipedia-gilles-kepel-ar]
 relations:
   - { type: born_in, target: place/paris, confidence: low, note: "Place link mined from the record's own note text; pending verification.", sources: [source/wikipedia-gilles-kepel-en, source/wikipedia-gilles-kepel-ar] }
+  - { type: authored, target: work/jihad-expansion-et-declin-de-lislamisme, note: "author of the work Jihad: expansion et déclin de l'islamisme (Jihad: The Trail of Political Islam); the work record's authors field names this record", sources: [source/wikipedia-jihad-trail-of-political-islam-en, source/archive-org-jihad-expansion-et-declin-2000, source/archive-org-jihad-trail-of-political-islam-2002] }
+  - { type: authored, target: work/the-war-for-muslim-minds, note: "author of the work The War for Muslim Minds: Islam and the West; the work record's authors field names this record", sources: [source/openlibrary-war-for-muslim-minds-2004, source/archive-org-war-for-muslim-minds-2004] }
 faith:
   - value: unknown
     basis: unknown

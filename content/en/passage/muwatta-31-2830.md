@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2830
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2830.md}
 ---
-## Summary
-It reached Malik that when people, wanting to praise, were asked: what has brought you to what we see? Luqman the Wise said: truthfulness of speech, fulfilling trusts, and leaving what does not concern me. {cite:muwatta-maruf-1997 p.588}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/luqman-al-hakim|Luqman al-Hakim]].
+## Summary
+Malik heard that it was said to Al-Quman the Wise, and they wanted to grant virtue: What has reached you to what we see? Luqman said: The truth of the speech, fulfilling the trust, and leaving what does not concern me. {cite:muwatta-maruf-1997 p.588}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/luqman-al-hakim|luqman al hakim]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2830. {cite:muwatta-maruf-1997 2830} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2830}

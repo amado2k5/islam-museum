@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a074-r3
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s009-a074-r3.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Bara'a (at-Tawba) 9:74, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Mulia: "Mereka tertipu oleh apa yang tidak bisa mereka capai" — tercantum dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «وهموا بما لم ينالوا».
+Al-Dahhak bersabda: Mereka berniat mengusir Nabi—pada malam Aqabah, dan mereka adalah umat yang sepakat membunuh Rasulullah—saat mereka bersamanya, mencari tipu daya hingga ia ditangkap di Uqbah. Beberapa dari mereka maju dan yang lain tertinggal. Ini terjadi pada malam hari. Mereka berkata: Ketika kita menangkap Aqabah, kita akan mengusirnya dari tunggangannya di lembah. Pemimpinnya malam itu adalah Ammar ibn Yasir, dan pengemudinya adalah Hudhayfah. Ketika Hudhayfah mendengar suara tapak unta berjatuhan, ia berbalik dan melihat sekelompok pria bertopeng dan berkata: 'Kami datang kepada kalian, musuh Allah.' Maka mereka berhenti. Nabi melanjutkan hingga ia sampai di tujuan yang diinginkan, dan Allah mewahyukan firman-Nya: {Mereka tertipu oleh apa yang belum mereka capai}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Bara'ah, ayat 74. Ayat [[passage/quran-9-74|9-74]].
 
-قال الضحاك: هموا أن يدفعوا النبي- ليلة العقبة وكانوا قوما قد أجمعوا على أن يقتلوا رسول الله- وهم معه، يلتمسون غرته حتى أخذ في عقبة، فتقدم بعضهم وتأخر بعضهم وذلك كان ليلا قالوا: إذا أخذ في العقبة دفعناه عن راحلته في الوادي، وكان قائده في تلك الليلة عمار بن ياسر وسائقه حذيفة فسمع حذيفة وقع أخفاف الإبل، فالتفت فإذا هو بقوم متلثمين، فقال: إليكم إليكم يا أعداء الله؛ فأمسكوا، ومضى النبي حتى نزل منزله الذي أراد، فأنزل الله قوله: {وهموا بما لم ينالوا}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-9-74|Al-Qur'an 9-74]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 9:74. {cite:asbab-nuzul-wahidi-shamela-11314 9:74} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 9:74}

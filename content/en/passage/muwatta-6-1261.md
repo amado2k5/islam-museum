@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1261
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1261.md}
 ---
-## Summary
-Malik says that he heard some people of knowledge say: if one in ihram throws something and hits some game he did not intend, and kills it, he must ransom it; likewise the one not in ihram who throws something in the sanctuary and hits game he did not intend and kills it must ransom it, because intentional and mistaken killing are alike in this. {cite:muwatta-maruf-1997 p.561}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[place/mecca|Mecca]]. Built on in the chapters on [[concept/kaffara|expiation (kaffara)]] and [[practice/ihram|the state of ihram]].
+## Summary
+Malik mentions that he heard some scholars say that if a pilgrim throws something and hits something of the game that he does not want and kills it, then he must pay the ransom. Similarly, if a lawful person throws something into the sacred place and hits game that he did not repel and kills it, then he must pay the ransom, because intentional and mistaken actions are the same. {cite:muwatta-maruf-1997 p.561}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[place/mecca|Mecca]]. And it is built on it in doors [[concept/kaffara|kaffara]]، و [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1261. {cite:muwatta-maruf-1997 1261} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1261}

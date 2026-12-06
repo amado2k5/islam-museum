@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1464
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1464.md}
 ---
-## Summary
-A saying of Malik: the settled matter among them is that the maternal grandmother inherits nothing alongside the mother, and is assigned a fixed sixth otherwise. The paternal grandmother inherits nothing alongside the mother or the father, and is assigned a sixth otherwise. If the two grandmothers, the paternal and the maternal, come together, with the deceased leaving neither father nor mother, then if the maternal grandmother is nearer in degree, she has the sixth to the exclusion of the paternal grandmother; if the paternal grandmother is nearer, or they are equal in degree, the sixth is shared between them in halves. {cite:muwatta-maruf-1997 p.16}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik says that the common rule among them is that the grandmother and maternal grandmother do not inherit anything with the mother, and a fixed one-sixth is imposed on her in other cases. The grandmother, the paternal grandmother, does not inherit anything with either the mother or the father, and it is imposed on her for anything beyond that. If the two grandmothers, the paternal grandmother and the maternal grandmother, are together, and the deceased has no father or mother besides them, then the maternal grandmother, if she is the heirest, has one-sixth without the paternal mother. If the paternal grandmother is the maternal grandmother, she is the first of them to be seated or they are equal in the separation, then the sixth is two halves between them. {cite:muwatta-maruf-1997 p.16}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1464. {cite:muwatta-maruf-1997 1464} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1464}

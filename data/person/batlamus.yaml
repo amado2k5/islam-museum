@@ -15,6 +15,7 @@ born: { edtf: "100~", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "170~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Toomer (Ptolemy's Almagest)" }
 relations:
   - { type: lived_in, target: place/merv, confidence: low, note: "Associated with مرو per the record's own text; relation type pending review.", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-majisti, note: "author of the work The Almagest; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
 provenance:
   layer: own-research
   source: "المسعودي، مروج الذهب وأهل المعاجن"

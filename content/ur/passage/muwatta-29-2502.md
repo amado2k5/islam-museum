@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2502
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2502.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ یحییٰ بن سعید سے، وہ سعید بن المسیب سے روایت کرتے ہیں کہ انہوں نے کہا: اعضاء میں سے جس عضو میں کوئی نفوذ ⁦(چھید)⁩ ہو، اس میں اس عضو کی دیت کا تہائی ہے۔ {cite:muwatta-maruf-1997 p.429}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]۔ ویُبنی علیه فی ابواب [[concept/diya|دیت]]۔
+## خلاصہ
+یحییٰ نے مالک سے یحییٰ ابن سعید سے سعید بن المسیب سے کہا کہ انہوں نے فرمایا: ہر عضو کی کھڑکی میں اس عضو کی عقل کا ایک تہائی حصہ ہوتا ہے۔ {cite:muwatta-maruf-1997 p.429}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/diya|diya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2502 میں موجود ہے۔ {cite:muwatta-maruf-1997 2502} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2502}

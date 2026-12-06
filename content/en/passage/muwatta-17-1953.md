@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1953
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1953.md}
 ---
-## Summary
-Malik says of a man who buys goods with gold or silver, where the exchange on the day he bought was ten dirhams to a dinar, then takes them to another city and sells them on a cost-plus basis, or sells them where he bought them on a cost-plus basis at the exchange of the day he sold them: if he bought with dirhams and sold for dinars, or bought with dinars and sold for dirhams, and the goods have not been lost, the buyer has the option: if he wishes he takes them, and if he wishes he leaves them. If the goods are lost, the buyer owes the price at which the seller bought them, and the seller is credited with the profit on what he bought them for, as the buyer made profit on it. {cite:muwatta-maruf-1997 p.199}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/murabaha|resale at cost plus profit (murabaha)]] and [[concept/sarf|currency exchange (sarf)]].
+## Summary
+Malik said about a man who buys goods with gold or paper, and the exchange on the day he bought it is ten dirhams for a dinar, then he offers it to a town and sells it as Murabaha, or sells it where he bought it as Murabaha based on the exchange rate on the day he sold it: if he bought it for dirhams and sold it for dinars, or bought it for dinars and sold it for dirhams, and the goods were not fatwas, the buyer has the option to take them if he wishes, and if he wishes, he may leave them. If the goods are lost, the buyer will have the price at which the seller bought it, and the seller's profit is calculated based on what he bought based on what the buyer earned. {cite:muwatta-maruf-1997 p.199}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/murabaha|murabaha]]، و [[concept/sarf|sarf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1953. {cite:muwatta-maruf-1997 1953} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1953}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s017-a053
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s017-a053.md}
 ---
 
-## Summary
-Bani Isra'il 17:53 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "53" — El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde bu yer hakkında şöyle anılır:
 
-The verse, in al-Wahidi's heading: «53».
+Ömer bin el-Hattab hakkında vahyedildi—Araplardan bir adam ona hakaret etti ve Allah ona affetmesini emretti. El-Kalbi şöyle dedi: Müşrikler, Allah'ın Resulef'inin sahabelerine söz ve eylemle zarar verirlerdi, bu yüzden bunu Allah'ın Elçisine şikayet ettiler ve Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bani İsrail suresi, 53. ayet. Ayet [[passage/quran-17-53|17-53]].
 
-نزلت في عمر بن الخطاب- وذلك أن رجلا من العرب شتمه، فأمره الله بالعفو. وقال الكلبي: كان المشركون يؤذون أصحاب رسول الله - بالقول والفعل، فشكوا ذلك إلى رسول الله- فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-17-53|Kur'an 17-53]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 17:53'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 17:53} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 17:53}

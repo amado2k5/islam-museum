@@ -2,10 +2,15 @@
 id: passage/muwatta-6-908
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-908.md}
 ---
-## موجز
-احرام میں رنگے ہوئے کپڑے پہننے کے باب میں پہلی حدیث۔ مالک عبداللہ بن دینار سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ رسول اللہ نے محرم کو زعفران یا ورس سے رنگا ہوا کپڑا پہننے سے منع فرمایا، اور فرمایا: جسے جوتے نہ ملیں وہ دو موزے پہن لے اور انہیں ٹخنوں سے نیچے سے کاٹ لے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا، اور ان کی سند سے ابن ماجہ اور ابن حبان نے، اور سوید، اور قعنبی کے ہاں ابو داود (1824)، اور تنیسی کے ہاں بخاری (5852)، اور شافعی، اور یحییٰ بن یحییٰ نیشاپوری کے ہاں مسلم نے۔ {cite:muwatta-maruf-1997 p.438}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abdallah-ibn-dinar|عبداللہ بن دینار]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/al-bukhari|محمد بن اسماعیل البخاری]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]۔
+## خلاصہ
+پہلا حدیث اس باب میں ہے جو احرام کے دوران رنگین کپڑے پہننے کے بارے میں ہے۔ مالک نے اسے عبداللہ ابن دینار سے عبداللہ ابن عمر سے بیان کیا ہے، جنہوں نے فرمایا: رسول اللہ نے حاجی کو زعفران یا رسپ سے رنگے ہوئے لباس پہننے سے منع کیا، اور فرمایا: جو سینڈل نہ ڈھونڈ سکے اسے دو سینڈل پہننا چاہیے اور ٹخنوں کے نیچے کاٹ دینا چاہیے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ روایت ملک ابو مصعب سے اور اپنی زنجیروں کے ذریعے ابن معجہ، ابن حبان، سوید، القومی ابو داود (1824)، التنسی البخاری (5852)، اور الشافعی و یحییٰ ابن یحییٰ النصابوری مسلم میں بیان کی۔ {cite:muwatta-maruf-1997 p.438}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]، و [[person/muslim-ibn-al-hajjaj|مسلم ابن الحجاج]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 908 میں موجود ہے۔ {cite:muwatta-maruf-1997 908} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 908}

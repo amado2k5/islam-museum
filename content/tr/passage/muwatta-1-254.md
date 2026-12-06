@@ -2,12 +2,15 @@
 id: passage/muwatta-1-254
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-254.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-254.md}
 ---
 
 ## Özet
-Malik'in Afif ibn Amr el-Sahmi'den, Ata ibn Yasar'dan rivayet ettiği, namazın nasıl kılınacağından emin olmayanlar hakkındaki bölümde geçen bir rivayette şöyle denmektedir: Ata, Abdullah ibn Amr ibn el-As ve Kaab el-Ahbar'a namazından emin olmayan ve üç mü yoksa dört rekat mı kıldığını bilmeyen birini sormuş. İkisi de şöyle demiş: Bir rekat daha kılmalı ve sonra oturarak iki secde yapmalıdır. Araştırmacı, bunun Malik'ten Ebu Musab, Suveyd, Muhammed ibn el-Hasan ve Yahya ibn Bukayr'dan rivayet edildiğini ve el-Beyhaki tarafından kaydedildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.151}
+Malik'in Ata ibn Yasar'dan Afif ibn Amr al-Sahmi'den aktardığı, namazın tamamlanmasıyla ilgili bölümle ilgili bir haberde, namazından şüphe ederse neler söylenmiştir: 'Ata, Abdullah ibn Amr ibn al-As'a ve Ka'b al-Ahbar'a namazından şüphe eden ve üç mü dört mu olduğunu bilmeyenin kim olduğunu sordu. İkisi de şöyle dedi: bir reket daha namaz, sonra otururken iki kez secde et. Doğrulayıcı, bunu Malik, Ebu Musab, Suveyd, Muhammed bin Hasan ve Yahya ibn Bukayr'dan rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.151}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-01-salat|El-Muwatta, Dua Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/abdullah-ibn-amr-ibn-al-as|Abdullah ibn Amr ibn al-As]], [[person/kab-al-ahbar|Kaab al-Ahbar]], [[person/ata-ibn-yasar|Ata ibn Yasar]] ve [[person/afif-ibn-amr-al-sahmi|Afif ibn Amr al-Sahmi]]'den bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümlere temel olarak kullanılmıştır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-amr-ibn-al-as|Abdullah bin Amr bin Al-As]]، و [[person/kab-al-ahbar|mürekkep topuğu]]، و [[person/ata-ibn-yasar|Ata bin Yasar]]، و [[person/afif-ibn-amr-al-sahmi|afif ibn amr al sahmi]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.254'tür. {cite:muwatta-maruf-1997 1.254} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.254}

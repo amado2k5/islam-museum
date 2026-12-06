@@ -2,17 +2,17 @@
 id: passage/wahidi-s031-a015
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s031-a015.md}
 ---
 
-## Summary
-Luqman 31:15 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve eğer başkalarını Benimle ilişkilendirmek için sizinle çabalarlarsa" — bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında yer alır:
 
-The verse, in al-Wahidi's heading: «وإن جاهداك على أن تشرك بي».
+Enkabut Suresi'nde bahsedilen Said ibn Ebi Vakkas'tan bahsedilmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Luqman suresi, 15. ayet. Ayet [[passage/quran-31-15|31-15]].
 
-نزلت في سعد بن أبي وقاص على ما ذكرناه في سورة العنكبوت.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-31-15|Kur'an 31-15]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlar 31:15'te yer almaktadır. {cite:asbab-nuzul-wahidi-shamela-11314 31:15} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 31:15}

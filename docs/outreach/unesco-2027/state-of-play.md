@@ -2,6 +2,15 @@
 
 _One page for the founder, **15 November 2026, evening; updated 20 November 2026**. Ten days remain to the deadline of 30 November 2026, "midnight, UTC+1" — the Prize Secretariat signalled on 18 November that an extension is expected, but the deadline stands on paper until UNESCO announces a new one. Plan to file on Friday 27 November. Detail: [`endorsers.md`](endorsers.md), [`letters.md`](letters.md), [`eligibility-memo.md`](eligibility-memo.md)._
 
+_Update, 5 December 2026: **the nomination was filed on 23 November 2026** — see "Filed" immediately below. Everything after that section is the record as it stood on 20 November 2026, before filing, and is kept unedited as the historical record._
+
+## Filed — 23 November 2026
+
+- The nomination was filed on **23 November 2026** through the Prize's Kobo form: all five sections completed, with Professor An-Na'im's signed nomination letter and the founder's motivation letter both uploaded. The form was signed "Abdullahi Ahmed An-Na'im" and dated that day. Filed Region: "Non-Arab Region"; Nationality: Canada.
+- No reference number was issued, and no confirmation email reached the founder; any confirmation would go to the nominator at Emory.
+- On 24 November 2026 Professor An-Na'im congratulated the founder on the filing and called the museum a magnificent resource.
+- **Founder's decision, 5 December 2026: the filing is left entirely alone.** No update to it is needed — nothing about the nomination has changed since filing — and the form provides no channel to amend a submitted nomination in any case.
+
 ## Where the campaign stands
 
 - **Instruments: ready.** Dossier, form texts, four letter models, letters L1 to L12, three nudges. Still open on the founder's side: the motivation letter's two blanks and its date, and the gift-shop and Trustees wording fixes ([`claims-corrections.md`](claims-corrections.md), S1, S2 and C11), to be done before an endorser opens the site.

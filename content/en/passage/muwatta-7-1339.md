@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1339
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1339.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said that the Messenger of God encouraged jihad and mentioned Paradise, while a man of the Ansar was eating dates in his hand. He said: I am eager for this world if I sit until I finish them. He threw away what was in his hand, took his sword and fought until he was killed. The editor notes that the hadith is connected and well known from the hadith of Jabir ibn Abdullah in the two Sahihs. {cite:muwatta-maruf-1997 p.599}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]]. Built on in the chapters on [[practice/jihad|jihad]] and [[concept/shahada|martyrdom (shahada)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that the Messenger of Allah longed for jihad and mentioned Paradise, and a man from the Ansar was eating dates in his hand and said, 'I am eager for the world if I sit until I finish it.' He threw down what was in his hand, took up his sword, and fought until he was killed. The verifier mentions that the hadith is connected and well-known from the hadith of Jabir ibn Abdullah in the two Sahihs. {cite:muwatta-maruf-1997 p.599}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/jihad|jihad]]، و [[concept/shahada|The two certificates]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1339. {cite:muwatta-maruf-1997 1339} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1339}

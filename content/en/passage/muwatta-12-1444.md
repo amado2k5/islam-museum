@@ -2,10 +2,15 @@
 id: passage/muwatta-12-1444
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-12-1444.md}
 ---
-## Summary
-A report that Malik transmits from Nafi' that no one of Abdullah ibn Umar's household asked him for an aqiqa without his giving it. He would sacrifice one sheep for each of his children, males and females. {cite:muwatta-maruf-1997 p.646}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-12-aqiqa|the Muwatta, Book of the Aqiqa]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/nafi-al-madani|Nafi' al-Madani]] and [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]]. Built on in the chapters on [[practice/aqiqa|the aqiqa]].
+## Summary
+Malik narrates from Nafi' that Abdullah ibn Umar never asked him from his family for an 'aqiqah, except that he gave it to him, and he used to perform 'aqiqah for his son with a sheep, both males and females. {cite:muwatta-maruf-1997 p.646}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-12-aqiqa|Al-Muwatta, Book of Aqiqah]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]. And it is built on it in doors [[practice/aqiqa|aqiqa]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1444. {cite:muwatta-maruf-1997 1444} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1444}

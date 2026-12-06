@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2387
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2387.md}
 ---
-## Summary
-Malik transmits from Nafi that Safiyya bint Abi Ubayd told him that Abu Bakr al-Siddiq was brought a man who had intercourse with a virgin slave-girl and made her pregnant, then confessed to adultery, and he had not been married. Abu Bakr ordered the prescribed flogging against him, then he was exiled to Fadak. {cite:muwatta-maruf-1997 p.388}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/safiyya-bint-abi-ubayd|Safiyya bint Abi Ubayd]], [[person/abu-bakr|Abu Bakr al-Siddiq]]. Built on in the chapters on [[concept/zina|unlawful intercourse (zina)]].
+## Summary
+Malik narrates from Nafi' that Safiyyah bint Abi Ubayd told him that Abu Bakr al-Siddiq brought a man who had fallen for a virgin slave girl and impregnated her, then confessed to adultery and was not chaste. Abu Bakr ordered him to be punished, and he was then exiled to Fadak. {cite:muwatta-maruf-1997 p.388}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/safiyya-bint-abi-ubayd|safiyya bint abi ubayd]]، و [[person/abu-bakr|Abu Bakr al-Siddiq]]. And it is built on it in doors [[concept/zina|zina]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2387. {cite:muwatta-maruf-1997 2387} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2387}

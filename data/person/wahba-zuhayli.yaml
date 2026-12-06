@@ -41,6 +41,9 @@ relations:
   - { type: lived_in, target: place/damascus, note: "He taught at Damascus University from 1963 and was professor there from 1975, and preached at the Othman Mosque in Damascus (English article).", sources: [source/wikipedia-wahba-zuhayli-en] }
   - { type: student_of, target: person/mahmud-shaltut, note: "The Arabic article's list of his teachers in Egypt names Shaykh al-Azhar Mahmud Shaltut. The edge is written here, in the student's record, only.", sources: [source/wikipedia-wahba-zuhayli-ar] }
   - { type: student_of, target: person/muhammad-abu-zahra, note: "The Arabic article's list of his teachers in Egypt names Muhammad Abu Zahra among those from whom he took advanced studies in comparative fiqh and usul al-fiqh. The edge is written here, in the student's record, only.", sources: [source/wikipedia-wahba-zuhayli-ar] }
+  - { type: authored, target: work/al-fiqh-al-islami-wa-adillatuh, note: "author of the work al-Fiqh al-Islami wa-Adillatuh; the work record's authors field names this record", sources: [source/openlibrary-al-fiqh-al-islami-wa-adillatuh, source/archive-org-al-fiqh-al-islami-wa-adillatuh-1989-vol1] }
+  - { type: authored, target: work/al-tafsir-al-munir, note: "author of the work al-Tafsir al-Munir fi al-Aqida wa-l-Shari'a wa-l-Manhaj; the work record's authors field names this record", sources: [source/shamela-al-tafsir-al-munir, source/uinsgd-jis-zuhayli-munir-social-ethics] }
+  - { type: authored, target: work/usul-al-fiqh-al-islami-zuhayli, note: "author of the work Usul al-Fiqh al-Islami; the work record's authors field names this record", sources: [source/neelwafurat-usul-al-fiqh-al-islami-zuhayli] }
 faith:
   - value: sunni-shafii
     basis: documented

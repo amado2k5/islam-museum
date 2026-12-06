@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1138
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1138.md}
 ---
-## Summary
-Malik transmits that Rabia ibn Abi Abd al-Rahman said the same as Ikrima's report from Ibn Abbas, and Malik adds that this is the most beloved to him of what he heard on the question. {cite:muwatta-maruf-1997 p.517}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/rabia-ibn-abi-abd-al-rahman|Rabia ibn Abi Abd al-Rahman]], [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapters on [[practice/hady|the offering (hady)]].
+## Summary
+Malik narrates that Rabi'ah ibn Abi Abd al-Rahman says about this similar to Ikrimah's statement from Ibn Abbas, and Malik comments that this is the most beloved thing he heard from him on the matter. {cite:muwatta-maruf-1997 p.517}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]، و [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1138. {cite:muwatta-maruf-1997 1138} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1138}

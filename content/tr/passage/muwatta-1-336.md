@@ -2,12 +2,15 @@
 id: passage/muwatta-1-336
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-336.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-336.md}
 ---
 
 ## Özet
-Fecir namazının iki rekatına ilişkin rivayetler bölümündeki ilk hadis. Yahya, Malik'ten, o da Nafi'den, o da Abdullah ibn Umar'dan rivayet ettiğine göre, Peygamberin eşi Hafsa, müezzin fecir namazı için ezanı bitirdikten sonra Peygamberin namaz kılınmadan önce iki rekat hafif namaz kıldığını bildirmiştir. Araştırmacı, bunu Buhari (618), Müslim (5/159), Nesai (3/255), Darimi ve Ahmed'in hadis külliyatlarına, Malik'in sahabelerinin rivayet zincirleriyle dahil etmiş ve Temhid'e (15/309) atıfta bulunmuştur. {cite:muwatta-maruf-1997 p.186}
+İlk hadis, Fecr'in iki rekâtı hakkında bahsedilen bölümde yer alır. Yahya, Abdullah ibn Umar'dan Nafi'den Malik'ten rivayet eder; Peygamber'in eşi Hafsa, müezzin sabah ezan hakkında sessiz kaldığında, Peygamber'in namaz kurulmadan önce iki hafif reket kıldığını söylemiştir. Ayrıca Muhakiq tarafından El-Buhari (618), Müslüman (5/159), Nasa'i (3/255), El-Darimi ve Ahmed ile birlikte Malik'in sahabelerinin zincirlerinden rivayet edilir ve bunlar El-Tamhid'e (15/309) atıfta bulunur. {cite:muwatta-maruf-1997 p.186}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-01-salat|El-Muwatta, Dua Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/muhammad|Muhammed]], [[person/hafsa|Hafsa bint Umar]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Hattab]] ve [[person/nafi-mawla-ibn-umar|Nafi Mawla ibn Umar]]'tan bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümlere temel olarak kullanılmıştır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/hafsa|Hafsa bint Omar]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.336'dır. {cite:muwatta-maruf-1997 1.336} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.336}

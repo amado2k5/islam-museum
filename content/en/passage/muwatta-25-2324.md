@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2324
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2324.md}
 ---
-## Summary
-Malik said: the practice among us is that if a contract slave pays all his instalments before they are due, that is permitted for him, and his master may not refuse, because by that all conditions of service and travel fall from him. A man's manumission is not complete while a remnant of enslavement remains on him; his sanctity is not complete, his testimony is not admissible, and his inheritance is not due. A master should not stipulate service on him after his manumission. {cite:muwatta-maruf-1997 p.358}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Malik said: The matter is that if the offices have all their stars before their place, it is permissible for him, and his master would not refuse, because by doing so all the conditions for service and travel are lifted, the man's remaining slaves are not freed, his sanctity is not complete, his testimony is not permissible, and his inheritance is not obligatory. The master should not require him to be given service after his emancipation. {cite:muwatta-maruf-1997 p.358}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2324. {cite:muwatta-maruf-1997 2324} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2324}

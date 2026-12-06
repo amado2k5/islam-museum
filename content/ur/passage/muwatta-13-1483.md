@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1483
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-13-1483.md}
 ---
-## موجز
-مالک کہتے ہیں: اور یہ وہ معاملہ ہے جس میں ان کے شہر کے اہلِ علم میں سے کسی کو اختلاف یا شک نہیں۔ اسی طرح دو ایسے وارث جو ڈوبنے، قتل ہونے یا موت کی کسی اور صورت میں ہلاک ہوں، اور یہ معلوم نہ ہو کہ ان میں سے کون پہلے مرا، تو ان میں سے کوئی دوسرے کا وارث نہیں ہوگا، اور دونوں کی میراث ان کے باقی وارثوں کے لیے ہوگی۔ {cite:muwatta-maruf-1997 p.25}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-13-faraid|الموطأ، کتاب الفرائض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/faraid|الفرائض]]۔
+## خلاصہ
+مالک کہتے ہیں کہ یہ ایک ایسا معاملہ ہے جس پر ان کے ملک کے علماء میں کوئی اختلاف یا شک نہیں ہے۔ یہی بات تمام وارثوں پر بھی لاگو ہوتی ہے جو ڈوبنے، موت یا دیگر اموات سے ہلاک ہو جاتے ہیں، اگر یہ معلوم نہ ہو کہ ان میں سے کون وارث سے پہلے فوت ہوا، تو دونوں ایک دوسرے سے کچھ وراثت نہیں لیتے، اور ان کی وراثت ان وارثوں کو ملتی ہے جو ان کے وارثوں سے بچ جاتے ہیں۔ {cite:muwatta-maruf-1997 p.25}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-13-faraid|الموطع، کتاب وراثتی قوانین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/faraid|faraid]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1483 میں موجود ہے۔ {cite:muwatta-maruf-1997 1483} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1483}

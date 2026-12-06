@@ -2,10 +2,15 @@
 id: passage/muwatta-3-770
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-770.md}
 ---
-## موجز
-مالک روایت کرتے ہیں کہ زکاۃ الفطر کے بارے میں جو سب سے بہتر بات سنی گئی وہ یہ ہے کہ آدمی ہر اس شخص کی طرف سے زکاۃ ادا کرے جس کا نفقہ اس کے ذمے ہو اور جس پر خرچ کرنا اس کے لیے لازم ہو؛ اور وہ اپنے مکاتب، مدبر اور غلام سب کی طرف سے ادا کرے، خواہ وہ غائب ہوں یا حاضر، جو مسلمان ہوں، خواہ تجارت کے لیے ہوں یا غیر تجارت کے لیے؛ اور جو مسلمان نہ ہوں ان میں اس پر زکاۃ نہیں۔ محقق ذکر کرتے ہیں کہ نسخہ م میں «سمعت» ہے، اور اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.380}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/zakat-al-fitr|زکاۃ الفطر]]، و[[concept/mukataba|مکاتبہ]]۔
+## خلاصہ
+مالک روایت کرتے ہیں کہ واجب زکوۃ الفطر کے بارے میں سب سے اچھی بات جو انہوں نے سنی وہ یہ ہے کہ وہ ہر اس شخص کی طرف سے ادا کرتا ہے جو اس کے اخراجات کی ضمانت دیتا ہے اور اس پر خرچ کرنا ہوتا ہے؛ وہ اپنے دفاتر، منتظمین، اور غلاموں کی طرف سے ادائیگی کرتا ہے، جو سب غیر حاضر اور گواہ ہیں—کچھ مسلمان، کچھ تجارت یا غیر تجارت کے لیے، اور جو مسلمان نہیں ہیں، ان پر زکات نہیں۔ تصدیق کنندہ نے ایک نقل میں ذکر کیا ہے کہ 'میں نے سنا'، اور یہ کہ اس نے یہ ملک ابو مصعب سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.380}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat-al-fitr|zakat al fitr]]، و [[concept/mukataba|mukataba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 770 میں موجود ہے۔ {cite:muwatta-maruf-1997 770} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 770}

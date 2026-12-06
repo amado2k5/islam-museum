@@ -2,10 +2,15 @@
 id: passage/muwatta-4-828
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-828.md}
 ---
-## موجز
-مالک، ابو الزناد سے، وہ الاعرج سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: وصال سے بچو، وصال سے بچو۔ لوگوں نے کہا: اے اللہ کے رسول، آپ تو وصال کرتے ہیں؟ آپ نے فرمایا: میں تمہاری مانند نہیں، میں رات گزارتا ہوں تو میرا رب مجھے کھلاتا اور پلاتا ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید، قعنبی نے ابو داود کے ہاں، عبدالرحمن بن القاسم اور دیگر نے روایت کیا۔ {cite:muwatta-maruf-1997 p.404} {cite:muwatta-maruf-1997 p.405}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز الاعرج]]، و[[person/abu-al-zinad|عبداللہ بن ذکوان ابو الزناد]]۔ ویُبنی علیه فی ابواب [[concept/wisal|وصال]]۔
+## خلاصہ
+مالک نے ابو الزناد سے ابو ہریرہ سے العراج سے روایت کی ہے کہ رسول اللہ نے فرمایا: اتحاد سے ہوشیار رہو، اتحاد سے ہوشیار رہو۔ انہوں نے کہا: کیا تم جاری رکھتے ہو، اے رسول اللہ؟ انہوں نے کہا: میں تم جیسا نہیں ہوں؛ میں اپنے رب کو کھلانے اور پانی دینے سے انکار کرتا ہوں۔ تصدیق کنندہ نے ذکر کیا ہے کہ اس نے یہ کہانی مالک، ابو مضرب، سوید، القانابی سے ابو داؤد، عبدالرحمن بن القاسم اور دیگر سے سنائی۔ {cite:muwatta-maruf-1997 p.404} {cite:muwatta-maruf-1997 p.405}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز العراج]]، و [[person/abu-al-zinad|عبداللہ بن دھکوان ابو الزناد]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/wisal|wisal]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 828 میں موجود ہے۔ {cite:muwatta-maruf-1997 828} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 828}

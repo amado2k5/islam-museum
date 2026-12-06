@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1186
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1186.md}
 ---
-## Summary
-Malik transmits from Nafi from Abdullah ibn Umar that the Messenger of God entered the Kaaba with Usama ibn Zayd, Bilal ibn Rabah and Uthman ibn Talha the keeper of the key; he shut it on them and stayed inside. Ibn Umar says that when Bilal came out he asked him what the Messenger of God had done; he said: he made one pillar on his right, two on his left, and three behind him, and the House at that time was on six pillars; then he prayed. The editor notes Ibn Abd al-Barr's mention of the disagreement among Muwatta transmitters over the number of pillars. {cite:muwatta-maruf-1997 p.533}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/usama-ibn-zayd|Usama ibn Zayd]], [[person/bilal-ibn-rabah|Bilal ibn Rabah]], [[person/uthman-ibn-talha|Uthman ibn Talha]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/salah|prayer (salah)]].
+## Summary
+Malik narrates from Nafi' from Abdullah ibn Umar that the Messenger of Allah entered the Kaaba with Usama ibn Zayd, Bilal ibn Rabah, and Uthman ibn Talhah al-Hajbi, so he closed it on him and stayed there. Ibn Umar says he asked Bilal when he left what the Messenger of Allah had done, and he said: He placed a pillar on his right, two on his left, and three on his back. At that time, the House had six pillars, then he prayed. The researcher mentions that Ibn Abd al-Barr mentioned the difference among the narrators of Al-Muwatta' regarding the number of pillars. {cite:muwatta-maruf-1997 p.533}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/usama-ibn-zayd|Osama bin Zaid]]، و [[person/bilal-ibn-rabah|Bilal bin Rabah]]، و [[person/uthman-ibn-talha|Othman ibn Talha]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1186. {cite:muwatta-maruf-1997 1186} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1186}

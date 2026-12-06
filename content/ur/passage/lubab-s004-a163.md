@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a163
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s004-a163.md}
 ---
 
-## Summary
-an-Nisa 4:163 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩ — صحابہ کی نسل سے۔
+## خلاصہ
+ان کا قول بلند ہے: "یقینا ہم نے آپ پر ابن اسحاق کی روایت ابن سے نازل کی ہے" — یہ السیوطی کی "لباب النقول فی اسماع النزول" میں اس ماخذ کے بارے میں ذکر ہے:
 
-The verse, in al-Suyuti's heading: «إنا أوحينا إليك روى ابن أسحق عن ابن».
+یقینا ہم نے آپ پر نازل کیا ہے۔ ابن اسحاق نے ابن عباس سے روایت کی، جنہوں نے کہا: 'عدی ابن زید نے کہا، 'ہم نہیں جانتے کہ اللہ نے موسیٰ کے بعد کسی انسان پر کچھ نازل کیا، اس لیے اللہ نے آیت نازل کی۔'
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ النیسیٰ، آیت 163۔ آیت [[passage/quran-4-163|4-163]].
 
-إنا أوحينا إليك روى ابن أسحق عن ابن عباس قال قال عدي بن زيد ما نعلم أن الله أنزل على بشر من شئ من بعد موسى فأنزل الله الآية
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-4-163|قرآن 4-163]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]]، اور اس کا حوالہ ان کے ریکارڈز 4:163 میں موجود ہے۔ {cite:lubab-nuqul-shamela-2247 4:163} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 4:163}

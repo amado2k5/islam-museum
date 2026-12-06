@@ -2,12 +2,15 @@
 id: passage/muwatta-6-928
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-6-928.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-928.md}
 ---
 
 ## Özet
-Malik, Abdullah ibn Dinar'dan, o da Abdullah ibn Umar'dan rivayet ederek şöyle buyurmuştur: Allah Resulü, Medine halkına Zül-Huleyfe'den, Suriye halkına Cühfe'den ve Necd halkına Karn'dan ihramlı hale girmelerini emretti. İbn Umar şöyle dedi: Bu üçü için Allah Resulü'nden işittim ve Allah Resulü'nün şöyle buyurduğunu da öğrendim: Yemen halkı ise Yalamlam'dan ihramlı hale girsinler. Araştırmacı, Muvatta'nın bir grup ravisinin bunu bu şekilde rivayet ettiğini ve Nafi'nin tüm sahabelerinin bunu İbn Umar'dan rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.445}
+Malik, bunu Abdullah ibn Dinar'dan Abdullah ibn Ömer'den anlatır; Abdullah şöyle der: Allah'ın Elçisi Medine halkına Zhuleyfe'den, Şam halkını Cumfe'den, Necd halkını ise Karn'dan göndermiştir. İbn Ömer şöyle dedi: Bu üçünü Allah'ın Elçisinden duydum ve Allah'ın Elçisi şöyle demiştir: Yemen halkı aylarını toplarlar. Araştırmacı, Muwatta'nın rivayetçileri grubunun bunu böyle anlattığını ve Nafi'nin sahabelerinin hepsinin bunu İbn Ömer'den aktardığını belirtir. {cite:muwatta-maruf-1997 p.445}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-06-hajj|Hac Kitabı El-Muvatta]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/muhammad|Muhammed]], [[person/abdallah-ibn-dinar|Abdallah ibn Dinar]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Hattab]], [[place/dhu-al-hulayfa|Zu al-Hulayfah]], [[place/al-juhfa|el-Juhfah]], [[place/qarn-al-manazil|Karn al-Menazil]] ve [[place/yalamlam|Yelamlam]]'dan bahsediliyor. [[practice/hajj|Hac]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[place/dhu-al-hulayfa|Dhu al-Hulayfah]]، و [[place/al-juhfa|Al Juhfa]]، و [[place/qarn-al-manazil|Evlerin Boynuzu]]، و [[place/yalamlam|yalamlam]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/hajj|Hac]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 928 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 928} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 928}

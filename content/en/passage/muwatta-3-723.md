@@ -2,10 +2,15 @@
 id: passage/muwatta-3-723
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-723.md}
 ---
-## Summary
-A report from Malik that it reached him that a governor of Umar ibn Abd al-Aziz wrote to him that a man had withheld the zakat of his property. Umar wrote back: leave him, and do not take zakat from him along with the Muslims. When the man learned of it, he was distressed and then paid the zakat of his property. The governor wrote to Umar about it, and Umar wrote back: take it from him. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.362}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]], Malik ibn Anas. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+A report narrated by Malik that he heard that a governor of Umar ibn Abd al-Aziz wrote to him mentioning that a man had withheld zakat on his wealth. Umar wrote to him: Leave him alone and do not take zakat from him along with the Muslims. When that man heard this, he became strict with him and then paid his zakat. The worker wrote to Umar reminding him of this, and Umar wrote to him: Take it from him. The verifier mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.362} {cite:muwatta-maruf-1997 p.363}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 723. {cite:muwatta-maruf-1997 723} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 723}

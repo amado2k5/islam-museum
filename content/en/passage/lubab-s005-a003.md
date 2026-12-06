@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a003
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s005-a003.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Ma'ida 5:3, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "Carrion has been forbidden to you" — It is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti regarding this place:
 
-The verse, in al-Suyuti's heading: «حرمت عليكم الميتة».
+The verse is forbidden to you carrion Ibn Mandah narrated in the Book of the Companions from the route of Abdullah ibn Jiblah ibn Hibban ibn Hajar from his father from his grandfather Hibban who said: We were with the Messenger of Allah while I was lighting under a pot containing dead meat, and he revealed the prohibition of carrion, so I balanced the pot.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ma'idah, verse 3. The verse [[passage/quran-5-3|5-3]].
 
-حرمت عليكم الميتة الآية أخرج ابن منده في كتاب الصحابة من طريق عبد الله بن جبلة بن حبان بن حجر عن أبيه عن جده حبان قال كنا مع رسول الله وأنا أوقد تحت قدر فيها لحم ميتة فأنزل تحريم الميتة فأكفأت القدر
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-5-3|Qur'an 5-3]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his Chronicles 5:3. {cite:lubab-nuqul-shamela-2247 5:3} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 5:3}

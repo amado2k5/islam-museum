@@ -2,10 +2,15 @@
 id: passage/muwatta-3-662
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-662.md}
 ---
-## Summary
-A saying of Malik regarding a man who has five dinars from a gain or other source, and trades with them, and before the year passes they reach the amount subject to zakat: he pays zakat on them even if the amount is complete only a day before the year or a day after it; then no zakat is due on them until a year passes from the day zakat was paid. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.337}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]] and [[concept/hawl|lunar year (hawl)]].
+## Summary
+A saying to Malik regarding a man who has five dinars of interest or other money and he is dragged into it and does not reach the year until it reaches the amount on which zakat is due: he pays zakat on it even if it is not completed until the year ends a day or one day after it, then there is no zakat on it until the year passes from the day zakat is given. The verifier mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.337}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]]، و [[concept/hawl|hawl]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 662. {cite:muwatta-maruf-1997 662} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 662}

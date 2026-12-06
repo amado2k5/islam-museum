@@ -2,17 +2,17 @@
 id: passage/lubab-s015-a095
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s015-a095.md}
 ---
 
-## Summary
-al-Hijr 15:95 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Gerçekten de alaycılar için sizi yettirdik" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «إنا كفيناك المستهزئين».
+Gerçekten de alaycılarla size yettik. K) ayeti El-Bazzar ve El-Teberni, Enas ibn Malik'ten rivayet edilmiştir: Peygamber Mekke'de insanların yanından geçti, onlar sırtına göz kırpıp, 'Bu, Cebrail ile peygamber olduğunu iddia eden kişidir.' dediler. Cebrail parmağını şıklattı ve parmak bedenlerine çivi gibi düştü, yaralar oldu, kokuyorlardı ve kimse onlara yaklaşamıyordu. Böylece Allah vahyetti: 'Gerçekten de sizi alay edenlerle yettirdik.'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Hicr suresi, 95. ayet. Ayet [[passage/quran-15-95|15-95]].
 
-إنا كفيناك المستهزئين الآية ⁦(ك)⁩ أخرج البزار والطبراني عن أنس بن مالك قال مر النبي على أناس بمكة فجعلوا يغمزون في قفاه ويقولون هذا الذي يزعم أنه نبي ومعه جبريل فغمز جبريل بإصبعه فوقع مثل الظفر في أجسادهم فصارت قروحا حتى نتنوا فلم يستطع أحد أن يدنو منهم فأنزل الله إنا كفيناك المستهزئين
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-15-95|Kur'an 15-95]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 15:95'te geçer. {cite:lubab-nuqul-shamela-2247 15:95} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 15:95}

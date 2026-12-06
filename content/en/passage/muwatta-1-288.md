@@ -2,10 +2,15 @@
 id: passage/muwatta-1-288
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-288.md}
 ---
-## Summary
-A saying of Malik in the chapter on the imam who alights in a village on Friday while on a journey: if the imam leads the Friday prayer while travelling in a village where Friday prayer is not obligatory, then there is no Friday prayer for him, for the people of that village, or for those who prayed with them from elsewhere. The people of that village and any non-traveller should complete the prayer. The editor notes that Abu Mus'ab and Suwayd transmitted it. {cite:muwatta-maruf-1997 p.163} {cite:muwatta-maruf-1997 p.164}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A saying from Malik in the chapter on what was narrated about the Imam staying in a village on Friday while traveling: If the Imam gathers while traveling in a village where Friday prayer is not obligatory, then there is no Friday prayer for him, nor for the people of that village, nor for those who gathered with them from others. Let the people of that village and those who are not travelers complete the prayer. The verifier mentions that he narrated it from Malik Abu Mus'ab and Suwayd. {cite:muwatta-maruf-1997 p.163} {cite:muwatta-maruf-1997 p.164}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,288. {cite:muwatta-maruf-1997 1.288} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.288}

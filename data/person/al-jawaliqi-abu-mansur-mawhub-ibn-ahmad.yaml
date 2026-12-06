@@ -37,3 +37,4 @@ provenance:
   run: prose-fill-persons-batch53
 relations:
   - { type: born_in, target: place/baghdad, note: "From text: ولد ببغداد ونشأ بها", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
+  - { type: authored, target: work/al-muarrab-al-jawaliqi, note: "author of the work al-Mu'arrab min al-Kalam al-A'jami; the work record's authors field names this record", sources: [source/dia-el-muarreb, source/dia-cevaliki] }

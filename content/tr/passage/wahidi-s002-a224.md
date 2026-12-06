@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a224
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a224.md}
 ---
 
-## Summary
-al-Baqara 2:224 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Allah'ı yeminleriniz için bahane yapmayın" — Bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «ولا تجعلوا الله عرضة لأيمانكم».
+Al-Kalbi şöyle dedi: Abdullah ibn Rawaha'nın Beşîr ibn al-Nu'man tarafından sünnetini kesmesini yasakladığı bildirildi, çünkü İbn Rawaha ona asla girmeyeceğine, onunla konuşmayacağına ve karısıyla barış yapmayacağına yemin etti, şöyle dedi: Allah'a yemin ettim bunu yapmayacağım, ve bana sadece sağ elimde iyi bir yemin etmek izin verilebilir. Bu yüzden Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakaraya suresi, 224. ayet. Ayet [[passage/quran-2-224|2-224]].
 
-قال الكلبي: نزلت في عبد الله بن رواحة ينهاه عن قطيعة ختنه بشير بن النعمان، وذلك أن ابن رواحة حلف أن لا يدخل عليه أبدا، ولا يكلمه، ولا يصلح بينه وبين امرأته ويقول: قد حلفت بالله أن لا أفعل، ولا يحل لي إلا أن أبر في يميني، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-224|Kur'an 2-224]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:224'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:224} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:224}

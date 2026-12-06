@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1003
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1003.md}
 ---
-## Summary
-Malik transmits from Nafi, from Abdullah ibn Umar, who used to say: one in ihram does not cup unless compelled to it by something he cannot do without. The editor notes that Abu Musab (1190), Suwayd and al-Shaybani (416) transmitted it from Malik, and that al-Bukhari transmitted it in suspension from Malik's route. {cite:muwatta-maruf-1997 p.470}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client of Ibn Umar]]. Built on in the chapters on [[practice/ihram|the state of ihram]].
+## Summary
+Malik narrates it from Nafi' from Abdullah ibn Umar, who used to say: The pilgrim does not enter into ihram except when he is compelled to do so. The researcher mentions that he narrated it from Malik, Abu Mus'ab (1190), Suwayd, Muhammad ibn al-Hasan al-Shaybani (416), and that it is attributed to al-Bukhari through Malik. {cite:muwatta-maruf-1997 p.470}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. And it is built on it in doors [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1003. {cite:muwatta-maruf-1997 1003} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1003}

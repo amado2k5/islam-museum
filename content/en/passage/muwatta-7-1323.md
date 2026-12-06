@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1323
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1323.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said that it reached him from Abdullah ibn Abbas that he said: embezzlement has never appeared among a people without terror being cast into their hearts; adultery has never spread among a people without death increasing among them; a people has never cheated in measure and weight without their provision being cut off; a people has never judged by other than the truth without blood spreading among them; and a people has never broken a covenant without God giving the enemy power over them. Ibn Abd al-Barr mentioned it as halted (mawquf) on Ibn Abbas. {cite:muwatta-maruf-1997 p.592}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]]. Built on in the chapters on [[concept/ghanima|booty (ghanima)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that he heard from Abdullah ibn Abbas that he said: Whenever did theft appear among a people without terror being cast into their hearts, and never did adultery spread among a people without death becoming more frequent among them, nor did a people reduce the measure and scale without cutting off their sustenance, nor did a people rule unjustly without blood spreading among them, nor did a people keep their covenant except that God sent the enemy upon them. The verifier mentions that Ibn Abd al-Barr mentioned it as a suffix for Ibn Abbas. {cite:muwatta-maruf-1997 p.592}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[concept/ghanima|ghanima]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1323. {cite:muwatta-maruf-1997 1323} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1323}

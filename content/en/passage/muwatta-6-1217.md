@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1217
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1217.md}
 ---
-## Summary
-Yahya said: Malik was asked whether one may stone on behalf of a child and a sick person. He said yes; and the sick person, when stoning is done on his behalf, takes the intention while at home and sheds blood; if he recovers on the days of tashriq, the one stoned for him stones and offers. {cite:muwatta-maruf-1997 p.544}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[practice/ramy-al-jamarat|stoning the pillars (ramy al-jamarat)]], [[practice/dhabh|slaughter (dhabh)]] and [[practice/hady|the offering (hady)]].
+## Summary
+Yahya mentions that Malik was asked whether he should throw stones from the child or the sick, and he said yes. The sick person should be careful when throwing stones from him, and he would say takbir while at home and shed blood; if it is valid during the days of Tashreeq, he throws the one who was thrown and sacrifices it. {cite:muwatta-maruf-1997 p.544}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[practice/ramy-al-jamarat|ramy al jamarat]]، و [[practice/dhabh|dhabh]]، و [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1217. {cite:muwatta-maruf-1997 1217} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1217}

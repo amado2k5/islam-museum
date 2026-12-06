@@ -2,10 +2,15 @@
 id: passage/muwatta-21-2081
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-21-2081.md}
 ---
-## Summary
-Malik says it reached him that Sulayman ibn Yasar said the same. {cite:muwatta-maruf-1997 p.253}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-21-shufa|the Muwatta, Book of Pre-emption (shufa)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]]. Built on in the chapters on [[concept/shufa|pre-emption (shufa)]].
+## Summary
+Malik said: The same was reported from Sulayman ibn Yasar. {cite:muwatta-maruf-1997 p.253}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-21-shufa|Al-Muwatta, Book of Preemption]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]. And it is built on it in doors [[concept/shufa|shufa]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2081. {cite:muwatta-maruf-1997 2081} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2081}

@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2345
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2345.md}
 ---
-## Summary
-Malik said of a man who bequeathed to another a quarter of a contract slave he owned, and freed a quarter of him. The man died, then the contract slave died leaving property more than what remained owed on him: the heirs of the master and the bequest-holder are given what remains owed to them on the contract slave, and then they divide the surplus. The bequest-holder has a third of what remains after paying the contract, and the heirs of the master have two-thirds, because the contract slave is still a slave while anything of his contract remains owed, and inherits by slavery. {cite:muwatta-maruf-1997 p.367}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]] and [[concept/wasiyya|bequest (wasiyya)]].
+## Summary
+Malik said about a man who bequeathed a quarter of his offices to a man and freed a quarter, but the man died, then the offices were destroyed, leaving behind more than what remained: the heirs of the master and the bequeathed are given what remains to them on the books, then they divide the surplus. The deceased receives one-third of what remains after the writing is completed, and the heirs of the master receive two-thirds; because the offices are a slave and what remains of his writing, so it is inherited by bondage. {cite:muwatta-maruf-1997 p.367} {cite:muwatta-maruf-1997 p.368}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]]، و [[concept/wasiyya|wasiyya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2345. {cite:muwatta-maruf-1997 2345} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2345}

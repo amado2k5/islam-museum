@@ -2,10 +2,12 @@
 id: passage/muwatta-1-071
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-071.md}
 ---
-## Summary
-A report that Malik transmits from Abu al-Zinad from al-A'raj from Abu Hurayra, in the chapter on general rules of ablution: the Prophet ordered that a vessel be washed seven times when a dog drinks from it. The editor cites al-Bukhari, Muslim, al-Nasa'i, Ibn Majah and Ahmad. He notes that Yahya's wording and most Muwatta versions say "when it drinks", while the well-known wording of Abu al-Zinad's students is "when it laps", the familiar word in the language; Ibn Abd al-Barr claimed Malik did not say "laps", but Rawh ibn Ubada transmitted it that way from him in Ibn Majah. Ibn Hajar said Abu al-Zinad probably narrated both forms, which are close in meaning. {cite:muwatta-maruf-1997 p.72} {cite:muwatta-maruf-1997 p.73}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/abu-al-zinad|Abdullah ibn Dhakwan Abu al-Zinad]], [[person/abd-al-rahman-ibn-hormoz-al-araj|Abd al-Rahman ibn Hormuz al-A'raj]] and [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]]. Built on in the chapters on [[concept/tahara|purity]].
+## Summary
+Malik narrates it from Abu al-Zinad from al-A'raj from Abu Huraira, in the chapter on the comprehensive ablution: The Prophet ordered washing the vessel seven times when a dog drank from it. It is also narrated by al-Muhaqqiq with al-Bukhari (172), Muslim (1/161), al-Nasa'i (1/52), Ibn Majah (364), and Ahmad from the chains of Malik's companions. It is explained that the word Yahya and most of the Muwattat are 'when he drinks,' and that the well-known from the companions of Abu al-Zinad is 'idh walugh,' which is the well-known linguistic. Ibn Abd al-Barr claimed that Malik did not say 'walugh,' but this is not the case, as Ruh ibn Ubadah narrated from him according to Ibn Majah. It is reported from Ibn Hajar that Abu al-Zinad seems to have narrated it with the two words due to their similarity in meaning (Fath al-Bari 1/364–365). {cite:muwatta-maruf-1997 p.72} {cite:muwatta-maruf-1997 p.73}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|Abdulrahman bin Hormoz Al-Araj]]، و [[person/ibn-hajar-al-asqalani|Sheikh al-Islam Ibn Hajar al-Asqalani]]. And it is built on it in doors [[concept/tahara|Purity]].

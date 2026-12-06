@@ -2,10 +2,15 @@
 id: passage/muwatta-3-669
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-669.md}
 ---
-## موجز
-مالک کا قول: میں سمجھتا ہوں، واللہ اعلم، کہ معدنوں سے ان کی پیداوار میں سے کچھ نہ لیا جائے یہاں تک کہ جو کچھ ان سے نکلے وہ بیس دینار سکے یا دو سو درہم کی مقدار تک پہنچ جائے، پس جب وہ اس مقدار کو پہنچے تو اسی وقت اس میں زکات ہے، اور جو اس سے زیادہ ہو اس کے حساب سے لیا جائے گا جب تک معدن میں سونا ہو۔ اور جب اس کی رگ کٹ جائے، پھر اس کے بعد دوبارہ سونا نکلے تو اس میں زکات پہلے کی طرح نئے سرے سے شروع ہوگی۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.339}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکات]]، و[[concept/nisab|نصاب]]۔
+## خلاصہ
+مالک کے لیے ایک بیان: میں دیکھتا ہوں، اور اللہ بہتر جانتا ہے کہ معدنیات سے کچھ بھی اس وقت تک نہیں لیا جانا چاہیے جب تک کہ نکالا گیا مقدار بیس دینار یا دو سو درہم نہ ہو جائے۔ اگر وہ حاصل ہو جائے تو زکات واجب الادا ہے، اور جو اس سے زیادہ ہو جائے وہ اس وقت تک لیا جاتا ہے جب تک کہ معدنیات میں نیل موجود ہو۔ اگر اس کی رگ رک جائے اور اس کے بعد نیل آئے، تو زکوات اس پر ویسے ہی شروع ہوتی ہے جیسا کہ ابتدا میں تھی۔ مصدق کا ذکر ہے کہ اس نے یہ کہانی ملک ابو مصعب سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.339}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]]، و [[concept/nisab|nisab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 669 میں موجود ہے۔ {cite:muwatta-maruf-1997 669} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 669}

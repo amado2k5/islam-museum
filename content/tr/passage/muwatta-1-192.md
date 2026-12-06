@@ -2,12 +2,15 @@
 id: passage/muwatta-1-192
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-192.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-192.md}
 ---
 
 ## Özet
-Yahya'nın Malik'ten rivayet ettiği, Malik'e atfedilen bir ifade, yolculuk halindeyken ve abdestsizken ezan okunması bölümünde yer almaktadır: Bir erkeğin binek üzerindeyken ezan okumasında bir sakınca yoktur. Araştırmacı, bunu Ebu Mus'ab'ın Malik'ten rivayet ettiğini ve binek ezanının bölümünde İbn Abi Şeybe ve el-Beyhaki'ye atıfta bulunduğunu belirtmektedir. {cite:muwatta-maruf-1997 p.122}
+Yahya'nın yolculuk sırasında ve abdest almadan çağırma bölümünde duyduğu Malik'ten bir söz şöyle: Bir erkeğin at binerken ezan etmesi caizdir. Araştırmacı, Ebu Musab'ın bunu Malik'ten anlattığını ve binicinin eznası hakkında İbn Ebi Şeybe ve El-Bayhaki'ye atıfta bulunduğunu belirtir. {cite:muwatta-maruf-1997 p.122}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.192'dir. {cite:muwatta-maruf-1997 1.192} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.192}

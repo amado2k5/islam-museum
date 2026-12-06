@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2110
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2110.md}
 ---
-## Summary
-Malik says: that is the practice among us, based on God's word, blessed and exalted, about those who accuse chaste women and do not bring four witnesses: flog them eighty lashes and never accept their testimony, except those who repent afterward and make amends. Malik said: the matter on which there is no dispute among us is that whoever receives the prescribed punishment and then repents and makes amends, his testimony is admissible. This is the view I most like. {cite:muwatta-maruf-1997 p.262}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/shahada|testimony (shahada)]].
+## Summary
+Malik said: This matter is according to our view, because Allah, the Exalted, said about those who accuse chaste women and then do not bring four martyrs, so flog them eighty lashes and never accept their testimony, except for those who repent after that and reform. Malik said: The matter we have no dispute about is that the one who is flogged with the punishment, then repents and reforms, his testimony is permissible, and this is the most dearest thing I have heard about that. {cite:muwatta-maruf-1997 p.262} {cite:muwatta-maruf-1997 p.263}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/shahada|The two certificates]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2110. {cite:muwatta-maruf-1997 2110} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2110}

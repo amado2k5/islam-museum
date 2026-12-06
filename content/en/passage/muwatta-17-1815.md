@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1815
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1815.md}
 ---
-## Summary
-Malik says: ariya is sold for its estimate in dates. Its estimate is made by inspecting the palm tops, and there is no measure for it. It was allowed as a concession because it is treated like a transfer, a rescission and a partnership. If it were like other sales, no one would share a food with another until he received it, nor rescind it from him, nor transfer it to anyone until the buyer takes delivery. {cite:muwatta-maruf-1997 p.143}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/ariyya|ariya sale]].
+## Summary
+Malik said: Naked items are only sold by their date palm trees; this is carefully done and the palm trees are cut off, and there is no measure. It is cheaper because it was revealed as a form of transfer, resignation, and polytheism. Even if it were like other sales, no one would associate anyone with food until he had completed it, nor would he remove it from it, nor delegate anyone until the buyer takes it. {cite:muwatta-maruf-1997 p.143}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/ariyya|ariyya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1815. {cite:muwatta-maruf-1997 1815} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1815}

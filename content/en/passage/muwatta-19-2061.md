@@ -2,10 +2,15 @@
 id: passage/muwatta-19-2061
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-19-2061.md}
 ---
-## Summary
-Malik says: whoever enters irrigation partnership on fruit on the root before it shows ripeness and its sale is due, that very irrigation partnership is lawful. {cite:muwatta-maruf-1997 p.243}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-19-musaqat|the Muwatta, Book of Irrigation Partnership (musaqat)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/musaqat|irrigation partnership (musaqat)]].
+## Summary
+Malik said: Whoever waters fruit in its original form before its goodness becomes apparent and its sale is lawful, that specific musaqah is permissible. {cite:muwatta-maruf-1997 p.243}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-19-musaqat|Al-Muwatta', Book of Misqa'ah]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/musaqat|musaqat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2061. {cite:muwatta-maruf-1997 2061} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2061}

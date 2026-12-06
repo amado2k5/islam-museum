@@ -34,6 +34,17 @@ relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with مصر per the record's own text; relation type pending review.", sources: [source/fatawa-aimmat-al-muslimin-subki] }
   - { type: died_in, target: place/cairo, confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 186: he died in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - {type: lived_in, target: place/egypt, confidence: low, note: Associated with مصر per the record's own text; relation type pending review., sources: [source/fatawa-aimmat-al-muslimin-subki]}
+  - { type: authored, target: work/fatwa-subki-1-funeral-tarqiya-adhan, note: "author of the work Fatwa on acclaiming, raising the voice at funerals and the adhan; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-2-mocking-rites, note: "author of the work Fatwa on mocking rites at religious gatherings; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-2-music-and-gatherings, note: "author of the work Fatwa on spending money on instruments of entertainment and mixed gatherings; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-3-recitation-at-graves, note: "author of the work Fatwa on reciting the Qur'an at graves and walking over them in shoes; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-4-mourning-food, note: "author of the work Fatwa on the food prepared by the family of the deceased at mourning gatherings; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-ah-as-divine-name, note: "author of the work Fatwa on the word «ah» used as a divine name; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-distorted-dhikr-of-allah, note: "author of the work Fatwa on distorting the divine name in group dhikr; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-funeral-silence, note: "author of the work رفع الصوت بالذكر في تشييع الجنازة; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-loud-kahf-and-dhikr-friday, note: "author of the work الجهر بقراءة سورة الكهف يوم الجمعة والذكر في المساجد; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-tarqiya-before-khatib, note: "author of the work الترقية بين يدي الخطيب والأذان داخل المسجد; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
+  - { type: authored, target: work/fatwa-subki-tobacco-ruling, note: "author of the work ما حكم شرب الدخان; the work record's authors field names this record", sources: [source/fatawa-aimmat-al-muslimin-subki] }
 sources: [source/fatawa-aimmat-al-muslimin-subki, source/alam-zirikli-dar-al-ilm-2002]
 provenance:
   layer: own-research

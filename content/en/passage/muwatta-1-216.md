@@ -2,10 +2,15 @@
 id: passage/muwatta-1-216
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-216.md}
 ---
-## Summary
-A report that Malik transmits from Nafi', in the chapter on what is done in recitation: when Abdullah ibn Umar missed part of a prayer with the imam in which the imam recited aloud, he stood after the imam's salam and recited for what he had to make up, aloud. The editor notes that Abu Mus'ab, Suwayd, Abd al-Razzaq and Muhammad ibn al-Hasan transmitted it. {cite:muwatta-maruf-1997 p.132}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] and [[person/nafi-mawla-ibn-umar|Nafi', client of Ibn Umar]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Nafi', in the chapter on practice in recitation: When Abdullah ibn Umar missed part of the prayer with the imam during the recitation aloud, he would stand after the imam's greeting and recite aloud to himself. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, Abd al-Razzaq, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.132}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,216. {cite:muwatta-maruf-1997 1.216} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.216}

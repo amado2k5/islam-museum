@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a093
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a093.md}
 ---
 
-## Summary
-Al 'Imran 3:93 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "İsrail Çocukları için tüm yiyecekler kanundur" — Bu konuda Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Wahidi's heading: «كل الطعام كان حلا لبني إسرائيل».
+Ebu Ruq ve El-Kalbi şöyle dediler: Peygamber'in İbrahim'in dinine dayandığını söylediğinde vahyedildi ve Yahudiler sordular: Deve eti ve süt nasıl yersin? Peygamber dedi ki: "Bu İbrahim için yasaldı, biz de bunu yasal yaparız." Yahudiler dediler ki: Bugün her şey yasak oldu çünkü bize ulaşana kadar Nuh ve İbrahim'in üzerindeydi. Sonra Allah onları inkar etti: {İsrailoğulları için tüm yiyecekler zahalettir} (ayet).
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 93. ayet. Ayet [[passage/quran-3-93|3-93]].
 
-قال أبو روق والكلبي: نزلت حين قال النبي- إنه على ملة إبراهيم، فقالت اليهود: كيف وأنت تأكل لحوم الإبل وألبانها؟ فقال النبي- "كان ذلك حلالا لإبراهيم، فنحن نحله"، فقالت اليهود: كل شي، أصبحنا اليوم نحرمه فإنه كان على نوح وإبراهيم حتى انتهى إلينا، فأنزل الله- تكذيبا لهم: {كل الطعام كان حلا لبني إسرائيل} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-93|Kur'an 3-93]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 3:93'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 3:93} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:93}

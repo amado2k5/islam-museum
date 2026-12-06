@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2703
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2703.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said that Umar ibn al-Khattab came upon Jabir ibn Abdallah carrying meat. He said: what is this? Jabir said: Commander of the Faithful, we craved meat, so I bought some meat for a dirham. Umar said: does not one of you want to empty his belly against his neighbour or his cousin? He cited the verse of Surah al-Ahqaf about the good things that are used up in the life of this world. {cite:muwatta-maruf-1997 p.525}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/jabir-ibn-abdallah|Jabir ibn Abdallah]]. Built on in the chapters on [[concept/taam|food (taam)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that Umar ibn Al-Khattab met Jabir ibn Abdullah with a meat porter, and he said: What is this? He said: O Commander of the Faithful, we have grown up with meat, so I bought meat for a dirham. Umar said: Does any of you want to fold his belly away from his neighbor or cousin? He cited the verse from Surah Al-Ahqaf regarding the good things that are lost in this worldly life. {cite:muwatta-maruf-1997 p.525}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/jabir-ibn-abdallah|jabir ibn abdallah]]. And it is built on it in doors [[concept/taam|taam]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2703. {cite:muwatta-maruf-1997 2703} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2703}

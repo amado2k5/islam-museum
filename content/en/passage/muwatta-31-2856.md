@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2856
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2856.md}
 ---
-## Summary
-It reached Malik that the Messenger of God said: charity is not lawful for the family of Muhammad; it is only the filth of people. The editor notes Ibn Abd al-Barr's view that Malik narrated it connected, that Said ibn Dawud ibn Abi Zunbar and Juwayriya ibn Asma narrated it so from him, and that it is in Muslim's Sahih through a route from Juwayriya. {cite:muwatta-maruf-1997 p.600}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]].
+## Summary
+Malik heard that the Messenger of Allah said: Charity is not lawful for the family of Muhammad; it is only the filth of people. The verifier mentions the statement of Ibn Abd al-Barr that Malik narrates the hadith with a musnad, and that Sa'id ibn Dawud ibn Abi Zanbar and Juwayriyah ibn Asma' narrated from him as well, and that it is in Sahih Muslim through the Juwayriyah chain. {cite:muwatta-maruf-1997 p.600}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2856. {cite:muwatta-maruf-1997 2856} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2856}

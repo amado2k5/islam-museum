@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1462
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1462.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id from al-Qasim ibn Muhammad: two grandmothers came to Abu Bakr al-Siddiq, and he wanted to give the sixth to the one on the mother's side. A man of the Ansar said to him: you leave the one who, if she died while he was alive, he would inherit from her. So Abu Bakr gave the sixth between the two of them. {cite:muwatta-maruf-1997 p.15}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]] and [[person/abu-bakr|Abu Bakr al-Siddiq]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from al-Qasim ibn Muhammad that he said: The two grandmothers came to Abu Bakr al-Siddiq, who wanted to give one-sixth to the one from the mother's side. A man from the Ansar said to him, 'Do you not leave the one whom, if he dies while alive, he inherits it?' Abu Bakr placed the one-sixth between them. {cite:muwatta-maruf-1997 p.15}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/abu-bakr|Abu Bakr al-Siddiq]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1462. {cite:muwatta-maruf-1997 1462} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1462}

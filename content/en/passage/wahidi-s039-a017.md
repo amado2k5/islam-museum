@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a017
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s039-a017.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of az-Zumar 39:17, narrated from the Companion generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And those who avoid Taghut (false god) that they worship it" — It is mentioned in "Reasons for the Revelation of the Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «والذين اجتنبوا الطاغوت أن يعبدوها».
+Ibn Zayd said: It was revealed concerning three people who were in the pre-Islamic era saying: There is no god but Allah: Zayd ibn Amr, Abu Dharr al-Ghifari, and Salman al-Farsi.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Az-Zumar, verse 17. The verse [[passage/quran-39-17|39-17]].
 
-قال ابن زيد: نزلت في ثلاثة أنفار كانوا في الجاهلية يقولون: لا إله إلا الله وهم زيد بن عمرو وأبو ذر الغفاري وسلمان الفارسي.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-39-17|Qur'an 39-17]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 39:17. {cite:asbab-nuzul-wahidi-shamela-11314 39:17} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 39:17}

@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a204
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a204.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:204, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And among the people is he who pleases you" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ومن الناس من يعجبك».
+And among the people is the one you like. Ibn Abi Hatim narrated from the path of Saeed or Ikrimah from Ibn Abbas who said when the company in which Asim and Marthad was hit, he said, two men from the hypocrites, woe to these fascinated ones who perished like this; they neither stayed with their families nor delivered the message of their companion. Then Allah revealed, and among the people are those whose words you like. Ibn Jarir narrated from Al-Suddi, who said: It was revealed about Al-Akhnas ibn Shurayq, who came to the Prophet and showed him Islam, and he liked that. Then he went out and passed by crops belonging to a group of Muslims and the Reds, and burned the crops and cut off the donkeys, so Allah revealed the verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 204. The verse [[passage/quran-2-204|2-204]].
 
-ومن الناس من يعجبك الآية أخرج ابن أبي حاتم من طريق سعيد أو عكرمة عن ابن عباس قال لما أصيبت السرية التي فيها عاصم ومرثد قال رجلان من المنافقين يا ويح هؤلاء المفتونين الذين هلكوا هكذا لا هم قعدوا في أهليهم ولا هم ادوا رسالة صاحبهم فأنزل الله ومن الناس من يعجبك قوله الآية وأخرج ابن جرير عن السدي قال نزلت في الأخنس بن شريق أقبل إلى النبي وأظهر له الإسلام فأعجبه ذلك منه ثم خرج فمر بزرع لقوم من المسلمين وحمر فأحرق الزرع وعقر الحمر فأنزل الله الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-204|Qur'an 2-204]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:204. {cite:lubab-nuqul-shamela-2247 2:204} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:204}

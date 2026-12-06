@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1330
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1330.md}
 ---
-## موجز
-مالک یحییٰ بن سعید سے روایت کرتے ہیں کہ رسول اللہ بیٹھے ہوئے تھے، اور مدینہ میں ایک قبر کھودی جا رہی تھی، ایک شخص نے قبر میں جھانک کر کہا: مومن کی آرام گاہ کتنی بری ہے! رسول اللہ نے فرمایا: تم نے برا کہا۔ اس شخص نے کہا: یا رسول اللہ! میری مراد یہ نہ تھی، میں تو اللہ کی راہ میں قتل ہونا چاہتا تھا۔ رسول اللہ نے فرمایا: اللہ کی راہ میں قتل کا کوئی مثل نہیں، زمین پر ایسی کوئی جگہ نہیں جہاں میری قبر ہونا مجھے اس سے زیادہ پسند ہو، تین بار۔ {cite:muwatta-maruf-1997 p.595}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[place/medina|مدینہ المنورہ]]۔ ویُبنی علیه فی ابواب [[practice/jihad|جہاد]]، و[[concept/shahada|شہادت]]۔
+## خلاصہ
+مالک یحییٰ ابن سعید سے روایت کرتے ہیں کہ رسول اللہ مدینہ میں بیٹھے تھے اور قبر کھودی جا رہی تھی۔ ایک آدمی نے قبر میں دیکھا اور کہا، 'ایک مومن کے لیے کتنی بدترین جگہ ہے۔' رسول اللہ نے کہا، 'تم نے کیا کہا، کیا کہا؟' اس شخص نے کہا، 'میرا ارادہ نہیں تھا، اے رسول اللہ؛ میں صرف اللہ کی راہ میں قتل ہونا چاہتا تھا۔' رسول اللہ نے فرمایا، 'زمین پر کوئی جگہ میرے لیے میری قبر سے زیادہ محبوب نہیں ہے۔' {cite:muwatta-maruf-1997 p.595}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[place/medina|مدینہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/jihad|jihad]]، و [[concept/shahada|دونوں سرٹیفیکیٹس]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1330 میں موجود ہے۔ {cite:muwatta-maruf-1997 1330} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1330}

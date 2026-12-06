@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1426
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-11-1426.md}
 ---
-## موجز
-مالک کہتے ہیں: ہمارے ہاں اس پر اجماع ہے کہ اگر کوئی مسلمان مجوسی کا تند کتا چھوڑے اور وہ شکار کرے یا مار دے، تو اگر وہ تربیت یافتہ ہو تو اس شکار کا کھانا حلال ہے اور اس میں کوئی حرج نہیں، خواہ مسلمان نے اسے ذبح نہ کیا ہو۔ اس کی مثال ایسی ہے جیسے مسلمان مجوسی کی چھری سے ذبح کرے یا اس کی کمان یا تیر سے مارے، تو اس کا شکار اور ذبیحہ حلال ہے۔ اور اگر مجوسی مسلمان کا تند کتا کسی شکار پر چھوڑے اور وہ اسے پکڑ لے، تو وہ نہ کھایا جائے گا جب تک اسے ذبح نہ کیا جائے۔ {cite:muwatta-maruf-1997 p.638}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، کتاب الصید]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[group/majus|المجوس]]۔ ویُبنی علیه فی ابواب [[practice/sayd|الصید]]، و[[practice/dhabh|الذبح]]۔
+## خلاصہ
+اس معاملے کے مالک پر ہمارا اتفاق ہے کہ اگر کوئی مسلمان کوئی سخت جادوی کتا بھیجے تو وہ پکڑا جاتا ہے یا مار دیا جاتا ہے۔ اگر وہ کتا ہے تو وہ شکار جائز اور جائز کھاتا ہے، چاہے مسلمان اسے نقصان نہ پہنچائے۔ اسی طرح، مسلمان جادوگر کی تلوار سے ذبح کرتا ہے یا اپنا تیر یا کمان پھینک کر اس سے قتل کرتا ہے، اس لیے اس کا شکار اور ذبح جائز ہے۔ اگر جادوگر کسی سخت مسلمان کتے کو شکار پر بھیجے اور پکڑ لے تو اسے صرف ذبح کیے جانے کے لیے کھایا جائے گا۔ {cite:muwatta-maruf-1997 p.638}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-11-sayd|المواطہ، کتاب شکار]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[group/majus|majus]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sayd|sayd]]، و [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1426 میں موجود ہے۔ {cite:muwatta-maruf-1997 1426} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1426}

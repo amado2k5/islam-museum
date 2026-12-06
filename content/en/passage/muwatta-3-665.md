@@ -2,10 +2,15 @@
 id: passage/muwatta-3-665
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-665.md}
 ---
-## Summary
-A saying of Malik regarding gold and silver held in common by partners: whoever's share reaches twenty dinars in coin or two hundred dirhams owes zakat on it; whoever's share falls short owes none; and if all their shares together reach the threshold but they differ, zakat is taken from each person in proportion to his share, if each share contains what zakat is due on, citing the Prophet's words that there is no charity on fewer than five ounces of silver. Malik said: this is the most beloved to me of what I have heard. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.338}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad|Muhammad]]. Built on in the chapters on [[practice/zakat|zakat]] and [[concept/nisab|minimum threshold (nisab)]].
+## Summary
+A statement from Malik regarding gold and paper that applies between partners: Whoever has a share of twenty dinars in kind or two hundred dirhams from them must pay zakat, and whoever has less than that, no zakat is due on them. Even if their shares all reach the nisab and vary, they should be taken from each person according to their share, if each share has enough to pay zakat. The Prophet's statement that there is no charity for less than five ounces of paper is used as evidence. Malik says: This is the most beloved thing I have heard. The verifier mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.338}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad|Mohammed]]. And it is built on it in doors [[practice/zakat|Zakat]]، و [[concept/nisab|nisab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 665. {cite:muwatta-maruf-1997 665} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 665}

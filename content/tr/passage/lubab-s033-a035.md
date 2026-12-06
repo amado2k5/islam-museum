@@ -2,17 +2,17 @@
 id: passage/lubab-s033-a035
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s033-a035.md}
 ---
 
-## Summary
-al-Ahzab 33:35 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, yüce olan: "Gerçekten de Müslümanlar" — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında yer alır:
 
-The verse, in al-Suyuti's heading: «إن المسلمين».
+Gerçekten de, Müslümanlar, ayet (K) ve El-Tirmidi, İkrime aracılığıyla Üm Ömerre El-Ensari'nin Peygamber'e gelip, 'Erkeklerden başka hiçbir şey görmüyorum, kadınların da hiçbir şey söylediğini görmüyorum.' dediğini iyi derecelendirdiler. Böylece Müslümanlar ve Müslüman kadınların (K) ayetinde anıldığı vahyedildi. El-Teberni, İbn Abbas'tan iyi bir zincirle rivayet etti ve şöyle dedi: Kadınlar, 'Ey Allah'ın Elçimi, neden iman eden erkekleri hatırlıyor da iman eden kadınları hatırlıyor?' : Müslümanlar ve Müslüman kadınların ayet olduğu inkar edilmiştir. Üm Selama'nın hadisi daha önce İmran suresinin sonunda anılmıştır. İbn Saad Qatada'dan rivayet eder ki, Peygamber'in eşleri anıldığında kadınlar, 'Aramızda iyiler olsaydı, onları hatırlardık.' demiştir. Böylece Allah 'Gerçekten Müslümanlar ve Müslüman kadınlar' ayetini indirmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Ahzab Suresi, 35. ayet. Ayet [[passage/quran-33-35|33-35]].
 
-إن المسلمين الآية ⁦(ك)⁩ وأخرج الترمذي وحسنه من طريق عكرمة عن أم عمارة الأنصاري أنها أتت النبي فقالت ما أرى كل شئ الا للرجال وما أرى النساء يذكرن بشئ فنزلت إن المسلمين والمسلمات الآية ⁦(ك)⁩ وأخرج الطبراني بسند لا بأس به عن ابن عباس قال قالت النساء يا رسول الله ما باله يذكر المؤمنين ولا يذكر المؤمنات فنزلت إن المسلمين والمسلمات الآية وتقدم حديث أم سلمة في آخر سورة آل عمران وأخرج ابن سعد عن قتادة قال لما ذكر أزواج النبي قالت النساء لو كان فينا خير لذكرنا فأنزل الله إن المسلمين والمسلمات الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-33-35|Kur'an 33-35]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 33:35'te geçer. {cite:lubab-nuqul-shamela-2247 33:35} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 33:35}

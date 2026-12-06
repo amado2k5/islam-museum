@@ -49,3 +49,4 @@ provenance:
 status: { review: published, completeness: 3 }
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "From text: Saudi (nationality adjective); broad association, flagged for review.", sources: [source/wikipedia-abd-al-razzaq-al-badr-ar, source/wikipedia-abd-al-razzaq-al-badr-en, source/wikidata-abd-al-razzaq-al-badr, source/youtube-sheikhalbadr], confidence: low }
+  - { type: authored, target: work/azwaj-al-nabi, note: "author of the work Azwaj al-Nabi — Abd al-Razzaq al-Badr; the work record's authors field names this record", sources: [source/azwaj-nabi] }

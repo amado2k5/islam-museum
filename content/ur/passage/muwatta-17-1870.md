@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1870
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1870.md}
 ---
-## موجز
-مالک نے کہا: ہمارے ہاں اس پر اتفاق ہے جس میں کوئی اختلاف نہیں کہ جو شخص غلہ خریدے، گندم، جو، سلت، مکئی، دخن، یا کوئی دالیں، یا ان جیسی چیز جس میں زکاۃ واجب ہو، یا تمام سالن کی چیزیں: زیتون کا تیل، گھی، شہد، سرکہ، پنیر، تل کا تیل، دودھ اور اس جیسے سالن، تو خریدار ان میں سے کوئی چیز اس وقت تک نہ بیچے جب تک اس پر قبضہ کر کے اسے پورا وصول نہ کر لے۔ {cite:muwatta-maruf-1997 p.169}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارا معاہدہ اور بلا اختلاف یہ ہے کہ جو کوئی بھی خوراک خریدے—گندم یا جو، نمک، مکئی، تمباکو، یا کچھ کپاس کے دانے یا کپاس جیسی کوئی چیز—جس پر زکات واجب ہو، یا انسانی جلد کا کوئی حصہ: تیل، گھی، شہد، سرکہ، پنیر، شرج، دودھ اور اسی طرح کی چمڑے۔ خریدار یہ سب کچھ تب تک نہیں بیچتا جب تک وہ اسے لے کر جمع نہ کرے۔ {cite:muwatta-maruf-1997 p.169}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1870 میں موجود ہے۔ {cite:muwatta-maruf-1997 1870} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1870}

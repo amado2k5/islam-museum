@@ -2,17 +2,17 @@
 id: passage/wahidi-s019-a066
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s019-a066.md}
 ---
 
-## Summary
-Maryam 19 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve insan der ki, 'Öldüğümde, kesinlikle beni hayata çıkarırım'" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «ويقول الإنسان أئذا ما مت لسوف أخرج حيا».
+El-Kalbi şöyle dedi: Ebu bin Halef hakkında vahy oldu; yıpranmış kemikleri aldı, eliyle sıyırdı ve dedi ki: Muhammed sana öldükten sonra dirileceğimi söyledi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Meryem suresi, 66. ayet. Ayet [[passage/quran-19-66|19-66]].
 
-قال الكلبي: نزلت في أبي بن خلف حين أخذ عظاما بالية يفتها بيده ويقول: زعم لكم محمد أنا نبعث بعدما نموت.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-19-66|Kur'an 19-66]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarda 19:66'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 19:66} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 19:66}

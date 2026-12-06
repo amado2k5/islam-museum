@@ -2,10 +2,15 @@
 id: passage/muwatta-2-617
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-2-617.md}
 ---
-## موجز
-مالک، نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر جب جنازوں پر نماز پڑھتے تو سلام کہتے یہاں تک کہ ان کے ساتھ والوں کو سنائی دیتا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، عبدالرزاق (6449)، محمد بن الحسن الشیبانی (312) اور یحییٰ بن بکیر نے بیہقی (4/44) کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.315} {cite:muwatta-maruf-1997 p.316}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، کتاب الجنائز]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/salat-al-janaza|صلاۃ الجنازہ]]۔
+## خلاصہ
+مالک نے نافع سے روایت کی ہے کہ عبداللہ ابن عمر جنازوں پر نماز پڑھتے ہوئے سلام کرتے تھے جب تک کہ ان کے پیروکار سن سکیں۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مضرب، عبد الرزاق (6449)، محمد بن الحسن الشیبانی (312)، اور یحییٰ ابن بقییر سے بیان کی ہے جیسا کہ البیحقی (4/44) میں بیان کیا گیا ہے۔ {cite:muwatta-maruf-1997 p.315} {cite:muwatta-maruf-1997 p.316}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-02-janaza|المواطہ، کتاب جنازے]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salat-al-janaza|salat al janaza]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 617 میں موجود ہے۔ {cite:muwatta-maruf-1997 617} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 617}

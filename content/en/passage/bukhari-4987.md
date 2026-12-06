@@ -2,10 +2,15 @@
 id: passage/bukhari-4987
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-4987.md}
 ---
-## Summary
-In the Book of the Virtues of the Qur'an: Hudhayfa's warning from Azerbaijan, the borrowing of Hafsa's pages, the committee of four, the instruction that the text follow Quraysh's dialect, the sending of codices to the regions, and the burning of other versions. It is the full text on the unification of the codex. {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[person/uthman-ibn-affan|Uthman ibn Affan]], [[person/hudhayfa-ibn-al-yaman|Hudhayfa ibn al-Yaman]], [[person/hafsa|Hafsa bint Umar]] and [[person/zayd-ibn-thabit|Zayd ibn Thabit]]. Built on in the chapter on [[event/uthman-standardizes-mushaf|the standardisation of the codex under Uthman]].
+## Summary
+In the book of the virtues of the Qur'an; the warning of Hudhayfah from Azerbaijan, the borrowing of the newspapers of Hafsa and the Committee of the Four, the command of Quraysh to speak their language, sending the Qurans to the provinces and burning the rest — the text of the complete monotheism of the Qur'an. {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[person/uthman-ibn-affan|Othman bin Affan]]، و [[person/hudhayfa-ibn-al-yaman|Hudhayfah ibn al-Yaman]]، و [[person/hafsa|Hafsa bint Omar]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. And it is built on it in doors [[event/uthman-standardizes-mushaf|Unification of the Quran during the Caliphate of Uthman]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference is in its records 4987. {cite:sahih-al-bukhari 4987} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 4987} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 4987}

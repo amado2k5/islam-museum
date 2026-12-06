@@ -2,17 +2,17 @@
 id: passage/wahidi-s067-a013
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s067-a013.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Mulk 67:13, narrated from the Companion generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And conceal your speech or make it public" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «وأسروا قولكم أو اجهروا به».
+Ibn Abbas said: It was revealed about the polytheists who used to harm the Messenger of Allah—Gabriel informed him of what they said about him and what they had done to him. Some of them would say to others: Keep your words hidden so that the God of Muhammad would not be heard.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Mulk, verse 13. The verse [[passage/quran-67-13|67-13]].
 
-قال ابن عباس: نزلت في المشركين كانوا ينالون من رسول الله - فخبره جبريل بما قالوا فيه ونالوا منه، فيقول بعضهم لبعض: أسروا قولكم لئلا يسمع إله محمد.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-67-13|Qur'an 67-13]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its Records 67:13. {cite:asbab-nuzul-wahidi-shamela-11314 67:13} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 67:13}

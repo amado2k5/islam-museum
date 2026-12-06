@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2795
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2795.md}
 ---
-## Summary
-It reached Malik that Umar ibn al-Khattab wanted to leave for Iraq, and Kab al-Ahbar said to him: do not go there, Commander of the Faithful, for it has nine-tenths of sorcery, rebellious jinn, and the incurable disease. The editor considers the report broken and not sound; and if it is sound, Kab transmitted it from the books of the Jews. {cite:muwatta-maruf-1997 p.570}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/kab-al-ahbar|Kab al-Ahbar]].
+## Summary
+Malik heard that Umar ibn al-Khattab wanted to go to Iraq, so Ka'b al-Ahbar said to him: Do not go there, O Commander of the Faithful, for it contains nine-tenths of magic, sinful jinn, and chronic disease. The researcher believes that the narration is disconnected and not authentic, and if authentic, then Ka'b quoted it from Jewish books. {cite:muwatta-maruf-1997 p.570}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/kab-al-ahbar|ink heel]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2795. {cite:muwatta-maruf-1997 2795} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2795}

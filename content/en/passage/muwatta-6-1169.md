@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1169
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1169.md}
 ---
-## Summary
-Malik transmits from Jafar ibn Muhammad, from his father, from Ali ibn Abi Talib, that the Messenger of God slaughtered some of his offering with his own hand, and had others slaughter the rest. The editor notes that Ibn Abd al-Barr said the correct chain is through Jabir, and that Ali's hadith came from Abd al-Rahman ibn Abi Layla from him. {cite:muwatta-maruf-1997 p.528}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[person/jafar-al-sadiq|Jafar ibn Muhammad al-Sadiq]]. Built on in the chapters on [[practice/dhabh|slaughter (dhabh)]] and [[practice/hady|the offering (hady)]].
+## Summary
+Malik narrates from Ja'far ibn Muhammad from his father from Ali ibn Abi Talib that the Messenger of Allah slaughtered part of his sacrificial offering with his own hand and slaughtered part of others. The researcher mentions that Ibn Abd al-Barr said the authentic chain is Jabir, and that the hadith of Ali came from Abd al-Rahman ibn Abi Layla from him. {cite:muwatta-maruf-1997 p.528}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]، و [[person/jafar-al-sadiq|Jaafar bin Muhammad Al-Sadiq]]. And it is built on it in doors [[practice/dhabh|dhabh]]، و [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1169. {cite:muwatta-maruf-1997 1169} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1169}

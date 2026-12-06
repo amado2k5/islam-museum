@@ -2,10 +2,15 @@
 id: passage/muwatta-2-596
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-2-596.md}
 ---
-## Summary
-The first report in the chapter on the shroud of the dead. Malik transmits from Hisham ibn Urwa, from his father, from Aisha, that the Prophet was shrouded in three white Suhuli garments, with no shirt and no turban. The editor notes it was transmitted from Malik by Abu Musab, Ibn Hibban and al-Baghawi, Ismail ibn Abi Uways in al-Bukhari, Suwayd, al-Qanabi, Ibn Wahb, and Qutayba in al-Nasai, and al-Shafii in the Musnad and al-Umm, and clarifies that the Suhuli are cotton garments made in Yemen. {cite:muwatta-maruf-1997 p.307}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-02-janaza|the Muwatta, Book of Funerals]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[place/yemen|Yemen]], [[person/al-bukhari|al-Bukhari]], [[event/burial-of-the-prophet|the burial of the Prophet]]. Built on in the chapters on [[practice/takfin|shrouding]].
+## Summary
+The first hadith is in the chapter on what was mentioned about the shroud of the deceased. Malik narrates it from Hisham ibn Urwah from his father from Aisha that the Prophet was shrouded in three white sahluli garments without a shirt or turban. The verifier mentions that he narrated it from Malik Abu Mus'ab and through his chain Ibn Hibban, Al-Baghawi, Ismail ibn Abi Uways according to Al-Bukhari (1273), Suwayd, Al-Qa'nabi, Ibn Wahb, Qutaybah according to Al-Nasa'i (4/35), and Al-Shafi'i in Al-Musnad and Al-Umm, and explains that the Sahuliyya are cotton garments made in Yemen. {cite:muwatta-maruf-1997 p.307}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-02-janaza|Al-Muwatta, Book of Funerals]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[place/yemen|Yemen]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]]، و [[event/burial-of-the-prophet|The Burial of the Prophet]]. And it is built on it in doors [[practice/takfin|takfin]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 596. {cite:muwatta-maruf-1997 596} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 596}

@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2250
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2250.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں حکم یہ ہے کہ ایسے شخص کا آزاد کرنا جائز نہیں جس پر ایسا قرض ہو جو اس کے سارے مال کو گھیر لے۔ اور کم سن لڑکے کا آزاد کرنا جائز نہیں یہاں تک کہ وہ بالغ ہو جائے یا بالغ ہونے کی حد کو پہنچ جائے، اور اس کا آزاد کرنا جائز نہیں جس پر اس کے مال میں سرپرستی ہو، اگرچہ وہ بلوغ کو پہنچ جائے، یہاں تک کہ وہ اپنے مال کا خود انتظام کرنے لگے۔ {cite:muwatta-maruf-1997 p.328}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/itq|عتق]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارا حکم یہ ہے کہ جس شخص پر اس کی دولت کے گرد قرض ہو رہا ہو اسے آزاد کرنا جائز نہیں، اور نہ ہی یہ جائز ہے کہ وہ لڑکے کو بلوغت تک نہ پہنچ جائے یا خواب دیکھنے والے کی حد تک نہ پہنچ جائے، اور نہ ہی سرپرست کے لیے جائز ہے کہ وہ اسے اس کی دولت سے آزاد کرے، چاہے وہ بلوغت کو پہنچ جائے جب تک کہ وہ اپنی دولت واپس نہ کر دے۔ {cite:muwatta-maruf-1997 p.328}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/itq|itq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2250 میں موجود ہے۔ {cite:muwatta-maruf-1997 2250} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2250}

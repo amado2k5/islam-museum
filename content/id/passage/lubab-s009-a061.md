@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a061
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s009-a061.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Bara'a (at-Tawba) 9:61, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan di antara mereka adalah mereka yang menyakiti Nabi" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «ومنهم الذين يؤذون النبي».
+Dan di antara mereka adalah mereka yang menyakiti Nabi. Ibn Abi Hatim menceritakan dari Ibn Abbas yang berkata: Nabatal ibn al-Harith biasa datang kepada Rasulullah, duduk bersamanya, mendengarkan, dan menyampaikan pidatonnya kepada orang-orang munafik, maka Allah wahyukan dan di antara mereka adalah mereka yang menyakiti Nabi.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Bara'ah, ayat 61. Ayat [[passage/quran-9-61|9-61]].
 
-ومنهم الذين يؤذون النبي الآية اخرج ابن أبي حاتم عن ابن عباس قال كان نبتل بن الحرث يأتي رسول الله فيجلس إليه فيسمع منه وينقل حديثه إلى المنافقين فأنزل الله ومنهم الذين يؤذون النبي الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-9-61|Al-Qur'an 9-61]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 9:61. {cite:lubab-nuqul-shamela-2247 9:61} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 9:61}

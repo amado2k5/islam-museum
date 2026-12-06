@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1269
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1269.md}
 ---
-## Summary
-Malik transmits from Ibrahim ibn Abi Ablah, from Talha ibn Ubaydallah ibn Kariz, that the Messenger of God said: Satan was never seen on any day smaller, more humiliated, more contemptible, or more enraged than on the day of Arafat; that is only because of what he sees of the descent of mercy and God's pardon of great sins, except what was seen on the day of Badr. It was asked: what did he see on the day of Badr? He said: he saw Gabriel arranging the angels. The editor notes that the hadith is relayed. {cite:muwatta-maruf-1997 p.564}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/ibrahim-ibn-abi-ablah|Ibrahim ibn Abi Ablah]], [[person/talha-ibn-ubaydallah-ibn-kariz|Talha ibn Ubaydallah ibn Kariz]], [[place/arafat|Arafat]]. Built on in the chapters on [[practice/hajj|the pilgrimage (hajj)]].
+## Summary
+Malik narrates from Ibrahim ibn Abi Abla from Talhah ibn Ubayd Allah ibn Kurayz that the Messenger of Allah said: Satan was never seen on a day when he was smaller, not more defeated, not more insignificant, nor more angry than him on the Day of Arafah. That was only because he saw mercy descend and Allah pardons major sins, except for what was seen on the Day of Badr. It was asked: And what did he see on the Day of Badr? He said: Did he not see Gabriel dispersing the angels? And the verifier mentions that he was sent (sent as a messenger). {cite:muwatta-maruf-1997 p.564}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/ibrahim-ibn-abi-ablah|ibrahim ibn abi ablah]]، و [[person/talha-ibn-ubaydallah-ibn-kariz|talha ibn ubaydallah ibn kariz]]، و [[place/arafat|Arafat]]. And it is built on it in doors [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1269. {cite:muwatta-maruf-1997 1269} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1269}

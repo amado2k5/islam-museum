@@ -16,6 +16,8 @@ summary:
   tr: "\"Peygamberlerin Hikayeleri\"nin yazarı, Leiden baskısından (Burbal Press 1932-1933) Ishaq Kahane tarafından düzenlenmiştir; hakkında kapsamlı bir biyografi henüz oluşturulmamıştır ve henüz tanınmamıştır, sadece dilbilgici Ali ibn Hamza al-Kisai (ö. 189 Hicri) hariç."
   id: "Penulis \"Kisah Para Nabi,\" yang disunting oleh Ishaq Kahane dari edisi Leiden (Burbal Press 1932-1933); biografi panjang tentangnya belum ditetapkan, dan ia belum ditetapkan, kecuali Ali ibn Hamza al-Kisai sang ahli tata bahasa (wafat 189 H)."
 wings: [people]
+relations:
+  - { type: authored, target: work/qisas-al-anbiya-kisai, note: "author of the work Qisas al-Anbiya — Muhammad ibn Abdallah al-Kisai; the work record's authors field names this record", sources: [source/qisas-al-anbiya-kisai-kahana] }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Flash High)" }
 provenance:
   layer: own-research

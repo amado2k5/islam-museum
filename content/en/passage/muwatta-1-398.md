@@ -2,10 +2,15 @@
 id: passage/muwatta-1-398
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-398.md}
 ---
-## Summary
-A report from Malik that he was told Abdullah ibn Abbas shortened the prayer over a distance like that between Mecca and Ta'if, between Mecca and Usfan, and between Mecca and Jeddah. Malik says that is four postal stages, and that it is the distance at which he most likes the prayer to be shortened. The editor notes that Abu Mus'ab, Suwayd and Yahya ibn Bukayr transmitted it, that al-Shafi'i, Abd al-Razzaq and Ibn Abi Shayba transmitted similar reports from Ibn Abbas, and that al-Daraqutni transmitted it raised, which is not sound raised. {cite:muwatta-maruf-1997 p.211} {cite:muwatta-maruf-1997 p.212}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]], [[person/malik-ibn-anas|Malik ibn Anas]], [[place/mecca|Mecca]], [[place/taif|Ta'if]], [[place/usfan|Usfan]] and [[place/jeddah|Jeddah]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report on the issue of what requires shortening the prayer: Malik narrates that he heard that Abdullah ibn Abbas used to shorten prayer in a way like Mecca and Taif, in a place between Mecca and Usfan, and in a time between Mecca and Jeddah; Malik says this is four cold days, and it is the most beloved time for him to shorten prayer. The verifier mentions that he narrated it from Malik Abu Mus'ab, Suwayd, and Yahya ibn Bukayr, and that Al-Shafi'i, Abd al-Razzaq, and Ibn Abi Shaybah narrated reports from Ibn Abbas with its meaning, and that Al-Daraqutni narrated it as a marfu' (marfu' type) but it is not authentic as a marfu' (marfu') form. {cite:muwatta-maruf-1997 p.211} {cite:muwatta-maruf-1997 p.212}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/mecca|Mecca]]، و [[place/taif|Taif]]، و [[place/usfan|Asfan]]، و [[place/jeddah|Jeddah]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,398. {cite:muwatta-maruf-1997 1.398} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.398}

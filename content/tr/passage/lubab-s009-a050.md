@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a050
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s009-a050.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:50 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Yüce Adam'ın sözü: "Başınıza iyi bir iş gelirse" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «إن تصبك حسنة».
+Başınıza bir iyilik gelirse, ayet iyidir. İbn Ebi Hatim, Cabir bin Abdullah'tan rivayet etmiştir: Medine'de kalan münafıklar, Peygamber hakkında kötü haberler vermeye başladılar, Muhammed ve sahabelerinin yolculuklarında büyük çaba gösterip öldüklerini, bu yüzden hadislerinin sahte olduğunu duyduklarını ve Peygamber ile sahabelerinin iyiliğinin zarar gördüğünü söylediler. Bunun üzerine Allah vahyetti: "Başınıza bir iyilik gelirse, onlara zarar verir."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Sure-Bera'ah, 50. ayet. Ayet [[passage/quran-9-50|9-50]].
 
-إن تصبك حسنة الآية أخرج ابن أبي حاتم عن جابر ابن عبد الله قال جعل المنافقون الذين تخلفوا بالمدينة يخبرون عن النبي أخبار السوء يقولون إن محمدا وأصحابه قد جهدوا في سفرهم وهلكوا فبلغهم تكذيب حديثهم وعافية النبي وأصحابه فساءهم ذلك فأنزل الله إن تصبك حسنة تسؤهم الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-9-50|Kur'an 9-50]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 9:50'de yer alır. {cite:lubab-nuqul-shamela-2247 9:50} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 9:50}

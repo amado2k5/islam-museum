@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a062
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a062.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:62, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "Indeed, those who believe and those who are Jews" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «إن الذين آمنوا والذين هادوا».
+Indeed, those who believe and those who are Jews [62] (K) Ibn Abi Hatim and Al-Adani narrated in their Musnad from the route of Ibn Abi Nujayh from Mujahid who said: Salman said: I asked the Prophet about people of religion with whom I was with them, and I mentioned their prayers and worship, and it was revealed that those who believed and those who were Jews The verse was revealed. Al-Wahidi narrated through Abdullah bin Kathir from Mujahid who said: When Salman told the Messenger of Allah the story of his companions, he said, 'They are in the Fire.' Salman said, 'Then the earth became dark, so it was revealed: Indeed, those who believed and those who were Jews grieved to His saying.' He said, 'It is as if a mountain has been uncovered from me.' Ibn Jarir and Ibn Abi Hatim narrated from Al-Suddi, who said: This verse was revealed about the companions of Salman al-Farisi.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 62. The verse [[passage/quran-2-62|2-62]].
 
-إن الذين آمنوا والذين هادوا [62] ⁦(ك)⁩ أخرج ابن أبي حاتم والعدني في مسنده من طريق ابن أبي نجيح عن مجاهد قال قال سلمان سألت النبي عن أهل دين كنت معهم فذكرت من صلاتهم وعبادتهم فنزلت إن الذين آمنوا والذين هادوا الآية وأخرج الواحدي من طريق عبد الله بن كثير عن مجاهد قال لما قص سلمان على رسول الله قصة أصحابه قال هم في النار قال سلمان فأظلمت على الأرض فنزلت إن الذين آمنوا والذين هادوا إلى قوله يحزنون قال فكأنما كشف عني جبل وأخرج ابن جرير وابن أبي حاتم عن السدي قال نزلت هذه الآية في أصحاب سلمان الفارسي
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-62|Qur'an 2-62]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:62. {cite:lubab-nuqul-shamela-2247 2:62} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:62}

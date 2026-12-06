@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1259
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1259.md}
 ---
-## موجز
-مالک اس شخص کے بارے میں کہتے ہیں جو محرم کے لیے ممنوع کپڑے پہننا چاہے، یا بال کتروائے، یا بغیر ضرورت خوشبو لگائے، اس بنا پر کہ فدیے کا خرچ اس پر آسان ہے: کسی کے لیے ایسا کرنا مناسب نہیں، یہ رخصت صرف ضرورت کے لیے ہے، اور جو ایسا کرے اس پر فدیہ ہے۔ {cite:muwatta-maruf-1997 p.560}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]، و[[practice/ihram|احرام]]، و[[practice/taqsir|تقصیر]]۔
+## خلاصہ
+مالک فرماتے ہیں کہ جو شخص کپڑے پہننا چاہتا ہے، اس کے بارے میں احرام میں کوئی شخص غیر ضروری طور پر نہ پہنے، نہ بال کٹوائے، نہ خوشبو چھوئے، کیونکہ تاوان ادا کرنا پڑتا ہے، تو کوئی ایسا نہ کرے؛ بلکہ یہ زیادہ نرم ہے، مجبوری کے تحت، اور جو ایسا کرے اسے فدیہ ادا کرنی چاہیے۔ {cite:muwatta-maruf-1997 p.560}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]]، و [[practice/ihram|ihram]]، و [[practice/taqsir|taqsir]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1259 میں موجود ہے۔ {cite:muwatta-maruf-1997 1259} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1259}

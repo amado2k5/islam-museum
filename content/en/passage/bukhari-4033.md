@@ -2,10 +2,15 @@
 id: passage/bukhari-4033
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-4033.md}
 ---
-## Summary
-In the Book of the Obligation of the Fifth: the account of al-Abbas and Ali asking Umar about the Prophet's inheritance from the lands of Banu al-Nadir, Khaybar and Fadak. It contains the rule "we do not inherit; what we leave is charity", and Umar's decision on the three estates of the Prophet and how they were to be spent. It is one of the best-known texts on the dispute between al-Abbas and Ali, and then between them and Abu Bakr and Umar. {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[concept/fay|fay]], [[event/expedition-of-banu-al-nadir|the expedition against Banu al-Nadir]], [[place/fadak|Fadak]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/abbas-ibn-abd-al-muttalib|al-Abbas ibn Abd al-Muttalib]] and [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]].
+## Summary
+In the book 'The Duty of Khums,' the story of the question between Abbas and Ali before Umar about the Prophet's inheritance from the lands of Banu Nadir and Khaybar and Fadak, and it includes the principle 'We do not inherit; what we leave is charity,' and Umar's establishment of the Prophet's three purities and the ways in which they were allocated. Among the most famous texts of disagreement between Abbas and Ali and between Abu Bakr and then Umar. {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[concept/fay|Al-Fay'a]]، و [[event/expedition-of-banu-al-nadir|The Battle of Banu al-Nadir]]، و [[place/fadak|Fadak]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/abbas-ibn-abd-al-muttalib|Al-Abbas ibn Abdul Muttalib]]، و [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference is in its records 4033. {cite:sahih-al-bukhari 4033} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 4033} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 4033}

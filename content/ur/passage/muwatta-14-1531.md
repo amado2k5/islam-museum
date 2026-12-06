@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1531
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1531.md}
 ---
-## موجز
-مالک، ابو الزبیر المکی سے روایت کرتے ہیں کہ عمر بن الخطاب کے پاس ایسا نکاح لایا گیا جس پر صرف ایک مرد اور ایک عورت نے گواہی دی تھی، تو انہوں نے فرمایا: یہ خفیہ نکاح ہے، میں اسے جائز نہیں مانتا، اور اگر میں اس سے پہلے ہوتا تو اس پر رجم کرتا۔ {cite:muwatta-maruf-1997 p.42}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abu-al-zubayr-al-makki|ابو الزبیر المکی]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک ابو الزبیر المکی سے روایت کرتے ہیں کہ عمر بن خطاب کو ایک شادی کے لیے لایا گیا جس کی گواہی صرف ایک مرد اور ایک عورت نے دی، تو انہوں نے کہا: یہ خفیہ شادی ہے، اور میں اسے اجازت نہیں دیتا۔ اگر میں نے یہ بات سامنے کی ہوتی تو میں اسے پتھر مار دیتا۔ {cite:muwatta-maruf-1997 p.42}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abu-al-zubayr-al-makki|abu al zubayr al makki]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1531 میں موجود ہے۔ {cite:muwatta-maruf-1997 1531} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1531}

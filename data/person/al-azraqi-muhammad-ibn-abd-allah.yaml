@@ -33,3 +33,4 @@ provenance:
 died: { edtf: "837", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Tarikh Baghdad" }
 relations:
   - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(مكي)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: authored, target: work/akhbar-makkah-al-azraqi, note: "author of the work Akhbar Makkah wa-ma Jaa Fiha min al-Athar — al-Azraqi; the work record's authors field names this record", sources: [source/azraqi-akhbar-makka] }

@@ -2,17 +2,17 @@
 id: passage/lubab-s017-a028
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s017-a028.md}
 ---
 
-## Summary
-al-Isra 17:28 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Yoksa ona maruz kalırsınız" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «وإما تعرضن».
+Ayete gelince, Said ibn Mansur Ata al-Khurasani'den Muzaynah'tan bazı kişilerin Allah'ın Elçi'ni taşıyarak geldiğini rivayet etti ve dedi ki, 'Sizi taşıyacak bir şey bulamıyorum.' Sonra yüz döndüler, gözleri üzüntü yaşlarıyla doldu. Bunun Allah'ın Resulef'in öfkesinden kaynaklandığını sandılar, Allah da vahiy etti. Ama eğer ayetin merhametini dilemek için onlardan uzaklaşırsanız, İbn Cerrah el-Dahhak'tan şöyle rivayet etti: 'Peygamber'e fakirlerden dileyenler hakkında indirilmiştir.'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], İsra suresi, 28. ayet. Ayet [[passage/quran-17-28|17-28]].
 
-وإما تعرضن الآية أخرج سعيد بن منصور عن عطاء الخراساني قال جاء ناس من مزينة يستحملون رسول الله فقال لا أجد ما أحملكم عليه فتولوا وأعينهم تفيض من الدمع حزنا ظنوا ذلك من غضب رسول الله فأنزل الله وإما تعرضن عنهم ابتغاء رحمة الآية وأخرج ابن جرير عن الضحاك قال نزلت فيمن كان يسأل النبي من المساكين
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-17-28|Kur'an 17-28]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 17:28'de yer alır. {cite:lubab-nuqul-shamela-2247 17:28} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 17:28}

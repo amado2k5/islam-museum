@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1139
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1139.md}
 ---
-## موجز
-مالک سے پوچھا گیا کہ ایک شخص طواف افاضہ بھول گیا یہاں تک کہ وہ مکہ سے نکل کر اپنے شہر لوٹ گیا۔ انہوں نے کہا: اگر اس نے عورتوں سے صحبت نہیں کی تو واپس جا کر طواف افاضہ کرے، اور اگر صحبت کی ہو تو واپس جا کر طواف افاضہ کرے، پھر عمرہ کرے اور ہدی دے۔ اور وہ اپنی ہدی مکہ سے نہ خریدے اور وہیں ذبح کرے، بلکہ اسے وہاں سے ہانکے جہاں سے اس نے عمرہ کیا، یا مکہ میں خریدے اور حل کی طرف نکالے، پھر اسے مکہ ہانک کر لائے اور وہیں ذبح کرے۔ محقق ذکر کرتے ہیں کہ اس کا قول مکہ کے بارے میں ہے۔ {cite:muwatta-maruf-1997 p.517}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]، و[[practice/umrah|عمرہ]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+مالک سے اس شخص کے بارے میں پوچھا گیا جس نے حج کرنا بھول گیا جب تک کہ وہ مکہ چھوڑ کر اپنے وطن واپس نہ آیا۔ انہوں نے فرمایا: اگر اس نے حج نہ کیا تو اسے واپس آنا چاہیے اور پھر قربانی کرنی چاہیے؛ اگر اس نے انہیں نقصان پہنچایا تو واپس آ کر عمرہ ادا کرے اور تحفہ پیش کرے۔ اسے مکہ سے تحفہ خرید کر وہاں ذبح نہیں کرنا چاہیے بلکہ اسے وہاں سے ہٹانا چاہیے جہاں سے عمرہ کیا تھا، یا مکہ سے خرید کر عبادت گاہ لے جا کر مکہ لے جا کر وہاں ذبح کرنا چاہیے۔ {cite:muwatta-maruf-1997 p.517}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]]، و [[practice/umrah|umrah]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1139 میں موجود ہے۔ {cite:muwatta-maruf-1997 1139} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1139}

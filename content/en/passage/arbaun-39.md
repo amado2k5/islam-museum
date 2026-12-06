@@ -2,10 +2,12 @@
 id: passage/arbaun-39
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/arbaun-39.md}
 ---
-## Summary
-Hadith of Ibn Abbas: "God has overlooked for my community error, forgetfulness and what they are forced into". An-Nawawi calls it good. Ibn Rajab explains that the chain via al-Awza'i is apparently sound, but Imam Ahmad rejected it and considered it known only as a mursal report from al-Hasan. {cite:ibn-rajab-jami-ulum-hikam}
 
-## Place in the museum
-Source: [[work/arbaun-nawawi|the Forty Hadith of al-Nawawi]]. Mentions [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapters on [[concept/khata-nisyan|error and forgetfulness]] and [[concept/ikrah|coercion]].
+## Summary
+The hadith of Ibn Abbas that the Messenger of Allah said: "Allah has forgiven my nation the mistakes, forgetfulness, and what they were compelled to do" — which is the thirty-ninth hadith in the forty books of An-Nawawiyyah and in the commentary of Ibn Rajab. Al-Nawawi said a good hadith narrated by Ibn Majah, Al-Bayhaqi, and others; it was narrated by Ibn Majah (2045), Al-Aqili, Al-Tabarani, and Al-Bayhaqi through Al-Awza'i from Ata from Ibn Abbas, and Ibn Hibban, Al-Daraqutni, and others also narrated it from Al-Awza'i from 'Ata' from Ubaid ibn Umair from Ibn Abbas — and this chain is authentic in its apparent meaning The matter and its narrators are all supported by evidence in the two Sahihs, and Al-Hakim said it is authentic according to their conditions; but it has a reason — Imam Ahmad strongly denied it and said it is only narrated from al-Hasan from the Prophet as a mursal (mursal) narration. It was said to Ahmad that al-Walid ibn Muslim narrated from Malik from Nafi' from Ibn Umar the same, but he also rejected it. Abu Hatim al-Razi mentioned the hadith of al-Awza'i, Malik, and the narration of al-Walid from Ibn Lahi'ah from Musa ibn Wardan from Uqbah ibn Amir (Jami' al-Ulum wal-Hikam, pp. 796–809). {cite:ibn-rajab-jami-ulum-hikam}
+
+## Its location in the museum
+Source [[work/arbaun-nawawi|Forty nuclear]]. Mention [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[concept/khata-nisyan|Error and Forgetfulness]]، و [[concept/ikrah|Coercion]].

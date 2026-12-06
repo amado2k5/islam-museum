@@ -2,10 +2,15 @@
 id: passage/muslim-0945
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-0945.md}
 ---
-## موجز
-صحیح مسلم کے کتاب الجنائز کے باب أجر شهود الجنازة میں ابو ہریرہ کی روایت: جو جنازہ پڑھے اس کے لیے ایک قیراط، اور جو دفن تک ساتھ جائے اس کے لیے دو قیراط ہیں؛ اور ابن عمر کا قول: «ہم نے بہت سے قیراط ضائع کر دیے»۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔
+## خلاصہ
+صحیح مسلم میں کتاب جنازہ کے گواہوں کے انعام کے باب میں ابو ہریرہ کی روایت: اس پر نماز پڑھنے والے کے لیے ایک قرت، تدفین تک پیروی کرنے والوں کے لیے دو قرت، اور ابن عمر کا بیان: "ہم نے بہت سے قرات کھو دیے۔" {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ ان کے ریکارڈز 945 میں موجود ہے۔ {cite:sahih-muslim 945} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 945} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 945}

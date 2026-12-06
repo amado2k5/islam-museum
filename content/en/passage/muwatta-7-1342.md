@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1342
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1342.md}
 ---
-## Summary
-Malik transmits from Nafi from Abdullah ibn Umar that the Messenger of God held races between horses that had been trained from al-Hafya, whose end was the Pass of Farewell, and held races between untrained horses from the Pass to the mosque of Banu Zurayq; Abdullah ibn Umar was among those who raced them. The editor notes that al-Hafya and the Pass of Farewell are two places near Medina. {cite:muwatta-maruf-1997 p.600}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[place/medina|Medina]]. Built on in the chapters on [[practice/jihad|jihad]].
+## Summary
+Malik narrates from Nafi' from Abdullah ibn Umar that the Messenger of Allah raced among the horses that had gathered from the Hafi'a, whose length was the Farewell Turn, and he raced among the horses that had not hidden from the Tanya to the Banu Zurayq Mosque, and that Abdullah ibn Umar was among those who raced them. The researcher mentions that the Hafiya and the Farewell Fold are two places near Medina. {cite:muwatta-maruf-1997 p.600}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[place/medina|Medina]]. And it is built on it in doors [[practice/jihad|jihad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1342. {cite:muwatta-maruf-1997 1342} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1342}

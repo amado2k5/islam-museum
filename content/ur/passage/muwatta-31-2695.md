@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2695
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2695.md}
 ---
-## موجز
-مالک، اسحاق بن عبداللہ بن ابی طلحہ سے، وہ انس بن مالک سے روایت کرتے ہیں کہ انہوں نے کہا: میں نے عمر بن الخطاب کو دیکھا، جو اس دن امیر المؤمنین تھے، ان کے لیے کھجور کا ایک صاع ڈالا جاتا اور وہ اسے کھاتے یہاں تک کہ اس کا حشفہ ⁦(ناقص کھجور)⁩ بھی کھا لیتے۔ {cite:muwatta-maruf-1997 p.522}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/ishaq-ibn-abdallah-ibn-abi-talha|اسحاق بن عبداللہ بن ابی طلحہ]]، و[[person/anas-ibn-malik|انس بن مالک]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/taam|طعام]]۔
+## خلاصہ
+مالک نے اسحاق ابن عبداللہ ابن ابی طلحہ سے انس بن مالک سے روایت کی کہ انہوں نے کہا: میں نے عمر بن خطاب کو دیکھا، جو اس وقت مومنین کے کمانڈر تھے، اور وہ ان کے لیے کھجور کا ایک سائع پھینک رہے تھے تاکہ وہ کھجور کا گوشت نہ کھا لیں۔ {cite:muwatta-maruf-1997 p.522}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/ishaq-ibn-abdallah-ibn-abi-talha|ishaq ibn abdallah ibn abi talha]]، و [[person/anas-ibn-malik|انس بن ملک]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/taam|taam]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2695 میں موجود ہے۔ {cite:muwatta-maruf-1997 2695} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2695}

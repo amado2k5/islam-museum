@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1931
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1931.md}
 ---
-## موجز
-مالک نے کہا: ایک ہی جنس میں دو کو ایک کے بدلے، ادھار پر، اس میں کوئی بھلائی نہیں۔ اور جب ان دونوں اقسام کا اختلاف ظاہر ہو تو ان میں دو کو ایک کے بدلے ادھار لینے میں کوئی حرج نہیں۔ لیکن اگر ایک قسم دوسری سے ملتی جلتی ہو، اگرچہ ان کے نام مختلف ہوں، جیسے سیسہ، آنک، شبہ اور تانبہ، تو میں یہ ناپسند کرتا ہوں کہ ان میں دو کو ایک کے بدلے ادھار لیا جائے۔ {cite:muwatta-maruf-1997 p.190}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/riba|الربا]]۔
+## خلاصہ
+مالک نے فرمایا: اس میں کوئی بھلائی نہیں؛ ایک قسم کے لیے دو ایک قسم کے لیے غیر معینہ ہے۔ اگر دونوں اقسام مختلف ہوں اور ان کا فرق واضح ہو جائے تو اس میں سے دو کے بدلے ایک کو ایک مقررہ مدت کے لیے لینے میں کوئی حرج نہیں۔ اگر ایک قسم دوسری سے مشابہت رکھتی ہے، اور اگر ان کے نام مختلف ہوں، جیسے الرس، العنک، الشباب اور صفر، تو مجھے دو اقسام ایک کے لیے ایک کے لیے مقررہ مدت کے لیے لینا پسند نہیں۔ {cite:muwatta-maruf-1997 p.190}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/riba|riba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1931 میں موجود ہے۔ {cite:muwatta-maruf-1997 1931} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1931}

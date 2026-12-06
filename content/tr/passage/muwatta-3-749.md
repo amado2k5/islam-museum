@@ -2,12 +2,15 @@
 id: passage/muwatta-3-749
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-749.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-749.md}
 ---
 
 ## Özet
-Meyveler, otlar ve baklagiller arasında zekâta tabi olmayanlar hakkındaki bölümün ilk metni şöyledir: Malik şöyle der: Bizde yerleşik uygulama ve âlimlerden işitilen şudur ki, nar, şeftali, incir ve benzerleri de dahil olmak üzere hiçbir meyveye zekât verilmez; hatta bunlara benzemeyen, meyve olanlara bile. Editör, bunu Ebu Mus'ab'ın Malik'ten rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.372}
+İlk metin, zekatla ilgili olmayan meyveler, barlar ve baklagiller hakkındadır. Malik şöyle der: Hiçbir anlaşmazlığımız olmayan ve alimlerden duyduğumuz şey, meyvelerin hiçbirinin sadaka olmadığıdır: nar, at domuzu, incir ve benzeri ürünler, meyve ise benzer olmayanlar da vardır. Doğrulayıcı, bunu Malik Ebu Mus'ab'tan anlattığını belirtir. {cite:muwatta-maruf-1997 p.372}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/zakat|Zekat]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/zakat|Zekat]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 749 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 749} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 749}

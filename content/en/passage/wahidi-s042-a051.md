@@ -2,17 +2,17 @@
 id: passage/wahidi-s042-a051
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s042-a051.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of ash-Shura 42:51, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And it is not for any human to speak to Allah except as a revelation" — it appears in "The Causes of the Revelation of the Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «وما كان لبشر أن يكلمه الله إلا وحيا».
+The Jews said to the Prophet—Won't you speak to God and look at Him if you are a prophet as Moses spoke and looked at him? We will not believe you until you do that. He said: "Moses did not look at God," and this verse was revealed.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Ash-Shura, verse 51. The verse [[passage/quran-42-51|42-51]].
 
-وذلك أن اليهود قالوا للنبي- ألا تكلم الله وتنظر إليه إن كنت نبيا كما كلمه موسى ونظر إليه؟ فإنا لن نؤمن لك حتى تفعل ذلك، فقال: "لم ينظر موسى إلى الله"، وأنزلت هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-42-51|Qur'an 42-51]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 42:51. {cite:asbab-nuzul-wahidi-shamela-11314 42:51} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 42:51}

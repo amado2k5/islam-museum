@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2661
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2661.md}
 ---
-## Summary
-Malik transmits from his uncle Abu Suhayl ibn Malik, from his father, from Kab al-Ahbar, that a man took off his sandals, and was asked: why did you take off your sandals? Perhaps you interpreted the verse about removing the two sandals in the sacred valley. Kab then said: do you know what the sandals of Moses were? Malik said: I do not know how the man answered. Kab said: they were made of the skin of a dead donkey. {cite:muwatta-maruf-1997 p.503}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-suhayl-ibn-malik|Abu Suhayl ibn Malik]], [[person/kab-al-ahbar|Kab al-Ahbar]], [[person/musa|Moses]]. Built on in the chapters on [[concept/libas|clothing (libas)]].
+## Summary
+Malik narrates from his uncle Abu Suhail ibn Malik from his father from Ka'b al-Ahbar that a man took off his sandals and said to him: Why did you take off your sandals? Perhaps you interpreted the verse about removing sandals in the sacred valley. Then Ka'b said: Do you know what Moses' sandals were? Malik said: I do not know what the man answered. Ka'b said: They were made from the skin of a dead donkey. {cite:muwatta-maruf-1997 p.503}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-suhayl-ibn-malik|abu suhayl ibn malik]]، و [[person/kab-al-ahbar|ink heel]]، و [[person/musa|Moses]]. And it is built on it in doors [[concept/libas|libas]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2661. {cite:muwatta-maruf-1997 2661} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2661}

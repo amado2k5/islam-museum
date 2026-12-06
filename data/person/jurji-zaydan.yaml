@@ -39,6 +39,7 @@ relations:
   - { type: born_in, target: place/bayrut, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-jurji-zaydan] }
   - { type: died_in, target: place/cairo, sources: [source/wikipedia-jurji-zaydan-en, source/wikipedia-jurji-zaydan-ar] }
   - {type: born_in, target: place/beirut, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-jurji-zaydan]}
+  - { type: authored, target: work/ghadat-karbala, note: "author of the work Ghadat Karbala; the work record's authors field names this record", sources: [source/wikidata] }
 faith:
   - value: unknown
     basis: unknown

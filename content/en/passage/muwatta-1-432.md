@@ -2,10 +2,15 @@
 id: passage/muwatta-1-432
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-432.md}
 ---
-## Summary
-The first report in the chapter on wiping the pebbles during prayer. Yahya transmits from Malik from Abu Ja'far al-Qari: Abdullah ibn Umar, when he bent to prostrate, wiped the pebbles at the place of his forehead with a light wipe. The editor notes that Abu Mus'ab, Suwayd and Yahya ibn Bukayr in al-Bayhaqi transmitted it. {cite:muwatta-maruf-1997 p.223}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] and [[person/abu-jafar-al-qari|Abu Ja'far al-Qari]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first narration in the chapter on wiping pebbles in prayer. Yahya narrates it from Malik from Abu Ja'far the reader: Abdullah ibn Umar saw when he bent down to prostrate wiping the pebbles lightly over the place of his forehead. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Yahya ibn Bukayr according to Al-Bayhaqi. {cite:muwatta-maruf-1997 p.223}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/abu-jafar-al-qari|abu jafar al qari]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,432. {cite:muwatta-maruf-1997 1.432} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.432}

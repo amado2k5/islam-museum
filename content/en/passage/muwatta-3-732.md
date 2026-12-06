@@ -2,10 +2,15 @@
 id: passage/muwatta-3-732
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-732.md}
 ---
-## Summary
-A saying of Malik: olives are like palms: whatever is watered by the sky or springs or by rain-fed land owes a tenth; what is watered by hand-carried water owes half a tenth; and no olives are estimated on the tree. {cite:muwatta-maruf-1997 p.366}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]] and [[concept/ushr|tithe (ushr)]].
+## Summary
+Malik's statement: Olive is like a date palm; whatever is watered by the sky and springs or rainfed is worth a tithe. Whatever is watered by sprinkling has half a tithe, and nothing of the olive is cut in its tree. The verifier mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.366}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]]، و [[concept/ushr|ushr]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 732. {cite:muwatta-maruf-1997 732} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 732}

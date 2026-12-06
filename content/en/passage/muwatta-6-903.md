@@ -2,10 +2,15 @@
 id: passage/muwatta-6-903
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-903.md}
 ---
-## Summary
-Malik transmits from Nafi that Abdullah ibn Umar, when he drew near Mecca, would spend the night at Dhu Tuwa between the two passes until morning, then pray the dawn prayer, then enter by the pass above Mecca. When he set out on the pilgrimage or the lesser pilgrimage, he did not enter until he had washed before entering Mecca, and he ordered those with him to wash too. The editor notes that Ibn Abi Shayba and al-Bayhaqi transmitted reports from Ibn Umar agreeing with this. {cite:muwatta-maruf-1997 p.436}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client of Ibn Umar]], [[place/dhu-tuwa|Dhu Tuwa]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/ghusl|ritual washing (ghusl)]] and [[practice/ihram|the state of ihram]].
+## Summary
+Malik narrates from Nafi' that when Abdullah ibn Umar approached Mecca, he would spend the night in Dhu Tutu between the two Thaniyas until morning, then pray the dawn prayer, then enter from the Thiniyah at the top of Mecca. He would not enter when he left for Hajj or Umrah until he performed ghusl before entering Mecca, and he would order those with him to perform ghusl. The verifier mentions that Ibn Abi Shaybah and Al-Bayhaqi narrated from Ibn Umar that this is not the case. {cite:muwatta-maruf-1997 p.436}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[place/dhu-tuwa|Dhi Tawa]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/ghusl|ghusl]]، و [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 903. {cite:muwatta-maruf-1997 903} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 903}

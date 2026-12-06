@@ -2,10 +2,15 @@
 id: passage/muwatta-6-906
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-906.md}
 ---
-## Summary
-The first hadith in the chapter on garments forbidden to one in ihram. Malik transmits from Nafi, from Abdullah ibn Umar, that a man asked the Prophet what the one in ihram may wear; he said: do not wear shirts, turbans, trousers, hooded cloaks or socks, except one who cannot find two sandals may wear two socks and cut them below the ankles; and do not wear any garment touched by saffron or wars. The editor notes that Abu Musab transmitted it from Malik, and through him Ibn Majah and Ibn Hibban and al-Baghawi, Ismail ibn Abi Uways in al-Bukhari (5803), and many others. {cite:muwatta-maruf-1997 p.436}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client of Ibn Umar]], [[person/al-bukhari|al-Bukhari]]. Built on in the chapters on [[practice/ihram|the state of ihram]].
+## Summary
+The first hadith is about what is forbidden regarding wearing clothes during Ihram. Malik narrates it from Nafi' from Abdullah ibn Umar that a man asked the Prophet about the clothes worn by the mahram person, and he said: Do not wear shirts, turbans, trousers, cloaks, or slippers, except for someone who cannot find sandals. He should wear socks and cut them below the ankles, and do not wear any clothes touched by saffron or wool. The verifier mentions that he narrated it from Malik Abu Mus'ab and through his chains Ibn Majah, Ibn Hibban, Al-Baghawi, Ismail ibn Abi Uways according to Al-Bukhari (5803), and many others. {cite:muwatta-maruf-1997 p.436} {cite:muwatta-maruf-1997 p.437}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]]. And it is built on it in doors [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 906. {cite:muwatta-maruf-1997 906} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 906}

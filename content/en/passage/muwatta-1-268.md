@@ -2,10 +2,12 @@
 id: passage/muwatta-1-268
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-268.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Salim ibn Abdullah, in the chapter on the ritual washing on Friday: a man of the Prophet's Companions entered the mosque on a Friday while Umar ibn al-Khattab was preaching. Umar asked him what hour this was. He said he had come from the market, heard the call, and did no more than perform ablution. Umar said in disapproval: "And ablution too? You know the Prophet used to order the bath". The editor explains that Umar's rebuke joins his lateness at the Friday prayer to leaving the bath. He notes that Abu Mus'ab, Suwayd, Ibn Wahb and al-Shafi'i transmitted it, that most Muwatta transmitters gave it as a mursal from Salim, and that Ruh ibn Ubada and Juwayriya ibn Asma connected it through Malik, saying from Salim from his father in al-Bukhari (878), and Ibn Mahdi in Ahmad and others did so too; Ma'mar and Abu Uways connected it through Ibn Shihab. {cite:muwatta-maruf-1997 p.157} {cite:muwatta-maruf-1997 p.158}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdullah ibn Umar ibn al-Khattab]], [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]] and [[building/prophets-mosque|the Prophet's Mosque]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Ibn Shihab from Salim ibn Abdullah, in the chapter on performing ghusl on Friday: A man from the Prophet's companions entered the mosque on Friday while Umar ibn Al-Khattab was delivering a sermon. Umar asked him what time it was, and he said he had turned from the market and heard the call, so he did not perform ablution further. Umar replied: And ablution as well? I have learned that the Prophet used to command ghusl. The researcher explains Umar's denial that he combined it to be late for Friday prayer by leaving ghusl, mentioning that he narrated it from Malik, Abu Mus'ab, Suwayd, Ibn Wahb, and Al-Shafi'i. He also reports from Ibn Abd al-Barr that most narrators of the Muwatta' narrated it as a mursal narration from Salim, and connected it from Malik, Ruh ibn Ubadah, Juwayriyah ibn Asma' according to al-Bukhari (878), Ibn Mahdi from Ahmad, and a group who said it was from Salim from his father, and that Mu'ammar, Abu Uways, and others narrated it from Ibn Shihab as a connected form (Al-Tamhid 10/68–70). {cite:muwatta-maruf-1997 p.157} {cite:muwatta-maruf-1997 p.158}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[building/prophets-mosque|The Prophet's Mosque]]. And it is built on it in doors [[practice/salah|Prayer]].

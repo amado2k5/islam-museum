@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a018
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s039-a018.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya az-Zumar 39:18, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Maka berikanlah kabar bahagia kepada hamba-Ku yang mendengarkan firman dan mengikuti yang terbaik" — hal ini muncul dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «فبشر عبادي الذين يستمعون القول فيتبعون أحسنه».
+Ata berkata, dari Ibn Abbas: Abu Bakr al-Siddiq percaya kepada Nabi dan percaya kepada-Nya. Uthman, Abdur Rahman ibn Awf, Talha, Al-Zubayr, Sa'id ibn Zayd, dan Sa'd ibn Abi Waqqas datang dan bertanya kepadanya. Dia memberitahu mereka tentang kepercayaannya, dan mereka percaya. Berikut ini diwahyukan tentang mereka: {Maka berikanlah kabar bahagia kepada hamba-hamba mereka yang mendengarkan firman}. Dia berkata: Maksudnya dari Abu Bakr: {agar mereka mengikuti yang terbaik darinya}.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Az-Zumar, ayat 18. Ayat [[passage/quran-39-18|39-18]].
 
-قال عطاء، عن ابن عباس: إن أبا بكر الصديق- آمن بالنبي - وصدقه، فجاء عثمان وعبد الرحمن بن عوف وطلحة والزبير وسعيد بن زيد وسعد بن أبي وقاص فسألوه، فأخبرهم بإيمانه فآمنوا، ونزلت فيهم: {فبشر عباد الذين يستمعون القول} قال: يريد من أبي بكر {فيتبعون أحسنه}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-39-18|Al-Qur'an 39-18]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 39:18. {cite:asbab-nuzul-wahidi-shamela-11314 39:18} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 39:18}

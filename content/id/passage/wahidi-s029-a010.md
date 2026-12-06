@@ -2,17 +2,17 @@
 id: passage/wahidi-s029-a010
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s029-a010.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-'Ankabut 29:10, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan di antara umat adalah dia yang berkata, 'Kami percaya kepada Allah'" — hal ini muncul dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «ومن الناس من يقول آمنا بالله».
+Mujahid berkata: Wahyukan tentang orang-orang yang beriman dengan lidah mereka, tetapi ketika diadili oleh Allah dan malapetaka menimpa mereka, mereka terjebak. Al-Dahhak berkata: Wahyukan tentang beberapa munafik di Mekah yang beriman, dan ketika mereka dirugikan, mereka kembali ke politeisme. Ikrimah berkata dari Ibn Abbas: Wahyukan tentang orang-orang beriman yang dibawa oleh para musyrik ke Badr dan mereka murtad, dan merekalah yang diwahyukan: {Sesungguhnya, mereka yang diambil malaikat adalah pelaku kesalahan bagi diri mereka sendiri} (ayat itu).
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Ankabut, ayat 10. Ayat [[passage/quran-29-10|29-10]].
 
-قال مجاهد: نزلت في أناس كانوا يؤمنون بألسنتهم، فإذا أصابهم بلاء من الله ومصيبة في أنفسهم افتتنوا. وقال الضحاك: نزلت في أناس من المنافقين بمكة كانوا يؤمنون، فإذا أوذوا رجعوا إلى الشرك. وقال عكرمة عن ابن عباس: نزلت في المؤمنين الذين أخرجهم المشركون إلى بدر فارتدوا وهم الذين نزلت فيهم: {إن الذين توفاهم الملائكة ظالمي أنفسهم} الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-29-10|Al-Qur'an 29-10]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 29:10. {cite:asbab-nuzul-wahidi-shamela-11314 29:10} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 29:10}

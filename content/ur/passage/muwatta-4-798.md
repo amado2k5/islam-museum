@@ -2,10 +2,15 @@
 id: passage/muwatta-4-798
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-798.md}
 ---
-## موجز
-مالک، ہشام بن عروہ سے، وہ اپنے والد سے، وہ ام المؤمنین عائشہ سے روایت کرتے ہیں کہ انہوں نے کہا: رسول اللہ اپنی بعض ازواج کا بوسہ لیتے جبکہ آپ روزے سے ہوتے، پھر وہ ہنس پڑیں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور قعنبی نے بخاری (1928) کے ہاں، اور جوہری اور شافعی نے روایت کیا، اور وہ التمہید (22/139) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.393}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/aisha|عائشہ بنت ابی بکر]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]، و[[person/al-bukhari|محمد بن إسماعیل البخاری]]۔ ویُبنی علیه فی ابواب [[practice/sawm-ramadan|صیام رمضان]]۔
+## خلاصہ
+مالک نے یہ واقعہ ہشام بن اروہ سے اپنے والد عائشہ سے روایت کیا ہے، جو ایمان والوں کی والدہ تھیں، جنہوں نے فرمایا: اگر رسول اللہ اپنی کچھ بیویوں کو روزہ رکھتے ہوئے بوسہ دے تو وہ ہنستی ہے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ کہانی مالک، ابو مسعب، سوید، اور القنبی سے البخاری (1928)، الجواہری، اور الشافعی کے مطابق روایت کی، اور وہ الطمهید (22/139) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.393}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز میں 798 ہے۔ {cite:muwatta-maruf-1997 798} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 798}

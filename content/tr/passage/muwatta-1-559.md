@@ -2,12 +2,15 @@
 id: passage/muwatta-1-559
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-1-559.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-559.md}
 ---
 
 ## Özet
-Malik, bunu İbn Şihab'dan, Hümayd bin Abd al-Rahman ibn Awf'tan aktarır; Humyṇен ona İhlas suresinin [[passage/quran-112-1|Kur']] an'ın üçte biri olduğunu ve Mülk Suresi [[passage/quran-67-1|'nin yazarı hakkında tartıştığını söyler. Doğrulayıcı, Surenin Malik, Ebu Mus'ab ve Suveyd'den rivayet ettiğini, 'M' ve önsözde ise 'üçte bire eşdeğer olduğunu' belirtir. Ayrıca İbn Abdülbarr'dan (El-Tamhid 7/252) alıntı yapar; benzer bir şeyin görüşle değil, devamlı bir şey olması gerektiğini belirtir. Peygamber'den çeşitli şekillerde kanıtlanmıştır ve bunun bir marfu' (Anas, İbn Abbas, Uqbah ibn Amr, Ebu Huraira ve diğerlerinden marfu' hadisleri), Ümmü Kultum bint Uqbah ve diğerleri olarak aktarıldığını ekler. {cite:muwatta-maruf-1997 p.287}]]
+Malik, bunu İbn Şihab'dan, Hümayd bin Abdurrahman ibn Awf'tan aktarır ki, ona İhlas Suresi [[passage/quran-112-1|Samimiyet]] Kur'an'ın üçte biri ve o Mülk Suresi [[passage/quran-67-1|Kral]] Yazarı adına itiraz eder. Doğrulayıcı, bunu Malik, Ebu Mus'ab ve Suveyd'den rivayet ettiğini, el yazması 'M' ve önsözde ise 'üçte bire eşdeğer olduğunu' belirtir. Ayrıca İbn Abdülbarr'dan (Al-Tamhid 7/252) bunun bir görüşe göre söylenmediğini ve bir vakf olması gerektiğini bildirir. Peygamber'den çeşitli şekillerde kanıtlanmış olup, Anas, İbn Abbas, Uqbah ibn Amr, Abu Huraira, Um Kulthum bint Uqbah ve diğerlerinden bir marfu (marfu' hadis) olarak aktarıldığını ekler. {cite:muwatta-maruf-1997 p.287}
 
 ## Müzedeki konumu
-Al-Muwatta, yani Namaz Kitabı [[passage/muwatta-kitab-01-salat|'nda yer]] almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/humayd-ibn-abd-al-rahman-ibn-awf|Hümayd bin Abd alrahman ibn]] AWF, [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab al-Zuhri]], [[person/ibn-abd-al-barr|İbn Abd al-Barr]] ve [[work/quran|Kur'an'dan]] bahseder.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/humayd-ibn-abd-al-rahman-ibn-awf|humayd ibn abd al rahman ibn awf]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]، و [[person/ibn-abd-al-barr|İbn Abdülbarr]]، و [[work/quran|Kur'an]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.559'dur. {cite:muwatta-maruf-1997 1.559} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.559}

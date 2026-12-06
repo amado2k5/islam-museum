@@ -2,12 +2,15 @@
 id: passage/muwatta-1-182
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-182.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-182.md}
 ---
 
 ## Özet
-Malik'in ezan hakkında rivayet edilenler bölümündeki bir fetvasında şöyle deniyor: Müezzinin imamı selamlaması ve onu namaza çağırması ve bu selamlamanın ilk kime yapıldığı soruldu. O da, bu uygulamanın eski zamanlarda var olduğuna dair bir şey duymadığını söyledi. Araştırmacı, bunu Ebu Musab'ın Malik'ten rivayet ettiğini belirtiyor. {cite:muwatta-maruf-1997 p.119}
+Malik'in ezan ile ilgili fetvası: Müezzin'in imama selamlaşması ve ona namaz için yalvarışı sorulduğunda, ilk selamın kim olduğu sorulduğunda, selamın ilk günlerde yapıldığını söylemediğini söyledi. Doğrulayıcı, Ebu Mus'ab'ın bunu Malik'ten anlattığını belirtir. {cite:muwatta-maruf-1997 p.119}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.182'dir. {cite:muwatta-maruf-1997 1.182} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.182}

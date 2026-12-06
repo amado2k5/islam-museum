@@ -46,3 +46,4 @@ relations:
   - { type: died_in, target: place/cairo, sources: [source/tdv-bedevi-abdurrahman] }
   - { type: lived_in, target: place/cairo, sources: [source/tdv-bedevi-abdurrahman] }
   - { type: lived_in, target: place/paris, sources: [source/tdv-bedevi-abdurrahman] }
+  - { type: authored, target: work/mawsuat-al-falsafa-badawi, note: "author of the work Mawsu'at al-Falsafa (Encyclopedia of Philosophy); the work record's authors field names this record", sources: [source/google-books-mawsuat-al-falsafa-badawi, source/archive-org-mawsuat-al-falsafa-badawi-scan] }

@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a196
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a196.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:196, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan selesaikan Haji dan Umrah untuk Allah" — Disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «وأتموا الحج والعمرة لله».
+Dan selesaikan Haji dan Umrah untuk Allah. Ibn Abi Hatim menceritakan dari Safwan ibn Umayyah: Seorang pria datang kepada Nabi mengenakan bunga safron dan jubah dan berkata, 'Bagaimana engkau memerintahkan aku, wahai Rasulullah, mengenai Umrah saya?' Allah mewahyukan, dan mereka menyelesaikan Haji dan Umrah untuk Allah. Dia berkata, 'Di mana yang meminta Umrah?' Dia berkata, 'Ini aku.' Dia berkata kepadanya, 'Lepaskan pakaianmu, lalu cuci dan hirup sebanyak mungkin. Lalu apa pun yang kamu lakukan dalam Haji, maka lakukan dalam Umrahmu.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 196. Ayat [[passage/quran-2-196|2-196]].
 
-وأتموا الحج والعمرة لله أخرج ابن أبي حاتم عن صفوان ابن أمية قال جاء رجل إلى النبي متضخما بالزعفران عليه جبة فقال كيف تأمرني يا رسول الله في عمرتي فأنزل الله وأتموا الحج والعمرة لله فقال أين السائل عن العمرة قال ها أنذا فقال له ألق عنك ثيابك ثم اغتسل واستنشق ما استطعت ثم ما كنت صانعا في حجك فاصنعه في عمرتك
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-196|Al-Qur'an 2-196]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:196. {cite:lubab-nuqul-shamela-2247 2:196} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:196}

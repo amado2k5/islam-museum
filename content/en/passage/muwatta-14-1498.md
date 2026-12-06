@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1498
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1498.md}
 ---
-## Summary
-A report that Malik transmits from Abu Hazim ibn Dinar from Sahl ibn Sa'd al-Sa'idi: a woman came to the Messenger of God and said she had given herself to him. He stood a long time, and a man stood and said: marry her to me, if you have no need of her. He asked: do you have anything to give her as a dowry? The man said he had nothing but his waist-wrap. The Prophet said: if you give it to her you will sit with no waist-wrap; look for something. He looked and found nothing, and the Prophet asked: do you have any of the Qur'an with you? He said yes, some surahs he named. The Prophet said: I have married her to you for what you have of the Qur'an. {cite:muwatta-maruf-1997 p.30}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-hazim-ibn-dinar|Abu Hazim ibn Dinar]] and [[person/sahl-ibn-sad-al-saidi|Sahl ibn Sa'd al-Sa'idi]]. Built on in the chapters on [[concept/nikah|marriage]]. Qur'anic reference: the memorised surahs of the Qur'an, as in the report.
+## Summary
+Malik narrates from Abu Hazim ibn Dinar from Sahl ibn Sa'd al-Sa'di that the Messenger of Allah had a woman come to him and said, 'I have dedicated myself to you.' She stood up for a long time, then a man stood up and said, 'Marry her to me if you have no need for her.' He asked, 'Do you have anything to give her charity?' He said: 'I have nothing but my garment.' He said: If I give it to her, I will sit down, but you have no 'zara'. He asked for something but did not find it. He said, 'Do you have anything from the Quran?' He said: Yes, a surah he named it. He said, 'I have married her to you with what you have of the Qur'an.' {cite:muwatta-maruf-1997 p.30}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-hazim-ibn-dinar|abu hazim ibn dinar]]، و [[person/sahl-ibn-sad-al-saidi|Sahl bin Saad Al-Saadi]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1498. {cite:muwatta-maruf-1997 1498} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1498}

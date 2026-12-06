@@ -50,6 +50,7 @@ relations:
   - { type: participated_in, target: event/khatib-tyre-457, sources: [source/tarikh-islam-dhahabi] }
   - { type: participated_in, target: event/khatib-return-baghdad-462, sources: [source/tarikh-islam-dhahabi] }
   - { type: participated_in, target: event/khatib-death-463, sources: [source/tarikh-islam-dhahabi] }
+  - { type: authored, target: work/tarikh-baghdad-khatib, note: "author of the work Tarikh Baghdad aw Madinat al-Salam; the work record's authors field names this record", sources: [source/tarikh-baghdad-khatib] }
 external_ids: { wikidata: "Q557961", biblissima: "Q531", openiti: "0463KhatibBaghdadi", viaf: "69222089" }
 sources: [source/tarikh-islam-dhahabi, source/mawsuat-a3lam-ulama-adaba, source/kashf-zunun-furqan, source/muntazam-ibn-al-jawzi, source/kifaya-khatib-hyderabad-1357, source/biblissima, source/openiti-corpus, source/wikidata, source/islamenc]
 provenance:

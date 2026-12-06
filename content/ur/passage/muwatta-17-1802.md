@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1802
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1802.md}
 ---
-## موجز
-مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ وہ کہتے تھے: آدمی اپنی لونڈی سے ہم بستری کرے، وہ اسے بیچنا چاہے تو بیچ دے، یا ہبہ کرنا چاہے تو ہبہ کر دے، یا روکے رکھنا چاہے تو روک لے، یا جو چاہے اس کے ساتھ کرے۔ {cite:muwatta-maruf-1997 p.138}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے عبداللہ ابن عمر سے نفیع سے روایت کی کہ وہ کہا کرتے تھے: مرد بچے کے سوا کسی بچے کے ساتھ جماع نہیں کر سکتا؛ اگر چاہے تو اسے بیچ سکتا ہے، اگر چاہے دے سکتا ہے، اگر چاہے تو اسے تھام سکتا ہے، اور اگر چاہے تو اس کے ساتھ جو چاہے کرتا ہے۔ {cite:muwatta-maruf-1997 p.138}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1802 میں موجود ہے۔ {cite:muwatta-maruf-1997 1802} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1802}

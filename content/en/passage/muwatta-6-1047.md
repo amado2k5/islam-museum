@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1047
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1047.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Salim ibn Abdallah, from Abdullah ibn Umar, who said: one held back from the House by illness does not release himself until he circumambulates the House and between al-Safa and al-Marwa. The editor notes that Abu Musab (1165) and Suwayd (566) transmitted it from Malik. {cite:muwatta-maruf-1997 p.486}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdallah ibn Umar ibn al-Khattab]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/hajj|the pilgrimage (hajj)]].
+## Summary
+Malik narrates it from Ibn Shihab from Salim ibn Abdullah from Abdullah ibn Umar, who said: Whoever is confined near the House due to illness is not permissible until he circumambulates the House between Safa and Marwah. The verifier mentions that he narrated it from Malik Abu Mus'ab (1165) and Suwaid (566). {cite:muwatta-maruf-1997 p.486}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1047. {cite:muwatta-maruf-1997 1047} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1047}

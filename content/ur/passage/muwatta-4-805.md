@@ -2,10 +2,15 @@
 id: passage/muwatta-4-805
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-805.md}
 ---
-## موجز
-مالک، نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر روزے دار کو بوسہ اور مباشرت سے منع کرتے تھے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید، اور عبدالرزاق (7423) و (7438) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.395}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/sawm-ramadan|صیام رمضان]]۔
+## خلاصہ
+مالک نے نفع سے روایت کی ہے کہ عبداللہ بن عمر نے روزہ رکھنے والے کو چومنا اور سامنا کرنا منع کیا۔ تصدیق کنندہ میں ذکر ہے کہ اس نے یہ روایت مالک، ابو مسعب، سوید، اور عبدالرزاق (7423) اور (7438) سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.395}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 805 میں موجود ہے۔ {cite:muwatta-maruf-1997 805} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 805}

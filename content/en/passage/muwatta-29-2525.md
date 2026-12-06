@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2525
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2525.md}
 ---
-## Summary
-Malik said: the wounds of Jews, Christians and Magians in their blood-money are reckoned like the wounds of Muslims in their blood-money: the head wound that exposes the bone is a twentieth of its blood-money, the wound that reaches the brain is a third of its blood-money, and the abdominal wound is a third of its blood-money; their wounds are all reckoned on that basis. {cite:muwatta-maruf-1997 p.435}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Malik said: The wounds of Jews, Christians, and Magians are counted in their blood money at the expense of the wounds of Muslims: the one who is ill is half his blood money, the one who is a woman is one-third of his blood money, and the one who is pregnant is one-third of his blood money. So based on that, all their wounds are calculated. {cite:muwatta-maruf-1997 p.435}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2525. {cite:muwatta-maruf-1997 2525} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2525}

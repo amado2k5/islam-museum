@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1482
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1482.md}
 ---
-## Summary
-A report that Malik transmits from Rabi'a ibn Abi Abd al-Rahman from more than one of their scholars, that no one inherited from those killed at the Battle of the Camel, at Siffin and at al-Harra. Then came the day of Qudayd, and no one among them inherited from his companion, except one known to have been killed before his companion. {cite:muwatta-maruf-1997 p.24}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/rabia-ibn-abi-abd-al-rahman|Rabi'a ibn Abi Abd al-Rahman]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik narrates from Rabi'ah ibn Abi Abd al-Rahman from several of their scholars that he did not inherit from those killed on the Day of the Camel, the Day of Siffin, and the Day of Al-Harrah, then on the Day of Qadid, and none of them inherited anything from their companion, except those who knew they were killed before their companion. {cite:muwatta-maruf-1997 p.24}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1482. {cite:muwatta-maruf-1997 1482} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1482}

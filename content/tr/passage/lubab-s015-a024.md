@@ -2,17 +2,17 @@
 id: passage/lubab-s015-a024
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s015-a024.md}
 ---
 
-## Summary
-al-Hijr 15:24 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve kesinlikle biliyorduk" — Bu yer hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «ولقد علمنا».
+Biz ayeti öğrendik. El-Tirmidi, El-Nasai, El-Hakim ve diğerleri İbn Abbas'tan rivayet ettiler: "Allah'ın Elçi'nin arkasında namaz kılan güzel ve en iyilerden biri olan bir kadın vardı. Bazı kişiler onun ön sıraya girmesine kadar öne çıkardı ki onu görmesin, bazıları ise arka sıraya geçene kadar geride kalırdı. Eğildiğinde koltuk altlarına baktı ve Allah'ı vahyetti. Ve biz, sizden önce gelenlere ve sonrakilere kesinlikle öğrettik. (K) İbn Mardavey, Davud bin Salih Sahl bin Hunayf el-Ensari'ye şöyle söylediğini anlattı: "Sizden önce gelenlere öğrettik, sonra gelenlere de Allah yolunda vahiy ettik." O dedi ki, "Hayır, ama o namaz sıralarındadır."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Hicr suresi, 24. ayet. Ayet [[passage/quran-15-24|15-24]].
 
-ولقد علمنا الآية روى الترمذي والنسائي والحاكم وغيرهم عن ابن عباس قال كانت امرأة تصلي خلف رسول الله حسناء من أحسن الناس فكان بعض القوم يتقدم حتى يكون في الصف الأول لئلا يراها ويستأخر بعضهم حتى يكون في الصف المؤخر فإذا ركع نظر من تحت إبطيه فأنزل الله ولقد علمنا المستقدمين منكم ولقد علمنا المستأخرين ⁦(ك)⁩ وأخرج ابن مردويه عن داود بن صالح أنه سأل سهل بن حنيف الأنصاري ولقد علمنا المستقدمين منكم ولقد علمنا المستأخرين أنزلت في سبيل الله قال لا ولكنها في صفوف الصلاة
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-15-24|Kur'an 15-24]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 15:24'te geçer. {cite:lubab-nuqul-shamela-2247 15:24} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 15:24}

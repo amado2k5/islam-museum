@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a007
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s004-a007.md}
 ---
 
-## Summary
-an-Nisa 4:7 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce: "İnsanların payı vardır" — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında yer alır:
 
-The verse, in al-Suyuti's heading: «للرجال نصيب».
+İnsanların payı vardır. Ebu al-Şeyh ve İbn Hibban, Miras Kitabı'nda El-Kalbi aracılığıyla Ebu Salih ve İbn Abbas'tan rivayet etmişlerdir: İslam öncesi dönemin insanları gençken kız veya küçük oğul miras almazdı. Ensar'dan bir adam olan Aws ibn Thabit öldü, geride iki kız ve küçük bir oğul bıraktı. Sonra kuzeni Halid ve Artfah, 'Aqaba' kabilesinden geldiler ve tüm mirasını aldılar. Eşi Allah'ın Elçi'nin önünden geçti, ben de ona bunu söyledim, o da 'Ne diyeceğimi bilmiyorum.' dedi. Böylece ebeveynlerin geride bıraktıklarından insanlara bir pay indirildi. Ayet
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An-Nisa Suresi, 7. ayet. Ayet [[passage/quran-4-7|4-7]].
 
-للرجال نصيب أخرج أبو الشيخ وابن حبان في كتاب الفرائض من طريق الكلبي عن أبي صالح عن ابن عباس قال كان أهل الجاهلية لا يورثون البنات ولا الصغار الذكور حتى يدركوا فمات رجل من الأنصار يقال له أوس بن ثابت وترك ابنتين وابنا صغيرا فجاء إبنا عمه خالد وعرطفة حديث وهما عصبة فاخذوا ميراثه كله فاتت امرأته رسول الله فذكرت له ذلك فقال ما أدري ما أقول فنزلت للرجال نصيب مما ترك الوالدان الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-4-7|Kur'an 4-7]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kronikler 4:7'de geçer. {cite:lubab-nuqul-shamela-2247 4:7} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 4:7}

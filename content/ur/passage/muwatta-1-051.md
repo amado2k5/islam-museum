@@ -2,10 +2,15 @@
 id: passage/muwatta-1-051
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-051.md}
 ---
-## موجز
-باب ما لا یجب منہ الوضوء میں یحییٰ کی روایت کردہ مالک کا فتویٰ: ان سے پوچھا گیا کہ جس نے کھانا قے کیا اس پر وضو ہے یا نہیں؟ تو انہوں نے کہا: اس پر وضو نہیں، بلکہ وہ اس سے کلی کرے اور منہ دھوئے۔ محقق عبدالرزاق اور ترمذی کے ہاں فقہاء کی آراء کی طرف رجوع کراتے ہیں۔ {cite:muwatta-maruf-1997 p.60}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+ملک کی ایک فتویٰ جو یحییٰ نے اس باب میں بیان کی ہے کہ کیا وضو ضروری نہیں: اس سے پوچھا گیا کہ کسی نے ایسی چیز کھائی ہے جو ود کے لیے ضروری نہیں، تو اس نے کہا: اس کے پاس وضو نہیں ہے، اسے اپنا منہ اور منہ دھونا چاہیے۔ محقق نے عبد الرزاق اور الترمذی کے مطابق فقہاء کی آراء کا حوالہ دیا ہے۔ {cite:muwatta-maruf-1997 p.60}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.51 ہے۔ {cite:muwatta-maruf-1997 1.51} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.51}

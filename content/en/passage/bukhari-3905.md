@@ -2,10 +2,15 @@
 id: passage/bukhari-3905
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-3905.md}
 ---
-## Summary
-In the Book of the Ansar, the chapter on the emigration of the Prophet and his Companions to Medina: the longest hadith on the Meccan period in the Sahih, related by Aisha from Urwa from Ibn Shihab. It covers the beginning of Islam in Abu Bakr's house, Abu Bakr's emigration to Abyssinia and the protection of Ibn al-Dughunna, the mosque in Abu Bakr's yard, the permission to emigrate, the night in the cave, Suraqa, Umm Ma'bad, and the entry into Medina with people saying "the Prophet has come". {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[event/hijra-departure|the night of departure in the emigration]], [[event/hijra|the Prophetic emigration]], [[person/abu-bakr|Abu Bakr al-Siddiq]], [[person/aisha|Aisha bint Abi Bakr]], [[person/muhammad|Muhammad]] and [[place/medina|Medina]].
+## Summary
+In the book Manaqib al-Ansar, chapter on the migration of the Prophet and his companions to Medina; the longest hadith in the Meccan biography in Sahih is narrated by Aisha from Urwah from Ibn Shihab: The beginning of Islam in the house of Abu Bakr, Abu Bakr's migration to Abyssinia, the response of Ibn al-Daghna and its surroundings, Abu Bakr's mosque in the courtyard of his house, then the call to migration, the night of the cave, the theft, Umm Ma'bad, the entry into Medina, and the people's saying, "The Prophet has come." {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[event/hijra-departure|The night of departure in migration]]، و [[event/hijra|The Prophetic Migration]]، و [[person/abu-bakr|Abu Bakr al-Siddiq]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/muhammad|Mohammed]]، و [[place/medina|Medina]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference is in his records 3905. {cite:sahih-al-bukhari 3905} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 3905} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 3905}

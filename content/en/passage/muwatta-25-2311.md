@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2311
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2311.md}
 ---
-## Summary
-Malik said: the matter on which there is no dispute among us is that when a contract slave is wounded in a way that carries blood-money, or one of the contract slave's children who are under the contract is harmed, their blood-money is the same as that of slaves in their value. What is taken for their blood-money is paid to their master who holds the contract, and this is counted for the contract slave at the end of his contract and remitted from him. Malik gives an example: a contract slave for three thousand dirhams, and the blood-money of the wound that the master took is one thousand dirhams. {cite:muwatta-maruf-1997 p.353}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Malik said: The matter that we have no disagreement about is that if a writer is injured in a brain injury, or one of the children of the writers who are with him in writing, their mind is like the slaves' mind in their value, and what is taken from their mind is given to their master who has the writing, and this is counted for the offices at the end of his writing and placed on his behalf. Malik gives the example of 'books for three thousand dirhams, and the blood money for the wound that the master received' is one thousand dirhams. {cite:muwatta-maruf-1997 p.353}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2311. {cite:muwatta-maruf-1997 2311} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2311}

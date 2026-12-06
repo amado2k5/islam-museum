@@ -1,0 +1,43 @@
+id: dec-20261205-479
+kind: "decision"
+date: "2026-12-05"
+expires_at: "2027-12-05"
+question_hash: 9f3ed9759e4a
+lane: "graph-service"
+class: "data"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "A merge of 4 December 2026 (02a8dd91d15, older enrichment branches landed as additions) re-created 53 person records that had been merged into other records between 13 November and 3 December, and created 7 place records under ids that are aliases of existing places; the full build then failed its whole-site check on two of them. Should the 60 files be removed so each id resolves to its surviving record again, with the facts only they held carried into the surviving records?"
+options:
+  - "remove the 60 files and carry the new sourced facts into the surviving records"
+  - "remove only the two records the site check names"
+  - "keep the 60 files and remove their ids from the aliases"
+evidence:
+  - "build run 47548074243, job check (whole site): 14 errors, person/abagha-khan and person/sulayman-ibn-dawud built in seven languages"
+  - "scripts/check-site.ts line 229"
+  - "git show --diff-filter=A --name-only 02a8dd91d15"
+  - "merge commits 4c8c8c6772b, e2decfd269e, d0964162af6, db15dc3df88, 8f97215fe1d, a4baec6f527, 26db4a13d6d, 120812941a8, c980e23342d"
+  - "AGENTS.md: reuse before you create; a duplicate becomes an alias of the richer entity"
+status: decided
+step: rule
+decision: "deduplicate: verify identity against the sources first; if it is one entity, merge into the richer record and keep the other id under aliases — never delete blindly; if they are distinct, keep both"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-duplicate-alias): AGENTS.md (reuse before create; a duplicate becomes an alias of the richer entity)."
+rule: "AGENTS.md (reuse before create; a duplicate becomes an alias of the richer entity)"
+rule_id: "rule-duplicate-alias"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-duplicate-alias
+chain:
+  depth: 0
+  root_id: "rule:rule-duplicate-alias"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "1ad8049bda2d64f8"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-duplicate-alias"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

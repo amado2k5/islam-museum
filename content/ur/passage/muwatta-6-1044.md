@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1044
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1044.md}
 ---
-## موجز
-بغیر دشمن کے روکے جانے والے کے بارے میں جو آیا ہے اس باب کی پہلی حدیث۔ مالک، ابن شہاب سے، وہ سالم بن عبداللہ سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ انہوں نے کہا: بیماری سے روکا گیا محرم حلال نہیں ہوگا یہاں تک کہ بیت اللہ کا طواف اور صفا و مروہ کی سعی کرے۔ اور اگر اسے کپڑوں یا دوا میں سے کسی ایسی چیز کی ضرورت پڑے جس کے بغیر چارہ نہ ہو تو وہ وہ کرے اور فدیہ دے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1162) اور سوید (566) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.485}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/salim-ibn-abd-allah-ibn-umar|سالم بن عبداللہ بن عمر]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]، و[[concept/fidya|فدیہ]]۔
+## خلاصہ
+پہلا حدیث اس باب میں ہے جو ان لوگوں کے بارے میں ہے جو دوسروں تک محدود ہیں اور دشمن نہیں ہیں۔ مالک نے یہ حدیث ابن شہاب سے سلم ابن عبداللہ سے اور عبداللہ ابن عمر سے روایت کی ہے، جنہوں نے فرمایا: جو بیمار ہے اسے اس وقت تک اجازت نہیں دی جا سکتی جب تک کہ وہ گھر کے گرد چکر نہ لگا کر صفا اور مراہ کے درمیان نہ جائے۔ اگر اسے کچھ لباس یا دوا پہننے پر مجبور کیا جائے تو اسے یہ پہننا چاہیے اور وفاداری پیش کرنی چاہیے۔ مصدق کا ذکر ہے کہ اس نے یہ روایت مالک، ابو مصعب (1162) اور سوید (566) سے کی ہے۔ {cite:muwatta-maruf-1997 p.485}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/salim-ibn-abd-allah-ibn-umar|سلیم بن عبداللہ بن عمر بن الخطاب]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]]، و [[concept/fidya|fidya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1044 میں موجود ہے۔ {cite:muwatta-maruf-1997 1044} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1044}

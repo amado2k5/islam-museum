@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2469
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2469.md}
 ---
-## موجز
-مالک کا قول: جو خطا سے قتل ہو اس کی دیت مال ہے، اس میں قصاص نہیں، وہ اس کے دوسرے مال کی مانند ہے جس سے اس کا قرض ادا کیا جاتا ہے اور اس کی وصیت نافذ ہوتی ہے۔ پس اگر اس کے پاس ایسا مال ہو جس میں دیت تہائی کے برابر ہو، پھر اس کی دیت معاف کر دی جائے، تو یہ اس کے لیے جائز ہے۔ اور اگر اس کے پاس اس کی دیت کے سوا کوئی مال نہ ہو تو معاف کرنا اور وصیت کرنا تہائی میں سے جائز ہے۔ {cite:muwatta-maruf-1997 p.420} {cite:muwatta-maruf-1997 p.421}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/diya|دیت]]۔
+## خلاصہ
+مالک نے فرمایا: جو شخص غلطی سے قتل کرتا ہے، اس کا ذہن صرف دولت ہے جس سے اس کا قرض ادا ہوتا ہے اور اس کی وصیت جائز ہے۔ اگر اس کے پاس دولت ہے تو خون کی رقم اس کا ایک تہائی ہے، اور پھر وہ اپنا خون کا پیسہ معاف کر دیتا ہے، تو یہ اس کے لیے جائز ہے۔ اگر اس کے پاس اپنی خون کی رقم کے علاوہ کوئی اور دولت نہ ہو تو اگر وہ اسے معاف کر کے وصیت کرے، تو وہ اس تہائی سے ادا کرنا جائز ہے۔ {cite:muwatta-maruf-1997 p.420} {cite:muwatta-maruf-1997 p.421}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/diya|diya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 2469 میں موجود ہے۔ {cite:muwatta-maruf-1997 2469} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2469}

@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2140
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2140.md}
 ---
-## Summary
-Yahya said: I heard Malik say of someone who pledges goods which are lost in the pledgee's hands, and the debtor acknowledges the sum of the right, and both agree on that sum, but they dispute over the pledge: the pledgor says: its value is twenty dinars; the pledgee says: its value is ten dinars, and the right the man has in it is twenty dinars. Malik said: the one who holds the pledge is told: describe it. When he describes it, he swears to it, and then experts who know it establish that description. If the value is more than what it was pledged for, the pledgee is told to return the rest of the right to the pledgor. If the value is less than what it was pledged for, the pledgee takes the rest of his right from the pledgor. If the value equals his right, the pledge stands for what it secures. {cite:muwatta-maruf-1997 p.274}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/rahn|pledge (rahn)]] and [[concept/qada|judgment (qada)]].
+## Summary
+Yahya said: I heard an owner say: If someone mortgages an item and the property is lost with the mortgagee, the one who has the right acknowledges naming the right, and they agree on naming it and argue about the mortgage. The mortgagor says: Its value is twenty dinars, the mortgagee says: Its value is ten dinars, and the right that the man has is twenty dinars. Malik said: The one who holds the pledge is called 'delineate'; when he describes it, he swears by it, then those knowledgeable about it establish that attribute. If the value is greater than what he pledged, the mortgagor is told: return the remainder of his right to the pledger. If the value is less than what he pledged, the mortgagor takes the remainder of his right from the mortgagor. If the value is equal to his right, then the pledge is what is in it. {cite:muwatta-maruf-1997 p.274} {cite:muwatta-maruf-1997 p.275}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/rahn|rahn]]، و [[concept/qada|qada]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2140. {cite:muwatta-maruf-1997 2140} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2140}

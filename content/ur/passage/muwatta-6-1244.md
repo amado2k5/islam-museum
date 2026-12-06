@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1244
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1244.md}
 ---
-## موجز
-مالک کہتے ہیں کہ وہ ہمیشہ سنتے آئے ہیں کہ شتر مرغ کو اگر محرم قتل کرے تو اس میں ایک اونٹ ⁦(بدنہ)⁩ ہے۔ {cite:muwatta-maruf-1997 p.554}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]، و[[practice/hady|ہدی]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+مالک کہتا ہے کہ وہ اب بھی سنتا ہے کہ شترمرغ میں، اگر کسی ممنوعہ شخص نے اسے مار دیا تو وہاں ایک لاش ہے۔ {cite:muwatta-maruf-1997 p.554}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]]، و [[practice/hady|hady]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1244 میں موجود ہے۔ {cite:muwatta-maruf-1997 1244} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1244}

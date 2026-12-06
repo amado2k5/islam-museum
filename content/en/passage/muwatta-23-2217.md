@@ -2,10 +2,15 @@
 id: passage/muwatta-23-2217
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-23-2217.md}
 ---
-## Summary
-Yahya ibn Said said: Abu Bakr said: the boy was ten or twelve years old, and he bequeathed Bir Jushm, which his people sold for thirty thousand dirhams. Malik transmits from Yahya ibn Said, from Abu Bakr ibn Hazm, that a Ghassani boy was dying in Medina while his heir was in Syria, and this was mentioned to Umar ibn al-Khattab. It was said to him: so-and-so is dying; will he bequeath? He said: let him bequeath. {cite:muwatta-maruf-1997 p.311}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-23-wasiyya|the Muwatta, Book of Bequests]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/abu-bakr-ibn-hazm|Abu Bakr ibn Hazm]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/wasiyya|bequest (wasiyya)]].
+## Summary
+Yahya ibn Sa'id said: Abu Bakr said: The boy was ten or twelve years old, so he bequeathed the well of Jasham, and its people sold it for thirty thousand dirhams. Malik narrates from Yahya ibn Sa'id from Abu Bakr ibn Hazm that a young man from Ghassan was at his death in Medina and inherited it in Syria. He mentioned this to Umar ibn al-Khattab, and it was said to him: If so-and-so dies, should I make a will? He said: Let him bequeath. {cite:muwatta-maruf-1997 p.311}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-23-wasiyya|Al-Muwatta, the Book of Wills]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/abu-bakr-ibn-hazm|Abu Bakr ibn Hazm]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/wasiyya|wasiyya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2217. {cite:muwatta-maruf-1997 2217} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2217}

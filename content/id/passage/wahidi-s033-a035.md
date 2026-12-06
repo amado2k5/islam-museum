@@ -2,17 +2,17 @@
 id: passage/wahidi-s033-a035
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s033-a035.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Ahzab 33:35, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Mulia: "Sesungguhnya, pria dan wanita Muslim" — Tercantum dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «إن المسلمين والمسلمات».
+Muqatil ibn Hayyan berkata: Saya mendengar bahwa Asma bint Umays, ketika dia kembali dari Abyssinia bersama suaminya Ja'far ibn Abi Talib, mendekati istri-istri Nabi dan bertanya: Apakah ada sesuatu dari Al-Qur'an yang telah diturunkan kepada kami? Mereka berkata tidak. Maka dia datang kepada Nabi dan berkata: Wahai Rasulullah, wanita sedang dalam kekecewaan dan kehilangan. Dia berkata: "Lalu bagaimana dengan itu?" Dia berkata: Karena mereka tidak disebut dengan baik seperti pria. Kemudian Allah mewahyukan: {Memang, pria dan wanita Muslim Muslim} dan seterusnya. Qatadah berfirman: Ketika Allah menyebut istri-istri Nabi, wanita Muslim datang kepada mereka dan berkata: Kamu menyebutkan tapi tidak menyebutkan, dan jika ada yang baik di antara kami, kami pasti akan menyebutkan kami. Kemudian Allah mewahyukan: {Memang, pria dan wanita Muslim}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Ahzab, ayat 35. Ayat [[passage/quran-33-35|33-35]].
 
-قال مقاتل بن حيان: بلغني أن أسماء بنت عميس لما رجعت من الحبشة معها زوجها جعفر بن أبي طالب دخلت على نساء النبي- فقالت: هل نزل فينا شيء من القرآن؟ قلن لا، فأتت النبي- فقالت: يا رسول الله إن النساء لفي خيبة وخسار، قال: "ومم ذلك؟ " قالت: لأنهن لا يذكرن بالخير كما يذكر الرجال، فأنزل الله: {إن المسلمين والمسلمات} إلى آخرها. وقال قتادة لما ذكر الله أزواج النبي- دخل نساء من المسلمات عليهن فقلن: ذكرتن ولم نذكر، ولو كان فينا خير لذكرنا، فأنزل الله: {إن المسلمين والمسلمات}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-33-35|Al-Qur'an 33-35]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 33:35. {cite:asbab-nuzul-wahidi-shamela-11314 33:35} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 33:35}

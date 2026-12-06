@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1924
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1924.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ یحییٰ بن سعید سے، وہ قاسم بن محمد سے روایت کرتے ہیں کہ انہوں نے کہا: میں نے عبداللہ بن عباس کو سنا، ایک شخص ان سے پوچھ رہا تھا کہ ایک شخص نے سبائب ⁦(کپڑے)⁩ پیشگی دیے، پھر وہ انہیں وصول کرنے سے پہلے بیچنا چاہتا ہے۔ ابن عباس نے کہا: یہ چاندی کے بدلے چاندی ہے۔ اور انہوں نے اسے ناپسند کیا۔ {cite:muwatta-maruf-1997 p.188}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[person/abdullah-ibn-abbas|عبداللہ بن عباس]]۔ ویُبنی علیه فی ابواب [[concept/salaf|السلف]]، و[[concept/riba|الربا]]۔
+## خلاصہ
+یحییٰ مالک سے یحییٰ بن سعید سے القاسم بن محمد سے روایت کرتے ہیں کہ انہوں نے کہا: میں نے عبداللہ ابن عباس کو اس سے ایک آدمی کے بارے میں پوچھا جس نے اس سے قرض لیا تھا، اور وہ اسے بیچنا چاہتا تھا اس سے پہلے کہ وہ پیسے لے لے۔ ابن عباس نے کہا: وہ کاغذ کے بدلے کاغذ۔ اسے یہ پسند نہیں آیا۔ {cite:muwatta-maruf-1997 p.188}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/salaf|salaf]]، و [[concept/riba|riba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1924 میں موجود ہے۔ {cite:muwatta-maruf-1997 1924} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1924}

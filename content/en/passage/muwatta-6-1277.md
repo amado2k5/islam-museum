@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1277
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1277.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said, from Muhammad ibn Yahya ibn Hibban, that he heard him mention that a man passed Abu Dharr at al-Rabadha, and asked him where he was going; he said: the pilgrimage. The man asked: did anyone else dismiss you? He said no. He said: then resume the work. When he came to Mecca and stayed as long as God willed, he saw people gathered around a man; it was the old man he had found at al-Rabadha, Abu Dharr; when he saw him he recognised him and said: he is the one I told you about. {cite:muwatta-maruf-1997 p.568}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-dharr-al-ghifari|Abu Dharr al-Ghifari]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[person/muhammad-ibn-yahya-ibn-hibban|Muhammad ibn Yahya ibn Hibban]], [[place/al-rabadha|al-Rabadha]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/hajj|the pilgrimage (hajj)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Muhammad ibn Yahya ibn Hibban that he heard him mention that a man passed by Abu Dharr in Rabdha, asked him where he was going, and he said Hajj. He said, 'Did someone else take you away?' He said, 'No.' He said, 'Then he resumed his work.' When he arrived in Mecca, he stayed as long as he wished, then saw the people gathered on a man. Then he found the sheikh he found in Rabadha, Abu Dharr. When he saw him, he recognized him and said: He is the one who spoke to you. {cite:muwatta-maruf-1997 p.568}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-dharr-al-ghifari|Abu Dhar Al-Ghafari]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/muhammad-ibn-yahya-ibn-hibban|muhammad ibn yahya ibn hibban]]، و [[place/al-rabadha|Rabdha]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1277. {cite:muwatta-maruf-1997 1277} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1277}

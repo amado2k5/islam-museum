@@ -46,6 +46,7 @@ relations:
   - {type: lived_in, target: place/medina, note: Collected the sira materials in Medina among the descendants of the Companions., sources: [source/ibn-khallikan-wafayat]}
   - {type: lived_in, target: place/baghdad, note: 'Moved to Iraq under the Abbasid caliph al-Mansur, for whom he is said to have composed his history.', sources: [source/ibn-khallikan-wafayat]}
   - {type: died_in, target: place/baghdad, sources: [source/ibn-khallikan-wafayat]}
+  - { type: authored, target: work/sira-ibn-ishaq, note: "author of the work Kitab al-Sira wa-l-Maghazi — Ibn Ishaq; the work record's authors field names this record", sources: [source/sira-ibn-ishaq-zakkar] }
 perspectives:
   - tradition: sunni
     id: sunni-tawthiq

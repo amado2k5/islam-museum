@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a119
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a119.md}
 ---
 
-## Summary
-al-Baqara 2:119 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Cehennem yoldaşlarını sorma" — bu yer Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında şöyle anılır:
 
-The verse, in al-Wahidi's heading: «ولا تسأل عن أصحاب الجحيم».
+İbn Abbas şöyle dedi: Allah'ın Elçisi bir keresinde şöyle demişti: "Keşke saçım anne babamın yaptığı gibi olsaydı?" Bu ayet vahyedildi. Bu, şöyle okuyanların okuyduğuna göre: {Cehennem sahabeleri hakkında kesin bir şekilde sormayın}. Mukatil şöyle dedi: Peygamber şöyle dedi: "Eğer Allah cezasını Yahudilere indirseydi, onlar inanırdılar." Böylece Allah vahyetti: {Cehennem sahabeleri hakkında sorgulanma}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakkara suresi, 119. ayet. Ayet [[passage/quran-2-119|2-119]].
 
-قال ابن عباس: إن رسول الله- قال ذات يوم: "ليت شعري ما فعل أبواي؟ " فنزلت هذه الآية. وهذا على قراءة من قرأ: {ولا تسأل عن أصحاب الجحيم} جزما وقال مقاتل: إن النبي- قال: "لو أنزل الله بأسه باليهود لآمنوا" فأنزل الله: {ولا تسأل عن أصحاب الجحيم}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-119|Kur'an 2-119]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:119'da geçmektedir. {cite:asbab-nuzul-wahidi-shamela-11314 2:119} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:119}

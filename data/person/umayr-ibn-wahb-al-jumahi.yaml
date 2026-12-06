@@ -23,14 +23,30 @@ relations:
   - {confidence: low, note: 'ar: ''عمير بن وهب الجمحي؛ كان في جيش الزبير بن العوام المعزّز إلى مصر ووجّهه عمرو بن العاص بعد فتح الفسطاط إلى ', sources: [source/wikidata], target: place/al-fustat, type: ruled_over}
   - {confidence: low, note: 'ar: ''عمير بن وهب الجمحي؛ كان في جيش الزبير بن العوام المعزّز إلى مصر ووجّهه عمرو بن العاص بعد فتح الفسطاط إلى ', sources: [source/wikidata], target: place/dimyat, type: ruled_over}
   - {confidence: low, note: 'ar: ''عمير بن وهب الجمحي؛ كان في جيش الزبير بن العوام المعزّز إلى مصر ووجّهه عمرو بن العاص بعد فتح الفسطاط إلى ', sources: [source/wikidata], target: place/dumyra, type: ruled_over}
+  # carried 5 Dec 2026 from the duplicate re-created on 4 Dec 2026 under this record's alias (person/umayr-ibn-wahb, Devin person-place enrichment)
+  - { type: born_in, target: place/mecca, confidence: medium, sources: [source/ibn-hisham-saqqa] }
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-hisham-saqqa] }
+  - { type: lived_in, target: place/medina, start: { edtf: "0624~" }, end: { edtf: "0630~" }, confidence: medium, note: "أقام بالمدينة بعد إسلامه يتفقه في الدين.", sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/quraysh }
 provenance:
   enriched_by: "Claude Code (OCR-harvest worker E), claude-opus-5-5, run ocr-harvest-2026-11-04: added the section on his chapter in Khalid Muhammad Khalid's Rijal Hawl al-Rasul, source/rijal-hawl-al-rasul-muqattam-1994 PDF pp. 323-331"
   layer: own-research
   source: "سيرة ابن إسحاق ⁦(سقا)⁩ ج4 ص164؛ مقابلة person/umayr-ibn-wahb المعروف"
   generated_by: "Devin (SWE-2 High) — data stub for existing prose"
   run: lib-futuh-buldan-batch-19
-sources: [source/ibn-hisham-saqqa, source/rijal-hawl-al-rasul-muqattam-1994, source/futuh-buldan-maarif-1407]
+sources: [source/ibn-hisham-saqqa, source/rijal-hawl-al-rasul-muqattam-1994, source/futuh-buldan-maarif-1407, source/ibn-ishaq-guillaume]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 names:
   - {kind: alternate, value: عمير بن وهب الجمحي}
   - {kind: alternate, value: Umayr ibn Wahb al-Jumahi}
+# carried 5 Dec 2026 from the duplicate re-created on 4 Dec 2026 under this record's alias (person/umayr-ibn-wahb, Devin person-place enrichment)
+gender: male
+roles: [companion]
+traditions: [sunni]
+themes: [converts-and-leavers, battles]
+story_roles:
+  - { role: military-opponent, toward: person/muhammad, start: { edtf: "0624" }, end: { edtf: "0624" }, status: tradition, note: "تواعد مع صفوان بن أمية على قتل النبي ثأرًا لبدر.", sources: [source/ibn-hisham-saqqa] }
+  - { role: convert, start: { edtf: "0624~" }, status: tradition, note: "أسلم بعد أن أخبره النبي بحديث مجلسه.", sources: [source/ibn-hisham-saqqa] }
+  - { role: companion, start: { edtf: "0624~" }, status: tradition, sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: sunni, basis: tradition, start: { edtf: "0624~" }, sources: [source/ibn-hisham-saqqa] }

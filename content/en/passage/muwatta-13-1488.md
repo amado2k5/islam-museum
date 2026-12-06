@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1488
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1488.md}
 ---
-## Summary
-A saying of Malik: it reached me that Sulayman ibn Yasar said the same, and on this I found the scholars of our city. {cite:muwatta-maruf-1997 p.26}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]] and [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik says, and I heard from Sulayman ibn Yasar, something similar, and based on that, I reached the scholars of our town. {cite:muwatta-maruf-1997 p.26}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1488. {cite:muwatta-maruf-1997 1488} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1488}

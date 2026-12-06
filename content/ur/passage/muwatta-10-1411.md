@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1411
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-10-1411.md}
 ---
-## موجز
-مالک سے ایک بکری کے بارے میں پوچھا گیا جو گر کر ٹوٹ گئی، پھر اس کا مالک اسے پا کر ذبح کر دیا، تو اس کا خون بہہ نکلا اور وہ حرکت نہ کر رہی تھی۔ مالک نے کہا: اگر اس نے اسے ذبح کیا اور اس کا خون جاری تھا اور وہ آنکھ جھپک رہی تھی تو وہ اسے کھا لے۔ {cite:muwatta-maruf-1997 p.632}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-10-dhaba-ih|الموطأ، کتاب الذبائح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|الذبح]]۔
+## خلاصہ
+مالک سے ایک بھیڑ کے بارے میں پوچھا گیا جو گر کر ٹوٹ گئی تھی، اور اس کے مالک نے اسے پکڑ کر ذبح کر دیا۔ اس سے خون بہا اور وہ حرکت نہیں کی۔ مالک نے کہا، 'اگر اس نے اسے دوڑتے ہوئے ذبح کیا تو اسے کھا جائے۔' {cite:muwatta-maruf-1997 p.632}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-10-dhaba-ih|المواطہ، کتاب قربانیاں]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1411 میں موجود ہے۔ {cite:muwatta-maruf-1997 1411} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1411}

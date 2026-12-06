@@ -29,6 +29,7 @@ regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
 relations:
   - { type: lived_in, target: place/merv, sources: [source/khazini-hall-dsb] }
+  - { type: authored, target: work/mizan-al-hikma, note: "author of the work The Book of the Balance of Wisdom; the work record's authors field names this record", sources: [source/khazini-hall-dsb, source/khazini-khanikoff-1859, source/penn-ljs386-balance] }
 inventions:
   - invention: invention/balance-of-wisdom
     role: improver

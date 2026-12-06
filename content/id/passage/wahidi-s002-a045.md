@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a045
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a045.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:45, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Mulia: "Dan carilah pertolongan melalui kesabaran dan doa" — tercantum dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «واستعينوا بالصبر والصلاة».
+Menurut sebagian besar sarjana, ayat ini ditujukan kepada Umat Kitab, namun merupakan bentuk etiket bagi semua hamba. Beberapa berkata: Pidato ini merujuk pada alamat umat Muslim, dan pendapat pertama lebih jelas.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 45. Ayat [[passage/quran-2-45|2-45]].
 
-عند أكثر أهل العلم أن هذه الآية خطاب لأهل الكتاب وهو مع ذلك أدب لجميع العباد. وقال بعضهم: رجع بهذا الخطاب إلى خطاب المسلمين والقول الأول أظهر.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-45|Al-Qur'an 2-45]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 2:45. {cite:asbab-nuzul-wahidi-shamela-11314 2:45} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:45}

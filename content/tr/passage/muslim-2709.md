@@ -2,12 +2,15 @@
 id: passage/muslim-2709
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muslim-2709.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muslim-2709.md}
 ---
 
 ## Özet
-Sahih Müslim'in Dua ve Anma Kitabı'ndaki Allah'ın mükemmel sözlerine sığınma bölümünde Ebu Hurayra'nın rivayeti; akrep tarafından sokulan adamın, akşam duasıyla sığınmanın buna engel olduğunu söylemesi. {cite:sahih-muslim}
+Ebu Huraira'nın Sahih Müslüman'da Anma ve Yalvarma Kitabı'ndan Allah'ın tam sözlerine sığınma hakkındaki anlatımı; akrep tarafından ısırılan ve akşamın sığınma aradığı söylenen adam. {cite:sahih-muslim}
 
 ## Müzedeki konumu
-Kaynağı [[work/sahih-muslim|Sahih Müslim'dir. İçinde]] [[person/muhammad|Muhammed]] ve [[person/abu-hurayra|Ebu Hurayra'dan]] bahsedilir. [[practice/dua|Dua]] bölümlerine temel olarak kullanılır.
+Kaynak [[work/sahih-muslim|Sahih Muslim]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abu-hurayra|Abu Huraira]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/dua|dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/sahih-muslim|Sahih Muslim]], ve referansı kayıtlarında 2709'dur. {cite:sahih-muslim 2709} Müze kayıtları onu modern veya kalıntı olarak sınıflandırmaktadır. {cite:sahih-muslim 2709} Müze kayıtlarındaki metni, kitabın fotokopisinden makine tarafından okunabilir. {cite:sahih-muslim 2709}

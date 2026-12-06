@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a013
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s006-a013.md}
 ---
 
-## Summary
-al-An'am 6:13 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve gece gündüz yaşadığı O'nundur" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında yer alır:
 
-The verse, in al-Wahidi's heading: «وله ما سكن في الليل والنهار».
+El-Kalbi İbn Abbas'tan rijâlet etti: Mekke'nin kâfirleri Allah'ın Elçi'ne geldiler ve dediler ki: Ey Muhammed, biliyoruz ki o sadece yapman gereken şeylerde sana destek olur, bu yüzden biz de sana servetimizden bir pay vereceğiz ki daha da zenginleşip içinde bulunduğun yere dönebilsin. Bu ayet böylece vahyedildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An'suresi, 13. ayet. Ayet [[passage/quran-6-13|6-13]].
 
-قال الكلبي عن ابن عباس: إن كفار مكة أتوا رسول الله - فقالوا: يا محمد إنا قد علمنا أنه إنما يحملك على ما تدعو إليه الحاجة، فنحن نجعل لك نصيبا في أموالنا حتى تكون أغنانا رجلا وترجع عما أنت عليه، فنزلت هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-6-13|Kur'an 6-13]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 6:13'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 6:13} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 6:13}

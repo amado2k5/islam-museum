@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a024-r2
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s004-a024-r2.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of an-Nisa 4:102, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "And there is no blame upon you" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" by al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولا جناح عليكم».
+And no blame be upon you. Al-Bukhari narrated from Ibn Abbas: He said: It was revealed if you were harmed by rain or if you were sick, in Abdul Rahman ibn Awf was wounded.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah An-Nisa, verse 102. The verse [[passage/quran-4-102|4-102]].
 
-ولا جناح عليكم أخرج البخاري عن ابن عباس قال نزلت إن كان بكم أذى من مطر أو كنتم مرضى في عبد الرحمن بن عوف كان جريحا
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-4-102|Qur'an 4-102]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 4:102. {cite:lubab-nuqul-shamela-2247 4:102} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 4:102}

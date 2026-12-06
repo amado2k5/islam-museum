@@ -2,12 +2,15 @@
 id: passage/muwatta-3-757
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-757.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-757.md}
 ---
 
 ## Özet
-Malik, Ömer ibn el-Hattab'ın azatlı kölesi Aslam'dan rivayet ettiğine göre, Ömer'in altın sahibi olanlardan dört dinar, gümüş sahibi olanlardan ise kırk dirhem cizye aldığını, ayrıca Müslümanlara erzak ve üç gün misafirperverlik sağladığını nakletmiştir. Araştırmacı, bunun Malik'ten Ebu Mus'ab ve Abd el-A'la ibn Muşir tarafından, Ebu Ubeyd'in el-Amwal'da (100) kaydettiği gibi, Muhammed ibn el-Hasan el-Şeybani (333) tarafından ve Ebu Ubeyd'in kaydettiği gibi Yahya ibn Bukayr tarafından nakledildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.375}
+Malik, Aslam'dan Nafi'den, Ömer bin el-Hattab'ın özgürlüğünden anlatır; Ömer, kâğıt halkına altın ve kırk dirhem ile cizye, Müslümanların geçim kaynağı ve misafirperverliği için üç gün boyunca dayatmıştır. Doğrulayıcı, bunu Malik, Ebu Musab, Abd al-A'la ibn Mushir ile Ebu Ubeyd ile 'Amval' (100), Muhammed bin Hasan el-Şeybani (333) ve Yahya ibn Bukayr ile Ebu Ubeyd'den anlattığını belirtir. {cite:muwatta-maruf-1997 p.375}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/umar-ibn-al-khattab|Ömer ibn el-Hattab]], [[person/aslam-mawla-umar|aslam mawla umar]], [[person/nafi-mawla-ibn-umar|nafi mevla ibn umar]] ve [[group/ahl-al-dhimma|ehl al-Zimma]]'dan bahsediliyor. [[concept/jizya|Jizya]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]]، و [[person/aslam-mawla-umar|aslam mawla umar]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[group/ahl-al-dhimma|ahl al dhimma]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/jizya|Jizya]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 757 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 757} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 757}

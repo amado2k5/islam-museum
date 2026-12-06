@@ -2,10 +2,15 @@
 id: passage/bukhari-2805
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-2805.md}
 ---
-## Summary
-In the Book of Jihad: Anas ibn Malik reports about his uncle, who missed Badr and made a vow. When the people scattered at Uhud, he advanced and said to Sa'd ibn Mu'adh, "By the Lord of al-Nadr, I smell Paradise from beyond Uhud". He was found with some eighty wounds, and was mutilated until only his sister recognised him by his fingertips. People thought the verse of Surat al-Ahzab about believers who were true to their covenant with God was revealed about him and others like him. {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[person/anas-ibn-al-nadr|Anas ibn al-Nadr al-Ansari al-Khazraji]], [[person/anas-ibn-malik|Anas ibn Malik]], [[person/sad-ibn-muadh|Sa'd ibn Mu'adh]] and [[event/battle-of-uhud|the Battle of Uhud]].
+## Summary
+In the Book of Jihad; the narration of Anas ibn Malik from his uncle who missed Badr and vowed to do so. When the people were exposed on the day of Uhud, he advanced and said to Sa'd ibn Mu'adh, "Paradise and the Lord of radiance; I find its fragrance without anyone." They found him with more than eighty blows, stabs, and throws, and he was mutilated until only his sister recognized him by his daughter. They thought that the verse "Among the believers are men who have been true to their covenant with Allah" was revealed about him and similar ones. {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[person/anas-ibn-al-nadr|Anas bin Al-Nadr Al-Ansari Al-Khazraji]]، و [[person/anas-ibn-malik|Anas bin Malik]]، و [[person/sad-ibn-muadh|Saad bin Muadh]]، و [[event/battle-of-uhud|Battle of Uhud]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference is in his records 2805. {cite:sahih-al-bukhari 2805} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 2805} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 2805}

@@ -24,6 +24,8 @@ wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
 died: { edtf: "1294/1295", calendar: julian, precision: year, status: historical, note: "Partington gives his death in 1294-95, in his thirties, so that his writing can hardly be before 1280.", sources: [source/partington-greek-fire-gunpowder-1960] }
+relations:
+  - { type: authored, target: work/kitab-al-furusiyya-wal-manasib-al-harbiyya, note: "author of the work Al-Rammah's Book of Horsemanship and Stratagems of War; the work record's authors field names this record", sources: [source/partington-greek-fire-gunpowder-1960] }
 sources: [source/partington-greek-fire-gunpowder-1960]
 status: { review: published, completeness: 2 }
 provenance: { generated_by: devin-drafter-w2-26, model: SWE-2, run: inventions-w2-26, source: "Partington 1960 al-Rammah section read in archive.org OCR" }

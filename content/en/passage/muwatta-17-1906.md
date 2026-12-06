@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1906
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1906.md}
 ---
-## Summary
-Malik says: the explanation of what is disliked is that a camel is taken for two camels with no difference between them in nobility or in riding. When it is as you have described, two of them should not be bought for one on a term. There is no harm in selling what you bought from them before taking possession, to someone other than the one you bought from, once you have paid its price. {cite:muwatta-maruf-1997 p.181}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/riba|riba]] and [[concept/bay|sale]].
+## Summary
+Malik said: The explanation for what is disliked is that the camel is taken for two camels, and there is no difference between them in terms of nobility or journey. If this is as I described to you, then two of it is not bought for one on a fixed date. There is no harm in selling what you bought from it before you pay its full price, other than what you bought from it, if you pay its price. {cite:muwatta-maruf-1997 p.181} {cite:muwatta-maruf-1997 p.182}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/riba|riba]]، و [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1906. {cite:muwatta-maruf-1997 1906} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1906}

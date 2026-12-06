@@ -14,6 +14,7 @@ wings: [people]
 died: { edtf: "830~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Husn al-Muhadara / al-Suyuti" }
 relations:
   - { type: lived_in, target: place/aleppo, confidence: low, note: "Associated with حلب per the record's own text; relation type pending review.", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/al-halaib-wa-al-jalaib, note: "author of the work al-Halaib wal-Jalaib; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
 provenance:
   layer: own-research
   source: "المسعودي، مروج الذهب وأهل المعاجن"

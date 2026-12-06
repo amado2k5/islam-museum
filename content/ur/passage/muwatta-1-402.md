@@ -2,10 +2,15 @@
 id: passage/muwatta-1-402
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-402.md}
 ---
-## موجز
-باب صلاۃ المسافر اذا اجمع مکثاً کا پہلا اثر۔ یحییٰ مالک سے، وہ عطاء الخراسانی سے روایت کرتے ہیں کہ انہوں نے سعید بن المسیب کو کہتے سنا کہ جو مسافر ہوتے ہوئے چار راتیں ٹھہرنے کا ارادہ کرے وہ پوری نماز پڑھے؛ اور مالک کہتے ہیں کہ یہ ان کے نزدیک سب سے پسندیدہ بات ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید، عبدالرزاق اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.212} {cite:muwatta-maruf-1997 p.213}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/ata-al-khurasani|عطاء الخراسانی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مسافر کی نماز کے بارے میں پہلی روایت اس وقت ہے جب وہ طویل عرصے تک اکٹھے رہتا ہے۔ یحییٰ مالک سے عطا الخرسانی سے روایت کرتے ہیں کہ انہوں نے سعید ابن المسیب کو کہتے سنا کہ جو سفر کے دوران چار راتیں نماز پڑھنے کا ارادہ رکھتا ہے وہ نماز مکمل کرتا ہے؛ مالک کہتے ہیں کہ یہ سب سے محبوب بات ہے جو انہوں نے ان سے سنی ہے۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مسعب، سوید، عبد الرزاق اور یحییٰ بن بکیر سے بیان کی ہے، جیسا کہ البیحقی کے مطابق ہے۔ {cite:muwatta-maruf-1997 p.212} {cite:muwatta-maruf-1997 p.213}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/ata-al-khurasani|عطاۃ الخراسانی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,402 ہے۔ {cite:muwatta-maruf-1997 1.402} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.402}

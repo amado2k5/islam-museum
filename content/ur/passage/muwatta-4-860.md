@@ -2,10 +2,15 @@
 id: passage/muwatta-4-860
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-860.md}
 ---
-## موجز
-مالک، ابو الزناد سے، وہ الاعرج سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: روزہ ڈھال ہے، پس جب تم میں سے کوئی روزے سے ہو تو نہ فحش بات کرے اور نہ جہالت کرے، اور اگر کوئی اس سے لڑے یا گالی دے تو کہے: میں روزے سے ہوں، میں روزے سے ہوں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا اور ان کے طریق سے بغوی، اسحاق الطباع نے احمد کے ہاں، روح بن عبادہ، سوید، قعنبی نے بخاری (1894) کے ہاں، عبدالرحمن بن القاسم اور دیگر نے۔ {cite:muwatta-maruf-1997 p.415} {cite:muwatta-maruf-1997 p.416}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز الاعرج]]، و[[person/abu-al-zinad|عبداللہ بن ذکوان ابو الزناد]]، و[[person/al-bukhari|محمد بن إسماعیل البخاری]]۔ ویُبنی علیه فی ابواب [[practice/sawm-ramadan|صیام رمضان]]۔
+## خلاصہ
+مالک ابو الزیناد سے ابو ہریرہ کے الارج سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: روزہ جنت ہے۔ اگر تم میں سے کوئی روزہ رکھتا ہے تو نہ فحاشی کرے اور نہ جہالت۔ اگر کوئی اس سے لڑے یا اس کی توہین کرے تو کہے: میں روزہ رکھ رہا ہوں، میں روزہ رکھ رہا ہوں۔ مصدق نے ذکر کیا ہے کہ اس نے یہ ملک ابو مصعب سے اور اپنی زنجیر البغاوی کے ذریعے، احمد کے مطابق اسحاق الطباعہ، روح بن عبضہ، سوید، القنبی البخاری (1894)، عبدالرحمن بن القاسم اور دیگر سے روایت کی۔ {cite:muwatta-maruf-1997 p.415} {cite:muwatta-maruf-1997 p.416}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز العراج]]، و [[person/abu-al-zinad|عبداللہ بن دھکوان ابو الزناد]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 860 میں موجود ہے۔ {cite:muwatta-maruf-1997 860} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 860}

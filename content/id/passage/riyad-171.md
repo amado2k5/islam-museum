@@ -1,0 +1,9 @@
+---
+id: passage/riyad-171
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/riyad-171.md}
+---
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/riyad-al-salihin|Riyadh al-Salihin]], dan referensinya terdapat dalam catatannya 171. {cite:riyad-salihin 171} Catatan museum mengklasifikasikannya sebagai modern atau relik. {cite:riyad-salihin 171}
