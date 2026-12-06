@@ -19,6 +19,12 @@ regions: [anatolia-balkans]
 born: { edtf: "1725", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV İslâm Ansiklopedisi ('I. Abdülhamid') Confirmed on 13 November 2026 against Wikidata Q170707 (P569, a statement with a reference), item revision 2565496482.", sources: [source/wikidata] }
 died: { edtf: "1789", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV İslâm Ansiklopedisi ('I. Abdülhamid') Confirmed on 13 November 2026 against Wikidata Q170707 (P570, a statement with a reference), item revision 2565496482.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-haifa-1775, note: "the event record's sides field lists this participant (event/siege-of-haifa-1775)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-dubica-1788, note: "the event record's sides field lists this participant (event/siege-of-dubica-1788)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-cuddalore-1783, note: "the event record's sides field lists this participant (event/siege-of-cuddalore-1783)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-berezan-1788, note: "the event record's sides field lists this participant (event/siege-of-berezan-1788)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-belgrade-1789, note: "the event record's sides field lists this participant (event/siege-of-belgrade-1789)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-belgrade-1787, note: "the event record's sides field lists this participant (event/siege-of-belgrade-1787)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-basra-1775, note: "the event record's sides field lists this participant (event/siege-of-basra-1775)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-acre-1775, note: "the event record's sides field lists this participant (event/siege-of-acre-1775)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/great-siege-of-gibraltar-1779, note: "the event record's sides field lists this participant (event/great-siege-of-gibraltar-1779)", sources: [source/tarikh-ibn-khaldun-ibar] }

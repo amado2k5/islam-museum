@@ -28,6 +28,8 @@ regions:
 start: { edtf: "1042~", hijri: "0435~", calendar: julian, precision: decade, status: tradition, derived: true, note: "خرج ابن ياسين بألف من الرجالات من الرباط نحو سنة 435هـ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 end: { edtf: "1147", hijri: "0541", calendar: julian, precision: year, status: historical, derived: true, note: "استولى عبد المؤمن والموحدون على المغرب وقتلوا إسحاق بن علي آخر ملوكهم سنة 541هـ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 relations:
+- { type: participated_in, target: event/siege-of-coria-1138, note: "the event record's sides field lists this participant (event/siege-of-coria-1138)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/siege-of-coimbra-1117, note: "the event record's sides field lists this participant (event/siege-of-coimbra-1117)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/capture-of-soure-1144, note: "the event record's sides field lists this participant (event/capture-of-soure-1144)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/capture-of-santarem-1111, note: "the event record's sides field lists this participant (event/capture-of-santarem-1111)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/capture-of-lisbon-1094, note: "the event record's sides field lists this participant (event/capture-of-lisbon-1094)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

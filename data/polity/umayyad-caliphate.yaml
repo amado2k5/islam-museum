@@ -41,6 +41,7 @@ end:
 capitals:
 - place: place/damascus
 relations:
+- { type: participated_in, target: event/siege-of-constantinople-717, note: "the event record's sides field lists this participant (event/siege-of-constantinople-717)", sources: [source/salabi-umayyad-state-2020, source/encyclopaedia-of-islam-2] }
 - { type: participated_in, target: event/friday-battle-748, note: "the event record's sides field lists this participant (event/friday-battle-748)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/day-of-thirst-724, note: "the event record's sides field lists this participant (event/day-of-thirst-724)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - { type: participated_in, target: event/battle-of-volga-river-737, note: "the event record's sides field lists this participant (event/battle-of-volga-river-737)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

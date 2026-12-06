@@ -19,6 +19,12 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-ersekujvar-1663, note: "the event record's sides field lists this participant (event/siege-of-ersekujvar-1663)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-coron-1686, note: "the event record's sides field lists this participant (event/siege-of-coron-1686)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-coron-1685, note: "the event record's sides field lists this participant (event/siege-of-coron-1685)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-chania-1660, note: "the event record's sides field lists this participant (event/siege-of-chania-1660)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-buda-1686, note: "the event record's sides field lists this participant (event/siege-of-buda-1686)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-buda-1684, note: "the event record's sides field lists this participant (event/siege-of-buda-1684)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-bar-1674, note: "the event record's sides field lists this participant (event/siege-of-bar-1674)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/great-siege-of-tangier-1684, note: "the event record's sides field lists this participant (event/great-siege-of-tangier-1684)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/fall-of-plered-1677, note: "the event record's sides field lists this participant (event/fall-of-plered-1677)", sources: [source/tarikh-islam-hasan-ibrahim] }

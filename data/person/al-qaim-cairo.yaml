@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1451", calendar: julian, precision: year }, end: { edtf: "1455", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
 relations:
+  - { type: participated_in, target: event/siege-of-caffa-1454, note: "the event record's sides field lists this participant (event/siege-of-caffa-1454)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mustakfi-ii-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }
 sources: [source/tarikh-khulafa-minhaj-1434, source/wikipedia-ar-hamza-al-qaim]

@@ -30,6 +30,8 @@ end:
   precision: year
   status: tradition
   derived: true
+relations:
+  - { type: participated_in, target: event/siege-of-dvin-927, note: "the event record's sides field lists this participant (event/siege-of-dvin-927)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/tarikh-al-tabari, source/nomisma, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q3432153

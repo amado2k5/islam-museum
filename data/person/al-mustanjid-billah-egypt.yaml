@@ -24,6 +24,10 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1390", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i" }
 died: { edtf: "1479", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i" }
 relations:
+  - { type: participated_in, target: event/siege-of-gerger, note: "the event record's sides field lists this participant (event/siege-of-gerger)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-gardiki-1460, note: "the event record's sides field lists this participant (event/siege-of-gardiki-1460)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-caffa-1475, note: "the event record's sides field lists this participant (event/siege-of-caffa-1475)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-caffa-1469, note: "the event record's sides field lists this participant (event/siege-of-caffa-1469)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-amasra-1460, note: "the event record's sides field lists this participant (event/siege-of-amasra-1460)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/ottoman-annexation-konya-880, note: "the event record's sides field lists this participant (event/ottoman-annexation-konya-880)", sources: [source/encyclopaedia-of-islam-2] }
   - { type: ruled_over, target: polity/abbasid-caliphate-cairo, sources: [source/tarikh-khulafa-minhaj-1434] }

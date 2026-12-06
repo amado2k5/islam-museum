@@ -30,6 +30,8 @@ start:
   sources:
   - source/tarikh-ibn-khaldun-ibar
 relations:
+- { type: participated_in, target: event/siege-of-erzurum-1243, note: "the event record's sides field lists this participant (event/siege-of-erzurum-1243)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+- { type: participated_in, target: event/siege-of-cotyaeum-1182, note: "the event record's sides field lists this participant (event/siege-of-cotyaeum-1182)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/siege-of-antalya-1207, note: "the event record's sides field lists this participant (event/siege-of-antalya-1207)", sources: [source/kamil-ibn-al-athir, source/wikidata] }
 - { type: participated_in, target: event/nicaean-seljuk-war, note: "the event record's sides field lists this participant (event/nicaean-seljuk-war)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-vashlovani-1303, note: "the event record's sides field lists this participant (event/battle-of-vashlovani-1303)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

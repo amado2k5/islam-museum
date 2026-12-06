@@ -19,6 +19,7 @@ roles: [ruler, caliph]
 traditions: [sunni]
 died: { edtf: "1242", hijri: "0640", calendar: julian, precision: year, status: tradition, derived: true, note: "قتل سنة 640هـ على مشهور التواريخ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 relations:
+- { type: participated_in, target: event/siege-of-burriana-1233, note: "the event record's sides field lists this participant (event/siege-of-burriana-1233)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-almenara-1238, note: "the event record's sides field lists this participant (event/siege-of-almenara-1238)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/attack-on-albalat-1233, note: "the event record's sides field lists this participant (event/attack-on-albalat-1233)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: ruled_over, target: polity/almohad-caliphate, sources: [source/bayan-mughrib-idhari] }

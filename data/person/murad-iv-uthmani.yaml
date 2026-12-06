@@ -50,6 +50,10 @@ occupations:
     note: "merge-map link from role 'caliph', Job Browser linking wave"
     sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
 relations:
+  - { type: participated_in, target: event/siege-of-hooghly-1632, note: "the event record's sides field lists this participant (event/siege-of-hooghly-1632)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-erzurum-1627, note: "the event record's sides field lists this participant (event/siege-of-erzurum-1627)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-daman-1638, note: "the event record's sides field lists this participant (event/siege-of-daman-1638)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-bost-1638, note: "the event record's sides field lists this participant (event/siege-of-bost-1638)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-baghdad-1630, note: "the event record's sides field lists this participant (event/siege-of-baghdad-1630)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-baghdad-1625, note: "the event record's sides field lists this participant (event/siege-of-baghdad-1625)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-azov-1637, note: "the event record's sides field lists this participant (event/siege-of-azov-1637)", sources: [source/dawlat-uthmaniyya-salabi] }

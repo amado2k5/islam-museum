@@ -32,6 +32,7 @@ born: { edtf: "1056-07-24", hijri: "0448-05-08", calendar: julian, precision: da
 sources: [source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi, source/shadharat-dhahab, source/wikidata-al-muqtadi-billah]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/siege-of-damascus-1078, note: "the event record's sides field lists this participant (event/siege-of-damascus-1078)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-antioch-1084, note: "the event record's sides field lists this participant (event/siege-of-antioch-1084)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-aleppo-1078, note: "the event record's sides field lists this participant (event/siege-of-aleppo-1078)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/qushayri-fitna-469, note: "the event record's sides field lists this participant (event/qushayri-fitna-469)", sources: [source/muntazam-ibn-al-jawzi] }

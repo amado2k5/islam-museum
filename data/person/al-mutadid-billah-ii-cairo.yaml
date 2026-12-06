@@ -24,6 +24,8 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "1380", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 died: { edtf: "1441", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Nujum al-Zahira" }
 relations:
+  - { type: participated_in, target: event/siege-of-golubac-1428, note: "the event record's sides field lists this participant (event/siege-of-golubac-1428)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-djerba-1432, note: "the event record's sides field lists this participant (event/siege-of-djerba-1432)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-belgrade-1440, note: "the event record's sides field lists this participant (event/siege-of-belgrade-1440)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/conquest-of-thessalonica-1430, note: "the event record's sides field lists this participant (event/conquest-of-thessalonica-1430)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/conquest-of-ceuta-1415, note: "the event record's sides field lists this participant (event/conquest-of-ceuta-1415)", sources: [source/tarikh-ibn-khaldun-ibar] }

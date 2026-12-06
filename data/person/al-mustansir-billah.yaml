@@ -23,6 +23,7 @@ provenance:
   localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-third-40-stories-2026-11-04","source":"Urdu label and concise summary restated from this existing Arabic/English museum record and its defined sources; no new facts or source-page research."}
   model: "unknown"
 relations:
+  - { type: participated_in, target: event/siege-of-damascus-1229, note: "the event record's sides field lists this participant (event/siege-of-damascus-1229)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/hilali-into-ifriqiya-440, note: "the event record's sides field names this commander (event/hilali-into-ifriqiya-440)", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/battle-of-gaza-1239, note: "the event record's sides field lists this participant (event/battle-of-gaza-1239)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }

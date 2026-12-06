@@ -19,6 +19,13 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-of-hubat-1600, note: "the event record's sides field lists this participant (event/siege-of-hubat-1600)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-gyor-1598, note: "the event record's sides field lists this participant (event/siege-of-gyor-1598)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-gori-1598, note: "the event record's sides field lists this participant (event/siege-of-gori-1598)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-eger-1596, note: "the event record's sides field lists this participant (event/siege-of-eger-1596)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-buda-1603, note: "the event record's sides field lists this participant (event/siege-of-buda-1603)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-buda-1602, note: "the event record's sides field lists this participant (event/siege-of-buda-1602)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-buda-1598, note: "the event record's sides field lists this participant (event/siege-of-buda-1598)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-algiers-1598, note: "the event record's sides field lists this participant (event/siege-of-algiers-1598)", sources: [source/tarikh-ibn-khaldun-ibar] }
   - { type: participated_in, target: event/first-tarnovo-uprising-1598, note: "the event record's sides field lists this participant (event/first-tarnovo-uprising-1598)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
