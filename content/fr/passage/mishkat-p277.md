@@ -1,0 +1,9 @@
+---
+id: passage/mishkat-p277
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/mishkat-p277.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/mishkat-al-masabih|niche lampe]], et sa référence figure dans ses archives 277. {cite:mishkat-al-masabih 277} Les archives du musée le classent comme moderne ou relique. {cite:mishkat-al-masabih 277}
