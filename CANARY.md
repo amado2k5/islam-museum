@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Five more Arabic pages for figures whose records carried the facts but had no page: الغزالي، أرسطو، كلنوش سلطان، بهاء الدين النقشبند، خويلد بن أسد. Each is written from the record's cited sources and adds no fact; translations remain debt.
 - Five more Arabic pages for people whose records carried the facts but had no page: الخطاب بن نفيل، منبه بن الحجاج، نبيه بن الحجاج، حاجي بيرام ولي، سعد الدين الساوجي. Each is written from the record's cited sources and adds no fact; translations remain debt.
 - `docs/engineering/106-fleet-updates-5-6-dec-2026.md`: the founder's last-step instruction to destroy the whole Vast fleet when the credit ends, with the order that saves unpushed work first.
 - `docs/engineering/106-fleet-updates-5-6-dec-2026.md`, section 7: the end-of-credit plan for the Vast fleet (credit thresholds, what every box does before it is destroyed, how the museum pull requests land afterwards).
