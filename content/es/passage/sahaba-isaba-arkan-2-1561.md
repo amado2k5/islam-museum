@@ -1,0 +1,9 @@
+---
+id: passage/sahaba-isaba-arkan-2-1561
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-06, source: content/en/passage/sahaba-isaba-arkan-2-1561.md}
+---
+## Introducción a la sección
+Este clip está grabado en el museo desde [[work/al-isaba-fi-tamyiz-al-sahaba|Autenticidad en la especificación de los compañeros]], y su referencia está en sus registros 2:1561. {cite:isaba 2:1561} El registro del museo lo clasifica como un fragmento de un libro. {cite:isaba 2:1561} Su texto en el registro del museo es un breve extracto legible por máquina de la página 1561 de una fotocopia del libro, sin corregir. {cite:isaba 2:1561}
