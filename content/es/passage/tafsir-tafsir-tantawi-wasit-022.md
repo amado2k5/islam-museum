@@ -1,0 +1,9 @@
+---
+id: passage/tafsir-tafsir-tantawi-wasit-022
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-06, source: content/en/passage/tafsir-tafsir-tantawi-wasit-022.md}
+---
+## Introducción a la sección
+Este clip está grabado en el museo desde [[work/al-tafsir-al-wasit|La interpretación intermedia del Sagrado Corán]], y su referencia figura en sus registros 5037. {cite:tafsir-tantawi-wasit 5037} El registro del museo lo clasifica como un fragmento de un libro. {cite:tafsir-tantawi-wasit 5037}
