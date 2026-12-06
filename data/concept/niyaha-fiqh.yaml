@@ -14,6 +14,9 @@ wings: [ideas]
 themes: [health-body-death, ethics-and-character, law-and-courts]
 periods: [period/prophetic-era]
 regions: [arabia]
+relations:
+  - { type: related_to, target: concept/ritha-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الرثاء» — ص 16702", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/tacziya-condolence, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «التعزية» — ص 16702", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/islamenc]
 provenance:
   layer: own-research

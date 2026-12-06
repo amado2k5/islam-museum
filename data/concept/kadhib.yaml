@@ -23,6 +23,9 @@ themes:
 - ethics-and-character
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/tazwir-forgery, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «التزوير» — ص 13221", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/false-testimony-zur, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «شهادة الزور» — ص 13225", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كذب»، ص 13221-13230 من المسح"

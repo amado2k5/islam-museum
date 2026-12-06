@@ -23,6 +23,9 @@ themes:
 - prophets
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/mujiza, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «المعجزة» — ص 13233", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/istidraj, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الاستدراج» — ص 13234", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كرامة»، ص 13233-13238 من المسح"
