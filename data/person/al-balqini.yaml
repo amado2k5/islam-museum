@@ -1,0 +1,13 @@
+id: person/al-balqini
+class: person
+label: { ar: "البلقيني" }
+summary:
+  ar: "ولد البلقيني في بلقينة من غربية مصر، وكان مجتهداً وحافظاً للحديث ومن العلماء بالدين. ولي قضاء الشام سنة 769 هـ، ومن كتبه التدريب في فقه الشافعية الذي لم يتمه، وتصحيح المنهاج في ست مجلدات، والملمات برد المهمات في الحديث."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-45" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/balqinah, note: "شاهد المصدر: ولد في بلقينة ⁦(من غربية مصر)⁩ — vol. 5 p. 46", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: 769 ه وتوفي بالقاهرة. — vol. 5 p. 46", sources: [source/al-aalam] }
+  - { type: authored, target: work/tashih-al-manhaj-f695eb0b7691, note: "شاهد المصدر: و \" تصحيح المنهاج - خ \" ست مجلدات — vol. 5 p. 46", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-malmat-bard-al-mahmat-a3b299037400, note: "شاهد المصدر: و \" الملمات برد المهمات - خ \" في الحديث — vol. 5 p. 46", sources: [source/al-aalam] }

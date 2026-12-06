@@ -1,0 +1,11 @@
+id: person/umar-al-attar
+class: person
+label: { ar: "عمر العطار" }
+summary:
+  ar: "كان عمر العطار من فقهاء المذهب الشافعي، وُلد وتوفي في دمشق. زار مصر عدة مرات وتعلم من علمائها، ومن كتبه شرح فصوص الحكم وشرح الإيساغوجي في المنطق."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-45" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/damascus, note: "شاهد المصدر: مولده ووفاته بدمشق — vol. 5 p. 48", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: مولده ووفاته بدمشق — vol. 5 p. 48", sources: [source/al-aalam] }

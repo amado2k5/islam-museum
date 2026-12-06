@@ -1,0 +1,10 @@
+id: person/al-mughazali
+class: person
+label: { ar: "المغازلي" }
+summary:
+  ar: "كان المغازلي من العلماء بالحديث ومفيد بغداد في زمانه، وألف كتاب المنهاج لبغية المحتاج."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-46" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-manhaj-labghih-al-mahtaj-3b329255a3ed, note: "شاهد المصدر: وصنف \" المنهاج لبغية المحتاج - خ \" في شستربتي 3570 — vol. 5 p. 49", sources: [source/al-aalam] }

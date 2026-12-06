@@ -28,3 +28,10 @@ provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rente
 
 ## مؤلفاته
 كتب الفارقي في ديوان الإنشاء. {cite:al-aalam vol. 5 p. 42} ألف الفارقي المقدمة الكبرى والصغرى في النحو. {cite:al-aalam vol. 5 p. 42}
+
+## من «وفيات الأعيان»
+## التعريف
+كان الفارقي عارفاً بالتفسير والأصول. {cite:al-aalam vol. 5 p. 42}
+
+## مؤلفاته
+كتب الفارقي في ديوان الإنشاء. {cite:al-aalam vol. 5 p. 42} ألف الفارقي المقدمة الكبرى والصغرى في النحو. {cite:al-aalam vol. 5 p. 42}

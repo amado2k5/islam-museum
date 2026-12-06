@@ -1,0 +1,11 @@
+id: person/umar-ibn-saqaf
+class: person
+label: { ar: "عمر بن سقاف" }
+summary:
+  ar: "كان عمر بن سقاف فاضلاً من مشايخ المتصوفة بحضرموت، وُلد وتوفي في سيوون. له منظومات في الفلك والسيرة النبوية ومناقب علي بن عبد الله، وديوان ومجموع مكاتبات في مكتبتَي الكاف والحبشي، وكتاب لتلميذه عبد الله بن سعد بن سمير في مناقبه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-45" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/siuun, note: "شاهد المصدر: ولد وتوفي بها في بلدة \" سيوون \" — vol. 5 p. 47", sources: [source/al-aalam] }
+  - { type: died_in, target: place/siuun, note: "شاهد المصدر: ولد وتوفي بها في بلدة \" سيوون \" — vol. 5 p. 47", sources: [source/al-aalam] }

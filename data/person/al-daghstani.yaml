@@ -1,0 +1,11 @@
+id: person/al-daghstani
+class: person
+label: { ar: "الداغستاني" }
+summary:
+  ar: "كان أديباً له نظم وموشحات، ومدرساً في المدينة المنورة، ورحل منها إلى الأستانة سنة 1201 هـ، حيث صنف كتابه \"تحفة الدهر في أعيان المدينة المنورة\"."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-46" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/medina, note: "شاهد المصدر: كان مدرسا في المدينة المنورة — vol. 5 p. 50", sources: [source/al-aalam] }
+  - { type: authored, target: work/tahfah-al-dahr-fi-aian-al-madinh-al-manu-f87452c90859, note: "شاهد المصدر: صنف كتابه \" تحفة الدهر في أعيان المدينة المنورة من أهل العصر - خ \" — vol. 5 p. 50", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/umar-ibn-sahlan-al-sawi
+class: person
+label: { ar: "عمر بن سهلان الساوي" }
+summary:
+  ar: "كان عمر بن سهلان الساوي فيلسوفاً يعرف بالقاضي الساوي، من أهل ساوة بين الري وهمذان، استوطن نيسابور وتعلم بها. من كتبه البصائر النصيرية في المنطق غير تام، وله كتاب في الحساب ورسائل متفرقة منها رسالة الطير، وأحرقت بقية تصانيفه بعد وفاته."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-45" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/nishapur, note: "شاهد المصدر: استوطن نيسابور وتعلم بها — vol. 5 p. 47", sources: [source/al-aalam] }
