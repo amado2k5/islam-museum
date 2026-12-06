@@ -1,0 +1,9 @@
+---
+id: passage/taysir-dani-qiraat-2-49
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/taysir-dani-qiraat-2-49.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/al-taysir-fi-al-qiraat-al-sab|Facilitation lors des Sept Lectures]], et sa référence figure dans ses archives 2:49. {cite:taysir-pretzl-istanbul-1930 2:49} Le registre du musée le classe comme un fragment d'un livre. {cite:taysir-pretzl-istanbul-1930 2:49} Son texte dans le registre du musée est un court extrait lisible par machine à partir de la page 49 d'un exemplaire illustré du livre, non corrigé. {cite:taysir-pretzl-istanbul-1930 2:49}
