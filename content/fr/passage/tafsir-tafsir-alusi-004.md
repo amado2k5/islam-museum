@@ -1,0 +1,9 @@
+---
+id: passage/tafsir-tafsir-alusi-004
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/tafsir-tafsir-alusi-004.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/ruh-al-maani-al-alusi|L'Esprit des significations — Al-Alousi]], et sa référence figure dans ses archives 386. {cite:ruh-al-maani-ilmiyya-1994-v1 386} Le registre du musée le classe comme un fragment d'un livre. {cite:ruh-al-maani-ilmiyya-1994-v1 386}
