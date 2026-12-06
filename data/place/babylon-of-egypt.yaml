@@ -12,6 +12,8 @@ part_of: place/cairo
 coordinates: [30.0061, 31.2297]
 coordinate_precision: site
 coordinate_note: "Babylon Fortress in Old Cairo, Egypt (geocoding pass, Gemini-assisted)"
+relations:
+  - { type: part_of, target: place/cairo, note: "the record's part_of field gives place/cairo", sources: [source/farghani-elements-astronomy] }
 sources: [source/farghani-elements-astronomy]
 provenance:
   layer: own-research

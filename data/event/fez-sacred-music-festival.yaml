@@ -33,6 +33,8 @@ regions:
 - maghreb
 external_ids:
   wikidata: Q3070139
+relations:
+  - { type: occurred_at, target: place/fes, note: "the record's places field gives place/fes", sources: [source/wikidata] }
 sources:
 - source/wikidata
 status:

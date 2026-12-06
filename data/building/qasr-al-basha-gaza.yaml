@@ -23,6 +23,8 @@ periods: [period/gunpowder-empires, period/contemporary-era]
 built: { edtf: "1740/1780", calendar: gregorian, precision: decade, status: historical, note: "Ottoman governor’s palace (the Mamluk emblem on the gate is reused); the city’s last surviving pasha residence", sources: [source/aldohdar-pasha-palace-2020, source/cnrs-gaza-histoire] }
 location: place/gaza
 status_now: ruined
+relations:
+  - { type: located_in, target: place/gaza, note: "the record's location field gives place/gaza", sources: [source/mujam-al-buldan] }
 sources: [source/mujam-al-buldan]
 external_ids:
   wikidata: Q3456588

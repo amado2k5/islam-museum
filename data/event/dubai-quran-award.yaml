@@ -74,6 +74,7 @@ editions:
   note: '27th session: first Muhammad Adnan Abd Allah (Bahrain), second Naji Atiyya Naji (Libya), third Shaykh Tijan Salih
     (Gambia)'
 relations:
+- { type: occurred_at, target: place/dubai, note: "the record's places field gives place/dubai", sources: [source/wikipedia-dubai-quran-award-ar, source/wikidata-dubai-quran-award, source/wikidata] }
 - type: organized_by
   target: person/mohammed-bin-rashid-al-maktoum
   note: launched by his order; the award runs under his patronage

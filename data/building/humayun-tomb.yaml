@@ -20,6 +20,8 @@ summary:
 wings: [objects]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
+relations:
+  - { type: located_in, target: place/delhi, note: "the record's location field gives place/delhi", sources: [source/tarikh-islam-hasan-ibrahim, source/rezavi-iranian-influence-indian-architecture-2002, source/brookes-gardens-of-paradise-1987, source/nath-history-of-mughal-architecture-1-1982, source/tei-epigraphie, source/encyclopaedia-of-islam-2] }
 sources: [source/tarikh-islam-hasan-ibrahim, source/rezavi-iranian-influence-indian-architecture-2002, source/brookes-gardens-of-paradise-1987, source/nath-history-of-mughal-architecture-1-1982, source/tei-epigraphie, source/encyclopaedia-of-islam-2]
 external_ids:
   tei: "25438"

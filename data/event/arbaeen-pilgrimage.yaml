@@ -29,6 +29,8 @@ regions:
 - levant-iraq
 external_ids:
   wikidata: Q20422823
+relations:
+  - { type: occurred_at, target: place/karbala, note: "the record's places field gives place/karbala", sources: [source/wikidata] }
 sources:
 - source/wikidata
 status:

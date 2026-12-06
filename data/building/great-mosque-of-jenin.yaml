@@ -24,6 +24,8 @@ built: { edtf: "1350/1400", calendar: gregorian, precision: century, status: deb
 location: place/jenin
 status_now: standing
 materials: [stone]
+relations:
+  - { type: located_in, target: place/jenin, note: "the record's location field gives place/jenin", sources: [source/tarikh-islam-hasan-ibrahim] }
 sources: [source/tarikh-islam-hasan-ibrahim]
 external_ids:
   wikidata: Q5437849

@@ -25,6 +25,8 @@ coordinate_note: Identified modern location; flagged for gazetteer verification.
 part_of: place/farghana
 external_ids:
   wikidata: Q487656
+relations:
+  - { type: part_of, target: place/farghana, note: "the record's part_of field gives place/farghana", sources: [source/farghani-elements-astronomy, source/encyclopaedia-of-islam-2, source/geonames-gazetteer, source/wikidata] }
 sources:
 - source/farghani-elements-astronomy
 - source/encyclopaedia-of-islam-2
