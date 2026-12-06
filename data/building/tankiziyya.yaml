@@ -25,6 +25,8 @@ location: place/jerusalem
 status_now: standing
 archnet_id: "319"
 unesco_id: "148"
+relations:
+  - { type: located_in, target: place/jerusalem, note: "the record's location field gives place/jerusalem", sources: [source/tarikh-islam-hasan-ibrahim, source/tei-epigraphie] }
 sources: [source/tarikh-islam-hasan-ibrahim, source/tei-epigraphie]
 external_ids:
   wikidata: Q7183982

@@ -20,6 +20,8 @@ summary:
 wings: [objects]
 regions: [maghreb]
 periods: [period/gunpowder-empires]
+relations:
+  - { type: located_in, target: place/meknes, note: "the record's location field gives place/meknes", sources: [source/tarikh-islam-hasan-ibrahim, source/newcomb-decorative-tiles-north-africa-1929] }
 sources: [source/tarikh-islam-hasan-ibrahim, source/newcomb-decorative-tiles-north-africa-1929]
 external_ids:
   wikidata: Q3301845

@@ -15,6 +15,8 @@ part_of: place/khurasan
 external_ids:
   nomisma: "harat"
   idai: "2379586"
+relations:
+  - { type: part_of, target: place/khurasan, note: "the record's part_of field gives place/khurasan", sources: [source/farghani-elements-astronomy, source/nomisma, source/idai-gazetteer] }
 sources: [source/farghani-elements-astronomy, source/nomisma, source/idai-gazetteer]
 provenance:
   layer: own-research

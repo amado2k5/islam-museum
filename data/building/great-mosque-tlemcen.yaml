@@ -21,6 +21,8 @@ wings: [objects]
 regions: [maghreb]
 periods: [period/buyid-seljuk-fatimid-era]
 themes: [architecture]
+relations:
+  - { type: located_in, target: place/tlemcen, note: "the record's location field gives place/tlemcen", sources: [source/duha-islam, source/newcomb-decorative-tiles-north-africa-1929, source/tei-epigraphie] }
 sources: [source/duha-islam, source/newcomb-decorative-tiles-north-africa-1929, source/tei-epigraphie]
 external_ids:
   wikidata: Q2989371

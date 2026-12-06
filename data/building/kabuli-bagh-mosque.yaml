@@ -20,6 +20,8 @@ summary:
 wings: [objects]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
+relations:
+  - { type: located_in, target: place/panipat, note: "the record's location field gives place/panipat", sources: [source/tarikh-islam-hasan-ibrahim, source/rezavi-iranian-influence-indian-architecture-2002] }
 sources: [source/tarikh-islam-hasan-ibrahim, source/rezavi-iranian-influence-indian-architecture-2002]
 external_ids:
   wikidata: Q24938481

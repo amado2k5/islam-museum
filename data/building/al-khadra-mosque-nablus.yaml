@@ -23,6 +23,8 @@ periods: [period/crusades-ayyubid-mamluk]
 built: { edtf: "1187/1200", calendar: gregorian, precision: decade, status: debated, note: "Crusader church converted to a mosque in the late twelfth century; Mamluk and Ottoman phases followed", sources: [source/archnet] }
 location: place/nablus
 status_now: standing
+relations:
+  - { type: located_in, target: place/nablus, note: "the record's location field gives place/nablus", sources: [source/tarikh-islam-hasan-ibrahim] }
 sources: [source/tarikh-islam-hasan-ibrahim]
 external_ids:
   wikidata: Q4702683

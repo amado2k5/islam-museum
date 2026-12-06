@@ -24,6 +24,8 @@ built: { edtf: "1187/1250", calendar: gregorian, precision: decade, status: deba
 location: place/nablus
 status_now: standing
 archnet_id: "4218"
+relations:
+  - { type: located_in, target: place/nablus, note: "the record's location field gives place/nablus", sources: [source/mujam-al-buldan] }
 sources: [source/mujam-al-buldan]
 external_ids:
   wikidata: Q4022315

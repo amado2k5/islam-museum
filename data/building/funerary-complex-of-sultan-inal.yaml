@@ -18,6 +18,7 @@ built: { edtf: "1451/1456", calendar: julian, precision: year, status: historica
 location: place/eastern-cemetery-cairo
 status_now: ruined
 relations:
+  - { type: located_in, target: place/eastern-cemetery-cairo, note: "the record's location field gives place/eastern-cemetery-cairo", sources: [source/yeomans-islamic-cairo-2006] }
   - { type: located_in, target: place/cairo, sources: [source/yeomans-islamic-cairo-2006] }
 sources: [source/yeomans-islamic-cairo-2006]
 provenance:

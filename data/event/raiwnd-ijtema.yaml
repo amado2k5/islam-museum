@@ -27,6 +27,8 @@ regions:
 - south-asia
 external_ids:
   wikidata: Q4688896
+relations:
+  - { type: occurred_at, target: place/lahore, note: "the record's places field gives place/lahore", sources: [source/wikidata] }
 sources:
 - source/wikidata
 status:

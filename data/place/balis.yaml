@@ -13,6 +13,8 @@ coordinates: [35.9867, 38.1119]
 coordinate_precision: site
 coordinate_note: "Maskanah (medieval Balis / Barbalissos) on the Euphrates, Syria (geocoding pass, Gemini-assisted)"
 external_ids: { althurayya: "BALIS_380E360N_S" }
+relations:
+  - { type: part_of, target: place/raqqa, note: "the record's part_of field gives place/raqqa", sources: [source/farghani-elements-astronomy, source/althurayya-gazetteer] }
 sources: [source/farghani-elements-astronomy, source/althurayya-gazetteer]
 provenance:
   layer: own-research

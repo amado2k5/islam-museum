@@ -29,6 +29,8 @@ coordinate_precision: locality
 coordinate_note: Representative point from the Wikidata item.
 external_ids:
   wikidata: Q154204
+relations:
+  - { type: part_of, target: place/medina, note: "the record's part_of field gives place/medina", sources: [source/wikidata, source/islamenc, source/ibn-sad-tabaqat-bewley] }
 sources:
 - source/wikidata
 - source/islamenc

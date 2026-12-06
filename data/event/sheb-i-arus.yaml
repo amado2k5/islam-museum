@@ -29,6 +29,8 @@ regions:
 - anatolia-balkans
 external_ids:
   wikidata: Q6016921
+relations:
+  - { type: occurred_at, target: place/konya, note: "the record's places field gives place/konya", sources: [source/wikidata] }
 sources:
 - source/wikidata
 status:

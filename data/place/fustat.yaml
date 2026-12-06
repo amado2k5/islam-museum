@@ -11,6 +11,8 @@ coordinates: [30.005, 31.230]
 coordinate_precision: locality
 coordinate_note: "Site of al-Fustat, now within the Old Cairo district of modern Cairo."
 part_of: place/cairo
+relations:
+  - { type: part_of, target: place/cairo, note: "the record's part_of field gives place/cairo", sources: [source/geonames-gazetteer] }
 sources: [source/geonames-gazetteer]
 provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
 status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

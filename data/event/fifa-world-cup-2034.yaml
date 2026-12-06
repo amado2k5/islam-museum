@@ -33,6 +33,8 @@ footprint:
   wikipedia: { languages: [en], checked: "2026-11-06", sources: [source/wikipedia-2034-fifa-world-cup-en] }
   wikidata: "Q43215379"
 external_ids: { wikidata: "Q43215379" }
+relations:
+  - { type: occurred_at, target: place/jeddah, note: "the record's places field gives place/jeddah", sources: [source/wikipedia-2034-fifa-world-cup-en] }
 sources: [source/wikipedia-2034-fifa-world-cup-en]
 provenance:
   layer: own-research
