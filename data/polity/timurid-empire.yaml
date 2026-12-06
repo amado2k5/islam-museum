@@ -41,6 +41,8 @@ end:
 external_ids:
   wikidata: Q484195
 relations:
+  - { type: participated_in, target: event/siege-of-urgench-1379, note: "the event record's sides field lists this participant (event/siege-of-urgench-1379)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/siege-of-tbilisi-1386, note: "the event record's sides field lists this participant (event/siege-of-tbilisi-1386)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/siege-of-herat-1381, note: "the event record's sides field lists this participant (event/siege-of-herat-1381)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/moghulistan-war-1399, note: "the event record's sides field lists this participant (event/moghulistan-war-1399)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/khwarazm-conflict-1378, note: "the event record's sides field lists this participant (event/khwarazm-conflict-1378)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

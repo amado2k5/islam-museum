@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1406", calendar: julian, precision: year }, end: { edtf: "1414", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
 relations:
+  - { type: participated_in, target: event/siege-of-setenil-1407, note: "the event record's sides field lists this participant (event/siege-of-setenil-1407)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-constantinople-1411, note: "the event record's sides field lists this participant (event/siege-of-constantinople-1411)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-antequera-1410, note: "the event record's sides field lists this participant (event/siege-of-antequera-1410)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/karamanid-siege-bursa-1413, note: "the event record's sides field lists this participant (event/karamanid-siege-bursa-1413)", sources: [source/freely-ottoman-architecture-2011] }

@@ -21,6 +21,13 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-47
 relations:
+  - { type: participated_in, target: event/siege-of-tunis-1270, note: "the event record's sides field lists this participant (event/siege-of-tunis-1270)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-tudela-1284, note: "the event record's sides field lists this participant (event/siege-of-tudela-1284)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-tripoli-1271, note: "the event record's sides field lists this participant (event/siege-of-tripoli-1271)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/siege-of-tlemcen-1290, note: "the event record's sides field lists this participant (event/siege-of-tlemcen-1290)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-tlemcen-1272, note: "the event record's sides field lists this participant (event/siege-of-tlemcen-1272)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-salses-1285, note: "the event record's sides field lists this participant (event/siege-of-salses-1285)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-rumkale-1292, note: "the event record's sides field lists this participant (event/siege-of-rumkale-1292)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-nedroma-1296, note: "the event record's sides field lists this participant (event/siege-of-nedroma-1296)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-montesa-1277, note: "the event record's sides field lists this participant (event/siege-of-montesa-1277)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-margat-1285, note: "the event record's sides field lists this participant (event/siege-of-margat-1285)", sources: [source/tarikh-islam-hasan-ibrahim] }

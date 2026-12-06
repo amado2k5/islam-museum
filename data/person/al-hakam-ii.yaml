@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/umayyads-of-cordoba, start: { edtf: "961", calendar: julian, precision: year }, end: { edtf: "976", calendar: julian, precision: year }, status: historical, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
 relations:
+  - { type: participated_in, target: event/siege-of-taormina-962, note: "the event record's sides field lists this participant (event/siege-of-taormina-962)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/umayyads-of-cordoba, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
   - { type: successor_of, target: person/abd-al-rahman-iii-al-nasir, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
 sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari]

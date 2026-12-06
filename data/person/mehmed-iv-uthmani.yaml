@@ -19,6 +19,13 @@ wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 relations:
+  - { type: participated_in, target: event/siege-vienna-1094, note: "the event record's sides field lists this participant (event/siege-vienna-1094)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-visegrad-1684, note: "the event record's sides field lists this participant (event/siege-of-visegrad-1684)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-varna-1658, note: "the event record's sides field lists this participant (event/siege-of-varna-1658)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-ujvar-1685, note: "the event record's sides field lists this participant (event/siege-of-ujvar-1685)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-tenedos-1657, note: "the event record's sides field lists this participant (event/siege-of-tenedos-1657)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-santa-maura-1684, note: "the event record's sides field lists this participant (event/siege-of-santa-maura-1684)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-sale-1660, note: "the event record's sides field lists this participant (event/siege-of-sale-1660)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-pecs-1686, note: "the event record's sides field lists this participant (event/siege-of-pecs-1686)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-patras-1687, note: "the event record's sides field lists this participant (event/siege-of-patras-1687)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-panhala-1660, note: "the event record's sides field lists this participant (event/siege-of-panhala-1660)", sources: [source/tarikh-islam-hasan-ibrahim] }

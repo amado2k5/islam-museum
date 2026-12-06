@@ -45,6 +45,9 @@ occupations:
     note: "merge-map link from role 'military-commander', Job Browser linking wave"
     sources: [source/britannica-saladin, source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/tarikh-ibn-khaldun-ibar, source/assabile-omar-abdelkafy, source/yeomans-islamic-cairo-2006, source/wikidata-salah-al-din-yusuf-ibn-ayyub]
 relations:
+  - { type: participated_in, target: event/siege-of-tyre-1187, note: "the event record's sides field lists this participant (event/siege-of-tyre-1187)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/siege-of-sahyun-1188, note: "the event record's sides field lists this participant (event/siege-of-sahyun-1188)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-safed-1188, note: "the event record's sides field lists this participant (event/siege-of-safed-1188)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-kerak-1183, note: "the event record's sides field lists this participant (event/siege-of-kerak-1183)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/siege-of-belvoir-1187, note: "the event record's sides field lists this participant (event/siege-of-belvoir-1187)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/saladin-karak-raid-580, note: "the event record's sides field names this commander (event/saladin-karak-raid-580)", sources: [source/kamil-ibn-al-athir] }

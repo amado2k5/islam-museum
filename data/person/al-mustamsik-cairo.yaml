@@ -17,6 +17,9 @@ story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1497", calendar: julian, precision: year }, end: { edtf: "1517", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { role: ruler, toward: polity/abbasid-caliphate-cairo, start: { edtf: "1516", calendar: julian, precision: year }, end: { edtf: "1517", calendar: julian, precision: year }, status: historical, sources: [source/suluk-maqrizi] }
 relations:
+  - { type: participated_in, target: event/siege-of-tabriz-1501, note: "the event record's sides field lists this participant (event/siege-of-tabriz-1501)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-st-george-cephalonia-1500, note: "the event record's sides field lists this participant (event/siege-of-st-george-cephalonia-1500)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-samarkand-1501, note: "the event record's sides field lists this participant (event/siege-of-samarkand-1501)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-mytilene-1501, note: "the event record's sides field lists this participant (event/siege-of-mytilene-1501)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-modon-1500, note: "the event record's sides field lists this participant (event/siege-of-modon-1500)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-lesbos-1501, note: "the event record's sides field lists this participant (event/siege-of-lesbos-1501)", sources: [source/tarikh-islam-hasan-ibrahim] }

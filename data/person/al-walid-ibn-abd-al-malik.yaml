@@ -34,6 +34,7 @@ status: { review: published, completeness: 2, generated_by: "body pages read; Cl
 born: { edtf: "668", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Agrees with Wikidata Q284003 (P569, a statement without a reference), item revision 2567316897, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "715", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Agrees with Wikidata Q284003 (P570, a statement without a reference), item revision 2567316897, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-tyana-707, note: "the event record's sides field lists this participant (event/siege-of-tyana-707)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/siege-of-debal-712, note: "the event record's sides field lists this participant (event/siege-of-debal-712)", sources: [source/tarikh-al-tabari] }
   - { type: participated_in, target: event/muhammad-qasim-appointment, note: "the event record's sides field names this commander (event/muhammad-qasim-appointment)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-seville-713, note: "the event record's sides field lists this participant (event/conquest-of-seville-713)", sources: [source/tarikh-islam-hasan-ibrahim] }

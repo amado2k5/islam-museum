@@ -20,6 +20,7 @@ gender: male
 roles: [caliph]
 died: { edtf: "750", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Agrees with Wikidata Q128371 (P570, a statement without a reference), item revision 2567713438, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-wasit-749, note: "the event record's sides field lists this participant (event/siege-of-wasit-749)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/marwan-caucasus-expedition, note: "the event record's sides field lists this participant (event/marwan-caucasus-expedition)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/ibadi-revolt-747, note: "the event record's sides field lists this participant (event/ibadi-revolt-747)", sources: [source/tarikh-al-tabari] }
   - { type: participated_in, target: event/fall-of-malatya, note: "the event record's sides field lists this participant (event/fall-of-malatya)", sources: [source/futuh-buldan-maarif-1407] }

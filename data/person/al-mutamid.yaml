@@ -20,6 +20,8 @@ status: { review: published, completeness: 2, generated_by: "body pages read; Cl
 born: { edtf: "842", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Confirmed on 13 November 2026 against Wikidata Q284721 (P569, a statement with a reference), item revision 2553832838.", sources: [source/wikidata] }
 died: { edtf: "892", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Confirmed on 13 November 2026 against Wikidata Q284721 (P570, a statement with a reference), item revision 2553832838.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-vienne-880, note: "the event record's sides field lists this participant (event/siege-of-vienne-880)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-tripoli-878, note: "the event record's sides field lists this participant (event/siege-of-tripoli-878)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-lerida-884, note: "the event record's sides field lists this participant (event/siege-of-lerida-884)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-euripos-880, note: "the event record's sides field lists this participant (event/siege-of-euripos-880)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/siege-of-coimbra-878, note: "the event record's sides field lists this participant (event/siege-of-coimbra-878)", sources: [source/tarikh-islam-hasan-ibrahim] }

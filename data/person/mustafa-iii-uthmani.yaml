@@ -41,6 +41,11 @@ periods:
 regions:
 - anatolia-balkans
 relations:
+- { type: participated_in, target: event/siege-of-stanchio-1773, note: "the event record's sides field lists this participant (event/siege-of-stanchio-1773)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-st-elizabeth-1769, note: "the event record's sides field lists this participant (event/siege-of-st-elizabeth-1769)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-sorapani-1769, note: "the event record's sides field lists this participant (event/siege-of-sorapani-1769)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-shiraz-1758, note: "the event record's sides field lists this participant (event/siege-of-shiraz-1758)", sources: [source/tarikh-islam-hasan-ibrahim] }
+- { type: participated_in, target: event/siege-of-rohtas-1764, note: "the event record's sides field lists this participant (event/siege-of-rohtas-1764)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-poti, note: "the event record's sides field lists this participant (event/siege-of-poti)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-modon-1770, note: "the event record's sides field lists this participant (event/siege-of-modon-1770)", sources: [source/tarikh-islam-hasan-ibrahim] }
 - { type: participated_in, target: event/siege-of-lesbos-1771, note: "the event record's sides field lists this participant (event/siege-of-lesbos-1771)", sources: [source/tarikh-islam-hasan-ibrahim] }

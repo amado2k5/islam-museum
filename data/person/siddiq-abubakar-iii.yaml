@@ -17,6 +17,10 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/sokoto-caliphate, start: { edtf: "1938", calendar: julian, precision: year }, end: { edtf: "1988", calendar: julian, precision: year }, status: historical, sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/siege-of-urgun-1983, note: "the event record's sides field lists this participant (event/siege-of-urgun-1983)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-surakarta-1949, note: "the event record's sides field lists this participant (event/siege-of-surakarta-1949)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-skardu-1947, note: "the event record's sides field lists this participant (event/siege-of-skardu-1947)", sources: [source/tarikh-islam-hasan-ibrahim] }
+  - { type: participated_in, target: event/siege-of-sanaa-1967, note: "the event record's sides field lists this participant (event/siege-of-sanaa-1967)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-aleppo-1980, note: "the event record's sides field lists this participant (event/siege-of-aleppo-1980)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/shia-uprising-iraq-1979, note: "the event record's sides field lists this participant (event/shia-uprising-iraq-1979)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/sheikh-bashir-rebellion-1945, note: "the event record's sides field lists this participant (event/sheikh-bashir-rebellion-1945)", sources: [source/dawlat-uthmaniyya-salabi] }

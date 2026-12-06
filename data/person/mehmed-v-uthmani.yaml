@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/ottoman-empire, start: { edtf: "1909", calendar: julian, precision: year }, end: { edtf: "1918", calendar: julian, precision: year }, status: historical, sources: [source/sicill-i-osmani] }
 relations:
+  - { type: participated_in, target: event/siege-of-scutari-1912, note: "the event record's sides field lists this participant (event/siege-of-scutari-1912)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/siege-of-adrianople-1913, note: "the event record's sides field lists this participant (event/siege-of-adrianople-1913)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-adrianople-1912, note: "the event record's sides field lists this participant (event/siege-of-adrianople-1912)", sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/shabin-karahisar-uprising-1915, note: "the event record's sides field lists this participant (event/shabin-karahisar-uprising-1915)", sources: [source/dawlat-uthmaniyya-salabi] }

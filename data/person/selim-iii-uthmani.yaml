@@ -19,6 +19,9 @@ regions: [anatolia-balkans]
 born: { edtf: "1761", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q199633 (P569, a statement with a reference), item revision 2568329472.", sources: [source/wikidata] }
 died: { edtf: "1808", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q199633 (P570, a statement with a reference), item revision 2568329472.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/sikh-occupation-of-lahore-1799, note: "the event record's sides field lists this participant (event/sikh-occupation-of-lahore-1799)", sources: [source/encyclopaedia-of-islam-2] }
+  - { type: participated_in, target: event/siege-of-yergogu-1790, note: "the event record's sides field lists this participant (event/siege-of-yergogu-1790)", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: participated_in, target: event/siege-of-vidin-1798, note: "the event record's sides field lists this participant (event/siege-of-vidin-1798)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-lahore-1800, note: "the event record's sides field lists this participant (event/siege-of-lahore-1800)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-kerman-1794, note: "the event record's sides field lists this participant (event/siege-of-kerman-1794)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-fort-julien-1801, note: "the event record's sides field lists this participant (event/siege-of-fort-julien-1801)", sources: [source/dawlat-uthmaniyya-salabi] }
