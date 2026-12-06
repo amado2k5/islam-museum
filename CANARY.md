@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Seven more Arabic pages for historians and officials whose records carried the facts but had no page: نارين طاغاي، إبراهيم بن رشيد الدين، علي شاه جيلان، مؤيد الدين العرضي، البناكتي، عبد الله الوصاف، علي يزدي. From each record's cited sources, no new fact; translations remain debt.
 - Five more Arabic pages for people whose records carried the facts but had no page: عكاشة بن محصن، أبو رافع، طعيمة بن عدي، بسباس بن عمرو الجهني، علاء الدولة محمد. From each record's cited sources, no new fact; translations remain debt.
 - Eight more Arabic pages for people whose records carried the facts but had no page: الوليد بن عتبة، عمرو بن الحضرمي، عبد شمس بن عبد مناف، محمد باشا البلطجي، فناري زاده محيي الدين، ملك الديلمي، خليفة بن سعيد البوسعيدي، غياث الدين بن رشيد الدين. From each record's cited sources, no new fact; translations remain debt.
 - Five more Arabic pages for figures whose records carried the facts but had no page: الغزالي، أرسطو، كلنوش سلطان، بهاء الدين النقشبند، خويلد بن أسد. Each is written from the record's cited sources and adds no fact; translations remain debt.
