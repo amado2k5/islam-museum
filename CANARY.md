@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- `docs/engineering/106-fleet-updates-5-6-dec-2026.md`, section 8: the outcome of the last Vast credit (what was saved, what is unfinished, where it is) and the lessons.
 - Nine Arabic pages for works and events whose records carried the facts but had no page: المعجم التاريخي للغة العربية، تاريخ الخطا، مجمل اللغة، التاريخ الغازاني، التعريفات، معجم لين، الرحلة الثانية للسمعاني، وفاته، وفاة أبيه. From each record's cited sources, no new fact; translations remain debt.
 - Three Arabic pages for figures whose records carried the facts but had no page: يوسف بن هرون الرمادي، تاج الدين أبو الفضل محمد، محمد الحافظ التيجاني. From each record's cited sources, no new fact; translations remain debt.
 - Seven Arabic pages for scholars and engineers whose records carried the facts but had no page: محمد عطا الله، طاهر الجمل، أيوب خان أُميّة، داون كانغ، محمد زكي إبراهيم، پێشەوا قادر الكردي، عبد الصادق مصطفى سلامة. From each record's cited sources, no new fact; translations remain debt.
