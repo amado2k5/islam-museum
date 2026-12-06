@@ -1,6 +1,9 @@
 // Outward links shared across the site: the Shopify gift shop, the donation options, the podcast platforms, and the museum's own music.
 // Add any new outward platform or show link HERE only — components import from this module and never hard-code these URLs.
 export const SHOP = "https://shop.islam.museum/";
+// The shop in the visitor's language: Shopify serves every published language at /<lang> on the same
+// domain (English is the default and lives at the root). Every shop link on the site goes through here.
+export const shopForLang = (lang: string): string => (lang === "en" ? SHOP : `${SHOP}${lang}/`);
 export const PATREON = "https://www.patreon.com/14118699/join";
 export const PAYPAL = "https://www.paypal.com/donate/?business=KHXBWQAVZK3VE&no_recurring=0&item_name=Support+islam.museum%21+An+ad-free%2C+open-source+archive+mapping+14+centuries+of+Islamic+history%2C+figures%2C+and+heritage.&currency_code=CAD";
 export const LAUNCHGOOD = "https://www.launchgood.com/v4/campaign/build_the_worlds_first_open_digital_museum_of_islam_islammuseum?src=1096683";

@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- **Shop** is now in the top navigation and the footer of every page, and every shop link on the site — the navigation, the footer and the landing page's gift-shop carousel cards — opens the Shopify storefront in the language the visitor is reading the museum in (Arabic, English, Urdu, French, Spanish, Turkish or Indonesian), so a reader browsing in Arabic lands in the Arabic shop.
 - `scripts/research/vast_sync.py` now also syncs the rented A100 `vast20`.
 - `scripts/research/vast_sync.py` now also syncs the rented A100 `vast19`.
 - Two deploy workflows for the fast build: **Deploy all parts to UAT (fast)** and **Deploy all parts to production (fast)** (`deploy-fast-uat-all-parts.yml`, `deploy-fast-all-parts.yml`). They run the same chain as the experimental deploys and accept only runs of `build-fast.yml` (a new `builder: fast` option of the two reusable deploy files; the existing deploys behave as before and still refuse a fast-build run). The production one is counted by the hourly spacing guard. Started by the founder only; none has run yet.
