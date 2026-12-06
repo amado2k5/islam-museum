@@ -26,6 +26,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sharh-nawawi-misriyya-1347-v1] }
   - { type: commentary_on, target: work/sahih-muslim, sources: [source/sharh-nawawi-misriyya-1347-v1] }
   - { type: relies_on, target: work/muqaddimat-ibn-al-salah, sources: [source/sharh-nawawi-misriyya-1347-v1] }
   - { type: mentions, target: concept/shart-al-shaykhayn, sources: [source/sharh-nawawi-misriyya-1347-v1] }

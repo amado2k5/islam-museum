@@ -27,6 +27,7 @@ language: language/arabic
 delivery_date_status: uploaded
 sources: [source/assabile-tareq-al-suwaidan]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-takhtit-al-istratiji, note: "ep01-ep02", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/ilm-al-idara, note: "ep01", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-idara-al-islamiyya, note: "ep01", sources: [source/assabile-tareq-al-suwaidan] }

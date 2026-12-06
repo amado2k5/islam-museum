@@ -21,6 +21,7 @@ themes: [creed, sects-and-schools]
 periods: [period/abbasid-fragmentation]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-ibana-ashari-dar-ibn-zaydun] }
   - { type: mentions, target: person/ahmad-ibn-hanbal, sources: [source/al-ibana-ashari-dar-ibn-zaydun], note: "باب في إبانة قول أهل الحق والسنة، ص 8–9" }
   - { type: mentions, target: group/jahmiyya, sources: [source/al-ibana-ashari-dar-ibn-zaydun] }
   - { type: mentions, target: group/mutazila, sources: [source/al-ibana-ashari-dar-ibn-zaydun] }

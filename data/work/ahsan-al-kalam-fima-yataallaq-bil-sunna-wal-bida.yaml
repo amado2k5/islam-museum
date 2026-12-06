@@ -49,6 +49,7 @@ perspectives:
     sources: [source/ahsan-al-kalam-azhar-2025]
 relations:
 
+  - { type: wrote_in, target: language/arabic, sources: [source/ahsan-al-kalam-azhar-2025] }
   - { type: about, target: concept/bida, note: "The book's subject: which practices introduced after the Prophet's time are blameworthy (pp. 36-52, 104-107).", sources: [source/ahsan-al-kalam-azhar-2025] }
   - { type: about, target: concept/sunna, sources: [source/ahsan-al-kalam-azhar-2025] }
   - { type: about, target: practice/mawlid-al-nabi, note: "History of the mawlids and the author's ruling (pp. 94-107).", sources: [source/ahsan-al-kalam-azhar-2025] }

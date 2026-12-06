@@ -20,6 +20,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [global]
 tags: [qiraat-browser, qiraat-works, qiraat-readings, qiraat-rasm]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/itqan-suyuti] }
   - { type: about, target: concept/qiraat, sources: [source/itqan-suyuti] }
   - { type: mentions, target: person/makki-ibn-abi-talib, sources: [source/itqan-suyuti] }
 sources: [source/itqan-suyuti, source/nashr-dahman-damascus-1345-v1]

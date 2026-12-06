@@ -18,6 +18,7 @@ themes: [scripture-and-its-sciences]
 regions: [global]
 tags: [qiraat-browser, qiraat-works, qiraat-khatt, qiraat-readers, qiraat-codex]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/fihrist-ibn-al-nadim] }
   - { type: mentions, target: person/ibn-mujahid, sources: [source/fihrist-ibn-al-nadim-rahmaniyya-cairo] }
   - { type: mentions, target: person/ibn-muqla, sources: [source/fihrist-ibn-al-nadim-rahmaniyya-cairo] }
   - { type: about, target: concept/qiraat, sources: [source/fihrist-ibn-al-nadim-rahmaniyya-cairo] }

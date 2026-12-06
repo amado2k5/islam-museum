@@ -17,6 +17,7 @@ wings: [words, people]
 themes: [prophets]
 made: { by_muslims: true, basis: documented, sources: [source/rawd-unuf-wakil-v6] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/rawd-unuf-wakil-v6] }
   - { type: commentary_on, target: work/sira-ibn-ishaq-ibn-hisham, sources: [source/rawd-unuf-wakil-v6] }
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe]

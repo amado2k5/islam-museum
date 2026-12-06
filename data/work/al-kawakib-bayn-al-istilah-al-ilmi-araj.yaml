@@ -46,6 +46,7 @@ perspectives:
     holders: [person/mahmud-al-alusi, person/muhammad-mahmud-abd-al-majid-al-araj]
     sources: [source/al-kawakib-azhar-2024]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-kawakib-azhar-2024] }
   - { type: about, target: concept/planets, note: "The book's subject: the scientific and Qur'anic senses of the word for planets (pp. 1, 5-12, 101-103).", sources: [source/al-kawakib-azhar-2024] }
   - { type: about, target: concept/al-ijaz-al-ilmi, note: "The author's readings of scientific inimitability in four verses (pp. 6-8, 67-100); the debate is set out on the concept page.", sources: [source/al-kawakib-azhar-2024] }
   - { type: mentions, target: concept/ijaz-al-quran, note: "Rhetorical inimitability, the 'inimitability of naming' (pp. 6-7, 41-66).", sources: [source/al-kawakib-azhar-2024] }

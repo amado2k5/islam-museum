@@ -17,6 +17,7 @@ themes: [development-of-law-theology-institutions]
 periods: [period/contemporary-era]
 regions: [global]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
   - { type: mentions, target: concept/madhhab, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/alfeqh-almoqaran-kuwaiti-encyclopedia] }
   - { type: mentions, target: group/hanafi-madhhab, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
   - { type: mentions, target: group/maliki-madhhab, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }

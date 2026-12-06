@@ -24,6 +24,7 @@ duration: 51
 delivery_date_status: uploaded
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/podcast-ahmed-el-sayed] }
   - { type: part_of, target: work/ahmed-el-sayed-seerah-lilmuslihin, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: event/umrah-of-qada, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: event/treaty-of-hudaybiyya, sources: [source/podcast-ahmed-el-sayed] }

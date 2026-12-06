@@ -26,6 +26,7 @@ themes: [trade-and-finance, the-poor-and-the-worker]
 periods: [period/contemporary-era]
 regions: [maghreb]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/dawr-tawzii-milkiyya-qana-2007] }
   - { type: about, target: concept/al-milkiyya-al-khassa, sources: [source/dawr-tawzii-milkiyya-qana-2007] }
   - { type: about, target: concept/al-milkiyya-al-amma, sources: [source/dawr-tawzii-milkiyya-qana-2007] }
   - { type: about, target: concept/milkiyyat-al-dawla, sources: [source/dawr-tawzii-milkiyya-qana-2007] }

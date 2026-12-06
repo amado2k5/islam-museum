@@ -21,6 +21,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 sensitivity: polemical
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/fisal-ibn-hazm-kotobarabia] }
   - { type: mentions, target: group/zahiri-madhhab, sources: [source/fisal-ibn-hazm-kotobarabia] }
   - { type: mentions, target: group/mutazila, sources: [source/fisal-ibn-hazm-kotobarabia] }
   - { type: mentions, target: group/murjia, sources: [source/fisal-ibn-hazm-kotobarabia] }

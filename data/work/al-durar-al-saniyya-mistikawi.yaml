@@ -62,6 +62,7 @@ perspectives:
     holders: [person/al-sayyid-ahmad-al-mistikawi]
     sources: [source/al-durar-al-saniyya-azhar-2025]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-durar-al-saniyya-azhar-2025] }
   - { type: about, target: concept/al-tanzih, sources: [source/al-durar-al-saniyya-azhar-2025] }
   - { type: about, target: concept/ilm-al-kalam, sources: [source/al-durar-al-saniyya-azhar-2025] }
   - { type: about, target: concept/tawhid, note: "The twelfth chapter: oneness of essence, attributes and acts, and four proofs against two gods (pp. 113-127).", sources: [source/al-durar-al-saniyya-azhar-2025] }

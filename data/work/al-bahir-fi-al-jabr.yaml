@@ -30,6 +30,7 @@ inventions:
     relation: describes
     sources: [source/samawal-mactutor, source/samawal-dsb]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/samawal-mactutor] }
   - { type: about, target: concept/algebra, sources: [source/samawal-mactutor, source/samawal-dsb] }
 sources: [source/samawal-mactutor, source/samawal-dsb, source/karaji-mactutor]
 provenance: { layer: own-research, generated_by: github-copilot, model: unknown, run: inventions-p3-b98, source: "Actual biographies and DSB bibliography read; no manuscript image,1972 edition or Arabic primary-text inspection. No maker-faith field inferred for youthful composition." }

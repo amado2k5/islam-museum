@@ -21,6 +21,7 @@ themes: [worship-and-the-pillars, ethics-and-character]
 periods: [period/contemporary-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-diya-al-lami-uthaymin-thurayya-2019] }
   - { type: mentions, target: person/abd-al-rahman-ibn-nasir-al-sadi, sources: [source/al-diya-al-lami-uthaymin-thurayya-2019], note: "خطيب جامع عنيزة قبله حتى وفاته في جمادى الثانية 1376هـ، ص 8" }
 provenance:
   layer: own-research

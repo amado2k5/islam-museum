@@ -26,6 +26,7 @@ delivered: { by: person/tariq-al-suwaidan }
 language: language/arabic
 delivery_date_status: uploaded
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/rubaiyyat-sinaat-al-mubdiin, note: "ep01 and throughout; added by Claude Code (claude-opus-5-5), run claude-suwaidan-explorer-backfill-1", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/jafar-al-sadiq, note: "ep02", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/al-awzai-abd-al-rahman, note: "ep03", sources: [source/assabile-tareq-al-suwaidan] }
