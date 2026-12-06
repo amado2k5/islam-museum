@@ -27,6 +27,7 @@ language: language/arabic
 delivery_date_status: uploaded
 sources: [source/assabile-tareq-al-suwaidan]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/islamufubiya, note: "ep01", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-khitab-al-islami, note: "ep02", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-dimuqratiyya-wal-sharia, note: "ep03", sources: [source/assabile-tareq-al-suwaidan] }

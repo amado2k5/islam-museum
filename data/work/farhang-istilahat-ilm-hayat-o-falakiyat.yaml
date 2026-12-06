@@ -15,6 +15,7 @@ themes: [astronomy-and-timekeeping, linguistics]
 regions: [south-asia]
 language: language/urdu
 relations:
+  - { type: wrote_in, target: language/urdu, sources: [source/anjuman-farhang-istilahat-ilm-hayat-1949] }
   - { type: mentions, target: person/abd-al-rahman-al-sufi, sources: [source/anjuman-farhang-istilahat-ilm-hayat-1949] }
 sources: [source/anjuman-farhang-istilahat-ilm-hayat-1949]
 provenance:

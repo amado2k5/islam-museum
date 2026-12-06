@@ -21,6 +21,7 @@ themes: [ethics-and-character]
 periods: [period/mongol-post-mongol]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/riyad-nadira-ilmiyya-1984] }
   - { type: about, target: concept/ashara-mubashshara, sources: [source/riyad-nadira-ilmiyya-1984] }
 provenance: { layer: own-research, source: "source/riyad-nadira-ilmiyya-1984 pp. 5–17, 31, 37, 47, 61, 71–73, 271, 427–429, 446, 544, 686, 712, 742, 760, 778, 786; source/riyad-nadira-dar-al-gharb-1996 pp. 9–11, 52–56, 65–68, 83–90", generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04 }
 openiti_uri: "0694MuhibbDinTabari.RiyadNadira"

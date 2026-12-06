@@ -25,6 +25,7 @@ genre: [narrative]
 made: { by_muslims: true, basis: unverified, sources: [source/sahih-muslim, source/ibn-hisham-sira] }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mubarakpuri-raheeq] }
   - { type: mentions, target: person/muhammad }
   - { type: mentions, target: person/abbas-ibn-abd-al-muttalib, note: "أول ربا وُضع: ربا العباس بن عبد المطلب", sources: [source/sahih-muslim] }
   - { type: mentions, target: event/farewell-sermon-at-arafat }

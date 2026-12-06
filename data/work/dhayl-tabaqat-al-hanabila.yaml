@@ -23,6 +23,7 @@ themes: [libraries-paper-and-the-book]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/dhayl-tabaqat-hanabila-faqi-v2] }
   - { type: mentions, target: group/hanbali-madhhab, sources: [source/dhayl-tabaqat-hanabila-faqi-v2] }
   - { type: mentions, target: person/abd-al-ghani-al-maqdisi, sources: [source/dhayl-tabaqat-hanabila-faqi-v2] }
   - { type: mentions, target: person/diya-al-din-al-maqdisi, sources: [source/dhayl-tabaqat-hanabila-faqi-v2] }

@@ -20,6 +20,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe]
 tags: [qiraat-browser, qiraat-works, qiraat-rasm, qiraat-codex]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/itqan-suyuti] }
   - { type: about, target: concept/rasm-al-quran, sources: [source/itqan-suyuti] }
   - { type: related_to, target: work/hirz-al-amani-wa-wajh-al-tahani, sources: [source/itqan-suyuti] }
   - { type: related_to, target: work/al-muqni-fi-rasm-masahif-al-amsar, sources: [source/itqan-suyuti] }

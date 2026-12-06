@@ -20,6 +20,7 @@ composed: { edtf: "2003", hijri: "1424", calendar: gregorian, precision: year, s
 editions:
   - "Aziz Kur'an. Istanbul: Bayan Yayınları, 2003 (first edition), several reprints, most recently 2022; translated from French by Abdülaziz Hatip and Mahmut Kanık"
 relations:
+  - { type: wrote_in, target: language/turkish, sources: [source/gloqur-aziz-kuran-hamidullah] }
   - { type: translation_of, target: work/le-saint-coran-hamidullah, sources: [source/gloqur-aziz-kuran-hamidullah] }
   - { type: about, target: work/quran, sources: [source/gloqur-aziz-kuran-hamidullah] }
 sources: [source/gloqur-aziz-kuran-hamidullah]

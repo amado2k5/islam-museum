@@ -25,6 +25,7 @@ periods: [period/contemporary-era]
 regions: [levant-iraq]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: relies_on, target: work/al-fath-al-kabir, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: mentions, target: work/sahih-al-jami-al-saghir, note: "قسيمه", sources: [source/sahih-jami-saghir-maktab-islami-1988] }
 provenance:
