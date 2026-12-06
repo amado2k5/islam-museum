@@ -17,6 +17,7 @@ genre: [narrative]
 made: { by_muslims: true, basis: unverified, sources: [source/ibn-hisham-saqqa] }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/the-three-left-behind, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/boycott-of-the-three, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/repentance-of-the-three-accepted, sources: [source/ibn-hisham-saqqa] }

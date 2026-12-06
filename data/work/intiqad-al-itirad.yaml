@@ -19,6 +19,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: responded_to, target: work/umdat-al-qari, sources: [source/umdat-qari-ilmiyya-2001-v1] }
 provenance:
   layer: own-research

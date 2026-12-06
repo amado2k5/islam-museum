@@ -27,3 +27,5 @@ provenance:
   run: inventions-w2-26
 status: { review: published, completeness: 2 }
 tags: [sport-browser, sport-furusiyya]
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/partington-greek-fire-gunpowder-1960] }

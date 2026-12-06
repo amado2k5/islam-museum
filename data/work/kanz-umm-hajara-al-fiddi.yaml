@@ -16,6 +16,7 @@ themes: [trade-and-finance, politics-governance-and-authority]
 regions: [levant-iraq, persia-central-asia]
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ush-kanz-umm-hajara-1972] }
   - { type: about, target: object/umm-hajara-hoard, sources: [source/ush-kanz-umm-hajara-1972] }
   - { type: mentions, target: person/qatari-ibn-al-fujaa, sources: [source/ush-kanz-umm-hajara-1972] }
   - { type: mentions, target: concept/arab-byzantine-and-arab-sasanian-coinage, sources: [source/ush-kanz-umm-hajara-1972] }

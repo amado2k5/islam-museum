@@ -24,3 +24,5 @@ provenance:
   model: claude-sonnet-5-5
   run: microsd-mutii-works-2
 status: { review: draft, completeness: 1, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5); entered as draft on the decision engine's safe-default for records created from a list of works; translations by the same model" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }

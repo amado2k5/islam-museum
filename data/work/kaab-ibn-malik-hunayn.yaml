@@ -20,6 +20,7 @@ themes: [literature, battles]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: part_of, target: event/battle-of-hunayn }
   - { type: mentions, target: event/siege-of-taif, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 120–124", generated_by: "Devin", run: "ibn-hisham-batch-2b" }
