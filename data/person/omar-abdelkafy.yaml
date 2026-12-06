@@ -31,6 +31,11 @@ faith:
     sources: [source/wikipedia-omar-abdelkafy-ar, source/wikidata-omar-abdelkafy]
 external_ids: { wikidata: "Q12228454", viaf: "44721042" }
 relations:
+  - { type: authored, target: work/mawkib-al-nour, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/bustan-el-amal, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/alwaad-alhaq, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/albuyout-alamena, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/al-naba-al-safi, sources: [source/assabile-omar-abdelkafy] }
   - { type: authored, target: work/al-manjeyat, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
   - { type: authored, target: work/al-hoquq, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }
   - { type: authored, target: work/al-fawzu-al-moubeen, note: "the work record's authors field names this record", sources: [source/assabile-omar-abdelkafy] }

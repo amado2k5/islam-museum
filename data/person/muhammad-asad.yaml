@@ -52,6 +52,7 @@ occupations:
     note: "merge-map link from role 'diplomat', Job Browser linking wave"
     sources: [source/wikipedia-muhammad-asad-en, source/wikipedia-muhammad-asad-ar, source/wikipedia-muhammad-asad-ur, source/wikidata-muhammad-asad, source/institute-of-objective-studies-asad]
 relations:
+  - { type: authored, target: work/message-of-the-quran-asad, sources: [source/gloqur-asad-message-2020] }
   - { type: lived_in, target: place/lahore, sources: [source/wikipedia-muhammad-asad-en] }
   - { type: buried_in, target: place/granada, sources: [source/wikipedia-muhammad-asad-en, source/wikipedia-muhammad-asad-ar, source/wikidata-muhammad-asad] }
 story_roles:

@@ -36,6 +36,7 @@ faith:
 labelled:
   - { label: { en: "al-Faruq (the one who distinguishes truth from falsehood)", ar: "الفاروق" }, by: "Islamic tradition", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: authored, target: work/khutbat-umar-istikhilaf, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: participated_in, target: event/siege-of-jerusalem-15, note: "the event record's sides field lists this participant (event/siege-of-jerusalem-15)", sources: [source/tarikh-al-tabari] }
   - { type: participated_in, target: event/siege-of-dvin-640, note: "the event record's sides field lists this participant (event/siege-of-dvin-640)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/siege-of-aleppo-637, note: "the event record's sides field lists this participant (event/siege-of-aleppo-637)", sources: [source/futuh-buldan-maarif-1407] }

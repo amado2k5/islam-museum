@@ -25,6 +25,7 @@ faith:
 born: { edtf: "0600", calendar: gregorian, precision: year, note: "From Wikidata Q12234969 (P569, a statement with a reference: P248=Q36578), item revision 2533360851, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "0660~", hijri: "0040~", calendar: julian, precision: year, status: tradition, derived: true, note: "Died in Syria in Mu'awiya's caliphate (al-Isaba p. 1285); CE year approximated to 40 AH", sources: [source/ibn-hajar-isaba] }
 relations:
+  - { type: authored, target: work/kab-ibn-malik-elegy-mutah, sources: [source/ibn-hisham-saqqa] }
   - { type: lived_in, target: place/tabuk, confidence: low, note: "Associated with Tabuk per the record's own summary text; relation type pending review.", sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/khazraj }
   - { type: authored, target: work/kaab-ibn-malik-hunayn }

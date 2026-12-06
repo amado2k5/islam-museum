@@ -32,6 +32,7 @@ faith:
 labelled:
   - { label: { en: "Dhu al-Nurayn (Possessor of the Two Lights)", ar: "ذو النورين" }, by: "Islamic tradition, for marrying two daughters of the Prophet in succession", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
+  - { type: authored, target: work/khutbat-uthman-baad-al-baya, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: participated_in, target: event/siege-of-uthman-35, note: "the event record's sides field lists this participant (event/siege-of-uthman-35)", sources: [source/tarikh-al-tabari] }
   - { type: participated_in, target: event/second-raid-on-cyprus, note: "the event record's sides field lists this participant (event/second-raid-on-cyprus)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/salman-arran-campaign, note: "the event record's sides field names this commander (event/salman-arran-campaign)", sources: [source/futuh-buldan-maarif-1407] }

@@ -21,6 +21,7 @@ themes: [spirituality-and-sufism]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [south-asia, persia-central-asia]
 relations:
+  - { type: authored, target: work/kashf-al-mahjub, sources: [source/kashf-al-mahjub-qandil-2007-v1] }
   - { type: born_in, target: place/ghazna, note: "From text: born in Ghazna", sources: [source/kashf-al-mahjub-qandil-2007-v1] }
   - { type: lived_in, target: place/lahore, note: "From text: settled in Lahore", sources: [source/kashf-al-mahjub-qandil-2007-v1] }
   - { type: born_in, target: place/ghazna, sources: [source/kashf-al-mahjub-qandil-2007-v1] }

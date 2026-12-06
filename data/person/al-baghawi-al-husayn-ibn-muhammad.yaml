@@ -24,6 +24,7 @@ regions: [persia-central-asia]
 story_roles:
   - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: authored, target: work/maalim-al-tanzil, sources: [source/al-aalam] }
   - { type: student_of, target: person/qadi-husayn-al-marwarrudhi, sources: [source/tahdhib-tafsir-baghawi-tayba-2009] }
   - { type: died_in, target: place/marw-al-rudh, sources: [source/tahdhib-tafsir-baghawi-tayba-2009] }
   - { type: authored, target: work/masabih-al-sunna, note: "author of the work Masabih al-Sunna; the work record's authors field names this record", sources: [source/shadharat-dhahab] }

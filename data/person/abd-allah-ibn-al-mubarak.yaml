@@ -18,6 +18,7 @@ summary:
   id: "Abu Abd al-Rahman Abdullah ibn al-Mubarak al-Marwazi, klien Banu Hanzala, belajar yurisprudensi di bawah bimbingan Sufyan dan Malik, dan meninggal di Hit, sebuah kota di tepi sungai Efrat dekat Anbar, pada tahun 180-an H {cite:tabaqat-fuqaha-abbas-1981 hal. 50}. Abd al-Rahman ibn Mahdi berkata: “Imamnya ada empat: Sufyan al-Thawri, Malik, Hammad ibn Zayd, dan Ibn al-Mubarak” {cite:tabaqat-fuqaha-abbas-1981 hal. 50}."
 wings: [people]
 relations:
+  - { type: authored, target: work/kitab-al-zuhd-ibn-al-mubarak, sources: [source/al-aalam] }
   - { type: died_in, target: place/hit, note: "From text: مات بهيت", sources: [source/tabaqat-fuqaha-abbas-1981, source/assabile-abu-ishaq-alheweny, source/assabile-mustafa-hosny, source/tdv-abdullah-b-mubarek] }
   - { type: student_of, target: person/malik-ibn-anas, role: "تفقه بمالك ⁦(الشيرازي: «تفقه بسفيان ومالك»، والسفيان غير مُعيَّن في النص)⁩ ⁦(PDF ص50)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: born_in, target: place/merv, sources: [source/tdv-abdullah-b-mubarek] }

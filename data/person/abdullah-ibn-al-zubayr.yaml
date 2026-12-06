@@ -26,6 +26,7 @@ status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"
 born: { edtf: "624", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala) Confirmed on 13 November 2026 against Wikidata Q307665 (P569, a statement with a reference), item revision 2535796739.", sources: [source/wikidata] }
 died: { edtf: "692", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala) Agrees with Wikidata Q307665 (P570, a statement without a reference), item revision 2535796739, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: authored, target: work/khutbat-abdullah-ibn-al-zubayr-makka, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: participated_in, target: event/siege-of-mecca-692, note: "the event record's sides field lists this participant (event/siege-of-mecca-692)", sources: [source/tarikh-al-tabari] }
   - { type: participated_in, target: event/siege-of-mecca-683, note: "the event record's sides field lists this participant (event/siege-of-mecca-683)", sources: [source/tarikh-al-tabari] }
   - { type: participated_in, target: event/siege-of-ibn-al-zubayr-64, note: "the event record's sides field lists this participant (event/siege-of-ibn-al-zubayr-64)", sources: [source/umayyad-birth-to-fall-2006, source/tarikh-khulafa-minhaj-1434, source/bakr-umayyad-state-1134715, source/akhbar-tiwal-amir] }

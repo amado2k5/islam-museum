@@ -22,6 +22,7 @@ wings: [people]
 periods: [period/abbasid-early]
 regions: [arabia]
 relations:
+  - { type: authored, target: work/khutbat-muhammad-al-nafs-al-zakiyya-madina, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: child_of, target: person/abdallah-ibn-al-hasan, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: sibling_of, target: person/ibrahim-ibn-abdallah-al-hasani, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: participated_in, target: event/nafs-al-zakiyya-revolt, role: "صاحب الخروج", sources: [source/tarikh-khulafa-minhaj-1434] }

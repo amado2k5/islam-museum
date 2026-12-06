@@ -30,6 +30,7 @@ story_roles:
   - { role: jurist, status: tradition, sources: [source/encyclopaedia-of-islam-2] }
   - { role: preacher, status: tradition, sources: [source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993] }
 relations:
+  - { type: authored, target: work/jala-al-afham, sources: [source/jala-al-afham-nushayri-atat] }
   - { type: buried_in, target: place/bab-al-saghir-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibn-kayyim-el-cevziyye] }
   - { type: born_in, target: place/damascus, sources: [source/encyclopaedia-of-islam-2, source/tdv-ibn-kayyim-el-cevziyye] }
   - { type: died_in, target: place/damascus, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/tdv-ibn-kayyim-el-cevziyye] }
