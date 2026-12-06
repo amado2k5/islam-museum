@@ -22,6 +22,8 @@ wings: ["ideas"]
 themes: ["trade-and-finance", "waqf", "zakat-and-sadaqa"]
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/ribh-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الربح» — ص 9052", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «ريع»، ص 9052-9057 من المسح"

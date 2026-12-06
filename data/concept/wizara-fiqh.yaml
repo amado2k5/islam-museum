@@ -40,6 +40,8 @@ periods:
 - period/prophetic-era
 regions:
 - global
+relations:
+  - { type: part_of, target: concept/wilaya-fiqh, note: "من تعريف المادة في الموسوعة الفقهية الكويتية، مادة «الولاية» — ص 17169", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وِزارة»، ص 17169-17184 من المسح ⁦(صفحات المسح لا المطبوع)⁩

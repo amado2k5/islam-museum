@@ -25,6 +25,8 @@ periods:
 - period/abbasid-early
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/walima-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الوليمة» — ص 17830", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «وكالة»، ص 17719-17728 من المسح ⁦(صفحات المسح لا المطبوع)⁩"

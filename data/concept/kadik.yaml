@@ -23,6 +23,9 @@ themes:
 - trade-and-finance
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/kirdar, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الكردار» — ص 13213", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/khullu-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الخلو» — ص 13214", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «كدك»، ص 13213-13221 من المسح"
