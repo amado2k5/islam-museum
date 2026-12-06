@@ -1,4 +1,5 @@
 id: person/tuzun
+aliases: [person/tuzun-d355]
 class: person
 label: { ar: "توزون أمير الأمراء" }
 summary:
@@ -20,6 +21,7 @@ provenance:
   run: prose-fill-persons-batch40
 died: { edtf: "945", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Islam (al-Dhahabi)" }
 relations:
+  - { type: student_of, target: person/abi-umar-al-zahad, note: "شاهد المصدر: توزون أخذ الأدب عن أبي عمر الزاهد وبرع فيه — vol. 2 p. 104", sources: [source/wafayat-ihsan-abbas] }
   - { type: lived_in, target: place/sind, sources: [source/wikidata], confidence: low, note: "Nisba السندي attested in the record." }
 sources: [source/muntazam-ibn-al-jawzi, source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab]
 status:

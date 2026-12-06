@@ -32,3 +32,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## ما ورد في المصدر
 رأى الصاحب أحد ندمائه متغير السحنة فسأله عن السبب فأجاب بحما. {cite:wafayat-ihsan-abbas vol. 1 p. 413} استؤذن على الصاحب لإنسان طرسوسي فوقع في رقعته الطر في لحيته والسوس في حنطته. {cite:wafayat-ihsan-abbas vol. 1 p. 413} كتب بعض العلوية إلى الصاحب يخبره برزقه مولودا فسماه علي وكنيته أبو الحسن. {cite:wafayat-ihsan-abbas vol. 1 p. 414} رفع الضرابون رقعة إلى الصاحب في ظلامة فوقع تحتها في حديد بارد. {cite:wafayat-ihsan-abbas vol. 1 p. 414} قال الصاحب إن البديهي أفحمه لأنه كان عنده وأتوا بمشمش فأمعن فيه. {cite:wafayat-ihsan-abbas vol. 1 p. 414}
+
+## سيرته
+كان الصاحب بن عباد يود الاجتماع بأبي أحمد العسكري ولا يجد إليه سبيلا. {cite:wafayat-ihsan-abbas vol. 2 p. 83}
+
+## مؤلفاته
+كتب الصاحب بن عباد إلى أبي أحمد العسكري: ولما أبيتم أن تزوروا. {cite:wafayat-ihsan-abbas vol. 2 p. 83}
+
+## أخباره
+قال الصاحب بن عباد لمخدومه مؤيد الدولة بن بويه: إن عسكر مكرم قد اختلت أحوالها. {cite:wafayat-ihsan-abbas vol. 2 p. 83}

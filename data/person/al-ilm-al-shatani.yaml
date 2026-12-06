@@ -1,0 +1,10 @@
+id: person/al-ilm-al-shatani
+class: person
+label: { ar: "العلم الشاتاني" }
+summary:
+  ar: "كان فقيهاً اشتهر بالشعر وأجاد فيه، وُلد في سنة عشر وخمسمائة. ترك بلده ونزل الموصل واستوطنها، وتردد منها إلى بغداد. توفي في شعبان سنة تسع وتسعين وخمسمائة بالموصل."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-16" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/mosul, note: "شاهد المصدر: وتوفي في شعبان سنة تسع وتسعين وخمسمائة بالموصل — vol. 2 p. 114", sources: [source/wafayat-ihsan-abbas] }

@@ -12,3 +12,5 @@
 - vastminer-wafayat-ayan-12: 16 records, 79 sentences from windows 153,154,155,156,158,159,161,163,164,167 of wafayat-ayan; funnel in verification/funnel.json
 - vastminer-wafayat-ayan-13: 2 records, 33 sentences from windows 168,169,170,171,172,173,174,178,181,183 of wafayat-ayan; funnel in verification/funnel.json
 - vastminer-wafayat-ayan-14: 18 records, 71 sentences from windows 187,188,191,192,193,194,195,196,199,200,201,202,203 of wafayat-ayan; funnel in verification/funnel.json
+- vastminer-wafayat-ayan-15: 16 records, 69 sentences from windows 204,206,207,209,210,211,213,214,215 of wafayat-ayan; funnel in verification/funnel.json
+- vastminer-wafayat-ayan-16: 9 records, 40 sentences from windows 216,217,218,219,220,221,222,223,224 of wafayat-ayan; funnel in verification/funnel.json
