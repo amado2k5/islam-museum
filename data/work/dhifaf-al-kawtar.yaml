@@ -24,6 +24,7 @@ authors: [person/abu-ishaq-al-heweny]
 delivered: { by: person/abu-ishaq-al-heweny }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-abu-ishaq-alheweny] }
   - { type: about, target: concept/tawba, sources: [source/assabile-abu-ishaq-alheweny] }
   - { type: about, target: person/al-fudayl-ibn-iyad, sources: [source/assabile-abu-ishaq-alheweny] }
   - { type: about, target: person/saad-ibn-abi-waqqas, sources: [source/assabile-abu-ishaq-alheweny] }

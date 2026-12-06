@@ -20,6 +20,7 @@ themes: [law-and-courts]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: mentions, target: group/hanafi-madhhab, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: commentary_on, target: work/al-hidayah-marghinani, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: mentions, target: person/al-daraqutni, note: "قال فيه في مبحث القراءة إنه مستحق للتضعيف", sources: [source/sunan-daraqutni-ibn-hazm-2011] }

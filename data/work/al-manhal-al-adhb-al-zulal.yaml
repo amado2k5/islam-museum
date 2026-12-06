@@ -15,6 +15,7 @@ themes: [astronomy-and-timekeeping]
 regions: [global]
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/bibalex-azhar-astronomy-manuscripts-2006] }
   - { type: related_to, target: person/ibn-al-majdi, sources: [source/bibalex-azhar-astronomy-manuscripts-2006] }
 sources: [source/bibalex-azhar-astronomy-manuscripts-2006]
 provenance:

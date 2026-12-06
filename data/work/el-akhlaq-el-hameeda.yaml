@@ -24,6 +24,7 @@ authors: [person/wagdy-ghoneim]
 delivered: { by: person/wagdy-ghoneim }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-wagdy-ghoneim] }
   - { type: about, target: concept/amana, sources: [source/assabile-wagdy-ghoneim] }
   - { type: about, target: concept/amanah, sources: [source/assabile-wagdy-ghoneim] }
   - { type: about, target: concept/ikhlas, sources: [source/assabile-wagdy-ghoneim] }

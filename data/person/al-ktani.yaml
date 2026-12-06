@@ -1,0 +1,12 @@
+id: person/al-ktani
+class: person
+label: { ar: "الكتاني" }
+summary:
+  ar: "كان فقيهاً مالكيًا من العلماء بالحديث، ولد وتعلم بفاس، وحج فأخذ عن بعض العلماء بالحجاز ومصر والعراق والهند. قام برحلة ثانية فاستقر في دمشق وتوفي بها، وله كتاب رحلتان إلى الهند في مجلد، وذكر ابن سودة أنه مات قبل إتمام كتاب في ترجمته."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-50" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/fas-3, note: "شاهد المصدر: ولد وتعلم بفاس — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: فاستقر في دمشق، وتوفي بها — vol. 6 p. 131", sources: [source/al-aalam] }
+  - { type: authored, target: work/rahlatan-ali-al-hand-eee15dab55bd, note: "شاهد المصدر: منها ⁦(رحلتان إلى الهند - ط)⁩ في مجلد — vol. 6 p. 131", sources: [source/al-aalam] }

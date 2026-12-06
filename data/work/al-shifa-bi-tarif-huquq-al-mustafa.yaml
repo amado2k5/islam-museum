@@ -21,6 +21,7 @@ themes: [prophets, creed]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [maghreb]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-shifa-ilmiyya-shumunni] }
   - { type: about, target: person/muhammad, sources: [source/al-shifa-ilmiyya-shumunni] }
   - { type: mentions, target: concept/ijaz-al-quran, sources: [source/al-shifa-ilmiyya-shumunni] }
   - { type: mentions, target: concept/mujiza, sources: [source/al-shifa-ilmiyya-shumunni] }

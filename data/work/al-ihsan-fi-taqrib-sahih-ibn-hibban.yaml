@@ -19,6 +19,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - { type: related_to, target: work/sahih-ibn-hibban, note: "ترتيب له على الأبواب بنصه كاملاً {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 10}", sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - {type: mentions, target: person/ibn-hibban, sources: [source/sahih-ibn-hibban-shakir-maarif-v1], note: 'Stated in the summary of work/al-ihsan-fi-taqrib-sahih-ibn-hibban: "Ibn Hibban''s biography"'}
 provenance:

@@ -26,6 +26,7 @@ regions: [levant-iraq]
 editions: [source/fath-kabir-halabi-v1]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: relies_on, target: work/al-jami-al-saghir-suyuti, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: mentions, target: concept/tawassul, note: "في دعاء ختام المقدمة، واعترض عليه الألباني", sources: [source/sahih-jami-saghir-maktab-islami-1988] }
 provenance:

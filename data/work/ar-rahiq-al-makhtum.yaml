@@ -32,6 +32,7 @@ footprint:
   wikidata: "Q3472046"
   catalogues: { isbn: ["978-9960-899-55-8", "978-1-59144-070-3", "9953320993"] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/wikipedia-raheeq-ar] }
   - { type: about, target: person/muhammad, sources: [source/wikipedia-raheeq-en] }
 external_ids: { wikidata: "Q3472046" }
 sources: [source/wikipedia-raheeq-ar, source/wikipedia-raheeq-en, source/mubarakpuri-raheeq, source/wikipedia-the-sealed-nectar-en-brief]

@@ -22,6 +22,7 @@ structure: "13 chapters: 1 the Throne and the Footstool; 2 the Tablet and the Pe
 editions:
   - "Critical edition from nine of over sixty known manuscripts, the oldest copied fifty to seventy years after the author's death, with English translation and commentary, by Anton M. Heinen (Beirut, 1982) (scan pp. 131–132)."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/heinen-islamic-cosmology] }
   - { type: exemplifies, target: concept/al-haya-al-sunniyya, sources: [source/heinen-islamic-cosmology] }
   - { type: relies_on, target: work/kitab-al-azama-abu-al-shaykh, sources: [source/heinen-islamic-cosmology] }
   - { type: relies_on, target: work/risala-fi-ilm-al-nujum-khatib, sources: [source/heinen-islamic-cosmology] }

@@ -20,6 +20,7 @@ themes: [law-and-courts, development-of-law-theology-institutions]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/bidaya-bakri-bayt-al-afkar] }
   - { type: mentions, target: concept/madhhab, sources: [source/bidaya-bakri-bayt-al-afkar] }
   - { type: mentions, target: group/hanafi-madhhab, sources: [source/bidaya-bakri-bayt-al-afkar] }
   - { type: mentions, target: group/shafii-madhhab, sources: [source/bidaya-bakri-bayt-al-afkar] }

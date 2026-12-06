@@ -19,6 +19,7 @@ periods: [period/gunpowder-empires]
 regions: [egypt-nile]
 composed: { edtf: "1790", hijri: "1204-10-13", calendar: gregorian, precision: year, status: tradition, derived: true, sources: [source/minah-qudsiyya-sharqawi-ilmiyya], note: "completed Saturday 13 Shawwal 1204 AH {cite:minah-qudsiyya-sharqawi-ilmiyya p. 176}; Gregorian year derived." }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/minah-qudsiyya-sharqawi-ilmiyya] }
   - { type: commentary_on, target: work/hikam-al-ataiyya, sources: [source/minah-qudsiyya-sharqawi-ilmiyya] }
   - { type: relies_on, target: work/ghayth-al-mawahib-al-aliyya, sources: [source/hikam-ibn-abbad-haykal-ahram-1988] }
 provenance:

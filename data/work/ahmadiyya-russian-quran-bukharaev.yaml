@@ -20,6 +20,7 @@ composed: { edtf: "2006", hijri: "1427", calendar: gregorian, precision: year, s
 editions:
   - "Russian translation of the Qur'an with commentary, Ahmadiyya Muslim Community, 2006 (first edition); translation Khalid Ahmad and Rustam Khamatvaleev; revision, editing, preface and translation of the commentary Ravil Bukharaev"
 relations:
+  - { type: wrote_in, target: language/russian, sources: [source/gloqur-bukharaev-russian] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-bukharaev-russian] }
 sources: [source/gloqur-bukharaev-russian]
 provenance:

@@ -23,6 +23,7 @@ order: 27
 duration: 35
 delivery_date_status: uploaded
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/podcast-ahmed-el-sayed] }
   - { type: part_of, target: work/ahmed-el-sayed-seerah-lilmuslihin, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: event/treaty-of-hudaybiyya, sources: [source/podcast-ahmed-el-sayed] }
   - { type: about, target: event/bayat-al-ridwan, sources: [source/podcast-ahmed-el-sayed] }

@@ -793,6 +793,140 @@ def ingest(boxes=None, repo=".", push=False):
     if push and os.path.isdir(QUEUE_DIR()):
         bridge_commit(["comms/translate-queue"], "translate-queue: rows for %d mined packets" % n)
     print("%d packets copied to %s (never to main)" % (n, dest))
+    ln = write_leads(repo)
+    print("leads written to %s: %d for existing records, %d for new ones, %d facts (%d facts dropped: already stated or against a rule)"
+          % (LEADS, ln["leads_existing"], ln["leads_new"], ln["facts_in_leads"], ln["facts_dropped_duplicate_or_rule"]))
+    return n
+
+
+# ------------------------------------------------------------------ leads for prose enrichment (founder, 6 Dec 2026)
+LEADS = os.environ.get("MINE_LEADS", os.path.join(PG, "vast", "leads"))
+
+
+def lead_key(lead):
+    e = lead.get("entity")
+    return "%s|%s|%s" % (lead.get("book", ""), lead.get("window", ""), e if isinstance(e, str) else (e or {}).get("proposed_id") or (e or {}).get("label_ar", ""))
+
+
+def leads_of_result(r):
+    """The leads of one window result. A result mined since 6 December 2026 carries them (`leads`, written by mine_job.window_leads). An older one is
+    read back from what it stored: the facts of the entities it packed (new records, and matched records that were thin). The facts of a matched record
+    that was not thin were not stored before that date and cannot be recovered without mining the window again."""
+    if isinstance(r.get("leads"), list):
+        return r["leads"]
+    out = []
+    for e in r.get("entities") or []:
+        if e.get("relation_only") or not e.get("record"):
+            continue
+        facts = [{"claim": f.get("claim", ""), "quote": f.get("quote", ""), "source": e.get("source_id", ""), "page": f.get("page"), "loc": f.get("loc", "")}
+                 for f in e.get("facts") or [] if f.get("claim") and f.get("quote") and f.get("claim") != e.get("summary_ar")]   # a stub card's only "fact" is its own summary sentence
+        if not facts:
+            continue
+        new = bool(e.get("new"))
+        entity = {"proposed_id": e["record"], "class": e.get("class", ""), "label_ar": e.get("label_ar", ""), "drafted": True} if new else e["record"]
+        out.append({"book": r.get("book", ""), "window": r.get("window"), "entity": entity, "status": "new" if new else "existing_thin", "facts": facts, "backfilled": True})
+    return out
+
+
+def record_says(repo, rid, cache):
+    """The normalised text of what a record already states on this checkout: its data file and its Arabic page."""
+    if rid not in cache:
+        parts = []
+        for p in (os.path.join(repo, "data", rid + ".yaml"), os.path.join(repo, "content", "ar", rid + ".md")):
+            try:
+                parts.append(open(p, encoding="utf8").read())
+            except OSError:
+                pass
+        cache[rid] = mj().norm(" ".join(parts))
+    return cache[rid]
+
+
+def filter_lead(lead, repo, cache):
+    """The duplicate filter: for an existing record, drop a fact the record already states (the same claim after normalisation, or the quote already
+    in its page or data). The rest is kept, thin record or not. A fact that fails the standing rules is never written, whatever produced it."""
+    M = mj()
+    e = lead.get("entity")
+    if isinstance(e, str):
+        said = record_says(repo, e, cache)
+    elif isinstance(e, dict) and e.get("drafted") and e.get("proposed_id"):   # a new record this miner drafted may have landed since: compare with what its page now says
+        said = record_says(repo, e["proposed_id"], cache)
+    else:
+        said = ""
+    keep = []
+    for f in lead.get("facts") or []:
+        claim, quote = str(f.get("claim") or "").strip(), str(f.get("quote") or "").strip()
+        if not claim or not (3 <= len(quote.split()) <= 25):
+            continue
+        if M.HONORIFIC.search(claim + " " + quote) or M.BLOCKED.search(claim + " " + quote) or re.search("[﴾﴿]", claim + quote):
+            continue
+        if said and (M.norm(claim) in said or M.norm(quote) in said):
+            continue
+        keep.append(f)
+    return dict(lead, facts=keep)
+
+
+def lead_results():
+    """Every stored window result: the bridge (every box) and the archived runs under prose-gaps/vast/mine/archive-*."""
+    out = load_results()
+    for f in sorted(glob.glob(os.path.join(MINE, "archive-*", "*", "w*.json"))):
+        try:
+            d = json.load(open(f, encoding="utf8"))
+        except ValueError:
+            continue
+        if isinstance(d, dict):
+            out.append(d)
+    return out
+
+
+def write_leads(repo=".", results=None):
+    """Appends the leads of every window result not yet seen to prose-gaps/vast/leads/<book>.jsonl, one line per (entity, window). On the drive only:
+    the lines carry quotes of the book. Returns the counts of this call."""
+    os.makedirs(LEADS, exist_ok=True)
+    seen_path = os.path.join(LEADS, "_seen.json")
+    seen = set(json.load(open(seen_path, encoding="utf8"))) if os.path.exists(seen_path) else set()
+    keys = set()
+    for f in glob.glob(os.path.join(LEADS, "*.jsonl")):
+        for line in open(f, encoding="utf8"):
+            try:
+                keys.add(lead_key(json.loads(line)))
+            except ValueError:
+                continue
+    n, cache, files = collections.Counter(), {}, {}
+    for r in lead_results() if results is None else results:
+        rid = "%s|%s|%s" % (r.get("id", ""), r.get("model", ""), "leads" if isinstance(r.get("leads"), list) else "stored")
+        if rid in seen or not r.get("book"):
+            continue
+        seen.add(rid)
+        for lead in leads_of_result(r):
+            n["facts_dropped_duplicate_or_rule"] += len(lead.get("facts") or [])
+            lead = filter_lead(lead, repo, cache)
+            n["facts_dropped_duplicate_or_rule"] -= len(lead["facts"])
+            if not lead["facts"] or lead_key(lead) in keys:
+                continue
+            keys.add(lead_key(lead))
+            book = re.sub(r"[^A-Za-z0-9._-]", "-", str(lead.get("book") or r["book"]))
+            if book not in files:
+                files[book] = open(os.path.join(LEADS, book + ".jsonl"), "a", encoding="utf8")
+            files[book].write(json.dumps(lead, ensure_ascii=False) + "\n")
+            n["leads_new" if lead["status"] == "new" else "leads_existing"] += 1
+            n["facts_in_leads"] += len(lead["facts"])
+    for f in files.values():
+        f.close()
+    json.dump(sorted(seen), open(seen_path, "w", encoding="utf8"))
+    return n
+
+
+def leads_totals():
+    n = collections.Counter()
+    for f in glob.glob(os.path.join(LEADS, "*.jsonl")):
+        for line in open(f, encoding="utf8"):
+            try:
+                d = json.loads(line)
+            except ValueError:
+                continue
+            n["leads_new" if d.get("status") == "new" else "leads_existing"] += 1
+            n["leads_" + str(d.get("status"))] += 0 if d.get("status") == "new" else 1
+            n["facts_in_leads"] += len(d.get("facts") or [])
     return n
 
 
@@ -811,6 +945,10 @@ def report(book=None):
     lines = ["funnel (%d window results%s):" % (len(res), " of " + book if book else "")]
     lines += ["  %-28s %d" % (k, fun[k]) for k in order if k in fun]
     lines.append("  packets on the drive or the bridge: %d" % packed)
+    lt = leads_totals()
+    lines += ["  %-28s %d" % (k, lt[k]) for k in ("leads_existing", "leads_existing_thin", "leads_existing_not_thin", "leads_new", "facts_in_leads")]
+    for k in ("leads_existing", "leads_new", "facts_in_leads"):   # the lines written on the drive (after the duplicate filter), not the miner's own count
+        fun[k] = lt[k]
     lines.append("top drop reasons:")
     lines += ["  %5d  %s" % (c, k) for k, c in drops.most_common(12)]
     stop, why = auto_stop(res[-200:])

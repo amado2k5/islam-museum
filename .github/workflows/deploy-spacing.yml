@@ -36,7 +36,7 @@ jobs:
           # Every website workflow that publishes to production. Keep in step with the workflows that call this file
           # (scripts/deploy-spacing.test.ts checks both ways).
           WORKFLOWS: >-
-            deploy.yml deploy-all-parts.yml deploy-exp-all-parts.yml deploy-shared.yml
+            deploy.yml deploy-all-parts.yml deploy-exp-all-parts.yml deploy-fast-all-parts.yml deploy-shared.yml
             deploy-lang-ar.yml deploy-lang-en.yml deploy-lang-ur.yml deploy-lang-fr.yml
             deploy-lang-es.yml deploy-lang-tr.yml deploy-lang-id.yml
         run: |

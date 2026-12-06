@@ -20,6 +20,7 @@ composed: { edtf: "2003", hijri: "1424", calendar: gregorian, precision: year, s
 editions:
   - "Alxuraan. Tripoli: World Islamic Call Society, 2003, with the Arabic text page by page (Hafs reading) and an appendix of sources (Xamle); no later edition is known to the reviewer"
 relations:
+  - { type: wrote_in, target: language/wolof, sources: [source/gloqur-sylla-wolof] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-sylla-wolof] }
 sources: [source/gloqur-sylla-wolof]
 provenance:

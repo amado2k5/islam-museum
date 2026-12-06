@@ -27,6 +27,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 editions: [source/jami-saghir-khayriyya-v1]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: relies_on, target: work/jam-al-jawami-suyuti, note: "مقتضب منه", sources: [source/jami-saghir-khayriyya-v1, source/fath-kabir-halabi-v1] }
 provenance:
   layer: own-research

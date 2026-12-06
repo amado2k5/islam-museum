@@ -24,3 +24,5 @@ regions: [andalus-europe]
 sources: [source/tdv-tasrif-zehravi, source/zahrawi-spink-lewis-1973, source/zahrawi-leclerc-chirurgie-1861]
 provenance: { layer: own-research, generated_by: devin-drafter-w2-21, model: SWE-2, run: inventions-w2-21, source: "TDV et-TASRÎF article and Spink/Lewis 1973 edition record read 2026-11-16" }
 status: { review: published, completeness: 2 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tdv-tasrif-zehravi] }
