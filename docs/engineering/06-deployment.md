@@ -4,7 +4,7 @@ _Canonical rules: `AGENTS.md` ("Deployment is manual and the founder's
 alone"), `docs/agents/workflow.md` §9, `workers/r2-sync/README.md`, and the
 workflow files in `.github/workflows/`._
 
-_The founder's step-by-step path through the build, both deploys and the graph sync, with the chain in use today: `106-build-sync-deploy-guide.md`._
+_The founder's step-by-step path through the build, both deploys and the graph sync, with the chain in use today: `107-build-sync-deploy-guide.md`._
 
 ## 1. Environments
 

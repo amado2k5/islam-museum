@@ -1,4 +1,4 @@
-# 106. Build, sync and deploy: the founder's guide for production and UAT
+# 107. Build, sync and deploy: the founder's guide for production and UAT
 
 Written 6 December 2026 (UTC) for the founder, who alone starts every step in it. It puts in one place how to build the site, deploy it to UAT and to production, sync the two Neo4j databases, and release the graph API Worker, with what each step needs, how long it took the last time, how to check it, and what to do when it fails.
 
