@@ -1,0 +1,9 @@
+---
+id: passage/muslim-api-3005
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/passage/muslim-api-3005.md}
+---
+## Introduction to Hadith
+This passage is hadith number 3005 in [[work/sahih-muslim|Sahih Muslim]] According to the repository numbering of hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 3005} It is located in the 'Hajj Book' according to the division of the repository, and its number in that section is 213. {cite:hadith-api-fawazahmed0 ara-muslim 3005} Its number in the numbering of Muhammad Fouad Abdul Baqi is 1238. {cite:hadith-api-fawazahmed0 ara-muslim 3005}
