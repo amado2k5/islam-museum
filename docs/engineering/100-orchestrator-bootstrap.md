@@ -68,3 +68,7 @@ When OCR completely finishes (the feeder queue is empty, every sent book is rece
 ## 7. Heartbeat threshold (founder, 5 December 2026)
 
 A box whose heartbeat is older than **20 minutes** while it has waiting work gets its worker restarted (it was 10 minutes). The boxes still write their own heartbeat every 3 minutes; only the age at which the orchestrator acts changed. Do not restart a worker for a 10 to 19 minute old heartbeat; look at its log and GPU first.
+
+## 8. Read this next
+
+[Doc 105](105-fleet-findings-5-dec-2026.md) lists what went wrong on 5 December and the fixes (git fetch time, heartbeats, the feeder, the OCR out-of-memory retry bug, miner gates). Apply its rules before you trust any box's heartbeat.
