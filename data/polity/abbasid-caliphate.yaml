@@ -42,6 +42,7 @@ capitals:
 - place: place/baghdad
 - place: place/cairo
 relations:
+- { type: participated_in, target: event/battle-of-podandus-878, note: "the event record's sides field lists this participant (event/battle-of-podandus-878)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-melas-river-759, note: "the event record's sides field lists this participant (event/battle-of-melas-river-759)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-hama-903, note: "the event record's sides field lists this participant (event/battle-of-hama-903)", sources: [source/tarikh-al-tabari, source/wikidata] }
 - { type: participated_in, target: event/battle-of-cilician-gates-807, note: "the event record's sides field lists this participant (event/battle-of-cilician-gates-807)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

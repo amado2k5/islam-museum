@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan di Eropa Barat Daya (1139–1910)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-palmela-1165, note: "the event record's sides field lists this participant (event/battle-of-palmela-1165)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-mombasa-1589, note: "the event record's sides field lists this participant (event/battle-of-mombasa-1589)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-alcacer-do-sal-1161, note: "the event record's sides field lists this participant (event/battle-of-alcacer-do-sal-1161)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]

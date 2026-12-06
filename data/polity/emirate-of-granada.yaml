@@ -41,6 +41,7 @@ end:
 capitals:
 - place: place/granada
 relations:
+- { type: participated_in, target: event/battle-of-rio-verde-1448, note: "the event record's sides field lists this participant (event/battle-of-rio-verde-1448)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-moclin-1280, note: "the event record's sides field lists this participant (event/battle-of-moclin-1280)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
 - { type: participated_in, target: event/battle-of-los-alporchones-1452, note: "the event record's sides field lists this participant (event/battle-of-los-alporchones-1452)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-linuesa-1361, note: "the event record's sides field lists this participant (event/battle-of-linuesa-1361)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

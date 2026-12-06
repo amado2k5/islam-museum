@@ -49,6 +49,7 @@ occupations:
     note: "The Prophet's envoy to Jayfar and Abd, the two rulers of Uman."
     sources: [source/tdv-elci]
 relations:
+  - { type: participated_in, target: event/battle-of-siffin, note: "the event record's sides field lists this participant (event/battle-of-siffin)", sources: [source/sallabi-ali-vol2, source/sallabi-ali-tawzi-2004, source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/tarikh-khalifa-umari-1985, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/battle-of-kom-sharik, note: "the event record's sides field names this commander (event/battle-of-kom-sharik)", sources: [source/futuh-misr-amir-1999] }
   - { type: participated_in, target: event/battle-of-heliopolis-640, note: "the event record's sides field names this commander (event/battle-of-heliopolis-640)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-dathin, note: "the event record's sides field names this commander (event/battle-of-dathin)", sources: [source/futuh-buldan-maarif-1407] }

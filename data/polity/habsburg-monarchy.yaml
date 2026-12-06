@@ -12,6 +12,7 @@ summary:
   id: "Monarki di Eropa (1282–1918)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-ostrovica, note: "the event record's sides field lists this participant (event/battle-of-ostrovica)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kobolkut-1663, note: "the event record's sides field lists this participant (event/battle-of-kobolkut-1663)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-brest-1592, note: "the event record's sides field lists this participant (event/battle-of-brest-1592)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-belgrade-1717, note: "the event record's sides field lists this participant (event/battle-of-belgrade-1717)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

@@ -23,4 +23,5 @@ provenance:
 born: { edtf: "632~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Muhallab b. Abi Sufra' / P. Crone; d. 82 AH)" }
 died: { edtf: "702", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Muhallab b. Abi Sufra' / P. Crone; d. 82 AH)" }
 relations:
+  - { type: participated_in, target: event/battle-of-sillabra, note: "the event record's sides field names this commander (event/battle-of-sillabra)", sources: [source/akhbar-tiwal-amir] }
   - { type: lived_in, target: place/basra, note: "From text: أهل البصرة وقائد حروب الأزارق", sources: [source/futuh-buldan-maarif-1407, source/salabi-umayyad-state-2020, source/akhbar-tiwal-amir], confidence: low }

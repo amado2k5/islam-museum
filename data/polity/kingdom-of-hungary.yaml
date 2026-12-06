@@ -12,6 +12,7 @@ summary:
   id: "Monarki di Eropa Tengah (1000–1946)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-sanandrei-1552, note: "the event record's sides field lists this participant (event/battle-of-sanandrei-1552)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-hermannstadt-1442, note: "the event record's sides field lists this participant (event/battle-of-hermannstadt-1442)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q171150" }

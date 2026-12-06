@@ -20,6 +20,7 @@ story_roles:
   - { role: ruler, toward: polity/umayyads-of-cordoba, start: { edtf: "0976", calendar: julian, precision: year }, end: { edtf: "1009", calendar: julian, precision: year }, status: historical, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
   - { role: ruler, toward: polity/umayyads-of-cordoba, start: { edtf: "1010", calendar: julian, precision: year }, end: { edtf: "1013", calendar: julian, precision: year }, status: historical, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
 relations:
+  - { type: participated_in, target: event/battle-of-rovirans-985, note: "the event record's sides field lists this participant (event/battle-of-rovirans-985)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/umayyads-of-cordoba, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
   - { type: successor_of, target: person/al-hakam-ii, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
   - { type: lived_in, target: place/al-andalus, confidence: low, note: "Associated with al-Andalus per the record's own summary text; relation type pending review.", sources: [source/nafh-tib-maqqari] }

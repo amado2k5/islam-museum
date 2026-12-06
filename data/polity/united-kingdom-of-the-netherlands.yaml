@@ -12,6 +12,7 @@ summary:
   id: "Kerajaan Belanda dari tahun 1815 hingga 1839."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-siluk-1829, note: "the event record's sides field lists this participant (event/battle-of-siluk-1829)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nanggulon, note: "the event record's sides field lists this participant (event/battle-of-nanggulon)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-gawok, note: "the event record's sides field lists this participant (event/battle-of-gawok)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-fort-vredeburg, note: "the event record's sides field lists this participant (event/battle-of-fort-vredeburg)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

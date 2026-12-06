@@ -39,6 +39,7 @@ end:
   sources:
   - source/wikidata
 relations:
+- { type: participated_in, target: event/battle-of-oujda-1359, note: "the event record's sides field lists this participant (event/battle-of-oujda-1359)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-isly-1250, note: "the event record's sides field lists this participant (event/battle-of-isly-1250)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: successor_of
   target: polity/almohad-caliphate

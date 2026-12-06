@@ -41,6 +41,8 @@ end:
 external_ids:
   wikidata: Q484195
 relations:
+  - { type: participated_in, target: event/battle-of-shiraz-1393, note: "the event record's sides field lists this participant (event/battle-of-shiraz-1393)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-sauran-1376, note: "the event record's sides field lists this participant (event/battle-of-sauran-1376)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nakhchivan-1406, note: "the event record's sides field lists this participant (event/battle-of-nakhchivan-1406)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-khankala-1395, note: "the event record's sides field lists this participant (event/battle-of-khankala-1395)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ercis-1395, note: "the event record's sides field lists this participant (event/battle-of-ercis-1395)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

@@ -21,6 +21,7 @@ wings: []
 periods: [period/buyid-seljuk-fatimid-era, period/crusades-ayyubid-mamluk, period/mongol-post-mongol]
 regions: [maghreb]
 relations:
+- { type: participated_in, target: event/battle-of-setif-1153, note: "the event record's sides field lists this participant (event/battle-of-setif-1153)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: part_of
   target: group/banu-hilal
   note: بطن من بطون بني هلال بن عامر.

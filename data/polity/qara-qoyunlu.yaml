@@ -12,6 +12,7 @@ summary:
   id: "Monarki Muslim Turkmen berkarakter Persia (1374–1468)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-shanbigazan-1410, note: "the event record's sides field lists this participant (event/battle-of-shanbigazan-1410)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-nakhchivan-1406, note: "the event record's sides field lists this participant (event/battle-of-nakhchivan-1406)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-khoy-1468, note: "the event record's sides field lists this participant (event/battle-of-khoy-1468)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-ercis-1395, note: "the event record's sides field lists this participant (event/battle-of-ercis-1395)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

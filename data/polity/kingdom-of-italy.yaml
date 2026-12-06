@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kerajaan di Eropa Selatan (1861–1946)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-rhodes-1912, note: "the event record's sides field lists this participant (event/battle-of-rhodes-1912)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-misrata-1912, note: "the event record's sides field lists this participant (event/battle-of-misrata-1912)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kassala-1894, note: "the event record's sides field lists this participant (event/battle-of-kassala-1894)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-gargaresc-1912, note: "the event record's sides field lists this participant (event/battle-of-gargaresc-1912)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
