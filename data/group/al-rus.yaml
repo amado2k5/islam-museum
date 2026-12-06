@@ -19,5 +19,7 @@ provenance:
   source: "ابن خرداذبه، المسالك والممالك ⁦(BGA 6، دي غويه)⁩ ص 154-155"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-geo-bga6-1
+relations:
+  - { type: participated_in, target: event/rus-sack-of-bardaa-332, note: "the event record's sides field lists this participant (event/rus-sack-of-bardaa-332)", sources: [source/kamil-ibn-al-athir, source/tajarib-al-umam-surush-v6] }
 sources: [source/masalik-mamalik-ibn-khurdadhbih]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

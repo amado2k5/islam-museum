@@ -17,6 +17,7 @@ summary:
 story_roles:
   - { role: ruler, toward: polity/sokoto-caliphate, start: { edtf: "1938", calendar: julian, precision: year }, end: { edtf: "1988", calendar: julian, precision: year }, status: historical, sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/ndf-rebellion-1978, note: "the event record's sides field lists this participant (event/ndf-rebellion-1978)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/sokoto-caliphate, sources: [source/wikidata] }
   - { type: successor_of, target: person/hasan-dan-muazu, sources: [source/wikidata] }
 external_ids: { wikidata: Q7508190 }

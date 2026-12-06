@@ -21,6 +21,7 @@ story_roles:
   - { role: protector, toward: group/muhajirun, start: { edtf: "0622" }, status: historical, note: "Sheltered the Meccan refugees; the Prophet paired them with the emigrants in the brotherhood pact.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { role: ally, toward: person/muhammad, start: { edtf: "0622" }, end: { edtf: "0632" }, status: historical, note: "Supplied the bulk of the community's fighters at Badr, Uhud and after.", sources: [source/watt-1956-medina] }
 relations:
+  - { type: participated_in, target: event/muslim-quraysh-war, note: "the event record's sides field lists this participant (event/muslim-quraysh-war)", sources: [source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/hamra-al-asad, note: "the event record's sides field lists this participant (event/hamra-al-asad)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sallabi-ali-vol1, source/assabile-mustafa-hosny] }
   - { type: participated_in, target: event/expedition-of-usama, note: "the event record's sides field lists this participant (event/expedition-of-usama)", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/ibn-hisham-sira, source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/expedition-of-dumat-al-jandal, note: "the event record's sides field lists this participant (event/expedition-of-dumat-al-jandal)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad] }

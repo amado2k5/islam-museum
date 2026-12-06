@@ -12,6 +12,7 @@ summary:
   id: "Sebuah kekaisaran yang muncul di Eurasia dan Amerika Utara (1721–1917)."
 wings: []
 relations:
+  - { type: participated_in, target: event/russo-turkish-war-1828, note: "the event record's sides field lists this participant (event/russo-turkish-war-1828)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/capture-of-vedeno-1859, note: "the event record's sides field lists this participant (event/capture-of-vedeno-1859)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/capture-of-giurgiu-1771, note: "the event record's sides field lists this participant (event/capture-of-giurgiu-1771)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/capture-of-erzincan-1918, note: "the event record's sides field lists this participant (event/capture-of-erzincan-1918)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

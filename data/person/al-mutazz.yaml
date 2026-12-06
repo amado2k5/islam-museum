@@ -20,6 +20,7 @@ status: { review: draft, completeness: 2, generated_by: "body pages read; Claude
 born: { edtf: "847", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Confirmed on 13 November 2026 against Wikidata Q281989 (P569, a statement with a reference), item revision 2533260274.", sources: [source/wikidata] }
 died: { edtf: "869", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa Agrees with Wikidata Q281989 (P570, a statement without a reference), item revision 2533260274, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/mutazz-daylam-campaign, note: "the event record's sides field names this commander (event/mutazz-daylam-campaign)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mustain, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: died_in, target: place/bust, note: "From text: مات بعدها بستة أيام وله أربع وعشرون", sources: [source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab] }

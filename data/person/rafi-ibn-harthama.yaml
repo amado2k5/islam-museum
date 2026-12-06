@@ -19,6 +19,7 @@ provenance:
   run: prose-gaps-vast-54
 died: {edtf: '896', hijri: '0283', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 3 p. 13: 283 AH = 896 CE; Ibn al-Imad, Shadharat vol. 3 p. 341, annals of 283 AH.", sources: [source/al-aalam, source/shadharat-dhahab]}
 relations:
+  - { type: participated_in, target: event/rafi-ibn-harthama-defeat-283, note: "the event record's sides field names this commander (event/rafi-ibn-harthama-defeat-283)", sources: [source/muntazam-ibn-al-jawzi] }
   - {type: ruler_of, target: place/khurasan, note: "Governor of Khurasan from 271 AH for Muhammad ibn Tahir, dismissed by al-Mu'tadid (al-Zirikli vol. 3 p. 13).", sources: [source/al-aalam]}
   - {type: ruler_of, target: place/tabaristan, note: Seized Tabaristan in 277 AH (al-Zirikli vol. 3 p. 13)., sources: [source/al-aalam]}
   - {type: lived_in, target: place/baghdad, sources: [source/muruj-al-dhahab], confidence: low, note: 'ar: ''قتله عمرو بن الليث الصفار وورد الخبر بذلك سنة ثلاث وثمانين ومائتين، وأدخل رأسه إلى بغداد سنة أربع وثمانين'}

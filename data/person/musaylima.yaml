@@ -31,6 +31,7 @@ faith:
 labelled:
   - { label: { en: "al-Kadhdhab (the arch-liar)", ar: "الكذاب" }, by: "Muslim tradition", status: tradition, sources: [source/tabari-donner-1993] }
 relations:
+  - { type: participated_in, target: event/ridda-wars, note: "the event record's sides field lists this participant (event/ridda-wars)", sources: [source/futuh-buldan-maarif-1407, source/sallabi-abu-bakr-tawzi-2003, source/encyclopaedia-of-islam-2] }
   - { type: born_in, target: place/al-yamama }
   - { type: died_in, target: place/al-yamama }
   - { type: member_of, target: group/banu-hanifa }

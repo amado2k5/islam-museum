@@ -12,6 +12,7 @@ summary:
 periods: [period/umayyad]
 died: { edtf: "693", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
+  - { type: participated_in, target: event/salm-ibn-ziyad-khurasan, note: "the event record's sides field names this commander (event/salm-ibn-ziyad-khurasan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: child_of, target: person/ziyad-ibn-abi-sufyan }
 
   - { type: lived_in, target: place/khwarizm, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407] }

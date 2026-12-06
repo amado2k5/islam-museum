@@ -14,6 +14,7 @@ wings: [people]
 born: { edtf: "723~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Governor of Khurasan)" }
 died: { edtf: "725~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Governor of Khurasan)" }
 relations:
+  - { type: participated_in, target: event/muslim-ibn-said-farghana, note: "the event record's sides field names this commander (event/muslim-ibn-said-farghana)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: traveled_to, target: place/farghana, sources: [source/wikidata], confidence: low, note: "ar: 'مسلم بن سعيد؛ استعمله عمر بن هبيرة على خراسان فصالح أفشين على ستة آلاف رأس ودفع إليه قلعته فلما سمع بولاي" }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1 }

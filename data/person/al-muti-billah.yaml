@@ -27,6 +27,9 @@ status:
 born: { edtf: "914", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
 died: { edtf: "974", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
 relations:
+  - { type: participated_in, target: event/sack-of-aleppo-962, note: "the event record's sides field lists this participant (event/sack-of-aleppo-962)", sources: [source/kamil-ibn-al-athir] }
+  - { type: participated_in, target: event/new-bridge-fitna-349, note: "the event record's sides field lists this participant (event/new-bridge-fitna-349)", sources: [source/muntazam-ibn-al-jawzi] }
+  - { type: participated_in, target: event/mustakfi-blinding-334, note: "the event record's sides field names this commander (event/mustakfi-blinding-334)", sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/tajarib-al-umam-surush-v6] }
   - { type: participated_in, target: event/capture-of-ramla-970, note: "the event record's sides field lists this participant (event/capture-of-ramla-970)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/byzantine-capture-of-antioch-358, note: "the event record's sides field lists this participant (event/byzantine-capture-of-antioch-358)", sources: [source/kamil-ibn-al-athir, source/shadharat-dhahab] }
   - { type: participated_in, target: event/battle-of-baghdad-946, note: "the event record's sides field lists this participant (event/battle-of-baghdad-946)", sources: [source/tajarib-al-umam-surush-v6, source/muntazam-ibn-al-jawzi] }

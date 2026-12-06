@@ -15,5 +15,7 @@ wings: []
 periods: [period/prophetic-era]
 regions: [arabia]
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 260-265", generated_by: "Claude Code", model: "claude-fable-5-1", run: "ibn-hisham-batch-13" }
+relations:
+  - { type: participated_in, target: event/raid-of-zayd-on-judham, note: "the event record's sides field lists this participant (event/raid-of-zayd-on-judham)", sources: [source/ibn-hisham-saqqa] }
 sources: [source/ibn-hisham-saqqa]
 status: { review: draft, completeness: 1, generated_by: "Claude Fable 5.1; mined from Ibn Hisham juz' 4 pp. 260-265" }

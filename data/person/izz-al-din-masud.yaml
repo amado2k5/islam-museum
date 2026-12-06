@@ -12,6 +12,9 @@ regions: [levant-iraq]
 roles: [ruler]
 died: { edtf: "1193~", hijri: "0589", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة تسع وثمانين وخمسمائة؛ قال ابن الأثير بقي عشرة أيام لا يتكلم إلا بالشهادتين وبالثلاثة، وكان كثير الخير والإحسان يزور الصالحين ويقربهم ويشفعهم، ودفن بمدرسته التي أنشأها بالموصل تجاه دار السلطنة وتمكن بعده ولده نور الدين {cite:shadharat-dhahab p. 777-778}؛ التحويل مشتق.", sources: [source/shadharat-dhahab] }
 relations:
+  - { type: participated_in, target: event/salah-al-din-mosul-581, note: "the event record's sides field names this commander (event/salah-al-din-mosul-581)", sources: [source/shadharat-dhahab] }
+  - { type: participated_in, target: event/salah-al-din-damascus-570, note: "the event record's sides field names this commander (event/salah-al-din-damascus-570)", sources: [source/shadharat-dhahab] }
+  - { type: participated_in, target: event/salah-al-din-aleppo-578, note: "the event record's sides field names this commander (event/salah-al-din-aleppo-578)", sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/mosul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 provenance:
   layer: own-research

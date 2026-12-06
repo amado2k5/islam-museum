@@ -67,6 +67,11 @@ status:
 born: { edtf: "1158", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284750 (P569, a statement with a reference), item revision 2553916148.", sources: [source/wikidata] }
 died: { edtf: "1225", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284750 (P570, a statement with a reference), item revision 2553916148.", sources: [source/wikidata] }
 relations:
+- { type: participated_in, target: event/sanjar-khuzistan-revolt-606, note: "the event record's sides field lists this participant (event/sanjar-khuzistan-revolt-606)", sources: [source/kamil-ibn-al-athir] }
+- { type: participated_in, target: event/saladin-mayyafariqin-581, note: "the event record's sides field lists this participant (event/saladin-mayyafariqin-581)", sources: [source/kamil-ibn-al-athir] }
+- { type: participated_in, target: event/saladin-jerusalem-583, note: "the event record's sides field lists this participant (event/saladin-jerusalem-583)", sources: [source/tarikh-khulafa-minhaj-1434, source/assabile-omar-abdelkafy, source/britannica-saladin, source/encyclopaedia-of-islam-2] }
+- { type: participated_in, target: event/rukn-malatya-597, note: "the event record's sides field lists this participant (event/rukn-malatya-597)", sources: [source/kamil-ibn-al-athir] }
+- { type: participated_in, target: event/raynald-treachery-582, note: "the event record's sides field lists this participant (event/raynald-treachery-582)", sources: [source/kamil-ibn-al-athir] }
 - { type: participated_in, target: event/mongol-sweep-jibal-617, note: "the event record's sides field lists this participant (event/mongol-sweep-jibal-617)", sources: [source/kamil-ibn-al-athir] }
 - { type: participated_in, target: event/conquest-shaqif-578, note: "the event record's sides field lists this participant (event/conquest-shaqif-578)", sources: [source/kamil-ibn-al-athir] }
 - { type: participated_in, target: event/caliph-army-tughril-586, note: "the event record's sides field names this commander (event/caliph-army-tughril-586)", sources: [source/kamil-ibn-al-athir] }

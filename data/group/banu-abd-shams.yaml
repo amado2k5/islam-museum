@@ -15,6 +15,7 @@ wings: []
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: participated_in, target: event/recovery-of-abd-al-muttalib-rights, note: "the event record's sides field lists this participant (event/recovery-of-abd-al-muttalib-rights)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
   - { type: member_of, target: group/quraysh, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 3, 10", generated_by: "Claude Sonnet 5.5", run: "ibn-hisham-batch-5c-vi" }
 sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq]

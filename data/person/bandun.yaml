@@ -13,6 +13,7 @@ periods: [period/umayyad]
 wings: [people]
 died: { edtf: "712~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh)" }
 relations:
+  - { type: participated_in, target: event/salm-ibn-ziyad-khurasan, note: "the event record's sides field lists this participant (event/salm-ibn-ziyad-khurasan)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/sughd, confidence: low, note: "Associated with السغد per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
 sources: [source/futuh-buldan-maarif-1407]
 status: { review: draft, completeness: 1 }

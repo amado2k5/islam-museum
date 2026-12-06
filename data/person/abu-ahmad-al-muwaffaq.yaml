@@ -18,4 +18,5 @@ status: { review: published, completeness: 2, generated_by: "body pages read; Cl
 born: { edtf: "843", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh)" }
 died: { edtf: "891", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh)" }
 relations:
+  - { type: participated_in, target: event/muwaffaq-rescue-267, note: "the event record's sides field names this commander (event/muwaffaq-rescue-267)", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: lived_in, target: place/damascus, note: "From text: of Damascus", sources: [source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi, source/tarikh-yaqubi-houtsma-1883], confidence: low }

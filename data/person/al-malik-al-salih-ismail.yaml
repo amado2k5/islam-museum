@@ -31,4 +31,5 @@ external_ids: { wikidata: "Q285519", nomisma: "al-salih_'imad_al-din_isma'il" }
 sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/shadharat-dhahab, source/nomisma]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/saladin-aleppo-570, note: "the event record's sides field names this commander (event/saladin-aleppo-570)", sources: [source/kamil-ibn-al-athir] }
   - { type: ruler_of, target: place/aleppo, note: "From text: صاحب حلب", sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/shadharat-dhahab], confidence: low }

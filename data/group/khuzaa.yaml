@@ -20,6 +20,7 @@ story_roles:
   - { role: ally, toward: person/muhammad, start: { edtf: "0628" }, end: { edtf: "0632" }, status: tradition, note: "دخلت خزاعة في عقد رسول الله وعهده في صلح الحديبية؛ وحلفها القديم إلى بيته عبر أم عبد مناف وأم قصي فاطمة بنت سعد الخزاعية.", sources: [source/ibn-hisham-saqqa] }
   - { role: victim, toward: group/banu-bakr, status: tradition, note: "بيّتها نوفل بن معاوية في بني الديل على الوتير فأصابوا منها منبهًا وطاردوها إلى الحرم.", sources: [source/ibn-hisham-saqqa] }
 relations:
+  - { type: participated_in, target: event/qusayy-takes-mecca, note: "the event record's sides field lists this participant (event/qusayy-takes-mecca)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/qalb-jazirat-al-arab, source/ikhbar-al-kiram] }
   - { type: participated_in, target: event/expulsion-of-jurhum, note: "the event record's sides field lists this participant (event/expulsion-of-jurhum)", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/qalb-jazirat-al-arab] }
   - { type: allied_with, target: person/muhammad, start: { edtf: "0628" }, note: "دخلت في عقده وعهده عند صلح الحديبية.", sources: [source/ibn-hisham-saqqa] }
   - { type: fought, target: group/banu-bakr, sources: [source/ibn-hisham-saqqa] }

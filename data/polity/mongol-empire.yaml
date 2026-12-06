@@ -28,6 +28,7 @@ start:
   status: debated
   note: قيام جنكزخان واجتماع المغل عليه؛ سنة تقريبية.
 relations:
+- { type: participated_in, target: event/sack-of-erbil-1236, note: "the event record's sides field lists this participant (event/sack-of-erbil-1236)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/mongol-invasion-of-khwarazm, note: "the event record's sides field lists this participant (event/mongol-invasion-of-khwarazm)", sources: [source/tarikh-ibn-khaldun-ibar, source/wikidata] }
 - { type: participated_in, target: event/battle-of-shirkabut-1231, note: "the event record's sides field lists this participant (event/battle-of-shirkabut-1231)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - { type: participated_in, target: event/battle-of-gorgan-1223, note: "the event record's sides field lists this participant (event/battle-of-gorgan-1223)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

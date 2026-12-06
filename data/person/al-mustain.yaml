@@ -20,6 +20,7 @@ status: { review: draft, completeness: 2, generated_by: "body pages read; Claude
 born: { edtf: "836", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa (al-Suyuti) Agrees with Wikidata Q284157 (P569, a statement without a reference), item revision 2533525968, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "866", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa (al-Suyuti) Confirmed on 13 November 2026 against Wikidata Q284157 (P570, a statement with a reference), item revision 2533525968.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/qumm-revolt, note: "the event record's sides field lists this participant (event/qumm-revolt)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/kharijite-rebellion-866, note: "the event record's sides field lists this participant (event/kharijite-rebellion-866)", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-lalakaon-863, note: "the event record's sides field lists this participant (event/battle-of-lalakaon-863)", sources: [source/tarikh-al-tabari] }
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }

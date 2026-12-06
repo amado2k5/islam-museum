@@ -22,6 +22,7 @@ provenance:
   model: "unknown"
 died: { edtf: "877", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Bugha al-Kabir); al-Tabari" }
 relations:
+  - { type: participated_in, target: event/mutazz-daylam-campaign, note: "the event record's sides field names this commander (event/mutazz-daylam-campaign)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: lived_in, target: place/samarra, sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab] }
   - { type: traveled_to, target: place/qumm, sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab] }
 sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/wikidata-musa-ibn-bugha, source/shadharat-dhahab]

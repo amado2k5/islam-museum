@@ -45,6 +45,9 @@ kids:
 born: { edtf: "786", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari (Abbasid Caliph Confirmed on 13 November 2026 against Wikidata Q61056 (P569, a statement with a reference), item revision 2565548468.", sources: [source/wikidata] }
 died: { edtf: "833", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari (Abbasid Caliph Confirmed on 13 November 2026 against Wikidata Q61056 (P570, a statement with a reference), item revision 2565548468.", sources: [source/wikidata] }
 relations:
+  - { type: participated_in, target: event/rebellion-of-thomas-the-slav-820, note: "the event record's sides field lists this participant (event/rebellion-of-thomas-the-slav-820)", sources: [source/tarikh-al-tabari] }
+  - { type: participated_in, target: event/rabbad-revolt-202, note: "the event record's sides field lists this participant (event/rabbad-revolt-202)", sources: [source/nafh-tib-maqqari] }
+  - { type: participated_in, target: event/rabad-revolt-202, note: "the event record's sides field lists this participant (event/rabad-revolt-202)", sources: [source/nafh-tib-maqqari] }
   - { type: participated_in, target: event/conquest-of-iqritish, note: "the event record's sides field names this commander (event/conquest-of-iqritish)", sources: [source/nafh-tib-maqqari, source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/battle-of-hashtadsar-829, note: "the event record's sides field lists this participant (event/battle-of-hashtadsar-829)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: participated_in, target: event/battle-of-charsianon-831, note: "the event record's sides field names this commander (event/battle-of-charsianon-831)", sources: [source/tarikh-islam-hasan-ibrahim] }

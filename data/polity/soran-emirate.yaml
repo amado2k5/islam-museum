@@ -12,6 +12,8 @@ summary:
   id: "Emirat Kurdi (1530-an–1835)."
 wings: []
 relations:
+  - { type: participated_in, target: event/ottoman-soran-war, note: "the event record's sides field lists this participant (event/ottoman-soran-war)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/ottoman-soran-war-1833, note: "the event record's sides field lists this participant (event/ottoman-soran-war-1833)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-midyat-1835, note: "the event record's sides field lists this participant (event/battle-of-midyat-1835)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-lezan, note: "the event record's sides field lists this participant (event/battle-of-lezan)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
