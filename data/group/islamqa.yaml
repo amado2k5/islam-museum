@@ -27,6 +27,15 @@ made: { by_muslims: true, basis: documented }
 wings: [today]
 regions: [arabia, arab-world, global]
 sources: [source/islamqa, source/islamqa-181665, source/wikipedia-muhammad-salih-al-munajjid-ar]
+relations:
+  - { type: publishes, target: work/fatwa-islamqa-advising-sister-on-hijab, note: "publisher field of the work record", sources: [source/islamqa] }
+  - { type: publishes, target: work/fatwa-islamqa-asking-artificial-intelligence-for-fatwas, note: "publisher field of the work record", sources: [source/islamqa] }
+  - { type: publishes, target: work/fatwa-islamqa-book-of-most-cautious-opinions, note: "publisher field of the work record", sources: [source/islamqa] }
+  - { type: publishes, target: work/fatwa-islamqa-eating-bread-without-condiment, note: "publisher field of the work record", sources: [source/islamqa] }
+  - { type: publishes, target: work/fatwa-islamqa-nail-gel-for-compulsive-skin-picking, note: "publisher field of the work record", sources: [source/islamqa] }
+  - { type: publishes, target: work/fatwa-islamqa-salawat-on-friday, note: "publisher field of the work record", sources: [source/islamqa] }
+  - { type: publishes, target: work/fatwa-islamqa-the-practices-of-natural-disposition-five-or-ten, note: "publisher field of the work record", sources: [source/islamqa] }
+
 provenance:
   layer: own-research
   source: "arab_muslim_nlp_dossier.md profile c4 (IslamQA profile)"
