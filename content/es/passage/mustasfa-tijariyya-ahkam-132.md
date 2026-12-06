@@ -1,0 +1,9 @@
+---
+id: passage/mustasfa-tijariyya-ahkam-132
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-06, source: content/en/passage/mustasfa-tijariyya-ahkam-132.md}
+---
+## Introducción a la sección
+Este clip está grabado en el museo desde [[work/al-mustasfa|Al-Mustafa de 'Ilm al-Usul]], y su referencia figura en sus registros 132. {cite:mustasfa-tijariyya-1356-v1 132} El registro del museo lo clasifica como un fragmento de un libro. {cite:mustasfa-tijariyya-1356-v1 132} Su texto en el registro del museo es un breve extracto legible por máquina desde la página 132 de una copia ilustrada del libro, que no ha sido corregido. {cite:mustasfa-tijariyya-1356-v1 132}
