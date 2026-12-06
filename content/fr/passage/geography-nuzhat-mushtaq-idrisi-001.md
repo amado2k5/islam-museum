@@ -1,0 +1,9 @@
+---
+id: passage/geography-nuzhat-mushtaq-idrisi-001
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/geography-nuzhat-mushtaq-idrisi-001.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/nuzhat-al-mushtaq|L'Éveil du Désir dans Breaking Horizons]], et sa référence figure dans ses archives 34. {cite:nuzhat-al-mushtaq-2002 34} Le registre du musée le classe comme un fragment d'un livre. {cite:nuzhat-al-mushtaq-2002 34}
