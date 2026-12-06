@@ -796,6 +796,8 @@ def ingest(boxes=None, repo=".", push=False):
     ln = write_leads(repo)
     print("leads written to %s: %d for existing records, %d for new ones, %d facts (%d facts dropped: already stated or against a rule)"
           % (LEADS, ln["leads_existing"], ln["leads_new"], ln["facts_in_leads"], ln["facts_dropped_duplicate_or_rule"]))
+    if ln["links_refused_by_anchor"]:
+        print("  %d leads were linked to a record whose names or death year do not fit the entry: written as new entries" % ln["links_refused_by_anchor"])
     return n
 
 
@@ -805,7 +807,7 @@ LEADS = os.environ.get("MINE_LEADS", os.path.join(PG, "vast", "leads"))
 
 def lead_key(lead):
     e = lead.get("entity")
-    return "%s|%s|%s" % (lead.get("book", ""), lead.get("window", ""), e if isinstance(e, str) else (e or {}).get("proposed_id") or (e or {}).get("label_ar", ""))
+    return "%s|%s|%s" % (lead.get("book", ""), lead.get("window", ""), e if isinstance(e, str) else (e or {}).get("entry_id") or (e or {}).get("proposed_id") or (e or {}).get("label_ar", ""))
 
 
 def leads_of_result(r):
@@ -824,8 +826,65 @@ def leads_of_result(r):
             continue
         new = bool(e.get("new"))
         entity = {"proposed_id": e["record"], "class": e.get("class", ""), "label_ar": e.get("label_ar", ""), "drafted": True} if new else e["record"]
-        out.append({"book": r.get("book", ""), "window": r.get("window"), "entity": entity, "status": "new" if new else "existing_thin", "facts": facts, "backfilled": True})
+        out.append({"book": r.get("book", ""), "window": r.get("window"), "entity": entity, "status": "new" if new else "existing_thin", "facts": facts, "backfilled": True,
+                    "anchor": {"headword": e.get("name") or e.get("label_ar", ""), "heading": "", "died_ah": e.get("died_ah"), "page": facts[0].get("page"), "loc": facts[0].get("loc", "")}})
     return out
+
+
+LEAD_STOP = {"بن", "ابن", "ابو", "ابي", "ام", "بنت", "ال", "عبد"}
+
+
+def lead_index():
+    """id -> (name words of the label and aliases, death year AH) from the museum index the miner links against."""
+    path = os.path.join(MINE, "museum-index.tsv.gz")
+    out = {}
+    if os.path.exists(path):
+        M = mj()
+        with gzip.open(path, "rt", encoding="utf8") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                out[row["id"]] = (set(M.norm(row.get("label_ar", "") + " " + row.get("aliases", "")).split()) - LEAD_STOP, row.get("died_ah") or "")
+    return out
+
+
+def anchor_lead(lead, index):
+    """The entry anchor (orchestrator, 6 Dec 2026): a lead says which ENTRY of the book it comes from, and is never joined to another entry by label.
+    Every line gets `anchor` (headword, page, loc, death year) and `entry` (<book>:w<window>:p<page>). A lead linked to an EXISTING record stays on it
+    only when the entry's headword shares a name word with the record's label or aliases, and the death years are within 2 when both are known;
+    otherwise it is written as a new entry (`was_linked_to` keeps the refused id). A NEW lead is keyed by its entry (`entity.entry_id`), not by the
+    proposed id: two boxes can propose the same id for two different men."""
+    M = mj()
+    lead = dict(lead)
+    a = dict(lead.get("anchor") or {})
+    f0 = (lead.get("facts") or [{}])[0]
+    e = lead.get("entity")
+    a.setdefault("headword", "" if isinstance(e, str) else (e or {}).get("label_ar", ""))
+    a.setdefault("page", f0.get("page"))
+    a.setdefault("loc", f0.get("loc", ""))
+    a.setdefault("died_ah", None)
+    lead["anchor"] = a
+    lead["entry"] = "%s:w%s:p%s" % (lead.get("book", ""), lead.get("window", ""), a.get("page", ""))
+    if isinstance(e, str):
+        words, died = index.get(e, (set(), ""))
+        head = set(M.norm(a["headword"] + " " + a.get("heading", "")).split()) - LEAD_STOP
+        years_ok = True
+        try:
+            if a.get("died_ah") not in (None, "") and died not in (None, ""):
+                years_ok = abs(int(a["died_ah"]) - int(died)) <= 2
+        except (TypeError, ValueError):
+            pass
+        if e not in index:
+            lead["link_unverified"] = "record not in the museum index"
+        elif not a["headword"]:
+            lead["link_unverified"] = "no headword stored for this window"       # results mined on 6 Dec 2026 before the anchor: the name was not kept
+        elif not (head & words) or not years_ok:
+            cls = e.split("/", 1)[0]
+            lead["entity"] = {"proposed_id": "", "class": cls, "label_ar": a["headword"], "drafted": False, "was_linked_to": e,
+                              "why": "death_year_differs" if (head & words) else "headword_not_in_record_names"}
+            lead["status"] = "new"
+            e = lead["entity"]
+    if isinstance(e, dict):
+        lead["entity"] = dict(e, entry_id="%s@%s" % (e.get("proposed_id") or e.get("label_ar", ""), lead["entry"]))
+    return lead
 
 
 def record_says(repo, rid, cache):
@@ -892,6 +951,7 @@ def write_leads(repo=".", results=None):
             except ValueError:
                 continue
     n, cache, files = collections.Counter(), {}, {}
+    index = lead_index()
     for r in lead_results() if results is None else results:
         rid = "%s|%s|%s" % (r.get("id", ""), r.get("model", ""), "leads" if isinstance(r.get("leads"), list) else "stored")
         if rid in seen or not r.get("book"):
@@ -899,6 +959,9 @@ def write_leads(repo=".", results=None):
         seen.add(rid)
         for lead in leads_of_result(r):
             n["facts_dropped_duplicate_or_rule"] += len(lead.get("facts") or [])
+            was = lead.get("status")
+            lead = anchor_lead(lead, index)
+            n["links_refused_by_anchor"] += 1 if was != lead["status"] else 0
             lead = filter_lead(lead, repo, cache)
             n["facts_dropped_duplicate_or_rule"] -= len(lead["facts"])
             if not lead["facts"] or lead_key(lead) in keys:
