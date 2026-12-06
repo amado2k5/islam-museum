@@ -26,6 +26,9 @@ periods:
 - period/abbasid-early
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/ghish, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الغش» — ص 8031", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/nifaq, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «النفاق» — ص 8031", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «خيانة»، ص 8031-8036 من المسح

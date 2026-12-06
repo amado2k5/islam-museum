@@ -52,6 +52,7 @@ relations:
   - { type: child_of, target: person/abu-al-ala-ibn-zuhr, sources: [source/wikipedia-ibn-zuhr-en, source/wikipedia-ibn-zuhr-ar] }
   - { type: born_in, target: place/seville, sources: [source/wikipedia-ibn-zuhr-en] }
   - { type: died_in, target: place/seville, sources: [source/wikipedia-ibn-zuhr-en, source/wikipedia-ibn-zuhr-ar] }
+  - { type: authored, target: work/ibn-zuhr-taysir, note: "author of the work Al-Taysir: therapeutics and regimen; the work record's authors field names this record", sources: [source/abdel-halim-ibn-zuhr-surgery-2005, source/tdv-ibn-zuhr-kaya] }
 faith:
   - value: unknown
     basis: unknown

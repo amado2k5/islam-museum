@@ -32,6 +32,7 @@ faith:
 external_ids: { wikidata: "Q67609811" }
 relations:
   - { type: born_in, target: place/misr, sources: [source/wikidata-yasmin-mogahed], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q79)" }
+  - { type: authored, target: work/reclaim-your-heart, note: "author of the work Reclaim Your Heart: Personal Insights on Breaking Free from Life's Shackles; the work record's authors field names this record", sources: [source/openlibrary-reclaim-your-heart-2012, source/libris-reclaim-your-heart, source/archive-org-reclaim-your-heart-2012] }
 sources: [source/wikipedia-yasmin-mogahed-en, source/wikipedia-yasmin-mogahed-ar, source/wikidata-yasmin-mogahed, source/youtube-yasminmogahedonline]
 provenance:
   layer: own-research

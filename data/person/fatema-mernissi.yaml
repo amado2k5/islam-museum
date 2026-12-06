@@ -37,6 +37,8 @@ died:
 relations:
   - { type: died_in, target: place/rabat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-fatema-mernissi] }
   - { type: born_in, target: place/fes, sources: [source/wikipedia-fatema-mernissi-en, source/wikidata-fatema-mernissi] }
+  - { type: authored, target: work/la-peur-modernite-mernissi, note: "author of the work La peur-modernité: conflit Islam démocratie (Islam and Democracy: Fear of the Modern World); the work record's authors field names this record", sources: [source/openlibrary-peur-modernite-1992, source/mernissi-literary-agency-books, source/archive-org-islam-and-democracy-mernissi-1992, source/archive-org-islam-and-democracy-mernissi-2002] }
+  - { type: authored, target: work/le-harem-politique, note: "author of the work Le harem politique: le Prophète et les femmes (The Veil and the Male Elite); the work record's authors field names this record", sources: [source/openlibrary-le-harem-politique-1987, source/wikipedia-fatema-mernissi-en, source/archive-org-le-harem-politique-1987, source/archive-org-veil-and-the-male-elite-1991] }
 faith:
   - value: unknown
     basis: unknown

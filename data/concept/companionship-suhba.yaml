@@ -21,6 +21,9 @@ wings: [ideas]
 themes: [sects-and-schools, scripture-and-its-sciences]
 periods: [period/prophetic-era]
 regions: [global]
+relations:
+  - { type: related_to, target: concept/rifqa-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الرفقة» — ص 10284", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/friendship, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الصداقة» — ص 10285", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   enriched_by: "Claude Code (OCR-harvest worker E), claude-opus-5-5, run ocr-harvest-2026-11-04: added the section on definitions and uprightness as set out in the introduction to Fada'il al-Sahaba, source/fadail-sahaba-ahmad-wasi-allah-1999 pp. 11–19"
   layer: own-research

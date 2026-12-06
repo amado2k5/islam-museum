@@ -37,6 +37,7 @@ relations:
   - { type: participated_in, target: event/ibn-khaldun-court-tunis-1352, role: "الموظف في البلاط", sources: [source/britannica-ibn-khaldun] }
   - { type: participated_in, target: event/ibn-khaldun-embassy-seville-1365, role: "المبعوث إلى إشبيلية", sources: [source/britannica-ibn-khaldun] }
   - {type: lived_in, target: place/hebron, confidence: low, note: Associated with الخليل per the record's own summary text; relation type pending review., sources: [source/muqaddima-ibn-khaldun]}
+  - { type: authored, target: work/kitab-al-ibar, note: "author of the work Kitab al-Ibar wa-Diwan al-Mubtada' wa'l-Khabar; the work record's authors field names this record", sources: [source/tarikh-ibn-khaldun-ibar] }
 provenance:
   layer: own-research
   source: "مقدمة ابن خلدون — طبعة 20250305_20250305_1943"

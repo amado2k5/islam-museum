@@ -28,6 +28,7 @@ relations:
   - {type: lived_in, target: place/cairo, confidence: high, note: 'al-Zirikli, vol. 3 p. 290: lived in Cairo for a long time', sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibnul-imad, source/wikidata]}
   - { type: buried_in, target: place/jannat-al-mualla, sources: [source/tdv-ibnul-imad] }
   - {type: born_in, target: place/al-salihiyah, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - { type: authored, target: work/shadharat-al-dhahab, note: "author of the work Shadharat al-Dhahab fi Akhbar man Dhahab; the work record's authors field names this record", sources: [source/shadharat-dhahab] }
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibnul-imad]
 external_ids:
   wikidata: Q6534150

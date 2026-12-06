@@ -55,3 +55,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2]
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2, source/britannica-abu-al-wafa, source/tdv-ebul-vefa-buzcani, source/abu-wafa-carra-almageste-1892, source/abu-wafa-youschkevitch-dsb, source/abu-wafa-mactutor, source/khujandi-mactutor, source/abu-wafa-woepcke-constructions-1855, source/raynaud-abu-wafa-latinus-2012, source/iranica-abu-wafa-works], confidence: low }
+  - { type: authored, target: work/hisab-kuttab-abu-wafa, note: "author of the work Arithmetic needed by scribes and officials; the work record's authors field names this record", sources: [source/abu-wafa-youschkevitch-dsb, source/abu-wafa-mactutor, source/tdv-ebul-vefa-buzcani, source/iranica-abu-wafa-works] }

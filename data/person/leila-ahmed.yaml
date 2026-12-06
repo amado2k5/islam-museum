@@ -27,6 +27,9 @@ faith:
     basis: unknown
     note: "public figure within the Muslim world; no sourced renunciation. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-leila-ahmed]
+relations:
+  - { type: authored, target: work/a-quiet-revolution-leila-ahmed, note: "author of the work A Quiet Revolution: The Veil's Resurgence, from the Middle East to America; the work record's authors field names this record", sources: [source/openlibrary-a-quiet-revolution-2011, source/louisville-grawemeyer-leila-ahmed-2013, source/wikipedia-leila-ahmed-en, source/archive-org-a-quiet-revolution-2011] }
+  - { type: authored, target: work/women-and-gender-in-islam, note: "author of the work Women and Gender in Islam: Historical Roots of a Modern Debate; the work record's authors field names this record", sources: [source/openlibrary-women-and-gender-in-islam-1992, source/wikipedia-leila-ahmed-en, source/archive-org-women-and-gender-in-islam-1992] }
 sources: [source/wikipedia-leila-ahmed]
 provenance:
   layer: own-research

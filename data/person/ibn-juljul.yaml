@@ -52,6 +52,7 @@ regions: [andalus-europe]
 periods: [period/buyid-seljuk-fatimid-era]
 relations:
   - { type: lived_in, target: place/cordoba, sources: [source/encyclopaedia-of-islam-2] }
+  - { type: authored, target: work/tabaqat-al-atibba-ibn-juljul, note: "author of the work Classes of Physicians and Wise Men; the work record's authors field names this record", sources: [source/encyclopaedia-of-islam-2, source/tabaqat-ibn-juljul-sayyid-1955] }
 inventions:
   - invention: invention/ibn-juljul-maqala
     role: inventor

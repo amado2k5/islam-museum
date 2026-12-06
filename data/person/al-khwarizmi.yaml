@@ -38,6 +38,8 @@ relations:
   - { type: participated_in, target: event/surat-al-ard-composed-833, role: "المؤلف", sources: [source/britannica-al-khwarizmi] }
   - { type: patronized_by, target: person/abd-allah-al-mamun, sources: [source/khwarizmi-jabr-cairo-1939] }
   - {type: authored, target: work/surat-al-ard-khwarizmi, sources: [source/khwarizmi-jabr-cairo-1939], note: 'Stated in the summary of work/surat-al-ard-khwarizmi: "Al-Khwarizmi''s book on the coordinates of countries"'}
+  - { type: authored, target: work/kitab-al-hisab-al-khwarizmi, note: "author of the work al-Khwarizmi's Book of Arithmetic (Algorismus); the work record's authors field names this record", sources: [source/khwarizmi-jabr-cairo-1939] }
+  - { type: authored, target: work/zij-al-sindhind-khwarizmi, note: "author of the work al-Khwarizmi's astronomical tables (Zij al-Sindhind); the work record's authors field names this record", sources: [source/khwarizmi-jabr-cairo-1939, source/tdv-harizmi, source/khwarizmi-mactutor] }
 story_roles:
   - { role: scientist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:

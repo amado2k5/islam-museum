@@ -26,6 +26,7 @@ regions: [maghreb, andalus-europe]
 periods: [period/abbasid-fragmentation]
 relations:
   - { type: lived_in, target: place/marrakesh, sources: [source/arrabita-ibn-munim-naqr] }
+  - { type: authored, target: work/fiqh-hisab-ibn-munim, note: "author of the work Fiqh al-hisab; the work record's authors field names this record", sources: [source/djebbar-ibn-munim-combinatoire, source/arrabita-ibn-munim-naqr, source/arrabita-fiqh-hisab] }
 inventions:
   - invention: invention/combinatorics-ibn-munim
     role: improver

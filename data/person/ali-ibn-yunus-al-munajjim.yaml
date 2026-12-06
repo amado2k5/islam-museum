@@ -48,3 +48,4 @@ occupations:
     sources: [source/wafayat-ayan]
 relations:
   - { type: lived_in, target: place/misr, note: "Place association from the person's nisba/name ⁦(المصري)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan, source/ibn-yunus-king-bea, source/tdv-ibn-yunus-dizer, source/ibn-yunus-mactutor], confidence: low }
+  - { type: authored, target: work/cairo-solar-time-corpus, note: "author of the work Cairo solar-time corpus associated with Ibn Yunus; the work record's authors field names this record", sources: [source/ibn-yunus-king-bea, source/tdv-ibn-yunus-dizer, source/ibn-yunus-mactutor] }

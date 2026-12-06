@@ -23,6 +23,7 @@ died: { edtf: "687~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: traveled_to, target: place/damascus, sources: [source/muruj-al-dhahab] }
   - {confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/umayyad-birth-to-fall-2006], target: place/yemen, type: lived_in}
+  - { type: authored, target: work/akhbar-ubayd-ibn-shariya, note: "author of the work The Akhbar of Ubayd ibn Shariya; the work record's authors field names this record", sources: [source/muruj-al-dhahab] }
 sources: [source/muruj-al-dhahab, source/umayyad-birth-to-fall-2006]
 status:
   review: published

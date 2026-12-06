@@ -29,3 +29,4 @@ occupations:
     sources: [source/wafayat-ayan, source/nihayat-al-arab-nuwayri-vol3-scan]
 relations:
   - { type: lived_in, target: place/nishapur, note: "Place association from the person's nisba/name ⁦(النيسابوري)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan, source/nihayat-al-arab-nuwayri-vol3-scan], confidence: low }
+  - { type: authored, target: work/majma-al-amthal, note: "author of the work Majma' al-Amthal; the work record's authors field names this record", sources: [source/dia-meydani] }

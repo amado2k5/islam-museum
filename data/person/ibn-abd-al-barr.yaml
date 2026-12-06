@@ -72,6 +72,7 @@ relations:
   - { type: participated_in, target: event/ibn-abd-al-barr-leaves-cordoba-403, sources: [source/tarikh-islam-dhahabi] }
   - { type: participated_in, target: event/ibn-abd-al-barr-qadi-muzaffar-450, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/ibn-abd-al-barr-death-463, sources: [source/wafayat-ayan, source/tarikh-islam-dhahabi] }
+  - { type: authored, target: work/al-istidhkar, note: "author of the work al-Istidhkar — Ibn Abd al-Barr; the work record's authors field names this record", sources: [source/istidhkar-qalaji-1993-v1] }
 provenance:
   layer: own-research
   source: "وفيات الأعيان وأنباء أبناء الزمان — ابن خلكان ⁦(حرف الياء)⁩؛ تاريخ الإسلام للذهبي سنوات ٤٦١–٤٧٠ ص ١٣٦–١٤٢؛ EI2 vol. 3 pp. 706-707"

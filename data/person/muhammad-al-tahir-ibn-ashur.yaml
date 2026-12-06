@@ -37,6 +37,7 @@ died:
   sources: [source/wikipedia-ibn-ashur-ar, source/wikipedia-ibn-ashur-fr, source/wikidata-ibn-ashur]
 relations:
   - { type: born_in, target: place/tunis, sources: [source/wikipedia-ibn-ashur-en, source/wikipedia-ibn-ashur-ar] }
+  - { type: authored, target: work/al-tahrir-wa-l-tanwir-ibn-ashur, note: "author of the work al-Tahrir wa-l-Tanwir — Ibn Ashur; the work record's authors field names this record", sources: [source/tahrir-wa-l-tanwir-ibn-ashur-dar-al-tunisia, source/wikipedia-tafsir-ibn-ashur-en] }
 faith:
   - value: unknown
     basis: unknown

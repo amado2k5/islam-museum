@@ -16,6 +16,8 @@ summary:
   tr: "Doğu'da ikamet eden Endülüs tarihçisi Ahmed ibn Muhammed el-Makkari el-Tanji (ö. 1041 Hicri/1632 Miladi), \"Nafh al-Tayyib min Ghusn al-Andalus al-Ratib\" adlı eserin yazarıdır; hasat rafındaki kopyasını taradı."
   id: "Sejarawan Andalusia yang tinggal di Timur, Ahmad ibn Muhammad al-Maqqari al-Tanji (wafat 1041 H/1632 M), penulis “Nafh al-Tayyib min Ghusn al-Andalus al-Ratib”; ia memindai salinannya di rak hasil panen."
 wings: [people]
+relations:
+  - { type: authored, target: work/nafh-al-tib, note: "author of the work Nafh al-Tib min Ghusn al-Andalus al-Ratib; the work record's authors field names this record", sources: [source/nafh-tib-maqqari] }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Flash High)" }
 provenance:
   layer: own-research

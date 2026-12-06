@@ -49,6 +49,9 @@ faith:
   note: Sources consulted document Howeidy as an Egyptian Islamist-leaning columnist; no source consulted names a personal school for him, and writing frame is not attestation, so the value is recorded
     unknown.
   sources: *id001
+relations:
+  - { type: authored, target: work/al-quran-wa-al-sultan, note: "author of the work al-Qur'an wa-l-Sultan (The Qur'an and the Sultan); the work record's authors field names this record", sources: [source/openlibrary-al-quran-wa-al-sultan-1981, source/archive-org-al-quran-wa-al-sultan-huwaydi] }
+  - { type: authored, target: work/muwatinun-la-dhimmiyyun, note: "author of the work Muwatinun la Dhimmiyyun (Citizens, Not Dhimmis); the work record's authors field names this record", sources: [source/openlibrary-muwatinun-la-dhimmiyyun-1985, source/archive-org-muwatinun-la-dhimmiyyun-1999] }
 sources:
 - source/wikipedia-fahmy-howeidy
 - source/muslim500-fahmy-howeidy

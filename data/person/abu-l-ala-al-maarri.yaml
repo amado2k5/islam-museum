@@ -26,3 +26,5 @@ relations:
   - { type: traveled_to, target: place/baghdad, note: "Entered Baghdad twice and returned to Ma'arra.", sources: [source/shadharat-dhahab], confidence: medium }
   - { type: born_in, target: place/maarrat-al-numan, note: "ولد ومات في معرة النعمان ⁦(الأعلام ج1 ص157)⁩.", sources: [source/al-aalam], confidence: high }
   - { type: died_in, target: place/maarrat-al-numan, note: "ولد ومات في معرة النعمان ⁦(الأعلام ج1 ص157)⁩؛ وفي وفيات الأعيان أنه توفي بالمعرة.", sources: [source/al-aalam, source/wafayat-ayan], confidence: high }
+  - { type: authored, target: work/luzum-ma-la-yalzam, note: "author of the work Luzum ma la Yalzam; the work record's authors field names this record", sources: [source/shadharat-dhahab] }
+  - { type: authored, target: work/risalat-al-ghufran, note: "author of the work Risalat al-Ghufran; the work record's authors field names this record", sources: [source/shadharat-dhahab] }

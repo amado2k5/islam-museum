@@ -28,3 +28,4 @@ sources: [source/kashf-zunun-furqan, source/wikidata, source/wafayat-ayan, sourc
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/kashf-zunun-furqan], confidence: low }
+  - { type: authored, target: work/lubab-al-ihya, note: "author of the work Lubab al-Ihya'; the work record's authors field names this record", sources: [source/kashf-zunun-furqan] }

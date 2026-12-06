@@ -28,7 +28,8 @@ died:
   precision: year
   status: historical
   sources: [source/wikipedia-syed-muhammad-naquib-al-attas]
-relations: []
+relations:
+  - { type: authored, target: work/islam-and-secularism-attas, note: "author of the work Islam and Secularism; the work record's authors field names this record", sources: [source/openlibrary-islam-and-secularism-1978, source/archive-islam-and-secularism-attas] }
 faith:
   - value: unknown
     basis: unknown

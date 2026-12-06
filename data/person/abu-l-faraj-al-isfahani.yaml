@@ -30,3 +30,4 @@ relations:
   - { type: lived_in, target: place/isfahan, note: "Place association from the person's nisba/name (isfahani); denotes association, not proven residence.", sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2], confidence: low }
   - { type: born_in, target: place/isfahan, note: "al-Zirikli, al-A'lam vol. 4 p. 278: born in Isfahan; Ibn Khallikan: Isfahani by origin, Baghdadi by upbringing.", sources: [source/al-aalam, source/wafayat-ayan], confidence: medium }
   - { type: died_in, target: place/baghdad, note: "al-Zirikli, al-A'lam vol. 4 p. 278: grew up and died in Baghdad; Ibn Khallikan vol. 3 p. 309.", sources: [source/al-aalam, source/wafayat-ayan], confidence: medium }
+  - { type: authored, target: work/al-aghani-abu-l-faraj, note: "author of the work Kitab al-Aghani; the work record's authors field names this record", sources: [source/kashf-zunun-furqan] }

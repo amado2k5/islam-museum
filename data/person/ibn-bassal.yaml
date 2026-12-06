@@ -29,6 +29,7 @@ died: { edtf: "1100~", calendar: gregorian, precision: year, derived: true, note
 relations:
   - { type: lived_in, target: place/tulaytula, sources: [source/tdv-ibn-bassal, source/ibn-bassal-filaha-profile] }
   - { type: lived_in, target: place/seville, sources: [source/tdv-ibn-bassal, source/ibn-bassal-filaha-profile] }
+  - { type: authored, target: work/al-qasd-wa-al-bayan, note: "author of the work Al-Qasd wa-l-bayan; the work record's authors field names this record", sources: [source/ibn-bassal-qasd-filaha, source/ibn-bassal-filaha-profile, source/tdv-ibn-bassal] }
 inventions:
   - invention: invention/ibn-bassal-soil-water-matching
     role: describer

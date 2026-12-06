@@ -38,6 +38,7 @@ wings: [people]
 regions: [andalus-europe]
 relations:
   - { type: lived_in, target: place/cordoba, sources: [source/tdv-zehravi] }
+  - { type: authored, target: work/al-tasrif-fi-al-tibb, note: "author of the work al-Tasrif li-man 'ajaza 'an al-ta'lif; the work record's authors field names this record", sources: [source/tdv-tasrif-zehravi, source/zahrawi-spink-lewis-1973, source/zahrawi-leclerc-chirurgie-1861] }
 inventions:
   - invention: invention/zahrawi-dental-scrapers
     role: describer

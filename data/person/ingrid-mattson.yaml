@@ -27,6 +27,7 @@ born:
 relations:
   - { type: born_in, target: place/kitchener, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ingrid-mattson] }
   - { type: lived_in, target: place/ontario, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ingrid-mattson] }
+  - { type: authored, target: work/the-story-of-the-quran-mattson, note: "author of the work The Story of the Qur'an: Its History and Place in Muslim Life; the work record's authors field names this record", sources: [source/openlibrary-story-of-the-quran-mattson, source/ixtheo-story-of-the-quran-mattson] }
 story_roles:
   - { role: convert, start: { edtf: "1987" }, status: historical, note: "Raised Catholic; converted to Islam in 1987 after reading the Qur'an, per the cited article.", sources: [source/wikipedia-ingrid-mattson-en] }
 faith:

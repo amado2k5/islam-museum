@@ -51,6 +51,7 @@ relations:
   - { type: participated_in, target: event/ibn-al-haytham-summoned-to-cairo, role: "العالم المستدعى", sources: [source/britannica-ibn-al-haytham] }
   - { type: participated_in, target: event/kitab-al-manazir-composed, role: "المؤلف", sources: [source/britannica-ibn-al-haytham] }
   - { type: authored, target: work/kitab-al-manazir, sources: [source/manazir-sabra-1983, source/britannica-ibn-al-haytham] }
+  - { type: authored, target: work/daw-al-qamar, note: "author of the work Ḍawʾ al-qamar (On the Light of the Moon); the work record's authors field names this record", sources: [source/ismi-daw-al-qamar] }
 sources: [source/manazir-sabra-1983, source/britannica-ibn-al-haytham, source/tdv-ibnul-heysem, source/katz-calculus-islam-india-1995, source/bressoud-calculus-before-newton-i, source/bressoud-calculus-before-newton-iii, source/hogendijk-alhazen-lemmas-1996, source/mathworld-alhazen-problem, source/commons-alhazen-problem-hb, source/smith-alhacen-visual-perception-2001, source/haytham-mactutor, source/weisstein-wilson-theorem, source/encyclopaedia-of-islam-2, source/biblissima, source/openiti-corpus]
 provenance:
   layer: own-research

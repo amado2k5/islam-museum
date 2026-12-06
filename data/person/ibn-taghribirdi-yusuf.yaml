@@ -27,6 +27,7 @@ relations:
   - { type: born_in, target: place/amasya, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: authored, target: work/nujum-al-zahira, note: "author of the work al-Nujum al-Zahira fi Muluk Misr wa'l-Qahira; the work record's authors field names this record", sources: [source/nujum-zahira] }
 external_ids: { wikidata: "Q481499", biblissima: "Q273", viaf: "34592187" }
 sources: [source/mawsuat-a3lam-ulama-adaba, source/daw-lami-jil-1992, source/biblissima, source/wikidata]
 status: { review: published, completeness: 1, generated_by: "Devin; Mawsuat A'lam vol 4 pp. 491, lib-mawsuat-a3lam" }

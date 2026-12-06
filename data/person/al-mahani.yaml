@@ -50,3 +50,5 @@ relations:
   - { type: born_in, target: place/mahan, note: "Wikidata Q1816961 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: lived_in, target: place/baghdad, note: "Wikidata Q1530 (P937); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: authored, target: work/mahani-risala-fi-nisba, note: "author of the work Al-Mahani's Treatise on Ratio; the work record's authors field names this record", sources: [source/tdv-mahani-fazlioglu, source/dold-samplonius-mahani-dsb, source/nayrizi-mactutor] }
+  - { type: authored, target: work/mahani-sphere-cylinder-commentary, note: "author of the work Al-Mahani's Sphere and Cylinder commentary; the work record's authors field names this record", sources: [source/mahani-mactutor, source/tdv-mahani-fazlioglu, source/dold-samplonius-mahani-dsb] }

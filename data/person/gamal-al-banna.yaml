@@ -28,7 +28,8 @@ died:
   precision: year
   status: historical
   sources: [source/wikipedia-gamal-al-banna]
-relations: []
+relations:
+  - { type: authored, target: work/nahw-fiqh-jadid, note: "author of the work Nahw Fiqh Jadid (Toward a New Fiqh); the work record's authors field names this record", sources: [source/openlibrary-nahw-fiqh-jadid-1996] }
 faith:
   - value: unknown
     basis: unknown

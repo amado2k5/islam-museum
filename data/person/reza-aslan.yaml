@@ -34,6 +34,7 @@ external_ids: { wikidata: "Q2298313", viaf: "85569678" }
 relations:
   - { type: born_in, target: place/tehran, sources: [source/wikidata-reza-aslan], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3616)" }
   - { type: lived_in, target: place/los-angeles, sources: [source/wikidata-reza-aslan], confidence: low, note: "Wikidata P551 residence (Wikidata Q65)" }
+  - { type: authored, target: work/no-god-but-god-aslan, note: "author of the work No god but God: The Origins, Evolution, and Future of Islam; the work record's authors field names this record", sources: [source/openlibrary-no-god-but-god-2005, source/wikipedia-no-god-but-god-en, source/archive-org-no-god-but-god-2005] }
 sources: [source/wikipedia-reza-aslan-en, source/wikipedia-reza-aslan-ar, source/wikidata-reza-aslan, source/csmonitor-aslan-2013, source/iranian-aslan-interview-2019, source/wikidata]
 provenance:
   layer: own-research

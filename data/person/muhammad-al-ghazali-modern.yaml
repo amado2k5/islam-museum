@@ -24,6 +24,10 @@ relations:
   - { type: born_in, target: place/nekla-el-enab, sources: [source/wikidata, source/tdv-muhammed-el-gazzali], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q12248881)" }
   - { type: died_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q5806)" }
   - { type: buried_in, target: place/al-baqi, sources: [source/tdv-muhammed-el-gazzali] }
+  - { type: authored, target: work/al-sunna-al-nabawiyya-bayna-ahl-al-fiqh-wa-ahl-al-hadith, note: "author of the work al-Sunna al-Nabawiyya bayna Ahl al-Fiqh wa-Ahl al-Hadith; the work record's authors field names this record", sources: [source/ipsajis-review-al-sunna-al-nabawiyya-ghazali, source/openlibrary-al-sunna-al-nabawiyya-ghazali-1989] }
+  - { type: authored, target: work/fiqh-al-sira-al-ghazali, note: "author of the work Fiqh al-Sira — Muhammad al-Ghazali; the work record's authors field names this record", sources: [source/fiqh-al-sira-al-ghazali] }
+  - { type: authored, target: work/nahwa-tafsir-mawdui-li-suwar-al-quran, note: "author of the work Nahwa Tafsir Mawdu'i li-Suwar al-Qur'an al-Karim (Towards a Thematic Commentary on the Suras of the Qur'an); the work record's authors field names this record", sources: [source/andalus-tamil-translations-nadwi-ghazali-2024, source/archive-org-nahwa-tafsir-mawdui-ghazali] }
+  - { type: authored, target: work/qadaya-al-mara-ghazali, note: "author of the work Qadaya al-Mar'a bayna al-Taqalid al-Rakida wa-l-Wafida (Women's Issues between Stagnant and Imported Traditions); the work record's authors field names this record", sources: [source/openlibrary-qadaya-al-mara-ghazali-1990] }
 sources: [source/islam-wal-manahij-nahdat-misr-2005, source/al-aalam, source/assabile-omar-abdelkafy, source/khutab-al-ghazali-dar-al-itisam-vol1, source/wikipedia-king-faisal-prize-en, source/viaf-cluster-110015800, source/tdv-muhammed-el-gazzali]
 honours:
   - { award: award/king-faisal-prize, category: service-to-islam, result: won, year: 1989, sources: [source/wikipedia-king-faisal-prize-en] }

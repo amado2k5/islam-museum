@@ -16,6 +16,8 @@ summary:
   tr: "Tarihçi ve dilbilimci Khair al-Din ibn Mahmud al-Zarkali al-Halabi (ö. 1396 Hicri / 1969 CE), 'Al-A'lam' sözlüğünün yazarı; 1927 baskısının ikinci bölümünü hasat rafında inceledi."
   id: "Sejarawan dan ahli bahasa Khair al-Din ibn Mahmoud al-Zarkali al-Halabi (wafat 1396 H / 1969 M), penulis kamus 'Al-A'lam'; ia meninjau bagian kedua edisi 1927 di rak panen."
 wings: [people]
+relations:
+  - { type: authored, target: work/alam-al-zirikli, note: "author of the work al-A'lam: Qamus Tarajim; the work record's authors field names this record", sources: [source/alam-zirikli-1927-v2] }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Flash High)" }
 provenance:
   layer: own-research

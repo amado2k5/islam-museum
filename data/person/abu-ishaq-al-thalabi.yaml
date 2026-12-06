@@ -24,6 +24,7 @@ sources: [source/shadharat-dhahab, source/al-aalam, source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/nishapur, note: "Place association from the person's nisba/name ⁦(النيسابوري)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: authored, target: work/qisas-anbiya-thaalabi, note: "author of the work Qisas al-Anbiya' (al-'Ara'is); the work record's authors field names this record", sources: [source/qisas-anbiya-thaalabi-edition, source/shadharat-dhahab] }
 external_ids: {wikidata: Q3015226}
 names:
   - {kind: alternate, value: أبو إسحاق الثعلبي}

@@ -26,6 +26,8 @@ periods:
 - period/prophetic-era
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/naqsh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «النقش» — ص 1927", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «اختضاب»، ص 1926-1930 من المسح

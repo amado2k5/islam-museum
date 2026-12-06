@@ -27,6 +27,11 @@ faith:
     basis: unknown
     note: "public figure within the Muslim world; no sourced renunciation. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-wael-hallaq]
+relations:
+  - { type: authored, target: work/a-history-of-islamic-legal-theories, note: "author of the work A History of Islamic Legal Theories: An Introduction to Sunni Usul al-Fiqh; the work record's authors field names this record", sources: [source/openlibrary-history-islamic-legal-theories-1997, source/archive-org-history-of-islamic-legal-theories-scan] }
+  - { type: authored, target: work/an-introduction-to-islamic-law-hallaq, note: "author of the work An Introduction to Islamic Law; the work record's authors field names this record", sources: [source/openlibrary-introduction-to-islamic-law-hallaq-2008, source/archive-org-introduction-to-islamic-law-hallaq-2009] }
+  - { type: authored, target: work/sharia-theory-practice-transformations, note: "author of the work Shari'a: Theory, Practice, Transformations; the work record's authors field names this record", sources: [source/google-books-sharia-hallaq] }
+  - { type: authored, target: work/the-impossible-state, note: "author of the work The Impossible State: Islam, Politics, and Modernity's Moral Predicament; the work record's authors field names this record", sources: [source/openlibrary-the-impossible-state-2014, source/yale-sociology-of-islam-syllabus-2011, source/columbia-mesaas-hallaq-profile] }
 sources: [source/wikipedia-wael-hallaq]
 provenance:
   layer: own-research

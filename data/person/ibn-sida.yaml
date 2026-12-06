@@ -18,6 +18,7 @@ died: { edtf: "1066", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/dania, confidence: low, note: "Associated with دانية per the record's own summary text; relation type pending review.", sources: [source/nafh-tib-maqqari] }
   - { type: authored, target: work/al-muhkam-ibn-sida, sources: [source/nafh-tib-maqqari] }
+  - { type: authored, target: work/al-mukhassas, note: "author of the work al-Mukhassas; the work record's authors field names this record", sources: [source/dia-el-muhassas, source/arabica-arabic-dictionaries, source/wikipedia-al-mukhassas-en] }
 provenance:
   layer: own-research
   source: "نفح الطيب من غصن الأندلس الرطيب للمقري ⁦(ط إحسان عباس)⁩ ص 31 نقلاً عن المطمح"

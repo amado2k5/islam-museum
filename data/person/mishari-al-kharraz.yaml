@@ -26,6 +26,7 @@ born:
   sources: [source/wikipedia-mishari-al-kharraz-ar, source/wikidata-mishari-al-kharraz]
 relations:
   - { type: lived_in, target: place/kuwait, confidence: low, note: "Associated with الكويت per the record's own summary text; relation type pending review.", sources: [source/wikipedia-mishari-al-kharraz-ar] }
+  - { type: authored, target: work/kayfa-tataladado-bi-salatika, note: "author of the work How to Savour Prayer (lecture series); the work record's authors field names this record", sources: [source/assabile-mishary-al-kharraz] }
 faith:
   - value: unknown
     basis: unknown

@@ -30,7 +30,11 @@ died:
   precision: year
   status: historical
   sources: [source/origins-faith]
-relations: []
+relations:
+  - { type: authored, target: work/al-akhlaq-wa-miyaruha, note: "author of the work al-Akhlaq wa-Mi'yaruha bayna al-Wad'iyya wa-al-Din (Ethics and Its Criterion: Between Man-Made Systems and Religion); the work record's authors field names this record", sources: [source/origins-faith] }
+  - { type: authored, target: work/al-milla-wa-al-nihla, note: "author of the work al-Milla wa-al-Nihla fi al-Yahudiyya wa-al-Masihiyya wa-al-Islam (Milla and Nihla in Judaism, Christianity and Islam); the work record's authors field names this record", sources: [source/origins-faith] }
+  - { type: authored, target: work/al-sabaiyyun-manhajan-wa-ghaya, note: "author of the work al-Saba'iyyun: Manhajan wa-Ghayah (The Saba'ites: Method and Aim); the work record's authors field names this record", sources: [source/origins-faith] }
+  - { type: authored, target: work/manhaj-al-salaf-fi-al-aqida, note: "author of the work Manhaj al-Salaf fi al-Aqidah (The Method of the Righteous Predecessors in Creed); the work record's authors field names this record", sources: [source/origins-faith] }
 faith:
   - value: unknown
     basis: documented

@@ -28,6 +28,9 @@ summary:
   id: "Ahli linguistik dan rekan pencipta neuro-linguistic programming di Universitas California, Santa Cruz, pada 1970-an; ia meraih doktor linguistik di San Diego, mengembangkan Meta Model dan pemodelan linguistik gaya terapeutik bersama Richard Bandler, lalu menciptakan 'Kode Baru' NLP bersama Judith DeLozier."
 roles: [coach, writer, influencer]
 regions: [americas-oceania]
+relations:
+  - { type: authored, target: work/frogs-into-princes, note: "author of the work Frogs into Princes; the work record's authors field names this record", sources: [source/wikipedia-frogs-into-princes] }
+  - { type: authored, target: work/the-structure-of-magic, note: "author of the work The Structure of Magic I; the work record's authors field names this record", sources: [source/wikipedia-the-structure-of-magic] }
 sources: [source/wikipedia-john-grinder-en, source/wikipedia-nlp-en, source/landsiedel-nlp-history, source/ukcpd-nlp-history]
 provenance:
   layer: own-research

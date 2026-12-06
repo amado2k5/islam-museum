@@ -25,6 +25,7 @@ relations:
   - { type: authored, target: work/akhlaq-i-nasiri, sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2] }
 
   - { type: lived_in, target: place/tus, confidence: low, note: "Association inferred from the nisba 'الطوسي'; specific birthplace or residence is not individually documented.", sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2] }
+  - { type: authored, target: work/tahrir-al-majisti, note: "author of the work The Revision of the Almagest; the work record's authors field names this record", sources: [source/tahrir-majisti-bl-add-23392] }
 provenance:
   layer: own-research
   model: devin

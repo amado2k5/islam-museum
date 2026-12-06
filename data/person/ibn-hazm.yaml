@@ -23,6 +23,7 @@ relations:
   - { type: participated_in, target: event/ibn-hazm-birth-cordoba-384, role: "المولود", sources: [source/nafh-tib-maqqari] }
   - { type: participated_in, target: event/ibn-hazm-death-in-exile-456, role: "المنفيّ المتوفّى", sources: [source/nafh-tib-maqqari] }
   - { type: member_of, target: group/zahiri-madhhab, sources: [source/nafh-tib-maqqari] }
+  - { type: authored, target: work/al-isal-ila-fahm-kitab-al-khisal, note: "author of the work al-Isal ila Fahm Kitab al-Khisal; the work record's authors field names this record", sources: [source/muhalla-dar-ibn-hazm-2016-v1] }
 provenance:
   layer: own-research
   source: "نفح الطيب من غصن الأندلس الرطيب للمقري"

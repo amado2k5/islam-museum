@@ -16,6 +16,9 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- The packet lander no longer refuses a packet for lacking a named second-agent verifier: it prints a note and lands it on the scoped check and the train's full validate, because verification by Gemini or ChatGPT is optional and never a blocker (founder, 5 December 2026; `scripts/research/land_train.py`).
+- An Arabic page for al-Damiri's Hayat al-Hayawan al-Kubra: its author's life from tailoring to the Subki circle, the work's purpose as a correction of false animal lore, its draft completion in 773 AH, its alphabetical arrangement and its seven-fold article scheme, from the EI2 article on al-Damiri.
+- An Arabic page for al-qaswara (the lion) in Surat al-Muddaththir: Ibn Kathir's two readings, the lion and the hunter, the reports from Abu Hurayra, Ibn Abbas, Zayd ibn Aslam and his son, and the report that qaswara is the Abyssinian name of the lion.
 - Crawled books can now be mined on the A100 miners: the three Shamela books fetched by vast11 (al-Mu'tanif of al-Khatib, al-Tarikh of al-Fallas, al-Tarikh al-kabir of Ibn Abi Khaythama, 3,083 pages) are registered, have source records, and 1,413 windows are queued to five miners; `vast_mine_book.py prepare` takes `--loc-style` so facts cite "reader page N"; vocalised Arabic is no longer flagged as unreadable. Source records carry Arabic and English summaries; the other languages are translation debt (`docs/engineering/101-crawl-harvest-mining.md` section 7).
 - Harvest register: ten more books chosen with Gemini and downloaded from archive.org (Uyun al-Anba, Mu'jam al-Udaba, Kitab al-I'tibar, Kitab al-Amwal, Tarikh al-Hukama, al-Khasa'is, al-Dhakhira, Hayat al-Hayawan, Miftah al-Sa'ada, Tarikh al-Turath al-Arabi), about 16,500 pages, now being OCRed on the idle A6000 boxes; 41 partly OCRed books were also queued for their missing pages.
 - The founder's Mac joins the mining fleet as a sixth miner, `mac1`: the fleet sync now carries its orders and results, so the same autonomous miner runs on local models beside the five rented machines.
@@ -502,6 +505,18 @@ open a new block on top with the new version and today's date.
 - Ten documents that still said the graph service was "not deployed" or "not live" now say what has been true since 4 December 2026: live in production, not released to UAT, and holding the graph as loaded on 3 December until the next sync. They are the decision record (ADR 0003), the runbook, the two developer guides, the visitor's and the scholar's guides in Arabic and English, the browsers register and the landscape brief (a dated note under its own statement). They were missed when the status page was brought up to date on 4 December. One mismatch is recorded and not yet repaired: the developers page, which the service names as its guide, does not describe the service (claims ledger, open item R21).
 
 ### Data
+- More authorship edges from works' own authors fields (9 links, batch 7).
+- More authorship edges from works' own authors fields (25 links, batch 6).
+- More authorship edges from works' own authors fields (25 links, batch 5).
+- More authorship edges from works' own authors fields (25 links, batch 4).
+- Twenty-five more person records gain the authorship edge their works already assert (25 links), taking as many works from no relation at all to a named author.
+- Twenty-five more person records gain authorship edges already asserted on their works: 48 works that had no link in the graph now show their author. No fact is added; each edge is the graph form of an authors field in the work record.
+- Twenty-five person records gain the authorship edges their works already assert: 92 works that were in the graph without a single link now have their author. No fact is added; the edge records what the work record's authors field already names.
+- Twenty-five more concepts linked to the terms their source lists beside them (31 edges), from the Kuwaiti Fiqh Encyclopedia's related-terms sections, with entry pages.
+- Twenty-five concept records gain the related terms their source names: 30 edges from the Kuwaiti Fiqh Encyclopedia's «الألفاظ ذات الصلة» sections, each with its entry page.
+- Twenty-five concept records gain the related terms their source names: 35 edges mined from the Kuwaiti Fiqh Encyclopedia's «الألفاظ ذات الصلة» sections, each with its entry page.
+- Twenty-five more concept records gain the terms their source puts beside them: 29 relations (28 related terms, 1 stated subtype) mined from the Kuwaiti Fiqh Encyclopedia entry each record already cites, with the entry page.
+- Twenty-three concept records gain the related terms their source names: each edge comes from the «الألفاظ ذات الصلة» section of the Kuwaiti Fiqh Encyclopedia entry the record already cites, with the entry page. First concept-relations packet of the 5 Dec priority.
 - 570 pages in Indonesian (building, concept, event, group, person, polity, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 535 pages in Turkish (building, concept, event, group, person, polity, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 507 pages in Urdu (building, concept, event, group, person, polity, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

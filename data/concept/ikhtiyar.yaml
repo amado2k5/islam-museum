@@ -25,6 +25,9 @@ periods:
 - period/prophetic-era
 regions:
 - global
+relations:
+  - { type: related_to, target: concept/khiyar-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الخيار» — ص 1964", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: related_to, target: concept/iradah-fiqh, note: "من «الألفاظ ذات الصلة» في الموسوعة الفقهية الكويتية، مادة «الإرادة» — ص 1964", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، مدخل «اختيار»، ص 1964-1967 من المسح

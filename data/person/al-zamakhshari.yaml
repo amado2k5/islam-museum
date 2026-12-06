@@ -47,6 +47,7 @@ relations:
   - { type: participated_in, target: event/al-zamakhshari-ijaza-533, role: "المُجاز", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/death-al-zamakhshari-538, role: "المتوفَّى", sources: [source/shadharat-dhahab] }
   - {type: lived_in, target: place/khwarazm, note: 'Place association from the person''s nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.', sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/juha-nawadir-kubra-djuwaydi, source/encyclopaedia-of-islam-2, source/kashshaf-dar-al-marifa-shiha-2009], confidence: low}
+  - { type: authored, target: work/al-faiq-fi-gharib-al-hadith, note: "author of the work al-Fa'iq fi Gharib al-Hadith; the work record's authors field names this record", sources: [source/dia-el-faik, source/arabica-gharib-al-hadith] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج3، سنين 350–600)⁩؛ Encyclopaedia of Islam 2nd ed. vol. 12 (Supplement), art. al-Zamakhshari 2 (J. van Ess), PDF pp. 917-918"

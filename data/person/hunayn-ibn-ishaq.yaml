@@ -20,6 +20,7 @@ faith:
     sources: [source/encyclopaedia-of-islam-2, source/wellcome-hunayn-ten-treatises-eye-1928]
 relations:
   - { type: lived_in, target: place/rayy, confidence: low, note: "Associated with الري per the record's own text; relation type pending review.", sources: [source/muruj-al-dhahab] }
+  - { type: authored, target: work/kitab-al-ashr-maqalat-fil-ayn, note: "author of the work Kitab al-Ashr Maqalat fi al-'Ayn; the work record's authors field names this record", sources: [source/wellcome-hunayn-ten-treatises-eye-1928] }
 provenance:
   layer: own-research
   source: "مروج الذهب للمسعودي ⁦(ط الدار الإفريقية/دار التحرير)⁩ ج2 ص 468–471"

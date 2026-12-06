@@ -27,3 +27,5 @@ born: { edtf: "1054", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "1122", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Hariri' / D. S. Margoliouth); Ibn Khallikan (Wafayat al-A'yan)" }
 relations:
   - { type: lived_in, target: place/basra, note: "Place association from the person's nisba/name ⁦(البصري)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: authored, target: work/durrat-al-ghawwas, note: "author of the work Durrat al-Ghawwas fi Awham al-Khawass; the work record's authors field names this record", sources: [source/dia-cevaliki, source/dia-hafaci] }
+  - { type: authored, target: work/maqamat-al-hariri, note: "author of the work Maqamat al-Hariri; the work record's authors field names this record", sources: [source/shadharat-dhahab] }
