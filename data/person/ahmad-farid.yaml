@@ -38,6 +38,7 @@ faith:
     note: "The Arabic Wikipedia article calls him one of the shaykhs of Salafism in Egypt and a member of the board of al-Da'wa al-Salafiyya; Wikidata's religion statement is only Islam, and there is no English article. One source only names a school, so he is not yet recorded as sunni; a second independent source is needed (publication-standard faith rule), following the person/abdul-hamid-kishk precedent."
     sources: [source/wikipedia-ahmad-farid-ar, source/wikidata-ahmad-farid]
 relations:
+  - { type: authored, target: work/the-boat-ahmad-farid, note: "the work record's authors field names this record", sources: [source/assabile-ahmad-farid, source/wikipedia-ahmad-farid-ar] }
   - { type: lived_in, target: place/alexandria, sources: [source/wikipedia-ahmad-farid-ar] }
 external_ids: { wikidata: "Q6822206", viaf: "64414292" }
 sources: [source/wikipedia-ahmad-farid-ar, source/wikidata-ahmad-farid, source/assabile-ahmad-farid]

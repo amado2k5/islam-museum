@@ -44,4 +44,5 @@ occupations:
     note: "merge-map link from role 'theologian', Job Browser linking wave 42"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
+  - { type: authored, target: work/al-mawahib-al-laduniyya-ala-al-shamail, note: "the work record's authors field names this record", sources: [source/shamail-bajuri-awwama-2001] }
   - { type: lived_in, target: place/misr, note: "From text: of Egypt. He", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }

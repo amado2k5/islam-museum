@@ -17,6 +17,7 @@ roles: [scholar, teacher]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 relations:
+  - { type: authored, target: work/al-kashf-an-wujuh-al-qiraat-al-sab, note: "the work record's authors field names this record", sources: [source/itqan-suyuti, source/nashr-dahman-damascus-1345-v1] }
   - { type: lived_in, target: place/qayrawan, confidence: low, note: "Associated with القيروان per the record's own summary text; relation type pending review.", sources: [source/wafayat-ayan] }
 provenance:
   enriched_by:

@@ -42,4 +42,5 @@ occupations:
     note: "merge-map link from role 'teacher', Job Browser linking wave 25"
     sources: [source/assabile-abd-al-rahman-mansour]
 relations:
+  - { type: authored, target: work/ahaleena, note: "the work record's authors field names this record", sources: [source/assabile-abd-al-rahman-mansour] }
   - { type: lived_in, target: place/misr, note: "From text: of Egypt", sources: [source/assabile-abd-al-rahman-mansour], confidence: low }

@@ -38,6 +38,7 @@ regions:
 themes:
 - sects-and-schools
 relations:
+- { type: authored, target: work/madkhal-ila-madhhab-ahmad, note: "the work record's authors field names this record", sources: [source/madkhal-ibn-badran-turki] }
 - type: died_in
   target: place/damascus
   sources:

@@ -31,4 +31,5 @@ provenance: { layer: own-research, source: "Assabile, ossali-alayh ep01-ep22 (sp
 status: { review: published, generated_by: "Claude Code (claude-opus-5-5); run assabile-egypt-abdussalam-1" }
 born: { edtf: "1950~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Academic Biographies (Tunisia)" }
 relations:
+  - { type: authored, target: work/ossali-alayh, note: "the work record's authors field names this record", sources: [source/assabile-ahmed-abdussalam] }
   - { type: lived_in, target: place/misr, note: "From text: of Egypt", sources: [source/assabile-ahmed-abdussalam], confidence: low }

@@ -19,6 +19,7 @@ periods: [period/umayyad, period/abbasid-early]
 regions: [arabia]
 external_ids: { wikidata: "Q18397639" }
 relations:
+  - { type: authored, target: work/kitab-al-maghazi-musa-ibn-uqba, note: "the work record's authors field names this record", sources: [source/wikidata-kitab-al-maghazi-musa-ibn-uqba] }
   - { type: born_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q35484)" }
 sources: [source/duha-islam, source/sahih-sira-umari-ulum-hikam-1994]
 provenance:
