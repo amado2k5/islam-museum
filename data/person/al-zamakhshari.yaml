@@ -37,6 +37,7 @@ occupations:
     note: "merge-map link from role 'theologian', Job Browser linking wave 34"
     sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/juha-nawadir-kubra-djuwaydi, source/encyclopaedia-of-islam-2, source/kashshaf-dar-al-marifa-shiha-2009, source/wikidata, source/oxford-dictionary-of-islam]
 relations:
+  - { type: authored, target: work/al-kashshaf, note: "the work record's authors field names this record", sources: [source/shadharat-dhahab, source/kashshaf-dar-al-marifa-shiha-2009] }
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/juha-nawadir-kubra-djuwaydi, source/encyclopaedia-of-islam-2, source/kashshaf-dar-al-marifa-shiha-2009], confidence: low }
   - { type: authored, target: work/asas-al-balagha, sources: [source/kashf-zunun-furqan] }
   - { type: participated_in, target: event/birth-al-zamakhshari-467, role: "المولود", sources: [source/shadharat-dhahab] }

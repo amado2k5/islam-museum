@@ -24,6 +24,7 @@ sources: [source/shadharat-dhahab, source/wikidata, source/wafayat-ayan]
 external_ids: { wikidata: "Q12178297", viaf: "90052628" }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: authored, target: work/al-hujja-lil-qurra-al-saba, note: "the work record's authors field names this record", sources: [source/al-aalam, source/itqan-suyuti] }
   - { type: lived_in, target: place/humdan, note: "From text: أقام بحلب عند سيف الدولة بن حمدان مد", sources: [source/shadharat-dhahab] }
   - { type: traveled_to, target: place/fars, note: "From text: انتقل إلى بلاد فارس وحظي عند عضد الدولة ", sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/baghdad, note: "From text: توفي ببغداد في ربيع الأول سنة سبع وس", sources: [source/shadharat-dhahab] }

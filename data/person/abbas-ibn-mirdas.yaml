@@ -26,6 +26,7 @@ faith:
   - { value: sunni, basis: tradition, start: { edtf: "0629~" }, note: "أسلم قبيل فتح مكة." }
 died: { edtf: "639~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba (Ibn Hajar: d. c. 18 AH during caliphate of Umar)" }
 relations:
+  - { type: authored, target: work/abbas-ibn-mirdas-atab, note: "the work record's authors field names this record", sources: [source/ibn-hisham-saqqa] }
   - { type: lived_in, target: place/mecca, note: "From text: of Mecca", sources: [source/ibn-hisham-saqqa], confidence: low }
   - { type: member_of, target: group/banu-sulaym }
   - { type: authored, target: work/abbas-ibn-mirdas-hunayn }

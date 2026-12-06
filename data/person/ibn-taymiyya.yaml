@@ -92,6 +92,7 @@ faith:
   sources:
   - source/aqida-wasitiyya
 relations:
+- { type: authored, target: work/al-hisba-fi-al-islam, note: "the work record's authors field names this record", sources: [source/hisba-ibn-taymiyya-ilmiyya] }
 - type: born_in
   target: place/harran
   confidence: medium

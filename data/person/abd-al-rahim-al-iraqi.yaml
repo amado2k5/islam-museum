@@ -51,6 +51,7 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave"
     sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/kashf-zunun-furqan, source/biblissima, source/wikidata]
 relations:
+  - { type: authored, target: work/al-mughni-an-haml-al-asfar, note: "the work record's authors field names this record", sources: [source/ihya-shamela-dar-al-marifa, source/ihya-kitab-al-shab-pts13-16, source/ihya-dar-al-marifa-1982-v3, source/kashf-zunun-furqan] }
   - { type: lived_in, target: place/medina, note: "From text: preacher of Medina", sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/kashf-zunun-furqan] }
   - { type: died_in, target: place/cairo, note: "From text: died in Cairo", sources: [source/kashf-zunun-furqan, source/shadharat-dhahab] }
   - { type: authored, target: work/alfiyya-al-iraqi, sources: [source/kashf-zunun-furqan] }

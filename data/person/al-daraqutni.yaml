@@ -43,6 +43,7 @@ died:
   note: "توفي يوم الثلاثاء 7 ذو القعدة 385 ودفن بمقبرة معروف {cite:muntazam-ibn-al-jawzi j.7 p.184}؛ وقيل ثامنه {cite:tarikh-islam-dhahabi p.105}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'DÂREKUTNÎ' by İsmail Lütfi Çakan (https://islamansiklopedisi.org.tr/darekutni, read 1 December 2026) gives 8 Dhu al-Qa'da 385 (4 December 995), in Baghdad, after a pilgrimage late in his life, with burial in the Bab al-Dayr cemetery beside Ma'ruf al-Karkhi; the value here is kept and the article's reading is recorded beside it."
   sources: [source/muntazam-ibn-al-jawzi, source/tarikh-islam-dhahabi]
 relations:
+  - { type: authored, target: work/al-ilzamat-ala-sahih-al-bukhari, note: "the work record's authors field names this record", sources: [source/sharh-nawawi-misriyya-1347-v1, source/al-aalam] }
   - { type: born_in, target: place/baghdad, sources: [source/muntazam-ibn-al-jawzi, source/tarikh-islam-dhahabi, source/tdv-darekutni] }
   - { type: died_in, target: place/baghdad, note: "دفن بمقبرة معروف قرب معروف الكرخي", sources: [source/muntazam-ibn-al-jawzi, source/shadharat-dhahab, source/tdv-darekutni] }
   - { type: student_of, target: person/abu-al-qasim-al-baghawi, sources: [source/tarikh-islam-dhahabi] }

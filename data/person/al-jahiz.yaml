@@ -39,6 +39,7 @@ summary:
 gender: male
 wings: [people]
 relations:
+  - { type: authored, target: work/al-bayan-wa-al-tabyin, note: "the work record's authors field names this record", sources: [source/bayan-tabyin-harun-khanji-1998, source/wikipedia-ar-al-bayan-wa-al-tabyin, source/mr-mas-shamela-adab-wbalagha-books, source/shamela-org-pdf-al-bayan-wa-al-tabyin] }
   - { type: authored, target: work/akhlaq-al-muluk-jahiz, sources: [source/kashf-zunun-furqan] }
   - { type: born_in, target: place/basra, sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan] }
   - { type: died_in, target: place/basra, sources: [source/wafayat-ayan, source/muruj-al-dhahab, source/tdv-cahiz] }
