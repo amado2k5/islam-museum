@@ -1,0 +1,10 @@
+id: person/al-khatib
+class: person
+label: { ar: "الخطيب" }
+summary:
+  ar: "توفي الخطيب في السابع من ذي الحجة من سنة ثلاث وستين، ودفن بجانب قبر بشر الحافي. أوصى بتصدق ثيابه وفرق ماله، ووقف كتبه على يد ابن خيرون، وصنف ستة وخمسين مصنفًا."
+provenance: { layer: own-research, source: "al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603)", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-mutanif-khatib-3" }
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tarikh-baghdad-c37f029aea61, note: "شاهد المصدر: منها: «تاريخ بغداد»، «وشرف أصحاب الحديث» — reader page 54", sources: [source/mutanif-khatib-shamela-1603] }

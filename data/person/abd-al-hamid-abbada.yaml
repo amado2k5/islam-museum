@@ -1,0 +1,10 @@
+id: person/abd-al-hamid-abbada
+class: person
+label: { ar: "عبد الحميد عبادة" }
+summary:
+  ar: "وُلد عبد الحميد عبادة في خانقين واستقر وتوفي في بغداد، وله كتابان بعنواني العقد اللامع في ذكر الآثار والمساجد والجوامع ومندايي أو الصابئة الأقدمين، وله كتابات في مجلة لغة العرب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-16" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/khaniqin, note: "شاهد المصدر: ولد في خانقين، واستقر وتوفي ببغداد — vol. 3 p. 286", sources: [source/al-aalam] }

@@ -1,0 +1,13 @@
+id: person/al-ghazi
+class: person
+label: { ar: "الغزي" }
+summary:
+  ar: "هو من فقهاء الشافعية، ومن كتبه أدب الحكام في سلوك طرق الأحكام في الفقه، وله كتاب بعنوان تلخيص زيادات الكفاية على الرافعي في مجلدين، وشرح المنهاج."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-33" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: كان يلي نيابة الحكم في دمشق — vol. 5 p. 105", sources: [source/al-aalam] }
+  - { type: authored, target: work/adb-al-hakam-fi-saluk-tarq-al-ahkam-9d81a8e7444f, note: "شاهد المصدر: من كتبه \" أدب الحكام في سلوك طرق الأحكام - خ \" — vol. 5 p. 105", sources: [source/al-aalam] }
+  - { type: authored, target: work/talkhis-ziadat-al-kafaih-ali-al-rafi-2366f9eb25da, note: "شاهد المصدر: و \" تلخيص زيادات الكفاية على الرافعي \" مجلدان — vol. 5 p. 105", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-manhaj-896a3b0a1321, note: "شاهد المصدر: و \" شرح المنهاج - خ \" وغير ذلك — vol. 5 p. 105", sources: [source/al-aalam] }

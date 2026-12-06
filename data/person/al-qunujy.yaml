@@ -1,0 +1,12 @@
+id: person/al-qunujy
+class: person
+label: { ar: "القنوجي" }
+summary:
+  ar: "كان القنوجي حاسباً وعالماً بالفرائض، وتخرج على يديه عدد من علماء الهند. له كتب منها زبدة الفرائض، وعجيب البيان في أسرار القرآن، وشرح التهذيب في المنطق."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-13" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/zabdah-al-faraid-e0743ba83f65, note: "شاهد المصدر: له كتب، منها ⁦(زبدة الفرائض)⁩ — vol. 3 p. 271", sources: [source/al-aalam] }
+  - { type: authored, target: work/jib-al-bian-fi-asrar-al-qaran-07699911fc3a, note: "شاهد المصدر: و ⁦(عجيب البيان في أسرار القرآن)⁩ — vol. 3 p. 271", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-tahdhib-730bb5818f48, note: "شاهد المصدر: و ⁦(شرح التهذيب)⁩ في المنطق — vol. 3 p. 271", sources: [source/al-aalam] }

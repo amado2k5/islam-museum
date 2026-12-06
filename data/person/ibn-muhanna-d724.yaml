@@ -1,0 +1,10 @@
+id: person/ibn-muhanna-d724
+class: person
+label: { ar: "ابن مهنا" }
+summary:
+  ar: "كان ابن مهنا أمير العرب في بادية الشام ورئيس آل فضل، ووصف بأنه عاقل حازم حسن الهيئة وله معارك، وتوفي في سلمية عن نيف وستين سنة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-38" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/salmih, note: "شاهد المصدر: مات في ⁦(سلمية)⁩ عن نيف وستين سنة — vol. 6 p. 323", sources: [source/al-aalam] }

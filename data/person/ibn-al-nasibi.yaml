@@ -1,0 +1,11 @@
+id: person/ibn-al-nasibi
+class: person
+label: { ar: "ابن النصيبي" }
+summary:
+  ar: "كان فاضلاً من الشافعية، وُلد وتوفي في حلب، وناب في القضاء ودرس، وجمع كتاباً بعنوان ثبت، وهو والد جلال الدين محمد بن عمر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-26" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/aleppo, note: "شاهد المصدر: مولده ووفاته في حلب — vol. 5 p. 63", sources: [source/al-aalam] }
+  - { type: died_in, target: place/aleppo, note: "شاهد المصدر: مولده ووفاته في حلب — vol. 5 p. 63", sources: [source/al-aalam] }

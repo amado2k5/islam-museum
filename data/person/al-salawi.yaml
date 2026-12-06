@@ -1,0 +1,10 @@
+id: person/al-salawi
+class: person
+label: { ar: "السلاوي" }
+summary:
+  ar: "مؤرخ مغربي من أهل سلا المجاورة للرباط، أكمل كتاب إتحاف أشراف الملا سنة 1330 ه، وله كتاب الإتحاف الوجيز بأخبار العدوتين لمولانا عبد العزيز."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-35" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/athaf-ashraf-al-mala-5985311eebf4, note: "شاهد المصدر: له كتب، منها ⁦(إتحاف أشراف الملا ببعض أخبار الرباط وسلا - خ)⁩ — vol. 6 p. 302", sources: [source/al-aalam] }

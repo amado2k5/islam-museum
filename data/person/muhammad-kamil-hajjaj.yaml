@@ -1,0 +1,10 @@
+id: person/muhammad-kamil-hajjaj
+class: person
+label: { ar: "محمد كامل حجاج" }
+summary:
+  ar: "كاتب من أهل القاهرة قضى شطرا كبيرا من حياته في خدمة المحاكم المختلطة، وأتقن الفرنسية. له كتابا بلاغة الغرب والموسيقى الشرقية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-41" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/cairo, note: "شاهد المصدر: كاتب من أهل القاهرة — vol. 7 p. 13", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/luqman
+class: person
+label: { ar: "لقمان" }
+summary:
+  ar: "هو محمد علي بن إبراهيم، أسس النهضة الأدبية في عدن وكان أول عدني يمارس المحاماة. كان من الأعضاء التنفيذيين في حزب مؤتمر الشعب العدني، وتوفي في جدة ودفن بها بعد وصوله للحج."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-36" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/hazb-mutamr-al-shb-al-dni, note: "شاهد المصدر: وكان من الأعضاء التنفيذيين في حزب مؤتمر الشعب العدني — vol. 6 p. 308", sources: [source/al-aalam] }

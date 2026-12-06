@@ -1,0 +1,11 @@
+id: person/ibn-al-shahna
+class: person
+label: { ar: "ابن الشحنة" }
+summary:
+  ar: "قاضٍ فقيه حنفي، ولد بحلب وانتقل إلى القاهرة، وتولى قضاء حلب ثم قضاء القاهرة. له نظم ونثر، وصار جليس السلطان الغوري وسميره، ومن كتبه غريب القرآن وتفصيل عقد الفرائد شرحاً لمنظومة ابن وهبان."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-14" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/aleppo, note: "شاهد المصدر: ولد بحلب، وانتقل إلى القاهرة — vol. 3 p. 273", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: وتوفي بالقاهرة (1) . — vol. 3 p. 273", sources: [source/al-aalam] }

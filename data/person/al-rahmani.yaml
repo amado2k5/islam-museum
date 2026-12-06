@@ -1,0 +1,10 @@
+id: person/al-rahmani
+class: person
+label: { ar: "الرحماني" }
+summary:
+  ar: "كان الرحماني موقتاً مصرياً من علماء الأزهر، وله كتاب منتهى الإرادات لسالك سبيل علم الميقات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-16" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/mantahi-al-aradat-lasalk-sabil-lm-al-miq-9640a2d2719c, note: "شاهد المصدر: له ⁦(منتهى الإرادات لسالك سبيل علم الميقات - ط)⁩ — vol. 3 p. 285", sources: [source/al-aalam] }

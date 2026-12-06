@@ -1,0 +1,10 @@
+id: person/al-barhanpuri
+class: person
+label: { ar: "البرهانبوري" }
+summary:
+  ar: "كان صوفياً من القائلين بالوحدة الوجودية، من أهل برهانبور في الهند مولداً ووفاة، وله كتاب التحفة المرسلة في وحدة الوجود فرغ منه سنة 999."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-40" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-tahfah-al-marsalh-04b6691b1de3, note: "شاهد المصدر: له ⁦(التحفة المرسلة - خ)⁩ في وحدة الوجود — vol. 6 p. 331", sources: [source/al-aalam] }

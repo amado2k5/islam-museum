@@ -1,0 +1,12 @@
+id: person/ibn-ukkas
+class: person
+label: { ar: "ابن عكاس" }
+summary:
+  ar: "قاضٍ ضرير من فقهاء نجد وقبيلة سبيع، وُلد وتوفي في الأحساء، وتولى قضاءها من عام 1334 هـ حتى وفاته، وقرأ عليه كثير من الطلاب، ومن مؤلفاته رسالة بعنوان إجابة السائل على أهل المسائل."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-33" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/al-ahsa, note: "شاهد المصدر: مولده ووفاته في الأحساء — vol. 5 p. 105", sources: [source/al-aalam] }
+  - { type: died_in, target: place/al-ahsa, note: "شاهد المصدر: مولده ووفاته في الأحساء — vol. 5 p. 105", sources: [source/al-aalam] }
+  - { type: member_of, target: group/sabi, note: "شاهد المصدر: من فقهاء نجد من قبيلة سبيع — vol. 5 p. 105", sources: [source/al-aalam] }

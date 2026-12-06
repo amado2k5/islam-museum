@@ -15,3 +15,13 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## ملاحظات للباحثين
 - هناك حاجة إلى مصدر ثان لتاريخ وفاته.
+
+## من «وفيات الأعيان»
+## سيرته
+كان قاضياً في مالقة بالأندلس. {cite:al-aalam vol. 3 p. 323} كانت الفتيا تدور عليه في قطرة أيام حياته. {cite:al-aalam vol. 3 p. 323}
+
+## مؤلفاته
+له كتاب مجموع في الأحكام. {cite:al-aalam vol. 3 p. 323}
+
+## ما ورد في المصدر
+كان يذهب إلى الاجتهاد. {cite:al-aalam vol. 3 p. 323}

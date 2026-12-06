@@ -1,0 +1,8 @@
+id: person/ibn-dinar
+class: person
+label: { ar: "ابن دينار" }
+summary:
+  ar: "هو فقيه الأندلس في عصره وأحد علمائها المشهورين، أصله من طليطلة وسكن قرطبة، وكانت الفتيا تدور عليه بالأندلس لا يتقدمه أحد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-32" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }

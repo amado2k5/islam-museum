@@ -1,0 +1,10 @@
+id: person/abd-al-rahman-ibn-al-hasan
+class: person
+label: { ar: "عبد الرحمن بن الحسن" }
+summary:
+  ar: "فقيه حنبلي من علماء نجد، وُلد في الدرعية وتفقّه في نجد ثم في مصر. نُقل إلى مصر بعد استيلاء إبراهيم باشا على الدرعية، وعاد إلى نجد سنة 1241هـ وتولّى قضاء الرياض، وتوفي بها وقد قارب المئة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-18" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/diriyah, note: "شاهد المصدر: مولده في الدرعية — vol. 3 p. 304", sources: [source/al-aalam] }

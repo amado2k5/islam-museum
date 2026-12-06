@@ -1,0 +1,10 @@
+id: person/al-fakhuri
+class: person
+label: { ar: "الفاخوري" }
+summary:
+  ar: "كان الفاخوري متقشفاً زاهداً، وله كتب منها ذخيرة اللبيب في السيرة النبوية، وتحفة الأنام مختصر تاريخ الإسلام، ونبذة في الحديث غير تام، والفتاوى التي أشارت إليها أسماء عانوتي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-13" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/dhakhirh-al-labib-7a4989286619, note: "شاهد المصدر: له كتب، منها ⁦(ذخيرة اللبيب -ط)⁩ — vol. 3 p. 271", sources: [source/al-aalam] }

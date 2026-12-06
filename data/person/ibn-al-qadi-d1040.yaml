@@ -1,0 +1,10 @@
+id: person/ibn-al-qadi-d1040
+class: person
+label: { ar: "ابن القاضي" }
+summary:
+  ar: "كان ابن القاضي من أهل فاس، عالماً بالفرائض والتوقيت يتعاطى التنجيم، ومن كتبه البرق الوامض في الحساب والفرائض ورحلة للمشرق، وقُتل غدراً وهو قائم من مجلس تدريسه في جامع القرويين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-41" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/fez, note: "شاهد المصدر: من أهل فاس — vol. 7 p. 6", sources: [source/al-aalam] }

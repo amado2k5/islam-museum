@@ -1,0 +1,10 @@
+id: person/ibn-dinar-d1110
+class: person
+label: { ar: "ابن دينار" }
+summary:
+  ar: "كان ابن دينار من أهل القيروان، وله كتاب المؤنس في أخبار إفريقية وتونس."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-41" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/qayrawan, note: "شاهد المصدر: من أهل القيروان — vol. 7 p. 6", sources: [source/al-aalam] }

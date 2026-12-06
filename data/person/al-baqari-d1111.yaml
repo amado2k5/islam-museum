@@ -1,0 +1,14 @@
+id: person/al-baqari-d1111
+class: person
+label: { ar: "البقري" }
+summary:
+  ar: "كان البقري مقرئاً ومن فقهاء الشافعية، ومن أهل القاهرة، ونسبته إلى نزلة البقر أو دار البقر من قرى مصر. من كتبه غنية الطالبين في التجويد، وفتح الكبير المتعال في حل بعض مشكلات الآيات، والقواعد المقررة في قواعد القراء السبعة، والعمدة السنية في التجويد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-41" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/cairo, note: "شاهد المصدر: من أهل القاهرة — vol. 7 p. 7", sources: [source/al-aalam] }
+  - { type: authored, target: work/ghanih-al-talabin-777c196b1129, note: "شاهد المصدر: من كتبه ⁦(غنية الطالبين - خ)⁩ في التجويد — vol. 7 p. 7", sources: [source/al-aalam] }
+  - { type: authored, target: work/fath-al-kabir-al-matal-e9cb7a94eeb3, note: "شاهد المصدر: ⁦(فتح الكبير المتعال - خ)⁩ في حل بعض مشكلات الآيات — vol. 7 p. 7", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-quad-al-maqrarh-2288230382db, note: "شاهد المصدر: ⁦(القواعد المقررة - خ)⁩ في قواعد القراء السبعة — vol. 7 p. 7", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-mdah-al-sanih-17d0483aa52c, note: "شاهد المصدر: ⁦(العمدة السنية - خ)⁩ في التجويد — vol. 7 p. 7", sources: [source/al-aalam] }

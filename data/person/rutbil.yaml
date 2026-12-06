@@ -17,7 +17,7 @@ relations:
   - { type: ruler_of, target: place/al-zab, sources: [source/wikidata], confidence: low, note: "ar: 'رتبيل ملك الزابليين؛ غلب على زابلستان والرخج حتى انتهى إلى بست بعد أن أخرج كابل شاه المسلمين من كابل فقات" }
   - { type: ruler_of, target: place/rukhkhaj, sources: [source/wikidata], confidence: low, note: "ar: 'رتبيل ملك الزابليين؛ غلب على زابلستان والرخج حتى انتهى إلى بست بعد أن أخرج كابل شاه المسلمين من كابل فقات" }
   - { type: ruler_of, target: place/zabulistan, sources: [source/wikidata], confidence: low, note: "ar: 'رتبيل ملك الزابليين؛ غلب على زابلستان والرخج حتى انتهى إلى بست بعد أن أخرج كابل شاه المسلمين من كابل فقات" }
-sources: [source/futuh-buldan-maarif-1407, source/salabi-umayyad-state-2020]
+sources: [source/futuh-buldan-maarif-1407, source/salabi-umayyad-state-2020, source/al-aalam]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

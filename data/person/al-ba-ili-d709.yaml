@@ -1,0 +1,12 @@
+id: person/al-ba-ili-d709
+class: person
+label: { ar: "البعلي" }
+summary:
+  ar: "هو فقيه حنبلي ومحدث ولغوي، ولد ونشأ في بعلبك. نزل بدمشق وزار طرابلس والقدس، وله كتاب شرح ألفية ابن مالك في النحو."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-39" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baalbek, note: "شاهد المصدر: ولد ونشأ في بعلبك — vol. 6 p. 326", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: ونزل بدمشق، وزار طرابلس والقدس، وتوفي بالقاهرة. — vol. 6 p. 326", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: ونزل بدمشق، وزار طرابلس والقدس، وتوفي بالقاهرة. — vol. 6 p. 326", sources: [source/al-aalam] }

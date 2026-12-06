@@ -1,0 +1,11 @@
+id: person/al-tirmidhi
+class: person
+label: { ar: "الترمذي" }
+summary:
+  ar: "هو من أئمة علماء الحديث وحفاظه ومن أهل ترمذ، تتلمذ للبخاري وشاركه في بعض شيوخه. قام برحلة إلى خراسان والعراق والحجاز، وعمي في آخر عمره وكان يضرب به المثل في الحفظ. من تصانيفه الجامع الكبير والشمائل النبوية والتاريخ والعلل."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-38" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-shamail-al-nabuih-bfbe58482010, note: "شاهد المصدر: و ⁦(الشمائل النبوية - ط)⁩ و ⁦(التاريخ)⁩ و ⁦(العلل)⁩ — vol. 6 p. 322", sources: [source/al-aalam] }
+  - { type: authored, target: work/kitab-al-ilal, note: "شاهد المصدر: و ⁦(الشمائل النبوية - ط)⁩ و ⁦(التاريخ)⁩ و ⁦(العلل)⁩ — vol. 6 p. 322", sources: [source/al-aalam] }

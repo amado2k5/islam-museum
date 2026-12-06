@@ -1,0 +1,11 @@
+id: person/salih-hamdi-hammad
+class: person
+label: { ar: "صالح حمدي حماد" }
+summary:
+  ar: "صالح حمدي حماد كاتب مصري صنف وترجم عدة كتب، وله مباحث في بعض المجلات المصرية. من كتبه ومترجماته أحسن القصص في ثلاثة أجزاء، ونحن والرقي، وأدب الإسلام، وتوفي في القاهرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-12" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: توفي في القاهرة — vol. 3 p. 190", sources: [source/al-aalam] }
+  - { type: authored, target: work/nahn-walarqi-5be3ff587c94, note: "شاهد المصدر: و ⁦(نحن والرقي - ط)⁩ — vol. 3 p. 190", sources: [source/al-aalam] }

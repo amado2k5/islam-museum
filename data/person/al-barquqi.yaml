@@ -1,0 +1,11 @@
+id: person/al-barquqi
+class: person
+label: { ar: "البرقوقي" }
+summary:
+  ar: "وُلد في منية جناج مركز دسوق بالغربية، وقرأ في الأزهر على الشيخ المرصفي، واستفاد من دروس الشيخ محمد عبده. أصدر مجلة البيان شهرية سنة 1910 م، وكان كثير العناية بجودة العبارة وجزالة الأسلوب، وله تآليف منها شرح ديوان المتنبي وشرح ديوان حسان."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-19" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/al-shikh-al-marsafi, note: "شاهد المصدر: قرأ في الأزهر على الشيخ المرصفي — vol. 3 p. 309", sources: [source/al-aalam] }
+  - { type: student_of, target: person/muhammad-abduh, note: "شاهد المصدر: واستفاد من دروس الشيخ محمد عبده — vol. 3 p. 309", sources: [source/al-aalam] }

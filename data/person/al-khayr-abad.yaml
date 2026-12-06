@@ -1,0 +1,12 @@
+id: person/al-khayr-abad
+class: person
+label: { ar: "الخير آبادي" }
+summary:
+  ar: "هو محمد فضل الحق العمري الحنفي المولوي من سلالة عمر بن الخطاب، ولد في خيرآباد وكان إمام وقته في الهند في علوم الحكمة والفلسفة. قاوم الحكومة فاعتقلته وأرسلته إلى جزيرة رنكون حيث توفي، وله كتب منها الهدية السعيدية في الحكمة الطبيعية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-40" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-hadih-al-sidih-fi-al-hakmah-al-tabiih-1522b76f20fb, note: "شاهد المصدر: له ⁦(الهدية السعيدية في الحكمة الطبيعية - ط)⁩ — vol. 6 p. 331", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-rud-al-majud-fi-tahqiq-haqiqh-al-waju-ef46b9ebec9f, note: "شاهد المصدر: و ⁦(الروض المجود في تحقيق حقيقة الوجود)⁩ — vol. 6 p. 331", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarikh-fatnah-al-hand-fc76b2ef1cd5, note: "شاهد المصدر: و ⁦(تاريخ فتنة الهند)⁩ — vol. 6 p. 331", sources: [source/al-aalam] }

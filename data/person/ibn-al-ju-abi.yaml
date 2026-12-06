@@ -1,0 +1,10 @@
+id: person/ibn-al-ju-abi
+class: person
+label: { ar: "ابن الجعابي" }
+summary:
+  ar: "قاضٍ من أهل بغداد وصاحب مذهب خاص في التشيع، صنف كتبًا في الحديث والتواريخ. تقلد قضاء الموصل فلم تحمد سيرته، وقيل إنه أوصى بحرق كتبه فأحرقت."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-36" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: من أهل بغداد — vol. 6 p. 311", sources: [source/al-aalam] }

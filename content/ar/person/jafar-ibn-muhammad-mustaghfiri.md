@@ -12,3 +12,9 @@ translators: []
 
 ## ما أخذه عليه رجال الحديث
 يذكر الزركلي أن رجال الحديث يأخذون عليه روايته الموضوعات من غير تبين {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 128}.
+
+## التعريف
+ذكر أن اسم أحمد بن محمد بن الجليل بالجيم. {cite:mutanif-khatib-shamela-1603 reader page 293}
+
+## سيرته
+كتب جعفر بن محمد المستغفري عن ابن النيازكي وهو كبير محصل. {cite:mutanif-khatib-shamela-1603 reader page 293}

@@ -121,3 +121,7 @@ translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 
 ## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
 تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «دمشق»، وتصنفه تحت «الأماكن». وتترجم عنوانه إلى الإنجليزية «Damascus». {cite:terminologyenc 75983}
+
+## من «وفيات الأعيان»
+## أخباره
+أقام الخطيب في دمشق يقرأ على الناس الحديث. {cite:mutanif-khatib-shamela-1603 reader page 49} خرج الخطيب من دمشق إلى صور بعد تعرضه لمحنة. {cite:mutanif-khatib-shamela-1603 reader page 51}

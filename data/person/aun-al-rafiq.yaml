@@ -1,0 +1,10 @@
+id: person/aun-al-rafiq
+class: person
+label: { ar: "عون الرفيق" }
+summary:
+  ar: "شريف حسني من أمراء مكة، ناب في إمارتها عن أخيه الشريف حسين، وتوجه إلى الأستانة سنة 1294 ه ولقب فيها بالوزارة. ولي مكة سنة 1299 ه بعد انفصال الشريف عبد المطلب، فتصرف بشؤونها تصرف المستقل المالك، وكان جبارا طاغية خافه الناس، وتوفي بالطائف."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-31" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/mecca, note: "شاهد المصدر: من أمراء مكة. ولد فيها — vol. 5 p. 97", sources: [source/al-aalam] }

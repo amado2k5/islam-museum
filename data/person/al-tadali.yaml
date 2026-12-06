@@ -1,0 +1,10 @@
+id: person/al-tadali
+class: person
+label: { ar: "التادلي" }
+summary:
+  ar: "كان التادلي صوفياً فقيهاً مغربياً من أهل الرباط، ودرقاوياً من تلاميذ الحاج علي بن أحمد الإلغي. ألف كتاباً في ترجمة الحاج علي الإلغي فرغ منه سنة 1337."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-36" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/al-haj-ali-ibn-ahmad-al-alghi, note: "شاهد المصدر: وكان درقاويا من تلاميذ الحاج علي بن أحمد الإلغي — vol. 6 p. 306", sources: [source/al-aalam] }

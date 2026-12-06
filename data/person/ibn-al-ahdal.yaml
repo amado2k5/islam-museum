@@ -1,0 +1,11 @@
+id: person/ibn-al-ahdal
+class: person
+label: { ar: "ابن الأهدل" }
+summary:
+  ar: "هو عبد الرحمن بن سليمان بن يحيى بن عمر مقبول الأهدل الحسيني الطالبي، مؤرخ وعالم شافعي من أهل زبيد، وُلد فيها وتوفي بها. له كتب منها النفس اليماني، وفرائد الفوائد، وحاشية فتح القوي، ورسالة فتح العلي التي أطلع عليها القاضي محمد العمري اليمني في مجموع."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (vast10)", model: "qwen3.8:27b-q8_0 (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-19" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/zabid, note: "شاهد المصدر: من أهل زبيد، مولده ووفاته فيها — vol. 3 p. 307", sources: [source/al-aalam] }
+  - { type: died_in, target: place/zabid, note: "شاهد المصدر: من أهل زبيد، مولده ووفاته فيها — vol. 3 p. 307", sources: [source/al-aalam] }
