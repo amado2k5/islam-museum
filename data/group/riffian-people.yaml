@@ -13,6 +13,7 @@ summary:
   id: "Sebuah kelompok suku Berber, yang sebagian besar berasal dari daerah pedesaan di Maroko utara."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-melilla-1860, note: "the event record's sides field lists this participant (event/battle-of-melilla-1860)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-abarran-1921, note: "the event record's sides field lists this participant (event/battle-of-abarran-1921)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q1541828" }

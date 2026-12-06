@@ -26,5 +26,6 @@ sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434, source/nom
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: participated_in, target: event/battle-of-manzikert-463, note: "the event record's sides field names this commander (event/battle-of-manzikert-463)", sources: [source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi] }
   - { type: participated_in, target: event/atsiz-sham-campaign, note: "the event record's sides field names this commander (event/atsiz-sham-campaign)", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruler_of, target: place/baghdad, note: "From text: سلطان على منابر بغداد وبلغ ما لم يبلغه أ", sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434] }

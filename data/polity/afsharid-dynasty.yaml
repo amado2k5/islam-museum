@@ -30,6 +30,8 @@ end:
   precision: year
   status: tradition
   derived: true
+relations:
+  - { type: participated_in, target: event/battle-of-mosul-1745, note: "the event record's sides field lists this participant (event/battle-of-mosul-1745)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/tarikh-ibn-khaldun-ibar, source/oxford-dictionary-of-islam]
 external_ids:
   wikidata: Q388739

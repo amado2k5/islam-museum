@@ -15,6 +15,7 @@ summary:
 story_roles:
   - { role: rival-claimant, toward: polity/sharifian-caliphate, start: { edtf: "1924", calendar: julian, precision: year }, end: { edtf: "1924", calendar: julian, precision: year }, status: historical, sources: [source/encyclopaedia-of-islam-2, source/wikidata] }
 relations:
+  - { type: participated_in, target: event/battle-of-mecca-1924, note: "the event record's sides field lists this participant (event/battle-of-mecca-1924)", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: ruled_over, target: polity/sharifian-caliphate, sources: [source/encyclopaedia-of-islam-2, source/wikidata] }
 sources: [source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-serif-huseyin, source/ataturk-ansiklopedisi-serif-huseyin]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium); khulafa lane, plan 30" }

@@ -31,6 +31,8 @@ end:
   status: tradition
   derived: true
 relations:
+  - { type: participated_in, target: event/battle-of-mazara-827, note: "the event record's sides field lists this participant (event/battle-of-mazara-827)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-manu-896, note: "the event record's sides field lists this participant (event/battle-of-manu-896)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-fahs-al-riyah-907, note: "the event record's sides field lists this participant (event/battle-of-fahs-al-riyah-907)", sources: [source/tarikh-al-tabari, source/wikidata] }
   - { type: participated_in, target: event/battle-of-enna-835, note: "the event record's sides field lists this participant (event/battle-of-enna-835)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-butera-845, note: "the event record's sides field lists this participant (event/battle-of-butera-845)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

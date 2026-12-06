@@ -11,6 +11,8 @@ summary:
   tr: "Hollanda Cumhuriyeti ve Hollanda tarafından kontrol edilen Denizaşırı Topraklar."
   id: "Wilayah Seberang Laut yang dikuasai oleh Republik Belanda dan Belanda."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-mount-pamaton, note: "the event record's sides field lists this participant (event/battle-of-mount-pamaton)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q130654" }
 provenance:

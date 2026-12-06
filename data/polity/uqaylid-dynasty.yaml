@@ -21,6 +21,7 @@ wings: []
 periods: [period/buyid-seljuk-fatimid-era, period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+- { type: participated_in, target: event/battle-of-kurzahil-1085, note: "the event record's sides field lists this participant (event/battle-of-kurzahil-1085)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 - type: founded_by
   target: person/muhammad-ibn-al-musayyib
   sources:

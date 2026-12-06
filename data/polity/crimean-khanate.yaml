@@ -19,6 +19,10 @@ regions:
 external_ids:
   wikidata: Q160440
 relations:
+  - { type: participated_in, target: event/battle-of-ochmatow-1644, note: "the event record's sides field lists this participant (event/battle-of-ochmatow-1644)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-nowosiolka-1688, note: "the event record's sides field lists this participant (event/battle-of-nowosiolka-1688)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-martynow-1624, note: "the event record's sides field lists this participant (event/battle-of-martynow-1624)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-lwow-1695, note: "the event record's sides field lists this participant (event/battle-of-lwow-1695)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-kanzhal-1708, note: "the event record's sides field lists this participant (event/battle-of-kanzhal-1708)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/battle-of-hodow-1694, note: "the event record's sides field lists this participant (event/battle-of-hodow-1694)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
   - { type: participated_in, target: event/bakhchisarai-war-1525, note: "the event record's sides field lists this participant (event/bakhchisarai-war-1525)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

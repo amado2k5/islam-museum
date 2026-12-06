@@ -11,6 +11,9 @@ summary:
   tr: "Kürt Emirliği (1530'lar–1835)."
   id: "Emirat Kurdi (1530-an–1835)."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-midyat-1835, note: "the event record's sides field lists this participant (event/battle-of-midyat-1835)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
+  - { type: participated_in, target: event/battle-of-lezan, note: "the event record's sides field lists this participant (event/battle-of-lezan)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q1557298" }
 provenance:

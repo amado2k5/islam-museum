@@ -12,6 +12,7 @@ summary:
   id: "Properti kompleks yang ada antara (1137–1715)."
 wings: []
 relations:
+  - { type: participated_in, target: event/battle-of-monteagudo-1190, note: "the event record's sides field lists this participant (event/battle-of-monteagudo-1190)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-besalu-1285, note: "the event record's sides field lists this participant (event/battle-of-besalu-1285)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-araviana-1359, note: "the event record's sides field lists this participant (event/battle-of-araviana-1359)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }
   - { type: participated_in, target: event/battle-of-alcoy-1276, note: "the event record's sides field lists this participant (event/battle-of-alcoy-1276)", sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata] }

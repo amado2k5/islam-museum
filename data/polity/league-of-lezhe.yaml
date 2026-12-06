@@ -11,6 +11,8 @@ summary:
   tr: "Eski eyalet."
   id: "Negara bagian sebelumnya."
 wings: []
+relations:
+  - { type: participated_in, target: event/battle-of-mokra-1445, note: "the event record's sides field lists this participant (event/battle-of-mokra-1445)", sources: [source/dawlat-uthmaniyya-salabi, source/wikidata] }
 sources: [source/wikidata]
 external_ids: { wikidata: "Q669241" }
 provenance:
