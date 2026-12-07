@@ -22,6 +22,7 @@ themes: [scripture-and-its-sciences, libraries-paper-and-the-book]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mizan-itidal-bijawi-v3] }
   - { type: mentions, target: person/ibn-ishaq, sources: [source/mizan-itidal-bijawi-v3] }
   - { type: mentions, target: person/al-waqidi, sources: [source/mizan-itidal-bijawi-v3] }
   - { type: mentions, target: person/al-tabari, sources: [source/mizan-itidal-bijawi-v3] }

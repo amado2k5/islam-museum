@@ -21,3 +21,5 @@ themes: [education, history-writing-and-social-thought]
 provenance: { layer: own-research, source: "Mawsu'at A'lam al-Ulama' wa-l-Adaba' (Dar al-Jil/ALECSO 2004-2005), vol. 1 title and introduction", generated_by: "Devin (SWE-2 High) from Apple Vision OCR", run: "lib-mawsuat-a3lam-batch-0" }
 sources: [source/mawsuat-a3lam-ulama-adaba]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mawsuat-a3lam-ulama-adaba] }

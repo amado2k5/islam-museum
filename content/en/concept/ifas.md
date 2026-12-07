@@ -2,19 +2,23 @@
 id: concept/ifas
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ifas.md}
 ---
 ## Summary
-In the lexicon, ifas is the container in which money is kept, of leather or cloth, and it is also the cap of a bottle. As a term it is the container in which found property is kept {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
+In the dictionary, IFAS is the container in which money is kept in leather or cloth, and it is also a bottle cap. As a term, it is the container in which discovered property is kept {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
 
-## The ifas as a mark
-The ifas is one of the marks by which found property is recognised, on the basis of a prophetic instruction to know the tie and the container, announce the find for a year, and then keep it or let it go {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669}.
+## IFAS as a brand
+Ephas is one of the signs that recognizes existing property, based on prophetic instructions to know the tie and the vessel, announce the discovery for a year, then keep or leave it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669}.
 
-## Knowing the marks
-Most jurists hold that knowing the ifas alone does not suffice; it must be joined with the other marks, such as the tie, the weight, the number and the kind, or most of them {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+## Knowing the signs
+Most jurists believe that knowing Ephas alone is not enough; it must be linked to other signs, such as affinity, weight, number, and species, or most of them {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
 
-## The Maliki view
-A claimant who knows the ifas and the tie is given the find without oath, on the prevailing view; one who knows only the ifas is not given it at once, and Asbagh requires an oath from one who knows the count and weight {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+## Maliki Viewpoint
+The plaintiff who knows the EVAS and the tie is given the discovery without division, according to prevailing opinion; as for those who only know the EVAS they are not given the oath immediately, and the agent requests a portion from those who know counting and weight. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
 
-## Where to look further
-Found property is treated under «luqta» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+## Search Locations
+The property found is being processed under the 'Snapshot' classification {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Afas' and classifies it under 'Other.' Its title is translated into Indonesian as 'Kantong.' {cite:terminologyenc 5109}

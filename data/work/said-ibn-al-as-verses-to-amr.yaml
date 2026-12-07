@@ -18,6 +18,7 @@ wings: []
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/amr-ibn-said-ibn-al-as, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 p. 4", generated_by: "Claude Sonnet 5.5", run: "ibn-hisham-batch-5c-vii" }
 sources: [source/ibn-hisham-saqqa]

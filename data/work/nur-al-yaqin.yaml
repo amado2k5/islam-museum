@@ -21,6 +21,7 @@ themes: [prophets]
 periods: [period/colonial-era]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nur-al-yaqin-tijariyya-1926] }
   - { type: about, target: person/muhammad, sources: [source/nur-al-yaqin-tijariyya-1926] }
   - { type: relies_on, target: work/al-shifa-bi-tarif-huquq-al-mustafa, sources: [source/nur-al-yaqin-tijariyya-1926] }
   - { type: relies_on, target: work/insan-al-uyun, role: "السيرة الحلبية", sources: [source/nur-al-yaqin-tijariyya-1926] }

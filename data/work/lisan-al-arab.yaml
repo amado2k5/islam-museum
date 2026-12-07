@@ -24,3 +24,5 @@ provenance:
   model: claude-fable-5-2
   run: maajim-batch-1-2026-11-20
 status: { review: published, completeness: 2, generated_by: "Claude Code" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/lisan-al-arab-dar-sadir] }

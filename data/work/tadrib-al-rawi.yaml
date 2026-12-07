@@ -22,6 +22,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tadrib-rawi-awwama-v5] }
   - { type: commentary_on, target: work/al-taqrib-wal-taysir, sources: [source/tadrib-rawi-awwama-v5] }
   - { type: mentions, target: work/muqaddimat-ibn-al-salah, sources: [source/tadrib-rawi-awwama-v5] }
   - { type: mentions, target: concept/adalat-al-sahaba, sources: [source/tadrib-rawi-awwama-v5] }

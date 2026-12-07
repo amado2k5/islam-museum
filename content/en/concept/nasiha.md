@@ -2,36 +2,43 @@
 id: concept/nasiha
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/nasiha.md}
 ---
-## Overview
-*Nasiha* (sincere counsel) is the wish for good for the one counselled, and doing good for him in intention and in deed. In the hadith of Tamim al-Dari it is said that "religion is sincere counsel": to God, to His Book, to His Messenger, to the leaders of the Muslims, and to their common folk. {cite:sahih-muslim}
+## Summary
+Advice is the intention to do good for those who are advised and to do good for them with good deeds, both willingly and in action. It is mentioned in the hadith of Tamim Al-Dari that 'religion is advice' for Allah, His Book, His Messenger, the Imams of the Muslims, and their common people. {cite:sahih-muslim}
 
-## Its meaning according to Ibn Rajab
-[[person/ibn-rajab|Ibn Rajab]] relates from al-Khattabi that the root of *nasiha* in the language is sincerity. For God it means soundness of belief in His oneness and sincerity of intention in worshipping Him; for His Book, belief in it and acting by what it contains; for His Messenger, affirming his prophethood and giving obedience to him in what he commanded and forbade; and for the common Muslims, guiding them to their interests. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
+## It means according to Ibn Rajab
+he conveys [[person/ibn-rajab|Ibn Rajab]] According to Al-Khattabi, the root of sincerity in the language is sincerity. It means the truth of belief in Allah's oneness and sincerity of intention in worshiping Him, the belief in His Book and acting upon it, the belief in His prophethood and the exercise of obedience to Him in what He commanded and forbade, and the general Muslim guidance towards their interests. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
 
-He relates from Ibn al-Salah a detailed account of the counsel due to each of these. He notes that counsel appears in the pledge of Jarir ibn Abd Allah: "on establishing prayer, giving the alms, and counsel to every Muslim." {cite:ibn-rajab-jami-ulum-hikam p.193-204}
+He narrates from Ibn al-Salah in detail the advice to all of them. He mentions the advice in the pledge of Jarir ibn Abdullah "to establish prayer, give zakat, and advise every Muslim." {cite:ibn-rajab-jami-ulum-hikam p.193-204}
 
-## Its standing
-Ibn Rajab relates from Abu Dawud that it is one of the hadiths on which jurisprudence turns, and from Muhammad ibn Aslam al-Tusi that it is one of the quarters of religion. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
+## Its status
+Ibn Rajab narrates from Abu Dawood that it is one of the hadiths on which jurisprudence revolves, and from Muhammad ibn Aslam al-Tusi that it is one of the quarters of the religion. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
 
-## Sincere advice in Sheikh Omar Abdelkafy's lessons (episode 1)
-The Sheikh recalls that religion is sincere advice, and lists those to whom it is owed: to God, to His messenger, to the leaders of the Muslims and to their common folk (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:30}
+## Advice in the Lesson of Sheikh Omar Abdul Kafi (Part One)
+The Sheikh mentions that religion is advice, and he lists those to whom the advice is directed: for God, His Messenger, the imams of the Muslims, and the general public. By the latter, he means the general Muslim community (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:30}
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
-The Sheikh holds that a Muslim who has advice to give should not expose the person; he takes the boy or the girl aside and speaks with them in private {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:43:30}.
+## From the lesson of Sheikh Omar Abdul Kafi: Quranic Interpretation (Episode 2)
+The Sheikh believes that if a Muslim has advice, it is not his duty to expose it; rather, he takes the boy or girl aside and speaks to him privately {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:43:30}.
 
-He advises a man whose wife is grieving for her late father to console her with gentle words that open the heart, since the father was her support and part of her, and she may weep for him a week or two {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:05:00}.
+He advises those whose wife is grieving her father's death to offer her comfort with words that open the heart, as the father was her support and part of it, and perhaps made him cry for a week or two {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:05:00}.
 
-He suggests that the husband speak well of the departed and pray that God grant us a good ending as He granted him, so that the wife feels he loves her and her heart inclines to him, for her father and her son are among the dearest people to her {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:06:00}.
+He suggests that the husband remind the late of the deceased of his good deeds with good deeds and pray to God to grant us a good ending as He did for him, so the wife feels that he loves her and her heart inclines towards him, as her father and son are among the most precious people to her {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:06:00}.
 
-He says there is a great difference between a tender word such as "may God have mercy on him" and a dry reproach, for the kind word leaves a reserve of affection {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:00}.
+He says that there is a big difference between saying a kind word to her like 'May God have mercy on him' and reproaching her with a dry reproach, for a kind word leaves a mark of affection {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:00}.
 
-He tells a humorous story of a man who was advised to go home after a quarrel, enter the kitchen and make his wife a cup of tea; he took the words literally and ended up sleeping in the hall (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:30}.
+A joke narrates about a man who advised him to return home, enter the kitchen, and make his wife a cup of tea after a dispute between them. He took the words literally and ended up sleeping in the living room. (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:30}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 6)
-The Sheikh tells of a wife who said to her husband that the faults were hers and that she was the one who should ask forgiveness. He ties this to God's saying about Zakariyya that He set right his wife for him, and understands from it that God sets each spouse right for the other {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:15:30}.
+## From Sheikh Omar Abdel Kafi's lesson: Quranic Interpretation (Episode 6)
+The Sheikh narrates from a wife who told her husband that the sins are hers and that she is the one who should seek forgiveness. He links this to God's statement about Zechariah that He has set his husband right for him, and from this, it is understood that God reconciles both spouses to the other. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:15:30}.
 
-He compares reform to a triangle with two sides, a base and an apex: one who wants to reform should not go to either side but to the apex, because reconciliation comes from above, that is, from first putting right one's relationship with God and not from changing the other party {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:00}.
+Reconciliation is likened to a triangle with two sides, a base, and a vertex: whoever seeks reconciliation should not go to either side but to the summit, because reconciliation comes from above, meaning from repairing the relationship with God first, not from changing the other side {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:00}.
 
-He relays a traditional saying of pious people to the effect that they put right what lay between them and their Lord, so God made peace between the wolf and the sheep (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:30}.
+And he quotes a saying from a righteous people that they reconciled what was between them and their Lord, so Allah reconciled between the wolf and the sheep (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:30}.
+
+## In the Encyclopedia of Islamic Content
+The card shows that God sent messengers and revealed the books to guide and advise people, and commanded people to advise one another so that they may succeed in this world and succeed in the Hereafter. Thus, advice was considered one of the virtues of deeds and a branch for the people of faith. {cite:islamenc 114/22420}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Advice" and classifies it under "Other." Its title is translated into English as "Advice/Sincerity," into Urdu as "Khair Khawahi," and into Indonesian as "Nasihat." {cite:terminologyenc 36587}

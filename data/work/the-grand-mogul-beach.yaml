@@ -17,6 +17,7 @@ genre: [catalogue]
 authors: [person/milo-cleveland-beach]
 language: language/english
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/beach-grand-mogul-1978] }
   - { type: about, target: concept/mughal-painting, sources: [source/beach-grand-mogul-1978] }
 sources: [source/beach-grand-mogul-1978]
 provenance:

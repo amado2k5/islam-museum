@@ -2,10 +2,15 @@
 id: person/salih-ibn-musarrih
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/salih-ibn-musarrih.md}
 ---
-## Overview
-Salih ibn Musarrih al-Tamimi, an ascetic who rose up in the year 76 AH. He had followers whom he taught the Qur'an in Dara, and in the land of Mosul and al-Jazira {cite:tabari-tarikh-abu-al-fadl j.6 p.216}.
+## Summary
+Saleh ibn Masrah al-Tamimi was a devout man who left in the year 76 AH. He had companions whom he would recite the Quran in Dara, the lands of Mosul, and the Arabian Peninsula. {cite:tabari-tarikh-abu-al-fadl j.6 p.216}
 
-## Notes for researchers
-- The museum's data holds nothing beyond this, and his biography needs an additional source. The year of the uprising in the summary is given as "seventy-six", and the date field in the data does not record it.
+
+## From "Al-A'lam"
+
+Al-Zarkali considers him the leader of the Safriyyah and the first to rise among them. {cite:al-aalam vol. 3 p. 197} He was devout and lived in the lands of Dara, Mosul, and the Arabian Peninsula. He called on his companions to go out, reject oppression, and strive against those who oppose them. {cite:al-aalam vol. 3 p. 197}
+
+Shabib ibn Yazid came to him and served as the commander of his army, and conflicts broke out between him and the Emir of the Peninsula, Muhammad ibn Marwan. {cite:al-aalam vol. 3 p. 197} Then Saleh was killed near Mosul, and he was killed by Al-Harith ibn Umair Al-Hamdani. {cite:al-aalam vol. 3 p. 197}

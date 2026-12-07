@@ -18,6 +18,7 @@ themes: [spirituality-and-sufism, history-writing-and-social-thought]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }
   - { type: mentions, target: person/al-fudayl-ibn-iyad, sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }
   - { type: mentions, target: person/al-junayd-ibn-muhammad, sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }
   - { type: mentions, target: person/hamdun-al-qassar, sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }

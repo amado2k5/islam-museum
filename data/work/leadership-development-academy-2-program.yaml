@@ -27,6 +27,7 @@ delivered: { by: person/tariq-al-suwaidan }
 language: language/arabic
 delivery_date_status: uploaded
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/maqasid-al-shariah, note: "ep01 (guest lecturer Essam Telima)", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-takhtit-al-istratiji, note: "ep02-ep05", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: concept/al-ruya-wa-al-risala, note: "ep04-ep05", sources: [source/assabile-tareq-al-suwaidan] }

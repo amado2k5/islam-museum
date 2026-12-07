@@ -2,15 +2,18 @@
 id: concept/dhurriyya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: draft
-provenance: { generated_by: "Devin (SWE-2 Medium)", model: swe-2-medium, run: bunuwwa-browser-b1, source: "source/tanzil-quran; source/sahih-al-bukhari; source/sahih-muslim" }
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/dhurriyya.md}
 ---
 ## Definition
-Dhurriyya in the Qur'an is the collective name for descendants — children and what branches from them — used by the servants in prayer ('my Lord, grant me from Yourself a goodly offspring; indeed You are the Hearer of supplication') and by God in praise of the prophets ('offspring, one of another; and God is Hearing and Knowing'), and set as a measure of trial: 'your wealth and your children are but a trial'. {cite:tanzil-quran}
+In the Quran, 'offspring' is a collective term for offspring — children and what derives from them — used by people in supplication: 'My Lord, grant me from Yourself good offspring. Indeed, You are the Hearer of supplication.' God uses it in praising the prophets: 'Descendants from one another, and Allah is All-Hearing, All-Knowing,' and He sets it as a measure of trial: 'Your wealth and your children are but a trial.' {cite:tanzil-quran}
 
-## Offspring between prayer and ruling
-Offspring carries two faces in the Qur'an: a blessing asked for and praised — the prayers of Zakariyya and the wife of Imran, 'our Lord, grant us from among our spouses and offspring comfort to our eyes' — and a charge to be led, for a child may be an enemy to his father on the last day if it turned him from God. Upon offspring stand the rules of inheritance: the male the share of two females, each parent a sixth, and the daughters their prescribed portions. {cite:tanzil-quran}
+## The offspring between prayer and wisdom
+The offspring in the Qur'an have two aspects: a blessing to be asked for and praised, like the prayers of Zechariah and the wife of Imran and 'Our Lord, grant us from our wives and offspring a delight of our eyes,' and a responsibility that is commanded. A child may be an enemy to his father in the Hereafter if he turns away from God. Inheritance rules are established over offspring: the male has the share of two females, the parents each have one-sixth, and the daughters have their fixed shares. {cite:tanzil-quran}
 
-## Dhurriyya in the browser
-Offspring enters the Bunuwwa Browser as its own family: Qur'an, hadith, seerah and harvested-book passages that name the dhurriyya, the lineage and the progeny, and the collective names Bani Isra'il and Bani Adam where they stand as descent and kinship rather than bare inheritance labels. {cite:tanzil-quran}
+## Atomic in the browser
+In the offspring browser, offspring are considered an independent family: passages from the Quran, Hadith, biography, books that mention offspring, lineage, and descendants, as well as the names of the Children of Israel and the Children of Adam, as they are descendants and kinship, not purely hereditary names. {cite:tanzil-quran}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Offspring" and classifies it under "Other." Its title is translated into Indonesian as "Zuriah." {cite:terminologyenc 6500}

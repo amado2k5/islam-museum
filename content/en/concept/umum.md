@@ -2,7 +2,11 @@
 id: concept/umum
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/umum.md}
 ---
 ## Summary
-In the lexicon, 'umum is the act of covering and including, from 'amma, to cover. Some usulis define it as the inclusion of individuals at once; al-Mazari defines a general statement as one that includes two things or more {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11875}. The general term (amm) is a word that applies to individuals of agreed limits in full, the particular (khusus) is its opposite, and the shared term (mushtarak) has two or more meanings used alternately {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11875} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11876}. The majority of usulis hold that a general text establishes its ruling over everything it covers unless a proof says otherwise; the rules of exception and its disputes are treated in the legal-theory appendix {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11876}.
+Generality is a verbal noun derived from 'am' (general), meaning to encompass and to be addressed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11875}. Some scholars of usul have defined it as encompassing individuals in a group, while Al-Mazari defined it as a statement that includes two things or more {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11875}. The general term refers to individuals who agree on boundaries in generality, specifically as opposed to general, while common is a term with two or more meanings interchangeably {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11875} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11876}. The majority of scholars of usul (usuli) hold that the general wording necessitates ruling on what it addresses unless there is evidence to the contrary. They differed regarding the rulings on specification and others in the Usuli supplement {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11876}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Common," classifying it under "Jurisprudence and its Principles, then Principles of Jurisprudence, then Legal Rulings." Its title is translated into English as "Inclusiveness," into Urdu as "Umm (a term in the principles of jurisprudence)," into French as "Généralité," and into Indonesian as "Umum." {cite:terminologyenc 64590}

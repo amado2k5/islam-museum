@@ -20,6 +20,7 @@ periods: [period/contemporary-era]
 regions: [egypt-nile]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mm-raaytu-allah-maarif-1976] }
   - { type: commentary_on, target: work/al-mawaqif-wal-mukhatabat, sources: [source/mm-raaytu-allah-maarif-1976] }
   - { type: about, target: person/al-niffari, sources: [source/mm-raaytu-allah-maarif-1976] }
 provenance:

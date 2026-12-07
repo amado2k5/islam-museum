@@ -2,8 +2,8 @@
 id: concept/niqab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/niqab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/niqab.md}
 ---
 ## Summary
 In language, the niqab is a mask that a woman wears over the nostrils to cover her face, and it is associated with a woman's private parts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15962} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15963}
@@ -18,3 +18,5 @@ The dislike of the niqab in prayer among the congregation, and the Maliki dislik
 Hanafis: The contract is valid if the veiled woman present indicates it or witnesses know her, and the precaution is to unveil her niqab, name, and lineage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965}
 Testimony against the veiled woman: The Hanafis permit it by name and lineage, the Malikis do not permit testimony against the unknown woman until the niqab is lifted, and the Shafi'is do not permit carrying the voice behind a veil, and they permit it with knowledge by the eye, name, and lineage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15966}
 
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'niqab' and classifies it under 'other.' Its title is translated into English as 'Niqab/Face veil,' into Urdu as 'niqab,' and into Indonesian as 'cadar.' {cite:terminologyenc 7378}

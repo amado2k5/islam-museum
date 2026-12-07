@@ -45,6 +45,7 @@ faith:
     note: "The Arabic article's infobox gives his school as Ahl al-Sunna wa-l-Jama'a; Wikidata's religion statement is only Islam and the English article names no school. One source only, so he is not yet recorded as sunni; a second independent source is needed (publication-standard faith rule)."
     sources: [source/wikipedia-abdul-hamid-kishk-ar, source/wikidata-abdul-hamid-kishk]
 relations:
+  - { type: authored, target: work/shorut-kobol-assalat, sources: [source/assabile-abdul-hamid-kishk] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-abdul-hamid-kishk-ar, source/wikipedia-abdul-hamid-kishk-en, source/wikidata-abdul-hamid-kishk] }
   - { type: died_in, target: place/cairo, sources: [source/wikidata-abdul-hamid-kishk] }
   - { type: critic_of, target: work/awlad-haratina, sources: [source/wikipedia-abdul-hamid-kishk-en, source/wikipedia-abdul-hamid-kishk-ar] }

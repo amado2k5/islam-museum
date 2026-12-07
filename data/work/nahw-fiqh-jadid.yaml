@@ -26,3 +26,5 @@ provenance:
   model: unknown
   run: ulama-books210-cat7
 status: { review: published, completeness: 2, generated_by: "Devin" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/openlibrary-nahw-fiqh-jadid-1996] }

@@ -2,19 +2,23 @@
 id: concept/tacrif-defining-and-announcing
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tacrif-defining-and-announcing.md}
 ---
-## Overview
-Ta'rif is making known and clear; the usulis use it for a definition that includes and excludes, and the jurists in the lexical sense. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
+## Summary
+Definition means information and clarification, which according to the scholars of principles is the comprehensive and prohibitive limit, while among jurists it is used in its linguistic sense. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
 
-## The gathering on the day of Arafat in towns
-Ibn Abbas and Amr ibn Huraith did it in Basra; Ahmad allowed it without recommending it, while Abu Hanifa and Malik disliked it and some called it an innovation. Raising the voice excessively in mosques on that day, or in other kinds of recitation, is disliked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5416} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
+## Definition of the Day of Arafah in the Cities
+Ibn Abbas and Amr ibn Harith used the definition in Basra, but Ahmad permitted it and did not recommend it. Abu Hanifa, Malik, and others who said it was an innovation disliked it. Excessive raising of voices in mosques is disliked on this day and elsewhere. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5416} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
 
-## Announcing a found thing
-Announcing a found thing is obligatory for the three imams, the sounder view for the Shafiis, whether the finder means to own it or keep it; one Shafii view makes it unnecessary when the intention is only to keep it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
+## Snapshot definition
+The catch must be defined according to the three Imams, which is the most correct according to the Shafi'is, whether one intends to possess or preserve it. There is a reason for the Shafi'is to say that it is not obligatory if the intention is to memorize. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
 
-## Identifying the claimed thing and the defendant
-Identifying the claimed thing and the defendant is a condition of hearing a claim by agreement, since the purpose of a claim is to bind to a right and a right cannot be enforced on something unknown. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
+## Definition of Defendant and Defendant
+Defining the claimed and defendant is a condition for hearing the case by agreement, because the benefit of the lawsuit is to enforce the truth, and obligation does not occur in the unknown. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
 
-## Reference
-The detail is in the entries on the found thing (luqata) and on claim (da'wa). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
+## Referral
+Details in the terms "snapshot" and "lawsuit." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Ta'rif" and classifies it under "Other." Its title is translated into English as "Defining/Identifying," into Urdu as "Ta'rif," and into Indonesian as "Pengenalan." {cite:terminologyenc 72511}

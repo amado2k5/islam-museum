@@ -23,6 +23,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nuzhat-al-nazar-itr-bushra-2011] }
   - { type: commentary_on, target: work/nukhbat-al-fikr, sources: [source/nuzhat-al-nazar-itr-bushra-2011] }
   - { type: made_in, target: place/cairo, sources: [source/nuzhat-al-nazar-itr-bushra-2011], note: "المؤلف ولد بالقاهرة وعاش بها؛ موضع التأليف لم يُصرّح به" }
   - { type: mentions, target: work/muqaddimat-ibn-al-salah, sources: [source/nuzhat-al-nazar-itr-bushra-2011] }

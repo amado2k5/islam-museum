@@ -2,13 +2,17 @@
 id: concept/simhaq
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/simhaq.md}
 ---
 ## Definition
-The simhaq is a thin membrane above the skull bone that separates the flesh from the bone. In the usage of most jurists it is a wound to the head that reaches that membrane, cutting the flesh without reaching the bone; the Malikis call it mulatta, and their simhaq is a wound that strips the skin from the flesh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9823}
+The samihaq is a thin layer above the skull bone that separates the flesh from the bone. In the terminology of the majority of jurists, it is the sap that reaches that scale, cutting the flesh but not reaching the bone. The Malikis call it 'al-malta', while the samihaq is what scrapes the skin off the flesh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9823}
 
-## Other head wounds
-Wounds to the face or head, the shijaj, vary by severity. Some do not reach the bone, such as the haritha (scratch), the dami'a (weeping), the damiya (bleeding), the ba'ida (incision), the mutalahima (deep flesh-tearing) and the simhaq; others reach the bone, such as the mudiha (which exposes the bone), the hashima (which breaks it), the ama (which reaches the brain lining) and the munaqqila (which displaces the bone pieces). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824}
+## Other glans
+Wounds on the face or head, i.e., the glans, vary from what has not reached the bone, such as the hernia, tear, blood, intubation, conjunction, and periosteum, and up to what reaches the bone, such as the muwdhah, al-hashima, ummah, and muqala. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824}
 
-## Ruling
-For most jurists the simhaq carries no fixed blood-money and no fixed arsh; a just assessment (hukuma) is owed for it, whether intentional or by error, because no text governs it and it is hard to measure. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824} The Malikis, and a view among the Shafi'is and a report from a Hanafi jurist named Muhammad, hold that retaliation is due for it when intentional, since it can be measured. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824} See the entries on blood-money and retaliation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824}
+## Overall Verdict
+Al-Samhaq is one of the disputes in which neither blood money nor bribes are obligatory, according to the majority of jurists. Rather, it is due to a just government, whether intentionally or accidentally, because there is no explicit text in it, and it is difficult to determine and estimate. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824} The Maliki school said this is the view of the Shafi'is and a narration from Muhammad from the Hanafis, that in their intentions, retribution is required to enable their accuracy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824} It is reviewed in the cases of blood money and retribution. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9824}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Samhaq' and classifies it under 'Other.' Its title is translated into English as 'Head injury reaching the Periosteum,' into Urdu as 'Head injury reaching the Periosteum,' into French as 'Périoste,' and into Spanish as 'Periostio.' {cite:terminologyenc 4999}

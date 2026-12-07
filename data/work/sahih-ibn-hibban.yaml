@@ -19,6 +19,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - { type: related_to, target: work/sahih-ibn-khuzayma, note: "ابن حبان تلميذ ابن خزيمة وتبعه في التزام الصحيح المجرد، ونقل ابن الملقن أن غالب صحيحه منتزع من صحيح شيخه {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 6, 13}", sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - { type: related_to, target: work/al-mustadrak-ala-al-sahihayn, note: "رتّب النقاد الكتب الثلاثة بعد الصحيحين: ابن خزيمة ثم ابن حبان ثم المستدرك {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 11}", sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - { type: related_to, target: work/al-majruhin-min-al-muhaddithin, note: "يحيل ابن حبان في خطبته على «المجروحين» لمن ترك حديثهم وأسباب الجرح العشرين {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 118, 126}", sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }

@@ -25,6 +25,7 @@ delivered: { by: person/abdul-hamid-kishk }
 sermon_type: "jumu'a"
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-abdul-hamid-kishk] }
   - { type: about, target: concept/shurut-qabul-al-salah, sources: [source/assabile-abdul-hamid-kishk] }
   - { type: about, target: practice/salah, sources: [source/assabile-abdul-hamid-kishk] }
   - { type: about, target: concept/tawadu, sources: [source/assabile-abdul-hamid-kishk] }

@@ -16,6 +16,7 @@ genre: [tafsir]
 authors: [person/muhammad-mutawalli-al-shaarawi]
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tafsir-sharawi-khawatir-scan-pp-501-1000] }
   - { type: authored_by, target: person/muhammad-mutawalli-al-shaarawi }
 periods: [period/modern-era]
 provenance:

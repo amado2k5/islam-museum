@@ -18,6 +18,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/nallino-albatenii-opus-astronomicum] }
 disciplines: [concept/astronomy]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nallino-albatenii-opus-astronomicum] }
   - { type: relies_on, target: work/al-zij-al-sabi, sources: [source/nallino-albatenii-opus-astronomicum] }
 sources: [source/nallino-albatenii-opus-astronomicum]
 provenance:

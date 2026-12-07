@@ -20,3 +20,5 @@ editions: ["Paul Luckey study/German translation, edited A. Siggel,Berlin1953, r
 sources: [source/kashi-mactutor, source/tdv-kashi-okten, source/iranica-kashi]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b60", source: "Actual scholarship on separate1424 work; original/edition not read, no manuscript shelfmark or primary transcription invented." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kashi-mactutor] }

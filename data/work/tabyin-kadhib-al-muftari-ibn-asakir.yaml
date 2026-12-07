@@ -24,3 +24,5 @@ provenance:
   run: explorer-ibn-asakir-1
 sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tarikh-islam-dhahabi] }

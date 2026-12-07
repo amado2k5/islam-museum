@@ -2,9 +2,16 @@
 id: person/halima-bint-al-harith
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/halima-bint-al-harith.md}
 ---
-## Overview
-Halima bint al-Harith al-Akbar ibn Abi Shamir al-Ghassani, king of the Arabs of Syria, was one of the kings' daughters of the Jahiliyya; to her are ascribed 'the day of Halima' among the days of the Arabs and 'the meadow of Halima' in the Syrian steppe where the battle was fought. {cite:al-aalam v.2 p.270}
+## Summary
+Halima bint al-Harith al-Akbar ibn Abi Shamir al-Ghassani, King of the Arabs of the Levant: One of the daughters of kings in the pre-Islamic era, she is attributed with the 'Day of Halimah' from the days of the Arabs and 'Marj Halimah' in the Syrian desert where the event took place. {cite:al-aalam v.2 p.270}
 
-They are named for her because she stirred her father's men to fight that day in the meadow, or because she brought out for them a mortar of perfume with which she scented them. She is the proverb 'the day of Halima is no secret', and among their sayings is 'more glorious than Halima'. {cite:al-aalam v.2 p.270}
+They were attributed to her because she incited her father's men to fight that day in the meadow, or because she brought them a camp where their fragrance was pleasant. Among them is the common proverb: "No day is a secret for Halimah," and among their proverbs is "More honorable than Halima." {cite:al-aalam v.2 p.270}
+
+## His News
+The day of Halima and Marj Halima in the Syrian desert is attributed to her. {cite:al-aalam vol. 2 p. 270}
+
+## What was stated in the source
+The proverb prevailed: 'More precious than Halima.' {cite:al-aalam vol. 2 p. 270}

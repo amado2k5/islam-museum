@@ -21,6 +21,7 @@ themes: [creed, scripture-and-its-sciences]
 periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kitab-al-tawhid-ibn-khuzayma-shahwan-1988] }
   - { type: mentions, target: group/jahmiyya, sources: [source/kitab-al-tawhid-ibn-khuzayma-shahwan-1988-study], note: "سبب التأليف ونقده الجهمية، الدراسة ص 47–48، 60" }
   - { type: mentions, target: concept/ruyat-allah, sources: [source/kitab-al-tawhid-ibn-khuzayma-shahwan-1988] }
   - { type: mentions, target: concept/shafaa, sources: [source/kitab-al-tawhid-ibn-khuzayma-shahwan-1988] }

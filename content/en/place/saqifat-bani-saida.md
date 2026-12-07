@@ -2,16 +2,20 @@
 id: place/saqifat-bani-saida
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/saqifat-bani-saida.md}
 ---
-## Overview
-The Saqifa of Banu Sa'ida is the shaded portico (saqifa) of Banu Sa'ida, where the Ansar gathered after the death of the Prophet, and where [[person/abu-bakr|Abu Bakr]] was given the pledge (bay'a). It is the site of [[event/saqifa|the Saqifa]], lies in [[place/medina|Medina]], and is attributed to [[group/banu-saida|Banu Sa'ida]]. {cite:samhudi-wafa-al-wafa p.221}
+## Summary
+The Saqifa of Banu Sa'idah is the shaded Sa'idah Sa'idah, where the Ansar gathered after the Prophet's death and pledged allegiance there. [[person/abu-bakr|Abu Bakr]]. And it is the place [[event/saqifa|The shed]], located in [[place/medina|City]], and is attributed to [[group/banu-saida|Bani Saada]]. {cite:samhudi-wafa-al-wafa p.221}
 
-## Its location
-Al-Samhudi considers it likely that it was beside the market of Medina, at what is known as Darb al-Suwayqa, in the quarter of Jarar Sa'd, the house of the kin of Sa'd ibn Ubada. He holds that it was not in the village of Banu Sa'ida by the well of Bud'a, as al-Mutri thought, because Sa'd was with his kin and the saqifa was at his house. {cite:samhudi-wafa-al-wafa p.221}
+## Its position
+Al-Samhudi suggests it was located near the city market at what is known as Darb al-Suwaiqa, in the Jarrar Saad neighborhood, the house of the tribe of Saad ibn Ubadah. He believes it is not in the village of Bani Sa'idah near the well of Bada'a as al-Matari thought, because Sa'd was with his group and the saqifah at his house. {cite:samhudi-wafa-al-wafa p.221}
 
-The saqifa is attested as a meeting place in the narration of Umar in al-Bukhari. {cite:sahih-al-bukhari 2462}
+The saqifah is considered a meeting place in the narration of Umar according to Al-Bukhari. {cite:sahih-al-bukhari 2462}
 
-## In Yaqut's Mu'jam al-buldan
+## In the dictionary of countries
 
-Yaqut explains that a saqifa in the language is a portico, a roofed structure with a porch or something like one, and that the name was kept to tell such things apart. Banu Sa'ida was a clan of the Ansar from the Khazraj, among them Sa'd ibn Ubada, who on that day neither pledged to Abu Bakr nor to anyone else, and who is reported to have died in Hawran. The saqifa at Medina was a shaded arbour where they sat, and it was there that Abu Bakr was pledged. {cite:mujam-al-buldan-sader-1995 3 p.228}
+Yaqut explains in language that the saqifah is an attribute, meaning any roofed structure that has a characteristic or similar one, and this name was associated to distinguish between things. Banu Sa'idah were a neighborhood of the Ansar from the Khazraj, including Sa'd ibn Ubadah, who did not pledge allegiance to Abu Bakr or anyone else on the day of the meeting. It is narrated that he died in Hauran. The saqifah in Medina was a shelter under which they sat, and Abu Bakr al-Siddiq was pledged allegiance there. {cite:mujam-al-buldan-sader-1995 3 p.228}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Saqifat Bani Sa'idah" and classifies it under "Places." Its title is translated into English as "Saqeefat Bani Saa'idah." {cite:terminologyenc 76088}

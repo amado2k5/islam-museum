@@ -17,3 +17,5 @@ wings: []
 sources: [source/mishkat-al-masabih]
 provenance: { layer: own-research, source: "Source record data/source/mishkat-al-masabih; work card created for sayyiat passage harvest", generated_by: "Devin (SWE-2 Flash High)", run: "sayyiat-mining-2" }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Flash High)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mishkat-al-masabih] }

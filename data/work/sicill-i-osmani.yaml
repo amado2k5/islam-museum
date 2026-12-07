@@ -22,6 +22,7 @@ themes: [history-writing-and-social-thought, politics-governance-and-authority]
 periods: [period/modern-era]
 regions: [anatolia-balkans]
 relations:
+  - { type: wrote_in, target: language/turkish, sources: [source/sicill-i-osmani] }
   - { type: mentions, target: person/abu-al-suud-afandi, sources: [source/sicill-i-osmani] }
   - { type: mentions, target: person/sheikh-edebali, sources: [source/sicill-i-osmani] }
 sources: [source/sicill-i-osmani]

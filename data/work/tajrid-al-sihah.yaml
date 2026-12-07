@@ -25,6 +25,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/jami-al-usul-arnaut-2016] }
   - { type: relies_on, target: work/sahih-al-bukhari, sources: [source/jami-al-usul-arnaut-2016] }
   - { type: relies_on, target: work/muwatta-malik, sources: [source/jami-al-usul-arnaut-2016] }
   - { type: mentions, target: concept/kutub-al-sitta, sources: [source/jami-al-usul-arnaut-2016] }

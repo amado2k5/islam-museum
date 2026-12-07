@@ -2,10 +2,14 @@
 id: place/nihawand
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/nihawand.md}
 ---
-## Overview
-Nihawand is a city in the mountains (al-Jibal). Al-Baladhuri mentions the day of Nihawand in the year 20 AH, when the Persians, the people of al-Rayy, Qumis, Isfahan, Hamadhan and al-Mahin gathered to Yazdegerd after his flight from Hulwan. He appointed Mardanshah dhu al-hajib over them. {cite:futuh-buldan-maarif-1407}
+## Summary
+Nahavand is a mountain city. Al-Baladhuri mentioned the day of Nahavand in the year 20, when the Persians, the people of Rayy, Qumis, Isfahan, Hamadhan, and Al-Mahin gathered to Yazdegerd after his escape from Helwan, and Mardanshah Dhu al-Hajib ordered them to do so. {cite:futuh-buldan-maarif-1407}
 
-## In Yaqut's Mu'jam al-buldan
-Yaqut describes Nihawand as a great city in the south of Hamadhan, three days away. He says that Abu al-Mundhir Hisham held that it was named Nihawand because the people found it as it was. It is also said to have been built by Noah, and that its name was Nuh-awand, which was shortened. Hamza says that its original form was Banu-hawand, meaning doubled goodness. Ptolemy placed it in the fourth clime, at longitude seventy-two and latitude thirty-six degrees, and Yaqut says it is the oldest city in the mountains. He records that it was conquered in the year 19 AH, though some say 20. {cite:mujam-al-buldan-sader-1995 5 p.313}
+## In the dictionary of countries
+Yaqut mentions Nahavand as a great city in the Qibla of Hamadhan, three days apart between them. It is mentioned that Abu al-Mundhir Hisham said it was called Nahavand because they found it as it is, and it is said to be built by Noah, and its name is 'Noah Awand,' so it was lightened. Hamza said: Its origin is 'Banu Hawand,' meaning double goodness. Ptolemy counted it in the fourth region, its length is seventy-two degrees and its width thirty-six degrees, and according to him, it is the most liberated city in the mountain. It is mentioned that its conquest was in the year 19, and it is said to be the year 20. {cite:mujam-al-buldan-sader-1995 5 p.313}
+
+## Definition
+It is a city in the mountain country. {cite:wafayat-ihsan-abbas vol. 1 p. 375} Its name was Nuh Awand, meaning 'Awnd built,' so they Arabized it and said: Nahavand. {cite:wafayat-ihsan-abbas vol. 1 p. 375}

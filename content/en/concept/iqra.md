@@ -2,30 +2,33 @@
 id: concept/iqra
 lang: en
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/iqra.md}
 ---
 ## Definition
-Iqra' means causing another to read; the jurists keep this lexical sense, whether the aim is listening and remembrance or teaching and memorisation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+Iqra' is the linguistic meaning of the meaning of reading; it is said: 'Recite something else.' The use of it by jurists does not go beyond its linguistic meaning, whether it is for the purpose of listening and remembrance or for teaching and memorizing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
 
-## Related terms
-Qira'a (reading) and tilawa (recitation) mean the same thing, and recitation is most often used for the Qur'an, though some take it to be wider. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
-Mudarasa is two people reading to each other in turn. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
-Idara is a group reading a portion each in turn. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+## Related words
+Recitation and recitation have the same meaning, and most of the recitation is for the Qur'an, although some have made it broader than reciting the Quran and others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+And studying is when a person reads to others and others reads over him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+The administration is that some of the group recite a piece, then others read what comes after it, and so on. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
 
-## General ruling
-Causing someone to recite for remembrance and for listening to the Qur'an, especially from a person with a good voice, is recommended. The jurists cite a report about Ibn Mas'ud in which the Prophet asked him to recite to him, and stopped him at a point in the surah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+## Overall Verdict
+Reciting with the intention of remembrance and listening to the Qur'an, especially from someone with a beautiful voice, is recommended. This is supported by a report from Ibn Mas'ud, in which the Prophet requested to be recited to him, and when he reached a part of the surah, he said to him: 'Sufficient is you.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
 
-Iqra' for teaching and memorisation is in general a communal obligation (fard kifaya) on those qualified to carry the religious sciences; what a person needs for himself is an individual obligation. Carrying them means keeping, teaching, reciting and verifying them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
+Recitation with the intention of teaching and memorization is, in general, one of the collective obligatory duties, which is to perform the sciences of Sharia by those who are qualified for them, and what a person needs within himself is obligatory upon him in person. By doing them, it means memorizing, reciting, reciting, and fulfilling them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
 
-Related rulings include taking payment for teaching; see the entries on teaching, hire and i'tikaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
+Various rulings relate to this, such as charging a fee, and their details are examined in (Education - Ijarah - I'tikaf). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
 
-## From the series Al Fawzu Al Moubeen
+## From the series of clear victories
 
-The Sheikh says that the subject of reading is very serious, because it defines a nation's culture against world culture. He says the first command that came with revelation was a command to read, and asks why many children dislike books, citing [[passage/quran-96-1|the first verse of Surah Al-Alaq]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:01:00}.
+The Sheikh says that the topic of reading is extremely serious because it defines the culture of the nation in relation to global culture. He mentions that the first command revealed by revelation was the command to read, and he wonders why many children hate the book, citing [[passage/quran-96-1|The first verse of Surah Al-Alaq]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:01:00}.
 
-He tells the story of the first revelation as the hadith narrates it, and asks how God would charge his Prophet with something the Prophet did not do well, given that he was unlettered; the recording gives this narration without a chain {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:07:00}. He lists three causes of forgetting: many sins, leaving the mind idle through constant reading, and not loving books {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:12:30}. He holds that little reading narrows the horizon, and that children have tied reading to the school textbook alone {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:15:00}.
+He narrates the story of the first revelation as narrated by the hadith, and wonders how God would assign His Prophet to a matter that the Prophet would not do well despite his illiteracy, and the narration here lacks a chain of transmission in the recording {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:07:00}. It is mentioned that forgetfulness has three causes: excessive sins, abandoning the use of the mind through continuous reading, and a lack of love for the Book {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:12:30}. He believes that lack of reading narrows horizons, and that children have linked reading solely to the textbook {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:15:00}.
 
-He holds that the nation is a nation of reading, and that every act, from prayer to dealing with people, begins with God's name {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:28:00}. He suggests that a reader summarise for his household what he has read at lunch or dinner, and holds that the nation is bound together by the book; he asks young people for the names of the Companions, and they know only a few {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:31:00}.
+He believes that the nation is a nation of reading, and that every action begins in the name of God, from prayer to dealing with people {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:28:00}. He suggests that the reader summarize what he has read to his family at the lunch or dinner table, see that the nation is connected through the Book, and ask the youth about the names of the Companions, as they know very little. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:31:00}.
 
-A viewer asked how a person can come to love reading. The Sheikh answers that people oppose what they do not know, and that many see no benefit in books because they do not know their value {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:41:00}.
+One viewer asked how a person loves to read, to which the sheikh replied that a person is hostile to what he does not know, and that many do not see benefit in books because they do not know its value {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:41:00}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Iqra," classifying it under "The Holy Quran and Its Sciences," then "General Quranic Studies," then "Etiquette of Qur'an Recitation and Its Carrier." Its title is translated into English as "Making someone read (the Qur'an)," into Urdu as "to teach, to teach us." To French, "Enseignement de la lecture," and to Spanish "Hacer leer." {cite:terminologyenc 247}

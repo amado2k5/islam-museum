@@ -2,40 +2,53 @@
 id: concept/yatim-fiqh
 lang: en
 source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: draft
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/yatim-fiqh.md}
 ---
 ## Summary
 
-Orphan (yatim). Lexically a single or unique thing, and the state of losing one's father; Ibn al-Sikkit says the orphan among people is from the father's side and among beasts from the mother's. Technically it is one whose father has died while still below puberty, on the hadith "there is no orphanhood after a dream of puberty". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968}
+Orphan
 
-Related terms: the child of fornication, the child of li'an and the foundling are each fatherless in a sense, but the orphan had a father, while the child of fornication had none in law, and the foundling may yet be found a father. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
+Definition: In the language, an orphan is an individual, and everything is valued by its equal. Orphan is the solitude or loss of the father. Ibn al-Sikkit said: The orphan among people is from the father's side, and among animals from the mother. In terminology, one whose father dies before puberty, according to the hadith 'does not complete after wet dreaming.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968}
 
-Kindness to orphans: they must be cared for and treated with kindness, on the Prophet's saying "I and the one who sponsors an orphan are like these two", and God forbids humiliating or wronging orphans, on the verse in surah al-Duha (verse 9). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
+Related terms: child of adultery (see child of adultery, p. 1), and the connection between them is that both have no father, except that the child of adultery had no legal father, and the orphan had a father. And the child of li'an, and the connection is that the orphan lost his father after he was born, and the child of li'an had no legitimate father. And the illegitimate one, and the connection is that the foundling may appear to him, but the orphan has lost his father after he was born. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
-The guardian may teach the orphan and send him to school, since it is part of his good; he may apprentice him to a trade if that is good for him; the hadith of Jabir: "what you would beat your son for, beat him for, without shielding your property with his property". The guardian must feed the orphan lawful food only. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
+Kindness to the orphan: It is necessary to care for them, show them kindness, and be kind to them, as the Prophet said, "I and the one who sponsors the orphan are like these," and God forbade oppression, humiliation, and oppression. The evidence for this is the words of God Almighty in Surah Ad-Duha (verse 9). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
-The guardian's dealings with the orphan's property are limited by good judgement and interest; their rules are under the entry on bequest (i'sa). Trading with the orphan's property has three cases: the guardian trades for himself, for the orphan, or gives it to a partner on profit-sharing; the opinions are under i'sa, wisaya and wilaya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
+The guardian has the right to educate the orphan and hand him over to the office because it is in his interest, and it is permissible for him to convert to Islam in a profession if it is in his interest, as in the hadith of Jabir: "From what you used to harm, your child is not protected from your wealth by his wealth." The guardian must feed the orphan lawful and not feed him the unlawful. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
-Maintenance: if the orphan has property, the guardian maintains him fairly, without extravagance or stinginess; if not, the duty falls on his relatives; if he has neither property nor relatives, the treasury maintains him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17970}
+The guardian's actions regarding the orphan's property: restricted by consideration and interest, and their controls are considered under the term 'isa'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
-Recovering expenses from a rich orphan: the Hanafis and Shafi'is treat the guardian as a volunteer, unless he calls the outlay a loan and gives notice of his claim. Zakariyya al-Ansari says a mother who spends on her rich child from her own property may claim back if she witnesses it when unable to reach a judge, otherwise there are two views. The Malikis allow the guardian to recover what he spent in fairness, if he said he spent in order to recover it, whether witnessed or not. The Hanbalis accept the guardian's word on fair spending unless it is shown false or contrary to custom. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17970}
+Trading in the orphan's property: There are three cases: the executor trades the orphan's property for himself, or transfers it to the orphan, or pays it to someone who works in it for speculation. The opinions of jurists consider the appointment of guardianship and guardianship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
-The guardian's fee: all agree that if a fee is fixed for the guardian's work he may take it, rich or poor; the jurists differ on whether he may take one that was not fixed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
+Spending on an orphan: If he has wealth, the guardian must spend on him in a kind manner, not extravagance or restriction. If he has no wealth, he should spend it on his relatives; if he has no money or relatives, he should spend it on the public treasury. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17970}
 
-Hiring out the orphan or his property: the guardian may hire the orphan out to another, hire him for himself, hire himself to the orphan, or let the orphan hire himself out; he may also let out the orphan's property to another or to himself. See guardianship and hire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
+The guardian's return of what he spent on a wealthy orphan: The Hanafis and Shafi'is said the guardian is like a father who is a donor, unless he testifies that what he spent is a loan that can be repaid by him. Zakariya al-Ansari said: If a mother spends on her wealthy child from her wealth, she must be repaid if she testifies when she is unable to reach the judge; otherwise, they are twofold. The Malikis said to the guardian that he should reclaim from the orphan what he spent in a good manner if he says, 'I only spent to repay him,' whether he testifies or not. The Hanbalis explicitly accepted the guardian's statement about spending kindly unless it is known to be false or contrary to custom. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17970}
 
-Pledging the orphan's property: it may be pledged for a debt owed by the child or for a debt owed by the guardian; the jurists' views are under guardianship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
+The executor takes the fee: Jurists agree that if a fee is imposed on the executor in return for carrying out the guardianship, he may take it, whether rich or poor. They differ regarding the ruling on receiving the fee if it is not imposed on him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
 
-Gifts of the orphan's property: a gift without return is void by agreement; a gift for return is disputed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Orphan lease and orphan's property: The matter branches up to the point where the guardian leases the orphan's own property to another or for himself, or leases himself to the orphan, or rents the orphan's own property, and the orphan's property is leased to another or to the custodian himself. Details are considered in guardianship and leasehold. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
 
-Zakat on the orphan's property: the jurists differ on whether it is due; see zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Mortgaging the orphan's property: It can either be owed to the minor or to the executor. Jurists' opinions consider guardianship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
 
-Marrying the orphan: the jurists differ on whether the guardian may marry him or her off, and on whether an orphan may choose to annul a marriage on coming of age; see marriage and puberty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Gift of an orphan's property: If it is without compensation, it is not permissible by consensus of jurists; if it is for consideration, jurists differ on it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
-Share of orphans in the spoils: the majority hold that orphans have a share of the fifth of the spoils, on the verse of surah al-Anfal (verse 41). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Zakat on the orphan's wealth: Jurists differ on the obligation of zakat on the orphan's wealth, and consider zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
-Share of orphans in the fay: the majority hold the fay is not divided into fifths but belongs to all Muslims for their interests; a group holds that it is divided and its fifth spent as the fifth of spoils is, including on orphans. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Marriage of an orphan: Jurists differ regarding the ruling on his marriage, and they have detailed considerations regarding marriage. They differ in choosing the orphan after reaching puberty to annul the marriage, and the issue of puberty is considered. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
-Release of an orphan from restriction: his property is handed to him when he comes of age and is found sound in judgement, on the verse of surah al-Nisa (verse 6). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Orphans' share of one-fifth of the spoils: The majority of jurists hold that orphans have a share of one-fifth of the spoils, based on the words of Allah Almighty in Surah Al-Anfal (verse 41). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
-A bequest to orphans: the Hanafis, Malikis and Shafi'is hold that if a bequest is made to "the orphans of such a family", it is valid when they can be counted, since they are then identified; it is valid as with a bequest to the orphans of this street or this house. If they cannot be counted, the bequest is valid and is spent on the poor among them for the Hanafis and Shafi'is, since spending it on the rich would void it for unknown beneficiaries. The Hanafis and Hanbalis and one Shafi'i view treat rich and poor alike, since the word orphan applies to any child whose father has died. The Hanbalis hold the bequest valid for rich and poor alike, since a bequest to the rich is also an act of piety. The Shafi'is and Hanbalis say that a bequest to orphans does not include the child of fornication or of li'an, nor, for the Shafi'is, the foundling. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17973}
+Orphans' share from the wig: Jurists differ regarding the khums of the wheat. The majority hold that the khums is not to be spent on the benefit of all Muslims, while one group holds that khums is given to those to whom one-fifth of the war is spent, including orphans. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+
+Lifting the barrier from an orphan: He lifts the barrier from him and delivers his property when he reaches an adult age, as Allah says in Surah An-Nisa (verse 6). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+
+Wills for orphans: The Hanafis, Malikis, and Shafi'is hold that bequests to 'orphans of so-and-so's sons' are permissible if they are confined, because it is made for them with their belongings, and it is valid as if he bequeathed to the orphans of this house. Even if they are not confined, the will is permissible and given to their poor according to the Hanafis and Shafi'is, because if it were given to the wealthy, it would be invalidated due to ignorance. Some argued that being young and being alone from one's father is the greatest cause of need. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17973}
+The rich and the poor are considered equal according to the Hanafis, Hanbalis, and one of the Shafi'i schools, because in language, an orphan is one whose father has died before reaching puberty, and the meaning is not related to wealth or poverty. The Hanbalis consider the will valid and applied equally to both the poor and the rich, because the will for the rich is a means of drawing near to God. The Shafi'is and Hanbalis have stated that the will for an orphan does not include the child of adultery or those exiled by li'an, whereas according to the Shafi'is, it does not include the foundling. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17973}
+
+## In the Encyclopedia of Islamic Content
+The card mentions that Sharia encourages caring for the rights of orphans and makes them among the best deeds, defining an orphan as a child who has not reached puberty and has lost his father. No one who has lost his mother or father after reaching maturity is not included. {cite:islamenc 114/22442}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Yatim' and classifies it under 'Other.' Its title is translated into English as 'Orphan,' into Urdu as 'Yatim,' and into Indonesian as 'Anak Yatim.' {cite:terminologyenc 36605}

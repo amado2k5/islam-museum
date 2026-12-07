@@ -2,26 +2,29 @@
 id: building/bani-zurayq-mosque
 lang: en
 source_lang: ar
-translators: []
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-23)", model: "Devin", run: devin-building-23 }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/building/bani-zurayq-mosque.md}
 ---
 
-## Summary
-A draft card for the Bani Zurayq Mosque; no book text covering the building directly was read in this pass.
+## Conclusion
+Preliminary card for Bani Zureiq Mosque; no texts directly addressing the building were read during this tour.
 
-## Setting and context
-The record classifies the mosque among Arabian landmarks of the prophetic era and cites Hasan Ibrahim's political history and the islamenc encyclopedia. Searches of the available texts surfaced no passage naming the mosque.
+## Location and Context
+The record records that the mosque was one of the landmarks of the Arabian Peninsula around the Prophetic era, citing the history of political Islam and the Encyclopedia of Islamic Content. Available texts searched for his name, but he did not appear in the historical indexes of Hassan Ibrahim or in the texts read.
 
 ## In the texts
-No book passage about the mosque could be quoted in this pass; the page remains minimal until a readable source is verified.
+No written excerpt was found in this tour quoting the mosque; the page remains with minimal published content until a readable source is verified.
 
-## Curatorial notes
-- Recorded sources: Hasan Ibrahim's history and islamenc; no mosque entry appeared in the first's read text, and islamenc is a card site with no local book text.
-- The recorded Wikidata item (Q20425069) is left for the reviewer.
+## Notes for Investigators
+- Recorded sources: History of Hassan Ibrahim and Encyclopedia of Islamenc; no entrance to the mosque appears in the first readable text, and Encyclopedia Islamenc page cards no locally available written text.
+- The recorded Wikidata data (Q20425069) was left to the investigator without expansion.
 
-## Earlier text
-The page text before this revision, kept unchanged:
+## Previous text
+The page text before this review is saved as it was:
 
 ### In the Encyclopedia of Islamic Content
-The card identifies Bani Zariq Mosque as an old mosque that was south of the Prophet’s Mosque in Medina, and mentions that it is also called the Mosque of the Race, and that the Prophet held a race near it in preparation for jihad, and that it is located west of the court complex near Abdul Mohsen bin Abdul Aziz Road {cite:islamenc 103/5379}.
+The card identifies Bani Zurayq Mosque as an old mosque that was south of the Prophet's Mosque in Medina. It mentions that it is also called Al-Sabq Mosque, and that the Prophet established a pre-emptive prayer near it in preparation for jihad. It is located west of the Courts Complex near Abdul Mohsen bin Abdulaziz Road. {cite:islamenc 103/5379}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Banu Zurayq Mosque' and classifies it under 'Places.' Its title is translated into English as 'Banu Zurayq Mosque.' {cite:terminologyenc 76041}

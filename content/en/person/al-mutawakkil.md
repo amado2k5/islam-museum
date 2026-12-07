@@ -2,34 +2,52 @@
 id: person/al-mutawakkil
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/al-mutawakkil.md}
 ---
-## Overview
-[[person/al-mutawakkil|Al-Mutawakkil ala Allah]], an Abbasid caliph, given the allegiance of the elite at the moment of al-Wathiq's death, and then the allegiance of the common people at the decline of the sun. {cite:tabari-khayyat-part3 scan 98}
 
-## The allegiance
-Al-Tabari says that the allegiance of the elite to al-Mutawakkil was at the moment of al-Wathiq's death, and that the common people gave him the allegiance at the decline of the sun. {cite:tabari-khayyat-part3 scan 98}
+## Summary
+[[person/al-mutawakkil|Al-Mutawakkil Ala Allah]] The Abbasid Caliph was pledged allegiance to him by the private pledge at the time of al-Wathiq's death, then by the general pledge at sunset {cite:tabari-khayyat-part3 مسح 98}.
 
-## His sons and the offices
-Al-Mutawakkil appointed his two sons to the posts and districts named in the book, among them prayer, the aides, the judgeship, the grievances and the land-tax. {cite:tabari-khayyat-part3 scan 126}
+## Allegiance
+Al-Tabari mentions that the special pledge to Al-Mutawakkil occurred at the time of Al-Wathiq's death, and that the common people pledged allegiance to him at sunset {cite:tabari-khayyat-part3 مسح 98}.
 
-## Movements
-He went out to al-Mada'in in Jumada al-Ula, after the affair of Ibn al-Bu'ayth had ended. {cite:tabari-khayyat-part3 scan 110}
+## His children and business
+Al-Mutawakkil appointed his two sons to the tasks and matters mentioned in the book, including prayer, assistance, judiciary, grievances, and taxation {cite:tabari-khayyat-part3 مسح 126}.
 
-## His secretaries and men
-He made Ubayd Allah ibn Yahya ibn Khaqan his secretary. He sent his son al-Mu'tazz to visit Ishaq ibn Ibrahim in his illness, together with [[person/bugha-al-shirabi|Bugha al-Shirabi]]. {cite:tabari-khayyat-part3 scan 135} {cite:tabari-khayyat-part3 scan 131}
+## Mobility
+Al-Mutawakkil went out to Al-Mada'in in Jumada al-Awwal, after the end of Ibn al-Ba'ith's command {cite:tabari-khayyat-part3 مسح 110}.
 
-## Notes for researchers
-- The events here are from the first volume of al-Tabari (the third part in Khayyat's edition), extracted by reading the specified pages. Most of the material has not been put in chronological order because the years are not readable in the scanned text.
-- Some reports on garbled pages were left out, among them page 188 (his question to Bugha about the affair), and the page images need to be checked.
-- References are to scan page numbers, not to the printed pagination.
-- The entry is very partial; a full biography of his caliphate was not written because the other pages have not been read.
+## His Book and His Men
+Al-Mutawakkil wrote Ubaidullah bin Yahya bin Khaqan {cite:tabari-khayyat-part3 مسح 135}. He sent his son Al-Mu'tazz to visit Ishaq ibn Ibrahim during his illness, along with [[person/bugha-al-shirabi|Bagha Al-Sharabi]] {cite:tabari-khayyat-part3 مسح 131}.
 
-## For Sprouts
-Al-Mutawakkil ala Allah was an Abbasid caliph, acclaimed in a private pledge at the hour of al-Wathiq's death then by the public at midday. He gave his sons charge of the works including prayer, the guard, justice, grievances and the kharaj, and went out to al-Mada'in after the Ibn al-Ba'ith affair ended.
+## Notes for Researchers
+- The events here are from the first volume of Al-Tabari (the third section in Khayyat's edition), and were extracted by reading the specified pages; most of the material is not chronically arranged because the years are not read in the OCR.
+- I excluded from the article news on confused pages, including page 188 (his question was about the matter), and page images need to be reviewed.
+- References are by the scan page number, not by printed numbering.
+- The material is very partial; no full translation of his succession was written due to not reading the other pages.
 
-## For Explorers
-Al-Mutawakkil ala Allah, an Abbasid caliph, was acclaimed in a private pledge at the hour of al-Wathiq's death and then by the public at midday, as al-Tabari records. He gave his sons charge of the works and districts named in the book — among them prayer, the guard, justice, grievances and the kharaj. He appointed Ubayd Allah ibn Yahya ibn Khaqan as secretary, and sent his son al-Mu'tazz with Bugha al-Sharabi to visit Ishaq ibn Ibrahim in his illness. He went out to al-Mada'in in Jumada al-Ula after the Ibn al-Ba'ith affair ended.
+## For the buds
+Al-Mutawakkil 'ala Allah was an Abbasid caliph. The private pledge was pledged allegiance at the time of al-Wathiq's death, then the general pledged allegiance to him at sunset. His two sons took over the roles of prayer, assistant, judiciary, grievances, and taxation, and left for the cities after the end of Ibn al-Ba'ith's decree.
 
-## For Scholars
-Al-Mutawakkil ala Allah, an Abbasid caliph, was acclaimed in a private pledge at the hour of al-Wathiq's death and then by the public at midday, as al-Tabari records. Al-Mutawakkil gave his sons charge of the works and districts named in the book — among them prayer, the guard, justice, grievances and the kharaj. He appointed Ubayd Allah ibn Yahya ibn Khaqan as secretary, and sent his son al-Mu'tazz with Bugha al-Sharabi to visit Ishaq ibn Ibrahim in his illness. Al-Mutawakkil went out to al-Mada'in in Jumada al-Ula after the Ibn al-Ba'ith affair ended.
+## For explorers
+Al-Mutawakkil 'ala Allah was an Abbasid caliph; a special pledge was made to him at the time of al-Wathiq's death, then a general pledge was made to him at sunset, as mentioned by al-Tabari. He appointed his two sons to the roles and responsibilities mentioned in the book, including prayer, assistance, judiciary, grievances, and taxation. He appointed Ubayd Allah ibn Yahya ibn Khaqan as a trustee, and sent his son al-Mu'tazz to visit Ishaq ibn Ibrahim during his illness along with Bagha al-Sharabi. He went out to Mada'in in Jumada al-Awwal after the end of Ibn al-Ba'ith's order.
+
+## For Learners
+Al-Mutawakkil 'ala Allah was an Abbasid caliph; a special pledge was made to him at the time of al-Wathiq's death, then the general pledge was given to him at sunset, as mentioned by al-Tabari. Al-Mutawakkil appointed his two sons with the duties and responsibilities mentioned in the book, including prayer, support, judiciary, grievances, and taxation. He appointed Ubayd Allah ibn Yahya ibn Khaqan; he sent his son al-Mu'tazz to visit Ishaq ibn Ibrahim during his illness along with Bugha al-Sharabi. Al-Mutawakkil went out to Mada'in in Jumada al-Awwal after the end of Ibn al-Ba'ith's decree.
+
+## From the 'Deaths of Notables'
+## His Biography
+Al-Mutawakkil succeeded Al-Wathiq Billah, and Ibn Abi Dawud joined the caliphate at the beginning of his caliphate. {cite:wafayat-ihsan-abbas vol. 1 p. 84} Al-Mutawakkil appointed his son Muhammad ibn Ahmad as judge in place of Ibn Abi Dawad. {cite:wafayat-ihsan-abbas vol. 1 p. 85}
+
+## From the 'Deaths of Notables'
+## His News
+Al-Mutawakkil married his three children in the house. {cite:wafayat-ihsan-abbas vol. 1 p. 411} Al-Mutawakkil Ahmad bin Hamdoun was exiled to Tikrit. {cite:wafayat-ihsan-abbas vol. 1 p. 412}
+
+## From the 'Deaths of Notables'
+## His News
+Al-Mutawakkil ordered the summoning of Dhu al-Nun al-Misri. {cite:wafayat-ihsan-abbas vol. 1 p. 429} Al-Mutawakkil recommended a man known as a giraffe to take care of Dhu al-Nun. {cite:wafayat-ihsan-abbas vol. 1 p. 429}
+
+## From the 'Deaths of Notables'
+## His News
+Al-Mutawakkil ordered that Husayn ibn al-Dahhak be with him and stay with him. {cite:wafayat-ihsan-abbas vol. 2 p. 166} Al-Mutawakkil gave ten thousand dirhams to carry to Al-Husayn ibn al-Dahhak. {cite:wafayat-ihsan-abbas vol. 2 p. 167}

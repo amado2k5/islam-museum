@@ -27,3 +27,5 @@ provenance:
  source: source/youtube-muftimenkofficial
 status: { review: draft, completeness: 1 }
 sources: [source/youtube-muftimenkofficial]
+relations:
+  - { type: wrote_in, target: language/english, sources: [source/youtube-muftimenkofficial] }

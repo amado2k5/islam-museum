@@ -2,14 +2,18 @@
 id: concept/intihab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/intihab.md}
 ---
 ## Definition
-Intihab in the lexical sense is taking a thing by raid and plunder; the jurists define it as taking a thing by force in contest. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3456}
-It differs from theft by stealth, which relies on speed and concealment; from usurpation, which applies only to a thing that may not be taken; and from pilfering the booty before division. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3456}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3457}
+Linguistically, 'niṭab' means taking something by raid or plunder, and jurists defined it as taking something by force, i.e., by overpower. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3456}
+It differs from embezzlement, because embezzlement depends on the speed of taking and concealment, and plundering is not concealed, and from usurpation, because usurpation only occurs in forbidden taking, and looting may occur in cases where it is permissible, and in cases of theft, which is taking from the spoils before division. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3456}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3457}
 
-## Kinds and rulings
-- Taking what the owner has not allowed: forbidden by agreement, and it carries discretionary punishment, as a kind of usurpation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3457}
-- Taking what the owner has thrown open, such as the sweets thrown over a bride: the jurists differ; al-Shawkani forbids it, others dislike it, and the Hanafis, al-Sha'bi and al-Hasan al-Basri allow it while holding that leaving it is better. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3457}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
-- Taking what the owner allowed to be shared equally, such as food at a banquet: forbidden, since taking more than one's share is unlawful eating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
-- Effect: one who takes what the owner has allowed owns it by taking it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
+## Its Types and Rulings
+- A type not preceded by permission from the owner, which is unanimously forbidden and requires discretionary punishment. It is a type of usurpation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3457}
+- A type preceded by permission from the owner, such as looting the scattered scattered on the bride's head. There is disagreement: some forbade it out of prohibition, like Al-Shawkani, some out of dislike, and some permitted it, like Al-Hasan Al-Basri, Al-Sha'bi, and the Hanafis, and they said it is preferable. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3457}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
+- The owner permitted it so that people would be equal in it, such as food at a feast, so it is forbidden, because whoever takes more than his right has taken it unlawfully. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
+- Its effect: The plunderer owns what he plundered from what the owner permitted him to take, because it is permissible. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Looting,' classifying it under 'Jurisprudence and its Principles,' then 'Hudud,' then 'Hudud' (Punishment for Theft.' Its title is translated into English as 'Looting,' into Urdu as 'forcibly snatched, looted,' into French as 'Pillage,' and into Spanish as 'Expoliar.' {cite:terminologyenc 6685}

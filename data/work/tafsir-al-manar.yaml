@@ -17,6 +17,7 @@ composed: { hijri: "0317-01", precision: month, status: tradition, derived: fals
 wings: []
 periods: [period/modern-era]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tafsir-manar-v01] }
   - { type: authored_by, target: person/rashid-rida }
 provenance:
   layer: own-research

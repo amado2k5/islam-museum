@@ -2,27 +2,31 @@
 id: concept/tadhkiya-slaughter
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tadhkiya-slaughter.md}
 ---
 ## Summary
-Tadhkiya is the lawful cause that makes the flesh of a land animal, one fit to be slaughtered, allowed to eat. It covers slaughter, the thrust into the base of the camel's neck, wounding an animal beyond reach, and hunting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4910} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
+Animal slaughter is a reason for permitting the eating of animals that would be slaughtered, including slaughter, slaughtering, slaughtering, and hunting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4910} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
 
 ## Definition
-Tadhkiya means completing a thing and slaughter; the saying "the slaughter of the unborn is the slaughter of its mother" uses the word. In law it is the cause that makes eating a land animal lawful by choice. For the Hanafis it is the lawful way that keeps the animal pure and makes its flesh, or its hide and hair if inedible, lawful to use. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4910}
+In linguistics, 'tadhkiyah' is a verbal noun 'dhakiyya,' meaning to complete something and slaughter, as in the hadith: 'The zakat of the fetus is the zakat of its mother.' In terminology, it is the reason leading to the permissibility of eating wild animals by choice, and according to the Hanafis, the legitimate way to maintain the animal's purity and its eating is lawful, or to benefit from its skin and hair if it is not eaten. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4910}
 
-## Kinds
-- Slaughter (dhabh): cutting the windpipe from the inside at the joint between neck and head; it is slaughter by choice and narrower than tadhkiya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
-- Nahr: thrusting into the hollow at the base of a camel's neck and chest, cutting the veins low in the neck; it is another form of slaughter by choice. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
-- Aqr: wounding an animal that cannot be reached, anywhere on its body; it is slaughter by necessity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
-- Hunting (sayd): killing a wild animal by sending an arrow, a dog or a falcon. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
+## Its Types
+- Slaughter: cutting the throat from the inside of the joint between the neck and the head, which is the zakat of choice, and it is more specific than the tadhkiyya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
+- Al-Nahr: the stab of a camel in the waist between the base of its neck and chest, which is the cutting of the veins at the bottom of the neck. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
+- Al-'aqr: wounding an animal that cannot be stabbed anywhere on its body, and it is a necessary wound. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
+- Hunting: Kill the soul of a wild animal by sending an arrow, dog, or falcon. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
 
-## Ruling
-Tadhkiya allows the flesh of a permitted animal that is fit to be slaughtered, whether by slaughter, thrust or wounding. Fish and locusts are lawful without tadhkiya, since they are not of the kind slaughtered. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
+## Overall Verdict
+Meat consumption is a reason for permitting eating meat of non-forbidden animals that would be slaughtered, whether by slaughter, slaughtering, or slaughtering. As for what is not slaughtered, such as fish and locusts, they are permitted without consumption. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
 
-## Conditions on the one who slaughters
-The jurists require that the one who slaughters be a Muslim or a People of the Book. The Hanafis, Malikis and Hanbalis, and one view of the Shafi'is, require him to be discerning, able to understand naming God and slaughter; the sounder Shafi'i view does not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
-Most jurists require naming God at the time of slaughter, unless one has forgotten; the Shafi'is hold naming recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
+## Conditions of the Feeder
+According to jurists, the condition for the one who is made with a 'mudhaqi' is that he must be Muslim or a Book, while according to the Hanafis, Malikis, and Hanbalis—which is a narration among the Shafi'is—that he must be distinguished and capable of naming and slaughtering. In the more apparent view of the Shafi'is, distinction is not required. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
+The majority of jurists require naming at the time of the slaughter unless one forgets it, and the Shafi'is have recommended it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
 
-## The instrument
-Slaughter is lawful with any sharp instrument that cuts, such as iron, copper, gold, wood, stone or glass. A tooth or nail still attached to the body is not lawful by agreement; if detached, the jurists differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
-The rules are treated in the chapters on hunting, slaughter and sacrifice; the Malikis treat them under the heading of slaughter. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
+## Slaughtering Machine
+Slaughtering is permissible with anything that causes injury, such as iron, copper, gold, wood, stone, and glass. It is not permissible to use a standing tooth and nail by agreement, but there is a difference of opinion about the two separated items. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
+And the rulings of zakhdhiya in the chapters of hunting, sacrifices, and sacrifices, and the Malikis mentioned them in the chapter on zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Tadhkiyah," classifying it under "Jurisprudence and its Principles, then Foods and Drinks, then Tadhkiyah." Its title is translated into English as "Slaughtering," into Urdu as "Dhab Karna," and into Indonesian as "Penyembelihan Hewan." {cite:terminologyenc 7270}

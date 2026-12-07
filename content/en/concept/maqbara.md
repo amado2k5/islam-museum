@@ -2,23 +2,26 @@
 id: concept/maqbara
 lang: en
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/maqbara.md}
 ---
 ## Summary
-A cemetery is the place of graves, and a grave is the place where a dead person is buried. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14908}
+In language, a cemetery is the place of graves, and the grave is the place where the deceased is buried. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14908}
 
-## Prayer in a cemetery and funeral prayer there
-The Hanafis dislike prayer in a cemetery, as a likely place of impurity, unless a place is set aside for prayer with no grave or impurity. The Malikis allow it in a cemetery whether kept up or decayed. The Shafi'is hold it invalid in a cemetery known to have been dug up, and valid with reprehension where digging is not known; the Hanbalis hold it invalid in any cemetery. On funeral prayer in a cemetery, the Hanafis and one report from Ahmad find no harm, while the Shafi'is and Hanbalis in one view dislike it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14908} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14909}
+## Praying in it and praying for the funeral in it
+The Hanafis dislike praying in cemeteries because they are likely to be impure, except in a place prepared for prayer where there is no grave or impurity. The Malikis permit it in a well-established or studied cemetery. According to the Shafi'is, it is not valid for them to dig up a buried grave whose exhumation has been verified, but it is valid with dislike in cases where it has not been properly exhumed. The Hanbalis do not accept it at all in a cemetery. Regarding funeral prayers in it: the Hanafis and Ahmad's opinion is permissible, while the Shafi'is and Hanbalis dislike it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14908} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14909}
 
-## Recitation, walking and staying the night
-The majority of Hanafis, Shafi'is and Hanbalis do not dislike reciting the Qur'an in cemeteries and consider it recommended; the Malikis dislike it. Walking in sandals is not reprehensible for the majority, but the Hanbalis dislike it. The Shafi'is dislike staying the night in a cemetery without need, for its loneliness; the Hanafis dislike sleeping beside a grave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14909} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14910}
+## Reading, walking, and sleeping
+The majority of the Hanafi, Shafi'i, and Hanbali schools do not dislike reading the Qur'an in graves but rather recommend it, and the Malikis disliked it. Walking in sandals is not disliked by the majority, but the Hanbalis dislike it. The Shafi'is dislike spending the night in a cemetery without necessity due to its solitude, while the Hanafis dislike sleeping at the grave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14909} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14910}
 
-## Use of the land once the dead have decayed
-For the Hanafis, once a body has turned to dust another may be buried in the same grave, and the ground may be sown or built upon; Malik distinguishes earlier and newer graves. For the Hanbalis sowing and building are allowed once the body has become bones, provided the founder's condition is not broken. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14910}
+## Benefiting from its land and the lessons of the dead
+According to the Hanafis, if the deceased becomes soil, it is permissible to bury someone else in their grave, plant it, and build upon it. Malik distinguishes between what has been presented and what has been found. According to the Hanbalis, planting and building is permissible if the deceased becomes a dump, unless the condition of the endower is violated. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14910}
 
-## Trees, boundaries and endowment
-The Hanafis dislike cutting green plants in a cemetery but allow dry ones, and hold that a cemetery can serve as a boundary if it is a mound. Ownership of trees depends on whether the land was a cemetery before or after the tree grew. If a cemetery is endowed for one group, the sounder Shafi'i view confines burial to that group, while the Malikis require the founder's condition to be kept. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14910} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14911} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14912}
+## Trees, borders, and endowments
+The Hanafis dislike cutting wet plants from the cemetery and permit dry plants, and they consider the cemetery to be a hadd if it is a hill. The ownership of the growing trees according to them depends on whether the land is before or after the cemetery. In cemetery endowments, everyone is buried there, and if the donor's condition is exclusive to a group, the more correct view is that it applies to them, while the Malikis require fulfilling the endower's condition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14910} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14911} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14912}
 
-## Relieving oneself there
-The Shafi'is and Hanbalis forbid relieving oneself in cemeteries; the Hanafis dislike it, and Ibn 'Abidin takes the dislike as close to forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14912}
+## Relieving oneself in it
+The Shafi'is and Hanbalis forbid relieving oneself in graves, while the Hanafis dislike it, while Ibn Abidin considers the dislike to be forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14912}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated encyclopedia of Islamic terms and dictionaries lists this entry as 'cemetery' and classifies it under 'Other.' Its title is translated into English as 'Cemetery,' into Urdu as 'cemetery,' into French as 'Cimetière,' and into Indonesian as 'Pekuburan.' {cite:terminologyenc 7344}

@@ -17,6 +17,7 @@ genre: [prose, panegyric]
 authors: [person/zuhuri]
 language: language/persian
 relations:
+  - { type: wrote_in, target: language/persian, sources: [source/zebrowski-deccani-painting-1983] }
   - { type: about, target: person/ibrahim-adil-shah-ii, sources: [source/zebrowski-deccani-painting-1983] }
 sources: [source/zebrowski-deccani-painting-1983]
 provenance:

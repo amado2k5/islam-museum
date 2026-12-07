@@ -19,6 +19,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/mongol-post-mongol]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
   - { type: relies_on, target: work/al-kashshaf, note: "إمامه في تفسيره الكشاف، كما يقول المحقق {cite:tafsir-nasafi-tahqiq-2018-v1 p. 16}", sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
   - { type: relies_on, target: work/anwar-al-tanzil, sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
   - { type: relies_on, target: work/tabsirat-al-adilla, sources: [source/tafsir-nasafi-tahqiq-2018-v1] }

@@ -1,0 +1,10 @@
+id: person/al-hirashi
+class: person
+label: { ar: "الهراشي" }
+summary:
+  ar: "كان الهراشي عالماً بالأدب من أهل كاث في خوارزم، ألف كتاباً في التصريف ورسائل ونظم، وله شرح لديوان المتنبي موجود في خزانة شستربتي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-75" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-diuan-al-matnabi-08e7e8ef13cf, note: "شاهد المصدر: له ⁦(شرح ديوان المتنبي - خ)⁩ في شستربتي — vol. 6 p. 275", sources: [source/al-aalam] }

@@ -2,8 +2,8 @@
 id: concept/al-rabb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-rabb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/al-rabb.md}
 ---
 ## Summary
 "Lord" in Arabic speech comes in various meanings, including the master who is obeyed among them, the one who reconciles something, and the owner of something, all of which refer to these three meanings. Al-Tabari combined the three meanings in his interpretation of "Lord of the Worlds," saying: God is the master who has no equal, the reformer commands His creation with His blessings bestowed upon them, and the owner who owns creation and command. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
@@ -22,3 +22,6 @@ It is mentioned among the places of the name in the Qur'an: [[passage/quran-1-2|
 The card defines the name 'Lord of the Worlds' as the Master, the Owner who reforms others and nurtures all His creation through management and various blessings. It quotes Al-Tabari in its meaning, stating that Ibn Taymiyyah and Al-Sharbasi are mentioned in the names {cite:islamenc 104/1637}.
 
 It is mentioned among the places of the name in the Qur'an: [[passage/quran-1-2|1:2]]، [[passage/quran-2-131|2:131]]، [[passage/quran-5-28|5:28]] {cite:islamenc 104/1637}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Al-Rab" and classifies it under "The Most Beautiful Names." Its title is translated into English as "Ar-Rabb (The Lord)," into Urdu as "Rabb," into Turkish as "Er-Rab," and into Indonesian as "Ar-Rabb (Tuhan)." {cite:terminologyenc 177172}

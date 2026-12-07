@@ -16,6 +16,7 @@ themes: [trade-and-finance, politics-governance-and-authority]
 regions: [arabia]
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nccah-islamic-coins-brochure] }
   - { type: about, target: concept/larin-currency, sources: [source/nccah-islamic-coins-brochure] }
   - { type: about, target: concept/propaganda-coins, sources: [source/nccah-islamic-coins-brochure] }
   - { type: mentions, target: concept/islamic-glass-weights, sources: [source/nccah-islamic-coins-brochure] }

@@ -20,6 +20,7 @@ themes: [ethics-and-character]
 periods: [period/contemporary-era]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/rijal-hawl-al-rasul-muqattam-1994] }
   - { type: relies_on, target: work/al-isaba-fi-tamyiz-al-sahaba, sources: [source/rijal-hawl-al-rasul-muqattam-1994] }
   - { type: relies_on, target: work/al-istiab, sources: [source/rijal-hawl-al-rasul-muqattam-1994] }
   - { type: relies_on, target: work/hilyat-al-awliya, sources: [source/rijal-hawl-al-rasul-muqattam-1994] }

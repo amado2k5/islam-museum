@@ -27,6 +27,7 @@ periods: [period/contemporary-era]
 regions: [levant-iraq]
 sensitivity: polemical
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/silsila-sahiha-maarif-v1] }
   - { type: mentions, target: event/conquest-constantinople-857, sources: [source/silsila-sahiha-maarif-v1] }
   - { type: mentions, target: concept/khilafa-rashida, sources: [source/silsila-sahiha-maarif-v1] }
   - { type: mentions, target: person/ibn-khuzayma, sources: [source/silsila-sahiha-maarif-v1] }

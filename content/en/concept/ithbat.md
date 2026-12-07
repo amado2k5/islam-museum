@@ -2,31 +2,35 @@
 id: concept/ithbat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ithbat.md}
 ---
 ## Summary
-Ithbat in the lexicon means treating a thing as lasting, settled or sound. In the jurists' usage it is the establishment, before the judge in his session, of a lawful proof of a right or a fact. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1505}
+In language, 'affirmation' is a verbal noun meaning to always consider something stable or correct. In the words of jurists, it is the establishment of legal evidence before the judge in his judicial chamber regarding a right or fact. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1505}
 
-## Aim
-The aim is that the claimant obtains his right or is protected from interference. Where a claim is properly established and the defendant withholds the right or interferes with it without right, the judge stops him and returns the right to the claimant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1505}
+## Its purpose
+The ultimate proof is for the plaintiff to obtain their right, or to prevent any objection to it. If the claim is proven in its legitimate form and it is found that the defendant is denying or unjustly opposing the right, the judge will prevent it and transfer it to its claimant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1505}
 
-## Burden of proof
-The four schools agree that proof lies on the claimant, on the saying: the proof is for the claimant and the oath is for the one who denies. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1505} The jurists explain that proof belongs to the claimant because he asserts a hidden matter, while the oath belongs to the defendant because he holds to the apparent state. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1506}
+## Who is tasked with proof?
+There is no disagreement among the four schools that proof is required from the claimant, as he said: "The proof is on the claimant, and the oath is on the one who denies." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1505} Jurists have clarified that the burden of proof is on the plaintiff because he claims something hidden, and the oath belongs to the defendant because he adheres to the apparent meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1506}
 
-## Kinds of proof
-Confession is the strongest proof, since a sane person is unlikely to lie against himself. The Hanafis rank it above testimony and the Malikis hold it more eloquent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1508} Testimony binds all people and is a collective duty to bear, and a personal duty to give when called. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1509}
+## Types of Evidence
+Confession is the strongest evidence for the absence of accusation in it, and the Hanafis consider it superior to testimony, while the Malikis consider it more explicit than that. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1508} Testimony is a transgressive proof for all people, performed after endurance, and it is a collective obligation in endurance and obligatory in performance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1509}
 
-## Judging on one witness with an oath
-Malik, al-Shafi'i and Ahmad allow judgement on one witness with an oath in property and what leads to property. The Hanafis, al-Thawri, al-Awza'i and most Iraqi jurists refuse it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1507} Those who refuse argue that accepting one witness with an oath adds to the text, and that addition to the text is abrogation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1510}
+## Judiciary by witness and oath
+Malik, Al-Shafi'i, and Ahmad permit the judiciary by the witness with the oath regarding property and what belongs to it, but the Hanafis, Al-Thawri, Al-Awza'i, and the majority of the people of Iraq prohibit this. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1507} Opponents argued that accepting a single witness with the oath is an addition to the text, and that adding to the text is abrogation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1510}
 
-## The oath and the right to require it
-The judge administers the oath at the claimant's request. Abu Yusuf excepts several cases where the oath is given without request. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1511} An oath about one's own act is sworn outright, while an oath about another's act is sworn to knowledge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1512} The oath may be strengthened by naming divine attributes, according to those who allow it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1514}
+## The oath and the right to swear
+The oath was taken by the judge at the plaintiff's request, and Abu Yusuf made exceptions in cases where the oath was taken without request. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1511} Swearing by the act of the soul is done by the certainty, and the oath by the act of another is done by knowledge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1512} The oath may be considered to be severe, attributed to Allah Almighty, according to those who permit severity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1514}
 
-The denier's oath ends the dispute at once according to the Hanafis, Shafi'is and Hanbalis; if the claimant later produces proof, it is judged. The Malikis treat it as ending the dispute outright. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1512} The defendant may ransom the oath or settle over it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1513} The jurists also discuss mutual oaths between parties who disagree about price or goods, the return of the oath, and refusal to swear. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1515}
+The dispute is severed immediately according to the Hanafis, Shafi'is, and Hanbalis; if the plaintiff submits evidence afterward, the ruling is made accordingly. According to the Malikis, the dispute is terminated absolutely. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1512} The defendant may redeem the oath and reconcile it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1513} Jurists have discussed alliances between the parties to the sale when they differ over the price or the sold item, returning the oath, and refusing to do so. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1515}
 
 ## Other means
-According to the Hanafis, a judge may rule on his own knowledge in rights of people, but only within the time and place of his judgeship. Their settled view for later times is that this is not followed, because of the corruption of judges. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1517} A judge may also rule on decisive circumstantial evidence; the commentator Ibn al-Qayyim cites cases in which the Companions ruled on such evidence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1518}
+The judge may rule according to his knowledge according to the Hanafis at the time and place of his judgment, regarding the rights of people, and this opinion is the accepted view among them in our time due to the corruption of judges. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1517} The judge rules based on conclusive evidence, and Ibn al-Qayyim cited incidents in which the Companions ruled based on evidence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1518}
 
-A letter from one judge to another is accepted by the Malikis and Shafi'is in property, in punishments for crimes and in retaliation, and by the Hanbalis in property and what aims at property, but not in a fixed penalty owed to God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1519} Handwriting and seal are accepted once their authenticity is secure and no doubt attaches to them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1520}
+The judge's letter to the judge is accepted by the Malikis and Shafi'is regarding property, hudud, qisas, and all rights of people, while according to the Hanbalis it is accepted regarding money and what is meant by money, and it is not accepted in hudud for Allah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1519} The authority of the handwriting and seal is relied upon to verify the authenticity of the writing and the absence of doubt. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1520}
 
-The three imams rule on lineage by the opinion of trackers (qafa), while the Hanafis do not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1520} Judgement may follow the opinion of skilled experts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1521} Continuity of an earlier state (istishab) is accepted by most Malikis, Hanbalis and Shafi'is in both denial and affirmation, while the Hanafi view is divided. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1521} Homicide oaths (qasama), custom, lots and physiognomy are treated in their own entries. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1522}
+The ruling is based on the opinion of Al-Qafah regarding the establishment of lineage among the three Imams, contrary to the Hanafis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1520} The opinion of the knowledgeable is based on the opinion of those who are skilled and skilled. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1521} Istishab is considered an authority by the majority in negation and affirmation, but the Hanafis differ on this matter. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1521} Al-Qasama, custom, lot, and insight are separated in their respective places. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1522}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Proof," classifying it under "Jurisprudence and its Principles, then Judiciary, then Claims and Evidence." Its title is translated into English as "Substantiation," into Urdu as "Presenting Evidence for One's Claim," into French as "Confirmation," into Spanish as "Al Izbat (confirmación, comprobación)," and Indonesian as "Pembuktian." {cite:terminologyenc 5677}

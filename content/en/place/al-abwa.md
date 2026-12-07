@@ -2,19 +2,24 @@
 id: place/al-abwa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/al-abwa.md}
 ---
-## Overview
-Al-Abwa: a site between Mecca and Medina, where [[person/amina-bint-wahb|Amina bint Wahb]], the mother of the Prophet, died on her way back from Yathrib to Mecca ([[event/death-of-amina|the death of Amina]]). {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168}. Al-Idrisi mentions it as a station on the pilgrimage road, about twenty-seven miles from al-Juhfa. {cite:nuzhat-al-mushtaq-2002 p.142}.
 
-## In The Sealed Nectar
-The book says that after a month Amina set out from Yathrib to return to Mecca, that illness overtook her at the start of the road and pressed upon her, and that she died at al-Abwa between Mecca and Medina. [[person/abd-al-muttalib|Abd al-Muttalib]] then took the boy back to Mecca. {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}.
+## Summary
+Al-Abwa' is a place between Mecca and Medina, where she died [[person/amina-bint-wahb|Amina bint Wahb]] Umm al-Nabi while returning from Yathrib to Mecca ([[event/death-of-amina|Safe Death]]) {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168}. Al-Idrisi mentions him as a house on the pilgrimage route about twenty-seven miles from Al-Juhfa. {cite:nuzhat-al-mushtaq-2002 p.142}.
+
+## In sealed nectar
+The book mentions that when Amina closed Yathrib after a month, illness followed her and persisted early on the journey, so she died with her parents between Mecca and Medina, and returned [[person/abd-al-muttalib|Abdul Muttalib]] With the boy to Mecca {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}.
 
 ## What is not mentioned here
-The book does not mention her grave or a later visit by the Prophet to it. What the hadith books report of his visiting his mother's grave needs a source that can be read and quoted.
+The book does not mention her grave nor the Prophet's visit to him later; what is mentioned in hadith books about visiting his mother's grave requires a source to be read and quoted.
 
 ## For young visitors
-Al-Abwa is a small village on the road between Mecca and Medina. The Prophet's mother, Amina, died there when he was a boy of six.
+Al-Abwa is a small village on the road between Mecca and Medina. There, the Prophet's mother Amina died when he was six years old.
 
-## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), signed W. Montgomery Watt, describes al-Abwa' as a place on the road from Mecca to Medina, 23 miles from al-Juhfa in the territory of the Banu Damra of Kinana. Some authorities say the name really belonged to a mountain there. Muhammad's mother Amina is commonly said to have died at al-Abwa' on her way back from Medina to Mecca and to be buried there, though some say she was buried in Mecca (al-Tabari). The first expedition from Medina in which Muhammad himself took part was to al-Abwa' and the nearby Waddan. When the Meccans marched on Medina in 3/625, some proposed to dig up Amina's body, but most opposed this. {cite:encyclopaedia-of-islam-2 vol. 1 p. 188}
+## Islamic Encyclopedia: What is stated in the article
+The Islamic Encyclopedia (second edition, signed by W. Montgomery Watt) describes Al-Abwa as a place on the road from Mecca to Medina, 23 miles from Al-Juhfa, in the land of Banu Damrah in Kinana. Some scholars believe the name was for a mountain there. It is commonly said that Amina, the Prophet's mother, died in Al-Abwa, returning from Medina to Mecca and was buried there, and it is said she was buried in Mecca (Al-Tabari). The first campaign from Medina in which the Prophet personally participated was to Al-Abwa and the nearby Wodan. When the people of Mecca marched on Medina in the year 3 AH (625 AD), some proposed exhuming Amina's grave, but most opposed this. {cite:encyclopaedia-of-islam-2 vol. 1 p. 188}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title 'Al-Abwaa' and classifies it under 'Places.' Its title is translated into English as 'Al-Abwaa'. {cite:terminologyenc 75885}

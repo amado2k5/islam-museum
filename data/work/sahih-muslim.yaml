@@ -25,6 +25,7 @@ wings: [words]
 themes: [scripture-and-its-sciences]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-muslim] }
   - { type: part_of, target: concept/kutub-al-sitta, sources: [source/sahih-muslim] }
 provenance: { layer: own-research, source: "Sahih Muslim source record (al-Maktaba al-Rashidiyya, Delhi 1376 AH)", generated_by: "Devin (SWE-2 High)", run: "hadith-section-1", canon: "Encyclopaedia of Islam 2, vol. 7, article Muslim b. al-Hadjdjadj, PDF pp. 745-746, written by Claude Sonnet 5.5, run canon-cornerstones-21" }
 external_ids:

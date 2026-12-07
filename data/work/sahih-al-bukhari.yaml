@@ -25,6 +25,7 @@ wings: [words]
 themes: [scripture-and-its-sciences]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-al-bukhari] }
   - { type: part_of, target: concept/kutub-al-sitta, sources: [source/sahih-al-bukhari] }
 provenance: { layer: own-research, source: "Sahih al-Bukhari source record (Deoband 1384–1387 AH edition)", generated_by: "Devin (SWE-2 High)", run: "hadith-section-1", canon: "Encyclopaedia of Islam 2nd ed., vol. 1 al-Bukhari, Muhammad b. Isma'il, PDF pp. 1360-1361, and vol. 3 Hadith, PDF pp. 32-36, written by Claude Sonnet 5.5, run canon-cornerstones-21" }
 external_ids:

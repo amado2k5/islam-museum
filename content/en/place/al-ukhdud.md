@@ -2,12 +2,16 @@
 id: place/al-ukhdud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/al-ukhdud.md}
 ---
 ## Overview
-al-Ukhdud: the trench dug for the People of the Trench mentioned in the Holy Qur'an. According to Ibn Fadl Allah al-Umari, it is in [[place/najran|Najran]] in Yemen. {cite:umari-masalik-1924 p.232}
+Al-Akhdud: the trench dug for the trench mentioned in the Holy Quran. According to Ibn Fazlullah Al-Omari, it is in [[place/najran|Najran]] In Yemen. {cite:umari-masalik-1924 p.232}
 
-It is connected with [[event/massacre-of-najran|the massacre of Najran]], being the site of the trench. {cite:umari-masalik-1924 p.232}
+is associated with [[event/massacre-of-najran|Najran Massacre]], as it is the location of the trench. {cite:umari-masalik-1924 p.232}
 
-## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Anagrana/Negram» (Pleiades no. 39286), classed as ruin and settlement, with activity attested from 30 BCE to 2099 CE. Recorded names include «Anagrana», «Negram» and «Negrana». It describes the place as a large archaeological site in the Najran oasis of present-day Saudi Arabia, known as al-Ukhdud. {cite:pleiades 39286}
+## In the Pliades Index
+The statement, the open register of ancient sites, lists this site under the title 'Anagrana/Nigram' (Pleiades No. 39286), classified as ruins and settlement, documenting activity from 30 BC to 2099 AD. The registered names include 'Anagrana,' 'Nigram,' and 'Nagrana.' The site is described as a large archaeological site in the Najran Oasis in present-day Saudi Arabia, known as the Okhdood. {cite:pleiades 39286}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Al-Ukhdood' and classifies it under 'Places.' Its title is translated into English as 'Al-Ukhdood (The Ditch).' {cite:terminologyenc 75845}

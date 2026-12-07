@@ -25,6 +25,7 @@ delivered: { by: person/ragheb-al-sergani }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-ragheb-el-sergani] }
   - { type: about, target: concept/islam-and-the-rise-of-civilisation, sources: [source/assabile-ragheb-el-sergani] }
   - { type: about, target: concept/ilm-al-tarikh, sources: [source/assabile-ragheb-el-sergani] }
   - { type: about, target: concept/sunnat-allah, sources: [source/assabile-ragheb-el-sergani] }

@@ -25,6 +25,7 @@ themes: [scripture-and-its-sciences, law-and-courts]
 periods: [period/gunpowder-empires]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/subul-salam-hallaq-ibn-al-jawzi-v1] }
   - { type: commentary_on, target: work/bulugh-al-maram, sources: [source/subul-salam-hallaq-ibn-al-jawzi-v1] }
   - { type: relies_on, target: work/fath-al-bari, sources: [source/subul-salam-hallaq-ibn-al-jawzi-v1] }
   - { type: relies_on, target: work/al-minhaj-sharh-sahih-muslim, sources: [source/subul-salam-hallaq-ibn-al-jawzi-v1] }

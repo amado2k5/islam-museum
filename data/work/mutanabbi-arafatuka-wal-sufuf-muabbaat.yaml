@@ -21,4 +21,5 @@ provenance: { layer: own-research, source: "ديوان المتنبي، دار �
 sources: [source/diwan-mutanabbi-dar-beirut-1983]
 status: { review: published, completeness: 2 }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/diwan-mutanabbi-dar-beirut-1983] }
   - {type: mentions, target: person/sayf-al-dawla, sources: [source/diwan-mutanabbi-dar-beirut-1983], note: 'Stated in the summary of work/mutanabbi-arafatuka-wal-sufuf-muabbaat: "when Sayf al-Dawla drew up the army"'}

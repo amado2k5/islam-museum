@@ -2,26 +2,29 @@
 id: concept/salat-al-jamaa
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "Islamic Content Encyclopedia cards 114/20783 and 114/22407 (existing page, kept); al-Kasani, Bada'i al-Sana'i, vol. 1, book of prayer, on the congregation (PDF pp. 662-663)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/salat-al-jamaa.md}
 ---
-## Overview
-Congregational prayer is a great rite of Islam. In al-Kasani's Bada'i al-Sana'i, a Hanafi work, it is one of the distinguishing features of this community, and its meaning in law is the link between the imam and the follower. {cite:islamenc 114/20783} {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
+## Summary
+Congregational prayer is a great ritual of Islam, and according to the Hanafis in "Bada'i' al-Sana'i'," it is a characteristic of this nation, and its legal meaning is the connection between the imam and the follower. {cite:islamenc 114/20783} {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
 
-## In the Islamic Content Encyclopedia
-The card says congregational prayer is a great rite of Islam and that Muslims agree that performing the five daily prayers in mosques is among the most emphasised acts of obedience. It says it is obligatory in the mosque for the five prayers on capable men, at home and on journey, as an individual duty, and in another card it counts it among the best acts of obedience and a branch of faith through which Muslims earn great reward and benefits for the individual and for society. {cite:islamenc 114/20783} {cite:islamenc 114/22407}
+## In the Encyclopedia of Islamic Content
+The card mentions that congregational prayer is a great ritual of Islam, and that Muslims have agreed that performing the five daily prayers in mosques is among the most emphasized acts of obedience. It states that it is obligatory in the mosque for men capable of traveling and in urban life, and in another card, it is considered one of the best acts of worship and a branch of faith through which Muslims earn great reward and benefits for both the individual and society. {cite:islamenc 114/20783} {cite:islamenc 114/22407}
 
-## Al-Kasani's definition
-al-Kasani says that jama'a in language means a division among people, its plural being jama'at, and that in law its reality is the link formed between imam and follower; it is one of the particular features of this community, like Friday prayer, the two festival prayers, the two eclipse prayers and the prayer for rain. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
+## Definition according to Al-Kasani
+Al-Kasani says that in language, 'congregation' means the difference between people, and its plural is congregations, and its reality in Islamic law is the connection between the imam and the follower. It is one of the characteristics of this nation, such as Friday prayers, the two Eids, the two eclipses, and seeking rain. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
 
-## Its beginning
-He says the first of mankind to pray in congregation was the Messenger of God, that the first performance was in Mecca and its public practice in Medina, since it is established that [[person/jibril|Jibril]] prayed with the Prophet and the Companions on the morning after the Night Journey. He adds that the Prophet afterwards prayed with Ali, and also with [[person/khadija|Khadija]]. So it was legislated in Mecca on the morning after that night, and what some say about it being legislated in Medina is taken to mean its public practice. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
+## Its Origins
+Al-Kasani mentions that the first to lead a group of people to pray was the Messenger of God, and that the first act was in Mecca and its display in Medina, as it is established that [[person/jibril|Gabriel]] He prayed with the Prophet and the companions on the morning of Isra. He adds that the Prophet used to pray after Ali and also prayed at [[person/khadija|Khadija]]. It was established in Mecca on the morning of the night of Isra, and what some have said about it being established in Medina is interpreted as the intention to show it. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
 
-## Its legal basis
-He says it rests on the Book, the Sunna and consensus. For the Book he gives the verse on the prayer in fear, [[passage/quran-4-102|al-Nisa 102]]: the argument is that God commanded it in fear, so in safety it is all the more so. For the Sunna he cites the reports that have come on the matter. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663} Among them he gives the report of the two Sahih collections that congregational prayer is better than the prayer of one praying alone (al-fadhdh) by twenty-seven degrees; the pages read break off at the variant that says twenty-five. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
+## Its legitimacy
+He says it is legislated by the Book, the Sunnah, and consensus. As for the Book, it is a verse about the prayer of fear [[passage/quran-4-102|Women 102]], and the reasoning is that Allah commanded it in fear, so in safety it is preferable. As for the Sunnah, it is based on the reports related to that. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663} Among the reports reported in the two Sahihs is that congregational prayer is better than the singular prayer by twenty-seven degrees, and the pages read are cut off by twenty-five degrees according to the narration mentioning it. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
 
-## On whom it is required
-al-Kasani says it is obligatory on free people able to attend without hardship, so it is not required of women, children, the insane, slaves, the paralysed, a person with a hand and foot cut off on opposite sides, an old man who cannot walk, or the sick. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663} He gives reasons: women's going out to congregations is a source of temptation; children and the insane are not capable of the obligation of prayer; slaves are spared so that their masters are not harmed by loss of the benefit due to them; the paralysed and the others named with them cannot walk; and the sick can do it only with hardship. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663} On the blind man, he says scholars agree it is not required if he has no guide, and that if he has a guide the same holds according to Abu Hanifa. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
+## Who is it supposed to be?
+Al-Kasani says it is obligatory for free people who are able to do it without any hardship; it is not obligatory on women, children, the insane, slaves, the disabled, the amputated hand, the man from the opposite side, the elderly who cannot walk, or the sick. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663} This is explained by the fact that women going out to groups is a fitnah, that boys and insane people are not qualified to perform the obligation of prayer, that slaves are forced to harm their mawwales by withholding their rightful benefits, that the disabled and those with them cannot walk, and that the sick can only do so out of embarrassment. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663} Regarding the blind man, he says they unanimously agreed that if he does not find a leader, it is not obligatory upon him, and if he finds a leader, it is the same according to Abu Hanifa. {cite:badai-sanai-ilmiyya-v1 PDF pp. 662-663}
 
-## Whose positions these are
-This is al-Kasani's account of the Hanafi position in his book; the pages read do not set out the other schools' views on whether it is obligatory, and the encyclopedia card above states its ruling in one place only. The museum therefore does not choose between positions.
+## Percentage of Statements
+This is Al-Kasani's presentation of the Hanafi school in the book, and the read text does not present the opinions of other imams regarding its obligation. The encyclopedia before him suffices to present its ruling in one place. Therefore, the museum does not favor the opinions.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Congregational Prayer," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Worship, then Prayer, then the Virtue and Rulings of Congregational Prayer." Its title is translated into English as "Congregational prayer," into Urdu as "Prayer with Jama'at," into French as "La prière en groupe (Salât Al Jamâ'ah)," into Turkish as "Cemaatle Kılınan Namaz," and into Indonesian as "Salat berjamaah." {cite:terminologyenc 545}

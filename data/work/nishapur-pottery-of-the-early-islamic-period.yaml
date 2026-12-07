@@ -17,6 +17,7 @@ authors: [person/charles-k-wilkinson]
 language: language/english
 structure: "Foreword; colour plates; Introduction (history of Nishapur, the excavated sites, coins); 1 Buff Ware; 2 Color-splashed Ware; 3 Black on White Ware; 4 Polychrome on White Ware; 5 Slip-painted Ware with Colored Engobe; 6 Opaque White Ware and Its Imitations; 7 Opaque Yellow Ware; 8 Ware with Yellow-staining Black; 9 Monochrome Ware; 10 Chinese Wares; 11 Alkaline-glazed Ware and Its Molds; 12 Unglazed Ware; Appendix; Bibliography (contents, scan p. 8)."
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/wilkinson-nishapur-pottery] }
   - { type: about, target: place/nishapur, sources: [source/wilkinson-nishapur-pottery] }
   - { type: about, target: event/met-excavations-at-nishapur, sources: [source/wilkinson-nishapur-pottery] }
 sources: [source/wilkinson-nishapur-pottery]

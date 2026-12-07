@@ -20,6 +20,7 @@ composed: { edtf: "2015/2023-05", calendar: gregorian, precision: month, status:
 editions:
   - "The Meaning of the Glorious Qur'an, revised by Khaled Mohammad Fahmy. Cairo: Best Speech Society (Jam'iyyat Husn al-Qawl), distributed free; in circulation by May 2023"
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/gloqur-best-speech-pickthall] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-best-speech-pickthall] }
 sources: [source/gloqur-best-speech-pickthall]
 provenance:

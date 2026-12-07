@@ -24,6 +24,7 @@ authors: [person/amr-khaled]
 delivered: { by: person/amr-khaled }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-amr-khaled] }
   - { type: about, target: person/abu-bakr, sources: [source/assabile-amr-khaled] }
   - { type: about, target: person/umar-ibn-al-khattab, sources: [source/assabile-amr-khaled] }
   - { type: about, target: event/hijra, sources: [source/assabile-amr-khaled] }

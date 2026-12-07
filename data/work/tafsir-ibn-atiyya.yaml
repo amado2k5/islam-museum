@@ -21,6 +21,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
 structure: "مقدمة المؤلف وأبوابها: فضل القرآن؛ فضل تفسيره والكلام على لغته وإعرابه؛ ما قيل في الكلام في تفسير القرآن والجرأة عليه ومراتب المفسرين؛ معنى حديث الأحرف السبعة؛ جمع القرآن وشكله ونقطه وتحزيبه وتعشيره؛ الألفاظ التي لها تعلق بلغات العجم؛ إعجاز القرآن؛ ألفاظ يقتضي الإيجاز استعمالها؛ تفسير أسماء القرآن والسورة والآية؛ ثم تفسير السور على ترتيب المصحف."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: relies_on, target: work/jami-al-bayan, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: influenced, target: work/al-jawahir-al-hisan, note: "al-Tha'alibi abridged it in al-Jawahir al-Hisan", sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: influenced, target: work/tafsir-ibn-juzayy, sources: [source/muharrar-wajiz-dar-ibn-hazm] }

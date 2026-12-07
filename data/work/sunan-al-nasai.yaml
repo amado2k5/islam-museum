@@ -18,6 +18,7 @@ wings: [words]
 themes: [scripture-and-its-sciences]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sunan-al-nasai] }
   - { type: part_of, target: concept/kutub-al-sitta, sources: [source/sunan-al-nasai] }
 provenance: { layer: own-research, source: "Sunan al-Nasa'i source record", generated_by: "Devin (SWE-2 High)", run: "hadith-section-1", canon: "EI2 vol. 7, article al-Nasa'i, PDF pp. 1023-1024, written by Claude Sonnet 5.5, run canon-cornerstones-21" }
 external_ids:

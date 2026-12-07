@@ -16,6 +16,7 @@ themes: [trade-and-finance, politics-governance-and-authority]
 regions: [persia-central-asia]
 language: language/uzbek
 relations:
+  - { type: wrote_in, target: language/uzbek, sources: [source/ismoilov-xorazmshohlar-tangalari-2025] }
   - { type: about, target: polity/afrighid-dynasty, sources: [source/ismoilov-xorazmshohlar-tangalari-2025] }
   - { type: about, target: polity/mamunid-dynasty-khwarazm, sources: [source/ismoilov-xorazmshohlar-tangalari-2025] }
   - { type: about, target: polity/anushtegin-dynasty, sources: [source/ismoilov-xorazmshohlar-tangalari-2025] }

@@ -47,6 +47,7 @@ perspectives:
     holders: [person/ibn-hajar-al-asqalani]
     sources: [source/tafsir-wa-ma-arsalna-azhar-2025]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tafsir-wa-ma-arsalna-azhar-2025] }
   - { type: about, target: concept/nabi-and-rasul, note: "Three views on the difference between a messenger and a prophet (pp. 58-60).", sources: [source/tafsir-wa-ma-arsalna-azhar-2025] }
   - { type: mentions, target: concept/asbab-al-nuzul, note: "The occasion of revelation as most exegetes report it, weighed and rejected (pp. 33-34).", sources: [source/tafsir-wa-ma-arsalna-azhar-2025] }
   - { type: mentions, target: person/muhammad-abd-al-daim-al-jundi, note: "Wrote the foreword of the 2025 edition, dated 15 Jumada I 1447 AH / 15 November 2025 (pp. 5-12).", sources: [source/tafsir-wa-ma-arsalna-azhar-2025] }

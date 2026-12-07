@@ -20,6 +20,7 @@ composed: { edtf: "2015", hijri: "1436", calendar: gregorian, precision: year, s
 editions:
   - "Vishudda Qur'an Vivarthanam. 2015, one volume, with a preface, thematic paragraphs, sura introductions and an appendix of historical maps"
 relations:
+  - { type: wrote_in, target: language/malayalam, sources: [source/gloqur-nadwi-malayalam] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-nadwi-malayalam] }
 sources: [source/gloqur-nadwi-malayalam]
 provenance:

@@ -25,3 +25,5 @@ provenance:
   model: claude-haiku-5-5
   run: lib-exp-medicine-science-batch-1
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5 (library-expansion); structure from the QDL cataloguing record and colophon" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tahrir-majisti-bl-add-23392] }

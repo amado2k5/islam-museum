@@ -2,27 +2,30 @@
 id: concept/hiqd-grudge
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04f", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, pp. 7172-7174" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/hiqd-grudge.md}
 ---
-## Overview
-Among the meanings given for hiqd are rancour, inward enmity, holding enmity in the heart, watching for its chance, suspicion of people because of enmity, or seeking revenge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
-Its reality is that anger, suppressed because one cannot take revenge at once, returns inward and is bottled up until it becomes hiqd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
-Envy is one of its fruits: the envier wishes the blessing of the envied to come to him or to be taken from the other. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
+## Summary
+Among the meanings of hatred are resentment, withholding enmity in the heart, waiting for its opportunity, harboring ill thoughts of others out of enmity, or seeking revenge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
+The truth is that when anger is suppressed, it becomes incapable of healing immediately, it returns to the inner self and becomes entangled in it, turning into hatred. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
+Envy is one of its fruits, and it is the envier's wish that the blessings of the envied will be removed or taken away from him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
 
 ## Envy and anger
-Ibn Juzayy says that if one wishes the like for himself without wishing its removal from another, that is permitted ghibta. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
-Anger is the opposite of contentment and a change at the boiling of the heart's blood, and it produces hiqd because suppressing it returns it inward. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
+Ibn Juzayy said that whoever wishes for a blessing like the one who is envied for himself but does not wish for its removal from others, this is a permissible joy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
+Anger is the opposite of contentment, a change that occurs when the blood of the heart boils, and it bears the fruit of hatred because suppressing it returns it to the inner self. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
 
-## Its ruling
-The ruling on hiqd differs with its motive: rancour born of envy and enmity without right is blameworthy, for it stirs enmity and harms people for no offence they committed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
-The law censures hiqd, and the passage cites [[passage/quran-3-119|Qur'an 3:119]] on the hypocrites whom the believers' unity grieved: they show faith when they meet them, and when alone they bite their fingertips in rage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
-Biting the fingertips is the habit of the regretful, grieving, helpless person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
-The Prophet is reported to have said that the believer is not a grudge-holder, and al-Iraqi said he found no basis for it as a report from the Prophet, and that it is the saying of al-Fudayl ibn Iyad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
-Aisha's report on the middle night of Sha'ban has God defer the people of hiqd as they are, and al-Bayhaqi called it mursal jayyid. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
-Al-Munawi counts hiqd among the afflictions of disputants, and al-Ghazali says the disputant can hardly be free of it, hiding it at most with hypocrisy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
+## Wisdom
+The ruling on hatred varies depending on the instigator. If it is due to envy and hatred without right, it is blameworthy according to Islamic law, because it stirs up enmity and animosity and harms people for no fault of sin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
+The Sharia has condemned hatred, as stated in the Almighty in [[passage/quran-3-119|Qur'an 3:119]] Among the hypocrites whom the coalition of believers disliked, it was mentioned that they show faith when they meet them, and when they are alone, they point their fingertips out of anger and rage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
+And the fingers usually bit the regretful, helpless, and remorseful. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
+It is narrated that the Prophet said that the believer is not spiteful, and al-Iraqi said he did not find a source for it in the Prophet's case, but rather it is from the statement of al-Fudayl ibn 'Iyad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
+In the hadith of Aisha on the night of the middle of Sha'ban, it is said that Allah delays the people of hatred as they are, and Al-Bayhaqi said he is a good messenger. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7173}
+Al-Manawi mentioned that hatred is one of the afflictions afflicted by debaters, and Al-Ghazali said that debaters can hardly leave him, and his ultimate persistence is concealment through hypocrisy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
 
-## What removes it and what is not blamed
-Gifts and handshakes are named as what takes hiqd away, on the report that a gift removes the burning of the breast; al-Tirmidhi calls that hadith gharib by this route, and some scholars have spoken of one narrator's memory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
-Hiqd against an oppressor whose wrong cannot be stopped, or against an unbeliever who harms the Muslims and cannot be prevented, is not blameworthy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
-Then, when the wronged gains power over the wrongdoer, he may forgive him or take his right without blame, as in [[passage/quran-42-41|Qur'an 42:41]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
+## What goes and what does not be blamed
+Among the things that remove hatred are gifts and handshakes. It is narrated: "Give gifts, for the gift is lost and the heart is free," which according to al-Tirmidhi is a strange hadith from this perspective, and one of its narrators has words that were preserved by memory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
+As for hatred against an oppressor whose injustice cannot be repelled, or against a disbeliever who harms Muslims and cannot be harmed, that is not blameworthy according to Islamic law. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
+Then, if the oppressed person manages to overcome his oppressor, he can either pardon him or take his right, in which case there is no harm, as in [[passage/quran-42-41|Quran 42:41]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Hatred" and classifies it under "Other." Its title is translated into English as "Grudge/Malice," into Urdu as "Hatred and Hatred," into French as "Rancœur," into Spanish as "Odio," and into Indonesian as "Dengki." {cite:terminologyenc 6309}

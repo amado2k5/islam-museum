@@ -2,23 +2,27 @@
 id: concept/mahram
 lang: en
 source_lang: ar
-translators: ["Devin, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/mahram.md}
 ---
 
 ## Summary
-In fiqh a maḥram is someone whom a person is permanently forbidden to marry through kinship of blood, suckling or marriage alliance; the Kuwaiti encyclopedia gives the term its own entry detailing the three grounds of maḥramiyya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13969}. Blood maḥrams are fixed by revealed text — mothers, daughters, sisters, aunts and the children of siblings — and suckling forbids what kinship forbids in the view of the majority, though they differ on the details of the analogy {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13981}.
+In jurisprudence, a prohibited person is someone whose marriage is permanently forbidden to a person due to kinship, breastfeeding, or marriage; the jurists of the Kuwaiti Encyclopedia dedicate an independent term to it under 'Muharram' that details the reasons for the three prohibitions {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13969}. The prohibition of lineage is established explicitly for mothers, daughters, sisters, aunts, maternal aunts, nieces, and nieces. Breastfeeding is forbidden in the same way that the majority of the public does, even if they differ on the details of its measurement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13981}.
 
-## Effects of the maḥram relation
-Maḥramiyya reaches beyond the marriage prohibition: maḥrams come first in washing and burying the dead in the view of the majority of jurists {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13974}. It appears in the law of looking and the ʿawra, where a maḥram may look "without desire" at what lies beyond the zone between navel and knee {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13972}. And it runs into transactions, where the rules distinguish maḥrams in sale, maintenance and guardianship {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13976}.
+## Monuments of Al-Muharramiya
+Mahram matters have jurisprudential implications that go beyond the prohibition of marriage: Mahrams are prioritized in washing and burying the deceased according to the majority of jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13974}. It appears in the category of looking and private parts, as it is permissible for a mahram to look at the mahram 'without desire,' except for what is between the navel and the knee {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13972}. It relates to transactions in differentiating between relatives in sales, alimony, and guardianship {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13976}.
 
 ## In more detail
-The jurists enumerate the permanent prohibitions from Qur'an 4:22-24 in three tiers: by blood (7 categories — mothers and ascendants, daughters and descendants, sisters of every degree, paternal aunts, maternal aunts, brothers' daughters, sisters' daughters); by milk (the same seven, for 'what is forbidden by nasab is forbidden by rada'a' — Bukhari 2645); and by marriage (4 — the father's wives by the contract alone, the son's wives, the wife's mothers at once, the wife's daughters only after consummation). Then the temporary ones: combining two sisters or a woman with her aunt, a married woman or one in iddah, a fifth wife, the thrice-divorced until another marriage intervenes, and the non-Kitabi.
+Jurists list the perpetual prohibitions from verses 22–24 regarding women in three categories: by lineage (seven — mothers and their lineages, daughters and their descendants, sisters of every degree, aunts, maternal aunts, nieces of the brother, and nieces); by breastfeeding (the same seven, because "breastfeeding is forbidden what is forbidden by lineage" — Al-Bukhari 2645); and by marriage (four — wives of the father by contract alone, wives of the son, mothers of the wife immediately, and daughters of the wife only after consummation). Then the temporary one: combining two sisters or a woman and her aunt or maternal aunt, the married woman and those in the waiting period; the fifth and divorced woman three times until someone else marries her and then leaves her; and the non-Scriptural women.
 
 
-A maḥram is a close relative who can never marry you — like a mother, a sister or an aunt — and the law books explain the reasons through blood, nursing and marriage ties.
+A mahram is a relative who is never allowed to marry you—such as a mother, sister, or aunt—and jurisprudence books detail the reasons for this by lineage, breastfeeding, and in-laws.
 
-## Research notes
-- Text from the harvested Kuwaiti Fiqh Encyclopedia (Noor-Book scan): the "maḥram" entry pp. 13969–13981 (definition, grounds, effects on ʿawra, washing and dealings) and "ibn al-ukht among the maḥrams" p. 1460. Details of suckling (number of feedings, proof) belong to its own entry in the source.
+## Notes for Researchers
+- The text is from the harvest of the Kuwaiti Jurisprudential Encyclopedia (Noor-Book Survey): The term 'mahram' pp. 13969–13981 (definition, causes of mahram, its effects on 'aura, ghusl, and transactions'), and 'The nephew of mahram' p. 1460. Details of breastfeeding (number of feedings and their authenticity) are entrusted to their own terminology in the source.
 
-## In The Oxford Dictionary of Islam
-The Oxford Dictionary of Islam glosses mahram as forbidden, inviolable, holy, sacred. In its account the word traditionally named the women's section of the Bedouin tent, the bayt, used for cooking and for storing supplies, and its plural, maharim, denotes the close female relatives of a man. In Islamic law, it says, mahram means a blood tie that rules out marriage; this entry mentions blood kinship alone, whereas the card above also lists suckling and marriage ties. {cite:oxford-dictionary-of-islam e1391}
+## In the Oxford Dictionary of Islam
+The Oxford Dictionary of Islam explains the forbidden as the forbidden, protected, sacred, and forbidden one. He says that the word traditionally referred to the part of the Bedouin tent, i.e., the house, designated for women where cooking takes place and provisions are stored, and that the plural, 'mahram,' refers to close relatives to the man. In Islamic law, he says, the mahram refers to a state of blood kinship that prevents marriage; this entry only mentions blood kinship, while the card above also mentions breastfeeding and marriage. {cite:oxford-dictionary-of-islam e1391}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Muharram,' classifying it under 'virtues and manners, then religious etiquette, then travel etiquette and rulings.' Its title is translated into English as 'Non-marriageable kin,' into Urdu as 'Muharram,' into French as 'Personne légalement interdite au mariage,' into Spanish as 'Mahram [la persona que está prohibido casarse con ella], and into Indonesian as 'Mahram.' {cite:terminologyenc 7204}

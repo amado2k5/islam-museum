@@ -2,45 +2,49 @@
 id: concept/unutha
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/unutha.md}
 ---
 ## Definition
-Unutha is the opposite of masculinity; the female is the opposite of the male, with the plural inath. Femininity is known by bodily signs, such as menstruation, and by moral traits. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3568}
+Femininity is different from masculinity, and feminine is different from masculine, and it is plural of feminines. Femininity has sensory signs like menstruation, and semantic signs like temperament. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3568}
 
-## Honour of the female in Islam
-- A welcome at birth: Islam abolished the pre-Islamic dislike of daughters and their burial, and gave every human the right to life. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3569}
-- The aqiqa is one sheep for a girl and two for a boy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3570}
-- Good naming, changing of ugly names for girls as for boys, and kunya for a woman as for a man. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3570}
-- Inheritance: God gave the female a share of inheritance, after the pre-Islamic practice of not inheriting to women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3570}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3571}
-- Care of the girl in childhood, and no preference of a son over a daughter in upbringing or in gifts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3571}
-- Honour of the wife and good conduct toward her; the mother comes first in honour. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3572}
+## Islam's Honoring of Women
+- Welcoming them well at birth, abolishing the pre-Islamic custom of disliking and fattening daughters, and granting the right to existence and life for every human being. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3569}
+- The 'aqiqah is for a daughter one sheep, and for a son two sheep. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3570}
+- Naming with a good name, changing the ugly name for females as for males, and giving a female nickname like a man. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3570}
+- Inheritance: God granted the female a share in inheritance, after women were not given inheritance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3570}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3571}
+- Care for the female during her childhood, and it is not permissible to prefer the male over her in upbringing and gifting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3571}
+- Honoring the wife and treating her well, and giving the mother the best of kindness. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3572}
 
-## Shared rights
-- Learning: seeking knowledge is an obligation on every Muslim, and women went to learn in the Prophet's time. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3572}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3573}
-- Obligations: a woman is responsible for the religious duties, and her guardian must teach her prayer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3574}
-- Jihad: when the enemy attacks a land, it becomes obligatory on women as on men, and worship is eased for them in menstruation, pregnancy, childbirth and suckling. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3575}
-- Her will: a previously married woman is not married until she is consulted and a virgin until she gives leave; her consent is required by the Hanafis, who also allow her to contract her own marriage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3575}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3576}
-- Protection: a woman may grant safe conduct to unbelievers, and it applies to the Muslims. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3577}
-- Financial personality: a woman has a separate financial personality and may deal with her property by exchange; the jurists differ on whether she may give away all of it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3577}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3578}
-- Work: her first duty is her home, but the law does not stop her from trading, selling, buying or acting as agent, within conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3578}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3579}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3580}
+## Equal rights
+- Education: Seeking knowledge is an obligation for every Muslim, and women used to strive for knowledge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3572}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3573}
+- Obligation: A woman is eligible for religious duties, and her guardian must teach her to pray. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3574}
+- Jihad: It is obligatory for a woman to perform acts of worship during menstruation, pregnancy, postpartum, and breastfeeding if the enemy attacks the country, and to reduce her worship during menstruation, pregnancy, postpartum bleeding, and breastfeeding. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3575}
+- Respecting her will: A woman should not marry until she consults her, nor a virgin until she asks for permission. Seeking her permission is obligatory according to the Hanafis, and according to the Hanafis, she may marry off herself. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3575}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3576}
+- Security: A woman may provide security for non-Muslims, and this applies to Muslims. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3577}
+- Financial liability: A woman has an independent financial liability and manages her money through exchange and donation by dispute between the public and the Malikiyya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3577}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3578}
+- Work: The basic principle is that her job is her home, and Islam does not prohibit her from working in sales, buying, proxy, or similar activities under certain regulations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3578}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3579}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3580}
 
-## Rules specific to her
-- Urine of an infant: the Shafi'is and Hanbalis distinguish between a boy and a girl, the Hanafis and Malikis do not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3580}
-- Menstruation and pregnancy are signs of puberty; she is excused from prayer during menstruation, and washes when it ends, and she abstains from reciting the Qur'an and entering the mosque. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3581}
-- Her milk is clean and creates the bond of suckling. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3581}
-- Nature: it is recommended to remove facial and pubic hair; her body is awrah in prayer except the face and hands for the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3581}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3582}
-- Touch and ablution: the Hanafis hold that touch does not break ablution; the Malikis, Shafi'is and Hanbalis have rules tied to desire or to any touch. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3582}
-- Bathhouses: women may enter for an excuse such as menstruation or childbirth; the Hanafis and Malikis dislike it when covering is not kept. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3582}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3583}
-- Imitation: forbidden to imitate men in dress, speech or conduct; she may adorn herself with jewellery, and silk and gold are permitted to women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3583}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3584}
-- Going out: she goes out covered and not displaying herself, and may not be alone with a stranger; a married woman needs her husband's leave to go out. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3584}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3585}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3587}
-- Prayer: she does not call the adhan or the iqama and does not lead men; she gathers herself in bowing and prostration, and leaves before the men. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3585}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3586}
-- Hajj: without a husband or a mahram it is not obligatory for her, by the Hanafis and Hanbalis; she wears stitched clothes, does not run in the tawaf, and does not veil her face with a niqab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3586}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3587}
-- Voluntary worship: she may not fast while her husband is present without his leave; the Shafi'is and Hanbalis let him stop her once she has started. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3587}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3588}
-- Offices: women are preferred in custody, and not in leading prayer, war or judgement; she may be appointed guardian by will and may witness in property matters. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3588}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3589}
-- Marriage guardianship: by the majority a woman may not give herself or another in marriage; Abu Hanifa and Zufar allow her to contract her own marriage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3590}
-- Retaliation and blood money: retaliation is equal between men and women; there is a view that a woman's blood money is half a man's. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3590}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
+## Provisions concerning it
+- The boy and the urine: The Shafi'is and Hanbalis distinguish between the urine of boys and girls, while the Hanafis and Malikis do not distinguish between them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3580}
+- Menstruation and pregnancy: A sign of puberty, and prayer is waived during menstruation. She must perform ghusl after it stops, and refrains from reading the Quran and entering the mosque. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3581}
+- Milk: pure, and it is related to the prohibition of breastfeeding. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3581}
+- Characteristics of natural disposition and its 'awrah': It is recommended to remove facial and pubic hair by plucking, and their body is considered 'awrah' in prayer except for the face and hands according to the majority, although there is a difference of opinion regarding the feet. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3581}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3582}
+- Ablution by touching a woman: according to Abu Hanifa, it is not invalidated, but according to the Malikis, Shafi'is, and Hanbalis, it relates to desire or generality. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3582}
+- Baths: Women enter the baths due to the excuse of menstruation, postpartum bleeding, or illness, and the Hanafis and Malikis disliked it along with covering it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3582}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3583}
+- Imitation: Imitating men in clothing, conversation, and behavior is forbidden, and it is permitted for her to adorn herself with jewelry, silk, and gold. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3583}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3584}
+- Going out: She goes out covered, not immodest, and does not be alone with a non-mahram man, and when leaving the house, the husband's permission is required. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3584}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3585}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3587}
+- Prayer: Do not call to prayer, do not stand, do not lead the prayer for men, gather themselves in bowing and prostration, and leave before the men. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3585}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3586}
+- Hajj: It is not obligatory for her to wear a sewn garment without a husband or a mahram according to the Hanafis and Hanbalis; she should wear a stitch, not be widowed, and not wear the niqab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3586}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3587}
+- Voluntary fasting: She does not fast while her husband is present except with his permission, and he may prohibit her after the beginning according to the Shafi'is and Hanbalis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3587}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3588}
+- Guardianships: Women take precedence in custody, but do not advance in leadership, wars, or judicial positions. Guardianship and testimony are valid regarding property. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3588}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3589}
+- Guardianship in marriage: According to the majority of jurists, a woman should not marry herself or anyone else, while according to Abu Hanifa and Zafar, she married herself. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3590}
+- Crimes: Retribution between men and women equally, with differing opinions about whether it is half of the man's blood money. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3590}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
 
-## Female animals
-- Zakat on camels: what is taken is normally female; the Malikis, Shafi'is and Hanbalis allow a male of the second year when the female is absent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
-- Sacrifice: the Shafi'is hold that a male is preferred in the accepted view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
-- Blood money: the heavier diya in camels is all female, by the jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
+## Rulings on the female animal
+- Zakat on camels: The primary is females, and Ibn al-Labun is permissible according to the Malikis, Shafi'is, and Hanbalis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
+- Sacrifice: The Shafi'is consider sacrifice by remembrance to be more appropriate in the well-known view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
+- Diyya: The 'mughadha' of camels are all females according to jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Femininity" and classifies it under "Other." Its title is translated into English as "Femininity." {cite:terminologyenc 72464}

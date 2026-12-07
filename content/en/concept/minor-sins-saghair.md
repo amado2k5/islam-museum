@@ -2,30 +2,34 @@
 id: concept/minor-sins-saghair
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/minor-sins-saghair.md}
 ---
 ## Definition and related terms
-In the scholars' various definitions a minor sin is one not ended by a curse, anger or fire; one lying between the earthly and the other-worldly limit; one with neither a penalty in this world nor a threat in the next; or one the law dislikes with a lesser prohibition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10379}
-A grave sin is what is purely unlawful and carries a pure penalty by a decisive text; another view is that it is what carries a legal penalty or is threatened with the Fire, a curse or anger, which is the better view. Lamam is near approach to sin; some say it is the minor sins, or committing a minor sin once and not repeating it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
+Minor sins in the scholars' definitions: those that are not sealed with a curse, anger, fire, or something less than the limit of this world and the Hereafter, or what has no limit in this world and no warning in the Hereafter, or what I dislike out of prohibition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10379}
+A major one is something that is purely forbidden, for which a pure punishment is prescribed by a clear text. It is also said that it is what entails a punishment or is threatened with fire, curse, or anger, which is the most common view. 'Lamm' refers to the sin itself, and it is also said it refers to minor acts or minor acts once and then not repeating them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
 
-## Division of sins
-Most early scholars and jurists hold that sins divide into grave and minor, and that minor sins are forgiven when grave ones are avoided. They cite the Qur'an, al-Nisa' (4:31), and the saying that the five prayers and the Friday to Friday and Ramadan to Ramadan are expiations for what lies between them when grave sins are avoided. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
-Others say all sins are grave, and only some are called minor in comparison with greater ones: lying with a foreign woman is grave compared with a glance, and minor compared with fornication. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
+## The division of sins
+Most of the scholars of the Salaf and the majority of jurists held that sins are divided into major and minor sins, and that minor ones are forgiven by avoiding major ones. They cited the words of Allah in Surah An-Nisa (31) and the hadith about the five daily prayers and their expiation as long as major sins are avoided. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
+Others said that all sins are major, and some are called minor in addition to what is greater: for example, intercourse with a non-mahram woman is significant in terms of the gaze, and minor in relation to adultery. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
 
-## Examples of minor sins
-Some scholars list among minor sins a forbidden glance, a kiss, a flirtatious gesture, and touching a foreign woman; abandoning a Muslim for more than three days; much quarrelling unless the rights of the law are kept in view; looking into people's houses; sitting among the wicked to keep them company; and backbiting, except to scholars and bearers of the Quran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
+## Examples of minor cases
+Some scholars mentioned minor acts such as forbidden gazing, kissing, winking, touching a non-mahram, abstaining from a Muslim for more than three days, and frequent disputes unless the rights of Sharia are observed, supervising people's homes, sitting among the immoral to make them safe, and backbiting is for those other than the scholars and bearers of the Quran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
 
-## What makes a minor sin grave
-A minor sin becomes grave through persistence and habit, through treating the sin lightly, or through delight in it and boasting of it, counting the ability to do it a blessing, and forgetting that it is the cause of misery. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
+## What the little one glorifies
+Small children may grow great and become great by insisting on them and persisting, or by belittling the guilt, or by rejoicing in the small one and boasting about it, considering mastering it a blessing, and neglecting that it is the cause of misery. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
 
-## The speaker's view: major and minor sins (Sharh Ketab al-Fawaed, episode 1)
-The Sheikh divides sins into major and minor, and names major sins of the eyes, of the heart, of the private parts and of the belly (his view) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
-The Sheikh says that one should not look at the smallness of a sin but at the greatness of the One who is disobeyed (his view) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
-He says that no minor sin remains minor when it is persisted in, and that no major sin is beyond God's forgiveness when it is followed by seeking forgiveness (his view) (needs_source: the wording in the transcript is garbled and needs checking against the recording) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
+## Sheikh Omar Abdul Kafi's Opinion on Minor and Major Sins (Explanation of the Book of Fawa'id, Volume 1)
+Sheikh Al-Masi divides sins into two categories: major and minor sins, mentions major sins of the eyes, major sins of the heart, major sins of the private parts, and major sins of the abdomen (his opinion) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
+The Sheikh says that a person does not look at the smallness of the sin, but rather at the greatness of those who disobey (his opinion). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
+The Sheikh says that small things do not remain small if persisted in them, and that large ones do not prevent forgiveness while seeking forgiveness from them (his opinion) ⁦(needs_source: الصياغة في النص مضطربة وتحتاج إلى مراجعة مع التسجيل)⁩ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
 
-## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
+## Who taught Sheikh Omar Abdul Kafi: The Valuable Religion
 
-The Sheikh says that a small sin becomes great when one persists in it {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. He says that the scholars divide sins into minor and major, and that minor faults (lamam) are lighter than major sins {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00}. He relays a saying to the effect that there is no minor sin with persistence {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
+The sheikh says that a small sin becomes big with persistence in it {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. He says that scholars divide sins into minor and major, and that the sin is lower than the major {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00}. He quotes a saying that no small matter of persistence {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
 
-## From Omar Abdelkafy's programme al-Munjiyat
-Omar Abdelkafy says that a minor sin does not stay minor when the servant persists in it, {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00} and illustrates minor sins with a simile of al-Ghazali's: drops of water falling on stone, none of which marks it alone, yet which mark it by their succession; and he says that sins, once gathered, veil the heart from its Lord. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}
+## From the program Al-Manjiyat (Omar Abdelkafi)
+Omar Abdul Kafi says that a small one does not remain small if the slave insists on it, {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00} He likens minor drops of water to a stone, so none of them have any effect, but they do have an effect, and when they accumulate, sins block the heart from its Lord. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Minor Things," classifying it under "Creed, then Names and Rulings, then Increase or Decrease of Faith." Its title is translated into English as "Minor sins," into Urdu as "Small Sin," and into Indonesian as "Dosa-dosa Kecil." {cite:terminologyenc 14967}

@@ -2,30 +2,35 @@
 id: place/dumat-al-jandal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/dumat-al-jandal.md}
 ---
-## Summary
-A town that, according to Ibn Ishaq, was ruled by Ukaydir ibn Abd al-Malik al-Kindi, a Christian. The Prophet sent Khalid ibn al-Walid to it from Tabuk.
+
+## Overview
+A town belonged to Akidir ibn Abd al-Malik al-Kindi the Christian, according to Ibn Ishaq; the Prophet Khalid ibn al-Walid sent it from Tabuk.
 
 ## Location
-Its approximate coordinates are 29.8114 north and 39.8683 east. {cite:geonames-gazetteer}
+Its approximate coordinates are 29.8114 N and 39.8683 E {cite:geonames-gazetteer}.
 
-## In the museum
-The museum's material on this place includes two events that took place there and one polity of which it was a capital. Events: 2. Polities it was capital of: 1.
+## At the museum
+The museum's materials about this place include: events that took place there: 2, countries whose capital it was: 1.
 
-### Events that took place here
-- [[event/expedition-of-dumat-al-jandal|The expedition to Dumat al-Jandal]] (626 CE)
-- [[event/khalid-expedition-to-ukaydir|Khalid's expedition to Ukaydir of Dumat]] (630 CE)
+### Events that took place there
+- [[event/expedition-of-dumat-al-jandal|The Battle of Dumat al-Jandal]] ⁦(626م)⁩
+- [[event/khalid-expedition-to-ukaydir|Khalid sent to Akider Douma]] ⁦(630م)⁩
 
-### Polities it was capital of
-- [[polity/ghassanid-kingdom|The Ghassanid kingdom]] (220 CE)
+### States for which it was the capital
+- [[polity/ghassanid-kingdom|The Ghassanid Kingdom]] ⁦(220م)⁩
 
 ## What this page covers
-This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. The description and history of the place, from the original sources, will be added in the next batches.
+This page is comprehensive for the events, people, and buildings the museum connects to the place; it is not a complete historical description; a description of the place and its history from original sources will be added in future installments.
 
-## In Yaqut's Mu'jam al-Buldan
-Yaqut gives the name Dumat al-Jandal with the first letter vowelled either with a damma or a fatha, noting that Ibn Duraid rejected the fatha as a slip of the hadith transmitters, that al-Waqidi's report has Dawma al-Jandal, and that Ibn al-Faqih counted it among the districts of Medina. For the name he reports that it was called after Duma, Duman or Dawma, a son of Ishmael, who settled there and built a fortress, and that it lies seven stages from Damascus. From Abu Sa'd he gives that it lies in a hollow five farsakhs across, with a spring on its western side that waters its palms and crops, and a fortress called Marid built of jandal stone. From Abu Ubayd al-Sakuni he gives that it is a fortress and villages between Syria and Medina near the two mountains of Tayyi, one of the Qurayyat with Sakaka and Dhu al-Qara, with a wall around it and within it the strong fortress of Marid, the stronghold of Ukaydir. {cite:mujam-al-buldan-sader-1995 2 p.487}
+## In Yaqut's dictionary of countries
+Yaqut mentions Duma al-Jandal with a damma and fatha on its beginning, and attributes Ibn Duraid's denial of the opening as one of the errors of the hadith scholars. He mentions that in al-Waqidi's hadith it is "Duma' al-Jandal," and Ibn al-Faqih counted it among the city's properties. He explains the reason for the name that it was named Duma, Duman, or Duma' ibn Ismail, and that Dumaa settled there and built a fortress there, and that it is divided into seven stages of Damascus. He narrates from Abu Sa'd that it is in a valley of land five farsakhs, that on the west side there is a spring that irrigates its palm trees and crops, and that its fortress is Mard, built with Jandal. Abu Ubayd al-Sakuni narrates that it is a fortress and villages between the Levant and Medina near the mountains of Tayy, and that it is one of the villages along with Sakaka and Dhi al-Qarah, and that it has a wall and inside it is a strong fortress called Mard, the fortress of Akidir. {cite:mujam-al-buldan-sader-1995 2 p.487}
 
-He relates that the Prophet sent Khalid ibn al-Walid to it from Tabuk, that Khalid took Ukaydir captive while he was hunting, killed his brother Hassan and took the town by force in the year 9 of the Hijra, and that the Prophet then made peace with Ukaydir over Dumat, imposing the jizya on him and his people. Ukaydir was a Christian; his brother Hurayth became Muslim and the Prophet confirmed him in what he held. He adds that Ukaydir broke the treaty after the Prophet's time and Umar expelled him to al-Hira, where he settled near Ayn al-Tamr and built houses he called Duma. {cite:mujam-al-buldan-sader-1995 2 p.487}
+It is narrated that the Prophet sent Khalid ibn al-Walid from Tabuk to it, captured Akidir while hunting, killed his brother Hassan, and conquered it by force in the ninth year after the Hijra. Then the Prophet reconciled with Akidir over Duma and imposed the jizya on him and his family. He was a Christian, and his brother Harith converted to Islam, and the Prophet acknowledged what he had. It is also reported that Akidir broke the treaty after the Prophet, so Umar deported him to Al-Hirah. He settled near Ain al-Tamr and built houses called Duma. {cite:mujam-al-buldan-sader-1995 2 p.487}
 
-On the next page Yaqut gives the text of the letter the Prophet wrote to Ukaydir and the people of Dumat, with an explanation of its terms. He then says that Ukaydir withheld the alms after the Prophet's death and went to the region of al-Hira, building near Ayn al-Tamr a place he called Duma, and that his brother Hurayth, who had become Muslim, kept what he held. He notes that Ukaydir moved between Dumat al-Jandal and Dumat al-Hira, and that one account has the Kalb finding a ruined town built of jandal stone, rebuilding it and planting olives, so that it was called Dumat al-Jandal to tell it from Dumat al-Hira, which Yaqut says resolves the disagreement. He also says that some narrators placed the arbitration between Ali and Muawiya at Dumat al-Jandal, though most say it was at Adhruh, and that he knows of no verse on Dumat except one line by al-A'war al-Shanni. {cite:mujam-al-buldan-sader-1995 2 p.488}
+On the next page, he cites the text of the letter the Prophet wrote to Akidir and the people of Duma, explaining its wording. He then mentions that Akidir forbade charity after the Prophet's death, joined the neighborhoods of al-Hirah, and built a structure near Ain al-Tamr called Duma, and that his brother Harith converted to Islam and handed over what he had. It is narrated that Akidir used to hesitate between Dumat al-Jandal and Dumat al-Hirah, and some narrate that the Banu Kalb saw a ruined city built in al-Jandal, so they rebuilt it and planted olives there. Dumat al-Jandal was named Dumat al-Jandal as a distinction between it and Dumat al-Hirah. Yaqut believes this resolves the difference. It is mentioned that some narrators believe that the arbitration between Ali and Muawiya was in Dumat al-Jandal, and most say it was in Adhrah, and that Dumat only reached him in Dumat a house belonging to the one-eyed one-eyed woman. {cite:mujam-al-buldan-sader-1995 2 p.488}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Doomat al-Jandal" and classifies it under "places." Its title is translated into English as "Doomat al-Jandal." {cite:terminologyenc 75984}

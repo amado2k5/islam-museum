@@ -19,6 +19,7 @@ themes: [literature, zoology, philosophy-and-logic, libraries-paper-and-the-book
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hayawan-jahiz-ilmiyya-2003-v1] }
   - { type: mentions, target: person/al-nazzam, sources: [source/hayawan-jahiz-ilmiyya-2003-v3] }
   - { type: mentions, target: person/aristutalis, sources: [source/hayawan-jahiz-ilmiyya-2003-v1, source/hayawan-jahiz-ilmiyya-2003-v2] }
   - { type: mentions, target: concept/kumun, sources: [source/hayawan-jahiz-ilmiyya-2003-v3] }

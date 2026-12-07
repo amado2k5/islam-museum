@@ -18,6 +18,7 @@ themes: [refugees-migrants-diaspora]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: authored, target: work/said-ibn-al-as-verses-to-amr, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/banu-abd-shams, sources: [source/ibn-hisham-saqqa] }
   - { type: died_in, target: place/al-zurayba, sources: [source/ibn-hisham-saqqa] }
 provenance:

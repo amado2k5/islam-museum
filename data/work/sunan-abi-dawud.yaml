@@ -22,6 +22,7 @@ themes: [scripture-and-its-sciences, worship-and-the-pillars]
 periods: [period/abbasid-fragmentation]
 regions: [levant-iraq, persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
   - { type: part_of, target: concept/kutub-al-sitta, sources: [source/sunan-abi-dawud, source/sunan-abi-dawud-ibn-hazm-1997-v1] }
   - { type: mentions, target: place/bir-budaa, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1], note: "قاس أبو داود عرض البئر بردائه، ج1 ص 46" }
   - { type: mentions, target: person/fatima-bint-abi-hubaysh, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }

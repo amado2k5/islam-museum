@@ -27,4 +27,5 @@ provenance:
 sources: [source/jami-saghir-khayriyya-v1]
 status: { review: published, completeness: 1, generated_by: "Claude Code (OCR-harvest worker A)" }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/jami-saghir-khayriyya-v1] }
   - {type: mentions, target: work/al-jami-al-saghir-suyuti, sources: [source/jami-saghir-khayriyya-v1], note: 'Stated in the summary of work/kunuz-al-haqaiq: "printed in the margin of al-Suyuti''s al-Jami'' al-Saghir"'}

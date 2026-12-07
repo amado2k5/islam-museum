@@ -25,6 +25,7 @@ periods: [period/abbasid-fragmentation]
 faith:
   - { value: sunni-hanafi, basis: documented, note: "قال عبد الغني الأزدي: كان على رأي أبي حنيفة، وقال الذهبي: نعم، لأنه أخذ الفقه عن أصحاب أبي يوسف {cite:musnad-abu-yala-marifa-2005 p. 9}", sources: [source/musnad-abu-yala-marifa-2005] }
 relations:
+  - { type: authored, target: work/musnad-abi-yala, sources: [source/musnad-abu-yala-marifa-2005] }
   - { type: lived_in, target: place/mosul, sources: [source/musnad-abu-yala-marifa-2005] }
   - { type: student_of, target: person/bishr-ibn-al-walid-al-kindi, note: "اشتغل بكتب أبي يوسف على بشر بن الوليد، كما قال أبو علي الحافظ {cite:musnad-abu-yala-marifa-2005 p. 9}", sources: [source/musnad-abu-yala-marifa-2005] }
   - { type: student_of, target: person/yahya-ibn-main, note: "يذكر المحقق ابن معين في شيوخه {cite:musnad-abu-yala-marifa-2005 p. 7, 16}", sources: [source/musnad-abu-yala-marifa-2005] }

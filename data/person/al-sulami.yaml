@@ -37,6 +37,7 @@ status:
   review: published
   completeness: 2
 relations:
+  - { type: authored, target: work/tabaqat-al-sufiyya-sulami, sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }
   - { type: born_in, target: place/nishapur, note: "From text: born in Nishapur", sources: [source/tabaqat-sufiyya-sulami-khanji-1986, source/tdv-sulemi-muhammed-b-huseyin] }
   - { type: died_in, target: place/nishapur, sources: [source/tdv-sulemi-muhammed-b-huseyin] }
   - { type: authored, target: work/haqaiq-al-tafsir, note: "author of the work Haqa'iq al-Tafsir; the work record's authors field names this record", sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }

@@ -2,168 +2,172 @@
 id: concept/tazir-discretionary-punishment
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tazir-discretionary-punishment.md}
 ---
-## Overview
-Ta'zir is a penalty not fixed by the lawgiver, due for every wrong that has no hadd and generally no expiation; its measure is left to the ruler's judgement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
+## Summary
+Ta'zir is a punishment not prescribed in Sharia, usually applicable for every sin without hadd or expiation, and its extent is delegated to the discretion of the judge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
 
-## Meaning
-In language ta'zir means repelling, preventing, aiding, honouring or disciplining, and the penalty is so named because it turns the wrongdoer from crime. In law it is a penalty not fixed by the lawgiver, due as a right of God or of a person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
+## Its meaning is linguistically and technically
+In linguistics, ta'zir means rejection, prevention, support, reverence, and discipline, and it is called punishment because it prevents the offender from committing the crime. In terminology, it is a punishment not prescribed by Sharia, which is due either by God or by a person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
 
-## How it differs from hadd, retaliation and expiation
-In the hadd and retaliation the judge cannot choose the penalty; in ta'zir he chooses what suits the case. A hadd owed to God admits no pardon or intercession, while ta'zir may be pardoned or interceded for when it serves a purpose. Hadds are averted by doubt, ta'zir is established even by doubt; a child is not liable to a hadd but may be disciplined; and some jurists hold a hadd lapses with time, which ta'zir does not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5419} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5420}
+## The difference between it and the punishment, retribution, and expiation
+In hudud and qisas, the judge does not have the authority to choose punishment, but in ta'zir, he chooses what suits the situation. The prescribed hudud for the sake of Allah does not involve pardon or intercession, and ta'zir is permitted in which pardon and intercession are permitted if there is a benefit. Hudud are averted by doubts, and ta'zir is established thereby. Hudud is not obligatory on minors and may be ta'zir. Some jurists consider the hudud to lapse with the statute of limitations, unlike ta'zir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5419} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5420}
 
-## If the disciplined person dies
-All agree that one whom the imam has punished by hadd and who dies bears no blood-wit. For ta'zir they differ: the Hanafis, Malikis and Hanbalis treat it like the hadd, while the Shafiis hold the disciplinarian liable, relying on Umar's case of a woman he frightened. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5419}
+## If the excuse dies
+There is no disagreement that the Imam is punished and dies and his blood is wasted. As for discretionary punishment, they differ: the Hanafis, Malikis, and Hanbalis apply it to the punishment, while the Shafi'is require liability for it. They cited the story of Umar with the woman he frightened as evidence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5419}
 
-## Ruling and purpose
-The basic rule is that ta'zir is lawful for every wrong with no hadd or expiation, and its ruling varies with the act and the doer. It serves to deter, to restrain, to reform and to refine, and it is not meant for torture, the destruction of human dignity or harm. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5420}
+## The Mandated Ruling and the Wisdom of Legislation
+The basic principle regarding ta'zir is that it is permissible for every sin without hadd or expiation, and its ruling varies depending on the state of the act and the doer. It is prescribed for deterrence, deterrence, reform, and discipline, and it is not intended to torture, waste of life, or destruction. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5420}
 
-## What is forbidden
-A limb of the disciplined person may not be cut or wounded, and any blow that may destroy is forbidden, so the face, the private parts, the belly and the chest are not struck. Most jurists forbid slapping, shaving the beard and blackening the face, though some allow the last for false witness. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5421}
+## What is not permissible in ta'zir
+It is not permissible to cut or injure anything from the mu'zar, and striking that causes damage is forbidden; it should not be struck on the face, private parts, abdomen, or chest. The majority of jurists forbid slapping, shaving the beard, and blackening the face, although some say blackening it in false testimony. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5421}
 
-## Wrongs that carry ta'zir
-A wrong is failing a duty or doing a forbidden act. Failing a duty includes withholding zakat, not paying a debt when able, and a seller concealing a defect. Doing a forbidden act includes theft that carries no cut, kissing a stranger woman, cheating in markets, usury and false witness. On recommended and disliked acts the jurists differ: some forbid disciplining their neglect for want of obligation, others allow it on Umar's act. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5421} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5422}
+## The sins that Ta'zir has been initiated
+Sin is the act of the forbidden and neglecting the obligation. Whoever neglects the obligation is withholding zakat, neglecting to pay debts with ability, and concealing the seller's fault; and among those who commit a forbidden act is theft without any restriction, kissing a non-mahram, cheating, usury, and false testimony. There is a difference regarding what is recommended and disliked: some prohibited ta'zir if one abandons it due to lack of responsibility, while others permitted it based on the act of Umar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5421} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5422}
 
-## Combined with hadd, retaliation or expiation
-Ta'zir may combine with a hadd, as the exile of an unmarried adulterer for those who allow it, or the reproof of a drinker by word after his lashes. It combines with retaliation for wounds short of death, and with expiation in offences such as intercourse while in ihram or in Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5423} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5424}
+## The combination of discretionary punishment with hudud, qisas, or expiation
+Ta'zir is combined with hudud, such as the exile of an adulterer before someone he sees, the weeping of a wine drinker by speech after flogging, and it is combined with qisas for what is less than the soul, and with expiation in sins such as intercourse during Ihram or during the day in Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5423} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5424}
 
-## Right of God and right of a person
-Ta'zir is divided into a right of God, where public benefit and the averting of public harm predominate, and a right of a person, where a private interest is at stake. Some ta'zir is purely God's right, such as for neglecting prayer; some is mixed with God's right predominating; and in insult it is the person's right that predominates. A right of a person needs a complaint, cannot be waived by the ruler, and cannot be pardoned by him; a right of God may be pardoned or interceded for if it serves a purpose. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5424} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5425}
+## The right of God and the right of the servant
+Ta'zir is divided into what is a right of Allah, which is related to the benefit of the public and preventing harm from them, and what is a right of the servant, which is related to a private interest for someone. It may be a pure right of Allah, such as ta'zir for someone who abandons prayer, or it may take precedence over the right of the individual, such as cursing and cursing. Ta'zir, which is an individual's right, depends on their claim, and the ruler may pardon it, whereas the right of Allah is permitted to pardon and intercede if there is an interest. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5424} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5425}
 
-## Delegated penalty
-The Malikis, Shafiis and Hanbalis, and the sounder Hanafi view, hold that ta'zir is delegated to the ruler's opinion. He weighs the gravity of the wrong and the state of the wrongdoer; a wrong like a hadd offence that the hadd did not reach may be punished to its utmost, while others stay below it. Some Hanafis reject delegation for the variety of judges. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5425} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5426}
+## Ta'zir is a delegated punishment
+The Malikis, Shafi'is, and Hanbalis, with the most preferred view among the Hanafis, held that discretionary discretionary punishment is delegated to the opinion of the ruler, taking into account the state of the crime and the criminal's situation. Whatever is of the type where the punishment is obligatory reaches its maximum limits. Some Hanafis differed regarding delegation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5425} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5426}
 
-## Reference
-This entry relates to the entries on hadd, retaliation, expiation and fixed penalties. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
+## Referral
+This entry relates to the areas of hudud, qisas, expiation, and prescribed punishments. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
 
-## Kinds of penalty
-The judge chooses among several penalties what fits the purpose of ta'zir: penalties on the body, penalties that restrict liberty, penalties on property, and others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5427}
+## Types of discretionary penalties
+The ruler chooses various punishments that achieve the purpose of discretionary punishment, which may be physical, restricting freedom, financial, or otherwise. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5427}
 
-## Ta'zir by death
-The rule is that ta'zir does not reach killing; the books cite the Qur'anic prohibition of killing a soul except by right, in the Surah of Cattle (verse 151), and the Prophet's saying that the blood of a Muslim is lawful only in three cases. Malik and some of Ahmad's companions allowed killing a Muslim spy and a preacher of innovations that oppose the Book and the Sunna; Abu Hanifa, al-Shafii and Abu Ya'la forbade it; Abu Hanifa allowed it for one who repeats an offence of a kind that calls for death, such as sodomy or killing with a heavy object. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5427} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5428}
+## Punishment for killing
+The principle is that ta'zir does not reach the point of killing, as Allah says in Surah Al-An'am (verse 151), and in the hadith: 'The blood of a Muslim is not permissible except for one of three cases.' Malik and some of Ahmad's companions permitted the killing of a Muslim spy and the killing of anyone who calls to innovations contrary to the Qur'an and Sunnah, and Abu Hanifa forbade it, while Abu Hanifa permitted it for those who repeat their type that warrants death, such as sodomy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5427} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5428}
 
-## Ta'zir by flogging
-The hadith of Abu Burda is cited: «no one is to be flogged beyond ten lashes except for one of God's hadds». For a sheep taken from its pasture, or dates taken from hanging clusters, the thief pays twice the value and is flogged as a deterrent; the rightly guided caliphs and those after them applied this. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5428} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5429}
+## Punishment by flogging
+It is established regarding flogging the hadith of Abu Burda: "No one shall be flogged more than ten lashes except within the limits set by Allah." In cases of harissa and theft of hanging fruit, the fine of double whips and the punishment of flogging were imposed as retaliation, and the Rightly Guided Caliphs and those after them followed this practice. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5428} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5429}
 
-## The measure of flogging for the Hanafis
-Ta'zir does not reach the hadd. Abu Hanifa allows no more than thirty-nine lashes for slander and drinking; Abu Yusuf is reported with two views, seventy-nine and the apparent view of seventy-five. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5429} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5430}
+## Amount of skin at the faucet
+Ta'zir does not reach the hudud according to the Hanafis. Abu Hanifa believes that the punishment should not exceed thirty-nine lashes in defamation and drinking. It was narrated from Abu Yusuf that there are two opinions: seventy-nine and seventy-five, which is the apparent narration. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5429} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5430}
 
-## The measure of flogging for the Malikis, Shafiis and Hanbalis
-The Malikis allow the ruler to exceed the hadd where the interest requires it, citing Umar's flogging of Ma'n b. Zaida. The Shafiis hold ta'zir must stay below the lowest hadd of the person punished: below twenty for a slave and below forty for a free man. The Hanbalis have two reports: it does not reach the lowest hadd, or it does not exceed ten lashes; Ibn Taymiyya and Ibn al-Qayyim hold that it follows the interest and the offence, short of the fixed hadd of its kind. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5430} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5431}
+## The amount of flogging according to the Malikis, Shafi'is, and Hanbalis
+The Malikis held that the Imam may exceed the hudud (punishment) by considering the interest, and they cited the action of Umar in the case of Ma'n ibn Zaidah. According to the Shafi'is, ta'zir does not fall below the minimum punishment for the person inflicted; for a slave, it is less than twenty lashes, and for heat less than forty. It is also said not to exceed ten lashes. According to the two Hanbali narrations: it does not reach the minimum punishment, or not more than ten lashes. Ibn Taymiyyah and Ibn al-Qayyim said that ta'zir is according to the interest and the crime, without reaching the prescribed punishment for its kind. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5430} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5431}
 
-## The least flogging
-Al-Qaduri gave three lashes as the least, as the least that deters; most Hanafis leave the least to the judge, by what he knows deters. Ibn Qudama held the least is not fixed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5431} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5432}
+## Less skin
+Al-Quduri said: The minimum is three lashes, and most Hanafis hold that the order for the lesser flogging is for the ruler to the extent sufficient for deterrence. Ibn Qudamah said that the minimum punishment is not applied. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5431} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5432}
 
-## Ta'zir by imprisonment
-Imprisonment is lawful by the Book, the Sunna and consensus. The Prophet is reported to have held men in Medina on a charge of blood; Umar jailed al-Hutay'a for satire and Uthman jailed Dabi' b. al-Harith; Ibn al-Zubayr jailed Muhammad b. al-Hanafiyya for refusing his allegiance. The Zayla'i says no term is fixed; al-Sharbini among the Shafiis holds the term must be less than a year. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5432} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5433}
+## Punishment by imprisonment
+Imprisonment is prescribed by the Qur'an, Sunnah, and consensus. Among the examples of the Sunnah is the imprisonment of people on charges of murder. Among the Companions, Umar al-Hutai'ah was imprisoned for satire, Uthman Dhabi ibn al-Harith was imprisoned, and Ibn al-Zubayr Muhammad ibn al-Hanafiyyah was imprisoned. Imprisonment is not a fixed duration according to al-Zayla'i, and al-Sharbini from the Shafi'is mentioned that its condition is that he must not reach one year. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5432} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5433}
 
-## Ta'zir by exile
-Exile is lawful by agreement. The Prophet exiled effeminate men from Medina to al-Naqi'; Umar exiled Nasr b. Hajjaj to Basra, and Uthman exiled to Egypt. The place must be fixed and must not be the offender's own town; al-Shafii requires a distance of a day and a night's journey, and Ibn Abi Layla requires less than a journey. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5433} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5434}
+## Punishment by exile and alienation
+Exile is legitimate without dispute. The Prophet exiled the effeminate from Medina to Al-Naqi', exiled Umar Nasr ibn Hajjaj to Basra, and exiled Uthman to Egypt. It is required that he be to a specific city, and the distance between the two lands should be a journey of day and night, as Al-Shafi'i believes, and Ibn Abi Layla believes it should be within the travel distance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5433} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5434}
 
-## The term of exile
-Abu Hanifa does not count exile for fornication as a hadd, so he allows it to exceed a year. Malik allows it beyond a year as ta'zir, and the Malikis hold the ruler may exceed the hadd where the interest is clear. Some Shafiis and Hanbalis agree; others hold that exile as ta'zir must not reach a year, since they count exile for fornication as a hadd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5434}
+## Duration of Westernization
+Abu Hanifa does not consider exile in adultery as a hadd punishment, so it is permissible for its duration to exceed one year. Malik permitted it to the Imam for more than one Sunnah with interest. Some Shafi'is and Hanbalis forbade exilation reaching the age of one year by ta'zir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5434}
 
-## Ta'zir by property
-Abu Hanifa and Muhammad do not allow taking property as ta'zir; Abu Yusuf allows it where the interest is seen. The Shafii new view forbids it, the old allows it. The Malikis allow it in named cases: Malik would have watered milk given to charity when the seller watered it, and the same for watered saffron and musk. The Hanbalis forbid taking or destroying property, but Ibn Taymiyya and Ibn al-Qayyim allow both taking and destroying, citing the Prophet's orders and the caliphs' acts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5434} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5435} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5436}
+## Monetary punishment
+The basic view in the school of Abu Hanifa and Muhammad is that ta'zir by taking money is not permissible, but Abu Yusuf permitted it if there is a benefit in it. According to the Shafi'is, the new one forbids it and the old permits it. The Malikis permitted it in specific cases, such as giving charity with adulterated milk if the adulterer is the one who cheated it, and the Hanbalis forbade it. Ibn Taymiyyah and Ibn al-Qayyim disagreed and permitted ta'zir with money by taking and destroying it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5434} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5435} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5436}
 
-## Kinds of ta'zir by property
-Property may be held from its owner for a time and returned on repentance; destroyed, as where the place of selling wine was burnt; altered in form, as where instruments of music were broken; or transferred, as where the thief pays double. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5436} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5437} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438}
+## Types of Ta'zir with money
+Ta'zir with property is to withhold it from its owner for a period and then return it if he repents, or to destroy it like burning a place where alcohol is sold, or by changing its appearance like breaking amusement devices, or by owning it to someone other than its owner, such as weakening the debt. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5436} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5437} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438}
 
-## Bare notice
-Notice is the judge saying to the offender: "It has reached me that you did such and such", or sending his agent to say so. Some jurists add that it should be given with a stern look. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438}
+## Abstract Media
+The information is that the judge says to the offender: I have heard that you did such and such, or that he sends his secretary to tell him so, and some jurists have restricted him to be with a frowning face. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438}
 
-## Summoning to the court
-The offender is brought to the judge's door and addressed face to face. Unlike bare notice, it involves a claim against him about what was attributed to him. The judge often uses one of these two forms, or both, when the offence was a first and rare slip, the measure deters, and the offence is not grave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438}
+## Summons to the Judicial Council
+The perpetrator is taken to the judge's door and addressed with confrontation, where there is a dispute regarding the charges against him, so he is separated from merely informing about it. The judge resorts to one or both of these types if the crime was initially minor or rare, and it was deterrent, and the crime was not serious. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438}
 
-## Reproof
-Reproof as ta'zir is lawful by the agreement of the jurists. A basis is the Prophet's words to Abu Dhar when he reproached a man about his mother: "you are a man in whom there is still ignorance". It may take the form of the judge turning away from the offender or looking at him sternly, removing him from the court, or sharp speech and rebuke, provided it is not slander; some forbade even abuse. Umar disciplined soldiers who wore silk by turning away from them and rebuking them. Rebuking a drinker in words after he has been beaten is also reproof. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5439}
+## reprimand
+Reprimand is a legitimate ta'zir by consensus of the jurists. Among the evidences is the Prophet's statement to Abu Dharr when he reproached a man for his mother: "You are a man of ignorance." It can be done by the judge turning away from the offender or looking at him with a frowning face, or by standing before the judicial council, or by harsh words and scolding, provided there is no slander, and some jurists have even forbidden cursing him. Umar 'Zar was a soldier who wore silk by turning away from them and reprimanding them. Among the rebukes is the verbal 'I wept over the wine drinker after beating him.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5438} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5439}
 
-## Boycott
-Boycott is cutting off the offender and refusing contact with him. It is lawful; the basis cited is Surat al-Nisa' (verse 34) on dealing with a disobedient wife. The Prophet boycotted three companions who stayed behind at Tabuk, and Umar punished Subay' by ordering that no one sit with him after banishing him to Basra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5439} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
+## Abandonment
+Avoidance means boycotting the offender and refraining from contact with him, which is permissible as Allah says in Surah An-Nisa (verse 34) regarding disobedience. The Prophet abandoned three of his companions who stayed behind him during the Battle of Tabuk, and Umar punished a young man with abandonment, ordering that no one sit with him after exiling him to Basra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5439} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
 
-## Offences for which ta'zir replaces the hadd
-An offence may belong to a kind that has a fixed hadd or retaliation, but the fixed penalty is not applied because its conditions are missing or a bar exists, such as doubt that averts the hadd or the pardon of the claimant. An offence may also have no fixed penalty at all, and then ta'zir is the penalty itself. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
+## Crimes for which discretionary punishment is prescribed as an alternative to Hudud punishments
+The crime may be of a prescribed form of hadd or qisas, but the prescribed punishment is not applied due to the absence of its conditions or for an obstacle such as suspicion that prevents the hudud or the pardon of the rightful claimant. A discretionary crime may not have a prescribed punishment at all. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
 
-## Intentional killing
-Intentional unlawful killing requires retaliation, on condition that the intent is pure and free of doubt, that the killer acted by choice and directly, that the victim was not a part of the killer, that the blood is protected, and that the blood-relative asks for retaliation. If one condition fails, retaliation is barred and ta'zir applies. The detail is in the entry on killing and retaliation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
+## intentional murder
+The prerequisite for intentional murder is aggression and retribution, which requires that the intentional act be purely unquestionable, that the killer be directly voluntary, that the victim is not part of the killer, that the blood is infallible, and that the heir of the blood requests retribution. If the condition is met, retribution is impossible, and discretionary punishment is established. This is detailed in the introduction to killing and retribution. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
 
-## Quasi-intentional killing
-Al-Buhuti, quoting al-Mubdi', says ta'zir may be due in quasi-intentional killing, because the expiation is a right of God owed in place of the lost life, while the forbidden act itself carries no expiation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
+## Quasi-intentional homicide
+Al-Bahuti said, quoting Al-Mubdi': It may be said that discretionary punishment is obligatory in quasi-intentional killing, because expiation is a right for God instead of a life that has been lost, whereas for the forbidden act itself, there is no expiation for it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5440}
 
-## Killing by an object that does not cut, according to the Hanafis
-The Hanafis hold that where there is no retaliation, as with killing by a heavy object, the ruler may discipline up to killing when the offence is repeated and the harm cannot be stopped otherwise, so long as there is a public interest. On this basis they allow ta'zir by death for one who repeatedly strangles, drowns, or throws people from a height. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5441}
+## Killing without retribution according to the Hanafi
+In cases where there is no retribution according to the Hanafis, such as killing with a heavy weapon, the imam may seek retribution for what reaches the point of killing if the act is repeated, as long as there is an interest. Accordingly, they say that the punishment is by killing someone who repeatedly suffers from strangulation, drowning, or throwing from a high place, if his corruption is not averted except by killing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5441}
 
-## Injury short of death
-If the offence is intentional injury short of death, retaliation requires equal harm and the possibility of an exact match. Malik allows ta'zir with or without the blood-money or the arsh, according to the case; for example, injuries to dangerous bones for which he allows no retaliation, and a loss of function while the limb remains, such as loss of sight with the eye intact, where the offender is disciplined and pays the diya. Where no mark is left, most jurists prescribe ta'zir rather than retaliation. Some Malikis allow retaliation for a whip stroke; Ibn al-Qayyim and some Hanbalis allow it for a slap or a blow. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5441}
+## Assault on the self
+If the crime is intentional against someone less than the person, then retribution is required for resemblance and the possibility of fulfilling the equivalent. Malik accepts ta'zir with or without blood money or compensation, depending on the circumstances. An example is the crime against dangerous bones for which there is no retribution, and its benefit is lost as long as the limb remains standing, such as losing eyesight while the eye remains beautiful, so the perpetrator is punished with blood money. If the assault leaves no effect, the jurists mostly apply ta'zir rather than qisas. It is narrated from Malik that retaliation applies to the blow of a whip, and Ibn al-Qayyim and some Hanbalis consider retaliation in cases of slapping and blowing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5441}
 
-## Unlawful sex that carries no hadd, and its preliminaries
-When the hadd for fornication is not applied because of doubt or because a condition is missing, the act is still an offence and the offender is disciplined, since every offence without a hadd or retaliation carries ta'zir. Doubt of act, of ownership, or of contract averts the hadd and the offender is disciplined. Where the woman is dead, ta'zir applies, since her life is a condition of the hadd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5442}
+## Adultery that has no limit and its prerequisites
+If the hadd punishment for adultery is not applied due to suspicion or failure to fulfill a condition, then the act is a crime whose perpetrator is punished. Any crime without hadd or retribution is subject to discretionary punishment. If it is suspected to be an act, ownership, or contract, the punishment is not applied and the perpetrator is punished. The one who commits adultery with it is punished by the perpetrator, because her life is a condition for the punishment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5442}
 
-## Sodomy between men
-Abu Hanifa does not impose the hadd where the act is not in the front of a woman but imposes ta'zir; this is also a view among the Shafi'is. Ibn Abbas held that the act is punished by death in every case, another Shafi'i view. The Shafi'i school's preferred view treats it as fornication with the hadd; Malik, Abu Yusuf, the preferred Shafi'i view and a narration from Ahmad treat it as fornication with the hadd. Where the act is with the doer's own wife, the hadd is not due by consensus, and the majority impose ta'zir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5442}
+## Sodomy
+If the act is not committed before a woman, then Abu Hanifa does not prescribe the hadd punishment but rather ta'zir, which is the view of the Shafi'is. It is narrated from Ibn Abbas that killing is in all cases, which is another opinion of the Shafi'is, and their view is that he committed adultery and carries the punishment. Malik and Abu Yusuf, and the well-known among the Shafi'is, said he committed adultery and it carries the punishment for adultery, and Ahmad narrated similarly. If the act is done with the wife of the perpetrator, there is no hadd punishment by consensus, and the majority is in favor of ta'zir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5442}
 
-## Lesser acts short of intercourse
-Every act short of intercourse carries ta'zir, such as intercourse outside the private part, whether by a Muslim or unbeliever, married or not. Also carrying ta'zir: any other forbidden touching of a woman, embracing or kissing a woman not lawful to the man, exposing the nakedness to another, deceiving women, and procuring, that is bringing men and women together for fornication, or men together for sodomy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5442}
+## Below the bottom of the taboos
+Ta'zir requires all acts below the vulnerability, such as intercourse with the private parts, which include the Muslim and the non-Muslim and the chaste, and the harm of every mahram woman except intercourse, embracing and kissing a non-mahram woman. Among the ta'zir acts are also exposing the private parts of another, deceiving women, and leading the way, which is combining men and women for adultery, or men for lewd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5442}
 
-## Slander that carries no hadd
-The hadd for slander is applied only when all its conditions hold; if one is missing or defective, the slanderer is disciplined when the slandered person claims. A condition of the hadd is that the slandered person be chaste, so a slanderer is disciplined who accuses a madman or a child of fornication, a woman known for fornication, a man known for it, or a woman with children whose father is unknown; the last three lack chastity. The person slandered must also be identified: one who accuses another man's grandfather without naming him, or a brother where he has several, is disciplined and not given the hadd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5443}
+## Limitless slander
+The hadd punishment for slandering is only carried out under its conditions. If the condition is absent or the accuser is unable, the accuser must be protected when requesting the slander. Among the conditions for the punishment is that the slanderer must be protected, so he is 'azar' for someone who slanders a madman or a minor for adultery, or a woman known for adultery, or a man known for adultery, or a woman with children whose father is unknown, due to lack of chastity in the last three days. Among its conditions is that the slanderer must be known. If someone slanders another person without explicitness, or his brother and has more than one brother, he is punished without punishment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5443}
 
-Slander by allusion carries no hadd: the Hanafis and Shafi'is impose ta'zir, while Malik imposes the hadd for allusion. Words that do not plainly mean fornication, such as "you libertine", are disciplined, as is an accusation that is not fornication, like calling someone effeminate. Abu Hanifa disciplines one who accuses another of the deed of the people of Lot, since he does not treat that as fornication; Malik, al-Shafi'i, Abu Yusuf and Muhammad impose the slander hadd, and the dispute turns on whether sodomy is fornication. A slander made conditional on a term or a condition is disciplined and not given the hadd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5443}
+There is no hadd punishment for defamation by metaphor or allegation; according to the Hanafis and Shafi'is, it is ta'zir, and Malik considers it a punishment. There is no hadd for what does not explicitly imply adultery, such as saying: "O wicked," or anything that is not considered adultery, such as stoning by a hermaphrodite. Abu Hanifa is exempt from accusing others of the actions of the people of Lot, because that does not entail the punishment for adultery according to him, while Malik, Al-Shafi'i, Abu Yusuf, and Muhammad consider it the punishment for slander. The reason for the dispute is whether sodomy is adultery or not. Whoever slanders with a condition or a fixed excuse is not given. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5443}
 
-## Abuse and insult
-Where the words are not slander but mere abuse or insult, the act is a wrong with no hadd and so carries ta'zir. Examples are calling a Muslim "Christian", "heretic" or "unbeliever"; calling someone "perjurer" or "hypocrite" when he is not; "usurer", "drinker", "traitor" or "thief" to one not known for it; "fool", "filthy", "stupid" or "tyrant"; "one-eyed" to a man with two good eyes, or "paralysed" to a healthy man. Any insult is in principle a wrong. What counts as an insult is decided by custom: if the words do not bring shame, harm or disgrace in custom, there is no offence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5443} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444}
+## Insults and cursing
+If the statement is not slander, but rather insult or insult, it is a sin without a fixed punishment. It involves ta'zir, such as saying to a Muslim: 'O Christian,' 'O heretic,' or 'O disbeliever,' and saying to someone who is not a hypocrite: 'O hypocrite,' and saying to someone who is not known to consume usury: 'O one who consumes usury,' and saying, 'O traitor,' and 'O thief,' provided that the insulted person is not known for that, and saying to a sound person 'O one-eyed one' or to a healthy person, 'O disabled.' In the act that requires discretionary punishment, it refers to custom; if the attributed to him does not involve shame or harm among people, then there is no crime or punishment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5443} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444}
 
-## Theft that carries no hadd
-Theft is a hadd offence only when its conditions hold: it must be secret, of property that belongs to another, in a place of safe keeping (hirz), and of the minimum value (nisab). If a condition fails, there is no hadd but the thief is disciplined. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444}
+## Limitless theft
+Theft is a hudud crime if its conditions are met, the most important of which are hidden ones, and the property belongs to someone other than the thief, is a deed and a nisab. If the condition is violated, there is no hadd punishment, and the perpetrator is punished because he committed a crime for which there is no prescribed punishment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444}
 
-## Highway robbery that carries no hadd
-Highway robbery is also a hadd offence only when its conditions hold: the robber is a mature male, the victim is a Muslim or a protected non-Muslim, the robber's hand over the property is valid, no kinsman within the forbidden degrees is among the victims, the property is valuable, lawful, owned by another, kept, and of the minimum value, and the robbery takes place outside a town. If one fails, the robber is disciplined. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444}
+## Blocking the boundless road
+Highway robbery, like other hudud crimes, requires that the perpetrator be an adult male, the victim is Muslim or a dhimmi, that his possession of the property is valid, that there is no kinship in the sector that is forbidden to any of the severed relatives, that the property must be properly established, infallible, owned, and secured, and that the act must be outside Egypt. If a condition is missed, the punishment is not carried out, and the offender is excused. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444}
 
-## Offences whose basic penalty is ta'zir
-### False testimony
-The Qur'an forbids false speech (Surat al-Hajj, verse 30), and the Prophet counted false speech and false testimony among the greatest sins. Since no fixed penalty applies, ta'zir is due. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
+## Crimes Originating from Ta'zir
+### perjury
+The Qur'an forbade false speech, and the Prophet considered false speech and false testimony among the gravest sins, with no prescribed punishment for 'a'zar'. The Qur'an explicitly stated this in Surah Al-Hajj (verse 30). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5444} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
 
-### Unfounded complaint
-The author of Tabsirat al-hukkam says a person who lodges an unfounded complaint is disciplined. Al-Buhuti says that when a claimant's falsehood is shown and it harmed the defendant, he is disciplined for lying and for the harm. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
+### Complaint without right
+The author of Tabsirat al-Hukkam mentioned that whoever complains unjustly will be disciplined. Al-Bahuti said: If the claimant's lie is revealed regarding the harm caused to the defendant, it is an excuse for his lie and harm. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
 
-### Killing or harming an animal that does no harm
-The Prophet forbade torment of animals, citing the woman who entered the fire for a cat she locked up. Hanafi jurists hold that cutting the tail of a horse is a wrong that carries ta'zir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
+### Killing or harming a harmless animal
+The Prophet forbade torturing animals and cited the hadith of a woman who entered the fire with a cat that trapped her. Hanafi jurists mentioned that cutting off the sin of the Bardhan is a matter that requires discretionary punishment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
 
-### Violating another's property
-Entering another's house without permission is forbidden, and a person found in another's home without consent and without lawful cause is disciplined; the basis is Surat al-Nur (verse 27). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
+### Violating the sanctity of another's property
+Entering others' homes without permission is religiously forbidden. For this reason, it is said to be ta'zir for someone who is in someone else's house without permission or knowledge and without a legitimate reason. The evidence is the verse in Surah An-Nur (verse 27). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445}
 
-### Offences against the public interest
-Some offences harm the public interest and have no fixed penalty, so they carry ta'zir. Spying for the enemy against Muslims is forbidden (Surat al-Hujurat, verse 12; Surat al-Mumtahanah, verse 1), and details are in the entry on spying. Bribery is forbidden by the Qur'an (Surat al-Ma'idah, verse 42) and by the hadith cursing the giver, the taker and the broker. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5446}
+### Crimes Harmful to the Public Interest
+There are crimes harmful to the public interest for which there is no prescribed punishment, such as ta'zir (discretionary punishment). Among them is spying for the enemy against Muslims, which is prohibited by the words of Allah in Surah Al-Hujurat (verse 12) and Surah Al-Mumtahina (verse 1), detailed in the introduction to espionage. Among them is bribery, which is forbidden in the Qur'an in Surah Al-Ma'idah (verse 42) and in a hadith cursing the briber, the bribe-taker, and the bribe-taker. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5445} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5446}
 
-### Officials who exceed their authority or neglect it
-A judge who deliberately rules unjustly is disciplined, removed, and made liable for the loss from his own property; if he errs without intent, he owes nothing, since a judge is not immune from error (Surat al-Ahzab, verse 5). Any act that halts public work or disrupts its order carries ta'zir, such as an official who abandons his post to obstruct work, rebels in his office, uses force or violence against superiors, or abuses his post to harm another. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5446} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
+### Employees exceeding their limits and falling short
+The intentional injustice of a judge necessitates punishment, dismissal, and liability in his property. If a neighbor is wrong, he is not fined, because he is not immune from error. This is also stated in Surah Al-Ahzab (verse 5). Any act that disrupts public functions or disrupts their regularity is a crime that warrants discretion, such as leaving a job with the intention of obstructing it, rebelling against a job, using force or violence against superiors, and an employee assaulting others to exploit their position. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5446} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
 
-### Resisting or assaulting officers of the state
-Assaulting public officials or those charged with public service carries ta'zir. Examples include insulting scholars or state officers improperly, by gesture, words or otherwise; striking a soldier, tearing his clothes or abusing him, which carries ta'zir and compensation for any loss; and insulting a court, with its session offences; the judge may pardon these. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
+### Resistance and assault on the men in authority
+Assaulting public employees and those assigned to public service is punishable, such as insulting scholars or state officials inappropriately, assaulting a soldier by hand, tearing his clothes, or insulting him, which includes discretionary punishment and liability for damage. Insulting the court and crimes committed in court are punishable, and the judge may pardon him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
 
-### Harbouring offenders and escaping detention
-Whoever shelters a robber, thief or similar offender who owes a right to God or a person, and blocks its enforcement, is treated as a partner in the offence and disciplined. He may be ordered to produce the offender or to reveal his place; if he refuses, he is jailed and beaten repeatedly until he complies. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
+### The prisoners escaped and the perpetrators were sheltered
+Whoever harbors a warrior or thief or similar who has a right to God or a human being and is prevented from fulfilling the right, he is considered an accomplice in the crime and a dishonorable person, and he is requested to be brought or reported his whereabouts. If he refuses, he is imprisoned and beaten repeatedly until he responds. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
 
-### Counterfeiting coins and forgery
-Counterfeiting circulating coins and helping pass or spread debased currency carries ta'zir. Forgery is also a ta'zir offence; Umar punished Ma'n ibn Zaida, who made a seal copying the treasury's seal and took money with it, by a hundred strokes, then a hundred again, then a third hundred, and then banished him. Writing false documents and deeds is also a ground for ta'zir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
+### Counterfeiting and counterfeiting coins
+Counterfeiting circulating coins, assisting in the exchange and distribution of corrupt currency, is a crime punishable by discretionary punishment. In forgery, it is ta'zir. For example, Ma'n ibn Zayed made a ring on the inscription of the seal of the public treasury and took money, which Umar struck one hundred, then one hundred, then a third, then denied it. Writing handwriting and documents by forgery is among the causes of discretionary punishment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447}
 
-### Selling above a fixed price, and refusing to sell
-When the ruler fixes prices of necessities, selling above the fixed price carries ta'zir, and refusing to sell is likewise punished, since it is failing a duty. Hoarding necessities to control the price is punished, on the hadith "no one hoards but a sinner". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
+### Selling at more than the compulsory price and refraining from selling
+If the prices of goods are increased, then the sale is higher than the specified price for which ta'zir is prescribed, as well as refraining from selling, which includes the command to fulfill the obligation and punishment for abandoning it. Among these is monopolizing goods to control the price, as in the hadith: "Only a wrongdoer monopolizes it." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5447} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
 
-### Cheating with measures and scales
-Cheating in measure and weight is a wrong with no fixed penalty, so it carries ta'zir, on the Qur'anic command to give full measure (Surat al-Shu'ara', verses 181-183) and the hadith "whoever cheats us is not one of us". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
+### Fraud in Measures and Scales
+Cheating in measure and weight is a sinful act with no limit, and it involves discretionary punishment, based on the words of Allah in Surah Ash-Shu'ara (verses 181-183) and the hadith: "Whoever cheats us is not one of us." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
 
-## Suspects
-Ta'zir may be due not for a particular act but for the danger of the person's state. Some jurists discipline a man suspected of theft even when he has committed no new theft, and one known or suspected of offences against the person, such as killing, beating or wounding. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
+## suspects
+It may be that the ta'zir is not for a specific act but for the dangerous condition of the perpetrator. Some jurists have said that ta'zir applies to those accused of theft even if they have not committed a new theft, and those who know or are accused of crimes against life such as murder, assault, and battery. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
 
-## When ta'zir lapses
-Ta'zir lapses by the death of the offender, by pardon, and by repentance. A bodily or liberty-restricting penalty lapses on death, since it attaches to the person: boycott, reproof, imprisonment and beating. A penalty on property, such as a fine or confiscation, does not lapse on death after judgment, because it becomes a debt on the estate. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
+## Fall of Ta'zir
+The discretionary punishment is lifted upon the death of the offender, or by their pardon, or upon their repentance. As for corporal punishment or restriction of liberty, it is lifted upon the offender's death due to its connection to the person, such as abandonment, reprimand, imprisonment, and beating. As for matters related to money such as fines and confiscation, it does not lapse upon the offender's death after the verdict, because it becomes a debt in their liability related to their estate. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448}
 
-### Pardon
-Pardon is permitted for ta'zir that is a right of God, on the Prophet's words "overlook the punishment of people of standing, except in a hadd of God's", and "pardon the people of standing their slips". Some held pardon is not allowed where the ta'zir is a right of God, as with one who abandons prayer, and others held that where the penalty is prescribed by text, as with intercourse with a slave-girl shared with another, obedience is required, so there is no pardon. Some say pardon suits a first slip and persons of standing, so the offender's standing counts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5449}
+### pardon
+Pardon is permissible in ta'zir if it is a right of Allah, as in His saying: "They should avoid punishing those who are honorable except within the limits set by Allah," and in another hadith: "Those with physical status should be relieved of their mistakes." The Imam holds pardon. It is also said that pardon is not permissible when ta'zir is related to the right of Allah, such as abandoning prayer, and it is also said that what is explicitly stated, such as intercourse with his wife's slave girl, requires compliance, so there is no pardon. Some said that pardon applies to those who have committed a slip and are honorable and chaste, so the person of the offender should be considered. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5448} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5449}
 
-Where ta'zir is a right of a person, the ruler may leave it and pardon, even if the claimant asks, according to some; most jurists say it cannot be dropped when claimed, like retaliation. If the claimant pardons, his pardon is valid but does not affect the ruler's right. Al-Mawardi separates a pardon before the case reaches the ruler, which leaves him the choice, from a pardon after the case, where he may still discipline, because public correction is a general right. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5449} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5450}
+If discretionary punishment is for a person's right, it is said that the ruler may abandon it and pardon it even if the rightful owner requests it. It is also said that it is not permissible to abandon it upon request, such as retribution, and most jurists hold this view. If the guardian pardons a discretionary punishment that harms the public interest and attaches a human right to it, such as insult, the person's right is not waived, because the imam does not preferably have the right to pardon an individual. If a person pardons his right, his pardon is permissible, and this does not affect the right of authority. Al-Mawardi distinguished between pardoning a person before pleading, so the guardian has the choice between discretionary punishment or pardon, and pardoning after pleading. There are two opinions: one is waived by pardon, and the clearer is that the guardian may pardon with pardon, because correction is a public right. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5449} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5450}
 
 ### Repentance
-Jurists differ on the effect of repentance. The Hanafis, Malikis, some Shafi'is and some Hanbalis say repentance does not lapse the penalty, since it is an expiation of the sin, and making it lapse would open a way to claim it falsely. The Shafi'is and Hanbalis in one view say repentance before capture lapses the penalty, by analogy with the hadd for highway robbery, citing the hadith of Anas about the man who said he had done a hadd and the Prophet's question whether he had prayed with them, then said God had forgiven him. Ibn Taymiyya and Ibn al-Qayyim hold that repentance averts ta'zir as it averts the penalty for highway robbery; a right of God lapses, unless the offender chooses the penalty to purify himself, and provided he does not seek it for public rights. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5450} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5451}
+Jurists differ regarding the effect of repentance: According to the Hanafis, Malikis, some Shafi'is, and Hanbalis, the punishment is not lifted by repentance because it is expiation for sin, and because repentance is waived, it opens the door to claiming it to escape punishment. According to the Shafi'is and Hanbalis, in another view, the punishment is lifted by repentance before the ability to do so, by analogy to the hadd punishment of waging war (muhararibah). They cited the hadith of Anas about a man who was subjected to a hadd punishment, and the Prophet said to him: "Have you not prayed with us?" Then he said: "Indeed, Allah has forgiven you." Ibn Taymiyyah and Ibn al-Qayyim said that repentance removes the punishment in ta'zir just as it does in waging war against Allah, so the ta'zir is a right of Allah through repentance, unless the offender chooses the punishment to purify himself, provided the offender does not seek to establish it in the interests of the public interest. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5450} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5451}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Ta'zir," classifying it under "Jurisprudence and its Principles, then Hudud, then the Rulings of Ta'zir." Its title is translated into English as "Discretionary punishment," into Urdu as "Ta'zir," and into Indonesian as "Takzir (Sanksi)." {cite:terminologyenc 4984}

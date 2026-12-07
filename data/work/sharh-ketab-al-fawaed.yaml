@@ -25,6 +25,7 @@ delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 book_studied: { work: work/al-fawaid-ibn-qayyim }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/athar-al-maasi, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: work/al-fawaid-ibn-qayyim, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/khawf, sources: [source/assabile-omar-abdelkafy] }

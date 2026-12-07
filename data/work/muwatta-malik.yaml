@@ -19,6 +19,7 @@ wings: [words]
 themes: [scripture-and-its-sciences, development-of-law-theology-institutions]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/muwatta-maruf-1997] }
   - { type: mentions, target: group/maliki-madhhab, sources: [source/muwatta-maruf-1997] }
 provenance: { layer: own-research, source: "Muwatta, ed. Ma'ruf (1997), vol. 1, kitab headings at PDF pp. 33–645", generated_by: "Claude (Haiku 5.5) from Apple Vision OCR", run: "muwatta-v1-batch-1", canon: "EI2 vol. 6, Malik b. Anas, PDF pp. 283-285, and Malikiyya p. 298, written by Claude Sonnet 5.5, run canon-cornerstones-21" }
 external_ids:

@@ -2,19 +2,23 @@
 id: concept/tarada-invoking-pleasure
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tarada-invoking-pleasure.md}
 ---
 ## Summary
-Tarada is asking for pleasure, a formula in which one invokes God's pleasure upon the person named. Its rule depends on who is named. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
+Seeking contentment is seeking pleasure, and it is expressed by calling for the one who reminds him of Allah's pleasure. Its ruling varies depending on who mentions it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
 
-## Definition and its difference from tarahhum
-Rida is the opposite of anger, and tarada for a person is a formula that invokes God's pleasure upon him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967}
-Tarahhum invokes mercy and tarada invokes pleasure; both are invocations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967}
+## Definition and the difference between it and mercy
+Contentment is the opposite of discontent, and being content with so-and-so is a statement in which he prays for God's pleasure. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967}
+Seeking mercy is a prayer for mercy, and contentment is a prayer for contentment, and each is a prayer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967}
 
-## The ruling by the person named
-- Those whose prophethood is disputed, such as Dhu al-Qarnayn, Luqman and Dhu al-Kifl: invoking pleasure upon them is recommended. Al-Nawawi preferred the formula of pleasure over that of blessing, since their rank is not that of prophets and their prophethood is not established. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967}
-- The Companions: invoking pleasure upon them is recommended by agreement, since they strove for God's pleasure and did what pleases Him. When a Companion's father was also a Companion, the formula names both; when the grandfather is one too, all three are named. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
-- Others: the author of Umdat al-Abrar holds that it is allowed for the early shaykhs and scholars, on the general words of the verse of surah al-Bayyina (98:7-8) about believers. Scholars have long begun their writings with this formula. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
+## The ruling according to the one who is satisfied with it
+- Whoever differs about his prophethood, such as Dhul-Qarnayn, Luqman, and Dhu al-Kifl, it is recommended to be pleased with him. Al-Nawawi prefers that it is said about him to be accepted as contentment without prayer, because their rank is not that of the prophets, and it has not been established that they are prophets. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967}
+- The Companions: It is recommended to seek satisfaction from them by consensus, because they exaggerated in seeking pleasure from Allah and doing what pleases Him. If the companion is the son of a companion, it is said to be contentment with him and his father, but if he, his father, and grandfather are among the companions, it is said to be contentment with them all. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
+- Other than the Companions: The author of 'Umdat al-Abrar' said it is permissible to seek pleasure from the early scholars and sheikhs, due to the general meaning of Allah in Surah Al-Bayyina (7-8) regarding the believers. It is customary among scholars to begin with this supplication. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
 
-## Keeping the formula
-One should keep writing the formula for the Companions and the early scholars and the righteous, and not tire of repeating it. A listener who hears the Companions named is recommended to invoke pleasure upon them; the detail is under the entry on the sermon. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
+## Conservation
+One should maintain the record of seeking satisfaction from the Companions, the Followers, scholars, and other righteous scholars, and not tire of repeating it. It is recommended for the one who hears the mention of the Companions to be pleased with them, and this is detailed in the chapter on the sermon. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title 'Satisfaction,' and classifies it under 'Creed, then the Companions.' Its title is translated into Urdu as 'Please, Happiness of Achievement, Joyful Contentment,' into French as 'Demande d'Agrément,' into Spanish as 'Complacencia,' and into Indonesian as 'Memohon keridaan.' {cite:terminologyenc 3632}

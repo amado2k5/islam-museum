@@ -20,6 +20,7 @@ periods: [period/abbasid-fragmentation]
 regions: [levant-iraq]
 tags: [qiraat-browser, qiraat-works, qiraat-readings, qiraat-readers, qiraat-ahruf]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: about, target: concept/qiraat, sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: about, target: concept/al-ahruf-al-sabaa, sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: mentions, target: person/nafi-al-madani, sources: [source/nashr-dahman-damascus-1345-v1] }

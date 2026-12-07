@@ -17,6 +17,7 @@ composed: { edtf: "1938", hijri: "1357", calendar: gregorian, precision: year, s
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath 7/2 (year seven, book two), foreword by Muhammad Abd al-Dayim al-Jundi dated 7 Jumada al-Ula 1447 AH / 29 October 2025, first edition, Cairo 1447 AH / 2025 CE, 104 pp., legal deposit 2025/29096; transcribed from the author's autograph in the library of the Faculty of Usul al-Din in Cairo (special no. 21, general no. 3881), 80 pages in ruq'a script"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
   - { type: mentions, target: person/qutb-al-din-al-razi, note: "His commentary on al-Risala al-Shamsiyya is named in the foreword as a main source of the treatise (p. 8).", sources: [source/risala-fi-al-muarrifat-azhar-2025] }
   - { type: mentions, target: person/al-sharif-al-jurjani-ali-ibn-muhammad, note: "His gloss on al-Qutb's commentary is named as a main source (p. 8) and quoted by the author as 'al-Sayyid' (pp. 91-92, 96-97).", sources: [source/risala-fi-al-muarrifat-azhar-2025] }
   - { type: mentions, target: person/saad-al-din-al-taftazani, note: "Author of Tahdhib al-Mantiq, on whose commentary by al-Khabisi the treatise draws (p. 8).", sources: [source/risala-fi-al-muarrifat-azhar-2025] }

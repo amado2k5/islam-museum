@@ -2,14 +2,17 @@
 id: concept/lukna-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/lukna-fiqh.md}
 ---
 ## Summary
-Lukna, in lexicon, is hesitation and heaviness of the tongue; the man is alkan and the woman lakna, one who cannot speak clear Arabic. The jurists take the sense from their definition of the alkan, one who cannot produce some letters from their places, either not uttering them, changing them, adding to them or repeating them; the Malikis use the word most {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13696}.
+In language, 'al-kannah' means 'a' and the weight of the tongue, but 'lakna' has become like that. The masculine is 'alkan' and the feminine is 'lakna', which is the one who does not speak Arabic. Its definition among jurists is derived from their definition of 'alkan', which is someone who cannot pronounce certain letters from their articulations, or does not pronounce them with a change, addition, or repetition {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13696}, and the Maliki jurists are the most frequent jurists who use this term {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13696}.
 
-## Leading prayer for one with a speech defect
-The Shafi'is in the new view, most Hanbalis and the Hanafis in their school hold that the prayer of one who omits or replaces a letter of the opening chapter is not valid for those who follow him. If he can correct his speech and refuses, his own prayer is void; if he cannot, his prayer is valid, and it is valid for one in the same state to follow him {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13697}. The Shafi'is hold a slight defect that does not spoil the place of the letter is no obstacle {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13697}. The Malikis in their school, some Hanafis, Abu Thawr, Ata and Qatada allow following him, and al-Muzani restricted it to the case where the tongue does not obey or no time to learn has passed {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13698}.
+## Following your example in prayer
+The Shafi'is in the new school and most Hanbalis and Hanafis follow the school of thought. It is not valid to follow him, but he leaves or changes a letter of Al-Fatiha; if he is skilled in reform and leaves it undone, his prayers are invalid, and if he cannot do so, his prayers are valid. It is also valid to follow him from someone in a similar state. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13697}. The Shafi'i scholar stated that a slight lip that does not prevent the origin of the exit does not affect {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13697}. The Malikis in the school of thought, some Hanafi, Abu Thawr, Ata, and Qatadah consider it correct to follow him, while Al-Muzani restricted it to not obeying the tongue or the inability to learn. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13698}.
 
-## Stammering and repeating letters
-The Shafi'is and Hanbalis say the stammerer and the one who repeats letters should not lead, though their prayer is valid behind them, since they give the letters in full while adding repetition; the Malikis allow a defective speaker to lead one who is sound and one like himself {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13699}.
+## Completion and Fulfillment
+The Shafi'is and Hanbalis say that the prayer of the complete and the al-Fafa' prayer is disliked and that it is valid to pray behind them, because they come with complete letters and increase in repetition; the Malikis permit the leadership of the two for Salim and others like him {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13699}.
 
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries presents this entry under the title "Lakna," classifying it under "The Holy Quran and its Sciences, then Readings and Tajweed, then the Science of Tajweed." Its title is translated into English as "Accent/Speech defect," into Urdu as "stutter, hakalapan, tatalaht," into French as "Bégaiement / Défaut d'élocution," into Spanish as "Dislalia," and into Indonesian as "Cadel." {cite:terminologyenc 7176}

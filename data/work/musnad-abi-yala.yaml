@@ -19,6 +19,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/abbasid-fragmentation]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/musnad-abu-yala-marifa-2005] }
   - { type: made_in, target: place/mosul, sources: [source/musnad-abu-yala-marifa-2005] }
 provenance:
   layer: own-research

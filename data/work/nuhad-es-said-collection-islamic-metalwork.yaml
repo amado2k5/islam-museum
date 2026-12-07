@@ -15,6 +15,7 @@ themes: [arts-of-the-book, engineering-and-technology]
 regions: [global]
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nuhad-es-said-collection-islamic-metalwork-1985] }
   - { type: about, target: concept/inlaid-metalwork, sources: [source/nuhad-es-said-collection-islamic-metalwork-1985] }
   - { type: mentions, target: object/kaaba-key-nuhad-es-said-13th-century, sources: [source/nuhad-es-said-collection-islamic-metalwork-1985] }
   - { type: mentions, target: object/kaaba-key-nuhad-es-said-740, sources: [source/nuhad-es-said-collection-islamic-metalwork-1985] }

@@ -2,12 +2,16 @@
 id: place/askar-mukram
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/askar-mukram.md}
 ---
-## Overview
-Askar Mukram: a city in al-Ahwaz, according to al-Baladhuri. It is said that it was named after Mukram ibn Mutarrif ibn Saydan al-Bahili, whom Mus'ab ibn al-Zubayr sent in pursuit of the killer of his father, and he marched until he encamped there. It is also said that it was named after Mukram ibn al-Farz. {cite:futuh-buldan-maarif-1407}
+## Summary
+Askar Makram is a city in Ahvaz, according to Al-Baladhuri. It is said to be attributed to Makram ibn Mutraf ibn Saydan al-Bahili, whom Mus'ab ibn al-Zubayr sent to seek to kill his father, so he marched until he camped there. It is also said to be attributed to Makram ibn al-Farz. {cite:futuh-buldan-maarif-1407}
 
-## In Yaqut's Mu'jam al-buldan
-Yaqut describes Askar Mukram as a well-known town in Khuzistan, named after Mukram ibn Ma'za al-Harith of the Banu Ja'una clan of Sa'sa'a. Hamza al-Isfahani says Rustaqubadh, an Arabized form of the Persian Rustam Kawad, was a town of Khuzistan that the Arabs destroyed early in Islam, and that the town of Askar Mukram was built close to it. {cite:mujam-al-buldan-sader-1995 4 p.123}
+## In the dictionary of countries
+Yaqut describes Askar Makram as a famous town in the regions of Khuzestan, attributed to Makram ibn Mu'azza al-Harith from Banu Ja'una. Hamza al-Isfahani reported that Rastaqbadh is the Arabization of Rustam Kawad, a city in Khuzestan that was destroyed by the Arabs in early Islam, and later the city known as Askar Makram was carved nearby. {cite:mujam-al-buldan-sader-1995 4 p.123}
 
-Another account makes Mukram a freedman of al-Hajjaj ibn Yusuf, sent to fight Kharzad ibn Bas, who had rebelled and fled to Iyadhaj and shut himself in a fortress named after Mukram. After a long siege, Mukram went out disguised to reach Abd al-Malik ibn Marwan, but was caught and sent to al-Hajjaj. An old village stood there, and Mukram built it up until it became a city. {cite:mujam-al-buldan-sader-1995 4 p.123}
+It is said that Makram was a freed servant of al-Hajjaj ibn Yusuf, whom he sent to fight Kharzad ibn Bas when he disobeyed, and he joined Idhj and fortified himself in a fortress known as his name. When the siege lasted, he camped secretly to join Abd al-Malik ibn Marwan, but Makram captured him and sent him to al-Hajjaj. There was an old village that Makram built until it became a city. {cite:mujam-al-buldan-sader-1995 4 p.123}
+
+## Definition
+Askar Makram is a city in the Ahvaz district. {cite:wafayat-ihsan-abbas vol. 2 p. 85} Askar Makram was attributed to Makram al-Bahili, who was the first to inscribe it. {cite:wafayat-ihsan-abbas vol. 2 p. 85}

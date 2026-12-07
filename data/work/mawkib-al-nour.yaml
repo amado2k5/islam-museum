@@ -25,6 +25,7 @@ delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/ramadan-month, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: practice/sawm-ramadan, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/ujb, sources: [source/assabile-omar-abdelkafy] }

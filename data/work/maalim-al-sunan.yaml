@@ -21,6 +21,7 @@ themes: [scripture-and-its-sciences, worship-and-the-pillars]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
   - { type: commentary_on, target: work/sunan-abi-dawud, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
   - { type: made_in, target: place/bust, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1], note: "مؤلفه من بست ومات بها؛ موضع التأليف لم يُذكر صراحة" }
   - { type: mentions, target: concept/qullatayn, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }

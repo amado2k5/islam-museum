@@ -2,12 +2,15 @@
 id: concept/idtiba
 lang: en
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-en-2026-12-03, source: content/ar/concept/idtiba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/idtiba.md}
 ---
 
 ## Summary
-The card defines the act of tiding the right shoulder as the pilgrim inserting his garment under his right armpit and throwing its end over his left shoulder and exposing his right shoulder. It considers it one of the Sunnahs of the arrival circumambulation, and mentions that it is done in all seven circuits. When the pilgrim finishes, he covers his shoulder and lets his garment hang down {cite:islamenc 105/1644}.
+The tag card defines the Taif pilgrim as the one in Muharram entering his cloak from under his right armpit, throwing his tip over his left shoulder, and exposing the right shoulder. It counts this as a Sunnah of Tawaf al-Qadr. It also mentions that he is present in all seven rounds, and when Taif ends, he covers his shoulder and sends his cloak {cite:islamenc 105/1644}.
 
 ## In the Encyclopedia of Islamic Content
-The card defines the act of tiding the right shoulder as the pilgrim inserting his garment under his right armpit and throwing its end over his left shoulder and exposing his right shoulder. It considers it one of the Sunnahs of the arrival circumambulation, and mentions that it is done in all seven circuits. When the pilgrim finishes, he covers his shoulder and lets his garment hang down {cite:islamenc 105/1644}.
+The tag card defines the Taif pilgrim as the one in Muharram entering his cloak from under his right armpit, throwing his tip over his left shoulder, and exposing the right shoulder. It counts this as a Sunnah of Tawaf al-Qadr. It also mentions that he is present in all seven rounds, and when Taif ends, he covers his shoulder and sends his cloak {cite:islamenc 105/1644}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Idtiba," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Worship, then Hajj and Umrah, then Description of Umrah." Its title translates into English as "Exposing the right shoulder," into Urdu as "leaving the right shoulder open," into French as "Montrer le bras nu," into Spanish as "Descubrir el hombro derecho durante el Tawaf," and into Indonesian as "Menyimpangkan Selendang." {cite:terminologyenc 4744}

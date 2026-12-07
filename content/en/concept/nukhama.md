@@ -2,7 +2,11 @@
 id: concept/nukhama
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/nukhama.md}
 ---
 ## Summary
-Nukhama, in the lexicon, is what comes out of the chest or the nose, phlegm and matter, when one clears the throat. It is wider than mucus and wider than qalas as to where it comes out. Most jurists hold it pure if it comes down from the head, or comes from the chest or the far end of the throat; they differ on what rises from the stomach, which the Shafi'is and Abu Yusuf hold impure. The Malikis, the Hanbalis and the adopted Hanafi view hold it pure, citing the report that the Prophet took phlegm with the edge of his garment in prayer. Swallowing it does not break the ablution. Most jurists forbid throwing phlegm into the mosque; it must be buried if there is no mat, and wiped from the wall. Its swallowing during fasting is disputed and is treated under fasting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15547} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15548} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15549}
+In linguistics, 'nakhma' refers to the mucus and substances that come out of a person's chest or nostrils when snoring. It is broader than mucus and more widespread than mucus in terms of its place of release. The majority of jurists hold it purified if it comes down from the head, from the chest, or from the far throat, but they differ regarding what ascends from the stomach. The Shafi'is and Abu Yusuf hold it impure. The Malikis, Hanbalis, and the Hanafi school hold it pure, and they argued that the Prophet took the nahl with the tip of a cloak. Swallowing it does not invalidate ablution. According to the majority, throwing the nasal fluid in the mosque is forbidden, and it must be buried if not covered with a mat and removed from the wall. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15547} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15548} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15549}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Nakhama" and classifies it under "Other." Its title is translated into Indonesian as "Dahak." {cite:terminologyenc 1183}

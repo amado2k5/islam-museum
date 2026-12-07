@@ -2,12 +2,21 @@
 id: person/abd-al-rahman-ibn-attab-al-qurtubi
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-vast-25, source: "al-Zirikli, al-A'lam, vol. 3 p. 327 (extracted text)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/abd-al-rahman-ibn-attab-al-qurtubi.md}
 ---
 ## Summary
-Abd al-Rahman ibn Muhammad ibn Attab ibn Muhsin, Abu Muhammad, of Cordoba, a Maliki jurist who studied readings, exegesis and philology and learned law from his father. He was known for the seven readings and for fatwa work; his book Shifa' al-sadr concerns asceticism. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8193}
+Abd al-Rahman ibn Muhammad ibn Atab ibn Muhsin, Abu Muhammad, al-Andalusi al-Qurtubi, was a Maliki jurist. He participated in readings, exegesis, and language, studied jurisprudence under his father, and was knowledgeable in the seven readings and much of the Quran's interpretation and meanings. He was a leading figure in what is being decided. Among his works is 'Shifa' al-Sadr on asceticism and subtleties. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8193}
 
-## In al-Zirikli: al-A'lam
+## According to Al-Zarkali: 'Al-A'lam'
 
-Al-Zirikli enters him under "Ibn Attab" (433-520 AH = 1041-1126 CE) as Abd al-Rahman ibn Muhammad ibn Attab, Abu Muhammad, and calls him a distinguished scholar of the people of Cordoba. He names his Shifa al-Sudur, on asceticism and heart-softening admonitions, and the footnote to the entry refers to Ibn Bashkuwal's al-Sila, p. 342. {cite:al-aalam vol. 3 p. 327}
+Al-Zarkali writes about him in 'Ibn Atab' (433 - 520 AH = 1041 - 1126 AD) as 'Abd al-Rahman ibn Muhammad ibn 'Atab, Abu Muhammad, describing him as a virtuous man from Cordoba. He mentions 'Shifa' al-Sudur' in 'Asceticism and Softness,' and in the footnote of the biography, there is a reference to 'Al-Sila' by Ibn Bashkuwal, p. 342. {cite:al-aalam vol. 3 p. 327}
+
+## Definition
+He is Abd al-Rahman ibn Muhammad ibn Atab, Abu Muhammad. {cite:al-aalam vol. 3 p. 327}
+
+## His Biography
+He was from Cordoba. {cite:al-aalam vol. 3 p. 327}
+
+## His Works
+He authored a book titled 'Healing the Chests in Asceticism and Softness.' {cite:al-aalam vol. 3 p. 327}
