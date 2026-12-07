@@ -1551,3 +1551,11 @@ claims:
     pr: 9911
     date: "2026-12-06"
     note: "Arabic pages from Archnet site records; also alias-merge building/mausoleum-of-sidi-uqba into building/sidi-okba-mosque (duplicate); sehzade-abdullah-turbesi dropped, no adequate source"
+  - id: c-20261207-devin-enrich-building-batch8
+    gap: prose.missing.ar
+    class: building
+    slugs: [eski-imaret-mosque, gul-mosque-istanbul, kalenderhane-mosque]
+    agent: "Devin (SWE-2 High, prose-gaps lane worker)"
+    state: claimed
+    date: "2026-12-07"
+    note: "Arabic pages from Archnet site records read in a real browser; source records source/archnet-<slug> created per site; plus Khitat al-Sham sections on place/aleppo, place/homs, place/damascus"
