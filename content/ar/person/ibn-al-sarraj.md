@@ -29,3 +29,11 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## وفاته
 توفي ابن السراج ببغداد ليلة الأحد الحادي والعشرين من صفر سنة خمسمائة. {cite:wafayat-ihsan-abbas vol. 1 p. 358}
+
+## من «الأعلام»
+
+يذكر الزركلي أنه كان من أئمة الأدب والعربية، ومن أهل بغداد. {cite:al-aalam vol. 6 p. 136}
+
+وكان يلثغ بالراء فيجعلها غيناً، وكان عارفاً بالموسيقى. {cite:al-aalam vol. 6 p. 136}
+
+ومن كتبه «الأصول في النحو»، وشرح كتاب سيبويه، و«الشعر والشعراء». {cite:al-aalam vol. 6 p. 136}
