@@ -32,6 +32,7 @@ external_ids:
   geonames: '1484839'
 sources:
 - source/wikidata
+- source/britannica-tashkent
 status:
   review: draft
   completeness: 1
@@ -46,3 +47,5 @@ provenance:
   note: Semantic merge of duplicate records written by parallel enrichment runs.
   source: Wikidata item Q269 (labels, coordinates, country), read via the Wikidata API in the person-place geo-enrichment run.; Wikidata item Q269 (labels, coordinates, description)
   model: Devin (Cognition)
+relations:
+  - { type: located_in, target: place/uzbekistan, sources: [source/britannica-tashkent] }

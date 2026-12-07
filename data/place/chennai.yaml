@@ -32,6 +32,7 @@ external_ids:
 sources:
 - source/wikidata
 - source/geonames-gazetteer
+- source/britannica-chennai
 status:
   review: draft
   completeness: 1
@@ -47,3 +48,5 @@ provenance:
   note: Semantic merge of duplicate records written by parallel enrichment runs.
   source: Wikidata item Q1352 (labels, coordinates, country), read via the Wikidata API in the person-place geo-enrichment run.; Wikidata item Q1352 (labels, coordinates, description)
   model: Devin (Cognition)
+relations:
+  - { type: located_in, target: place/india, sources: [source/britannica-chennai] }
