@@ -23,6 +23,7 @@ wings: [people]
 regions: [egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
+  - { type: authored, target: work/tafsir-al-jalalayn, sources: [source/al-aalam] }
   - { type: born_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mahalli] }
   - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/cairo, sources: [source/tdv-mahalli] }

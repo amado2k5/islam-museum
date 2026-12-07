@@ -16,3 +16,5 @@ provenance:
   source: "Actual selected modern treatment and embedded translated passages,not full original book/Arabic critical text/whole English translation or editions."
   extensions:
     - { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b77", source: "General-root append from actual MacTutor/Iranica accounts,not originalMiftah/Luckey/Rashed/blockedsummary/unwatchedanimation. Earliermuqarnascontent/provenanceretained." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/dold-samplonius-muqarnas-1992] }

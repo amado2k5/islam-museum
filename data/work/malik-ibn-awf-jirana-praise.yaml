@@ -20,6 +20,7 @@ themes: [literature, converts-and-leavers]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: part_of, target: event/distribution-of-hunayn-spoils }
   - { type: mentions, target: person/muhammad, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 p. 134", generated_by: "Devin", run: "ibn-hisham-batch-3" }

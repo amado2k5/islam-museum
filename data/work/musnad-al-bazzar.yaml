@@ -28,3 +28,5 @@ openiti_uri: "0292AbuBakrBazzar.BahrZakhkhar"
 sources: [source/musnad-bazzar-anas-thesis-1413, source/musnad-bazzar-ulum-hikam-2005-v13, source/openiti-corpus]
 provenance: { layer: own-research, source: "musnad-bazzar-anas-thesis-1413 PDF pp. 1-2, 31-37, 39, 70-74, 98-101; musnad-bazzar-ulum-hikam-2005-v13 PDF pp. 1-6", generated_by: "Claude Code (OCR-harvest worker D)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04 }
 status: { review: published, completeness: 3, generated_by: "Claude Code (OCR-harvest worker D)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/musnad-bazzar-anas-thesis-1413] }

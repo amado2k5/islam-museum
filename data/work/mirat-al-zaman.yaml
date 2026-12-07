@@ -21,6 +21,7 @@ structure: "Author's preface with five fasls: the meaning of ta'rikh and tawrikh
 editions:
   - "Damascus-Beirut, Dar al-Risala al-Alamiyya, 1st ed. 1434/2013, 23 vols, each volume with its own editor (source/mirat-al-zaman-risala-2013-v1; vol. 22 ed. Ibrahim al-Zaybaq, source/mirat-al-zaman-risala-2013-v22)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mirat-al-zaman-risala-2013-v1] }
   - { type: about, target: event/sibt-jihad-sermon-607, sources: [source/mirat-al-zaman-risala-2013-v22] }
   - { type: about, target: event/jerusalem-cession-626, sources: [source/mirat-al-zaman-risala-2013-v22] }
 sources: [source/mirat-al-zaman-risala-2013-v1, source/mirat-al-zaman-risala-2013-v22]

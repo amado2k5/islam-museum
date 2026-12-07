@@ -19,6 +19,7 @@ died:
   note: 'Per al-Zirikli, al-A''lam vol. 7 pp. 39-40: died 774 AH = 1372 CE, in Tripoli.'
   sources: &id001 [source/alam-zirikli-dar-al-ilm-2002]
 relations:
+- { type: authored, target: work/mukhtasar-al-sawaiq-al-mursala, sources: [source/sawaiq-mursala-ataat-v1] }
 - type: born_in
   target: place/baalbek
   note: 'From al-A''lam: born in Baalbek.'

@@ -16,6 +16,7 @@ themes: [trade-and-finance, politics-governance-and-authority]
 regions: [global]
 language: language/french
 relations:
+  - { type: wrote_in, target: language/french, sources: [source/lavoix-catalogue-monnaies-musulmanes-bn-1887] }
   - { type: mentions, target: event/abd-al-malik-coinage, sources: [source/lavoix-catalogue-monnaies-musulmanes-bn-1887] }
   - { type: mentions, target: concept/arab-byzantine-and-arab-sasanian-coinage, sources: [source/lavoix-catalogue-monnaies-musulmanes-bn-1887] }
   - { type: mentions, target: concept/islamic-glass-weights, sources: [source/lavoix-catalogue-monnaies-musulmanes-bn-1887] }

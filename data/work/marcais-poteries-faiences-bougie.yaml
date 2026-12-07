@@ -15,6 +15,7 @@ themes: [arts-of-the-book, engineering-and-technology]
 regions: [maghreb]
 language: language/french
 relations:
+  - { type: wrote_in, target: language/french, sources: [source/marcais-poteries-faiences-bougie-1916] }
   - { type: about, target: place/bejaia, sources: [source/marcais-poteries-faiences-bougie-1916] }
   - { type: mentions, target: place/qalat-bani-hammad, sources: [source/marcais-poteries-faiences-bougie-1916] }
   - { type: mentions, target: polity/hammadid-dynasty, sources: [source/marcais-poteries-faiences-bougie-1916] }

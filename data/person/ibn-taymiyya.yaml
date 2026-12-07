@@ -92,6 +92,7 @@ faith:
   sources:
   - source/aqida-wasitiyya
 relations:
+- { type: authored, target: work/minhaj-al-sunnah, sources: [source/minhaj-sunna-shamela] }
 - { type: authored, target: work/majmu-al-fatawa, sources: [source/majmu-fatawa-qasim-v10] }
 - { type: authored, target: work/kitab-al-iman-ibn-taymiyya, sources: [source/majmu-fatawa-wafa-v7] }
 - { type: authored, target: work/dar-taarud-al-aql-wal-naql, sources: [source/dar-taarud-salim-v1-1411] }

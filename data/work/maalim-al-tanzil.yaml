@@ -15,6 +15,7 @@ authors: [person/al-baghawi-al-husayn-ibn-muhammad]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/tahdhib-tafsir-baghawi-tayba-2009] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: about, target: concept/tafsir-bil-mathur, sources: [source/tahdhib-tafsir-baghawi-tayba-2009] }
 wings: [words, ideas]
 themes: [scripture-and-its-sciences]

@@ -22,6 +22,7 @@ periods: [period/gunpowder-empires]
 regions: [arabia]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kitab-al-tawhid-ibn-abd-al-wahhab-imam-university] }
   - { type: mentions, target: concept/tawhid, sources: [source/kitab-al-tawhid-ibn-abd-al-wahhab-imam-university] }
   - { type: mentions, target: concept/shirk, sources: [source/kitab-al-tawhid-ibn-abd-al-wahhab-imam-university] }
   - { type: mentions, target: concept/taghut, sources: [source/kitab-al-tawhid-ibn-abd-al-wahhab-imam-university], note: "المسألة السابعة والثامنة من الباب الأول، ص 9" }

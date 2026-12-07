@@ -25,6 +25,7 @@ editions:
 translations:
   - "Translated from Asad's English into German, Spanish, Bosnian, Turkish and Swedish, among other languages"
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/gloqur-asad-message-2020] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-asad-message-2020] }
 issue:
   ar: "هل في ترجمة محمد أسد وشروحه ما يخالف العقيدة، وما قيمتها لقارئ القرآن بالإنجليزية؟"

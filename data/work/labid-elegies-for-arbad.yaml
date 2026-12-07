@@ -20,6 +20,7 @@ themes: [literature, health-body-death]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/arbad-ibn-qays, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/death-of-arbad-ibn-qays, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 215-219", generated_by: "Claude Code", model: "claude-fable-5-1", run: "ibn-hisham-batch-8b" }

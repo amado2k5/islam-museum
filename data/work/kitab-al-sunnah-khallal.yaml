@@ -21,6 +21,7 @@ themes: [creed, sects-and-schools]
 periods: [period/abbasid-fragmentation]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kitab-al-sunna-khallal-al-hamdan-2018] }
   - { type: mentions, target: person/ahmad-ibn-hanbal, sources: [source/kitab-al-sunna-khallal-al-hamdan-2018] }
   - { type: mentions, target: person/abu-bakr-al-marrudhi, sources: [source/kitab-al-sunna-khallal-al-hamdan-2018] }
   - { type: mentions, target: person/mujahid-ibn-jabr, sources: [source/kitab-al-sunna-khallal-al-hamdan-2018] }

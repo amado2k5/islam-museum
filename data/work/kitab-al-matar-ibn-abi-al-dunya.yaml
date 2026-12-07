@@ -16,6 +16,7 @@ authors: [person/ibn-abi-l-dunya]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/heinen-islamic-cosmology] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/heinen-islamic-cosmology] }
   - { type: influenced, target: work/al-haya-al-saniyya-suyuti, sources: [source/heinen-islamic-cosmology] }
 sources: [source/heinen-islamic-cosmology]
 provenance:
