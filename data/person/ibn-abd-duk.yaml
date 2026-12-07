@@ -1,0 +1,10 @@
+id: person/ibn-abd-duk
+class: person
+label: { ar: "ابن عبدك" }
+summary:
+  ar: "كان ابن عبدك فقيهاً إمامياً ومتكلماً من أهل جرجان استوطن نيسابور مدة، وله كتاب في التفسير، وروى عنه الحاكم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-75" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/nishapur, note: "شاهد المصدر: استوطن نيسابور مدة — vol. 6 p. 274", sources: [source/al-aalam] }

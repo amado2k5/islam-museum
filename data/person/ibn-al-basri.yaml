@@ -1,0 +1,11 @@
+id: person/ibn-al-basri
+class: person
+label: { ar: "ابن البصري" }
+summary:
+  ar: "ابن البصري محدث بصري الأصل من أهل مكناس مولدا ودارا، قرأ في مكناس وفاس وحج سنة 1203 هـ. صنف كتابا ضخما بعد عودته من الحج، وفرغ من تبييضه سنة 1206 هـ."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-75" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/maknas, note: "شاهد المصدر: من أهل ⁦(مكناس)⁩ مولدا ودارا — vol. 7 p. 70", sources: [source/al-aalam] }
+  - { type: authored, target: work/athaf-ahl-al-hadaih-walatufiq-walasdad-1beec1478f33, note: "شاهد المصدر: صنف ms4064 كتابه (إتحاف أهل الهداية والتوفيق والسداد — vol. 7 p. 70", sources: [source/al-aalam] }

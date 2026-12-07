@@ -1,0 +1,11 @@
+id: person/ibn-amr
+class: person
+label: { ar: "ابن عمرو" }
+summary:
+  ar: "ابن عمرو أندلسي الأصل من بني عمرو، ولد ونشأ بالرباط وتوفي بمكة. كان أديباً ولغوياً ومسنداً ورحالة، وله فهرست في تراجم شيوخه ورحلة حجازية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-75" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/rabat, note: "شاهد المصدر: من أهل الرباط ⁦(بالمغرب)⁩ . ولد ونشأ بها — vol. 7 p. 72", sources: [source/al-aalam] }
+  - { type: member_of, target: group/bani-mru, note: "شاهد المصدر: من ⁦(بني عمرو)⁩ المنتسبين للأنصار — vol. 7 p. 72", sources: [source/al-aalam] }
