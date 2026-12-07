@@ -23,6 +23,7 @@ structure: "A subject arrangement of Ibn Taymiyya's fatwas, treatises and 'rules
 editions: [source/majmu-fatawa-qasim-v10, source/majmu-fatawa-wafa-v7, source/majmu-fatawa-wafa-v8, source/majmu-fatawa-wafa-v37]
 sources: [source/majmu-fatawa-qasim-v10, source/majmu-fatawa-wafa-v7, source/majmu-fatawa-wafa-v8, source/majmu-fatawa-wafa-v37]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/majmu-fatawa-qasim-v10] }
   - { type: mentions, target: group/hanbali-madhhab, sources: [source/majmu-fatawa-qasim-v10] }
 provenance:
   layer: own-research

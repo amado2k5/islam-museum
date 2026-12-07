@@ -15,6 +15,7 @@ themes: [arts-of-the-book, engineering-and-technology]
 regions: [levant-iraq, egypt-nile, persia-central-asia]
 language: language/english
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/lane-early-islamic-pottery-1947] }
   - { type: about, target: concept/islamic-lustreware, sources: [source/lane-early-islamic-pottery-1947] }
   - { type: about, target: concept/minai-ware, sources: [source/lane-early-islamic-pottery-1947] }
   - { type: about, target: concept/lakabi-ware, sources: [source/lane-early-islamic-pottery-1947] }

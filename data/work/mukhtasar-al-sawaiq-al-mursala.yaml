@@ -19,6 +19,7 @@ regions: [levant-iraq]
 authors: [person/shams-al-din-ibn-al-mawsili]
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sawaiq-mursala-ataat-v1] }
   - { type: mentions, target: group/hanbali-madhhab, sources: [source/sawaiq-mursala-ataat-v1] }
   - { type: related_to, target: work/al-sawaiq-al-mursala, sources: [source/sawaiq-mursala-ataat-v1], role: "اختصار له" }
 sources: [source/sawaiq-mursala-ataat-v1]

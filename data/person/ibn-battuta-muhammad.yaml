@@ -27,6 +27,7 @@ themes: [travel, history-writing-and-social-thought]
 periods: [period/mongol-post-mongol]
 regions: [maghreb]
 relations:
+  - { type: authored, target: work/rihla-ibn-battuta, sources: [source/rihla-ibn-battuta-1958] }
   - { type: participated_in, target: event/ibn-battuta-sets-out-for-hajj-1325, sources: [source/britannica-ibn-battuta] }
   - { type: participated_in, target: event/ibn-battuta-completes-hajj-1326, sources: [source/britannica-ibn-battuta] }
   - { type: participated_in, target: event/ibn-battuta-envoy-to-china-1342, sources: [source/britannica-ibn-battuta] }

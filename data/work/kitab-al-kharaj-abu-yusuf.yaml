@@ -26,6 +26,7 @@ themes: [trade-and-finance, politics-governance-and-authority, law-and-courts]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kitab-al-kharaj-salafiyya-1392] }
   - { type: rules_on, target: concept/kharaj, sources: [source/kitab-al-kharaj-salafiyya-1392] }
   - { type: rules_on, target: concept/jizya, sources: [source/kitab-al-kharaj-salafiyya-1392] }
   - { type: rules_on, target: concept/fay, sources: [source/kitab-al-kharaj-salafiyya-1392] }

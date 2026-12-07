@@ -17,6 +17,7 @@ genre: [poetry]
 authors: [person/ibrahim-adil-shah-ii]
 language: language/urdu
 relations:
+  - { type: wrote_in, target: language/urdu, sources: [source/zebrowski-deccani-painting-1983] }
   - { type: about, target: concept/bijapur-painting, sources: [source/zebrowski-deccani-painting-1983] }
 sources: [source/zebrowski-deccani-painting-1983]
 provenance:

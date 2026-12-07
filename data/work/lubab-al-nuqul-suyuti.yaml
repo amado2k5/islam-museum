@@ -25,3 +25,5 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   run: asbab-nuzul-browser-harvest
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/lubab-nuqul-shamela-2247] }

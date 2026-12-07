@@ -20,6 +20,7 @@ composed: { edtf: "2004", hijri: "1425", calendar: gregorian, precision: year, s
 editions:
   - "Kuran s prijevodom. Sarajevo: Svjetlost, 2004, with the Arabic text in the same volume (the only edition)"
 relations:
+  - { type: wrote_in, target: language/bosnian, sources: [source/gloqur-durakovic-bosnian] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-durakovic-bosnian] }
 sources: [source/gloqur-durakovic-bosnian]
 provenance:

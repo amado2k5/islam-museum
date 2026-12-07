@@ -18,6 +18,7 @@ themes: [spirituality-and-sufism, scripture-and-its-sciences, ethics-and-charact
 periods: [period/abbasid-early]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: mentions, target: person/uwais-al-qarni, sources: [source/zuhd-ibn-mubarak-azami-scan] }
   - { type: mentions, target: person/amir-ibn-abd-al-qays-al-anbari, sources: [source/zuhd-ibn-mubarak-azami-scan] }
   - { type: mentions, target: person/sila-ibn-ashyam, sources: [source/zuhd-ibn-mubarak-azami-scan] }

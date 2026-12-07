@@ -18,6 +18,7 @@ themes: [spirituality-and-sufism, scripture-and-its-sciences, ethics-and-charact
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/zuhd-ahmad-dkim-1983] }
   - { type: mentions, target: person/harim-ibn-hayyan, sources: [source/zuhd-ahmad-dkim-1983] }
   - { type: mentions, target: person/khulayd-al-asri, sources: [source/zuhd-ahmad-dkim-1983] }
   - { type: mentions, target: person/abu-al-aliya-al-riyahi, sources: [source/zuhd-ahmad-dkim-1983] }

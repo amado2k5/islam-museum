@@ -19,6 +19,7 @@ composed: { edtf: "2006", hijri: "1427", calendar: gregorian, precision: year, s
 editions:
   - "Kurany Kerim. Türkmen dilinde. Ashgabat: Directorate of the Mufti of Turkmenistan, 2006, with the Arabic text in parallel columns; a small print run, also circulated on Turkmen-language Islamic websites"
 relations:
+  - { type: wrote_in, target: language/turkmen, sources: [source/gloqur-turkmen-mufti] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-turkmen-mufti] }
 sources: [source/gloqur-turkmen-mufti]
 provenance:

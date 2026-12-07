@@ -22,6 +22,7 @@ editions:
   - "The Majestic Qur'an. Nottingham: Invitation Publishing, 2018"
   - "Revised text after an errata list published by the translator"
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/gloqur-majestic-quran-hussain] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-majestic-quran-hussain] }
 sources: [source/gloqur-majestic-quran-hussain]
 provenance:

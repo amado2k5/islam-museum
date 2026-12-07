@@ -31,6 +31,18 @@ faith:
     sources: [source/wikipedia-omar-abdelkafy-ar, source/wikidata-omar-abdelkafy]
 external_ids: { wikidata: "Q12228454", viaf: "44721042" }
 relations:
+  - { type: authored, target: work/wa-nafsun-ma-sawaha, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/tariq-al-noor, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/tafsir-al-quran-al-qareem, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/silsilat-qissa-wa-ebra, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/silsilat-ebadu-al-rahman, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/sharh-saheeh-al-bukhare, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/sharh-ketab-al-fawaed, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/sharh-al-hekam-al-ataeya, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/nafahat-ramadaneya-1436-h, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/muktatafat-mena-al-seera, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/modakirate-iblis, sources: [source/assabile-omar-abdelkafy] }
+  - { type: authored, target: work/min-kunuz-al-sunnah, sources: [source/assabile-omar-abdelkafy] }
   - { type: authored, target: work/mawkib-al-nour, sources: [source/assabile-omar-abdelkafy] }
   - { type: authored, target: work/bustan-el-amal, sources: [source/assabile-omar-abdelkafy] }
   - { type: authored, target: work/alwaad-alhaq, sources: [source/assabile-omar-abdelkafy] }

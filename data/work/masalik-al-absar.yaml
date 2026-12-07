@@ -28,3 +28,5 @@ provenance:
   run: "lib-geo-umari-1; ocr-harvest-2026-11-04"
 sources: [source/umari-masalik-1924]
 status: { review: published, completeness: 3, generated_by: "Devin (SWE-2 Medium); Claude Code (OCR-harvest worker J)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/umari-masalik-1924] }

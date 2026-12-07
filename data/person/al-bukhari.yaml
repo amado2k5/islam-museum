@@ -24,6 +24,7 @@ periods: [period/abbasid-early, period/abbasid-fragmentation]
 regions: [persia-central-asia]
 external_ids: { viaf: "154679127", wikidata: "Q241026", biblissima: "Q12161", openiti: "0256Bukhari" }
 relations:
+  - { type: authored, target: work/sahih-al-bukhari, sources: [source/sahih-al-bukhari] }
   - { type: born_in, target: place/bukhara, sources: [source/tabaqat-shafiiyya-subki, source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/khartank, sources: [source/tabaqat-shafiiyya-subki, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/birth-al-bukhari-194, role: "المولود", sources: [source/tabaqat-shafiiyya-subki, source/encyclopaedia-of-islam-2] }

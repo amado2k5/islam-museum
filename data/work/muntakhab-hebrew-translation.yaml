@@ -20,6 +20,7 @@ composed: { edtf: "2023", hijri: "1444", calendar: gregorian, precision: year, s
 editions:
   - "Hebrew translation of al-Muntakhab fi Tafsir al-Qur'an al-Karim. Cairo: Ministry of Awqaf, 2023, with the Arabic text of the Qur'an (not of the tafsir), footnotes and sura introductions; introduction by the minister Muhammad Mukhtar Gomaa"
 relations:
+  - { type: wrote_in, target: language/hebrew, sources: [source/gloqur-muntakhab-hebrew] }
   - { type: translation_of, target: work/al-muntakhab-fi-tafsir-al-quran, sources: [source/gloqur-muntakhab-hebrew] }
   - { type: about, target: work/quran, sources: [source/gloqur-muntakhab-hebrew] }
 sources: [source/gloqur-muntakhab-hebrew]

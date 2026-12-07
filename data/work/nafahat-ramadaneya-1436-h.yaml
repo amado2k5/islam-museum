@@ -24,6 +24,7 @@ authors: [person/omar-abdelkafy]
 delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/afat-al-lisan, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/mann, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/shirk, sources: [source/assabile-omar-abdelkafy] }
