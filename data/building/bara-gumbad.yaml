@@ -20,7 +20,10 @@ summary:
 wings: [objects]
 regions: [south-asia]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/archnet-bara-gumbad]
+relations:
+  - { type: located_in, target: place/new-delhi, sources: [source/archnet-bara-gumbad] }
+
 external_ids:
   wikidata: Q11914956
 provenance:
