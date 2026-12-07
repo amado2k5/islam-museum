@@ -1,0 +1,11 @@
+id: person/ibn-walad
+class: person
+label: { ar: "ابن ولاد" }
+summary:
+  ar: "يُعد ابن ولاد من أهل مصر في المولد والوفاة، وصنف كتابي المقصور والممدود والمنمق في النحو، وأقام ثمانية أعوام ببغداد يؤدب ولد صاحب خراجها."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-82" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/misr, note: "شاهد المصدر: من أهل مصر، مولدا ووفاة — vol. 7 p. 133", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-maqsur-walammadud-bc9de2a12f98, note: "شاهد المصدر: صنف ⁦(المقصور والممدود - ط)⁩ — vol. 7 p. 133", sources: [source/al-aalam] }

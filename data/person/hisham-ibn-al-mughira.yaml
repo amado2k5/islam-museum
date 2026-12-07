@@ -24,5 +24,5 @@ relations:
   - { type: member_of, target: group/banu-makhzum }
   - { type: sibling_of, target: person/al-walid-ibn-al-mughira, sources: [source/ibn-hisham-sira] }
 provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
-sources: [source/ibn-hisham-sira]
+sources: [source/ibn-hisham-sira, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

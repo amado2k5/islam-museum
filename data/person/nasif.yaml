@@ -1,0 +1,10 @@
+id: person/nasif
+class: person
+label: { ar: "ناصف" }
+summary:
+  ar: "كان منصور بن علي ناصف من العلماء بالحديث ومدرسا في الجامع الزينبي بالقاهرة. له كتاب التاج الجامع للأصول في أحاديث الرسول، يشتمل على 5887 حديثا، وضع له شرحا سماه غاية المأمول."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-98" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/ghaih-al-mamul-730a2d90be94, note: "شاهد المصدر: شرح له سماه ⁦(غاية المأمول شرح التاج الجامع للأصول)⁩ — vol. 7 p. 301", sources: [source/al-aalam] }

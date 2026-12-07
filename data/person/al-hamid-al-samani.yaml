@@ -1,0 +1,11 @@
+id: person/al-hamid-al-samani
+class: person
+label: { ar: "الحميد الساماني" }
+summary:
+  ar: "كان الحميد الساماني أميراً وصاحباً لما وراء النهر، وتولى الحكم بعد وفاة أبيه في سنة 331 ه. أقام في بخارى عاصمة الإمارة، وحدثت في أيامه فتن واضطرابات أدت إلى زوال الإمارة عنه ثم عودتها، وتوفي في بخارى."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-100" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/bukhara, note: "شاهد المصدر: وأقام في بخارى — vol. 8 p. 51", sources: [source/al-aalam] }
+  - { type: died_in, target: place/bukhara, note: "شاهد المصدر: توفي في بخارى — vol. 8 p. 51", sources: [source/al-aalam] }

@@ -1,0 +1,12 @@
+id: person/ibn-mazahim
+class: person
+label: { ar: "ابن مزاحم" }
+summary:
+  ar: "كان ابن مزاحم عالما بالعربية والقراءات، أصله من أشبونة وسكن طليطلة. زار مصر ومات في بطليموس، وله كتاب الناهج للقراءات بأشهر الروايات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-83" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/tulaytula, note: "شاهد المصدر: (lisbonne) سكن طليطلة. — vol. 7 p. 137", sources: [source/al-aalam] }
+  - { type: died_in, target: place/batlimus, note: "شاهد المصدر: ومات في بطليموس — vol. 7 p. 137", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-nahaj-lalqaraat-bashahr-al-ruaiat-3165a537ac14, note: "شاهد المصدر: له كتاب ⁦(الناهج للقراآت بأشهر الروايات)⁩ — vol. 7 p. 137", sources: [source/al-aalam] }

@@ -1,0 +1,12 @@
+id: person/al-qurabaghi
+class: person
+label: { ar: "القراباغي" }
+summary:
+  ar: "من علماء الدولة العثمانية، كان مدرسا في أيام السلطان سليمان القانوني وتنقل في مدارس آخرها أزنيق. له كتاب المقالات في علم المحاضرات، وألف جالب السرور وسالب الغرور وهو مدرس في أزنيق، وله حواش على البيضاوي والكشاف وشرح لإثبات الواجب للدواني."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-95" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-maqalat-fi-lm-al-mahadrat-40acb5d6a97c, note: "شاهد المصدر: من كتبه ⁦(المقالات في علم المحاضرات - خ)⁩ — vol. 7 p. 183", sources: [source/al-aalam] }
+  - { type: authored, target: work/jalab-al-sarur-wasalb-al-gharur-e14189385b41, note: "شاهد المصدر: و ⁦(جالب السرور وسالب الغرور)⁩ — vol. 7 p. 183", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-athbat-al-wajab-52607b2c7dda, note: "شاهد المصدر: و ⁦(شرح إثبات الواجب)⁩ للدواني — vol. 7 p. 183", sources: [source/al-aalam] }

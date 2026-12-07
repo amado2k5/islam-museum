@@ -1,0 +1,11 @@
+id: person/al-janaji
+class: person
+label: { ar: "الجناجي" }
+summary:
+  ar: "عالم بالحساب والجبر والمقابلة، من أهل القاهرة ووفاته فيها، ونسبته إلى منية جناج بغربية مصر. من كتبه رسالة في تحويل النقود بعضها إلى بعض، ورسالة في التوحيد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-80" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/rasalh-fi-tahuil-al-naqud-bb7a51ec12a9, note: "شاهد المصدر: من كتبه رسالة في ⁦(تحويل النقود بعضها إلى بعض)⁩ — vol. 7 p. 119", sources: [source/al-aalam] }
+  - { type: authored, target: work/rasalh-fi-al-tuhid-a7fd7f14a865, note: "شاهد المصدر: و ⁦(رسالة - خ)⁩ في التوحيد — vol. 7 p. 119", sources: [source/al-aalam] }

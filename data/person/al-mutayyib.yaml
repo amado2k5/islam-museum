@@ -1,0 +1,11 @@
+id: person/al-mutayyib
+class: person
+label: { ar: "المطيب" }
+summary:
+  ar: "كان مؤرخاً يمنياً حنفياً من أهل زبيد، وله كتاب بلوغ المرام في تاريخ بهرام باشا."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-84" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/zabid, note: "شاهد المصدر: من أهل زبيد — vol. 7 p. 141", sources: [source/al-aalam] }
+  - { type: authored, target: work/balugh-al-maram-d8a44a3bd7e5, note: "شاهد المصدر: له ⁦(بلوغ المرام - ط)⁩ — vol. 7 p. 141", sources: [source/al-aalam] }

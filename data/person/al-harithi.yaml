@@ -1,0 +1,10 @@
+id: person/al-harithi
+class: person
+label: { ar: "الحارثي" }
+summary:
+  ar: "كان فقيهاً حنفياً ينعت بشيخ الإسلام، من أهل مرو وولد ونشأ بسرخس. مر ببغداد حاجاً سنة 605 وتوفي بمرو. من كتبه تفهيم التحرير في فروع الحنفية، وخلاصة النهاية في فوائد الهداية، والفتاوى في مجلدين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-93" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/merv, note: "شاهد المصدر: حاجا سنة 605 وتوفي بمرو. — vol. 7 p. 177", sources: [source/al-aalam] }

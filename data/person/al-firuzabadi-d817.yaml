@@ -1,0 +1,12 @@
+id: person/al-firuzabadi-d817
+class: person
+label: { ar: "الفيروزآبادي" }
+summary:
+  ar: "هو محمد بن يعقوب الشيرازي، ولد بكارزين وانتقل إلى العراق وجال في مصر والشام والروم والهند. رحل إلى زبيد سنة 796 هـ فولي قضاءها وتوفي بها، ومن أشهر كتبه القاموس المحيط."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-85" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/zabid, note: "شاهد المصدر: وتوفي في زبيد — vol. 7 p. 146", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-qamus-al-muhit, note: "شاهد المصدر: أشهر كتبه ⁦(القاموس المحيط - ط)⁩ أربعة أجزاء — vol. 7 p. 146", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-maghanm-al-matabh-fi-malm-tabah-b62f791bc727, note: "شاهد المصدر: ⁦(المغانم المطابة في معالم طابة - ط)⁩ القسم الجغرافي منه — vol. 7 p. 146", sources: [source/al-aalam] }

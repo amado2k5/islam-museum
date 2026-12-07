@@ -1,0 +1,10 @@
+id: person/al-baqli
+class: person
+label: { ar: "البقلي" }
+summary:
+  ar: "وُلد البقلي في زاوية البقلي بالمنوفية وتعلّم الطب في القاهرة، ثم أُرسل في بعثة إلى مونيخ وباريس. عاد إلى مصر عام 1286 هـ ليدرس التشريح، وعُيّن حكيمباشي بالمنوفية حيث توفي بعد إصابته بمرض عصبي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-91" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/mjam-afransi-rbi-lalmastalhat-al-tabih-dde33f41ed50, note: "شاهد المصدر: له ⁦(معجم إفرنسي عربي للمصطلحات الطبية - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }

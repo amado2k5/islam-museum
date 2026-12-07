@@ -1,0 +1,10 @@
+id: person/muhammad-ibn-musa
+class: person
+label: { ar: "محمد بن موسى" }
+summary:
+  ar: "كان محمد بن موسى أميراً من القادة الشجعان في العصر المرواني، ولاه عبد الملك بن مروان على سجستان، وأقام بالكوفة يتجهز لرحلته إلى عمله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-79" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/kufa, note: "شاهد المصدر: فأقام بالكوفة يتجهز — vol. 7 p. 116", sources: [source/al-aalam] }

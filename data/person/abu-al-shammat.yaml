@@ -1,0 +1,10 @@
+id: person/abu-al-shammat
+class: person
+label: { ar: "أبو الشامات" }
+summary:
+  ar: "كان أبو الشامات أديباً وشيخاً للطريقة الشاذلية اليشرطية بدمشق، حيث وُلد وتوفي. من مؤلفاته شرح التائية الكبرى في أربعة مجلدات، وديوان السنوحات الذي جمعه ابنه عبد الرحيم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-95" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-tariqh-al-shadhalih-al-yashratih, note: "شاهد المصدر: كان شيخ الطريقة الشاذلية اليشرطية بدمشق — vol. 7 p. 187", sources: [source/al-aalam] }

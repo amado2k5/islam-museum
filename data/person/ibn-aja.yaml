@@ -1,0 +1,10 @@
+id: person/ibn-aja
+class: person
+label: { ar: "ابن أجا" }
+summary:
+  ar: "ولد ابن أجا بحلب وولي قضاءها سنة 890، ثم طلبه السلطان الغوري إلى مصر فتولى كتابة السر سنة 906. سافر مع الغوري إلى حلب سنة 922، وبعد مقتله عاد إلى مصر فولي كتابة السر لطومان باي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-94" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/aleppo, note: "شاهد المصدر: ولد بحلب، وولي قضاءها — vol. 7 p. 183", sources: [source/al-aalam] }

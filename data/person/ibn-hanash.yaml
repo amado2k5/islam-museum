@@ -1,0 +1,12 @@
+id: person/ibn-hanash
+class: person
+label: { ar: "ابن حنش" }
+summary:
+  ar: "كان ابن حنش فقيهاً زيدياً من أهل اليمن بلغ رتبة الاجتهاد، وتوفي ودفن في ظفار. من كتبه الغياصة في أصول الدين، والقاطعة في الرد على الباطنية، واليواقيت الشفافة المضية في غرائب فقه الزيدية، والتمهيد والتيسير في تحصيل فوائد التحرير."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-84" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/zafar, note: "شاهد المصدر: توفي ودفن في ظفار — vol. 7 p. 138", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-yuaqit-al-shafafh-al-madih-fi-gharaib-b14e2d68d3b4, note: "شاهد المصدر: ⁦(اليواقيت الشفافة المضية في غرائب فقه الزيدية - خ)⁩ — vol. 7 p. 138", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-tamhid-walatisir-fi-tahsil-fuaid-al-t-190df6cfceaa, note: "شاهد المصدر: ⁦(التمهيد والتيسير في تحصيل فوائد التحرير - خ)⁩ — vol. 7 p. 138", sources: [source/al-aalam] }

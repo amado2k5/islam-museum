@@ -1,0 +1,11 @@
+id: person/muhammad-afilan
+class: person
+label: { ar: "محمد أفيلان" }
+summary:
+  ar: "محمد أفيلان متأدب ونائب قاض من أهل تطوان مولدا ووفاة، تعلم في تطوان وفاس، وناب في القضاء ببلده مع التدريس والإمامة والخطبة، وذكر صاحب تاريخ تطوان أنه وقف له على كناش كبير بخطه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-81" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/t-touan, note: "شاهد المصدر: من أهل تطوان مولدا ووفاة — vol. 7 p. 129", sources: [source/al-aalam] }
+  - { type: died_in, target: place/t-touan, note: "شاهد المصدر: من أهل تطوان مولدا ووفاة — vol. 7 p. 129", sources: [source/al-aalam] }

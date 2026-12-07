@@ -1,0 +1,10 @@
+id: person/abu-harba
+class: person
+label: { ar: "أبو حربة" }
+summary:
+  ar: "كان أبو حربة فقيهاً شافعياً في اليمن، ومن أهل قرية مريخة بوادي مور. له رسالة في كيفية رياضة النفس."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-85" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/rasalh-fi-kifih-riadh-al-nafs-ef8f9462db58, note: "شاهد المصدر: له ⁦(رسالة في كيفية رياضة النفس)⁩ — vol. 7 p. 146", sources: [source/al-aalam] }

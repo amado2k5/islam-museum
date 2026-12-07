@@ -1,0 +1,11 @@
+id: person/ibn-malikshah
+class: person
+label: { ar: "ابن ملكشاه" }
+summary:
+  ar: "كان ابن ملكشاه من سلاطين السلاجقة، وخلف أباه في الري سنة 511 هـ، فجدد له المسترشد بالله التقليد. تنقل بين الري وبغداد، وتوفي شاباً في همذان. ذكر عماد الدين الأصفهاني قوته في المعرفة بالعربية وحفظه للأشعار."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-94" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-salajqah, note: "شاهد المصدر: من سلاطين السلاجقة — vol. 7 p. 181", sources: [source/al-aalam] }
+  - { type: died_in, target: place/hamadhan, note: "شاهد المصدر: مات بهمذان، وعمره نحو 27 سنة. — vol. 7 p. 181", sources: [source/al-aalam] }

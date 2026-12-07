@@ -1,0 +1,15 @@
+id: person/mahmud-al-mawqi
+class: person
+label: { ar: "محمود الموقع" }
+summary:
+  ar: "فاضل دمشقي الحسيني القادري الأشعري، وُلد وتوفي في دمشق، وزار مصر والآستانة مرارًا. كان يميل إلى الانزواء وتغلب عليه السويداء، وله مؤلفات تشمل ديوان الانكسار، وكتاب الأس الجميل، وعمدة الناسك، وشرح الشمائل الترمذية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-93" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/damascus, note: "شاهد المصدر: مولده ووفاته في دمشق — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: مولده ووفاته في دمشق — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/diuan-al-ankasar-edb6f7269478, note: "شاهد المصدر: له ⁦(ديوان الانكسار - ط)⁩ مجموع من نظمه — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-as-al-jamil-bakhatsar-al-anas-al-jali-56147d8951d1, note: "شاهد المصدر: و ⁦(الأس الجميل باختصار الأنس الجليل في تاريخ القدس وبلد الخليل)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/mdah-al-nasak-47c0ce42302a, note: "شاهد المصدر: و ⁦(عمدة الناسك)⁩ في المناسك — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-shamail-al-tarmadhih-82925bcc9afd, note: "شاهد المصدر: و ⁦(شرح الشمائل الترمذية - خ)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }

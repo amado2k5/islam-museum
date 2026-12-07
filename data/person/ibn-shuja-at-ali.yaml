@@ -1,0 +1,10 @@
+id: person/ibn-shuja-at-ali
+class: person
+label: { ar: "ابن شجاعة علي" }
+summary:
+  ar: "هو فقيه إمامي من أصل هندي ثم نجفي، ولد في الهند ونشأ وتوفي في النجف. له كتب منها حقائق في أصول الفقه ونظم اللآلي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-81" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/najaf, note: "شاهد المصدر: ونشأ وتوفي بالنجف — vol. 7 p. 129", sources: [source/al-aalam] }

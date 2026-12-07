@@ -1,0 +1,10 @@
+id: person/ibn-al-athir
+class: person
+label: { ar: "ابن الأثير" }
+summary:
+  ar: "صنف ابن الأثير كتبا رأى منها ابن خلكان مجمعا ألفه للملك الأشرف، وله كتاب اسمه نزهة الأبصار في نعت الفواكه والثمار."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-80" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/mosul, note: "شاهد المصدر: ولد بالموصل، وصنف كتبا رأى منها ابن خلكان — vol. 7 p. 125", sources: [source/al-aalam] }

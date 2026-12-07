@@ -1,0 +1,11 @@
+id: person/al-ahmad-abad
+class: person
+label: { ar: "الأحمد ابادي" }
+summary:
+  ar: "كان من علماء العربية في الهند، وُلد وتوفي في أحمد آباد. له نحو مئة وخمسين تصنيفاً في التفسير والحديث والعقائد وعلوم العربية والمنطق، وأكثرها شروح وحواش."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-100" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/ahmedabad, note: "شاهد المصدر: مولده ووفاته في أحمد اباد — vol. 8 p. 52", sources: [source/al-aalam] }
+  - { type: died_in, target: place/ahmedabad, note: "شاهد المصدر: مولده ووفاته في أحمد اباد — vol. 8 p. 52", sources: [source/al-aalam] }

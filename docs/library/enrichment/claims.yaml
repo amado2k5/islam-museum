@@ -1559,3 +1559,11 @@ claims:
     state: claimed
     date: "2026-12-07"
     note: "Arabic pages from Archnet site records read in a real browser; source records source/archnet-<slug> created per site; plus Khitat al-Sham sections on place/aleppo, place/homs, place/damascus"
+  - id: c-20261206-deepseek-leads-7
+    gap: prose
+    class: person
+    slugs: [tutush, hanzala-ibn-safwan-al-kalbi, hisham-ibn-al-mughira, najib-al-haddad, ibn-al-abbar-muhammad, abu-muhammad-al-battal, utban-ibn-malik]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-06"
+    note: "sections from the entry each record's page anchors"

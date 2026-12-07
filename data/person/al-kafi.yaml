@@ -1,0 +1,12 @@
+id: person/al-kafi
+class: person
+label: { ar: "الكافي" }
+summary:
+  ar: "هو فقيه من المالكية ينسب إلى الحسن السبط، وُلد في مدينة الكاف بتونس، ورحل إلى بلاد المشرق واستقر في دمشق حتى توفي. له رسائل صغيرة في الفقه والأدعية والعقائد، ومن مطبوعاته كتاب الحصن والجنة على عقيدة أهل السنة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-88" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/el-kef, note: "شاهد المصدر: ولد في مدينة الكاف ⁦(بتونس)⁩ — vol. 7 p. 159", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: واستقر في دمشق إلى أن توفي — vol. 7 p. 159", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-hasn-walajnah-ali-qidh-ahl-al-sanh-8c28ca166b98, note: "شاهد المصدر: من المطبوع منها: ⁦(الحصن والجنة على عقيدة أهل السنة)⁩ — vol. 7 p. 159", sources: [source/al-aalam] }

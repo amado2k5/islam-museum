@@ -1,0 +1,10 @@
+id: person/rasul
+class: person
+label: { ar: "رسول" }
+summary:
+  ar: "كان آباؤه قد سكنوا بلاد التركمان، وأدناه الخليفة العباسي واختصه برسالته إلى الشام ومصر. انتقل بأهله من العراق إلى الشام ومنها إلى مصر فمات فيها."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-81" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/misr, note: "شاهد المصدر: انتقل بأهله من العراق إلى الشام ومنها إلى مصر فمات فيها — vol. 7 p. 128", sources: [source/al-aalam] }

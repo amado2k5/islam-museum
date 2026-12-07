@@ -1,0 +1,10 @@
+id: person/al-bashkani
+class: person
+label: { ar: "البشكاني" }
+summary:
+  ar: "البشكاني من أهل هراة، انتقل إلى بغداد وعلا قدره لدى المستظهر العباسي. ولي القضاء بها من 502 إلى 504 هـ، ثم عزل فاتصل بسلاطين السلاجقة وسعى في سفاراتهم. قتل في جامع همذان، وكان على علم بفقه أبي حنيفة والأصول."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-80" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: انتقل إلى بغداد، واتصل بالمستظهر العباسي — vol. 7 p. 125", sources: [source/al-aalam] }

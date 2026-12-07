@@ -1,0 +1,10 @@
+id: person/nu-f-ibn-mu-awiya
+class: person
+label: { ar: "نوفل بن معاوية" }
+summary:
+  ar: "نوفل بن معاوية الديلي الكناني صحابي له أحاديث، شهد الفتح وحنينًا والطائف ثم أسلم. نزل المدينة ومات بها في خلافة معاوية أو أيام يزيد، وقيل إنه عاش ستين سنة في الجاهلية ومثلها في الإسلام."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-101" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/mdina, note: "شاهد المصدر: ونزل المدينة، ومات بها — vol. 8 p. 55", sources: [source/al-aalam] }

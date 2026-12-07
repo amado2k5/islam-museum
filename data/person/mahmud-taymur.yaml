@@ -1,0 +1,12 @@
+id: person/mahmud-taymur
+class: person
+label: { ar: "محمود تيمور" }
+summary:
+  ar: "محمود تيمور كاتب قصصي مصري وُلد في القاهرة، وبدأ كتابة القصة بالعامية سنة 1919. توفي مصطافاً في لوزان بسويسرا، ونُقل إلى القاهرة ودفن بها، وترجمت آثاره إلى عدة لغات أجنبية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-89" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/cairo, note: "شاهد المصدر: مولده في القاهرة — vol. 7 p. 165", sources: [source/al-aalam] }
+  - { type: died_in, target: place/luzan, note: "شاهد المصدر: وفاته مصطافا في لوزان بسويسرة — vol. 7 p. 165", sources: [source/al-aalam] }
+  - { type: buried_in, target: place/cairo, note: "شاهد المصدر: نقل إلى القاهرة ودفن بها — vol. 7 p. 165", sources: [source/al-aalam] }

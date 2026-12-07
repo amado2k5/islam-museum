@@ -1,0 +1,10 @@
+id: person/al-kashgari
+class: person
+label: { ar: "الكاشغري" }
+summary:
+  ar: "هو محمود بن الحسين بن محمد، من أهل كاشغر على حدود الصين، وله كتاب ديوان لغات الترك، طبع القسمان الأول والثاني منه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-90" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/kashgar, note: "شاهد المصدر: من أهل ⁦(كاشغر)⁩ على حدود الصين — vol. 7 p. 168", sources: [source/al-aalam] }

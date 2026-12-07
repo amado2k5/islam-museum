@@ -1,0 +1,12 @@
+id: person/al-muntajib
+class: person
+label: { ar: "المنتجب" }
+summary:
+  ar: "المنتجب الهمذاني عالم في العربية والقراءات اشتهر وتوفي في دمشق. من مؤلفاته شرح المفصل للزمخشري، وشرح الشاطبية الذي سماه الدرة الفريدة، والفريد في إعراب القرآن المجيد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-97" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-mafsal-5e9814c675fd, note: "شاهد المصدر: من كتبه ⁦(شرح المفصل)⁩ للزمخشري — vol. 7 p. 290", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-shatabih-583f39a0449f, note: "شاهد المصدر: و ⁦(شرح الشاطبية - خ)⁩ سماه ⁦(الدرة الفريدة)⁩ — vol. 7 p. 290", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-farid-fi-arab-al-qaran-al-majid-2e3e49c3da24, note: "شاهد المصدر: و ⁦(الفريد في إعراب القرآن المجيد - خ)⁩ — vol. 7 p. 290", sources: [source/al-aalam] }

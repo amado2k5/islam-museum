@@ -1,0 +1,10 @@
+id: person/ibn-romans
+class: person
+label: { ar: "ابن رومانس" }
+summary:
+  ar: "المنذر بن وبرة الكلبي من بني كلب، شاعر جاهلي أدرك الإسلام واشتهر بنسبته إلى أمه رومانس. عاش إلى ما بعد فتح الحيرة سنة 12 هـ، وأورد المرزباني أبياتا له في رثاء ملوك الحيرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-97" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/bani-kalb, note: "شاهد المصدر: من بني كلب — vol. 7 p. 295", sources: [source/al-aalam] }

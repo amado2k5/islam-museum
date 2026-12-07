@@ -1,0 +1,15 @@
+id: person/al-qunawi
+aliases: [person/al-qunawi-d777]
+class: person
+label: { ar: "القونوي" }
+summary:
+  ar: "محمد بن يوسف بن إلياس شمس الدين، فقيه حنفي تركي الأصل ومستعرب، ولد وتعلم في قونية. قدم إلى دمشق وأقام بالمزة، وألف كتباً في الفقه والحديث والبلاغة، ومات بالطاعون."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-87" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/darr-al-bahar-d719acabb111, note: "شاهد المصدر: منها ⁦(درر البحار - خ)⁩ — vol. 7 p. 153", sources: [source/al-aalam] }
+  - { type: authored, target: work/rasalh-fi-al-hadith-7cb31ba1abe4, note: "شاهد المصدر: و ⁦(رسالة في الحديث)⁩ — vol. 7 p. 153", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-talkhis-al-maftah-107cbabbe271, note: "شاهد المصدر: و ⁦(شرح تلخيص المفتاح)⁩ — vol. 7 p. 153", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-majm-al-bahrin-577d8f0882ad, note: "شاهد المصدر: و ⁦(شرح مجمع البحرين)⁩ — vol. 7 p. 153", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-mdah-al-nasfi-6c61b30173de, note: "شاهد المصدر: و ⁦(شرح عمدة النسفي)⁩ — vol. 7 p. 153", sources: [source/al-aalam] }

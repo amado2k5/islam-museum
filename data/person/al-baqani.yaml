@@ -1,0 +1,10 @@
+id: person/al-baqani
+class: person
+label: { ar: "الباقاني" }
+summary:
+  ar: "كان فقيهاً حنفياً من دمشق، ونسبته إلى قرية باقا من قرى نابلس. ولد وتوفي في دمشق، وله كتب في فقه الحنفية منها مجرى الأنهر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-89" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: ومولده ووفاته بدمشق — vol. 7 p. 166", sources: [source/al-aalam] }
