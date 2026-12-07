@@ -1,0 +1,10 @@
+id: person/al-basrami
+class: person
+label: { ar: "البسطامي" }
+summary:
+  ar: "اسمه هداية الله بن عبد الله الأوريجي، ومن كتبه شرح شرائع الإسلام في فقه الشيعة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-105" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-sharai-al-aslam-9b313d29fcca, note: "شاهد المصدر: من كتبه \" شرح شرائع الإسلام \" في فقه الشيعة — vol. 8 p. 78", sources: [source/al-aalam] }

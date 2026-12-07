@@ -1,0 +1,10 @@
+id: person/ibn-jami
+class: person
+label: { ar: "ابن جميع" }
+summary:
+  ar: "وُلد ابن جميع في فسطاط القاهرة، وكان له دكانة عند سوق القناديل بالفسطاط، وخدم الملك الناصر صلاح الدين الأيوبي. من مؤلفاته كتاب الإرشاد لمصالح الأنفس والأجساد في الطب، وكتاب التصريح بالمكنون في تنقيح القانون."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-104" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/fastat-al-qaharh, note: "شاهد المصدر: ولد بفسطاط القاهرة — vol. 8 p. 72", sources: [source/al-aalam] }

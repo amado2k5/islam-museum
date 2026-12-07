@@ -1,0 +1,10 @@
+id: person/habira-ibn-hashim
+class: person
+label: { ar: "هبيرة بن هاشم" }
+summary:
+  ar: "كان هبيرة بن هاشم من نبلاء مصر في صدر العصر العباسي، وولي شرطها سنة 196ه، ثم قتل في واقعة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-105" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/misr, note: "شاهد المصدر: من نبلاء مصر في صدر العصر العباسي — vol. 8 p. 76", sources: [source/al-aalam] }

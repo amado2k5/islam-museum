@@ -1,0 +1,12 @@
+id: person/al-tarazi
+class: person
+label: { ar: "الطرازي" }
+summary:
+  ar: "يُعدّ الطرازي من فقهاء الحنفية، وُلد في مدينة طراز من إقليم تركستان، ورحل إلى دمشق فتفقه بها. من كتبه شرح الجامع الكبير، وتبصرة الأسرار في شرح المنار، وشرح عقيدة الطحاوي، والغرر، والمثال، والإرشاد. توفي في المدرسة الظاهرية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-104" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/taraz-2, note: "شاهد المصدر: ولد في مدينة \" طراز \" من إقليم تركستان. — vol. 8 p. 71", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: ورحل إلى دمشق، فتفقه بها — vol. 8 p. 71", sources: [source/al-aalam] }
+  - { type: died_in, target: place/al-madrash-al-zaharih, note: "شاهد المصدر: ومات بالمدرسة الظاهرية. — vol. 8 p. 71", sources: [source/al-aalam] }
