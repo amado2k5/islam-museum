@@ -16,7 +16,7 @@ coordinates: [23.021944444444443, 72.57972222222222]
 coordinate_precision: approx
 coordinate_note: "Coordinates from Wikidata; community-maintained, treated as approximate until checked against a gazetteer."
 external_ids: { wikidata: "Q1070" }
-sources: [source/wikidata]
+sources: [source/wikidata, source/britannica-ahmedabad]
 provenance:
   layer: own-research
   source: "Wikidata item Q1070 (labels, coordinates, country), read via the Wikidata API in the person-place geo-enrichment run."
@@ -24,3 +24,5 @@ provenance:
   model: "Devin (Cognition)"
   run: person-place-geo-b
 status: { review: draft, completeness: 1, generated_by: "Devin" }
+relations:
+  - { type: located_in, target: place/india, sources: [source/britannica-ahmedabad] }

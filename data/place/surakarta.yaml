@@ -30,6 +30,7 @@ external_ids:
   geonames: '1625812'
 sources:
 - source/wikidata
+- source/britannica-surakarta
 status:
   review: draft
   completeness: 1
@@ -44,3 +45,5 @@ provenance:
   note: Semantic merge of duplicate records written by parallel enrichment runs.
   source: Wikidata item Q4803 (labels, coordinates, country), read via the Wikidata API in the person-place geo-enrichment run.; Wikidata item Q4803 (labels, coordinates, description)
   model: Devin (Cognition)
+relations:
+  - { type: located_in, target: place/indonesia, sources: [source/britannica-surakarta] }

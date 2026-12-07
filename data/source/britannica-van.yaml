@@ -1,0 +1,37 @@
+id: source/britannica-van
+class: source
+kind: tertiary
+type: webpage
+label:
+  ar: «Van»، Encyclopaedia Britannica
+  en: Van (Encyclopaedia Britannica)
+  ur: «Van»، Encyclopaedia Britannica
+  fr: Van (Encyclopaedia Britannica)
+  es: Van (Encyclopaedia Britannica)
+  tr: Van (Encyclopaedia Britannica)
+  id: Van (Encyclopaedia Britannica)
+summary:
+  ar: 'صفحة «Van» على موقع Encyclopaedia Britannica؛ قُرئت في 6 ديسمبر 2026 في متصفح حقيقي من صفحة Britannica Kids، في موضوع: موقع وان وتاريخها من أورارتو إلى الدولة العثمانية، وآثارها واقتصادها وزلزال 2011.'
+  en: 'The page "Van" on the Encyclopaedia Britannica website; read on 6 December 2026 in a real browser from Britannica Kids, for: Van''s location, history from Urartu to the Ottoman Empire, antiquities, economy and the 2011 earthquake.'
+  ur: Encyclopaedia Britannica کی ویب سائٹ پر «Van» کا مرجع صفحہ؛ 6 دسمبر 2026 کو Britannica Kids سے حقیقی براؤزر میں پڑھا گیا۔
+  fr: La page de référence « Van » du site de l'Encyclopaedia Britannica ; lue le 6 décembre 2026 dans un navigateur réel depuis Britannica Kids.
+  es: La página de referencia «Van» del sitio de la Encyclopaedia Britannica; leída el 6 de diciembre de 2026 en un navegador real desde Britannica Kids.
+  tr: Encyclopaedia Britannica web sitesindeki "Van" başvuru sayfası; 6 Aralık 2026'da Britannica Kids üzerinden gerçek bir tarayıcıda okundu.
+  id: Halaman rujukan "Van" di situs Encyclopaedia Britannica; dibaca pada 6 Desember 2026 dalam peramban nyata dari Britannica Kids.
+title: Van
+publisher: Encyclopaedia Britannica
+language: en
+URL: https://kids.britannica.com/scholars/article/Van/74755
+reliability_note: Read on 6 Dec 2026 in a real browser (Playwright) from the rendered Britannica Kids page after direct fetches of britannica.com returned HTTP 403. A reference page revised over time; statements are given as the page stated them on that day.
+open_access: true
+provenance:
+  source: https://kids.britannica.com/scholars/article/Van/74755, read on 6 Dec 2026
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: devin-enrich-queue-batch-4
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin (SWE-2.1 Medium)
+sources:
+- source/britannica-van
