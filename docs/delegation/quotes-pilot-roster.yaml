@@ -1,0 +1,56 @@
+# Quote pilot roster (docs/delegation/quotes-class-proposal.md).
+# Local data fact at planning time: 14,153 person records. This pilot chooses twenty canonical,
+# non-duplicate, high-importance people whose files already exist. The browser-research order is the
+# order below, one person and one search at a time.
+roster_version: 1
+person_records_at_planning: 14153
+pilot_quotes_per_person: 10
+pilot_size: 20
+selection_rule: canonical high-importance founders, companions, jurists, hadith scholars, theologians, historians and mystics with strong existing museum coverage; duplicates must resolve to these canonical ids before research starts
+scale_gate: after the pilot validates, regenerate a transparent score over all person records (importance, completeness, prose coverage, Wikidata id, roles, graph degree and duplicate risk) and extend the same strictly sequential browser workflow to the top 500 people
+research_protocol:
+  order: sequential
+  browser: Mac browser only
+  fallback_order: [Google, Gemini in browser, ChatGPT in browser]
+  forbidden: [parallel browser research, bulk harvesting, search APIs, treating model answers as evidence]
+people:
+  - id: person/muhammad
+    focus: preserved sayings reported as hadith; link passages whenever the wording is already in the museum
+  - id: person/abu-bakr
+    focus: caliphate sermons, counsel, letters and deathbed testament
+  - id: person/umar-ibn-al-khattab
+    focus: governance sayings, public sermons, letters to commanders and judges
+  - id: person/uthman-ibn-affan
+    focus: letters, speeches and statements during the compilation of the Qur'an and the siege
+  - id: person/ali-ibn-abi-talib
+    focus: sermons, letters — especially the Malik al-Ashtar letter — wisdom sayings and poems, with attribution standing explicit
+  - id: person/aisha
+    focus: transmitted legal, historical and exegetical remarks; distinguish her own words from reports she transmits
+  - id: person/fatima
+    focus: the sermon of Fadak and documented statements; include weak or disputed attribution only when labelled
+  - id: person/abu-hurayra
+    focus: his own remarks about learning, memory and transmission, not the thousands of prophetic hadith he narrates
+  - id: person/abdullah-ibn-abbas
+    focus: exegetical, legal and historical remarks; distinguish his words from transmitted reports
+  - id: person/salman-al-farisi
+    focus: letters and counsel reported in biographical and hadith sources
+  - id: person/umar-ibn-abd-al-aziz
+    focus: letters, sermons, administrative instructions and sayings on justice and reform
+  - id: person/abu-hanifa
+    focus: jurisprudential maxims, debate remarks and testament material, with weak attribution labelled
+  - id: person/malik-ibn-anas
+    focus: scholarly sayings on knowledge, transmission, Madinan practice and legal method
+  - id: person/al-shafii
+    focus: poems, scholarly maxims, and statements in al-Risala and biographical sources
+  - id: person/ahmad-ibn-hanbal
+    focus: answers to students, sayings on hadith, patience, conduct and adherence to transmitted evidence
+  - id: person/al-bukhari
+    focus: statements on hadith criticism, travel, learning and the compilation of al-Sahih
+  - id: person/al-ghazali
+    focus: short quotations from al-Munqidh, Ihya and letters, linked to work records where possible
+  - id: person/ibn-taymiyya
+    focus: short quotations from letters, fatwas and books, including prison correspondence where sourced
+  - id: person/ibn-khaldun
+    focus: short quotations from al-Muqaddima and autobiographical remarks, linked to work records
+  - id: person/jalal-al-din-rumi
+    focus: short excerpts from Mathnawi, Fihi Ma Fihi and letters, respecting the 40-word limit and translation licences

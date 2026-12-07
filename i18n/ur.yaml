@@ -144,7 +144,7 @@ wings:
     blurb: مخطوطات، فن، فن تعمیر اور دنیا بھر کے مجموعوں کے تبرکات۔
   words:
     title: الفاظ
-    blurb: قرآن، حدیث، شاعری، اور مسلم اقوام کی زبانیں اور رسم الخط۔
+    blurb: قرآن، حدیث، شاعری، اقوال، اور مسلم اقوام کی زبانیں اور رسم الخط۔
   living:
     title: زندہ اسلام
     blurb: خطے کے لحاظ سے عبادات، اسلامی سال، تہوار، کھانا، لباس اور موسیقی۔
@@ -161,7 +161,7 @@ wings:
     people: '{n} لوگ'
     ideas: '{n} تصورات'
     objects: '{n} نوادرات اور عمارات'
-    words: '{n} عبارات'
+    words: '{n} عبارات اور اقوال'
     living: عبادت اور عمل
     today: جہاں کیلنڈر ملتے ہیں
     made: آج مسلمانوں کی تخلیقات
@@ -309,6 +309,7 @@ class:
   media: ذرائع ابلاغ
   work: تصنیف
   passage: عبارت
+  quote: قول
   concept: تصور
   language: زبان
   practice: عمل
@@ -12584,3 +12585,55 @@ views:
   rel_other: Other relations
   home_title: See the graph
   home_lede: "Turn it in three dimensions, lay it along the centuries, or trace how two scholars are connected."
+
+quote:
+  person_section: اقوال
+  person_note: اس شخصیت سے منسوب اہم یا مشہور اقوال؛ ہر قول کے صفحے پر دلیل اور اختلاف واضح ہے۔
+  original: اصل متن
+  translation: ترجمہ
+  attribution: نسبت
+  circumstances: حالات
+  event: واقعہ
+  mode_label: صورت
+  when: کب
+  where: کہاں
+  audience: کس سے کہا گیا
+  occasion: موقع
+  background: پس منظر
+  attestations: شواہد
+  variants: صورتیں
+  significance: یہ قول کیوں اہم ہے
+  not_recorded: درج نہیں
+  machine_translation: مشینی ترجمہ
+  standing:
+    established: مستقر نسبت
+    traditional: روایتی نسبت
+    disputed: متنازع نسبت
+    misattributed: مشہور مگر غلط منسوب
+    unknown: نسبت نامعلوم
+  confidence:
+    high: اعلی اعتماد
+    medium: درمیانی اعتماد
+    low: کم اعتماد
+  mode:
+    spoken: کہا گیا
+    written: لکھا گیا
+    sermon: خطبہ
+    letter: خط
+    poem: نظم
+    interview: انٹرویو
+    conversation: گفتگو
+    testament: وصیت
+    other: دیگر
+  role:
+    questioner: سوال کرنے والا
+    addressee: مخاطب
+    audience: سامعین
+    recipient: وصول کنندہ
+    opponent: مخالف
+    other: دیگر
+  form:
+    verbatim: حرفی
+    translation: ترجمہ
+    paraphrase: باز بیان
+    report: خبر

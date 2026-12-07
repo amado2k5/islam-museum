@@ -1089,7 +1089,7 @@ export function exportApi(c: Compiled) {
     wings: wingCounts(real), entities: real.length,
     halls: Object.fromEntries(["time", "place", "people", "ideas", "objects", "words", "living", "today", "made"].map((w) => [w, real.filter((n) => n.wings.includes(w)).length])),
     definitions: {
-      wings: "Records of the wing's own class: time = events, place = places, people = persons, ideas = concepts, objects = objects and buildings, words = passages (verses and reports). Drafts included. This is a class count shown beside the wing's name in the menu.",
+      wings: "Records of the wing's own class: time = events, place = places, people = persons, ideas = concepts, objects = objects and buildings, words = passages (verses and reports) and quotes. Drafts included. This is a class count shown beside the wing's name in the menu.",
       halls: "Records tagged with the wing, whatever their class, drafts included: the set the wing's hall lists.",
       entities: "Every record with a page of its own, drafts included, stubs excluded.",
     },

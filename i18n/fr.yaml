@@ -149,7 +149,7 @@ wings:
     blurb: Manuscrits, art, architecture et reliques des collections du monde entier.
   words:
     title: Paroles
-    blurb: Coran, hadith, poésie, et les langues et écritures des peuples musulmans.
+    blurb: Coran, hadith, poésie, citations, et les langues et écritures des peuples musulmans.
   living:
     title: Islam vivant
     blurb: Pratiques, année islamique, fêtes, cuisine, habillement et musique par
@@ -167,7 +167,7 @@ wings:
     people: '{n} personnes'
     ideas: '{n} concepts'
     objects: '{n} objets et édifices'
-    words: '{n} passages'
+    words: '{n} passages et citations'
     living: Culte et pratique
     today: Là où les calendriers se rencontrent
     made: Fait par des musulmans aujourd'hui
@@ -457,6 +457,7 @@ class:
   media: Média
   work: Œuvre
   passage: Passage
+  quote: Citation
   concept: Concept
   language: Langue
   practice: Pratique
@@ -13678,3 +13679,55 @@ views:
   rel_other: Other relations
   home_title: See the graph
   home_lede: "Turn it in three dimensions, lay it along the centuries, or trace how two scholars are connected."
+
+quote:
+  person_section: Citations
+  person_note: Paroles importantes ou célèbres attribuées à cette personne; chaque page montre les sources et l'incertitude.
+  original: Texte original
+  translation: Traduction
+  attribution: Attribution
+  circumstances: Circonstances
+  event: Événement
+  mode_label: Forme
+  when: Quand
+  where: Où
+  audience: À qui
+  occasion: Occasion
+  background: Contexte
+  attestations: Attestations
+  variants: Variantes
+  significance: Pourquoi cette citation compte
+  not_recorded: Non documenté
+  machine_translation: Traduction automatique
+  standing:
+    established: Attribution établie
+    traditional: Attribution traditionnelle
+    disputed: Attribution disputée
+    misattributed: Souvent mal attribuée
+    unknown: Attribution inconnue
+  confidence:
+    high: confiance élevée
+    medium: confiance moyenne
+    low: faible confiance
+  mode:
+    spoken: oral
+    written: écrit
+    sermon: sermon
+    letter: lettre
+    poem: poème
+    interview: entretien
+    conversation: conversation
+    testament: testament
+    other: autre
+  role:
+    questioner: questionneur
+    addressee: destinataire
+    audience: auditoire
+    recipient: destinataire
+    opponent: adversaire
+    other: autre
+  form:
+    verbatim: verbatim
+    translation: traduction
+    paraphrase: paraphrase
+    report: récit

@@ -564,7 +564,7 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
     // ---- references inside structured fields (story roles, sides, tensions, locations ...)
     const REF_KEYS = new Set(["toward", "participants", "commanders", "passages", "part_of", "parent_period", "parent_concept", "publisher", "broadcaster",
       "founder", "headquarters", "predecessor", "successor", "patron", "architect", "location", "place", "maker", "made_in", "modern_country", "work", "language", "authors", "languages", "defining_events", "related", "lessons", "entity",
-      "host", "occasion", "moderator", "co_speakers", "who", "by",
+      "host", "occasion", "moderator", "co_speakers", "who", "by", "passage",
       "job", "under", "trained_under", "polity", "broader", "successor_jobs", "bodies", "tools", "workplaces", "outputs", "pir", "practice",
       "person", "invention", "via", "examples", "sites", "concepts", "described_in", "image", "diagram", "map",
       "award", "for", "outlet", "teams", "ceremony", "awarded_by", "performers"]);
@@ -700,6 +700,51 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
     for (const [i, tie] of list(entity.inventions).entries()) {
       expectedRefClass(tie.invention, "invention", `inventions[${i}].invention`);
       sourceRefs(tie.sources, `inventions[${i}].sources`);
+    }
+
+    // ---- Quotes (docs/delegation/quotes-class-proposal.md): wording is short, evidence is explicit, and uncertain
+    // attribution stays structured rather than becoming a confident fact.
+    if (entity.class === "quote") {
+      for (const [path, text] of textFields(entity)) if (/[﴿﴾]/.test(text)) err(file, `${path}: Qur'an text must never be typed into a quote; link the frozen passage/quran-<sura>-<aya> record instead`);
+      const words = (value: unknown) => levelWordCount(String(value ?? ""));
+      const original = entity.text?.original;
+      if (original?.text && words(original.text) > 40) err(file, `text.original.text has ${words(original.text)} words; a verbatim quotation is at most 40 words`);
+      if (original?.lang && original.lang !== "ar" && !entity.text?.translations?.ar?.text) err(file, "text.translations.ar.text is required when the original wording is not Arabic");
+      const seenAttributions = new Set<string>();
+      for (const [i, a] of list(entity.attributions).entries()) {
+        const where = `attributions[${i}]`;
+        expectedRefClass(a.entity, "person", `${where}.entity`);
+        if (typeof a.entity === "string") {
+          if (seenAttributions.has(a.entity)) err(file, `${where}.entity: duplicate attribution to ${a.entity}`);
+          seenAttributions.add(a.entity);
+        }
+        sourceRefs(a.sources, `${where}.sources`);
+        if (!Number.isInteger(a.rank)) warn(file, `${where}: rank is missing; the person's quote list sorts by rank`);
+      }
+      const delivery = entity.delivery ?? {};
+      if (delivery.place) expectedRefClass(delivery.place, ["place", "building"], "delivery.place");
+      if (delivery.event) expectedRefClass(delivery.event, "event", "delivery.event");
+      for (const [i, a] of list(delivery.audience).entries()) {
+        const where = `delivery.audience[${i}]`;
+        if (a.entity) expectedRefClass(a.entity, ["person", "group", "polity"], `${where}.entity`);
+        sourceRefs(a.sources, `${where}.sources`);
+      }
+      const attestations = list(entity.attestations);
+      if (!attestations.length) err(file, "attestations: at least one attestation is required for the wording");
+      attestations.forEach((a: any, i: number) => {
+        const where = `attestations[${i}]`;
+        if (typeof a.source !== "string" || classOf(a.source) !== "source") err(file, `${where}.source: "${a.source}" is not a source/<slug> id`);
+        else if (!known.has(a.source)) err(file, `${where}.source: ${a.source} does not exist`);
+        if (a.work) expectedRefClass(a.work, "work", `${where}.work`);
+        if (a.passage) expectedRefClass(a.passage, "passage", `${where}.passage`);
+        if (!a.form) warn(file, `${where}: form is missing (verbatim, translation, paraphrase or report)`);
+        if (a.excerpt && words(a.excerpt) > 40) err(file, `${where}.excerpt has ${words(a.excerpt)} words; a verbatim quotation is at most 40 words`);
+      });
+      for (const [i, v] of list(entity.variants).entries()) {
+        const where = `variants[${i}]`;
+        if (v.text && words(v.text) > 40) err(file, `${where}.text has ${words(v.text)} words; a verbatim quotation is at most 40 words`);
+        sourceRefs(v.sources, `${where}.sources`);
+      }
     }
 
     // ---- Modern Islam Browser (docs/plan/26 section 3.6, approved 6 Nov 2026): honours, footprint, reach, horizon,

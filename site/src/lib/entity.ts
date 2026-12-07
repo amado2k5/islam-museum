@@ -78,7 +78,7 @@ export function placesOf(id: string) {
 
 const SCHEMA_TYPE: Record<string, string> = {
   person: "Person", group: "Organization", polity: "Organization", event: "Event", period: "Event", journey: "Event",
-  place: "Place", building: "Place", object: "VisualArtwork", media: "MediaObject", work: "CreativeWork", passage: "CreativeWork",
+  place: "Place", building: "Place", object: "VisualArtwork", media: "MediaObject", work: "CreativeWork", passage: "CreativeWork", quote: "Quotation",
   concept: "DefinedTerm", language: "Language", practice: "DefinedTerm", exhibit: "CreativeWork", question: "Question", source: "CreativeWork", dataset: "Dataset", listing: "Organization", screen: "CreativeWork",
 };
 
@@ -122,6 +122,16 @@ export function jsonLd(n: Node, lang: Lang, path: string) {
     license: "https://creativecommons.org/licenses/by-sa/4.0/",
     isPartOf: { "@type": "WebSite", name: "islam.museum", url: SITE },
   };
+  if (n.class === "quote") {
+    const original = d.text?.original ?? {};
+    const translation = d.text?.translations?.[lang];
+    ld.text = translation?.text ?? original.text;
+    ld.inLanguage = translation ? lang : original.lang ?? lang;
+    if (iso(d.delivery?.date)) ld.dateCreated = iso(d.delivery?.date);
+    const speaker = (d.attributions ?? []).find((a: any) => a.standing !== "misattributed")?.entity;
+    if (speaker && byId.get(speaker)) ld.author = { "@type": "Person", name: labelOf(byId.get(speaker)!, lang), url: `${SITE}${href(lang, speaker)}` };
+    if (d.delivery?.place && byId.get(d.delivery.place)) ld.locationCreated = { "@type": "Place", name: labelOf(byId.get(d.delivery.place)!, lang) };
+  }
   if (n.class === "person") {
     ld.birthDate = iso(d.born); ld.deathDate = iso(d.died);
     const b = edgesFrom(n.id).find((e) => e.type === "born_in" && !e.inverse);

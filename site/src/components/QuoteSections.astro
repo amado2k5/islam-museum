@@ -1,0 +1,107 @@
+---
+
+import { formatDate } from "../lib/dates";
+
+import { ui, type Lang, ARABIC_SCRIPT } from "../lib/i18n";
+import { quoteText, localizedQuoteText } from "../lib/quotes";
+import RefLink from "./RefLink.astro";
+
+const { node: n, lang } = Astro.props as { node: any; lang: Lang };
+const T = ui(lang);
+const d = n.data ?? {};
+const delivery = d.delivery ?? {};
+const original = d.text?.original ?? {};
+const shown = quoteText(n, lang);
+const local = (x: any) => localizedQuoteText(x, lang);
+const date = delivery.date ? formatDate(delivery.date, lang).text : null;
+const audience = delivery.audience ?? [];
+const mode = delivery.mode ? T.quote?.mode?.[delivery.mode] ?? delivery.mode : null;
+const isRtl = ARABIC_SCRIPT.includes(shown.lang as Lang);
+const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
+---
+<section class="quote-record" aria-labelledby="quote-original">
+  <h2 id="quote-original">{T.quote.original}</h2>
+  <blockquote class="quote-original" lang={original.lang} dir={originalRtl ? "rtl" : "ltr"}>{original.text}</blockquote>
+  {!shown.original && (
+    <>
+      <h3>{T.quote.translation}</h3>
+      <blockquote class="quote-translation" lang={shown.lang} dir={isRtl ? "rtl" : "ltr"}>{shown.text}</blockquote>
+      {shown.license === "AI-GENERATED" && <p class="provenance">{T.quote.machine_translation}</p>}
+    </>
+  )}
+</section>
+
+<section aria-labelledby="quote-attribution">
+  <h2 id="quote-attribution">{T.quote.attribution}</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>{T.wings.people.title}</th><th>{T.quote.attribution}</th><th>{T.entity.sources}</th></tr></thead>
+    <tbody>
+      {(d.attributions ?? []).map((a) => (
+        <tr>
+          <td>{<RefLink id={a.entity} lang={lang} />}</td>
+          <td>
+            <strong>{T.quote.standing[a.standing] ?? a.standing}</strong>
+            {a.confidence && <> · {T.quote.confidence[a.confidence] ?? a.confidence}</>}
+            {a.note && <p>{local(a.note)}</p>}
+          </td>
+          <td>{(a.sources ?? []).map((s) => <div><RefLink id={s} lang={lang} /></div>)}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="quote-circumstances">
+  <h2 id="quote-circumstances">{T.quote.circumstances}</h2>
+  <dl class="facts">
+    <dt>{T.quote.when}</dt><dd>{date ?? T.quote.not_recorded}</dd>
+    <dt>{T.quote.where}</dt><dd>{delivery.place ? <RefLink id={delivery.place} lang={lang} /> : T.quote.not_recorded}</dd>
+    {delivery.event && <><dt>{T.quote.event}</dt><dd>{<RefLink id={delivery.event} lang={lang} />}</dd></>}
+    {mode && <><dt>{T.quote.mode_label}</dt><dd>{mode}</dd></>}
+  </dl>
+  {delivery.occasion && <><h3>{T.quote.occasion}</h3><p>{local(delivery.occasion)}</p></>}
+  {delivery.background && <><h3>{T.quote.background}</h3><p>{local(delivery.background)}</p></>}
+  {audience.length > 0 && (
+    <>
+      <h3>{T.quote.audience}</h3>
+      <ul>
+        {audience.map((a) => (
+          <li>
+            {a.entity ? <RefLink id={a.entity} lang={lang} /> : local(a.label)}
+            {a.role && <> — {T.quote.role[a.role] ?? a.role}</>}
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+</section>
+
+{(d.attestations ?? []).length > 0 && (
+  <section aria-labelledby="quote-attestations">
+    <h2 id="quote-attestations">{T.quote.attestations}</h2>
+    <ul class="attestations">
+      {d.attestations.map((a) => (
+        <li>
+          {<RefLink id={a.source} lang={lang} />}
+          {a.work && <> · <RefLink id={a.work} lang={lang} /></>}
+          {a.passage && <> · <RefLink id={a.passage} lang={lang} /></>}
+          {a.locator && <> · {a.locator}</>}
+          {a.form && <> · {T.quote.form[a.form] ?? a.form}</>}
+          {a.excerpt && <blockquote>{a.excerpt}</blockquote>}
+          {a.note && <p>{local(a.note)}</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+{(d.variants ?? []).length > 0 && (
+  <section aria-labelledby="quote-variants">
+    <h2 id="quote-variants">{T.quote.variants}</h2>
+    {(d.variants ?? []).map((v) => (
+      <blockquote lang={v.lang} dir={ARABIC_SCRIPT.includes(v.lang) ? "rtl" : "ltr"}>{v.text}{v.note && <footer>{local(v.note)}</footer>}</blockquote>
+    ))}
+  </section>
+)}
+
+{d.significance && <section><h2>{T.quote.significance}</h2><p>{local(d.significance)}</p></section>}

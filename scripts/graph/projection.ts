@@ -21,7 +21,7 @@ import { civilToHijri } from "../hijri/convert.js";
 export const GRAPH_LANGS = ["ar", "en", "ur", "tr", "id", "fr", "es"] as const;
 
 /** Bumped when the shape of a row changes, so every node is rewritten on the next sync. */
-export const PROJECTION_VERSION = 1;
+export const PROJECTION_VERSION = 2;
 
 /**
  * Relationship types that carry the perspectives block; not predicates, and never walked by a path search. Neither
@@ -119,6 +119,7 @@ function spanFields(n: Node): [any, any] {
     case "building": return [d.built, undefined];
     case "object": return [d.made, undefined];
     case "work": return [d.composed, undefined];
+    case "quote": return [d.delivery?.date, undefined];
     case "award": return [d.since, d.until];
     default: return [undefined, undefined];
   }
@@ -345,7 +346,7 @@ export function capacity(p: Projection, tier: string): Capacity {
  * records, which are two thirds of the nodes and the ends of most `mentions` edges, come last.
  */
 export const CLASS_PRIORITY = [
-  "person", "work", "group", "concept", "period", "place", "polity", "event", "practice", "language", "journey", "invention",
+  "person", "work", "quote", "group", "concept", "period", "place", "polity", "event", "practice", "language", "journey", "invention",
   "building", "object", "question", "exhibit", "job", "award", "sport", "course", "screen", "listing", "dataset", "media", "source", "passage",
 ];
 /** Relationship types given up first when the relationship limit is the one that binds. */

@@ -178,7 +178,7 @@ wings:
     blurb: Manuskrip, seni, arsitektur, dan barang kuno dari koleksi dunia.
   words:
     title: Kata
-    blurb: Al-Qur'an, Hadis, puisi, serta bahasa dan aksara masyarakat Muslim.
+    blurb: Al-Qur'an, Hadis, puisi, kutipan, serta bahasa dan aksara masyarakat Muslim.
   living:
     title: Islam Hidup
     blurb: Ibadah dan adat, tahun Hijriah, hari raya, makanan, pakaian, dan musik
@@ -196,7 +196,7 @@ wings:
     people: '{n} Karakter'
     ideas: '{n} Konsep'
     objects: '{n} Plot dan bangunan'
-    words: '{n} segmen'
+    words: '{n} segmen dan kutipan'
     living: Ibadah dan Praktik
     today: Tempat kedua kalender bertemu
     made: Muslim berhasil hari ini
@@ -347,6 +347,7 @@ class:
   media: Media
   work: Penulis
   passage: Klip
+  quote: Kutipan
   concept: Konsep
   language: Bahasa
   practice: Praktik
@@ -13533,3 +13534,55 @@ views:
   rel_other: Other relations
   home_title: See the graph
   home_lede: "Turn it in three dimensions, lay it along the centuries, or trace how two scholars are connected."
+
+quote:
+  person_section: Kutipan
+  person_note: Kata-kata penting atau termasyhur yang diatribusikan kepada tokoh ini; setiap halaman menampilkan sumber dan ketidakpastiannya.
+  original: Teks asli
+  translation: Terjemahan
+  attribution: Atribusi
+  circumstances: Keadaan
+  event: Peristiwa
+  mode_label: Bentuk
+  when: Kapan
+  where: Di mana
+  audience: Kepada siapa
+  occasion: Kesempatan
+  background: Konteks
+  attestations: Kesaksian
+  variants: Varian
+  significance: Mengapa kutipan ini penting
+  not_recorded: Tidak tercatat
+  machine_translation: Terjemahan mesin
+  standing:
+    established: Atribusi mapan
+    traditional: Atribusi tradisional
+    disputed: Atribusi diperselisihkan
+    misattributed: Sering salah diatribusikan
+    unknown: Atribusi tidak diketahui
+  confidence:
+    high: keyakinan tinggi
+    medium: keyakinan sedang
+    low: keyakinan rendah
+  mode:
+    spoken: lisan
+    written: tulisan
+    sermon: khutbah
+    letter: surat
+    poem: puisi
+    interview: wawancara
+    conversation: percakapan
+    testament: wasiat
+    other: lainnya
+  role:
+    questioner: penanya
+    addressee: penerima pesan
+    audience: pendengar
+    recipient: penerima
+    opponent: lawan
+    other: lainnya
+  form:
+    verbatim: verbatim
+    translation: terjemahan
+    paraphrase: parafrase
+    report: laporan
