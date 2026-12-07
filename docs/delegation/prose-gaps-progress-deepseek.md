@@ -230,3 +230,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, packet `deepseek-fix-2` (2 pages).** Second corrections batch from the partial-Arabic queue.
 - **7 Dec 2026, packet `deepseek-fix-3` (2 pages).** Third corrections batch from the partial-Arabic queue.
 - **7 Dec 2026, packet `deepseek-leads-11` (2 pages).** Tenth anchored-lead batch: Harthama's eight facts and Ibn Abi al-Hadid's missing chancery sentence.
+- **7 Dec 2026, packet `deepseek-leads-12` (3 pages).** Eleventh anchored-lead batch.
