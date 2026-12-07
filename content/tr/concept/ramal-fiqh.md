@@ -2,8 +2,8 @@
 id: concept/ramal-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/ramal-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ramal-fiqh.md}
 ---
 ## Özet
 Meem üzerinde ünlü bulunan Al-Raml, Arapçada 'hurl' anlamına gelir ve fiili 'raml' (smal, raml raml) ve 'sallana' (kumdan kuma) şeklindedir; sözlükte ve diğerlerinde olduğu gibi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} Anlamını en iyi şekilde belirten bir açıklamada bu maddeyi seçti ve Al-Nihaya'nın yazarından alıntı yaptı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} Onun ifadesi, bir yürüyen acele edip omuz silkerse, onun bir ramla olarak kabul edildiğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} Koşmak yürümek için bir telaş ve omuzlar endor'un ifadesini birleştiren bir poz sallanıyor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} Ve dilsel materyal, nadir hadislerin sonunda 'Raml' köküne atıfta bulunulur [[person/ibn-al-athir-al-jazri|İbn el-Athir el-Cezeri]], ve Al-Qamus Al-Muheet'e [[person/al-firuzabadi|Majd al-Din el-Fayruzabadi]] Ve el-Razi'nin Mukhtar al-Sihah'ı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995}
@@ -16,3 +16,6 @@ Bu karar, okucunun 'Libab al-Manasik' kitabına bir yorum olan Al-Maslak al-Muta
 
 ## İslami İçerik Ansiklopedisi'nde
 Kum kartı, Kabe'nin etrafında dolaşırken yakın adımlarla yürümenin hızlanması ve omuzların sallanması olarak tanımlanır. Umrenin ilk üç turda olduğu ve Kadha Umresinin ilk kez Hicra'nın yedinci yılında başladığı belirtilir. Dilbilimde, yürüme ve koşmada hızlanma olduğu söylenir; bu da yürümenin üstünde ve düşmanın altındadır {cite:islamenc 105/1665}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Raml' olarak listeler ve 'Fıkıh ve İlkeleri, sonra İbadet Fıkıhi, ardından Hac ve Umre, ardından Hac Tanımı' olarak sınıflandırır. Başlığı İngilizceye 'Hızlı yürüyüş', Urduca'ya ise 'Kabe Tavaf'ının ilk üç turunda her iki omuz ve küçük adımlarla hızlı yürümek' ve Endonezya'ya 'Lari Kecil' olarak çevrilmiştir. {cite:terminologyenc 6410}

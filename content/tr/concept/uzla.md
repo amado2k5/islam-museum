@@ -2,20 +2,23 @@
 id: concept/uzla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/uzla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/uzla.md}
 ---
 ## Özet
-Dilbilimde izolasyon, fiziksel veya kalpteki şeylerden kaçınmak anlamına gelen Mu'tazilite (Mu'tazila) kelimesinden türetilen bir terimdir. Teknik terminolojide, başkalarıyla temastan kopmak için geri çekilmek ve kopmak anlamına gelir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
+Dilde izolasyon, fiziksel veya kalpteki şeylerden kaçınmak anlamına gelen 'I'tazila'dan türetilen bir terimdir. Teknik terminolojide, başkalarıyla temastan kopma yoluyla geri çekilme ve kopukluk anlamına gelir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
 
 ## Geri çekilme
-Yalnızlık, bir kişinin yalnızlığıdır ve yalnızlıktan farklıdır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
+Yalnızlık, bir kişinin kendine yalnızlığıdır ve yalnızlıktan farklıdır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
 
 ## İzolasyon kararı
-Sınavlar ve yozlaşma ortaya çıktığında izolasyon daha iyidir, ancak fitneyi kaldırabilenler hariç, o zaman onu kaldırmak için çaba göstermek zorundadırlar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}. İsyan dönemleri dışında, çoğu hukukçu kötülükten korunma ile sosyal etkileşimin daha iyi olduğuna inanırken, bazıları güvenlik nedeniyle izolasyonu tercih eder {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11591}. Kararın bireylere göre değiştiği söylenir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592}.
+İzolasyon, insanlar arasında çatışma ve yolsuzluk ortaya çıktığında daha iyidir; ayrılığı ortadan kaldırabilenler hariç, o zaman da anlaşmazlığı ortadan kaldırmak için çaba göstermek zorundadırlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}. Sıkıntı zamanları dışında, çoğu hukukçu sosyal etkileşimin zarardan korunmanın daha iyi olduğuna inanırken, bazıları güvenlik nedeniyle izolasyonu tercih ediyordu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11591}. Kararın kişiye göre değiştiği söylendi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592}.
 
 ## İzolasyonun Faydaları ve Zararları
-Faydaları arasında kendini ibadete adamak ve sık temas edilen günahlardan kaçınmak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}. Zararlarından biri, başkalarından yardım istemekten elde edilenleri kaçırmaktır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}.
+Faydaları arasında, kendini ibadete adamak ve sosyal etkileşimde yaygın olan günahlardan kurtulmak yer alıyor {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}. Sorunlarından biri, başkalarından yardım almaktan ne kazanıldığını kaçırmak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}.
 
 ## Mu'tazilitlerin görgü kuralları
-Sufiler, Mu'taziller için görgü kurallarından bahsetti; insanların kötülüklerinden güvende olduklarına inanmak, suçlu özellikleri terk etmek ve iyilikte insanlarla birlikte olup kötülükte onlardan uzaklaşmak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11593}.
+Sufiler, Mu'tazilit için görgü kurallarından bahsetti; insanların onun kötülüğünden güvende olduğuna, kendi kötülüklerinden değil, kendi kötülüklerinden korunduğuna inanmak, suçlanacak özellikleri terk etmek ve iyilikte insanlarla birlikte olup kötülükte onlardan uzaklaşmak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11593}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'İzolasyon' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'İzolasyon/Yalnızlık', Urduca'ya 'İzolasyon, İzolasyon', Fransızca'ya 'İzolement' ve Endonezce'ye 'Uzlah' olarak çevrilmiştir. {cite:terminologyenc 7433}

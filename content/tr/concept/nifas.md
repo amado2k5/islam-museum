@@ -2,8 +2,8 @@
 id: concept/nifas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nifas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/nifas.md}
 ---
 ## Özet
 Doğum sonrası terim, bir kadının doğumunun dilidir ve teknik olarak çeşitli mezhep tanımlarına göre geçerlidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15834} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15835}
@@ -22,3 +22,5 @@ Ghusl: Doğum sonrası kanamanın konsensüsle durmasından sonra zorunludur, an
 Al-Jarh: Eğer kan vulvanın dışından akarsa, bu doğum sonrası kanama değil, yaralı birinin kanmasıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15845}
 Doğum sonrası kadınlar için yasak olanlar: örneğin namaz ve oruç sırasında regl olan bir kadın, orucu uydurur ama duayı yapmaz ve diğer konuları uygun yerlerinde detaylandırır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15845} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15846}
 
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Nafas" başlığı altında listelenerek "Fıkıh ve İlkeleri, önce İbadet Fıkıhi, sonra Arınma, sonra Ghusl" olarak sınıflandırılmıştır. Başlığı İngilizceye "Post-natal bleeding", Urduca'ya "Nifas" ve Endonezce'ye "Nifas" olarak çevrilmiştir. {cite:terminologyenc 6749}

@@ -2,21 +2,24 @@
 id: place/al-abwa
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/al-abwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-abwa.md}
 ---
 
 ## Özet
-Peygamberin annesi [[person/amina-bint-wahb|Aminah bint Vahb'ın Yathrib'den Mekke'ye dönüş yolunda vefat ettiği]] yerdir ([[event/death-of-amina|Aminah'ın Ölümü]]) {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168}. El-İdrisi, burayı Hac yolunda, El-Cuhfe'den yaklaşık yirmi yedi mil uzaklıkta bir durak olarak zikreder {cite:nuzhat-al-mushtaq-2002 p.142}.
+Al-Abwa', Mekke ile Medine arasında bir yerdir ve burada öldü [[person/amina-bint-wahb|Amina bint Wahb]] Ümmü el-Nabi, Yatrib'ten Mekke'ye dönerken ([[event/death-of-amina|Güvenli Ölüm]]) {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168}. Al-İdrisi, onu Al-Juhfa'ya yaklaşık yirmi yedi mil uzaklıktaki hac yolu üzerindeki bir ev olarak anmaktadır. {cite:nuzhat-al-mushtaq-2002 p.142}.
 
-## Kapalı nektarın içinde
-Kitapta, Amina'nın bir ay sonra Yathrib'den döndüğünde hastalığın onu takip ettiği ve yolculuğun ilk aşamalarında devam ettiği, bu nedenle Mekke ile Medine arasındaki Al-Abwa'da öldüğü ve [[person/abd-al-muttalib|Abdul-Muttalib'in]] oğlanla birlikte Mekke'ye döndüğü belirtiliyor {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}.
+## Mühürlü nektarda
+Kitapta, Amina Yathrib'i bir ay sonra kapattığında, hastalığın peşinden geldiği ve yolculuğun başında devam ettiği belirtilir; bu yüzden Mekke ile Medine arasında ailesiyle birlikte öldü ve geri döndü [[person/abd-al-muttalib|Abdul Muttalib]] Çocukla birlikte Mekke'ye {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}.
 
 ## Burada bahsedilmeyenler
-Kitapta onun mezarından veya Peygamberin daha sonra orayı ziyaretinden bahsedilmiyor; hadis kitaplarında annesinin mezarını ziyaret etmesiyle ilgili olanların ise okunup alıntı yapılabilecek bir kaynağa ihtiyacı var.
+Kitapta annesinin mezarından veya Peygamber'in daha sonra kendisine ziyaretinden bahsedilmez; hadis kitaplarında annesinin mezarını ziyaret etmekle ilgili bahsedilenler okunup alıntılanması için bir kaynak gerektirir.
 
 ## Genç ziyaretçiler için
-El-Abva, Mekke ile Medine arasındaki yol üzerinde küçük bir köydür. Peygamberimiz altı yaşındayken annesi Amina burada vefat etmiştir.
+Al-Abwa, Mekke ile Medine arasındaki yolda küçük bir köydür. Orada Peygamber'in annesi Amina, o altı yaşındayken vefat etti.
 
 ## İslami Ansiklopedi: Makalede belirtilenler
-İslam Ansiklopedisi (2. baskı, W. Montgomery Watt tarafından düzenlenmiştir) el-Abwa'yı, Mekke'den Medine'ye giden yol üzerinde, el-Cuhfa'ya 23 mil uzaklıkta, Kinana'daki Beni Damra topraklarında bulunan bir yer olarak tanımlar. Bazı âlimler, ismin oradaki bir dağdan geldiğine inanmaktadır. Peygamberin annesi Amina'nın, Medine'den Mekke'ye dönüş yolculuğunda el-Abwa'da öldüğü ve oraya gömüldüğü yaygın olarak söylenir, ancak bazıları onun Mekke'ye gömüldüğünü söyler (el-Taberi). Peygamberin bizzat katıldığı Medine'den ilk sefer el-Abwa'ya ve yakındaki Waddan'a olmuştur. Mekke halkı Hicri 3 yılında (625 MS) Medine'ye yürüdüğünde, bazıları Amina'nın mezarının açılmasını önermiş, ancak çoğunluk buna karşı çıkmıştır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 188}
+İslami Ansiklopedi (ikinci baskı, W. Montgomery Watt tarafından imzalanmıştır) Al-Abwa'yı, Mekke'den Medine'ye giden yolda, Al-Juhfa'dan 23 mil uzaklıkta, Kinana'daki Banu Damrah topraklarında yer olarak tanımlar. Bazı alimler, ismin oradaki bir dağdan kaynaklandığına inanır. Peygamber'in annesi Amina'nın Medine'den Mekke'ye dönerken Al-Abwa'da öldüğü ve orada gömüldüğü, ayrıca Mekke'de (Al-Tabari) gömüldüğü yaygın olarak söylenir. Peygamber'in şahsen katıldığı Medine'den yapılan ilk sefer Al-Abwa ve yakınlardaki Wodan'a olmuştur. Mekke halkı 3 Hicri yılında (M.S. 625) Medine'ye yürüdüğünde, bazıları Amina'nın mezarının çıkarılmasını önermiş, ancak çoğu buna karşı çıkmıştır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 188}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi 'Al-Abwaa' başlığı altında listeler ve 'Yerler' altında sınıflandırır. Başlığı İngilizceye 'Al-Abwaa' olarak çevrilmiştir. {cite:terminologyenc 75885}

@@ -2,8 +2,8 @@
 id: concept/al-taun
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/al-taun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/al-taun.md}
 ---
 ## Özet
 El-Buhari, Ömer'in Levant'a gittiğini ve Surg'dayken asker komutanlarının onu karşılayıp vebanın Levant'ı vurduğunu söylediklerini anlatır. {cite:sahih-al-bukhari-bugha p. 2583}
@@ -27,3 +27,5 @@ Aişe'den rivayete göre, Peygamber'e veba hakkında sormuş, Peygamber'in de bu
 Vebadan muzdarip olup ülkesinde sabırlı kalanın, Tanrı'nın ona verdiği ceza dışında hiçbir şeyin ona zarar vermeyeceğini bilerek, bir şehit ödülünü alacağını söyler. {cite:sahih-al-bukhari-bugha p. 2585}
 Peygamber, bıçaklanan, örtülen, boğulan, yıkan ve Allah yolunda şehit beş şehit olarak kabul edilir. {cite:sahih-al-bukhari-bugha p. 305}
 
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi 'Veba' başlığı altında listeler; 'Fıkıh ve İlkeleri', ardından 'Tıp, Tedavi ve Ruqyah al-Şeria', ardından 'Tedavi Hükümleri' olarak sınıflandırır. Başlığı İngilizceye 'Plague', Urduca'ya 'Plague', Fransızca'ya 'Peste' ve Endonezce'ye 'Penyakit Taun' olarak çevrilmiştir. {cite:terminologyenc 47779}

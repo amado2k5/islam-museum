@@ -2,8 +2,8 @@
 id: concept/manih
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/manih.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/manih.md}
 ---
 ## Tanım
 Dilde 'al-munihah' 'atiyah' anlamına gelir ve 'munihah', sahibinin bir adama sütünü içip sonra geri verdiği bir koyun veya dişi devedir. Sonra kullanımı o kadar yaygınlaştı ki, herhangi bir hediyeyi ifade etmek için kullanılmaya başlandı. Terminolojide, palmiye ağaçları, dişi develer, koyunlar ve diğerlerinden elde edilen meyve ve süt gibi ürünleri tüketmek için verilir. Çıplaktır ve tamlik olabilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15105}
@@ -19,3 +19,6 @@ Cömert bir iyilik ve iyilik göstergesi verir. Erdemiyle ilgili bazı hadisler 
 
 ## garantisi
 Yararlanıcı çıplaktır, kararlarına tabidir, bu yüzden kalırsa geri verilmelidir. Borçlu oybirliğiyle zarar görürse sorumludur, ancak kısıtlamasız zarar görürse, Hanefi'lere göre ve Hanefi'lere göre garanti edilmezse sorumlu sayılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15107}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Manihah' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı Endonezce'ye 'Manīḥah' olarak çevrilmiştir. {cite:terminologyenc 7079}

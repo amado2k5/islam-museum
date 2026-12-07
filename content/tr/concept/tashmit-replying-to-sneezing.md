@@ -2,8 +2,8 @@
 id: concept/tashmit-replying-to-sneezing
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/tashmit-replying-to-sneezing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tashmit-replying-to-sneezing.md}
 ---
 ## Özet
 Ötenazi, Tanrı'yı övdükten sonra iyilik ve bereketle hapşıran kişi için yapılan duadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
@@ -37,3 +37,6 @@ Bir erkeğin genç bir kadına hakaret etmesi hoş karşılanmaz, ama onun için
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, hapşırmanın övünmesi, yakınlığa yakınlığın ve yüksek İslami edebiyatın bir işareti olarak kabul edilir; inanç sahibi bir insan ve bir Müslümanın kendi Müslüman üzerindeki haklarından biridir. {cite:islamenc 114/22449}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Gururlanıyor" başlığı altında listelenmiştir ve "Erdemler ve Görgü Kuralları, sonra Hukuk Görgü Kuralları, ardından Hapşırma ve Esneme Görgü Kuralları" olarak sınıflandırılmıştır. Başlığı İngilizceye "Hapşırma Yalvarışı", Urduca'ya "Khair o Barakat Ki Da'a Dina" ve Endonezce'ye "Mendoakan Orang yang Bersin" olarak çevrilmiştir. {cite:terminologyenc 4325}

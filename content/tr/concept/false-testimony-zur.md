@@ -2,8 +2,8 @@
 id: concept/false-testimony-zur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/false-testimony-zur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/false-testimony-zur.md}
 ---
 ## Tanım ve Karar
 Yanlış tanıklık, bir kişiye zarar vermek, para almak, yasak olanı kabul etmek veya yasak olanı yasaklamak gibi yalanlara yol açan sahte tanıklıktır. Bunun büyük günahlar arasında olduğu ve dini olarak yasak olduğu konusunda tartışma yoktur. Allah, 'Putlardan ve yalan söylemlerden kaçının' dediği gibi, putlara karşı yasakla birlikte bunu yasaklamıştır. Peygamber'in rivayetine göre, yalan tanıklığı Allah'la ortaklarla birleştirmekle eşitlemiş ve şöyle demiştir: 'Gerçekten de yalan söylem ve sahte tanıklıktır.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10225} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10226}
@@ -27,3 +27,6 @@ Hanefiler, Şafiiler, Hanbaliler ve Ebu Savr, sahte bir şahit tövbe ederse ve 
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, sahibine ve topluma büyük zarar veren büyük bir yanlış tanıklık olarak kabul edilir ve onu bir ruhu öldürmek, para almak, yasak olanı kabul etmek veya yasal olanı yasaklamak gibi yanlış sonuçlara ulaşmayı amaçlayan yanlış tanıklık olarak tanımlar. {cite:islamenc 114/22499}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Yanlış Tanıklık" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Yargı, sonra Tanıklık" olarak sınıflandırır. Başlığı İngilizceye "Yalan Tanıklık/Yanlış Tanıklık", Urduca'ya "False Testimony", Fransızcaya "Faux-témoignage (Chahâdah Az-Zûr)", Türkçeye "Yalancı Şahitlik" ve Endonezce'ye "Kesaksian Palsu" olarak çevrilmiştir. {cite:terminologyenc 36653}

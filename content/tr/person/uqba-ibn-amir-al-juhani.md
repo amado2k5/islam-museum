@@ -2,8 +2,8 @@
 id: person/uqba-ibn-amir-al-juhani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/uqba-ibn-amir-al-juhani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/uqba-ibn-amir-al-juhani.md}
 ---
 
 ## Özet
@@ -23,3 +23,6 @@ Muaviye'nin halifeliği sırasında Sahih'te öldü {cite:ibn-hajar-isaba p.1042
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta onun Juhayna'dan olduğu ve bir bilgin, etkileyici bir okuyucu, hukukçu ve önde gelen bir şair olduğu belirtilir. Mısır'ın fethine tanık oldu, Muawiya'nın halifeliğinin sonunda orada öldü ve Mokattam'a defnedildi. {cite:islamenc 108/10258}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Uqbah ibn Amir al-Juhani' olarak listelenmiş, 'Önemli Kişiler' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Uqbah ibn 'Āmir al-Juhani', Urduca'ya ise 'Uqbah ibn Amir al-Juhani' olarak çevrilmiştir. {cite:terminologyenc 41139}

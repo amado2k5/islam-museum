@@ -2,8 +2,8 @@
 id: concept/shar-man-qablana
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/shar-man-qablana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/shar-man-qablana.md}
 ---
 ## Tanım
 Şeriat, Şeriat ve dilde Şeriat, suya giden görünür yoldur. Teknik olarak, Tanrı'nın din hizmetkârlarına bunu emrettiği ve onları bu yolu takip etmelerini emrettiği şeydir. "Bizden öncekiler" Peygamberimizden önce önceki uluslara gönderilen peygamberlerdir, bu yüzden onların yasası Peygamber'in görevine getirdikleridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9989}
@@ -20,3 +20,6 @@ Hanefiler, Malikiler ve Hanbaliler, Allah'ın Kur'an'da inkâr veya onay vermede
 ## Hukuk Üzerine Etkisi
 Bazı hukukçular, bu karara dayanarak, İslam evinde sünnetsiz ve fermuar takan bir kişi varsa, bu karara dayanarak Müslüman mezarlıklarına gömülmemesi gerektiği gibi kararlarını ilk görüşe dayandırmışlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9991}
 Detaylı konu ve farklı tarafların kanıtları Usuli ekinde yer almaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9991}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Bizim Tarafımızdan Yasallaştırıldı" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Fıkıh İlkeleri, ardından Tartışmalı Kanıtlar" olarak sınıflandırır. Başlığı İngilizceye "Önceki dinlerin Yasaları", Fransızcaya ise "La Loi de ceux qui nous ont précédés" olarak çevrilmiştir. {cite:terminologyenc 75259}

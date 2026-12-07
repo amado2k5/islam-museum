@@ -2,8 +2,8 @@
 id: person/al-mahdi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/al-mahdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/al-mahdi.md}
 ---
 ## Özet
 Abbasi hanedanının üçüncü halifesi ve oğlu Muhammed bin Abdullah el-Mansur el-Mehdi [[person/al-mansur|Al, Mansur]]. {cite:futuh-buldan-maarif-1407} {cite:tarikh-khulafa-minhaj-1434 p. 440-442}
@@ -67,3 +67,7 @@ Dar al-Minhaj baskısında, s. 447'de, Al-Suyuti, Al-Mahdi'nin Basra camii'nde b
 
 ## Kaydedilen işler ve yeniden atamadığımız isimler
 Önceki Halife bin Khayyat listesi, yazışmalarda Omar bin Bazi'yi ezberlemiş, yüzük, masraflar ve kasalarda ise diğer isimleri ezberlemiştir; bu işlevler arasındaki fark kanıtın bir parçasıdır. {cite:tarikh-khalifa-umari-1985 p.442–443}. Yazışma pozisyonunu, baskısını kanıtlamadığımız dijital bir ipliğe dayalı sansür randevusu ile değiştirmiyoruz. Ve ayırt ediyoruz [[concept/diwan-zamam|Dizginler ve Yüzük, En Eski Romanda]] Abbasi Merkezi Hakkında: İsim aboneliği kurumun birliği anlamına gelmez {cite:futuh-buldan-maarif-1407} {cite:tdv-divan-duri Abbasid administration}. Doğum ve ölüm tarihleri, işçi listesi, siyasi haberler ve önceki kaynaklardan gelen ifadeler korunmuştur; ekleme belirli bir iyileşmeyi açıklar ve adamın etrafındaki tüm hayatını yeniden yazmaz.
+
+## 'Önemli Kişilerin Ölümü'nden
+## Haberleri
+Hammad Ajrad, Mehdi döneminde Bağdat'a geldi. {cite:wafayat-ihsan-abbas vol. 2 p. 211} Al-Mahdi Bashar bin Burd, Al-Batiha'da öldürüldü. {cite:wafayat-ihsan-abbas vol. 2 p. 213}

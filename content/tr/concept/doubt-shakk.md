@@ -2,8 +2,8 @@
 id: concept/doubt-shakk
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/doubt-shakk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/doubt-shakk.md}
 ---
 ## Tanım
 Dildeki şüphe, kesinliğin tam tersidir; bir konuda 'şüphe' denir; iki tarafın eşit mi yoksa birinin mi üstün olduğu konusunda tereddüt edilir. Hukuk terminolojisinde, her iki durumda birlikte kullanılır. Usul bilginlerinin terminolojisinde, iki eşit göstergenin varlığı veya yokluğu nedeniyle iki karşıt tarafın eşitliğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10156}
@@ -85,3 +85,6 @@ Hukukçular, Aişe'nin hadisine dayanarak hudud cezalarının şüpheyle önlend
 
 ## Şüpheye lisans verilmez
 Metnin ilkesi, tavizlerin şüpheye açık olmadığıdır. Al-Süyuti, Al-Subki'den dallanmıştır: ayakların yıkanması zorunluluğu, deri çorapların silinmesinin uygunluğundan şüphe edenler için zorunludur, ayaklarını yıkayıp sonra deri çoraplara sokmaktan şüphe edenler için silme yasaktır ve tüm süreci tamamlamak cildin kısaltılmasının uygunluğundan şüphe edenler içindir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10177}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Şüphe' olarak listelenmiş, 'Fıkıh ve İlkeleri, sonra Fıkıh İlkeleri, ardından Fıkıh ve İlkeler İlkeleri' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Belirsizlik', Urduca'ya 'Şüphe ve Şüphe, Tahmin Et.' olarak çevrilmiştir. Fransızca'ya 'Doute', İspanyolcaya 'Shak (duda, sospecha, inseguridad)' ve Endonezce'ye 'Bimbang' olarak çevrilmiştir. {cite:terminologyenc 957}

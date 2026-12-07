@@ -2,15 +2,18 @@
 id: concept/ithmid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ithmid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ithmid.md}
 ---
 
 ## Doğa ve Seçim
-Ithamd, ölü sürülerin özüdür ve gücü yakan kurşuna {cite:canon-ibn-sina-print-v1 p.356} benzer. Kırıntıları parlak olduğu, garip veya kirli bir şeyle karışmadığı ve çok hızlı parçalandığı sürece iyidir {cite:canon-ibn-sina-print-v1 p.356}.
+Al-Ithmad, ölü sürülerin özüdür ve gücü yanan mermilere benzer. {cite:canon-ibn-sina-print-v1 p.356}. Ve iyi, yeter ki parlak olsun, garip ya da kirli bir şeyle karışmasın, çok hızlı dönüşüyorsa {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Mizaç ve Davranışlar
-Mizaç ilk anda soğuk, ikincisinde kurudur ve Suriye kırmızı dim'den daha şiddetli kurur {cite:canon-ibn-sina-print-v1 p.356}. Acı vermeden kasılır ve kurur, kanamayı durdurur {cite:canon-ibn-sina-print-v1 p.356}.
+Doğası ilkinde soğuk, ikincisinde kurudur ve Suriye kırmızı kuruşundan daha şiddetli kurur {cite:canon-ibn-sina-print-v1 p.356}. Sıkılaşır ve kuruyur, acı vermeden kanamayı durdurur {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Üyelerin Faydaları
-Yaralarda ve ülserlerde: fazla eti çıkarıp haşlayarak yaraları iyileştirir. Yanık bölgesine yumuşak yağ ile uygulanarak ülserleşmez. Ağrı varsa, balmumu ve asfidaj {cite:canon-ibn-sina-print-v1 p.356} ile karıştırılırsa kaynatılır. Baş organlarda, beynin tıkanmasından kaynaklanan burun kanamalarını önler, göz organlarında ise sağlığını korur ve yaraların kirini giderir {cite:canon-ibn-sina-print-v1 p.356}. Çıkarılabilir organlarda, tolere edilirse, rahim kanamasını önlemeye yardımcı olur {cite:canon-ibn-sina-print-v1 p.356}. Ve yerine yanmış 'anak' {cite:canon-ibn-sina-print-v1 p.356} uygular.
+Yaralar ve ülserler için: fazla eti alıp haşlayarak yaraları iyileştirir. Yanık bölgesine yumuşak yağla uygulanır, böylece ülserleşme olmaz. Ülserliyse, balmumu ve svet ile karıştırılırsa kaynatılır {cite:canon-ibn-sina-print-v1 p.356}. Baş organlarında, beyin tıkanıklığı nedeniyle oluşan burun kanamaları önlenirken, göz organlarında sağlığı korunur ve yaralarındaki kirleri giderir {cite:canon-ibn-sina-print-v1 p.356}. Akıntı organlarında, tolere edilirse, rahim kanaması için faydalıdır {cite:canon-ibn-sina-print-v1 p.356}. Ve takımı şimdi yanmış durumda {cite:canon-ibn-sina-print-v1 p.356}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ithamad" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Aile Hukuku, ardından Giysi ve Süsleme" olarak sınıflandırır. Başlığı İngilizceye "Antimony", Urduca'ya "Ithamad, a stone of Surma", Fransızcaya "Antimoine", İspanyolcaya "Antimonio" ve Endonezce'ye "Batu celak" olarak çevrilmiştir. {cite:terminologyenc 5681}

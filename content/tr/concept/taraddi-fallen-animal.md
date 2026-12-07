@@ -2,8 +2,8 @@
 id: concept/taraddi-fallen-animal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/taraddi-fallen-animal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/taraddi-fallen-animal.md}
 ---
 ## Özet
 Tardiyye, yükseklikten alçaklara düşmektir ve 'al-Tardiyye' bir kuyuya ya da dağdan düşen bir hayvandır. Kur'an, doğru gerekçelendirilmedikçe bozulmayı yasaklar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4958} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4959}
@@ -20,3 +20,6 @@ Ve kuyuda kaybolan ve isteyerek temizlenemeyen şey, akrep tarafından vücudunu
 ## Suda veya yüksekten balık tutmak
 Hanafi şöyle derdi: Eğer av atar ve kutsal bir suya düşerse, onu suyla öldürmek mümkündür. Ama su bir yüzeye ya da dağa düşer ve yere düşerse, yasaktır, çünkü ondan kaçınmak mümkündür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4960}
 Hanbalılar şöyle derler: Bir hayvan suya düşerse ve bu suya düşer ve bu suya düşerse ve bu da onu öldürürse, yenmez. Ama suya onu öldürmeyen şekilde düşerse ya da öldürmeyen şekilde suya düşerse, bunun izinliliği konusunda tartışma yoktur. Eğer bir kuş fırlatır ve yere düşer ve ölürse, bu izinlidir çünkü ondan kaçınmak imkansızdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4960}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Yuvarlanıyor" olarak listeler ve "Diğer" altında sınıflandırır. Başlığı İngilizceye "Yuvarlanıyor/ Düşüyor" olarak çevrilmiş, Urduca'ya ise "yuvarlanıyor, yuvarlanıyor, yukarıdan ve mercanlara düşüyor." Fransızca'da "Dégradation", İspanyolca'da "Caída desde un lugar elevado" ve Endonezce'de "Jatuh" olarak çevriliyor. {cite:terminologyenc 653}

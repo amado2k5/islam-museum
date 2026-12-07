@@ -2,8 +2,8 @@
 id: place/al-jurf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/al-jurf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-jurf.md}
 ---
 
 ## Genel Bakış
@@ -30,3 +30,6 @@ Müze kartındaki aynı uçurum, şehirden yaklaşık üç mil uzaklıkta; müze
 
 ## İslami İçerik Ansiklopedisi'nde
 Al-Jurf kartı, Medine'nin kuzeybatısında, meyve bahçeleri ve kuyuları bulunan bir yer olarak tanımlanır; bunların en ünlüsü Ruma kuyusudur. Usama bin Zaid'in Peygamber onu Levant'a gönderdiğinde ordusuyla orada kamp kurduğu ve bugün buranın Tabük yolunda, Peygamber Camii'ne yaklaşık 7 km uzaklıktaki bir mahalle olduğu belirtilir. Yemen'de de bu isim birkaç köyü olan bir yere verilmiştir {cite:islamenc 103/5339}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Al-Juruf" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Al-Juruf" olarak çevrilmiştir. {cite:terminologyenc 75898}

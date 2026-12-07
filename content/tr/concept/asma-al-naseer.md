@@ -2,14 +2,17 @@
 id: concept/asma-al-naseer
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/concept/asma-al-naseer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-naseer.md}
 ---
 
 ## Özet
-El-Nasır: Yüce Allah'ın isimlerinden biri olup, İslam İçerik Ansiklopedisi'nde "inançlı kullarına yardım eden ve destekleyen" olarak tanımlanmıştır {cite:islamenc 104/1610}.
+El-Nusayr: Allah'ın isimleri arasında yer alan bir isim, İslami İçerik Ansiklopedisi kartı tarafından iman eden hizmetkarlarına destek olan ve onlara destek olan Kişi olarak tanınan {cite:islamenc 104/1610}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta “El-Nasır” ismi, inanan kullarına yardım eden ve destekleyen kişi olarak tanımlanmakta, anlamı hakkında İbn Taymiyyah ve El-Halimi'den alıntılar yapılmakta ve bunun Yüce Allah'ın kesin isimlerinden biri olduğu ve güzel isimler hakkında yazanların çoğunun bundan bahsettiği belirtilmektedir {cite:islamenc 104/1610}.
+Kartta "El-Nasir" adı iman eden hizmetkarlarını destekleyen ve destekleyen kişi olarak tanımlanır. Anlamıyla ilgili olarak İbn Teymiyye ve El-Halimi'den alıntı yaparak, bunun Allah'ın yerleşik isimlerinden biri olduğunu belirtir, ancak En Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1610}.
 
-Ve Kur'an'da bu ismin geçtiği yerlerden bazılarını zikredin: [[passage/quran-4-45|4:45]], [[passage/quran-25-31|25:31]] {cite:islamenc 104/1610}.
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-4-45|4:45]]، [[passage/quran-25-31|25:31]] {cite:islamenc 104/1610}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Nasir" başlığı altında listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "An-Nasīr (Yardımcı)", Urduca'ya "Maddgar", Türkçeye "En-Nasîr" ve Endonezce'ye "An-Naṣīr (Maha Penolong)" olarak çevrilmiştir. {cite:terminologyenc 176920}

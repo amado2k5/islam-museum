@@ -2,8 +2,8 @@
 id: concept/takhyir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/takhyir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/takhyir.md}
 ---
 ## Özet
 Seçim, İslam hukukuna göre belirli nitelikleri seçmekle yükümlü kişiyi seçme yetkisinin devredilmesidir. Birçok ibadet yeri, işlem ve suç üzerinde kararları vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4838} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4839}
@@ -59,3 +59,6 @@ Hukukçular, yemin için kefaret seçiminde dört özellik arasında anlaştıla
 Hukukçular, kanın varisinin mağdura karşı işlenen bir suç durumunda ya katilden intikam alması, kan parasını ya da bir kısmını affetmesi, para yüzünden barışması ya da tamamen affetme seçeneği olduğunu oybirliğiyle kabul ederler. Bu kanıtlar, Bakaraya (178) ve Mediye'nin (45) suresindeki ayetlerde ve Ebu Hureyre'nin "Kim öldürülürse, yargıda her ikisinin en iyisidir" hadislerinde bulunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4850} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4851}
 Kan parasının seçiminin failin rızasına bağlı olup olmadığı konusunda farklı görüşler yaşadılar: Hanafi ve Malikiler ancak onun rızası ile izin verir, daha açık görüşe göre Şafi'ler ve güvenilir görüşe göre Hanbaliler, intikam affı karşılığında kan parası talep ederler, ancak onun rızasına dayanmazlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4851} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4852}
 Bu, intikam ve kan parası bağlamında detaylandırılmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4852}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Seçim" başlığı altında sunar ve "Fıkıh ve İlkeleri, sonra Fıkıh İlkeleri, ardından Hesap Verebilirlik ve Koşulları" olarak sınıflandırır. Başlığı İngilizceye "Seçim Özgürlüğü" olarak, Urduca'ya "Choice: We Chose to Choose" olarak çevrilmiştir. Fransızca'da "Choix", İspanyolca'ya "Tajir [La libre elección] 2" ve Endonezce'de "Memberikan pilihan" olarak çevrilmiştir. {cite:terminologyenc 7413}

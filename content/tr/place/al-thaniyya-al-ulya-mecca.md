@@ -2,12 +2,15 @@
 id: place/al-thaniyya-al-ulya-mecca
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/al-thaniyya-al-ulya-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-thaniyya-al-ulya-mecca.md}
 ---
 
 ## Özet
-Üst katlama kartı, Mekke'nin Al-Hajoun ile Büyük Cami arasındaki üst bölümü olarak tanımlanır {cite:islamenc 103/5338}.
+Üst Thiniyah kartı, hac ile Büyük Cami arasındaki Mekke'nin üst bölümü olarak tanımlanır. {cite:islamenc 103/5338}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, üst bölümün Mekke'nin üst kısmı, Haçun ile Mescid-i Haram arasında kalan bölge olarak tanımlandığı belirtiliyor. Burası, Mekke halkının mezarlığının bulunduğu Mekke'nin Bataa bölgesinde ünlü bir yerdir. Ayrıca Bataa ve Abtah olarak da adlandırılır. Peygamberin buradan Mekke'ye girdiği ve Mescid-i Haram'ın kuzeyinde, Ma'la mahallesinde bulunduğu belirtiliyor {cite:islamenc 103/5338}.
+Üst Thiniya kartı, El-Hacun ile Kutsal Camii arasındaki Mekke'nin üst kısmı olarak tanımlanır. Burası, Mekke halkının mezarlığının bulunduğu ünlü bir mekke'dir; burada Al-Batha ve Al-Abtah olarak da adlandırılır. Peygamber'in Mekke'ye bu yoldan girdiği ve Mekke'nin Mücealla mahallesinde Kutsal Camii'nin kuzeyinde yer aldığı belirtilir. {cite:islamenc 103/5338}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde 'Yukarı Thaniyah' olarak listelenmiş ve 'Yerler' altında sınıflandırılmıştır. Başlığı İngilizceye 'Ath-Thaniyyah Al-'Ulya' olarak çevrilmiştir. {cite:terminologyenc 75896}

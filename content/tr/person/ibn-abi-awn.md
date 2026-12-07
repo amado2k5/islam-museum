@@ -2,8 +2,8 @@
 id: person/ibn-abi-awn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/ibn-abi-awn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/ibn-abi-awn.md}
 ---
 
 ## Genel Bakış
@@ -11,3 +11,10 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## Bu sayfanın taşımadığı şeyler
 Buradaki verilerde doğum tarihi veya bu rapordan önceki hayatı hakkında hiçbir şey belirtilmemektedir. Ek kaynak gereklidir.
+
+## 'Önemli Kişilerin Ölümü'nden
+## Eserleri
+İbn Ebi Avn, benzetmeler ve susturulmuş cevaplar dahil olmak üzere önemli yazarlardan biri ve mükemmel eserlerin yazarıydı. {cite:wafayat-ihsan-abbas vol. 2 p. 156}
+
+## Ölümü
+İbn Abi Awn, kırbaçlarla şiddetli şekilde dövüldükten sonra boynuna vuruldu, ardından çarmıha gerildi ve ateşle yakıldı. {cite:wafayat-ihsan-abbas vol. 2 p. 156}

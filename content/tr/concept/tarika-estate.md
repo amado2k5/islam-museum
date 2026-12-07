@@ -2,8 +2,8 @@
 id: concept/tarika-estate
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tarika-estate.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tarika-estate.md}
 ---
 ## Özet
 Mülk, ölen kişinin bıraktığı para ve haklardır; bunlar ölen kişinin ölümünden sonra varislere devredilir. İlgili haklara öncelik verilir: önce hazırlık, sonra borçlar, ardından vasiyetname ve kalanların paylaşımı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4977} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4988}
@@ -44,3 +44,6 @@ Eğer varisler veya bazıları reşit değilse, elden çıkarma vasiyetçi veya 
 
 ## varissiz miras
 Hukukçular, varis olup olmadığı konusunda farklı görüşlere sahiptir: bazıları iade yoluyla mülkün varis olduğu sürece kamu hazinesine geçmediğini söyler; geri vermeyenler ise geri ödeme yoluyla kamu hazinesinin kalan kısmı miras aldığını söyler. Hanafi ve Hanbali'ye göre, miras bir miras biçimi olarak kamu hazinesine geçerken, Maliki ve Şafi'lere göre miras olarak geçer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4997}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Miras" başlığı altında listeler ve "Hukuk ve İlkeleri, sonra Miras Yasaları, ardından Miras Koşulları" altında sınıflandırır. Başlığı İngilizceye "Mülk/Miras", Urduca'ya "Turka", Fransızcaya "Legs (Tarikah)", Türkçeye "Tereke" ve Endonezce'ye "Harta Peninggalan" olarak çevrilmiştir. {cite:terminologyenc 3638}

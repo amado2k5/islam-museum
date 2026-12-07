@@ -2,8 +2,8 @@
 id: concept/asma-al-akhir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-akhir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-akhir.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dok
 Kart, "öteki" adını hiçbir şeyin olmadığı isim olarak tanımlar ve anlamıyla ilgili olarak İbn Teymiyye ve Sa'di'den alıntı yapar; bunun Allah'ın yerleşik isimleri arasında olduğunu belirtir, ancak En Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1582}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-57-3|57:3]] {cite:islamenc 104/1582}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Al-Akhir" başlığı altında listeler ve "Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "Al-Akhir (Son)", Urduca'ya "Akhar", Türkçeye "El-Âhir" ve Endonezce'ye "Al-Ākhir (Mahaakhir)" olarak çevrilmiştir. {cite:terminologyenc 176563}

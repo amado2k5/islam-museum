@@ -2,8 +2,8 @@
 id: concept/hiba-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/hiba-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/hiba-fiqh.md}
 ---
 ## Özet
 Dilbilimde, bir hediye, başkalarına karşılıksız bir şey vermektir ve terminolojide, mülkiyetin doğrudan mülkiyeti ve karşılıksız olarak elde edilmesidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16772}
@@ -31,3 +31,6 @@ Hukukçular, tazminat koşulu hediyenin geçerliliği ve başlangıçta satış 
 Okulda Maliki ve Hanbalilerden bahsetmek ancak baba ile ilgili olarak kendi çocuğuna verilenlerle ilgili olarak atıfta bulunulabilir ve Hanefi otoritesi hoşnutsuzluklarına rağmen buna izin verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16800} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16801}
 Hanefi okulunda, iptal etme yasakları vardır; bunlar arasında yetenekli kişinin ölümü, mülkiyetten ayrılması, sürekli ekleme, tazminat varlığı, aile bağlarının yasaklanması veya evlilik ilişkileri yer alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16802} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16803}
 Hanefi okuluna göre iptal, eğer karar veya karşılıklı rızayla gerçekleşirse Zaffar tarafından değilse iptal edilir ve eşya bağışçının mülküne geri verilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16807} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16807}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Hiba" olarak listelenmiştir ve "Fıkıh ve İlkeleri, ardından İşlemler Fıkıhi, ardından Hiba ve Atiya" olarak sınıflandırılmıştır. Başlığı İngilizceye "Hediye/Vermek", Urduca'ya "Hibah" ve Endonezce'ye "Hibah" olarak çevrilmiştir. {cite:terminologyenc 7118}

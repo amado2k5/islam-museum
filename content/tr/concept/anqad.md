@@ -2,8 +2,8 @@
 id: concept/anqad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/anqad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/anqad.md}
 ---
 ## Tanım
 Al-Anqad, binadan yıkılmış anlamı olan 'naqd'ın çoğuludur. 'n' harfi ve damma harfi olan 'naqda' çöken yapının adıdır, 'naqd' ise fetha ile yıkım anlamına gelir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
@@ -19,3 +19,6 @@ Vakıf yapısından yıkılan yer, inşaatında kalıntılarından faydalanır; 
 
 ## Benliğin Mülkiyetinde İnşa
 Bir kişinin başkalarına zarar verdiğinde mal varlığında değer verdiği değer iptal edilmelidir; örneğin hadiste "Ne zarar ne de karşılıklı zarar vardır" ve düşüşünden doğan her şey sahibine garanti edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Harabeler' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Enkaz/Harabeler', Urduca'ya 'Kırık Bir Binanın Harabeleri' ve Endonezce'ye 'Puing bangunan' olarak çevrilmiştir. {cite:terminologyenc 3613}

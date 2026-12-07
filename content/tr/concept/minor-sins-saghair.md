@@ -2,8 +2,8 @@
 id: concept/minor-sins-saghair
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/minor-sins-saghair.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/minor-sins-saghair.md}
 ---
 ## Tanım ve ilgili terimler
 Bilginlerin tanımlarında küçük günahlar: lanet, öfke, ateş veya bu dünyanın ve ahiretin sınırlarının altında bir şeyle mühürlenmemiş, bu dünyada sınırı olmayan ve ahirette uyarı olmayan ya da yasak nedeniyle hoşlanmadığım günahlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10379}
@@ -20,13 +20,16 @@ Bazı alimler, yasak bakış, öpüşme, göz kırpma, bir mahram olmayana dokun
 Küçük çocuklar, onlara ısrar ederek ve ısrar ederek, ya da suçluluğu küçümseyerek, küçük olanı sevinerek ve bununla övünerek, ustalaşmayı bir nimet olarak görüp mutsuzluğun sebebi olduğunu ihmal ederek büyüyebilir ve büyük olabilirler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
 
 ## Şeyh Ömer Abdulkafi'nin Küçük ve Büyük Günahlar Hakkındaki Görüşü (Fawa'id Kitabı'nın Açıklaması, Cilt 1)
-Şeyh Al-Masi, günahları iki kategoriye ayırır: büyük ve küçük günahlar; gözlerin büyük günahlarını, kalbin büyük günahlarını, özel bölgelerin büyük günahlarını ve karın büyük günahlarını (kendi görüşü) belirtir {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
-Şeyh, bir kişinin günahın küçüklüğüne değil, (kendi fikrine) itaatsizlik edenlerin büyüklüğüne baktığını söyler {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
-Şeyh, küçük şeylerin ısrar edilirse küçük kalmadığını ve büyük şeylerin onlardan af dileyerek (kendi görüşünden) affı engellemediğini söyler ⁦(needs_source: الصياغة في النص مضطربة وتحتاج إلى مراجعة مع التسجيل)⁩ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
+Şeyh Al-Masi günahları iki kategoriye ayırır: büyük ve küçük günahlar, gözlerin büyük günahları, kalbin büyük günahları, özel bölgelerin büyük günahları ve karın büyük günahları (kendi görüşü) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
+Şeyh, bir kişinin günahın küçüklüğüne değil, itaatsizlik edenlerin büyüklüğüne (kendi görüşüne) baktığını söyler. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
+Şeyh, küçük şeylerin ısrar edilirse küçük kalmadığını, büyük şeylerin ise onlardan af ararken affetmeyi engellemediğini söyler (kendi görüşünde) ⁦(needs_source: الصياغة في النص مضطربة وتحتاج إلى مراجعة مع التسجيل)⁩ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
 
-Şeyh, küçük bir günahın ısrarla devam ederse büyük olduğunu söyler {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. Âlimlerin günahları küçük ve büyük olarak ayırdığını ve günahın büyük günahtan daha düşük olduğunu {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00} belirtir. Bir söz alıntılar: Kalıcılıkla küçük günah yoktur {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
+Şeyh, küçük bir günahın ısrarla büyük olduğunu söyler {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. Bilginlerin günahları küçük ve büyük olarak ayırdığını ve günahın büyük günahtan daha düşük olduğunu söyler {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00}. Bir sözü alıntılıyor: ısrarla ilgili küçük bir mesele {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
 
 ## Al-Manjiyat programından (Omar Abdelkafi)
-Ömer Abdül-Kafi, küçük şeylerin hizmetçi ısrar ederse küçük kalmadığını söyler {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00}. Küçük şeyleri El-Gazali'nin bir alegorisine benzetir: Taşların üzerine düşen su damlaları hiçbirini etkilemez, ancak ardışık olarak etkiler. Günahlar biriktiğinde, kalbi Rab'den engeller. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}
+Omar Abdul Kafi, köle ısrar ederse küçük bir şeyin küçük kalmayacağını söyler, {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00} Küçük su damlalarını taşa benzetiyor, yani hiçbiri etkili olmaz, ama etkileri vardır ve biriktiklerinde günahlar kalbi Rabbinden engeller. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Küçük Şeyler" başlığı altında listelenir ve "İnanç, sonra İsimler ve Hükümler, sonra İnancın Artışı veya Azalması" olarak sınıflandırılır. Başlığı İngilizceye "Küçük Günahlar", Urduca'ya "Küçük Günah" ve Endonezce'ye "Dosa-dosa Kecil" olarak çevrilmiştir. {cite:terminologyenc 14967}

@@ -2,9 +2,9 @@
 id: concept/khiyana
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/khiyana.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/khiyana.md}
 ---
 
 ## Özet
@@ -65,3 +65,6 @@ Hain, kafirleri gözetlediği ve onları Müslümanların özel bölgelerine yaz
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, büyük günahlar arasında ihanet olarak kabul edilir ve münafıkların en belirgin özelliklerinden biri olarak kabul edilir; Ebu Huraira'nın iki yüzlü işaretlerle ilgili hadislerine atıfta bulunur. {cite:islamenc 114/22508}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "İhanet" başlığı altında listeler ve "Erdemler ve Davranışlar" olarak sınıflandırır. Başlığı İngilizceye "Betrayal", Urduca'ya "betrayal", Fransızcaya "La trahison" ve Endonezce'ye "Khianat" olarak çevrilmiştir. {cite:terminologyenc 10776}

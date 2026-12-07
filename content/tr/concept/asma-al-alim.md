@@ -2,8 +2,8 @@
 id: concept/asma-al-alim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-alim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-alim.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dok
 Kartta "Alim" adı her şeyi kapsayan bilgiye sahip kişi olarak tanımlanır ve En Güzel İsimler hakkında yazanların çoğu onu anmış olsa da, El-Kayyim ve El-Seydi'nin oğlu İbn Teymiyye'nin Allah'ın yerleşik isimleri arasında olduğunu belirtir {cite:islamenc 104/1561}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-32|2:32]] {cite:islamenc 104/1561}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Alim" başlığı altında listeler ve "Güzel İsimler" altında sınıflandırır. Başlığı İngilizceye "Al-'Alīm (Her Şeyi Bilen)", Urduca'ya "Janenwala", Türkçeye "El-Alîm" ve Endonezce'ye "Al-'Alīm (Maha Mengetahui)" olarak çevrilmiştir. {cite:terminologyenc 176636}

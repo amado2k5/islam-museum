@@ -2,21 +2,24 @@
 id: person/al-fadl-ibn-al-abbas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-fadl-ibn-al-abbas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/al-fadl-ibn-al-abbas.md}
 ---
 
 ## Özet
-ابن عم النبي الذي أردفه من عرفة إلى المزدلفة في حجة الوداع، وأعانه على المشي في مرضه الأخير، وقلّب جسده عند الغسل {cite:mubarakpuri-raheeq ص461-471}.
+Peygamber'in kuzeni, Veda Hac sırasında Arafah'tan Muzdalifah'a kadar ona eşlik eden, son hastalığında yürümesine yardım eden ve ritüel banyo sırasında bedenini döndüren {cite:mubarakpuri-raheeq ص461-471}.
 
-## خبره
-أردف النبي الفضل بن العباس خلفه من المزدلفة إلى منى بعد مبيته ليلة النحر {cite:mubarakpuri-raheeq ص461؛ sahih-muslim}. وفي مرض النبي الأخير مشى بين الفضل وعلي بن أبي طالب يعينانه إلى بيت عائشة {cite:mubarakpuri-raheeq ص465}. وقال رجل في خطبة المنبر الأخيرة: إن لي عندك ثلاثة دراهم، فقال النبي: أعطه يا فضل {cite:mubarakpuri-raheeq ص466}. وكان الفضل مع العباس وقثم يقلّبون جسد النبي عند غسله وأسامة وشقران يصبان الماء وعلي يغسله {cite:mubarakpuri-raheeq ص471}.
+## Deneyim
+Peygamber el-Fadl bin Abbas, kurban gecesinde geceyi geçirdikten sonra onu Muzdalifah'tan Mina'ya takip etti {cite:mubarakpuri-raheeq ص461؛ sahih-muslim}. Peygamber'in son hastalığı sırasında, El-Fadl ile Ali ibn Ebi Talib arasında yürüdü; Ali ibn Ebi Talib ona Aişe'nin evine kadar yardım etti. {cite:mubarakpuri-raheeq ص465}. Son vaazında bir adam şöyle dedi: Yanında üç dirhem var. Peygamber dedi ki: Ver, ey erdemli {cite:mubarakpuri-raheeq ص466}. El-Fadl, Peygamber'in bedenini yıkarken Abbas ve Kutham ile birlikteydi, Usama ve Shaqran su doldurdu ve Ali onu yıkadı. {cite:mubarakpuri-raheeq ص471}.
 
 ## Ölümü
-اختلفت الروايات في وفاته: ذكر ابن سعد أنه مات بناحية الأردن في طاعون عمواس سنة 18هـ في خلافة عمر {cite:tabaqat-ibn-sad}، وتبعه الواقدي والزبير وابن أبي حاتم، ونقل ابن السكن أنه قُتل يوم أجنادين في خلافة أبي بكر، وفي أسد الغابة قولان آخران: مرج الصفر أو أجنادين سنة 13هـ، أو اليرموك سنة 15هـ {cite:usd-ghaba}. ونقل ابن حجر عن الاستيعاب أنه قُتل يوم اليمامة سنة 15هـ، وتعقبه ابن فتحون بأن اليمامة كانت سنة 11 أو 12هـ، ثم قال ابن حجر إن قول الواقدي ⁦(عمواس)⁩ هو المعتمد {cite:ibn-hajar-isaba}. ويثبت المتحف التاريخ 18هـ على أنه موضع خلاف.
+Ölümüyle ilgili farklı anlatımlar vardır: İbn Sa'd, onun Ömer halifeliği sırasında 18 Hicri yılında, Amwas Vebası sırasında Ürdün bölgesinde öldüğünü belirtmiştir {cite:tabaqat-ibn-sad}, ardından el-Vakidi, el-Zubeyr ve İbn Ebi Hatim gelmiştir. İbn el-Sakan, Ebu Bekir halifeliği sırasında Ecnadeyn gününde öldürüldüğünü bildirmiştir. Esed el-Gabah'ta iki farklı görüş vardır: 13 Hicri'de Merce'l-Sefer veya Ecnadayn, 15 Hicri'nde el-Yermuk. {cite:usd-ghaba}. İbn Hajar, El-İsti'ab'dan 15 Hicri yılının Yamamah gününde öldürüldüğünü iletmiştir, ardından İbn Fethun da El-Yamema'nın 11 veya 12 Hicri yılında olduğunu bildirmiştir. İbn Hacer, Amva'nın (Amva) sözünü güvenilir kaynak olarak tanımlamıştır {cite:ibn-hajar-isaba}. Müze, 18 Hicri tarihini tartışma konusu olarak kaydetmektedir.
 
 ## Genç ziyaretçiler için
-ابن عم النبي الذي ركب خلفه على الناقة في الحج، وساعده في مرضه، وكان مع أهله عند غسله قبل دفنه.
+Hac sırasında kadın deveyle arkasında seyahat eden, hastalığına yardım eden ve gömü öncesi yıkanırken ailesiyle birlikte olan kuzeni.
 
 ## İslami İçerik Ansiklopedisi'nde
-تذكر البطاقة أن كنيته أبو محمد وأبو عبد الله وأنه ابن عم رسول الله وأكبر ولد العباس وبه كان العباس يكنّى، وأنه شهد فتح مكة سنة 8 وغزا حنينًا وكان ممن ثبت مع النبي من أهل بيته وأصحابه فيها {cite:islamenc 108/10234}.
+Kartta, kunyalarının Ebu Muhammed ve Ebu Abdullah olduğu, Abbas'ın en büyük oğlu olan Elçi'nin kuzeni olduğu ve Abbas'ın kunyasıyla tanındığı belirtilir. Ayrıca 8 Hicri yılında Mekke'nin fethine ve Hunayn'ın fethine tanıklık etmiş, Peygamber'in ailesi ve sahabeleri arasında ona sıkı sıkıya bağlı olanlardan biri olmuştur. {cite:islamenc 108/10234}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Al-Fadl ibn al-Abbas' olarak listelenmiş, 'Önemli Kişiler' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Al-Fadl ibn al-'Abbās', Urduca'ya ise 'Fadl ibn Abbas' olarak çevrilmiştir. {cite:terminologyenc 40841}

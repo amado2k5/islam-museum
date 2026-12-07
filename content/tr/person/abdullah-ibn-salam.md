@@ -2,8 +2,8 @@
 id: person/abdullah-ibn-salam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/abdullah-ibn-salam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/abdullah-ibn-salam.md}
 ---
 
 ## Genel Bakış
@@ -14,7 +14,10 @@ Miras ona İslam'dan önce bir isim verir: El-Hüseyin bin Salam, ve Peygamber'i
 
 Sahabelerden biri olarak kabul edilir ve hadis mirasında cennetin müjdesini almıştır. Yaklaşık 663 yılında Medine'de öldü {cite:ibn-sad-tabaqat-bewley}.
 
-## Genç ziyaretçiler için
+## Daha ayrıntılı
+Kendi rivayetinde (El-Buhari 3329): Peygamber Medine'ye geldiği gün toplanma bölündü: "Yüzüne döndüğümde, yüzünün yalancı olmadığını fark ettim." İlk duyduğu şey şuydu: "Barış yay, yiyecek ver, insanlar uyurken gece namaz kıl, böylece cennete huzur içinde girersin." Sonra âlim, sadece bir peygamberin bildiği üç soruyla onu sınadı — Saatin ilk işareti, cennet halkı için ilk yiyecek ve çocuk annesini doğurmadı — ve cevaplar vahiy cevapları olarak geldi, Hüseyin bin Selam Abdullah ibn Salam oldu.
+
+
 Bir Yahudi alim, Peygamber'i en zorlu sorularıyla sınadı — ve ikna oldu.
 
 

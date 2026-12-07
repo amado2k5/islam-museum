@@ -2,8 +2,8 @@
 id: concept/month-shahr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/month-shahr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/month-shahr.md}
 ---
 ## Tanım
 Dildeki ay, berraklık anlamına gelen bilinen formdan gelir ve ay berraklığı nedeniyle onun adını almıştır, sonra günler onun adını almıştır. Ayın başı ilk günden on altıncıya kadardır, sonu ondan sonra gelir ve ayın başı onun gününün ilk gecesidir. Ayın başlangıcı üç gündür ve hilal ilk gündür; gizliyse ikinci gündür. Ay, son gününün deridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10232}
@@ -20,3 +20,6 @@ Kiralayan kiranın her ay yirmi ay dirhem olduğunu söylerse, sözleşme tartı
 
 ## Kiralamada ay ne anlama gelir
 Kira sözleşmesi ilk aya uygulanıyorsa, o ay ve sonraki ay aylarla sayılır konusunda bir anlaşmazlık yoktur. Eğer ilk aya uygulanmıyorsa, kırık ay son ayın numarasına, ikinci ayın hilaliyle sayılır. Bu, Şafiilerin, iki sahabenin ve onların okullarındaki Hanbalilerin görüşüdür. Bir rivayette Ebu Hanifa, El-Şafii, başka bir rivayette Ahmed her şeyi sayıya göre tamamladığını, böylece birincinin ikinci ayın günleri, sonra üçüncü günler ve böyle devam ettiğini söylediler. Görünüşe göre anlaşmazlık, ölüm ayları, oruç, kefaret ayları, seçim süresi, bedelin ertelenmesi ve barış süreci için düşünülen her şeye uygulanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10235} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10236}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ay" başlığı altında listeler ve "Diğer" olarak sınıflandırır. Başlığı Urduca'ya "Mahina", Endonezce'ye ise "Bulan" olarak çevrilmiştir. {cite:terminologyenc 962}

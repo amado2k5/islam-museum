@@ -2,8 +2,8 @@
 id: concept/makruh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/makruh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/makruh.md}
 ---
 ## Özet
 Dil olarak, sevilen kişiye karşı sevilmez, doğa ve Şeriat tarafından reddedilen şeyler ve usul bilginlerine göre, eylemi için suçlanmadan terk edilmesi istenen şey vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14933} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14934}
@@ -22,3 +22,6 @@ Usul bilginleri, sevilmeyenlerle ilgili karar, terk edilmesinin zorunlu olup olm
 
 ## Oxford İslam Sözlüğü'nde
 Oxford Muk'rud İslam Sözlüğü, İslam'ın sevilmeyen, tiksindiği, tiksindirildiği ve iğrenç olduğunu açıklar. Bu terim genellikle İslam hukukunda beş hukuki değerden birini ifade ederken, diğer dördü yasak (yasak), yasal (izin verilen), tavsiye edilen veya tavsiye edilen (tercih edilen) ve zorunlu veya gerekli (zorunlu) olarak tanımlanır. Sevilmeyen eylemlerin dini olarak yasak değil, teşvik edilmediğini açıklar. Müslümanlara, bu eylemlerden kaçınmaları tavsiye edilir çünkü bu değerleri sürekli uygulamak günaha yol açar. {cite:oxford-dictionary-of-islam e1400}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Makruh" olarak listeler ve "Fıkıh ve İlkeleri, sonra Usul al-Fiqh, ardından Hukuki Kararlar" olarak sınıflandırır. Başlığı İngilizceye "Dislikeed", Urduca'ya "dislikeed" ve Endonezce'ye "Makruh" olarak çevrilmiştir. {cite:terminologyenc 7351}

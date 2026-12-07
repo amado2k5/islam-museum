@@ -2,14 +2,17 @@
 id: concept/asma-al-shakir
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/concept/asma-al-shakir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-shakir.md}
 ---
 
 ## Özet
-El-Şakir: Yüce Allah'ın isimlerinden biri olup, İslam Ansiklopedisi'nde "Kendisine itaat edenleri hak ettiklerinden daha fazla öven, takdir eden ve ödüllendiren" olarak tanımlanır {cite:islamenc 104/1596}.
+El-Şaker: Allah'ın isimleri arasında yer alan bir isim, İslami İçerik Ansiklopedisi kartında itaat edenleri öven, O'nu öven ve itaat edenleri hak ettiklerinden daha fazla ödüllendiren Kişi olarak bilinir {cite:islamenc 104/1596}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta “El-Şakir” ismi, kendisine itaat edenleri hak ettiklerinden daha fazla övüp, takdir edip ödüllendiren kişi olarak tanımlanmaktadır. Anlamıyla ilgili olarak El-Halimi ve El-Saadi'den alıntılar yapılmış ve bunun Yüce Allah'ın yerleşik isimlerinden biri olduğu ve güzel isimler hakkında yazanların çoğunun bundan bahsettiği belirtilmiştir {cite:islamenc 104/1596}.
+Kart, 'Şakir' adını itaat edenleri öven, öven ve hak ettiklerinden daha fazla itaat için ödüllendiren kişi olarak tanımlar. Anlamıyla ilgili olarak Al-Halimi ve Al-Saadi'den alıntı yaparak, bunun Allah'ın yerleşik isimleri arasında olduğunu belirtir, ancak En Güzel İsimler hakkında yazanların çoğu bunu belirtmiştir {cite:islamenc 104/1596}.
 
-Ve Kur'an'da bu ismin geçtiği yerlerden birini zikredin: [[passage/quran-2-158|2:158]] {cite:islamenc 104/1596}.
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-158|2:158]] {cite:islamenc 104/1596}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Shakir" başlığı altında listeler ve "Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "Ash-Shākir (Minnettar)", Urduca'ya "Qadrdan", Türkçeye "Eş-Şâkir" ve Endonezce'ye "Asy-Syākir (Maha Mensyukuri)" olarak çevrilmiştir. {cite:terminologyenc 176759}

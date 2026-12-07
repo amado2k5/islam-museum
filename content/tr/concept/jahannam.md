@@ -2,8 +2,8 @@
 id: concept/jahannam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/jahannam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/jahannam.md}
 ---
 
 ## Özet
@@ -88,3 +88,6 @@ Buradan türetilir ki, ateş yediğini bulamazsa kendini tüketir. Şöyle der: 
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, ateşi Tanrı'nın işaretlerini reddeden, varlığını reddeden veya başkalarını O'na bağlayan kibirli kişilerin sığınağı olarak tanımlar ve kutsallıkları ihlal eden, Yaratıcı'ya itaatsizlik eden ve O'nun arzularını takip edenler için ilahi adaletin gerekliliği olduğunu belirtir. {cite:islamenc 115/35865}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami terimler ve sözlükler ansiklopedisi bu maddeyi 'Cehennem' olarak listeler ve 'İnanç, sonra Son Gün'e İnanç, sonra Öteki Öteki Dünya' olarak sınıflandırır. Başlığı İngilizceye 'Cehennem ateşi', Urduca'ya 'Cehennem', Fransızca'ya 'Géhenne', İspanyolcaya 'Yahanam [infierno]' ve Endonezce'ye 'Jahanam' olarak çevrilmiştir. {cite:terminologyenc 10673}

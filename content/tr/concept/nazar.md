@@ -2,8 +2,8 @@
 id: concept/nazar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nazar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/nazar.md}
 ---
 ## Özet
 Dile bakmak, gözün hissi ya da onunla bir şeyi düşünmek, ezberleme, özen ve düşünme anlamına gelir; görme bundan daha spesifiktir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15763}
@@ -42,3 +42,5 @@ Vaaz: Nişanlıya bakmak tavsiye edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.
 Tedavi: Acil ihtiyaç, sınırlı ilgi ve hastanın yalnız olmama gibi koşullarda izin verilir ve hasta bunu yapamaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15789} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15790} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791}
 Yargı, tanıklık, işlem ve eğitim: Zorunluluklara göre incelenmesi caizdir. Şafiiler tanıklık konusunda ayrıntılı görüşlere sahiptirken, Haneliler şahitin yüzüne bakma konusunda görüş bildirirler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15793} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15794}
 
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami terimler ve sözlükler ansiklopedisi çevrilmiş olsa da, bu madde "Nazar" başlığı altında listelenmiş ve "Diğer" altında sınıflandırılmıştır. Başlığı Endonezce'ye "Pandangan" olarak çevrilmiştir. {cite:terminologyenc 6725}

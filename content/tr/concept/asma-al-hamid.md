@@ -2,8 +2,8 @@
 id: concept/asma-al-hamid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-hamid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-hamid.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vard�
 Kart, 'Al-Hamid' adını tüm övgü ve mükemmellikleri simgeleyen isim olarak tanımlar. O, özünde, isimlerinde, niteliklerinde ve eylemlerinde mükemmelliği için övgüyü hak eder. Ayrıca El-Hattabi, İbn Teymiyye, İbn El-Kayyim ve El-Seydi'den alıntılar yaparak, bunun Allah'ın yerleşik isimleri arasında olduğunu belirtir, ancak En Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1593}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-267|2:267]]، [[passage/quran-11-73|11:73]]، [[passage/quran-14-8|14:8]] {cite:islamenc 104/1593}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "El-Hamid" olarak listeler ve "Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "El-Hamid (Övgüye Değer)", Urduca'ya "Övgüye Değer", Türkçeye "El-Hamîd" ve Endonezce'ye "El-Ḥamīd (Maha Terpuji)" olarak çevrilmiştir. {cite:terminologyenc 177162}

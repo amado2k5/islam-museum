@@ -2,12 +2,15 @@
 id: place/al-marwa-mecca
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/al-marwa-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-marwa-mecca.md}
 ---
 
 ## Özet
-Kartta Merve, Sa'i'nin varış noktası olan, Büyük Cami'deki Kabe'nin yakınında bulunan küçük bir dağ olarak tanımlanmaktadır {cite:islamenc 103/5314}.
+Merve kartı, Hac veya Umre sırasında Sâi'nin sona erdiği Mescid-Camii yakınındaki Kabe yakınlarındaki küçük bir dağ olarak tanımlanır. {cite:islamenc 103/5314}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta Merve, Hac veya Umre sırasında Sa'i'nin son durağı olan, Mescid-i Haram'daki Kâbe yakınlarında bulunan küçük bir dağ olarak tanımlanmaktadır. Adının Kur'an'da geçtiği, Hacer ve oğlu İsmail'in kıssasının burada anlatıldığı, 1375 Hicri yılında Suudi genişlemesiyle ayrılana kadar Kayka Dağı ile bağlantılı olduğu, Mescid-i Haram'a dört katlı bir bina ile eklendiği, İslam'dan önce üzerinde Na'ila'nın bir putunun bulunduğu, İslam'ın bunu kaldırdığı ve konumunu Mescid-i Haram'ın kuzeydoğusunda, El-Karara mahallesi yakınlarında olarak belirtmektedir {cite:islamenc 103/5314}.
+Merve kartı, Hac veya Umre sırasında Seyi'nin sona erdiği Mescid-Cami yakınlarındaki Kabe yakınlarındaki küçük bir dağ olarak tanımlanır. Adının Kur'an'da geçtiğini, Hacer ve oğlu İsmail'in hikayesinin üzerinde olduğunu, 1375 Hicri'de Suudi yayılmasıyla ayrılana kadar Ka'ik'an Dağı ile bağlantılı olduğunu, dört katlı bir binayla Mescid'e ilhak edildiğini ve İslam'dan önce İslam'ın kaldırdığı bir Na'ila putunun olduğunu belirtir. Yerini Mescid-Camii'nin kuzeydoğusunda, El-Karara mahallesine yakın konumlandırır {cite:islamenc 103/5314}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "El-Merve" olarak listelenmiş ve "yerler" altında sınıflandırılmıştır. Başlığı İngilizceye "El-Mervah", Urduca'ya "Marwah", Fransızcaya "[Le mont] Al Marwah" ve Türkçe'ye "Merve" olarak çevrilmiştir. {cite:terminologyenc 75859}

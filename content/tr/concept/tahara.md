@@ -2,8 +2,8 @@
 id: concept/tahara
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/tahara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tahara.md}
 ---
 ## Özet
 Fıkra terminolojisinde, saflık ve su ile ya da kuru abdest alma ile kirleri temizlemek anlamına gelir. {cite:ibn-rajab-jami-ulum-hikam p.489} İslami Ansiklopedi, ikinci baskısında, kelimeyi temizlik veya kirlilikten özgürlüğü ifade eden sözlü bir kaynak olarak tanımlar ve hukuk kitaplarının ritüel sistemiyle ilgili konuları ele aldığı başlıktır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 114} Makale, temizliğin sağlık anlamında değil, sembolik ve ritüel anlamda kastedildiğini savunuyor; bazı savunucular ne iddia ederse etsin. {cite:encyclopaedia-of-islam-2 vol. 10 p. 114}
@@ -39,3 +39,6 @@ yapmak [[person/zaghloul-el-naggar|Zaghloul Al-Najjar]] içinde [[work/el-hadara
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, İslam'ı saflık dini olarak sunar; içsel benliği iman, dindarlık ve tüm iyi karakterlerle arındırdığını, dış görünüşü ise abdest albama, ritüel banyo ve kirlilikten kaçınarak arındırdığını belirtir. {cite:islamenc 114/22403}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Tahara" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İbadet Fıkıhi, sonra Arınma, ardından Saflığın Tanımı" olarak sınıflandırır. Başlığı İngilizceye "Arınma", Urduca'ya "Taharah", Fransızcaya "Arınma (Tahârah)", Türkçeye "Taharet" ve Endonezce'ye "Taharah" olarak çevrilmiştir. {cite:terminologyenc 4064}

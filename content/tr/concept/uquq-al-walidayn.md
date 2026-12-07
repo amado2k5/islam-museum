@@ -2,8 +2,8 @@
 id: concept/uquq-al-walidayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/uquq-al-walidayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/uquq-al-walidayn.md}
 ---
 ## Özet
 Şeyh Ömer Abdulkafi, ebeveynlere itaatsizliği onlara saygı gösterilmesine karşı olarak sunar ve ebeveynlerine itaatsizlik edenler için cennetin yasak olduğunu söyler. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
@@ -26,3 +26,6 @@ Ebeveynlerine itaatsizlik edenin iki ateş kapısı açık olduğu belirtilir. {
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, ebeveynlere itaatsizliği çoktanrıcılıktan sonra en ağır ve en tehlikeli günahlar arasında kabul eder ve bunu, bir kişinin ebeveynlerine zarar vermesini ya da bunu söyleyerek veya yaparak ya da onlara karşı iyiliği ihmal ederek işlediği şey olarak tanımlar. {cite:islamenc 114/22483}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilen İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ebeveynlere İtaatsizlik" başlığı altında listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Ebeveynlere Karşı Görevsizlik", Urduca'ya "Waledan ki Nafremani", Fransızcaya "La malveillance envers les parents ('Uqûq Al Wâlidayn)", Türkçeye "Anne-Babaya Kötülük Yapmak" ve Endonezce'ye "Durhaka kepada Kedua Orang Tua" olarak çevrilmiştir. {cite:terminologyenc 6997}

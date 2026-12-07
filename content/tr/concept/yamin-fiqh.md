@@ -2,9 +2,9 @@
 id: concept/yamin-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/yamin-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/yamin-fiqh.md}
 ---
 ## Özet
 
@@ -31,3 +31,6 @@ Sağ el yan anlamına gelirse, dinlenirken ağızın sağ tarafından başlamak 
 Çoğu hukukçu, müezzin iki tepeye ulaştığında yüzünü sağa ve sola çevirmesi, ayaklarını ise pozisyonlarında tutması, bir mahallede sağa, başka bir mahallede sola sola dönmesi gerektiğini savunur. Hanafi ekledi, eğer minarenin etrafında geniş olduğunda başını ilk ailahın sağ nişinden ve soldan ikinciye çıkarmasının iyi olduğunu, baş dönük değilse bunu yapar. Al-Mu'tamid'deki Maliki görüşü, azan halindeyken minarın etrafında dolaşıp azanı istediği gibi çağırabileceğini savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18009} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18010}
 
 Diğer şeyler arasında, Peygamber'in kızını yıkayan birine 'Sağ elinden başla' dediği Üm Etiyyah hadisine dayanarak, vefat eden kişinin sağ tarafını yıkamanın önerildiği ve fıkâhların Tevaf'ın görevlerinden biri olarak Kabe'yi soluna koymak olduğunu, başı önce sağ tarafı koyarak tıraş etmenin tavsiye edildiğini belirtmişlerdir. Tıraşın sağ tarafı mı yoksa sağ tarafı mı doğru olduğu konusunda farklılık vardır ve kabın sağa çevrilmesi, yani içmeye başlayan kişi varsa sağdan sonra döndürülmesi tavsiye edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18010}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Yamin" olarak listeler ve "Fıkıh ve İlkeleri, sonra Yargı, ardından Davalar ve Deliller" olarak sınıflandırır. Başlığı İngilizceye "Yemin/Yemin Etmek" olarak, Urduca'ya "Qisam" ve Endonezce'ye "Sumpah" olarak çevrilmiştir. {cite:terminologyenc 7774}

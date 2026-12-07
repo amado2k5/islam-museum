@@ -2,8 +2,8 @@
 id: concept/riya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/riya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/riya.md}
 ---
 
 ## Özet
@@ -44,3 +44,6 @@ Ateşte yananların ilkinin hadisini ciddi bir hadis olarak tanımlar ve bir Mü
 
 ## İslami İçerik Ansiklopedisi'nde
 Gösteriş yapmak, eylemleri geçersiz kılan ve Şeriat'ın uyardığı çürktanrıcılık türlerini hatırlatan büyük bir günah olarak kabul edilir. Gerçekliği, Allah'ın rizmasını yalnızca aramayan amallar yapan bir hizmetkârın, ister sadece insanlar için olsun ister Allah için olsun, başkalarının dikkatini çekmek için kullanılır. {cite:islamenc 114/22476}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Riya" başlığı altında listelenmiş ve "İnanç, sonra İsimler ve Hükümler, sonra İnançsızlık" olarak sınıflandırılmıştır. Başlığı İngilizceye "Gösteriş/Gösteriş" olarak, Urduca'ya "Ria", Fransızcaya "Gösteriş (Riyâ)", İspanyolca'ya "Santurronería", Türkçe'ye "Riya" ve Endonezce'ye "Ria" olarak çevrilmiştir. {cite:terminologyenc 47743}

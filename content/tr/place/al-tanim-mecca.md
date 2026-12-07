@@ -2,12 +2,15 @@
 id: place/al-tanim-mecca
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/al-tanim-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-tanim-mecca.md}
 ---
 
 ## Özet
-Kartta Al-Tan'im, Haram'ın dışında, Mekke-i Mükerreme'nin kuzeybatısında ve Büyük Cami'ye en yakın yer olarak tanımlanmaktadır {cite:islamenc 103/5319}.
+Taneem kartı, burayı Haram'ın dışında, Mekke'nin kuzeybatısında yer aldığını ve Mescami Büyük'e en yakın çözüm olarak tanımlar {cite:islamenc 103/5319}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, Al-Tan'im'in Haram'ın dışında, Mekke'nin kuzeybatısında ve Mescid-i Haram'a en yakın yer olduğu belirtiliyor. Al-Tan'im Camii veya Ayşe Camii'ni de kapsayan bu bölgeye Al-Umrah mahallesi deniyor. Adını, Na'im ve Na'im dağları arasında yer almasından ve vadinin Nu'man olmasından aldığı, ayrıca Mescid-i Haram'a yaklaşık 6 km uzaklıkta olduğu ifade ediliyor {cite:islamenc 103/5319}.
+Kart, Al-Taneem'i Haram'ın dışında, Mekke'nin kuzeybatısındaki bir yer ve Büyük Camii'ye en yakın çözüm olarak tanımlar. El-Taneem Camii veya Ayşe Camii'ni içerir ve Al-Umre mahallesi olarak adlandırılır. Adının, iki dağ arasında yer aldığı, biri Na'im diğeri Na'im ve Wadi Na'man ile Büyük Camii'ye yaklaşık 6 km uzaklıkta olduğu belirtilir. {cite:islamenc 103/5319}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Ta'eem" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "At-Tan'īm", Urduca'ya "Taneem", Fransızcaya "At-Tanʽîm" ve Türkçeye "Ten'îm" olarak çevrilmiştir. {cite:terminologyenc 75894}

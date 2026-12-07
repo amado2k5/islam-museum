@@ -2,8 +2,8 @@
 id: concept/hiqd-grudge
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/hiqd-grudge.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/hiqd-grudge.md}
 ---
 ## Özet
 Nefretin anlamları arasında kin tutmak, kalpte düşmanlığı saklamak, fırsatını beklemek, düşmanlıktan dolayı başkalarına kötü düşünceler beslemek ya da intikam arayışı bulunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7172}
@@ -26,3 +26,6 @@ Al-Manawi, nefretin tartışmacıların maruz kaldığı hastalıklardan biri ol
 Nefreti ortadan kaldıran şeyler arasında hediyeler ve tokalaşmalar da vardır. Şöyle anlatılır: "Hediye ver, çünkü hediye kayboldu ve kalp özgürdür," ki bu el-Tirmidi'ye göre bu açıdan garip bir hadis ve anlatıcılarından birinin sözleri hafızasıyla korunmuştur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
 Adaletsizliği geri püskürtülemeyen bir zallime ya da Müslümanlara zarar veren ve zarar göremeyen bir kâfire karşı duyulan nefret İslam hukukuna göre suçlanmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
 Sonra, ezilen kişi zalimini yenmeyi başarırsa, ya onu affedebilir ya da hakkını alabilir, bu durumda zarar olmaz, yani [[passage/quran-42-41|Kuran 42:41]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 7174}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Nefret" başlığı altında listelenmiş ve "Diğer" olarak sınıflandırılmıştır. Başlığı İngilizceye "Kin/Kötülük", Urduca'ya "Nefret ve Nefret", Fransızcaya "Rancœur", İspanyolcaya "Odio" ve Endonezce'ye "Dengki" olarak çevrilmiştir. {cite:terminologyenc 6309}

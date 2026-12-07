@@ -2,8 +2,8 @@
 id: person/muti-ibn-iyas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muti-ibn-iyas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/muti-ibn-iyas.md}
 ---
 
 ## Genel Bakış
@@ -16,3 +16,9 @@ Bu, müze için değil, kaynak hakkındaki karardır.
 
 ## Kişisel hikaye
 Ahmed Amin, şairlerin Mehdi'yi övdüğünü ve Mati bitirdiğinde Peygamber'in Mehdi'yi aktarmasını sürekli bir konuşmaya başladığını anlatır. {cite:duha-islam p.304}
+
+## Biyografisi
+Muti' ibn Iyas al-Kinani, el-Mehdi günlerinde Hammad Ecrid ile birlikte Bağdat'a geldi. {cite:wafayat-ihsan-abbas vol. 2 p. 211}
+
+## Haberleri
+Söylenir ki, Hammad Ecrad'a Muti' ibn Iyas'a bir hizmetçi hediye edilmiştir. {cite:wafayat-ihsan-abbas vol. 2 p. 212}

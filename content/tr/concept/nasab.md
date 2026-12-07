@@ -2,8 +2,8 @@
 id: concept/nasab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/nasab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/nasab.md}
 ---
 ## Özet
 Dilde soy, soyağacının fiil isimidir; babasına atfedildiği söylenir, yani ona atfedilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15653}
@@ -33,3 +33,6 @@ Hukukçular, bir eşin yatak (yatak kadını) olduğu konusunda farklı görüş
 Eğer bu mümkün değilse, örneğin bir Faslı Doğulu bir kadınla evlenir ve ikisi de vatanlarını terk etmezse, o zaman altı ay veya daha uzun süre çocuk sahibi olur ve çocuk sahibi olmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15660}
 Şafiiler, bir kadının yalnız kaldığı anda yatak olarak kabul edildiğini; doğum yaparsa, çocuk cinsel ilişkiyi kabul etmese bile inzivaya çekilme hakkına sahip olduğunu söyler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
 Hanefilere göre, evlilik sözleşmesinin geçerli bir sözleşmede yerine getirilmesi yeterlidir ve tamamlanma gerçekleşmemiştir. Bir Faslı, bir yıl içinde Doğulu bir kadınla evlenir ve kadın evlendikten altı ay sonra doğum yaparsa, çocuğun çocuğa hakkı vardır; İbn Abidin'in kenar notlarında belirtildiği gibi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Soy' altında listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Lineage', Fransızca'ya 'Filiation / Lignée', İspanyolcaya 'Nasab (genealogía)' ve Endonezce'ye 'Nasab' olarak çevrilmiştir. {cite:terminologyenc 1148}

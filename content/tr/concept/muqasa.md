@@ -2,8 +2,8 @@
 id: concept/muqasa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/muqasa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/muqasa.md}
 ---
 ## Özet
 Dilde 'mukassah', 'qasah' (qasah) adlı fiil isimidir ve terminolojide, bir kişinin rakibine olan borcundan, o kişinin rakibine olan borcunu ödemesi anlamına gelir. Bu, borçların tasfil edilmesi yöntemidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14891}
@@ -22,3 +22,6 @@ Malikilere göre, ana para tür mu yiyecek, olay, borç mu yoksa satış mı old
 
 ## Bilgi merkezinden fotoğraflar
 Zekat ile ilgili olarak, Şafiiler, fakirin borçlu olduğu borcun toplanıp geri verilene kadar zekata yetmeyeceğini en doğru görüşe göre belirtmişlerdir. Hanefilere göre, karının nafakası ile kocanın borcu arasındaki tazminat karşılıklı anlaşma olmadan gerçekleşir ve Hanbali'ye göre, maddi güvencesi varsa koca buna hak kazanır. Hanefilere göre, gasp ve depozitoda, tazminat ancak mal sahibi elinde olduğunda gerçekleşir. Barış, teminat, vakıf ve vasiyet açısından hükümler kendi yerlerinde belirtilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14898} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14899} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14900} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14901} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14902}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş "Temizlik" olarak listelenmiştir ve "Fıkıh ve İlkeleri, sonra Fiqh al-Mu'malat, ardından Al-Salam" olarak kategorize edilmiştir. Başlığı İngilizceye "Borç dengeleme", Urduca'ya "Debt for Debt Elimination", Fransızca'ya "Compensation / Genre d'annulation de dette", İspanyolcaya "Intercambio de deudas" ve Endonezce'ye "Kliring" olarak çevrilmiştir. {cite:terminologyenc 5867}

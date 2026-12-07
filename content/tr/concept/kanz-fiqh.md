@@ -2,8 +2,8 @@
 id: concept/kanz-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/kanz-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/kanz-fiqh.md}
 ---
 ## Özet
 Dilde 'hazine' çoğul ve tasarruf etme, yeraltında gömülü zenginlik anlamına gelir ve her şey bunun için rekabet eden bir kolektif olarak ifade edilir. Çoğunluk terminolojisinde, Şafi'ler tarafından altın ve gümüş olarak tanımlanan tüm serveti ifade ederken, Hanafi bunu sahibine bakılmaksızın yeraltında saklanan servet olarak tanımlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13513} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13514}, ve hazine kayalardan daha geniştir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13514}.
@@ -46,3 +46,6 @@ Al-Qurtubi, bazı hukukçuların hazineyi, mahkumu serbest bırakmak ve açları
 
 ## Daha ayrıntılı
 Ayetin nedeni iki şekilde korunmuştur. Thawban'ın Rivayeti (El-Buhari 1404): Açıklandığında, Sahabeler şöyle dediler: Hangi servet elde etmek daha iyidir? Cevap şuydu: "Hatırlayan bir dil, minnettar bir kalp ve inanan bir eş." Ve Emer'in Al-Muwatta'daki yorumu (585): Zekat parası gizli olsa bile hazine değildir; yasak servet ise görünürde olsa bile hazinedir.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Hazine" başlığı altında listeler ve "Fıkıh ve İlkeleri, ardından İşlemler Fıkıhı, ardından Al-Ariyya" olarak sınıflandırır. Başlığı İngilizceye "Hazine", Urduca'ya "Gömülü Hazine", Fransızcaya "Trésor", İspanyolcaya "Tesoro" ve Endonezce'ye "Harta terpendam" olarak çevrilmiştir. {cite:terminologyenc 64550}
