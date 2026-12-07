@@ -29,6 +29,15 @@ export const INSTRUCTIONS = [
 const langProp = { type: "string", enum: LANGS, default: "ar", description: "Language of names and summaries." };
 const idProp = (what) => ({ type: "string", pattern: "^[a-z]+/[a-z0-9][a-z0-9-]*$", description: `${what}, as class/slug (for example person/al-shafii).` });
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
+/** Short titles for the tools' annotations, as the directories that list this server ask for; a tool's own `title` stays the descriptive one. */
+const ANNOTATION_TITLES = {
+  find_entity: "Find Entity",
+  get_entity_neighborhood: "Get Entity Neighbourhood",
+  find_historical_connection: "Find Historical Connection",
+  trace_intellectual_lineage: "Trace Intellectual Lineage",
+  explore_arabic_root_history: "Explore Arabic Root History",
+  compare_scholarly_viewpoints: "Compare Scholarly Viewpoints",
+};
 
 /** The tools, in a fixed order (a client may cache the list). `run` maps the tool's arguments onto a handler. */
 export const TOOLS = [
@@ -100,7 +109,7 @@ export const TOOLS = [
   },
 ];
 
-const listed = TOOLS.map(({ run, ...tool }) => ({ ...tool, annotations: READ_ONLY }));
+const listed = TOOLS.map(({ run, ...tool }) => ({ ...tool, annotations: { ...READ_ONLY, title: ANNOTATION_TITLES[tool.name] } }));
 const rpcError = (id, code, message, data) => ({ jsonrpc: "2.0", ...(id === undefined ? {} : { id }), error: { code, message, ...(data ? { data } : {}) } });
 const rpcResult = (id, result) => ({ jsonrpc: "2.0", id, result });
 
