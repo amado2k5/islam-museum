@@ -98,8 +98,9 @@ landing:
   widget_none: Müzede henüz günümüze tarihlendirilmiş bir materyal bulunmamaktadır.
   widget_fail: Bu tarayıcıda hesap alınamadı.
   widget_or: 'Ya da hikayedeki en ünlü yolculukla başlayın:'
-  stats: '{items} Materyal · {pages} Kayıt sayfası, her ders için sayfa Arapça, İngilizce,
-    Urduca, Fransızca, İspanyolca, Türkçe ve Endonezce · {pathways} Yol'
+  stats: '{items} Materyal · {pages} Kayıt sayfası — her materyal ve her taslak için
+    bir sayfa; Arapça, İngilizce, Urduca, Fransızca, İspanyolca, Türkçe ve Endonezce ·
+    {pathways} Yol'
   honest: Boşlukları gösteriyoruz ve gizlemeyiz
   honest_link: Yayını izleyin
   give_title: Bağış yapın ve bize destek olun
@@ -7354,11 +7355,13 @@ foundation:
     hiçbir yetki verilmez: müze bağımsızdır, insanlardan insanlara.'
   terms_title: Kullanım Özgürlüğü — ve Hangi Şartlar Altında
   terms_1: 'Buradaki her şey izinsiz olarak ücretsiz kullanılabilir: tüm müze verileri,
-    kaynakları ve hizmetleri, mevcut ve gelecekte, herhangi bir şekilde, kısıtlamasız
-    ve bizim kontrolümüz olmadan. Tüm kod veritabanını çoğaltabilir, dallanabilir
-    veya kopyalayabilir ve benzer, değiştirilmiş veya tamamen yeni bir projeye başlayabilirsiniz
-    — kurucu bu çabalara karşı herhangi bir telif hakkı iddiası veya yasal girişimde
-    bulunamaz. CC0 verileri, CC BY-SA 4.0 betikleri ve MIT kodu.'
+    kaynakları ve hizmetleri, mevcut ve gelecekte, bu bölümde belirtilen lisanslar
+    uyarınca, serbestçe ve bizim kontrolümüz olmadan. Tüm kod veritabanını çoğaltabilir,
+    dallanabilir veya kopyalayabilir ve benzer, değiştirilmiş veya tamamen yeni bir
+    projeye başlayabilirsiniz — kurucu bu çabalara karşı herhangi bir telif hakkı
+    iddiası veya yasal girişimde bulunamaz. CC0 verileri, CC BY-SA 4.0 betikleri ve MIT
+    kodu. Üçüncü taraf medyası, öğe öğe kendi kaynak lisansları altında kalır
+    (LICENSE-CONTENT.md).'
   terms_2: 'Müze, önceden onay almadan, onay almadan ve kimseye bildirimde bulunmadan
     herhangi bir şeyi — siteyi, içeriğini, kodunu, barındırımını, performansını, yapısını
     ve yayınını — herhangi bir zamanda değiştirebilir. Herhangi bir hizmet seviyesi
@@ -7385,11 +7388,10 @@ foundation:
     bizzat üstleniyor. Gönüllüler hoş karşılanır ve isteyen herkes maliyete istediği
     gibi bağış yapabilir—yükümlülük olmadan, zorunluluk olmadan ve karşılığında hiçbir
     kontrol olmadan.
-  purpose_3: Gelecekte, müze kendi ayrı bölümünde bir hediyelik eşya dükkanı/online
-    pazar planlıyor; burada ürünler sergilenecek ve orada gezmek veya alışveriş yapmak
-    isteyenlere satıyor, böylece maliyetlere yardımcı olacak. Reklam, spam veya dilenme
-    içermeyecek ve ziyaretler her zaman isteğe bağlı olacak; açılana kadar mağaza
-    olmayacak ve müze kendisi ücretsiz kalacak.
+  purpose_3: Müzenin hediyelik eşya dükkanı artık kendi açık ve ayrı bölümünde
+    (shop.islam.museum) çalışıyor; ürünler, gezmek veya alışveriş yapmak isteyenler için
+    listelenip satılıyor ve maliyetlere yardımcı oluyor. Reklam, spam ve dilenme
+    içermez; ziyaret etmek her zaman isteğe bağlıdır; müzenin kendisi ücretsiz kalır.
   purpose_4: 'Müze, nefret, nefret söylemi ve zarara kesinlikle karşıdır—İslamofobi,
     antisemitizm, ırkçılık, soykırım, etnik temizlik ve Birleşmiş Milletler''in nefret
     veya ırkçılık olarak sınıflandırdığı her şeye karşı—ve çeşitliliği, görüş ayrılığını
@@ -7420,6 +7422,9 @@ foundation:
   goal_5: Her iddia bir kaynağa atfedilir ve Wikipedia bir kaynaktır, kaynak değil.
   goal_6: Kitap Arapça başlar, İslam hakkında hiçbir şey bilmeyen ziyaretçiler ve
     uzman araştırmacılar için uygundur.
+  goal_7: 'Müze, tarihi ve metinsel bir başvuru arşividir: fetvaları ve dini hükümleri,
+    verenlerine atfedilmiş ve kaynaklarına bağlanmış tarihi belgeler olarak sunar;
+    kendisi fetva vermez ve hiçbir dini otoriteye sahip değildir.'
   take_title: İnşaata katılın
   take_body: İçerik ve kod herkese açıktır. Depoyu okuyabilir, hata bildirebilir,
     yeni bir varlık önerebilir veya başka bir dile çeviri talep edebilirsiniz.
@@ -9455,15 +9460,20 @@ developers:
     İngilizce veya Urduca dillerinde.'
   ep9: 'Bir sınıf dizininin sınırlı parçaları: bir manifest her parçayı adlandırır; parçalar slug''ın ilk harflerine göre ayrılır. Tam dizin olduğu gibi kalır.'
   ep10: 'Bir özellik dosyasının, örneğin ansab''ın, sınırlı parçaları: bir manifest her parçayı adlandırır; parçalar önce bölüme, sonra slug''ın ilk harflerine göre ayrılır. Tam dosya olduğu gibi kalır.'
-  ep8: 'Veriler, Zenodo''da kalıcı bir DOI tanımlayıcısı ile arşivlenmiştir: 10.5281/zenodo.23692511.'
+  ep8: 'Veriler, Zenodo''da kalıcı bir DOI tanımlayıcısı ile arşivlenmiştir:
+    10.5281/zenodo.23692511. DOI her zaman en yeni arşivlenmiş anlık görüntüye
+    çözümlenir; bu sayfa, anlık görüntüler arasında ilerleyen canlı sürümü anlatır.'
   livegraph_title: 'Çizim canlı: Neo4j içinde sorgulayın'
   livegraph_1: 'Aynı çizim canlı olarak da çalışır; sorgulayabileceğiniz bir Neo4j
-    veritabanı olarak: bu depodan eşitlenen, 78 ilişki türünde 95.118 düğüm ve
-    131.759 ilişki. Şekli — sınıflar, bağlantı türleri ve sayıları —
+    veritabanı olarak: bu depodan eşitlenen, 79 ilişki türünde 97.133 düğüm ve 136.684
+    ilişki. Şekli — sınıflar, bağlantı türleri ve sayıları —
     https://api.islam.museum/v1/graph/shape adresinde yayımlanır; sağlığı
-    https://api.islam.museum/v1/graph/health adresindedir. Bu sitede Bağlantılar
-    gezgini (/tr/graph/, çalışma tezgâhı ve kayıtlı görünümleriyle) aynı soruları
-    bir sayfadan sorar.'
+    https://api.islam.museum/v1/graph/health adresindedir. Bu sitede Bağlantılar gezgini
+    (/tr/graph/, çalışma tezgâhı ve kayıtlı görünümleriyle) aynı soruları bir sayfadan
+    sorar. Yukarıdaki sayılar 7 Aralık 2026 tarihinde canlı servisten okunmuştur; her
+    eşitlemede değişir. Bu, aynı çizimin veritabanına ait kendi sayısıdır: bir izdüşüm
+    olarak paralel kenarların kopyalarını kaldırır ve bakış açısı bağlantılarını ekler;
+    bu yüzden indirilebilir dosyaların bağlantı sayısıyla tam olarak örtüşmesi gerekmez.'
   livegraph_2: 'Yapay zekâ asistanları onu doğrudan sorgulayabilir: müzenin MCP sunucusu
     https://api.islam.museum/v1/graph/mcp adresinde canlıdır ve altı aracı vardır —
     find_entity, get_entity_neighborhood, find_historical_connection,
@@ -9471,8 +9481,8 @@ developers:
     compare_scholarly_viewpoints. Anahtar gerekmez. Çizim verileri buradaki her
     şeyle aynı lisansları taşır: veri CC0, düzyazı CC BY-SA 4.0.'
   examples_title: Gerçek sonuçlarla canlı örnekler
-  examples_intro: Aşağıdakilerin tamamı Kasım 2026'daki Live arayüzü tarafından atfedildi
-    ve sadece uzunluk için kısalttık.
+  examples_intro: Aşağıdakilerin tamamı 7 Aralık 2026'daki Live arayüzü tarafından
+    atfedildi ve sadece uzunluk için kısalttık.
   ex1_title: Setin boyutu nedir?
   ex2_title: Bir tam kayıt
   ex3_title: 'Çizim dosyası: düğüm ve bazı kenarlar'
@@ -9491,12 +9501,12 @@ developers:
     kaydın tam yapılandırılmış içeriğini (tarihler, yerler, meslekler, nerede kurulduğu
     vb.); bağlantılar ve çizimdeki ilgili önceden hesaplanmış komşuluk; ve derece,
     ilişkilerinin sayısını tutar.'
-  schema_types_body: 'İlişki türleri: 55 tür. En sık bahsedilenler şunlardır: part_of
-    (9.845), bahsedilme (9.504), participated_in (5.317), basis_for (3.749), occurred_at
-    (2.120), yaklaşık (1.825), died_in (750), member_of (726), born_in (608), child_of
-    (570). Ve EDTF formatında tarihler (Genişletilmiş Tarih ve Zaman Formatı, ISO
-    8601-2 — Tarihi Tarihler için Kütüphane ve Arşiv Standardı), Hicri yılları ile
-    birlikte Gregoryen takvimler.'
+  schema_types_body: 'Canlı çizimde 79 ilişki türü vardır (7 Aralık 2026''da okundu).
+    En sık görülenler: mentions (47.302), about (17.271), part_of (16.709),
+    participated_in (8.947), lived_in (7.989), occurred_at (4.485), basis_for (4.133),
+    related_to (4.019), born_in (3.665), died_in (3.509). Ve EDTF formatında tarihler
+    (Genişletilmiş Tarih ve Zaman Formatı, ISO 8601-2 — Tarihi Tarihler için Kütüphane
+    ve Arşiv Standardı), Hicri yılları ile birlikte Gregoryen takvimler.'
   col_field: Saha
   col_type: Tür
   col_meaning: Anlamı
@@ -9516,7 +9526,7 @@ developers:
   f_dates: Varsa tarih alanları — doğum, ölme veya tek tarih — EDTF değerleriyle birlikte.
   e_from: İlişkinin başladığı kayıt (tanımlayıcı).
   e_to: Bahsettiğiniz kayıt (ID).
-  e_type: İlişki türü — 55 türden biri (aşağıya bakınız).
+  e_type: İlişki türü — 79 türden biri (aşağıya bakınız).
   e_inverse: Bu kenar, depolanmış bir ilişkinin ters okuması mı?
   e_sources: Bu ilişkinin dayandığı kaynaklar — her ilişki belgelenmiştir.
   code_title: Tipik Kod
@@ -9553,10 +9563,11 @@ developers:
     dışa aktarımları yol haritasında.'
   licence_title: Lisans, atıf ve iletişim
   licence_body: 'Veri: CC0 1.0 — izinsiz; "Veri: islam.museum (CC0)" gibi bir referans
-    satırı tercih edilir. Makaleler: CC BY-SA 4.0 — Atıf ile yeniden kullanım. Kod:
-    MIT. Referans için, verilerin DOI tanımlayıcısı 10.5281/zenodo.23692511''dir.
-    Müze, kütüphanelere, okullara ve okuyuculara ücretsiz sunulan kişisel, ticari
-    olmayan bir girişimdir; sorular, düzeltmeler ve iş birliği için: discover@islam.museum.'
+    satırı tercih edilir. Makaleler: CC BY-SA 4.0 — Atıf ile yeniden kullanım. Kod: MIT.
+    Referans için, verilerin DOI tanımlayıcısı 10.5281/zenodo.23692511''dir. Müze,
+    kütüphanelere, okullara ve okuyuculara ücretsiz sunulan kişisel, ticari olmayan bir
+    girişimdir; sorular, düzeltmeler ve iş birliği için: discover@islam.museum. Üçüncü
+    taraf medyası, öğe öğe kendi kaynak lisansları altında kalır (LICENSE-CONTENT.md).'
   unique_title: Bunu farklı kılan nedir
   unique_intro: 'Birçok koleksiyon, İslami geçmişin bazı bölümlerini korumaktadır.
     Müzenin iddiası bundan daha dar ve biz onu toplanma açısından eşsiz olarak görüyoruz
@@ -9599,12 +9610,13 @@ developers:
     geçmişin açık özgürlüğü, herkesin okuyabileceği, sorabileceği, dahil edebileceği
     ve alabileceği bir müze yayını — başka yerlerde varlığını biliyoruz.'
   jobs_title: 'Adı hak eden kategori: Meslekler (iş)'
-  jobs_body: İş kategorisi, müzenin zanaat ve meslek sınıflandırmasıdır — bugün 19
-    kayıt, her biri kendi alanını ve türünü taşıyor; ister bir meslek (HIRFA), ister
-    dönemi, ister kaynakları, yerleri, organizasyonu ve eğitimi hakkında ilk tanıklıklar.
-    Tüm sınıflandırmayı /api/v1/job/index.json'dan veya tek bir zanaat /api/v1/job/{slug}.json'dan
-    alın. Meslekler henüz çizimde kenarları dokunmadı — insanlar bunları kayıtlarında
-    taşır — bu kumaş yol haritasında yer alıyor ve güncelleme gerçekleştiğinde kaydedilecek.
+  jobs_body: İş kategorisi, müzenin zanaat ve meslek sınıflandırmasıdır — 7 Aralık 2026
+    itibarıyla 209 kayıt, her biri kendi alanını ve türünü taşıyor; ister bir meslek
+    (HIRFA), ister dönemi, ister kaynakları, yerleri, organizasyonu ve eğitimi hakkında
+    ilk tanıklıklar. Tüm sınıflandırmayı /api/v1/job/index.json'dan veya tek bir zanaat
+    /api/v1/job/{slug}.json'dan alın. Meslekler henüz çizimde kenarları dokunmadı —
+    insanlar bunları kayıtlarında taşır — bu kumaş yol haritasında yer alıyor ve
+    güncelleme gerçekleştiğinde kaydedilecek.
   inventions_title: 'Adı hak eden kategori: buluşlar'
   inventions_body: Buluş kategorisi, buluşları ve keşifleri alanlarına, türlerine,
     dönemlerine, ilk dokümantasyonuna, yaratıcılarına ve belgelenmiş rollerine, atıf
@@ -9733,13 +9745,12 @@ support:
     müzeyi tanıdıklarınızla paylaşabilirsiniz.
   contribute: GitHub'da katkıda bulun
   share: Müze tarafından paylaşılır
-  shop_title: Geleceğe yönelik hediyelik eşya dükkanı
-  shop_body: Gelecekte, müze bu sitenin kendi ayrı bölümünde bir hediyelik eşya dükkanı/online
-    pazar planlıyor; burada ürünler sergilenip satılacak, isteyen herkese göz atmak
-    veya alışveriş yapmak istiyor, işletme masraflarına yardımcı olmak için. Reklam,
-    spam veya dilencilikten arındırılmış olacak ve ziyaretler her zaman isteğe bağlı
-    olacak. Bu bir plan—bugün açık bir mağaza yok — ve müze herkes için ücretsizdir,
-    öyle de kalacaktır.
+  shop_title: Hediyelik eşya dükkanı
+  shop_body: Müzenin hediyelik eşya dükkanı (shop.islam.museum) kendi açık ve ayrı
+    bölümünde açıktır; ürünler, gezmek veya alışveriş yapmak isteyenler için listelenip
+    satılır ve işletme masraflarına yardımcı olur. Reklam, spam ve dilencilik içermez;
+    ziyaret etmek her zaman isteğe bağlıdır — müzenin kendisi herkes için ücretsizdir ve
+    öyle kalacaktır.
   note: Destek isteğe bağlıdır—sahibinin istediği gibi, herhangi bir yükümlülük veya
     yükümlülük olmaksızın sağlanır—ve müzenin içeriği, incelemesi veya yönlendirmesi
     üzerinde hiçbir yetki tanımaz. Editoryal çalışma bağımsızdır ve müfredat yayımlanır.

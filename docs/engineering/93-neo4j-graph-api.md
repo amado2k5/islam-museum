@@ -51,6 +51,8 @@ Measured on `84d77a90f5b` (3 December 2026): **93,517 nodes** (92,092 records an
 
 Measured again on 6 December 2026, after the founder's production sync of 5 December (run 47554820681, commit `6de036ee3929`): **95,118 nodes and 131,759 relationships** by `/v1/graph/health` (47.6% and 32.9% of the Free tier's limits). `/v1/graph/shape` counts 91,816 records and 1,846 stubs (93,662 together) in 26 classes, and 129,252 relations of 78 types between them; the other 1,456 nodes are positions and bookkeeping nodes. The counts move with every sync: the texts that quote them, and how to refresh them, are listed in `docs/engineering/107-build-sync-deploy-guide.md`, section 17.
 
+Measured again on 7 December 2026, from the live service at execution time: **97,133 nodes and 136,684 relationships** by `/v1/graph/health` (48.6% and 34.2% of the Free tier's limits), graph commit `d3ee4b500457`, synced that day at 11:35 UTC, with the keep-alive write at 03:17 UTC. `/v1/graph/shape` counts 93,833 records and 1,844 stubs in 26 classes, and 134,177 relations of 79 types between them, counted in the written direction; the dataset release's edges file carries 134,625 connections of the same 79 types. The two connection counts need not match: the projection deduplicates parallel edges and adds the perspective links. The Developers page texts were refreshed with these figures and their date in the same change (the refresh steps are in `docs/engineering/107-build-sync-deploy-guide.md`, section 17).
+
 ## 3. The sync
 
 ```bash

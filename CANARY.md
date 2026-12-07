@@ -13,6 +13,11 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.2.1 — 2026-12-07
+
+### Fixed
+- The Developers page's live-graph paragraph now gives the production graph's size as read from the live service on 7 December 2026 — 97,133 nodes and 136,684 relationships in 79 kinds of relationship — and says the counts move with every sync; the page's schema counts and its job-class count carry the same date, its worked example shows the live coverage figures of the same day, and copy-pasteable curl examples for fetching a single record and for calling the MCP endpoint were added. The homepage statistics line now says its pages figure counts one page for every entry and every stub. The Foundation and Support pages and the README no longer describe the gift shop as a future plan — it is open at shop.islam.museum — and the Foundation page states plainly that the museum is a historical and textual reference archive that issues no fatwas and holds no religious authority of its own; the same sentence was added to the README. The Foundation licence text no longer promises use "without limit" and points instead to the licences stated there, and the third-party-media carve-out is now stated on the Foundation and Developers pages. The Urdu wording of these corrections is the founder's to finish; the new Foundation sentence stands in English in the Urdu file until then.
+
 ## v3.2.0 — 2026-12-03
 
 ### Added
