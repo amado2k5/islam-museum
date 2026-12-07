@@ -1,0 +1,10 @@
+id: person/ibn-al-sayyag
+class: person
+label: { ar: "ابن الصائغ" }
+summary:
+  ar: "درس ابن الصائغ بالجامع الطولوني، وولي في آخر عمره قضاء العسكر وإفتاء دار العدل. من كتبه التذكرة في النحو وعدة مجلدات، والغمز على الكنز في فقه الحنفية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-56" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-ghamz-ali-al-kanz-fcffdd64541f, note: "شاهد المصدر: و ⁦(الغمز على الكنز)⁩ في فقه الحنفية — vol. 6 p. 192", sources: [source/al-aalam] }
