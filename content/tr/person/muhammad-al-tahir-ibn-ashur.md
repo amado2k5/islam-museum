@@ -2,43 +2,46 @@
 id: person/muhammad-al-tahir-ibn-ashur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-al-tahir-ibn-ashur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/muhammad-al-tahir-ibn-ashur.md}
 ---
 
-# محمد الطاهر بن عاشور
+# Mohamed Al-Taher bin Ashour
 
 ## Özet
 
-محمد الطاهر بن عاشور (1879–1973) عالم ومفسِّر وفقيه ولغوي تونسي، من كبار أساتذة جامع الزيتونة وشيوخها، وصاحب تفسير «التحرير والتنوير» وكتاب «مقاصد الشريعة الإسلامية».{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
+Muhammed Tahir bin Aşur (1879–1973), Tunuslu bir alim, tefsirci, hukukçu ve dilbilimci, El-Zaytuna Üniversitesi'nin kıdemli öğretmenlerinden ve şeyhlerinden biri, "El-Tahrir ve el-Tanwir" tefsiri ile "Maqasid al-Şeria el-İslamiyya" kitabının yazarıydı.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
 
 ## Erken yaşamı ve eğitimi
 
-وُلد في تونس سنة 1296هـ / 1879 في أسرة علم منحدرة من الأندلس، ترجع أصولها إلى أشراف الأدارسة واستقرت في تونس بعد اضطهاد مسلمي الأندلس.{cite:wikipedia-ibn-ashur-ar} تعلّم بجامع الزيتونة وصار من كبار أساتذته، وبقي يدرّس فيه طوال حياته.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en} التقى بالإمام محمد عبده حين زار الأخير تونس سنة 1903، وتأثر بدعوات الإصلاح التي حملها عبده وجمال الدين الأفغاني ومحمد رشيد رضا.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
+1296 Hicri / 1879 yılında Tunus'ta, kökenleri İdrisi soylularına dayanan ve Endülüs Müslümanlarının zulmünden sonra Tunus'a yerleşen alim bir ailede doğdu.{cite:wikipedia-ibn-ashur-ar} El-Zaytuna Camii'nde eğitim gördü ve hayatı boyunca burada ders verdiği önde gelen öğretmenlerden biri oldu.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en} 1903'te İmam Muhammed Abduh ile Tunus'u ziyaret ettiğinde tanıştı ve Abdu, Cemaleddin el-Afghani ve Muhammed Reşid Rida'nın reform çağrılarından etkilendi.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
 
-## المناصب
+## Pozisyonlar
 
-سُمّي حاكمًا بالمجلس المختلط سنة 1909، ثم قاضيًا مالكيًا سنة 1911، وارتقى إلى رتبة الإفتاء، وفي سنة 1932 اختير لمنصب شيخ الإسلام المالكي.{cite:wikipedia-ibn-ashur-ar} تصف المقالة الفرنسية مساره بتفصيل أزيد: قاضيًا من 1913 إلى 1923، فمفتيًا مالكيًا سنة 1923، فباش مفتي مالكيًا سنة 1927، ثم أول شيخ إسلام مالكي سنة 1932، وتصف منصب الباش مفتي بأنه أعلى منصب ديني للمذهب المالكي.{cite:wikipedia-ibn-ashur-fr} ولمّا أُلغيت النظارة العلمية أصبح أول شيخ لجامعة الزيتونة، ثم أُبعد عنها لأسباب سياسية قبل أن يعود إليها.{cite:wikipedia-ibn-ashur-ar}
+1909'da karma konseyde yargıç olarak atandı, ardından 1911'de Maliki yargıcı oldu, fetva rütbesine yükseldi ve 1932'de Şeyh al-Islam al-Maliki olarak seçildi.{cite:wikipedia-ibn-ashur-ar} Fransız makale kariyerini daha ayrıntılı anlatır: 1913-1923 yılları arasında yargıç, ardından 1923'te Maliki müftü, 1927'de Maliki müftüsü, 1932'de ilk Maliki İslami şeyhi. Baş müftü pozisyonu, Maliki okulunun en yüksek dini makamı olarak tanımlanır.{cite:wikipedia-ibn-ashur-fr} Akademik fakülte kaldırılınca, Al-Zaytuna Üniversitesi'nin ilk şeyhi oldu, ancak siyasi nedenlerle okula dönmeden önce ihraç edildi.{cite:wikipedia-ibn-ashur-ar}
 
-## المواقف
+## Pozisyonlar
 
-اشتهر برفضه طلبَ الرئيس الحبيب بورقيبة فتوى تبرر ترك صيام رمضان بدعوى إضراره بالإنتاجية، وردّه بأن الصيام مفروض بنص القرآن، وأُقيل إثر ذلك من منصبه.{cite:wikipedia-ibn-ashur-en} دعا إلى الاجتهاد بوصفه فرض كفاية على الأمة، وانتقد حصر الفقه في تقنيات أصولية، ورأى أن مقاصد الشريعة هي طريق تجديد الفقه وربطه بحاجات العصر.{cite:wikipedia-ibn-ashur-en}
+Cumhurbaşkanı Habib Bourguiba'nın Ramazan orucunu bırakmayı üretkenliği olumsuz etkilediği gerekçesiyle gerekçelendirilen bir fetva talebini reddetmesiyle ünlendi; Kur'an metnine göre orucun zorunlu olduğunu savunarak görevinden alındı.{cite:wikipedia-ibn-ashur-en} İjtihad'ın ulus üzerindeki kolektif bir görev olduğunu savundu, fıkıhın sadece usul teknikleriyle sınırlandırılmasını eleştirdi ve Şeriatın amaçlarının fıkıhı yenilemenin ve dönemin ihtiyaçlarıyla ilişkilendirmenin yolu olduğunu gördü.{cite:wikipedia-ibn-ashur-en}
 
 ## Yayınlar
 
-أشهر مؤلفاته تفسيره للقرآن «التحرير والتنوير»، وكتابه «مقاصد الشريعة الإسلامية» الصادر سنة 1946، وكتابه «أليس الصبح بقريب» في إصلاح التعليم.{cite:wikipedia-ibn-ashur-en}
+En ünlü eserleri arasında Kur'an tefsiri 'Al-Tahrir wa al-Tanwir', 1946'da yayımlanan 'Maqasid al-Shari'ah al-Islamiyya' kitabı ve eğitim reformu üzerine 'Şafak Yakın Değil mi?' kitabı yer alır.{cite:wikipedia-ibn-ashur-en}
 
-## الوفاة
+## Ölüm
 
-توفي في المرسى في 13 رجب 1393هـ / 12 أغسطس 1973 عن عمر ناهز الرابعة والتسعين.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-fr}{cite:wikidata-ibn-ashur}
+13 Rajab 1393 Hicri / 12 Ağustos 1973'te doksan dört yaşında Al-Marsa'da vefat etti.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-fr}{cite:wikidata-ibn-ashur}
 
 ## Kaynaklar
 
-- ويكيبيديا العربية، «محمد الطاهر بن عاشور».{cite:wikipedia-ibn-ashur-ar}
-- ويكيبيديا الإنجليزية، "Ibn Ashur".{cite:wikipedia-ibn-ashur-en}
-- ويكيبيديا الفرنسية، "Mohamed Tahar Ben Achour".{cite:wikipedia-ibn-ashur-fr}
-- ويكيبيديا الأردية، «محمد طاہر بن عاشور».{cite:wikipedia-ibn-ashur-ur}
-- ويكيداتا، Q3318841.{cite:wikidata-ibn-ashur}
+- Arapça Vikipedi, "Muhammed el-Tahir bin Aşur".{cite:wikipedia-ibn-ashur-ar}
+- İngilizce Vikipedi, "İbn Aşur".{cite:wikipedia-ibn-ashur-en}
+- Fransızca Vikipedi, "Mohamed Tahar Ben Achour".{cite:wikipedia-ibn-ashur-fr}
+- Urduca Vikipedi, «Muhammed Tahir bin Aşur».{cite:wikipedia-ibn-ashur-ur}
+- Wikidata, Q3318841.{cite:wikidata-ibn-ashur}
 
 ## İslami İçerik Ansiklopedisi'nde
-تقول البطاقة إن محمد الطاهر بن عاشور برز في علوم الشريعة واللغة والأدب وأتقن الفرنسية، وكان عضوًا مراسلًا في مجمع اللغة العربية بدمشق والقاهرة، وتولى التدريس والقضاء والإفتاء وعُيّن شيخًا لجامع الزيتونة، وألّف عشرات الكتب منها تفسيره «التحرير والتنوير» و«مقاصد الشريعة»، وتورد ثناء صديقه محمد الخضر حسين على فصاحته وعلمه وأخلاقه، وتؤرّخ وفاته بعام 1393 {cite:islamenc 108/10282}.
+Kartta, Muhammed el-Tahir bin Asur'un Şeriat, dil ve edebiyat bilimlerinde üstün olduğunu, Fransızcayı ustalıkla öğrendiğini, Şam ve Kahire'deki Arap Dil Akademisi'nin muhabir üyesi olduğunu, öğretim, yargı ve fetva verme görevlerinde bulunduğunu, El-Zeytuna Camii'nin şeyhliğini yaptığını ve 'El-Tahrir ve Tanvivir' ile 'Makasid al-Şeria' gibi onlarca kitabın yazarı olduğunu belirtir. Kitap, arkadaşı Muhammed el-Hidr Hüseyin'i hitabeti, bilgisi ve ahlakı için övmüş ve ölümünü 1393 yılına tarihlendirmiştir. {cite:islamenc 108/10282}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş "Muhammed el-Tahir ibn Aşur" olarak listelenmiş ve "Önemli Kişiler" olarak sınıflandırılmıştır. Başlığı İngilizceye "Muhammed ibn at-Tahir ibn 'Aşur", Urduca'ya ise "Muhammed Tahir ibn Aşur" olarak çevrilmiştir. {cite:terminologyenc 64753}

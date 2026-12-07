@@ -2,8 +2,8 @@
 id: concept/sinn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/sinn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/sinn.md}
 ---
 ## Tanım
 Dilde 'günah', çenede büyüyen tek diş, kemik parçasıdır. Bir kişiye otuz iki diş denir ve bazıları bunun kesiciler, azı dişleri ve değirmenlere ayrıldığını söyler. Bir şeyden elde edilen diş, tarak veya testere dişi gibi biçiminde tanımlanmış herhangi bir dişli parçadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9840}
@@ -39,3 +39,6 @@ Hukukçuların çoğu, bir erkeğin altın veya gümüşten yapılmış bir diş
 Katlar ile dörtlük arasındaki boşlukların, güzellik ve süsleme için ayrılacak şekilde soğutulması yasaktır. Yapanın ve nesnenin Tanrı'nın görünümünü ve yaratılışını değiştirmesi yasaktır. Bu nedenle Peygamber bunu yapanları lanetlemiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9847}
 Bunun için uygun yer güzellik ve süs için yaptıysanız, tedavi veya kusur için gerekiyorsa zarar yoktur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9847}
 Diş temizliği 'siwak', 'Sunan al-Fitra' ve 'Sunan al-Wudhu' (ritüel abdestör) gibi terimlerle ele alınır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9847}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Güneş" başlığı altında listelenmiş ve "Hukuk ve İlkeleri, sonra Ceza İşleri, sonra Qisalar" olarak sınıflandırılmıştır. Başlığı İngilizceye "Tooth", Urduca'ya "Dant", Fransızcaya "Dent" ve İspanyolcaya "Diente" olarak çevrilmiştir. {cite:terminologyenc 5000}

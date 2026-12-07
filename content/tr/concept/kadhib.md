@@ -2,8 +2,8 @@
 id: concept/kadhib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/kadhib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/kadhib.md}
 ---
 ## Özet
 Dilde yalan söylemek, kasıtlı ya da kazara olsun, olduğu gibi olmayan bir şeyi raporlamaktır ve hukukçuların terminolojisi bundan sapmaz {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13221}. Sahtecilikten farklıdır; yani bir şeyi iyileştirmek ve niteliğine aykırı şekilde tanımlamak anlamına gelir ve hem konuşmada hem eylemde görülür, hem de konuşmada yalan söylemede bulunur {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13221}. Ve iftira hakkında, yani yalan ve uydurma, sadece yolsuzlukta ortaya çıkmaktadır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13222}.
@@ -43,3 +43,6 @@ Yalan kartı, İslam'ın uyardığı en büyük günahlardan biri ve İslam önc
 
 ## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
 Başka bir kartta ise en korkunç yalan türlerinin Tanrı ve Elçisi hakkında yalan söylemek olduğu belirtiliyor. {cite:islamenc 114/22474}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Yalan" başlığı altında listeler; "Hadisler ve Bilimleri", ardından "Hadis terimleri", ardından "Jarh wa al-Ta'dil" olarak sınıflandırır. Başlığı İngilizceye "Yalan/Yalan", Urduca'ya "Yalan Yalan", Fransızcaya "Mensonge (Kadhib)", Türkçeye "Yalan" ve Endonezce'ye "Dusta" olarak çevrilmiştir. {cite:terminologyenc 7181}

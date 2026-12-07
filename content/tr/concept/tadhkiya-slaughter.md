@@ -2,8 +2,8 @@
 id: concept/tadhkiya-slaughter
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tadhkiya-slaughter.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tadhkiya-slaughter.md}
 ---
 ## Özet
 Hayvan kesimi, kesim, kesim ve avcılık dahil olmak üzere kesilecek hayvanların yenmesine izin verilmesinin bir nedenidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4910} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
@@ -27,3 +27,6 @@ Hukukçulara göre, 'mudhaqi' ile yapılan kişinin şartı Müslüman ya da Kit
 ## Kesim Makinesi
 Demir, bakır, altın, ahşap, taş ve cam gibi yaralanmaya neden olan her şeyde kesim yapılabilir. Anlaşmayla ayakta duran diş ve tırnak kullanılması yasaktır, ancak bu iki ayrı ürün hakkında görüş ayrılığı vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
 Ve avcılık, kurbanlar ve kurbanlar bölümlerindeki zakhdiye hükümleri ve Malikiler bunları zekat bölümünde belirtmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Tadhkiyah" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Yiyecekler ve İçecekler, ardından Tadhkiyah" olarak sınıflandırır. Başlığı İngilizceye "Slaughtering", Urduca'ya "Dhab Karna" ve Endonezce'ye "Penyembelihan Hewan" olarak çevrilmiştir. {cite:terminologyenc 7270}

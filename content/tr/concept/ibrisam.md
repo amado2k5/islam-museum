@@ -2,8 +2,8 @@
 id: concept/ibrisam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ibrisam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ibrisam.md}
 ---
 
 ## Doğa ve Seçim
@@ -14,3 +14,6 @@ Birinci sınıf sıcak ve kuru {cite:canon-ibn-sina-print-v1 p.374}. Özel özel
 
 ## Üyelerin Faydaları
 Besin organları: Kitapta, akciğerlerin acılaştırılması, kahvereşmesi, inceltilmesi ve kuruması ile yakmadan, orta derecede kurutma yoluyla akciğerleri güçlendirmeye yardımcı olduğu belirtilir; belirli bir tür ayırt edilmez {cite:canon-ibn-sina-print-v1 p.374}. Gözler: Sürme şeklinde üretilmiştir, gözyaşını önlemeye yardımcı olur ve göz ülserlerini kurutur {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "İpek" olarak listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Ham ipek", Urduca'ya "İpek En Yüksek Tür" ve Endonezce'ye "Ibraisam (Jenis sutera)" olarak çevrilmiştir. {cite:terminologyenc 5266}

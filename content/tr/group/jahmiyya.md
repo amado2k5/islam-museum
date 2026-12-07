@@ -2,8 +2,8 @@
 id: group/jahmiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/jahmiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/group/jahmiyya.md}
 ---
 
 ## Özet
@@ -25,3 +25,6 @@ Bu bölüm, Jahmiyye'nin rakiplerini tanımladığını sunar; açıklamaları k
 
 ## İslami İçerik Ansiklopedisi'nde
 Camiyye kartı, Jahm ibn Safvan el-Tirmihi'nin takipçileri olarak tanımlanır ve mezhebin ikinci yüzyılda Irak'ta ortaya çıktığını, ardından Horasan'a ve Müslümanlar arasında yayıldığını belirtir. Alimler kartı derecelere ayırmıştır; en sert olanlar Allah'ın isimlerini ve niteliklerini reddeden aşırılıkçılardır. Bunlara, inancın sadece bilgi olduğu, Kur'an'ın yaratılışı, cennet ve cehennemin yok edilmesi ve hizmetçinin eylemlerini yapmak zorunda olduğu iddiasıyla atfedilir {cite:islamenc 109/10467}. Kart, bu grubu eleştirel bir Sünni Selefi bakış açısından verilen kararlara göre yönetir; karta atfedilir ve müze tarafından benimsenmemiştir, burada rapor edilmemiştir. {cite:islamenc 109/10467}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Jahmiyyah" başlığı altında sunmakta ve "Tarikatlar ve Dinler" altında sınıflandırmaktadır. Başlığı İngilizceye "Jahmis", Urduca'ya "Jahmiyyah", Fransızcaya "Jahmites", İspanyolcaya "Yahmíah", Türkçeye "Cehmiyye" ve Endonezce'ye "Jahmiyyah" olarak çevrilmiştir. {cite:terminologyenc 46416}

@@ -2,9 +2,9 @@
 id: concept/yatim-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/yatim-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/yatim-fiqh.md}
 ---
 ## Özet
 
@@ -49,3 +49,6 @@ Hanefiler, Haneliler ve Şafii mezhebinden birine göre zengin ve fakir eşit ka
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, Şeriatın yetimlerin haklarına özen göstermeyi teşvik ettiğini ve bunları en iyi işler arasında saydığı belirtilir; yetimi ergenliğe ulaşmamış ve babasını kaybetmiş çocuk olarak tanımlar. Olgunluğa ulaştıktan sonra annesini veya babasını kaybeden hiç kimse dahil edilmez. {cite:islamenc 114/22442}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Yatim' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Orphan', Urduca'ya 'Yatim' ve Endonezce'ye 'Anak Yatim' olarak çevrilmiştir. {cite:terminologyenc 36605}

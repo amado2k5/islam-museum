@@ -2,8 +2,8 @@
 id: concept/testimony-shahada
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/testimony-shahada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/testimony-shahada.md}
 ---
 ## Tanım
 Dilsel terimlerle, tanıklık, kesin rapor, varlık ve tanıklık, yemin, itiraf ve Tanrı yolunda ölüm anlamına gelir. Hukuk terminolojisinde, yargı mahkemesinde başkasının diğerine karşı hakkının "Tanıklık ediyorum" ifadesiyle ifade edilmesidir. 'Bayyina' olarak adlandırılır çünkü belirsizliği netleştirir ve gerçeği ortaya çıkarır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10186} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10187} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10188}
@@ -101,3 +101,6 @@ Onlar dağınık olanlardır. Malikiler, evlilikte tanıkların dağılmasının
 
 ## Hisbah Sertifikası
 Bu, tanığın ilk kez taşıdığı bir tanıklığı vermesi gerektiği anlamına gelir; başvuranın talebi üzerine ya da dava açarak Allah'ın iyiliğini aramak ve zina, içki, hırsızlık, yol kapatma, zekat, kefaret, boşanma, üreme ve yoksullar için vakıf gibi tüm hak olarak yapılan işleri kabul ederek taşımaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10224} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10225}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Tanıklık" başlığı altında sunar ve "Fıkıh ve İlkeleri, sonra Yargı, sonra Tanıklık" olarak sınıflandırır. Başlığı İngilizceye "Tanıklık", Urduca'ya "Gawahi" ve Endonezce'ye "Kesaksian" olarak çevrilmiştir. {cite:terminologyenc 960}

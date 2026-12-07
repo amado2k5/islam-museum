@@ -2,8 +2,8 @@
 id: concept/yajuj-majuj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/yajuj-majuj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/yajuj-majuj.md}
 ---
 ## Özet
 İbn Kathir, Kahf Suresi üzerine yaptığı tefhitte, Dhu al-Qarnayn'a 'Gog ve Magog yeryüzünde yozlaştırıcılardır' dediğini belirtir; [[passage/quran-18-94|Kur'an 18:94]]. {cite:tafsir-ibn-kathir p. 2904}
@@ -29,3 +29,6 @@ Ka'b el-Ahbar hakkında, ayrılmadan önce barajı biraz kalana kadar yalayarak 
 ## Romanlar ve Yargıları
 El-Tebarani, Abdullah bin Amr'den bir marfu'da (marfu') Gög ve Magog'un Adem'in soyundan geldiğini ve aralarından kimsenin bin veya daha fazla soy bırakmadan ölmediğini anlatmıştır. İbn Kathir bu hadis hakkında garip, hatta reddedilmiş ve zayıf olduğunu söylemiştir. {cite:tafsir-ibn-kathir p. 2909}
 El-Salihi, anlatıcının adı okuma bölümünde geçmeyen bir rivayetten, Tanrı'nın peygamberi Gog ve Magog'a götürülen bir gecede gönderdiğini, onları Allah'ın dinine ve ibadetine davet ettiğini, ancak onların onu kabul etmediğini, çünkü Adem'in çocuklarından itaatsizlik edenlerle birlikte ateşte olduklarını anlatır. {cite:subul-huda-salihi p. 643}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi 'Gog ve Magog' başlığı altında listeler ve 'İnanç, sonra Son Güne İnanç, sonra Saatin İşaretleri' olarak sınıflandırır. Başlığı İngilizceye 'Gog and Magog', Urduca'ya 'Yakjuj Magog', Fransızca'ya 'Gog et Magog' ve Endonezce'ye 'Yakjuj dan Makjuj' olarak çevrilmiştir. {cite:terminologyenc 14944}

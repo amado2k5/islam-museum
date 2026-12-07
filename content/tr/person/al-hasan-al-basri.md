@@ -2,8 +2,8 @@
 id: person/al-hasan-al-basri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-hasan-al-basri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/al-hasan-al-basri.md}
 ---
 ## Özet
 Ebu el-Hasan el-Hasan ibn Yaşar el-Basri ve bir anlatıma göre babasının adı Qayruz'du. {cite:muruj-al-dhahab p.192}
@@ -110,3 +110,10 @@ El-Hasan El-Basri'nin "Allah'la konuşmak istiyorsan, Kur'an'ı oku," sözünü 
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, kendisinin güvenilir bir Tabi'i alimi, geniş bir hadis alimi olan, 21 yılında Medine'de doğmuş ve zamanında Basra halkının imamı ve ulusun alimi olarak anılan Al-Hasan ibn Yaşar al-Basri Abu Sa'id olduğu belirtilir {cite:islamenc 108/10158}.
+
+## 'Önemli Kişilerin Ölümü'nden
+## Haberleri
+Ömer bin Hubayre, El-Hasan el-Basri'ye Yezid'in Allah'ın halifesi olduğunu söyledi. Kendisinin fikrini sordu ve Yezid için Allah'tan korkması gerektiğini, ama Allah için korkmaması gerektiğini söyledi. {cite:wafayat-ihsan-abbas vol. 2 p. 71}
+
+## Kaynakta belirtilenler
+El-Hasan el-Basri, şüphesiz kesinlik olarak gördüğü şeyin, ölüm dışında kesinliğin olduğu bir şüpheye benzediğini söyledi. {cite:wafayat-ihsan-abbas vol. 2 p. 71} El-Hasan el-Basri, kralları alay eden bir adama, dünyayı ona benzeyen bir şekilde arayan kimsenin bunu görmediğini söyledi. {cite:wafayat-ihsan-abbas vol. 2 p. 72} Al-Hasan al-Basri, bir karat yiyen annesine onu atmasını söyledi çünkü kötü bir şeydi, annesi de onun yaşlandığını ve bunadığını söyledi. {cite:wafayat-ihsan-abbas vol. 2 p. 72}

@@ -2,8 +2,8 @@
 id: person/muawiya-ibn-yazid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muawiya-ibn-yazid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/muawiya-ibn-yazid.md}
 ---
 
 ## Özet
@@ -16,3 +16,11 @@ El-Suyuti, kendisinin doğru bir genç olduğunu ve halifeliğinin hasta olduğu
 Al-Mas'udi, kırk gün, bazıları ise iki ay hüküm sürdüğünü ve lakabının Abu Layla olduğunu belirtir. Ölümündeki farklar şunlardır: ona içki verildiği, bazıları burnunun ölümüyle öldüğünü ve bazıları bıçaklandığını söyler. {cite:muruj-al-dhahab p.70}
 
 Müze verileri: Doğum 43 Hicri ve ölüm 64 Ah, her ikisi de geleneksel ve ek kaynaklar gerektirir.
+
+## "Al-A'lam"dan
+
+El-Zerkali, babasının 64 Hicri'deki ölümünden sonra Şam'da bağlılık yemini ettiğini ve kırk gün ya da üç ay boyunca iktidarda kaldığını belirtir. {cite:al-aalam vol. 7 p. 263}
+
+Bir toplantı için namaz çağrısı emretti, halka hitap etti ve el-Dahhak bin Kays'ın halkı dua ederken bir halife ayağa kalkana kadar yönlendirmesini emretti. {cite:al-aalam vol. 7 p. 263}
+
+Kısa süre sonra, yirmi üç yaşında, varisi olmadan öldü ve kunya'sı Abu Leyla oldu. {cite:al-aalam vol. 7 p. 263}

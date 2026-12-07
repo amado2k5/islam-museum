@@ -2,8 +2,8 @@
 id: concept/manfaa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/manfaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/manfaa.md}
 ---
 ## Tanım
 Dilde fayda, faydalı olan her şeydir ve terminolojide, mülkü kullanarak elde edilen faydadır. Bir evde yaşayarak fayda elde edildiği gibi, bir hayvandan da onu binerek elde edilir. Verim, arazinin kira veya kira bedelinden elde edilen şeydir. El-Kalyubi, verimin belirli bir fayda olduğuna, faydanın ise özgül olmayan bir fayda olduğuna hükmetti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15071}
@@ -31,3 +31,6 @@ Hanefiler, Malikiler, Şafiiler ve Hanelilere göre bağışlar caizdir, ancak �
 
 ## Yardımlarda ilke izin
 Al-Fakhr al-Razi şöyle dedi: Faydalarda varsayılan izin verir, zararlarda ise yasaktır. Bunu birkaç nedenle destekledi; bunlar arasında Allah'ın yeryüzünde olanı kulları için yarattığı, yaratılışın bilgelik olduğu ve hikmetin muhtaçlara fayda sağladığı da var. Şeriat faydayı engelliyorsa, bundan zarar gelir. El-Zerkaşi, bu ilkeyi tartışmalı deliller arasında gösterdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15078} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15079} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15080}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Fayda" başlığı altında listeler ve "Fıkıh ve İlkeleri, ardından İşlemler, Satış ve Satış Koşulları" olarak sınıflandırır. Başlığı İngilizceye "Benefit", Urduca'ya "Menfaat" ve Endonezce'ye "Manfaat" olarak çevrilmiştir. {cite:terminologyenc 7073}

@@ -2,9 +2,9 @@
 id: concept/yawm-arafa-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/yawm-arafa-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/yawm-arafa-fiqh.md}
 ---
 ## Özet
 
@@ -66,3 +66,6 @@ Dik durma için önerilen dualar arasında Abdullah bin Amr'in hadisi vardır: "
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, Erafah Günü'nü Zul Hicce'nin dokuzuncu günü olarak tanımlar ve adının nedenini belirtir: Arafa'da durup insanların birbirini tanıması, Cebrail'in İbrahim'i Hac ile tanıştırdığı, bu günün Hac halkına lütuf yapıldığı gün olduğu ve Allah'ın onları bağışlama ve onurla tanıdığı belirtilir. Kartta, ulusun oybirliğiyle Arafah'ta durmanın Hac direği olduğu kabul edildiği; onu terk eden veya zamanından sonra geciktiren kişinin Hacı kaçırdığı ve Umre ayinlerini yaparak müciz olduğu belirtilir. Hac, onu karşılayanlar için zorunludur {cite:islamenc 105/1695}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş "Arafah Günü" olarak listelenmiştir ve "İnanç, sonra Allah'a İnanç, ardından İsimler ve Niteliklerin Tektanrıcılığı" olarak sınıflandırılmıştır. Başlığı İngilizceye "The Day of 'Arafah", Urduca'ya "Arafah Günü, Arafah Günü" ve Endonezce'ye "Hari Arafah" olarak çevrilmiştir. {cite:terminologyenc 7071}

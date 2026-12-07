@@ -2,8 +2,8 @@
 id: practice/salat-al-jumua
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/salat-al-jumua.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/practice/salat-al-jumua.md}
 ---
 ## Özet
 Cuma namazı, yetişkin Müslüman erkekler için bireysel bir zorunluluktur ve zamanı Cuma günü öğle namazı zamanıdır; Cuma haftanın son günüdür ve İslam öncesi dönemde Araplar Günü olarak adlandırılmıştır. Ka'b bin Luayy'nin bunu ilk kılan kişi olduğu ve ona Cuma adını verdiği rivayet edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18016} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18017}
@@ -28,3 +28,6 @@ Kartta, Cuma namazının her yetişkin, aklı başında ve yerleşik erkek için
 
 ## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
 Başka bir kartta Tanrı'nın Mekke şehirlerini, Ramazan aylarını ve Cuma günlerini lütuf ettiği ve o gün dua ve vaazların, Dhuhr yerine Dhuhr için verdiğinden daha büyük bir erdem taşıdığı belirtilir. Üçüncü kartta ise Cuma namazını, Tanrı'nın onu koruması ve yerine getirmesi için emrettiği açık bir ritüel olarak kabul eder ve büyük günahlar arasında mazeretsiz ihmal olarak kabul edilir. {cite:islamenc 114/22406} {cite:islamenc 114/22532}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu girişi "Cuma Namazı" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İbadet Fıkıhi, ardından Dua, ardından Cuma Namazı olarak sınıflandırılır." Başlığı İngilizceye "Cuma namazı", Urduca'ya "Cuma Namazı", Fransızcaya "La prière du vendredi (Salât Al Jumu'ah)", İspanyolcaya "Salat al-Yumu'a [La Oración del Viernes]), Türkçeye "Cuma Namazı" ve Endonezce'ye "Salat Jumat" olarak çevrilmiştir. {cite:terminologyenc 6882}

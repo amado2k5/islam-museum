@@ -2,8 +2,8 @@
 id: concept/shijaj-head-wounds
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/shijaj-head-wounds.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/shijaj-head-wounds.md}
 ---
 ## Tanım
 Al-shajaj, 'shajaj'ın çoğuludur ve 'shajaj' yüz veya baş ameliyatını ifade eder, vücudun başka hiçbir yerinde yapılmaz. 'al-shajjaj', 'shajaj'ın alın üzerindeki etkisidir. Hukukçuların kullanımı dilsel anlamdan sapmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9916}
@@ -36,3 +36,6 @@ Eğer argüman geçerli bir gerekçeyle beraat ederse, misilleme, tahmini arş v
 ## İntikam Nasıl Yerine Getirilir
 Davada tam bir ceza almak için yaranın uzunluğu ve genişliği bilinmeli, et yoğunluğu dikkate alınmamalıdır, çünkü kemik sınırı budur. Fail tüm kafasını temizlerse, meşcül yarasını herhangi bir taraftan ölçebilir ve haccın başına uymayabilir. Hanefi okuluna göre, maşcac, yarasının büyüklüğüne ulaşana kadar misilleme yapmayı ve sonra durmayı ya da kemere uyum sağlamayı seçebilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9922} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9923}
 Bu suç, "hayat dışı suçlar", "müdahale" ve "kan parası" olarak kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9922}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Shajaj' olarak listeler ve 'Other' olarak sınıflandırır. Başlığı İngilizceye 'Baş ve yüz yaraları', Urduca'ya 'Face and Head Wound', Fransızca'ya 'Balafres', İspanyolcaya 'Shiyayu' ve Endonezce'ye 'Syijāj' olarak çevrilmiştir. {cite:terminologyenc 1592}

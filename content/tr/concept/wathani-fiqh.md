@@ -2,8 +2,8 @@
 id: concept/wathani-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/wathani-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/wathani-fiqh.md}
 ---
 ## Özet
 Bir put, vücudu ahşap, taş veya başka bir şeyden yapılmış olan, pagan ise putlara tapan ve onlara bağlı olan putlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16604}
@@ -26,3 +26,6 @@ Paganların birbirleriyle evliliği çoğunluk tarafından geçerli kabul edilir
 
 ## Onun fedakarlığı ve avcılığı
 Paganların kurban edilmesi ve avları sadece balık ve çekirge olarak kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16614}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu girdi 'Pagan' olarak listelenmiş, 'İnanç, sonra İsimler ve Hükümler, ardından İnanç' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Putperest', Urduca'ya 'Pagan İbadeti' ve Endonezce'ye 'Paganis, Penyembah Berhala' olarak çevrilmiştir. {cite:terminologyenc 7120}

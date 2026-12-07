@@ -2,11 +2,11 @@
 id: place/aden
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/aden.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/aden.md}
 ---
 ## Özet
-Aden, Hint Okyanusu kıyısındaki Yemen [[place/yemen|'in güneyinde bir limandır]] ve deniz ticaret yolları üzerinde önemli bir merkez olmuştur. {cite:geonames-gazetteer}
+Aden, güneyde bir limandır [[place/yemen|Yemen]] Hint Okyanusu'nda ve deniz ticaret yollarında önemli bir merkezdi. {cite:geonames-gazetteer}
 
 ## Coğrafyacıların kitaplarında
 El-Makdisi buna 'Çin Koridoru' adını verdi ve ticaret yapmak isteyenlerin bunu Aden, Amman veya Mısır'da yapması gerektiğini söyledi. {cite:ahsan-al-taqasim pp.31-32}
@@ -21,3 +21,6 @@ Yaqut, 'Aden'i ünlü harfle anır, sonunda 'rahibe' ile bitirir, çünkü yaşa
 
 ## Müzenin Tanımı
 Aden Yaqut, kartta Hint Denizi'nin limanıdır ve ek yeri Abyan Makhilaf'tır; Yaqut'un tarif ettiği gibi fakir suyu, kendisinin de al-Maqdisi ve al-Hamdani'den gelen kartla bahsettiği ticari statüsüne karşılık gelir. Aden, Yaqut'un ayırt ettiği dağlık beşiğin yeridir. Bu kapıda Sana'a ile arasında altmış sekiz farsakh ve Sana'a kapısında altmış sekiz mil vardır, bu genellikle kartın noktalarında yaklaşık 300,0 km mesafededir.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Aden" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Aden" olarak çevrilmiştir. {cite:terminologyenc 76090}

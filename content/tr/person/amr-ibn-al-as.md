@@ -2,8 +2,8 @@
 id: person/amr-ibn-al-as
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/amr-ibn-al-as.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/amr-ibn-al-as.md}
 ---
 
 ## Genel Bakış
@@ -77,3 +77,6 @@ o alıyor [[person/tariq-al-suwaidan|Tariq Al-Suwaidan]] Amra programında [[wor
 
 ## Tariq Al-Suwaidan'ın 'Liderlik Hazırlık Akademisi'nde: Doğa ve Kurnazlıkla Lider
 Fotoğraflanmış iki liderlik akademisindeki liderlik derslerinde [[person/tariq-al-suwaidan|Tariq Al-Suwaidan]] Amran is the first example of a natural leader. [eos]([[work/leadership-development-academy-1-program|İlk Akademi]]، [[work/leadership-development-academy-2-program|İkinci Akademi]]) Hayatı boyunca lider olduğunu ve İslam'a geçişinden aylar sonra emredildiğini söylüyor [[event/expedition-of-dhat-al-salasil|Zincir Sırrı]], askerleri arasında Ebu Bekir ve Ömer de vardı. {cite:assabile-tareq-al-suwaidan leadership-development-academy-1/ep09 00:10:30} Al-Suwaidan'a göre, bu İslam'da liderliğin kıdemle hiçbir ilgisi olmadığının kanıtıdır. Bu, ile karşılaştırılır [[person/abu-dharr-al-ghifari|Abi Dharr]], en yaşlı Müslümanlar arasındaydı ve herhangi bir pozisyonda bulunmuyordu. {cite:assabile-tareq-al-suwaidan leadership-development-academy-1/ep09 00:16:00} {cite:assabile-tareq-al-suwaidan leadership-development-academy-2/ep06 00:39:30} Etki üzerine verdiği konferansta şöyle anlatıyor ki, [[person/umar-ibn-al-khattab|yaş]] Kurnaz bir Roma komutanı olan Artabun'u duyunca, Umar'ı ona gönderdi ve bunu kurnaz halkın birbirine duyduğu saygının bir işareti olarak gösterdi. {cite:assabile-tareq-al-suwaidan leadership-development-academy-1/ep19 00:21:30} {cite:assabile-tareq-al-suwaidan leadership-development-academy-1/ep19 00:22:00} Umar'ı Arapların ilk kurnazlığı olarak görür ve anlatılanlara göre Umar, onun yanında sığındığı anlatılır, [[event/plague-of-amwas|Emmaus Vebası]]. Amr, insanlar toplandığında vebanın yayıldığını gördü ve onları dağlara dağıttı. {cite:assabile-tareq-al-suwaidan leadership-development-academy-2/ep06 00:26:30} {cite:assabile-tareq-al-suwaidan leadership-development-academy-2/ep06 00:27:00} Bunlar, Al-Suwaidan'ın anısından eğitim bağlamında anlatılan romanlarıdır.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Amr ibn al-As" başlığı altında listeler ve "Önemli Kişiler" olarak sınıflandırır. Başlığı İngilizceye "'Amr ibn al-'As", Urduca'ya ise "Amr ibn al-As" olarak çevrilmiştir. {cite:terminologyenc 40795}

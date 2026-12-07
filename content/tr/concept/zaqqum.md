@@ -2,9 +2,21 @@
 id: concept/zaqqum
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/zaqqum.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/zaqqum.md}
 ---
+## Özet
+Seyyid Kutb, Zaqqum ağacının Kur'an gölgesinde olduğunu söylerken, bunun zalimler için bir sınav olduğunu söyler, tanımı ve yerinde duraklar. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## Zalimler için bir isyan
+Tanrı'nın bu ağacı suçlular için bir sınav haline getirdiğini söylüyor. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+Ateşin yargısında bir ağaç olduğu belirtilir ve şu şekilde ifade edilir [[passage/quran-37-64|İzin 64]] و [[passage/quran-37-65|Temizlik 65]]. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## Açıklama
+İnsanların şeytanların başlarını bilmediği belirtilir, ancak bu görüntü kesinlikle korkutucu ve sadece hayal etmek bile ürkütücüdür. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+Onların ondan yemek yediğini ve karınlarını doyurduğunu ve cehennemin kökünde büyüdükçe karınlarını yaktığını tasvir ediyor. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## Önceki metin
 ## Özet
 Zeqqum ağacı, Kur'an'da Safefat Suresi'nde cehennemin derinliklerinde yetişen, meyvesinin şeytan başlarına benzediği ve suçlular için bir sınav olarak tanımlanır. [[passage/quran-37-62|Temizlik 62]] Ki [[passage/quran-37-68|Sayfalar 68]]. Bu sayfa bir açıklama sunar [[person/sayyid-qutb|Seyyid Kutb]] O [[work/fi-zilal-al-quran|Kur'an'ın gölgesinde]] ve açıkladı [[person/al-zamakhshari|El-Zemakşari]] O [[work/al-kashshaf|El Feneri]]. {cite:fi-zilal-al-quran PDF pp. 3535-3536} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 906-907}
 

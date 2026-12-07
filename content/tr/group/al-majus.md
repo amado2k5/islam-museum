@@ -2,8 +2,8 @@
 id: group/al-majus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/al-majus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/group/al-majus.md}
 ---
 
 ## Özet
@@ -26,3 +26,6 @@ Kart, Magi'yi ateşe, güneşe ve aya tapan bir halk olarak tanımlar ve Magiani
 
 ## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
 Başka bir kartta, Zerdüşt ansiklopedisi, Zerdüşt tarafından kurulan eski bir Magian dini olarak tanımlanır; Zerdüşt'ün İsa'nın doğumundan yaklaşık 660 yıl önce, Kral Keshtasp ibn Harast'ın hükümdarlığı sırasında Azerbaycan'da doğduğu ve kitabının Zendevasta olarak adlandırıldığı belirtilir. Takipçilerine iki tanrı atfedilir: biri iyilik tanrısı Ahuramzda, ışığın efendisi, diğeri ise kötülük tanrısı Ahriman, karanlık tanrıdır. Ateşin kutsanması, Ahura Mazda'nın bir sembolüdür, ardından toprak, hava ve suyun kutsanması gelir. Bu, ansiklopedinin doktrinsel tanımıdır, Zerdüştlerin kendilerini tanımlaması değil. Kart, müzenin aktarmadığı bu din hakkında doktrinsel bir hüküm ekler. {cite:islamenc 109/10480}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Magi" başlığı altında listeler ve "Mezhepler ve Dinler" olarak sınıflandırır. Başlığı İngilizceye "Magians/Zerdüştler", Urduca'ya "Magi", Fransızcaya "Mazdéisme", İspanyolcaya "Mayus", Türkçeye "Mecus (Mecusiler)" ve Endonezce'ye "Majusi" olarak çevrilmiştir. {cite:terminologyenc 7497}

@@ -2,9 +2,9 @@
 id: place/al-baqi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/al-baqi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-baqi.md}
 ---
 ## Özet
 Al-Baqi', eski kaynaklarda Baqi' al-Gharqad olarak bilinir, şehir halkının mezarlığıdır. Yaqut, buranın şehrin içinde olduğunu söyler {cite:mujam-al-buldan-sader-1995 1 p.473} İbn Battuta, buranın doğusunda olduğunu ve çıkışın Bab al-Baqi' olarak bilinen bir kapıdan geçtiğini belirtir {cite:rihla-ibn-battuta-1958 p.75}. Türbenin müzede, Al-Samhudi'nin lehine belirttiği şeyi aktaran başka bir eşya daha vardır; bu da [[place/baqi-al-gharqad|Baqi' al-Gharqad]], ve bu yazı Yaqut ile İbn Battuta'nın söylediklerini birleştirir.
@@ -30,3 +30,6 @@ Burada okunan kaynaklar mezarın yapım tarihi veya sahneleri hakkında bilgi ve
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, El-Baqi'nin Peygamber zamanından beri Medine halkının ana mezarlığı olduğu belirtilir ve ayrıca arazisi 'Avsaj bitkisiyle kaplıymış olduğu için İnananlar Mezarlığı ve Baqi' al-Gharqad olarak adlandırılır. Burada on bin sahabenin gömüldüğü, ilki As'ad bin Zurarah Al-Ansari olduğu belirtilir. {cite:islamenc 103/5318}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Al-Baqi' başlığı altında listeler ve 'Yerler' olarak sınıflandırır. Başlığı İngilizceye 'Al-Baqī', Urduca'ya 'Baqi', Fransızca'ya 'Al Baqî' ve Türkçe'ye 'Bakî' olarak çevrilmiştir. {cite:terminologyenc 75891}

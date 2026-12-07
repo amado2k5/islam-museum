@@ -2,8 +2,8 @@
 id: concept/dawa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/dawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/dawa.md}
 ---
 
 ## Özet
@@ -28,3 +28,6 @@ Ansiklopedi, çağrıyı ve çağrıyı ilgili terimler içinde belirtir. {cite:
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, Tanrı'ya çağrıyı yaratılışın Yaratıcı ile tektelaş yapma, O'na ibadet etme, O'nun onlara ne yapmalarını emrettiğini, ne yapmaları gerektiğini ve sözde ve eylemde nelerden kaçınmaları gerektiğini açıklamaları çağrısı olarak tanımlar. Ayrıca bunun peygamberleri ve elçileri takip edenlerin yolu olduğunu belirtir. {cite:islamenc 114/22402}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Da'wah" olarak listelenmiş ve "Diğer" altında sınıflandırılmıştır. Başlığı Endonezce'ye "Undangan" olarak çevrilmiştir. {cite:terminologyenc 6346}

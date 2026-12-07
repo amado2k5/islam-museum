@@ -2,8 +2,8 @@
 id: practice/udhiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/udhiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/practice/udhiyya.md}
 ---
 ## Özet
 Hamza üzerinde damma veya kasra bulunan kurban, el-díye olarak adlandırılır ve çoğulu el-adhahi ve el-dahahidir; Şeriatta: kurban günlerinde Allah'a yaklaşmak için yakılan şey ve kurban günü onun adını taşır. Satış veya yemek için yakılan hiçbir şey yoktur, o günler dışında ne yakılan, ne akikah ne de riidelerin ödülü vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2864}
@@ -27,3 +27,6 @@ El-Nawawi, en zorunlu kanıtlardan bahseder: Peygamber'in fedakarlığı, kendis
 
 ## İslami İçerik Ansiklopedisi'nde
 Kurban kartı, Ramazan Bayramı günlerinde yakılan hayvanlar, yani develer, sığırlar ve koyunlar için kullanılan isimdir; bu kart, Bayram günü ve sonrasındaki üç gün ile sınırlıdır ve satış için kesilen, yenilen veya misafirleri onurlandırmak için kullanılanları hariç tutar. Dilde, Kurban Günü sabahı kesilen şeyin adı olduğu belirtilir {cite:islamenc 105/1643}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Kurban" başlığı altında listeler ve "Fıkıh ve İlkeleri, ardından İbadet Fıkıhi, ardından Dua, ardından Gönüllü Namaz ve Ramazan Bayramı Namazı" olarak sınıflandırır. Başlığı İngilizceye "Kurban hayvanı", Urduca'ya "Qurbani ka Janor" ve Endonezce'ye "Hewan Kurban" olarak çevrilmiştir. {cite:terminologyenc 4057}

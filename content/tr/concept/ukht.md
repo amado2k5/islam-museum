@@ -2,8 +2,8 @@
 id: concept/ukht
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ukht.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ukht.md}
 ---
 ## Tanım
 Kardeş (ukht). Kız kardeş, aynı baba ve anneden ya da onlardan birinin çocuğu olarak doğan kişidir; bu kelime aynı zamanda kız kardeş için bir kelime veya zarf için de kullanılabilir ve yasal kullanımı sözlükten farklı değildir. Süt kardeşi, annesi sizi emziren, annesini emziren, sizinle birlikte bekar bir kadını emziren ya da sizi emziren bekar bir erkeğin eşidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
@@ -14,3 +14,6 @@ Tam kız kardeş veya baba sabit bir pay veya yetiştirme (hücre) ile miras al�
 Rezervasyonda, kız kardeş kardeşten önce gelir, anneden sonra anlaşmayla gelir ve Hanefi olmayan okullarda babadan sonra gelir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
 Anne tarafındaki kız kardeş, diğer akrabalar gibi, miras dışında: sadece sabit bir payla miras alır, miras yoluyla değil; erkek erkek kardeşiyle anneden eşit paylaşır ve onunla birlikte alır; ondan miras kalan erkek varis tarafından, örneğin baba veya büyükbaba tarafından yasaktır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
 Süt kardeş: Bak, abla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu girdi 'kardeş' olarak listelenmiş, 'fıkıh ve ilkeleri, sonra miraslar, ardından sabit yükümlülükleri olanlar' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Sister', Urduca'ya 'sister', Fransızca'ya 'Soeur', İspanyolcaya 'Hermana' ve Endonezce'ye 'Saudara perempuan' olarak çevrilmiştir. {cite:terminologyenc 613}

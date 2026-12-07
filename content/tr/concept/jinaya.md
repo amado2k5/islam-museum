@@ -2,8 +2,8 @@
 id: concept/jinaya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/jinaya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/jinaya.md}
 ---
 
 ## Özet
@@ -19,3 +19,5 @@ Intikam (qisa), bir uzvun kesilmesi, yaralanması veya kasıtlı olarak bir fayd
 ## Kan parası ve para
 Diyah, parmaklar ve dişler dahil olmak üzere uzuvların görünümü ve Şeriat'ın kafatası için ne önerdiği için tahmin edilir ve böyle bir karar yoksa, adil bir yönetim vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6542} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6543} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6544}
 
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Soy Ağacı" başlığı altında listelemekte ve "Fıkıh ve İlkeleri, ardından Soy Bilimleri" olarak sınıflandırılmıştır. Başlığı İngilizceye "Felony/Capital Offense", Urduca'ya "Crime" ve Endonezce'ye "Kriminal" olarak çevrilmiştir; Jinayah». {cite:terminologyenc 8851}

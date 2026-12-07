@@ -2,8 +2,8 @@
 id: person/kaab-ibn-malik
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/kaab-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/kaab-ibn-malik.md}
 ---
 
 ## Özet
@@ -37,3 +37,6 @@ kaynak şöyle belirtiyor [[person/abu-ishaq-al-heweny|Abu Ishaq Al-Huwaini]] Ka
 
 ## Mostafa Hosni'nin "Anı Yaşa" programında
 Bahsetme [[person/mustafa-hosny|Mostafa Hosni]] Kaab bin Malik programının iki bölümünde [[work/ich-allahda|"Anı Yaşa"]]. Onuncu bölümde, sevinç anı hakkında, Kab'b'ın Tabük Savaşı'nı kaçırmasından sonra sahabelerin onu elli gün boykot ettiğini söyler. Tövbesi ortaya çıktığında, Peygamber ona doğumundan beri yaşadığı en güzel gün olduğunu bildirmiştir. Ka'b, tüm servetini Allah'a şükran olarak sadaka olarak vermeyi teklif eder; sevinçlerini doğru işlere dönüştürenlere örnek olur. {cite:assabile-mustafa-hosny ich-allahda/ep10 00:24:30} {cite:assabile-mustafa-hosny ich-allahda/ep10 00:25:00} Kesintide bahsettiği gün sayısı, İbn Hişam'a göre Ka'b'ın rivayetindeki elli geceyle örtüşür. {cite:ibn-hisham-saqqa 4/175-181} On ikinci yılda, Uhud'dan sonra birkaç yarayla Hamra al-Asad'a gittiği bildirilir. {cite:assabile-mustafa-hosny ich-allahda/ep12 00:26:00}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ka'b ibn Malik al-Ansari" başlığı altında listeler ve "Önemli Kişiler" olarak sınıflandırır. Başlığı İngilizceye "Ka'b ibn Mālik al-Ansāri", Urduca'ya ise "Ka'b ibn Malik al-Ansari" olarak çevrilmiştir. {cite:terminologyenc 40889}

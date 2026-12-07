@@ -2,12 +2,15 @@
 id: place/al-awali-medina
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/al-awali-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-awali-medina.md}
 ---
 
 ## Özet
-Kartta Al-Awali, Medine'de, aralarında hurma ağaçları ve meyve bahçelerinin de bulunduğu, çeşitli Ensar kabileleri için yerleşim yerlerinin yayıldığı bir mahalle olarak tanımlanmaktadır {cite:islamenc 103/5347}.
+Al-Awali kartı, burayı Medine'de birkaç Ensar kabilesinin yerleşim mahallelerinin olduğu, aralarında palmiye bahçeleri ve meyve bahçeleriyle serpiştirilmiş bir mahalle olarak tanımlar. {cite:islamenc 103/5347}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, El-Evali'nin Medine'de, Ensar kabilelerinin yerleşim yerlerinin, hurma ağaçları ve meyve bahçeleriyle iç içe geçtiği bir mahalle olduğu belirtiliyor. Peygamberin, Müslümanların Bedir zaferini El-Evali halkına elçi olarak Abdullah bin Ravaha'ya bildirdiği, İslam'dan önce orada Evs ve Hazrec arasında çatışmaların yaşandığı ve bazı Muhacirlerin orada yaşadığı ifade ediliyor {cite:islamenc 103/5347}.
+El-Awali kartı, Medine'de bir zamanlar birkaç Ensar kabilesinin yerleşim alanlarının olduğu, aralarında palmiye bahçeleri ve meyve bahçeleriyle serpiştirilmiş bir mahalle olarak bilinir. Peygamber'in, Müslümanların Bedr'deki zaferi hakkında Abdullah ibn Rawaha'yı Aliya halkına müjdeleme olarak gönderdiği ve İslam'dan önce Ews ile Hazraj arasında çatışmaların yaşandığı, bazı Mühacirlerin de oraya yerleştiği belirtilir {cite:islamenc 103/5347}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Awaali" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Al-'Awaali" olarak çevrilmiştir. {cite:terminologyenc 75929}

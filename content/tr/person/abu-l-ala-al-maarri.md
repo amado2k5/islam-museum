@@ -2,8 +2,8 @@
 id: person/abu-l-ala-al-maarri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-l-ala-al-maarri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/abu-l-ala-al-maarri.md}
 ---
 ## Özet
 Ebu el-Alaa Ahmed bin Abdullah ibn Sulayman al-Tanukhi al-Ma'arri, el-Ma'arra'dan kör bir dilbilimci şairdi. {cite:shadharat-dhahab p. 288-289}
@@ -48,3 +48,7 @@ Kitapları arasında kadınlar, ahlakları ve öğütleri üzerine "Tac al-Hurra
 İbn al-İmad, 'Şadharat al-Dhahab'da dilbilimci ve şair Ebu el-'Ala' el-Ma'arri Ahmad ibn Abdullah ibn Süleyman el-Tanukhi'nin ölümünü belirtir ve onu, el-Dhahabi'nin 'El-İbar'ından alıntı yaparak, sapkınlık, aşırı zekâ ve felsefi bir zihinsel olarak bilinen ünlü eserlerin yazarı olarak tanımlar. Seksen altı yaşındaydı ve üç yaşında bir jaggery geçirdi, görme yetisini kaybetti. {cite:shadharat-dhahab vol. 5 p. 209} Aynı yerde 'El-İbar' sözünü de aktarıyor: 'Belki İslam'da öldü, inançsızlıklarından tövbe etti ve şüphesi ondan uzaklaştı.' {cite:shadharat-dhahab vol. 5 p. 209} Bunlar El-Dhahabi ve İbn İmad'ın açıklamalarıdır, Müzenin kararı değildir.
 
 Daha sonra İbn Hallikan'dan, Ma'arrat'ta babasından ve Halep'te dilbilgisi uzmanı Muhammed ibn Abdullah ibn Sa'd'dan dilbilgisi ve dil öğrendiğini aktarır; şiirleri arasında beş ciltlik "Luzmaz ma la lilzam" ve "Düşüşün Işığı" adını verdiği "Saqat al-Zand" vardır. {cite:shadharat-dhahab vol. 5 p. 209}
+
+## 'Önemli Kişilerin Ölümü'nden
+## Eserleri
+Metinlerde, mum konusundaki Ebu el-Alaa el-Ma'arri'nin şiirlerinden dizeler yer aldı. {cite:wafayat-ihsan-abbas vol. 1 p. 398} Al-Sharif, Al-Tahir lakaplı Abu Ahmed Al-Mousawi'ye bir Fa'i şiiriyle övgü sundu. {cite:wafayat-ihsan-abbas vol. 1 p. 399} Oğlum Şerif Ebu Ahmed el-Musavi aynı şiirde başsağlığı diledi. {cite:wafayat-ihsan-abbas vol. 1 p. 399}

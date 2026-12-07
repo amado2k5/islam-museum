@@ -2,8 +2,8 @@
 id: concept/al-arsh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/al-arsh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/al-arsh.md}
 ---
 
 ## Genel Bakış
@@ -14,3 +14,6 @@ Kur'an, Taht'tan ilahi yükseliş ve yüceltme bağlamında bahseder. Doktrinsel
 
 ## Görünmez Dünyada
 Taht en büyük yaratıktır ve ona hükmeder. Merhametli Taht, O'na uygun şekilde kurulmuştur, nasıl olduğunu belirtmeden veya O'na herhangi bir benzerlik atfedilmeden.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Taht" başlığı altında listelenmiştir ve "İnanç, sonra Yüce Tanrı'ya İnanç, ardından Efendilik Tektanrıcılığı" olarak sınıflandırılmıştır. Başlığı İngilizceye "Taht", Urduca'ya "taht", Fransızca'ya "Trône", İspanyolcaya "Trono de Al-lah" ve Endonezce'ye "Arasy" olarak çevrilmiştir. {cite:terminologyenc 16535}

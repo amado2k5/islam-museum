@@ -2,8 +2,8 @@
 id: concept/taqiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/taqiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/taqiyya.md}
 ---
 ## Özet
 Ahmed Amin, "İslam Şafağı Taqiyya"da Şiilerin bağlı kaldığı öğretilere tamamlayıcı bir parça sunar; bu öğretiler onlar için gizli sistemdir. {cite:duha-islam p.876}
@@ -32,3 +32,6 @@ Yazar, Al-Tusi'nin ayakların silinmesi, geçici evliliğin yasaklanması ve kad
 Yazar, Ehl-sünnet kavramını sunar: Tekiye, zorunluluk anlarında sadece kâfirlere verilen bir tavizdir. El-İmran'dan ayeti, Tabari yorumlarını ve İbn Ketir'i aktarır ve takiyenin onlara karşı olan Müslümanlarla birlikte olduğunu, Şiilerin ise Mehdi ortaya çıkana kadar bunu sürekli bir zorunluluk haline getirdiğine inanır. {cite:sallabi-ali-vol2 p. 362} {cite:sallabi-ali-vol2 p. 363}
 
 Yazarın burada sunduğu şey, Şii tutumunun bir sunumu ve eleştirisi, müzenin hiçbir taraftan bir yargısını içermiyor.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami Terimler ve Sözlükler Ansiklopedisi çevrilmiş olup, bu madde "Taqiyya" başlığı altında sunulmakta ve "İnanç, sonra İsimler ve Hükümler, ardından İnancın Artışı ve Azalması" olarak sınıflandırılmıştır. Başlığı İngilizceye "Dissimulation", Urduca'ya "Taqiyya Karna", Fransızcaya "Péril / Prudence", İspanyolcaya "Prudencia, el cuidado" ve Endonezya'ya "Kepura-puraan" olarak çevrilmiştir. {cite:terminologyenc 46077}

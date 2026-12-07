@@ -2,8 +2,8 @@
 id: concept/asma-al-ali
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-ali.md}
 ---
 
 ## Özet
@@ -23,3 +23,6 @@ Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/qu
 Kart, 'Al-A'la' adını, Tanrı'ya yükselmenin tüm anlamlarının her yönüyle onaylanmasını ifade eden bir isim olarak tanımlar: kişinin kendisinin yükseltilmesi, statünün yükseltilmesi ve baskının yükseltilmesi. Ayrıca İbn Teymiyye, İbn el-Kayyim ve Sa'di'den de anlamıyla ilgili olarak alıntı yapar. {cite:islamenc 104/36279}.
 
 Kart, 'Al-Ali' adını her açıdan mutlak yüceliğe sahip olan kişi olarak tanımlar: yüce statü, boyun eğdirme ve kendini üstünlük. Ayrıca İbn Teymiyye, İbn el-Kayyim ve el-Seydi'den anlamı hakkında sözler de aktarılır. {cite:islamenc 104/36280}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş "Al-Ali" olarak listelenmiş ve "En Güzel İsimler" altında sınıflandırılmıştır. Başlığı İngilizceye "Al-'Alyy (Yüce)", Urduca'ya "Çok Yüksek", Türkçeye "El-Aliyy" ve Endonezce'ye "Al-'Aliy (Mahatinggi)" olarak çevrilmiştir. {cite:terminologyenc 176760}

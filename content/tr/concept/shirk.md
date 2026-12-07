@@ -2,30 +2,33 @@
 id: concept/shirk
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/shirk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/shirk.md}
 ---
 
 ## Özet
-يرى [[person/ibn-qayyim-al-jawziyya|ابن قيم الجوزية]] في منتخب «إغاثة اللهفان» أن الشرك أعظم الظلم، وأن دعاء الأموات والتوسل بهم وطلب الشفاعة منهم من أبوابه {cite:ighathat-lahfan-muntakhab p.8} {cite:ighathat-lahfan-muntakhab p.9}. ويقرر أن الشفاعة لا تُنال باتخاذ الشفعاء، بل بإذن الله ورضاه {cite:ighathat-lahfan-muntakhab p.12}.
+görüyor [[person/ibn-qayyim-al-jawziyya|İbn Kayyim al-Jawziyyah]] 'Kalplerin Rahatlaması' adlı seçkide, çoktanrıcılığın en büyük adaletsizlik olduğu, ölülere dua etmenin, onlardan aracılık istemenin ve onların aracılığını aramanın kapıları arasında olduğunu belirtir {cite:ighathat-lahfan-muntakhab p.8} {cite:ighathat-lahfan-muntakhab p.9}. Aracılığın aracı atamakla değil, Allah'ın izni ve izniyle sağlandığına karar verir {cite:ighathat-lahfan-muntakhab p.12}.
 
-## أصل الشرك عنده
-يحتج المؤلف بقوم نوح، وبالأصنام التي عبدوها بعد أن عكفوا على قبور صالحيهم {cite:ighathat-lahfan-muntakhab p.2} {cite:ighathat-lahfan-muntakhab p.3}. ويعدّ تعظيم القبور أقرب إلى النفوس من تعظيم الشجر والحجر، لأن الناس يعبدون بقلوبهم عند القبور ما لا يفعلونه في بيوت الله {cite:ighathat-lahfan-muntakhab p.4} {cite:ighathat-lahfan-muntakhab p.5}.
+## Çoktanrıcılığın kökeni onun için
+Yazar, Nuh halkını ve doğru adamlarının mezarlarına kendilerini adadıktan sonra tapılan putları aktarır {cite:ighathat-lahfan-muntakhab p.2} {cite:ighathat-lahfan-muntakhab p.3}. Mezarlara saygı, ağaçlara ve taşlara olan saygıdan çok ruhlara daha yakındır, çünkü insanlar Tanrı'nın evlerinde yapmadıkları şeyleri mezarlarda kalpleriyle taparlar {cite:ighathat-lahfan-muntakhab p.4} {cite:ighathat-lahfan-muntakhab p.5}.
 
-## الشفاعة عنده
-يبيّن المؤلف أن الشفاعة كلها لله، وأن الشفيع لا يشفع إلا بإذنه ولا يشفع إلا لمن يرضى عنه، وأن الشفاعة في القرآن مقيدة بالإذن والرضا {cite:ighathat-lahfan-muntakhab p.12} {cite:ighathat-lahfan-muntakhab p.13}. ويرى أن قياس الرب على الملوك الذين يُتوسط عندهم بالخواص قياس فاسد، وهو أصل شرك الخلق {cite:ighathat-lahfan-muntakhab p.12}.
+## Aracılık onun yanında
+Yazar, tüm aracılığın Allah için olduğunu, aracının yalnızca O'nun izniyle ve sadece hoşuna gittiği kişiler için aracılık ettiğini, Kur'an'daki aracılığın ise sadece izin ve rıza ile sınırlı olduğunu açıklar. {cite:ighathat-lahfan-muntakhab p.12} {cite:ighathat-lahfan-muntakhab p.13}. Tanrı'yı, niteliklerle arabuluculuk yapan krallarla karşılaştırmanın yozlaşmış bir benzetme olduğuna inanır; bu da çoktanrıcılığın kökenidir {cite:ighathat-lahfan-muntakhab p.12}.
 
-## للقارئ
-هذا رأي المؤلف، وبعض مواضعه في النسخة الرقمية مشوّش ويُراجع بالنسخة المطبوعة. ولم يُضف بعد تعريف الشرك عند العلماء عامة، وهو يحتاج مصادره الخاصة.
+## Okuyucu için
+Bu yazarın görüşüdür ve dijital versiyondaki bazı bölümleri karışık olup basılı versiyonda incelenebilir. Henüz şirk (çoktanrıcılık) tanımını genel olarak akademisyenlere göre eklememiştir ve bu tanım kendi kaynaklarını gerektirir.
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
 
-يروي الشيخ أن النبي أمر بقطع شجرة الرضوان، لقطع ذرة الشرك التي قد تأتي يوما فيجلس الناس تحتها ويقولون: هنا جلس رسول الله {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:38:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:39:00}. ويحكي قصة عمر في الجاهلية وصنم كان يعبده، وصبيّ سخر من صنم لا يأكل ولا يجيب ⁦(needs_source: تفاصيل القصة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:37:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:38:00}.
+Şeyh, Peygamber'in Ridwan ağacının kesilmesini, bir gün gelip insanların altında oturup şöyle diyeceğini rivayet eder; bu da Ridwan ağacının kesilmesini emretmişti {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:38:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:39:00}. İslam öncesi dönemde Umar'ın hikayesini, tapındığı bir putu ve ne yemeyen ne de cevap veren bir putu alay eden bir çocuğu anlatır ⁦(needs_source: تفاصيل القصة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:37:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:38:00}.
 
-ويذكر الشيخ أن إبراهيم كان يسخر ممن يشتري ما لا ينفع ولا يضر (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep04 01:09:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep04 01:10:00}. ويقول إن الله لا يغفر الشرك، ويغفر ما دونه لمن يشاء {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:17:30}.
+Şeyh, İbrahim'in fayda sağlamayan ya da zarar vermeyen şeyleri alanları alay ettiğini belirtir (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep04 01:09:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep04 01:10:00}. Şöyle der: Allah çürkülüğü affetmez, ama onun altındakı olanı istediği için affeder {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:17:30}.
 
-## من سلسلة «نفحات رمضانية» ⁦(آفات اللسان)⁩ لعمر عبد الكافي
-في حلقة عن التوجه بالدعاء لغير الله يقول الشيخ إن من الناس من يشركون من حيث لا يشعرون، ويعدّ دعاء غير الله لونًا من ألوان الشرك، ويدعو إلى إخلاص التوحيد والعقيدة لله. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:00:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:11:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:12:00} ويرى أن من يسأل المدفون في ضريح حاجته يسأل بشرًا لا يملك لنفسه شيئًا. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:03:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:03:30} وتفصيل ذلك في [[practice/dua|الدعاء]].
+## Omar Abdelkafi'nin "Ramazan Esintileri" (Dil Sıkıntıları) serisinden
+Allah'tan başka birine dua etmek için yönelmekle ilgili bir bölümde, Şeyh, bazı insanların başkalarıyla partnerlerini algılamadıkları yerlerde ilişkilendirdiğini söyler. Allah'tan başka bir dua, çürteliğin bir biçimi olarak kabul edilir ve tek tanrıcılıkta samimiyet ile Allah'a inanmayı çağrır. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:00:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:11:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:12:00} İhtiyacının tapınağında gömülen kişiye soran kişinin, kendisi için hiçbir şeye sahip olmayan bir insanı istediğine inanır. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:03:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep02 00:03:30} Ve bununla ilgili detaylar [[practice/dua|Dua]].
 
 ## İslami İçerik Ansiklopedisi'nde
-تصف البطاقة الشرك بالله بأنه أعظم ذنب عصي الله به وبأنه ينافي الإيمان بالله وتوحيده، وتعرّف حقيقته باتخاذ شريك أو ند مع الله في الربوبية أو العبادة أو الأسماء والصفات، وبأن يصرف العبد حقًا من حقوق الله أو نوعًا من العبادة لغيره. {cite:islamenc 114/22473} {cite:islamenc 114/20755}
+Kart, Allah'a ortaklık kurmayı Allah'ın itaatsizlik ettiği en büyük günah olarak tanımlar ve Allah'a ve O'nun birliğine olan inanca aykırı olarak tanımlar. Kartın gerçekliği, Allah'a egemenlik, ibadet veya isimler ve niteliklerde eş veya eşit bir eş almak ve Allah'tan bir hak ya da ibadet biçimini başkalarına yönlendiren bir hizmetkar olarak tanımlanır. {cite:islamenc 114/22473} {cite:islamenc 114/20755}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilen İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Shirk" başlığı altında listeler ve "İnanç, sonra İsimler ve Hükümler, ardından İslam'ın Geçersizleştiricileri" olarak sınıflandırır. Başlığı İngilizceye "Polyteism", Urduca'ya "Shirk", Fransızcaya "Association / Polythéisme (Chirk)", İspanyolca'ya "Al-shirk", Türkçe'ye "Şirk" ve Endonezce'ye "Syirik" olarak çevrilmiştir. {cite:terminologyenc 4062}

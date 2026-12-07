@@ -2,9 +2,9 @@
 id: concept/rusgh-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/rusgh-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/rusgh-fiqh.md}
 ---
 ## Tanım
 Dilsel olarak, bilek ön kol ile avuç içi arasında, ayrıca bacak ile ayak arasında yer alan bir insan eklemidir. Toynak ile fonksiyon bağlantısı arasında daralan pozisyonda bulunan bir hayvandır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8731} Al-Nawawi şöyle dedi: Bilek, avuç içi eklemdir ve iki ucu vardır; bunlar iki kemiktir: başparmak ve dirsek yanındaki kemik, serçe parmağın yanındaki ise ayak bileğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8731} Hukukçular, abdest almanın başında yıkanması emredilen elin sınırlarını, tayammum sırasında silmeyi ve hırsızlıkta kesmeyi belirtirken dirsekler ve bileklerden bahsederler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8731}
@@ -17,3 +17,6 @@ Hukukçular, Allah'ın silmesini emrettiği ellerin sınırı konusunda farklı 
 
 ## Hırsızlıktaki kesik yeri
 Bölge hukukçuları, hırsızlık hakkının sağ elin bilekten kesilmesi olduğunu savunmuşlardır; çünkü metin eli kesmek anlamına gelir; eli bilek, dirsek veya omuzdan kesmek olabilir. Bu belirsizlik, Peygamber'in bilekten kesilmesini emrettiği açıklamasıyla ortadan kaldırılmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8733} Bu önlemin kesin olduğunu ve cezalarda sadece kesin olanların alınması gerektiğini söylediler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8733}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Rasgh' olarak listelenmiş ve 'Other' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Wrist', Urduca'ya 'Rasagi Hadi', Fransızca'ya 'Poignet, cheville, tarse,paturon, entrave, abot', İspanyolcaya 'Rusug (muñeca o tobillo)' ve Endonezce'ye 'Pergelangan tangan' olarak çevrilmiştir. {cite:terminologyenc 8707}

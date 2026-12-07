@@ -2,8 +2,8 @@
 id: person/nafi-al-madani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/nafi-al-madani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/nafi-al-madani.md}
 ---
 ## Özet
 Ebu Ruveym Nafi' ibn Abdülrahman ibn Ebu Rahman ibn Ebi Nu'aym, Medina'nın özgür katili, yedi okuyandan biridir; el-Esma'i, hadis âlimi Ebu Nu'eym'in 'Tarih İsfahan'da anlattığı üzere, kökeninin İsfahan'dan olduğunu söylemiştir. {cite:wafayat-ayan}
@@ -13,4 +13,10 @@ Medine halkının başlıca şivayetçisiydi; halk onları okumaya başladı ve 
 
 ## İletim zinciri ve İbn el-Cezeri tarafından okunması
 
-İbn al-Jazari ona Ebu Ruveym demiştir ve ayrıca Ebu el-Hasan, Nafi ibn Abdülrahman ibn Ebi Nuaym el-Leythi, onların özgür köleleri olarak da söylenir. [[person/abu-jafar-al-qari|Ebu Ca'fer]], Abdülrahman ibn Hurmuz el-A'raj, Müslüman ibn Jundub, İbn Şihab al-Zuhri, Salih ibn Khawat, Şeybah ibn Nasah ve Yezid ibn Roman dahil olmak üzere yetmiş Tabi'in'in altında eğitim görmüştür. Onun aktarım zinciri İbn Abbas, Ebu Huraira ve İbn Ayeş [[person/ubayy-ibn-kab|üzerinden Ebu bin Ka']] b'a, İbn Abbas'tan [[person/zayd-ibn-thabit|Zayd bin Tebit]]'e ve oradan Peygamber'e kadar uzanır. {cite:nashr-dahman-damascus-1345-v1 p. 121} Doğru görüşe göre 169 Hicri yılında öldüğü, yaklaşık 70 Hicri civarında, aslen İsfahanlı doğduğu ve çok koyu tenli olduğu belirtilir. Medine'de okuma başkanı olarak atandı ve Tabinin ardından halk oybirliğiyle ona onay verdi, yetmiş yıldan fazla öğretmenlik yaptı. {cite:nashr-dahman-damascus-1345-v1 p. 122} Malik ibn Anas'ın Medine halkının ayetinin Sünnet olduğunu söylediği rivayet edilir, bu yüzden ona sorulmuştu: Nafi'nin okuması mı? O da şöyle dedi: Evet; ve Ahmed bin Hanbal oğluna, kendisi için en sevilen ayetin Medine halkının okuması olduğunu; değilse Asim'in okuması olduğunu söylemişti. {cite:nashr-dahman-damascus-1345-v1 p. 122} Rivayetçileri [[person/qalun|Kalun]] ve [[person/warsh|Varş]]'tı, İbn el-Cezari ise onun okuması için yüz kırk dört yol saydı. {cite:nashr-dahman-damascus-1345-v1 p. 121}
+İbn al-Jazari ona Ebu Ruveym demiştir ve ayrıca Ebu el-Hasan, Nafi' ibn Abd al-Rahman ibn Abi Nu'aym al-Laythi, onların özgür bırakılmış köleleri el-Madani olarak da söylenir. Yetmiş Tabi'in'in altında eğitim görmüştür, bunlar arasında [[person/abu-jafar-al-qari|Abu Jaafar]] Abd al-Rahman ibn Hurmuz al-A'raj, Muslim ibn Jundub, Ibn Shihab al-Zuhri, Salih ibn Khawat, Shaybah ibn Nasah, Yazid ibn Roman ve onun aktarım zinciri İbn Abbas, Ebu Huraira ve İbn Ayyash'a kadar uzanır [[person/ubayy-ibn-kab|Ebu bin Ka'b]], ve İbn Abbas'a [[person/zayd-ibn-thabit|Zaid bin Thabit]], sonra Peygamber'e. {cite:nashr-dahman-damascus-1345-v1 p. 121} Doğru görüşe göre 169 Hicri yılında öldüğü ve yaklaşık 70 Hicri yıllarında doğduğu belirtilir. Aslen İsfahanlıydı, çok koyu tenliydi ve Medine'deki ilave liderliği ona geldi; Tabi'in'den sonra halk oybirliğiyle onu kabul etti. Orada yetmiş yıldan fazla öğretmenlik yaptı. {cite:nashr-dahman-damascus-1345-v1 p. 122} Malik ibn Anas'ın Medine halkının ayetinin Sünnet olduğunu söylediği rivayet edilir, bu yüzden ona sorulmuştur: Nafi'nin okuması mı? O da şöyle dedi: Evet; ve Ahmed bin Hanbal oğluna şöyle demiştir: Onun için en sevilen okumalar Medine halkının okumalarıdır; eğer değilse, Asim'in okumasıdır. {cite:nashr-dahman-damascus-1345-v1 p. 122} Ve vizyonu [[person/qalun|Qalon]] و [[person/warsh|atölyeler]] İbn al-Jazari okumak için yüz kırk dört zincir iletişim saydı. {cite:nashr-dahman-damascus-1345-v1 p. 121}
+
+## "Al-A'lam"dan
+
+El-Zerkali, onu Medine'nin önde gelen takipçilerinden biri olarak görür; dini fıkıh alimi, liderliği olarak kabul edilen, sık sık hadis anlatıcısı, güvenilir ve tüm rivayetlerinde hata yaptığı bilinmeyen biridir. {cite:al-aalam vol. 8 p. 5}
+
+Daylamit kökenli olduğu ve soyu bilinmeyen bir soy olduğu belirtilmektedir. {cite:al-aalam vol. 8 p. 5}

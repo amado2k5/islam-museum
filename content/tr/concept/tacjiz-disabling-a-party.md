@@ -2,8 +2,8 @@
 id: concept/tacjiz-disabling-a-party
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tacjiz-disabling-a-party.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tacjiz-disabling-a-party.md}
 ---
 ## Özet
 Bunu imkansız kılmak, bir kişiyi yetersizlikle ilişkilendirmektir ve hukukçular bunu sadece iki durumda kullanmıştır: makamları yetersiz hale getirmek ve taraflardan birinin delil sunamaması. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5383}
@@ -18,3 +18,6 @@ Malikis çoğunlukla şu terimi kullandı: Hakimin davacıya delil sunması içi
 
 ## Yönlendirme
 'Yazı' ve 'dava' terimleriyle ilgili detaylar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5384}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Ta'jiz" olarak listelenmiştir ve "fıkıh ve ilkeleri, sonra işlemlerin fıkıhı, ardından özgürleşme" olarak sınıflandırılmıştır. Başlığı İngilizceye "Impotence/Inability" olarak, Urduca'ya ise "Ta'jiz: çaresiz, yetersiz, hiçbir iş yapamayan bir şey yapamıyor" olarak çevrilmiştir. Fransızca'da "Incapacité", İspanyolca'da "Al-ta'yiz (incapacidad, impotencia, insolvencia)" ve Endonezce'de "Mengaku tidak mampu" olarak çevrilmiştir. {cite:terminologyenc 4329}

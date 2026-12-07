@@ -2,77 +2,80 @@
 id: place/taif
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/taif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/taif.md}
 ---
 
 ## Genel Bakış
-Taif, Arap Yarımadası'nda, Mekke'nin güneydoğusunda yer alan bir şehirdir. Erken İslam döneminde [[group/thaqif|Sakif kabilesine aitti. İslam Ansiklopedisi'ne göre, günümüzde Suudi Arabistan'ın dördüncü büyük şehri olup, Mekke ile]] [[place/riyadh|Riyad]] arasındaki yolun kavşağında yer almaktadır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+Taif, Arap Yarımadası'nda, Mekke'nin güneydoğusunda yer alan bir kasabadır ve İslam'ın ilk günlerinde bir kabileye aitti [[group/thaqif|Kültür]]. İslam Ansiklopedisi, bugün Suudi Arabistan Krallığı'nın dördüncü en büyük şehri olduğunu, Mekke ile arasındaki yol kavşağında yer aldığını belirtmektedir.[[place/riyadh|Riyad]]. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-## Konum ve iklim
-[[place/mecca|Mekke'den]] buraya yolculuk, güzergaha bağlı olarak iki veya üç gün sürerdi. Şehir, Saravat Dağları'nda, deniz seviyesinden 1680 metre (5500 fit) yükseklikte yer almaktadır. Alimler coğrafi konumu konusunda farklı görüşlere sahiptir; bazıları onu Necd'de [[place/najd|, diğerleri ise]] [[place/hijaz|Hicaz'da]] konumlandırır. Ilıman yaz iklimi, onu Batı Arabistan'ın yaz başkenti yapmıştır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+## Konum ve İklim
+Oraya yapılan yolculuk ise [[place/mecca|Mekke]] Eskiden güzergaha bağlı olarak iki ya da üç gün sürerdi. Kasaba, Sarat Dağları'nda, deniz seviyesinden 1680 metre, yani 5500 feet yükseklikte yer almaktadır. Kitaplar bölgeye göre değişiklik gösterir; bazıları burayı [[place/najd|Najd]], ve bazıları içeri giriyor [[place/hijaz|Hicaz]]. Ilıman yaz iklimi, adanın batı kısmının yaz başkenti olmasını sağlamıştır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
 ## Vadiler ve Yasak Vadi
-Taif, çevresi vadilerle çevrilidir; bunların en önemlisi, Taif'in bulunduğu Vajj vadisidir ve bu vadi, İslam'dan önce Taif'e adını vermiştir. Peygamber ile Sakif arasındaki anlaşmada, bu vadinin kutsal alan, yani yasaklanmış toprak ilan edildiğine dair bir madde yer almıştır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+Taif, vadilerle çevrilidir; bunların en önemlisi, bulunduğu vadi olan ve İslam'dan önce adlandırılan bir vadidir. Peygamber ile Thaqif arasındaki anlaşmada, bu vadiyi kutsal toprak olarak ilan eden bir madde, yani yasak toprak olarak ilan edilmiştir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-## duvarlar ve kaleler
-İslam'dan önce, şehrin etrafına kerpiçten bir duvar inşa edilmişti. Anlatılar, bu girişimin ve finansmanın [[place/hadramawt|Hadhramaut'tan Taif'e göç eden bir tüccara ait olduğunu belirtiyor]]. Şehrin İslam'dan önce de kaleleri vardı, ancak bunların kökeni tartışmalıdır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+## Duvarlar ve Kaleler
+İslam'dan önce, kasabanın etrafına çamurdan bir duvar inşa edilmiştir. Anlatımlar, girişim ve finansmanı Taif'e göç eden bir tüccara atfeder. [[place/hadramawt|Hadramout]]. Kasabanın İslam'dan önce de kaleleri vardı ve kökeni tartışmalı bir konudur. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-Bir rivayete göre, ilk kale, Sakif ve Kureyş'in İran'a yaptığı ortak bir ticaret yolculuğuyla bağlantılıdır; bu yolculuğa [[person/ghaylan-ibn-salama|Gaylan ibn Salama el-Sakafi]] ve [[person/abu-sufyan-ibn-harb|Ebu Sufyan katılmıştır]]. Hüsrev, Gaylan ile birlikte yetenekli bir inşaatçı göndermiş ve bu kişi, kaynakların kale veya hisar olarak adlandırdığı ilk kaleyi inşa etmiştir. Her iki adam da daha sonra Peygamber'in sahabeleri olmuştur. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+İlk kaleyi Thaqif ve Kureyş'ten Pers'e ortak bir ticaret yolculuğuna bağlayan bir anlatıda, [[person/ghaylan-ibn-salama|Ghailan bin Salama Al-Thaqafi]] و [[person/abu-sufyan-ibn-harb|Abu Sufyan]]. Bunun üzerine Khosrow, Ghilan ile birlikte yetenekli bir inşaatçı gönderdi ve ilk kaleyi inşa etti; kaynaklar buna Atma veya Kale adını vermiştir. İki adam daha sonra Peygamber'in yoldaşları oldular. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-Kalenin asıl yerinin belirlenmesinde rekabet eden bir iddia, kalenin daha önceki bir nesle, sahabe [[person/urwa-ibn-masud|Urva ibn Mes'ud'un babası]] [[person/masud-ibn-mutib|Mes'ud ibn Mu'attib'e atfedilmesidir]]. Hem Gaylan hem de Mes'ud, Sakif konfederasyonundan olup aynı kabileye, Beni Mu'attib'e mensuptular. Konfederasyon, rakip bir kol olan Beni Malik'e karşı savaştı. Makalede, Mes'ud'un Yathrib'deki bir arkadaşı olan [[person/uhayha-ibn-al-julah|Uhayhah ibn al-Jallah'tan askeri yardım istediği]], ancak onun yerine yanında yetenekli bir müstahkem ev (atam) inşaatçısı gönderdiği ve bu kişinin Taif'teki ilk müstahkem evi inşa ettiği belirtiliyor. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+Kalenin üstünlüğüyle rekabet eden bir davada, bu dava önceki bir nesle atfedilir [[person/masud-ibn-mutib|Mesud bin Mu'tab]] Yoldaşın babası [[person/urwa-ibn-masud|Urwah ibn Mas'ud]]. Ghaylan ve Mas'ud, hem Thaqif'ten Al-Ahlif'ten hem de aynı kabileden, Banu Mu'tab'tandı. Al-Alfalar, rakip bir kol olan Banu Malik ile savaştılar. Makalede, Mas'ud'un Yathrib'deki bir arkadaşından askeri yardım istediği belirtiliyor, [[person/uhayha-ibn-al-julah|Ahiha bin Al-Jallah]], bu yüzden yanında Tam'ları inşa etmekte yetenekli bir inşaatçı gönderdi ve Taif'te ilk Tam'ı onun için inşa etti. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
 ## Bu girişin sınırları
-Ansiklopedi makalesinin kasabanın meyve bahçeleri, vadileri, köyleri ve sonraki tarihine ilişkin aşağıdaki sayfaları taranmış kopyada hasar görmüş ve bu nedenle okunamaz durumdadır; bu yüzden bunlardan hiçbir şey buraya dahil edilmemiştir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 131}
+Kasabanın meyve bahçeleri, vadileri, kayıpları ve sonraki tarihi hakkında ansiklopedi makalesinin sonraki sayfaları, mevcut taranmış versiyonda hasar görmüş ve okunamıyor, bu nedenle burada hiçbir şey belirtilmemektedir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 131}
 
 ## Genel Bakış
-Mekke'nin güneydoğusunda yer alan dağlık bir şehir; 619 yılında Peygamberimiz tarafından ziyaret edilmiş ve 630 yılında kuşatılmıştır.
+Mekke'nin güneydoğusunda, Peygamber tarafından 619 yılında ziyaret edilen ve 630 yılında kuşatılan dağlık bir şehir.
 
 ## Konum
-Yaklaşık koordinatları 21.27 Kuzey ve 40.42 Doğu'dur {cite:geonames-gazetteer}.
+Yaklaşık koordinatları 21.27 K ve 40.42 E'dir. {cite:geonames-gazetteer}.
 
 ## Müzede
-Müzenin bu yerle ilgili materyalleri şunları içeriyor: orada gerçekleşen olaylar: 4, orada doğan kişiler: 5, orada ölen kişiler: 1, orayı ziyaret eden kişiler: 1, orada yaşayan gruplar: 1.
+Müzenin bu yerle ilgili materyalleri şunları içerir: Orada gerçekleşen olaylar: 4, Orada doğanlar: 5, Orada ölenler: 1, Ziyaret edenler: 1, Burada yaşayan topluluklar: 1.
 
-### İçinde gerçekleşen olaylar
-- [[event/journey-to-taif|Peygamberin Taif'e gidişi]] (619 MS)
-- [[event/battle-of-hunayn|Huneyn Muharebesi]] (MS 630)
-- [[event/siege-of-taif|Taif Kuşatması]] (MS 630)
-- [[event/demolition-of-al-lat|El-Lat'ın Yıkımı]] (630 MS)
+### Orada gerçekleşen olaylar
+- [[event/journey-to-taif|Peygamber'in Taif'e Gidişi]] ⁦(619م)⁩
+- [[event/battle-of-hunayn|Hunayn Muharebesi]] ⁦(630م)⁩
+- [[event/siege-of-taif|Taif Kuşatması]] ⁦(630م)⁩
+- [[event/demolition-of-al-lat|Al-Lat'ın Yıkımı]] ⁦(630م)⁩
 
 ### Orada doğanlar
-- [[person/uthman-ibn-affan|Osman ibn Affan]]
-- [[person/abd-yalil-ibn-amr|Abd Yalil ibn Amr]]
-- [[person/al-mughira-ibn-shuba|El-Muğira ibn Şuba]]
-- [[person/urwa-ibn-masud|Urwah ibn Mas'ud al-Thaqafi]]
-- [[person/uthman-ibn-abi-al-as|Osman ibn Abi el-As]]
+- [[person/uthman-ibn-affan|Osman bin Affan]]
+- [[person/abd-yalil-ibn-amr|Abd Yaleel bin Amr]]
+- [[person/al-mughira-ibn-shuba|El-Muhira bin Şuba]]
+- [[person/urwa-ibn-masud|Urwah bin Mas'ud al-Thaqafi]]
+- [[person/uthman-ibn-abi-al-as|Osman bin Ebi el-As]]
 
-### Olayda ölenler
-- [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]
+### İçinde ölenler
+- [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]
 
-### Onu hedef alanlar
-- [[person/zayd-ibn-amr|Zayd ibn Amr]]
+### Kim gerçekten kastetti
+- [[person/zayd-ibn-amr|Zaid bin Amr]]
 
-### Orada yaşayan gruplar
-- [[group/thaqif|Sakif]]
+### Orada yaşayan topluluklar
+- [[group/thaqif|Kültür]]
 
 ## Bu sayfa neleri kapsıyor
-Bu sayfa, müzenin mekanla ilişkilendirdiği olayların, kişilerin ve binaların bir derlemesidir ve mekanın eksiksiz bir tarihsel açıklaması değildir; mekanın ve tarihinin orijinal kaynaklardan elde edilen açıklaması, gelecek bölümlerde eklenecektir.
+Bu sayfa, müzenin mekâna bağlandığı olaylar, kişiler ve binalar için kapsamlı bir açıklamadır; tam bir tarihsel açıklama değildir; yerin ve tarihinin orijinal kaynaklardan bir açıklaması gelecekteki bölümlerde eklenecektir.
 
-## Kapalı nektarın girişinde
-[[group/thaqif|Thaqif]], Adnan kabilelerinin dağıtımı sırasında Taif'e yerleşti {cite:mubarakpuri-raheeq p.22} ve Araplar, Manat'tan sonra Taif'teki [[object/al-lat|Al-Lat'ı ele geçirdi {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}]].
+## Mühürlü nektarın önünde
+o yaşadı [[group/thaqif|Kültür]] Adnani kabilelerinin dağılımında Taif'in {cite:mubarakpuri-raheeq p.22}, ve Araplar ele geçirdi [[object/al-lat|Al-Lat]] Manat'tan sonra Taif'te {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
 ## Tomurcuklar için
-Taif, Mekke'nin güneydoğusunda yer alan dağlık bir şehirdir. Peygamber Muhammed, 619 yılında Mekke'ye yaptığı yolculuk sırasında burayı ziyaret etmiş ve 630 yılında kuşatılmıştır. Fethedilmesinin ardından Lat putu burada yıkılmıştır. Yaklaşık koordinatları 21.27° Kuzey enlemi ve 40.42° Doğu boylamıdır.
+Taif, Mekke'nin güneydoğusunda dağlık bir şehirdir. Peygamber, 619 yılında buraya gittiğinde ziyaret etmiş ve 630 yılında kuşatılmıştır. Al-Lat heykeli fetihinden sonra burada yıkılmıştır. Yaklaşık koordinatları 21,27° Kuzey ve 40,42° Doğu'dur.
 
 ## Kaşifler için
-Taif, Mekke'nin güneydoğusunda, yaklaşık 21.27° Kuzey enlemi ve 40.42° Doğu boylamında yer alan dağlık bir şehirdir. Peygamber Muhammed, destek aramak için yaptığı sefer sırasında 619 yılında burayı ziyaret etmiştir. 630 yılında Huneyn Savaşı'ndan sonra kuşatılmış ve fethedildiği yıl Al-Lat putu burada yıkılmıştır. Müzenin sergileri, Taif'te meydana gelen olaylar (Peygamberin Taif'e yolculuğu, Huneyn Savaşı, Taif kuşatması ve Al-Lat putunun yıkılması) hakkında bilgilerin yanı sıra, burada doğanlar, ziyaret edenler ve burada yaşayan topluluklar hakkında da bilgiler içermektedir.
+Taif, Mekke'nin güneydoğusunda dağlık bir şehirdir ve koordinatları yaklaşık 21.27° kuzey ile 40.42° doğudadır. Peygamber, yardım aramak için 619 yılında burayı ziyaret etmiş ve Hunayn'dan sonra 630 yılında kuşatılmıştır; burada al-Lat heykeli fethedildiği yıl yıkılmıştır. Müzenin materyalleri arasında orada gerçekleşen olaylar—Peygamber'in Taif'e gidişi, Hunayn Muharebesi, Taif kuşatması ve al-Lat'ın yıkımı—orada doğanlar, ziyaret edenler ve yerleşim yerleri yer almaktadır.
 
 ## Öğrenenler İçin
-Taif, Mekke'nin güneydoğusunda, yaklaşık 21.27° Kuzey enlemi ve 40.42° Doğu boylamında yer alan dağlık bir şehirdir. Peygamber Muhammed, destek ve sığınak arayışıyla yaptığı yolculuk sırasında 619 yılında burayı ziyaret etmiştir. Huneyn Savaşı'nın ardından 630 yılında kuşatılmış ve fethedildiği yıl Al-Lat putu burada yıkılmıştır. Müzenin sergileri, burada gerçekleşen dört önemli olayı (Peygamberin Taif yolculuğu, Huneyn Savaşı, Taif kuşatması ve Al-Lat putunun yıkılması) ve ayrıca şehirde doğan, ölen veya şehri ziyaret edenler ile burada yaşayan topluluk hakkında bilgileri kapsamaktadır.
+Taif, Mekke'nin güneydoğusunda dağlık bir şehirdir ve yaklaşık koordinatları 21,27° kuzey ile 40,42° doğudadır. Peygamber, yardım ve sığınak aramak için 619 yılında burayı ziyaret etmiştir; Hunayn'dan sonra 630 yılında kuşatılmış ve al-Lat heykeli fethedildiği yıl yıkılmıştır. Müzenin materyalleri arasında orada gerçekleşen dört olay—Peygamber'in Taif'e gidişi, Hunayn Savaşı, Taif kuşatması ve al-Lat'ın yıkımı—ayrıca orada doğan, ölen, ziyaret edenler ve yerleşim yeri yer almaktadır.
 
 ## Ülkeler sözlüğünde
-Yaqut, Taif'in Wajj vadisi, Thaqif toprakları olduğunu ve Mekke'ye on iki fersah uzaklıkta olduğunu belirtir. Adının kökeniyle ilgili olarak, İbn al-Kalbi'nin kitabından, Ahmed ibn Ubayd Allah Muhajjaj al-Nahwi'nin el yazısıyla, Hişam'dan, Ebu Miskin'den ve Thaqif'li bir adamdan rivayet edildiğine göre, el-Damun ibn Abd al-Malik al-Sadafi'nin büyük bir servetle Mes'ud ibn Mu'tab al-Thaqafi'ye geldiğini, ittifak kurup evlendiklerini ve onun için hiçbir Arap'ın ulaşamayacağı duvar gibi bir sur inşa ettiğini, bu yüzden de Taif adını aldığını söyler. Bundan önce ise, Aja'nın kardeşi Wajj ibn Abd al-Hayy al-Amaliqi'nin adından dolayı Wajj olarak adlandırılıyordu. İbn Abbas'tan da rivayet edildiğine göre, Kabe'nin etrafını saran bir toprak parçasına Allah'ın onu yerleştirmesi nedeniyle bu adı almıştır. O, burayı, Taif Sakif ve El-Vahat olmak üzere iki bölgeden oluşan bir vadinin kenarındaki küçük bir kasaba olarak tanımlar; bu iki bölge arasında tabakhanelerin sularının aktığı bir vadi bulunur. Çevresinde başka hiçbir ülkede bulunmayan tatlı üzümlerin yetiştiği bağlar vardır ve kuru üzümleri güzellikleriyle ünlüdür. Hoş, kuzeyli bir havası vardır ve kışın suları donabilir. Mekke halkının meyveleri buradan gelir ve bulunduğu dağ Gazvan'dır ve burada Hudeyl kabileleri yaşar. {cite:mujam-al-buldan-sader-1995 4 p.9-10}
+Yaqut, 'Taif'i Wadi Waj olarak anar; burası Thaqif'in toprakıdır ve Mekke ile arasında on iki farsakh vardır. Adı, İbn al-Kalbi'nin kitabında, Ahmad ibn Ubayd Allah'ın el yazısıyla Hişamlı dilbilgici Muhacic, Ebu Miskin'den ve Thaqif'ten bir adamdan bahsedilir: el-Damun ibn Abd al-Malik al-Sadafi çok servetle gelmiş, bu yüzden ittifak yapıp evlenmiş, onlar için erişilebilen bir duvar gibi bir duvar inşa edilmiş ve bu yüzden Taif olarak adlandırılmıştır. Daha önce Aja'nın kardeşi Waj ibn Abd al-Hayy al-'Amiliqi olarak adlandırılmıştır. İbn Abbas, bu adın evin etrafını dolaşan bir arazi parçasından ve ardından Tanrı'nın yerini onaylamasından kaynaklandığını bildirmiştir. Taif Thaqif ve Al-Wahat olmak üzere iki vadinin kenarında küçük bir vadi olarak tanımlar; aralarında tabakhanelerin suyunun aktığı bir vadi vardır. Kıyılarında, başka hiçbir kasabada görülmeyen tatlı üzüm bağları vardır. Kuru üzümleri güzellikleriyle ünlüdür. Kışın bazen donan taze kuzey havası vardır ve Mekke'nin meyveleri de bunlardan biridir. Dağ, Hudhayl kabilelerinin yaşadığı Ghazwan'dadır. {cite:mujam-al-buldan-sader-1995 4 p.9-10}
 
 ## Müzenin Tanımı
-Yaqut'a göre El-Taif, kartta yer alan ve Gazvan Dağı üzerinde bulunan Sakif şehriyle aynıdır ve toprakları Vadi Vajj'dadır (kartın iki noktasıyla Mekke'ye yaklaşık 63,8 km uzaklıktadır, basılı on iki fersahın aksine); basılı fersah ile hesaplanan mesafe birbirine yakındır ve biyografisi ve konumları kartın diğer materyallerinden alınmıştır ve bu bölümde bundan bahsedilmemiştir, sadece isim, bağlar ve iki mahalle ile sınırlıdır.
+Yaqut'a göre Taif, kartta bulunan Thaqif şehridir ve arazi Wadi Waj'dır (kartın iki noktasında Mekke'ye yaklaşık 63,8 km uzaklıktadır, basılan on iki farsakh ise vardır); basılı Farsakh ve hesaplanan mesafe benzerdir ve biyografinin hikayesi ile konumları bu bölümde bahsedilmemiş diğer kart kayıtlarından alınmıştır; bu bölüm sadece isim, bağlar ve iki yerleşim yeriyle sınırlıdır.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Taif" başlığı altında listeler ve "yerler" olarak sınıflandırır. Başlığı İngilizceye "Taaif" olarak çevrilmiştir. {cite:terminologyenc 75924}

@@ -2,8 +2,8 @@
 id: concept/bidah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/bidah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/bidah.md}
 ---
 
 ## Özet
@@ -22,3 +22,6 @@ Bunlar yazarın kararları ve metodolojisidir ve ona atfedilir. Henüz okullarda
 
 ## İslami İçerik Ansiklopedisi'nde
 Dinde yenilik en büyük günahlardan biri olarak kabul edilir ve yenilik, meşruiyetle yarışan icat edilmiş bir yöntem olarak tanımlanır ve bunu takip ederek Tanrı'ya tapınmada abartmayı amaçlar. {cite:islamenc 114/22475}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Bid'ah" başlığı altında listeler ve "İnanç, sonra İsimler ve Hükümler, sonra Yenilik, sonra Yeniliğin Gerçekliği" olarak sınıflandırır. Başlığı İngilizceye "Dini yenilik", Urduca'ya "bid'ah", Fransızcaya "Innovation (Bid'ah)", İspanyolcaya "Innovación, creatividad", Türkçeye "Bid'at" ve Endonezce'ye "Bidah" olarak çevrilmiştir. {cite:terminologyenc 46046}

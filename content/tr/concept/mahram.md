@@ -2,8 +2,8 @@
 id: concept/mahram
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/mahram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/mahram.md}
 ---
 
 ## Özet
@@ -23,3 +23,6 @@ Mahram, asla evlenmesine izin verilmeyen bir akrabadır—örneğin anne, kız k
 
 ## Oxford İslam Sözlüğü'nde
 Oxford İslam Sözlüğü, yasak olanı yasak, korunan, kutsal ve yasak olan olarak açıklar. Kelimenin geleneksel olarak bedevi çadırının kadınlar için yemek pişirildiği ve erzakların saklandığı ev kısmını ifade ettiğini, çoğul 'mahram'ın ise erkeğin yakın akrabalarını ifade ettiğini söyler. İslam hukukunda, mahramın evliliği engelleyen kan bağı durumuna işaret ettiğini söyler; bu madde sadece kan bağı akrabalığından bahsederken, yukarıdaki kartta emzirme ve evlilikten de bahsedilir. {cite:oxford-dictionary-of-islam e1391}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde 'Muharram' olarak listelenmiş, 'erdemler ve görgü kuralları, ardından dini görgü kuralları, ardından seyahat görgü kuralları ve hükümleri' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Evlilik Dışı Akrabalar', Urduca'ya 'Muharram', Fransızca'ya 'Personne légalement interdite au mariage', İspanyolcaya 'Mahram [la persona que está prohibido casarse con ella] ve Endonezce'ye 'Mahram' olarak çevrilmiştir. {cite:terminologyenc 7204}

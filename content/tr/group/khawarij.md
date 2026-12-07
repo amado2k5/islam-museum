@@ -2,8 +2,8 @@
 id: group/khawarij
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/khawarij.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/group/khawarij.md}
 ---
 ## Özet
 Ahmad Amin'in gözlemlediği gibi, Hariciler, inançsızlık ve inanç meselesi etrafında dönen bir mezheptir; örneğin erteleme ama buna karşılık. {cite:duha-islam p.944}
@@ -29,3 +29,6 @@ El-Hattabi, Sünnet Kitabı'nın başka bir yerinde Haricilerin ve Müslümanlar
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, Haricileri günahlarını kâfir ilan eden ve Müslümanların imamlarına ve gruplarına karşı isyan edenler olarak tanımlar. Onların 37 Hicri yılında Ali bin Ebi Talib'in halifeliği sırasında ortaya çıktıklarını, Siffin Savaşı'ndan sonra ve Ali'nin iki yargıç tarafından hakemliği kabul etmesi, Allah'tan başka bir yargı olmadığını söylemesi ve birçok mezhebe ayrılmaları belirtilir. Ortak görüşleri arasında Ali, Osman ve iki yargıma karşı inkarlık ilanı, imamların ahlaksızlıkları veya zulmü nedeniyle isyan etme yükümlülüğü ve büyük günahlar işleyenlerin kefareti yer alır. Dilde isyanın tezahür ve tezahür olduğu belirtilir {cite:islamenc 109/10469}. Kart, bu grubu eleştirel bir Sünni Selefi bakış açısından verilen kararlara göre yönetir; karta atfedilir ve müze tarafından benimsenmemiştir, burada rapor edilmemiştir. {cite:islamenc 109/10469}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde 'Khawarij' olarak listelenmiş ve 'Mezhepler ve Dinler' altında sınıflandırılmıştır. Başlığı İngilizceye 'Kharijites', Urduca'ya 'Kharijites', Fransızca'ya 'Kharidjites', İspanyolcaya 'Jawarij [Jariyismo]', Türkçe'ye 'Havâric' ve Endonezce'ye 'Khawarij' olarak çevrilmiştir. {cite:terminologyenc 46428}

@@ -2,9 +2,9 @@
 id: concept/rabiba-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/rabiba-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/rabiba-fiqh.md}
 ---
 ## Özet
 Dil olarak, üvey kız, bir erkeğin başkalarından gelen karısının kızıdır; bu kelime 'lord' kelimesinden türetilmiştir, yani 'reform' anlamına gelir; çünkü onun işlerini yönetir ve koşullarını iyileştirir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8617} Hukuk terminolojisinde, üvey kız bir eşin kızı, oğlunun kızı, kızının kızıdır; soyundan veya emzirmeden olsun, varis ya da varis olmayan bir soy olsa bile, ve oğul üvey kızdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8617}
@@ -17,3 +17,6 @@ Hukukçuların çoğu, bir erkek bir kadınla evlenir ve kadın henüz evlenmede
 
 ## üvey kızlar
 Ansiklopedi, üvey kızlarının ve oğullarının kızlarının, düşük seviyede olsalar bile, kutsallığının oybirliğiyle tespit edildiğini ve isimde onları da içerdiğini belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8618}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu girdi 'Üvey Kız' olarak listelenmiş ve 'Diğer' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Üvey Kız', Urduca'ya 'Rabiba' olarak çevrilmiştir; bu kız eşimin eski kocasıyla evlidir., Fransızcaya 'Belle-fille', İspanyolcaya 'Hijastra' ve Endonezce'ye 'Anak tiri perempuan' olarak çevrilmiştir. {cite:terminologyenc 6651}

@@ -2,8 +2,8 @@
 id: concept/paralysis-shalal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/paralysis-shalal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/paralysis-shalal.md}
 ---
 ## Tanım
 Dilde felç, uzvun kuruluğu veya hareketinin geçersizliği anlamına gelir ve terminolojide uzuv bozulmuş ve hareketi kaybolmuş, bu da uzuvu etkisiz hale getirmiştir. Felç, duyunun tamamen kaybını gerektirmez; aksine, eylemin geçersizliğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10178}
@@ -26,3 +26,6 @@ Hanefiler, Zafar ve Malikiler hariç, felcin şafarla kesilmediğini, çünkü f
 
 ## Ashil Evliliği
 Hukukçular, koca doğru yerdeyse karının seçeneği olduğu; felç erkek olmayan bir organda ise evlilikte bir kusur olmadığı konusunda hemfikirdir; çünkü zevki kaçırmaz ve ihlalinden korkmaz; çünkü iptal metin, uzlaşma veya benzetme ile belirlenir, burada hiçbir şey yoktur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10180} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10181}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami terimler ve sözlükler ansiklopedisi çevirisi bu maddeyi 'Felç' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Paralysis', Urduca'ya 'Usefulless Member Langa Pan, Shell Hojana, Paralysis' olarak çevrilmiştir. Fransızca'da 'Paralysis', İspanyolca'da 'Parálisis' ve Endonezce'de 'Lumpuh' olarak çevrilmiştir. {cite:terminologyenc 958}

@@ -2,8 +2,8 @@
 id: concept/tarakhi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tarakhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tarakhi.md}
 ---
 ## Özet
 Gevşeklik, performansın beklenen kaçırmaya en erken zamana geç kalması ve tam tersidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4922}
@@ -27,3 +27,6 @@ Muslim al-Thubit'in yazarı, taviz olarak adlandırılmayan kategoriler arasınd
 - Evlilik: Hanafi ve Hanbalilere göre gevşek evliliğin kabulü, toplantıdan ayrılmadıkça geçerlidir. Şafiiler ve Malikilere göre derhal kabul gereklidir, Malikilere göre ise hafif bir affetme gerekir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4926}
 - Evlilikte kusur seçeneği: Hanbalilere göre hoşgörülü olmak, okulda Şafiilere göre ise hemen kabul edilmek, Hanefiler arasında yerleşmemiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4926} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4927}
 - Kadının kendisinin yetkilendirildikten sonra boşanması: Hanefiler, Malikiler ve Hanbalilere göre, Şafiiler yeni durumda yetki devri verilmesi gerektiğini düşünürler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4927}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Gevşeme" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Hukuk İlkeleri, ardından Hukuki Kararlar" olarak sınıflandırır. Başlığı İngilizceye "Delaying", Fransızcaya ise "Retarder" olarak çevrilmiştir. {cite:terminologyenc 75246}

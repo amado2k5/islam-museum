@@ -2,8 +2,8 @@
 id: concept/tadarruk
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tadarruk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tadarruk.md}
 ---
 ## Özet
 Zorunlu kişi, fetva vermedikçe, İslam hukukuna göre belirlenen yerde ibadet etmeyi ihmal ederse, ibadet eylemini veya bir kısmını düzeltmek. İbadetin zorunlu sütununun düzeltilmesi zorunludur ve zorunlu olarak verilen vergiler ile sünnetler düşünce okullarına göre değişir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4868} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4869}
@@ -50,3 +50,6 @@ Hasta kişi ayakta dua etmelidir; yapamazsa oturarak; yapamazsa yan yüzünde; y
 Unutkanlık yükümlülüğü ortadan kaldırmaz. Bir dua veya orucu unutan kişi onu yapmalı ya da uydurmalı ve hatırlarsa namaz kılmalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4884} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4885}
 Zorunlu bir ibadet eylemini geçersiz kılan, zamanı yeterli veya kaçırılırsa onu kılmak zorundadır. Gönüllü namaz ise, Hanafi ve Maliki'ye göre başlatılmalıdır, geçersiz ise telafi edilmelidir ve Şafi'ler ile Hanbali'lere göre, bunun telafisi yalnızca Hac ve Umre sırasında yapılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4885}
 Bir dinden dönen, Hanefiler, Maliki ve Hanbalilere göre dinden dönme günlerinde kaçırdığı şeyleri telafi etmek zorunda değildir, Şafiilere göre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4886}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Düzeltici" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İbadet Fıkıhı, sonra Dua, ardından Dua Yükümlülükleri" olarak sınıflandırır. Başlığı İngilizceye "Amending", Urduca'ya "kaybedileni telafi etmek, telafi etmek" olarak, Fransızca'ya "Rectifier", İspanyolcaya "Apresurarse, llegar a tiempo" ve Endonezce'ye "Menyusul" olarak çevrilmiştir. {cite:terminologyenc 238}

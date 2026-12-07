@@ -2,8 +2,8 @@
 id: place/muzdalifa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/muzdalifa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/muzdalifa.md}
 ---
 ## Özet
 Muzdalifah, Arafah ile arasında yer almaktadır [[place/mina|Mona]]. Hacılar, kurban gecesinde orada geceyi geçirirler. {cite:geonames-gazetteer}
@@ -27,3 +27,6 @@ Ayrıca komşularına başka girişlerle de bağlıdır. Bir çoğulda, Cema'a'n
 
 ## Müzenin Tanımı
 Kart, Geonimes'ten alıntı yaparak, buranın Arafat ile Mina arasında hacıların kurban gecesini geçirdiği bir yer olduğunu belirtir. Yaqut, gece konaklamasını ve konumu kabul eder, Mina'ya isimler, isimler, dualar, sınırlar ve farsakhlar ekler. Kart noktası (21.36787, 39.94262) Arafat müzesi noktasından yaklaşık 4,5 kilometre, Mina'dan ise yaklaşık 7,1 kilometre uzaklıktadır. Farsakh yaklaşık 5 ila 6 kilometrelik bir güzergah ölçüsündedir; numaralar aynı derecededir, ancak kart sınırları olan tek bir nokta koyar ve müze sınır çizmez. Wadi Mahsir'in konumu ise Yaqut'un farklı görüşler sunduğu bir konudur ve müze bunu ayrı bir kart olarak tutar [[place/wadi-muhassir|Wadi Mahsir]].
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Al-Muzdalifah" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Muzdalifah", Urduca'ya "Muzdalifah", Fransızcaya "Al Muzdalifah" ve Türkçe'ye "El-Müzdelife" olarak çevrilmiştir. {cite:terminologyenc 76040}

@@ -2,12 +2,15 @@
 id: place/al-hajun-mecca
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/al-hajun-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-hajun-mecca.md}
 ---
 
 ## Özet
-Kartta, El-Haçun'un Mekke'de, Büyük Cami'nin kuzeyinde bulunan bir dağ olduğu belirtiliyor {cite:islamenc 103/5341}.
+Kart, Al-Hajoun'u Mescid'in kuzeyinde Mekke'de bir dağ olarak tanımlıyor {cite:islamenc 103/5341}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, El-Haçun'un Mekke'de, Mescid-i Haram'ın kuzeyinde bulunan bir dağ olduğu belirtiliyor ve Peygamber'in Mekke'nin fethi gününde sancağının oraya dikilmesini emrettiği, dağın eteğinde Mekke halkının mezarlığının bulunduğu ve bu mezarlıkta bir grup sahabenin mezarlarının yer aldığı, Peygamber'in Mekke'ye buradan girdiği ve bugün bu dağın Ri' El-Haçun olarak adlandırıldığı ifade ediliyor {cite:islamenc 103/5341}.
+Kart, El-Hacun'u Mekke'de Büyük Camii'nin kuzeyinde bir dağ olarak tanımlar; Peygamber'in Mekke'nin fethi günü bayrağının orada kalkmasını emrettiği ve altında Mekke'l-Mu'alla halkının mezarlığının bulunduğu, bir grup sahabenin mezarlarının bulunduğu yer aldığı, Peygamber'in kendi yoluyla Mekke'ye girdiği ve bugün buranın Ri'a al-Hecun olarak adlandırıldığı belirtilir. {cite:islamenc 103/5341}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Hujoon" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Al-Hujoon" olarak çevrilmiştir. {cite:terminologyenc 75904}

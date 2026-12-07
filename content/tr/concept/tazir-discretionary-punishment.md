@@ -2,8 +2,8 @@
 id: concept/tazir-discretionary-punishment
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tazir-discretionary-punishment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tazir-discretionary-punishment.md}
 ---
 ## Özet
 Ta'zir, Şeriat'ta belirtilmemiş bir cezadır; genellikle hadd veya kefaret olmadan her günah için uygulanır ve kapsamı hakimin takdirine bırakılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
@@ -168,3 +168,6 @@ Eğer takdirine bağlı ceza bir kişinin hakkı içinse, hükümdarın hak sahi
 
 ### Tövbe
 Hukukçular tövbenin etkisi konusunda farklı görüştedir: Hanefiler, Malikiler, bazı Şafiiler ve Hanbalilere göre, ceza tövbe ile kaldırılmaz çünkü günah için kefarettir ve tövbe kaldırıldığı için cezadan kaçmak için talep edilmesinin kapısını açar. Şafiiler ve Hanbalilere göre, başka bir görüşe göre, ceza tövbe ile kaldırılır; bu, savaş açma (muheraribah) hadd cezasına benzetilir. Hadis hadisini alıntıladılar Hadd cezasına maruz kalan bir adamın anası hakkında Peygamber ona şöyle dedi: "Bizimle namaz kılmadın mı?" Sonra dedi ki: "Gerçekten Allah seni affetti." İbn Teymiye ve İbn el-Kayyim, tövbenin Allah'a karşı savaşırken olduğu gibi ta'zirdeki cezayı kaldırdığını, bu yüzden tazirin Allah'ın tövbe yoluyla bir hakkı olduğunu, suçlu kendini temizlemek için cezayı seçmedikçe, suçlu kamu yararına bunu uygulamaya çalışmadığı sürece tövbe yoluyla Allah'ın hakkı olduğunu söylediler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5450} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5451}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş "Ta'zir" olarak listelenmiştir ve "Fıkıh ve İlkeleri, sonra Hudud, sonra Ta'zir'in Hükümleri" altında sınıflandırılmıştır. Başlığı İngilizceye "Discretionary punishment", Urduca'ya "Ta'zir" ve Endonezce'ye "Takzir (Sanksi)" olarak çevrilmiştir. {cite:terminologyenc 4984}

@@ -2,8 +2,8 @@
 id: concept/tacrif-defining-and-announcing
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tacrif-defining-and-announcing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tacrif-defining-and-announcing.md}
 ---
 ## Özet
 Tanım, ilke uzmanlarına göre kapsamlı ve engelleyici sınır olan bilgi ve açıklama anlamına gelirken, hukukçular arasında dilsel anlamda kullanılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
@@ -19,3 +19,6 @@ Dava ve davalının tanımlanması, davanın anlaşmayla görülmesi için bir k
 
 ## Yönlendirme
 "Anlık görüntü" ve "dava" terimlerindeki detaylar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5417}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Ta'rif" başlığı altında listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Defining/Identifying" olarak, Urduca'ya "Ta'rif" ve Endonezce'ye "Pengenalan" olarak çevrilmiştir. {cite:terminologyenc 72511}

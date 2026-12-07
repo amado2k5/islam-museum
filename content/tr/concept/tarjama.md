@@ -2,8 +2,8 @@
 id: concept/tarjama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tarjama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tarjama.md}
 ---
 ## Özet
 Çeviri, konuşmanın kendi dilinden farklı bir dilde aktarılmasıdır ve namaz, evlilik, boşanma, yargı ve Kur'an öğretimi konularındaki kararları farklılık gösterir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4937} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4938}
@@ -25,3 +25,6 @@ Hukukçuların çoğu, Arapça konuşmayan kişinin evlilik sözleşmesinin kend
 
 ## Yargıda çeviri
 Bir yargıç, hukukçuların çoğunluğuna göre bir biyografi yazarı atayabilir. Hanafi ve Hanbali'ye göre bir anlatımda biyografi yazarlarının sayısı eşdeğerdir; Maliki'lere göre, yargıç derlerse bir kişi yeterlidir; ve Şafi'ler ile Hanbali'lere göre, Şafii ve Hanbali okulunda biyografi bir tanıklıktır, bu nedenle tanıklık için koşullar gereklidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4945} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4946}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Çeviri" başlığı altında sunar ve "Diğer" altında sınıflandırır. Başlığı İngilizceye "Translation", Urduca "Tarjamah", Fransızcaya "Traduction (Tarjamah)", İspanyolcaya "Traducción", Türkçeye "Tercüme" ve Endonezce'ye "Terjemahan" olarak çevrilmiştir. {cite:terminologyenc 649}

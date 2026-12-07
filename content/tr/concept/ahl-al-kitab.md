@@ -2,8 +2,8 @@
 id: concept/ahl-al-kitab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ahl-al-kitab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ahl-al-kitab.md}
 ---
 ## Tanım
 Kitap Ahli, hukukçuların çoğunluğuna göre çeşitli mezheplerden Yahudiler ve Hristiyanlardır. Hanafiler, bir peygambere inanan ve bir kitabı kabul eden herkesi kapsayacak şekilde genişledi; örneğin Davud'un Mezmurları ve İbrahim ile Şet parşömenleri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3636}
@@ -63,3 +63,6 @@ Kart, Kitap Ahli'ni çeşitli mezheplerinde Yahudi ve Hristiyan olarak tanımlar
 
 ## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
 Başka bir kartta, ansiklopedi Kitap Halkı'nı çeşitli mezheplerinde Yahudiler ve Hristiyanlar olarak tanımlar; bu ansiklopedinin doktrinsel ve dini sesini tanımlar. {cite:islamenc 109/10460}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Kitap Halkı" başlığı altında listeler ve "Mezhepler ve Dinler" olarak sınıflandırır. Başlığı İngilizceye "Kitap Halkı", Urduca'ya "Kitap Halkı", Fransızcaya "Les Gens du Livre", İspanyolcaya "Ahlul-Kitab [La gente del Libro]), Türkçeye "Kitap Ehli" ve Endonezce'ye "Ahli Kitab" olarak çevrilmiştir. {cite:terminologyenc 8659}

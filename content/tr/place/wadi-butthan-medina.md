@@ -2,12 +2,15 @@
 id: place/wadi-butthan-medina
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/wadi-butthan-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/wadi-butthan-medina.md}
 ---
 
 ## Özet
-Kartta Butan'ın Medine'deki önemli vadilerden biri olduğu belirtiliyor {cite:islamenc 103/5352}.
+Kart, Bathan'ı Medine'nin başlıca vadilerinden biri olarak tanımlar. {cite:islamenc 103/5352}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta Butan'ın Medine'deki önemli vadilerden biri olduğu belirtiliyor ve sahih hadislerde geçtiği, Peygamber'in Müttefikler Savaşı günü bu vadiden abdest aldığı rivayet edildiği, Medine'nin doğu lav alanından geldiği, El-Awali'den geçerek Peygamber Mescidi'nin yakınından geçtiği ve El-Cemavat'ın kuzeyindeki El-Akik ile birleştiği ifade ediliyor {cite:islamenc 103/5352}.
+Kart, Bathan'ı Medine'nin büyük vadilerinden biri olarak tanımlar. Gerçek hadislerde bahsedildiği ve Peygamber'in Konfederasyon Savaşı günü bu vadiden abdest aldığı, doğudaki Harrat şehrinden geldiği, El-Awali'den geçerek, ardından Peygamber Camii yakınından geçtiği ve camilerin kuzeyinde El-Akiq ile buluştuğu rivayet edilir. {cite:islamenc 103/5352}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Bathan' olarak listeler ve 'yerler' altında sınıflandırır. Başlığı İngilizceye 'But-haan' olarak çevrilmiştir. {cite:terminologyenc 75950}

@@ -2,8 +2,8 @@
 id: concept/irsad-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/irsad-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/irsad-fiqh.md}
 ---
 ## Meteoroloji
 'İrsad' dilde hazırlık anlamına gelen bir kelimedir; 'işi hazırlamak' anlamına gelir. Hukukçulara göre, bu, İmam'ın Bayt al-Mal'in bazı topraklarından elde edilen gelirleri belirli harcamalara tahsis etmesidir ve Hanafiler de vakıfın gelirlerini inşaat zorunluluğundan kaynaklanan borçları ödemek için 'irsad' kullanırlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2188}
@@ -24,3 +24,6 @@ Formül: Bağışlama için gerekenleri belirler ve 'irsad' terimi de bağışla
 (b) Gözlem koşullarına uyum derecesi: Hanefi çoğunluk, imamın harcamaları artırmak veya azaltmak için şartlarını ihlal etmesinin, belirtilen makamdan saptırmanın değil, uygun gördüğüne inanmaktadır; Abu Al-Saud bunu, gözlemevinin kamu hazinesinin bir parçası olduğunu ve ona yönlendirildiğini söyleyerek açıklamıştır. Malikiler ve bazı Hanafiler, gözlemevi koşullarına uymanın ve yasal koşullara uygunsa ihlal etmemenin zorunlu olduğuna inanmaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2192}
 İkincisi: El-İrsad, vakıf gelirinin borçlarını ödemek için tahsis edilmesi anlamına gelir: İrsad Hanefi okulu, vakıf gelirinin bir kısmının veya tamamının, vakıf üzerindeki meşru borcu ödemek için haklı alıcılara devredilmesini ifade eder; örneğin, kiracı vakıf mülküne dükkan inşa ederse veya harap halindeki binayı yenilerse, bağış üzerinde harcadığı para borca dönüşürse, kira fazlalığı olmazsa borç olur. Bu durumda, bina vakıf içindir ve kiracı ödediğini alır; hakkı vakıf haklarının önüne geçer ve inşaattan sonra eşdeğer ücreti öder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2193}
 Bu ölçüm ile tekel arasındaki fark (uzun süre vakıf arazisi kiralanarak üzerine inşa edilmesi) şudur: Ölçümde mimari vakıf içindir; kiracı için tekelde ise vakıf (tekel) kiracıya ödediği borç ve kiracı tekelde ödediği borç vardır; kiracı tekelde ise arazi için kira öder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2193}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "İrsad" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İşlemler Fıkıhı, sonra Vakıf" olarak sınıflandırır. Başlığı İngilizceye "Allocation", Urduca'ya "Tyar Karna, Intizarna", Fransızca'ya "Attribution", İspanyolcaya "Asignación" ve Endonezce'ye "Menyiapkan" olarak çevrilmiştir. {cite:terminologyenc 4106}

@@ -2,29 +2,32 @@
 id: concept/ijhad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/ijhad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ijhad.md}
 ---
 ## Özet
-Dilde kürtaj, iki şekilde tanımlanır ve dilsel kullanım, eylemin bir fail tarafından yapılması veya kendiliğinden gerçekleşmesi fark etmeksizin geçerlidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1705}
-Ruhun üflenmesi, İbn Mes’ud'un rivayet ettiği sahih hadiste belirtildiği gibi, yüz yirmi gün sonra olur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-Ve onlar, ruh cenine üflendiğinde kürtajın kesin olarak haram olduğunu belirttiler ve bunun tartışmasız bir şekilde cinayet olduğunu söylediler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+Kürtaj dilde iki biçimde adlandırılır ve dilbilimsel terminoloji, ister aktif ister kendiliğinden bir eylemle olsun, geçerlidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1705}
+Ruh, İbn Mes'ud'un rivayet ettiği gerçek hadislerde belirtildiği üzere, yüz yirmi gün sonra içine üflenir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+Ruh fetüse üflenirse kürtajın oybirliğiyle yasak olduğunu ve tartışmasız öldürüldüğünü belirtmişlerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
 
-## Ruhun üflenmesinden sonra
-Fıkıhçilerin ruh üflenmesinden sonra kürtajı haram saymalarından alınan hüküm, annenin hayatı için tehlike oluşturacak veya oluşturmayacak olan durumları kapsar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-[[person/ibn-abidin|Ibn Abidin]] şunu açıkladı: Eğer cenin canlı ise ve onun kalması annenin hayatını tehdit etmesi korkuluyorsa, onu parçalamak caiz değildir, çünkü annenin onunla ölmesi hayalidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+## Ruhun nefesinden sonra
+Hukukçuların nefes sonrası kürtajı genel yasaklamasından çıkarılan şey, kürtajın hayatta kalmasının annenin hayatı için tehlike oluşturup oluşturmadığı ve oluşturmadığı konularını da içerdiğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+Ve ilan etti [[person/ibn-abidin|İbn Abidin]] Eğer fetus canlıysa ve annenin hayatta kalması için bir korku varsa, onu kesmek mümkün değildir, çünkü annenin ölümü hayali olarak kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
 
-## Ruhun üflenmesinden önce
-Ve ruh üflenmeden önce kürtaja ilişkin hüküm konusunda farklı yönelimler ve pek çok görüş vardır, aynı mezhep içinde bile. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-Bazı Hanefilere göre, henüz şekillenmemişse, hamilelikten sonra feragat etmek caizdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-ve dedi [[person/shams-al-din-al-ramli|Shams al-Din al-Ramli]] Eğer sperm zina sonucu oluşmuşsa, ruh üflenmeden önce evliliği hayal edebilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Ve serbestlik, Hanafilerde hamileliğin ilk aşamalarında söylenen bir görüştür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Ve onlardan bazıları sadece mazeret nedeniyle serbest olduğunu söylemiştir, bu da Hanefî mezhebinin gerçeğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Ve Ramli, ruh üflenmeden önce kürtajın zorunluluğa aykırı olduğu söylenmeyeceğini, ancak hem tenzih hem de haram olmasının mümkün olduğunu, üflenme zamanına yakın olanlarda haramın güçlendiğini çünkü bunun bir suç olduğunu söyledi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Malikiler arasında geçerli olan yasaklamadır, [[person/al-dardir|al-Dardir]] dedi ki, rahimde oluşan meni, kırk günü dolmamış olsa bile çıkarılması caiz değildir ve el-Dısuki bu görüşün geçerli olduğunu belirtti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Ve haram saymak görüşü Şafii mezhebinde daha doğrudur, çünkü meniden sonra yerleşen şey, şekil almaya meyillidir ve ruh üflenmeye hazırdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
-Ve bu, [[person/ibn-al-jawzi|Ibn al-Jawzi]]'nin belirttiği gibi, tam anlamıyla Hanbeli mezhebidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
+## Ruhun Nefesinden Önce
+Ruh nefes almadan önce kürtaj hakkında farklı görüşler ve çoklu görüşler vardır, hatta aynı okul içinde bile. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+Bazı Hanafiler, hamilelik sonrası kürtajın yapılmadığı sürece izin verilebileceğini savundu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+Dedi [[person/shams-al-din-al-ramli|Şemeddin el-Ramli]] Eğer sperm zinadan gelseydi, ruh solunmadan önce evliliği hayal edebilirdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Hanbalilerin hamileliğin başında kabul edilebilirlik görüşüdür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Bazıları izin verilmenin sadece bir bahane olduğunu söyler; bu da Hanefi okulunun gerçeğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Al-Ramli, ruh nefes alınmadan önce kürtajın ilk vakaya aykırı olmadığını; aksine, aşma ve yasaklama mümkün olduğunu ve yasağın nefes alma zamanına yakın daha güçlü olduğunu çünkü bunun bir suç olduğunu söyledi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Malikiler arasında dayanılan görüş, onun dediği gibi yasaktır [[person/al-dardir|Ahmed Al-Dardir]] Rahimde oluşan spermin kırk günden önce atılmasına izin verilmez ve Al-Desouki bunun kabul görmüş görüş olduğunu belirtti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Şafiilere göre yasak görüşü başlıca sebeptir; çünkü sperm yerleştikten sonra sperm ruhu alır ve ruhu solumaya hazırdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
+Bu, mutlak anlamda Hanbali doktrinidir, onun da belirttiği gibi. [[person/ibn-al-jawzi|İbn el-Cavazi]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
 
 ## Ceza
-Fıkıhçılar, özgür kadının ceninine yapılan suçta borcun tam olması konusunda hemfikirdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
-Güre ile kefaretin farz olup olmadığı konusunda ihtilaf ettiler: Hanefîler ve Malikîler bunun müstehap olduğunu, Şâfiîler ve Hanbelîler ise güre ile birlikte farz olduğunu görürler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1709}
+Hukukçular, serbest fetüse karşı işlenen suçun görevinin ghara olduğu konusunda hemfikirdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
+Gurra ile kefaret yükümlülüğü konusunda farklı düşünmüyorlardı: Hanafi ve Malikiler bunu tavsiye edilirken, Şafi'ler ve Hanbaliler gurra ile zorunlu kabul eder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1709}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi 'Kürtaj' başlığı altında listeler ve 'Fıkıh ve İlkeleri, sonra Hudud, sonra Hudud Kararları' olarak sınıflandırır. Başlığı İngilizceye 'Abortion', Urduca'ya 'abortion', Fransızca'ya 'Fausse couche', İspanyolcaya 'Aborto' ve Endonezce'ye 'Aborsi' olarak çevrilmiştir. {cite:terminologyenc 5695}

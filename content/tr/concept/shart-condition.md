@@ -2,8 +2,8 @@
 id: concept/shart-condition
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/shart-condition.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/shart-condition.md}
 ---
 ## Tanım
 'ra' üzerindeki sukun durumu dilsel olarak bağlama ve bir şeye bağlanma anlamına gelir, çoğul olarak koşullar olarak kullanılır; 'ra' üzerindeki fetha işaret anlamına gelir, bu yüzden saat işaretleri vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9977}
@@ -36,3 +36,6 @@ Türleri: elden çıkarma yerinin tanımı, sözleşmenin gerektirdiği teslimat
 Türleri: dişi devenin hamile olması gibi küçük belirsizlikler; evin satılmaması gibi sözleşme şartına aykırı bir şeyi şart koşmak; ürünün ürünü satılması gibi cehalete yol açan bir şeyi şart koşmak; sözleşme, kredi veya satışta sözleşme belirtmek; sözleşmede zorunlu kılınmayan, taraflardan birine fayda sağlayan ve işlem içermeyen bir şeyin şart koşması; örneğin satıcının bir ay boyunca evde ikamet ettiği bir evin satılması gibi işlemleri içermeyen bir şeyin şart koşması. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9985} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9986}
 İkinci tür, anlaşma sahibinin feragat etse de etmemesine bakılmaksızın işlemin geçerli olmasını sağlar: örneğin, sözleşmede zorunlu olmayan, ona uygun olmayan ve Şeriat veya gelenek tarafından tanınmayan bir şeyi şart koşmak. Böylece sözleşme kabul edilebilir ve koşul geçersizdir. Maliki okulu kusurlardan ayrışmayı ve sözleşmenin amacını etkilemeden gerekliliklere aykırı olanı şart koşar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9987} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9988}
 'Önümüzdeki 'Shara' ve 'Şirket'i ele alalım ve Usuli ekinde durum sorunlarını detaylandırır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9988}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Şerit" başlığı altında listeler ve "Fıkıh ve İlkeleri, ardından Usul al-Fiqh, ardından Hukuki Kararlar" olarak sınıflandırır. Başlığı İngilizceye "Condition", Urduca'ya "condition" ve Endonezce'ye "Syarat" olarak çevrilmiştir. {cite:terminologyenc 75258}
