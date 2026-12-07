@@ -1,19 +1,27 @@
 ---
 id: person/jabala-ibn-al-ayham
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/jabala-ibn-al-ayham.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-fix-2, source: "the record's own cited sources (al-Baladhuri, al-Mas'udi, al-Mubarakpuri)" }
 ---
 
-## موجز
-جبالا بن الأيهم، آخر [[polity/ghassanid-kingdom|الغساني]] ملوك، كانوا عملاء بيزنطيين على عرب [[place/al-sham|الشام]]. خضع للإسلام في زمن عمر بن الخطاب {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
+## التعريف
 
-## في الرحيق المختوم
-استمر الغسانيون في حكم سوريا بالتتابع، كعملاء لملوك البيزنطيين، حتى معركة يرموك في سنة 13 ه. آخر ملوكهم، جبالا بن الأيهام، خضع للإسلام في عهد قائد المؤمنين عمر بن الخطاب {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
+جبلة بن الأيهم، آخر ملوك الغساسنة، وكانوا عملاء للروم على عرب الشام. {cite:mubarakpuri-raheeq p.27} بعد وقعة اليرموك انتهى دور بيته، وأسلم في عهد عمر بن الخطاب. {cite:mubarakpuri-raheeq p.27}
 
-## ما لم يذكر هنا
-قصة ارتداد جبالا وهروبه إلى البيزنطيين بعد صفعة، التي يرويها المؤرخون، غير مذكورة في الرحيق. فقط ما قاله المؤلف مسجل هنا.
+## يوم اليرموك
+
+بعثه هرقل على مقدمة جموعه يوم اليرموك في مستعربة الشام من لخم وجذام، فانحاز إلى الأنصار وقال: «أنتم إخوتنا وبنو أبينا»، وأظهر الإسلام. {cite:futuh-buldan-maarif-1407 p.184-186}
+
+## القصاص والارتداد
+
+لما طلب عمر الاقتصاص منه قال: «أوعينه مثل عيني؟ والله لا أقيم في بلد عليّ فيه سلطان»، فدخل بلاد الروم مرتداً. {cite:muruj-al-dhahab p. 427-428} وروي أنه أتى عمر على نصرانيته، فعرض عليه الإسلام أو الجزية فأبى أنفاً من الجزية، فقال له عمر: ما عندنا لك إلا واحدة من ثلاث: الإسلام أو الجزية أو الذهاب حيث شئت، فدخل بلاد الروم في ثلاثين ألفاً. {cite:futuh-buldan-maarif-1407 p.184-186} فندم عمر وعاتبه عبادة بن الصامت، ووجّه سنة 21هـ عمير بن سعد الأنصاري في جيش عظيم يدعوه إلى الرجوع على أن يؤدي ما بذل من الصدقة ويقيم على دينه، فأبى إلا المقام في بلاد الروم. {cite:futuh-buldan-maarif-1407 p.184-186}
+
+## مكانته
+
+وهو عند المسعودي آخر ملوك غسان الأحد عشر بالشام، وامتدحه حسان بن ثابت. {cite:muruj-al-dhahab p. 427-428}
 
 ## للزوار الشباب
-كان جبالا آخر ملوك غسان. دخل الإسلام بعد الهزيمة في يرموك، في عهد الخليفة عمر.
+
+كان جبلة آخر ملوك غسان، أسلم بعد اليرموك في عهد عمر، ثم ترك الإسلام ورحل إلى بلاد الروم. {cite:muruj-al-dhahab p. 427-428}

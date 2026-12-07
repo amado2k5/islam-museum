@@ -217,3 +217,19 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, relations batch `agent/relations-8` (200 edges).** 100 `publishes` on group/islamenc-answer-service and 100 `authored` on person/abd-al-aziz-ibn-baz, person/mahmud-khattab-al-subki and person/nazir-ayyad, each edge from the work's own publisher/authors field with the work's cited source.
 - **7 Dec 2026, packet `deepseek-leads-8` (6 pages).** Seventh anchored-lead batch; al-anbari, muawiya-ibn-salih, al-jarmuzi and zayn-al-din-al-jawbari skipped because their lead entities mix different men or the facts were already on the page.
 - **7 Dec 2026, packet `deepseek-leads-9` (5 pages).** Eighth anchored-lead batch; Sharif Abu Ja'far skipped because his al-A'lam facts were already on the page.
+- **7 Dec 2026, relations batch `agent/relations-9` (199 edges).** 99 `publishes` on group/islamenc-answer-service and 100 `authored` on person/nazir-ayyad, each from the work's own publisher/authors field with the work's cited source; the person publisher Salman al-Ouda was skipped because `publishes` may not start from a person.
+- **7 Dec 2026, packet `deepseek-leads-10` (4 pages).** Ninth anchored-lead batch; al-Maradi and Abd al-Qadir al-Shalabi skipped because their al-A'lam facts were already on the page.
+- **7 Dec 2026, packet `deepseek-thin-1` (4 pages).** First thin-page batch from the enrichment queue: two anchored-lead sections and the first Arabic pages for two person records that had none.
+- **7 Dec 2026, packet `deepseek-thin-2` (3 first pages).** Second thin-page batch from the enrichment queue.
+- **7 Dec 2026, packet `deepseek-thin-3` (3 first pages).** Third thin-page batch from the enrichment queue.
+- **7 Dec 2026, packet `deepseek-thin-4` (3 first pages).** Fourth thin-page batch from the enrichment queue.
+- **7 Dec 2026, relations batch `agent/relations-10` (104 edges).** 4 `publishes` on group/islamenc-answer-service and 100 `authored` on person/nazir-ayyad, each from the work's own publisher/authors field with the work's cited source.
+- **7 Dec 2026, packet `deepseek-thin-5` (3 first pages).** Fifth thin-page batch from the enrichment queue.
+- **7 Dec 2026, packet `deepseek-fix-1` (2 pages).** Corrections batch from the partial-Arabic queue: a Qutayba rewrite and the Qazwini works.
+- **7 Dec 2026, packet `deepseek-thin-6` (3 first pages).** Sixth thin-page batch from the enrichment queue.
+- **7 Dec 2026, packet `deepseek-fix-2` (2 pages).** Second corrections batch from the partial-Arabic queue.
+- **7 Dec 2026, packet `deepseek-fix-3` (2 pages).** Third corrections batch from the partial-Arabic queue.
+- **7 Dec 2026, packet `deepseek-leads-11` (2 pages).** Tenth anchored-lead batch: Harthama's eight facts and Ibn Abi al-Hadid's missing chancery sentence.
+- **7 Dec 2026, packet `deepseek-leads-12` (3 pages).** Eleventh anchored-lead batch.
+- **7 Dec 2026, packet `deepseek-fix-4` (2 pages).** Fourth corrections batch: Ibn Qadim and Dhu al-Bijadayn.
+- **7 Dec 2026, packet `deepseek-leads-13` (3 pages).** Twelfth anchored-lead batch; the remaining lead candidates need a verifier or a second source.
