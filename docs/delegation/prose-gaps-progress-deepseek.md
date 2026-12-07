@@ -226,3 +226,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, relations batch `agent/relations-10` (104 edges).** 4 `publishes` on group/islamenc-answer-service and 100 `authored` on person/nazir-ayyad, each from the work's own publisher/authors field with the work's cited source.
 - **7 Dec 2026, packet `deepseek-thin-5` (3 first pages).** Fifth thin-page batch from the enrichment queue.
 - **7 Dec 2026, packet `deepseek-fix-1` (2 pages).** Corrections batch from the partial-Arabic queue: a Qutayba rewrite and the Qazwini works.
+- **7 Dec 2026, packet `deepseek-thin-6` (3 first pages).** Sixth thin-page batch from the enrichment queue.
