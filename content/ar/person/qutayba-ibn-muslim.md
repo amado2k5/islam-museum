@@ -1,18 +1,19 @@
 ---
 id: person/qutayba-ibn-muslim
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/qutayba-ibn-muslim.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-fix-1, source: "the record's own cited sources (al-Tabari, al-Salabi)" }
 ---
 
-## نظرة عامة
-قطيبة بن مسلم البحيلي، قائد في خراسان وشرق النهرة. عينه الحجاج على خراسان في عام 86 ه. {cite:salabi-umayyad-state-2020 p.88-91}
+## التعريف
 
-## الفتوحات
-يبلغ الطبري عن سلامه مع ملك خوارزم، وفتحه لسمرقند {cite:tabari-tarikh-abu-al-fadl j.6 p.471}، بخارى {cite:tabari-tarikh-abu-al-fadl j.6 p.442}، تالقان {cite:tabari-tarikh-abu-al-fadl j.6 p.447}، وكاشغر {cite:tabari-tarikh-abu-al-fadl j.6 p.500}.
+قتيبة بن مسلم الباهلي، قائد في خراسان وما وراء النهر. {cite:salabi-umayyad-state-2020 p.88-91}
 
-يتتبع السلبي مراحل فتوحاته: استعادة العقيقان والسغانيان والتخاريستان في عام 86 ه. ثم بخارى بين 87 و90 ه. ثم سمرقند بين 90 و93 ه. والوصول إلى كاشغر قرب حدود الصين {cite:salabi-umayyad-state-2020 p.88-91}.
+## ولايته وفتوحاته
+
+عيّنه الحجاج على خراسان سنة 86هـ. {cite:salabi-umayyad-state-2020 p.88-91} واستعاد الطالقان والصغانيان وطخارستان سنة 86هـ، ثم فتح بخارى بين 87هـ و90هـ، ثم سمرقند بين 90هـ و93هـ، وبلغ كاشغر قرب حدود الصين. {cite:salabi-umayyad-state-2020 p.88-91} وصالح أهل سمرقند بعد حصارها على ألفي ألف ومئتي ألف مثقال كل عام وثلاثين ألف رأس، ثم أحرق الأصنام بيده. {cite:salabi-umayyad-state-2020 p.92-101} وبلغ في فتوحه الشاش وفرغانة وكاشغر سنة 94هـ، وأرسل وفداً إلى ملك الصين فأقرّ بالجزية. {cite:salabi-umayyad-state-2020 p.92-101}
 
 ## وفاته
-يبلغ الطبري عن وفاته في خراسان عام 96 ه {cite:tabari-tarikh-abu-al-fadl j.6 p.506}. يقول الكتاب إنه قتل في ذو الحجة من ذلك العام، ولا توجد فتوحات في الشرق بعد ذلك {cite:salabi-umayyad-state-2020 p.92-101}.
+
+قُتل في ذي الحجة سنة 96هـ بعد أن خلع طاعة سليمان بن عبد الملك، ولم تحدث بعده في المشرق فتوح تذكر. {cite:salabi-umayyad-state-2020 p.92-101}
