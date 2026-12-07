@@ -10,6 +10,10 @@ regions: [global]
 sources: [source/islamenc]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
 relations:
+  - { type: publishes, target: work/khutba-islamenc-17136, note: "publisher field of the work record", sources: [source/islamenc] }
+  - { type: publishes, target: work/khutba-islamenc-17135, note: "publisher field of the work record", sources: [source/islamenc] }
+  - { type: publishes, target: work/khutba-islamenc-17134, note: "publisher field of the work record", sources: [source/islamenc] }
+  - { type: publishes, target: work/khutba-islamenc-17133, note: "publisher field of the work record", sources: [source/islamenc] }
   - { type: publishes, target: work/khutba-islamenc-17132, note: "publisher field of the work record", sources: [source/islamenc] }
   - { type: publishes, target: work/khutba-islamenc-17131, note: "publisher field of the work record", sources: [source/islamenc] }
   - { type: publishes, target: work/khutba-islamenc-17130, note: "publisher field of the work record", sources: [source/islamenc] }
