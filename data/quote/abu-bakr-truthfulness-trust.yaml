@@ -1,0 +1,77 @@
+id: quote/abu-bakr-truthfulness-trust
+class: quote
+label:
+  ar: الصدق أمانة، والكذب خيانة
+  en: Truthfulness is a trust
+  ur: سچائی امانت ہے اور جھوٹ خیانت
+  fr: La véracité est un dépôt sacré
+  es: La veracidad es un depósito
+  tr: Doğruluk emanettir, yalan ise ihanettir
+  id: Kejujuran adalah amanah
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «الصدق أمانة، والكذب خيانة».'
+  en: 'A saying attributed to Abu Bakr: “Truthfulness is a trust”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «سچائی امانت ہے اور جھوٹ خیانت».'
+  fr: 'Parole attribuée à Abu Bakr : « La véracité est un dépôt sacré ».'
+  es: 'Dicho atribuido a Abu Bakr: «La veracidad es un depósito».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Doğruluk emanettir, yalan ise ihanettir”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Kejujuran adalah amanah”.'
+text:
+  original:
+    lang: ar
+    text: الصدق أمانة، والكذب خيانة
+  translations:
+    en:
+      text: Truthfulness is a trust, and lying is betrayal
+      license: AI-GENERATED
+    ur:
+      text: سچائی امانت ہے اور جھوٹ خیانت
+      license: AI-GENERATED
+    fr:
+      text: La véracité est un dépôt sacré et le mensonge une trahison
+      license: AI-GENERATED
+    es:
+      text: La veracidad es un depósito y la mentira una traición
+      license: AI-GENERATED
+    tr:
+      text: Doğruluk emanettir, yalan ise ihanettir
+      license: AI-GENERATED
+    id:
+      text: Kejujuran adalah amanah, dan dusta adalah pengkhianatan
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: established
+  confidence: high
+  rank: 4
+  sources:
+  - source/tarikh-al-tabari
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: sermon
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: من خطبته الأولى بعد البيعة
+    en: From his first address after the pledge
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 11 AH, accession sermon
+  form: verbatim
+  excerpt: الصدق أمانة والكذب خيانة
+sources:
+- source/tarikh-al-tabari
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari and source/al-bidaya-wal-nihaya — accession address
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

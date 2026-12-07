@@ -1,0 +1,69 @@
+id: quote/abu-bakr-army-orders
+class: quote
+label:
+  ar: ولا تقتلن شيخاً فانياً ولا صبياً صغيراً ولا امرأة
+  en: Do not kill a frail old man
+  ur: کسی بُڈھے بیٹھے شخص
+  fr: Ne tuez ni vieillard caduc
+  es: No matéis ancianos decrépitos
+  tr: Yaşlı ve düşkün kimseyi
+  id: Janganlah kalian membunuh orang tua yang renta
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «ولا تقتلن شيخاً فانياً ولا صبياً صغيراً ولا امرأة».'
+  en: 'A saying attributed to Abu Bakr: “Do not kill a frail old man”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «کسی بُڈھے بیٹھے شخص».'
+  fr: 'Parole attribuée à Abu Bakr : « Ne tuez ni vieillard caduc ».'
+  es: 'Dicho atribuido a Abu Bakr: «No matéis ancianos decrépitos».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Yaşlı ve düşkün kimseyi”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Janganlah kalian membunuh orang tua yang renta”.'
+text:
+  original:
+    lang: ar
+    text: ولا تقتلن شيخاً فانياً ولا صبياً صغيراً ولا امرأة، ولا تعقرن نخلاً ولا تحرقنه، ولا تقطعن شجرة مثمرة، ولا تذبحن شاة ولا بقرة ولا بعيراً إلا لمأكل
+  translations:
+    en:
+      text: Do not kill a frail old man, a small child or a woman; do not injure palm trees or burn them; do not cut down a fruit tree; do not slaughter a sheep, a cow or a camel except for food
+      license: AI-GENERATED
+    ur:
+      text: کسی بُڈھے بیٹھے شخص، چھوٹے بچے یا عورت کو نہ مارنا؛ کھجور کے درختوں کو نقصان نہ پہنچانا اور نہ جلانا؛ پھل دار درخت نہ کاٹنا؛ بھیڑ، گائے یا اونٹ کو صرف کھانے کے لیے ذبح کرنا
+      license: AI-GENERATED
+    fr:
+      text: Ne tuez ni vieillard caduc, ni petit enfant, ni femme ; n'endommagez ni ne brûlez les palmiers ; n'abattez pas les arbres fruitiers ; n'égorgez mouton, vache ou chameau que pour la nourriture
+      license: AI-GENERATED
+    es:
+      text: No matéis ancianos decrépitos, niños pequeños ni mujeres; no dañéis ni queméis las palmeras; no cortéis árboles frutales; no sacrificéis oveja, vaca ni camello salvo para alimento
+      license: AI-GENERATED
+    tr:
+      text: Yaşlı ve düşkün kimseyi, küçük çocuğu ve kadını öldürmeyin; hurmalıklara zarar vermeyin, yakmayın; meyveli ağacı kesmeyin; koyun, sığır ve deveyi yemekten başka bir maksatla kesmeyin
+      license: AI-GENERATED
+    id:
+      text: Janganlah kalian membunuh orang tua yang renta, anak kecil, atau wanita; jangan merusak pohon kurma atau membakarnya; jangan menebang pohon yang berbuah; jangan menyembelih domba, sapi, atau unta kecuali untuk dimakan
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: established
+  confidence: high
+  rank: 7
+  sources:
+  - source/muwatta-malik
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: وصيته للجيش الموجه إلى الشام
+    en: His orders to the army sent toward Syria, as preserved in the Muwatta
+attestations:
+- source: source/muwatta-malik
+  locator: Kitab al-Jihad, Yahya ibn Said's report of Abu Bakr's instructions
+  form: verbatim
+  excerpt: لا تقتلن شيخاً فانياً ولا صبياً صغيراً ولا امرأة
+sources:
+- source/muwatta-malik
+provenance:
+  layer: own-research
+  source: source/muwatta-malik — Abu Bakr's instructions to the Syria-bound army
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

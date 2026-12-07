@@ -1,0 +1,75 @@
+id: quote/abu-bakr-zayd-collect-quran
+class: quote
+label:
+  ar: إنك شاب عاقل لا نتهمك
+  en: You are a wise young man
+  ur: تم ایک عقلمند جوان ہو
+  fr: Tu es un jeune homme sensé
+  es: Eres un joven sensato y no sospechamos de ti
+  tr: Sen akıllı bir gençsin
+  id: Engkau pemuda yang cerdas dan kami tidak mencurigaimu
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «إنك شاب عاقل لا نتهمك».'
+  en: 'A saying attributed to Abu Bakr: “You are a wise young man”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «تم ایک عقلمند جوان ہو».'
+  fr: 'Parole attribuée à Abu Bakr : « Tu es un jeune homme sensé ».'
+  es: 'Dicho atribuido a Abu Bakr: «Eres un joven sensato y no sospechamos de ti».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Sen akıllı bir gençsin”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Engkau pemuda yang cerdas dan kami tidak mencurigaimu”.'
+text:
+  original:
+    lang: ar
+    text: إنك شاب عاقل لا نتهمك، وقد كنت تكتب الوحي لرسول الله، فتتبع القرآن فاجمعه
+  translations:
+    en:
+      text: You are a wise young man and we have no suspicion of you; you used to write down the revelation for the Messenger of Allah, so track down the Qur'an and collect it
+      license: AI-GENERATED
+    ur:
+      text: تم ایک عقلمند جوان ہو، ہم تم پر شک نہیں کرتے؛ تم رسول اللہ کے لیے وحی لکھا کرتے تھے، لہٰذا قرآن کو تلاش کر کے جمع کرو
+      license: AI-GENERATED
+    fr:
+      text: Tu es un jeune homme sensé et nous ne te suspectons pas ; tu écrivais la révélation pour le Messager d'Allah, alors recherche le Coran et rassemble-le
+      license: AI-GENERATED
+    es:
+      text: Eres un joven sensato y no sospechamos de ti; escribías la revelación para el Mensajero de Alá, así que rastrea el Corán y recógelo
+      license: AI-GENERATED
+    tr:
+      text: Sen akıllı bir gençsin, sana güveniyoruz; Resulullah için vahyi yazıyordun; Kur'an'ı araştır ve onu bir araya getir
+      license: AI-GENERATED
+    id:
+      text: Engkau pemuda yang cerdas dan kami tidak mencurigaimu; engkau dahulu menulis wahyu untuk Rasulullah, maka telusurilah Al-Qur'an dan kumpulkanlah
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: established
+  confidence: high
+  rank: 8
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: conversation
+  date:
+    edtf: '0633'
+    hijri: '0012'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: تكليفه زيداً بجمع المصحف بعد قتلى اليمامة
+    en: Commissioning Zayd ibn Thabit to collect the Qur'an after the losses at al-Yamama
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab Fada'il al-Qur'an, the account of collecting the Qur'an
+  form: verbatim
+  excerpt: فتتبع القرآن فاجمعه
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — Zayd ibn Thabit's account of the Qur'an collection
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

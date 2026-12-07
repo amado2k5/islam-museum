@@ -1,0 +1,78 @@
+id: quote/abu-bakr-amirs-from-us
+class: quote
+label:
+  ar: منا الأمراء ومنكم الوزراء
+  en: The commanders will be from us
+  ur: امیر ہم میں سے ہوں گے اور وزیر تم
+  fr: Les émirs viendront de nous
+  es: Los emires serán de nosotros
+  tr: Emirler bizden, vezirler sizden olur
+  id: Para amir dari kami dan para wazir dari kalian
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «منا الأمراء ومنكم الوزراء».'
+  en: 'A saying attributed to Abu Bakr: “The commanders will be from us”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «امیر ہم میں سے ہوں گے اور وزیر تم».'
+  fr: 'Parole attribuée à Abu Bakr : « Les émirs viendront de nous ».'
+  es: 'Dicho atribuido a Abu Bakr: «Los emires serán de nosotros».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Emirler bizden, vezirler sizden olur”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Para amir dari kami dan para wazir dari kalian”.'
+text:
+  original:
+    lang: ar
+    text: منا الأمراء ومنكم الوزراء
+  translations:
+    en:
+      text: The commanders will be from us and the viziers from you
+      license: AI-GENERATED
+    ur:
+      text: امیر ہم میں سے ہوں گے اور وزیر تم میں سے
+      license: AI-GENERATED
+    fr:
+      text: Les émirs viendront de nous et les vizirs de vous
+      license: AI-GENERATED
+    es:
+      text: Los emires serán de nosotros y los visires de vosotros
+      license: AI-GENERATED
+    tr:
+      text: Emirler bizden, vezirler sizden olur
+      license: AI-GENERATED
+    id:
+      text: Para amir dari kami dan para wazir dari kalian
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: traditional
+  confidence: medium
+  rank: 9
+  sources:
+  - source/tarikh-al-tabari
+  - source/ansab-al-ashraf
+delivery:
+  mode: spoken
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  event: event/saqifa
+  occasion:
+    ar: كلمته للأنصار يوم السقيفة
+    en: His words to the Ansar on the day of the Saqifa
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 11 AH, the Saqifa of Banu Sa'ida
+  form: verbatim
+  excerpt: منا الأمراء ومنكم الوزراء
+sources:
+- source/tarikh-al-tabari
+- source/ansab-al-ashraf
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari and source/ansab-al-ashraf — Saqifa negotiations
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft
