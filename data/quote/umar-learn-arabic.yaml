@@ -1,0 +1,68 @@
+id: quote/umar-learn-arabic
+class: quote
+label:
+  ar: تعلموا العربية فإنها تنبت العقل وتزيد في المروءة
+  en: Learn Arabic, for it sprouts the mind
+  ur: عربی سیکھو، کیونکہ وہ عقل کو پھلتی ہے اور
+  fr: Apprenez l'arabe, car il fait germer l'esprit
+  es: Aprended árabe, pues hace brotar la inteligencia
+  tr: Arapçayı öğrenin, çünkü o aklı geliştirir ve mürüvveti artırır
+  id: Pelajarilah bahasa Arab
+summary:
+  ar: 'قول منسوب إلى عمر بن الخطاب: «تعلموا العربية فإنها تنبت العقل وتزيد في المروءة».'
+  en: 'A saying attributed to Umar ibn al-Khattab: “Learn Arabic, for it sprouts the mind”.'
+  ur: 'عمر بن خطاب سے منسوب قول: «عربی سیکھو، کیونکہ وہ عقل کو پھلتی ہے اور».'
+  fr: 'Parole attribuée à Umar ibn al-Khattab : « Apprenez l''arabe, car il fait germer l''esprit ».'
+  es: 'Dicho atribuido a Umar ibn al-Jattab: «Aprended árabe, pues hace brotar la inteligencia».'
+  tr: 'Ömer bin Hattab''a atfedilen söz: “Arapçayı öğrenin, çünkü o aklı geliştirir ve mürüvveti artırır”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar ibn al-Khattab: “Pelajarilah bahasa Arab”.'
+text:
+  original:
+    lang: ar
+    text: تعلموا العربية فإنها تنبت العقل وتزيد في المروءة
+  translations:
+    en:
+      text: Learn Arabic, for it sprouts the mind and increases manliness
+      license: AI-GENERATED
+    ur:
+      text: عربی سیکھو، کیونکہ وہ عقل کو پھلتی ہے اور مروت میں اضافہ کرتی ہے
+      license: AI-GENERATED
+    fr:
+      text: Apprenez l'arabe, car il fait germer l'esprit et accroît la dignité
+      license: AI-GENERATED
+    es:
+      text: Aprended árabe, pues hace brotar la inteligencia y aumenta el pundonor
+      license: AI-GENERATED
+    tr:
+      text: Arapçayı öğrenin, çünkü o aklı geliştirir ve mürüvveti artırır
+      license: AI-GENERATED
+    id:
+      text: Pelajarilah bahasa Arab, karena ia menumbuhkan akal dan menambah muruah
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-al-khattab
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/iqtida-aql-1999
+delivery:
+  mode: letter
+  occasion:
+    ar: في كتابه إلى أبي موسى الأشعري كما نقله ابن تيمية
+    en: From his directive transmitted by Ibn Taymiyya in Iqtida' al-Sirat al-Mustaqim
+attestations:
+- source: source/iqtida-aql-1999
+  locator: cited in the discussion of Arabic as the emblem of Islam
+  form: verbatim
+  excerpt: تعلموا العربية
+sources:
+- source/iqtida-aql-1999
+provenance:
+  layer: own-research
+  source: source/iqtida-aql-1999 — Umar's directive on learning Arabic cited by Ibn Taymiyya
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar-2026-12-07
+status:
+  review: draft

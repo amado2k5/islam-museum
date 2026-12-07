@@ -1,0 +1,71 @@
+id: quote/umar-gift-of-my-faults
+class: quote
+label:
+  ar: رحم الله امرءاً أهدى إلي عيوبي
+  en: May Allah have mercy on a man who gifts
+  ur: اللہ اس شخص پر رحم کرے جو مجھے میری
+  fr: Qu'Allah fasse miséricorde à celui qui m'offre mes défauts
+  es: Que Alá tenga misericordia de quien me regale mis
+  tr: Allah, bana kusurlarımı hediye eden kimseye rahmet etsin
+  id: Semoga Allah merahmati orang yang menghadiahkan kepadaku kekuranganku
+summary:
+  ar: 'قول منسوب إلى عمر بن الخطاب: «رحم الله امرءاً أهدى إلي عيوبي».'
+  en: 'A saying attributed to Umar ibn al-Khattab: “May Allah have mercy on a man who gifts”.'
+  ur: 'عمر بن خطاب سے منسوب قول: «اللہ اس شخص پر رحم کرے جو مجھے میری».'
+  fr: 'Parole attribuée à Umar ibn al-Khattab : « Qu''Allah fasse miséricorde à celui qui m''offre mes défauts ».'
+  es: 'Dicho atribuido a Umar ibn al-Jattab: «Que Alá tenga misericordia de quien me regale mis».'
+  tr: 'Ömer bin Hattab''a atfedilen söz: “Allah, bana kusurlarımı hediye eden kimseye rahmet etsin”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar ibn al-Khattab: “Semoga Allah merahmati orang yang menghadiahkan kepadaku kekuranganku”.'
+text:
+  original:
+    lang: ar
+    text: رحم الله امرءاً أهدى إلي عيوبي
+  translations:
+    en:
+      text: May Allah have mercy on a man who gifts me my faults
+      license: AI-GENERATED
+    ur:
+      text: اللہ اس شخص پر رحم کرے جو مجھے میری خامیاں پیش کرے
+      license: AI-GENERATED
+    fr:
+      text: Qu'Allah fasse miséricorde à celui qui m'offre mes défauts
+      license: AI-GENERATED
+    es:
+      text: Que Alá tenga misericordia de quien me regale mis defectos
+      license: AI-GENERATED
+    tr:
+      text: Allah, bana kusurlarımı hediye eden kimseye rahmet etsin
+      license: AI-GENERATED
+    id:
+      text: Semoga Allah merahmati orang yang menghadiahkan kepadaku kekuranganku
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-al-khattab
+  standing: traditional
+  confidence: medium
+  rank: 9
+  sources:
+  - source/tarikh-umar-ibn-al-jawzi
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: من كلماته في قبول النصيحة
+    en: On welcoming sincere counsel
+attestations:
+- source: source/tarikh-umar-ibn-al-jawzi
+  locator: sayings on accepting counsel
+  form: verbatim
+  excerpt: رحم الله امرءاً أهدى إلي عيوبي
+sources:
+- source/tarikh-umar-ibn-al-jawzi
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+provenance:
+  layer: own-research
+  source: source/tarikh-umar-ibn-al-jawzi and source/tarikh-dimashq-ibn-asakir-fikr-1995
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar-2026-12-07
+status:
+  review: draft

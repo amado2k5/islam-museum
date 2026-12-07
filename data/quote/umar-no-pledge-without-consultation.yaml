@@ -1,0 +1,75 @@
+id: quote/umar-no-pledge-without-consultation
+class: quote
+label:
+  ar: من بايع رجلاً عن غير مشورة من المسلمين فلا
+  en: Whoever pledges allegiance to a man without consultation of
+  ur: جو شخص مسلمانوں کی مشاورت کے بغیر کسی کی
+  fr: Quiconque prête allégeance à un homme sans consultation des
+  es: Quien jure lealtad a un hombre sin consulta de
+  tr: Kim Müslümanların istişaresi olmaksızın bir kimseye biat ederse
+  id: Barangsiapa membaiat seseorang tanpa musyawarah kaum muslimin
+summary:
+  ar: 'قول منسوب إلى عمر بن الخطاب: «من بايع رجلاً عن غير مشورة من المسلمين فلا».'
+  en: 'A saying attributed to Umar ibn al-Khattab: “Whoever pledges allegiance to a man without consultation of”.'
+  ur: 'عمر بن خطاب سے منسوب قول: «جو شخص مسلمانوں کی مشاورت کے بغیر کسی کی».'
+  fr: 'Parole attribuée à Umar ibn al-Khattab : « Quiconque prête allégeance à un homme sans consultation des ».'
+  es: 'Dicho atribuido a Umar ibn al-Jattab: «Quien jure lealtad a un hombre sin consulta de».'
+  tr: 'Ömer bin Hattab''a atfedilen söz: “Kim Müslümanların istişaresi olmaksızın bir kimseye biat ederse”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar ibn al-Khattab: “Barangsiapa membaiat seseorang tanpa musyawarah kaum muslimin”.'
+text:
+  original:
+    lang: ar
+    text: من بايع رجلاً عن غير مشورة من المسلمين فلا يتابع هو ولا الذي بايعه، تغرة أن يقتلا
+  translations:
+    en:
+      text: Whoever pledges allegiance to a man without consultation of the Muslims, neither he nor the one to whom he pledged shall be followed, lest they both be killed
+      license: AI-GENERATED
+    ur:
+      text: جو شخص مسلمانوں کی مشاورت کے بغیر کسی کی بیعت کرے تو نہ اس کی اور نہ جس کی اس نے بیعت کی اس کی پیروی کی جائے، ورنہ دونوں قتل کر دیے جائیں
+      license: AI-GENERATED
+    fr:
+      text: Quiconque prête allégeance à un homme sans consultation des musulmans, ni lui ni celui à qui il a prêté allégeance ne seront suivis, de peur qu'ils ne soient tués
+      license: AI-GENERATED
+    es:
+      text: Quien jure lealtad a un hombre sin consulta de los musulmanes, ni él ni aquel a quien juró serán seguidos, no sea que sean matados
+      license: AI-GENERATED
+    tr:
+      text: Kim Müslümanların istişaresi olmaksızın bir kimseye biat ederse, ne kendisine ne de biat ettiği kişiye uyulur; ikisinin de öldürülmesinden korkulur
+      license: AI-GENERATED
+    id:
+      text: Barangsiapa membaiat seseorang tanpa musyawarah kaum muslimin, maka dia dan yang dibaiatnya tidak boleh diikuti, karena khawatir keduanya akan dibunuh
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-al-khattab
+  standing: established
+  confidence: high
+  rank: 10
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: testament
+  date:
+    edtf: '0644'
+    hijri: '0023'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: وصيته في الشورى بعد طعنه
+    en: His ruling on the shura after he was stabbed
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Muharibin, the hadith on pledging without consultation
+  form: verbatim
+  excerpt: من بايع رجلاً عن غير مشورة من المسلمين
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — Umar's ruling on the consultative succession
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar-2026-12-07
+status:
+  review: draft

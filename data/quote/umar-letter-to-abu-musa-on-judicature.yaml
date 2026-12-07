@@ -1,0 +1,69 @@
+id: quote/umar-letter-to-abu-musa-on-judicature
+class: quote
+label:
+  ar: فإن القضاء فريضة محكمة وسنة متبعة
+  en: Judging between people is a binding duty
+  ur: فیصلہ کرنا ایک مستحکم فرض اور قائم شدہ طریق
+  fr: Le jugement est une obligation certaine
+  es: El juicio es un deber firme
+  tr: Yargılama, kesin bir farz ve uygulanan bir sünnettir
+  id: Peradilan adalah kewajiban yang kokoh dan jalan yang diikuti
+summary:
+  ar: 'قول منسوب إلى عمر بن الخطاب: «فإن القضاء فريضة محكمة وسنة متبعة».'
+  en: 'A saying attributed to Umar ibn al-Khattab: “Judging between people is a binding duty”.'
+  ur: 'عمر بن خطاب سے منسوب قول: «فیصلہ کرنا ایک مستحکم فرض اور قائم شدہ طریق».'
+  fr: 'Parole attribuée à Umar ibn al-Khattab : « Le jugement est une obligation certaine ».'
+  es: 'Dicho atribuido a Umar ibn al-Jattab: «El juicio es un deber firme».'
+  tr: 'Ömer bin Hattab''a atfedilen söz: “Yargılama, kesin bir farz ve uygulanan bir sünnettir”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar ibn al-Khattab: “Peradilan adalah kewajiban yang kokoh dan jalan yang diikuti”.'
+text:
+  original:
+    lang: ar
+    text: فإن القضاء فريضة محكمة وسنة متبعة، فافهم إذا أدلي إليك، فإنه لا ينفع تكلم بحق لا نفاذ له
+  translations:
+    en:
+      text: Judging between people is a binding duty and a practiced way; understand when a case is put before you, for it is no use to utter a right that cannot be enforced
+      license: AI-GENERATED
+    ur:
+      text: فیصلہ کرنا ایک مستحکم فرض اور قائم شدہ طریق ہے؛ جب تمہارے سامنے بات رکھی جائے تو غور کرو، کیونکہ اس حق کا کہنا فائدہ نہیں دیتا جس کا نفاذ نہ ہو
+      license: AI-GENERATED
+    fr:
+      text: Le jugement est une obligation certaine et une pratique suivie ; comprends ce qui t'est soumis, car il ne sert à rien d'énoncer un droit sans effet
+      license: AI-GENERATED
+    es:
+      text: El juicio es un deber firme y una costumbre seguida; entiende lo que se te expone, pues no sirve decir un derecho que no pueda ejecutarse
+      license: AI-GENERATED
+    tr:
+      text: Yargılama, kesin bir farz ve uygulanan bir sünnettir; önüne konulanı iyi anla, çünkü uygulanamayan bir hakkı söylemek fayda vermez
+      license: AI-GENERATED
+    id:
+      text: Peradilan adalah kewajiban yang kokoh dan jalan yang diikuti; pahamilah apa yang diajukan kepadamu, karena menyampaikan kebenaran yang tidak dapat dilaksanakan tidaklah berguna
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-al-khattab
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/sunan-kubra-bayhaqi-ata
+delivery:
+  mode: letter
+  place: place/medina
+  occasion:
+    ar: من كتابه إلى أبي موسى الأشعري في القضاء
+    en: From his letter to Abu Musa al-Ash'ari on judging
+attestations:
+- source: source/sunan-kubra-bayhaqi-ata
+  locator: Kitab al-Qada, Umar's letter to Abu Musa al-Ash'ari
+  form: verbatim
+  excerpt: فإن القضاء فريضة محكمة وسنة متبعة
+sources:
+- source/sunan-kubra-bayhaqi-ata
+provenance:
+  layer: own-research
+  source: source/sunan-kubra-bayhaqi-ata — the judicature letter to Abu Musa
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar-2026-12-07
+status:
+  review: draft
