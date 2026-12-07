@@ -216,3 +216,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **6 Dec 2026, packet `deepseek-leads-7` (7 pages).** Sixth anchored-lead batch; amr-ibn-bakir and musa-ibn-kab skipped because only one fact each was new.
 - **7 Dec 2026, relations batch `agent/relations-8` (200 edges).** 100 `publishes` on group/islamenc-answer-service and 100 `authored` on person/abd-al-aziz-ibn-baz, person/mahmud-khattab-al-subki and person/nazir-ayyad, each edge from the work's own publisher/authors field with the work's cited source.
 - **7 Dec 2026, packet `deepseek-leads-8` (6 pages).** Seventh anchored-lead batch; al-anbari, muawiya-ibn-salih, al-jarmuzi and zayn-al-din-al-jawbari skipped because their lead entities mix different men or the facts were already on the page.
+- **7 Dec 2026, packet `deepseek-leads-9` (5 pages).** Eighth anchored-lead batch; Sharif Abu Ja'far skipped because his al-A'lam facts were already on the page.
