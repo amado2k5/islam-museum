@@ -1492,3 +1492,11 @@ claims:
     date: "2026-12-06"
     prs: [9903]
     note: "Arabic pages from Britannica Kids Scholars place articles fetched in a real browser; source records source/britannica-<slug> created per article"
+  - id: c-20261206-devin-enrich-place-batch5
+    gap: prose.missing.ar
+    class: place
+    slugs: [az-zubayr, sialkot, ahmadnagar, aurangabad, johor-bahru, patna]
+    agent: "Devin (SWE-2.1 Medium, prose-gaps lane worker)"
+    state: doing
+    date: "2026-12-06"
+    note: "Arabic pages from Britannica Kids Scholars place articles fetched in a real browser; source records source/britannica-<slug> created per article"
