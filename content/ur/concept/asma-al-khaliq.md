@@ -2,8 +2,8 @@
 id: concept/asma-al-khaliq
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-khaliq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-khaliq.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام "الخالق - الخالق" کو چیزوں کے خالق اور موجد کے طور پر بیان کیا گیا ہے، جو کسی بھی سابقہ مثال سے مختلف ہے۔ یہ اپنے معنی میں الخطابی، ابن تیمیہ، ابن القائم، اور سعدی سے نقل کرتا ہے، جس میں کہا گیا ہے کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے ان کا ذکر کیا ہے {cite:islamenc 104/1549}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-23-14|23:14]]، [[passage/quran-15-86|15:86]]، [[passage/quran-36-81|36:81]] {cite:islamenc 104/1549}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "خالق" کے عنوان سے درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الخالق"، اردو میں "خالق"، ترکی میں "ال-حلیک"، اور انڈونیشین میں "الخالق ⁦(مہا پنسیپتا)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176701}

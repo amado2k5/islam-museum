@@ -12,6 +12,10 @@ summary:
 periods: [period/umayyad]
 died: { edtf: "720", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh al-Rusul wa-l-Muluk)" }
 relations:
+  - { type: lived_in, target: place/mosul, note: "الأعلام: كان والي الموصل والجزيرة وأرمينية وأذربيجان — ج 7 ص 95", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/jazira, note: "الأعلام: كان والي الموصل والجزيرة وأرمينية وأذربيجان — ج 7 ص 95", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/armenia, note: "الأعلام: كان والي الموصل والجزيرة وأرمينية وأذربيجان — ج 7 ص 95", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/azerbaijan, note: "الأعلام: كان والي الموصل والجزيرة وأرمينية وأذربيجان — ج 7 ص 95", sources: [source/al-aalam] }
   - { type: participated_in, target: event/reconquest-of-armenia, note: "the event record's sides field names this commander (event/reconquest-of-armenia)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: ruled_over, target: place/mosul }
 wings: [people]

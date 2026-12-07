@@ -2,8 +2,8 @@
 id: concept/tacrid-allusion
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tacrid-allusion.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tacrid-allusion.md}
 ---
 ## خلاصہ
 ایکسپوزیشنز اگینسٹ ایکسپوزیشن، یعنی ایسی تقریر جس کے مطلوبہ معنی ہو سکتے ہیں اور دیگر۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5412}
@@ -28,3 +28,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## حوالہ
 نمائش کا ذکر شادی، انتظار کی مدت، حدود، صلح اور حلف میں ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "ترجمہ" کے عنوان سے پیش کرتی ہے، جسے "فقہ اور اس کے اصول، پھر خاندانی فقہ، پھر شادی، پھر شادی کے قواعد و ضوابط" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "بالواسطہ یا ضمنی بیان دینا"، اردو میں "بالواسطہ یا ضمنی بیان کرنا"، اردو میں "بالواسطہ یا ضمنی بیان کرنا"، اردو میں "بالواسطہ یا ضمنی بیان کرنا" کے طور پر، اردو میں "بالواسطہ یا ضمنی بیان کرنا" کے طور پر، اور انگریزی میں "ترجمہ ⁦(سندیر)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 4982}

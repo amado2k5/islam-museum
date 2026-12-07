@@ -2,9 +2,9 @@
 id: concept/rabiba-fiqh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/rabiba-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/rabiba-fiqh.md}
 ---
 ## خلاصہ
 زبان میں، سوتیلی بیٹی ایک مرد کی بیوی کی بیٹی ہوتی ہے جو دوسروں سے تعلق رکھتی ہے، جو 'لارڈ' سے ماخوذ ہے، جس کا مطلب 'اصلاح' ہے، کیونکہ وہ اس کے معاملات سنبھالتا ہے اور اس کی حالت بہتر بناتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8617} فقہی اصطلاحات میں، سوتیلی بیٹی بیوی کی بیٹی ہوتی ہے، اس کے بیٹے کی بیٹی، اس کی بیٹی کی بیٹی، چاہے وہ نسل سے ہو، چاہے وہ نسل کے ذریعے ہو یا دودھ پلانے والی، وارث ہو یا نہ ہو، اور بیٹا سوتیلی بیٹی ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8617}
@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## سوتیلی بیٹیاں
 انسائیکلوپیڈیا میں ذکر ہے کہ سوتیلی بیٹیوں اور بیٹوں کی بیٹیوں کی حرمت، چاہے وہ نچلے درجے کے ہوں، متفقہ طور پر قائم کی گئی ہے، اور کیونکہ نام میں وہ بھی شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8618}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «ربيبة»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإنجليزية «Stepdaughter»، وإلى الأردية «ربیبہ، وہ لڑکی جو بیوی کے سابق شوہر سے ہو۔ »، وإلى الفرنسية «Belle-fille»، وإلى الإسبانية «Hijastra»، وإلى الإندونيسية «Anak tiri perempuan». {cite:terminologyenc 6651}

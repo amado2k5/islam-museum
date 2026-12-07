@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-al-qasim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-al-qasim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/muhammad-ibn-al-qasim.md}
 ---
 
 ## جائزہ
@@ -15,3 +15,15 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 البلدری روایت کرتا ہے کہ الولید نے سندھ زوت کے ایک گروہ کو انطاکیہ منتقل کیا، جسے محمد ابن قاسم نے الحجاج بھیجا۔ {cite:futuh-buldan-maarif-1407 p.221-222}
 
 دیکھیں [[event/conquest-of-sind-89|سندھ کی یلغار]].
+
+## تعریف
+محمد ابن القاسم الثقفی سندھ کے فاتح اور گورنر تھے اور مروان دور کے عظیم رہنماؤں میں سے ایک تھے۔ {cite:al-aalam vol. 6 p. 333}
+
+## ان کی سوانح حیات
+ان کے والد زائرین کے لیے بصرہ کے گورنر تھے۔ {cite:al-aalam vol. 6 p. 333} الحجاج محمد بن القاسم نے ثغر السند کو ولید بن عبدالملک کے زمانے میں مقرر کیا۔ {cite:al-aalam vol. 6 p. 333}
+
+## ان کی خبریں
+محمد ابن القاسم مکران کی طرف بڑھے اور قنزپور، ارمائیل، اور الدبال کو فتح کیا۔ {cite:al-aalam vol. 6 p. 333} محمد بن القاسم نے سندھ کے بادشاہ داہر کو قتل کر دیا۔ {cite:al-aalam vol. 6 p. 333}
+
+## وفات
+معاویہ بن یزید بن المحلب محمد بن القاسم قتل ہو گئے، اور کہا جاتا ہے کہ وہ اذیت میں فوت ہوئے۔ {cite:al-aalam vol. 6 p. 334}

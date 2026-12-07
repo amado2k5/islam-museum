@@ -2,8 +2,8 @@
 id: concept/niqab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/niqab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/niqab.md}
 ---
 ## خلاصہ
 زبان میں، نقاب ایک نقاب ہے جو عورت اپنے چہرے کو ڈھانپنے کے لیے ناک پر پہنتی ہے، اور یہ عورت کے نجی حصوں سے منسلک ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15962} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15963}
@@ -18,3 +18,5 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 حنفی: یہ معاہدہ اس وقت معتبر ہے جب موجود نقاب پوش عورت اس کی نشاندہی کرے یا گواہ اسے جانتے ہوں، اور احتیاط یہ ہے کہ اس کا نقاب، نام اور نسب ظاہر کیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965}
 نقاب پوش عورت کے خلاف شہادت: حنفی نام اور نسب سے پہلے اس کی اجازت دیتے ہیں، مالکی اس نامعلوم عورت کے خلاف گواہی دینے کی اجازت نہیں دیتے جب تک نقاب نہ اٹھایا جائے، اور شافعی اس آواز کو پردے کے پیچھے رکھنے کی اجازت نہیں دیتے، بلکہ آنکھ، نام اور نسب کے علم کے ساتھ اسے اجازت دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15966}
 
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'نقاب' کے طور پر درج کیا ہے اور اسے 'دیگر' کے تحت درجہ بندی کیا ہے۔ اس کا عنوان انگریزی میں 'نقاب/چہرہ پردہ'، اردو میں 'نقاب' اور انڈونیشین میں 'کدار' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7378}

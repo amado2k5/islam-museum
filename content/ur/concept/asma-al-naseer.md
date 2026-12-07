@@ -2,14 +2,17 @@
 id: concept/asma-al-naseer
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/concept/asma-al-naseer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-naseer.md}
 ---
 
 ## خلاصہ
-الناصر: خدا تعالی کے ناموں میں سے ایک، جسے انسائیکلو پیڈیا آف اسلامک کنٹینٹ کارڈ نے اپنے مومن بندوں کی مدد اور مدد کرنے والے کے طور پر بیان کیا ہے {cite:islamenc 104/1610}۔
+النصیر: اللہ تعالیٰ کے ناموں میں سے ایک نام، جسے اسلامی مواد کے انسائیکلوپیڈیا کارڈ میں تسلیم کیا گیا ہے کہ وہ اپنے مومن بندوں کی حمایت اور مدد کرتا ہے {cite:islamenc 104/1610}.
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ میں "الناصر" کے نام کی تعریف وہ شخص ہے جو اپنے مومن بندوں کی مدد کرتا ہے اور اس کے معنی میں ابن تیمیہ اور الحلیمی کا حوالہ دیتا ہے، اور کہتا ہے کہ یہ خدا تعالی کے قائم کردہ ناموں میں سے ایک ہے اور جن لوگوں نے خوبصورت ناموں کے بارے میں لکھا ہے ان میں سے اکثر نے اس کا ذکر کیا ہے {cite:islamenc 104/1610}۔
+یہ کارڈ نام "الناصر" کو اس شخص کے طور پر بیان کرتا ہے جو اپنے مومن بندوں کی حمایت اور حمایت کرتا ہے۔ اس میں ابن تیمیہ اور الحلمی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے قائم شدہ ناموں میں سے ایک ہے، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، اس کا ذکر کرتے ہیں {cite:islamenc 104/1610}.
 
-اور ان جگہوں کا ذکر کریں جہاں قرآن میں یہ نام آیا ہے: [[passage/quran-4-45|4:45]]، [[passage/quran-25-31|25:31]] {cite:islamenc 104/1610}۔
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-4-45|4:45]]، [[passage/quran-25-31|25:31]] {cite:islamenc 104/1610}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "الناصر" کے عنوان سے درج کیا ہے اور اسے "سب سے خوبصورت ناموں" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "الناصر ⁦(مددگار)⁩"، اردو میں "مددگار"، ترکی میں "الناصر"، اور انڈونیشین میں "النصیر ⁦(مہا پینولونگ)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176920}

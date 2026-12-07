@@ -2,8 +2,8 @@
 id: concept/manqul
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/manqul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/manqul.md}
 ---
 ## تعریف
 لسانیات میں، 'منقول' وہ چیز ہے جو منتقلی کے ذریعے منتقل ہوتی ہے، اور 'نقل' کسی چیز کو ایک جگہ سے دوسری جگہ منتقل کرنے کا مطلب ہے۔ اصطلاحات میں، زیادہ تر فقہاء کا خیال ہے کہ منتقل شدہ شے وہ چیز ہے جسے ایک جگہ سے دوسری جگہ منتقل کیا جا سکتا ہے، چاہے وہ اپنی شکل میں رہے یا منتقلی کے ساتھ بدل جائے۔ اس میں پیسہ، پیشکشیں، جانور، پیمائشیں، اور وزنی اشیاء شامل ہیں، اور اس کا متبادل غیر منقولہ جائیداد یا جائیداد ہے۔ مالکیوں کے مطابق، جو کچھ منتقل کیا جا سکتا ہے جبکہ وہ اپنی اصل شکل میں رہے، جیسے کپڑے اور کتابیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15084}
@@ -18,7 +18,10 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ایگزیکیوٹر منقولہ جائیداد سے فروخت کر سکتا ہے اگر فروخت اور خریداری برابر قیمت کی ہو یا معمولی شکایت ہو جس پر لوگ عام طور پر اختلاف کرتے ہیں، لیکن جائیداد صرف جائز قانونی وجہ سے فروخت کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15084}
 
 ## دی فورسڈ موو اور اس کا اسٹینڈ
-زیادہ تر فقہاء منتقل شدہ شے میں غصب کو سمجھتے ہیں۔ شافعیوں، حنبلی اور مالکیوں کے مطابق المعتمد اور ظفر میں منتقل شدہ جائیداد کو روکنا جائز ہے، ابو حنیفہ اور ابو یوسف نے جان بوجھ کر اسے منع کیا، اور اگر لوگ اسے تسلیم کریں تو محمد وسلم اجازت دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15084} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15085}
+زیادہ تر فقہاء منتقل شدہ شے میں غصب کو سمجھتے ہیں۔ شافعیوں، حنبلی اور مالکیوں کے مطابق المعتمد اور ظفر میں منتقل شدہ جائیداد کو روکنا جائز ہے، ابو حنیفہ اور ابو یوسف نے جان بوجھ کر اسے منع کیا، اور اگر لوگ اسے تسلیم کریں تو محمد اجازت دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15084} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15085}
 
 ## منقولہ جائیداد کیسے وصول کریں
 مالکی، شافعی اور حنبلی کہتے تھے کہ منتقل شدہ چیز کا قبضہ منتقلی اور منتقلی کے ذریعے ہوتا ہے، جبکہ حنفیوں نے کہا کہ یہ ہاتھ سے دینے یا اسے جائز ہونے کے طریقے کے طور پر تلف کر کے ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15085} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15086}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "قابل منتقلی" کے عنوان سے درج کیا ہے، جسے "فقہ اور اس کے اصول، پھر فقہ لین دین، پھر وقف" کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انڈونیشین زبان میں "یانگ دیپندا" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7075}

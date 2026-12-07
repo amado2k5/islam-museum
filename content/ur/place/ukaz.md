@@ -2,8 +2,8 @@
 id: place/ukaz
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/ukaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/ukaz.md}
 ---
 
 ## خلاصہ
@@ -23,3 +23,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں عکاز کو طائف کے شمال مشرق میں ایک ایسی جگہ کے طور پر بیان کیا گیا ہے جہاں کبھی ایک مشہور بازار تھا۔ یہ عربوں میں سب سے اہم اور قدیم بازاروں میں سے ایک کے طور پر ذکر کیا گیا ہے، جو عام طور پر ذو القعدہ کے پہلے بیس دنوں میں منعقد ہوتی تھی، جہاں قبائل جمع ہوتے تھے، فخر کرتے تھے، اور ان کے شاعر شاعری کی طرف رجوع کرتے تھے۔ یہ طائف سے تقریبا 45 کلومیٹر دور ریاض سڑک پر وادی لیح اور وادی وج کے درمیان واقع ہے۔ {cite:islamenc 103/5370}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'اوکاز' کے طور پر درج کیا ہے اور اسے 'مقامات' کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں 'اوکاز' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 76014}

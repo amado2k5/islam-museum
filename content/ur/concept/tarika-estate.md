@@ -2,8 +2,8 @@
 id: concept/tarika-estate
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tarika-estate.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tarika-estate.md}
 ---
 ## خلاصہ
 جائیداد وہ رقم اور حقوق ہیں جو مرحوم کے چھوڑے ہوئے ہیں، جو مرحوم کی وفات کے بعد وارثوں کو منتقل کیے جاتے ہیں۔ متعلقہ حقوق کو ترجیح دی جاتی ہے: تیاری، پھر قرضے، پھر وصیت، اور پھر باقی کی تقسیم۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4977} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4988}
@@ -44,3 +44,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## بغیر وارثوں کے وراثت
 فقہاء اس بات پر اختلاف رکھتے ہیں کہ آیا وارث نہیں ہوتا یا تمام وارث نہیں لیے جا سکتے: کچھ کہتے ہیں کہ واپسی کے ذریعے جائیداد عوامی خزانے میں نہیں جاتی جب تک اس کا وارث موجود ہو، اور جو ایسا نہیں کرتے وہ کہتے ہیں کہ عوامی خزانے کو باقی حصہ وراثت میں ملتا ہے۔ حنفیوں اور حنبلیوں کے مطابق یہ وراثت کی صورت میں عوامی خزانے میں جاتا ہے، جبکہ مالکیوں اور شافعیوں کے مطابق یہ وراثت ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4997}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "وراثت" کے عنوان سے درج کرتا ہے، جسے "فقہ اور اس کے اصول، پھر وراثت کے قوانین، پھر وراثت کی شرائط" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "اسٹیٹ/لیگیسی"، اردو میں "ترکا"، فرانسیسی میں "ٹانگیں ⁦(طریقہ)⁩"، ترکی میں "تریکہ"، اور انڈونیشین میں "ہارتا پیننگالان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 3638}

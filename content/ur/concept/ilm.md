@@ -2,8 +2,8 @@
 id: concept/ilm
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ilm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ilm.md}
 ---
 ## خلاصہ
 ابو ہریرہ کی حدیث ⁦(چالیس میں سے چھتیسویں حدیث)⁩ میں علم تلاش کرنا جنت کی طرف جانے والے سب سے بڑے راستوں میں سے ایک ہے: "جو علم کی تلاش میں راستہ اختیار کرے گا، اللہ اس کے لیے جنت کا راستہ آسان بنائے گا۔" {cite:ibn-rajab-jami-ulum-hikam p.731}
@@ -84,3 +84,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ کارڈ علم کی تلاش کو ایمان کی سب سے اہم شاخوں میں سے ایک اور اسلام کے واجب ترین فرائض میں سے ایک بناتا ہے، اور علم کو عمل پر فوقیت دیتا ہے کیونکہ یہ ایک حالت ہے اور اسے نماز کے لیے پاکیزگی سے تشبیہ دیتا ہے۔ یہ واضح کرتا ہے کہ علم کی تعریف وہ علم ہے جو انبیاء کو وراثت میں ملتا ہے۔ {cite:islamenc 114/22398}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندراج کو 'علم کی تلاش' کے طور پر درج کیا گیا ہے، جسے 'فضائل اور آداب، پھر فضائل، پھر علم کی فضیلت' کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں 'علم کی تلاش'، اردو میں 'علم حیات کرنا'، فرانسیسی میں 'Acquisition du savoir / Recherche de la science [اسلامی] ⁦(طالب العلم)⁩'، ترکی میں 'علیم طالب علم'، اور انڈونیشین میں 'مننتوت علم' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 47777}

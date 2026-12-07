@@ -2,8 +2,8 @@
 id: person/ibn-zaydun
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ibn-zaydun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/ibn-zaydun.md}
 ---
 
 ## جائزہ
@@ -14,3 +14,10 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## خاندان عباد کے درمیان
 اس نے موسم کا پہلا سیب المعتاد کو دیا، جو اس کے زیر کفالت والے کے والد تھے۔ {cite:nafh-tib-maqqari p.209-210}
+
+## 'نمایاں شخصیات کی موت' سے
+## تعریف
+ابن زیدون قرطبہ کے ایک مشہور شاعر تھے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 139}
+
+## ان کی سوانح حیات
+ابن زیدون المعتد عباد کے قریبی ساتھیوں میں سے ایک تھے اور ان کے ساتھ تنہائی میں بیٹھتے تھے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 140}

@@ -1,0 +1,11 @@
+id: person/al-duraki
+class: person
+label: { ar: "الدوركي" }
+summary:
+  ar: "هو متأدب فقيه حنفي تركي الأصل، وُلد في دوركي بشمال حلب، وأجاد العربية والتركية والفارسية. أخذ عنه أبو حيان، وتولى الحسبة في غزة، وأدب الملك الناصر، وصنف كتاب الإغراب في الإعراب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-77" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/duraki, note: "شاهد المصدر: من بلدة دوركي ⁦(في شمال حلب)⁩ مولده بها — vol. 7 p. 99", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-aghrab-fi-al-arab-d2d2b4fbcfce, note: "شاهد المصدر: وصنف ⁦(الإغراب في الإعراب - خ)⁩ — vol. 7 p. 99", sources: [source/al-aalam] }

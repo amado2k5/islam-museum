@@ -2,9 +2,9 @@
 id: concept/ratq-fiqh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ratq-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ratq-fiqh.md}
 ---
 ## تعریف
 زبان میں لائسس ہرنیا کے خلاف ہے، اور ان خواتین میں جو کنکشن نہیں کر سکتیں، اس علاقے میں دماغی چوٹ کے خلاف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8619} النووی نے اٹیکزم کو جسم کے ساتھ جنسی تعلق کی جگہ کی رکاوٹ کے طور پر بیان کیا، اور الروحیبانی نے کہا کہ یہ وہ بند اور جڑا ہوا ولوا ہے جو تخلیق کی ابتدا میں مرد کے ذریعے منتقل نہیں ہوتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8619}
@@ -20,3 +20,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## نان و نفقہ اور حلف
 اور تم جواب دیتے ہو [[concept/nafaqa|نان و نفقہ]] رق کے لیے، چاہے رق شوہر کے حوالے ہونے کے بعد ہو یا اس کا موازنہ کیا جائے، کیونکہ اس سے لطف اندوز ہونا کچھ لحاظ سے ممکن ہے اور اس کی غفلت نہیں۔ یہ اکثریت فقہاء کا نقطہ نظر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8621} المالکی مکتب کا ماننا ہے کہ ایسے برتن کے لیے جس پر گھونگھے کی طرح ممنوع ہو، اس کی دیکھ بھال لازمی نہیں جب تک کہ کوئی عالم اس سے لطف اندوز نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8621} انسائیکلوپیڈیا میں ذکر ہے کہ شوہر اپنی بیوی کے نام 'رس' کی قسم کھاتا ہے، کیونکہ قسم کا مقصد قربت ہے، جنسی تعلق نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8621}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «رتق»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإنجليزية «Blocked vagina»، وإلى الأردية «عورت کی شرمگاہ کا بند ہوجانا جس کے سبب دخول ممکن نہ ہو»، وإلى الفرنسية «Atrésie»، وإلى الإسبانية «Vaginismo [obstrucción a la penetración vaginal]»، وإلى الإندونيسية «Tersumbat». {cite:terminologyenc 6516}

@@ -2,9 +2,9 @@
 id: place/palestine
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/palestine.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/palestine.md}
 ---
 
 ## خلاصہ
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 - یعقوب مصر کے نقطہ نظر سے فلسطین کو لیونٹ کے صوبوں میں آخری بناتا ہے، اور ادریسی اسے لیونٹ کے پہلے مضافات بناتا ہے؛ یہ ترتیب مختلف ہے جبکہ جغرافیائی نقطہ قریب ہے، اور تنازعہ بغیر حل کے ریکارڈ کیا جاتا ہے۔
 - یاقوت کے لیے قابل مطالعہ ماخذ 1995 کا ایڈیشن ہے، اور اندراج جلد چار میں ہے؛ امتحان لینے والے نے نوٹ کیا کہ کچھ جگہوں پر سروے کا متن شہر کی زنجیروں کو ایک لائن میں جمع کرتا ہے۔
 - نام کو 'فلسطین بن سام بن ایرام' سے منسوب کرنا یاقوت کو منسوب کیا جاتا ہے، جو نام کی اصل کے بارے میں مختلف آراء کے درمیان ہے، جو کہ ایک منتقل شدہ رائے ہے نہ کہ تصدیق شدہ حقیقت۔
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "فلسطین" کے عنوان سے درج کرتا ہے اور اسے "مقامات" کے تحت درجہ بندی کرتا ہے۔ اس کا عنوان انگریزی میں "فلسطین" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 76093}

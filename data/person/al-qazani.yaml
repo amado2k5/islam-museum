@@ -1,0 +1,14 @@
+id: person/al-qazani
+class: person
+label: { ar: "القازاني" }
+summary:
+  ar: "كان فقيهاً حنفياً واشتغل بالتأريخ، ورحل إلى روسيا قبيل الحرب العالمية الأولى ثم إلى الصين الشمالية. أقام في بلدة جوكاجك حتى توفي وقد جاوز التسعين، وترجم كتاب الرشحات عن الفارسية وألف مشايعة حزب الرحمن في الرد على موسى جار الله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-77" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/kazan, note: "شاهد المصدر: ولد في ⁦(قازان)⁩ — vol. 7 p. 95", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/rusia, note: "شاهد المصدر: ورحل إلى ⁦(روسيا)⁩ قبيل الحرب العامة الأولى — vol. 7 p. 95", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/jukajak, note: "شاهد المصدر: فأقام بها في بلدة ⁦(جوكاجك)⁩ — vol. 7 p. 95", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-darr-al-maknunat-4f511167e746, note: "شاهد المصدر: و ⁦(الدرر المكنونات - ط)⁩ — vol. 7 p. 95", sources: [source/al-aalam] }
+  - { type: authored, target: work/mashaih-hazb-al-rahman-29d276bb87e0, note: "شاهد المصدر: و ⁦(مشايعة حزب الرحمن)⁩ — vol. 7 p. 95", sources: [source/al-aalam] }

@@ -2,9 +2,27 @@
 id: concept/tafsir-bil-raay
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tafsir-bil-raay.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tafsir-bil-raay.md}
 ---
+## خلاصہ
+انہوں نے تہذیب مناہیل العرفان میں تفسیر میں ایک مطالعہ کیا، جس میں اس کی جائزیت پر اختلاف اور پھر اس کی وضاحت کا ذکر کیا۔ {cite:manahil-irfan-sabt PDF pp. 465-467}
+
+## اجازت ناموں کی دلیل
+انہوں نے کہا کہ اگر رائے کے ذریعے تشریح جائز نہ ہو تو بہت سے فیصلے کالعدم قرار دیے جائیں گے۔ {cite:manahil-irfan-sabt PDF pp. 465-467}
+
+## دونوں ٹیموں کو ایک ساتھ لانا
+انہوں نے کہا کہ اختلاف زبانی بھی ہو سکتا ہے: اجازت دینے والے کے الفاظ کو ان شرائط کی تشریح کے طور پر سمجھا جاتا ہے جو اس کی شرائط پوری کرتی ہیں، جو پھر کتاب اللہ، رسول کے سنت، اور عربوں کی گفتگو سے مطابقت رکھتی ہے۔ {cite:manahil-irfan-sabt PDF pp. 465-467}
+ممنوع کرنے والوں کے الفاظ کو اس طرح سمجھا جاتا ہے کہ وہ اپنی شرائط کھو چکے ہیں، کیونکہ اس صورت میں یہ مذہبی ثبوت اور عربی زبان کے خلاف ہے، اور یہ جائز نہیں؛ بلکہ یہ ممنوعیت کا موضوع اور الزام ہے۔ {cite:manahil-irfan-sabt PDF pp. 465-467}
+اسی مناسبت سے، انہوں نے ابن مسعود کے ان الفاظ کی تشریح کی جو ان لوگوں کے بارے میں تھے جو کتاب اللہ کی طرف رجوع کرتے ہیں اور اسے پیچھے سے رد کرتے ہیں، اور عمر کے ان لوگوں کے بارے میں جو قرآن کی اپنی تشریح کے بغیر تشریح کرتے ہیں۔ {cite:manahil-irfan-sabt PDF pp. 465-467}
+
+## رائے دینے کا خطرہ
+انہوں نے کہا کہ قرآن میں رائے کے طور پر بات کرنا اس بات کا مطلب ہے کہ اللہ نے اپنے الفاظ سے فلاں ارادہ کیا ہے، جو کہ اپنے خطرے اور ذمہ داری کا معاملہ ہے۔ {cite:manahil-irfan-sabt PDF pp. 465-467}
+
+## خلاصہ
+اس تحقیق میں رائے کے ذریعے تشریح دو اقسام کی ہوتی ہے: جائز اگر وہ اپنی شرائط پر پورا اترتی ہو اور قرآن، سنت اور عربی گفتگو سے متفق ہو، اور اگر اسے چھوڑ دیا جائے اور شواہد و زبان سے متصادم ہو تو ممنوع۔ {cite:manahil-irfan-sabt PDF pp. 465-467}
+
+## پچھلا متن
 ## خلاصہ
 قرآن کی تشریح ذہنوں کے ذریعے ⁦(تفسیر بلری المجرد)⁩۔ [[person/rashid-rida|محمد رشید رضا]] رپورٹس سے [[person/ibn-taymiyya|ابن تیمیہ]] یہ غلطی دو طریقوں سے ہوتی ہے: اول، جب قرآن کو اس عقیدے کے مطابق پڑھا جائے جس پر مفسر عمل کرتا ہے، تاکہ عقیدہ جڑ بن جائے اور قرآن شاخ؛ اور دوسرا، جب اسے صرف لفظی معنوں میں سمجھا جائے، بغیر اس بات کے کہ یہ کس مقرر کو نازل کیا گیا اور کس کے لیے مخاطب کیا گیا {cite:tafsir-manar-v01 p.14}.
 

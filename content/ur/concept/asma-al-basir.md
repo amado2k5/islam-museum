@@ -2,8 +2,8 @@
 id: concept/asma-al-basir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-basir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-basir.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام "البسیر" کو اس شخص کے طور پر بیان کرتا ہے جس کی نظر ہر چیز کو، چاہے کتنی ہی باریک یا چھوٹی ہو، سب کچھ گھیر لیتا ہے، جو سب کچھ جاننے والا ان اندرونی پہلوؤں سے واقف ہوتا ہے جن سے وہ واقف ہوتا ہے۔ اس کے معانی میں ابن جریر، ابن تیمیہ، ابن القیم اور سعدی کے بیانات بیان کیے گئے ہیں، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر خوبصورت ناموں کے بارے میں لکھنے والوں نے اس کا ذکر کیا ہے {cite:islamenc 104/1560}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-3-15|3:15]]، [[passage/quran-67-19|67:19]] {cite:islamenc 104/1560}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "البصر" کے عنوان سے درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "البصر ⁦(سب کچھ دیکھنے والا)⁩"، اردو میں "سیکروالا"، ترکی میں "البصر"، اور انڈونیشین میں "البشیر ⁦(مہا ملیحات)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176592}

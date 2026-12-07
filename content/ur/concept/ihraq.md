@@ -2,8 +2,8 @@
 id: concept/ihraq
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ihraq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ihraq.md}
 ---
 ## خلاصہ
 فقہی استعمال میں، جلانا آگ کو مکمل طور پر بجھانا یا اس کے کسی چیز پر اس کے اثرات کو مکمل طور پر بجھانا ہے جب تک کہ وہ کیمیائی اور آگ کی صورت میں موجود ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1764} اگر زمین ناپاک ہو جائے اور سورج یا آگ سے خشک ہو جائے اور اس کے اثرات ختم ہو جائیں، تو نماز حنفی مکتب کے مطابق اپنی جگہ درست ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1765} حنبلیوں کے مطابق مردہ چربی کے ساتھ صبر کرنا جائز نہیں، اور ظاہری رائے حنفیوں کے مطابق ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1766} جو کچھ بھی جلا کر راکھ بن جائے، تیمم ⁦(خشک وضو)⁩ اتفاق رائے سے جائز نہیں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1767} اس بات پر اختلاف ہے کہ جلے ہوئے پر نماز پڑھی جائے؛ ابن حبیب، حنبلی اور کچھ شافعی اس کی اجازت دیتے تھے، جبکہ حنفی، اکثریت شافعی اور مالکی نے اس کی اجازت نہیں دی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1768}
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## جو جلایا جاتا ہے اور جو نہیں جلایا جاتا وہ قیمتی پیسے سے ہوتا ہے
 جانوروں کو نہ جلانا چاہیے، نہ امیروں کے کپڑے جو ان پر ہیں، نہ ان کے ہتھیار، نہ ان کے اخراجات کو، اور نہ ہی غنیمت میں بندھا ہوا مال جلایا جائے۔ جہاں تک حدیث اور علم کی کتابوں کا تعلق ہے، انہیں جلانا نہیں چاہیے کیونکہ ان کا فائدہ مذہب سے متعلق ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1777}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "برننگ" کے عنوان کے تحت درج کرتی ہے اور اسے "دیگر" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "برننگ/انسینریشن"، اردو میں "جالانا"، فرانسیسی میں "کمبشن"، اور ہسپانوی میں "کیما؛ کیمار؛ کمبشن" اور انڈونیشین میں "پمباکران" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 4090}

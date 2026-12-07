@@ -2,8 +2,8 @@
 id: concept/taraddi-fallen-animal
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/taraddi-fallen-animal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/taraddi-fallen-animal.md}
 ---
 ## خلاصہ
 تردیہ بلندی سے نیچے گرنا ہے، اور 'الطردیہ' وہ جانور ہے جو کنویں یا پہاڑ سے گرتا ہے۔ قرآن خراب ہونے کی ممانعت کرتا ہے جب تک کہ اس کی مناسب توجیہ نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4958} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4959}
@@ -20,3 +20,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ## پانی میں یا بلندی سے ماہی گیری
 حنفیوں نے فرمایا: اگر وہ شکار پھینکے اور مقدس پانی میں گر جائے تو اسے پانی سے مار دیا جا سکتا ہے۔ لیکن اگر وہ پانی کسی سطح یا پہاڑ پر گر کر زمین پر گر جائے تو یہ ممنوع ہے کیونکہ اس سے بچنا ممکن ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4960}
 حنبلیوں نے فرمایا: اگر کوئی جانور اس پانی میں گر جائے جو اسے مار دے، یا اگر وہ پانی میں گر جائے جو اسے بھی مار دے، تو اسے نہیں کھایا جاتا۔ لیکن اگر وہ پانی میں اس طرح گر جائے کہ وہ نہ مارے، یا اگر وہ پانی میں اس طرح گر جائے کہ وہ مر نہ جائے، تو اس کی جائزیت پر کوئی اختلاف نہیں۔ اگر وہ پرندہ پھینکے، زمین پر گر کر مر جائے تو یہ جائز ہے کیونکہ اس سے بچنا ناممکن ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4960}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "گرتا ہوا" کے طور پر درج کرتا ہے اور اسے "دیگر" کے تحت درجہ بندی کرتا ہے۔ اس کا عنوان انگریزی میں "گرنا/ گرنا" کے طور پر ترجمہ کیا گیا ہے، اردو میں "گرنا، لڑھکنا، اوپر سے گرنا اور مرجان کی طرف۔" فرانسیسی میں "Dégradation"، ہسپانوی میں "Caída desde un lugar elevado"، اور انڈونیشین میں "Jatuh"۔ {cite:terminologyenc 653}

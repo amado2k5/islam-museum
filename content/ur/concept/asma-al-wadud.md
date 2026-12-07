@@ -2,8 +2,8 @@
 id: concept/asma-al-wadud
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-wadud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-wadud.md}
 ---
 
 ## جائزہ
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام 'الودود' کو محبوب عاشق کے طور پر بیان کیا گیا ہے، جو اپنے انبیاء، رسولوں، اور پیروکاروں سے محبت کرتا ہے اور اسے محبت کرتا ہے۔ اس میں اس بارے میں البقاوی، القیم اور السعدی کے بیٹے سے اقتباس کیا گیا ہے اور کہا گیا ہے کہ وہ اللہ تعالیٰ کے مقررہ ناموں میں شامل ہیں، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، ان کا ذکر کرتے ہیں {cite:islamenc 104/1603}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-11-90|11:90]]، [[passage/quran-85-14|85:14]] {cite:islamenc 104/1603}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الودود" کے طور پر درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الودود ⁦(سب سے زیادہ محبت کرنے والا)⁩"، اردو میں "سب سے زیادہ محبت کرنے والا"، ترکی میں "الودود"، اور انڈونیشین میں "الودود ⁦(مہا پنگاسہ)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176878}

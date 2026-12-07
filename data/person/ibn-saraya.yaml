@@ -1,0 +1,10 @@
+id: person/ibn-saraya
+class: person
+label: { ar: "ابن سرايا" }
+summary:
+  ar: "هو محمد بن المظفر بن هبة الله بن سرايا القرشي، من أهل بيت المقدس وعلماء الكلام. له كتاب التقريب والإرشاد، وأول منه بخطه في الآصفية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-78" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/bit-al-maqdas, note: "شاهد المصدر: من أهل بيت المقدس — vol. 7 p. 104", sources: [source/al-aalam] }

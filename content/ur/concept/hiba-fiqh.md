@@ -2,31 +2,35 @@
 id: concept/hiba-fiqh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/hiba-fiqh.md}
 ---
 ## خلاصہ
-ہبہ لغت میں کسی چیز کو بغیر عوض دوسرے کو دینا ہے، اور اصطلاح میں فوری طور پر بغیر عوض مال کی ملکیت دینا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16772}
+لسانیات میں، تحفہ دوسروں کو بغیر معاوضے کچھ دینا ہے، اور اصطلاحات میں، یہ بغیر معاوضے کی جائیداد کی فوری ملکیت ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16772}
 
-## متعلقہ الفاظ اور جواز
-ہبہ عطیہ سے عام ہے، ہدیہ سے اس طرح مختلف ہے کہ اکثر فقہاء کے نزدیک اس میں قبول لازم ہے، اور صدقہ سے اس طرح کہ صدقہ میں آخرت کا ثواب مقصود ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16772} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16773}
-ہبہ قرآن، سنت اور اجماع سے جائز ہے، مستحب ہے، اور گناہ یا رشوت کے لیے حرام ہے، اور دکھاوے کے لیے مکروہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16773} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16774}
+## متعلقہ اصطلاحات اور ان کی قانونی حیثیت
+تحفہ کو عمومی تحفے سے ممتاز کیا جاتا ہے، اس لیے کہ زیادہ تر فقہاء کے مطابق قبولیت واجب ہے، اور اس محبت سے جس کے ذریعے آخرت کے لیے اجر تلاش کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16772} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16773}
+یہ قرآن، سنت اور اتفاق رائے کے تحت قانون سازی کی گئی ہے، سفارش کی جاتی ہے، اور اگر گناہ یا رشوت کے لیے ہو تو ممنوع ہے، اور اگر اسے دکھاوا کے لیے استعمال کیا جائے تو ناپسند کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16773} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16774}
 
-## واہب اور موہوب لہ
-واہب کے لیے تبرع کی اہلیت شرط ہے، نابالغ اور مجنون کا ہبہ درست نہیں۔ دین یا سفاہت کے سبب محجور شخص، مرض الموت میں ہبہ کا ثلث سے زائد حصہ، اور باپ کا بیٹے کا مال عوض پر دینا، ان میں مذاہب مختلف ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16774} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16775}
-فضولی کا ہبہ جمہور کے نزدیک باطل ہے، اور حنفیہ کے نزدیک اجازت پر موقوف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16776}
+## دینے والا اور اس کے لیے تحفہ دینے والا
+عطیہ دہندہ کو عطیہ دینے کا اہل ہونا چاہیے، اس لیے نابالغ یا پاگل کا تحفہ درست نہیں ہوتا۔ اسکول سرپرستی میں قرض یا حماقت کی وجہ سے مختلف ہوتے ہیں۔ بیمار کی طرف سے دیے گئے تحفوں میں بیماری ایک تہائی سے زیادہ ہوتی ہے، اور والد کے تحفے میں اس کے بیٹے کی دولت معاوضہ ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16774} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16775}
+اکثریتی رائے کے مطابق وہیبہ الفزولی باطل ہے اور حنفی مکتب کے مطابق اعجاز کے لیے معطل ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16776}
 
-## موہوب چیز
-موہوب چیز کا موجود، واہب کی ملکیت میں اور متقوم ہونا شرط ہے؛ جمہور معدوم اور مجہول کا ہبہ جائز نہیں مانتے، مالکیہ منتقل ہونے والی چیز کا ہبہ جائز کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16779} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16780}
-قرض کا غیر مقروض کو ہبہ اور مشاع چیز کے ہبہ میں مذاہب مختلف ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16780} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16781}
+## باصلاحیت
+یہ ضروری ہے کہ تحفہ دیا گیا شے موجود ہو، عطیہ دہندہ کی ملکیت ہو، اور قائم ہو، اس لیے غیر موجود یا نامعلوم کا تحفہ اکثریت کے مطابق درست نہیں ہوگا۔ مالکیوں نے ایسے تحائف کی اجازت دی جو منتقل نہیں کیے جا سکتے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16779} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16780}
+اسکول مذہب کو کسی اور کو دینے کے حوالے سے مختلف ہوتے ہیں جو اس میں شامل نہ ہو، اور عوام کو دینے کے حوالے سے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16780} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16781}
 
-## قبضہ اور صیغہ
-قبضہ ہبہ کی تکمیل کے لیے شرط ہے یا نہیں، اس میں اختلاف ہے: حنفیہ، شافعیہ اور بعض حنابلہ شرط کہتے ہیں، جبکہ مالکیہ کے نزدیک ہبہ عقد سے لازم ہو جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16782} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16783}
-قبول فعل سے بھی ہو سکتا ہے؛ مالکیہ اور حنابلہ قبول میں تاخیر جائز کہتے ہیں، جبکہ حنفیہ، شافعیہ اور حنابلہ معلق ہبہ کو درست نہیں مانتے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16786} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16789}
+## کیچ اور فارمولا
+مکاتب میں تحفہ مکمل کرنے کے لیے قبضہ کرنے کی شرط کے بارے میں اختلاف ہے؛ حنفی، شافعی اور کچھ حنبلی اس کا تقاضا کرتے ہیں، جبکہ مالکی تحفے کو معاہدے پر لازم سمجھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16782} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16783}
+قبولیت عملی طور پر درست ہے، لیکن مالکیوں اور حنبلیوں کے مطابق نرمی جائز ہے، اور حنفی، شافعی اور حنبلی مکاتب کے مطابق تحفہ معطل کرنا جائز نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16786} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16789}
 
-## عوض والا ہبہ
-عوض پر ہبہ کے جواز اور اس کی تکییف ⁦(بیع یا ابتداءً ہبہ اور انتہاءً بیع)⁩ میں فقہاء مختلف ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16795}
+## تحفہ ایک مچھر ہے
+قانون دان اس بات پر اختلاف رکھتے ہیں کہ معاوضے کی شرط کے ساتھ تحفے کی درستگی کیا ہے، اور اسے ابتدا میں فروخت یا تحفہ یا آخر میں فروخت کے طور پر درجہ بندی کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16795}
 
-## رجوع
-جمہور کے نزدیک باپ کے سوا کسی کو اولاد کو دیے ہوئے ہبہ سے رجوع جائز نہیں، حنفیہ اسے مکروہ کے ساتھ جائز کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16800} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16801}
-حنفیہ کے نزدیک موہوب کی ہلاکت، ملک سے نکل جانے، متصل اضافہ، عوض کی موجودگی، رحمِ محرم سے صلہ رحمی، زوجیت وغیرہ رجوع کو روکتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16802} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16803}
-حنفیہ کے نزدیک قاضی کے فیصلے یا باہمی رضامندی سے رجوع فسخ ہے، اور چیز واہب کی ملکیت میں لوٹ جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16807} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16807}
+## تحفے کی واپسی
+اسکول میں مالکیوں اور حنبلیوں کا حوالہ دینا جائز نہیں سوائے اس کے کہ والد کے بارے میں اس کے بچے کو دیا گیا ہو، اور حنفی حکام ناپسندیدگی کے باوجود اجازت دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16800} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16801}
+حنفی مکتب میں منسوخی کی پابندیاں ہیں، جن میں باصلاحیت شخص کی موت، ملکیت سے انحراف، مسلسل اضافہ، معاوضے کا وجود، ممنوعہ خاندانی تعلقات یا ازدواجی تعلقات شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16802} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16803}
+منسوخی حنفی مکتب کے مطابق منسوخ ہو جاتی ہے اگر یہ فیصلے سے ہو یا باہمی رضامندی سے اگر ظفر نہ ہو، اور شے عطیہ کنندہ کی جائیداد میں واپس آ جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16807} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16807}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "حبہ" کے طور پر درج کیا ہے، جسے "فقہ اور اس کے اصول، پھر فقہ لین دین، پھر حبہ اور عطیہ" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "تحفہ/عطیہ"، اردو میں "حبہ"، اور انڈونیشین میں "حبہ" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7118}

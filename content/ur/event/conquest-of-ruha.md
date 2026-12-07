@@ -2,9 +2,25 @@
 id: event/conquest-of-ruha
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/conquest-of-ruha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/event/conquest-of-ruha.md}
 ---
+## خلاصہ
+سن 0018 ہجری میں یہ جزیرہ کھول دیا گیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 356}
+ایاد ابن غنام نے سہیلہ اور عبداللہ کو ایڈیسہ چھوڑ دیا، اور انہوں نے ان کو خراج ادا کیا۔ اس نے زبردستی جزیرے سے لیا گیا تمام حصہ ذمہ کے طور پر ادا کیا، جس سے یہ فتح کرنے کے لیے سب سے آسان زمین بن گئی۔ {cite:kamil-ibn-al-athir vol. 2 p. 356}
+
+## سنت اور رہنما کے درمیان اختلاف
+ابن اسحاق نے کہا کہ جزیرہ نما کی فتح سال 0019 ہجری میں ہوئی، اور عمر نے سعد ابن ابی وقاص کو لکھا: جب خدا شام اور عراق پر فتح کرے تو جزیرہ نما پر فوج بھیجو اور خالد بن عرفات، ہاشم ابن عتبہ، یا ایاد ابن غنام کو حکم دو۔ {cite:kamil-ibn-al-athir vol. 2 p. 357}
+سعد نے اسے بھیجا اور اس کے ساتھ ایک فوج بھی بھیجی جس میں ابو موسیٰ الاشعری بھی شامل تھے۔ ایاد نے مارچ کیا اور اپنی فوج کو ایڈیسہ پر خیمہ لگایا، جہاں اس کے لوگوں نے اس سے صلح کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 357}
+کہا جاتا ہے کہ ایاد نے سال 0018 ہجری میں پانچ ہزار میں شعبان کے وسط کی طرف جزیرے کی طرف روانہ ہوا۔ {cite:kamil-ibn-al-athir vol. 2 p. 357}
+
+## محاصرہ اور مفاہمت
+ایاد نے حران کی طرف مارچ کیا اور اسے محاصرے کے لیے فوج تعینات کی۔ پھر وہ ایڈیسہ کی طرف بڑھا، جہاں اس کے لوگ اس سے لڑے، پھر مسلمانوں نے انہیں شکست دی اور اپنے شہر میں محاصرے میں لے لیا۔ لوگ امن چاہتے تھے، اور اس نے انہیں صلح کر لی۔ {cite:kamil-ibn-al-athir vol. 2 p. 358}
+ایاد مہم چلا رہا تھا اور ایڈیسہ واپس آ رہا تھا، سومیسات، سروگ، راس کیف اور وائٹ لینڈ کو فتح کر رہا تھا، اور اس کے لوگوں نے ایڈیسہ کے ساتھ امن معاہدے کے لیے اس سے صلح کر لی تھی۔ {cite:kamil-ibn-al-athir vol. 2 p. 358}
+ایاد نے سال 0020 ہجری میں وفات پائی۔ {cite:kamil-ibn-al-athir vol. 2 p. 358}
+
+## پچھلا متن
+
 ## خلاصہ
 البلذوری سلیمان ابن عطا سے روایت کرتے ہیں کہ [[person/iyyad-ibn-ghanm|ایاد بن غنام]] جب ایڈیسہ کھولی گئی، ابو عبیدہ نظر آ رہا تھا، وہ اس کے دروازے پر کھڑا تھا۔ انہوں نے اس سے صلح کی کہ وہ اپنا مندر اور اس کے آس پاس رکھیں گے، وہ صرف وہی چرچ قائم کریں گے جو ان کا ہے، اور وہ مسلمانوں کی دشمن کے خلاف مدد کریں گے۔ {cite:futuh-buldan-maarif-1407 p.236}
 

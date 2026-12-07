@@ -2,9 +2,29 @@
 id: event/conquest-of-rayy-qumis
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-rayy-qumis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/event/conquest-of-rayy-qumis.md}
 ---
+## خلاصہ
+نعیم ابن مقرن نے وج روض چھوڑ کر ری پہنچا۔ الزینبی ابو الفرخان رے سے روانہ ہوئے، جہاں انہوں نے امن کی تلاش میں ملاقات کی اور رے کے بادشاہ سیاوکش ابن مہران کی مخالفت کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 407}
+سیاوخش نے ڈنپوند، تبرستان، قمس اور جرجان کے لوگوں کو اپنی طرف متوجہ کیا، اور انہوں نے مسلمانوں کے خوف سے ان کی حمایت کی۔ انہوں نے مسلمانوں سے اس کے شہر کے قریب پہاڑ رے کے دامن میں ملاقات کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 407}
+
+## چال اور شہر میں داخل ہونا
+الزینابی نے نعیم سے کہا: لوگ بہت ہیں اور تم کم، اس لیے میرے ساتھ گھوڑے بھیجو تاکہ وہ ان کے شہر میں داخل ہوں جو انہیں نظر نہ آئے، اور تم انہیں پیغام بھیجو گے۔ {cite:kamil-ibn-al-athir vol. 2 p. 407}
+نعیم نے رات کو اپنے بھتیجے المنذر ابن عمرو کے خلاف گھڑ سوار فوج بھیجی۔ الزینابی نے انہیں مدینہ لے آیا، اور ان کا گھر نعیم میں سوتا رہا۔ وہ لڑتے رہے یہاں تک کہ تکبر کی آواز پیچھے سے سنی اور شکست کھا گئے۔ {cite:kamil-ibn-al-athir vol. 2 p. 407}
+
+## مفاہمت اور شہر کی تعمیر
+الزینبی نے رے کے معاملے پر اس سے صلح کر لی، اور نعیم نے اسے ان پر مقرر کیا۔ نعیم نے ان کے قدیم شہر کو تباہ کر دیا، اور الزینبی کو حکم دیا کہ وہ جدید شہر رے تعمیر کرے۔ {cite:kamil-ibn-al-athir vol. 2 p. 407}
+نعیم نے عمر کو فطحی کے ساتھ خط لکھا اور پانچویں کو قتل کیا، اور البشیر بچھڑے کی جاسوسی کرتا تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 407}
+کہا جاتا ہے کہ ری کی فتح قرزا بن کعب نے کی، اور یہ بھی کہا جاتا ہے کہ یہ سال 0021 ہجری میں ہوئی۔ {cite:kamil-ibn-al-athir vol. 2 p. 407}
+
+## قموس اور گورگان
+جب نعیم نے عمر کو خوشخبری کے ساتھ بھیجا تو عمر نے اسے خط لکھا کہ وہ اپنے بھائی سوید ابن مقرن کو قموس بھیجے۔ سوید پھر قمیس کی طرف بڑھا، لیکن کسی نے اس کا دفاع نہیں کیا۔ اس نے اسے محفوظ طریقے سے لے لیا اور وہاں خیمہ لگا لیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 408}
+انہوں نے طبریستان میں پناہ لینے والوں کو خطوط لکھے، اور امن اور خراج کی منظوری دے کر جواب دیا، اور اسی کے مطابق انہیں خط لکھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 408}
+پھر سوید جرجان گئے، جہاں زرنان سول نے انہیں خط لکھا اور جرجان کی جنگ کے لیے کافی خراج کے ساتھ صلح کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 408}
+
+## پچھلا متن
+
 ## جائزہ
 البلدری ابو مخنف کی روایت کی بنیاد پر بیان کرتے ہیں کہ [[person/umar-ibn-al-khattab|عمر]] لکھا گیا [[person/ammar-ibn-yasir|عمار بن یاسر]]، کوفہ پر اس کے گورنر نے، نہاوند کی جنگ کے دو ماہ بعد۔ اسے حکم دیا کہ وہ بھیجے [[person/urwa-ibn-zayd-al-khayl|اروہ بن زید، الخیال الطائی]] کے لیے [[place/rayy|رائے]] اور دستا پا آٹھ ہزار آدمیوں کے ساتھ۔ {cite:futuh-buldan-maarif-1407 p.443}
 

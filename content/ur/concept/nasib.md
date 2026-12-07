@@ -2,17 +2,21 @@
 id: concept/nasib
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/nasib.md}
 ---
 ## خلاصہ
-نصیب لغت میں کسی چیز کا حصہ ہے، اور تقسیم ہونے والا جزو بھی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15742} ہر نصیب فرض ہے، مگر ہر فرض نصیب نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15742}
+زبان میں، 'نصاب' ہر چیز کا حصہ اور حصہ ہے، جو تقسیم شدہ حصہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15742} ہر حصہ ایک ذمہ داری ہے، ہر ذمہ داری حصہ نہیں ہوتی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15742}
 
-## حصے کے احکام
-میراث میں شریعت نے وارثوں کے حصے مقرر کیے ہیں: آدھا، چوتھائی، آٹھواں، دو تہائی، تہائی اور چھٹا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15742} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15743}
-شرکت میں شریک اپنے حصے میں تصرف کر سکتا ہے، اور اس کا ہاتھ امانت کا ہاتھ ہے، لہٰذا تعدی یا کوتاہی کے بغیر ضامن نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15743}
-قسمت میں جمہور کے نزدیک قسمت کی اجرت حصوں کے مطابق تقسیم ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15743}
-شفعہ میں شفیع کے حصے کے حصول کے طریقوں میں اختلاف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15744} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15745}
-غلامِ مشترک میں شریک کے آزاد کرنے کا حکم مالداری اور تنگدستی کے اعتبار سے مختلف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15745}
+## حصص سے متعلق دفعات
+وراثت میں، شریعت نے وارثوں کے تخمینی حصص متعین کیے ہیں، جو آدھا، چوتھائی، آٹھواں، دو تہائی، ایک تہائی اور ایک چھٹا حصہ ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15742} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15743}
+کمپنی میں، پارٹنر مختلف آراء کے مطابق عمل کرتا ہے، اور پارٹنر کے پاس قابل اعتماد ہاتھ ہوتا ہے، اس لیے وہ صرف غفلت یا غفلت کی صورت میں ذمہ دار ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15743}
+تقسیم میں، تقسیم فیس عام طور پر قانون دانوں کے مطابق حصص میں تقسیم کی جاتی ہے، جبکہ جائیداد کی تقسیم میں حصہ اس کے مقام کے مطابق مختلف ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15743} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15744}
+پری ایمپشن کے مقدمات میں، انٹرسسر اس حصے کا مالک ہوتا ہے جس میں مختلف طریقوں سے مداخلت کی جاتی ہے، اور قانون دان خریدار کی تعمیر اور پودے لگانے کے فیصلے پر اختلاف رکھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15744} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15745}
+مشترکہ غلام سے حصہ کی آزادی کے حوالے سے، پورا غلام آزاد ہوتا ہے اگر آزاد شدہ شخص مالی طور پر محفوظ ہو، جیسا کہ مالکیوں اور شافعین کے مطابق ہے، جو کہ حنبلی مکتب کا ظاہری نقطہ نظر ہے، جبکہ حصہ صرف اس صورت میں آزاد ہوتا ہے جب وہ دیوالیہ ہو۔ ابو حنیفہ اس سے متفق نہیں تھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15745}
 
-## کہاں بحث ہوتی ہے
-میراث، شرکت، قسمت، شفعہ اور عتق اپنے اپنے عنوانات میں بیان ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15745}
+## مقامات تلاش کریں
+وراثت کے قواعد وراثت، شراکت داری میں، تقسیم میں تقسیم، پیشگی روک تھام، اور آزاد کاری اور آزادی کی تفصیل سے بیان کیے گئے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15743} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15745}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "نصیب" کے عنوان سے درج کیا ہے اور اسے "فقہ اور اس کے اصول، پھر وراثت، پھر مفروضات کے مصنفین" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انڈونیشین زبان میں "باغیان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6720}

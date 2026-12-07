@@ -2,8 +2,8 @@
 id: concept/adl-nikah
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/adl-nikah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/adl-nikah.md}
 ---
 ## خلاصہ
 لسانی اصطلاحات میں، 'عادل' کا مطلب حرام ہے، اور فقہاء نے اسے شادی میں منع کرنے کے لیے استعمال کیا، اور خل میں اس کا مطلب ہے بیوی کو نقصان پہنچانا تاکہ وہ اپنی کفارہ حاصل کرے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11650}.
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 'خول' کے احکامات 'خول' میں شمار کیے جاتے ہیں، اور 'شادی کی سرپرستی' میں سرپرستی {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "عدل" کے عنوان سے درج کیا ہے، جس میں اسے "فقہ اور اس کے اصول، پھر خاندانی فقہ، پھر شادی، پھر شادی کی شرائط" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "شادی کی روک تھام"، اردو میں "سرپرست جو عورت کو شادی سے ناجائز روکتا ہے"، اور انڈونیشین زبان میں "کینگانان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 64586}

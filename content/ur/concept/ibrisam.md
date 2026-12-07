@@ -2,8 +2,8 @@
 id: concept/ibrisam
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ibrisam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ibrisam.md}
 ---
 
 ## ماہیت اور انتخاب
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اعضاء کے مطابق فوائد
 غذائی اعضاء: کتاب میں کہا گیا ہے کہ یہ پھیپھڑوں کو کڑواہ، بھورا بنانے، پتلے کرنے، خشک کرنے اور بغیر جلنے کے مضبوط کرنے میں مدد دیتے ہیں، اور معتدل خشک کر کے؛ کوئی مخصوص قسم میں فرق نہیں کیا گیا {cite:canon-ibn-sina-print-v1 p.374}. آنکھیں: کوہل کی شکل میں بنایا گیا، آنسوؤں کو روکنے میں مدد دیتا ہے اور آنکھوں کے زخموں کو خشک کرتا ہے {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "ریشم" کے طور پر درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "خام ریشم"، اردو میں "ریشم کی سب سے اعلیٰ قسم"، اور انڈونیشین میں "ابریسام ⁦(جینس سوترا)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 5266}

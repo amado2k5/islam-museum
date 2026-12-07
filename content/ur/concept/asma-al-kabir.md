@@ -2,8 +2,8 @@
 id: concept/asma-al-kabir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-kabir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-kabir.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام "الکبیر" کو وہ عظیم ذات قرار دیا گیا ہے جس کے بغیر سب کچھ اس سے بڑا ہے، اور اس کے معنی کے بارے میں الخطابی، ابن تیمیہ، ابن القییم اور السعدی سے اقوال منتقل کیے گئے ہیں، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جنہوں نے سب سے خوبصورت ناموں کے بارے میں لکھا ہے، ان کا ذکر کرتے ہیں {cite:islamenc 104/1568}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-13-9|13:9]]، [[passage/quran-22-62|22:62]]، [[passage/quran-40-12|40:12]] {cite:islamenc 104/1568}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الکبیر" کے عنوان سے درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الکبیر ⁦(عظیم)⁩"، اردو میں "بادا"، ترکی میں "الکبیر"، اور انڈونیشی میں "الکبیر ⁦(مہابیسر)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176900}

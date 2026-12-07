@@ -2,17 +2,20 @@
 id: concept/ibrad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-02, source: content/ar/concept/ibrad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ibrad.md}
 ---
-## مختصر
-الإبراد زبان میں سردی میں داخل ہونے اور دن کے آخر میں داخل ہونے کو کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اور فقہاء کے نزدیک یہ ظہر کی نماز کو ٹھنڈے وقت تک مؤخر کرنے کا معاملہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اور 'ابراد' کا مطلب یہ بھی ہے کہ قربانی کو کھال اتارنے سے پہلے ٹھنڈا ہونے دیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
+## خلاصہ
+زبان میں 'ابراد' کا مطلب سردی میں داخل ہونا اور دن کے اختتام پر داخل ہونا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} فقہاء کے مطابق، یہ ذہر کی نماز کو سردی کے وقت تک مؤخر کرنے کے لیے ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} ایبراد یہ بھی کہتا ہے کہ قربانی کو ٹھنڈا ہونے دیا جائے اس سے پہلے کہ وہ کھال اتارے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
 
-## وقت ذرہ بندی اور اس کی مقدار
-ظہر کے وقت ٹھنڈک کا آغاز سورج کی شدت کم ہونے سے ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اور اس وقت سایہ پیدا ہونا شروع ہوتا ہے، یعنی چھاؤں، جس میں نماز پڑھنے والا چلتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اور اس کے مقدار میں فقہاء کے درمیان اختلاف ہے جو نماز کے اوقات میں بیان کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
+## ٹھنڈک کا وقت اور مقدار
+ٹھنڈک کا آغاز کمر سے ہوتا ہے جب حرارت ختم ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} یہ فائی کے وقوع سے شروع ہوتا ہے، جس کا مطلب ہے وہ سایہ جس میں عبادت گزار چلتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} فقہاء کے درمیان اس مقدار کے بارے میں اختلاف ہے جو نماز کے اوقات میں ذکر کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
 
 ## حکمت
-الإبراد اجازت ہے، اور یہ دوپہر کی نماز میں گرمی کے شدید موسم میں مروجہ جماعت کے لیے مسجد میں پڑھنے کے لیے مستحب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اس حکم کی بنیاد حدیث پر ہے جو شیخان اور دیگر نے ابو ہریرہ سے روایت کی ہے، جس میں شدید گرمی میں نماز میں الإبراد کرنے کا ذکر ہے، اور اس کی وجہ یہ بتائی گئی کہ شدید گرمی جہنم کی آگ کی ایک طرح کی شدت ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} بخاری نے بھی ابو سعید سے روایت کی ہے جس میں وہ دوپہر کا ذکر کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اگر کوئی مذکورہ بالا شرطیں پوری نہ ہوں تو الإبراد کی مستحبیت میں اختلاف اور تفصیل موجود ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
+ٹھنڈک ایک رعایت ہے، اور گرمیوں کی شدید گرمی میں نماز ظہر میں ان لوگوں کے لیے تجویز کیا جاتا ہے جو اتفاق رائے سے مسجد میں جماعت چاہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} یہ حکم دو شیخوں اور دیگر ابو ہریرہ کی روایت پر مبنی ہے، جس میں شدید گرمی میں ٹھنڈک اور نماز کا حکم دیا گیا ہے، اور اس کی توجیہہ یہ ہے کہ گرمی جہنم کی خوشبو سے آتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} بخاری نے ابو سعید سے بھی ایک روایت بیان کی ہے جس میں ذہر کا ذکر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اگر پچھلی پابندیوں میں سے کوئی ایک غائب ہو تو کولنگ کی سفارش کے بارے میں رائے اور تفصیل میں اختلاف ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
 
-## تحقیقی شہری
-پیٹھ، کانوں اور جمعہ میں یاد کرنا نماز کے وقت کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} اور ذبیحہ کو کھال اتارنے سے پہلے یاد کرنا ذبیحے میں کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
+## مقامات تلاش کریں
+دوپہر کے وقت، کانوں کے ساتھ ٹھنڈا ہونا اور جمعہ کی نماز کے اوقات میں ذکر کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} قربانی کو کھال اتارنے سے پہلے ریفریجریشن کا ذکر قربانیوں میں کیا گیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «إبراد»، وتصنفه تحت «الفقه وأصوله، ثم فقه العبادات، ثم الصلاة، ثم شروط الصلاة». وتترجم عنوانه إلى الإنجليزية «Delaying until coolness»، وإلى الأردية «سخت گرمی کے سبب ظہر کی نماز کو اوّل وقت سے مؤخر کر کے پڑھنا۔ »، وإلى الفرنسية «Rafraîchissement»، وإلى الإسبانية «Al Ibrad (enfriamiento)»، وإلى الإندونيسية «Menunggu teduh». {cite:terminologyenc 5264}

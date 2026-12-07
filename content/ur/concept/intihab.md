@@ -2,8 +2,8 @@
 id: concept/intihab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/intihab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/intihab.md}
 ---
 ## تعریف
 لسانی طور پر، 'نیتاب' کا مطلب ہے کسی چیز کو چھاپہ مار یا لوٹ مار کے ذریعے لینا، اور فقہاء کے مطابق اسے زبردستی حاصل کرنا، یعنی غالب طاقت سے حاصل کرنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3456}
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - یہ ایک قسم ہے جس سے مالک کی اجازت پہلے ہوتی ہے، جیسے دلہن کے سر پر بکھرے ہوئے ذرات کو لوٹنا۔ اختلاف ہے: کچھ نے حرام کی وجہ سے منع کیا، جیسے الشوکانی، کچھ نے ناپسندیدگی سے، اور کچھ نے اجازت دی، جیسے الحسن البصری، الشعبی، اور حنفیوں نے کہا کہ یہ بہتر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3457}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
 - مالک نے اجازت دی تاکہ لوگ اس میں برابر ہوں، جیسے دعوت میں کھانا، اس لیے یہ ممنوع ہے، کیونکہ جو شخص اپنے حق سے زیادہ لے لے وہ ناجائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
 - اس کا اثر: لوٹ مار کرنے والا اس چیز کا مالک ہوتا ہے جو اس نے لوٹا ہے اور جو مالک نے اسے لینے کی اجازت دی ہے، کیونکہ یہ جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3458}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندراج کو 'لوٹنا' کے طور پر درج کیا گیا ہے، جس میں اسے 'فقہ اور اس کے اصول'، پھر 'حدود'، پھر 'حدود' ⁦(چوری کی سزا)⁩ کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں 'لوٹنا'، اردو میں 'زبردستی اغوا اور لوٹ مار'، فرانسیسی میں 'لوٹ مار' اور ہسپانوی میں 'ایکسپولیر' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6685}

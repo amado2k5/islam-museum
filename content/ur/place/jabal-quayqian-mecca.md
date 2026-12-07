@@ -2,12 +2,15 @@
 id: place/jabal-quayqian-mecca
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/place/jabal-quayqian-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/jabal-quayqian-mecca.md}
 ---
 
 ## خلاصہ
-کارڈ قیقان کی شناخت مکہ میں ایک پہاڑ کے طور پر کرتا ہے جو شمال مغرب کی طرف سے عظیم الشان مسجد کو دیکھتا ہے {cite:islamenc 103/5375}۔
+کارڈ میں قیقان کو مکہ میں ایک پہاڑ کے طور پر شناخت کیا گیا ہے جو شمال مغرب سے مسجد الحرام پر نظر رکھتا ہے۔ {cite:islamenc 103/5375}.
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ قیقان کی شناخت مکہ میں ایک پہاڑ کے طور پر کرتا ہے جو شمال مغرب سے عظیم الشان مسجد کو دیکھتا ہے، بڑا اور لمبا، 430 میٹر کی اونچائی تک پہنچتا ہے۔ اس نے اپنی ہدایات کے مطابق اس کے کچھ نام ذکر کیے ہیں: العبادی، جبل السلیمانیہ، جبل السودان، اور جبل ہندی۔ اس میں کہا گیا ہے کہ اس کا ذکر سنت میں جبرائیل اور پہاڑوں کے فرشتے کے قصہ قرن الثعلب میں آیا ہے {cite:islamenc 103/5375}۔
+یہ کارڈ قائقان کو مکہ میں ایک پہاڑ کے طور پر شناخت کرتا ہے جو شمال مغرب سے مسجد الحرام پر نظر رکھتا ہے۔ یہ بڑا، بلند ہے اور 430 میٹر کی بلندی تک پہنچتا ہے۔ اس کے نام اس کی سمتوں کے مطابق ذکر کیے گئے ہیں: العبادی، جبل سلیمانیہ، جبل سوڈان، اور جبل ہندی۔ یہ بھی لکھا ہے کہ یہ سنت میں جبرائیل، بادشاہ پہاڑوں کی داستان میں ذکر ہے {cite:islamenc 103/5375}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'قایقیان' کے طور پر درج کیا ہے اور اسے 'مقامات' کے تحت درجہ بندی کی ہے۔ اس کا عنوان انگریزی میں 'قائیقیان' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 76028}

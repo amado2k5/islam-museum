@@ -2,8 +2,8 @@
 id: concept/asma-al-wahhab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-wahhab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-wahhab.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام 'الوہاب' کو ایک وسیع تحفہ اور تحفے کے طور پر بیان کرتا ہے جسے تمام مخلوقات نے فراخدلی سے شامل کیا ہے۔ یہ اس کے معنی کے بارے میں الخطابی، الحلیمی، اور السعدی سے اقوال منتقل کرتا ہے، اور کہتا ہے کہ علماء کا ایک گروہ ان کے دشمن ہے سب سے خوبصورت ناموں میں، جن میں ابن حزم، ابن حجر، ابن العربی، القرطوبی، الحلمی، البیحقی، ابن الوزیر، ابن القائم، السعادی، العثیمین، الحمود، اور الشربسی شامل ہیں {cite:islamenc 104/1557}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-3-8|3:8]]، [[passage/quran-38-9|38:9]]، [[passage/quran-38-35|38:35]] {cite:islamenc 104/1557}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "الوہاب" کے طور پر درج کیا ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کیا ہے۔ اس کا عنوان انگریزی میں "الوہاب ⁦(بخشنے والا)⁩"، اردو میں "بہت فیاض"، ترکی میں "الوہاب" اور انڈونیشین میں "الوہاب ⁦(مہا پمبری)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176924}

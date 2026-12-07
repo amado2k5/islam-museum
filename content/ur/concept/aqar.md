@@ -2,8 +2,8 @@
 id: concept/aqar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/aqar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/aqar.md}
 ---
 ## خلاصہ
 لسانیات میں، 'آکار' وہ سب کچھ ہے جس کا اصل اور فیصلہ مقررہ ہو، جیسے زمین، گھر، جائیداد، یا کھجور کے درخت۔ اصطلاحات میں، یہ مستقل ہے اور اسے ایک جگہ سے دوسری جگہ منتقل نہیں کیا جا سکتا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11693}.
@@ -25,3 +25,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 پری ایمپشن کو 'پری ایمپشن' سمجھا جاتا ہے، اینڈومنٹ کو 'اونڈومنٹ' کہا جاتا ہے، اور اوورپشن کو 'یوسرپشن' سمجھا جاتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11703}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "جائیداد" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں ترجمہ کیا گیا ہے "غیر منقولہ جائیداد۔" {cite:terminologyenc 6992}

@@ -2,8 +2,8 @@
 id: person/sahib-ibn-abbad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/sahib-ibn-abbad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/sahib-ibn-abbad.md}
 ---
 ## جائزہ
 صحابہ اسماعیل ابن عباد الطلاقانی، بوئیدوں کے وزیر اور ایک معروف لائبریری کے مالک {cite:kashf-zunun-furqan p.527-528}.
@@ -16,3 +16,34 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## محققین کے لیے نوٹس
 - اعداد و شمار رپورٹ سے حوالہ دیے گئے ہیں۔ اندراج کے لیے اضافی ماخذ درکار ہے۔
+
+## 'نمایاں شخصیات کی موت' سے
+## تعریف
+ساتھی کی اصل قزوین تالقان سے ہے، خراسان تعلقان سے نہیں۔ {cite:wafayat-ihsan-abbas vol. 1 p. 233}
+
+## وفات
+رے شہر نے ساتھی کی موت کے بعد اپنے دروازے بند کر دیے، اور لوگ اس کے جنازے کے انتظار میں تھے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 232} فخر الدولہ نے اپنے ساتھی کے جنازے میں شرکت کی اور کپڑے بدلے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 232} فخر الدولہ ساتھی کے جنازے کے سامنے آئے اور کئی دن بیٹھے تعزیت پیش کی۔ {cite:wafayat-ihsan-abbas vol. 1 p. 232} ابو سعید الرستمی نے اس ساتھی کی تعریف ایک نظم کے ذریعے کی۔ {cite:wafayat-ihsan-abbas vol. 1 p. 232}
+
+## ان کی سوانح حیات
+بدی الزمان الحماذانی کو صحابہ کی محفل میں بلایا گیا اور انہیں بیٹھنے کو کہا۔ {cite:wafayat-ihsan-abbas vol. 1 p. 413}
+
+## تصانیف
+العمیدی نے قزوین کے جج خطوط ساتھی کو تحفے میں دیے، جن پر اس نے جواب میں دستخط کیے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 413} مصنف نے اپنی انحراف کے جواب میں ابو الحسین ابن فارس کی تصنیف کردہ کتاب 'الحجر' بھیجی۔ {cite:wafayat-ihsan-abbas vol. 1 p. 415}
+
+## ماخذ میں کیا کہا گیا
+ساتھی نے دیکھا کہ اس کے ایک دوست کا رویہ بدل رہا ہے اور اس سے وجہ پوچھی، اور اس نے بخار کے ساتھ جواب دیا۔ {cite:wafayat-ihsan-abbas vol. 1 p. 413} اس نے ترسس کے ایک آدمی سے اجازت طلب کی، اور ویولز اس کی داڑھی اور اس کے گندم میں کیڑے گر گئے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 413} کچھ علویوں نے صحابہ کو خط لکھا اور انہیں بچے کی فراہمی کے بارے میں آگاہ کیا، اس لیے انہوں نے ان کا نام علی رکھا اور ان کی کونیہ ابو الحسن رکھا۔ {cite:wafayat-ihsan-abbas vol. 1 p. 414} ہڑتال کرنے والوں نے اندھیرے میں ساتھی کے لیے ایک پیچ اٹھایا اور اس کے نیچے ٹھنڈی لوہے میں گر گئے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 414} ساتھی نے کہا کہ ظاہر ہے کہ اس نے اسے جلا دیا کیونکہ اس کے پاس تھا، اور وہ خوبانی لائے اور غور سے دیکھا۔ {cite:wafayat-ihsan-abbas vol. 1 p. 414}
+
+## ان کی سوانح حیات
+صاحب ابن عباد ابو احمد العسکری سے ملنا چاہتے تھے لیکن ان تک پہنچنے کا راستہ نہ ملا۔ {cite:wafayat-ihsan-abbas vol. 2 p. 83}
+
+## تصانیف
+صاحب ابن عباد نے ابو احمد العسکری کو لکھا: اور جب تم نے ملاقات سے انکار کیا، {cite:wafayat-ihsan-abbas vol. 2 p. 83}
+
+## ان کی خبریں
+صاحب بن عباد نے اپنے خادم معید الدولة ابن بیاہ سے کہا: مکرم کی فوج کی حالت خراب ہو چکی ہے۔ {cite:wafayat-ihsan-abbas vol. 2 p. 83}
+
+## 'نمایاں شخصیات کی موت' سے کہانیاں
+
+ابن خلیکان نے ذکر کیا کہ صحابہ نے کہا کہ اس کی کوئی چیز باقی نہیں رہی سوائے عراق کی حکمرانی اور بغداد کی قیادت کے لیے، اور وہ ابو اسحاق السابی کو اپنے بارے میں لکھنے کے لیے سونپنا چاہتا تھا۔ {cite:wafayat-ihsan-abbas vol. 1 p. 445}
+
+وہ ایک کتاب کے جواب سے اقتباس کرتے ہیں جسے انہوں نے منسلک کیا: "اس کی فتح فتح کتاب فتح سے بہتر ہے،" "اس کے وسائل معاہدے کے درمیانی افراد سے زیادہ قیمتی ہیں،" اور "اس کا اختتام بادشاہ کے مہر سے زیادہ معزز ہے۔" {cite:wafayat-ihsan-abbas vol. 1 p. 464}

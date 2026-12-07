@@ -2,8 +2,8 @@
 id: concept/al-firqa-al-najiya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/al-firqa-al-najiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/al-firqa-al-najiya.md}
 ---
 
 
@@ -12,3 +12,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 اسلامی مواد انسائیکلوپیڈیا نجات یافتہ گروہ کو ایسے لوگوں کے طور پر بیان کرتی ہے جو قرآن اور سنت پر قائم رہتے ہیں اور صحابہ اور ان کے پیروکاروں کو اچھی طرح سمجھتے ہیں، دنیا کی گمراہ کاری اور آزمائشوں سے اور قیامت کے دن اللہ کی سزا سے محفوظ رہتے ہیں۔ اس میں وضاحت میں ذکر ہے کہ اس میں وہ سب شامل ہیں جو صحابہ کے صحیح عقیدے کے حامل تھے اور جو قیامت تک نیکی کے ساتھ پیروی کرتے رہے، بشمول خدا، اس کے رسولوں، فرشتوں، اس کی کتابوں، آخری دن، تقدیر، اس کی نیکی اور برائی، اور دیگر عقائد پر ایمان اور فرائض، جبکہ جدت، گمراہ کن اور ان کے مالکان کو ترک کرتے ہوئے۔ یہ انسائیکلوپیڈیا کی اس جملے کے معنی کی تعریف ہے جو اہل السنۃ و جماعت کی آواز میں بیان کی گئی ہے، اور یہ میوزیم کی طرف سے کسی فرقے یا شخص پر فیصلہ نہیں ہے۔ یہ اسلامی مواد کی انسائیکلوپیڈیا کی عقائدی اور دعوت کی آواز کی پیشکش ہے، نہ کہ میوزیم کے بیان میں، اور میوزیم نے ابھی تک اس موضوع کی کسی علمی ماخذ سے آزادانہ پیشکش شامل نہیں کی۔ {cite:islamenc 109/10444}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "نجات یافتہ فرقہ" کے عنوان کے تحت درج کرتا ہے، جسے "فرقے اور مذاہب" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "نجات یافتہ فرقہ"، اردو میں "نجات یافتہ فرقہ"، فرانسیسی میں "La secte sauvée"، ہسپانوی میں "الفرقہ الفرقہ/گروپ سالوادا/o]، ترکی میں "فرکا نجیہ (Kurtuluşa Eren Fırka)"، اور انڈونیشین میں "الفرقہ النجیہ" ترجمہ کیا گیا ہے۔ {cite:terminologyenc 16550}

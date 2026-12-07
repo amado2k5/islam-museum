@@ -2,8 +2,8 @@
 id: person/sulayman-ibn-hisham
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sulayman-ibn-hisham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/sulayman-ibn-hisham.md}
 ---
 ## جائزہ
 سلیمان ابن هشام بن عبدالملک، اموی، جن کا ذکر المسعودی نے مروج الذهب میں کیا ہے {cite:muruj-al-dhahab p.212-213}.
@@ -13,3 +13,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## الجزیرہ
 المسعودی بیان کرتے ہیں کہ انہوں نے مروان کے خوف سے جزیرے پر موجود خوارجیوں سے رابطہ کیا {cite:muruj-al-dhahab p.229}.
+
+## "العلم" سے
+
+سلیمان ابن ہشام دمشق میں پرورش پائی، اور اپنے والد کے دور میں انہوں نے بازنطینیوں کی سرزمین فتح کی اور اس کے ایک شہر کو فتح کیا۔ {cite:al-aalam vol. 3 p. 137} انہوں نے سال 113 ہجری میں لوگوں کے ساتھ حج کیا۔ {cite:al-aalam vol. 3 p. 137}
+
+جب اس کے والد کا انتقال ہوا تو الولید ابن یزید نے اسے قید کر دیا۔ جب الولید مارا گیا تو اسے قید سے رہا کر دیا گیا، اور یزید ابن ولید نے اسے اپنی کچھ جنگوں کے لیے مقرر کیا۔ {cite:al-aalam vol. 3 p. 137} پھر اس نے فوج جمع کی اور خلافت کی امید رکھی، لیکن مروان نے اسے شکست دی۔ وہ الظہاق بن قیس الخوارجی کے ساتھ شامل ہو گیا، جو نصیبین میں تھا، اور اس کے خاندان کے بہت سے افراد اور آزاد شدہ افراد بھی شامل ہو گئے۔ {cite:al-aalam vol. 3 p. 137}

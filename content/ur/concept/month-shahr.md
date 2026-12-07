@@ -2,8 +2,8 @@
 id: concept/month-shahr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/month-shahr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/month-shahr.md}
 ---
 ## تعریف
 زبان میں مہینہ معروف شکل سے آیا ہے، جس کا مطلب ہے وضاحت، اور چاند کا نام اس کی وضاحت کی وجہ سے رکھا گیا، پھر دنوں کا نام اسی کے نام پر رکھا گیا۔ مہینے کا آغاز پہلے دن سے سولہویں تک ہے، اور اس کا اختتام اس کے بعد آتا ہے، اور مہینے کا آغاز اس کی پہلی رات ہے جس میں دن ہوتا ہے۔ مہینے کا آغاز تین دن ہے، اور ہلال پہلا دن ہے؛ اگر چھپا ہوا ہے تو دوسرا ہے۔ اور مہینہ اس کے آخری دن کی جلد ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10232}
@@ -20,3 +20,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## کرایہ داری میں مہینے سے کیا مراد ہے
 اس بات پر کوئی اختلاف نہیں کہ اگر کرایہ کا معاہدہ پہلے مہینے پر لاگو ہوتا ہے تو وہ مہینہ اور اس کے بعد آنے والا مہینہ چاندوں کے حساب سے شمار ہوتا ہے۔ اگر یہ پہلے مہینے پر لاگو نہ ہو تو ٹوٹا ہوا مہینہ پچھلے مہینے کے عدد سے گنا جاتا ہے، اور دوسرا ہلال سے۔ یہ شافعیوں، دو صحابہ اور حنبلی کا نظریہ ہے جو اپنے اسکول میں ہیں۔ ابو حنیفہ، شافعی ایک روایت میں، اور احمد نے دوسری روایت میں کہا کہ وہ سب کچھ تعداد سے مکمل کرتا ہے، اس لیے پہلا دوسرے مہینے کے دنوں میں مکمل ہوتا ہے، پھر تیسرے کے دنوں تک، اور اسی طرح آگے۔ ظاہر ہے کہ اختلاف ہر اس چیز پر لاگو ہوتا ہے جو مہینوں موت، روزے کے مہینوں میں کفارہ، انتخاب کی مدت، قیمت کی مؤخر کرنے اور امن کے عمل میں شامل ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10235} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10236}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "مہینہ" کے عنوان سے درج کرتی ہے اور اسے "دیگر" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان اردو میں "مہینہ" اور انڈونیشین میں "بولان" ترجمہ کیا گیا ہے۔ {cite:terminologyenc 962}

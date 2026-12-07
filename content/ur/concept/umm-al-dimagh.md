@@ -2,8 +2,8 @@
 id: concept/umm-al-dimagh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/umm-al-dimagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/umm-al-dimagh.md}
 ---
 ## تعریف
 دماغ کی ماں لسانی طور پر وہ پتلی جلد ہے جس میں دماغ شامل ہوتا ہے۔ قانون دانوں کے مطابق، یہ دماغ کے اوپر ہڈی کے نیچے والی جلد ہے، جسے مدر آف ہیڈ اور برین میپ کہا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3401}
@@ -12,3 +12,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - وہ جھگڑا جو دماغ تک پہنچتا ہے بغیر اسے توڑے اسے 'ماماما' یا 'ماماما' کہا جاتا ہے، اور اس میں خون کی رقم کا ایک تہائی حصہ ہوتا ہے، اور فقہاء کے مطابق کوئی سزا نہیں ہوتی، جیسا کہ العباس کی حدیث میں ہے: 'ماأمہ، لاش یا قافلے میں کوئی سیسہ نہیں ہے' ⁦(منتقل شدہ قافلہ)⁩۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3401}
 - اگر دلیل یا دماغ ٹوٹ جائے تو اسے 'دمیغا' ⁦(شامل)⁩ کہا جاتا ہے، اور اس میں آراء شامل ہیں: کہ یہ امت میں ضروری کام کو فرض کرتا ہے، حکمرانی کو بڑھاتا ہے، اور جو روح میں ضروری ہے وہ اس میں واجب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
 - جب کوئی چیز دماغ تک پہنچتی ہے تو روزہ توڑنا: کچھ لوگ روزہ کو غیر معتبر سمجھتے ہیں، جبکہ کچھ اسے صرف اس وقت دیکھتے ہیں جب وہ دماغ تک پہنچے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندراج کو "دماغ کی ماں" کے طور پر درج کیا گیا ہے، اور اسے "فقہ اور اس کے اصول، پھر جرائم، پھر خون کا پیسہ، اور روح کے نیچے خون کا پیسہ" کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں "دورا ماتر"، اردو میں "دماغ کے کنارے پر پائی جانے والی پتلی جھلی"، فرانسیسی میں "لا دور-میر"، ہسپانوی میں "میننگس"، اور انڈونیشین میں "سیلاپوت اوتک" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 4073}

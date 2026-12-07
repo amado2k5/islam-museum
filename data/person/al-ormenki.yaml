@@ -1,0 +1,10 @@
+id: person/al-ormenki
+class: person
+label: { ar: "الأرمنكي" }
+summary:
+  ar: "كان فقيهاً ولم يُعرف نسبه. ألف رسالة في تحريم الذكر جهراً والرقص والسماع، وأتم تأليفها سنة 950 هـ."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-77" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/rasalh-fi-tahrim-al-dhakr-jahra-walarqas-142d919e0137, note: "شاهد المصدر: له ⁦(رسالة في تحريم الذكر جهرا والرقص والسماع - خ)⁩ — vol. 7 p. 94", sources: [source/al-aalam] }

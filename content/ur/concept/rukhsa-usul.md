@@ -2,8 +2,8 @@
 id: concept/rukhsa-usul
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/rukhsa-usul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/rukhsa-usul.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 اس میں عزم، جائزت، اور مشکلات کو ان کے مناسب سیاق و سباق میں اٹھانے کا ذکر کیا گیا ہے، اور جبر اور سفر کے احکامات کو ان کے مناسب سیاق و سباق میں بیان کیا گیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8676} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8677}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "لائسنس" کے عنوان کے تحت درج کرتا ہے، جسے "فقہ اور اس کے اصول، پھر فقہ کے اصول، پھر قانونی احکام" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "ڈسپنسیشن"، اردو میں "لائسنس یافتہ"، اور انڈونیشین میں "رخسہ؛ ڈسپنساسی" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 8273}

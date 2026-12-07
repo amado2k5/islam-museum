@@ -2,12 +2,15 @@
 id: place/al-jamarat-mina
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/place/al-jamarat-mina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/al-jamarat-mina.md}
 ---
 
 ## خلاصہ
-کارڈ میں جمرات کو منیٰ میں کنکریاں پھینکنے کے تین مقامات کے طور پر بیان کیا گیا ہے {cite:islamenc 103/5322}۔
+جمارات کارڈ کو مینا میں کنکر پھینکنے کے لیے تین جگہوں کے طور پر تعریف کیا گیا ہے۔ {cite:islamenc 103/5322}.
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ میں جمرات کو منیٰ میں کنکریاں مارنے کے لیے تین جگہوں کے طور پر بیان کیا گیا ہے: عظیم جمرات یا جمرات العقبہ، جو مکہ کی سمت سے پہلی، پھر درمیانی، پھر چھوٹی۔ اس میں ذکر ہے کہ عید الاضحی کی صبح کو جمرات العقبہ کو پھینکا جاتا ہے اور یہ تینوں ایام تشریق کو دوپہر کے بعد پھینکے جاتے ہیں۔ اس میں ابراہیم کا واقعہ ہے جب انہوں نے شیطان کو سات کنکریاں ماری تھیں۔ اس کا کہنا ہے کہ اس نے بھگدڑ کے واقعات کے بعد توسیع کا مشاہدہ کیا اور ان میں تازہ ترین چار منزلہ پل ہے {cite:islamenc 103/5322}۔
+جمرات کارڈ میں جمرات کو منا میں پتھر مارنے کے تین مقامات کے طور پر بیان کیا گیا ہے: عظیم جمراہ یا جمرہ العقبة، جو درج ذیل جگہوں میں سے پہلا ہے، اس کے بعد مکہ، پھر درمیانی اور پھر چھوٹا۔ ذکر ہے کہ عقابہ کی جمرہ عید الاضحیٰ کی دوپہر کے وقت پھینکی جاتی ہے، اور یہ تینوں تشریق کے دنوں میں دوپہر کے بعد پھینکی جاتی ہیں۔ ابراہیم کی کہانی اس سے منسوب ہوتی ہے جب شیطان نے سات کنکر پھینکے، اور کہا جاتا ہے کہ بھگدلے کے واقعات کے بعد اس میں توسیع ہوئی، جن میں آخری چار منزلہ پل تھا۔ {cite:islamenc 103/5322}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "جمارات" کے عنوان سے درج کیا ہے اور اسے "مقامات" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "الجمارات"، اردو میں "جمارات"، فرانسیسی میں "Les Stèles (Al Jamarât)"، اور ترکی میں "Cemerât" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 75900}

@@ -2,8 +2,8 @@
 id: concept/buddhism-islamenc
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/buddhism-islamenc.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/buddhism-islamenc.md}
 ---
 
 
@@ -12,3 +12,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 انسائیکلوپیڈیا آف اسلامک کانٹینٹ بدھ مت کو ایک مذہب کے طور پر بیان کرتی ہے جو سدھارتھ گوتم، جنہیں بدھ کہا جاتا ہے، نے قائم کیا اور ذکر کیا ہے کہ ان کی زندگی 560 سے 480 قبل مسیح کے درمیان تھی، جن میں سے ایک عنوان سکیا مونی ہے۔ اس میں کہا گیا ہے کہ یہ پانچویں صدی قبل مسیح میں بھارت میں برہمن ازم کے بعد ظاہر ہوا، اور ابتدا میں ہندو مت کی مخالفت کرتا تھا، انسانیت پر توجہ دیتا تھا، اور ریاضت، عیش و عشرت، محبت، برداشت اور بھلائی کی نفی کا مطالبہ کرتا تھا۔ یہ ذکر کرتا ہے کہ قدیم بدھ مت نئے سے مختلف ہے، اس نے جنوبی ایشیا میں اپنی ابتدائی شکلیں محفوظ رکھی، خاص طور پر سیلون اور برما میں، اور شمال میں چین اور جاپان میں دو فرقوں میں تقسیم ہو گیا جنہیں مہایان اور ہنائنا کہا جاتا ہے۔ کارڈ اپنے پیروکاروں کے عقائد اور مذہبی فیصلوں کی عقائدی وضاحتیں بھی فراہم کرتا ہے جنہیں میوزیم نہ دہراتا ہے اور نہ ہی اپناتا ہے۔ یہ اسلامی مواد کی انسائیکلوپیڈیا کی نظریاتی اور دعوت کی آواز کی پیشکش ہے، نہ کہ میوزیم کے بیان۔ میوزیم نے ابھی تک موضوع کی کسی علمی ماخذ سے آزادانہ پیشکش یا مصنفین کی آواز میں اس کی وضاحت شامل نہیں کی۔ {cite:islamenc 109/10448}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "بدھ مت" کے عنوان سے درج کرتی ہے اور اسے "فرقے اور مذاہب" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "بدھ مت"، اردو میں "بدھ مت"، فرانسیسی میں "بودہسم"، ہسپانوی میں "بودیسمو"، ترکی میں "بودزم"، اور انڈونیشی میں "اگاما بودھا" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 46060}

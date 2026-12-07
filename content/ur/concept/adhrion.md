@@ -2,9 +2,23 @@
 id: concept/adhrion
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/adhrion.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/adhrion.md}
 ---
+## خلاصہ
+العزریون کینن کی دوسری کتاب کا ایک ذخیرہ ہے، جو دوسرے جملے کے خط الف میں پایا جاتا ہے، جو وہ جملہ ہے جس میں ابن سینا نے مخصوص علاج بیان کیے تھے {cite:canon-ibn-sina-print-v1 p. 355}. انہوں نے اس کی قسم کا ذکر کرتے ہوئے کہا: "تیسری جماعت میں مزاج گرم اور خشک ہوتا ہے۔" {cite:canon-ibn-sina-print-v1 p. 355}. محقق کے حاشیے میں اسے ہاناوا کہا گیا ہے، جو ایک قسم کا پودا ہے {cite:canon-ibn-sina-print-v1 p. 355}.
+
+## سجاوٹ اور سر کا فائدہ
+الزنہ میں ذکر ہے کہ اگر سرکہ کے ساتھ پیس دیا جائے تو لومڑی کی بیماری کے خلاف فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p. 355}. مضمون میں سجاوٹ کے کسی اور پہلو کا ذکر نہیں کیا گیا {cite:canon-ibn-sina-print-v1 p. 355}.
+
+## جوائنٹ اور ٹاکسن مشینیں
+انہوں نے جوائنٹ آلات کے بارے میں کہا: "سائٹیکا پر سرکہ کے ساتھ ایش۔" {cite:canon-ibn-sina-print-v1 p. 355}. انہوں نے زہروں کے بارے میں کہا کہ یہ تمام زہروں کے خلاف فائدہ مند ہے، خاص طور پر ڈنک مارنے کے خلاف۔ {cite:canon-ibn-sina-print-v1 p. 355}. یوں، اس مادے کے تین حصے یکجا کیے گئے: بال، سائیاٹیکا، اور زہریلے مادے {cite:canon-ibn-sina-print-v1 p. 355}.
+
+## کتاب نے دیوسکورائڈیز سے کیا اقتباس کیا
+کتاب میں 'آرگنز آف دی شیک' میں دیوسکورائیڈیز کا حوالہ دیا گیا ہے کہ اگر پہاڑ کو عورت چھوئے اور وہ اسے اٹھائے تو وہ اسی لمحے سے گر جاتا ہے {cite:canon-ibn-sina-print-v1 p. 355}. اور جو کہتا ہے دیوسکورائیڈز، اور کتاب اس کی طرف سے منتقل شدہ ہے، اس کا کوئی قائم شدہ حکم نہیں ہے {cite:canon-ibn-sina-print-v1 p. 355}.
+
+یہ مادہ اس طرح ترتیب دیا جاتا ہے: پرنٹنگ، پھر آرائش، پھر جوڑوں کی مشینیں، پھر کانپنے والے اعضاء، پھر زہریلے مادے {cite:canon-ibn-sina-print-v1 p. 355}. تو میں نے شروع کیا، اور پھر فوائد ممبران اور دروازوں میں تقسیم کیے گئے {cite:canon-ibn-sina-print-v1 p. 355}.
+## پچھلا متن
 ## پرنٹنگ اور اثرات
 خط میں اس کی فطرت کو تیسری درجے کی تیز اور خشک حالت میں بیان کیا گیا ہے۔ {cite:canon-ibn-sina-print-v1 p.355}. ناشر کی طرف سے ایک نوٹ میں مہندی میں ایڈریون کی نشاندہی کی گئی ہے، جو کہ پودوں کی ایک قسم ہے {cite:canon-ibn-sina-print-v1 p.355}.
 

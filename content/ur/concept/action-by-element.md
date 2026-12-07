@@ -2,9 +2,21 @@
 id: concept/action-by-element
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/action-by-element.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/action-by-element.md}
 ---
+## خلاصہ
+ابن سینا انسانی جسم میں کھانے اور پینے کے اعمال کو تین زمروں میں تقسیم کرتے ہیں: ایک عمل صرف اپنی فطرت کے لحاظ سے، ایک عمل اپنے عنصر کے لحاظ سے، اور ایک عمل اس کے جوہر کے لحاظ سے {cite:canon-ibn-sina-print-v1 p. 131}. عنصر کا عامل دوسرا قسم ہے، جو جسم میں کسی قوت کے لیے اس کی جوہر کو ناممکن بنا دیتا ہے {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## حد
+عنصر کا کردار وہ ہے جو اگر اس کا عنصر اس کی ذات سے ناممکن ہو جائے تو جسم میں زبردستی ڈالنا ناممکن ہو جائے، اس لیے وہ پہلے زوال پذیر ہونے کے بجائے اٹھتا ہے۔ {cite:canon-ibn-sina-print-v1 p. 132}. پھر اس نے خون کو بڑھا کر جبلتی حرارت کو جگایا۔ {cite:canon-ibn-sina-print-v1 p. 132}. اور شاید اس نے باقی ماندہ طریقہ بھی تیسری بار کیا۔ {cite:canon-ibn-sina-print-v1 p. 132}. یوں، عمل کے تین پہلو یکجا کیے جاتے ہیں: جب وہ تحلیل ہو جائے تو نائب صلاحیت، جبلتی حرارت کی صفائی، اور دیرپا عمل {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## باقی ماندہ مماثلت
+دوا کا عنصر انسانی عضو کے کسی حصے کی شکل اختیار کر سکتا ہے، لیکن اس کا عنصر، جب تصویر قبول ہو جائے، شروع سے وہاں قائم رہ سکتا ہے جب تک کہ وہ قائم نہ ہو جائے {cite:canon-ibn-sina-print-v1 p. 132}. نقل اس کی خصوصیات کی باقیات ہے جو اس کے پاس تھیں، جو انسانی جسم کی خصوصیات سے زیادہ شدید ہیں {cite:canon-ibn-sina-print-v1 p. 132}. اس کی ایک مثال سلاد سے پیدا ہونے والا خون ہے، جس کے ساتھ ایک سردی بھی ہوتی ہے جو انسانی مزاج سے زیادہ سرد ہوتی ہے، چاہے وہ خون بن چکی ہو اور انسانی عضو کا حصہ بن جائے {cite:canon-ibn-sina-print-v1 p. 132}. اور لہسن سے پیدا ہونے والا خون اس کے خلاف ہے {cite:canon-ibn-sina-print-v1 p. 133}. اس کی نقل یہاں صفحہ 132 پر "نیند" کے ساتھ چھپی ہوئی ہے {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## اس کا مقام سیکشنز سے لیا گیا ہے
+ابن سینا نے اس درجہ بندی کا ذکر اس باب میں کیا تھا جو کھانے اور پینے کی وجوہات کے بارے میں تھا {cite:canon-ibn-sina-print-v1 p. 131}.
+## پچھلا متن
 ## خلاصہ
 ابن سینا کے لیے، جو چیز اس کے عنصر کے ساتھ کام کرتی ہے وہ اس کا عنصر ہے، جو جسم میں اپنی اصل سے بہت زیادہ بدل چکا ہے، پہلے اس چیز کی جگہ لے رہا ہے جو تحلیل ہو چکی ہے، پھر خون کے ساتھ ساتھ فطری حرارت کو بھڑکاتا ہے، اور کبھی کبھار اس صفت میں بھی کام کرتا ہے جو اس میں باقی رہ جاتی ہے {cite:canon-ibn-sina-print-v1 p.132}.
 

@@ -2,11 +2,23 @@
 id: place/darabjird
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/darabjird.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/darabjird.md}
 ---
-## جائزہ
+
+## خلاصہ
+دارجرد فارس میں استخر کے کورا میں واقع ایک جگہ ہے، جس میں مرکری کی معدنیات پائی جاتی ہے؛ البلاذوری نے ذکر کیا کہ عثمان ابن ابی العاص نے وہاں ہربد سے صلح کی۔ {cite:futuh-buldan-maarif-1407} {cite:mujam-al-buldan-sader-1995 2 p.419}
+
+## مقام اور سیاق و سباق
+البلذوری کا ذکر ہے کہ عثمان ابن ابی العاص دارجرد آیا، اور شدروان فارسیوں کا جھنڈا تھا اور ان کا مذہب فارسیوں پر مبنی تھا، اس لیے انہوں نے اس کے لوگوں کو صلح کر لی کیونکہ فارس کی سرزمین صلح ہو چکی تھی۔ یاقوت اسے کورا کے ایک گاؤں کے طور پر بیان کرتے ہیں جہاں سے مرکری معدنی نکالا جاتا تھا، اور علماء اس سے منسوب ہوتے ہیں۔ {cite:futuh-buldan-maarif-1407} {cite:mujam-al-buldan-sader-1995}
+
+
+## پچھلا متن
+اس صفحے کے اس ورژن سے پہلے کا متن بغیر تبدیلی کے محفوظ رہتا ہے:
+
+### جائزہ
 داربجرد: فارس کا ایک شہر۔ البلدھوری میں ذکر ہے کہ یہ فارس کے لوگوں اور ان کے مذہب کا عظیم آتشیں مندر تھا، اور ہرباد اس پر قابض تھا۔ عثمان ابن ابی العاص نے اس سے پیسے کے لیے صلح کی، اس شرط پر کہ اس کے لوگ ان لوگوں کے برابر ہوں جن کی زمینیں فتح کی گئیں۔ {cite:futuh-buldan-maarif-1407}
 
-## یاقوت کی معجم البلدان میں
+### یاقوت کی معجم البلدان میں
 یعقوب نے دارابجرد کا نام لکھا اور اسے فارس کا ایک صوبہ قرار دیا، اور کئی علماء نے اس کا نام اسی کے نام پر رکھا؛ مثلا مبلغ ابو علی الحسن ابن محمد بن یوسف الدارابجردی کا ذکر ملتا ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.419} اسی داخلی راستے پر دو اور مقامات بھی ذکر کیے گئے ہیں جن کا نام اسی نام سے ہے: استقلال کے علاقے میں ایک گاؤں جس میں پارہ کی کان ہے اور نیشاپور میں ایک کوارٹر، جو اسے فارس صوبے سے ممتاز کرتا ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.419}

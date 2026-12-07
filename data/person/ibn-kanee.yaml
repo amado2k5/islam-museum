@@ -1,0 +1,10 @@
+id: person/ibn-kanee
+class: person
+label: { ar: "ابن كاني" }
+summary:
+  ar: "ابن كاني مؤرخ تركي الأصل ومستعرب، ولد في المدينة وكان من موظفي الترك في اليمن. صنف تاريخاً بعنوان «بغية الخاطر ونزهة الناظر» تناول أخبار اليمن والأئمة والدعاة والملوك، وله رسالة في نسب أبي بكر ابن سالم السقاف، وشعر ومعرفة بالأدب، ونقل عنه المحبي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-78" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/mdina, note: "شاهد المصدر: ولد في المدينة — vol. 7 p. 99", sources: [source/al-aalam] }

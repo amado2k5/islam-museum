@@ -2,8 +2,8 @@
 id: concept/taqiyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/taqiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/taqiyya.md}
 ---
 ## خلاصہ
 احمد امین نے "اسلام تقیہ کی صبح" میں ان شیعہ تعلیمات کا ایک تکمیلی حصہ پیش کیا ہے جن پر وہ عمل کرتے تھے، جو ان کے لیے ان کے معاملات میں خفیہ نظام ہے۔ {cite:duha-islam p.876}
@@ -32,3 +32,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 مصنف اہل السنۃ کے تصور کو پیش کرتے ہیں: تقیہ ایک ایسی رعایت ہے جب ضرورت صرف کافروں کے ساتھ ہو۔ وہ العمران کی آیت، الطبری کی تشریحات، اور ابن کثیر کا حوالہ دیتے ہیں، اور یقین رکھتے ہیں کہ تقیہ ان مسلمانوں کے ساتھ ہے جو ان کے مخالف ہیں، اور شیعہ اسے مہدی کے ظہور تک ایک مسلسل فرض بناتے تھے۔ {cite:sallabi-ali-vol2 p. 362} {cite:sallabi-ali-vol2 p. 363}
 
 مصنف یہاں شیعہ موقف کی پیشکش اور اس پر تنقید پیش کرتے ہیں، اور اس میں میوزیم کی طرف سے کسی بھی طرف سے کوئی رائے شامل نہیں ہے۔
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "تقیہ" کے عنوان سے پیش کرتا ہے، جسے "عقیدہ، پھر نام اور احکام، اور پھر ایمان میں اضافہ اور کمی" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "Dissimulation"، اردو میں "تقیہ کرنا"، فرانسیسی میں "Péril / Prudence"، ہسپانوی میں "Prudencia, el cuidado" اور انڈونیشین میں "Kepura-puraan" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 46077}

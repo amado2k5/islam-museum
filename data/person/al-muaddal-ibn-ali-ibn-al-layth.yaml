@@ -22,5 +22,5 @@ relations:
   - { type: ruled_over, target: place/sijistan, note: "Last Saffarid amir of Sistan.", sources: [source/kamil-ibn-al-athir], confidence: high }
   - { type: traveled_to, target: place/bukhara, note: "Carried captive to Bukhara in 298.", sources: [source/kamil-ibn-al-athir], confidence: medium }
   - { type: traveled_to, target: place/baghdad, note: "Paraded into Baghdad on an elephant.", sources: [source/kamil-ibn-al-athir], confidence: medium }
-sources: [source/kamil-ibn-al-athir]
+sources: [source/kamil-ibn-al-athir, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

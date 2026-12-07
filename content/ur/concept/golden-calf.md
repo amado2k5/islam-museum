@@ -2,9 +2,27 @@
 id: concept/golden-calf
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/concept/golden-calf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/golden-calf.md}
 ---
+## خلاصہ
+المنار کا تفسیر سورۃ الأعراف کی تشریح میں بچھڑے کے بچھڑے کا ذکر کرتا ہے، جس میں لوگوں کے بتوں کے بارے میں روایت بیان کی گئی ہے، پھر ان کی بچھڑے کی عبادت کی تیاری کی وجہ بیان کی گئی ہے۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## ابن جریج کی روایت
+ابن جریج نے روایت کی کہ ان کے بت تانبے کے گائے کے مجسمے تھے، اس لیے جب سامری بچھڑا موجود تھا تو انہوں نے اسے ان میں سے ایک گائے کے طور پر تصور کیا۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
+انہوں نے کہا کہ یہ بچھڑے کا پہلا معاملہ ہے، تاکہ خدا ان کے خلاف ثبوت حاصل کرے اور پھر ان سے انتقام لے سکے۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## المنار کے مالک کا تبصرہ
+المنار کے مصنف نے کہا کہ ابن جریج کو معلوم نہیں تھا کہ قدیم مصری ایک بچھڑے جسے ابیس کہا جاتا تھا، پوجا کرتے تھے، اور بنی اسرائیل بھی اس کی عبادت کرتے تھے اور اپنے مندروں میں اس کے مجسمے کھڑے ہوتے دیکھتے تھے۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
+سامری نے بچھڑا صرف اس لیے بنایا کیونکہ وہ اس کی عبادت کے عادی تھے، اور ان کے اعصاب اس حیرت سے متاثر تھے جو انہوں نے وراثت میں پایا تھا۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## آیت کے معنی میں
+ان کے دلوں میں اس کی پینے کی وضاحت ان کے سابقہ عدم یقین سے ہوتی تھی، یعنی وراثت جو وقت کے ساتھ اور آنے والی نسلوں کے ساتھ روح میں گہری رچی بسی تھی۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## خلاصہ
+لائٹ ہاؤس کے مالک کے لیے، بچھڑا ایک قدیم ہزار سالہ پھل ہے جو اسرائیلیوں نے مصر سے وراثت میں پایا تھا، نہ کہ سامری کی اچانک تخلیق۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## پچھلا متن
 ## خلاصہ
 سامری بچھڑا ایک موضوع ہے جس پر بات کی جانی چاہیے۔ [[person/rashid-rida|رشید رضا]] میں [[work/tafsir-al-manar|تفسیر المنار]] سورۃ الأعراف کی تشریح کرتے وقت یہ بیان کیا جاتا ہے کہ [[person/ibn-jurayj|ابن جریج]] ایک رپورٹ اور پھر اس پر تبصرہ۔ {cite:tafsir-manar-v09 PDF pp. 93-94}
 

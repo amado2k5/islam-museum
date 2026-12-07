@@ -2,9 +2,26 @@
 id: concept/hisab-al-hajj-wal-umra
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/concept/hisab-al-hajj-wal-umra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/hisab-al-hajj-wal-umra.md}
 ---
+## خلاصہ
+حوالہ دیا گیا [[person/ibn-abd-al-barr|ابن عبد البار]] مقدمے میں ابو ہریرہ کی حدیث کا ذکر ہے: "قبول شدہ حج کا کوئی اجر نہیں ملتا سوائے جنت کے، اور عمرہ کے بعد عمرہ ان کے درمیان جو کچھ ہے اسے کفارہ دیتا ہے۔" {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## مونولیتھک زہر
+انہوں نے کہا کہ یہ حدیث سامی کے لیے منفرد ہے جو کسی اور نے نہیں سنائی، اور لوگوں کو اس کی ضرورت ہے۔ {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+ذکر ہے کہ سمیہ نے یہ روایت اپنے والد ابو صالح سے کی۔ {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## تکفیر کا مطلب
+انہوں نے کہا کہ ان کا قول "عمرہ سے عمرہ کے درمیان جو کچھ ہے اس کا کفارہ ہے" اس کے قول کی طرح ہے: "جمعہ سے جمعہ تک ان کے درمیان جو کچھ ہے اس کا کفارہ ہے، جب تک کہ بڑے گناہ سے بچا جائے۔" {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## قبول شدہ حج
+انہوں نے کہا کہ قبول شدہ حج وہ ہے جس میں نہ دکھاوا ہو، نہ شہرت، نہ بے حیائی، اور نہ ہی بے حیائی، اور یہ جائز دولت سے کیا جائے۔ {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## خلاصہ
+ابن عبد البار کے مطابق حج و عمرہ کی حدیث ایک منفرد نام ہے، اور عمرہ کا اعلان جائز قرار دینے کا مطلب ہے، جیسے نماز جمعہ کا اعلان، اور قبول شدہ حج وہ ہے جو دکھاوا اور بے حیائی سے پاک ہو اور جائز دولت کے ساتھ کیا جائے۔ {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## پچھلا متن
 ## خلاصہ
 وہ فراہم کرتا ہے [[person/ibn-abd-al-barr|ابن عبد البار]] میں [[work/al-tamhid-ibn-abd-al-barr|تعارف]] بات کرتے ہوئے [[person/abu-hurayra|ابو ہریرہ]] اس میں کہا گیا ہے کہ قبول شدہ حج کو جنت کے سوا کوئی اجر نہیں ملتا، اور عمرہ کے بعد عمرہ ان کے درمیان جو کچھ ہے اسے کفارہ دیتا ہے، اور وہ اس سے منسلک ہوتا ہے۔ {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
 
