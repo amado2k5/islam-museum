@@ -1,0 +1,10 @@
+id: person/abu-isaq-zade
+class: person
+label: { ar: "أبو إسحاق زاده" }
+summary:
+  ar: "كان أبو إسحاق زاده من فقهاء الدولة العثمانية، وتوفي في بلدة كوزل حصار بآيدين. له كتاب فتاوى محمد عطاء الله في طوبقبو، وكتاب اختصار المناسك لعلي القاري."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-74" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/fataui-muhammad-ta-allah-0ebdccdf2339, note: "شاهد المصدر: له ⁦(فتاوى محمد عطاء الله - خ)⁩ في طوبقبو — vol. 6 p. 269", sources: [source/al-aalam] }

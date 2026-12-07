@@ -1,0 +1,10 @@
+id: person/shams-al-din-al-babli
+class: person
+label: { ar: "شمس الدين البابلي" }
+summary:
+  ar: "شمس الدين البابلي فقيه شافعي من علماء مصر، وُلد في بابل ونشأ وتوفي في القاهرة. كان كثير الإفادة للطلاب وقليل العناية بالتأليف، وألف كتاب الجهاد وفضائله، وعمي في منتصف عمره."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-74" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-jahad-wafdailh-789b9287fe8d, note: "شاهد المصدر: له كتاب ⁦(الجهاد وفضائله)⁩ ألجئ إلى تأليفه — vol. 6 p. 270", sources: [source/al-aalam] }

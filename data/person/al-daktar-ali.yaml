@@ -1,0 +1,10 @@
+id: person/al-daktar-ali
+class: person
+label: { ar: "الدكتور علوي" }
+summary:
+  ar: "طبيب مصري تعلّم في مصر وفرنسة، وكان رئيس قسم الرمد في المؤتمر الطبي المصري الأول سنة 1902، ومن أعضاء الجمعية التشريعية ومجلس المعارف الأعلى. عُين مراقباً عاماً للجامعة بالقاهرة حتى توفي بها، ومن كتبه النخبة العباسية في الأمراض العينية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-74" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-nakhbah-al-basih-fi-al-amrad-al-inih-084e1b5cf72d, note: "شاهد المصدر: من كتبه ⁦(النخبة العباسية في الأمراض العينية - ط)⁩ — vol. 6 p. 270", sources: [source/al-aalam] }

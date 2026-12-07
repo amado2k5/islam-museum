@@ -1,0 +1,10 @@
+id: person/ibn-muqla-d328
+class: person
+label: { ar: "ابن مقلة" }
+summary:
+  ar: "ولد ابن مقلة في بغداد، وكان وزيرا من الشعراء الأدباء. ولي جباية الخراج في بعض أعمال فارس، واستوزره المقتدر العباسي سنة 316 ه ثم نفاه إلى فارس، ويُضرب بحسن خطه المثل."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-74" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/baghdad, note: "شاهد المصدر: ولد في بغداد — vol. 6 p. 273", sources: [source/al-aalam] }
