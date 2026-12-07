@@ -1,0 +1,68 @@
+id: quote/actions-by-intentions
+class: quote
+label:
+  ar: "إنما الأعمال بالنيات"
+  en: "Actions are but by intentions"
+  ur: "اعمال کا دار و مدار نیتوں پر ہے"
+  fr: "Les actes ne valent que par les intentions"
+  es: "Las obras solo valen por las intenciones"
+  tr: "Ameller ancak niyetlere göredir"
+  id: "Amal-amal itu hanyalah menurut niatnya"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 1)⁩: «إنما الأعمال بالنيات»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 1): “Actions are but by intentions”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 1)⁩: «اعمال کا دار و مدار نیتوں پر ہے»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 1) : « Les actes ne valent que par les intentions »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 1): «Las obras solo valen por las intenciones»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 1): “Ameller ancak niyetlere göredir”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 1): “Amal-amal itu hanyalah menurut niatnya”."
+text:
+  original:
+    lang: ar
+    text: "إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى، فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله، ومن كانت هجرته لدنيا يصيبها أو امرأة ينكحها فهجرته إلى ما هاجر إليه"
+  translations:
+    en:
+      text: "Actions are but by intentions, and every person shall have only what he intended; whoever emigrated for Allah and His Messenger, his emigration is for Allah and His Messenger, and whoever emigrated for worldly gain or a woman to marry, his emigration is for that to which he emigrated"
+      license: AI-GENERATED
+    ur:
+      text: "اعمال کا دار و مدار نیتوں پر ہے اور ہر شخص کو وہی ملے گا جس کی اس نے نیت کی؛ جس کی ہجرت اللہ اور اس کے رسول کے لیے ہوئی تو اس کی ہجرت اللہ اور اس کے رسول ہی کی طرف ہے، اور جس کی ہجرت دنیا حاصل کرنے یا عورت سے نکاح کے لیے ہوئی تو اس کی ہجرت اسی کی طرف ہے جس کی طرف اس نے ہجرت کی"
+      license: AI-GENERATED
+    fr:
+      text: "Les actes ne valent que par les intentions, et chacun n’aura que ce qu’il aura eu l’intention de faire ; celui qui a émigré pour Allah et Son Messager, son émigration est pour Allah et Son Messager, et celui qui a émigré pour un bien de ce monde ou pour une femme à épouser, son émigration est pour ce vers quoi il a émigré"
+      license: AI-GENERATED
+    es:
+      text: "Las obras solo valen por las intenciones, y cada persona tendrá solo lo que haya pretendido; quien emigró por Alá y Su Mensajero, su emigración es para Alá y Su Mensajero, y quien emigró por un bien mundanal o por una mujer para desposarse, su emigración es hacia aquello por lo que emigró"
+      license: AI-GENERATED
+    tr:
+      text: "Ameller ancak niyetlere göredir ve herkese niyet ettiği şey vardır; kimin hicreti Allah ve Resulü için ise hicreti Allah ve Resulüne, kimin hicreti elde edeceği bir dünyalık veya nikâhlayacağı bir kadın için ise hicreti o şeyedir"
+      license: AI-GENERATED
+    id:
+      text: "Amal-amal itu hanyalah menurut niatnya, dan setiap orang hanya mendapatkan apa yang ia niatkan; barangsiapa hijrahnya karena Allah dan Rasul-Nya, maka hijrahnya untuk Allah dan Rasul-Nya, dan barangsiapa hijrahnya karena dunia yang hendak diraihnya atau wanita yang hendak dinikahinya, maka hijrahnya kepada apa yang ia tuju"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "أول أحاديث الأربعين النووية؛ رواه البخاري ومسلم"
+    en: "Opening hadith of Nawawi’s Forty; narrated by al-Bukhari and Muslim"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 1"
+  form: verbatim
+  excerpt: "إنما الأعمال بالنيات"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 1"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft

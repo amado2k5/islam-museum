@@ -1,0 +1,68 @@
+id: quote/good-islam-leaves-idle
+class: quote
+label:
+  ar: "من حسن إسلام المرء تركه ما لا يعنيه"
+  en: "Leaving what does not concern you"
+  ur: "اپنے کام سے کام رکھنا"
+  fr: "Délaisser ce qui ne vous regarde pas"
+  es: "Dejar lo que no te concierne"
+  tr: "Kendini ilgilendirmeyeni terk"
+  id: "Meninggalkan yang tidak berguna"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 12)⁩: «من حسن إسلام المرء تركه ما لا يعنيه»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 12): “Leaving what does not concern you”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 12)⁩: «اپنے کام سے کام رکھنا»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 12) : « Délaisser ce qui ne vous regarde pas »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 12): «Dejar lo que no te concierne»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 12): “Kendini ilgilendirmeyeni terk”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 12): “Meninggalkan yang tidak berguna”."
+text:
+  original:
+    lang: ar
+    text: "من حسن إسلام المرء تركه ما لا يعنيه"
+  translations:
+    en:
+      text: "Part of a person’s good Islam is leaving what does not concern him"
+      license: AI-GENERATED
+    ur:
+      text: "شخص کے اچھے مسلمان ہونے میں سے ہے کہ وہ اس چیز کو چھوڑ دے جس کا اس سے کوئی تعلق نہیں"
+      license: AI-GENERATED
+    fr:
+      text: "Parmi les signes de la bonne foi islamique d’une personne, il y a le fait de délaisser ce qui ne la regarde pas"
+      license: AI-GENERATED
+    es:
+      text: "Parte del buen islam de una persona es dejar lo que no le concierne"
+      license: AI-GENERATED
+    tr:
+      text: "Kişinin güzel Müslümanlığındandır: kendisini ilgilendirmeyen şeyi terk etmesi"
+      license: AI-GENERATED
+    id:
+      text: "Termasuk baiknya Islam seseorang adalah meninggalkan apa yang tidak bermanfaat baginya"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 5
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "رواه الترمذي وغيره"
+    en: "Narrated by al-Tirmidhi and others"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 12"
+  form: verbatim
+  excerpt: "من حسن إسلام المرء تركه ما لا يعنيه"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 12"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft

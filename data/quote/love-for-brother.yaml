@@ -1,0 +1,68 @@
+id: quote/love-for-brother
+class: quote
+label:
+  ar: "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه"
+  en: "Love for your brother what you love for yourself"
+  ur: "بھائی کے لیے وہی چاہو جو اپنے لیے چاہتے ہو"
+  fr: "Aimer pour son frère ce qu’on aime pour soi"
+  es: "Amar para tu hermano lo que amas para ti"
+  tr: "Kendin için sevdiğini kardeşin için de sev"
+  id: "Cintai untuk saudaramu apa yang kau cintai untuk dirimu"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 13)⁩: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 13): “Love for your brother what you love for yourself”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 13)⁩: «بھائی کے لیے وہی چاہو جو اپنے لیے چاہتے ہو»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 13) : « Aimer pour son frère ce qu’on aime pour soi »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 13): «Amar para tu hermano lo que amas para ti»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 13): “Kendin için sevdiğini kardeşin için de sev”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 13): “Cintai untuk saudaramu apa yang kau cintai untuk dirimu”."
+text:
+  original:
+    lang: ar
+    text: "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه"
+  translations:
+    en:
+      text: "None of you truly believes until he loves for his brother what he loves for himself"
+      license: AI-GENERATED
+    ur:
+      text: "تم میں سے کوئی شخص اس وقت تک مومن نہیں ہو سکتا جب تک اپنے بھائی کے لیے وہی پسند نہ کرے جو اپنے لیے پسند کرتا ہے"
+      license: AI-GENERATED
+    fr:
+      text: "Nul d’entre vous ne croit vraiment tant qu’il n’aime pas pour son frère ce qu’il aime pour lui-même"
+      license: AI-GENERATED
+    es:
+      text: "Ninguno de vosotros cree de verdad hasta que ame para su hermano lo que ama para sí mismo"
+      license: AI-GENERATED
+    tr:
+      text: "Sizden biriniz kendisi için sevdiğini kardeşi için de sevmedikçe gerçek anlamda iman etmiş olmaz"
+      license: AI-GENERATED
+    id:
+      text: "Tidak sempurna iman salah seorang di antara kalian hingga ia mencintai untuk saudaranya apa yang ia cintai untuk dirinya"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 6
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "رواه البخاري ومسلم"
+    en: "Narrated by al-Bukhari and Muslim"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 13"
+  form: verbatim
+  excerpt: "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 13"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft

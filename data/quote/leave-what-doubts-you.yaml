@@ -1,0 +1,68 @@
+id: quote/leave-what-doubts-you
+class: quote
+label:
+  ar: "دع ما يريبك إلى ما لا يريبك"
+  en: "Leave what makes you doubt"
+  ur: "شک کرنے والی چیز چھوڑ دو"
+  fr: "Laisse ce qui te fait douter"
+  es: "Deja lo que te hace dudar"
+  tr: "Şüphe vereni bırak"
+  id: "Tinggalkan yang meragukanmu"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 11)⁩: «دع ما يريبك إلى ما لا يريبك»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 11): “Leave what makes you doubt”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 11)⁩: «شک کرنے والی چیز چھوڑ دو»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 11) : « Laisse ce qui te fait douter »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 11): «Deja lo que te hace dudar»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 11): “Şüphe vereni bırak”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 11): “Tinggalkan yang meragukanmu”."
+text:
+  original:
+    lang: ar
+    text: "دع ما يريبك إلى ما لا يريبك"
+  translations:
+    en:
+      text: "Leave that which makes you doubt for that which does not make you doubt"
+      license: AI-GENERATED
+    ur:
+      text: "جس چیز میں تمہیں شک ہو اسے چھوڑ دو اور اس کی طرف لو جس میں شک نہ ہو"
+      license: AI-GENERATED
+    fr:
+      text: "Laisse ce qui te fait douter pour ce qui ne te fait pas douter"
+      license: AI-GENERATED
+    es:
+      text: "Deja lo que te hace dudar por lo que no te hace dudar"
+      license: AI-GENERATED
+    tr:
+      text: "Sana şüphe veren şeyi bırak, şüphe vermeyene yönel"
+      license: AI-GENERATED
+    id:
+      text: "Tinggalkan apa yang meragukanmu menuju apa yang tidak meragukanmu"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 4
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "أصل في الورع؛ رواه الترمذي والنسائي"
+    en: "A foundation of scrupulousness; narrated by al-Tirmidhi and al-Nasa’i"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 11"
+  form: verbatim
+  excerpt: "دع ما يريبك إلى ما لا يريبك"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 11"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,68 @@
+id: quote/do-not-be-angry
+class: quote
+label:
+  ar: "لا تغضب"
+  en: "Do not become angry"
+  ur: "غصہ نہ کرو"
+  fr: "Ne te mets pas en colère"
+  es: "No te enfades"
+  tr: "Öfkelenme"
+  id: "Jangan marah"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 16)⁩: «لا تغضب»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 16): “Do not become angry”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 16)⁩: «غصہ نہ کرو»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 16) : « Ne te mets pas en colère »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 16): «No te enfades»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 16): “Öfkelenme”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 16): “Jangan marah”."
+text:
+  original:
+    lang: ar
+    text: "لا تغضب"
+  translations:
+    en:
+      text: "Do not become angry"
+      license: AI-GENERATED
+    ur:
+      text: "غصہ نہ کرو"
+      license: AI-GENERATED
+    fr:
+      text: "Ne te mets pas en colère"
+      license: AI-GENERATED
+    es:
+      text: "No te enfades"
+      license: AI-GENERATED
+    tr:
+      text: "Öfkelenme"
+      license: AI-GENERATED
+    id:
+      text: "Jangan marah"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 8
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "جواباً لرجل استوصاه؛ رواه البخاري"
+    en: "His reply to a man who asked for counsel; narrated by al-Bukhari"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 16"
+  form: verbatim
+  excerpt: "لا تغضب"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 16"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft
