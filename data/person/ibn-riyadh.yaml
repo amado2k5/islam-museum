@@ -1,0 +1,11 @@
+id: person/ibn-riyadh
+class: person
+label: { ar: "ابن ريسون" }
+summary:
+  ar: "كان ابن ريسون وزيراً وفقيهاً ونسابة من أهل تازروت، انتقل إلى فاس وتصدر للتدريس والفتوى. استوزره المولى سليمان بن محمد بمراكش، وحج سنة 1216 وأجازه كثير من العلماء، وصنف كتاباً في الأنساب سماه فتح العليم الخبير."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-75" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/fez, note: "شاهد المصدر: انتقل منها إلى فاس وتصدر للتدريس والفتوى — vol. 7 p. 72", sources: [source/al-aalam] }
+  - { type: authored, target: work/fath-al-lim-al-khabir-ad281ce81b36, note: "شاهد المصدر: سماه (فتح العليم الخبير في تهذيب النسب العلمي — vol. 7 p. 72", sources: [source/al-aalam] }

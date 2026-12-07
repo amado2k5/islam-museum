@@ -1,0 +1,11 @@
+id: person/al-basri
+class: person
+label: { ar: "البصري" }
+summary:
+  ar: "كان البصري أحد أئمة المعتزلة، وُلد في البصرة وسكن بغداد وتوفي بها. ذكر الخطيب البغدادي له تصانيف وشهرة بالذكاء والديانة على بدعته، ومن كتبه المعتمد في أصول الفقه وتصفح الأدلة وغرر الأدلة وكتاب في الإمامة وشرح أسماء الطبيعي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-75" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-mtazlah, note: "شاهد المصدر: أحد أئمة المعتزلة — vol. 6 p. 275", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-mtamd-fi-asul-al-faqh-27231637e684, note: "شاهد المصدر: من كتبه ⁦(المعتمد في أصول الفقه - ط)⁩ — vol. 6 p. 275", sources: [source/al-aalam] }
