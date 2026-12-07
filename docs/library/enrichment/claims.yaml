@@ -1492,3 +1492,19 @@ claims:
     date: "2026-12-06"
     prs: [9903]
     note: "Arabic pages from Britannica Kids Scholars place articles fetched in a real browser; source records source/britannica-<slug> created per article"
+  - id: c-20261206-deepseek-leads-2
+    gap: prose
+    class: person
+    slugs: [muhammad-ibn-sulayman-al-tunkabuni, nasr-ibn-sayyar, al-nadira-bint-al-dayzan, nuaym-ibn-hammad, al-sayyida-nafisa, muhammad-al-nafs-al-zakiyya, muhammad-ibn-makhlad, uqba-ibn-al-hajjaj-al-saluli]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-06"
+    note: "sections from the al-A'lam entry each record's page already anchors"
+  - id: c-20261206-deepseek-leads-3
+    gap: prose
+    class: person
+    slugs: [al-sharif-al-murtada, mustafa-kamil-pasha, muawiya-ibn-yazid, ibn-al-sarraj, al-nadr-ibn-al-harith, al-nadr-ibn-kinana, al-numan-ibn-al-mundhir, al-walid-ibn-utba-ibn-abi-sufyan]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-06"
+    note: "sections from the al-A'lam entry each record's page already anchors"
