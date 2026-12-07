@@ -21,3 +21,5 @@ provenance:
   run: lib-kashf-zunun-batch-6
 sources: [source/kashf-zunun-furqan]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kashf-zunun-furqan] }

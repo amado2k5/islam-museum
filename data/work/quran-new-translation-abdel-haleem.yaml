@@ -22,6 +22,7 @@ editions:
   - "The Qur'an: A New Translation. Oxford: Oxford University Press, 2004 (first edition)"
   - "The Qur'an. Oxford World's Classics. Oxford: Oxford University Press, paperback, 15 June 2008, 512 pages, one map, ISBN 9780199535958"
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/oup-abdel-haleem-quran] }
   - { type: translation_of, target: work/quran, sources: [source/oup-abdel-haleem-quran] }
 footprint:
   catalogues: { isbn: ["9780199535958"] }

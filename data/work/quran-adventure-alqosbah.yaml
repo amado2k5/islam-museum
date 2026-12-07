@@ -19,6 +19,7 @@ composed: { edtf: "2020/2024", calendar: gregorian, precision: year, status: deb
 editions:
   - "Al-Qur'an Adventure. Indonesia: alQosbah, between 2020 and 2024, with the official Ministry of Religious Affairs translation, a word-for-word translation, QR codes, stories and lessons"
 relations:
+  - { type: wrote_in, target: language/indonesian, sources: [source/gloqur-quran-adventure-alqosbah] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-quran-adventure-alqosbah] }
 sources: [source/gloqur-quran-adventure-alqosbah]
 provenance:

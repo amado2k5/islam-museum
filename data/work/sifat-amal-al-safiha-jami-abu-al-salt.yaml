@@ -25,3 +25,5 @@ provenance:
   model: "SWE-2"
   run: inventions-w2-07-drafting
 status: { review: published, completeness: 2 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/isi-abu-al-salt-bea] }

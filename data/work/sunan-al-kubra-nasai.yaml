@@ -24,3 +24,5 @@ provenance:
   model: "claude-haiku-5-5"
   run: "harvest-group-b-sunan-mirqat"
 status: { review: published, completeness: 1, generated_by: "Claude Haiku 5.5 from the OCR of the scans" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sunan-al-kubra-nasai-arna-vol2] }

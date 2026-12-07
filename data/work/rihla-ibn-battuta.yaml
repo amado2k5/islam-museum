@@ -24,6 +24,7 @@ editions:
   - "Cairo, al-Maktaba al-Tijariyya al-Kubra, 1958 (source/rihla-ibn-battuta-1958)"
   - "Beirut, Dar Ihya al-Ulum, 1st ed. 1407 AH / 1987, ed. Muhammad Abd al-Mun'im al-Uryan, rev. Mustafa al-Qassas, 2 parts in continuous pagination (source/rihla-ibn-battuta-ihya-al-ulum-1987)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/rihla-ibn-battuta-1958] }
   - { type: patronized_by, target: person/abu-inan-faris, sources: [source/rihla-ibn-battuta-khayriyya-1904] }
   - { type: mentions, target: person/muhammad-ibn-tughluq, sources: [source/rihla-ibn-battuta-khayriyya-1904] }
   - { type: mentions, target: person/mansa-sulayman, sources: [source/rihla-ibn-battuta-khayriyya-1904] }

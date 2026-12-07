@@ -25,6 +25,7 @@ themes: [scripture-and-its-sciences, worship-and-the-pillars, education]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: relies_on, target: work/sahih-al-bukhari, sources: [source/umdat-al-ahkam-faryabi-2002] }
   - { type: relies_on, target: work/sahih-muslim, sources: [source/umdat-al-ahkam-faryabi-2002] }
 sources: [source/al-aalam, source/dhayl-tabaqat-hanabila-faqi-v2, source/umdat-al-ahkam-faryabi-2002, source/umdat-al-ahkam-zuhayri-1419]

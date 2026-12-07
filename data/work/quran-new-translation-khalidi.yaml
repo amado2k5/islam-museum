@@ -20,6 +20,7 @@ composed: { edtf: "2008", hijri: "1429", calendar: gregorian, precision: year, s
 editions:
   - "The Qur'an: A New Translation. Penguin Classics, 2008"
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/mg-khalidi-quran-2008] }
   - { type: translation_of, target: work/quran, sources: [source/mg-khalidi-quran-2008] }
 sources: [source/mg-khalidi-quran-2008]
 provenance:

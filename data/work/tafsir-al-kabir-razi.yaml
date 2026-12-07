@@ -16,6 +16,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/mafatih-al-ghayb-dar-al-fikr-1401-j3] }
 structure: "Each verse is treated in numbered 'questions' (al-mas'ala al-ula, al-thaniya …), each giving the views and arguments, e.g. seven questions on al-Baqara 35 in part 3 of the Dar al-Fikr printing (16 volumes in Dar al-Hadith's printing)."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: about, target: concept/tafsir, sources: [source/mafatih-al-ghayb-dar-al-fikr-1401-j3] }
   - { type: about, target: question/where-was-the-garden-of-adam, sources: [source/mafatih-al-ghayb-dar-al-fikr-1401-j3] }
   - { type: about, target: question/can-prophets-commit-minor-sins, sources: [source/mafatih-al-ghayb-dar-al-fikr-1401-j3] }

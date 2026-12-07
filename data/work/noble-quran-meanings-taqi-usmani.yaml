@@ -22,6 +22,7 @@ editions:
   - "The Meanings of the Noble Qur'an with Explanatory Notes. Karachi: Maktaba Ma'ariful Quran, 2007 (first edition)"
   - "The Noble Qur'an: Meaning with Explanatory Notes. London: Turath Publishing, 2020 (in British English, without the general introduction)"
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/gloqur-taqi-usmani-noble-quran] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-taqi-usmani-noble-quran, source/wikidata-noble-quran-usmani] }
 footprint:
   wikipedia: { languages: [ar, bn, ms, ur], checked: "2026-11-06", sources: [source/wikidata-noble-quran-usmani] }

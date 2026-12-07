@@ -21,6 +21,7 @@ themes: [prophets]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/uyun-al-athar-khatrawi-v1] }
   - { type: about, target: person/muhammad, sources: [source/uyun-al-athar-khatrawi-v1] }
   - { type: relies_on, target: work/sira-ibn-ishaq-ibn-hisham, role: "من موارده الرئيسة برواية ابن هشام", sources: [source/uyun-al-athar-khatrawi-v1] }
 provenance: { layer: own-research, source: "source/uyun-al-athar-khatrawi-v1 pp. 1, 5–17; source/uyun-al-athar-sharqawi-1993 pp. 4–7", generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04 }

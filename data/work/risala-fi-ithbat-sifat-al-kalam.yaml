@@ -17,6 +17,7 @@ language: language/arabic
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath 7/5 (year seven, book five), foreword by Muhammad Abd al-Dayim al-Jundi dated 5 Jumada al-Ula 1447 AH and written 27 October 2025, first edition, Cairo 1447 AH / 2025 CE, 119 pp., legal deposit 2025/29098; edited from the author's autograph in the library of the Faculty of Usul al-Din (special no. 28, general no. 3888), 62 pages in ruq'a script"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/risala-ithbat-sifat-al-kalam-azhar-2025] }
   - { type: mentions, target: concept/kalam-allah, sources: [source/risala-ithbat-sifat-al-kalam-azhar-2025] }
   - { type: mentions, target: concept/attribute-sifa, sources: [source/risala-ithbat-sifat-al-kalam-azhar-2025] }
   - { type: mentions, target: concept/khalq-al-quran, sources: [source/risala-ithbat-sifat-al-kalam-azhar-2025] }

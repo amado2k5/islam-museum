@@ -21,6 +21,7 @@ editions:
   - "Salsabil: Perevod smyslov Velikogo Korana. Tom I. Rayhan Institute, 2022, 'experimental edition' (al-Fatiha to 9:93), with the Arabic text in mushaf layout"
   - "Second edition of Part I, 2023, with the whole of al-Tawba and plain Arabic text"
 relations:
+  - { type: wrote_in, target: language/russian, sources: [source/gloqur-salsabil-arkhestov] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-salsabil-arkhestov] }
 sources: [source/gloqur-salsabil-arkhestov]
 provenance:

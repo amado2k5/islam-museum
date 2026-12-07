@@ -26,6 +26,7 @@ language: language/arabic
 book_studied: { work: work/hikam-al-ataiyya }
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: work/hikam-al-ataiyya, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: person/ibn-ata-allah-al-iskandari, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/majalis-al-ilm, sources: [source/assabile-omar-abdelkafy] }

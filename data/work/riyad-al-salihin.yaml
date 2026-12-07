@@ -21,3 +21,5 @@ sources: [source/riyad-al-salihin, source/encyclopaedia-of-islam-2]
 provenance: { layer: own-research, source: "Source record in data/source (see sources); Wikidata pointer only", generated_by: "Claude Haiku 5.5 (Wikidata insertion S8)", run: "wikidata-insertion-s8", canon: "EI2 vol. 7, article al-Nawawi, PDF pp. 1096-1097, written by Claude Sonnet 5.5, run canon-cornerstones-21" }
 importance: 1
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5 (Wikidata insertion S8); structure only, no quotations" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/riyad-al-salihin] }

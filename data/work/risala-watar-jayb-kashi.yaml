@@ -20,3 +20,5 @@ editions: ["TDV reports Qadi Zada commentary printed Tehran1299 and Russian tran
 sources: [source/kashi-mactutor, source/tdv-kashi-okten, source/iranica-kashi, source/qadi-zada-mactutor]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b61", source: "Actual scholarly accounts; primary treatise/commentary not read and differing completion/reception summaries not harmonized." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/kashi-mactutor] }

@@ -18,6 +18,7 @@ themes: [creed]
 periods: [period/modern-era]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/abduh-risalat-tawhid-imara-1994] }
   - { type: about, target: concept/tawhid }
 provenance:
   layer: own-research

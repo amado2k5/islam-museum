@@ -17,6 +17,7 @@ language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/heinen-islamic-cosmology] }
 composed: { edtf: "1551", hijri: "0958", calendar: gregorian, precision: year, status: historical, derived: true, note: "بحسب خاتمة النسخة كما ينقل هاينن {cite:heinen-islamic-cosmology p. 31}." }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/heinen-islamic-cosmology] }
   - { type: mentions, target: concept/earth-rotation-ship-analogy, sources: [source/heinen-islamic-cosmology] }
 sources: [source/heinen-islamic-cosmology]
 provenance:

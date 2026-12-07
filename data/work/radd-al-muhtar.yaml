@@ -27,6 +27,7 @@ themes: [law-and-courts, development-of-law-theology-institutions]
 periods: [period/colonial-era]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/radd-al-muhtar-scan-v3] }
   - { type: commentary_on, target: work/al-durr-al-mukhtar, sources: [source/radd-al-muhtar-scan-v3] }
   - { type: rules_on, target: concept/itq-fiqh, sources: [source/radd-al-muhtar-scan-v3] }
   - { type: rules_on, target: concept/istilad-umm-al-walad, sources: [source/radd-al-muhtar-scan-v3] }

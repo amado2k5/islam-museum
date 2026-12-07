@@ -16,6 +16,7 @@ regions: [south-asia]
 genre: [chronicle]
 language: language/persian
 relations:
+  - { type: wrote_in, target: language/persian, sources: [source/zebrowski-deccani-painting-1983] }
   - { type: about, target: person/husayn-nizam-shah-i, sources: [source/zebrowski-deccani-painting-1983] }
 sources: [source/zebrowski-deccani-painting-1983]
 provenance:

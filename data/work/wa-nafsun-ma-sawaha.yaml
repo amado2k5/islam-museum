@@ -23,6 +23,7 @@ authors: [person/omar-abdelkafy]
 delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/maratib-al-nafs, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/tarbiya, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: person/abu-dharr-al-ghifari, sources: [source/assabile-omar-abdelkafy] }

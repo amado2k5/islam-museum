@@ -24,6 +24,7 @@ authors: [person/ahmed-abdussalam]
 delivered: { by: person/ahmed-abdussalam }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-ahmed-abdussalam] }
   - { type: about, target: person/muhammad, sources: [source/assabile-ahmed-abdussalam] }
   - { type: about, target: concept/al-salat-ala-al-nabi, sources: [source/assabile-ahmed-abdussalam] }
   - { type: about, target: concept/mahabbat-al-nabi, sources: [source/assabile-ahmed-abdussalam] }

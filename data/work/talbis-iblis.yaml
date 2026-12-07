@@ -18,6 +18,7 @@ themes: [creed, spirituality-and-sufism, sects-and-schools, polemic-and-apologet
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/talbis-iblis-muniriyya-1928] }
   - { type: mentions, target: work/tabaqat-al-sufiyya-sulami, sources: [source/talbis-iblis-muniriyya-1928] }
   - { type: mentions, target: work/haqaiq-al-tafsir, sources: [source/talbis-iblis-muniriyya-1928] }
   - { type: mentions, target: work/qut-al-qulub, sources: [source/talbis-iblis-muniriyya-1928] }

@@ -29,3 +29,5 @@ provenance:
   model: SWE-2
   run: tanmiya-p11
 status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }
+relations:
+  - { type: wrote_in, target: language/english, sources: [source/wikipedia-the-structure-of-magic] }

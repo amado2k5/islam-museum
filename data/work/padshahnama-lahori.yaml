@@ -17,6 +17,7 @@ genre: [chronicle, biography]
 authors: [person/abd-al-hamid-lahori]
 language: language/persian
 relations:
+  - { type: wrote_in, target: language/persian, sources: [source/beach-grand-mogul-1978] }
   - { type: about, target: person/shah-jahan-mughal, sources: [source/beach-grand-mogul-1978] }
 sources: [source/beach-grand-mogul-1978]
 provenance:

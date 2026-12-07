@@ -17,6 +17,7 @@ composed: { edtf: "2018", hijri: "1439", calendar: gregorian, precision: year, s
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Majma' al-Buhuth al-Islamiyya, year 49, 1439 AH / 2018, Cairo, 126 pp., 20 cm, legal deposit 2018/1632, ISBN 978-977-205-268-4, supervised by and with a foreword by the Secretary-General Muhyi al-Din Afifi Ahmad"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tashih-al-mafahim-azhar-2018] }
   - { type: about, target: concept/iman, sources: [source/tashih-al-mafahim-azhar-2018] }
   - { type: about, target: concept/istiqama, note: "Mahmud Shaltut's article (pp. 11-18).", sources: [source/tashih-al-mafahim-azhar-2018] }
   - { type: about, target: concept/ilhad, note: "Muhammad Abd Allah Daraz's article (pp. 19-41).", sources: [source/tashih-al-mafahim-azhar-2018] }

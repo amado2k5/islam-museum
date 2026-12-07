@@ -24,6 +24,7 @@ authors: [person/ahmad-farid]
 delivered: { by: person/ahmad-farid }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-ahmad-farid] }
   - { type: about, target: concept/iman, sources: [source/assabile-ahmad-farid] }
   - { type: about, target: concept/taqwa, sources: [source/assabile-ahmad-farid] }
   - { type: about, target: concept/ihsan, sources: [source/assabile-ahmad-farid] }

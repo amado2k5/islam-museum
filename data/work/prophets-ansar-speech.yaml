@@ -21,6 +21,7 @@ themes: [peace-making-and-coexistence, community-conventions]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: part_of, target: event/prophets-speech-to-the-ansar }
   - { type: mentions, target: event/prophets-speech-to-the-ansar, sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 142–143", generated_by: "Devin", run: "ibn-hisham-batch-3" }

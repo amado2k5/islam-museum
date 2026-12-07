@@ -18,6 +18,7 @@ wings: []
 themes: [scripture-and-its-sciences]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sunan-ibn-majah] }
   - { type: part_of, target: concept/kutub-al-sitta, sources: [source/sunan-ibn-majah] }
 provenance: { layer: own-research, source: "Sunan Ibn Majah source record (Abd al-Baqi edition)", generated_by: "Devin (SWE-2 High)", run: "hadith-section-1" }
 openiti_uri: "0273IbnMaja.Sunan"

@@ -16,6 +16,7 @@ language: language/arabic
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath 7/40 (year seven, book forty), foreword by Muhammad Abd al-Dayim al-Jundi dated 17 Jumada al-Ula 1447 AH / 8 November 2025, first edition, Cairo 1447 AH / 2025 CE, 151 pp., 17.5 x 25 cm, legal deposit 2025/31475, ISBN 978-977-205-762-7; transcribed from the author's autograph in the library of the Faculty of Usul al-Din in Cairo (special no. 17; cover also marked 2877), 62 pages in ruq'a script, 20-25 lines; edited text pp. 21-143; editors not named."
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mabhath-al-qadaya-azhar-2025] }
   - { type: about, target: concept/logic, note: "A treatise on the chapter of propositions in logic (edition pp. 21-22).", sources: [source/mabhath-al-qadaya-azhar-2025] }
   - { type: mentions, target: building/al-azhar, note: "Presented to al-Azhar in 1350-1351 AH (edition pp. 1, 8).", sources: [source/mabhath-al-qadaya-azhar-2025] }
   - { type: mentions, target: person/qutb-al-din-al-razi, note: "His commentary on al-Risala al-Shamsiyya is named in the foreword as a main source (p. 8) and cited throughout the editors' notes.", sources: [source/mabhath-al-qadaya-azhar-2025] }

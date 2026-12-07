@@ -22,3 +22,5 @@ provenance:
   model: claude-sonnet-5-5
   run: maajim-batch-5-2026-11-20
 status: { review: published, completeness: 2, generated_by: "Claude Code" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/dia-dozy] }

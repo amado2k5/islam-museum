@@ -27,6 +27,7 @@ delivered: { by: person/tariq-al-suwaidan }
 language: language/arabic
 delivery_date_status: uploaded
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/umm-salama, note: "ep02", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/asma-bint-umays, note: "ep03", sources: [source/assabile-tareq-al-suwaidan] }
   - { type: about, target: person/umm-sulaym, note: "ep03", sources: [source/assabile-tareq-al-suwaidan] }
