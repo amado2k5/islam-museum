@@ -2,9 +2,29 @@
 id: building/bani-zurayq-mosque
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/building/bani-zurayq-mosque.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/building/bani-zurayq-mosque.md}
 ---
 
-## İslami İçerik Ansiklopedisi'nde
-Kartta Beni Zarık Camii'nin Medine'deki Peygamber Camii'nin güneyinde bulunan eski bir cami olduğu belirtiliyor ve camiye ayrıca Yarış Camii'nin de denildiği, Peygamber'in cihat hazırlığı için cami yakınlarında bir yarış düzenlediği ve caminin Abdül Mohsen bin Abdül Aziz Yolu yakınlarındaki mahkeme kompleksinin batısında yer aldığı ifade ediliyor {cite:islamenc 103/5379}.
+## Sonuç
+Bani Zureiq Camii için ön kart; bu tur sırasında binaya doğrudan hitap eden metinler okunmadı.
+
+## Konum ve bağlam
+Kayıtlar, caminin Peygamberlik döneminde Arap Yarımadası'nın simgelerinden biri olduğunu, siyasi İslam tarihi ve İslami İçerik Ansiklopedisi'ne atıfta bulunarak kaydeder. Mevcut metinlerde adı aranmış, ancak Hasan İbrahim'in tarihsel indekslerinde veya okunan metinlerde yer almamıştır.
+
+## Metinlerde
+Bu turda camiden alıntı yapılan yazılı bir alıntı bulunmamıştır; sayfa, okunabilir bir kaynak doğrulanana kadar çok az yayımlanmış içerikle kalmaktadır.
+
+## Araştırmacılar İçin Notlar
+- Kayıtlı kaynaklar: Hasan İbrahim'in Tarihi ve İslam Ansiklopedisi; ilk okunabilir metinde camiye giriş yoktur ve İslam Ansiklopedisi sayfa kartlarında yerel olarak mevcut yazılı metin yoktur.
+- Kaydedilen Wikidata verileri (Q20425069) araştırmacıya genişletilmeden bırakıldı.
+
+## Önceki metin
+Bu incelemeden önceki sayfa metni olduğu gibi kaydedilir:
+
+### İslami İçerik Ansiklopedisi'nde
+Kart, Beni Zurayq Camii'nin Medine'deki Peygamber Camii'nin güneyinde bulunan eski bir cami olduğunu belirtir. Ayrıca El-Sabq Camii olarak da adlandırıldığı ve Peygamber'in cihad hazırlığı için yakınında önleyici bir namaz kurduğu belirtilir. Kart, Mahkeme Kompleksi'nin batısında, Abdul Mohsen bin Abdulaziz Yolu yakınında yer almaktadır. {cite:islamenc 103/5379}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Banu Zurayq Camii' olarak listelenmiş ve 'Yerler' altında sınıflandırılmıştır. Başlığı İngilizceye 'Banu Zurayq Camii' olarak çevrilmiştir. {cite:terminologyenc 76041}

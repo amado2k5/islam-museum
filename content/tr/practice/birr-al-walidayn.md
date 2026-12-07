@@ -2,8 +2,8 @@
 id: practice/birr-al-walidayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/birr-al-walidayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/practice/birr-al-walidayn.md}
 ---
 ## Özet
 Şeyh Ömer Abdul Kafi'ye göre, ebeveynlere saygı göstermek, ebeveynlerin yaşamı boyunca ve ölümünden sonra zorunlu olan bir merhamet biçimidir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30}
@@ -36,3 +36,6 @@ Omar Abd al-Kafi "Al-Manjiyat"ta, mağarada bir kayaya çarpan üç kişiden bir
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, ebeveynlere saygı göstermeyi en zorunlu görevlerden ve en büyük yakınlık eylemlerinden biri yapar; onları Tanrı'nın tek tanrıcılığı ve Elçisine itaatten sonra ikinci sıraya koyar. Gerçek doğasını, onlara sözde ve eylemde iyilik, itaatsizliklerini terk etmek ve Tanrı'ya itaatsizlik etmeden yapmaları emredilen şeylerde itaat etmek olarak tanımlar. {cite:islamenc 114/22423}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami terimler ve sözlükler ansiklopedisi çevirisi bu maddeyi 'Ebeveynlere Saygı Göstermek' başlığı altında sunar ve 'erdemler ve görgü kuralları, sonra erdemler, sonra ebeveynlere karşı dindarlık erdemleri' olarak sınıflandırır. Başlığı İngilizceye 'Ebeveynlere Karşı Görev Bilincedilir', Urduca'ya 'Ebeveynlerle İyi Davranış', Fransızca'ya 'La piété filiale (Birr Al Wâlidayn)', İspanyolcaya 'Bir Al Walidain (Obediencia y respeto por los padres)', Türkçe'ye 'Anne-Babaya İtaat Etmek' ve Endonezce'ye 'Berbakti pada Kedua Orang Tua' olarak çevrilmiştir. {cite:terminologyenc 3622}

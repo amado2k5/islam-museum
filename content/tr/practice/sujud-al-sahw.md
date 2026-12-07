@@ -2,9 +2,9 @@
 id: practice/sujud-al-sahw
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/sujud-al-sahw.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/practice/sujud-al-sahw.md}
 ---
 ## Özet
 Unutkanlık secdesi, dua eden kişinin düştüğünde secde ettiği iki secdedir [[practice/salah|Duası]] Ekleme, eksiklik ya da şüpheden. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 429} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 437} Ve onun için bir sözleşme tutuyordu [[person/abu-dawud-al-sijistani|Abu Davud]] Dua Kitabı'nda ardışık bölümler vardır: iki secdede unutkanlık, beş kez namaz kılınca ve iki ya da üç secdede şüphe ederse, bunu söyleyen en büyük varsayımına göre yapılır, taslimden sonra söylerse, taşahhud olmadan ikiye bölünür, otururken taşahhud'u söylemeyi unutursa ve her ikisinde de unutkanlık secdeleri Taşahhud ve Tasliem'dir. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 506}
@@ -36,3 +36,6 @@ Al-Hattabi'nin 430–436. sayfalarındaki yorumunun bir bölümü henüz okunmam
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta unutkanlığın unutkanlık olduğu ve doğal bir insan doğası olduğu belirtilir; Peygamber'in ise dua ederken kendi ülkesini unutarak uymayı unuttuğu belirtilir. Unutkanlığın ilk secdesi örnekleri belirtilir; bu, eylemde veya sözde duanın artmasıdır. {cite:islamenc 114/20781}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde 'Unutkanlığın Secdesi' olarak listelenmiş, 'Fıkıh ve İlkeleri, sonra İbadet Fıkıhı, sonra Dua, Unutkanlık Eğim, Okuma ve Şükran Verme' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Unutkanlığın Secdesi', Urduca'ya 'Unutkanlığın Secdesi', Fransızca'ya 'Prosternation de la distraction / l'oubli (Sujûd As-Sahw)', İspanyolcaya 'Suyud As-Sahu (postración del olvido)', Türkçe'ye 'Sehiv Secdesi (Yanılma Secdesi)' ve Endonezce'ye 'Sujud Sahwi' olarak çevrilmiştir. {cite:terminologyenc 8711}
