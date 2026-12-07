@@ -1,0 +1,10 @@
+id: person/al-umawi
+class: person
+label: { ar: "الأموي" }
+summary:
+  ar: "هو فقيه ولغوي مصري من أهل المحلة استقر في القاهرة. أتم تأليفه لكتاب مختصر ابن الحاجب في اللغات سنة 797 هـ، وله كتاب في التعريف برجال جامع الأمهات لابن الحاجب موجود في الرباط."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-58" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/laghat-makhtasr-ibn-al-hajab-c9a5f6149b28, note: "شاهد المصدر: له ⁦(لغات مختصر ابن الحاجب - خ)⁩ ناقص الأول أتمه تأليفا سنة 797 — vol. 6 p. 205", sources: [source/al-aalam] }

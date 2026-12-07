@@ -1,0 +1,10 @@
+id: person/al-hawdhi
+class: person
+label: { ar: "الحوضي" }
+summary:
+  ar: "يُعدّ الحوضي فقيهاً مالكيّاً وشاعراً من تلمسان، وله كتب منها نظم في العقائد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-57" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/tlemcen, note: "شاهد المصدر: من شعراء تلمسان — vol. 6 p. 195", sources: [source/al-aalam] }

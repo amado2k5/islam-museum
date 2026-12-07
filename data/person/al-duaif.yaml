@@ -1,0 +1,11 @@
+id: person/al-duaif
+class: person
+label: { ar: "الضعيف" }
+summary:
+  ar: "الضعيف مؤرخ من أهل الرباط بالمغرب، ولد ونشأ بها وتنقل في البلاد المغربية. ألف كتاباً في تاريخ الدولة العلوية حتى عام 1233، وترجم لنفسه فيه، ولم يعرف مكان وفاته ولا تاريخها على التحقيق."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-58" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/rabat, note: "شاهد المصدر: من أهل الرباط ⁦(بالمغرب)⁩ ولد ونشأ بها — vol. 6 p. 206", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarikh-al-dulah-al-sidh-0438ac91f36c, note: "شاهد المصدر: ومن كتبه ⁦(تاريخ الدولة السعيدة - خ)⁩ — vol. 6 p. 206", sources: [source/al-aalam] }

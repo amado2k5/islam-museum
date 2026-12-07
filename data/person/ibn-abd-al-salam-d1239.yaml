@@ -1,0 +1,13 @@
+id: person/ibn-abd-al-salam-d1239
+class: person
+label: { ar: "ابن عبد السلام" }
+summary:
+  ar: "عالم بالحديث ورحالة من درعة، سافر إلى فاس ورحل إلى المشرق مرتين. من كتبه المزايا فيما حدث من البدع في أم الزوايا، والرحلة الكبرى بخزانة تامجروت، وتوفي في الزاوية الناصرية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-58" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/daraa, note: "شاهد المصدر: من أهل درعة بالمغرب — vol. 6 p. 206", sources: [source/al-aalam] }
+  - { type: died_in, target: place/al-zauih-al-nasarih, note: "شاهد المصدر: وتوفي في الزاوية الناصرية بدرعة — vol. 6 p. 206", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-mazaia-fima-hadth-man-al-bad-fi-umm-a-59788d597e8e, note: "شاهد المصدر: من كتبه ⁦(المزايا فيما حدث من البدع في أم الزوايا)⁩ — vol. 6 p. 206", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-rahlah-al-kabri-47471f6413de, note: "شاهد المصدر: و ⁦(الرحلة الكبرى -خ)⁩ ، بخزانة تامجروت — vol. 6 p. 206", sources: [source/al-aalam] }

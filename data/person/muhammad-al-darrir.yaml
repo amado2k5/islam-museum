@@ -1,0 +1,10 @@
+id: person/muhammad-al-darrir
+class: person
+label: { ar: "محمد الضرير" }
+summary:
+  ar: "محمد الضرير مفسر وشاعر من أهل الإسكندرية، تعلّم في القاهرة وتوفي في مكة. له تفسير منظوم في عشرة مجلدات موجود في الظاهرية، سمّاه ⁦(تحفة الفقير في بعض ما جاء في التفسير)⁩."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tahfah-al-faqir-fi-bd-ma-ja-fi-al-tafsir-4bcb22c7a3c6, note: "شاهد المصدر: سماه ⁦(تحفة الفقير في بعض ما جاء في التفسير)⁩ — vol. 6 p. 146", sources: [source/al-aalam] }

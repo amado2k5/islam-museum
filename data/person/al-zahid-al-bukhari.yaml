@@ -1,0 +1,10 @@
+id: person/al-zahid-al-bukhari
+class: person
+label: { ar: "الزاهد البخاري" }
+summary:
+  ar: "كان الزاهد البخاري مفسراً من أهل بخارى ومفتياً أصولياً عارفاً بعلم الكلام، صنف كتاباً في تفسير القرآن قيل إنه أكثر من ألف جزء، وله رسالة بعنوان محاسن الإسلام."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/bukhara, note: "شاهد المصدر: من أهل بخارى — vol. 6 p. 191", sources: [source/al-aalam] }

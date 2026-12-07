@@ -1,0 +1,11 @@
+id: person/al-shanturini
+class: person
+label: { ar: "الشنتريني" }
+summary:
+  ar: "كان من أهل شنترين في غربي قرطبة، وسكن إشبيلية ورحل إلى مصر واليمن وجاور بمكة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-69" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/talqih-al-albab-ali-fadail-al-arab-d7594da6b1f7, note: "شاهد المصدر: من كتبه ⁦(تلقيح الألباب على فضائل الإعراب - ط)⁩ — vol. 6 p. 249", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-miar-fi-wazn-al-ashar-325e16e781c4, note: "شاهد المصدر: و ⁦(المعيار في وزن الأشعار - خ)⁩ — vol. 6 p. 249", sources: [source/al-aalam] }

@@ -1,0 +1,12 @@
+id: person/al-bannani
+class: person
+label: { ar: "البناني" }
+summary:
+  ar: "هو من العلماء بالحديث ومن أهل فاس، توفي عن سن عالية، وانقرض عقبه في حدود سنة 1200 هـ حسب مقدمة الفتح. له كتاب في معاني الوفاء رُئي منه المجلد الثامن في خزانة الكلاعي، وكتاب في فضائل الحرمين ومجلدان في شرح الشفاء في خزانة الرباط."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-58" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/mani-al-wafa-bamani-al-aktafa-37c7a92c0487, note: "شاهد المصدر: له ⁦(معاني الوفاء بمعاني الاكتفاء - خ)⁩ رأيت منه المجلد الثامن في خزانة للكلاعي — vol. 6 p. 205", sources: [source/al-aalam] }
+  - { type: authored, target: work/fadail-al-harmin-113e955a0209, note: "شاهد المصدر: وكتاب في ⁦(فضائل الحرمين - خ)⁩ — vol. 6 p. 206", sources: [source/al-aalam] }
+  - { type: authored, target: work/laqt-nada-al-riad-01107f5a0db3, note: "شاهد المصدر: وله ⁦(لقط ندا الرياض - خ)⁩ في شرح الشفاء — vol. 6 p. 206", sources: [source/al-aalam] }

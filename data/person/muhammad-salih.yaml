@@ -1,0 +1,11 @@
+id: person/muhammad-salih
+class: person
+label: { ar: "الدكتور محمد صالح" }
+summary:
+  ar: "كان محمد صالح عالماً بالحقوق ومصري الجنسية، من أصل قرية ششت الأنعام في إيتاي البارود، وُلد في الإسكندرية وتعلم في القاهرة. تولى وكالة الجامعة وعمادة كلية الحقوق في القاهرة، وسكن في حلوان وتوفي بها، ومن مؤلفاته كتابا أصول التعهدات وشرح القانون التجاري المصري."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-60" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/asul-al-thadat-bdf7f992538a, note: "شاهد المصدر: له كتب، منها ⁦(أصول التعهدات - ط)⁩ — vol. 6 p. 210", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-qanun-al-tajari-al-masri-f7521736faec, note: "شاهد المصدر: و ⁦(شرح القانون التجاري المصري - ط)⁩ — vol. 6 p. 210", sources: [source/al-aalam] }

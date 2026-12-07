@@ -1,0 +1,13 @@
+id: person/ibn-malik-d672
+class: person
+label: { ar: "ابن مالك" }
+summary:
+  ar: "ابن مالك من الأئمة في علوم العربية، وُلد في جيان بالأندلس وانتقل إلى دمشق وتوفي فيها. من أشهر كتبه الألفية في النحو، وله تسهيل الفوائد، وأرجوزة الكافية الشافية في نحو ثلاثة آلاف بيت، ورسالة عدة الحافظ وعمدة اللافظ."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-64" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/jaen, note: "شاهد المصدر: ولد في جيان ⁦(بالأندلس)⁩ — vol. 6 p. 233", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: وانتقل إلى دمشق فتوفي فيها — vol. 6 p. 233", sources: [source/al-aalam] }
+  - { type: authored, target: work/tashil-al-fuaid-e8afcd2a5e70, note: "شاهد المصدر: وله ⁦(تسهيل الفوائد - ط)⁩ نحو — vol. 6 p. 233", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-kafih-al-shafih-5a012e87aed7, note: "شاهد المصدر: ⁦(الكافية الشافية - ط)⁩ أرجوزة في نحو ثلاثة آلاف بيت — vol. 6 p. 233", sources: [source/al-aalam] }

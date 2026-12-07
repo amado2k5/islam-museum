@@ -1,0 +1,10 @@
+id: person/ibn-al-mutawwaj
+class: person
+label: { ar: "ابن المتوج" }
+summary:
+  ar: "هو محمد بن عبد الوهاب بن المتوج بن صالح الزبيري، وله كتاب بعنوان إيقاظ المتغفل واتعاظ المتأمل."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-71" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/aiqaz-al-matghafl-wataz-al-mataml-c163df9cd430, note: "شاهد المصدر: له ⁦(إيقاظ المتغفل واتعاظ المتأمل)⁩ — vol. 6 p. 256", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/al-qanawi
+class: person
+label: { ar: "القنوي" }
+summary:
+  ar: "ألف القنوي رسالة في فضائل عبد الله بن عباس وفضائل الطائف بالطائف سنة 1149 هـ."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-61" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/rasalh-fi-fadail-abd-allah-ibn-abbas-waf-6d60fbaafb43, note: "شاهد المصدر: له ⁦(رسالة في فضائل عبد الله بن عباس وفضائل الطائف -خ)⁩ — vol. 6 p. 216", sources: [source/al-aalam] }

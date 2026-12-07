@@ -1,0 +1,10 @@
+id: person/al-tazi
+class: person
+label: { ar: "التازي" }
+summary:
+  ar: "فاضل مغربي من أهل تازة، وله كتاب نزهة الأخيار المرضيين في مناقب العلماء."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-71" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/nazhah-al-akhiar-al-mardiin-135aadf5f039, note: "شاهد المصدر: له (نزهة الأخيار المرضيين في مناقب العلماء — vol. 6 p. 255", sources: [source/al-aalam] }

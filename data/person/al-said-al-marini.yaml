@@ -1,0 +1,10 @@
+id: person/al-said-al-marini
+class: person
+label: { ar: "السعيد المريني" }
+summary:
+  ar: "هو من ملوك بني مرين في المغرب، بويع له بعد وفاة أبيه سنة 774 ه وهو طفل في الخامسة من عمره، وكفله الوزير أبو بكر بن غازي ابن الكاس، ثم خلع بابن عمه أحمد بن إبراهيم سنة 776 ه وغرب إلى الأندلس."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-59" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/bani-marin, note: "شاهد المصدر: من ملوك بني مرين في المغرب — vol. 6 p. 208", sources: [source/al-aalam] }

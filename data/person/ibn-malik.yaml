@@ -1,0 +1,10 @@
+id: person/ibn-malik
+class: person
+label: { ar: "ابن ملك" }
+summary:
+  ar: "كان ابن ملك فقيهاً حنفياً، وله كتب منها شرح الوقاية وشرح مصابيح السنة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-61" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-waqaih-c893a81b7205, note: "شاهد المصدر: منها ⁦(شرح الوقاية - خ)⁩ في شستربتي — vol. 6 p. 217", sources: [source/al-aalam] }

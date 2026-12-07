@@ -1,0 +1,12 @@
+id: person/muhammad-al-samali
+class: person
+label: { ar: "محمد السملالي" }
+summary:
+  ar: "محمد السملالي فقيه مالكي من تازموت في سوس بالمغرب، تلقى العلم عن أبيه وأخيه يبورك، وتولى قضاء الجماعة في جزولة قبيل وفاته. كانت له معرفة بالعلاج، ومن كتبه مجموعة فتاويه والرقى والعلاجات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-67" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/tazamut, note: "شاهد المصدر: من أهل ⁦(تازموت)⁩ في سوس — vol. 6 p. 240", sources: [source/al-aalam] }
+  - { type: authored, target: work/majmuh-fatauih-1135db78a71f, note: "شاهد المصدر: من كتبه ⁦(مجموعة فتاويه - خ)⁩ — vol. 6 p. 240", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-raqi-wallajat-16718706304c, note: "شاهد المصدر: و ⁦(الرقى والعلاجات - خ)⁩ — vol. 6 p. 240", sources: [source/al-aalam] }

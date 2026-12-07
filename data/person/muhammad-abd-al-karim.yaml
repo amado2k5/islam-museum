@@ -1,0 +1,11 @@
+id: person/muhammad-abd-al-karim
+class: person
+label: { ar: "محمد عبد الكريم" }
+summary:
+  ar: "محمد بن عبد الكريم الريفي الخطابي، من قبيلة ورياغل، ولد في أجدير قرب الحسيمة. زعيم الثورة الريفية في شمالي المغرب، أقام في مليلة فولي قضاءها، واعتقل في سجن كبالرزا سنة 1920، وقاتل الإسبان فظفر في معركة أنوال في يوليو 1921."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-61" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/ajdir, note: "شاهد المصدر: ولد في بلدة ⁦(أجدير)⁩ — vol. 6 p. 216", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/malila, note: "شاهد المصدر: وأقام في ⁦(مليلة)⁩ — vol. 6 p. 216", sources: [source/al-aalam] }

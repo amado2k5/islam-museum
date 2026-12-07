@@ -1,0 +1,11 @@
+id: person/al-mahdi-d169
+class: person
+label: { ar: "المهدي" }
+summary:
+  ar: "كان المهدي من خلفاء الدولة العباسية في العراق، وُلد في إيذج من كور الأهواز، وولي الخلافة سنة 158 هـ. أقام عشر سنين وشهرا، ومات في ماسبذان صريعا عن دابته في الصيد. بنى جامع الرصافة، ويُقال إنه أجاز شاعرا بخمسين ألف دينار."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-61" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/izeh, note: "شاهد المصدر: ولد بإيذج ⁦(من كور الأهواز)⁩ — vol. 6 p. 221", sources: [source/al-aalam] }
+  - { type: died_in, target: place/masabadhan, note: "شاهد المصدر: ومات في ماسبذان، صريعا عن دابته في الصيد — vol. 6 p. 221", sources: [source/al-aalam] }

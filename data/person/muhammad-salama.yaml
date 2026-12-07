@@ -1,0 +1,11 @@
+id: person/muhammad-salama
+class: person
+label: { ar: "محمد سلامة" }
+summary:
+  ar: "محمد سلامة، وُلد في سنجلف من قرى المنوفية وسكن القاهرة، تعلّم بالأزهر ثم بدار العلوم وتوفي بها، كان مدرّسًا للشريعة الإسلامية بمدرسة الحقوق بمصر، وألف كتاب مباحث المرافعات مع محمد زيد الأبياني."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/sanjalf, note: "شاهد المصدر: ولد في ⁦(سنجلف)⁩ من قرى ⁦(المنوفية)⁩ — vol. 6 p. 147", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/cairo, note: "شاهد المصدر: وسكن القاهرة، فتعلم بالأزهر — vol. 6 p. 147", sources: [source/al-aalam] }

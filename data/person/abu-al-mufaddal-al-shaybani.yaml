@@ -1,0 +1,10 @@
+id: person/abu-al-mufaddal-al-shaybani
+class: person
+label: { ar: "أبو المفضل الشيباني" }
+summary:
+  ar: "كان أبو المفضل الشيباني من أهل الكوفة، ونزل بغداد وحدث بها. اتُهم بوضع الحديث، وله كتاب الأمالي في الحديث."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-62" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/kufa, note: "شاهد المصدر: من أهل الكوفة — vol. 6 p. 226", sources: [source/al-aalam] }

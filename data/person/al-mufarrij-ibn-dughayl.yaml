@@ -1,0 +1,10 @@
+id: person/al-mufarrij-ibn-dughayl
+class: person
+label: { ar: "المفرج بن دغفل" }
+summary:
+  ar: "كان المفرج بن دغفل أمير بني طيء وسائر العرب بأرض فلسطين، وكان عدوًا للفاطميين وقريبًا من دار مملكتهم، يهددهم كل يوم."
+provenance: { layer: own-research, source: "Muhammad Kurd Ali, Khitat al-Sham", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-khitat-sham-kurd-ali-4" }
+sources: [source/khitat-sham-kurd-ali-1925]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/bani-ti, note: "شاهد المصدر: المفرج بن دغفل امير بني طيء — vol. 1 p. 259", sources: [source/khitat-sham-kurd-ali-1925] }
