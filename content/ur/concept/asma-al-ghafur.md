@@ -2,8 +2,8 @@
 id: concept/asma-al-ghafur
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-ghafur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-ghafur.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام "الغفیر - الغفار" کو اس طرح بیان کیا گیا ہے کہ وہ اپنے بندوں کو ان کے گناہوں کی برائی سے بچاتا ہے، ان کے لیے سزا نہیں دیتا، اور ان پر اپنی رحمت اور شفقت کا پردہ ظاہر کرتا ہے۔ اس میں ابن تیمیہ، ابن القیم اور السعدی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ اکثر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، اس کا ذکر کرتے ہیں {cite:islamenc 104/1565}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-42-5|42:5]]، [[passage/quran-15-49|15:49]]، [[passage/quran-42-23|42:23]] {cite:islamenc 104/1565}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندراج کو "الغفور" کے طور پر درج کیا گیا ہے اور اسے "سب سے خوبصورت نام" کے طور پر درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں "الغفور ⁦(سب سے معاف کرنے والا)⁩"، اردو میں "بخشنا والا"، ترکی میں "الغفور" اور انڈونیشین میں "الجفور" ⁦(مہا پینگمپون)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176635}

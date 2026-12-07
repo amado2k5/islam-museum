@@ -2,8 +2,8 @@
 id: person/abd-al-rahman-ibn-mahdi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-rahman-ibn-mahdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/abd-al-rahman-ibn-mahdi.md}
 ---
 ## خلاصہ
 عبدالرحمن ابن مهدی ابن حسن، عظیم یادداشت نویس اور معروف عالم ابو سعید البصری، الازد کے آزاد کردہ آدمی، یا بعض کہتے ہیں کہ بنی المنیرہ کے آزاد شدہ؛ وہ سن 135 ہجری میں پیدا ہوئے، انہوں نے سفیان الثوری، ہشام الدستوئی، معاویہ ابن صالح، ابن ابی خلدہ، شبہ، سلیمان التمی اور دیگر کے بارے میں سنا۔ ابن المبارک، احمد، اسحاق، ابن المدینی، اور کئی دیگر نے ان سے روایت کی۔ {cite:tazkirat-al-huffaz j.1 p.305}
@@ -19,3 +19,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 الزرکلی نے اپنی سوانح عمری عبد الرحمن بن مہدی ابن حسن الانباری البصری، ابو سعید کے نام سے لکھی اور انہیں عظیم حدیث حفظ کرنے والوں میں شمار کیا۔ انہوں نے اس پر تصنیف کی اور اپنی زندگی کو سال 135 سے 198 ہجری ⁦(752–814 عیسوی)⁩ کے درمیان بیان کیا۔ {cite:al-aalam vol. 3 p. 339}
 
 ذکر ہے کہ وہ بغداد میں پیدا ہوئے، اور ان کی پیدائش اور موت بصرہ میں ہوئی، اور وہ الشافعی کا قول دیتے ہیں: "میں دنیا میں ان کا کوئی ہم پلہ نہیں جانتا۔" {cite:al-aalam vol. 3 p. 339}
+
+## 'نمایاں شخصیات کی موت' سے
+## تعریف
+عبدالرحمن بن مہدی کو بصری تنقیدی اسکول کا حصہ سمجھا جاتا ہے۔ {cite:tarikh-fallas-shamela-30111 reader page 28}
+
+## ان کی خبریں
+عبدالرحمن ابن مہدی نے انہیں اشعث ابن سوار کی حدیث پر لکھتے دیکھا۔ {cite:tarikh-fallas-shamela-30111 reader page 30}

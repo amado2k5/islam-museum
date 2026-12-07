@@ -2,9 +2,9 @@
 id: concept/mafhum
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mafhum.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/mafhum.md}
 ---
 ## خلاصہ
 قانونی نظریہ میں، ضمنی معنی ⁦(مافوم)⁩ وہ ہے جس کی طرف فارمولا اشارہ کرتا ہے بغیر اس جگہ کے جہاں کہا گیا ہے: کسی غیر ذکر شدہ چیز کے لیے فیصلہ، یا اس کی حالت۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اپوزیشن ⁦(خلافت کا تصور)⁩
 یہ اس کے برعکس فیصلہ دیتا ہے جو کہی نہیں جاتی، اور اسے خطاب کا حوالہ بھی کہا جاتا ہے۔ زیادہ تر فقہاء اسے صرف نام کے علاوہ قبول کرتے ہیں، جسے کچھ قبول کرتے ہیں۔ زیادہ تر حنفی اسے صرف شریعت کے الفاظ میں رد کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "مفوفہ" کے عنوان سے درج کیا ہے، جسے "فقہ اور اس کے اصول، پھر فقہ کے اصول، پھر الفاظ کے معنی اور استدلال" کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں "ضمنی/سمجھا گیا معنی"، اردو میں "سمجھ آہست، معنی، مطالبہ"، فرانسیسی میں "لا معنی" اور انڈونیشین میں "مکنا ترسیرات" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7337}

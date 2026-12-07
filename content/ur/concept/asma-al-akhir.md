@@ -2,8 +2,8 @@
 id: concept/asma-al-akhir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-akhir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-akhir.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام "دوسرے" کی تعریف اس کے بعد کچھ نہیں ہوتا، اور اس کے معنی کے بارے میں ابن تیمیہ اور سعدی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، اس کا ذکر کرتے ہیں {cite:islamenc 104/1582}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-57-3|57:3]] {cite:islamenc 104/1582}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الآخر" کے عنوان کے تحت درج کرتی ہے اور اسے "خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الاخیر" ⁦(آخری)⁩"، اردو میں "اخر"، ترکی میں "الاہیر"، اور انڈونیشی میں "الاخیر" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176563}

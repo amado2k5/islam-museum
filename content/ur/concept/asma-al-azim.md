@@ -2,8 +2,8 @@
 id: concept/asma-al-azim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-azim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-azim.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام "العظیم" کو اس شخص کے طور پر بیان کیا گیا ہے جو کمال، عظمت، غرور اور عظمت کی صفات کو مجسم کرتا ہے۔ وہ دلوں میں محبوب اور روحوں کی طرف سے احترام کا حامل ہے۔ وہ الخطبی، ابن تیمیہ، ابن القیم اور سعدی سے اقتباس کرتے ہیں اور کہتے ہیں کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے ان کا ذکر کیا ہے {cite:islamenc 104/1569}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-255|2:255]]، [[passage/quran-56-96|56:96]] {cite:islamenc 104/1569}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اینڈ ڈکشنریز اس اندراج کو "العظیم" کے عنوان سے درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "العظیم"، اردو میں "عظیم"، ترکی میں "العظیم"، اور انڈونیشی میں "العزیم" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176637}

@@ -2,8 +2,8 @@
 id: concept/amama
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/amama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/amama.md}
 ---
 ## خلاصہ
 زبان میں پگڑی اس لباس کو کہا جاتا ہے جو سر پر دائرے میں پہنا جاتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11807}.
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 صفائی کے احکامات 'مسح' میں، سجدہ 'سجود' میں، اور احرام 'اہرام' میں زیر غور آتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11812}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "ٹربن" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "ٹربن"، اردو میں "پگڑی، پگڑی"، فرانسیسی میں "ٹربن"، اور انڈونیشین میں "سربان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 64582}

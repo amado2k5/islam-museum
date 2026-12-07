@@ -2,8 +2,8 @@
 id: person/ibn-al-mutazz
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-al-mutazz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/ibn-al-mutazz.md}
 ---
 
 ## جائزہ
@@ -14,3 +14,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## ادب
 المسعودی انہیں ایک فصیح ادبی شخصیت اور فطری شاعر کے طور پر بیان کرتے ہیں، جن کا اسلوب آسان ہے، ان کی گفتگو ہموار ہے، اور معانی ایجاد کرنے کی غیر معمولی صلاحیت ہے۔ {cite:muruj-al-dhahab p. 650-651}
+
+## "العلم" سے
+
+الزرکلی انہیں تخلیقی شاعر اور دن و رات کا جانشین کہتے ہیں۔ {cite:al-aalam vol. 4 p. 118} وہ بغداد میں پیدا ہوئے اور بلیغ بدو لوگوں سے بات کرتے اور ان سے سیکھتے تھے۔ {cite:al-aalam vol. 4 p. 118}
+
+انہوں نے کتابیں تصنیف کیں، جن میں "الزہر و الرياض" اور "البدیع" شامل ہیں۔ {cite:al-aalam vol. 4 p. 118} ان کے دور حکومت میں خلافت المقتدر العباسی کے پاس چلی گئی، جو دن رات خلافت میں رہے، پھر المقتدر کے بیٹوں نے ان پر حملہ کیا اور انہیں معزول کر دیا۔ {cite:al-aalam vol. 4 p. 118}

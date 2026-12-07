@@ -2,8 +2,8 @@
 id: concept/unutha
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/unutha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/unutha.md}
 ---
 ## تعریف
 نسوانیت مردانگی سے مختلف ہے، اور نسوانیت مردانہ سے مختلف ہے، اور یہ نسوانیت کی جمع ہے۔ نسوانیت میں حسی علامات جیسے حیض ہوتے ہیں، اور معنوی علامات جیسے مزاج۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3568}
@@ -45,3 +45,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 - اونٹوں پر زکوات: بنیادی زکات خواتین ہیں، اور ابن اللبن مالکیوں، شافعیوں اور حنبلیوں کے مطابق جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
 - قربانی: شافعی معروف نظریے میں یاد کے ذریعے قربانی کو زیادہ مناسب سمجھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
 - دیہ: اونٹوں کی 'مقام' فقہاء کے مطابق تمام خواتین ہوتی ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3591}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "نسوانیت" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "نسوانیت" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 72464}

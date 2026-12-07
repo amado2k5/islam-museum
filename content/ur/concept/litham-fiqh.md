@@ -2,8 +2,8 @@
 id: concept/litham-fiqh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/litham-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/litham-fiqh.md}
 ---
 ## خلاصہ
 زبان میں، 'لیتھم' منہ یا ہونٹ کے اوپر نقاب کے لیے استعمال ہوتا ہے، جمع 'لتھم'، 'تلتم' کا مطلب ہے پردہ سخت کرنا، اور 'الملتم' اس کی جگہ ہے، جو ناک اور اس کے ارد گرد ہے؛ فقہاء کا استعمال اس سے مختلف نہیں ہوتا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}. نقاب وہ ہے جو عورت اپنے سر اور خیرخواہوں کو ڈھانپنے کے لیے پہنتی ہے، جبکہ خیمار وہ ہے جسے عورت اپنے سر کو ڈھانپنے کے لیے استعمال کرتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ ٹیگ پردہ کو اس طرح بیان کرتا ہے کہ وہ منہ یا ناک کو ڈھانپتا ہے، جیسے لباس، نقاب یا اسی طرح کا لباس، اور وضاحت کرتا ہے کہ یہ منہ اور ناک کو کسی لباس یا اسی طرح کے لباس جیسے ماسک سے ڈھانپنا ہے۔ اس میں لکھا ہے کہ احرام میں عورت کو نقاب نہیں پہننا چاہیے کیونکہ اس کا احرام اس کے چہرے پر ہوتا ہے، اور اگر مرد اس کے پاس سے گزریں تو وہ اس کے چہرے کو وہی چیز سے ڈھانپتے ہیں جو اسے ڈھانپتی ہے۔ احرام میں مرد کو اس سے صرف ضرورت کے سوا منع کیا جاتا ہے۔ زبان میں ذکر ہے کہ یہی وہ چیز ہے جو ناک اور اس کے ارد گرد کو ڈھانپتی ہے۔ {cite:islamenc 105/1684}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "لیتھم" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بندی کیا ہے۔ اس کا عنوان انگریزی میں "ماسک/ویل"، اردو میں "نقاب"، فرانسیسی میں "Voilette"، ہسپانوی میں "Embozar"، اور انڈونیشین میں "Masker" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7178}

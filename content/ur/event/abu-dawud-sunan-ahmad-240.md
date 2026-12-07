@@ -2,11 +2,22 @@
 id: event/abu-dawud-sunan-ahmad-240
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/abu-dawud-sunan-ahmad-240.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/event/abu-dawud-sunan-ahmad-240.md}
 ---
+## خلاصہ
+ابو داوود السجستانی 0202 ہجری / 817 ہجری میں پیدا ہوئے اور شوال میں 0275 ہجری میں وفات پائی۔ "السنان" ان چھ کتابوں میں سے ایک ہے جن پر اہل السنہ کا انحصار ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} کہا جاتا ہے کہ انہوں نے 'سنان' مرتب کیا اور امام احمد کو پیش کیا، جنہوں نے ان کی نمازیں طلب کیں اور اس کی منظوری دی۔ {cite:tarikh-islam-dhahabi p. 359}
+
+## احمد ابن حنبل کو سنت کی پیشکش
+الذاہبی رپورٹ کو 'کہا گیا' کی صورت میں پیش کرتا ہے تاکہ وہ اسے روک نہ دے۔ {cite:tarikh-islam-dhahabi p. 359} اسلامی انسائیکلوپیڈیا کے مطابق کہا جاتا ہے کہ انہوں نے 'سنان' احمد ابن حنبل کو پیش کیا، جس نے اسے منظور کیا۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} ذکر ہے کہ ابو داؤد نے احمد بن حنبل کے تحت فقہ کی تعلیم حاصل کی، کچھ عرصہ ان کے ساتھ رہے، اور ان کے صحابہ کے ممتاز علماء میں شامل تھے۔ {cite:tarikh-islam-dhahabi p. 360} رپورٹ کو پریزنٹیشن کے سال کے طور پر ذکر نہیں کیا گیا، اور نہ ہی اس میں شرکاء کا نام دیا گیا ہے۔ {cite:tarikh-islam-dhahabi p. 359}
+
+## سنت احادیث اور الظہابی کی شرح کی تعداد
+ابن داسا نے ابو داوود کو سنا کہ انہوں نے پانچ لاکھ حدیث میں سے "سنان" کا انتخاب کیا۔ {cite:tarikh-islam-dhahabi p. 360} انہوں نے کہا کہ اس میں چار ہزار آٹھ سو حدیث جمع کی گئی ہیں۔ {cite:tarikh-islam-dhahabi p. 360} انہوں نے کہا کہ انہوں نے صحیح اور ان سے مشابہت رکھنے والی چیزوں کا ذکر کیا۔ {cite:tarikh-islam-dhahabi p. 360} الذاہبی نے تبصرہ کیا کہ وہ ظاہری کمزوروں کی وضاحت کرتے ہیں اور ممکنہ کمزوروں کے بارے میں خاموش رہتے ہیں، اور جو وہ خاموش رہتے ہیں وہ ان کے مطابق ضروری نہیں کہ اچھا ہو۔ {cite:tarikh-islam-dhahabi p. 360}
+
+## پچھلا متن
+
 ## جائزہ
 کہا جاتا ہے کہ ابو داوود نے یہ سنت تصنیف کی اور اسے امام احمد کو پیش کیا، جنہوں نے اس کی تعریف کی اور اسے منظور کیا {cite:tarikh-islam-dhahabi p. 359}; چونکہ احمد 241 میں وفات پا گئے، اس لیے فیس اس سال سے پہلے ریکارڈ کی گئی۔
 
 ## پانچ لاکھ سے چار ہزار آٹھ سو تک
-ابن داسا نے سنا کہ میں نے رسول اللہ وسلم کی طرف سے پانچ لاکھ روایات لکھی اور جو میں نے سنت میں شامل کیا وہ منتخب کیا—چار ہزار آٹھ سو روایات—اور صحیح روایات اور ان سے مشابہت رکھنے والی یا قریب ترین روایات کا ذکر کیا {cite:tarikh-islam-dhahabi p. 360}. وہ پہلے شخص تھے جنہوں نے روایات کے لیے ان کی اہمیت پر تفصیلی نوٹس شامل کیے، جس سے ان کے شاگرد الترمذی پر زیادہ منظم تنقید کی راہ ہموار ہوئی {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+ابن داسا نے سنا کہ میں نے رسول اللہ کی طرف سے پانچ لاکھ روایات لکھی اور جو میں نے سنت میں شامل کیا وہ منتخب کیا—چار ہزار آٹھ سو روایات—اور صحیح روایات اور ان سے مشابہت رکھنے والی یا قریب ترین روایات کا ذکر کیا {cite:tarikh-islam-dhahabi p. 360}. وہ پہلے شخص تھے جنہوں نے روایات کے لیے ان کی اہمیت پر تفصیلی نوٹس شامل کیے، جس سے ان کے شاگرد الترمذی پر زیادہ منظم تنقید کی راہ ہموار ہوئی {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.

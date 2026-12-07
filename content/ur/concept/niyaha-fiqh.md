@@ -2,8 +2,8 @@
 id: concept/niyaha-fiqh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/niyaha-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/niyaha-fiqh.md}
 ---
 ## خلاصہ
 زبان میں، رونا کا مطلب ہے زور سے رونا جیسے چیخنا، اور فقیہ کی تعریفیں مختلف ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
@@ -33,3 +33,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 نوحہ کا کارڈ اس طرح تعریف کیا جاتا ہے کہ آفت کے وقت رونا اور رونا اور نوحہ کرنا، یعنی مرحوم کی خوبیوں کی فہرست دینا، اور یہ اسے بڑے گناہوں میں شمار کرتا ہے اور خدا کے حکم پر پریشانی اور ناراضگی کی علامت ہے۔ {cite:islamenc 114/22543}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "روئیا" کے طور پر درج کرتا ہے اور اسے "دیگر" کے تحت درجہ بندی کرتا ہے۔ اس کا عنوان انگریزی میں "روائیاں"، اردو میں "نوہا کرنا"، اور انڈونیشین میں "رتاپان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7114}

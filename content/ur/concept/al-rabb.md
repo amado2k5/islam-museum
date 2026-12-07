@@ -2,8 +2,8 @@
 id: concept/al-rabb
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/al-rabb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/al-rabb.md}
 ---
 ## خلاصہ
 عربی زبان میں "خداوند" مختلف معانی میں آتا ہے، جن میں وہ مالک جس کی اطاعت کی جاتی ہے، جو کسی چیز کو مصالحت کرتا ہے، اور کسی چیز کا مالک شامل ہیں، جو سب ان تین معانی کی طرف اشارہ کرتے ہیں۔ الطبری نے اپنے "رب جہانوں" کی تشریح میں تین معانی کو یکجا کیا، کہا: اللہ وہ مالک ہے جس کا کوئی برابر نہیں، اصلاح پسند اپنی مخلوق کو اپنی برکتوں سے حکم دیتا ہے، اور مالک جو تخلیق اور حکم کا مالک ہے۔ {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں 'رب دنیا' کا نام 'مالک' کے طور پر بیان کیا گیا ہے، یعنی وہ مالک جو دوسروں کو اصلاح کرتا ہے اور اپنی تمام مخلوقات کو انتظام اور مختلف برکتوں کے ذریعے پروان چڑھاتا ہے۔ اس میں الطبری کا حوالہ دیا گیا ہے، جس میں کہا گیا ہے کہ ابن تیمیہ اور الشربسی ناموں میں ذکر ہیں {cite:islamenc 104/1637}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-1-2|1:2]]، [[passage/quran-2-131|2:131]]، [[passage/quran-5-28|5:28]] {cite:islamenc 104/1637}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الرب" کے عنوان کے تحت درج کرتی ہے اور اسے "سب سے خوبصورت ناموں" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "اررب ⁦(رب)⁩"، اردو میں "رب"، ترکی میں "اررب"، اور انڈونیشین میں "ار-راب" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 177172}

@@ -2,8 +2,8 @@
 id: concept/mafqud
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mafqud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/mafqud.md}
 ---
 
 ## خلاصہ
@@ -44,3 +44,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اس کی شکل و صورت کا اس کے پیسے پر اثر
 حنفیوں کے مطابق، گمشدہ شخص اپنی بیوی اور بچوں سے وہ رقم واپس نہیں لیتا جو اس نے قاضی کی اجازت سے خرچ کی؛ وہ جو بیچا اس کی ضمانت دیتا ہے اور جو باقی ہے اسے وارثوں کے ہاتھ میں لیتا ہے۔ مالکیوں اور شافعیوں کے مطابق، وہ اپنی تمام جائیداد واپس لے لیتا ہے، حتیٰ کہ تقسیم کے بعد بھی۔ حنبلیوں کے مطابق، وہ اپنی جائیداد میں سے جو ملتا ہے لیتا ہے اور جو کھویا جاتا ہے وہ وارثوں کو وصیت کے مطابق جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14842}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "گمشدہ" کے طور پر درج کرتی ہے اور اسے "فقہ اور اس کے اصول، پھر گمشدہ کی وراثت" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "گمشدہ/گمشدہ" اور اردو میں "گمشدہ" ⁦(گمشدہ)⁩ کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7336}

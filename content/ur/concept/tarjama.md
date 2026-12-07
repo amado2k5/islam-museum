@@ -2,8 +2,8 @@
 id: concept/tarjama
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tarjama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tarjama.md}
 ---
 ## خلاصہ
 ترجمہ زبان کے علاوہ کسی اور زبان میں گفتگو کی منتقلی ہے، اور اس کے احکام نماز، شادی، طلاق، عدلیہ اور قرآن کی تعلیم میں مختلف ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4937} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4938}
@@ -25,3 +25,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## عدلیہ میں ترجمہ
 ایک قاضی اکثریتی فقہاء کے مطابق سوانح نگار مقرر کر سکتا ہے۔ حنفیوں اور حنبلیوں کے مطابق سوانح نگاروں کی تعداد ایک ہی روایت میں برابر ہے؛ مالکیوں کے مطابق، اگر قاضی اسے مرتب کرے تو ایک کافی ہے؛ اور شافعی اور حنبلی کے مطابق، شافعی اور حنبلی مکتب میں سوانح حیات گواہی ہے، اس لیے گواہی کے لیے شرائط ضروری ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4945} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4946}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "ترجمہ" کے عنوان سے پیش کرتی ہے اور اسے "دیگر" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "ترجمہ"، اردو میں "ترجمہ"، فرانسیسی میں "ترجمہ ⁦(ترجامہ)⁩"، ہسپانوی میں "Traducción"، ترکی میں "Tercüme"، اور انڈونیشین میں "Terjemahan" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 649}

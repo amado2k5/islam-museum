@@ -2,8 +2,8 @@
 id: concept/intisab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/intisab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/intisab.md}
 ---
 ## تعریف
 وابستگی لسانی طور پر اس کا مطلب ہے 'اگر وہ خود کو فلاں شخص سے منسوب کرے' تو وہ خود کو اس سے منسوب کرے۔ نسب رشتہ داری ہے، اور یہ آباؤ اجداد، قبائل، ممالک اور پیشوں سے متعلق ہو سکتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3434}
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - کسی دستکاری، قبیلہ یا گاؤں جیسے القرشی، بخاری اور القرطبی سے وابستگی جائز ہے، اور یہ امت کا اتفاق رائے ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
 - لعنت زدہ کے بیٹے کی نسل: حکمران اپنے والد سے اپنی نسل کا انکار کرتا ہے اور لعنت زدہ کے بعد اسے اپنی ماں تک واپس تلاش کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
 - ماں کی طرف سے رشتہ داری کے فیصلے وراثت، سرپرستی، شادی، شادی، شادی اور سفر کے حوالے سے ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'وابستگی' کے طور پر درج کیا ہے اور اسے 'دیگر' کے تحت درجہ بندی کیا ہے۔ اس کا عنوان انگریزی میں 'وابستگی'، اردو میں 'نساب کرنا' اور انڈونیشین میں 'برناساب' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 3549}

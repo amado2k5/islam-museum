@@ -2,8 +2,8 @@
 id: concept/tasbih-glorification
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tasbih-glorification.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tasbih-glorification.md}
 ---
 ## خلاصہ
 تسبیح اللہ کی تمام نقائص سے بالاتر ہے، اور اس کا مطلب یاد، دعا اور حمد ہے۔ بنیادی اصول یہ ہے کہ ہر وقت سفارش کی جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5051} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5052}
@@ -33,3 +33,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## تفسیرِ طبری میں
 میں [[passage/quran-2-30|آیت 30]] الطبری وضاحت کرتے ہیں کہ 'اللہ کو اپنی حمد سے تسبیح کرو' کہ عربوں میں خدا کی تسبیح کی اصل وجہ یہ ہے کہ وہ ان صفات سے تسبیح کریں جو اس کی صفات میں نہیں ہیں، اور ان میں سے ہر خدا کی یاد جلال اور دعا ہے۔ کہا جاتا ہے کہ جلال فرشتوں کی نماز ہے؛ قتادہ سے روایت آتی ہے کہ یہ معروف جلال ہے، اور الصدی سے کہ یہ نماز ہے۔ وہ 'ہم تمہارے لیے مقدس کرتے ہیں' کو تطہیر اور جلال کے طور پر بیان کرتے ہیں۔ {cite:tafsir-tabari-shakir-v01 p. 471} {cite:tafsir-tabari-shakir-v01 p. 476}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'تصبیح' کے طور پر درج کیا ہے اور اسے 'فضائل اور آداب، پھر دعاؤں اور یادوں کی فقہ، اور آخر میں مطلق یادیں' کے طور پر درجہ بندی کی ہے۔ اس کا عنوان انگریزی میں 'اللہ کی تسلیٖم'، اردو میں 'بیان کرنا'، فرانسیسی میں 'تسبیح'، ترکی میں 'تسبیح اتمک'، اور انڈونیشین میں 'تسبیح' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 36620}

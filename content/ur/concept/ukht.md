@@ -2,8 +2,8 @@
 id: concept/ukht
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ukht.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ukht.md}
 ---
 ## تعریف
 بہن (ukht)۔ بہن وہ شخص ہے جو ایک ہی والد اور والدہ یا ان میں سے کسی ایک کے ہاں پیدا ہوا ہو؛ یہ لفظ بہن کے لیے لفظ یا ظرف کے لیے بھی استعمال ہو سکتا ہے، اور قانونی استعمال لغت سے مختلف نہیں ہے۔ دودھ والی بہن وہ شخص ہے جس کی ماں نے آپ کو دودھ پلایا ہو، یا اپنی ماں کو دودھ پلایا ہو، یا جس نے آپ کے ساتھ ایک عورت کو دودھ پلایا ہو، یا کسی اکیلے مرد کی بیوی ہو جس نے آپ کو دودھ پلایا ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ریزرویشن میں، بہن بھائی سے پہلے آتی ہے، ماں کے بعد آتی ہے، اور غیر حنفی اسکولوں میں والد کے بعد آتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
 ماں کی طرف سے بہن، حکم میں دیگر رشتہ داروں کی طرح، سوائے وراثت کے: وہ صرف مقررہ حصے کے ساتھ وراثت پاتی ہے، وراثت سے نہیں؛ ماں کے مرد بھائی کے ساتھ وہ برابر تقسیم کرتی ہے اور اس کے ساتھ بھی لے جاتی ہے؛ اس سے وراثت میں ملنے والی کوئی بھی اولاد مرد وارث کی طرف سے ممنوع ہے، جیسے کہ والد یا دادا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
 دودھ والی بہن: دیکھو، بہن۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو 'بہن' کے طور پر درج کرتی ہے، جسے 'فقہ اور اس کے اصول، پھر وراثت، پھر وہ جن کے مقررہ ذمہ داریاں ہیں' کے تحت درجہ بندی کی گئی ہے۔ اس کا عنوان انگریزی میں 'سسٹر'، اردو میں 'بہن'، فرانسیسی میں 'سور'، ہسپانوی میں 'ہرمانا'، اور انڈونیشین میں 'ساؤدرا پرمپوان' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 613}

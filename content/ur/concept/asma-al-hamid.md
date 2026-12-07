@@ -2,8 +2,8 @@
 id: concept/asma-al-hamid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-hamid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-hamid.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں 'الحمید' نام کو اس نام کے طور پر بیان کیا گیا ہے جو تمام حمد اور کمالات کی نشاندہی کرتا ہے۔ وہ اپنی ذات، ناموں، صفات اور اعمال میں کامل ہونے کی وجہ سے تعریف کے مستحق ہے۔ اس میں الخطبی، ابن تیمیہ، ابن القائم، اور السعدی سے بھی حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں اس کا ذکر کرتے ہیں {cite:islamenc 104/1593}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-267|2:267]]، [[passage/quran-11-73|11:73]]، [[passage/quran-14-8|14:8]] {cite:islamenc 104/1593}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الحمید" کے طور پر درج کرتا ہے اور اسے "خوبصورت ناموں" کے تحت درجہ بندی کرتا ہے۔ اس کا عنوان انگریزی میں "الحمید" ⁦(قابل تعریف)⁩"، اردو میں "قابل تعریف"، ترکی میں "الحمید" اور انڈونیشین میں "الحمید" ⁦(مہا ترپوجی)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 177162}

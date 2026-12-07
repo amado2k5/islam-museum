@@ -2,8 +2,8 @@
 id: concept/ijza
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ijza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ijza.md}
 ---
 ## خلاصہ
 زبان میں، کفایت اور افزودگی۔ اسلامی قانون میں، یہ عمل کی کفایت ہے جو ارادے سے بڑھ کر ہو، چاہے اس میں کوئی اضافی اضافہ نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1594}
@@ -13,3 +13,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## عبادت میں
 عمل اس صورت میں جائز سمجھا جاتا ہے جب اس میں حنبلیوں کے مطابق اپنی شروط، ستون اور ذمہ داریاں یکجا ہوں، اس لیے وضو کے لیے بغیر سنت اور تجویز کردہ اعمال کی ادائیگی کافی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1595} پانی سے تطہیر میں، سات پانیوں میں سے کسی ایک سے تطہیر کافی ہے، چاہے پانی اکثریت کے مطابق دوسروں کی ملکیت ہی کیوں نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1595} یہ تفصیل فقہ کی کتابوں کے وضو اور تطہیر کے ابواب میں بیان کی گئی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1595}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "اجازہ" کے عنوان سے پیش کرتا ہے، جسے "فقہ اور اس کے اصول، پھر فقہ کے اصول، پھر قانونی احکام" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں ترجمہ ہے "فرض کی مناسب/کافی تکمیل"، اردو میں "جز" ⁦(کسی چیز کے اجزاء جو کافی ہے)⁩"، اور انڈونیشین میں "کیب سہان" کے طور پر۔ {cite:terminologyenc 75223}

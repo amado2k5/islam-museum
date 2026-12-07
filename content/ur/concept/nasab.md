@@ -2,8 +2,8 @@
 id: concept/nasab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/concept/nasab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/nasab.md}
 ---
 ## خلاصہ
 زبان میں، نسب کا ایک فعل اسم ہے؛ کہا جاتا ہے کہ اسے اس کے والد سے منسوب کیا جاتا ہے، یعنی اس کا اس سے منسوب کرنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15653}
@@ -33,3 +33,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 اگر یہ ممکن نہ ہو، مثلا اگر کوئی مراکشی مشرقی عورت سے شادی کرے اور دونوں اپنے وطن سے نہ جائیں، تو وہ چھ ماہ یا اس سے زیادہ بچے کے بغیر بچہ پیدا کرے گی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15660}
 شافعیوں نے کہا کہ بیوی کو بستر سمجھا جاتا ہے جب وہ اس کے ساتھ اکیلی ہو؛ اگر وہ بچے کو جنم دے تو بچے کو گوشہ نشینی کا حق حاصل ہے چاہے وہ جنسی تعلق کو قبول نہ کرے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
 حنفیوں کے مطابق، یہ کافی ہے کہ نکاح کا معاہدہ بغیر کسی مکمل کے درست معاہدے میں ہو۔ اگر کوئی مراکشی ایک سال کے اندر مشرقی عورت سے شادی کرے اور وہ شادی کے چھ ماہ بعد بچے کو جنم دے دے، تو بچہ اس کا حق دار ہے، جیسا کہ ابن عابدین کے حاشیے کے نوٹس میں ذکر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اور لغات نے اس اندراج کو 'نسب' کے تحت درج کیا ہے اور اسے 'دیگر' کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں 'Lineage'، فرانسیسی میں 'Filiation / Lignée'، ہسپانوی میں 'Nasab (genealogía)'، اور انڈونیشین میں 'Nasab' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 1148}

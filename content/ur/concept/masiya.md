@@ -2,8 +2,8 @@
 id: concept/masiya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/masiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/masiya.md}
 ---
 ## خلاصہ
 لسانیات میں، گناہ اطاعت سے انحراف اور حکم کی نافرمانی ہے، اور اصطلاحات میں، یہ ایک ممنوعہ عمل ہے جو خاص طور پر ارادہ کیا گیا ہو، اور یہ ایک غلطی ہے جو خود ایک غیر ارادی عمل ہے، بلکہ یہ کرنے والے سے ایک جائز عمل کے ذریعے جڑا ہوا ہے جو اس نے ارادہ کیا ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14768}
@@ -25,3 +25,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 توبہ کے احکامات 'توبہ' میں الٹ گئے ہیں، جن میں 'ڈھانپنے' میں شامل ہے، 'سفر' میں سفر، زکات 'زکوات' میں، اوقاف 'اوقاف' میں، اور عہد 'عہدوں' میں شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14777} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14779}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "نافرمانی" کے عنوان سے درج کیا ہے، اور اسے "عقیدہ، پھر خدا قادر مطلق پر ایمان، پھر الہیات کی توحید" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "نافرمانی"، اردو میں "نافرمانی"، فرانسیسی میں "[Acte de] Désobéissance"، اور انڈونیشین میں "Maksiat" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 14897}

@@ -2,8 +2,8 @@
 id: concept/idtiba
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/idtiba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/idtiba.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 ٹیگ کارڈ میں طائف کے حاجی کو محرم میں وہ شخص بتایا گیا ہے جو اپنے دائیں بغل کے نیچے سے اپنی چادر میں داخل ہوتا ہے، اپنی نوک بائیں کندھے پر ڈال کر دائیں کندھے کو ظاہر کرتا ہے۔ یہ اسے طواف القدر کی سنت سمجھتا ہے۔ اس میں یہ بھی ذکر ہے کہ وہ ساتوں راؤنڈز میں موجود ہوتا ہے، اور جب طائف ختم ہوتا ہے تو وہ اپنا کندھا ڈھانپتا ہے اور اپنی چادر بھیجتا ہے {cite:islamenc 105/1644}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندراج کو "ادتیبہ" کے طور پر درج کیا گیا ہے، جس میں اسے "فقہ اور اس کے اصول، پھر عبادت کی فقہ، پھر حج و عمرہ، پھر عمرہ کی تفصیل" کے تحت درجہ بندی کی گئی ہے۔ اس کا عنوان انگریزی میں ترجمہ ہوتا ہے "دائیں کندھے کو ظاہر کرنا"، اردو میں "دائیں کندھے کو کھلا چھوڑنا"، فرانسیسی میں "Montrer le bras nu"، ہسپانوی میں "Descubrir el hombro derecho durante el Tawaf"، اور انڈونیشین میں "Menyimpangkan Selendang" کے طور پر۔ {cite:terminologyenc 4744}

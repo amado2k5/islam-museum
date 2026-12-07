@@ -2,8 +2,8 @@
 id: concept/udhr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/udhr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/udhr.md}
 ---
 ## خلاصہ
 زبان میں، 'بہانہ' وہ بہانہ ہے جو خود کو معاف کرنے کے لیے استعمال کیا جاتا ہے، اور اس کا مطلب ہے الزام ختم کرنا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11526}. یہ کنسیشن سے جڑا ہوا ہے، جو کہ ممنوعہ مقصد کے وجود میں بہانے کے طور پر قانون سازی کی گئی تھی، اور معافی سے، جو گناہ کی معافی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11526} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11527}.
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 ہر عذر کی تفصیلات اس کی مناسب جگہ پر یاد رکھیں: تطہیر اور نماز، نماز، جمعہ کی نماز، جماعت، روزہ، حج، اعتکاف، جبر، جہالت اور بھولنا، پیشگی عمل، اور جہاد۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11538}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "عذر" کے عنوان سے درج کیا ہے، اور اسے "فقہ اور اس کے اصول، پھر فقہ کے اصول، پھر قانونی احکامات" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "عذر"، اردو میں "عذر"، اور انڈونیشین میں "اوزور" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6513}

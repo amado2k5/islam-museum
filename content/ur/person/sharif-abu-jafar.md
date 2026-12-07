@@ -2,8 +2,8 @@
 id: person/sharif-abu-jafar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sharif-abu-jafar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/sharif-abu-jafar.md}
 ---
 ## جائزہ
 بغداد میں القائم اور المقتدی کے دور میں حنبلی کے رہنما۔ ابن الجوزی روایت کرتے ہیں کہ وہ ابو نصر ابن القصیری العشاری کے خلاف 469 ہجری کے شوال تنازعے تک کھڑے رہے۔ {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
@@ -13,3 +13,15 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## ان کی بیماری
 کہا جاتا ہے کہ بعد میں وہ بیمار ہو گئے اور ان کی ٹانگیں سوج گئیں۔ یہ بھی کہا جاتا ہے کہ کچھ فقہاء نے ان کے جوتے میں زہر ڈالا۔ ابن الجوزی نے یہ بات ایک رپورٹ کی صورت میں منتقل کی، لیکن کسی اور ذریعہ میں اس کی تصدیق نہیں کی {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
+
+## تعریف
+الشریف ابو جعفر اپنے دور میں بغداد میں حنبلیوں کے امام تھے۔ {cite:al-aalam vol. 3 p. 292}
+
+## ان کی سوانح حیات
+الشریف ابو جعفر نے مسجد المنصور اور مسجد المہدی میں تعلیم حاصل کی۔ {cite:al-aalam vol. 3 p. 292}
+
+## تصانیف
+الشریف ابو جعفر نے کتابیں تصنیف کیں جن میں 'روروس المسائیل' اور 'ادب الفقہ' شامل ہیں۔ {cite:al-aalam vol. 3 p. 292}
+
+## وفات
+شریف ابو جعفر کو امام احمد کی قبر کے پاس دفن کیا گیا۔ {cite:al-aalam vol. 3 p. 292}

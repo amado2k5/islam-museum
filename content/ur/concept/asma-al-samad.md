@@ -2,8 +2,8 @@
 id: concept/asma-al-samad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-samad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-samad.md}
 ---
 
 ## خلاصہ
@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں 'الصمد' کے نام کو کامل اور عظیم استاد کے طور پر بیان کیا گیا ہے، جس کی طرف تمام مخلوقات ہر ضرورت میں خواہش اور خوف کی وجہ سے رجوع کرتی ہیں۔ اس میں ابن تیمیہ، ابن القائم، اور سعدی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ زیادہ تر لوگ جنہوں نے سب سے خوبصورت ناموں کے بارے میں لکھا، ان کا ذکر کرتے ہیں {cite:islamenc 104/1555}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الصمد" کے طور پر درج کرتی ہے اور اسے "اسما" ⁦(ابدی پناہ گاہ)⁩ کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الصمد ⁦(ابدی پناہ گاہ)⁩"، اردو میں "بنیاز"، ترکی میں "اس-سامد"، اور انڈونیشین میں "اس-صمد ⁦(مہا دیبوتوہکان)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 177120}

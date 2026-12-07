@@ -2,8 +2,8 @@
 id: concept/amma-aunt
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/amma-aunt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/amma-aunt.md}
 ---
 ## خلاصہ
 'یہ باپ کی بہن کی طرف اشارہ کرتا ہے، اور اس لفظ میں دادا کی بہن بھی شامل ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## آئیے آگے بڑھتے ہیں
 تحویل کو "تحویل" کے تحت سمجھا جاتا ہے، نفقہ کو "نفقہ" کے تحت، اور وراثت کو "وراثت" کے تحت سمجھا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'آنٹی' کے طور پر درج کیا ہے اور اسے 'دیگر' کے زمرے میں رکھا ہے۔ اس کا عنوان انگریزی میں 'پدری خالہ' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7001}

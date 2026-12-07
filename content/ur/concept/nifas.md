@@ -2,8 +2,8 @@
 id: concept/nifas
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/nifas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/nifas.md}
 ---
 ## خلاصہ
 بعد از زچگی اصطلاح عورت کی پیدائش کی زبان ہے، اور تکنیکی طور پر فرقوں کی مختلف تعریفوں کے مطابق۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15834} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15835}
@@ -22,3 +22,5 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 الجرح: اگر خون ولوا کے باہر سے بہتا ہے تو یہ زچگی کے بعد خون نہیں بلکہ کسی زخم والے شخص کی وجہ سے ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15845}
 زچگی کے بعد خواتین کے لیے کیا ممنوع ہے: جیسے ماہواری والی عورت نماز اور روزے کے دوران، جو روزے کی تلافی کرتی ہے لیکن نماز نہیں، اور دیگر معاملات اپنی جگہ پر بیان کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15845} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15846}
 
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "نفاس" کے عنوان سے درج کیا ہے، جس میں اسے "فقہ اور اس کے اصول، پھر فقہ عبادت، پھر تطہیر، پھر غسل" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "بعد از پیدائش خون بہنا"، اردو میں "نفاس"، اور انڈونیشین میں "نفاس" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6749}

@@ -2,8 +2,8 @@
 id: concept/asma-al-ali
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-ali.md}
 ---
 
 ## خلاصہ
@@ -23,3 +23,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام 'العلہ' کو ایک ایسا نام قرار دیتا ہے جو ہر پہلو میں اللہ کے لیے بلند ہونے کے تمام معانی کی تصدیق کی نشاندہی کرتا ہے: خود کی بلندی، مرتبے کی بلندی، اور ظلم کی بلندی۔ اس میں ابن تیمیہ، ابن القیم، اور سعدی کے الفاظ بھی اس کے معنی کے حوالے سے حوالہ دیے گئے ہیں۔ {cite:islamenc 104/36279}.
 
 یہ کارڈ نام 'علی' کو اس شخص کے طور پر بیان کرتا ہے جو ہر لحاظ سے مطلق بلندی رکھتا ہو: بلند رتبہ، غلامی، اور خود برتری۔ یہ اس کے معنی کے بارے میں ابن تیمیہ، ابن القیم، اور السعدی سے بھی اقوال منتقل کرتا ہے۔ {cite:islamenc 104/36280}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "العلی" کے طور پر درج کیا ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "العالی" ⁦(اعلیٰ)⁩"، اردو میں "بہت اعلیٰ"، ترکی میں "العلیی" اور انڈونیشین میں "العلی ⁦(مہاتنگگی)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176760}

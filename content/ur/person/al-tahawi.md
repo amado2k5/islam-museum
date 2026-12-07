@@ -2,8 +2,8 @@
 id: person/al-tahawi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-tahawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/al-tahawi.md}
 ---
 ## جائزہ
 ابو جعفر احمد بن محمد بن سلامہ التهاوی الازدی الحنفی المصری، ایک معروف حدیث کے عالم اور فقہ، مصنف "مشکیل الاثر"، "معانی الاثر"، اور "العقدہ الطہویہ"۔ {cite:aqida-tahawiyya}
@@ -19,3 +19,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں انہیں ابو جعفر احمد ابن محمد بن سلامہ الطحاوی کے طور پر شناخت کیا گیا ہے، جو 239 ہجری میں پیدا ہوئے، مصر کے حدیث کے عالم اور فقہ، حنفی فقہاء کے ممتاز علماء میں سے ایک، اور اپنے دور کے فقہ، احادیث، علماء کے فرق، زبان اور قواعد کے ماہرین میں سے ایک تھے۔ {cite:islamenc 108/10327}.
+
+## 'نمایاں شخصیات کی موت' سے
+## تعریف
+الطحاوی ایک حنفی فقیہ تھے جنہوں نے مصر میں ابو حنیفہ کے صحابہ کی قیادت کی۔ {cite:wafayat-ihsan-abbas vol. 1 p. 71} الخلیلی نے ذکر کیا کہ الطحاوی الموزانی کا بھتیجا تھا۔ {cite:wafayat-ihsan-abbas vol. 1 p. 71}
+
+## ان کی سوانح حیات
+الطحاوی نے حالات کے علم میں مہارت حاصل کی۔ {cite:wafayat-ihsan-abbas vol. 1 p. 71} ابو سعد السمعانی نے فرمایا: الطحاوی 229 ہجری میں پیدا ہوئے، اور یہ درست نظریہ ہے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 72}

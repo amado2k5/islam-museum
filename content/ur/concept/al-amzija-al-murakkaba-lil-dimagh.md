@@ -2,10 +2,21 @@
 id: concept/al-amzija-al-murakkaba-lil-dimagh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/al-amzija-al-murakkaba-lil-dimagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/al-amzija-al-murakkaba-lil-dimagh.md}
 ---
+## خلاصہ
+ابن سینا نے کینن کی تیسری کتاب کے پہلے فن میں دماغ کے پیچیدہ مزاجوں کی علامات پیش کی ہیں، خشک گرم، گیلی گرم، خشک سردی اور گیلی سردی کا ذکر کرتے ہوئے {cite:canon-ibn-sina-print-v2 p. 24}. اور اشارے تجسس، حواس، نیند، بالوں، ساخت اور رنگ سے لیے گئے ہیں {cite:canon-ibn-sina-print-v2 p. 24}.
 
+## خشک اور گیلا
+خشک مزاج کی علامات تجسس کے راستوں کی پاکیزگی، حواس کی وضاحت، اور جاگتے رہنے کی طاقت ہیں۔ {cite:canon-ibn-sina-print-v2 p. 24}. انہوں نے بالوں کی مضبوطی اور ابتدائی سالوں میں دھوئیں دار مزاج کی وجہ سے ان کی تیز نشوونما، گنج پن کی رفتار، اور گھنگریالے بالوں کا بھی ذکر کیا {cite:canon-ibn-sina-print-v2 p. 24}. گیلا مزاج کی علامات میں بالوں کا سوجن، پودوں کی سست نشوونما، سست گنج پن، حسی گردش کی آواز، حد سے زیادہ تجسس اور مشکلات، اور نیند کا جذب شامل ہیں {cite:canon-ibn-sina-print-v2 p. 24}.
+
+## گرم، خشک اور گرم نمی
+اور گرم اور خشک موڈ کی علامات تجسس کی کمی، حواس کی وضاحت، دیر تک جاگنے کی طاقت، اور نیند کی کمی ہیں {cite:canon-ibn-sina-print-v2 p. 24}. اس کے ساتھ ساتھ، انہوں نے شروع میں بالوں کی تیز نشوونما، ان کی طاقت، سیاہ، گھنگریالے بال، بہت تیز گنج پن، سر کی گرمی اور خشکی جس میں آنکھوں اور آنکھوں میں واضح سرخی تھی، عزم کی حرکت اور جلدی، اور سمجھ بوجھ اور یادداشت کی طاقت کا ذکر کیا {cite:canon-ibn-sina-print-v2 p. 24}. جہاں تک گرم اور نم کا تعلق ہے، اگر یہ درمیانے درجے کے قریب ہو تو رنگ اچھا ہوتا ہے، رگیں صاف ہوتی ہیں، اور ساخت گرم اور نرم ہوتی ہے۔ تجسس زیادہ تجسس اور پختہ ہوتا ہے، اور بال ہموار سے سنہرے ہوتے ہیں، جلدی گنجے نہیں ہوتے۔ {cite:canon-ibn-sina-print-v2 p. 24}.
+
+## سرد خشک اور سرد گیلا
+سرد اور خشک مزاج کی علامات یہ ہیں کہ سر چھونے پر سرد ہوتا ہے، رنگ میں ہلکا ہوتا ہے، اس میں چھپی ہوئی رگیں اور آنکھیں ہوتی ہیں، بال آہستہ بڑھتے ہیں، پتلے سرمئی ہوتے ہیں، اور گنجا پن آہستہ آہستہ ہوتا ہے {cite:canon-ibn-sina-print-v2 p. 24}. اس نے ذکر کیا کہ اس کا ساتھی کولرز سے نقصان پہنچا ہے، اور اس کے حواس بڑھاپے میں اتنے صاف ہوتے ہیں کہ اگر وہ بوڑھا ہو جائے تو وہ جلد کمزور ہو جاتا ہے اور بوڑھا ہو جاتا ہے {cite:canon-ibn-sina-print-v2 p. 24}. جہاں تک ٹھنڈی اور گیلی خوراک کا تعلق ہے، انسان بہت سوتا ہے اور اس میں محو ہوتا ہے، اس کی حواس کمزور ہوتی ہیں، وہ سست اور سست ہوتا ہے، اور اکثر سر سے تجسس نکالتا ہے، جس کی نشاندہی آہستہ گنجا پن اور آفات کے تیز وقوع سے ہوتی ہے {cite:canon-ibn-sina-print-v2 p. 24}.
+## پچھلا متن
 ## مرکب پیٹرنز
 گرم اور خشک موڈ کی علامات: زیادتی کی کمی، صاف حواس، جاگنے کی طاقت، نیند کی کمی، شروع میں تیز بالوں کی نشوونما اور مضبوطی، سیاہ اور گھنگریالی، بہت تیز گنج پن، سر کا گرم لمس اور خشکی جس میں ہلکی سی سرخی اور آنکھوں میں ہلکی سرخی ہو، عزم میں تبدیلی اور رفتار، مضبوط فہم، یادداشت، اور روح کی رفتار {cite:canon-ibn-sina-print-v2 p.24}
 

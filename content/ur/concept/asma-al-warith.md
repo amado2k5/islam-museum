@@ -2,8 +2,8 @@
 id: concept/asma-al-warith
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-warith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-warith.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام "الوارث" کو اس شخص کے طور پر بیان کرتا ہے جو تخلیق کے خاتمے کے بعد باقی رہتا ہے، جو زمین اور اس پر موجود سب کچھ وراثت میں پاتا ہے۔ یہ الزجاج اور الخطابی کے بارے میں اقوال بیان کرتا ہے، جس میں کہا گیا ہے کہ ایک گروہ علماء اس کے دشمن ہیں جو سب سے خوبصورت ناموں میں شامل ہیں، جن میں جعفر الصادق، سفیان بن عیینہ، الخطبی، الحلمی، البیحقی، ابن العربی، ابن الوزیر، ابن حجر، العثیمین، الحمود، الشربسی، اور نور الحسن خان شامل ہیں {cite:islamenc 104/1617}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-15-23|15:23]]، [[passage/quran-21-89|21:89]]، [[passage/quran-28-58|28:58]] {cite:islamenc 104/1617}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اور لغات اس اندراج کو "الوارث" کے عنوان سے درج کرتی ہے اور اسے "خوبصورت ناموں" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الوارث" ⁦(وارث)⁩"، اردو میں "وارث"، ترکی میں "الوارث"، اور انڈونیشین میں "الوارث ⁦(مہا پیوارس)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176921}

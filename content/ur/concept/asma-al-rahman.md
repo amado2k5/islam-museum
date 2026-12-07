@@ -2,8 +2,8 @@
 id: concept/asma-al-rahman
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-rahman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-rahman.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام 'الرحمٰن' کو وسیع اور عظیم رحمت کا حامل قرار دیا گیا ہے جو ہر چیز کو گھیرے ہوئے ہے، اور اس میں ابن تیمیہ اور ابن القائیم کے اقوال شامل ہیں، اور اسے متفقہ ناموں میں سے ایک قرار دیا گیا ہے {cite:islamenc 104/1545}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-163|2:163]]، [[passage/quran-27-30|27:30]]، [[passage/quran-20-5|20:5]] {cite:islamenc 104/1545}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الرحمن" کے عنوان کے تحت درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الرحمن ⁦(سب سے زیادہ رحم دل)⁩"، اردو میں "رحمان"، ترکی میں "الرحمٰن"، اور انڈونیشین میں "الرحمن ⁦(مہا پنگاسہ)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176539}

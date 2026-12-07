@@ -2,8 +2,8 @@
 id: concept/silat-al-rahim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/silat-al-rahim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/silat-al-rahim.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں ذکر ہے کہ خاندانی تعلقات کو برقرار رکھنا ایمان کی سب سے اہم شاخوں میں سے ایک ہے، اسلام کے عظیم ترین اخلاقیات میں سے ایک ہے، اور سب سے واجب مذہبی فرائض میں سے ایک ہے۔ اللہ نے انسانوں کو نسل اور سسرال میں پیدا کیا، ان کے درمیان ایسے رشتے قائم کیے جو برقرار رکھے جائیں، دولت، گیک مانگنے اور ہر قسم کی نیکی کے ذریعے جڑنے کا حکم دیا، اور انہیں توڑنے سے سخت ترین تنبیہ کے ساتھ خبردار کیا، جو اسے بڑے گناہوں میں سے ایک بناتا ہے۔ {cite:islamenc 114/22424}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندراج کو 'خاندانی تعلقات برقرار رکھنا' کے طور پر درج کیا گیا ہے، جسے 'فضائل اور آداب، پھر فضائل، پھر خاندانی تعلقات برقرار رکھنے کی فضیلت' کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں 'خاندانی تعلقات برقرار رکھنا'، اردو میں 'سیلہ رحمی'، فرانسیسی میں 'Le lien de parenté (Silah Ar-Rahim)'، ترکی میں 'Sıla-ı رحیم'، اور انڈونیشین میں 'Silaturahmi' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 72526}

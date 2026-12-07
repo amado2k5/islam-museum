@@ -2,8 +2,8 @@
 id: person/abu-al-atahiyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-al-atahiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/abu-al-atahiyya.md}
 ---
 ## خلاصہ
 ابو العطاہیہ اسماعیل ابن القاسم ہیں، جو ایک ٹریکٹر بیچنے والے اور شاعر تھے۔ المسعودی روایت کرتے ہیں کہ وہ بولنے میں سب سے آسان اور الفاظ کے وزن میں سب سے ماہر تھے، اور وہ سب سے زیادہ نوجوان تھے جن کا دروازہ بہتا ہوا تھا [[person/al-khayzuran|بانس]], اپنے سرورق میں [[person/al-mahdi|مہدی]] پھر اس نے اسے پچاس ہزار درہم منگوائے۔ {cite:muruj-al-dhahab p.305-307}
@@ -25,3 +25,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ## الزرکلی کے مطابق: 'العلام'
 
 الزرکلی نے اسے 130 سے 211 ہجری کے درمیان ترجمہ کیا، جو 748 اور 826 عیسوی کے درمیان ہے۔ وہ انہیں ایک کثیرالمصنف شاعر کے طور پر بیان کرتے ہیں، جو تیز ذہانت کے حامل تھے، اپنی شاعری میں تخلیقی تھے، روزانہ ایک سو سو پچاس اشعار لکھتے تھے، اور انہیں بشار، ابو نواس اور دیگر کے ممتاز مولدوں میں شمار کرتے تھے۔ {cite:al-aalam vol. 1 p. 321} یہ ذکر ہے کہ امام یوسف بن عبداللہ بن عبداللہ بن عبدالبار النمری القرطبی نے اپنی ریاضت اور شاعری کی حکمت اور نصیحت میں جو کچھ پایا اسے ایک جلد میں جمع کیا۔ {cite:al-aalam vol. 1 p. 321}
+
+## 'نمایاں شخصیات کی موت' سے
+## تصانیف
+ابو العطاحیہ نے ابراہیم المسیلی کی قید کے بارے میں ایک نظم پڑھی۔ {cite:wafayat-ihsan-abbas vol. 1 p. 43}
+
+## وفات
+کہا جاتا ہے کہ وہ سال 213 میں وفات پا گئے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 43}

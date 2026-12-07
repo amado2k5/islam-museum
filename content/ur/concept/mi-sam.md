@@ -2,8 +2,8 @@
 id: concept/mi-sam
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mi-sam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/mi-sam.md}
 ---
 ## خلاصہ
 زبان میں، کلائی بازو پر بریسلٹ کی پوزیشن ہے، اور یہ بازو سے ہتھیلی کا جوڑ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766} کہنی اور جوڑ قریبی تعلق رکھتے ہیں؛ ہر کلائی جوڑ ہے، ہر جوڑ کلائی نہیں ہوتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766}
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 وضو میں، لفظ 'وود' کو چوری میں 'چوری' کہا جاتا ہے، اور انتقام اور خون کے پیسے میں 'خون کی رقم' اور 'جرم' کہا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14767}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'کلائی' کے طور پر درج کیا ہے اور اسے 'دیگر' کے زمرے میں رکھا ہے۔ اس کا عنوان انڈونیشین زبان میں 'پرگیلانگان تانگان' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7328}

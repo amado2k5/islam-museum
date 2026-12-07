@@ -2,12 +2,15 @@
 id: place/al-hada-mecca
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/place/al-hada-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/al-hada-mecca.md}
 ---
 
 ## خلاصہ
-کارڈ الہدایہ کو عسفان اور مکہ کے درمیان ایک مقام کے طور پر شناخت کرتا ہے {cite:islamenc 103/5351}۔
+پرسکون کارڈ کو اسفان اور مکہ کے درمیان ایک مقام کے طور پر بیان کیا گیا ہے۔ {cite:islamenc 103/5351}.
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ میں الہداہ کی نشاندہی عسفان اور مکہ کے درمیان ایک جگہ کے طور پر کی گئی ہے، اور اس بات کا ذکر کیا گیا ہے کہ الرجی کے دستے کے کمانڈر عاصم بن ثابت کا قتل اور الرجی کی جنگ وہاں ہوئی تھی، اور یہ نام مکہ اور طائف کے درمیان ایک جگہ کو بھی دیا گیا ہے جسے الحدہ کہا جاتا ہے، اور یہ کہ یہ گوم کے شمال میں واقع ہے۔ {cite:islamenc 103/5351}
+الحدہ کارڈ میں الحدہ کو اسفان اور مکہ کے درمیان ایک جگہ کے طور پر بیان کیا گیا ہے، جس میں ذکر ہے کہ الراجی مہم کے کمانڈر عاصم بن ثابت کا قتل اور الرجعی کی جنگ بھی وہاں ہوئی تھی۔ یہ نام مکہ اور طائف کے درمیان ایک جگہ الحدہ کی طرف بھی اشارہ کرتا ہے، جو الجمم گورنریٹ کے شمال میں واقع ہے۔ {cite:islamenc 103/5351}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "الحداء" کے عنوان سے درج کیا ہے اور اسے "مقامات" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "الحداء" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 75941}

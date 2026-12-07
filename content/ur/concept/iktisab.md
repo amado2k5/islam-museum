@@ -2,8 +2,8 @@
 id: concept/iktisab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/iktisab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/iktisab.md}
 ---
 ## تعریف
 حصول روزگار کے حصول اور دولت حاصل کرنے کا عمل ہے۔ فقہاء نے اس حکم کی وضاحت کے لیے کچھ بھی کہا ہے: دولت حاصل کرنا کسی بھی جائز طریقے سے حاصل کرنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234} کمائی اس سے مختلف ہے کیونکہ حصول صرف محنت کے ذریعے حاصل کیا جا سکتا ہے، جبکہ کمائی بغیر محنت کے ہو سکتی ہے، جیسے وراثت۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## حصول کے طریقے
 حصول صرف کام کے ذریعے ہوتا ہے، اور یہ ضروری ہے کہ کام قانونی ہو؛ شراب پینے والوں کو شراب پیش کر کے کمائی جائز نہیں ہے۔ پیشہ ورانہ حدود کے ساتھ معمولی ہنر سے کمائی کرنا ناپسند کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3236}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "حصول" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "حصول"، اردو میں "روزی کمانا"، فرانسیسی میں "حصول" کے طور پر، ہسپانوی میں "گنانسیا، بینیفیسیو، لوکرو" اور انڈونیشین میں "مینکاری رزیکی" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 252}

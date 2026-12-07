@@ -2,8 +2,8 @@
 id: concept/asma-al-khabir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-khabir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-khabir.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ 'الخبیر' نام کو اس شخص کے طور پر بیان کرتا ہے جس کا علم اندرونی اور پوشیدہ پہلوؤں کے ساتھ ساتھ ان کے ظاہری معانی کو بھی شامل کرتا ہے۔ یہ اپنے معانی میں الخطبی، ابن تیمیہ، ابن القائم، اور سعدی کے اقوال بیان کرتا ہے، جن میں کہا گیا ہے کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ زیادہ تر خوبصورت ناموں کے بارے میں لکھنے والوں نے ان کا ذکر کیا {cite:islamenc 104/1563}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-3-180|3:180]]، [[passage/quran-6-73|6:73]]، [[passage/quran-35-31|35:31]] {cite:islamenc 104/1563}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "الخبیر" کے عنوان سے درج کیا ہے اور اسے "سب سے خوبصورت ناموں" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "الخبیر ⁦(سب باخبر)⁩"، اردو میں "خبردار رکھنے کے لیے"، ترکی میں "الحبیر"، اور انڈونیشین میں "الخبیر ⁦(مہا منگیتاہوئی رحاسی)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176769}

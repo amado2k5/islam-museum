@@ -2,8 +2,8 @@
 id: concept/dafira-braid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/dafira-braid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/dafira-braid.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 چوٹی کا کارڈ بالوں کی لٹوں کی تعریف کرتا ہے اگر وہ ایک دوسرے کے ساتھ اوورلیپ کریں۔ اس میں وضاحت کی گئی ہے کہ یہ سر پر بالوں کو اکٹھا کر کے پیچھے یا سر کے گرد رکھنا ہے۔ اس میں لکھا ہے کہ عورت کو حیض کے بعد نہانے کے دوران اپنی چوٹیوں کو بغیر کسی بڑی ناپاکی کے اتارنا چاہیے، اور محرم کو بالوں کو کنگھی کرتے وقت محتاط رہنا چاہیے تاکہ وہ گرنے سے بچ سکیں۔ اس کے ناموں میں چوٹی، دعوت، اور 'اقیسہ' شامل ہیں {cite:islamenc 105/1675}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "فینس" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "بریڈز"، اردو میں "چوٹی"، فرانسیسی میں "ٹریسسز"، ہسپانوی میں "ٹرینزاس"، اور انڈونیشین میں "کیپانگ رامبٹ" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6236}

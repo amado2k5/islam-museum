@@ -2,8 +2,8 @@
 id: concept/asma-al-hakim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-hakim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-hakim.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ 'الحکم' نام کو اس کے احکامات اور قوانین میں کامل حکمت اور مخلوقات میں کامل فیصلہ کے طور پر بیان کرتا ہے۔ یہ اپنے معنی میں الحلمی، ابن تیمیہ، ابن القیم اور سعدی سے نقل کرتا ہے، اور کہتا ہے کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، ان کا ذکر کرتے ہیں {cite:islamenc 104/1585}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-228|2:228]]، [[passage/quran-6-18|6:18]] {cite:islamenc 104/1585}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الحکیم" کے عنوان سے درج کرتی ہے اور اسے "سب سے خوبصورت ناموں" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الحکیم ⁦(عالمدار)⁩"، اردو میں "حکمت والا"، ترکی میں "الحکم"، اور انڈونیشین میں "الحکیم ⁦(مہابیجکسنہ)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176609}

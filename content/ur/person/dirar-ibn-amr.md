@@ -2,8 +2,8 @@
 id: person/dirar-ibn-amr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dirar-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/dirar-ibn-amr.md}
 ---
 
 ## جائزہ
@@ -14,4 +14,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 النواوی کی تشریح میں مسلمانوں پر ایک جملہ ہے جو اس نظریے پر تنقید کرتا ہے۔ {cite:duha-islam p.60-61}
 
-جو بات یہاں ذکر نہیں کی گئی: ان کی مکمل سوانح حیات اور وفات؛ مزید ماخذ کی ضرورت ہے۔
+
+## "العلم" سے
+
+الزرکلی نے انہیں معتزلیوں میں ایک ممتاز قاضی کے طور پر ذکر کیا ہے۔ {cite:al-aalam vol. 3 p. 215} وہ اپنے ملک میں معتزلیوں کی قیادت کا خواہش مند تھا لیکن اس تک نہ پہنچ سکا، پھر ان کی مخالفت کی، اسے کافر قرار دیا اور ملک بدر کر دیا۔ {cite:al-aalam vol. 3 p. 215}
+
+انہوں نے تقریبا تیس کتابیں تصنیف کیں، جن میں سے کچھ نے معتزلیوں اور خوارجیوں کی تردید کی۔ {cite:al-aalam vol. 3 p. 215} امام احمد ابن حنبل نے جج سعید بن عبدالرحمن الجماہی کے سامنے ان کے خلاف گواہی دی، جنہوں نے ان کا سر قلم کرنے کا فتویٰ جاری کیا، اور وہ فرار ہو گئے۔ {cite:al-aalam vol. 3 p. 215} کہا جاتا ہے کہ یحییٰ ابن خالد البرمکی نے اسے چھپایا۔ {cite:al-aalam vol. 3 p. 215}

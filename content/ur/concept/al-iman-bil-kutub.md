@@ -2,8 +2,8 @@
 id: concept/al-iman-bil-kutub
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/al-iman-bil-kutub.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/al-iman-bil-kutub.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں ذکر ہے کہ ان کتابوں کا اصل مطلب وہ آسمانی کتابیں ہیں جو اللہ تعالیٰ نے اپنے رسولوں کو انسانیت کی رہنمائی اور ان کے لیے رحمت کے طور پر نازل کیں تاکہ وہ دونوں دنیاوں میں خوشی حاصل کر سکیں۔ ان پر ایمان چار چیزوں پر مشتمل ہے: پہلی، ایمان کہ یہ واقعی خدا کی طرف سے نازل کی گئی ہیں؛ دوسری، اس بات پر ایمان کہ اس نے ہمیں اپنا نام سکھایا ہے، جیسے قرآن جو محمد پر نازل ہوا، تورات موسیٰ پر نازل ہوئی، اور انجیل جو یسوع کو نازل ہوئی۔ {cite:islamenc 114/20758}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+اسلامی اصطلاحات اور لغات کی ترجمہ شدہ انسائیکلوپیڈیا اس اندراج کو "کتابوں پر ایمان" کے عنوان سے پیش کرتی ہے، جسے "عقیدہ، پھر کتابوں پر اعتقاد" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "کتابوں پر اعتقاد"، اردو میں "کتابوں پر ایمان"، فرانسیسی میں "La foi dans les Livres (Al Îmân Bil Kutub)"، ہسپانوی میں "Al-iman bil-Kutub (creer en las escrituras)"، ترکی میں "Kitaplara İman"، اور انڈونیشین میں "ایمان کپادہ کتاب کتاب" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 10357}

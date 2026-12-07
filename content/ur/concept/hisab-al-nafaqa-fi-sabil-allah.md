@@ -2,9 +2,25 @@
 id: concept/hisab-al-nafaqa-fi-sabil-allah
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/concept/hisab-al-nafaqa-fi-sabil-allah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/hisab-al-nafaqa-fi-sabil-allah.md}
 ---
+## خلاصہ
+حوالہ دیا گیا [[person/ibn-kathir|ابن کثیر]] سورۃ مریم کی تشریح میں ایک حدیث نبی قول سے منسوب ہے، 'نماز، روزہ، اور یاد اللہ کی راہ میں خرچ سے سات سو گنا زیادہ ہیں۔' بعد کے علماء نے اس کی منتقلی کی زنجیر پر حکم دیا۔ {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## حدیث
+ابن کثیر نے اسے زبان کی زنجیر کے ذریعے روایت کی، جو سہل سے، اپنے والد اور رسول اللہ سے ہے، جنہوں نے فرمایا: "یقینا نماز، روزہ اور یاد اللہ کی راہ میں سات سو گنا خرچ کرتے ہیں۔" {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## تفتیش کاروں کا فیصلہ
+ایڈیٹر نے حاشیے پر نوٹ میں کہا کہ یہ کمزور ہے، اور ذکر کیا کہ احمد، ابو یعلا اور الحکیم نے اسے بیان کیا، اور الحکیم نے اس کی تصدیق کی اور الظہابی ان سے متفق تھے۔ {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+انہوں نے کمزوری کی وضاحت اس طرح کی کہ اپنی زنجیر ابن لحیہ میں، جو الجھن میں تھی، وہ زبان بن فید سے بیان کرتے ہیں، اور حافظ نے ان کے بارے میں کہا: کمزور حدیث، باوجود اس کے کہ وہ نیک اور عبادت کرتے ہیں۔ {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+ابن حبن سے یہ روایت ملی کہ وہ حدیث کے بہت منکر ہیں، انہوں نے صرف سہل بن معاذ کا حوالہ دیا جو جعلی اور ثبوت کے طور پر ثابت نہیں ہوئی، پھر کہا: "روایت کی زنجیر مستند نہیں ہے۔" {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+ایک اور حاشیے پر نوٹ: کمزور، جیسا کہ ابو داؤد نے روایت کیا، اور زبان بن فیض کمزور ہے۔ {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## خلاصہ
+نماز نماز، روزے اور یاد کو سات سو گنا خرچ کرنے کے بارے میں حدیث ایک ایسی حدیث ہے جس کی زنجیر کمزور ہے، چاہے اسے حکیم نے تصدیق کیا ہو اور الذاہبی سے اتفاق کیا ہو۔ {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## پچھلا متن
 ## خلاصہ
 وہ فراہم کرتا ہے [[person/ibn-kathir|ابن کثیر]] ان کے تفسیر میں، جو سہل بن معاذ کا والد کا ایک حدیث ہے، میں کہا گیا ہے کہ نماز، روزہ اور یاد اللہ کی راہ میں خرچ کو سات سو گنا بڑھا دیتے ہیں، اور ایڈیشن کے مدیر نے اسے کمزور قرار دیا ہے۔ {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
 

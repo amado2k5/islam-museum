@@ -2,8 +2,8 @@
 id: concept/muqasa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/muqasa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/muqasa.md}
 ---
 ## خلاصہ
 زبان میں، 'مقصہ' ایک فعل اسم 'قصہ' ⁦(قصہ)⁩ ہے، اور اصطلاحات میں یہ کسی شخص کے اپنے مخالف کے لیے واجب الادا قرض کی معافی ہے، اس کے بدلے میں اس شخص کا اپنے مخالف کے لیے واجب الادا قرض ادا کرنا ہے۔ یہ قرضوں کی ادائیگی کا ایک طریقہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14891}
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## کلیئرنگ ہاؤس کی تصاویر
 زکواتی کے حوالے سے، شافعیوں نے کہا ہے کہ غریبوں کا واجب الادا قرض زکات کے لیے کافی نہیں جب تک کہ اسے وصول نہ کیا جائے اور پھر اسے واپس نہ کیا جائے، جیسا کہ سب سے درست رائے ہے۔ حنفیوں کے مطابق، بیوی کی نفقہ اور شوہر کے قرض کے درمیان معاوضہ صرف باہمی رضامندی سے ہوتا ہے، اور حنبلیوں کے مطابق، اگر یہ مالی طور پر محفوظ ہو تو شوہر کو اس کا حق حاصل ہے۔ غصب اور جمع میں معاوضہ صرف اس صورت میں ہوتا ہے جب اثاثہ مالک کے قبضے میں ہو، حنفیوں کے مطابق۔ امن، ضمانت، وقف اور وصیت کے حوالے سے احکامات اپنے متعلقہ مقامات پر بیان کیے گئے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14898} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14899} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14900} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14901} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14902}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "کلیئرنس" کے طور پر درج کیا ہے، اور اسے "فقہ اور اس کے اصول، پھر فقہ المسلمات، پھر السلام" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "قرض کا تصفیہ"، اردو میں "قرض کے خاتمے کے لیے"، فرانسیسی میں "معاوضہ / صنف کے خاتمے" کے طور پر، ہسپانوی میں "Intercambio de deudas"، اور انڈونیشین میں "Kliring" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 5867}

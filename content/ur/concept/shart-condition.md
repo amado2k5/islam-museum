@@ -2,8 +2,8 @@
 id: concept/shart-condition
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/shart-condition.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/shart-condition.md}
 ---
 ## تعریف
 'را' پر سکون کی شرط لسانی طور پر کسی چیز سے بندھنے اور جڑنے کا مطلب رکھتی ہے، جو جمع میں شرائط کے طور پر لکھی جاتی ہے، اور 'رع' پر فتحہ ایک علامت کے معنی رکھتا ہے، اسی لیے اسے وقت کے نشانات کہا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9977}
@@ -36,3 +36,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 اس کی اقسام: معمولی غیر یقینی صورتحال، جیسے کہ اونٹ مادہ کو حاملہ قرار دینا؛ معاہدے کی شرط کے خلاف کوئی شرط رکھنا، جیسے کہ گھر کی فروخت نہ ہونے کی شرط؛ ایسی چیز کی شرط جو جہالت کی طرف لے جائے، جیسے مصنوعات کی فروخت ہو؛ معاہدے، قرض، یا فروخت میں معاہدہ طے کرنا؛ یہ شرط کہ کوئی ایسی چیز جو معاہدے میں ضروری نہ ہو اور معاہدے کے فریقین میں سے کسی کو فائدہ پہنچائے اور جس میں لین دین شامل نہ ہو، جیسے گھر بیچنا جس میں بیچنے والا ایک ماہ کے لیے رہتا ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9985} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9986}
 دوسری قسم جو لین دین کو جائز قرار دیتی ہے چاہے شرط دار اسے معاف کرے یا نہ کرے: جیسے کوئی ایسی شرط جو معاہدے میں لازمی نہ ہو، اس کے لیے مناسب نہ ہو، اور شریعت یا رواج کے تحت تسلیم نہ ہو۔ لہٰذا، معاہدہ جائز ہے اور شرط باطل ہے۔ مالکی مکتب نقائص سے علیحدگی کا تقاضا کرتا ہے، اور معاہدے کی شرائط کے خلاف وہی چیز طلب کرتا ہے جو اس کے مقصد کو متاثر نہ کرے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9987} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9988}
 'شارا' ہمارے سامنے دیکھیں' اور 'کمپنی' پر غور کریں، اور اسولی کے ضمیمہ میں حالت کے مسائل کی تفصیل دی گئی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9988}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "شریت" کے عنوان سے درج کیا ہے اور اسے "فقہ اور اس کے اصول، پھر اصول الفقہ، پھر قانونی احکام" کے تحت درجہ بندی کیا ہے۔ اس کا عنوان انگریزی میں "شرط"، اردو میں "شرط"، اور انڈونیشین میں "سیارات" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 75258}

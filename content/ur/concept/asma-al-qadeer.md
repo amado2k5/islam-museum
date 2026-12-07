@@ -2,14 +2,17 @@
 id: concept/asma-al-qadeer
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/concept/asma-al-qadeer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-qadeer.md}
 ---
 
 ## خلاصہ
-القدیر: خداتعالیٰ کے ناموں میں سے ایک، جسے انسائیکلو پیڈیا آف اسلامک کنٹینٹ نے کامل طاقت کے ساتھ بیان کیا ہے جو کمزوری یا تھکاوٹ سے متاثر نہیں ہوتا ہے {cite:islamenc 104/1600}۔
+القادر: اللہ تعالیٰ کے ناموں میں سے ایک نام، جسے اسلامی مواد کے انسائیکلوپیڈیا کارڈ میں مکمل طاقت رکھنے والا تسلیم کیا گیا ہے، نہ کمزوری اور نہ کمزوری {cite:islamenc 104/1600}.
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ میں "القدیر" کے نام کی تعریف کی گئی ہے کہ وہ مکمل طاقت رکھتا ہے جو کمزوری یا تھکاوٹ سے متاثر نہیں ہوتا ہے، اور اس کے معنی کے بارے میں ابن تیمیہ، ابن القیم اور السعدی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ خدا کے ناموں میں سے ایک ہے جو کتاب و سنت میں قائم ہے، اور اکثر علماء نے اسے اپنے مجموعوں میں شامل کیا ہے۔ {cite:islamenc 104/1600}۔
+یہ کارڈ نام "القادر" کو ایسی مکمل طاقت کے حامل قرار دیتا ہے جو نہ کمزور ہے نہ کمزور۔ اس میں ابن تیمیہ، ابن القائم، اور سعدی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ قرآن اور سنت میں قائم اللہ کے ناموں میں شامل ہے، اور علماء اسے اپنے سب سے خوبصورت ناموں کے مجموعے میں شمار کرتے ہیں {cite:islamenc 104/1600}.
 
-اور ان جگہوں کا ذکر کریں جہاں قرآن میں یہ نام آیا ہے: [[passage/quran-4-149|4:149]]، [[passage/quran-5-40|5:40]] {cite:islamenc 104/1600}۔
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-4-149|4:149]]، [[passage/quran-5-40|5:40]] {cite:islamenc 104/1600}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "القادر" کے عنوان سے درج کیا ہے اور اسے "سب سے خوبصورت ناموں" کے تحت درجہ بندی کی ہے۔ اس کا عنوان انگریزی میں "القادر مطلق)"، اردو میں "قدرت والا"، ترکی میں "القادر"، اور انڈونیشی میں "القادر ⁦(مہاکواسہ)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176815}

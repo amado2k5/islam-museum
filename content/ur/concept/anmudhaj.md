@@ -2,8 +2,8 @@
 id: concept/anmudhaj
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/anmudhaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/anmudhaj.md}
 ---
 ## تعریف
 لسانی طور پر، 'ماڈل' کسی چیز کی خصوصیت کو ظاہر کرتا ہے، جیسے کہ کوئی شخص گندم کے صبرا کے دوسرے سا' کو دیکھ کر اسے اسی قسم کے بیچتا ہے جیسے وہ اسی قسم کا ہو۔ اسے 'ماڈل' کہا جاتا ہے، اور یہ عربی شکل اختیار کر چکا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3566}
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - حنفیوں کے لیے بیچی گئی چیز کا علم ضروری تھا جسے جہالت کو خارج کرنے والا علم کہا جاتا ہے۔ اگر شے موجود ہو تو اس کا حوالہ دم گھٹتا ہے؛ اگر وہ موجود نہ ہو، اگر اسے ماڈل کے طور پر جانا جاتا ہے جیسے کلومیٹر یا وزن قریب ہو، تو ماڈل دیکھنا سب کو دیکھنے جیسا ہے۔ اگر فرق ہو تو خریدار کے پاس یہ اختیار ہوتا ہے کہ وہ نقص یا وضاحت نہ دے۔ اگر یہ کسی ایسی چیز سے ہو جو ماڈل کے نام سے نہیں، جیسے کپڑے یا جانور، تو اس کی تمام تفصیلات ذکر کریں، اور اسے دیکھنے کا اختیار حاصل ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
 - شافیعیوں نے کہا: ماڈل کو ایک جیسے حصوں میں دیکھنا، جیسے دانا، باقی فروخت شدہ چیز دیکھنے کے لیے کافی ہے۔ اگر بیچنے والا کہے، 'میں نے تمہیں فلاں قسم بغیر وضاحت کے بیچ دی،' تو فروخت باطل ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
 - حنبلیوں نے کہا: اگر بیچی گئی چیز معاہدے کے وقت نظر نہ آئی ہو تو ماڈل بیچنا درست نہیں ہے۔ تاہم، اگر وہ اپنے وقت میں دیکھی گئی ہو اور اپنی اصل شکل میں ہو، تو یہ درست ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "ماڈل" کے عنوان سے پیش کرتی ہے، جسے "فقہ اور اس کے اصول، پھر لین دین کی فقہ، پھر فروخت، اور فروخت کی شرائط" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "نمونہ/ماڈل"، اردو میں "نونوح"، فرانسیسی میں "Exemples / Modèles"، ہسپانوی میں "Muestra"، اور انڈونیشین میں "Contoh" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 3617}

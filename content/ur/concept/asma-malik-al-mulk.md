@@ -2,10 +2,29 @@
 id: concept/asma-malik-al-mulk
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-malik-al-mulk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-malik-al-mulk.md}
 ---
+## خلاصہ
+ہینڈل [[person/sayyid-qutb|سید قطب]] قرآن کے سائے میں، سورۃ عمران میں "اے اللہ، مالک ملکیت" کا ذکر ہے، جو اس میں الہٰیت اور حکمرانی کی تصدیق کے لیے موجود چیزوں کو واضح کرتا ہے۔ {cite:fi-zilal-al-quran PDF pp. 505-506}
 
+## پوری بادشاہی خدا کی ملکیت ہے
+انہوں نے کہا کہ آیت الوہیت اور حاکمیت کا مظہر ہے، جس میں خدا کا کوئی شریک اور کوئی برابر نہیں۔ {cite:fi-zilal-al-quran PDF pp. 505-506}
+اس نے کہا کہ وہ 'بادشاہت کا مالک ہے بغیر کسی ساتھی' کے، اور وہ جسے چاہے ننگا مالک بناتا ہے۔ {cite:fi-zilal-al-quran PDF pp. 505-506}
+کسی کے پاس اپنی مرضی سے کام کرنے کی فطری ملکیت نہیں ہوتی؛ بلکہ یہ ایک قرض دی گئی جائیداد ہے جو اصل سلطنت کی شرائط کے تابع ہے۔ {cite:fi-zilal-al-quran PDF pp. 505-506}
+
+## ان کے انتظام میں
+انہوں نے فرمایا کہ اللہ کی سرپرستی میں سب کچھ بھلائی ہے؛ وہ حاکمیت عطا کرتا ہے، اسے ختم کرتا ہے، اس کی عزت کرتا ہے اور انصاف و انصاف کے ساتھ عاجز کرتا ہے۔ ہر صورت میں وہ سچا بھلائی ہے۔ {cite:fi-zilal-al-quran PDF pp. 505-506}
+انسانی امور کا یہ انتظام کائنات اور زندگی کے امور کی عظیم نگرانی کا صرف ایک حصہ ہے۔ {cite:fi-zilal-al-quran PDF pp. 505-506}
+
+## ابن عطیہ میں
+ابن عطیہ نے تالوت کی آیت میں فرمایا: بادشاہت خدا کی ملکیت ہے، اور دولت خدا کی دولت ہے؛ وہ جس کے لیے چاہے وسعت دیتا ہے اور جس کو چاہے محدود کرتا ہے۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 679-680}
+واسی نے وضاحت کی کہ اس کی طاقت اور علم سب کچھ کو گھیرے ہوئے ہیں۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 679-680}
+
+## خلاصہ
+قطب کے مطابق، ملک الملك واحد مالک ہے جس کا کوئی شریک نہیں؛ وہ جس کی مرضی کرے اس کی ملکیت ہے، اور اس کی تمام انتظامات اچھی اور منصفانہ ہیں۔ ابن عطیہ کے مطابق، وہ سلطنت اور دولت دونوں کا مالک ہے۔ {cite:fi-zilal-al-quran PDF pp. 505-506} {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 679-680}
+
+## پچھلا متن
 ## خلاصہ
 بادشاہت کا مالک: جس کو چاہے بادشاہت دیتا ہے اور جس سے چاہے لیتا ہے۔ یہ وہ نمبر 84 نام ہے جو ابو ہریرہ کے حدیث میں الترمذی میں ذکر شدہ سب سے خوبصورت ناموں کی فہرست میں شامل ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے جلال الافام میں ان ناموں کی وضاحت کے لیے ایک باب وقف کیا ہے {cite:jala-afham-ibn-qayyim}.
 

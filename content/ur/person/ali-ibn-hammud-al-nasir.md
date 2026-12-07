@@ -2,11 +2,34 @@
 id: person/ali-ibn-hammud-al-nasir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-hammud-al-nasir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/ali-ibn-hammud-al-nasir.md}
 ---
-## جائزہ
+## خلاصہ
+
+علی ابن حمود الناصر قرطبہ میں بنی حمود کے پہلے خلیفہ تھے۔ ترک انسائیکلوپیڈیا آف اسلام میں 'حمود' کے اندراج میں ذکر ہے کہ یہ خاندان ادریسیوں کی نسل سے ہے، انہوں نے قرطبہ پر قبضہ کرنے سے پہلے سیوتا پر حکومت کی، اور ان کا لقب الناصر الدین اللہ تھا۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497}
+
+## خاندان اور سیوٹا
+
+مضمون میں کہا گیا ہے کہ حمودی ادریسیوں کی نسل سے ہیں، اور علی [[place/ceuta|سیوٹا]] لینے سے پہلے [[place/cordoba|کورڈوبا]]. {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497}
+
+## ان کا اندلس میں داخلہ
+
+انہوں نے محرم 407 ہجری ⁦(جون 1016 عیسوی)⁩ میں خیران کی مدد سے اندلس میں داخلہ لیا اور الناصر الدین اللہ کے لقب کے ساتھ خلافت سنبھالی۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497}
+
+## سلیمان المستعین
+
+موت کا حکم [[person/sulayman-al-mustain|سلیمان المستعین]] اس پر قتل کا الزام لگانا [[person/hisham-ii-al-muayyad|ہشام دوم]]. مضمون میں ان کی ابتدائی حکومت کو منصفانہ قرار دیا گیا ہے۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497}
+
+## ان کی وفات اور جانشینی
+
+مضمون میں ذکر ہے کہ محل کے تین محافظوں نے انہیں 409 ہجری ⁦(1018 عیسوی)⁩ میں قتل کیا۔ نیچے محفوظ شدہ پرانا متن المقری کے مطابق ان کی وفات یکم ذو القلعہ کو 408 ہجری میں الحمام میں ہوئی، جو اکیس ماہ اور چھ دن کے اصول کے بعد ہوئی؛ یہاں دونوں روایات کے سال کے فرق کی وضاحت نہیں کی گئی۔ مضمون میں ذکر ہے کہ ان کے بھائی [[person/al-qasim-ibn-hammud|القاسم]] اس کے پیچھے۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497} {cite:nafh-tib-maqqari p.518-519}
+
+## پچھلا متن
+
+### جائزہ
 علی ابن حمود الناصر الدین اللہ، جو الاندلس میں بنی حمود کے پہلے خلیفہ تھے، ادریس اللار کے نسل سے تھے۔ المقری کہتے ہیں کہ وہ ان سینئر بربر شہزادوں میں شامل تھے جنہوں نے سلیمان المستعین کی قرطبہ میں داخلے کے وقت ان کی حمایت کی، اور انہوں نے سلیمان کی وفات کے دن اس کے محل میں بطور خلیفہ وفاداری حاصل کی۔ {cite:nafh-tib-maqqari p.518-519} دیکھیں [[group/banu-hammud|بنی حمود]].
 
-## ان کی حکمرانی اور وفات
+### ان کی حکمرانی اور وفات
 انہوں نے شکایت کرنے کے لیے بیٹھ کر امازیغ کے ایک گروہ کو قتل کرنے کا حکم دیا۔ جب انہیں خبر ملی کہ اندلسیوں نے اموی المرتضیٰ کو آباد کر لیا ہے، تو انہوں نے قرطبہ کے لوگوں کے خلاف بربروں کے ظلم و ستم کو نظر انداز کر دیا۔ انہیں بنو مروان کے نوجوان سلاووں نے الحمام میں ذو القاعدہ 408 ہجری کی پہلی تاریخ کو قتل کر دیا، اور ان کی حکومت اکیس ماہ اور چھ دن تک جاری رہی۔ {cite:nafh-tib-maqqari p.518-519}

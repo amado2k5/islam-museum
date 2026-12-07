@@ -2,8 +2,8 @@
 id: concept/asma-al-qadir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-qadir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-qadir.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام 'القادر' کو مطلق اور جامع طاقت کے حامل کے طور پر بیان کرتا ہے، جو نہ تو نااہل ہے اور نہ ہی نظرانداز کیا جاتا ہے۔ اس میں اس کے معنی کے بارے میں الخطابی، ابن تیمیہ، ابن القائم، اور السعدی سے اقتباس کیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے قائم شدہ ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1601}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-6-65|6:65]] {cite:islamenc 104/1601}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "القادر" کے عنوان کے تحت درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "القادر ⁦(قادر)⁩"، اردو میں "قادر والا"، ترکی میں "القادر"، اور انڈونیشین میں "القادر ⁦(مہاکواسہ)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176820}

@@ -2,8 +2,8 @@
 id: concept/muhayaa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/muhayaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/muhayaa.md}
 ---
 ## تعریف
 لسانیات میں، 'محیہ' ایک غیر فعال شکل ہے، اور لوگوں کی 'تحیہ' ہر ایک کو ایک معروف شکل دیتی ہے، جس کا مطلب ہے 'نوبہ'۔ اصطلاحات میں، یہ فوائد کی تقسیم ہے جو جانشینی اور متبادل کے مطابق ہوتی ہے۔ تقسیم کچھ حصوں کو دوسروں سے ممتاز کرتی ہے، اس لیے 'محیہ' اس سے زیادہ مخصوص ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15116}
@@ -25,3 +25,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## اڈاپٹر میں وارنٹی
 حنفی اور شافعی ہر اس شخص کے ہاتھ کو قابل اعتماد سمجھتے ہیں جو قابل اعتماد ہے، اس لیے اگر اس کے دور میں نقصان پہنچے تو کوئی ذمہ داری نہیں ہوتی۔ حنبلی اس تبدیلی کو ایک سادہ تبدیلی کی طرح سمجھتے ہیں اور ذمہ دار ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15119}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "محویت" کے عنوان سے پیش کرتا ہے، جسے "فقہ اور اس کے اصول، پھر لین دین کی فقہ، پھر مفاہمت اور محلہ کے فیصلے" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "مشترکہ فائدہ اٹھانا"، اردو میں "متفقہ"، اور فرانسیسی میں "انتظام" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7080}
