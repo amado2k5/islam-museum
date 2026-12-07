@@ -1,0 +1,10 @@
+id: person/al-hudum-ibn-umr-al-qays
+class: person
+label: { ar: "الهدم بن امرئ القيس" }
+summary:
+  ar: "كان الهدم بن امرئ القيس شاعراً جاهلياً من قبيلة الأوس وأهل المدينة، وتوفي قبل ظهور الإسلام. أرثى عمراً بن حممة الدوسي في أبيات من شعره، وهو والد كلثوم بن الهدم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-105" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/mdina, note: "شاهد المصدر: من أهل المدينة — vol. 8 p. 78", sources: [source/al-aalam] }

@@ -1,0 +1,11 @@
+id: person/al-qifti-d697
+class: person
+label: { ar: "القفطي" }
+summary:
+  ar: "كان باحثاً مصرياً من فقهاء الشافعية، وُلد في قفط وتفقّه في قوص. تولّى القضاء في إسنا ثم تركه، وتوفي بها. من كتبه نزهة الألباب وشرح الهادي، وهو غير علي بن يوسف صاحب إنباه الرواة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-104" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/qift, note: "شاهد المصدر: ولد بقفط ⁦(في الصعيد المصري)⁩ — vol. 8 p. 73", sources: [source/al-aalam] }
+  - { type: died_in, target: place/isna, note: "شاهد المصدر: إلى أن توفي بإسنا — vol. 8 p. 73", sources: [source/al-aalam] }
