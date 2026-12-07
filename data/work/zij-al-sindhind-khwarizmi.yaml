@@ -31,3 +31,5 @@ provenance:
   extensions:
     - { generated_by: github-copilot, model: unknown, run: inventions-p3-b100, source: "D-143; appended the invention's describes tie and three-language evidence/limits prose. Prior work data and article bytes retained." }
 status: { review: published, completeness: 3 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/khwarizmi-jabr-cairo-1939] }
