@@ -1,0 +1,10 @@
+id: person/al-uleemi
+class: person
+label: { ar: "العليمي" }
+summary:
+  ar: "كان العليمي قاضياً وخطيباً ومحدثاً وفقهاً حنبلياً، وُلد في الرملة وسافر إلى صفد والشام ومصر والقدس. تولى قضاء الرملة ثم قضاء القدس سنة 841 هـ، وأعيد إلى الرملة في آخر عمره وتوفي فيها، وله ديوان خطب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-56" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/ramla, note: "شاهد المصدر: 841 ه وأعيد إلى الرملة في آخر عمره، فتوفي فيها. — vol. 6 p. 193", sources: [source/al-aalam] }
