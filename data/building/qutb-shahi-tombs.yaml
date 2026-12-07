@@ -20,7 +20,7 @@ summary:
 wings: [objects]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/archnet-qutb-shahi-tombs]
 external_ids:
   wikidata: Q7273006
 provenance:
@@ -32,3 +32,5 @@ provenance:
 status:
   review: draft
   completeness: 1
+relations:
+  - { type: located_in, target: place/golconda, sources: [source/archnet-qutb-shahi-tombs] }

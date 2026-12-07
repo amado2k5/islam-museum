@@ -20,7 +20,7 @@ summary:
 wings: [objects]
 regions: [maghreb]
 periods: [period/umayyad]
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/archnet-sidi-okba-mosque]
 external_ids:
   wikidata: Q48813977
 provenance:
@@ -32,3 +32,5 @@ provenance:
 status:
   review: draft
   completeness: 1
+relations:
+  - { type: located_in, target: place/algeria, sources: [source/archnet-sidi-okba-mosque] }

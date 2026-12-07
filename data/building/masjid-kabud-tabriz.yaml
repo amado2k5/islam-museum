@@ -20,7 +20,7 @@ summary:
 wings: [objects]
 regions: [persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/archnet-masjid-kabud-tabriz]
 external_ids:
   wikidata: Q1519733
 provenance:
@@ -32,3 +32,5 @@ provenance:
 status:
   review: draft
   completeness: 1
+relations:
+  - { type: located_in, target: place/tabriz, sources: [source/archnet-masjid-kabud-tabriz] }
