@@ -20,3 +20,5 @@ editions: ["Istanbul Yeni Cami784/2 and Berlin5750 reported by scholarship; neit
 sources: [source/habash-charette-bea, source/tdv-habash-fazlioglu]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b57", source: "Work described from actual authored biographies; title identity is a documented interpretation, no invented composition day or primary table transcription." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/habash-charette-bea] }

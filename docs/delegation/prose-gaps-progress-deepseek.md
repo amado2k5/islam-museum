@@ -212,3 +212,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **6 Dec 2026, packet `deepseek-leads-3` (8 pages).** Second anchored-lead batch; each sentence rests on the al-A'lam entry claim with its page; facts already on the page dropped.
 - **6 Dec 2026, packet `deepseek-leads-4` (7 pages).** Third anchored-lead batch; facts already on each page dropped, each sentence cited to its al-A'lam page.
 - **6 Dec 2026, packet `deepseek-leads-5` (9 pages).** Fourth anchored-lead batch; bashir-ibn-sad was skipped because its own page still records the identity question with bashir-ibn-sad-al-ansari.
+- **6 Dec 2026, packet `deepseek-leads-6` (9 pages).** Fifth anchored-lead batch, now also from Khitat al-Sham and Wafayat; zayn-al-din-al-jawbari skipped because only one fact was new.
