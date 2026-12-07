@@ -2,8 +2,8 @@
 id: concept/manfaa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/manfaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/manfaa.md}
 ---
 ## تعریف
 زبان میں، فائدہ وہ سب کچھ ہے جو فائدہ مند ہے، اور اصطلاحات میں یہ وہ فائدہ ہے جو جائیداد کے استعمال سے حاصل ہوتا ہے۔ جس طرح فائدہ گھر میں رہنے سے حاصل ہوتا ہے، ویسے ہی یہ ایک زندہ جانور سے اس پر سوار ہو کر حاصل ہوتا ہے۔ پیداوار وہ ہے جو زمین کے کرایہ یا کرایہ سے حاصل ہوتی ہے۔ القلیوبی نے حکم دیا کہ پیداوار ایک مخصوص فائدہ ہے، جبکہ فائدہ غیر مخصوص فائدہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15071}
@@ -31,3 +31,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## فوائد کا اصول اجازت ہے
 الفخر الرازی نے فرمایا: فائدے میں کمی اجازت اور نقصان میں منع ہے۔ انہوں نے اس کی کئی وجوہات کی حمایت کی، جن میں یہ بھی شامل ہے کہ اللہ تعالیٰ نے زمین پر جو کچھ ہے اپنے بندوں کے لیے پیدا کیا، اور تخلیق حکمت ہے، اور حکمت محتاجوں کو فائدہ پہنچاتی ہے۔ اگر شریعت فائدے کو روکتی ہے تو اس سے نقصان ہوتا ہے۔ الزرکاشی نے اس اصول کو متنازعہ شواہد میں شامل کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15078} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15079} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15080}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "فائدہ" کے عنوان سے درج کیا ہے، جسے "فقہ اور اس کے اصول، پھر لین دین کی فقہ، پھر فروخت، اور فروخت کی شرائط کے تحت درجہ بندی کیا گیا ہے۔" اس کا عنوان انگریزی میں "فائدہ"، اردو میں "منفات"، اور انڈونیشین میں "منفات" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7073}

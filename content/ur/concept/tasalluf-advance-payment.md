@@ -2,8 +2,8 @@
 id: concept/tasalluf-advance-payment
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tasalluf-advance-payment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tasalluf-advance-payment.md}
 ---
 ## خلاصہ
 لغت میں قرض دینا کسی چیز کی پیشکش کا مطلب ہے۔ لین دین میں قرض کا ذکر ہوتا ہے، اور ایسی فروخت بھی جس میں قیمت فورا ادا کی جاتی ہے اور تفصیل میں بیان کردہ سامان مخصوص مدت کے لیے پہنچایا جاتا ہے؛ زیادہ تر لوگ اسے سلام کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
@@ -13,3 +13,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## مقامات تلاش کریں
 امن کی تفصیلات کو "امن" کے تحت اور قرض کی تفصیلات کو "قرض" کے تحت شمار کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندراج کو "تسلاں" کے طور پر درج کیا گیا ہے، اور اسے "فقہ اور اس کے اصول، پھر فقہ المعلات، پھر السلام" کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں "لینڈنگ" کے طور پر ترجمہ کیا گیا ہے، جبکہ اردو میں "پیش قدمی، قرض دینا، پیشگی ادائیگی" کے طور پر ترجمہ کیا گیا ہے۔ انڈونیشین زبان میں اس کا ترجمہ "منگوتانگی" ہے۔ {cite:terminologyenc 7280}

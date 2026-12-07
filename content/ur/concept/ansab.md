@@ -2,8 +2,8 @@
 id: concept/ansab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ansab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ansab.md}
 ---
 ## تعریف
 'انسد' جمع 'نسب' ہے، جو کعبے کے گرد پتھر رکھے گئے تھے، جہاں انہیں اللہ کے علاوہ کسی اور کے لیے رکھا اور قربان کیا گیا۔ یہ بھی کہا جاتا ہے: یہ اللہ کے علاوہ ہر چیز کی عبادت ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3502}
@@ -20,3 +20,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - پتھر کے اسٹینڈوں پر ذبح کرنا قبل از اسلام دور کی ایک رسم ہے، اور قرآن نے اس بات کی وضاحت کی ہے کہ ذبح شدہ پتھر پر کیا کیا جاتا ہے ⁦(سورۃ المعیدہ، آیت 3)⁩۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
 - انسان یا جانور کی تصاویر بنانا فقہاء کے اتفاق رائے سے ممنوع ہے، اور ان کے لیے فیس ادا کرنا جائز نہیں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3504}
 - بتوں کی فروخت ممنوع ہے، اور انہیں حاصل کرنا بھی ممنوع ہے، کیونکہ حدیث میں ان کی فروخت ممنوع ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3504}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «أنصاب»، وتصنفه تحت «العقيدة، ثم الأسماء والأحكام، ثم نواقض الإسلام». وتترجم عنوانه إلى الإنجليزية «Idols»، وإلى الأردية «اللہ کے علاوہ پوجی جانے والی تمام چیزیں»، وإلى الإندونيسية «Berhala-berhala». {cite:terminologyenc 72465}

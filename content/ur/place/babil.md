@@ -2,12 +2,12 @@
 id: place/babil
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-1 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/babil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/babil.md}
 ---
 
 ## خلاصہ
-بابل ایک چھوٹا سا گاؤں ہے جو کبھی عظیم شہر تھا، جس میں کنعانیوں کے زمانے کی عراق کی قدیم ترین عمارتیں ہیں۔
+بابل ایک چھوٹا سا گاؤں ہے جو کبھی ایک عظیم شہر تھا؛ عراق کی سب سے قدیم عمارتیں کنعانیوں کے زمانے کی ہیں۔
 
 ## الادریسی میں
 الادریسی بابل کو ایک چھوٹا سا قصبہ کہتے ہیں جو کبھی ایک عظیم شہر تھا، اور یہ کنعانی دور کے دوران عراق کی سب سے پرانی عمارت ہے، جسے ان کے بادشاہوں نے آباد کیا اور دوبارہ تعمیر کیا گیا {cite:nuzhat-al-mushtaq-2002 p.670}. اس میں عمارتوں کے آثار اور کھڑے کھنڈرات موجود ہیں جو ظاہر کرتے ہیں کہ یہ کبھی ایک عظیم مصر تھا {cite:nuzhat-al-mushtaq-2002 p.670}. کچھ تاریخوں میں روایت آتی ہے کہ الدحاک نے اسے سب سے پہلے تعمیر کیا اور طباعہ کے ذریعے آباد کیا، اور ابراہیم نے اس میں داخل ہوا {cite:nuzhat-al-mushtaq-2002 p.670}.
@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-1 lane
 
 ## تفتیش کاروں کے لیے نوٹس
 - قابل مطالعہ ذرائع: نزہة المشتاق ⁦(قاہرہ 2002 ایڈیشن)⁩؛ انسائیکلوپیڈیا: بابل سرکل جلد اول میں۔
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو 'بابل' کے طور پر درج کرتی ہے اور اسے 'مقامات' کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں 'بابلون' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 75861}

@@ -2,8 +2,8 @@
 id: concept/tarshid-release-of-guardianship
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tarshid-release-of-guardianship.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tarshid-release-of-guardianship.md}
 ---
 ## خلاصہ
 رہنمائی یہ ہے کہ کسی نابالغ سے آزمائش کے بعد رکاوٹ کو دور کیا جائے، اور رہنمائی حنفیوں، مالکیوں اور حنبلیوں کے مطابق دولت کی آواز ہے، اور شافعیوں کے مطابق دین و دولت کی درستگی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964}
@@ -25,3 +25,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## بچت میں غلطی کی صورت میں پیسے کی ضمانت
 حنفیوں کا ماننا ہے کہ اگر کسی نابالغ کا سرپرست اسے اس کی پختگی سے پہلے رقم دے دے تو وہ رقم ضائع یا تباہ ہو جاتی ہے، اور ایگزیکیوٹر ذمہ دار ہو جاتا ہے۔ مالکی اور حنبلی کا ماننا ہے کہ سرپرست اس چیز کا ذمہ دار نہیں ہے جو اس نے اپنی مناسب فیصلے کے بعد تباہ کی کیونکہ اس نے اپنی صوابدید سے عمل کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4966}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «ترشيد»، وتصنفه تحت «الفقه وأصوله، ثم فقه المعاملات، ثم الصلح وأحكام الجوار». وتترجم عنوانه إلى الإنجليزية «Declaring one to be of age»، وإلى الأردية «راہنمائی کرنا، ہدایت دینا، راستہ بتانا، بچہ کے سن رشد کو پہنچ جانے پر اس کے اوپر سے مالی تصرف کی پابندی ختم کردینا۔ »، وإلى الفرنسية «Orientation»، وإلى الإسبانية «Orientación»، وإلى الإندونيسية «Petunjuk». {cite:terminologyenc 3629}

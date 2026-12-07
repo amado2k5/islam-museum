@@ -2,8 +2,8 @@
 id: concept/maqbara
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/maqbara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/maqbara.md}
 ---
 ## خلاصہ
 زبان میں، قبرستان قبروں کی جگہ ہے، اور قبر وہ جگہ ہے جہاں مرحوم کو دفن کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14908}
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## اس میں خود کو آرام دینا
 شافعی اور حنبلی قبروں میں رفع حاجت کرنے سے منع کرتے ہیں، جبکہ حنفی اسے ناپسند کرتے ہیں، جبکہ ابن عابدین ناپسندیدگی کو حرام سمجھتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14912}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+اسلامی اصطلاحات اور لغات کے ترجمہ شدہ انسائیکلوپیڈیا میں اس اندراج کو 'قبرستان' کے طور پر درج کیا گیا ہے اور اسے 'دیگر' کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں 'قبرستان'، اردو میں 'قبرستان'، فرانسیسی میں 'Cimetière'، اور انڈونیشین میں 'Pekuburan' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7344}

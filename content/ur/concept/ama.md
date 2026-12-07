@@ -2,8 +2,8 @@
 id: concept/ama
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ama.md}
 ---
 ## خلاصہ
 زبان میں اندھا پن تمام بینائی کا نقصان ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11803}.
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 جمعہ کی نماز کے احکامات 'جمعہ کی نماز'، گواہی 'گواہی' میں، اور 'لیان' میں 'لیان' میں زیر غور آتے ہیں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11805}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز میں اس اندھے پن کے طور پر درج ہے، اور اسے 'فقہ اور اس کے اصول، پھر عدلیہ، پھر شہادت' کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں 'اندھا'، اردو میں 'اندھا پان، کور چشمی'، فرانسیسی میں 'Cécité'، اور انڈونیشین میں 'Buta' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 64592}

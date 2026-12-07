@@ -2,17 +2,36 @@
 id: person/al-qasim-ibn-hammud
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-qasim-ibn-hammud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/al-qasim-ibn-hammud.md}
 ---
-## جائزہ
-القاسم بن حمود بن میمون الادریسی، علی بن حمود الناصر کے بھائی، [[group/banu-hammud|بنی حمود]]. {cite:tarikh-ibn-khaldun-ibar}
+## خلاصہ
 
-## الاندلس میں
-ابن خلدون کہتے ہیں کہ قاسم اور ان کے بھائی سلیمان ابن الحکم المستطتین کے قریب تھے جب انہوں نے انہیں اندلس میں بربر خلیفہ مقرر کیا، اور انہوں نے ان کی حکومت میں اچھی خدمت کی، اس لیے انہوں نے انہیں الجزیرہ پر مقرر کیا۔ {cite:tarikh-ibn-khaldun-ibar}
+القاسم بن حمود، بھائی [[person/ali-ibn-hammud-al-nasir|علی بن حمود الناصر]] اور سے [[group/banu-hammud|بنی حمود]]. ترک انسائیکلوپیڈیا آف اسلام میں "ہمودیز" کے اندراج میں ذکر ہے کہ انہوں نے فرض کیا [[place/seville|سیویل]]، اور ان کے بربر حامیوں نے ان کے ساتھ بطور خلیفہ بیعت کی اور لقب المأمون رکھا، پھر ان کے بھتیجے نے انہیں ہٹا دیا [[person/yahya-al-mutali|یحییٰ]] اور اسے قید کر دیا۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497}
+
+## خلافت سے پہلے
+
+مضمون میں علی کو اپنا بھائی قرار دیا گیا ہے، اور ذکر ہے کہ علی نے اقتدار سنبھالا [[place/seville|سیویل]] اس سے پہلے کہ وہ خلیفہ بنے۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497} جہاں تک نیچے محفوظ قدیم متن کا تعلق ہے، یہ ابن خلدون کی پیروی کرتا ہے، جو کہتے ہیں کہ سلیمان المستعین نے الجزیرہ کے دو بھائیوں کو مقرر کیا؛ دونوں روایات میں دو مختلف مقامات کا ذکر ہے، اور یہ صفحہ ان سے میل نہیں کھاتا۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## خلافت
+
+ان کے بربر حامیوں نے ان سے بطور خلیفہ وفاداری کا عہد کیا اور انہیں المأمون کا خطاب دیا۔ مضمون میں ذکر ہے کہ انہوں نے اپنے بھائی کے قاتلوں کو سزا دی اور ابتدائی طور پر ان کی پالیسی کو مصالحتی اور منصفانہ قرار دیا۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497}
+
+## یحییٰ کے ساتھ تنازعہ
+
+ان کے بھتیجے یحییٰ نے انہیں معزول کر دیا، اس لیے وہ سیویل واپس چلے گئے۔ پھر یحییٰ کے فرار ہونے کے بعد وہ اقتدار میں واپس آئے [[place/malaga|مالاگا]]. 414 ہجری ⁦(1023 عیسوی)⁩ میں، یحییٰ نے اسے اس کے دو بیٹوں کے ساتھ قید کر دیا، اور مضمون میں کہا گیا ہے کہ اسے کئی سال بعد قتل کر دیا گیا۔ ان اتار چڑھاؤ کی ترتیب یہاں کسی دوسرے ماخذ میں تصدیق شدہ نہیں ہے۔ {cite:tdv-hammudiler s.v. HAMMÛDÎLER, vol. 15 pp. 496-497}
+
+## پچھلا متن
+
+### جائزہ
+القاسم بن حمود بن میمون الادریسی، علی بن حمود الناصر کے بھائی، [[group/banu-hammud|بنی حمود]]. {cite:tarikh-ibn-khaldun-ibar}
+
+### الاندلس میں
+ابن خلدون کہتے ہیں کہ قاسم اور ان کے بھائی سلیمان ابن الحکم المستطتین کے قریب تھے جب انہوں نے انہیں اندلس میں بربر خلیفہ مقرر کیا، اور انہوں نے ان کی حکومت میں اچھی خدمت کی، اس لیے انہوں نے انہیں الجزیرہ پر مقرر کیا۔ {cite:tarikh-ibn-khaldun-ibar}
+
+### خلافت
 جب ان کے بھائی علی کا انتقال ہوا تو القاسم نے خلافت سنبھالی اور انہیں "المأمون" کا خطاب دیا گیا۔ ان کے بھتیجے یحییٰ ابن علی نے ان کے والد کے بعد ان سے تعلقات ختم کر دیے، اور یحییٰ نے جانشینی سنبھالی۔ ابن خلدون انہیں قرطبہ میں بنی حمود کے آخری خلیفوں میں شمار کرتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## محققین کے لیے نوٹس
+### محققین کے لیے نوٹس
 - گورنر کی تخت نشینی اور وفات کی تاریخیں ڈیٹا میں موجود نہیں ہیں اور اضافی ذرائع کی ضرورت ہے۔

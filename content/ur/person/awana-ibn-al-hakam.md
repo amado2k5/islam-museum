@@ -2,17 +2,23 @@
 id: person/awana-ibn-al-hakam
 lang: ur
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code subagent (prose-gaps translation)"
-  model: claude-haiku-5-5
-  run: prose-gaps-translate-claude-person-9
-  source: "content/ar/person/awana-ibn-al-hakam.md"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/awana-ibn-al-hakam.md}
 ---
 ## خلاصہ
-عوانۃ بن الحکم بن عیاض بن وزر الکلبی، علامہ اخباری ابو الحکم کوفی نابینا، فصحاء میں سے ایک؛ ان کی کتاب «التاریخ» اور کتاب «سیر معاویۃ وبنی أمیۃ» اور دوسری کتابیں ہیں، ان سے ہشام بن الکلبی وغیرہ نے روایت کیا، اور وہ نقل میں سچے تھے۔ ابن ندیم کہتے ہیں کہ ان کی وفات 147ھ میں ہوئی۔ {cite:siyar-alam-nubala-ideas-house p.2979}
+عوانہ ابن الحکم بن ایاد بن وزیر الکلبی، عالم اور خبریں کے عالم ابو الحکم الکوفی الدریر، جو فصیح علماء میں سے ایک تھے؛ انہوں نے 'التاریخ' اور 'معاویہ و بنی امیہ کی زندگی' اور دیگر کتابیں تصنیف کیں۔ ہشام بن الکلبی اور دیگر نے ان سے روایت کی اور اسے منتقل کرنے میں قابل اعتماد تھے۔ الندم نے کہا کہ وہ سال 147 ہجری میں وفات پا گئے۔ {cite:siyar-alam-nubala-ideas-house p.2979}
 
-## الأعلام میں ترجمہ
-الزرکلی عوانۃ بن الحکم بن عوانۃ بن عیاض، بنو کلب میں سے، ابو الحکم کا تذکرہ کرتے ہیں، اور انہیں کوفہ کا ایک مؤرخ بتاتے ہیں، اور ان کی وفات 147ھ ⁦(764م)⁩ لکھتے ہیں۔ {cite:al-aalam vol. 5 p. 93} وہ نابینا، انساب اور شعر کے عالم اور فصیح تھے، اور ان پر بنو امیہ کے لیے اخبار گھڑنے کا الزام لگایا گیا۔ {cite:al-aalam vol. 5 p. 93} یاقوت سے نقل ہے کہ مدائنی کی زیادہ تر خبریں ان سے ہیں، اور ان کی تاریخ میں ایک کتاب اور معاویہ کی سیرت پر ایک کتاب ہے۔ {cite:al-aalam vol. 5 p. 93}
+## ان کا میڈیا میں ترجمہ
+الزرکالی نے بنو کلب سے اوانہ بن الحکم بن عوانہ ابن ایاد کی سوانح عمری لکھی، جس میں انہیں کوفہ کا مورخ قرار دیا گیا ہے، اور ان کی وفات کو 147 ہجری ⁦(764 عیسوی)⁩ قرار دیا گیا ہے۔ {cite:al-aalam vol. 5 p. 93} وہ نابینا تھا، نسب نامہ اور فصیح شاعری میں ماہر تھا، اور امویوں کے بارے میں خبریں گھڑنے کا الزام تھا۔ {cite:al-aalam vol. 5 p. 93} وہ یاقوت کا یہ بھی حوالہ دیتے ہیں کہ المدعینی کی زیادہ تر رپورٹس ان کی ہیں، اور ان کے پاس تاریخ پر ایک کتاب اور معاویہ کی سوانح حیات پر ایک کتاب ہے۔ {cite:al-aalam vol. 5 p. 93}
+
+## تعریف
+وہ عوانہ ابن الحکم ابن عوانا ابن ایاد ہیں اور بنو کلب سے تعلق رکھتے ہیں۔ {cite:al-aalam vol. 5 p. 93} وہ نسب نامہ اور شاعری میں ماہر اور فصیح تھے۔ {cite:al-aalam vol. 5 p. 93}
+
+## ان کی سوانح حیات
+وہ کوفہ سے تھا۔ {cite:al-aalam vol. 5 p. 93}
+
+## تصانیف
+یاقوت نے ذکر کیا کہ المدعینی کی زیادہ تر رپورٹس انہی کی طرف سے ہیں۔ {cite:al-aalam vol. 5 p. 93} انہوں نے معاویہ کی تاریخ اور سوانح حیات پر ایک کتاب تحریر کی۔ {cite:al-aalam vol. 5 p. 93}
+
+## ماخذ میں کیا کہا گیا
+ان پر امویوں کے لیے خبریں گھڑنے کا الزام تھا۔ {cite:al-aalam vol. 5 p. 93}

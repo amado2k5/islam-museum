@@ -2,8 +2,8 @@
 id: concept/asma-al-tawwab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-tawwab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-tawwab.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں 'توبہ' کا نام اس طرح بیان کیا گیا ہے کہ وہ خادم کو توبہ کی طرف رہنمائی کرتا ہے اور پھر اس سے توبہ قبول کرتا ہے۔ یہ خطبی، ابن تیمیہ، ابن القییم اور السعدی سے بھی اقتباس کرتا ہے، اور کہتا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1566}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-37|2:37]]، [[passage/quran-2-160|2:160]]، [[passage/quran-9-104|9:104]] {cite:islamenc 104/1566}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "التواب" کے طور پر درج کرتی ہے اور اسے "خوبصورت ناموں" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "التواب ⁦(توبہ کی قبولیت)⁩"، اردو میں "توبہ قبول کرنا"، ترکی میں "التواب" اور انڈونیشین میں "التواب ⁦(مہا پمبری توبات)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176702}

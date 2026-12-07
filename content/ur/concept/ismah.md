@@ -2,8 +2,8 @@
 id: concept/ismah
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ismah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ismah.md}
 ---
 ## خلاصہ
 زبان میں، معصومیت مطلق ممانعت اور تحفظ ہے، اور یہ شادی کے معاہدے کی طرف اشارہ کرتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11644}.
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 انبیاء کی معصومیت کو 'نبی' میں، طلاق کو 'طلاق' میں، اور تفویض کو 'تفویض' میں سمجھا جاتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11647}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو 'اسمہ' کے طور پر درج کرتی ہے اور اسے 'عقیدہ، پھر رسولوں پر ایمان، پھر نبوت' کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں 'پروٹیکشن'، اردو میں 'اسماعت'، فرانسیسی میں 'Infaillibilité ⁦('اسمہ)⁩'، ترکی میں 'Dokunulmazlık'، اور انڈونیشین میں 'Penjagaan' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7439}

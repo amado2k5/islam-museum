@@ -2,8 +2,8 @@
 id: person/muhammad-farid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-farid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/muhammad-farid.md}
 ---
 
 ## جائزہ
@@ -15,3 +15,15 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 انہوں نے مصر کی آزادی کے لیے وسیع سفر کیا اور جنیوا میں انتقال کر گئے؛ ان کا جسم قاہرہ منتقل کر دیا گیا۔ الزرقالی کہتے ہیں کہ انہوں نے اپنی ساری دولت اپنے ملک کی خدمت میں صرف کی۔ {cite:al-aalam}
 
 ان کی کتابوں میں *سلطنت عثمانیہ کی تاریخ*، *البہجہ التوفقیہ فی تاریخ العصر الخدیویہ*، اور *رومیوں کی تاریخ* شامل ہیں، جن سے پہلی جلد شائع ہوئی۔ {cite:al-aalam}
+
+## تعریف
+محمد فرید مصر پر برطانوی قبضے کے دوران نیشنل پارٹی کے سربراہ تھے۔ {cite:al-aalam vol. 6 p. 328}
+
+## ان کی سوانح حیات
+محمد فرید قاہرہ میں پیدا ہوئے اور السن اور قانون کے اسکولوں میں تعلیم حاصل کی۔ {cite:al-aalam vol. 6 p. 328} محمد فرید نے اپیل کے مقدمے کی ذمہ داری سنبھالی، پھر وکیل بن گئے اور عوامی خدمت بند کر دی۔ {cite:al-aalam vol. 6 p. 328} محمد فرید کو 1912 میں قید اور جلاوطن کر دیا گیا اور انہوں نے مصری مقصد کا دفاع کیا۔ {cite:al-aalam vol. 6 p. 328}
+
+## تصانیف
+مرحوم محمد فرید نے بالائی ریاست کی تاریخ اور مصر سے مصر تک کی تاریخ پر لکھا۔ {cite:al-aalam vol. 6 p. 328}
+
+## وفات
+محمد فرید برلن میں انتقال کر گئے اور ان کی لاش قاہرہ منتقل کر دی گئی۔ {cite:al-aalam vol. 6 p. 328}

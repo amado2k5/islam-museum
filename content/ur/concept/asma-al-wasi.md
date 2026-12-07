@@ -2,8 +2,8 @@
 id: concept/asma-al-wasi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-wasi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-wasi.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں نام "الوسیٰ" کو اس شخص کے طور پر بیان کیا گیا ہے جس کے پاس ہر وصف کا سب سے مکمل اور مکمل معنی ہو۔ یہ الطبری، الخطابی اور ابن تیمیہ سے اقتباسات دیتا ہے، اور بیان کرتا ہے کہ ایک گروہ علماء اس کے دشمن ہیں 'سب سے خوبصورت ناموں میں'، جن میں ابن حزم، ابن حجر، ابن العربی، القرطوبی، الحلمی، البیحقی، ابن الوزیر، ابن القیم، السعادی، العثیمین، الحمود، اور الشربسی شامل ہیں {cite:islamenc 104/1577}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'الوسی' کے عنوان سے درج کیا ہے اور اسے 'سب سے خوبصورت نام' کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں 'الواسی' ⁦(سب کو گلے لگانے والا)⁩، اردو میں 'کاشادی والا'، ترکی میں 'الواسی'، اور انڈونیشین میں 'الواسی' ⁦(محلواس)⁩ کے طور پر ترجمہ کیا گیا ہے۔" {cite:terminologyenc 176927}

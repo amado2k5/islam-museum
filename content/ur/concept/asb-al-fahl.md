@@ -2,8 +2,8 @@
 id: concept/asb-al-fahl
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asb-al-fahl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asb-al-fahl.md}
 ---
 ## خلاصہ
 لغت میں، asb مادہ کی ملاپ ہے، یعنی مادہ کے لیے اس کا ڈھانپنا؛ اس کا مطلب اس کا منی یا ملاپ کی فیسیں بھی ہو سکتی ہیں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 ملازمت 'اجرتوں' کے تحت سنبھالی جاتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «عسب الفحل»، وتصنفه تحت «الفقه وأصوله، ثم فقه المعاملات، ثم الإجارة». وتترجم عنوانه إلى الإنجليزية «Male animal rented for mating»، وإلى الأردية «سانڈ کو اس کی مادہ پر چڑھانا، سانڈ کا مادہ منویہ۔ »، وإلى الفرنسية «Animal reproducteur / Étalon»، وإلى الإسبانية «Animal semental»، وإلى الإندونيسية «Mengawinkan pejantan». {cite:terminologyenc 64585}

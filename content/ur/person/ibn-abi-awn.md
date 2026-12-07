@@ -2,8 +2,8 @@
 id: person/ibn-abi-awn
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ibn-abi-awn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/ibn-abi-awn.md}
 ---
 
 ## جائزہ
@@ -11,3 +11,10 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## یہ صفحہ کیا نہیں رکھتا
 یہاں موجود ڈیٹا میں ان کی تاریخ پیدائش یا اس رپورٹ سے پہلے ان کی زندگی کے بارے میں کچھ بھی ذکر نہیں ہے۔ مزید ماخذ درکار ہے۔
+
+## 'نمایاں شخصیات کی موت' سے
+## تصانیف
+ابن ابی عون ایک معروف مصنف اور بہترین تصانیف کے مصنف تھے، جن میں تشبیہات اور خاموش جوابات شامل ہیں۔ {cite:wafayat-ihsan-abbas vol. 2 p. 156}
+
+## وفات
+ابن ابی عون کو کوڑے مارنے کے بعد گردن پر مارا گیا، پھر اسے صلیب پر چڑھایا گیا اور آگ سے جلا دیا گیا۔ {cite:wafayat-ihsan-abbas vol. 2 p. 156}

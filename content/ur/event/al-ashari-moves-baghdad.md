@@ -2,9 +2,20 @@
 id: event/al-ashari-moves-baghdad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/al-ashari-moves-baghdad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/event/al-ashari-moves-baghdad.md}
 ---
+## خلاصہ
+ابو الحسن الشعری اپنی زندگی کے آخری سالوں میں بغداد منتقل ہو گئے، جہاں وہ 0324 ہجری / 0935-936 عیسوی میں وفات پا گئے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} وہ معتزلیوں کو چھوڑنے کی تاریخ اہل السنت کو 0300 ہجری / 0912-913 عیسوی میں دیتے ہیں۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## بغداد منتقل ہونا
+انسائیکلوپیڈیا کے مطابق وہ اپنی زندگی کے آخر میں بغداد منتقل ہوئے، اور منتقلی کی تاریخ ایک سال نہیں بتاتی۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} انہیں معتزلیوں کے نظریات کا دقیق اور تفصیلی علم تھا، جیسا کہ ان کی وضاحتی کتاب 'مقام الاسلامیین' سے ظاہر ہوتا ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## اس کے ساتھی اور اس کا اسکول
+ان کے بہت سے پیروکار اشعاری کے نام سے جانے گئے، اگرچہ ان میں سے زیادہ تر کچھ معاملات میں ان سے اختلاف رکھتے تھے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} العشعری پہلے شخص نہیں تھے جنہوں نے الہیات کو اہل السنہ کے عقیدے کی حمایت کے لیے لاگو کرنے کی کوشش کی؛ ان سے پہلے الحارث بن اسد المحاسبی نے بھی اسی طرح کی کوششیں کی تھیں۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} تاہم، ایسا لگتا ہے کہ وہ سب سے پہلے اس کے سامنے سنیوں کے ایک بڑے ہجوم پر ایسا کرنے والے تھے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} یورپی قاری کا ماننا ہے کہ ان کے دلائل احمد ابن حنبل کے سخت گیر پیروکاروں کے دلائل سے مختلف نہیں ہیں۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} مضمون میں یہ ذکر نہیں کیا گیا کہ بغداد میں ان کے زیر تعلیم کون تھا یا وہاں ان کے ساتھیوں کے نام۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## پچھلا متن
+
 ## جائزہ
 اپنے آخری سالوں میں، ابو الحسن الشعری بغداد منتقل ہو گئے، جہاں انہوں نے رہائش اختیار کی اور تعلیم حاصل کی {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. ان کے زیر تعلیم اماموں کے ایک گروہ نے تعلیم حاصل کی، جن میں ابو الحسن البوہیلی، ابو الحسن الکرمانی، ابو زید المروازی، ابو عبداللہ ابن مجاہد البصری، ظہیر ابن احمد السرخسی، اور ابو سهل السلقی شامل تھے؛ ان اور اسی طرح کے شخصیات کے ذریعے ان کا مذہبی راستہ پھیلا یہاں تک کہ ان کے پیروکاروں کو اشعری کہا جانے لگا۔ {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}.
 

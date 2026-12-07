@@ -2,8 +2,8 @@
 id: concept/ahl-al-harb
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ahl-al-harb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ahl-al-harb.md}
 ---
 ## تعریف
 جنگ کے لوگ غیر مسلم ہیں جو ذمہ کے عہد میں داخل نہیں ہوئے اور مسلمانوں کی حفاظت یا عہد سے مستفید نہیں ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
@@ -33,3 +33,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - جنگجوؤں کے ساتھ تجارت محفوظ طریقے سے اجازت یافتہ ہے، ہتھیار فراہم نہیں کیے جا سکتے، برآمدی تنازعات کی اجازت ہے، اور خوراک ان کو برآمد کی جا سکتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3609}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
 - ایک مسلمان کی شادی تحریری جنگ کے لیے جائز ہے، جیسے ذمی، جیسا کہ اللہ سورۃ المائدہ ⁦(آیت 5)⁩ میں فرماتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
 - ایک بائبل کی فوجی بیوی جیسے مسلمان عورت کے لیے نان و نفقہ واجب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اور لغات اس اندراج کو 'جنگ کے لوگ' کے عنوان سے پیش کرتا ہے، جسے 'فقہ اور اس کے اصول، پھر عبادت کی فقہ، پھر جہاد، پھر جہاد کے احکام اور مسائل' کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں 'جنگجو کافر'، اردو میں 'حربی' کے طور پر، فرانسیسی میں 'Mécréants belligérants'، ہسپانوی میں 'اہل الحرب'، اور انڈونیشین میں 'اہلو الحرب' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 4079}

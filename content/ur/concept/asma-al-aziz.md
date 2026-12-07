@@ -2,8 +2,8 @@
 id: concept/asma-al-aziz
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-aziz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-aziz.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام 'العزیز' کو اس شخص کے طور پر بیان کرتا ہے جو مکمل وقار کا حامل ہو اور اپنی طاقت، برتری اور مزاحمت سے باقی سب کچھ فتح کرے۔ یہ اپنے معنی میں الخطابی، ابن تیمیہ، ابن القائم اور السعدی کے اقوال بیان کرتا ہے، جن میں کہا گیا ہے کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ زیادہ تر لوگ جنہوں نے سب سے خوبصورت ناموں کے بارے میں لکھا، ان کا ذکر کرتے ہیں {cite:islamenc 104/1612}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-260|2:260]]، [[passage/quran-3-4|3:4]]، [[passage/quran-36-38|36:38]] {cite:islamenc 104/1612}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اور لغات اس اندراج کو "العزیز" کے طور پر درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "العزیز ⁦(قادر مطلق)⁩"، اردو میں "غالب"، ترکی میں "العزیز"، اور انڈونیشی میں "العزیز ⁦(محمولیا)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176585}

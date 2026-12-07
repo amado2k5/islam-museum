@@ -2,8 +2,8 @@
 id: concept/tazwij-marriage-contracting
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/tazwij-marriage-contracting.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tazwij-marriage-contracting.md}
 ---
 ## خلاصہ
 شادی ایک ایسا معاہدہ ہے جو مرد کو عورت کے ساتھ لطف اندوز ہونے کی اجازت دیتا ہے، اور عورت کا مرد سے لطف اندوز ہونا جائز ہے۔ اس کا فیصلہ حالات کے مطابق مختلف ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5022} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5023}
@@ -20,3 +20,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 زیادہ تر فقہاء کے مطابق بالغ، عقلمند، آزاد اور صحت مند عورت خود نکاح کا آغاز نہیں کرتی؛ بلکہ سرپرست اسے حدیث کی بنیاد پر انجام دیتا ہے: 'میرے سرپرست کے بغیر کوئی شادی نہیں ہوتی' اور عائشہ کی حدیث میں: 'جو عورت اپنے سرپرست کی اجازت کے بغیر شادی کرے، اس کی شادی باطل ہے۔' وہ کسی اور سے شادی کرنے کی اجازت نہیں رکھتی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5024}
 پہلے بچے کو اس کے سرپرست زبردستی زبردستی کرتا ہے، اور اس کی اجازت لینا تجویز کیا جاتا ہے۔ شافعی مکتب کے مطابق نوجوان شادی شدہ عورت کو بلوغت تک اور اجازت لینے تک شادی نہیں کرنی چاہیے۔ بڑی عمر کی شادی شدہ عورت کو اس کی اجازت اور رضامندی کے بغیر شادی کی اجازت نہیں کیونکہ نوجوان مرد کی حدیث اپنے سرپرست کے مقابلے میں زیادہ حق دار ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5024}
 جہاں تک حنفیوں کا تعلق ہے، وہ بالغ کو زبردستی کرنے کی اجازت نہیں دیتے، چاہے وہ کنواری ہو یا کنواری، اور شادی کا معاہدہ اس کی اپنی رضامندی سے ہوتا ہے۔ نابالغ کو اس کے سرپرست زبردستی زبردستی کرتا ہے، اور ایک ذہنی مریض عورت کو اس کے سرپرست کی رضامندی سے مجبور کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5025}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "شادی" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "شادی میں دینا"، اردو میں "شادی کروانا" اور انڈونیشین میں "مینیکاکان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7273}

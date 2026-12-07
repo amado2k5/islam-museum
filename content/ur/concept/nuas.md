@@ -2,8 +2,8 @@
 id: concept/nuas
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/nuas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/nuas.md}
 ---
 ## خلاصہ
 لسانیات میں، نیند آنا نیند کے آغاز یا کم نیند کو ظاہر کرتا ہے، جس میں حواس کی سستی ہوتی ہے بغیر انہیں کھوئے۔ اس کی ایک علامت موجود افراد کی بول چال سننا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15795}
@@ -16,3 +16,5 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## مقامات تلاش کریں
 وہ نیند کا اس کے آزاد اندراج میں جائزہ لیتے ہیں کیونکہ قانون دان نیند کے زیادہ تر فیصلوں اور وہاں اس کے وضو پر اثرات پر بات کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
 
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "نیند آنا" کے طور پر درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "ڈروسینس"، اردو میں "اونگ"، اور فرانسیسی میں "سومنولینس" ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7090}

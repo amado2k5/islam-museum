@@ -2,8 +2,8 @@
 id: concept/fawat-hajj
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/fawat-hajj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/fawat-hajj.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 مس کارڈ عبادت کو شریعت کے مطابق مقرر وقت سے ہٹانے کے طور پر بیان کرتا ہے، اور یہ مس شدہ حج سے ظاہر ہوتا ہے، یعنی جب کوئی شخص حج کے دوران احرام میں داخل ہوتا ہے اور پھر عرفات میں کھڑے ہونے کا وقت گزار لیتا ہے بغیر کسی چیز کو حاصل کیے۔ زبان میں ذکر ہے کہ یہ برتری ہے اور کسی چیز کا ادراک نہ کرنا، اور اس کا مطلب ہے کسی چیز کا روانگی اور خاتمہ {cite:islamenc 105/1681}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "فوات" کے طور پر درج کیا ہے، اور اسے "فقہ اور اس کے اصول، پھر عبادت کی فقہ، پھر دعا، پھر عوام کی بہانہ" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "مس شدہ اعمال"، اردو میں "چھوت جانا"، فرانسیسی میں "مانک"، اور انڈونیشین میں "ترلیواتکان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 50184}

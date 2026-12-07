@@ -2,8 +2,11 @@
 id: concept/rahbaniyya-fiqh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/rahbaniyya-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/rahbaniyya-fiqh.md}
 ---
 ## خلاصہ
 خانقاہی زندگی حیرت اور خوف کی زبان ہے، اور وہ راہب جو اصل میں عیسائیوں کے درمیان خانقاہ میں عبادت کرتا تھا، دنیاوی امور کو ترک کر دیتا ہے، اور تکنیکی معنی اس سے ہٹ کر نہیں ہٹتے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9019} اس سے متعلق اصطلاحات یہ ہیں: تنہائی، جو خانقاہی کا ایک ذریعہ ہے اور اصل اصول کے خلاف ہے، اور بدعنوانی کے وقت جائز ہو سکتا ہے، اور سیاحت کا مطلب ہے عبادت کے لیے زمین جانا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9019} شریعت نے عیسائی راہبوں کے مطابق اس کے معنی میں راہبانہ ازم کو منع کیا: حد سے زیادہ عبادت، دنیا چھوڑ دینا، عورتوں سے دور رہنا، لوگوں سے دور رہنا، اور مشکلات برداشت کرنا۔ فقہاء نے اسے سورۃ المعیدہ آیت 77 میں ان کے الفاظ اور جہاد کو قوم کے راہب کے طور پر بیان کرنے والے حدیث کی بنیاد پر ممنوع قرار دیا ہے، اور جو بھی میری سنت سے انحراف کرتا ہے اس کا حدیث میرا نہیں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9020} علماء نے اتفاق کیا کہ مسلمان کے لیے بہتر ہے کہ وہ لوگوں میں گھل مل جائے، اجتماعات اور علم کی محفلوں میں شرکت کرے، بیماروں کو واپس لائے، جنازے میں شرکت کرے، اور بھلائی کا حکم دے، جبکہ ان کے نقصان کا صبر کرے۔ النووی نے دلیل دی کہ یہ پیغمبر، انبیاء اور خلیفاء کی رہنمائی کا طریقہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9020} جہاں تک تنہائی کا تعلق ہے، یہ اس صورت میں تجویز کیا جاتا ہے جب وسیع پیمانے پر بغاوت یا بدعنوانی ہو جو ٹھیک نہ ہو سکے، یا جب یہ ممنوعہ میں جانے کا امکان زیادہ ہو۔ پہاڑی علاقے میں لوگوں سے دور رہنے کی فضیلت کے بارے میں احادیث موجود ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9021}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "خانقاہی ازم" کے عنوان سے درج کیا ہے، اور اسے "عقیدہ، پھر نام اور احکام، اور پھر جہالت کے مسائل" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "موناستیکزم" اور اردو میں "راہبانی، عمل کی دنیا سے دستبردار" کے طور پر ترجمہ کیا گیا ہے۔ فرانسیسی میں "Monachisme" اور ہسپانوی میں "Monacato"۔ {cite:terminologyenc 6667}

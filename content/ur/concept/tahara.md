@@ -2,8 +2,8 @@
 id: concept/tahara
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tahara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tahara.md}
 ---
 ## خلاصہ
 پاکیزگی، فقہی اصطلاحات میں، نجاست کو صاف کرنا اور پانی یا خشک وضو کے ذریعے نجاست کو دور کرنا ہے۔ {cite:ibn-rajab-jami-ulum-hikam p.489} اپنے دوسرے ایڈیشن میں، اسلامی انسائیکلوپیڈیا نے اس لفظ کو ایک زبانی ماخذ کے طور پر بیان کیا ہے جو پاکیزگی یا نجاستوں سے آزادی کی علامت ہے، اور یہی عنوان ہے جس کے تحت فقہ کی کتابیں مذہبی نظام کے مسائل کو بیان کرتی ہیں۔ {cite:encyclopaedia-of-islam-2 vol. 10 p. 114} مضمون میں کہا گیا ہے کہ صفائی کا مطلب اس کے علامتی اور رسوماتی معنی میں ہے، صحت کے معنی میں نہیں، چاہے کچھ مدافعین کچھ بھی دعویٰ کریں۔ {cite:encyclopaedia-of-islam-2 vol. 10 p. 114}
@@ -39,3 +39,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ کارڈ اسلام کو پاکیزگی کے مذہب کے طور پر پیش کرتا ہے، اور ذکر کرتا ہے کہ اس نے اندرونی ذات کو ایمان، تقویٰ اور تمام نیک صفات سے پاک کیا، اور ظاہری کو وضو، غسل اور ناپاکی سے پاک کیا۔ {cite:islamenc 114/22403}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "طہرا" کے عنوان سے درج کیا ہے اور اسے "فقہ اور اس کے اصول، پھر عبادت کی فقہ، پھر تطہیر، پھر پاکیزگی کی تعریف" کے تحت درجہ بندی کیا ہے۔ اس کا عنوان انگریزی میں "تطہیر"، اردو میں "طہارہ"، فرانسیسی میں "تطہیر ⁦(طہارہ)⁩"، ترکی میں "طہارت"، اور انڈونیشی میں "طہارہ" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 4064}

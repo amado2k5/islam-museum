@@ -2,8 +2,8 @@
 id: concept/ahl-al-ahwa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ahl-al-ahwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ahl-al-ahwa.md}
 ---
 ## تعریف
 خواہش: روح کا کسی ایسی چیز کی طرف مائل ہونا جو شریعت کے تقاضے کے خلاف ہو۔ اور خواہشات رکھنے والے مسلمانوں میں سے ہیں جو بہترین راستے سے ہٹ چکے ہیں، جیسے مجبوریت، قادریہ، معتعلیحی اور مشبیحہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
@@ -25,3 +25,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ کارڈ خواہشات کے لوگوں کو مسلمانوں میں ابھرے ہوئے فرقوں اور فرقوں کے طور پر بیان کرتا ہے اور انہیں اپنے نقطہ نظر سے موجد قرار دیتا ہے۔ یہ کہتا ہے کہ وہ بدعت، تقسیم، اختلافات اور شکوک کے مالک ہیں۔ یہ ان کے نشانات کو مبہم معاملات پر مبنی ثبوت سمجھتا ہے، واضح کو ترک کر دیتا ہے، جماعت سے جدا ہو جاتا ہے، اور جاہلوں کو ان کی تقلید کے لیے مالک سمجھتا ہے۔ یہ خواہشات رکھنے والے لوگوں میں فرق کرتا ہے، جو شک اور فساد والے عقائد کے حامل ہیں، اور بدکار لوگوں کے درمیان جو اور چوری جیسی خواہشات کی پیروی کرتے ہیں۔ یہ ذکر ہے کہ یہ اصطلاح فقہ میں نماز میں امامت کے باب اور کتاب عدلیہ کی گواہی میں آتی ہے {cite:islamenc 109/10433}. یہ کارڈ اس گروپ پر تنقیدی سنی سلفی نقطہ نظر سے جاری کردہ فیصلوں کی بنیاد پر حکمرانی کرتا ہے؛ یہ کارڈ کو منسوب کیا جاتا ہے اور میوزیم نے اسے اپنایا نہیں، اور یہاں رپورٹ نہیں کیا جاتا۔ {cite:islamenc 109/10433}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "خواہشات کے لوگ" کے عنوان سے درج کرتی ہے اور اسے "فرقے اور مذاہب" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "میل رکھنے والے لوگ"، اردو میں "خواہشات کے پیروکار"، فرانسیسی میں "Les gens de la passion"، ہسپانوی میں "اہل-اہوہ"، ترکی میں "ہیوا اہلی"، اور انڈونیشین میں "اہلی بدہ" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 8652}

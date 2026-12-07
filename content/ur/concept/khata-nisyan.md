@@ -2,9 +2,32 @@
 id: concept/khata-nisyan
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/khata-nisyan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/khata-nisyan.md}
 ---
+## خلاصہ
+بولغ المرم کی وضاحت غلطی، بھول جانے اور جبر پر مبنی باب ہے، اور ابن عباس کی حدیث میں ذکر ہے کہ اللہ تعالیٰ نے اس قوم پر غلطی اور بھول جانا مسلط کیا ہے اور جو کچھ انہیں مجبور کیا گیا تھا۔ {cite:bulugh-al-maram PDF pp. 577-579}
+
+## حدیث کے الفاظ
+اس نے کہا کہ غلطی وہ ہے جو انسان بغیر ارادے کے کرتا ہے۔ {cite:bulugh-al-maram PDF pp. 577-579}
+بھول جانا مطلب ہے معلومات کا ذہن سے غائب ہونا جبکہ آپ اسے فورا یاد نہ رکھ سکیں۔ {cite:bulugh-al-maram PDF pp. 577-579}
+جبر دوسروں کو ان کی رضامندی کے بغیر عمل کرنے یا عمل کرنے سے باز رکھنے پر مجبور کرنا ہے۔ {cite:bulugh-al-maram PDF pp. 577-579}
+
+## حدیث کی فقہ
+ذکر ہے کہ بخاری نے اس موضوع پر آزادی اور طلاق میں غلطی اور بھول جانے کے باب میں بات کی ہے۔ {cite:bulugh-al-maram PDF pp. 577-579}
+ابن حجر سے یہ روایت آئی ہے کہ یہ فیصلے عقلمند، منتخب، سوچ سمجھ کر اور یاد دلانے والے شخص کے ذریعے منظور کیے جاتے ہیں۔ {cite:bulugh-al-maram PDF pp. 577-579}
+اکثریت نے کہا کہ بھولنے والے کی طلاق مؤثر نہیں ہوتی، اور نہ ہی غلط شخص کی طلاق مؤثر ہوتی ہے، اور حنفیوں نے کہا کہ غلط شخص کی طلاق مؤثر نہیں ہوتی۔ {cite:bulugh-al-maram PDF pp. 577-579}
+اکثریت نے کہا کہ جبری طلاق نافذ نہیں ہوتی، جبکہ حنفی علماء نے کہا کہ یہ اثر پذیر ہوتی ہے۔ {cite:bulugh-al-maram PDF pp. 577-579}
+
+## الغزالی کے ہاں
+اس نے کہا [[person/al-ghazali-abu-hamid|ال، غزالی]] المصطفی میں، ظاہری الفاظ غلطی اور بھول جانے کی نفی کرتے ہیں، لیکن ایسا نہیں ہے؛ اصل مطلب اس کے فیصلے کو بلند کرنا ہے، عمل نہیں۔ {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+انہوں نے کہا کہ ضمانتوں، عدالتی ذمہ داریوں اور دیگر کے تمام فیصلوں میں یہ عمومی نہیں ہے۔ {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+انہوں نے کہا کہ یہ ایک عمومی قاعدہ ہے جو اثر کو مکمل طور پر رد کر سکتا ہے اور انفرادی اثرات کی تردید کو بھی ختم کر سکتا ہے۔ {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+
+## خلاصہ
+اکثریتی رائے کے مطابق غلطی، بھول جانا اور جبر آخرت کے اعتراض کے بہانے ہیں۔ جہاں تک ان کے قانونی اثرات کا تعلق ہے، یہ اسکولوں کے درمیان تفصیل سے بیان کیے جاتے ہیں۔ الغزالی کا ماننا ہے کہ حدیث حکم کو اٹھاتی ہے، عمل کو نہیں۔ {cite:bulugh-al-maram PDF pp. 577-579} {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+
+## پچھلا متن
 ## جائزہ
 غلطی اور بھول جانا ان امور میں شامل ہیں جنہیں اللہ نے اس گروہ کو معاف کیا ہے، جیسا کہ ابن عباس کے حدیث میں ذکر ہے، جو ابن رجب کی تفسیر میں ننتیسویں حدیث ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
 

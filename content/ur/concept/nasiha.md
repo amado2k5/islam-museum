@@ -2,8 +2,8 @@
 id: concept/nasiha
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/nasiha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/nasiha.md}
 ---
 ## خلاصہ
 نصیحت کا مقصد ان لوگوں کے لیے بھلائی کرنا ہے جنہیں نصیحت دی جاتی ہے اور ان کے لیے نیک اعمال کے ذریعے، چاہے وہ خوشی سے ہوں یا عمل میں۔ تمیم الداری کی حدیث میں ذکر ہے کہ 'مذہب نصیحت ہے' اللہ کے لیے، ان کی کتاب، ان کے رسول، مسلمانوں کے اماموں اور ان کے عام لوگوں کے لیے۔ {cite:sahih-muslim}
@@ -39,3 +39,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں دکھایا گیا ہے کہ اللہ نے رسول بھیجے اور کتابیں نازل کیں تاکہ لوگوں کی رہنمائی اور نصیحت کی جا سکے، اور لوگوں کو حکم دیا کہ وہ ایک دوسرے کو مشورہ دیں تاکہ وہ دنیا میں کامیاب ہو سکیں اور آخرت میں کامیاب ہوں۔ اسی لیے نصیحت کو عمل کی فضیلت اور ایمان والوں کے لیے ایک شاخ سمجھا جاتا تھا۔ {cite:islamenc 114/22420}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "نصیحت" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے زمرے میں رکھا ہے۔ اس کا عنوان انگریزی میں "نصیحت/خلوص"، اردو میں "خیر خواہی" اور انڈونیشین میں "نصیحات" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 36587}

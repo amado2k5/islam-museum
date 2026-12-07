@@ -2,8 +2,8 @@
 id: person/al-miqdad-ibn-amr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-miqdad-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/al-miqdad-ibn-amr.md}
 ---
 
 ## خلاصہ
@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں لکھا ہے کہ انہیں المقداد بن الاسود الکندی کے نام سے جانا جاتا ہے کیونکہ وہ حجر الاسود بن عبدالیغوث میں پلا بڑھا اور ان سے منسوب کیا گیا۔ اگرچہ ان کی اصل نسل المقداد بن عمر البحرانی ہے، کچھ لوگ کہتے ہیں کہ وہ الحضرمی تھے، اور انہوں نے بہت پہلے اسلام قبول کیا اور دیباء بنت الزبیر بن عبدالمطلب سے شادی کی۔ {cite:islamenc 108/10271}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو 'المقداد ابن عمر' کے عنوان سے درج کرتی ہے اور اسے 'معزز شخصیات' کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں 'المقداد بن 'عمر' اور اردو میں 'مقداد ابن اسود' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 41748}

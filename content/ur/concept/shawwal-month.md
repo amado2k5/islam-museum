@@ -2,8 +2,8 @@
 id: concept/shawwal-month
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/shawwal-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/shawwal-month.md}
 ---
 ## تعریف
 شوال قمری سال کے مہینوں میں سے ایک ہے، جو رمضان کے بعد آتا ہے۔ یہ عید فطر کا مہینہ ہے، اور حج کا پہلا مہینہ ہے جیسا کہ اللہ کے الفاظ سورۃ البقرہ (197) میں ذکر ہے: حج علم کا مہینہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10259}
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 شوالہ کارڈ میں اسے رمضان اور ذوقعدہ کے درمیان دسویں مہینہ قرار دیا گیا ہے، جس میں کہا گیا ہے کہ اس کے داخلے کی تصدیق اس کے ہلال چاند کو دیکھنے یا رمضان کے تیس دن مکمل کرنے سے ہوتی ہے، اس کا پہلا دن عید الفطر ہے، جس میں عید کی نماز جماعت میں ادا کی جاتی ہے اور زکوات الفطر کا وقت وہیں ختم ہوتا ہے۔ یہ حج کا پہلا مہینہ ہے {cite:islamenc 105/1671}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «شوال»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإنجليزية «Shawwaal (10th lunar month)»، وإلى الأردية «شوال کا مہینہ، قمری سال کا دسواں مہینہ۔ »، وإلى الفرنسية «[Mois de] Chawwâl»، وإلى الإسبانية «Shawwal»، وإلى الإندونيسية «Syawal». {cite:terminologyenc 965}

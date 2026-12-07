@@ -2,9 +2,9 @@
 id: concept/khiyana
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/khiyana.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/khiyana.md}
 ---
 
 ## خلاصہ
@@ -65,3 +65,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ کارڈ بڑے گناہوں میں سے ایک غداری سمجھا جاتا ہے اور منافقوں کی سب سے نمایاں خصوصیات میں سے ایک ہے، جس میں ابو ہریرہ کی منافق کی علامات کے بارے میں حدیث کا حوالہ دیا گیا ہے۔ {cite:islamenc 114/22508}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "دھوکہ" کے عنوان سے درج کیا ہے اور اسے "فضائل اور آداب" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "دھوکہ"، اردو میں "دھوکہ"، فرانسیسی میں "لا تراہیسون" اور انڈونیشین میں "خیانات" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 10776}

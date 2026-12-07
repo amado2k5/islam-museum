@@ -2,8 +2,8 @@
 id: person/bakathir-muhammad-ibn-muhammad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/bakathir-muhammad-ibn-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/bakathir-muhammad-ibn-muhammad.md}
 ---
 ## خلاصہ
 محمد بن محمد بن احمد بکاتیر، علم و ادب کے علماء میں ایک جج [[place/hadramawt|ہیڈراموٹ]]، شہر میں پیدا ہوئے [[place/seiyun|سی یون]] وہ وہیں وفات پا گئے۔ الزرکلی نے اپنی زندگی 1283 سے 1355 ہجری ⁦(1867–1936 عیسوی)⁩ کے درمیان گزاری۔ وہ بکاتیر خاندان سے تعلق رکھتے تھے، جو اپنی علمی کامیابیوں اور تاریم و سیون میں مساجد کے لیے مشہور ہیں۔ {cite:al-aalam vol. 7 p. 81} {cite:mawsuat-a3lam-ulama-adaba}
@@ -26,3 +26,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## ان کی نظم کی تفصیل
 یہ نظم عبداللہ بن محمد بن حمید بن عمر السقاف نے اچھی طرح بیان کی، جنہوں نے اسے "التکامل لی خاتمہ التشل" کا نام دیا، اور یہ شائع ہو چکی ہے۔ {cite:al-aalam vol. 7 p. 81}
+
+## 'نمایاں شخصیات کی موت' سے
+## تعریف
+وہ ایک قانون دان ہیں جنہیں طب کا علم ہے۔ {cite:al-aalam vol. 3 p. 297} وہ حضرموت سے تعلق رکھتے ہیں۔ {cite:al-aalam vol. 3 p. 297}
+
+## تصانیف
+انہوں نے کتاب 'پیور کلیرٹی اینڈ دی ہیلنگ میڈیسن ان میڈیسن' تصنیف کی۔ {cite:al-aalam vol. 3 p. 297}

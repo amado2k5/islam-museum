@@ -2,8 +2,8 @@
 id: concept/asma-al-mutakabbir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-mutakabbir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-mutakabbir.md}
 ---
 
 ## خلاصہ
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام 'المتکبیر' کو اس بلند مقام کے طور پر بیان کرتا ہے جو اپنی کمالیت اور عظمت کی وجہ سے برائی، کمی اور عیب سے بلند ہے۔ اس کے معنی میں الخطبی، ابن تیمیہ، ابن القیم اور سعدی سے اقتباس کیا گیا ہے، اور کہا گیا ہے کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، ان کا ذکر کرتے ہیں {cite:islamenc 104/1618}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-59-23|59:23]]، [[passage/quran-39-67|39:67]] {cite:islamenc 104/1618}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "المتكبير" کے عنوان کے تحت درج کرتی ہے اور اسے "خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "المتکبیر"، اردو میں "برائی والا"، ترکی میں "المتکبیر"، اور انڈونیشین میں "المتکبیر" ⁦(مہاتکبر)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176903}

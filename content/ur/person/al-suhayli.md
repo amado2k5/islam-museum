@@ -2,8 +2,8 @@
 id: person/al-suhayli
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-suhayli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/al-suhayli.md}
 ---
 ## جائزہ
 ابو القاسم عبدالرحمن ابن عبداللہ السہیلی، مالکی نحور دان اور الاندلس کے محفوظ امام، اور "الروض العنوف" کے مصنف، جو ابن ہشام کی زندگی پر تفسیر ہے۔ {cite:shadharat-dhahab p.751-752}
@@ -15,3 +15,12 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 وہ نابینا تھے، ایک مجموعے سے قراءت حاصل کرتے تھے، اور ابن عربی اور دیگر سے روایت کرتے تھے۔ وہ عربی، زبانوں اور روایات میں ماہر تھے، اور راستبازی، دینداری اور اطمینان کے لیے جانے جاتے تھے۔ {cite:shadharat-dhahab p.751-752}
 
 وہ 581 ہجری میں وفات پا گئے، اور گریگورین تبدیلی وجود میں آئی۔ {cite:shadharat-dhahab p.752}
+
+## تعریف
+السحیلی زبان اور سوانح حیات کے ماہر اور یادداشت کرنے والے تھے، لیکن وہ نابینا تھے۔ {cite:al-aalam vol. 3 p. 313}
+
+## ان کی سوانح حیات
+السحیلی مالاگا میں پیدا ہوئے اور سترہ سال کی عمر میں نابینا ہو گئے۔ {cite:al-aalam vol. 3 p. 313} السحیلی کی خبر مراکش کے حکمران تک پہنچی، جس نے اس سے درخواست کی اور اس کی عزت کی۔ {cite:al-aalam vol. 3 p. 313}
+
+## تصانیف
+السحیلی نے ابن ہشام کی کتاب 'الروض الأنف فی شرح السیراح النبوییہ' تصنیف کی۔ {cite:al-aalam vol. 3 p. 313} السحیلی نے سورۃ یوسف کی تشریح پر ایک کتاب تصنیف کی جو رباط لائبریری میں موجود ہے۔ {cite:al-aalam vol. 3 p. 313} السہیلی نے کتاب 'العرف و العلم فی ما ابزم فی القرآن من الاسماء' تصنیف کی۔ {cite:al-aalam vol. 3 p. 313} السہیلی نے کتاب 'العیدہ و التبیان لیما ابھی من تفسیر الکتاب المبین' تصنیف کی۔ {cite:al-aalam vol. 3 p. 313} السحیلی نے کتاب 'خیالات کے نتائج' تصنیف کی۔ {cite:al-aalam vol. 3 p. 313}

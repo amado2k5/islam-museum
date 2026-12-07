@@ -2,12 +2,15 @@
 id: place/al-qaha-medina
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/place/al-qaha-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/place/al-qaha-medina.md}
 ---
 
 ## خلاصہ
-کارڈ القہ کی شناخت مدینہ کے جنوب مغرب میں ایک گاؤں کے طور پر کرتا ہے جس کا ذکر سوانح عمری میں کثرت سے کیا گیا ہے {cite:islamenc 103/5349}۔
+قحہ کارڈ کو مدینہ کے جنوب مغرب میں ایک گاؤں کے طور پر جانا جاتا ہے، جس کا سوانح حیات میں اکثر ذکر کیا گیا ہے۔ {cite:islamenc 103/5349}.
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ میں الکاہا کی شناخت مدینہ کے جنوب مغرب میں واقع ایک گاؤں کے طور پر کی گئی ہے جس کا ذکر سوانح حیات میں کثرت سے کیا گیا ہے۔ اس میں وادی القاہ ہے جو جزیرہ نما عرب کی وادیوں میں سے ایک ہے اور تقریباً 75 کلومیٹر لمبی ہے۔ اس میں ذکر کیا گیا ہے کہ اسلام کے آغاز سے لے کر بدر کی طرف گاڑی کا رخ موڑنے تک یہ حج کے قافلوں کے لیے ایک گزرگاہ تھی، اور یہ کہ یہ بدر گورنری کے مشرق میں واقع ہے {cite:islamenc 103/5349}۔
+القاحہ القاحہ مدینہ المنورہ کے جنوب مغرب میں واقع ایک گاؤں کے طور پر جانا جاتا ہے اور سوانح حیات میں اکثر ذکر ہوتا ہے۔ اس میں وادی القاحہ شامل ہے، جو جزیرہ نما عرب کی وادیوں میں سے ایک ہے اور تقریبا 75 کلومیٹر طویل ہے۔ اس میں ذکر ہے کہ یہ حج کے قافلوں کے لیے ایک راستہ تھا جب تک کہ اسلام کے ابتدائی دنوں سے بدر جانے کا راستہ تبدیل نہیں کیا گیا، اور یہ بدر گورنریٹ کے مشرق میں واقع ہے {cite:islamenc 103/5349}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "القاحہ" کے عنوان سے درج کرتی ہے اور اسے "مقامات" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "القاحہ" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 75932}

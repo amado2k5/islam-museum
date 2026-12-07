@@ -2,8 +2,8 @@
 id: concept/asma-al-karim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-karim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-karim.md}
 ---
 
 ## خلاصہ
@@ -23,3 +23,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام 'الکریم' کو بھلائی اور عظیم فائدے والا قرار دیتا ہے، اور اس کے معنی کے بارے میں ابن تیمیہ، جو القائیم اور السعدی کے بیٹے تھے، کی اقوال منتقل کرتا ہے {cite:islamenc 104/36285}.
 
 کارڈ میں نام "اکرم" کو بھلائی اور سخاوت میں فراوان قرار دیا گیا ہے، جس کے ہاتھ میں تمام بھلائی اور تمام نیکی اس سے آتی ہے، جلال اس کے لیے ہو۔ اس بارے میں اقوال ابن تیمیہ اور ابن القیم سے منتقل ہوتے ہیں {cite:islamenc 104/36286}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "الکریم" کے عنوان سے درج کیا ہے اور اسے "سب سے خوبصورت ناموں" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "الکریم ⁦(فیاض)⁩"، اردو میں "کریم"، ترکی میں "الکریم"، اور انڈونیشین میں "الکریم ⁦(مہا پمورا)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 177127}

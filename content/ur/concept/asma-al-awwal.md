@@ -2,8 +2,8 @@
 id: concept/asma-al-awwal
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-awwal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-awwal.md}
 ---
 
 ## خلاصہ
@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں نام 'پہلا' اس نام کے طور پر بیان کیا گیا ہے جس کے سامنے اس سے پہلے کچھ نہیں ہے، اور اس میں ابن تیمیہ، بیٹے القیم اور سعدی کا حوالہ دیا گیا ہے، جس میں کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جو خوبصورت ناموں کے بارے میں لکھتے ہیں، اس کا ذکر کرتے ہیں {cite:islamenc 104/1581}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'دی فرسٹ' کے طور پر درج کیا ہے اور اسے 'سب سے خوبصورت نام' کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں 'الاول ⁦(پہلا)⁩'، اردو میں 'پہلا'، ترکی میں 'ال-ایول'، اور انڈونیشین میں 'الاول ⁦(مہاول)⁩' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176580}

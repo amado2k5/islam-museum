@@ -2,8 +2,8 @@
 id: concept/nazar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/nazar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/nazar.md}
 ---
 ## خلاصہ
 زبان کو دیکھنا آنکھ کا احساس یا اس کے ذریعے کسی چیز پر غور کرنا ہے، یعنی یادداشت، خیال رکھنا، اور غور و فکر، جس میں دیکھنا اس سے زیادہ مخصوص ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15763}
@@ -42,3 +42,5 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 علاج: یہ ان حالات میں اجازت یافتہ ہے جن میں فوری ضرورت، محدود توجہ، اور اکیلا نہ ہونا، اور مریض ایسا کرنے سے قاصر ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15789} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15790} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791}
 عدلیہ، شہادت، لین دین اور تعلیم: ضرورت کے مطابق دیکھنا جائز ہے۔ شافعیوں کے پاس گواہی دینے کے بارے میں تفصیلی رائے ہے، جبکہ حنبلی گواہ کے چہرے کو دیکھنے کے بارے میں اپنی رائے رکھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15793} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15794}
 
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+اسلامی اصطلاحات اور لغات کے ترجمہ شدہ انسائیکلوپیڈیا میں اس اندراج کو "نظر" کے عنوان سے درج کیا گیا ہے اور اسے "دیگر" کے عنوان سے درجہ بند کیا گیا ہے۔ اس کا عنوان انڈونیشین زبان میں "پاندانگان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6725}

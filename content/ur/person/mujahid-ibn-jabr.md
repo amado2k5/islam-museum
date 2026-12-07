@@ -2,8 +2,8 @@
 id: person/mujahid-ibn-jabr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mujahid-ibn-jabr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/mujahid-ibn-jabr.md}
 ---
 ## خلاصہ
 مجاہد ابن جبر، قیص ابن السعیب المخزومی کے آزاد کردہ آدمی، جو ابو الحجاج کے نام سے جانے جاتے ہیں۔ المسعودی کا ذکر ہے کہ وہ سال 103 ہجری میں چوراسی سال کی عمر میں وفات پا گئے۔ {cite:muruj-al-dhahab p. 191}
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں ذکر ہے کہ وہ ابو الحجاج تھے، قیس ابن السعیب المخزومی کے آزاد کردہ آدمی، ایک طبیعی، امام، اور سب سے بڑے قاری اور مفسر تھے۔ وہ عمر کے خلافت کے دوران 21 ہجری میں پیدا ہوئے۔ انہوں نے ابن عباس سے اور ان سے مزید روایت کی، اور ان سے قرآن، تفسیر اور فقہ سیکھے۔ انہوں نے ابو حریرہ، عائشہ اور دیگر سے روایت کی۔ وہ مکہ میں سجدہ کرتے ہوئے سن 104 ہجری میں وفات پا گئے {cite:islamenc 108/10242}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "مجاہد ابن جبر" کے عنوان سے درج کیا ہے اور اسے "معززین" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "مجاہد ابن جبر" اور اردو میں "مجاہد بن جابر" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 40912}

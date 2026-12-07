@@ -565,6 +565,7 @@ open a new block on top with the new version and today's date.
 ### Data
 - 21 records (21 of them new, thin: Arabic label, summary and page) from al-Zirikli, al-A'lam, every sentence cited to its page and cross-checked sentence by sentence; outside verification (Gemini and ChatGPT) is pending.
 - 20 records (20 of them new, thin: Arabic label, summary and page) from al-Zirikli, al-A'lam, every sentence cited to its page and cross-checked sentence by sentence; outside verification (Gemini and ChatGPT) is pending.
+- 578 pages in Urdu (concept, event, person, place), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 18 records (all new, thin: Arabic label, summary and page) from al-Zirikli, al-A'lam, every sentence cited to its page and cross-checked sentence by sentence; outside verification (Gemini and ChatGPT) is pending.
 - 8 pages in English (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 732 pages in English (building, concept, group, job, person, place, practice, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

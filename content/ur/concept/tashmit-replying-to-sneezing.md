@@ -2,8 +2,8 @@
 id: concept/tashmit-replying-to-sneezing
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tashmit-replying-to-sneezing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tashmit-replying-to-sneezing.md}
 ---
 ## خلاصہ
 یوتھینیشیا اس کے لیے دعا ہے جو خدا کی حمد کے بعد نیکی اور برکت کے ساتھ چھینکتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
@@ -37,3 +37,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ کارڈ چھینکنے کی خوشی سمجھا جاتا ہے جو قربت اور اعلیٰ اسلامی ادب کے قریب ہونے کی علامت ہے، ایمان رکھنے والوں میں سے ایک ہے، اور مسلمان کے اپنے ہم مذہب پر حقوق میں سے ایک ہے۔ {cite:islamenc 114/22449}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "فخر کرنا" کے عنوان سے درج کیا ہے، جسے "فضائل اور آداب، پھر قانونی آداب، پھر چھینک اور جمائی لینے کے آداب" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "چھینکنے کی التجائے"، اردو میں "خیر و برکت کی داع دینا"، اور انڈونیشین میں "مندوکان اورنگ یانگ برسن" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 4325}
