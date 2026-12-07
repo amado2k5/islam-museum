@@ -1,0 +1,10 @@
+id: person/al-hajri
+class: person
+label: { ar: "الهجري" }
+summary:
+  ar: "رجح أن الهجري من هجر وسكن مكة، حيث كان عالمًا بالأدب ومؤدبًا لأولاد طاهر بن يحيى. اجتمع بالهمداني وعلماء الأندلس سنة 288 هـ، ثم استقر في المدينة، وله كتاب التعليقات والنوادر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-102" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-tliqat-walanuadar-143322534978, note: "شاهد المصدر: له كتاب \" التعليقات والنوادر - خ \" — vol. 8 p. 60", sources: [source/al-aalam] }

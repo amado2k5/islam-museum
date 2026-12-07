@@ -1,0 +1,10 @@
+id: person/ibn-qadi-zade
+class: person
+label: { ar: "ابن قاضى زاده" }
+summary:
+  ar: "من كتبه شرح ألفية ابن مالك، واختصر كتاب المحرر للرافعي في فروع الشافعية في كتاب الإيجاز. أسر في فتنة تمرلنك، وتوسط له صاحب شماخي فأطلق وتوجه معه إلى بلاده."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-94" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-fih-ibn-malik-3a721851303d, note: "شاهد المصدر: من كتبه ⁦(شرح ألفية ابن مالك)⁩ — vol. 7 p. 183", sources: [source/al-aalam] }

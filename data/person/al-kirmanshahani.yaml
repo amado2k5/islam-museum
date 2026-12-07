@@ -1,0 +1,10 @@
+id: person/al-kirmanshahani
+class: person
+label: { ar: "الكرمانشاهاني" }
+summary:
+  ar: "كان فقيهاً إمامياً معنياً بالتراجم، وله كتاب في أصول الفقه جعل فيه الباب الثالث في تراجم ثقات المشايخ، وتوفي في دزاشيب بطهران."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-95" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/dazashib-tahran, note: "شاهد المصدر: توفي بدزاشيب طهران — vol. 7 p. 185", sources: [source/al-aalam] }

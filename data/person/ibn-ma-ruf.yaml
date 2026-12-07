@@ -1,0 +1,13 @@
+id: person/ibn-ma-ruf
+class: person
+label: { ar: "ابن معروف" }
+summary:
+  ar: "محمد بن معروف الأسدي الرصاد فلكي وعالم بالحساب، تولى القضاء بنابلس. من مؤلفاته كتابا الدر النظيم في تسهيل التقويم وريحانة الروح في رسم الساعات على مستوى السطوح."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-79" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/damascus, note: "شاهد المصدر: ولد بدمشق، وولي القضاء بنابلس، وتوفي — vol. 7 p. 105", sources: [source/al-aalam] }
+  - { type: died_in, target: place/astamabul, note: "شاهد المصدر: ولد بدمشق، وولي القضاء بنابلس، وتوفي باستامبول. — vol. 7 p. 105", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-dar-al-nazim-fi-tashil-al-taquim-792d5aa2d859, note: "شاهد المصدر: منها ⁦(الدر النظيم في تسهيل التقويم - خ)⁩ — vol. 7 p. 105", sources: [source/al-aalam] }
+  - { type: authored, target: work/rihanah-al-ruh-fi-rasm-al-saat-ali-mastu-bf2ebb4d68ee, note: "شاهد المصدر: و ⁦(ريحانة الروح في رسم الساعات على مستوى السطوح - خ)⁩ — vol. 7 p. 105", sources: [source/al-aalam] }

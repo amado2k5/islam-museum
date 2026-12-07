@@ -1,0 +1,10 @@
+id: person/mahmud-omad
+class: person
+label: { ar: "محمود عماد" }
+summary:
+  ar: "محمود عماد شاعر مصري من أصل لبناني، وُلد ونشأ في قرية ميت الخولي بفارسكور، وانتقل إلى القاهرة مع أبيه عام 1902. عمل موظفاً في الأوقاف لمدة 42 عاماً، وبدأ قول الشعر عام 1907، وطبع ديوانه الأول عام 1949، بينما صدر ديوانه الثالث بعد وفاته."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-95" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/mit-al-khuli, note: "شاهد المصدر: ولد بقرية ميت الخولي ⁦(بفارسكور)⁩ — vol. 7 p. 187", sources: [source/al-aalam] }

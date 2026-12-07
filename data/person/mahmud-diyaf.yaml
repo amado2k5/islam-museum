@@ -1,0 +1,10 @@
+id: person/mahmud-diyaf
+class: person
+label: { ar: "محمود ضيف" }
+summary:
+  ar: "تخرج محمود ضيف بدار العلوم في القاهرة، وعمل في التدريس ثم في الكتابة بوزارة العدل. شارك في ترجمة كتاب السر في خطأ القضاء عن الفرنسية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-92" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/cairo, note: "شاهد المصدر: تخرج بدار العلوم في القاهرة — vol. 7 p. 175", sources: [source/al-aalam] }

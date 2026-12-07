@@ -1,0 +1,10 @@
+id: person/mahmud-ahmad
+class: person
+label: { ar: "محمود أحمد" }
+summary:
+  ar: "مهندس وعالم آثار مصري، ولد في بني سويف وتخرج في مدرسة الفنون والصناعات بالقاهرة. ولي إدارة قسم الآثار العربية، وأنشأ مجلة الهندسة، وانتدب لإصلاح المسجد الأقصى وقبة الصخرة في القدس، وتوفي في القاهرة بعد زلّة قدمه وهو يركب قطار الزيتون."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-89" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/bani-suif, note: "شاهد المصدر: ولد في بني سويف — vol. 7 p. 164", sources: [source/al-aalam] }

@@ -1,0 +1,13 @@
+id: person/al-habubi
+class: person
+label: { ar: "الحبوبي" }
+summary:
+  ar: "محمود بن حسين بن محمود شاعر من أهل النجف، انتقل إلى بغداد وتوفي بها."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-90" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/najaf, note: "شاهد المصدر: من أهل النجف — vol. 7 p. 168", sources: [source/al-aalam] }
+  - { type: died_in, target: place/baghdad, note: "شاهد المصدر: وانتقل إلى بغداد، وبها وفاته. — vol. 7 p. 168", sources: [source/al-aalam] }
+  - { type: authored, target: work/damu-al-shamu-8233d4da39d0, note: "شاهد المصدر: ⁦(دموع الشموع)⁩ منتخب شعري — vol. 7 p. 168", sources: [source/al-aalam] }
+  - { type: authored, target: work/diuan-shr-138f86ac483f, note: "شاهد المصدر: و ⁦(ديوان شعر)⁩ من نظمه — vol. 7 p. 168", sources: [source/al-aalam] }

@@ -1,0 +1,13 @@
+id: person/mahmud-rashad
+class: person
+label: { ar: "محمود رشاد" }
+summary:
+  ar: "كان محمود رشاد عالماً بالقضاء وبحاثاً وأديباً مصرياً، وُلد في الإسكندرية وتعلّم فيها ثم في بنها. دخل مدرسة المشاة في القاهرة، وكان من ضباط الجيش ثم خرج منه، ودخل المعارف مفتشاً، وتوفي في القاهرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-91" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-darus-al-jaghrafih-bda061d6fd9e, note: "شاهد المصدر: له من الكتب: ⁦(الدروس الجغرافية - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/kanuz-al-dhahb-fi-al-tarbih-waladab-e69bb05b27c9, note: "شاهد المصدر: و ⁦(كنوز الذهب في التربية والأدب - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/bahth-fi-dar-laqman-71a1a8886ec2, note: "شاهد المصدر: و ⁦(بحث في دار لقمان - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/rahlah-ali-al-rusia-f8dca8e084f7, note: "شاهد المصدر: و ⁦(رحلة إلى الروسيا - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }

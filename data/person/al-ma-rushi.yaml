@@ -1,0 +1,11 @@
+id: person/al-ma-rushi
+class: person
+label: { ar: "المرعشي" }
+summary:
+  ar: "فاضل له علم بالحديث، وُلد بمرعش وأقام وتوفي في حلب. له كتاب سند المرعشي في التيمورية، يروي فيه سنده في الأذان عن بلال مؤذن الرسول."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-89" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/marash, note: "شاهد المصدر: مولده بمرعش وإقامته ووفاته في حلب. — vol. 7 p. 164", sources: [source/al-aalam] }
+  - { type: died_in, target: place/aleppo, note: "شاهد المصدر: إقامته ووفاته في حلب — vol. 7 p. 164", sources: [source/al-aalam] }

@@ -1,0 +1,12 @@
+id: person/ibn-mahdi-al-jurjani
+class: person
+label: { ar: "ابن مهدي الجرجاني" }
+summary:
+  ar: "كان ابن مهدي الجرجاني فقيهاً من أعلام الحنفية من أهل جرجان، سكن بغداد ودرس فيها محمد الناطقي وغيره. له كتابا ترجيح مذهب أبي حنيفة، والقول المنصور في زيارة سيد القبور."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-83" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: سكن بغداد، وكان يدرس فيها — vol. 7 p. 136", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarjih-madhhab-abi-hanifh-8337c7940570, note: "شاهد المصدر: له كتاب ⁦(ترجيح مذهب أبي حنيفة)⁩ — vol. 7 p. 136", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-qul-al-mansur-fi-ziarh-sid-al-qabur-4467dbbfde6c, note: "شاهد المصدر: و ⁦(القول المنصور في زيارة سيد القبور)⁩ — vol. 7 p. 136", sources: [source/al-aalam] }

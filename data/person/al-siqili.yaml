@@ -1,0 +1,10 @@
+id: person/al-siqili
+class: person
+label: { ar: "الصيقلي" }
+summary:
+  ar: "كان محمد بن يحيى الصقلي أديباً مغربياً من أهل فاس، أقام وتوفي في الدار البيضاء. سافر إلى تركيا وكتب رحلة، وصنف كتاباً بعنوان الخريدة الغيداء في وصف الدار البيضاء."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-84" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-kharidh-al-ghida-fi-wasf-al-dar-al-bi-2e76b792ddc1, note: "شاهد المصدر: وصنف ⁦(الخريدة الغيداء في وصف الدار البيضاء - ط)⁩ — vol. 7 p. 143", sources: [source/al-aalam] }

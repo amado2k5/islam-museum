@@ -1,0 +1,10 @@
+id: person/mahmud-basha-bay
+class: person
+label: { ar: "محمود باشا باي" }
+summary:
+  ar: "ولي محمود باشا باي تونس سنة 1230 هـ بعد مقتل ابن عمه عثمان بن علي، وفوض الأمر إلى ابنه حسين بن محمود بسبب مرضه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-95" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/tunis, note: "شاهد المصدر: أمير تونس. ولد فيها — vol. 7 p. 184", sources: [source/al-aalam] }

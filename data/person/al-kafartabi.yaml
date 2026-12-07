@@ -1,0 +1,12 @@
+id: person/al-kafartabi
+class: person
+label: { ar: "الكفرطابي" }
+summary:
+  ar: "كان الكفرطابي أديباً ينسب إلى كفر طاب بين المعرة وحلب، وانقطع في جامع حلب أربعين سنة يصلي بالناس ويقرئ العلوم. وله شعر، وصنف كتباً منها غريب القرآن ونقد الشعر وبحر النحو."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-86" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/gharib-al-qaran-3d6b0a567f39, note: "شاهد المصدر: وصنف كتبا، منها ⁦(غريب القرآن)⁩ — vol. 7 p. 149", sources: [source/al-aalam] }
+  - { type: authored, target: work/naqd-al-shir-qudama, note: "شاهد المصدر: وصنف كتبا، منها ⁦(غريب القرآن)⁩ و ⁦(نقد الشعر)⁩ — vol. 7 p. 149", sources: [source/al-aalam] }
+  - { type: authored, target: work/bahr-al-nahu-605ad88c1ddc, note: "شاهد المصدر: و ⁦(نقد الشعر)⁩ ms4209 و ⁦(بحر النحو)⁩ — vol. 7 p. 149", sources: [source/al-aalam] }

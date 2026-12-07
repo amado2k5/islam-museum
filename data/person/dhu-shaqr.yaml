@@ -1,0 +1,10 @@
+id: person/dhu-shaqr
+class: person
+label: { ar: "ذو شقر" }
+summary:
+  ar: "كان ذو شقر ملكاً جاهلياً يمانياً من حمير، ذكره صاحب منتخبات من شمس العلوم لنشوان، ويُوهَم أن الأشاقر من نسله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-100" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/himyar, note: "شاهد المصدر: ملك جاهلي يماني، من حمير. — vol. 8 p. 53", sources: [source/al-aalam] }

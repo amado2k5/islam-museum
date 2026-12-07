@@ -1,0 +1,10 @@
+id: person/muhammad-ibn-wasi
+class: person
+label: { ar: "محمد بن واسع" }
+summary:
+  ar: "محمد بن واسع فقيه ورع من الزهاد وأهل البصرة، يُعد من ثقات أهل الحديث. عرضت عليه قضاء البصرة فأبى، وقال الأصمعي إن إصبعه أحب إليه من مئة ألف سيف."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-82" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/basra, note: "شاهد المصدر: من أهل البصرة — vol. 7 p. 133", sources: [source/al-aalam] }

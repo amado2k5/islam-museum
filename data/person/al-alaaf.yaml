@@ -1,0 +1,10 @@
+id: person/al-alaaf
+class: person
+label: { ar: "العلاف" }
+summary:
+  ar: "اشتغل العلاف بالحديث في بغداد، ولديه عمل بعنوان الأمالي موجود في مكتبة الظاهرية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-86" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: من المشتغلين بالحديث، في بغداد — vol. 7 p. 148", sources: [source/al-aalam] }

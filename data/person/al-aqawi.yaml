@@ -1,0 +1,10 @@
+id: person/al-aqawi
+class: person
+label: { ar: "الاقاوي" }
+summary:
+  ar: "هو أديب من علماء سوس في المغرب، من أهل بلدة أقاي التي تولى قضاءها وتوفي بها. له تآليف طبع بعض منها كما قال ابن سودة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-81" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/aqai, note: "شاهد المصدر: من أهل بلدة أقاي. تولى قضاءها وتوفي بها — vol. 7 p. 130", sources: [source/al-aalam] }

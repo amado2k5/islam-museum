@@ -1,0 +1,11 @@
+id: person/wihdati
+class: person
+label: { ar: "وحدتي" }
+summary:
+  ar: "هو فقيه حنفي تركي الأصل ومستعرب، أصله من أدرنة ومولده في أسكوب. ألف كتاب مهتدى الأنهر في الفقه ولم يكمله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-82" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/askub, note: "شاهد المصدر: مولده في أسكوب — vol. 7 p. 133", sources: [source/al-aalam] }
+  - { type: authored, target: work/mahtadi-al-anhar-ali-maltaqi-al-abhar-117f715420d6, note: "شاهد المصدر: من كتبه ⁦(مهتدى الأنهر إلى ملتقى الأبحر - خ)⁩ — vol. 7 p. 133", sources: [source/al-aalam] }

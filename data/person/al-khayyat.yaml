@@ -1,0 +1,10 @@
+id: person/al-khayyat
+class: person
+label: { ar: "الخياط" }
+summary:
+  ar: "كان الخياط شاعراً وأديباً وعارفاً بالتاريخ، وُلد في صيدا بلبنان ونشأ وتوفي في بيروت. نشر أبحاثاً في صحف بيروت، ومن كتبه دروس التاريخ الإسلامي ودروس النحو والصرف، ويوصف شعره بالقوة والجزالة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-96" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/darus-al-tarikh-al-aslami-73975a52cb95, note: "شاهد المصدر: من كتبه ⁦(دروس التاريخ الإسلامي - ط)⁩ — vol. 7 p. 189", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/al-khani-d750
+class: person
+label: { ar: "الكناني" }
+summary:
+  ar: "كان الكناني من مدرسي جامع الزيتونة بتونس، وله شروح واختصارات منها شرح مختصري ابن الحاجب وشرح المعالم الفقهية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-81" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/tunis, note: "شاهد المصدر: من مدرسي جامع الزيتونة بتونس — vol. 7 p. 128", sources: [source/al-aalam] }

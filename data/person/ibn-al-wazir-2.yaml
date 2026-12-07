@@ -1,0 +1,10 @@
+id: person/ibn-al-wazir-2
+class: person
+label: { ar: "ابن الوزير" }
+summary:
+  ar: "ابن الوزير باحث من علماء الزيدية في اليمن، وُلد في هجرة الظهر من شظب، وأقام في صنعاء ورحل إلى صعدة ومكة. من كتبه رياض الأبصار في ذكر الأئمة الأقمار، والتحفة الصفية في شرح الأبيات الصوفية، وكفاية القانع في معرفة الصانع، والطرازين المعلمين في فضائل الحرمين المحرمين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-101" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/hajrah-al-zahr, note: "شاهد المصدر: ولد في هجرة الظهر، من شظب — vol. 8 p. 58", sources: [source/al-aalam] }

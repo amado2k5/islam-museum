@@ -1,0 +1,10 @@
+id: person/al-huwayhi
+class: person
+label: { ar: "الحويحي" }
+summary:
+  ar: "كان فقيهاً شافعياً مصرياً من علماء الأزهر، وألف كتاباً في الحكمة فرغ منه سنة 1307 هـ."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-99" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-mabadi-al-nasrih-lamshahir-al-lum-al-000b09a68c68, note: "شاهد المصدر: و \" المبادئ النصرية لمشاهير العلوم الأزهرية - ط \" — vol. 8 p. 21", sources: [source/al-aalam] }

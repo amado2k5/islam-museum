@@ -1,0 +1,10 @@
+id: person/mahmud-fahmy
+class: person
+label: { ar: "محمود فهمي" }
+summary:
+  ar: "عمل محمود فهمي مدرسا بمدرسة القضاء والجامعة المصرية، وله كتاب بعنوان تاريخ اليونان."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-94" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tarikh-al-yunan-72c0111c85f2, note: "شاهد المصدر: له ⁦(تاريخ اليونان - ط)⁩ — vol. 7 p. 180", sources: [source/al-aalam] }

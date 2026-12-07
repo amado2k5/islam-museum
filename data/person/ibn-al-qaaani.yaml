@@ -1,0 +1,10 @@
+id: person/ibn-al-qaaani
+class: person
+label: { ar: "ابن القاآني" }
+summary:
+  ar: "كان ابن القاآني عالما بالأصول ومن فقهاء الحنفية، خوارزمي الأصل سكن مكة، ومن كتبه شرح المغني للخبازي في أصول الفقه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-98" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-maghni-lalkhabazi-ff695a2a89b1, note: "شاهد المصدر: من كتبه ⁦(شرح المغني للخبازي - خ)⁩ — vol. 7 p. 297", sources: [source/al-aalam] }

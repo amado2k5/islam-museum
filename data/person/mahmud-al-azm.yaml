@@ -1,0 +1,13 @@
+id: person/mahmud-al-azm
+class: person
+label: { ar: "محمود العظم" }
+summary:
+  ar: "كان محمود العظم شاعراً دمشقي المولد والوفاة، نشأ في نعمة وترف وأضاع ثروته وتصوف. له ديوان شعر مطبوع، وألف رسائل الأشواق في ثلاثة أجزاء، وعقد الدرر وجمان الغرر، والروض الزاهر والبحر الزاخر، وكان مولعاً بالصناعات اليدوية، وهو والد رفيق بك العظم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-91" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/diuan-shr-138f86ac483f, note: "شاهد المصدر: وله ⁦(ديوان شعر - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/rasail-al-ashuaq-fi-wasail-al-shaq-7aaa4b166a90, note: "شاهد المصدر: وكتب، منها ⁦(رسائل الأشواق في وسائل العشاق)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/qd-al-darr-wajman-al-gharr-82d413a2522b, note: "شاهد المصدر: و ⁦(عقد الدرر وجمان الغرر - خ)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-rud-al-zahar-walabhar-al-zakhar-b252dfb8a65c, note: "شاهد المصدر: و ⁦(الروض الزاهر والبحر الزاخر - خ)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }

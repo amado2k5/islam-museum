@@ -1,0 +1,11 @@
+id: person/al-sultan-al-ghaznawi
+class: person
+label: { ar: "السلطان الغزنوي" }
+summary:
+  ar: "هو محمد بن سبكتكين الغزنوي، فاتح الهند وأحد كبار القادة، امتدت سلطنته من أقاصي الهند إلى نيسابور وعاصمته غزنة. خلف أبوه ثلاثة أولاد، فظفر محمود بالإمارة سنة 389 هـ، واستلب ملك خراسان من السامانية، وجعل دأبه غزو الهند سنويًا."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-92" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: buried_in, target: place/ghazna, note: "شاهد المصدر: وقبره في غزنة — vol. 7 p. 171", sources: [source/al-aalam] }
+  - { type: child_of, target: person/sabuktigin, note: "شاهد المصدر: محمد بن سبكتكين الغزنوي — vol. 7 p. 171", sources: [source/al-aalam] }

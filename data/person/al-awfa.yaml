@@ -1,0 +1,10 @@
+id: person/al-awfa
+class: person
+label: { ar: "الأوفى" }
+summary:
+  ar: "كان موقتاً فلكياً حجازياً يُلقب بالكافي، وله كتب في الفلك منها شرح كيفية استخراج التقويم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-89" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-kifih-astakhraj-al-taquim-459e6dd14189, note: "شاهد المصدر: منها ⁦(شرح كيفية استخراج التقويم - خ)⁩ — vol. 7 p. 163", sources: [source/al-aalam] }

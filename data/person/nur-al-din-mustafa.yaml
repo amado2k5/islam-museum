@@ -1,0 +1,14 @@
+id: person/nur-al-din-mustafa
+class: person
+label: { ar: "نور الدين مصطفى" }
+summary:
+  ar: "نور الدين مصطفى تركي الأصل والمنبت ومستعرب، وُلد في أوخرى بمقدونيا وتخرج في الحقوق بالآستانة. سكن مصر عام 1903، وانضم إلى الرابطة الشرقية والمجمع اللغوي وجماعة التعليم الشرقي الإسلامي، واشتغل بجمع دائرة معارف بالتركية دون إكمالها، وترجم رباعيات الخيام إلى العربية نظماً."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-100" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/aukhari, note: "شاهد المصدر: ولد في مدينة \" أوخرى \" بمكدونية — vol. 8 p. 52", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: وتوفي بالقاهرة (1) . — vol. 8 p. 52", sources: [source/al-aalam] }
+  - { type: member_of, target: group/al-rabath-al-sharqih, note: "شاهد المصدر: فكان من أعضاء الرابطة الشرقية والمجمع اللغوي — vol. 8 p. 52", sources: [source/al-aalam] }
+  - { type: member_of, target: group/al-majm-al-laghui, note: "شاهد المصدر: فكان من أعضاء الرابطة الشرقية والمجمع اللغوي — vol. 8 p. 52", sources: [source/al-aalam] }
+  - { type: member_of, target: group/jamah-al-tlim-al-sharqi-al-aslami, note: "شاهد المصدر: والمجمع اللغوي وجماعة التعليم الشرقي الإسلامي — vol. 8 p. 52", sources: [source/al-aalam] }

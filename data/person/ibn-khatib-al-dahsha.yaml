@@ -1,0 +1,11 @@
+id: person/ibn-khatib-al-dahsha
+class: person
+label: { ar: "ابن خطيب الدهشة" }
+summary:
+  ar: "ابن خطيب الدهشة قاضٍ وعالم بالحديث وغريبه، أصله من الفيوم ومولده ووفاته في حماة. من كتبه تحفة ذوي الأرب في مشكل الأسماء والنسب، وتهذيب المطالع لترغيب المطالع، والتقريب في علم الغريب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-88" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/hama, note: "شاهد المصدر: مولده ووفاته في حماة — vol. 7 p. 162", sources: [source/al-aalam] }
+  - { type: died_in, target: place/hama, note: "شاهد المصدر: مولده ووفاته في حماة — vol. 7 p. 162", sources: [source/al-aalam] }

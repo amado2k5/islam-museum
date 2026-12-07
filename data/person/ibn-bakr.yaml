@@ -1,0 +1,10 @@
+id: person/ibn-bakr
+class: person
+label: { ar: "ابن بكر" }
+summary:
+  ar: "ولي ابن بكر الخطابة والقضاء بغرناطة، وزار مصر والشام. له كتاب التمهيد والبيان في مقتل الشهيد عثمان بن عفان."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-84" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-tamhid-walabian-fi-maqtal-al-shahid-u-0556dd28ebd0, note: "شاهد المصدر: له ⁦(التمهيد والبيان في مقتل الشهيد عثمان بن عفان - ط)⁩ — vol. 7 p. 138", sources: [source/al-aalam] }

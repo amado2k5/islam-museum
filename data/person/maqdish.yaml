@@ -1,0 +1,10 @@
+id: person/maqdish
+class: person
+label: { ar: "مقديش" }
+summary:
+  ar: "كان مقديش مؤرخاً اشتهر في تونس، وزار مصر وتوفي في القيروان، ودفن في مسقط رأسه صفاقس. من مؤلفاته كتاب نزهة الأنظار في عجائب التواريخ والأخبار."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-92" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: buried_in, target: place/sfax, note: "شاهد المصدر: ودفن ببلدته صفاقس — vol. 7 p. 172", sources: [source/al-aalam] }

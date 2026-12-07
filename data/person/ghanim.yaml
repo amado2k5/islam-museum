@@ -1,0 +1,14 @@
+id: person/ghanim
+class: person
+label: { ar: "غنيم" }
+summary:
+  ar: "كان غنيم شاعرا ومدرسا مصريا، وُلد ونشأ في قرية كوم حمادة، وتخرج من دار العلوم سنة 1929. عمل في التدريس ثم أصبح مفتشا للتعليم الأجنبي سنة 1946، وألف ديوانين هما صرخة في واد وفي ظلال الثورة، وقيل إنه خليفة حافظ إبراهيم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-94" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/kum-hamadh, note: "شاهد المصدر: ولد ونشأ في قرية ⁦(كوم حمادة)⁩ — vol. 7 p. 179", sources: [source/al-aalam] }
+  - { type: authored, target: work/sarkhah-fi-wad-f58e3fe95df3, note: "شاهد المصدر: له ⁦(صرخة في واد - ط)⁩ ديوان شعر — vol. 7 p. 179", sources: [source/al-aalam] }
+  - { type: authored, target: work/fi-zalal-al-thurah-f84539e05479, note: "شاهد المصدر: ⁦(في ظلال الثورة - ط)⁩ ديوان ثان — vol. 7 p. 179", sources: [source/al-aalam] }
+  - { type: authored, target: work/lab-al-tarikh-ddf03885c220, note: "شاهد المصدر: ⁦(لب التاريخ - ط)⁩ مدرسي — vol. 7 p. 179", sources: [source/al-aalam] }
+  - { type: authored, target: work/masrahiat-madrasih-5e91e5acd6ff, note: "شاهد المصدر: ⁦(مسرحيات مدرسية)⁩ احتفظت الحكومة بحق تمثيلها — vol. 7 p. 179", sources: [source/al-aalam] }

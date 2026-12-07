@@ -1,0 +1,15 @@
+id: person/mahmud-khatir
+class: person
+label: { ar: "محمود خاطر" }
+summary:
+  ar: "كان محمود خاطر عضواً في المجلس الأعلى لدار الكتب المصرية، وتولى مناصب في وزارة الزراعة ومطبعة بنك مصر. نشر كتيبه صيحة الترامواي سنة 1894م، ووهب مكتبته المكونة من 1682 مجلداً وأصول كتابه مختار القاموس لجامعة القاهرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-91" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sihah-al-taramuai-2e36d57e26eb, note: "شاهد المصدر: كتيب سماه ⁦(صيحة الترامواي - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/makhtar-al-sahah-367bd067a1d5, note: "شاهد المصدر: اشتغاله بكتاب ⁦(مختار الصحاح - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/mih-hadith-57c1e5c81d66, note: "شاهد المصدر: وله كتب، منها ⁦(مئة حديث - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/nahdah-al-taun-al-zarai-bamsar-441678080278, note: "شاهد المصدر: و ⁦(نهضة التعاون الزراعي بمصر - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-taun-tabih-fi-al-khaliqh-a4ec6f98c02b, note: "شاهد المصدر: و ⁦(التعاون طبيعة في الخليقة - ط)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }
+  - { type: authored, target: work/makhtar-al-qamus-abc740b6d8de, note: "شاهد المصدر: أصول كتابه ⁦(مختار القاموس للفيروزآبادي - خ)⁩ — vol. 7 p. 169", sources: [source/al-aalam] }

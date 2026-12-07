@@ -1,0 +1,11 @@
+id: person/hadi-al-sabzawari
+class: person
+label: { ar: "هادي السبزواري" }
+summary:
+  ar: "هادي بن مهدي السبزواري الشيرازي فقيه إمامي، نعت صاحب الذريعة بالفيلسوف المتأله. تعلم بأصفهان والمشهد، ومن كتبه شرح اللآلي المنتظمة في المنطق، وغرر الفرائد في الحكمة، وحاشية على الشواهد الربوبية للصدر الشيرازي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-101" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-lali-al-mantazmah-94f5b3cbed42, note: "شاهد المصدر: من كتبه \" شرح اللآلي المنتظمة - ط \" في المنطق — vol. 8 p. 59", sources: [source/al-aalam] }
+  - { type: authored, target: work/gharr-al-faraid-b3174ecd5521, note: "شاهد المصدر: و \" غرر الفرائد - ط \" في الحكمة — vol. 8 p. 59", sources: [source/al-aalam] }

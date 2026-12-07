@@ -1,0 +1,10 @@
+id: person/al-mundhir-ibn-al-jarud
+class: person
+label: { ar: "المنذر بن الجارود" }
+summary:
+  ar: "يُعرف المنذر بن الجارود باسم بشر، وهو من قبيلة عبس، وكان أميراً من السادة الأجواد. ولاه عبيد الله بن زياد ثغر الهند، حيث مات في آخر السنة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-97" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-bdi, note: "شاهد المصدر: ابن عمرو بن خنيس العبدي — vol. 7 p. 292", sources: [source/al-aalam] }

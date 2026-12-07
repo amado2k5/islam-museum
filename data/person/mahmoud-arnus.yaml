@@ -1,0 +1,10 @@
+id: person/mahmoud-arnus
+class: person
+label: { ar: "محمود عرنوس" }
+summary:
+  ar: "كان محمود عرنوس قاضيا بمحاكم مصر الشرعية وباحثا من أهل القاهرة، وتولى رياسة التفتيش الشرعي بوزارة العدل ثم كان محاميا شرعيا. ألف كتاب تاريخ القضاء في الإسلام، وشرح ونشر كتاب الاكتساب في الرزق المستطاب للشيباني، وتوفي بالقاهرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-95" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/cairo, note: "شاهد المصدر: من أهل القاهرة، ووفاته بها — vol. 7 p. 186", sources: [source/al-aalam] }

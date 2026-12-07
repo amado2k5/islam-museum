@@ -1,0 +1,10 @@
+id: person/qadi-al-qudat
+class: person
+label: { ar: "قاضي القضاة" }
+summary:
+  ar: "نصر بن عبد الرزاق، أبو صالح، أول قاض للقضاة من الحنابلة، عيّنه الخليفة الظاهر بأمر الله في جميع مملكته، مع النظر في الأوقاف العامة ومدارس الشافعية والحنفية. عزله المستنصر بالله وولاه رباطاً بدير الروم، ودفن قريباً من الإمام أحمد، وله كتاب إرشاد المبتدئين في الفقه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-99" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/arshad-al-mabtadiin-7ef98aaa5f53, note: "شاهد المصدر: له \" ارشاد المبتدئين \" فقه — vol. 8 p. 24", sources: [source/al-aalam] }

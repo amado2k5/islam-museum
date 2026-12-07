@@ -1,0 +1,10 @@
+id: person/nazir-al-jaysh
+class: person
+label: { ar: "ناظر الجيش" }
+summary:
+  ar: "أصل ناظر الجيش من حلب، ومولده ووفاته بالقاهرة، حيث ولي نظر الجيش بالديار المصرية. ساعد طلبة العلم وغيرهم، وألف شرح التلخيص في المعاني والبيان، ولم يتم كتاب تمهيد القواعد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-87" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tamhid-al-quad-3481cf0deb81, note: "شاهد المصدر: وألف ⁦(تمهيد القواعد - خ)⁩ — vol. 7 p. 153", sources: [source/al-aalam] }
