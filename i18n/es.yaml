@@ -147,7 +147,7 @@ wings:
     blurb: Manuscritos, arte, arquitectura y reliquias de colecciones de todo el mundo.
   words:
     title: Palabras
-    blurb: Corán, hadiz, poesía, y las lenguas y escrituras de los pueblos musulmanes.
+    blurb: Corán, hadiz, poesía, citas, y las lenguas y escrituras de los pueblos musulmanes.
   living:
     title: Islam vivo
     blurb: Prácticas, el año islámico, festividades, comida, vestimenta y música por
@@ -165,7 +165,7 @@ wings:
     people: '{n} personas'
     ideas: '{n} conceptos'
     objects: '{n} objetos y edificios'
-    words: '{n} pasajes'
+    words: '{n} pasajes y citas'
     living: Culto y práctica
     today: Donde se encuentran los calendarios
     made: Creado por musulmanes hoy
@@ -320,6 +320,7 @@ class:
   media: Medio
   work: Obra
   passage: Pasaje
+  quote: Cita
   concept: Concepto
   language: Lengua
   practice: Práctica
@@ -13617,3 +13618,55 @@ views:
   rel_other: Other relations
   home_title: See the graph
   home_lede: "Turn it in three dimensions, lay it along the centuries, or trace how two scholars are connected."
+
+quote:
+  person_section: Citas
+  person_note: Palabras importantes o célebres atribuidas a esta persona; cada página muestra las fuentes y la incertidumbre.
+  original: Texto original
+  translation: Traducción
+  attribution: Atribución
+  circumstances: Circunstancias
+  event: Evento
+  mode_label: Forma
+  when: Cuándo
+  where: Dónde
+  audience: A quién
+  occasion: Ocasión
+  background: Contexto
+  attestations: Atestiguaciones
+  variants: Variantes
+  significance: Por qué importa esta cita
+  not_recorded: No documentado
+  machine_translation: Traducción automática
+  standing:
+    established: Atribución establecida
+    traditional: Atribución tradicional
+    disputed: Atribución disputada
+    misattributed: Comúnmente mal atribuida
+    unknown: Atribución desconocida
+  confidence:
+    high: confianza alta
+    medium: confianza media
+    low: confianza baja
+  mode:
+    spoken: oral
+    written: escrita
+    sermon: sermón
+    letter: carta
+    poem: poema
+    interview: entrevista
+    conversation: conversación
+    testament: testamento
+    other: otra
+  role:
+    questioner: interrogador
+    addressee: destinatario
+    audience: audiencia
+    recipient: destinatario
+    opponent: oponente
+    other: otro
+  form:
+    verbatim: textual
+    translation: traducción
+    paraphrase: paráfrasis
+    report: relato

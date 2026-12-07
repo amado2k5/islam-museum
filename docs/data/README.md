@@ -148,12 +148,12 @@ Every answer takes `lang` (`ar`, `en`, `ur`, `tr`, `id`, `fr`, `es`), names the 
 
 ## 3. The record: `data/<class>/<slug>.yaml`
 
-Twenty-four classes: `person`, `group`, `polity`, `event`, `period`, `journey`, `place`, `building`, `object`, `media`, `work`, `passage`, `concept`, `language`, `practice`, `exhibit`, `question`, `source`, `dataset`, `listing`, `screen`, `job`, `invention`, `award`. Each has a JSON Schema in `schema/<class>.schema.json`; the fields every class shares are in `schema/_base.schema.json` and are described here. Class-specific fields are documented in each schema; the invention record shape is also illustrated in `docs/inventions/schema.md`.
+Twenty-seven classes: `person`, `group`, `polity`, `event`, `period`, `journey`, `place`, `building`, `object`, `media`, `work`, `passage`, `quote`, `concept`, `language`, `practice`, `exhibit`, `question`, `source`, `dataset`, `listing`, `screen`, `job`, `invention`, `award`. Each has a JSON Schema in `schema/<class>.schema.json`; the fields every class shares are in `schema/_base.schema.json` and are described here. Class-specific fields are documented in each schema; the invention record shape is also illustrated in `docs/inventions/schema.md`.
 
 | Field | Type | Meaning |
 |---|---|---|
 | `id` | `class/slug` | Immutable identifier. Slugs are ASCII transliterations; the visible name is `label`. |
-| `class` | enum | One of the 24 classes above. |
+| `class` | enum | One of the 27 classes above. |
 | `aliases` | list of ids | Former ids that now redirect here (renames and merged duplicates). |
 | `label` | map lang → string | Short display name. `ar` is required; `en` and other BCP-47 codes optional. |
 | `summary` | map lang → string | One sentence. `ar` required. |

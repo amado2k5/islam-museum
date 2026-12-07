@@ -54,7 +54,7 @@ if (JSON.stringify(kinds.award) !== JSON.stringify(awardKinds)) {
 
 export const CLASSES = [
   "person", "group", "polity", "event", "period", "journey", "place", "building", "object",
-  "media", "work", "passage", "concept", "language", "practice", "exhibit", "question", "source", "dataset", "listing", "screen", "job", "invention", "award", "course", "sport",
+  "media", "work", "passage", "quote", "concept", "language", "practice", "exhibit", "question", "source", "dataset", "listing", "screen", "job", "invention", "award", "course", "sport",
 ] as const;
 
 const ref = (name: string) => ({ $ref: `_base.schema.json#/$defs/${name}` });
@@ -319,7 +319,30 @@ const craftBlock = { type: "object", additionalProperties: false, properties: {
   heritage: { type: "object", additionalProperties: false, properties: { unesco_ich: str, sources: strs } },
   made_listings: entityRefs } };
 
-const classProps: Record<string, { properties: any; required?: string[] }> = {
+// Structured classical names (docs/data/name-parts.md): generated here so `npm run schema` never drops the manually added block again.
+const namePart = {
+  type: "object", additionalProperties: false, required: ["value"],
+  properties: {
+    value: str, lang: str, translit: str, meaning: L,
+    certainty: enm(["attested", "disputed", "uncertain"]),
+    link: entityRef,
+    link_kind: enm(["place", "tribe", "occupation", "dynasty", "school", "ancestor", "other"]),
+    sources: { type: "array", items: entityRef },
+    note: { oneOf: [str, L] },
+  },
+};
+const namePartList = { type: "array", items: { $ref: "#/$defs/name_part" } };
+const nameParts = {
+  type: "object", additionalProperties: false,
+  description: "Classical Arabic name as structured data (founder approved 21 Nov 2026, docs/data/name-parts.md): each element supports several values, each with its own sources, certainty and an optional link to a record that does not assert birth or descent.",
+  properties: {
+    ism: namePartList, kunya: namePartList, nasab: namePartList, laqab: namePartList, khitab: namePartList,
+    nisba: namePartList, ancestral: namePartList, shuhra: { $ref: "#/$defs/name_part" },
+    spellings: { type: "array", items: str }, variants: namePartList,
+  },
+};
+
+const classProps: Record<string, { properties: any; required?: string[]; defs?: any }> = {
   job: {
     properties: {
       names: { type: "array", items: ref("name") }, domain: enm(jobDomains), ...kind("job"), hirfa: { type: "boolean" },
@@ -489,9 +512,62 @@ const classProps: Record<string, { properties: any; required?: string[] }> = {
         items: { type: "string", pattern: "^person/[a-z0-9][a-z0-9-]*$" }, minItems: 1 },
       // Sahih Muslim numbering (founder-delegated decision, 2 Dec 2026): `ref` is the hadithnumber of fawazahmed0/hadith-api; the standard
       // Abd al-Baqi number is the integer part of the API's arabicnumber (checked against HadeethEnc's citations, docs/delegation/gh-harvest-progress.md)
-      abd_al_baqi_number: intStr, arabicnumber: str, book_ref: str,
-      context: L },
+      context: L,
+      // dictionary-page headwords (plan 72): root as printed and byte/character offset in the machine text
+      headwords: { type: "array", description: "entries of a dictionary page (unit other): the headword root as printed and the character offset in `text` at which each entry starts; marked by a model reading the machine text, every offset checked against an exact snippet of that text",
+        items: { type: "object", additionalProperties: false, required: ["root", "at"], properties: {
+          root: { type: ["string", "null"] }, at: { type: "integer", minimum: 0 } } } },
+      abd_al_baqi_number: intStr, arabicnumber: str, book_ref: str },
     required: ["work", "ref"],
+  },
+  quote: {
+    properties: {
+      // A museum-level saying or written quotation, not the transmitted passage itself (docs/delegation/quotes-class-proposal.md).
+      // `text.original` is the short original wording; translations follow the passage pattern and their licence is explicit.
+      text: { type: "object", additionalProperties: false, required: ["original"], properties: {
+        original: { type: "object", additionalProperties: false, required: ["lang", "text"], properties: { lang: str, text: str } },
+        translations: { type: "object", additionalProperties: { type: "object", additionalProperties: false, required: ["text", "license"],
+          properties: { text: str, translator: str, license: enm(licenses) } } },
+      } },
+      // The epistemic heart of the record: who the words are attached to, how strongly, and in what order for that person.
+      attributions: { type: "array", minItems: 1, items: { type: "object", additionalProperties: false, required: ["entity", "standing", "sources"], properties: {
+        entity: { type: "string", pattern: "^person/[a-z0-9][a-z0-9-]*$" },
+        standing: enm(["established", "traditional", "disputed", "misattributed", "unknown"]),
+        confidence: enm(["high", "medium", "low"]),
+        rank: { type: "integer", minimum: 1 },
+        note: L,
+        sources: sourcesReq,
+      } } },
+      delivery: { type: "object", additionalProperties: false, properties: {
+        mode: enm(["spoken", "written", "sermon", "letter", "poem", "interview", "conversation", "testament", "other"]),
+        date: D,
+        place: { type: "string", pattern: "^(place|building)/[a-z0-9][a-z0-9-]*$" },
+        event: { type: "string", pattern: "^event/[a-z0-9][a-z0-9-]*$" },
+        audience: { type: "array", items: { type: "object", additionalProperties: false, properties: {
+          entity: { type: "string", pattern: "^(person|group|polity)/[a-z0-9][a-z0-9-]*$" },
+          role: enm(["questioner", "addressee", "audience", "recipient", "opponent", "other"]),
+          label: L,
+          sources: sourcesReq,
+        }, anyOf: [{ required: ["entity"] }, { required: ["label"] }] } },
+        occasion: L,
+        background: L,
+      } },
+      // Evidence for the wording: bibliographic source first; work/passage links when the museum already holds the transmission.
+      attestations: { type: "array", items: { type: "object", additionalProperties: false, required: ["source"], properties: {
+        source: { type: "string", pattern: "^source/[a-z0-9][a-z0-9-]*$" },
+        work: { type: "string", pattern: "^work/[a-z0-9][a-z0-9-]*$" },
+        passage: { type: "string", pattern: "^passage/[a-z0-9][a-z0-9-]*$" },
+        locator: str,
+        form: enm(["verbatim", "translation", "paraphrase", "report"]),
+        excerpt: str,
+        note: L,
+      } } },
+      variants: { type: "array", items: { type: "object", additionalProperties: false, required: ["lang", "text"], properties: {
+        lang: str, text: str, note: L, sources: sourcesReq,
+      } } },
+      significance: L,
+    },
+    required: ["text", "attributions"],
   },
   concept: {
     properties: { ...kind("concept"), term: { type: "object", additionalProperties: str },
@@ -659,6 +735,8 @@ classProps.sport = {
 classProps.person.properties.sports = { type: "array", items: { type: "object", additionalProperties: false, required: ["sport", "sources"], properties: {
   sport: enm(modernSports), discipline: str, position: str, teams: entityRefs, national_team: { type: "string", pattern: "^[a-z]{2}$" },
   start: D, end: D, note: str, sources: sourcesReq } } };
+classProps.person.properties.name_parts = nameParts;
+classProps.person.defs = { name_part: namePart };
 classProps.work.properties.tracks = { type: "array", items: { type: "object", additionalProperties: false, required: ["n", "title"], properties: {
   n: { type: "integer", minimum: 1 }, title: L, work: entityRef, duration_s: { type: "number", minimum: 0 }, lang: str, performers: entityRefs, note: str, sources: strs } } };
 classProps.group.properties.scope = enm(["local", "national", "regional", "international", "virtual"]);
@@ -678,6 +756,7 @@ for (const c of CLASSES) {
     ...(spec.required ? { required: spec.required } : {}),
     // base properties are allowed through the allOf; class-specific typos are caught here:
     unevaluatedProperties: false,
+    ...(spec.defs ? { $defs: spec.defs } : {}),
   };
   writeFileSync(new URL(`${c}.schema.json`, root), JSON.stringify(schema, null, 2) + "\n");
 }

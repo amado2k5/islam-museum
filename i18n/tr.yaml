@@ -173,7 +173,7 @@ wings:
     blurb: Dünya koleksiyonlarından el yazmaları, sanatlar, mimari ve antikalar.
   words:
     title: Kelime
-    blurb: Kur'an, hadis, şiir ve Müslüman halkların dilleri ile yazıları.
+    blurb: Kur'an, hadis, şiir, sözler ve Müslüman halkların dilleri ile yazıları.
   living:
     title: Yaşayan İslam
     blurb: Her bölgede ibadet ve gelenekler, Hicri yılı, bayramlar, yiyecekler, giysiler
@@ -191,7 +191,7 @@ wings:
     people: '{n} Karakter'
     ideas: '{n} Kavram'
     objects: '{n} Konu ve bina'
-    words: '{n} segmenti'
+    words: '{n} metin ve söz'
     living: İbadet ve Uygulamalar
     today: İki takvimin buluştuğu yer
     made: Bugün Müslümanlar bunu yapıyor
@@ -341,6 +341,7 @@ class:
   media: Medya
   work: Yazar
   passage: Klip
+  quote: Söz
   concept: Kavram
   language: Dil
   practice: Uygulama
@@ -12985,3 +12986,55 @@ views:
   rel_other: Other relations
   home_title: See the graph
   home_lede: "Turn it in three dimensions, lay it along the centuries, or trace how two scholars are connected."
+
+quote:
+  person_section: Sözler
+  person_note: Bu kişiye atfedilen önemli veya meşhur sözler; her sayfa kaynakları ve şüphe durumunu gösterir.
+  original: Özgün metin
+  translation: Çeviri
+  attribution: Atıf
+  circumstances: Şartlar
+  event: Olay
+  mode_label: Biçim
+  when: Ne zaman
+  where: Nerede
+  audience: Kime
+  occasion: Vesile
+  background: Bağlam
+  attestations: Şahitler
+  variants: Varyantlar
+  significance: Bu söz neden önemli
+  not_recorded: Kayıtlı değil
+  machine_translation: Makine çevirisi
+  standing:
+    established: Sabit atıf
+    traditional: Geleneksel atıf
+    disputed: Tartışmalı atıf
+    misattributed: Yaygın yanlış atıf
+    unknown: Atıf bilinmiyor
+  confidence:
+    high: yüksek güven
+    medium: orta güven
+    low: düşük güven
+  mode:
+    spoken: sözlü
+    written: yazılı
+    sermon: hutbe
+    letter: mektup
+    poem: şiir
+    interview: mülakat
+    conversation: konuşma
+    testament: vasiyet
+    other: diğer
+  role:
+    questioner: soran
+    addressee: muhatap
+    audience: dinleyiciler
+    recipient: alıcı
+    opponent: rakip
+    other: diğer
+  form:
+    verbatim: aynen
+    translation: çeviri
+    paraphrase: açıklamalı aktarım
+    report: rivayet

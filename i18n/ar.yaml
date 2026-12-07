@@ -142,7 +142,7 @@ wings:
     blurb: المخطوطات والفنون والعمارة والآثار من مجموعات العالم.
   words:
     title: الكلمة
-    blurb: القرآن والحديث والشعر، ولغات الشعوب المسلمة وخطوطها.
+    blurb: القرآن والحديث والشعر والأقوال، ولغات الشعوب المسلمة وخطوطها.
   living:
     title: الإسلام الحي
     blurb: العبادات والعادات، والسنة الهجرية، والأعياد والطعام واللباس والموسيقى في
@@ -160,7 +160,7 @@ wings:
     people: '{n} شخصية'
     ideas: '{n} مفهومًا'
     objects: '{n} قطعة ومبنى'
-    words: '{n} مقطعًا'
+    words: '{n} مقطعًا وقولًا'
     living: العبادات والممارسات
     today: حيث يلتقي التقويمان
     made: يصنعه المسلمون اليوم
@@ -305,6 +305,7 @@ class:
   media: وسائط
   work: مؤلَّف
   passage: مقطع
+  quote: قول
   concept: مفهوم
   language: لغة
   practice: ممارسة
@@ -11888,3 +11889,55 @@ views:
   rel_other: علاقات أخرى
   home_title: شاهِد الشبكة
   home_lede: "أدِرها في ثلاثة أبعاد، أو ابسطها على القرون، أو تتبَّع كيف يتصل عالِمان."
+
+quote:
+  person_section: أقوال
+  person_note: أهم الأقوال أو أشهرها المنسوبة إلى هذه الشخصية، مع الدليل وما في النسبة من اختلاف في صفحة كل قول.
+  original: النص الأصلي
+  translation: الترجمة
+  attribution: النسبة
+  circumstances: الظروف
+  event: الحدث
+  mode_label: الصورة
+  when: متى
+  where: أين
+  audience: لمن قيل
+  occasion: المناسبة
+  background: السياق
+  attestations: الشواهد
+  variants: الصيغ
+  significance: لماذا يهم هذا القول
+  not_recorded: غير مسجل
+  machine_translation: ترجمة آلية
+  standing:
+    established: نسبة ثابتة
+    traditional: نسبة مروية
+    disputed: نسبة مختلف فيها
+    misattributed: مشهور لكنه منسوب خطأ
+    unknown: النسبة مجهولة
+  confidence:
+    high: ثقة عالية
+    medium: ثقة متوسطة
+    low: ثقة منخفضة
+  mode:
+    spoken: منطوق
+    written: مكتوب
+    sermon: خطبة
+    letter: رسالة
+    poem: شعر
+    interview: مقابلة
+    conversation: محادثة
+    testament: وصية
+    other: غير ذلك
+  role:
+    questioner: سائل
+    addressee: مخاطَب
+    audience: سامعون
+    recipient: مرسل إليه
+    opponent: خصم
+    other: غير ذلك
+  form:
+    verbatim: حرفي
+    translation: ترجمة
+    paraphrase: إعادة صياغة
+    report: خبر

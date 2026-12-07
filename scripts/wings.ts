@@ -3,7 +3,7 @@
 // phrase instead of a number and are not listed here.
 // This file has no imports: the site bundles it, so it must stay free of Node-only dependencies.
 export const WING_CLASSES: Record<string, readonly string[]> = {
-  time: ["event"], place: ["place"], people: ["person"], ideas: ["concept"], objects: ["object", "building"], words: ["passage"],
+  time: ["event"], place: ["place"], people: ["person"], ideas: ["concept"], objects: ["object", "building"], words: ["passage", "quote"],
 };
 
 /** Per-wing entity counts for `nodes` (stubs excluded by the caller), in the order of WING_CLASSES. */

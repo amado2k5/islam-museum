@@ -346,7 +346,7 @@ describe("sync", () => {
     expect(v.predicates.student_of).toMatchObject({ inverse: "teacher_of" });
     expect(v.predicates.student_of.label.ar).toBeTruthy();
     expect(Object.keys(v.classes)).toContain("person");
-    expect(Object.keys(v.classes).length).toBe(26);
+    expect(Object.keys(v.classes).length).toBe(27);
     for (const l of GRAPH_LANGS) expect(v.classes.person[l], `class name for person in ${l}`).toBeTruthy();
   });
 });

@@ -12,6 +12,7 @@ import ExploreBar from "../components/ExploreBar.astro";
 import LevelSwitcher from "../components/LevelSwitcher.astro";
 import JobSections from "../components/JobSections.astro";
 import InventionSections from "../components/InventionSections.astro";
+import QuoteSections from "../components/QuoteSections.astro";
 import CareerStrip from "../components/CareerStrip.astro";
 import NameCard from "../components/NameCard.astro";
 import ModernStrips from "../components/ModernStrips.astro";
@@ -23,6 +24,7 @@ import { byId, href, labelOf, summaryOf, summaryRaw, stripNeedsSource, related, 
 import { ui, fmt, LANGS, WINGS, wingHref, ARABIC_SCRIPT, type Lang, ALL_LANGS } from "../lib/i18n";
 import { renderProse, newHonState } from "../lib/markdown";
 import { recordingRef } from "../lib/recordings";
+import { quotesForPerson, quoteText } from "../lib/quotes";
 import { subjectIds, subjectHref } from "../lib/explorer";
 import { formatDate } from "../lib/dates";
 import { connectionsOf, externalUrl, hasKidsRead, jsonLd, levelOf, placesOf, regionLabel, sectionRole, traditionLabel } from "../lib/entity";
@@ -94,6 +96,7 @@ const dateLine = (() => {
 
 const places = placesOf(n.id);
 const groups = connectionsOf(n.id, lang);
+const personQuotes = n.class === "person" ? quotesForPerson(n.id).slice(0, 20) : [];
 
 // --- sources: the entity's own + any cited in prose
 const hon = newHonState(n); // one honorific state per article, so the first mention is marked once across all sections
@@ -434,6 +437,31 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
 
         {n.class === "person" && d.name_parts && <NameCard node={n} lang={lang} />}
         {n.class === "person" && (d.occupations?.length ?? 0) > 0 && <CareerStrip node={n} lang={lang} />}
+        {n.class === "quote" && <QuoteSections node={n} lang={lang} />}
+
+        {n.class === "person" && personQuotes.length > 0 && (
+          <section data-role="main" class="sec ui" aria-labelledby="quotes">
+            <h2 id="quotes">{T.quote.person_section}</h2>
+            <p class="muted">{T.quote.person_note}</p>
+            <div class="grid" style="display:grid;gap:12px">
+              {personQuotes.map(({ quote, attribution }) => {
+                const qt = quoteText(quote, lang);
+                return (
+                  <article class="panel" style="margin:0">
+                    <blockquote style="margin:0 0 8px" lang={qt.lang} dir={ARABIC_SCRIPT.includes(qt.lang as Lang) ? "rtl" : "ltr"}>
+                      <a href={href(lang, quote.id)}>{qt.text}</a>
+                    </blockquote>
+                    <p class="muted" style="margin:0;font-size:.9rem">
+                      {T.quote.standing[attribution.standing] ?? attribution.standing}
+                      {quote.data.delivery?.date && <> · {formatDate(quote.data.delivery.date, lang).text}</>}
+                      {quote.data.delivery?.place && byId.get(quote.data.delivery.place) && <> · {labelOf(byId.get(quote.data.delivery.place)!, lang)}</>}
+                    </p>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        )}
 
         {groups.length > 0 && (
           <section data-role="main" class="sec ui" aria-labelledby="conn">

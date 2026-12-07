@@ -1,0 +1,7 @@
+---
+import { byId, href, labelOf } from "../lib/graph";
+import type { Lang } from "../lib/i18n";
+const { id, lang } = Astro.props as { id: string; lang: Lang };
+const x = id ? byId.get(id) : undefined;
+---
+{x ? <a href={href(lang, x.id)}>{labelOf(x, lang)}</a> : id}

@@ -146,7 +146,7 @@ wings:
     blurb: Manuscripts, art, architecture and relics from collections worldwide.
   words:
     title: Words
-    blurb: Qur'an, hadith, poetry, and the languages and scripts of Muslim peoples.
+    blurb: Qur'an, hadith, poetry, quotes, and the languages and scripts of Muslim peoples.
   living:
     title: Living Islam
     blurb: Practices, the Islamic year, festivals, food, dress and music by region.
@@ -163,7 +163,7 @@ wings:
     people: '{n} people'
     ideas: '{n} concepts'
     objects: '{n} objects and buildings'
-    words: '{n} passages'
+    words: '{n} passages and quotes'
     living: Worship and practice
     today: Where the calendars meet
     made: Made by Muslims today
@@ -313,6 +313,7 @@ class:
   media: Media
   work: Work
   passage: Passage
+  quote: Quote
   concept: Concept
   language: Language
   practice: Practice
@@ -13190,3 +13191,55 @@ views:
   rel_other: Other relations
   home_title: See the graph
   home_lede: "Turn it in three dimensions, lay it along the centuries, or trace how two scholars are connected."
+
+quote:
+  person_section: Quotes
+  person_note: Important or famous words attributed to this person, with the evidence and uncertainty shown on each quote page.
+  original: Original wording
+  translation: Translation
+  attribution: Attribution
+  circumstances: Circumstances
+  event: Event
+  mode_label: Form
+  when: When
+  where: Where
+  audience: To whom
+  occasion: Occasion
+  background: Context
+  attestations: Attestations
+  variants: Variants
+  significance: Why it matters
+  not_recorded: Not recorded
+  machine_translation: Machine translation
+  standing:
+    established: Established attribution
+    traditional: Traditional attribution
+    disputed: Disputed attribution
+    misattributed: Commonly misattributed
+    unknown: Attribution unknown
+  confidence:
+    high: high confidence
+    medium: medium confidence
+    low: low confidence
+  mode:
+    spoken: spoken
+    written: written
+    sermon: sermon
+    letter: letter
+    poem: poem
+    interview: interview
+    conversation: conversation
+    testament: testament
+    other: other
+  role:
+    questioner: questioner
+    addressee: addressee
+    audience: audience
+    recipient: recipient
+    opponent: opponent
+    other: other
+  form:
+    verbatim: verbatim
+    translation: translation
+    paraphrase: paraphrase
+    report: report

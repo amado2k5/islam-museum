@@ -288,6 +288,24 @@ spoke:
   inverse_label: { en: "Spoken by", ar: "يتحدث بها" }
   temporal: false
 
+quote_attributed_to:
+  inverse: attributed_quotes
+  domain: [quote]
+  range: [person]
+  label: { en: "Attributed to", ar: "منسوب إلى", ur: "منسوب بہ", fr: "Attribué à", es: "Atribuido a", tr: "Atfedilen", id: "Diatribusikan kepada" }
+  inverse_label: { en: "Attributed quotes", ar: "أقوال منسوبة", ur: "منسوب اقوال", fr: "Citations attribuées", es: "Citas atribuidas", tr: "Atfedilen sözler", id: "Kutipan yang diatribusikan" }
+  temporal: true
+  derived: true
+
+quote_addressed_to:
+  inverse: addressee_of_quote
+  domain: [quote]
+  range: [person,group,polity]
+  label: { en: "Addressed to", ar: "موجه إلى", ur: "مخاطب", fr: "Adressé à", es: "Dirigido a", tr: "Yöneltilen", id: "Ditujukan kepada" }
+  inverse_label: { en: "Addressee of quote", ar: "خُوطب في قول", ur: "قول کا مخاطب", fr: "Destinataire de la citation", es: "Destinatario de la cita", tr: "Sözün muhatabı", id: "Penerima kutipan" }
+  temporal: true
+  derived: true
+
 revealed_about:
   inverse: revealed_in
   domain: [passage]

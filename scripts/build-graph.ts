@@ -76,6 +76,7 @@ export function entitySpan(e: Entity): { span?: Range; display?: { start?: any; 
     case "building": return pick(e.built);
     case "object": return pick(e.made);
     case "work": return pick(e.composed);
+    case "quote": return pick(e.delivery?.date);
     case "award": return pick(e.since, e.until);
     default: return {};
   }
@@ -185,6 +186,52 @@ export function deriveHonourEdges(
         const key = `${edge.from}|${edge.to}|${edge.type}|${h.year ?? h.date?.edtf ?? ""}|${h.category ?? ""}`;
         if (!edges.has(key)) edges.set(key, edge);
       }
+    }
+  }
+  return [...edges.values()];
+}
+
+/**
+ * Quotes (docs/delegation/quotes-class-proposal.md): quote→person attribution edges and quote→audience edges are derived
+ * from the structured fields, so a record writes the epistemic claim once. The attribution standing travels as the edge
+ * role; it is part of the fact, not a hidden moderator decision.
+ */
+export function deriveQuoteEdges(
+  entities: Entity[],
+  predicates: Record<string, Predicate>,
+  nodeIds: ReadonlySet<string>,
+): Edge[] {
+  const edges = new Map<string, Edge>();
+  const add = (from: string, to: string, type: string, meta: Partial<Edge>) => {
+    const predicate = predicates[type];
+    if (!predicate || !nodeIds.has(from) || !nodeIds.has(to)) return;
+    const forward: Edge = { from, to, type, inverse: false, derived: true, ...meta };
+    const inverse: Edge = { from: to, to: from, type: predicate.inverse, inverse: true, derived: true, ...meta };
+    for (const edge of [forward, inverse]) {
+      const key = `${edge.from}|${edge.to}|${edge.type}`;
+      const previous = edges.get(key);
+      if (!previous) edges.set(key, edge);
+      else {
+        const sources = [...new Set([...(previous.sources ?? []), ...(edge.sources ?? [])])].sort();
+        edges.set(key, { ...previous, sources });
+      }
+    }
+  };
+
+  for (const entity of entities) {
+    if (entity.class !== "quote") continue;
+    const start = entity.delivery?.date;
+    for (const a of entity.attributions ?? []) {
+      if (!a?.entity) continue;
+      add(entity.id, a.entity, "quote_attributed_to", {
+        role: a.standing, confidence: a.confidence, start, sources: a.sources,
+      });
+    }
+    for (const a of entity.delivery?.audience ?? []) {
+      if (!a?.entity) continue;
+      add(entity.id, a.entity, "quote_addressed_to", {
+        role: a.role, start, sources: a.sources,
+      });
     }
   }
   return [...edges.values()];
@@ -311,8 +358,10 @@ export function compile(opts: { prose?: boolean } = {}): Compiled {
       add({ from: dst, to: src, type: rp.pred.inverse, inverse: true, ...meta });
     }
   }
-  for (const edge of deriveInventionEdges(entities, predicates, new Set(nodes.keys()))) add(edge);
-  for (const edge of deriveHonourEdges(entities, predicates, new Set(nodes.keys()))) {
+  const nodeIds = new Set(nodes.keys());
+  for (const edge of deriveInventionEdges(entities, predicates, nodeIds)) add(edge);
+  for (const edge of deriveQuoteEdges(entities, predicates, nodeIds)) add(edge);
+  for (const edge of deriveHonourEdges(entities, predicates, nodeIds)) {
     const k = `${edge.from}|${edge.to}|${edge.type}|${edge.start?.edtf ?? ""}|${edge.note ?? ""}`;
     if (!edges.has(k)) edges.set(k, edge);
   }
