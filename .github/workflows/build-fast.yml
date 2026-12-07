@@ -673,13 +673,17 @@ jobs:
             test -f "artifacts/dist-lang-$lang/dist-lang-$lang.tar.zst" || { go=false; echo "::notice::$lang was not built in this run: no whole-site check (check:site needs every language's pages)."; }
           done
           echo "go=$go" >> "$GITHUB_OUTPUT"
-      # The one job that needs the room: the whole site is about 66 GB on disk.
-      - name: Free runner disk the build does not use (Android SDK, .NET, Haskell, CodeQL, Swift, Docker images)
+      # The one job that needs the room: the whole site is about 110 GB on disk (run 47742343720 unpacked it into a
+      # runner that had 108.6 GB free after this step and ended with 0.8 GB spare — the margin this step must keep).
+      - name: Free runner disk the check does not use (toolchains, SDKs, browsers, Docker images)
         if: steps.want.outputs.go == 'true'
         run: |
           echo "before: $(df -BM --output=avail / | tail -1 | tr -dc '0-9') MB free"
+          # /opt/hostedtoolcache holds every pre-installed tool version; setup-node below downloads node 22 again.
           sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup \
-            /opt/hostedtoolcache/CodeQL /usr/share/swift || true
+            /opt/hostedtoolcache /usr/share/swift /usr/share/miniconda /usr/lib/mono \
+            /opt/az /opt/microsoft /opt/google /opt/pipx /opt/aws /usr/local/aws-cli \
+            /usr/local/aws-sam-cli /usr/local/share/powershell /usr/local/julia* || true
           sudo docker image prune --all --force > /dev/null 2>&1 || true
           echo "after: $(df -BM --output=avail / | tail -1 | tr -dc '0-9') MB free"
       - uses: actions/setup-node@v7
@@ -698,10 +702,11 @@ jobs:
         run: |
           set -euo pipefail
           mkdir dist
-          # Three archives at a time (the archives together are under 4 GB; the unpacked site is about 66 GB). Each
-          # language unpacks into its own folders, the shared parts into the rest, so nothing is written twice.
+          # Three archives at a time (the archives together are under 4 GB; the unpacked pages are about 110 GB). Each
+          # language unpacks into its own folders, the shared parts into the rest, so nothing is written twice. The
+          # pagefind-* indexes stay in the archives: check:site and check:weight read only pages and _astro assets.
           ls artifacts/dist-shared/dist-shared.tar.zst artifacts/dist-lang-*/dist-lang-*.tar.zst \
-            | xargs -P 3 -I{} sh -c 'tar --use-compress-program=unzstd -xf "$1" -C dist && rm "$1" && echo "unpacked $1"' _ {}
+            | xargs -P 3 -I{} sh -c 'tar --use-compress-program=unzstd --exclude="pagefind-*" -xf "$1" -C dist && rm "$1" && echo "unpacked $1"' _ {}
           echo "$(df -BM --output=avail / | tail -1 | tr -dc '0-9') MB free"
           if ls artifacts/dist-sitemap/sitemap*.xml > /dev/null 2>&1; then cp artifacts/dist-sitemap/sitemap*.xml dist/; fi
           echo "dist: $(find dist -type f | wc -l) files"
