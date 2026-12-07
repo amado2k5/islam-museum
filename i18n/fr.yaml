@@ -12606,7 +12606,7 @@ traffic:
     avec sources.
   snapshot_tpl: 'Instantané du {date} : une base historique, pas un tableau de bord
     en direct.'
-  window: 'Période du rapport : du 25 octobre au 24 novembre 2026 (libellés Cloudflare).'
+  window: 'Période du rapport : du 7 novembre au 7 décembre 2026 (tableau de bord Cloudflare, 30 derniers jours).'
   welcome: Le musée accueille toutes les formes de visite — lecteurs humains, moteurs
     de recherche, assistants d'IA, robots d'indexation, archives et consommateurs
     programmatiques. Rien n'est bloqué, limité ou découragé ici.
@@ -12626,14 +12626,15 @@ traffic:
     Radar
   rank_verified: Vérifié sur le fichier source
   rank_reported: Rapporté précédemment, vérification en cours
-  rank_note: 'La liste Tranco place le musée au rang 373 777 (fichier du 6
-    décembre 2026, vérifié ligne par ligne). Cloudflare Radar place le
-    domaine dans son top 100 000 non ordonné (lu sur la page du domaine sur
-    Radar le 6 décembre 2026) — une appartenance à un groupe de popularité,
-    pas un rang exact. Les observations Tranco antérieures (23 oct. ≈ 4,6 M
-    ; 20 nov. ≈ 858 k ; 21 nov. ≈ 717 k) sont rapportées mais pas encore
-    revérifiées. Tranco utilise Radar parmi ses entrées : les deux
-    classements ne sont pas totalement indépendants.'
+  rank_note: 'La liste Tranco place le musée au rang 359 938 (fichier du 7
+    décembre 2026, vérifié ligne par ligne). Cloudflare Radar n''a publié
+    aucun rang pour le domaine lors de sa lecture du 7 décembre 2026 ; sa
+    dernière lecture vérifiée, le 6 décembre 2026, plaçait le domaine dans
+    son top 100 000 non ordonné — une appartenance à un groupe de
+    popularité, pas un rang exact. Les observations Tranco antérieures (23
+    oct. ≈ 4,6 M ; 20 nov. ≈ 858 k ; 21 nov. ≈ 717 k) sont rapportées mais
+    pas encore revérifiées. Tranco utilise Radar parmi ses entrées : les
+    deux classements ne sont pas totalement indépendants.'
   h_countries: D'où viennent les pages vues
   countries_note: Pays de l'adresse requérante, pas la nationalité ni le lieu du lecteur.
     Chiffres arrondis.
@@ -12647,6 +12648,8 @@ traffic:
   ctry_fr: France
   ctry_fi: Finlande
   ctry_bd: Bangladesh
+  ctry_gb: Royaume-Uni
+  ctry_pk: Pakistan
   th_country: Pays
   th_pageviews: Pages vues
   th_share: Part

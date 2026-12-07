@@ -11960,7 +11960,7 @@ traffic:
     görüntü — uç analitiği, sıralama kilometre taşları ve makine keşfi, kaynaklarıyla.
   snapshot_tpl: '{date} tarihli anlık görüntü: canlı bir panel değil, tarihsel bir
     temeldir.'
-  window: 'Raporlama dönemi: 25 Ekim – 24 Kasım 2026 (Cloudflare etiketleri).'
+  window: 'Raporlama dönemi: 7 Kasım – 7 Aralık 2026 (Cloudflare panosu, son 30 gün).'
   welcome: Müze her tür ziyareti memnuniyetle karşılar — insan okurlar, arama motorları,
     yapay zekâ asistanları, tarayıcılar, arşivler ve programlı kullanıcılar. Burada
     hiçbir şey engellenmez, kısıtlanmaz veya caydırılmaz.
@@ -11979,13 +11979,15 @@ traffic:
   rank_radar_result: Cloudflare Radar'ın küresel ilk {tier} alan adı listesine dahil
   rank_verified: Kaynak dosyadan doğrulandı
   rank_reported: Daha önce bildirildi, doğrulama bekliyor
-  rank_note: Tranco listesi müzeyi 373.777. sıraya koyar (6 Aralık 2026
-    tarihli dosya, satır satır doğrulandı). Cloudflare Radar, alan adını
-    sırasız ilk 100.000 listesine dahil eder (6 Aralık 2026'da Radar alan
-    adı sayfasında okundu) — bir popülerlik grubuna üyelik, kesin bir sıra
-    değil. Önceki Tranco gözlemleri (23 Eki ≈ 4,6 M; 20 Kas ≈ 858 B; 21 Kas
-    ≈ 717 B) bildirilmiştir, henüz yeniden doğrulanmadı. Tranco girdileri
-    arasında Radar'ı da kullanır; iki liste tamamen bağımsız değildir.
+  rank_note: Tranco listesi müzeyi 359.938. sıraya koyar (7 Aralık 2026
+    tarihli dosya, satır satır doğrulandı). Cloudflare Radar, 7 Aralık
+    2026'da okunduğunda alan adı için herhangi bir sıra yayımlamadı; son
+    doğrulanmış okuması, 6 Aralık 2026'da, alan adını sırasız ilk 100.000
+    listesine dahil ediyordu — bir popülerlik grubuna üyelik, kesin bir
+    sıra değil. Önceki Tranco gözlemleri (23 Eki ≈ 4,6 M; 20 Kas ≈ 858 B;
+    21 Kas ≈ 717 B) bildirilmiştir, henüz yeniden doğrulanmadı. Tranco
+    girdileri arasında Radar'ı da kullanır; iki liste tamamen bağımsız
+    değildir.
   h_countries: Sayfa görüntülemeler nereden geliyor
   countries_note: İstek yapan adresin ülkesi — okuyanın uyruğu ya da bulunduğu yer
     değil. Rakamlar yuvarlatılmıştır.
@@ -11999,6 +12001,8 @@ traffic:
   ctry_fr: Fransa
   ctry_fi: Finlandiya
   ctry_bd: Bangladeş
+  ctry_gb: Birleşik Krallık
+  ctry_pk: Pakistan
   th_country: Ülke
   th_pageviews: Sayfa görüntüleme
   th_share: Pay
