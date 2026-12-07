@@ -1,0 +1,10 @@
+id: person/ibn-ayshun
+class: person
+label: { ar: "ابن عيشون" }
+summary:
+  ar: "كان ابن عيشون أندلسياً من أهل طليطلة، وعالماً بالحديث ومن كبار المالكية في عصره. له كتب منها مسند في الحديث وكتاب الإملاء، وشعر حسن، ووصف القاضي عياض مختصره بأنه مشهور، ويرى بعض العلماء أنه أخذ كتب ابن قادم ونسبها إلى نفسه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-62" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/tulaytula, note: "شاهد المصدر: أندلسي من أهل طليطلة، ووفاته بها — vol. 6 p. 224", sources: [source/al-aalam] }

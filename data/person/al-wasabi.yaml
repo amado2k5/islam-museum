@@ -1,0 +1,13 @@
+id: person/al-wasabi
+class: person
+label: { ar: "الوصابي" }
+summary:
+  ar: "كان فقيهاً شافعياً يمني الأصل، ونسبته إلى وصاب قرب زبيد. من تصنيفه كتاب النورين في إصلاح الدارين، ورسالة البركة في فضل السعي والحركة، وفرحة القلوب وسلوى المكروب في أوقاف بغداد، ومسائل الطلاق في مكتبة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-56" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-nurin-fi-aslah-al-darin-11993d891bcb, note: "شاهد المصدر: من تصنيفه (كتاب النورين في إصلاح الدارين — vol. 6 p. 193", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-barkah-fi-fadl-al-si-walahrakh-eefb96849e81, note: "شاهد المصدر: و ⁦(البركة في فضل السعي والحركة - ط)⁩ — vol. 6 p. 193", sources: [source/al-aalam] }
+  - { type: authored, target: work/farhah-al-qalub-waslui-al-makrub-bdd1f699d67f, note: "شاهد المصدر: و ⁦(فرحة القلوب وسلوى المكروب - خ)⁩ — vol. 6 p. 193", sources: [source/al-aalam] }
+  - { type: authored, target: work/masail-al-talaq-0918ef841957, note: "شاهد المصدر: و ⁦(مسائل الطلاق - خ)⁩ — vol. 6 p. 193", sources: [source/al-aalam] }

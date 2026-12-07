@@ -1,0 +1,13 @@
+id: person/ibn-hamid-d1295
+class: person
+label: { ar: "ابن حميد" }
+summary:
+  ar: "ابن حميد مؤرخ من علماء الحنابلة، نسبته إلى عامر بن صعصعة، ولد في عنيزة بنجد. سافر إلى عدة بلاد واستقر مفتياً للحنابلة بمكة، ومن كتبه السحب الوابلة والنعت الأكمل."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-68" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-suhub-al-wabila, note: "شاهد المصدر: من كتبه ⁦(السحب الوابلة على ضرائح الحنابلة - خ)⁩ — vol. 6 p. 243", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-nt-al-akmal-batrajam-ashab-al-amam-ah-ddb88e8ed5fc, note: "شاهد المصدر: ⁦(النعت الأكمل بتراجم أصحاب الإمام أحمد بن حنبل)⁩ — vol. 6 p. 243", sources: [source/al-aalam] }
+  - { type: authored, target: work/hashih-ali-sharh-al-mantahi-b0ac5810a699, note: "شاهد المصدر: ⁦(حاشية على شرح المنتهى)⁩ في الفقه — vol. 6 p. 243", sources: [source/al-aalam] }
+  - { type: authored, target: work/malkhas-baghih-al-wah-04dc51a5cde0, note: "شاهد المصدر: ⁦(ملخص بغية الوعاة - خ)⁩ — vol. 6 p. 243", sources: [source/al-aalam] }

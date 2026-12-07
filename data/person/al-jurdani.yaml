@@ -1,0 +1,13 @@
+id: person/al-jurdani
+class: person
+label: { ar: "الجرداني" }
+summary:
+  ar: "كان الجرداني فقيهاً مصرياً من فضلاء الشافعية، من أهل دمياط مولداً وسكناً ووفاتاً. له كتب منها الجواهر اللؤلؤية في شرح الأربعين النووية، ونيل المرام وشرحه مصباح الظلام، ومرشد الأنام وشرحه فتح العلام."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-68" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/dimyat, note: "شاهد المصدر: من أهل ⁦(دمياط)⁩ مولدا وسكنا ووفاة — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: died_in, target: place/dimyat, note: "شاهد المصدر: من أهل ⁦(دمياط)⁩ مولدا وسكنا ووفاة — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-juahr-al-luluih-fi-sharh-al-arbin-al-3cba2ac6819e, note: "شاهد المصدر: له كتب، منها ⁦(الجواهر اللؤلؤية في شرح الأربعين النووية - ط)⁩ — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: authored, target: work/nil-al-maram-582ebb3028a9, note: "شاهد المصدر: و (نيل المرام و ⁦(مصباح الظلام وبهجة الأنام شرح نيل المرام - ط)⁩ — vol. 6 p. 244", sources: [source/al-aalam] }

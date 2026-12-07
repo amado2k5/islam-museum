@@ -1,0 +1,11 @@
+id: person/al-khalifati
+aliases: [person/al-khalifati-khalifti]
+class: person
+label: { ar: "الخليفتي" }
+summary:
+  ar: "من أهل المدينة المنورة، وله كتاب بعنوان نتيجة الفكر في خبر مدينة سيد البشر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-67" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/natijh-al-fakr-fi-khabr-madinh-sid-al-ba-549bd09fc025, note: "شاهد المصدر: منها ⁦(نتيجة الفكر في خبر مدينة سيد البشر - خ)⁩ — vol. 6 p. 241", sources: [source/al-aalam] }

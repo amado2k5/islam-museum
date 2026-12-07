@@ -1,0 +1,13 @@
+id: person/muhammad-basudan
+class: person
+label: { ar: "محمد باسودان" }
+summary:
+  ar: "كان فقيهاً شافعياً من أهل حضرموت، يرفع نسبه إلى المقداد بن الأسود الكندي، وولد ومات في الخريبة. من كتبه تقرير المباحث في إرث الوارث، والمقصود بطلب تعريف العقود."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-68" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/al-khurayba, note: "شاهد المصدر: ولد ومات بالخريبة ⁦(من بلاد حضرموت)⁩ — vol. 6 p. 242", sources: [source/al-aalam] }
+  - { type: died_in, target: place/al-khurayba, note: "شاهد المصدر: ولد ومات بالخريبة ⁦(من بلاد حضرموت)⁩ — vol. 6 p. 242", sources: [source/al-aalam] }
+  - { type: authored, target: work/taqrir-al-mabahth-fi-arth-al-warath-0bea302777b3, note: "شاهد المصدر: من كتبه ⁦(تقرير المباحث في إرث الوارث)⁩ — vol. 6 p. 242", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-maqsud-batlab-trif-al-qud-60f83a4c5367, note: "شاهد المصدر: ⁦(المقصود بطلب تعريف العقود)⁩ — vol. 6 p. 242", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/khatib-qaws
+class: person
+label: { ar: "خطيب قوص" }
+summary:
+  ar: "هو شاعر من بيت رياسة وخطابة بقوص، وتولى الخطابة والحكم بها مدة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/qus, note: "شاهد المصدر: من بيت رياسة وخطابة بقوص — vol. 6 p. 192", sources: [source/al-aalam] }

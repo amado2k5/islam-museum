@@ -1,0 +1,10 @@
+id: person/al-muzaffari
+class: person
+label: { ar: "المظفري" }
+summary:
+  ar: "كان المظفري شافعياً اشتغل في الحديث، وصنف كتاب المخترع في الرد على أهل البدع، فرغ منه سنة 649، وهو في خزانة كوبرولي بإسطنبول."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-63" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-makhtar-fi-al-rad-ali-ahl-al-bad-902bbf480956, note: "شاهد المصدر: صنف ⁦(المخترع في الرد على أهل البدع - خ)⁩ — vol. 6 p. 230", sources: [source/al-aalam] }

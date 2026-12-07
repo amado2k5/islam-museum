@@ -1,0 +1,10 @@
+id: person/abu-ziyan
+class: person
+label: { ar: "أبو زيان" }
+summary:
+  ar: "هو محمد بن عثمان بن أبي تاشفين، أول أمراء بني عبد الواد، وصفه ابن خلدون بأنه بو فتنة وحباب بغي، وكان أمير تاوريرت في شرق ملوية أيام سلطنة ابن عمه أبي حمو موسى."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-72" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/taurirt, note: "شاهد المصدر: كان أمير تاوريرت ⁦(بشرقي ملوية)⁩ — vol. 6 p. 261", sources: [source/al-aalam] }

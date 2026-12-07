@@ -1,0 +1,10 @@
+id: person/al-baladhuri-d863
+class: person
+label: { ar: "البلاطنسي" }
+summary:
+  ar: "كان فقيها شافعيًا صوفيًا من أهل بلاطنس قرب اللاذقية. قرأ ببلده وبطرابلس، ثم استقر بدمشق مدرسا إلى أن توفي وهو في هذا المنصب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-65" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: واستقر بدمشق مدرسا — vol. 6 p. 237", sources: [source/al-aalam] }

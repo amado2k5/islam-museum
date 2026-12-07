@@ -1,0 +1,10 @@
+id: person/ibn-mala-furukh
+class: person
+label: { ar: "ابن ملا فروخ" }
+summary:
+  ar: "كان ابن ملا فروخ فقيهاً حنفياً ومفتياً في مكة، وألف رسالة بعنوان القول السديد في بعض مسائل الاجتهاد والتقليد، فرغ من كتابتها سنة 1052 هـ."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-59" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-qul-al-sadid-fi-bd-masail-al-ajtahad-b41b89b4302d, note: "شاهد المصدر: له ⁦(القول السديد في بعض مسائل الاجتهاد والتقليد - خ)⁩ رسالة — vol. 6 p. 210", sources: [source/al-aalam] }

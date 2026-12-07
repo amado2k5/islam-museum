@@ -1,0 +1,10 @@
+id: person/ibn-ayman
+class: person
+label: { ar: "ابن أيمن" }
+summary:
+  ar: "ابن أيمن عالم أندلسي بالحديث، رحل إلى العراق وحدث بالمشرق والأندلس. له كتاب في السنن يحتوي على صحيح الحديث وغريبه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-69" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/fi-al-sann-8e1471b20069, note: "شاهد المصدر: له كتاب في ⁦(السنن)⁩ احتوى من صحيح الحديث وغريبه — vol. 6 p. 248", sources: [source/al-aalam] }

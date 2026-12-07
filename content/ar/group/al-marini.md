@@ -1,0 +1,9 @@
+---
+id: group/al-marini
+lang: ar
+source_lang: ar
+translators: []
+provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-72", source: "al-Zirikli, al-A'lam" }
+---
+## أخباره
+دخل تلمسان في الثامن من شعبان سنة 761 هجرية قبيل دخول المريني. {cite:al-aalam vol. 6 p. 261} كانت بقية من جنود المريني في تاوريرت. {cite:al-aalam vol. 6 p. 261}

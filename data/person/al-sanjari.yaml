@@ -1,0 +1,10 @@
+id: person/al-sanjari
+class: person
+label: { ar: "السنجاري" }
+summary:
+  ar: "هو فقيه حنفي من سمرقند، ومولده بها أو بسنجار. أقام بماردين فأفتى ودرس وتوفي بها. له كتاب عمدة الطالب لمعرفة المذاهب ذكر فيه خلاف العلماء والشيعة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/mardin, note: "شاهد المصدر: أقام بماردين فأفتى ودرس وتوفي بها — vol. 6 p. 192", sources: [source/al-aalam] }

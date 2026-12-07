@@ -1,0 +1,10 @@
+id: person/ibn-qurayh
+class: person
+label: { ar: "ابن قريعة" }
+summary:
+  ar: "كان قاضياً من أهل بغداد اشتهر بسرعة البديهة في الجواب، وتولى قضاء السندية وغيرها من أعمال بغداد، وكان مختصاً بالوزير أبي محمد المهلبي ونادم عز الدولة بن بويه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: قاض من أهل بغداد — vol. 6 p. 190", sources: [source/al-aalam] }

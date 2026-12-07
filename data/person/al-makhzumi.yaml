@@ -1,0 +1,12 @@
+id: person/al-makhzumi
+class: person
+label: { ar: "المخزومي" }
+summary:
+  ar: "وُلد المخزومي في بواسط بالعراق، ورحل إلى الشام ومصر. كان شيخ الإسلام في عصره، ومن مؤلفاته البيان في تفسير القرآن، وكتاب صحاح الأخبار في نسب السادة الفاطمية الأخيار، رد فيه على ابن الأثير في قوله بانقراض عقب خالد بن الوليد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-66" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/buast, note: "شاهد المصدر: ولد بواسط ⁦(في العراق)⁩ — vol. 6 p. 238", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-bayan-fi-tafsir, note: "شاهد المصدر: منها ⁦(البيان في تفسير القرآن)⁩ — vol. 6 p. 238", sources: [source/al-aalam] }
+  - { type: authored, target: work/sahah-al-akhbar-fi-nasb-al-sadah-al-fata-0f1e21c1ba4f, note: "شاهد المصدر: و ⁦(صحاح الأخبار في نسب السادة الفاطمية الأخيار - ط)⁩ — vol. 6 p. 238", sources: [source/al-aalam] }

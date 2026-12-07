@@ -1,0 +1,10 @@
+id: person/al-ramuni
+class: person
+label: { ar: "الأرميوني" }
+summary:
+  ar: "أصله من أرميون في الغربية، تفقه على المذهب المالكي وتأدب، وتوفي بالقاهرة قبل أن يبلغ الثلاثين. له كتاب النجوم الشارقات في الصنائع المحتاج إليها، وبلغه أنه طبع في حلب سنة 1928."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-65" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: وتوفي بالقاهرة قبل أن يبلغ الثلاثين — vol. 6 p. 238", sources: [source/al-aalam] }

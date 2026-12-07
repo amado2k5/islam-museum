@@ -1,0 +1,10 @@
+id: person/al-dalfi
+class: person
+label: { ar: "الدلفي" }
+summary:
+  ar: "هو من نسل أبي دلف العجلي وإليه نسبته، وكان مقيمًا بمصر وتوفي فيها. له شرح ديوان المتنبي في عشر مجلدات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-63" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/misr, note: "شاهد المصدر: كان مقيما بمصر — vol. 6 p. 228", sources: [source/al-aalam] }

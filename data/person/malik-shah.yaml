@@ -1,0 +1,11 @@
+id: person/malik-shah
+aliases: [person/malik-shah-2, person/malik-shah-3]
+class: person
+label: { ar: "ملكشاه" }
+summary:
+  ar: "جاء ملكشاه بن آلب أرسلان وملك حلب، وأشار على مسلم بن قريش بالاستيلاء على أنطاكية. وصل ملكشاه فانهزم أخوه تاج الدولة من حلب، وملكها ملكشاه مع أنطاكية."
+provenance: { layer: own-research, source: "Muhammad Kurd Ali, Khitat al-Sham", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-khitat-sham-kurd-ali-5" }
+sources: [source/khitat-sham-kurd-ali-1925]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: child_of, target: person/alb-arsalan, note: "شاهد المصدر: وجاء ملكشاه بن آلب ارسلان وملك حلب — vol. 1 p. 266", sources: [source/khitat-sham-kurd-ali-1925] }

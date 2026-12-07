@@ -1,0 +1,10 @@
+id: person/atiyya-ibn-salih
+class: person
+label: { ar: "عطية بن صالح" }
+summary:
+  ar: "ملك عطية بن صالح حلب بعد وصية ثمال بن صالح."
+provenance: { layer: own-research, source: "Muhammad Kurd Ali, Khitat al-Sham", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-khitat-sham-kurd-ali-4" }
+sources: [source/khitat-sham-kurd-ali-1925]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: child_of, target: person/thamal-ibn-salih, note: "شاهد المصدر: وصى بحلب لابن اخيه عطية بن صالح — vol. 1 p. 254", sources: [source/khitat-sham-kurd-ali-1925] }

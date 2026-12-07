@@ -1,0 +1,10 @@
+id: person/al-rashidi-d854
+class: person
+label: { ar: "الرشيدي" }
+summary:
+  ar: "كان الرشيدي فقيهًا شافعيًا وخطيبًا، أصله من رشيد بمصر ومولده ووفاته بالقاهرة. خطب الجمعة في جامع الأمير حسين بالحكر، وخرج له السخاوي مشيخة، وجمعت طائفة من خطبه في كتاب الكلمة الفريدية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-65" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/cairo, note: "شاهد المصدر: مولده ووفاته بالقاهرة — vol. 6 p. 237", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/qadi-safad
+class: person
+label: { ar: "قاضي صفد" }
+summary:
+  ar: "كان قاضي صفد فقيهاً من أهل دمشق، عُرف بقاضي قضاة المملكة الصفدية. من كتبه رحمة الأمة في اختلاف الأئمة في فروع الشافعية، فرغ من تأليفها في أواخر سنة 780 ه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-56" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/rahmah-al-amh-fi-akhtalaf-al-aimah-75536d367295, note: "شاهد المصدر: منها ⁦(رحمة الأمة في اختلاف الأئمة - ط)⁩ في فروع الشافعية — vol. 6 p. 193", sources: [source/al-aalam] }

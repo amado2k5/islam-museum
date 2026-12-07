@@ -1,0 +1,10 @@
+id: person/al-sulami-d470
+class: person
+label: { ar: "السلمي" }
+summary:
+  ar: "السلمي فقيه شافعي له علم بالتصوف، ونسبته إلى جد اسمه سلم أو إلى محلة باب سلم. وله كتاب ⁦(الكناية)⁩ في الفقه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-69" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/saluh-al-arafin-wanas-al-mashtaqin-a785aa2257ee, note: "شاهد المصدر: منها ⁦(سلوة العارفين وأنس المشتاقين - خ)⁩ — vol. 6 p. 248", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/ibn-abd-al-salam
+class: person
+label: { ar: "ابن عبد السلام" }
+summary:
+  ar: "هو محمد بن عبد السلام بن يوسف الهواري المنستيري، نسبة إلى المنستير بين المهدية وسوسة. كان قاضي الجماعة بتونس، وولي القضاء بها سنة 734 هـ، وتوفي بالطاعون الجارف. له شرح جامع الأمهات لابن الحاجب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-58" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-jam-al-amhat-838af0b17782, note: "شاهد المصدر: منها ⁦(شرح جامع الأمهات لابن الحاجب - خ)⁩ — vol. 6 p. 205", sources: [source/al-aalam] }

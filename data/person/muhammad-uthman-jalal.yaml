@@ -1,0 +1,16 @@
+id: person/muhammad-uthman-jalal
+class: person
+label: { ar: "محمد عثمان جلال" }
+summary:
+  ar: "محمد عثمان جلال من واضعي أساس القصة الحديثة والرواية المسرحية في مصر، ولد في ونا القس وتعلم بمدرسة الألسن بالقاهرة. تنقل في أعمال الترجمة والكتابة، وكان آخر مناصبه قاضياً بمحكمة الاستئناف بالقاهرة، وله منظومة العيون اليواقظ ترجمة لأمثال لافونتين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-72" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/wana-al-qas, note: "شاهد المصدر: ولد في ⁦(ونا القس)⁩ من أعمال بني سويف — vol. 6 p. 262", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: آخر ما وليه منصب قاض ⁦(بمحكمة الاستئناف)⁩ بالقاهرة. وتوفي بها — vol. 6 p. 262", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-iun-al-yuaqz-4d7b9301949b, note: "شاهد المصدر: له ⁦(العيون اليواقظ - ط)⁩ منظومة ترجم بها أمثال لافونتين — vol. 6 p. 262", sources: [source/al-aalam] }
+  - { type: authored, target: work/tatbiq-tlim-al-aslahh-ali-al-tariqh-al-j-b239dafb7b43, note: "شاهد المصدر: ومن مترجماته ⁦(تطبيق تعليم الأسلحة على الطريقة الجديدة - ط)⁩ — vol. 6 p. 262", sources: [source/al-aalam] }
+  - { type: authored, target: work/nasaih-mumih-fi-fan-al-skarih-29ba8ed18ad7, note: "شاهد المصدر: و ⁦(نصائح عمومية في فن العسكرية - ط)⁩ — vol. 6 p. 262", sources: [source/al-aalam] }
+  - { type: authored, target: work/askandar-al-akbar-49d8fed88842, note: "شاهد المصدر: ورواية ⁦(إسكندر الأكبر - ط)⁩ — vol. 6 p. 262", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-siahh-al-khadiuih-fi-al-aqalim-al-bah-6ea78415d671, note: "شاهد المصدر: وله ⁦(السياحة الخديوية في الأقاليم البحرية - ط)⁩ أرجوزة — vol. 6 p. 262", sources: [source/al-aalam] }

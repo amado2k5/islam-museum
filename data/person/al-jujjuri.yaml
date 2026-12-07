@@ -1,0 +1,13 @@
+id: person/al-jujjuri
+class: person
+label: { ar: "الجوجري" }
+summary:
+  ar: "فاضل مصري من فقهاء المذهب الشافعي، وُلد في جوجر قرب دمياط وانتقل إلى القاهرة صغيراً. ناب في القضاء ثم تعفف عن ذلك، ومن كتبه شرح كتاب الإرشاد لابن المقري، وشرح شذور الذهب في الأحمدية، وشرح همزية البوصيري، وترجمة الإمام الشافعي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-70" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-arshad-7010adbef137, note: "شاهد المصدر: من كتبه ⁦(شرح الإرشاد - خ)⁩ لابن المقري — vol. 6 p. 251", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-shadhur-al-dhahb-5e618a1b8aea, note: "شاهد المصدر: و ⁦(شرح شذور الذهب - خ)⁩ في الأحمدية — vol. 6 p. 251", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-hamzih-al-busiri-16218253b9d7, note: "شاهد المصدر: و ⁦(شرح همزية البوصيري - خ)⁩ — vol. 6 p. 251", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarjamh-al-amam-al-shafi-3399f9f86113, note: "شاهد المصدر: و ⁦(ترجمة الإمام الشافعي - خ)⁩ — vol. 6 p. 251", sources: [source/al-aalam] }

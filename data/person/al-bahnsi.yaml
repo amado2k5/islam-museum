@@ -1,0 +1,10 @@
+id: person/al-bahnsi
+class: person
+label: { ar: "البهنسي" }
+summary:
+  ar: "يُعدّ البهنسي من فضلاء الشافعية، وله كتاب الكافي في معرفة علماء مذهب الشافعي، فرغ من جمعه سنة 774."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-56" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-kafi-fi-mrafh-lma-madhhab-al-shafi-20cf10697a31, note: "شاهد المصدر: له ⁦(الكافي في معرفة علماء مذهب الشافعي - خ)⁩ — vol. 6 p. 193", sources: [source/al-aalam] }

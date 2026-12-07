@@ -1,0 +1,10 @@
+id: person/ibn-al-shaykhir
+class: person
+label: { ar: "ابن الشخير" }
+summary:
+  ar: "محمد بن عبيد الله بن محمد بن الفتح، أبو بكر، من مؤلفاته كتاب الفوائد المنتقاة الغرائب الحسان عن الشيوخ العوالي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-71" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-fuaid-al-mantaqah-al-gharaib-al-hasan-3c39d273892e, note: "شاهد المصدر: ⁦(الفوائد المنتقاة الغرائب الحسان عن الشيوخ العوالي - خ)⁩ — vol. 6 p. 259", sources: [source/al-aalam] }

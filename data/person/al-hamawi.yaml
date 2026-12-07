@@ -1,0 +1,12 @@
+id: person/al-hamawi
+class: person
+label: { ar: "الحموي" }
+summary:
+  ar: "كان الحموي أديباً نحويّاً عارفاً بالفقه، اشتهر أبوه ونزل هو بمصر حيث عاش وتوفي. ألف حاشية على موصل الطلاب لخالد الأزهري، وشرح التحفة الحموية في علم العربية، وكتاب بغية اللبيب في مدح الحبيب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-57" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/misr, note: "شاهد المصدر: نزل هو بمصر، فعاش وتوفي بها — vol. 6 p. 196", sources: [source/al-aalam] }
+  - { type: died_in, target: place/misr, note: "شاهد المصدر: نزل هو بمصر، فعاش وتوفي بها — vol. 6 p. 196", sources: [source/al-aalam] }
+  - { type: authored, target: work/hashih-ali-musal-al-talab-53895d38722a, note: "شاهد المصدر: منها ⁦(حاشية على موصل الطلاب لخالد الأزهري - خ)⁩ — vol. 6 p. 196", sources: [source/al-aalam] }

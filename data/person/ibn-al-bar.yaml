@@ -1,0 +1,10 @@
+id: person/ibn-al-bar
+class: person
+label: { ar: "ابن البار" }
+summary:
+  ar: "هو باحث يمني، وله كتاب في تاريخ التصوف وأعلامه باليمن. نسخة بخطه موجودة في مكتبة البار بالقرين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-69" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-dalalat-al-binat-fima-yalzam-larabab-2f1a1e48b683, note: "شاهد المصدر: له كتب، منها ⁦(الدلالات البينات فيما يلزم لأرباب المقامات - خ)⁩ — vol. 6 p. 244", sources: [source/al-aalam] }
