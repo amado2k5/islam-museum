@@ -1,12 +1,12 @@
 {
-  "id": "traffic-baseline-2026-11-24",
-  "generated": "2026-11-24",
+  "id": "traffic-baseline-2026-12-07",
+  "generated": "2026-12-07",
   "kind": "edge-analytics-snapshot",
   "provider": "cloudflare",
   "window": {
-    "from": "2026-10-25",
-    "to": "2026-11-24",
-    "label": "2026-10-25 09:12 to 2026-11-24 08:12 EST (dashboard PDF labels); referral CSVs 25 Oct–24 Nov inclusive, boundary days may be partial",
+    "from": "2026-11-07",
+    "to": "2026-12-07",
+    "label": "Last 30 days, 2026-11-07 to 2026-12-07, read from the Cloudflare dashboard (Analytics and AI Crawl Control) on 2026-12-07; AI Crawl Control window 2026-11-07 18:28 to 2026-12-07 18:28 EST",
     "partial": false
   },
   "sources": [
@@ -278,6 +278,43 @@
       "kind": "founder-screenshot",
       "name": "SimilarWeb domain page for islam.museum \u2014 no rank published (global, country and category ranks read '-'), read 2026-12-06",
       "public": true
+    },
+    {
+      "id": "E42",
+      "kind": "founder-screenshot",
+      "name": "Cloudflare dashboard \u2014 Analytics and AI Crawl Control, last 30 days (2026-11-07 to 2026-12-07), read 2026-12-07",
+      "public": false
+    },
+    {
+      "id": "E43",
+      "kind": "public-download",
+      "name": "Tranco full list 648YX (2026-12-07), public download",
+      "sha256": "b87f9fe44f079c9c4aeafda002f3c34be32e8b5f172e681bf5398de365cb6516",
+      "public": true
+    },
+    {
+      "id": "E44",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-12-07), public download",
+      "public": true
+    },
+    {
+      "id": "E45",
+      "kind": "founder-screenshot",
+      "name": "Cloudflare Radar domain page for islam.museum \u2014 no rank published, read 2026-12-07",
+      "public": true
+    },
+    {
+      "id": "E46",
+      "kind": "public-download",
+      "name": "Majestic Million list (2026-12-07), public download",
+      "public": true
+    },
+    {
+      "id": "E47",
+      "kind": "founder-screenshot",
+      "name": "SimilarWeb domain page for islam.museum \u2014 no rank published (global, country and category ranks read '-'), read 2026-12-07",
+      "public": true
     }
   ],
   "rankings": [
@@ -450,6 +487,18 @@
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
+      "id": "tranco-2026-12-07",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 359938,
+      "exact": true,
+      "observed": "2026-12-07",
+      "evidence": "E43",
+      "status": "verified-file",
+      "note": "Exact row '359938,islam.museum' in the full list 648YX of 4,333,689 domains (line 359938).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
       "id": "umbrella-2026-11-30",
       "provider": "Cisco Umbrella",
       "metric": "rank",
@@ -534,6 +583,18 @@
       "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
     },
     {
+      "id": "umbrella-2026-12-07",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 737616,
+      "exact": true,
+      "observed": "2026-12-07",
+      "evidence": "E44",
+      "status": "verified-file",
+      "note": "Exact row '737616,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking); the CSV inside the published zip is timestamped 2026-12-07 01:11 UTC. Umbrella recalculates daily from DNS query volume and swings widely; this is a one-day move from 654757 on 2026-12-06.",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
       "id": "radar-top200k-2026-11-16_23",
       "provider": "Cloudflare Radar",
       "metric": "tier-inclusion",
@@ -599,6 +660,18 @@
       "url": "https://radar.cloudflare.com/domains/domain/islam.museum"
     },
     {
+      "id": "radar-2026-12-07",
+      "provider": "Cloudflare Radar",
+      "metric": "rank",
+      "value": null,
+      "exact": false,
+      "observed": "2026-12-07",
+      "evidence": "E45",
+      "status": "verified-repo-log",
+      "note": "No rank was retrievable on 2026-12-07: the Radar domain page showed no published rank and no ranking bucket for the domain, and the Radar ranking API requires an API token. The Top 100K tier reading of 2026-12-06 is not repeated for this date.",
+      "url": "https://radar.cloudflare.com/domains/domain/islam.museum"
+    },
+    {
       "id": "majestic-2026-12-04",
       "provider": "Majestic",
       "metric": "rank",
@@ -635,6 +708,18 @@
       "url": "https://downloads.majestic.com/majestic_million.csv"
     },
     {
+      "id": "majestic-2026-12-07",
+      "provider": "Majestic",
+      "metric": "rank",
+      "value": null,
+      "exact": false,
+      "observed": "2026-12-07",
+      "evidence": "E46",
+      "status": "verified-file",
+      "note": "islam.museum does not appear in the Majestic Million list (the full published file of 1,000,000 domains was checked, 2026-12-07). Majestic ranks by referring-subnet footprint rather than by visits.",
+      "url": "https://downloads.majestic.com/majestic_million.csv"
+    },
+    {
       "id": "similarweb-2026-12-04",
       "provider": "SimilarWeb",
       "metric": "rank",
@@ -668,6 +753,18 @@
       "evidence": "E41",
       "status": "verified-repo-log",
       "note": "SimilarWeb has a profile for the domain but shows no rank (its global, country and category ranks all read '-'; read 2026-12-06); the only figure it publishes is a panel estimate of 479 visits for October 2026.",
+      "url": "https://www.similarweb.com/website/islam.museum/"
+    },
+    {
+      "id": "similarweb-2026-12-07",
+      "provider": "SimilarWeb",
+      "metric": "rank",
+      "value": null,
+      "exact": false,
+      "observed": "2026-12-07",
+      "evidence": "E47",
+      "status": "verified-repo-log",
+      "note": "SimilarWeb has a profile for the domain but shows no rank (its global, country and category ranks all read '-'; read 2026-12-07); the only figure it publishes is a panel estimate of 479 visits for October 2026.",
       "url": "https://www.similarweb.com/website/islam.museum/"
     },
     {
@@ -760,6 +857,11 @@
           "date": "2026-12-06",
           "rank": 373777,
           "status": "verified-file"
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 359938,
+          "status": "verified-file"
         }
       ],
       "evidence": "E10",
@@ -768,176 +870,171 @@
     }
   ],
   "worldwide": {
-    "pageviews": 12680000,
-    "visits": 10510000,
-    "evidence": "E1",
+    "pageviews": 27620000,
+    "visits": 20090000,
+    "evidence": "E42",
     "caveat": "Edge-analytics metrics, not counts of individual human visitors; 'visits' is Cloudflare's metric, not a session or unique-person count."
   },
   "countries": [
     {
       "code": "US",
       "key": "us",
-      "pageviews": 7590000
+      "pageviews": 14920000
     },
     {
       "code": "SG",
       "key": "sg",
-      "pageviews": 1350000
-    },
-    {
-      "code": "BR",
-      "key": "br",
-      "pageviews": 566860
-    },
-    {
-      "code": "CA",
-      "key": "ca",
-      "pageviews": 303340
+      "pageviews": 3190000
     },
     {
       "code": "CN",
       "key": "cn",
-      "pageviews": 291820
+      "pageviews": 2910000
     },
     {
-      "code": "DE",
-      "key": "de",
-      "pageviews": 196230
-    },
-    {
-      "code": "AR",
-      "key": "ar",
-      "pageviews": 139010
-    },
-    {
-      "code": "FR",
-      "key": "fr",
-      "pageviews": 126430
-    },
-    {
-      "code": "FI",
-      "key": "fi",
-      "pageviews": 91200
+      "code": "BR",
+      "key": "br",
+      "pageviews": 998890
     },
     {
       "code": "BD",
       "key": "bd",
-      "pageviews": 89740
+      "pageviews": 305810
+    },
+    {
+      "code": "GB",
+      "key": "gb",
+      "pageviews": 304720
+    },
+    {
+      "code": "PK",
+      "key": "pk",
+      "pageviews": 232760
+    },
+    {
+      "code": "AR",
+      "key": "ar",
+      "pageviews": 227880
+    },
+    {
+      "code": "FR",
+      "key": "fr",
+      "pageviews": 220950
     }
   ],
   "ai_crawlers": {
-    "detected_requests": 7350000,
-    "ok_200": 6360000,
-    "referrals": 138000,
-    "perplexity_html_gb": 46.17,
-    "evidence": "E7",
-    "caveat": "Detected crawler requests, not unique documents, training runs or AI answers. Overlaps with country figures; never sum them.",
+    "detected_requests": 13000000,
+    "ok_200": 12110000,
+    "referrals": 159000,
+    "perplexity_html_gb": 77.41,
+    "evidence": "E42",
+    "caveat": "Cloudflare AI Crawl Control, last 30 days (2026-11-07 18:28 to 2026-12-07 18:28 EST), read from the dashboard on 2026-12-07; values are the dashboard's rounded display values. Detected crawler requests, not unique documents, training runs or AI answers. Overlaps with country figures; never sum them. The OpenAI operator aggregates OAI-SearchBot and GPTBot only; ChatGPT-User's 36,850 user-driven fetches are reported by the dashboard separately and are not folded into it. The Anthropic figure is ClaudeBot; Claude-User (320 requests) and Claude-SearchBot (10) are negligible and not broken out. Crawlers the dashboard lists that have no operator row here: Epoch AI (Epochal-Search) 649,000 requests, PetalBot 31,290, Baidu 27,880.",
     "operators": [
       {
         "key": "perplexity",
         "name": "Perplexity",
-        "requests": 1810000,
-        "referrals": 40
+        "requests": 2410000,
+        "referrals": 120
       },
       {
         "key": "openai",
         "name": "OpenAI",
-        "requests": 1600000,
-        "referrals": 70
+        "requests": 2690000,
+        "referrals": 1050
       },
       {
         "key": "anthropic",
         "name": "Anthropic",
-        "requests": 1240000,
-        "referrals": 0
+        "requests": 1530000,
+        "referrals": 10
       },
       {
         "key": "apple",
         "name": "Apple",
-        "requests": 855000,
+        "requests": 1100000,
         "referrals": 0
       },
       {
         "key": "amazon",
         "name": "Amazon",
-        "requests": 660170,
+        "requests": 836140,
         "referrals": 0
       },
       {
         "key": "meta",
         "name": "Meta",
-        "requests": 304780,
-        "referrals": 19850
+        "requests": 485170,
+        "referrals": 32500
       },
       {
         "key": "google",
         "name": "Google",
-        "requests": 222580,
-        "referrals": 117450
+        "requests": 436650,
+        "referrals": 118870
       },
       {
         "key": "microsoft",
         "name": "Microsoft",
-        "requests": 198100,
-        "referrals": 500
+        "requests": 1590000,
+        "referrals": 4880
       },
       {
         "key": "ia",
         "name": "Internet Archive",
-        "requests": 188560,
+        "requests": 228790,
         "referrals": 0
       },
       {
         "key": "bytedance",
         "name": "ByteDance",
-        "requests": 54970,
-        "referrals": 10
+        "requests": 63230,
+        "referrals": 0
       }
     ]
   },
   "referrers": {
-    "evidence": "E8",
-    "total": 138220,
-    "caveat": "Exact-referrer CSV, 31 daily rows. Includes ordinary search and social referrers, not only AI answers; referrals are link-follows, not necessarily unique humans.",
+    "evidence": "E42",
+    "total": 159000,
+    "caveat": "Cloudflare AI Crawl Control 'AI Referral Traffic Sources', last 30 days to 2026-12-07, grouped as the dashboard groups them. Includes ordinary search and social referrers, not only AI answers; referrals are link-follows, not necessarily unique humans.",
     "groups": [
       {
         "key": "google",
         "name": "Google",
-        "count": 117450
+        "count": 118870
       },
       {
         "key": "meta",
         "name": "Meta (Facebook, Instagram)",
-        "count": 19850
+        "count": 32500
       },
       {
         "key": "microsoft",
         "name": "Microsoft (Bing, MSN)",
-        "count": 500
+        "count": 4880
       },
       {
         "key": "baidu",
         "name": "Baidu",
-        "count": 220
-      },
-      {
-        "key": "ddg",
-        "name": "DuckDuckGo",
-        "count": 80
+        "count": 1320
       },
       {
         "key": "openai",
         "name": "OpenAI (ChatGPT, ads)",
-        "count": 70
+        "count": 1050
+      },
+      {
+        "key": "ddg",
+        "name": "DuckDuckGo",
+        "count": 370
       },
       {
         "key": "perplexity",
         "name": "Perplexity",
-        "count": 40
+        "count": 120
       },
       {
-        "key": "tiktok",
-        "name": "TikTok",
+        "key": "anthropic",
+        "name": "Anthropic (Claude)",
         "count": 10
       }
     ]
