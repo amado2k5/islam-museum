@@ -22,8 +22,8 @@ themes: [architecture]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
 relations:
-- { type: located_in, target: place/istanbul }
-sources: [source/goodwin-ottoman-architecture-1971]
+- { type: located_in, target: place/istanbul, sources: [source/archnet-eski-imaret-mosque] }
+sources: [source/goodwin-ottoman-architecture-1971, source/archnet-eski-imaret-mosque]
 external_ids:
   wikidata: Q2410449
 provenance:
