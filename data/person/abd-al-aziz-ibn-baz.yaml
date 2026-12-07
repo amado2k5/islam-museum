@@ -46,6 +46,28 @@ died:
   note: "Day from the TDV İslâm Ansiklopedisi article 'ABDÜLAZÎZ b. BÂZ' by Ertuğrul Boynukalın (https://islamansiklopedisi.org.tr/abdulaziz-b-baz, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
   sources: [source/tdv-abdulaziz-b-baz, source/wikipedia-abd-al-aziz-ibn-baz, source/mawsuat-a3lam-ulama-adaba]
 relations:
+  - { type: authored, target: work/fatwa-binbaz-words-after-rising-from-ruku, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-women-praying-over-the-dead, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-wife-intervening-when-the-husband-disciplines-the-children, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-treated-impure-water, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-students-standing-when-the-teacher-enters, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-saying-you-helped-me-after-god, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-repeating-the-funeral-prayer, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-recycled-sewage-water, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-person-in-retreat-visiting-the-sick-and-attending-funerals, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-opening-supplication-in-the-funeral-prayer, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-mourning-elderly-widow-and-jewellery, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-marrying-a-wifes-maternal-cousin, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-joining-the-imam-in-the-last-unit-of-maghrib, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-is-semen-pure-or-impure, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-how-a-lawful-marriage-is-contracted, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-gifting-quran-reward-to-the-dead, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-funeral-of-one-who-took-his-own-life, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-donating-to-non-muslim-children-in-need, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-burying-the-dead-in-a-coffin, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-bathing-in-standing-ponds, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-asking-god-by-the-blessing-of-a-person, sources: [source/binbaz] }
+  - { type: authored, target: work/fatwa-binbaz-acting-on-weak-hadith, sources: [source/binbaz] }
   - { type: born_in, target: place/riyadh, sources: [source/tdv-abdulaziz-b-baz] }
   - { type: lived_in, target: place/riyadh, confidence: low, note: "Associated with Riyadh per the earlier record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
 faith:

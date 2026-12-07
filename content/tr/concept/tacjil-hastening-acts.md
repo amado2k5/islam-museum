@@ -2,8 +2,8 @@
 id: concept/tacjil-hastening-acts
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tacjil-hastening-acts.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tacjil-hastening-acts.md}
 ---
 ## Özet
 Bir eylemin hızlandırılması, belirlenen zamanından önce veya belirlenen zamanın başında yapılır; bu bazı yerlerde izin verilirken, bazılarında izin verilmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5385}
@@ -12,7 +12,7 @@ Bir eylemin hızlandırılması, belirlenen zamanından önce veya belirlenen za
 İlerletilmesi gereken konuda ilerlemenin hızı takdire şayandır ve ilerletilmemesi gerekenlerde acele etmek suçlanmalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5385}
 
 ## Proje Hızlandırma Türleri
-Günahtan hemen sonra tövbe etmeyi hızlandırmak oybirliğiyle zorunludur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5386} Ölenin ölümü kesinse hazırlanmak için acele etmek ve ani ya da boğularak ölenleri geciktirmek önerilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5386} Borçların ödenmesini hızlandırmak vaatinde zorunludur ve zenginleri geciktirmek adaletsizdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5386} İşçi terledikten önce ücretini acele etmek, yani iş tamamlandıktan sonra acele etmek. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5387} Bazı âlimler, "Üç kez erteleme" hadisine dayanarak, bakire olgunluğa ulaşır ve yeterli bulunursa evliliğini hızlandırmayı önermiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5387}
+Tövbeyi hızlandırmak, günah işinin hemen ardından konsensüsle yapılan bir görevdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5386} Bir delege, ölen kişinin ölümünden emin ise hazırlıklarını hızlandırmalı ve ani ya da boğularak ölenleri geciktirmelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5386} Borcun ödenmesi gerektiğinde aceleyle ödemek zorunludur ve zenginleri geciktirmek haksızdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5386} İşçiye maaşını hızlıca ödemek, ter kurumadan önce, yani iş bittikten sonra inisiyatif anlamına gelir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5387} Bazı âlimler, "Üç kez geciktirilmesin" hadisine dayanarak, bakire olgunluğa ulaşırsa evliliğin ve uygun bir kadının evlenmesini hızlandırmayı önermiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5387}
 Hadislere göre, orucun açılmasını hızlandırmak yaygın bir uygulamadır: "İnsanlar orucu hızlandırdıkları sürece her zaman iyi olur," ve bu ancak gün batımında gerçekleşir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5387} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5388}
 
 ## Mona'dan gelen kişiyi çabuk et
@@ -27,3 +27,6 @@ Gerçek ortaya çıkmadan yargılamak uygun değildir; Ebu Musa el-Eş'ari'nin d
 
 ## Yönlendirme
 Sonra 'çokluk' girişi başlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5393}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu girişi "Aciliyet" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İbadet Fıkıhı, sonra Oruç, ardından Oruç Sünnetleri" olarak sınıflandırır. Başlığı İngilizceye "Hastening/Rushing", Urduca'ya "Jeddi Karna" ve Endonezce'ye "Penyegeraan" olarak çevrilmiştir. {cite:terminologyenc 6483}

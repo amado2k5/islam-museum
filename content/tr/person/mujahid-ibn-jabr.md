@@ -2,8 +2,8 @@
 id: person/mujahid-ibn-jabr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/mujahid-ibn-jabr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/mujahid-ibn-jabr.md}
 ---
 ## Özet
 Qays ibn Sa'ib al-Makhzumi'nin özgür kaderi Mücahid bin Cebr, Abu al-Hajcaj olarak bilinir. Al-Mas'udi, 103 Hicri yılında seksen dört yaşında öldüğünü belirtir. {cite:muruj-al-dhahab p. 191}
@@ -19,3 +19,6 @@ Ahmed Khaled Babiker, Fouad Sezgin'in ardından şöyle diyor: [[person/al-tabar
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, onun Qays ibn al-Sa'ib al-Makhzumi'nin özgür kasabası Ebu al-Hajcaj olduğu, bir Tabii, bir imam ve baş şifürler ve tefsirciler olduğu belirtilir. 21 Hicri yılında Ömer halifeliği sırasında doğdu. İbn Abbas'tan ve ondan daha fazlasını rivayet etti, ondan Kur'an, tefsir ve fıkhı öğrendi. Ebu Hureyre, Aişe ve diğerlerinden rivayet etti. 104 Hicri yılında secde ederken Mekke'de öldü {cite:islamenc 108/10242}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Mücahit ibn Cebr" başlığı altında listeler ve "Önemli Kişiler" olarak sınıflandırır. Başlığı İngilizceye "Mujāhid ibn Jabr", Urduca'ya ise "Mujahid ibn Jabr" olarak çevrilmiştir. {cite:terminologyenc 40912}

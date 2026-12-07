@@ -2,8 +2,8 @@
 id: concept/asma-al-azim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-azim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-azim.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dok
 Kart, "El-Azim" adını mükemmellik, şan, gurur ve büyüklük özelliklerini taşıyan kişi olarak tanımlar. O, kalpler tarafından sevilir ve ruhlar tarafından saygı görür. El-Hattabi, İbn Teymiyye, İbn el-Kayyim ve Sa'di'den alıntılar yapar ve Yüce Allah'ın yerleşik isimlerinden biri olduğunu söyler, oysa Güzel İsimler hakkında yazanların çoğu onu anmıştır {cite:islamenc 104/1569}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-255|2:255]]، [[passage/quran-56-96|56:96]] {cite:islamenc 104/1569}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Azim" başlığı altında listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "Al-'Azhīm (Muhteşem)", Urduca'ya "Büyük", Türkçeye "El-Azîm" ve Endonezce'ye "Al-'Aẓīm (Mahaagung)" olarak çevrilmiştir. {cite:terminologyenc 176637}

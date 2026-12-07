@@ -2,8 +2,8 @@
 id: concept/lian-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/lian-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/lian-fiqh.md}
 ---
 ## Özet
 Dilde 'laan', 'la'an' kelimesinin fiil isimidir ve 'la'an' kelimesinden gelir ve iyilikten uzaklaşma anlamına gelir. Sürgün ve reddetmenin Tanrı'dan olduğu, yaratılışlarda ise lanetin 'la'an' olduğu söylenir; Hanafiler ve Hanbaliler arasında, eşler arasında tanıklıklar yeminlerle doğrulanır, kocadan lanet ve karıdan öfke eşliğinde yapılır. Malikiler arasında koca, karısının zina ettiğine yemin eder veya onun dört hamileliğini reddeder ve inkârını reddetmeye yemin eder. Şafiiler arasında ise tanınmış özel kelimeler vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13617}. Küfür, kocanın karısını karısını karalamasının cezasını kaçırmak veya çocuğu ondan mahrum bırakmak için gerekli bir bahanedir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13618}.
@@ -37,3 +37,6 @@ Lanetin (Li'an) şiddetini Şafii ve Hanbali mezheblerine göre Sünnet, Malikil
 
 ## Daha ayrıntılı
 Ayetin (En-Nur 6–9, El-Buhari 5309'da detaylandırılmıştır) kurduğu yöntem: Karısını delil olmadan atan kişinin Allah adına dört yemin ettiği doğrudur; beşincisi, yalan söylüyorsa Allah'ın lanetinin üzerine geldiğidir; cezanın yalan söylediğine dair dört tanıklıkla önlenmesi; ve beşincisi, doğru sözde Allah'ın gazabının onun üzerinde olmasıdır. Sonra hakim onları kalıcı bir ayrılıkla ayırır—bir daha asla geri dönmez—ve çocuğun soyunu sadece anneye bağlar, ikisi için de hadd cezası yoktur. Öte yandan, boşanmış bir kadınla kesin bir şekilde evlenerek onun ilk kocası için yasal olması Sünnet tarafından açıkça kınanır: Malikiler ve Hanbaliler sözleşmeyi iptal eder; Hanefiler ve Şafiiler sözleşmeyi resmi olarak onaylar, ancak iptal etmezler.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Laan" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Aile Hukuku, sonra Laan" olarak sınıflandırır. Başlığı İngilizceye "Mahkûm Yemini", Urduca'ya "Laan", Fransızcaya "La malédiction", İspanyolcaya "Al-li'an [maldecir, imprecar, condenar]" ve Endonezce'ye "Lian" olarak çevrilmiştir. {cite:terminologyenc 7168}

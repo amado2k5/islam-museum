@@ -2,8 +2,8 @@
 id: concept/zuhd
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zuhd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/zuhd.md}
 ---
 ## Özet
 Bir şeydeki münzeviyet, bağımsızlığı ve yüksek hırsı nedeniyle ondan uzaklaşmanın dilidir. İbn Receb bunu hadisin açıklamasında sunar: "Bu dünyada münzevi ol, Allah seni sever." {cite:ibn-rajab-jami-ulum-hikam p.643-655}
@@ -99,3 +99,6 @@ Oxford İslam Sözlüğü'ndeki "asketizm" maddesi bu kelimeyi münzeviyetle tan
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, bu dünyada asketizmi ahirette bir kişiye fayda sağlamayacak her şeyden uzaklaşmak olarak tanımlar ve ona umudunu kaybettiren şeylerden birinin, hizmetçinin bu dünyadan yakında ayrılacağına ve Tanrı'nın hesap vermeye geleceğine kesin olması olduğunu hatırlatır. {cite:islamenc 114/22422}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Asceticism" başlığı altında listeler ve "Erdemler ve Davranışlar, sonra Yumuşama ve Vaazlar, sonra Kalbin İşleri" olarak sınıflandırır. Başlığı İngilizceye "Asceticism", Urduca'ya "Zuhud" ve Endonezce'ye "Zuhud" olarak çevrilmiştir. {cite:terminologyenc 31641}

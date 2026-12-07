@@ -2,8 +2,8 @@
 id: concept/awqat-al-salat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/awqat-al-salat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/awqat-al-salat.md}
 ---
 ## Tanım
 Zaman, belirli bir konu için sabit bir süredir. Dua zamanları, yasa koyucu tarafından bu duaların bir icra olarak yapılması için belirlenen zamanlardır; bu zaman onların zorunluluğunun sebebidir; zaman başlamadan önce geçerli değildir ve zaman bittikten sonra tamamlanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3666}
@@ -37,3 +37,6 @@ Hanafiler kutup bölgelerindeki sakinler konusunda farklılık gösterir; bazıl
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, vakit girmenin namaz için bir şart olduğu ve yazılı namazların sınırlı zamanlarda, gün doğumundan gün doğumuna kadar Fefr ile başlayıp zorunlu olduğu belirtilir. Orijinal kuralın her zaman namaz kılmak mümkün olduğu, ancak İslam hukukunun Fajr namazından sonra güneş mızrak yüksekliğine ulaşana kadar ve güneş gökyüzünün ortasında doğduğu zamanlarda namazın (ki bu en kısa yasak süresi) olan gün batımına kadar olan zaman olduğunu belirtir; bu süre en uzun olan gün batımına kadardır. {cite:islamenc 114/20774} {cite:islamenc 114/20782}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Namaz Zamanları" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İbadet Fıkıhi, ardından Dua, ardından Azan ve İkame" olarak sınıflandırır. Başlığı İngilizceye "Namaz zamanları", Urduca'ya "Namaz zamanları", Fransızcaya "Les horaires / temps de prière (Awqât As-Salât)", Türkçeye "Namaz Vakitleri" ve Endonezce'ye "Waktu-waktu Salat" olarak çevrilmiştir. {cite:terminologyenc 3618}

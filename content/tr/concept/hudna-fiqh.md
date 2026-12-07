@@ -2,8 +2,8 @@
 id: concept/hudna-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/hudna-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/hudna-fiqh.md}
 ---
 ## Özet
 Ateşkes, İmam veya yardımcısı tarafından Müslümanlar için faydalı olduğunu düşünürse uygulanacak bir savaş ağalarıyla savaşmayı bırakma sözleşmesidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16460} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16461}
@@ -27,3 +27,6 @@ Sözleşme imzalandıktan sonra, müteahhitlere kendileri, mülkleri ve çocukla
 ## Ateşkes ihlali
 Bir ateşkes, dışarıdan kaçınmak, içten ihanet, nezaketten kaçınmak ve çoğunluğa göre Allah'a, Kur'an'a veya Peygamber'e hakaret etmekle geçersiz sayılır. Hanafiler, küfür açıkça iptal edilmedikçe geçersiz saymazlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16480} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16481} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16482} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16483}
 Eğer antlaşma bozulursa, barış yapıcıya güvenli yeri bildirilmelidir; bazıları bozarsa, bazıları çiğnerse ve bazıları bozarsa, sadece ihlal edenler antlaşmayı bozar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16483} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16484}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ateşkes" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İbadet Fıkıhı, sonra Cihad, ardından Hükümler ve Cihad Meseleleri" olarak sınıflandırır. Başlığı İngilizceye "Ateşkes/Ateşkes", Urduca'ya "Ateşkes", Fransızcaya "La trêve", İspanyolcaya "Tregua" ve Endonezce'ye "Gencatan senjata" olarak çevrilmiştir. {cite:terminologyenc 64783}

@@ -2,8 +2,8 @@
 id: concept/imama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/imama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/imama.md}
 ---
 ## Özet
 İslami Ansiklopedi'de İmamatlık, Peygamber'in ölümünden sonra Müslüman cemaatinin en yüksek liderliği anlamına gelir. Burada kullanılan makale, teolojik ve fıkıh teorisini ele alır ve okuyucuyu kurumun tarihi için Halifelik hakkındaki maddeye yönlendirir. Ehl-sünnet, mütaziller, zeydiler, on ikinci İmam imamiyye, İsmaililer ve Haricilerin görüşlerini yan yana koyar. {cite:encyclopaedia-of-islam-2 vol. 3 p. 1196}
@@ -73,3 +73,6 @@ Sünni alimlerin görüşleri farklılık gösterir. Bazıları, 1922'de Türkiy
 
 ## Akademik Görüş
 Ahmed Amin, İmamı İmamiyiye'nin mezhebinin rengi olarak tanımlar. {cite:duha-islam p.850}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "İmalık" başlığı altında listeler ve "Da'wah ve Hisbah, sonra Şeriat Siyaseti, ardından Büyük İmamat için İmam Seçme Yöntemleri" olarak sınıflandırır. Başlığı İngilizceye "Imamet/Liderlik", Urduca'ya "Leadership and Governance" ve Endonezce'ye "Kepemimpinan" olarak çevrilmiştir. {cite:terminologyenc 43624}

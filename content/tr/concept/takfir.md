@@ -2,8 +2,8 @@
 id: concept/takfir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/takfir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/takfir.md}
 ---
 
 ## Özet
@@ -28,3 +28,6 @@ Metinlerde en ciddi tartışma yaşandı: bir misafir, yaklaşık yüz ayetin di
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, tekfir davalarının herkesin müdahale edemeyeceği önemli konular olduğunu, çünkü meşru bir yasal çerçeve olmadan kararların aceleye getirilmesinin veya karıştırılmasının büyük kötülük ve isyana yol açtığını belirtiyor. {cite:islamenc 114/22503}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Tekfir" başlığı altında listeler ve "İnanç, sonra İsimler ve Hükümler, ardından İslam'ın Geçersizleştiricileri" olarak sınıflandırır. Başlığı İngilizceye "Birini inanmaz olarak ilan etmek", Urduca'ya "Tekfir", Fransızcaya "Anathème (Tekfîr)", İspanyolcaya "Acusar de apostasía", Türkçeye "Tekfîr Etmek" ve Endonezce'ye "Pengafiran" olarak çevrilmiştir. {cite:terminologyenc 5897}

@@ -2,12 +2,15 @@
 id: place/al-hada-mecca
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/al-hada-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-hada-mecca.md}
 ---
 
 ## Özet
-Kartta Al-Had’ah’ın Usfan ve Mekke arasında bir yer olduğu belirtiliyor {cite:islamenc 103/5351}.
+Sakin Kartı, Asfan ile Mekke arasında bir konum olarak tanımlanır. {cite:islamenc 103/5351}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, Al-Hadah'ın Asfan ile Mekke arasında bir yer olduğu belirtiliyor ve Al-Rajee birliğinin komutanı Asim bin Sabit'in öldürülmesinin ve Al-Rajee Muharebesi'nin orada gerçekleştiği, ayrıca Mekke ile Taif arasında Al-Hadah adında bir yerin de bulunduğu ve bu yerin Al-Jumum Valiliği'nin kuzeyinde yer aldığı ifade ediliyor {cite:islamenc 103/5351}.
+Al-Hadda kartı, Al-Hadda'yı Asfan ile Mekke arasında bir yer olarak tanımlar; Al-Rajee seferinin komutanı Asim bin Thabit'in öldürülmesi ve Al-Rajee Muharebesi'nin orada gerçekleştiğini belirtir. İsim ayrıca Mekke ile Taif arasında Al-Hadda adlı bir yere de atıfta bulunur ve bu yerin Al-Jumum Valiliği'nin kuzeyinde yer aldığını belirtir. {cite:islamenc 103/5351}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Hada'ah" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Al-Hada'ah" olarak çevrilmiştir. {cite:terminologyenc 75941}

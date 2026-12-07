@@ -2,8 +2,8 @@
 id: concept/wearing-a-ring
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/wearing-a-ring.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/wearing-a-ring.md}
 ---
 ## Özet
 Yüzük takmak, parmakta yüzük takmaktır. Hukukçular, yüzüğün içeriği, konumu, ağırlığı, numarası, gravürü ve lobu açısından kararını incelerler. Altın yüzük takmak kadınlar için izinli, erkekler için yasaktır; gümüş yüzükler ise ayrıntılı düşünce okullarına göre kadınlar ve erkekler için izinlidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4794} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4795}
@@ -40,3 +40,6 @@ Hukukçular, 'Takhim' ile benzer terimler arasında ayrım yaparlar: 'Tanzib' (s
 ## Zekat ve Defin
 - **Zekat**: Ezher ve Hanbali mezhebilerine göre Maliki ve Şafi'ler, kadınlar için altın veya gümüş yüzükler dahil olmak üzere müciz, erkekler için ise izin verilen gümüş yüzükler için zekat ödemezler, çünkü bunlar izin verilen amaçlarla kullanılır. Şafiilere göre en belirginlerin tam tersi olan Hanefiler, gümüş yüzükte bir erkek için nisab zorunluluğu koşuluyla zekatı zorunlu kılar; çünkü gümüş bir fiyat olarak yaratılmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4803}
 - **Defin**: Defin öncesinde, ölen kişinin üzerindeki süs eşyası, örneğin bir yüzük, çıkarılmalıdır, çünkü onunla birlikte gömmek para israfıdır. Bir şehit, defin sırasında alışık olmadığı silahlardan, derisinden ve alışık olmadığı her şeyden arındırılır; yüzük bunun için daha uygundur. Hukukçular bunu Uhud'un öldürülmesiyle ilgili bir hadise dayandırır ve El-Şevkani, bu hadisin aktarım zincirinde bir madde olduğunu belirtir, bu nedenle hadis bu şartla belirtilir. Malikiler, şehidin küçük loblu bir yüzükle gömülmesini önerir, bu yüzden boncuk değerli değilse yüzük çıkarılmamalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4803}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilen İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde 'Mühür' olarak listelenir ve 'Diğer' olarak sınıflandırılır. Başlığı İngilizceye 'Yüzük Takmak', Urduca'ya 'Yüzük Taktık', Fransızca'ya 'Port d'un anneau', İspanyolcaya 'Colocar anillos' ve Endonezce'ye 'Mengenakan Cincin' olarak çevrilmiştir. {cite:terminologyenc 233}

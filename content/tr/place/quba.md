@@ -2,8 +2,8 @@
 id: place/quba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/quba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/quba.md}
 ---
 
 ## Özet
@@ -25,3 +25,6 @@ Quba, şehrin güney ucunda bir köydür; Peygamber, hicretten sonra, 1 Hicri y�
 
 ## Öğrenenler İçin
 Kuba, şehrin güney ucunda bir köydür; Peygamber, 1 Hicri yılının 8 Rabi'al-Awwal Pazartesi günü Hicre'den geldiğinde, yani 23 Eylül 622'ye karşılık gelir. Peygamber, İbn İshaq'ın rivayetine göre Kuba'da dört gün kaldı — ve Buhari'de yirmi dört gece, birkaç onda bir, on dört gece — sonra Cuma günü Medine'ye gitti. Orada Kube Camii'ni kurdu ve orada namaz kıldı; bu, peygamberlikten sonra takvaya dayalı kurulan ilk camıydı. Peygamber, en güvenilir olan Kultum ibn al-Huddam'ın yanında kaldı ve söylendiğine göre Sa'd bin Khaythamah.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Quba' olarak listeler ve 'Yerler' olarak sınıflandırır. Başlığı İngilizceye 'Qubā', Urduca'ya 'Quba', Fransızca'ya 'Quba (Qubâ') ve Türkçe'ye 'Kubâ' olarak çevrilmiştir. {cite:terminologyenc 75877}

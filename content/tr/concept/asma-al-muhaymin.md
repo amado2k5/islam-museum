@@ -2,18 +2,21 @@
 id: concept/asma-al-muhaymin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-muhaymin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-muhaymin.md}
 ---
 
 ## Özet
-المحيمين: المراقب الذي يشهد خلقه ويحرس أفعالهم. هو الاسم السابع في قائمة أجمل أسماء الله، كما ورد في حديث أبو حريرة في الترمذي {cite:jami-al-tirmidhi}; يكرس ابن قيم الجوزية فصلا لشرح هذه الأسماء في جلال الأفهام {cite:jala-afham-ibn-qayyim}.
+El-Muhaymin: O'nun yaratılışına tanık olan ve onların eylemlerini koruyan gözlemcidir. Ebu Harira'nın Tirmidi'deki hadislerinde bahsedildiği gibi, Allah'ın en güzel isimleri listesinde yedinci isimdir {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, Celal-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-يظهر هذا الاسم في أبيات، بما في ذلك: [[passage/quran-59-23|59:23]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-59-23|59:23]].
 
 ## Yıllık
-وروا في حديث أبي حريرة: "الله له تسعة وتسعون اسما، مئة ما عدا واحد؛ ومن يذكرها يدخل الجنة." {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.
 
 ## İslami İçerik Ansiklopedisi'nde
-تعرّف البطاقة اسم «المهيمن» بأنه القائم على الخلق الحاكم عليهم المتصرف فيهم، الذي أحاط بكل شيء علمًا، وتنقل في معناه أقوالًا عن الخطابي، البغوي، ابن تيمية والسعدي، وتقول إنه من الأسماء الثابتة لله تعالى وإن أغلب من كتبوا في الأسماء الحسنى ذكروه {cite:islamenc 104/1574}.
+Kart, "Al-Muhaymin" adını yaratılışı yöneten, onları yöneten ve her şeyi bilgiyle kapsayan kişi olarak tanımlar. Kartta, El-Bağavi, İbn Teymiyye ve El-Seydi'den bu isimleri aktarır; Tanrı'nın Yüce İsimleri arasında yer aldığı belirtilir, ancak güzel isimler hakkında yazanların çoğu onu anmıştır {cite:islamenc 104/1574}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Muhaymin" başlığı altında listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "Al-Muhaymin (Her Şeyi Kontrol Eden)", Urduca'ya "Neghban", Türkçeye "El-Muheymin" ve Endonezce'ye "Al-Muhaimin (Maha Memelihara)" olarak çevrilmiştir. {cite:terminologyenc 176581}

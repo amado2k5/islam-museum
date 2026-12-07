@@ -2,8 +2,8 @@
 id: concept/tarmim-repair
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tarmim-repair.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tarmim-repair.md}
 ---
 ## Özet
 Restorasyon onarım demektir ve vakıf, kira ve ipotek olarak görünür. Böylece, vaqf Hanefi, Maliki ve Şafii'ye göre gelirinden geri kazanılır; kira Hanefi, Şafiî ve Hanelilere göre kiralayanın üzerindedir; ipotek ise ipotek veren tarafından geçimidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4998} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5001}
@@ -26,3 +26,6 @@ Bir kişi iki kişinin ortak evini kiralarsa ve biri evlenme izni isterse ama di
 ## İpotek restorasyonu
 Rehin ve faydanın kalması için gereken her şey ipotek sahibine aittir, çünkü rehin onun elinde kalır. Ve onu koruması gereken her şey ipotek sahibinin üzerindedir. Haneliler, Ebu Hureyre'nin hadislerini delil olarak göstermiştir: Rehin sahibi tarafından kapatılmaz; koyunları vardır ve ona borçludur. Şafiiler, Dhuhr'un hadislerine dayanarak, ipotek edilirse masraflarına konulduğunu söyler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5002}
 Rehin veren reddederse, hükümdar onu zorlar; eğer reddetmezse, hükümdar parasından alır veya gerektiğinde ipoteği satar. İpotek sahibi izinsiz harcama yapar ve izin isteyebilirse, bağışçı sayılır; izin alamazsa ve geri ödeme niyetiyle harcıyorsa, parayı geri verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5002}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Restorasyon" başlığı altında listelenmiş ve "Diğer" altında sınıflandırılmıştır. Başlığı İngilizceye "Restoration", Urduca'ya ise "Restoration, Islah Karna, Remur Karna, Bagaad Dur Karna" olarak çevrilmiştir. Fransızca'da "Rénovation", İspanyolca'da "Restaurar" ve Endonezce'de "Renovasi" olarak çevrilir. {cite:terminologyenc 3640}

@@ -2,21 +2,27 @@
 id: building/shaykhu-complex-cairo
 lang: tr
 source_lang: ar
-translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
-status: { review: draft }
-provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/shaykhu-complex-cairo.md'}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/building/shaykhu-complex-cairo.md}
 ---
 
-## Özet
-[[place/cairo|Kahire]]'deki Şeyhu Kompleksi — cami ve hankah birlikte — erken Memlük mimarisinin büyük eserlerinden biridir; Sultan Hasan döneminde önde gelen bir emir için 1349'da ⁦(750 H.)⁩ inşa edildi ve hypostyle ile haç planı özelliklerini birleştirir {cite:archnet site 1508} {cite:wikidata Q12780117}.
+## Sonuç
+Kahire'deki Prens Şeyho Kompleksi, çift Memlük anıtıdır: 1349 yılında inşa edilmiş bir cami ve altı yıl sonra inşa edilmiş bir hanka. İki bina Saliba Caddesi'nin karşısında birbirine bakmaktadır {cite:archnet site/1508}. Caminin girişine tarihlenen yazıt, caminin 750 Hicri Ramazan ayında tamamlandığını gösterir {cite:tei-epigraphie 1518}.
 
-## Plan ve mimari
-Kahire'de Şeriatu's-Salibe'de yükselen kompleksin dikdörtgen avlusu, kıble tarafında kemerli bir ibadet salonuna açılır; avlunun karşısında ise kemerli başka bir salon yer alır. Her iki yan taraf, tek bir sütunla desteklenen çift kemerli bir açıklık içeren bir niş taşır {cite:archnet site 1508} {cite:wikidata Q12780117}. Minare giriş revakının üzerinde yükselir ve kare tabandan sekizgen gövdeye geçişte prizmatik üçgenler kullanır {cite:archnet site 1508}. Archnet, sit alanını Memlük tarzı ⁦(1250-1517)⁩ kapsamında 1349 tarihli ⁦(750 H.)⁩ bir olayla tarihlendirir {cite:archnet site 1508}.
+## Konum ve kentsel peyzaj
+Cami ve hanka, Kahire'de Saliba Caddesi'nin iki yanında yer alır ve cepheleri, kapıları ve minareleri, içerideki farklı işlevlere rağmen benzerdir {cite:archnet site/2210}. Minareler ve karşıt iki kapı, aralarındaki sokak bölümünü büyük bir kapıya benzetiyor; böylece Saliba Caddesi'nin kesişim sahnesindeki kısmı Şeyho kompleksinin görsel bir parçası haline geliyor {cite:archnet site/2210}.
 
-## Tamamlama yazıtı
-Giriş kapısındaki Memlük nesih yazıtı, «o caminin tamamlanması»nın yedi yüz elli yılın Ramazan ayında gerçekleştiğini kaydeder — yani caminin Ramazan 750 ⁦(1349)⁩ yılında tamamlandığını belirtir {cite:tei-epigraphie 1518}. Wikidata, kompleksin Memlük mimarisinde hem cami hem de hankah ⁦(eğitim kurumu)⁩ olduğunu, hamisini Şeyhu'nun üstlendiğini ve Eski İslam Şehri sınırları içinde yer alarak UNESCO mirası listesine girdiğini doğrular {cite:wikidata Q12780117}.
+## Cami
+Prens Şeyh Al-Omari Camii, 1349 yılında Sultan Hassan döneminde büyük bir prens için inşa edilmiştir; planın özelliklerini çok sayıda sütun ve haç planıyla birleştirmiştir. {cite:archnet site/1508}. Dikdörtgen avlunun kıble tarafında kemerli bir namaz salonu bulunur; karşısında avlunun karşısında ise kemerli başka bir salon bulunur. Diğer iki tarafta ise avluya açılan iki boşluk vardır ve çift kemerli bir kemer, tek bir sütunla desteklenir {cite:archnet site/1508}.
 
-## Araştırmacılar İçin Notlar
-- İncelenen kaynaklar: Archnet kaydı 1508; TEI fişi 1518 ⁦(kompleks kapısı yazıtı)⁩; Wikidata öğesi Q12780117.
-- Kayıt ayrıca Hasan İbrahim Hasan'ın «Târîhü'l-İslâm»ını kaynak gösterir; dört OCR cildinde Emîr Şeyhu hakkında bir madde bulunamadığından ondan olgu alınmamıştır.
-- Yazıt metinleri, TEI fişinde basıldığı gibi aktarılmıştır.
+Minare, giriş antresinin üzerinde yükselir ve kare tabandan sekizgen sapa doğru prizmatik üçgenler kullanarak ilerler {cite:archnet site/1508}.
+
+## Khanqah
+Prens Sheikho tarafından 1355 yılında, yani 755–756 Hicri yıllarında inşa edilmiştir ve olağan okul planını takip etmemiştir {cite:archnet site/2210}. Avlunun kıble tarafında birçok sütunlu bir namaz salonu bulunurken, diğer üç tarafında Sufiler için çok katlı konut birimleri bulunmaktadır {cite:archnet site/2210}.
+
+## Düzensiz saha çözümü
+Arshant, Khanqah düzenini iki sistemin buluşması olarak açıklar: alan sınırları ve sokak ağı tarafından dayatılan düzensiz bir sistem ve net bir mekânsal dizili olan disiplinli geometrik sistem {cite:archnet site/2210}. Caddeye bakan avlu ile sokak cephesi arasındaki sapma belirgindir ve mimar, her iki yönü birlikte takip eden trapezoidal bir iwan ile işleyerek sitenin ağı ile iç hanka sistemi arasındaki ilişkiyi onarmıştır {cite:archnet site/2210}.
+
+## Kapıda yazan tarih
+Caminin girişindeki Naskh Memlük yazıtı, tamamlanma tarihine dair bu sayfadaki en doğru kanıttır; 750 Hicri yılında, yani 1349 yılında Ramazan ayını belirtir {cite:tei-epigraphie 1518}. Böylece sayfa, yapıyı giriş taşının kendisinin söylediklerine göre okuyor ve ardından Arshanth'ın karşı hankahla ilişkisini anlattığı ile ilişkilendiriyor {cite:tei-epigraphie 1518}.

@@ -2,8 +2,8 @@
 id: person/abu-al-atahiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-al-atahiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/abu-al-atahiyya.md}
 ---
 ## Özet
 Ebu el-Atahiyah, traktör satıcısı ve şair olan İsmail ibn al-Qasim'dir. El-Mes'udi, onun en kolay konuşulan ve kelimelerin ölçüsünde en yetenekli olanlardan biri olduğunu, en genç ve akıcı bir eşik olan biri olduğunu anlatır [[person/al-khayzuran|bambu]], kapağında [[person/al-mahdi|Mehdi]] Sonra ona elli bin dirhem emretti. {cite:muruj-al-dhahab p.305-307}
@@ -25,3 +25,10 @@ Ansiklopedinin materyali (A. Jiyoum tarafından imzalanmıştır) Abu İshaq İs
 ## Al-Zarkali'ye göre: 'Al-A'lam'
 
 Al-Zarkali, bu eseri 130 ile 211 Hicri yılları arasında, yani 748 ile 826 yılları arasında çevirmiştir. Onu, hızlı zekaya sahip, şiirlerinde yaratıcı olan, günde yüz yüz elli şiir yazan ve Bashar, Abu Nuwas ve diğerlerinin en önde gelen mawlidleri arasında sayan üretken bir şair olarak tanımlar. {cite:al-aalam vol. 1 p. 321} İmam Yusuf ibn Abdullah ibn Abd al-Barr al-Namari al-Qurtubi'nin bulduklarını bilgelik ve öğütle bulduklarını tek bir ciltte topladığı belirtilir. {cite:al-aalam vol. 1 p. 321}
+
+## 'Önemli Kişilerin Ölümü'nden
+## Eserleri
+Ebu el-Atahiya, İbrahim el-Mevsili'nin hapsedilmesi hakkında bir şiir okudu. {cite:wafayat-ihsan-abbas vol. 1 p. 43}
+
+## Ölümü
+213 yılında öldüğü söylenir. {cite:wafayat-ihsan-abbas vol. 1 p. 43}

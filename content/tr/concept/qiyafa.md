@@ -2,8 +2,8 @@
 id: concept/qiyafa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/qiyafa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/qiyafa.md}
 ---
 ## Özet
 El-Mes'udi için Kayyafe, formları beğendiklerine ekleyip izler çizerek yapılan eski bir zanaattı. Bu, bilge ve eğitimli kafiyeci için Arapların bir özelliğidir. {cite:muruj-al-dhahab p.478-481}
@@ -17,3 +17,6 @@ Fıkıhlar arasında bu kararla ilgili bir anlaşmazlık vardır. Bazıları Pey
 El-Kıyafa, Mudar bin Nizar'ın dört Banu Nizar'ının başıboş deveyi anlatırken yaptıkları eylemler nedeniyle Banu Madlij ve mahallelerine aittir. Mısır ile Levant arasındaki el-Jafar diyarında, Qisalar sahiplerini belirlemek için kum üzerinde ayak izleri izler. El-Mes'udi bu toprakları ve halkını, geçen evlerin yöneticilerine haber verdiğini gördü. {cite:muruj-al-dhahab p.478-481}
 
 Kafe'nin göç sırasında Tevir Mağarası kapısında Qureyşle birlikte durduğu rivayet edilir ve Kaif'in şöyle dediği anlatılır: Ayak izleri burada sona ermiştir. {cite:muruj-al-dhahab p.478-481}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş "Qiyafa" olarak listelenmiş ve "Other" altında sınıflandırılmıştır. Başlığı İngilizceye "Tracking", Urduca'ya "Physiognomy", Fransızcaya "Physionomiste (physiognomonistes, qui ont un don en morphopsychologie), pisteur" ve Endonezce'ye "Qiyāfah" olarak çevrilmiştir. {cite:terminologyenc 10326}

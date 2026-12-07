@@ -2,8 +2,8 @@
 id: person/bakathir-muhammad-ibn-muhammad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/bakathir-muhammad-ibn-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/bakathir-muhammad-ibn-muhammad.md}
 ---
 ## Özet
 Muhammed bin Muhammed bin Ahmed Bakathir, bilgi ve edebiyat alimleri arasında bir yargıç [[place/hadramawt|Hadramout]], şehirde doğdu [[place/seiyun|Seiyun]] Orada öldü. Al-Zarkali hayatını 1283 ile 1355 Hicri (1867–1936 M.S.) yılları arasında geçirdi. Tarim ve Siyun'daki camileri ve bilimsel başarılarıyla tanınan Bakathir ailesine mensuptu. {cite:al-aalam vol. 7 p. 81} {cite:mawsuat-a3lam-ulama-adaba}
@@ -26,3 +26,10 @@ El-Zerkali eserleri arasında şunları listeler:
 
 ## Şiirinin Tanımı
 Bu şiir Abdullah bin Muhammed bin Hamid bin Umar al-Saqaf tarafından iyi açıklanmış ve ona "El-Tekmil li Hatimet el-Taşil" adını vermiştir ve yayımlanmıştır. {cite:al-aalam vol. 7 p. 81}
+
+## 'Önemli Kişilerin Ölümü'nden
+## Tanım
+Tıp bilgisine sahip bir hukukçudur. {cite:al-aalam vol. 3 p. 297} Hadramaut'tan. {cite:al-aalam vol. 3 p. 297}
+
+## Eserleri
+'Saf Berraklık ve Tıpta Şifa Tıp' adlı kitabı yazdı. {cite:al-aalam vol. 3 p. 297}

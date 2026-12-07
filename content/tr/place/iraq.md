@@ -2,16 +2,16 @@
 id: place/iraq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/iraq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/iraq.md}
 ---
 ## Genel Bakış
 Irak: Your toprakları, İbrahim'in göçü, Perslerin bir parçası olan El-Hirah krallığı ve eski Yahudi göçlerinin Hicaz'a yaptığı topraklar.
 
 ## Konum
-Araplaşmış atanın kökeni, Irak topraklarından gelen İbrahim'dir; Kufa {cite:mubarakpuri-raheeq} yakınlarındaki Fırat Nehri'nin batı kıyısında yer alan Ur adlı bir kasabadan gelir.
+Araplaşmış atası İbrahim'in kökeni, Irak'tan, Kufa yakınlarındaki Fırat Nehri'nin batı kıyısında yer alan Ur adlı bir kasabadan gelir {cite:mubarakpuri-raheeq}.
 
-Persler, Büyük Kiros'tan beri Irak ve çevresini yönetti ve El-Hirah Lahmiyya krallığı burada Bedevi Arapların valileri olarak kuruldu {cite:muhadarat-tarikh-al-umam-al-islamiyya}. Buradan, Filistin'deki Yahudilerin bir kısmı Babil fetihleri sırasında Hicaz'a göç etti {cite:qalb-jazirat-al-arab}.
+Persler, Büyük Kiros'tan beri Irak ve çevresini yönetti ve burada Bedevi Arapların valileri olarak Al-Hirah Lakhmiyya krallığı kuruldu {cite:muhadarat-tarikh-al-umam-al-islamiyya}. Buradan, Filistin Yahudilerinin bir kısmı Babil fetihleri sırasında Hicaz'a göç etti {cite:qalb-jazirat-al-arab}.
 
 ## Genç ziyaretçiler için
 Irak, Dicle ve Fırat topraklarıdır; buradan İbrahim ortaya çıktı ve El-Hirah kralları, Pers'in müttefikleri vardır.
@@ -28,3 +28,6 @@ Koordinatlar ve bölgeler veriyor, Irak'ı en fazla üçüncü bölgeye yerleşt
 Sınırları konusunda bir fark olduğunu söylüyor: bazıları bunun el-Savad olduğunu söylüyor, ki bu doğru görüş. Al-Mada'ini'den bildirildiğine göre sınırı Ebu Musa'nın Necd ve aşağısındaki kazı olduğu, bazıları ise Al-Tur, Al-Cazira ve Al-Ibar olduğunu söyledi. İbn Ayyash ise Bahreyn'in Irak'ın bir parçası olduğunu söyledi. Al-Mada'ini, Emevi döneminde Irak valisinin Hitt, Sindh, Hindistan, Horasan ve diğerlerinden uzandığını belirtti. Ancak Yaqut bunun sebebinin Irak'ın değil, kendi yönetimi altında olması ve Irak'ın sadece Babil olması olduğunu düşünüyor. {cite:mujam-al-buldan-sader-1995 4 p.94}
 
 Sonra, 'Qalu' hakkında anlattığı bir ifadeden alıntı yapar; Irak'ın ılımlı havası, suyu ve halkının mizacını uzun bir şekilde tanımlar ve diğer ülkelerle karşılaştırır. Babil bölgesinin düğümlerin ortasında ve kolyenin bulunduğu yerde olduğunu belirtir; bu da Irak'ın kastedilenin Babil toprağı olduğunun kanıtıdır. Irak topraklarını özleyen bir şairin şiirleriyle bitirir; oradaki şiirin sayısız olduğunu söyler. {cite:mujam-al-buldan-sader-1995 4 p.95}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Irak" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Irak" olarak çevrilmiştir. {cite:terminologyenc 75925}

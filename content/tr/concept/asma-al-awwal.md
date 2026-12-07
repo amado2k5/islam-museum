@@ -2,8 +2,8 @@
 id: concept/asma-al-awwal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-awwal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-awwal.md}
 ---
 
 ## Özet
@@ -17,3 +17,6 @@ Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vard�
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, 'İlk' ismini önünde hiçbir şey olmayan bir isim olarak tanımlar ve El-Kayyim'in oğlu İbn Teymiyye ile Sa'di'den alıntı yapar; bunun Allah'ın yerleşik isimleri arasında olduğunu belirtir, ancak Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1581}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'İlk' olarak listeler ve 'En Güzel İsimler' olarak sınıflandırır. Başlığı İngilizceye 'Al-Awwal (İlk)', Urduca'ya 'İlk', Türkçe'ye 'El-Evvel' ve Endonezce'ye 'Al-Awwal (Mahaawal)' olarak çevrilmiştir. {cite:terminologyenc 176580}

@@ -2,32 +2,32 @@
 id: concept/aqd
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/aqd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/aqd.md}
 ---
 ## Özet
-Dil açısından sözleşme, bağlayıcı, teminat, garanti ve taahhüt anlamına gelir. Özel terminolojide, yasal etkisinin mevcut görünümü nedeniyle iki vasiyetten kaynaklanan şeydir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11705} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11706}.
+Dil açısından sözleşme, bağlayıcı, teminat, garanti ve taahhüt anlamına gelir. Özel terminolojide, yasal etkisinin yerdeki görünümü nedeniyle iki vasiyetten türemiştir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11705} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11706}.
 
 ## Sözleşmenin Temel Unsurları
-Sözleşmeli hukukçuların çoğuna göre sözleşmenin temel taşları formül ve yereldir; Hanefi okuluna göre ise formül tek başına {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11707}'dir.
+Çoğu hukukçuya göre sözleşmenin temel taşları sözleşme, formül ve yerdir; Hanefi okuluna göre ise sadece formül {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11707}.
 
 ## Formül
-Formül, okula göre kelimeler, yazı, işaret ve kullanımdan oluşur. Şafi'ler ve Hanbali'lere göre, evlilik sözleşmesi yalnızca nikah veya evlilik ifadesiyle geçerli, Hanafi ve Malikiler ise bunu zorunlu kılmaz ve amaçlanan anlam {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11708}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11710}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11713} ifadeleri olmadan yerine getirilir.
+Formül, düşünce okuluna göre kelimeler, yazı, gösterim ve kullanımdan oluşur. Şafi'ler ve Hanelilere göre, evlilik sözleşmesi yalnızca evlilik veya evlilik ifadesiyle geçerlidir; Hanafi ve Malikiler ise bunu zorunlu kılmaz ve ifadeden çok amaçlanan anlam dikkate alınır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11708} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11713}.
 
 ## Teklif ve kabul
-Kabul teklifle tutarlı olmalı ve tek oturumda ona bağlanmalıdır. Borçlu, çoğunluk hukukçulara göre kabulden önce iptal edebilir ve onlara göre hemen kabul gerekmez {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11718}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11720}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11723}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11724}.
+Kabul işlemin, teklif ve onunla bağlantısıyla tutarlı olması gerekir, bu da bir oturumda gerçekleşir. Borçlu, çoğunluğun görüşüne göre kabul edilmeden önce geri çekmelidir ve onlara göre hemen kabul gerekmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11718} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11720} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11723} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11724}.
 
 ## Müteahhitler ve Atölye
-Yüklenicinin yasal ehliyeti, vasiliği ve onayı olmalı ve yer, bağış sözleşmelerinde {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11726}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11728} ve {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11733} istisnalar dışında, sözleşmenin mevcut veya sözleşmeyi teslim edebileceği yetenek talep edilmelidir.
+Yüklenicinin yasal ehliye, vasilik ve onaya sahip olması gerekir; sözleşmenin varlığı veya kapasitesi sözleşmeye tabi olmalıdır; bu bilgiler ve teslim yeteneği tesiste zorunlu olmalıdır; bağış sözleşmelerinde istisnalar vardır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11726} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11728} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11733}.
 
 ## Sözleşme türleri ve hükümleri
-Sözleşmeler finansal ve finansal olmayan, bağlayıcı ve izin verilen, takas ve bağışlar, geçerli, geçersiz ve geçersiz, yürürlüklü ve askıya alınmış, geçici ve mutlak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11734} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11744} olarak ayrılır.
+Sözleşmeler finansal ve finansal olmayan, bağlayıcı ve izin verilen, değişim ve bağışlar, geçerli, geçersiz ve geçersiz, yürürlüklü ve askıya alınmış, geçici ve mutlak olarak ikiye ayrılır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11734} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11744}.
 
 ## Sözleşmenin Sona Ermesi
-Sözleşme, fesh, feshi veya süresinin sona ermesi, sözleşmeli tarafın ölümü, taraflardan birinin ölümü veya müsaderesi ile hak kazanma {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11750} ile sona erer.
+Sözleşme, sözleşmeli tarafın ölümü, taraflardan birinin ölümü veya müsaderesi ve hak kazanma halinde sona erer, feshedilir veya süresinin sona ermesiyle sona erer {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11750}.
 
 ## Arama Konumları
-Belirli sözleşmeler terminolojilerinde, sorumluluk sözleşmesi "zimma sözleşmesi"nde ve askıya alınan sözleşme "vakf sözleşmesi"nde {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11750} ele alınır.
+Belirli sözleşmeler terminolojilerinde ele alınırken, sorumluluk sözleşmesi 'borç sözleşmesinde' ve askıya alınanın sözleşmesi 'vakıf sözleşmesi'nde (vaqf sözleşmesi) ele alınır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11750}.
 
 ## İslam Ansiklopedisi Anlatımı
 İslam fıkıhında sözleşme, esasen bir sözleşmeyle ilgili ya da tek bir vasiyetle ilgili olsun, örneğin vasiyetname gibi herhangi bir hukuki eylemdir. Özellikle iki vasiyetnameye dayanan bir eylemi ifade eder: teklif ve kabul. Hanefi fıkıhında, Maliki mezhebinden farklı olsa bile teklif tek başına zorunlu değildir ve sözleşme kabul edildiği anda resmen akdedilir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 340-342}
@@ -54,3 +54,6 @@ Geçerli bir sözleşme başlangıçta bağlayıcıdır. Ancak istisnalar vardı
 Son olarak, taraflar arasındaki karşılıklı rıza her zaman sözleşmeyi fesheder, buna feshi denir ve içtihat kitaplarında ayrıntılı olarak tartışılmıştır. Ancak, sözleşme aslında ifa edilmemesi nedeniyle feshedilmez; satıcı, özel bir koşul olmadığında, alıcı üzerinde anlaşılan fiyatı ödemediği için satışın iptali talebinde bulunma hakkına sahip değildir. [Ayrıca bkz. "Koşullar"] {cite:encyclopaedia-of-islam-2 vol. 1 p. 340-342}
 
 Materyalde doğrudan tartışılan Hanefi fıkhı atıfta bulunuyor: Muhammed bin el-Hasan el-Şeybani'nin Al-Asl kitabı (Kitab al-Buyu' wa al-Salam, Şefik Şeybah tarafından düzenlenmiş, Kahire 1954), El-Sarakhsi'nin El-Mabsut (30 cilt, Kahire 1906) ve el-Kasani'nin Bada'i el-Sana'i fi Tartib al-Şera'i (7 cilt, Kahire 1910). Ayrıca Santillana'nın 'Maliki İslami Hukuku Kurumları' (Roma 1938) kitabı, Ali al-Khafif, Muhammad Abi Zahra, Subhi al-Mahmasani ve Mustafa Ahmad al-Zarqa'nın modern Arap sözleşme ve bağlılık çalışmaları ile Abd al-Razzaq al-Sanhouri'nin 'İslami Hukukta Hakikat Kaynakları' (Birinci Cilt, Kahire 1954) adlı eserinden de bahsedilir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 340-342}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Aqd" başlığı altında listelemekte ve "Fıkıh ve İlkeleri, ardından İşlemler, Satışlar ve Satış Koşulları" olarak sınıflandırılmıştır. Başlığı İngilizceye "Contract", Urduca'ya "Aqd", Fransızcaya "Contrat", İspanyolcaya "Pacto o acuerdo" ve Endonezce'ye "Akad" olarak çevrilmiştir. {cite:terminologyenc 7444}

@@ -2,8 +2,8 @@
 id: concept/tacaddi-transgression
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tacaddi-transgression.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tacaddi-transgression.md}
 ---
 ## Özet
 İhlal haksızlık ve hakların ihlalidir; bunun iki anlamı vardır: başkasının hakkına müdahale etmek ve kararı başka bir yere aktarmak, örneğin davaya aykırı olmak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5397}
@@ -34,3 +34,6 @@ Mal ve cinayette sorumluluk, kasıtlı suçlarda kısa, hırsızlık, zina ve if
 
 ## Yönlendirme
 Sonra 5404. sayfada "Değişiklik" maddesi başlıyor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5404}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Ta'di' olarak listeler ve 'Fıkıh ve İlkeleri, sonra İşlemlerin Fıkıhı, ardından Garanti ve Garanti' olarak sınıflandırır. Başlığı İngilizceye 'Transgression', Urduca'ya 'Ta'di' ve Endonezce'ye 'Kezaliman' olarak çevrilmiştir. {cite:terminologyenc 72508}

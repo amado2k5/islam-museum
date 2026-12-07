@@ -2,8 +2,8 @@
 id: concept/abkam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/abkam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/abkam.md}
 ---
 ## Özet
 Dilsiz, dilsizin bir özelliğidir, yani dilsiz. Dilsizin konuşmayan bir doğaya sahip olduğu, dilsizin ise konuşan ama cevabı anlamayan kişi olduğu söylenir. Hukukçular, kullanımlarında dilsiz ile dilsiz arasında ayrım yapmazlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1454}
@@ -15,3 +15,6 @@ Dilsiz kişi kendini sözlü olarak ifade etme yetisini kaybettiğinde, niyetle,
 
 ## Arama Konumları
 Suç dilsiz kişi tarafından incelenir veya suçu başka biri tarafından işlendiğinde, ruhun altında bir suç kategorisi altında yapılır. Ayrıca dilsizin köleler, evlilik, yargı ve liderlik konularında bir kusur olarak görülmesini de inceler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1455}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Abbum" olarak listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Mute", Urduca'ya "Gonga", Fransızcaya "La personne muette", İspanyolcaya "Al Abkam (mudo)" ve Endonezce'ye "Bisu" olarak çevrilmiştir. {cite:terminologyenc 5386}

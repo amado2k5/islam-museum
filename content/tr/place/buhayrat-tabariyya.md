@@ -2,8 +2,8 @@
 id: place/buhayrat-tabariyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/buhayrat-tabariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/buhayrat-tabariyya.md}
 ---
 ## Özet
 Tiberias Gölü suyunu Beisan, Yarmuk ve Al-Had nehirlerinden alır ve suyu Zaghar Gölü'ne akar. Al-Idrisi burayı iki dağ arasında bir nokta olarak tanımlar. {cite:nuzhat-al-mushtaq-2002 p.355}
@@ -17,3 +17,6 @@ Dağ vadisinde bulunan Tiberias şehrinin göle baktığı, suyunun tatlı deği
 
 ## Müzenin Tanımı
 Bu kayıt, Yaqut yakınlarındaki Tiberias Gölü'nü dağlarla çevrili ve içine akan birçok nehrin atıklarıyla tanımlar; buradan bir nehir Zaghar Gölü'ne ayrılır. Bu, Al-Idrisi'nin ağzının Zaghar Gölü'ndeki kaydındaki tanımıyla örtüşür. Al-Idrisi'nin Beisan, Yarmuk ve Al-Had dediği nehirlere gelince, onları Yaqut olarak adlandırmaz; çünkü Banias bölgelerinden, kıyıdan ve Büyük Ürdün'den bahseder. Müzenin kendisi, bugün ona karşılık gelen koordinatları eklemiştir; bunu Celile Gölü olarak kabul eder, bu da Yaqut'un ifadesinden değildir.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Lake Tiberias" olarak listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Lake Tiberias" olarak çevrilmiştir. {cite:terminologyenc 76073}

@@ -2,8 +2,8 @@
 id: concept/niyaba-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/niyaba-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/niyaba-fiqh.md}
 ---
 ## Özet
 Dilbilimde, ikame, bir kişinin bu konuda onun vekili olarak hareket etmesi anlamına gelir; terminolojide ise bir kişi, bir komutada başkaları adına hareket eder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16677}
@@ -20,3 +20,6 @@ Hac ve Umre için belirli koşullar altında, hacının kalıcı engelliliği ve
 
 ## Vefat eden adına hac ve işe alım
 Maliki ve Şafiilere göre ölen adına hac kiralamak caizdir ve Hanbaliler arasında bir rivayete göre, Hanefiler tarafından yasaklanmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16696} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16699}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ajans" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İşlemler Fıkıhı, sonra Ajans" olarak sınıflandırır. Başlığı İngilizceye "Representation", Urduca'ya "Naabat (Janshini)", Fransızcaya "Délégation" ve Endonezce'ye "Mewakili, Merepresentasikan" olarak çevrilmiştir. {cite:terminologyenc 7113}

@@ -2,8 +2,8 @@
 id: person/fatima-bint-qays
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/fatima-bint-qays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/fatima-bint-qays.md}
 ---
 
 ## Özet
@@ -26,3 +26,6 @@ Ebu Ömer şöyle dedi: Ömer öldürüldüğünde Şura Konseyi halkı onun evi
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta Fatimah bint Qays al-Fihriya'nın Fatimah bint Qays ibn Halid el-Ekber ibn Vahb ve el-Dahhak ibn Kays'ın kız kardeşi olduğu belirtilir. Onu, Peygamber'den hadisleri rivayet eden soylu bir sahabe olarak tanımlar ve Muaviye halifeliği sırasında öldüğünü belirtir {cite:islamenc 108/10233}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Fatimah bint Qays al-Fihriyyah" başlığı altında listeler ve "Önemli Kişiler" olarak sınıflandırır. Başlığı İngilizceye "Fātimah bint Qays al-Fihriyyah" ve Urduca'ya "Fatimah bint Qays Fihriyah" olarak çevrilmiştir. {cite:terminologyenc 40833}

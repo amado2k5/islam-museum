@@ -2,8 +2,8 @@
 id: person/dirar-ibn-amr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/dirar-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/dirar-ibn-amr.md}
 ---
 
 ## Genel Bakış
@@ -14,4 +14,9 @@ El-Mes'udi, El-Caz, kendisinden diğerleri ve Thumama ibn Aşra, Nebatileri Arap
 
 Al-Nawawi'nin Müslümanlar hakkındaki yorumunda bu görüşü eleştiren bir ifade vardır. {cite:duha-islam p.60-61}
 
-Burada bahsedilmeyen şey: tam biyografisi ve ölümü; ek kaynak gereklidir.
+
+## "Al-A'lam"dan
+
+Al-Zarkali, onu Mu'tazilciler arasında önde gelen bir yargıç olarak anmaktadır. {cite:al-aalam vol. 3 p. 215} Ülkesindeki Mu'tazilcilerin liderliğini arzuladı ancak ona ulaşamadı, ardından onlara karşı çıktı, onu kafir ilan etti ve sürgün etti. {cite:al-aalam vol. 3 p. 215}
+
+Yaklaşık otuz kitap yazdı; bunların bazıları Mu'tazilciler ve Haricileri çürütüyordu. {cite:al-aalam vol. 3 p. 215} İmam Ahmed ibn Hanbal, Hakim Saeed ibn Abd al-Rahman al-Jumahi'nin önünde ona karşı tanıklık etti; Hakim onun başını kesmek için fetva verdi ve Hanbal kaçtı. {cite:al-aalam vol. 3 p. 215} Yahya ibn Khalid al-Barmaki'nin bunu gizlediği söylenir. {cite:al-aalam vol. 3 p. 215}

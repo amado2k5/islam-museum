@@ -2,27 +2,30 @@
 id: place/hudaybiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hudaybiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/hudaybiyya.md}
 ---
 ## Özet
-الحديبية موضع على حدود الحرم المكي، عُقد عنده صلح بين المسلمين وقريش سنة 628م. {cite:geonames-gazetteer}
+Hudeybiyyah, Mekke'deki Mescid-Camii sınırında yer alır; burada 628 yılında Müslümanlar ile Kureyş arasında bir barış antlaşması yapılmıştır. {cite:geonames-gazetteer}
 
-موقعه تقريبي: يُعرَّف بمنطقة الشميسي غرب مكة، وأقرب مطابقة في المعجم الجغرافي تبعد نحو 14 كيلومتراً. يحتاج إلى مصدر إضافي للخبر التاريخي.
+Yaklaşık konumu: Mekke'nin batısındaki Al-Shumaisi bölgesi olarak bilinir ve coğrafi sözlükte en yakın eşleşme yaklaşık 14 kilometre uzaklıktadır. Tarihsel rapor için ek bir kaynağa ihtiyaç vardır.
 
 ## Ülkeler sözlüğünde
-يصف ياقوت الحديبية بأنها قرية متوسطة ليست بالكبيرة، ويقول إنها سميت ببئر هناك عند مسجد الشجرة التي بايع النبي تحتها. وينقل عن الخطابي في أماليه قولا آخر هو أنها سميت بشجرة حدباء كانت في ذلك الموضع، ويذكر أنه جاء في الحديث أنها بئر. {cite:mujam-al-buldan-sader-1995 2 p.229}
+Yaqut, Hudaybiyyah'ı büyük değil, orta büyüklükte bir köy olarak tanımlar ve adının, Peygamber'in itaat ettiği ağaç caminin yakınındaki bir kuyudan aldığını belirtir. Amali'de el-Hattabi'nin başka bir ifadesinde alıntı yapar; bu köyün o yerde bulunan kambur ağacından adını aldığını ve hadislerde kuyu olduğu belirtilir. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-ويورد ياقوت الخلاف في ضبط الاسم: ينقل عن الشافعي أن الصواب تشديد ياء الحديبية وتخفيف الجعرانة وأن من نص على تخفيفها أخطأ، ويضيف قولا آخر بأن كلا صواب، فأهل المدينة يثقلونها وأهل العراق يخففونها. {cite:mujam-al-buldan-sader-1995 2 p.229}
+Yaqut, ismin doğru yazılışı konusundaki anlaşmazlığı bildirir: Al-Shafi'i, doğru görüşün Hudeybiyyah'ın ye'sini vurgulamak ve 'Ja'ranah'ı hafifletmek olduğunu, ve yıldırmayı belirleyen kişinin hata yaptığını belirtir. Başka bir görüş olarak, her ikisinin de doğru olduğunu, Medine halkının bunu ağırlaştırdığını, Irak halkının ise hafiflediğini belirtir. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-وفي المسافة يقول إن بينها وبين مكة مرحلة، وبينها وبين المدينة تسع مراحل. ويذكر أن بعضها في الحل وبعضها في الحرم، وأنها أبعد الحل عن البيت وليست في طول الحرم ولا في عرضه بل في مثل زاوية منه، ولذلك صار بينها وبين المسجد الحرام أكثر من يوم، وأن مالك بن أنس يرى أنها كلها من الحرم. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
+Mesafeyle ilgili olarak, Mekke ile arasında bir aşama ve Medine ile arasında dokuz aşama olduğunu söyler. Bazılarının avluda, bazılarının Haram'da olduğu ve evden daha uzak, uzunluğu ya da genişliği olarak değil, Haram'ın bir köşesinde olduğu belirtilir. Bu nedenle, Mescid-i ile Mescid arasındaki mesafe bir günden fazladır ve Malik ibn Anas bunun hepsinin Haram'ın bir parçası olduğuna inanır. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-وينقل عن محمد بن موسى الخوارزمي أن النبي اعتمر عمرة الحديبية وهادن المشركين بعد مضي خمس سنين وعشرة أشهر من الهجرة. {cite:mujam-al-buldan-sader-1995 2 p.230}
+Muhammed bin Musa el-Horezmi'den rivayet edilir ki, Peygamber, Hüdeybiye Umresini gerçekleştirmiş ve hicretten beş yıl on ay sonra prikleri sakinleştirmiştir. {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-وفي موضع آخر من الكتاب يورد ياقوت خبرا يذكر أن ناقة رسول الله بركت عند ثنية المرار، وهي مهبط الحديبية، فقال الناس إنها حرنت، فأجاب بأنها لم تحرن وليس ذلك من خلقها، وإنما حبسها الذي حبس الفيل. {cite:mujam-al-buldan-sader-1995 5 p.92}
+Kitabın başka bir bölümünde Yaqut, Allah'ın Elçisi'nin dişi devesinin Hudaybiyyah'ın dinlenme yeri olan Thaniyat al-Marar'da kutsandığını bildirir. Halk bunun harran olduğunu söyler, Yaqut ise harran olmadığını, bunun onun yaratımı olmadığını, onu tuzağa düşüren fil olduğunu söyler. {cite:mujam-al-buldan-sader-1995 5 p.92}
 
 ## Müzenin Tanımı
-يوافق هذا السجل الحديبية التي في معجم البلدان، وهي موضع صلح الحديبية. أما ما يضيفه السجل من أن الموضع يعرف بمنطقة الشميسي غرب مكة، وأن إحداثياته تقريبية، فمأخوذ من الفهرس الجغرافي لا من ياقوت، فهو لا يذكر الشميسي، ولا يعطي عن البعد عن مكة غير مرحلة واحدة.
+Bu kayıt, Hudaybiyyah Antlaşması'nın yapıldığı Mu'jam al-Buldan'daki Hudaybiyyah'a karşılık gelir. Kayıtta yer Mekke'nin batısındaki Al-Shumaisi bölgesi olarak bilinir ve koordinatları yaklaşık olarak bilinir, coğrafi indeksten alınmıştır, Yakut'tan değil; Al-Shumaisi'den bahsedilmez ve Mekke'den sadece bir mesafe kademesi verir.
 
 ## İslami İçerik Ansiklopedisi'nde
-تعرّف البطاقة الحديبية بأنها موضع غرب مكة في الطريق إلى جدة تسمى اليوم الشميسي، على بعد نحو 24 كم من مكة، وتصفها بأنها قرية قديمة مشهورة بأعلام الحرم التي تحدد حدوده، وتذكر أن بيعة الرضوان وصلح الحديبية بين المسلمين وقريش وقعا عندها في ذي القعدة من السنة السادسة للهجرة، وأن النبي نحر وأحل من عمرته فيها بعد أن صدّه المشركون ثم رجع إلى المدينة، وأن سورة الفتح نزلت بها، وأنه يجوز في الياء الثانية من الاسم التشديد والتخفيف {cite:islamenc 103/5340}.
+Hudeybiye kartı, Mekke'nin batısında, Cidde yolunda yer alan ve Mekke'den yaklaşık 24 km uzaklıktaki Al-Yum al-Shumaisi adlı bir yer olarak bilinir. Kart, sınırlarını belirleyen Haram simgeleriyle ünlü eski bir köy olarak tanımlanır. Ridwan yemin ve Müslümanlar ile Kureyş arasında Hudeybiye Antlaşması'nın Hicre'nin altıncı yılında Zulüd-Kı'dah'ta gerçekleştiği belirtilir. Peygamber, putperestler tarafından püskürtüldükten sonra orada kurban verip umresini kabul ettirdi ve ardından Medine'ye döndü. Orada El-Feth suresi indirildi ve isimin ikinci Yaa'sının şada veya yıldırım ile birlikte kullanılması caizdir {cite:islamenc 103/5340}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Hudaybiyyah" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Al-Hudaybiyyah" olarak çevrilmiştir. {cite:terminologyenc 75903}

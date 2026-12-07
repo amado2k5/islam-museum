@@ -2,20 +2,27 @@
 id: person/ibn-khafaja
 lang: tr
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
-provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-11-translate, source: "ابن خلكان، وفيات الأعيان، نص OpenITI" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/ibn-khafaja.md}
 ---
 ## Özet
-Ebû İshak İbn Hafâce, Endülüs'ün meşhur şairi. {cite:nafh-tib-maqqari p.24}
+Ünlü Endülüs şairi Ebu İshaq İbn Hafajah. {cite:nafh-tib-maqqari p.24}
 
-## Ebü'l-Arab et-Tücibî ile görüşme
-Makkarî, Ebü'l-Arab et-Tücibî'nin onunla karşılaştığını, onun durumunu sorduğunu ve o seksen bir yaşına geldiğinde kendi yaşı hakkında kendi yazdığı birkaç beyit okuduğunu nakleder. {cite:nafh-tib-maqqari p.333}
+## Abu al-Arab al-Tujibi ile Görüşme
+Al-Maqri, Ebu el-Arap el-Tucibi'nin seksen bir yaşına geldiğinde onunla görüştüğünü ve durumunu sorduğunu, bunun üzerine yaşına dair ayetler okuduğunu anlatır. {cite:nafh-tib-maqqari p.333}
 
-## Endülüs'ün tasviri
-Makkarî, onun Endülüs'ü tasvir eden sözlerinden, Endülüs'ü cennete benzettiği beyitler aktarır. {cite:nafh-tib-maqqari p.24}
+## Endülüs'ün Tanımı
+Al-Maqri, Endülüs'ü cennete benzeterek tanımından bazı ayetler alıntılar. {cite:nafh-tib-maqqari p.24}
 
-## Vefeyâtü'l-a'yân'da
-İbn Hallikân onu Ebû İshak İbrâhîm b. Ebî'l-Feth b. Abdullah b. Hafâce el-Endelüsî eş-Şâir adıyla anar. {cite:wafayat-ayan vol. 1 p. 56} İbn Bessâm'ın ez-Zahîre'deki övgüsünü ve onun, Endülüs'ün doğusunda yaşadığını, edebiyat adamlarına ilgi gösterilmesine rağmen Endülüs'teki fırka krallarının bağışlarını istemediğine dair sözünü aktarır. {cite:wafayat-ayan vol. 1 p. 56} Kayıt, onun kendisinin mükemmel biçimde güzelleştirdiği bir şiir divanı olduğunu söyler. {cite:wafayat-ayan vol. 1 p. 56} İbn Hallikân, onun bir keyif akşamı hakkındaki beyitlerini ve bir gencin yanağındaki ilk tüyler hakkındaki diğer beyitleri verir; Mûsul'da yaşayan el-İmâd Ebû Ali el-Lüzzî'nin aynı mazmunu alıp kendi şiirinde işlediğini de belirtir. {cite:wafayat-ayan vol. 1 p. 56-57}
+## Önemli kişilerin ölümleri üzerine
+İbn Hallikan onu şair Ebu İshaq İbrahim ibn Ebi el-Feth ibn Abdullah ibn Hafajah el-Endülüsi olarak anar. {cite:wafayat-ayan vol. 1 p. 56} İbn Bassam, "Al-Dhakira"da onu överek alıntılanır; doğu Endülüs'te yaşadığını ve mezhep krallarının edebi figürlere olan ilgisine rağmen izin istemediğini söyler. {cite:wafayat-ayan vol. 1 p. 56} Metinde, tüm iyiliklerini gerçekleştirdiği bir şiir koleksiyonu olduğu belirtilir. {cite:wafayat-ayan vol. 1 p. 56} İbn Hallikan, Anas arifesinde yazdığı şiirlerden ve 'El-Adhar' ile 'Mihrab' hakkında diğer dizelerden dizeler de ekler. Musul'da yaşayan İmad Ebu Ali el-Lizni'nin bu anlamı alıp ona göre yazdığını belirtir. {cite:wafayat-ayan vol. 1 p. 56-57}
 
-İbn Hallikân'a göre doğumu Valencia bölgesindeki Şukr Adası'nda 450 H.'dedir; orada Şevval ayının sonuna dört gün kala bir Pazar günü, 533 H.'de vefat etti. {cite:wafayat-ayan vol. 1 p. 57} Şukr, Şâtıba ile Valencia arasında küçük bir kasabadır; suyun çevrelediği için ada denmiştir. {cite:wafayat-ayan vol. 1 p. 57}
+İbn Khallikan'a göre, 450 Hicri yılında Valensiya bölgesindeki Chaqr adasında doğmuş ve 533 Hicri yılında, Şevval'den dört gün önce, Pazar günü orada ölmüştür. {cite:wafayat-ayan vol. 1 p. 57} Blida, Châtiba ile Valencia arasında yer alır ve çevresindeki su nedeniyle ada olarak adlandırılır. {cite:wafayat-ayan vol. 1 p. 57}
+
+## 'Önemli Kişilerin Ölümü'nden
+## Eserleri
+Ebu Bekir bin el-Hac, İbn Hafajah'ın şiirsel dizelerinde muhataba bulunanlardan biridir. {cite:wafayat-ihsan-abbas vol. 1 p. 395} İbn Hafaca şiirlerinde, aşık olan ve kuyruğunu dolaşarak çeken güzel bir kadını anlatır. {cite:wafayat-ihsan-abbas vol. 1 p. 395} İbn Hafajah şiirlerinde yağmurun derslerle taştığını ve gök gürültüsünün nefes almaya başladığını belirtir. {cite:wafayat-ihsan-abbas vol. 1 p. 395} İbn Hafajah şiirlerinde, tutku elinin şafak eliyle yırtılan kucaklama pelerinini çıkardığını belirtir. {cite:wafayat-ihsan-abbas vol. 1 p. 395}
+
+## 'Önemli Kişilerin Ölümü'nden
+## Eserleri
+Metinlerde, çocuğu gençliğinden uyarması ve onu azarlaması tavsiye edilen şiirlerinden dizeler yer alır. {cite:wafayat-ihsan-abbas vol. 1 p. 447} Metinlerde, çocukla birlikte gençlik dönemini anlatan şiirlerinden dizeler yer alıyordu. {cite:wafayat-ihsan-abbas vol. 1 p. 447}

@@ -2,9 +2,9 @@
 id: concept/wala-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/wala-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/wala-fiqh.md}
 ---
 ## Özet
 
@@ -56,3 +56,6 @@ Süreklilik sözleşmesini kanıtlayan şey: Hanefilere göre, özgürleşmenin 
 
 ## Daha ayrıntılı
 Sadakat, özgürleşme üzerine kurulan yasal bir akrabalıktır: özgür bırakılan adam, özgür bırakılmış kölesinin kabilesine girer, korumasını ve yükümlülüklerini, bunlar arasında özgür bırakılan kişinin kan parasındaki payı ve akrabalık olmayan miras da dahil olmak üzere miras alır. Ömer döneminde, özgür köleler bilinen bir sınıf haline geldi; Emevi yok edilmesinde, özgür bırakılanlar ve oğulları vergi, yargı ve okul görevlerini üstlendi — Medine'de İbn Ömer'in özgür kölesi Nafi'; Mekke'de Ata ibn Abi Rabah; Yemen'de Tavus; Şam'da Makhoul; Basra'da İbn Sirin; Kufe'de Sa'id ibn Jubayr ve Mücahidler. Kurumun anlamı, "kurtuluş"un "kayıp" anlamına gelmediğiydi: özgürleşme, özgür bırakılan adamı topluma bağlar.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Wala'a" başlığı altında listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Sadakat/Sadakat", Urduca'ya "Walaa, Dosti", Fransızca'ya "Alliance" ve Endonezce'ye "Walā" (loyalitas) olarak çevrilmiştir. {cite:terminologyenc 7139}

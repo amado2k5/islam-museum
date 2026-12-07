@@ -2,8 +2,8 @@
 id: concept/ikhlaf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ikhlaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ikhlaf.md}
 ---
 ## Tanım
 Dil farkı, bir sözleşmenin yerine getirilmemesidir. Al-Zajjaj, sözleşmelerin sözleşmelerden daha çok onaylandığını, çünkü bir sözleşmenin bağlayıcı olduğunu, sözleşmenin ise kesinlik ve onay yoluyla bir yükümlülüktür. Hukukçuların kullanımı bu anlamdan sapmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1974}
@@ -19,3 +19,6 @@ Bir sözü bozmak amacıyla veren kişi kesinlikle günahkardır ve bir ikiyüzl
 Hanefi okuluna göre, bir söz askıya alınmadıkça yerine getirilmesi gerekmez. Malikilerin rivayetine gelince, bir sözleşme sözü, söz veren kişinin bu sözü nedeniyle mali yükümlülüklere girmesi durumunda bunu yerine getirmeye yükümlü olur; örneğin: 'Evinizi yıkın, inşa ettiğinizi size veririm.' Söz veren geçerli koşullar içinde sözünü bozarsa, onu yerine getirmek zorundadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1975}
 Hanbalilere göre, vaadi yerine getirmek herhangi bir hüküm ile zorunlu değildir; yani görünüşe göre, bu onlar için doğru görüştür. Şafi'i'nin görelilikten hoşlanmama üzerine verdiği ima ise, teselli edenin onu yerine getirmeye zorlanmadığıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1975}
 Şartın varsayılan durumu, bağlayıcı olmasıdır; eğer bu şartı bozarsa, yokluğu, sözleşmenin ihlali veya opsiyonun teyidi olarak kabul edilir; ancak özellikle evlilikte zararlı olmayan bazı şartlar hariç, çünkü bazı hukukçular bunları anlaşma anından itibaren geçersiz sayar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1975}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'İhlaf' başlığı altında sunmakta ve 'Fıkıh ve İlkeleri, sonra İşlemlerin Fıkıhı, ardından Hediye ve Bağış' olarak sınıflandırmaktadır. Başlığı İngilizceye 'Breaking one's undertakings', Urduca'ya 'Wadah Khilafi' ve Endonezce'ye 'Menyelisihi' olarak çevrilmiştir. {cite:terminologyenc 11108}

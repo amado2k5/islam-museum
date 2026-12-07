@@ -2,8 +2,8 @@
 id: concept/tawadu
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/tawadu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tawadu.md}
 ---
 ## Özet
 Şeyh Ömer Abdulkafi'ye göre alçakgönüllülük, onun sunduğu şekliyle dindarlığın ilk ilkesidir: Bir Müslüman kimseyi küçümsememeli ve başkalarının kusurlarından önce kendi hatalarını bilmelidir. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:08:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:13:30}
@@ -76,3 +76,6 @@ yapmak [[person/abdul-hamid-kishk|Abdul Hamid Kisk]] Önce Tanrı'nın büyükl�
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, alçakgönüllülüğü ve kibrden kurtulmayı Şeriat'ın emrettiği şeyler için ele alır ve inancın en önemli dallarından biridir; bunu tüm doğruların yaratılışı ve bilgelerin ahlakı arasında tanımlar ve bir hizmetçinin dininin kibirle bağdaşmadığını belirtir. {cite:islamenc 114/22434}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Alçakgönüllülük" başlığı altında listeler ve "İnanç, sonra Yüce Tanrı'ya İnanç, sonra İlahi Tek Tanrıcılık" olarak sınıflandırır. Başlığı İngilizceye "Alçakgönüllülük/Alçakgönüllülük", Urduca'ya "Alçakgönüllülük", Fransızcaya "L'humilité / La modestie" ve Endonezce'ye "Tawaduk; Rendah hati" olarak çevrilmiştir. {cite:terminologyenc 10481}

@@ -100,3 +100,4 @@
 - vastminer-alam-zirikli-100: 24 records, 64 sentences from windows 3981,3982,3983,3984,3985,3986,3987,3989 of alam-zirikli; funnel in verification/funnel.json
 - vastminer-alam-zirikli-101: 22 records, 85 sentences from windows 3990,3991,3992,3993,3994,3995,3996 of alam-zirikli; funnel in verification/funnel.json
 - vastminer-alam-zirikli-102: 22 records, 72 sentences from windows 3997,3998,3999,4000,4001,4002,4003,4004 of alam-zirikli; funnel in verification/funnel.json
+- train 35 correction: restored person/al-afshin-d309, person/ibn-suraqa-d410 and person/al-isbiri as namesakes; the train-34 dedup had merged them into person/afshin, person/ibn-suraqa and person/al-ispiri.

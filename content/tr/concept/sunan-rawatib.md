@@ -2,8 +2,8 @@
 id: concept/sunan-rawatib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/sunan-rawatib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/sunan-rawatib.md}
 ---
 ## Tanım
 'rawatib'in çoğulu, 'rātibah' ('rātibah') olup, eğer sabit hale gelirse ve kalıcı olursa 'tātātib' (bir şeyin rütbeleri) kelimesinden gelir. Sünnet, onu sürdürmedeki ısrarın meşruiyeti nedeniyle 'al-rawatib' (geleneksel uygulamalar) olarak adlandırılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9848} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9849}
@@ -72,3 +72,6 @@ Tavsiye eder [[person/abd-al-rahman-mansour|Abd El, Rahman Mansour]] Programınd
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, Düzenli İşlerin Sünnetini tanımlar ve ayrıca bunları, Peygamber'in ezberlediği ve öncesinde, sonrasında veya her ikisinde gerçekleşen çoğu zorunlu eylemle bağlantılı olan onaylanmış Sünnetler olarak adlandırır. On iki rekah olarak sayılırlar, eylemin erdemleri arasında sayılır ve inancın bir dalı olarak kabul edilirler. {cite:islamenc 114/22409}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Sunan al-Rawatib" başlığı altında listelemekte ve "Fıkıh ve İlkeleri, ardından İbadet Fıkıhi, ardından Dua, ardından Gönüllü Namaz" olarak sınıflandırmaktadır. Başlığı İngilizceye "Düzenli Sünnet Namazları", Urduca'ya "Sunan Rawatib", Fransızcaya "Les prières régulières recommandées (As-Sunan Ar-Rawâtib)", İspanyolcaya "Las acciones supererogatorias", Türkçeye "Revâtib Sünnetler" ve Endonezce'ye "Sunah rawatib" olarak çevrilmiştir. {cite:terminologyenc 1179}

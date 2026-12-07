@@ -2,8 +2,8 @@
 id: concept/asma-al-sami
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-sami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-sami.md}
 ---
 
 ## Genel Bakış
@@ -19,3 +19,6 @@ Abu Huraira şöyle der: "Allah'ın doksan dokuz adı vardır — yüzü birden 
 Kart, "El-Samei" adını duyulan her şeyi algılayan, sırları ve fısıltıları duyan, yüksek sesli ve hafif konuşma, konuşma ve sessizlikte onunla eşit olan kişi olarak tanımlar. Anlamını El-Hattabi, İbn Teymiyye, İbn El-Kayyim ve El-Seydi'den alıntılar ve Yüce İsimler hakkında yazanların çoğu tarafından anılmış olsa da, Allah'ın yerleşik isimleri arasında yer aldığı belirtilir {cite:islamenc 104/1559}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-127|2:127]]، [[passage/quran-58-1|58:1]] {cite:islamenc 104/1559}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'El-Sami' olarak listeler ve 'Güzel İsimler' olarak sınıflandırır. Başlığı İngilizceye 'As-Samī' (Her Şeyi Duyan), Urduca'ya 'Sunna Wala', Türkçe'ye 'Es-Semi' ve Endonezce'ye 'As-Samī' (Maha Mendengar) olarak çevrilmiştir." {cite:terminologyenc 176876}

@@ -2,8 +2,8 @@
 id: place/ukaz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/ukaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/ukaz.md}
 ---
 
 ## Özet
@@ -23,3 +23,6 @@ Oxford İslam Sözlüğü, Okas'ı İslam'dan önce mevsimlik bir pazar ve şiir
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, Okaz'ı Taif'in kuzeydoğusunda bir zamanlar ünlü bir pazara sahip bir yer olarak tanımlar. Araplar arasında en önemli ve en eski pazarlardan biri olarak anılır; genellikle Dhu al-Qi'dah'ın ilk yirmi gününde düzenlenir; kabileler toplanır, övünür ve şairleri şiire seslenirdi. Taif'e yaklaşık 45 km uzaklıkta, Wadi Lih ile Wadi Waj arasındaki Riyad yolu üzerinde yer alır. {cite:islamenc 103/5370}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Okaz' olarak listelenir ve 'yerler' altında sınıflandırılır. Başlığı İngilizceye 'Ukaazh' olarak çevrilmiştir. {cite:terminologyenc 76014}

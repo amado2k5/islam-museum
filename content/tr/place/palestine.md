@@ -2,9 +2,9 @@
 id: place/palestine
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/palestine.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/palestine.md}
 ---
 
 ## Sonuç
@@ -22,3 +22,6 @@ El-İdrisi kapsamını sınırlar: "Filistin sınırları Levant'ın ilk dış e
 - Yaqut, Filistin'i Mısır açısından Levant'ın son eyaleti yaparken, Idrisi onu Levant'ın ilk dış mahalleleri yapar; coğrafi nokta yakınken düzenleme farklıdır ve anlaşmazlık çözüm olmadan kaydedilir.
 - Yaqut için okunabilir kaynak 1995 baskısıdır ve giriş dördüncü cilttedir; inceleyici, bazı yerlerde anket metninin şehir zincirlerini tek bir satırda topladığını fark etmiştir.
 - 'Filistin bin Sam bin Iram' isminin atfedilmesi, ismin kökeniyle ilgili birçok görüş arasında Yaqut'a atfedilir; bu görüş doğrulanmış bir gerçek değil, iletilen bir görüştür.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Filistin" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Filistin" olarak çevrilmiştir. {cite:terminologyenc 76093}

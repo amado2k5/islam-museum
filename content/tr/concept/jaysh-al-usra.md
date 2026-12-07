@@ -2,9 +2,27 @@
 id: concept/jaysh-al-usra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/jaysh-al-usra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/jaysh-al-usra.md}
 ---
+## Özet
+"Hayat Muhammed"de Muhammed Hüseyin Heikal, Zorluk Ordusu olarak adlandırılan ordunun hazırlanışını sunar; harcayanları ve geride kalanları anar. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## İsmin Nedeni
+Kuruluşundan bu yana yaşadığı zorluklar nedeniyle Zorluk Ordusu olarak adlandırıldı. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## Ekipman
+Zenginler ve solcular orduyu donatmak için büyük bir servet harcadılar ve sadece Osman bin Affan bin dinar harcadı. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Ve kendini geçindirebilen herkese masrafları ve giderleri sunulur. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Birçok fakir insan Peygamber'in onları yanında taşımasını istedi, bu yüzden kimse aldı ve diğerlerinden özür diledi, onlar da gözleri yaşlı bir şekilde arkalarını döndü. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Ağlamaları nedeniyle onlara ağlayan deniyordu. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## Sayı ve yürüyüş
+Otuz bin Müslüman bu orduda toplandı. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Peygamber, Muhammed ibn Maslama'yı Medine'nin vali yardımcısı olarak atadı, Ali ibn Ebi Talib'in yerine ailesinin yerine geçti ve ailesi arasında yaşamasını emretti. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Ordu, on bin süvari önderliğinde ilerledi ve şehrin kadınları bu kalabalığı görerek çatılara çıktı. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## Önceki metin
 ## Özet
 Zorluk Ordusu, Ordu'ya verilen isimdir [[event/expedition-to-tabuk|Tabuk Muharebesi]], ve buradan harcamalarla ilgili bir rapor ortaya çıkıyor [[person/uthman-ibn-affan|Osman bin Affan]] Bin dinar var. {cite:ibn-hisham-saqqa 4/161} ve açıklar [[work/al-muharrar|Kısa Editör]] İbn Atiyah'ın adı 'al-'isra' (zorluk), zorluk, zorluk ve yokluk olarak adlandırılır ve bu adı şöyle bir yerde geçmektedir: [[passage/quran-9-117|At-Tavbe 117]]. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 2392-2393} tanımlar [[person/muhammad-husayn-haykal|Mohamed Hussein Heikal]] "Muhammed'in Hayatı"nda ise hazırlığı ve serbest bırakılması. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
 

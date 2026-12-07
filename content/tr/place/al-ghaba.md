@@ -2,8 +2,8 @@
 id: place/al-ghaba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/al-ghaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-ghaba.md}
 ---
 
 ## Özet
@@ -20,3 +20,6 @@ Yakut Ormanı, Medine yakınlarındaki Şam yakınlarındaki kartın bulunduğu 
 
 ## İslami İçerik Ansiklopedisi'nde
 El-Kabah, Medine'nin kuzeybatısında ağaçların toplandığı ve sellerin toplandığı verimli bir yer olarak bilinir. Peygamber'in kürsüsünün ağaçlarından yapıldığı ve Hickard Savaşı'nın Hicre'den sonraki altıncı yılda burada gerçekleştiği belirtilir. El-Zubeyr ibn El-Avvem burayı satın almış, bir kısmını geri kazanmış ve Zubeyr Havuzu olarak bilinen bir gölet kurmuştur. Bugün, Osman bin Affan yolu üzerinde, Peygamber Camii'ne yaklaşık 13 km uzaklıktadır. {cite:islamenc 103/5348}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Ghaaba" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Al-Ghaabah" olarak çevrilmiştir. {cite:terminologyenc 75930}

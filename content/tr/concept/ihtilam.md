@@ -2,33 +2,36 @@
 id: concept/ihtilam
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/concept/ihtilam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ihtilam.md}
 ---
 
 ## Özet
-Gece boşalması, uyku sırasında meni boşalmasıdır ve hem erkeklerde hem de kadınlarda görülür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745} Bu, rüyalarla ilgili bir bölümdür ve [[concept/ruya-fiqh|rüya]] hukukuna [[concept/ahlam|ilişkindir]].
+Rüya görmek, uyku sırasında meni boşalmasıdır ve hem erkeklerde hem de kadınlarda gerçekleşebilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745} Kapılardan biri [[concept/ahlam|Rüyalar]] Bunu içtihatla ilişkilendirir [[concept/ruya-fiqh|Vizyon Fıkrası]].
 
-## Anlamı ve tanımı
-Arapçada gece boşalması (ıslak rüya), uyku sırasında meydana gelen boşalmayı ifade eder. İslam hukukunda (fıkıh), cinsel temas veya mastürbasyon olmaksızın uyku sırasında meni salınımı olarak tanımlanır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745}. Çoğu âlim, meninin aşağıda ayrıntılı olarak açıklandığı gibi, ağızdan çıkması veya kadının vajinasına ulaşması gerektiğini şart koşmaktadır. Bu, boşalmadan önceki meni (madhi), boşalmadan sonraki meni (wadi) ve uyanıkkenki meniden farklıdır ve her birinin kendi hükmü vardır.
+## Yalnız olmak demek
+Dilbilimde: uyuyan bir kişi tarafından yayılım; hukuk alanında ise uyku sırasında dolaylı ya da mastürbasyon yoluyla boşalma anlamına gelir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745}. Çoğu, meninin kaynağından gelmiş olması veya kadın için yerine ulaşmış olması gerektiğini gerektirir, aşağıdaki detayların aksine. Kan akışı, uyanık meni ve uyanıklık sırasında meni ile ayrılır ve her birinin kendi kuralı vardır.
 
-## Bu, kadının yanında
-Fıkıhçılar, kadının durumuyla ilgili olarak bunun doğrulanmasında farklı görüşlere sahiptiler: Hanbeliler ve Hanefiler, mazhar rivayetinde; Şafiiler ise daha önce evlenmiş bir kadın söz konusu olduğunda, meni'nin dış vajinaya ulaşmasıyla doğrulandığını, Malikiler ise vajinanın dışına çıkmasıyla doğrulandığını kabul ederler {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745}.
+## Kadınlarda var
+Hukukçular, kadın tarafından doğrulanma konusunda farklı düşünmüştür: Hanbali ve Hanafiler görünürdeki rivayete göre, Şafi'ler ise kadın giysisi (kadın genital örtüsü) ile ilgili olarak meni özel bölgelerin dış kısmına ulaştığında doğrulanmış sayılırken, Malikiler spermin özel bölgelerin dışında olduğunu düşünür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745}.
 
-Muvatta'da, "Bir Kadının Rüyada Erkeğin Gördüğünü Görmesi Halinde Gusül Alması" bölümünde Malik, İbn Şihab'dan, Urve ibn el-Zübeyr'den rivayetle şöyle naklediyor: Ümmü Süleym, Peygamberimize, rüyada erkeğin gördüğünü gören bir kadın hakkında sordu: Gusül alması gerekir mi? Peygamberimiz, "Evet, gusül almalıdır" diye cevap verdi. {cite:muwatta-maruf-1997 p.96} [[passage/muwatta-1-127|Muvatta 127]]. Aişe, ona karşı çıkarak, "Yazık sana! Bir kadın bunu mu görür?" dedi. Peygamberimiz, "Sağ elin toz içinde kalsın! Benzerlik nereden geliyor?" diye cevap verdi; yani çocuğun annesine benzemesinden. {cite:muwatta-maruf-1997 p.96} Peygamberin eşi Ümmü Seleme'den rivayet edilen bir başka hadiste, Ebu Talha el-Ensari'nin eşi Ümmü Süleym, Peygambere gelerek, "Allah hakikatten utanmaz" dedi ve sordu: Bir kadın rüyasında ıslaklık görürse gusül farz mıdır? Peygamber, "Evet, sıvıyı görürse farzdır" diye cevap verdi. {cite:muwatta-maruf-1997 p.96} [[passage/muwatta-1-128|Muwatta 128]].
+Muwatta'nın bölümünde: "Bir kadın, bir erkeğin gördüğünü rüyada görürse yıkanır"; Malik, bunu Urva ibn al-Zubeyr'den İbn Şihab'dan anlatır: Ümmü Süleym, Peygamber'e bir kadının rüyada bir erkeğin rüyada gördüğünü görüp hüsl yapmalı mı diye sormuştur. O da dedi ki: "Evet, o zaman yıkanmalıdır." {cite:muwatta-maruf-1997 p.96} [[passage/muwatta-1-127|Al-Muwatta 127]]. Aisha ona onaylamayan bir şekilde cevap verdi: "Vay halin! O kadını görüyor musun?" Peygamber şöyle cevap verdi: "Sağ elini tozla, benzetme nereden geliyor?" Yani çocuğu annesine benzetti {cite:muwatta-maruf-1997 p.96}. Üm Selame'den başka bir rivayette, Peygamber'in eşi, Ebu Talhah el-Ensari'nin eşi Um Süleym, Peygamber'e gelip şöyle dedi: "Gerçekten Allah gerçeğe çekinmez." Kadın şöyle sordu: Bir kadın ıslak rüya görürse hüsl yapmak zorunlu mudur? O dedi ki: "Evet, eğer su görürse." {cite:muwatta-maruf-1997 p.96} [[passage/muwatta-1-128|Al-Muwatta 128]].
 
-## Eğer iz bulunursa ve görme olayından bahsedilmezse
-Malik, elbisesinde ıslak rüya izleri bulan, ancak rüyanın ne zaman gerçekleştiğini veya ne gördüğünü bilmeyen bir kişi hakkında şöyle der: “En son uykusundan sonra gusül abdesti almalıdır. Eğer o uykudan sonra namaz kılmışsa, sonrasında kıldığı namazı tekrar kılmalıdır.” {cite:muwatta-maruf-1997 p.95} [[passage/muwatta-1-126|El-Muvatta 126]]. Delil olarak Ömer'in son uykusundan sonra kıldığı namazı tekrar kıldığını, ancak öncesinde kıldığı namazı tekrar kılmadığını gösterir. Araştırmacı, bir kişinin ıslak rüya görebileceğini ve hiçbir şey görmeyebileceğini veya bir şey görebileceğini ancak ıslak rüya görmeyebileceğini belirtir. Elbisesinde su bulursa, gusül abdesti almalıdır. {cite:muwatta-maruf-1997 p.95}
+## Eğer etki bulunursa ve vizyondan bahsedilmezse
+Malik, giysisinde gece salgısı belirtileri gören ve ne zaman olduğunu bilmeyen, rüyasında gördüğü hiçbir şeyi hatırlamayan biri hakkında şöyle der: "Geç uyuyan kişiden ghusl yapsın, eğer o uykudan sonra dua ettiyse, sonrasında dua ettiğini tekrarlasın." {cite:muwatta-maruf-1997 p.95} [[passage/muwatta-1-126|Al-Muwatta 126]]. Ömer'in son uykudan sonra dua ettiğini tekrarladığı, öncesini tekrarlamadığı çıkarılmaktadır. Araştırmacı, bir erkeğin gece hastalığı olabileceğini ancak gördüğünü ancak gece salgısı yaşamadığını belirtir; giysisinde su bulursa, ghusl (ritüel banyo) yapmak zorundadır {cite:muwatta-maruf-1997 p.95}.
 
 ## Yıkama ve şüphe
-Bir erkek ıslaklık hisseder ancak ıslak rüya görmediğini hatırlamazsa, âlimlerin çoğunluğuna göre gusül abdesti almakla yükümlüdür. Ancak âlimler, ıslaklığın meni mi yoksa boşalmadan önceki sıvı mı olduğu konusunda farklı görüşlere sahiptir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1747}. Genel prensipleri, meninin yalnızca zevk ve boşalma ile birlikte boşaldığı, boşalmadan önceki sıvının ise zevk olmadan çıktığı ve bu nedenle abdesti bozduğu ancak gusül gerektirmediğidir.
+Bir adam ıslak bulur ve ıslak bir rüyayı hatırlamazsa, çoğunluk önünde ghusl yapmak zorundadır. Hukukçular, meni ile pre-predhy arasında ıslaklık konusunda şüphe olup olmadığı konusunda farklı görüşler sergilemektedir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1747}. Temel kural, meninin sadece haz ve akışla boşaldığı, eğer zevksiz çıkarsa abdest almayı geçersiz kıldığı ve ghusl gerektirmediğidir.
 
 ## Oruç ve ergenlik
-Gece boşalmasının oruç tutmaya etkisi olmadığı konusunda fikir birliği vardır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1747} ve ergenliğin bir işareti olduğu konusunda da fikir birliği vardır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1748}. Yani, gece boşalması çoğunluk tarafından ergenliğin bir işareti olarak kabul edilir ve bu yolla ergenliğe ulaşan herkesin namaz kılmak ve diğer dini görevleri yerine getirmekle yükümlü olduğu kabul edilir.
+Anlaşmayla oruç sırasında gece salınımının etkisi yoktur {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1747}, ve ergenliğe anlaşmayla ulaşır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1748}. Yani, gece salınımı ergenliğin bir işareti olarak kabul edilir ve ergenliğe ulaşan herkes duayı kılmak zorundadır, diğer yükümlülükler ise buna bağlıdır.
 
-## Rüya görme ile gece boşalması arasında
-Gece boşalması, uykuda meydana gelenle aynı türdendir, fakat sığınılacak [[concept/al-hulm|rüya değildir; çünkü rüya Şeytan'dandır ve ona dayanılmamalıdır, gece boşalması ise meni yayılımını görenler için hüküm süren bir temizlik olayıdır {cite:muwatta-maruf-1997 p.547} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745}]].
+## Rüya ile hayal arasında
+Rüya görmek, uykuda gerçekleşen türden bir şeydir ama öyle değildir [[concept/al-hulm|Rüya]] Onlardan sığınır; Şeytan'dan hoşgörü üzerine inşa edilemez ve gece rüyaları, meninin yükselişini görenlere göre hüküm veren arındırıcı bir olaydır. {cite:muwatta-maruf-1997 p.547} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1745}.
 
 ## Perspektifler
-- **Sünni Müslümanlar:** Çoğunluğa göre ıslak rüyalar ergenliğin bir işaretidir ve ritüel yıkamayı gerektirir. Daha önce de belirtildiği gibi, kadınlar konusunda farklı düşünce ekolleri arasında ayrıntılı görüş ayrılıkları vardır.
-- **İslam alimleri:** Meni ile boşalmadan önceki sıvı arasındaki fark zevk ve akıştır ve temizlik, oruç ve ritüel kirlilik hakkındaki hükümler buna dayanmaktadır.
+- **Ehl-sünnet:** Geç gece yayılımı ergenliğin bir işaretidir ve çoğunluğa göre hüsl gerektirir. Daha önce belirtildiği gibi, kadınlar hakkında düşünce okulları arasında ayrıntılı bir anlaşmazlık vardır.
+- **Fıkıh İnsanları:** Meni ile pre-av arasındaki fark haz ve akıştır; buna dayanarak arınma, oruç ve janabah hükümleri uygulanır.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Ihtna' olarak listelenmiş, 'Fıkıh ve İlkeleri, ardından İbadet Fıkıhi, Arınma, Sonra El Çekme' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Nocturnal emission', Urduca'ya 'Ihtna', Fransızca'ya 'Le rêve érotique', İspanyolcaya 'Ihtilam (Sueño erótico)' ve Endonezce'ye 'Mimpi Basah' olarak çevrilmiştir. {cite:terminologyenc 4087}

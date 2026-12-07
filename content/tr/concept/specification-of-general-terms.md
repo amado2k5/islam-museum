@@ -2,8 +2,8 @@
 id: concept/specification-of-general-terms
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/specification-of-general-terms.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/specification-of-general-terms.md}
 ---
 ## Özet
 Spesifikasyon, genel bölümü kapsadığı bazı şeylerle sınırlandırıyor ve bunu gösteren kanıtlar vardı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815}
@@ -21,3 +21,6 @@ Belirtme rasyonel ve mantıksal olarak izinlidir ve genel terim çoğulsa bir ki
 Usul bilginleri, genel kuralın belirlendikten sonra kalan yılda genel bir terim mi yoksa mecazi olarak mı kaldığı konusunda farklı görüştedir; daha olası görüş, bunun diğer yıllarda da geçerli olduğudur. Bu, Hanbaliler ve birçok Hanafi ile Şafi'nin görüşüdür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
 Usul üzerine çoğu bilim insanı, genel bir kuralın belirlendikten sonra, bilinen ya da bilinmeyen bir ispat olarak kaldığını savunur. Al-Karkhi, bunun hiç geçerli bir kanıt olarak kalmadığını söyledi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4817}
 Bununla ilgili detaylar Usuli ekinde bulunmaktadır.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Specification" başlığı altında sunar ve "Fıkıh ve İlkeleri, sonra Hukuki İlkeler, ardından Hukuki Kararlar" olarak sınıflandırır. Başlığı İngilizceye "Genel metnin Özelleştirmesi/Belirtilmesi" olarak çevrilmiştir. {cite:terminologyenc 7265}

@@ -2,8 +2,8 @@
 id: concept/amd
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/amd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/amd.md}
 ---
 ## Özet
 Sözlükte amd, bir şeyin amacı ve niyetidir; karşıtı ise amaçsız yapılan bir fiil olan hata (khata)dır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
@@ -19,3 +19,6 @@ Peygamber hakkında kasıtlı olarak yalan söylemek en büyük günahlardan bir
 
 ## Arama Konumları
 Bölünmeler 'El-Ayyam' altında, dinden dönme 'Memnuniyet' altında ve intikam 'hikayeler' altında ele alınır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ümmet" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Hudud, ardından Hudud'un Kurulması Koşulları" olarak sınıflandırır. Başlığı Endonezce'ye "Sengaja" olarak çevrilmiştir. {cite:terminologyenc 64583}

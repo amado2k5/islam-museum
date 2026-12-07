@@ -2,8 +2,8 @@
 id: concept/riba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/riba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/riba.md}
 ---
 ## Genel Bakış
 Zidan, "Paranın Baştan Çıkarılması" bölümünde tefecilik seanslarını, bir kişinin para biriktirmek için başvurduğu bir yöntem olarak belirtir ve bunu başkalarının ihtiyaçları ve maddi koşullarının sömürülmesi nedeniyle ekonomik bir suç olarak görür {cite:qadan-manhaj-iqtisad-quran p. 140}.
@@ -51,3 +51,6 @@ Araştırmacılar Qadi Abdelmajid ve Bouzid Issam, tefeciliği satış tefecili�
 
 ## İslami İçerik Ansiklopedisi'nde
 Riba büyük bir günah olarak kabul edilir ve Allah ile Elçi'ye karşı savaşmanın bir biçimi olarak anılır. Belirli bir süre için borcun artması olarak tanımlanır. Ayrıca, tefeciliğin gerçekleştiği iki şeyin değişiminin artması olarak adlandırılan lütuf tefeciliğidir. {cite:islamenc 114/22482}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Tefecilik" başlığı altında listeler ve "Fıkıh ve İlkeleri, ardından İşlemler, Satış ve Satış Koşulları" olarak sınıflandırır. Başlığı İngilizceye "Faiz", Urduca'ya "Sud", Fransızcaya "Intérêt / Usure (Ribâ)", Türkçeye "Faiz" ve Endonezce'ye "Riba" olarak çevrilmiştir. {cite:terminologyenc 6512}

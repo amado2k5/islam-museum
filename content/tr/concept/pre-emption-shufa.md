@@ -2,8 +2,8 @@
 id: concept/pre-emption-shufa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/pre-emption-shufa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/pre-emption-shufa.md}
 ---
 ## Tanım
 Damma ile kaval devirinde ve sukun ile preemption (öncelik) fiil isimidir ve tek dizili tersi olan ön kullanma (foreemption) ile gelir. Hukukçular, bunu, alıcıya zorla sahip olmak veya sivrisinek sahibi olması durumunda eski ortak için zorunlu mülkiyet hakkı olarak tanımlamışlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10108}
@@ -54,3 +54,6 @@ Hukukçular, öncelik hakkını veren işlemin bir takas sözleşmesi olduğunu,
 
 ## Önceliğin kurulduğu para
 Hukukçular, gayrimenkulün ve sabit mülkiyet anlamının öncelikli olduğu konusunda hemfikirdi, ancak devredilen mülk konusunda farklı görüşler yaşadılar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10118}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Preemption" başlığı altında listeler ve "Fıkıh ve İlkeleri, ardından İşlemlerin Fıkıhatı, ardından Yerleşim ve Mahalle Kararları" olarak sınıflandırır. Başlığı İngilizceye "Right of Preemption", Urduca'ya "Right of Preemption", Fransızca'ya "Préemption", İspanyolcaya "Shuf'a" ve Endonezce'ye "Hak Membeli Bagian Sekutu" olarak çevrilmiştir. {cite:terminologyenc 5708}

@@ -2,24 +2,31 @@
 id: building/qarawiyyin
 lang: tr
 source_lang: ar
-translators: ['Devin subagent (prose-gaps building-10-i18n), machine translation, not read by a human']
-status: { review: draft }
-provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'Devin', run: 'devin-building-10-mt', source: 'content/ar/building/qarawiyyin.md'}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/building/qarawiyyin.md}
 ---
 
-## Özet
-Fas'taki [[place/fez|Fas]] Büyük Camii, eski Fas'ın baharatçıları pazarına yakın bir konumda yer alır ve dünyanın en eski üniversitelerinden biri ile Afrika'nın en büyük camilerinden biridir {cite:archnet site 1730} {cite:wikidata Q378014}. [[person/fatima-al-fihri|Fatıma el-Fehri]] tarafından 857 yılında ⁦(242 H.)⁩ özel bir ibadethane olarak kurulmuş, daha sonra onuncu yüzyılda Karaviyyun mahallesinin üniversite camisi haline gelmiştir {cite:archnet site 1730}.
+## Sonuç
+Fes'teki El-Karaviyin Camii büyük bir cami ve eski bir bilimsel merkezdir. 242 Hâri, yani 857 yılında özel bir ibadet salonu olarak başlamış, ardından onuncu yüzyılda El-Karawiyyin Mahallesi Camii olmuştur {cite:archnet site/1730}. Fez El Bali'deki bitki pazarının yakınında yer alır ve Arshant, burayı dünyanın en eski üniversitelerinden biri ve Afrika'nın en büyük camilerinden biri olarak tanımlar {cite:archnet site/1730}.
 
-## Fas İki Şehirden Oluşur
-Yakut el-Hamevi [[place/fez|Fas]]'ı, Mağrib kıtasında bulunan büyük ve ünlü bir şehir olarak tanımlar; burada Cuma namazının kılındığı üç büyük cami olduğunu belirtir {cite:mujam-al-buldan s.v. فاس}. Şehir aslında iki bölümden oluşur: Karaviyyun Advası ve Endülüs Advası; her biri kendi tek camisine sahiptir. Endülüs Advası 192 H.'de, Karaviyyun Advası ise İdris bin İdris valiliği döneminde 193 H.'de kurulmuştur {cite:mujam-al-buldan s.v. فاس}.
+## Fez ve köylülerin düşmanı
+Yaqut, Fez'i Berberi topraklarının Fas ana karasında büyük ve ünlü bir şehir olarak tanımlar; ayrıca Marakeş'in kuruluşundan önce bölgenin başkenti olarak {cite:mujam-al-buldan s.v. فاس}. Yaqut, Fes'te Cuma vaazlarının yapıldığı üç cami olduğunu belirtir {cite:mujam-al-buldan s.v. فاس}. Ebu Ubeyd el-Bekri'den anlatılanlara göre, Fes'in iki şehri vardır: Karawiyyin'in düşmanları ve Endülüslerin düşmanları, ayrıca her iki kabilenin kendine özgü bir topluluğu vardır {cite:mujam-al-buldan s.v. فاس}. Yaqut, El-Karawiyyin Düşmanı'nın kuruluşunu 193 Hicri yılında, Endülüs Düşmanı'nın kuruluşundan bir yıl sonra, İdris bin İdris eyaletinde tarihlendirir {cite:mujam-al-buldan s.v. فاس}.
 
-## Mimari ve Genişletmeler
-Araştırma, Afrika Kuzeyi cami geleneğine ait bir plana göre düzenlenmiştir: Kıble duvarına bakan bir avluya dik olarak uzanan yüksek merkezi bir revak; bu plan "T" harfi şeklindedir {cite:archnet site 1730}. Onuncu yüzyıldan kalma kare taş minaresi, en eski mimari unsurlarından biridir ve Endülüs halifelerinin ilkisi olan Emevi yöneticisi Abdurrahman III tarafından finanse edilmiştir {cite:archnet site 1730}. Müveyyit sultanı Ali bin Yusuf, 1134 ile 1143 yılları arasında camiyi bugünkü boyutlarına genişletmiş; ona ait olduğu belirtilen kubbe üzerinde "Bu kubbe Selme bin Mefric tarafından yapılmıştır" yazısı ve yaklaşık 528 H. ⁦(1133-1134)⁩ tarihini taşır {cite:archnet site 1730} {cite:tei-epigraphie 11146}. Avlunun mavi ve beyaz fayansları, mermer çeşmesi ve iki yanında yer alan anıtsal çeşme kanatları ise Saadi sultanı Abdullah bin Şeyh döneminde, 1606 ile 1623 yılları arasında inşa edilmiştir {cite:archnet site 1730}. Araştırma ayrıca, halk arasında yaygın ancak belgelenmemiş bir geleneğe göre, daha sonra Papa Silvester II olarak bilinen Gerbert d'Aurillac'ın gençlik yıllarında bu camide öğrenci olduğunu belirtir {cite:archnet site 1730}.
+## Kuruluş ve Genişleme
+Arshant, varlıklı bir Kairouan göçmeninin kızı Fatima al-Fihri'nin binayı 857 MS yani 242 Hicri'de özel bir ibadet salonu olarak kurduğunu kaydeder {cite:archnet site/1730}. M.S. onuncu yüzyılda, namaz salonu Al-Karawiyyin mahallesinin ana camisi haline gelmiştir. {cite:archnet site/1730}. Almoravid Sultanı Ali ibn Yusuf, camiyi 1134 ile 1143 yılları arasında genişleterek günümüzdeki büyüklüğüne ulaşmıştır. {cite:archnet site/1730}.
 
-## Hatlar ve Kitabeler
-Kitabeler, caminin gelişim aşamalarını hassas bir şekilde tarihler: Minare kapısının üzerindeki Kufi yazı, Ahmed bin Ebübekir ez-Zenati'nin bu yapıyı yaptırmak için emrettiğini, işlerin 344 H. Reci'b ayının ilk gününde başlatıldığını ve 345 H. Rabiülâhir ayında tamamlandığını kaydeder {cite:tei-epigraphie 5375}. Meriniler dönemindeki kitabeler de kütüphaneyi belgelemektedir: Büyük yazıhanenin anıt kapısındaki mermer levha, Sultan Merini Ebu Enan'ın emriyle 750 H.'de Cemadiülevvel ayında "İlimlerin mutlu deposu" olarak adlandırılan ve Müslümanlar için kalıcı bir vakfiye olarak kurulduğunu belirtir {cite:tei-epigraphie 1493}. Aynı tarihte, güney duvardaki el yazmaları kütüphanesinin kapısında bulunan bir kitabe, "Dünyaların Rabbine sığınan emir-i müminin Abdullah Fars"ı anar {cite:tei-epigraphie 1492}. Ayrıca 840 H.'de ⁦(1436-1437)⁩ tarihli mermer levha, vaiz kürsüsü olan maṣriyyat al-Khaṭīb salonunun inşa edilmesini emreder {cite:tei-epigraphie 47945}. Ayrıca 750 H.'de iki dükkân vakfedilmiş; kira gelirleri, Endülüs Camii imamının denetiminde yoksul yetim çocuklar için bir okulu desteklemek üzere tahsis edilmiştir {cite:tei-epigraphie 1491}.
+1606 ile 1623 yılları arasında hüküm süren Sultan Abdullah bin Al-Sheikh, avlunun zeminini mavi ve beyaz döşeme, mermer destmem çeşmesi ve Alhambra'daki Kara Avlu'yu anımsatan iki çeşme kanadını ekledi {cite:archnet site/1730}.
 
-## Araştırmacılar İçin Notlar
-- İncelenen kaynaklar: Yakut el-Hamevi'nin "Ülkelere Sözlük" eseri ⁦("Fas" maddesi)⁩; Araştırma kaydı no 1730; İslami epigrafi için TEI kartları ⁦(Kartlar 5375, 1491, 1492, 1493, 47945, 11146)⁩; Wikidata öğesi Q378014.
-- TEI kartlarında yer alan Arapça hat metinleri, taranmış kopyada hafif okuma hataları içermektedir; tarihler, kartta belirtilen hicri tarihlerine göre düzeltilmiştir.
-- Araştırmada Müveyyit yöneticisi "Ali bin Yusuf" ifadesi "Ali ben Yusuf" olarak çevrilmiştir; "Bu kubbe Selme bin Mefric tarafından yapılmıştır" yazılı kubbe, yaklaşık 528 H.'de tarihli bir levha/keşif olarak okunmuştur.
+## Planlama ve Malzeme
+Caminin planı, Tay planı olarak bilinir ve Mağrip camilerinin geleneğine aittir; kıble duvarının önünde uzanan bir koridora dik olarak yükseltilmiş merkezi bir koridora sahiptir {cite:archnet site/1730}. Arshannet'in kaydettiği gibi, başlıca malzemeleri alçı kaplı kil, taş ve kiremit kaplamalı ve oyma sedir ağacıdır {cite:archnet site/1730}.
+
+Onuncu yüzyıla ait kare taş minare, Endülüs'ün ilk Emevi halifesi Abd al-Rahman III tarafından yaptırılmış ve finanse edilmiştir. {cite:archnet site/1730}.
+
+## Cami içindeki yazıtlar
+Minare kapısının üzerindeki Kufi yazıt, Ahmed ibn Ebi Bekir el-Zanati'nin minarede çalışmaya emrettiğini belirtir; bu çalışmalar 344 Hicri yılının ilk Rajab Pazartesi günü başlamış ve 345 Hicri yılında Rabi'l-Thani'de tamamlanmıştır. {cite:tei-epigraphie 5375}. Caminin kubbelerinden birinde, Salama ibn Mufarrij'in inşa ettiği belirtilen Almoravid dönemine ait bir mühür vardır ve Al-Fisha bunu yaklaşık 528 Hicri yılı, yani 1133–1134 yılına tarihlendirmiştir {cite:tei-epigraphie 11146}.
+
+750 Hicri yılında, caminin el yazması hazinesinden bir tahta levha üzerinde yazıt, Sultan Abdullah Faris için hazinenin inşa edilmesi emrini kaydetmiştir. {cite:tei-epigraphie 1492}. Aynı yıla ait başka bir mermer levha, Marinid Sultanı Ebu Anan'ın emriyle Cuma el-Avval'da Müslümanlar için kalıcı bir bağış olarak bir üniversite bilim kütüphanesinin kurulmasını belgelemektedir {cite:tei-epigraphie 1493}. 840 Hicri tarihli bir mermer levha ise, yani 1436–1437 M.S. tarihli bir mermer levha ise, imamların ikametgahı için sağlam temeller üzerine Mısır El-Hatib'inin inşasını emredir {cite:tei-epigraphie 47945}. 750 Hicri yılından itibaren, iki dükkânın bağışlanması için bir tapu çıkarıldı; bu dükkânların geliri, Endülüs Camii İmam'ının gözetiminde yoksul ve muhtaçların çocukları için bir ofise yönlendirildi {cite:tei-epigraphie 1491}.
+
+## Taklit üzerine not
+Arshant, daha sonra Papa II. Sylvester olacak Auvergne'li Gerbert'in bir zamanlar köylüler arasında öğrenci olduğuna dair yaygın bir gelenek aktarır {cite:archnet site/1730}. Sayfa, bu haberi kaynağa atfedilen bir gelenek olarak sürdürür, bağımsız bir gerçek olarak değil {cite:archnet site/1730}.

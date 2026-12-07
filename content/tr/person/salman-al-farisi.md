@@ -2,8 +2,8 @@
 id: person/salman-al-farisi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/salman-al-farisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/salman-al-farisi.md}
 ---
 
 ## Genel Bakış
@@ -80,3 +80,6 @@ Peygamber ona yazmasını emretti ve Sahabeler yazmasını tamamlamasına yardı
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta Salman'ın kendisine İslam'ın Salmanı dediği ve kökeninin İsfahanlı Medencileri olduğu belirtilir. Onu beden olarak güçlü, sağlam bir görüş sahibi ve kanunları bilen biri olarak tanımlar. Konfederasyon Savaşı sırasında Müslümanları siper kazmaya yönlendirmiştir; bu savaş Mühacir ile Ensar arasında soyu üzerine anlaşmazlıklara yol açmıştır. Peygamber, 'O bizden biridir, Ehl-Beyt'tir,' dedi ve ölümü 36 yılına tarihlendirilir {cite:islamenc 108/10189}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Salman al-Farsi" başlığı altında listeler ve "Önemli Kişiler" olarak sınıflandırır. Başlığı İngilizceye "Salmān al-Fārisi", Urduca'ya ise "Salman al-Farsi" olarak çevrilmiştir. {cite:terminologyenc 38548}

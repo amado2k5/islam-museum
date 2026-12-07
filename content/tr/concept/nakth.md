@@ -2,8 +2,8 @@
 id: concept/nakth
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nakth.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/nakth.md}
 ---
 ## Özet
 Dilbilimde 'nakhth', yapılan bir antlaşmanın veya sözleşmenin iptali anlamına gelirken, terminolojide antlaşmaların ve antlaşmaların iptali anlamına gelir. İslam hukuku tarafından yasaktır ve Kanunlaştırıcı, çok tanrılılar ahidi bozduğunda ahdi terk etmek için bir sebep olarak kullanmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16185} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16186}
@@ -20,3 +20,6 @@ Dilsel olarak 'nakth' 'nakth' sözünün sözlü bir isimidir; şöyle der: bir 
 **Geçici Otorite.** Kanun Koyucu, antlaşmayı bozmayı antlaşmanın reddi ve terk etmesi için bir sebep yaptı; putperestler ise dini kâr liderleriyle savaşmak ve antlaşmadan vazgeçmek için bir sebep olarak saldırdı ve bir halkın ihanet korkusunu da ahitlerini terk etmek için bir sebep haline getirdi; Allah'ın dediği gibi: 'Bir halktan ihanetten korkuyorsan, onlara da aynı şekilde dön.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16187}
 **Tartışmalı konular.** Hukukçular, ahidin ihlali haberdar edilmeden önce çürükçülerle savaşmaya başlanma, ateşkes halkının antlaşmanın iptali kararı ve zimmi halkının ahdi ihlali konusunda farklı görüşlere sahiptir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16187}
 **Yemini bozmak.** Kararı, yemin türlerine göre değişir: daldırma, laghw ve mu'kadda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16187}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami terimler ve sözlükler ansiklopedisi çevirisi bu maddeyi 'Nakath' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Rechanting/Breaching', Urduca'ya 'Nakat' (bozulmuş antlaşma) ve Endonezya'ya 'Pembatalan' olarak çevrilmiştir. {cite:terminologyenc 7103}

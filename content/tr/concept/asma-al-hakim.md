@@ -2,8 +2,8 @@
 id: concept/asma-al-hakim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-hakim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-hakim.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dok
 Kart, 'El-Hakim' adını emirlerinde ve yasalarında mükemmel bilgelik ve yaratıkları arasında mükemmel yargı olarak tanımlar. Anlamında El-Halimi, İbn Teymiyye, İbn El-Kayyim ve Sa'di'den alıntılar yapar ve onun Allah'ın yerleşik isimleri arasında olduğunu söyler, ancak En Güzel İsimler hakkında yazanların çoğu onu anmıştır {cite:islamenc 104/1585}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-228|2:228]]، [[passage/quran-6-18|6:18]] {cite:islamenc 104/1585}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "El-Hakim" başlığı altında listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "El-Hakım (Her Bilgin)", Urduca'ya "Hikmat Wala", Türkçeye "El-Hakîm" ve Endonezce'ye "El-Ḥakīm (Mahabijaksana)" olarak çevrilmiştir. {cite:terminologyenc 176609}
