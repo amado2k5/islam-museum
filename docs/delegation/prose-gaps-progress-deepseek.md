@@ -221,3 +221,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, packet `deepseek-leads-10` (4 pages).** Ninth anchored-lead batch; al-Maradi and Abd al-Qadir al-Shalabi skipped because their al-A'lam facts were already on the page.
 - **7 Dec 2026, packet `deepseek-thin-1` (4 pages).** First thin-page batch from the enrichment queue: two anchored-lead sections and the first Arabic pages for two person records that had none.
 - **7 Dec 2026, packet `deepseek-thin-2` (3 first pages).** Second thin-page batch from the enrichment queue.
+- **7 Dec 2026, packet `deepseek-thin-3` (3 first pages).** Third thin-page batch from the enrichment queue.
