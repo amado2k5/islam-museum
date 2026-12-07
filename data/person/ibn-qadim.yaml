@@ -13,5 +13,5 @@ wings: [people]
 died: { edtf: "865", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad" }
 relations:
   - { type: lived_in, target: place/baghdad, confidence: low, note: "Associated with بغداد per the record's own text; relation type pending review.", sources: [source/fihrist-ibn-al-nadim] }
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
