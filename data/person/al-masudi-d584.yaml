@@ -1,0 +1,11 @@
+id: person/al-masudi-d584
+class: person
+label: { ar: "المسعودي" }
+summary:
+  ar: "كان فقيهاً شافعياً وأديباً، ونسبته إلى جده مسعود. أقام على الأكثر في دمشق وبها توفي، وكان معلماً للملك الأفضل ابن السلطان صلاح الدين، وله شرح للمقامات الحريرية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: كانت إقامته، على الأكثر، في دمشق — vol. 6 p. 191", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: كانت إقامته، على الأكثر، في دمشق، وبها توفي. — vol. 6 p. 191", sources: [source/al-aalam] }

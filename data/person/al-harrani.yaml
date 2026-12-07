@@ -1,0 +1,11 @@
+id: person/al-harrani
+class: person
+label: { ar: "الحراني" }
+summary:
+  ar: "كان الحراني أديباً من الحنابلة ومن عدول بغداد، وله كتاب روضة الأدباء وشعر حسن."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-63" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/rudah-al-adba-2f38be07c3ba, note: "شاهد المصدر: له كتاب ⁦(روضة الأدباء)⁩ — vol. 6 p. 230", sources: [source/al-aalam] }
+  - { type: member_of, target: group/al-hanablah, note: "شاهد المصدر: الأزجي المعدل، أبو عبد الله: أديب، من الحنابلة. — vol. 6 p. 230", sources: [source/al-aalam] }

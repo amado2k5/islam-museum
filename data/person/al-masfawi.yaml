@@ -1,0 +1,10 @@
+id: person/al-masfawi
+class: person
+label: { ar: "المسفيوي" }
+summary:
+  ar: "محمد بن عثمان المسفيوي من أهل مراكش، ونسبته إلى مسفيوة من قبائلها، تولى رئاسة جامع ابن يوسف بها، وتوفي في مراكش."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-73" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-jamh-al-yusafih-bamrakash-fi-tasamaih-57d51c4dd932, note: "شاهد المصدر: ألف كتبا، منها (الجامعة اليوسفية بمراكش في تسعمائة سنة — vol. 6 p. 264", sources: [source/al-aalam] }

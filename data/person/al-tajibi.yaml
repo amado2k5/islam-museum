@@ -1,0 +1,11 @@
+id: person/al-tajibi
+class: person
+label: { ar: "التجيبي" }
+summary:
+  ar: "أندلسي من العلماء بالتراجم، ولد في لقنت ونشأ بأوريولة، ورحل إلى المشرق ثم استقر في تلمسان حتى وفاته. من كتبه معجم في تراجم شيوخه والبرنامج الأكبر والأصغر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-55" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/laqant, note: "شاهد المصدر: ولد في لقنت ⁦(من عمل مرسية)⁩ — vol. 6 p. 191", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/tlemcen, note: "شاهد المصدر: المرسي نزيل تلمسان، أبو عبد الله: من العلماء بالتراجم. — vol. 6 p. 191", sources: [source/al-aalam] }

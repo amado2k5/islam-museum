@@ -1,0 +1,10 @@
+id: person/al-sijistani
+class: person
+label: { ar: "السجستاني" }
+summary:
+  ar: "كان السجستاني مفسراً مقيماً في بغداد، واشتهر بكتابه غريب القرآن الذي صنفه في خمس عشرة سنة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-73" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/gharib-al-qaran-3d6b0a567f39, note: "شاهد المصدر: اشتهر بكتابه ⁦(غريب القرآن - ط)⁩ — vol. 6 p. 268", sources: [source/al-aalam] }

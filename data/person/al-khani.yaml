@@ -1,0 +1,13 @@
+id: person/al-khani
+class: person
+label: { ar: "الخاني" }
+summary:
+  ar: "ولد الخاني في خان شيخون ونشأ بحماة، وانتقل إلى دمشق سنة 1241 واستقر بها. له كتاب البهجة السنية في آداب الطريقة النقشبندية، وكتاب السعادة الأبدية فيما جاء به النقشبندية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-67" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/khan-shikhun, note: "شاهد المصدر: ولد في خان شيخون — vol. 6 p. 242", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: وانتقل إلى دمشق سنة 1241 فاستقر، وتوفي بها — vol. 6 p. 242", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-bahjah-al-sanih-fi-adab-al-tariqh-al-f3e8e4d7c14e, note: "شاهد المصدر: له ⁦(البهجة السنية في آداب الطريقة النقشبندية - ط)⁩ — vol. 6 p. 242", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-sadh-al-abdih-fima-ja-bah-al-naqshabn-e6406e3ac82a, note: "شاهد المصدر: و ⁦(السعادة الأبدية فيما جاء به النقشبندية - ط)⁩ — vol. 6 p. 242", sources: [source/al-aalam] }

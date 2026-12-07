@@ -1,0 +1,11 @@
+id: person/al-mansur-al-ayyubi
+class: person
+label: { ar: "المنصور الأيوبي" }
+summary:
+  ar: "هو محمد بن عثمان بن يوسف بن أيوب، الملك المنصور، ناصر الدين، ثالث ملوك الدولة الأيوبية بمصر. أجلس على العرش سنة 595 هـ، وتولى قراقوش إدارة الأعمال، ثم تغلب عليه عمه العادل فخلعه وولي السلطنة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-72" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/cairo, note: "شاهد المصدر: ولد بالقاهرة، وأجلس على سرير الملك في غد — vol. 6 p. 261", sources: [source/al-aalam] }
+  - { type: ruler_of, target: polity/ayyubid-dynasty, note: "شاهد المصدر: ثالث ملوك الدولة الأيوبية بمصر — vol. 6 p. 261", sources: [source/al-aalam] }

@@ -1,0 +1,12 @@
+id: person/al-kwayy
+class: person
+label: { ar: "الكويي" }
+summary:
+  ar: "فاضل باحث من أهل كويسنجق بالعراق، انتقل إلى الموصل فكان من أعضاء مجلس الولاية، ثم من أعضاء مجلس التأسيس العراقي ببغداد، وتوفي في كويسنجق."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-69" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/kuisnajq, note: "شاهد المصدر: من أهل ⁦(كويسنجق)⁩ بالعراق — vol. 6 p. 245", sources: [source/al-aalam] }
+  - { type: died_in, target: place/kuisnajq, note: "شاهد المصدر: وتوفي في كويسنجق — vol. 6 p. 245", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/mosul, note: "شاهد المصدر: وانتقل إلى الموصل — vol. 6 p. 245", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/ibn-israil
+class: person
+label: { ar: "ابن إسرائيل" }
+summary:
+  ar: "كان فاضلاً من أهل حضرموت، وله كتاب شذور الإبريز في تفسير غريب القرآن، وكتاب المشمة النفاحة في علم المساحة، ورسالة في القهوة ونظم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-60" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-mashmah-al-nafahh-d71228272aee, note: "شاهد المصدر: و ⁦(المشمة النفاحة)⁩ في علم المساحة — vol. 6 p. 212", sources: [source/al-aalam] }

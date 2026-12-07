@@ -1,0 +1,14 @@
+id: person/ibn-al-zawak
+class: person
+label: { ar: "ابن الزواك" }
+summary:
+  ar: "ابن الزواك، من أفاضل الزيدية، ولد ببندر الحديدة وتولى الفتوى والتدريس في حياة شيوخه. صنف حواشي على بهجة المحافل وتفسير الجلالين وعدة الحصن الحصين، وكان له معرفة بالتصوف ونظم وأراجيز. توفي بالزيدية شمالي الحديدة، والزواك لقب أحد جدوده."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-68" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/al-hadidh, note: "شاهد المصدر: ولد ببندر الحديدة — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: died_in, target: place/al-zidih, note: "شاهد المصدر: توفي بالزيدية، شمالي الحديدة — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: authored, target: work/huashi-ali-bahjah-al-mahafl-ebf50009c276, note: "شاهد المصدر: وصنف حواشي على ⁦(بهجة المحافل)⁩ للعامري — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: authored, target: work/huashi-ali-tafsir-al-jalalin-caeac6670833, note: "شاهد المصدر: و ⁦(تفسير الجلالين)⁩ — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: authored, target: work/huashi-ali-dh-al-hasn-al-hasin-4d1cfdc1d17c, note: "شاهد المصدر: و ⁦(عدة الحصن الحصين)⁩ — vol. 6 p. 244", sources: [source/al-aalam] }

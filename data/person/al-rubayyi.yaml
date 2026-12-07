@@ -1,0 +1,10 @@
+id: person/al-rubayyi
+class: person
+label: { ar: "الربعي" }
+summary:
+  ar: "كان مؤرخاً من حفاظ الحديث ومحدث دمشق وابن قاضيها. له تصانيف منها أخبار ابن أبي ذئب وهشام بن شعبة، وتاريخ مولد العلماء ووفياتهم، ووصايا العلماء عند حضور الموت."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-62" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: كان محدث دمشق وابن قاضيها — vol. 6 p. 225", sources: [source/al-aalam] }

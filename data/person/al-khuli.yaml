@@ -1,0 +1,13 @@
+id: person/al-khuli
+class: person
+label: { ar: "الخولي" }
+summary:
+  ar: "كان الخولي من علماء الشريعة في مصر، وُلد في الحامول التابعة للمنفوية وتخرج بها. ألّف كتباً منها مفتاح السنة أو تاريخ فنون الحديث، والأدب النبوي، وإصلاح الوعظ الديني."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-59" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/al-hamul, note: "شاهد المصدر: ولد في ⁦(الحامول)⁩ من أعمال المنوفية — vol. 6 p. 209", sources: [source/al-aalam] }
+  - { type: authored, target: work/maftah-al-sanh-au-tarikh-fanun-al-hadith-a992a039756d, note: "شاهد المصدر: له كتب، منها ⁦(مفتاح السنة أو تاريخ فنون الحديث - ط)⁩ — vol. 6 p. 209", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-adb-al-nabui-0c3f76f8455a, note: "شاهد المصدر: و ⁦(الأدب النبوي - ط)⁩ — vol. 6 p. 209", sources: [source/al-aalam] }
+  - { type: authored, target: work/aslah-al-wz-al-dini-db637d0e9afa, note: "شاهد المصدر: و ⁦(إصلاح الوعظ الديني - ط)⁩ — vol. 6 p. 209", sources: [source/al-aalam] }

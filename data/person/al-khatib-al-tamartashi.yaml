@@ -1,0 +1,13 @@
+id: person/al-khatib-al-tamartashi
+class: person
+label: { ar: "الخطيب التمرتاشي" }
+summary:
+  ar: "هو محمد بن عبد الله بن أحمد، الحنفي المذهب، من أهل غزة، مولده ووفاته فيها. يُعدّ شيخ الحنفية في عصره، ومن كتبه تنوير الأبصار في الفقه، ومنح الغفار على الأحكام، وعقد الجواهر النيرات في فضائل الصحابة العشرة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-66" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/gaza, note: "شاهد المصدر: من أهل غزة، مولده ووفاته فيها — vol. 6 p. 239", sources: [source/al-aalam] }
+  - { type: authored, target: work/tanuir-al-absar-288af55f3458, note: "شاهد المصدر: من كتبه ⁦(تنوير الأبصار - ط)⁩ فقه — vol. 6 p. 239", sources: [source/al-aalam] }
+  - { type: authored, target: work/manh-al-ghafar-c3320f5fa49b, note: "شاهد المصدر: و ⁦(منح الغفار- على الأحكام)⁩ — vol. 6 p. 239", sources: [source/al-aalam] }
+  - { type: authored, target: work/qd-al-juahr-al-nirat-5372816e486d, note: "شاهد المصدر: و ⁦(عقد الجواهر النيرات - خ)⁩ في فضائل الصحابة العشرة — vol. 6 p. 240", sources: [source/al-aalam] }

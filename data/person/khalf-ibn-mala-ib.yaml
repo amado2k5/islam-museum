@@ -1,0 +1,10 @@
+id: person/khalf-ibn-mala-ib
+class: person
+label: { ar: "خلف بن ملاعب" }
+summary:
+  ar: "كان خلف بن ملاعب مقيماً في حمص، وأرسل شرف الدولة وزيره إليه ليجعله بين دمشق وتاج الدولة."
+provenance: { layer: own-research, source: "Muhammad Kurd Ali, Khitat al-Sham", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-khitat-sham-kurd-ali-5" }
+sources: [source/khitat-sham-kurd-ali-1925]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/homs, note: "شاهد المصدر: خلف بن ملاعب المقيم بحمص — vol. 1 p. 266", sources: [source/khitat-sham-kurd-ali-1925] }

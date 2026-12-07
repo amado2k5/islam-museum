@@ -1,0 +1,10 @@
+id: person/al-maliki
+class: person
+label: { ar: "المالقي" }
+summary:
+  ar: "كان المالقي قاضيًا من أهل مالقة تعلم بها، وولي قضاء غرناطة سنة 515. له كتاب المؤنس في الوحدة والموقظ من سنة الغفلة، وقال النباهي إنه حسن في الزهد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-63" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/malaga, note: "شاهد المصدر: من أهل مالقة — vol. 6 p. 228", sources: [source/al-aalam] }

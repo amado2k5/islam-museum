@@ -1,0 +1,12 @@
+id: person/muhammad-al-hamdani
+class: person
+label: { ar: "محمد الهمذاني" }
+summary:
+  ar: "كان محمد الهمذاني من أهل الكاظمين ببغداد، وألف أرجوزة عصمة الأذهان في المنطق، ومجموعة إجازات مشايخه في كتاب الشجرة المورقة، ورسالة غير تامة اسمها الأسنة، وأرجوزة في تاريخ سلاطين تركيا العثمانيين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-71" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/smah-al-adhhan-d8767be3efef, note: "شاهد المصدر: منها ⁦(عصمة الأذهان - ط)⁩ أرجوزة في المنطق — vol. 6 p. 258", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-shajrah-al-muraqh-63743f3b18bf, note: "شاهد المصدر: و ⁦(الشجرة المورقة)⁩ مجموعة إجازات مشايخه — vol. 6 p. 258", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarikh-salatin-tarkia-al-thmaniin-d870864afd7a, note: "شاهد المصدر: و ⁦(تاريخ سلاطين تركيا العثمانيين)⁩ أرجوزة — vol. 6 p. 258", sources: [source/al-aalam] }

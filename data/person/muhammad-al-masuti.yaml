@@ -1,0 +1,12 @@
+id: person/muhammad-al-masuti
+class: person
+label: { ar: "محمد المسوتي" }
+summary:
+  ar: "محمد المسوتي فاضل حلبي المولد والوفاة، له إلمام بالأدب، وكان شديد التنديد بالدخان والمدخنين. ألف رسالة تبصرة الإخوان في بيان أضرار الدخان، ومنظومتين هما عقود الجواهر الحسان في بيان حرمة التبغ، والإيضاح والتبيين في حرمة التدخين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-69" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tabsarh-al-akhuan-fi-bian-adrar-dd8834d6e5f7, note: "شاهد المصدر: وألف في ذلك رسالة سماها (تبصرة الإخوان في بيان أضرار — vol. 6 p. 244", sources: [source/al-aalam] }
+  - { type: authored, target: work/qud-al-juahr-al-hasan-fi-bian-harmah-al-6b340a764d44, note: "شاهد المصدر: ومنظومة سماها ⁦(عقود الجواهر الحسان في بيان حرمة التبغ المشهور بالدخان - ط)⁩ — vol. 6 p. 245", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-aidah-walatbiin-fi-harmah-al-tadkhin-841b1f7c76b4, note: "شاهد المصدر: و ⁦(الإيضاح والتبيين في حرمة التدخين - خ)⁩ منظومة — vol. 6 p. 245", sources: [source/al-aalam] }
