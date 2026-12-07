@@ -42,7 +42,7 @@ relations:
   - { type: participated_in, target: event/sanjar-qara-khitai-defeat-536, note: "the event record's sides field names this commander (event/sanjar-qara-khitai-defeat-536)", sources: [source/shadharat-dhahab] }
   - { type: born_in, target: place/sinjar, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q955690)" }
   - { type: died_in, target: place/merv, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q193325)" }
-  - { type: buried_in, target: building/sultan-sanjar-mausoleum, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q4273784)" }
-sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434, source/nomisma, source/biblissima]
+  - { type: buried_in, target: building/sultan-sanjar-mausoleum, sources: [source/wikidata, source/archnet-sultan-sanjar-mausoleum], note: "Wikidata P119 confirmed by the Archnet record for the mausoleum (site 3954), which names him dedicatee" }
+sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434, source/nomisma, source/biblissima, source/archnet-sultan-sanjar-mausoleum]
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
