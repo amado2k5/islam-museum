@@ -13,7 +13,7 @@ wings: [people]
 died: { edtf: "840", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abi Usaybi'a" }
 relations:
   - { type: lived_in, target: place/samarra, sources: [source/fihrist-ibn-al-nadim] }
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status:
   review: published
   completeness: 3
