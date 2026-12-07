@@ -1,19 +1,23 @@
 ---
 id: person/dhu-al-bijadayn
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/dhu-al-bijadayn.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-fix-4, source: "the record's own cited sources (Ibn Hisham, al-A'lam)" }
 ---
+
 ## موجز
-عبد الله ذو البيجدين الموزني؛ توفي في حملة التبوك ودفنه النبي بيديه في قبره ليلا، بحضور أبو بكر وعمر، حسب رواية ابن مسعود. {cite:ibn-hisham-saqqa 4/171}
+
+عبد الله ذو البجادين المزني؛ توفي في حملة تبوك، ودفنه النبي بيديه في قبره ليلاً، بحضور أبي بكر وعمر، حسب رواية ابن مسعود. {cite:ibn-hisham-saqqa 4/171}
 
 ## في غزوة تبوك
-يسميه ابن إسحاق "عبد الله ذو البيجدين الموزني"، قائلا إنه توفي في حملة التبوك، وحفر له قبر ونزل إليه النبي وسلم. {cite:ibn-hisham-saqqa 4/171} يشرح ابن هشام سبب تسميته ذو البيجدين ⁦("الذي يرتدي الثوبين الممزقين")⁩. {cite:ibn-hisham-saqqa 4/172}
+
+يسميه ابن إسحاق «عبد الله ذو البجادين المزني»، ويقول إنه توفي في حملة تبوك، وحفر له قبراً ونزل إليه النبي وسلم. {cite:ibn-hisham-saqqa 4/171} ويشرح ابن هشام سبب تسميته ذو البجادين. {cite:ibn-hisham-saqqa 4/172}
+
+## نسبه
+
+هو عبد الله بن عبد نهم بن عفيف المزني. {cite:al-aalam vol. 4 p. 101} وذكر الزركلي أنه اتخذ بجاداً يستتر به بعد أن جرد من ثيابه. {cite:al-aalam vol. 4 p. 101}
 
 ## القبيلة
-ابن إسحاق يروي نسبه: من مزينة. {cite:ibn-hisham-saqqa 4/171}
 
-## ملاحظات المصدر والتمريض
-- تفسير التسمية يأتي من ابن هشام، وليس من ابن إسحاق ⁦(ص. 172)⁩.
-- النص لا يذكر نسبه الكامل.
+ابن إسحاق يروي نسبه: من مزينة. {cite:ibn-hisham-saqqa 4/171}

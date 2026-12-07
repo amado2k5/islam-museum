@@ -1,18 +1,19 @@
 ---
 id: person/ibn-qadim
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibn-qadim.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-fix-4, source: "the record's own cited sources (Ibn al-Nadim, al-A'lam)" }
 ---
 
-## نظرة عامة
-أبو جعفر محمد بن قادم، أحد رفاق الفراء، الذي علم المعتز قبل أن يصبح خليفة. {cite:fihrist-ibn-al-nadim p.201-202}
+## التعريف
 
-## روايته
-يروي ابن النديم أنه عندما أصبح المعتز خليفة، أرسل إليه. وجده الرسول رجلا مسنا في المنزل. كان المعتز قد حمل ضغينة ضده بسبب شدة انضباطه، فخاف غضب الخليفة المفاجئ، وودع عائلته وخرج ولم يعد إليهم. كان ذلك في عام 251 ه. {cite:fihrist-ibn-al-nadim p.201-202}
+أبو جعفر محمد بن قادم، مؤدب من أهل بغداد، وأحد رفاق الفراء. {cite:al-aalam vol. 6 p. 222}
 
-## أعماله
-ينسب إليه ابن النديم *الكافي في النهو* ⁦(الكاف في القواعد)⁩ و*غريب الحديث* ⁦(الحديث الغامض)⁩. {cite:fihrist-ibn-al-nadim p.201-202}
+## تعليمه المعتز
 
-لإدخال المعتز نفسه، انظر [[person/al-mutazz|المعتز]].
+كان يعلم المعتز قبل أن يلي الخلافة. {cite:al-aalam vol. 6 p. 222} يروي ابن النديم أنه لما أصبح المعتز خليفة أرسل إليه، فوجده الرسول شيخاً كبيراً في بيته، وكان المعتز قد حمل عليه بسبب شدة انضباطه، فخاف غضب الخليفة وودع أهله وخرج ولم يعد إليهم، وكان ذلك سنة 251هـ. {cite:fihrist-ibn-al-nadim p.201-202}
+
+## مؤلفاته
+
+من كتبه «الكافي» في النحو، و«غريب الحديث». {cite:al-aalam vol. 6 p. 222}
