@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Three records that had no Arabic page get their first from their own cited data: Chand Bibi (Ahmadnagar's regent against Akbar, 1550–1599), Rabih ibn al-Zubayr (the Sudanese commander of the Chad war state, killed in 1900 at Kousséri) and Henry Corbin (the French orientalist of Iranian philosophy, 1903–1978).
 - Three records that had no Arabic page get their first from their own cited data: Ahmad Osmanzade Taib (the Ottoman biographer poisoned in Cairo, 1724), Ibrahim Efendi (Eğridere 1591 to Istanbul 1655) and Umm al-Fadl Lubaba al-Kubra (the second woman to accept Islam and the mother of Ibn Abbas).
 - Three records that had no Arabic page get their first from their own cited data: Sher Shah Suri (the Suri state and Kalinjar 1545), Asaf Jah I (Hyderabad and Palkhed 1728) and Sultan Walad (Rumi's son and the Mevlevi succession).
 - Two person pages gain an al-A'lam section — Sallam ibn Ziyad (the two-month break of the Khurasan bay'a and al-Muhallab) and Salmawayh ibn Bunan (al-Mu'tasim's physician in 218) — and two records that had no Arabic page get their first from their own cited data: Hamdallah Mustawfi (Qazvin, Nuzhat al-Qulub) and Bahadur Shah I (1643 Burhanpur to 1712 Lahore).
