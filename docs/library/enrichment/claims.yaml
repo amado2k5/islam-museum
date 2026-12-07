@@ -1556,7 +1556,8 @@ claims:
     class: building
     slugs: [eski-imaret-mosque, gul-mosque-istanbul, kalenderhane-mosque]
     agent: "Devin (SWE-2 High, prose-gaps lane worker)"
-    state: claimed
+    state: done
+    pr: 9913
     date: "2026-12-07"
     note: "Arabic pages from Archnet site records read in a real browser; source records source/archnet-<slug> created per site; plus Khitat al-Sham sections on place/aleppo, place/homs, place/damascus"
   - id: c-20261206-deepseek-leads-7
@@ -1567,3 +1568,11 @@ claims:
     state: done
     date: "2026-12-06"
     note: "sections from the entry each record's page anchors"
+  - id: c-20261207-devin-enrich-building-batch9
+    gap: prose.missing.ar
+    class: building
+    slugs: [turbat-mawlana-konya, sultan-sanjar-mausoleum, qutb-shahi-tombs]
+    agent: "Devin (SWE-2 High, prose-gaps lane worker)"
+    state: claimed
+    date: "2026-12-07"
+    note: "queue shard stale: the archnet-sourced buildings already had batch-6 pages; appended new sections to turbat-mawlana-konya, sultan-sanjar-mausoleum, qutb-shahi-tombs from the same Archnet records; confirmed/added buried_in edges on person/jalal-al-din-rumi, person/sanjar, person/abdullah-qutb-shah; plus Khitat al-Sham sections on place/raqqa, al-ruha, nasibin, constantinople, levant, askalan"
