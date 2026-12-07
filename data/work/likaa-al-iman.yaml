@@ -26,6 +26,7 @@ delivered: { by: person/muhammad-mutawalli-al-shaarawi }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
   - { type: about, target: concept/talaq, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
   - { type: about, target: concept/zakat, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
   - { type: about, target: concept/madhhab, sources: [source/assabile-muhammad-metwally-al-shaarawy] }

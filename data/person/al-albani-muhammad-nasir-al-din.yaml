@@ -21,6 +21,8 @@ themes: [scripture-and-its-sciences]
 periods: [period/contemporary-era]
 regions: [levant-iraq]
 relations:
+  - { type: authored, target: work/silsilat-al-ahadith-al-sahiha, sources: [source/silsila-sahiha-maarif-v1] }
+  - { type: authored, target: work/sahih-al-jami-al-saghir, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: authored, target: work/daif-al-jami-al-saghir, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: lived_in, target: place/damascus, sources: [source/wikipedia-al-albani-muhammad-nasir-al-din-en] }
   - { type: lived_in, target: place/amman, sources: [source/wikipedia-al-albani-muhammad-nasir-al-din-en] }

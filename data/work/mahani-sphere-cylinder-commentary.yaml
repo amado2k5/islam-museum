@@ -10,3 +10,5 @@ wings: [words, ideas]
 sources: [source/mahani-mactutor, source/tdv-mahani-fazlioglu, source/dold-samplonius-mahani-dsb]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b80", source: "Actual secondary body/work list; descriptive short title based on TDV Sharh Kitab fi al-kura wa-l-ustuwana, not an inspected title page, manuscript or autograph." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mahani-mactutor] }

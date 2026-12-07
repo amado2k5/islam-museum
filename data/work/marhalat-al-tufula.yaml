@@ -17,6 +17,7 @@ composed: { edtf: "1937", hijri: "1356", calendar: gregorian, precision: year, s
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath 7/32 (year seven, book thirty-two), first edition, 1447 AH / 2025 CE, Cairo, 118 pp., 17.5 x 25 cm, legal deposit 2025/30682, ISBN 978-977-205-752-8; edited from the author's autograph (Library of the Faculty of Arabic Language, special no. 312, general no. 375, 97 pages), with a foreword by Muhammad Abd al-Dayim al-Jundi"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/marhalat-al-tufula-azhar-2025] }
   - { type: about, target: concept/tarbiya, sources: [source/marhalat-al-tufula-azhar-2025] }
   - { type: mentions, target: concept/fitra, sources: [source/marhalat-al-tufula-azhar-2025] }
   - { type: mentions, target: person/al-ghazali-abu-hamid, note: "His view of the child's innate disposition, from the Ihya', quoted through Sharaf al-Din Khattab (p. 56).", sources: [source/marhalat-al-tufula-azhar-2025] }

@@ -26,3 +26,5 @@ provenance:
   run: ocr-harvest-2026-11-04
 sources: [source/mm-lughz-al-hayat-awda-1986, source/mm-lughz-al-mawt-awda-1972]
 status: { review: published, completeness: 3, generated_by: "Claude Code (OCR-harvest worker G)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mm-lughz-al-hayat-awda-1986] }

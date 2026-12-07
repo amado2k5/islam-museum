@@ -55,6 +55,7 @@ occupations:
     note: "merge-map link from role 'professor', Job Browser linking wave"
     sources: [source/wikipedia-seyed-hossein-nasr-en, source/wikidata-seyed-hossein-nasr, source/ajis-nasr-shia, source/wikidata]
 relations:
+  - { type: authored, target: work/study-quran, sources: [source/cnn-study-quran-2015] }
   - { type: born_in, target: place/tehran, sources: [source/wikidata-seyed-hossein-nasr], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3616)" }
   - { type: authored, target: work/islam-religion-history-civilization-nasr, note: "author of the work Islam: Religion, History, and Civilization; the work record's authors field names this record", sources: [source/openlibrary-islam-religion-history-civilization-2002, source/memphis-catalog-nasr-islam, source/archive-org-islam-religion-history-civilization-2003] }
   - { type: authored, target: work/islamic-art-and-spirituality-nasr, note: "author of the work Islamic Art and Spirituality; the work record's authors field names this record", sources: [source/openlibrary-islamic-art-and-spirituality-1987, source/google-books-islamic-art-and-spirituality] }

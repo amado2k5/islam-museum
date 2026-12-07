@@ -19,6 +19,7 @@ themes: [zakat-and-sadaqa, non-muslim-minorities-under-muslim-rule, laws-of-war-
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/letter-of-himyar-kings, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: group/himyar, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/muadh-ibn-jabal, sources: [source/ibn-hisham-saqqa] }

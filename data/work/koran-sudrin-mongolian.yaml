@@ -20,6 +20,7 @@ composed: { edtf: "2020", hijri: "1441", calendar: gregorian, precision: year, s
 editions:
   - "Koran Sudrïn. Ankara: Turkish Presidency of Religious Affairs (Diyanet), 2020, distributed free of charge"
 relations:
+  - { type: wrote_in, target: language/mongolian, sources: [source/gloqur-koran-sudrin-mongolian] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-koran-sudrin-mongolian] }
 sources: [source/gloqur-koran-sudrin-mongolian]
 provenance:

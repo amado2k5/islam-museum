@@ -21,6 +21,7 @@ summary:
 born: { edtf: "1929", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Official Biography / al-Zirikli" }
 died: { edtf: "2001", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Official Biography / al-Zirikli" }
 relations:
+  - { type: authored, target: work/sharh-riyad-al-salihin-uthaymin, sources: [source/uthaymin-sharh-riyad-vol5] }
   - { type: lived_in, target: place/unaizah, sources: [source/uthaymin-sharh-riyad-vol5, source/al-diya-al-lami-uthaymin-thurayya-2019, source/wikipedia-king-faisal-prize-en] }
   - { type: student_of, target: person/abd-al-rahman-ibn-nasir-al-sadi, sources: [source/al-diya-al-lami-uthaymin-thurayya-2019], note: "يسميه شيخه، وخلفه في خطابة جامع عنيزة، الضياء اللامع ج1 ص 8" }
   - { type: authored, target: work/al-diya-al-lami, sources: [source/al-diya-al-lami-uthaymin-thurayya-2019] }

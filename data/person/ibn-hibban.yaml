@@ -44,6 +44,7 @@ occupations:
     note: "merge-map link from role 'qadi', Job Browser linking wave 32"
     sources: [source/wafayat-ayan, source/mizan-itidal-bijawi-v3, source/sahih-ibn-hibban-shakir-maarif-v1, source/openiti-corpus, source/wikidata]
 relations:
+  - { type: authored, target: work/sahih-ibn-hibban, sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - { type: lived_in, target: place/bust, sources: [source/mizan-itidal-bijawi-v3] }
   - { type: lived_in, target: place/nishapur, sources: [source/mizan-itidal-bijawi-v3] }
   - { type: lived_in, target: place/samarqand, sources: [source/mizan-itidal-bijawi-v3] }

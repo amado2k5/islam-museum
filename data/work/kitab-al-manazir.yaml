@@ -29,3 +29,5 @@ provenance:
   extensions:
     - { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b75", source: "Append-only vision-synthesis explanation from selected Smith2001VolIintroduction xviii–xix,lii–lxiv throughopeninglxiv and visualfigure8lix. Preserves original draft status,editor attribution,edition details and fields;not a complete Arabic/Latin/translation reading." }
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5 (library-expansion); structure from editor's preface, OCR" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/manazir-sabra-1983] }

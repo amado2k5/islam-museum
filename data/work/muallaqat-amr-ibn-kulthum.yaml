@@ -21,3 +21,5 @@ provenance: { layer: own-research, source: "الزوزني، شرح المعلق
 openiti_uri: "0001CamrIbnKulthum.Mucallaqa"
 sources: [source/sharh-muallaqat-sab-zawzani-1921, source/openiti-corpus]
 status: { review: published, completeness: 2 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sharh-muallaqat-sab-zawzani-1921] }

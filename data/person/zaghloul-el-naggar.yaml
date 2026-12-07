@@ -44,6 +44,7 @@ faith:
     note: "Wikidata gives his religion only as Islam, and neither Wikipedia article read names a school (madhhab or creed). The Arabic article says he was refused a university post for membership of the Muslim Brotherhood, which is a political affiliation, not a school, and is not counted. Not recorded as sunni until two independent sources name a school (publication-standard faith rule), following the person/ragheb-al-sergani precedent."
     sources: [source/wikipedia-zaghloul-el-naggar-ar, source/wikipedia-zaghloul-el-naggar-en, source/wikidata-zaghloul-el-naggar]
 relations:
+  - { type: authored, target: work/wa-yatafakkarun, sources: [source/assabile-zaghloul-el-naggar] }
   - { type: authored, target: work/el-hadara-el-nabaouia, sources: [source/assabile-zaghloul-el-naggar] }
   - { type: died_in, target: place/amman, sources: [source/wikidata-zaghloul-el-naggar, source/wikipedia-zaghloul-el-naggar-ar, source/wikipedia-zaghloul-el-naggar-en] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-zaghloul-el-naggar-ar] }

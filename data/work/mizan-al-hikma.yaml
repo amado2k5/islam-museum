@@ -37,3 +37,5 @@ provenance:
   run: inventions-w2-24
   source: "Hall's DSB article sections on the Kitab Mizan al-Hikma; Khanikoff 1859; Penn LJS386 catalogue record"
 status: { review: published, completeness: 2 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/khazini-hall-dsb] }

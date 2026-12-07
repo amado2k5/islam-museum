@@ -25,3 +25,5 @@ provenance:
   model: "SWE-2 Medium"
   run: explorer-al-raghib-1
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/encyclopaedia-of-islam-2] }

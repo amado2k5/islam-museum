@@ -18,6 +18,7 @@ themes: [spirituality-and-sufism, worship-and-the-pillars]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: mentions, target: concept/dhikr, sources: [source/miftah-al-falah-saada-1332] }
   - { type: mentions, target: person/al-ghazali-abu-hamid, sources: [source/miftah-al-falah-saada-1332] }
   - { type: mentions, target: person/abu-al-hasan-al-shadhili, sources: [source/miftah-al-falah-saada-1332] }

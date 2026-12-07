@@ -19,6 +19,7 @@ composed: { edtf: "2010", hijri: "1431", calendar: gregorian, precision: year, s
 editions:
   - "My First Al-Qur'an (MyFA). Bandung: Syaamil (Sygma Group), 2010; the mushaf in two volumes and the translation with supplements in two volumes; sold with an e-pen"
 relations:
+  - { type: wrote_in, target: language/indonesian, sources: [source/gloqur-myfa-syaamil] }
   - { type: translation_of, target: work/quran, sources: [source/gloqur-myfa-syaamil] }
 sources: [source/gloqur-myfa-syaamil]
 provenance:

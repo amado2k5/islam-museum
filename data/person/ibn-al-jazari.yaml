@@ -21,6 +21,7 @@ regions: [levant-iraq, anatolia-balkans, persia-central-asia]
 born: { edtf: "1350-12-26~", hijri: "0751-09-25", calendar: julian, precision: day, status: tradition, derived: true, note: "ولد بدمشق ليلة السبت خامس وعشرين رمضان 751 {cite:shadharat-dhahab p. 204}", sources: [source/shadharat-dhahab] }
 died: { edtf: "1429-12~", hijri: "0833-03", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بشيراز في ربيع الأول 833 ودفن بمدرسته {cite:shadharat-dhahab p. 206}", sources: [source/shadharat-dhahab] }
 relations:
+  - { type: authored, target: work/tayyibat-al-nashr, sources: [source/al-aalam] }
   - { type: authored, target: work/ghayat-al-nihaya-fi-tabaqat-al-qurra, sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: authored, target: work/al-nashr-fi-al-qiraat-al-ashr, sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: authored, target: work/al-durra-al-madiyya, note: "the work record's authors field names this record", sources: [source/al-aalam, source/nashr-dahman-damascus-1345-v1, source/tayyibat-nashr-zabi-2015] }

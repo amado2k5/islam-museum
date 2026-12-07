@@ -28,6 +28,8 @@ regions: [egypt-nile]
 periods: [period/contemporary-era]
 born: { edtf: "1951-02-08", calendar: gregorian, precision: day, note: "Wikidata Q7959185 (day precision) and both Wikipedia articles give 8 February 1951.", sources: [source/wikidata-wagdy-ghoneim, source/wikipedia-wagdy-ghoneim-ar, source/wikipedia-wagdy-ghoneim-en] }
 relations:
+  - { type: authored, target: work/solok-al-muslim-al-multazim, sources: [source/assabile-wagdy-ghoneim] }
+  - { type: authored, target: work/sharh-mabadii-el-tawheed, sources: [source/assabile-wagdy-ghoneim] }
   - { type: authored, target: work/imaneat, sources: [source/assabile-wagdy-ghoneim] }
   - { type: authored, target: work/ghazawat-el-nabi, sources: [source/assabile-wagdy-ghoneim] }
   - { type: authored, target: work/el-souloukeyat, sources: [source/assabile-wagdy-ghoneim] }

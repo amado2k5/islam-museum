@@ -10,3 +10,5 @@ wings: [words, ideas]
 sources: [source/tdv-mahani-fazlioglu, source/dold-samplonius-mahani-dsb, source/nayrizi-mactutor]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b81", source: "Actual TDV named work and DSB discussion. No manuscript collation, automatic alias merge or assumption that three reported ratio texts are identical/distinct settled by us." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tdv-mahani-fazlioglu] }
