@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Three last anchored-lead additions: al-Zirikli's account of the first edition of al-A'lam and its expansion; Sharif Abu Ja'far's severity against the innovators and his release after public pressure; Muhammad ibn al-Qasim's deposition by Sulayman and his chained transport from Sind.
 - Mudrika ibn Ilyas gains the al-A'lam account of his name and the settlements of Banu Mudrika in Tihama, Arafat and Urna; Maqil ibn Qays gains the Banu Najiya campaign in Ahwaz; Faysal ibn Turki gains the unification of Najd, the move from al-Ahsa to Riyadh and the battle.
 - Harthama ibn Ayan gains the al-A'lam account of his governorship of Egypt, the Qayrawan, Tihart, the Monastir and Tripoli's wall, Khurasan in 181 and his move to al-Ma'mun; Ibn Abi al-Hadid's biography gains his service in the sultanic chanceries and his standing with Ibn al-Alqami.
 - Three records that had no Arabic page get their first from their own cited data: Aloys Musil (the Czech explorer of Qusayr Amra and the Umayyad desert castles, 1868–1944), Jamal al-Khalwati (the founder of the Cemaliyye branch of the Khalwatiyya, d. 1494) and Shah Mahmud Nishapuri (the Safavid nasta'liq calligrapher, d. 972/1565 at Mashhad).
