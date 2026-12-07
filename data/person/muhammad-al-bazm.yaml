@@ -1,0 +1,14 @@
+id: person/muhammad-al-bazm
+class: person
+label: { ar: "محمد البزم" }
+summary:
+  ar: "محمد البزم شاعر وأديب دمشقي المولد والوفاة وعراقي الأصل، وأحد أعضاء المجمع العلمي العربي بدمشق. درّس العربية في المدارس بدمشق أكثر من عشرين عاماً، وكان واسع المعرفة باللغة وكثير الحفظ من الشعر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-76" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-majm-al-lmi-al-rbi, note: "شاهد المصدر: من أعضاء المجمع العلمي العربي بدمشق — vol. 7 p. 91", sources: [source/al-aalam] }
+  - { type: student_of, target: person/abd-al-qadar-badran, note: "شاهد المصدر: على الأخذ عن بعض العلماء كالشيخ عبد القادر بدران — vol. 7 p. 91", sources: [source/al-aalam] }
+  - { type: student_of, target: person/jamal-al-din-al-qasimi, note: "شاهد المصدر: والسيد جمال الدين القاسمي — vol. 7 p. 91", sources: [source/al-aalam] }
+  - { type: authored, target: work/diuan-shr-138f86ac483f, note: "شاهد المصدر: له ⁦(ديوان شعر - ط)⁩ في مجلدين — vol. 7 p. 91", sources: [source/al-aalam] }
+  - { type: authored, target: work/kalmat-fi-shra-damshaq-3de64d250e75, note: "شاهد المصدر: و ⁦(كلمات في شعراء دمشق - ط)⁩ رسالة — vol. 7 p. 91", sources: [source/al-aalam] }

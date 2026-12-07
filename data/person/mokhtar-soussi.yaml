@@ -54,3 +54,39 @@ relations:
   note: Association inferred from the nisba 'السوسي'; specific birthplace or residence is not individually documented.
   sources:
   - source/al-aalam
+- type: born_in
+  target: place/algh
+  note: "الأعلام: ولد في بلدة إلغ — ج 7 ص 92"
+  sources: [source/al-aalam]
+- type: died_in
+  target: place/rabat
+  note: "الأعلام: توفي بالرباط بعد مرض بالسكري وجرح في حادث سيارة — ج 7 ص 93"
+  sources: [source/al-aalam]
+- type: authored
+  target: work/khalal-jazulh-d80ba782f57a
+  note: "الأعلام: خلال جزولة — ج 7 ص 93"
+  sources: [source/al-aalam]
+- type: authored
+  target: work/al-tariaq-al-madaui-4eeea095e135
+  note: "الأعلام: الترياق المداوي — ج 7 ص 93"
+  sources: [source/al-aalam]
+- type: authored
+  target: work/algh-qadima-wahditha-978ba8a8b63d
+  note: "الأعلام: إلغ قديما وحديثا — ج 7 ص 93"
+  sources: [source/al-aalam]
+- type: authored
+  target: work/taqah-rihan-3a1e7a5bbaba
+  note: "الأعلام: طاقة ريحان في اختصار روضة الأفنان — ج 7 ص 93"
+  sources: [source/al-aalam]
+- type: authored
+  target: work/al-fath-al-qadusi-aac7a9df1f3b
+  note: "الأعلام: الفتح القدوسي كشكول في نحو 15 جزءا — ج 7 ص 93"
+  sources: [source/al-aalam]
+- type: authored
+  target: work/manih-al-mattalin-ali-man-fi-al-zauih-al-74d20a8cea4a
+  note: "الأعلام: منية المتطلعين إلى من في الزاوية الإلغية — ج 7 ص 93"
+  sources: [source/al-aalam]
+- type: authored
+  target: work/al-rusa-al-susiun-0a28a5b93ccc
+  note: "الأعلام: الرؤساء السوسيون — ج 7 ص 93"
+  sources: [source/al-aalam]
