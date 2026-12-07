@@ -1,0 +1,10 @@
+id: person/muhammad-ibn-abd-al-hadi-ibn-muhammad-ibn-dawud
+class: person
+label: { ar: "محمد عبد الهادي بن محمد بن داود" }
+summary:
+  ar: "يُوصف محمد عبد الهادي بن محمد بن داود بأنه فاضل، وله كتاب بعنوان تنوير القلوب والبصائر في الخطب المنبرية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-70" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tanuir-al-qalub-walabsair-336d074bbe74, note: "شاهد المصدر: له ⁦(تنوير القلوب والبصائر - خ)⁩ في الخطب المنبرية — vol. 6 p. 253", sources: [source/al-aalam] }
