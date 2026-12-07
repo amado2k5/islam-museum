@@ -31,6 +31,7 @@ external_ids:
   geonames: '1260086'
 sources:
 - source/wikidata
+- source/britannica-patna
 status:
   review: draft
   completeness: 1
@@ -45,3 +46,5 @@ provenance:
   note: Semantic merge of duplicate records written by parallel enrichment runs.
   source: Wikidata item Q80484 (labels, coordinates, country), read via the Wikidata API in the person-place geo-enrichment run.; Wikidata item Q80484 (labels, coordinates, description)
   model: Devin (Cognition)
+relations:
+  - { type: located_in, target: place/india, sources: [source/britannica-patna] }

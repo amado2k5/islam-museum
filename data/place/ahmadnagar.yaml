@@ -30,6 +30,7 @@ external_ids:
   wikidata: Q403244
 sources:
 - source/wikidata
+- source/britannica-ahmadnagar
 provenance:
   layer: own-research
   source: Wikidata item Q403244
@@ -42,3 +43,5 @@ status:
   generated_by: Devin (SWE-2 High)
 aliases:
 - place/ahilyanagar
+relations:
+  - { type: located_in, target: place/india, sources: [source/britannica-ahmadnagar] }

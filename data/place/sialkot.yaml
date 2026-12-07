@@ -16,6 +16,8 @@ coordinates: [32.5, 74.5333]
 coordinate_precision: locality
 coordinate_note: "Representative point from the Wikidata item."
 external_ids: { wikidata: "Q643883", geonames: "1164909" }
-sources: [source/wikidata]
+sources: [source/wikidata, source/britannica-sialkot]
 provenance: { layer: own-research, source: "Wikidata item Q643883 (labels, coordinates, description)", generated_by: "Devin (SWE-2 High)", run: "person-place-geo-c" }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+relations:
+  - { type: located_in, target: place/pakistan, sources: [source/britannica-sialkot] }
