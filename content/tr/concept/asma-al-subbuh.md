@@ -2,12 +2,15 @@
 id: concept/asma-al-subbuh
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/concept/asma-al-subbuh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-subbuh.md}
 ---
 
 ## Özet
-El-Subbuh: Yüce Allah'ın isimlerinden biri olup, İslam İçerik Ansiklopedisi'nde "kusur ve eksikliklerden münezzeh olan, göklerde ve yerde herkes tarafından kutsanmış ve yüceltilmiş olan" olarak tanımlanır {cite:islamenc 104/1592}.
+El-Subuh: Allah'ın adlarından alınan, İslami İçerik Ansiklopedisi kartı tarafından kusurlardan ve kusurlardan arınmış, göklerde ve yeryüzünde herkesi kutsan ve yücelten Tek olarak tanınan bir isim {cite:islamenc 104/1592}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta “Al-Subbuh” ismi, kusurlardan ve eksikliklerden arınmış, göklerde ve yerde herkesin yücelttiği ve övdüğü kişi olarak tanımlanır. Anlamı hakkında Al-Khattabi, Al-Zajjaj, Al-Nawawi ve İbn Taymiyyah'tan alıntılar yapılır ve bir grup âlimin onu En Güzel İsimler arasında saydığı belirtilir; bunlar arasında İbn Mandah, Al-Halimi, Al-Bayhaqi, İbn Hazm, Al-Qurtubi, İbn Taymiyyah, Al-Uthaymeen ve Nur Al-Hassan Han yer alır {cite:islamenc 104/1592}.
+Kartta "Al-Subuh" adı kusursuz, göklerde ve yeryüzünde herkes tarafından saygı gören ve yüceltilen bir isim olarak tanımlanır. Ayrıca Al-Hattabi, Al-Zajcaj, Al-Nawawi ve İbn Teymiyye'den alıntılar yapar ve en güzel isimlerde bir grup âlimin onun düşmanı olduğunu, aralarında İbn Mandah, El-Halimi, El-Bayhaki, İbn Hazm, El-Kurtubi, İbn Teymiyye, El-Utaymin ve Nur El-Hasan Han'ın da adını aldığı belirtilir {cite:islamenc 104/1592}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Subuh" olarak listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "As-Subbūh (Her Şeyden Görkemli)", Urduca'ya "Her Kusurdan Saf", Türkçeye "Es-Subbûh" ve Endonezce'ye "As-Subbūḥ (Mahasuci)" olarak çevrilmiştir. {cite:terminologyenc 176942}

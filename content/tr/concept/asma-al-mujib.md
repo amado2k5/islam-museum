@@ -2,17 +2,20 @@
 id: concept/asma-al-mujib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-mujib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-mujib.md}
 ---
 
 ## Özet
-المجيب: المجيب لدعاء عباده إذا دعوه. وهو الاسم رقم 44 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+El-Mücib: Kullarının O'na seslendiğinde dualarına cevap veren kişidir. Bu, El-Tirmihi'nin Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın En Güzel İsimleri listesinde 44. isimdir. {cite:jami-al-tirmidhi}; İbn Qayyim al-Jawziyyah, bu isimleri anlayışların açıklığa kavuşturulmasında açıklamak için bir bölüm ayırdı {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüz; kim sayarsa cennete girer." {cite:sahih-muslim}.
 
 ## İslami İçerik Ansiklopedisi'nde
-تعرّف البطاقة اسم «المجيب» بأنه الذي يقابل مسألة السائلين ودعاء الداعين بالإجابة والقبول، وتنقل في معناه أقوالًا عن الخطابي، ابن تيمية والسعدي، وتقول إن جمعًا من العلماء عدّوه في الأسماء الحسنى، وتسمّي منهم الحليمي، البيهقي، ابن حزم، القرطبي، ابن القيم، العثيمين، الشرباصي ونور الحسن خان {cite:islamenc 104/1615}.
+Kart, "El-Mücib" ismini, kabul ve cevap talep edenlerin sorularına ve dualarına cevap veren kişi olarak tanımlar. Anlamında El-Hattabi, İbn Teymiyye ve El-Seydi'den alıntılar yapar ve Güzel İsimler'de bir grup âlimin onun düşmanı olduğunu, aralarında El-Halimi, El-Bayhaki, İbn Hazm, El-Kurtubi, İbn El-Kayyim, El-Utaymin, El-Şerbasi ve Nur el-Hasan Han gibi isimler yer alır {cite:islamenc 104/1615}.
 
-وتذكر من مواضع الاسم في القرآن: [[passage/quran-2-186|2:186]] {cite:islamenc 104/1615}.
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-186|2:186]] {cite:islamenc 104/1615}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Al-Mujib" olarak listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "Al-Mujīb (Her Şeye Duyarlı)", Urduca'ya "Kabul Eden Çağrı", Türkçeye "El-Mucîb" ve Endonezce'ye "Al-Mujīb (Maha Mengabulkan)" olarak çevrilmiştir. {cite:terminologyenc 176918}

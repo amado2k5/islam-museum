@@ -2,8 +2,8 @@
 id: person/abdullah-ibn-umar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abdullah-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/abdullah-ibn-umar.md}
 ---
 
 ## Özet
@@ -66,3 +66,6 @@ Ebu Abdurrahman Abdullah ibn Ömer bin el-Hattab el-Kuraşi el-Adavi (yaklaşık
 
 ## Ahmed ibn Hanbal'ın 'Sahabelerin Erdemleri' üzerine
 Bab'da İbn Ömer [[work/fadail-al-sahaba-ahmad|Yoldaşların Erdemleri]] Ki [[person/ahmad-ibn-hanbal|Ahmed ibn Hanbal]] Cabir bin Abdullah'ın sözü: Dünyanın ona yöneldiği dışında Abdullah ibn Ömer dışında kimseyle karşılaştım ve doğrulayıcı onun rivayet zincirini doğruladı {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1130-1131}. Anlatır [[person/abdullah-ibn-masud|Abdullah bin Masoud]] Onun ifadesi: 'Qureyş'in gençleri arasında Abdullah ibn Umar'ın dünya üzerindeki otoritesi vardır.' Onun rivayet zinciri, doğrulayıcıya göre doğrudur {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1132}. Mücahit, İbn Ömer'in yirmi yaşında özgür bir at ve ağır bir mızrak taşıyarak fethi tanık olduğunu anlatır. Doğrulayıcı, İbn Ebi Necih'in tadlileri nedeniyle iletim zincirini zayıflatmıştır {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1131}. Al-Hasan al-Basri'den rivayet edilir ki, Osman meselesi çözülmediğinde ve halk karıştığında, İbn Ömer'e gelip şöyle dediler: Sen bizim efendimizsin ve efendimizin oğlusun, dışarı çık ve halk sana bağlılık yemini eder, ama o reddetti {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1132}. İbn Ömer bizzat hadisleri Ebu Bekir'in girişinde, ardından Ömer ve sonra Osman'ın girişinde anlatmıştır; bkz. [[question/who-is-best-after-the-prophet|Bu ulusun Peygamberinden sonra en iyileri kimdir?]] {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.104-108}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Abdullah ibn Ömer ibn el-Hattāb' olarak 'Ünlüler' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Abdullah ibn 'Ömer ibn el-Hattāb', Urduca'ya ise 'Abdullah ibn Umar ibn al-Khattāb.' olarak çevrilmiştir. {cite:terminologyenc 57979}

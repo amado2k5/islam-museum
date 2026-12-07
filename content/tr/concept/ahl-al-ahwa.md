@@ -2,8 +2,8 @@
 id: concept/ahl-al-ahwa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ahl-al-ahwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ahl-al-ahwa.md}
 ---
 ## Tanım
 Arzu: Ruhun Şeriat'ın gerektirdiğine aykırı bir şeye eğilimi. Ve arzu insanları, zorlama, Kadariye, Mu'ta'alihi ve Mashbiha gibi en iyi yoldan sapmış Müslümanlar arasındadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
@@ -25,3 +25,6 @@ Arzu sahipleri kanıt olarak alınmalı ve şüpheleri ortaya çıkarılmalı, g
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, arzu halkını Müslümanlar arasında ortaya çıkan mezhepler ve mezhepler olarak tanımlar ve onları kendi bakış açısından yenilikçiler olarak tanımlar. Yeniliklerin, bölünmenin, farklılıkların ve şüphelerin sahipleri olduklarını belirtir. Onların işaretlerini, açık olanı terk eden, topluluktan ayrılan ve cahilleri efendi olarak alıp onları taklit eden belirsiz konulara dayanan kanıtlar olarak kabul eder. Şüphe ve yozlaşmış inançlar olan arzu halkı ile zina ve hırsızlık gibi arzuları takip eden ahlaksız insanları ayırır. Terimin, hukukta dua ve Yargı Kitabı'ndaki imalık bölümünde geçtiği belirtilir {cite:islamenc 109/10433}. Kart, bu grubu eleştirel bir Sünni Selefi bakış açısından verilen kararlara göre yönetir; karta atfedilir ve müze tarafından benimsenmemiştir, burada rapor edilmemiştir. {cite:islamenc 109/10433}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Arzu Halkı" başlığı altında listeler ve "Mezhepler ve Dinler" olarak sınıflandırır. Başlığı İngilizceye "Eğilimli İnsanlar", Urduca'ya "Arzuların Takipçileri", Fransızcaya "Les gens de la passion", İspanyolcaya "Ahlul-Ahwa", Türkçeye "Heva Ehli" ve Endonezce'ye "Ahli Bidah" olarak çevrilmiştir. {cite:terminologyenc 8652}

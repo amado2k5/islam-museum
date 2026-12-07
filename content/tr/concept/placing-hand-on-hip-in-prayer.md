@@ -2,8 +2,8 @@
 id: concept/placing-hand-on-hip-in-prayer
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/placing-hand-on-hip-in-prayer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/placing-hand-on-hip-in-prayer.md}
 ---
 ## Özet
 Bel tutmak, elin beline koymaktır; çoğu hukukçu tarafından namazda arınma hoşlanmaması olarak sevilmez ve Hanefilere göre yasak olarak sevilmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4812} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4813}
@@ -25,3 +25,6 @@ Dua sırasında beline yaslanma konusunda ise kuralı 'güven' terimindedir. {ci
 Malikiler arasında, vaazın vaazda beline yaslanması önerilir; bu, Şafiiler ve Hanbaliler arasında yapılan bir sünnettir. Malikilere göre, vaizi vaazı sağına koymalı, Şafiilere göre ise vaazı sol elinde tutmalı, sağ elini ise vaaz harfiyle doldurmalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4814}
 Hanafiler, Cuma vaazında yay veya sopaya yaslanmaktan hoşlanmazlardı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4814}
 Çoğunluk, argümanlarını El-Hakam bin Hazn'ın hadisine dayandırdı; Peygamber'in vaazlarını kılıç, yay veya asa üzerine verdiği ve İbn Hacer'in özetinde bunu iyi değerlendirdiği şeklindeydi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4814}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Özet" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra İbadetin Fıkıhı, ardından Dua ve Dua Hataları" olarak sınıflandırır. Başlığı İngilizceye "Dua içinde kollarını akimbo ile ayakta durmak" olarak çevrilmiştir. {cite:terminologyenc 7264}

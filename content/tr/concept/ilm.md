@@ -2,8 +2,8 @@
 id: concept/ilm
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ilm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ilm.md}
 ---
 ## Özet
 Ebu Hureyre'nin hadislerinde, kırk kişinin otuz altıncısında bilgi aramak, Cennete giden en büyük yollardan biridir: "Bilgi arayan bir yolu takip eden, Allah ona Cennete giden yolu kolaylaştıracaktır." {cite:ibn-rajab-jami-ulum-hikam p.731}
@@ -84,3 +84,6 @@ Sadece kendi sözlerini tartışıp düzeltmek için alimlerle oturanları eleş
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, bilgi arayışını İnancın en önemli dallarından biri ve İslam'ın en zorunlu görevlerinden biri yapar ve bilgiyi eylemden üstün tutar çünkü bu bir koşuldur ve onu namaz için saflığa benzetir. Övgü edilen bilginin peygamberlerden miras kalan bilgi olduğunu açıklar. {cite:islamenc 114/22398}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Bilgi Aramak' olarak listelenmiş, 'Erdemler ve Adabetler, sonra Erdemler, sonra Bilgi Erdemleri' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Bilgi Arayışı', Urduca'ya 'Ilm Haisat Karna', Fransızca'ya 'Acquisition du savoir / Recherche de la science [islamique] (Talab Al 'Ilm)', Türkçe'ye 'İlim Talep Etmek' ve Endonezce'ye 'Menuntut Ilmu' olarak çevrilmiştir. {cite:terminologyenc 47777}

@@ -2,8 +2,8 @@
 id: place/al-juhfa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/al-juhfa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-juhfa.md}
 ---
 ## Özet
 Al-Juhfe, Mekke ile Medine arasında bir topraktır. Al-Mas'udi, Ubeyl ibn Aws ibn Aram ibn Sam ibn Nuh'un oğlu ve takipçileriyle birlikte oraya yerleştiğini ve selde öldüklerini anlatır. Burası, sel üzerlerine sert geldiği için Al-Juhfah olarak adlandırılmıştır. Daha sonra Al-Yama'dan Banu Hanifa'dan bir grup buraya yerleşmiştir. {cite:muruj-al-dhahab p.457-458}
@@ -18,3 +18,6 @@ Müzenin Al-Mas'udi'den gelen kartında, Mekke ile Medine arasında bir arazi, t
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta Al-Juhfah'ın Mekke ile Medine arasında, Rabigh şehrinin doğusunda, 22 km uzaklıkta yer aldığı belirtiliyor. Burası Levant, Fas ve Mısır halkının miqatıdır ve Muhi'ah olarak adlandırılır. Yok edilmiştir, bu yüzden bugün insanlar Rabigh'ten mahrum kalmaktadır. {cite:islamenc 103/5320}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde "Al-Juhfa" başlığı altında listelenmiş ve "Yerler" altında sınıflandırılmıştır. Başlığı İngilizceye "Al-Juhfah", Urduca'ya "Juhfah", Fransızcaya "Al Juḥfah" ve Türkçe'ye "Cuhfe" olarak çevrilmiştir. {cite:terminologyenc 75897}

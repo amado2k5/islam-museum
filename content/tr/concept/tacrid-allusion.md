@@ -2,8 +2,8 @@
 id: concept/tacrid-allusion
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tacrid-allusion.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tacrid-allusion.md}
 ---
 ## Özet
 Açıklığa karşı maruz kalma, yani amaçlanan anlamına sahip olabilecek konuşma ve diğerleri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5412}
@@ -28,3 +28,6 @@ Sahih okulundaki Şafi'lere göre, bir hakimin itirafı geri çekmesi, örneğin
 
 ## Yönlendirme
 Evlilik, bekleme süresi, hudud, ateşkes ve yeminlerde maruz kalma anılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Ta'rheed" başlığı altında sunar ve "Fıkıh ve İlkeleri, sonra Aile Fıkıhı, sonra Evlilik, ardından Evlilik Kuralları ve Koşulları" olarak sınıflandırır. Başlığı İngilizceye "Dolaylı veya örtük bir ifade yapmak", Urduca'ya "Dolaylı veya örtük bir ifade yapmak", Urduca'ya "Dolaylı veya örtük bir ifade yapmak", Urduca'ya "Dolaylı veya örtük bir ifade yapmak" ve İngilizceye "Ta'rīḍ (Sindiran)" olarak çevrilmiştir. {cite:terminologyenc 4982}

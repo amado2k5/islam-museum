@@ -2,8 +2,8 @@
 id: concept/maqbara
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/maqbara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/maqbara.md}
 ---
 ## Özet
 Dil olarak, mezarlık mezarların bulunduğu yerdir ve mezar, ölen kişinin gömüldüğü yerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14908}
@@ -22,3 +22,6 @@ Hanafiler mezarlıktan ıslak bitkileri kesmekten hoşlanmaz ve kuru bitkilere i
 
 ## Kendini bununla rahatlatmak
 Şafiiler ve Hanbaliler mezar içinde dinlenmeyi yasaklarken, Hanafiler bundan hoşlanmaz, İbn Abidin ise hoşnutsuzluğu yasak sayar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14912}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami terimler ve sözlükler ansiklopedisi bu maddeyi 'mezarlık' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Mezarlık', Urduca'ya 'mezarlık', Fransızca'ya 'Cimetière' ve Endonezce'ye 'Pekuburan' olarak çevrilmiştir. {cite:terminologyenc 7344}

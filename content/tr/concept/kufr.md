@@ -2,8 +2,8 @@
 id: concept/kufr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/kufr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/kufr.md}
 ---
 ## Özet
 Dilde inançsızlık gizleme demektir ve bundan bereket inkârı, yani onun örtülmesi gelir ki bu inancın tam tersidir. Hukuken ise, Muhammed dininin zorunlu olarak bilinen bir parçası olan şeylerin inkârıdır; örneğin Yaratıcı'nın varlığını reddetmek, peygamberliğin peygamberliğini ve zina yasağını {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13385}.
@@ -44,3 +44,6 @@ Araplar arasındaki inançsızlığın kökünün bir şeyi örtmek olduğunu ve
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart inançsızlığı iki türe ayırır: ilki, büyük inançsızlıktır; bu da Cehennem'de sonsuz sonsuzluğa götürür ve beş türe ayrılır: inançsızlık, yani elçilerin yalanına inanmak, ve kibire inanmamak. {cite:islamenc 114/20756}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Kufr" başlığı altında listeler ve "İnanç, sonra İsimler ve Hükümler, ardından İslam'ın Geçersiz Kılıcıları" olarak sınıflandırır. Başlığı İngilizceye "İnançsız", Urduca'ya "Kufr", Fransızcaya "Mécréance (Kufr)", Türkçeye "Küfür" ve Endonezce'ye "Kufur" olarak çevrilmiştir. {cite:terminologyenc 7349}

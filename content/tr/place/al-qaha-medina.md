@@ -2,12 +2,15 @@
 id: place/al-qaha-medina
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/al-qaha-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-qaha-medina.md}
 ---
 
 ## Özet
-Kartta, Al-Qaha'nın Medine'nin güneybatısında yer alan ve biyografide sıkça bahsedilen bir köy olduğu belirtiliyor {cite:islamenc 103/5349}.
+Qaha kartı, biyografide sıkça bahsedilen Medine'nin güneybatısındaki bir köy olarak bilinir. {cite:islamenc 103/5349}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, biyografide sıkça bahsedilen Medine'nin güneybatısındaki bir köy olan Al-Qaha'nın adı geçmektedir. Burada, Arap Yarımadası'nın vadilerinden biri olan ve yaklaşık 75 km uzunluğunda olan Wadi Al-Qaha bulunmaktadır. İslam'ın başlangıcından, Hac kervanlarının geçiş yolu olarak kullanıldığı, daha sonra kervan yolunun Badr'a yönlendirildiği ve Badr Valiliği'nin doğusunda yer aldığı belirtilmektedir {cite:islamenc 103/5349}.
+Al-Qahah Al-Qaahah, Medine El-Munavvarah'ın güneybatısında yer alan bir köy olarak bilinir ve biyografide sıkça anılır. Arapistan Yarımadası'nın vadilerinden biri olan Vadi El-Kahah'ı da kapsar ve yaklaşık 75 km uzunluğunda bir yere sahiptir. İslam'ın ilk günlerinden beri Hac kervanları için bir geçit olduğunu, ta ki Badr'a araba güzergahı değiştirilene kadar ve Badr Valiliği'nin doğusunda yer aldığını belirtir {cite:islamenc 103/5349}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "El-Kaah" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "El-Kaah" olarak çevrilmiştir. {cite:terminologyenc 75932}

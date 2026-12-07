@@ -2,8 +2,8 @@
 id: concept/tasarri-concubinage
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tasarri-concubinage.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tasarri-concubinage.md}
 ---
 ## Özet
 Cinsel ilişki, sağ el mülkiyeti olan erkeğe aittir ve Kur'an, Sünnet ve uzlaşma ile izin verilen bir mülkiyettir; mülkiyet de dahil olmak üzere koşullar vardır ve topluluk yasaklanmamalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5065} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5066}
@@ -26,3 +26,6 @@ Ve bir ulus efendisinden doğarsa, bir çocuğun annesi olur ve o çocuk öldü�
 
 ## Oğulun soyu
 Hukukçular çocuğun soyunun bağlantısı konusunda farklı görüşlere sahiptir: Hanbaliler ve Malikiler mümkünse çocuğu ona bağlar, hadise dayanarak: çocuk yatak içindir, ancak Hanafiler sadece ona katılarak ona bağlar, El-Hasan ve El-Şa'bi ise çocuğu ona atfeder, ancak reddedilirse bu reddedilmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5071} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5072}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu girdi 'Tasri' olarak listelenmiş ve 'Diğer' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Concubinage', Urduca'ya 'Tasri, to specialize Banddi for relationship' ve Endonezya'ya 'Memperselir' olarak çevrilmiştir. {cite:terminologyenc 7277}

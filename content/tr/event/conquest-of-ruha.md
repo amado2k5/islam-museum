@@ -2,9 +2,25 @@
 id: event/conquest-of-ruha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/event/conquest-of-ruha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/event/conquest-of-ruha.md}
 ---
+## Özet
+0018 Hicri yılında ada açıldı. {cite:kamil-ibn-al-athir vol. 2 p. 356}
+Iyad ibn Ghanam, Suhayla ve Abdullah'ı Edessa'ya bıraktı ve onlar onlara vergi ödedi. Adadan aldıkları her şeyi bir dimma olarak zorla ödedi, böylece burası fethedilmesi en kolay toprak haline getirdi. {cite:kamil-ibn-al-athir vol. 2 p. 356}
+
+## Sünnet ile lider arasındaki anlaşmazlık
+İbn İshak, yarımadanın fethinin 0019 Hicri yılında gerçekleştiğini söylemiş ve Ömer Said bin Ebi Vakqas'a şöyle yazmıştır: Tanrı Şam ve Irak'ı fethettiğinde, yarımadaya bir ordu gönder ve Halid ibn Arafatah, Haşim ibn Utbah veya İyad ibn Ghanam'a emir ver. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+Sa'd onu ve yanında Ebu Musa el-Eş'ari'nin de bulunduğu bir orduyu gönderdi. İyad, ordusunu Edessa'da yürüyerek kamp kurdu; burada halkı onunla barış yaptı. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+Rivayete göre, Iyad 0018 Hicri yılında adaya doğru Sha'ban'ın ortasına doğru yola çıktı. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+
+## Kuşatma ve uzlaşma
+Iyad Harran'a yürüdü ve kuşatma için bir ordu konuşlandırdı. Sonra Edessa'ya yürüdü, burada halkı onunla savaştı, ancak şehirlerindeki Müslümanlar tarafından yenildiler ve kuşatıldılar. Halk barış istedi ve o onları barıştırdı. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+Iyad sefer düzenliyor ve Edessa'ya dönüyor, Sumisat, Sarug, Ras Kaif ve Beyaz Toprak'ı fethetiyor, halkı ise Edessa ile barış anlaşması için onunla barışıyordu. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+Iyad, 0020 Hicri yılında vefat etti. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+
+## Önceki metin
+
 ## Özet
 Al-Baladhuri, Süleyman bin Ata'dan şöyle der: [[person/iyyad-ibn-ghanm|Iyad bin Ghanam]] Edessa açıldığında, Abu Ubeyde görünürken kapısında durdu. Onlar, tapınaklarını ve çevresini alacaklarını, sadece kendilerine ait olan kilise kuracaklarını ve Müslümanlara düşmanlarına karşı yardım edeceklerini kabul ettiler. {cite:futuh-buldan-maarif-1407 p.236}
 

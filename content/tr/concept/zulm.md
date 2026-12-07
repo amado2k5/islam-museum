@@ -2,8 +2,8 @@
 id: concept/zulm
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zulm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/zulm.md}
 ---
 ## Özet
 Birçok âlime göre, adaletsizlik bir şeyi yanlış yerine koymaktır. Diğerleri ise bunu başkasının malını izinsiz elden çıkarmak olarak yorumlamıştır. İbn Receb bunu yirmi dördüncü kutsal hadis üzerine yaptığı tefhitte sunar. {cite:ibn-rajab-jami-ulum-hikam p.513-515}
@@ -60,3 +60,6 @@ Oxford İslam Sözlüğü'ndeki "baskı" maddesi kelimeyi Tanrı'ya, insanlara v
 
 ## İslami İçerik Ansiklopedisi'nde
 Adaletsizlik kartı, Kur'an ve Sünnet'in güçlü şekilde uyardığı, bireylere ve toplumlara zarar veren ve hem bu dünyayı hem de ahireti yozlaştıran zararlı sonuçları nedeniyle büyük ve büyük bir adaletsizliktir. {cite:islamenc 114/22507}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu girdi 'Zulm' olarak listelenmiş ve 'İnanç, sonra İlahi Fermana İnanç ve İlahi Kader Meseleleri' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Baskı/Adaletsizlik', Urduca'ya 'Zalm', Fransızca'ya 'L'injustice' ve Endonezce'ye 'Kezaliman' olarak çevrilmiştir. {cite:terminologyenc 15007}

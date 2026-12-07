@@ -2,8 +2,8 @@
 id: person/al-miqdad-ibn-amr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-miqdad-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/al-miqdad-ibn-amr.md}
 ---
 
 ## Özet
@@ -17,3 +17,6 @@ Osman halifeliğinde yaşadı ve otuz üçüncü yılında Medine yakınlarında
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, Hajar Al-Aswad bin Abd Yaghuth'ta büyüdüğü ve ona atfedildiği için El-Miqdad bin El-Esvad El-Kindi olarak bilindiği belirtilir. Gerçek soyu El-Miqdad bin Amr El-Bahrani olsa da, bazıları El-Hadrami olduğunu ve uzun zaman önce İslam'ı benimsediğini ve Diba'ah bint El-Zubeyr bin Abdül-Müttəlib ile evlendiğini belirtir. {cite:islamenc 108/10271}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi 'El-Miqdad ibn Amr' başlığı altında listeler ve 'Önemli Kişiler' olarak sınıflandırır. Başlığı İngilizceye 'El-Miqdād ibn 'Amr', Urduca'ya ise 'Miqdad ibn Asvad' olarak çevrilmiştir. {cite:terminologyenc 41748}

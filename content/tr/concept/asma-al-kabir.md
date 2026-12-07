@@ -2,8 +2,8 @@
 id: concept/asma-al-kabir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-kabir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-kabir.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vard�
 Kart, "El-Kabir" adını her şeyin O'ndan büyük olduğu büyük bir varlık olarak tanımlar ve anlamı hakkında El-Hattabi, İbn Teymiyye, İbn El-Kayyim ve El-Seydi'den sözler aktarır; ayrıca Yüce Allah'ın yerleşik isimleri arasında olduğunu söyler, ancak En Güzel İsimler hakkında yazanların çoğu onu anmıştır {cite:islamenc 104/1568}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-13-9|13:9]]، [[passage/quran-22-62|22:62]]، [[passage/quran-40-12|40:12]] {cite:islamenc 104/1568}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Kabir" başlığı altında listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "Al-Kabīr (Büyük)", Urduca'ya "Bada", Türkçeye "El-Kebîr" ve Endonezce'ye "Al-Kabīr (Mahabesar)" olarak çevrilmiştir. {cite:terminologyenc 176900}

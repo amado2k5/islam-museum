@@ -2,8 +2,8 @@
 id: person/ibn-zaydun
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/ibn-zaydun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/ibn-zaydun.md}
 ---
 
 ## Genel Bakış
@@ -14,3 +14,10 @@ El-Makri eskiden sevdiğini söylüyor [[person/wallada-bint-al-mustakfi|Doğum,
 
 ## Abbad Hanedanı Arasında
 Mevsimin ilk elmasını, bakmakla yükümlü olanın babası Al-Mu'taad'a verdi. {cite:nafh-tib-maqqari p.209-210}
+
+## 'Önemli Kişilerin Ölümü'nden
+## Tanım
+İbn Zeydun, Córdoba'dan ünlü bir şairdi. {cite:wafayat-ihsan-abbas vol. 1 p. 139}
+
+## Biyografisi
+İbn Zeydun, el-Mu'tadid Abbad'ın yakın dostlarından biriydi ve onun yalnızlığında onunla otururdu. {cite:wafayat-ihsan-abbas vol. 1 p. 140}

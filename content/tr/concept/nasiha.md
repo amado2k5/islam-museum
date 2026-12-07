@@ -2,8 +2,8 @@
 id: concept/nasiha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/nasiha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/nasiha.md}
 ---
 ## Özet
 Öğüt, öğüt alanlara iyilik yapma ve onlara hem isteyerek hem de eylemle iyilik yapma niyetidir. Tamim Al-Dari hadisinde 'din, Allah'a, Kitabına, Elçi'ne, Müslümanların imamlarına ve onların halkına öğüttür' denir. {cite:sahih-muslim}
@@ -39,3 +39,6 @@ Ve doğru bir halktan bir söz alır: Onlar Rableriyle aralarındaki barışmay�
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, Allah'ın insanları yönlendirmek ve öğüt vermek için elçiler gönderdiğini, kitapları vahyettiğini ve insanlara birbirlerine öğüt vermelerini emrettiğini, böylece bu dünyada ve ahirette başarılı olmalarını emrettiğini gösterir. Bu nedenle, öğüt eylemin erdemlerinden biri ve iman sahipleri için bir dal olarak kabul edilirdi. {cite:islamenc 114/22420}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Tavsiye" başlığı altında listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Tavsiye/Samimiyet", Urduca'ya "Khair Khawahi" ve Endonezce'ye "Nasihat" olarak çevrilmiştir. {cite:terminologyenc 36587}

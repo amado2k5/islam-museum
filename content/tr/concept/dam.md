@@ -2,8 +2,8 @@
 id: concept/dam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/dam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/dam.md}
 ---
 
 ## Doğa ve Seçim
@@ -21,3 +21,6 @@ Göz organları: Kertenkele ve Hardun kanı görüşü güçlendirir. {cite:cano
 Solunum ve göğüs organları: Baykuş kanı astım için çok faydalıdır, belirtildiği gibi. {cite:canon-ibn-sina-print-v1 p.443}
 Sarsılmış organlar, gebelik hakkında bir liste: Bazı iddialara göre adet gören kanın gebeliği engellediği söyleniyordu, ancak Kur'an bunu aktarılan bir görüş olarak belirtiyor. {cite:canon-ibn-sina-print-v1 p.443}
 Zehirler: Keçi, geyik veya tavşan kanı, seyreltilmiş halde, içecekle birlikte tüketildiğinde Ermeni oklarının zararına faydalıdır. {cite:canon-ibn-sina-print-v1 p.443}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Kan" başlığı altında listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Blood", Urduca'ya "Khuon", Fransızca'ya "Sang", İspanyolcaya "Sangre" ve Endonezce'ye "Darah" olarak çevrilmiştir. {cite:terminologyenc 6351}

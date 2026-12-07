@@ -2,8 +2,8 @@
 id: concept/lips-shafa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/lips-shafa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/lips-shafa.md}
 ---
 ## Tanım
 Dudak, insanın ağız tabakasıdır, 'dudak' ve 'dudak' kelimelerinin çoğuludur ve sadece insanlar için kullanılır, hayvanlar için ise başka terimleri vardır. Terminolojide dudak iki anlama gelir: ağız tabakası ve insan ile hayvanların ürünleri sulamadan dudaklarıyla içmesi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10142}
@@ -18,3 +18,6 @@ Dış dudaklar, birleştiğinde ortaya çıkan şey anlamına gelir ve yüzün b
 
 ## Dudak içmek anlamına gelir
 Hukukçular, 'şaf' (dudak) hükmünü insanların ve hayvanların dudaklarıyla içmesi anlamına gelerek sunmuşlardır; ortak faydalar ve irtifak haklarını açıklarken. Hanefi halkının suyu içme sınıflandırması dört kategoriye ayrılır: deniz suyu, bu genellikle dudak ve sulama arazilerinden fayda sağlamak için kullanılır; vadiler ve büyük nehirler, halk zarar vermediği sürece insanların içme ve arazi sulamasından pay aldığı yerler; ve köye özgü bir nehirde olanlar, başkalarının içme, hayvan sulama, destmej için su alma, çamaşır yıkama, yemek pişirme ve kuyuda veya benzeri alanlarda yapılan her şeyde pay sahibi olmasıdır. Hiç kimse sahibinin izni olmadan bir şey alamaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10144}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Şafa' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Lip', Urduca'ya 'Hunt', Fransızca'ya 'Lèvre', İspanyolcaya 'Shafa:,' ve Endonezce'ye 'Bibir' olarak çevrilmiştir. {cite:terminologyenc 1417}

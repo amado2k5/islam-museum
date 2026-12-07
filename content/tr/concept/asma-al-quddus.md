@@ -2,8 +2,8 @@
 id: concept/asma-al-quddus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-quddus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-quddus.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vard�
 Kart, "El-Kudos" adını Yüce Olan, eksikliklerden ve O'na benzeyen herhangi bir yaratılıştan arınmış olarak tanımlar. Kart, Hattabi, İbn Teymiyye, İbn Ekayim ve El-Seydi'den alıntı yapar ve Yüce Tanrı'nın yerleşik isimleri arasında yer aldığı belirtilir, oysa En Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1591}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-59-23|59:23]]، [[passage/quran-62-1|62:1]] {cite:islamenc 104/1591}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "El-Kudüs" olarak listeler ve "Güzel İsimler" altında sınıflandırır. Başlığı İngilizceye "El-Kudūs (Kutsal)", Urduca'ya "her kusur ve kusurdan arınmış", Türkçeye "El-Kuddûs" ve Endonezce'ye "El-Quddūs (Mahasuci)" olarak çevrilmiştir. {cite:terminologyenc 176535}

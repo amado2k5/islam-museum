@@ -2,8 +2,8 @@
 id: concept/nai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/nai.md}
 ---
 ## Özet
 Dilde ölüm ilanı ölüm haberidir ve anlatıcı, haberi getiren veya yayınlayan kişidir. Araplar, soylu öldüğünde kabilelere bir binici gönderirlerdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15797}
@@ -17,3 +17,5 @@ Makruh: Hanbali'ye göre, akraba, dost veya komşu dışında biri için yapıla
 Muharram: İnç ve yüksek sesle haykırmak, iyi işleri övünmek ve sıkıntıyı göstermek olarak saymak da dahil olmak üzere, ki bu İslam öncesi dönemin ağıtıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15802} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15803}
 El-Mubah: Saf ölüm bildirimi. Pazarlarda Hanefiler arasında anlaşmazlıklar vardır ve doğru görüş, bildirim abartısız olduğu sürece hoş karşılanmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15801}
 
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Ölüm İlanı' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı Endonezce'ye 'Berita duka' olarak çevrilmiştir. {cite:terminologyenc 5304}

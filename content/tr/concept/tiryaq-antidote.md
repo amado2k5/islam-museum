@@ -2,8 +2,8 @@
 id: concept/tiryaq-antidote
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tiryaq-antidote.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tiryaq-antidote.md}
 ---
 ## Özet
 Panzehir, zehri uzaklaştırmak için kullanılan bir ilaçtır ve bazı türlerinde yılan eti de dahil edilir. Tüketme ve içme hakkı, içerdiği yasak maddeye bağlı olarak düşünce okulları arasında değişiklik gösterir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5003} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5004}
@@ -21,3 +21,6 @@ Hanefiler, Şafiiler ve Hanbaliler yılan etinin yasaklandığını belirtirler.
 
 ## Maliki
 Malikiler, zekasının yerinde uyanık olduğunda, zehri güvenli olduğunda ve hastalık için gerekli olduğunda yılanı yemeye izin verir. Bunun anlamı, etine giren panzehirle tedavi edilmesinin izin verilebilirliğidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5004}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Panzehir" başlığı altında listeler ve Diğer olarak sınıflandırır. Başlığı İngilizceye "Antidote", Fransızca'ya "Antidote" ve İspanyolcaya "Antídoto" olarak çevrilmiştir. {cite:terminologyenc 3643}

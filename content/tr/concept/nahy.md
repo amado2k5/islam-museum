@@ -2,8 +2,8 @@
 id: concept/nahy
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nahy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/nahy.md}
 ---
 ## Özet
 Dilde yasaklama, emrin tam tersidir; şöyle denir: Bir şeyi yasakladı ve ondan yasakladı. Usul bilginlerinin terminolojisinde, eylemden üstünlük yönünde kaçınmayı gerektirir ve onların kararları biçimini, sürekliliğini, doğrudanlığını, yasağını ve yozlaşmasını ve biçiminde kullanılan anlamları ayrıntılı olarak belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16233} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16234}
@@ -28,3 +28,6 @@ Yasak biçimi, yasak dışındaki anlamlarda da kullanılır: hoşlanmamakta (ö
 
 ## Kötülüğün Yasaklanması
 Kötülüğün yasaklanması, Allah'ın hoşuna gitmeyecek şeylerden kaçınma talebidir. Bu, Müslümanların yerine getirmesi gereken ortak görevlerden biridir ve eğer tamamen ihmal ederlerse, bazıları yaparsa zorluk kalkmış olur. İmran Suresi'nin 104. ayetine göre, ayrıntılar "iyiliği emretmek ve kötülüğü engellemek" terimindedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16236}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Yasaklama" başlığı altında listeler ve "Fıkıh ve İlkeleri, sonra Hukuk İlkeleri ve Hukuki Kararlar" olarak sınıflandırır. Başlığı İngilizceye "Yasak/Yasak" olarak, Urduca'ya "Menna Karna" ve Endonezce'ye "Larangan" olarak çevrilmiştir. {cite:terminologyenc 7110}

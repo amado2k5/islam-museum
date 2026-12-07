@@ -2,8 +2,8 @@
 id: concept/ikhtiyar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ikhtiyar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ikhtiyar.md}
 ---
 ## Tanım
 Seçim, dilsel olarak bir şeyi diğerine tercih etmek demektir. Teknik olarak, niyet, varoluş ve yokluk arasında gidip gelen bir şeydir; yapanın bir yönü diğerine tercih etme yeteneği dahilindedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1964}
@@ -27,3 +27,6 @@ Seçim yasası, hizmetkârların çıkarlarını sağlamaktır ki bu Şeriat'ın
 ## Arama Konumları
 Hukukçular çeşitli hukuk bağlamlarında seçim hakkından bahsettiler: arınma için yardım arayanı seçmek, bireyin kamusal ve gizli dua arasında seçim yapması, yolcunun duaları birleştirip birleştirmemek arasında seçim yapması, hacının tek, geçici evlilik ile evlilik arasında seçimi, eşin geri alınabilir boşanmayı seçmesi, bazı hukukçulara göre velayet sonunda küçük olan ebeveynini seçmesi, alma ile terk etme arasında önlem olanı seçmesi, açık arazilerde zorla imamı seçmesi ve yargıcın takdirine bağlı cezada caydırıcı cezayı seçmesi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1966} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1967}
 Bu, bölümlerinde ve ergenlik, özgürleşme, kusur ve işlemin ayrılması gibi sözleşmesel seçeneklerde detaylandırılmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1967}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Seçim" başlığı altında listeler ve "Diğer" olarak sınıflandırır. Başlığı İngilizceye "Seçim" olarak çevrilmiştir. {cite:terminologyenc 75227}

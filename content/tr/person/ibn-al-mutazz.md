@@ -2,8 +2,8 @@
 id: person/ibn-al-mutazz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-al-mutazz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/ibn-al-mutazz.md}
 ---
 
 ## Genel Bakış
@@ -14,3 +14,9 @@ Al-Suyuti, görevden alınanlara kan dökülmemesi şartıyla cevap verdiğini s
 
 ## Edebiyat
 Al-Masoudi onu etkileyici bir edebi adam ve doğal bir şair olarak tanımlar; kolay bir tarzı, akıcı konuşması ve anlam yaratma konusunda olağanüstü yeteneği vardır. {cite:muruj-al-dhahab p. 650-651}
+
+## "Al-A'lam"dan
+
+Al-Zarkali onu yaratıcı şair ve Gündüz ve Gece'nin halefi olarak tanımlar. {cite:al-aalam vol. 4 p. 118} Bağdat'ta doğdu ve konuşan bedevilerden bahseder, onlardan ders çıkarırdı. {cite:al-aalam vol. 4 p. 118}
+
+"Al-Zahr wa al-Riyad" ve "Al-Badi" gibi kitaplar yazdı. {cite:al-aalam vol. 4 p. 118} Onun saltanatı sırasında halifelik el-Muktadir el-Abbasi'ye geçti; Abbasid gece gündüz halifelikte kaldı, ardından el-Muktadir'in oğulları ona atlayıp tahttan indirdi. {cite:al-aalam vol. 4 p. 118}

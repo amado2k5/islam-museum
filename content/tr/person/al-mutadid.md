@@ -2,8 +2,8 @@
 id: person/al-mutadid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-mutadid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/al-mutadid.md}
 ---
 ## Özet
 Al-Mu'tadid Billah bir Abbasi halifesiydi, Sefer 278 Hicri'nde ona veliaht prens olarak bağlılık yemini etti, 279 Hicri'de halifeliği üstlendi ve 289 H.Y. yılında öldü. {cite:tabari-tarikh-abu-al-fadl j.10 p.22} {cite:muruj-al-dhahab p. 595-597}
@@ -44,3 +44,10 @@ Al-Mu'tadid Billah, Abbasi halifesiydi. 278 Hicri Sefer'inde veliaht prens olara
 
 ## Öğrenenler İçin
 Al-Mu'tadid Billah, Abbasi halifesi olup, 278 Hicri Sefer'inde veliaht prens olarak bağlılık yemini etmiş, 279 Hicri'de halifeliği üstlenmiş ve 289 H yılında ölmüştür. El-Taberi, 279 Hicri yılında Ca'far al-Mufavwak'ın veliaht prenslikten indirildiğini ve El-Mutadid'in Muharrem görevini üstlendiğini belirtir. El-Mes'udi, kendisinin Ebu el-Abbas Ahmed bin Talha el-Muvaffaq olduğunu, annesinin ise Romalı bir oğlu olan bir anne olduğunu anlatır Dhirar; amcası el-Mu'tamid'in ölüm günü, Salı günü, 279 Hicri Recep'te on iki gece kalan bir gün bağlılık yemini etti. El-Tabari'ye göre, 280 Hicri'de Banu Şeyban'a gitti ve 281 Hicri'de Kürtler ve Bedeviler arasında bir savaş çıktı. El-Suyuti'ye göre, el-Mu'vafık onu 270 Hicri'deki ölümünden sonra İbn Tulun'a atadı ve onu Mısır'a hazırladı; burada kendisi ve Humarawayh büyük bir savaşta Mısırlıların kazandığı bir savaş yaşadı. El-Mes'udi, 286 Hicri yılında Amad'da kamp kurduğunu ve sahibi Muhammed bin Ahmed güvenle yerleşene kadar burayı kuşattığını belirtir.
+
+## 'Önemli Kişilerin Ölümü'nden
+## Biyografisi
+Halife el-Mu'tadid, kızı Katr el-Nada ile evlendi. {cite:wafayat-ihsan-abbas vol. 1 p. 404}
+
+## Kaynakta belirtilenler
+Şöyle denirdi: Al-Mu'tadid'in onunla evlenme niyeti Banu Tulun'un yoksulluğuydu. {cite:wafayat-ihsan-abbas vol. 1 p. 405}

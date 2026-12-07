@@ -2,8 +2,8 @@
 id: concept/shahada
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/shahada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/shahada.md}
 ---
 
 ## Özet
@@ -37,10 +37,13 @@ Peygamber bildiğinde [[concept/islam-din|İslam]] Cebrail dedi ki: "Allah'a iba
 
 Şeyh, inancın en yüksek dalının 'Allah'tan başka tanrı yoktur' sözü olduğunu, ilkinin şehitlik olduğunu ve Ebu Cahl'ın bunun anlamını anladığını söyler {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00}. Sahabelerden birinin güvenilirlik, doğruluk ve yanlış tanıklıktan kaçınmayı 'Allah'tan başka bir tanrı yoktur' anlamları arasında koyduğu ve onun için duanın güvenilirlikten ayrılmadığı belirtilir {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:09:30}.
 
-ويرى الشيخ، وهذا رأي شخصي له، أن المؤمن الذي يصلي يحمل أخلاق «لا إله إلا الله» {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:30}، وأن كلمة التوحيد تخرج عند الشدة دليلا على امتلاء القلب بالإيمان {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:17:00}.
+Şeyh, kişisel görüşü olan ve bu onun kişisel görüşüdür ki, namaz kılan müminin 'Allah'tan başka tanrı yoktur' ahlakını taşıdığını düşünür {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:30}, ve tek tanrıcılığın sözünün zorluk zamanlarında kalbin inançla dolduğuna dair kanıt olarak ortaya çıktığını {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:17:00}.
 
 ## Oxford İslam Sözlüğü'nde
-يعدّ مدخل القاموس عن الأركان الشهادة الركن الأول وهي شهادتان: الأولى تقرّ بالإيمان بحقيقة إلهية واحدة أي التوحيد، والثانية تقرّ بقبول رسالة الله كما أُوحيت عبر محمد. ويذكر المدخل أن النطق بها يدل على دخول المؤمن في الجماعة الأوسع أي الأمة، وأنها مطلوبة ممن يعتنق الإسلام، وأنها تُردَّد من جديد في ختام كل صلاة مفروضة. {cite:oxford-dictionary-of-islam e1859}
+Sütunlar Sözlüğü'nün girişinde, tanıklık iki tanıklıktan oluşan ilk tanıklık sütunu olarak kabul edilir: birincisi tek tanrılılığa inanmayı kabul eder, ikincisi ise Muhammed aracılığıyla vahyedilen Allah'ın mesajının kabulünü kabul eder. Giriş, bu mesajın telaffuz edilmesinin müminin daha geniş topluluğa, yani ulusa girişini gösterdiğini, İslam'ı benimseyenlerden talep edildiğini ve her zorunlu namazın sonunda tekrar edildiğini belirtir. {cite:oxford-dictionary-of-islam e1859}
 
 ## İslami İçerik Ansiklopedisi'nde
-تعرّف البطاقة الإسلام بأنه الاستسلام لله بالتوحيد والانقياد له بالطاعة والبراءة من الشرك وأهله، وتعرّف شهادة أن لا إله إلا الله بأنها أن يقر العبد عن اعتقاد جازم أن لا معبود بحق إلا الله فيعبده وحده، ولا تتحقق إلا بركنين هما نفي الألوهية عما سوى الله وإثبات العبادة الحقة له وحده، وتعدد لها ثمانية شروط هي العلم واليقين والإخلاص والصدق والمحبة والانقياد والقبول والكفر بما يعبد من دون الله، وتعرّف شهادة أن محمدًا رسول الله بأنها طاعته فيما أمر وتصديقه فيما أخبر واجتناب ما نهى عنه وزجر وألا يعبد الله إلا بما شرع. {cite:islamenc 114/20749} {cite:islamenc 114/20751} {cite:islamenc 114/20752} {cite:islamenc 114/20753}
+Kart, İslam'ı tek tanrıcılıkla Allah'a teslimiyet, itaat ve çoktanrıcılıktan ve halkından kopma yoluyla O'na teslimiyeti olarak tanımlar. Allah'tan başka bir tanrı olmadığına dair tanıklığı, hizmetkarın Allah'tan başka gerçek bir tanrı olmadığına ve yalnızca O'na ibadet ettiğine olan kesin inancı olarak tanımlar. Bu sadece iki temel unsurla gerçekleşir: Allah'tan başka hiçbir şeyden ilahi olmanın reddi ve yalnızca O'na ibadetin teydini vermek. Sekiz koşulu içerir: bilgi, kesinlik, samimiyet, doğruluk, sevgi, teslimiyet, kabul ve Allah'tan başka tapılan şeye inanmama. Ayrıca Muhammed'in Allah'ın Elçisi olduğuna dair tanıklığı, O'nun emrettiklerine itaat etmek, O'nun söylediklerine inanmak, O'nun yasakladığı ve yasakladıklarından kaçınmak ve Allah'a ancak O'nun yasakladığı şekilde ibadet etmek olarak tanımlar. {cite:islamenc 114/20749} {cite:islamenc 114/20751} {cite:islamenc 114/20752} {cite:islamenc 114/20753}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "İnancın İki Tanıklığı" başlığı altında listeler ve "İnanç, sonra Yüce Tanrı'ya İnanç, sonra İlahi Tek Tanrıcılık" olarak sınıflandırır. Başlığı İngilizceye "İnancın iki tanıklığı", Urduca'ya "Both Testimonies", Fransızcaya "La double attestation [de foi] (Ach-Chahâdatân), Türkçeye "Kelime-i Şehâdet" ve Endonezce'ye "Dua Kalimat Syahadat" olarak çevrilmiştir. {cite:terminologyenc 10818}

@@ -2,14 +2,18 @@
 id: person/al-asad-ibn-mammati
 lang: tr
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
-provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/al-asad-ibn-mammati.md}
 ---
 ## Özet
+Ebu el-Mekerim el-Esed Zakeriye bin Ebi Kudəma ibn Ebi Malih Mamati el-Masri, yazar ve şair; Mısır topraklarındaki diwanların gözetmeniydi ve birçok erdemi ve eseri vardı; 'Sultan Salah-al-Din'in Biyografisi'ni ve 'Kalila wa Dimna' adlı kitabı kaleme aldı. Ayrıca İbn Hallikan'ın oğlunun el yazısıyla görüb ondan alıntı yaptığı bir şiir koleksiyonu da yazdı; el-İmad el-İsfahani bunu 'El-Khurayda'da belirtmiş ve alıntılar yapmıştır; aile Hristiyandı ve el-Salahi'nin başında İslam'a geçmişti. {cite:wafayat-ayan}
 
-Ebu'l-Mekârim el-Es'ad Zekeriyya b. Ebi Kudame b. Ebi Mülih el-Memmati el-Mısri; kâtip ve şair. Mısır'da divanların nazırıydı, birçok erdemi ve eseri vardı; Selahaddin'in siretini ve «Kelile ve Dimne»yi manzum hâle getirdi. Onun, İbn Hallikan'ın oğlunun el yazısıyla gördüğü ve ondan naklettiği bir divanı vardır. İmadüddin el-İsfahani onu «el-Harîde»de anar ve bazı parçalar aktarır; aile Hristiyan iken Selahi saltanatının başlarında Müslüman olmuştur. {cite:wafayat-ayan}
+## İbn el-İmad'da
+İbn al-Imad onu 606 H yılında şöyle anar: yargıç el-As'ad Ebu el-Makarim As'ad ibn al-Hathir Ebu Sa'd Muhadhdhab ibn Mina ibn Zakeriya ibn Abi Qudamah ibn Abi Malih Mamati al-Masri, Mısır'da diwanların gözetimcisi, erdemlere sahipti ve birçok eser yazdı. Sultan Salah-al-Din'in biyografisini yazdı ve 'Kalila wa Dimna' adlı kitabı derledi. {cite:shadharat-dhahab vol. 7 p. 38} Cuma el-Avval'ın sonunda, Pazar günü altmış iki yaşında öldüğü ve ölümünün Halep'te gerçekleştiği belirtilmektedir. {cite:shadharat-dhahab vol. 7 p. 39}
 
-## İbnu'l-İmad'ın yanında
+## 'Önemli Kişilerin Ölümü'nden
+## Biyografisi
+Al-As'ad bin Mamati, Mısır'daki diwanların gözetmeniydi. {cite:wafayat-ihsan-abbas vol. 1 p. 210} Mamaty'nin oğlu Al-As'ad ve grubu, El-Salahi hanedanının başında İslam'a geçti. {cite:wafayat-ihsan-abbas vol. 1 p. 211} Al-As'ad bin Mamati, vezir Safi al-Din ibn Shukr'den kaçmak için Mısır'dan Halep'e kaçtı. {cite:wafayat-ihsan-abbas vol. 1 p. 212}
 
-İbnu'l-İmad, 606 H. yılının vefatları arasında Kadi el-Es'ad Ebu'l-Mekârim Es'ad b. el-Hatir Ebi Sa'd Muhezzeb b. Mina b. Zekeriyya b. Ebi Kudame b. Ebi Mülih el-Memmati el-Mısri'yi, kâtip ve şair olarak anar; Mısır'da divanların nazırı olduğunu, erdemleri ve birçok eseri bulunduğunu, Selahaddin'in siretini ve «Kelile ve Dimne»yi manzum hâle getirdiğini kaydeder. {cite:shadharat-dhahab vol. 7 p. 38} Cumadelula ayının sonunda bir Pazar günü, altmış iki yaşında Halep'te vefat ettiğini de aktarır. {cite:shadharat-dhahab vol. 7 p. 39}
+## Ölümü
+Al-As'ad bin Mamati, Şeyh Ali Al-Harawi'nin türbesinin yakınındaki Makam olarak bilinen mezarlığa defnedildi. {cite:wafayat-ihsan-abbas vol. 1 p. 212}

@@ -2,9 +2,9 @@
 id: concept/ratq-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ratq-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/ratq-fiqh.md}
 ---
 ## Tanım
 Dilde lizis, fıtık ve birleşemeyen kadınlarda o bölgede beyin sarsıntısı geçirmesine karşıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8619} Al-Nawawi, attisizmi bedenle ilişki yerinin tıkanması olarak tanımlarken, Al-Ruhaibani bunun yaratılışın başlangıcında erkek tarafından geçilmeyen, tıkanmış ve bağlı vulva olduğunu söylemiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8619}
@@ -20,3 +20,6 @@ Maliki şöyle derdi: Eğer Ortotezinin kocası iptal talep ederse ve o tedavi t
 
 ## Nafaka ve yemin
 ve sen cevap veriyorsun [[concept/nafaqa|Nafaka]] Riqq için ise, Riqq'ın kocaya teslim olduktan sonra mı yoksa karşılaştırıldığında mı gerçekleştiği, çünkü ondan zevk almak bazı açılardan mümkün ve onun ihmali değil. Bu, hukukçuların çoğunluğunun görüşüdür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8621} Maliki okuluna göre, bir salyangoz gibi yasak olan bir kap için bakım zorunlu değildir, ancak bir bilgin tarafından keyifle kullanılmazsa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8621} Ansiklopedi, kocanın karısı 'Ris' adına yemin ettiğini belirtir; çünkü yemin amacı cinsel ilişki değil, yakınlıktır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8621}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Rutq' olarak listelenmiş ve 'Diğer' altında sınıflandırılmıştır. Başlığı İngilizceye 'Blocked vajina', Urduca'ya 'Penetrasyonu imkansız kılan kadının özel bölgeleri', Fransızca'ya 'Atrésie', İspanyolca'ya 'Vaginismo [obstrucción a la penetración vaginal]' ve Endonezce'ye 'Tersumbat' olarak çevrilmiştir. {cite:terminologyenc 6516}

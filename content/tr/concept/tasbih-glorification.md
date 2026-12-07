@@ -2,8 +2,8 @@
 id: concept/tasbih-glorification
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tasbih-glorification.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tasbih-glorification.md}
 ---
 ## Özet
 Tasbih, Allah'ın tüm eksikliklerden yükselişidir ve anma, dua ve övgü anlamına gelir. Varsayılan ilke, her zaman tavsiye edilmektir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5051} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5052}
@@ -32,4 +32,7 @@ Abdullah ibn al-Zubeyr'in rivayet ettiği hadise dayanarak, gök gürültüsü d
 Allah'ı yüceltmenin ödülü büyüktür, hadislerde olduğu gibi: Bir günde yüz kez 'Subhan Allah wa bihamdihi' diyen kimsenin günahları silinir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5063}
 
 ## El-Taberi'nin Tafsir'inde
-[[passage/quran-2-30|30. ayette]] El-Taberi, "Allah'ı senin övgünle yücelt" diyerek açıklar; Araplar arasında Allah'ı yüceltmenin kökeni, O'nu nitelikleri arasında olmayan şeylerden yüceltmektir ve Allah'ın her anısı onlar için yüceltme ve duadır. Yüceltmenin meleklerin duası olduğu, Katadah'tan rivayet edildiği bilinen, Süddi'den ise dua olduğu söylenir. "Senin için kutsallaştırıyoruz" ifadesini arınma ve yüceltme olarak açıklar. {cite:tafsir-tabari-shakir-v01 p. 471} {cite:tafsir-tabari-shakir-v01 p. 476}
+içinde [[passage/quran-2-30|30. Ayet]] El-Tabari, 'Allah'ı senin övgünle yücelt' ifadesini açıklar; Araplar arasında Tanrı'yı yüceltmenin kökeni, O'nu nitelikleri arasında olmayan şeylerden yüceltmektir ve aralarındaki her Tanrı anısının yüceltme ve dua olduğunu belirtir. Yüceltmenin meleklerin duasıdır; Katada'dan bilinen yüceltme olduğu, Al-Suddi'den ise dua olduğu rivayet edilir. 'Senin için kutsallaştırıyoruz' ifadesini arınma ve yüceltme olarak açıklar. {cite:tafsir-tabari-shakir-v01 p. 471} {cite:tafsir-tabari-shakir-v01 p. 476}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu madde 'Tasbih' olarak listelenir ve 'Erdemler ve Görgü Kuralları, ardından Dileler ve Anma Fıkıhı, son olarak Mutlak Anmalar' olarak sınıflandırılır. Başlığı İngilizceye 'Allah'ın Yüceltmesi', Urduca'ya 'Bayan Karna', Fransızca'ya 'Yüceltme (Tasbîh)', Türkçeye 'Tesbih Etmek' ve Endonezce'ye 'Tasbih' olarak çevrilmiştir. {cite:terminologyenc 36620}

@@ -2,8 +2,8 @@
 id: concept/tazwir-forgery
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tazwir-forgery.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/tazwir-forgery.md}
 ---
 ## Özet
 Sahtecilik, bir şeyin özniteliğine aykırı şekilde geliştirilmesi ve tanımlanmasıdır; böylece dinleyici yanlışlıkla doğru sanır ve tanıklık, eylemler, para ve belgelerde yasaklanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5025} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5026}
@@ -36,3 +36,6 @@ Hukukçular, Hisbah ve Tabsira kitaplarından belgelerde sahtecilik biçimlerini
 
 ## Sahtecilik Kanıtı
 Sahtecilik, sahte kişinin kendi itirafı veya bir adamın canlı öldürüldüğüne tanıklık etmek ya da adam öldükten sonra bir eyleme tanıklık etmek gibi bazı yalanların ortaya çıkmasıyla kanıtlanır. Bazı Maliki ve Hanefi okullarında bazı Maliki ve Hanefi okulları, davacı davalının el yazısıyla bir gazete çıkarırsa, noterler huzurunda yazmaya zorlandığını belirtir; iki satır benzerse bu delil olarak kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5034}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi 'Sahtecilik' olarak listeler ve 'Diğer' olarak sınıflandırır. Başlığı İngilizceye 'Sahtecilik', Urduca'ya ise 'Gerçeğe aykırı bir şey sunmak, yanlış yapmak, uydurmak' olarak çevrilmiştir., Fransızca'ya 'Contrefaçon', İspanyolcaya 'Adulteración' ve Endonezce'ye 'Pemalsuan' olarak çevrilmiştir. {cite:terminologyenc 3648}

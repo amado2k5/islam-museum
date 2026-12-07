@@ -2,18 +2,23 @@
 id: person/awana-ibn-al-hakam
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code subagent (prose-gaps translation)"
-  model: claude-haiku-5-5
-  run: prose-gaps-translate-claude-person-9
-  source: "content/ar/person/awana-ibn-al-hakam.md"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/person/awana-ibn-al-hakam.md}
 ---
-
 ## Özet
-Avâne ibn el-Hakem ibn Iyâd ibn Vezr el-Kelbî, âlim ve haberci Ebû'l-Hakem el-Kûfî ed-Darîr; fasih kişilerden biri. «et-Târîh» ve «Muâviye ve Benî Ümeyye'nin Siyeri» adlı kitapları ve başka eserleri vardır; Hişâm ibn el-Kelbî ve başkaları ondan rivayet etti; aktarımında güvenilirdi. Nedîm, onun 147 H.'de öldüğünü söyledi. {cite:siyar-alam-nubala-ideas-house p.2979}
+Awana ibn al-Hakam ibn 'Iyad ibn Wazir al-Kalbi, âlim ve haber alimi Ebu el-Hakam el-Kufi el-Darir, etkileyici alimlerden biridir; 'El-Tarikh' ve 'Muaviye ve Banu Umeyyah'ın Hayatları' gibi kitapların yazarıdır. Hisham ibn al-Kalbi ve diğerleri ondan rivayet etmiş ve bunu aktarmada güvenilir olmuştur. El-Nadim, 147 Hicri yılında öldüğünü söylemiştir. {cite:siyar-alam-nubala-ideas-house p.2979}
 
-## el-A'lâm'daki biyografisi
-Zirikli, Kelb oymağından Avâne ibn el-Hakem ibn Avâne ibn Iyâd, Ebû'l-Hakem'in biyografisini verir; onu Kûfeli bir tarihçi olarak niteler ve vefatını 147 H. (764 M.) olarak tarihlendirir. {cite:al-aalam vol. 5 p. 93} Gözleri görmeyen, nesep ve şiir bilgisi olan, fasih biri olduğunu; Emevîler için haber uydurmakla suçlandığını anlatır. {cite:al-aalam vol. 5 p. 93} Yâkût'tan naklen, Medâinî'nin haberlerinin çoğunun ondan olduğunu ve onun tarih ile Muâviye'nin siyeri hakkında kitapları bulunduğunu aktarır. {cite:al-aalam vol. 5 p. 93}
+## Medyadaki çevirisi
+El-Zerkali, Banu Kalb, Ebu el-Hakam'dan Awana ibn al-Hakam hakkında bir biyografi yazar; onu Kufe'den bir tarihçi olarak tanımlar ve ölümünü 147 Hicri (764 M.S.) olarak tarihler. {cite:al-aalam vol. 5 p. 93} Kördü, soybilimi ve etkileyici şiirler konusunda bilgiliydi ve Emevi hakkında uydurma haberler uydurmakla suçlandı. {cite:al-aalam vol. 5 p. 93} Ayrıca Yaqut'un, Al-Mada'ini'nin raporlarının çoğunun kendisinden geldiğini ve tarih ile Muawiya'nın biyografisi üzerine bir kitabı olduğunu söylediğini aktarır. {cite:al-aalam vol. 5 p. 93}
+
+## Tanım
+O, Banu Kalb'den Awanah ibn al-Hakam ibn Awana ibn Iyad'dır. {cite:al-aalam vol. 5 p. 93} Soybilim ve şiir konusunda bilgiliydi ve etkileyici bir konuşma ustasıydı. {cite:al-aalam vol. 5 p. 93}
+
+## Biyografisi
+Kufa'dandı. {cite:al-aalam vol. 5 p. 93}
+
+## Eserleri
+Yaqut, Al-Mada'ini'nin raporlarının çoğunun kendisinden geldiğini belirtti. {cite:al-aalam vol. 5 p. 93} Muawiya'nın tarih ve biyografisi üzerine bir kitap yazdı. {cite:al-aalam vol. 5 p. 93}
+
+## Kaynakta belirtilenler
+Emeviyeler için haber uydurmakla suçlandı. {cite:al-aalam vol. 5 p. 93}

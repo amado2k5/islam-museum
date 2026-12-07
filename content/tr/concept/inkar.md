@@ -2,8 +2,8 @@
 id: concept/inkar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/inkar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/inkar.md}
 ---
 ## Tanım
 Dilbilimsel olarak inkâr, bir şeyin cehaletini, olumsuzlanmasını ve yanlışın yerine geçilmesini ifade eder. Hukukçulara göre, bu inkar anlamına gelir ve yanlışı değiştirir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3547}
@@ -17,15 +17,15 @@ Dilbilimsel olarak inkâr, bir şeyin cehaletini, olumsuzlanmasını ve yanlış
 
 ## İnkarı Gerçekleştirenler
 - Açıkça telaffuz edilebilecek ancak reddedilebilecek ifadeyle, örneğin "Bana iddia ettiğini ödünç vermedin." dediği gibi. 'Benimle hakkın yok' ifadesine gelince, anlaşmazlık vardır ve Maliki ile Hanefi mezhebi bunun İbn el-Kasım'a göre inkâr olmadığını, Hanbeli ve Şafii'lere göre ise inkar olduğunu savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3549}
-- Hem kabul hem inkârdan birlikte kaçınarak: Ebu Hanife'nin sahabeleri bunun inkâr olduğunu söylediler ve Hanbali ile Maliki görüşüne göre reddetmekle eşdeğerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3549} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3550}
-- Sessizlikle: Hanafi ve Şafiiler arasında fetva olan Ebu Yusuf'a göre bu bir inkâr olarak kabul edilir; Maliki ve Hanelilere göre reddetme olarak kabul edilir; bazı Hanbalilere göre ise hakim bunu hapse atar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3550} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3551}
+- Hem kabul hem inkârdan birlikte kaçınarak: Ebu Hanife'nin sahabeleri bunun inkâr olduğunu söylediler ve Hanbali ile Maliki görüşüne göre reddetmekle eşdeğerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3549}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3550}
+- Sessizlikle: Hanafi ve Şafiiler arasında fetva olan Ebu Yusuf'a göre bu bir inkâr olarak kabul edilir; Maliki ve Hanelilere göre reddetme olarak kabul edilir; bazı Hanbalilere göre ise hakim bunu hapse atar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3550}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3551}
 
 ## Delil ve yemin
 - İspat yükü davacıda, yemin ise suçluda olur; çünkü bu konuda bir tartışma vardır ve genel yargı şekli budur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3553}
-- Davacı delil sunarsa, onun adına karar verilir; eğer sunmazsa ve suç yemini ederse beraat eder; reddederse, Hanafi ve Hanbali'ye göre yargılanır; Maliki ve Şafiilere göre, ancak yemin ettikten sonra karar verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3553} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3554}
-- Maliki okuluna göre kötülüğün çözümü koşulları: uyuşmazlığın taraflarının borç veya tekrar satış içinde olması ve izinsiz giriş iddiasındaki davalının kendisine yapılan dava ile aynı şekilde tanınması. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3554} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3555}
+- Davacı delil sunarsa, onun adına karar verilir; eğer sunmazsa ve suç yemini ederse beraat eder; reddederse, Hanafi ve Hanbali'ye göre yargılanır; Maliki ve Şafiilere göre, ancak yemin ettikten sonra karar verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3553}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3554}
+- Maliki okuluna göre kötülüğün çözümü koşulları: uyuşmazlığın taraflarının borç veya tekrar satış içinde olması ve izinsiz giriş iddiasındaki davalının kendisine yapılan dava ile aynı şekilde tanınması. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3554}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3555}
 - Tanrı'nın hakları: Hanefiler, Malikiler ve Şafiiler suçlandıklarında buna yemin ederler, Hanbalılar ise Allah'ın haklarına yemin etmezler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3555}
-- Hizmetçilerin hakları: Hukukçular servet konusunda shalaf konusunda oybirliğiyle hemfikirdir, ancak diğerlerinde farklı görüş bildirirler. Güvenilenler hakkında üç görüş vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3555} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3556}
+- Hizmetçilerin hakları: Hukukçular servet konusunda shalaf konusunda oybirliğiyle hemfikirdir, ancak diğerlerinde farklı görüş bildirirler. Güvenilenler hakkında üç görüş vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3555}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3556}
 - Evlilik, dönüş, el-fiy', vekl ve el-vella: Ebu Hanifa'ya göre yemin etmez, ama Ebu Yusuf ve Muhammed'e göre yemin eder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3556}
 
 ## İnkar kararı yanlıştır
@@ -50,3 +50,6 @@ Hanefi, Maliki ve Hanbali âlimlerinin çoğu buna izin verirken, Şafii mezhebi
 
 ## Dini konuların reddi
 Bir şeyi reddeden kişi, dinin açık bir uzlaşısı olmadıkça inançsız sayılmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3558}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "İnkar" başlığı altında listeler ve "İnanç, önce İslam İsimleri ve Hükümleri, ardından Geçersiz Kılıcılar" olarak sınıflandırır. Başlığı İngilizceye "İnkar", Urduca'ya "Karna'nın İnkarı", Fransızcaya "Désaveu", İspanyolca'ya "Denegación, negación, rechazo" ve Endonezce'ye "Mengingkari" olarak çevrilmiştir. {cite:terminologyenc 43626}

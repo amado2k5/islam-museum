@@ -2,8 +2,8 @@
 id: concept/sabians-sabia
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/sabians-sabia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/sabians-sabia.md}
 ---
 ## Tanım
 Sablılar, Sabian'ın çoğuludur, yani bir dinden diğerine ayrılanlar. Kur'an'da, diğer milletlerin halkıyla birlikte Bakarah Suresi'nde (62) bahsedilmiştir: Gerçekten de, iman edenler, Yahudi, Hristiyanlar ve Sablılar—Allah'a ve ahiret gününe inanan ve doğru işler yapanlar—Rablerinden ödüllerini alırlar. Gerçek doğaları hakkında şöyle denir: Nuh dinini takip eden bir toplu, ya da konuşmalarında daha hoşgörülü olan bir grup Hristiyan grubu, ya da Mezmurlar okuyan bir grup Kitap ahli, dini Yahudilik ile Zerdüştlük arasında karışık bir halk, Yahudiler ile Hristiyanlar arasında, ya da Hristiyanlar ile Magiler arasında ya da 'Allah'tan başka tanrı yoktur, ne iş, ne kitap, ne peygamberdir.' diyen bir halk olduğudur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10265} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10266}
@@ -24,3 +24,6 @@ Kâfirlere uygulanan, genel olarak onlar için geçerlidir; örneğin, bir Sabia
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, alimlerin Sablıların gerçek doğası konusunda Nuh'un dinini ya da aksi görüş bildiren bir grup Hristiyan'ı takip ettikleri, dinlerinin Yahudilik ile Zerdüştlüğün birleşimi olduğu, Yahudiler ile Hristiyanlar arasında bir ayrılık olduğu, ya da meleklere tapıp Kıble'ye dua ettikleri, Mezmurlar okudukları ya da Allah'tan başka tanrı olmadığını, işin ne kitap ne kitap ne de peygamber olduğunu söylediklerini belirtir. Onların isimlerinde aynı fikirde olan iki farklı mezhep olduğu aktarılır: Hristiyanlardan daha yaşlı olarak tanımladığınız ve yedi gezegene tapan Harranlılar; ve Hristiyanlara benzeyen ve onlara Yohannesyalılar diyen bir grup Kitap ahli. İbn Teymiye'den, Tevrat ve İncil'den önce var olan ve birleşmiş üçüncü bir mezhep ekler. Dilde, Sablıların bir dinden diğerine ayrılanlar olduğu dilde belirtilir {cite:islamenc 109/10431}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Sabians" başlığı altında listeler ve "Tarikatlar ve Dinler" olarak sınıflandırır. Başlığı İngilizceye "Sabians", Urduca'ya "Sabian-sect", Fransızcaya "Sabéisme", İspanyolcaya "Sabeísmo", Türkçe'ye "Sâbieh (Sabiler)" ve Endonezce'ye "Ṣābi'ah" olarak çevrilmiştir. {cite:terminologyenc 5715}

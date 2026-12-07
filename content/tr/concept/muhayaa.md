@@ -2,8 +2,8 @@
 id: concept/muhayaa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/muhayaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/muhayaa.md}
 ---
 ## Tanım
 Dilbilimde 'muhayya' pasif bir biçimdir ve halkın 'tahiyya'ları her birine bilinen bir biçim vermiştir, yani 'nawba'. Terminolojide, faydaların halefiyet ve değişime göre bölünmesidir. Bölünme, bazı payları diğerlerinden ayırmaktır, bu yüzden 'muhayya' bundan daha özgüldür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15116}
@@ -25,3 +25,6 @@ Hazır olanlar, her biri kendi zamanında ayarlama yerini kullanabilir. Şafiile
 
 ## Adaptörde garanti
 Hanafileri ve Şafiiler, güvenilir konumdaki herkesin elini kabul eder, bu yüzden bir şey zarar görürse sorumluluk yoktur. Hanbalılar ise bu değişikliği çıplak bir değişiklik olarak görür ve sorumludur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15119}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Muhayah" başlığı altında sunar ve "Fıkıh ve İlkeleri, sonra İşlemlerin Fıkıhı, ardından Uzlaşma ve Mahalle Kararları" olarak sınıflandırılır. Başlığı İngilizceye "Joint usufruct", Urduca'ya "Agreed" ve Fransızca'ya "Arrangement" olarak çevrilmiştir. {cite:terminologyenc 7080}

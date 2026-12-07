@@ -2,8 +2,8 @@
 id: concept/asma-al-ghafur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-ghafur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-ghafur.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Hureyre'nin hadisinde şöyle rivayet edilir: "Allah'ın doksan dokuz adı v
 Kartta "Al-Ghafir - Al-Ghaffar" adı olarak tanımlanır; bu isim kullarını günahlarının kötülüğünden koruyan, onları cezalandırmayan ve üzerlerine gösterdiği merhamet ve merhamet perdesini ortaya çıkarır. Kartta İbn Teymiyye, İbn al-Kayyim ve al-Sa'di'den alıntı yapılır ve bunun Allah'ın yerleşik isimleri arasında yer aldığını, ancak En Güzel İsimler hakkında yazanların çoğunun bahsettiği belirtilir {cite:islamenc 104/1565}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-42-5|42:5]]، [[passage/quran-15-49|15:49]]، [[passage/quran-42-23|42:23]] {cite:islamenc 104/1565}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Al-Ghafoor" olarak listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "Al-Ghafūr (Her Şeyi Bağışlayan)", Urduca'ya "Bakhshna Wala", Türkçeye "El-Gafûr" ve Endonezce'ye "Al-Gafūr (Maha Pengampun)" olarak çevrilmiştir. {cite:terminologyenc 176635}

@@ -2,8 +2,8 @@
 id: concept/niyya-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/niyya-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/niyya-fiqh.md}
 ---
 ## Özet
 Dilbilimde niyet, niyet anlamına gelir; teknik terminolojide ise Hanefilere göre itaat etme ve Tanrı'ya yaklaşma niyeti anlamına gelir. Malikilere göre, bir kişinin niyeti, kalbiyle yapmak istediği şeydir ve bir şeyin niyeti, Şafiilere göre onun eylemiyle ve kalbin Hanbalilere göre Tanrı'ya yaklaşmak için ibadet etme kararlılığıyla bağlantılıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16711} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16712}
@@ -24,3 +24,6 @@ Vekiller niyetle kabul edilmez ve okullar itaat bölümleri konusunda ilişki ve
 Metonimikteki niyet boşanma, zihar, vakıf, evlilik, özgürleşme ve intikamı etkilerken, açık boşanma kasıtsız gerçekleşir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16755} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16759} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16760}
 Yeminde, yemin edenin adaletsizse niyeti, Hanefi'lere göre haksızlığa uğraması durumunda ise yemin edenin niyeti dikkate alınır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16757}
 Niyet, cihad, zekat, avcılık ve avcılığı etkiler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16761} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16762} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16763}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Kasıtlı' olarak listelenmiş, 'İnanç, sonra Allah'a İnanç, sonra İlahi Tek Tanrılılık' olarak sınıflandırılmıştır. Başlığı İngilizceye 'Intention', Urduca'ya 'Niyyah', Fransızca'ya 'Niyyah', Türkçe'ye 'Niyet' ve Endonezce'ye 'Niat' olarak çevrilmiştir. {cite:terminologyenc 6880}

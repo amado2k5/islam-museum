@@ -2,8 +2,8 @@
 id: place/al-jirana
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/al-jirana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/al-jirana.md}
 ---
 
 ## Özet
@@ -17,3 +17,6 @@ Mekke ile Taif arasında, Peygamber'in savaş sonrası ganimet ve esirleri topla
 
 ## İslami İçerik Ansiklopedisi'nde
 Kartta, El-Ce'ranah'ın Mekke'nin kuzeydoğusunda, Taif yolunda bir köy olduğu belirtilir. Peygamber, Taif Savaşı'ndan sonra oradan umre ayini yaptı, orada on üç gece kaldı ve Hunayn'ın ganimetlerini dağıttı. Haram sınırlarının dışında ve Mekke'ye 24 km uzaklıktadır. {cite:islamenc 103/5321}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi 'Al-Ja'rana' başlığı altında listeler ve 'Yerler' olarak sınıflandırır. Başlığı İngilizceye 'Al-Ji'rānah', Urduca'ya 'Ja'rana', Fransızca'ya 'Al Jiʽrânah' ve Türkçe'ye 'Ci'râne' olarak çevrilmiştir. {cite:terminologyenc 75899}

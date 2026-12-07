@@ -2,8 +2,8 @@
 id: concept/moustache-rules
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/moustache-rules.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/moustache-rules.md}
 ---
 ## Tanım
 'Al-Sharb', 'shirb' (içki) kelimesinin aktif bir ortacıdır ve ağızdan akan saçları ifade eder. Çoğulu 'shawarib'dir ve terim dilsel anlamdan sapmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9889}
@@ -41,3 +41,6 @@ Hukukçuların çoğu, i'tikaf yapan kişinin bıyığından alınmasının cami
 Şafiiler, bıyığını kesen biri için açıkça abdest alma ve ghusl sünnetini belirtmişlerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9898}
 Bıyığa karşı işlenen suç, sakala aittir ve bazı uzuvları gibi olur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9898}
 Ve içen kişi 'sınırlar' ve 'sarhoşluk' kavramlarını düşünür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9898}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Şerib" olarak listeler ve "Fıkıh ve İlkeleri, ardından İbadet Fıkıhı, sonra Arınma, ardından Fitre Sünneti" olarak sınıflandırır. Başlığı Endonezce'ye "Kumis" olarak çevrilmiştir. {cite:terminologyenc 8714}

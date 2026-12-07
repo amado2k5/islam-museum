@@ -2,20 +2,23 @@
 id: concept/adl-nikah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/adl-nikah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/adl-nikah.md}
 ---
 ## Özet
-Dilbilimde 'adl' yasak anlamına gelirken, hukukçular evlilikte evliliği engellemek anlamına gelirken, khul'da ise eşin kendini feda etmesi için zarar vermek anlamına gelir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11650}.
+Dilbilimsel terimlerle 'adil' yasak anlamına gelirken, hukukçular evlilikte evliliği engellemek anlamında, 'khul'da ise kendini affettirmek için eşe zarar vermek anlamına gelir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11650}.
 
 ## Karar
-Vasinin, yetkin bir kadınla evlenme hakkı yasaktır, kocanın karısını zarar vererek onu kurtarması yasaktır ve vasinin 'a'dil'i, kadının çıkarına ise izin verilir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+Vasinin, yetkin bir kadınla evlenmesinden 'müslin' olması yasaktır, kocanın 'deli' olması karısının ona zarar verip fidyesini yasaklaması ve vasinin 'deliliği' kadının yararına ise izin verilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
 
 ## Koruyucu ne zaman ısrarcı olacak?
-Bir kadın nitelikli bir erkeği davet ederse veya yetkin bir erkeğe evlenme teklif ederse ve kabul edilebilir bir sebep olmadan reddederse, 'a'idil' olarak kabul edilir. Çeyiz (atasözündeki çeyiz) konusunda düşünce okulları arasında anlaşmazlıklar vardır ve Malikiler, zorlayan babanın hitabı reddetmesini ancak zarar vermek niyetinde değilse bir araç olarak görürler {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+Bir kadın yetkin bir erkeği davet ederse veya yetkin bir adama evlenme teklif ederse ve kabul edilebilir bir sebep olmadan reddederse, o 'aa'id' olarak kabul edilir. Çeyiz (çeyiz) konusunda düşünce okulları arasında anlaşmazlıklar vardır ve Malikiler, zorla babanın mektubunun reddedilmesini, zarar vermek istemedikçe 'kaslı' olarak görmezler {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
 
 ## Kas Etkisi
-Hükümdarın evlilik emri belirlenirse, reddederse, yetki Hanefi, Şafii ve Maliki mezhebine göre sultana, okuldaki Hanbalilere göre ise daha uzak koruyucuya geçer ve herkes hükümdarın kocasıyla tartışırsa {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11652}.
+''Adil kurulursa, hükümdarın evlilik emri belirlenmiş olur; reddederse, yetki Hanefi, Şafii ve Maliki mezhebine göre sultana, okuldaki Hanbalilere göre ise daha uzak koruyucuya geçer. Eğer tüm 'Adil hükümdarın kocası ise, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11652}.
 
 ## Arama Konumları
-Khul' ile ilgili kararlar 'khul'da, vasilik ise 'evlilik vesayeti'nde {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651} ele alınır.
+Khul' hükümleri 'khul'da, vasilik ise 'evlilik vesayeti'nde ele alınır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Adl" başlığı altında listeler ve "Fıkıh ve İlkeleri, Önce Aile Hukuku, sonra Evlilik, ardından Evlilik Koşulları" olarak sınıflandırır. Başlığı İngilizceye "Evliliği Önlemek", Urduca'ya "Bir Kadını Haksız Yere Evlenmekten Engelleyen Vasi" ve Endonezce'ye "Keengganan" olarak çevrilmiştir. {cite:terminologyenc 64586}

@@ -2,8 +2,8 @@
 id: concept/asma-al-aziz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-aziz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asma-al-aziz.md}
 ---
 
 ## Özet
@@ -19,3 +19,6 @@ Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dok
 Kart, 'El-Aziz' adını gücü, hakimiyeti ve direnciyle her şeyi fethetmiş tam bir onur sahibi olarak tanımlar. Anlamında El-Hattabi, İbn Teymiyye, İbn El-Kayyim ve El-Seydi'den sözler aktarılır; En Güzel İsimler hakkında yazanların çoğu onu ansa da Yüce Allah'ın yerleşik isimleri arasında yer alır {cite:islamenc 104/1612}.
 
 Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-260|2:260]]، [[passage/quran-3-4|3:4]]، [[passage/quran-36-38|36:38]] {cite:islamenc 104/1612}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilen İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "El-Aziz" olarak listeler ve "En Güzel İsimler" olarak sınıflandırır. Başlığı İngilizceye "El-'Azīz (Her Şeye Gücü Yeten)", Urduca'ya "Ghalib", Türkçeye "El-Aziz" ve Endonezce'ye "El-'Azīz (Mahamulia)" olarak çevrilmiştir. {cite:terminologyenc 176585}

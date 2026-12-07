@@ -2,8 +2,8 @@
 id: concept/bada
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/bada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/bada.md}
 ---
 
 ## Özet
@@ -17,3 +17,6 @@ Mezheplerin takipçileri, 'al-bada' fikrinin el-Muhtar tarafından önerildiği 
 
 ## Rakipler
 Şiiler içinde bile Süleyman ibn Jarir al-Zaidi, İmamiyiye'yi takiyye ve el-bada' hataları nedeniyle eleştirmiştir. En güçlü muhalifler, şeriatın bada gerektirdiği için kaldırılmasını reddeden Yahudilerdi; aynı şekilde el-Tebarani el-Mes'udi yazarı Yahya ibn Zekariya da aynı şekilde davranmıştır. Üçüncü yüzyıl Hicri / 9. yüzyılda, el-bid'a'nın şiirsel incelikleri nedeniyle sözel zekanın sınavı olduğu görülmektedir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 908}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Başlangıç" başlığı altında sunar ve "İnanç, sonra İlahi Kader ve Kader'e İnanç, ardından İlahi Kader ve Kararın Seviyeleri" olarak sınıflandırılır. Başlığı İngilizceye "İlahi Kader ve Kararda Değişim", Urduca'ya ise "saklandıktan sonra ortaya çıkmak, görüşün ortaya çıkması, görüş değişikliği" olarak çevrilmiştir. Fransızca'da "La prise de conscience", İspanyolca'da "Al-bada" ve Endonezce'de "Akidah Badā" olarak tercüme edilmiştir. {cite:terminologyenc 46042}

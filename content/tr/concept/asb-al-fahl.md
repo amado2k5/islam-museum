@@ -2,8 +2,8 @@
 id: concept/asb-al-fahl
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asb-al-fahl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/asb-al-fahl.md}
 ---
 ## Özet
 Sözlükte asb, bir kısrağın çiftleşmesi, yani bir dişinin yerine geçmesidir; ayrıca onun menisi veya çiftleşme ücretleri anlamına da gelebilir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
@@ -16,3 +16,6 @@ Hukukçular, peygamberlik yasağı nedeniyle aygır hizmetinin satışının yas
 
 ## Arama Konumları
 İstihdam 'ücretler' kapsamında ele alınır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Asb al-Fahl" başlığı altında sunar ve "Fıkıh ve İlkeleri, sonra İşlemlerin Fıkıhı, ardından Ijara" olarak sınıflandırır. Başlığı İngilizceye "Çiftleşmek için kiralanan erkek hayvan", Urduca'ya "Çiftleşmek için kiralanan erkek hayvan", Urduca'ya ise "Dişisine biner, boğanın dişisi menidir" olarak tercüme edilmiştir., Fransızcaya "Animal reproducteur / Étalon", İspanyolca "Animal semental" ve Endonezce'ye "Mengawinkan pejantan" olarak çevrilmiştir. {cite:terminologyenc 64585}

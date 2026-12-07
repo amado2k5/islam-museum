@@ -2,8 +2,8 @@
 id: concept/row-prayer-saff
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/row-prayer-saff.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/concept/row-prayer-saff.md}
 ---
 
 ## Tanım
@@ -17,3 +17,6 @@ En iyi sıralar erkeklerin ilk sıralarıdır, kadınların en iyi sıraları is
 
 ## Kavga ve Cenazedeki Tartışma
 Cihat yapmak zorunda olanların, iki sıranın buluşmasında sıralardan ayrılmaları, ancak sapma veya gruba taraflı olmadıkça yasaktır ve bu yalnızca kâfir sayısı iki katı atarsa izinlidir. Sıranın cenaze üzerine hizalanması ve sıraların üçten az olmaması önerilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10402} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu girdi "Sınıf" olarak listelenmiştir ve "Fıkıh ve İlkeleri, sonra İbadet Fıkıhi, sonra Dua, sonra Dua, ardından Dua Tanımı" olarak sınıflandırılmıştır. Başlığı İngilizceye "Sıra, Tren" ve Endonezce'ye "Saf (Barisan)" olarak çevrilmiştir. {cite:terminologyenc 351}
