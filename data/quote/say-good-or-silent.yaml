@@ -1,0 +1,68 @@
+id: quote/say-good-or-silent
+class: quote
+label:
+  ar: "فليقل خيراً أو ليصمت"
+  en: "Speak good or remain silent"
+  ur: "اچھی بات کہو یا خاموش رہو"
+  fr: "Dire du bien ou se taire"
+  es: "Decir el bien o callar"
+  tr: "Hayır söyle veya sus"
+  id: "Berkata baik atau diam"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 15)⁩: «فليقل خيراً أو ليصمت»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 15): “Speak good or remain silent”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 15)⁩: «اچھی بات کہو یا خاموش رہو»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 15) : « Dire du bien ou se taire »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 15): «Decir el bien o callar»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 15): “Hayır söyle veya sus”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 15): “Berkata baik atau diam”."
+text:
+  original:
+    lang: ar
+    text: "من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت"
+  translations:
+    en:
+      text: "Whoever believes in Allah and the Last Day, let him speak good or remain silent"
+      license: AI-GENERATED
+    ur:
+      text: "جو شخص اللہ اور آخرت کے دن پر ایمان رکھتا ہے اسے چاہیے کہ اچھی بات کہے یا خاموش رہے"
+      license: AI-GENERATED
+    fr:
+      text: "Quiconque croit en Allah et au Jour dernier, qu’il dise du bien ou qu’il se taise"
+      license: AI-GENERATED
+    es:
+      text: "Quien crea en Alá y en el Último Día, que diga algo bueno o que calle"
+      license: AI-GENERATED
+    tr:
+      text: "Allah’a ve ahiret gününe iman eden ya hayır söylesin ya da sussun"
+      license: AI-GENERATED
+    id:
+      text: "Barangsiapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 7
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "رواه البخاري ومسلم"
+    en: "Narrated by al-Bukhari and Muslim"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 15"
+  form: verbatim
+  excerpt: "فليقل خيراً أو ليصمت"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 15"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft

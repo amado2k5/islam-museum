@@ -1,0 +1,68 @@
+id: quote/halal-clear-haram-clear
+class: quote
+label:
+  ar: "الحلال بين والحرام بين"
+  en: "The lawful is clear and the unlawful is clear"
+  ur: "حلال واضح ہے اور حرام واضح ہے"
+  fr: "Le licite est clair et l’illicite est clair"
+  es: "Lo lícito es claro y lo ilícito es claro"
+  tr: "Helâl bellidir, haram da bellidir"
+  id: "Yang halal itu jelas dan yang haram itu jelas"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 6)⁩: «الحلال بين والحرام بين»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 6): “The lawful is clear and the unlawful is clear”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 6)⁩: «حلال واضح ہے اور حرام واضح ہے»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 6) : « Le licite est clair et l’illicite est clair »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 6): «Lo lícito es claro y lo ilícito es claro»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 6): “Helâl bellidir, haram da bellidir”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 6): “Yang halal itu jelas dan yang haram itu jelas”."
+text:
+  original:
+    lang: ar
+    text: "الحلال بين والحرام بين، وبينهما أمور مشتبهات لا يعلمهن كثير من الناس؛ فمن اتقى الشبهات فقد استبرأ لدينه وعرضه"
+  translations:
+    en:
+      text: "The lawful is clear and the unlawful is clear, and between them are doubtful matters that many people do not know; whoever avoids the doubtful has safeguarded his religion and his honor"
+      license: AI-GENERATED
+    ur:
+      text: "حلال واضح ہے اور حرام واضح ہے اور ان دونوں کے درمیان مشتبہ چیزیں ہیں جنہیں بہت سے لوگ نہیں جانتے؛ جو شخص مشتبہات سے بچا اس نے اپنے دین اور اپنی عزت کو بچا لیا"
+      license: AI-GENERATED
+    fr:
+      text: "Le licite est clair et l’illicite est clair, et entre les deux il y a des affaires ambiguës que beaucoup de gens ne connaissent pas ; qui s’en préserve a sauvegardé sa religion et son honneur"
+      license: AI-GENERATED
+    es:
+      text: "Lo lícito es claro y lo ilícito es claro, y entre ambos hay asuntos dudosos que mucha gente no conoce; quien se aparta de lo dudoso preserva su religión y su honor"
+      license: AI-GENERATED
+    tr:
+      text: "Helâl bellidir, haram da bellidir; ikisinin arasında ise insanların çoğunun bilmediği şüpheli şeyler vardır; şüpheli şeylerden sakınan kimse dinini ve ırzını korumuş olur"
+      license: AI-GENERATED
+    id:
+      text: "Yang halal itu jelas dan yang haram itu jelas, dan di antara keduanya ada perkara syubhat yang tidak diketahui banyak orang; siapa menjauhi syubhat maka ia telah memelihara agama dan kehormatannya"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 3
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "حديث الشبهات؛ رواه البخاري ومسلم"
+    en: "The doubtful-matters hadith; narrated by al-Bukhari and Muslim"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 6"
+  form: verbatim
+  excerpt: "الحلال بين والحرام بين"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 6"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft

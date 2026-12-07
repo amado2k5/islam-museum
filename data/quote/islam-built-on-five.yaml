@@ -1,0 +1,68 @@
+id: quote/islam-built-on-five
+class: quote
+label:
+  ar: "بني الإسلام على خمس"
+  en: "Islam is built upon five"
+  ur: "اسلام کی بنیاد پانچ چیزوں پر ہے"
+  fr: "L’islam est bâti sur cinq piliers"
+  es: "El islam se fundamenta en cinco"
+  tr: "İslam beş şey üzerine kurulmuştur"
+  id: "Islam dibangun di atas lima perkara"
+summary:
+  ar: "قول مأثور عن محمد ⁦(حديث الأربعين النووية رقم 3)⁩: «بني الإسلام على خمس»."
+  en: "A saying attributed to Muhammad (Nawawi's Forty, hadith 3): “Islam is built upon five”."
+  ur: "محمد سے منسوب قول ⁦(نووی کی چالیس، حدیث نمبر 3)⁩: «اسلام کی بنیاد پانچ چیزوں پر ہے»."
+  fr: "Parole attribuée à Muhammad (les Quarante de Nawawi, hadith 3) : « L’islam est bâti sur cinq piliers »."
+  es: "Dicho atribuido a Muhammad (Los cuarenta de Nawawi, hadiz 3): «El islam se fundamenta en cinco»."
+  tr: "Muhammed'e atfedilen söz (Nevevi'nin Kırkı, hadis 3): “İslam beş şey üzerine kurulmuştur”."
+  id: "Perkataan yang dinisbahkan kepada Muhammad (Empat Puluh Nawawi, hadis 3): “Islam dibangun di atas lima perkara”."
+text:
+  original:
+    lang: ar
+    text: "بني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، والحج، وصوم رمضان"
+  translations:
+    en:
+      text: "Islam is built upon five: the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing prayer, giving zakah, the pilgrimage, and fasting Ramadan"
+      license: AI-GENERATED
+    ur:
+      text: "اسلام کی بنیاد پانچ چیزوں پر ہے: گواہی کہ اللہ کے سوا کوئی معبود نہیں اور محمد اس کے رسول ہیں، نماز قائم کرنا، زکوٰۃ دینا، حج اور رمضان کے روزے"
+      license: AI-GENERATED
+    fr:
+      text: "L’islam est bâti sur cinq piliers : le témoignage qu’il n’y a de dieu qu’Allah et que Muhammad est le Messager d’Allah, l’accomplissement de la prière, l’aumône légale, le pèlerinage et le jeûne de Ramadan"
+      license: AI-GENERATED
+    es:
+      text: "El islam se fundamenta en cinco: el testimonio de que no hay más dios que Alá y de que Muhammad es el Mensajero de Alá, el establecimiento de la oración, la entrega del azaque, la peregrinación y el ayuno de Ramadán"
+      license: AI-GENERATED
+    tr:
+      text: "İslam beş şey üzerine kurulmuştur: Allah’tan başka ilah olmadığına ve Muhammed’in Allah’ın Resulü olduğuna şehadet etmek, namazı kılmak, zekâtı vermek, haccetmek ve Ramazan orucunu tutmak"
+      license: AI-GENERATED
+    id:
+      text: "Islam dibangun di atas lima perkara: kesaksian bahwa tiada tuhan selain Allah dan bahwa Muhammad adalah utusan Allah, mendirikan salat, menunaikan zakat, haji, dan puasa Ramadan"
+      license: AI-GENERATED
+attributions:
+- entity: person/muhammad
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/arbaun-nawawi
+delivery:
+  mode: spoken
+  occasion:
+    ar: "حديث الأركان الخمسة؛ رواه البخاري ومسلم"
+    en: "The five-pillars hadith; narrated by al-Bukhari and Muslim"
+attestations:
+- source: source/arbaun-nawawi
+  locator: "hadith 3"
+  form: verbatim
+  excerpt: "بني الإسلام على خمس"
+sources:
+- source/arbaun-nawawi
+provenance:
+  layer: own-research
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 3"
+  generated_by: "Devin (SWE-2 High)"
+  model: "SWE-2 High"
+  run: quotes-pilot-person-muhammad-2026-12-07
+status:
+  review: draft
