@@ -1,0 +1,10 @@
+id: person/habira-ibn-yarim
+class: person
+label: { ar: "هبيرة بن يريم" }
+summary:
+  ar: "هو الخارفي الشبامي، أبو الحارث، من أهل الكوفة وأصحاب المختار الثقفي، وله رواية للحديث. ذكره ابن سعد في الطبقة الأولى من التابعين الكوفيين، وعدّ بعض المحدثين من ثقاتهم، مع الإشارة إلى أن صلته بالمختار هفوة منه."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-105" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/kufa, note: "شاهد المصدر: من أهل الكوفة — vol. 8 p. 77", sources: [source/al-aalam] }

@@ -11,6 +11,6 @@ gender: male
 died: { edtf: "816", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
   - { type: lived_in, target: place/kufa, confidence: low, note: "Associated with الكوفة per the record's own summary text; relation type pending review.", sources: [source/tabari-tarikh-abu-al-fadl] }
-sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/wikidata-harthama-ibn-ayan]
+sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/wikidata-harthama-ibn-ayan, source/al-aalam]
 provenance: { layer: own-research, generated_by: "Claude (Haiku 5.5) from Apple Vision OCR of Tabari, batch 5", sources: [source/tabari-tarikh-abu-al-fadl] }
 status: { review: draft, completeness: 2, generated_by: "body pages read; Claude (Haiku 5.5)" }

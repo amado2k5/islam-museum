@@ -1,0 +1,10 @@
+id: person/hiba-allah-al-abbasi
+class: person
+label: { ar: "هبة الله العباسي" }
+summary:
+  ar: "كان هبة الله العباسي عالماً بالغناء وشاعراً من أمراء آل عباس وأهل بغداد، جالس الخلفاء وكان آخر من جالسه المعتمد على الله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-104" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/al-abbas, note: "شاهد المصدر: من أمراء آل عباس — vol. 8 p. 70", sources: [source/al-aalam] }

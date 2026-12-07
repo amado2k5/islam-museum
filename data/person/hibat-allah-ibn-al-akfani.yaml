@@ -26,8 +26,9 @@ regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: died_in, target: place/damascus, note: "الأعلام: وكانت وفاته في دمشق — ج 8 ص 71", sources: [source/al-aalam] }
   - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with Damascus per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

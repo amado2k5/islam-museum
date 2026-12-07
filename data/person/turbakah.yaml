@@ -1,0 +1,10 @@
+id: person/turbakah
+class: person
+label: { ar: "توربكه" }
+summary:
+  ar: "ولد توربكه في مانهايم، وعلم العربية في هيدلبروغ وهاله. نشر بالعربية درة الغواص للحريري، والملاحن لابن دريد، والجزء الأول من المفضليات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-104" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/manahaim, note: "شاهد المصدر: ولد في مانهايم — vol. 8 p. 69", sources: [source/al-aalam] }
