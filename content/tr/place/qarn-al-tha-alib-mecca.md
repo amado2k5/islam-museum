@@ -2,12 +2,15 @@
 id: place/qarn-al-tha-alib-mecca
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/qarn-al-tha-alib-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/qarn-al-tha-alib-mecca.md}
 ---
 
 ## Özet
-Kartta, Qarn al-Tha’lab’ın Mina’ya bakan eski bir dağ olduğu belirtiliyor {cite:islamenc 103/5373}.
+Kart, Tilki Boynuzu'nu Mina'yı gören eski bir dağ olarak tanımlar. {cite:islamenc 103/5373}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, Karn el-Sa'aleb'in Mina'ya bakan eski bir dağ olduğu belirtiliyor ve Cebrail'in Taif'ten döndükten sonra Peygamber'e dağ meleği eşliğinde yaptığı çağrının burada gerçekleştiği, Cami-i Şehadet'in güneydoğusunda, Cemretü'l-Akabe yakınlarında bulunduğu ve genişleme nedeniyle kaldırıldığı, ayrıca bu ismin Karn el-Manazil yakınlarındaki bir yere de verildiği ifade ediliyor {cite:islamenc 103/5373}.
+Kart, Tilkiler Boynuzu'nu Mina'ya bakan eski bir dağ olarak tanımlar. Kartta, Cebrail'in Peygamber'e yaptığı çağrının, Dağlar Kralı eşliğinde Taif'ten döndükten sonra gerçekleştiğini ve bunun güneydoğusunda El-Bayah Camii'nin bitişiğinde, Akabe Ceme'sinden sonra olduğunu ve genişleme nedeniyle kaldırıldığını belirtir. İsim ayrıca Evler Boynuzu yakınlarındaki bir yeri ifade eder {cite:islamenc 103/5373}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde bu giriş 'Tilkilerin Boynuzu' olarak listelenmiş ve 'Yerler' altında sınıflandırılmıştır. Başlığı İngilizceye 'Qarn ath-Tha'aalib' olarak çevrilmiştir. {cite:terminologyenc 76023}

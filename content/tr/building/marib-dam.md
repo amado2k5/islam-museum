@@ -2,18 +2,36 @@
 id: building/marib-dam
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/building/marib-dam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/building/marib-dam.md}
 ---
 
-## Özet
-MÖ 650'den önceki yüzyıllarda, başkentleri [[place/sirwah|Sarwah olan]] [[polity/kingdom-of-saba|Saba]] Mukarribleri döneminde yapımına başlanan Marib Barajı, [[place/yemen|Yemen tarihinde büyük önem taşımaktadır]] {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}.
+## Sonuç
+Merib Barajı; Seba Krallığı'nın büyük barajı, Makaribe döneminde inşa edilmiş ve dünyanın kaynaklarını sağlamış, çatlakları devam edene kadar devam etmiştir—Saba Suresindeki Arim tufanı—yaklaşık 450-451 yılları arasında.
 
-## Yıkılmak
-[[event/first-abyssinian-occupation-of-yemen|ilk Habeşistan işgalinden]] bağımsızlığını kazandıktan sonra, Marib Barajı'nda gedikler oluşmaya başladı ve Kur'an'da Arim Tufanı olarak anılan büyük sel, 450 veya 451 yılında meydana geldi. Bu, medeniyetin yıkımına ve halkın dağılmasına yol açan büyük bir olaydı {cite:mubarakpuri-raheeq p.24}. Bkz. [[event/flood-of-al-aram|Arim]] ve [[passage/quran-34-16|Saba Tufanı 16]].
+## Konum ve bağlam
+Al-Rahiq, önce Ma'min kolonilerinin, ardından Al-Jawf'taki Sabaya'nın "Yemen tarihinde büyük öneme sahip Marib Barajı'nı inşa ettiğini ve onlara dünyanın kaynaklarının çoğunu sağladığını" kaydeder; ta ki "Kur'an'da 'Arim Tufanı' olarak bahsedilen büyük tufan, M.S. 450 veya 451 yılında gerçekleşen" ve kentsel gelişimin yıkımına ve halkların dağılmasına yol açan önemli bir olay olan bu baraj gerçekleşti.
+
+## Metinlerde
+Al-Raheeq şöyle diyor: "Sonra Yemen tarihinde büyük öneme sahip olan ve onlara dünyanın kaynaklarının çoğunu sağlayan Marib Barajı'nı inşa ettiler." {cite:mubarakpuri-raheeq p.22}.
+Devam ediyor: "Kur'an'da 'Aram Tufanı olarak anılan büyük tufan, 450 Hile yılında gerçekleşti.' {cite:mubarakpuri-raheeq p.23}.
 
 ## Araştırmacılar İçin Notlar
-Tarihler yazarın tahminidir; kaynakların yılları belirleme konusunda farklılık gösterdiğini belirtmek gerekir {cite:mubarakpuri-raheeq p.25}.
+- Yayınlanmış kaynak: Al-Riq Al-Khatum (2021 baskısı, sayfa 22-24). Hasatta Kur'an'ı açıklayan bir metin bulunmamaktadır.
+- Nektardaki tufan tarihi 450 veya 451 AD'dir; kayıt özeti yaklaşık 450 AD olduğunu belirtir.
 
-## Genç ziyaretçiler için
-Marib Barajı, eski Yemen'de büyük bir su bariyeriydi; bir gün yıkıldı ve büyük bir vadi sular altında kaldı, birçok kabile dağıldı.
+## Önceki metin
+Bu incelemeden önceki sayfa metni olduğu gibi kaydedilir:
+
+### Özet
+Marib Barajı Makaraba döneminde inşaatına başlanan baraj [[polity/kingdom-of-saba|Saba]] başkentlerinde [[place/sirwah|Temizle]] MÖ 650 öncesi yüzyıllarda yer almakta olup, tarihte önemli bir yere sahiptir [[place/yemen|Yemen]] {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}.
+
+### çöküş
+Yemen bağımsızlığını kazandıktan sonra [[event/first-abyssinian-occupation-of-yemen|Birinci Habeşistan İşgali]] Marib Barajı'nda çatlaklar oluşmaya başladı; ta ki Kur'an'da bahsedilen büyük sel 'Aram tufanı 450 veya 451 yılında gerçekleşene kadar; bu olay, kentsel gelişimin yıkılmasına ve halkların dağılmasına yol açan önemli bir olaydı {cite:mubarakpuri-raheeq p.24}. bak [[event/flood-of-al-aram|Ağaçların Seli]] و [[passage/quran-34-16|Saba 16]].
+
+### Araştırmacılar İçin Notlar
+Tarihler, yazarın tahminidir ve yılların belirlenmesinde kaynaklardaki farklılıklar belirtilir {cite:mubarakpuri-raheeq p.25}.
+
+### Genç ziyaretçiler için
+Marib Barajı, antik Yemen'de büyük bir su bariyeridir; bir gün kırıldı ve birçok kabileyi bölen büyük bir vadiden aktı.

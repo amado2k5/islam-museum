@@ -2,24 +2,27 @@
 id: building/jame-masjid-isfahan
 lang: tr
 source_lang: ar
-translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
-status: { review: draft }
-provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/jame-masjid-isfahan.md'}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/building/jame-masjid-isfahan.md}
 ---
 
-## Özet
-[[place/isfahan|İsfahan]]'daki Cuma Camisi ⁦(Cam-i Cami)⁩, Fars'ta Selçuklu yönetiminin ⁦(1038-1118)⁩ göze çarpan bir mimari ifadesidir; 1051'de İsfahan, Tuğrul Bey döneminde Selçuklu başkenti oldu ve Cuma Camisi, imparatorluğunun ilk zengin mimari projeleri arasındaydı {cite:archnet site 1621}. Wikidata onu İsfahan Cam-i Cami Camii olarak kaydeder, UNESCO Dünya Mirası alanları arasında sayar ve mimari tarz iddialarını Abbasî'den Safevî dönemine uzanan bir yelpazede verir {cite:wikidata Q1256501}.
+## Sonuç
+İsfahan Camii, 1038 ile 1118 yılları arasında Pers'teki Selçuklu yönetiminin en önemli mimari simgelerinden biridir. 12. yüzyılda planı dört ivanın üzerinde yerleşene kadar çok sayıda sütunlu eski bir caminin üzerinde büyümüştür {cite:archnet site/1621}. İsfahan'da, Tahran'ın yaklaşık 340 kilometre güneyinde yer almakta olup, mimarisi İran'daki İslami mimarinin ardışık evrelerinden eserleri birleştirmektedir {cite:archnet site/1621}.
 
-## Hypostyle'dan dört eyvanlı plana
-Archnet, Selçuklu fethinden önce arazide onuncu yüzyıldan kalma hypostyle planlı bir Cuma Camisi bulunduğunu kaydeder; plan, 65 × 55 m'lik hypostyle bir avludan, dört eyvanın, güney ve kuzeydeki kubbeli odaların ve iki minarenin eklenmesiyle on ikinci yüzyılda yerleşen dört eyvanlı plana evrildi {cite:archnet site 1621}.
+## İsfahan Selçuklu
+Arshant, İsfahan'ın 1051 yılında Tuğhril Beg döneminde Selçukluların başkenti olduğunu ve Cuma Camii'nin Selçuklu devletindeki en erken büyük mimari projelerden biri olduğunu kaydeder {cite:archnet site/1621}. Selçuklu fethi öncesinde, MS 10. yüzyıla kadar uzanan çok sütunlu büyük bir cami vardı {cite:archnet site/1621}. Plan, daha sonra 65x55 metre ölçülerinde sütunlu dikdörtgen bir avludan, MS 12. yüzyılda dört iwanlı bir plana evrildi; buna iwanlar, kuzey ve güney kubbeleri ile iki minare eklendi {cite:archnet site/1621}.
 
-## Selçuklu kubbeleri
-1086-1087'de Sultan Melikşah Ebu'l-Feth'in veziri Nizamülmülk, yeniden inşanın parçası olarak güneybatıda kubbeli bir oda ⁦(15 m kenar, ~30 m yükseklik)⁩ inşa ettirdi; kaburgalı kubbesi, eski caminin sekiz büyük ayağı tarafından taşınan bir mukarnas geçiş bölgesine dayanır ve Ardistan, Kazvin ve Zavara'daki sonraki camilerin örneği oldu {cite:archnet site 1621}. Tacü'l-Mülk tarafından sipariş edilen kuzeydoğu kubbesi 1088-1089'da Melikşah'ın eşi Terkan Hatun için yapıldı; güneybatı kubbesinden küçüktür ve sekizgen geçiş bölgesine sahip dev ayaklardan oluşan kare bir tabana dayanır {cite:archnet site 1621}.
+## Nizam Kral Kubbesi
+1086–1087 yılları arasında, Ebu el-Feth Malik Şah'ın veziri Nizam al-Mulk, yeniden inşa çalışmaları kapsamında güneybatı tarafında bir kubbe inşasını emretti. {cite:archnet site/1621}. Odasının yan tarafı 15 metre uzunluğunda ve yaklaşık 30 metre yüksekliğindedir ve kaburgalı kubbesi, eski camiden sekiz büyük destek tarafından desteklenen bir muqarnas geçiş alanı üzerinde durur. {cite:archnet site/1621}. Bu kubbe, Ardastan, Hazar Dağları ve Zuwara'da daha sonraki camilerin ilk modeli oldu. {cite:archnet site/1621}.
 
-## Sonraki eklemeler
-On dördüncü yüzyılda güneydoğu tarafına eklenen Muzafferî medresesi yerel olarak Ömer eyvanı ⁦(Suffa-i Ömer)⁩ olarak bilinir ve mozaik çini süslemesiyle dikkat çeker; eyvanın içindeki bir seramik yazıt, Sultan Mahmud'un hükümdarlığı günlerinde Murtaza b. el-Hasan el-Abbasi ez-Zeynebi'nin 768 H ⁦(1366-1367)⁩ tarihli işlerini kaydeder {cite:archnet site 1621} {cite:tei-epigraphie 905} {cite:tei-epigraphie 906}. Wikidata, Muzafferî Sultan Mahmud'u ⁦(hükümdarlık 1358-1374)⁩ medresenin hamisi olarak adlandırır; medresenin güney kapısındaki 776 H ⁦(1374-1375)⁩ tarihli bir seramik yazıt, Kutbüddin Şah Mahmud'a atfedilir {cite:tei-epigraphie 1075}. Aynı eyvandaki mihrap yazıtı 778 H ⁦(1376-1377)⁩ tarihli olup «Kohyar el-Ebruki» mührünü taşır {cite:tei-epigraphie 1099}. Avluyu çevreleyen, yaklaşık 1447'de eklenen iki katlı revak, özgün tek katlı revakın yerini aldı {cite:archnet site 1621}.
+## Crown Dome
+Nizam al-Mulk'un yerine geçen ve Malik Şah'ın annesinin danışmanı olan Tac al-Mulk, 1088–1089 yıllarında Malik Şah'ın eşi Turkan Hatun için kuzeydoğu kubbesinin inşasını emretmiştir {cite:archnet site/1621}. Güneybatı kubbesinden daha küçüktür ve sekizgen bir geçiş bölgesi ile masif desteklerden oluşan kare bir taban üzerine oturur {cite:archnet site/1621}.
 
-## Araştırmacılar İçin Notlar
-- İncelenen kaynaklar: Archnet kaydı 1621; TEI fişleri 905, 906, 1075, 1099 ⁦(Ömer eyvanı ve Muzafferî medresesi yazıtları)⁩; Wikidata öğesi Q1256501.
-- Kayıt ayrıca Yâkût'un «Mu'cemü'l-Büldân»ını kaynak gösterir; ne 1907 taraması OCR'ında ne de OpenITI çıkarımında okunabilir bir İsfahan maddesi bulunamadığından metinde Mu'cem doğrudan alıntılanmamıştır — Archnet, Yâkût'tan 1051'deki yeniden inşanın haberini aktarır.
-- Yazıt metinleri, TEI fişlerinde basıldığı gibi aktarılmıştır.
+## Al-Muzaffariyya Okulu ve Avlu
+Muzaffariyya Okulu, yerel olarak Iwan Omar olarak bilinir, MS 14. yüzyılda caminin güneydoğu tarafında kurulmuş ve seramik mozaik süslemeleriyle tanınır {cite:archnet site/1621}. Avlunun etrafındaki iki katlı portiko, yaklaşık 1447 yılında eklendi ve eski tek katlı portikonun yerini aldı {cite:archnet site/1621}.
+
+## Yazıtlar
+Umar'ın ivanının içindeki seramik yazıt, Sultan Mahmud döneminde Murtada ibn al-Hasan al-Abbasi al-Zainabi adına 768 Hj, yani 1366–1367 yıllarına tarihlenen eserlerin haberini taşır. {cite:tei-epigraphie 905}. 'Bu Kutsanmış Bina'nın inşasına eşlik eden yazı, 768 Hicri yılının aylarında aynı isimle kaydedilmiştir {cite:tei-epigraphie 906}. İwandaki mihrap yazıtı ise 778 Hicri, yani 1376–1377 M.S. tarihlidir ve Kohiyar Al-Abarquhi adıyla imzalanmıştır {cite:tei-epigraphie 1099}.
+
+Komşu okulun güney kapısındaki seramik yazıt, 776 Hicri yıllarına, yani 1374–1375 yıllarına tarihlenmiştir ve 1358-1374 yılları arasında İsfahan'ı yöneten Muzafferi hükümdarı Kutbeddin Şah Mahmud'a atfedilmiştir {cite:tei-epigraphie 1075}.

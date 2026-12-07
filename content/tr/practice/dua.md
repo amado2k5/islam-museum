@@ -2,8 +2,8 @@
 id: practice/dua
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/dua.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/practice/dua.md}
 ---
 ## Özet
 Terminolojide, dua, teslimiyetle aramayı simgeleyen bildirici bir konuşmadır ve soru olarak adlandırılır. El-Hattabi şöyle demiştir: Özü, hizmetkârın Rab'binden bakım için çağrısıdır; O'ndan yardım istemek, O'na ihtiyacını göstermek ve güç ve kuvvetten kopmaktır. Bu, hizmetkarlığın bir özelliğidir ve Tanrı'yı övmek ve O'na cömertlik ve cömertlik katmak anlamına gelir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8102}
@@ -105,3 +105,6 @@ Yirmi yedinci bölümde [[work/likaa-al-iman|İnanç Buluşması]] diye soruyor 
 
 ## İslami İçerik Ansiklopedisi'nde
 Kart, duayı, kullarına verilen bir nimet olarak tanımlar ve onlara kabul ve ödül vaat edilir. Bu, Allah'ın birliğini ve O'nu ibadete adamayı içerir. Bunu ibadet eylemlerinden ve en önemli inanç dallarından biri olarak kabul eder ve Allah'ın sadece En Güzel İsimleriyle anılır diye işaret eder. {cite:islamenc 114/22427}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Du'a" başlığı altında listeler ve "Kutsal Kur'an-ı Kerim ve Bilimleri, ardından Kur'an'ın Vahiy ve Derlemesi, ardından Kaldıran ve İptal Edilenler" olarak sınıflandırır. Başlığı İngilizceye "Supplication", Urduca'ya "Dua", Fransızcaya "L'invocation (Ad-Du'â))", Türkçeye "Dua" ve Endonezce'ye "Doa" olarak çevrilmiştir. {cite:terminologyenc 14981}

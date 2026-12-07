@@ -2,8 +2,8 @@
 id: work/quran
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/work/quran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/work/quran.md}
 ---
 ## Özet
 İslam'ın Kutsal Kitabı. Müslümanlar, bunun Peygamber Muhammed'e indirildiğine inanır. {cite:tanzil-quran}
@@ -112,3 +112,6 @@ Kur'an, İslam'ın kutsal kitabıdır. Müslümanlar, bunun Peygamber Muhammed'e
 
 ## Öğrenenler İçin
 Müslümanların Peygamber Muhammed'e vahiyle vahyedildiğine inandığı kutsal İslam kitabı. Hafs rivayetinde ve vahy metninde 114 sure, 6236 ayet içerir. Yaklaşık yirmi üç yıl boyunca ayrı ayrı indirilmiş ve Osman döneminde tek bir Muşaf olarak derlenmiştir. Müze, yalnızca Donmuş Vahiy metninden ayetler sergiler ve Kur'an'ı başka bir şekilde yazmaz. Tefsir, tacvić ve qiraat gibi Kur'an bilimleri girişlerinde sergilenmektedir.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi, bu maddeyi "Kur'an" başlığı altında listeler ve "İnanç, sonra Yüce Allah'a İnanç ve ardından isimlerin ve niteliklerin birliği" olarak sınıflandırır. Başlığı İngilizceye "Kur'an", Urduca'ya "Quran", Fransızcaya "Le Coran (Al Qurân)", İspanyolcaya "Al-Corán al-karim (el Noble Corán)", Türkçeye "Kur'an" ve Endonezce'ye "Al-Qur'ān" olarak çevrilmiştir. {cite:terminologyenc 53650}

@@ -2,25 +2,25 @@
 id: place/mutah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/mutah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/mutah.md}
 ---
 
 ## Genel Bakış
 Güney Ürdün'de, 629 yılında Müslümanların Bizans ordusuyla savaştığı yere yakın bir köy.
 
 ## Konum
-Yaklaşık koordinatları 31.0925 Kuzey ve 35.6944 Doğu {cite:geonames-gazetteer}'dir.
+Yaklaşık koordinatları 31.0925 K ve 35.6944 D'dir. {cite:geonames-gazetteer}.
 
 ## Müzede
 Müzenin bu yerle ilgili materyalleri şunları içermektedir: orada gerçekleşen olaylar: 5, Orada ölenler: 8.
 
 ### Orada gerçekleşen olaylar
-- [[event/battle-of-mutah|Mu'tah Muharebesi]] (629 MS)
-- [[event/mutah-khalid-command-withdrawal|Halid bin el-Velid'in Liderliği ve Ordunun Geri Çekilmesi]] (629 MS)
-- [[event/mutah-martyrdom-of-ibn-rawaha|Abdullah ibn Rawaha'nın tereddüdüt sonrası şehitliği]] (629 MS)
-- [[event/mutah-martyrdom-of-jafar|Cafer bin Ebi Talib'in şehitliği ve atının bıçaklanması]] (629 M.S.)
-- [[event/mutah-martyrdom-of-zayd|Zayd bin Haritha'nın ilk komutan olarak şehitliği]] (629 MS)
+- [[event/battle-of-mutah|Mutah Muharebesi]] ⁦(629م)⁩
+- [[event/mutah-khalid-command-withdrawal|Halid bin el-Velid'in liderliği ve ordu geri çekilmesi]] ⁦(629م)⁩
+- [[event/mutah-martyrdom-of-ibn-rawaha|Abdullah bin Rawaha'nın tereddüdüt sonrası şehitliği]] ⁦(629م)⁩
+- [[event/mutah-martyrdom-of-jafar|Cafer bin Abi Talib'in şehitliği ve atının bıçaklanması]] ⁦(629م)⁩
+- [[event/mutah-martyrdom-of-zayd|Zaid bin Haritha'nın Birinci Komutan olarak şehitliği]] ⁦(629م)⁩
 
 ### İçinde ölenler
 - [[person/jafar-ibn-abi-talib|Cafer bin Ebi Talib]]
@@ -43,3 +43,6 @@ Mu'tah, Ürdün'ün güneyinde, 629 yılında Müslümanların Bizans ordusuyla 
 
 ## Öğrenenler İçin
 Mu'tah, Ürdün'ün güneyinde, 629 yılında Müslümanların Bizans ordusuyla savaştığı bir köydür. Yaklaşık koordinatları 31.0925 kuzey ve 35.6944 doğudur.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Mu'tah" olarak listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Mu'tah" olarak çevrilmiştir. {cite:terminologyenc 76098}

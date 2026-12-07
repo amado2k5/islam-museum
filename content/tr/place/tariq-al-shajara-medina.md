@@ -2,12 +2,15 @@
 id: place/tariq-al-shajara-medina
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/place/tariq-al-shajara-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/tariq-al-shajara-medina.md}
 ---
 
 ## Özet
-Kartta Ağaç Yolu'nun Medine'deki Zül-Huleyfe Camii yakınlarında bulunan bir yol olduğu belirtiliyor {cite:islamenc 103/5368}.
+Kart, ağaç yolunu şehirdeki Dhulayfa Camii yakınlarındaki bir yol olarak tanımlıyor {cite:islamenc 103/5368}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, Ağaç Yolu'nun Medine'deki Zül-Huleyfe Camii yakınlarında bulunan bir yol olduğu belirtiliyor ve Peygamber'in Hac ve Umre için oradan Zül-Huleyfe'ye gittiği ve orada geceyi geçirdiği, Esma'nın Muhammed ibn Ebu Bekir'i Ağaç'ta doğurduğu ve Ağaç Camii'nin Peygamber'in kaldığı ağacın yerine inşa edildiği ifade ediliyor {cite:islamenc 103/5368}.
+Kart, ağaç yolunu Medine'deki Zhuleyfe Camii yakınındaki bir yol olarak tanımlar; Peygamber'in oradan Hac ve Umre için Zhuleyfe'ye gittiği, orada geceyi geçirdiği, Asmaa Muhammed bin Epeybekir'in ağaçta doğduğu ve Ağaç Camii'nin Peygamber'in dinlendiği ağacın bulunduğu yere inşa edildiği belirtilir {cite:islamenc 103/5368}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+İslami terimler ve sözlükler ansiklopedisi bu maddeyi "Ağaç Yolu" olarak listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Ash-Shajarah Road" olarak çevrilmiştir. {cite:terminologyenc 76007}

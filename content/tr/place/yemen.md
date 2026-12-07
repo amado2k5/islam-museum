@@ -2,8 +2,8 @@
 id: place/yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/place/yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/place/yemen.md}
 ---
 
 ## Özet
@@ -38,3 +38,6 @@ Yemen, Arabistan Yarımadası'ndaki en derin İslam öncesi medeniyet zincirine 
 
 ## Yaqut'un ülkeler sözlüğünde
 Yaqut, ismin sebebi olarak Al-Sharqi'nin buraya geldikleri için Yemen adlandırıldığını belirtir. İbn Abbas, Arapların dağıldığını, aralarından gelenlerin Yemen olarak adlandırıldığını bildirmiştir. Mekke halkının çok sayıda olduğu ve onları taşımadığı söylenir, bu yüzden Banu Yaman, Yemen'e Yemenli olarak gelmiştir, burası dünyanın sağ tarafıdır. {cite:mujam-al-buldan-sader-1995 5 p.447} Sonra Kabe kare olduğu için sağ ya da sol bir yol olmadığını, sadece sağ köşeye bakanlar için olduğunu belirtir. {cite:mujam-al-buldan-sader-1995 5 p.447} Al-Asma'i'ye göre, sınırları Amman ile Necran arasında, ardından Arap Denizi boyunca Aden ve Al-Shahr'a kadar uzanır. Ayrıca, Teslis'in arkasından Sana'a'ya, Hadramawt, Al-Shahr, Amman'dan Aden'e ve Abyan'a kadar Al-Taha'im ve Al-Najud ile birlikte, nisbanın ise Yemenli ve Yemenli olduğu söylenir. {cite:mujam-al-buldan-sader-1995 5 p.447} Al-Hasan bin Ahmed Al-Hamdani'den anlatılan, bol ağaç, meyve ve ürün nedeniyle Yeşil Yemen olarak adlandırıldığı ve denizin onu çevreleyerek, Umman ile Yemen ile Al-Yamama arasındaki iki ada arasında bir sınırla Arap Yarımadası'nın geri kalanından ayırdığı anlatılır. {cite:mujam-al-buldan-sader-1995 5 p.447} Sonraki sayfada ise Aden'den batıya ve kuzeye Hamda kıyılarına kadar olan kıyılarını listeler. {cite:mujam-al-buldan-sader-1995 5 p.448} Ebu Sinan el-Yamani'ye göre, otuz üç eski vaaz kürsüsü ve kırk hadis içerir ve İslam'daki faaliyetleri üç vali arasında bölünmüştür. {cite:mujam-al-buldan-sader-1995 5 p.448} El-Esma'i, savaşların, el-kandarın, tehlikenin ve 'asab'ın dünyayı dolduran dört şey olduğunu ve sadece Yemen'de olduğunu söyledi. {cite:mujam-al-buldan-sader-1995 5 p.448} İbrahim ibn Mukhramah'ın kasap önünde Yemen hakkında övünmesini ve Halid bin Safvan'ın ona verdiği yanıtı anlatır, ardından bedevilerin ona duyduğu özlemi anlatır. {cite:mujam-al-buldan-sader-1995 5 p.448}
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Yemen" başlığı altında listeler ve "Yerler" altında sınıflandırır. Başlığı İngilizceye "Yemen" olarak çevrilmiştir. {cite:terminologyenc 75944}

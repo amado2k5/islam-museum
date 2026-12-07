@@ -2,8 +2,8 @@
 id: practice/tawaf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/tawaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-07), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-07, source: content/ar/practice/tawaf.md}
 ---
 ## Özet
 Tavaf, bir şeyin etrafında dolaşmanın dilidir ve teknik olarak Kutsal Ev'in etrafında dolaşmaktır; ve çevre dolaşması Tawaf'ın yeridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11248}
@@ -44,3 +44,6 @@ Kart, bir darbeyi Kara Taş'tan Kara Taş'a Kabe'nin etrafında tek bir dönüş
 Kart, Tevaf namazını, Tevaf'tan sonra İbrahim İstasyonu'nun arkasında kılınacak iki rekah olarak tanımlar ve eğer Tevaf kalabalıksa, ibadet edenin insanları Makamın yanında namaz kılmak için toplamaması gerektiğini, çünkü Sünnet'in Makam'dan uzak olsa bile onun arkasında namaz kılmasını zorunlu kıldığı ekler {cite:islamenc 105/1673}.
 
 İfada kartı, Kurban Günü'nde Mina'dan Mekke'ye dönüş olarak tanımlanır ve iki tür olduğunu açıklar: Hac yükümlülüklerinden biri olan Arafah'tan Muzdalifah'a kurban gecesi için hacıların dönüşü ve Kurban Günü'nde Mina'dan Mekke'ye dönerek Hac Tavafı'nı gerçekleştirmeleri, bu sütun olmadan Hac geçerli değildir ve İfade Tevafı olarak adlandırılır. Dilde dökülen ve akan olarak anılır ve aynı zamanda itmek ve yaymak anlamına gelir {cite:islamenc 105/1646}.
+
+## Çevirilmiş İslami Terimler ve Sözlükler Ansiklopedisi'nde
+Çevrilmiş İslami Terimler ve Sözlükler Ansiklopedisi bu maddeyi "Tawaf" başlığı altında listeler ve "Fıkıh ve İlkeleri, ardından İbadet Fıkıhi, ardından Hac ve Umre, ardından Hac Sütunları" olarak sınıflandırır. Başlığı İngilizceye "Circumambulation", Urduca'ya "Tawaf", Fransızcaya "Circumambulation" ve Endonezce'ye "Tawaf" olarak çevrilmiştir. {cite:terminologyenc 47778}
