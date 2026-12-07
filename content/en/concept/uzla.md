@@ -2,19 +2,23 @@
 id: concept/uzla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/uzla.md}
 ---
 ## Summary
-In the lexicon, uzla is a noun from i'tizal, avoiding a thing with the body or the heart. As a technical term it is withdrawal from mixing with people by seclusion and cutting off {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
+In language, isolation is a term derived from 'I'tazila,' meaning avoiding things physically or in the heart. In technical terminology, it means breaking away from contact with others by withdrawal and disconnection {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
 
-## Solitude
-Khalwa is a person being alone with himself, and it differs from uzla {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
+## Retreat
+Solitude is the solitude of a person to himself, and it differs from isolation {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}.
 
-## The ruling on withdrawal
-Withdrawal is better in times of trial and corruption, unless one can remove the trial, in which case one must strive to remove it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}. Outside such times, most jurists held that mixing with people while safe from their harm is better, while some preferred withdrawal for its safety {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11591}. The ruling is said to vary with the person {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592}.
+## The ruling on isolation
+Isolation is better when strife and corruption arise among people, except for those who are able to remove discord, in which case they must strive to remove it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11590}. Outside of times of strife, most jurists believed that social interaction with safety from harm is better, while some preferred isolation because of its safety. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11591}. It was said that the ruling varies depending on the individuals {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592}.
 
-## Benefits and harms of withdrawal
-Its benefits include devotion and freedom from the sins that company often brings {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}. Its harm is the loss of what is gained from the help of others {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}.
+## Benefits and Harms of Isolation
+Among its benefits are dedicating oneself to worship and being free from sins that are common in social interaction {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}. Among its afflictions is missing what is gained from seeking help from others {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11594}.
 
-## Etiquette of the one who withdraws
-Writers on spirituality give etiquette for the one who withdraws: he should wish others to be safe from his evil rather than seek his own safety from theirs, leave blameworthy traits, and be with people in good and apart from them in evil {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11593}.
+## Etiquette of the Mu'tazilites
+Sufis mentioned etiquette for the Mu'tazilite, including believing that people are safe from his evil, not his own from their evil, abandoning blameworthy traits, and being with people in good and withdrawing from them in evil {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11593}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Isolation' and classifies it under 'Other.' Its title is translated into English as 'Isolation/Seclusion,' into Urdu as 'Isolation, Isolation,' into French as 'Isolement,' and into Indonesian as 'Uzlah.' {cite:terminologyenc 7433}

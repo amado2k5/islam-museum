@@ -2,12 +2,15 @@
 id: concept/asma-al-subbuh
 lang: en
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-en-2026-12-03, source: content/ar/concept/asma-al-subbuh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/asma-al-subbuh.md}
 ---
 
 ## Summary
-Al-Subbuh: One of the names of God Almighty, defined by the Encyclopedia of Islamic Content card as the One who is free from imperfections and defects, and who is sanctified and glorified by everyone in the heavens and the earth {cite:islamenc 104/1592}.
+Al-Subuh: A name from the names of Allah Almighty, recognized by the Islamic Content Encyclopedia card as the One free from defects and defects, who sanctifies and glorifies everyone in the heavens and the earth {cite:islamenc 104/1592}.
 
 ## In the Encyclopedia of Islamic Content
-The card defines the name “Al-Subbuh” as the One who is free from imperfections and defects, whom everyone in the heavens and the earth glorifies and exalts. It quotes statements about its meaning from Al-Khattabi, Al-Zajjaj, Al-Nawawi and Ibn Taymiyyah, and says that a group of scholars counted it among the Most Beautiful Names, and it names among them Ibn Mandah, Al-Halimi, Al-Bayhaqi, Ibn Hazm, Al-Qurtubi, Ibn Taymiyyah, Al-Uthaymeen and Noor Al-Hassan Khan {cite:islamenc 104/1592}.
+The card defines the name "Al-Subuh" as the one free from defects and defects, revered and glorified by everyone in the heavens and the earth. It also quotes from Al-Khattabi, Al-Zajjaj, Al-Nawawi, and Ibn Taymiyyah, and it states that a group of scholars are his enemy in the Most Beautiful Names, naming among them Ibn Mandah, Al-Halimi, Al-Bayhaqi, Ibn Hazm, Al-Qurtubi, Ibn Taymiyyah, Al-Uthaymeen, and Noor Al-Hasan Khan {cite:islamenc 104/1592}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Subuh" and classifies it under "The Most Beautiful Names." Its title is translated into English as "As-Subbūh (The All-Glorious)," into Urdu as "Pure from every defect," into Turkish as "Es-Subbûh," and into Indonesian as "As-Subbūḥ (Mahasuci)." {cite:terminologyenc 176942}

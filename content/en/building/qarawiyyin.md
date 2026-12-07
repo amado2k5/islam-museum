@@ -2,24 +2,31 @@
 id: building/qarawiyyin
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-10), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-10)", model: "Devin", run: devin-building-10, source: "Yaqut al-Hamawi, Mu'jam al-Buldan s.v. فاس; Archnet site 1730; TEI-Épigraphie Islamicum fiches; Wikidata Q378014" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/building/qarawiyyin.md}
 ---
 
-## Summary
-The Grand Mosque of al-Qarawiyyin in [[place/fez|Fez]], near the Spice Market (Sūq al-'Aṭṭārīn) of Fez al-Balī, is counted among the world's oldest universities and one of the largest mosques in Africa {cite:archnet site 1730} {cite:wikidata Q378014}. [[person/fatima-al-fihri|Fatima al-Fihri]] founded it as a private oratory in 857 CE (242 AH); in the tenth century it became the congregational mosque of the Qarawiyyin quarter {cite:archnet site 1730}.
+## Conclusion
+The Al-Qarawiyyin Mosque in Fez is a large mosque and an old scientific center. It began as a private prayer hall in 242 AH, i.e., 857 AD, and then in the tenth century AD became the Al-Qarawiyyin Neighborhood Mosque {cite:archnet site/1730}. It stands near the herbalist market in Fez El Bali, and Arshant describes it as one of the oldest universities in the world and one of the largest mosques in Africa {cite:archnet site/1730}.
 
-## Fez, two walled quarters
-Yāqūt al-Ḥamawī describes [[place/fez|Fez]] as a famous large city on the Maghreb shore with three mosques in which the Friday sermon is preached {cite:mujam-al-buldan s.v. فاس}. It was originally two walled cities — the adwa of al-Qarawiyyīn and the adwa of al-Andalusiyyīn — each with its own congregational mosque; the Andalusian quarter was founded in 192 AH and the Qarawiyyin quarter in 193 AH, in the reign of Idrīs b. Idrīs {cite:mujam-al-buldan s.v. فاس}.
+## Fez and the enemy of the villagers
+Yaqut describes Fez as a large, famous city in the Moroccan mainland of the Berber lands, and as the capital of the region before the founding of Marrakech {cite:mujam-al-buldan s.v. فاس}. Yaqut mentions that in Fez there are three mosques where Friday sermons are held {cite:mujam-al-buldan s.v. فاس}. It is narrated from Abu Ubayd al-Bakri that Fez has two cities: the enemies of the Qarawiyyin and the enemies of the Andalusians, and that each of the two tribes has its own unique community {cite:mujam-al-buldan s.v. فاس}. Yaqut dates the founding of the Al-Qarawiyyin Enemy in 193 AH during the province of Idris ibn Idris, one year after the founding of the Andalusian Enemy {cite:mujam-al-buldan s.v. فاس}.
 
-## Architecture and expansions
-Archnet describes a T-shaped plan: an elevated central aisle perpendicular to an aisle facing the qibla wall, a scheme belonging to North African mosque tradition {cite:archnet site 1730}. The square stone minaret of the tenth century is among its earliest features and was commissioned and funded by ʿAbd al-Raḥmān III, the first Umayyad caliph of al-Andalus {cite:archnet site 1730}. The Almoravid sultan ʿAlī b. Yūsuf enlarged the mosque to its present size between 1134 and 1143 CE; a dome bears the signature "ṣaniʿa hadhihi al-qubba Salma b. Mufarrij", dated about 528 AH (1133-1134 CE) {cite:archnet site 1730} {cite:tei-epigraphie 11146}. The courtyard's blue-and-white tile floor, marble ablutions fountain and the two fountain pavilions echoing the Alhambra's Court of the Lions were added under the Saʿdī sultan ʿAbd Allāh b. al-Shaykh (1606-1623 CE) {cite:archnet site 1730}. Archnet also notes — as a popular tradition rather than a documented fact — that Gerbert of Auvergne, later Pope Sylvester II, was once a student there {cite:archnet site 1730}.
+## Establishment and Expansion
+Arshant records that Fatima al-Fihri, daughter of a well-off Kairouan immigrant, established the building as a private prayer hall in 857 AD, i.e., 242 AH {cite:archnet site/1730}. In the tenth century AD, the prayer hall became the main mosque of the Al-Qarawiyyin neighborhood. {cite:archnet site/1730}. The Almoravid Sultan Ali ibn Yusuf expanded the mosque between 1134 and 1143 AD until it reached its present size. {cite:archnet site/1730}.
 
-## Inscriptions and foundations
-The epigraphic record dates the building's phases precisely: a Kufic inscription above the minaret door records that Aḥmad b. Abī Bakr al-Zanātī ordered the work, begun on 1 Rajab 344 AH and finished in Rabīʿ II 345 AH {cite:tei-epigraphie 5375}. Marinid inscriptions document the library: a marble tablet on the monumental door of the great library records the foundation of "this blessed treasury gathering the noble sciences" as a perpetual waqf for all Muslims, ordered by the Marinid sultan Abū ʿInān in Jumādā I 750 AH {cite:tei-epigraphie 1493}; a companion inscription of the same year names the amīr al-muʾminīn al-Mutawakkil ʿAlā Rabb al-ʿĀlamīn ʿAbd Allāh Fāris on a door panel of the manuscript library {cite:tei-epigraphie 1492}; and a twenty-nine-line marble plaque dated 840 AH (1436-1437 CE) orders the building of the maṣriyyat al-Khaṭīb hall {cite:tei-epigraphie 47945}. In 750 AH two shops were also made waqf, their rents supporting a school for poor boys with the imam of the Andalusian mosque as supervisor {cite:tei-epigraphie 1491}.
+Sultan Abdullah bin Al-Sheikh, who ruled between 1606 and 1623 AD, added the floor of the courtyard paved in blue and white, the marble ablution fountain, and the two fountain wings reminiscent of the Black Courtyard in the Alhambra {cite:archnet site/1730}.
 
-## Curatorial notes
-- Sources read: Yāqūt al-Ḥamawī, Muʿjam al-Buldān (entry "فاس"); Archnet record 1730; TEI-Épigraphie Islamicum fiches (5375, 1491, 1492, 1493, 47945, 11146); Wikidata item Q378014.
-- Arabic inscription texts are taken as printed in the TEI fiches; minor OCR noise was corrected against the Hijri dates given in each fiche.
-- The Almoravid ruler is rendered "ʿAlī b. Yūsuf" (Ali ben Yusuf) per Archnet's spelling.
+## Planning and Material
+The mosque's plan, known as the Tai plan, belongs to the tradition of Maghreb mosques; it has a raised central corridor perpendicular to a corridor that extends in front of the qibla wall {cite:archnet site/1730}. Its main materials, as recorded by Arshannet, are plaster-covered clay, with stone and tile cladding, and carved cedar wood {cite:archnet site/1730}.
+
+The square stone minaret from the tenth century AD, commissioned and financed by Abd al-Rahman III, the first Umayyad caliph in al-Andalus. {cite:archnet site/1730}.
+
+## Inscriptions inside the mosque
+The Kufic inscription above the minaret door records that Ahmad ibn Abi Bakr al-Zanati ordered work in the minaret, which began on Monday, the first of Rajab in the year 344 AH, and was completed in Rabi' al-Thani in the year 345 AH. {cite:tei-epigraphie 5375}. One of the mosque's domes bears a seal from the Almoravid era stating that Salama ibn Mufarrij built it, and Al-Fisha dated it around the year 528 AH, i.e., 1133–1134 AD {cite:tei-epigraphie 11146}.
+
+In the year 750 AH, an inscription on a wooden tablet from the mosque's manuscript treasury recorded the order to build the treasury for Sultan Abdullah Faris. {cite:tei-epigraphie 1492}. Another marble tablet from the same year documents the establishment of a university library for sciences as a permanent endowment for Muslims by order of the Marinid Sultan Abu Anan in Jumada al-Awwal {cite:tei-epigraphie 1493}. As for a marble slab dated 840 AH, i.e., 1436–1437 AD, it orders the construction of the Egyptian Al-Khatib on solid foundations for the residence of the imams {cite:tei-epigraphie 47945}. From the year 750 AH, also a deed was issued for the endowment of two shops, the proceeds of which were directed to an office for the boys of the poor and needy, under the supervision of the Imam of the Andalusian Mosque {cite:tei-epigraphie 1491}.
+
+## Note on imitation
+Arshant transmits a popular tradition, not documented proof, that Gerbert of Auvergne, who later became Pope Sylvester II, was once a student among the villagers {cite:archnet site/1730}. The page maintains this news as a tradition attributed to the source, not as an independent fact {cite:archnet site/1730}.

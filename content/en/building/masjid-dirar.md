@@ -2,20 +2,27 @@
 id: building/masjid-dirar
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/building/masjid-dirar.md}
 ---
 ## Summary
-A mosque built by twelve men Ibn Ishaq names; while the Prophet was preparing for Tabuk they asked him to pray in it and he put them off until his return; then, when word of it reached him at Dhu Awan, he ordered its demolition and burning. {cite:ibn-hisham-saqqa 4/173-174}
+A mosque built by twelve men named Ibn Ishaq, who asked the Prophet to pray there while preparing to Tabuk, but he postponed their return. Then, when he heard the news from Dhu Awwan, he ordered its demolition and burning. {cite:ibn-hisham-saqqa 4/173-174}
 
-## The builders and the request
-Ibn Ishaq names its builders, [[group/builders-of-masjid-al-dirar|the mosque's men]] — twelve men. {cite:ibn-hisham-saqqa 4/174} Their asking the Prophet to pray in it is in [[event/masjid-al-dirar-builders-ask-the-prophet-to-pray|the request event]]. {cite:ibn-hisham-saqqa 4/173}
+## Builders and Demand
+Ibn Ishaq named those who built him [[group/builders-of-masjid-al-dirar|Mosque owners]] Their number is twelve men. {cite:ibn-hisham-saqqa 4/174} And their question to the prophet to pray in it is mentioned in [[event/masjid-al-dirar-builders-ask-the-prophet-to-pray|Order Event]]. {cite:ibn-hisham-saqqa 4/173}
 
-## The demolition
-The Prophet ordered its demolition and burning; Malik ibn al-Dukhshum and Ma'n ibn Adi carried it out — the account is in [[event/demolition-of-masjid-al-dirar|the demolition event]]. {cite:ibn-hisham-saqqa 4/174}
+## Demolition
+The Prophet ordered its demolition and burning, and Malik ibn al-Dakhsham and Ma'n ibn 'Adi carried out this, and reported on [[event/demolition-of-masjid-al-dirar|Demolition Event]]. {cite:ibn-hisham-saqqa 4/174}
 
-## The name
-Ibn Ishaq mentions that the builders' mosque of "al-shiqaq" (dissension) was removed from Khidham ibn Khalid's house; the two names appear to be of one building in the account's context, and linking them is the museum's reading of the text's wording (needs_source). {cite:ibn-hisham-saqqa 4/174}
+## Name
+Ibn Ishaq mentions that the builders removed the 'Al-Shiqaq' mosque from the house of Khadham bin Khalid; thus, the two names appear for a single building in the context of the novel, and linking them is the museum's reading of the text (needs_source). {cite:ibn-hisham-saqqa 4/174}
 
-## Source notes and markers of doubt
-- The verse: the book contents itself with its opening then "to the end of the story" (p. 174); the museum linked 9:107 explicitly and 9:108 within the wording.
-- The mosque's location is not specified in the text.
+## Source and nursing notes
+- The verse: The book merely opens it and then "to the end of the story" (p. 174); the museum explicitly links 9:107 and 9:108 within the phrase.
+- The location of the mosque is not specified in the text.
+
+## In the Encyclopedia of Islamic Content
+The card identifies the Mosque of Dirar as a mosque built in Medina during the time of the Prophet. It mentions that its name appears in Surah At-Tawbah, and that the hypocrites built it with the intention of harming Quba Mosque, dividing the believers, and awaiting those who fought God and His Messenger. The Prophet ordered after the Battle of Tabuk to be burned and destroyed, and that it has no trace today. It was on the road between the Prophet's Mosque and Quba Mosque. {cite:islamenc 103/5333}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Masjid al-Darar' and classifies it under 'Places.' Its title is translated into English as 'Ad-Diraar Mosque.' {cite:terminologyenc 75876}

@@ -2,10 +2,14 @@
 id: place/al-ruwaytha
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/al-ruwaytha.md}
 ---
 ## Summary
-Al-Ruwaytha was a watering place in the Arabian desert on the Hijaz road, having four rain pools but no settled population. {cite:nuzhat-al-mushtaq-2002 p.142}
+Al-Ruwaytha is a place in the Arab desert on the Hejaz route, with four pools of water and no abundant water. {cite:nuzhat-al-mushtaq-2002 p.142}
 
 ## Details
-Al-Idrisi records on the Hijaz routes that from al-Saqya to al-Ruwaytha is thirty-six miles, and there it has four pools of water but no inhabitants {cite:nuzhat-al-mushtaq-2002 p.142}. For him it is a desert watering station where travellers draw on its ponds, not a settled village; it appears in his itinerary of the road's halts and waters between Mecca and the lands beyond.  The recording of such places shows the old travellers' care in fixing water points along the roads, for pools and wells were the true landmarks of the desert; al-Idrisi therefore entered it among the road's halts and watering places even though it held neither buildings nor dwellers.
+Al-Idrisi mentions in Masalik al-Hijaz that from Al-Suqiya to Al-Ruwaytha is thirty-six miles, and there are four pools of water that are not abundant {cite:nuzhat-al-mushtaq-2002 p.142}. For him, it was a water station in the desert where travelers could find shelter without being a settled village. It was mentioned in his tracking of the road's houses and waters between Mecca and the surrounding lands. In mentioning similar examples, it is clear that ancient travelers took care to fix water points on roads, as pools and wells were the guiding lights in deserts. Al-Idrisi recorded it among the road's houses and water places, even if they were unbuilt or uninhabited.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Al-Ruwaythah" and classifies it under "places." Its title is translated into English as "Ar-Ruwaythah." {cite:terminologyenc 75913}

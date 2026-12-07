@@ -2,24 +2,29 @@
 id: concept/tarshid-release-of-guardianship
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tarshid-release-of-guardianship.md}
 ---
 ## Summary
-Tarshid is lifting restraint from a minor after testing him. Sound judgement means soundness in property for the Hanafis, Malikis and Hanbalis, and soundness in religion and property for the Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964}
+Guidance is the removal of the barrier from a minor after testing, and guidance is the sound of wealth according to the Hanafis, Malikis, and Hanbalis, and the correctness of religion and wealth according to the Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964}
 
-## Definition and ruling
-In the language, tarshid comes from rushd, which is soundness and hitting the right course. In law it is releasing a minor from restraint after testing him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964}
-The guardian of a sane minor may hand him some of his property and let him trade as a test, on the verse of surah al-Nisa (4:6): test the orphans until they reach marriage; if you find sound judgement in them, hand over their property. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964}
+## Definition and Mandated Ruling
+Tarshid in language is derived from 'rashd' (spiritual guidance), which means righteousness and the correctness of the correct act. In jurisprudential terminology, the removal of the stone from a minor is after testing him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964}
+It is permissible for the guardian of a sane child to give him some of his money and permit him to trade for testing, as Allah says in Surah An-Nisa (6): 'And test the orphans until, when they reach marriage, if you are of sound age among them, then give them their wealth.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964}
 
-## The test and who gives it
-The test is obligatory for the Shafi'is and Hanbalis. The Hanbalis differ on the time, before puberty in one view and after it in the other. The Shafi'i guardian tests his religion by watching his worship and dealings, and his property as the three other imams hold. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4965}
-The Hanafis hold that a minor who reaches puberty as a wasteful spendthrift has his property held back until twenty-five, unless his sound judgement is shown earlier; then Abu Hanifa holds that the property must be handed over at that age even if he is not sound. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4965}
+## Test time and who tests it
+Testing is obligatory according to the Hanbalis and Shafi'is. At that time, there are two opinions among the Hanbalis: before puberty in one narration, and after it in the other. The Shafi'is test the guardian of a child's maturity in religion by observing his state in worship, transactions, and wealth, as stated by the three imams. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4964} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4965}
+The Hanafis said: If a fool reaches a corrupt and wasteful nature, he should withhold his wealth for twenty-five years unless he reaches his senses, then his wealth is delivered to him obligatory, according to Abu Hanifa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4965}
 
-## Who may release him
-A minor who has reached puberty and shown sound judgement, or a sane insane person, may be released by the guardian without a judge's ruling; a judge may also do it when there is disagreement. A girl is treated as a boy by the Hanafis, Hanbalis and the sounder Shafi'i view. The Malikis distinguish between a boy and a girl, between the father, the appointed guardian and the executor, and between a girl whose soundness is known and one whose is not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4965} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4966}
+## Who is responsible for rationalization
+It is valid to guide a child when he has reached maturity and is of sound sense, and a mentally insane person if he is mentally mentally from a guardian without needing a ruling from a judge. It is valid from a judge in cases of disagreement, and the female is like a male according to the Hanafis, Hanbalis, and Shafi'is according to the most correct opinion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4965}
+The Malikis distinguished between boys and girls, between fathers, executors, and forerunners, and between females known to be of legal maturity and unknown. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4965} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4966}
 
-## Words of release
-The Hanafis, Shafi'is and Hanbalis require no particular words, so release may be explicit or implied. For the Malikis, release of a boy is made by the guardian calling just men to witness that he has released the ward and given him power over his affairs; release of a girl is made by saying "I have made you sound" or "I have freed your hand". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4966}
+## The term rationalization
+There is no specific term for 'rashid' among the Hanafis, Shafi'is, and Hanbalis, so it is explicit or indicative. According to the Malikis, the rationalization of a boy is by the notaries testifying to the removal of the stone and the release of the act, and the guardian of the child is by saying to her: 'I have guided you,' or 'I have released your hand.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4966}
 
-## Liability for a mistaken release
-The Hanafis hold that a minor's executor, who hands over property before soundness is proved and the property is lost or destroyed, becomes liable. The Malikis and Hanbalis hold that the guardian is not liable for what is destroyed after release, since he acted on his judgement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4966}
+## Guaranteeing money in case of error in saving
+The Hanafis hold that if the guardian of a minor pays him money before his maturity is established, it is lost or destroyed, and the executor becomes liable. The Malikis and Hanbalis hold that the guardian is not liable for what he destroyed after his proper judgment because he acted by his own discretion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4966}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries presents this entry under the title "Tarshid," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Transactions, then Reconciliation and Neighborhood Rulings." Its title translates into English as "Declaring one to be of age," and into Urdu as "to guide, to direct, to show the way, to lift the financial restriction on a child upon reaching the age of maturity." In French, "Orientation," in Spanish "Orientación," and in Indonesian "Petunjuk." {cite:terminologyenc 3629}

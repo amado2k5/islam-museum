@@ -2,8 +2,8 @@
 id: person/abdullah-ibn-umar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/abdullah-ibn-umar.md}
 ---
 
 ## Summary
@@ -52,17 +52,20 @@ He was a few fatwas, responding more than he did out of fear of error, and often
 ## In the Encyclopedia of Islamic Content
 The card identifies him as Abu Abdul Rahman Al-Qurashi Al-Adawi, the exemplary Imam. He was born two years after the mission, converted to Islam with his father when he was young, and emigrated with him before reaching adulthood. He was a minor on the day of Uhud, and his first battle was at the Trench. He was among those who pledged allegiance under the tree. {cite:islamenc 108/10279}.
 
-## For Sprouts
+## For the buds
 A venerable companion from Medina, he loved the Prophet and was keen to emulate him in his actions and obedience to God.
 
-## For Explorers
+## For explorers
 Abdullah ibn Umar ibn al-Khattab was a companion, scholar, and jurist, one of the leading narrators of the Prophetic hadith. He emigrated with his father when he was young and was known for his keen adherence to the Prophet's tradition in his worship, travel, and dealings with gentleness and humility. He was ascetic in positions and was known for his spending on the needy, continuous charity, and avoiding disputes.
 
-## For Scholars
+## For Learners
 Abu Abd al-Rahman Abdullah ibn Umar ibn al-Khattab al-Qurashi al-Adawi (circa 10 BC – 73 AH / 613–693 CE) was a jurist among the Companions and one of the four servants, and one of the most prolific narrators of hadith. He embraced Islam in Mecca at a young age and migrated with his father Umar, witnessing the trench, the pledge of Ridwan, and the Islamic conquests. His personality was distinguished by a unique style of intense investigation and meticulous imitation of the Prophet's actions, guidance in travel, residence, and worship. He was renowned for his complete piety, asceticism in the caliphate, and his retreat from political tribulations. He was a leading religious authority in issuing fatwas in Medina, from whom leading followers such as Nafi', Mujahid, and al-Zuhri took his advice.
 
-## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
+## From the series Explanation of Al-Hikam Al-Atatiyya (Omar Abdul Kafi)
 Umar Abd al-Kafi narrates that a man from Iraq asked Abdullah ibn Umar about the blood of mosquitoes. Ibn Umar was surprised that they were asking about the blood of mosquitoes and had killed the son of the Messenger of Allah's daughter. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep15 01:14:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep15 01:15:00}
 
 ## On 'The Virtues of the Companions' by Ahmad ibn Hanbal
 In Bab Ibn Umar from [[work/fadail-al-sahaba-ahmad|Virtues of the Companions]] To [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] The statement of Jabir ibn Abdullah: I have not met anyone except that the world inclined towards him except Abdullah ibn Umar, and the verifier authenticated its chain of narration {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1130-1131}. He narrates about [[person/abdullah-ibn-masud|Abdullah bin Masoud]] His statement: 'Among the youth of Quraysh is Abdullah ibn Umar's authority over the world.' His chain of narration is authentic according to the verifier {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1132}. Mujahid narrates that Ibn Umar witnessed the conquest at the age of twenty, carrying a free horse and a heavy spear. The verifier weakened its chain of transmission due to the tadlis of Ibn Abi Najih {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1131}. It is narrated from Al-Hasan al-Basri that when the matter of Uthman was not and people mingled, they came to Ibn Umar and said: You are our master and the son of our master, go out and the people will pledge allegiance to you, but he refused {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1132}. Ibn Umar himself narrated the hadiths in the introduction of Abu Bakr, then Umar, then Uthman at the beginning of the book; see [[question/who-is-best-after-the-prophet|Who is the best of this nation after its Prophet?]] {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.104-108}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Abdullah ibn Umar ibn al-Khattāb,' classifying it under 'Notables.' Its title is translated into English as 'Abdullah ibn 'Umar ibn al-Khattāb,' and into Urdu as 'Abdullah ibn Umar ibn al-Khattāb.' {cite:terminologyenc 57979}

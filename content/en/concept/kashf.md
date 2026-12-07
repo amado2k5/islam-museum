@@ -2,19 +2,23 @@
 id: concept/kashf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/kashf.md}
 ---
 ## Summary
-Kashf in the lexicon is lifting what veils or covers a thing, and the legal sense does not depart from this {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13273}. Its opposite is ghita', the covering {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13273} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274}.
+In language, unveiling means lifting the veil and lifting what conceals and covers it. It is said 'unveiling the matter' when it reveals it. The technical meaning does not deviate from that, which is to lift what conceals something {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13273}. And the cover is against unveiling, which is the covering. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13273} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274}.
 
-## Uncovering in prayer
-The jurists agree that covering the 'awra is a condition of valid prayer, like purity; one who leaves it covered when able to do so has his prayer invalid or not established {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274}.
+## Uncovering the private parts in prayer
+Jurists have agreed that covering the private parts is a condition for the validity of prayer, such as purity, and that whoever neglects covering his private parts while being able to cover them will have his prayer invalidated or not concluded {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274}.
 
-## Uncovering the head and face in the sacred state
-A man in the sacred state for pilgrimage or lesser pilgrimage must uncover his head, and a woman must uncover her face; some jurists say the man must also uncover his face {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274}.
+## Uncovering the head and face during Ihram
+A man in ihram during Hajj or Umrah must uncover his head, and a woman in ihram must uncover her face, and according to some jurists, the man {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274}.
 
-## Uncovering outside prayer
-The jurists agree that an adult of sound mind may not uncover his 'awra before others, whether the grave or the lighter part; uncovering the graver part is worse, the front and rear being the graver part by agreement, and looking at it is more forbidden {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13275}. Between spouses it is allowed by agreement. Necessity or need, such as treatment, cupping, circumcision, and giving testimony, is excepted, kept within the measure of the need {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13275}.
+## Uncovering the private parts outside of prayer
+Jurists have agreed that it is forbidden to uncover the private parts in front of others for a sane adult, whether it is severe or lightened. Uncovering the private parts is even more severe, meaning kissing and ankling by mutual agreement, and the prohibition of looking at it is even more severe. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13275}. Exceptions are made between spouses by mutual agreement, and what necessity or need requires, such as treatment, phlebitis, cupping, circumcision, and testimony, are carried out and performed, provided that it is only as needed, as it is measured according to its extent {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13274} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13275}.
 
-## Uncovering in privacy
-Some jurists hold that the 'awra may not be uncovered in privacy except for need, such as relieving oneself or cleaning oneself, on the general command to cover and because God is more worthy of shame; this is the view of most jurists. Others allow it for any small purpose, such as cooling down or keeping clothes clean while sweeping. Ibn Abidin reports a range of views on a man bathing alone: that it is disliked, that it is excusable, that it is allowed for a short time, and that it is allowed in a small bath house {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13275}.
+## Revealing the private parts in seclusion
+Some jurists said it is not permissible to uncover the private parts in seclusion except for a necessity, such as defecation and cleansing, due to the absolute command to cover and because Allah is more deserving of modesty than Him. This is the opinion of the majority of jurists; some have permitted it for the slightest purpose, such as cooling and protecting the garment from dirt when sweeping. Ibn Abidin narrated in Al-Quniyah statements about the ritual bathing ritually absent: some are disliked, some are excuses, and some are permissible for a short period {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13275}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Kashf" and classifies it under "Jurisprudence and its Principles, then Family Jurisprudence, then Clothing and Adornment." Its title is translated into English as "Unveiling," into Urdu as "Unveiling," into Urdu as "Unveiling," into Urdu as "Unveiling," into French as "Découvrement, exposition, dévoilement," and into Indonesian "Menyingkap." {cite:terminologyenc 7605}

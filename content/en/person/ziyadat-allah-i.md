@@ -2,13 +2,21 @@
 id: person/ziyadat-allah-i
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/ziyadat-allah-i.md}
 ---
 ## Overview
-Ziyadat Allah ibn Ibrahim ibn al-Aghlab ibn Salim, Abu Muhammad, was the fourth of the Aghlabids, the lords of Ifriqiya. Al-Zirikli gives his birth as 172 AH, 788 CE, and his death as 223 AH, 838 CE, and says he died in Qayrawan {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}.
+Ziyadat Allah ibn Ibrahim ibn al-Aghlab ibn Salim, Abu Muhammad, the fourth of the Aghlabids of Ifriqiya. Al-Zarkali mentions his birth in 172 AH, corresponding to 788 AD, and his death in 223 AH, corresponding to 838 AD, and that he died in Kairouan {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}.
 
-## Career
-He took power after the death of his brother Abd Allah in 201 AH and received his diploma of investiture from the Abbasid al-Ma'mun; he kept up the invocation for al-Ma'mun during the days when Ibrahim ibn al-Mahdi seized the caliphate, and when the caliphate became al-Ma'mun's alone, the caliph thanked him for it {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}. The country then fell into disorder, revolts multiplied and his authority weakened, until in 209 AH only Gabes, the coast, Tripoli and the Nafzawa tribes of Ifriqiya remained loyal to him; his position then strengthened again and the Nafzawa came to his aid {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}. In 212 AH he fitted out a great fleet and sent it to Sicily, and it took most of the island's fortresses {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}.
+## His Biography
+He succeeded after the death of his brother Abdullah in 201 AH. He was imitated by al-Ma'mun the Abbasid ruler, and he continued to pray for him during the days of Ibrahim ibn al-Mahdi's succession to the caliphate. When he was devoted to al-Ma'mun, he thanked him for that {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}. The lands became unsettled against him, causing many seditions and weakening his power, until in 209 AH in Ifriqiya only remained in his obedience to Gabes, the coast, Tripoli, and the tribes of Nafzawa; then his power strengthened and Nafzawa came to his rescue {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}. He prepared a great fleet in 212 AH and marched to the island of Sicily, capturing most of its fortresses {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}.
 
-## Character and works
-Al-Zirikli describes him as eloquent and cultured, speaking correct Arabic without affectation {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}. He built the wall of Sousse, and he was the first of the Aghlabid governors to bear the name Ziyadat Allah {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}.
+## His Characteristics and Effects
+Al-Zarkali describes him as being eloquent and literary who parsed in his speech without concaveness {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}. He was the one who built the walls of Sousse and was the first to be named Ziyadat Allah among the governors of Banu Aghlab {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 55}.
+
+## From the 'Deaths of Notables'
+## Definition
+Zaydat Allah the Younger was the last king of the Aghlab dynasty in Ifriqiya. {cite:wafayat-ihsan-abbas vol. 2 p. 193}
+
+## His Biography
+Abu Mudar Ziyad Allah fled from Ifriqiya to the lands of the East and perished there. {cite:wafayat-ihsan-abbas vol. 2 p. 192}

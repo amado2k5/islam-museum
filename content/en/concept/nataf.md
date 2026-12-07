@@ -2,7 +2,14 @@
 id: concept/nataf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/nataf.md}
 ---
 ## Summary
-Natf, in the lexicon, is to pluck hair, wool or feathers. It differs from shaving with a blade (halq), from shaving the pubic area (istihdad), and from removing hair with thread (hafh), though each removes hair. A pilgrim in the state of ihram may not pluck hair from any part of the body before he leaves it, and must pay a ransom (fidya) if he does; the ban is drawn by analogy from the verse on shaving the head. Plucking the feathers of game in the sacred enclosure makes one liable for their value, and the rules cover the owing of the game, its death and the liability for the plucker's own act. Scholars differ on plucking a woman's facial hair, with some counting it as the forbidden removal of hair (namas), and others disagreeing. Plucking the hair of the armpit is among the practices of natural disposition (fitra), from the hadith of Abu Hurayra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15488} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15489} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15490} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15491} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15492}
+Plucking in language means removing hair and feathers, and it is distinguished from shaving by shaving with musa, from shaving the pubic hair, and from 'ihf', which is holding hair with thread. It is forbidden for the person in ihram to pluck hair from any part of the body before breaking it, and fidya is required for it. The evidence is the verse 'Almighty regarding shaving.' Whoever plucks hunting feathers in the sanctuary or in the state of ihram within it, the rulings on the liability of the torn hunt and his own life if he dies are detailed. Jurists differed regarding plucking a woman's facial hair; it was said to fall under the forbidden forehair, while others disagreed. Plucking armpit hair is a natural trait, based on the hadith of Abu Huraira regarding natural disposition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15488} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15489} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15490} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15491} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15492}
+
+## In the Encyclopedia of Islamic Content
+The card defines plucking as the removal of hair and similar parts of the body, and it mentions that it means removing fine, soft objects embedded by pulling them lightly and intensely, including plucking feathers {cite:islamenc 105/1691}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Natf" and classifies it under "Other." Its title is translated into Indonesian as "Mencabut." {cite:terminologyenc 6705}

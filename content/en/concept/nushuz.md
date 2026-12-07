@@ -2,13 +2,20 @@
 id: concept/nushuz
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/nushuz.md}
 ---
 ## Summary
-Nushuz in the lexicon means rising up; a wife is said to be nashiz when she disobeys her husband and withholds herself from him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} For the Hanafis it is a wife leaving her husband's house without right; for others it is leaving the obedience owed to the husband, and it may also be attributed to the husband. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707}
+In the language, 'nashuz' means elevation, and it is said that a woman is 'nashz' when she disobeys her husband and refuses him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} According to the Hanafis, it is the wife leaving her husband's house without right, while others consider her leaving the husband's obligatory obedience, and it may also be attributed to the husband. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707}
 
-## General ruling
-A wife's nushuz is forbidden in the jurists' view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15708} Most jurists hold that a nashiz wife loses maintenance and lodging until she returns to obedience. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15712} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15714} The husband may discipline her by admonition, by leaving her in bed and by beating that is not severe, and the jurists differ on the order of these measures. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15719} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15725} When the dispute between the spouses grows, the judge appoints two arbiters from their families, and the jurists differ on whether they are agents or judges. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15729} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15733}
+## Overall Verdict
+A woman's disobedience is forbidden according to the jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15708} The maintenance of the disobedient person and her residence is waived according to the majority of jurists until she returns to obedience. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15712} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15714} A husband may discipline his rebellious wife by admonishing, staying abandonment in bed, and not beating severely. Jurists have differed on the arrangement of these means. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15719} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15725} If the dispute between the spouses intensified, the ruler would send two arbitrators from their families, and they disagreed on whether they would be agents or rulers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15729} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15733}
 
-## Where it is discussed
-Maintenance, the rotation of nights and discipline are treated under their own headings, and arbitration in dispute is treated in the entries on divorce and khul'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15730}
+## Search Locations
+The rulings on alimony, oath, and discipline are examined in their respective contexts, and the arbitration rulings in disputes are detailed when discussing divorce and khula. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15730}
+
+## In the Encyclopedia of Islamic Content
+The card defines a woman's disobedience to her husband as abandoning his obedience in what she commanded him to do or being superior to him in her dealings with him. It makes the wife's obedience to her husband one of the most important pillars of the family, and describes those who break this obedience as rebellious. {cite:islamenc 114/22545}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Disobedience," classifying it under "Jurisprudence and its Principles, then Family Jurisprudence, then Marriage, then Disobedience and Its Treatment." Its title is translated into English as "Disobedience/Misbehaving," into Urdu as "Nafirmani Karna," into French as "Rébellion," into Spanish as "Hostilidad, discordia," and into Indonesian as "Pembangkangan." {cite:terminologyenc 6719}

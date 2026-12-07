@@ -2,11 +2,15 @@
 id: concept/ikhtilas
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ikhtilas.md}
 ---
 ## Definition
-Ikhtilas (taking by snatching). In the lexicon, khals and ikhtilas mean taking a thing by deceit while the owner is heedless; some say ikhtilas is quicker than khals, and some that it is seizure. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1937}
-The jurists' usage adds that it is taking a thing in the owner's presence openly and running off with it, whether the taker comes openly or secretly, as when one reaches for a man's handkerchief and takes it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1937}
-Related terms: ghasb (usurpation), taking by force and wrongfully; sariqa (theft), taking the threshold amount from its keeping in secret; hiraba (armed robbery), seizing a thing where help cannot be had; khiyana (breach of trust), denying what was entrusted; and intihab (plunder), taking a thing by force, with no concealment at all, whereas ikhtilas begins in secrecy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1937} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1938}
-General ruling: the jurists agree there is no hand-amputation for ikhtilas, on the hadith of Jabir: «there is no amputation for a traitor, a plunderer or one who snatches», and because the taker takes the property in a way it can be recovered by calling for help from people and from the authority, so there is no need for amputation to deter him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1938}
-Where it is treated: the jurists treat ikhtilas under theft, in the matters for which there is or is not amputation, and under usurpation (ghasb), in the other kinds of taking of rights from others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1938}
+Embezzlement and embezzlement in language mean taking something deceitfully out of negligence, and it is said embezzlement is faster than embezzlement, while others say it is theft. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1937}
+The jurists' usage is that he took something openly in the presence of its owner while fleeing with it, whether the embezzler came openly or secretly, such as reaching for a handkerchief and taking it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1937}
+Related terms: usurpation, which is taking something by force and aggression; theft, which is taking the nisab from its possession secretly; and hiraba, which is seizing something without the possibility of relief; betrayal, which is denying what was entrusted to it; and plundering, which is taking something by force, so there is absolutely no concealment in it, unlike embezzlement which is concealed at the beginning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1937} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1938}
+General ruling: Jurists agreed that there is no certainty in embezzlement, based on the hadith of Jabir: "There is no certainty for a traitor, plunderer, or embezzler," and because he takes money in a way that can be seized from him by seeking help from people and the authorities, he did not require cutting off it to deter him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1938}
+Areas of Research: Jurists detail the rulings on embezzlement in theft when discussing what involves cutoff and what is not, and on usurpation when discussing other types of taking rights from others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1938}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "embezzlement," classifying it under "jurisprudence and its principles, then jurisprudence of transactions, then usurpation." Its title is translated into English as "Snatching," into Urdu as "to snatch by deception," into French "Chapardage / Dérobage / Larcin / Subtilisation," into Spanish "Al-ijtilas (hurto, estafa, desfalco)," and into Indonesian "Mencopet." {cite:terminologyenc 11094}

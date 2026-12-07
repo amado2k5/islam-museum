@@ -2,32 +2,35 @@
 id: concept/manfaa
 lang: en
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/manfaa.md}
 ---
-## Summary
-Manfa'a is the benefit obtained by using a thing: a house is used by living in it, a beast by riding it. The ghalla is what yields from land or its rent, and al-Qalyubi takes the ghalla to be a material return while the manfa'a is an immaterial one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15071}
+## Definition
+In language, benefit is everything that is beneficial, and in terminology, it is the benefit obtained by using the property. Just as benefit is derived from a house by living in it, it is derived from a living animal by riding it. Yield is what is obtained from the rent or rent of the land. Al-Qalyubi ruled that yield is a specific benefit, while benefit is non-specific benefit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15071}
 
-## Whether it is property
-The Malikis, the Shafi'is in their school, and the Hanbalis hold that benefits are valued property; the Hanafis hold that they are not valued in themselves unless a contract is made over them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15072}
+## Utility Finance
+The Malikis, Shafi'is, and Hanbalis consider benefits to be established wealth, while the Hanafis hold that they are not inherently valued property unless a contract is included in it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15072}
 
-## Compensation
-Most jurists hold that benefits are compensated when destroyed or seized, as things are; the Hanafis hold they are not, except through a contract or its semblance, and exempt the property of an orphan, an endowment and what is held for rent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15072} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15073}
+## Benefit Assurance
+The majority of jurists hold that benefits are liable by destruction and usurpation, just as property items are included, and their argument is that the Lawgiver permitted it to be a dowry. The Hanafis hold that benefits are not liable by usurpation or destruction, but are liable by contract or its doubt. They have excluded the property of orphans, endowment property, and those intended for exploitation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15072} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15073}
 
-## Benefit as dower
-The Malikis in the better-known view, the Shafi'is and the Hanbalis allow a benefit to be the dower. The Hanafis allow it when the benefit is of things, such as lodging in a house or the use of servants, for a known period. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15073} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15074}
+## Making Benefit a Friendship
+According to the Maliki school, the Shafi'is, and Hanbalis, it is permissible for the benefit to be considered a dowry. The Hanafis have a detailed opinion, so it is valid for them if he marries her for the benefit of real entities, such as living in a house, serving slaves, and similar matters for a specified period. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15073} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15074}
 
-## Pre-emption on a benefit
-The Hanafis and Hanbalis hold that pre-emption does not apply where a thing is exchanged for a benefit; the Malikis and Shafi'is hold it applies when the return is not valued property, such as a dower, a khul' payment, manumission or a settlement for blood. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15074} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15075}
+## Preemption when exchanging the one who is accompanied by benefit
+The Hanafis and Hanbalis do not require preemption if the money is compensated for benefit, while the Malikis and Shafi'is establish preemption if the compensation is not financially secured, such as dowry, khul', emancipation, or reconciliation for intentional blood. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15074} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15075}
 
-## Inheritance, pledge and partition
-Most jurists hold that benefits are inherited. The Hanafis say a benefit alone is not inherited. The Shafi'is do not allow a benefit to be pledged, while the Malikis hold two views. Partition of benefits by agreement is allowed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15075} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15076}
+## Inheritance, Mortgage, and Division of Benefits
+The majority of jurists hold that benefits are inherited. The Hanafis say that benefits alone do not carry inheritance. According to the Shafi'is, mortgaging benefits is not valid, while the Malikis hold two opinions. There is no disagreement about the permissibility of dividing benefits by mutual consent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15075} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15076}
 
-## Release and transfer
-Benefits may be released by the owner of the thing or the holder of the usufruct. Most allow the exchange for a consideration; the Hanafis allow it only to the owner of both thing and benefit, or to the holder of the benefit for a consideration. A usufruct ends when the thing perishes or the term runs out. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15076} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15077}
+## Its overthrow and end of its ownership
+The default ruling on benefits is that they can be waived by the owner of the property or the beneficiary, and it is permissible to replace them according to the majority. The Hanafi school only permits it for the owner of the necklace and the benefit or for the owner of the benefit for compensation. It ends with the destruction of the property and the expiration of the term, and there is disagreement regarding the death of the beneficiary. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15076} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15077}
 
-## Bequest and endowment
-Bequest of benefits is allowed by the Hanafis, Malikis, Shafi'is and Hanbalis, and Ibn Abi Layla disallows it. Most jurists disallow endowment of benefits alone; the Malikis allow it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15077} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15078}
+## Will, Endowment, and Jurisdiction
+Bequests for benefits are permissible according to the Hanafis, Malikis, Shafi'is, and Hanbalis, but Ibn Abi Layla prohibited it. Waqf al-Ma'fa is prohibited by the majority but permitted by the Malikis. Izz al-Din ibn Abd al-Salam divided the specialization of benefits into types, including specificity in places of ritual and in the sanctuary khanates. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15077} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15078}
 
-## Benefits as permitted
-Fakhr al-Din al-Razi held that the basic rule for benefits is permission and for harms prohibition; he argued from God's creating what is on earth for his servants, and from the wisdom of creation. Al-Zarkashi listed this rule among the disputed evidences. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15078} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15079} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15080}
+## The principle in benefits is permission
+Al-Fakhr al-Razi said: The default in benefits is permission, and in harms, prohibition. He supported this for several reasons, including that God created what is on earth for His servants, and that creation is wisdom, and wisdom benefits the needy. If the Sharia prevents benefit, harm is incurred from it. Al-Zarkashi included this principle among the disputed evidences. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15078} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15079} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15080}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Benefit," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Transactions, then Sales, and Conditions of Sale." Its title is translated into English as "Benefit," into Urdu as "Menfaat," and into Indonesian as "Manfaat." {cite:terminologyenc 7073}

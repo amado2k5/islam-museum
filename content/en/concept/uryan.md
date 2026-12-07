@@ -2,22 +2,26 @@
 id: concept/uryan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/uryan.md}
 ---
 ## Summary
-In the lexicon, a naked person (uryan) is one stripped of clothing, the opposite of dressing; the technical sense does not differ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
+In language, 'naked' means stripping one's clothes, which is different from 'al-'ib'l', and its meaning in terminology does not differ from that of the language {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
 
 ## Bathing naked
-Bathing naked in front of people is forbidden according to all jurists. When alone it is permitted but disliked, and covering oneself is recommended {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11575}.
+Bathing naked among people is forbidden according to all jurists; if it is empty, it is permissible with dislike, and it is recommended to cover {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11575}.
 
-## Entering a bathhouse naked
-The majority hold that entering a bathhouse is permitted, provided that no part of the body that must be covered is exposed {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11575} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11576}.
+## Entering the bathroom naked
+The majority of jurists hold that entering the bathroom is permissible, provided that it does not involve uncovering the private parts {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11575} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11576}.
 
 ## Praying naked
-According to the majority, covering the private parts is a condition for a valid prayer, so one unable to cover himself prays naked {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11576} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11577}. The manner differs: the Hanafis and Hanbalis have the naked person sit and signal the bowing and prostration {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11576}. Whether to repeat the prayer after finding a covering is disputed {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11578}.
+Covering the private parts is a condition for the validity of prayer according to the majority of jurists. Whoever is unable to cover himself prays naked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11576} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11577}. The manner of his prayer is disputed; the Hanafis and Hanbalis permit praying while sitting, gesturing with bowing and prostration {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11576}. And in returning it if there is a covering after prayer in two directions {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11578}.
 
-## Circumambulating naked
-The Hanafis, Shafi'is, Malikis and Hanbalis all require covering for tawaf, so a naked person able to cover himself may not validly circumambulate {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11578}.
+## Circumambulation naked
+Covering the private parts is a condition for Tawaf according to the Hanafis, Shafi'is, Malikis, and Hanbalis; therefore, the circumambulation of the naked is not valid if one is able to cover {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11578}.
 
-## Where to look further
-The rules on the private parts are treated under «awra» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11575}.
+## Search Locations
+Details of the 'awrah' in the term 'awrah' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11575}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Naked" and classifies it under "Other." Its title is translated into English as "Naked/Unclothed," into Urdu as "naked, naked," and into French as "Nu." {cite:terminologyenc 7430}

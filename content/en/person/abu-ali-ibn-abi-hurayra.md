@@ -2,13 +2,20 @@
 id: person/abu-ali-ibn-abi-hurayra
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-6, source: "Ibn al-Imad, Shadharat al-Dhahab (OpenITI text)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/abu-ali-ibn-abi-hurayra.md}
 ---
-## Overview
-Abu Ali al-Hasan ibn al-Husayn ibn Abi Hurayra al-Baghdadi, a judge and jurist. He studied with [[person/ahmad-ibn-umar-ibn-surayj|Abu al-Abbas ibn Surayj]] and with [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]], explained the Mukhtasar of al-Muzani, and Abu Ali al-Tabari wrote glosses on his commentary. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+## Summary
+Abu Ali al-Hasan ibn al-Husayn ibn Abi Huraira al-Baghdadi, a judge and jurist. He studied under [[person/ahmad-ibn-umar-ibn-surayj|Abu al-Abbas ibn Surayj]] and on [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]], and the commentary on Mukhtasar al-Muzani, commented on by Abu Ali al-Tabari. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-He taught in Baghdad and died in 345 AH. Al-Khatib says that he died in Rajab. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+He studied in Baghdad and died in 345 AH. Al-Khatib mentioned that he died in Rajab. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## In Shadharat al-Dhahab
-Ibn al-Imad lists among the events of 345 AH Abu Ali Ibn Abi Hurayra, whom he calls the shaykh of the Shafi'is, named Hasan ibn Husayn al-Baghdadi, one of the imams of the Shafi'is. {cite:shadharat-dhahab vol. 4 p. 240} He says that he studied jurisprudence under Ibn Surayj and then under Abu Ishaq al-Marwazi, accompanied him to Egypt and returned to Baghdad, and died in Rajab, and that he was held in esteem by sultans and those below them. {cite:shadharat-dhahab vol. 4 p. 240} Quoting Ibn Khallikan, he adds that Ibn Abi Hurayra left problems in the branches of law, taught in Baghdad, trained many students, and that the leadership of the Iraqis came to him. {cite:shadharat-dhahab vol. 4 p. 240}
+## In the shards of gold
+Ibn al-Imad mentions Abu Ali ibn Abi Huraira in the events of the year 345 AH, calling him the Shaykh of the Shafi'is, and his name is Hasan ibn Husayn al-Baghdadi, one of the leading scholars of the Shafi'iyyah. {cite:shadharat-dhahab vol. 4 p. 240} He says he studied jurisprudence under Ibn Surayj, then Abu Ishaq al-Marwazi, accompanied him to Egypt, then returned to Baghdad, died in Rajab, and was highly respected by the sultans and even less so than them. {cite:shadharat-dhahab vol. 4 p. 240} It is narrated from Ibn Khallikan that he had issues in branches, studied in Baghdad, and many graduated from it, leading to the leadership of the Iraqis. {cite:shadharat-dhahab vol. 4 p. 240}
+
+## From the 'Deaths of Notables'
+## His Biography
+The leadership of the Iraqis ended with Abu Ali ibn Abi Huraira, who was highly regarded by the sultans. {cite:wafayat-ihsan-abbas vol. 2 p. 75}
+
+## His Death
+Abu Ali ibn Abi Huraira died in Rajab in the year three hundred and forty-five. {cite:wafayat-ihsan-abbas vol. 2 p. 75}

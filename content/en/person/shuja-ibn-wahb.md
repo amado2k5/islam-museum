@@ -2,11 +2,18 @@
 id: person/shuja-ibn-wahb
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/shuja-ibn-wahb.md}
 ---
 ## Summary
-Shuja' ibn Wahb ibn Rabi'a al-Asadi, an eminent Companion and Badri knight of the first forerunners, of Banu Asad ibn Khuzayma; he was an ally of Banu Abd Shams at Mecca. {cite:mubarakpuri-raheeq}
+Shuja' ibn Wahb ibn Rabi'ah al-Asadi, a noble companion and early Badri knight, was among the early pioneers of Banu Asad ibn Khuzaymah, and he was an ally of Banu Abd Shams in Mecca. {cite:mubarakpuri-raheeq}
 
-He emigrated to Abyssinia in the first emigration, then returned and witnessed Badr, Uhud, the Trench and all the battles; in Dhu al-Qa'da of year six of the hijra the Prophet chose him as envoy with his letter to al-Harith ibn Abi Shimr al-Ghassani, king of the Ghassanids, at Damascus. {cite:zad-al-maad}
+He migrated to Abyssinia during the first migration, then returned and witnessed Badr, Uhud, the Trench, and all the battlefields; the Prophet chose him in Dhu al-Qi'dah in the sixth year of the Hijra as an envoy with his letter to Al-Harith ibn Abi Shammar al-Ghasani, the Ghassanid king in Damascus. {cite:zad-al-maad}
 
-When al-Harith read the letter he grew angry and flung it down, saying: "who would wrest my kingdom from me? I am marching on him!" Shuja' told the Prophet what he had said, and the Prophet said: "may his kingdom perish" — and al-Harith had not long before he perished in the year of the conquest. Shuja' ibn Wahb was martyred a fighting hero in the battle of al-Yamama against Musaylima the Liar in year twelve of the hijra, at forty-some years of age. {cite:mubarakpuri-raheeq}
+When Al-Harith read the letter, he became angry and threw it at him, saying: "Who will take my kingdom from me? I am going to him!" Shuja' informed the Prophet of what he had said, and the Prophet said: "His kingdom was annihilated." Al-Harith soon perished in the year of the conquest; Shuja' ibn Wahb was martyred as a hero fighter in the Battle of Al-Yamama against Musaylimah the Liar in the twelfth year of the Hijra, and he was about forty years old. {cite:mubarakpuri-raheeq}
+
+## Definition
+He was an old companion of Islam and a brave commander of the Saraya (military commanders). {cite:al-aalam vol. 3 p. 158}
+
+## His News
+Al-Harith ibn Abi Shammar did not embrace Islam. {cite:al-aalam vol. 3 p. 158}

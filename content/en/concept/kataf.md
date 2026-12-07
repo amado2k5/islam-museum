@@ -2,17 +2,21 @@
 id: concept/kataf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/kataf.md}
 ---
 ## Summary
-In the lexicon kataf is the broad bone behind the shoulder; it is feminine and applies to humans and other creatures {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13211}. The legal sense does not depart from the lexical one {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13211}.
+The shoulder and the shoulder in language are a broad bone behind the shoulder, feminine, and it is used for humans and others {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13211}. The technical meaning does not go beyond the linguistic {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13211}.
 
-## Retaliation for cutting the arm at the shoulder
-Most jurists hold that retaliation applies to cutting the arm at the shoulder joint, provided that a deep wound into the body is not feared. If it is feared, the injured party may take retaliation at the elbow, as the Shafi'is and Hanbalis hold, since he takes what is possible of his right and may take compensation {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13211} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
+## Retribution in cutting off the hand from the shoulder
+The majority of jurists hold that retribution applies to cutting off the hand from the shoulder joint, provided that the occurrence of a corpse in the body is ensured. If there is a fear of a corpse injury, the victim may seek retribution from the elbow, which is the view of the Shafi'is and Hanbalis, because he took as much of his right as possible and may receive compensation {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13211} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
 
-## Breaking the shoulder blade
-There is no retaliation for breaking the shoulder blade, as for other bones, and no fixed compensation; an assessed sum is owed instead. Its detail belongs to the entries on injuries short of death {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
+## Shoulder fracture
+In the case of a broken shoulder, retribution is not required like other bones, and there is no predetermined punishment; rather, a government is obligatory, and the government is detailed in its place regarding felonies, not the soul {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
 
-## Related rules
-- Sadl in prayer: according to the Hanbalis, it is throwing a cloth over both shoulders without bringing one end over the other shoulder; they dislike it, and require the worshipper to put some garment over one shoulder if able, which they make a condition of valid prayer in the preferred view {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
-- Idtiba' in circumambulation: the pilgrim puts his upper garment under his right arm and throws it over his left shoulder, leaving the right shoulder bare; most jurists recommend it in the arrival circumambulation {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
+## Other provisions related to the shoulder
+- Slipping in prayer: According to the Hanbalis, it is for the worshipper to place a garment over his shoulders without turning one end over the other, which is disliked by them. They obligated that the worshipper place some clothing over one of his shoulders if possible, and this is required for the validity of the prayer according to the apparent school of thought {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
+- Reflection during Tawaf: The pilgrim inserts his cloak under his right shoulder, throws it over his left shoulder, leaving his right shoulder exposed. This is recommended by the majority of jurists during the arrival Tawaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13212}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Shoulder" and classifies it under "Other." Its title is translated into English as "Shoulder," into Urdu as "Shana, Kanda," into French as "Epaule," into Spanish as "Hombro," and into Indonesian as "Tulang bahu." {cite:terminologyenc 7067}

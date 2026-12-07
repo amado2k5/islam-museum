@@ -2,8 +2,8 @@
 id: person/al-fadl-ibn-al-abbas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-fadl-ibn-al-abbas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/al-fadl-ibn-al-abbas.md}
 ---
 
 ## Summary
@@ -20,3 +20,6 @@ The Prophet's cousin who rode behind him on the she-camel during Hajj, helped hi
 
 ## In the Encyclopedia of Islamic Content
 The card mentions that his kunyas were Abu Muhammad and Abu Abdullah, that he was the cousin of the Messenger of God, the eldest son of Abbas, and that Abbas was known by his kunya. He also witnessed the conquest of Mecca in the year 8 AH and the conquest of Hunayn, and was among those who stood firm with the Prophet among his family and companions there. {cite:islamenc 108/10234}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Al-Fadl ibn al-Abbas,' classifying it under 'Notables.' Its title is translated into English as 'Al-Fadl ibn al-'Abbās,' and into Urdu as 'Fadl ibn Abbas.' {cite:terminologyenc 40841}

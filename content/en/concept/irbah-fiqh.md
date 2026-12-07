@@ -2,10 +2,14 @@
 id: concept/irbah-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/irbah-fiqh.md}
 ---
-## Meaning and related terms
-In the lexicon irba is need, and its plural is arab; one who is 'in need' (arib) of a thing is one who requires it. In law it is need for women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089}
-Al-Razi, commenting on the verse about 'men without need', says it was said they are those who follow a household to get food and have no need of women, or devout old men. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089} The intended ones are those without desire, or without knowledge of women's affairs, or through poverty; some say they are the poor, others the imbecile, the simpleton and the child, others the old man; it is better not to include the child, since he has a ruling of his own. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089}
-## General ruling
-The sounder Hanafi view is that the eunuch, the castrated, the old man, the slave, the poor man, the effeminate, the imbecile and the simpleton look at a non-kin woman as a full man does: a eunuch may still have intercourse and his child is his, a castrated man can enjoy and ejaculate, the effeminate man is a fornicating male, and the imbecile and simpleton have desire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089} The Malikis, Shafi'is, Hanbalis and one Hanafi view hold that men without need are like kin in looking at women, so they may see the places of adornment such as hair and forearms. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089}
+## Definition and related terms
+In the language, 'irba' means need, its plural is 'irb', and it is said 'arb al-rajul' to something if he needs it, and technically, it is 'al-hajja' al-nas'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089}
+Al-Fakhr al-Razi said regarding the verse "not those who are not of the men of confusion": It is said that they are those who follow the people to obtain their food and have no need for women or righteous elders. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089} What is meant is someone who has no desire, or has no knowledge of women's affairs, or is poor and in need. Some say they are the poor, others say the fool, the fool, or the child, and others say the sheikh. The preferential view is not to let the child in, because it is a ruling specific to him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089}
+## Overall Verdict
+The prevailing view among the Hanafis is that the eunuch, the eunuch, the elder, the servant, the poor, the effeminate, the insane, and the foolish in looking at a non-mahram are like a stallion, because the eunuch may have intercourse and establish his offspring's lineage, the eunuch enjoys and descendants, the effeminate is a sinful stallion, and the foolish and the foolish have desire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089} The Malikis, Shafi'is, and Hanbalis, and this is the opinion of the Hanafis: The ruling on those who are not in the household is the ruling of mahrams in looking at women, so they see from them the places of adornment such as hair and arms. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2089}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Irbah' and classifies it under 'Other.' Its title is translated into English as 'Desire/Need,' into Urdu as 'Awratun ki Hajat Huna,' and into Indonesian as 'Hasrat.' {cite:terminologyenc 4102}

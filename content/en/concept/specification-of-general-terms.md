@@ -2,21 +2,25 @@
 id: concept/specification-of-general-terms
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/specification-of-general-terms.md}
 ---
 ## Summary
-Takhsis is confining a general term to some of what it covers by a proof that shows this. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815}
+The specification limited the general to some of what it covers with evidence that indicates this. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815}
 
 ## Definition
-To specify a person with a thing is to prefer him with it over others. For most usulis, takhsis is confining a general term to some of what it covers by a proof that indicates this, whether the proof is independent or not, and whether it accompanies the term or not. For the Hanafis it is confining the term to some of its individuals by an independent accompanying proof; this excludes istithna and an attribute, since their confinement rests on a non-independent proof, and excludes abrogation, which comes by a later proof. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815}
+Specifying a person to something is preferring it over others. In the terminology of the majority of usul scholars, it is limiting the general to some of what it covers with evidence that indicates it, whether independent or not, comparative or not. According to the Hanafis, it is limiting the general to some of its individuals with an independent comparative evidence, so exception and description are excluded because the restriction is based on non-independent evidence, and abrogation is excluded because it is based on non-comparative evidence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815}
 
 ## Related terms
-- Abrogation (naskh): lifting an earlier ruling by a later one. Takhsis does not lift a ruling; abrogation lifts a ruling after it has been established. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815}
-- Qayd: narrowing the spread of an absolute term by joining it to a word showing a condition, attribute or state. Takhsis applies to general terms, to narrow their reach. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
-- Istithna (exception): excluding part of a plurality with illa or one of its equivalents. Most usulis count it as a specifier; for the Hanafis it confines the term without specifying it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
+- Abrogation: lifting the earlier ruling with a later ruling. Specification does not raise the ruling, and abrogation is lifting the ruling after it has been established, whereas specification according to the Hanafis is shortened by comparative evidence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815}
+- Restriction: Reducing the prevalence of an absolute word by pairing it with a word indicating a condition, attribute, or condition. Specification applies to general words to reduce their generality and limit them to certain parts of their meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
+- Exception: Exclusion from multiple except or one of its sisters. It is specific to the general public according to the majority of Usul scholars, not limited to the Hanafis, but rather to the general to some of its individuals. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
 
-## General ruling
-Takhsis is possible by reason and occurs by induction. It may reduce a term to one individual when the term is not plural, or to at least the smallest plural when it is. The Hanafis allow specification by reason as well as by wording. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
-The usulis differ on whether a general term remains general in what is left. The sounder view is that it remains a literal term for what is left, the view of the Hanbalis, many Hanafis and Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
-Most usulis hold that the general term remains a proof after specification, whether the excluded items are known or not. Al-Karkhi held that it is no proof at all. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4817}
-The fuller treatment is in the usul appendix.
+## Overall Verdict
+Specification is rationally and logically permissible, and it is permissible to specify to one if the general term is not plural, and to the minimum if it is a plural. According to the Hanafis, specification is permissible by reason just as it is permissible by wording. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
+The scholars of usul differ on whether the general rule after specification remains a general term in the remaining year or metaphorically, and the more likely view is that it is a reality in the rest. This is the view of the Hanbalis and many Hanafis and Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4816}
+Most scholars of usul hold that a general rule remains a proof after specification, whether known or unknown. Al-Karkhi said it does not remain a valid proof at all. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4817}
+Details on this are in the Usuli appendix.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries presents this entry under the title "Specification," classifying it under "Jurisprudence and its Principles, then Principles of Jurisprudence, then Legal Rulings." Its title is translated into English as "Particularization/Specification of a general text." {cite:terminologyenc 7265}

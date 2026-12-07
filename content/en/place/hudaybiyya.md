@@ -2,23 +2,30 @@
 id: place/hudaybiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation of the Yaqut sections"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/hudaybiyya.md}
 ---
-## Overview
-Al-Hudaybiyya is a place on the boundary of the sacred precinct of Mecca, where the peace agreement between the Muslims and Quraysh was concluded in 628 CE. {cite:geonames-gazetteer}
+## Summary
+Hudaybiyyah is located on the border of the Grand Mosque in Mecca, where a peace treaty was made between the Muslims and Quraysh in 628 AD. {cite:geonames-gazetteer}
 
-Its location is approximate: it is identified with the Shumaysi area west of Mecca, and the nearest match in the gazetteer is about 14 kilometres away. An additional source is needed for the historical account.
+Its approximate location: It is known as the Al-Shumaisi area west of Mecca, and the closest match in the geographical dictionary is about 14 kilometers away. An additional source is needed for the historical report.
 
-## In Yaqut's Mu'jam al-buldan
-Yaqut describes al-Hudaybiyya as a medium-sized village, not a large one, and says it was named after a well there beside the mosque of the tree under which the Prophet received the pledge. He quotes al-Khattabi in his Amali for another explanation, that it was named after a crooked tree that stood on the spot, and he notes that a hadith calls it a well. {cite:mujam-al-buldan-sader-1995 2 p.229}
+## In the dictionary of countries
+Yaqut describes Hudaybiyyah as a medium-sized village, not large, and says it was named after a well there near the tree mosque under which the Prophet pledged allegiance. He quotes al-Khattabi in his Amali another statement, that it was named after the tree of the humpback that was at that place, and it is mentioned in the hadith that it is a well. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-Yaqut sets out the disagreement over how the name is pronounced. He reports from al-Shafi'i that the correct form doubles the y of al-Hudaybiyya and lightens al-Ji'rana, and that whoever insisted on the lighter form was wrong; he adds another view that both are right, since the people of Medina stress it and the people of Iraq lighten it. {cite:mujam-al-buldan-sader-1995 2 p.229}
+Yaqut reports the disagreement regarding the correct spelling of the name: Al-Shafi'i reports that the correct view is to emphasize the ya' of Hudaybiyyah and lighten the 'Ja'ranah, and whoever stipulated its lightening errandically erred. He adds another opinion that both are correct, as the people of Medina weigh it down, while the people of Iraq lighten it. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-On distance he says that it is one stage from Mecca and nine stages from Medina. He writes that part of it lies in the profane land and part in the sacred precinct, that it is the farthest point of the profane land from the House, and that it sits at a kind of corner of the precinct rather than along its length or breadth, which is why it is more than a day from the Sacred Mosque; Malik ibn Anas, he adds, holds that all of it belongs to the precinct. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
+Regarding the distance, he says there is a stage between it and Mecca, and nine stages between it and Medina. It is mentioned that some are in the courtyard and some in the Haram, and that it is farther from the House, not in length or width of the Haram but in a corner like it. Therefore, the distance between it and the Sacred Mosque is more than a day, and Malik ibn Anas believes it is all part of the Haram. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-He quotes Muhammad ibn Musa al-Khwarizmi that the Prophet made the lesser pilgrimage of al-Hudaybiyya and agreed a truce with the polytheists when five years and ten months of the Hijra had passed. {cite:mujam-al-buldan-sader-1995 2 p.230}
+It is narrated from Muhammad ibn Musa al-Khwarizmi that the Prophet performed the Umrah of Hudaybiyyah and calmed down the polytheists after five years and ten months had passed since the Hijra. {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-Elsewhere in the book Yaqut gives a report that the camel of the Messenger of God knelt down at the pass of al-Mirar, which is the descent to al-Hudaybiyya. When the people said she had balked, he answered that she had not and that balking was not her nature, and that the One who held back the elephant had held her back. {cite:mujam-al-buldan-sader-1995 5 p.92}
+In another part of the book, Yaqut reports that the she-camel of the Messenger of God was blessed at Thaniyat al-Marar, which is the resting place of Hudaybiyyah. People said it was harran, to which Yaqut replied that it was not harran, and that this was not of its creation, but rather it was the elephant that trapped it. {cite:mujam-al-buldan-sader-1995 5 p.92}
 
-## The museum's identification
-This record is the al-Hudaybiyya of the Mu'jam al-buldan, the place of the Treaty of al-Hudaybiyya. The record's statement that the site is identified with the area of al-Shumaysi west of Mecca, and that its coordinates are approximate, comes from the gazetteer and not from Yaqut, who does not name al-Shumaysi and gives only a distance of one stage from Mecca.
+## Definition of the Museum
+This record corresponds to Hudaybiyyah in Mu'jam al-Buldan, which is the site of the Treaty of Hudaybiyyah. As for what the record adds that the place is known as the Al-Shumaisi area west of Mecca and that its coordinates are approximate, it is taken from the geographical index, not from Yaqut; it does not mention Al-Shumaisi and only gives one stage of distance from Mecca.
+
+## In the Encyclopedia of Islamic Content
+The Hudaybiyyah card is known as a place west of Mecca on the road to Jeddah, called Al-Yum al-Shumaisi, about 24 km from Mecca. It describes it as an ancient village famous for the landmarks of the Haram that define its boundaries. It mentions that the pledge of Ridwan and the Treaty of Hudaybiyyah between the Muslims and Quraysh took place there in Dhu al-Qi'dah in the sixth year of the Hijra. The Prophet sacrificed and permitted his Umrah there, after the polytheists repelled him and then returned to Medina. Surah Al-Fath was revealed there, and it is permissible to use the second Yaa of the noun with a shadda or a lightening {cite:islamenc 103/5340}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Hudaybiyyah" and classifies it under "Places." Its title is translated into English as "Al-Hudaybiyyah." {cite:terminologyenc 75903}

@@ -2,14 +2,23 @@
 id: person/al-banani-abd-al-rahman
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-40, source: "al-Zirikli, al-A'lam, vol. 3 p. 302" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/al-banani-abd-al-rahman.md}
 ---
-## Overview
-Abd al-Rahman ibn Jad Allah al-Banani, a Maghribi jurist and scholar of legal theory, who came to Egypt and lived beside al-Azhar. His nisba is to Banana, a village of the district of Monastir in Ifriqiya. {cite:al-aalam vol. 3 p. 302}
+## Summary
+Abdul Rahman bin Jad Allah Al-Banani Al-Maghribi, a jurist and scholar of principles, came to Egypt and lived near Al-Azhar. His nisba is from Banana, which is one of the villages of Monastir in Ifriqiya. {cite:al-aalam vol. 3 p. 302}
 
-## Works
-He wrote a gloss in two parts, printed, on the commentary of al-Mahalli, on the principles of jurisprudence. {cite:al-aalam vol. 3 p. 302}
+## His Works
+He authored a commentary on the explanation of Al-Muhalla' in the principles of jurisprudence, in two volumes, which is published. {cite:al-aalam vol. 3 p. 302}
 
-## Death
-Al-Zirikli gives his death as 1198 AH, 1784 CE, and no birth date. {cite:al-aalam vol. 3 p. 302}
+## His Death
+Al-Zarkali records his death in 1198 AH (1784 AD) without mentioning his birth. {cite:al-aalam vol. 3 p. 302}
+
+## Definition
+He is a Moroccan jurist of Islamic principles. {cite:al-aalam vol. 3 p. 302}
+
+## His Biography
+He came to Egypt and lived near Al-Azhar. {cite:al-aalam vol. 3 p. 302}
+
+## His Works
+He wrote a marginal note on Sharh Al-Muhalla fi Usul al-Fiqh in two volumes. {cite:al-aalam vol. 3 p. 302}

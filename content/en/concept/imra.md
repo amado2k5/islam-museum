@@ -2,15 +2,19 @@
 id: concept/imra
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/imra.md}
 ---
 ## Definition
-Mar' is a person; its feminine is mar'a, which with the hamza of joining becomes imra'a, the name for an adult woman. In some chapters, such as inheritance, it can apply to a girl. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
+A person is a human, and the feminine is 'woman' by adding the feminine 'ta'. It may be attached to the hamzat (connecting hamza) to become 'amar', which is an adult noun, and it may be charitable in some cases, such as inheritance for a young woman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
 
-## Ruling
-- A woman has a right to care in childhood, to upbringing and education, and a father must train his daughter well. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
-- Once she has judgement she has an independent financial standing and may express her own will, so she is not married without her consent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
-- A woman must keep her femininity, cover herself, and avoid being alone with strangers, so she stands behind the men's rows in prayer; she may not imitate men. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
-- She is bound by the religious duties, with some differences in forms of worship; because God gave her menstruation, pregnancy and childbirth, she is eased in some acts of worship for them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
-- Because of the frailty of her make-up, she in general does not hold the offices of amirate or judgeship, and jihad is not required of her; her testimony is half a man's. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
-- Custody of children goes first to the mother for her tenderness; her principal work is her home, husband and children, and her maintenance is due from her husband even if she is rich; the man is in charge of her. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
+## Overall Verdict
+- A woman has the right to care for her childhood through upbringing and education, and anyone who has a daughter must discipline and educate her well. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
+- If she is mature, she has independent financial responsibilities and freedom to express her will, so do not marry without her permission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
+- Women are required to display their femininity, to conceal themselves, and not to be alone with strangers. Therefore, they are delayed in prayer compared to men, and it is forbidden for them to imitate men. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
+- Women are required to bear religious obligations despite differences in some forms of worship. God has specifically assigned them menstruation, pregnancy, and childbirth, so He has eased their duties in worship because of that. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
+- Due to weak nature, women do not assume leadership or judiciary in general, and jihad is not imposed on them, and their testimony is half that of a man. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
+- Custody of a woman is older than a man's due to her tenderness and tenderness. A woman's primary job is to take care of her home, husband, and children, and to support her husband even if she is wealthy, with the man being her guardian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Woman" and classifies it under "Other." Its title is translated into English as "Woman," into Urdu as "Awrat," and into Indonesian as "Perempuan." {cite:terminologyenc 844}

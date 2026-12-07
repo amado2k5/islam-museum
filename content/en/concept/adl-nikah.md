@@ -2,19 +2,23 @@
 id: concept/adl-nikah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/adl-nikah.md}
 ---
 ## Summary
-In the lexicon, adl means to prevent. The jurists use it of preventing a marriage, and in divorce for ransom of harming the wife so that she will pay to be released {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11650}.
+In linguistic terms, 'adil' means prohibition, and jurists used it in marriage to mean preventing marriage, and in khul' it means harming the wife to redeem herself {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11650}.
 
-## The ruling
-For a guardian to prevent his ward's marriage to a suitable husband is forbidden, as is a husband's harming his wife to make her ransom herself; a guardian may refuse for the woman's own benefit {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+## Judgment
+The guardian's 'muslin' from marrying her competent is forbidden, and the husband's 'mad' his wife harms her to make her ransom forbidden, and the guardian's 'mad' is permissible if it is for the woman's benefit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
 
-## When a guardian is an obstructer
-He is one when a woman asks for a suitable husband, or a suitable man proposes, and he refuses without a valid reason. The schools differ on refusing a dower below the usual amount; the Malikis do not count a compelling father's rejection of suitors as obstruction unless he intends harm {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+## When will the guardian be persistent?
+He is considered a 'aa'id' if a woman invites a competent man or proposes to a competent man and refuses without an acceptable reason. There is disagreement among the schools of thought regarding dowry (dowry), and the Malikis do not consider the rejection of the letter from the forced father as 'muscular' unless he intends to cause harm {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
 
-## The effect of obstruction
-Once obstruction is proven, the judge orders the marriage. If the guardian still refuses, the Hanafis, Shafi'is and Malikis pass guardianship to the ruler, and the main Hanbali view passes it to the next guardian. If all guardians obstruct, the judge contracts the marriage {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11652}.
+## Muscle Effect
+If the ''Adil is established, the ruler's order for the marriage is established, and if he refuses, the authority passes to the sultan according to the Hanafi, Shafi'i, and Maliki schools, and to the more distant guardian according to the Hanbalis in the school. If all 'Adil is the ruler's husband, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11652}.
 
-## Where to look further
-Divorce for ransom is treated under «khul'», and guardianship under «wilayat al-nikah» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+## Search Locations
+The rulings of khul' are considered in 'khul', and guardianship in 'guardianship of marriage' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11651}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Adl," classifying it under "Jurisprudence and its Principles, then Family Jurisprudence, then Marriage, then Conditions in Marriage." Its title is translated into English as "Preventing marriage," into Urdu as "The guardian unjustly preventing a woman from marriage," and into Indonesian "Keengganan." {cite:terminologyenc 64586}

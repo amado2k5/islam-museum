@@ -2,43 +2,53 @@
 id: person/amr-ibn-ubayd
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
-provenance:
-  generated_by: "earlier lanes (see data record); section from Mizan al-I'tidal added by Claude Code (OCR-harvest worker F)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "mizan-itidal-bijawi-v3 printed pp. 273–280 (entry 6404)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/amr-ibn-ubayd.md}
 ---
-## Overview
-Amr ibn Ubayd ibn Bab, a client of the Banu Tamim, known as Abu Uthman. He was among the shaykhs of the Mu'tazila and of the companions of [[person/wasil-ibn-ata|Wasil ibn Ata]]. He died in the days of al-Mansur in 144 AH, and it is said 145 AH. {cite:muruj-al-dhahab p.214-216}
+## Summary
+Amr ibn Ubayd ibn Bab, freedman of Banu Tamim, known as Abu Uthman. One of the Mu'tazila sheikhs and companions [[person/wasil-ibn-ata|Wasel bin Ata]]. He died during the days of al-Mansur in the year 144 AH, and some say in 145 AH. {cite:muruj-al-dhahab p. 214-216}
 
-## What al-Mas'udi relates
-Al-Mas'udi relates a saying of his about Umar ibn Abd al-Aziz: that he took the caliphate without its right, and then deserved it by justice when he took it. {cite:muruj-al-dhahab p.184} Al-Mas'udi also has reports of him with al-Mansur. {cite:muruj-al-dhahab p.214-216}
+## What Al-Masoudi conveyed
+Al-Mas'udi narrates from him a saying about Umar ibn Abd al-Aziz: that he took the caliphate without its rightful right, then rightfully deserved it when he took it. {cite:muruj-al-dhahab p. 184} Al-Mas'udi has news of his relationship with Al-Mansur. {cite:muruj-al-dhahab p. 214-216}
 
-## What Ibn al-Nadim relates
-A report in Ibn al-Nadim says that he withdrew from the session of Qatada after the death of al-Hasan, and Qatada called his group the Mu'tazila. {cite:fihrist-ibn-al-nadim p.557} In another place there is a report of his finding fault with Wasil for his long neck, Wasil's answer, and their debate. {cite:fihrist-ibn-al-nadim supplement p.525}
+## What Ibn al-Nadeem conveyed
+The narration with Ibn al-Nadim mentions that he withdrew from Qatadah's council after Hasan's death, so Qatadah named his group the Mu'tazila. {cite:fihrist-ibn-al-nadim p. 557} In another place, a report about his fault was extended by the length of his neck, a continuous reply to him, then their debate. {cite:fihrist-ibn-al-nadim supplement p. 525}
 
-The data need an additional source: each report above rests on a single source.
+Requires an additional source: All of the above is based on a single source for each news.
 
-## In al-Dhahabi's Mizan al-I'tidal
-In [[work/mizan-al-itidal|Mizan al-I'tidal]], [[person/al-dhahabi|al-Dhahabi]] gives an entry to Amr ibn Ubayd ibn Bab, Abu Uthman of Basra, describing him as "the Mu'tazili, the Qadari, for all his asceticism and devotion". {cite:mizan-itidal-bijawi-v3 p. 273} He narrated from [[person/al-hasan-al-basri|al-Hasan]] and Abu Qilaba; from him narrated the two Hammads, Abd al-Warith, [[person/yahya-ibn-said-al-qattan|Yahya al-Qattan]], Abd al-Wahhab al-Thaqafi and Ali ibn Asim. {cite:mizan-itidal-bijawi-v3 p. 273} He was a client of Banu Tamim, and his father was one of al-Hajjaj's police. {cite:mizan-itidal-bijawi-v3 p. 273} Ya'qub al-Fasawi records that he was a weaver. {cite:mizan-itidal-bijawi-v3 p. 279}
+## In the balance of moderation for the gold
+he translates [[person/al-dhahabi|Golden]] in [[work/mizan-al-itidal|balance of balance]] by Amr ibn Ubayd ibn Bab, Abu Uthman al-Basri, who describes him as 'the Mu'tazili al-Qadari with his asceticism and deity.' {cite:mizan-itidal-bijawi-v3 p. 273} He narrated from [[person/al-hasan-al-basri|Al-Hassan]] and Abu Qilaba, and Al-Hammadan and Abdul Warith narrated from him [[person/yahya-ibn-said-al-qattan|Yahya Al-Qattan]] Abdul Wahhab al-Thaqafi and Ali ibn Asim. {cite:mizan-itidal-bijawi-v3 p. 273} His loyalty was to Banu Tamim, and his father was among the pilgrims' requirements. {cite:mizan-itidal-bijawi-v3 p. 273} Yaqub al-Fasawi mentioned that he was a weaver. {cite:mizan-itidal-bijawi-v3 p. 279}
 
-## The rise of the Mu'tazila
-Al-Dhahabi reports Ibn Ulayya saying that the first to speak of *i'tizal* was [[person/wasil-ibn-ata|Wasil al-Ghazzal]], and that Amr ibn Ubayd joined him; Wasil admired him and married him to his sister. {cite:mizan-itidal-bijawi-v3 p. 275} Abu Awana witnessed Wasil, the orator of the [[group/mutazila|Mu'tazila]], speak eloquently before Amr, after which Amr said: do you think an angel or a prophet could add anything to this? {cite:mizan-itidal-bijawi-v3 p. 277} He reports Ibn Hibban saying that Amr was a man of piety and worship until he introduced what he introduced, and withdrew from al-Hasan's circle with a group, who were therefore called the Mu'tazila. {cite:mizan-itidal-bijawi-v3 p. 274}
+## The Origin of Retirement
+Al-Dhahabi quoted Ibn Aliya that the first to speak about Mu'tazilite [[person/wasil-ibn-ata|Wasel Al-Ghazal]], and Amr ibn Ubayd entered with him, and Wasil admired him, and he married his sister. {cite:mizan-itidal-bijawi-v3 p. 275} Abu Awanah witnessed Wasil, and he was a preacher [[group/mutazila|The Mu'tazila]] He preached to Amr and conveyed it, so Amr said: Do you think that if an angel or prophet among the prophets were more than this! {cite:mizan-itidal-bijawi-v3 p. 277} It was reported from Ibn Hibban that he was among the pious and devout until he introduced what he did, and he and a group withdrew from the gathering of al-Hasan and a group of others, so they were called the Mu'tazilites. {cite:mizan-itidal-bijawi-v3 p. 274}
 
-## The criticism of him
-Ibn Ma'in said: his hadith is not written; al-Nasa'i: abandoned in hadith; [[person/ayyub-al-sakhtiyani|Ayyub]] and [[person/yunus-ibn-ubayd|Yunus]]: he lies; Humayd: he lied about al-Hasan; al-Daraqutni and others: weak. {cite:mizan-itidal-bijawi-v3 p. 274} Ibn Hibban said he reviled the Companions and erred in hadith by mistake, not deliberately. {cite:mizan-itidal-bijawi-v3 p. 274} Al-Fallas said: abandoned, a man of innovation, noting that Shu'ba narrated two hadiths from him and al-Thawri several. {cite:mizan-itidal-bijawi-v3 p. 275} Asked whether he lied, Ibn Ma'in said: he was a missionary for his creed, distinguishing him from Qatada, Ibn Abi Aruba and Sallam ibn Miskin, who were truthful and did not call others to innovation. {cite:mizan-itidal-bijawi-v3 p. 277} [[person/abd-allah-ibn-al-mubarak|Ibn al-Mubarak]] gave a similar answer when asked why he narrated from Sa'id and Hisham al-Dastuwa'i but left Amr though their view was the same: Amr called to his view and preached it openly, while they kept silent. {cite:mizan-itidal-bijawi-v3 p. 275} Al-Dhahabi says it is established that Yahya ibn Sa'id left him in the end. {cite:mizan-itidal-bijawi-v3 p. 276}
+## The wound is in it
+Ibn Ma'in said: His hadith is not recorded, and An-Nasa'i said: The hadith is abandoned, and he said [[person/ayyub-al-sakhtiyani|Ayoub]] و [[person/yunus-ibn-ubayd|Yunus]]: He lies, and Humayd said: He used to lie about Al-Hasan, and Al-Daraqutni and others said: Weak. {cite:mizan-itidal-bijawi-v3 p. 274} Ibn Hibban said that he used to insult the Companions and lie about hadith, which was not deliberate. {cite:mizan-itidal-bijawi-v3 p. 274} Al-Falas said: He is a person who is considered an innovator, and it was mentioned that Shu'bah narrated two hadiths from him, and Al-Thawri narrated from him with hadiths. {cite:mizan-itidal-bijawi-v3 p. 275} When Ibn Ma'in was asked: Did he lie? He said: He was a preacher to his religion, and he distinguished himself from Qatadah, Ibn Abi 'Uruba, and Salam ibn Miskin because they were truthful and did not call for innovation. {cite:mizan-itidal-bijawi-v3 p. 277} And in the same way he answered [[person/abd-allah-ibn-al-mubarak|Ibn al-Mubarak]] When asked why he narrated from Saeed and Hisham Al-Dustu'i and left Amr with the same opinion: Amr used to call for his opinion and show the call, and they remained silent. {cite:mizan-itidal-bijawi-v3 p. 275} Al-Dhahabi mentions that it is authentic that Yahya ibn Sa'id left him in the Hereafter. {cite:mizan-itidal-bijawi-v3 p. 276}
 
-Among the reports al-Dhahabi gives of his positions: that he said if Ali, Talha, al-Zubayr and Uthman testified before him over a sandal-strap, he would not accept their testimony. {cite:mizan-itidal-bijawi-v3 p. 275} Mu'adh ibn Mu'adh reported a saying of his about [[passage/quran-111-1|Surat al-Masad]] and predestination, which Mu'adh held against Yahya al-Qattan for narrating from him. {cite:mizan-itidal-bijawi-v3 p. 276} Quraysh ibn Anas reported that Amr argued for the eternal punishment of a murderer from [[passage/quran-4-93|al-Nisa' 93]], and that when Quraysh answered with [[passage/quran-4-48|al-Nisa' 48]] on forgiveness for whom God wills, Amr gave no reply. {cite:mizan-itidal-bijawi-v3 p. 277} [[person/abu-amr-ibn-al-ala|Abu Amr ibn al-Ala']] is reported debating him on promise and threat, distinguishing the promise (*wa'd*) from the threat (*i'ad*) and citing Arab verse. {cite:mizan-itidal-bijawi-v3 p. 278} {cite:mizan-itidal-bijawi-v3 p. 279} Al-Dhahabi records from [[person/hammad-ibn-zayd|Hammad ibn Zayd]] that Ayyub, Yunus and Ibn Awn did not return his greeting, and from [[person/hammad-ibn-salama|Hammad ibn Salama]] and others dreams in his dispraise. {cite:mizan-itidal-bijawi-v3 p. 274} {cite:mizan-itidal-bijawi-v3 p. 279}
+Among the reports al-Dhahabi cited in his Mawaqif is that he said if Ali, Talha, al-Zubayr, and Uthman testified before him about the trap of a sandal, his testimony would not have been permitted. {cite:mizan-itidal-bijawi-v3 p. 275} Mu'adh ibn Mu'adh narrated from him a saying in a surah [[passage/quran-111-1|Al-Masad]] And fate, which Mu'adh used as evidence against Yahya al-Qattan in narration from him. {cite:mizan-itidal-bijawi-v3 p. 276} Quraysh ibn Anas narrated that Amr used a verse as evidence against the killer's immortality [[passage/quran-4-93|Women 93]], so Quraysh objected to him with a verse [[passage/quran-4-48|Women 48]] in forgiveness for whomever He wishes, but nothing was answered to him. {cite:mizan-itidal-bijawi-v3 p. 277} Al-Asma'i narrated his debate with [[person/abu-amr-ibn-al-ala|Abu Amr ibn al-Alaa]] In 'Promise and Threat,' Abu Amr distinguished between promise and promise and cited Arab poetry. {cite:mizan-itidal-bijawi-v3 p. 278} {cite:mizan-itidal-bijawi-v3 p. 279} And it was reported [[person/hammad-ibn-zayd|Hammad bin Zaid]] that Ayyub, Yunus, and Ibn Awn did not return his greeting, and that [[person/hammad-ibn-salama|Hammad bin Salama]] And others are dreams in his reproach. {cite:mizan-itidal-bijawi-v3 p. 274} {cite:mizan-itidal-bijawi-v3 p. 279}
 
-## His asceticism and al-Mansur
-Al-Dhahabi nonetheless reports [[person/al-hasan-al-basri|al-Hasan]] saying: what a fine young man Amr ibn Ubayd is, if only he does not innovate. {cite:mizan-itidal-bijawi-v3 p. 279} He says that [[person/al-mansur|al-Mansur]] bowed before Amr's asceticism and devotion, and attributes to him the well-known lines "all of you hunt for prey, all of you walk softly — except Amr ibn Ubayd". {cite:mizan-itidal-bijawi-v3 p. 279} He reports from [[person/ibn-qutayba|Ibn Qutayba]]'s *al-Ma'arif* that al-Mansur lamented him in verses on his grave at Marran. {cite:mizan-itidal-bijawi-v3 p. 279}
+## Zahda and Al-Mansour
+Nevertheless, Al-Dhahabi quotes [[person/al-hasan-al-basri|Al-Hassan]] His statement: 'Yes, the young man Amr ibn Ubayd, if he did not narrate.' {cite:mizan-itidal-bijawi-v3 p. 279} Al-Dhahabi says that [[person/al-mansur|Al, Mansur]] He was devoted to his asceticism and worship, attributing to him his famous verses: "You all seek prey, you all walk slowly, except Amr ibn Ubayd." {cite:mizan-itidal-bijawi-v3 p. 279} He quoted [[person/ibn-qutayba|Ibn Qutaybah]] In "Al-Ma'arif," Al-Mansur eulogized him with verses on his grave in Maran. {cite:mizan-itidal-bijawi-v3 p. 279}
 
-## His death and al-Dhahabi's rebuttal of the "Dahri" charge
-Al-Khatib said he died on the road to Mecca in 143, or 144. {cite:mizan-itidal-bijawi-v3 p. 279} Ahmad ibn Zuhayr reported Ibn Ma'in calling him "an evil man of the Dahriyya" — those who say people are like crops — and saying he approved of the sword. {cite:mizan-itidal-bijawi-v3 p. 280} Al-Dhahabi answers: the Dahriyya are unbelievers, "and Amr was not like that". {cite:mizan-itidal-bijawi-v3 p. 280}
+## His death and Al-Dhahabi's response to the charge of al-Dahriya
+Al-Khatib said: He died on the road to Mecca in the year one hundred and forty-three, and it is said in the year four. {cite:mizan-itidal-bijawi-v3 p. 279} Ahmad ibn Zuhayr narrated from Ibn Ma'in that he was 'a bad man from the time-consuming world,' meaning those who say people are like crops, and that he saw the sword. {cite:mizan-itidal-bijawi-v3 p. 280} Al-Dhahabi replied: The time-based disbelievers were not like this. {cite:mizan-itidal-bijawi-v3 p. 280}
 
 :::perspectives
-- **Sunni: Ibn Ma'in, al-Nasa'i, Ayyub, Yunus, Humayd, al-Fallas, al-Daraqutni and Ibn Hibban**: abandoned, a missionary for the Mu'tazili and Qadari innovation; some charged him with lying about al-Hasan. {cite:mizan-itidal-bijawi-v3 p. 274} {cite:mizan-itidal-bijawi-v3 p. 275} {cite:mizan-itidal-bijawi-v3 p. 277}
-- **Sunni: al-Dhahabi**: a Mu'tazili and Qadari despite his asceticism and devotion; he rejects the charge that Amr was a Dahri. {cite:mizan-itidal-bijawi-v3 p. 273} {cite:mizan-itidal-bijawi-v3 p. 280}
-- **Mu'tazili view**: not yet given here from their own sources; what al-Dhahabi relates of Wasil's admiration and al-Mansur's elegy comes through Sunni sources. {cite:mizan-itidal-bijawi-v3 p. 275} {cite:mizan-itidal-bijawi-v3 p. 279}
+- **Ahl al-Sunnah: Ibn Ma'in, An-Nasa'i, Ayyub, Yunus, Humayd, Al-Falas, Al-Daraqutni, and Ibn Hibban**: Abandoned, calling for the innovation of Mu'tazilites and predestination, and some of them accused him of lying about al-Hasan. {cite:mizan-itidal-bijawi-v3 p. 274} {cite:mizan-itidal-bijawi-v3 p. 275} {cite:mizan-itidal-bijawi-v3 p. 277}
+- **Ahl al-Sunnah: Al-Dhahabi**: The Mu'tazilites of Qadari, despite his asceticism and deity, and he denies the accusation of worldly immorality. {cite:mizan-itidal-bijawi-v3 p. 273} {cite:mizan-itidal-bijawi-v3 p. 280}
+- **The Mu'tazilites' Opinion**: Not yet mentioned here from their sources; what al-Dhahabi narrates of his admiration for him, and al-Mansur's eulogy for him, is transmitted from Sunni sources. {cite:mizan-itidal-bijawi-v3 p. 275} {cite:mizan-itidal-bijawi-v3 p. 279}
 :::
+
+## From the 'Deaths of Notables'
+## His Works
+Amr ibn Ubayd wrote letters, sermons, and books, including "Tafsir" and "Refutation of the Qadariyyah." {cite:al-aalam vol. 5 p. 81}
+
+## His Death
+Amr ibn Ubaid died in Maran (near Mecca). {cite:al-aalam vol. 5 p. 81} Al-Mansur eulogized him, and no caliph was mourned besides him, no one else was heard. {cite:al-aalam vol. 5 p. 81}
+
+## From the 'Deaths of Notables'
+## Definition
+Amr ibn Ubayd was the Sheikh of the Mu'tazilites in his era and their mufti. {cite:al-aalam vol. 5 p. 81}
+
+## His Biography
+His grandfather was a captive of Persia. {cite:al-aalam vol. 5 p. 81} His father was a weaver and then a policeman for pilgrims in Basra. {cite:al-aalam vol. 5 p. 81} He was renowned for his knowledge, asceticism, and his stories with Al-Mansur Al-Abbasi. {cite:al-aalam vol. 5 p. 81}

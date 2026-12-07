@@ -2,48 +2,54 @@
 id: concept/tadarruk
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tadarruk.md}
 ---
 ## Summary
-Tadarruk is performing an act of worship, or part of it, that the person left out at its proper time, as long as the time has not passed. Making up a fixed pillar is itself obligatory, while the rules for obligatory parts and recommended parts differ by school. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4868} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4869}
+Correcting the act of worship or part of it if the obligated person neglects to perform it in its prescribed place according to Islamic law, unless he has issued a fatwa. Correcting the obligatory pillar of worship is obligatory, and the rulings of obligations and Sunnahs vary according to the schools of thought. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4868} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4869}
 
 ## Definition and related terms
-Tadarruk comes from the root of overtaking and reaching; in the jurists' speech it is repairing a defect, shortfall or omission in a word or act. The jurists use it only for repair within worship. Related terms are qada (making up after the time), i'ada (repeating), istidrak and islah in Maliki usage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4868}
+Correcting is the verbal noun of correcting, and from it is al-istidar, which in language means catching up and reaching puberty, and in jurists' speech, it refers to correcting what occurred in speech or action. Jurists only apply it to what is corrected in worship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4868}
+Among its close terms are 'qada', 'repetition', 'istidrak', and 'reform' according to the Malikis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4868}
 
-## General ruling
-Making up a fixed pillar of worship is obligatory when the pillar is missed through excuse such as forgetting or ignorance while one is able to do it, or is done in an invalid way. If the pillar is not made up while that is still possible, the worship is void and must be restarted or made up. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4869}
+## Mandated Judgment
+The basic principle is that remediating the obligatory pillar of worship is obligatory if the pillar is missed due to a religious excuse, ignorance despite having the ability, or an act that is not sufficient. If the pillar is not compensated for in a timely manner, the act of worship is invalid and must be resumed or missed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4869}
 
-## Wudu
-The pillars of wudu must be done. A man who forgets to wash his hands and remembers after washing his feet has not performed valid wudu until he repeats what is missed and what follows, according to the Shafi'is and the preferred Hanbali view, which make order obligatory. The Hanafis and Malikis allow making up only what was missed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4869}
-The basmala at the start of wudu is a sunna for the Shafi'is; if omitted, it is said in the course of wudu ("in the name of God, at its start and its end") and not after finishing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4870} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4871}
-Sunnas of wudu are not made up after their place has passed, according to the Malikis, Shafi'is and Hanbalis. For the Hanbalis rinsing the mouth and nose are obligatory, and must be made up. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4870} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4871}
+## Ablution
+Its pillars must be performed. Whoever forgets to wash their hands and remember them after washing the feet, their ablution is not valid until they repeat what was missed and what follows, according to the Shafi'is and Hanbalis, who require the arrangement. As for the Hanafis and Malikis, for them, it is sufficient to make up for what is left out alone. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4869}
+Saying the name at the beginning of ablution is Sunnah according to the Shafi'is; if you omit it, it is said during it by saying: 'In the name of Allah' at the beginning and end, and do not make up for it after finishing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4870} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4871}
+The Sunnah of ablution is not prescribed to be corrected after it has lost its place according to the Malikis, Shafi'is, and Hanbalis, while rinsing and inhaling are obligatory according to the Hanbalis, so they make up for it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4870} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4871}
 
-## Ghusl and the washing of the dead
-Order and continuity in ghusl are not obligatory according to the majority; a missed limb or patch is made up alone. The Hanafis and Hanbalis hold rinsing the mouth and nose obligatory in ghusl. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4871} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4872}
-If a dead person was buried without washing, and washing is still possible, the Malikis, Shafi'is and Hanbalis require digging him up to wash him, unless his body would change. The Hanafis do not exhume a body once earth has been put over it, out of the right of God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4872}
+## Washing and washing the deceased
+Regularity and continuity in ghusl are not obligatory according to the majority of jurists; if a limb or a spot is left open, it is only necessary to make up for it. According to the Hanafis and Hanbalis, rinsing and inhaling are obligatory in ghusl, and they are remediated. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4871} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4872}
+If the deceased is buried before washing it and it is possible to wash it, it is necessary to exhum and wash it according to the Malikis, Shafi'is, and Hanbalis unless there is concern about changing it. According to the Hanafis, the deceased is not exhumed after the soil has been washed away, for the sake of Allah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4872}
 
 ## Prayer
-Deliberately omitting a pillar voids the prayer; forgetting it obliges making it up, since a pillar does not fall away through forgetting or ignorance. Obligatory parts, for the Hanafis, do not void the prayer when omitted: sujud al-sahw is due if the omission was forgotten, and repetition if it was deliberate. The Hanbalis require making up an obligatory part while the place of it has not passed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4872} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4873}
-Sunnas do not void prayer when omitted. Once their place has passed, the Shafi'is and Hanbalis do not make them up; the Malikis make up a sunna while its place has not passed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4873} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4874}
-A late joiner makes up what he missed, and the takbirs of the two festivals forgotten until recitation has begun are lost according to the Shafi'is and Hanbalis; the Hanafis and Malikis make them up with detail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4874} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4875}
+Deliberately omitting a pillar invalidates the prayer, and if left unintentionally, it must be corrected. A pillar is not waived due to forgetfulness or ignorance. According to the Hanafis, the obligations of prayer are not invalidated by neglecting it, and the prostration of forgetfulness is obligatory if the omission is unintentional. The Hanbalis consider it necessary to compensate for the obligation unless its place is missed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4872} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4873}
+The Sunnah does not invalidate prayer by neglecting it; if it is missed, it is not corrected according to the Shafi'is and Hanbalis, and according to the Malikis, it is corrected as long as it is not missed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4873} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4874}
+The one who precedes the one who misses after the Imam's greeting is corrected, and the Eid takbirs if forgotten until he begins reciting are missed according to the Shafi'is and Hanbalis, and are made up for in detail according to the Hanafis and Malikis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4874} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4875}
 
-## Pilgrimage
-One who passes the boundary without ihram owes a sacrifice, unless he returns to take ihram from it before ihram. A pilgrim who leaves out part of a circuit does not have it valid until he completes it, according to the Hanbalis and some Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4876} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4877}
-If one omits the running after the arrival circuit, he runs after the circuit of ifadah, which is a pillar for the majority and an obligation for the Hanafis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4877}
-If the pilgrims stood on the tenth day and it was later found to be a mistake, the Hanafis, Malikis and Hanbalis hold that the standing is valid. If they learn of it when the time has passed, the Malikis and the sounder Shafi'i view hold it is not valid. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4878} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4879}
-Missing the standing at Arafat until dawn of the sacrifice voids the pilgrimage, which is then ended by an umra. Missing the stop at Muzdalifa is a sacrifice, according to the Hanafis and some Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4878} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4880}
-One who misses the stoning for a day or two may make it up in the rest of the days of tashriq according to the sounder Shafi'i and Hanbali view, with no sacrifice. One who leaves the circuit of ifadah and goes home must return in ihram to perform it, according to the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4880} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4881}
-The farewell circuit is obligatory for the Hanafis and Hanbalis; leaving it without it can be made up by returning if the traveller is within a shortening distance, and a sacrifice is owed if he has gone beyond it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4880} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4881}
+## Hajj
+Whoever passes the Miqat without entering Ihram must pay a blood (blood money) unless he returns before entering Ihram. Whoever misses part of the Tawaf is not valid until he performs what he left out, according to the Hanbalis and some Shafi'is. In Sa'i, it is sufficient to make up for the missing half, according to the majority of the Hanafis, and there is a view that continuity is conditional. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4876} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4877}
+Whoever abandons Sa'i after Tawaf al-Quddah should perform Sa'i after Tawaf al-Ifadah according to the majority, because Sa'i is considered a pillar according to them and obligatory according to the Hanafis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4877}
+If pilgrims stop on the tenth day and an error is proven, they are considered sufficient according to the Hanafi, Maliki, and Hanbali schools; but if they learn after missing the day, according to the Maliki and Shafi'i schools in the most correct view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4878}
+Whoever abandons standing at Arafat until the dawn of sacrifice breaks, his Hajj is not valid and he will perform Umrah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4878}
+If one omits standing at Muzdalifah, there are opinions that it is obligatory according to the Shafi'is and Hanbalis, followed by the Hanafis, and is excused by weakness and crowding. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4879} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4880}
+Whoever refrains from throwing for a day or two should make up for it during the remaining days of Tashreeq, according to the Shafi'is and Hanbalis, according to the apparent opinion, and he is required to make up for it and there is no blood on the other side of the coincidence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4880}
+Whoever abandons the Tawaf al-Ifadah and returns to his hometown, he must return in ihram to perform it before the majority. The Farewell Tawaf is obligatory according to the Hanbalis and Hanafis; he is forced to leave it with blood, and if he returns before the short distance, the blood is removed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4880} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4881}
 
-## Madness and fainting
-The Malikis and Shafi'is hold that prayers missed during madness are not made up, for lack of capacity at the time of obligation; the Hanafis require making up five prayers missed through madness or fainting, and the Hanbalis separate madness from fainting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4881} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4882}
-For fasting, if madness covers all of Ramadan there is no making up according to the Hanafis, Shafi'is and Hanbalis; a fainted person makes up in all views but one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4882} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4883}
-A pilgrim who takes ihram, then faints or goes mad, and recovers before standing, has a valid pilgrimage by agreement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4884}
+## The madman and the unconscious
+According to the Malikis and Shafi'is, one does not make up prayers during insanity due to lack of capacity, and the person who has fainted is made up. According to the Hanafis, one who is a jinn or faints may make up five prayers. The Hanbalis distinguish between insanity and fainting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4881} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4882}
+In fasting, if madness engulfs Ramadan, there is no making up the fast according to the Hanafi, Shafi'i, or Hanbali schools. Everyone except Al-Hasan al-Basri makes up the missed person's fast. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4882} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4883}
+Whoever enters Ihram for Hajj, then goes mad or faints, and then regains consciousness before standing and stands up, Hajj is sufficient for him by consensus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4884}
 
-## The sick person who cannot move
-A sick person prays standing, then sitting, then on his side facing the qibla, then lying on his back with his feet toward the qibla, signalling with his eyes. He prays as far as he can, and the duty is not dropped while he has some mind. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4884}
+## The one who is unable to bow and prostrate
+The sick person should pray standing; if he cannot, then sitting; if he cannot, then on his side; if he cannot, then lying down with gestures. He should pray according to his capacity, and the prayer should not be missed as long as he has a sane mind. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4884}
 
-## Forgetting, invalid voluntary acts and apostasy
-Forgetting does not drop a required act: one who forgets a prayer or a fast makes it up, and prays it when he remembers it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4884} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4885}
-If one invalidates a required worship, he performs it if its time allows, or makes it up if not. A voluntary worship is binding on entry for the Hanafis and Malikis, so one who voids it makes it up; the Shafi'is and Hanbalis require making up only for the pilgrimage and umra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4885}
-A returning apostate does not make up worship missed during his apostasy, according to the Hanafis, Malikis and Hanbalis, but the Shafi'is require making it up. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4886}
+## Forgetfulness, corruption, and apostasy
+Forgetfulness does not waive the obligation. Whoever forgets a prayer or fast must perform or make it up, and pray if he remembers it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4884} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4885}
+Whoever invalidates an obligatory act of worship must perform it if its time is ample or if it is missed. As for voluntary prayer, it is obligatory to begin according to the Hanafis and Malikis, and it must be made up if it is invalidated, and according to the Shafi'is and Hanbalis, there is no making up for it except during Hajj and Umrah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4885}
+A apostate is not required to make up what he missed during the days of his apostasy according to the Hanafis, Malikis, and Hanbalis, but according to the Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4886}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Corrective," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Worship, then Prayer, then Obligations of Prayer." Its title is translated into English as "Amending," into Urdu as "to make up, to make up for what is lost," to French as "Rectifier," to Spanish as "Apresurarse, llegar a tiempo," and to Indonesian as "Menyusul." {cite:terminologyenc 238}

@@ -2,20 +2,27 @@
 id: person/uqba-ibn-amir-al-juhani
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/uqba-ibn-amir-al-juhani.md}
 ---
 
 ## Summary
-[[person/uqba-ibn-amir-al-juhani|Uqba ibn Amir]] ibn Abs al-Juhani, "the famous Companion"; he related much from the Prophet, and a group of Companions and Tabi'in related from him — Ibn Abbas, Abu Umama, Jubayr ibn Nufayr, Abu Idris al-Khawlani and a host of Egypt's people {cite:ibn-hajar-isaba p. 1041}.
+[[person/uqba-ibn-amir-al-juhani|Uqba bin Amer]] Ibn Abs al-Juhani, 'the famous companion,' narrated extensively from the Prophet, and a group of companions and followers narrated from him, including Ibn Abbas, Abu Umamah, Jubayr ibn Nufayr, Abu Idris al-Khawlani, and many people from Egypt. {cite:ibn-hajar-isaba p.1041}.
 
-## His knowledge
-Abu Sa'id ibn Yunus said: he was a reciter, learned in inheritance-shares and fiqh, eloquent of tongue, a poet and scribe — one of those who collected the Qur'an. His mushaf was seen in Egypt in an order other than Uthman's mushaf, at its end: "Uqba ibn Amir wrote it with his own hand" {cite:ibn-hajar-isaba p. 1041}.
+## Teach him
+Abu Sa'id ibn Yunus said: He was a reciter, knowledgeable in inheritance and jurisprudence, eloquent, poetic, and writer. He was one of the compilers of the Qur'an; he saw his Mushaf in Egypt unlike Uthman's Mushaf, and at its end: "Uqbah ibn Amir wrote it with his own hand." {cite:ibn-hajar-isaba p.1041}.
 
-## His pledge on the hijra
-In Sahih Muslim, by way of Qays ibn Abi Hazim, Uqba said: the Messenger of God arrived at Medina while I was shepherding sheep of mine; I left them and went to him and said: take my pledge — and he pledged me upon emigration {cite:ibn-hajar-isaba p. 1041}.
+## His Sale to Immigration
+In Sahih Muslim, through the chain of Qays ibn Abi Hazim, Uqbah said: The Messenger of Allah came to Medina while I was herding sheep, so I left them, then went to him and said: He has pledged allegiance to me, so he pledged allegiance to me on migration. {cite:ibn-hajar-isaba p.1041}.
 
-## The conquests and the governorship
-He witnessed the conquests and was the courier to Umar of [[place/damascus|Damascus]]'s conquest; he witnessed Siffin with Mu'awiya, who afterwards appointed him over Egypt {cite:ibn-hajar-isaba p. 1041}. Abu Umar al-Kindi said: Mu'awiya combined for him Egypt's governorship of tax and prayer; when he wished to dismiss him he wrote ordering him to raid Rhodes, and once he was under way Muslama seized the governorship — it reached Uqba and he said: "expedition and dismissal both?" — that was in year 47 AH {cite:ibn-hajar-isaba p. 1041}.
+## Conquests and Emirate
+He witnessed the conquests, and he was the messenger to Umar with a conquest [[place/damascus|Damascus]], and he witnessed Siffin with Muawiyah, and after that, he was appointed to command Egypt {cite:ibn-hajar-isaba p.1041}. Abu Umar al-Kindi said: Muawiya combined taxation and prayer in his leadership of Egypt. When he wanted to depose him, he wrote to him to invade Rhodes. When he set out, Muslimah seized the emirate. When he reached Uqba, he said: "Shall I be deposed and deposed?" This was in the year 47 AH. {cite:ibn-hajar-isaba p.1041}.
 
-## His death
-He died in Mu'awiya's caliphate — so the sound report {cite:ibn-hajar-isaba p. 1042}. Abu Zur'a relates from Ubada ibn Nusi that he saw a man relating hadith in Abd al-Malik's caliphate said to be Uqba; Ahmad ibn Salih denied it, saying Uqba died in Mu'awiya's caliphate — so al-Waqidi and others dated it too. As for Khalifa ibn Khayyat's saying that Amir ibn Uqba ibn Amir was killed at Nahrawan with Ali — that is another man; Khalifa also said Uqba ibn Amir died in 58 AH {cite:ibn-hajar-isaba p. 1042}.
+## His Death
+He died during Muawiya's caliphate in Sahih {cite:ibn-hajar-isaba p.1042}. Abu Zur'ah narrates from Ubadah ibn Nasi that he saw a man during the caliphate of Abd al-Malik speaking and it was said to be Uqbah, but Ahmad ibn Salih denied this and said: Uqbah died during the caliphate of Muawiya, and al-Waqidi and others also reported it. As for the statement of Khalifa ibn Khayyat that Amir ibn Uqbah ibn Amir was killed in Nahrawan along with Ali, he is another man. Khalifa said that Uqbah ibn Amir died in the year 58 AH {cite:ibn-hajar-isaba p.1042}.
+
+## In the Encyclopedia of Islamic Content
+The card describes him as from Juhayna and that he was a scholar, eloquent reciter, jurist, and a prominent poet. He witnessed the conquest of Egypt, died there at the end of Muawiya's caliphate, and was buried in Mokattam. {cite:islamenc 108/10258}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Uqbah ibn Amir al-Juhani,' classifying it under 'Notables.' Its title is translated into English as 'Uqbah ibn 'Āmir al-Juhani,' and into Urdu as 'Uqbah ibn Amir al-Juhani.' {cite:terminologyenc 41139}

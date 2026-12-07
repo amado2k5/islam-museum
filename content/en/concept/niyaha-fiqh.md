@@ -2,30 +2,37 @@
 id: concept/niyaha-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/niyaha-fiqh.md}
 ---
 ## Summary
-Niyaha in the lexical sense is wailing aloud, as in keening; the jurists' definitions differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
+In the language, wailing means crying loudly like wailing, and jurists differ in their definitions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
 
-## Definitions by school
-For the Hanafis it is weeping with praise of the dead; for the Shafi'is and most Malikis it is raising the voice in lament, even without weeping; for the Hanbalis it is raising the voice in lament with a chanted or rhymed cry. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
+## Its definitions according to schools of thought
+According to the Hanafis, crying with lamentation for the deceased means enumerating its good deeds; according to the Shafi'is and most Malikis, raising the voice with lamentation is done without crying; and among the Hanbalis, raising the voice with lamentation is done with a resonant voice or rhymed speech. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
 
-## Related terms
-Niyaha differs from weeping, elegy, condolence and the announcement of death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16702} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
+## Related words
+Wailing is distinct from crying, lamentation, consolation, and mourning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16702} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
 
-## Ruling
-The Malikis, Shafi'is and Hanbalis hold wailing forbidden; the Hanafis hold it disliked in the sense of forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
-The prophetic prohibitions are many, among them the report of Umm Atiyya at the pledge and the report of Aisha on throwing dust into the mouths of the mourners. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16704} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16705}
+## Her Rule
+The Malikis, Shafi'is, and Hanbalis held the prohibition of wailing, while the Hanafis said that its dislike is a dislike of prohibition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
+Among the hadiths are prohibitions, including the hadith of Umm Atiyyah about the pledge of allegiance, and the hadith of Aisha in the dust in the mouths of mourning women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16704} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16705}
 
-## Weeping over one who is dying
-Some Malikis distinguish mere weeping from weeping with raised voice or ugly words, and allow loud crying before death when no ugly words are added. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16706}
+## Crying for the sick before they die
+Some Malikis distinguished between pure crying and crying accompanied by raising the voice or saying something ugly, and they permitted crying before death if it is not accompanied by a bad speech. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16706}
 
-## The punishment of the dead for wailing
-Most jurists hold that the dead is punished for wailing over him only if he bequeathed it; they interpret the reports to the contrary. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16708} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
-A bequest to wail is void and forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
+## Torture the dead by wailing over him
+The majority of jurists hold that a deceased person is not punished by wailing for them unless he has bequeathed it, and they interpreted what has been narrated otherwise. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16708} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
+The will to mourn is invalid and forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
 
-## Punishment of the wailing woman
-Most jurists hold that the imam must discipline a wailing woman; others counsel her and give respite without beating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710}
+## The punishment of the mourner
+According to the majority, the imam must reprimand and ta'zir the mourner, while others advised and gave him respite without beating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710}
 
-## Hire and earnings
-Hire for wailing is void, and its earnings are unlawful according to the majority; the Hanafis allow a fee where custom makes it expected. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16711}
+## Ijarah and Earning
+Hiring for wailing is invalid, and earning from it is forbidden according to the majority. The Hanafis permitted rent if it is customary. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16711}
+
+## In the Encyclopedia of Islamic Content
+The lamentation card is defined as crying and wailing at the time of calamity, along with lamentation, that is, listing the virtues of the deceased, and it counts it among the major sins and a sign of distress and displeasure at God's decree. {cite:islamenc 114/22543}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Wailing" and classifies it under "Other." Its title is translated into English as "Wailing," into Urdu as "Noha Karna," and into Indonesian as "Ratapan." {cite:terminologyenc 7114}

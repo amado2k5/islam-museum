@@ -2,23 +2,26 @@
 id: place/al-madain
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "devin packet devin-place-1", model: "Devin", run: devin-place-1, source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ pp. 366–370; al-Idrisi, Nuzhat al-Mushtaq ⁦(Cairo 2002 ed.)⁩ p. 670" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/al-madain.md}
 ---
 
-## Summary
-Al-Mada'in is the city of Kisra on the Tigris; in al-Baladhuri's account the Muslims besieged it at Bahurasir after the battle of al-Qadisiyya for nine months, or eighteen, then crossed the Tigris on foot and opened the eastern city in the year 16.
+## Conclusion
+Al-Mada'in was the city of Khosrow on the Tigris; according to al-Baladhuri, the Muslims besieged it after the Battle of Qadisiyyah in the city of Bahursir for nine or eighteen months, then they crossed the Tigris and conquered the eastern city in the year sixteen.
 
 ## The siege and the conquest
-When the Muslims took the city, Yazdgard ibn Shahriyar, king of the Persians, resolved on flight, was let down by rope from the eastern side of al-Mada'in, called the White Palace — which the Nabateans named Barzaba — and went on to [[place/hulwan|Hulwan]] with his nobles, his household, his goods, his treasury, his women and children {cite:futuh-buldan-maarif-1407 pp. 366–368}. The Muslims then crossed on foot and opened the eastern city {cite:futuh-buldan-maarif-1407 pp. 366–368}.
+When the Muslims conquered it, Yazdegerd ibn Shahryar, the Persian king, fled. He set out from the white cities of Zubail, which the Nabati named Barzaz, and proceeded to [[place/hulwan|Helwan]] And with him the faces of his bracelet, his house, his money, his treasury, the women and the children {cite:futuh-buldan-maarif-1407 pp. 366–368}. Then the Muslims crossed through Khwad and conquered the eastern city {cite:futuh-buldan-maarif-1407 pp. 366–368}.
 
-At the Tigris the Persians had raised boats and gangways to the eastern bank and burned the bridge, so Sa'd and the Muslims were at a loss for a way across until one man volunteered, swam his horse across, and the Muslims followed {cite:futuh-buldan-maarif-1407 pp. 366–368}. Sa'd sent Khalid ibn Urfuta at the van; he took Sabat by storm, then made peace with the people of al-Rumiyya on terms that those who wished could leave while those who stayed paid kharaj and guided the Muslims {cite:futuh-buldan-maarif-1407 pp. 366–368}. When word came that Yazdgard had gathered a great army and was sending it against them at Jalula, Sa'd dispatched Hashim ibn Utba ibn Abi Waqqas to meet it with twelve thousand men {cite:futuh-buldan-maarif-1407 pp. 368–370}. They fought a fierce fight until spears snapped and swords bent; then the Muslims made a single charge that drove the Persians from their position, and they fled, the Muslims riding their heels killing them sorely until darkness parted them {cite:futuh-buldan-maarif-1407 pp. 368–370}. Al-Waqidi says Sa'd's work at al-Mada'in and the taking of Jalula ended in the year 16 {cite:futuh-buldan-maarif-1407 pp. 368–370}.
+At the Tigris, the Persians raised ships and crossings to the eastern side and burned the bridge. Saad and the Muslims were angry when they found no way to cross. A Muslim man was assigned to praise his horse, and the Muslims praised {cite:futuh-buldan-maarif-1407 pp. 366–368}. Sa'd directed Khalid ibn Arfatah to his presence, but Saad did not refuse until Khalid captured Sabat, then he came and stayed in Al-Rumiyyah until he reconciled its people, on the condition that those he loved would be expelled and those who stayed steadfast in obedience, advice, paying taxes, and supporting the Muslims {cite:futuh-buldan-maarif-1407 pp. 366–368}. He heard that Yazdegerd had gathered a great group and directed it to them, and that the gathering was bound for incursions. So Sa'd ibn Abi Waqqas Hashim ibn Utbah ibn Abi Waqqas set out to them in twelve thousand {cite:futuh-buldan-maarif-1407 pp. 368–370}. They fought fiercely until the spears were struck and they were flogged with swords until they bowed. Then the Muslims launched a single campaign and defeated the non-Arabs, who fled, and the Muslims mounted their shoulders and killed them brutally until darkness fell among them {cite:futuh-buldan-maarif-1407 pp. 368–370}. Al-Waqidi said: Sa'd left Al-Mada'in and Jalula in the year sixteen {cite:futuh-buldan-maarif-1407 pp. 368–370}.
 
-## The dehqans after the conquest
-Among the dehqans of the Sawad who accepted Islam were Jamil ibn Busbuhari, dehqan of Falaij and the two rivers; Bistam ibn Tarsi, dehqan of [[place/babil|Babylon]] and Qutraniyya; Fayruz, dehqan of Nahr al-Malik; and Kutha and others; Umar did not dispossess them of their lands, and he lifted the jizya from their necks {cite:futuh-buldan-maarif-1407 p. 370}.
+## The farmers after the conquest
+Jamil bin Basbahri, the farmer of the Falaj and the two rivers, and Bastam bin Tarsi Dehqan, Islam [[place/babil|Babylon]] and Khatniyya, and Fairuz Dehqan of Nahr al-Malik, Kutha, and others. Umar ibn al-Khattab did not surrender to them, nor did he remove the land from their hands and remove the tribute from their necks {cite:futuh-buldan-maarif-1407 p. 370}.
 
-## In al-Idrisi
-Al-Idrisi locates al-Mada'in on the west bank of the Tigris: a small pre-Islamic Sasanian city with enormous ruins and survivals of lofty buildings, though most of its stone fabric had been carried off to Baghdad, leaving it one stage from that city; in ancient times it was the seat of the Sasanians, and there stood the great iwan of Kisra, 'struck with an example' for its height and solidity, built of baked brick and gypsum — no Sasanian building had its like {cite:nuzhat-al-mushtaq-2002 p.670}.
+## At Al-Idrisi
+Al-Idrisi says that Al-Mada'in is west of the Tigris and is a small, pre-Islamic city with vast ruins and remains of magnificent buildings, although most of its stone buildings moved and depended on Baghdad, which is still in its phase. In ancient times, it was the residence of the Aksara and contains the large Iwan of Khosrow, exemplary in its majesty and solidity. It is built of brick and plaster, and the Aksara has never had a building like it before. {cite:nuzhat-al-mushtaq-2002 p.670}.
 
-## Curatorial notes
-- Sources read: Futuh al-Buldan ⁦(Mu'assasat al-Ma'arif ed., 1407/1987)⁩ and Nuzhat al-Mushtaq ⁦(Cairo 2002 ed.)⁩.
+## Notes for Investigators
+- Literate sources: Futuh al-Buldan (Al-Ma'arif Foundation 1407 AH / 1987 AD), and Nuzhat al-Mushtaq (Cairo edition, 2002).
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Al-Mada'in" and classifies it under "places." Its title is translated into English as "Al-Madaa'in." {cite:terminologyenc 75936}

@@ -2,16 +2,20 @@
 id: concept/intisab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/intisab.md}
 ---
 ## Definition
-Intisab in the lexical sense is ascribing oneself to someone, to a father, a tribe, a town or a craft. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3434}
+Affiliation linguistically means 'to attribute oneself to so-and-so' if he attributes himself to him. Lineage is kinship, and it can be related to ancestors, tribes, countries, and professions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3434}
 
-## Kinds and rulings
-- Ascription to one's parents by birth is obligatory when true and forbidden when false, following the hadith that a woman who brings into a people a child not theirs is not in God's keeping. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3434}
-- Adoption is forbidden, citing the Qur'anic command to call adopted children after their fathers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3434}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
-- Ascription by freed-slave patronage gives inheritance and the share in a blood payment when there are no blood relatives. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
-- The Hanafis recognise allegiance by agreement: a convert who is linked to a patron by agreement is inherited from and pays for his crimes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
-- Ascription to a craft, a tribe or a town is allowed, as with al-Qurashi, al-Tamimi, al-Bukhari and al-Qurtubi, and the community agrees. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
-- The child of a mutual curse is attached to his mother after the ruler has denied the father's paternity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
-- Ascription through the mother has rulings on inheritance, guardianship, marriage, looking and travel. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+## Its Types and Rulings
+- Parenthood is obligatory when truthful and forbidden when lying, according to the hadith: "Any woman who is brought into contact with a people who is not from them is not from Allah in any way." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3434}
+- Affiliation through adoption is forbidden, as Allah says in Surah Al-Ahzab (5:33), and calling others other than their fathers is forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3434}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+- Affiliation to the loyalty of the freed man entails inheritance and sanity in case of loss of lineage and kinship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+- Affiliation to loyalty of loyalty: This was stated by the Hanafis. If a responsible person embraces Islam by another and is loyal to him, the contract is valid, and he becomes intelligible and inherits from him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+- Affiliation with a craft, tribe, or village is permissible, such as Al-Qurashi, Al-Bukhari, and Al-Qurtubi, and this is the consensus of the Ummah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+- Lineage of the son of the cursed: The ruler denies his lineage from his father and traces him back to his mother after the cursed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+- Kinship on the mother's side has rulings regarding inheritance, guardianship, marriage, marriage, marriage, and travel. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3435}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Affiliation' and classifies it under 'Other.' Its title is translated into English as 'Affiliation,' into Urdu as 'Nasab Karna,' and into Indonesian as 'Bernasab.' {cite:terminologyenc 3549}

@@ -2,7 +2,11 @@
 id: concept/ihtishash
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ihtishash.md}
 ---
 ## Summary
-Ihtishash is cutting grass. Outside the sanctuary it is lawful unless the grass is owned, in which case the owner's permission is needed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1725} Inside the sanctuary the grass that no one owns may not be cut, except idhkhir and its kind; al-Shafi'i, the Hanbalis and one view of Abu Yusuf allow cutting it to feed animals. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1725} On theft of cut grass, the Malikis and Shafi'is cut the hand if it is taken from a store and reaches the threshold, and the Hanafis do not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1725} A ruler may forbid cutting grass in a place he reserves as a protected pasture. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1726}
+Hashish is cutting hashish, and it is permissible outside the sacred area unless it is owned without the owner's permission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1725} In the Haram, it is only permissible to cut its unowned grass except for the Idhakhar and its accessories. The Shafi'is, Hanbalis, and Abu Yusuf have permitted the hashish in the Haram for animal feed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1725} In theft from hashish, the Malikis and Shafi'is cut off the hand if it is taken from a harem and reaches the nisab, but the Hanafis do not cut it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1725} The imam may prevent a rash in a place that causes fever. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1726}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Ihtahash' and classifies it under 'Other.' Its title is translated into English as 'Grass cutting,' into Urdu as 'Ihtasha, to cut and gather grass.' and into Indonesian as 'Memotong rumput.' {cite:terminologyenc 4084}

@@ -2,24 +2,27 @@
 id: building/jame-masjid-isfahan
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-10), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-10)", model: "Devin", run: devin-building-10, source: "Archnet site 1621; TEI-Épigraphie Islamicum fiches 905, 906, 1075, 1099; Wikidata Q1256501" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/building/jame-masjid-isfahan.md}
 ---
 
-## Summary
-The Friday Mosque (Masjid-i Jāmiʿ) of [[place/isfahan|Isfahan]] is a prominent architectural expression of Seljuk rule in Persia (1038-1118); in 1051 Isfahan became the Seljuk capital under Tughril Beg, and the Friday mosque was among the first rich architectural projects of their empire {cite:archnet site 1621}. Wikidata records it as the Jāmiʿ Mosque of Isfahan, a UNESCO World Heritage site with architectural-style claims spanning Abbasid, Seljuk, Ilkhanid, Timurid and Safavid periods, and patrons Nizam al-Mulk and Taj al-Mulk {cite:wikidata Q1256501}.
+## Conclusion
+The Isfahan Mosque is one of the most prominent architectural landmarks of Seljuk rule in Persia between 1038 and 1118 AD. It grew atop an old mosque with many columns until its plan settled on the four iwans in the 12th century AD {cite:archnet site/1621}. It is located in Isfahan, about 340 kilometers south of Tehran, and its architecture combines works from successive phases of Islamic architecture in Iran {cite:archnet site/1621}.
 
-## From hypostyle to four-iwān plan
-Archnet records that prior to the Seljuk conquest a Friday mosque of hypostyle plan dating to the tenth century already existed on the site; the plan evolved from a hypostyle court (65 × 55 m) to a four-iwān plan established in the twelfth century with the addition of the four iwans, the southern and northern domed chambers and two minarets {cite:archnet site 1621}.
+## Isfahan Seljuk
+Arshant records that Isfahan became the capital of the Seljuks in 1051 AD during the reign of Tughril Beg, and the Friday Mosque was one of the earliest major architectural projects in the Seljuk state {cite:archnet site/1621}. Before the Seljuk conquest, there was a grand mosque with many columns dating back to the 10th century AD {cite:archnet site/1621}. The plan then evolved from a rectangular courtyard with columns, measuring 65 by 55 meters, to a plan with four iwans in the 12th century AD, with the addition of iwans, the northern and southern domes, and two minarets {cite:archnet site/1621}.
 
-## The Seljuk domes
-In 1086-1087 Nizam al-Mulk, vizier of Sultan Malikshāh Abū al-Fatḥ, ordered a domed chamber (15 m per side, ~30 m high) built on the southwest as part of the reconstruction; its ribbed dome rests on a muqarnas transitional zone carried by eight massive piers belonging to the old mosque, and it became a prototype for later mosques at Ardestān, Qazvīn and Zavāra {cite:archnet site 1621}. Commissioned by Taj al-Mulk, the northeast dome was built in 1088-1089 for Terkan Khātūn, Malikshāh's wife; it is smaller than the southwestern dome and rests on a square base of massive piers with an octagonal transitional zone {cite:archnet site 1621}.
+## Nizam King's Dome
+In 1086–1087 AD, Nizam al-Mulk, vizier of Abu al-Fath Malik Shah, ordered the construction of a dome on the southwest side as part of the reconstruction works {cite:archnet site/1621}. The side of its chamber is 15 meters long and about 30 meters high, and its ribbed dome rests on a muqarnas transition area supported by eight massive supports from the old mosque. {cite:archnet site/1621}. This dome became the first model followed by later mosques in Ardastan, the Caspian Mountains, and Zuwara. {cite:archnet site/1621}.
 
-## Later additions
-The Muẓaffarid madrasa added on the southeast side in the fourteenth century is locally known as the iwan of ʿUmar (Ṣuffa-yi ʿUmar), remarkable for its mosaic faience decoration; a ceramic inscription inside the iwan records works dated 768 AH / 1366-1367 CE by Murtadā b. al-Ḥasan al-ʿAbbāsī al-Zaynabī "in the days of the sultanate of Sultan Maḥmūd" {cite:archnet site 1621} {cite:tei-epigraphie 905} {cite:tei-epigraphie 906}. Wikidata names the Muẓaffarid Sultan Maḥmūd (ruled 1358-1374) as the madrasa's patron, and a ceramic inscription on the madrasa's south door, dated 776 AH / 1374-1375 CE, is attributed to Quṭb al-Dīn Shāh Maḥmūd {cite:tei-epigraphie 1075}. A miḥrāb inscription in the same iwan, dated 778 AH / 1376-1377 CE, is "sealed" by Kūhyār al-Abrquhī {cite:tei-epigraphie 1099}. The double-story arcade surrounding the court, added around 1447, supplanted the original one-story arcade {cite:archnet site 1621}.
+## Crown Dome
+Taj al-Mulk, succeeding Nizam al-Mulk and advisor to Malik Shah's mother, ordered the construction of the northeastern dome in 1088–1089 AD for Turkan Khatun, wife of Malik Shah {cite:archnet site/1621}. It is smaller than the southwest dome and rests on a square base of massive supports with an octagonal transition zone {cite:archnet site/1621}.
 
-## Curatorial notes
-- Sources read: Archnet record 1621; TEI fiches 905, 906, 1075, 1099 (iwan of ʿUmar and Muẓaffarid madrasa inscriptions); Wikidata item Q1256501.
-- The record also cites Yāqūt's Muʿjam al-Buldān; neither the 1907 scan OCR nor the OpenITI extraction yields a readable Isfahan entry, so the Muʿjam is not directly cited in the prose — Archnet quotes Yāqūt second-hand on the 1051 rebuilding.
-- Inscription texts are copied from the TEI fiches as printed.
+## Al-Muzaffariyya School and the Courtyard
+The Muzaffariyya School, locally known as Iwan Omar, was established on the southeastern side of the mosque in the 14th century AD, and is known for its ceramic mosaic decoration {cite:archnet site/1621}. The two-story portico around the courtyard was added around the year 1447 AD, replacing the old single-story portico {cite:archnet site/1621}.
+
+## Inscriptions
+A ceramic inscription inside Umar's iwan bears the news of works dated 768 AH, i.e., 1366–1367 AD, in the name of Murtada ibn al-Hasan al-Abbasi al-Zainabi during the reign of Sultan Mahmud. {cite:tei-epigraphie 905}. The accompanying writing of the building of 'This Blessed Building' is recorded in the months of the year 768 AH under the same name {cite:tei-epigraphie 906}. As for the mihrab inscription in the iwan itself, it is dated 778 AH, i.e., 1376–1377 AD, and is signed under the name Kohiyar Al-Abarquhi {cite:tei-epigraphie 1099}.
+
+A ceramic inscription on the southern door of the neighboring school, dated 776 AH, i.e., 1374–1375 AD, is attributed to the Muzaffari ruler Qutb al-Din Shah Mahmud, who ruled Isfahan between 1358 and 1374 AD {cite:tei-epigraphie 1075}.

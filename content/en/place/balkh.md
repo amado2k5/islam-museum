@@ -2,17 +2,29 @@
 id: place/balkh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/balkh.md}
 ---
-## Overview
-Balkh: the city of Tukharistan in Khurasan. al-Ahnaf ibn Qays marched to it, and its people made peace with him for four hundred thousand, or it is said seven hundred thousand; the latter is more firmly established in al-Baladhuri. He appointed over it Usayd ibn al-Mutashammis, or it is said his nephew. {cite:futuh-buldan-maarif-1407}
+## Summary
+Balkh, the city of Takhara in Khorasan. Al-Ahnaf ibn Qays marched there, and its people reconciled him with four hundred thousand, and it is said seven hundred thousand, which is more established by Al-Baladhuri. And Usayd ibn al-Muttashmus was appointed over it, and it is said that his nephew is also called his nephew. {cite:futuh-buldan-maarif-1407}
 
-## In Yaqut's Mu'jam al-Buldan
-[[person/yaqut-al-hamawi|Yaqut]] calls Balkh a famous city of Khurasan, among the most splendid, renowned, prosperous and productive of its cities, whose harvest was carried to all Khurasan and to Khwarazm. {cite:mujam-al-buldan-yaqut p.667} He gives differing coordinates: the "Malhama" attributed to Ptolemy puts it in the fifth clime, and Abu Awn's tables also in the fifth with a latitude of 38°40', although in his own chapter on the climes he had placed it in the fourth. {cite:mujam-al-buldan-yaqut p.667}
+Julius mentions that Yakut transmitted that Balkh was built by Harasep, the father of Histasp, after Nebuchadnezzar destroyed Jerusalem. Julius believes that the narrative can be understood as Lehrasp renewing the city after its destruction and not dismissing it. {cite:farghani-elements-astronomy p. 418} {cite:farghani-elements-astronomy p. 420}
 
-He reports two accounts of its founding: that it was first built by King "Uhrasf" (so in the copy read; Luhrasp is meant) when his commander Nebuchadnezzar destroyed Jerusalem, or that Alexander built it and it was anciently called Alexandria. {cite:mujam-al-buldan-yaqut p.667} It lay twelve parasangs from Tirmidh; the Oxus was called "the river of Balkh", about ten parasangs away. {cite:mujam-al-buldan-yaqut p.667} It was taken by al-Ahnaf ibn Qays for Abd Allah ibn Amir ibn Kurayz in the days of Uthman ibn Affan. {cite:mujam-al-buldan-yaqut p.667}
+It is noted that the Dahash River flows into Geyhun, twelve farsakhs from the city. {cite:farghani-elements-astronomy p. 419}
 
-Among its people he names the hadith master al-Hasan ibn Shuja' al-Balkhi, whom, Yaqut reports, [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] counted with al-Bukhari, Abu Zur'a al-Razi and Abd Allah ibn Abd al-Rahman al-Samarqandi among the hadith masters of Khurasan, calling him "the one who gathers the most chapters"; he died in mid-Shawwal 244 AH aged forty-nine. {cite:mujam-al-buldan-yaqut p.668}
+## In Yaqut's dictionary of countries
+Mention [[person/yaqut-al-hamawi|Ruby]] Balkh is a famous city in Khorasan, known for its cities, the most remembrable, the most good, and the most abundant in yield, carrying its yield to all of Khorasan and to Khwarezm. {cite:mujam-al-buldan-yaqut p.667} He attributes various lengths and presentations to it: in the book "The Epic" attributed to Ptolemy, it is mentioned that it is in the fifth region, and according to Abu Awn in his Zijah, it is in the fifth region with a latitude of thirty-eight degrees and forty minutes, although he mentioned in his discussion of the regions that it is in the fourth. {cite:mujam-al-buldan-yaqut p.667}
 
-## In the iDAI.gazetteer
-The iDAI.gazetteer lists this place under no. 2410924 with the preferred name «Balkh», classed as archaeological site and populated place; its parent in the hierarchy is «Balkh Province», classed as administrative unit and populated place. Recorded names include «Balch», «Balkh» and «بلخ». {cite:idai-gazetteer 2410924}
+There are two opinions about its construction: that the first to build it was King 'Ahrasaf' (as in the readable version) when its owner Bakhtaneser destroyed Jerusalem, or that Alexander built it, and it was formerly called Alexandria. {cite:mujam-al-buldan-yaqut p.667} Between it and Termez is twelve farsakhs, and Jihun is called the 'Balkh River,' with about ten farsakhs between them. {cite:mujam-al-buldan-yaqut p.667} It was conquered by Al-Ahnaf ibn Qays by Abdullah ibn Amir ibn Kuriz during the days of Uthman ibn Affan. {cite:mujam-al-buldan-yaqut p.667}
+
+Among its people is the memorizer Al-Hasan ibn Shuja' Al-Balkhi, who narrates that Yaqut [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] He counted him along with Al-Bukhari, Abu Zur'ah Al-Razi, and Abdullah ibn Abd al-Rahman Al-Samarqandi among the memorizers of Khorasan, and said he "gathered them to the gates," and he died in the middle of Shawwal in the year 244 AH at the age of forty-nine. {cite:mujam-al-buldan-yaqut p.668}
+
+## In the catalog of the German Institute of Archaeology
+The German Archaeological Institute catalogue records this site under the number 2410924 and its preferred name is 'Balkh,' classifying it as an archaeological site and a populated place. Its parent in the sequence is 'Balkh Province,' which is an administrative unit and a populated place. Among its registered names are 'Balch,' 'Balkh,' and 'Balkh.' {cite:idai-gazetteer 2410924}
+
+## From the 'Deaths of Notables'
+## Definition
+Balkh is a great city in the land of Khorasan. {cite:wafayat-ihsan-abbas vol. 1 p. 359}
+
+## His News
+It was conquered by Al-Ahnaf ibn Qays Al-Tamimi during the caliphate of Uthman. {cite:wafayat-ihsan-abbas vol. 1 p. 359}

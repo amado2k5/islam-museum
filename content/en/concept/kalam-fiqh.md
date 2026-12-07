@@ -2,47 +2,50 @@
 id: concept/kalam-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/kalam-fiqh.md}
 ---
 ## Summary
-Kalam is, in its lexical sense, a series of sounds that carry a meaning; for grammarians it is what is built of a predicate and its subject, and the legal sense does not depart from the lexical one {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13481}.
+In language, speech consists of consecutive sounds for a conceptual meaning, and in grammarian terminology, it is a noun for what is composed of a predicate and a predicate attached to it, and the technical meaning does not go beyond the linguistic {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13481}.
 
-## Related terms
-Lafz (utterance) is wider than kalam; a meaningful sign conveys meaning like speech; silence is its opposite; khitab is speech addressed to one able to understand it, and so narrower than kalam {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13482} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13483}.
+## Related words
+Speech is broader than speech, and the intelligible gesture is a means to convey meaning, while silence opposes speech. Speech is intended to convey to those who are ready to understand, as it is more specific than speech {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13482} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13483}.
 
-## Ruling on speech
-Speech by a sane adult is permitted in principle. It may become obligatory, as the two testimonies for one entering Islam and the opening takbir of prayer; recommended, as glorification and remembrance within prayer and the talbiya; disliked, as talk during the Friday sermon according to some jurists; or forbidden, as slander, unbelief and insult. The speech of a child who cannot discern or of a madman is void {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13483}.
+## Assignatory Ruling on Speech
+The speech of a sane adult is originally permissible, then it is presented to him as obligatory acts such as pronouncing the two testimonies of faith for a non-Muslim and saying the opening takbir; recommending prayers like glorifying and remembering Allah in prayer and talbiyah; dislike like speaking during the Friday sermon according to some jurists; prohibitions such as slander, disbelief, and cursing; and the words of the insane and the minor are nonsense. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13483}.
 
-## Speech as a condition of worship and contracts
-Speech may be a pillar of an act: recitation in prayer, the opening takbir, and offer and acceptance in marriage and other contracts. When speech is impossible, as for the mute, writing or a sign stands in its place under stated conditions {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13483}.
+## Speech is a condition in some acts of worship and contracts
+Speech may be a pillar, such as reciting the Quran in prayer, obligation, acceptance in marriage, and other contracts. If speech is impossible, like a mute person, writing and gesturing are replaced by conditions {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13483}.
 
-## Kinds of speech by meaning
-Grammarians divide speech into noun, verb and particle; jurists into report and command, and by their indication into literal, figurative, allusive, explicit, implied, general and specific, and stated and implied; these are treated in the appendix on principles {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13484}.
+## Types of speech and their implications
+Grammarians divide speech into noun, verb, and particle, while the usul scholars divide it into predicate and composition, and their indications into reality, metaphor, metaphor, phrase, indication, implied, general, detailed, expressive, and understood, and their details are detailed in the Usuli appendix {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13484}.
 
-## Is silence speech?
-Silence is not speech in principle, since no word is attributed to the silent; but in cases of need silence stands for speech. Thus a sane adult virgin's silence when her father asks her consent to a named husband counts as consent, unless signs of refusal such as weeping or turning away accompany it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13484} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13485}.
+## Is silence considered just talk?
+The basic principle is that silence is not considered speech, based on the principle that a silent person is not attributed with a word except when he applies the status of the speaker to the rule: silence in the context of need is clarified; so if the mature and sane virgin remains silent when her father asks for permission to marry her, this is considered consent, unless there are signs of rejection such as crying and turning away {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13484} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13485}.
 
-## What stands in for speech
-Clear signs and writing stand in for speech according to most jurists: the Hanafis treat signs as valid in everything, the Malikis hold a sale is concluded by any sign of consent, and the Hanbalis hold a sign equal to speech {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13485}.
+## What takes the place of speech
+The clear sign and writing hold the position of expression according to the majority of jurists; the Hanafis consider the sign in everything, the Malikis consider the sale to be concluded with anything that indicates consent, the Hanbalis view the sign as wording, and the mute sign and writing in the contract as pronounced out of necessity {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13485}.
 
-## Speech during the call of nature, ablution, the call to prayer and the iqama
-Speech during relief is disliked except out of need, such as warning a blind man falling into a well; speech during ablution is against the better course unless needed; minor speech in the call to prayer is not invalidating for the majority, while much of it breaks the call; in the iqama speech for no need is disliked and the iqama is repeated according to the Malikis and Hanbalis {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13485} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13486}.
+## Talking during relieving oneself, ablution, the call to prayer, and the iqama
+It is disliked to speak during relieving oneself except for necessity, such as saving a blind person from a well. Speaking with people's words during ablution is considered contrary to the preferred practice. According to the majority, light speech during the call to prayer is disliked and is invalidated by many because it breaks the continuity. During the residence, speaking is disliked without necessity and is based on the Iqamah according to the Malikis and Hanbalis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13485} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13486}.
 
-## Speech between intention and the opening takbir, and speech in prayer
-The Shafi'is void a prayer by speech between the intention and the takbir; the Hanbalis allow it; the Malikis dislike it. Speech within prayer voids it according to most jurists, citing the hadiths of Zayd ibn Arqam and Mu'awiya ibn al-Hakam {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13486} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13487}.
+## Talking after intention and before the Takbir of Ihram and prayer
+Jurists differ regarding the statement after the intention and before the opening takbir: the Shafi'is invalidate the prayer with it, the Hanbalis correct it because the statement does not contradict the previous resolve, and the Malikis dislike it after the takbir. In the case of the prayer, it is invalidated according to the majority of jurists, based on the hadith of Zayd ibn Arqam and Muawiyah ibn al-Hakam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13486} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13487}.
 
-## Speech during the sermon, in mosques and during the Qur'an
-Most jurists forbid speech during the Friday sermon, in obedience to the command to listen, and Ibn Mas'ud said that a man who speaks while the imam preaches should be struck on the head with a staff; al-Shafi'i in a later view and a narration of Ahmad allow it, with the hadiths of those who spoke during the sermon {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13487} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13488}. Most jurists dislike worldly talk in mosques; the Shafi'is allow permitted talk there {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13489}. Speech during the recitation of the Qur'an is forbidden by the Hanafi view and disliked by others, since listening is recommended {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13490}.
+## Speech during the sermon, Friday prayer, and the mosque
+According to the majority of jurists, speaking during the Friday sermon is forbidden due to the obligation to listen. They cited the verse regarding listening and listening as evidence, and the hadith: 'If you say to your companion, listen, you have gone to waste.' This is permissible according to Al-Shafi'i in his new account and Ahmad in another narration. The hadiths of the Companions speaking during the sermon are also reported {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13487} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13488}. In the mosque, it is disliked according to the Hanafi, Maliki, and Hanbali schools to discuss worldly matters, but the Shafi'is permit it as permissible {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13489}.
 
-## Speech during circumambulation, sexual intercourse and remembrance
-Speech during tawaf is disliked except for need or good, citing the hadith that tawaf is prayer except that God permits speech in it, so that whoever speaks should speak only good; speech during remembrance, supplication and recitation is disliked; much speech during intercourse is disliked, while the Malikis see no harm in speaking to one's wife then {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13490} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13491} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13492}.
+## Speech during Quran recitation, circumambulation, intercourse, and remembrance
+According to the Hanafis, speaking during Qur'an recitation is forbidden, and among the majority it is recommended to listen and attentive; speaking during Tawaf is disliked except for need, remembrance, knowledge, or good. The hadith of Tawaf around the House is a prayer except that Allah has permitted speech during it. It is also disliked to speak during remembrance, glorification, supplication, recitation, and excessive talk during intercourse {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13490} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13491} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13492}.
 
-## Boycott by speech
-The Shafi'is and Hanbalis allow a husband to shun his wife by not speaking to her for up to three days, on the hadith that no Muslim may shun his brother beyond three days; a Hanbali holds that the husband may not stop his wife from speaking to her parents {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13492}.
+## Avoid talking with the wife and others
+The Shafi'is and Hanbalis permitted the wife to abandon speech for up to three days, based on the hadith: It is not permissible for a Muslim to abandon his brother for more than three days, and according to the Hanbalis, the husband cannot prevent her from speaking to her parents {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13492}.
 
-## Speaking to a stranger woman, interrupting speech, backbiting
-Speaking to a young unrelated woman without need is not allowed, lest it lead to temptation; backbiting is forbidden by consensus whether spoken or shown by gesture; interrupting another's speech without need is disliked {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13493}.
+## Talking to a foreign woman and cutting off the talk and backbiting
+It is not permissible to talk with a young foreign woman without the suspicion of temptation, backbiting is forbidden by agreement in speech or other means, and it is disliked to interrupt others without necessity {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13493}.
 
-## Speech in contracts, injury to speech, and the judge
-Most jurists hold that no alien speech may come between offer and acceptance. No retaliation is due for loss of speech when the tongue remains, and the full blood-money is owed. A judge must not speak privately to one party without the other, and must be even between the litigants in speech, glance and greeting {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13493} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13494}.
+## The speech was interspersed between affirmation and acceptance, the words of the judge, and the words of the judge
+According to the majority of jurists, the contract must not be interspersed with foreign language, nor is there retribution for the speech if the tongue remains, and full blood money is obligatory. It is forbidden for the judge to speak secretly with one of the two parties and not the other, and he must be just between them {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13493} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13494}.
 
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Kalam" and classifies it under "Creed, then Faith in Allah Almighty, then Monotheism of Names and Attributes." Its title is translated into English as "Speech," into Urdu as "Kalam, Patcheet," into French as "Parole," into Spanish as "Kalam (discurso, palabra, pronunciación, conversación)," and into Indonesian as "Perkataan." {cite:terminologyenc 18}

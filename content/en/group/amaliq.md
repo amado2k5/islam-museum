@@ -2,14 +2,28 @@
 id: group/amaliq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/group/amaliq.md}
 ---
-## Overview
-According to al-Mas'udi, the Amaliq (Amalekites) were sons of Amlaq ibn Lawadh ibn Iram ibn Sam ibn Nuh. They settled the surroundings of the Sacred Precinct and the Tihama, and some of them travelled to Egypt and the Maghrib. He reports that some are said to have been among the Pharaohs of Egypt, and gives another view that they descend from al-Is ibn Ishaq. {cite:muruj-al-dhahab p. 450}
+## Summary
+According to Al-Mas'udi, the Amalekites were the sons of Amaleq son of Laudh son of Iram son of Shem son of Noah. They settled in the outskirts of the sanctuary and the sanctuaries, and some of them traveled to Egypt and the Maghreb. It is mentioned that some of them were said to be among the pharaohs of Egypt, while another account mentions that they were descendants of Al-'Ays son of Ishaq. {cite:muruj-al-dhahab p. 450}
 
-They had many kings in Syria and elsewhere, and their remnants joined the kings of the Romans. Among them was Udhayna ibn al-Sumayda', whom al-A'sha mentions. {cite:muruj-al-dhahab p. 450}
+They had many kings in the Levant and elsewhere, and the rest joined the Roman kings. Among them is Udhaynah ibn al-Sumayda', whom Al-A'sha mentioned. {cite:muruj-al-dhahab p. 450}
 
-## Al-Baladhuri's account
-According to al-Baladhuri they first settled in Sana'a in Yemen, then moved to Yathrib, which was named after a chief of theirs called Yathrib. Then they moved to Palestine, and most of them went on to Egypt and Ifriqiya, and scattered in the Maghrib, where their Berber descendants are, in his account. {cite:ansab-al-ashraf p. 7-8}
+## Al-Baladhuri's Novel
+According to al-Baladhuri, they first settled in Sana'a, Yemen, then moved to Yathrib, which was named after a leader named Yathrib. Then they moved to Palestine, and most of them went to Egypt and Ifriqiya and dispersed in the Maghreb, so the Berbers are among them, according to his statement. {cite:ansab-al-ashraf p. 7-8}
 
-The two accounts differ, and the museum does not favour one over the other.
+The two narratives differ, and the museum does not favor them.
+
+## Definition
+He is an old pre-Islamic ancestor from the Arab world. {cite:al-aalam vol. 5 p. 88} Al-Tabari mentioned that they were Arabs and their language was Arabic. {cite:al-aalam vol. 5 p. 88}
+
+## His Biography
+The giants are dispersed in the Hijaz, Bahrain, Amma, the Jazira, and the Levant. {cite:al-aalam vol. 5 p. 88}
+
+## His News
+The Torah repeatedly mentions their fighting against the Jews. {cite:al-aalam vol. 5 p. 88}
+
+## From "Al-A'lam"
+
+Al-Zarkali mentions that the Amalekites were defeated by the Persians in Babylon, so they moved to Tihama in the Hejaz. {cite:al-aalam vol. 5 p. 88} Among them were the kings of Iraq and the Arabian Peninsula, the mighty men of the Levant, and the pharaohs of Egypt. {cite:al-aalam vol. 5 p. 88}

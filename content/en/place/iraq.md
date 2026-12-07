@@ -2,28 +2,32 @@
 id: place/iraq
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/iraq.md}
 ---
 ## Overview
-Iraq: the land of Ur from which Abraham emigrated, seat of the Persian-subject kingdom of al-Hira, and home of the Jews' old migrations to the Hijaz.
+Iraq: The land of Ur, the migration of Abraham, the kingdom of Al-Hirah, which was part of the Persians, and the homeland of ancient Jewish migrations to the Hejaz.
 
-## The place
-The father-stock of the Arabised Arabs, Abraham, is from the land of Iraq — from a town called Ur on the western bank of the Euphrates near Kufa {cite:mubarakpuri-raheeq}.
+## Location
+The origin of the Arabized ancestor Ibrahim is from Iraq, from a town called Ur on the western bank of the Euphrates River near Kufa {cite:mubarakpuri-raheeq}.
 
-Persia ruled Iraq and its neighbours since Cyrus the Great; in it stood the Lakhmid kingdom of al-Hira as wardens over the desert Arabs {cite:muhadarat-tarikh-al-umam-al-islamiyya}. From it a part of Palestine's Jews emigrated to the Hijaz in the era of the Babylonian conquests {cite:qalb-jazirat-al-arab}.
+The Persians ruled Iraq and its surroundings since Cyrus the Great, and the kingdom of Al-Hirah Lakhmiyya was established there as governors over the Bedouin Arabs {cite:muhadarat-tarikh-al-umam-al-islamiyya}. From there, a portion of the Jews of Palestine migrated to the Hijaz during the Babylonian conquests {cite:qalb-jazirat-al-arab}.
 
 ## For young visitors
-Iraq is the land of the Tigris and Euphrates; from it Abraham set out, and in it were al-Hira's kings, Persia's allies.
+Iraq is the land of the Tigris and Euphrates; from it Ibrahim emerged, and there are kings of Al-Hirah, allies of Persia.
 
-## In Yaqut's Mu'jam al-Buldan
-Yaqut begins by separating the several senses of the word: waters belonging to Banu Sa'd ibn Malik and Banu Mazin, a large quarter in the city of Akhmim in Egypt, and then the famous Iraq, which he says is a land; the two Iraqs are Kufa and Basra. {cite:mujam-al-buldan-sader-1995 4 p.93}
+## In Yaqut's dictionary of countries
+Yaqut begins by distinguishing the multiple meanings of the word Iraq, such as water belonging to Banu Sa'd ibn Malik and Banu Mazen, and from it a large neighborhood in the city of Akhmim in Egypt. He then says that the well-known Iraq is a land, referring to the Iraqis Kufa and Basra. {cite:mujam-al-buldan-sader-1995 4 p.93}
 
-On the name he gives many opinions. Ibn al-A'rabi, he says, held it was called Iraq because it lies lower than Najd and close to the sea, from the doubled stitching at the base of a water-skin. Qutrub is reported as saying it is near the sea and has salt flats and trees; al-Khalil, that it is the sea shore, because it runs along the Tigris and Euphrates until it joins the sea; al-Asma'i, that it is an Arabised form of Iranshahr, which Yaqut finds far from the sound of the word; others, that it comes from tree roots; and Abu Amr, that the Hijazis call whatever is near the sea iraq. {cite:mujam-al-buldan-sader-1995 4 p.93}
+Regarding the derivation of the name, there are various opinions. According to Ibn al-A'rabi, it was called Iraq because it is located below Najd, close to the sea, from the 'Iraq of the Qurba,' which is the double bead at its bottom. It is reported from Qutrab that it is due to its proximity to the sea, which contains sabahs and trees; from Al-Khalil, it is the seashore due to its extension over the Tigris and Euphrates until it connects to the sea; from Al-Asma'i, it is Arabized from Iran Shahr, and Yaqut dismisses this as being far from the word; he also mentions that it is one of the branches of the tree; and from Abu Amr, the people of Hijaz call what is close to the sea Iraq. {cite:mujam-al-buldan-sader-1995 4 p.93}
 
-He explains that the verse of Abu Sakhr al-Hudhali describing a cloud refers to the iraq of the Hijaz, the sea coast, not to the land of Babylon, and that Mulayh al-Hudhali states this plainly. He reports Hamza al-Isfahani as saying that the Persian word for the shore is irah, that Iraq is an Arabisation of iraf, meaning the place where waters drain away, because the Tigris, Euphrates and Tamarra flow down to it from Armenia and the Byzantine lands, and that the king's two seats were Babil and Ctesiphon. Another derivation he gives is from the evenness of its ground. {cite:mujam-al-buldan-sader-1995 4 p.94}
+It is mentioned that Abu Sakhr al-Hudhali's verse describing the clouds refers to the Iraq of the Hijaz, not the Babylonian region, and that Maliha al-Hudhali stated this. It is reported from Hamza that the coast in Persian is 'irah,' and that Iraq is the Arabization of 'Iraf,' meaning the water's bottom and slope, because the Tigris, the Euphrates, and Tamer flow from Armenia and the lands of the Romans into the land of Iraq, and that the king's residence was in two places: Babylon and Tisphon. It is said it was named because of the equator of its land. {cite:mujam-al-buldan-sader-1995 4 p.94}
 
-He gives its latitude and length and places most of it in the third climate and about a quarter in the fourth, and he faults Abu Bakr Ahmad ibn Thabit for putting Iraq and Baghdad in the fourth. {cite:mujam-al-buldan-sader-1995 4 p.94}
+He provides coordinates and regions, placing Iraq in the third region at most and saying that its quarter is fourth, while Abu Bakr Ahmad ibn Thabit errs in placing Iraq and Baghdad in the fourth region. {cite:mujam-al-buldan-sader-1995 4 p.94}
 
-On its limits he says there is disagreement. Some say it is the Sawad, which he holds to be correct; he reports al-Mada'ini giving its limit as the dug channel of Abu Musa on the Najd side and everything lower; others say al-Tur, the Jazira and al-Ibr; Ibn Ayyash counts al-Bahrayn as part of Iraq; and al-Mada'ini says the governor of Iraq in Umayyad times administered lands from Hit as far as China, Sind, India and Khurasan, which Yaqut explains as a matter of the governor's remit, not of those lands being Iraq. In his view Iraq is Babil alone. {cite:mujam-al-buldan-sader-1995 4 p.94}
+Regarding his limits, he says there is a difference: some said it is al-Sawad, which is the correct view. It was reported from Al-Mada'ini that its boundary was Abu Musa's digging in Najd and below, and some said it is Al-Tur, Al-Jazira, and Al-Ibar. Ibn Ayyash said Bahrain is part of Iraq. Al-Mada'ini mentioned that the governor of Iraq during the Umayyad era extended from Hitt, Sindh, India, Khorasan, and others. However, Yaqut believes this was because it was under his rule, not Iraq, and that Iraq was only Babylon. {cite:mujam-al-buldan-sader-1995 4 p.94}
 
-He then reproduces a long passage, introduced only as what "they say", praising the balance of Iraq's air and water and the character of its people by contrast with other regions, and concludes that the province of Babil is the middle of the necklace; he takes this as proof that Iraq means the land of Babil. He closes with verses of longing for the land and remarks that poetry on it is beyond counting. {cite:mujam-al-buldan-sader-1995 4 p.95}
+He then quotes from a statement he narrates about 'Qalu', a lengthy description of Iraq's moderate air, water, and the temperament of its people, and a comparison with other countries. He concludes that the Babylonian region is in the middle of the nodes and the place of the necklace, which is evidence that what is meant by Iraq is the land of Babylon. He concludes with verses by a poet longing for the land of Iraq, saying that poetry there is more than can count. {cite:mujam-al-buldan-sader-1995 4 p.95}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Iraq" and classifies it under "Places." Its title is translated into English as "Iraq." {cite:terminologyenc 75925}

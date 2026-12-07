@@ -2,27 +2,31 @@
 id: concept/tarakhi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tarakhi.md}
 ---
 ## Summary
-Tarakhi is performing an act later than its first possible time, up to the point where it may be lost. Its opposite is fawr, performing it at once. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4922}
+Laxity is the occurrence of performance being late to the earliest possible time to the expected miss, and its immediate opposite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4922}
 
-## Definition and fawr
-Tarakhi comes from holding back from a thing, and a matter that is tarakha extends in time. Fawr in the language is the present moment with no delay; in law it is performing an act at the first possible time. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4922}
+## Definition and Furnishing
+Laxity in language means negligence in something, and laxity in the matter extends its time. In language, 'immediate' is the present moment without delay, and in technical terms, performing at the earliest possible times. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4922}
 
-## A bare command
-Usulis disagree on a bare command with no sign of its time: whether it requires prompt performance, delay, or both. Those who take a command to mean repetition say it requires promptness. Those who take it to mean one act hold four views: that it is a bare demand shared by promptness and delay (the sounder Hanafi and Shafi'i view); that it requires promptness (the Malikis and Hanbalis); that it permits delay; or that it is ambiguous. The hajj is an example: is it prompt or delayed? {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4922} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4923}
-The majority of usulis hold that a prohibition implies permanence and generality. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4923}
-The fuller treatment is in the usul appendix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4923}
+## absolute command
+The scholars of Usul differ regarding the absolute command without predicament: whether it indicates immediacy, laxity, or others. Those who say repetition believe it implies immediacy. Those who say absolutely have four opinions: that it is merely because of the joint request between immediate and laxity, which is correct according to the Hanafis and Shafi'is; or that it necessitates immediacy (which is the Maliki and Hanbali school); or that it implies leniency as permissible; or that it is a joint matter that stops. An example of this is the disagreement regarding Hajj: Is it immediate or laxity? {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4922} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4923}
+According to most usul scholars, prohibition requires continuity and generality. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4923}
+Details on this are in the Usuli appendix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4923}
 
-## Permission and "then"
-The author of Musallam al-Thubut lists among cases that are not called permissions one where the ruling of a cause is delayed while the cause remains, as with a traveller or sick person breaking the fast, on the hadith of Hamza ibn Amr al-Aslami. The particle "then" originally marks conjunction with succession and delay; Abu Hanifa and his companions differ on its effect. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4924}
+## License and compassion with a mouth
+The author of Muslim al-Thubit mentioned that among the categories of what is not called concession is what is lax in its ruling on its cause while remaining until the excuse is removed, such as the breaking of the fast for a traveler and the sick, according to the hadith of Hamza ibn Amr al-Aslami. And that 'thum' is originally a conjunction with conjunction and leniency, and there is a disagreement between Abu Hanifa and his two companions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4924}
 
-## Delay in the jurists' rulings
-- Return of usurped goods: the Shafi'is and Hanbalis require prompt return where the taker has no excuse, on the hadith that the hand is answerable for what it took until it returns it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4924} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
-- Gift: the Shafi'is do not allow acceptance to be delayed after the offer; the Hanbalis allow it while the parties remain in the session. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
-- Pre-emption: the Hanafis, the sounder Shafi'i view and the Hanbalis require claiming it promptly once known; the Malikis allow up to a year. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
-- Bequest: the Shafi'is and Hanbalis do not require acceptance to be prompt; it may be accepted after the testator's death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
-- Marriage: the Hanafis and Hanbalis allow acceptance to be delayed while the parties have not parted; the Shafi'is and Malikis require promptness, the Malikis allowing a slight delay. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4926}
-- Defect option in marriage: delayed for the Hanbalis, prompt in the Shafi'i school, and not recognized by the Hanafis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4926} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4927}
-- A wife's divorce of herself under delegation: not limited to the session for the Hanafis, Malikis and Hanbalis; the Shafi'is in the newer view take the delegation as prompt. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4927}
+## Laxity among jurists
+- Refutation of the usurped: The Shafi'is and Hanbalis obligated to immediately return it if the usurper has no excuse, based on the hadith: "What is taken by hand is obligatory until it pays it." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4924} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
+- Gift: According to the Shafi'is, it is not permissible to be lenient in accepting the offer, and the Hanbalis permitted it in the assembly. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
+- Shaf'ah: He sought it immediately after learning from the Hanafis and Shafi'is in the Azhar and Hanbali schools, and the Malikis permitted it for a year. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
+- Will: It is not required immediately according to the Shafi'is and Hanbalis, so acceptance is valid after the testator's death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4925}
+- Marriage: Acceptance of lax marriage is valid according to the Hanafis and Hanbalis unless they separate from the gathering. Immediate acceptance is required according to the Shafi'is and Malikis, with minor forgiveness according to the Malikis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4926}
+- The option of defect in marriage: to be lenient according to the Hanbalis, and immediately according to the Shafi'is in the school, and it is not established among the Hanafis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4926} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4927}
+- Divorce of the woman herself after authorization: according to the Hanafis, Malikis, and Hanbalis, the Shafi'is consider delegation to be granted immediately in the new case. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4927}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Relaxation," classifying it under "Jurisprudence and its Principles, then Principles of Jurisprudence, then Legal Rulings." Its title is translated into English as "Delaying," and into French as "Retarder." {cite:terminologyenc 75246}
