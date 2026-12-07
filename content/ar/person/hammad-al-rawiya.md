@@ -22,3 +22,13 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مؤلفاته
 هو الذي جمع السبع الطوال فيما ذكره أبو جعفر النحاس. {cite:wafayat-ihsan-abbas vol. 2 p. 206}
+
+## من «الأعلام»
+
+يذكر الزركلي أنه مولى بني بكر بن وائل. {cite:al-aalam vol. 2 p. 206}
+
+وجمع السبع الطوال حسب ذكر أبي جعفر النحاس. {cite:al-aalam vol. 2 p. 206}
+
+وكان ملوك بني أمية تقدمه وتستزيره، وأنشد للوليد ألفين وتسعمائة قصيدة للجاهلية. {cite:al-aalam vol. 2 p. 206}
+
+وكان انقطاعه إلى يزيد بن عبد الملك في خلافته. {cite:al-aalam vol. 2 p. 205}

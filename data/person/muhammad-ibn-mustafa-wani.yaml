@@ -21,6 +21,9 @@ regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
 died: { edtf: "1592", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Katip Celebi (Kashf al-Zunun) Confirmed on 13 November 2026 against Wikidata Q12240265 (P570, a statement with a reference), item revision 2565185945.", sources: [source/wikidata] }
 relations:
+  - { type: authored, target: work/athbat-al-masmuat-fe9eae18ef9e, note: "الأعلام: إثبات المسموعات — ج 7 ص 99", sources: [source/al-aalam] }
+  - { type: authored, target: work/naqd-al-darr-08977d3dd6a3, note: "الأعلام: نقد الدرر في فقه الحنفية — ج 7 ص 99", sources: [source/al-aalam] }
+  - { type: authored, target: work/karahih-al-dhakr-waslah-al-raghaib-c7971aee9117, note: "الأعلام: كراهية الذكر وصلاة الرغائب — ج 7 ص 99", sources: [source/al-aalam] }
   - { type: born_in, target: place/van, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q83061)" }
   - { type: died_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q35484)" }
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]

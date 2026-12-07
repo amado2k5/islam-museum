@@ -1,0 +1,10 @@
+id: person/al-zuhri
+class: person
+label: { ar: "الزهري" }
+summary:
+  ar: "هو محمد بن مسلم بن عبد الله بن شهاب، تابعي من أهل المدينة، يُعد أول من دون الحديث. نزل الشام واستقر بها، ومات بشغب، آخر حد الحجاز وأول حد فلسطين، حسب قول ابن الجزري."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-77" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/bani-zahrah, note: "شاهد المصدر: من بني زهرة بن كلاب، من قريش — vol. 7 p. 97", sources: [source/al-aalam] }

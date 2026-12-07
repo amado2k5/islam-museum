@@ -13,3 +13,9 @@ provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-enr
 
 ## وفاته
 توفي بمكة، ويُذكر في نسب قريش قبل الإسلام. {cite:ibn-sad-tabaqat-bewley} {cite:watt-1953-mecca}
+
+## من «الأعلام»
+
+يذكر الزركلي نسبه إلى عبد مناف بن قصي من قريش وعدنان، وله من الأبناء أمية وحبيب وعبد أمية ونوفل وربيعة وعبد العزى وعبد الله. {cite:al-aalam vol. 4 p. 10}
+
+وذكر ابن حبيب أنه كان من أصحاب الإيلاف، وكان متجره إلى الحبشة. {cite:al-aalam vol. 4 p. 10}

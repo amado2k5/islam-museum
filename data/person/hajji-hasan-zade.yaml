@@ -1,0 +1,12 @@
+id: person/hajji-hasan-zade
+class: person
+label: { ar: "حاجي حسن زاده" }
+summary:
+  ar: "هو فقيه حنفي وعارف بالتفسير من مستعربي الترك، درس في عدة مدارس ببروسة وإستانبول، وولي القضاء في عهد السلطان محمد خان وابنه بايزيد. من مؤلفاته حاشية على تفسير سورة الأنعام للبيضاوي، ومحاكمة بين الدواني والصدر الشيرازي، وميزان التصريف في الصرف."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-78" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/hashih-ali-tafsir-surah-al-anam-8fa60caf2057, note: "شاهد المصدر: له ⁦(حاشية على تفسير سورة الأنعام)⁩ للبيضاوي — vol. 7 p. 99", sources: [source/al-aalam] }
+  - { type: authored, target: work/mahakmah-bin-al-duani-walasdar-al-shiraz-c6d1f0f2726d, note: "شاهد المصدر: و ⁦(محاكمة بين الدواني والصدر الشيرازي)⁩ — vol. 7 p. 99", sources: [source/al-aalam] }
+  - { type: authored, target: work/mizan-al-tasrif-5340dddfccff, note: "شاهد المصدر: و ⁦(ميزان التصريف)⁩ ms4114 في الصرف — vol. 7 p. 99", sources: [source/al-aalam] }

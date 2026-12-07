@@ -1,0 +1,14 @@
+id: person/misbah-mahram
+class: person
+label: { ar: "مصباح محرم" }
+summary:
+  ar: "هو عالم من أصل حمصي، وُلد في بيروت ودرس على علمائها. تولى رئاسة محكمة الاستئناف في بيروت ثم دمشق، وانتخب مبعوثاً عن أهل بيروت في مجلس المبعوثين العثماني سنة 1328 هـ. قام بأعمال وزارة العدل مرتين، وألف كتباً منها الصكوك الحقوقية ونتيجة المعلومات في القضاء والمحاكمات، وديوان شعر."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-77" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/damascus, note: "شاهد المصدر: وتوفي بدمشق (1) . — vol. 7 p. 99", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-sakuk-al-haquqih-0b7ab0a6816a, note: "شاهد المصدر: منها ⁦(الصكوك الحقوقية - ط)⁩ — vol. 7 p. 98", sources: [source/al-aalam] }
+  - { type: authored, target: work/natijh-al-mlumat-fi-al-qada-walamhakamat-3d2fff0d1a62, note: "شاهد المصدر: و ⁦(نتيجة المعلومات في القضاء والمحاكمات)⁩ — vol. 7 p. 98", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-mlumat-al-dlih-e2a17062fafc, note: "شاهد المصدر: و ⁦(المعلومات العدلية)⁩ — vol. 7 p. 98", sources: [source/al-aalam] }
+  - { type: authored, target: work/diuan-shr-138f86ac483f, note: "شاهد المصدر: وله ⁦(ديوان شعر - خ)⁩ — vol. 7 p. 98", sources: [source/al-aalam] }
