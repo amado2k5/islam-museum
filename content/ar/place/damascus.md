@@ -122,6 +122,9 @@ translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
 تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «دمشق»، وتصنفه تحت «الأماكن». وتترجم عنوانه إلى الإنجليزية «Damascus». {cite:terminologyenc 75983}
 
+## من «خطط الشام» لمحمد كرد علي: دمشق في القرنين الرابع والخامس الهجريين
+يروي محمد كرد علي في «خطط الشام» أن دمشق وُليت لطغج وأبي الجيش ثم للإخشيد {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 212}، وأن الإخشيد استأثر بها بعد الصلح مع ابن رائق {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 214}. ثم سار إليها سيف الدولة وأقام الدعوة فيها {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 216}. وفي أخبار الفاطميين بالشام يذكر أن قسام الحارتي غلب عليها {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 233}، وأن الأمير الأفضل حاصرها {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 233}، وأن أبا تغلب مُنع من دخولها {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 234}، وأن منيراً دخلها واستقر في ولايتها {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 235}، وأن منجوتكين وصل إلى دمشق فلقيه أهلها {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 237}، وأن أهلها اعتصموا على علي ومنعوه الدخول {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 239}. ويذكر أنها كانت في يد تاج الدولة تتش منذ سنة 471هـ {cite:khitat-sham-kurd-ali-1925 vol. 1 p. 268}.
+
 ## من «وفيات الأعيان»
 ## أخباره
 أقام الخطيب في دمشق يقرأ على الناس الحديث. {cite:mutanif-khatib-shamela-1603 reader page 49} خرج الخطيب من دمشق إلى صور بعد تعرضه لمحنة. {cite:mutanif-khatib-shamela-1603 reader page 51}

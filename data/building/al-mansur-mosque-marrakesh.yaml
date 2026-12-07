@@ -21,7 +21,10 @@ wings: [objects]
 regions: [maghreb]
 periods: [period/buyid-seljuk-fatimid-era]
 themes: [architecture]
-sources: [source/duha-islam]
+sources: [source/duha-islam, source/archnet-mansur-mosque-marrakesh]
+relations:
+  - { type: located_in, target: place/marrakesh, sources: [source/archnet-mansur-mosque-marrakesh] }
+
 external_ids:
   wikidata: Q1948938
 provenance:
