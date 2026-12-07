@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Three records that had no Arabic page get their first from their own cited data: Aloys Musil (the Czech explorer of Qusayr Amra and the Umayyad desert castles, 1868–1944), Jamal al-Khalwati (the founder of the Cemaliyye branch of the Khalwatiyya, d. 1494) and Shah Mahmud Nishapuri (the Safavid nasta'liq calligrapher, d. 972/1565 at Mashhad).
 - Three records that had no Arabic page get their first from their own cited data: Ali Rıza Pasha (the Ottoman grand vizier of the Istanbul government, 1860–1932), Marthad ibn Abi Marthad (the Companion who carried the weak from Mecca and fell at al-Raji' in 4 AH) and al-Aswad ibn Abd al-Asad (an early Meccan convert killed at Badr).
 - Three records that had no Arabic page get their first from their own cited data: Chand Bibi (Ahmadnagar's regent against Akbar, 1550–1599), Rabih ibn al-Zubayr (the Sudanese commander of the Chad war state, killed in 1900 at Kousséri) and Henry Corbin (the French orientalist of Iranian philosophy, 1903–1978).
 - Three records that had no Arabic page get their first from their own cited data: Ahmad Osmanzade Taib (the Ottoman biographer poisoned in Cairo, 1724), Ibrahim Efendi (Eğridere 1591 to Istanbul 1655) and Umm al-Fadl Lubaba al-Kubra (the second woman to accept Islam and the mother of Ibn Abbas).
