@@ -2,8 +2,8 @@
 id: concept/umariyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/umariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/umariyya.md}
 ---
 ## خلاصہ
 العمریہ وراثت میں دو صورتوں کا نام ہے: ایک شوہر جس کے دونوں والدین ہوں، یا ایک بیوی جس کے دونوں والدین ہوں، جس کا نام عمر بن خطاب کے نام پر رکھا گیا ہے، جو سب سے پہلے ان کے درمیان فیصلہ کرنے والے تھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11836}.
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## مقامات تلاش کریں
 وراثت کو 'وراثت' کے تحت شمار کیا جاتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11838}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "عمریہ" کے عنوان سے درج کیا ہے، اور اسے "فقہ اور اس کے اصول، پھر وراثتی قوانین، پھر جائیداد کی تقسیم" کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں "وراثت کا مسئلہ" کے طور پر، اردو میں "عمریہ کا مسئلہ"، فرانسیسی میں "عمریہ" اور انڈونیشین میں "عمریہ" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 64584}

@@ -2,9 +2,21 @@
 id: concept/action-by-whole-substance
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/action-by-whole-substance.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/action-by-whole-substance.md}
 ---
+## خلاصہ
+ابن سینا کے مطابق، عامل اپنی اصل میں وہ ہے جس میں وہ خود ہے، نہ کہ اس کی خصوصیت سے، بغیر جسم سے مشابہت یا اس سے مشابہت کے بغیر {cite:canon-ibn-sina-print-v1 p. 132}. یہ تیسری قسم ہے کہ کیا کھایا اور پیا جائے، موضوع کے بعد طریقہ کے مطابق اور موضوع عنصر کے بعد {cite:canon-ibn-sina-print-v1 p. 131}. ابن سینا نے درحقیقت اسے جوہروں کا مجموعہ کہا، یعنی قسم کی صورت میں، نہ کہ چار خصوصیات کے طور پر {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## وہ تصویر جو موڈ کے بعد بنائی گئی
+اور یہ تصویر موڈ کے بعد آتی ہے؛ اگر یہ اپنی عاجزی کے ساتھ گھل مل جاتی ہے اور اس سے ایک چیز ہوتی ہے، تو اس تصویر کی سادگی سے اضافی قسم اور تصویر قبول کرنے کے لیے تیار رہیں۔ {cite:canon-ibn-sina-print-v1 p. 132}. یہ عنصر کی پہلی خصوصیات میں سے ایک نہیں، اور نہ ہی اس سے پیدا ہونے والے موڈ کی، بلکہ یہ ایک کمال ہے جو عنصر کو اس آمادگی کے مطابق پایا جاتا ہے جو اس نے موڈ سے حاصل کی ہے {cite:canon-ibn-sina-print-v1 p. 132}. ایک مثال مقناطیسوں میں کشش کی قوت ہے، اور ہر جانور اور پودے کی نوعیت جو مزاج کے بعد سیکھی جاتی ہے {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## یہ ٹھوس نہیں ہے۔
+یہ تصویر نہ حرارت ہے، نہ سردی، نہ نمی، نہ خشکی، نہ سادہ ہے نہ ملاوٹ، بلکہ ایک رنگ، خوشبو، سانس یا کوئی اور تصویر ہے جو محسوس نہیں ہوتی۔ {cite:canon-ibn-sina-print-v1 p. 132}. اس کی کمال دوسروں کے جذبات ہو سکتی ہے اگر وہ جذباتی قوت ہو، اور اس کی کمال دوسروں کے عمل میں ہو سکتی ہے اگر وہ اس پر عمل کرنے کے لیے کافی مضبوط ہو {cite:canon-ibn-sina-print-v1 p. 132}. اگر یہ انسانی جسم پر کیا جائے تو یہ مناسب یا نامناسب ہو سکتا ہے {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## دو مثالیں
+جہاں تک مناسب طریقہ ہے، یہ مرگی کو ختم کرنے کے عمل کی طرح ہے {cite:canon-ibn-sina-print-v1 p. 132}. جہاں تک جلاوطنی کا تعلق ہے، یہ برائی کی طاقت کی طرح ہے جو انسان کی اصل کو خراب کر دیتی ہے {cite:canon-ibn-sina-print-v1 p. 132}. اسی وجہ سے، اسے اصل میں مادوں کا مجموعہ کہا جاتا ہے، یعنی قسم کی شکل میں، نہ کہ قابلیت کی صورت میں، یعنی چار خصوصیات اور ان کے موڈ میں نہیں {cite:canon-ibn-sina-print-v1 p. 132}.
+## پچھلا متن
 ## خلاصہ
 جو اپنی ذات کے ذریعے عمل کرتا ہے وہ اس مخصوص شکل میں عمل کرتا ہے جو اسے وہ بناتی ہے جو وہ ہے، نہ کہ صرف وضاحت کے طور پر۔ یہ صورت فطرت کے بعد پیدا ہوتی ہے، نہ کہ حرارت، سردی، نمی یا خشکی، بلکہ رنگ، خوشبو، اور روح کی طرح ہوتی ہے۔ ابن سنت اس عمل کو تمام مادوں سے کہتے ہیں، یعنی قسم کی شکل، نہ کہ چار صفات یا اس سے پیدا ہونے والے مزاج سے {cite:canon-ibn-sina-print-v1 p.132}.
 

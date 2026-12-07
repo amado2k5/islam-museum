@@ -2,8 +2,8 @@
 id: concept/sayd-ihram
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/sayd-ihram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/sayd-ihram.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ نشان شکار کو ایسے جنگلی جانور کے پکڑنے کے طور پر بیان کرتا ہے جو نہ تو اس کی ملکیت ہو اور نہ ہی شکار کے لیے قابل ہو۔ ذکر ہے کہ حج یا عمرہ کے دوران کسی شخص کے لیے زمین پر جنگلی گوشت خور جانور کا شکار کرنا حرام ہے؛ اگر وہ کرے تو اسے بھی ایسا کرنا واجب ہے، اور یہ حکم حرام کے ہر رہائشی کے لیے یکساں ہے۔ زبان میں ذکر ہے کہ وہ کسی ناممکن چیز کو تھامے رکھتا ہے اور اسے جیتنا چاہتا ہے، اور یہی بات شکار کیے گئے جانور پر بھی لاگو ہوتی ہے۔ {cite:islamenc 105/1674}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'شکار' کے عنوان سے درج کیا ہے، جسے 'فقہ اور اس کے اصول، پھر کھانے اور مشروبات، اور آخر میں تخیکیہ' کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں 'شکار'، اردو میں 'شاکر'، فرانسیسی میں 'شاس'، ہسپانوی میں 'کازا، کیپٹورا'، اور انڈونیشین میں 'بربورو' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6232}

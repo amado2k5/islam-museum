@@ -2,8 +2,8 @@
 id: concept/tadhkiya-slaughter
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tadhkiya-slaughter.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tadhkiya-slaughter.md}
 ---
 ## خلاصہ
 جانوروں کا ذبح ایک وجہ ہے جس کی وجہ سے ان جانوروں کو کھانے کی اجازت دی جاتی ہے جو ذبح کیے جائیں گے، جن میں ذبح، ذبح، ذبح اور شکار شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4910} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4911}
@@ -27,3 +27,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ## ذبح کرنے والی مشین
 ذبح کرنا کسی بھی چیز کے ساتھ جائز ہے جو نقصان پہنچائے، جیسے لوہا، تانبا، سونا، لکڑی، پتھر اور شیشہ۔ اتفاق سے کھڑے دانت اور ناخن کا استعمال جائز نہیں، لیکن دونوں الگ الگ اشیاء کے بارے میں اختلاف رائے موجود ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
 اور شکار، قربانی اور قربانی کے ابواب میں زخیہ کے احکام، اور مالکیوں نے زکات کے باب میں ان کا ذکر کیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4912}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "تذکیہ" کے عنوان سے درج کرتا ہے، جسے "فقہ اور اس کے اصول، پھر کھانے اور مشروبات، پھر تذکیہ" کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں "ذبح کرنا"، اردو میں "دھاب کرنا"، اور انڈونیشین میں "پنیمبیلیہن ہیوان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7270}

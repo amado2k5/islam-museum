@@ -2,8 +2,8 @@
 id: concept/iqtiyat
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/iqtiyat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/iqtiyat.md}
 ---
 ## تعریف
 غذا کی زبان خوراک کھانا ہے، اور خوراک وہ ہے جو مویشیوں کو زندہ رکھنے کے لیے کھائی جاتی ہے، جیسے گندم اور چاول۔ جو چیزیں زندہ رہتی ہیں وہ جسم کے لیے ہر وقت خوراک کے طور پر موزوں ہیں، جو جسم کی خوراک کے برعکس ہوتی ہے، ہمیشہ نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
@@ -18,3 +18,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 - اجارہ داری: قانون دان خوراک کی اجارہ داری پر پابندی پر متفق ہیں، جبکہ زیادہ تر کھانے پر پابندی ہے، جبکہ زیادہ تر کا ماننا ہے کہ اجارہ داری صرف خوراک پر لاگو ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
 
 اجارہ داری پہلے ہی اس کی جگہ تفصیل سے بیان کی جا چکی ہے، اور دیکھیں ⁦(اجارہ داری)⁩۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "اقتیات" کے عنوان سے درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "کافی خوراک لینا"، اردو میں "خوراک جمع کرنا"، فرانسیسی میں "رزق"، ہسپانوی میں "سسٹینٹو، نیوٹریشن"، اور انڈونیشین میں "بہان پانگان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 246}

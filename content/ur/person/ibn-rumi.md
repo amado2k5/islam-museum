@@ -2,8 +2,8 @@
 id: person/ibn-rumi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ibn-rumi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/ibn-rumi.md}
 ---
 
 ## جائزہ
@@ -14,3 +14,9 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## المسعودی میں
 المسعودی اس میں سے ایک آیت نقل کرتے ہیں جس میں قطر النداء، ایک خماروی کی بیٹی، جارح کے دربار میں آمد کے بارے میں ہے۔ {cite:muruj-al-dhahab p.631} وہ کہتے ہیں کہ القاسم ابن عبیداللہ نے انہیں خسکنجہ میں زہر دیا، اور مزید کہا، "جیسا کہ کہا جاتا ہے۔" وہ انہیں معانی کے ماہر موجد کے طور پر بیان کرتے ہیں۔ {cite:muruj-al-dhahab p.640-641}
+
+## "العلم" سے
+
+الزرکلی انہیں بشار اور المتنبی کے طبقے کے عظیم شاعر سمجھتے ہیں۔ {cite:al-aalam vol. 4 p. 297} وہ اصل میں رومی تھے، اور ان کے دادا عباسی خاندان کے کلائنٹ تھے۔ وہ بغداد میں پیدا ہوئے اور وہیں پلے بڑھے اور وہیں زہر کی وجہ سے انتقال کر گئے۔ {cite:al-aalam vol. 4 p. 297}
+
+المرزبانی نے ذکر کیا کہ وہ کسی کی تعریف نہیں کرتے، چاہے وہ اعلیٰ ہوں یا ماتحت، سوائے اس کے کہ وہ ان کے پاس واپس آ کر ان کا طنز کرتے تھے۔ الوسیطی اپنی نظمیں متقال الوستی کی طرح طنز القحطبی اور دیگر کی طرح پڑھتے تھے۔ {cite:al-aalam vol. 4 p. 297} ان کے پاس تین جلدوں پر مشتمل شاعری کا مجموعہ ہے، اور اس کی اشاعت شروع ہو چکی ہے۔ {cite:al-aalam vol. 4 p. 297}

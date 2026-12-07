@@ -2,12 +2,15 @@
 id: concept/al-sariqa
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/concept/al-sariqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/al-sariqa.md}
 ---
 
 ## خلاصہ
-چوری ایک بڑا گناہ ہے جو انسان کی امانت اور دین کو پامال کرتا ہے اور یاد رکھنے کے قابل ہے کہ اللہ تعالیٰ نے اس کی سزا مقرر کر رکھی ہے جو کہ جب بھی اس کی شرائط پوری ہوں تو ہاتھ کاٹنا ہے۔
+چوری کا کارڈ ایک بڑا گناہ سمجھا جاتا ہے جو انسان کے اعتماد اور مذہب کو نقصان پہنچاتا ہے۔ یاد رکھیں کہ اللہ نے اس کے لیے سزا مقرر کی ہے، یعنی جب شرائط پوری ہوں تو ہاتھ کاٹ دیا جائے۔
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ ہمیں یاد دلاتا ہے کہ چوری ایک بہت بڑا گناہ ہے جو انسان کی سالمیت اور مذہب کی خلاف ورزی کرتا ہے، اور یہ کہ خدا نے اس کی شرائط پوری ہونے پر ہاتھ کاٹنے کی سزا مقرر کی ہے، اور یہ کہ اس نے اس گناہ کبیرہ کے مرتکب سے ایمان کی نفی کی ہے اور اسے ملعون قرار دیا ہے۔ {cite:islamenc 114/22480}
+کارڈ میں ذکر ہے کہ چوری ایک بڑا گناہ ہے جو انسان کے اعتماد اور مذہب کی خلاف ورزی کرتا ہے، اور خدا نے اس کے لیے سزا مقرر کی ہے، یعنی جب بھی شرط پوری ہو تو ہاتھ کاٹ دیا جائے، اور اس نے مالک کے ایمان سے انکار کر دیا اور اس پر لعنت عائد کی۔ {cite:islamenc 114/22480}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "چوری" کے عنوان سے درج کیا ہے، اور اسے "فقہ اور اس کے اصول، پھر حدود، پھر حدود التھیفٹ" کے تحت درجہ بندی کی گئی ہے۔ اس کا عنوان انگریزی میں "چوری"، اردو میں "چوری کرنا"، فرانسیسی میں "ول ⁦(سریقاہ)⁩"، ترکی میں "ہرسزلیک"، اور انڈونیشین میں "پینکیوریئن" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7894}

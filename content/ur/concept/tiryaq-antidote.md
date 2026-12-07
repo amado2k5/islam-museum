@@ -2,8 +2,8 @@
 id: concept/tiryaq-antidote
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/tiryaq-antidote.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tiryaq-antidote.md}
 ---
 ## خلاصہ
 تریاق ایک دوا ہے جو زہر کو دور کرنے کے لیے استعمال ہوتی ہے، اور بعض اقسام میں سانپ کا گوشت بھی شامل ہوتا ہے۔ کھانے پینے کے فیصلے مختلف مکاتب فکر میں اس کی ممانعت کے مطابق مختلف ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5003} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5004}
@@ -21,3 +21,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مالکی
 مالکیوں نے سانپ کو اس وقت کھانے کی اجازت دی جب وہ اپنی عقل کی جگہ پر ہوشیار ہو، اس کا زہر محفوظ ہو، اور بیماری کے لیے ضروری ہو۔ اس کا مطلب یہ ہے کہ اس کے جسم میں داخل ہونے والے تریاق سے علاج جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5004}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "تریاق" کے عنوان سے درج کیا ہے اور اسے دیگر کے تحت درجہ بندی کیا ہے۔ اس کا عنوان انگریزی میں "تریاق"، فرانسیسی میں "تریاق"، اور ہسپانوی میں "انٹیڈوٹو" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 3643}

@@ -2,8 +2,8 @@
 id: concept/asma-al-muqit
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-muqit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-muqit.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں نام 'المقیت' کو اس شخص کے طور پر بیان کیا گیا ہے جو اپنے علم سے تخلیق کی روزی کا اندازہ لگاتا ہے، پھر اپنی صلاحیت سے اسے ان میں تقسیم کرتا ہے اور ان میں تقسیم کرتا ہے۔ اس میں الزجاج، الزجاجی، ابو القاسم التمیمی اور السعدی سے بھی اقتباس ملتا ہے۔ یہ بھی بیان کرتا ہے کہ علماء کا ایک گروہ ان کے دشمن ہے سب سے خوبصورت ناموں میں، جن میں الخطبی، الحلمی، البیحقی، ابن حزم، الاصفہانی، ابن العربی، القرطوبی، ابن الوزير، ابن حجر، السعدی، العثیمین، اور نور الحسن خان شامل ہیں {cite:islamenc 104/1576}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "المقیت" کے طور پر درج کرتی ہے اور اسے "خوبصورت ناموں" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "المقیط" ⁦(سب کچھ غذائیت لینے والا)⁩"، اردو میں "روزی اترنے والا"، ترکی میں "المکیت"، اور انڈونیشین میں "المقیت" ⁦(مہا پمبری کیچوکوپان)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 177135}

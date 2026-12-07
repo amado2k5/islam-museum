@@ -2,8 +2,8 @@
 id: concept/ihya-bayt-al-haram
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ihya-bayt-al-haram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ihya-bayt-al-haram.md}
 ---
 ## تعریف
 ایوان مقدس۔ لفظ 'احیا' کا مطلب ہے کسی چیز کو زندہ کرنا؛ فقہاء کے لیے، خدا کے گھر کو زندہ کرنا اس کا مطلب ہے کہ اسے حج کے دوران آباد رکھا جائے، اور بعض میں عمرہ بھی شامل ہے، جو ایک ایسی جگہ کی مانند ہے جو جانداروں سے بھری ہوتی ہے اور مردوں کے ساتھ نظر انداز کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1879}
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کہا جاتا ہے کہ ابن عباس نے فرمایا: اگر لوگ صرف ایک سال کے لیے اس کونسل کا دورہ بند کر دیں تو وہ بارش نہیں دیں گے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1880} یہی بات شافعیوں اور مالکی نقطہ نظر پر بھی لاگو ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1880} ادھر ادھر گھومنا، گوشہ نشینی میں رہنا، نماز پڑھنا اور اسی طرح کے اعمال ان کی جگہ نہیں لیتے، حالانکہ یہ مسجد الحرام میں اجتماعی فرض کے طور پر واجب ہیں، کیونکہ وقار اور جگہ کی تجدید ان سب کے ذریعے آتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1880}
 اس اصول کو مدنظر رکھتے ہوئے، مالکی کا ماننا ہے کہ مسلم حکمران کو سالانہ ایک گروہ بھیجنا چاہیے تاکہ موسم طے کیا جا سکے؛ اگر حکمران نہ ہو تو مسلم برادری کو بھیجنا چاہیے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1880} مصنف کو اس موضوع پر کوئی حنفی متن نہیں ملا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1880}
 جہاں موضوع زیر بحث آتا ہے۔ فقہاء نے جہاد کے سفر کے آغاز میں گھر الحرام کو دوبارہ زندہ کرنے کے حکم پر بحث کی، اجتماعی وابستگی کی وجہ سے، اور بعض نے اسے حج کے آغاز میں رکھا؛ امام الزرکاشی نے مسجد کا قانون مرتب کیا، "مسجد کے احکامات سے سجدہ کرنے والے کا درد۔" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1881}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "احیاء مقدس گھر" کے عنوان کے تحت درج کرتا ہے، جسے "فقہ اور اس کے اصول، پھر عبادت کی فقہ، پھر حج و عمرہ، پھر حج و عمرہ کی فضیلت" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں ترجمہ ہے "مکہ کی مقدس مسجد کو زندہ کرنا"، اردو میں "اللہ کے گھر کی تعمیر کے لیے"، فرانسیسی میں "Revivification de la Maison Sacrée"، ہسپانوی میں "Frecuentar al-Bait al-Haram (Masyid al-Haram en La Meca)"، اور انڈونیشین میں "Menghidupkan baitulharam" کے طور پر۔ {cite:terminologyenc 1421}

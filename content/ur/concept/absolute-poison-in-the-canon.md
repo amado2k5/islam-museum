@@ -2,9 +2,21 @@
 id: concept/absolute-poison-in-the-canon
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/absolute-poison-in-the-canon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/absolute-poison-in-the-canon.md}
 ---
+## خلاصہ
+ابن سینا نے کینن کی پہلی کتاب میں ادویات کی سطحیں بیان کی ہیں، اور انہیں چار حصوں میں تقسیم کیا ہے {cite:canon-ibn-sina-print-v1 p. 133}. اس کے لیے، زہر مکمل طور پر تباہ کن ہے، صرف اپنی نوعیت میں نہیں، اور مطلق زہر وہ چیز ہے جو جسم کو بالکل نہیں بدلتی بلکہ اسے بدلتی ہے {cite:canon-ibn-sina-print-v1 p. 133}. انہوں نے پہلے یہ فرق کیا تھا کہ کیا جسم سے بدلتا ہے لیکن نہیں بدلتا، جسم میں کیا بدلتا اور بدلتا ہے، اور جسم میں کیا نہیں بدلتا اور بدلتا ہے {cite:canon-ibn-sina-print-v1 p. 133}.
+
+## میڈیسن گدے
+پہلی سطح یہ ہے کہ جسم میں جو عمل محسوس کیا جا رہا ہے وہ ایک غیر محسوس عمل ہے، جو صرف اس صورت میں محسوس ہوتا ہے جب اسے بار بار یا دہرایا جائے {cite:canon-ibn-sina-print-v1 p. 133}. دوسری سطح یہ ہے کہ عمل اس سے زیادہ طاقتور ہو اور اعمال کو کوئی خاص نقصان نہ پہنچائے {cite:canon-ibn-sina-print-v1 p. 133}. تیسری سطح یہ ہے کہ اس کا عمل واضح نقصان پہنچاتا ہے اور تباہی اور بدعنوانی کی حد تک نہیں پہنچتا {cite:canon-ibn-sina-print-v1 p. 133}. چوتھا درجہ، فنا اور خراب ہو جانا ہے، اور یہ زہریلی ادویات کی خاصیت ہے {cite:canon-ibn-sina-print-v1 p. 133}.
+
+## مطلق زہر
+جہاں تک جو جسم کو بالکل نہیں بدلتا اور بدلتا ہے، وہ مکمل زہر ہے {cite:canon-ibn-sina-print-v1 p. 133}. صرف اس لیے کہ یہ جسم کو تبدیل نہیں کرتا، اس کا مطلب یہ نہیں کہ وہ فطری حرارت سے گرم نہیں ہوتا، کیونکہ زیادہ تر زہریلے مادے اس وقت تک اثر نہیں کرتے جب تک جسم انہیں گرم نہ کرے۔ {cite:canon-ibn-sina-print-v1 p. 133}. بلکہ، اس کا مطلب یہ ہے کہ یہ اپنی قدرتی شکل میں تبدیل نہیں ہوتا؛ بلکہ یہ طاقت اور ظاہری شکل برقرار رکھتے ہوئے عمل جاری رکھتا ہے جب تک کہ یہ جسم کو خراب نہ کر دے {cite:canon-ibn-sina-print-v1 p. 133}. اور یہ مزاج کا شکار ہو سکتا ہے، اس لیے اس کی فطرت روح کے تجزیے میں اس کی خصوصیت کا تعین کرتی ہے، جیسے سانپ اور بش کا زہر۔ {cite:canon-ibn-sina-print-v1 p. 133}. اور یہ سرد بھی ہو سکتا ہے، اس لیے اس کی فطرت اس کی خاصیت طے کرتی ہے کہ وہ روح کو بجھا دے اور اسے بچھو کے زہر، ہیملاک اور ہر چیز کی طرح توہین کرے جو ٹھنڈی ہو {cite:canon-ibn-sina-print-v1 p. 133}.
+
+## ملاقات کا فعل
+اور زہر جسم سے بغیر کسی ناممکن کے مل کر کام کر سکتا ہے، جیسے سانپوں کا زہر {cite:canon-ibn-sina-print-v1 p. 133}. اور وہ یہ سب کچھ اپنے انداز میں تھوڑی سی ناممکن کے ساتھ کر سکتا ہے جیسے کوئی بش {cite:canon-ibn-sina-print-v1 p. 133}. اور جو کچھ بھی جسم کی طرف مائل ہوتا ہے، اس کے اور جسم کے درمیان ایک عمل اور جذبہ ہوتا ہے، یا تو وہ جسم سے بدلتا ہے اور اسے نہیں بدلتا، یا یہ بدلتا ہی نہیں رہتا اور بدلتا ہے {cite:canon-ibn-sina-print-v1 p. 133}.
+## پچھلا متن
 ## خلاصہ
 ابن سینا کے مطابق، مطلق زہر وہ ہے جو جسم اپنی قدرتی شکل میں تبدیل نہیں ہوتا بلکہ اپنی طاقت اور شکل کے ساتھ بغیر تبدیلی کے کام کرتا رہتا ہے جب تک جسم خراب نہ ہو جائے۔ اس کا مطلب یہ نہیں کہ یہ جسم کو فطری حرارت سے گرم نہیں کرتا، کیونکہ زیادہ تر زہر صرف جسم کے گرم ہونے کے بعد اثر کرتے ہیں {cite:canon-ibn-sina-print-v1 p.133}.
 

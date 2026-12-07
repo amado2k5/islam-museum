@@ -2,8 +2,8 @@
 id: concept/mughalat
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mughalat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/mughalat.md}
 ---
 ## خلاصہ
 زبان میں حد سے زیادہ ہونا کسی چیز کو بڑھا چڑھا کر پیش کرنا اور اس کی حد سے تجاوز کرنا ہے، اور اصطلاحات میں یہ اس سے انحراف نہیں کرتا، اور اس کے برعکس نرمی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14800}
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## حد سے زیادہ عبادت
 ایک مسلمان کو اللہ کی اطاعت میں کفایت شعاری اختیار کرنی چاہیے، زیادتی اور غفلت کے درمیان درمیانی راستہ اختیار کرنا چاہیے، اور اپنے آپ کو اتنا بوجھ نہیں ڈالنا چاہیے جتنا وہ برداشت نہیں کر سکتا۔ مسلسل ہلکا کام اطاعت میں محنت کرنے اور پھر اسے نظر انداز کرنے سے بہتر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14802} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14803}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "زیادتی" کے عنوان سے درج کیا ہے، جسے "فقہ اور اس کے اصول، پھر خاندانی فقہ، پھر شادی، پھر زکوٰہ" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "زیادہ قیمت" اور اردو میں "حد سے زیادہ ⁦(مبالغہ، مہنگائی، مہنگائی)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7332}

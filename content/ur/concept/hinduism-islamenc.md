@@ -2,8 +2,8 @@
 id: concept/hinduism-islamenc
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/hinduism-islamenc.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/hinduism-islamenc.md}
 ---
 
 
@@ -12,3 +12,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 انسائیکلوپیڈیا آف اسلامک کانٹینٹ ہندو مت کو ایک ایسا مذہب قرار دیتی ہے جو بھارت میں ابھرا اور اس کے بہت سے لوگ اس کی پیروی کرتے ہیں، اور ذکر کرتا ہے کہ اس کا کوئی مخصوص بانی نہیں اور اس کے عقائد اور رسم و رواج پندرہویں صدی قبل مسیح سے آج تک ایک طویل سفر کے دوران تشکیل پائے۔ کارڈ کے مطابق، اس کے پیروکاروں کو کثرت پرستی، روحوں کی تناسخ، اور وجود کی وحدت سے منسوب کیا گیا ہے۔ کارڈ اس مذہب کو ایک فیصلہ کن عقائدی انداز میں بیان کرتا ہے جو نہ تو میوزیم منتقل کرتا ہے اور نہ ہی اسے اپناتا ہے، اور میوزیم نے ابھی تک اپنے پیروکاروں کی آواز میں ہندو مت کی وضاحت شامل نہیں کی۔ یہ اسلامی مواد کی انسائیکلوپیڈیا کی عقائدی اور تبلیغی آواز میں بیان کی پیشکش ہے، نہ کہ میوزیم کے بیان۔ میوزیم نے ابھی تک اس موضوع کی کسی علمی ماخذ سے آزادانہ پیشکش شامل نہیں کی اور نہ ہی مصنفین کی آواز میں اس کی وضاحت کی ہے۔ {cite:islamenc 109/10438}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اور لغات اس اندراج کو "ہندو مت" کے عنوان سے درج کرتی ہے اور اسے "فرقے اور مذاہب" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "ہندومت"، اردو میں "ہندومات"، فرانسیسی میں "ہندوئزم"، ہسپانوی میں "ہندوسیہ" ⁦(ہندوئزم)⁩"، ترکی میں "ہندوزم"، اور انڈونیشین میں "ہندو" ترجمہ کیا گیا ہے۔ {cite:terminologyenc 14758}

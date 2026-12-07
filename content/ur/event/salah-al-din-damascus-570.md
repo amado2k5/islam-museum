@@ -2,9 +2,26 @@
 id: event/salah-al-din-damascus-570
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/salah-al-din-damascus-570.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/event/salah-al-din-damascus-570.md}
 ---
+## خلاصہ
+سن 0570 ہجری میں، صلاح الدین یوسف ابن ایوب نے دمشق شہر پر ربیع العوال کے سرخ میں حکومت کی۔ {cite:kamil-ibn-al-athir vol. 10 p. 65}
+
+## بادشاہ کی وجہ
+اس کی وجہ یہ تھی کہ جب نور الدین کا انتقال ہوا اور اس کا بیٹا ملک الصالح اس کے بعد حکومت کرنے لگا، تو دمشق کے شہزادوں کے معاملات غیر مستحکم ہو گئے۔ انہوں نے مصر کے حکمران صلاح الدین کو خط لکھا اور اسے حکمرانی کے لیے طلب کیا، اور ان کے رہنما شمس الدین ابن المقدم تھے۔ {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## دمشق میں داخل ہونا
+جب قاصد اس کے پاس پہنچے، تو وہ جلد ہی سات سو گھڑ سواروں کے ایک گروہ کے ساتھ روانہ ہوا، جبکہ فرانکس اس کے راستے میں تھے اور ان کی طرف کوئی توجہ نہیں دے رہے تھے، یہاں تک کہ وہ لیونٹ میں قدم رکھا اور بصرہ کی طرف روانہ ہو گیا۔ {cite:kamil-ibn-al-athir vol. 10 p. 66} ان کے پاس دس ہزار دینار تھے، اس لیے بصرہ کا مالک اپنے لیے خوفزدہ تھا۔ {cite:kamil-ibn-al-athir vol. 10 p. 66} پھر وہ دمشق گئے، جہاں کچھ سپاہی ان کے پاس آئے، ان سے ملاقات کی اور ان کی خدمت کی۔ وہ شہر میں داخل ہوئے اور اپنے والد کے گھر، جسے دار العقیق کہا جاتا تھا، میں ٹھہرے۔ {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## قلعہ
+قلعہ ایک خادم ریحان کے قبضے میں تھا، اس لیے صلاح الدین نے شہر کے قاضی اور گورنر کمال الدین ابن شہرزوری کو اس کے پاس بھیجا۔ وہ اس کے ساتھ رہا جب تک کہ اس نے قلعہ حوالے نہ کیا، اور صلاح الدین وہاں گیا اور پیسے اندر لے گئے۔ {cite:kamil-ibn-al-athir vol. 10 p. 66} اس کے باوجود، نیک بادشاہ کی اطاعت واضح تھی، اور اس کے نام پر خطبہ اور سکے بنائے گئے۔ {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## حمص اور حما
+جب ان کی سلطنت دمشق میں آباد ہوئی، تو انہوں نے اپنے بھائی سیف الاسلام تغدکین کو اپنا جانشین مقرر کیا، اور جمادہ الاول کے آغاز میں حمص کی طرف مارچ کیا۔ {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## پچھلا متن
+
 ## خلاصہ
 570 ہجری میں، صلاح الدین آیا اور بغیر کسی ضرب یا چھری کے دمشق پر قبضہ کر لیا۔ صالح اسماعیل ابن نور الدین، جو شہید، اپنے ساتھیوں کے ساتھ حلب گیا {cite:shadharat-dhahab p. 716}.
 

@@ -2,8 +2,8 @@
 id: concept/asma-al-muakhkhir
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-muakhkhir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-muakhkhir.md}
 ---
 
 ## خلاصہ
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام "المقدم - المعاخر" کو اس طرح بیان کیا گیا ہے کہ وہ چیزوں کو ان کی جگہ پر لاتا ہے، جو چاہے پیش کرتا ہے اور جو چاہے تاخیر کرتا ہے۔ اس میں الزجاج اور ابن تیمیہ کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1621}.
 
 یہ کارڈ 'المعخر' کے نام کی تعریف کرتا ہے کہ وہ ان چیزوں کو تاخیر کرتا ہے جو تاخیر کی مستحق ہوتی ہیں اور انہیں ان کی جگہ پر رکھتا ہے۔ یہ اپنے معنی میں الحلمی، ابن تیمیہ، اور السعدی کے اقوال کو ظاہر کرتا ہے {cite:islamenc 104/36283}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اینڈ ڈکشنریز اس اندراج کو "الماعظم" کے عنوان سے درج کرتی ہے اور اسے "خوبصورت ناموں" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "المختخر ⁦(دہرانے والا)⁩"، اردو میں "وہ جو پیچھے ہٹتا ہے"، ترکی میں "المواہر"، اور انڈونیشین میں "الماخ خیر ⁦(مہا منگاخیرکان)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 177112}

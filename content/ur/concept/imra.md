@@ -2,8 +2,8 @@
 id: concept/imra
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/imra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/imra.md}
 ---
 ## تعریف
 ایک شخص انسان ہوتا ہے، اور مؤنث لفظ 'عورت' ہے جس میں مؤنث 'تا' شامل کیا جاتا ہے۔ یہ حمزات ⁦(ہمزہ کو جوڑنے والی)⁩ کے ساتھ منسلک ہو کر 'امار' بن سکتا ہے، جو بالغ نام ہے، اور بعض صورتوں میں یہ خیراتی بھی ہو سکتا ہے، جیسے نوجوان عورت کے لیے وراثت۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}
@@ -15,3 +15,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - عورتوں پر مذہبی فرائض اٹھانا ضروری ہے باوجود اس کے کہ کچھ عبادات کی اقسام میں فرق ہے۔ خدا نے خاص طور پر انہیں حیض، حمل اور زچگی کا حکم دیا ہے، اس لیے اس نے ان کی عبادت کے فرائض میں آسانی کی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3385}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
 - کمزور فطرت کی وجہ سے خواتین قیادت یا عدلیہ نہیں سنبھالتیں، اور ان پر جہاد مسلط نہیں کیا جاتا، اور ان کی گواہی مرد کی گواہی سے آدھی ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
 - عورت کی تحویل مرد سے زیادہ پرانی ہوتی ہے کیونکہ اس کی نرمی اور نرمی ہوتی ہے۔ عورت کا بنیادی کام اپنے گھر، شوہر اور بچوں کی دیکھ بھال کرنا اور اپنے شوہر کی کفالت کرنا ہے چاہے وہ امیر ہو، اور مرد اس کا سرپرست ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3386}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "عورت" کے عنوان کے تحت درج کرتی ہے اور اسے "دیگر" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "عورت"، اردو میں "اورات"، اور انڈونیشین میں "پرمپوان" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 844}

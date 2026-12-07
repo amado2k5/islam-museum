@@ -2,8 +2,8 @@
 id: concept/far
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/far.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/far.md}
 ---
 
 ## زینت
@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## زہریلے مادے
 لوگ اس بات پر متفق تھے کہ تقسیم اور اسے بچھو کے ڈنک پر ڈالنا فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.635}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "ماؤس" کے طور پر درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "ماؤس"، اردو میں "گوہا"، فرانسیسی میں "سورس"، ہسپانوی میں "راتون"، اور انڈونیشین میں "ٹیکوس" ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7481}

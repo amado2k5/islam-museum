@@ -2,8 +2,8 @@
 id: concept/asma-al-muhaymin
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-muhaymin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-muhaymin.md}
 ---
 
 ## خلاصہ
@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ کارڈ نام "المحمین" کو اس شخص کے طور پر بیان کرتا ہے جو مخلوق کی حکمرانی کرتا ہے، ان کی حکمرانی کرتا ہے، اور ہر چیز کو علم سے سمیٹتا ہے۔ یہ اس کے بارے میں الخطابی، البغاوی، ابن تیمیہ، اور السعدی کی اقوال سناتی ہے، جو کہتے ہیں کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے ان کا ذکر کیا {cite:islamenc 104/1574}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "المحمین" کے عنوان سے درج کیا ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کی ہے۔ اس کا عنوان انگریزی میں "المحیمن" ⁦(تمام کنٹرولر)⁩"، اردو میں "نغبان"، ترکی میں "ال-محیمین"، اور انڈونیشین میں "ال-محیمن ⁦(مہا میمیلہرا)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176581}

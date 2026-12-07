@@ -2,8 +2,8 @@
 id: concept/arsa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/arsa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/arsa.md}
 ---
 ## خلاصہ
 زبان میں، 'آرسا' سے مراد گھر کا صحن ہے، جو بغیر عمارت کے وسیع رقبہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11549}. فقیہ اسے دو معنوں میں استعمال کرتے ہیں: 'مخصوص'، جو گھر کے گھروں کے درمیان صحن ہے، اور 'عمومی'، جو زمین کا ایک ٹکڑا ہے، چاہے وہ گھروں کے درمیان ہو یا نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11549}.
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مقامات تلاش کریں
 اعتراف، لیز، برہنہ پن، اور تقسیم میں تنازعہ کا ذکر کریں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11554}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «عرصة»، وتصنفه تحت «الفقه وأصوله، ثم فقه المعاملات، ثم الصلح وأحكام الجوار». وتترجم عنوانه إلى الإنجليزية «Courtyard/Plain»، وإلى الأردية «صحن، کشادہ کھلی جگہ جس میں کوئی عمارت نہ ہو۔ »، وإلى الفرنسية «Patio»، وإلى الإسبانية «Patio, plaza»، وإلى الإندونيسية «Halaman». {cite:terminologyenc 7425}

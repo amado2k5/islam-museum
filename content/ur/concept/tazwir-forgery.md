@@ -2,8 +2,8 @@
 id: concept/tazwir-forgery
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tazwir-forgery.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tazwir-forgery.md}
 ---
 ## خلاصہ
 جعلسازی کسی چیز کی بہتری اور اس کی وضاحت کو اس کی صفت کے خلاف پیش کرنا ہے تاکہ سننے والا غلطی سے اسے سچ سمجھے، اور یہ گواہی، اعمال، پیسے اور دستاویزات میں ممنوع ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5025} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5026}
@@ -36,3 +36,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## جعل سازی کا ثبوت
 جعل سازی جعلی شخص کے اپنے اعتراف یا کچھ جھوٹ کی ظاہری شکل سے ثابت ہوتی ہے، جیسے کسی زندہ شخص کے قتل کی گواہی دینا، یا اس وقت کسی عمل کی گواہی دینا جب وہ شخص فوت ہو چکا ہو۔ دستاویزات میں، بعض مالکی اور حنفی مکاتب کا کہنا ہے کہ اگر مدعی مدعا علیہ کے ہاتھ سے کوئی اخبار پیش کرے تو اسے نوٹریز کی موجودگی میں لکھنے پر مجبور کیا جاتا ہے؛ اگر دونوں لائنیں ملتی جلتی ہوں تو اسے ثبوت سمجھا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5034}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «تزوير»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإنجليزية «Falsification»، وإلى الأردية «تزویر، لیپا پوتی کرکے کسی چیز کو خلافِ حقیقت پیش کرنا، کھوٹ ملانا، جعلی بنانا۔ »، وإلى الفرنسية «Contrefaçon»، وإلى الإسبانية «Adulteración»، وإلى الإندونيسية «Pemalsuan». {cite:terminologyenc 3648}

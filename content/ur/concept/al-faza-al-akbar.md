@@ -2,9 +2,25 @@
 id: concept/al-faza-al-akbar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/al-faza-al-akbar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/al-faza-al-akbar.md}
 ---
+## خلاصہ
+ابن عطیہ نے سورۃ الانبیہ میں 'سب سے بڑی گھبراہٹ' کی تشریح اس عمومی اصطلاح کے طور پر کی کہ قیامت کے دن ہونے والے ہر دہشت کے لیے ایک عمومی اصطلاح ہے، گویا قیامت مجموعی طور پر سب سے بڑی دہشت ہے۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## اقوال
+ایک گروہ نے کہا کہ یہ موت کا قتل عام ہے، دوسرے نے کہا کہ یہ جہنم کے برتن کا جہنم پر گرنا ہے، دوسرے نے کہا کہ یہ آگ کے لوگوں کو آگ کا حکم ہے، اور دوسرے نے کہا کہ یہ آخری سانس کا وقت ہے۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## ابن عطیہ کی ترجیح
+انہوں نے تجویز کیا کہ یہ گھبراہٹ اس وقت ہوتی ہے جب شبہات کی تشریح کی جاتی ہے اور حادثات پیش آتے ہیں۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+ان کا موقف ہے کہ موت کے ذبح اور پلیٹ کے گرنے کا وقت اس وقت ہوا جب جنت کے لوگ جنت میں تھے، اس لیے یہ ایک واضح گھبراہٹ ہے جو جنت کے لوگوں میں سے کسی کو متاثر نہیں کرتی۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+مشک الادفر کے ٹیلے پر تین واقعات میں سنائی گئی حدیث کی کوئی اصل نہیں ہے۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+انہوں نے کہا کہ یہ آیت جب کسی مخصوص سیاق و سباق میں نازل ہوئی تو اس میں دونوں سعد آخرت کا ذکر ہے، اور علی سے روایت ہے کہ عثمان ان میں شامل تھا۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## خلاصہ
+ابن عتیہ کے مطابق سب سے بڑا خوف قیامت کے دن کے خوفناک سال میں ہوتا ہے، اور اس کے سب سے مشابہ اوقات وہ ہوتے ہیں جب شبہات اور واقعات پیش آتے ہیں، اور یہ جنت کے لوگوں کو متاثر نہیں کرتا۔ {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## پچھلا متن
 ## جائزہ
 "سب سے بڑا دہشت" سورۃ الانبیہ سے قرآنی محاورہ ہے۔ آیت میں کہا گیا ہے کہ یہ ان پر نہیں آئے گا اور فرشتے انہیں اس دن کے اعلان کے ساتھ قبول کریں گے جو ان سے وعدہ کیا گیا ہے ⁦([[passage/quran-21-103|سب سے بڑی دہشت کی آیت]])⁩ {cite:tafsir-ibn-kathir}.
 

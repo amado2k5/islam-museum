@@ -2,8 +2,8 @@
 id: concept/namimah
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/namimah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/namimah.md}
 ---
 ## خلاصہ
 لسانیات میں، افواہ لوگوں کے درمیان اختلاف پیدا کرنے کی کوشش ہے، اور اصطلاحات میں، یہ تقریر بولنے والے سے دوسرے کو بگاڑ کی صورت میں منتقل کرنا ہے۔ فقہاء کے مطابق، یہ قرآن، سنت اور اتفاق رائے میں ممنوع ایک بڑا گناہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16201} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16202}
@@ -59,3 +59,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 گپ شپ کارڈ کو لوگوں کے الفاظ کو ایک دوسرے تک اس طرح منتقل کرنے کے طور پر تعریف کیا جاتا ہے جو آپس میں فساد کا باعث بنتا ہے۔ یہ وہ چیزیں بھی ظاہر کرتا ہے جو ظاہر نہیں ہوتیں، چاہے وہ گفتار ہو، تحریر ہو، علامت ہو یا اشارے سے۔ اس میں ذکر ہے کہ اس کی مذمت قرآن اور نبی کی زبان میں ذکر ہے۔ {cite:islamenc 114/22505}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "گوسپ" کے طور پر درج کیا ہے اور اسے "دیگر" کے زمرے میں رکھا ہے۔ اس کا عنوان انگریزی میں "ٹیل بیئرنگ"، اردو میں "چگل خوری"، اور انڈونیشین میں "آدو ڈومبا" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7106}

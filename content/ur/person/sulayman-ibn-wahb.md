@@ -2,8 +2,8 @@
 id: person/sulayman-ibn-wahb
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sulayman-ibn-wahb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/sulayman-ibn-wahb.md}
 ---
 ## جائزہ
 سلیمان ابن وهب، عباسی دور کے سیکرٹری اور وزیر، جن کا ذکر المسعودی نے مروج الذهب میں کیا {cite:muruj-al-dhahab p.560}.
@@ -13,3 +13,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## وفات
 المسعودی کے مطابق، وہ 270 ہجری میں وفات پا گئے اور سعید سے پہلے حملہ آوروں کے آخری وزیر تھے {cite:muruj-al-dhahab p.579}.
+
+## "العلم" سے
+
+الزرکالی انہیں اپنے دور کے ادب، عقل اور علم میں فخر اور لیونٹ و عراق میں تحریر و تخلیق کے گھر میں شمار کرتے ہیں۔ {cite:al-aalam vol. 3 p. 137} انہوں نے چودہ سال کی عمر میں المأمون کو خط لکھا۔ {cite:al-aalam vol. 3 p. 137}
+
+اس نے وزیر مقرر کیا جو خدا کی رہنمائی میں تھا، پھر خدا پر بھروسہ کرنے والے کو مقرر کیا، اور موفد باللہ نے اسے سرزنش کی، قید کر دیا، اور وہ اس کی تحویل میں فوت ہو گیا۔ {cite:al-aalam vol. 3 p. 137} ان کے پاس رسائل کا مجموعہ ہے۔ {cite:al-aalam vol. 3 p. 137}

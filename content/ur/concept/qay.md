@@ -2,8 +2,8 @@
 id: concept/qay
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/qay.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/qay.md}
 ---
 ## خلاصہ
 زبان میں، قے لفظی جڑ 'qāʿ' سے ماخوذ ہے، پھر اسے نکالے گئے کھانے کے لیے استعمال کیا جاتا تھا۔ تکنیکی اصطلاحات میں، یہ وہ کھانا ہے جو معدے میں بیٹھنے کے بعد باہر آتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13102}. فقیہ اس اور 'قلس' میں فرق کرتے ہیں، جو وہ چیز ہے جو گلے سے منہ کے ساتھ یا نیچے نکلتی ہے، باقی نہیں رہتی؛ اگر واپس آتی ہے تو قے ہوتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13102}. یہ مضمون قے کی پاکیزگی اور ناپاکی، اور اس کے وضو، دعا اور روزہ پر اثرات پر بات کرتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13102}.
@@ -32,3 +32,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## مقامات تلاش کریں
 مصنف وضو کے احکامات کی تفصیل دیتے ہوئے 'وضو' کے اندراج کا حوالہ دیتا ہے، اور روزے کے احکامات میں 'روزے' کے داخلے کا حوالہ دیتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13105} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13107}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "الٹی" کے طور پر درج کیا ہے اور اسے "دیگر" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "الٹی"، اردو میں "قے" ⁦(التی)⁩"، فرانسیسی میں "وومیسمنٹ، وومیسور" اور انڈونیشین "منطاح" میں ترجمہ کیا گیا ہے۔ {cite:terminologyenc 7471}

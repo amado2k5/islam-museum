@@ -2,10 +2,21 @@
 id: concept/aghlajun
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/aghlajun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/aghlajun.md}
 ---
+## خلاصہ
+اگلاجون قانون کی دوسری کتاب کے الفاظ سے ایک مواد ہے، جو دوسرے جملے کے حرف 'الف' میں پایا جاتا ہے {cite:canon-ibn-sina-print-v1 p. 356}. کتاب میں اسے بھارت اور مغربی ممالک سے لائے گئے لکڑی کے طور پر بیان کیا گیا تھا {cite:canon-ibn-sina-print-v1 p. 356}. اور تفتیش کار کے حاشیے میں، یہ لکڑی کا عود ہے {cite:canon-ibn-sina-print-v1 p. 356}.
 
+## ماہیت
+انہوں نے اس کی نوعیت کے بارے میں کہا کہ یہ سخت، دھبے دار، خوشبودار اور چمڑے کی طرح مختلف رنگوں میں رنگی ہوتی ہے {cite:canon-ibn-sina-print-v1 p. 356}.
+
+## زیورات اور لوبان
+سجاوٹ میں ذکر تھا کہ اگر اسے پکانے کے دوران چبایا جائے یا دھویا جائے تو ذائقہ مزیدار ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p. 356}. یہ ایک اسپیکٹرل شکل اختیار کر سکتا ہے جو پورے جسم کو ڈھانپ کر اپنی خوشبو پھیلا سکتی ہے {cite:canon-ibn-sina-print-v1 p. 356}. اسے کنڈرگارٹن کی بجائے باجرہ میں بھی استعمال کیا جا سکتا ہے۔ {cite:canon-ibn-sina-print-v1 p. 356}.
+
+## خوراک اور شیک کے اعضاء
+انہوں نے خوراکی اعضاء کے بارے میں کہا کہ اگر کوئی متقال کے اصل وزن سے پانی پیتا ہے تو یہ معدے کی چپچپاہٹ کو روکتا ہے اور جگر کے درد میں فائدہ مند ہوتا ہے {cite:canon-ibn-sina-print-v1 p. 356}. انہوں نے شیک آرگنز میں کہا کہ اسے پینا آنتوں کے زخموں اور کولک کے لیے فائدہ مند ہے، جس کی تصدیق ڈائیوسکورائڈز سے ہوتی ہے {cite:canon-ibn-sina-print-v1 p. 356}.
+## پچھلا متن
 ## ماہیت اور انتخاب
 لکڑی جو بھارت اور مغربی زمینوں سے لائی گئی ہو۔ سخت، دھبے دار اور خوشبودار خوشبو والی، جس کی چھال جلد جیسی ہے اور مختلف رنگوں کی خصوصیت رکھتی ہے {cite:canon-ibn-sina-print-v1 p.356}.
 

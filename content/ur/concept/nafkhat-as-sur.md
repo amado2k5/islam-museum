@@ -2,10 +2,28 @@
 id: concept/nafkhat-as-sur
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/nafkhat-as-sur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/nafkhat-as-sur.md}
 ---
+## خلاصہ
+الطنطاوی نے درمیانی تفسیر میں سورۃ المؤمنون میں "شیپور بجانا" کا ذکر کیا، جس میں اس کے مطلوبہ معنی اور نتائج واضح کیے گئے۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
 
+## پھونک مارنے سے کیا مراد ہے
+انہوں نے کہا کہ ٹائروں میں پھونکنا اس دوسری پھونک کی طرف اشارہ کرتا ہے جس میں قیامت اور قیامت واقع ہوتی ہے۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+یہ بھی کہا جاتا ہے کہ یہ وہ پہلی سانس ہے جس پر خدا مردوں کو زندگی دیتا ہے۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+انہوں نے کہا کہ تصاویر ایک ایسی مشین ہیں جو اپنی شکل خدا تعالیٰ کو سونپتی ہیں۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## مہنگائی کے بعد
+انہوں نے کہا کہ اگر اسرافیل بگل بجاتا ہے تو اس وقت لوگوں کے درمیان کوئی رشتہ داری یا حساب کتاب نہیں ہوگا جو ان کے فائدے میں ہو، کیونکہ اس کے لیے ایمان اور نیک اعمال کو فائدہ پہنچتا ہے۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+انہوں نے ذکر کیا کہ وہ ایک دوسرے سے سوال نہیں کرتے کیونکہ خوف کی شدت اور گھبراہٹ کی گرفت ہوتی ہے، پھر جب خدا اجازت دیتا ہے تو وہ کسی اور موقع پر سوال کرتے ہیں۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## پھونکنے کے بعد حساب کتاب
+انہوں نے کہا کہ حساب کا وقت بگل بجانے کے بعد آتا ہے؛ جو اپنے نیک اعمال کا ترازو تولتا ہے وہ کامیاب ہوتا ہے، اور جو ترازو کھو دیتا ہے وہ خود کو نقصان پہنچاتا ہے۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## خلاصہ
+الطنطاوی کے نزدیک بگل بجانا قیامت کا دھماکہ ہے؛ وہاں نسب کے رشتے بے کار ہیں، لیکن ایمان اور نیک اعمال بے کار ہیں۔ پھر حساب آتا ہے اور اعمال کا وزن کیا جاتا ہے۔ {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## پچھلا متن
 ## جائزہ
 سنی ذرائع میں بگل بجانے سے یوم قیامت کا آغاز ہوتا ہے: پہلی تعریف کا وار اور دوسری ضرب نشاۃ ثانیہ کی {cite:sahih-muslim}.
 

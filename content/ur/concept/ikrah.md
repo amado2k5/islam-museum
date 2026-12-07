@@ -2,8 +2,8 @@
 id: concept/ikrah
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ikrah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/ikrah.md}
 ---
 ## تعریف
 لسانی طور پر جبر، یعنی کسی شخص کو وہ کام کرنے پر مجبور کرنا جو اسے ناپسند ہو۔ قانون دانوں کی اصطلاحات میں: ایک ایسا عمل جو کوئی شخص دوسروں کے ساتھ کرتا ہے اور اس کی رضامندی کو منسوخ کرتا ہے یا اس کے انتخاب کو خراب کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3237}
@@ -63,3 +63,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## لڑکے کو قتل کرنے پر مجبور کرنا
 حنفیوں کے مطابق، بچے کو آلہ سمجھا جاتا ہے، اس لیے اس پر کوئی قصہ یا خون کا پیسہ نہیں ہوتا، اور قصاص جبر کے لیے ہوتا ہے۔ مالکیوں کا ماننا تھا کہ قصہ جبری شخص کے لیے ہے اور خون کی رقم کا آدھا حصہ بچے کی عقیلہ پر ہوتا ہے۔ شافعی ممتاز اور دوسرے میں فرق کرتے ہیں، اور حنبلی جبر کے لیے قصاء کا تقاضا کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3251}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "جبر" کے عنوان سے درج کیا ہے، جسے "عقیدہ، پھر نام اور احکام، اور پھر اسلام کے منسوخ کرنے والوں" کے تحت درجہ بند کیا گیا ہے۔ اس کا عنوان انگریزی میں "جبر/مجبوری"، اردو میں "زور زبردستی"، فرانسیسی میں "Contrainte"، ہسپانوی میں "Coerción"، اور انڈونیشین میں "Pemaksaan" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 645}

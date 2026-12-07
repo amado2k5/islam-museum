@@ -2,8 +2,8 @@
 id: concept/tarada-invoking-pleasure
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/tarada-invoking-pleasure.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/tarada-invoking-pleasure.md}
 ---
 ## خلاصہ
 اطمینان کی تلاش لذت کی تلاش ہے، اور یہ اس شخص کو پکار کر ظاہر ہوتی ہے جو اللہ کی رضا کی یاد دلاتا ہے۔ اس کا حکم اس بات پر منحصر ہوتا ہے کہ کون اس کا ذکر کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4967} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## تحفظ
 صحابہ، پیروکاروں، علما اور دیگر نیک علما سے تسکین حاصل کرنے کا ریکارڈ برقرار رکھنا چاہیے، اور اسے دہرانے سے تھکنا نہیں چاہیے۔ جو شخص صحابہ کا ذکر سنتا ہے وہ ان سے خوش ہو، اور یہ بات خطبے کے باب میں تفصیل سے بیان کی گئی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4968}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو 'اطمینان' کے عنوان سے درج کیا ہے، اور اسے 'عقیدہ، پھر صحابہ' کے تحت درجہ بند کیا ہے۔ اس کا عنوان اردو میں 'براہ کرم، کامیابی کی خوشی، خوشی کا اطمینان'، فرانسیسی میں 'Demande d'Agrément'، ہسپانوی میں 'Complacencia'، اور انڈونیشین میں 'Memohon keridaan' کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 3632}

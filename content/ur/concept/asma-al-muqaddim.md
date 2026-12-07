@@ -2,8 +2,8 @@
 id: concept/asma-al-muqaddim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-muqaddim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-muqaddim.md}
 ---
 
 ## خلاصہ
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 کارڈ میں نام "المقدم - المعاخر" کو اس طرح بیان کیا گیا ہے کہ وہ چیزوں کو ان کی جگہ پر لاتا ہے، جو چاہے پیش کرتا ہے اور جو چاہے تاخیر کرتا ہے۔ اس میں الزجاج اور ابن تیمیہ کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1621}.
 
 کارڈ میں 'المقدم' کا نام اس طرح بیان کیا گیا ہے کہ وہ چیزوں کو ان کی جگہ پر لے آتا ہے، جو چاہے پیش کرتا ہے اور جو چاہے تاخیر کرتا ہے۔ یہ ابن تیمیہ، ابن القائم، اور السعدی کے اقوال بیان کرتا ہے {cite:islamenc 104/36284}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "المقدیم" کے طور پر درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "المقدم ⁦(آگے بڑھنے والا)⁩"، اردو میں "آگے بڑھتے ہوئے پیش قدم"، ترکی میں "المقدم" اور انڈونیشین میں "المقدم ⁦(مہا مندہولوکان)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 177118}

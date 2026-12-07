@@ -2,8 +2,8 @@
 id: person/muhammad-al-tahir-ibn-ashur
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-al-tahir-ibn-ashur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/muhammad-al-tahir-ibn-ashur.md}
 ---
 
 # محمد الطاہر بن عاشور
@@ -42,3 +42,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں لکھا ہے کہ محمد الطاہر ابن عاشور نے شریعت، زبان اور ادب کے علوم میں مہارت حاصل کی، فرانسیسی زبان پر عبور حاصل کی، دمشق اور قاہرہ میں عربی زبان اکیڈمی کے رکن رہے، تدریس، عدلیہ اور فتوے جاری کرنے کے عہدے سنبھالے، مسجد الزیتونہ کے شیخ مقرر ہوئے، اور درجنوں کتابیں تصنیف کیں جن میں ان کی تفسیر 'التحریر و التنوویر' اور 'مقصود الشریعہ' شامل ہیں۔ اس میں ان کے دوست محمد الخضر حسین کی فصاحت، علم اور اخلاقیات کی تعریف کی گئی اور ان کی وفات کو 1393 میں قرار دیا گیا۔ {cite:islamenc 108/10282}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اور لغات اس اندراج کو "محمد الطہیر ابن عاشور" کے طور پر درج کرتی ہے اور اسے "معززین" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "محمد ابن الطاهر ابن عاشور" اور اردو میں "محمد طاہر بن عاشور" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 64753}

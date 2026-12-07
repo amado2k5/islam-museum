@@ -2,8 +2,8 @@
 id: person/fakhr-al-dawla
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/fakhr-al-dawla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/fakhr-al-dawla.md}
 ---
 ## خلاصہ
 فخر الدولة ابن رکن الدولہ ایک بیہی امیر تھے جن کا ذکر السیوطی نے کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.627}
@@ -22,3 +22,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ابن العماد ابن الجوزی سے 'شذور العقود' میں روایت کرتے ہیں کہ وہ رے کے ایک قلعے میں وفات پا گئے، اور خزانے کی چابیاں ان کے بیٹے کے پاس تھیں، جو وہاں نہیں آیا، اس لیے انہیں کفن نہیں ملا، اس لیے انہوں نے قلعے کے نیچے مسجد سے ایک لباس خریدا اور اس میں لپیٹ دیا۔ {cite:shadharat-dhahab vol. 4 p. 466} ذکر ہے کہ انہوں نے دو ہزار آٹھ لاکھ پینسٹھ ہزار دینار چھوڑے، اور ان کے خزانے میں چودہ ہزار پانچ سو سکے تھے جن کی قیمت ایک ہزار ہزار دینار کے جواہرات، یاقوت، موتی، بلخش اور ہیرے تھے۔ {cite:shadharat-dhahab vol. 4 p. 466}
 
 وہ مزید کہتا ہے کہ سپاہیوں نے اختلاف کیا اور اس پر کام کیا جب تک کہ وہ آرام نہ کر گیا، جس کی وجہ سے اس کی لاش کی بو آ گئی، اس لیے وہ اس کے قریب نہیں آ سکے، اس لیے اس نے رسیوں کو باندھ کر دور سے قلعے کی سیڑھیوں سے نیچے گھسیٹا جب تک کہ وہ کاٹ نہ دی گئی۔ {cite:shadharat-dhahab vol. 4 p. 466} ان کی وراثت میں، جیسا کہ ابن الجوزی سے ملتا ہے، چاندی کے برتن تین ہزار آدمی، فرنیچر کے تین ہزار وزن، ہتھیاروں کے دو ہزار وزن، اور فرنیچر کے وزن دو ہزار پانچ سو وزن تھے۔ {cite:shadharat-dhahab vol. 4 p. 467}
+
+## 'نمایاں شخصیات کی موت' سے
+## ان کی سوانح حیات
+فخر الدولہ سال 341 ہجری میں پیدا ہوئے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 232}
+
+## وفات
+فخر الدولہ 387 ہجری میں شعبان میں وفات پا گئے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 232}

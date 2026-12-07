@@ -2,19 +2,23 @@
 id: concept/hay-a-fiqh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/hay-a-fiqh.md}
 ---
 ## خلاصہ
-ہیئت لغت میں اس ظاہری حالت کو کہتے ہیں جس پر کوئی چیز ہو، خواہ محسوس ہو یا معقول۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16574} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16575}
+زبان میں، شکل وہ ظاہری حالت ہے جس میں کوئی چیز موجود ہے، چاہے وہ محسوس ہو یا معقول۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16574} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16575}
 
-## شافعیہ کے نزدیک نماز کے اعمال
-شافعیہ نماز کے اعمال کو ارکان، ابعاض ⁦(جن کی تلافی سجدہ سہو سے ہوتی ہے)⁩ اور ہیئات میں تقسیم کرتے ہیں، جن کی تلافی سجدہ سہو سے نہیں ہوتی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16575} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16576}
-نماز کو انسان سے تشبیہ دی گئی ہے: رکن سر کی طرح، شرط زندگی کی طرح، بعض اعضا کی طرح اور ہیئت بال کی طرح۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16576}
+## شافعیوں کے مطابق نماز کے اقسام
+شافعیوں کے مطابق، نماز کے اعمال ستونوں میں تقسیم کیے جاتے ہیں، کچھ جو بھول جانے کی سجدہ کی وجہ سے مجبور کیے جاتے ہیں، اور کچھ اس پر مجبور نہیں ہوتے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16575} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16576}
+دعا کو انسان سے تشبیہ دی جاتی ہے: ستون اس کے سر کی طرح ہے، حالت اس کی زندگی کی طرح ہے، کچھ اس کے اعضا کی طرح ہے، اور شکل اس کے بالوں کی طرح ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16576}
 
-## ہیئات کی مثالیں
-شافعیہ کے نزدیک ہیئات پندرہ سے زیادہ ہیں، جن میں تکبیرِ تحریمہ، رکوع اور رکوع سے اٹھنے پر ہاتھ اٹھانا، دایاں ہاتھ بائیں پر رکھنا، قراءت سے پہلے تعوذ، آمین، رکوع و سجود کی تسبیح، اور نشست کی ہیئتیں شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16576} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16577} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16578}
-حنابلہ ہیئات میں ان امور کو شمار کرتے ہیں جو طریقے سے متعلق ہیں، جیسے انگلیاں ملانا، دایاں ہاتھ بائیں پر رکھنا، سجدے کی جگہ پر نظر رکھنا اور ٹھہر ٹھہر کر قراءت کرنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16579} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16580}
+## جسموں کی مثالیں
+شافعیوں کے مطابق، یہ صورتیں پندرہ سے زیادہ خصوصیات سے زائد ہیں، جن میں احرام کی تکبر کھولتے وقت ہاتھ اٹھانا، سجدہ کرنا، اور پاؤں اٹھانا، دائیں ہاتھ کو بائیں ہاتھ پر رکھنا، تلاوت سے پہلے پناہ لینا، تلاوت سے پہلے پناہ لینا، نماز پڑھنا، سجدہ اور سجدہ میں اللہ کی تسبیح کرنا، اور اسے چھوڑ کر رکھنا شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16576} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16577} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16578}
+حنبلی کو صحیح طریقے سے متعلق صورتوں میں شمار کیا جاتا ہے، جیسے انگلیاں موڑنا، دائیں ہاتھ کو بائیں ہاتھ پر رکھنا، سجدہ کرنے کی جگہ دیکھنا، اور تلاوت ⁦(تارتیل)⁩ پڑھنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16579} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16580}
 
-## ذوی الہیئات کی تعزیر
-جمہور فقہاء دین اور صلاح والے ذوی الہیئات کی سزا میں تخفیف کے قائل ہیں، اس حدیث پر اعتماد کرتے ہوئے کہ «ذوی الہیئات کی لغزشیں معاف کر دو سوائے حدود کے»۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16580} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16581}
-بعض کے نزدیک پہلی بار نصیحت کی جائے گی اور تعزیر نہیں ہوگی، جبکہ شافعیہ میں ابن عبد السلام کے نزدیک ذوی الہیئات کو سزا ہی نہیں دی جائے گی، اور اذرعی نے اس سے اختلاف کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16581} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16584}
+## تعزیر حکام کے مالکان کو
+زیادہ تر فقہاء نے حدیثہ کی بنیاد پر اتھارٹی رکھنے والوں پر بوجھ کم کر دیا ہے، جو کہ مذہب اور راستبازی کے لوگ ہیں: "اختیار رکھنے والوں کو ان کی رکاوٹوں سے نکالو سوائے قانونی حدود کے۔" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16580} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16581}
+کچھ نے کہا کہ وہ ابتدا میں نصیحت کرتے ہیں لیکن 'آذر' نہیں ہوتے، اور شافعیوں کے ابن عبدالسلام کا خیال ہے کہ ظاہری حالت میں شخص کو بالکل سزا نہیں دی جاتی، اور الاضرائی نے اس سے اختلاف کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16581} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16584}
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "جسم" کے عنوان سے درج کرتی ہے اور اسے "دیگر" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "ظاہری شکل"، اردو میں "شکل، حالت، معیار"، فرانسیسی میں "دلکش"، ہسپانوی میں "Aspecto, figura" اور انڈونیشین میں "Keadaan" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 6728}

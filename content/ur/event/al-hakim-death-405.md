@@ -2,9 +2,20 @@
 id: event/al-hakim-death-405
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-hakim-death-405.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/event/al-hakim-death-405.md}
 ---
+## خلاصہ
+الحکیم آٹھویں صفر کو سال 0405 ہجری میں وفات پا گئے۔ {cite:tarikh-islam-dhahabi p. 129} وہ پیر، ربیع الاول کے تیسرے دن، سال 0321 ہجری میں پیدا ہوئے۔ {cite:tarikh-islam-dhahabi p. 122}
+
+## کبوتر کی خبر
+حکمران غسل خانے میں داخل ہوا، نہایا اور باہر آیا، پھر کہا: آہ، اور اس کی روح اس وقت لے لی گئی جب وہ تھکا ہوا تھا، ابھی اپنی قمیض نہیں پہنے ہوئے تھا۔ {cite:tarikh-islam-dhahabi p. 130} انہیں بدھ کی نماز عصر کے بعد دفن کیا گیا، اور جج ابو بکر الجیری نے ان کی نماز جنازہ ادا کی۔ {cite:tarikh-islam-dhahabi p. 130}
+
+## اپنے ہم عصر افراد کے اقوال
+الخطیب نے کہا کہ وہ قابل اعتماد ہیں، ان کی پہلی سماعت سال 0330 ہجری میں ہوئی، اور وہ شیعہ مذہب کی طرف مائل تھے۔ {cite:tarikh-islam-dhahabi p. 127} السلیمی نے کہا کہ ابن البے ان سے زیادہ حفظ شدہ ہیں، اور انہوں نے ابو علی النصبوری اور ابن عضدہ کے علاوہ کوئی حدیث نہیں دیکھی۔ {cite:tarikh-islam-dhahabi p. 129} عبدالغفیر نے کہا کہ وہ قابل تعریف زندگی گزارے اور اپنے وقت میں کسی کو نہیں چھوڑا۔ {cite:tarikh-islam-dhahabi p. 128} الذاہبی نے کہا کہ الخلیلی اپنی موت کے بارے میں غلط فہمی میں تھے، جیسا کہ انہوں نے اس کا ذکر سن 0403 ہجری میں کیا۔ {cite:tarikh-islam-dhahabi p. 126} ابو حازم العبداوی نے کہا کہ انہوں نے حکیم کو کہتے سنا: میں نے زمزم کا پانی پیا اور اللہ سے دعا کی کہ مجھے اچھی تخلیق عطا فرمائے۔ {cite:tarikh-islam-dhahabi p. 129}
+
+## پچھلا متن
+
 ## خلاصہ
 گورنر منگل کو، سال چار سو پچاس سال کی تیسری صفر، نیشاپور میں انتقال کر گئے؛ وہ غسل خانے میں داخل ہوئے، نہائے اور باہر آئے، پھر 'آہ' کہا، اور ان کی روح نے انہیں لے لیا جب وہ تھکے ہوئے تھے، ابھی اپنی قمیض نہیں پہنے ہوئے تھے۔ انہیں بدھ کو عصر کی نماز کے بعد دفن کیا گیا، اور جج ابو بکر الجیری نے ان پر نماز پڑھائی۔ {cite:wafayat-ayan} {cite:tarikh-islam-dhahabi pp. 129-130}.
 

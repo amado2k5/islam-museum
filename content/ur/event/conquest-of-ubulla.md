@@ -2,9 +2,27 @@
 id: event/conquest-of-ubulla
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-ubulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/event/conquest-of-ubulla.md}
 ---
+## خلاصہ
+سن 0014 ہجری میں، عمر عتبہ ابن غزوان کو بصرہ بھیجا گیا، جہاں قطبہ بن قطادہ الصدوسی تعینات تھے۔ {cite:kamil-ibn-al-athir vol. 2 p. 316}
+قطبہ نے عمر کو اپنی جگہ کے بارے میں خط لکھا۔ عمر نے اسے خط لکھا کہ وہ رک جائے اور محتاط رہے، اور شریح ابن عامر کو اس کے پاس بھیجا۔ وہ بصرہ گیا، جہاں قطبہ تھا، اور اہواز گیا یہاں تک کہ وہ دارس پہنچا، جہاں مسلح غیر عرب مارے گئے۔ {cite:kamil-ibn-al-athir vol. 2 p. 316}
+
+## صوبہ اطبہ
+عمر نے عتبہ ابن غزوان کو بھیجا اور کہا: "اے عتبہ، میں نے تمہیں ہندوستان کی سرزمین میں مقرر کیا ہے، جو دشمن کے علاقوں میں سے ایک ہے۔" انہوں نے العلاء ابن حضرمی کو خط لکھا کہ وہ تمہیں عرفہ ابن حرثمہ فراہم کرے۔ {cite:kamil-ibn-al-athir vol. 2 p. 316}
+اس نے حکم دیا کہ اللہ کی طرف پکارے؛ جو جواب دے اسے قبول کرے، اور جو انکار کرے وہ جزیہ ادا کرے؛ ورنہ یہ تلوار ہے۔ {cite:kamil-ibn-al-athir vol. 2 p. 317}
+
+## الفرات اور العبلا
+عتبہ نے چراگاہ تک مارچ کیا، پھر چھوٹے پل تک پہنچا اور گھوڑے سے اتر گیا۔ فرات کے مالک نے ان کی خبر سنی اور چار ہزار کے ساتھ آیا۔ عتبہ نے دوپہر کے بعد ان سے لڑائی کی جب پانچ سو تھے، اور اس نے سب کو مار ڈالا سوائے فرات کے مالک کے، جس نے اسے قیدی بنا لیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 317}
+اس کے بعد وہ بصرہ میں آباد ہو گئے اور تقریبا ایک ماہ قیام کیا، جہاں العبلا کے لوگ روانہ ہوئے۔ اس کے پاس پانچ سو دیواریں تھیں جو اس کی حفاظت کرتی تھیں اور یہ چین سے آنے والے جہازوں کے لیے بندرگاہ کے طور پر کام کرتا تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 318}
+عتبہ نے ان سے لڑائی کی اور انہیں شکست دی یہاں تک کہ وہ مدینہ میں داخل ہو گئے۔ اللہ نے فارسیوں کے دلوں میں خوف پیدا کیا، تو وہ مدینہ چھوڑ کر روشنی لے گئے، پانی پار کیا، اور مسلمان اس میں داخل ہوئے اور سامان، ہتھیاروں اور قیدیوں سے مارے گئے۔ {cite:kamil-ibn-al-athir vol. 2 p. 318}
+
+## مسجد اور نوزائیدہ
+پھر وہ روزگار کے شہر میں آباد ہوئے، مسجد کی جگہ کو نشان زد کیا اور اسے سرکنڈوں سے تعمیر کیا۔ وہاں پیدا ہونے والا پہلا بچہ عبدالرحمن ابن ابی بکرا تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 318}
+
+## پچھلا متن
+
 ## جائزہ
 البلدوری بیان کرتے ہیں کہ [[person/utba-ibn-ghazwan|عتبہ بن غزوان]] غار [[place/ubulla|العبولہ]] اس نے اسے زبردستی قبضے میں لے لیا۔ اس نے عمر کو لکھا کہ یہ بحرین، عمان، بھارت اور چین کی بندرگاہ ہے، اور یہ خط نفع ابن الحارث الثقافی کے ساتھ بھیجا۔ {cite:futuh-buldan-maarif-1407}
 

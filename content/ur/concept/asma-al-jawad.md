@@ -2,12 +2,15 @@
 id: concept/asma-al-jawad
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/concept/asma-al-jawad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-jawad.md}
 ---
 
 ## خلاصہ
-الجواد: خداتعالیٰ کے ناموں میں سے ایک، جسے انسائیکلو پیڈیا آف اسلامک کنٹینٹ کارڈ کے ذریعہ بیان کیا گیا ہے کہ وہ بہت زیادہ دیتا ہے، جس کا دینا تمام مخلوقات پر محیط ہے {cite:islamenc 104/1631}۔
+الجواد: اللہ تعالیٰ کے ناموں میں سے ایک نام، جسے اسلامی مواد کے انسائیکلوپیڈیا کارڈ کے مطابق تمام مخلوقات کو دینے میں ماہر قرار دیا جاتا ہے {cite:islamenc 104/1631}.
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ میں "الجواد" کے نام کی تعریف کی گئی ہے جو کثرت سے دیتا ہے، جس کا دینا تمام مخلوقات پر محیط ہے، اور اس کے معنی کے بارے میں ابن تیمیہ، ابن القیم اور السعدی کا حوالہ دیا گیا ہے۔ اس کا کہنا ہے کہ علماء کی ایک جماعت نے اسے خوبصورت ناموں میں شمار کیا اور اس میں ابن مندہ، ابن تیمیہ، ابن القیم، السعدی اور ابن عثیمین کے نام شامل ہیں {cite:islamenc 104/1631}۔
+کارڈ میں نام 'الجواد' کو ایک ایسی سخاوت قرار دیا گیا ہے جس کی عطیات تمام مخلوقات میں عام ہے۔ اس میں ابن تیمیہ، ابن القیم، اور السعدی کا حوالہ دیا گیا ہے، جس میں کہا گیا ہے کہ ایک گروہ علماء ان کے دشمن ہیں اور سب سے خوبصورت ناموں میں شامل ہیں، جن میں ابن مندہ، ابن تیمیہ، ابن القییم، السعدی، اور ابن عثیمین شامل ہیں {cite:islamenc 104/1631}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الجواد" کے عنوان سے درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الجواد ⁦(مہربان)⁩"، اردو میں "سخی"، ترکی میں "ال-جواد"، اور انڈونیشین میں "الجواد ⁦(مہادرمیوان)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176757}

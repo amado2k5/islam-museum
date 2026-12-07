@@ -2,9 +2,27 @@
 id: concept/seeds-grain
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/concept/seeds-grain.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/seeds-grain.md}
 ---
+## خلاصہ
+ہینڈل [[person/al-tabari|الطبری]] سورۃ الانعم میں "محبت اور بیجوں کا جدا" ہے، جہاں انہوں نے جدائی کا مطلب واضح کیا اور پھر آراء کو ترجیح دی۔ {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+
+## ڈان کا مطلب
+اس نے فرمایا: اس نے دانے کو دانے کے کان سے چیر دیا، اور دانے کو کھجور کے درخت سے، اور واقعی اللہ نے اسے چیر کر چیر دیا، اور جو اس سے اگتا تھا اسے بنایا۔ {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+دوسروں نے کہا کہ 'فلیک' کا مطلب 'خالق' ہے، جبکہ دوسروں نے کہا کہ یہ وہ تقسیم ہے جو دانہ اور گندم میں ظاہر ہوتی ہے۔ {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+الطبری نے کہا کہ اس کا مطلب یہ تھا کہ وہ اناج کو پودے سے الگ کرتا ہے، اور بیج پودوں اور درختوں سے۔ {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+انہوں نے کہا کہ 'اللہ نے کچھ تقسیم کیا' کی تخلیق کے طور پر عربی زبان میں تشریح نہیں ہے۔ {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+
+## الزمخشری میں
+اس نے کہا [[person/al-zamakhshari|الزمخشری]] اس کا مطلب اناج اور بیجوں کو پودوں اور درختوں کے ساتھ تقسیم کرنا ہے۔ {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+مجاہد نے روایت کی کہ ان کا مطلب دانہ اور گندم کے دو حصے تھے۔ {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+انہوں نے کہا کہ 'زندہ اور مردہ سے نکلنے کا راستہ' جانور کی مرضی اور سپرم، انڈے، اناج اور نیوکلیائی سے نشوونما ہے۔ {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+
+## خلاصہ
+الطبری کے لیے، اناج اور بیج پودوں اور درختوں سے جدا ہوتے ہیں، تخلیق کے معنی میں نہیں، جو الزمخشری نے بھی منتخب کیا تھا، جنہوں نے اسے مردوں میں زندہ لوگوں کو زندہ کرنے کے مترادف سمجھا۔ {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+
+## پچھلا متن
 ## خلاصہ
 محبت اور مرکزیات وہ الفاظ ہیں جنہیں ال-انعام کی آیت میں یکجا کیا گیا ہے [[passage/quran-6-95|الانعام 95]]، جہاں قرآن خدا کے محبت اور ارادوں میں عمل کو تقسیم کرنے کے طور پر بیان کرتا ہے۔ اپنی تشریح میں، یہ پیش کرتا ہے [[person/al-tabari|الطبری]] میں [[work/jami-al-bayan|مسجد البیان]] 'فلق' کے معنی کے بارے میں تین آراء ہیں، جن میں سے ایک ترجیحی ہے، اور وہ پیش کرتا ہے [[person/al-zamakhshari|الزمخشری]] میں [[work/al-kashshaf|ٹارچ]] 'فلق' کا مطلب اور زندہ لوگوں کے مردوں سے ابھرنے سے اس کا تعلق۔ {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
 

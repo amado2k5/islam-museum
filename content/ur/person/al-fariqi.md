@@ -2,8 +2,8 @@
 id: person/al-fariqi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-fariqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/al-fariqi.md}
 ---
 ## خلاصہ
 ابو علی الحسن ابن ابراہیم الفاریقی الشافعی الازدی؛ انہوں نے پہلے ابو عبداللہ محمد الکزرونی کے ساتھ کام کیا، پھر بغداد چلے گئے، جہاں انہوں نے شیخ ابو اسحاق الشیرازی ⁦(جو المتحدہ کے مصنف تھے)⁩ اور ابو نصر ابن الصباغ ⁦(الشامل)⁩ کے مصنف کے تحت تعلیم حاصل کی۔ انہوں نے واسط میں قاضی کے طور پر خدمات انجام دیں، زاہد اور پرہیزگار تھے، اور مبلغ ابو بکر سے حدیث سنی۔ انہوں نے کتاب 'الفواد علا المحاذب' بھی تصنیف کی۔ {cite:wafayat-ayan}
@@ -21,3 +21,17 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ابن عماد نے انہیں سال 528 ہجری میں شافعین کا شیخ کہا ہے، اور کہا ہے کہ وہ 433 ہجری میں میافاریق میں پیدا ہوئے، انہوں نے محمد ابن بیان الکزرونی کے تحت فقہ کی تعلیم حاصل کی، پھر شیخ ابو اسحاق کے پاس گئے اور ان کے تحت 'المحاذب' حفظ کیے، ابن الصباغ کے تحت تعلیم حاصل کی، اور ان کے تحت 'الشامل' حفظ کیا۔ {cite:shadharat-dhahab vol. 6 p. 140} وہ پرہیزگار، زاہد اور سچے تھے، دونوں کتابوں کو حفظ کرنے اور دہرانے میں محنتی تھے۔ انہوں نے ابو جعفر بن المسلمہ اور دیگر سے سنا، اور واسط کے قاضی کے طور پر کچھ عرصہ خدمات انجام دیں، جس دوران وہ محرم میں پینانوے سال کی عمر میں وفات پا گئے۔ قاضی ابو سعد بن ابی اسرون نے اسی کے مطابق فقہ کی تعلیم حاصل کی۔ {cite:shadharat-dhahab vol. 6 p. 140}
 
 ابن خلیکان نے اپنے پہلے استاد کا نام ابو عبداللہ محمد الکزرونی رکھا ہے، اور ابن العماد محمد بن بیان الکزرونی اسے کہتے ہیں؛ انہوں نے اوپر دی گئی خلاصے میں اسے 'ابو محمد المجد الکزرونی' کے نام سے درست کیا، جس کی ان دونوں متون میں کوئی بنیاد نہیں۔
+
+## 'نمایاں شخصیات کی موت' سے
+## تعریف
+الفارقی تفسیر اور اصولوں میں ماہر تھے۔ {cite:al-aalam vol. 5 p. 42}
+
+## تصانیف
+الفارقی نے دیوان الانشاء میں لکھا۔ {cite:al-aalam vol. 5 p. 42} الفارقی الف المقدمہ الکبری اور الصخرہ گرامر میں۔ {cite:al-aalam vol. 5 p. 42}
+
+## 'نمایاں شخصیات کی موت' سے
+## تعریف
+الفارقی تفسیر اور اصولوں میں ماہر تھے۔ {cite:al-aalam vol. 5 p. 42}
+
+## تصانیف
+الفارقی نے دیوان الانشاء میں لکھا۔ {cite:al-aalam vol. 5 p. 42} الفارقی الف المقدمہ الکبری اور الصخرہ گرامر میں۔ {cite:al-aalam vol. 5 p. 42}

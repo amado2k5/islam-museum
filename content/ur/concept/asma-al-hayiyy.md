@@ -2,8 +2,8 @@
 id: concept/asma-al-hayiyy
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-hayiyy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-hayiyy.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں نام "الحی" کو بہت عاجز قرار دیا گیا ہے، جو اس کے شایان شان ہے، مخلوقات کی حیا کی طرح نہیں۔ اس کا مطلب ہے وہ چیز چھوڑ دی جو اس کی وسیع رحمت، مکمل سخاوت، سخاوت، عظیم معافی اور صبر کے مطابق نہیں۔ اس میں ابن القیم اور سعدی کا اس معنی کے حوالے سے حوالہ دیا گیا ہے، اور کہا گیا ہے کہ علماء کا ایک گروہ ان کے دشمن ہے سب سے خوبصورت ناموں میں، جن میں حلمی، بیحقی، القرطوبی، ابن القائم، العثیمین، اور نور الحسن خان شامل ہیں {cite:islamenc 104/1626}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز اس اندراج کو "الحی" کے عنوان سے درج کرتی ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بندی کرتی ہے۔ اس کا عنوان انگریزی میں "الحیی" ⁦(عاجز)⁩"، اردو میں "نحیات بہیا"، ترکی میں "الحیٰی" اور انڈونیشین میں "الحی ⁦(مہا پمالو)⁩" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176814}

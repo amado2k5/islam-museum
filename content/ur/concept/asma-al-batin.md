@@ -2,8 +2,8 @@
 id: concept/asma-al-batin
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-batin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/asma-al-batin.md}
 ---
 
 ## خلاصہ
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 یہ کارڈ نام "الباتین" کو اس نام کے طور پر بیان کرتا ہے جس کے بغیر کچھ نہیں، اور اس کے معنی کے بارے میں ابن تیمیہ اور سعدی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جنہوں نے سب سے خوبصورت ناموں کے بارے میں لکھا ہے، اس کا ذکر کرتے ہیں {cite:islamenc 104/1584}.
 
 قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-57-1|57:1]] {cite:islamenc 104/1584}.
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک ٹرمز اینڈ ڈکشنریز نے اس اندراج کو "الباتین" کے عنوان سے درج کیا ہے اور اسے "سب سے خوبصورت نام" کے تحت درجہ بند کیا ہے۔ اس کا عنوان انگریزی میں "الباتین" ⁦(پوشیدہ)⁩"، اردو میں "باتین"، ترکی میں "الباتین" اور انڈونیشین میں "الباتین" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 176707}

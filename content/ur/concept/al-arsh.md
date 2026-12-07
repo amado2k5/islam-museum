@@ -2,8 +2,8 @@
 id: concept/al-arsh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/al-arsh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/concept/al-arsh.md}
 ---
 
 ## جائزہ
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## ان دی انویزیبل ورلڈ میں
 تخت سب سے عظیم مخلوق ہے اور اس پر حکمرانی کرتا ہے۔ رحم کرنے والا اس پر اس طرح قائم کیا گیا ہے کہ اس کے لیے مناسب ہے، بغیر اس کے کہ یہ واضح کیا جائے کہ کیسے یا اس سے کوئی مماثلت دی جائے۔
+
+## ترجمہ شدہ اسلامی اصطلاحات اور لغات کی انسائیکلوپیڈیا میں
+ترجمہ شدہ انسائیکلوپیڈیا آف اسلامک اصطلاحات اور لغات اس اندراج کو "تخت" کے عنوان سے درج کرتی ہے، جسے "عقیدہ، پھر خدا قادر مطلق پر ایمان، پھر لارڈشپ کی توحید" کے تحت درجہ بندی کیا گیا ہے۔ اس کا عنوان انگریزی میں "تخت"، اردو میں "تخت"، فرانسیسی میں "ٹرون"، ہسپانوی میں "ٹرونو دے اللہ"، اور انڈونیشین میں "اراسی" کے طور پر ترجمہ کیا گیا ہے۔ {cite:terminologyenc 16535}

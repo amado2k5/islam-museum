@@ -2,17 +2,23 @@
 id: person/ibrahim-al-nakhai
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibrahim-al-nakhai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-06, source: content/ar/person/ibrahim-al-nakhai.md}
 ---
-## موجز
-أبو عمران إبراهيم بن يزيد بن قيس بن الأسود الكوفي، النخعي فقيه العراق؛ روى عن علقمة ومسروق والأسود وطائفة ودخل على أم المؤمنين عائشة، وأخذ عنه حماد بن أبي سليمان الفقيه وسماك بن حرب والحكم بن عتيبة وابن عون والأعمش ومنصور وخلق. {cite:tazkirat-al-huffaz j.1 p.73}
+## خلاصہ
+ابو عمران ابراہیم بن یزید بن قیس بن اسود الکوفی، النخاعی، عراق کے فقیہ تھے؛ انہوں نے القامہ، مصرق، الاسود اور ایک گروہ سے روایت کی، اور والدہ المؤمنین عائشہ، حماد بن ابی سلیمان فقہ، سمک بن حرب، الحکم ابن عتیبہ، ابن عون، العمش، منصور اور خلق نے ان سے سیکھا۔ {cite:tazkirat-al-huffaz j.1 p.73}
 
-## منزلته وورعه
-كان من العلماء ذوي الإخلاص؛ قال مغيرة «كنا نهاب إبراهيم كما يهاب الأمير»، وقال الأعمش «ربما رأيت إبراهيم يصلي ثم يأتينا فيبقى ساعة كأنه مريض»، وكان يتوقى الشهرة ولا يجلس إلى الأسطوانة. {cite:tazkirat-al-huffaz j.1 p.73-74}
+## ان کی حیثیت اور دینداری
+وہ مخلص علماء میں سے تھے؛ مغیرہ نے کہا، 'ہم ابراہیم سے ویسے ہی ڈرتے تھے جتنا ہم شہزادے سے ڈرتے تھے۔' العمش نے کہا، 'شاید میں نے دیکھا کہ ابراہیم دعا کر رہا ہے اور پھر ہمارے پاس آیا اور ایک گھنٹہ رکا جیسے وہ بیمار ہو۔' وہ شہرت سے ڈرتا تھا اور ریکارڈ پر خاموش نہیں بیٹھتا تھا۔ {cite:tazkirat-al-huffaz j.1 p.73-74}
 
 ## وفات
-قال أبو نعيم إن النخعي مات سنة ست وتسعين، وقال عمرو بن علي إنه مات آخر سنة خمس وتسعين، وقيل غير ذلك؛ وكان من أئمة الكوفة الفقهاء. {cite:tazkirat-al-huffaz j.1 p.73-74}
+ابو نعیم نے کہا کہ النخاعی چھانوے سال میں وفات پا گئے، اور عمرو ابن علی نے کہا کہ وہ سال نوانوے کے آخر میں وفات پا گئے، اور کہا جاتا ہے کہ وہ کوفہ کے معروف فقہاء میں سے تھے۔ {cite:tazkirat-al-huffaz j.1 p.73-74}
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-تذكر البطاقة أنه أبو عمران النخعي اليماني الكوفي، الإمام الحافظ الثقة {cite:islamenc 108/10315}.
+کارڈ میں ذکر ہے کہ وہ ابو عمران النخاعی الیامانی الکوفی ہیں، جو قابل اعتماد اور حفظ کرنے والے امام ہیں۔ {cite:islamenc 108/10315}.
+
+## تعریف
+ابراہیم النخائی نے ان کے سوال کا جواب دیا کہ وہ میرے رشتہ داروں میں سے ایک کے طور پر اپنی نسل کے بارے میں ہیں۔ {cite:wafayat-ihsan-abbas vol. 1 p. 441}
+
+## ان کی سوانح حیات
+ایک دن، اس کے ایک ساتھی نے اس سے پوچھا کہ وہ صبح کیسا ہے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 441} ابراہیم النخاعی نے جواب دیا کہ جواب دہندہ سوال کرنے والے سے زیادہ حیران نہیں ہے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 441} ابراہیم النخاعی نے کہا کہ وہ وہاں ہے جہاں اسے اس کی ضرورت ہے۔ {cite:wafayat-ihsan-abbas vol. 1 p. 441}
