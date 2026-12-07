@@ -62,13 +62,13 @@ This page is comprehensive for the events, people, and buildings the museum conn
 ## At the front of sealed nectar
 she dwelt [[group/thaqif|Culture]] Taif in the distribution of the Adnani tribes {cite:mubarakpuri-raheeq p.22}, and the Arabs took [[object/al-lat|Al-Lat]] In Taif after Manat {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## For the buds
+## For Sprouts
 Taif is a mountainous city southeast of Mecca. The Prophet visited it in 619 AD when he went out there, and it was besieged in 630 AD. The idol of Al-Lat was demolished there after its conquest. Its approximate coordinates are 21.27° North and 40.42° East.
 
-## For explorers
+## For Explorers
 Taif is a mountainous city southeast of Mecca, with approximate coordinates 21.27° north and 40.42° east. The Prophet visited it in 619 AD when he went out seeking help, and it was besieged in 630 AD after Hunayn, where the idol of al-Lat was demolished in the year it was conquered. The museum's materials include events that took place there—the Prophet's departure to Taif, the Battle of Hunayn, the siege of Taif, and the destruction of al-Lat—those born there, those who visited, and the communities that inhabited it.
 
-## For Learners
+## For Scholars
 Taif is a mountainous city southeast of Mecca, with approximate coordinates 21.27° north and 40.42° east. The Prophet visited it in 619 AD when he went out seeking help and refuge; it was besieged in 630 AD after Hunayn, and the idol of al-Lat was demolished in the year it was conquered. The museum's materials include the four events that took place there—the Prophet's departure to Taif, the Battle of Hunayn, the siege of Taif, and the destruction of al-Lat—as well as those who were born there, died, and visited it, as well as the community that inhabited it.
 
 ## In the dictionary of countries

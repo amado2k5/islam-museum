@@ -68,13 +68,13 @@ The museum's materials about this place include those who lived there: 4.
 - [[person/buraydah-ibn-al-husayb|Buraidah bin Al-Husayb]]
 - [[person/samura-ibn-jundab|Samra bin Jundub]]
 
-## For the buds
+## For Sprouts
 Basra is a historic city in southern Iraq, the meeting point of rivers and palm trees, famous for its linguists, reading, and libraries.
 
-## For explorers
+## For Explorers
 Basra is an ancient city in southern Iraq near the Shatt al-Arab, founded by Utbah ibn Ghazwan by order of Caliph Umar ibn al-Khattab in the year 14 AH. It was the first Egypt built in Islam outside the Arabian Peninsula, flourishing with its bustling commercial port, and became, along with Kufa, the cradle of Arabic grammar as well as schools of language, jurisprudence, and literature.
 
-## For Learners
+## For Scholars
 The first cities and cities written by Muslims outside the Arabian Peninsula were founded by the commander Utbah ibn Ghazwan al-Mazni by order of Caliph Umar ibn al-Khattab in 14 AH, around 636 AD, at the head of the Arabian Gulf at the confluence of the Tigris and Euphrates, which is the Shatt al-Arab. It began as a military camp to protect conquests in Iraq and Persia, then quickly transformed into a commercial and maritime hub linking the Islamic East with India and East Africa. Basra emerged as one of the greatest capitals of linguistic, literary, and scientific thought; it embraced the Basri grammar school founded by Abu al-Aswad al-Du'ali, matured by Sibawayh and al-Khalil ibn Ahmad, and was home to theologians, hadith scholars, philosophers, and pioneers of trade and natural sciences such as the research works of Ibn al-Haytham and al-Jahiz.
 
 ## In the Pliades Index

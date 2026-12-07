@@ -30,13 +30,13 @@ Museum materials about this place include: events that took place there: 10.
 ## What this page covers
 This page is comprehensive for the events, people, and buildings the museum connects to the place; it is not a complete historical description; a description of the place and its history from original sources will be added in future installments.
 
-## For the buds
+## For Sprouts
 Tabuk is a town in the northwest of the Arabian Peninsula, the farthest point reached by the Prophet's campaign in 630 AD towards the Byzantine borders.
 
-## For explorers
+## For Explorers
 Tabuk is a town in the northwest of the Arabian Peninsula, the farthest point reached by the Prophet's campaign in 630 AD towards the Byzantine border. Its approximate coordinates are 28.38° North and 36.57 E.
 
-## For Learners
+## For Scholars
 Tabuk is a town in the northwest of the Arabian Peninsula, the farthest point reached by the Prophet's campaign in 630 AD towards the Byzantine border. Its approximate coordinates are 28.38° North and 36.57 E.
 
 ## In the Encyclopedia of Translated Islamic Terms and Dictionaries

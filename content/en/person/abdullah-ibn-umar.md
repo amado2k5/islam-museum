@@ -52,13 +52,13 @@ He was a few fatwas, responding more than he did out of fear of error, and often
 ## In the Encyclopedia of Islamic Content
 The card identifies him as Abu Abdul Rahman Al-Qurashi Al-Adawi, the exemplary Imam. He was born two years after the mission, converted to Islam with his father when he was young, and emigrated with him before reaching adulthood. He was a minor on the day of Uhud, and his first battle was at the Trench. He was among those who pledged allegiance under the tree. {cite:islamenc 108/10279}.
 
-## For the buds
+## For Sprouts
 A venerable companion from Medina, he loved the Prophet and was keen to emulate him in his actions and obedience to God.
 
-## For explorers
+## For Explorers
 Abdullah ibn Umar ibn al-Khattab was a companion, scholar, and jurist, one of the leading narrators of the Prophetic hadith. He emigrated with his father when he was young and was known for his keen adherence to the Prophet's tradition in his worship, travel, and dealings with gentleness and humility. He was ascetic in positions and was known for his spending on the needy, continuous charity, and avoiding disputes.
 
-## For Learners
+## For Scholars
 Abu Abd al-Rahman Abdullah ibn Umar ibn al-Khattab al-Qurashi al-Adawi (circa 10 BC – 73 AH / 613–693 CE) was a jurist among the Companions and one of the four servants, and one of the most prolific narrators of hadith. He embraced Islam in Mecca at a young age and migrated with his father Umar, witnessing the trench, the pledge of Ridwan, and the Islamic conquests. His personality was distinguished by a unique style of intense investigation and meticulous imitation of the Prophet's actions, guidance in travel, residence, and worship. He was renowned for his complete piety, asceticism in the caliphate, and his retreat from political tribulations. He was a leading religious authority in issuing fatwas in Medina, from whom leading followers such as Nafi', Mujahid, and al-Zuhri took his advice.
 
 ## From the series Explanation of Al-Hikam Al-Atatiyya (Omar Abdul Kafi)

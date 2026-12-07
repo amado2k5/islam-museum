@@ -18,13 +18,13 @@ What was among the tribes near Al-Hirah was nominally subordinate to its king, n
 ## For young visitors
 Al-Hirah is an ancient Arab city near Kufa; it was ruled by kings who served the kings of Persia guarding their borders.
 
-## For the buds
+## For Sprouts
 Al-Hirah, the capital of the Monadheries, was the Arab kings and governors of the Persians on the outskirts of the desert; its people surrendered to Ardashir, the founder of the Sasanian state and its last king before the famous conquest of Al-Munthir in 632 AD.
 
-## For explorers
+## For Explorers
 Al-Hirah, the capital of the Munadhariyya, Arab kings and Persian governors on the borders of the desert; its people and Anbar were subordinate to Ardashir, the founder of the Sasanian state. During his reign, Judhima al-Waddah was the governor of al-Hirah and all the deserts of Iraq and the Jazira, including Rabi'ah and Mudar. Ardashir kept a battalion of his soldiers with the king of al-Hirah, who assisted those who left the desert Arabs. After Judhima, the ruler of al-Hirah was Amr ibn Adi, the first king of the Lakhmids, followed by Bayt Lakhm up to al-Nu'man ibn al-Mundhir, then Iyas ibn Qubaysa, then a Persian governor, and al-Mundhir al-Ma'rur in 632 AD, who was appointed by Khalid ibn al-Walid. The tribes closest to al-Hirah, under its rule, were nominally subordinate, and some of its kings embraced Christianity. Weaving and tanning were among the industries of the people of Yemen, al-Hirah, and the outskirts of the Levant.
 
-## For Learners
+## For Scholars
 Al-Hirah, the capital of the Mundhira, the Arab kings and governors of the Persians on the borders of the desert; its people and Anbar were submissive to Ardashir, the founder of the Sasanian state. During Ardashir's reign, Jadhima al-Waddah was governor over Al-Hirah and all the deserts of Iraq and Jazira, including Rabi'ah and Mudar. Ardashir kept a battalion of Persian soldiers with the king of Al-Hirah to assist those who rebelled against his authority from the desert Arabs. After Jadhima, Al-Hirah was ruled by Amr ibn Adi, the first king of the Lakhmids, followed by Beit Lakhm up to al-Nu'man ibn al-Mundhir, then Iyas ibn Qubaysa, then a Persian governor, and then al-Mundhir al-Ma'rur in 632 AD, who was led by Khalid ibn al-Walid with Muslim troops. The tribes near Al-Hirah were nominally subordinate to their kings, not in real terms. Some kings of Al-Hirah adopted Christianity, and weaving, tanning, and similar industries were among the people of Yemen, Al-Hirah, and the outskirts of the Levant.
 
 ## At Al-Dinawari

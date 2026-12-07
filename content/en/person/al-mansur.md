@@ -31,13 +31,13 @@ Al-Masoudi mentions that he died in Bir Maimoun on his way to the Haram, and tha
 
 Julius mentions that al-Mansur, the founder of Baghdad, died in 158 AH. {cite:farghani-elements-astronomy p. 457} He rebuilt Malatya after reclaiming it from the Romans in his eleventh year, that is, 136 AH, according to Sidrinius. {cite:farghani-elements-astronomy p. 506}
 
-## For the buds
+## For Sprouts
 Abu Ja'far al-Mansur was the second Abbasid caliph. He built Baghdad and employed fifty thousand men there daily, as mentioned by al-Mas'udi. During his time, Ibn Ishaq compiled the book of expeditions and biographies, and books from foreign languages were translated into Arabic. He died on his way to the Haram.
 
-## For explorers
+## For Explorers
 Abu Ja'far Abdullah ibn Muhammad al-Mansur, the second caliph of the Abbasids, was born in 95 AH and his mother was Salama the Berber. Al-Suyuti describes him as the greatest of the Abbasids in awe, courage, and determination, and he was nicknamed Abu al-Dawaniq for his accountability of workers for the grains. He built Baghdad—al-Mas'udi mentions fifty thousand workers daily—and built al-Rusafa in 151 AH, and the people of Cyprus returned to the old Muawiya treaty. Al-Mas'udi is attributed to him firstly: the first caliph near astrologers, the first to have books translated from foreign languages into Arabic such as Kalila, Dimna, and Euclid, and the first to employ his clients in office. During his time, Ibn Ishaq composed the biography. He died in Bir Maimun on his way to the Haram.
 
-## For Learners
+## For Scholars
 Abu Ja'far Abdullah ibn Muhammad ibn Ali ibn Abdullah ibn al-Abbas al-Mansur, the second Abbasid caliph; born in 95 AH — and with al-Mas'udi in the year al-Hajjaj died — and his mother was Salama al-Barbariyya Umm Walad. Al-Suyuti describes him as the greatest of the Abbasids in awe, courage, firmness, and wealth accumulation, and he was nicknamed Abu al-Dawaniq for holding the workers accountable for the dunaqs and grains. Among his works were the construction of Baghdad—al-Mas'udi mentions fifty thousand men every day—and the construction of Rusafa in 151 AH, the return of the people of Cyprus to Muawiya's peace treaty with al-Baladhuri, and the fiefdom of his brother Sulayman after confiscation of Umayyad property. He is responsible for the case of Abu Hanifa: al-Suyuti mentions that he beat him in court, then imprisoned him, and died; it is said poisoned to issue fatwas to him to leave—the form 'it is said' remains controversial. Al-Mas'udi's early credits include rapprochement of astrologers, translation of foreign books (Kalila, Dimna, and Euclid), giving favors to the mawli over works, and composing the biography of Ibn Ishaq during his lifetime. He died in Bir Maimun on the road to the Haram, leaving great fortunes in the Mas'udi hisbah.
 
 ## His Labor for Khalifa bin Khayyat
