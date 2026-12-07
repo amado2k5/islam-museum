@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Six Arabic place pages from Britannica reference articles read in a real browser: مدينة الكويت، راولبندي، باماكو، بوبال، دكار، السليمانية. Each page is fully cited to its new source record.
 - Three Arabic pages for person records that had none: Imam Birgivi (his teaching, his campaign against tomb shrines and paid Qur'an recitation, the treatises against the cash waqf, and his death in the plague of 981/1573), Ibn Funduq al-Bayhaqi (his thirty years of study and the sciences he read, his qadi posts and travels, the Ghuzz sack of Nishapur) and Candarli Kara Halil Hayreddin Pasha (the yaya corps, the qadiasker office and the first vizierate with command of the army).
 - Four Arabic pages for person records that had none, written from their own TDV İslâm Ansiklopedisi entries: Mulla Sadra (his education, retreat, change to the primacy of existence, and death near Basra in 1050/1641), Muhammad Hamidullah (Hyderabad, Bonn and the Sorbonne, and the stateless years in France), Khalil Ahmad al-Saharanpuri (Deoband and Mazahir al-Ulum, his seven hajj and Bazl al-Majhud), and the calligrapher Mehmed Şefik Bey.
 - Fifteen records (thirteen of them new) from Muhammad Kurd Ali's Khitat al-Sham, every sentence cited to its page; five records that duplicate an existing place, person or polity were excluded before landing.
@@ -557,6 +558,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - 18 records (all new, thin: Arabic label, summary and page) from al-Zirikli, al-A'lam, every sentence cited to its page and cross-checked sentence by sentence; outside verification (Gemini and ChatGPT) is pending.
+- 8 pages in English (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 732 pages in English (building, concept, group, job, person, place, practice, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 500 more graph edges from the records' own fields, one edge each and each citing the work's own source: 300 `publishes` edges from the works' publisher field and 200 `wrote_in` edges from the works' language field. The enrichment register status is regenerated to the current tree (57,897 entities with gap items).
 - 22 records (22 of them new, thin: Arabic label, summary and page) from al-Zirikli, al-A'lam, every sentence cited to its page and cross-checked sentence by sentence; outside verification (Gemini and ChatGPT) is pending.

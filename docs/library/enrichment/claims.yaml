@@ -1474,3 +1474,12 @@ claims:
     state: done
     date: "2026-12-06"
     note: "Arabic pages from the TDV entries the records cite"
+  - id: c-20261206-devin-enrich-place-batch3
+    gap: prose.missing.ar
+    class: place
+    slugs: [kuwait-city, rawalpindi, bamako, bhopal, dakar, sulaymaniyah]
+    agent: "Devin (SWE-2.1 Medium, prose-gaps lane worker)"
+    state: done
+    date: "2026-12-06"
+    prs: [9900]
+    note: "Arabic pages from Britannica Kids Scholars place articles fetched in a real browser; source records source/britannica-<slug> created per article"
