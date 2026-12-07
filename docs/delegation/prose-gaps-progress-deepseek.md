@@ -223,3 +223,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, packet `deepseek-thin-2` (3 first pages).** Second thin-page batch from the enrichment queue.
 - **7 Dec 2026, packet `deepseek-thin-3` (3 first pages).** Third thin-page batch from the enrichment queue.
 - **7 Dec 2026, packet `deepseek-thin-4` (3 first pages).** Fourth thin-page batch from the enrichment queue.
+- **7 Dec 2026, relations batch `agent/relations-10` (104 edges).** 4 `publishes` on group/islamenc-answer-service and 100 `authored` on person/nazir-ayyad, each from the work's own publisher/authors field with the work's cited source.
