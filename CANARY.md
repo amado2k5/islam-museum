@@ -1736,6 +1736,9 @@ open a new block on top with the new version and today's date.
 ### Changed
 - The graph API's six MCP tools now carry a short title in their annotations — Find Entity, Get Entity Neighbourhood, Find Historical Connection, Trace Intellectual Lineage, Explore Arabic Root History, Compare Scholarly Viewpoints — beside the read-only hints they already had: the directories that list the server ask for a title there, and a client can show it. Each tool's own descriptive title, its name, its description and its answers are unchanged. Merged, not deployed: nothing is live until the founder deploys the graph API.
 
+### Added
+- The Volunteer page now names the museum's volunteers in all seven languages, each with the kind of contribution they make. The first name on the list is Ádám Magyar, who reviews the museum's Arabic content for accuracy, terminology and cultural appropriateness.
+
 ## v3.1.0 — 2026-11-30
 ### Fixed
 - **Machine-translation import treats Eastern and Western digits as the same number (3 December 2026).** A translator that writes a year in Urdu or Arabic-Indic digits no longer makes the importer reject a page whose numbers are otherwise unchanged. Lost or altered numbers are still rejected.
