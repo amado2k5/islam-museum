@@ -1524,11 +1524,12 @@ claims:
     state: done
     date: "2026-12-06"
     note: "sections from the al-A'lam entry each record's page already anchors"
-  - id: c-20261206-deepseek-leads-6
-    gap: prose
-    class: person
-    slugs: [bakjur, zarqa-al-yamama, samh-ibn-malik-al-khawlani, sinnimar, mutarrif-ibn-al-mughira, muanis-al-muzaffar, ibn-tufayl, ibn-tabataba, khalid-ibn-yazid-al-katib]
-    agent: "DeepSeek prose-gaps"
+  - id: c-20261206-devin-enrich-place-batch5
+    gap: prose.missing.ar
+    class: place
+    slugs: [az-zubayr, sialkot, ahmadnagar, aurangabad, johor-bahru, patna]
+    agent: "Devin (SWE-2.1 Medium, prose-gaps lane worker)"
     state: done
+    prs: [9908]
     date: "2026-12-06"
-    note: "sections from the entry each record's page anchors"
+    note: "Arabic pages from Britannica Kids Scholars place articles fetched in a real browser; source records source/britannica-<slug> created per article"
