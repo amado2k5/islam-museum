@@ -227,3 +227,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, packet `deepseek-thin-5` (3 first pages).** Fifth thin-page batch from the enrichment queue.
 - **7 Dec 2026, packet `deepseek-fix-1` (2 pages).** Corrections batch from the partial-Arabic queue: a Qutayba rewrite and the Qazwini works.
 - **7 Dec 2026, packet `deepseek-thin-6` (3 first pages).** Sixth thin-page batch from the enrichment queue.
+- **7 Dec 2026, packet `deepseek-fix-2` (2 pages).** Second corrections batch from the partial-Arabic queue.
