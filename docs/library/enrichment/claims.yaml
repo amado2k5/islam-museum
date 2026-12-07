@@ -1573,7 +1573,8 @@ claims:
     class: building
     slugs: [turbat-mawlana-konya, sultan-sanjar-mausoleum, qutb-shahi-tombs]
     agent: "Devin (SWE-2 High, prose-gaps lane worker)"
-    state: claimed
+    state: done
+    pr: 9919
     date: "2026-12-07"
     note: "queue shard stale: the archnet-sourced buildings already had batch-6 pages; appended new sections to turbat-mawlana-konya, sultan-sanjar-mausoleum, qutb-shahi-tombs from the same Archnet records; confirmed/added buried_in edges on person/jalal-al-din-rumi, person/sanjar, person/abdullah-qutb-shah; plus Khitat al-Sham sections on place/raqqa, al-ruha, nasibin, constantinople, levant, askalan"
   - id: c-20261207-deepseek-leads-8
@@ -1584,6 +1585,14 @@ claims:
     state: done
     date: "2026-12-07"
     note: "sections from the entry each record's page anchors"
+  - id: c-20261207-devin-enrich-building-batch10
+    gap: prose.missing.ar
+    class: building
+    slugs: [adana-great-mosque]
+    agent: "Devin (SWE-2 High, prose-gaps lane worker)"
+    state: claimed
+    date: "2026-12-07"
+    note: "Arabic page from Archnet site 4021 (Ramazanoglu Camii = Ulu Cami Adana), read in a real browser; source record source/archnet-adana-great-mosque created; other Istanbul queue candidates (fenari-isa, koca-mustafa-pasha, hirami-ahmed-pasha, arap-cami) not found on Archnet under any findable name"
   - id: c-20261207-deepseek-leads-9
     gap: prose
     class: person
