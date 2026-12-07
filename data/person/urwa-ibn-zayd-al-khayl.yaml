@@ -22,5 +22,5 @@ relations:
   - { type: participated_in, target: event/conquest-of-rayy-qumis, note: "the event record's sides field names this commander (event/conquest-of-rayy-qumis)", sources: [source/futuh-buldan-maarif-1407] }
   - { type: traveled_to, target: place/al-qadisiyya, sources: [source/futuh-buldan-maarif-1407] }
   - { type: traveled_to, target: place/nihawand, sources: [source/futuh-buldan-maarif-1407] }
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

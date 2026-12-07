@@ -22,3 +22,11 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مؤلفاته
 لجحظة البرمكي ديوان شعر أكثره جيد. {cite:wafayat-ihsan-abbas vol. 1 p. 134}
+
+## من «الأعلام»
+
+يذكر الزركلي أنه كان فاضلاً صاحب فنون وأخبار ونجوم ونوادر ومنادمة، وكان من ذرية البرامكة. {cite:al-aalam vol. 1 p. 133}
+
+وكان مشوه الخلق، ولقبه عبد الله بن المعتز بجحظة. {cite:al-aalam vol. 1 p. 134}
+
+وُلد في شعبان سنة 224هـ، وله ديوان شعر أكثره جيد. {cite:al-aalam vol. 1 p. 134}

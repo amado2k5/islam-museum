@@ -1,0 +1,10 @@
+id: person/al-tantawi
+class: person
+label: { ar: "الطنطاوي" }
+summary:
+  ar: "هو فلكي مصري من المذهب الشافعي، وُلد في طنطا وسافر إلى حلب ودمشق في صباه، ثم قرأ في الأزهر خمس سنوات. برع في علوم الفلك وصنف كتباً مختصرة، منها «ديباجة لطيفة لبيان كيفية العمل بالجدولين»."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-78" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/tanta, note: "شاهد المصدر: ولد بطنطا وسافر إلى حلب ودمشق في صباه — vol. 7 p. 101", sources: [source/al-aalam] }

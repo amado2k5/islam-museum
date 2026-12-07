@@ -1,0 +1,10 @@
+id: person/ibn-masud
+class: person
+label: { ar: "ابن مسعود" }
+summary:
+  ar: "أصل ابن مسعود من سملالة ومولده في تمجاض، ونشأ وسكن وتوفي في المعدر. كانت حلقة تدريسه في المدرسة البونعمانية، ولديه نحو أربعين كتاباً مخطوطاً منها مختصر أزهار الرياض ونظم في العروض، وله ديوان في النظم."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-77" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/nazm-fi-al-rud-ef364a6175f9, note: "شاهد المصدر: و ⁦(نظم في العروض - خ)⁩ — vol. 7 p. 96", sources: [source/al-aalam] }

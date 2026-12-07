@@ -14,5 +14,5 @@ born: { edtf: "839", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "936", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Wafayat al-A'yan / Ibn Khallikan" }
 relations:
   - { type: lived_in, target: place/wasit, confidence: low, note: "Associated with واسط per the record's own text; relation type pending review.", sources: [source/fihrist-ibn-al-nadim] }
-sources: [source/fihrist-ibn-al-nadim, source/wafayat-ihsan-abbas]
+sources: [source/fihrist-ibn-al-nadim, source/wafayat-ihsan-abbas, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

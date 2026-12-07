@@ -1,0 +1,10 @@
+id: person/qutrub-d206
+class: person
+label: { ar: "قطرب" }
+summary:
+  ar: "كان قطرب نحويّاً وعالماً بالأدب واللغة من أهل البصرة، ويرى رأي المعتزلة النظامية. وهو أول من وضع المثلث في اللغة، ولقبه أستاذه سيبويه بهذا الاسم، وكان يؤدب أولاد أبي دلف العجلي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-77" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: student_of, target: person/sibawayh, note: "شاهد المصدر: لقب دعاه به أستاذه ⁦(سيبويه)⁩ — vol. 7 p. 95", sources: [source/al-aalam] }
