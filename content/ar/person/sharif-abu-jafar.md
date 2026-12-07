@@ -18,7 +18,7 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 كان الشريف أبو جعفر إمام الحنابلة ببغداد في عصره. {cite:al-aalam vol. 3 p. 292}
 
 ## سيرته
-درس الشريف أبو جعفر بجامع المنصور وبجامع المهدي. {cite:al-aalam vol. 3 p. 292}
+درس الشريف أبو جعفر بجامع المنصور وبجامع المهدي. {cite:al-aalam vol. 3 p. 292} وكان شديداً على أهل البدع، فحبس، فضج الناس فأطلق. {cite:al-aalam vol. 3 p. 292}
 
 ## مؤلفاته
 صنف الشريف أبو جعفر كتبًا منها رؤوس المسائل وأدب الفقه. {cite:al-aalam vol. 3 p. 292}
