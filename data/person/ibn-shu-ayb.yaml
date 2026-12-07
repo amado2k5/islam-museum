@@ -1,0 +1,10 @@
+id: person/ibn-shu-ayb
+class: person
+label: { ar: "ابن شعيب" }
+summary:
+  ar: "كان ابن شعيب من أهل دمشق، ورحل إلى مصر والعراق وأصبهان. ذكر ابن عساكر أنه جمع وصنف، بينما ذكر العسقلاني أنه وجد له حديثا منكرا وأورده."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-81" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/damascus, note: "شاهد المصدر: من أهل دمشق — vol. 7 p. 128", sources: [source/al-aalam] }

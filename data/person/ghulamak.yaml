@@ -1,0 +1,10 @@
+id: person/ghulamak
+class: person
+label: { ar: "غلامك" }
+summary:
+  ar: "غلامك فاضل من علماء الترك المستعربين، ولد في سراي بالبوسنة وأكمل تعلمه في إستانبول. تولى منصب قاضي القضاة في حلب، ولزم الخلوة في أسكدار وحصار. له حواشٍ على تفسير البيضاوي وشرح القطب، واعتراضات على العصام."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-79" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/saray, note: "شاهد المصدر: ولد في بلدة ⁦(سراي)⁩ بالبوسنة — vol. 7 p. 119", sources: [source/al-aalam] }

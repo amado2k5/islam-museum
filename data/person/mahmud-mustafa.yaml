@@ -1,0 +1,11 @@
+id: person/mahmud-mustafa
+class: person
+label: { ar: "محمود مصطفى" }
+summary:
+  ar: "كان محمود مصطفى أستاذاً للأدب بكلية اللغة العربية في الجامعة الأزهرية بالقاهرة، وله كتاب إعجام الأعلام في ضبط أعلام الأشخاص والأماكن، وكتاب الأدب العربي وتاريخه في ثلاثة أجزاء، ورسالة بعنوان أبو عبادة البحتري."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-96" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/ajam-al-alam-72e6a140862c, note: "شاهد المصدر: له ⁦(إعجام الأعلام - ط)⁩ — vol. 7 p. 188", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-adb-al-rbi-watarikhh-775f56b7e824, note: "شاهد المصدر: و ⁦(الأدب العربي وتاريخه - ط)⁩ — vol. 7 p. 188", sources: [source/al-aalam] }

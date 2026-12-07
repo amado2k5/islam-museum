@@ -1,0 +1,17 @@
+id: person/al-mulakh
+class: person
+label: { ar: "الملاح" }
+summary:
+  ar: "له تآليف مطبوعة تشمل الآراء الصريحة لبناء قومية صحيحة، وتاريخنا القومي بين السلب والإيجاب، وحقيقة إخوان الصفاء، والرزية في القصيدة الأزرية، والوحدة الإسلامية بين الأخذ والرد، وتشريح شرح نهج البلاغة، ومقدمة ابن خلدون: دراسة ونقد."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-93" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/mosul, note: "شاهد المصدر: من أهل الموصل — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-ara-al-sarihh-labna-qumih-sahihh-612a93eb0651, note: "شاهد المصدر: منها ⁦(الآراء الصريحة لبناء قومية صحيحة)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/tarikhana-al-qumi-bin-al-salb-walaijab-24b81ed1d0ea, note: "شاهد المصدر: و ⁦(تاريخنا القومي بين السلب والإيجاب)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/haqiqh-akhuan-al-safa-6e28230f72c5, note: "شاهد المصدر: و ⁦(حقيقة إخوان الصفاء)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-razih-fi-al-qasidh-al-azrih-f9ba72e7408f, note: "شاهد المصدر: و ⁦(الرزية في القصيدة الأزرية)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-wahdah-al-aslamih-bin-al-akhdh-walard-7106fbb9796f, note: "شاهد المصدر: و ⁦(الوحدة الإسلامية بين الأخذ والرد)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/tashrih-sharh-nahj-al-balaghh-d5ee99dc3cf7, note: "شاهد المصدر: و ⁦(تشريح شرح نهج البلاغة: ثورة فكرية تاريخية قومية)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }
+  - { type: authored, target: work/maqdamh-ibn-khaldun-darash-wanqad-2d11b9f6d6bf, note: "شاهد المصدر: و ⁦(مقدمة ابن خلدون: دراسة ونقد)⁩ جزآن — vol. 7 p. 177", sources: [source/al-aalam] }

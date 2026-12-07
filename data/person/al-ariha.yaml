@@ -1,0 +1,10 @@
+id: person/al-ariha
+class: person
+label: { ar: "الاريحاوي" }
+summary:
+  ar: "كان الأريحاوي متصوفاً من أهل أريحا في فلسطين، وله كتاب شرح الجوهرة السنية في دار الكتب. كتب الجوهرة سنة 1014 وشرحها بعد سنتين، بالغاً في تسهيل العبارة وبسطها، وذكر أنه وضعها للمبتدئين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-98" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-juharh-al-sanih-fi-al-hakm-al-l-e2cfa4e26f78, note: "شاهد المصدر: له ⁦(شرح الجوهرة السنية في الحكم العلية - خ)⁩ — vol. 7 p. 304", sources: [source/al-aalam] }

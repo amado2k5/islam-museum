@@ -1,0 +1,10 @@
+id: person/al-shirwani
+class: person
+label: { ar: "الشيرواني" }
+summary:
+  ar: "ولد الشيرواني في إربل وتعلم في كربلاء، وتولى إدارة دار المعلمين في بغداد ثم في البصرة. صنف كتباً طُبِع بعضها، منها خلاصة تاريخ الإسلام والفلسفة العلمية."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-100" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/irbil, note: "شاهد المصدر: ولد في إربل، وتعلم في كربلاء — vol. 8 p. 52", sources: [source/al-aalam] }

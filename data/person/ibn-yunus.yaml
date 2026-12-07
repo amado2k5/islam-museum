@@ -1,0 +1,13 @@
+id: person/ibn-yunus
+class: person
+label: { ar: "ابن يونس" }
+summary:
+  ar: "ولد ابن يونس بقلعة إربل ونشأ بالموصل، وتفقه ببغداد وتقدم عند نور الدين أرسلان شاه. ولي القضاء بالموصل سنة 592ه وانفصل عنه بعد خمسة أشهر، وتوجه إلى بغداد لتقرير الملك القاهر مسعود. من كتبه المحيط في الجمع بين المهذب والوسيط وشرح الوجيز للغزالي."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-88" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/qalah-arbal, note: "شاهد المصدر: ولد بقلعة إربل ونشأ بالموصل — vol. 7 p. 160", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/mosul, note: "شاهد المصدر: ولد بقلعة إربل ونشأ بالموصل، وتفقه ببغداد وتقدم عند نور الدين أرسلان شاه ⁦(صاحب الموصل)⁩ وسار — vol. 7 p. 160", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-mahit-fi-al-jam-bin-al-mahdhab-walusi-592d27cd9290, note: "شاهد المصدر: من كتبه ⁦(المحيط في الجمع بين المهذب والوسيط)⁩ — vol. 7 p. 160", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-wajiz-lalghazali-dfda2b664308, note: "شاهد المصدر: و ⁦(شرح الوجيز للغزالي)⁩ — vol. 7 p. 160", sources: [source/al-aalam] }

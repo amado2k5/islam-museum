@@ -1,0 +1,12 @@
+id: person/al-zarundi
+class: person
+label: { ar: "الزرندي" }
+summary:
+  ar: "كان فقيهاً حنفياً وعالماً بالحديث من أهل المدينة، وتولى التدريس فيها بعد أبيه. رحل إلى شيراز بعد سنة 742 فولي القضاء بها حتى مات، وله كتب منها درر السمطين وبغية المرتاح، وخرج له البرزالي مشيخة شيخ ومات البرزالي قبله."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-86" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/mdina, note: "شاهد المصدر: من أهل المدينة — vol. 7 p. 152", sources: [source/al-aalam] }
+  - { type: authored, target: work/darr-al-samtin-fi-manaqb-al-sabtin-8e07199b5f20, note: "شاهد المصدر: له كتب، منها ⁦(درر السمطين في مناقب السبطين - خ)⁩ — vol. 7 p. 152", sources: [source/al-aalam] }
+  - { type: authored, target: work/baghih-al-martah-7d2052a1670d, note: "شاهد المصدر: و ⁦(بغية المرتاح - خ)⁩ جمع فيه أربعين حديثا — vol. 7 p. 152", sources: [source/al-aalam] }

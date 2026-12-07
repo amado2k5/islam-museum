@@ -1,0 +1,10 @@
+id: person/al-sharif-mansur
+class: person
+label: { ar: "الشريف منصور" }
+summary:
+  ar: "كان الشريف منصور رئيسا لجمعية التعاون الإسلامي، وله كتاب بعنوان إرشاد الأفكار إلى طريق الأبرار، بالإضافة إلى مخطوطات في موضوعات مختلفة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-97" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/jamih-al-taun-al-aslami, note: "شاهد المصدر: كان رئيسا لجمعية التعاون الإسلامي — vol. 7 p. 297", sources: [source/al-aalam] }

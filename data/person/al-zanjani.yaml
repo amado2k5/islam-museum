@@ -1,0 +1,10 @@
+id: person/al-zanjani
+class: person
+label: { ar: "الزنجاني" }
+summary:
+  ar: "كان الزنجاني لغوياً ومن فقهاء الشافعية، من أهل زنجان واستوطن بغداد. درس بالنظامية ثم بالمستنصرية، وولي نيابة قضاء القضاة ثم عُزل. صنف كتاباً في تفسير القرآن، واختصر الصحاح للجوهري في «ترويح الأرواح»، ثم أوجزه في «تنقيح الصحاح»."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-88" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: استوطن بغداد، وولي فيها نيابة قضاء القضاة — vol. 7 p. 161", sources: [source/al-aalam] }

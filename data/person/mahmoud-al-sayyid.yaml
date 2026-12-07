@@ -1,0 +1,10 @@
+id: person/mahmoud-al-sayyid
+class: person
+label: { ar: "محمود السيد" }
+summary:
+  ar: "يُنعت محمود السيد برائد القصة في العراق، وهو من أهل بغداد. كان موظفاً في جباية لواء الديوانية ثم سكرتيراً في مجلس النواب العراقي، وله كتب مطبوعة منها الطلائع والقلم المكسور وهياكل الجهل."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-89" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/baghdad, note: "شاهد المصدر: من أهل بغداد — vol. 7 p. 164", sources: [source/al-aalam] }

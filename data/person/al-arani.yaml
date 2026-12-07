@@ -1,0 +1,11 @@
+id: person/al-arani
+class: person
+label: { ar: "الأراني" }
+summary:
+  ar: "كان عالماً بالنحو والصرف من أهل أران، ألف شرحاً على الشافية لابن الحاجب في الصرف، وأنهى تبييضه سنة 734 هـ، كما ألف شرحاً على الكافية لابن الحاجب في النحو."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-94" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-al-shafih-db1f214f831d, note: "شاهد المصدر: له ⁦(شرح الشافية لابن الحاجب - خ)⁩ في الصرف — vol. 7 p. 182", sources: [source/al-aalam] }
+  - { type: authored, target: work/sharh-al-kafih-81f4d75cf51b, note: "شاهد المصدر: و ⁦(شرح الكافية)⁩ لابن الحاجب أيضا، في النحو — vol. 7 p. 182", sources: [source/al-aalam] }

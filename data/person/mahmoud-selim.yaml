@@ -1,0 +1,10 @@
+id: person/mahmoud-selim
+class: person
+label: { ar: "محمود سليم" }
+summary:
+  ar: "كان محمود سليم زراعياً مصرياً شغل منصب أستاذ بكلية الزراعة في القاهرة، وألف رسالة بعنوان نظام التعليم الزراعي بانجلترة، وكتاباً بعنوان بكتريولوجيا الألبان في مجلدين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-92" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/cairo, note: "شاهد المصدر: كان أستاذا بكلية الزراعة بالقاهرة. ووفاته فيها. — vol. 7 p. 176", sources: [source/al-aalam] }

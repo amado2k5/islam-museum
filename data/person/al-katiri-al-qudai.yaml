@@ -1,0 +1,10 @@
+id: person/al-katiri-al-qudai
+class: person
+label: { ar: "الكثيري القضاعي" }
+summary:
+  ar: "كان الكثيري القضاعي من سلاطين حضرموت، وولي الحكم سنة 1287 ه وعمره 17 سنة، مقيمًا في سيوون. استولى الجند على أكثر شؤون إمارته، وكان جيشه النظامي نحو خمسمائة جندي، وتوفي حاجًا في جبل عرفات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-98" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/jabl-rfat, note: "شاهد المصدر: توفي حاجا في جبل عرفات — vol. 7 p. 302", sources: [source/al-aalam] }

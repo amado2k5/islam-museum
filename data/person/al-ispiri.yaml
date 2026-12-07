@@ -1,0 +1,12 @@
+id: person/al-ispiri
+aliases: [person/al-isbiri, person/al-isibiri]
+class: person
+label: { ar: "الاسبيري" }
+summary:
+  ar: "من الرها ومولده في حلب، ألف كتاباً في التراكيب العربية من تاريخ الوصاف، وله كتاب في معرفة الدخيل المعرب بعنوان الطراز المذهب."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-88" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/aleppo, note: "شاهد المصدر: مولده في حلب — vol. 7 p. 156", sources: [source/al-aalam] }
+  - { type: authored, target: work/bian-ma-huah-tarikh-al-wasaf-man-al-tara-e05ee6d23231, note: "شاهد المصدر: وألف ⁦(بيان ما حواه تاريخ الوصاف من التراكيب العربية - خ)⁩ — vol. 7 p. 156", sources: [source/al-aalam] }

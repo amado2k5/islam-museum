@@ -1,0 +1,11 @@
+id: person/ibn-zarba
+class: person
+label: { ar: "ابن زرب" }
+summary:
+  ar: "كان ابن زرب من كبار القضاة وخطباء المنابر بالأندلس، وولي القضاء بقرطبة سنة 367 في أيام المؤيد الأموي. تتبع أصحاب ابن مسرة وأحرق كتبهم، ووضع كتاب الرد علي ابن مسرة، وصنف الخصال في فقه المالكية، وتوفي بعد قضاء استمر أكثر من ثلاثين عاماً."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-82" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-rad-ali-ibn-masrah-8b4e9b4b4245, note: "شاهد المصدر: ووضع كتاب ⁦(الرد علي ابن مسرة)⁩ — vol. 7 p. 135", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-khisal-saduq, note: "شاهد المصدر: وصنف ⁦(الخصال)⁩ في فقه المالكية — vol. 7 p. 135", sources: [source/al-aalam] }

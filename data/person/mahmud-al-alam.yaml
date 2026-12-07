@@ -1,0 +1,14 @@
+id: person/mahmud-al-alam
+class: person
+label: { ar: "محمود العالم" }
+summary:
+  ar: "فاضل أزهري من المنزلة التابعة للدقهلية، تعلم في الأزهر بالقاهرة وكان من مدرسي دار العلوم. له كتب منها أرجوزة في علم الكلام، وأنوار الربيع في الصرف والنحو، والمهم الجليل في علم الخليل، واختصر مشارع الأشواق في فكاهة الأذواق."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-92" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/manzala, note: "شاهد المصدر: من أهل ⁦(المنزلة)⁩ التابعة للدقهلية بمصر — vol. 7 p. 175", sources: [source/al-aalam] }
+  - { type: authored, target: work/arjuzah-fi-lm-al-kalam-ebe58df3b349, note: "شاهد المصدر: منها ⁦(أرجوزة في علم الكلام - خ)⁩ — vol. 7 p. 175", sources: [source/al-aalam] }
+  - { type: authored, target: work/anuar-al-rabi-fi-al-sarf-walanhu-walaman-6b58710627c6, note: "شاهد المصدر: و ⁦(أنوار الربيع في الصرف والنحو والمعاني والبيان والبديع - ط)⁩ — vol. 7 p. 175", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-mahm-al-jalil-fi-lm-al-khalil-69a5c7ce06c8, note: "شاهد المصدر: و ⁦(المهم الجليل في علم الخليل - خ)⁩ — vol. 7 p. 175", sources: [source/al-aalam] }
+  - { type: authored, target: work/fakahh-al-adhuaq-man-mashar-al-ashuaq-14d7399c1398, note: "شاهد المصدر: و ⁦(فكاهة الأذواق من مشارع الأشواق - ط)⁩ — vol. 7 p. 175", sources: [source/al-aalam] }

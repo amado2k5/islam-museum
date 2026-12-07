@@ -1,0 +1,10 @@
+id: person/mahmud-al-shahal
+class: person
+label: { ar: "محمود الشهال" }
+summary:
+  ar: "محمود الشهال شاعر من أهل طرابلس الشام، عُيّن في وظائف آخرها رئاسة كتاب مجلس الحقوق. كان حسن الصوت، ماهرا في تلحين القصائد، ويحسن نظم الموشحات، وله ديوان بعنوان عقد اللآل من نظم الشهال."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-93" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/diuan-qd-al-lal-man-nazm-al-shahal-7609ffe0ffa8, note: "شاهد المصدر: له ⁦(ديوان عقد اللآل من نظم الشهال - ط)⁩ — vol. 7 p. 177", sources: [source/al-aalam] }

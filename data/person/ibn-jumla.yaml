@@ -1,0 +1,10 @@
+id: person/ibn-jumla
+class: person
+label: { ar: "ابن جملة" }
+summary:
+  ar: "كان ابن جملة خطيباً للجامع الأموي بدمشق، وانقطع للخطابة والإفتاء والتأليف دون زيارة أحد. ورد على يلبغا والمنصور السلام وهو في المحراب دون احتفال، ومن كتبه الوقاية الموضحة لشرف المصطفى."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-94" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/al-waqaih-al-mudahh-lashraf-al-mastafi-56ee33687dca, note: "شاهد المصدر: من كتبه ⁦(الوقاية الموضحة لشرف المصطفى - خ)⁩ — vol. 7 p. 183", sources: [source/al-aalam] }

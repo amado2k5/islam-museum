@@ -1,0 +1,10 @@
+id: person/al-bundaniji
+class: person
+label: { ar: "البندنيجي" }
+summary:
+  ar: "كان فقيهاً من كبار الشافعية، وُلد ببندنيج قرب بغداد، وعُرف بفقيه الحرم لمجاورته بمكة نحو أربعين سنة. له كتاب في الفقه جزآن ضخمان، قال الإسنوي إنه مشهور في الحجاز واليمن، وتوفي بذي الذنبتين."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-81" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/dhi-al-dhanbatin, note: "شاهد المصدر: وفاته بذي الذنبتين — vol. 7 p. 130", sources: [source/al-aalam] }

@@ -1,0 +1,10 @@
+id: person/al-ma-muni
+class: person
+label: { ar: "المأموني" }
+summary:
+  ar: "ذكر ابن قاضي شهبة أن المأموني جمع تاريخاً في مجلدين، كما ألف شرحاً مختصراً لمقامات الحريري."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-102" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sharh-lamqamat-al-hariri-2441ae14c5e8, note: "شاهد المصدر: وصنف \" شرحا لمقامات الحريري\" مختصرا — vol. 8 p. 61", sources: [source/al-aalam] }

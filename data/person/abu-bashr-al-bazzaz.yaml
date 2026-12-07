@@ -1,0 +1,10 @@
+id: person/abu-bashr-al-bazzaz
+class: person
+label: { ar: "أبو بشر البزاز" }
+summary:
+  ar: "هارون بن حاتم التميمي، من أهل الكوفة، من قدماء المؤرخين والمقرئين وله اشتغال بالحديث. اختلف علماء الحديث في توثيقه، فعدّه ابن حبان في الثقات، بينما قال أبو حاتم عنه: أسأل الله السلامة. جمع تاريخاً حسب قول ابن الجزري، وأخذ القراءات عنه جماعة."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-102" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/kufa, note: "شاهد المصدر: من أهل الكوفة — vol. 8 p. 60", sources: [source/al-aalam] }

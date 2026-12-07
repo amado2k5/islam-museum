@@ -1,0 +1,10 @@
+id: person/al-khubushani
+class: person
+label: { ar: "الخبوشاني" }
+summary:
+  ar: "هو محمد بن الموفق بن سعيد بن علي، أبو البركات نجم الدين، فقيه شافعي نسبته إلى خبوشان من نواحي نيسابور. انتقل إلى مصر وحظي عند السلطان صلاح الدين، وصنف ⁦(تحقيق المحيط)⁩ في الفقه، وقال ابن خلكان إنه رآه في ستة عشر مجلداً."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-80" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/tahqiq-al-mahit-0b00cd51b6a6, note: "شاهد المصدر: وصنف ⁦(تحقيق المحيط)⁩ في الفقه — vol. 7 p. 120", sources: [source/al-aalam] }

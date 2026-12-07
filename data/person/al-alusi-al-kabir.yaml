@@ -1,0 +1,12 @@
+id: person/al-alusi-al-kabir
+class: person
+label: { ar: "الآلوسي الكبير" }
+summary:
+  ar: "كان الآلوسي مفسراً ومحدثاً وأديباً من المجددين، وُلد وتوفي في بغداد. تقلد الإفتاء سنة 1248 ه ثم عُزل، وسافر سنة 1262 ه إلى الموصل والآستانة. ألف كتاب روح المعاني في تسع مجلدات ونشوة الشمول، ونسبت أسرته إلى جزيرة آلوس في الفرات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-92" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/baghdad, note: "شاهد المصدر: من أهل بغداد، مولده ووفاته فيها. — vol. 7 p. 176", sources: [source/al-aalam] }
+  - { type: died_in, target: place/baghdad, note: "شاهد المصدر: من أهل بغداد، مولده ووفاته فيها. — vol. 7 p. 176", sources: [source/al-aalam] }
+  - { type: authored, target: work/ruh-al-mani-a3b58f946cfd, note: "شاهد المصدر: من كتبه ⁦(روح المعاني - ط)⁩ في التفسير — vol. 7 p. 176", sources: [source/al-aalam] }

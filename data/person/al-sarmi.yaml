@@ -1,0 +1,11 @@
+id: person/al-sarmi
+class: person
+label: { ar: "الصرمي" }
+summary:
+  ar: "كان الصرمي طبيباً منجماً يمنياً من أهل صنعاء، باشر العلاج مع علمه بالطب، واشتغل في الحديث. له شعر في ديوان على اليزدي، وألف كتاباً في الفلك بعنوان شمس الأوان فيما تعاقب عليه الملوان."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-101" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/sanaa, note: "شاهد المصدر: من أهل صنعاء — vol. 8 p. 58", sources: [source/al-aalam] }
+  - { type: authored, target: work/shams-al-auan-fima-taqb-lih-al-maluan-37c5aa09df74, note: "شاهد المصدر: و \" شمس الأوان فيما تعاقب عليه الملوان \" في الفلك — vol. 8 p. 59", sources: [source/al-aalam] }

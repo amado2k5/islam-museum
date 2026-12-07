@@ -1,0 +1,10 @@
+id: person/al-mawaq
+class: person
+label: { ar: "المواق" }
+summary:
+  ar: "كان فقيهاً مالكيًا وعالم غرناطة وإمامها في وقته. له كتاب ⁦(التاج والإكليل)⁩ في شرح مختصر خليل، وكتاب ⁦(سنن المهتدين في مقامات الدين)⁩."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-87" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/sann-al-mahtadin-fi-maqamat-din-e71c1bf1252a, note: "شاهد المصدر: و ⁦(سنن المهتدين في مقامات الدين - ط)⁩ — vol. 7 p. 155", sources: [source/al-aalam] }

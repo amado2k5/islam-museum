@@ -1,0 +1,15 @@
+id: person/nazim
+class: person
+label: { ar: "نظيم" }
+summary:
+  ar: "نظيم شاعر من كبار الزجالين في مصر، ولد في بركة السبع بالمنوفية. مات والده في عامه الأول فرباه خاله إسماعيل عاصم، وكان أبوه من رجال الثورة العرابية. خدم الثورة المصرية سنة 1918 بنظمه ومقالاته، ولُقّب بشاعر المظاهرات."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-92" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/bir-al-wadi-64ecc7bba502, note: "شاهد المصدر: له مؤلفات مطبوعة، منها ⁦(عبير الوادي)⁩ — vol. 7 p. 170", sources: [source/al-aalam] }
+  - { type: authored, target: work/kas-al-hakmah-44d767115c9b, note: "شاهد المصدر: و ⁦(كأس الحكمة)⁩ — vol. 7 p. 170", sources: [source/al-aalam] }
+  - { type: authored, target: work/sad-zaghlul-3d3d64ab4014, note: "شاهد المصدر: و ⁦(سعد زغلول)⁩ — vol. 7 p. 170", sources: [source/al-aalam] }
+  - { type: authored, target: work/al-han-al-asi-540323dba224, note: "شاهد المصدر: و ⁦(ألحان الأسى)⁩ — vol. 7 p. 170", sources: [source/al-aalam] }
+  - { type: authored, target: work/rs-balqis-b3afd49da59e, note: "شاهد المصدر: و ⁦(عرس بلقيس)⁩ — vol. 7 p. 170", sources: [source/al-aalam] }
+  - { type: authored, target: work/taht-zalal-al-nakhil-642dd01de891, note: "شاهد المصدر: و ⁦(تحت ظلال النخيل)⁩ — vol. 7 p. 170", sources: [source/al-aalam] }
