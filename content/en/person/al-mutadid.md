@@ -36,13 +36,13 @@ He also narrates with the family of Abi Talib that money was received from Muham
 ## His Death
 He died on Sunday, the seventh of Rabi' al-Thani in the year 289 AH, and his caliphate lasted nine years, nine months, and two days with al-Mas'udi. {cite:muruj-al-dhahab p. 595-597}
 
-## For the buds
+## For Sprouts
 Al-Mu'tadid Billah was an Abbasid caliph, pledged allegiance to him as crown prince in Safar 278 AH, assumed the caliphate in 279 AH, and died in 289 AH.
 
-## For explorers
-Al-Mu'tadid Billah was an Abbasid caliph. He was pledged allegiance as crown prince in Safar 278 AH; al-Tabari mentions that in 279 AH, Ja'far al-Mufawwakwas was deposed from the crown prince and al-Mu'tadid assumed the position in Muharram. Al-Mas'udi narrates that he was Abu al-Abbas Ahmad ibn Talha al-Muwaffaq, whose mother was a mother of a Roman son named Dirar. On the day of his uncle al-Mu'tamid's death, he was pledged allegiance on Tuesday for twelve nights remaining in Rajab 279 AH. According to al-Tabari, he traveled to Banu Shayban in 280 AH, and a battle occurred between him and the Kurds and the Bedouins in 281 AH; according to al-Suyuti, al-Muwaffaq appointed him to Ibn Tulun after his death in 270 AH and prepared him for Egypt, where a great battle occurred between him and Khumarwayh, in which the Egyptians won. Al-Mas'udi mentions that he camped at Amad in 286 AH and besieged it until its owner arrived safely. He died in the year 289 AH.
+## For Explorers
+Al-Mu'tadid was an Abbasid caliph. He was pledged allegiance as crown prince in Safar 278 AH; al-Tabari mentions that in 279 AH, Ja'far al-Mufawwakwas was deposed from the crown prince and al-Mu'tadid assumed the position in Muharram. Al-Mas'udi narrates that he was Abu al-Abbas Ahmad ibn Talha al-Muwaffaq, whose mother was a mother of a Roman son named Dirar. On the day of his uncle al-Mu'tamid's death, he was pledged allegiance in Rajab 279 AH. He traveled to Banu Shayban in 280 AH, and a battle occurred between him and the Kurds and the Bedouins in 281 AH; according to al-Suyuti, al-Muwaffaq appointed him to Ibn Tulun after his death in 270 AH and prepared him for Egypt, where a great battle occurred between him and Khumarwayh, in which the Egyptians won. Al-Mas'udi mentions that he camped at Amad in 286 AH and besieged it until its owner arrived safely. He died in the year 289 AH.
 
-## For Learners
+## For Scholars
 Al-Mu'tadid Billah was an Abbasid caliph, who was pledged allegiance as crown prince in Safar 278 AH, assumed the caliphate in 279 AH, and died in 289 AH. Al-Tabari mentions that in 279 AH, Ja'far al-Mufawwak was deposed from the crown prince, and Al-Mu'tadid assumed the position in Muharram. Al-Mas'udi narrates that he was Abu al-Abbas Ahmad ibn Talha al-Muwaffaq, whose mother was a mother of a Roman son named Dhirar; he was pledged allegiance on the day of his uncle al-Mu'tamid's death, Tuesday, twelve nights remaining in Rajab 279 AH. According to al-Tabari, he traveled to Banu Shayban in 280 AH, and a battle occurred between him and the Kurds and Bedouins in 281 AH. According to al-Suyuti, al-Mu'waffaq appointed him to Ibn Tulun after his death in 270 AH and prepared him for Egypt, where he and Khumarawayh had a great battle in which the Egyptians won. Al-Mas'udi mentions that he camped at Amad in 286 AH and besieged it until its owner, Muhammad ibn Ahmad, settled in safety.
 
 ## From the 'Deaths of Notables'

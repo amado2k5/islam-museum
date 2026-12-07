@@ -26,7 +26,7 @@ The transferred spoils are divided into fifths and four-fifths are distributed a
 
 The spoils are compensation for fighting and the calamity in it, not for the expenses borne by the fighter. "Whoever kills a soldier has the right to take it" is a matter of dispute whether it is a general legislation or a specific policy. The five-fifths of the lifespan of the loot is like the spoils {cite:usul-iqtisad-islami-0660 p. 217}.
 
-## For Learners
+## For Scholars
 In Islamic jurisprudence, spoils are the money Muslims took from the polytheists in war by force and force, and it is more general than spoils according to some scholars and more specifically according to others. It is mentioned in Surah Al-Anfal its division ([[passage/quran-8-41|Al-Anfal 41]]), so the jurists divided the five by these categories and four-fifths for the fighters — the knight received three arrows and the man had one share according to the majority. The jurisprudence books mention detailed rulings: Khalid ibn al-Walid's share in Mu'tah, the division of the spoils of Hunayn in the Ja'ranah, the differential between the arrow, and the Imam's permission to perform tanfil before dividing it to the best of the best. This includes real estate, movable property, livestock, and weapons, and excludes what was in the market without fighting, such as jizya and kharaj.
 
 ## In the Encyclopedia of Translated Islamic Terms and Dictionaries

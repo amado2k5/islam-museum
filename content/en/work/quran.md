@@ -104,13 +104,13 @@ The article mentions that the book was explicitly revealed in Arabic and was not
 
 The Islamic Encyclopedia article is much longer than this page. Its sections on literary forms, foreign vocabulary, and references are not summarized here, and the reader should refer to the article itself.
 
-## For the buds
+## For Sprouts
 The Quran is the Holy Book of Allah, revealed to the Prophet Muhammad, containing 114 surahs that Muslims recite and memorize.
 
-## For explorers
+## For Explorers
 The Quran is the sacred book of Islam. Muslims believe that it is the word of God revealed to the Prophet Muhammad. It contains 114 surahs, which Muslims recite in their prayers, and many of them memorize them by heart.
 
-## For Learners
+## For Scholars
 The sacred book of Islam, which Muslims believe was revealed to the Prophet Muhammad by revelation. It contains 114 surahs and 6236 verses in the Hafs narration, as well as in the text of the revelation. It was revealed separately over about twenty-three years and was compiled into a single Mushaf during the era of Uthman. The museum displays verses from the text of the Frozen Revelation alone, and does not write the Quran in any other way. Quranic sciences, such as exegesis, tajweed, and qira'at, are displayed in their entrances.
 
 ## In the Encyclopedia of Translated Islamic Terms and Dictionaries

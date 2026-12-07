@@ -27,13 +27,13 @@ The author mentions that most of the industries that existed in the Arabs, such 
 ## For young visitors
 Yemen is an ancient land in the south of the peninsula; many tribes have migrated from it everywhere, and kingdoms have successively ruled it before Islam.
 
-## For the buds
+## For Sprouts
 Yemen is a country in southern Arabia with a very ancient history. It has ancient civilizations such as Saba, which is mentioned in the Quran, and it has the famous Marib Dam. The Prophet sent messages and workers to his family, some of whom converted to Islam in large numbers.
 
-## For explorers
+## For Explorers
 Yemen is a country in the south of the Arabian Peninsula that was famous in ancient times for the kingdoms of Saba, Himyar, Ma'in, and Hadramaut, and its fame reached the Marib Dam, which is mentioned in the Quran in the story of Saba. Yemen was ruled by successive states from Abyssinia and Persia, then the Prophet sent letters and agents to its people: Ali ibn Abi Talib, Mu'adh ibn Jabal, and Al-Bara' ibn Azib on occasions, and Yemeni delegations submitted to the Prophet, including Al-Ash'ath ibn Qays. In Islam, Yemen intertwined with conquests: families and armies emerged from it, and from modern capitals such as Sana'a, Zabid, Taiz, and Aden.
 
-## For Learners
+## For Scholars
 Yemen is a region in southern Arabia with the deepest pre-Islamic civilizational chain in the Arabian Peninsula: the kingdoms of Saba, Ma'in, Hadramawt, Qatban, and Himyar, and agricultural prosperity based on the Marib Dam and other dams. It is associated with early mythology in the Quran (the story of Saba) and historical sources, and its rule was Abyssinia of Aksum, then Sasanian Persian before Islam. In the biography, Yemen appears as a messenger, emigrant, and Muslim: the Prophet's message to his rule, the Islam of his people at the hands of Ali ibn Abi Talib, Mu'adh ibn Jabal, and others, and delegations in the year of delegations including Al-Ash'ath ibn Qays al-Kindi. After the conquests, he entered the Islamic region: from his cities Sana'a, Zabid, Taiz, Aden, and Abyan. His Zaydi Imamate later formed a historical entity, and among his schools were Zaydi and Shafi'i jurisprudence. Historians read it as a bridge between the island and the Horn of Africa and as a center for the navy, perfume, and copper.
 
 ## In Yaqut's dictionary of countries

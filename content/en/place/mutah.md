@@ -35,13 +35,13 @@ The museum's materials about this place include: events that took place there: 5
 ## What this page covers
 This page is comprehensive for the events, people, and buildings the museum connects to the place; it is not a complete historical description; a description of the place and its history from original sources will be added in future installments.
 
-## For the buds
+## For Sprouts
 Mu'tah is a village in southern Jordan, near where Muslims fought a Byzantine army in 629 AD.
 
-## For explorers
+## For Explorers
 Mu'tah is a village in southern Jordan, near where Muslims fought a Byzantine army in 629 AD. Its approximate coordinates are 31.0925 north and 35.6944 east.
 
-## For Learners
+## For Scholars
 Mu'tah is a village in southern Jordan, near where Muslims fought a Byzantine army in 629 AD. Its approximate coordinates are 31.0925 north and 35.6944 east.
 
 ## In the Encyclopedia of Translated Islamic Terms and Dictionaries
