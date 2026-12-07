@@ -27,13 +27,13 @@ Al-Mutawakkil wrote Ubaidullah bin Yahya bin Khaqan {cite:tabari-khayyat-part3 Ù
 - References are by the scan page number, not by printed numbering.
 - The material is very partial; no full translation of his succession was written due to not reading the other pages.
 
-## For the buds
+## For Sprouts
 Al-Mutawakkil 'ala Allah was an Abbasid caliph. The private pledge was pledged allegiance at the time of al-Wathiq's death, then the general pledged allegiance to him at sunset. His two sons took over the roles of prayer, assistant, judiciary, grievances, and taxation, and left for the cities after the end of Ibn al-Ba'ith's decree.
 
-## For explorers
+## For Explorers
 Al-Mutawakkil 'ala Allah was an Abbasid caliph; a special pledge was made to him at the time of al-Wathiq's death, then a general pledge was made to him at sunset, as mentioned by al-Tabari. He appointed his two sons to the roles and responsibilities mentioned in the book, including prayer, assistance, judiciary, grievances, and taxation. He appointed Ubayd Allah ibn Yahya ibn Khaqan as a trustee, and sent his son al-Mu'tazz to visit Ishaq ibn Ibrahim during his illness along with Bagha al-Sharabi. He went out to Mada'in in Jumada al-Awwal after the end of Ibn al-Ba'ith's order.
 
-## For Learners
+## For Scholars
 Al-Mutawakkil 'ala Allah was an Abbasid caliph; a special pledge was made to him at the time of al-Wathiq's death, then the general pledge was given to him at sunset, as mentioned by al-Tabari. Al-Mutawakkil appointed his two sons with the duties and responsibilities mentioned in the book, including prayer, support, judiciary, grievances, and taxation. He appointed Ubayd Allah ibn Yahya ibn Khaqan; he sent his son al-Mu'tazz to visit Ishaq ibn Ibrahim during his illness along with Bugha al-Sharabi. Al-Mutawakkil went out to Mada'in in Jumada al-Awwal after the end of Ibn al-Ba'ith's decree.
 
 ## From the 'Deaths of Notables'

@@ -13,13 +13,13 @@ The exact location in the coordinates requires an additional source.
 ## In the Encyclopedia of Islamic Content
 The card mentions that Arafat is a flat area outside the boundaries of the Grand Mosque in Mecca, located 20 km east of Mecca, where the Arafat stand is held from after the noon prayer on the ninth of Dhu al-Hijjah until sunset. It is the only sacred site outside the boundaries of the Haram, and its landmarks include the Namirah Mosque and Mount Rahma {cite:islamenc 103/5315}.
 
-## For the buds
+## For Sprouts
 Arafat is a plain outside Mecca where pilgrims stand on the ninth of Dhu al-Hijjah, where they listen to the sermon and supplicate to God until sunset. The Prophet said that standing at Arafah is the same as Hajj; whoever does not stand there has no Hajj.
 
-## For explorers
+## For Explorers
 Arafat (Arafat) is a plain about twenty kilometers east of Mecca, outside the boundaries of the Haram. Pilgrims stand there on the ninth of Dhu al-Hijjah from noon until sunset, listen to the sermon, pray, and supplicate there. The Prophet said, 'Hajj is Arafah,' so standing today is a pillar without which Hajj is not valid. Among its landmarks is the Small Mount of Mercy, mentioned among people in the story of Adam and Eve. Its plain can accommodate millions of pilgrims, and crowds depart it at night to Muzdalifah and then Mina. It has white border flags separating it from the Haram.
 
-## For Learners
+## For Scholars
 Arafat is a plain about twenty kilometers east of Mecca, outside the boundaries of the Haram, and the site of the standing stand is on the ninth of Dhu al-Hijjah. It is established in the hadiths that 'Hajj Arafah,' meaning standing, is a greater pillar without which Hajj is performed. The Prophet stood there during the Farewell Pilgrimage and delivered the famous sermon. The books of the biography mention that it was revealed here [[passage/quran-5-3|Ayat al-Ma'idah 3]]. Jurists of the schools of thought regulate the time of standing from the afternoon of the Day of Arafah until the dawn of the Day of Sacrifice, and most permit a moment of standing at night for the weak. Among its landmarks is the Mountain of Mercy on its eastern edge, which in hadith is connected to the story of the meeting of Adam and Eve, and the warning of white border flags that it is outside the Haram, so both pilgrims and non-pilgrims may stand there. After sunset, crowds are sent from it to Muzdalifah and then Mina, and state agencies manage the flow of millions of pilgrims within hours.
 
 ## On the Shaarawi program "In the Realm of the Holy Hadith"

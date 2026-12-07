@@ -11,13 +11,13 @@ Muzdalifah is located between Arafah and [[place/mina|Mona]]. Pilgrims spend the
 ## In the Encyclopedia of Islamic Content
 The card mentions that Muzdalifah is located between Mina and Arafat, southeast of the Grand Mosque, and that it is the third site through which pilgrims pass through and contains the Sacred Mosque. Pilgrims stay there until the morning of Eid al-Adha, then depart to Mina {cite:islamenc 103/5326}.
 
-## For the buds
+## For Sprouts
 Muzdalifah is a place between Arafat and Mina, where pilgrims spend the night on the night of sacrifice.
 
-## For explorers
+## For Explorers
 Muzdalifah is a place between Arafat and Mina, where pilgrims spend the night of sacrifice after standing at Arafat and before stoning the Jamarat in Mina.
 
-## For Learners
+## For Scholars
 Muzdalifah is a place between Arafat and Mina, where pilgrims spend the night of sacrifice — the station between standing at Arafat during the day and stoning the Jamrah al-Aqaba in Mina on the morning of the tenth day.
 
 ## In the dictionary of countries

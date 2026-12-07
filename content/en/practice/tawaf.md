@@ -14,13 +14,13 @@ The Hanafis, Malikis, and Hanbalis have counted seven types: the Tawaf of arriva
 ## Arrival Circumambulation
 It is called the Tawaf of the Arrival, the Flowers, the Greeting, the Meeting, and the First Covenant of the House. It was prescribed for those coming from outside Mecca to greet the House, and it is a Sunnah for the newcomers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11249}
 
-## For the buds
+## For Sprouts
 Tawaf is the seven rounds of walking around the Holy Kaaba in Mecca with supplication, remembrance, and tranquility.
 
-## For explorers
+## For Explorers
 Tawaf is a noble act of worship performed by Muslims by circling around the Holy Kaaba seven times, with the Kaaba to the left of Taif. Each round begins from the Black Stone with takbir and supplication, and Muslims from all over the earth perform Tawaf together in reverence that expresses the unity of believers and the unity of their hearts in obedience to Allah.
 
-## For Learners
+## For Scholars
 A pillar worship ritual during Hajj and Umrah, recommended in voluntary acts, consisting of circling the Holy Kaaba seven consecutive circuits in complete purity, making the Kaaba to his left. The Tawaf begins and concludes alongside the Black Stone by touching or pointing to it with the takbir. Sunnahs are associated with it, such as imprinting the cloak and sand in the first three rounds for men during the Tawaf al-Qadum, praying two rak'ahs behind the Station of Ibrahim, and drinking Zamzam water. Its types vary between Tawaf al-Qadum, Tawaf al-Ifadah (the major pillar of Hajj), Farewell Tawaf, and Tawaf al-Tawaw. In Islamic thought, it embodies a central symbolism around the centrality of monotheism and the continuous movement of beings in glorification and submission to the Creator.
 
 ## Purity for Tawaf according to Al-Nawawi in total

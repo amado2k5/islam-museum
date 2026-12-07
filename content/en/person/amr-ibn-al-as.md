@@ -53,13 +53,13 @@ Before arbitration, Egypt secured Muawiyah's favor, defeating Muhammad ibn Abi B
 ## In the Encyclopedia of Islamic Content
 The card identifies him as a Quraysh with the kunya Abu Abdullah. He is described as the foremost of Quraysh, known for his insight and decisiveness. It is mentioned that he migrated to the Prophet as Muslim in the early year 8 AH accompanied by Khalid ibn al-Walid and Uthman ibn Talha. His death is dated to 42 AH. {cite:islamenc 108/10228}.
 
-## For the buds
+## For Sprouts
 Amr ibn al-As was a clever man from Quraysh who initially opposed the Muslims but later converted to Islam before the conquest of Mecca. He later became one of the senior commanders of the Muslim armies, conquering Egypt, building the city of Fustat and its mosque that bears his name.
 
-## For explorers
+## For Explorers
 Amr ibn al-As was one of the most famous diplomats of Quraysh: Quraysh sent him to negotiate on their behalf, and he was part of the delegation that tried to persuade the Negus to hand over the emigrants. He embraced Islam shortly before the conquest of Mecca along with Khalid ibn al-Walid and Uthman ibn Talha, so the Prophet accepted and appointed him. The Prophet sent him with an army to the same chains, then he was among the leaders in the conquests: conquering Palestine, then leading the conquest of Egypt during the reign of Umar ibn al-Khattab, and founded the city of Fustat, which contains the Mosque of Amr, which still exists. He was deposed and returned governor, and during the first turmoil, he sided with Muawiya and was a judge in Siffin, and he died in Fustat.
 
-## For Learners
+## For Scholars
 Amr ibn al-As ibn Wa'il al-Sahmi al-Qurashi was one of the most cunning political figures of his generation. He first appeared among the polytheists: al-Najashi sent him to him along with Abdullah ibn Abi Rabi'ah to drive away the emigrants from Abyssinia, but the Negus returned them. Biographies mention his cunning in negotiations. He converted to Islam shortly before the conquest of Mecca in the eighth year with Khalid ibn al-Walid and Uthman ibn Talha after seeing there was no way out. The Prophet sent him to the same chain at the end of his life. He was part of the conquests: he was a figure in the armies of the Levant, then went out to Egypt and conquered it around 20 AH after the siege of Babylon and his peaceful entry into Alexandria. He founded Fustat and its mosque by Uthman. Uthman deposed him and then returned to him. In the first turmoil, he was with Muawiya and was arbitrator in the Battle of Siffin with Abu Musa al-Ash'ari. Sources mention the story of raising the Qur'ans in it. He governed Egypt during Muawiya's reign and died in Fustat around the year 43 AH, where he is buried in his grave. Historians read it as an example of political competence that shifted from the camp of rivalry to state-building.
 
 ## From the program 'Garden of Hope' by Omar Abdelkafi

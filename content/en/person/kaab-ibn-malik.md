@@ -23,13 +23,13 @@ The truthful poet of the Prophet from the people of Medina, he defended the trut
 ## In the Encyclopedia of Islamic Content
 The card says he is an Ansari Salmi, the poet and companion of the Messenger of God, one of those who witnessed Aqaba, and one of the three who missed the Battle of Tabuk, so may God forgive them {cite:islamenc 108/10237}.
 
-## For the buds
+## For Sprouts
 Ka'b ibn Malik was a poet among the three poets of the Prophet and a knight of the Ansar from Banu Salama al-Khazraj. He witnessed the Second Pledge of Aqabah and defended Islam with his poems in Hunayn and the siege of Taif. He is one of the three who repented in Tabuk.
 
-## For explorers
+## For Explorers
 Ka'b ibn Malik from Banu Salama from the Khazraj tribe, one of the three poets of the Prophet and a knight among the Ansar; he witnessed the Second Pledge of Aqabah and the Battle of Al-Mashahid, defended Islam with his poems on Hunayn and the siege of Taif — in Hunayn, he composed his famous poem describing the heroism of the Muslims and the defeat of the polytheist forces. He left Tabuk "without doubt or hypocrisy," according to Ibn Ishaq, being one of the three left behind along with Mararah ibn al-Rabi' and Hilal ibn Umayyah. He narrated his story himself: his delay in preparing and his loyalty to the Prophet, the boycott for fifty nights, then his repentance was accepted and his vow of truthfulness was accepted.
 
-## For Learners
+## For Scholars
 Ka'b ibn Malik from Banu Salamah of Khazraj, one of the three poets of the Messenger of God and a knight among the Ansar; he witnessed the Second Pledge of Aqabah and the Martyrs, defended Islam with his poems on Hunayn and the siege of Ta'if—he wrote in Hunayn his famous poem opening "And Say: Do Not Weep for Her Brother," in which he describes the heroism of the Muslims, the defeat of polytheist forces, the destruction of the fortresses of Taif, and the battle of Thaqif. He stayed behind from Tabuk "without doubt or hypocrisy," according to Ibn Ishaq, being one of the three who stayed behind along with Mararah ibn al-Rabi' and Hilal ibn Umayyah. He narrated his story himself with the chain of transmission from Ibn Ishaq from al-Zuhri: his delay in preparing and his loyalty to the Prophet and the boycott for fifty nights, then his repentance was accepted and his vow of truthfulness was accepted. He mentioned that he witnessed Aqaba with the Prophet when they embraced Islam, and that he missed Badr alone before Tabuk.
 
 ## In 'The Banks of Al-Kawthar' by Abu Ishaq Al-Huwaini
