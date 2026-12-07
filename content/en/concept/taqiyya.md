@@ -2,8 +2,8 @@
 id: concept/taqiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/taqiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/taqiyya.md}
 ---
 ## Summary
 Ahmed Amin presents in "The Dawn of Islam Taqiyya" a complementary part to the teachings of the Shiites they adhered to, which for them is the secret system in their affairs. {cite:duha-islam p.876}
@@ -32,3 +32,6 @@ The author mentions that Al-Tusi brought reports about wiping over the feet, the
 The author presents the concept of Ahl al-Sunnah: taqiyya is a concession in cases of necessity that is only with disbelievers. He cites the verse from Al-Imran, the interpretations of Al-Tabari, and Ibn Kathir, and believes that taqiyya is with Muslims who oppose them, and that the Shiites made it a continuous obligation until the Mahdi emerges. {cite:sallabi-ali-vol2 p. 362} {cite:sallabi-ali-vol2 p. 363}
 
 What the author presents here is a presentation of the Shiite stance as described and a critique of it, and does not include a judgment from the museum on either side.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries presents this entry under the title "Taqiyya," classifying it under "Creed, then Names and Rulings, and Then Increase and Decrease of Faith." Its title is translated into English as "Dissimulation," into Urdu as "Taqiyya Karna," into French as "Péril / Prudence," into Spanish as "Prudencia, el cuidado," and into Indonesian as "Kepura-puraan." {cite:terminologyenc 46077}

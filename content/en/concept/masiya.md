@@ -2,8 +2,8 @@
 id: concept/masiya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/masiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/masiya.md}
 ---
 ## Summary
 In linguistics, sin is deviating from obedience and disobeying a command, and in terminology, it is a forbidden act specifically intended, and it is a slip that is an unintentional act in itself, but rather connected to the doer by a permissible act intended by him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14768}
@@ -25,3 +25,6 @@ Sin is not a reason for a concession; the sinner's journey is not shortened or b
 
 ## Search Locations
 The rulings of repentance are reversed in 'Tawbah,' covering in 'covering,' travel in 'travel,' zakat in 'zakat,' endowment in 'endowment,' and vows in 'vows.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14777} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14779}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Disobedience," classifying it under "Creed, then Faith in God Almighty, then Monotheism of Divinity." Its title is translated into English as "Disobedience," into Urdu as "Disobedience," into French as "[Acte de] Désobéissance," and into Indonesian as "Maksiat." {cite:terminologyenc 14897}

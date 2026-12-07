@@ -2,8 +2,8 @@
 id: concept/qay
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qay.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/qay.md}
 ---
 ## Summary
 In language, vomiting is derived from the verbal root 'qāʿ,' then it was used for expelled food. In technical terminology, it is the food that comes out after it has settled in the stomach {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13102}. Jurists distinguish between it and 'qalas', which is what comes out of the throat with or below the mouth, not remaining; if it returns, it is vomiting {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13102}. The article addresses the purity and impurity of vomiting, and its effect on ablution, prayer, and fasting {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13102}.
@@ -32,3 +32,6 @@ Jurists have agreed that if a fasting person is overcome by vomiting, his fast i
 
 ## Search Locations
 The author refers in detailing the rulings of ablution to the entry 'wudu', and in the rulings of fasting, to the entry 'fasting' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13105} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13107}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Vomit" and classifies it under "Other." Its title is translated into English as "Vomit," into Urdu as "Qay (التی)," into French "Vomissement, vomissure," and into Indonesian "Muntah." {cite:terminologyenc 7471}

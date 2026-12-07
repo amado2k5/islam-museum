@@ -2,38 +2,42 @@
 id: place/tabuk
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/tabuk.md}
 ---
 
-## Summary
-A town in the north-west of the Arabian Peninsula. It was the furthest point reached by the Prophet's expedition in 630 CE, near the Byzantine frontier.
+## Overview
+A town in the northwest of the Arabian Peninsula, the farthest point reached by the Prophet's campaign in 630 AD towards the Byzantine borders.
 
 ## Location
-Its approximate coordinates are 28.38 N and 36.57 E {cite:geonames-gazetteer}.
+Its approximate coordinates are 28.38 North and 36.57 East {cite:geonames-gazetteer}.
 
-## In the museum
-The museum's material on this place includes events that took place here: 10.
+## At the museum
+Museum materials about this place include: events that took place there: 10.
 
-### Events that took place here
-- [[event/expedition-to-tabuk|The expedition to Tabuk]] (630 CE)
-- [[event/abu-khaythama-joins-the-army|Abu Khaythama joins the Prophet]] (630 CE)
-- [[event/hypocrites-mock-the-army-and-excuse|The mockery of a group of hypocrites, and their excuses]] (630 CE)
-- [[event/treaty-of-ukaydir|The Prophet's treaty with Ukaydir]] (630 CE)
-- [[event/the-prophets-she-camel-strays|The straying of the Prophet's she-camel, and the words of Zayd ibn al-Lusayt]] (630 CE)
-- [[event/treaty-of-ayla|The Prophet's treaty with Yuhanna ibn Ru'ba, lord of Ayla]] (630 CE)
-- [[event/burial-of-dhu-al-bijadayn|The burial of Abd Allah Dhu al-Bijadayn at Tabuk]] (630 CE)
-- [[event/abu-dharr-lags-behind-on-the-march|Abu Dharr lags behind and catches up on foot]] (630 CE)
-- [[event/prophets-mosques-between-medina-and-tabuk|The Prophet's mosques between Medina and Tabuk]] (630 CE)
-- [[event/tabuk-stay-and-return|The stay at Tabuk and the return to Medina]] (630 CE)
+### Events that took place there
+- [[event/expedition-to-tabuk|Battle of Tabuk]] ⁦(630م)⁩
+- [[event/abu-khaythama-joins-the-army|Abu Khaythama's Follow-up to the Prophet]] ⁦(630م)⁩
+- [[event/hypocrites-mock-the-army-and-excuse|Rahat's mockery of the hypocrites and their apology]] ⁦(630م)⁩
+- [[event/treaty-of-ukaydir|The prophet reconciled with Akedar]] ⁦(630م)⁩
+- [[event/the-prophets-she-camel-strays|The misguidance of the Prophet's she-camel and the words of Zaid bin the liars]] ⁦(630م)⁩
+- [[event/treaty-of-ayla|The Prophet reconciled with Yahna ibn Ru'bah, the owner of Ayla]] ⁦(630م)⁩
+- [[event/burial-of-dhu-al-bijadayn|Abdullah Dhi Al-Bajadeen was buried in Tabuk]] ⁦(630م)⁩
+- [[event/abu-dharr-lags-behind-on-the-march|The backwardness of Abu Dharr and his followers walking]] ⁦(630م)⁩
+- [[event/prophets-mosques-between-medina-and-tabuk|The Prophet's Mosques between Medina and Tabuk]] ⁦(630م)⁩
+- [[event/tabuk-stay-and-return|Residence in Tabuk and return to the city]] ⁦(630م)⁩
 
 ## What this page covers
-This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. A description of the place and its history will be added from primary sources in the coming batches.
+This page is comprehensive for the events, people, and buildings the museum connects to the place; it is not a complete historical description; a description of the place and its history from original sources will be added in future installments.
 
-## For Sprouts
-Tabuk, a town in the northwest of the Arabian Peninsula, the farthest point the Prophet's campaign reached toward the Byzantine border in 630 CE.
+## For the buds
+Tabuk is a town in the northwest of the Arabian Peninsula, the farthest point reached by the Prophet's campaign in 630 AD towards the Byzantine borders.
 
-## For Explorers
-Tabuk, a town in the northwest of the Arabian Peninsula, the farthest point the Prophet's campaign reached toward the Byzantine border in 630 CE. Its rough coordinates are 28.38 north, 36.57 east.
+## For explorers
+Tabuk is a town in the northwest of the Arabian Peninsula, the farthest point reached by the Prophet's campaign in 630 AD towards the Byzantine border. Its approximate coordinates are 28.38° North and 36.57 E.
 
-## For Scholars
-Tabuk, a town in the northwest of the Arabian Peninsula, the farthest point the Prophet's campaign reached toward the Byzantine border in 630 CE. Its rough coordinates are 28.38 north, 36.57 east.
+## For Learners
+Tabuk is a town in the northwest of the Arabian Peninsula, the farthest point reached by the Prophet's campaign in 630 AD towards the Byzantine border. Its approximate coordinates are 28.38° North and 36.57 E.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Tabuk' and classifies it under 'Places'. Its title is translated into English as 'Tabook'. {cite:terminologyenc 75962}

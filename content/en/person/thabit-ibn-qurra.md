@@ -2,17 +2,27 @@
 id: person/thabit-ibn-qurra
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/thabit-ibn-qurra.md}
 ---
-## Overview
-Thabit ibn Qurra al-Harrani, of the Sabians. His name in the Fihrist is Abu al-Hasan Thabit ibn Qurra ibn Marwan. He was born in the year 221 AH and died in 288 AH, aged seventy-seven solar years {cite:fihrist-ibn-al-nadim p.380}.
+## Summary
+Thabit bin Qurra al-Harrani, from the Sabians. His lineage in the index is: Abu al-Hasan Thabit bin Qurra bin Marwan. He was born in 221 AH and died in 288 AH, and he was seventy-seven solar years old. {cite:fihrist-ibn-al-nadim p.380}
 
-## His career
-He was a money-changer in Harran. Muhammad ibn Musa took him along when he saw that he was eloquent, then connected him with al-Mu'tadid and brought him in among the astrologers. Ibn al-Nadim says that the origin of the leadership of the Sabians at the courts of the caliphs was Thabit ibn Qurra {cite:fihrist-ibn-al-nadim p.380}.
+He was a money changer from Bahran and was accompanied by Muhammad ibn Musa when he saw him eloquent, then connected him with Al-Mu'tadid and included him among astrologers. Ibn al-Nadim mentions that the origin of the leadership of the Sabians was in the presence of the caliphs Thabit ibn Qurra. {cite:fihrist-ibn-al-nadim p.380}
 
-Ibn al-Nadim also reports that the Banu al-Munajjim used to pay him, together with [[person/hunayn-ibn-ishaq|Hunayn ibn Ishaq]], about five hundred dinars a month for translation and attendance {cite:fihrist-ibn-al-nadim p.340}.
+It is mentioned that the sons of the mine used to provide for him with [[person/hunayn-ibn-ishaq|Hunayn ibn Ishaq]] About five hundred dinars per month for transportation and escort. {cite:fihrist-ibn-al-nadim p.340}
 
-al-Mas'udi reports that when [[person/al-mutadid|al-Mu'tadid]], in the year 289 AH, was pursuing Wasif the servant, he came to the temple of Antioch, venerated it, and spoke of its significance {cite:muruj-al-dhahab p.542}.
+And according to Al-Mas'udi that when he fulfilled [[person/al-mutadid|Al-Mu'tadid]] In the year 289 AH, in request of the servant's servant, the temple of Antioch came and magnified it and informed him about it. {cite:muruj-al-dhahab p.542}
 
-## In the Biblissima authority file
-The French Biblissima authority file records this person under the identifier Q271 with the name form «Abū al-Ḥasan T̲ābit ibn Qurrah al-Ṣābī (083.?-0901)», the form including the years of birth and death as the file gives them. {cite:biblissima Q271}
+## In the Biblissima reference file
+The French reference file Biblissima records this flag under ID Q271 in the name form «Abū al-Ḥasan T̲ābit ibn Qurrah al-Ṣābī (083.? -0901)», and the format includes the birth and death years as provided in the file. {cite:biblissima Q271}
+
+## From the 'Deaths of Notables'
+## Definition
+Thabit bin Qurra was a Sabian bee. {cite:wafayat-ihsan-abbas vol. 1 p. 314}
+
+## His Biography
+His followers prevented Thabit ibn Qurra from entering the Temple, then returned to Maqqa and left Harran. {cite:wafayat-ihsan-abbas vol. 1 p. 313} Thabit ibn Qurra settled in Kafr Tutha, then Muhammad ibn Musa accompanied him to Baghdad. {cite:wafayat-ihsan-abbas vol. 1 p. 313}
+
+## His Works
+Thabit ibn Qurra excelled in medicine, predominantly in philosophy. {cite:wafayat-ihsan-abbas vol. 1 p. 313} Thabit ibn Qurra refined Euclid's book, which was Arabized by Hunayn ibn Ishaq. {cite:wafayat-ihsan-abbas vol. 1 p. 313}

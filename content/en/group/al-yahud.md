@@ -2,21 +2,24 @@
 id: group/al-yahud
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/group/al-yahud.md}
 ---
 
 ## Summary
-The Jews in the sources are the people of the Torah among Banu Isra'il and those who joined their faith: the tribes of Yathrib — Qaynuqa', al-Nadir and Qurayza — the Jews of Khaybar and Najran, and those who came after them in the cities of Islam. The Qur'an calls them "those who are Jews" and al-Yahud; the Sunna and the Sira keep their covenants, their affairs and their rabbis.
+The Jews in the sources are the People of the Torah from the Children of Israel and those who followed their religion: the tribes of Yathrib — Banu Qaynuqa, Banu Nadir, Banu Qurayza — the Jews of Khaybar and Najran, and those who came after them in the lands of Islam. The Quran calls them "those who Jews" and "the Jews," and the Sunnah and the biography preserve their covenants, events, and rabbis.
 
 ## In the texts
-The Qur'an names the Jews in many places: it gathers them with the Christians, the Sabians, the Magians and the polytheists in Surat al-Hajj; describes their disputes, questions, scripture and its bearers; and tells of their markets and partners, while a party among them is rebuked for distortion and breaking. Surat al-Baqara carries the longest Banu Isra'il narratives, and al-Ma'ida and al-Nisa' their rulings and positions {cite:tafsir-tabari-shakir-v01}.
+The Qur'an mentions the Jews in many places: it unites them with Christians, Sabians, Magians, and polytheists in Surah Al-Hajj, describes their debates, questions, their letters, and their campaigns for it, commands their contract, announces their construction for sale and partners, and criticizes some of them for distortion and refutation. Surah Al-Baqarah contains the clearest stories of the Children of Israel, and Al-Ma'idah and An-Nisa contain their rulings and stances {cite:tafsir-tabari-shakir-v01}.
 
-## In the Sira and history
-The Prophet made with the Jews of Medina the covenant the historians call 'the Sheet': it made them one ummah with the believers, theirs their religion and the Muslims theirs, with succour against whoever fought the people of the Sheet, and loyalty without sin. Then came the affairs of Qaynuqa', al-Nadir and Qurayza; Khaybar and Medina's villages were taken; and the Jews of Yathrib, Khaybar, Najran and Wadi al-Qura remained on the dhimma and jizya under the caliphs {cite:ibn-hisham-sira} {cite:mubarakpuri-raheeq}. The historians also record the Jews of Egypt, al-Sham, Yemen and Khurasan and their dhimma rules in Islam {cite:tarikh-al-tabari}.
+## In Biography and History
+The Prophet made a document with the Jews of Medina that historians call the "Al-Sahifa": He made them a nation with the believers, they have their religion, and they have their religion, and they have victory over those who fought the people of Al-Sahifa, and that there is sincerity and righteousness between them without sin. Then the events of Banu Qaynuqa, Nadir, and Qurayza occurred, and Khaybar and the villages of Medina were conquered, while the Jews of Yathrib, Khaybar, Najran, and Wadi al-Qura remained subject to the dhimma and jizya during the caliphs' era {cite:ibn-hisham-sira} {cite:mubarakpuri-raheeq}. Historians mention the Jewishness of Egypt, the Levant, Yemen, and Khorasan and what they had in Islam regarding the rulings of the dhimmis. {cite:tarikh-al-tabari}.
 
-## For younger visitors
-The Jews are the people of the Torah; many of them lived in Yathrib, Khaybar and Najran, so the Prophet made the Covenant of Medina with them, and then the known events followed.
+## For young visitors
+The Jews are the people of the Torah; many of them lived in Yathrib, Khaybar, and Najran. The Prophet established a newspaper of Medina with them, and then the well-known events took place.
 
-## Notes for researchers
-The sources distinguish 'Banu Isra'il' — the first community of Musa — from 'the Jews' of Medina and Khaybar, and name their rabbis — Huyayy ibn Akhtab, Ka'b ibn al-Ashraf, Sallam ibn Mishkam and Kinana — in the Sira and the Tabaqat.
+## Notes for Researchers
+Sources distinguish between the 'Children of Israel,' the first nation of Moses, and the 'Jews,' the people of Medina and Khaybar, mentioning their rabbis — Huhyy ibn Akhtab, Ka'b ibn al-Ashraf, Salam ibn Mishkam, and Kenana — in the biography and classes.
 
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Jews," classifying it under "Creed, then Religions and Religions, then Abrahamic Religions." Its title is translated into English as "Jews," into Urdu as "Jews," into French as "Les Juifs," and into Indonesian as "Yahudi." {cite:terminologyenc 11343}

@@ -2,11 +2,15 @@
 id: concept/al-sar
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/al-sar.md}
 ---
 
 ## Definition
-Epilepsy is an illness that bars the psychic organs from the acts of sensation, motion and standing upright, though not completely; this is because of an obstruction that occurs, and most of it is a general convulsion arising from a lesion that prevents the power of sense and motion from passing fully into the nerve and the organs, without cutting them off entirely, and it prevents the ability to stand, so the person cannot remain upright with it {cite:canon-ibn-sina-print-v2 p.118}
+Epilepsy is a condition that partially prevents the psychological organs from sensory functions, movement, and erection, mainly due to a blockage that occurs, most commonly due to total spasms that cause a lesion, preventing the full penetration of sensory and motor power in the nerves and organs without interruption in the kidneys, and preventing the ability to stand, making it impossible for a person to remain upright. {cite:canon-ibn-sina-print-v2 p.118}
 
-## Why there is convulsion in it
-Every convulsion is either from fullness, or from dryness, or from contraction at something harmful, and so is epilepsy; epilepsy comes suddenly, and dry convulsion does not come suddenly, because the brain does not reach by dryness the point of convulsing for it or of disabling the body first; so its cause remains either a contraction of the brain to expel something harmful, or a vapour of bad substance, or an incompleteness that makes an obstruction in a ventricle of the brain or at the roots from which the nerves spring {cite:canon-ibn-sina-print-v2 p.118}
+## The face of the spasm in it
+Every seizure is either due to fullness, or dryness, or due to contraction for a harmful reason, as well as epilepsy; epilepsy is a push, but dry spasm is not a shock, because the brain does not reach the point where it is dry enough to spasm or damage the body before it. The cause remains either a constriction to repel something harmful, or poor-quality vapor, or an incomplete confusion that causes a blockage in the brain's ventricle or nerve origins {cite:canon-ibn-sina-print-v2 p.118}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Epilepsy' and classifies it under 'Other.' Its title is translated into Indonesian as 'Epilepsi.' {cite:terminologyenc 594}

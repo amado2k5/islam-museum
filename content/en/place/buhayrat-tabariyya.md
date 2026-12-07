@@ -2,17 +2,21 @@
 id: place/buhayrat-tabariyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/buhayrat-tabariyya.md}
 ---
-## Overview
-Lake Tiberias: its waters come from the rivers of Baysan, al-Yarmuk and al-Hadd, and its water flows until it falls into Lake Zughar. al-Idrisi describes it as a place between two mountains. {cite:nuzhat-al-mushtaq-2002 p.355}
+## Summary
+Lake Tiberias draws its water from the rivers Beisan, Yarmouk, and Al-Had, and its water flows until it flows into Lake Zaghar. Al-Idrisi describes it as a spot between two mountains. {cite:nuzhat-al-mushtaq-2002 p.355}
 
-## In Yaqut's Mu'jam al-buldan
-Yaqut gives Lake Tiberias its own entry among the lakes. He first reports from al-Azhari that it is about ten miles by six, and that the draining of its water is a sign of the coming of the Dajjal; he relays a report about the descent of Isa and the emergence of Yajuj and Majuj, who pass the lake and drink all that is in it, and he adds that such a report, impossible as it is to reason, has many parallels in people's books, and God knows best. {cite:mujam-al-buldan-sader-1995 1 p.351} {cite:mujam-al-buldan-sader-1995 1 p.352}
+## In the dictionary of countries
+Yaqut dedicates the Sea of Galilee as an entrance among the lakes. He narrates from Al-Azhari that it is about ten miles by six miles, and that the depths of its water are a sign of the emergence of the Antichrist. He also narrates a story about the descent of Jesus and the departure of Gog and Magog passing by the lake to drink from what was inside, then he comments that although this report is impossible in reason, there are many similar reports in the books of the people, and Allah knows best. {cite:mujam-al-buldan-sader-1995 1 p.351} {cite:mujam-al-buldan-sader-1995 1 p.352}
 
-He then describes what he saw himself: he had seen it many times, and it is like a pond ringed by mountains, receiving the overflow of many rivers that come from the direction of Banias, the coast and the Greater Jordan. A great river leaves it, watering the land of the Lesser Jordan, which is the Ghawr, and flows into the Stinking Lake near Jericho, which is the lake of Zughar. {cite:mujam-al-buldan-sader-1995 1 p.351} {cite:mujam-al-buldan-sader-1995 1 p.352}
+He then describes what he saw himself, saying he saw it many times like a pond surrounded by mountains, and many river wastes flowing into it coming from the direction of Banyas, the coast, and Greater Jordan. A great river branches off from it that irrigates the land of the smaller Jordan, the land of the Jordan Valley, and empties into the foul lake near Jericho, which is Lake Zaghar. {cite:mujam-al-buldan-sader-1995 1 p.351} {cite:mujam-al-buldan-sader-1995 1 p.352}
 
-He adds that the city of Tiberias lies at the foot of the mountain overlooking the lake, that its water is sweet and drinkable though not truly sweet and rather heavy, that a rock juts from the middle of the lake which people claim is the tomb of Sulayman ibn Dawud, and that about fifty miles lie between the lake and Bayt al-Maqdis. He quotes verses of al-Mutanabbi that mention the lake in a description of a lion coming to drink. {cite:mujam-al-buldan-sader-1995 1 p.351} {cite:mujam-al-buldan-sader-1995 1 p.352}
+It is mentioned that the city of Tiberias, in the mountain valley, overlooks the lake, and that its water is fresh and drinkable, not of sweet but heavy, and that in the middle of the lake is a protruding stone claimed to be the tomb of Solomon son of David, and that there are about fifty miles between the lake and Jerusalem. He also includes verses by Al-Mutanabbi mentioning the lake describing a lion who repels the water. {cite:mujam-al-buldan-sader-1995 1 p.351} {cite:mujam-al-buldan-sader-1995 1 p.352}
 
-## The museum's identification
-This record is Yaqut's Lake of Tiberias: he describes it ringed by mountains, receiving the overflow of many rivers and giving rise to a river that ends in the lake of Zughar, which agrees with al-Idrisi's account in the record of its outflow to the lake of Zughar. The rivers al-Idrisi names, those of Bisan, the Yarmuk and al-Hadd, are not named by Yaqut, who speaks of the direction of Banias, the coast and the Greater Jordan. That the lake is today the Sea of Galilee, as the record's coordinates have it, is the museum's identification and not Yaqut's wording.
+## Definition of the Museum
+This record is Lake Tiberias near Yaqut, as he defines it as surrounded by mountains and with the waste of many rivers flowing into it, from which a river branches into Lake Zaghar. This aligns with Al-Idrisi's description in the record of its mouth at Lake Zaghar. As for the rivers Al-Idrisi calls Beisan, Yarmouk, and Al-Had, he does not call them Yaqut, as he mentions the regions of Banias, the coast, and Greater Jordan. The museum itself added what corresponds to it today in coordinates, which he considers the Sea of Galilee, which is not from Yaqut's statement.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Lake Tiberias" and classifies it under "Places." Its title is translated into English as "Lake Tiberias." {cite:terminologyenc 76073}

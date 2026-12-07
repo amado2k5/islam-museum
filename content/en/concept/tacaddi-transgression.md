@@ -2,32 +2,38 @@
 id: concept/tacaddi-transgression
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tacaddi-transgression.md}
 ---
-## Overview
-Ta'addi is injustice and overstepping right. It has two senses: attack on another's right, and the transfer of a ruling to another place, as in the transfer of a cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5397}
+## Summary
+Transgression is injustice and transgression of rights, which has two meanings: infringing on the right of another and transferring the ruling to another place, such as transgressing the cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5397}
 
-## Attack on property
-Whoever seizes, destroys without lawful leave, steals or embezzles another's property incurs sin, on the verse «do not consume your wealth among you in falsehood», and a worldly consequence: the penalty or discipline with liability, on the hadith «the hand is liable for what it took until it returns it». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5398}
-The usurper returns the thing if it remains; if it is lost, he gives its like or its value. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5398}
+## Violation of funds
+Whoever seizes another's property, destroys it without legal permission, steals it, or embezzles it, it is a sin, as Allah says: 'And do not consume one another's wealth unjustly.' A worldly ruling: hudud or ta'zir with liability, based on the hadith: 'Whoever takes by hand until it pays it.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5398}
+The usurper returns the property if it remains; if it is damaged, equivalent or value is obligatory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5398}
 
-## Transgression in contracts
-A deposit is a trust, liable only for negligence or wrong, such as riding a deposited animal, wearing a deposited garment, or denying it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5398} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5399}
-If the pledger destroys the pledge he owes its value, and his disposal of it needs the pledgee's assent or payment of the debt. The pledgee is liable for his wrong or negligence; the Hanafis hold him liable for the loss, the Shafiis and Hanbalis treat the pledge as a trust. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5399} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5400}
-A loan of goods is liable for wrong or negligence by agreement; if lost without wrong, the Hanafis and Malikis hold no liability, while the Shafiis and Hanbalis hold it liable, on the hadith «the hand». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5400} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5401}
-An agent is trusted and not liable for loss without negligence; so is the partner in a profit-sharing venture; if he breaches the terms he becomes a usurper. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5401}
+## Contract Violation
+A deposit is a trust that is only liable in case of negligence or transgression, such as riding the entrusted animal or wearing the entrusted garment, which is considered ingratitude. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5398} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5399}
+If the pledge is damaged, its value is obligatory, and its disposal depends on the mortgagee's authorization or debt settlement. The mortgagee is liable for his transgression or negligence, and the Hanafis hold the mortgagee liable for the loss due to debt, while the Shafi'is and Hanbalis consider the pledge a trust. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5399} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5400}
+A naked item is liable by violation and negligence by agreement, and if it is destroyed without delay, the Hanafis and Malikis are not liable. The Shafi'is and Hanbalis hold it absolutely liable, based on the hadith 'on the hand.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5400} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5401}
+The agent is trustworthy and is not liable for what is lost in his possession without negligence, and the same applies to speculators; if he violates, he is considered a usurper. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5401}
 
-## Attack on persons and honour
-Attacks on the body by killing or cutting bring retaliation, blood-money or liability; in error there is blood-money; killing by right carries no liability. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5401} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5402}
-Attack on honour is forbidden and its defence is obligatory, on the hadith «whoever is killed defending his family is a martyr». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5402}
-Rebels are liable for what they destroy outside battle, and not during it by the majority. In war the child, the woman, the old man, the monk, the disabled and the blind are not killed unless they fight or aid the enemy, and captives are not wronged. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5402}
+## Assault on the soul and honor
+Assaulting bodies by killing or cutting requires qisas, blood money, or liability; in cases of mistake, blood money is diyah and killing by right without liability. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5401} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5402}
+Assaulting honor is forbidden, and defending it is obligatory, according to the hadith: "Whoever is killed for the sake of his family is a martyr." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5402}
+The rebels are liable for what they destroyed in non-combat, and there is no guarantee during the fighting among the public. In war, no one who bears arms—whether boys, women, elders, monks, or blind—is killed unless they help, and no prisoners are attacked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5402}
 
-## Transfer of a cause
-A cause is the meaning for which the ruling was set to achieve a benefit. It is extended to branches (muta'addiya), like the cause of intoxication, or limited to its place (qasira), like the running in the first rounds of the circuits. Reasoning from an extended cause is sound by agreement; the qasira is disputed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5403}
-Whoever lights a fire on his own land and a spark burns his neighbour's house is not liable if the fire could not spread; otherwise he is liable for his wrong. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5403} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5404}
+## The illness passes
+The 'al-'illah' is the meaning for which the ruling was established, which is either transgressive to branches like the cause of intoxication, or it is limited and does not go beyond the original like sand in the early stages. The reasoning for the transitive is valid by consensus, but the disagreement is regarding the minor case. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5403}
 
-## Effects
-Liability for property and killing, retaliation for wilful wrong, the penalty for theft, adultery and false accusation, discipline by right of the ruler, and loss of inheritance for killing the one he inherits from. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5404}
+## Fire Command
+Whoever kindles a fire on his property and its spark flies to his neighbor's house and burns it, he is not liable if the lighting is done in a way that does not transmit the fire; otherwise, he is liable for his transgression. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5403} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5404}
 
-## Reference
-The next headword «ta'dil» (equalising or certifying) begins on p.5404. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5404}
+## Effects of the Violation
+Liability in property and murder, qisas in intentional crimes, hudud in theft, adultery, and slander, discretionary punishment is the right of the imam, and prevention from inheritance for the death of the heir who inherits it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5404}
+
+## Referral
+Then begins the entry "Amendment" on page 5404. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5404}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Ta'di' and classifies it under 'Jurisprudence and its Principles, then Jurisprudence of Transactions, then Guarantee and Guarantee.' Its title is translated into English as 'Transgression,' into Urdu as 'Ta'di,' and into Indonesian as 'Kezaliman.' {cite:terminologyenc 72508}

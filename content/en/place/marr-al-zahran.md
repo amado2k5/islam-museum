@@ -2,14 +2,18 @@
 id: place/marr-al-zahran
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/marr-al-zahran.md}
 ---
 
 ## Summary
-A broad valley one stage north of [[place/mecca|Mecca]] (known today as Wadi Fatima); the conquest army of ten thousand fighters camped in it, kindling ten thousand fires in a scene that struck terror into Quraysh; and in it [[person/abu-sufyan-ibn-harb|Abu Sufyan]] declared his Islam {cite:ibn-hisham-saqqa 4/42-46}.
+A spacious valley located on one stage north [[place/mecca|Mecca]] (known today as Wadi Fatimah); the army of conquest descended there with ten thousand fighters and set ten thousand fires in a scene that terrified Quraysh, where he declared [[person/abu-sufyan-ibn-harb|Abu Sufyan]] His Islam {cite:ibn-hisham-saqqa 4/42-46}.
 
-## In Ibn Hisham's Sira
-Ibn Ishaq relates that the Prophet camped at Marr al-Zahran at evening and ordered his companions, and every man kindled a fire — ten thousand fires lighting the mountains and horizons {cite:ibn-hisham-saqqa 4/42}. There al-Abbas ibn Abd al-Muttalib brought Abu Sufyan on the Prophet's white mule, and the tribes paraded their arms at the valley's narrows along the mountain's ridge {cite:ibn-hisham-saqqa 4/44-47}.
+## In the biography of Ibn Hisham
+Ibn Ishaq narrates that the Prophet descended at the Passage of Dhahran in the evening, and ordered his companions to light each man's fire, which was ten thousand fires that lit the mountains and horizons {cite:ibn-hisham-saqqa 4/42}. In it, Abbas ibn Abdul Muttalib brought Abu Sufyan on the Prophet's white mule, and the tribes displayed their weapons at the valley pass near the mountain's tip {cite:ibn-hisham-saqqa 4/44-47}.
 
 ## For young visitors
-A great valley near Mecca where the army kindled ten thousand fires at night — a sight dazzling and frightening to anyone watching from afar — making Mecca's leaders realise resistance was useless.
+A large valley near Mecca ignited ten thousand flames by the army at night, making the scene dazzling and frightening to anyone looking from afar, making the leaders of Mecca realize that resistance was useless.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Marr al-Dhahran" and classifies it under "Places." Its title is translated into English as "Marr azh-Zhahraan." {cite:terminologyenc 76037}

@@ -2,16 +2,20 @@
 id: concept/ibham
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ibham.md}
 ---
 ## Summary
-Ibham, in the language, is the big finger at the end of the hand or foot, and also whatever has no known way to it. For jurists and usulis it is speech whose meaning is unknown. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+In language, 'Ib'bah' (the thumb) refers to the extremist big finger on the hand and foot, and in other words, what is not known to follow. According to jurists and scholars of usul, it is speech that does not clearly define its intended meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
 
-## General ruling
-If ambiguity falls in a contract, the contract is in general invalid. If it falls elsewhere, the speaker must clarify it, either by a text from the one who was ambiguous or, in some jurists' view where it is lawful, by lot. Example: a man who divorces one of his wives and dies without saying which. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1468}
+## Overall Verdict
+If ambiguity occurs in contracts, the contract is generally invalid, but if it occurs elsewhere, clarification is required, either by a text from an ambiguous person or by drawing lots in what is legislated according to some jurists, such as someone who divorces one of his wives and dies without clarification. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1468}
 
-## Places of discussion
-Ambiguity appears in the speech of the lawgiver (hidden, unclear, general or ambiguous speech, treated in the usuli appendix) and in ordinary speech, as in a man saying "my wife is divorced" when he has several wives. Its rules are given in each chapter according to where the ambiguity falls: marriage, divorce, acknowledgement, sales and bequests. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1468}
+## Search Locations
+Ambiguity occurs in the words of the Lawgiver, whether it is hidden, ambiguous, ambiguous, or ambiguous. The details of this are in the Usuli appendix. It occurs in people's speech, such as a man saying 'My wife is divorced' and he has several wives. The details of its rulings are detailed in its chapters according to the place of ambiguity, such as marriage, divorce, acknowledgment, sales, and wills. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1468}
 
 ## The finger
-Deliberate harm to the finger requires retaliation; harm by mistake requires a tenth of the blood money. The details are in the chapter on injuries and blood money. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1468}
+If he intentionally sins on the finger, retribution is required; if it is accidental, he must pay one-tenth of blood money. This is detailed in cases of crimes and blood money. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1468}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Ibham," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Transactions, then Reward." Its title is translated into English as "Obscurity," into Urdu as "ambiguity, unclear," into French as "Equivoque," into Spanish as "Al Ibham," and into Indonesian as "Kesamaran." {cite:terminologyenc 5418}

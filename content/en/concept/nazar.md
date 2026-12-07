@@ -2,41 +2,45 @@
 id: concept/nazar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/nazar.md}
 ---
 ## Summary
-Nazar, in the lexicon, is the sense of sight or considering a thing with the eye; it can also mean keeping or contemplating, and ru'ya (seeing) is narrower. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15763}
-Its rulings vary with the person looked at, the one who looks, the purpose and whether desire is involved.
+Gazing at language is the sense of the eye or contemplating something with it, meaning memorization, care, and contemplation, with seeing being more specific than that. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15763}
+Its rulings vary depending on the perspective, the viewer, the reasons for the consideration, whether it is by desire or otherwise.
 
-## A man looking at a foreign woman
-For a young foreign woman, looking at her private parts is forbidden by agreement. On the face and hands the jurists differ in four views: permitted when there is no desire and no fear of temptation (Hanafis and Malikis); all of the body forbidden (the sounder Shafi'i view and the Hanbali school); the rest forbidden with the face and hands disliked; and the face, hands and feet permitted. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15763} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15767}
-For an old woman who is not desired, the majority of Hanafis, Malikis and Hanbalis permit the face and hands; the settled Shafi'i view forbids them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15768} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15769}
+## The man's gaze at the foreign woman
+A young woman: Looking at her private parts is unanimously forbidden. There are four opinions regarding the face and hands: it is permissible to look at them if it is not out of desire or fear of temptation according to the Hanafis and Malikis; the prohibition of the entire body according to Sahih and Hanbalis in Sahih and Hanbalis; the prohibition of anything except the face and hands with dislike of looking at them; and the permissibility of the face, hands, and feet. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15763} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15767}
+An old woman who does not desire: It is permissible to look at her face and hands according to the majority of Hanafi, Maliki, and Hanbali schools, while the Shafi'i school of thought prohibits it. Some Shafi'is say it is permissible. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15768} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15769}
 
-## A man looking at a girl, mahrams and others
-Looking at a girl with desire is forbidden at any age; without desire, all of her body except the private parts is allowed by the jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15769}
-With mahrams, looking with desire is forbidden, looking between navel and knee is forbidden in all cases, and places of adornment may be seen without desire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15770}
-Men without need (eunuchs, castrated men, effeminate men and the impotent) are debated: the Hanafis, Shafi'is and Hanbalis differ on whether they count as mahrams. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15770} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15771} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15772}
-An adolescent is treated as an adult by most jurists; a child who cannot distinguish nakedness has no veil before the women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15773} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15774}
+## The man looked at the little ones, the incestuous women, and others
+The minor one: looking at her with forbidden lust regardless of her age, and it is permissible to have her private parts without desire in the presence of the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15769}
+Female relatives: It is forbidden to look at with lust, and it is forbidden to look between the navel and the knee, and it is permitted without desire to access places of adornment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15770}
+Non-men of the Irba: castration, eunuch, effeminate, and 'in' are considered by jurists to be considered permissible to gaze at those who are permitted to look at them, such as those with close relatives, and to elaborate on the schools of thought in the Hanafi, Shafi'i, and Hanbali schools. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15770} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15771} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15772}
+Adolescent and boy: The adolescent is like an adult according to the majority of the Hanafis, Malikis, and Shafi'is in the most correct view, and a boy who does not distinguish the private parts is not veiled. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15773} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15774}
 
-## Detached parts, mirrors, the dead, men and beardless youths
-A part detached from a woman: most jurists forbid looking at what was forbidden before separation; the Malikis permit it for a part severed in life. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15774} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15775}
-Looking at a woman in a mirror or water is not forbidden, according to Ibn Abidin and al-Ramli; some Shafi'is forbid it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15775}
-A dead woman is treated as when alive, except in necessity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15776}
-A man may not look at another man's private parts without a reason; looking with desire at a beardless youth is forbidden, and in the Hanafi and Shafi'i view it is a greater sin than looking at a woman with desire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15776} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15777}
+## The man looked at the organs and the pictures and the dead and the man
+The building member from the woman: The majority prohibit considering what is not permissible before separation, and the Malikis consider it permissible in buildings during lifetime, while some Shafi'is and Hanbalis hold it permissible. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15774} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15775}
+Looking at water and mirrors is not forbidden according to Ibn Abidin and Al-Ramli, and some Shafi'is, such as Ibn Hajar, declare it forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15775}
+A dead woman: like her ruling in life except for necessity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15776}
+Man to man: It is forbidden to look at with lust, and it is not permissible to look at his private parts (between the navel and the knee) without a valid excuse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15776} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15777}
+Al-Amard: It is forbidden to look at him lustfully, even if he has a good appearance, and according to the Hanafis and Shafi'is, his sin is more severe than looking at a woman with lust. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15777}
 
-## Women looking at men, women and the hermaphrodite
-A woman looking at a foreign man is forbidden with desire; without desire, four views are reported, including permission above the navel and below the knee and a view that she may look as a man does. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15777} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15779} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15780}
-A woman may look at another woman, without desire, outside the part between navel and knee according to most jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15781} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15782}
-On a non-Muslim woman looking at a Muslim woman, the sounder Hanafi, Maliki and Shafi'i view treats her like a foreign man; others treat her like a Muslim woman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15782} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15783} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15784}
-The hermaphrodite is treated with caution: as a man among women and as a woman among men. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15787}
+## A woman's gaze at the man, the woman, and the hermaphrodite
+A woman to a non-mahram man: It is forbidden with the intention of pleasure or with desire. There are four other opinions: some permit what is above the navel and below the knee, some resembling her gaze to his gaze, and some dislike the face, hands, and feet. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15777} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15779} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15780}
+Woman to woman: It is permissible without desire except between the navel and the knee in the majority, including the prohibition of a woman entering the bathroom without a waistcloth. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15781} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15782}
+The disbeliever to the Muslim woman: There are three opinions; the most correct according to the Hanafi, Maliki, and Shafi'is is that the non-Muslim woman is like a non-Muslim man, while others believe she is like a Muslim woman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15782} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15783} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15784}
+The hermaphrodite: He is treated more cautiously, so he is considered a man with women and a woman with men, and some of them are considered to be minor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15787}
 
-## Spouses and self
-Spouses may look at each other's whole body, with views on the private parts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15785} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15786}
-Looking at one's own private parts without need is disliked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15787}
+## Couples' Perspective and Self
+Spouses: It is permissible for each to look at the other's entire body, and they differ regarding the private parts and anus, and the Shafi'is dislike looking at the private parts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15785} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15786}
+A person viewed his own private parts without any disliked need according to the Shafi'is and Hanbalis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15787}
 
-## Permitted looking for need
-A sudden glance is forgiven; the sin lies in continuing it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15787} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788}
-Looking at a woman to propose is recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788}
-Treatment is allowed under conditions: a real need, looking only as far as needed, no seclusion, and no same-sex practitioner available. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15789} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15790} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791}
-Judging, testimony, dealing and teaching allow looking to the extent of the need, with views on the witness and the teacher. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15793} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15794}
+## Authorization in view of necessity and necessity
+The sudden gaze: there is no sin in it, and the sin lies in its persistence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15787} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788}
+The sermon: It is recommended to look at the betrothed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788}
+Treatment: It is permitted under conditions, including urgent need, limited attention, and not being alone, and the patient is unable to do so. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15789} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15790} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791}
+Judiciary, testimony, transaction, and education: It is permissible to look at it according to necessity. The Shafi'is have detailed opinions regarding bearing witness, while the Hanbalis have an opinion regarding looking at the face of the witnessed person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15793} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15794}
 
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated encyclopedia of Islamic terms and dictionaries lists this entry under the title "Nazar" and classifies it under "Other." Its title is translated into Indonesian as "Pandangan." {cite:terminologyenc 6725}

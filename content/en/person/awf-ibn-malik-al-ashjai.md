@@ -2,16 +2,24 @@
 id: person/awf-ibn-malik-al-ashjai
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/awf-ibn-malik-al-ashjai.md}
 ---
-## Overview
-A Companion of the Ashja' whom Ibn Ishaq knows only through one report, which he relates from himself, from the [[event/expedition-of-dhat-al-salasil|expedition of Dhat al-Salasil]], with the chain of Yazid ibn Abi Habib from one who related it to him. {cite:ibn-hisham-saqqa 4/274}
 
-## The report of the slaughtered camel
-Awf says that he accompanied [[person/abu-bakr|Abu Bakr]] and [[person/umar-ibn-al-khattab|Umar]] on that expedition. They passed by people who had slaughtered a camel and could not divide it; he was a skilled butcher, so he made a condition on them of a tenth of it, on condition that he divide it. He took the two blades and cut it up on the spot, and carried his share to his companions, who cooked it and ate it. {cite:ibn-hisham-saqqa 4/274} When Abu Bakr and Umar asked him where the meat came from and he told them, they said: "By God, you did not do well when you fed us this", and then stood and vomited what was in their bellies. {cite:ibn-hisham-saqqa 4/274} When the people returned, Awf was the first to arrive before the Prophet, and found him praying in his house, and greeted him. The Prophet said: "Awf ibn Malik? The owner of the camel?" and did not add anything to that; one copy has an addition: "and he did not give me anything but the greeting." {cite:ibn-hisham-saqqa 4/274}
+## Summary
+My friends are the bravest whom Ibn Ishaq only knows from one piece of news he narrates about himself from [[event/expedition-of-dhat-al-salasil|The Battle of Dhat al-Salasil]], with the chain of transmission of Yazid ibn Abi Habib from those who narrated from him. {cite:ibn-hisham-saqqa 4/274}
 
-## In the entity
-The report is short, but it is read in the section on the ethics of earning in holy war: the two shaykhs did not see the wage of the butchery from the spoils as a lawful good for its owner, so they brought it out of their bellies; the Prophet was content with a sign that Awf understood. The editors of the edition explain "al-'Ashir" as meaning that a camel was divided into ten parts. {cite:ibn-hisham-saqqa 4/274}
+## The news of the roots
+Auf says he was a companion in that raid [[person/abu-bakr|Aba Bakr]] و [[person/umar-ibn-al-khattab|age]], he passed by a group who slaughtered carrots but could not divide them. He was a skilled carrot and stipulated that they would divide ten of them. He took the two blades, cut them in his place, and took his share to his companions, who cooked and ate it. {cite:ibn-hisham-saqqa 4/274} When Abu Bakr and Umar asked him about the source of the meat and told them, they said: By God, you did not do well when you fed us this. Then they stood up vomiting what was in their bellies. {cite:ibn-hisham-saqqa 4/274} When the people were locked up, Awf was the first to come to the Prophet, and he found him praying in his house and greeting him. The Prophet said: 'Awf ibn Malik? Is he a companion of the Islands? He did not add anything to that; in an additional version: 'And he did not increase my greeting.' {cite:ibn-hisham-saqqa 4/274}
 
-## Notes for researchers
-- Chain: Ibn Ishaq from Yazid ibn Abi Habib, who "was told about Awf ibn Malik"; the intermediary between Yazid and Awf is not named.
+## At the museum
+The report is small but it is read under the chapter on the etiquette of earning in jihad: The two sheikhs did not see the butcher's fee as a good right from the spoils for the owner, so they took it out of their bellies. The Prophet was content with a hint known by 'Awf; the editors of the edition 'Al-Ashir' explain that the stubble was divided into ten parts. {cite:ibn-hisham-saqqa 4/274}
+
+## Novel Signs
+- Chain of transmission: Ibn Ishaq from Yazid ibn Abi Habib "that he narrated from Awf ibn Malik," so the intermediary between Yazid and Awf is not specified. {cite:ibn-hisham-saqqa 4/274}
+
+## In the Encyclopedia of Islamic Content
+The card attributes him to Ashja' than Ghatafan, stating that he converted to Islam before Hunayn, and that Al-Waqidi said he embraced Islam in the year of Khaybar and witnessed it, and that he was among those who witnessed the conquest of Mecca and the Battle of Mu'tah {cite:islamenc 108/10230}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Awf ibn Malik al-Ashja'i' and classifies it under 'Notables.' Its title is translated into English as 'Awf ibn Mālik al-Ashja'i,' and into Urdu as 'Awf ibn Malik al-Ashja'i.' {cite:terminologyenc 40813}

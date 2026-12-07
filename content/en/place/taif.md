@@ -1,77 +1,81 @@
 ---
 id: place/taif
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/taif.md}
 ---
 
 ## Overview
-Al-Ta'if is a town in Arabia, south-east of Mecca. In the early days of Islam it belonged to the [[group/thaqif|Thaqif]] tribe. The Encyclopaedia of Islam says that today it is the fourth largest town in Saudi Arabia, standing at a road junction on the way from Mecca to [[place/riyadh|Riyadh]]. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+Taif is a town in the Arabian Peninsula, southeast of Mecca, and in the early days of Islam belonged to a tribe [[group/thaqif|Culture]]. The Islamic Encyclopedia states that today it is the fourth largest city in the Kingdom of Saudi Arabia, located at a crossroads on the road between Mecca and [[place/riyadh|Riyadh]]. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-## Setting and climate
-In earlier times the journey from [[place/mecca|Mecca]] took two or three days, depending on the route. The town lies in the Sarat mountains, 1,680 metres (5,500 feet) above sea level. Writers disagree over its region: some place it in [[place/najd|Najd]], others in the [[place/hijaz|Hijaz]]. Its pleasant summer climate has made it the summer capital of western Arabia. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+## Location and Climate
+The trip to it was from [[place/mecca|Mecca]] It used to take two or three days depending on the route. The town is located in the Sarat Mountains at an altitude of 1680 meters, that is, 5500 feet, above sea level. Books vary by region; some consider it to be in [[place/najd|Najd]], and some of them make it in [[place/hijaz|Hejaz]]. Its mild summer climate has made it the summer capital of the western part of the island. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-## Valleys and the sacred valley
-Al-Ta'if is surrounded by valleys. The most important is the one in which it stands, Wadjdj, which gave the town its pre-Islamic name. A clause in the agreement between the Prophet and the Thaqif declared this valley a haram, a sacred territory. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+## The Valleys and the Forbidden Valley
+Taif is surrounded by valleys, the most important of which is the valley in which it is located, which is a waj, and it was named before Islam. In the agreement between the Prophet and Thaqif, a clause declared this valley a sacred land, meaning a forbidden land. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-## Walls and fortresses
-Shortly before Islam a brick wall was built around the town. Reports credit the initiative and the funding to a merchant who had migrated to al-Ta'if from [[place/hadramawt|Hadramawt]]. The town also had fortresses before Islam, and their origin is disputed. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+## Walls and Forts
+Before Islam, a wall of mud was built around the town. Accounts attribute the initiative and funding to a merchant who migrated to Taif from [[place/hadramawt|Hadramout]]. The town also had forts before Islam, and its origin is a subject of dispute. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-One account links the first fortress to a joint Thaqafi and Qurashi trading expedition to Persia, in which [[person/ghaylan-ibn-salama|Ghaylan ibn Salama al-Thaqafi]] and [[person/abu-sufyan-ibn-harb|Abu Sufyan]] took part. Khusraw sent a skilled builder back with Ghaylan, and this man built the first fortress, called in the sources an utum or a hisn. Both men later became Companions of the Prophet. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+In a narrative linking the first fortress to a joint trade journey from Thaqif and Quraysh to Persia, he participated in [[person/ghaylan-ibn-salama|Ghailan bin Salama Al-Thaqafi]] و [[person/abu-sufyan-ibn-harb|Abu Sufyan]]. So Khosrow sent a skilled builder with Ghilan who built the first fortress, which sources call Atma or Fortress. The two men later became companions of the Prophet. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-A rival claim to the first fortress points to an earlier generation and to [[person/masud-ibn-mutib|Mas'ud ibn Mu'attib]], father of the Companion [[person/urwa-ibn-masud|Urwa ibn Mas'ud]]. Ghaylan and Mas'ud both belonged to the Ahlaf branch of the Thaqif and to the same clan, the Mu'attib. The Ahlaf fought the Malik, a rival branch. According to the article, Mas'ud sought military help from a friend in Yathrib, [[person/uhayha-ibn-al-julah|Uhayha ibn al-Julah]], who instead sent a slave with him, a skilled builder of utums, and this man built the first utum of al-Ta'if. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
+In a lawsuit competing with the primacy of the fortress, it is attributed to an earlier generation to [[person/masud-ibn-mutib|Masoud bin Mu'tab]] The father of the companion [[person/urwa-ibn-masud|Urwah ibn Mas'ud]]. Both Ghaylan and Mas'ud were from the Al-Ahlif from Thaqif and from the same tribe, Banu Mu'tab. The Al-Alfas fought the Banu Malik, a rival branch. The article mentions that Mas'ud requested military assistance from a friend of his in Yathrib, [[person/uhayha-ibn-al-julah|Ahiha bin Al-Jallah]], so instead, he sent with him a skilled builder skilled in building the Tams, so he built the first Tam for him in Taif. {cite:encyclopaedia-of-islam-2 vol. 10 p. 130}
 
-## Limits of this entry
-The pages of the Encyclopaedia article that follow, about the town's orchards, valleys, estates and later history, are too damaged in the available scan to read, so nothing from them is stated here. {cite:encyclopaedia-of-islam-2 vol. 10 p. 131}
+## Boundaries of this entrance
+The following pages of the encyclopedia article about the town's orchards, valleys, losses, and later history are damaged in the available scanned version and cannot be read, and therefore nothing is mentioned here. {cite:encyclopaedia-of-islam-2 vol. 10 p. 131}
 
-## Summary
-A mountain city south-east of Mecca, which the Prophet visited in 619 CE and which was besieged in 630 CE.
+## Overview
+A mountainous city southeast of Mecca, visited by the Prophet in 619 AD and besieged in 630 AD.
 
 ## Location
 Its approximate coordinates are 21.27 N and 40.42 E {cite:geonames-gazetteer}.
 
-## In the museum
-The museum's material on this place includes events that took place here: 4; people born here: 5; people who died here: 1; people who came here: 1; groups that lived here: 1.
+## At the museum
+The museum's materials about this place include: events that took place there: 4, Those born there: 5, Those who died there: 1, Those who visited it: 1, Communities that inhabited it: 1.
 
-### Events that took place here
-- [[event/journey-to-taif|The Prophet's journey to al-Ta'if]] (619 CE)
-- [[event/battle-of-hunayn|The Battle of Hunayn]] (630 CE)
-- [[event/siege-of-taif|The siege of al-Ta'if]] (630 CE)
-- [[event/demolition-of-al-lat|The demolition of al-Lat]] (630 CE)
+### Events that took place there
+- [[event/journey-to-taif|The Prophet's Departure to Taif]] ⁦(619م)⁩
+- [[event/battle-of-hunayn|Battle of Hunayn]] ⁦(630م)⁩
+- [[event/siege-of-taif|The Siege of Taif]] ⁦(630م)⁩
+- [[event/demolition-of-al-lat|Demolition of Al-Lat]] ⁦(630م)⁩
 
-### People born here
-- [[person/uthman-ibn-affan|Uthman ibn Affan]]
-- [[person/abd-yalil-ibn-amr|Abd Yalil ibn Amr]]
-- [[person/al-mughira-ibn-shuba|al-Mughira ibn Shu'ba]]
-- [[person/urwa-ibn-masud|Urwa ibn Mas'ud al-Thaqafi]]
+### Those who were born in it
+- [[person/uthman-ibn-affan|Othman bin Affan]]
+- [[person/abd-yalil-ibn-amr|Abd Yaleel bin Amr]]
+- [[person/al-mughira-ibn-shuba|Al-Mughira ibn Shu'ba]]
+- [[person/urwa-ibn-masud|Urwah bin Mas'ud al-Thaqafi]]
 - [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]]
 
-### People who died here
-- [[person/abdullah-ibn-abbas|Abd Allah ibn Abbas]]
+### Those who died in it
+- [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]
 
-### People who came here
-- [[person/zayd-ibn-amr|Zayd ibn Amr]]
+### Who meant it
+- [[person/zayd-ibn-amr|Zaid bin Amr]]
 
-### Groups that lived here
-- [[group/thaqif|Thaqif]]
+### The communities that inhabited it
+- [[group/thaqif|Culture]]
 
 ## What this page covers
-This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. A description of the place and its history will be added from primary sources in the coming batches.
+This page is comprehensive for the events, people, and buildings the museum connects to the place; it is not a complete historical description; a description of the place and its history from original sources will be added in future installments.
 
-## From the introduction to al-Rahiq al-Makhtum
-[[group/thaqif|Thaqif]] settled al-Ta'if in the distribution of the Adnanite tribes. {cite:mubarakpuri-raheeq p.22} The Arabs took [[object/al-lat|al-Lat]] in al-Ta'if after Manat. {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
+## At the front of sealed nectar
+she dwelt [[group/thaqif|Culture]] Taif in the distribution of the Adnani tribes {cite:mubarakpuri-raheeq p.22}, and the Arabs took [[object/al-lat|Al-Lat]] In Taif after Manat {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## For Sprouts
-Taif is a mountain city southeast of Mecca. The Prophet visited it in 619 CE seeking support, it was besieged in 630 CE, and the idol al-Lat was demolished there after its opening. Its coordinates are about 21.27 N, 40.42 E.
+## For the buds
+Taif is a mountainous city southeast of Mecca. The Prophet visited it in 619 AD when he went out there, and it was besieged in 630 AD. The idol of Al-Lat was demolished there after its conquest. Its approximate coordinates are 21.27° North and 40.42° East.
 
-## For Explorers
-Taif is a mountain city southeast of Mecca, at roughly 21.27 N, 40.42 E. The Prophet visited it in 619 CE on his journey seeking support; it was besieged in 630 CE after Hunayn, and the idol al-Lat was demolished the year it opened. The museum's holdings on it gather the events that took place there — the Prophet's journey to Taif, the battle of Hunayn, the siege of Taif and the demolition of al-Lat — with those born there, those who died there, those who sought it and the community that lived in it.
+## For explorers
+Taif is a mountainous city southeast of Mecca, with approximate coordinates 21.27° north and 40.42° east. The Prophet visited it in 619 AD when he went out seeking help, and it was besieged in 630 AD after Hunayn, where the idol of al-Lat was demolished in the year it was conquered. The museum's materials include events that took place there—the Prophet's departure to Taif, the Battle of Hunayn, the siege of Taif, and the destruction of al-Lat—those born there, those who visited, and the communities that inhabited it.
 
-## For Scholars
-Taif is a mountain city southeast of Mecca, at roughly 21.27 N, 40.42 E. The Prophet visited it in 619 CE on his journey seeking support and refuge; it was besieged in 630 CE in the wake of Hunayn, and the idol al-Lat was demolished the year it opened. The museum's holdings on it gather the four events that took place there — the Prophet's journey to Taif, the battle of Hunayn, the siege of Taif and the demolition of al-Lat — together with those born in it, those who died in it, those who sought it and the community that settled it.
+## For Learners
+Taif is a mountainous city southeast of Mecca, with approximate coordinates 21.27° north and 40.42° east. The Prophet visited it in 619 AD when he went out seeking help and refuge; it was besieged in 630 AD after Hunayn, and the idol of al-Lat was demolished in the year it was conquered. The museum's materials include the four events that took place there—the Prophet's departure to Taif, the Battle of Hunayn, the siege of Taif, and the destruction of al-Lat—as well as those who were born there, died, and visited it, as well as the community that inhabited it.
 
-## In Yaqut's Mu'jam al-buldan
-Yaqut records al-Ta'if as Wadi Wajj, the land of Thaqif, twelve farsakhs from Mecca. For the name he gives, from Ibn al-Kalbi's book in the hand of Ahmad ibn Ubaydallah al-Muhajjij, through Hisham from Abu Miskin from a man of Thaqif: al-Damun ibn Abd al-Malik of al-Sadif came to Mas'ud ibn Mu'attib al-Thaqafi with great wealth, made alliance and intermarriage with them, and built them a tawf — a wall none of the Arabs could reach — so it was called al-Ta'if; before that it was named Wajj after Wajj ibn Abd al-Hayy the Amalekite, brother of Aja'. From Ibn Abbas he gives the tale that a piece of earth circuited (tafat) the House and was then set in the Ta'if's place. He describes it as a small town on the edge of a wadi in two quarters, Ta'if of Thaqif and al-Waht, the tanners' waters running between them, with vines on the skirts of its mountain whose sweet grapes and raisins are proverbial, a northern air in which water may freeze in winter, the fruit of the Meccans; the mountain is Ghazwan, where the tribes of Hudhayl dwell. {cite:mujam-al-buldan-sader-1995 4 p.9-10}
+## In the dictionary of countries
+Yaqut mentions 'Taif' as Wadi Waj, which is the land of Thaqif, and there is twelve farsakhs between it and Mecca. Its name is mentioned in Ibn al-Kalbi's book in the handwriting of Ahmad ibn Ubayd Allah by the grammarian Muhajij from Hisham, from Abu Miskin, from a man from Thaqif: that al-Damun ibn Abd al-Malik al-Sadafi came with a lot of wealth, so they allied and married, and a wall was built for them like a wall accessible to them, so it was called Ta'if. It was previously called Waj ibn Abd al-Hayy al-'Amiliqi, my brother of Aja. Ibn Abbas reported that it was named because a piece of land circumambulated the House and then God approved its place. He describes it as a small valley on the edge of two valleys: Taif Thaqif and Al-Wahat, with a valley between them where the water of the tanneries flows. On its banks are vineyards with sweet grapes unmatched in any other town. Its raisins are renowned for their beauty. It has fresh northern air where water sometimes freezes in winter, and the fruits of Mecca are among them. The mountain is on Ghazwan, which is home to the Hudhayl tribes. {cite:mujam-al-buldan-sader-1995 4 p.9-10}
 
-## The museum's identification
-Yaqut's Ta'if is the record's city of Thaqif on Mount Ghazwan, its district Wadi Wajj (by the two records' points about 63.8 km from Mecca, against the twelve printed farsakhs); the siege and the sira episodes belong to the record's other sources and this entry does not touch them, keeping to the naming, the vineyards and the two quarters.
+## Definition of the Museum
+Ta'if, according to Yaqut, is the city of Thaqif itself, which is on the card, on Mount Ghazwan, and its land is Wadi Waj (and at the two points of the card, it is about 63.8 km from Mecca, compared to twelve farsakhs as printed); the printed farsakh and the calculated distance are similar, and the story of the biography and its locations are from the other card entries, which are not mentioned in this section, which is limited to the name, the vineyards, and the two localities.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Taif" and classifies it under "places." Its title is translated into English as "Taa'if." {cite:terminologyenc 75924}

@@ -2,36 +2,40 @@
 id: concept/ahliyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ahliyya.md}
 ---
 ## Definition
-Ahliyya is lexically suitability. It is of two kinds: {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3647}
-- Capacity of liability (ahliyyat al-wujub): the suitability to have rights and duties due to or from one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3647}
-- Capacity to act (ahliyyat al-ada'): the suitability for an act to proceed from one in a manner the law recognises. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3647}
+Capacity is the language of validity. There are two types: {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3647}
+- Capacity and obligation: The person's authority to exercise their legitimate rights. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3647}
+- Capacity to perform: The validity of the act being performed in a manner that is legally valid. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3647}
 
 ## Related terms
-- Taklif: the imposition on the addressee of what entails effort, to do or to abstain; capacity is a feature of the person who bears it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3648}
-- Dhimma: the state that makes a person fit to be bound and to bind; capacity follows from it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3648}
+- Obligation: Obligating the addressee to bear the burden and hardship of action or omission, and eligibility is a description of the obligated person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3648}
+- Dhimma: A description by which a person becomes eligible for binding and commitment, and capacity is a result of its existence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3648}
 
-## The stages
-Foetus, childhood, discernment, puberty and maturity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3651}
+## Human Stages
+The fetus, then childhood, then discernment, then puberty, then adulthood. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3651}
 
-## The foetus
-Its capacity of liability is incomplete: it has rights to lineage, inheritance, bequest and, in the Hanafi and Maliki views, endowment, but no duty falls on it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3651}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3652}
+## fetus
+Eligibility for obligation is incomplete, so he has rights such as lineage, inheritance, will, and endowment according to the Hanafis and Malikis, and he is not obligated at all. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3651}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3652}
 
 ## Childhood
-The child has a full liability, so its dues are paid for it by the guardian where they can be paid by another, such as a debt or maintenance; penalties do not fall on it; bodily worship is not obligatory; and the views on alms differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3652}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3653}
+Full liability is established for him, so he is obligated to have rights and his guardian pays them on his behalf. Acts that are subject to deputy, such as fine and maintenance, are not subject to penalties. As for physical acts of worship, they are not obligatory, and there is a difference of opinion regarding zakat al-fitr and wealth. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3652}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3653}
 
-## Discernment
-It begins, by the majority, at seven years; capacity to act is then partial, so it validates purely beneficial transactions and not purely harmful ones. Mixed transactions are disputed: the Hanafis suspend them on the guardian's consent, the Malikis make them valid but not binding, and the Shafi'is and Hanbalis void them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3653}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3654}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3655}
+## Discrimination
+According to the majority, it begins at the age of seven, and the capacity to perform is established, so beneficial actions are valid purely beneficial, and harmful acts are not valid purely harm. The difference between benefit and harm is different: the Hanafis consider it valid based on the guardian's permission, the Malikis consider it valid and not obligatory, while the Shafi'is and Hanbalis reject it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3653}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3654}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3655}
 
 ## Puberty
-It is shown by signs such as wet dreams, pregnancy or menstruation, or by age: Abu Hanifa sets eighteen for a boy and seventeen for a girl; the two disciples, al-Shafi'i and Ahmad fifteen; and the Malikis eighteen for both. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3656}
+It is achieved by signs such as nocturnal emission, pregnancy, and menstruation, or by age: Abu Hanifa estimated it as eighteen for boys and seventeen for girls, the two companions, Al-Shafi'i, and Ahmad as fifteen, and the Malikis as eighteen for both genders. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3656}
 
-## Maturity
-Maturity (rushd) is good management of property by the Hanafis, Malikis and Hanbalis, and sound religion and property by the Shafi'is. Property is not released without proof of it by the majority; Abu Hanifa releases it at twenty-five. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3656}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3657}
+## Coming of Age
+The validity of wealth according to the Hanafis, Malikis, and Hanbalis, while the Salaheddin and wealth according to the Shafi'is. Wealth is not delivered except with sound judgment according to the majority. Abu Hanifa delivers wealth after twenty-five years. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3656}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3657}
 
-## Impediments
-- Heavenly: madness, imbecility, forgetting, sleep, fainting, illness, slavery, menstruation, childbirth and death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3658}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3659}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3660}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}
-- Acquired: ignorance, drunkenness, jest, folly, travel, error and coercion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3663}
-- Madness and imbecility remove the duty of worship but not liability; drunkenness is forbidden and gives no excuse; folly does not impair capacity but restricts the use of property. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3657}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3658}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}
+## Eligibility Conditions
+- Heavenly: madness, dementia, forgetfulness, sleep, fainting, illness, slavery, menstruation, postpartum bleeding, and death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3658}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3659}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3660}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}
+- Acquired knowledge: ignorance, drunkenness, joking, foolishness, travel, mistake, and coercion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3663}
+- Madness and dementia disqualify acts of worship and do not affect the capacity for obligation, intoxication is forbidden and does not remove blame, foolishness does not affect eligibility and prevents wealth, and compulsion is detailed in detail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3657}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3658}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Capacity," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Transactions, then Sales, and Conditions of Sale." Its title is translated into English as "Competence/Eligibility," into Urdu as "Competency," into French as "Compétence," into Spanish as "Aptitud," and into Indonesian as "Kelayakan." {cite:terminologyenc 4082}

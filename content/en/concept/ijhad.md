@@ -2,29 +2,32 @@
 id: concept/ijhad
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02k", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, pp. 1705, 1706, 1707, 1708, 1709" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ijhad.md}
 ---
-## Overview
-In the lexicon the word ijhad is applied to two forms, and the lexical usage holds whether the casting is done by an agent or happens of itself. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1705}
-Ensoulment takes place after a hundred and twenty days, as established in the sound hadith reported by Ibn Mas'ud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-The jurists stated that once the spirit is breathed into the foetus, abortion is forbidden by consensus, and they called it killing without disagreement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+## Summary
+Abortion is termed in two forms in language, and linguistic terminology applies whether the delivery is by an active or spontaneous act. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1705}
+The soul is breathed into after one hundred and twenty days, as established in the authentic hadith narrated by Ibn Mas'ud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+They have stated that if the soul is breathed into the fetus, abortion is unanimously forbidden, and they said it was killed without dispute. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
 
-## After ensoulment
-Their unqualified prohibition covers both the case where the foetus's survival endangers the mother's life and the case where it does not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-[[person/ibn-abidin|Ibn Abidin]] stated that if the foetus is alive and the mother's life is feared from its remaining, it may not be dismembered, since her death is conjectural. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+## After the breath of the soul
+What is taken from the jurists' general prohibition of abortion after breath is that it includes whether its survival poses a danger to the mother's life and whether it does not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+And declared [[person/ibn-abidin|Ibn Abidin]] If the fetus is alive and there is a fear for the mother's survival, it is not permissible to cut it off, because the mother's death is considered imaginary. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
 
-## Before ensoulment
-Before ensoulment there are different trends and multiple sayings, even within a single school. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-Some Hanafis held that casting is permitted after conception so long as nothing of it has been formed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
-[[person/shams-al-din-al-ramli|Shams al-Din al-Ramli]] said that if the drop comes from illicit intercourse, permissibility before ensoulment might be imagined. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-A view attributed to the Hanbalis permits it at the first stages of pregnancy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Another group allows it only for an excuse, which is the Hanafi school in truth. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Al-Ramli said that abortion before ensoulment is not to be called contrary to the better; it is open to disapproval and prohibition, stronger near ensoulment because it is a crime. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-The relied Maliki view is prohibition: [[person/al-dardir|al-Dardir]] said the drop formed in the womb may not be expelled even before forty days, and al-Dusuqi called this the relied view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
-Prohibition is the more appropriate view among the Shafi'is, since the drop after settling is disposed to formation and prepared for the breathing in of the spirit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
-It is the Hanbali school absolutely, as [[person/ibn-al-jawzi|Ibn al-Jawzi]] related. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
+## Before the Breath of the Soul
+There are different views and multiple opinions regarding abortion before the soul is breathed, even within the same school. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+Some Hanafis held that abortion is permissible after pregnancy unless it is formed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1706}
+He said [[person/shams-al-din-al-ramli|Shams al-Din al-Ramli]] If the sperm were from adultery, he might imagine marriage before the soul is breathed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Permissibility is the view of the Hanbalis at the beginning of pregnancy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Some say permissibility is only for an excuse, which is the reality of the Hanafi school. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+Al-Ramli said that abortion before the soul is breathed into is not said to be contrary to the first case; rather, it is possible for transcendence and prohibition, and the prohibition is stronger near the time of the breath because it is a crime. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+The relied upon view among the Malikis is prohibition, as he said [[person/al-dardir|Ahmed Al-Dardir]] It is not permissible to expel sperm formed in the uterus even before forty days, and Al-Desouki commented that this is the accepted opinion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1707}
+The view of prohibition is the main reason according to the Shafi'is, because after settling the sperm, the sperm tends to take on the soul and is prepared to breathe the soul. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
+This is the Hanbali doctrine in absolute terms, as he mentioned. [[person/ibn-al-jawzi|Ibn al-Jawzi]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
 
-## Penalty
-The jurists agreed that the due for an injury to a free woman's foetus is a ghurra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
-They differed over expiation with the ghurra: the Hanafis and Malikis regard it as recommended, the Shafi'is and Hanbalis as obligatory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1709}
+## Punishment
+The jurists agreed that the duty in the crime against the free fetus is ghara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1708}
+They differed on the obligation of expiation with ghurra: the Hanafis and Malikis consider it recommended, while the Shafi'is and Hanbalis consider it obligatory with ghurra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1709}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title 'Abortion,' classifying it under 'Jurisprudence and its Principles, then Hudud, then Hudud Rulings.' Its title is translated into English as 'Abortion,' into Urdu as 'abortion,' into French as 'Fausse couche,' into Spanish as 'Aborto,' and into Indonesian as 'Aborsi.' {cite:terminologyenc 5695}

@@ -2,8 +2,8 @@
 id: concept/riya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/riya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/riya.md}
 ---
 
 ## Summary
@@ -25,14 +25,14 @@ Showing off the work so that people can see it; from the forbidden hearts {cite:
 ## In the sources
 The encyclopedia considers hypocrisy along with hatred, envy, arrogance, and wonder among the taboos of the heart that stem from the actions of the heart. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 
-## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
+## Who taught Sheikh Omar Abdul Kafi: The Valuable Religion
 
 The Sheikh considers hypocrisy, wonder, envy, arrogance, and hatred among the diseases of the heart that must be purified. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 01:11:00}. He says that the preacher conveys faith clearly, not for showmanship, for he is faithful to people's minds and thoughts {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:44:30}.
 
-## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
+## From the series Explanation of Al-Hikam Al-Atatiyya (Omar Abdul Kafi)
 Omar Abdelkafi believes that whoever recounts his righteous deed first tells it joyfully, then the second time he is mixed with some boasting. If he repeats it, he tells it with the intention of boasting, and he imitates someone who says he prays at night, fasts during the day, and spends half his wealth. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 01:05:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 01:05:30}
 
-## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
+## From the program "Wanafs wa wa Othera" by Omar Abdelkafi
 The Sheikh quotes scholars that working for the sake of people is shirk, and neglecting to work for people is ostentation. He gives the example of someone who prays two rak'ahs at home in half a minute, and when he prays in the mosque, he bows, feels reassured and humble, so that people can see him. He also mentions those who wish to inform people that he prays at night and prays Fajr in the mosque and gives charity; he also mentions those who conceal their charity so that their left hand does not know what their right hand spends. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep22 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep22 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep22 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep22 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep22 00:04:00} See: [[question/what-is-ikhlas|Sincerity]].
 
 ## In 'The Banks of Al-Kawthar' by Abu Ishaq Al-Huwaini
@@ -44,3 +44,6 @@ He refers back to the hadith of Jundub in a chapter about good character, as evi
 
 ## In the Encyclopedia of Islamic Content
 The act of showing off is considered a major sin that nullifies deeds and reminds them of the types of polytheism warned against by the Sharia. Its reality is defined as the servant performing deeds that do not seek the pleasure of Allah alone, whether his work is for people alone or for Allah, and with it he seeks the attention of others. {cite:islamenc 114/22476}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Riya" and classifies it under "Creed, then Names and Rulings, then Disbelief." Its title is translated into English as "Ostentation/Show off," into Urdu as "Ria," into French as "Ostentation (Riyâ)," into Spanish as "Santurronería," into Turkish as "Riya," and into Indonesian as "Ria." {cite:terminologyenc 47743}

@@ -2,8 +2,8 @@
 id: person/al-hasan-al-basri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-hasan-al-basri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/al-hasan-al-basri.md}
 ---
 ## Summary
 Abu al-Hasan al-Hasan ibn Yasar al-Basri, and according to one narration, his father's name was Qayruz. {cite:muruj-al-dhahab p.192}
@@ -87,13 +87,13 @@ The Sheikh mentions that whoever wanted to go to Iraq, Kufa, or Basra had to att
 
 He says that Al-Hasan lived with the Companions and the Followers, studied under them and under them, including Sa'id ibn Al-Musayyib and Ata ibn Rabah, until the matter reached a great and great man like Abu Dharr in the year 36 AH, and he began to quote his words about the condition of the people (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:34:00}. It is narrated that he was asked: What are you doing with Satan, O Imam? He replied, 'Obeying him does not help, and disobeying him does not harm.' The Sheikh commented that the matter is patience for a moment. (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:35:30}. He calls for a person to live their day: Yesterday a check was cashed, and tomorrow a postponed check has not yet come, so the believer does not bear the worries of tomorrow {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:36:00}.
 
-## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
+## Who taught Sheikh Omar Abdul Kafi: The Valuable Religion
 
 The Sheikh tells a story about Al-Hasan Al-Basri with one of the governors, in which he compares the petty thief and the one who steals public funds {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:29:30}.
 
 The Sheikh quotes Al-Hasan al-Basri: 'We are in a blessing that if kings were magnified, they would fight over it with swords,' meaning the blessing of the believer {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 01:09:00}.
 
-## From Omar Abdelkafy's programme Bustan al-Amal
+## From the program 'Garden of Hope' by Omar Abdelkafi
 The Sheikh narrates that Al-Hasan al-Basri entered upon a man who had given birth to him, and found him calm and restless. He said: The wise person does what the ignorant do after ten days, meaning the ignorant patient after a few days and calms down, while the wise person takes the command to be patient from the beginning ⁦(needs_source: الخبر كما رواه الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep13 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep13 00:04:30}
 
 ## On the program "Our Families" by Abdulrahman Mansour
@@ -110,3 +110,10 @@ He cites the saying of Al-Hasan Al-Basri: "If you want to speak to Allah, then r
 
 ## In the Encyclopedia of Islamic Content
 The card mentions that he is Al-Hasan ibn Yasar al-Basri Abu Sa'id, a trustworthy Tabi'i jurist who was extensively hadith scholar, born in Medina in the year 21, and is called the Imam of the people of Basra and the scholar of the nation in his time {cite:islamenc 108/10158}.
+
+## From the 'Deaths of Notables'
+## His News
+Umar ibn Hubayrah said to Al-Hasan al-Basri that Yazid is the caliph of God. He sought his opinion, and he replied that he should fear God for Yazid but not fear him for the sake of God. {cite:wafayat-ihsan-abbas vol. 2 p. 71}
+
+## What was stated in the source
+Al-Hasan al-Basri said that what he saw as certainty without doubt is akin to a doubt in which there is certainty except death. {cite:wafayat-ihsan-abbas vol. 2 p. 71} Al-Hasan al-Basri said to a man who mocks kings that he has never seen anyone seek the world in a way that resembles it except this. {cite:wafayat-ihsan-abbas vol. 2 p. 72} Al-Hasan al-Basri told his mother, who was eating a karat, to throw it away because it was wicked, and she replied that he had grown old and had become senile. {cite:wafayat-ihsan-abbas vol. 2 p. 72}

@@ -2,16 +2,20 @@
 id: place/baysan
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/place/baysan.md}
 ---
 ## Overview
-A city in Palestine's Jordan district at the foot of Mount Gilboa west of the Jordan river; near it was fought the battle of 'Ayn Jalut in 658 {cite:shadharat-dhahab p. 299}.
+A city in Jordan in Palestine, at the foothills of Mount Gilboa west of the Jordan River; near it, the Battle of Ein Jalut took place in the year 658 {cite:shadharat-dhahab p. 299}.
 
-## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Scythopolis/Nysa» (Pleiades no. 678378), classed as a settlement, an archaeological site, a theatre and a findspot, with activity attested from 750 BCE to 2100 CE. It describes it as a settlement at the junction of the Jordan and Jezreel valleys, with important phases from Egyptian to Roman times. {cite:pleiades 678378}
+## In the Pliades Index
+The open catalogue of ancient world sites lists this site under the title 'Scythopolis/Nysa' and its number 678378, classifying it as a settlement, archaeological site, theater, and found site, with documented activity from 750 BC to 2100 AD. It describes it as a settlement at the confluence of the Jordan Valley and Marj Ibn Amer, with significant phases from the Egyptian to Roman periods. {cite:pleiades 678378}
 
-## In Yaqut's Mu'jam al-buldan
-Yaqut records Baysan: a city of the Jordan in the Syrian Ghor, said to be the tongue of the land, lying between Hawran and Filastin; in it is 'Ayn al-Fulus, said to be of Paradise — a spring with a slight brackishness whose mention comes in the hadith of al-Jassasa, given in full under the entry Tayba. It is described as rich in palms, yet Yaqut says he saw it repeatedly and saw only two date palms in it; he records it as one of the signs of the Dajjal's emergence. It is a hot, unhealthy town whose people are dark-skinned and curly-haired from the heat, and to it, he supposes, the wine is ascribed — Layla al-Akhyaliyya has verses on Tawba mentioning it. Among those ascribed to it are Sariya al-Baysani, 'Abd al-Warith ibn al-Hasan al-Qurashi known as al-Tarjuman al-Baysani, and al-Qadi al-Fadil 'Abd al-Rahim ibn 'Ali al-Baysani, minister of Salah al-Din Yusuf ibn Ayyub. {cite:mujam-al-buldan-sader-1995 1 p.527} He also has a Baysan among the villages of Mosul with a large farm, and one among the villages of Marw al-Shahijan. {cite:mujam-al-buldan-sader-1995 1 p.528}
+## In the dictionary of countries
+Yaqut mentions 'Bisan': a city in Jordan in the Levant Valley, and it is said to be the tongue of the earth, located between Hauran and Palestine. It contains the spring of 'Flous' which is said to be from Paradise (and it is a spring with slight salinity, mentioned in the hadith of al-Jassasa at the entrance to Thebes). It is described as having many palm trees, and Yaqut says he saw it many times but saw only two palm trees as barriers, which is a sign of the emergence of the Antichrist, as mentioned. It is a town and a neighborhood whose people are dark-skinned and wrinkled due to the intense heat. Wine is attributed to it (according to what is believed) wine is attributed (and in it is Layla al-Akhiliyah in Tawbah). A group is attributed to it, including Sariyat al-Baysani, Abdul Warith ibn al-Hasan al-Qurashi, known as al-Tarjuman al-Baysani, and the virtuous judge Abdul Rahim ibn Ali al-Baysani, minister of King al-Nasir Salah al-Din Yusuf ibn Ayyub. {cite:mujam-al-buldan-sader-1995 1 p.527} Bisan is also considered by him: a village in Mosul with a large farm, and one of the villages of Marw al-Shahjan. {cite:mujam-al-buldan-sader-1995 1 p.528}
 
-## The museum's identification
-The record's Baysan is the Ghor city between Hawran and Filastin, and it is Yaqut's city and the Pleiades place (Scythopolis/Nysa); his note that it is among the signs of the Dajjal and that 'Ayn al-Fulus is of Paradise is transmitted material of the al-Jassasa hadith, recorded with its ascription. The Mosul and Marw al-Shahijan Baysans are other villages in his book.
+## Definition of the Museum
+The card is Bisan, a city in the Levantine Valley between Hauran and Palestine. It is the spring of the city of Yaqut and the spring of the place of Plyades (Scythopolis/Nysa); and his statement that it is among the signs of the Antichrist's exodus and the spring of the money from Paradise are transmitted in the hadith of al-Jassasah, recorded by the museum with their chain of transmission. Bisan al-Mosul and Bisan Marw al-Shahjan are two other villages with him.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Baysan" and classifies it under "places." Its title is translated into English as "Baysaan." {cite:terminologyenc 76076}

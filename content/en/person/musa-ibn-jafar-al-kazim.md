@@ -2,10 +2,19 @@
 id: person/musa-ibn-jafar-al-kazim
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), batch 27"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/musa-ibn-jafar-al-kazim.md}
 ---
-## Overview
-Musa ibn Ja'far ibn Muhammad — al-Kazim — who was imprisoned under al-Rashid; the caliph dreamt an Abyssinian threatened him with a spear unless he released Musa at once, so he sent to Abd Allah ibn Malik al-Khuza'i ordering his release. He died at Baghdad in 186 AH aged fifty-four.
+## Summary
+Musa ibn Ja'far ibn Muhammad was imprisoned with al-Rashid; he saw in a dream an Abyssinian with a spear, telling him if he did not abandon Musa ibn Ja'far at the appointed hour, or else I would slaughter him with this spear. He sent for Abdullah ibn Malik al-Khuza'i and ordered him to abandon him. {cite:muruj-al-dhahab p. 333}. He died in Baghdad in the year one hundred and eighty-six at the age of fifty-four. {cite:muruj-al-dhahab p. 341-342}.
 
-## In The Oxford Dictionary of Islam
-The Oxford Dictionary of Islam says Musa al-Kazim, who died in 799, is recognised by the Twelver Shia as their seventh imam, the successor of his father [[person/jafar-al-sadiq|Jafar al-Sadiq]]. It adds that some of his followers pinned apocalyptic hopes on him and insisted that his death was impossible before those hopes came true, while others accepted his son [[person/ali-al-rida|Ali al-Rida]] as imam after him. {cite:oxford-dictionary-of-islam e1249} This is the Twelver position as the Dictionary reports it, not a Sunni one. The year 799 matches the date held in the record's data, while the record's text gives 186 AH.
+## In the Oxford Dictionary of Islam
+The Oxford Dictionary of Islam mentions Musa al-Kadhim, who died in 799, and says that the Twelver Shiites consider him the seventh Imam after his father [[person/jafar-al-sadiq|Jaafar al-Sadiq]]. He adds that some of his followers pinned hopes on him in the end times, claiming he would not die before it was fulfilled, and that others acknowledged his son's imamate [[person/ali-al-rida|Ali Al-Ridha]] After that. {cite:oxford-dictionary-of-islam e1249} This is the position of the Twelver as reported in the dictionary, not the position of the Sunnah. The date of death is 799 in accordance with the record data, while the text of the record mentions the year 186 AH.
+
+## From "Al-A'lam"
+
+Al-Zarkali mentions him as the seventh of the twelve Imams according to the Imamiyyah, one of the leaders of Banu Hashim, and one of the most devout of his time. {cite:al-aalam vol. 7 p. 321} He was born in Al-Abba near the city and settled in the city. {cite:al-aalam vol. 7 p. 321}
+
+Al-Mahdi al-Abbasi presented him to Baghdad and then returned him to Medina. {cite:al-aalam vol. 7 p. 321} Then al-Rashid took him with him to Basra and imprisoned him with its governor, Isa ibn Ja'far, for one year, then transferred him to Baghdad, where he died in prison, and it is said he was killed. {cite:al-aalam vol. 7 p. 321}
+
+One group says he is the Qa'im al-Mahdi, while another group called the Waqifah says that God raised him to Himself. {cite:al-aalam vol. 7 p. 321}

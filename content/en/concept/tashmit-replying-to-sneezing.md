@@ -2,8 +2,8 @@
 id: concept/tashmit-replying-to-sneezing
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tashmit-replying-to-sneezing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tashmit-replying-to-sneezing.md}
 ---
 ## Summary
 Euthanasia is the prayer for the one who sneezes with goodness and blessings after praising God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
@@ -37,3 +37,6 @@ It is disliked for a man to insult a young woman, but not for her, and it is per
 
 ## In the Encyclopedia of Islamic Content
 The card is considered the gloating of the sneeze as a sign of closeness to closeness to closeness and high Islamic literature, one of the people of faith, and one of the rights of a Muslim over his fellow Muslim. {cite:islamenc 114/22449}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Gloating," classifying it under "Virtues and Etiquette, then Legal Etiquette, then Etiquette of Sneezing and Yawning." Its title is translated into English as "Sneezing supplication," into Urdu as "Khair o Barakat Ki Da'a Dina," and into Indonesian as "Mendoakan Orang yang Bersin." {cite:terminologyenc 4325}

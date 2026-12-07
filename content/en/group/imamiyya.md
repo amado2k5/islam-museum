@@ -2,8 +2,8 @@
 id: group/imamiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/imamiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/group/imamiyya.md}
 ---
 ## Summary
 The Imamiyyah is one of the two major Shiite sects that remain to this day with [[group/zaydiyya|Zaydi]], as Ahmed Amin says. {cite:duha-islam p.848} See also [[group/shia|Shiites]].
@@ -22,3 +22,6 @@ The Imami card is defined as the Twelver Shi'a, who clearly affirm Ali's Imamate
 
 ## In the Islamic Content Encyclopedia: Another Card
 In another card, the encyclopedia defines the Twelver as a sect among the Shiites who believe in the Imamate of twelve men from the Ahl al-Bayt, the first of whom is Ali and the last of them is Muhammad ibn al-Hasan al-Askari who is absent. It mentions that its followers say their Imamate was established by a text from the Prophet, that each Imam recommends it to the next one, and that they await the emergence of the twelfth Imam. It mentions that among its names are the Imami and Ja'fari and that some sects branched from it. The card also mentions doctrinal rulings and doctrinal attributions to this group that the museum neither conveys nor adopts. This is a presentation of what the Islamic Content Encyclopedia says with its doctrinal and da'wah voice, not the museum's statement, and the museum has not yet added an independent presentation on the subject from an academic source. {cite:islamenc 109/10445}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Imamiyyah" and classifies it under "Sects and Religions." Its title is translated into English as "Imāmis," into Urdu as "Imamiyeh," into French as "Imamites," into Spanish as "Imamiah," into Turkish as "İmâmiyye," and into Indonesian as "Imāmiyyah." {cite:terminologyenc 43630}

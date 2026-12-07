@@ -2,24 +2,27 @@
 id: concept/rabd-fiqh
 lang: en
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/rabd-fiqh.md}
 ---
 
 ## Summary
-Rabd in the lexicon is a sheep pen; the jurists use it for the houses and dwellings around a city, and for the pen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8611} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8612}
+In language, 'rabad' means a shelter for sheep, and in terminology, it refers to the houses and residences around the city, as well as the shelter for sheep. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8611} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8612}
 
-## Shortening the prayer on a journey
-The outskirts count as the city for shortening the prayer on a journey, and so do villages joined to them; orchards do not, even when people of the town live in them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8613}
+## Shortening the prayer during travel
+Al-Rabd is considered a place in Egypt at the shortened prayer during travel, as well as the villages connected to it, unlike orchards even if they are inhabited by the townspeople. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8613}
 
-## Friday and Eid prayers in the outskirts
-Friday and Eid prayers are valid in outskirts that belong to the city when the conditions are met, and most jurists hold them invalid in outskirts outside it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
+## Friday and sticks in the quarters
+Friday prayers and festivals are valid in suburbs affiliated with the country if their conditions are met, but not for the public in areas outside it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
 
-## Reviving outskirts
-Reviving applies only to dead land, and outskirts are not dead land, so they may not be revived. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
+## Reviving the Quarters
+Revival is only for dead land, and the lands are not considered dead and therefore should not be revived. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
 
-## Sheep pens
-Prayer in sheep pens is allowed by agreement when free of impurity, while prayer in camel resting places is disliked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
+## sheep pens
+Jurists have agreed that it is permissible to pray in sheep resting places if impurity is secure, and it is disliked to pray while giving camels. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
 
-## Where to look further
-Prayer and reviving dead land are treated in their own entries. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
+## Search Locations
+Mention the prayer in its proper places, and mention the revival in its proper place. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8614}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries presents this entry as 'Rabd' and classifies it under 'Other.' Its title is translated into English as 'Outskirts,' into Urdu as 'Rabd; a cattle pen, the area around the city, and its residences.' In French, 'Périphérie [d'une ville],' in Spanish as 'Suburbio urbano, arrabal,' and in Indonesian as 'Pinggiran.' {cite:terminologyenc 6515}

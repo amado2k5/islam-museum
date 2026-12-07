@@ -2,23 +2,26 @@
 id: concept/muqasa
 lang: en
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/muqasa.md}
 ---
 ## Summary
-Muqasa is the set-off of a debt that a person can claim from his debtor against a debt that person owes the debtor in return; it is one way debts are discharged. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14891}
+In language, 'mukassah' is a verbal noun 'qasah' (qasah), and in terminology, it is the waiver of a debt owed by a person to their adversary in exchange for a debt owed by that person to their adversary. It is a method of settling debts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14891}
 
 ## Related terms
-Muqasa is one debt cancelling another of equal kind under conditions; hawala moves a debt from one debtor to another; ibra' is release without return, while muqasa is release for a consideration. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14891} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14892}
+Clearance is the cessation of one debt by its equivalent under its conditions; transfer is the transfer of debt from one debt to another; discharge is waiver without compensation; clearance is the waiver of compensation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14891} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14892}
 
-## Ruling
-Muqasa is lawful. The transmitted evidence is the report from Ibn 'Umar about exchanging camels at al-Baqi', in which the Prophet says there is no harm in taking the price on the day's rate so long as the parties have not parted with something owed between them; the rational argument is that a debt cannot be taken in kind, so it is taken by its equivalent. The source notes that the report is weak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14892}
+## Her Rule
+Clearance is legitimate according to what is transmitted, which is Ibn Umar's hadith regarding the sale of camels in Al-Baqi', in which he said: "It is permissible to take them at their current price unless you separate and there is nothing between you," and reasonably, as it is inconceivable to receive the debt itself and receive its compensation. The source excluded the hadith and pointed out its weakness. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14892}
 
-## Voluntary and compelled
-Muqasa is voluntary when the two debtors agree, and compelled when two debts meet under conditions. The majority require for compelled set-off that the two debts match in kind, quality, due date and strength; voluntary set-off needs none of this. The Malikis rarely hold set-off to be compelled. It is always for the lesser of the two debts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14893} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14894}
+## Its Types
+Set-off is voluntary if it occurs with the consent of the creditors, and a binding (compulsory) if two debts coincide with conditions. According to the majority of jurists, for compulsory it is required that the two religions be united in kind, description, status, strength, and weakness, and this is not required in optional matters. The Malikis rarely say that the determinism that occurs by itself is rare. Set-off occurs in the lesser extent of the two debts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14893} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14894}
 
-## Conditions by school
-The Malikis distinguish cases by whether the kinds match, whether the debts arise from sale or loan, and whether they are due, and set out when set-off is permitted and when forbidden. The Shafi'is require debts fixed in the liability, not specific goods; that they be in money; that both be settled; that they match in kind, type, due date and term; and that the matter not concern retaliation or a fixed penalty. The Hanbalis allow set-off between two cash debts of one kind that are due or share a term, and forbid it between cash of different kinds. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14894} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14895} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14896} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14897} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14898}
+## Its conditions according to the schools of thought
+According to the Malikis, it is detailed according to the agreement or difference of kind, whether the principal is a kind or food, an incident, a loan, or a sale, and the prohibition and permissibility are based on that. According to the Shafi'is, there are conditions such as that debts must be fixed in the debt rather than specific items, that they be in the price of goods, that the debts are stable, that they agree on kind, type, duration, and maturity, and that they are not subject to qisas (retribution) or fixed punishment. According to the Hanbalis, it is permissible for two coins of the same kind if they are lawful or their due dates coin, but not for two coins of two kinds. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14894} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14895} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14896} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14897} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14898}
 
-## Applications
-In zakat, a debt owed by a poor man does not count as zakat until he has been paid and returns it, in the sounder Shafi'i view. The Hanafis allow a husband to set his claim against a wife's maintenance only by consent; the Hanbalis allow it if she is solvent. In usurpation and deposits the Hanafis hold that the item must be in the hand of its holder before set-off applies. Salam, guarantee, waqf and bequest have their own rulings, given in their places. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14898} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14899} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14900} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14901} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14902}
+## Photos from the clearing house
+Regarding zakat, the Shafi'is have stated that the debt owed by the poor is not sufficient for zakat until it is collected and then returned to him, according to the most correct view. According to the Hanafis, the compensation between the wife's maintenance and the husband's debt does not occur except by mutual consent, and according to the Hanbalis, the husband is entitled to that if it is financially secure. In usurpation and deposit, the compensation does not occur except when the asset is in the possession of its owner, according to the Hanafis. In terms of peace, guarantee, endowment, and will, the rulings are mentioned in their respective places. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14898} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14899} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14900} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14901} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14902}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as "Clearance," categorizing it under "Jurisprudence and its Principles, then Fiqh al-Mu'malat, then Al-Salam." Its title is translated into English as "Debt set-off," into Urdu as "Debt for Debt Elimination," into French as "Compensation / Genre d'annulation de dette," into Spanish as "Intercambio de deudas," and into Indonesian as "Kliring." {cite:terminologyenc 5867}

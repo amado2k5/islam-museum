@@ -2,25 +2,29 @@
 id: concept/tashhir-public-exposure
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/tashhir-public-exposure.md}
 ---
-## Overview
-Tashhir is publicising a matter, and its ruling depends on who does it and on the person exposed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5204}
+## Summary
+Defamation refers to the announcement and broadcasting of the order, and its ruling varies depending on who issues it and the person who is publicizing it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5204}
 
-## Publicising people's faults
-The rule is that disgracing people by naming their faults and belittling them is forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5204} It is forbidden when the person is innocent of what is said of him; it is also forbidden when he has the fault but does not flaunt it and his exposure does no harm to others, since that is backbiting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5205} Lampooning a Muslim in verse is forbidden, and so is a scholar's quoting a saying in order to belittle its author. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5205} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206}
+## People defaming each other
+The original principle is the prohibition of defaming people by mentioning their faults and belittling them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5204} Defamation is forbidden if the person who is publicly known is innocent of what is rumored about him, and it is also forbidden if he is characterized by it, not publicly publicly expressed, and does not harm others, because it falls under backbiting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5205} It is forbidden for a person to belittle others in satire poetry, or to speak about a scholar in a way that would be disparaging to its author. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5205} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206}
 
-## Covering up, and exposing oneself
-Covering a Muslim's faults is a duty for one not known for harm and corruption; the hadith says God covers on the Day of Resurrection whoever covers a Muslim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206} A man may not expose himself; the hadith says that all of the community is pardoned except the openly sinful, among whom is one who sins at night and then tells of it in the morning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206}
+## Concealment and defamation of oneself
+Concealment over a Muslim is obligatory for those who are not known for harm and corruption, and in the hadith it is said that whoever conceals a Muslim, Allah will conceal him on the Day of Judgment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206} It is forbidden for a person to publicize himself. In the two Sahihs, those who openly commit sins do not expose themselves, and some commit sins at night and then report it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206}
 
-## Lawful exposure
-It is lawful to expose one who openly flaunts a sin, since one who has put off shame has no backbiting against him; al-Qarafi applies this to one who boasts of wrongdoing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5207} For the sake of advice, it is required or allowed to impugn narrators, witnesses, and trustees of alms, endowments and orphans, and to warn people against one who sets himself up to give rulings without being qualified or who calls to an innovation; this needs a sincere intention and no invention. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5207} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5208}
+## Permissible defamation
+It is permissible to publicly defame someone who openly commits sin, so there is no backbiting for those who throw on the cloaks of modesty, as narrated by Al-Qarafi about those who openly commit immorality. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5206} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5207} It is obligatory or permissible, as a form of advice, to criticize narrators, witnesses, and those entrusted with charity, times, and orphans, and to warn people against those who oppose fatwas when they are not qualified or call for innovation; the condition for this is sincere intention and not to slander. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5207} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5208}
 
-## Exposure by the ruler
-The hadd penalties are to be carried out before people, and Mutarrif held that the people should be told of the flogging of those guilty of wrongdoing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5208} In theft, the severed limb is hung on the thief's neck as a deterrent; in highway robbery the body is crucified for three days so the case becomes known. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5209}
+## Defamation from the ruler
+It is recommended to hold hudud punishments publicly, and Mutarif has said that people should be flogged for the wicked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5208} In the case of theft, the severed limb is hung around the neck of the restricted person as a deterrent, and in the case of a highwayman, it is hardened for three days to make the matter famous. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5209}
 
-## Exposure as ta'zir
-Exposure is a kind of ta'zir whose type and degree the ruler decides. It is allowed for any sin with no hadd or expiation, and may stand alone or be combined with another penalty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5209} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5211} The Prophet applied boycott to the three who stayed behind from the campaign of Tabuk and exiled the effeminate men from Medina. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5211} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5212}
+## Defamation as a Ta'zir
+Defamation is a type of discretionary punishment, and the determination of its type and value is up to the judge. It is permissible for any sin without hadd or expiation, and it is permissible to suffice with it or add another punishment to it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5209} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5211} The Prophet excused the three who stayed behind from the Tabuk campaign and exiled the effeminate from Medina. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5211} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5212}
 
-## The false witness
-Most scholars ta'zir a witness who lies knowingly and expose him, a view ascribed to Umar; Abu Hanifa said he is paraded and exposed but not beaten, and his two companions added beating and imprisonment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5210}
+## false witness
+A deliberate false witness is considered 'azar' and publicized by most scholars. This is narrated from Umar. Abu Hanifa said he is circumambulated and publicized without being beaten, and the two companions added beating and imprisonment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5210}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Publicity,' classifying it under 'Jurisprudence and its Principles, then Hudud, then the Description of Establishing Hudud.' Its title is translated into English as 'Exposing/Defaming,' into Urdu as 'Defamation, to defame as a punishment,' and into Indonesian as 'Membuka aib.' {cite:terminologyenc 7287}

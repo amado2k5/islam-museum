@@ -2,14 +2,18 @@
 id: concept/mafhum
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
 status: draft
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/mafhum.md}
 ---
 ## Summary
-In the usage of legal theory, the implied meaning (mafhum) is what a wording indicates without being in the place where it is spoken: a ruling for something not mentioned, or a state of it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
+In legal theory, the implicit meaning (mafumum) is what the formulation refers to without being in the place where it is said: a judgment for something unmentioned, or a state of it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
 
-## Agreement (mafhum al-muwafaqa)
-This is an implication that agrees with the spoken ruling and is accepted by consensus. It is called a stronger implication (fahwa al-khitab) when it applies more strongly, and an equal implication (lahn al-khitab) when it applies equally. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## The Convention (Understanding of Reconciliation)
+This is a hint that aligns with the spoken judgment and is accepted unanimously. It is called a stronger meaning (the substance of the discourse) when it applies stronger, and an equal meaning (for them) applies equally. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
 
-## Contrariety (mafhum al-mukhalafa)
-This gives the opposite ruling to what is unspoken, and is also called the indication of the speech. Most jurists accept it except the implication from a name alone, which some accept. Most Hanafis reject it in the speech of the Lawgiver only. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## Opposition (Concept of Caliphate)
+This gives the opposite ruling to what is not spoken out, and is also called a reference to the speech. Most jurists accept it except in name only, which some accept. Most Hanafis reject it only in the words of the Sharia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Mafufuh," classifying it under "Jurisprudence and its Principles, then Principles of Jurisprudence, then the Meanings of Words and How to Deduce." Its title is translated into English as "Implicit/Understood meaning," into Urdu as "Understood, Meaning, Demand," into French as "La signification," and into Indonesian as "Makna tersirat." {cite:terminologyenc 7337}

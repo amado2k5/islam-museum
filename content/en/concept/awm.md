@@ -2,7 +2,11 @@
 id: concept/awm
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/awm.md}
 ---
 ## Summary
-In the lexicon, awm is swimming, and a 'awwam is one skilled in it; the technical sense does not differ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11945}. Swimming is among the skills Islam urged, with horsemanship and archery, to strengthen the body and drive away idleness; a report from Ibn 'Umar urges teaching children to swim {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11945}.
+Swimming in the language and the skilled laypeople, and the term does not go beyond the language {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11945}. Swimming is one of the things Islam encourages learning with horses and archery to strengthen the body and prevent laziness. It is narrated from Ibn Umar regarding the command to teach children swimming {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11945}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Om' and classifies it under 'Other.' Its title is translated into English as 'Swimming,' into Urdu as 'Om (Teraki),' into French as 'Immersion / Nage,' and into Indonesian as 'Mengapung.' {cite:terminologyenc 7002}

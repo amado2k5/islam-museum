@@ -2,7 +2,11 @@
 id: concept/ihtiraf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ihtiraf.md}
 ---
 ## Summary
-Ihtiraf is practising a trade by which one earns a living and makes it one's habit. Jurists distinguish it from work, which is wider, and from earning, which is also wider; a craft with tools is called sina'a. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1719} Keeping up the crafts is a communal duty, so supplying craftsmen is an obligation, and the ruler may compel craftsmen who refuse to work at the fair rate. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1721} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1722} One who finds no gain in a trade should move to another after three tries, on reports from 'Umar and Ibn 'Umar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1721}
+Professionalism is when a person takes on a craft by which he earns a living, making it his habit. Jurists distinguish between it and work and acquisition, as work is general, and professionalism is more specific, and craftsmanship is only done by machine. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1719} Establishing industries is a collective obligation, so providing professionals is a duty. Therefore, the ruler forces the craftsmen to work in exchange for the example if they refuse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1721} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1722} It is recommended for those who do not find livelihood in trade to switch to another after three times, based on the influence of Umar and Ibn Umar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1721}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries presents this entry under the title 'Professionalism' and classifies it under 'Other.' Its title is translated into English as 'Practicing a profession,' into Urdu as 'to adopt a profession to earn a living.', and into Indonesian 'Berprofesi.' {cite:terminologyenc 11080}

@@ -2,24 +2,28 @@
 id: concept/iktihal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/iktihal.md}
 ---
 ## Definition
-Iktihal means applying kohl to the eye. In the lexical sense it is taken from the verb "to apply kohl", and the technical usage keeps that meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3232}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
+The verbal root 'ikhthal' is 'ikhthal,' meaning to place kohl in the eye, and in terminology, it has this meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3232}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
 
-## Ruling
-The Hanbalis and Shafi'is recommend an odd number of applications. Malik allowed it for men in one of his two views and disliked it in the other, as resembling women. The Hanafis allow it unless a man intends adornment out of pride; some say the forbidden thing is adornment for pride, not for beauty or dignity. There is no dispute over its permission for women, or for men who use it for medicine. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
-Applying a najis or forbidden substance is not allowed, except out of necessity, which the Hanafis, Shafi'is and Hanbalis accept and the Malikis refuse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
+## Overall Verdict
+- The Hanbalis and Shafi'is recommend kohling (witr). Malik permitted it in one of his opinions for men, and disliked it in his other opinion as imitating women. According to the Hanafis, it is permissible if a man does not intend adornment, and some clarified that what is forbidden is adornment out of arrogance. There is no disagreement about the permissibility of kohl for women and men for the purpose of treatment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
+- Kohl with impure or forbidden objects is not permissible; however, in cases of necessity, the Hanafis, Shafi'is, and Hanbalis permit it, while the Malikis prohibit it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
 
 ## Ihram
-The Hanafis allow ithmid kohl to the muhrim without dislike, provided it has no perfume; with perfume, used once or twice, a sadaqa is owed, and more requires a sacrifice. The Malikis forbid it except out of necessity, when a ransom is owed. The Shafi'is and Hanbalis allow it with dislike. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
+The Hanafis permitted kohling with the Ithmad for a person in ihram without dislike, unless it is perfumed; if it is perfumed, then done once or twice, then it is charity, and if it exceeds, it is a blood owl. The Malikis forbade it except out of necessity, and the Shafi'is and Hanbalis permitted it despite dislike. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
 
 ## Fasting
-If kohl reaches the inside of the body, the Hanafis and Shafi'is, and Ibn Taymiyya, hold the fast unbroken, since it did not enter through a direct opening. The Malikis, and the Hanbali school's view, hold it broken if it reaches the throat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
+If kohl reaches the hollow, according to the Hanafis and Shafi'is, which is the choice of Ibn Taymiyyah, it does not invalidate the fast because it did not reach through a direct outlet. According to the Malikis, which is the Hanbali view, it invalidates the fast if it reaches the throat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}
 
-## The widow and the divorced woman
-- A widow in her waiting period may use kohl that is not usual adornment, by day or night; adornment with ithmid is forbidden except out of need, and the Malikis require her to use it at night and wash it off by day. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
-- A woman in a revocable divorce waiting period may use it; the Malikis require the husband to pay for adornment she would otherwise lose. For irrevocable divorce, the Hanafis and a view among the Shafi'is and Hanbalis forbid it, another view recommends abstaining, and the Malikis allow it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
+## The Tradition
+- The waiting period ('iddah) for death: If kohl is not usually used for adornment, then there is no harm in it. If it is something adorned with it like ithmad, the default rule is that it is not permissible except for necessity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3233}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
+- The waiting period ('iddah) from a revocable divorce: permissible by mutual agreement, and the Malikis explicitly stated that the husband must pay the price of the adornment that harms neglect. As for the waiting period from irrevocable divorce, according to the Hanafis and according to the Shafi'is and Hanbalis, she must abandon it. According to the Shafi'is and Hanbalis, it is recommended, while the Malikis permit it absolutely. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
 
-## I'tikaf and the day of Ashura
-The Shafi'is hold that kohl and adornment do not harm i'tikaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234} The Hanafis speak of recommending kohl on the day of Ashura, but no sound text supports it, and some call it a bid'a. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
+## I'tikaf and the Day of Ashura
+The Shafi'is hold that kohl and adornment do not harm i'tikaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234} The Hanafis discussed the recommendation of kohl on the day of Ashura, saying there is no authentic text on it, and some said it is an innovation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Ikhtān' and classifies it under 'Other.' Its title is translated into English as 'Using antimony (eyeliner),' into Urdu as 'Sarma lagana,' into French as 'Se mettre du kḥôl sur le bord des yeux,' into Spanish as 'Al-kohl (pintarse los ojos),' and into Indonesian as 'Bercelak.' {cite:terminologyenc 251}

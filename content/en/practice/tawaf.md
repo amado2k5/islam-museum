@@ -2,8 +2,8 @@
 id: practice/tawaf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/tawaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/practice/tawaf.md}
 ---
 ## Summary
 Tawaf is the language of circling around something, and technically it is circling around the Sacred House; and the circumambulation is the place of Tawaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11248}
@@ -14,13 +14,13 @@ The Hanafis, Malikis, and Hanbalis have counted seven types: the Tawaf of arriva
 ## Arrival Circumambulation
 It is called the Tawaf of the Arrival, the Flowers, the Greeting, the Meeting, and the First Covenant of the House. It was prescribed for those coming from outside Mecca to greet the House, and it is a Sunnah for the newcomers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11249}
 
-## For Sprouts
+## For the buds
 Tawaf is the seven rounds of walking around the Holy Kaaba in Mecca with supplication, remembrance, and tranquility.
 
-## For Explorers
+## For explorers
 Tawaf is a noble act of worship performed by Muslims by circling around the Holy Kaaba seven times, with the Kaaba to the left of Taif. Each round begins from the Black Stone with takbir and supplication, and Muslims from all over the earth perform Tawaf together in reverence that expresses the unity of believers and the unity of their hearts in obedience to Allah.
 
-## For Scholars
+## For Learners
 A pillar worship ritual during Hajj and Umrah, recommended in voluntary acts, consisting of circling the Holy Kaaba seven consecutive circuits in complete purity, making the Kaaba to his left. The Tawaf begins and concludes alongside the Black Stone by touching or pointing to it with the takbir. Sunnahs are associated with it, such as imprinting the cloak and sand in the first three rounds for men during the Tawaf al-Qadum, praying two rak'ahs behind the Station of Ibrahim, and drinking Zamzam water. Its types vary between Tawaf al-Qadum, Tawaf al-Ifadah (the major pillar of Hajj), Farewell Tawaf, and Tawaf al-Tawaw. In Islamic thought, it embodies a central symbolism around the centrality of monotheism and the continuous movement of beings in glorification and submission to the Creator.
 
 ## Purity for Tawaf according to Al-Nawawi in total
@@ -44,3 +44,6 @@ The card defines a stroke as a single rotation around the Kaaba from the Black S
 The card defines the Tawaf prayer as two rak'ahs to be performed behind the Station of Ibrahim after the Tawaf, and adds that if the Tawaf is crowded, the worshiper should not crowd people to pray next to the Maqam, because the Sunnah is to pray behind the Maqam even if it is far from it {cite:islamenc 105/1673}.
 
 The Ifadha card is defined as the return from Mina to Mecca on the Day of Sacrifice, and explains that there are two types: the return of pilgrims from Arafah to Muzdalifah for the night of sacrifice, which is one of the obligations of Hajj, and their return from Mina to Mecca on the Day of Sacrifice to perform the Tawaf of Hajj, which is a pillar without which Hajj is not valid and is called the Tawaf of Ifadah. In the language, it is mentioned as pouring and flowing, and it also means repelling and spreading {cite:islamenc 105/1646}.
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Tawaf," classifying it under "Jurisprudence and its Principles, then Jurisprudence of Worship, then Hajj and Umrah, and then the Pillars of Hajj." Its title is translated into English as "Circumambulation," into Urdu as "Tawaf," into French as "Circumambulation," and into Indonesian as "Tawaf." {cite:terminologyenc 47778}

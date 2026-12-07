@@ -2,24 +2,27 @@
 id: concept/kuttab-al-wahy
 lang: en
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (claude-sonnet-5-5)", model: claude-sonnet-5-5, run: qiraat-browser-sciences-1, source: "الإتقان للسيوطي ط. مجمع الملك فهد، والنشر لابن الجزري ط. دهمان 1345هـ، وتهذيب مناهل العرفان لخالد السبت، وموطأ مالك ط. معروف؛ أرقام الصفحات علامات صفحات المسح كما في النص المقروء" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/kuttab-al-wahy.md}
 ---
 ## Summary
-In the Prophet's time the Qur'an was not left to memorization alone: he had scribes who wrote the revelation by his command. This matters for the history of the codex because it shows that the collection under Abu Bakr was a copying from what had been written in the Prophet's presence, not the beginning of writing. {cite:manahil-irfan-sabt p. 312}
+The Qur'an was not left for memorization alone during the Prophet's time; he had a book that wrote down revelation by his command. This is important for the history of the Mushaf because it shows that the compilation during Abu Bakr's time was a copy of a written text before the Prophet, not a written beginning. {cite:manahil-irfan-sabt p. 312}
 
 ## Who they were
-Khalid al-Sabt lists among his scribes the four caliphs, Mu'awiya, Aban ibn Sa'id, Khalid ibn al-Walid, Ubayy ibn Ka'b, [[person/zayd-ibn-thabit|Zayd ibn Thabit]], Thabit ibn Qays, al-Arqam ibn Abi al-Arqam, Hanzala ibn al-Rabi' and others. {cite:manahil-irfan-sabt p. 312} Other reports note that when Abu Bakr charged Zayd with the collection he said: 'You are a young man of sense whom we do not suspect, and you used to write the revelation for the Messenger of God', in [[passage/bukhari-4986|al-Bukhari]]. {cite:manahil-irfan-sabt p. 312} A note by the editors of this edition of al-Itqan calls Zayd 'scribe of the revelation, reciter and expert in inheritance'. {cite:itqan-suyuti p. 383}
+Khalid Al-Sabt mentions from his book: The Four Caliphs, Muawiya, Aban ibn Sa'id, Khalid ibn al-Walid, Ubayy ibn Ka'b, and [[person/zayd-ibn-thabit|Zaid bin Thabit]], Thabit ibn Qays, Arqam ibn Abi al-Arqam, Hanzalah ibn al-Rabi', and others. {cite:manahil-irfan-sabt p. 312} Other narrations gather that Abu Bakr said to Zayd when he assigned him to compile: 'You are a wise young man; we do not accuse you, and you used to write revelation for the Messenger of God.' It is in [[passage/bukhari-4986|Al-Bukhari]]. {cite:manahil-irfan-sabt p. 312} In the marginal notes of the editors of the Al-Itqan edition, Zayd is described as "the scribe of the hypothetical revelation of the reciterator." {cite:itqan-suyuti p. 383}
 
-## How the writing went
-Al-Sabt relates that when something came down the Prophet would call one of his scribes and order him to write what had come down, even a single word, as in the hadith of al-Bara' ibn Azib that when [[passage/quran-4-95|al-Nisa' 4:95]] came down the Prophet called Zayd, who brought a shoulder-blade and wrote it. {cite:manahil-irfan-sabt p. 312} He cites Zayd's saying 'we were with the Prophet composing the Qur'an from scraps', and the Prophet's saying 'whoever has written anything from me other than the Qur'an, let him erase it'. {cite:manahil-irfan-sabt p. 312} Some Companions also wrote the Qur'an for themselves. {cite:manahil-irfan-sabt p. 242}
+## How was the writing?
+Al-Sabt narrates that whenever something was revealed to the Prophet, someone would call his book and order it to write down what was revealed, even a single word, as in the hadith of Al-Bara' ibn Azib that when the Prophet [[passage/quran-4-95|Women 95]] He called Zayd, but suddenly he shrugged it off. {cite:manahil-irfan-sabt p. 312} He mentions the saying of Zayd: "We used to compose the Qur'an from parchment with the Prophet," and that the Prophet said: "Whoever writes something about me other than the Qur'an, let him erase it." {cite:manahil-irfan-sabt p. 312} Some companions also wrote the Quran for themselves. {cite:manahil-irfan-sabt p. 242}
 
-## What they wrote on
-They wrote on whatever was to hand, on bones, scraps, palm stems and thin stones. {cite:manahil-irfan-sabt p. 313} Al-Suyuti relays that Zayd collected the Qur'an from palm-stems, thin stones and men's chests, and that reports mention scraps, pieces of hide, shoulder-blades, ribs and saddle-wood. {cite:itqan-suyuti p. 385} See [[concept/adawat-al-kitaba-al-ula|the first writing materials]].
+## Where was it written
+They wrote whatever they could, on bones, patches, palm fronds, and thin stones. {cite:manahil-irfan-sabt p. 313} Al-Suyuti reports that Zayd compiled the Qur'an from 'al-'Asb' and 'al-Lakhaf' and the hearts of men, and that the narrations mention the 'rak'a', 'al-'adim' (skin cuts), 'al-'amid' (shoulders), 'al-'al-'a'a' (ribs), and 'aqtab'. {cite:itqan-suyuti p. 385} see [[concept/adawat-al-kitaba-al-ula|First Writing Tools]].
 
-## al-Muhasibi on the reliability of the transmission
-Al-Suyuti cites al-Harith al-Muhasibi that writing the Qur'an was not an innovation, since the Prophet commanded its writing, but it was scattered on scraps, shoulder-blades and palm stems, and al-Siddiq only ordered it copied from place to place into one. He asks how trust was placed in the holders of the scraps and the chests of men, and answers: because they produced an inimitable composition and a known arrangement whose recitation they had witnessed from the Prophet for twenty years, so forging what was not part of it was safe; the fear was only of losing something sound. {cite:itqan-suyuti p. 385}
+## Al-Harith Al-Mathibi and the reliability of transport
+Al-Suyuti reports from Al-Harith Al-Muhasibi that the writing of the Qur'an is not a newly established form; the Prophet used to order its writing, but it was scattered among the 'riqa', 'al-'taf', and 'al-'sab'. Al-Siddiq only ordered them to be copied from place to place collectively. He asks: How did trust come into being in the owners of 'al-riqa' and the hearts of the men? He replies: Because they appear to have written a miraculous composition and a well-known composition, which they witnessed recited from the Prophet twenty years ago, so it was a forgery of what was not reliable, but rather the fear was that something from the authentic would be lost. {cite:itqan-suyuti p. 385}
 
-## A note
-Other lists of scribes differ in names and number, and al-Sabt notes that some are taken up in works devoted to the Prophet's scribes; I found only the list in Tahdhib al-Manahil and kept to it. See [[event/quraysh-scribes|the scribes of Quraysh]] and [[event/compilation-of-quran|the collection under Abu Bakr]].
+## Alert
+Other lists of books differ in names and numbers, and Al-Sabt mentioned that some refer to books related to the Prophet's book; here I only focused on the list in "Tahdhib al-Manahil," which I limited myself to. See [[event/quraysh-scribes|Quraysh Scribes]] و [[event/compilation-of-quran|The compilation of the Quran during the caliphate of Abu Bakr]].
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "The Book of Revelation," classifying it under "The Holy Quran and Its Sciences, then the Revelation and Compilation of the Quran, then the Compilation of the Quran." Its title is translated into English as "Scribes of the Revelation," into Urdu as "Scribes of Revelation, and Revelation Writers of Revelation." In Indonesian, "Para penulis wahyu." {cite:terminologyenc 11049}

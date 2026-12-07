@@ -2,17 +2,21 @@
 id: concept/jahala
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/jahala.md}
 ---
 
 ## Overview
 
-In contracts, jahala is ignorance of the thing contracted for, of the person in whose favour an acknowledgement is made, or of the claim. The encyclopedia gives three degrees; the gross kind, which leads to dispute, voids the contract. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
+In contracts, ignorance is ignorance of the thing contracted, or of the person for whom recognition is made, or of a claim. The encyclopedia gives three grades; the explicit type, which leads to a dispute, invalidates the contract. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
 
 ## Sales
 
-The sales of touching and throwing are forbidden and void. The sale of goods by lot without weighing is allowed out of need, despite the uncertainty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
+Selling touching and throwing is prohibited and void. Goods are allowed to be sold by lot without weight due to necessity, despite uncertainty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
 
-## Term, acknowledgement and claim
+## Condition, Acknowledgment, and Claim
 
-Most jurists hold that an unknown term voids the contract. An acknowledgement needs a known beneficiary, and a claim needs a known object. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}
+Most legal scholars believe that an anonymous clause invalidates the contract. Acknowledgment requires a known beneficiary, and a claim requires a known entity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry as 'Ignorance,' classifying it under 'Jurisprudence and its Principles,' then 'Jurisprudence of Transactions,' then 'Sales,' and finally 'Conditions of Sale.' Its title is translated into English as 'Ignorance,' into Urdu as 'Jahalat,' into French as 'L'inexpérience,' and into Indonesian as 'Jahālah.' {cite:terminologyenc 8687}

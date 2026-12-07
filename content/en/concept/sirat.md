@@ -2,18 +2,22 @@
 id: concept/sirat
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/sirat.md}
 ---
 
-## Overview
-The sirat in the creed is the bridge stretched over Jahannam which people cross after the standing; the Sharh describes it as finer than a sword's edge, slippery {cite:sharh-tahawiyya-ibn-abi-al-izz}.
+## Summary
+The path in creed is the bridge extended over Hell that people pass by after stopping; Al-Tahawiyya's commentary describes it as like the edge of a sword, refuting a slip. {cite:sharh-tahawiyya-ibn-abi-al-izz}.
 
-## In the sources
-The Sharh's sirat chapter describes a bridge over Jahannam crossed after the standing, 'like a sword's edge, slippery' {cite:sharh-tahawiyya-ibn-abi-al-izz}.
+## In doctrine
+Al-Tahawiyya's explanation details the chapter on the Sirat: a bridge over Hell that people pass by after leaving the station, and he mentions his saying: 'Like the edge of a sword, it refutes a slip.' {cite:sharh-tahawiyya-ibn-abi-al-izz}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 4)
+## From the lesson of Sheikh Omar Abdul Kafi: Quranic Interpretation (Episode 4)
 
-The Sheikh cites a hadith that on the Sirat there are hooks like the thorn of the sa'dan, a thorn that grows in the Arabian Peninsula and is eaten by camels. He likens them to curved hooks like those a chandelier hangs from, and says each hook seizes the person whose sin it is assigned to {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:30}.
+The Sheikh recently mentioned that on the Sirat there are thorns like the thorns of the Saadan, which grow in the Arabian Peninsula and are eaten by camels, likening them to hooked hooks like those used to hang a chandelier, and each of these dogs catches the owner of the tail entrusted to him {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:30}.
 
-## From Omar Abdelkafy's programme al-Munjiyat
-Omar Abdelkafy mentions what some scholars say, that on the Sirat there are seven bridges at which the servant is held and questioned: the bridge of God's oneness, then of prayer, fasting, zakat, pilgrimage, enjoining good and forbidding wrong, and lastly of wrongs done to others, at which those who wronged people are held. {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:07:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:09:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:11:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:14:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:15:00}
+## From the program Al-Manjiyat (Omar Abdelkafi)
+Umar Abd al-Kafi mentions what some scholars said about the seven bridges on the Sirat where the servant is imprisoned and asked: the bridge of monotheism, then prayer, then fasting, then zakat, then Hajj, then enjoining good and forbidding evil, then injustices. He says that those who commit injustices are imprisoned at its bridge. {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:07:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:09:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:11:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:14:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:15:00}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated encyclopedia of Islamic terms and dictionaries lists this entry under the title "The Sirat," classifying it under "Creed, then Belief in the Last Day, then the Hereafter." Its title is translated into English as "The Bridge," into Urdu as "Bridge of Sirat," into French as "Le Pont (As-Sirât)," into Turkish as "Sırat Köprüsü," and into Indonesian as "Sirat." {cite:terminologyenc 14965}

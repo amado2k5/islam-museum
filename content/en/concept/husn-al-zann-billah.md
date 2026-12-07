@@ -2,28 +2,32 @@
 id: concept/husn-al-zann-billah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/husn-al-zann-billah.md}
 ---
 ## Summary
-Sheikh Omar Abdelkafy defines istibshar as expecting good: a person is glad at a righteous child, a good deed, or an obedient daughter. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:16:00} He criticises the pessimist who sees only thorns and desert, and says that the Muslim community should be optimistic and active. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:04:30}
+Sheikh Omar Abdul Kafi defines glad tidings as expecting good, making a person happy with a righteous child, righteous deeds, and an obedient daughter. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:16:00} He criticizes the pessimistic sheikh who sees nothing but thorns and desert, saying that the Muslim nation should be optimistic and active. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:04:30}
 
-## The speaker's view: good tidings and expecting good
-He recounts the angels bringing Abraham good news of Isaac, and then of Jacob after him, and holds that bushra means that something good has appeared. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:17:30}
-He says that Jacob hoped for God's mercy and was answered, and that a person cannot know where good lies, so should be patient. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:13:00}
-He says that Jacob knew God would save Joseph, and that his hope returned when his second son was lost, until the vision was fulfilled. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:31:00}
+## Sheikh's opinion: Good news and awaiting good
+The Sheikh mentions the glad tidings of the angels to Abraham with Isaac and then Jacob after him, and believes that glad tidings are the appearance of goodness. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:17:30}
+It is mentioned that Jacob hoped for God's mercy, but I answered, saying that a person does not know where goodness lies, so be patient. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:13:00}
+It is mentioned that Jacob knew that God would save Joseph, and hope returned to him when he lost his second son, until the vision came true. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:31:00}
 
-## The speaker's view: good opinion of God in provision and ownership
-Asked about the effect of good opinion of God on provision and ownership, the Sheikh leaves the knowledge to God and says that God knows best. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:33:30}
+## Sheikh's opinion: Good opinion regarding sustenance and ownership
+The Sheikh asks about the effect of having good expectations of God on sustenance and sovereignty, so he refers knowledge to God and says He knows best. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:33:30}
 
-## The speaker's view: criticism of pessimism and omens
-He says that the Arabs used to take omens of good and ill from the flight of birds, and that Islam replaced this with the prayer of istikhara (needs_source: the description of the pre-Islamic practice is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:04:30}
-He contrasts the one who dwells in grief over the past and seeks posts through bribery or what is forbidden with the one who makes matters easy, because he knows that destiny is just and merciful. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:30:30}
-He cites a hadith about destiny that is used to ground optimism. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:07:30} He holds that despair is not a quality of the believer, and that when hardship grows relief is near. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:11:30}
+## Sheikh's Opinion: Critique of pessimism and superstition
+The Sheikh mentions that Arabs used to be optimistic and follow the path of birds, and that Islam replaced this with the Istikhara prayer ⁦(needs_source: وصف الممارسة قبل الإسلام لم يُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:04:30}
+He says that those who stumble in sorrow over the past and seek positions through bribery or forbidden means differ from those who facilitate matters because they know that fate is just and merciful. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:30:30}
+He cites a hadith about fate on which optimism is based. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:07:30} He says that despair is not a characteristic of a believer, and that intensifying distress is close to relief. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:11:30}
 
-## The speaker's view: hope and action
-He holds that a believer should always expect good, banish depression, do good, and say that tomorrow will be better. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:35:30}
-He recounts Ali saying that he lives on hope: if it is fulfilled, that is by God's favour, and if not, he has still lived with it (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:34:30}
-He says that one who loses trust in a thing becomes hopeless, while the believer who prays stands in God's presence. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:12:00}
+## Sheikh's opinion: Hope and action
+The Sheikh says that a believer should always await goodness, ward off depression, do good, and say that tomorrow will be better. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:35:30}
+It is narrated from Ali that he lives on hope; if it is realized, it is by the grace of Allah, and if it does not, he has lived by it ⁦(needs_source: القول غير موثّق في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:34:30}
+He says that whoever loses trust in something becomes hopeless, but the believer who supplicates is in the presence of Allah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:12:00}
 
-## From Omar Abdelkafy's programme Bustan al-Amal
-The Sheikh holds that tomorrow is not in man's hand but in God's, and that the greatest worship a servant can offer is to think well of God; he says this to parents anxious about their daughters' future. {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:05:00}
+## From the program 'Garden of Hope' by Omar Abdelkafi
+The Sheikh believes that tomorrow is not in the hands of man but in God's hands, and that the greatest act of worship a servant performs is to have good expectations of God. He says this to parents worried about their daughters' future. {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:05:00}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Good Expectations of Allah," classifying it under "Creed, then Belief in Divine Decree and Predestination, then Issues of Divine Decree and Predestination." Its title is translated into English as "Having good expectations of Allah," into Urdu as "Having good expectations of Allah," into French as "La bonne opinion à l'égard d'Allah," and into Indonesian as "Husnuzan kepada Allah." {cite:terminologyenc 14933}

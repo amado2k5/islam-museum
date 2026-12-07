@@ -2,12 +2,15 @@
 id: concept/ghish
 lang: en
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-en-2026-12-03, source: content/ar/concept/ghish.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/concept/ghish.md}
 ---
 
 ## Summary
-The card defines prohibited fraud as the owner of the goods knowing something about it that, if the person who wants to take it knew it, he would not take it for that price. Therefore, he must inform him of it before the contract.
+A card is defined as forbidden fraud when the owner of the goods knows something on it; if the person who wants to take it sees it, they will not have taken it in return, so they must inform them before the contract.
 
 ## In the Encyclopedia of Islamic Content
-The card notes that deception was widespread in Muslim markets in buying, selling, and manufacturing. It defines prohibited deception as when the owner of a commodity informs a seller or buyer of something about it that, if known to the prospective buyer, would prevent them from purchasing it at that price. Therefore, the owner must disclose this information before the sale or purchase agreement is finalized. {cite:islamenc 114/22523}
+The card mentions that fraud in transactions is common in Muslim markets in buying and selling and industries. It defines forbidden fraud as if the owner of the goods informs a seller or buyer of something that if the person intending to take it sees it, he will not receive it in return. He must inform them before the sale or purchase contract. {cite:islamenc 114/22523}
+
+## In the Encyclopedia of Translated Islamic Terms and Dictionaries
+The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Fraud" and classifies it under "Other." Its title is translated into English as "Cheating," into Urdu as "Dhuka Deena," into French as "Escroquerie," into Spanish as "Engaño," and into Indonesian as "Penipuan." {cite:terminologyenc 6914}

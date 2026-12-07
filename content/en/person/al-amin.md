@@ -2,8 +2,8 @@
 id: person/al-amin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-amin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/person/al-amin.md}
 ---
 
 ## Encyclopedia of Islam Account: The Crown Princeship and the Mecca Documents
@@ -21,3 +21,7 @@ he stamps [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] News of this era re
 - **Condition:** Abdullah bin Khazim, then Muhammad bin Hamza bin Malik (then dismissed and reinstated Abdullah bin Khazim) {cite:tarikh-khalifa-umari-1985 p. 468}
 - **Judiciary:** Ismail ibn Hammad ibn Abi Hanifa (then appointed judge of Kufa and died there), then Abu al-Bakhtari Wahb ibn Wahb (in the year ninety-five) {cite:tarikh-khalifa-umari-1985 p. 468}
 - **Basra District:** Abdullah bin Suwar {cite:tarikh-khalifa-umari-1985 p. 468}
+
+## From the 'Deaths of Notables'
+## His News
+Hammad Ajard was appointed to discipline Ould Al-Amin. {cite:wafayat-ihsan-abbas vol. 2 p. 212} Al-Amin ordered the release of Hammad Ajrid after the rumor of Bashar's verses. {cite:wafayat-ihsan-abbas vol. 2 p. 212}
