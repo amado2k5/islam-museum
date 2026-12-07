@@ -101,9 +101,9 @@ landing:
   widget_none: Belum ada bahan yang bertanggal hingga hari ini di museum.
   widget_fail: Gagal memperhitungkan di browser ini.
   widget_or: 'Atau mulai dengan perjalanan paling terkenal dalam cerita ini:'
-  stats: '{items} Materi · {pages} Halaman rekaman, halaman untuk setiap subjek dalam
-    bahasa Arab, Inggris, Urdu, Prancis, Spanyol, Turki, dan Indonesia · {pathways}
-    Jalur'
+  stats: '{items} Materi · {pages} Halaman rekaman — satu halaman untuk setiap materi
+    dan setiap stub, dalam bahasa Arab, Inggris, Urdu, Prancis, Spanyol, Turki, dan
+    Indonesia · {pathways} Jalur'
   honest: Kami menunjukkan celah dan tidak menyembunyikannya
   honest_link: Tonton liputannya
   give_title: Donasikan dan dukung kami
@@ -7648,12 +7648,13 @@ foundation:
     diberikan: museum tetap independen, dari manusia ke orang.'
   terms_title: Kebebasan Penggunaan — dan Ketentuan Apa
   terms_1: 'Segala sesuatu di sini gratis digunakan tanpa izin: semua data, sumber
-    daya, dan layanan museum, saat ini dan yang akan datang, dalam bentuk apapun,
-    tanpa batasan, dan tanpa kontrol dari kami. Anda dapat mereproduksi, bercabang
-    dari, atau menyalin seluruh basis data kode dan memulai proyek serupa, yang telah
-    dimodifikasi, atau sepenuhnya baru — pendiri tidak akan mengajukan klaim hak cipta
-    atau upaya hukum terhadap upaya tersebut. Data CC0, skrip CC BY-SA 4.0, dan kode
-    MIT.'
+    daya, dan layanan museum, saat ini dan yang akan datang, secara bebas, berdasarkan
+    lisensi yang tercantum di bagian ini, dan tanpa kontrol dari kami. Anda dapat
+    mereproduksi, bercabang dari, atau menyalin seluruh basis data kode dan memulai
+    proyek serupa, yang telah dimodifikasi, atau sepenuhnya baru — pendiri tidak akan
+    mengajukan klaim hak cipta atau upaya hukum terhadap upaya tersebut. Data CC0, skrip
+    CC BY-SA 4.0, dan kode MIT. Media pihak ketiga tetap berada di bawah lisensi
+    sumbernya, per item (LICENSE-CONTENT.md).'
   terms_2: 'Museum dapat mengubah apa pun kapan saja — situs, kontennya, kode, hosting,
     performa, struktur, dan publikasi — tanpa persetujuan sebelumnya, tanpa persetujuan,
     dan tanpa pemberitahuan kepada siapa pun. Tidak ada perjanjian tingkat layanan
@@ -7682,11 +7683,11 @@ foundation:
     secara pribadi menanggung biaya ini. Relawan dipersilakan, dan siapa pun yang
     ingin dapat menyumbang sesuai keinginan mereka—tanpa kewajiban, tanpa kewajiban,
     dan tanpa kontrol sebagai imbalan.
-  purpose_3: Ke depannya, museum berencana membuat toko suvenir/bazar online di bagian
-    situs yang terpisah, menampilkan barang dan menjualnya kepada mereka yang ingin
-    menjelajah atau berbelanja di sana, untuk membantu biaya. Museum akan bebas dari
-    iklan, spam, atau pengemisan, dan kunjungan selalu bersifat opsional; sampai dibuka,
-    tidak akan ada toko, dan museum itu sendiri akan tetap gratis.
+  purpose_3: Toko suvenir museum kini beroperasi di bagiannya sendiri yang jelas dan
+    terpisah (shop.islam.museum), tempat barang ditampilkan dan dijual bagi siapa saja
+    yang ingin menjelajah atau berbelanja di sana, untuk membantu biaya. Toko ini bebas
+    iklan, spam, dan pengemisan, dan mengunjunginya selalu opsional; museum itu sendiri
+    tetap gratis.
   purpose_4: 'Museum ini dengan tegas menentang kebencian, ujaran kebencian, dan bahaya—menentang
     Islamofobia, anti-Semitisme, rasisme, genosida, pembersihan etnis, dan segala
     hal yang diklasifikasikan Perserikatan Bangsa-Bangsa sebagai kebencian atau rasisme—serta
@@ -7721,6 +7722,10 @@ foundation:
     sumber.
   goal_6: Buku ini dimulai dalam bahasa Arab, cocok untuk pengunjung yang tidak tahu
     apa-apa tentang Islam serta untuk peneliti khusus.
+  goal_7: 'Museum ini adalah arsip rujukan sejarah dan tekstual: ia menyajikan fatwa
+    dan putusan keagamaan sebagai dokumen sejarah, yang diatribusikan kepada penerbitnya
+    dan ditautkan ke sumbernya, dan ia tidak mengeluarkan fatwa serta tidak memegang
+    otoritas keagamaan apa pun.'
   take_title: Berpartisipasi dalam pembangunan
   take_body: Konten dan kode terbuka untuk semua orang. Anda dapat membaca repositori,
     melaporkan kesalahan, menyarankan entitas baru, atau meminta terjemahan ke dalam
@@ -9874,15 +9879,21 @@ developers:
     dalam bahasa Arab, Inggris, atau Urdu.'
   ep9: 'Bagian terbatas dari indeks satu kelas: sebuah manifes menyebut setiap pecahan, dibagi menurut huruf awal slug. Indeks lengkap tetap seperti semula.'
   ep10: 'Bagian terbatas dari satu berkas fitur, misalnya ansab: sebuah manifes menyebut setiap pecahan, dibagi menurut bagian lalu menurut huruf awal slug. Berkas lengkap tetap seperti semula.'
-  ep8: 'Data diarsipkan di Zenodo dengan pengenal DOI permanen untuk kutipan: 10.5281/zenodo.23692511.'
+  ep8: 'Data diarsipkan di Zenodo dengan pengenal DOI permanen untuk kutipan:
+    10.5281/zenodo.23692511. DOI selalu mengarah ke snapshot arsip terbaru; halaman ini
+    menjelaskan versi live yang terus bergerak di antara snapshot.'
   livegraph_title: 'Graf secara langsung: tanyakan di Neo4j'
   livegraph_1: 'Graf yang sama juga berjalan secara langsung, sebagai basis data Neo4j
-    yang dapat Anda tanyakan: 95.118 simpul dan 131.759 hubungan, dalam 78 jenis
-    hubungan, disinkronkan dari repositori ini. Bentuknya — kelas-kelas, jenis
-    koneksi dan jumlahnya — diterbitkan di https://api.islam.museum/v1/graph/shape,
-    dan kesehatannya di https://api.islam.museum/v1/graph/health. Di situs ini,
-    penjelajah Koneksi (/id/graph/, dengan meja kerja dan tampilan tersimpannya)
-    mengajukan pertanyaan yang sama dari sebuah halaman.'
+    yang dapat Anda tanyakan: 97.133 simpul dan 136.684 hubungan, dalam 79 jenis
+    hubungan, disinkronkan dari repositori ini. Bentuknya — kelas-kelas, jenis koneksi
+    dan jumlahnya — diterbitkan di https://api.islam.museum/v1/graph/shape, dan
+    kesehatannya di https://api.islam.museum/v1/graph/health. Di situs ini, penjelajah
+    Koneksi (/id/graph/, dengan meja kerja dan tampilan tersimpannya) mengajukan
+    pertanyaan yang sama dari sebuah halaman. Angka-angka di atas dibaca dari layanan
+    langsung pada 7 Desember 2026; angka berubah pada setiap sinkronisasi. Ini adalah
+    hitungan basis data itu sendiri untuk graf yang sama ini: sebagai proyeksi, ia
+    menghapus duplikat sisi paralel dan menambahkan tautan perspektif, jadi tidak harus
+    sama persis dengan jumlah hubungan pada berkas yang dapat diunduh.'
   livegraph_2: 'Asisten AI dapat menanyakannya secara langsung: server MCP museum aktif
     di https://api.islam.museum/v1/graph/mcp, dengan enam alat — find_entity,
     get_entity_neighborhood, find_historical_connection, trace_intellectual_lineage,
@@ -9890,7 +9901,7 @@ developers:
     Data graf membawa lisensi yang sama seperti semua hal di sini: data CC0, prosa
     CC BY-SA 4.0.'
   examples_title: Contoh langsung dengan hasil nyata
-  examples_intro: Semua berikut ini diatribusikan oleh antarmuka Live pada November
+  examples_intro: Semua berikut ini diatribusikan oleh antarmuka Live pada 7 Desember
     2026, dan kami mempersingkatnya hanya untuk durasi.
   ex1_title: Berapa ukuran set ini?
   ex2_title: Satu rekor lengkap
@@ -9911,12 +9922,12 @@ developers:
     key memuat isi terstruktur lengkap dari catatan (tanggal, tempat, profesi, tempat
     ditetapkan, dll.); koneksi dan kedekatan terkait yang telah dihitung sebelumnya
     dalam gambar; dan degree, jumlah relasinya.'
-  schema_types_body: 'Jenis hubungan: 55 jenis. Yang paling sering disebutkan adalah:
-    part_of (9.845), sebutan (9.504), participated_in (5.317), basis_for (3.749),
-    occurred_at (2.120), sekitar (1.825), died_in (750), member_of (726), born_in
-    (608), child_of (570). Dan tanggal dalam format EDTF (Extended Date and Time Format,
-    ISO 8601-2 — Library and Archives Standard for Historical Dates), dengan tahun
-    Hijriyah bersama kalender Gregorian.'
+  schema_types_body: 'Dalam graf langsung terdapat 79 jenis hubungan (dibaca pada 7
+    Desember 2026). Yang paling sering: mentions (47.302), about (17.271), part_of
+    (16.709), participated_in (8.947), lived_in (7.989), occurred_at (4.485), basis_for
+    (4.133), related_to (4.019), born_in (3.665), died_in (3.509). Dan tanggal dalam
+    format EDTF (Extended Date and Time Format, ISO 8601-2 — Library and Archives
+    Standard for Historical Dates), dengan tahun Hijriyah bersama kalender Gregorian.'
   col_field: Lapangan
   col_type: Tipe
   col_meaning: Makna
@@ -9937,7 +9948,7 @@ developers:
     dengan nilai EDTF.
   e_from: Catatan dari mana hubungan dimulai (pengenal).
   e_to: Catatan yang Anda maksud (ID).
-  e_type: Jenis hubungan — salah satu dari 55 jenis (lihat di bawah).
+  e_type: Jenis hubungan — salah satu dari 79 jenis (lihat di bawah).
   e_inverse: Apakah edge ini merupakan pembacaan terbalik dari hubungan yang tersimpan?
   e_sources: Sumber-sumber yang menjadi dasar hubungan ini — setiap hubungan didokumentasikan.
   code_title: Kode Tipikal
@@ -9975,11 +9986,12 @@ developers:
     jalan.'
   licence_title: Lisensi, sitasi, dan komunikasi
   licence_body: 'Data: CC0 1.0 — tanpa izin; garis referensi lebih disukai seperti
-    "Data: islam.museum (CC0)." Artikel: CC BY-SA 4.0 — Penggunaan ulang dengan atribusi.
-    Kode: MIT. Sebagai referensi, pengenal DOI untuk data adalah 10.5281/zenodo.23692511.
-    Museum ini merupakan inisiatif pribadi dan non-komersial, disediakan secara gratis
-    untuk perpustakaan, sekolah, dan pembaca di mana saja; untuk pertanyaan, koreksi,
-    dan kolaborasi: discover@islam.museum.'
+    "Data: islam.museum (CC0)." Artikel: CC BY-SA 4.0 — Penggunaan ulang dengan
+    atribusi. Kode: MIT. Sebagai referensi, pengenal DOI untuk data adalah
+    10.5281/zenodo.23692511. Museum ini merupakan inisiatif pribadi dan non-komersial,
+    disediakan secara gratis untuk perpustakaan, sekolah, dan pembaca di mana saja;
+    untuk pertanyaan, koreksi, dan kolaborasi: discover@islam.museum. Media pihak ketiga
+    tetap berada di bawah lisensi sumbernya, per item (LICENSE-CONTENT.md).'
   unique_title: Apa yang membuat ini berbeda
   unique_intro: 'Banyak koleksi melestarikan sebagian masa lalu Islam. Klaim museum
     ini lebih sempit dari itu, dan kami melihatnya tak tertandingi dalam pengumpulannya
@@ -10027,12 +10039,12 @@ developers:
     tahu keberadaannya di tempat lain.'
   jobs_title: 'Kategori yang layak dengan nama: Profesi (pekerjaan)'
   jobs_body: Kategori pekerjaan adalah klasifikasi museum tentang kerajinan dan profesi
-    — saat ini ada 19 catatan, masing-masing memuat bidang dan jenisnya, apakah itu
-    perdagangan (HIRFA), eranya, kesaksian pertama tentang sumber, lokasi, organisasi,
-    dan pelatihannya. Bawa seluruh klasifikasi dari /api/v1/job/index.json, atau satu
-    kerajinan dari /api/v1/job/{slug}.json. Profesi belum memiliki tepi dalam gambar
-    — orang-orang memilikinya dalam catatan mereka — kain tersebut ada di peta jalan
-    dan akan dicatat dalam log pembaruan saat itu terjadi.
+    — per 7 Desember 2026 ada 209 catatan, masing-masing memuat bidang dan jenisnya,
+    apakah itu perdagangan (HIRFA), eranya, kesaksian pertama tentang sumber, lokasi,
+    organisasi, dan pelatihannya. Bawa seluruh klasifikasi dari /api/v1/job/index.json,
+    atau satu kerajinan dari /api/v1/job/{slug}.json. Profesi belum memiliki tepi dalam
+    gambar — orang-orang memilikinya dalam catatan mereka — kain tersebut ada di peta
+    jalan dan akan dicatat dalam log pembaruan saat itu terjadi.
   inventions_title: 'Kategori yang layak disebut demikian: penemuan'
   inventions_body: Kategori invention mencatat penemuan dan penemuan berdasarkan bidang,
     jenis, era, dokumentasi pertama, penciptanya dengan peran terdokumentasi, klaim
@@ -10166,13 +10178,12 @@ support:
     kode, ulasan, terjemahan, atau berbagi museum dengan kenalan Anda.
   contribute: Berkontribusi di GitHub
   share: Dibagikan oleh Museum
-  shop_title: Toko suvenir futuristik
-  shop_body: Di masa depan, museum berencana membuat toko suvenir/bazar online di
-    bagian khusus situs ini, di mana barang-barang dipajang dan dijual kepada siapa
-    saja yang ingin menjelajah atau berbelanja di sana, untuk membantu biaya operasional.
-    Museum ini akan bebas dari iklan, spam, atau pengemisan, dan kunjungan selalu
-    bersifat opsional. Ini adalah sebuah rencana—tidak ada toko yang buka hari ini
-    — dan museum itu sendiri gratis untuk semua orang dan akan tetap demikian.
+  shop_title: Toko suvenir
+  shop_body: Toko suvenir museum (shop.islam.museum) kini buka di bagiannya sendiri yang
+    jelas dan terpisah, tempat barang ditampilkan dan dijual bagi siapa saja yang ingin
+    menjelajah atau berbelanja di sana, untuk membantu biaya operasional. Toko ini bebas
+    iklan, spam, dan pengemisan, dan mengunjunginya selalu opsional — museum itu sendiri
+    gratis untuk semua orang dan akan tetap demikian.
   note: Dukungan bersifat opsional—diberikan sesuai keinginan pemilik, tanpa kewajiban
     atau kewajiban—dan tidak memberikan otoritas atas konten, ulasan, atau arahan
     museum. Pekerjaan editorial bersifat independen, dan kurikulumnya dipublikasikan.

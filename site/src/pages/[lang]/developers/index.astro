@@ -53,10 +53,10 @@ const edgeFields: { f: string; t: string; m: string }[] = [
 const ex1 = `GET ${API}/meta/coverage.json
 
 {
-  "entities": 47718,
-  "stubs": 1852,
-  "byClass": { "person": 10884, "passage": 10079, "source": 7599,
-               "building": 5664, "event": 4960, … }
+  "entities": 93112,
+  "stubs": 1844,
+  "byClass": { "person": 13427, "passage": 35852, "source": 13102,
+               "building": 5793, "event": 5671, … }
 }`;
 const ex2 = `GET ${API}/person/ibn-khaldun.json
 
@@ -132,6 +132,14 @@ curl -LO ${REL}/islam-museum-api-bulk.tar.gz
 
 # Or fetch the archived preservation copy by its DOI:
 open "https://doi.org/10.5281/zenodo.23692511"`;
+const codeCurl2 = `# One complete record, as JSON:
+curl ${API}/person/ibn-khaldun.json
+
+# The MCP endpoint (JSON-RPC over POST) — list its six tools:
+curl -X POST https://api.islam.museum/v1/graph/mcp \\
+  -H 'Content-Type: application/json' \\
+  -H 'Accept: application/json, text/event-stream' \\
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'`;
 
 const prompt1 = `Prompt 1 — Add museum widgets to our library portal
 
@@ -302,6 +310,8 @@ the data file is downloaded, use no tracking, and credit
         <pre class="dev-pre"><code>{codeEmbed}</code></pre>
         <h3>Shell — the whole dataset</h3>
         <pre class="dev-pre"><code>{codeCurl}</code></pre>
+        <h3>Shell — one record, and the MCP endpoint</h3>
+        <pre class="dev-pre"><code>{codeCurl2}</code></pre>
       </section>
 
       <section aria-labelledby="agents-h" class="p-sec">

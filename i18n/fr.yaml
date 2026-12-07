@@ -105,8 +105,9 @@ landing:
   widget_none: Aucune entrée du musée n'est encore datée de ce jour.
   widget_fail: Ce navigateur n'a pas pu faire la conversion.
   widget_or: 'Ou commencez par le voyage le plus célèbre de l''histoire :'
-  stats: '{items} entrées · {pages} pages de notices, une pour chaque entrée en arabe,
-    anglais, ourdou, français, espagnol, turc et indonésien · {pathways} parcours'
+  stats: '{items} entrées · {pages} pages de notices — une page pour chaque entrée et
+    chaque stub, en arabe, anglais, ourdou, français, espagnol, turc et indonésien ·
+    {pathways} parcours'
   honest: Nous montrons les manques plutôt que de les cacher
   honest_link: voir la couverture
   give_title: Faire un don et nous soutenir
@@ -1521,14 +1522,13 @@ support:
   raisely_cta: Faites un don via Raisely
   raisely_title: Page des dons sur Raisely
   share: Partagé par le musée
-  shop_body: À l'avenir, le musée prévoit une boutique de souvenirs/bazar en ligne
-    dans sa section distincte de ce site, où les marchandises sont exposées et vendues
-    à quiconque souhaite y parcourir ou faire ses achats, afin d'aider à couvrir les
-    frais d'exploitation. Ce sera exempt de publicités, de spam ou de mendicité, et
-    les visites seront toujours optionnelles. C'est un plan — aucun magasin n'est
-    ouvert aujourd'hui — et le musée lui-même est gratuit pour tout le monde et le
-    restera.
-  shop_title: Boutique de souvenirs futuriste
+  shop_body: La boutique de cadeaux du musée (shop.islam.museum) est ouverte dans sa
+    propre section claire et séparée, où des articles sont listés et vendus pour
+    quiconque souhaite les parcourir ou y acheter, pour aider aux frais de
+    fonctionnement. Elle ne porte ni publicités, ni spam, ni sollicitation, et la
+    visiter est toujours optionnel — le musée lui-même est, et reste, gratuit pour tout
+    le monde.
+  shop_title: La boutique de cadeaux
   title: Soutenez le musée
   ways_title: Méthodes de soutien
   why_body: 'Gratuit pour tous — mais pas gratuit pour son fondateur. Le musée est
@@ -1894,11 +1894,13 @@ foundation:
     des gens pour les gens.'
   terms_title: Libre d'usage — et à quelles conditions
   terms_1: 'Tout ici est libre d''usage, sans demander : toutes les données, ressources
-    et services du musée, présents et futurs, de toute manière et sans limite, et
-    sans aucun contrôle de notre part. Vous pouvez cloner, fourcher ou copier tout
-    le code et lancer un projet similaire, modifié ou entièrement nouveau — le fondateur
-    ne portera aucune réclamation de droit d''auteur ni tentative légale contre de
-    telles entreprises. Les données sont CC0, les textes CC BY-SA 4.0 et le code MIT.'
+    et services du musée, présents et futurs, librement, selon les licences énoncées
+    dans cette section, et sans aucun contrôle de notre part. Vous pouvez cloner,
+    fourcher ou copier tout le code et lancer un projet similaire, modifié ou
+    entièrement nouveau — le fondateur ne portera aucune réclamation de droit d''auteur
+    ni tentative légale contre de telles entreprises. Les données sont CC0, les textes
+    CC BY-SA 4.0 et le code MIT. Les médias de tiers restent sous leurs licences
+    d''origine, élément par élément (LICENSE-CONTENT.md).'
   terms_2: 'Le musée peut changer n''importe quoi à tout moment — le site, son contenu,
     son code, son hébergement, ses performances, son architecture et son déploiement
     — sans consentement préalable, sans approbation et sans préavis à quiconque. Il
@@ -1927,12 +1929,11 @@ foundation:
     fondateur porte ces coûts personnellement. Les bénévoles sont les bienvenus, et
     quiconque le souhaite peut donner pour les coûts, comme il veut — sans engagement,
     sans obligation, et sans contrôle en retour.
-  purpose_3: À l'avenir, le musée prévoit une boutique / bazar en ligne dans sa propre
-    section claire et séparée du site, où des articles pourront être listés et vendus
-    pour quiconque voudra les parcourir ou y acheter, pour aider aux coûts. Elle ne
-    portera ni publicités, ni spam, ni sollicitation, et la visiter sera toujours
-    optionnel ; jusqu'à son ouverture, il n'y a pas de boutique, et le musée lui-même
-    reste gratuit.
+  purpose_3: La boutique de cadeaux du musée fonctionne désormais dans sa propre section
+    claire et séparée (shop.islam.museum), où des articles sont listés et vendus pour
+    quiconque souhaite les parcourir ou y acheter, pour aider aux coûts. Elle ne porte
+    ni publicités, ni spam, ni sollicitation, et la visiter est toujours optionnel ; le
+    musée lui-même reste gratuit.
   purpose_4: 'Le musée s''oppose fermement à la haine, aux discours de haine et au
     tort — contre l''islamophobie, l''antisémitisme, le racisme, le génocide, le nettoyage
     ethnique et tout ce que les Nations unies classent comme haine ou racisme — et
@@ -1966,6 +1967,10 @@ foundation:
     une source.
   goal_6: Il commence en arabe, et il sert le visiteur qui ne sait rien de l'islam
     aussi bien que le spécialiste.
+  goal_7: 'Le musée est une archive de référence historique et textuelle : il présente
+    les fatwas et les décisions religieuses comme des documents historiques, attribués à
+    leurs auteurs et reliés à leurs sources, et il n''émet aucune fatwa et ne détient
+    aucune autorité religieuse propre.'
   take_title: Prenez part à sa construction
   take_body: Le contenu et le code sont ouverts à tous. Vous pouvez lire le dépôt,
     signaler une erreur, proposer une nouvelle entrée, ou demander une traduction
@@ -10150,7 +10155,7 @@ developers:
   e_sources: Les sources sur lesquelles repose cette relation — chaque relation est
     documentée.
   e_to: L'enregistrement auquel vous faites référence (ID).
-  e_type: Type de relation — l'un des 55 types (voir ci-dessous).
+  e_type: Type de relation — l'un des 79 types (voir ci-dessous).
   endpoints_title: Points d'accès
   ep0: 'Porte d''entrée : les fichiers et dossiers contenus dans cette interface,
     et où ils sont décrits au format OpenAPI.'
@@ -10168,15 +10173,20 @@ developers:
   ep9: 'Des parties bornées de l’index d’une classe : un manifeste nomme chaque fragment, découpé selon les premières lettres du slug. L’index complet reste tel quel.'
   ep10: 'Des parties bornées d’un fichier de fonctionnalité, comme ansab : un manifeste nomme chaque fragment, découpé par section puis par les premières lettres du slug. Le fichier complet reste tel quel.'
   ep8: 'Les données sont archivées sur Zenodo avec un identifiant DOI permanent pour
-    citation : 10.5281/zenodo.23692511.'
+    citation : 10.5281/zenodo.23692511. Le DOI mène toujours au plus récent instantané
+    archivé ; cette page décrit la version vivante, qui avance entre les instantanés.'
   livegraph_title: 'Le graphe, en direct : l''interroger dans Neo4j'
-  livegraph_1: 'Le même graphe fonctionne aussi en direct, comme une base Neo4j que vous
-    pouvez interroger : 95 118 nœuds et 131 759 relations, en 78 types de relation,
+  livegraph_1: 'Le même graphe fonctionne aussi en direct, comme une base Neo4j que
+    vous pouvez interroger : 97 133 nœuds et 136 684 relations, en 79 types de relation,
     synchronisés depuis ce dépôt. Sa forme — les classes, les types de connexion et
-    leurs nombres — est publiée à https://api.islam.museum/v1/graph/shape, et son
-    état à https://api.islam.museum/v1/graph/health. Sur ce site, l''explorateur de
-    connexions (/fr/graph/, avec son atelier et ses vues enregistrées) pose les
-    mêmes questions depuis une page.'
+    leurs nombres — est publiée à https://api.islam.museum/v1/graph/shape, et son état à
+    https://api.islam.museum/v1/graph/health. Sur ce site, l''explorateur de connexions
+    (/fr/graph/, avec son atelier et ses vues enregistrées) pose les mêmes questions
+    depuis une page. Les nombres ci-dessus ont été lus sur le service en direct le 7
+    décembre 2026 ; ils changent à chaque synchronisation. C''est le décompte propre de
+    la base pour ce même graphe : comme projection, elle déduplique les relations
+    parallèles et ajoute les liens de perspective, et ne doit donc pas nécessairement
+    correspondre exactement au nombre de relations des fichiers téléchargeables.'
   livegraph_2: 'Les assistants d''IA peuvent l''interroger directement : le serveur MCP du
     musée est en ligne à https://api.islam.museum/v1/graph/mcp, avec six outils —
     find_entity, get_entity_neighborhood, find_historical_connection,
@@ -10189,7 +10199,7 @@ developers:
   ex4_title: Walking in Painting (Python) — À qui Muhammad Ali Jawhar était-il apparenté
     ?
   ex_note: Les réponses sont résumées par un ... où vous restez en contact.
-  examples_intro: Tout ce qui suit a été attribué par l'interface Live en novembre
+  examples_intro: Tout ce qui suit a été attribué par l'interface Live le 7 décembre
     2026, et nous l'avons raccourcie uniquement pour la longueur.
   examples_title: Exemples en direct avec des résultats réels
   f_class: 'L''une des vingt-six catégories : personne, lieu, bâtiment, effet,
@@ -10234,14 +10244,14 @@ developers:
     ou un seul enregistrement de /api/v1/invention/{slug}.json. Et le navigateur de
     visiteurs dans /ar/inventions/.
   inventions_title: 'Catégorie digne du nom : inventions'
-  jobs_body: La catégorie de poste est la classification des métiers et professions
-    du musée — 19 documents aujourd'hui, chacun portant son domaine et son type, s'il
-    s'agissait d'un métier (HIRFA), de son époque, du premier témoignage sur ses sources,
-    ses localisations, son organisation et sa formation. Apportez la classification
-    complète de /api/v1/job/index.json, ou un seul artisanat de /api/v1/job/{slug}.json.
-    Les professions n'ont pas encore tissé les contours du dessin — les gens les portent
-    dans leurs dossiers — ce tissu figure sur la feuille de route et sera enregistré
-    dans le journal de mise à jour lorsqu'il apparaîtra.
+  jobs_body: La catégorie de poste est la classification des métiers et professions du
+    musée — 209 documents au 7 décembre 2026, chacun portant son domaine et son type,
+    s'il s'agissait d'un métier (HIRFA), de son époque, du premier témoignage sur ses
+    sources, ses localisations, son organisation et sa formation. Apportez la
+    classification complète de /api/v1/job/index.json, ou un seul artisanat de
+    /api/v1/job/{slug}.json. Les professions n'ont pas encore tissé les contours du
+    dessin — les gens les portent dans leurs dossiers — ce tissu figure sur la feuille
+    de route et sera enregistré dans le journal de mise à jour lorsqu'il apparaîtra.
   jobs_title: 'Catégorie digne du nom : Professions (emploi)'
   lede: 'Ibn Ali Al-Muthafa : Un dessin open source, documenté en source source de
     l''histoire de l''islam — liens, modules intégrés et données lisibles par vos
@@ -10264,12 +10274,13 @@ developers:
     et de relire, et vous pouvez resynchroniser quand vous le souhaitez.
   level3_title: Niveau Trois — Construire sur les données
   licence_body: 'Données : CC0 1.0 — sans autorisation ; une ligne de référence est
-    préférable telle que « Données : islam.museum (CC0). » Articles : CC BY-SA 4.0
-    — Réutilisation avec attribution. Code : MIT. Pour référence, l''identifiant DOI
-    des données est 10.5281/zenodo.23692511. Le musée est une initiative personnelle,
-    non commerciale, mise à disposition gratuitement aux bibliothèques, écoles et
-    lecteurs partout dans le monde ; pour questions, corrections et collaborations
-    : discover@islam.museum.'
+    préférable telle que « Données : islam.museum (CC0). » Articles : CC BY-SA 4.0 —
+    Réutilisation avec attribution. Code : MIT. Pour référence, l''identifiant DOI des
+    données est 10.5281/zenodo.23692511. Le musée est une initiative personnelle, non
+    commerciale, mise à disposition gratuitement aux bibliothèques, écoles et lecteurs
+    partout dans le monde ; pour questions, corrections et collaborations :
+    discover@islam.museum. Les médias de tiers restent sous leurs licences d''origine,
+    élément par élément (LICENSE-CONTENT.md).'
   licence_title: Licence, citation et communication
   live_stats: 'La collection live dans cette version : {records} enregistrement ·
     {edges} relation documentée · {classes} un type d''enregistrements · {stubs} Un
@@ -10312,12 +10323,13 @@ developers:
     relations.'
   schema_record_title: Disque unique — version intégrale
   schema_title: Schéma
-  schema_types_body: 'Types de relations : 55 types. Les plus fréquemment mentionnés
-    sont : part_of (9 845), mentions (9 504), participated_in (5 317), basis_for (3
-    749), occurred_at (2 120), environ (1 825), died_in (750), member_of (726), born_in
-    (608), child_of (570). Et les dates au format EDTF (Extended Date and Time Format,
-    ISO 8601-2 — Library and Archives Standard for Historical Dates), avec des années
-    hijriennes parallèlement aux calendriers grégorien.'
+  schema_types_body: 'Types de relations dans le graphe en direct (lus le 7 décembre
+    2026) : 79 types. Les plus fréquents : mentions (47 302), about (17 271), part_of
+    (16 709), participated_in (8 947), lived_in (7 989), occurred_at (4 485), basis_for
+    (4 133), related_to (4 019), born_in (3 665), died_in (3 509). Et les dates au
+    format EDTF (Extended Date and Time Format, ISO 8601-2 — Library and Archives
+    Standard for Historical Dates), avec des années hijriennes parallèlement aux
+    calendriers grégorien.'
   title: Pour les développeurs
   u1_body: Le musée n'est pas un site où une interface de programmation est collée.
     Sa première image est un unique dessin de connaissance — journaux de données structurées,

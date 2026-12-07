@@ -104,8 +104,9 @@ landing:
   widget_none: No entry in the museum is dated to this day yet.
   widget_fail: This browser could not do the conversion.
   widget_or: 'Or start with the most famous journey in the story:'
-  stats: '{items} entries · {pages} record pages, one for each entry in Arabic, English,
-    Urdu, French, Spanish, Turkish and Indonesian · {pathways} pathways'
+  stats: '{items} entries · {pages} record pages — one page for every entry and every
+    stub, in Arabic, English, Urdu, French, Spanish, Turkish and Indonesian · {pathways}
+    pathways'
   honest: We show the gaps rather than hide them
   honest_link: see the coverage
   give_title: Donate and support us
@@ -1775,11 +1776,12 @@ foundation:
     it: the museum remains independent, from the people to the people.'
   terms_title: Free to use — and on what terms
   terms_1: 'Everything here is free to use, without asking: all of the museum''s data,
-    resources and services, present and future, in any way and without limit, and
-    with no control from us. You may clone, fork or copy the whole codebase and start
-    a similar, modified or entirely new project — the founder will bring no copyright
-    claim and no legal attempt against such efforts. The data is CC0, the prose CC
-    BY-SA 4.0 and the code MIT.'
+    resources and services, present and future, freely, under the licences stated in
+    this section, and with no control from us. You may clone, fork or copy the whole
+    codebase and start a similar, modified or entirely new project — the founder will
+    bring no copyright claim and no legal attempt against such efforts. The data is CC0,
+    the prose CC BY-SA 4.0 and the code MIT. Third-party media remains under its source
+    licences, item by item (LICENSE-CONTENT.md).'
   terms_2: 'The museum may change anything at any time — the website, its content,
     its code, its hosting, its performance, its architecture and its deployment —
     without prior consent, without approval, and without notice to anyone. There is
@@ -1806,11 +1808,10 @@ foundation:
     those costs personally. Volunteers are welcome, and anyone who wishes may donate
     toward the costs, as they wish — with no commitment, no obligation, and no control
     in return.
-  purpose_3: In the future, the museum plans an online gift shop / bazaar in its own
-    clear, separate section of the site, where items may be listed and sold for anyone
-    who wishes to browse or shop there, to help toward the costs. It will carry no
-    ads, no spam and no soliciting, and visiting it will always be optional; until
-    it opens, there is no shop, and the museum itself remains free.
+  purpose_3: The museum's gift shop now operates in its own clear, separate section
+    (shop.islam.museum), where items are listed and sold for anyone who wishes to browse
+    or shop there, to help toward the costs. It carries no ads, no spam and no
+    soliciting, and visiting it is always optional; the museum itself remains free.
   purpose_4: 'The museum stands firmly against hate, hate speech and harm — against
     Islamophobia, antisemitism, racism, genocide, ethnic cleansing and anything the
     United Nations classifies as hate or racism — and supports and promotes diversity,
@@ -1841,6 +1842,10 @@ foundation:
   goal_5: Every claim is tied to a source; Wikipedia is a pointer, never a source.
   goal_6: It begins in Arabic, and it serves the visitor who knows nothing of Islam
     as well as the specialist.
+  goal_7: 'The museum is a historical and textual reference archive: it presents fatwas
+    and religious rulings as historical documents, attributed to their issuers and
+    linked to their sources, and it issues no fatwas and holds no religious authority of
+    its own.'
   take_title: Take part in building it
   take_body: The content and the code are open to everyone. You can read the repository,
     report an error, suggest a new entry, or ask for a translation into another language.
@@ -3907,15 +3912,21 @@ developers:
     in Arabic, English, Urdu, French, Spanish, Turkish or Indonesian.'
   ep9: 'Bounded parts of one class index: a manifest names every shard, split by the first letters of the slug. The whole index stays as it is.'
   ep10: 'Bounded parts of one feature file, such as ansab: a manifest names every shard, split by section and then by the first letters of the slug. The whole file stays as it is.'
-  ep8: 'The archived dataset on Zenodo, with a permanent DOI for citation: 10.5281/zenodo.23692511.'
+  ep8: 'The archived dataset on Zenodo, with a permanent DOI for citation:
+    10.5281/zenodo.23692511. The DOI always resolves to the newest archived snapshot;
+    this page describes the living build, which moves ahead of the archive between
+    snapshots.'
   livegraph_title: 'The graph, live: query it in Neo4j'
-  livegraph_1: 'The same graph also runs live, as a Neo4j database you can query: 95,118
-    nodes and 131,759 relationships, across 78 kinds of relationship, synced from
-    this repository. Its shape — the classes, the kinds of connection and their
-    counts — is published at https://api.islam.museum/v1/graph/shape, and its health
-    at https://api.islam.museum/v1/graph/health. On this site, the Connections
-    explorer (/en/graph/, with its workbench and saved views) asks the same questions
-    from a page.'
+  livegraph_1: 'The same graph also runs live, as a Neo4j database you can query:
+    97,133 nodes and 136,684 relationships, across 79 kinds of relationship, synced from
+    this repository. Its shape — the classes, the kinds of connection and their counts —
+    is published at https://api.islam.museum/v1/graph/shape, and its health at
+    https://api.islam.museum/v1/graph/health. On this site, the Connections explorer
+    (/en/graph/, with its workbench and saved views) asks the same questions from a
+    page. The counts above were read from the live service on 7 December 2026; they move
+    with every sync. That is the database''s own count of this same graph: as a
+    projection it deduplicates parallel edges and adds the perspective links, so it need
+    not match the downloadable files'' connection count exactly.'
   livegraph_2: 'AI assistants can query it directly: the museum''s MCP server is live at
     https://api.islam.museum/v1/graph/mcp, with six tools — find_entity,
     get_entity_neighborhood, find_historical_connection, trace_intellectual_lineage,
@@ -3923,7 +3934,7 @@ developers:
     The graph data carries the same licences as everything else here: data CC0,
     prose CC BY-SA 4.0.'
   examples_title: Example queries, with real results
-  examples_intro: Everything below was returned by the live API in November 2026,
+  examples_intro: Everything below was returned by the live API on 7 December 2026,
     trimmed only for length.
   ex1_title: How large is the collection?
   ex2_title: One full record
@@ -3943,12 +3954,12 @@ developers:
     data key holds the record''s complete structured content (dates, places, occupations,
     faith where attested, and more); connections and related are its precomputed neighbourhood
     in the graph; degree is its connection count.'
-  schema_types_body: 'There are 55 kinds of connection. The most frequent: part_of
-    (9,845), mentions (9,504), participated_in (5,317), basis_for (3,749), occurred_at
-    (2,120), about (1,825), died_in (750), member_of (726), born_in (608), child_of
-    (570). Dates use EDTF (the Extended Date/Time Format, ISO 8601-2 — the library
-    and archive standard for historical dates), with Hijri years recorded alongside
-    Gregorian ones.'
+  schema_types_body: 'There are 79 kinds of connection in the live graph (read on 7
+    December 2026). The most frequent: mentions (47,302), about (17,271), part_of
+    (16,709), participated_in (8,947), lived_in (7,989), occurred_at (4,485), basis_for
+    (4,133), related_to (4,019), born_in (3,665), died_in (3,509). Dates use EDTF (the
+    Extended Date/Time Format, ISO 8601-2 — the library and archive standard for
+    historical dates), with Hijri years recorded alongside Gregorian ones.'
   col_field: Field
   col_type: Type
   col_meaning: Meaning
@@ -3967,7 +3978,7 @@ developers:
   f_dates: Date fields where they apply — born, died, or a single date — as EDTF values.
   e_from: The record the connection starts from (an id).
   e_to: The record it points to (an id).
-  e_type: The kind of connection — one of 55 types (see below).
+  e_type: The kind of connection — one of 79 types (see below).
   e_inverse: Whether this edge is the inverse reading of a stored relation.
   e_sources: The sources this connection rests on — every edge is sourced.
   code_title: Sample code
@@ -4008,7 +4019,9 @@ developers:
     islam.museum (CC0)” is appreciated. Articles: CC BY-SA 4.0 — reuse with credit.
     Code: MIT. For citation, the dataset''s DOI is 10.5281/zenodo.23692511. The museum
     is a personal, non-commercial initiative, offered free to libraries, schools and
-    readers everywhere; questions, corrections and collaboration: discover@islam.museum.'
+    readers everywhere; questions, corrections and collaboration: discover@islam.museum.
+    Third-party media remains under its source licences, item by item
+    (LICENSE-CONTENT.md).'
   unique_title: What makes this different
   unique_intro: 'Many collections hold pieces of the Islamic past. The museum''s claim
     is narrower and, we believe, unmatched in combination — no comparable combination
@@ -4050,13 +4063,13 @@ developers:
     openly licensed graph of the whole Islamic past, published as a museum that anyone
     can read, query, embed and take.'
   jobs_title: 'One class worth naming: job'
-  jobs_body: The job class is the museum's taxonomy of crafts and professions — 19
-    records today, each carrying its domain, its kind, whether it was a guild craft
-    (hirfa), its era and first attestation with sources, its places, its organisation
-    and its training. Fetch the whole taxonomy at /api/v1/job/index.json, or one craft
-    at /api/v1/job/{slug}.json. Occupations are not yet woven into the graph as edges
-    — people carry them inside their own records — so that weaving is on the roadmap,
-    and the changelog will record it when it lands.
+  jobs_body: The job class is the museum's taxonomy of crafts and professions — 209
+    records as of 7 December 2026, each carrying its domain, its kind, whether it was a
+    guild craft (hirfa), its era and first attestation with sources, its places, its
+    organisation and its training. Fetch the whole taxonomy at /api/v1/job/index.json,
+    or one craft at /api/v1/job/{slug}.json. Occupations are not yet woven into the
+    graph as edges — people carry them inside their own records — so that weaving is on
+    the roadmap, and the changelog will record it when it lands.
   inventions_title: 'One class worth naming: invention'
   inventions_body: The invention class records inventions and discoveries with their
     domain, kind, era and first attestation, their makers with sourced roles, the
@@ -4182,12 +4195,11 @@ support:
     reviews or translations, or share the museum with people you know.
   contribute: Contribute on GitHub
   share: Share the museum
-  shop_title: A future gift shop
-  shop_body: The museum plans, in the future, an online gift shop / bazaar in its
-    own clear, separate section of this site, where items may be listed and sold for
-    anyone who wishes to browse or shop there, to help toward the running costs. It
-    will carry no ads, no spam and no soliciting, and visiting it will always be optional.
-    It is a plan, not a shop that is open today — the museum itself is, and stays,
+  shop_title: The gift shop
+  shop_body: The museum's gift shop (shop.islam.museum) is open in its own clear,
+    separate section, where items are listed and sold for anyone who wishes to browse or
+    shop there, to help toward the running costs. It carries no ads, no spam and no
+    soliciting, and visiting it is always optional — the museum itself is, and stays,
     free for everyone.
   note: Support is optional — given as you wish, with no commitment and no obligation
     — and gives no control over the museum's content, its review or its direction.

@@ -105,8 +105,9 @@ landing:
   widget_none: Aún no hay ninguna entrada del museo fechada en este día.
   widget_fail: Este navegador no pudo hacer la conversión.
   widget_or: 'O empieza con el viaje más famoso de la historia:'
-  stats: '{items} entradas · {pages} páginas de registro, una por cada entrada en
-    árabe, inglés, urdu, francés, español, turco e indonesio · {pathways} itinerarios'
+  stats: '{items} entradas · {pages} páginas de registro — una página por cada entrada
+    y cada esbozo, en árabe, inglés, urdu, francés, español, turco e indonesio ·
+    {pathways} itinerarios'
   honest: Mostramos las lagunas en lugar de ocultarlas
   honest_link: ver la cobertura
   give_title: Dona y apóyanos
@@ -1811,12 +1812,13 @@ foundation:
     autoridad alguna: el museo sigue siendo independiente, del pueblo para el pueblo.'
   terms_title: De uso libre, y en qué términos
   terms_1: 'Todo lo que hay aquí es de uso libre, sin pedir permiso: todos los datos,
-    recursos y servicios del museo, presentes y futuros, de cualquier manera y sin
-    límite, y sin ningún control por nuestra parte. Puedes clonar, bifurcar o copiar
-    todo el código y empezar un proyecto similar, modificado o totalmente nuevo; el
-    fundador no presentará ninguna reclamación de derechos de autor ni emprenderá
-    acción legal contra tales iniciativas. Los datos son CC0, la prosa CC BY-SA 4.0
-    y el código MIT.'
+    recursos y servicios del museo, presentes y futuros, libremente, conforme a las
+    licencias indicadas en esta sección, y sin ningún control por nuestra parte. Puedes
+    clonar, bifurcar o copiar todo el código y empezar un proyecto similar, modificado o
+    totalmente nuevo; el fundador no presentará ninguna reclamación de derechos de autor
+    ni emprenderá acción legal contra tales iniciativas. Los datos son CC0, la prosa CC
+    BY-SA 4.0 y el código MIT. Los medios de terceros permanecen bajo las licencias de
+    sus fuentes, elemento por elemento (LICENSE-CONTENT.md).'
   terms_2: 'El museo puede cambiar cualquier cosa en cualquier momento (el sitio web,
     su contenido, su código, su alojamiento, su rendimiento, su arquitectura y su
     despliegue) sin consentimiento previo, sin aprobación y sin aviso a nadie. No
@@ -1845,11 +1847,10 @@ foundation:
     costes personalmente. Los voluntarios son bienvenidos, y quien lo desee puede
     donar para los costes, como prefiera, sin compromiso, sin obligación y sin control
     a cambio.
-  purpose_3: En el futuro, el museo planea una tienda de regalos o bazar en línea
-    en una sección propia, clara y separada del sitio, donde se podrán listar y vender
-    artículos para quien quiera verlos o comprar, como ayuda para los costes. No llevará
-    anuncios, ni spam, ni solicitudes, y visitarla será siempre opcional; hasta que
-    abra, no hay tienda y el museo en sí sigue siendo gratuito.
+  purpose_3: La tienda de regalos del museo ya funciona en su propia sección clara y
+    separada (shop.islam.museum), donde se listan y venden artículos para quien quiera
+    verlos o comprar, como ayuda para los costes. No lleva anuncios, ni spam, ni
+    solicitudes, y visitarla es siempre opcional; el museo en sí sigue siendo gratuito.
   purpose_4: 'El museo se opone con firmeza al odio, al discurso de odio y al daño
     (a la islamofobia, el antisemitismo, el racismo, el genocidio, la limpieza étnica
     y todo lo que las Naciones Unidas clasifican como odio o racismo) y apoya y promueve
@@ -1881,6 +1882,10 @@ foundation:
     nunca una fuente.
   goal_6: Empieza en árabe y sirve tanto al visitante que no sabe nada del islam como
     al especialista.
+  goal_7: 'El museo es un archivo de referencia histórico y textual: presenta las
+    fetuas y los dictámenes religiosos como documentos históricos, atribuidos a quienes
+    los emitieron y enlazados a sus fuentes, y no emite fetuas ni posee autoridad
+    religiosa propia.'
   take_title: Participa en su construcción
   take_body: El contenido y el código están abiertos a todos. Puedes leer el repositorio,
     informar de un error, sugerir una nueva entrada o pedir una traducción a otro
@@ -4043,16 +4048,20 @@ developers:
   ep9: 'Partes acotadas del índice de una clase: un manifiesto nombra cada fragmento, dividido por las primeras letras del slug. El índice completo sigue igual.'
   ep10: 'Partes acotadas de un archivo de función, como ansab: un manifiesto nombra cada fragmento, dividido por sección y luego por las primeras letras del slug. El archivo completo sigue igual.'
   ep8: 'El conjunto de datos archivado en Zenodo, con un DOI permanente para citarlo:
-    10.5281/zenodo.23692511.'
+    10.5281/zenodo.23692511. El DOI siempre resuelve a la instantánea archivada más
+    reciente; esta página describe la versión viva, que avanza entre instantáneas.'
   livegraph_title: 'El grafo, en vivo: consúltalo en Neo4j'
-  livegraph_1: 'El mismo grafo funciona también en vivo, como una base de datos Neo4j que
-    puedes consultar: 95.118 nodos y 131.759 relaciones, en 78 tipos de relación,
-    sincronizados desde este repositorio. Su forma — las clases, los tipos de
-    conexión y sus conteos — está publicada en
-    https://api.islam.museum/v1/graph/shape, y su estado en
-    https://api.islam.museum/v1/graph/health. En este sitio, el explorador de
+  livegraph_1: 'El mismo grafo funciona también en vivo, como una base de datos Neo4j
+    que puedes consultar: 97.133 nodos y 136.684 relaciones, en 79 tipos de relación,
+    sincronizados desde este repositorio. Su forma — las clases, los tipos de conexión y
+    sus conteos — está publicada en https://api.islam.museum/v1/graph/shape, y su estado
+    en https://api.islam.museum/v1/graph/health. En este sitio, el explorador de
     conexiones (/es/graph/, con su mesa de trabajo y sus vistas guardadas) hace las
-    mismas preguntas desde una página.'
+    mismas preguntas desde una página. Las cifras anteriores se leyeron del servicio en
+    vivo el 7 de diciembre de 2026; cambian con cada sincronización. Es el conteo propio
+    de la base de datos para este mismo grafo: como proyección, elimina las aristas
+    paralelas duplicadas y añade los enlaces de perspectiva, por lo que no tiene por qué
+    coincidir exactamente con el número de conexiones de los archivos descargables.'
   livegraph_2: 'Los asistentes de IA pueden consultarlo directamente: el servidor MCP del
     museo está en vivo en https://api.islam.museum/v1/graph/mcp, con seis
     herramientas — find_entity, get_entity_neighborhood, find_historical_connection,
@@ -4060,8 +4069,8 @@ developers:
     compare_scholarly_viewpoints. No se necesita ninguna clave. Los datos del grafo
     tienen las mismas licencias que todo lo demás aquí: datos CC0, prosa CC BY-SA 4.0.'
   examples_title: Consultas de ejemplo, con resultados reales
-  examples_intro: Todo lo que sigue lo devolvió la API en vivo en noviembre de 2026,
-    recortado solo por extensión.
+  examples_intro: Todo lo que sigue lo devolvió la API en vivo el 7 de diciembre de
+    2026, recortado solo por extensión.
   ex1_title: ¿Qué tamaño tiene la colección?
   ex2_title: Un registro completo
   ex3_title: 'Los archivos del grafo: un nodo y algunas aristas'
@@ -4082,12 +4091,13 @@ developers:
     La clave data contiene el contenido estructurado completo del registro (fechas,
     lugares, ocupaciones, fe cuando está atestiguada, y más); connections y related
     son su vecindad precalculada en el grafo; degree es su número de conexiones.'
-  schema_types_body: 'Hay 55 tipos de conexión. Los más frecuentes: part_of (9.845),
-    mentions (9.504), participated_in (5.317), basis_for (3.749), occurred_at (2.120),
-    about (1.825), died_in (750), member_of (726), born_in (608), child_of (570).
-    Las fechas usan EDTF (el Formato Extendido de Fecha/Hora, ISO 8601-2, el estándar
-    de bibliotecas y archivos para fechas históricas), con los años hegíricos registrados
-    junto a los gregorianos.'
+  schema_types_body: 'En el grafo en vivo hay 79 tipos de conexión (leídos el 7 de
+    diciembre de 2026). Los más frecuentes: mentions (47.302), about (17.271), part_of
+    (16.709), participated_in (8.947), lived_in (7.989), occurred_at (4.485), basis_for
+    (4.133), related_to (4.019), born_in (3.665), died_in (3.509). Las fechas usan EDTF
+    (el Formato Extendido de Fecha/Hora, ISO 8601-2, el estándar de bibliotecas y
+    archivos para fechas históricas), con los años hegíricos registrados junto a los
+    gregorianos.'
   col_field: Campo
   col_type: Tipo
   col_meaning: Significado
@@ -4108,7 +4118,7 @@ developers:
     como valores EDTF.
   e_from: El registro del que parte la conexión (un id).
   e_to: El registro al que apunta (un id).
-  e_type: 'El tipo de conexión: uno de 55 tipos (véase abajo).'
+  e_type: 'El tipo de conexión: uno de 79 tipos (véase abajo).'
   e_inverse: Si esta arista es la lectura inversa de una relación almacenada.
   e_sources: Las fuentes en las que se apoya esta conexión; toda arista tiene fuentes.
   code_title: Código de ejemplo
@@ -4148,10 +4158,13 @@ developers:
     en la hoja de ruta.'
   licence_title: Licencia, cita y contacto
   licence_body: 'Datos: CC0 1.0, sin necesidad de permiso; se agradece una línea de
-    crédito como «Datos: islam.museum (CC0)». Artículos: CC BY-SA 4.0, reutilización
-    con crédito. Código: MIT. Para citar, el DOI del conjunto de datos es 10.5281/zenodo.23692511.
-    El museo es una iniciativa personal y sin ánimo comercial, ofrecida gratis a bibliotecas,
-    escuelas y lectores de todas partes; preguntas, correcciones y colaboración: discover@islam.museum.'
+    crédito como «Datos: islam.museum (CC0)». Artículos: CC BY-SA 4.0, reutilización con
+    crédito. Código: MIT. Para citar, el DOI del conjunto de datos es
+    10.5281/zenodo.23692511. El museo es una iniciativa personal y sin ánimo comercial,
+    ofrecida gratis a bibliotecas, escuelas y lectores de todas partes; preguntas,
+    correcciones y colaboración: discover@islam.museum. Los medios de terceros
+    permanecen bajo las licencias de sus fuentes, elemento por elemento
+    (LICENSE-CONTENT.md).'
   unique_title: Qué lo hace diferente
   unique_intro: 'Muchas colecciones guardan piezas del pasado islámico. La afirmación
     del museo es más acotada y, creemos, sin igual en su combinación; no se conoce
@@ -4196,13 +4209,14 @@ developers:
     con fuentes, primero en árabe y con licencia abierta de todo el pasado islámico,
     publicado como un museo que cualquiera puede leer, consultar, insertar y llevarse.'
   jobs_title: 'Una clase que merece nombrarse: job'
-  jobs_body: 'La clase job es la taxonomía de oficios y profesiones del museo: 19
-    registros hoy, cada uno con su dominio, su tipo, si era un oficio gremial (hirfa),
-    su época y primera atestación con fuentes, sus lugares, su organización y su formación.
-    Obtén toda la taxonomía en /api/v1/job/index.json, o un oficio en /api/v1/job/{slug}.json.
-    Las ocupaciones aún no están integradas en el grafo como aristas (las personas
-    las llevan dentro de sus propios registros), así que esa integración está en la
-    hoja de ruta, y el registro de cambios lo anotará cuando llegue.'
+  jobs_body: 'La clase job es la taxonomía de oficios y profesiones del museo: 209
+    registros a 7 de diciembre de 2026, cada uno con su dominio, su tipo, si era un
+    oficio gremial (hirfa), su época y primera atestación con fuentes, sus lugares, su
+    organización y su formación. Obtén toda la taxonomía en /api/v1/job/index.json, o un
+    oficio en /api/v1/job/{slug}.json. Las ocupaciones aún no están integradas en el
+    grafo como aristas (las personas las llevan dentro de sus propios registros), así
+    que esa integración está en la hoja de ruta, y el registro de cambios lo anotará
+    cuando llegue.'
   inventions_title: 'Una clase que merece nombrarse: invention'
   inventions_body: La clase invention registra invenciones y descubrimientos con su
     dominio, tipo, época y primera atestación, sus artífices con roles documentados,
@@ -4328,13 +4342,12 @@ support:
     o traducciones, o compartir el museo con las personas que conoces.
   contribute: Contribuir en GitHub
   share: Compartir el museo
-  shop_title: Una futura tienda de regalos
-  shop_body: 'El museo planea, en el futuro, una tienda de regalos o bazar en línea
-    en una sección propia, clara y separada de este sitio, donde se podrán poner a
-    la venta artículos para quien quiera explorarla o comprar allí, como ayuda para
-    los costes de funcionamiento. No tendrá anuncios, ni spam, ni solicitudes insistentes,
-    y visitarla será siempre opcional. Es un plan, no una tienda abierta hoy: el museo
-    mismo es, y seguirá siendo, gratuito para todos.'
+  shop_title: La tienda de regalos
+  shop_body: 'La tienda de regalos del museo (shop.islam.museum) ya está abierta en su
+    propia sección clara y separada, donde se ponen a la venta artículos para quien
+    quiera explorarla o comprar allí, como ayuda para los costes de funcionamiento. No
+    tiene anuncios, ni spam, ni solicitudes insistentes, y visitarla es siempre
+    opcional: el museo mismo es, y seguirá siendo, gratuito para todos.'
   note: 'El apoyo es opcional: se da como desees, sin compromiso ni obligación, y
     no concede control sobre el contenido del museo, su revisión ni su rumbo. El trabajo
     editorial es independiente y el método está publicado.'
