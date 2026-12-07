@@ -25,6 +25,7 @@ delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: passage/quran-25, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/tawadu, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/ukhuwwa, sources: [source/assabile-omar-abdelkafy] }

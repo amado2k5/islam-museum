@@ -17,6 +17,7 @@ composed: { hijri: "1351", precision: year, status: historical, note: "The closi
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath, year 7, book 20, first edition 1447 AH / 2025, Cairo, 119 pp., 17.5 x 25 cm, legal deposit and ISBN as printed 2025/30440 and 978-977-205-745-0 (the same numbers are printed for book 21 of the series), edited from the manuscript in the library of the Faculty of Usul al-Din (special 19, general 3927, 76 pages), with a foreword by Muhammad Abd al-Dayim al-Jundi"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tafsir-wa-indahu-mafatih-al-ghayb-azhar-2025] }
   - { type: about, target: concept/ghayb, note: "The meaning of the unseen, its two kinds and who may know of it (pp. 32-56).", sources: [source/tafsir-wa-indahu-mafatih-al-ghayb-azhar-2025] }
   - { type: mentions, target: concept/al-lawh-al-mahfuz, note: "Whether the clear book of the verse is God's knowledge or the Preserved Tablet, and why the decrees were written (pp. 83-94).", sources: [source/tafsir-wa-indahu-mafatih-al-ghayb-azhar-2025] }
   - { type: mentions, target: concept/karamat-al-awliya, note: "The saints' unveiling of some hidden things, answered against al-Zamakhshari (pp. 46-53).", sources: [source/tafsir-wa-indahu-mafatih-al-ghayb-azhar-2025] }

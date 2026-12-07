@@ -27,6 +27,7 @@ periods: [period/contemporary-era]
 regions: [levant-iraq]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: relies_on, target: work/al-fath-al-kabir, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: critic_of, target: work/al-jami-al-saghir-suyuti, note: "يرى الألباني أن رموز السيوطي في الصحة والحسن والضعف لا يوثق بها", sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: relies_on, target: work/fayd-al-qadir, note: "ينقل نقد المناوي لرموز الجامع", sources: [source/sahih-jami-saghir-maktab-islami-1988] }

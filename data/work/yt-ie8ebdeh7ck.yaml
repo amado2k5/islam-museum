@@ -27,6 +27,7 @@ provenance:
  source: source/youtube-muftimenkofficial
 status: { review: draft, completeness: 1 }
 relations:
+ - { type: wrote_in, target: language/english, sources: [source/youtube-muftimenkofficial] }
  - { type: about, target: event/farewell-pilgrimage, sources: [source/youtube-muftimenkofficial] }
  - { type: about, target: concept/mawt, sources: [source/youtube-muftimenkofficial] }
 sources: [source/youtube-muftimenkofficial]

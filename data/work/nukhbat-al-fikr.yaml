@@ -21,6 +21,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nuzhat-al-nazar-itr-bushra-2011] }
   - { type: commentary_on, target: work/nuzhat-al-nazar, note: "the record's commentaries field names work/nuzhat-al-nazar", sources: [source/nuzhat-al-nazar-itr-bushra-2011, source/al-aalam] }
   - { type: influenced_by, target: work/muqaddimat-ibn-al-salah, sources: [source/nuzhat-al-nazar-itr-bushra-2011], note: "يذكر ابن حجر كتاب ابن الصلاح وما صُنّف عليه قبل أن يذكر سبب تأليف النخبة، ص 35–36" }
 provenance:

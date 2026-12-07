@@ -15,6 +15,7 @@ authors: [person/ibn-juzayy-al-kalbi-mufassir]
 language: language/arabic
 made: { by_muslims: true, basis: documented, sources: [source/tashil-maktaba-tijariyya-1355-j2] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: about, target: concept/tafsir, sources: [source/tashil-maktaba-tijariyya-1355-j2] }
   - { type: about, target: question/how-is-he-is-god-in-the-heavens-understood, sources: [source/tashil-maktaba-tijariyya-1355-j2] }
 wings: [words, ideas]

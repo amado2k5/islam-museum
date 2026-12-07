@@ -22,6 +22,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: commentary_on, target: work/sahih-al-bukhari, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: critic_of, target: work/fath-al-bari, note: "كان يطلع على شرح ابن حجر جزءاً فجزءاً بواسطة البرهان بن خضر وينتقده، كما تذكر الترجمة المطبوعة", sources: [source/umdat-qari-ilmiyya-2001-v1] }
 perspectives:

@@ -16,6 +16,7 @@ editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath (7/13), first edition 1447 AH / 2025, Cairo, legal deposit 2024/29945, ISBN 978-977-205-684-2, 152 pp. (card; the PDF has 151 pages), 17.5 × 25 cm; edited from the author's manuscript, Faculty of Arabic Language library, special no. 270, 92 pages, in his own hand (edition p. 11)."
 composed: { edtf: "1937", hijri: "1356", calendar: gregorian, precision: year, status: historical, derived: false, note: "Both years printed on the title page, in the words 'قدم هذه الرسالة للأزهر الشريف سنة 1356هـ - 1937م', and in the editors' note that he finished it in 1356 AH = 1937, edition pp. 1 and 11; nothing converted.", sources: [source/risala-fi-ulum-al-balagha-azhar-2025] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/risala-fi-ulum-al-balagha-azhar-2025] }
   - { type: about, target: concept/ilm-al-balagha, note: "A treatise on the origin, books and teaching of the rhetorical sciences (edition pp. 21-22).", sources: [source/risala-fi-ulum-al-balagha-azhar-2025] }
   - { type: about, target: concept/ilm-al-maani, note: "Ma'ani discussed throughout, with its place in the curricula (pp. 59, 90, 121-123).", sources: [source/risala-fi-ulum-al-balagha-azhar-2025] }
   - { type: about, target: concept/ilm-al-bayan, note: "Bayan discussed throughout, with the proposal to teach it first (pp. 59, 90-91, 121-122).", sources: [source/risala-fi-ulum-al-balagha-azhar-2025] }

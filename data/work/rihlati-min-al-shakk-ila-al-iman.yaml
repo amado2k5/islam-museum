@@ -19,6 +19,7 @@ periods: [period/contemporary-era]
 regions: [egypt-nile]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/mm-rihla-min-al-shakk-maarif] }
   - { type: mentions, target: person/muhammad-asad, sources: [source/mm-rihla-min-al-shakk-maarif] }
 provenance:
   layer: own-research

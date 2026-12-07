@@ -17,6 +17,7 @@ composed: { edtf: "1969", hijri: "1389", calendar: gregorian, precision: year, s
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, al-Silsila al-Ilmiyya, Cairo, 120 pp., 20 cm, legal deposit 2017/27752, ISBN 978-977-205-222-6, with a foreword by the Secretary-General Muhyi al-Din Afifi Ahmad and the 1969 preface by Abd al-Halim Mahmud"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sunnat-al-rasul-azhar-2017] }
   - { type: about, target: concept/sunna, sources: [source/sunnat-al-rasul-azhar-2017] }
   - { type: about, target: concept/kitabat-al-hadith, sources: [source/sunnat-al-rasul-azhar-2017] }
   - { type: about, target: concept/al-hadith-al-nabawi, sources: [source/sunnat-al-rasul-azhar-2017] }

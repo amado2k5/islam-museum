@@ -19,6 +19,7 @@ wings: []
 themes: [scripture-and-its-sciences, worship-and-the-pillars]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/uthaymin-sharh-riyad-vol5] }
   - { type: commentary_on, target: work/riyad-al-salihin, sources: [source/uthaymin-sharh-riyad-vol5] }
 provenance:
   layer: own-research

@@ -17,6 +17,7 @@ made: { by_muslims: true, basis: documented, sources: [source/tafsir-jalalayn-ta
 structure: "Two parts in one sequence: al-Suyuti's completion (al-Baqara to al-Isra') and al-Mahalli's original part (al-Kahf to al-Nas, then al-Fatiha). Printings either follow the Mushaf order or, as in the 1278 AH lithograph, put al-Fatiha at the end with al-Mahalli's part."
 composed: { hijri: "0870-10-10", edtf: "1466-05-26", calendar: julian, precision: day, status: historical, derived: true, note: "Date of completion of al-Suyuti's part. Al-Suyuti's completion: begun Wednesday 1 Ramadan 870, finished Sunday 10 Shawwal 870, fair copy finished Wednesday 6 Safar 871 (lithograph PDF p. 370). Al-Mahalli's part was written before his death in 864 (Tamir edition PDF pp. 3–4); its date is not given in the pages read. Gregorian dates by tabular conversion.", sources: [source/tafsir-jalalayn-lithograph-1278, source/tafsir-jalalayn-tamir-maktabat-al-iman] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: about, target: concept/tafsir, sources: [source/tafsir-jalalayn-tamir-maktabat-al-iman] }
   - { type: about, target: question/how-does-tafsir-al-jalalayn-treat-the-divine-attributes, sources: [source/tafsir-jalalayn-tamir-maktabat-al-iman, source/tafsir-jalalayn-dar-al-marifa-uthmani] }
 wings: [words, ideas]

@@ -21,6 +21,7 @@ themes: [history-writing-and-social-thought]
 periods: [period/abbasid-fragmentation]
 regions: [arabia, levant-iraq, egypt-nile, maghreb, persia-central-asia, andalus-europe, south-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992] }
   - { type: influenced_by, target: person/al-istakhri-ibrahim-ibn-muhammad, sources: [source/surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992], note: "أعاد كتابة كتاب الإصطخري في المسالك والممالك، بحسب مقدمة الناشر، ص 5 من المسح" }
   - { type: mentions, target: place/baghdad, sources: [source/surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992], note: "بدأ سفره منها في رمضان 331هـ" }
   - { type: mentions, target: person/nasir-al-dawla, sources: [source/surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992], note: "خرج الحسن بن عبد الله بن حمدان من بغداد في يوم بدء سفره، ص 9–10" }

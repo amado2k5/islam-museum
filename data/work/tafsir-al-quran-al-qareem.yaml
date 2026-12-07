@@ -24,6 +24,7 @@ authors: [person/omar-abdelkafy]
 delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/masjid, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/ilm, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/nasiha, sources: [source/assabile-omar-abdelkafy] }

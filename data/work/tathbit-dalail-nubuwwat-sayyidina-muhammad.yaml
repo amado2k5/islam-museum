@@ -25,3 +25,5 @@ provenance:
   model: "SWE-2 High"
   run: miracles-tathbit-mining
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High); Wikisource edition mined into chapter passages for the Miracles Browser" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ar-wikisource] }

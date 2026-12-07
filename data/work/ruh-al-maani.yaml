@@ -17,6 +17,7 @@ made: { by_muslims: true, basis: documented, sources: [source/ruh-al-maani-ilmiy
 structure: "Thirty parts (juz'), printed in fifteen volumes in the old editions; opens with the author's preface and several introductory 'benefits' (fawa'id), the first on the meaning of tafsir and ta'wil."
 composed: { hijri: "1252-08-16", edtf: "1836-11-26", calendar: gregorian, precision: day, status: historical, derived: true, note: "Date the author began: the night of 16 Sha'ban 1252, his thirty-fourth year (preface, PDF p. 5). The thesis says he worked on it for fifteen years (PDF p. 34). Gregorian date by tabular conversion.", sources: [source/ruh-al-maani-ilmiyya-1994-v1, source/juhud-al-alusi-al-balaghiyya-thesis] }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/al-aalam] }
   - { type: about, target: concept/tafsir, sources: [source/ruh-al-maani-ilmiyya-1994-v1] }
 wings: [words, ideas]
 themes: [scripture-and-its-sciences]

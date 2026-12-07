@@ -23,3 +23,5 @@ regions: [arabia]
 provenance: { layer: own-research, source: "Nisa' Hawl al-Rasul (al-Maktaba al-Asriyya 1436/2015), contents pp. 462–464", generated_by: "Devin (SWE-2 High) from Apple Vision OCR", run: "lib-nisa-hawl-rasul-batch-1" }
 sources: [source/nisa-hawl-alrasul]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/nisa-hawl-alrasul] }

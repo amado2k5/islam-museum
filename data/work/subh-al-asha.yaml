@@ -21,6 +21,7 @@ structure: "Muqaddima in five babs (merit of writing; meaning of kitaba and insh
 editions:
   - "Cairo, Dar al-Kutub al-Misriyya / al-Matba'a al-Amiriyya, 14 vols, 1340/1922 (vol. 1) to 1938 (vol. 14) (source/subh-al-asha-cairo-v1, source/subh-al-asha-cairo-v14)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/subh-al-asha-cairo-v1] }
   - { type: relies_on, target: work/al-tarif-bil-mustalah-al-sharif, sources: [source/subh-al-asha-cairo-v1, source/subh-al-asha-cairo-v14] }
   - { type: about, target: concept/pigeon-post, sources: [source/subh-al-asha-cairo-v14] }
   - { type: about, target: concept/mamluk-beacons, sources: [source/subh-al-asha-cairo-v14] }

@@ -22,6 +22,7 @@ editions:
   - "Tehran, Dar Surush, ed. Abu al-Qasim Imami, 8 vols, vols 1-2 1987 (2nd printing 1379 Sh), vols 3-8 1997-2001 (source/tajarib-al-umam-surush-v1, source/tajarib-al-umam-surush-v6)"
   - "Cairo 1914-1916, ed. H. F. Amedroz (last two parts with the dhayl), English translation by D. S. Margoliouth, Oxford 1920-21 (as reported by the Imami edition, vol. 1 p. 5)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tajarib-al-umam-surush-v1] }
   - { type: relies_on, target: work/tarikh-al-rusul-wa-al-muluk, sources: [source/tajarib-al-umam-surush-v1] }
   - { type: about, target: event/khurasani-ghazis-at-rayy-355, sources: [source/tajarib-al-umam-surush-v6] }
 sources: [source/tajarib-al-umam-surush-v1, source/tajarib-al-umam-surush-v6]

@@ -17,6 +17,7 @@ language: language/arabic
 wings: []
 themes: [scripture-and-its-sciences]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-daqiq-arbaeen-haykal-2012] }
   - { type: commentary_on, target: work/arbaeen-al-nawawiyya, sources: [source/ibn-daqiq-arbaeen-haykal-2012] }
 sources: [source/ibn-daqiq-arbaeen-haykal-2012, source/sharh-arbain-ibn-daqiq-faisaliyya]
 provenance:

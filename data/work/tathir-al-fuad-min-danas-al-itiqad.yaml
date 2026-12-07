@@ -17,6 +17,7 @@ language: language/arabic
 editions:
   - "Printed at al-Matba'a al-Amiriyya, Bulaq, 1318 AH / 1900 CE, according to the list of his works in the editors' biography, which describes it as a kind of introduction to Taqi al-Din al-Subki's Shifa' al-Siqam fi Ziyarat Khayr al-Anam (source/durari-bahiyya-ahsan-al-qira-azhar-2025, p. 23, no. 23)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
   - { type: mentions, target: person/taqi-al-din-al-subki, note: "Named in the editors list as the author of Shifa al-Siqam, to which this book is a kind of introduction (p. 23).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
 sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025]
 provenance:

@@ -22,6 +22,7 @@ structure: "Author's preface; bab 1 on the names of Medina; bab 2 on its merits,
 editions:
   - "Cairo 1374/1955, ed. Muhammad Muhyi al-Din Abd al-Hamid, reprinted Beirut, Dar al-Kutub al-Ilmiyya (source/samhudi-wafa-al-wafa, vol. 1)"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/samhudi-wafa-al-wafa] }
   - { type: about, target: place/medina, sources: [source/samhudi-wafa-al-wafa] }
   - { type: mentions, target: event/nar-al-hijaz-654, sources: [source/samhudi-wafa-al-wafa] }
   - { type: mentions, target: event/waqat-al-harra, sources: [source/samhudi-wafa-al-wafa] }

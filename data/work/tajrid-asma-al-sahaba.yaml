@@ -19,6 +19,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tajrid-darbirr-v1] }
   - { type: relies_on, target: work/usd-al-ghaba, note: "جرّد أسماءه وزاد عليه {cite:tajrid-darbirr-v1 p. 64}", sources: [source/tajrid-darbirr-v1] }
   - { type: relies_on, target: work/al-istiab, sources: [source/tajrid-darbirr-v1] }
   - { type: relies_on, target: work/marifat-al-sahaba-ibn-manda, sources: [source/tajrid-darbirr-v1] }

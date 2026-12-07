@@ -17,6 +17,7 @@ composed: { hijri: "1204", calendar: gregorian, precision: year, status: histori
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath 7/8 (year seven, book eight), first edition, 1447 AH / 2025 CE, Cairo, 120 pp., 17.5 x 25 cm, legal deposit 2025/29910, ISBN 978-977-205-733-7; edited from the al-Azhar Library manuscript 3200 tawhid / 41142 Zaki (9 folios, 23 lines) and the King Saud University manuscript in majmu' 809 (treatise no. 11, 21 lines), both copied by Muhammad Yahya al-Ushbuli, with a foreword by Muhammad Abd al-Dayim al-Jundi"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/najat-al-ruh-azhar-2025] }
   - { type: about, target: concept/tawhid, sources: [source/najat-al-ruh-azhar-2025] }
   - { type: about, target: concept/iman, sources: [source/najat-al-ruh-azhar-2025] }
   - { type: about, target: concept/ihsan, sources: [source/najat-al-ruh-azhar-2025] }

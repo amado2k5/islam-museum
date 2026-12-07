@@ -17,6 +17,7 @@ genre: [masnavi, romance]
 authors: [person/wajhi]
 language: language/urdu
 relations:
+  - { type: wrote_in, target: language/urdu, sources: [source/zebrowski-deccani-painting-1983] }
   - { type: about, target: person/muhammad-quli-qutb-shah, sources: [source/zebrowski-deccani-painting-1983] }
 sources: [source/zebrowski-deccani-painting-1983]
 provenance:

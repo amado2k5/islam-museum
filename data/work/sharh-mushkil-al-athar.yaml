@@ -25,3 +25,5 @@ provenance:
   model: "claude-haiku-5-5"
   run: "harvest-group-a-mushkil-tahawi-6"
 status: { review: published, completeness: 1, generated_by: "Claude Haiku 5.5 from the OCR of the scan" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/sharh-mushkil-al-athar-arnaout] }

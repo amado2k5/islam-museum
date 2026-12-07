@@ -24,6 +24,7 @@ authors: [person/yusuf-al-qaradawi]
 delivered: { by: person/yusuf-al-qaradawi }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-yusuf-al-qaradawi] }
   - { type: about, target: concept/al-fatiha-umm-al-kitab, sources: [source/assabile-yusuf-al-qaradawi] }
   - { type: about, target: practice/sawm-ramadan, sources: [source/assabile-yusuf-al-qaradawi] }
   - { type: about, target: practice/kaffarat-al-yamin, sources: [source/assabile-yusuf-al-qaradawi] }

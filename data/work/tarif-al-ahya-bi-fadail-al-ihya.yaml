@@ -18,6 +18,7 @@ themes: [spirituality-and-sufism, libraries-paper-and-the-book]
 periods: [period/gunpowder-empires]
 regions: [arabia, south-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ihya-kitab-al-shab-pts13-16] }
   - { type: about, target: work/ihya-ulum-al-din, sources: [source/ihya-kitab-al-shab-pts13-16] }
   - { type: mentions, target: person/al-ghazali-abu-hamid, sources: [source/ihya-kitab-al-shab-pts13-16] }
   - { type: mentions, target: person/ali-ibn-hirzihim, sources: [source/ihya-kitab-al-shab-pts13-16] }

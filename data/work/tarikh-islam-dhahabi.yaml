@@ -15,6 +15,7 @@ made: { by_muslims: true, basis: documented, sources: [source/tarikh-islam-dhaha
 language: language/arabic
 wings: []
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/tarikh-islam-dhahabi] }
   - { type: related_to, target: person/al-dhahabi, note: "author", sources: [source/tarikh-islam-dhahabi] }
   - { type: related_to, target: concept/ritha-wal-nay, note: "its death notices are mined by the Elegy and Death-Announcement Browser", sources: [source/tarikh-islam-dhahabi] }
 openiti_uri: "0748Dhahabi.TarikhIslam"

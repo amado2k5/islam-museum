@@ -25,6 +25,7 @@ delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: passage/quran-42-13, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/iman, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/bidah, sources: [source/assabile-omar-abdelkafy] }

@@ -25,6 +25,7 @@ delivered: { by: person/omar-abdelkafy }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: work/sahih-al-bukhari, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/bayan-al-sunna-lil-quran, sources: [source/assabile-omar-abdelkafy] }
   - { type: about, target: concept/bida, sources: [source/assabile-omar-abdelkafy] }

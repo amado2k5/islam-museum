@@ -10,3 +10,5 @@ wings: [words, ideas]
 sources: [source/farisi-mactutor, source/russell-faresi-iranica]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b79", source: "Actualsecondarybody,notoriginalTanqih/Hyderabadedition/manuscripts. Datecontroversyretained,editionerrorsreportednotowncollation." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/farisi-mactutor] }

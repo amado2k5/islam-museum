@@ -37,3 +37,5 @@ provenance:
   run: inventions-w2-24
   source: "Encyclopaedia of Islam 2nd ed. article Ibn Djuldjul; Sayyid 1955 edition record"
 status: { review: published, completeness: 2 }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/encyclopaedia-of-islam-2] }

@@ -21,6 +21,7 @@ themes: [prophets, scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/qisas-al-anbiya-ibn-kathir-farmawi-1997] }
   - { type: mentions, target: concept/israiliyyat, sources: [source/qisas-al-anbiya-ibn-kathir-farmawi-1997], note: "ينبّه ابن كثير على ما يراه من الإسرائيليات، مثلاً ص 50، 69، 78" }
   - { type: mentions, target: person/wahb-ibn-munabbih, sources: [source/qisas-al-anbiya-ibn-kathir-farmawi-1997], note: "يذكره المحقق أول من كتب في قصص الأنبياء، ص 6" }
 provenance:
