@@ -2,10 +2,15 @@
 id: passage/muwatta-1-002
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/passage/muwatta-1-002.md}
 ---
-## Summary
-A continuation of the first hadith in the chapter on the times of prayer: Urwa ibn al-Zubayr says that Aisha, the Prophet's wife, told him that the Messenger of God prayed the afternoon prayer while the sun was still in her room before it rose from its ground, which shows that he prayed the afternoon early. The editor shows that this is Ibn Shihab's statement joined to what precedes, and not a suspended report, citing Ibn Hajar's Fath against al-Kirmani. Al-Shaybani transmitted it separately. It is found in al-Bukhari, Abu Dawud, Muslim and al-Darimi. {cite:muwatta-maruf-1997 p.34}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Continuation connected to the first hadith on the chapter on prayer: Urwah ibn al-Zubayr says that Aisha, the wife of the Prophet, told him that the Messenger of Allah used to pray Asr while the sun was still inside her chamber before it rose from the ground, which is evidence that he prayed Asr early. The verifier clarifies that this is from Ibn Shihab's statement connected to what preceded it, not suspended, quoting from Ibn Hajar in Al-Fath in response to al-Kirmani, and that Muhammad ibn al-Hasan al-Shaybani exclusively narrated it with his chain from Malik from Ibn Shihab from Urwah from Aisha. It is also narrated by al-Bukhari (522), Abu Dawood (407), Muslim (2/103–104), and al-Darimi from the chains of Malik's companions. {cite:muwatta-maruf-1997 p.34}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1.2. {cite:muwatta-maruf-1997 1.2} The museum record classifies it as a saying or artifact in the Muwatta. {cite:muwatta-maruf-1997 1.2}

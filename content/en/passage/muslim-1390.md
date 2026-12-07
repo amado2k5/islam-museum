@@ -2,10 +2,15 @@
 id: passage/muslim-1390
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-06, source: content/ar/passage/muslim-1390.md}
 ---
-## Summary
-A report of Abu Hurayra in the chapter on what lies between the grave and the pulpit being a garden of the gardens of Paradise, in the Book of Pilgrimage of Sahih Muslim. It is the origin of the name "the Noble Garden" in the Prophet's mosque. Abdullah ibn Zayd's report in the same section says "what lies between my house and my pulpit is a garden of the gardens of Paradise". {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]] and [[building/prophets-mosque|the Prophet's Mosque]].
+## Summary
+Abu Huraira's narration in the chapter 'Between the grave and the pulpit: a garden from the gardens of Paradise' from the Book of Hajj in Sahih Muslim — the origin of the name 'the noble sanctuary' in the Prophet's Mosque; and the narration of Abdullah ibn Zaid: 'Between my house and my pulpit is a garden from the gardens of Paradise' in the same issue. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[building/prophets-mosque|The Prophet's Mosque]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in his records 1390. {cite:sahih-muslim 1390} The museum record classifies it as modern or relic. {cite:sahih-muslim 1390} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 1390}
