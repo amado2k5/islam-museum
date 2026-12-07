@@ -1,0 +1,10 @@
+id: person/al-mudarric
+class: person
+label: { ar: "المدرع" }
+summary:
+  ar: "كان المدرع متصوفاً من الوعاظ وله نظم، ومن أهل فاس التي توفي بها. كان منقطعاً للعبادة ملازماً لمجالس العلم بمسجد القرويين ومسجد الأندلس بفاس."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-76" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: died_in, target: place/fez, note: "شاهد المصدر: من أهل فاس. وبها وفاته — vol. 7 p. 93", sources: [source/al-aalam] }

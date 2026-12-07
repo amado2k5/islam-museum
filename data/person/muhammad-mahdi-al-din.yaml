@@ -1,0 +1,10 @@
+id: person/muhammad-mahdi-al-din
+class: person
+label: { ar: "محمد محيي الدين" }
+summary:
+  ar: "محمد محيي الدين مدرس مصري من أعضاء المجمع اللغوي بالقاهرة، ولد بقرية كفر الحمام بالشرقية. تعلم بدمياط وحصل على شهادة الأزهر العالمية النظامية بالقاهرة عام 1925، وكان عميداً لكلية اللغة العربية، واشتهر بتصحيح المطبوعات وأشرف على طبع عشرات منها."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-76" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: born_in, target: place/kafr-al-hamam, note: "شاهد المصدر: ولد بقرية كفر الحمام بالشرقية — vol. 7 p. 92", sources: [source/al-aalam] }
