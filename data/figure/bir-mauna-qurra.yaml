@@ -1,0 +1,72 @@
+id: figure/bir-mauna-qurra
+class: figure
+label:
+  ar: قراء بئر معونة
+  en: The qurra' of Bi'r Ma'unah
+  ur: بئر معونہ کے قراء
+  fr: Les qurra' de Bi'r Ma'unah
+  es: Los qurra' de Bi'r Ma'unah
+  tr: Bi'r-i Maune kurraları
+  id: Qurra' Bi'r Ma'unah
+summary:
+  ar: قتل يوم بئر معونة سبعون من الأنصار كما روى أنس في صحيح البخاري رقم ٤٠٧٨ — خرجوا معلّمين للقرآن فغدر بهم، وكان عددهم نفسه عدد شهداء
+    أحد وعدد قراء اليمامة، فصار السبعون عددًا يتكرر في الذاكرة ثلاث مرات.
+  en: Seventy of the Ansar were killed on the day of Bi'r Ma'unah, as Anas narrates in Sahih al-Bukhari 4078 — they went out as teachers
+    of the Qur'an and were betrayed; their number is the same as the martyrs of Uhud and the qurra' of al-Yamama, so seventy recurs
+    in the memory three times.
+  ur: بئر معونہ کے دن انصار میں سے ستر شہید کیے گئے جیسا کہ انس کی روایت صحیح بخاری ۴۰۷۸ میں ہے — وہ قرآن پڑھانے نکلے تھے اور ان سے
+    غدر کیا گیا؛ ان کی تعداد وہی ہے جو احد کے شہدا اور یمامہ کے قراء کی — ستر یوں تین بار یاد آتا ہے۔
+  fr: 'Soixante-dix des Ansar furent tués le jour de Bi''r Ma''unah, comme le rapporte Anas dans le Sahih d''al-Bukhari 4078 — ils étaient
+    partis enseigner le Coran et furent trahis ; leur nombre est le même que celui des martyrs d''Uhud et des qurra'' d''al-Yamama :
+    soixante-dix revient ainsi trois fois dans la mémoire.'
+  es: 'Setenta de los Ansar fueron muertos el día de Bi''r Ma''unah, como narra Anas en el Sahih de al-Bujari 4078 — habían salido como
+    maestros del Corán y fueron traicionados; su número es el mismo que el de los mártires de Uhud y los qurra'' de al-Yamama: el setenta
+    se repite así tres veces en la memoria.'
+  tr: 'Enes''in Sahih-i Buhari 4078''deki rivayetine göre Bi''r-i Maune günü Ensar''dan yetmiş kişi şehit edildi — Kur''an öğretmeni
+    olarak çıkmışlardı ve kendilerine hainlik edildi; sayıları Uhud şehitleriyle ve Yemame kurrasıyla aynıdır: yetmiş, hafızada üç kez
+    tekrarlanır.'
+  id: 'Tujuh puluh orang Ansar terbunuh pada peristiwa Bi''r Ma''unah, sebagaimana riwayat Anas dalam Sahih al-Bukhari 4078 — mereka
+    keluar sebagai pengajar Al-Qur''an lalu dikhianati; bilangan mereka sama dengan syuhada Uhud dan qurra'' Yamamah: tujuh puluh berulang
+    tiga kali dalam ingatan.'
+unit:
+  ar: رجلًا
+  en: men
+  ur: آدمی
+  fr: hommes
+  es: hombres
+  tr: kişi
+  id: orang
+nature: enumeration
+counted:
+  label:
+    ar: من قتل من القراء يوم بئر معونة
+    en: the qurra' killed on the day of Bi'r Ma'unah
+    ur: بئر معونہ کے دن مارے گئے قراء
+    fr: les qurra' tués le jour de Bi'r Ma'unah
+    es: los qurra' muertos el día de Bi'r Ma'unah
+    tr: Bi'r-i Maune günü şehit edilen kurra
+    id: qurra' yang terbunuh pada hari Bi'r Ma'unah
+  about:
+  - event/incident-of-bir-mauna
+tags:
+- numbers-browser
+- numbers-quran-through-time
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch4-2026-12-08
+  source: numbers lane batch 4 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 70
+scope:
+  date:
+    edtf: '0625'
+    hijri: '0004'
+    calendar: julian
+    precision: year
+    status: tradition
