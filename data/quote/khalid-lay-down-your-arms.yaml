@@ -1,0 +1,93 @@
+id: quote/khalid-lay-down-your-arms
+class: quote
+label:
+  ar: ضعوا السلاح فإن الناس قد أسلموا
+  en: Lay down your arms, for the people have become Muslims
+  ur: ہتھیار رکھ دو، لوگ مسلمان ہو چکے ہیں
+  fr: Déposez les armes, car les gens se sont convertis
+  es: Deponed las armas, porque la gente se ha hecho musulmana
+  tr: Silahlarınızı bırakın; halk Müslüman oldu
+  id: Letakkan senjata, karena orang-orang telah masuk Islam
+summary:
+  ar: "الأمر الذي ينقله الطبري عن خالد بن الوليد لبني جذيمة قبل الوقعة المختلف فيها."
+  en: "The order al-Tabari reports Khalid ibn al-Walid giving Banu Jadhima before the disputed killing episode."
+  ur: "طبری کے مطابق خالد بن ولید نے بنو جدھیمہ کو متنازع واقعے سے قبل یہ حکم دیا۔"
+  fr: "L'ordre que al-Tabari rapporte de Khalid ibn al-Walid aux Banu Jadhima avant l'épisode meurtrier contesté."
+  es: "La orden que al-Tabari atribuye a Khalid ibn al-Walid a los Banu Jadhima antes del controvertido episodio de muertes."
+  tr: "Tabari'nin, tartışmalı öldürme olayından önce Halid bin Velid'in Beni Cezime'ye verdiğini aktardığı emir."
+  id: "Perintah yang diriwayatkan al-Tabari dari Khalid ibn al-Walid kepada Bani Jazimah sebelum peristiwa pembunuhan yang diperselisihkan."
+text:
+  original:
+    lang: ar
+    text: ضعوا السلاح فإن الناس قد أسلموا
+  translations:
+    en:
+      text: Lay down your arms, for the people have become Muslims
+      license: AI-GENERATED
+    ur:
+      text: ہتھیار رکھ دو، لوگ مسلمان ہو چکے ہیں
+      license: AI-GENERATED
+    fr:
+      text: Déposez les armes, car les gens se sont convertis
+      license: AI-GENERATED
+    es:
+      text: Deponed las armas, porque la gente se ha hecho musulmana
+      license: AI-GENERATED
+    tr:
+      text: Silahlarınızı bırakın; halk Müslüman oldu
+      license: AI-GENERATED
+    id:
+      text: Letakkan senjata, karena orang-orang telah masuk Islam
+      license: AI-GENERATED
+attributions:
+- entity: person/khalid-ibn-al-walid
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources:
+  - source/tarikh-al-tabari
+delivery:
+  mode: spoken
+  audience:
+  - label:
+      ar: بنو جذيمة
+      en: Banu Jadhima
+      ur: بنو جدھیمہ
+      fr: Banu Jadhima
+      es: Banu Jadhima
+      tr: Beni Cezime
+      id: Bani Jazimah
+    role: addressee
+    sources:
+    - source/tarikh-al-tabari
+  occasion:
+    ar: عند وصول خالد إلى بني جذيمة بعد فتح مكة، قبل الوقعة التي أنكرها النبي
+    en: When Khalid reached Banu Jadhima after the conquest of Mecca, before the episode the Prophet disavowed
+    ur: فتح مکہ کے بعد جب خالد بنو جدھیمہ کے پاس پہنچے، اس واقعے سے پہلے جسے نبی نے ناپسند کیا
+    fr: À l'arrivée de Khalid chez les Banu Jadhima après la conquête de La Mecque, avant l'épisode désavoué par le Prophète
+    es: Cuando Khalid llegó a los Banu Jadhima tras la conquista de La Meca, antes del episodio que el Profeta desaprobó
+    tr: Mekke'nin fethinden sonra Halid'in Beni Cezime'ye ulaştığında, Peygamber'in tasvip etmediği olaydan önce
+    id: Ketika Khalid tiba di Bani Jazimah setelah penaklukan Mekah, sebelum peristiwa yang tidak disetujui Nabi
+attestations:
+- source: source/tarikh-al-tabari
+  locator: Tarikh al-Tabari, v3 p67 (Shamela book 9783/1341), march to Banu Jadhima
+  form: verbatim
+  excerpt: ضعوا السلاح فإن الناس قد أسلموا
+sources:
+- source/tarikh-al-tabari
+significance:
+  ar: "يوثق القول بداية الوقعة التي تُروى بوصفها خطأ أنكره النبي وأرسل علياً لتلافيه."
+  en: "The line documents the opening of an episode told as a grave error that the Prophet disavowed and sent Ali to remedy."
+  ur: "یہ قول اس واقعے کا آغاز بتاتا ہے جسے بڑی غلطی کے طور پر روایت کیا گیا؛ نبی نے اسے ناپسند کیا اور علی کو اصلاح کے لیے بھیجا۔"
+  fr: "Cette parole marque le début d'un épisode rapporté comme une grave erreur désavouée par le Prophète, qui envoya Ali pour y remédier."
+  es: "La frase documenta el inicio de un episodio relatado como un grave error que el Profeta desaprobó y que envió a Ali a reparar."
+  tr: "Bu ifade, Peygamber'in tasvip etmeyip düzeltmesi için Ali'yi gönderdiği anlatılan ciddi bir hata olarak nakledilen olayın başlangıcını belgeler."
+  id: "Ucapan ini mendokumentasikan awal peristiwa yang diceritakan sebagai kesalahan besar yang tidak disetujui Nabi, yang kemudian mengutus Ali untuk memperbaikinya."
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari — Shamela page opened during sequential browser research
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-khalid-2026-12-07
+status:
+  review: draft
