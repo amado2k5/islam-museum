@@ -1,0 +1,74 @@
+id: quote/muslim-want-more-memorized
+class: quote
+label:
+  ar: "تُرِيدُ أَحْفَظَ مِنْ سُلَيْمَانَ؟!"
+  en: "Do you want someone who memorizes more than Sulayman?!"
+  ur: "کیا تم چاہتے ہو کہ سلیمان سے زیادہ حافظ ہو؟!"
+  fr: "Tu veux quelqu'un qui mémorise mieux que Sulayman ?!"
+  es: "¿Quieres a uno que memorice más que Sulayman?!"
+  tr: "Süleyman'dan daha çok ezberleyen birini mi istiyorsun?!"
+  id: "Kau ingin orang yang lebih menghafal daripada Sulaiman?!"
+summary:
+  ar: "قالها مسلم في كتاب الصلاة، حين سئل عن حديث صحيح لم يضعه في صحيحه."
+  en: "Muslim said this in the Book of Prayer when asked about a report sound to him that he had not placed in his Sahih."
+  ur: "مسلم نے نماز کی کتاب میں یہ کہا جب اس سے اس حدیث کے بارے میں پوچھا گیا جو اس کے نزدیک صحیح تھا مگر اس نے نہیں رکھا۔"
+  fr: "Muslim dit cela dans le Livre de la prière lorsqu'on lui demanda un récit sain qu'il n'avait pas mis dans son Sahih."
+  es: "Muslim dijo esto en el Libro de la oración cuando se le preguntó por un relato correcto que no había incluido en su Sahih."
+  tr: "Muslim bunu Namaz Kitabı'nda, Sahih'ine almadığı sağlam bir hadisin kendisine sorulduğu sırada söyledi."
+  id: "Muslim mengucapkan ini dalam Kitab Salat ketika ditanya tentang riwayat yang sahih baginya namun tidak ia masukkan ke Sahih-nya."
+text:
+  original:
+    lang: ar
+    text: "تُرِيدُ أَحْفَظَ مِنْ سُلَيْمَانَ؟!"
+  translations:
+    en:
+      text: "Do you want someone who memorizes more than Sulayman?!"
+      license: AI-GENERATED
+    ur:
+      text: "کیا تم چاہتے ہو کہ سلیمان سے زیادہ حافظ ہو؟!"
+      license: AI-GENERATED
+    fr:
+      text: "Tu veux quelqu'un qui mémorise mieux que Sulayman ?!"
+      license: AI-GENERATED
+    es:
+      text: "¿Quieres a uno que memorice más que Sulayman?!"
+      license: AI-GENERATED
+    tr:
+      text: "Süleyman'dan daha çok ezberleyen birini mi istiyorsun?!"
+      license: AI-GENERATED
+    id:
+      text: "Kau ingin orang yang lebih menghafal daripada Sulaiman?!"
+      license: AI-GENERATED
+attributions:
+- entity: person/muslim-ibn-al-hajjaj
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-muslim-harvest-20260227-2223
+delivery:
+  mode: written
+  occasion:
+    ar: "في كتاب الصلاة من صحيح مسلم، في حوار مع أبي بكر بن أبي شيبة عن حديث لم يضعه في صحيحه"
+    en: "In the Book of Prayer of Sahih Muslim, in his exchange with Abu Bakr ibn Abi Shayba about a report not placed in his Sahih"
+    ur: "صحیح مسلم کی کتاب نماز میں، ابو بکر بن ابی شیبہ کے ساتھ اس حدیث پر بحث میں جو اس نے نہیں رکھا"
+    fr: "Dans le Livre de la prière du Sahih de Muslim, dans son échange avec Abû Bakr ibn Abî Chayba au sujet d'un récit non placé dans son Sahih"
+    es: "En el Libro de la oración del Sahih de Muslim, en su diálogo con Abu Bakr ibn Abi Shayba sobre un relato no incluido en su Sahih"
+    tr: "Sahih Müslim'in Namaz Kitabı'nda, Sahih'ine koymadığı bir hadise dair Ebû Bekir b. Ebî Şeybe ile olan konuşmasında"
+    id: "Dalam Kitab Salat Sahih Muslim, dalam perbincangannya dengan Abu Bakr bin Abi Syaibah tentang riwayat yang tidak ia masukkan"
+attestations:
+- source: source/sahih-muslim-harvest-20260227-2223
+  work: work/sahih-muslim
+  locator: "Sahih Muslim, Kitab al-Salat, printed p. 193, hadith 399 commentary (Dar al-Ta'sil edition; scan p. 194)"
+  form: verbatim
+  excerpt: "فقال مسلم: تريد أحفظ من سليمان؟! فقال له أبو بكر: فحديث أبي هريرة؟"
+sources:
+- source/sahih-muslim-harvest-20260227-2223
+provenance:
+  layer: own-research
+  source: "source/sahih-muslim-harvest-20260227-2223 — Sahih Muslim, Kitab al-Salat, printed p. 193, hadith 399 commentary, local harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-muslim-ibn-al-hajjaj-2026-12-08
+status:
+  review: draft
