@@ -1,0 +1,75 @@
+id: quote/hassan-ibn-thabit-ansar-nabiy
+class: quote
+label:
+  ar: "أولئك القوم أنصار النبي وهم قومي"
+  en: "Those people are the Prophet's helpers, and they are my people"
+  ur: "وہ لوگ نبی کے انصار ہیں اور وہی میری قوم ہیں"
+  fr: "Ces gens sont les auxiliaires du Prophète, et ce sont les miens"
+  es: "Esos hombres son los auxiliares del Profeta, y son mi gente"
+  tr: "İşte o kavim Peygamber'in yardımcılarıdır ve onlar benim kavmimdir"
+  id: "Kaum itulah penolong-penolong Nabi, dan mereka adalah kaumku"
+summary:
+  ar: "خاتمة قصيدته التي عدد فيها المغازي وأيام الأنصار مع النبي: «أولئك القوم أنصار النبي وهم قومي، أصير إليهم حين أتصل»"
+  en: "The closing of his poem enumerating the expeditions and the Ansar's days with the Prophet: “Those people are the Prophet's helpers, and they are my people…”"
+  ur: "اس کے اس قصیدہ کا اختتام جس میں اس نے غزوات اور انصار کے دنوں کو گنوایا: «اُولٰئک القوم انصار النبی وھم قومی»"
+  fr: "La conclusion de son poème énumérant les expéditions et les jours des Ansar avec le Prophète : « Ces gens sont les auxiliaires du Prophète, et ce sont les miens… »"
+  es: "El cierre de su poema que enumera las expediciones y los días de los Ansar con el Profeta: «Esos hombres son los auxiliares del Profeta, y son mi gente…»"
+  tr: "Seferleri ve Ensar'ın Peygamber'le günlerini sayan kasidesinin kapanışı: “İşte o kavim Peygamber'in yardımcılarıdır ve onlar benim kavmimdir…”"
+  id: "Penutup puisinya yang menghitung ekspedisi dan hari-hari kaum Anshar bersama Nabi: “Kaum itulah penolong-penolong Nabi, dan mereka adalah kaumku…”"
+text:
+  original:
+    lang: ar
+    text: "أُولَئِكَ الْقَوْمُ أَنْصَارُ النَّبِيِّ وَهُمْ ... قَوْمِي أَصِيرُ إِلَيْهِمْ حَيْنَ أَتَّصِلُ"
+  translations:
+    en:
+      text: "Those people are the Prophet's helpers, and they are my people — to them I resort whenever I need succour"
+      license: AI-GENERATED
+    ur:
+      text: "وہ لوگ نبی کے انصار ہیں اور وہی میری قوم ہیں — جب بھی مجھے مدد چاہیے ہو میں ان ہی کی پناہ لیتا ہوں"
+      license: AI-GENERATED
+    fr:
+      text: "Ces gens sont les auxiliaires du Prophète, et ce sont les miens — vers eux je me tourne chaque fois que j'ai besoin de secours"
+      license: AI-GENERATED
+    es:
+      text: "Esos hombres son los auxiliares del Profeta, y son mi gente — a ellos recurro siempre que necesito auxilio"
+      license: AI-GENERATED
+    tr:
+      text: "İşte o kavim Peygamber'in yardımcılarıdır ve onlar benim kavmimdir — yardıma ihtiyacım olduğunda onlara yönelirim"
+      license: AI-GENERATED
+    id:
+      text: "Kaum itulah penolong-penolong Nabi, dan mereka adalah kaumku — kepada merekalah aku berlindung setiap kali membutuhkan pertolongan"
+      license: AI-GENERATED
+attributions:
+- entity: person/hassan-ibn-thabit
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/ibn-hisham-saqqa-1955
+delivery:
+  mode: poem
+  place: place/medina
+  occasion:
+    ar: "في ختام قصيدته التي عدد فيها المغازي وأيام الأنصار مع النبي"
+    en: "At the close of his poem enumerating the expeditions and the Ansar's days with the Prophet"
+    ur: "اس کے اس قصیدہ کے اختتام پر جس میں اس نے غزوات اور انصار کے دنوں کو گنوایا"
+    fr: "À la fin de son poème énumérant les expéditions et les jours des Ansar avec le Prophète"
+    es: "Al final de su poema que enumera las expediciones y los días de los Ansar con el Profeta"
+    tr: "Seferleri ve Ensar'ın Peygamber'le günlerini sayan kasidesinin sonunda"
+    id: "Pada penutup puisinya yang menghitung ekspedisi dan hari-hari kaum Anshar bersama Nabi"
+attestations:
+- source: source/ibn-hisham-saqqa-1955
+  work: work/sira-ibn-ishaq-ibn-hisham
+  locator: "al-Sira, vol. 2, printed p. 555 (shamela.ws/new.php/book/23833/1292)"
+  form: verbatim
+  excerpt: "أُولَئِكَ الْقَوْمُ أَنْصَارُ النَّبِيِّ وَهُمْ ... قَوْمِي أَصِيرُ إِلَيْهِمْ حَيْنَ أَتَّصِلُ"
+sources:
+- source/ibn-hisham-saqqa-1955
+provenance:
+  layer: own-research
+  source: "source/ibn-hisham-saqqa-1955 — al-Sira, vol. 2, Shamela page 1292 opened during sequential research"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-hassan-ibn-thabit-2026-12-08
+status:
+  review: draft
