@@ -1,0 +1,186 @@
+# 98. Islam in Numbers Browser — متصفح الإسلام في أرقام
+
+_Requested by the founder on 8 December 2026; plan approved in chat the same day, with the
+founder's two decisions: the numbers live in a **new `figure` class**, and the deep research
+phase (browser research with Gemini and ChatGPT on the founder's Mac) runs **in parallel and
+continuously** from the start. Lane: `numbers`._
+
+## 1. What it is
+
+A front door over the one graph at `/[lang]/numbers/` — «الإسلام في أرقام» / *Islam in
+Numbers* — the one explorer that does not list entities but **figures**. Every card is one
+number, set large, with what it counts, the era and place it belongs to, the source the number
+is read from named beside it, and a link into the graph. Everything a visitor can ask "how
+many, how much, how long, how tall, how often" about Islam lives here:
+
+- the counts **of the Qur'an itself**: surahs, ayat, words, letters, unique words, the
+  muqatta'at, the prostrations, the prophets named, the stories told, the oaths sworn, the
+  days of creation, the women named, the months, the nights;
+- the numbers **around the Qur'an through time**: the scribes of the revelation, the
+  memorizers of the first century, the copies of the compilation, the manuscripts that
+  survive, the print runs of the modern presses, the count of translations;
+- the numbers **of the digital age**: documented print capacity of the King Fahd Complex,
+  the great reciters of the last hundred years, view counts of the most-watched recitations —
+  always as-at a stated date, never as a floating claim;
+- the Prophet's life in numbers: the years of the revelation, the expeditions, the letters
+  to the kings, the crowds at the conquest and the Farewell Pilgrimage — every figure with
+  its narration variants shown, never ranked;
+- Mecca, Medina and Jerusalem in numbers: dimensions, capacities, gates, minarets, the
+  expansions and their costs;
+- the umma in numbers: mosques in the world, populations, schools of learning, the books
+  written about Islam;
+- civilization in numbers: the treasuries of the khulafa, the armies, the cities, the
+  scholars, the inventions;
+- and the corner the founder asked for by name: **the strange, the exquisite, the numbers
+  nobody expects** — how many angels are named, how many times Gabriel came, how many days a
+  story spans, how many women judges and presidents in Muslim history, the lengths and
+  heights and weights the sources state.
+
+## 2. Why it is shaped this way
+
+- **A number never stands without its source.** The publication standard applies in full:
+  one source is enough for a figure to enter; a figure without a source does not exist.
+  Never an invented or "rounded by the agent" number.
+- **Describe, never prescribe — applied to numbers.** Where the sources count differently
+  (the ayat count readings, the crowd at the conquest, the number of expeditions), the
+  variants are all shown on the card, each cited and labelled, with no verdict — the
+  `perspectives` discipline of the charter, in numeric form. Sectarian or contested counts
+  are labelled before they are stated.
+- **Volatile numbers are dated.** A YouTube view count or a print-run cumulative total is
+  true only as-at a date; the record carries that date in EDTF and the card renders
+  "as of <date>". Volatile figures are never stated as timeless facts.
+- **Exact, enumerated, estimated.** Every record declares its nature: an exact count the
+  text states, an enumeration made from a defined corpus (and which corpus), or an estimate
+  by a named source. The visitor always knows which of the three they are reading.
+- **The golden set is untouched.** Nothing existing changes shape; the class is additive.
+  Counts of things already in the graph (`mosques`, `companions`, `battles`…) are computed
+  at build time as *live graph counts* where meaningful — the explorer then doubles as a
+  mirror of the museum's own coverage, which is stated as coverage, never as the world total.
+- **Static, no runtime.** Everything is folded at build time; the page is complete HTML
+  without JavaScript; the filter is progressive enhancement. Nothing calls a model or a
+  server per visitor.
+
+## 3. Data: the `figure` class
+
+New class `figure`, records at `data/figure/<slug>.yaml`, schema `schema/figure.schema.json`,
+registered wherever classes are registered (validator, build-graph, coverage, class enums,
+the R2 publishing lists — see §6). Fields:
+
+- `label`, `summary` — in all seven languages for new records per the language rule
+  (the lane's packets state it when the founder's 2 December relaxation applies);
+- `value` — the number, or `value_min` + `value_max` for a stated range;
+- `unit` — a language block (verses, words, people, copies, dinars, mosques, metres…);
+- `nature` — `exact` | `enumeration` | `estimate` (required);
+- `counted` — what is counted: a language block, plus graph references `about: [class/slug]`
+  so the figure links into the museum and the entity pages can one day show their figures;
+- `scope` — optional time and place scope: EDTF `date` + Hijri string + calendar + precision
+  per the date rules, and `places: [place/…]` references;
+- `as_of` — EDTF date for volatile figures (required when the figure is volatile);
+- `variants` — zero or more of `{value | value_min/value_max, unit, note (language block),
+  sources: [source/…]}` for the counts where the sources differ;
+- `tags` — `numbers-browser` plus one `numbers-<section>` tag;
+- `sources`, `provenance` — as every record; `status.review: published` with provenance per
+  the 15 November ruling.
+
+Sections (the `<section>` of the tag, initial set — a lane can add one by the lanes rule):
+
+| id | Arabic | what it gathers |
+|---|---|---|
+| `quran-text` | أرقام المصحف | counts of the text itself: surahs, ayat, words, letters, unique words, muqatta'at, prostrations, named prophets, stories, oaths, time-spans in the text |
+| `quran-through-time` | القرآن عبر الزمن | scribes, memorizers, compilation copies, manuscripts, print runs, translation counts, the publishing houses |
+| `quran-today` | القرآن اليوم | the digital and broadcast age: reciters, recordings, view counts as-at-date, apps, radio and TV hours |
+| `prophet` | في عدد النبوة | the Prophet's life in numbers: revelation years, expeditions, letters, crowds, family — variants shown |
+| `places` | الأمكنة في أرقام | Mecca, Medina, Jerusalem and the sacred and historic places: dimensions, capacities, expansions, costs |
+| `umma` | الأمة في أرقام | the community today: mosques, populations, schools, conversions, the umma's distribution |
+| `civilization` | الحضارة في أرقام | treasuries, armies, cities, scholars, books, inventions, the measures of the caliphates |
+| `wonders` | عجائب الأرقام | the strange and the unexpected — the founder's corner: angels named, Gabriel's comings, the counts nobody asks for |
+| `curated` | منتقاة | tagged figures outside the named sections |
+
+## 4. Architecture
+
+- `scripts/figures.ts` — the build-time fold: reads every `figure` record, validates the
+  number/unit/nature coherence (a volatile figure without `as_of` fails validation; a
+  variants block without sources fails), groups by section, computes the live graph counts
+  for the coverage band, emits the API export.
+- `site/src/lib/numbers.ts` — `numberItems()`: the one array the page, the whole-list filter
+  index (`site/src/lib/browser-registry.ts`) and `/api/v1/numbers.json` all draw from.
+- `site/src/components/sig/NumberPlate.astro` — the signature visual identity: figures set
+  in large tabular numerals on carved-plate cards, each plate carrying the number, the
+  counted thing, the era chip, the nature chip (exact/enumerated/estimated), the variants
+  line where present, and the source line. No figurative imagery; ornament is geometric.
+- `site/src/components/sig/NumbersTour.astro` — the landing's signature view: a band of the
+  most striking figures of each section — "the counters" — sized so the numbers themselves
+  are the design, with an abjad-numeral (حساب الجمّل) geometric ornament as the explorer's
+  mark. Rendered statically; no animation required for meaning.
+- `site/src/pages/[lang]/numbers/[...page].astro` — the route on the shared paged machinery
+  (`site/src/lib/paged.ts`): the landing plus section pages, complete without JavaScript,
+  `FullFilter` for the progressive-enhancement filter. Explore menu entry in
+  `site/src/lib/nav.ts`; strings in `i18n/{ar,en,ur,fr,es,tr,id}.yaml` in the same commit.
+- `/api/v1/numbers.json` — feature export, documented in `site/public/openapi/v1.json` and
+  `llms.txt`.
+- Home-page emblem: a card in the explorers grid with the abjad/abacus geometric emblem
+  (SVG, no depiction), linking to `/[lang]/numbers/`, its strings in all seven languages.
+
+## 5. The unique identity
+
+Every explorer has its own face; this one's face is **the numeral itself**. Where Hisab is a
+ledger and Dreams is a night journey, Numbers is a hall of counting: huge quiet numerals,
+abjad values, counting beads and geometric star-grid ornament, sections divided by
+"counting bands". Arabic-Indic digits (٠١٢٣…) and Western digits are both rendered correctly
+per locale through the existing `num()` formatter. Nothing moves unless the visitor asks it
+to; the design's richness is typographic, not scripted.
+
+## 6. Files it touches (the full list, per the change gates)
+
+New: `schema/figure.schema.json`, `data/figure/*.yaml`, `scripts/figures.ts`,
+`site/src/lib/numbers.ts`, `site/src/components/sig/NumberPlate.astro`,
+`site/src/components/sig/NumbersTour.astro`, `site/src/pages/[lang]/numbers/[...page].astro`,
+`docs/agents/lanes/numbers.md`, the lane ledger.
+
+Edited: class registration and validation machinery (`scripts/build-graph.ts`,
+`scripts/validate*` or the class registry wherever classes are enumerated), coverage script,
+`scripts/export-api.ts`, `site/public/openapi/v1.json`, `llms.txt` generation,
+`site/src/lib/nav.ts`, `site/src/lib/browser-registry.ts`, the home-page explorers grid
+(`site/src/components/Landing.astro` or wherever explorer cards live), all seven
+`i18n/<lang>.yaml` files, the hosting-split lists (`workers/site/src/route.js`
+`R2_DATA_DIRS`, `workers/r2-sync/batch/publish.mjs`, `run_worker_first` in
+`workers/site/wrangler.production.toml`, the exclude list of the assets-only step in
+`deploy-env.yml`) for the new `data/figure/` folder, `docs/status.md` and this plan's status
+section.
+
+Risk rating: **`non-impacting`** — additive content and one additive explorer; no licence,
+privacy, governance or architecture change; submission counts are as-of-17-October and
+stated to grow. The `data/figure` addition to the publishing lists is mechanical hosting
+plumbing of the kind every new data folder requires, not an architecture change.
+
+## 7. Phases
+
+- **Phase 0 — this plan** (done when this file and the lane row land): the plan doc and the
+  lane registry entry, founder review.
+- **Phase 1 — the skeleton and the pilot**: schema, fold, page, emblem, i18n, API, and one
+  sourced figure per section (9–12 records) proving the shape end to end in production.
+- **Phase 2 — the core**: the firmly sourced canon, ~80–120 figures in batches of at most
+  25 per commit: the Qur'an's structural counts (per the published counts of the mushaf
+  scholarship, variants cited), the compilation history, the Prophet's life numbers, the
+  Haramain dimensions, the King Fahd Complex published print figures, the great reciters.
+- **Phase 3 — the continuous research lane** (runs in parallel from the start, per the
+  founder's decision): browser research on the founder's Mac — Gemini, ChatGPT and the open
+  web — compiling the long tail the founder enumerated: the top-1000 questions of number
+  about Islam, the normal and the mysterious, the well-known and the never-asked. Every
+  candidate number is only a lead until it carries a defined source; batches land as packets
+  per the packet pipeline, at most 25 records each, each with its ledger entry. Volatile
+  numbers carry `as_of`; contested numbers carry variants; a number that cannot be sourced
+  is recorded in the lane's leads file, never padded.
+
+## 8. Acceptance
+
+Phase 1 is done when: `npm run validate` reports 0 errors, `npm test` passes,
+`npm run build` passes, coverage is regenerated, the page renders in all seven languages
+without JavaScript, every pilot figure shows its source on the card, the API export is
+documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars of
+`docs/site/README.md` apply in full.
+
+## Status
+
+- 8 December 2026 — requested by the founder in chat; plan approved with the decisions:
+  new `figure` class; research in parallel and continuously. Phase 0 written.
