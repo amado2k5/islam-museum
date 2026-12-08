@@ -1,0 +1,74 @@
+id: quote/zayd-my-salam-to-the-commander
+class: quote
+label:
+  ar: "السلام عليك أمير المؤمنين ورحمة الله وبركاته"
+  en: "Peace be upon you, Commander of the Faithful, and the mercy of God and His blessings"
+  ur: "آپ پر سلام ہو اے امیر المؤمنین، اور اللہ کی رحمت اور اس کی برکت ہو"
+  fr: "Que la paix soit sur toi, Commandeur des croyants, ainsi que la miséricorde de Dieu et Ses bénédictions"
+  es: "La paz sea contigo, Comendador de los Creyentes, y la misericordia de Dios y sus bendiciones"
+  tr: "Selam üzerine olsun Ey Müminlerin Emiri ve Allah'ın rahmeti ile bereketi"
+  id: "Semoga keselamatan atasmu, Amir al-Mu'minin, serta rahmat Allah dan berkah-Nya"
+summary:
+  ar: "كتب زيد بن ثابت إلى معاوية بعد بيعته له هذا التحية الختامية في آخر رسالته."
+  en: "Zayd ibn Thabit wrote this closing salutation to Muawiya in a letter sent after Muawiya's accession."
+  ur: "زید بن ثابت نے معاویہ کو اس کے بیعت کے بعد بھیجے گئے خط میں یہ اختتامی تحیت لکھی۔"
+  fr: "Zayd ibn Thâbit écrivit cette salutation finale à Mu'âwiya dans une lettre envoyée après son accession."
+  es: "Zayd ibn Thabit escribió este saludo final a Mu'awiya en una carta enviada tras su acceso al poder."
+  tr: "Zeyd b. Sabit, Muaviye'nin halifeliğinden sonra ona gönderdiği mektubun sonunda bu selamlamayı yazdı."
+  id: "Zayd ibn Tsabit menulis salam penutup ini kepada Muawiyah dalam surat yang dikirim setelah ia diangkat."
+text:
+  original:
+    lang: ar
+    text: "السلام عليك أمير المؤمنين ورحمة الله وبركاته"
+  translations:
+    en:
+      text: "Peace be upon you, Commander of the Faithful, and the mercy of God and His blessings"
+      license: AI-GENERATED
+    ur:
+      text: "آپ پر سلام ہو اے امیر المؤمنین، اور اللہ کی رحمت اور اس کی برکت ہو"
+      license: AI-GENERATED
+    fr:
+      text: "Que la paix soit sur toi, Commandeur des croyants, ainsi que la miséricorde de Dieu et Ses bénédictions"
+      license: AI-GENERATED
+    es:
+      text: "La paz sea contigo, Comendador de los Creyentes, y la misericordia de Dios y sus bendiciones"
+      license: AI-GENERATED
+    tr:
+      text: "Selam üzerine olsun Ey Müminlerin Emiri ve Allah'ın rahmeti ile bereketi"
+      license: AI-GENERATED
+    id:
+      text: "Semoga keselamatan atasmu, Amir al-Mu'minin, serta rahmat Allah dan berkah-Nya"
+      license: AI-GENERATED
+attributions:
+- entity: person/zayd-ibn-thabit
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: letter
+  place: place/medina
+  occasion:
+    ar: "في المدينة، في آخر كتاب كتبه زيد بن ثابت إلى معاوية بعد بيعته له"
+    en: "In Medina, at the close of the letter Zayd ibn Thabit wrote to Muawiya after his accession"
+    ur: "مدینہ میں، معاویہ کے جانشینی کے بعد زید بن ثابت کے خط کے آخر میں"
+    fr: "À Médine, à la fin de la lettre que Zayd ibn Thâbit adressa à Mu'âwiya après son accession"
+    es: "En Medina, al final de la carta que Zayd ibn Thabit escribió a Mu'awiya tras su acceso al poder"
+    tr: "Medine'de, Zeyd b. Sabit'in Muaviye'ye halifeliğinden sonra yazdığı mektubun sonunda"
+    id: "Di Madinah, pada akhir surat yang Zayd ibn Tsabit tulis kepada Muawiyah setelah ia diangkat"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 5 p. 309, hadith 6396 (Zayd ibn Thabit, entry 972)"
+  form: verbatim
+  excerpt: "أنه كتب إلى معاوية بعد أن بويع له: لعبد الله معاوية أمير المؤمنين، من زيد بن ثابت، وكتب في آخر ذلك: والسلام عليك أمير المؤمنين ورحمة الله وبركاته"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 5 p. 309, hadith 6396 (Zayd ibn Thabit, entry 972), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-zayd-ibn-thabit-2026-12-08
+status:
+  review: draft
