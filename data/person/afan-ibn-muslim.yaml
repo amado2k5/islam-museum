@@ -23,7 +23,7 @@ provenance:
   source: "تاريخ بغداد للخطيب البغدادي ⁦(ج10، ترجمة 6715، ص269)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
   run: lib-tarikh-baghdad-tb2
-sources: [source/tarikh-baghdad-khatib]
+sources: [source/tarikh-baghdad-khatib, source/tarikh-islam-dhahabi]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
 relations:
   - { type: lived_in, target: place/baghdad, note: "From text: settled at Baghdad", sources: [source/tarikh-baghdad-khatib] }
