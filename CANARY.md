@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Changed
+- Two place pages rewritten from their sources: Khiwan (the fortress and its two pools, Yaqut's geography and the idol Yaghuth kept there) and Sarajevo (the Ottoman foundation and the Gazi Husrev-beg Mosque, with the iDAI gazetteer record).
 - Two machine translations rewritten in native Arabic: the conquest of Rhodes (Mu'awiya's sending of Janada, the island's fertility, the seven-year garrison and Yazid's order to demolish the fort, with Mujahid teaching there) and the farewell visit to the Uhud martyrs (the prayer over them and the Prophet's words from the minbar).
 - Yazid ibn Hatim's Ifriqiya page is rewritten in native Arabic from al-Baladhuri: al-Mansur's escort to Jerusalem, the killing of Abu Khatim at Batr Iblis, and the succession through Rawh and al-Fadl ibn Rawh.
 - Four thin work pages expanded: al-Bidaya wa-l-Nihaya (Ibn Kathir's universal history from creation to his age), Umm al-Barahin (al-Sanusi's compact creed with his own commentary), Jawharat al-Tawhid (al-Laqani's 144-line Azhari creed poem) and Duha al-Islam (Ahmad Amin's volume on Abbasid social life, cultures, scholarship and creeds).
