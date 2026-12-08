@@ -1,19 +1,23 @@
 ---
 id: person/abu-hudhayfa-ibn-utba
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-hudhayfa-ibn-utba.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-fix-7, source: "the record's own cited source (Ibn Hajar, al-Isaba)" }
 ---
 
-## موجز
-[[person/abu-hudhayfa-ibn-utba|أبو حذيفة بن عتبة]] ابن ربيعة بن عبد شمس القرشي الأبشامي {cite:ibn-hajar-isaba p. 1649}. قال معاوية إن اسمه مشام؛ ويقال أيضا هشايم، هاشم أو قيس {cite:ibn-hajar-isaba p. 1649}.
+## التعريف
 
-## الإسلام المبكر
-كان "من أوائل الإسلام، هاجر في كلا الهجرتين، وكان يصلي إلى كلا القبلتين" {cite:ibn-hajar-isaba p. 1649}. قال ابن إسحاق إنه أصبح مسلما بعد ثلاثة وأربعين شخصا {cite:ibn-hajar-isaba p. 1649}.
+أبو حذيفة بن عتبة بن ربيعة بن عبد شمس القرشي. {cite:ibn-hajar-isaba p. 1649} واختُلف في اسمه: مشام أو هشيم أو هاشم أو قيس. {cite:ibn-hajar-isaba p. 1649}
 
-## بدر وسليم
-وقد تم تأسيسه في صحيتين في قصة سليم، على سلسلة الزهري من عروة من عائشة، ومن بين الشهود [[event/battle-of-badr|بدر]] {cite:ibn-hajar-isaba p. 1649}. يشير ابن حجر إلى سيرة موكله [[person/salim-mawla-abi-hudhayfa|سليم]]، الذي تبناه {cite:ibn-hajar-isaba p. 1649}.
+## إسلامه
 
-## وصفه واستشهاده
-قالوا إنه طويل القامة وذو وجه وسيم؛ وقد استشهد في يوم [[place/al-yamama|اليمامة]] في سن السادسة والخمسين {cite:ibn-hajar-isaba p. 1649}.
+كان من السابقين إلى الإسلام، هاجر الهجرتين وصلّى إلى القبلتين. {cite:ibn-hajar-isaba p. 1649} وأسلم بعد ثلاثة وأربعين إنساناً. {cite:ibn-hajar-isaba p. 1649}
+
+## مواقفه
+
+شهد [[event/battle-of-badr|بدراً]]، وتبنى مولاه [[person/salim-mawla-abi-hudhayfa|سالماً]]. {cite:ibn-hajar-isaba p. 1649}
+
+## وفاته
+
+كان طويل القامة حسن الوجه، واستشهد يوم [[place/al-yamama|اليمامة]] وهو ابن ست وخمسين سنة. {cite:ibn-hajar-isaba p. 1649}
