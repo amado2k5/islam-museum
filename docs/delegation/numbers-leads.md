@@ -95,3 +95,99 @@ a record.
 - A lead moves to the landed list only with its record id.
 - A claim that cannot be sourced stays here forever or is dropped — never padded into a record.
 - Wikipedia/Wikidata are acceptable sources for entity facts when cited from a recorded revision per the broad rule; academic and published sources preferred.
+
+
+## Research round 1 — Gemini (8 December 2026, Mac browser)
+
+Compiled from a structured Gemini deep answer (full transcript in the lane notes). Every
+item remains a LEAD until verified against its named source. ChatGPT was not queried this
+round: the ChatGPT composer in the browser held another lane's unsent draft (dukhul lane)
+which must not be disturbed — the founder's tab-protection rule.
+
+### quran-text
+- 6,204 Basran / 6,210-6,219 Meccan / 6,214-6,217 Medinan / 6,226 Damascene / 6,225 Homsi verse counts — al-Dani, al-Bayan; Spitaler 1935 (extends the landed `figure/quran-ayat` variants; the "6,666" popular claim is false in every school — worth a wonders card debunking it)
+- 77,439 words of the mushaf (variants 77,437-77,934 by particle counting) — al-Suyuti, al-Itqan; Leeds Quranic Arabic Corpus gives 77,429 tokens
+- 323,015 letters (Kufan rasm; variants 320,015 / 321,250 / 323,671 / 340,740) — al-Dani; Ibn Kathir's introduction; al-Itqan
+- 60 ahzab / 240 quarters / 7 manazil — al-Itqan; 1924 Cairo edition
+- 14 sajdah verses (Hanafi/Maliki) vs 15 (Shafi'i/Hanbali, adding Q 22:77) — Ibn Qudamah, al-Mughni; al-Nawawi, al-Majmu'
+- 29 surahs open with muqatta'at, 14 distinct letters in 14 combinations — al-Itqan (verifiable against the frozen Tanzil text)
+- al-Baqara 286 verses longest surah; al-Kawthar 3 verses shortest — al-Dani (verifiable)
+- 86 Meccan / 28 Medinan surahs (variants 85/29, 87/27) — al-Itqan; Nöldeke
+- Q 2:282 longest verse: 128 words — al-Qurtubi (word count depends on method; verify)
+- Allah named 2,699 times excluding basmalas (2,811 including) — Abd al-Baqi, al-Mu'jam al-Mufahras (1945) — verifiable against the frozen text
+- Musa named 136 times, Ibrahim 69, Nuh 43, Yusuf 27, Adam 25, Isa 25 (+11 al-Masih, +23 Ibn Maryam) — Abd al-Baqi — verifiable
+- Maryam the only woman named, 34 times — Stowasser 1994; Abd al-Baqi — verifiable
+- ~500 ayat al-ahkam (al-Ghazali; variants 200-350 Khallaf, ~800 Ibn al-Arabi) — al-Mustasfa
+- longest word: fa-asqaynakumuhu (Q 15:22), 11 letters — Ibn Khalawayh — verifiable
+- 6 surahs named after animals; 27-30 animal species mentioned — al-Damiri; Tlili 2012
+- word-symmetry popular claims (dunya/akhira 115 each verified for bare singulars; yawm 365 FALSE — 475 in all inflections) — Yasir Qadhi 1999 audit: a wonders card with variants/caveat
+
+### quran-through-time
+- 40-43 scribes of the revelation named across sources; 6-10 did the bulk — al-A'zami, Kuttab al-Nabi 1974; al-Isabah
+- Uthman's copies: 4 (Medina, Kufa, Basra, Damascus) or 5 (+Mecca), expanded to 6-8 in later sources — Ibn Abi Dawud, Kitab al-Masahif — strong variants card
+- Birmingham fragment: 2 folios, radiocarbon 568-645 CE — University of Birmingham/Oxford 2015
+- Sana'a palimpsest: 80 folios, lower text before 671 CE — Sadeghi & Goudarzi, Der Islam 2012
+- Corpus Coranicum: 60,000+ digitized fragments — BBAW
+- first printed Qur'an Venice 1537-38: 1 surviving copy — Nuovo 1990
+- 1924 Cairo edition: 17 years of preparation (1907-1924) — Bergsträsser 1932
+- 4 Ansar collected the whole Qur'an in the Prophet's lifetime per Anas (Bukhari 5003); 20-30 complete huffaz in broader enumerations; 70 qurra' martyred at Bi'r Ma'unah — Bukhari; al-Itqan
+
+### quran-today
+- KFQPC cumulative: over 361 million copies by 2023-2024 announcements; capacity 20m/year — KFGQPC official reports (update the landed 2013 figure as a variant series, each as_of its date)
+- KFQPC translations in 78-80 languages — KFGQPC/Ministry of Islamic Affairs
+- complete Qur'an translations exist in ~115-120 languages, partial in 200+ — IRCICA world bibliography
+- Medina mushaf layout: 604 pages, 15 lines, every juz' exactly 20 pages — KFGQPC specifications (extends `figure/mushaf-madinah-pages`)
+- top recitation videos surpass 100-250 million views — volatile, as_of strict; YouTube public counts
+
+### prophet
+- revelation span precisely 22 years 5 months 14 days per some accounts — Ibn Hisham/al-Tabari (variant of the landed 23-year count)
+- 27 ghazawat, fighting in 9; 38 saraya (Ibn Ishaq) / 47 (Ibn Sa'd) / up to 56-70 (al-Waqidi, Ibn Hajar) — strong variants card
+- total battle casualties of the prophetic decade: ~259 Muslim martyrs, ~759 enemy dead — Hamidullah, Battlefields of the Prophet Muhammad 1953
+- 6-8 letters to rulers on one day in 6-7 AH, plus 15-20 to tribal chiefs — al-Tabari; Hamidullah, Majmu'at al-Watha'iq
+- army sizes: 313 Badr (2 AH), 700-1,000 Uhud, 3,000 Khandaq, 10,000 conquest of Mecca, 30,000 Tabuk — Bukhari; Ibn Hisham
+- Farewell Pilgrimage crowd 90,000-124,000 classical, modern demographic caution — Ibn Kathir; Ibn Hajar
+- 11 consummated marriages; 7 children (3 sons died in infancy, 4 daughters; only Fatima outlived him, by 6 months) — Ibn Sa'd; al-Tabari
+- companions: Abu Zur'ah's estimate 114,000-124,000; Ibn Hajar's al-Isabah records 12,267 named — strong contrast card
+
+### places
+- Kaaba exact dimensions: height 13.1 m; walls 11.68 / 12.04 / 9.90 / 10.18 m; 3 interior pillars — General Presidency; Creswell
+- Black Stone: 8 fragments in silver frame today — al-Azraqi; Ibrahim Rif'at Pasha 1925
+- Masjid al-Haram: capacity ~2.5-3m+, area 1.1-1.5m sq m, 243 gates, 13 minarets — SPA 2025-2026 (volatile, as_of)
+- Third Saudi Expansion cost: $26.6bn+ reported — Ministry of Finance disclosures
+- Masjid al-Nabawi: from 1,050 sq m (622) to ~400,000+ sq m; 10 minarets; 85 gates; 250 retractable umbrellas; 27 sliding domes — Medina agency
+- al-Aqsa compound: 144,000 sq m; 4 minarets; 15 gates (11 open); Dome of the Rock dome diameter 20.2 m — Jerusalem Waqf; Grabar 2006
+- Hajj peak: 3,161,573 pilgrims in 2012; COVID low 1,000 in 2020 — GASTAT
+
+### umma
+- ~2.0-2.1 billion Muslims in 2026, 25-26% of humanity — Pew (volatile, as_of)
+- largest populations: Indonesia ~240-245m, Pakistan ~235-240m, India ~210-215m, Bangladesh ~155-160m, Nigeria ~110-115m — Pew per-country, dated
+- 49 UN states with Muslim majority; 57 OIC members — Pew/OIC
+- mosques worldwide estimated 3.6-4.0 million; Turkey 89,817 (Diyanet census); USA 2,769 (US Mosque Survey 2020); Indonesia ~800,000 (SIMAS) — national registries, dated
+- 85-90% Sunni / 10-15% Shi'a — Pew mapping (handle per docs/scope.md: descriptive demography, no verdict)
+
+### civilization
+- Yarmuk 636: Muslims 24,000-40,000; Byzantine figures classical 100,000-240,000 vs modern 15,000-40,000 — Kaegi 1992; Kennedy 2007 — variants card
+- Qadisiyyah 636: Muslims ~30,000; Sasanian 30,000-60,000 modern, plus 30-33 elephants — al-Tabari; Kennedy
+- Abbasid treasury peak: 400-530 million dirhams/year under Harun al-Rashid — Ibn Khaldun's Muqaddima preserving the tax roll; al-Jahshiyari
+- Baghdad peak population 800,000-1.2 million (9th-10th c.) — Lassner 1970; Chandler 1987; classical "2 million" hyperbole noted
+- biographical dictionaries: Ibn Sa'd 4,725 entries; Tarikh Baghdad 7,831; Ibn Asakir ~10,000+ in 80 volumes; al-Dhahabi's Siyar 5,925 — al-Qadi 1995
+- al-Bukhari sifted 600,000 narrations per his own statement; Sahih 7,563 with repetitions (7,275 al-Firabri recension), 2,602 unique — Ibn Hajar, Hady al-Sari
+- Six Books counts: Sahih Muslim ~7,500 (~3,033 unique); Abi Dawud 5,274; Tirmidhi 3,956; Nasa'i 5,761; Ibn Majah 4,341; Shi'a al-Kafi 16,199 — Ibn al-Salah; al-A'zami
+- Fatimid Dar al-Ilm Cairo: 120,000-600,000 volumes — al-Maqrizi (extends the Cordoba card)
+- al-Sufi's Book of Fixed Stars: 1,018 stars in 48 constellations, first record of the Andromeda galaxy — the book itself (964 CE), Bodleian MS Marsh 144
+
+### wonders
+- angels named in the Qur'an: 2 archangels strictly (Jibril 3x, Mika'il 1x); 5 counting Harut, Marut and Malik; Israfil and the Angel of Death never named — al-Suyuti, al-Haba'ik; Abd al-Baqi — variants card
+- Gabriel's visits: ~24,000 over 23 years per classical calculation; 600 wings seen twice — Ibn Hajar citing al-Zarkashi/al-Itqan
+- Cave sleepers: 300 solar = 309 lunar years exact — Q 18:25 — verifiable
+- Noah preached 950 years — Q 29:14 — verifiable
+- the man of the ruined town dead 100 years — Q 2:259 — verifiable
+- Laylat al-Qadr better than 1,000 months (83 years 4 months) — Q 97:3 — verifiable
+- a day equal to 1,000 years (Q 22:47, 32:5) and the ascent of 50,000 years (Q 70:4) — verifiable
+- Hijri-Gregorian gap: 578 years numerically in 2026 though 1,404 solar years elapsed — arithmetic curiosity, ICOP
+
+## Research round notes
+
+- Gemini round completed 8 December 2026; the leads above carry their named sources but each
+  must still be verified against the source before a record is written.
+- ChatGPT round pending (composer occupied by another lane's draft; retry when free).
