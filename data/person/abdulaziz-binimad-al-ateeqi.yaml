@@ -1,9 +1,9 @@
 id: person/abdulaziz-binimad-al-ateeqi
 class: person
 label:
-  ar: "عبدالعزيز (بن عماد) العتيقي"
+  ar: "عبدالعزيز ⁦(بن عماد)⁩ العتيقي"
   en: "Abdulaziz (Binimad) Al-Ateeqi"
-  ur: "عبدالعزیز (بن عماد) العتیقی"
+  ur: "عبدالعزیز ⁦(بن عماد)⁩ العتیقی"
   es: "Abdulaziz (Binimad) Al-Ateeqi"
   fr: "Abdulaziz (Binimad) Al-Ateeqi"
   tr: "Abdulaziz (Binimad) el-Atiki"
@@ -34,8 +34,8 @@ periods: [period/contemporary-era]
 faith:
   - value: sunni
     basis: self-identified
-    note: "His official About text self-identifies him as 'a Muslim author researching history and various sciences from an Islamic perspective' and identifies him as being of Kuwait. No source read names a personal madhhab; under the museum's Sunni default frame for a Muslim of a Sunni-majority polity and milieu with no contrary tradition attested, the value is recorded as sunni on his self-identification, not as a personal school declaration."
-    sources: [source/binimad-about]
+    note: "His official About page self-identifies him as 'a Muslim author researching history and various sciences from an Islamic perspective' and identifies him as being of Kuwait; the Bidon Waraq interview shows the same researcher discussing the Prophet's biography on an Islamic podcast. No source read names a personal madhhab, school or order, and no second independent source names the branch. Recorded as sunni under the museum's Sunni frame (docs/scope.md) by the founder's express ruling for this record — the same basis as the grandfathered exceptions of docs/agents/lanes/modern-figures.md ruling 6 — not as a personally attested school."
+    sources: [source/binimad-about, source/bidon-waraq-abdulaziz-ateeqi]
 occupations:
   - { job: job/historian, kind: secondary, status: historical, note: "Independent historical researcher and Sīrah writer; not presented as an academic officeholder.", sources: [source/binimad-about, source/ted-abdulaziz-alateeqi-mecca] }
   - { job: job/geographer, kind: secondary, status: historical, note: "Project work on Makkah's historical geography and topography.", sources: [source/binimad-about, source/binimad-makkah-600-map] }
