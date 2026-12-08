@@ -1,0 +1,74 @@
+id: quote/zayd-tell-my-family-the-verses
+class: quote
+label:
+  ar: "بلغوا أهلي هذه الأبيات، فإني أعلم أنهم قد جزعوا علي"
+  en: "Tell my family these verses of mine, for I know that they grieved for me"
+  ur: "میرے یہ اشعار میرے گھر والوں تک پہنچا دو، میں جانتا ہوں کہ انہوں نے میرے لیے غم منایا ہے"
+  fr: "Transmettez ces vers à ma famille, car je sais qu'ils ont pleuré ma perte"
+  es: "Transmitid estos versos a mi familia, pues sé que lloraron mi pérdida"
+  tr: "Bu şiirlerimi aileme iletin, çünkü beni kaybettikleri için ağladıklarını biliyorum"
+  id: "Sampaikan syair-syairku ini kepada keluargaku, karena kutahu mereka berduka karena kehilanganku"
+summary:
+  ar: "زيد بن حارثة؛ قال هذا في سوق عكاظ، حين تعرف عليه قوم من كلب وهو غلام مبيع، وطلب منهم تبليغ أبياته إلى أهله."
+  en: "Zayd ibn Haritha; he said this at the Ukaz market when men of Kalb recognised him while he was a boy offered for sale, asking them to take his verses to his family."
+  ur: "زید بن حارثہ؛ اس نے یہ عکاظ کے بازار میں کہا جب قبیلہ کلب کے لوگ اسے بیچے کی حیثیت سے بیچے گئے پہچان گئے، اور اپنے اشعار گھر والوں تک پہنچانے کو کہا۔"
+  fr: "Zayd ibn Haritha ; il le dit au marché d'Ukaz lorsque des hommes de Kalb l'ont reconnu alors qu'il était un garçon mis en vente, leur demandant de porter ses vers à sa famille."
+  es: "Zayd ibn Haritha; lo dijo en el mercado de Ukaz cuando unos hombres de Kalb lo reconocieron mientras era un muchacho puesto a la venta, pidiéndoles que llevaran sus versos a su familia."
+  tr: "Zeyd b. Harise; bunu Ukaz çarşısında, satılık bir çocukken onu tanıyan Kelb halkına söyledi ve şiirlerini ailesine ulaştırmalarını istedi."
+  id: "Zayd ibn Haritsah; ia mengatakannya di pasar Ukaz ketika orang-orang Kalb mengenalinya sebagai budak yang dijual, dan meminta mereka menyampaikan syairnya kepada keluarganya."
+text:
+  original:
+    lang: ar
+    text: "بلغوا أهلي هذه الأبيات، فإني أعلم أنهم قد جزعوا علي"
+  translations:
+    en:
+      text: "Tell my family these verses of mine, for I know that they grieved for me"
+      license: AI-GENERATED
+    ur:
+      text: "میرے یہ اشعار میرے گھر والوں تک پہنچا دو، میں جانتا ہوں کہ انہوں نے میرے لیے غم منایا ہے"
+      license: AI-GENERATED
+    fr:
+      text: "Transmettez ces vers à ma famille, car je sais qu'ils ont pleuré ma perte"
+      license: AI-GENERATED
+    es:
+      text: "Transmitid estos versos a mi familia, pues sé que lloraron mi pérdida"
+      license: AI-GENERATED
+    tr:
+      text: "Bu şiirlerimi aileme iletin, çünkü beni kaybettikleri için ağladıklarını biliyorum"
+      license: AI-GENERATED
+    id:
+      text: "Sampaikan syair-syairku ini kepada keluargaku, karena kutahu mereka berduka karena kehilanganku"
+      license: AI-GENERATED
+attributions:
+- entity: person/zayd-ibn-haritha
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/ukaz
+  occasion:
+    ar: "في سوق عكاظ، حين عرفه قوم من كلب وهو غلام معروض للبيع"
+    en: "At the Ukaz market, when men of Kalb recognised him while he was a boy offered for sale"
+    ur: "عکاظ کے بازار میں، جب قبیلہ کلب کے لوگ اسے بیچنے کے لیے پیش کیے گئے لڑکے کے طور پر پہچان گئے"
+    fr: "Au marché d'Ukaz, lorsque des hommes de Kalb l'ont reconnu alors qu'il était un garçon mis en vente"
+    es: "En el mercado de Ukaz, cuando unos hombres de Kalb lo reconocieron mientras era un muchacho puesto a la venta"
+    tr: "Ukaz çarşısında, satılmak üzere sunulan bir çocukken onu tanıyan Kelb halkı yanında"
+    id: "Di pasar Ukaz, ketika orang-orang Kalb mengenalinya sebagai budak yang dijual"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 3 p. 39, entry 26 (Zayd ibn Haritha), biography narrative"
+  form: verbatim
+  excerpt: "فقال: بلغوا أهلي هذه الأبيات, فإني أعلم أنهم قد جزعوا علي"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 3 p. 39, entry 26 (Zayd ibn Haritha), biography narrative, text held locally on the harvest drive"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-zayd-ibn-haritha-2026-12-08
+status:
+  review: draft
