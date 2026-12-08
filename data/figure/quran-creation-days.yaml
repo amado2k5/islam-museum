@@ -1,0 +1,58 @@
+id: figure/quran-creation-days
+class: figure
+label:
+  ar: أيام الخلق الستة
+  en: The six days of creation
+  ur: تخلیق کے چھ دن
+  fr: Les six jours de la création
+  es: Los seis días de la creación
+  tr: Yaratılışın altı günü
+  id: Enam hari penciptaan
+summary:
+  ar: خلق السماوات والأرض في ستة أيام، كما نصت الآية ⁦(الأعراف 54 وغيرها)⁩ — عدد صحيح نصّ عليه النص نفسه.
+  en: The heavens and the earth were created in six days, as the verse states (al-A'raf 54 and others) — an exact count the text itself
+    states.
+  ur: آسمان اور زمین چھ دن میں بنائے گئے، جیسا کہ آیت میں ہے ⁦(الاعراف 54 اور دیگر)⁩ — متن کی خود بیان کردہ یقینی گنتی۔
+  fr: Les cieux et la terre ont été créés en six jours, comme le verset l'énonce (al-A'raf 54 et d'autres) — un compte exact que le
+    texte lui-même énonce.
+  es: Los cielos y la tierra fueron creados en seis días, como el versículo enuncia (al-A'raf 54 y otros) — un recuento exacto que el
+    propio texto enuncia.
+  tr: Gökler ve yer altı günde yaratılmıştır, ayetin (A'raf 54 ve diğerleri) belirttiği gibi — metnin kendisinin belirttiği kesin bir
+    sayım.
+  id: Langit dan bumi diciptakan dalam enam hari, sebagaimana dinyatakan ayat (al-A'raf 54 dan lainnya) — hitungan tepat yang dinyatakan
+    teks itu sendiri.
+unit:
+  ar: يومًا
+  en: days
+  ur: دن
+  fr: jours
+  es: días
+  tr: gün
+  id: hari
+nature: exact
+counted:
+  label:
+    ar: أيام خلق السماوات والأرض
+    en: the days of the creation of the heavens and the earth
+    ur: آسمان و زمین کی تخلیق کے دن
+    fr: les jours de la création des cieux et de la terre
+    es: los días de la creación de los cielos y la tierra
+    tr: göklerin ve yerin yaratılış günleri
+    id: hari-hari penciptaan langit dan bumi
+  about:
+  - passage/quran-7-54
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 6

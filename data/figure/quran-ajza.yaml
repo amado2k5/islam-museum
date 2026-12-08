@@ -1,0 +1,60 @@
+id: figure/quran-ajza
+class: figure
+label:
+  ar: أجزاء القرآن الثلاثون
+  en: The thirty ajza of the Qur'an
+  ur: قرآن کے تیس اجزاء
+  fr: Les trente juz' du Coran
+  es: Los treinta yuz del Corán
+  tr: Kur'an'ın otuz cüzü
+  id: Tiga puluh juz Al-Qur'an
+summary:
+  ar: قُسم المصحف ثلاثين جزءًا تسهيلًا لتلاوته وحفظه، كل جزء نحو عشرين صفحة في مصحف المدينة — تقسيم عملي متفق عليه لا ينقص النص ولا
+    يزيد فيه.
+  en: The mushaf is divided into thirty ajza to ease recitation and memorisation, each about twenty pages of the Madinah mushaf — a
+    practical division agreed everywhere that adds nothing to the text and takes nothing away.
+  ur: مصحف تلاوت اور حفظ آسان کرنے کے لیے تیس اجزاء میں تقسیم ہے، ہر جزء مصحف مدینہ کے تقریباً بیس صفحات کا — ہر جگہ متفق عملی تقسیم
+    جو متن میں نہ کچھ بڑھاتی ہے نہ گھٹاتی۔
+  fr: Le mushaf est divisé en trente juz' pour faciliter la récitation et la mémorisation, chacun d'environ vingt pages du mushaf de
+    Médine — une division pratique partout admise qui n'ajoute ni n'enlève rien au texte.
+  es: El mushaf se divide en treinta yuz para facilitar la recitación y la memorización, cada uno de unas veinte páginas del mushaf
+    de Medina — una división práctica admitida en todas partes que no añade ni quita nada al texto.
+  tr: Mushaf, tilaveti ve hıfzi kolaylaştırmak için otuz cüze bölünmüştür; her cüz Medine mushafının yaklaşık yirmi sayfasıdır — metne
+    hiçbir şey eklemeyen ve eksiltmeyen, her yerde kabul gören pratik bir bölümlendirmedir.
+  id: Mushaf dibagi menjadi tiga puluh juz untuk memudahkan tilawah dan hafalan, masing-masing sekitar dua puluh halaman mushaf Madinah
+    — pembagian praktis yang disepakati di mana-mana yang tidak menambah atau mengurangi teks.
+unit:
+  ar: جزءًا
+  en: ajza (parts)
+  ur: اجزاء
+  fr: juz' (parties)
+  es: yuz (partes)
+  tr: cüz
+  id: juz
+nature: exact
+counted:
+  label:
+    ar: أجزاء المصحف
+    en: the parts (ajza) of the mushaf
+    ur: مصحف کے اجزاء
+    fr: les parties du mushaf
+    es: las partes del mushaf
+    tr: mushafın cüzleri
+    id: juz-juz mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 30
