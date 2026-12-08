@@ -1,0 +1,72 @@
+id: figure/yamama-qurra
+class: figure
+label:
+  ar: قراء اليمامة
+  en: The qurra' of al-Yamama
+  ur: یمامہ کے قراء
+  fr: Les qurra' d'al-Yamama
+  es: Los qurra' de al-Yamama
+  tr: Yemame kurraları
+  id: Qurra' al-Yamamah
+summary:
+  ar: قتل يوم اليمامة على عهد أبي بكر سبعون من الأنصار كما روى أنس في صحيح البخاري رقم ٤٠٧٨ — وكان فقد القراء فيها هو الذي حمل أبا بكر
+    على جمع القرآن في المصاحف، فصار عدد الشهداء سببًا في بقاء الكتاب.
+  en: 'Seventy of the Ansar were killed on the day of al-Yamama in the caliphate of Abu Bakr, as Anas narrates in Sahih al-Bukhari 4078
+    — and it was the loss of the qurra'' there that moved Abu Bakr to gather the Qur''an into codices: the martyrs'' number became a
+    cause of the Book''s preservation.'
+  ur: 'یمامہ کے دن ابو بکر کے عہد میں انصار میں سے ستر شہید ہوئے جیسا کہ انس کی روایت صحیح بخاری ۴۰۷۸ میں ہے — اور یہیں قراء کا نقصان
+    تھا جس نے ابو بکر کو قرآن کے مصحف میں جمع کرنے پر مائل کیا: شہدا کی تعداد کتاب کی بقا کا سبب بنی۔'
+  fr: 'Soixante-dix des Ansar furent tués le jour d''al-Yamama sous le califat d''Abu Bakr, comme le rapporte Anas dans le Sahih d''al-Bukhari
+    4078 — et c''est la perte des qurra'' ce jour-là qui décida Abu Bakr à rassembler le Coran en codex : le nombre des martyrs devint
+    une cause de la survie du Livre.'
+  es: 'Setenta de los Ansar cayeron el día de al-Yamama en el califato de Abu Bakr, como narra Anas en el Sahih de al-Bujari 4078 —
+    y fue la pérdida de los qurra'' aquel día lo que movió a Abu Bakr a recoger el Corán en codices: la cifra de los mártires se convirtió
+    en causa de la preservación del Libro.'
+  tr: 'Enes''in Sahih-i Buhari 4078''deki rivayetine göre Ebu Bekir devrindeki Yemame gününde Ensar''dan yetmiş kişi şehit düştü — o
+    günkü kurra kaybı, Ebu Bekir''i Kur''an''ı mushaflarda toplamaya sevk eden şey oldu: şehitlerin sayısı Kitab''ın bekasının sebebine
+    dönüştü.'
+  id: 'Tujuh puluh orang Ansar gugur pada peristiwa al-Yamamah pada zaman Abu Bakar, sebagaimana riwayat Anas dalam Sahih al-Bukhari
+    4078 — kehilangan qurra'' pada hari itulah yang mendorong Abu Bakar mengumpulkan Al-Qur''an dalam mushaf: bilangan syuhada menjadi
+    sebab kelestarian Kitab.'
+unit:
+  ar: رجلًا
+  en: men
+  ur: آدمی
+  fr: hommes
+  es: hombres
+  tr: kişi
+  id: orang
+nature: enumeration
+counted:
+  label:
+    ar: من قتل من القراء يوم اليمامة
+    en: the qurra' killed on the day of al-Yamama
+    ur: یمامہ کے دن مارے گئے قراء
+    fr: les qurra' tués le jour d'al-Yamama
+    es: los qurra' muertos el día de al-Yamama
+    tr: Yemame günü şehit düşen kurra
+    id: qurra' yang gugur pada hari al-Yamamah
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-through-time
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch4-2026-12-08
+  source: numbers lane batch 4 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 70
+scope:
+  date:
+    edtf: '0633'
+    hijri: '0012'
+    calendar: julian
+    precision: year
+    status: tradition

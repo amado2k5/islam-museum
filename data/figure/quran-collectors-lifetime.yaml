@@ -1,0 +1,61 @@
+id: figure/quran-collectors-lifetime
+class: figure
+label:
+  ar: من جمع القرآن على عهد النبي
+  en: Those who collected the Qur'an in the Prophet's lifetime
+  ur: نبی کے زمانے میں قرآن جمع کرنے والے
+  fr: Ceux qui recueillirent le Coran du vivant du Prophète
+  es: Quienes recopilaron el Corán en vida del Profeta
+  tr: Peygamberin hayatında Kur'an'ı cem edenler
+  id: Mereka yang mengumpul Al-Qur'an pada zaman Nabi
+summary:
+  ar: 'سأل قتادة أنس بن مالك: من جمع القرآن على عهد النبي؟ قال: أربعة كلهم من الأنصار — أبي بن كعب ومعاذ بن جبل وزيد بن ثابت وأبو زيد،
+    كما في صحيح البخاري رقم ٥٠٠٣.'
+  en: 'Qatada asked Anas ibn Malik: who collected the Qur''an in the Prophet''s lifetime? He said: four, all of them of the Ansar —
+    Ubayy ibn Ka''b, Mu''adh ibn Jabal, Zayd ibn Thabit and Abu Zayd, as in Sahih al-Bukhari 5003.'
+  ur: 'قتادہ نے انس بن مالک سے پوچھا: نبی کے زمانے میں قرآن کس نے جمع کیا؟ انہوں نے کہا: چار نے، سب انصار میں سے — ابی بن کعب، معاذ
+    بن جبل، زید بن ثابت اور ابو زید، صحیح بخاری ۵۰۰۳۔'
+  fr: 'Qatada demanda à Anas ibn Malik : qui recueillit le Coran du vivant du Prophète ? Il répondit : quatre, tous parmi les Ansar
+    — Ubayy ibn Ka''b, Mu''adh ibn Jabal, Zayd ibn Thabit et Abu Zayd, comme dans le Sahih d''al-Bukhari 5003.'
+  es: 'Qatada preguntó a Anas ibn Malik: ¿quiénes recopilaron el Corán en vida del Profeta? Respondió: cuatro, todos de los Ansar —
+    Ubayy ibn Ka''b, Mu''adh ibn Yabal, Zayd ibn Zabit y Abu Zayd, como en el Sahih de al-Bujari 5003.'
+  tr: 'Katade, Enes bin Malik''e sordu: Peygamberin hayatında Kur''an''ı kimler cem etti? Dördü de Ensar''dan olmak üzere dört kişi,
+    dedi — Übeyy bin Kab, Muaz bin Cebel, Zeyd bin Sabit ve Ebu Zeyd; Sahih-i Buhari 5003.'
+  id: 'Qatadah bertanya Anas bin Malik: siapakah yang mengumpul Al-Qur''an pada zaman Nabi? Jawabnya: empat orang, kesemuanya dari kalangan
+    Ansar — Ubay bin Ka''ab, Mu''az bin Jabal, Zaid bin Sabit dan Abu Zaid, sebagaimana dalam Sahih al-Bukhari 5003.'
+unit:
+  ar: رجالًا
+  en: men
+  ur: آدمی
+  fr: hommes
+  es: hombres
+  tr: kişi
+  id: orang
+nature: enumeration
+counted:
+  label:
+    ar: من جمع القرآن كاملًا في زمن النبي
+    en: those who had collected the whole Qur'an in the Prophet's time
+    ur: نبی کے زمانے میں پورا قرآن جمع کرنے والے
+    fr: ceux qui avaient recueilli tout le Coran au temps du Prophète
+    es: quienes habían recopilado todo el Corán en tiempos del Profeta
+    tr: Peygamber zamanında Kur'an'ın tamamını cem edenler
+    id: mereka yang mengumpul seluruh Al-Qur'an pada zaman Nabi
+  about:
+  - passage/bukhari-api-5003
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-through-time
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch4-2026-12-08
+  source: numbers lane batch 4 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 4
