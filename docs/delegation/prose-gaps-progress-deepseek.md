@@ -233,3 +233,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, packet `deepseek-leads-12` (3 pages).** Eleventh anchored-lead batch.
 - **7 Dec 2026, packet `deepseek-fix-4` (2 pages).** Fourth corrections batch: Ibn Qadim and Dhu al-Bijadayn.
 - **7 Dec 2026, packet `deepseek-leads-13` (3 pages).** Twelfth anchored-lead batch; the remaining lead candidates need a verifier or a second source.
+- **8 Dec 2026, packet `deepseek-thin-7` (2 first pages).** Resumed after the round-limit pause; first thin-page batch from the restarted queue.

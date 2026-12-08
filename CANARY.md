@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Added
+- Two records that had no Arabic page get their first from their own cited data: Hatefi (the Timurid poet of Herat, Jami's nephew, his own Khamsa, 1454–1521) and Ya'qub al-Jarkhi (the early Naqshbandi master, 1360–1447).
 - A scheduled workflow now syncs the knowledge graph to both Neo4j AuraDB instances — production and UAT — every day, so the graph databases stay in step with the data in git without anyone running the sync by hand; each daily write also keeps the free-tier instances from auto-pausing after 72 hours without one. The workflow can also be run by hand, against either instance, in incremental or full-reconcile mode.
 
 ### Data
