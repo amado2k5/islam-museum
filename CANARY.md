@@ -20,6 +20,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Three work pages: al-Rammah's Kitab al-Furusiyya (the two Paris manuscripts and the pyrotechnics, with no firearm), Butrus al-Bustani's Muhit al-Muhit (the first modern Arabic-Arabic dictionary) and al-Tabrizi's Mishkat al-Masabih.
 - Three first pages: al-Qazwini's Aja'ib al-Makhluqat (the two halves of the cosmography), volume 1 of al-Tabari's Jami' al-Bayan in the Shakir edition, and Qadi Abu Bakr al-Jiri (who prayed over al-Hakim's funeral in 405).
 - Three more new records from deeper cited stubs: Abu Amr ibn Nujayd (from whom Abd al-Qahir al-Baghdadi heard), Abu Bakr al-Tusi (the Shafi'i jurist of Tus, al-Qushayri's teacher) and al-Quda'i (the Meccan traditionist al-Khatib met on hajj); Affan ibn Muslim's existing page gains the notice that Abu Dawud prayed over him.
 - Four more new records from deeper cited stubs: al-Hamidi (the Khwarazmshah's vizier for whom al-Tha'alibi wrote), al-Dhuhli (the qadi from whom al-Daraqutni heard in Syria), Abu Qirat al-Hasani (who prayed over al-Kulayni's funeral) and al-Saymari (who narrated from al-Kulayni).

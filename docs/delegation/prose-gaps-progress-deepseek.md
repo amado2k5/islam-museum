@@ -248,3 +248,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-new-7` (4 new records).** Seventh new-records batch; al-Dhuhli and al-Saymari wired to al-Daraqutni and al-Kulayni.
 - **8 Dec 2026, packet `deepseek-new-8` (3 new records and 1 enrichment).** Eighth new-records batch; the Affan stub turned out to be the existing `afan-ibn-muslim`, so the fact was added there.
 - **8 Dec 2026, packet `deepseek-thin-11` (2 work pages and 1 new person).** First work-class pages in this stretch.
+- **8 Dec 2026, packet `deepseek-work-2` (3 work pages).** Continuing the works queue opened by Aja'ib al-Makhluqat.
