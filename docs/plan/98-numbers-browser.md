@@ -184,6 +184,26 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
 
 - 8 December 2026 — requested by the founder in chat; plan approved with the decisions:
   new `figure` class; research in parallel and continuously. Phase 0 written.
+- 8 December 2026 — Continuous research programme begun (founder's instruction, same day):
+  research round 1 on the founder's Mac browser with Gemini produced ~60 sourced leads across
+  all nine sections (compiled in `docs/delegation/numbers-leads.md`); ChatGPT not queried that
+  round because its composer held another lane's unsent draft — the founder's tab-protection
+  rule binds and the round is deferred. Three batches landed from the leads (commits in the lane
+  history): batch 1 — seventeen Qur'an-internal counts each verified programmatically against
+  the frozen Tanzil text before writing (the prophets' names: Musa 136, Ibrahim 69, Yusuf 27,
+  Adam 25, Isa 25, Maryam 34; the 29 muqatta'at suras; the 11-letter longest word; al-Baqara 286
+  and al-Kawthar 3; the six animal-named suras; the stated time-spans of the wonders band);
+  batch 2 — eleven records of the Prophet's decade from Zad al-Ma'ad and the sira (27 ghazawat
+  with the 25/29 variants, the nine combats, the ~60 saraya, Badr 314, Uhud 700, the martyrs'
+  65/70, the 10,000 of the conquest, Hunayn's 12,000, Tabuk's 30,000 flagged as chroniclers'
+  exaggeration, seven children, eleven wives); batch 3 — al-Bukhari's 2,602 with the repetition
+  variants and his 600,000 sifted corpus, the 2012 Hajj peak of 3,161,573 on the official count,
+  the mushaf's fifteen lines. Verification discipline proven in both directions: Nuh's count
+  failed verification against the frozen text (33, not the popular 40+) and the 2020 COVID Hajj
+  figure was dropped for irreconcilable sources — both stay leads, never padded. 46 figure
+  records total. The full gate chain (validate → build → test → coverage) running at this
+  entry's writing.
+
 - 8 December 2026 — Phase 1 skeleton and pilot landed locally (commits `3898c6bdd11`,
   `54abbe7f17d`, `b8eaa7e7cd4`, `9754176ba4f`; not pushed): the `figure` class — schema,
   validation (`scripts/figures.ts` coherence rules: exactly one of value / value_min+max;

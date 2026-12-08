@@ -191,3 +191,22 @@ which must not be disturbed — the founder's tab-protection rule.
 - Gemini round completed 8 December 2026; the leads above carry their named sources but each
   must still be verified against the source before a record is written.
 - ChatGPT round pending (composer occupied by another lane's draft; retry when free).
+
+
+## Batch landings (8 December 2026)
+
+From round-1 leads, verified and landed:
+- batch 1 (17 records): prophet-name counts verified exactly against the frozen Tanzil text
+  (musa/ibrahim/yusuf/adam/isa/maryam), muqattaat-suras, longest-word, baqara/kawthar lengths,
+  animal-suras, and the stated time-spans (cave 309/300, noah 950, ruined town 100, qadr 1000,
+  ascent 50000, reckoning 1000)
+- batch 2 (11 records): prophet-ghazawat + variants, ghazawat-combat, saraya + variant,
+  badr/uhud/conquest/hunayn/tabuk army numbers, uhud-martyrs + variant, children, wives —
+  new source record `source/zad-al-maad-ibn-al-qayyim`
+- batch 3 (4 records): bukhari-hadith-count + variants, bukhari-sifted-narrations,
+  hajj-pilgrims-2012, mushaf-madinah-lines — new source record `source/gastat-hajj-statistics`
+
+Dropped at verification (stay leads, never padded): Nuh's name count (frozen text gives 33
+in bare+clitic counting vs the popular 43); the 2020 COVID Hajj figure (1,000 vs 10,000
+incompatible across sources); the 2,699 Allah count (frozen-text counting gives 2,265 bare /
+2,650 with clitics — the concordance methodology needs pinning down before writing).
