@@ -1,0 +1,60 @@
+id: figure/bukhari-sifted-narrations
+class: figure
+label:
+  ar: ما انتقى منه البخاري صحيحه
+  en: The narrations al-Bukhari sifted his Sahih from
+  ur: جن احادیث میں سے بخاری نے صحیح چنی
+  fr: Les récits parmi lesquels al-Bukhari choisit son Sahih
+  es: Los relatos entre los que al-Bujari escogió su Sahih
+  tr: Buhari'nin Sahih'ini seçtiği rivayetler
+  id: Riwayat-riwayat yang disaring al-Bukhari untuk Sahihnya
+summary:
+  ar: 'قال البخاري عن كتابه: ألّفته من نحو ستمئة ألف حديث — فصار العدد في ذهن الناس ميزان الانتقاء: صحيحان وستمئة ألف، في كل ألف حديث
+    لم يقع الاختيار إلا على أربعة.'
+  en: 'Al-Bukhari said of his book: I composed it from about six hundred thousand hadiths — and the number became in people''s minds
+    the measure of his sifting: of every thousand circulating hadiths, only some four were chosen.'
+  ur: 'بخاری نے اپنی کتاب کے بارے میں کہا: اسے تقریباً چھ لاکھ احادیث میں سے مرتب کیا — یہی عدد لوگوں کے ذہن میں انتخاب کا پیمانہ بن
+    گیا: ہر ہزار احادیث میں سے محض چار چنی گئیں۔'
+  fr: 'Al-Bukhari dit de son livre : je l''ai composé d''environ six cent mille hadiths — et ce nombre devint dans les esprits la mesure
+    de sa sélection : sur mille hadiths en circulation, quatre à peine furent retenus.'
+  es: 'Al-Bujari dijo de su libro: lo compuse de unos seiscientos mil hadices — y la cifra se convirtió en la medida de su criba: de
+    cada mil hadices en circulación, apenas unos cuatro fueron elegidos.'
+  tr: 'Buhari kitabı için şöyle demiştir: onu yaklaşık altı yüz bin hadisten derledim — bu sayı onun elemeyinin ölçüsü oldu: dolaşımdaki
+    her bin hadisten ancak dört kadarı seçildi.'
+  id: 'Al-Bukhari berkata tentang kitabnya: aku menyusunnya daripada hampir enam ratus ribu hadis — angka itu menjadi ukuran penapisannya:
+    daripada setiap seribu hadis yang beredar, hanya sekitar empat yang terpilih.'
+unit:
+  ar: حديثًا
+  en: hadiths
+  ur: احادیث
+  fr: hadiths
+  es: hadices
+  tr: hadis
+  id: hadis
+nature: estimate
+counted:
+  label:
+    ar: الأحاديث المتداولة التي انتقى منها
+    en: the circulating narrations he selected from
+    ur: وہ رائج احادیث جن میں سے انہوں نے انتخاب کیا
+    fr: les récits en circulation parmi lesquels il choisit
+    es: los relatos en circulación entre los que seleccionó
+    tr: içinden seçim yaptığı dolaşımdaki rivayetler
+    id: riwayat yang beredar yang menjadi bahan pilihannya
+  about:
+  - work/bukhari-encyclopedia
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/fath-al-bari
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch3-2026-12-08
+  source: numbers lane batch 3 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 600000

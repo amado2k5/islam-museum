@@ -1,0 +1,60 @@
+id: figure/mushaf-madinah-lines
+class: figure
+label:
+  ar: أسطر صفحة مصحف المدينة
+  en: The lines of the Medina mushaf page
+  ur: مصحف مدینہ کے صفحے کی سطریں
+  fr: Les lignes de la page du mushaf de Médine
+  es: Las líneas de la página del mushaf de Medina
+  tr: Medine mushfı sayfasının satırları
+  id: Baris halaman mushaf Madinah
+summary:
+  ar: خمسة عشر سطرًا في كل صفحة من مصحف المدينة الذي خطه عثمان طه — صُفّت عليه الأجزاء فجاء كل جزء في عشرين صفحة تمامًا، وتنتهي كل صفحة
+    عند تمام آية.
+  en: Fifteen lines in every page of the Medina mushaf handwritten by Uthman Taha — the parts are composed upon it so that each juz'
+    occupies exactly twenty pages and every page ends at the end of a verse.
+  ur: عثمان طہہ کے ہاتھ کے لکھے مصحف مدینہ کے ہر صفحے میں پندرہ سطریں ہیں — اجزاء اسی پر مرتب کیے گئے کہ ہر جزء بالکل بیس صفحوں میں
+    آتا ہے اور ہر صفحہ آیت کے اختتام پر تمام ہوتا ہے۔
+  fr: Quinze lignes à chaque page du mushaf de Médine calligraphié par Uthman Taha — les parties y sont composées de sorte que chaque
+    juz' occupe exactement vingt pages et que chaque page s'achève à la fin d'un verset.
+  es: Quince líneas en cada página del mushaf de Medina caligrafiado por Uthman Taha — las partes se componen sobre él de modo que cada
+    yuz' ocupa exactamente veinte páginas y cada página termina al final de un versículo.
+  tr: Osman Taha'nın hatıyla yazılan Medine mushfının her sayfasında on beş satır vardır — cüzler öyle dizilmiştir ki her cüz tam yirmi
+    sayfa tutar ve her sayfa bir ayetin sonunda biter.
+  id: Lima belas baris pada setiap halaman mushaf Madinah tulisan Uthman Taha — juzuk-juzuk disusun di atasnya sehingga setiap juzuk
+    menempati tepat dua puluh halaman dan setiap halaman berakhir pada penghujung ayat.
+unit:
+  ar: سطرًا
+  en: lines
+  ur: سطریں
+  fr: lignes
+  es: líneas
+  tr: satır
+  id: baris
+nature: exact
+counted:
+  label:
+    ar: أسطر صفحات المصحف المطبوع
+    en: the lines of the printed mushaf's pages
+    ur: مطبوعہ مصحف کے صفحات کی سطریں
+    fr: les lignes des pages du mushaf imprimé
+    es: las líneas de las páginas del mushaf impreso
+    tr: matbu mushafın sayfa satırları
+    id: baris halaman mushaf cetakan
+  about:
+  - object/mushaf-uthman-taha
+tags:
+- numbers-browser
+- numbers-quran-through-time
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch3-2026-12-08
+  source: numbers lane batch 3 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 15
