@@ -26,6 +26,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four Hamasa poem pages: Abu Kabir al-Hudhali's kamil verses on the lam rhyme, al-Ahwas's kamil verses on the nun rhyme, al-Fadl ibn al-Abbas's basit verses addressed to the Umayyads and al-Harith ibn Wa'la's kamil verses on his people's killing of his brother.
 - Four work pages: al-Shatibiyya (al-Shatibi's poem on the seven readings and its seven readers) and three Hamasa poems (al-Samaw'al's 'If a man's honour', al-Tirimmah's lam-rhyme verses and al-Ashtar al-Nakha'i's sin-rhyme verses).
 - Four war pages: the Serbian–Ottoman wars (1352–1913), the Ottoman–Venetian war of 1423–1430, the Russo-Turkish war of 1828–1829 and the Anglo-Turkish war of 1807–1809 with its Alexandria attempt.
 - Four event pages: Kalamata 1685 (the Venetian victory in the Morean War), Lugos 1695 (the Ottoman victory over Austria in Transylvania), Lwow 1695 (the Polish victory over the Tatars) and the Morean War itself (1684–1699, Venice's seizure of the Peloponnese and its later recovery).
