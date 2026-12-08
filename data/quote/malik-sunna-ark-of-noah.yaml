@@ -1,0 +1,69 @@
+id: quote/malik-sunna-ark-of-noah
+class: quote
+label:
+  ar: السنة مثل سفينة نوح
+  en: The Sunna is like Noah's ark
+  ur: سنت نوح کی کشتی کی مانند ہے
+  fr: La Sunna est comme l'arche de Noé
+  es: La Sunna es como el arca de Noé
+  tr: 'Sünnet Nuh''un gemisi gibidir: binen kurtulur'
+  id: 'Sunah itu seperti bahtera Nuh: siapa menaikinya selamat'
+summary:
+  ar: 'قول منسوب إلى مالك بن أنس: «السنة مثل سفينة نوح».'
+  en: 'A saying attributed to Malik ibn Anas: “The Sunna is like Noah''s ark”.'
+  ur: 'مالک بن انس سے منسوب قول: «سنت نوح کی کشتی کی مانند ہے».'
+  fr: 'Parole attribuée à Malik ibn Anas : « La Sunna est comme l''arche de Noé ».'
+  es: 'Dicho atribuido a Málik ibn Anas: «La Sunna es como el arca de Noé».'
+  tr: 'Malik bin Enes atfedilen söz: “Sünnet Nuh''un gemisi gibidir: binen kurtulur”.'
+  id: 'Perkataan yang dinisbahkan kepada Malik bin Anas: “Sunah itu seperti bahtera Nuh: siapa menaikinya selamat”.'
+text:
+  original:
+    lang: ar
+    text: السنة مثل سفينة نوح، من ركبها نجا ومن تخلف عنها غرق
+  translations:
+    en:
+      text: 'The Sunna is like Noah''s ark: whoever boards it is saved, and whoever falls behind it drowns'
+      license: AI-GENERATED
+    ur:
+      text: 'سنت نوح کی کشتی کی مانند ہے: جو اس پر سوار ہوا نجات پا گیا اور جو پیچھے رہ گیا ڈوب گیا'
+      license: AI-GENERATED
+    fr:
+      text: 'La Sunna est comme l''arche de Noé : qui y monte est sauvé, qui reste en arrière se noie'
+      license: AI-GENERATED
+    es:
+      text: 'La Sunna es como el arca de Noé: quien sube a ella se salva y quien se queda atrás se ahoga'
+      license: AI-GENERATED
+    tr:
+      text: 'Sünnet Nuh''un gemisi gibidir: binen kurtulur, geride kalan boğulur'
+      license: AI-GENERATED
+    id:
+      text: 'Sunah itu seperti bahtera Nuh: siapa menaikinya selamat, siapa tertinggal tenggelam'
+      license: AI-GENERATED
+attributions:
+- entity: person/malik-ibn-anas
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: تشبيهه لزوم السنة بسفينة نوح
+    en: His comparison of holding to the Sunna to boarding the ark
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Malik ibn Anas
+  form: verbatim
+  excerpt: من ركبها نجا ومن تخلف عنها غرق
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — the ark comparison
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-malik-2026-12-07
+status:
+  review: draft

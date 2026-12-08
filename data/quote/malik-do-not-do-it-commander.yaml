@@ -1,0 +1,69 @@
+id: quote/malik-do-not-do-it-commander
+class: quote
+label:
+  ar: يا أمير المؤمنين
+  en: O Commander of the Faithful
+  ur: اے امیر المومنین! ایسا نہ کریں
+  fr: Ô Commandeur des Croyants
+  es: ¡Comandante de los Creyentes! No lo hagas
+  tr: Ey müminlerin emiri! Bunu yapma
+  id: Wahai Amirul Mukminin
+summary:
+  ar: 'قول منسوب إلى مالك بن أنس: «يا أمير المؤمنين».'
+  en: 'A saying attributed to Malik ibn Anas: “O Commander of the Faithful”.'
+  ur: 'مالک بن انس سے منسوب قول: «اے امیر المومنین! ایسا نہ کریں».'
+  fr: 'Parole attribuée à Malik ibn Anas : « Ô Commandeur des Croyants ».'
+  es: 'Dicho atribuido a Málik ibn Anas: «¡Comandante de los Creyentes! No lo hagas».'
+  tr: 'Malik bin Enes atfedilen söz: “Ey müminlerin emiri! Bunu yapma”.'
+  id: 'Perkataan yang dinisbahkan kepada Malik bin Anas: “Wahai Amirul Mukminin”.'
+text:
+  original:
+    lang: ar
+    text: يا أمير المؤمنين، لا تفعل؛ فإن أصحاب رسول الله تفرقوا في الأمصار وقد أخذ كل أهل بلد ما ورد عليهم
+  translations:
+    en:
+      text: O Commander of the Faithful, do not do it; for the companions of the Messenger of Allah dispersed among the garrison towns, and the people of each town have taken what reached them
+      license: AI-GENERATED
+    ur:
+      text: اے امیر المومنین! ایسا نہ کریں؛ رسول اللہ کے صحابہ مختلف شہروں میں بکھر گئے ہیں اور ہر شہر کے لوگوں نے وہی اختیار کیا جو ان تک پہنچا
+      license: AI-GENERATED
+    fr:
+      text: Ô Commandeur des Croyants, ne le fais pas ; les compagnons du Messager d'Allah se sont dispersés dans les provinces, et les gens de chaque ville ont pris ce qui leur est parvenu
+      license: AI-GENERATED
+    es:
+      text: ¡Comandante de los Creyentes! No lo hagas; los compañeros del Mensajero de Alá se dispersaron por las provincias y la gente de cada ciudad adoptó lo que les llegó
+      license: AI-GENERATED
+    tr:
+      text: Ey müminlerin emiri! Bunu yapma; Resulullah'ın ashabı beldelere dağıldı ve her belde halkı kendisine ulaşanı aldı
+      license: AI-GENERATED
+    id:
+      text: Wahai Amirul Mukminin, jangan lakukan itu; para sahabat Rasulullah telah tersebar di berbagai negeri dan penduduk tiap negeri mengambil apa yang sampai kepada mereka
+      license: AI-GENERATED
+attributions:
+- entity: person/malik-ibn-anas
+  standing: traditional
+  confidence: medium
+  rank: 5
+  sources:
+  - source/tarikh-baghdad-khatib
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: كلامه للمنصور حين أراد إلزام الناس بالموطأ
+    en: To al-Mansur when he wished to impose the Muwatta on all the provinces
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the account of al-Mansur and the Muwatta
+  form: verbatim
+  excerpt: فإن أصحاب رسول الله تفرقوا في الأمصار
+sources:
+- source/tarikh-baghdad-khatib
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — refusing the imposed Muwatta
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-malik-2026-12-07
+status:
+  review: draft
