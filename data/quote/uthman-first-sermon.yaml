@@ -1,0 +1,77 @@
+id: quote/uthman-first-sermon
+class: quote
+label:
+  ar: إنما بعث الله محمداً بالحق، وأنزل عليه الكتاب
+  en: Allah sent Muhammad with the truth
+  ur: اللہ نے محمد کو حق کے ساتھ بھیجا اور
+  fr: Allah a envoyé Muhammad avec la vérité
+  es: Alá envió a Muhammad con la verdad e hizo
+  tr: Allah Muhammed'i hak ile gönderdi ve ona Kitab'ı indirdi
+  id: Allah mengutus Muhammad dengan kebenaran dan menurunkan kepadanya Kitab
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «إنما بعث الله محمداً بالحق، وأنزل عليه الكتاب».'
+  en: 'A saying attributed to Uthman ibn Affan: “Allah sent Muhammad with the truth”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «اللہ نے محمد کو حق کے ساتھ بھیجا اور».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Allah a envoyé Muhammad avec la vérité ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «Alá envió a Muhammad con la verdad e hizo».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Allah Muhammed''i hak ile gönderdi ve ona Kitab''ı indirdi”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Allah mengutus Muhammad dengan kebenaran dan menurunkan kepadanya Kitab”.'
+text:
+  original:
+    lang: ar
+    text: إنما بعث الله محمداً بالحق، وأنزل عليه الكتاب
+  translations:
+    en:
+      text: Allah sent Muhammad with the truth and sent down upon him the Book
+      license: AI-GENERATED
+    ur:
+      text: اللہ نے محمد کو حق کے ساتھ بھیجا اور اس پر کتاب نازل کی
+      license: AI-GENERATED
+    fr:
+      text: Allah a envoyé Muhammad avec la vérité et a fait descendre sur lui le Livre
+      license: AI-GENERATED
+    es:
+      text: Alá envió a Muhammad con la verdad e hizo descender sobre él el Libro
+      license: AI-GENERATED
+    tr:
+      text: Allah Muhammed'i hak ile gönderdi ve ona Kitab'ı indirdi
+      license: AI-GENERATED
+    id:
+      text: Allah mengutus Muhammad dengan kebenaran dan menurunkan kepadanya Kitab
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: medium
+  rank: 8
+  sources:
+  - source/tabaqat-ibn-sad
+  - source/tarikh-al-tabari
+delivery:
+  mode: sermon
+  date:
+    edtf: '0644'
+    hijri: '0023'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: مطلع خطبته الأولى بعد بيعته
+    en: Opening of his first sermon after the pledge
+attestations:
+- source: source/tabaqat-ibn-sad
+  locator: the biography of Uthman, his first address
+  form: verbatim
+  excerpt: بعث الله محمداً بالحق
+sources:
+- source/tabaqat-ibn-sad
+- source/tarikh-al-tabari
+provenance:
+  layer: own-research
+  source: source/tabaqat-ibn-sad and source/tarikh-al-tabari — first sermon
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

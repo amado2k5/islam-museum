@@ -1,0 +1,77 @@
+id: quote/uthman-shirt-of-caliphate
+class: quote
+label:
+  ar: لن أخلع قميصاً ألبسنيه الله عز وجل
+  en: I will not take off a shirt that Allah
+  ur: میں وہ قمیص نہیں اتاروں گا جو اللہ عزوجل
+  fr: Je n'ôterai pas une chemise dont Allah le Très-Haut
+  es: No me quitaré una camisa con la que me
+  tr: Allah'ın bana giydirdiği gömleği çıkarmam
+  id: Aku tidak akan melepaskan baju yang Allah telah pakaikan
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «لن أخلع قميصاً ألبسنيه الله عز وجل».'
+  en: 'A saying attributed to Uthman ibn Affan: “I will not take off a shirt that Allah”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «میں وہ قمیص نہیں اتاروں گا جو اللہ عزوجل».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Je n''ôterai pas une chemise dont Allah le Très-Haut ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «No me quitaré una camisa con la que me».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Allah''ın bana giydirdiği gömleği çıkarmam”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Aku tidak akan melepaskan baju yang Allah telah pakaikan”.'
+text:
+  original:
+    lang: ar
+    text: لن أخلع قميصاً ألبسنيه الله عز وجل
+  translations:
+    en:
+      text: I will not take off a shirt that Allah Almighty has clothed me in
+      license: AI-GENERATED
+    ur:
+      text: میں وہ قمیص نہیں اتاروں گا جو اللہ عزوجل نے مجھے پہنائی ہے
+      license: AI-GENERATED
+    fr:
+      text: Je n'ôterai pas une chemise dont Allah le Très-Haut m'a revêtu
+      license: AI-GENERATED
+    es:
+      text: No me quitaré una camisa con la que me ha vestido Alá el Todopoderoso
+      license: AI-GENERATED
+    tr:
+      text: Allah'ın bana giydirdiği gömleği çıkarmam
+      license: AI-GENERATED
+    id:
+      text: Aku tidak akan melepaskan baju yang Allah telah pakaikan kepadaku
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources:
+  - source/tarikh-al-tabari
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: spoken
+  date:
+    edtf: '0656'
+    hijri: '0035'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: رده على طالبين خلعه في الحصار
+    en: His reply to those demanding his abdication during the siege
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 35 AH, the siege dialogue
+  form: verbatim
+  excerpt: لن أخلع قميصاً ألبسنيه الله
+sources:
+- source/tarikh-al-tabari
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari and source/al-bidaya-wal-nihaya — refusal to abdicate
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

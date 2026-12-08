@@ -1,0 +1,77 @@
+id: quote/uthman-bir-ruma-army-of-usra
+class: quote
+label:
+  ar: أنشدكم الله ألستم تعلمون أن رسول الله قال
+  en: I adjure you by Allah
+  ur: میں تمھیں اللہ کی قسم دے کر پوچھتا ہوں
+  fr: Je vous adjure par Allah
+  es: Os conjuro por Alá
+  tr: Sizi Allah'a yemin verdirerek soruyorum
+  id: Aku bersumpah demi Allah bertanya kepada kalian
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «أنشدكم الله ألستم تعلمون أن رسول الله قال».'
+  en: 'A saying attributed to Uthman ibn Affan: “I adjure you by Allah”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «میں تمھیں اللہ کی قسم دے کر پوچھتا ہوں».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Je vous adjure par Allah ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «Os conjuro por Alá».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Sizi Allah''a yemin verdirerek soruyorum”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Aku bersumpah demi Allah bertanya kepada kalian”.'
+text:
+  original:
+    lang: ar
+    text: 'أنشدكم الله ألستم تعلمون أن رسول الله قال: من حفر بئر رومة فله الجنة، فحفرتها، ومن جهز جيش العسرة فله الجنة فجهزته'
+  translations:
+    en:
+      text: 'I adjure you by Allah: do you not know that the Messenger of Allah said, “Whoever digs the well of Ruma will have Paradise,” and I dug it, and “Whoever equips the Army of Hardship will have Paradise,” and I equipped it?'
+      license: AI-GENERATED
+    ur:
+      text: 'میں تمھیں اللہ کی قسم دے کر پوچھتا ہوں: کیا تم نہیں جانتے کہ رسول اللہ نے فرمایا جس نے رومہ کا کنواں کھودا اس کے لیے جنت ہے تو میں نے کھودا، اور جس نے لشکر عسرہ کو سجایا اس کے لیے جنت ہے تو میں نے سجایا؟'
+      license: AI-GENERATED
+    fr:
+      text: 'Je vous adjure par Allah : ne savez-vous pas que le Messager d''Allah a dit « Qui creusera le puits de Ruma aura le Paradis » et je l''ai creusé, et « Qui équipera l''armée de la détresse aura le Paradis » et je l''ai équipée ?'
+      license: AI-GENERATED
+    es:
+      text: 'Os conjuro por Alá: ¿no sabéis que el Mensajero de Alá dijo «Quien cave el pozo de Ruma tendrá el Paraíso» y yo lo cavé, y «Quien equipe al Ejército de la Angustia tendrá el Paraíso» y yo lo equipé?'
+      license: AI-GENERATED
+    tr:
+      text: 'Sizi Allah''a yemin verdirerek soruyorum: Resulullah''ın ''Rume kuyusunu kazana cennet vardır'' dediğini ve onu benim kazdığımı, ''Usre ordusunu donatana cennet vardır'' dediğini ve onu benim donattığımı bilmiyor musunuz?'
+      license: AI-GENERATED
+    id:
+      text: 'Aku bersumpah demi Allah bertanya kepada kalian: tidakkah kalian tahu bahwa Rasulullah bersabda, ''Barangsiapa menggali sumur Rumah, baginya surga,'' maka aku menggalinya, dan ''Barangsiapa memperlengkapi pasukan Usrah, baginya surga,'' maka aku memperlengkapinya?'
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: high
+  rank: 2
+  sources:
+  - source/tarikh-al-tabari
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: sermon
+  date:
+    edtf: '0656'
+    hijri: '0035'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: خطبته من فوق البيت يوم الدار
+    en: His address from the rooftop to the besiegers on the Day of the House
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 35 AH, Uthman's address to the besiegers
+  form: verbatim
+  excerpt: من حفر بئر رومة فله الجنة
+sources:
+- source/tarikh-al-tabari
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari and source/al-bidaya-wal-nihaya — the Day of the House address
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,77 @@
+id: quote/uthman-not-first-to-shed-blood
+class: quote
+label:
+  ar: لست بأول من يحل كفاً عن قتل
+  en: I will not be the first to loosen a
+  ur: میں وہ پہلا شخص نہیں ہوں گا جو قتل
+  fr: Je ne serai pas le premier à délier une
+  es: No seré el primero en soltar una mano para
+  tr: Öldürmek için el çözen ilk kişi olmayacağım
+  id: Aku tidak akan menjadi orang pertama yang membolehkan tangannya
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «لست بأول من يحل كفاً عن قتل».'
+  en: 'A saying attributed to Uthman ibn Affan: “I will not be the first to loosen a”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «میں وہ پہلا شخص نہیں ہوں گا جو قتل».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Je ne serai pas le premier à délier une ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «No seré el primero en soltar una mano para».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Öldürmek için el çözen ilk kişi olmayacağım”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Aku tidak akan menjadi orang pertama yang membolehkan tangannya”.'
+text:
+  original:
+    lang: ar
+    text: لست بأول من يحل كفاً عن قتل
+  translations:
+    en:
+      text: I will not be the first to loosen a hand for killing
+      license: AI-GENERATED
+    ur:
+      text: میں وہ پہلا شخص نہیں ہوں گا جو قتل کے لیے ہاتھ کھولے
+      license: AI-GENERATED
+    fr:
+      text: Je ne serai pas le premier à délier une main pour tuer
+      license: AI-GENERATED
+    es:
+      text: No seré el primero en soltar una mano para matar
+      license: AI-GENERATED
+    tr:
+      text: Öldürmek için el çözen ilk kişi olmayacağım
+      license: AI-GENERATED
+    id:
+      text: Aku tidak akan menjadi orang pertama yang membolehkan tangannya untuk membunuh
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: medium
+  rank: 9
+  sources:
+  - source/tarikh-al-tabari
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: spoken
+  date:
+    edtf: '0656'
+    hijri: '0035'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: امتناعه عن مقاتلة المحاصرين يوم الدار
+    en: His refusal to fight the besiegers on the Day of the House
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 35 AH, the siege dialogue
+  form: verbatim
+  excerpt: لست بأول من يحل كفاً عن قتل
+sources:
+- source/tarikh-al-tabari
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari and source/al-bidaya-wal-nihaya — refusal of armed defense
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft
