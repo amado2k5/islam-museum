@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Changed
+- Four place pages rewritten from their sources: Yanbu (the Red Sea port and Yaqut's entries on Wadi Yanbu, Yalil and Jabal Yanbu), Safad (the Frankish fortress, Saladin, al-Mu'azzam Isa and the Mamluk province, plus Yaqut's description), Tokat and Manisa (their iDAI gazetteer records).
 - Two place pages rewritten from their sources: Khiwan (the fortress and its two pools, Yaqut's geography and the idol Yaghuth kept there) and Sarajevo (the Ottoman foundation and the Gazi Husrev-beg Mosque, with the iDAI gazetteer record).
 - Two machine translations rewritten in native Arabic: the conquest of Rhodes (Mu'awiya's sending of Janada, the island's fertility, the seven-year garrison and Yazid's order to demolish the fort, with Mujahid teaching there) and the farewell visit to the Uhud martyrs (the prayer over them and the Prophet's words from the minbar).
 - Yazid ibn Hatim's Ifriqiya page is rewritten in native Arabic from al-Baladhuri: al-Mansur's escort to Jerusalem, the killing of Abu Khatim at Batr Iblis, and the succession through Rawh and al-Fadl ibn Rawh.
