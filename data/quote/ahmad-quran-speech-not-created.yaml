@@ -1,0 +1,78 @@
+id: quote/ahmad-quran-speech-not-created
+class: quote
+label:
+  ar: القرآن كلام الله غير مخلوق
+  en: The Qur'an is the speech of Allah
+  ur: قرآن اللہ کا کلام ہے، مخلوق نہیں
+  fr: Le Coran est la parole d'Allah
+  es: El Corán es la palabra de Alá
+  tr: Kur'an Allah'ın kelamıdır
+  id: Al-Qur'an adalah kalam Allah
+summary:
+  ar: 'قول منسوب إلى أحمد بن حنبل: «القرآن كلام الله غير مخلوق».'
+  en: 'A saying attributed to Ahmad ibn Hanbal: “The Qur''an is the speech of Allah”.'
+  ur: 'احمد بن حنبل سے منسوب قول: «قرآن اللہ کا کلام ہے، مخلوق نہیں».'
+  fr: 'Parole attribuée à Ahmad ibn Hanbal : « Le Coran est la parole d''Allah ».'
+  es: 'Dicho atribuido a Áhmad ibn Hanbal: «El Corán es la palabra de Alá».'
+  tr: 'Ahmed bin Hanbel atfedilen söz: “Kur''an Allah''ın kelamıdır”.'
+  id: 'Perkataan yang dinisbahkan kepada Ahmad bin Hanbal: “Al-Qur''an adalah kalam Allah”.'
+text:
+  original:
+    lang: ar
+    text: القرآن كلام الله غير مخلوق
+  translations:
+    en:
+      text: The Qur'an is the speech of Allah, not created
+      license: AI-GENERATED
+    ur:
+      text: قرآن اللہ کا کلام ہے، مخلوق نہیں
+      license: AI-GENERATED
+    fr:
+      text: Le Coran est la parole d'Allah, non créée
+      license: AI-GENERATED
+    es:
+      text: El Corán es la palabra de Alá, no creada
+      license: AI-GENERATED
+    tr:
+      text: Kur'an Allah'ın kelamıdır, mahluk değildir
+      license: AI-GENERATED
+    id:
+      text: Al-Qur'an adalah kalam Allah, bukan makhluk
+      license: AI-GENERATED
+attributions:
+- entity: person/ahmad-ibn-hanbal
+  standing: traditional
+  confidence: high
+  rank: 3
+  sources:
+  - source/siyar-alam-nubala
+  - source/dhayl-tabaqat-hanabila-faqi-v2
+delivery:
+  mode: spoken
+  date:
+    edtf: "0833"
+    hijri: "0218"
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/baghdad
+  event: event/mihna-of-the-quran
+  occasion:
+    ar: قوله الثابت أيام المحنة
+    en: The stance he held through the Mihna
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Ahmad ibn Hanbal, the Mihna
+  form: verbatim
+  excerpt: غير مخلوق
+sources:
+- source/siyar-alam-nubala
+- source/dhayl-tabaqat-hanabila-faqi-v2
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — the Mihna stance
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ahmad-2026-12-07
+status:
+  review: draft

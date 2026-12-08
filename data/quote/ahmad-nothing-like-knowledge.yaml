@@ -1,0 +1,69 @@
+id: quote/ahmad-nothing-like-knowledge
+class: quote
+label:
+  ar: لا يعدل العلم شيء لمن صلحت نيته
+  en: Nothing equals knowledge for the one whose intention is
+  ur: علم کے برابر کچھ نہیں اس کے لیے جس
+  fr: Rien n'égale le savoir pour celui dont l'intention est
+  es: Nada se compara al conocimiento para quien tiene una
+  tr: Niyeti doğru olan kimse için ilmin dengi yoktur
+  id: Tidak ada yang menyamai ilmu bagi orang yang lurus
+summary:
+  ar: 'قول منسوب إلى أحمد بن حنبل: «لا يعدل العلم شيء لمن صلحت نيته».'
+  en: 'A saying attributed to Ahmad ibn Hanbal: “Nothing equals knowledge for the one whose intention is”.'
+  ur: 'احمد بن حنبل سے منسوب قول: «علم کے برابر کچھ نہیں اس کے لیے جس».'
+  fr: 'Parole attribuée à Ahmad ibn Hanbal : « Rien n''égale le savoir pour celui dont l''intention est ».'
+  es: 'Dicho atribuido a Áhmad ibn Hanbal: «Nada se compara al conocimiento para quien tiene una».'
+  tr: 'Ahmed bin Hanbel atfedilen söz: “Niyeti doğru olan kimse için ilmin dengi yoktur”.'
+  id: 'Perkataan yang dinisbahkan kepada Ahmad bin Hanbal: “Tidak ada yang menyamai ilmu bagi orang yang lurus”.'
+text:
+  original:
+    lang: ar
+    text: لا يعدل العلم شيء لمن صلحت نيته
+  translations:
+    en:
+      text: Nothing equals knowledge for the one whose intention is sound
+      license: AI-GENERATED
+    ur:
+      text: علم کے برابر کچھ نہیں اس کے لیے جس کی نیت درست ہو
+      license: AI-GENERATED
+    fr:
+      text: Rien n'égale le savoir pour celui dont l'intention est droite
+      license: AI-GENERATED
+    es:
+      text: Nada se compara al conocimiento para quien tiene una intención recta
+      license: AI-GENERATED
+    tr:
+      text: Niyeti doğru olan kimse için ilmin dengi yoktur
+      license: AI-GENERATED
+    id:
+      text: Tidak ada yang menyamai ilmu bagi orang yang lurus niatnya
+      license: AI-GENERATED
+attributions:
+- entity: person/ahmad-ibn-hanbal
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  place: place/baghdad
+  occasion:
+    ar: قوله في فضل العلم بصلاح النية
+    en: On knowledge being unmatched when the intention is right
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Ahmad ibn Hanbal
+  form: verbatim
+  excerpt: لمن صلحت نيته
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — intention and knowledge
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ahmad-2026-12-07
+status:
+  review: draft
