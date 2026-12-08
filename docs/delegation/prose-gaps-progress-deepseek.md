@@ -274,3 +274,12 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-fix-10` (1 page).** Correction of the mistranslated Yazid ibn Hatim campaign page.
 - **8 Dec 2026, packet `deepseek-fix-11` (2 pages).** Corrections of the Rhodes and Uhud-farewell translations.
 - **8 Dec 2026, packet `deepseek-fix-12` (2 pages).** Corrections of the Khiwan and Sarajevo translations.
+- **8 Dec 2026, packet `deepseek-fix-13` (4 pages).** Corrections of the Yanbu, Safad, Tokat and Manisa translations.
+- **8 Dec 2026, packet `deepseek-fix-14` (3 pages).** Corrections of the Gibraltar, Muscat and Gelibolu translations.
+- **8 Dec 2026, packet `deepseek-work-15` (4 work pages).** Substantive works found deeper in the queue.
+- **8 Dec 2026, packet `deepseek-work-16` (4 work pages).** Astronomy, Qur'anic lexicography and two medical works.
+- **8 Dec 2026, packet `deepseek-work-17` (4 work pages).** Lexicography, kalam, chemistry and sira.
+- **8 Dec 2026, packet `deepseek-work-18` (4 work pages).** Four works of Muhammad Bakhit al-Muti'i from the al-Azhar register.
+- **8 Dec 2026, packet `deepseek-work-19` (4 work pages).** Two al-Muti'i works and two Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-20` (4 work pages).** Four Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-21` (4 work pages).** Four Hassan ibn Thabit satire pieces.
