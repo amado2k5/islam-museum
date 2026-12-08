@@ -217,6 +217,9 @@ export function compile(input: CompileInput): CompileOutput {
   const labels = new Map<Lang, Labels>();
   let scaffolds = 0;
   let fallbacks = 0;
+  /** marks a translation damaged, by language: reported so the records can be mended at their source */
+  const brokenMarks: Record<string, number> = {};
+  const brokenIn = new Set<string>();
   for (const lang of LANGS) {
     const lab: Labels = [];
     for (const id of ids) {
@@ -232,6 +235,7 @@ export function compile(input: CompileInput): CompileOutput {
         const framed = input.stripScaffold(raw, textLang);
         if (framed.scaffold) scaffolds++;
         const c = cleanText(framed.text, labelFor);
+        if (c.broken) { brokenMarks[lang] = (brokenMarks[lang] ?? 0) + c.broken; brokenIn.add(id); }
         for (const x of c.cites) cite(x[1]);
         return { text: c.text, cites: c.cites.filter((x) => input.sources.has(`source/${x[1]}`)) };
       };
@@ -242,9 +246,13 @@ export function compile(input: CompileInput): CompileOutput {
         rt.c = c.cites;
         if (sl) { rt.sl = sl; fallbacks++; }
         const issue = pickText(loc(e.issue) ?? loc(e.question), lang)[0];
-        if (issue) rt.q = cleanText(issue, labelFor).text;
+        if (issue) rt.q = clean(issue, lang).text;
         const attribution = pickText(loc(obj(e.attribution)?.claim), lang)[0];
-        if (attribution) rt.x = clean(attribution, lang).text;
+        if (attribution) {
+          const c3 = clean(attribution, lang);
+          rt.x = c3.text;
+          if (c3.cites.length) rt.xc = c3.cites;
+        }
         const ps: PerspectiveText[] = [];
         for (const raw of Array.isArray(e.perspectives) ? (e.perspectives as Record<string, unknown>[]) : []) {
           const [text] = pickText(loc(raw?.summary), lang);
@@ -256,8 +264,15 @@ export function compile(input: CompileInput): CompileOutput {
         }
         if (ps.length) rt.ps = ps;
       } else {
+        // a wanted record's note is the lane's own working line, in whatever language it was written
         const note = stubOf(id)?.note;
-        if (note) rt.x = note;
+        if (note) {
+          const c = cleanText(note, labelFor);
+          for (const x of c.cites) cite(x[1]);
+          if (c.text) rt.x = c.text;
+          const noteCites = c.cites.filter((x) => input.sources.has(`source/${x[1]}`));
+          if (noteCites.length) rt.xc = noteCites;
+        }
       }
       ct.recs[id] = rt;
     }
@@ -428,6 +443,8 @@ export function compile(input: CompileInput): CompileOutput {
     notPlaced: whyCount,
     scaffoldsStripped: scaffolds,
     summaryFallbacks: fallbacks,
+    brokenMarks,
+    brokenMarkRecords: [...brokenIn].sort(),
     recordsWithoutAnInOceanNeighbour: lonely.length,
     clusters: placed.clusters.length,
   };

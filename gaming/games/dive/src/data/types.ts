@@ -169,6 +169,8 @@ export interface RecordText {
   ps?: PerspectiveText[];
   /** a stub's note, or an invention's attribution claim: short text beside the summary */
   x?: string;
+  /** the citations of that text, as `c` is for the summary */
+  xc?: Cite[];
 }
 export interface ChunkText {
   recs: Record<string, RecordText>;

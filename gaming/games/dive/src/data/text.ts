@@ -8,14 +8,24 @@ import type { Cite, Lang, Localized } from "./types";
 
 /** The same pattern as site/src/lib/graph.ts NEEDS_SOURCE. */
 const NEEDS_SOURCE = /⁦?\(\s*needs_source(?:[^()]|\([^()]*\))*\)⁩?|\bneeds_source\b/g;
-const CITE = /\{cite:\s*([a-z0-9][a-z0-9-]*)\s*([^}]*)\}/g;
+const CITE = /\{cite:([^}]*)\}/g;
+/** What stands inside a sound citation mark: the source's id, then where in the source. */
+const CITE_BODY = /^\s*([a-z0-9][a-z0-9-]*)\s*([^}]*)$/;
 const WIKI = /\[\[([a-z]+\/[a-z0-9-]+)(?:\|([^\]]*))?\]\]/g;
+// A mark that a translation has damaged (a source id it capitalised, a record id it translated) names nothing any
+// more. The museum's plain-text path drops such a citation whole (summaryOf: /\{cite:[^}]*\}/); DIVE does the same,
+// and takes the brackets off a damaged link, keeping the words the sentence needs. The compile report counts them.
+const BROKEN_WIKI = /\[\[([^[]{0,240}?)\]\]/g;
+/** What is left of a mark that was never closed: the opening of a link, or of a citation and the id after it. */
+const STRAY = /\[\[|\]\]|\{cite:[^\s}]*\}?/g;
 
 export interface CleanText {
   text: string;
   cites: Cite[];
   /** records the text links to */
   links: string[];
+  /** marks a translation damaged, taken off without a citation or a link to show for them */
+  broken: number;
 }
 
 /**
@@ -24,10 +34,15 @@ export interface CleanText {
  */
 export function cleanText(raw: string, labelOf: (id: string) => string | undefined): CleanText {
   const links: string[] = [];
+  let broken = 0;
   let s = raw.replace(NEEDS_SOURCE, "");
   s = s.replace(WIKI, (_m, id: string, custom?: string) => {
     links.push(id);
     return custom ?? labelOf(id) ?? id.split("/")[1]!.replace(/-/g, " ");
+  });
+  s = s.replace(BROKEN_WIKI, (_m, inner: string) => {
+    broken++;
+    return inner.includes("|") ? inner.slice(inner.lastIndexOf("|") + 1) : inner;
   });
   // Walk the text once, taking each citation out and noting where it stood.
   const cites: Cite[] = [];
@@ -37,10 +52,25 @@ export function cleanText(raw: string, labelOf: (id: string) => string | undefin
     out += s.slice(last, m.index);
     // the citation follows its sentence: spaces before it belong to the mark, not to the text
     out = out.replace(/[ \t]+$/, "");
-    cites.push([out.length, m[1]!, (m[2] ?? "").trim()]);
+    const body = CITE_BODY.exec(m[1] ?? "");
+    if (body) cites.push([out.length, body[1]!, (body[2] ?? "").trim()]);
+    else broken++;
     last = m.index! + m[0].length;
   }
   out += s.slice(last);
+  if (STRAY.test(out)) {
+    STRAY.lastIndex = 0;
+    // a stray opening before a sound citation would move its offset: move it with the text
+    let shifted = "";
+    let from = 0;
+    for (const m of out.matchAll(STRAY)) {
+      shifted += out.slice(from, m.index);
+      for (const c of cites) if (c[0] > m.index!) c[0] -= Math.min(m[0].length, c[0] - m.index!);
+      from = m.index! + m[0].length;
+      broken++;
+    }
+    out = shifted + out.slice(from);
+  }
   // Tidy the spacing the marks left behind, keeping every offset true.
   // The museum's own two rules (summaryOf): no space before a mark of punctuation, and never two spaces together.
   const tidy = (t: string, marks: Cite[]): string => {
@@ -71,7 +101,7 @@ export function cleanText(raw: string, labelOf: (id: string) => string | undefin
   const lead = text.length - text.trimStart().length;
   text = text.trim();
   for (const c of cites) c[0] = Math.min(text.length, Math.max(0, c[0] - lead));
-  return { text, cites, links };
+  return { text, cites, links, broken };
 }
 
 const LATIN: readonly string[] = ["en", "fr", "es", "tr", "id"];

@@ -31,9 +31,14 @@ const cache = arg("cache", "");
  *  of two edges written for the same pair is kept. Scripture, media and the classes of other front doors are not read. */
 const READ: readonly string[] = ["person", "group", "polity", "event", "period", "journey", "place", "building", "object", "work", "concept", "language", "practice", "question", "invention", "sport"];
 
+// The parser builds every string out of pieces of the file's text, and each piece keeps the whole text (and the
+// parser's working copies of it) alive: the 42,683 records and 13,165 sources of 8 December 2026 held 4 GB that
+// way, past Node's default heap, and the compile stopped with "heap out of memory" on a 128 GB machine. Writing the
+// value out and reading it back leaves plain strings of their own (about 0.7 GB for the same records). The values
+// are the same: the digest of the compiled ocean did not change.
 const yaml = <T>(file: string): T => {
   try {
-    return parse(readFileSync(file, "utf8")) as T;
+    return JSON.parse(JSON.stringify(parse(readFileSync(file, "utf8")))) as T;
   } catch (e) {
     throw new Error(`YAML parse failed in ${file}: ${e instanceof Error ? e.message : e}`);
   }

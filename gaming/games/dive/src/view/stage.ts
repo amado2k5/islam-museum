@@ -1,0 +1,332 @@
+// The stage: the renderer, the sea, the light and the camera of DIVE, and nothing of the museum's records.
+//
+// It is given a floor to stand on (data/terrain.ts) and a camera pose each frame, and draws the ocean. What is in
+// the ocean (landmarks, life, labels) is added to `scene` by the layers that own it; they all share the Medium of
+// view/optics.ts, so everything is lit and fogged by the same water.
+//
+// The order of a frame: the ripples, then the light they focus, then the scene, then (over the finished picture)
+// the shafts of sun in the water, the bloom of the brightest things, the eye's adaptation to the depth, the line
+// of the water on the lens when the camera sits in the surface, and a last pinch of noise so that the long smooth
+// gradients of open water do not band.
+import * as THREE from "three/webgpu";
+import { Fn, Loop, dot, exp, float, getViewPosition, interleavedGradientNoise, max, min, mix, normalize, output, pass, positionWorld, pow, renderOutput, screenCoordinate, screenUV, select, smoothstep, uniform, vec2, vec3, vec4 } from "three/tsl";
+import { bloom } from "three/addons/tsl/display/BloomNode.js";
+import type { Terrain } from "../data/terrain";
+import { Floor } from "./floor";
+import { Medium, WATER, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
+import { Caustics, RippleCascade, causticColour, causticLight } from "./sea";
+import { Backdrop, SeaSurface } from "./surface";
+import type { F, V3 } from "./tsl";
+import { CASCADE_TILE, type SeaState, crestLimit, makeSea, surfaceAt } from "./waves";
+
+export type Tier = "ultra" | "high" | "balanced" | "mobile";
+export interface Quality {
+  tier: Tier;
+  /** most backing-store pixels per CSS pixel */
+  pixelRatio: number;
+  samples: number;
+  rings: number;
+  spokes: number;
+  ripple: number;
+  caustic: number;
+  causticGrid: number;
+  /** steps of the march that draws the shafts of light; 0 for none */
+  shafts: number;
+  cloud: number;
+  bloom: boolean;
+  /** metres of floor drawn round the diver */
+  reach: number;
+}
+export const QUALITY: Record<Tier, Quality> = {
+  ultra: { tier: "ultra", pixelRatio: 2, samples: 4, rings: 440, spokes: 540, ripple: 512, caustic: 1024, causticGrid: 640, shafts: 40, cloud: 4, bloom: true, reach: 520 },
+  high: { tier: "high", pixelRatio: 1.5, samples: 4, rings: 360, spokes: 448, ripple: 256, caustic: 1024, causticGrid: 448, shafts: 28, cloud: 3, bloom: true, reach: 420 },
+  balanced: { tier: "balanced", pixelRatio: 1.25, samples: 2, rings: 260, spokes: 320, ripple: 256, caustic: 512, causticGrid: 288, shafts: 18, cloud: 2, bloom: true, reach: 320 },
+  mobile: { tier: "mobile", pixelRatio: 1, samples: 0, rings: 170, spokes: 200, ripple: 128, caustic: 256, causticGrid: 160, shafts: 0, cloud: 0, bloom: false, reach: 240 },
+};
+
+export interface StageOptions {
+  quality: Quality;
+  seed: number;
+  /** still water effects for people who are unwell with motion: no shafts, no dancing light, a calmer sea */
+  comfort: boolean;
+}
+export interface Pose {
+  x: number;
+  y: number;
+  z: number;
+  /** radians: 0 looks north (−Z), positive turns toward east */
+  yaw: number;
+  /** radians: positive looks up */
+  pitch: number;
+  roll?: number;
+}
+
+const FOV = 62;
+const NEAR = 0.12;
+const FAR = 9000;
+const LUMA = [0.2126, 0.7152, 0.0722] as const;
+
+export class Stage {
+  readonly renderer: THREE.WebGPURenderer;
+  readonly scene = new THREE.Scene();
+  readonly camera = new THREE.PerspectiveCamera(FOV, 1, NEAR, FAR);
+  readonly medium = new Medium();
+  readonly sea: SeaState;
+  readonly floor: Floor;
+  readonly sun = new THREE.DirectionalLight(0xffffff, 1);
+  /** the diver's lamp: lit by the layers above when the water is dark */
+  readonly lamp = new THREE.SpotLight(0xdff2ff, 0, 60, 0.5, 0.6, 1.4);
+  quality: Quality;
+  /** seconds of sea time; the page advances it, a test freezes it */
+  time = 0;
+  private readonly ripples: [RippleCascade, RippleCascade];
+  private readonly caustics: Caustics;
+  private readonly surface: SeaSurface;
+  private readonly backdrop: Backdrop;
+  private readonly pipeline: THREE.RenderPipeline;
+  private readonly exposure = uniform(1);
+  private readonly focus = uniform(8);
+  private readonly shaftsOn = uniform(1);
+  private readonly lineOn = uniform(0);
+  private exposureNow = 1;
+  private readonly crest: number;
+  private width = 1;
+  private height = 1;
+
+  private constructor(readonly canvas: HTMLCanvasElement, private readonly terrain: Terrain, readonly options: StageOptions, renderer: THREE.WebGPURenderer) {
+    this.renderer = renderer;
+    const q = (this.quality = options.quality);
+    const m = this.medium;
+    this.sea = makeSea(options.seed, options.comfort ? 0.55 : 1);
+    this.crest = crestLimit(this.sea);
+    m.setSun(138, 54);
+    m.near.value = NEAR;
+    m.shimmer.value = options.comfort ? 0.25 : 1;
+
+    this.ripples = [new RippleCascade(this.sea.cascades[0], CASCADE_TILE[0], q.ripple, m.time), new RippleCascade(this.sea.cascades[1], CASCADE_TILE[1], q.ripple, m.time)];
+    this.caustics = new Caustics(this.sea, this.ripples[0].texture, q.caustic, q.causticGrid, m.time, this.focus);
+    this.surface = new SeaSurface(this.sea, m, [this.ripples[0].texture, this.ripples[1].texture], { rings: q.rings, spokes: q.spokes, cloud: q.cloud });
+    this.backdrop = new Backdrop(m, q.cloud);
+    this.floor = new Floor(terrain, q.reach);
+    this.scene.add(this.backdrop.mesh, this.surface.mesh, this.floor.group);
+
+    // ---- light. Under water the sun comes from where refraction puts it, dimmed and coloured by the depth it has
+    // crossed, and gathered into bright lines by the waves; the rest of the sky arrives as soft light from above.
+    const depth: F = max(positionWorld.y.negate(), 0);
+    const sunPath = depth.div(m.sunWater.y);
+    const sunHere: V3 = m.sunColor.mul(0.96).mul(exp(m.kd.mul(sunPath).negate())).mul(causticColour(m, this.caustics.texture, q.caustic, positionWorld, depth));
+    (this.sun as unknown as { colorNode: V3 }).colorNode = sunHere;
+    this.sun.target.position.set(0, 0, 0);
+    this.scene.add(this.sun, this.sun.target);
+    const skyLight = new THREE.HemisphereLight(0xffffff, 0x000000, 1);
+    const skyHere: V3 = mix(m.skyZenith, m.skyHorizon, 0.4).mul(2.2).mul(daylight(m, depth));
+    (skyLight as unknown as { colorNode: V3 }).colorNode = skyHere;
+    this.scene.add(skyLight);
+    // light that has been down and come back: the floor and the water itself throw a little upward
+    const upLight = new THREE.HemisphereLight(0x000000, 0xffffff, 1);
+    (upLight as unknown as { colorNode: V3 }).colorNode = vec3(0, 0, 0);
+    upLight.groundColor.setRGB(0.012, 0.03, 0.045);
+    this.scene.add(upLight);
+    this.lamp.position.set(0.25, -0.2, 0.1);
+    this.lamp.target.position.set(0, -0.15, -10);
+    this.camera.add(this.lamp, this.lamp.target);
+    this.scene.add(this.camera);
+
+    const fog = mediumFog(m);
+    this.scene.fogNode = Fn(() => vec4(fog(output.rgb, positionWorld), output.a))();
+
+    this.pipeline = this.compose();
+    this.resize();
+  }
+
+  static async create(canvas: HTMLCanvasElement, terrain: Terrain, options: StageOptions): Promise<Stage> {
+    const renderer = new THREE.WebGPURenderer({ canvas, antialias: false, powerPreference: "high-performance", forceWebGL: false });
+    await renderer.init();
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1;
+    return new Stage(canvas, terrain, options, renderer);
+  }
+
+  /** "webgpu" or "webgl2": what the browser gave us. */
+  get backend(): string {
+    return (this.renderer.backend as unknown as { isWebGPUBackend?: boolean }).isWebGPUBackend ? "webgpu" : "webgl2";
+  }
+
+  private compose(): THREE.RenderPipeline {
+    const m = this.medium;
+    const q = this.quality;
+    const pipeline = new THREE.RenderPipeline(this.renderer);
+    pipeline.outputColorTransform = false;
+    // the diver's camera, by reference: a pass over the finished picture cannot use the renderer's camera nodes
+    const cameraProjectionMatrixInverse = uniform(this.camera.projectionMatrixInverse);
+    const cameraWorldMatrix = uniform(this.camera.matrixWorld);
+    const cameraPosition = m.eye;
+    const scenePass = pass(this.scene, this.camera, q.samples > 0 ? { samples: q.samples } : {});
+    const colour = scenePass.getTextureNode("output");
+    const depthTex = scenePass.getTextureNode("depth");
+    let lit: V3 = colour.rgb;
+
+    if (q.shafts > 0) {
+      // ---- shafts of sun. Along the part of each pixel's line of sight that is under water, the light the waves
+      // focus is brighter in some places and dimmer in others than the even daylight the fog already counts; the
+      // difference is added here. It is the same texture the floor is lit by, read at the same sun ray, so a shaft
+      // ends on the patch of floor it lights.
+      const caustic = this.caustics.texture;
+      const steps = q.shafts;
+      const shafts = Fn(() => {
+        const viewPos = getViewPosition(screenUV, depthTex, cameraProjectionMatrixInverse);
+        const world = cameraWorldMatrix.mul(vec4(viewPos, 1)).xyz;
+        const to = world.sub(cameraPosition);
+        const dist = to.length();
+        const dir = to.div(max(dist, 1e-4));
+        const level = crossingLevel(m);
+        const under = startsUnder(m, dir);
+        // the stretch of the ray that is in water, no further than the light can be told from the haze
+        const cross = level.sub(cameraPosition.y).div(select(dir.y.abs().lessThan(1e-4), float(1e-4), dir.y)).clamp(0, 1e5);
+        const reach = float(64);
+        const start = select(under, float(0), select(dir.y.lessThan(0), cross, float(1e5)));
+        const end = min(select(under, select(dir.y.greaterThan(0), min(cross, dist), dist), dist), start.add(reach));
+        const span = max(end.sub(start), 0);
+        const jitter = interleavedGradientNoise(screenCoordinate.xy);
+        const stepLen = span.div(steps);
+        // the eye sees a beam best looking along it
+        const along = max(dot(dir, m.sunWater), 0);
+        const phase = pow(along, 3).mul(1.6).add(0.55);
+        const sum = vec3(0, 0, 0).toVar();
+        Loop(steps, ({ i }) => {
+          const t = start.add(stepLen.mul(float(i).add(jitter)));
+          const at = cameraPosition.add(dir.mul(t));
+          const d = max(level.sub(at.y), 0);
+          const focused = causticLight(m, caustic, q.caustic, at, d, t.mul(0.012).add(0.1)).sub(1);
+          const sunAt = exp(m.kd.mul(d.div(m.sunWater.y)).negate());
+          sum.addAssign(sunAt.mul(exp(m.c.mul(t.sub(start)).negate())).mul(focused));
+        });
+        return sum.mul(stepLen).mul(m.scatter).mul(m.sunColor).mul(phase).mul(this.shaftsOn).mul(2.2);
+      });
+      lit = max(lit.add(shafts()), vec3(0, 0, 0));
+    }
+
+    lit = lit.mul(this.exposure);
+    if (q.bloom) lit = lit.add(bloom(vec4(lit, 1), 0.34, 0.72, 1.15).rgb);
+
+    // ---- the waterline on the lens: a thin dark-and-bright band where the surface cuts the glass
+    const line = Fn(() => {
+      const viewPos = getViewPosition(screenUV, float(0.5), cameraProjectionMatrixInverse);
+      const dir = normalize(cameraWorldMatrix.mul(vec4(viewPos, 0)).xyz);
+      const t = m.near.div(max(dot(dir, m.camForward), 0.05));
+      const p = cameraPosition.add(dir.mul(t));
+      const level = m.eta.add(dot(m.etaSlope, vec2(p.x, p.z).sub(vec2(cameraPosition.x, cameraPosition.z))));
+      // signed distance from the line in pixels, positive above it
+      return p.y.sub(level).div(m.near.mul(m.pixelAngle));
+    });
+    const px = line();
+    const meniscus = exp(px.mul(px).div(-18)).mul(this.lineOn);
+    const lip = smoothstep(-9, -2, px).mul(smoothstep(4, -2, px)).mul(this.lineOn);
+    lit = mix(lit, lit.mul(vec3(0.16, 0.3, 0.34)), meniscus.mul(0.8)).add(vec3(0.5, 0.75, 0.8).mul(lip).mul(0.12));
+
+    const shown = renderOutput(vec4(lit, 1));
+    // one step of the display is 1/255: half a step of noise hides the bands of a slow gradient
+    const grain = interleavedGradientNoise(screenCoordinate.xy.add(vec2(37, 17))).sub(0.5).div(255);
+    pipeline.outputNode = vec4(shown.rgb.add(grain), 1);
+    return pipeline;
+  }
+
+  resize(): void {
+    const w = Math.max(1, this.canvas.clientWidth);
+    const h = Math.max(1, this.canvas.clientHeight);
+    const ratio = Math.min(globalThis.devicePixelRatio || 1, this.quality.pixelRatio);
+    this.width = w;
+    this.height = h;
+    this.renderer.setPixelRatio(ratio);
+    this.renderer.setSize(w, h, false);
+    this.camera.aspect = w / h;
+    this.camera.updateProjectionMatrix();
+    this.medium.pixelAngle.value = (2 * Math.tan((FOV * Math.PI) / 360)) / (h * ratio);
+  }
+
+  setPose(p: Pose): void {
+    this.camera.position.set(p.x, p.y, p.z);
+    this.camera.rotation.set(p.pitch, -p.yaw, p.roll ?? 0, "YXZ");
+    this.camera.updateMatrixWorld();
+  }
+
+  /** The height of the sea surface over a point, now. */
+  surfaceAt(x: number, z: number): { y: number; sx: number; sz: number } {
+    return surfaceAt(this.sea, x, z, this.time);
+  }
+  floorAt(x: number, z: number): number {
+    return this.terrain.height(x, z);
+  }
+
+  /** How bright the eye should make the picture at a depth: it opens as the water darkens, though never fully. */
+  private exposureAt(depth: number): number {
+    if (depth <= 0) return 0.82;
+    const e0 = this.medium.e0.value;
+    const E = [e0.x, e0.y, e0.z];
+    let luma = 0;
+    for (let ch = 0; ch < 3; ch++) luma += LUMA[ch]! * ((WATER.scatter[ch]! * E[ch]! * Math.exp(-WATER.kd[ch]! * depth)) / WATER.c[ch]!);
+    return Math.min(16, Math.max(0.8, (0.2 / luma) ** 0.62));
+  }
+
+  /** Draw one frame. `dt` is seconds since the last, used only to ease the eye's adaptation. */
+  render(dt: number): void {
+    const m = this.medium;
+    const cam = this.camera;
+    cam.updateMatrixWorld();
+    m.time.value = this.time;
+    const here = this.surfaceAt(cam.position.x, cam.position.z);
+    m.eta.value = here.y;
+    m.etaSlope.value.set(here.sx, here.sz);
+    cam.getWorldDirection(m.camForward.value);
+    m.eye.value.copy(cam.position);
+    const depth = here.y - cam.position.y;
+    // the line of the water crosses the lens only while the camera is within its own height of the surface
+    this.lineOn.value = Math.abs(depth) < 0.6 ? 1 : 0;
+    this.shaftsOn.value = depth > -0.5 && depth < 95 ? 1 : 0;
+    const target = this.exposureAt(depth);
+    this.exposureNow += (target - this.exposureNow) * Math.min(1, dt * 1.6);
+    this.exposure.value = this.exposureNow;
+    // the floor in sight decides the depth the dancing light is focused for
+    const floorDepth = -this.terrain.height(cam.position.x, cam.position.z);
+    // (deeper than about ten metres the short waves have crossed and re-crossed their light; the web of bright
+    // lines a diver knows from the shallows is kept by focusing no deeper than that)
+    this.focus.value = Math.min(10, Math.max(2.5, Math.min(floorDepth, Math.max(depth, 0) + 6) * 0.5));
+    this.sun.position.copy(m.sunWater.value).multiplyScalar(400);
+
+    this.surface.follow(cam);
+    this.backdrop.follow(cam);
+    this.floor.update(cam.position.x, cam.position.z);
+
+    this.ripples[0].render(this.renderer);
+    this.ripples[1].render(this.renderer);
+    if (depth < 110) this.caustics.render(this.renderer);
+    this.renderer.setRenderTarget(null);
+    this.pipeline.render();
+  }
+
+  /** Jump the eye's adaptation to where it would settle: for a still picture taken at once. */
+  settle(): void {
+    const here = this.surfaceAt(this.camera.position.x, this.camera.position.z);
+    this.exposureNow = this.exposureAt(here.y - this.camera.position.y);
+  }
+  /** Build every floor square in reach now (a still picture cannot wait for them to arrive one a frame). */
+  fillFloor(): void {
+    for (let i = 0; i < 400 && this.floor.update(this.camera.position.x, this.camera.position.z); i++);
+    this.floor.update(this.camera.position.x, this.camera.position.z);
+  }
+
+  info(): Record<string, unknown> {
+    const r = this.renderer.info;
+    return { backend: this.backend, tier: this.quality.tier, size: [this.width, this.height], pixelRatio: this.renderer.getPixelRatio(), drawCalls: r.render.drawCalls, triangles: r.render.triangles, exposure: Number(this.exposureNow.toFixed(3)), crest: Number(this.crest.toFixed(3)), waves: this.sea.waves.length };
+  }
+
+  dispose(): void {
+    this.surface.dispose();
+    this.backdrop.dispose();
+    this.floor.dispose();
+    this.caustics.dispose();
+    for (const r of this.ripples) r.dispose();
+    this.pipeline.dispose();
+    this.renderer.dispose();
+  }
+}

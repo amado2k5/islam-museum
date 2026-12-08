@@ -64,7 +64,8 @@
     "checks:hudhud-cast": "tsx --tsconfig tsconfig.json tools/copilot-hudhud-cast.ts",
     "platform:save": "tsx --tsconfig tsconfig.json tools/platform-save.ts",
     "platform:gate": "tsx --tsconfig tsconfig.json tools/platform-gate.ts",
-    "lamp:records": "tsx --tsconfig tsconfig.json games/lamp/tools/build-records.ts"
+    "lamp:records": "tsx --tsconfig tsconfig.json games/lamp/tools/build-records.ts",
+    "dive:compile": "tsx --tsconfig tsconfig.json games/dive/tools/compile.ts"
   },
   "dependencies": {
     "@babylonjs/core": "9.37.2",

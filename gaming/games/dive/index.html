@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="data:," />
+    <title>DIVE</title>
+    <link rel="stylesheet" href="./src/ui/dive.css" />
+  </head>
+  <body>
+    <a class="skip" id="skip" href="#panel">Skip to the text of the ocean</a>
+    <div id="app" class="dv">
+      <canvas id="sea" tabindex="0" role="application"></canvas>
+      <div id="hud" class="hud"></div>
+      <div id="panel" class="panel" hidden></div>
+      <div id="live" class="visually-hidden" role="status" aria-live="polite"></div>
+      <div id="boot" class="boot"><p id="boot-text"></p></div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
