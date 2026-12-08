@@ -1,0 +1,103 @@
+id: figure/uthman-mushaf-copies
+class: figure
+label:
+  ar: مصاحف الأمصار التي أرسلها عثمان
+  en: The codices Uthman sent to the garrison cities
+  ur: عثمان کی بھیجی ہوئی مصاحف نسخیں
+  fr: Les codices qu'Uthman envoya aux provinces
+  es: Los códices que Uzman envió a las provincias
+  tr: Osman'ın eyaletlere gönderdiği mushaf nüshaları
+  id: Naskhah mushaf yang dihantar Uthman ke wilayah-wilayah
+summary:
+  ar: المشهور في الكتب أن عثمان كتب خمسة مصاحف فأرسلها إلى الأمصار وأمسك الإمام — قال أبو عمرو الداني إن أكثر العلماء على أربع، وروى
+    ابن أبي داود عن أبي حاتم السجستاني سبعة، وفي ابن الجزري ثمانية — فصار عدد المصاحف نفسه مثالًا على اختلاف الرواية في عددها.
+  en: 'The famous count in the books is that Uthman wrote five codices and sent them to the garrison cities, keeping the Imam — Abu
+    Amr al-Dani says most scholars hold four, Ibn Abi Dawud relays seven from Abu Hatim al-Sijistani, and Ibn al-Jazari gives eight:
+    the number of the codices itself becoming an example of transmission differing over number.'
+  ur: کتابوں میں مشہور ہے کہ عثمان نے پانچ مصاحف لکھوائے اور اطراف بھیجے اور امام اپنے پاس رکھا — ابو عمرو دانی کے نزدیک اکثر علما چار
+    کہتے ہیں، ابن ابی داود ابو حاتم سجستانی سے سات روایت کرتے ہیں اور ابن جزری آٹھ — خود مصاحف کی تعداد روایت کے اختلاف کی مثال بن گئی۔
+  fr: 'Le compte fameux dans les livres est qu''Uthman fit écrire cinq codices envoyés aux provinces, gardant l''Imam — Abu Amr al-Dani
+    dit que la plupart des savants en tiennent quatre, Ibn Abi Dawud rapporte sept d''Abu Hatim al-Sijistani, et Ibn al-Jazari huit
+    : le nombre des codices devenant lui-même un exemple de transmission divergeant sur le nombre.'
+  es: 'La cifra famosa en los libros es que Uzman escribió cinco códices y los envió a las provincias, quedándose con el Imam — Abu
+    Amr al-Dani dice que la mayoría de los sabios sostiene cuatro, Ibn Abi Dawud transmite siete de Abu Hatim al-Sijistani, e Ibn al-Jazari
+    ocho: el número de los códices convertido en ejemplo de transmisión divergente sobre el número.'
+  tr: 'Kitaplardaki meşhur sayıya göre Osman beş mushaf yazdırıp eyaletlere gönderdi ve İmam nüshayı kendine ayırdı — Ebu Amr ed-Dani
+    çoğu alimin dört dediğini, İbn Ebi Davud Ebu Hatim es-Sicistani''den yedi rivayet ettiğini, İbnü''l-Cezeri ise sekiz verdiğini söyler:
+    mushaf nüshalarının sayısı, rivayetin sayı üzerindeki ihtilafının bizzat örneği oldu.'
+  id: 'Bilangan masyhur dalam kitab ialah Uthman menulis lima naskhah mushaf dan menghantarnya ke wilayah-wilayah sambil menyimpan Imam
+    — Abu Amr al-Dani berkata kebanyakan ulama berpegang pada empat, Ibn Abi Dawud meriwayatkan tujuh daripada Abu Hatim al-Sijistani,
+    dan Ibn al-Jazari lapan: bilangan naskhah itu sendiri menjadi contoh riwayat yang berbeza mengenai angka.'
+unit:
+  ar: مصحفًا
+  en: codices
+  ur: مصاحف
+  fr: codices
+  es: códices
+  tr: mushaf
+  id: naskhah
+nature: enumeration
+counted:
+  label:
+    ar: المصاحف المنسوخة الموجهة إلى الأمصار
+    en: the copied codices dispatched to the garrison cities
+    ur: امصار بھیجے گئے نسخے
+    fr: les codices copiés et envoyés aux provinces
+    es: los códices copiados y enviados a las provincias
+    tr: eyaletlere gönderilen yazma nüshalar
+    id: naskhah yang disalin dan dihantar ke wilayah
+  about:
+  - concept/masahif-al-amsar
+tags:
+- numbers-browser
+- numbers-quran-through-time
+sources: &id001
+- source/itqan-suyuti
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch5-2026-12-08
+  source: numbers lane batch 5 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 5
+variants:
+- value: 4
+  note:
+    ar: قول أبي عمرو الداني عن أكثر العلماء
+    en: the count of Abu Amr al-Dani reporting most scholars
+    ur: ابو عمرو دانی کی روایت میں اکثر علما کی گنتی
+    fr: le compte d'Abu Amr al-Dani rapportant la majorité des savants
+    es: el recuento de Abu Amr al-Dani según la mayoría de los sabios
+    tr: Ebu Amr ed-Dani'nin çoğu alimden naklettiği sayı
+    id: kiraan Abu Amr al-Dani menurut kebanyakan ulama
+  sources: *id001
+- value: 7
+  note:
+    ar: رواية أبي حاتم السجستاني عند ابن أبي داود
+    en: the report of Abu Hatim al-Sijistani in Ibn Abi Dawud
+    ur: ابن ابی داود میں ابو حاتم سجستانی کی روایت
+    fr: le rapport d'Abu Hatim al-Sijistani chez Ibn Abi Dawud
+    es: la transmisión de Abu Hatim al-Sijistani en Ibn Abi Dawud
+    tr: İbn Ebi Davud'da Ebu Hatim es-Sicistani rivayeti
+    id: riwayat Abu Hatim al-Sijistani dalam Ibn Abi Dawud
+  sources: *id001
+- value: 8
+  note:
+    ar: قول ابن الجزري
+    en: the count of Ibn al-Jazari
+    ur: ابن جزری کی گنتی
+    fr: le compte d'Ibn al-Jazari
+    es: el recuento de Ibn al-Jazari
+    tr: İbnü'l-Cezeri'nin sayısı
+    id: kiraan Ibn al-Jazari
+  sources: *id001
+scope:
+  date:
+    edtf: 0650~
+    calendar: julian
+    precision: year
+    status: tradition
+    derived: true
