@@ -1,0 +1,72 @@
+id: quote/rumi-friend-by-his-own-conjecture
+class: quote
+label:
+  ar: كل من صار ياري من ظنه لم يبحث عن أسراري في داخلي
+  en: Whoever became my friend through his own conjecture never
+  ur: جس نے اپنے گمان سے میرا یار بنا اس
+  fr: Quiconque devint mon ami par sa propre conjecture n'a
+  es: Quien se hizo mi amigo por su propia conjetura
+  tr: Kendi zannıyla dostum olan kimse içimdeki sırlarımı aramadı
+  id: Siapa pun yang menjadi kawanku karena prasangkanya sendiri tidak
+summary:
+  ar: 'قول منسوب إلى جلال الدين الرومي: «كل من صار ياري من ظنه لم يبحث عن أسراري في داخلي».'
+  en: 'A saying attributed to Jalal al-Din Rumi: “Whoever became my friend through his own conjecture never”.'
+  ur: 'جلال الدین رومی سے منسوب قول: «جس نے اپنے گمان سے میرا یار بنا اس».'
+  fr: 'Parole attribuée à Jalal al-Din Rumi : « Quiconque devint mon ami par sa propre conjecture n''a ».'
+  es: 'Dicho atribuido a Yalal al-Din Rumí: «Quien se hizo mi amigo por su propia conjetura».'
+  tr: 'Celaleddin Rumi atfedilen söz: “Kendi zannıyla dostum olan kimse içimdeki sırlarımı aramadı”.'
+  id: 'Perkataan yang dinisbahkan kepada Jalaluddin Rumi: “Siapa pun yang menjadi kawanku karena prasangkanya sendiri tidak”.'
+text:
+  original:
+    lang: fa
+    text: هر کس از ظن خود شد یار من، از درون من نجست اسرار من
+  translations:
+    ar:
+      text: كل من صار ياري من ظنه لم يبحث عن أسراري في داخلي
+      license: AI-GENERATED
+    en:
+      text: Whoever became my friend through his own conjecture never searched for my secrets within me
+      license: AI-GENERATED
+    ur:
+      text: جس نے اپنے گمان سے میرا یار بنا اس نے میرے اندر میرے رازوں کو نہیں تلاشا
+      license: AI-GENERATED
+    fr:
+      text: Quiconque devint mon ami par sa propre conjecture n'a pas cherché mes secrets au dedans de moi
+      license: AI-GENERATED
+    es:
+      text: Quien se hizo mi amigo por su propia conjetura no buscó mis secretos dentro de mí
+      license: AI-GENERATED
+    tr:
+      text: Kendi zannıyla dostum olan kimse içimdeki sırlarımı aramadı
+      license: AI-GENERATED
+    id:
+      text: Siapa pun yang menjadi kawanku karena prasangkanya sendiri tidak mencari rahasiaku di dalam diriku
+      license: AI-GENERATED
+attributions:
+- entity: person/jalal-al-din-rumi
+  standing: established
+  confidence: medium
+  rank: 3
+  sources:
+  - source/mathnawi-nicholson-1925
+delivery:
+  mode: poem
+  occasion:
+    ar: قوله في المثنوي عن ظنون الأصحاب
+    en: On friends who know us only by conjecture, in the Mathnawi
+attestations:
+- source: source/mathnawi-nicholson-1925
+  locator: Mathnawi, Book I
+  form: verbatim
+  work: work/mathnawi-rumi
+  excerpt: هر کس از ظن خود شد یار من
+sources:
+- source/mathnawi-nicholson-1925
+provenance:
+  layer: own-research
+  source: source/mathnawi-nicholson-1925 — knowing by conjecture
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-rumi-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,72 @@
+id: quote/rumi-listen-to-the-reed
+class: quote
+label:
+  ar: اسمع كيف تحكي الناي حكايتها، تشتكي من الفراق
+  en: Listen to the reed
+  ur: سنو، نی کیسی داستان سناتی ہے، جدائیوں کی شکایت
+  fr: Écoute le roseau
+  es: Escucha la caña
+  tr: Ney'in nasıl hikâye anlattığını dinle; ayrılıklardan şikâyet ediyor
+  id: Dengarkan seruling itu
+summary:
+  ar: 'قول منسوب إلى جلال الدين الرومي: «اسمع كيف تحكي الناي حكايتها، تشتكي من الفراق».'
+  en: 'A saying attributed to Jalal al-Din Rumi: “Listen to the reed”.'
+  ur: 'جلال الدین رومی سے منسوب قول: «سنو، نی کیسی داستان سناتی ہے، جدائیوں کی شکایت».'
+  fr: 'Parole attribuée à Jalal al-Din Rumi : « Écoute le roseau ».'
+  es: 'Dicho atribuido a Yalal al-Din Rumí: «Escucha la caña».'
+  tr: 'Celaleddin Rumi atfedilen söz: “Ney''in nasıl hikâye anlattığını dinle; ayrılıklardan şikâyet ediyor”.'
+  id: 'Perkataan yang dinisbahkan kepada Jalaluddin Rumi: “Dengarkan seruling itu”.'
+text:
+  original:
+    lang: fa
+    text: بشنو از نی چون حکایت می‌کند، از جدایی‌ها شکایت می‌کند
+  translations:
+    ar:
+      text: اسمع كيف تحكي الناي حكايتها، تشتكي من الفراق
+      license: AI-GENERATED
+    en:
+      text: Listen to the reed, how it tells its tale, complaining of separations
+      license: AI-GENERATED
+    ur:
+      text: سنو، نی کیسی داستان سناتی ہے، جدائیوں کی شکایت کرتی ہے
+      license: AI-GENERATED
+    fr:
+      text: Écoute le roseau, comme il raconte, se plaignant des séparations
+      license: AI-GENERATED
+    es:
+      text: Escucha la caña, cómo cuenta su historia quejándose de las separaciones
+      license: AI-GENERATED
+    tr:
+      text: Ney'in nasıl hikâye anlattığını dinle; ayrılıklardan şikâyet ediyor
+      license: AI-GENERATED
+    id:
+      text: Dengarkan seruling itu, bagaimana ia menceritakan kisahnya, mengeluhkan perpisahan
+      license: AI-GENERATED
+attributions:
+- entity: person/jalal-al-din-rumi
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/mathnawi-nicholson-1925
+delivery:
+  mode: poem
+  occasion:
+    ar: مطلع المثنوي المعنوي
+    en: The opening couplet of the Mathnawi
+attestations:
+- source: source/mathnawi-nicholson-1925
+  locator: Mathnawi, Book I, opening verses
+  form: verbatim
+  work: work/mathnawi-rumi
+  excerpt: بشنو از نی چون حکایت می‌کند
+sources:
+- source/mathnawi-nicholson-1925
+provenance:
+  layer: own-research
+  source: source/mathnawi-nicholson-1925 — the reed's complaint
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-rumi-2026-12-07
+status:
+  review: draft

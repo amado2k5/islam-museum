@@ -1,0 +1,72 @@
+id: quote/rumi-you-are-all-thought
+class: quote
+label:
+  ar: يا أخي! أنت كلك فكر، وما بقي فعظم وعرق
+  en: O brother! You are all thought
+  ur: اے بھائی! تو سراسر سوچ ہے
+  fr: Ô frère ! Tu es tout pensée
+  es: ¡Hermano! Tú eres todo pensamiento
+  tr: Ey kardeş! Sen baştan ayağa düşüncesin
+  id: Wahai saudara! Engkau seluruhnya adalah pikiran
+summary:
+  ar: 'قول منسوب إلى جلال الدين الرومي: «يا أخي! أنت كلك فكر، وما بقي فعظم وعرق».'
+  en: 'A saying attributed to Jalal al-Din Rumi: “O brother! You are all thought”.'
+  ur: 'جلال الدین رومی سے منسوب قول: «اے بھائی! تو سراسر سوچ ہے».'
+  fr: 'Parole attribuée à Jalal al-Din Rumi : « Ô frère ! Tu es tout pensée ».'
+  es: 'Dicho atribuido a Yalal al-Din Rumí: «¡Hermano! Tú eres todo pensamiento».'
+  tr: 'Celaleddin Rumi atfedilen söz: “Ey kardeş! Sen baştan ayağa düşüncesin”.'
+  id: 'Perkataan yang dinisbahkan kepada Jalaluddin Rumi: “Wahai saudara! Engkau seluruhnya adalah pikiran”.'
+text:
+  original:
+    lang: fa
+    text: ای برادر! تو همه اندیشه‌ای، ما بقی استخوان و ریشه‌ای
+  translations:
+    ar:
+      text: يا أخي! أنت كلك فكر، وما بقي فعظم وعرق
+      license: AI-GENERATED
+    en:
+      text: O brother! You are all thought; the rest is bone and sinew
+      license: AI-GENERATED
+    ur:
+      text: اے بھائی! تو سراسر سوچ ہے، باقی ہڈی اور پٹھا ہے
+      license: AI-GENERATED
+    fr:
+      text: Ô frère ! Tu es tout pensée ; le reste est os et tendon
+      license: AI-GENERATED
+    es:
+      text: ¡Hermano! Tú eres todo pensamiento; lo demás es hueso y tendón
+      license: AI-GENERATED
+    tr:
+      text: Ey kardeş! Sen baştan ayağa düşüncesin; gerisi kemik ve kıkırdaktır
+      license: AI-GENERATED
+    id:
+      text: Wahai saudara! Engkau seluruhnya adalah pikiran; selebihnya tulang dan urat
+      license: AI-GENERATED
+attributions:
+- entity: person/jalal-al-din-rumi
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/mathnawi-nicholson-1925
+delivery:
+  mode: poem
+  occasion:
+    ar: قوله في المثنوي عن حقيقة الإنسان
+    en: On what a human being truly is, in the Mathnawi
+attestations:
+- source: source/mathnawi-nicholson-1925
+  locator: Mathnawi, Book II
+  form: verbatim
+  work: work/mathnawi-rumi
+  excerpt: تو همه اندیشه‌ای
+sources:
+- source/mathnawi-nicholson-1925
+provenance:
+  layer: own-research
+  source: source/mathnawi-nicholson-1925 — the human as thought
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-rumi-2026-12-07
+status:
+  review: draft
