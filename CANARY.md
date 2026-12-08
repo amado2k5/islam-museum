@@ -20,6 +20,8 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four more new records from deeper cited stubs: al-Hamidi (the Khwarazmshah's vizier for whom al-Tha'alibi wrote), al-Dhuhli (the qadi from whom al-Daraqutni heard in Syria), Abu Qirat al-Hasani (who prayed over al-Kulayni's funeral) and al-Saymari (who narrated from al-Kulayni).
+- Four more new records from deeper in the stub queue: the daughter of Mudad al-Jurhumi (Isma'il's wife and mother of his twelve sons), the two Umari brothers 'Ala' al-Din and Badr al-Din (sons of Muhyi al-Din and brothers of Shihab al-Din), and Abu Ahmad ibn Adi al-Jurjani (the hafiz from whom al-Khatib al-Baghdadi heard).
 - Two first pages from records with dated notes: Mehmed Rashid (the Ottoman historian and qadi, c. 1670–1735) and Ali ibn Umayya (the Qurashi killed at Badr beside his father).
 - Four first pages from records that already carried dated source notes: Tipu Sultan (Mysore, 1750–1799), Seydi Ali Reis (the Ottoman Indian Ocean admiral, 1498–1563), Ibrahim Muteferrika (the first Ottoman Arabic-letter press, 1674–1745) and Rashid al-Din Sinan (the Nizari da'i of Syria, 1130–1193).
 - Two more new person records from the cited explorer stubs: Abu al-Qasim al-Isfara'ini al-Iskaf (the usul teacher whom al-Juwayni mastered) and Muhammad ibn Ali 'Alan (al-Kulayni's maternal uncle and teacher in Rayy).

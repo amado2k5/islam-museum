@@ -1,0 +1,10 @@
+id: person/ahmad-ibn-ibrahim-al-saymari
+class: person
+label: { ar: "أحمد بن إبراهيم الصيمري", en: "Ahmad ibn Ibrahim al-Saymari", ur: "احمد بن ابراہیم صیمری" }
+summary:
+  ar: "أحمد بن إبراهيم الصيمري؛ روى عن الكليني بحسب تاريخ الإسلام {cite:tarikh-islam-dhahabi p. 250}."
+provenance: { layer: own-research, source: "Tarikh al-Islam (al-Dhahabi), p. 250", generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-new-7 }
+sources: [source/tarikh-islam-dhahabi]
+status: { review: draft, completeness: 1 }
+relations:
+- { type: student_of, target: person/al-kulayni, note: "روى عن الكليني", sources: [source/tarikh-islam-dhahabi] }

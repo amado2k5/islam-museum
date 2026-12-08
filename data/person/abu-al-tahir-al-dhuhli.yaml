@@ -1,0 +1,10 @@
+id: person/abu-al-tahir-al-dhuhli
+class: person
+label: { ar: "أبو الطاهر الذهلي", en: "Abu al-Tahir al-Dhuhli", ur: "ابو الطاہر ذہلی" }
+summary:
+  ar: "القاضي أبو الطاهر محمد بن أحمد الذهلي؛ سمع منه الدارقطني بالشام في رحلته {cite:tarikh-islam-dhahabi p.101}."
+provenance: { layer: own-research, source: "Tarikh al-Islam (al-Dhahabi), p. 101", generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-new-7 }
+sources: [source/tarikh-islam-dhahabi]
+status: { review: draft, completeness: 1 }
+relations:
+- { type: teacher_of, target: person/al-daraqutni, note: "سمع منه الدارقطني بالشام", sources: [source/tarikh-islam-dhahabi] }
