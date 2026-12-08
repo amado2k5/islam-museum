@@ -253,3 +253,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-event-1` (3 event pages).** Opening the event-class queue.
 - **8 Dec 2026, packet `deepseek-fix-7` (3 pages).** Corrections of three machine translations.
 - **8 Dec 2026, packet `deepseek-fix-8` (3 pages).** Corrections of three more machine translations.
+- **8 Dec 2026, packet `deepseek-fix-9` (1 page).** Final correction batch of the round budget.
