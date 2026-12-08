@@ -1,0 +1,59 @@
+id: figure/quran-isa-named
+class: figure
+label:
+  ar: ذكر اسم عيسى في القرآن
+  en: The name of Jesus in the Qur'an
+  ur: قرآن میں عیسیٰ کا نام
+  fr: Le nom de Jésus dans le Coran
+  es: El nombre de Jesús en el Corán
+  tr: Kur'an'da İsa'nın adı
+  id: Nama Isa dalam Al-Qur'an
+summary:
+  ar: ورد اسم عيسى في المصحف خمسًا وعشرين مرة، ويزاد عليه ذكره بالمسيح وابن مريم — تعدادًا على مدونة المصحف نفسه.
+  en: The name of Jesus occurs in the mushaf twenty-five times, besides his mention as the Messiah and the Son of Mary — an enumeration
+    over the mushaf text itself.
+  ur: عیسیٰ کا نام مصحف میں پچیس بار آیا ہے، اس کے علاوہ مسیح اور ابن مریم کے طور پر بھی ذکر ہے — خود مصحف کے متن پر کی گئی شمار۔
+  fr: Le nom de Jésus apparaît vingt-cinq fois dans le mushaf, outre sa mention comme le Messie et le fils de Marie — un dénombrement
+    sur le texte du mushaf lui-même.
+  es: El nombre de Jesús aparece veinticinco veces en el mushaf, además de su mención como el Mesías y el hijo de María — una enumeración
+    sobre el texto del propio mushaf.
+  tr: İsa'nın adı mushafta yirmi beş kez geçer; Mesih ve Meryem oğlu olarak anılması bundan ayrıdır — mushaf metni üzerinden yapılan
+    bir dökümdür.
+  id: Nama Isa disebut dalam mushaf dua puluh lima kali, selain penyebutannya sebagai Al-Masih dan putra Maryam — enumerasi atas teks
+    mushaf itu sendiri.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد الاسم في المصحف
+    en: the occurrences of the name in the mushaf
+    ur: مصحف میں نام کے مقامات
+    fr: les occurrences du nom dans le mushaf
+    es: las apariciones del nombre en el mushaf
+    tr: mushaftaki ad geçme yerleri
+    id: kemunculan nama dalam mushaf
+  about:
+  - concept/mushaf
+  - person/isa-ibn-maryam
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 25

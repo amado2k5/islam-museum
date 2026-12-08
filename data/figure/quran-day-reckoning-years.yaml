@@ -1,0 +1,58 @@
+id: figure/quran-day-reckoning-years
+class: figure
+label:
+  ar: سنوات اليوم بما يعدون
+  en: The years of the day by human reckoning
+  ur: تمھاری گنتی کے دن کے سال
+  fr: Les années du jour selon votre compte
+  es: Los años del día según vuestro cómputo
+  tr: Sizin saydığınız günün yılları
+  id: Tahun-tahun hari menurut hitungan manusia
+summary:
+  ar: يدبر الأمر من السماء إلى الأرض ثم يعرج إليه في يوم كان مقداره ألف سنة مما تعدون كما نصت سورة السجدة.
+  en: He directs the affair from the heaven to the earth, then it ascends to Him in a day whose measure is a thousand years of your
+    reckoning, as sura al-Sajda states.
+  ur: وہ آسمان سے زمین تک معاملہ تدبیر کرتا ہے پھر وہ اس دن اس کی طرف اٹھتا ہے جس کی مقدار تمھاری گنتی کے مطابق ہزار سال ہے، جیسا کہ
+    سورہ سجدہ میں نص ہے۔
+  fr: Il dirige l'affaire du ciel vers la terre, puis elle monte vers Lui en un jour dont la mesure est mille ans de votre compte, comme
+    le stipule la sourate de la Prosternation.
+  es: Él dirige el asunto del cielo a la tierra, y luego asciende hacia Él en un día cuya medida es mil años de vuestro cómputo, como
+    establece la sura de la Prostración.
+  tr: Secde suresinin bildirdiğine göre O, işi gökten yere yönetir; sonra o iş, sizin sayınızla bin yıl süren bir günde O'na yükselir.
+  id: Dia menguruskan urusan dari langit ke bumi, kemudian ia naik kepada-Nya dalam suatu hari yang ukurannya seribu tahun menurut hitunganmu,
+    sebagaimana dinyatakan surah as-Sajdah.
+unit:
+  ar: سنة
+  en: years
+  ur: سال
+  fr: ans
+  es: años
+  tr: yıl
+  id: tahun
+nature: exact
+counted:
+  label:
+    ar: مقدار اليوم المنصوص بسنين العد
+    en: the stated measure of the day in reckoned years
+    ur: گنتی کے سالوں میں دن کی منصوب مقدار
+    fr: la mesure stipulée du jour en années comptées
+    es: la medida estipulada del día en años computados
+    tr: günün sayılan yıllarla nass edilmiş ölçüsü
+    id: ukuran hari yang dinyatakan dalam tahun hitungan
+  about:
+  - passage/quran-32-5
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); the number is stated in the Qur'an text itself
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 1000

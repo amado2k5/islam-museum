@@ -1,0 +1,58 @@
+id: figure/quran-kawthar-ayat
+class: figure
+label:
+  ar: آيات سورة الكوثر
+  en: The verses of sura al-Kawthar
+  ur: سورہ کوثر کی آیات
+  fr: Les versets de la sourate al-Kawthar
+  es: Los versículos de la sura al-Kawthar
+  tr: Kevser suresinin ayetleri
+  id: Ayat-ayat surah al-Kautsar
+summary:
+  ar: سورة الكوثر أقصر سور القرآن، ثلاث آيات — تعدادًا على مدونة المصحف نفسه، وتشاركها القصر سورتا العصر والنصر في القصر على ثلاث.
+  en: Sura al-Kawthar is the shortest sura of the Qur'an at three verses — an enumeration over the mushaf text itself; al-Asr and al-Nasr
+    share the same length of three.
+  ur: سورہ کوثر قرآن کی سب سے چھوٹی سورت ہے، تین آیات — خود مصحف کے متن پر کی گئی شمار؛ عصر اور نصر بھی تین آیتوں پر ہیں۔
+  fr: La sourate al-Kawthar est la plus courte du Coran avec trois versets — un dénombrement sur le texte du mushaf lui-même ; al-Asr
+    et al-Nasr partagent cette même longueur de trois.
+  es: La sura al-Kawthar es la más corta del Corán con tres versículos — una enumeración sobre el texto del propio mushaf; al-Asr y
+    an-Nasr comparten esa misma extensión de tres.
+  tr: Kevser suresi üç ayetiyle Kur'an'ın en kısa suresidir — mushaf metni üzerinden yapılan bir dökümdür; Asr ve Nasr sureleri de üç
+    ayetle aynı kısalıktadır.
+  id: Surah al-Kautsar ialah surah terpendek dalam Al-Qur'an dengan tiga ayat — enumerasi atas teks mushaf itu sendiri; al-Asr dan an-Nasr
+    turut sama panjangnya.
+unit:
+  ar: آية
+  en: verses
+  ur: آیات
+  fr: versets
+  es: versículos
+  tr: ayet
+  id: ayat
+nature: enumeration
+counted:
+  label:
+    ar: آيات أقصر سورة في المصحف
+    en: the verses of the shortest sura in the mushaf
+    ur: مصحف کی سب سے چھوٹی سورت کی آیات
+    fr: les versets de la plus courte sourate du mushaf
+    es: los versículos de la sura más corta del mushaf
+    tr: mushafın en kısa suresinin ayetleri
+    id: ayat surah terpendek dalam mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 3
