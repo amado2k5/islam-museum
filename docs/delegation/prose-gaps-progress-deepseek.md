@@ -278,3 +278,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-fix-14` (3 pages).** Corrections of the Gibraltar, Muscat and Gelibolu translations.
 - **8 Dec 2026, packet `deepseek-work-15` (4 work pages).** Substantive works found deeper in the queue.
 - **8 Dec 2026, packet `deepseek-work-16` (4 work pages).** Astronomy, Qur'anic lexicography and two medical works.
+- **8 Dec 2026, packet `deepseek-work-17` (4 work pages).** Lexicography, kalam, chemistry and sira.

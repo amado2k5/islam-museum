@@ -31,6 +31,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four more substantive work pages: al-Khafaji's Shifa al-Ghalil (the dictionary of foreign words in Arabic), Ibn Asakir's Tabyin Kadhib al-Muftari (his defence of al-Ash'ari), al-Razi's Kitab al-Asrar (with its petroleum distillation material) and Musa ibn Uqba's Maghazi (the earliest monograph on the campaigns, distinct from al-Waqidi's).
 - Four more substantive work pages: Abu al-Salt's treatise on the universal plate (the last of the three Andalusian equatoria), al-Samin al-Halabi's Umdat al-Huffaz (the widest work on gharib al-Qur'an), Hunayn's Ten Treatises on the Eye and Ibn Juljul's Tabaqat al-Atibba (the earliest surviving physicians' dictionary).
 - Four substantive work pages: al-Tahanawi's Kashshaf Istilahat al-Funun (the terms of all the sciences), al-Mizzi's Tuhfat al-Ashraf (the atraf work preserving al-Nasa'i's Sunan al-Kubra isnads), al-Tha'alibi's Fiqh al-Lugha and al-Waqidi's Kitab al-Maghazi (the earliest surviving monograph on the campaigns).
 - Four work pages: al-Mutanabbi's basit ode on the nun rhyme (composed when he heard some had announced his death in Sayf al-Dawla's assembly), al-Iji's al-Mawaqif, the Fiqh al-Akbar attributed to Abu Hanifa and Ibn al-Qayyim's al-Jawab al-Kafi.
