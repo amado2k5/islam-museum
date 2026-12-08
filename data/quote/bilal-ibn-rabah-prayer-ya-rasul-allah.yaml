@@ -1,0 +1,78 @@
+id: quote/bilal-ibn-rabah-prayer-ya-rasul-allah
+class: quote
+label:
+  ar: "الصَّلَاةُ يَا رَسُولَ اللَّهِ"
+  en: "The prayer, Messenger of God"
+  ur: "نماز آؤ، اے اللہ کے رسول"
+  fr: "La prière, ô Messager d'Allah"
+  es: "La oración, Mensajero de Dios"
+  tr: "Namaz, Allah'ın Elçisi"
+  id: "Shalat, wahai Rasulullah"
+summary:
+  ar: "قول بلال بن رباح حين ينتهي من الأذان فيقف على باب النبي ويقول: الصلاة يا رسول الله، ليعلمه أنه أذّن."
+  en: "Bilal ibn Rabah's words when he finished the call to prayer, standing at the Prophet's door and saying 'The prayer, Messenger of God', to let him know the adhan was done."
+  ur: "اذان ختم کرنے کے بعد بلال بن رباح کا یہ قول جب وہ نبی کے دروازے پر کھڑا ہو کر کہتا: نماز آؤ، اے اللہ کے رسول — تاکہ اسے معلوم ہو کہ اذان ہو گیا۔"
+  fr: "Parole de Bilal ibn Rabah après avoir terminé l'appel à la prière, debout à la porte du Prophète : « La prière, ô Messager d'Allah », pour lui faire savoir que l'adhan était accompli."
+  es: "Palabra de Bilal ibn Rabah al terminar la llamada a la oración, de pie ante la puerta del Profeta: «La oración, Mensajero de Dios», para avisarle de que el almuédano había terminado."
+  tr: "Bilal ibn Rabah'ın ezanı bitirince Peygamber'in kapısında durup «Namaz, Allah'ın Elçisi» demesi; ezanın bittiğini ona bildirmek içindi."
+  id: "Ucapan Bilal ibn Rabah setelah selesai azan, ia berdiri di pintu Nabi dan berkata «Shalat, wahai Rasulullah» agar ia tahu azan telah selesai."
+text:
+  original:
+    lang: ar
+    text: "الصَّلَاةُ يَا رَسُولَ اللَّهِ"
+  translations:
+    en:
+      text: "The prayer, Messenger of God"
+      license: AI-GENERATED
+    ur:
+      text: "نماز آؤ، اے اللہ کے رسول"
+      license: AI-GENERATED
+    fr:
+      text: "La prière, ô Messager d'Allah"
+      license: AI-GENERATED
+    es:
+      text: "La oración, Mensajero de Dios"
+      license: AI-GENERATED
+    tr:
+      text: "Namaz, Allah'ın Elçisi"
+      license: AI-GENERATED
+    id:
+      text: "Shalat, wahai Rasulullah"
+      license: AI-GENERATED
+attributions:
+- entity: person/bilal-ibn-rabah
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  date:
+    hijri: '0001'
+    precision: year
+    status: debated
+  occasion:
+    ar: "في المدينة، بعد فراغه من الأذان فيقف على الباب لينبه النبي إلى قدوم وقت الصلاة"
+    en: "In Medina, after finishing the adhan, he stood at the door to alert the Prophet that prayer time had come"
+    ur: "مدینہ میں، اذان ختم کرنے کے بعد وہ دروازے پر کھڑا ہو کر نبی کو بتاتا کہ نماز کا وقت آ گیا"
+    fr: "À Médine, après l'adhan, il se tenait à la porte pour avertir le Prophète que l'heure de la prière était venue"
+    es: "En Medina, tras terminar el almuédano, se paraba en la puerta para avisar al Profeta de que había llegado la hora de la oración"
+    tr: "Medine'de ezanı bitirdikten sonra kapıda durur, namaz vakti geldiğini Peygamber'e haber verirdi"
+    id: "Di Madinah, setelah selesai azan ia berdiri di pintu untuk memberi tahu Nabi bahwa waktu shalat telah tiba"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 3 p. 215, entry 72 (hadith 3659)"
+  form: verbatim
+  excerpt: "وَقَالَ: حَيَّ عَلَى الصَّلَاةِ، حَيَّ عَلَى الْفَلَاحِ، الصَّلَاةُ يَا رَسُولَ اللَّهِ"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra vol. 3 p. 215, entry 72 (Bilal ibn Rabah), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-bilal-ibn-rabah-2026-12-08
+status:
+  review: draft
