@@ -15,6 +15,9 @@ open a new block on top with the new version and today's date.
 
 ## v3.2.1 — 2026-12-07
 
+### Changed
+- Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
+
 ### Added
 - Abd al-Qadir al-Shalabi's page gains his death in Medina and burial in al-Baqi; Abd al-Samad ibn Ahmad al-Bazzaz gets his first Arabic page as a thirteenth-century jurist and muhaddith (d. 1228).
 - Two records that had no Arabic page get their first from their own cited data: Hatefi (the Timurid poet of Herat, Jami's nephew, his own Khamsa, 1454–1521) and Ya'qub al-Jarkhi (the early Naqshbandi master, 1360–1447).
