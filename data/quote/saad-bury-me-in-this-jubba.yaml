@@ -1,0 +1,74 @@
+id: quote/saad-bury-me-in-this-jubba
+class: quote
+label:
+  ar: كفنوني فيها
+  en: Shroud me in it
+  ur: مجھے اسی میں کفن دو
+  fr: Ensevelissez-moi en elle
+  es: Enemortájadme en ella
+  tr: Beni onunla kefenleyin
+  id: Kafanilah aku dengannya
+summary:
+  ar: وصية منقولة عن سعد عند موته بأن يكفن في جبته التي لقي فيها المشركين يوم بدر.
+  en: Sa'd's transmitted request to be shrouded in the woollen jubba he had worn facing the polytheists at Badr.
+  ur: سعد کی منقولہ وصیت کہ اسے اسی اونی جبہ میں کفنایا جائے جو بدر کے دن اس نے پہنی تھی۔
+  fr: Demande transmise de Sa'd d'être enseveli dans la jubba de laine qu'il portait face aux polythéistes à Badr.
+  es: Petición transmitida de Sa'd de ser amortajado en la jubba de lana que llevó frente a los politeístas en Badr.
+  tr: Sa'd'ın Bedir'de müşriklerin karşısına çıktığı yün cübbeyle kefenlenmesini istediği aktarılan vasiyeti.
+  id: Permintaan yang diriwayatkan dari Sa'd untuk dikafankan dengan jubah wol yang dipakainya menghadapi kaum musyrik di Badr.
+text:
+  original:
+    lang: ar
+    text: كفنوني فيها، فإني كنت لقيت المشركين فيها يوم بدر، وهي علي، وإنما كنت أخبؤها لهذا
+  translations:
+    en:
+      text: Shroud me in it, for I faced the polytheists in it on the day of Badr; it is with me, and I had been keeping it for this
+      license: AI-GENERATED
+    ur:
+      text: مجھے اسی میں کفن دو، کیونکہ میں نے بدر کے دن مشرکین کا مقابلہ اسی میں کیا؛ یہ میرے پاس ہے اور میں نے اسے اسی دن کے لیے رکھا تھا
+      license: AI-GENERATED
+    fr:
+      text: Ensevelissez-moi en elle, car c'est en elle que j'ai affronté les polythéistes le jour de Badr; elle est avec moi, et je la gardais pour cela
+      license: AI-GENERATED
+    es:
+      text: Enemortájadme en ella, porque en ella enfrenté a los politeístas el día de Badr; la tengo conmigo y la guardaba para esto
+      license: AI-GENERATED
+    tr:
+      text: Beni onunla kefenleyin; çünkü Bedir günü müşriklerin karşısına onunla çıktım. O bende duruyor ve ben onu bugün için saklıyordum
+      license: AI-GENERATED
+    id:
+      text: Kafanilah aku dengannya, karena aku menghadapi kaum musyrik dengannya pada hari Badr; ia ada padaku dan aku menyimpannya untuk hari ini
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 8
+  sources: &id001
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: testament
+  event: event/deathbed-of-saad-ibn-abi-waqqas
+  place: place/wadi-al-aqiq-medina
+  date:
+    edtf: '0674'
+    hijri: '0054'
+    calendar: julian
+    precision: year
+    status: tradition
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 2038, v2 p456 (Shamela book 1110/1067), report of his son Amir
+  form: verbatim
+  excerpt: 'ولما حضرته الوفاة دعا بخلق جبة له من صوف، فقال: كفنوني فيها، فإني كنت لقيت المشركين فيها يوم بدر، وهي علي، وإنما كنت أخبؤها لهذا'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft

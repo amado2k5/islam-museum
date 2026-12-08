@@ -1,0 +1,73 @@
+id: quote/saad-third-of-islam
+class: quote
+label:
+  ar: إني لثلث الإسلام
+  en: I was one third of Islam
+  ur: میں اسلام کا ایک تہائی تھا
+  fr: J'étais un tiers de l'islam
+  es: Yo era un tercio del islam
+  tr: Ben İslam'ın üçte biriydim
+  id: Akulah sepertiga Islam
+summary:
+  ar: قول روي عن سعد يذكر فيه أنه كان من أوائل المسلمين، مع اختلاف في العدد والمدة.
+  en: A report in which Sa'd describes himself among the earliest Muslims; the number and interval vary between transmitters.
+  ur: ایک روایت جس میں سعد نے خود کو ابتدائی مسلمانوں میں بتایا؛ ناقلین میں تعداد اور مدت مختلف ہے۔
+  fr: Un récit où Sa'd se place parmi les premiers musulmans; le nombre et la durée varient selon les transmetteurs.
+  es: Un relato en el que Sa'd se sitúa entre los primeros musulmanes; el número y el intervalo varían según los transmisores.
+  tr: Sa'd'ın kendisini ilk Müslümanlar arasında saydığı rivayet; sayı ve süre raviler arasında değişiyor.
+  id: Riwayat di mana Sa'd menyebut dirinya termasuk Muslim paling awal; jumlah dan jarak waktunya berbeda menurut perawi.
+text:
+  original:
+    lang: ar
+    text: ما أسلم أحد إلا في اليوم الذي أسلمت فيه، ولقد مكثت سبعة أيام وإني لثلث الإسلام
+  translations:
+    en:
+      text: No one became Muslim except on the day when I became Muslim; I remained seven days while I was one third of Islam
+      license: AI-GENERATED
+    ur:
+      text: میرے مسلمان ہونے والے دن کے سوا کوئی مسلمان نہیں ہوا؛ میں سات دن رہا اور میں اسلام کا ایک تہائی تھا
+      license: AI-GENERATED
+    fr:
+      text: Personne ne devint musulman sinon le jour où je le devins; je restai sept jours, étant un tiers de l'islam
+      license: AI-GENERATED
+    es:
+      text: Nadie se hizo musulmán sino el día en que yo me hice musulmán; permanecí siete días siendo un tercio del islam
+      license: AI-GENERATED
+    tr:
+      text: Benim Müslüman olduğum günün dışında kimse Müslüman olmadı; yedi gün kaldım ve ben İslam'ın üçte biriydim
+      license: AI-GENERATED
+    id:
+      text: Tidak ada yang masuk Islam kecuali pada hari aku masuk Islam; aku berada tujuh hari dan akulah sepertiga Islam
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources: &id001
+  - source/riyad-nadira-ilmiyya-1984
+delivery:
+  mode: spoken
+  place: place/mecca
+  occasion:
+    ar: في حديث عن تقدم إسلامه
+    en: In a report on the earliness of his Islam
+    ur: اس کے ابتدائی اسلام کے بارے میں روایت میں
+    fr: Dans un récit sur l'ancienneté de son islam
+    es: En un relato sobre la antigüedad de su islam
+    tr: İslam'a girişinin erkenliği hakkında bir rivayette
+    id: Dalam riwayat tentang awal masuknya ia ke Islam
+attestations:
+- source: source/riyad-nadira-ilmiyya-1984
+  locator: al-Riyad al-Nadira, v4 p320 (Shamela book 8657/773), chapter on his Islam
+  form: verbatim
+  excerpt: 'وعن سعيد بن المسيب قال: سمعت سعدًا يقول: ما أسلم أحد إلا في اليوم الذي أسلمت فيه، ولقد مكثت سبعة أيام، وإني لثلث الإسلام'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/riyad-nadira-ilmiyya-1984 — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft

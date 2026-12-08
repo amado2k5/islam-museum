@@ -1,0 +1,78 @@
+id: quote/saad-muawiya-no-cure-for-your-illness
+class: quote
+label:
+  ar: معاوي داؤك الداء العياء
+  en: Muawiya, your illness is the incurable illness
+  ur: معاویہ، تمھارا داؤ وہ داؤ ہے جس کا دوا نہیں
+  fr: Mu'awiya, ton mal est le mal incurable
+  es: Muawiya, tu mal es el mal incurable
+  tr: Muâviye, senin derdin çaresiz derttir
+  id: Muawiyah, penyakitmu adalah penyakit yang tak terobati
+summary:
+  ar: أبيات ينسبها أسد الغابة إلى سعد ردًا على كتاب معاوية بعد قتل عثمان.
+  en: Verses Usd al-Ghaba attributes to Sa'd in answer to Muawiya's letter after the killing of Uthman.
+  ur: اسد الغابہ کے مطابق عثمان کے قتل کے بعد معاویہ کے خط کے جواب میں سعد کے اشعار۔
+  fr: Vers que Usd al-Ghaba attribue à Sa'd en réponse à la lettre de Mu'awiya après le meurtre d'Uthman.
+  es: Versos que Usd al-Ghaba atribuye a Sa'd en respuesta a la carta de Muawiya tras el asesinato de Uthman.
+  tr: Usdü'l-Gâbe'nin, Osman'ın öldürülmesinden sonra Muâviye'nin mektubuna cevap olarak Sa'd'a atfettiği beyitler.
+  id: Bait-bait yang dinisbatkan Usd al-Ghaba kepada Sa'd sebagai jawaban atas surat Muawiyah setelah pembunuhan Utsman.
+text:
+  original:
+    lang: ar
+    text: معاوي داؤك الداء العياء، وليس لما تجيء به دواء، أيدعوني أبو حسن علي، فلم أردد عليه ما يشاء
+  translations:
+    en:
+      text: Muawiya, your illness is the incurable illness; there is no cure for what you bring. Abu al-Hasan Ali calls me, yet I do not answer him with what he wills
+      license: AI-GENERATED
+    ur:
+      text: معاویہ، تمھارا داؤ وہ عیب ہے جس کا علاج نہیں؛ تم جو لاتے ہو اس کی دوا نہیں۔ ابوالحسن علی مجھے بلاتے ہیں لیکن میں ان کی مرضی کا جواب نہیں دیتا
+      license: AI-GENERATED
+    fr:
+      text: Mu'awiya, ton mal est le mal incurable; il n'y a pas de remède à ce que tu apportes. Abu al-Hasan Ali m'appelle, mais je ne lui réponds pas comme il veut
+      license: AI-GENERATED
+    es:
+      text: Muawiya, tu mal es el mal incurable; no hay cura para lo que traes. Abu al-Hasan Ali me llama, pero no le respondo como él quiere
+      license: AI-GENERATED
+    tr:
+      text: Muâviye, senin derdin çaresiz derttir; getirdiğin şeyin devası yoktur. Ebû'l-Hasen Ali beni çağırır ama ben onun istediği gibi cevap vermem
+      license: AI-GENERATED
+    id:
+      text: Muawiyah, penyakitmu adalah penyakit yang tak terobati; tidak ada obat bagi apa yang engkau bawa. Abu al-Hasan Ali memanggilku, tetapi aku tidak menjawab sesuai kehendaknya
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 7
+  sources: &id001
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: poem
+  event: event/murder-of-uthman
+  audience:
+  - entity: person/muawiya-ibn-abi-sufyan
+    role: addressee
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+  occasion:
+    ar: ردًا على دعوته إلى نصرته بعد قتل عثمان
+    en: Answering his call for support after the killing of Uthman
+    ur: عثمان کے قتل کے بعد اس کی نصرت کی دعوت کے جواب میں
+    fr: En réponse à son appel à l'aide après le meurtre d'Uthman
+    es: Respondiendo a su llamado de apoyo tras el asesinato de Uthman
+    tr: Osman'ın öldürülmesinden sonra kendisine yardım çağrısına cevap olarak
+    id: Menjawab seruan dukungannya setelah pembunuhan Utsman
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 2038, v2 p455 (Shamela book 1110/1066), verses sent to Muawiya
+  form: verbatim
+  excerpt: 'وكتب إليه سعد أبيات شعر: معاوي داؤك الداء العياء وليس لما تجيء به دواء / أيدعوني أبو حسن علي فلم أردد عليه ما يشاء'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft

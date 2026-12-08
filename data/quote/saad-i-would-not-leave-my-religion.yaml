@@ -1,0 +1,85 @@
+id: quote/saad-i-would-not-leave-my-religion
+class: quote
+label:
+  ar: ما تركت ديني هذا لشيء
+  en: I would not leave this religion of mine for anything
+  ur: میں اپنا یہ دین کسی چیز کے لیے نہیں چھوڑتا
+  fr: Je n'abandonnerais cette religion pour rien
+  es: No abandonaría esta religión mía por nada
+  tr: Bu dinimi hiçbir şey için terk etmem
+  id: Aku tidak akan meninggalkan agamaku demi apa pun
+summary:
+  ar: جواب روي عن سعد لأمه حين امتنعت عن الطعام والشراب حتى يترك الإسلام.
+  en: Sa'd's transmitted answer when his mother abstained from food and drink to make him leave Islam.
+  ur: سعد کا منقولہ جواب جب اس کی ماں نے اسلام چھوڑوانے کے لیے کھانا پینا چھوڑ دیا۔
+  fr: Réponse transmise de Sa'd lorsque sa mère s'abstint de manger et de boire pour le faire quitter l'islam.
+  es: Respuesta transmitida de Sa'd cuando su madre dejó de comer y beber para hacerle abandonar el islam.
+  tr: Annesi onu İslam'dan vazgeçirmek için yemeyi içmeyi bırakınca Sa'd'tan aktarılan cevap.
+  id: Jawaban yang diriwayatkan dari Sa'd ketika ibunya menolak makan dan minum agar ia meninggalkan Islam.
+text:
+  original:
+    lang: ar
+    text: والله لو كانت لك ألف نفس، فخرجت نفسًا نفسًا، ما تركت ديني هذا لشيء
+  translations:
+    en:
+      text: By God, even if you had a thousand souls and they departed soul by soul, I would not leave this religion of mine for anything
+      license: AI-GENERATED
+    ur:
+      text: اللہ کی قسم، اگر تمھاری ہزار جانیں بھی ہوں اور وہ ایک ایک کرکے نکلیں، میں اس دین کو کسی چیز کے لیے نہیں چھوڑوں گا
+      license: AI-GENERATED
+    fr:
+      text: Par Dieu, même si tu avais mille âmes qui sortaient l'une après l'autre, je n'abandonnerais cette religion pour rien
+      license: AI-GENERATED
+    es:
+      text: Por Dios, aunque tuvieras mil almas y salieran una tras otra, no abandonaría esta religión mía por nada
+      license: AI-GENERATED
+    tr:
+      text: Allah'a yemin ederim, senin bin canın olsa ve bunlar birer birer çıksa, bu dinimi hiçbir şey için terk etmem
+      license: AI-GENERATED
+    id:
+      text: Demi Allah, sekalipun engkau memiliki seribu nyawa dan nyawa itu keluar satu demi satu, aku tidak akan meninggalkan agamaku demi apa pun
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 5
+  sources: &id001
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  place: place/mecca
+  audience:
+  - label:
+      ar: أمه حمنة
+      en: his mother Hamna
+      ur: اس کی ماں حمنہ
+      fr: sa mère Hamna
+      es: su madre Hamna
+      tr: annesi Hamne
+      id: ibunya, Hamnah
+    role: addressee
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+  occasion:
+    ar: حين امتنعت أمه عن الطعام والشراب
+    en: When his mother abstained from food and drink
+    ur: جب اس کی ماں نے کھانا پینا چھوڑ دیا
+    fr: Lorsque sa mère s'abstint de manger et de boire
+    es: Cuando su madre se abstuvo de comer y beber
+    tr: Annesi yemeyi içmeyi bıraktığında
+    id: Ketika ibunya menolak makan dan minum
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 2038, v2 p455 (Shamela book 1110/1066), Abu Uthman al-Nahdi report
+  form: verbatim
+  excerpt: 'فقلت: والله لو كانت لك ألف نفس، فخرجت نفسًا نفسًا، ما تركت ديني هذا لشيء'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft

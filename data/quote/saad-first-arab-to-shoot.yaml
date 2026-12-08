@@ -1,0 +1,65 @@
+id: quote/saad-first-arab-to-shoot
+class: quote
+label:
+  ar: إني لأول العرب رمى بسهم في سبيل الله
+  en: I was the first of the Arabs to shoot an arrow for God
+  ur: میں عربوں میں سے پہلا ہوں جس نے اللہ کی راہ میں تیر چلایا
+  fr: J'ai été le premier des Arabes à tirer une flèche pour Dieu
+  es: Fui el primero de los árabes en lanzar una flecha por Dios
+  tr: Ben, Allah yolunda ok atan ilk Arabım
+  id: Akulah orang Arab pertama yang melepaskan anak panah di jalan Allah
+summary:
+  ar: قول منقول عن سعد في موضع الرمي والجهاد المبكر.
+  en: A transmitted saying of Sa'd on the early fighting and archery of the first community.
+  ur: ابتدائی جماعت کے جهاد اور تیر اندازی کے بارے میں سعد کا منقول قول۔
+  fr: Parole transmise de Sa'd sur les premiers combats et le tir à l'arc de la première communauté.
+  es: Dicho transmitido de Sa'd sobre los primeros combates y el tiro con arco de la primera comunidad.
+  tr: Sa'd'ın ilk cemaatin erken savaşları ve okçuluğu hakkında aktarılan sözü.
+  id: Ucapan Sa'd yang diriwayatkan tentang peperangan awal dan memanah kaum Muslim pertama.
+text:
+  original:
+    lang: ar
+    text: إني لأول العرب رمى بسهم في سبيل الله
+  translations:
+    en:
+      text: I was the first of the Arabs to shoot an arrow for God
+      license: AI-GENERATED
+    ur:
+      text: میں عربوں میں سے پہلا ہوں جس نے اللہ کی راہ میں تیر چلایا
+      license: AI-GENERATED
+    fr:
+      text: J'ai été le premier des Arabes à tirer une flèche pour Dieu
+      license: AI-GENERATED
+    es:
+      text: Fui el primero de los árabes en lanzar una flecha por Dios
+      license: AI-GENERATED
+    tr:
+      text: Ben, Allah yolunda ok atan ilk Arabım
+      license: AI-GENERATED
+    id:
+      text: Akulah orang Arab pertama yang melepaskan anak panah di jalan Allah
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources: &id001
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  event: event/battle-of-uhud
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 2038, v2 p453 (Shamela book 1110/1064), Qays ibn Abi Hazim report
+  form: verbatim
+  excerpt: 'سمعت سعدًا يقول: إني لأول العرب رمى بسهم في سبيل الله'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft

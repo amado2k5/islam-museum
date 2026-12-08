@@ -1,0 +1,73 @@
+id: quote/saad-moon-in-the-darkness
+class: quote
+label:
+  ar: إذ أضاء لي قمر فاتبعته
+  en: When a moon shone for me, I followed it
+  ur: جب میرے لیے چاند نمودار ہوا تو میں نے اس کی پیروی کی
+  fr: Lorsqu'une lune brilla pour moi, je la suivis
+  es: Cuando una luna brilló para mí, la seguí
+  tr: Bana bir ay doğunca ona uydum
+  id: Ketika bulan bersinar bagiku, aku mengikutinya
+summary:
+  ar: مطلع رؤيا رويت عن سعد قبل إسلامه، جعل فيها اتباع القمر صورة للهداية.
+  en: The opening of a dream Sa'd reportedly saw before Islam, using the moon he followed as an image of guidance.
+  ur: سعد کی اسلام لانے سے پہلے کی منقولہ خواب کا آغاز، جس میں چاند کی پیروی ہدایت کی صورت ہے۔
+  fr: Début d'un rêve que Sa'd aurait vu avant l'islam; la lune suivie figure la guidance.
+  es: Comienzo de un sueño que Sa'd habría tenido antes de islam; la luna seguida representa la guía.
+  tr: Sa'd'ın İslam'dan önce gördüğü rivayet edilen rüyanın başlangıcı; peşinden gittiği ay hidayeti simgeler.
+  id: Awal mimpi yang diriwayatkan dilihat Sa'd sebelum Islam; bulan yang diikutinya menggambarkan hidayah.
+text:
+  original:
+    lang: ar
+    text: رأيت في المنام قبل أن أسلم كأني في ظلمة لا أبصر شيئًا، إذ أضاء لي قمر فاتبعته
+  translations:
+    en:
+      text: I saw in a dream, before I became Muslim, as though I were in darkness seeing nothing, when a moon shone for me and I followed it
+      license: AI-GENERATED
+    ur:
+      text: میں نے اسلام لانے سے پہلے خواب دیکھا کہ میں ایسے اندھیرے میں ہوں جہاں کچھ نہیں دیکھ رہا تھا، اچانک میرے لیے چاند نمودار ہوا تو میں نے اس کی پیروی کی
+      license: AI-GENERATED
+    fr:
+      text: Je vis en rêve, avant d'être musulman, que j'étais dans une obscurité où je ne voyais rien; une lune brilla pour moi et je la suivis
+      license: AI-GENERATED
+    es:
+      text: Vi en sueños, antes de ser musulmán, que estaba en una oscuridad sin ver nada; una luna brilló para mí y la seguí
+      license: AI-GENERATED
+    tr:
+      text: Müslüman olmadan önce rüyamda kendimi hiçbir şey göremediğim bir karanlıkta gördüm; bana bir ay doğdu ve ben ona uydum
+      license: AI-GENERATED
+    id:
+      text: Aku bermimpi sebelum masuk Islam seolah aku berada dalam kegelapan dan tidak melihat apa pun; kemudian bulan bersinar bagiku dan aku mengikutinya
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources: &id001
+  - source/riyad-nadira-ilmiyya-1984
+delivery:
+  mode: spoken
+  place: place/mecca
+  occasion:
+    ar: في حديث عن رؤيا سبقت إسلامه
+    en: In a report of a dream that preceded his Islam
+    ur: اسلام لانے سے پہلے کی خواب کی روایت میں
+    fr: Dans un récit d'un rêve antérieur à son islam
+    es: En un relato de un sueño anterior a su islam
+    tr: İslam'dan önceki bir rüya rivayetinde
+    id: Dalam riwayat mimpi yang mendahului masuknya ia ke Islam
+attestations:
+- source: source/riyad-nadira-ilmiyya-1984
+  locator: al-Riyad al-Nadira, v4 p320 (Shamela book 8657/773), Aisha bint Sa'd report
+  form: verbatim
+  excerpt: رأيت في المنام قبل أن أسلم بثلاث كأني في ظلمة لا أبصر شيئًا، إذ أضاء لي قمر فاتبعته
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/riyad-nadira-ilmiyya-1984 — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft
