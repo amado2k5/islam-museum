@@ -269,3 +269,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-10` (4 work pages).** Four Hamasa poems.
 - **8 Dec 2026, packet `deepseek-work-11` (4 work pages).** Four more Hamasa poems.
 - **8 Dec 2026, packet `deepseek-work-12` (4 work pages).** Four more Hamasa poems.
+- **8 Dec 2026, packet `deepseek-work-13` (4 work pages).** Three Hamasa poems and a Mutanabbi ode.
