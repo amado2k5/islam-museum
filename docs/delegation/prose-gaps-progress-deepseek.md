@@ -241,3 +241,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-new-3` (3 new records).** Third new-records batch from the person-stub queue.
 - **8 Dec 2026, packet `deepseek-new-4` (4 new records).** Fourth new-records batch from the person-stub queue.
 - **8 Dec 2026, packet `deepseek-new-5` (2 new records).** Fifth new-records batch; the cited person stubs are nearly exhausted.
+- **8 Dec 2026, packet `deepseek-fix-6` (2 pages).** Shah Jahan expanded from his record's date notes; a heading fix in Bahadur Shah Zafar.

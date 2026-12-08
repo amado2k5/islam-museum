@@ -1778,3 +1778,11 @@ claims:
     state: done
     date: "2026-12-08"
     note: "new records from the person-stub queue"
+  - id: c-20261208-deepseek-fix-6
+    gap: prose
+    class: person
+    slugs: [shah-jahan-mughal, bahadur-shah-zafar]
+    agent: "DeepSeek prose-gaps"
+    state: done
+    date: "2026-12-08"
+    note: "expansion and cleanup from the records' own data"
