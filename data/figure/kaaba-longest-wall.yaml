@@ -1,0 +1,81 @@
+id: figure/kaaba-longest-wall
+class: figure
+label:
+  ar: أطول أضلاع الكعبة
+  en: The longest side of the Kaaba
+  ur: کعبہ کا طویل ترین ضلع
+  fr: Le plus long côté de la Kaaba
+  es: El lado más largo de la Kaaba
+  tr: Kabe'nin en uzun kenarı
+  id: Sisi terpanjang Kaabah
+summary:
+  ar: اثنا عشر مترًا وأربعة سنتيمترات طول الضلع بين الركن اليماني والركن الغربي — أطول أضلاع الكعبة الأربعة في القياس الرسمي الحديث؛
+    فالكعبة ليست مكعبًا تامًّا بل تتفاوت أضلاعها بين ٩٫٩٠ و١٢٫٠٤ مترًا، وقد اختلف المؤرخون في أبعادها قديمًا لاختلاف الذراع اليدوية
+    والحديدية حتى قيست بالمتر في العصر الحديث.
+  en: 'Twelve meters and four centimeters — the length of the side between the Yamani corner and the Western corner, the longest of
+    the Kaaba''s four sides in the official modern measurement. The Kaaba is not a perfect cube: its sides vary between 9.90 and 12.04
+    meters, and the ancients disagreed over its dimensions because of the differing hand and iron cubits, until it was measured in meters
+    in the modern era.'
+  ur: 'بارہ میٹر چار سینٹی میٹر — یمانی رکن اور مغربی رکن کے درمیان ضلع کی لمبائی، سرکاری جدید پیمائش میں کعبہ کے چاروں اضلاع میں سب
+    سے طویل۔ کعبہ کامل مکعب نہیں: اس کے اضلاع 9.90 تا 12.04 میٹر ہیں، اور قدیم مورخین ہاتھ اور لوہے کے ہتھوں کے اختلاف کی وجہ سے اس
+    کے ابعاد میں مختلف تھے، یہاں تک کہ جدید دور میں میٹر میں ناپا گیا۔'
+  fr: 'Douze mètres et quatre centimètres — la longueur du côté entre le coin yamani et le coin occidental, le plus long des quatre
+    côtés de la Kaaba dans la mesure officielle moderne. La Kaaba n''est pas un cube parfait : ses côtés varient entre 9,90 et 12,04
+    mètres, et les anciens différaient sur ses dimensions à cause des coudées de main et de fer divergentes, jusqu''à ce qu''elle soit
+    mesurée en mètres à l''époque moderne.'
+  es: 'Doce metros y cuatro centímetros — la longitud del lado entre el rincón yamaní y el rincón occidental, el más largo de los cuatro
+    lados de la Kaaba en la medición oficial moderna. La Kaaba no es un cubo perfecto: sus lados varían entre 9,90 y 12,04 metros, y
+    los antiguos discrepaban sobre sus dimensiones por la diferencia entre los codos de mano y de hierro, hasta que se midió en metros
+    en la era moderna.'
+  tr: 'On iki metre dört santim — Yemeni köşesi ile Garp köşesi arasındaki kenarın uzunluğu; resmi modern ölçümde Kabe''nin dört kenarının
+    en uzunu. Kabe mükemmel bir küp değildir: kenarları 9,90 ile 12,04 metre arasında değişir ve eskiler el ile demir arşınlarının farklılığından
+    dolayı boyutlarında ihtilaf ettiler; ta ki modern çağda metreyle ölçülene kadar.'
+  id: 'Dua belas meter empat sentimeter — panjang sisi antara Rukun Yamani dan Rukun Barat, yang terpanjang bagi empat sisi Kaabah dalam
+    ukuran rasmi moden. Kaabah bukan kiub sempurna: sisinya berbeza antara 9.90 dan 12.04 meter, dan para sejarawan dahulu berbeza pendapat
+    mengenai ukurannya kerana perbezaan hasta tangan dan hasta besi, sehinggalah ia diukur dalam meter pada zaman moden.'
+unit:
+  ar: مترًا
+  en: meters
+  ur: میٹر
+  fr: mètres
+  es: metros
+  tr: metre
+  id: meter
+nature: exact
+counted:
+  label:
+    ar: طول أطول ضلع في الكعبة
+    en: the length of the Kaaba's longest side
+    ur: کعبہ کے طویل ترین ضلع کی لمبائی
+    fr: la longueur du plus long côté de la Kaaba
+    es: la longitud del lado más largo de la Kaaba
+    tr: Kabe'nin en uzun kenarının uzunluğu
+    id: panjang sisi terpanjang Kaabah
+  about:
+  - concept/kaaba
+tags:
+- numbers-browser
+- numbers-places
+sources: &id001
+- source/saudipedia-kaaba-dimensions
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch8-2026-12-08
+  source: numbers lane batch 8 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 12.04
+variants:
+- value: 9.9
+  note:
+    ar: 'أقصر الأضلاع: بين الركن الشامي والركن الغربي'
+    en: 'the shortest side: between the Shami and the Western corners'
+    ur: 'مختصر ترین ضلع: شامی اور مغربی رکنوں کے درمیان'
+    fr: 'le plus court côté : entre les coins shami et occidental'
+    es: 'el lado más corto: entre los rincones shamí y occidental'
+    tr: 'en kısa kenar: Şami ve Garp köşeleri arası'
+    id: 'sisi terpendek: antara Rukun Syami dan Barat'
+  sources: *id001
