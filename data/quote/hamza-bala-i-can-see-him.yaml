@@ -1,0 +1,74 @@
+id: quote/hamza-bala-i-can-see-him
+class: quote
+label:
+  ar: "بلى"
+  en: "Yes, I can"
+  ur: "ہاں، میں دیکھ سکتا ہوں"
+  fr: "Si, je peux"
+  es: "Sí, puedo"
+  tr: "Evet, görebilirim"
+  id: "Bisa, aku bisa melihatnya"
+summary:
+  ar: "أصرّ حمزة بن عبد المطلب على أن يريه النبي جبريل في صورته، فلما قال النبي إنه لا يستطيع أن يراه أجاب: بلى."
+  en: "Hamza ibn Abd al-Muttalib insisted that the Prophet show him Jibril in his own form; when the Prophet said he could not see him, Hamza answered: 'Yes, I can.'"
+  ur: "حمزہ بن عبد المطلب نے اصرار کیا کہ نبی جبرائیل کو اس کی صورت میں دکھائیں؛ جب نبی نے کہا کہ وہ اسے نہیں دیکھ سکتا تو حمزہ نے جواب دیا: ہاں، میں دیکھ سکتا ہوں۔"
+  fr: "Hamza ibn Abd al-Muttalib insista pour que le Prophète lui montre Jibrîl sous sa propre forme ; quand le Prophète dit qu'il ne pouvait pas le voir, Hamza répondit : « Si, je peux. »"
+  es: "Hamza ibn Abd al-Muttalib insistió en que el Profeta le mostrara a Yibril en su propia forma; cuando el Profeta dijo que no podía verlo, Hamza respondió: «Sí, puedo.»"
+  tr: "Hamza ibn Abdülmuttalib, Peygamber'in Cebrail'i kendi suretiyle göstermesini istedi; Peygamber göremeyeceğini söyleyince Hamza: «Evet, görebilirim» dedi."
+  id: "Hamza ibn Abd al-Muththalib memaksa agar Nabi menampakkan Jibril dalam rupanya; ketika Nabi berkata ia tidak dapat melihatnya, Hamza menjawab: «Bisa, aku bisa melihatnya.»"
+text:
+  original:
+    lang: ar
+    text: "بلى"
+  translations:
+    en:
+      text: "Yes, I can"
+      license: AI-GENERATED
+    ur:
+      text: "ہاں، میں دیکھ سکتا ہوں"
+      license: AI-GENERATED
+    fr:
+      text: "Si, je peux"
+      license: AI-GENERATED
+    es:
+      text: "Sí, puedo"
+      license: AI-GENERATED
+    tr:
+      text: "Evet, görebilirim"
+      license: AI-GENERATED
+    id:
+      text: "Bisa, aku bisa melihatnya"
+      license: AI-GENERATED
+attributions:
+- entity: person/hamza
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/mecca
+  occasion:
+    ar: "في مكة، حين سأل حمزة النبي أن يريه جبريل في صورته فأجابه النبي أنه لا يستطيع أن يراه"
+    en: "At Mecca, when Hamza asked the Prophet to show him Jibril in his form and the Prophet answered that he could not see him"
+    ur: "مکہ میں، جب حمزہ نے نبی سے جبرائیل کو اس کی صورت میں دکھانے کو کہا اور نبی نے کہا کہ وہ اسے نہیں دیکھ سکتا"
+    fr: "À La Mecque, quand Hamza demanda au Prophète de lui montrer Jibrîl sous sa forme et que le Prophète répondit qu'il ne pouvait pas le voir"
+    es: "En La Meca, cuando Hamza pidió al Profeta que le mostrara a Yibril en su forma y el Profeta respondió que no podía verlo"
+    tr: "Mekke'de, Hamza Peygamber'den Cebrail'i kendi suretiyle göstermesini istediğinde ve Peygamber göremeyeceğini söylediğinde"
+    id: "Di Mekah, ketika Hamza meminta Nabi menampakkan Jibril dalam rupanya dan Nabi menjawab bahwa ia tidak dapat melihatnya"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 3 p. 11, hadith 2782 (Hamza ibn Abd al-Muttalib, entry 24)"
+  form: verbatim
+  excerpt: "أن حمزة بن عبد المطلب سأل النبي أن يريه جبريل في صورته، قال: إنك لا تستطيع أن تراه، قال: بلى"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 3 p. 11, hadith 2782 (Hamza ibn Abd al-Muttalib, entry 24), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-hamza-2026-12-08
+status:
+  review: draft

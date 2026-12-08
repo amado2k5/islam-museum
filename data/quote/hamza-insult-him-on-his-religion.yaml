@@ -1,0 +1,75 @@
+id: quote/hamza-insult-him-on-his-religion
+class: quote
+label:
+  ar: "أتشتمه وأنا على دينه أقول ما يقول؟ فرد ذلك علي إن استطعت"
+  en: "Do you revile him while I follow his religion and say what he says? Retort to me if you can"
+  ur: "کیا تم اس کی توہین کرتے ہو جبکہ میں اسی کے دین پر ہوں اور وہی کہتا ہوں جو وہ کہتا ہے؟ اگر ہو سکے تو مجھ پر لوٹاؤ"
+  fr: "L'injuries-tu alors que je suis de sa religion et que je dis ce qu'il dit ? Réponds-moi si tu peux"
+  es: "¿Lo insultas cuando yo sigo su religión y digo lo que él dice? Devuélveme el golpe si puedes"
+  tr: "Ben onun dininde olup onun dediğini söylerken onu mu hakaret ediyorsun? Gücün yetiyorsa bana karşılık ver"
+  id: "Kamu menghina dia padahal aku mengikuti agamanya dan mengucapkan apa yang diucapkannya? Balas aku jika mampu"
+summary:
+  ar: "قال حمزة بن عبد المطلب في المسجد بمكة بعد أن أوقع بأبي جهل بالقوس وأعلن إسلامه أمام من كان يجلس هناك."
+  en: "Hamza ibn Abd al-Muttalib in the mosque at Mecca, after striking Abu Jahl with his bow and declaring his Islam before those sitting there."
+  ur: "حمزہ بن عبد المطلب نے مکہ کی مسجد میں کہا، ابو جهل کو کمان سے مارتے اور وہاں بیٹھے لوگوں کے سامنے اپنا اسلام اعلان کرنے کے بعد۔"
+  fr: "Hamza ibn Abd al-Muttalib dans la mosquée de La Mecque, après avoir frappé Abû Jahl de son arc et déclaré son islam devant les assistants."
+  es: "Hamza ibn Abd al-Muttalib en la mezquita de La Meca, tras golpear a Abu Yahl con su arco y declarar su islam ante los presentes."
+  tr: "Hamza ibn Abdülmuttalib, Mescid-i Haram'da Ebu Cehil'i yayıyla vurduktan ve İslam'ını oradakilere ilan ettikten sonra söyledi."
+  id: "Hamza ibn Abd al-Muththalib di masjid Mekah, setelah memukul Abu Jahal dengan busurnya dan menyatakan Islamnya di hadapan yang hadir."
+text:
+  original:
+    lang: ar
+    text: "أتشتمه وأنا على دينه أقول ما يقول؟ فرد ذلك علي إن استطعت"
+  translations:
+    en:
+      text: "Do you revile him while I follow his religion and say what he says? Retort to me if you can"
+      license: AI-GENERATED
+    ur:
+      text: "کیا تم اس کی توہین کرتے ہو جبکہ میں اسی کے دین پر ہوں اور وہی کہتا ہوں جو وہ کہتا ہے؟ اگر ہو سکے تو مجھ پر لوٹاؤ"
+      license: AI-GENERATED
+    fr:
+      text: "L'injuries-tu alors que je suis de sa religion et que je dis ce qu'il dit ? Réponds-moi si tu peux"
+      license: AI-GENERATED
+    es:
+      text: "¿Lo insultas cuando yo sigo su religión y digo lo que él dice? Devuélveme el golpe si puedes"
+      license: AI-GENERATED
+    tr:
+      text: "Ben onun dininde olup onun dediğini söylerken onu mu hakaret ediyorsun? Gücün yetiyorsa bana karşılık ver"
+      license: AI-GENERATED
+    id:
+      text: "Kamu menghina dia padahal aku mengikuti agamanya dan mengucapkan apa yang diucapkannya? Balas aku jika mampu"
+      license: AI-GENERATED
+attributions:
+- entity: person/hamza
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/ibn-hisham-saqqa-1955
+delivery:
+  mode: spoken
+  place: place/mecca
+  occasion:
+    ar: "في المسجد الحرام بمكة، بعد أن أوقع حمزة بأبي جهل وأعلن إسلامه أمام قريش"
+    en: "In the Sacred Mosque at Mecca, after Hamza struck Abu Jahl and declared his Islam before Quraysh"
+    ur: "مکہ کی مسجد الحرام میں، جب حمزہ نے ابو جهل کو مارا اور قریش کے سامنے اپنا اسلام اعلان کیا"
+    fr: "Dans la Mosquée sacrée de La Mecque, après que Hamza eut frappé Abû Jahl et déclaré son islam devant Quraysh"
+    es: "En la Mezquita Sagrada de La Meca, después de que Hamza golpeara a Abu Yahl y declarara su islam ante Quraysh"
+    tr: "Mescid-i Haram'da, Hamza Ebu Cehil'i vurup İslam'ını Kureyşlilerin önünde ilan ettikten sonra"
+    id: "Di Masjidil Haram Mekah, setelah Hamza memukul Abu Jahal dan menyatakan Islamnya di hadapan Quraisy"
+attestations:
+- source: source/ibn-hisham-saqqa-1955
+  work: work/sira-ibn-ishaq-ibn-hisham
+  locator: "al-Sira, vol. 1, printed p. 292 (shamela.ws/new.php/book/23833/315)"
+  form: verbatim
+  excerpt: "ثم قال: أتشتمه وأنا على دينه أقول ما يقول؟ فرد ذلك علي إن استطعت"
+sources:
+- source/ibn-hisham-saqqa-1955
+provenance:
+  layer: own-research
+  source: "source/ibn-hisham-saqqa-1955 — al-Sira, vol. 1, printed p. 292 (Ibn Hisham's account of Hamza's conversion), text held locally on the harvest drive"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-hamza-2026-12-08
+status:
+  review: draft

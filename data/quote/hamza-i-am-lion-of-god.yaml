@@ -1,0 +1,75 @@
+id: quote/hamza-i-am-lion-of-god
+class: quote
+label:
+  ar: "أنا أسد الله"
+  en: "I am the lion of God"
+  ur: "میں اللہ کا شیر ہوں"
+  fr: "Je suis le lion de Dieu"
+  es: "Soy el león de Dios"
+  tr: "Ben Allah'ın aslanıyım"
+  id: "Akulah singa Allah"
+summary:
+  ar: "كان حمزة بن عبد المطلب يقاتل يوم أحد بين يدي النبي ويكرر هذا القول وهو يقبل ويدبر."
+  en: "Hamza ibn Abd al-Muttalib was fighting at Uhud in front of the Prophet, repeating this cry as he advanced and wheeled."
+  ur: "حمزہ بن عبد المطلب احد کے دن نبی کے سامنے لڑ رہے تھے اور آگے پیچھے کرتے ہوئے یہ قول دہراتے تھے۔"
+  fr: "Hamza ibn Abd al-Muttalib combattait à Uhud devant le Prophète, répétant ce cri en avançant et en faisant demi-tour."
+  es: "Hamza ibn Abd al-Muttalib luchaba en Uhud delante del Profeta, repitiendo este grito al avanzar y retroceder."
+  tr: "Hamza ibn Abdülmuttalib Uhud'da Peygamber'in önünde savaşıyor ve ilerleyip geri dönerken bu sözünü tekrarlıyordu."
+  id: "Hamza ibn Abd al-Muththalib bertempur di Uhud di hadapan Nabi, mengulangi seruan ini sambil maju dan berputar."
+text:
+  original:
+    lang: ar
+    text: "أنا أسد الله"
+  translations:
+    en:
+      text: "I am the lion of God"
+      license: AI-GENERATED
+    ur:
+      text: "میں اللہ کا شیر ہوں"
+      license: AI-GENERATED
+    fr:
+      text: "Je suis le lion de Dieu"
+      license: AI-GENERATED
+    es:
+      text: "Soy el león de Dios"
+      license: AI-GENERATED
+    tr:
+      text: "Ben Allah'ın aslanıyım"
+      license: AI-GENERATED
+    id:
+      text: "Akulah singa Allah"
+      license: AI-GENERATED
+attributions:
+- entity: person/hamza
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/uhud
+  event: event/battle-of-uhud
+  occasion:
+    ar: "يوم أحد، حين كان حمزة يقاتل بين يدي النبي بسيفين ويقبل ويدبر"
+    en: "On the day of Uhud, when Hamza was fighting in front of the Prophet with two swords, advancing and wheeling"
+    ur: "احد کے دن، جب حمزہ نبی کے سامنے دو تلواروں سے لڑ رہے تھے اور آگے پیچھے کر رہے تھے"
+    fr: "Le jour d'Uhud, quand Hamza combattait devant le Prophète avec deux épées, avançant et faisant demi-tour"
+    es: "El día de Uhud, cuando Hamza luchaba delante del Profeta con dos espadas, avanzando y girando"
+    tr: "Uhud günü, Hamza'nın Peygamber'in önünde iki kılıçla ileri geri savaşırken"
+    id: "Pada hari Uhud, ketika Hamza bertempur di hadapan Nabi dengan dua pedang, maju dan berputar"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 3 p. 11, hadith 2784 (Hamza ibn Abd al-Muttalib, entry 24)"
+  form: verbatim
+  excerpt: "كان حمزة بن عبد المطلب يقاتل بين يدي رسول الله يوم أحد بسيفين، ويقول: أنا أسد الله، وجعل يقبل ويدبر"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 3 p. 11, hadith 2784 (Hamza ibn Abd al-Muttalib, entry 24), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-hamza-2026-12-08
+status:
+  review: draft
