@@ -276,3 +276,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-fix-12` (2 pages).** Corrections of the Khiwan and Sarajevo translations.
 - **8 Dec 2026, packet `deepseek-fix-13` (4 pages).** Corrections of the Yanbu, Safad, Tokat and Manisa translations.
 - **8 Dec 2026, packet `deepseek-fix-14` (3 pages).** Corrections of the Gibraltar, Muscat and Gelibolu translations.
+- **8 Dec 2026, packet `deepseek-work-15` (4 work pages).** Substantive works found deeper in the queue.
