@@ -265,3 +265,14 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   validate run whose only errors are untracked other-lane files as the gate for the chain;
   (c) add path filtering to validate. Batch 4 remains staged, batch 5 committed; 50 figure
   records in the tree.
+
+- 8 December 2026 (chain launched) — the quotes lane finished fixing its files and the third
+  standalone validate reported **0 errors** (94,648 entities; exit=0, `/tmp/val-standalone3.log`).
+  The full sequential gate chain was then launched in background shell `gatechain` exactly as
+  instructed — `npm run validate && npm run build && npm test && npm run coverage` — with logs
+  at `/tmp/gate-validate.log`, `/tmp/gate-build.log`, `/tmp/gate-test.log`, `/tmp/gate-coverage.log`
+  and PASS markers in `/tmp/gate-chain-status.txt`. Build is expected to take over an hour.
+  Nothing under `data/` may be edited while the chain runs. When the chain completes: commit the
+  regenerated coverage, land batch 4 from `/tmp/numbers-batch4-staging/` (quoting already verified:
+  hijri years are quoted strings), revalidate, commit. The browser workspace remains inaccessible
+  ("workspace is not on screen") — Gemini tab closure and the ChatGPT round still pending on it.
