@@ -1,0 +1,74 @@
+id: quote/tabari-istiqama-sawab
+class: quote
+label:
+  ar: "وَإِنَّمَا وَصَفَهُ اللَّهُ بِالِاسْتِقَامَةِ، لِأَنَّهُ صَوَابٌ لَا خَطَأَ فِيهِ"
+  en: "He described it as upright because it is correctness in which there is no error"
+  ur: "اور اس نے اسے استقامت سے اس لیے وصف کیا کیونکہ وہ درست ہے جس میں کوئی غلطی نہیں"
+  fr: "Il l'a qualifié de droiture parce qu'il est la rectitude dans laquelle il n'y a aucune erreur"
+  es: "Lo calificó de rectitud porque es la corrección en la que no hay error"
+  tr: "Allah onu istikametle vasıfladı çünkü doğrulukta hata yoktur"
+  id: "Allah menyebutnya lurus karena ia kebenaran yang tidak ada kesalahan padanya"
+summary:
+  ar: "قالها الطبري في تفسير «إياك نعبد وإياك نستعين»، في شرح لماذا وُصف الصراط بالاستقامة."
+  en: "Al-Tabari said this in his commentary on 'You alone we worship', explaining why the path is described as upright."
+  ur: "طبری نے «إیاک نعبد وإیاک نستعین» کی تفسیر میں یہ کہا، یہ وضاحت کرتے ہوئے کہ راستے کو استقامت کیوں کہا گیا۔"
+  fr: "Al-Tabari dit cela dans son commentaire de « Toi seul nous adorons », expliquant pourquoi le chemin est qualifié de droit."
+  es: "Al-Tabari dijo esto en su comentario de 'A Ti solo adoramos', explicando por qué el camino es calificado de recto."
+  tr: "Taberî, 'Sana ibadet ederiz' ayetinin tefsirinde bunu söyledi; yolun neden dosdoğru nitelendiğini açıklayarak."
+  id: "Al-Tabari mengatakannya dalam tafsirnya tentang 'Hanya kepada-Mu kami menyembah', menjelaskan mengapa jalan itu disebut lurus."
+text:
+  original:
+    lang: ar
+    text: "وَإِنَّمَا وَصَفَهُ اللَّهُ بِالِاسْتِقَامَةِ، لِأَنَّهُ صَوَابٌ لَا خَطَأَ فِيهِ"
+  translations:
+    en:
+      text: "He described it as upright because it is correctness in which there is no error"
+      license: AI-GENERATED
+    ur:
+      text: "اور اس نے اسے استقامت سے اس لیے وصف کیا کیونکہ وہ درست ہے جس میں کوئی غلطی نہیں"
+      license: AI-GENERATED
+    fr:
+      text: "Il l'a qualifié de droiture parce qu'il est la rectitude dans laquelle il n'y a aucune erreur"
+      license: AI-GENERATED
+    es:
+      text: "Lo calificó de rectitud porque es la corrección en la que no hay error"
+      license: AI-GENERATED
+    tr:
+      text: "Allah onu istikametle vasıfladı çünkü doğrulukta hata yoktur"
+      license: AI-GENERATED
+    id:
+      text: "Allah menyebutnya lurus karena ia kebenaran yang tidak ada kesalahan padanya"
+      license: AI-GENERATED
+attributions:
+- entity: person/al-tabari
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tafsir-tabari-shakir-v01
+delivery:
+  mode: written
+  occasion:
+    ar: "في تفسير الطبري «جامع البيان»، في قول في تأويل «إياك نعبد وإياك نستعين»"
+    en: "In al-Tabari's commentary, in the section on the interpretation of 'You alone we worship and You alone we ask for help'"
+    ur: "طبری کی تفسیر میں، «إیاک نعبد وإیاک نستعین» کی تعبیر کے باب میں"
+    fr: "Dans le commentaire d'al-Tabari, dans la section sur l'interprétation de « Toi seul nous adorons et Toi seul nous implorons »"
+    es: "En el comentario de al-Tabari, en la sección sobre la interpretación de 'A Ti solo adoramos y a Ti solo pedimos ayuda'"
+    tr: "Taberî'nin tefsirinde, 'Sana ibadet ederiz, sana yardım dileriz' ayetinin tefsiri bölümünde"
+    id: "Dalam tafsir al-Tabari, pada bagian tafsir 'Hanya kepada-Mu kami menyembah dan hanya kepada-Mu kami memohon pertolongan'"
+attestations:
+- source: source/tafsir-tabari-shakir-v01
+  work: work/jami-al-bayan-al-tabari
+  locator: "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an, vol. 1, PDF p. 177 (Shakir ed., Maktabat Ibn Taymiyya)"
+  form: verbatim
+  excerpt: "وإنما وصفه الله بالاستقامة، لأنه صواب لا خطأ فيه"
+sources:
+- source/tafsir-tabari-shakir-v01
+provenance:
+  layer: own-research
+  source: "source/tafsir-tabari-shakir-v01 — Jami' al-Bayan, vol. 1, PDF p. 177, Shakir ed., Maktabat Ibn Taymiyya, local harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-tabari-2026-12-08
+status:
+  review: draft
