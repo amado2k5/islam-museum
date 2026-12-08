@@ -1,0 +1,69 @@
+id: quote/abu-hanifa-this-is-our-opinion
+class: quote
+label:
+  ar: هذا رأينا، وهو أحسن ما قدرنا عليه، فمن جاءنا
+  en: This is our opinion — the best we were
+  ur: یہ ہماری رائے ہے اور ہماری استطاعت کے مطابق
+  fr: Voici notre opinion — la meilleure dont nous fûmes
+  es: Esta es nuestra opinión — lo mejor de que
+  tr: Bu bizim reyimiz
+  id: Ini pendapat kami — sebaik yang kami mampu —
+summary:
+  ar: 'قول منسوب إلى أبو حنيفة النعمان بن ثابت: «هذا رأينا، وهو أحسن ما قدرنا عليه، فمن جاءنا».'
+  en: 'A saying attributed to Abu Hanifa al-Nu''man ibn Thabit: “This is our opinion — the best we were”.'
+  ur: 'ابو حنیفہ نعمان بن ثابت سے منسوب قول: «یہ ہماری رائے ہے اور ہماری استطاعت کے مطابق».'
+  fr: 'Parole attribuée à Abu Hanifa al-Nu''man ibn Thabit : « Voici notre opinion — la meilleure dont nous fûmes ».'
+  es: 'Dicho atribuido a Abu Hanifa al-Nu''mán ibn Zábit: «Esta es nuestra opinión — lo mejor de que».'
+  tr: 'Ebu Hanife Numan bin Sabit atfedilen söz: “Bu bizim reyimiz”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hanifah al-Nu''man bin Tsabit: “Ini pendapat kami — sebaik yang kami mampu —”.'
+text:
+  original:
+    lang: ar
+    text: هذا رأينا، وهو أحسن ما قدرنا عليه، فمن جاءنا بأحسن منه قبلناه منه
+  translations:
+    en:
+      text: This is our opinion — the best we were capable of — and whoever brings us better, we accept it from him
+      license: AI-GENERATED
+    ur:
+      text: یہ ہماری رائے ہے اور ہماری استطاعت کے مطابق بہترین ہے؛ جو ہمارے پاس اس سے بہتر لائے ہم اسے قبول کریں گے
+      license: AI-GENERATED
+    fr:
+      text: Voici notre opinion — la meilleure dont nous fûmes capables — et quiconque nous apporte mieux, nous l'acceptons de lui
+      license: AI-GENERATED
+    es:
+      text: Esta es nuestra opinión — lo mejor de que fuimos capaces — y a quien nos traiga algo mejor se lo aceptamos
+      license: AI-GENERATED
+    tr:
+      text: Bu bizim reyimiz, gücümüzün yettiğinin en iyisidir; kim bize daha iyisini getirirse ondan kabul ederiz
+      license: AI-GENERATED
+    id:
+      text: Ini pendapat kami — sebaik yang kami mampu — dan barangsiapa membawa yang lebih baik, kami menerimanya darinya
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-hanifa
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources:
+  - source/tarikh-baghdad-khatib
+delivery:
+  mode: spoken
+  place: place/kufa
+  occasion:
+    ar: قوله في حدود الرأي والاجتهاد
+    en: On the limits of opinion and reasoned judgement
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the tarjama of Abu Hanifa
+  form: verbatim
+  excerpt: فمن جاءنا بأحسن منه قبلناه منه
+sources:
+- source/tarikh-baghdad-khatib
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — the limits of opinion
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-hanifa-2026-12-07
+status:
+  review: draft
