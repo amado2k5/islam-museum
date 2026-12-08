@@ -1,0 +1,74 @@
+id: quote/anas-prayed-both-qiblas
+class: quote
+label:
+  ar: "مَا بَقِيَ أَحَدٌ صَلَّى الْقِبْلَتَيْنِ كِلْتَاهُمَا غَيْرِي"
+  en: "I am the only one left who has prayed toward both qiblas"
+  ur: "ابھی تک صرف میں ہی وہ شخص ہوں جس نے دونوں قبلوں کی طرف نماز پڑھی ہو"
+  fr: "Je suis le seul encore en vie à avoir prié vers les deux qiblas"
+  es: "Soy el único que queda que ha orado hacia las dos qiblas"
+  tr: "İki kıbleye birden namaz kılmış olarak geriye kalan tek kişi benim"
+  id: "Hanya aku yang masih ada yang telah shalat menghadap kedua kiblat"
+summary:
+  ar: "قال أنس بن مالك؛ كان ممن صلى إلى القبلتين: بيت المقدس والكعبة."
+  en: "Anas ibn Malik; he was among those who prayed toward both qiblas: Bayt al-Maqdis and the Kaaba."
+  ur: "انس بن مالک نے کہا؛ وہ ان لوگوں میں سے تھا جنہوں نے دونوں قبلوں کی طرف نماز پڑھی: بیت المقدس اور کعبہ۔"
+  fr: "Anas ibn Malik ; il comptait parmi ceux qui prièrent vers les deux qiblas : Bayt al-Maqdis et la Kaaba."
+  es: "Anas ibn Malik; estuvo entre los que oraron hacia las dos qiblas: Bayt al-Maqdis y la Kaaba."
+  tr: "Enes ibn Malik; iki kıbleye birden namaz kılanlardan biriydi: Beytü'l-Makdis ve Kâbe."
+  id: "Anas ibn Malik; ia termasuk orang yang shalat menghadap kedua kiblat: Baitul Maqdis dan Ka'bah."
+text:
+  original:
+    lang: ar
+    text: "مَا بَقِيَ أَحَدٌ صَلَّى الْقِبْلَتَيْنِ كِلْتَاهُمَا غَيْرِي"
+  translations:
+    en:
+      text: "I am the only one left who has prayed toward both qiblas"
+      license: AI-GENERATED
+    ur:
+      text: "ابھی تک صرف میں ہی وہ شخص ہوں جس نے دونوں قبلوں کی طرف نماز پڑھی ہو"
+      license: AI-GENERATED
+    fr:
+      text: "Je suis le seul encore en vie à avoir prié vers les deux qiblas"
+      license: AI-GENERATED
+    es:
+      text: "Soy el único que queda que ha orado hacia las dos qiblas"
+      license: AI-GENERATED
+    tr:
+      text: "İki kıbleye birden namaz kılmış olarak geriye kalan tek kişi benim"
+      license: AI-GENERATED
+    id:
+      text: "Hanya aku yang masih ada yang telah shalat menghadap kedua kiblat"
+      license: AI-GENERATED
+attributions:
+- entity: person/anas-ibn-malik
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: "في المدينة، بعد نسخ القبلة من بيت المقدس إلى الكعبة"
+    en: "In Medina, after the qibla was changed from Bayt al-Maqdis to the Kaaba"
+    ur: "مدینہ میں، قبلے کے بیت المقدس سے کعبہ کی طرف بدلنے کے بعد"
+    fr: "À Médine, après que la qibla eut été changée de Bayt al-Maqdis vers la Kaaba"
+    es: "En Medina, tras cambiar la qibla de Bayt al-Maqdis a la Kaaba"
+    tr: "Medine'de, kıblenin Beytü'l-Makdis'ten Kâbe'ye çevrilmesinden sonra"
+    id: "Di Madinah, setelah kiblat dialihkan dari Baitul Maqdis ke Ka'bah"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 5 p. 328, entry 988 (Anas ibn Malik)"
+  form: verbatim
+  excerpt: "ما بقي أحد صلى القبلتين كلتيهما غيري"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 5 p. 328, entry 988 (Anas ibn Malik), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-anas-ibn-malik-2026-12-08
+status:
+  review: draft
