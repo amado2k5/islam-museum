@@ -1,117 +1,68 @@
-name: Neo4j sync
+name: Sync Neo4j from git
 
-# Keeps both Neo4j AuraDB instances in step with the graph in git.
+# Keeps the Neo4j projection in step with the graph in git (docs/engineering/93-neo4j-graph-api.md).
 #
-# Git is the single source of truth for the graph (scripts/graph/sync-to-neo4j.ts compiles it from the
-# repository and makes the database agree). This workflow runs that sync every day, once per instance:
-#   - sync-prod -> islam_museum_production
-#   - sync-uat  -> islam_museum_uat
-# A daily run is also a daily write, which keeps each AuraDB Free instance from auto-pausing after
-# 72 hours without one. Connection details live in GitHub Actions secrets (NEO4J_PROD_* / NEO4J_UAT_*);
-# nothing credential-shaped is ever committed.
+# By hand (Actions tab, "Run workflow"): choose the environment (uat or production), the mode and the commit.
+# Production is synced only this way, by the founder, normally right after a production deploy of the site and
+# from the same commit, so the graph API never names a record whose page is not live yet.
 #
-# By hand: "Run workflow" syncs both instances incrementally, or one instance, or a full reconcile.
-
+# On a push to main that changes the graph (records, the predicate registry, class names, or the sync itself):
+# UAT is synced, incrementally, when the repository variable NEO4J_AUTOSYNC_UAT is "true". The variable is the
+# founder's switch: unset, a push syncs nothing. A sync writes to Neo4j only; it publishes nothing to Cloudflare.
 on:
-  schedule:
-    # Daily at 06:23 UTC (01:23 EST / 02:23 EDT) — off the top of the hour, when Actions queues are shorter.
-    - cron: "23 6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "schema/predicates.yaml"
+      - "i18n/*.yaml"
+      - "scripts/graph/**"
+      - "scripts/build-graph.ts"
+      - "scripts/lib.ts"
   workflow_dispatch:
     inputs:
-      target:
+      environment:
         description: "Which instance to sync"
+        required: true
         type: choice
-        options: [all, prod, uat]
-        default: all
+        options: [uat, production]
+        default: uat
       mode:
-        description: "Sync mode (scheduled runs are always incremental)"
+        description: "incremental: write only what changed. full_reconcile: rewrite every node and edge, and apply the schema."
+        required: true
         type: choice
         options: [incremental, full_reconcile]
         default: incremental
+      ref:
+        description: "The commit, tag or branch to sync from"
+        required: false
+        type: string
+        default: main
 
 permissions:
   contents: read
 
-# One sync at a time across the whole workflow: a manual run waits for a scheduled one, never cancels it.
+# One sync per instance at a time. A newer run waits for the one in flight (a sync is never cut off half way), and
+# GitHub keeps only the newest waiting run, so a burst of pushes ends in one sync of the latest commit.
 concurrency:
-  group: neo4j-sync
+  group: neo4j-sync-${{ github.event_name == 'push' && 'uat' || inputs.environment }}
   cancel-in-progress: false
 
 jobs:
-  sync-prod:
-    name: Sync production (islam_museum_production)
-    if: ${{ github.event_name == 'schedule' || inputs.target == 'all' || inputs.target == 'prod' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - name: Write the production env file from secrets
-        env:
-          NEO4J_URI: ${{ secrets.NEO4J_PROD_URI }}
-          NEO4J_USERNAME: ${{ secrets.NEO4J_PROD_USERNAME }}
-          NEO4J_PASSWORD: ${{ secrets.NEO4J_PROD_PASSWORD }}
-        run: |
-          {
-            echo "NEO4J_URI=$NEO4J_URI"
-            echo "NEO4J_USERNAME=$NEO4J_USERNAME"
-            echo "NEO4J_PASSWORD=$NEO4J_PASSWORD"
-            echo "NEO4J_DATABASE=neo4j"
-            echo "NEO4J_ENVIRONMENT=prod"
-            echo "NEO4J_TIER=free"
-          } > neo4j-sync.env
-      - name: Sync production
-        run: |
-          if [ "${{ inputs.mode }}" = "full_reconcile" ]; then
-            npm run neo4j:sync -- --env-file neo4j-sync.env --mode full_reconcile
-          else
-            npm run neo4j:sync -- --env-file neo4j-sync.env
-          fi
-      - name: Audit production (counts after the sync)
-        run: npm run neo4j:sync -- --env-file neo4j-sync.env --audit
-      - name: Remove the env file
-        if: always()
-        run: rm -f neo4j-sync.env
+  uat-on-push:
+    if: github.event_name == 'push' && vars.NEO4J_AUTOSYNC_UAT == 'true'
+    uses: ./.github/workflows/neo4j-sync-env.yml
+    with:
+      environment: uat
+      mode: incremental
+      ref: ${{ github.sha }}
+    secrets: inherit
 
-  sync-uat:
-    name: Sync UAT (islam_museum_uat)
-    if: ${{ github.event_name == 'schedule' || inputs.target == 'all' || inputs.target == 'uat' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - name: Write the UAT env file from secrets
-        env:
-          NEO4J_URI: ${{ secrets.NEO4J_UAT_URI }}
-          NEO4J_USERNAME: ${{ secrets.NEO4J_UAT_USERNAME }}
-          NEO4J_PASSWORD: ${{ secrets.NEO4J_UAT_PASSWORD }}
-        run: |
-          {
-            echo "NEO4J_URI=$NEO4J_URI"
-            echo "NEO4J_USERNAME=$NEO4J_USERNAME"
-            echo "NEO4J_PASSWORD=$NEO4J_PASSWORD"
-            echo "NEO4J_DATABASE=neo4j"
-            echo "NEO4J_ENVIRONMENT=uat"
-            echo "NEO4J_TIER=free"
-          } > neo4j-sync.env
-      - name: Sync UAT
-        run: |
-          if [ "${{ inputs.mode }}" = "full_reconcile" ]; then
-            npm run neo4j:sync -- --env-file neo4j-sync.env --mode full_reconcile
-          else
-            npm run neo4j:sync -- --env-file neo4j-sync.env
-          fi
-      - name: Audit UAT (counts after the sync)
-        run: npm run neo4j:sync -- --env-file neo4j-sync.env --audit
-      - name: Remove the env file
-        if: always()
-        run: rm -f neo4j-sync.env
+  by-hand:
+    if: github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/neo4j-sync-env.yml
+    with:
+      environment: ${{ inputs.environment }}
+      mode: ${{ inputs.mode }}
+      ref: ${{ inputs.ref }}
+    secrets: inherit
