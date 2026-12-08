@@ -24,6 +24,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Three work pages: Abu Ubayd's Gharib al-Hadith (among the first works on the rare words of hadith, forty years in the making), Ahmad Rida's Mu'jam Matn al-Lugha (the five-volume twentieth-century dictionary) and Hassan ibn Thabit's verses excusing the one who stayed behind from Khaybar.
 - Four work pages: Ibn Ishaq's Sira (the earliest independent sira, in Zakkar's edition), al-Alusi's Ruh al-Ma'ani, al-Busiri's Qasidat al-Burda and al-Taftazani's Sharh al-Aqa'id al-Nasafiyya.
 - Four work pages: al-Khazini's Mizan al-Hikma (the balances and weights treatise of 515/1121), two Mutanabbi odes (the Kafur ode of 346 and the Kufa ode recalling Egypt) and Hassan ibn Thabit's Ridda verses.
 - Four more new records from the cited stubs: Fakhr al-Din Isa (the Mosul ruler for whom al-Fakhri was written), Hindushah ibn Sanjar (its Persian translator), Ibn al-Nakib (the Damascene muhaddith who gave Ibn Rajab his ijaza) and Ma'mun ibn Ma'mun (the Khwarazmshah who hosted al-Tha'alibi).
