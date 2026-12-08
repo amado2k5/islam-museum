@@ -256,3 +256,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-fix-9` (1 page).** Final correction batch of the round budget.
 - **8 Dec 2026, packet `deepseek-new-9` (4 new records).** Resumed after the round-limit pause; ninth new-records batch.
 - **8 Dec 2026, packet `deepseek-new-10` (2 rewrites and 1 enrichment).** The two remaining cited stubs were duplicates of existing records; the Balban fact was added to his page.
+- **8 Dec 2026, packet `deepseek-work-4` (4 work pages).** A scientific treatise and three poem records.
