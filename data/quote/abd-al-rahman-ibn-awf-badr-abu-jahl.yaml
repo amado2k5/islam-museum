@@ -1,0 +1,79 @@
+id: quote/abd-al-rahman-ibn-awf-badr-abu-jahl
+class: quote
+label:
+  ar: "ألا تراني؟ هذا صاحبكما الذي تسألان عنه"
+  en: "Don't you see? This is your man — the one you were asking about"
+  ur: "کیا تم نہیں دیکھتے؟ یہ تمھارا آدمی ہے — وہی جس کے بارے میں تم پوچھ رہے تھے"
+  fr: "Ne voyez-vous pas ? C'est votre homme — celui dont vous parliez"
+  es: "¿No lo veis? Este es vuestro hombre — el que preguntabais"
+  tr: "Görmüyor musunuz? İşte o adam — sorduğunuz kişi"
+  id: "Tidakkah kalian melihat? Inilah orang kalian — yang sedang kalian tanyakan"
+summary:
+  ar: "قول عبد الرحمن بن عوف لغلامين من الأنصار في صف بدر وهما يسألان عن أبي جهل، حين نظر إلى أبي جهل يزول في الناس."
+  en: "Abd al-Rahman ibn Awf's words to two Ansari youths in the ranks at Badr as they asked about Abu Jahl, when he saw Abu Jahl passing among the people."
+  ur: "بدر کے صف میں دو انصاری نوجوانوں کے لیے عبد الرحمن بن عوف کا یہ قول جب وہ ابو جہل کے بارے میں پوچھ رہے تھے اور اس نے ابو جہل کو لوگوں میں گزرتے دیکھا۔"
+  fr: "Parole d'Abd al-Rahman ibn Awf à deux jeunes Ansar dans les rangs à Badr alors qu'ils demandaient Abû Jahl, quand il vit Abû Jahl passer parmi les gens."
+  es: "Palabra de Abd al-Rahman ibn Awf a dos jóvenes Ansar en las filas de Badr mientras preguntaban por Abu Yahl, cuando vio a Abu Yahl pasar entre la gente."
+  tr: "Abdül Rahman b. Avf'ın, Bedir saflarında Ebu Cehil'i soran iki Ensar gencine söylediği söz; Ebu Cehil'in insanlar arasında geçtiğini gördüğünde."
+  id: "Ucapan Abd al-Rahman ibn Awf kepada dua pemuda Anshar di barisan Badar saat mereka menanyakan Abu Jahal, ketika ia melihat Abu Jahal berlalu di antara orang-orang."
+text:
+  original:
+    lang: ar
+    text: "أَلَا تَرَيَانِ؟ هَذَا صَاحِبُكُمَا الَّذِي تَسْأَلَانِ عَنْهُ"
+  translations:
+    en:
+      text: "Don't you see? This is your man — the one you were asking about"
+      license: AI-GENERATED
+    ur:
+      text: "کیا تم نہیں دیکھتے؟ یہ تمھارا آدمی ہے — وہی جس کے بارے میں تم پوچھ رہے تھے"
+      license: AI-GENERATED
+    fr:
+      text: "Ne voyez-vous pas ? C'est votre homme — celui dont vous parliez"
+      license: AI-GENERATED
+    es:
+      text: "¿No lo veis? Este es vuestro hombre — el que preguntabais"
+      license: AI-GENERATED
+    tr:
+      text: "Görmüyor musunuz? İşte o adam — sorduğunuz kişi"
+      license: AI-GENERATED
+    id:
+      text: "Tidakkah kalian melihat? Inilah orang kalian — yang sedang kalian tanyakan"
+      license: AI-GENERATED
+attributions:
+- entity: person/abd-al-rahman-ibn-awf
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/musnad-ahmad
+delivery:
+  mode: spoken
+  place: place/badr
+  event: event/battle-of-badr
+  date:
+    hijri: '0002'
+    precision: year
+    status: historical
+  occasion:
+    ar: "في صف بدر، بين غلامين من الأنصار كانا يسألان عن أبي جهل"
+    en: "In the ranks at Badr, to two Ansari youths who were asking about Abu Jahl"
+    ur: "بدر کے صف میں، دو انصاری نوجوانوں سے جو ابو جہل کے بارے میں پوچھ رہے تھے"
+    fr: "Dans les rangs à Badr, à deux jeunes Ansar qui demandaient Abû Jahl"
+    es: "En las filas de Badr, a dos jóvenes Ansar que preguntaban por Abu Yahl"
+    tr: "Bedir saflarında, Ebu Cehil'i soran iki Ensar gencine"
+    id: "Di barisan Badar, kepada dua pemuda Anshar yang menanyakan Abu Jahal"
+attestations:
+- source: source/musnad-ahmad
+  locator: "musnad Abd al-Rahman ibn Awf al-Zuhri, hadith 1673 (Darussalam edition, printed pp. 140–141)"
+  form: verbatim
+  excerpt: "أَلَا تَرَيَانِ؟ هَذَا صَاحِبُكُمَا الَّذِي تَسْأَلَانِ عَنْهُ"
+sources:
+- source/musnad-ahmad
+provenance:
+  layer: own-research
+  source: "source/musnad-ahmad — musnad Abd al-Rahman ibn Awf al-Zuhri, hadith 1673, local Darussalam edition (OpenITI text held locally)"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-abd-al-rahman-ibn-awf-2026-12-08
+status:
+  review: draft

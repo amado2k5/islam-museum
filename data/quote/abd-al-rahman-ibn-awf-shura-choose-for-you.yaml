@@ -1,0 +1,80 @@
+id: quote/abd-al-rahman-ibn-awf-shura-choose-for-you
+class: quote
+label:
+  ar: "هل لكم إلى أن أختار لكم وأتفصى منها؟"
+  en: "Would you have me choose for you and take counsel among them?"
+  ur: "کیا تم چاہتے ہو کہ میں تمھارے لیے منتخب کروں اور ان میں سے مشورہ کروں؟"
+  fr: "Voulez-vous que je choisisse pour vous et que je délibère parmi eux ?"
+  es: "¿Queréis que yo elija por vosotros y me asesore entre ellos?"
+  tr: "İstersiniz ki sizin için seçeyim ve onlar arasında istişare edeyim?"
+  id: "Maukah kalian aku memilih untuk kalian dan bermusyawarah di antara mereka?"
+summary:
+  ar: "قول عبد الرحمن بن عوف لأصحاب الشورى حين وليها بعد وفاة عمر بن الخطاب: هل لكم إلى أن أختار لكم وأتفصى منها؟."
+  en: "Abd al-Rahman ibn Awf's words to the members of the shura when he took charge after Umar ibn al-Khattab's death: would you have me choose for you and take counsel among them?"
+  ur: "عمر بن خطاب کی وفات کے بعد جب عبد الرحمن بن عوف شوری کے سربراہ بنا تو اس کا یہ قول ارکانِ شوری سے: کیا تم چاہتے ہو کہ میں تمھارے لیے منتخب کروں اور ان میں سے مشورہ کروں؟"
+  fr: "Parole d'Abd al-Rahman ibn Awf aux membres de la choura quand il la prit en charge après la mort d'Umar ibn al-Khattab : voulez-vous que je choisisse pour vous et que je délibère parmi eux ?"
+  es: "Palabra de Abd al-Rahman ibn Awf a los miembros del consejo cuando lo asumió tras la muerte de Umar ibn al-Jattab: ¿queréis que yo elija por vosotros y me asesore entre ellos?"
+  tr: "Abdül Rahman b. Avf'ın, Ömer b. Hattab'ın ölümünden sonra şurayı üstlenince üyelerine söylediği söz: istersiniz ki sizin için seçeyim ve onlar arasında istişare edeyim?"
+  id: "Ucapan Abd al-Rahman ibn Awf kepada para anggota musyawarah ketika ia memimpinnya setelah wafatnya Umar ibn Khattab: maukah kalian aku memilih untuk kalian dan bermusyawarah di antara mereka?"
+text:
+  original:
+    lang: ar
+    text: "هَلْ لَكُمْ إِلَى أَنْ أَخْتَارَ لَكُمْ وَأَتَفَصَّى مِنْهَا؟"
+  translations:
+    en:
+      text: "Would you have me choose for you and take counsel among them?"
+      license: AI-GENERATED
+    ur:
+      text: "کیا تم چاہتے ہو کہ میں تمھارے لیے منتخب کروں اور ان میں سے مشورہ کروں؟"
+      license: AI-GENERATED
+    fr:
+      text: "Voulez-vous que je choisisse pour vous et que je délibère parmi eux ?"
+      license: AI-GENERATED
+    es:
+      text: "¿Queréis que yo elija por vosotros y me asesore entre ellos?"
+      license: AI-GENERATED
+    tr:
+      text: "İstersiniz ki sizin için seçeyim ve onlar arasında istişare edeyim?"
+      license: AI-GENERATED
+    id:
+      text: "Maukah kalian aku memilih untuk kalian dan bermusyawarah di antara mereka?"
+      license: AI-GENERATED
+attributions:
+- entity: person/abd-al-rahman-ibn-awf
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  event: event/shura-council-of-uthman
+  date:
+    hijri: '0023'
+    precision: year
+    status: historical
+  occasion:
+    ar: "حين ولي عبد الرحمن بن عوف الشورى بعد وفاة عمر بن الخطاب"
+    en: "When Abd al-Rahman ibn Awf took charge of the shura after Umar ibn al-Khattab's death"
+    ur: "جب عمر بن خطاب کی وفات کے بعد عبد الرحمن بن عوف شوری کے سربراہ بنا"
+    fr: "Quand Abd al-Rahman ibn Awf prit en charge la choura après la mort d'Umar ibn al-Khattab"
+    es: "Cuando Abd al-Rahman ibn Awf asumió el consejo tras la muerte de Umar ibn al-Jattab"
+    tr: "Abdül Rahman b. Avf, Ömer b. Hattab'ın ölümünden sonra şurayı üstlendiğinde"
+    id: "Ketika Abd al-Rahman ibn Awf memimpin musyawarah setelah wafatnya Umar ibn Khattab"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "vol. 3, p. 124 (biography of Abd al-Rahman ibn Awf, hadith 3202)"
+  form: verbatim
+  excerpt: "هَلْ لَكُمْ إِلَى أَنْ أَخْتَارَ لَكُمْ وَأَتَفَصَّى مِنْهَا؟"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 3, p. 124, biography of Abd al-Rahman ibn Awf (OpenITI text held locally)"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-abd-al-rahman-ibn-awf-2026-12-08
+status:
+  review: draft
