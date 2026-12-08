@@ -184,3 +184,21 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
 
 - 8 December 2026 — requested by the founder in chat; plan approved with the decisions:
   new `figure` class; research in parallel and continuously. Phase 0 written.
+- 8 December 2026 — Phase 1 skeleton and pilot landed locally (commits `3898c6bdd11`,
+  `54abbe7f17d`, `b8eaa7e7cd4`, `9754176ba4f`; not pushed): the `figure` class — schema,
+  validation (`scripts/figures.ts` coherence rules: exactly one of value / value_min+max;
+  a range needs both bounds; variants carry sources), registration across the build fold,
+  browse and export machinery; the `/[lang]/numbers/` explorer (counters' band, counting
+  bands, carved-plate cards, no-JS complete, filter as progressive enhancement);
+  `/api/v1/numbers.json` documented in the OpenAPI description and llms.txt; nav and i18n
+  in all seven languages in the same commit; a pilot of 14 sourced figures across all nine
+  sections with 4 new source records (Farrin 2019 for the verse-count variants, Pew 2017,
+  Arab News/KFQPC 2013, Wasserstein 2012). `npm run validate`: 0 errors. The hosting-split
+  lists needed no change — verified: `R2_DATA_DIRS` covers dist output directories only, and
+  entity data ships inside the compiled graph/API (the `api` prefix and language trees are
+  already R2-served), so `data/figure/` has no static output of its own. Leads file:
+  `docs/delegation/numbers-leads.md`. Open items: the home-page emblem touches
+  `site/src/components/Landing.astro`, which carries another lane's uncommitted work —
+  founder decision needed on sequencing; `npm run build` verification of the full site
+  outstanding at this entry's writing; coverage regeneration and the continuous
+  browser-research rounds (Gemini, ChatGPT, web) are the immediate next steps.
