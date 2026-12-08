@@ -1,0 +1,59 @@
+id: figure/prophet-ghazawat-combat
+class: figure
+label:
+  ar: الغزوات التي قاتل فيها النبي بنفسه
+  en: The expeditions in which the Prophet fought himself
+  ur: وہ غزوے جن میں نبی نے خود قتال فرمایا
+  fr: Les expéditions où le Prophète combattit lui-même
+  es: Las expediciones en las que el Profeta combatió en persona
+  tr: Peygamberin bizzat savaştığı gazveler
+  id: Ekspedisi di mana Nabi sendiri berperang
+summary:
+  ar: 'قاتل النبي من غزواته في تسع كما نص ابن القيم: بدر وأحد والخندق وقريظة والمصطلق وخيبر والفتح وحنين والطائف — تعدادًا على زاد المعاد.'
+  en: 'Of his expeditions the Prophet fought in nine, as Ibn al-Qayyim states: Badr, Uhud, the Trench, Qurayza, al-Mustaliq, Khaybar,
+    the Conquest, Hunayn and al-Ta''if — an enumeration over Zad al-Ma''ad.'
+  ur: 'اپنے غزوات میں سے نبی نے نو میں قتال فرمایا جیسا کہ ابن قیم نے نص کیا: بدر، احد، خندق، قریظہ، مصطلق، خیبر، فتح، حنین اور طائف
+    — زاد المعاد پر کی گئی شمار۔'
+  fr: 'Le Prophète combattit en personne dans neuf de ses expéditions, comme le stipule Ibn al-Qayyim : Badr, Uhud, le Fossé, Qurayza,
+    al-Mustaliq, Khaybar, la Conquête, Hunayn et al-Ta''if — un dénombrement sur Zad al-Ma''ad.'
+  es: 'El Profeta combatió en persona en nueve de sus expediciones, como establece Ibn al-Qayyim: Badr, Uhud, el Foso, Qurayza, al-Mustaliq,
+    Jáibar, la Conquista, Hunayn y at-Ta''if — una enumeración sobre Zad al-Ma''ad.'
+  tr: 'Peygamber, İbn Kayyim''in belirttiğine göre gazvelerinin dokuzunda bizzat savaştı: Bedir, Uhud, Hendek, Kurayza, Müstalik, Hayber,
+    Fetih, Huneyn ve Taif — Zadü''l-Mead üzerinden bir dökümdür.'
+  id: 'Nabi sendiri berperang dalam sembilan ekspedisi, sebagaimana dinyatakan Ibn Qayyim: Badar, Uhud, Khandaq, Quraizah, al-Mustaliq,
+    Khaibar, Fathu Makkah, Hunain dan Taif — enumerasi atas Zad al-Ma''ad.'
+unit:
+  ar: غزوة
+  en: expeditions
+  ur: غزوے
+  fr: expéditions
+  es: expediciones
+  tr: gazve
+  id: ekspedisi
+nature: enumeration
+counted:
+  label:
+    ar: غزوات الاشتباك التي قاتل فيها بنفسه
+    en: the combat expeditions he fought in himself
+    ur: وہ جنگیں جن میں انہوں نے خود حصہ لیا
+    fr: les expéditions de combat où il combattit lui-même
+    es: las expediciones de combate en las que luchó en persona
+    tr: bizzat savaştığı muharebe gazveleri
+    id: ekspedisi tempur yang disertainya sendiri
+  about:
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/zad-al-maad-ibn-al-qayyim
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 9

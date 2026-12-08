@@ -1,0 +1,79 @@
+id: figure/uhud-martyrs
+class: figure
+label:
+  ar: شهداء أحد
+  en: The martyrs of Uhud
+  ur: احد کے شہدا
+  fr: Les martyrs d'Uhud
+  es: Los mártires de Uhud
+  tr: Uhud şehitleri
+  id: Syuhada Uhud
+summary:
+  ar: 'استشهد يوم أحد خمسة وستون من المسلمين على تعداد ابن إسحاق، وقال البراء بن عازب: سبعون — فبين العددين بقي أثر اختلاف الرواية في
+    الكتب نفسها.'
+  en: Sixty-five Muslims fell as martyrs at Uhud on Ibn Ishaq's enumeration, while al-Bara' ibn Azib said seventy — the two numbers
+    keeping the trace of the transmission's difference in the books themselves.
+  ur: احد کے دن ابن اسحاق کی گنتی سے پینسٹھ مسلمان شہید ہوئے، اور براء بن عازب کہتے ہیں ستر — دونوں اعداد میں روایت کے اختلاف کا اثر
+    خود کتب میں محفوظ ہے۔
+  fr: Soixante-cinq musulmans tombèrent en martyrs à Uhud selon le dénombrement d'Ibn Ishaq, tandis qu'al-Bara' ibn Azib dit soixante-dix
+    — les deux nombres gardant dans les livres mêmes la trace de la divergence des transmissions.
+  es: Sesenta y cinco musulmanes cayeron mártires en Uhud según el recuento de Ibn Ishaq, mientras al-Bara' ibn Azib dijo setenta —
+    las dos cifras guardando en los propios libros el rastro de la divergencia de las transmisiones.
+  tr: İbn İshak'ın sayımına göre Uhud'da altmış beş müslüman şehit düştü; Beraa bin Azip ise yetmiş demiştir — iki sayı, rivayet farkının
+    izini kitapların içinde saklar.
+  id: Enam puluh lima Muslimin gugur syahid di Uhud mengikut kiraan Ibn Ishaq, manakala al-Bara' bin Azib berkata tujuh puluh — kedua
+    angka menyimpan jejak perbezaan riwayat dalam kitab itu sendiri.
+unit:
+  ar: شهيدًا
+  en: martyrs
+  ur: شہید
+  fr: martyrs
+  es: mártires
+  tr: şehit
+  id: syahid
+nature: enumeration
+counted:
+  label:
+    ar: من استشهد من المسلمين يوم أحد
+    en: the Muslims who fell as martyrs at Uhud
+    ur: احد میں شہید ہونے والے مسلمان
+    fr: les musulmans tombés en martyrs à Uhud
+    es: los musulmanes caídos como mártires en Uhud
+    tr: Uhud'da şehit düşen müslümanlar
+    id: Muslimin yang gugur syahid di Uhud
+  about:
+  - event/battle-of-uhud
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 65
+variants:
+- value: 70
+  note:
+    ar: عدد البراء بن عازب في صحيح البخاري
+    en: the count of al-Bara' ibn Azib in Sahih al-Bukhari
+    ur: صحیح بخاری میں براء بن عازب کی گنتی
+    fr: le compte d'al-Bara' ibn Azib dans le Sahih d'al-Bukhari
+    es: el recuento de al-Bara' ibn Azib en el Sahih de al-Bujari
+    tr: Sahih-i Buhari'de Beraa bin Azip'in sayısı
+    id: kiraan al-Bara' bin Azib dalam Sahih al-Bukhari
+  sources:
+  - source/ibn-hisham-sira
+scope:
+  date:
+    edtf: '0625'
+    hijri: '0003'
+    calendar: julian
+    precision: year
+    status: tradition
