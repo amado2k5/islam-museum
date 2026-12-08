@@ -1,0 +1,68 @@
+id: quote/shafii-weakest-of-people
+class: quote
+label:
+  ar: أضعف الناس من عجز عن اكتساب الإخوان
+  en: The weakest of people is the one incapable of
+  ur: سب سے کمزور وہ ہے جو بھائی حاصل کرنے
+  fr: Le plus faible des hommes est celui qui ne
+  es: El más débil de los hombres es quien no
+  tr: İnsanların en zayıfı kardeş edinmekten aciz olandır
+  id: Manusia terlemah adalah yang tidak mampu memperoleh saudara
+summary:
+  ar: 'قول منسوب إلى محمد بن إدريس الشافعي: «أضعف الناس من عجز عن اكتساب الإخوان».'
+  en: 'A saying attributed to Muhammad ibn Idris al-Shafi''i: “The weakest of people is the one incapable of”.'
+  ur: 'محمد بن ادریس شافعی سے منسوب قول: «سب سے کمزور وہ ہے جو بھائی حاصل کرنے».'
+  fr: 'Parole attribuée à Muhammad ibn Idris al-Shafi''i : « Le plus faible des hommes est celui qui ne ».'
+  es: 'Dicho atribuido a Muhammad ibn Idris al-Shafí''í: «El más débil de los hombres es quien no».'
+  tr: 'Muhammed bin İdris eş-Şafii atfedilen söz: “İnsanların en zayıfı kardeş edinmekten aciz olandır”.'
+  id: 'Perkataan yang dinisbahkan kepada Muhammad bin Idris asy-Syafi''i: “Manusia terlemah adalah yang tidak mampu memperoleh saudara”.'
+text:
+  original:
+    lang: ar
+    text: أضعف الناس من عجز عن اكتساب الإخوان، وأضعف منه من ضيع من اكتسب منهم
+  translations:
+    en:
+      text: The weakest of people is the one incapable of gaining brothers, and weaker still is the one who squanders those he gained
+      license: AI-GENERATED
+    ur:
+      text: سب سے کمزور وہ ہے جو بھائی حاصل کرنے سے عاجز ہو اور اس سے بھی کمزور وہ جو حاصل کیے ہوئے بھائیوں کو ضائع کرے
+      license: AI-GENERATED
+    fr:
+      text: Le plus faible des hommes est celui qui ne peut se faire des frères, et plus faible encore celui qui perd ceux qu'il a gagnés
+      license: AI-GENERATED
+    es:
+      text: El más débil de los hombres es quien no puede ganarse hermanos, y más débil aún quien pierde a los que ganó
+      license: AI-GENERATED
+    tr:
+      text: İnsanların en zayıfı kardeş edinmekten aciz olandır; ondan da zayıfı edindiklerini kaybedendir
+      license: AI-GENERATED
+    id:
+      text: Manusia terlemah adalah yang tidak mampu memperoleh saudara, dan lebih lemah lagi yang menyia-nyiakan yang telah didapatnya
+      license: AI-GENERATED
+attributions:
+- entity: person/al-shafii
+  standing: traditional
+  confidence: low
+  rank: 5
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  occasion:
+    ar: قوله في فقدان الإخوان
+    en: On gaining and keeping companions
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of al-Shafi'i
+  form: verbatim
+  excerpt: من عجز عن اكتساب الإخوان
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — on companions
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-shafii-2026-12-07
+status:
+  review: draft
