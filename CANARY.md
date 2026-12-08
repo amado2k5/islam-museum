@@ -19,6 +19,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Three more new person records from the cited explorer stubs: Ahmad ibn Rajab (the father of Ibn Rajab al-Hanbali), Sharaf al-Din 'Isa al-Maghribi (Ibn al-Mulaqqin's stepfather and first teacher) and 'Abd Allah ibn 'Abd al-Barr (the father of the Andalusian hadith scholar); Ibn Qani' al-Baghawi's page gains the notice that al-Daraqutni heard from him.
 - Three new person records from the explorer-lane stubs, each from its own cited source: Abu al-Hasan al-Khatib (the father of al-Khatib al-Baghdadi and preacher of Darzijan), al-Sa'in Hibat Allah ibn Asakir (Ibn Asakir's elder brother, the Shafi'i jurist and mufti of Damascus) and Muhyi al-Din Yahya al-Umari (the head of the Diwan al-Insha in Damascus and Egypt).
 - Abd al-Qadir al-Shalabi's page gains his death in Medina and burial in al-Baqi; Abd al-Samad ibn Ahmad al-Bazzaz gets his first Arabic page as a thirteenth-century jurist and muhaddith (d. 1228).
 - Two records that had no Arabic page get their first from their own cited data: Hatefi (the Timurid poet of Herat, Jami's nephew, his own Khamsa, 1454–1521) and Ya'qub al-Jarkhi (the early Naqshbandi master, 1360–1447).
