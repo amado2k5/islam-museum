@@ -244,3 +244,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-fix-6` (2 pages).** Shah Jahan expanded from his record's date notes; a heading fix in Bahadur Shah Zafar.
 - **8 Dec 2026, packet `deepseek-thin-9` (4 first pages).** Records whose dated source notes were richer than their stub summaries.
 - **8 Dec 2026, packet `deepseek-thin-10` (2 first pages).** Records with dated source notes and no page.
+- **8 Dec 2026, packet `deepseek-new-6` (4 new records).** Sixth new-records batch; two Umari brothers wired to their father and to Shihab al-Din.
