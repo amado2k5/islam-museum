@@ -1,0 +1,71 @@
+id: quote/biruni-news-not-witness
+class: quote
+label:
+  ar: ليس الخبر كالعيان
+  en: Report is not like eyewitness
+  ur: خبر عیاں کی مانند نہیں
+  fr: Le récit n'est pas comme l'observation
+  es: El relato no es como la vista
+  tr: Haber, görme gibi değildir
+  id: Khabar tidaklah seperti penyaksian
+summary:
+  ar: "افتتاح مقدمة البيروني لكتاب تحقيق ما للهند: يصحّ قول القائل «ليس الخبر كالعيان» لأن العيان إدراك العين للمنظور في زمان وجوده ومكان حصوله."
+  en: "Al-Biruni's opening of the Kitab al-Hind preface: the saying “report is not like eyewitness” is true, for eyewitness is the eye's perception of what is seen in its time and place."
+  ur: "تحقیق ما لل ہند کے دیباچے کا آغاز: القائل کی بات «خبر عیاں کی مانند نہیں» درست ہے، کیونکہ عیاں کا مطلب اس چیز کا ادراک ہے جو اپنے زمانے اور جگہ میں موجود ہو۔"
+  fr: "Ouverture de la préface d'al-Biruni au Kitab al-Hind : le propos « le récit n'est pas comme l'observation » est juste, car l'observation est la perception par l'œil de ce qui est vu dans son temps et son lieu."
+  es: "Apertura del prefacio de al-Biruni al Kitab al-Hind: es cierto el dicho «el relato no es como la vista», porque la vista es la percepción del ojo de lo visto en su tiempo y lugar."
+  tr: "El-Bîrûnî'nin Kitâbü'l-Hind mukaddimesinin açılışı: “Haber, görme gibi değildir” sözü doğrudur; çünkü görme, görülen şeyin kendi zamanı ve yerinde gözün idrakidir."
+  id: "Pembukaan mukaddimah Kitab al-Hind karya al-Biruni: benar sabda “khabar tidaklah seperti penyaksian”, sebab penyaksian ialah indra mata terhadap yang dilihat pada waktu dan tempatnya."
+text:
+  original:
+    lang: ar
+    text: إنما صدق قول القائل ليس الخبر كالعيان، لأن العيان هو إدراك عين الناظر عين المنظور إليه في زمان وجوده وفي مكان حصوله
+  translations:
+    en:
+      text: The saying “report is not like eyewitness” is true, for eyewitness is the perception by the eye of the observer of the eye of that which is looked at, in the time of its existence and the place of its obtaining
+      license: AI-GENERATED
+    ur:
+      text: القائل کی بات درست ہے کہ «خبر عیاں کی مانند نہیں»، کیونکہ عیاں اس چیز کا ادراک ہے جو اپنے زمانے اور جگہ میں موجود ہو، دیکھنے والے کی آنکھ کا دیکھا گیا چیز پر ادراک
+      license: AI-GENERATED
+    fr:
+      text: Le propos « le récit n'est pas comme l'observation » est juste, car l'observation est la perception par l'œil du spectateur de ce qui est regardé, au temps de son existence et au lieu de son obtention
+      license: AI-GENERATED
+    es:
+      text: Es cierto el dicho «el relato no es como la vista», porque la vista es la percepción por el ojo del observador de lo mirado, en el tiempo de su existencia y el lugar de su presencia
+      license: AI-GENERATED
+    tr:
+      text: “Haber, görme gibi değildir” sözü doğrudur; çünkü görme, bakanın gözünün bakılan şeyin varlık zamanında ve bulunduğu yerde idrakidir
+      license: AI-GENERATED
+    id:
+      text: Benar sabda “khabar tidaklah seperti penyaksian”, sebab penyaksian ialah indra mata si pengamat terhadap yang dipandang pada masa keberadaannya dan tempat diperolehnya
+      license: AI-GENERATED
+attributions:
+- entity: person/al-biruni-muhammad-ibn-ahmad
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/kitab-al-hind-shamela-11655
+delivery:
+  mode: written
+  event: event/tahqiq-ma-lil-hind-composed
+  place: place/ghazna
+  occasion:
+    ar: افتتاحية كتابه تحقيق ما للهند في بيان قيمة الخبر
+    en: The opening of his Kitab al-Hind on the value of report
+attestations:
+- source: source/kitab-al-hind-shamela-11655
+  work: work/kitab-al-hind
+  locator: Kitab al-Hind, author's preface, printed p. 12 (Shamela book 11655 p. 10)
+  form: verbatim
+  excerpt: إنما صدق قول القائل ليس الخبر كالعيان، لأن العيان هو إدراك عين الناظر عين المنظور إليه
+sources:
+- source/kitab-al-hind-shamela-11655
+provenance:
+  layer: own-research
+  source: source/kitab-al-hind-shamela-11655 — Kitab al-Hind preface, Shamela page 10 opened during sequential research
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-biruni-muhammad-ibn-ahmad-2026-12-08
+status:
+  review: draft
