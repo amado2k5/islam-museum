@@ -1,0 +1,74 @@
+id: quote/tabari-muhtadi-jahil
+class: quote
+label:
+  ar: "فَغَيْرُ جَائِزٍ أَنْ يَكُونَ بِهِ مَهْتَدِيًا، مَنْ كَانَ بِمَا يُهْدَى إِلَيْهِ جَاهِلًا"
+  en: "So it is not permissible that one be guided by that of which he is ignorant"
+  ur: "تو یہ جائز نہیں کہ کوئی اس سے ہدایت پائے جسے وہ نہیں جانتا"
+  fr: "Il n'est donc pas permis que l'on soit guidé par ce dont on est ignorant"
+  es: "Así que no es lícito que uno sea guiado por aquello que ignora"
+  tr: "Öyleyse, kendisinin bilmediği şeye kendisinin yol gösterilmiş olması caiz değildir"
+  id: "Maka tidaklah halal seseorang dipimpin oleh sesuatu yang tidak diketahuinya"
+summary:
+  ar: "قالها الطبري في مقدمته تعقيبًا على قوله إنه لا يجوز أن يكون المرء مهتديًا بما هو جاهل به."
+  en: "Al-Tabari said this in his introduction, following his statement that one cannot be guided by what he does not know."
+  ur: "طبری نے اپنے مقدمے میں یہ کہا، اس بات کے بعد کہ کوئی اس چیز سے ہدایت یافتہ نہیں ہو سکتا جسے وہ نہیں جانتا۔"
+  fr: "Al-Tabari dit cela dans son introduction, après avoir déclaré qu'on ne peut être guidé par ce qu'on ignore."
+  es: "Al-Tabari dijo esto en su introducción, tras declarar que nadie puede ser guiado por lo que ignora."
+  tr: "Taberî, bir kimsenin bilmediği şeyle hidayete erebileceği yönündeki ifadesinin ardından bunu söyledi."
+  id: "Al-Tabari mengatakannya dalam pengantarnya, menyusul pernyataannya bahwa seseorang tidak dapat diberi petunjuk oleh sesuatu yang tidak diketahuinya."
+text:
+  original:
+    lang: ar
+    text: "فَغَيْرُ جَائِزٍ أَنْ يَكُونَ بِهِ مَهْتَدِيًا، مَنْ كَانَ بِمَا يُهْدَى إِلَيْهِ جَاهِلًا"
+  translations:
+    en:
+      text: "So it is not permissible that one be guided by that of which he is ignorant"
+      license: AI-GENERATED
+    ur:
+      text: "تو یہ جائز نہیں کہ کوئی اس سے ہدایت پائے جسے وہ نہیں جانتا"
+      license: AI-GENERATED
+    fr:
+      text: "Il n'est donc pas permis que l'on soit guidé par ce dont on est ignorant"
+      license: AI-GENERATED
+    es:
+      text: "Así que no es lícito que uno sea guiado por aquello que ignora"
+      license: AI-GENERATED
+    tr:
+      text: "Öyleyse, kendisinin bilmediği şeye kendisinin yol gösterilmiş olması caiz değildir"
+      license: AI-GENERATED
+    id:
+      text: "Maka tidaklah halal seseorang dipimpin oleh sesuatu yang tidak diketahuinya"
+      license: AI-GENERATED
+attributions:
+- entity: person/al-tabari
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tafsir-tabari-shakir-v01
+delivery:
+  mode: written
+  occasion:
+    ar: "في مقدمة تفسير الطبري «جامع البيان عن تأويل آي القرآن»، في الكلام على الهداية بما هو مجهول"
+    en: "In al-Tabari's introduction, in his discourse on being guided by what is unknown"
+    ur: "طبری کے مقدمے میں، نامعلوم چیز سے ہدایت پر گفتگو میں"
+    fr: "Dans l'introduction d'al-Tabari, dans son exposé sur le fait d'être guidé par ce qui est inconnu"
+    es: "En la introducción de al-Tabari, en su exposición sobre ser guiado por lo que se ignora"
+    tr: "Taberî'nin girişinde, bilinmeyen şeyle hidayete ermek üzerine konuşurken"
+    id: "Pada pengantar al-Tabari, dalam pembahasan tentang diberi petunjuk oleh yang tidak diketahui"
+attestations:
+- source: source/tafsir-tabari-shakir-v01
+  work: work/jami-al-bayan-al-tabari
+  locator: "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an, vol. 1, PDF p. 11 (Shakir ed., Maktabat Ibn Taymiyya)"
+  form: verbatim
+  excerpt: "فغير جائز أن يكون به مهتدياً، من كان بما يهدي إليه جاهلاً"
+sources:
+- source/tafsir-tabari-shakir-v01
+provenance:
+  layer: own-research
+  source: "source/tafsir-tabari-shakir-v01 — Jami' al-Bayan, vol. 1, PDF p. 11, Shakir ed., Maktabat Ibn Taymiyya, local harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-tabari-2026-12-08
+status:
+  review: draft

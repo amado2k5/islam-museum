@@ -1,0 +1,74 @@
+id: quote/tabari-hadathakum
+class: quote
+label:
+  ar: "وَكُلُّ مَا قُلْنَا فِي هَذَا الْكِتَابِ حَدَّثْنَا بِهِ، فَقَدْ حَدَّثْنَا بِهِ"
+  en: "Everything we have said in this book that We have narrated to you, We have indeed narrated to you"
+  ur: "اور جو کچھ ہم نے اس کتاب میں کہا ہے جسے ہم نے تم پر بیان کیا ہے، ہم نے تم پر بیان کیا ہے"
+  fr: "Tout ce que nous avons dit dans ce livre que Nous t'avons raconté, Nous te l'avons effectivement raconté"
+  es: "Todo lo que hemos dicho en este libro que te hemos narrado, te lo hemos narrado en efecto"
+  tr: "Bu kitapta sana naklettiğimizi söylediğimiz her şey, onu gerçekten sana naklettik"
+  id: "Segala yang telah kami katakan dalam kitab ini yang kami riwayatkan kepadamu, sungguh kami telah meriwayatkannya kepadamu"
+summary:
+  ar: "قالها الطبري في مقدمة تفسيره في صدد الإحاطة بأخبار أهل الكتاب والفِرَق، مقرراً أن ما قاله قد حدثه به أهل العلم."
+  en: "Al-Tabari said this in his introduction while covering the reports of the People of the Book and the sects, affirming that what he states has been narrated to him by the people of knowledge."
+  ur: "طبری نے اپنے مقدمے میں مستند لوگوں کی کتاب اور فرقوں کی روایات بیان کرتے ہوئے یہ کہا، یہ ثابت کرتے ہوئے کہ اس نے جو کہا وہ علم کے لوگوں نے اسے بیان کیا ہے۔"
+  fr: "Al-Tabari dit cela dans son introduction en traitant des récits des Gens du Livre et des sectes, affirmant que ce qu'il rapporte lui a été transmis par les gens de savoir."
+  es: "Al-Tabari dijo esto en su introducción al tratar los relatos de la Gente del Libro y las sectas, afirmando que lo que narra le fue transmitido por la gente del saber."
+  tr: "Taberî, Kitap Ehl-i ve mezheplerin rivayetlerini ele alırken girişinde bunu söyledi; aktardığı her şeyin ilim ehli tarafından kendisine nakledildiğini teyit ederek."
+  id: "Al-Tabari mengatakannya dalam pengantarnya ketika membahas riwayat Ahlul Kitab dan berbagai golongan, menegaskan bahwa apa yang ia sampaikan telah diriwayatkan kepadanya oleh ahlul ilmi."
+text:
+  original:
+    lang: ar
+    text: "وَكُلُّ مَا قُلْنَا فِي هَذَا الْكِتَابِ حَدَّثْنَا بِهِ، فَقَدْ حَدَّثْنَا بِهِ"
+  translations:
+    en:
+      text: "Everything we have said in this book that We have narrated to you, We have indeed narrated to you"
+      license: AI-GENERATED
+    ur:
+      text: "اور جو کچھ ہم نے اس کتاب میں کہا ہے جسے ہم نے تم پر بیان کیا ہے، ہم نے تم پر بیان کیا ہے"
+      license: AI-GENERATED
+    fr:
+      text: "Tout ce que nous avons dit dans ce livre que Nous t'avons raconté, Nous te l'avons effectivement raconté"
+      license: AI-GENERATED
+    es:
+      text: "Todo lo que hemos dicho en este libro que te hemos narrado, te lo hemos narrado en efecto"
+      license: AI-GENERATED
+    tr:
+      text: "Bu kitapta sana naklettiğimizi söylediğimiz her şey, onu gerçekten sana naklettik"
+      license: AI-GENERATED
+    id:
+      text: "Segala yang telah kami katakan dalam kitab ini yang kami riwayatkan kepadamu, sungguh kami telah meriwayatkannya kepadamu"
+      license: AI-GENERATED
+attributions:
+- entity: person/al-tabari
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tafsir-tabari-shakir-v01
+delivery:
+  mode: written
+  occasion:
+    ar: "في مقدمة تفسير الطبري «جامع البيان عن تأويل آي القرآن»، في الكلام على الأخبار الواردة عن تأويل القرآن"
+    en: "In al-Tabari's introduction, in his discourse on reports concerning the interpretation of the Qur'an"
+    ur: "طبری کے مقدمے میں، قرآن کی تعبیر سے متعلق روایات پر گفتگو میں"
+    fr: "Dans l'introduction d'al-Tabari, dans son exposé des récits relatifs à l'interprétation du Coran"
+    es: "En la introducción de al-Tabari, en su exposición de los relatos relativos a la interpretación del Corán"
+    tr: "Taberî'nin girişinde, Kur'an'ın yorumu hakkında rivayetler üzerine konuşurken"
+    id: "Pada pengantar al-Tabari, dalam pembahasan riwayat tentang tafsir Al-Qur'an"
+attestations:
+- source: source/tafsir-tabari-shakir-v01
+  work: work/jami-al-bayan-al-tabari
+  locator: "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an, vol. 1, PDF p. 13 (Shakir ed., Maktabat Ibn Taymiyya)"
+  form: verbatim
+  excerpt: "قال أبو جعفر: وكل ما قلنا في هذا الكتاب حدثكم فقد حدثونا به"
+sources:
+- source/tafsir-tabari-shakir-v01
+provenance:
+  layer: own-research
+  source: "source/tafsir-tabari-shakir-v01 — Jami' al-Bayan, vol. 1, PDF p. 13, Shakir ed., Maktabat Ibn Taymiyya, local harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-tabari-2026-12-08
+status:
+  review: draft
