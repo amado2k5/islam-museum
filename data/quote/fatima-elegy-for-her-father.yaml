@@ -1,0 +1,75 @@
+id: quote/fatima-elegy-for-her-father
+class: quote
+label:
+  ar: يا أبتاه، من ربه ما أدناه! يا أبتاه، إلى
+  en: O my father — how near to his Lord!
+  ur: اے میرے والد — اپنے رب کے کتنے قریب!
+  fr: Ô mon père — si proche de son Seigneur
+  es: ¡Oh padre mío — tan cerca de su Señor!
+  tr: Babacığım, Rabbine ne de yakın! Babacığım, ölümünü Cebrail'e haber
+  id: Wahai ayahku — betapa dekatnya ia kepada Tuhannya! Wahai
+summary:
+  ar: 'قول منسوب إلى فاطمة الزهراء: «يا أبتاه، من ربه ما أدناه! يا أبتاه، إلى».'
+  en: 'A saying attributed to Fatima: “O my father — how near to his Lord!”.'
+  ur: 'فاطمہ الزہرا سے منسوب قول: «اے میرے والد — اپنے رب کے کتنے قریب!».'
+  fr: 'Parole attribuée à Fatima : « Ô mon père — si proche de son Seigneur ».'
+  es: 'Dicho atribuido a Fátima: «¡Oh padre mío — tan cerca de su Señor!».'
+  tr: 'Fatıma''ya atfedilen söz: “Babacığım, Rabbine ne de yakın! Babacığım, ölümünü Cebrail''e haber”.'
+  id: 'Perkataan yang dinisbahkan kepada Fatimah: “Wahai ayahku — betapa dekatnya ia kepada Tuhannya! Wahai”.'
+text:
+  original:
+    lang: ar
+    text: يا أبتاه، من ربه ما أدناه! يا أبتاه، إلى جبريل ننعاه! يا أبتاه، جنات المأوى منزلاه!
+  translations:
+    en:
+      text: O my father — how near to his Lord! O my father — to Gabriel we announce him! O my father — gardens of shelter are his abode!
+      license: AI-GENERATED
+    ur:
+      text: اے میرے والد — اپنے رب کے کتنے قریب! اے میرے والد — ہم جبریل کو ان کا نوحہ سناتے ہیں! اے میرے والد — جنات المأویٰ ان کا ٹھکانہ ہے!
+      license: AI-GENERATED
+    fr:
+      text: Ô mon père — si proche de son Seigneur ! Ô mon père — à Gabriel nous l'annonçons ! Ô mon père — les jardins de l'asile sont sa demeure !
+      license: AI-GENERATED
+    es:
+      text: ¡Oh padre mío — tan cerca de su Señor! ¡Oh padre mío — a Gabriel le anunciamos su partida! ¡Oh padre mío — los jardines del refugio son su morada!
+      license: AI-GENERATED
+    tr:
+      text: Babacığım, Rabbine ne de yakın! Babacığım, ölümünü Cebrail'e haber veriyoruz! Babacığım, mevâ cennetleri onun yurdudur!
+      license: AI-GENERATED
+    id:
+      text: Wahai ayahku — betapa dekatnya ia kepada Tuhannya! Wahai ayahku — kepada Jibril kami mengabarkannya! Wahai ayahku — surga Ma'wa adalah tempatnya!
+      license: AI-GENERATED
+attributions:
+- entity: person/fatima
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/ibn-ishaq-guillaume
+delivery:
+  mode: poem
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: رثاؤها لأبيها يوم دفنه
+    en: Her lament on the day her father was buried
+attestations:
+- source: source/ibn-ishaq-guillaume
+  locator: the account of the burial
+  form: verbatim
+  excerpt: يا أبتاه، من ربه ما أدناه
+sources:
+- source/ibn-ishaq-guillaume
+provenance:
+  layer: own-research
+  source: source/ibn-ishaq-guillaume — Fatima's burial lament
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-fatima-2026-12-07
+status:
+  review: draft

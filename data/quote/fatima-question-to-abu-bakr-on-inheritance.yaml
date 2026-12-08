@@ -1,0 +1,76 @@
+id: quote/fatima-question-to-abu-bakr-on-inheritance
+class: quote
+label:
+  ar: أفي كتاب الله ترث ابنتك ولا أرث أبي؟
+  en: Is it in the Book of Allah that you
+  ur: کیا اللہ کی کتاب میں ہے کہ تم اپنی
+  fr: Est-il dans le Livre d'Allah que tu hérites de
+  es: ¿Está en el Libro de Alá que tú heredes
+  tr: Allah'ın Kitabında mı var ki sen kızına varis oluyorsun
+  id: Apakah dalam Kitab Allah engkau mewarisi putrimu
+summary:
+  ar: 'قول منسوب إلى فاطمة الزهراء: «أفي كتاب الله ترث ابنتك ولا أرث أبي؟».'
+  en: 'A saying attributed to Fatima: “Is it in the Book of Allah that you”.'
+  ur: 'فاطمہ الزہرا سے منسوب قول: «کیا اللہ کی کتاب میں ہے کہ تم اپنی».'
+  fr: 'Parole attribuée à Fatima : « Est-il dans le Livre d''Allah que tu hérites de ».'
+  es: 'Dicho atribuido a Fátima: «¿Está en el Libro de Alá que tú heredes».'
+  tr: 'Fatıma''ya atfedilen söz: “Allah''ın Kitabında mı var ki sen kızına varis oluyorsun”.'
+  id: 'Perkataan yang dinisbahkan kepada Fatimah: “Apakah dalam Kitab Allah engkau mewarisi putrimu”.'
+text:
+  original:
+    lang: ar
+    text: أفي كتاب الله ترث ابنتك ولا أرث أبي؟
+  translations:
+    en:
+      text: Is it in the Book of Allah that you inherit your daughter, yet I do not inherit my father?
+      license: AI-GENERATED
+    ur:
+      text: کیا اللہ کی کتاب میں ہے کہ تم اپنی بیٹی کی میراث لو گے اور میں اپنے باپ کی میراث نہیں لوں گی؟
+      license: AI-GENERATED
+    fr:
+      text: Est-il dans le Livre d'Allah que tu hérites de ta fille, et que je n'hérite pas de mon père ?
+      license: AI-GENERATED
+    es:
+      text: ¿Está en el Libro de Alá que tú heredes de tu hija, pero yo no herede de mi padre?
+      license: AI-GENERATED
+    tr:
+      text: Allah'ın Kitabında mı var ki sen kızına varis oluyorsun da ben babama varis olamıyorum?
+      license: AI-GENERATED
+    id:
+      text: Apakah dalam Kitab Allah engkau mewarisi putrimu, tetapi aku tidak mewarisi ayahku?
+      license: AI-GENERATED
+attributions:
+- entity: person/fatima
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources:
+  - source/ansab-al-ashraf
+delivery:
+  mode: spoken
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  event: event/fatima-inheritance-claim-fadak
+  occasion:
+    ar: من حوارها مع أبي بكر في فدك
+    en: From her exchange with Abu Bakr over Fadak
+attestations:
+- source: source/ansab-al-ashraf
+  locator: the account of the Fadak claim
+  form: verbatim
+  excerpt: أفي كتاب الله ترث ابنتك
+sources:
+- source/ansab-al-ashraf
+provenance:
+  layer: own-research
+  source: source/ansab-al-ashraf — the Fadak exchange
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-fatima-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,75 @@
+id: quote/fatima-calamities-like-days-to-nights
+class: quote
+label:
+  ar: صبت عليّ مصائب لو أنها صبت على الأيام صرن
+  en: Calamities were poured upon me
+  ur: مجھ پر ایسی مصیبتیں ڈالی گئیں کہ اگر وہ
+  fr: Des malheurs m'ont été déversés qui
+  es: Se me han vertido desgracias que
+  tr: Üzerime öyle musibetler döküldü ki
+  id: Musibah-musibah dicurahkan kepadaku; andai dicurahkan kepada siang hari
+summary:
+  ar: 'قول منسوب إلى فاطمة الزهراء: «صبت عليّ مصائب لو أنها صبت على الأيام صرن».'
+  en: 'A saying attributed to Fatima: “Calamities were poured upon me”.'
+  ur: 'فاطمہ الزہرا سے منسوب قول: «مجھ پر ایسی مصیبتیں ڈالی گئیں کہ اگر وہ».'
+  fr: 'Parole attribuée à Fatima : « Des malheurs m''ont été déversés qui ».'
+  es: 'Dicho atribuido a Fátima: «Se me han vertido desgracias que».'
+  tr: 'Fatıma''ya atfedilen söz: “Üzerime öyle musibetler döküldü ki”.'
+  id: 'Perkataan yang dinisbahkan kepada Fatimah: “Musibah-musibah dicurahkan kepadaku; andai dicurahkan kepada siang hari”.'
+text:
+  original:
+    lang: ar
+    text: صبت عليّ مصائب لو أنها صبت على الأيام صرن لياليا
+  translations:
+    en:
+      text: Calamities were poured upon me; had they been poured on days, they would have turned into nights
+      license: AI-GENERATED
+    ur:
+      text: مجھ پر ایسی مصیبتیں ڈالی گئیں کہ اگر وہ دنوں پر ڈالی جاتیں تو دن رات بن جاتے
+      license: AI-GENERATED
+    fr:
+      text: Des malheurs m'ont été déversés qui, s'ils avaient été versés sur les jours, les auraient changés en nuits
+      license: AI-GENERATED
+    es:
+      text: Se me han vertido desgracias que, de haberse vertido sobre los días, los habrían tornado noches
+      license: AI-GENERATED
+    tr:
+      text: Üzerime öyle musibetler döküldü ki, günlere dökülseydi onları gecelere çevirirdi
+      license: AI-GENERATED
+    id:
+      text: Musibah-musibah dicurahkan kepadaku; andai dicurahkan kepada siang hari, niscaya ia menjadi malam
+      license: AI-GENERATED
+attributions:
+- entity: person/fatima
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources:
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: poem
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: من رثائها لأبيها
+    en: From her laments for her father
+attestations:
+- source: source/al-bidaya-wal-nihaya
+  locator: reports of Fatima's mourning
+  form: verbatim
+  excerpt: صبت على الأيام صرن لياليا
+sources:
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/al-bidaya-wal-nihaya — Fatima's grief verse
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-fatima-2026-12-07
+status:
+  review: draft
