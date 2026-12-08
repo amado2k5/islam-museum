@@ -1,0 +1,74 @@
+id: quote/urwa-la-tadhru-hanut
+class: quote
+label:
+  ar: "لَا تَذَرُوا عَلَيَّ حَنُوطًا"
+  en: "Do not leave me unwashed"
+  ur: "مجھ پر غسل نہ چھوڑو"
+  fr: "Ne me laissez pas sans ablution funéraire"
+  es: "No me dejéis sin lavado"
+  tr: "Beni yıkanmadan bırakmayın"
+  id: "Jangan tinggalkan aku tanpa dimandikan"
+summary:
+  ar: "أوصى عروة ولده هشامًا عند موته ألا يذروا عليه الحنوط، أي غسل الميت."
+  en: "Urwa charged his son Hisham at his death not to leave him unwashed, that is, without the washing of the dead."
+  ur: "عروہ نے اپنی موت پر بیٹے ہشام کو وصیت کی کہ وہ اس پر غسل نہ چھوڑیں، یعنی مردہ کا غسل۔"
+  fr: "Urwa chargea son fils Hisham à sa mort de ne pas le laisser sans ablution, c'est-à-dire sans la toilette funéraire."
+  es: "Urwa encargó a su hijo Hisham en su muerte que no lo dejaran sin lavado, es decir, sin el lavado del difunto."
+  tr: "Urva ölürken oğluna Hişam'a cenaze yıkamasını yapmadan bırakmamalarını vasiyet etti."
+  id: "Urwah mewasiakan kepada putranya Hisyam saat wafatnya agar tidak meninggalkannya tanpa dimandikan, yakni mandi jenazah."
+text:
+  original:
+    lang: ar
+    text: "لَا تَذَرُوا عَلَيَّ حَنُوطًا"
+  translations:
+    en:
+      text: "Do not leave me unwashed"
+      license: AI-GENERATED
+    ur:
+      text: "مجھ پر غسل نہ چھوڑو"
+      license: AI-GENERATED
+    fr:
+      text: "Ne me laissez pas sans ablution funéraire"
+      license: AI-GENERATED
+    es:
+      text: "No me dejéis sin lavado"
+      license: AI-GENERATED
+    tr:
+      text: "Beni yıkanmadan bırakmayın"
+      license: AI-GENERATED
+    id:
+      text: "Jangan tinggalkan aku tanpa dimandikan"
+      license: AI-GENERATED
+attributions:
+- entity: person/urwa-ibn-al-zubayr
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  occasion:
+    ar: "في حديث عن عروة بن الزبير، في وصيته لولده هشام عند موته"
+    en: "In a report from Urwa ibn al-Zubayr, in his charge to his son Hisham at his death"
+    ur: "عروہ بن زبیر سے منسوب روایت میں، اپنی موت پر بیٹے ہشام کو اس کی وصیت میں"
+    fr: "Dans un récit d'Urwa ibn al-Zubayr, dans son testament à son fils Hisham à sa mort"
+    es: "En un relato de Urwa ibn al-Zubayr, en su encargo a su hijo Hisham a su muerte"
+    tr: "Urva bin Zübeyr'den nakledilen rivayette, ölümü sırasında oğluna Hişam'a vasiyeti"
+    id: "Dalam riwayat Urwah bin az-Zubair, dalam wasiatnya kepada putra Hisyam saat wafat"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "Tabaqat Ibn Sa'd, vol. 7, printed p. 180 (Khanji ed., 1421 AH/2001), hadith 8192"
+  form: verbatim
+  excerpt: "أوصاني أبي أن لا تذروا علي حنوطا"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — Tabaqat Ibn Sa'd, vol. 7, printed p. 180, Khanji 1421/2001 ed., OpenITI local text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-urwa-ibn-al-zubayr-2026-12-08
+status:
+  review: draft

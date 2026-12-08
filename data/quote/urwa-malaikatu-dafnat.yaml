@@ -1,0 +1,74 @@
+id: quote/urwa-malaikatu-dafnat
+class: quote
+label:
+  ar: "كَانُوا يَرَوْنَ أَنَّ الْمَلَائِكَةَ هِيَ دَفَنَتْهُ"
+  en: "They used to think that the angels had buried him"
+  ur: "وہ سمجھتے تھے کہ فرشتوں نے اسے دفنایا"
+  fr: "Ils pensaient que les anges l'avaient enterré"
+  es: "Ellos creían que los ángeles lo habían enterrado"
+  tr: "Meleklerin onu defnettiğini sanarlardı"
+  id: "Mereka mengira para malaikat yang menguburkannya"
+summary:
+  ar: "قالها عروة عن عامر بن فهيرة، زاعمًا أنه قُتل يوم بئر معونة ولم يوجد جسده."
+  en: "Urwa said this about Amir ibn al-Fuhayra, claiming he was killed at Bi'r Ma'una and his body was not found."
+  ur: "عروہ نے یہ عامر بن فہیرہ کے بارے میں کہا، دعویٰ کرتے ہوئے کہ وہ بیر معونہ کے دن قتل ہوا اور اس کی لاش نہیں ملی۔"
+  fr: "Urwa dit cela d'Amir ibn al-Fuhayra, prétendant qu'il fut tué à Bi'r Ma'una et que son corps ne fut pas retrouvé."
+  es: "Urwa dijo esto de Amir ibn al-Fuhayra, afirmando que fue asesinado en Bi'r Ma'una y su cuerpo no fue hallado."
+  tr: "Urva, Bi'r Maûne günü öldürüldüğünü ve cesedinin bulunmadığını iddia ettiği Amir bin Fuheyre hakkında bunu söyledi."
+  id: "Urwah mengatakannya tentang Amir bin al-Fuhayrah, dengan mengklaim ia terbunuh pada hari Bi'r Ma'unah dan jenazahnya tidak ditemukan."
+text:
+  original:
+    lang: ar
+    text: "كَانُوا يَرَوْنَ أَنَّ الْمَلَائِكَةَ هِيَ دَفَنَتْهُ"
+  translations:
+    en:
+      text: "They used to think that the angels had buried him"
+      license: AI-GENERATED
+    ur:
+      text: "وہ سمجھتے تھے کہ فرشتوں نے اسے دفنایا"
+      license: AI-GENERATED
+    fr:
+      text: "Ils pensaient que les anges l'avaient enterré"
+      license: AI-GENERATED
+    es:
+      text: "Ellos creían que los ángeles lo habían enterrado"
+      license: AI-GENERATED
+    tr:
+      text: "Meleklerin onu defnettiğini sanarlardı"
+      license: AI-GENERATED
+    id:
+      text: "Mereka mengira para malaikat yang menguburkannya"
+      license: AI-GENERATED
+attributions:
+- entity: person/urwa-ibn-al-zubayr
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  occasion:
+    ar: "في حديث عن عروة بن الزبير عن بئر معونة، في كلامه عن عامر بن فهيرة"
+    en: "In a report from Urwa ibn al-Zubayr on Bi'r Ma'una, in his words about Amir ibn al-Fuhayra"
+    ur: "عروہ بن زبیر سے منسوب روایت میں، بیر معونہ کے بارے میں، عامر بن فہیرہ کے بارے میں اس کے کلام میں"
+    fr: "Dans un récit d'Urwa ibn al-Zubayr sur Bi'r Ma'una, dans ses paroles au sujet d'Amir ibn al-Fuhayra"
+    es: "En un relato de Urwa ibn al-Zubayr sobre Bi'r Ma'una, en sus palabras acerca de Amir ibn al-Fuhayra"
+    tr: "Urva bin Zübeyr'den nakledilen rivayette, Bi'r Maûne hakkında Amir bin Fuheyre'ye dair sözlerinde"
+    id: "Dalam riwayat Urwah bin az-Zubair tentang Bi'r Ma'unah, dalam ucapannya mengenai Amir bin al-Fuhayrah"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "Tabaqat Ibn Sa'd, vol. 2, printed p. 50 (Khanji ed., 1421 AH/2001), hadith 1653"
+  form: verbatim
+  excerpt: "فزعم عروة بن الزبير أنه قتل يومئذ، فلم يوجد جسده حين دفنوا، قال عروة: وكانوا يرون أن الملائكة هي دفنته"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — Tabaqat Ibn Sa'd, vol. 2, printed p. 50, Khanji 1421/2001 ed., OpenITI local text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-urwa-ibn-al-zubayr-2026-12-08
+status:
+  review: draft
