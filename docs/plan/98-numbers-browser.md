@@ -299,3 +299,27 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   YAML-validated; they land after the chain completes. Also discovered this morning: the first
   chain attempt died silently when its background shell was killed at a session boundary — the
   chain now runs detached under `nohup` (`/tmp/gate-chain-runner.sh`) and survives sessions.
+
+- 8 December 2026 (chain outcome: blocked cross-lane, diagnosis) — the detached chain ran
+  validate PASS (08:24, 0 errors), the full astro build (78 minutes of page generation, all
+  seven languages pagefind-indexed, check:site passed) and then **failed at check:weight
+  (10:54)**: `/ar/event/hijra/` HTML 200.0+ KB against its 200 KB leveled-reading budget and
+  `/ar/modern/` 170.3 KB against its 170 KB browser-home budget — margins of well under
+  400 bytes each. Diagnosis, with measurements: check-weight counts raw index.html plus the
+  /shell/*.js scripts (CSS is not counted). The failing pages belong to the education and
+  modern browsers, not this lane; `/ar/modern/` was calibrated at 135 KB on 6 November and
+  the hijra page at 169.2 KB on 12 November (when the founder raised its budget 160→200) —
+  i.e. the shared chrome has grown ~30 KB in a month across all lanes. This lane's total
+  contribution to every page is the numbers mega-menu item, measured at 234 bytes in the
+  built HTML — and every nav item carries the same description-span markup, so it cannot be
+  slimmed selectively. **Proof the failure is not this lane's: removing the item entirely
+  (234 B) would still leave /ar/modern/ ≈ 73 bytes over budget.** The precedents in
+  check-weight.ts itself: 25 October — shared chrome was slimmed so the original ceiling
+  held; 12 November — the founder raised three budgets by decision after chrome growth.
+  Neither remedy is within this lane's authority (never lower/raise a rule; never touch other
+  lanes' areas): the chain is therefore parked, the lane awaits a founder decision or a
+  chrome-slimming pass by the site lane. Everything needed to resume is in
+  `/tmp/numbers-lane-handoff.txt`; batches 4, 6, 7, 8, 9, 10 (17 figure records, 4 source
+  records) are staged YAML-valid in /tmp and land once the chain is green. NOTE: the first
+  chain attempt also revealed that background shells die at session boundaries — any rerun
+  must use `/tmp/gate-chain-runner.sh` under nohup.
