@@ -1,0 +1,97 @@
+---
+// Islam in Numbers — «الإسلام في أرقام» (docs/plan/98-numbers-browser.md): the one explorer that does not list
+// entities but figures. Every card is one number, set large, with what it counts, the era it belongs to, the
+// source the number is read from named beside it, and a link into the graph. The landing opens on the counters'
+// band — one striking figure of each section — and the counting bands of the sections follow, each its own
+// carved plates. Complete HTML without JavaScript; the filter box is progressive enhancement over the same rows.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PagedNav from "../../../components/PagedNav.astro";
+import FullFilter from "../../../components/FullFilter.astro";
+import { pagedStaticPaths, pageView, renderedHeadline, type PagedProps } from "../../../lib/paged";
+import DraftMark from "../../../components/DraftMark.astro";
+import NumberPlate from "../../../components/sig/NumberPlate.astro";
+import NumbersTour from "../../../components/sig/NumbersTour.astro";
+import { ui, LANGS, fmt, type Lang } from "../../../lib/i18n";
+import { num } from "../../../lib/nav";
+import { numberItems, NUMBERS_SECTIONS, type NumbersSection } from "../../../lib/figures";
+
+export function getStaticPaths() {
+  const ids = [...NUMBERS_SECTIONS];
+  return pagedStaticPaths(LANGS, ids.map((id) => ({ id: String(id), count: numberItems.filter((i) => i.section === id).length })));
+}
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const G = (T as any).numbers;
+const sectionIds: NumbersSection[] = [...NUMBERS_SECTIONS];
+const sections = sectionIds.map((id) => ({ id, items: numberItems.filter((i) => i.section === id) })).filter((s) => s.items.length > 0);
+const paged = pageView(sections, Astro.props as PagedProps, `/${lang}/numbers/`);
+const pagedLabel = (s: { id: string }) => G.sections[s.id]?.title ?? s.id;
+const pagedTitle = paged.landing ? G.title : `${G.title} · ${pagedLabel(paged.sections[0])}${paged.pager && paged.pager.pageNo > 1 ? ` · ${paged.pager.pageNo}` : ""}`;
+const total = renderedHeadline("numbers", sections);
+const status = fmt(G.status, { n: num(total, lang), s: num(sections.length, lang) });
+---
+<BaseLayout lang={lang} title={pagedTitle} description={G.lede} path={paged.path}>
+  <div class="wrap nb-page" style="padding-block:2rem">
+    <header style="max-width:var(--measure)">
+      <p class="ui muted" style="margin:0 0 .3rem">{G.badge}</p>
+      <h1 style="margin:.1rem 0 .4rem">{pagedTitle}</h1>
+      {paged.landing && <p style="font-size:1.08rem;max-width:var(--measure)">{G.lede}</p>}
+    </header>
+
+    {paged.landing && (
+      <section aria-labelledby="tour-t" style="margin:1.4rem 0">
+        <h2 id="tour-t" class="ui" style="font-size:1rem;margin:0 0 .5rem">{G.tour_title}</h2>
+        <NumbersTour lang={lang} g={G} />
+      </section>
+    )}
+
+    <nav aria-label={G.sections_title} class="ui" style="margin:0 0 1rem">
+      <ul style="display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none">
+        {sections.map((s) => <li><a class="chip" href={`${paged.home}#t-${s.id}`}>{G.sections[s.id]?.title ?? s.id} · {num(s.items.length, lang)}</a></li>)}
+      </ul>
+    </nav>
+    <p class="ui" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 .6rem">
+      <label for="numbers-filter">{G.filter_label}</label>
+      <input id="numbers-filter" type="search" data-list-filter autocomplete="off" style="font:inherit;min-height:44px;min-width:min(100%,260px);padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg)" />
+    </p>
+    <FullFilter lang={lang} slug="numbers" />
+
+    <div data-pagefind-ignore>
+      {paged.sections.map((s) => (
+        <section aria-labelledby={`t-${s.id}`} class="nb-band" style="margin:1.6rem 0">
+          <h3 id={`t-${s.id}`} style="font-size:1.2rem;margin:0 0 .2rem">{G.sections[s.id]?.title ?? s.id}</h3>
+          <p class="muted" style="max-width:var(--measure);margin:0 0 .8rem">{G.sections[s.id]?.desc}</p>
+          <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px">
+            {s.items.map((i) => (
+              <li style="display:flex;flex-direction:column">
+                <NumberPlate item={i} lang={lang} g={G} />
+                <DraftMark lang={lang} node={i.node} />
+              </li>
+            ))}
+          </ol>
+          <PagedNav lang={lang} paged={paged} section={s} label={pagedLabel(s)} />
+        </section>
+      ))}
+      {numberItems.length === 0 && <p class="panel ui">{G.empty}</p>}
+    </div>
+
+    {paged.landing && (
+    <details id="about" style="margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--card)" data-pagefind-body>
+      <summary style="cursor:pointer;min-height:56px;padding:14px 18px;font-weight:700;font-size:1.1rem"><h2 style="display:inline;font-size:inherit;margin:0">{G.about_title}</h2></summary>
+      <div style="padding:0 18px 18px">
+        <p class="panel ui" style="max-width:var(--measure);border:1px solid var(--gold)">{status}</p>
+        <h3 style="font-size:1.1rem">{G.rule_title}</h3>
+        <p style="max-width:var(--measure)">{G.rule}</p>
+        <h3 style="font-size:1.1rem">{G.method_title}</h3>
+        <p class="muted" style="max-width:var(--measure)">{G.method_note}</p>
+        <p class="ui muted">{G.api} <a href="/api/v1/numbers.json"><bdi dir="ltr">/api/v1/numbers.json</bdi></a></p>
+      </div>
+    </details>
+    )}
+  </div>
+  <style is:inline>
+    /* The counting bands (docs/plan/98-numbers-browser.md section 5): sections divided by a thin abjad band —
+       a repeating geometric tick row in gold; the design's richness is typographic, not scripted. */
+    .nb-band { border-top: 3px double color-mix(in srgb, var(--gold) 60%, var(--line)); padding-top: 1rem; }
+  </style>
+</BaseLayout>

@@ -38,6 +38,7 @@ import { ARKAN_TAG, arkanCorpusOf, arkanSignalsOf, arkanTopicsOf, isArkanPassage
 import { AHKAM_TAG, ahkamCorpusOf, ahkamSignalsOf, ahkamTopicsOf, isAhkamPassage } from "./ahkam.js";
 import { HUDUD_TAG, hududCorpusOf, hududKindOf, hududSignalsOf, hududTagSection, isHududPassage } from "./hudud.js";
 import { HISAB_TAG, hisabCorpusOf, hisabKindsOf, hisabSignalsOf, isHisabPassage, reckoningOf } from "./hisab.js";
+import { NUMBERS_TAG, figureSectionOf } from "./figures.js";
 import { HASANAT_TAG, hasanatCorpusOf, hasanatKindOf, hasanatSignalsOf, hasanatTagSection, isHasanatPassage, type HasanatKind } from "./hasanat.js";
 import { JANNA_TAG, jannaCorpusOf, jannaKindOf, jannaSignalsOf, jannaTagSection, isJannaPassage, type JannaKind } from "./janna.js";
 import { MUKATABAT_TAG, mukatabatCorpusOf, mukatabatKindOf, mukatabatSenderOf, mukatabatSignalsOf, mukatabatTagSection, mukatabatTagSender, isMukatabatPassage } from "./mukatabat.js";
@@ -581,6 +582,12 @@ const FEATURE_EXPORTS: { file: string; feature: string; pick: (n: Node) => boole
       topics: n.class === "passage" ? bunuwwaTopicsOf(n) : [],
       signals: n.class === "passage" ? bunuwwaSignalsOf(n) : [],
     }) },
+  { file: "numbers.json", feature: "numbers-browser",
+    // Islam in Numbers (docs/plan/98-numbers-browser.md): every figure record — one sourced number each — with its
+    // section, its nature (exact/enumeration/estimate), its variants and its as-of date where the figure is volatile.
+    pick: (n) => n.class === "figure" && n.tags.includes(NUMBERS_TAG),
+    fields: ["value", "value_min", "value_max", "unit", "nature", "volatile", "as_of", "counted", "scope", "variants", "wings", "themes", "tags"],
+    extra: (n) => ({ section: figureSectionOf(n) }) },
   { file: "hisab.json", feature: "hisab-browser",
     pick: (n) => n.tags.includes(HISAB_TAG) || isHisabPassage(n),
     fields: ["kind", "work", "ref", "unit", "text", "sura", "aya", "wings", "themes", "tags"],
