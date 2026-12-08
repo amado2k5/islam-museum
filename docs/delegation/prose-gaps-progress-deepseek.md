@@ -281,3 +281,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-17` (4 work pages).** Lexicography, kalam, chemistry and sira.
 - **8 Dec 2026, packet `deepseek-work-18` (4 work pages).** Four works of Muhammad Bakhit al-Muti'i from the al-Azhar register.
 - **8 Dec 2026, packet `deepseek-work-19` (4 work pages).** Two al-Muti'i works and two Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-20` (4 work pages).** Four Mutanabbi odes.
