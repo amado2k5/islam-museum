@@ -284,3 +284,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-20` (4 work pages).** Four Mutanabbi odes.
 - **8 Dec 2026, packet `deepseek-work-21` (4 work pages).** Four Hassan ibn Thabit satire pieces.
 - **8 Dec 2026, packet `deepseek-work-22` (4 work pages).** Four more al-Muti'i works on waqf, fiqh and glosses.
+- **8 Dec 2026, packet `deepseek-work-23` (4 work pages).** Two Mutanabbi odes, a Hassan piece and a Mufaddaliyya.
