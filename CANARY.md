@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Changed
+- Two machine-translation rewrites (Charles V in al-Salabi's account and Muhammad al-Nasir al-Mohad from Ibn Khaldun) and one enrichment (Balban's rebuilding of Lahore in 664/1266, EI2). The Balban and Talamanki stubs turned out to be existing records, so they were not duplicated.
 - Abdullah ibn Abi Bakr's mistranslated page is rewritten: the correct name of Amir ibn Fuhayra, the 'quick to grasp' description, his nightly watch over the cave, and the family's move to Medina.
 - Three more machine translations rewritten: al-Rashid al-Mohad (the bay'a, Marrakesh, the restored Mahdi rites and his killing), al-Sharif al-Jurjani (the correct nisba and dates) and Hatib ibn al-Harith (Banu Jumah, his Abyssinian emigration and death).
 - Three machine-translated pages rewritten in native Arabic from their own sources: al-Mu'tadid (the Cairo caliph, his bay'a, his death and the deposition of al-Mansur), Shihab al-Din al-Ghuri (Ibn al-Athir's portrait and his killing at Damiyak) and Abu Hudhayfa (his early Islam, both hijras, both qiblas and his death at al-Yamama).
