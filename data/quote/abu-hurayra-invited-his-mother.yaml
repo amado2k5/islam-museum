@@ -1,0 +1,69 @@
+id: quote/abu-hurayra-invited-his-mother
+class: quote
+label:
+  ar: دعوت أمي إلى الإسلام وكانت مشركة فأبت
+  en: I invited my mother to Islam while she was
+  ur: میں نے اپنی ماں کو اسلام کی دعوت دی
+  fr: J'ai invité ma mère à l'islam alors qu'elle était
+  es: Invité a mi madre al islam siendo idólatra
+  tr: Annem müşrik iken onu İslam'a davet ettim
+  id: Aku mengajak ibuku kepada Islam sedangkan ia musyrik
+summary:
+  ar: 'قول منسوب إلى أبي هريرة: «دعوت أمي إلى الإسلام وكانت مشركة فأبت».'
+  en: 'A saying attributed to Abu Hurayra: “I invited my mother to Islam while she was”.'
+  ur: 'ابوہریرہ سے منسوب قول: «میں نے اپنی ماں کو اسلام کی دعوت دی».'
+  fr: 'Parole attribuée à Abu Hurayra : « J''ai invité ma mère à l''islam alors qu''elle était ».'
+  es: 'Dicho atribuido a Abu Hurayra: «Invité a mi madre al islam siendo idólatra».'
+  tr: 'Ebu Hureyre''ye atfedilen söz: “Annem müşrik iken onu İslam''a davet ettim”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hurairah: “Aku mengajak ibuku kepada Islam sedangkan ia musyrik”.'
+text:
+  original:
+    lang: ar
+    text: دعوت أمي إلى الإسلام وكانت مشركة فأبت
+  translations:
+    en:
+      text: I invited my mother to Islam while she was an idolater, and she refused
+      license: AI-GENERATED
+    ur:
+      text: میں نے اپنی ماں کو اسلام کی دعوت دی اور وہ مشرک تھی تو اس نے انکار کر دیا
+      license: AI-GENERATED
+    fr:
+      text: J'ai invité ma mère à l'islam alors qu'elle était polythéiste, et elle a refusé
+      license: AI-GENERATED
+    es:
+      text: Invité a mi madre al islam siendo idólatra, y se negó
+      license: AI-GENERATED
+    tr:
+      text: Annem müşrik iken onu İslam'a davet ettim, o da reddetti
+      license: AI-GENERATED
+    id:
+      text: Aku mengajak ibuku kepada Islam sedangkan ia musyrik, namun ia menolak
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-hurayra
+  standing: established
+  confidence: high
+  rank: 6
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: من قصة إسلام أمه
+    en: From the account of his mother's conversion
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab Fada'il al-Sahaba, the story of his mother
+  form: verbatim
+  excerpt: دعوت أمي إلى الإسلام
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — his mother's conversion
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-hurayra-2026-12-07
+status:
+  review: draft

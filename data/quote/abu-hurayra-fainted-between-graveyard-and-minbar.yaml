@@ -1,0 +1,69 @@
+id: quote/abu-hurayra-fainted-between-graveyard-and-minbar
+class: quote
+label:
+  ar: كنت أقع بين المقبرة والمنبر مغشياً عليّ من الجوع
+  en: I used to collapse between the graveyard
+  ur: میں قبرستان اور منبر کے درمیان بھوک سے بے
+  fr: Je m'affaissais entre le cimetière et le minbar
+  es: Yo caía entre el cementerio y el minbar
+  tr: Açlıktan baygın düşerek kabristan ile minber arasında yere serilirdim
+  id: Aku pernah jatuh pingsan antara pekuburan
+summary:
+  ar: 'قول منسوب إلى أبي هريرة: «كنت أقع بين المقبرة والمنبر مغشياً عليّ من الجوع».'
+  en: 'A saying attributed to Abu Hurayra: “I used to collapse between the graveyard”.'
+  ur: 'ابوہریرہ سے منسوب قول: «میں قبرستان اور منبر کے درمیان بھوک سے بے».'
+  fr: 'Parole attribuée à Abu Hurayra : « Je m''affaissais entre le cimetière et le minbar ».'
+  es: 'Dicho atribuido a Abu Hurayra: «Yo caía entre el cementerio y el minbar».'
+  tr: 'Ebu Hureyre''ye atfedilen söz: “Açlıktan baygın düşerek kabristan ile minber arasında yere serilirdim”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hurairah: “Aku pernah jatuh pingsan antara pekuburan”.'
+text:
+  original:
+    lang: ar
+    text: كنت أقع بين المقبرة والمنبر مغشياً عليّ من الجوع
+  translations:
+    en:
+      text: I used to collapse between the graveyard and the pulpit, fainting from hunger
+      license: AI-GENERATED
+    ur:
+      text: میں قبرستان اور منبر کے درمیان بھوک سے بے ہوش ہو کر گر پڑتا تھا
+      license: AI-GENERATED
+    fr:
+      text: Je m'affaissais entre le cimetière et le minbar, évanoui de faim
+      license: AI-GENERATED
+    es:
+      text: Yo caía entre el cementerio y el minbar, desmayado de hambre
+      license: AI-GENERATED
+    tr:
+      text: Açlıktan baygın düşerek kabristan ile minber arasında yere serilirdim
+      license: AI-GENERATED
+    id:
+      text: Aku pernah jatuh pingsan antara pekuburan dan mimbar karena kelaparan
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-hurayra
+  standing: traditional
+  confidence: medium
+  rank: 5
+  sources:
+  - source/tabaqat-ibn-sad
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: من ذكره لأيام الصفة
+    en: Recalling his days as one of the Suffa
+attestations:
+- source: source/tabaqat-ibn-sad
+  locator: the biography of Abu Hurayra
+  form: verbatim
+  excerpt: مغشياً عليّ من الجوع
+sources:
+- source/tabaqat-ibn-sad
+provenance:
+  layer: own-research
+  source: source/tabaqat-ibn-sad — his Suffa days
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-hurayra-2026-12-07
+status:
+  review: draft
