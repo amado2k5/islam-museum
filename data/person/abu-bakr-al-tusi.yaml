@@ -1,0 +1,10 @@
+id: person/abu-bakr-al-tusi
+class: person
+label: { ar: "أبو بكر محمد بن بكر الطوسي", en: "Abu Bakr Muhammad ibn Bakr al-Tusi", ur: "ابو بکر محمد بن بکر طوسی" }
+summary:
+  ar: "أبو بكر محمد بن بكر الطوسي، الفقيه الشافعي بطوس ⁦(ت 420هـ/1029م)⁩؛ لازمه القشيري حتى فرغ من التعليق {cite:encyclopaedia-of-islam-2 vol. 5 p. 564}."
+provenance: { layer: own-research, source: "Encyclopaedia of Islam, 2nd edition, vol. 5 p. 564; Tarikh al-Islam p. 171", generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-new-8 }
+sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-dhahabi]
+status: { review: draft, completeness: 1 }
+relations:
+- { type: teacher_of, target: person/al-qushayri, note: "لازمه القشيري حتى فرغ من التعليق", sources: [source/tarikh-islam-dhahabi] }
