@@ -1,0 +1,61 @@
+id: figure/muslims-worldwide-2015
+class: figure
+label:
+  ar: مسلمو العالم سنة 2015
+  en: The Muslims of the world in 2015
+  ur: 2015 میں دنیا کے مسلمان
+  fr: Les musulmans du monde en 2015
+  es: Los musulmanes del mundo en 2015
+  tr: 2015'te dünyanın Müslümanları
+  id: Muslim dunia pada 2015
+summary:
+  ar: قدّر مركز بيو المسلمين في العالم سنة 2015 بنحو 1.8 مليار نسمة، أي 24% من سكان الأرض، ثاني أكبر جماعة دينية بعد المسيحيين — تقدير
+    إحصائي بتاريخه، لا عدد ثابت.
+  en: Pew estimated the world's Muslims in 2015 at about 1.8 billion people, 24% of the earth's population, the second largest religious
+    group after Christians — a demographic estimate with its date, not a fixed count.
+  ur: پیو نے 2015 میں دنیا کے مسلمانوں کا تخمینہ تقریباً 1.8 ارب افراد لگایا، زمین کی آبادی کا 24 فیصد، مسیحیوں کے بعد دوسرا بڑا مذہبی
+    گروہ — اپنی تاریخ کے ساتھ آبادیاتی تخمینہ، مستقل گنتی نہیں۔
+  fr: Pew a estimé les musulmans du monde en 2015 à environ 1,8 milliard de personnes, soit 24 % de la population de la terre, le deuxième
+    groupe religieux après les chrétiens — une estimation démographique avec sa date, pas un compte fixe.
+  es: Pew estimó los musulmanes del mundo en 2015 en unos 1.800 millones de personas, el 24 % de la población de la tierra, el segundo
+    grupo religioso tras los cristianos — una estimación demográfica con su fecha, no un recuento fijo.
+  tr: Pew, 2015'te dünyadaki Müslümanları yaklaşık 1,8 milyar kişi, yeryüzü nüfusunun %24'ü olarak tahmin etti; Hristiyanlardan sonra
+    ikinci büyük dini grup — tarihiyle belirtilen demografik bir tahmin, sabit bir sayım değil.
+  id: Pew memperkirakan Muslim dunia pada 2015 sekitar 1,8 miliar orang, 24% dari populasi bumi, kelompok agama terbesar kedua setelah
+    Kristen — estimasi demografis dengan tanggalnya, bukan hitungan tetap.
+unit:
+  ar: نسمة
+  en: people
+  ur: افراد
+  fr: personnes
+  es: personas
+  tr: kişi
+  id: orang
+nature: estimate
+counted:
+  label:
+    ar: المسلمون في العالم
+    en: the Muslims of the world
+    ur: دنیا کے مسلمان
+    fr: les musulmans du monde
+    es: los musulmanes del mundo
+    tr: dünyadaki Müslümanlar
+    id: Muslim di dunia
+  about: []
+volatile: true
+as_of: '2015'
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/pew-changing-religious-landscape-2017
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 1800000000

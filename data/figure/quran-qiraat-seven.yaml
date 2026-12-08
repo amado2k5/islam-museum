@@ -1,0 +1,73 @@
+id: figure/quran-qiraat-seven
+class: figure
+label:
+  ar: القراءات السبع عند ابن مجاهد
+  en: The seven readings of Ibn Mujahid
+  ur: ابن مجاہد کی سات قراءتیں
+  fr: Les sept lectures d'Ibn Mujahid
+  es: Las siete lecturas de Ibn Muyahid
+  tr: İbn Mücahid'in yedi kıraati
+  id: Tujuh qiraat Ibn Mujahid
+summary:
+  ar: اختار ابن مجاهد ⁦(ت 324هـ)⁩ في كتابه السبعة سبعة من القراء فصارت قراءاتهم «السبع» المتواترة؛ وزاد ابن الجزري ⁦(ت 833هـ)⁩ ثلاثة
+    في النشر فصارت العشر — والعددان معروضان معًا.
+  en: Ibn Mujahid (d. 324 AH) chose seven readers in his Kitab al-Sab'a, and their readings became the mutawatir seven; Ibn al-Jazari
+    (d. 833 AH) added three in al-Nashr, making the ten — both counts are shown together.
+  ur: ابن مجاہد ⁦(وفات 324ھ)⁩ نے کتاب السبع میں سات قاری منتخب کیے اور ان کی قراءتیں متواتر «سبع» بن گئیں؛ ابن الجزری ⁦(وفات 833ھ)⁩
+    نے النشر میں تین کا اضافہ کیا اور دس ہو گئیں — دونوں گنتیاں ساتھ دکھائی گئی ہیں۔
+  fr: Ibn Mujahid (m. 324 H) choisit sept lecteurs dans son Kitab al-Sab'a, et leurs lectures devinrent les sept mutawatir ; Ibn al-Jazari
+    (m. 833 H) en ajouta trois dans an-Nashr, formant les dix — les deux comptes sont montrés ensemble.
+  es: Ibn Muyahid (m. 324 H) eligió siete lectores en su Kitab as-Sab'a, y sus lecturas se convirtieron en las siete mutawatir; Ibn
+    al-Yazari (m. 833 H) añadió tres en an-Nashr, formando las diez — ambos recuentos se muestran juntos.
+  tr: İbn Mücahid (ö. 324 H), Kitabü's-Seb'a adlı eserinde yedi kâri seçti ve onların kıraatleri mütevâtir 'yedi' oldu; İbnü'l-Cezerî
+    (ö. 833 H) en-Neşr'de üç kıraat ekleyerek 'on' yaptı — iki sayım birlikte gösterilir.
+  id: Ibn Mujahid (w. 324 H) memilih tujuh qari dalam Kitab as-Sab'ah, dan qiraat mereka menjadi mutawatir 'tujuh'; Ibn al-Jazari (w.
+    833 H) menambah tiga dalam an-Nasyr, menjadi 'sepuluh' — kedua hitungan ditampilkan bersama.
+unit:
+  ar: قراءة
+  en: readings
+  ur: قراءات
+  fr: lectures
+  es: lecturas
+  tr: kıraat
+  id: qiraat
+nature: enumeration
+counted:
+  label:
+    ar: القراءات المتواترة
+    en: the mutawatir readings
+    ur: متواتر قراءتیں
+    fr: les lectures mutawatir
+    es: las lecturas mutawatir
+    tr: mütevâtir kıraatler
+    id: qiraat mutawatir
+  about:
+  - concept/qiraat
+  - concept/al-qiraat-al-ashr
+variants:
+- value: 10
+  note:
+    ar: العشر عند ابن الجزري في النشر
+    en: the ten of Ibn al-Jazari in al-Nashr
+    ur: ابن الجزری کی دس، النشر میں
+    fr: les dix d'Ibn al-Jazari dans an-Nashr
+    es: las diez de Ibn al-Yazari en an-Nashr
+    tr: İbnü'l-Cezerî'nin en-Neşr'deki on kıraati
+    id: sepuluh Ibn al-Jazari dalam an-Nasyr
+  sources:
+  - source/nashr-dahman-damascus-1345-v1
+tags:
+- numbers-browser
+- numbers-quran-through-time
+sources:
+- source/nashr-dahman-damascus-1345-v1
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 7

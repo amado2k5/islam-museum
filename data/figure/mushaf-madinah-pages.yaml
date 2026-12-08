@@ -1,0 +1,60 @@
+id: figure/mushaf-madinah-pages
+class: figure
+label:
+  ar: صفحات مصحف المدينة
+  en: The pages of the Madinah mushaf
+  ur: مصحف مدینہ کے صفحات
+  fr: Les pages du mushaf de Médine
+  es: Las páginas del mushaf de Medina
+  tr: Medine mushafının sayfaları
+  id: Halaman mushaf Madinah
+summary:
+  ar: مصحف المدينة النبوية بخط عثمان طه ⁦(رواية حفص عن عاصم)⁩ يقع في 604 صفحات، خمسة عشر سطرًا في الصفحة — الإخراج الذي طبع منه مجمع
+    الملك فهد مئات الملايين.
+  en: The Madinah mushaf in Uthman Taha's script (riwaya of Hafs from Asim) runs to 604 pages of fifteen lines each — the layout of
+    which the King Fahd Complex has printed hundreds of millions.
+  ur: مصحف مدینہ عثمان طہ کے خط میں ⁦(حفص عن عاصم کی روایت)⁩ ۶۰۴ صفحات پر مشتمل ہے، ہر صفحے میں پندرہ سطریں — وہی ترتیب جسے شاہ فہد
+    کمپلیکس نے کروڑوں بار چھاپا۔
+  fr: Le mushaf de Médine dans la calligraphie d'Uthman Taha (riwaya de Hafs d'après Asim) compte 604 pages de quinze lignes chacune
+    — la maquette dont le complexe du roi Fahd a imprimé des centaines de millions.
+  es: El mushaf de Medina en la caligrafía de Uthman Taha (riwaya de Hafs según Asim) consta de 604 páginas de quince líneas cada una
+    — la maqueta de la que el complejo del Rey Fahd ha impreso cientos de millones.
+  tr: Osman Taha hattıyla Medine mushafı (Asim'den Hafs rivayeti), her biri on beş satırlık 604 sayfadır — Kral Fahd Kompleksi'nin yüz
+    milyonlarca bastığı dizgi budur.
+  id: Mushaf Madinah dalam khat Utsman Thaha (riwayat Hafs dari Ashim) terdiri atas 604 halaman, masing-masing lima belas baris — tata
+    letak yang dicetak ratusan juta kali oleh Kompleks Raja Fahd.
+unit:
+  ar: صفحة
+  en: pages
+  ur: صفحات
+  fr: pages
+  es: páginas
+  tr: sayfa
+  id: halaman
+nature: exact
+counted:
+  label:
+    ar: صفحات مصحف المدينة برواية حفص
+    en: the pages of the Madinah mushaf, riwaya Hafs
+    ur: مصحف مدینہ کے صفحات، روایت حفص
+    fr: les pages du mushaf de Médine, riwaya Hafs
+    es: las páginas del mushaf de Medina, riwaya Hafs
+    tr: Medine mushafının sayfaları, Hafs rivayeti
+    id: halaman-halaman mushaf Madinah, riwayat Hafs
+  about:
+  - object/mushaf-uthman-taha
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 604

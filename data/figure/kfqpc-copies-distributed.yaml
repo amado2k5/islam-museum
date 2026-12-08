@@ -1,0 +1,65 @@
+id: figure/kfqpc-copies-distributed
+class: figure
+label:
+  ar: نسخ مجمع الملك فهد الموزعة
+  en: Copies distributed by the King Fahd Complex
+  ur: شاہ فہد کمپلیکس کے تقسیم شدہ نسخے
+  fr: Copies distribuées par le complexe du roi Fahd
+  es: Copias distribuidas por el complejo del Rey Fahd
+  tr: Kral Fahd Kompleksi'nin dağıttığı nüshalar
+  id: Eksemplar yang didistribusikan Kompleks Raja Fahd
+summary:
+  ar: بلغت نسخ المصحف والتسجيلات والتراجم والكتب التي وزعها مجمع الملك فهد لطباعة المصحف الشريف 264,625,394 نسخة منذ افتتاحه سنة 1984
+    — كما في سبتمبر 2013؛ وهو عدد يزداد كل عام ولا يُذكر بلا تاريخه.
+  en: The copies of the mushaf, recordings, translations and books distributed by the King Fahd Complex for Printing the Holy Qur'an
+    reached 264,625,394 since its opening in 1984 — as of September 2013; the count grows every year and is never stated without its
+    date.
+  ur: شاہ فہد قرآن چھپائی کمپلیکس کے تقسیم کردہ مصحف، ریکارڈنگ، تراجم اور کتابوں کے نسخے 1984 کے افتتاح سے 264,625,394 تک پہنچے — ستمبر
+    2013 تک؛ یہ گنتی ہر سال بڑھتی ہے اور اپنی تاریخ کے بغیر نہیں کہی جاتی۔
+  fr: Les copies du mushaf, enregistrements, traductions et livres distribués par le complexe du roi Fahd d'impression du Saint Coran
+    ont atteint 264 625 394 depuis son ouverture en 1984 — au mois de septembre 2013 ; le compte augmente chaque année et n'est jamais
+    énoncé sans sa date.
+  es: Las copias del mushaf, grabaciones, traducciones y libros distribuidos por el complejo del Rey Fahd de impresión del Sagrado Corán
+    alcanzaron 264.625.394 desde su apertura en 1984 — a fecha de septiembre de 2013; el recuento crece cada año y nunca se enuncia
+    sin su fecha.
+  tr: Kral Fahd Kur'an Basım Kompleksi'nin 1984'teki açılışından bu yana dağıttığı mushaf, kayıt, çeviri ve kitap nüshaları 264.625.394'e
+    ulaştı — Eylül 2013 itibarıyla; sayı her yıl artar ve tarihi olmadan asla belirtilmez.
+  id: Eksemplar mushaf, rekaman, terjemahan dan kitab yang didistribusikan Kompleks Percetakan Al-Qur'an Raja Fahd mencapai 264.625.394
+    sejak dibuka pada 1984 — per September 2013; hitungan bertambah setiap tahun dan tidak pernah dinyatakan tanpa tanggalnya.
+unit:
+  ar: نسخة
+  en: copies
+  ur: نسخے
+  fr: copies
+  es: copias
+  tr: nüsha
+  id: eksemplar
+nature: enumeration
+counted:
+  label:
+    ar: النسخ الموزعة من إصدارات المجمع
+    en: the distributed copies of the complex's issues
+    ur: کمپلیکس کے مطبوعات کے تقسیم شدہ نسخے
+    fr: les copies distribuées des publications du complexe
+    es: las copias distribuidas de las publicaciones del complejo
+    tr: kompleksin yayınlarının dağıtılan nüshaları
+    id: eksemplar terdistribusi dari terbitan kompleks
+  about:
+  - concept/mushaf
+volatile: true
+as_of: 2013-09
+tags:
+- numbers-browser
+- numbers-quran-today
+sources:
+- source/arabnews-kfqpc-264m-2013
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 264625394
