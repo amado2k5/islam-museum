@@ -1,0 +1,86 @@
+id: quote/amr-neither-food-nor-heart
+class: quote
+label:
+  ar: إذا المرء لم يترك طعاما يحبه
+  en: If a man does not give up food he loves
+  ur: اگر آدمی محبوب کھانا نہیں چھوڑتا
+  fr: Si l'homme ne renonce pas à un aliment qu'il aime
+  es: Si un hombre no renuncia a un alimento que ama
+  tr: İnsan sevdiği yemeği terk etmezse
+  id: Jika seseorang tidak meninggalkan makanan yang dicintainya
+summary:
+  ar: بيتان ينسبهما أسد الغابة إلى عمرو بن العاص في مخاطبة عمارة بن الوليد عند النجاشي.
+  en: Two verse lines Usd al-Ghaba attributes to Amr ibn al-As, addressed to Amara ibn al-Walid at the Najashi's court.
+  ur: اسد الغابہ کے مطابق عمرو بن العاص نے نجاشی کے دربار میں عمارة بن ولید کے نام یہ دو مصرعے کہے۔
+  fr: Deux vers que Usd al-Ghaba attribue à Amr ibn al-As, adressés à Amara ibn al-Walid à la cour du Najashi.
+  es: Dos versos que Usd al-Ghaba atribuye a Amr ibn al-As, dirigidos a Amara ibn al-Walid en la corte del Najashi.
+  tr: Usdü'l-Gâbe'nin Amr bin el-As'a atfettiği, Necâşî'nin huzurunda Ammâre bin Velîd'e söylenmiş iki beyit.
+  id: Dua bait syair yang dinisbatkan Usd al-Ghaba kepada Amr ibn al-As, ditujukan kepada Amarah ibn al-Walid di istana Najasyi.
+text:
+  original:
+    lang: ar
+    text: إذا المرء لم يترك طعاما يحبه ولم ينه قلبا غاويا حيث يمما قضى وطرا منه وغادر سبة إذا ذكرت أمثالها تملأ الفما
+  translations:
+    en:
+      text: If a man does not give up a food he loves and does not restrain an erring heart wherever it inclines, he may satisfy some need from it yet leave a disgrace whose like, when mentioned, fills the mouth
+      license: AI-GENERATED
+    ur:
+      text: اگر آدمی محبوب کھانا نہ چھوڑے اور بھٹکتے دل کو جہاں جھکے نہ روکے، تو وہ اس سے کچھ حاجت پوری کر لے مگر ایسی رسوائی چھوڑ جائے جس جیسی بات زبان پر آ کر منہ بھر دے
+      license: AI-GENERATED
+    fr:
+      text: Si l'homme ne renonce pas à un aliment qu'il aime et ne retient pas un cœur errant où qu'il s'incline, il en tirera un profit mais laissera une honte dont la mention remplit la bouche
+      license: AI-GENERATED
+    es:
+      text: Si un hombre no renuncia a un alimento que ama ni frena un corazón descarriado donde se incline, logrará de ello un provecho pero dejará una vergüenza cuya mención llena la boca
+      license: AI-GENERATED
+    tr:
+      text: İnsan sevdiği yemeği bırakmaz ve sapık kalbi nereye meylederse orada durdurmazsa, ondan bir ihtiyacını giderir ama söylendiğinde ağzı dolduran bir ayıp bırakır
+      license: AI-GENERATED
+    id:
+      text: Jika seseorang tidak meninggalkan makanan yang dicintainya dan tidak menahan hati yang sesat ke mana pun ia condong, ia boleh mendapatkan kebutuhan darinya tetapi meninggalkan aib yang bila disebut memenuhi mulut
+      license: AI-GENERATED
+attributions:
+- entity: person/amr-ibn-al-as
+  standing: traditional
+  confidence: medium
+  rank: 7
+  sources: &id001
+  - source/usd-al-ghaba
+delivery:
+  mode: poem
+  event: event/first-migration-to-abyssinia
+  place: place/abyssinia
+  audience:
+  - label:
+      ar: عمارة بن الوليد
+      en: Amara ibn al-Walid
+      ur: عمارة بن ولید
+      fr: Amara ibn al-Walid
+      es: Amara ibn al-Walid
+      tr: Ammâre bin Velîd
+      id: Amarah ibn al-Walid
+    role: addressee
+    sources:
+    - source/usd-al-ghaba
+  occasion:
+    ar: في مشاجرة عند النجاشي
+    en: During an exchange at the Najashi's court
+    ur: نجاشی کے دربار میں ایک مکالمے کے دوران
+    fr: Lors d'un échange à la cour du Najashi
+    es: Durante un intercambio en la corte del Najashi
+    tr: Necâşî'nin huzurundaki bir atışma sırasında
+    id: Dalam perbalahan di istana Najasyi
+attestations:
+- source: source/usd-al-ghaba
+  locator: Usd al-Ghaba, entry 3965 Amr ibn al-As, v4 p246 (Shamela book 1564/1830), note citing al-Isti'ab v3 p1188
+  form: verbatim
+  excerpt: إذا المرء لم يترك طعاما يحبه ولم ينه قلبا غاويا حيث يمما / قضى وطرا منه وغادر سبة إذا ذكرت أمثالها تملأ الفما
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba — sequential browser attestation for person/amr-ibn-al-as
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-amr-2026-12-07
+status:
+  review: draft

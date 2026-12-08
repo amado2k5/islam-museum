@@ -1,0 +1,71 @@
+id: quote/amr-i-left-something-better
+class: quote
+label:
+  ar: تركت أفضل من ذلك
+  en: I left something better than that
+  ur: میں نے اس سے بہتر چیز چھوڑی
+  fr: J'ai laissé mieux que cela
+  es: He dejado algo mejor que eso
+  tr: Ondan daha iyisini bıraktım
+  id: Aku telah meninggalkan yang lebih baik dari itu
+summary:
+  ar: من كلام عمرو بن العاص لابنه عند الموت، يجعل شهادة أن لا إله إلا الله أفضل مما عدّده من صحبة وفتوح.
+  en: Amr ibn al-As's deathbed words to his son, ranking the testimony of faith above his companionship and conquests.
+  ur: عمرو بن العاص کا وفات کے وقت بیٹے سے کہنا، جس میں شہادت کو صحبت اور فتوحات سے بہتر قرار دیا۔
+  fr: Paroles d'Amr ibn al-As à son fils à l'agonie, plaçant le témoignage de foi au-dessus de sa compagnie et de ses conquêtes.
+  es: Palabras de Amr ibn al-As a su hijo en su lecho de muerte, colocando el testimonio de fe por encima de su compañía y conquistas.
+  tr: Ölüm döşeğinde oğluna söylediği, şehadeti arkadaşlık ve fetihlerinden üstün tutan sözleri.
+  id: Ucapan Amr ibn al-As kepada putranya menjelang kematian, yang menempatkan kesaksian iman di atas persahabatan dan penaklukannya.
+text:
+  original:
+    lang: ar
+    text: تركت أفضل من ذلك، شهادة أن لا إله إلا الله
+  translations:
+    en:
+      text: 'I left something better than that: the testimony that there is no god but God'
+      license: AI-GENERATED
+    ur:
+      text: 'میں نے اس سے بہتر چیز چھوڑی: یہ شہادت کہ اللہ کے سوا کوئی معبود نہیں'
+      license: AI-GENERATED
+    fr:
+      text: 'J''ai laissé mieux que cela: le témoignage qu''il n''y a de dieu que Dieu'
+      license: AI-GENERATED
+    es:
+      text: 'He dejado algo mejor que eso: el testimonio de que no hay dios sino Dios'
+      license: AI-GENERATED
+    tr:
+      text: 'Ondan daha iyisini bıraktım: Allah''tan başka ilah olmadığına dair şehadet'
+      license: AI-GENERATED
+    id:
+      text: 'Aku telah meninggalkan yang lebih baik dari itu: kesaksian bahwa tiada tuhan selain Allah'
+      license: AI-GENERATED
+attributions:
+- entity: person/amr-ibn-al-as
+  standing: traditional
+  confidence: medium
+  rank: 5
+  sources: &id001
+  - source/usd-al-ghaba
+delivery:
+  mode: testament
+  event: event/deathbed-of-amr-ibn-al-as
+  place: place/al-muqattam
+  audience:
+  - entity: person/abdullah-ibn-amr-ibn-al-as
+    role: addressee
+    sources:
+    - source/usd-al-ghaba
+attestations:
+- source: source/usd-al-ghaba
+  locator: Usd al-Ghaba, entry 3965 Amr ibn al-As, v4 p247 (Shamela book 1564/1831), death report
+  form: verbatim
+  excerpt: 'فقال عمرو: تركت أفضل من ذلك، شهادة أن لا إله إلا الله'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba — sequential browser attestation for person/amr-ibn-al-as
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-amr-2026-12-07
+status:
+  review: draft

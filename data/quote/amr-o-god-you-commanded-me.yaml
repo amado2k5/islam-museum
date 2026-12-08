@@ -1,0 +1,82 @@
+id: quote/amr-o-god-you-commanded-me
+class: quote
+label:
+  ar: اللهم إنك أمرتني فلم آتمر
+  en: O God, You commanded me and I did not obey
+  ur: اے اللہ تونے مجھے حکم دیا اور میں نے حکم نہیں مانا
+  fr: Seigneur, Tu m'as ordonné et je n'ai pas obéi
+  es: Dios mío, me ordenaste y no obedecí
+  tr: Allahım, bana emrettin ama emrinizi yerine getirmedim
+  id: Ya Allah, Engkau memerintahkanku tetapi aku tidak taat
+summary:
+  ar: دعاء ينسبه أسد الغابة إلى عمرو بن العاص عند احتضاره، في اعتراف بالتقصير واستغفار.
+  en: A prayer Usd al-Ghaba attributes to Amr ibn al-As at death, confessing shortcoming and seeking forgiveness.
+  ur: اسد الغابہ کے مطابق عمرو بن العاص نے وفات کے وقت کوتاہی کا اعتراف اور مغفرت کی دعا کی۔
+  fr: Prière que Usd al-Ghaba attribue à Amr ibn al-As à l'agonie, reconnaissant ses manquements et demandant pardon.
+  es: Oración que Usd al-Ghaba atribuye a Amr ibn al-As en su lecho de muerte, reconociendo sus faltas y pidiendo perdón.
+  tr: Usdü'l-Gâbe'nin Amr bin el-As'a ölüm anında atfettiği, kusurunu ikrar edip bağışlanma dileyen dua.
+  id: Doa yang diriwayatkan Usd al-Ghaba dari Amr ibn al-As menjelang kematian, mengakui kekurangan dan memohon ampun.
+text:
+  original:
+    lang: ar
+    text: اللهم إنك أمرتني فلم آتمر، وزجرتني فلم أنزجر، اللهم لا قوي فانتصر، ولا بريء فاعتذر، ولا مستكبر بل مستغفر، لا إله إلا أنت
+  translations:
+    en:
+      text: 'O God, You commanded me and I did not obey; You restrained me and I did not desist. O God, I am neither powerful, so that I may prevail, nor innocent, so that I may plead; I am not proud, but one who seeks forgiveness: there is no god but You'
+      license: AI-GENERATED
+    ur:
+      text: 'اے اللہ! تونے مجھے حکم دیا اور میں نے حکم نہیں مانا، تونے منع کیا اور میں نہیں رکا۔ اے اللہ! میں طاقتور نہیں کہ انتقام لوں اور نا بری ہوں کہ عذر کروں؛ میں متکبر نہیں بلکہ استغفار کرنے والا ہوں: تیرے سوا کوئی معبود نہیں'
+      license: AI-GENERATED
+    fr:
+      text: 'Seigneur, Tu m''as ordonné et je n''ai pas obéi; Tu m''as averti et je ne me suis pas abstenu. Seigneur, je ne suis ni puissant pour vaincre, ni innocent pour plaider; je ne suis pas orgueilleux, mais demandeur de pardon: il n''y a de dieu que Toi'
+      license: AI-GENERATED
+    es:
+      text: 'Dios mío, me ordenaste y no obedecí; me previniste y no me detuve. Dios mío, no soy poderoso para vencer ni inocente para excusarme; no soy soberbio, sino quien pide perdón: no hay dios sino Tú'
+      license: AI-GENERATED
+    tr:
+      text: 'Allahım, bana emrettin ama emrine uymadım; beni menettin ama vazgeçmedim. Allahım, ne üstün gelecek gücüm var ne de mazeret sunacak masumiyetim; kibirli değilim, bağışlanma dileyenim: Senden başka ilah yoktur'
+      license: AI-GENERATED
+    id:
+      text: 'Ya Allah, Engkau memerintahkanku tetapi aku tidak taat; Engkau melarangku tetapi aku tidak berhenti. Ya Allah, aku bukan yang kuasa sehingga dapat menang, bukan pula yang bebas sehingga dapat membela diri; aku bukan orang sombong, melainkan pemohon ampun: tiada tuhan selain Engkau'
+      license: AI-GENERATED
+attributions:
+- entity: person/amr-ibn-al-as
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources: &id001
+  - source/usd-al-ghaba
+delivery:
+  mode: testament
+  event: event/deathbed-of-amr-ibn-al-as
+  place: place/al-muqattam
+  date:
+    edtf: '0663'
+    hijri: '0043'
+    calendar: julian
+    precision: year
+    status: tradition
+    sources:
+    - source/usd-al-ghaba
+  occasion:
+    ar: عند احتضاره بمصر
+    en: On his deathbed in Egypt
+    ur: مصر میں وفات کے وقت
+    fr: À l'agonie en Égypte
+    es: En su lecho de muerte en Egipto
+    tr: Mısır'da ölüm döşeğinde
+    id: Menjelang kematiannya di Mesir
+attestations:
+- source: source/usd-al-ghaba
+  locator: Usd al-Ghaba, entry 3965 Amr ibn al-As, v4 p247 (Shamela book 1564/1831), death report
+  form: verbatim
+  excerpt: 'ولما حضرته الوفاة قال: اللهم إنك أمرتني فلم آتمر، وزجرتني فلم أنزجر ... اللهم لا قوي فانتصر، ولا بريء فاعتذر، ولا مستكبر بل مستغفر، لا إله إلا أنت'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba — sequential browser attestation for person/amr-ibn-al-as
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-amr-2026-12-07
+status:
+  review: draft
