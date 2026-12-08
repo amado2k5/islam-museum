@@ -1,0 +1,10 @@
+id: person/mamun-ibn-mamun-khwarazmshah
+class: person
+label: { ar: "مأمون بن مأمون الخوارزمشاه", en: "Ma'mun ibn Ma'mun, Khwarazmshah", ur: "مامون بن مامون خوارزمشاہ" }
+summary:
+  ar: "مأمون بن مأمون الخوارزمشاه؛ دعا الثعالبي إلى بلاطه بجرجانية فألّف له «آداب الملوك» {cite:encyclopaedia-of-islam-2 vol. 10 p. 450-452}."
+provenance: { layer: own-research, source: "Encyclopaedia of Islam, 2nd edition, vol. 10 pp. 450-452", generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-new-9 }
+sources: [source/encyclopaedia-of-islam-2]
+status: { review: draft, completeness: 1 }
+relations:
+- { type: related_to, target: person/al-thaalibi, note: "ألّف له الثعالبي «آداب الملوك»", sources: [source/encyclopaedia-of-islam-2] }

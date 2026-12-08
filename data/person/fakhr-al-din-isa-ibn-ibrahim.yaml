@@ -1,0 +1,10 @@
+id: person/fakhr-al-din-isa-ibn-ibrahim
+class: person
+label: { ar: "فخر الدين عيسى بن إبراهيم", en: "Fakhr al-Din Isa ibn Ibrahim", ur: "فخر الدین عیسیٰ بن ابراہیم" }
+summary:
+  ar: "فخر الدين عيسى بن إبراهيم، صاحب الموصل الذي ألّف له ابن الطقطقي «الفخري» سنة 701هـ {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}."
+provenance: { layer: own-research, source: "Encyclopaedia of Islam, 2nd edition, vol. 3 p. 988", generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-new-9 }
+sources: [source/encyclopaedia-of-islam-2]
+status: { review: draft, completeness: 1 }
+relations:
+- { type: related_to, target: person/ibn-al-tiqtaqa, note: "ألّف له ابن الطقطقي «الفخري»", sources: [source/encyclopaedia-of-islam-2] }
