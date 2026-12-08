@@ -250,3 +250,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-thin-11` (2 work pages and 1 new person).** First work-class pages in this stretch.
 - **8 Dec 2026, packet `deepseek-work-2` (3 work pages).** Continuing the works queue opened by Aja'ib al-Makhluqat.
 - **8 Dec 2026, packet `deepseek-work-3` (3 work pages).** Continuing the works queue.
+- **8 Dec 2026, packet `deepseek-event-1` (3 event pages).** Opening the event-class queue.
