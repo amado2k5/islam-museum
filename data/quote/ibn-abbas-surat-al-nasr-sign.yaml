@@ -1,0 +1,69 @@
+id: quote/ibn-abbas-surat-al-nasr-sign
+class: quote
+label:
+  ar: هو أجل رسول الله أعلمه الله تعالى إياه
+  en: It is the Messenger of Allah's appointed end
+  ur: یہ رسول اللہ کی وصال کی خبر ہے جسے
+  fr: C'est le terme fixé pour le Messager d'Allah
+  es: Es el plazo del Mensajero de Alá
+  tr: O, Allah'ın Resulüne bildirdiği ecelidir
+  id: Itu adalah ajal Rasulullah yang Allah beritahukan kepadanya
+summary:
+  ar: 'قول منسوب إلى عبد الله بن عباس: «هو أجل رسول الله أعلمه الله تعالى إياه».'
+  en: 'A saying attributed to Abdullah ibn Abbas: “It is the Messenger of Allah''s appointed end”.'
+  ur: 'عبداللہ بن عباس سے منسوب قول: «یہ رسول اللہ کی وصال کی خبر ہے جسے».'
+  fr: 'Parole attribuée à Abdullah ibn Abbas : « C''est le terme fixé pour le Messager d''Allah ».'
+  es: 'Dicho atribuido a Abdulá ibn Abbás: «Es el plazo del Mensajero de Alá».'
+  tr: 'Abdullah bin Abbas''a atfedilen söz: “O, Allah''ın Resulüne bildirdiği ecelidir”.'
+  id: 'Perkataan yang dinisbahkan kepada Abdullah bin Abbas: “Itu adalah ajal Rasulullah yang Allah beritahukan kepadanya”.'
+text:
+  original:
+    lang: ar
+    text: هو أجل رسول الله أعلمه الله تعالى إياه
+  translations:
+    en:
+      text: It is the Messenger of Allah's appointed end, which Allah the Exalted made known to him
+      license: AI-GENERATED
+    ur:
+      text: یہ رسول اللہ کی وصال کی خبر ہے جسے اللہ تعالیٰ نے انہیں بتا دیا
+      license: AI-GENERATED
+    fr:
+      text: C'est le terme fixé pour le Messager d'Allah, qu'Allah le Très-Haut lui a fait connaître
+      license: AI-GENERATED
+    es:
+      text: Es el plazo del Mensajero de Alá, que Alá el Exaltado le dio a conocer
+      license: AI-GENERATED
+    tr:
+      text: O, Allah'ın Resulüne bildirdiği ecelidir
+      license: AI-GENERATED
+    id:
+      text: Itu adalah ajal Rasulullah yang Allah beritahukan kepadanya
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-abbas
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: تفسيره سورة النصر أمام عمر
+    en: His reading of Surat al-Nasr before Umar and the elders of Badr
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Tafsir, the account of Surat al-Nasr
+  form: verbatim
+  excerpt: أجل رسول الله أعلمه الله تعالى إياه
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — the exegesis of Surat al-Nasr
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-abbas-2026-12-07
+status:
+  review: draft
