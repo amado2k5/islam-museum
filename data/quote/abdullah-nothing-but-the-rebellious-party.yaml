@@ -1,0 +1,75 @@
+id: quote/abdullah-nothing-but-the-rebellious-party
+class: quote
+label:
+  ar: لم أقاتل الفئة الباغية
+  en: I did not fight the rebellious party
+  ur: باغی گروہ سے نہ لڑا
+  fr: je n’ai pas combattu le parti rebelle
+  es: no combatí al bando rebelde
+  tr: bâgî toplulukla savaşmadım
+  id: aku tidak memerangi kelompok pembangkang
+summary:
+  ar: ندم منقول عنه عند الموت لأنه لم يقاتل مع علي الفئة الباغية.
+  en: His transmitted deathbed regret that he had not fought alongside Ali against the rebellious party.
+  ur: موت کے وقت بیان کیا گیا افسوس کہ وہ علی کے ساتھ باغی گروہ سے نہ لڑا۔
+  fr: Regret rapporté au lit de mort de ne pas avoir combattu avec Ali.
+  es: Pesar transmitido en su lecho de muerte por no haber combatido con Ali.
+  tr: Ölüm döşeğinde Ali ile birlikte savaşmamış olmaktan duyduğu pişmanlık.
+  id: Penyesalan yang diriwayatkan di akhir hayatnya karena tidak berperang bersama Ali.
+text:
+  original:
+    lang: ar
+    text: ما أجد في نفسي من الدنيا إلا أني لم أقاتل الفئة الباغية
+  translations:
+    en:
+      text: I find nothing in myself from this world except that I did not fight the rebellious party
+      license: AI-GENERATED
+    ur:
+      text: دنیا کی کسی چیز کا مجھے افسوس نہیں سوائے اس کے کہ میں باغی گروہ سے نہ لڑا
+      license: AI-GENERATED
+    fr:
+      text: Je ne trouve en moi rien de ce monde, sinon que je n’ai pas combattu le parti rebelle
+      license: AI-GENERATED
+    es:
+      text: No encuentro en mí nada de este mundo, salvo no haber combatido al bando rebelde
+      license: AI-GENERATED
+    tr:
+      text: Dünyaya dair içimde, bâgî toplulukla savaşmamış olmaktan başka bir şey bulmuyorum
+      license: AI-GENERATED
+    id:
+      text: Aku tidak menemukan dalam diriku apa pun dari dunia selain bahwa aku tidak memerangi kelompok pembangkang
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  place: place/mecca
+  event: event/deathbed-and-testament-of-abdullah-ibn-umar
+  occasion:
+    ar: عند حضور الموت
+    en: At the approach of death
+    ur: موت کے وقت
+    fr: À l’approche de la mort
+    es: Al acercarse la muerte
+    tr: Ölüm yaklaştığında
+    id: Ketika maut mendekat
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p339 (Shamela book 1110/1596), Ibn Habib report
+  form: verbatim
+  excerpt: 'قال ابن عمر حين حضره الموت: ما أجد في نفسي من الدنيا، إلا أني لم أقاتل الفئة الباغية'
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

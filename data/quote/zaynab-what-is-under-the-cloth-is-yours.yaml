@@ -1,0 +1,78 @@
+id: quote/zaynab-what-is-under-the-cloth-is-yours
+class: quote
+label:
+  ar: فلكم ما تحت الثوب
+  en: what is under the cloth is yours
+  ur: کپڑے کے نیچے جو ہے تمھارا ہے
+  fr: ce qui est sous le tissu est à vous
+  es: lo que hay bajo el paño es vuestro
+  tr: örtünün altındaki sizindir
+  id: apa yang ada di bawah kain itu untuk kalian
+summary:
+  ar: جوابها لبرزة حين قالت إن لهم في العطاء حظاً؛ أعطتهم ما بقي تحت الثوب.
+  en: 'Her reply after Barza said they had a share in it: she gave them the rest beneath the cloth.'
+  ur: جب برزہ نے کہا ان کا بھی حق ہے تو اس نے کپڑے کے نیچے بچا ہوا سب دے دیا۔
+  fr: 'Sa réponse après que Barza eut dit qu’ils y avaient part: elle leur donna le reste sous le tissu.'
+  es: 'Su respuesta cuando Barza dijo que tenían parte: les dio lo restante bajo el paño.'
+  tr: Berze’nin bunda payları olduğunu söylemesi üzerine örtünün altında kalanı onlara verdi.
+  id: 'Jawabannya setelah Barzah berkata mereka pun punya bagian: sisa di bawah kain diberikannya.'
+text:
+  original:
+    lang: ar
+    text: فلكم ما تحت الثوب
+  translations:
+    en:
+      text: Then what is under the cloth is yours
+      license: AI-GENERATED
+    ur:
+      text: تو کپڑے کے نیچے جو کچھ ہے تمھارا ہے
+      license: AI-GENERATED
+    fr:
+      text: Alors ce qui est sous le tissu est à vous
+      license: AI-GENERATED
+    es:
+      text: Entonces lo que hay bajo el paño es vuestro
+      license: AI-GENERATED
+    tr:
+      text: Öyleyse örtünün altındaki sizindir
+      license: AI-GENERATED
+    id:
+      text: Kalau begitu apa yang di bawah kain itu untuk kalian
+      license: AI-GENERATED
+attributions:
+- entity: person/zaynab-bint-jahsh
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/sifat-al-safwa-dar-al-hadith-shamela
+delivery:
+  mode: spoken
+  place: place/medina
+  audience:
+  - label:
+      ar: برزة بنت رافع
+      en: Barza bint Rafi
+      ur: برزہ بنت رافع
+      fr: Barza bint Rafi
+      es: Barza bint Rafi
+      tr: Berze bint Râfi
+      id: Barzah binti Rafi
+    role: addressee
+    sources:
+    - source/sifat-al-safwa-dar-al-hadith-shamela
+attestations:
+- source: source/sifat-al-safwa-dar-al-hadith-shamela
+  locator: Sifat al-Safwa, entry 131, v1 p326 (Shamela book 12031/418), Barza bint Rafi report
+  form: verbatim
+  excerpt: 'قالت لها برزة: غفر الله لك، والله لقد كان لنا في هذا حظ. قالت: فلكم ما تحت الثوب'
+sources:
+- source/sifat-al-safwa-dar-al-hadith-shamela
+provenance:
+  layer: own-research
+  source: source/sifat-al-safwa-dar-al-hadith-shamela — sequential browser attestation for person/zaynab-bint-jahsh
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-zaynab-2026-12-08
+status:
+  review: draft

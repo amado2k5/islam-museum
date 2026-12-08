@@ -1,0 +1,72 @@
+id: quote/amr-no-authority-without-justice
+class: quote
+label:
+  ar: لا سلطان إلا برجال
+  en: No authority without men
+  ur: سلطنت کے لیے آدمی ضروری ہیں
+  fr: Pas d'autorité sans hommes
+  es: No hay autoridad sin hombres
+  tr: İnsan olmadan iktidar olmaz
+  id: Tiada kekuasaan tanpa manusia
+summary:
+  ar: حكمة سياسية ينسبها العقد الفريد إلى عمرو بن العاص تربط السلطان بالعدل والعمارة.
+  en: A political maxim in al-Iqd al-Farid linking authority to justice and cultivation, attributed to Amr ibn al-As.
+  ur: عقد فرید میں منسوب سیاسی حکمت جو سلطنت کو انصاف اور آبادی سے جوڑتی ہے۔
+  fr: Maxime politique d'al-Iqd al-Farid reliant le pouvoir à la justice et à la prospérité, attribuée à Amr ibn al-As.
+  es: Máxima política de al-Iqd al-Farid que vincula la autoridad con la justicia y la prosperidad, atribuida a Amr ibn al-As.
+  tr: İktidarı adalet ve imara bağlayan, İkdü'l-Ferid'de Amr bin el-As'a atfedilen siyasi vecize.
+  id: Maksim politik dalam al-Iqd al-Farid yang menghubungkan kekuasaan dengan keadilan dan kemakmuran, dinisbatkan kepada Amr ibn al-As.
+text:
+  original:
+    lang: ar
+    text: لا سلطان إلا برجال، ولا رجال إلا بمال، ولا مال إلا بعمارة، ولا عمارة إلا بعدل
+  translations:
+    en:
+      text: There is no rule except through men, no men except through wealth, no wealth except through cultivation, and no cultivation except through justice
+      license: AI-GENERATED
+    ur:
+      text: سلطنت آدمیوں کے بغیر نہیں، آدمی مال کے بغیر نہیں، مال آبادی کے بغیر نہیں، اور آبادی انصاف کے بغیر نہیں
+      license: AI-GENERATED
+    fr:
+      text: Point d'autorité sans hommes, point d'hommes sans richesse, point de richesse sans prospérité, et point de prospérité sans justice
+      license: AI-GENERATED
+    es:
+      text: No hay autoridad sin hombres, ni hombres sin riqueza, ni riqueza sin prosperidad, ni prosperidad sin justicia
+      license: AI-GENERATED
+    tr:
+      text: İnsansız saltanat olmaz, malsız insan olmaz, imarsız mal olmaz, adaletsiz imar olmaz
+      license: AI-GENERATED
+    id:
+      text: Tiada kekuasaan tanpa manusia, tiada manusia tanpa harta, tiada harta tanpa kemakmuran, dan tiada kemakmuran tanpa keadilan
+      license: AI-GENERATED
+attributions:
+- entity: person/amr-ibn-al-as
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources: &id001
+  - source/iqd-farid-jamaliyya-1913
+delivery:
+  mode: spoken
+  occasion:
+    ar: في باب أقوال أهل السلطان والعدل
+    en: In a chapter of political sayings about authority and justice
+    ur: سلطنت اور انصاف کے سیاسی اقوال کے باب میں
+    fr: Dans un chapitre de paroles politiques sur l'autorité et la justice
+    es: En un capítulo de dichos políticos sobre autoridad y justicia
+    tr: Saltanat ve adalet hakkında siyasi sözler bölümünde
+    id: Dalam bab ucapan politik tentang kekuasaan dan keadilan
+attestations:
+- source: source/iqd-farid-jamaliyya-1913
+  locator: al-Iqd al-Farid, v1 p33, section 'لابن العاص في العدل'
+  form: verbatim
+  excerpt: 'وقال عمرو بن العاص: لا سلطان إلا برجال، ولا رجال إلا بمال، ولا مال إلا بعمارة، ولا عمارة إلا بعدل'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/iqd-farid-jamaliyya-1913 — sequential browser attestation for person/amr-ibn-al-as
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-amr-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,75 @@
+id: quote/khalid-hair-in-helmet
+class: quote
+label:
+  ar: فما وجهته في وجه إلا وفتح له
+  en: It was not turned toward a front without it being conquered
+  ur: جس رخ بھی لگایا گیا وہ رخ فتح ہوا
+  fr: Il ne fut dirigé vers aucun front sans qu'il soit conquis
+  es: No se dirigió hacia ningún frente sin que fuera conquistado
+  tr: Hangi cepheye yöneltildiyse o cephe fethedildi
+  id: Tidak diarahkan ke suatu front kecuali front itu ditaklukkan
+summary:
+  ar: "رواية ينقلها أسد الغابة عن خالد بن الوليد في أخذه ناصية من شعر الرسول ووضعها في قلنسوته."
+  en: "A report in Usd al-Ghaba in which Khalid ibn al-Walid says he took the Prophet's forelock hairs and placed them in his helmet."
+  ur: "اسد الغابہ میں مذکور روایت جس میں خالد بن ولید کہتے ہیں کہ انہوں نے رسول کے ماتھے کے بال لیے اور اپنے خود میں رکھے۔"
+  fr: "Récit rapporté par Usd al-Ghaba dans lequel Khalid ibn al-Walid dit avoir pris les cheveux du front du Prophète et les avoir placés dans son casque."
+  es: "Relato de Usd al-Ghaba en el que Khalid ibn al-Walid dice que tomó los cabellos del nacimiento del Profeta y los colocó en su casco."
+  tr: "Usd al-Ghaba'da yer alan ve Halid bin Velid'in Peygamber'in alın saçından alıp miğferinin önüne koyduğunu söylediği rivayet."
+  id: "Riwayat dalam Usd al-Ghaba bahwa Khalid ibn al-Walid mengambil rambut di bagian depan kepala Rasul dan menaruhnya di bagian depan helmnya."
+text:
+  original:
+    lang: ar
+    text: اعتمرنا مع رسول الله في عمرة اعتمرها، فحلق شعره، فاستبق الناس إلى شعره، فسبقت إلى الناصية فأخذتها، فاتخذت قلنسوة، فجعلتها في مقدم القلنسوة، فما وجهته في وجه إلا وفتح له
+  translations:
+    en:
+      text: We performed an 'umrah with the Messenger of God. He shaved his head, and the people raced for his hair. I reached the forelock first and took it, made a helmet and put it at its front; it was not directed toward a front without it being conquered
+      license: AI-GENERATED
+    ur:
+      text: ہم نے رسول اللہ کے ساتھ ایک عمرہ کیا۔ آپ نے سر مُنڈوایا تو لوگ آپ کے بالوں کی طرف دوڑے۔ میں ماتھے کے بالوں میں سبقت کر گیا اور انہیں لے لیا؛ پھر خود بنا کر اسے خود کے اگلے حصے میں رکھا۔ جس رخ بھی اسے لگایا گیا وہ رخ فتح ہوا
+      license: AI-GENERATED
+    fr:
+      text: Nous avons accompli une 'umra avec le Messager de Dieu. Il se rasa la tête et les gens se précipitèrent vers ses cheveux. J'arrivai le premier au toupet et le pris, fis un casque et le plaçai à son avant; il ne fut dirigé vers aucun front sans qu'il soit conquis
+      license: AI-GENERATED
+    es:
+      text: Hicimos una 'umra con el Mensajero de Dios. Se afeitó la cabeza y la gente corrió hacia sus cabellos. Llegué primero al mechón del nacimiento y lo tomé, hice un casco y lo puse en su parte delantera; no se dirigió hacia ningún frente sin que fuera conquistado
+      license: AI-GENERATED
+    tr:
+      text: Resulullah ile birlikte bir umre yaptık. Başını tıraş etti ve insanlar saçlarına koştu. Alın tarafındaki saça önce ben ulaşıp aldım; bir miğfer edindim ve onu miğferin önüne koydum. Hangi cepheye yöneltildiyse o cephe fethedildi
+      license: AI-GENERATED
+    id:
+      text: Kami melakukan umrah bersama Rasulullah. Beliau mencukur rambutnya dan orang-orang berlomba mengambil rambutnya. Aku mendahului mereka pada rambut bagian depan lalu mengambilnya, membuat helm, dan menaruhnya di bagian depan helm; tidak ia diarahkan ke suatu front kecuali front itu ditaklukkan
+      license: AI-GENERATED
+attributions:
+- entity: person/khalid-ibn-al-walid
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources:
+  - source/usd-al-ghaba
+delivery:
+  mode: spoken
+  event: event/umrah-of-qada
+  place: place/mecca
+  occasion:
+    ar: رواية عن عمرة القضاء وشعر القلنسوة
+    en: A report about the compensatory 'umrah and the hairs kept in Khalid's helmet
+    ur: عمرہ القضاء اور خالد کے خود میں رکھے گئے بالوں کی روایت
+    fr: Récit sur la 'umra compensatoire et les cheveux conservés dans le casque de Khalid
+    es: Relato sobre la 'umra compensatoria y los cabellos guardados en el casco de Khalid
+    tr: Kazâ umresi ve Halid'in miğferinde sakladığı saçlar hakkında rivayet
+    id: Riwayat tentang umrah qada dan rambut yang disimpan di helm Khalid
+attestations:
+- source: source/usd-al-ghaba
+  locator: Usd al-Ghaba, entry 1399 Khalid ibn al-Walid, v2 p111 (Shamela book 1564/576)
+  form: verbatim
+  excerpt: فاتخذت قلنسوة، فجعلتها في مقدم القلنسوة، فما وجهته في وجه إلا وفتح له
+sources:
+- source/usd-al-ghaba
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba — Shamela page opened during sequential browser research
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-khalid-2026-12-07
+status:
+  review: draft

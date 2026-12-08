@@ -1,0 +1,72 @@
+id: quote/amr-envy-and-malice
+class: quote
+label:
+  ar: سللت سخيمة قلبه بجهدي
+  en: I drew the rancour from his heart with my effort
+  ur: میں نے اپنی کوشش سے اس کے دل کی کیچ نکالی
+  fr: J'ai tiré la rancune de son cœur par mon effort
+  es: Extraje el rencor de su corazón con mi empeño
+  tr: Gayretimle kalbindeki kini çıkardım
+  id: Aku mencabut dendam hatinya dengan usahaku
+summary:
+  ar: قول ينسبه الآداب النافعة إلى عمرو بن العاص عن إزالة الضغينة، مستثنياً حسد النعمة.
+  en: A saying al-Adab al-Nafi'a attributes to Amr ibn al-As about removing rancour, excepting the envy of blessing.
+  ur: الآداب النافعہ کے مطابق عمرو بن العاص نے کینہ دور کرنے کے بارے میں یہ کہا، نعمت کے حسد کو مستثنیٰ کرتے ہوئے۔
+  fr: Parole que al-Adab al-Nafi'a attribue à Amr ibn al-As sur l'éloignement de la rancune, exceptée l'envie du bienfait.
+  es: Dicho que al-Adab al-Nafi'a atribuye a Amr ibn al-As sobre quitar el rencor, exceptuando la envidia del bien.
+  tr: el-Âdâbü'n-Nâfia'nın Amr bin el-As'a atfettiği, nimet hasedini hariç tutarak kini gidermeye dair söz.
+  id: Ucapan yang dinisbatkan al-Adab al-Nafi'a kepada Amr ibn al-As tentang menghilangkan dendam, kecuali kedengkian terhadap nikmat.
+text:
+  original:
+    lang: ar
+    text: ما بلغني عن أحد شنآن قط، إلا سللت سخيمة قلبه بجهدي، إلا حاسد النعمة فإنه لا يرضى إلا بزوالها، فجدع الله أنفه
+  translations:
+    en:
+      text: No malice ever reached me about anyone but I drew the rancour of his heart out by my effort, except the envier of a blessing; he is only content with its removal, so may God cut off his nose
+      license: AI-GENERATED
+    ur:
+      text: مجھ تک کسی کے بارے میں جو بھی کینہ پہنچا، میں نے اپنی کوشش سے اس کے دل کی کیچ نکال دی، سوائے اس حسد کرنے والے کے جو نعمت کو برداشت نہیں کرتا؛ وہ اس کے زوال ہی سے راضی ہوتا ہے، اللہ اس کی ناک کاٹ دے
+      license: AI-GENERATED
+    fr:
+      text: 'Aucune malveillance ne m''est parvenue sur personne sans que je n''aie arraché la rancune de son cœur par mon effort, sauf celui qui envie le bienfait: il ne se satisfait que de sa disparition; que Dieu lui coupe le nez'
+      license: AI-GENERATED
+    es:
+      text: Ninguna malicia me llegó sobre nadie sin que extrajera el rencor de su corazón con mi empeño, salvo el envidioso del bien; este no se satisface sino con su desaparición, así que Dios le corte la nariz
+      license: AI-GENERATED
+    tr:
+      text: Bana birisi hakkında ulaşan her kötülükte, çalışıp kalbindeki kini çekip çıkardım; ancak nimeti kıskanan kimse hariç. O ancak nimetin yok olmasıyla yetinir; Allah onun burnunu kırsın
+      license: AI-GENERATED
+    id:
+      text: Tidak ada kebencian yang sampai kepadaku tentang seseorang melainkan aku mencabut dendam hatinya dengan usahaku, kecuali pendengki nikmat; ia hanya rela jika nikmat itu hilang, semoga Allah memotong hidungnya
+      license: AI-GENERATED
+attributions:
+- entity: person/amr-ibn-al-as
+  standing: traditional
+  confidence: medium
+  rank: 6
+  sources: &id001
+  - source/adab-nafia-ibn-shams-al-khilafa
+delivery:
+  mode: spoken
+  occasion:
+    ar: في ذم الحسد
+    en: In a chapter censuring envy
+    ur: حسد کی مذمت کے باب میں
+    fr: Dans un chapitre blâmant l'envie
+    es: En un capítulo que censura la envidia
+    tr: Haset kınanması bölümünde
+    id: Dalam bab yang mencela kedengkian
+attestations:
+- source: source/adab-nafia-ibn-shams-al-khilafa
+  locator: al-Adab al-Nafi'a, Shamela book 5433 p9, chapter on censuring envy
+  form: verbatim
+  excerpt: وقال عمرو بن العاص ما بلغني عن أحد شنآن قط، إلا سللت سخيمة قلبه بجهدي، إلا حاسد النعمة فإنه لا يرضى إلا بزوالها، فجدع الله أنفه
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/adab-nafia-ibn-shams-al-khilafa — sequential browser attestation for person/amr-ibn-al-as
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-amr-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,83 @@
+id: quote/khalid-a-hundred-battles
+class: quote
+label:
+  ar: فلا نامت أعين الجبناء
+  en: Let the eyes of cowards not sleep
+  ur: بزدلوں کی آنکھوں کو نیند نہ آئے
+  fr: Que les yeux des lâches ne dorment pas
+  es: Que no duerman los ojos de los cobardes
+  tr: Korkakların gözleri uyumasın
+  id: Janganlah mata para pengecut tertidur
+summary:
+  ar: "كلام ينقله أسد الغابة عن خالد بن الوليد عند احتضاره بعد مسيرة طويلة في القتال."
+  en: "Words Usd al-Ghaba reports Khalid ibn al-Walid saying on his deathbed after a long military career."
+  ur: "اسد الغابہ کے مطابق خالد بن ولید نے طویل جنگی زندگی کے بعد وفات کے بستر پر یہ الفاظ کہے۔"
+  fr: "Paroles que Usd al-Ghaba rapporte de Khalid ibn al-Walid sur son lit de mort après une longue carrière militaire."
+  es: "Palabras que Usd al-Ghaba atribuye a Khalid ibn al-Walid en su lecho de muerte tras una larga carrera militar."
+  tr: "Usd al-Ghaba'nın, uzun bir askeri kariyerin ardından ölüm döşeğinde Halid bin Velid'e atfettiği sözler."
+  id: "Kata-kata yang diriwayatkan Usd al-Ghaba dari Khalid ibn al-Walid di ranjang kematiannya setelah karier militer yang panjang."
+text:
+  original:
+    lang: ar
+    text: ما في بدني موضع شبر إلا وفيه ضربة أو طعنة أو رمية، وها أنا أموت على فراشي كما يموت العير، فلا نامت أعين الجبناء، وما من عمل أرجى من لا إله إلا الله وأنا متترس بها
+  translations:
+    en:
+      text: There is not a span on my body without a sword blow, spear thrust or arrow shot. Here I am dying on my bed as a donkey dies; let the eyes of cowards not sleep. There is no deed more hopeful than “there is no god but God”, and I die shielded by it
+      license: AI-GENERATED
+    ur:
+      text: میرے بدن میں ایک بالشت بھی ایسا نہیں جہاں تلوار کی ضرب، نیزے کا وار یا تیر کا نشان نہ ہو۔ اور دیکھو میں بستر پر اسی طرح مر رہا ہوں جیسے گدھا مرتا ہے؛ بزدلوں کی آنکھوں کو نیند نہ آئے۔ «اللہ کے سوا کوئی معبود نہیں» سے بڑھ کر کوئی امید افزا عمل نہیں، اور میں اسی کی حفاظت میں مر رہا ہوں
+      license: AI-GENERATED
+    fr:
+      text: Il n'y a pas un empan de mon corps sans un coup d'épée, une blessure de lance ou une flèche. Me voici mourant sur mon lit comme meurt un âne; que les yeux des lâches ne dorment pas. Il n'y a pas d'œuvre plus prometteuse que « il n'y a de dieu que Dieu », et je meurs sous sa protection
+      license: AI-GENERATED
+    es:
+      text: No hay un palmo de mi cuerpo sin un golpe de espada, una lanzada o una flecha. Aquí estoy muriendo en mi lecho como muere un asno; que no duerman los ojos de los cobardes. No hay obra más esperanzadora que «no hay dios sino Dios», y muero protegido por ella
+      license: AI-GENERATED
+    tr:
+      text: Bedenimde kılıç darbesi, mızrak yarası veya ok isabeti olmayan bir karış yer yok. İşte yatağımda, merkep ölür gibi ölüyorum; korkakların gözleri uyumasın. «Allah'tan başka ilah yoktur»dan daha umut verici bir amel yoktur ve ben onunla korunarak ölüyorum
+      license: AI-GENERATED
+    id:
+      text: Tidak ada satu jengkal pun di tubuhku tanpa pukulan pedang, tusukan tombak, atau bidikan panah. Kini aku mati di atas tempat tidur sebagaimana keledai mati; janganlah mata para pengecut tertidur. Tidak ada amal yang lebih memberi harapan daripada “tiada tuhan selain Allah”, dan aku mati berlindung dengannya
+      license: AI-GENERATED
+attributions:
+- entity: person/khalid-ibn-al-walid
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/usd-al-ghaba
+delivery:
+  mode: testament
+  event: event/deathbed-of-khalid-ibn-al-walid
+  place: place/homs
+  date:
+    edtf: "0642"
+    hijri: "0021"
+    calendar: julian
+    precision: year
+    status: tradition
+    sources:
+    - source/usd-al-ghaba
+  occasion:
+    ar: عند احتضاره بعد حروب الردة والفتوح
+    en: On his deathbed after the Ridda wars and the conquests
+    ur: ردہ کی جنگوں اور فتوحات کے بعد وفات کے بستر پر
+    fr: Sur son lit de mort après les guerres de la Ridda et les conquêtes
+    es: En su lecho de muerte tras las guerras de Ridda y las conquistas
+    tr: Ridda savaşları ve fetihlerin ardından ölüm döşeğinde
+    id: Di ranjang kematiannya setelah perang Riddah dan penaklukan
+attestations:
+- source: source/usd-al-ghaba
+  locator: Usd al-Ghaba, entry 1399 Khalid ibn al-Walid, v2 p111 (Shamela book 1564/576)
+  form: verbatim
+  excerpt: لقد شهدت مائة زحف أو زهاءها، وما في بدني موضع شبر إلا وفيه ضربة أو طعنة أو رمية، وها أنا أموت على فراشي كما يموت العير، فلا نامت أعين الجبناء
+sources:
+- source/usd-al-ghaba
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba — Shamela page opened during sequential browser research
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-khalid-2026-12-07
+status:
+  review: draft

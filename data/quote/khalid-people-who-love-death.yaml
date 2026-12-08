@@ -1,0 +1,86 @@
+id: quote/khalid-people-who-love-death
+class: quote
+label:
+  ar: جئتكم بقوم يحبون الموت
+  en: I bring you people who love death
+  ur: میں تمہارے پاس موت سے محبت کرنے والے لوگ لایا ہوں
+  fr: Je vous amène des gens qui aiment la mort
+  es: Os traigo gente que ama la muerte
+  tr: Size ölümü seven bir kavim getirdim
+  id: Aku datang membawa kaum yang mencintai kematian
+summary:
+  ar: "عبارة تنقلها رواية تاريخية عن رسالة خالد بن الوليد إلى ملوك فارس."
+  en: "A line transmitted in the historical tradition as the close of Khalid ibn al-Walid's letter to the Persian kings."
+  ur: "تاریخی روایت میں خالد بن ولید کے فارسی بادشاہوں کے نام خط کے اختتام کے طور پر منقول عبارت۔"
+  fr: "Parole transmise par la tradition historique comme la fin de la lettre de Khalid ibn al-Walid aux rois perses."
+  es: "Frase transmitida por la tradición histórica como cierre de la carta de Khalid ibn al-Walid a los reyes persas."
+  tr: "Tarihi rivayetlerde Halid bin Velid'in Fars krallarına yazdığı mektubun sonu olarak aktarılan ifade."
+  id: "Ungkapan yang diriwayatkan dalam tradisi sejarah sebagai penutup surat Khalid ibn al-Walid kepada raja-raja Persia."
+text:
+  original:
+    lang: ar
+    text: من خالد بن الوليد إلى ملوك فارس، فالحمد لله الذي حل نظامكم ووهن كيدكم وفرق كلمتكم، فأسلموا وإلا فأدوا الجزية وإلا فقد جئتكم بقوم يحبون الموت كما تحبون الحياة
+  translations:
+    en:
+      text: From Khalid ibn al-Walid to the kings of Persia. Praise be to God who dissolved your order, weakened your scheme and divided your word. Become Muslims, or pay the jizya, or I bring you a people who love death as you love life
+      license: AI-GENERATED
+    ur:
+      text: خالد بن ولید کی طرف سے فارس کے بادشاہوں کے نام۔ سب تعریف اس اللہ کے لیے ہے جس نے تمہاری نظم کو تحلیل کیا، تمہاری تدبیر کو کمزور کیا اور تمہارے کلام کو تقسیم کیا۔ مسلمان ہو جاؤ، یا جزیہ دو، ورنہ میں تمہارے پاس ایسے لوگ لایا ہوں جو موت سے اتنی محبت کرتے ہیں جتنی تم زندگی سے کرتے ہو
+      license: AI-GENERATED
+    fr:
+      text: De Khalid ibn al-Walid aux rois de Perse. Louange à Dieu qui a dissous votre ordre, affaibli votre ruse et divisé votre parole. Devenez musulmans, ou payez la jizya, sinon je vous amène des gens qui aiment la mort comme vous aimez la vie
+      license: AI-GENERATED
+    es:
+      text: De Khalid ibn al-Walid a los reyes de Persia. Alabado sea Dios, que disolvió vuestro orden, debilitó vuestro ardid y dividió vuestra palabra. Haceos musulmanes, o pagad la jizya, o os traigo gente que ama la muerte como vosotros amáis la vida
+      license: AI-GENERATED
+    tr:
+      text: Halid bin Velid'den Fars krallarına. Düzeninizi dağıtan, hilenizi zayıflatan ve sözünüzü bölen Allah'a hamd olsun. Müslüman olun veya cizye verin; yoksa size, sizin hayatı sevdiğiniz gibi ölümü seven bir kavim getirdim
+      license: AI-GENERATED
+    id:
+      text: Dari Khalid ibn al-Walid kepada raja-raja Persia. Segala puji bagi Allah yang melarutkan tatanan kalian, melemahkan tipu daya kalian, dan memecah kata kalian. Masuklah Islam, atau bayarlah jizyah; jika tidak, aku datang kepada kalian membawa kaum yang mencintai kematian sebagaimana kalian mencintai kehidupan
+      license: AI-GENERATED
+attributions:
+- entity: person/khalid-ibn-al-walid
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/islamweb-fatwa-97623
+delivery:
+  mode: letter
+  place: place/iraq
+  audience:
+  - label:
+      ar: ملوك فارس
+      en: the kings of Persia
+      ur: فارس کے بادشاہ
+      fr: les rois de Perse
+      es: los reyes de Persia
+      tr: Fars kralları
+      id: raja-raja Persia
+    role: recipient
+    sources:
+    - source/islamweb-fatwa-97623
+  occasion:
+    ar: خواتيم رسالة منقولة إلى ملوك فارس في سياق فتوح العراق
+    en: The close of a transmitted letter to the kings of Persia in the Iraq-conquest setting
+    ur: فتح عراق کے تناظر میں فارسی بادشاہوں کے نام منقول خط کا اختتام
+    fr: La fin d'une lettre transmise aux rois de Perse dans le contexte des conquêtes d'Irak
+    es: El cierre de una carta transmitida a los reyes de Persia en el contexto de las conquistas de Iraq
+    tr: Irak fetihleri bağlamında Fars krallarına gönderilen aktarılan mektubun sonu
+    id: Penutup surat yang diriwayatkan kepada raja-raja Persia dalam konteks penaklukan Irak
+attestations:
+- source: source/islamweb-fatwa-97623
+  locator: Islamweb fatwa 97623, quoting al-Tabari and Ibn Kathir
+  form: verbatim
+  excerpt: فأسلموا وإلا فأدوا الجزية وإلا فقد جئتكم بقوم يحبون الموت كما تحبون الحياة
+sources:
+- source/islamweb-fatwa-97623
+provenance:
+  layer: own-research
+  source: source/islamweb-fatwa-97623 — sequential browser attestation for the transmitted letter
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-khalid-2026-12-07
+status:
+  review: draft

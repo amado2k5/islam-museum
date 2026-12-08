@@ -1,0 +1,78 @@
+id: quote/zaynab-pour-it-and-cover-it
+class: quote
+label:
+  ar: صبوه واطرحوا عليه ثوباً
+  en: pour it and cover it
+  ur: اسے انڈیل دو اور کپڑا ڈال دو
+  fr: versez-le et couvrez-le
+  es: viértanlo y cúbranlo
+  tr: dökün ve üstüne örtü koyun
+  id: tuangkan dan tutup dengan kain
+summary:
+  ar: أمرها بصب العطاء وطرح ثوب عليه قبل تقسيمه.
+  en: Her command that the stipend be poured out and covered before she distributed it.
+  ur: رقم انڈیلنے اور اس پر کپڑا ڈالنے کا حکم، اس کے بعد اس نے تقسیم کی۔
+  fr: Son ordre de verser la pension et de la couvrir avant de la distribuer.
+  es: Su orden de verter la asignación y cubrirla antes de repartirla.
+  tr: Ödeneğin dökülüp üzerine örtü örtülmesini emretmesi; ardından dağıttı.
+  id: Perintahnya agar tunjangan itu dituang dan ditutup sebelum ia membaginya.
+text:
+  original:
+    lang: ar
+    text: صبوه واطرحوا عليه ثوباً
+  translations:
+    en:
+      text: Pour it out and throw a cloth over it
+      license: AI-GENERATED
+    ur:
+      text: اسے انڈیل دو اور اس پر کپڑا ڈال دو
+      license: AI-GENERATED
+    fr:
+      text: Versez-le et jetez un tissu dessus
+      license: AI-GENERATED
+    es:
+      text: Viértanlo y echen un paño encima
+      license: AI-GENERATED
+    tr:
+      text: Onu dökün ve üstüne bir örtü atın
+      license: AI-GENERATED
+    id:
+      text: Tuangkan dan letakkan kain di atasnya
+      license: AI-GENERATED
+attributions:
+- entity: person/zaynab-bint-jahsh
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/sifat-al-safwa-dar-al-hadith-shamela
+delivery:
+  mode: spoken
+  place: place/medina
+  audience:
+  - label:
+      ar: الذين جلبوا عطاءها
+      en: those who brought her stipend
+      ur: اس کی رقم لانے والے
+      fr: ceux qui apportèrent sa pension
+      es: quienes trajeron su asignación
+      tr: ödeneğini getirenler
+      id: mereka yang membawa tunjangannya
+    role: addressee
+    sources:
+    - source/sifat-al-safwa-dar-al-hadith-shamela
+attestations:
+- source: source/sifat-al-safwa-dar-al-hadith-shamela
+  locator: Sifat al-Safwa, entry 131, v1 p326 (Shamela book 12031/418), Barza bint Rafi report
+  form: verbatim
+  excerpt: 'واسترت دونه بثوب وقالت: صبوه واطرحوا عليه ثوباً'
+sources:
+- source/sifat-al-safwa-dar-al-hadith-shamela
+provenance:
+  layer: own-research
+  source: source/sifat-al-safwa-dar-al-hadith-shamela — sequential browser attestation for person/zaynab-bint-jahsh
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-zaynab-2026-12-08
+status:
+  review: draft

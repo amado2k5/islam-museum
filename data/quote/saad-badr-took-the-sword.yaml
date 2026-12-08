@@ -1,0 +1,65 @@
+id: quote/saad-badr-took-the-sword
+class: quote
+label:
+  ar: قتلت سعيد بن العاص وأخذت سيفه
+  en: I killed Sa'id ibn al-As and took his sword
+  ur: میں نے سعید بن العاص کو قتل کیا اور اس کی تلوار لے لی
+  fr: J'ai tué Sa'id ibn al-As et pris son épée
+  es: Maté a Sa'id ibn al-As y tomé su espada
+  tr: Sa'id bin el-As'ı öldürdüm ve kılıcını aldım
+  id: Aku membunuh Sa'id ibn al-As dan mengambil pedangnya
+summary:
+  ar: خبر يرويه سعد عن بدر، يذكر فيه قتل أخيه عمير وأخذه سيف سعيد بن العاص.
+  en: A report Sa'd gives about Badr, naming both his brother's death and the sword he took from Sa'id ibn al-As.
+  ur: بدر کے بارے میں سعد کی روایت جس میں اس نے بھائی عمیر کی شہادت اور سعید بن العاص کی تلوار لینے کا ذکر کیا۔
+  fr: Récit de Sa'd sur Badr, où il mentionne la mort de son frère et l'épée prise à Sa'id ibn al-As.
+  es: Relato de Sa'd sobre Badr, donde menciona la muerte de su hermano y la espada que tomó de Sa'id ibn al-As.
+  tr: Sa'd'ın Bedir hakkında anlattığı, kardeşinin ölümünü ve Sa'id bin el-As'tan aldığı kılıcı zikrettiği rivayet.
+  id: Riwayat Sa'd tentang Badr, yang menyebut kematian saudaranya dan pedang yang diambilnya dari Sa'id ibn al-As.
+text:
+  original:
+    lang: ar
+    text: كان يوم بدر قتل أخي عمير، وقتلت سعيد بن العاص وأخذت سيفه
+  translations:
+    en:
+      text: On the day of Badr my brother Umayr was killed, and I killed Sa'id ibn al-As and took his sword
+      license: AI-GENERATED
+    ur:
+      text: بدر کے دن میرا بھائی عمیر قتل ہوا اور میں نے سعید بن العاص کو قتل کرکے اس کی تلوار لے لی
+      license: AI-GENERATED
+    fr:
+      text: Le jour de Badr, mon frère Umayr fut tué; je tuai Sa'id ibn al-As et pris son épée
+      license: AI-GENERATED
+    es:
+      text: El día de Badr mi hermano Umayr fue muerto, y yo maté a Sa'id ibn al-As y tomé su espada
+      license: AI-GENERATED
+    tr:
+      text: Bedir günü kardeşim Umeyr öldürüldü; ben de Sa'id bin el-As'ı öldürüp kılıcını aldım
+      license: AI-GENERATED
+    id:
+      text: Pada hari Badr saudaraku Umair terbunuh; aku membunuh Sa'id ibn al-As dan mengambil pedangnya
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 6
+  sources: &id001
+  - source/riyad-nadira-ilmiyya-1984
+delivery:
+  mode: spoken
+  event: event/battle-of-badr
+attestations:
+- source: source/riyad-nadira-ilmiyya-1984
+  locator: al-Riyad al-Nadira, v4 p321 (Shamela book 8657/774), on his brother Umayr at Badr
+  form: verbatim
+  excerpt: 'عن سعد قال: كان يوم بدر قتل أخي عمير، وقتلت سعيد بن العاص وأخذت سيفه'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/riyad-nadira-ilmiyya-1984 — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft

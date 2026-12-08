@@ -1,0 +1,78 @@
+id: quote/zaynab-i-would-not-act-until-consulting-my-lord
+class: quote
+label:
+  ar: حتى أوامر ربي
+  en: until I consulted my Lord
+  ur: جب تک اپنے رب سے مشورہ نہ کرلوں
+  fr: jusqu’à consulter mon Seigneur
+  es: hasta consultar a mi Señor
+  tr: Rabbime danışıncaya kadar
+  id: hingga aku meminta petunjuk Tuhanku
+summary:
+  ar: جوابها حين بلغها زيد طلب النبي لها؛ قالت إنها لا تفعل شيئاً حتى تستأمر ربها.
+  en: 'Her answer when Zayd brought the Prophet''s proposal: she would do nothing until she sought her Lord''s counsel.'
+  ur: جب زید نے نبی کی طرف سے شادی کا پیغام پہنچایا تو اس کا جواب کہ وہ اپنے رب سے مشورے کے بغیر کچھ نہ کرے گی۔
+  fr: 'Sa réponse lorsque Zayd apporta la demande du Prophète: elle ne ferait rien avant de consulter son Seigneur.'
+  es: 'Su respuesta cuando Zayd trajo la propuesta del Profeta: no haría nada hasta consultar a su Señor.'
+  tr: 'Zeyd, Peygamber’in evlenme teklifini getirince verdiği cevap: Rabbine danışmadan hiçbir şey yapmazdı.'
+  id: 'Jawabannya ketika Zaid menyampaikan lamaran Nabi: ia tidak akan bertindak sebelum memohon petunjuk Tuhannya.'
+text:
+  original:
+    lang: ar
+    text: ما كنت لأحدث شيئاً حتى أوامر ربي عز وجل
+  translations:
+    en:
+      text: I would not do anything until I consulted my Lord Almighty
+      license: AI-GENERATED
+    ur:
+      text: میں کوئی کام نہ کرتی جب تک اپنے عزت و جلال والے رب سے مشورہ نہ کرلوں
+      license: AI-GENERATED
+    fr:
+      text: Je ne ferais rien avant de consulter mon Seigneur Tout-Puissant
+      license: AI-GENERATED
+    es:
+      text: No haría nada hasta consultar a mi Señor Todopoderoso
+      license: AI-GENERATED
+    tr:
+      text: Aziz ve celil olan Rabbime danışmadan hiçbir şey yapmazdım
+      license: AI-GENERATED
+    id:
+      text: Aku tidak akan melakukan apa pun sebelum meminta petunjuk Tuhanku Yang Mahaagung
+      license: AI-GENERATED
+attributions:
+- entity: person/zaynab-bint-jahsh
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/sifat-al-safwa-dar-al-hadith-shamela
+delivery:
+  mode: spoken
+  event: event/marriage-to-zaynab-bint-jahsh
+  audience:
+  - label:
+      ar: زيد بن حارثة
+      en: Zayd ibn Haritha
+      ur: زید بن حارثہ
+      fr: Zayd ibn Haritha
+      es: Zayd ibn Haritha
+      tr: Zeyd bin Hârise
+      id: Zaid bin Haritsah
+    role: addressee
+    sources:
+    - source/sifat-al-safwa-dar-al-hadith-shamela
+attestations:
+- source: source/sifat-al-safwa-dar-al-hadith-shamela
+  locator: Sifat al-Safwa, entry 131, v1 p325 (Shamela book 12031/417), Anas report
+  form: verbatim
+  excerpt: 'فقالت: ما كنت لا احدث شيئاً حتى اوامر ربي عز وجل'
+sources:
+- source/sifat-al-safwa-dar-al-hadith-shamela
+provenance:
+  layer: own-research
+  source: source/sifat-al-safwa-dar-al-hadith-shamela — sequential browser attestation for person/zaynab-bint-jahsh
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-zaynab-2026-12-08
+status:
+  review: draft

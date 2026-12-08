@@ -1,0 +1,73 @@
+id: quote/saad-before-prayer-was-prescribed
+class: quote
+label:
+  ar: أسلمت قبل أن تفرض الصلاة
+  en: I became Muslim before prayer was prescribed
+  ur: نماز فرض ہونے سے پہلے میں مسلمان ہو گیا
+  fr: Je suis devenu musulman avant la prescription de la prière
+  es: Me hice musulmán antes de que se prescribiera la oración
+  tr: Namaz farz kılınmadan önce Müslüman oldum
+  id: Aku masuk Islam sebelum salat diwajibkan
+summary:
+  ar: قول منقول عن سعد بن أبي وقاص يدل على تقدم إسلامه.
+  en: A transmitted saying showing how early Sa'd ibn Abi Waqqas embraced Islam.
+  ur: سعد بن ابی وقاص کے ابتدائی اسلام لانے کی نشاندہی کرنے والا منقول قول۔
+  fr: Parole transmise montrant combien Sa'd ibn Abi Waqqas embrassa tôt l'islam.
+  es: Dicho transmitido que muestra cuán temprano abrazó el islam Sa'd ibn Abi Waqqas.
+  tr: Sa'd bin Ebî Vakkâs'ın İslam'a ne kadar erken girdiğini gösteren nakledilmiş söz.
+  id: Ucapan yang diriwayatkan menunjukkan betapa awalnya Sa'd ibn Abi Waqqas masuk Islam.
+text:
+  original:
+    lang: ar
+    text: أسلمت قبل أن تفرض الصلاة
+  translations:
+    en:
+      text: I became Muslim before prayer was prescribed
+      license: AI-GENERATED
+    ur:
+      text: نماز فرض ہونے سے پہلے میں مسلمان ہو گیا
+      license: AI-GENERATED
+    fr:
+      text: Je suis devenu musulman avant la prescription de la prière
+      license: AI-GENERATED
+    es:
+      text: Me hice musulmán antes de que se prescribiera la oración
+      license: AI-GENERATED
+    tr:
+      text: Namaz farz kılınmadan önce Müslüman oldum
+      license: AI-GENERATED
+    id:
+      text: Aku masuk Islam sebelum salat diwajibkan
+      license: AI-GENERATED
+attributions:
+- entity: person/saad-ibn-abi-waqqas
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources: &id001
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  place: place/mecca
+  occasion:
+    ar: على سبقه إلى الإسلام
+    en: On his early entry into Islam
+    ur: اسلام میں اس کی سبقت پر
+    fr: Sur son entrée précoce dans l'islam
+    es: Sobre su entrada temprana en el islam
+    tr: İslam'a erken girişi hakkında
+    id: Tentang awal masuknya ia ke Islam
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 2038 Sa'd ibn Malik, v2 p453 (Shamela book 1110/1064)
+  form: verbatim
+  excerpt: 'روى عنه أنه قال: أسلمت قبل أن تفرض الصلاة'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/saad-ibn-abi-waqqas
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-saad-2026-12-07
+status:
+  review: draft

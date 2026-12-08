@@ -1,0 +1,78 @@
+id: quote/abdullah-the-sun-does-not-wait
+class: quote
+label:
+  ar: الشمس لا تنتظرك
+  en: the sun does not wait for you
+  ur: سورج تمھارا انتظار نہیں کرتا
+  fr: le soleil ne t’attend pas
+  es: el sol no te espera
+  tr: güneş seni beklemez
+  id: matahari tidak menantimu
+summary:
+  ar: عتاب قاله للحجاج حين أخر الصلاة.
+  en: His rebuke to al-Hajjaj when he delayed the prayer.
+  ur: حجاج کے نماز میں تاخیر کرنے پر ملامت۔
+  fr: Son reproche à al-Hajjaj lorsqu’il retardait la prière.
+  es: Su reproche a al-Hajjaj cuando retrasó la oración.
+  tr: Haccac namazı geciktirince söylediği sitem.
+  id: Tegurannya kepada al-Hajjaj ketika menunda shalat.
+text:
+  original:
+    lang: ar
+    text: إن الشمس لا تنتظرك
+  translations:
+    en:
+      text: The sun does not wait for you
+      license: AI-GENERATED
+    ur:
+      text: سورج تمھارا انتظار نہیں کرتا
+      license: AI-GENERATED
+    fr:
+      text: Le soleil ne t’attend pas
+      license: AI-GENERATED
+    es:
+      text: El sol no te espera
+      license: AI-GENERATED
+    tr:
+      text: Güneş seni beklemez
+      license: AI-GENERATED
+    id:
+      text: Matahari tidak menantimu
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  audience:
+  - entity: person/al-hajjaj-ibn-yusuf
+    role: opponent
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+  occasion:
+    ar: حين خطب الحجاج وأخر الصلاة
+    en: When al-Hajjaj preached and delayed the prayer
+    ur: جب حجاج نے خطبہ دے کر نماز میں تاخیر کی
+    fr: Lorsqu’al-Hajjaj prêcha et retarda la prière
+    es: Cuando al-Hajjaj predicó y retrasó la oración
+    tr: Haccac hutbe verip namazı geciktirdiğinde
+    id: Ketika al-Hajjaj berkhutbah dan menunda shalat
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p341 (Shamela book 1110/1598), al-Hajjaj report
+  form: verbatim
+  excerpt: 'فقال له ابن عمر: إن الشمس لا تنتظرك'
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

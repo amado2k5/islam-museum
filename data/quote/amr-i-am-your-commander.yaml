@@ -1,0 +1,78 @@
+id: quote/amr-i-am-your-commander
+class: quote
+label:
+  ar: فإني أمير عليك
+  en: I am your commander
+  ur: میں تمھارا امیر ہوں
+  fr: Je suis votre commandant
+  es: Yo soy vuestro comandante
+  tr: Ben sizin kumandanınızım
+  id: Akulah panglimamu
+summary:
+  ar: رد ينسبه أسد الغابة إلى عمرو بن العاص لأبي عبيدة بن الجراح في سرية ذات السلاسل.
+  en: The retort Usd al-Ghaba reports Amr ibn al-As giving Abu Ubayda ibn al-Jarrah during the Dhat al-Salasil expedition.
+  ur: اسد الغابہ کے مطابق عمرو بن العاص نے ذات السلاسل کی مہم میں ابو عبیدہ بن جراح کو یہ جواب دیا۔
+  fr: Réplique que Usd al-Ghaba attribue à Amr ibn al-As en réponse à Abu Ubayda ibn al-Jarrah pendant l'expédition de Dhat al-Salasil.
+  es: Réplica que Usd al-Ghaba atribuye a Amr ibn al-As a Abu Ubayda ibn al-Jarrah durante la expedición de Dhat al-Salasil.
+  tr: Usdü'l-Gâbe'nin, Zâtü's-Selâsil seferinde Amr bin el-As'ın Ebû Ubeyde bin el-Cerrah'a verdiğini aktardığı karşılık.
+  id: Jawaban yang diriwayatkan Usd al-Ghaba dari Amr ibn al-As kepada Abu Ubaidah ibn al-Jarrah dalam ekspedisi Dzat al-Salasil.
+text:
+  original:
+    lang: ar
+    text: فإني أمير عليك
+  translations:
+    en:
+      text: Then I am your commander
+      license: AI-GENERATED
+    ur:
+      text: تو میں تمھارا امیر ہوں
+      license: AI-GENERATED
+    fr:
+      text: Alors je suis votre commandant
+      license: AI-GENERATED
+    es:
+      text: Entonces yo soy vuestro comandante
+      license: AI-GENERATED
+    tr:
+      text: Öyleyse ben sizin kumandanınızım
+      license: AI-GENERATED
+    id:
+      text: Kalau begitu, akulah panglimamu
+      license: AI-GENERATED
+attributions:
+- entity: person/amr-ibn-al-as
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources: &id001
+  - source/usd-al-ghaba
+delivery:
+  mode: spoken
+  event: event/expedition-of-dhat-al-salasil
+  audience:
+  - entity: person/abu-ubayda-ibn-al-jarrah
+    role: addressee
+    sources:
+    - source/usd-al-ghaba
+  occasion:
+    ar: حين اختلف عمرو وأبو عبيدة في أمر الإمارة على الجيش
+    en: When Amr and Abu Ubayda disputed who should command the army
+    ur: جب عمرو اور ابو عبیدہ میں فوج کی امارت پر اختلاف ہوا
+    fr: Lorsque Amr et Abu Ubayda se disputèrent le commandement de l'armée
+    es: Cuando Amr y Abu Ubayda disputaron sobre el mando del ejército
+    tr: Amr ile Ebû Ubeyde ordunun komutasını tartıştığında
+    id: Ketika Amr dan Abu Ubaidah memperselisihkan siapa yang memimpin pasukan
+attestations:
+- source: source/usd-al-ghaba
+  locator: Usd al-Ghaba, entry 3965 Amr ibn al-As, v4 p245 (Shamela book 1564/1829), Dhat al-Salasil report
+  form: verbatim
+  excerpt: 'فقال له عمرو: فإني أمير عليك. قال: فدونك. فصلى عمرو بالناس'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba — sequential browser attestation for person/amr-ibn-al-as
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-amr-2026-12-07
+status:
+  review: draft

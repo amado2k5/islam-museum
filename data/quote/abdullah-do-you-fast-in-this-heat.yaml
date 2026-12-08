@@ -1,0 +1,78 @@
+id: quote/abdullah-do-you-fast-in-this-heat
+class: quote
+label:
+  ar: أتصوم في هذا الحر
+  en: do you fast in this heat
+  ur: اس گرمی میں روزہ ہے
+  fr: jeûnes-tu par cette chaleur
+  es: ¿ayunas con este calor?
+  tr: bu sıcakta oruç mu tutuyorsun
+  id: engkau berpuasa dalam panas ini
+summary:
+  ar: سؤاله للراعي الصائم في شدة الحر أثناء الرعي.
+  en: His question to a fasting shepherd in severe heat while tending sheep.
+  ur: شدید گرمی میں بکرییں چراتے روزہ دار چرواہے سے سوال۔
+  fr: Sa question au berger jeûneur sous une chaleur intense.
+  es: Su pregunta a un pastor ayunante bajo un calor intenso.
+  tr: Şiddetli sıcakta koyun güden oruçlu çobana sorusu.
+  id: Pertanyaannya kepada penggembala yang berpuasa di tengah panas terik.
+text:
+  original:
+    lang: ar
+    text: أتصوم في مثل هذا اليوم الحار الشديد سمومه وأنت في هذه الحال ترعى هذه الغنم
+  translations:
+    en:
+      text: Do you fast on a day as hot as this, whose scorching wind is severe, while in this state you tend these sheep?
+      license: AI-GENERATED
+    ur:
+      text: کیا اتنے گرم اور شدید سموم والے دن، اس حال میں بکریاں چراتے ہوئے روزہ رکھتے ہو؟
+      license: AI-GENERATED
+    fr:
+      text: Jeûnes-tu par un jour aussi chaud, au souffle brûlant, tout en gardant ces brebis?
+      license: AI-GENERATED
+    es:
+      text: ¿Ayunas en un día tan caluroso, de viento abrasador, mientras cuidas estas ovejas?
+      license: AI-GENERATED
+    tr:
+      text: Bu kadar sıcak ve yakıcı rüzgârlı bir günde, bu hâlde koyun güderken oruç mu tutuyorsun?
+      license: AI-GENERATED
+    id:
+      text: Apakah engkau berpuasa pada hari sepanas dan sesedang angin ini, sambil menggembala domba-domba itu?
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: conversation
+  place: place/medina
+  audience:
+  - label:
+      ar: راعي غنم
+      en: a shepherd
+      ur: ایک چرواہا
+      fr: un berger
+      es: un pastor
+      tr: bir çoban
+      id: seorang penggembala
+    role: addressee
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p338-339 (Shamela book 1110/1595-1596), shepherd report
+  form: verbatim
+  excerpt: أتصوم في مثل هذا اليوم الحار الشديد سمومه، وأنت في هذه الحال ترعى هذه الغنم؟
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

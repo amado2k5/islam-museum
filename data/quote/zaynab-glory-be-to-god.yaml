@@ -1,0 +1,78 @@
+id: quote/zaynab-glory-be-to-god
+class: quote
+label:
+  ar: سبحان الله
+  en: glory be to God
+  ur: سبحان اللہ
+  fr: gloire à Dieu
+  es: gloria a Dios
+  tr: Allah’ı tesbih ederim
+  id: maha suci Allah
+summary:
+  ar: تسبيح قالته حين قيل لها إن العطاء كله لها.
+  en: Her exclamation when she was told the whole stipend was hers.
+  ur: جب کہا گیا ساری رقم اسی کی ہے تو اس کا تسبیح۔
+  fr: Son exclamation lorsqu’on lui dit que la pension entière était pour elle.
+  es: Su exclamación cuando le dijeron que toda la asignación era suya.
+  tr: Ödeneğin tamamının kendisine ait olduğu söylenince söylediği tesbih.
+  id: Seruannya ketika diberi tahu seluruh tunjangan itu untuknya.
+text:
+  original:
+    lang: ar
+    text: سبحان الله
+  translations:
+    en:
+      text: Glory be to God
+      license: AI-GENERATED
+    ur:
+      text: سبحان اللہ
+      license: AI-GENERATED
+    fr:
+      text: Gloire à Dieu
+      license: AI-GENERATED
+    es:
+      text: Gloria a Dios
+      license: AI-GENERATED
+    tr:
+      text: Allah’ı tesbih ederim
+      license: AI-GENERATED
+    id:
+      text: Maha suci Allah
+      license: AI-GENERATED
+attributions:
+- entity: person/zaynab-bint-jahsh
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/sifat-al-safwa-dar-al-hadith-shamela
+delivery:
+  mode: spoken
+  place: place/medina
+  audience:
+  - label:
+      ar: الذين جلبوا عطاءها
+      en: those who brought her stipend
+      ur: اس کی رقم لانے والے
+      fr: ceux qui apportèrent sa pension
+      es: quienes trajeron su asignación
+      tr: ödeneğini getirenler
+      id: mereka yang membawa tunjangannya
+    role: addressee
+    sources:
+    - source/sifat-al-safwa-dar-al-hadith-shamela
+attestations:
+- source: source/sifat-al-safwa-dar-al-hadith-shamela
+  locator: Sifat al-Safwa, entry 131, v1 p326 (Shamela book 12031/418), Barza bint Rafi report
+  form: verbatim
+  excerpt: 'قالوا هذا كله لك. قالت: سبحان الله'
+sources:
+- source/sifat-al-safwa-dar-al-hadith-shamela
+provenance:
+  layer: own-research
+  source: source/sifat-al-safwa-dar-al-hadith-shamela — sequential browser attestation for person/zaynab-bint-jahsh
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-zaynab-2026-12-08
+status:
+  review: draft

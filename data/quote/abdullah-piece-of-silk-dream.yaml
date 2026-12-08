@@ -1,0 +1,82 @@
+id: quote/abdullah-piece-of-silk-dream
+class: quote
+label:
+  ar: قطعة استبرق في المنام
+  en: a piece of silk in a dream
+  ur: خواب میں ریشم کا ٹکڑا
+  fr: un morceau de soie en rêve
+  es: un trozo de seda en sueño
+  tr: rüyada bir ipek parçası
+  id: sepotong sutra dalam mimpi
+summary:
+  ar: رواية ينقلها عبد الله عن رؤيا رآها، قبل أن يقصها على حفصة.
+  en: His report of a dream he saw before recounting it to Hafsa.
+  ur: حفصہ کو سنانے سے پہلے دیکھے گئے خواب کی روایت۔
+  fr: Son récit d’un rêve avant de le raconter à Hafsa.
+  es: Su relato de un sueño antes de contarlo a Hafsa.
+  tr: Hafsa’ya anlatmadan önce gördüğü rüyayı aktarması.
+  id: Laporannya tentang mimpi yang dilihatnya sebelum diceritakan kepada Hafsa.
+text:
+  original:
+    lang: ar
+    text: رأيت في المنام كأنما بيدي قطعة استبرق، ولا أشير بها إلى موضع من الجنة إلا طارت بي إليه
+  translations:
+    en:
+      text: I saw in a dream that a piece of brocade was in my hand; wherever I pointed with it in Paradise, it carried me
+        there
+      license: AI-GENERATED
+    ur:
+      text: میں نے خواب میں دیکھا کہ میرے ہاتھ میں ریشم کا ایک ٹکڑا ہے؛ میں جنت میں جس جگہ اس کی طرف اشارہ کرتا وہ مجھے وہاں
+        لے اڑتی
+      license: AI-GENERATED
+    fr:
+      text: J’ai vu en rêve qu’un morceau de brocart était dans ma main; partout où je le désignais au Paradis, il m’y portait
+      license: AI-GENERATED
+    es:
+      text: Vi en sueño que un trozo de brocado estaba en mi mano; adondequiera que lo señalara en el Paraíso, me llevaba
+        allí
+      license: AI-GENERATED
+    tr:
+      text: Rüyada elimde bir parça ipek brokar gördüm; Cennet’te nereye işaret etsem beni oraya götürüyordu
+      license: AI-GENERATED
+    id:
+      text: Aku bermimpi ada sepotong kain brokat di tanganku; ke mana pun aku menunjuknya di surga, kain itu membawaku ke
+        sana
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  audience:
+  - entity: person/hafsa
+    role: addressee
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+  occasion:
+    ar: رؤيا قصها على أخته حفصة
+    en: A dream he recounted to his sister Hafsa
+    ur: خواب جو اس نے اپنی بہن حفصہ کو سنایا
+    fr: Rêve qu’il raconta à sa sœur Hafsa
+    es: Sueño que contó a su hermana Hafsa
+    tr: Kız kardeşi Hafsa’ya anlattığı rüya
+    id: Mimpi yang ia ceritakan kepada saudarinya Hafsa
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p338 (Shamela book 1110/1595), Nafi report
+  form: verbatim
+  excerpt: رأيت في المنام كأنما بيدي قطعة استبرق، ولا أشير بها إلى موضع من الجنة إلا طارت بي إليه
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

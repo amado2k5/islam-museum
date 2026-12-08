@@ -1,0 +1,79 @@
+id: quote/amr-but-for-what-after-death
+class: quote
+label:
+  ar: ولكن لما بعد الموت
+  en: But for what comes after death
+  ur: بلکہ موت کے بعد کے لیے
+  fr: Mais pour ce qui suit la mort
+  es: Sino por lo que viene después de la muerte
+  tr: Aksine ölümden sonrası için
+  id: Tetapi karena apa yang datang setelah kematian
+summary:
+  ar: جواب منقول عن عمرو بن العاص لابنه عبد الله حين سأله عن بكائه عند الموت.
+  en: Amr ibn al-As's transmitted answer when his son Abdullah asked why he wept at death.
+  ur: عمرو بن العاص کا منقولہ جواب جب ان کے بیٹے عبد اللہ نے موت پر رونے کی وجہ پوچھی۔
+  fr: Réponse transmise d'Amr ibn al-As lorsque son fils Abd Allah lui demanda pourquoi il pleurait à l'approche de la mort.
+  es: Respuesta transmitida de Amr ibn al-As cuando su hijo Abd Allah le preguntó por qué lloraba ante la muerte.
+  tr: Oğlu Abdullah ölüm anında ağlamasının sebebini sorduğunda Amr bin el-As'tan aktarılan cevap.
+  id: Jawaban yang diriwayatkan dari Amr ibn al-As ketika putranya Abdullah bertanya mengapa ia menangis menjelang kematian.
+text:
+  original:
+    lang: ar
+    text: لا والله ولكن لما بعد الموت
+  translations:
+    en:
+      text: No, by God, but because of what comes after death
+      license: AI-GENERATED
+    ur:
+      text: نہیں اللہ کی قسم، بلکہ موت کے بعد کی بات کے لیے
+      license: AI-GENERATED
+    fr:
+      text: Non, par Dieu, mais à cause de ce qui suit la mort
+      license: AI-GENERATED
+    es:
+      text: No, por Dios, sino por lo que viene después de la muerte
+      license: AI-GENERATED
+    tr:
+      text: Hayır, Allah'a andolsun; aksine ölümden sonrası için
+      license: AI-GENERATED
+    id:
+      text: Tidak, demi Allah, tetapi karena apa yang datang setelah kematian
+      license: AI-GENERATED
+attributions:
+- entity: person/amr-ibn-al-as
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources: &id001
+  - source/usd-al-ghaba
+delivery:
+  mode: testament
+  event: event/deathbed-of-amr-ibn-al-as
+  place: place/al-muqattam
+  audience:
+  - entity: person/abdullah-ibn-amr-ibn-al-as
+    role: addressee
+    sources:
+    - source/usd-al-ghaba
+  occasion:
+    ar: جواباً على ابنه عبد الله
+    en: Answering his son Abdullah
+    ur: اپنے بیٹے عبد اللہ کے جواب میں
+    fr: En réponse à son fils Abd Allah
+    es: Respondiendo a su hijo Abd Allah
+    tr: Oğlu Abdullah'a cevap olarak
+    id: Menjawab putranya Abdullah
+attestations:
+- source: source/usd-al-ghaba
+  locator: Usd al-Ghaba, entry 3965 Amr ibn al-As, v4 p247 (Shamela book 1564/1831), report of Abd Allah ibn Amr
+  form: verbatim
+  excerpt: 'لما حضرت عمرو بن العاص الوفاة بكى فقال ابنه عبد الله: لم تبكى، أجزعاً من الموت؟ قال: لا والله، ولكن لما بعد الموت'
+sources: *id001
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba — sequential browser attestation for person/amr-ibn-al-as
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-amr-2026-12-07
+status:
+  review: draft

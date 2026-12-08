@@ -1,0 +1,78 @@
+id: quote/zaynab-god-forgive-umar
+class: quote
+label:
+  ar: غفر الله لعمر
+  en: God forgive Umar
+  ur: اللہ عمر کو بخشے
+  fr: que Dieu pardonne à Umar
+  es: Dios perdone a Umar
+  tr: Allah Ömer’i bağışlasın
+  id: semoga Allah mengampuni Umar
+summary:
+  ar: قولها حين بلغها عطاء عمر؛ رأت أن غيرها أقدر على حمله منها.
+  en: Her words when Umar's stipend reached her; she thought other women were stronger for such a task than she was.
+  ur: جب عمر کی طرف سے رقم پہنچی تو اس کے کلمات؛ اس کے خیال میں دوسری بہنیں اس کام کی زیادہ اہل تھیں۔
+  fr: Ses mots quand la pension d’Umar arriva; elle jugea que d’autres étaient plus aptes à cette charge.
+  es: Sus palabras cuando llegó la asignación de Umar; pensó que otras eran más capaces de llevarla.
+  tr: Ömer’in gönderdiği ödenek ulaşınca söylediği söz; diğerlerinin buna kendinden daha güçlü olduğunu düşündü.
+  id: Ucapannya ketika tunjangan Umar tiba; ia menilai saudari lain lebih kuat menanggungnya.
+text:
+  original:
+    lang: ar
+    text: غفر الله لعمر، لغيري من اخواتي كان اقوى على قسم هذا مني
+  translations:
+    en:
+      text: May God forgive Umar; some of my sisters are stronger than I am at carrying this
+      license: AI-GENERATED
+    ur:
+      text: اللہ عمر کو بخشے؛ میری بہنوں میں سے دوسری لوگ اس برداشت میں مجھ سے زیادہ قوی تھیں
+      license: AI-GENERATED
+    fr:
+      text: Que Dieu pardonne à Umar; d’autres de mes sœurs sont plus fortes que moi pour cela
+      license: AI-GENERATED
+    es:
+      text: Dios perdone a Umar; otras de mis hermanas son más fuertes que yo para esto
+      license: AI-GENERATED
+    tr:
+      text: Allah Ömer’i bağışlasın; kız kardeşlerimden başkaları buna benden daha güçlüydü
+      license: AI-GENERATED
+    id:
+      text: Semoga Allah mengampuni Umar; beberapa saudariku lebih kuat dariku menanggung ini
+      license: AI-GENERATED
+attributions:
+- entity: person/zaynab-bint-jahsh
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/sifat-al-safwa-dar-al-hadith-shamela
+delivery:
+  mode: spoken
+  place: place/medina
+  audience:
+  - label:
+      ar: الذين جلبوا عطاءها
+      en: those who brought her stipend
+      ur: اس کی رقم لانے والے
+      fr: ceux qui apportèrent sa pension
+      es: quienes trajeron su asignación
+      tr: ödeneğini getirenler
+      id: mereka yang membawa tunjangannya
+    role: addressee
+    sources:
+    - source/sifat-al-safwa-dar-al-hadith-shamela
+attestations:
+- source: source/sifat-al-safwa-dar-al-hadith-shamela
+  locator: Sifat al-Safwa, entry 131, v1 p326 (Shamela book 12031/418), Barza bint Rafi report
+  form: verbatim
+  excerpt: 'فلما دخل عليها قالت: غفر الله لعمر، لغيري من اخواتي كان اقوى على قسم هذا مني'
+sources:
+- source/sifat-al-safwa-dar-al-hadith-shamela
+provenance:
+  layer: own-research
+  source: source/sifat-al-safwa-dar-al-hadith-shamela — sequential browser attestation for person/zaynab-bint-jahsh
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-zaynab-2026-12-08
+status:
+  review: draft
