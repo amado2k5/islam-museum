@@ -184,6 +184,16 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
 
 - 8 December 2026 — requested by the founder in chat; plan approved with the decisions:
   new `figure` class; research in parallel and continuously. Phase 0 written.
+- 8 December 2026 — Gate-chain note: a YAML octal trap (PyYAML emits zero-padded Hijri years
+  like 0008 unquoted because they are not valid octal, yet the JS parser reads them as numbers,
+  crashing the validator's Hijri sanity check) was fixed across all figure records; every Hijri
+  value is a quoted string. Batch 4 (three records of the qurra' and the compilation history —
+  the four collectors of Bukhari 5003, the seventy of Bi'r Ma'unah, the seventy of al-Yamama,
+  verified verbatim against sunnah.com) is staged in `/tmp/numbers-batch4-staging/` and lands
+  after the chain completes, since data/ must not change mid-build. The full gate chain —
+  validate, then build, then the full test suite, then coverage regeneration — runs unattended
+  in shell `gatechain2` with PASS markers in `/tmp/gate-*.log`; coverage commits after it passes.
+
 - 8 December 2026 — Continuous research programme begun (founder's instruction, same day):
   research round 1 on the founder's Mac browser with Gemini produced ~60 sourced leads across
   all nine sections (compiled in `docs/delegation/numbers-leads.md`); ChatGPT not queried that
