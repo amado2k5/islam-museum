@@ -232,3 +232,36 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   founder decision needed on sequencing; `npm run build` verification of the full site
   outstanding at this entry's writing; coverage regeneration and the continuous
   browser-research rounds (Gemini, ChatGPT, web) are the immediate next steps.
+
+- 8 December 2026 (continued) — Research batches 1–5 landed locally (commits `6861da20f85`,
+  `81f17f77aa7`, `eea5dd40300`, `58865262615`; batch 4 — the four Ansar collectors and the
+  seventy martyrs of Bi'r Ma'unah and Yamama — remains staged in `/tmp/numbers-batch4-staging/`
+  and lands after the build, per instruction). Batch 5: the angels the Qur'an names (two
+  strictly — Gabriel three times, Michael once — verified against the frozen uthmani text with
+  naive substring matching only after orthographic normalisation: مِيكَىٰلَ in 2:98, هَـٰرُوتَ
+  وَمَـٰرُوتَ in 2:102 defeat naive matching), Gabriel's three occurrences, the codices Uthman
+  sent (five on the famous count with the transmission's own variants: al-Dani's four,
+  al-Sijistani's seven, Ibn al-Jazari's eight — the museum's own concept/masahif-al-amsar
+  documents the dispute), and the fourteen prostration verses with the Shafi'i–Hanbali fifteen.
+  Figure count: 50 records. Gate state: a stale `date.hijri.match` crash log turned out to be
+  from the interrupted earlier chain — a YAML-parse scan of all 94,726 YAML files found no
+  numeric Hijri values. One real validation error was found and fixed (hajj-pilgrims-2012 scope
+  date status `documented` → `historical`, the schema's value); one error in the scan output
+  belonged to another lane's untracked in-progress quote file, already fixed by its owner.
+  A fresh standalone validate is running; the sequential validate → build → test → coverage
+  chain starts only after it reports 0 errors. The browser workspace is still inaccessible
+  ("workspace is not on screen"); the Gemini tab closure and the deferred ChatGPT round
+  (composer occupied by another lane's unsent draft) remain pending.
+
+- 8 December 2026 (validation outcome) — the fresh standalone validate finished: 94,648
+  entities, **2 errors, both in another lane's untracked in-progress quote files**
+  (`data/quote/khadija-allah-al-salam.yaml`, `data/quote/khadija-double-business-share.yaml` —
+  typed honorifics, being actively written by the quotes lane right now; a second file appeared
+  between two validate runs). **Zero errors in any figure, source or numbers-lane file.** The
+  chain was NOT started because the monolithic `npm run validate` (no path filtering) cannot
+  exit 0 while the quotes lane's untracked work-in-progress violates the honorifics rule —
+  a cross-lane blocker this lane must not fix, revert or stash. Options for the founder/orchestrator:
+  (a) wait for the quotes lane to finish and clean up, then start the chain; (b) accept a
+  validate run whose only errors are untracked other-lane files as the gate for the chain;
+  (c) add path filtering to validate. Batch 4 remains staged, batch 5 committed; 50 figure
+  records in the tree.
