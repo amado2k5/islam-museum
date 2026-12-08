@@ -1,0 +1,66 @@
+id: figure/kfqpc-translation-languages
+class: figure
+label:
+  ar: لغات تراجم المجمع
+  en: The languages of the Complex's translations
+  ur: کمپلیکس کے تراجم کی زبانیں
+  fr: Les langues des traductions du complexe
+  es: Las lenguas de las traducciones del complejo
+  tr: Kompleksin çeviri dilleri
+  id: Bahasa terjemahan Kompleks
+summary:
+  ar: ثمان وسبعون لغة محلية وعالمية يطبع فيها مجمع الملك فهد تراجم معاني القرآن — كما في توثيق الموسوعة السعودية عن وكالة الأنباء السعودية؛
+    ويصدر المجمع المصحف بروايات حفص ورش وقالون والدوري وشعبة والسوسي وبالخط العادي وبريل للمكفوفين.
+  en: Seventy-eight local and international languages in which the King Fahd Complex prints translations of the meanings of the Qur'an
+    — as documented by Saudipedia from the Saudi Press Agency; the Complex also issues the mushaf in the readings of Hafs, Warsh, Qalun,
+    al-Duri, Shu'ba and al-Susi, and in Braille for the blind.
+  ur: اٹھتر مقامی اور عالمی زبانیں جن میں شاہ فہد کمپلیکس تراجمِ معانی قرآن چھاپتا ہے — سعودی پریس ایجنسی سے سعودی انسائیکلوپیڈیا کی
+    توثیق کے مطابق؛ کمپلیکس حفص، ورش، قالون، دوری، شعبہ اور سوسی کی روایات میں مصحف اور نابینوں کے لیے بریل میں بھی جاری کرتا ہے۔
+  fr: Soixante-dix-huit langues locales et internationales dans lesquelles le complexe du roi Fahd imprime des traductions des sens
+    du Coran — selon la documentation de Saudipedia d'après l'Agence de presse saoudienne ; le complexe publie aussi le mushaf dans
+    les lectures de Hafs, Warsh, Qalun, al-Duri, Shu'ba et al-Susi, et en braille pour les aveugles.
+  es: Setenta y ocho lenguas locales e internacionales en las que el complejo del Rey Fahd imprime traducciones de los significados
+    del Corán — según documenta Saudipedia de la Agencia de Prensa Saudí; el complejo edita también el mushaf en las lecturas de Hafs,
+    Warsh, Qalun, ad-Duri, Shu'ba y as-Susi, y en braille para los ciegos.
+  tr: Kral Fahd Kompleksi'nin Kur'an meali çevirilerini bastığı yetmiş sekiz yerli ve uluslararası dil — Saudipedia'nın Suudi Basın
+    Ajansı'ndan naklen belgelediği üzere; Kompleks ayrıca Hafs, Verş, Kalun, Duri, Şu'be ve Susi kıraatleriyle ve görme engelliler için
+    Braille mushaf da basar.
+  id: Tujuh puluh lapan bahasa tempatan dan antarabangsa yang mana Kompleks Raja Fahd mencetak terjemahan makna Al-Qur'an — seperti
+    didokumentasikan Saudipedia daripada Agensi Berita Saudi; Kompleks turut mengeluarkan mushaf dalam riwayat Hafs, Warsh, Qalun, al-Duri,
+    Shu'bah dan al-Susi, serta Braille untuk orang buta.
+unit:
+  ar: لغة
+  en: languages
+  ur: زبانیں
+  fr: langues
+  es: lenguas
+  tr: dil
+  id: bahasa
+nature: enumeration
+counted:
+  label:
+    ar: لغات تراجم المعاني المطبوعة
+    en: the languages of the printed meaning-translations
+    ur: مطبوعہ تراجمِ معانی کی زبانیں
+    fr: les langues des traductions imprimées
+    es: las lenguas de las traducciones impresas
+    tr: basılı meal çevirilerinin dilleri
+    id: bahasa terjemahan makna yang dicetak
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-today
+sources:
+- source/saudipedia-kfqpc
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch9-2026-12-08
+  source: numbers lane batch 9 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 78
+as_of: '2023'

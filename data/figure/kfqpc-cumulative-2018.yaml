@@ -1,0 +1,75 @@
+id: figure/kfqpc-cumulative-2018
+class: figure
+label:
+  ar: تراكم إصدارات المجمع 2018
+  en: The Complex's cumulative output 2018
+  ur: کمپلیکس کی مجموعی اشاعت 2018
+  fr: La production cumulée du complexe en 2018
+  es: La producción acumulada del complejo en 2018
+  tr: Kompleksin 2018 kümülatif üretimi
+  id: Pengeluaran kumulatif Kompleks 2018
+summary:
+  ar: ثلاثمئة وواحد وستون مليون نسخة تجاوزتها إصدارات مجمع الملك فهد منذ تأسيسه سنة 1984 — من مصاحف كاملة وأجزاء وتراجم وتسجيلات وكتب
+    — كما في توثيق 2018؛ وكانت الوكالة قد رصدت 320 مليونًا قبلها، فالعدد يتدرج بتواريخه.
+  en: Three hundred and sixty-one million copies exceeded by the output of the King Fahd Complex since its founding in 1984 — complete
+    mushafs, parts, translations, recordings and books — as documented in 2018; the agency had recorded 320 million before that, the
+    figure climbing with its dates.
+  ur: 'چھیتیس کروڑ دس لاکھ نسخے — 1984 کی تاسیس سے شاہ فہد کمپلیکس کی اشاعتیں: مکمل مصاحف، اجزا، تراجم، ریکارڈنگ اور کتب — 2018 کی توثیق
+    کے مطابق؛ اس سے قبل ایجنسی نے 32 کروڑ ریکارڈ کیے تھے، عدد اپنی تاریخوں کے ساتھ بڑھتا ہے۔'
+  fr: Trois cent soixante et un millions de copies dépassées par la production du complexe du roi Fahd depuis sa fondation en 1984 —
+    mushafs complets, parties, traductions, enregistrements et livres — selon la documentation de 2018 ; l'agence avait enregistré 320
+    millions auparavant, le chiffre montant avec ses dates.
+  es: Trescientos sesenta y un millones de copias superadas por la producción del complejo del Rey Fahd desde su fundación en 1984 —
+    mushafs completos, partes, traducciones, grabaciones y libros — según la documentación de 2018; la agencia había registrado 320
+    millones antes, la cifra ascendiendo con sus fechas.
+  tr: 'Üç yüz altmış bir milyon nüsha — 1984''teki kuruluşundan bu yana Kral Fahd Kompleksi''nin üretimi: tam mushaflar, cüzler, çeviriler,
+    kayıtlar ve kitaplar — 2018 belgelemesine göre; ajans daha önce 320 milyon kaydetmişti, rakam tarihleriyle yükseliyor.'
+  id: 'Tiga ratus enam puluh satu juta naskhah — pengeluaran Kompleks Raja Fahd sejak penubuhannya pada 1984: mushaf lengkap, juzuk,
+    terjemahan, rakaman dan kitab — menurut dokumentasi 2018; agensi sebelumnya merekodkan 320 juta, angka meningkat mengikut tarikhnya.'
+unit:
+  ar: نسخة
+  en: copies
+  ur: نسخے
+  fr: copies
+  es: copias
+  tr: nüsha
+  id: naskhah
+nature: enumeration
+counted:
+  label:
+    ar: إصدارات المجمع التراكمية
+    en: the complex's cumulative output
+    ur: کمپلیکس کی مجموعی اشاعتیں
+    fr: la production cumulée du complexe
+    es: la producción acumulada del complejo
+    tr: kompleksin kümülatif üretimi
+    id: pengeluaran kumulatif kompleks
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-today
+sources: &id001
+- source/saudipedia-kfqpc
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch9-2026-12-08
+  source: numbers lane batch 9 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 361000000
+variants:
+- value: 320000000
+  note:
+    ar: في رصد سابق لوكالة الأنباء السعودية
+    en: in an earlier Saudi Press Agency report
+    ur: سعودی پریس ایجنسی کی سابقہ رپورٹ میں
+    fr: dans un rapport antérieur de l'Agence de presse saoudienne
+    es: en un informe anterior de la Agencia de Prensa Saudí
+    tr: Suudi Basın Ajansı'nın daha önceki bir haberinde
+    id: dalam laporan Agensi Berita Saudi terdahulu
+  sources: *id001
+as_of: '2018'
