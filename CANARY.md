@@ -15,6 +15,9 @@ open a new block on top with the new version and today's date.
 
 ## v3.2.1 — 2026-12-07
 
+### Added
+- A scheduled workflow now syncs the knowledge graph to both Neo4j AuraDB instances — production and UAT — every day, so the graph databases stay in step with the data in git without anyone running the sync by hand; each daily write also keeps the free-tier instances from auto-pausing after 72 hours without one. The workflow can also be run by hand, against either instance, in incremental or full-reconcile mode.
+
 ### Data
 - The Traffic and reach page now shows the last thirty days as read from the museum's Cloudflare dashboard on 7 December 2026 (7 November – 7 December): 27.62 million pageviews and 20.09 million visits, the country table refreshed (the United States, Singapore and China lead), 13.0 million detected AI-crawler requests with the per-operator table updated, and referral sources regrouped as the dashboard groups them. The ranking log gains the 7 December readings: Tranco #359,938 (up 13,839 in a day), Cisco Umbrella #737,616 (a one-day move in its daily DNS list), Cloudflare Radar publishing no rank that day, and Majestic and SimilarWeb still showing none.
 
