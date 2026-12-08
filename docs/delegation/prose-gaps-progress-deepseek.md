@@ -265,3 +265,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-event-ar-5` (4 event pages).** Wars of the Ottoman centuries.
 - **8 Dec 2026, packet `deepseek-work-7` (4 work pages).** Expanding thin work pages from their own data.
 - **8 Dec 2026, packet `deepseek-work-8` (4 work pages).** Expanding thin work pages from their own data.
+- **8 Dec 2026, packet `deepseek-work-9` (4 work pages).** A qira'at poem and three Hamasa poems.
