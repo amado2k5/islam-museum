@@ -19,6 +19,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Two more new person records from the cited explorer stubs: Abu al-Qasim al-Isfara'ini al-Iskaf (the usul teacher whom al-Juwayni mastered) and Muhammad ibn Ali 'Alan (al-Kulayni's maternal uncle and teacher in Rayy).
 - Four more new person records from the cited explorer stubs: Nur al-Din Ibn al-Mulaqqin (Ibn al-Mulaqqin's father, the Andalusi Qur'an teacher in Cairo), al-Qazwini the Jurist (the Baghdadi follower of al-Baqillani), Salah al-Din al-Nasri (Ibn al-Salah's father and first teacher) and al-Imad Ibn Yunus (the Mosul scholar at whose side Ibn al-Salah served).
 - Three more new person records from the cited explorer stubs: Abu al-Rabi' ibn Salim (the most learned hadith scholar of Andalusia and Ibn al-Abbar's teacher), Abu Bakr al-Sibghi (the Nishapur jurist and head of Dar al-Sunna) and Abu al-Walid ibn al-Faradi (one of Ibn Abd al-Barr's teachers).
 - Three more new person records from the cited explorer stubs: Ahmad ibn Rajab (the father of Ibn Rajab al-Hanbali), Sharaf al-Din 'Isa al-Maghribi (Ibn al-Mulaqqin's stepfather and first teacher) and 'Abd Allah ibn 'Abd al-Barr (the father of the Andalusian hadith scholar); Ibn Qani' al-Baghawi's page gains the notice that al-Daraqutni heard from him.
