@@ -210,3 +210,11 @@ Dropped at verification (stay leads, never padded): Nuh's name count (frozen tex
 in bare+clitic counting vs the popular 43); the 2020 COVID Hajj figure (1,000 vs 10,000
 incompatible across sources); the 2,699 Allah count (frozen-text counting gives 2,265 bare /
 2,650 with clitics — the concordance methodology needs pinning down before writing).
+
+## Batch 4 — staged, awaiting the gate chain (8 December 2026)
+
+Three records written and verified verbatim against Sahih al-Bukhari (5003 and 4078 on
+sunnah.com), staged in `/tmp/numbers-batch4-staging/` because the gate chain
+(validate → build → test → coverage) is running and data/ must not change mid-build:
+quran-collectors-lifetime (4), bir-mauna-qurra (70), yamama-qurra (70 — the martyrdom
+that prompted Abu Bakr's compilation). Landing instructions in the staging README.
