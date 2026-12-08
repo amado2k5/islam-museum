@@ -24,6 +24,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four event pages: Kalamata 1685 (the Venetian victory in the Morean War), Lugos 1695 (the Ottoman victory over Austria in Transylvania), Lwow 1695 (the Polish victory over the Tatars) and the Morean War itself (1684–1699, Venice's seizure of the Peloponnese and its later recovery).
 - Three event pages from the 1918 Palestine campaign: Abu Tellul (the Ottoman-German attack on the Australians in the Jordan Valley), Arara (the Allied breach of the Ottoman line at Megiddo) and Samakh (the Australians' capture of the town from its Ottoman garrison).
 - Four event pages: Sétif 1153 (the Almohad victory over Norman Sicily), Călugăreni 1595 (Michael the Brave's ambush of Sinan Pasha), Haifa 1918 (the British-Indian cavalry capture) and Nazareth 1918 (the cavalry raid on the Ottoman HQ).
 - Three work pages: Abu Ubayd's Gharib al-Hadith (among the first works on the rare words of hadith, forty years in the making), Ahmad Rida's Mu'jam Matn al-Lugha (the five-volume twentieth-century dictionary) and Hassan ibn Thabit's verses excusing the one who stayed behind from Khaybar.
