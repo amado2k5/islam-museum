@@ -233,3 +233,14 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **7 Dec 2026, packet `deepseek-leads-12` (3 pages).** Eleventh anchored-lead batch.
 - **7 Dec 2026, packet `deepseek-fix-4` (2 pages).** Fourth corrections batch: Ibn Qadim and Dhu al-Bijadayn.
 - **7 Dec 2026, packet `deepseek-leads-13` (3 pages).** Twelfth anchored-lead batch; the remaining lead candidates need a verifier or a second source.
+- **8 Dec 2026, packet `deepseek-thin-7` (2 first pages).** Resumed after the round-limit pause; first thin-page batch from the restarted queue.
+- **8 Dec 2026, packet `deepseek-thin-8` (1 first page and 1 added sentence).** Closes the usable anchored leads and opens one more thin page.
+- **8 Dec 2026, packet `deepseek-fix-5` (1 page).** Rewrite of the mistranslated Asim ibn Thabit page.
+- **8 Dec 2026, packet `deepseek-new-1` (3 new records).** First new-records batch from the person-stub queue; each record is built from the fact and citation in its stub.
+- **8 Dec 2026, packet `deepseek-new-2` (3 new records and 1 enrichment).** Second new-records batch from the person-stub queue; the al-Baghawi fact was added to the existing Ibn Qani record instead.
+- **8 Dec 2026, packet `deepseek-new-3` (3 new records).** Third new-records batch from the person-stub queue.
+- **8 Dec 2026, packet `deepseek-new-4` (4 new records).** Fourth new-records batch from the person-stub queue.
+- **8 Dec 2026, packet `deepseek-new-5` (2 new records).** Fifth new-records batch; the cited person stubs are nearly exhausted.
+- **8 Dec 2026, packet `deepseek-fix-6` (2 pages).** Shah Jahan expanded from his record's date notes; a heading fix in Bahadur Shah Zafar.
+- **8 Dec 2026, packet `deepseek-thin-9` (4 first pages).** Records whose dated source notes were richer than their stub summaries.
+- **8 Dec 2026, packet `deepseek-thin-10` (2 first pages).** Records with dated source notes and no page.

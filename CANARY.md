@@ -15,7 +15,20 @@ open a new block on top with the new version and today's date.
 
 ## v3.2.1 — 2026-12-07
 
+### Changed
+- Shah Jahan's stub page is rewritten from its own recorded data (Lahore 1592, the Mughal empire, the Jama Masjid, the Taj Mahal and Chashma Shahi, death in Agra and burial beside Mumtaz Mahal); Bahadur Shah Zafar's page loses a stray level-one heading.
+- Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
+
 ### Added
+- Two first pages from records with dated notes: Mehmed Rashid (the Ottoman historian and qadi, c. 1670–1735) and Ali ibn Umayya (the Qurashi killed at Badr beside his father).
+- Four first pages from records that already carried dated source notes: Tipu Sultan (Mysore, 1750–1799), Seydi Ali Reis (the Ottoman Indian Ocean admiral, 1498–1563), Ibrahim Muteferrika (the first Ottoman Arabic-letter press, 1674–1745) and Rashid al-Din Sinan (the Nizari da'i of Syria, 1130–1193).
+- Two more new person records from the cited explorer stubs: Abu al-Qasim al-Isfara'ini al-Iskaf (the usul teacher whom al-Juwayni mastered) and Muhammad ibn Ali 'Alan (al-Kulayni's maternal uncle and teacher in Rayy).
+- Four more new person records from the cited explorer stubs: Nur al-Din Ibn al-Mulaqqin (Ibn al-Mulaqqin's father, the Andalusi Qur'an teacher in Cairo), al-Qazwini the Jurist (the Baghdadi follower of al-Baqillani), Salah al-Din al-Nasri (Ibn al-Salah's father and first teacher) and al-Imad Ibn Yunus (the Mosul scholar at whose side Ibn al-Salah served).
+- Three more new person records from the cited explorer stubs: Abu al-Rabi' ibn Salim (the most learned hadith scholar of Andalusia and Ibn al-Abbar's teacher), Abu Bakr al-Sibghi (the Nishapur jurist and head of Dar al-Sunna) and Abu al-Walid ibn al-Faradi (one of Ibn Abd al-Barr's teachers).
+- Three more new person records from the cited explorer stubs: Ahmad ibn Rajab (the father of Ibn Rajab al-Hanbali), Sharaf al-Din 'Isa al-Maghribi (Ibn al-Mulaqqin's stepfather and first teacher) and 'Abd Allah ibn 'Abd al-Barr (the father of the Andalusian hadith scholar); Ibn Qani' al-Baghawi's page gains the notice that al-Daraqutni heard from him.
+- Three new person records from the explorer-lane stubs, each from its own cited source: Abu al-Hasan al-Khatib (the father of al-Khatib al-Baghdadi and preacher of Darzijan), al-Sa'in Hibat Allah ibn Asakir (Ibn Asakir's elder brother, the Shafi'i jurist and mufti of Damascus) and Muhyi al-Din Yahya al-Umari (the head of the Diwan al-Insha in Damascus and Egypt).
+- Abd al-Qadir al-Shalabi's page gains his death in Medina and burial in al-Baqi; Abd al-Samad ibn Ahmad al-Bazzaz gets his first Arabic page as a thirteenth-century jurist and muhaddith (d. 1228).
+- Two records that had no Arabic page get their first from their own cited data: Hatefi (the Timurid poet of Herat, Jami's nephew, his own Khamsa, 1454–1521) and Ya'qub al-Jarkhi (the early Naqshbandi master, 1360–1447).
 - A scheduled workflow now syncs the knowledge graph to both Neo4j AuraDB instances — production and UAT — every day, so the graph databases stay in step with the data in git without anyone running the sync by hand; each daily write also keeps the free-tier instances from auto-pausing after 72 hours without one. The workflow can also be run by hand, against either instance, in incremental or full-reconcile mode.
 
 ### Data

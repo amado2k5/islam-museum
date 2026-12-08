@@ -804,6 +804,16 @@ const dukhul: ShelfSpec = {
   pick: () => false,
   sectionOf: () => "curated",
 };
+const dukhulRoleNames = (n: Node): Set<string> =>
+  new Set(
+    ((n.data.story_roles ?? []) as any[])
+      .map((r) => String(typeof r === "object" && r ? r.role ?? "" : r ?? ""))
+      .filter(Boolean),
+  );
+const dukhulYear = (d: any): number | null => {
+  const m = /^(-?)(\d{4})/.exec(String((d && typeof d === "object" ? d.edtf : d) ?? ""));
+  return m ? Number(m[2]) * (m[1] ? -1 : 1) : null;
+};
 const dukhulRule = (n: Node): string | null => {
   if (DUKHUL_PERSONS.has(n.id)) return "converts";
   if (DUKHUL_EVENTS.has(n.id)) return "converts";
@@ -811,6 +821,17 @@ const dukhulRule = (n: Node): string | null => {
   if (DUKHUL_LEAVERS.has(n.id)) return "leavers";
   if (DUKHUL_RULINGS.has(n.id)) return "rulings";
   if (n.class === "event" && /(^|\/)conversion-of-|(^|\/)islam-of-|converts?-to-islam/.test(n.id)) return "converts";
+  if (n.class === "person") {
+    const roles = dukhulRoleNames(n);
+    if (roles.has("left-islam")) return "leavers";
+    if (roles.has("convert")) {
+      const starts = ((n.data.story_roles ?? []) as any[])
+        .filter((r) => r?.role === "convert")
+        .map((r) => dukhulYear(r?.start))
+        .filter((y): y is number => y !== null);
+      return starts.some((y) => y >= 1800) || (!starts.length && (dukhulYear(n.data.born) ?? 0) >= 1800) ? "modern" : "converts";
+    }
+  }
   return null;
 };
 dukhul.pick = specPick(dukhul, (n) => dukhulRule(n) !== null);
