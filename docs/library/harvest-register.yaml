@@ -4,7 +4,7 @@
 # Unknown values are null or "unknown"; never invent. Fields not checked are listed in `unverified`.
 # Each segment owner appends only inside its own BEGIN/END block, so parallel PRs do not collide.
 schema_version: 1
-updated: "2026-12-06"
+updated: "2026-12-08"
 
 books:
   # BEGIN books
@@ -32457,15 +32457,20 @@ websites:
     site_url: https://www.wokingmuslim.org/work/islamic-review/index.htm
     licence: no licence or terms page found (read 8 Dec 2026) — facts-only, scans and article text never republished
     lane: web-sources
-    completion: claimed
-    state: index read 8 Dec 2026; 646 unique PDF links (587 issue files and 59 annual contents files) identified; acquisition not yet started; existing repository citations use the related per-page records source/wokingmuslim-converts-islamic-review and source/wokingmuslim-lord-headley
+    location: sources/wokingmuslim/islamic-review
+    acquisition: {method: 'polite HTTPS download at two-second spacing; manifests/manifest.csv records relpath, bytes and sha256', date: '2026-12-08', files: 646, bytes: 2486141581, sha256_status: computed}
+    ocr: {state: partial, date: '2026-12-08', note: 'pilot issues February 1913 and January 1971 plus annual contents OCR in progress; rendered scans are image-only in the sampled issues'}
+    mining: {state: in_progress, entities: '4 in packet web-woking-islamic-review-1 (drafting, not landed)'}
+    ingestion: {state: none}
+    completion: mining
+    state: index and founding page read 8 Dec 2026; all 646 linked PDFs downloaded and hashed (587 issue files and 59 annual contents files, 2,486,141,581 bytes); pilot packet web-woking-islamic-review-1 drafted with work/the-islamic-review, person/khwaja-kamal-ud-din, group/woking-muslim-mission and source/woking-islamic-review-archive; existing repository citations use the related per-page records source/wokingmuslim-converts-islamic-review and source/wokingmuslim-lord-headley
     pages:
     - {url: 'https://www.wokingmuslim.org/work/islamic-review/index.htm', taken: 'archive index, issue inventory and series notes', date: '2026-12-08', lane: web-sources, state: read}
-    - {url: 'https://www.wokingmuslim.org/history/is-rev/founding.htm', taken: 'archive-hosted account of the journal founding, for orientation only', date: '2026-12-08', lane: web-sources, state: read}
+    - {url: 'https://www.wokingmuslim.org/history/is-rev/founding.htm', taken: 'reproduced contemporary reports on the journal founding, including the March 1913 Review of Religions announcement', date: '2026-12-08', lane: web-sources, state: read}
     unverified:
-    - total_bytes
     - whether every PDF carries a text layer
     - missing issue list
+    - ocr.quality
   # END websites:woking-islamic-review
   # END websites
 
