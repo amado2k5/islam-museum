@@ -1,0 +1,74 @@
+id: quote/urwa-qadam-umar
+class: quote
+label:
+  ar: "لَا وَاللَّهِ، مَا هِيَ قَدَمُ النَّبِيِّ، مَا هِيَ إِلَّا قَدَمُ عُمَرَ"
+  en: "By God, it is not the Prophet's foot; it is only Umar's foot"
+  ur: "واللہ کی قسم، یہ نبی کی ٹانگ نہیں، بلکہ صرف عمر کی ٹانگ ہے"
+  fr: "Par Dieu, ce n'est pas le pied du Prophète ; ce n'est que le pied d'Omar"
+  es: "Por Dios, no es el pie del Profeta; es solo el pie de Umar"
+  tr: "Allah'a yemin ederim, bu Peygamber'in ayağı değil; yalnızca Ömer'in ayağıdır"
+  id: "Demi Allah, itu bukan kaki Nabi; itu hanyalah kaki Umar"
+summary:
+  ar: "قالها عروة بن الزبير حين وُجدت قدم في بناء الوليد بن عبد الملك فظنوها قدم النبي."
+  en: "Urwa ibn al-Zubayr said this when a foot was found in al-Walid's building and people thought it was the Prophet's foot."
+  ur: "عروہ بن زبیر نے یہ کہا جب ولید بن عبدالملک کی عمارت میں ایک ٹانگ ملی اور لوگوں نے اسے نبی کی ٹانگ سمجھا۔"
+  fr: "Urwa ibn al-Zubayr dit cela lorsqu'un pied fut trouvé dans le bâtiment d'al-Walid et que les gens le prirent pour celui du Prophète."
+  es: "Urwa ibn al-Zubayr dijo esto cuando se halló un pie en el edificio de al-Walid y la gente creyó que era el del Profeta."
+  tr: "Urva bin Zübeyr bunu, Velid bin Abdülmelik'in yapısında bir ayak bulunup insanların onu Peygamber'in ayağı sandığında söyledi."
+  id: "Urwah bin az-Zubair mengatakannya ketika sebuah kaki ditemukan dalam bangunan al-Walid dan orang mengira itu kaki Nabi."
+text:
+  original:
+    lang: ar
+    text: "لَا وَاللَّهِ، مَا هِيَ قَدَمُ النَّبِيِّ، مَا هِيَ إِلَّا قَدَمُ عُمَرَ"
+  translations:
+    en:
+      text: "By God, it is not the Prophet's foot; it is only Umar's foot"
+      license: AI-GENERATED
+    ur:
+      text: "واللہ کی قسم، یہ نبی کی ٹانگ نہیں، بلکہ صرف عمر کی ٹانگ ہے"
+      license: AI-GENERATED
+    fr:
+      text: "Par Dieu, ce n'est pas le pied du Prophète ; ce n'est que le pied d'Omar"
+      license: AI-GENERATED
+    es:
+      text: "Por Dios, no es el pie del Profeta; es solo el pie de Umar"
+      license: AI-GENERATED
+    tr:
+      text: "Allah'a yemin ederim, bu Peygamber'in ayağı değil; yalnızca Ömer'in ayağıdır"
+      license: AI-GENERATED
+    id:
+      text: "Demi Allah, itu bukan kaki Nabi; itu hanyalah kaki Umar"
+      license: AI-GENERATED
+attributions:
+- entity: person/urwa-ibn-al-zubayr
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  occasion:
+    ar: "في حديث عن عروة بن الزبير، حين وُجدت قدم في بناء الوليد بن عبد الملك"
+    en: "In a report from Urwa ibn al-Zubayr, when a foot was found in al-Walid ibn Abd al-Malik's building"
+    ur: "عروہ بن زبیر سے منسوب روایت میں، جب ولید بن عبدالملک کی عمارت میں ٹانگ ملی"
+    fr: "Dans un récit d'Urwa ibn al-Zubayr, lorsqu'un pied fut trouvé dans le bâtiment d'al-Walid ibn Abd al-Malik"
+    es: "En un relato de Urwa ibn al-Zubayr, cuando se halló un pie en el edificio de al-Walid ibn Abd al-Malik"
+    tr: "Urva bin Zübeyr'den nakledilen bir rivayette, Velid bin Abdülmelik'in yapısında bir ayak bulunduğunda"
+    id: "Dalam riwayat dari Urwah bin az-Zubair, ketika sebuah kaki ditemukan dalam bangunan al-Walid bin Abd al-Malik"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "Tabaqat Ibn Sa'd, vol. 3, printed p. 342 (Khanji ed., 1421 AH/2001), hadith 4188"
+  form: verbatim
+  excerpt: "قال لهم عروة: لا والله، ما هي قدم النبي، ما هي إلا قدم عمر"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — Tabaqat Ibn Sa'd, vol. 3, printed p. 342, Khanji 1421/2001 ed., OpenITI local text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-urwa-ibn-al-zubayr-2026-12-08
+status:
+  review: draft
