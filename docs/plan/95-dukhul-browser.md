@@ -2,7 +2,7 @@
 
 **متصفح دخول الإسلام** — a browser over the one graph listing the records of the door to Islam both ways.
 
-Scope: named id sets covering persons, events and concepts, plus an event-id pattern (`islam-of-*`, `conversion-of-*`, `*-converts?-to-islam`) that lets harvested conversion events join automatically; curated records outside the rule join through the `dukhul-browser` tag (and keep their section through the `<slug>-<section>` tag convention). The Ridda wars also stand in the Zakat browser's history section — the shelves reuse records, never duplicate them. Acceptance spec: `docs/engineering/88-dukhul-browser-requirements.md`.
+Scope: person records carrying the `convert` or `left-islam` story role join automatically, with converts whose conversion start (or, when no conversion year is recorded, birth year) is 1800 or later in `modern`, other converts in `converts`, and those who left in `leavers`. Named id sets still cover the seed persons, events and concepts, and an event-id pattern (`islam-of-*`, `conversion-of-*`, `*-converts?-to-islam`) lets harvested conversion events join automatically; curated records outside the rule join through the `dukhul-browser` tag (and keep their section through the `<slug>-<section>` tag convention). The Ridda wars also stand in the Zakat browser's history section — the shelves reuse records, never duplicate them. Acceptance spec: `docs/engineering/88-dukhul-browser-requirements.md`.
 
 ## Architecture (the shelves pattern)
 
@@ -23,4 +23,4 @@ Scope: named id sets covering persons, events and concepts, plus an event-id pat
 
 ## What's next
 
-more `islam-of-*` events as the seerah is mined; modern convert records as they land; a perspectives block on ridda rulings; human read of drafts
+more `islam-of-*` events as the seerah is mined; external conversion-story packets beyond the records already carrying `convert`; a perspectives block on ridda rulings; human read of drafts
