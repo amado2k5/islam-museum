@@ -1,0 +1,74 @@
+id: quote/muslim-hakim-born-kaaba
+class: quote
+label:
+  ar: "وُلِدَ حَكِيمُ بْنُ حِزَامٍ فِي جَوْفِ الْكَعْبَةِ وَعَاشَ مِائَةً وَعِشْرِينَ سَنَةً"
+  en: "Hakim ibn Hizam was born inside the Kaaba and lived a hundred and twenty years"
+  ur: "حکیم بن حزام کعبہ کے اندر پیدا ہوا اور سو بیس سال جیا"
+  fr: "Hakîm ibn Hizâm naquit à l'intérieur de la Ka'ba et vécut cent vingt ans"
+  es: "Hakim ibn Hizam nació dentro de la Kaaba y vivió ciento veinte años"
+  tr: "Hâkim b. Hizâm Kâbe'nin içinde doğdu ve yüz yirmi yıl yaşadı"
+  id: "Hakim bin Hizam lahir di dalam Ka'bah dan hidup seratus dua puluh tahun"
+summary:
+  ar: "علقها مسلم في كتاب البيوع، في سياق أحاديث حكيم بن حزام، مسجلا مولده وعمره."
+  en: "Muslim noted this in the Book of Sales, amid the hadiths of Hakim ibn Hizam, recording his birth and lifespan."
+  ur: "مسلم نے بیع کی کتاب میں حکیم بن حزام کی احادیث کے ساتھ یہ نوٹ درج کیا، اس کی پیدائش اور عمر بیان کرتے ہوئے۔"
+  fr: "Muslim nota cela dans le Livre des ventes, parmi les hadiths de Hakîm ibn Hizâm, en consignant sa naissance et sa longévité."
+  es: "Muslim anotó esto en el Libro de las ventas, entre los hadices de Hakim ibn Hizam, registrando su nacimiento y longevidad."
+  tr: "Muslim bunu Satış Kitabı'nda, Hakîm b. Hizâm hadithleri arasında bir kenar notu olarak kaydetti; doğumu ve ömrünü belirtti."
+  id: "Muslim mencatat ini dalam Kitab Jual Beli, di antara hadits-hadits Hakim bin Hizam, mencatat kelahiran dan umurnya."
+text:
+  original:
+    lang: ar
+    text: "وُلِدَ حَكِيمُ بْنُ حِزَامٍ فِي جَوْفِ الْكَعْبَةِ وَعَاشَ مِائَةً وَعِشْرِينَ سَنَةً"
+  translations:
+    en:
+      text: "Hakim ibn Hizam was born inside the Kaaba and lived a hundred and twenty years"
+      license: AI-GENERATED
+    ur:
+      text: "حکیم بن حزام کعبہ کے اندر پیدا ہوا اور سو بیس سال جیا"
+      license: AI-GENERATED
+    fr:
+      text: "Hakîm ibn Hizâm naquit à l'intérieur de la Ka'ba et vécut cent vingt ans"
+      license: AI-GENERATED
+    es:
+      text: "Hakim ibn Hizam nació dentro de la Kaaba y vivió ciento veinte años"
+      license: AI-GENERATED
+    tr:
+      text: "Hâkim b. Hizâm Kâbe'nin içinde doğdu ve yüz yirmi yıl yaşadı"
+      license: AI-GENERATED
+    id:
+      text: "Hakim bin Hizam lahir di dalam Ka'bah dan hidup seratus dua puluh tahun"
+      license: AI-GENERATED
+attributions:
+- entity: person/muslim-ibn-al-hajjaj
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-muslim-harvest-20260227-2223
+delivery:
+  mode: written
+  occasion:
+    ar: "في كتاب البيوع من صحيح مسلم، في تعليق على أحاديث حكيم بن حزام"
+    en: "In the Book of Sales of Sahih Muslim, commenting on the hadiths of Hakim ibn Hizam"
+    ur: "صحیح مسلم کی کتاب بیع میں، حکیم بن حزام کی احادیث پر تبصرہ کرتے ہوئے"
+    fr: "Dans le Livre des ventes du Sahih de Muslim, commentant les hadiths de Hakîm ibn Hizâm"
+    es: "En el Libro de las ventas del Sahih de Muslim, comentando los hadices de Hakim ibn Hizam"
+    tr: "Sahih Müslim'in Satış Kitabı'nda, Hakîm b. Hizâm hadithlerini yorumlarken"
+    id: "Dalam Kitab Jual Beli Sahih Muslim, menanggapi hadits-hadits Hakim bin Hizam"
+attestations:
+- source: source/sahih-muslim-harvest-20260227-2223
+  work: work/sahih-muslim
+  locator: "Sahih Muslim, Kitab al-Buyu', printed p. 719, hadith 1556 (Dar al-Ta'sil edition; scan p. 720)"
+  form: verbatim
+  excerpt: "قال مسلم بن الحجاج: ولد حكيم بن حزام في جوف الكعبة، وعاش مئة وعشرين سنة"
+sources:
+- source/sahih-muslim-harvest-20260227-2223
+provenance:
+  layer: own-research
+  source: "source/sahih-muslim-harvest-20260227-2223 — Sahih Muslim, Kitab al-Buyu', printed p. 719, hadith 1556, local harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-muslim-ibn-al-hajjaj-2026-12-08
+status:
+  review: draft
