@@ -10,6 +10,7 @@ import { duaItems } from "./dua";
 import { ghaybItems } from "./ghayb";
 import { hasanatItems } from "./hasanat";
 import { hisabItems } from "./hisab";
+import { numberItems } from "./figures";
 import { halalItems } from "./halal";
 import { hududItems } from "./hudud";
 import { arkanItems } from "./arkan";
@@ -69,7 +70,7 @@ export const CLASS_SLUGS = BROWSE_CLASSES.filter((c) => entriesOf(c).length > CL
 /** slug (the browser's folder under /<lang>/, "/" written as "-") -> the rows it lists. */
 export const BROWSER_ROWS: Record<string, readonly Row[]> = {
   ahkam: ahkamItems, akhlaq: akhlaqItems, angels: angelsItems, arkan: arkanItems, bayt: baytItems, dreams: dreamItems, dua: duaItems, ghayb: ghaybItems,
-  halal: halalItems, hasanat: hasanatItems, hisab: hisabItems, hudud: hududItems, ibadat: ibadatItems, "islamic-economy": ieItems,
+  halal: halalItems, hasanat: hasanatItems, hisab: hisabItems, hudud: hududItems, ibadat: ibadatItems, "islamic-economy": ieItems, numbers: numberItems,
   janna: jannaItems, madhahib: madhahibItems, umam: umamItems, ulama: ulamaItems, magic: magicItems, cosmos: cosmosItems, qiraat: qiraatItems, wasaya: wasayaItems, messengers: messengerItems, miracles: miracleItems,
   mukatabat: mukatabatItems, munazarat: munazaratItems, ritha: rithaItems, nar: narItems, nature: natureItems, nubuwat: nubuwatItems, places: placesItems,
   juha: juhaItems,

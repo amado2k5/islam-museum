@@ -7452,6 +7452,10 @@ explore:
   related_card: İlgili
   font: Hat
   pages:
+    numbers:
+      title: Rakamlarla İslam Gezgini
+      desc: 'İslam''ın her “kaç?” sorusu: Kur''an''ın sure, ayet ve kelime sayıları, vahyin yılları ve seferler, Mekke, Medine ve camilerin ölçüleri, hilafetlerin hazineleri ve şehirleri, bugünün ümmeti ve kimsenin beklemediği şaşırtıcı sayılar — her biri kaynağıyla kendi levhasında.'
+      menu: Mushafın, Peygamber'in hayatının, mekânların, ümmetin, medeniyetin ve harikaların sayılarına göz atın
     aayad:
       title: İslami Bayramlar ve Vesileler Tarayıcısı
       desc: Ramazan ve iki bayram, hac ve menasiki, Kâbe merasimleri, doğum, ölüm
@@ -13054,3 +13058,54 @@ quote:
     translation: çeviri
     paraphrase: açıklamalı aktarım
     report: rivayet
+
+numbers:
+  title: Rakamlarla İslam
+  badge: Dinin sayıları, her biri kaynağıyla
+  lede: 'İslam hakkında bir ziyaretçinin sorabileceği her “kaç?” — kaç sure, kaç ayet, kaç yıl, kaç kez — her sayı için bir levhada: mushafın sayıları, vahyin yılları, kutsal mekânların ölçüleri, bugünün ümmeti ve kimsenin beklemediği sayılar. Hiçbir sayı, yanında adı yazan kaynağı olmadan durmaz.'
+  status: Bu derleme {s} bölümde {n} sayı tutar; her sayı okunduğu kaynağın adını verir.
+  tour_title: Sayıcılar — her bölümden bir sayı
+  sections_title: Bölümler
+  sections:
+    quran-text:
+      title: Mushafın sayıları
+      desc: 'Metnin kendisinin sayıları: sureler, ayetler, kelimeler, harfler, secdeler, adı geçen peygamberler, metindeki süreler.'
+    quran-through-time:
+      title: Zaman içinde Kur'an
+      desc: Kâtip ler, hafızlar, cem'in nüshaları, el yazmaları, baskı adetleri, çeviri sayıları, yayınevleri.
+    quran-today:
+      title: Bugün Kur'an
+      desc: 'Dijital ve yayın çağı: kariler, kayıtlar, baskı kapasitesi — her zaman belirtilen tarih itibarıyla.'
+    prophet:
+      title: Peygamber'in hayatı rakamlarla
+      desc: Vahyin yılları, seferler, krallara mektuplar, kalabalıklar — rivayetler ayrıştığında varyantlar gösterilir.
+    places:
+      title: Mekânlar rakamlarla
+      desc: 'Mekke, Medine, Kudüs ve kutsal ve tarihi yerler: boyutlar, kapasiteler, genişletmeler, maliyetler.'
+    umma:
+      title: Ümmet rakamlarla
+      desc: 'Bugünkü topluluk: nüfuslar, camiler, okullar — kendi tarihiyle belirtilir, asla havada kalan iddia olmaz.'
+    civilization:
+      title: Medeniyet rakamlarla
+      desc: 'Hazineler, ordular, şehirler, âlimler, kitaplar: hilafetlerin ölçüleri.'
+    wonders:
+      title: Sayıların harikaları
+      desc: 'Garip ve beklenmedik: kimsenin sormadığı sayılar.'
+    curated:
+      title: Seçkiler
+      desc: Adlandırılmış bölümlerin dışındaki sayılar.
+  nature:
+    exact: kesin sayım
+    enumeration: döküm
+    estimate: tahmin
+  as_of: tarihi itibarıyla
+  variants_label: 'Sayımlar ayrışır:'
+  source_label: 'Kaynak:'
+  filter_label: Sayıları süz
+  empty: Bu bölümde henüz sayı yok.
+  about_title: Bu sayfa hakkında
+  rule_title: Hiçbir sayı kaynağı olmadan durmaz
+  rule: 'Buradaki her sayı, yanında yazan adlı bir kaynaktan okunur. Kaynaklar farklı saydığında varyantların tümü, her biri kaynaklı, hüküm vermeden gösterilir. Zamanla değişen bir sayı — baskı adedi, izlenme sayısı — doğru olduğu tarihi taşır; asla zamansız olarak belirtilmez. Her kayıt niteliğini beyan eder: metnin belirttiği kesin sayım, tanımlı bir külliyat üzerinden yapılan döküm ya da adlı bir kaynağın tahmini.'
+  method_title: Sayfanın yöntemi
+  method_note: 'Her sayı, figure sınıfının sıradan bir müze kaydıdır ve derleme sırasında denetlenir: « tarihi itibarıyla » olmayan değişken sayı denetimden düşer, kaynaksız varyant düşer ve kaynaksız sayı hiç girmez. Aynı satırlar bu sayfayı, süzgeç dizinini ve API çıktısını besler.'
+  api: 'Tüm küme şurada:'

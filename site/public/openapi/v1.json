@@ -646,6 +646,21 @@
         }
       }
     },
+    "/numbers.json": {
+      "get": {
+        "operationId": "getNumbers",
+        "summary": "Islam in Numbers dataset",
+        "description": "Since v3.0.0 this path returns a manifest, not the whole collection: {class|feature|graph, generated, source, total, shard_by, cap_bytes, shards: [{key, href, count}], parts?, dataset: {notice, release, doi, asset, download}}. Read the shards it lists (each at most about 5 MB), or download the whole file from the dataset release. Before: The Islam in Numbers Browser dataset (\u0627\u0644\u0625\u0633\u0644\u0627\u0645 \u0641\u064a \u0623\u0631\u0642\u0627\u0645): every figure record — one sourced number each — with its value or value_min/value_max range, its localized unit, what it counts (counted.label plus graph references in counted.about), its nature (exact, enumeration or estimate), its scope in EDTF and Hijri, the as-of date where the figure is volatile, its variants where the sources count differently (each with its own sources), its section (quran-text, quran-through-time, quran-today, prophet, places, umma, civilization, wonders, curated), tags and edges.",
+        "responses": {
+          "200": {
+            "description": "Since v3.0.0 this path returns a manifest, not the whole collection: {class|feature|graph, generated, source, total, shard_by, cap_bytes, shards: [{key, href, count}], parts?, dataset: {notice, release, doi, asset, download}}. Read the shards it lists (each at most about 5 MB), or download the whole file from the dataset release. Before: The Islam in Numbers Browser dataset (\u0627\u0644\u0625\u0633\u0644\u0627\u0645 \u0641\u064a \u0623\u0631\u0642\u0627\u0645): every figure record — one sourced number each — with its value or value_min/value_max range, its localized unit, what it counts (counted.label plus graph references in counted.about), its nature (exact, enumeration or estimate), its scope in EDTF and Hijri, the as-of date where the figure is volatile, its variants where the sources count differently (each with its own sources), its section (quran-text, quran-through-time, quran-today, prophet, places, umma, civilization, wonders, curated), tags and edges.",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
     "/hisab.json": {
       "get": {
         "operationId": "getHisab",
