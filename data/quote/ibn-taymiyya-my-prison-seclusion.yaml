@@ -1,0 +1,68 @@
+id: quote/ibn-taymiyya-my-prison-seclusion
+class: quote
+label:
+  ar: سجني خلوة، ونفيي سياحة، وقتلي شهادة
+  en: My imprisonment is seclusion
+  ur: میری قید خلوت ہے
+  fr: Ma prison est une retraite
+  es: Mi prisión es un retiro
+  tr: Hapsim halvet, sürgünüm seyahat, öldürülmem şehadettir
+  id: Penjaraku adalah khalwat
+summary:
+  ar: 'قول منسوب إلى تقي الدين ابن تيمية: «سجني خلوة، ونفيي سياحة، وقتلي شهادة».'
+  en: 'A saying attributed to Taqi al-Din ibn Taymiyya: “My imprisonment is seclusion”.'
+  ur: 'تقی الدین ابن تیمیہ سے منسوب قول: «میری قید خلوت ہے».'
+  fr: 'Parole attribuée à Taqi al-Din ibn Taymiyya : « Ma prison est une retraite ».'
+  es: 'Dicho atribuido a Taqui al-Din ibn Taimiya: «Mi prisión es un retiro».'
+  tr: 'Takiyyüddin İbn Teymiyye atfedilen söz: “Hapsim halvet, sürgünüm seyahat, öldürülmem şehadettir”.'
+  id: 'Perkataan yang dinisbahkan kepada Taqiuddin Ibnu Taimiyah: “Penjaraku adalah khalwat”.'
+text:
+  original:
+    lang: ar
+    text: سجني خلوة، ونفيي سياحة، وقتلي شهادة
+  translations:
+    en:
+      text: My imprisonment is seclusion, my exile is a journey, and my killing is martyrdom
+      license: AI-GENERATED
+    ur:
+      text: میری قید خلوت ہے، میری جلاوطنی سیاحت ہے اور میرا قتل شہادت ہے
+      license: AI-GENERATED
+    fr:
+      text: Ma prison est une retraite, mon exil un voyage, et ma mise à mort un martyre
+      license: AI-GENERATED
+    es:
+      text: Mi prisión es un retiro, mi exilio un viaje y mi muerte un martirio
+      license: AI-GENERATED
+    tr:
+      text: Hapsim halvet, sürgünüm seyahat, öldürülmem şehadettir
+      license: AI-GENERATED
+    id:
+      text: Penjaraku adalah khalwat, pengasinganku adalah pengembaraan, dan pembunuhanku adalah syahid
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-taymiyya
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources:
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: spoken
+  occasion:
+    ar: قوله حين حبس وقيل إنه يقتل
+    en: When he was imprisoned and his execution was feared
+attestations:
+- source: source/al-bidaya-wal-nihaya
+  locator: the biography of Ibn Taymiyya, his imprisonment
+  form: verbatim
+  excerpt: ونفيي سياحة
+sources:
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/al-bidaya-wal-nihaya — the prison triad
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-taymiyya-2026-12-07
+status:
+  review: draft
