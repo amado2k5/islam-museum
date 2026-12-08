@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Changed
+- Three machine-translated pages rewritten in native Arabic from their own sources: al-Mu'tadid (the Cairo caliph, his bay'a, his death and the deposition of al-Mansur), Shihab al-Din al-Ghuri (Ibn al-Athir's portrait and his killing at Damiyak) and Abu Hudhayfa (his early Islam, both hijras, both qiblas and his death at al-Yamama).
 - Shah Jahan's stub page is rewritten from its own recorded data (Lahore 1592, the Mughal empire, the Jama Masjid, the Taj Mahal and Chashma Shahi, death in Agra and burial beside Mumtaz Mahal); Bahadur Shah Zafar's page loses a stray level-one heading.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
