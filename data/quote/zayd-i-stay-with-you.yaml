@@ -1,0 +1,74 @@
+id: quote/zayd-i-stay-with-you
+class: quote
+label:
+  ar: "بل أقيم عندك"
+  en: "Rather, I will stay with you"
+  ur: "بل میں تمہارے ساتھ رہوں گا"
+  fr: "Non, je resterai plutôt auprès de toi"
+  es: "Más bien me quedaré contigo"
+  tr: "Hayır, senin yanında kalacağım"
+  id: "Tidak, aku akan tinggal bersamamu"
+summary:
+  ar: "زيد بن حارثة؛ قال هذا لرسول الله حين عرض عليه البقاء معه أو الرحيل مع أبيه وعمّه بعد وصولهما إلى مكة."
+  en: "Zayd ibn Haritha; he said this to the Messenger of God when offered to stay with him or go back with his father and uncle after they had come to Mecca."
+  ur: "زید بن حارثہ؛ اس نے یہ اللہ کے رسول سے کہا جب انہیں اس کے باپ اور چچا کے پہنچنے کے بعد اسے ان کے ساتھ رہنے یا ان کے ساتھ جانے کی پیشکش کی گئی۔"
+  fr: "Zayd ibn Haritha ; il le dit au Messager de Dieu lorsqu'on lui proposa de rester avec lui ou de partir avec son père et son oncle après leur arrivée à La Mecque."
+  es: "Zayd ibn Haritha; lo dijo al Mensajero de Dios cuando se le ofreció quedarse con él o partir con su padre y su tío tras su llegada a La Meca."
+  tr: "Zeyd b. Harise; Mekke'ye geldikten sonra babası ve amcasıyla gitmek veya onunla kalmak seçenekleri sunulduğunda bunu Allah'ın Elçisi'ne söyledi."
+  id: "Zayd ibn Haritsah; ia mengatakannya kepada Rasulullah ketika ditawari untuk tinggal bersamanya atau pergi bersama ayah dan pamannya setelah keduanya tiba di Mekah."
+text:
+  original:
+    lang: ar
+    text: "بل أقيم عندك"
+  translations:
+    en:
+      text: "Rather, I will stay with you"
+      license: AI-GENERATED
+    ur:
+      text: "بل میں تمہارے ساتھ رہوں گا"
+      license: AI-GENERATED
+    fr:
+      text: "Non, je resterai plutôt auprès de toi"
+      license: AI-GENERATED
+    es:
+      text: "Más bien me quedaré contigo"
+      license: AI-GENERATED
+    tr:
+      text: "Hayır, senin yanında kalacağım"
+      license: AI-GENERATED
+    id:
+      text: "Tidak, aku akan tinggal bersamamu"
+      license: AI-GENERATED
+attributions:
+- entity: person/zayd-ibn-haritha
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/ibn-hisham-saqqa-1955
+delivery:
+  mode: spoken
+  place: place/mecca
+  occasion:
+    ar: "في مكة، حين جاء أبوه وعمّه وطلبا ردّه، وعرض عليه النبي البقاء أو الرحيل معهما"
+    en: "In Mecca, when his father and uncle came asking for him back and the Prophet offered him to stay or go with them"
+    ur: "مکہ میں، جب اس کا باپ اور چچا اسے واپس لینے آئے اور نبی نے اسے ان کے ساتھ رہنے یا ان کے ساتھ جانے کی پیشکش کی"
+    fr: "À La Mecque, lorsque son père et son oncle vinrent le réclamer et que le Prophète lui proposa de rester ou de partir avec eux"
+    es: "En La Meca, cuando su padre y su tío vinieron a pedirlo y el Profeta le ofreció quedarse o partir con ellos"
+    tr: "Mekke'de, babası ve amcası onu geri istemeye geldiğinde ve Peygamber ona onlarla kalma veya gitme seçeneği sunduğunda"
+    id: "Di Mekah, ketika ayah dan pamannya datang menuntutnya kembali dan Nabi menawarinya untuk tinggal atau pergi bersama mereka"
+attestations:
+- source: source/ibn-hisham-saqqa-1955
+  locator: "Ibn Hisham, al-Sira al-Nabawiyya, vol. 1 p. 248"
+  form: verbatim
+  excerpt: "فقال: بل أقيم عندك"
+sources:
+- source/ibn-hisham-saqqa-1955
+provenance:
+  layer: own-research
+  source: "source/ibn-hisham-saqqa-1955 — Ibn Hisham, al-Sira al-Nabawiyya, vol. 1 p. 248, text held locally on the harvest drive"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-zayd-ibn-haritha-2026-12-08
+status:
+  review: draft

@@ -1,0 +1,74 @@
+id: quote/muawiya-my-dust
+class: quote
+label:
+  ar: "يَا أَيُّهَا النَّاسُ: هَا إِنَّ هَذَا تُرَابِي، فَقَالَ: إِنِّي تُرَابِي، خُلِقْتُ مِنَ التُّرَابِ، وَإِلَى التُّرَابِ أُصِيرُ"
+  en: "People, here is my dust — he said: I am dust; I was created from dust, and to dust I shall return"
+  ur: "اے لوگوں، یہ میری مٹی ہے — اس نے کہا: میں مٹی ہوں؛ مجھے مٹی سے پیدا کیا گیا اور مٹی میں لوٹنا ہے"
+  fr: "Gens, voici ma poussière — dit-il : je suis poussière ; j'ai été créé de poussière et à la poussière je retournerai"
+  es: "Gente, he aquí mi polvo — dijo: soy polvo; fui creado del polvo y al polvo volveré"
+  tr: "Ey insanlar, işte benim toprağım — dedi: ben toprakım; topraktan yaratıldım ve toprağa döneceğim"
+  id: "Wahai manusia, inilah debuku — ia berkata: aku debu; aku diciptakan dari debu dan kepada debu aku kembali"
+summary:
+  ar: "قال معاوية بن أبي سفيان في خطبته؛ ردّ على الحجاج بأن ماله وترابه لا يخلدانه."
+  en: "Muawiya ibn Abi Sufyan in his sermon; he answered al-Hujjaj that his wealth and dust do not make him immortal."
+  ur: "معاویہ بن ابی سفیان نے اپنے خطبے میں کہا؛ اس نے الحجاج کو جواب دیا کہ اس کی دولت اور مٹی اسے امرِ لا یزول نہیں بناتی۔"
+  fr: "Mu'âwiya ibn Abî Sufyân dans son sermon ; il répondit à al-Hajjâj que sa fortune et sa poussière ne le rendent pas immortel."
+  es: "Muawiya ibn Abi Sufyan en su sermón; respondió a al-Huyayý que su riqueza y su polvo no lo hacen inmortal."
+  tr: "Ebu Sufyan oğlu Muaviye hutbesinde; Haccac'a servetinin ve toprağının kendisini ölümsüz kılmadığını söyledi."
+  id: "Muawiyah bin Abu Sufyan dalam khutbahnya; ia menjawab al-Hajjaj bahwa hartanya dan debunya tidak menjadikannya abadi."
+text:
+  original:
+    lang: ar
+    text: "يَا أَيُّهَا النَّاسُ: هَا إِنَّ هَذَا تُرَابِي، فَقَالَ: إِنِّي تُرَابِي، خُلِقْتُ مِنَ التُّرَابِ، وَإِلَى التُّرَابِ أُصِيرُ"
+  translations:
+    en:
+      text: "People, here is my dust — he said: I am dust; I was created from dust, and to dust I shall return"
+      license: AI-GENERATED
+    ur:
+      text: "اے لوگوں، یہ میری مٹی ہے — اس نے کہا: میں مٹی ہوں؛ مجھے مٹی سے پیدا کیا گیا اور مٹی میں لوٹنا ہے"
+      license: AI-GENERATED
+    fr:
+      text: "Gens, voici ma poussière — dit-il : je suis poussière ; j'ai été créé de poussière et à la poussière je retournerai"
+      license: AI-GENERATED
+    es:
+      text: "Gente, he aquí mi polvo — dijo: soy polvo; fui creado del polvo y al polvo volveré"
+      license: AI-GENERATED
+    tr:
+      text: "Ey insanlar, işte benim toprağım — dedi: ben toprakım; topraktan yaratıldım ve toprağa döneceğim"
+      license: AI-GENERATED
+    id:
+      text: "Wahai manusia, inilah debuku — ia berkata: aku debu; aku diciptakan dari debu dan kepada debu aku kembali"
+      license: AI-GENERATED
+attributions:
+- entity: person/muawiya-ibn-abi-sufyan
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: "في المدينة، في خطبة معاوية حين احتجّ صعصعة بن صوحان على بيعته"
+    en: "In Medina, in Muawiya's sermon when Suhayb/Sa'sa'a objected to his bay'ah"
+    ur: "مدینہ میں، معاویہ کے خطبے میں جب صعصعہ بن صوحان نے اس کی بیعت پر اعتراض کیا"
+    fr: "À Médine, dans le sermon de Mu'âwiya quand Sa'sa'a objecta à son allégeance"
+    es: "En Medina, en el sermón de Muawiya cuando Sa'sa'a objetó a su pleitesía"
+    tr: "Medine'de, Muaviye'nin hutbesinde Sa'sa'ale biatına itiraz ettiğinde"
+    id: "Di Madinah, dalam khutbah Muawiyah ketika Sa'sa'ah keberatan dengan baiatnya"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 6 p. 19, entry 1029 (Muawiya ibn Abi Sufyan), hadith 6718"
+  form: verbatim
+  excerpt: "يا أيها الناس: ها إن هذا ترابي, فقال: إني ترابي، خلقت من التراب, وإلى التراب أصير"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 6 p. 19, entry 1029 (Muawiya ibn Abi Sufyan), hadith 6718, OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-muawiya-ibn-abi-sufyan-2026-12-08
+status:
+  review: draft

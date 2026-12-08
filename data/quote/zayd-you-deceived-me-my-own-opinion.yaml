@@ -1,0 +1,78 @@
+id: quote/zayd-you-deceived-me-my-own-opinion
+class: quote
+label:
+  ar: "يا مروان، أغدرا، إنما أقول برأيي"
+  en: "O Marwan, you have deceived me; I only give my own opinion"
+  ur: "اے مروان، تم نے مجھے دھوکہ دیا؛ میں صرف اپنی رائے دیتا ہوں"
+  fr: "Ô Marwân, tu m'as trompé ; je ne donne que mon propre avis"
+  es: "¡Oh Marwán, me has engañado! Solo doy mi propia opinión"
+  tr: "Ey Mervan, beni aldattın; ben sadece kendi görüşümü söylüyorum"
+  id: "Wahai Marwan, engkau telah menipuku; aku hanya menyampaikan pendapatku sendiri"
+summary:
+  ar: "قال زيد بن ثابت لمروان بن الحكم حين أراد أن يستفتيه ويكتب كُتّاب ما يقول سرّاً من وراء ستار، ففطن لذلك وقال له ذلك."
+  en: "Zayd ibn Thabit said this to Marwan ibn al-Hakam when the latter wanted to question him while scribes wrote down secretly from behind a curtain; Zayd noticed and spoke out."
+  ur: "زید بن ثابت نے مروان بن حکم سے یہ کہا جب وہ پردے کے پیچھے سے لکھنے والوں کے ساتھ اس سے سوال پوچھنا چاہتا تھا؛ زید کو خبر ہوئی تو اس نے یہ کہا۔"
+  fr: "Zayd ibn Thâbit dit cela à Marwân ibn al-Hakam quand ce dernier voulut l'interroger pendant que des scribes écrivaient secrètement derrière un rideau ; Zayd s'en aperçut et le dit."
+  es: "Zayd ibn Thabit se lo dijo a Marwán ibn al-Hakam cuando este quiso interrogarlo mientras unos escribas anotaban en secreto tras un velo; Zayd lo notó y lo dijo."
+  tr: "Zeyd b. Sabit, Mervân b. Hakem perde arkasından kâtipler gizlice yazarken ondan fetva almak isteyince bunu söyledi; Zeyd fark edip söyledi."
+  id: "Zayd ibn Tsabit mengucapkan ini kepada Marwan ibn al-Hakam ketika ia ingin bertanya kepadanya sementara para juru tulis mencatat diam-diam dari balik tirai; Zaid menyadarinya dan mengatakannya."
+text:
+  original:
+    lang: ar
+    text: "يا مروان، أغدرا، إنما أقول برأيي"
+  translations:
+    en:
+      text: "O Marwan, you have deceived me; I only give my own opinion"
+      license: AI-GENERATED
+    ur:
+      text: "اے مروان، تم نے مجھے دھوکہ دیا؛ میں صرف اپنی رائے دیتا ہوں"
+      license: AI-GENERATED
+    fr:
+      text: "Ô Marwân, tu m'as trompé ; je ne donne que mon propre avis"
+      license: AI-GENERATED
+    es:
+      text: "¡Oh Marwán, me has engañado! Solo doy mi propia opinión"
+      license: AI-GENERATED
+    tr:
+      text: "Ey Mervan, beni aldattın; ben sadece kendi görüşümü söylüyorum"
+      license: AI-GENERATED
+    id:
+      text: "Wahai Marwan, engkau telah menipuku; aku hanya menyampaikan pendapatku sendiri"
+      license: AI-GENERATED
+attributions:
+- entity: person/zayd-ibn-thabit
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: "في المدينة، حين استفتى مروان بن الحكم زيداً وأجلس له قوماً يكتبون من وراء ستر"
+    en: "In Medina, when Marwan ibn al-Hakam consulted Zayd while seating people behind a curtain to write down what he said"
+    ur: "مدینہ میں، جب مروان بن حکم نے پردے کے پیچھے لکھنے والوں کو بٹھا کر زید سے استفتا کیا"
+    fr: "À Médine, quand Marwân ibn al-Hakam consulta Zayd en faisant asseoir des gens derrière un rideau pour noter ses paroles"
+    es: "En Medina, cuando Marwán ibn al-Hakam consultó a Zayd haciendo sentar gente tras un velo para anotar sus palabras"
+    tr: "Medine'de, Mervân b. Hakem perde arkasına insanlar oturtup söylediklerini yazdırarak Zeyd'e fetva sorunca"
+    id: "Di Madinah, ketika Marwan ibn al-Hakam meminta fatwa Zaid sambil mendudukkan orang-orang di balik tirai untuk mencatat kata-katanya"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 5 p. 310, hadith 6397 (Zayd ibn Thabit, entry 972)"
+  form: verbatim
+  excerpt: "فأخذ يسأله، وهم يكتبون، ففطن لهم زيد، فقال: يا مروان، أغدرا، إنما أقول برأيي"
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 2 p. 311, hadith 2631"
+  form: verbatim
+  excerpt: "فأخذ يسأله، وهم يكتبون، ففطن لهم زيد، فقال: يا مروان، أغدرا، إنما أقول برأيي"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 5 p. 310, hadith 6397 and vol. 2 p. 311, hadith 2631 (Zayd ibn Thabit), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-zayd-ibn-thabit-2026-12-08
+status:
+  review: draft

@@ -1,0 +1,74 @@
+id: quote/umm-salama-forgive-me-jealousy
+class: quote
+label:
+  ar: "يَا رَسُولَ اللهِ اسْتَغْفِرْ لِي فَإِنَّمَا حَمَلَنِي عَلَى هَذَا الْغَيْرَةِ"
+  en: "Messenger of God, ask forgiveness for me; it was only jealousy that drove me to this"
+  ur: "اے رسول اللہ، میرے لیے استغفار کرو؛ مجھے اس بات پر صرف غیرت نے مائل کیا"
+  fr: "Messager de Dieu, demande pardon pour moi ; c'est seulement la jalousie qui m'y a poussée"
+  es: "Mensajero de Dios, pide perdón por mí; solo fue el celo lo que me llevó a esto"
+  tr: "Allah'ın Elçisi, benim için af dile; beni buna yalnızca kıskançlık sürükledi"
+  id: "Wahai Utusan Allah, mohonkanlah ampun untukku; hanya cemburu yang menuntunku kepada ini"
+summary:
+  ar: "أم سلمة؛ ندمت على قولها للرسول في سفرة مع صفية ثم استغفرت وطلبت منه الاستغفار."
+  en: "Umm Salama; she regretted what she told the Messenger on a journey with Safiyya, then asked him to seek forgiveness for her."
+  ur: "ام سلمہ نے سفری میں صفیہ کے ساتھ نبی کو کہی ہوئی بات پر پچھتاوا کیا، پھر استغفار کیا اور نبی سے استغفار کی درخواست کی۔"
+  fr: "Umm Salama ; elle regretta ce qu'elle avait dit au Messager lors d'un voyage avec Safiyya, puis lui demanda pardon."
+  es: "Umm Salama; se arrepintió de lo que dijo al Mensajero en un viaje con Safiyya, y le pidió que pidiera perdón por ella."
+  tr: "Ümmü Seleme; Safiyye ile bir yolculukta Peygamber'e söylediği sözden pişman oldu ve ondan af dilemesini istedi."
+  id: "Umm Salamah; ia menyesal ucapannya kepada Nabi dalam perjalanan bersama Safiyyah, lalu memintanya memohon ampun baginya."
+text:
+  original:
+    lang: ar
+    text: "يَا رَسُولَ اللهِ اسْتَغْفِرْ لِي فَإِنَّمَا حَمَلَنِي عَلَى هَذَا الْغَيْرَةِ"
+  translations:
+    en:
+      text: "Messenger of God, ask forgiveness for me; it was only jealousy that drove me to this"
+      license: AI-GENERATED
+    ur:
+      text: "اے رسول اللہ، میرے لیے استغفار کرو؛ مجھے اس بات پر صرف غیرت نے مائل کیا"
+      license: AI-GENERATED
+    fr:
+      text: "Messager de Dieu, demande pardon pour moi ; c'est seulement la jalousie qui m'y a poussée"
+      license: AI-GENERATED
+    es:
+      text: "Mensajero de Dios, pide perdón por mí; solo fue el celo lo que me llevó a esto"
+      license: AI-GENERATED
+    tr:
+      text: "Allah'ın Elçisi, benim için af dile; beni buna yalnızca kıskançlık sürükledi"
+      license: AI-GENERATED
+    id:
+      text: "Wahai Utusan Allah, mohonkanlah ampun untukku; hanya cemburu yang menuntunku kepada ini"
+      license: AI-GENERATED
+attributions:
+- entity: person/umm-salama
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: "في سفر مع النبي وصفية، في يومها"
+    en: "On a journey with the Prophet and Safiyya, on her day"
+    ur: "نبی اور صفیہ کے ساتھ سفر میں، اس کے دن"
+    fr: "Lors d'un voyage avec le Prophète et Safiyya, à son jour de partage"
+    es: "En un viaje con el Profeta y Safiyya, en su día"
+    tr: "Peygamber ve Safiye ile bir yolculukta, onun gününde"
+    id: "Dalam perjalanan bersama Nabi dan Safiyyah, pada harinya"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 10 p. 93, entry 4960 (Umm Salama), hadith 12286"
+  form: verbatim
+  excerpt: "ثم ندمت على تلك المقالة فكانت تستغفر منها، قالت: يا رسول الله استغفر لي فإنما حملني على هذا الغيرة"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 10 p. 93, entry 4960 (Umm Salama), hadith 12286, OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-umm-salama-2026-12-08
+status:
+  review: draft

@@ -1,0 +1,71 @@
+id: quote/biruni-book-not-polemics
+class: quote
+label:
+  ar: وليس الكتاب كتاب حجاج وجدل
+  en: The book is not a book of polemic
+  ur: کتاب حجت و جدل کی کتاب نہیں
+  fr: Le livre n'est pas un livre de polémique
+  es: El libro no es un libro de polémica
+  tr: Kitap bir münazara kitabı değildir
+  id: Kitab ini bukan kitab perdebatan
+summary:
+  ar: "من مقدمة البيروني لكتاب تحقيق ما للهند: «وليس الكتاب كتاب حجاج وجدل… وإنما هو كتاب حكاية فأورد كلام الهند على وجهه»."
+  en: "From al-Biruni's preface to Kitab al-Hind: “The book is not a book of polemic… rather it is a book of narration; I set down the words of the Indians as they are”."
+  ur: "تحقیق ما لل ہند کے دیباچے سے البیرونی کا قول: «یہ کتاب حجت و جدل کی کتاب نہیں… بلکہ یہ بیان کی کتاب ہے، میں نے ہندوستانیوں کے کلام کو ویسے ہی پیش کیا»۔"
+  fr: "De la préface d'al-Biruni au Kitab al-Hind : « Le livre n'est pas un livre de polémique… c'est un livre de narration ; j'ai rapporté la parole des Indiens telle quelle »."
+  es: "Del prefacio de al-Biruni al Kitab al-Hind: «El libro no es un libro de polémica… es un libro de narración; expongo las palabras de los indios tal como son»."
+  tr: "El-Bîrûnî'nin Kitâbü'l-Hind mukaddimesinden: “Kitap bir münazara kitabı değildir… bilakis bir rivayet kitabıdır; Hintlilerin sözünü olduğu gibi aktardım”."
+  id: "Dari pembuka Kitab al-Hind karya al-Biruni: “Kitab ini bukan kitab perdebatan… melainkan kitab riwayat; kuhadirkan perkataan orang-orang India apa adanya”."
+text:
+  original:
+    lang: ar
+    text: وليس الكتاب كتاب حجاج وجدل حتى استعمل فيه بإيراد حجج الخصوم ومناقضة الزائغ منهم عن الحق، وإنما هو كتاب حكاية فأورد كلام الهند على وجهه
+  translations:
+    en:
+      text: The book is not a book of polemic in which he employs the adducing of opponents' arguments and the refuting of the deviant among them from the truth; rather it is a book of narration, so I set down the words of the Indians as they are
+      license: AI-GENERATED
+    ur:
+      text: یہ کتاب حجت و جدل کی کتاب نہیں جس میں وہ مخالفین کے دلائل پیش کرے اور حق سے بھٹکے ان کی تردید کرے؛ بلکہ یہ بیان کی کتاب ہے، اس لیے میں نے ہندوستانیوں کے کلام کو ویسے ہی پیش کیا
+      license: AI-GENERATED
+    fr:
+      text: Le livre n'est pas un livre de polémique dans lequel il emploierait l'apport des arguments des adversaires et la réfutation des déviants parmi eux de la vérité ; c'est plutôt un livre de narration, j'ai donc rapporté la parole des Indiens telle quelle
+      license: AI-GENERATED
+    es:
+      text: El libro no es un libro de polémica en el que emplee la aducción de los argumentos de los adversarios y la refutación de los extraviados entre ellos de la verdad; es más bien un libro de narración, así que expongo las palabras de los indios tal como son
+      license: AI-GENERATED
+    tr:
+      text: Kitap, rakiplerin delillerini öne sürüp haktan sapanları çürüteceği bir münazara kitabı değildir; bilakis bir rivayet kitabıdır, bu yüzden Hintlilerin sözünü olduğu gibi aktardım
+      license: AI-GENERATED
+    id:
+      text: Kitab ini bukan kitab perdebatan yang memuat dalil lawan dan bantahan terhadap yang menyimpang dari kebenaran; melainkan kitab riwayat, maka kuhadirkan perkataan orang-orang India apa adanya
+      license: AI-GENERATED
+attributions:
+- entity: person/al-biruni-muhammad-ibn-ahmad
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/kitab-al-hind-shamela-11655
+delivery:
+  mode: written
+  event: event/tahqiq-ma-lil-hind-composed
+  place: place/ghazna
+  occasion:
+    ar: في مقدمة كتابه تحقيق ما للهند
+    en: In the preface of his Kitab al-Hind
+attestations:
+- source: source/kitab-al-hind-shamela-11655
+  work: work/kitab-al-hind
+  locator: Kitab al-Hind, author's preface, printed pp. 15–16 (Shamela book 11655 pp. 12–13)
+  form: verbatim
+  excerpt: وليس الكتاب كتاب حجاج وجدل حتى استعمل فيه بإيراد حجج الخصوم ومناقضة الزائغ منهم عن الحق
+sources:
+- source/kitab-al-hind-shamela-11655
+provenance:
+  layer: own-research
+  source: source/kitab-al-hind-shamela-11655 — Kitab al-Hind preface, Shamela pages 12–13 opened during sequential research
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-biruni-muhammad-ibn-ahmad-2026-12-08
+status:
+  review: draft

@@ -1,0 +1,74 @@
+id: quote/muslim-only-unanimous
+class: quote
+label:
+  ar: "لَيْسَ كُلُّ شَيْءٍ عِنْدِي صَحِيحٌ وَضَعْتُهُ هَاهُنَا إِنَّمَا وَضَعْتُ هَاهُنَا مَا أَجْمَعُوا عَلَيْهِ"
+  en: "Not everything that is sound to me have I placed here; I have placed here only what they have agreed upon"
+  ur: "جو کچھ میرے نزدیک صحیح ہے وہ سب یہاں نہیں رکھا؛ میں نے یہاں صرف وہ رکھا جس پر انہوں نے اتفاق کیا"
+  fr: "Tout ce qui m'est sain, je ne l'ai pas mis ici ; je n'ai mis ici que ce sur quoi ils se sont accordés"
+  es: "No todo lo que me consta como correcto lo he puesto aquí; solo he puesto aquí aquello en lo que todos han coincidido"
+  tr: "Bana sağlam gelen her şeyi buraya koymadım; buraya ancak onların ittifak ettiği şeyi koydum"
+  id: "Tidak semua yang kusahihkan kutaruh di sini; kutaruh di sini hanya apa yang mereka sepakati"
+summary:
+  ar: "قالها مسلم في كتاب الصلاة، في جواب عن حديث صحيح عنده لكنه لم يورده في صحيحه."
+  en: "Muslim said this in the Book of Prayer, answering why a report sound to him was not placed in his Sahih."
+  ur: "مسلم نے نماز کی کتاب میں یہ کہا، اس حدیث کے جواب میں جو اس کے نزدیک صحیح تھا مگر اس نے اپنی صحیح میں نہیں رکھا۔"
+  fr: "Muslim dit cela dans le Livre de la prière, répondant pourquoi un récit sain pour lui n'était pas placé dans son Sahih."
+  es: "Muslim dijo esto en el Libro de la oración, respondiendo por qué un relato correcto para él no fue incluido en su Sahih."
+  tr: "Muslim bunu Namaz Kitabı'nda, kendisine sağlam gelen bir hadisi Sahih'ine koymamasının gerekçesini açıklarken söyledi."
+  id: "Muslim mengucapkan ini dalam Kitab Salat, menjawab mengapa suatu riwayat yang sahih baginya tidak dimasukkan ke dalam Sahih-nya."
+text:
+  original:
+    lang: ar
+    text: "لَيْسَ كُلُّ شَيْءٍ عِنْدِي صَحِيحٌ وَضَعْتُهُ هَاهُنَا إِنَّمَا وَضَعْتُ هَاهُنَا مَا أَجْمَعُوا عَلَيْهِ"
+  translations:
+    en:
+      text: "Not everything that is sound to me have I placed here; I have placed here only what they have agreed upon"
+      license: AI-GENERATED
+    ur:
+      text: "جو کچھ میرے نزدیک صحیح ہے وہ سب یہاں نہیں رکھا؛ میں نے یہاں صرف وہ رکھا جس پر انہوں نے اتفاق کیا"
+      license: AI-GENERATED
+    fr:
+      text: "Tout ce qui m'est sain, je ne l'ai pas mis ici ; je n'ai mis ici que ce sur quoi ils se sont accordés"
+      license: AI-GENERATED
+    es:
+      text: "No todo lo que me consta como correcto lo he puesto aquí; solo he puesto aquí aquello en lo que todos han coincidido"
+      license: AI-GENERATED
+    tr:
+      text: "Bana sağlam gelen her şeyi buraya koymadım; buraya ancak onların ittifak ettiği şeyi koydum"
+      license: AI-GENERATED
+    id:
+      text: "Tidak semua yang kusahihkan kutaruh di sini; kutaruh di sini hanya apa yang mereka sepakati"
+      license: AI-GENERATED
+attributions:
+- entity: person/muslim-ibn-al-hajjaj
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-muslim-harvest-20260227-2223
+delivery:
+  mode: written
+  occasion:
+    ar: "في كتاب الصلاة من صحيح مسلم، في تعليق على حديث لم يضعه في صحيحه مع صحته عنده"
+    en: "In the Book of Prayer of Sahih Muslim, commenting on a report he did not place in his Sahih though sound to him"
+    ur: "صحیح مسلم کی کتاب نماز میں، اس حدیث پر تبصرہ کرتے ہوئے جو اس کے نزدیک صحیح تھا مگر اس نے نہیں رکھا"
+    fr: "Dans le Livre de la prière du Sahih de Muslim, commentant un récit qu'il n'a pas mis dans son Sahih bien qu'il lui semblât sain"
+    es: "En el Libro de la oración del Sahih de Muslim, comentando un relato que no incluyó en su Sahih aunque le parecía correcto"
+    tr: "Sahih Müslim'in Namaz Kitabı'nda, kendisine sağlam gelen bir hadisi Sahih'ine almamasını yorumlarken"
+    id: "Dalam Kitab Salat Sahih Muslim, menanggapi riwayat yang tidak ia masukkan ke Sahih-nya padahal sahih baginya"
+attestations:
+- source: source/sahih-muslim-harvest-20260227-2223
+  work: work/sahih-muslim
+  locator: "Sahih Muslim, Kitab al-Salat, printed p. 193, hadith 399 commentary (Dar al-Ta'sil edition; scan p. 194)"
+  form: verbatim
+  excerpt: "فقال مسلم: ليس كل شيء عندي صحيح وضعته هاهنا، إنما وضعت هاهنا ما أجمعوا عليه"
+sources:
+- source/sahih-muslim-harvest-20260227-2223
+provenance:
+  layer: own-research
+  source: "source/sahih-muslim-harvest-20260227-2223 — Sahih Muslim, Kitab al-Salat, printed p. 193, hadith 399 commentary, local harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-muslim-ibn-al-hajjaj-2026-12-08
+status:
+  review: draft

@@ -1,0 +1,71 @@
+id: quote/biruni-kalila-dimna-sands
+class: quote
+label:
+  ar: كتب لا تكاد تحصى ولكنّي لم أحط بها علما
+  en: Books too many to count
+  ur: کتابیں بے شمار لیکن میں ان سے واقف نہیں
+  fr: Des livres trop nombreux pour les connaître tous
+  es: Libros demasiado numerosos para conocerlos todos
+  tr: Sayısı sayılamayacak kadar çok kitap
+  id: Kitab yang terlalu banyak untuk kupahami semua
+summary:
+  ar: "من فصل كتب الهنود في سائر العلوم: «ولهم فنون من العلم أخر كثيرة وكتب لا تكاد تحصى، ولكنّي لم أحط بها علما» — ويعقب على كليلة ودمنة."
+  en: "From the chapter on the Indians' books in the other sciences: “They have many other branches of knowledge and books too many to count, but I have not encompassed them all in my knowledge” — he then discusses Kalila wa-Dimna."
+  ur: "ہندوستانی کتابوں کے باب سے: «ان کے پاس علم کی اور بہت سی شاخیں اور ایسی کتابیں ہیں جن کی گنتی نہیں ہو سکتی، لیکن میں ان سب سے واقف نہیں» — پھر وہ کلیلہ و دمنہ پر بات کرتا ہے۔"
+  fr: "Du chapitre des livres indiens dans les autres sciences : « Ils ont d'autres branches du savoir et des livres trop nombreux pour être comptés, mais je ne les ai pas tous embrassés dans ma science » — il poursuit sur Kalila wa-Dimna."
+  es: "Del capítulo de los libros indios en las demás ciencias: «Tienen otras ramas del saber y libros demasiados para contarse, pero no los he abarcado todos en mi conocimiento» — sigue sobre Kalila wa-Dimna."
+  tr: "Hintlerin öteki bilimlerdeki kitapları babından: “Başka birçok bilgi dalı ve sayılamayacak kadar çok kitapları vardır, fakat hepsini ilmimle kuşatamadım” — ardından Kalile ve Dimne'yi ele alır."
+  id: "Dari bab kitab-kitab India dalam ilmu lain: “Mereka punya banyak cabang ilmu lain dan kitab yang nyaris tak terhitung, tetapi aku belum mencakup semuanya dalam ilmunya” — lalu membahas Kalilah wa-Dimnah."
+text:
+  original:
+    lang: ar
+    text: ولهم فنون من العلم أخر كثيرة وكتب لا تكاد تحصى ولكنّي لم أحط بها علما
+  translations:
+    en:
+      text: And they have many other branches of knowledge and books too many to count, but I have not encompassed them all in my knowledge
+      license: AI-GENERATED
+    ur:
+      text: ان کے پاس علم کی اور بہت سی شاخیں اور ایسی کتابیں ہیں جن کی گنتی نہیں ہو سکتی، لیکن میں ان سب سے واقف نہیں
+      license: AI-GENERATED
+    fr:
+      text: Et ils ont d'autres branches du savoir nombreuses et des livres trop nombreux pour être comptés, mais je ne les ai pas tous embrassés dans ma science
+      license: AI-GENERATED
+    es:
+      text: Y tienen otras ramas del saber numerosas y libros demasiados para contarse, pero no los he abarcado todos en mi conocimiento
+      license: AI-GENERATED
+    tr:
+      text: Ve başka birçok bilgi dalı ve sayılamayacak kadar çok kitapları vardır, fakat hepsini ilmimle kuşatamadım
+      license: AI-GENERATED
+    id:
+      text: Dan mereka punya banyak cabang ilmu lain serta kitab yang nyaris tak terhitung, tetapi aku belum mencakup semuanya dalam ilmunya
+      license: AI-GENERATED
+attributions:
+- entity: person/al-biruni-muhammad-ibn-ahmad
+  standing: established
+  confidence: high
+  rank: 5
+  sources:
+  - source/kitab-al-hind-shamela-11655
+delivery:
+  mode: written
+  event: event/tahqiq-ma-lil-hind-composed
+  place: place/ghazna
+  occasion:
+    ar: في فصل كتب الهنود في سائر العلوم قبل كلامه على كليلة ودمنة
+    en: In the chapter on the Indians' books in the other sciences, before his discussion of Kalila wa-Dimna
+attestations:
+- source: source/kitab-al-hind-shamela-11655
+  work: work/kitab-al-hind
+  locator: Kitab al-Hind, chapter on their books in the other sciences, printed p. 167 (Shamela book 11655 p. 108)
+  form: verbatim
+  excerpt: ولهم فنون من العلم أخر كثيرة وكتب لا تكاد تحصى ولكنّي لم أحط بها علما
+sources:
+- source/kitab-al-hind-shamela-11655
+provenance:
+  layer: own-research
+  source: source/kitab-al-hind-shamela-11655 — Kitab al-Hind, Shamela page 108 opened during sequential research
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-biruni-muhammad-ibn-ahmad-2026-12-08
+status:
+  review: draft

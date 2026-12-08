@@ -1,0 +1,74 @@
+id: quote/khadija-sit-on-my-lap
+class: quote
+label:
+  ar: "قُمْ يَا ابْنَ عَمِّ، فَاجْلِسْ عَلَى فَخِذِيَ الْيُسْرَى"
+  en: "Rise, son of my uncle, and sit on my left lap"
+  ur: "اٹھو، میرے چچا زاد کا بیٹا، اور میری بائیں ران پر بیٹھو"
+  fr: "Lève-toi, fils de mon oncle, et assieds-toi sur ma cuisse gauche"
+  es: "Levántate, hijo de mi tío, y siéntate sobre mi muslo izquierdo"
+  tr: "Kalk, amcamın oğlu, sol bacağıma otur"
+  id: "Bangunlah, putra pamanku, dan duduklah di pahaku yang kiri"
+summary:
+  ar: "قالتها خديجة حين جاءت تجلس مع النبي على فخذها اليسرى لتمتحن ما يأتيه من جبريل بنفسها؛ كان النبي يرى جبريل في صورتها."
+  en: "What Khadija said as she brought the Prophet to sit on her left lap to test what came to him from Jibril herself; the Prophet could see Jibril from her position."
+  ur: "خدیجہ نے یہ کہا جب اس نے نبی کو اپنی بائیں ران پر بٹھایا تاکہ خود اس پر جبریل کے آنے کی جانچ کریں؛ نبی خدیجہ کے مقام سے جبریل کو دیکھ سکتا تھا۔"
+  fr: "Ce que Khadija dit en faisant asseoir le Prophète sur sa cuisse gauche pour éprouver elle-même ce qui lui venait de Jibril ; le Prophète voyait Jibril depuis sa place."
+  es: "Lo que Jadiya dijo al hacer sentar al Profeta sobre su muslo izquierdo para comprobar ella misma lo que le venía de Yibril; el Profeta veía a Yibril desde su sitio."
+  tr: "Hadiye, Cebrail'den kendisine geleni kendisi sınamak için Nebi'yi sol bacağına oturturken bunu söyledi; Nebi onun yerinden Cebrail'i görebiliyordu."
+  id: "Ucapan Khadijah ketika ia mendudukkan Nabi di pahaku kiri untuk menguji sendiri apa yang datang kepadanya dari Jibril; Nabi dapat melihat Jibril dari posisinya."
+text:
+  original:
+    lang: ar
+    text: "قُمْ يَا ابْنَ عَمِّ، فَاجْلِسْ عَلَى فَخِذِيَ الْيُسْرَى"
+  translations:
+    en:
+      text: "Rise, son of my uncle, and sit on my left lap"
+      license: AI-GENERATED
+    ur:
+      text: "اٹھو، میرے چچا زاد کا بیٹا، اور میری بائیں ران پر بیٹھو"
+      license: AI-GENERATED
+    fr:
+      text: "Lève-toi, fils de mon oncle, et assieds-toi sur ma cuisse gauche"
+      license: AI-GENERATED
+    es:
+      text: "Levántate, hijo de mi tío, y siéntate sobre mi muslo izquierdo"
+      license: AI-GENERATED
+    tr:
+      text: "Kalk, amcamın oğlu, sol bacağıma otur"
+      license: AI-GENERATED
+    id:
+      text: "Bangunlah, putra pamanku, dan duduklah di pahaku yang kiri"
+      license: AI-GENERATED
+attributions:
+- entity: person/khadija
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/ibn-hisham-saqqa-1955
+delivery:
+  mode: conversation
+  place: place/mecca
+  occasion:
+    ar: "في مكة، في منزل خديجة، حين اجلس النبي على فخذها اليسرى ليرى جبريل من موضعها فيختبر حقيقته بنفسها"
+    en: "In Mecca, in Khadija's house, when she seated the Prophet on her left lap so that Jibril would be seen from her position and she could test his reality herself"
+    ur: "مکہ میں، خدیجہ کے گھر میں، جب اس نے نبی کو اپنی بائیں ران پر بٹھایا تاکہ جبریل اس کے مقام سے نظر آئے اور وہ خود اس کی حقیقت جانچ سکیں"
+    fr: "À La Mecque, dans la maison de Khadija, quand elle fit asseoir le Prophète sur sa cuisse gauche pour que Jibril fût vu de sa place et qu'elle pût éprouver sa réalité elle-même"
+    es: "En La Meca, en la casa de Jadiya, cuando hizo sentar al Profeta sobre su muslo izquierdo para que Yibril se viera desde su sitio y ella pudiera comprobar su realidad ella misma"
+    tr: "Mekke'de, Hadiye'nin evinde, Cebrail'in onun yerinden görülebilmesi ve gerçeğini kendisinin sınayabilmesi için Nebi'yi sol bacağına oturttuğunda"
+    id: "Di Mekah, di rumah Khadijah, ketika ia mendudukkan Nabi di pahaku kiri agar Jibril terlihat dari posisinya dan ia dapat menguji kenyataannya sendiri"
+attestations:
+- source: source/ibn-hisham-saqqa-1955
+  locator: "al-Sira al-Nabawiyya (Saqqa ed.), vol. 1 p. 239, imtihan Khadija burhan al-wahy (shamela.ws/book/23833/262)"
+  form: verbatim
+  excerpt: "قَالَتْ: قُمْ يَا بن عَمِّ فَاجْلِسْ عَلَى فَخِذِي الْيُسْرَى، قَالَ فَقَامَ رَسُولُ اللَّهِ فَجَلَسَ عَلَيْهَا"
+sources:
+- source/ibn-hisham-saqqa-1955
+provenance:
+  layer: own-research
+  source: "source/ibn-hisham-saqqa-1955 — al-Sira al-Nabawiyya vol. 1 p. 239, Shamela page 262 (local harvest)"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-khadija-2026-12-08
+status:
+  review: draft

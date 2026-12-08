@@ -1,0 +1,74 @@
+id: quote/muslim-mola-urwa-correction
+class: quote
+label:
+  ar: "أَخْطَأَ حَيْثُ قَالَ مَوْلَى عُرْوَةَ إِنَّمَا هُوَ مَوْلَى عَزَّةٍ"
+  en: "He erred when he said 'Urwa's client; he is in fact 'Azzah's client"
+  ur: "اس نے خطا کی جب اس نے کہا 'روہ کا مولا؛ درحقیقت وہ 'ززہ کا مولا ہے"
+  fr: "Il s'est trompé lorsqu'il a dit « le client de 'Urwa » ; il est en fait le client de 'Âzza"
+  es: "Se equivocó al decir « el cliente de 'Urwa »; en realidad es el cliente de 'Âzza"
+  tr: "« 'Urve'nin kölesi » dediğinde hata etti; o aslında 'Azze'nin kölesidir"
+  id: "Ia keliru ketika mengatakan 'maula 'Urwah'; ia sebenarnya maula 'Azzah"
+summary:
+  ar: "قالها مسلم في كتاب الطلاق، مصححا لسند ابن جريج الذي سماهم عبد الرحمن بن أيمن مولا عروة والصواب أنه مولى عزة زوج عثمان."
+  en: "Muslim said this in the Book of Divorce, correcting Ibn Jurayj's chain which named Abd al-Rahman ibn Ayman as Urwa's client; he is 'Azzah's client, Uthman's wife."
+  ur: "مسلم نے طلاق کی کتاب میں یہ کہا، ابن جریج کی اسناد کی تصحیح کرتے ہوئے جس میں عبد الرحمن بن ایمن کو مولا عروہ کہا گیا؛ درحقیقت وہ عزشہ زوج عثمان کا مولا ہے۔"
+  fr: "Muslim dit cela dans le Livre du divorce, corrigeant la chaîne d'Ibn Jurayj qui nommait 'Abd ar-Rahmân ibn Aymân client de 'Urwa ; il est en fait le client de 'Âzza, épouse de 'Uthmân."
+  es: "Muslim dijo esto en el Libro del divorcio, corrigiendo la cadena de Ibn Yurayj que llamaba a 'Abd ar-Rahman ibn Ayman cliente de 'Urwa; en realidad es cliente de 'Âzza, esposa de 'Uthman."
+  tr: "Muslim bunu Boşanma Kitabı'nda, İbn Cüreyc'in zincirini düzeltirken söyledi: 'Abdürrahman b. Eymen'i 'Urve'nin kölesi saymıştı; o aslında 'Uthman'ın eşi 'Azze'nin kölesidir."
+  id: "Muslim mengucapkan ini dalam Kitab Talaq, mengoreksi rantai Ibnu Juraij yang menyebut 'Abdurrahman bin Aiman sebagai maula 'Urwah; ia sebenarnya maula 'Azzah, istri 'Utsman."
+text:
+  original:
+    lang: ar
+    text: "أَخْطَأَ حَيْثُ قَالَ مَوْلَى عُرْوَةَ إِنَّمَا هُوَ مَوْلَى عَزَّةٍ"
+  translations:
+    en:
+      text: "He erred when he said 'Urwa's client; he is in fact 'Azzah's client"
+      license: AI-GENERATED
+    ur:
+      text: "اس نے خطا کی جب اس نے کہا 'روہ کا مولا؛ درحقیقت وہ 'ززہ کا مولا ہے"
+      license: AI-GENERATED
+    fr:
+      text: "Il s'est trompé lorsqu'il a dit « le client de 'Urwa » ; il est en fait le client de 'Âzza"
+      license: AI-GENERATED
+    es:
+      text: "Se equivocó al decir « el cliente de 'Urwa »; en realidad es el cliente de 'Âzza"
+      license: AI-GENERATED
+    tr:
+      text: "« 'Urve'nin kölesi » dediğinde hata etti; o aslında 'Azze'nin kölesidir"
+      license: AI-GENERATED
+    id:
+      text: "Ia keliru ketika mengatakan 'maula 'Urwah'; ia sebenarnya maula 'Azzah"
+      license: AI-GENERATED
+attributions:
+- entity: person/muslim-ibn-al-hajjaj
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-muslim-harvest-20260227-2223
+delivery:
+  mode: written
+  occasion:
+    ar: "في كتاب الطلاق من صحيح مسلم، في تعليق على سند ابن جريج"
+    en: "In the Book of Divorce of Sahih Muslim, commenting on Ibn Jurayj's chain"
+    ur: "صحیح مسلم کی کتاب طلاق میں، ابن جریج کی سند پر تبصرہ کرتے ہوئے"
+    fr: "Dans le Livre du divorce du Sahih de Muslim, commentant la chaîne d'Ibn Jurayj"
+    es: "En el Libro del divorcio del Sahih de Muslim, comentando la cadena de Ibn Yurayj"
+    tr: "Sahih Müslim'in Boşanma Kitabı'nda, İbn Cüreyc'in zincirini yorumlarken"
+    id: "Dalam Kitab Talaq Sahih Muslim, menanggapi rantai periwayatan Ibnu Juraij"
+attestations:
+- source: source/sahih-muslim-harvest-20260227-2223
+  work: work/sahih-muslim
+  locator: "Sahih Muslim, Kitab al-Talaq, printed p. 681, hadith 1495 (Dar al-Ta'sil edition; scan p. 682)"
+  form: verbatim
+  excerpt: "قال مسلم بن الحجاج: أخطأ حيث قال: مولى عروة؛ إنما هو: مولى عزة"
+sources:
+- source/sahih-muslim-harvest-20260227-2223
+provenance:
+  layer: own-research
+  source: "source/sahih-muslim-harvest-20260227-2223 — Sahih Muslim, Kitab al-Talaq, printed p. 681, hadith 1495, local harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-muslim-ibn-al-hajjaj-2026-12-08
+status:
+  review: draft

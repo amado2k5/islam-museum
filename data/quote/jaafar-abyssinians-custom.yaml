@@ -1,0 +1,74 @@
+id: quote/jaafar-abyssinians-custom
+class: quote
+label:
+  ar: "شيء رأيت الحبشة يصنعونه بملوكهم"
+  en: "Something I saw the Abyssinians do to their kings"
+  ur: "ایک چیز جو میں نے حبشیوں کو اپنے بادشاہوں کے ساتھ کرتے دیکھا"
+  fr: "Une chose que j'ai vue les Abyssins faire à leurs rois"
+  es: "Algo que vi hacer a los abisinios con sus reyes"
+  tr: "Habeşlilerin krallarıyla yaptığı bir şey gördüm"
+  id: "Sesuatu yang kulihat orang Habasyah lakukan kepada raja-raja mereka"
+summary:
+  ar: "قال جعفر بن أبي طالب هذا حين حجل حول النبي بعد أن قضى له بالابنة، فسأله النبي عما صنع فقال ذلك."
+  en: "Ja'far ibn Abi Talib said this when he walked around the Prophet after the Prophet judged the girl to him; the Prophet asked what he was doing and he answered thus."
+  ur: "جعفر بن ابی طالب نے یہ کہا جب اس نے نبی کے گرد چکر لگایا بعد اس کے کہ نبی نے اسے لڑکی کا فیصلہ کیا؛ نبی نے پوچھا کہ یہ کیا ہے تو اس نے یہی جواب دیا۔"
+  fr: "Ja'far ibn Abî Tâlib dit cela lorsqu'il fit le tour du Prophète après que celui-ci lui eut adjugé la fillette ; le Prophète demanda ce qu'il faisait et il répondit ainsi."
+  es: "Ya'far ibn Abi Talib dijo esto cuando rodeó al Profeta después de que este le adjudicara a la niña; el Profeta preguntó qué hacía y él respondió así."
+  tr: "Cafer b. Ebî Talib, Peygamber ona kızı hükmettikten sonra onun etrafında dolaştığında bunu söyledi; Peygamber ne yaptığını sorunca böyle cevap verdi."
+  id: "Ja'far ibn Abi Thalib mengucapkan ini ketika ia mengelilingi Nabi setelah Nabi memutuskan gadis itu untuknya; Nabi bertanya apa yang dilakukannya dan ia menjawab demikian."
+text:
+  original:
+    lang: ar
+    text: "شيء رأيت الحبشة يصنعونه بملوكهم"
+  translations:
+    en:
+      text: "Something I saw the Abyssinians do to their kings"
+      license: AI-GENERATED
+    ur:
+      text: "ایک چیز جو میں نے حبشیوں کو اپنے بادشاہوں کے ساتھ کرتے دیکھا"
+      license: AI-GENERATED
+    fr:
+      text: "Une chose que j'ai vue les Abyssins faire à leurs rois"
+      license: AI-GENERATED
+    es:
+      text: "Algo que vi hacer a los abisinios con sus reyes"
+      license: AI-GENERATED
+    tr:
+      text: "Habeşlilerin krallarıyla yaptığı bir şey gördüm"
+      license: AI-GENERATED
+    id:
+      text: "Sesuatu yang kulihat orang Habasyah lakukan kepada raja-raja mereka"
+      license: AI-GENERATED
+attributions:
+- entity: person/jafar-ibn-abi-talib
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: "في المدينة، حين فازت جعفر بن أبي طالب بابنة حمزة في خصومة مع علي وزيد بن حارثة، فحجل حول النبي تعظيما له"
+    en: "In Medina, when Ja'far ibn Abi Talib won the daughter of Hamza in the dispute with Ali and Zayd ibn Haritha, and walked around the Prophet in reverence"
+    ur: "مدینہ میں، جب جعفر بن ابی طالب نے علی اور زید بن حارثہ سے جھگڑے میں حمزہ کی بیٹی جیتی اور نبی کے گرد عزت سے چکر لگایا"
+    fr: "À Médine, quand Ja'far ibn Abî Tâlib remporta la fille de Hamza dans la querelle avec 'Alî et Zayd ibn Hâritha, et fit le tour du Prophète en signe de vénération"
+    es: "En Medina, cuando Ya'far ibn Abi Talib ganó a la hija de Hamza en la disputa con 'Ali y Zayd ibn Haritha, y rodeó al Profeta en señal de veneración"
+    tr: "Medine'de, Cafer b. Ebî Talib'in 'Alî ve Zeyd b. Hârise ile olan anlaşmazlıkta Hamza'nın kızını kazanması üzerine Peygamber'in etrafında saygı gösterisiyle dolaşması üzerine"
+    id: "Di Madinah, ketika Ja'far ibn Abi Thalib memenangkan anak perempuan Hamzah dalam perselisihan dengan Ali dan Zaid ibn Haritsah, lalu mengelilingi Nabi sebagai tanda hormat"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 4 p. 32, hadith 4783"
+  form: verbatim
+  excerpt: "فقال جعفر: فحجل حول النبي، دار عليه، فقال النبي: ما هذا؟ قال: شيء رأيت الحبشة يصنعونه بملوكهم"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 4 p. 32, hadith 4783 (via Ja'far ibn Muhammad), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-jaafar-2026-12-08
+status:
+  review: draft

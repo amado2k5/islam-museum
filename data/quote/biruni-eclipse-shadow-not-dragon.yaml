@@ -1,0 +1,71 @@
+id: quote/biruni-eclipse-shadow-not-dragon
+class: quote
+label:
+  ar: فكسوف القمر دخوله في الظل
+  en: A lunar eclipse is its entry into the shadow
+  ur: چاند گرہن کا سایے میں داخل ہونا ہے
+  fr: Une éclipse de lune est son entrée dans l'ombre
+  es: Un eclipse lunar es su entrada en la sombra
+  tr: Ay tutulması, gölgeye girmesidir
+  id: Gerhana bulan ialah masuknya ia ke dalam bayangan
+summary:
+  ar: "في فصل الكسوف من تحقيق ما للهند: «فكسوف القمر على ما ذكره العلماء المؤيدون من عند الله هو دخوله في الظل، وكسوف الشمس هو ستر القمر إياها عنا»."
+  en: "In the eclipse chapter of the Kitab al-Hind: “A lunar eclipse, as the scholars confirmed by God state it, is its entry into the shadow, and a solar eclipse is the moon veiling it from us”."
+  ur: "تحقیق ما لل ہند کے گرہن باب سے: «چاند گرہن، جیسا کہ علماء نے اللہ کی  سے تصدیق کی، اس کا سایے میں داخل ہونا ہے، اور سورج گرہن اس کا ہمیں سے اوجھل ہونا ہے»۔"
+  fr: "Dans le chapitre sur les éclipses du Kitab al-Hind : « Une éclipse de lune, selon ce que les savants ont confirmé par Dieu, est son entrée dans l'ombre, et une éclipse de soleil est la lune qui la voile à nous »."
+  es: "En el capítulo de los eclipses del Kitab al-Hind: «Un eclipse lunar, según lo confirmaron los sabios por Dios, es su entrada en la sombra, y un eclipse solar es la luna velándola ante nosotros»."
+  tr: "Kitâbü'l-Hind'in tutulma babından: “Ay tutulması, Allah'ın huzurunda âlimlerin teyit ettiği gibi, gölgeye girmesidir; güneş tutulması ise ayın onu bizden perdelemesidir”."
+  id: "Dari bab gerhana Kitab al-Hind: “Gerhana bulan, sebagaimana ditegaskan para ulama di hadirat Allah, ialah masuknya ia ke dalam bayangan; gerhana matahari ialah bulan yang menutupinya dari kita”."
+text:
+  original:
+    lang: ar
+    text: فكسوف القمر على ما ذكره العلماء المؤيّدون من عند الله هو دخوله في الظلّ وكسوف الشمس هو ستر القمر ايّاها عنّا
+  translations:
+    en:
+      text: A lunar eclipse, as the scholars confirmed by God state it, is its entry into the shadow; and a solar eclipse is the moon veiling it from us
+      license: AI-GENERATED
+    ur:
+      text: چاند گرہن، جیسا کہ علماء نے اللہ کی طرف سے تصدیق کی، اس کا سایے میں داخل ہونا ہے؛ اور سورج گرہن اس کا ہمیں سے اوجھل ہونا ہے
+      license: AI-GENERATED
+    fr:
+      text: Une éclipse de lune, selon ce que les savants ont confirmé par Dieu, est son entrée dans l'ombre ; et une éclipse de soleil est la lune qui la voile à nous
+      license: AI-GENERATED
+    es:
+      text: Un eclipse lunar, según lo confirmaron los sabios por Dios, es su entrada en la sombra; y un eclipse solar es la luna velándola ante nosotros
+      license: AI-GENERATED
+    tr:
+      text: Ay tutulması, Allah'ın huzurunda âlimlerin teyit ettiği gibi, gölgeye girmesidir; güneş tutulması ise ayın onu bizden perdelemesidir
+      license: AI-GENERATED
+    id:
+      text: Gerhana bulan, sebagaimana ditegaskan para ulama di hadirat Allah, ialah masuknya ia ke dalam bayangan; gerhana matahari ialah bulan yang menutupinya dari kita
+      license: AI-GENERATED
+attributions:
+- entity: person/al-biruni-muhammad-ibn-ahmad
+  standing: established
+  confidence: high
+  rank: 7
+  sources:
+  - source/kitab-al-hind-shamela-11655
+delivery:
+  mode: written
+  event: event/tahqiq-ma-lil-hind-composed
+  place: place/ghazna
+  occasion:
+    ar: في فصل ذكر كسوف الشمس والقمر من تحقيق ما للهند
+    en: In the chapter on solar and lunar eclipses of the Kitab al-Hind
+attestations:
+- source: source/kitab-al-hind-shamela-11655
+  work: work/kitab-al-hind
+  locator: Kitab al-Hind, chapter on solar and lunar eclipses, printed p. 409 (Shamela book 11655 p. 368)
+  form: verbatim
+  excerpt: فكسوف القمر على ما ذكره العلماء المؤيّدون من عند الله هو دخوله في الظلّ وكسوف الشمس هو ستر القمر
+sources:
+- source/kitab-al-hind-shamela-11655
+provenance:
+  layer: own-research
+  source: source/kitab-al-hind-shamela-11655 — Kitab al-Hind, Shamela page 368 opened during sequential research
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-biruni-muhammad-ibn-ahmad-2026-12-08
+status:
+  review: draft
