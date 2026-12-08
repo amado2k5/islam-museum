@@ -1,0 +1,40 @@
+id: media/diagram-makkah-600-ce-reconstruction
+class: media
+kind: illustration
+label:
+  ar: "مخطط علاقات إعادة بناء مكة نحو 600م"
+  en: "Makkah c. 600 CE reconstruction relationship chain"
+  ur: "مکہ قریب قریب 600ء کی تعمیرِ نو کا تعلقاتی سلسلہ"
+  es: "Cadena de relaciones de la reconstrucción de La Meca hacia 600"
+  fr: "Chaîne de relations de la reconstitution de La Mecque vers 600"
+  tr: "Mekke yaklaşık 600 yeniden inşası ilişki zinciri"
+  id: "Rantai hubungan rekonstruksi Makkah sekitar 600 M"
+summary:
+  ar: "سلسلة علاقات يرسمها الموقع عند البناء: من مصادر مكة الطبوغرافية والخرائط القديمة والبيانات الحديثة إلى منظومة إعادة البناء ثم إلى الخريطة والكتاب ومنصة SirahMaps؛ ليست نسخة من خريطة العتيقي المحفوظة."
+  en: "A build-time relationship chain from early Makkah texts, historical maps and modern data to the reconstruction system, then to the map, book and SirahMaps; it is not a copy of Al-Ateeqi's copyrighted map."
+  ur: "تعمیر کے وقت سائٹ کا بنایا تعلقاتی سلسلہ: ابتدائی مکی کتب، تاریخی نقشے اور جدید معلومات سے تعمیرِ نو کے نظام تک، پھر نقشے، کتاب اور SirahMaps تک؛ یہ العتیقی کے محفوظ نقشے کی نقل نہیں۔"
+  es: "Cadena de relaciones generada en el momento de construcción: desde los textos antiguos de La Meca, los mapas históricos y los datos modernos hasta el sistema de reconstrucción, y después hasta el mapa, el libro y SirahMaps; no es una copia del mapa protegido de Al-Ateeqi."
+  fr: "Chaîne de relations générée lors de la construction du site : des textes anciens sur La Mecque, des cartes historiques et des données modernes au système de reconstitution, puis à la carte, au livre et à SirahMaps ; ce n'est pas une copie de la carte protégée d'Al-Ateeqi."
+  tr: "Site oluşturulurken çizilen ilişki zinciri: erken Mekke metinleri, tarihî haritalar ve modern verilerden yeniden inşa sistemine, oradan harita, kitap ve SirahMaps'e; Al-Ateeqi'nin telifli haritasının kopyası değildir."
+  id: "Rantai hubungan yang digambar situs saat pembangunan: dari teks Makkah awal, peta historis, dan data modern ke sistem rekonstruksi, lalu ke peta, buku, dan SirahMaps; ini bukan salinan peta berhak cipta Al-Ateeqi."
+license: CC0
+creator: "islam.museum"
+depicts: [invention/makkah-600-ce-reconstruction]
+alt:
+  ar: "مخطط نصي يبين المصادر السابقة، ثم منظومة إعادة بناء مكة، ثم الخريطة والكتاب والمنصة التفاعلية."
+  en: "A text diagram showing the preceding source corpora, the Makkah reconstruction system, and the resulting map, book and interactive platform."
+  ur: "ایک متنی خاکہ جو سابقہ ذخیرہ، مکہ کے تعمیرِ نو کے نظام اور اس سے بننے والے نقشے، کتاب اور انٹرایکٹو پلیٹ فارم دکھاتا ہے۔"
+  es: "Diagrama textual que muestra los corpus de fuentes anteriores, el sistema de reconstrucción de La Meca y el mapa, libro y plataforma interactiva resultantes."
+  fr: "Diagramme textuel montrant les corpus de sources antérieures, le système de reconstitution de La Mecque et la carte, le livre et la plateforme interactive qui en découlent."
+  tr: "Önceki kaynak derlemlerini, Mekke yeniden inşa sistemini ve ortaya çıkan harita, kitap ve etkileşimli platformu gösteren metin şeması."
+  id: "Diagram teks yang menampilkan korpus sumber pendahulu, sistem rekonstruksi Makkah, serta peta, buku, dan platform interaktif yang dihasilkan."
+generated: { tool: "site/src/components/InventionDiagram.astro (generic chain drawn at build time)", version: "1", date: "2026-12-08", model: "SWE-2" }
+precision: schematic
+sources: [source/binimad-makkah-600-map, source/binimad-makkah-book, source/binimad-about]
+status: { review: published, completeness: 2 }
+provenance:
+  layer: own-research
+  generated_by: "Devin (SWE-2)"
+  model: "SWE-2"
+  run: "alateeqi-makkah-reconstruction-2026-12-08"
+  source: "Record relationship chain only; no Binimad map image copied because its licence does not permit ordinary website redistribution"
