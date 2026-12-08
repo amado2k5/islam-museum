@@ -1,0 +1,74 @@
+id: quote/khadija-double-business-share
+class: quote
+label:
+  ar: "أَنَا أُعْطِيكَ ضِعْفَ مَا أَعْطَى قَوْمَكَ"
+  en: "I will give you double what your people give"
+  ur: "میں تمہیں تمہاری قوم کے دیے ہوئے سے دوگنا دوں گی"
+  fr: "Je te donnerai le double de ce que ton peuple reçoit"
+  es: "Yo te daré el doble de lo que recibe tu gente"
+  tr: "Sana kavminin aldığına iki katını vereceğim"
+  id: "Aku akan memberimu dua kali lipat dari yang diberikan kaummu"
+summary:
+  ar: "قالتها خديجة حين عرضت على النبي أن يخرج في تجارتها إلى الشام؛ كانت تستأجر الرجال في مالها وتضاربهم إياه بشيء يجعلونه لها."
+  en: "What Khadija said when she offered to send the Prophet on her trading journey to Syria; she used to hire men for her money and take shares in the profits."
+  ur: "خدیجہ نے یہ کہا جب اس نے نبی کو اپنا مال لے کر شام کی تجارت پر بھیجنے کی پیشکش کی؛ وہ اپنے مال میں مردوں کو کام پر رکھتی اور منافع میں ان کی حصہ دیتی تھی۔"
+  fr: "Ce que Khadija dit en proposant au Prophète de partir dans son commerce pour la Syrie ; elle louait des hommes sur son capital et partageait les bénéfices."
+  es: "Lo que Jadiya dijo al proponer al Profeta que partiera en su comercio hacia Siria; solía contratar hombres sobre su capital y repartir beneficios."
+  tr: "Hadiye, Şam'a ticaret yolculuğuna çıkmasını teklif ettiğinde bunu söyledi; malı üzerinde adamlar çalıştırır ve kârı onlarla paylaştırırdı."
+  id: "Ucapan Khadijah ketika menawarkan kepada Nabi untuk berangkat berdagang ke Syam; ia biasa menyewakan modalnya kepada para pria dan berbagi keuntungannya."
+text:
+  original:
+    lang: ar
+    text: "أَنَا أُعْطِيكَ ضِعْفَ مَا أَعْطَى قَوْمَكَ"
+  translations:
+    en:
+      text: "I will give you double what your people give"
+      license: AI-GENERATED
+    ur:
+      text: "میں تمہیں تمہاری قوم کے دیے ہوئے سے دوگنا دوں گی"
+      license: AI-GENERATED
+    fr:
+      text: "Je te donnerai le double de ce que ton peuple reçoit"
+      license: AI-GENERATED
+    es:
+      text: "Yo te daré el doble de lo que recibe tu gente"
+      license: AI-GENERATED
+    tr:
+      text: "Sana kavminin aldığına iki katını vereceğim"
+      license: AI-GENERATED
+    id:
+      text: "Aku akan memberimu dua kali lipat dari yang diberikan kaummu"
+      license: AI-GENERATED
+attributions:
+- entity: person/khadija
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: conversation
+  place: place/mecca
+  occasion:
+    ar: "في مكة، حين بعتت خديجة إلى النبي فعرضت عليه الخروج في مالها إلى الشام تاجراً ومعه غُلَامها ميسرة"
+    en: "In Mecca, when Khadija sent to the Prophet offering him to go out with her money to Syria as a trader, with her servant Maysara"
+    ur: "مکہ میں، جب خدیجہ نے نبی کو پیغام بھیجا اور اسے اپنا مال لے کر شام میں تاجر کے طور پر جانے کی پیشکش کی، ساتھ میں اس کا خادم میسرہ"
+    fr: "À La Mecque, quand Khadija envoya quérir le Prophète pour lui proposer de partir avec son capital en Syrie comme marchand, avec son serviteur Maysara"
+    es: "En La Meca, cuando Jadiya envió por el Profeta para ofrecerle salir con su capital a Siria como comerciante, con su criado Maysara"
+    tr: "Mekke'de, Hadiye Nebi'yi çağırıp ona Şam'a ticaret için malıyla gitmesini teklif ettiğinde; yanına hizmetkârı Maysara gitti"
+    id: "Di Mekah, ketika Khadijah mengutus mencari Nabi untuk menawarkan kepadanya pergi ke Syam berdagang dengan modalnya, bersama hamba Maysarah"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 10 p. 17, entry 11963 (Khadija bint Khuwaylid), hadith of Nafisa bint Umayya (OpenITI text)"
+  form: verbatim
+  excerpt: "فأرسلت إليه خديجة بنت خويلد تسأله الخروج إلى الشام في تجارتها مع غلامها ميسرة وقالت: أنا أعطيك ضعف ما أعطى قومك ففعل رسول الله وخرج إلى سوق بصرى"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra vol. 10 p. 17, entry 11963 (Khadija bint Khuwaylid), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-khadija-2026-12-08
+status:
+  review: draft
