@@ -1,0 +1,78 @@
+id: quote/zaynab-god-married-me-from-heaven
+class: quote
+label:
+  ar: أنكحني من السماء
+  en: He married me from heaven
+  ur: اس نے مجھے آسمان سے بیاہا
+  fr: Il m’a mariée du ciel
+  es: Él me casó desde el cielo
+  tr: beni gökten evlendirdi
+  id: Dia menikahkanku dari langit
+summary:
+  ar: صيغة أخرى من فخرها بأن الله أنكحها من السماء.
+  en: Another reported wording of her boast that God gave her in marriage from heaven.
+  ur: اس کے فخر کی دوسری روایت کہ اللہ نے اس کی شادی آسمان سے کی۔
+  fr: 'Autre formulation de sa fierté: Dieu la donna en mariage depuis le ciel.'
+  es: 'Otra formulación de su orgullo: Dios la dio en matrimonio desde el cielo.'
+  tr: Allah’ın onu gökten evlendirdiğini söyleyen diğer rivayet.
+  id: Redaksi lain kebanggaannya bahwa Allah menikahkannya dari langit.
+text:
+  original:
+    lang: ar
+    text: إن الله عز وجل أنكحني من السماء
+  translations:
+    en:
+      text: God Almighty gave me in marriage from heaven
+      license: AI-GENERATED
+    ur:
+      text: عزت و جلال والے اللہ نے مجھے آسمان سے بیاہا
+      license: AI-GENERATED
+    fr:
+      text: Dieu Tout-Puissant m’a mariée du ciel
+      license: AI-GENERATED
+    es:
+      text: Dios Todopoderoso me casó desde el cielo
+      license: AI-GENERATED
+    tr:
+      text: Aziz ve celil olan Allah beni gökten evlendirdi
+      license: AI-GENERATED
+    id:
+      text: Allah Yang Mahatinggi menikahkanku dari langit
+      license: AI-GENERATED
+attributions:
+- entity: person/zaynab-bint-jahsh
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/sifat-al-safwa-dar-al-hadith-shamela
+delivery:
+  mode: spoken
+  event: event/marriage-to-zaynab-bint-jahsh
+  audience:
+  - label:
+      ar: أزواج النبي
+      en: the Prophet's wives
+      ur: نبی کی بیویاں
+      fr: les épouses du Prophète
+      es: las esposas del Profeta
+      tr: Peygamber’in eşleri
+      id: para istri Nabi
+    role: addressee
+    sources:
+    - source/sifat-al-safwa-dar-al-hadith-shamela
+attestations:
+- source: source/sifat-al-safwa-dar-al-hadith-shamela
+  locator: Sifat al-Safwa, entry 131, v1 p325 (Shamela book 12031/417), Anas report
+  form: verbatim
+  excerpt: كانت زينب بنت جحش تفخر على نساء النبي تقول ان الله عز وجل أنكحني من السماء
+sources:
+- source/sifat-al-safwa-dar-al-hadith-shamela
+provenance:
+  layer: own-research
+  source: source/sifat-al-safwa-dar-al-hadith-shamela — sequential browser attestation for person/zaynab-bint-jahsh
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-zaynab-2026-12-08
+status:
+  review: draft
