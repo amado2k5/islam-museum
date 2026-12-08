@@ -1,0 +1,80 @@
+id: quote/abdullah-sell-us-one-of-your-sheep
+class: quote
+label:
+  ar: بعنا شاة
+  en: sell us a sheep
+  ur: بکری بیچ دو
+  fr: vends-nous une brebis
+  es: véndenos una oveja
+  tr: bize bir koyun sat
+  id: juallah kami seekor domba
+summary:
+  ar: اختباره الصدق في قصة الراعي، بأن عرض شراء شاة وإعطاءه من لحمها.
+  en: 'His test of the shepherd’s honesty: buy a sheep, pay him, and give him meat to break his fast.'
+  ur: چرواہے کی دیانت آزمانے کے لیے بکری خرید کر اسے لحم دینے کی پیشکش۔
+  fr: Son test de l’honnêteté du berger, avec prix payé et viande offerte.
+  es: Su prueba de la honradez del pastor, pagando y ofreciéndole carne.
+  tr: Çobanın dürüstlüğünü sınamak için koyun satın alıp et verme teklifi.
+  id: 'Ujian kejujuran penggembala: membeli domba dan memberinya daging untuk berbuka.'
+text:
+  original:
+    lang: ar
+    text: فهل لك أن تبيعنا شاة من غنمك هذه فنعطيك ثمنها ونعطيك من لحمها ما تفطر عليه
+  translations:
+    en:
+      text: Would you sell us one of these sheep, so we can give you its price and give you some of its meat to break your
+        fast?
+      license: AI-GENERATED
+    ur:
+      text: کیا تم ان بکریوں میں سے ایک ہمیں بیچ دو، ہم تمھیں اس کی قیمت بھی دیں اور افطار کے لیے اس کا گوشت بھی؟
+      license: AI-GENERATED
+    fr:
+      text: Veux-tu nous vendre une de ces brebis, pour que nous t’en donnions le prix et de sa viande pour rompre ton jeûne?
+      license: AI-GENERATED
+    es:
+      text: ¿Nos venderías una de estas ovejas para darte su precio y algo de su carne con que romper el ayuno?
+      license: AI-GENERATED
+    tr:
+      text: Bu koyunlardan birini bize satar mısın; sana bedelini verip iftar etmen için etinden de verelim?
+      license: AI-GENERATED
+    id:
+      text: Maukah engkau menjual satu dari domba-domba ini kepada kami, agar kami memberimu harganya dan sebagian dagingnya
+        untuk berbuka?
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: conversation
+  place: place/medina
+  audience:
+  - label:
+      ar: راعي غنم
+      en: a shepherd
+      ur: ایک چرواہا
+      fr: un berger
+      es: un pastor
+      tr: bir çoban
+      id: seorang penggembala
+    role: addressee
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p339 (Shamela book 1110/1596), shepherd report
+  form: verbatim
+  excerpt: فهل لك أن تبيعنا شاة من غنمك هذه فنعطيك ثمنها ونعطيك من لحمها ما تفطر عليه؟
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,77 @@
+id: quote/abdullah-deceived-by-god-for-him
+class: quote
+label:
+  ar: من خدعنا بالله
+  en: whoever deceives us by God
+  ur: جو اللہ کے نام پر دھوکہ دے
+  fr: qui nous trompe par Dieu
+  es: quien nos engaña por Dios
+  tr: bizi Allah ile kandıran
+  id: siapa menipu kami atas nama Allah
+summary:
+  ar: جواب قاله لأصحابه حين خافوا أن يخدعه مماليكه.
+  en: His answer to companions who feared his freedmen were deceiving him.
+  ur: اصحاب کے خوف پر دیا گیا جواب کہ آزاد کردہ غلام دھوکہ دیں گے۔
+  fr: Sa réponse aux compagnons craignant que ses affranchis ne le trompent.
+  es: Su respuesta a los compañeros que temían ser engañados por sus libertos.
+  tr: Sahâbîlerin azatlılarının kendisini aldatmasından korkmasına cevabı.
+  id: Jawabannya kepada para sahabat yang khawatir mantan budaknya menipunya.
+text:
+  original:
+    lang: ar
+    text: من خدعنا بالله انخدعنا له
+  translations:
+    en:
+      text: Whoever deceives us by God, we are deceived for His sake
+      license: AI-GENERATED
+    ur:
+      text: جو اللہ کے نام پر ہمیں دھوکہ دے، ہم اس کے لیے دھوکہ کھا جاتے ہیں
+      license: AI-GENERATED
+    fr:
+      text: Qui nous trompe par Dieu, nous nous laissons tromper pour Lui
+      license: AI-GENERATED
+    es:
+      text: Quien nos engaña por Dios, nos dejamos engañar por Él
+      license: AI-GENERATED
+    tr:
+      text: Bizi Allah ile kandırana, O’nun için aldanırız
+      license: AI-GENERATED
+    id:
+      text: Siapa menipu kami dengan nama Allah, kami rela tertipu karena-Nya
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  audience:
+  - label:
+      ar: أصحابه
+      en: his companions
+      ur: اس کے صحابہ
+      fr: ses compagnons
+      es: sus compañeros
+      tr: ashabı
+      id: para sahabatnya
+    role: audience
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p340 (Shamela book 1110/1597), Nafi report
+  form: verbatim
+  excerpt: 'فيقول ابن عمر: من خدعنا بالله انخدعنا له'
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

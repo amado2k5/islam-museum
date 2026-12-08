@@ -1,0 +1,79 @@
+id: quote/abdullah-you-know-what-keeps-me
+class: quote
+label:
+  ar: إلا خوفك
+  en: except fear of You
+  ur: صرف تیرا خوف
+  fr: sinon la crainte de Toi
+  es: salvo el temor de Ti
+  tr: senin korkundan başka
+  id: kecuali takut kepada-Mu
+summary:
+  ar: دعاء سمعه نافع منه وهو ساجد داخل الكعبة.
+  en: A prayer Nafi heard him say while prostrating inside the Kaaba.
+  ur: دعا جو نافع نے کعبہ میں سجدے کے دوران سنی۔
+  fr: Prière que Nafi l’entendit dire en prosternation dans la Kaaba.
+  es: Plegaria que Nafi le oyó decir postrado dentro de la Kaaba.
+  tr: Nafi’nin Kâbe’de secdedeyken işittiği dua.
+  id: Doa yang didengar Nafi ketika ia sujud di dalam Ka’bah.
+text:
+  original:
+    lang: ar
+    text: قد تعلم يا ربي ما يمنعني من مزاحمة قريش على الدنيا إلا خوفك
+  translations:
+    en:
+      text: You know, my Lord, that nothing keeps me from rivalling Quraysh over this world except fear of You
+      license: AI-GENERATED
+    ur:
+      text: اے میرے رب، تو جانتا ہے کہ قریش کے ساتھ دنیا کے حصول میں کچھ بھی مجھے نہیں روکتا سوائے تیرے خوف کے
+      license: AI-GENERATED
+    fr:
+      text: Tu sais, mon Seigneur, que rien ne m’empêche de rivaliser avec Quraysh pour ce monde sinon la crainte de Toi
+      license: AI-GENERATED
+    es:
+      text: Tú sabes, Señor, que nada me impide rivalizar con Quraysh por este mundo excepto el temor de Ti
+      license: AI-GENERATED
+    tr:
+      text: Rabbim, bilirsin ki Kureyş’le dünya için yarışmamı ancak Sana olan korkum engeller
+      license: AI-GENERATED
+    id:
+      text: Ya Rabbi, Engkau tahu bahwa tidak ada yang menahanku bersaing dengan Quraisy demi dunia selain takut kepada-Mu
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  place: building/kaaba
+  audience:
+  - entity: person/nafi-mawla-ibn-umar
+    role: audience
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+  occasion:
+    ar: وهو ساجد داخل الكعبة
+    en: While he was prostrating inside the Kaaba
+    ur: کعبہ میں سجدے کے دوران
+    fr: Alors qu’il était prosterné dans la Kaaba
+    es: Mientras estaba postrado dentro de la Kaaba
+    tr: Kâbe’de secdedeyken
+    id: Ketika ia sujud di dalam Ka’bah
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p340 (Shamela book 1110/1597), Nafi report
+  form: verbatim
+  excerpt: 'دخل ابن عمر الكعبة، فسمعته وهو ساجد، يقول: قد تعلم يا ربي ما يمنعني من مزاحمة قريش على الدنيا إلا خوفك'
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

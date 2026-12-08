@@ -1,0 +1,71 @@
+id: quote/abdullah-put-him-among-the-budn
+class: quote
+label:
+  ar: أدخلوه في البدن
+  en: put him among the budn
+  ur: بُدن میں شامل کرو
+  fr: mettez-le parmi les budn
+  es: inclúyanlo entre los budn
+  tr: ona budn arasına katın
+  id: masukkan dia ke dalam budn
+summary:
+  ar: أمره بإدخال بعير أعجبه سيره في الإبل المهداة.
+  en: His order to prepare a pleasing camel and add it to the sacrificial camels.
+  ur: پسند آنے والے اونٹ کو قربانی کے اونٹوں میں شامل کرنے کا حکم۔
+  fr: Son ordre de préparer un chameau agréable et de l’ajouter aux offrandes.
+  es: Su orden de preparar un camello y añadirlo a los animales de ofrenda.
+  tr: Beğendiği devenin kurbanlık develere katılması emri.
+  id: Perintahnya menyiapkan unta yang disukainya dan memasukkannya ke hewan kurban.
+text:
+  original:
+    lang: ar
+    text: يا نافع، انزعوا عنه زمامه ورحله وأشعروه وجللوه وأدخلوه في البدن
+  translations:
+    en:
+      text: O Nafi, remove its halter and saddle, mark it, cover it, and put it among the sacrificial camels
+      license: AI-GENERATED
+    ur:
+      text: اے نافع، اس کی لگام اور پالان اتار دو، اسے نشان زد کرو، چادر اڑھاؤ اور بُدن میں شامل کرو
+      license: AI-GENERATED
+    fr:
+      text: Ô Nafi, enlevez son licol et sa selle, marquez-le, couvrez-le et mettez-le parmi les offrandes
+      license: AI-GENERATED
+    es:
+      text: Oh Nafi, quítenle el cabestro y la silla, márquenlo, cúbranlo e inclúyanlo entre las ofrendas
+      license: AI-GENERATED
+    tr:
+      text: Ey Nafi, yularını ve semerini çıkarın, onu işaretleyin, örtün ve kurbanlık develer arasına katın
+      license: AI-GENERATED
+    id:
+      text: Wahai Nafi, lepaskan tali dan pelananya, tandai, selimuti, dan masukkan ia ke dalam unta kurban
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: spoken
+  place: place/medina
+  audience:
+  - entity: person/nafi-mawla-ibn-umar
+    role: addressee
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p340 (Shamela book 1110/1597), Nafi report
+  form: verbatim
+  excerpt: 'فقال: يا نافع، انزعوا عنه زمامه ورحله وأشعروه وجللوه وأدخلوه في البدن'
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft

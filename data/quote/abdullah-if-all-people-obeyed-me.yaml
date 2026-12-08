@@ -1,0 +1,81 @@
+id: quote/abdullah-if-all-people-obeyed-me
+class: quote
+label:
+  ar: لو أطاعني الناس كلهم
+  en: if all people obeyed me
+  ur: اگر سب لوگ میری اطاعت کریں
+  fr: si tous les gens m’obéissaient
+  es: si todos me obedecieran
+  tr: herkes bana itaat etse
+  id: kalau semua orang menaatiku
+summary:
+  ar: جوابه لمروان بن الحكم حين عرض عليه بيعة الخلافة.
+  en: His answer to Marwan ibn al-Hakam when asked to accept a pledge for the caliphate.
+  ur: مروان بن حکم کی خلافت کی بیعت کی پیشکش پر جواب۔
+  fr: Sa réponse à Marwan ibn al-Hakam qui lui proposa le serment de califat.
+  es: Su respuesta a Marwan ibn al-Hakam cuando le ofreció la investidura califal.
+  tr: Mervan b. Hakkem’in hilafet biati teklifine verdiği cevap.
+  id: Jawabannya kepada Marwan ibn al-Hakam ketika ditawari baiat khilafah.
+text:
+  original:
+    lang: ar
+    text: والله لو أطاعني الناس كلهم إلا أهل فدك، فإن قاتلتهم يقتل منهم رجل واحد، لم أفعل
+  translations:
+    en:
+      text: By God, if all people obeyed me except the people of Fadak, and fighting them would kill only one man among them,
+        I would not do it
+      license: AI-GENERATED
+    ur:
+      text: اللہ کی قسم اگر فدک کے لوگوں کے سوا سب میری اطاعت کریں، اور ان سے لڑنے میں صرف ایک آدمی مارا جائے، میں یہ نہ کروں
+      license: AI-GENERATED
+    fr:
+      text: Par Dieu, si tous les gens m’obéissaient sauf les gens de Fadak, et que les combattre ne tuât qu’un seul homme,
+        je ne le ferais pas
+      license: AI-GENERATED
+    es:
+      text: Por Dios, si todos me obedecieran salvo la gente de Fadak, y combatirles matara a un solo hombre, no lo haría
+      license: AI-GENERATED
+    tr:
+      text: Allah’a yemin ederim, Fedek halkı hariç herkes bana itaat etse ve onlarla savaşmak tek kişiyi öldürse bile yapmam
+      license: AI-GENERATED
+    id:
+      text: Demi Allah, jika semua orang menaatiku kecuali penduduk Fadak, dan memerangi mereka hanya membunuh satu orang,
+        aku tidak akan melakukannya
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-umar
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/usd-al-ghaba-ilmiyya-shamela
+delivery:
+  mode: conversation
+  audience:
+  - entity: person/marwan-ibn-al-hakam
+    role: questioner
+    sources:
+    - source/usd-al-ghaba-ilmiyya-shamela
+  occasion:
+    ar: حين طلب منه مروان بيعة الخلافة
+    en: When Marwan asked him for a pledge for the caliphate
+    ur: جب مروان نے خلافت کی بیعت مانگی
+    fr: Quand Marwan lui demanda le serment de califat
+    es: Cuando Marwan le pidió la investidura califal
+    tr: Mervan ondan hilafet için biat istediğinde
+    id: Ketika Marwan meminta baiat khilafah darinya
+attestations:
+- source: source/usd-al-ghaba-ilmiyya-shamela
+  locator: Usd al-Ghaba, entry 3082, v3 p339 (Shamela book 1110/1596), Marwan report
+  form: verbatim
+  excerpt: والله لو أطاعني الناس كلهم إلا أهل فدك، فإن قاتلتهم يقتل منهم رجل واحد، لم أفعل
+sources:
+- source/usd-al-ghaba-ilmiyya-shamela
+provenance:
+  layer: own-research
+  source: source/usd-al-ghaba-ilmiyya-shamela — sequential browser attestation for person/abdullah-ibn-umar
+  generated_by: Devin
+  model: SWE-2 High
+  run: quotes-batch-001-abdullah-ibn-umar-2026-12-07
+status:
+  review: draft
