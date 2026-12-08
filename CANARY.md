@@ -26,6 +26,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four more Hamasa poem pages: al-Qattal al-Kilabi's verses after killing Ziyad, Amr ibn Ma'dikarib's dal-rhyme verses, Qays ibn Zuhayr's wafir verses on killing Hamal ibn Badr and Iyas ibn Qabisa al-Ta'i's ayn-rhyme verses.
 - Four more Hamasa poem pages: al-Shamidhar al-Harithi's verses (with al-Barqi's attribution to Suwayd al-Rindi), Amir ibn al-Tufayl's two verses, Qatari ibn al-Fuja'a's verses and Ta'abbata Sharran's verses.
 - Four Hamasa poem pages: Abu Kabir al-Hudhali's kamil verses on the lam rhyme, al-Ahwas's kamil verses on the nun rhyme, al-Fadl ibn al-Abbas's basit verses addressed to the Umayyads and al-Harith ibn Wa'la's kamil verses on his people's killing of his brother.
 - Four work pages: al-Shatibiyya (al-Shatibi's poem on the seven readings and its seven readers) and three Hamasa poems (al-Samaw'al's 'If a man's honour', al-Tirimmah's lam-rhyme verses and al-Ashtar al-Nakha'i's sin-rhyme verses).
