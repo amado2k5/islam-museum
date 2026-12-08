@@ -96,8 +96,14 @@
 .gv-about { margin-block: 22px 8px; }
 .gv-about h2 { font-family: var(--serif); }
 .gv-credit { color: var(--muted); font-size: .9rem; }
+.gv-powered { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 10px 0 0; color: var(--muted); }
+.gv-tech { display: inline-flex; align-items: center; gap: 6px; color: var(--fg); font-weight: 600; }
+.gv-tech svg { inline-size: 20px; block-size: 20px; color: #4581c3; }
+.gv-tech.gv-aura svg { color: #5b9bd5; }
 .gv-hub { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding: 0; margin: 18px 0; list-style: none; }
 .gv-hub > li { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 14px 16px; display: grid; gap: 6px; align-content: start; }
+.gv-shot { display: block; aspect-ratio: 16 / 10; margin: 0 0 4px; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+.gv-shot img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; object-position: top center; }
 .gv-hub h2, .gv-hub h3 { font-family: var(--serif); font-size: 1.12rem; margin: 0; }
 .gv-hub p { margin: 0; }
 .gv-hub .gv-credit { margin-block-start: 4px; }
