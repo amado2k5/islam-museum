@@ -1,0 +1,71 @@
+id: figure/hajj-pilgrims-2012
+class: figure
+label:
+  ar: حجاج عام ٢٠١٢ — الذروة المسجلة
+  en: The pilgrims of 2012 — the recorded peak
+  ur: ۲۰۱۲ کے حاجی — ریکارڈ شدہ عروج
+  fr: Les pèlerins de 2012 — le sommet enregistré
+  es: Los peregrinos de 2012 — el máximo registrado
+  tr: 2012 hacıları — kayıtlı zirve
+  id: Jemaah haji 2012 — kemuncak tercatat
+summary:
+  ar: أدى الحج عام ١٤٣٣هـ ⁦(٢٠١٢م)⁩ ثلاثة ملايين ومئة وواحد وستون ألفًا وخمسمئة وثلاثة وسبعون حاجًا على التعداد الرسمي السعودي — أعلى
+    عدد مسجل في تاريخ الحج قبل تقليصات التوسعة والجائحة.
+  en: Three million, one hundred sixty-one thousand, five hundred and seventy-three pilgrims performed the Hajj in 1433 AH ⁦(2012 CE)⁩
+    on the official Saudi count — the highest number recorded in the history of the pilgrimage before the expansion works and the pandemic
+    reductions.
+  ur: سنہ ۱۴۳۳ھ ⁦(۲۰۱۲ء)⁩ میں سرکاری سعودی گنتی کے مطابق اکتیس لاکھ ایکسٹھ ہزار پانچ سو تہتر حاجیوں نے حج ادا کیا — توسیعی کاموں اور
+    وبا سے پہلے حج کی تاریخ کا سب سے بڑا ریکارڈ شدہ عدد۔
+  fr: Trois millions cent soixante et un mille cinq cent soixante-treize pèlerins accomplirent le Hajj en 1433 AH ⁦(2012 CE)⁩ selon
+    le décompte officiel saoudien — le plus grand nombre enregistré de l'histoire du pèlerinage avant les travaux d'agrandissement et
+    la pandémie.
+  es: Tres millones ciento sesenta y un mil quinientos setenta y tres peregrinos realizaron el Hayy en 1433 AH ⁦(2012 CE)⁩ según el
+    recuento oficial saudí — la mayor cifra registrada en la historia de la peregrinación antes de las obras de ampliación y la pandemia.
+  tr: Resmi Suudi sayımına göre 1433 hicri ⁦(2012 miladi)⁩ yılında üç milyon yüz altmış bir bin beş yüz yetmiş üç kişi hac yaptı — genişletme
+    çalışmaları ve pandemi kısıtlamalarından önce hac tarihinin kaydedilmiş en yüksek sayısı.
+  id: Seramai tiga juta seratus enam puluh satu ribu lima ratus tujuh puluh tiga jemaah menunaikan haji pada 1433H ⁦(2012M)⁩ menurut
+    bacaan rasmi Saudi — bilangan tertinggi yang pernah dicatatkan dalam sejarah haji sebelum kerja-kerja perluasan dan pengurangan
+    pandemik.
+unit:
+  ar: حاجًا
+  en: pilgrims
+  ur: حاجی
+  fr: pèlerins
+  es: peregrinos
+  tr: hacı
+  id: jemaah
+nature: enumeration
+counted:
+  label:
+    ar: من أدى الحج عام ١٤٣٣هـ
+    en: those who performed the Hajj in 1433 AH
+    ur: ۱۴۳۳ھ میں حج کرنے والے
+    fr: ceux qui accomplirent le Hajj en 1433 AH
+    es: quienes realizaron el Hayy en 1433 AH
+    tr: 1433'te hac yapanlar
+    id: mereka yang menunaikan haji pada 1433H
+  about:
+  - building/kaaba
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/gastat-hajj-statistics
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch3-2026-12-08
+  source: numbers lane batch 3 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 3161573
+scope:
+  date:
+    edtf: '2012'
+    hijri: '1433'
+    calendar: gregorian
+    precision: year
+    status: documented
+as_of: '2012'
