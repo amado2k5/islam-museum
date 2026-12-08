@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Changed
+- Three place pages rewritten from their sources: Gibraltar (the strait and Jabal Tariq, and al-Maqqari's Alexander account with its twin causeways), Muscat (the Omani capital and Yaqut's entries, with the correct 'Kisra Anushirwan' and 'Bab al-Abwab') and Gelibolu (its iDAI gazetteer record).
 - Four place pages rewritten from their sources: Yanbu (the Red Sea port and Yaqut's entries on Wadi Yanbu, Yalil and Jabal Yanbu), Safad (the Frankish fortress, Saladin, al-Mu'azzam Isa and the Mamluk province, plus Yaqut's description), Tokat and Manisa (their iDAI gazetteer records).
 - Two place pages rewritten from their sources: Khiwan (the fortress and its two pools, Yaqut's geography and the idol Yaghuth kept there) and Sarajevo (the Ottoman foundation and the Gazi Husrev-beg Mosque, with the iDAI gazetteer record).
 - Two machine translations rewritten in native Arabic: the conquest of Rhodes (Mu'awiya's sending of Janada, the island's fertility, the seven-year garrison and Yazid's order to demolish the fort, with Mujahid teaching there) and the farewell visit to the Uhud martyrs (the prayer over them and the Prophet's words from the minbar).
