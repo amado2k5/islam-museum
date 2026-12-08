@@ -31,6 +31,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four more al-Muti'i pages: Irshad al-Ibad on endowments for one's children (Cairo 1915), the gloss on al-Dardir's commentary on al-Kharida al-Bahiyya (Cairo 1314), the lecture on the waqf system (Cairo 1926) and Sullam al-Wusul, his commentary on Nihayat al-Sul (Cairo 1926).
 - Four Hassan ibn Thabit satire pages: the mutaqarib verses on Banu al-Lu'um Madhhij, the wafir verses on Muzayna, the kamil verses (Man Mubligh Safwan) and the wafir verses (Fala Wallahi Hudhayl), each with its metre, rhyme and the museum's note that the satire is reported as literature.
 - Four Mutanabbi odes: 'Do not be content below the stars' (the wafir ode with its famous line, from the Antioch raid), the kamil ode recited on the return from Byzantine lands in 345, the basit elegy for Abu Wa'il Taghlib ibn Dawud (Homs 338) and the tawil ode on Sayf al-Dawla's return from the frontier in 337.
 - Two more al-Muti'i works and two Mutanabbi odes: Raf' al-Ighlaq on marriage and divorce (Cairo 1927), Izahat al-Wahm on photography and al-sukurtah (Cairo 1906), the ode recited at Aleppo in 345 (the last there) and the elegy for Sayf al-Dawla's younger sister (mid-Ramadan 344).
