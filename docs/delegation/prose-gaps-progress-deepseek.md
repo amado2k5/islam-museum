@@ -262,3 +262,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-event-2` (4 event pages).** Continuing the event-class queue.
 - **8 Dec 2026, packet `deepseek-event-ar-3` (3 event pages).** The 1918 Palestine campaign.
 - **8 Dec 2026, packet `deepseek-event-ar-4` (4 event pages).** The Morean War and its battles.
+- **8 Dec 2026, packet `deepseek-event-ar-5` (4 event pages).** Wars of the Ottoman centuries.
