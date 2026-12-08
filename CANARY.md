@@ -31,6 +31,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four substantive work pages: al-Tahanawi's Kashshaf Istilahat al-Funun (the terms of all the sciences), al-Mizzi's Tuhfat al-Ashraf (the atraf work preserving al-Nasa'i's Sunan al-Kubra isnads), al-Tha'alibi's Fiqh al-Lugha and al-Waqidi's Kitab al-Maghazi (the earliest surviving monograph on the campaigns).
 - Four work pages: al-Mutanabbi's basit ode on the nun rhyme (composed when he heard some had announced his death in Sayf al-Dawla's assembly), al-Iji's al-Mawaqif, the Fiqh al-Akbar attributed to Abu Hanifa and Ibn al-Qayyim's al-Jawab al-Kafi.
 - Four work pages: Ja'far ibn Ulba's tawil verses, Qays ibn al-Khatim's hamza-rhyme verses, Qurayt ibn Unayf's poem that opens the Hamasa (with its attribution note) and al-Mutanabbi's khafif ode praising Sayf al-Dawla as he left Antioch.
 - Four more Hamasa poem pages: al-Qattal al-Kilabi's verses after killing Ziyad, Amr ibn Ma'dikarib's dal-rhyme verses, Qays ibn Zuhayr's wafir verses on killing Hamal ibn Badr and Iyas ibn Qabisa al-Ta'i's ayn-rhyme verses.
