@@ -1,0 +1,74 @@
+id: quote/hafsa-offer-the-honey
+class: quote
+label:
+  ar: "يا رسول الله ألا أسقيك منه؟"
+  en: "O Messenger of God, shall I not give you a drink of it?"
+  ur: "اے رسول اللہ، کیا میں آپ کو اس کا ایک گھونٹ نہ پلواؤں؟"
+  fr: "Ô Messager de Dieu, ne puis-je te faire boire de celui-ci ?"
+  es: "¡Oh Mensajero de Dios, no quieres que te dé de beber de él?"
+  tr: "Ey Allah'ın Resulü, sana ondan içirmek istemez misin?"
+  id: "Wahai Rasulullah, tidakkah aku menyuguhkanmu meminumnya?"
+summary:
+  ar: "قالت حفصة للنبي حين أتته بعد صلاته وقد احتبس عندها أكثر من عادته، وكان من سبب احتباسه أن امرأة من قومها أهداها عكة عسل من الطائف."
+  en: "Hafsa said this to the Prophet when he visited her after the afternoon prayer and stayed longer than usual, because a woman of her people had gifted her a jar of honey from Ta'if."
+  ur: "حفصہ نے نبی سے یہ کہا جب وہ عصر کے بعد ان کے پاس آئے اور معمول سے زیادہ ٹھہرے، کیونکہ ان کے قبیلے کی ایک عورت نے انہیں طائف سے شہد کا ایک برتن تحفے میں دیا تھا۔"
+  fr: "Hafsa dit cela au Prophète quand il vint chez elle après la prière de l'après-midi et resta plus longtemps que d'habitude, car une femme de son peuple lui avait offert un pot de miel de Ta'if."
+  es: "Hafsa dijo esto al Profeta cuando vino a su casa tras la oración de la tarde y se quedó más de lo habitual, porque una mujer de su pueblo le había regalado un tarro de miel de Taif."
+  tr: "Hafsa, ikindi namazından sonra gelen Peygamber'e daha uzun kaldığında bunu söyledi; kavminden bir kadın ona Taif'ten bir testi bal hediye etmişti."
+  id: "Hafshah mengucapkan ini kepada Nabi ketika ia datang kepadanya setelah salat asar dan tinggal lebih lama dari biasanya, karena seorang wanita kaumnya menghadiahinya seguci madu dari Thaif."
+text:
+  original:
+    lang: ar
+    text: "يا رسول الله ألا أسقيك منه؟"
+  translations:
+    en:
+      text: "O Messenger of God, shall I not give you a drink of it?"
+      license: AI-GENERATED
+    ur:
+      text: "اے رسول اللہ، کیا میں آپ کو اس کا ایک گھونٹ نہ پلواؤں؟"
+      license: AI-GENERATED
+    fr:
+      text: "Ô Messager de Dieu, ne puis-je te faire boire de celui-ci ?"
+      license: AI-GENERATED
+    es:
+      text: "¡Oh Mensajero de Dios, no quieres que te dé de beber de él?"
+      license: AI-GENERATED
+    tr:
+      text: "Ey Allah'ın Resulü, sana ondan içirmek istemez misin?"
+      license: AI-GENERATED
+    id:
+      text: "Wahai Rasulullah, tidakkah aku menyuguhkanmu meminumnya?"
+      license: AI-GENERATED
+attributions:
+- entity: person/hafsa
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: "في المدينة، في بيت حفصة، حين جاءها النبي بعد صلاة العصر واحتبس عندها أكثر من عادته"
+    en: "In Medina, in Hafsa's house, when the Prophet came to her after the afternoon prayer and stayed longer than usual"
+    ur: "مدینہ میں، حفصہ کے گھر میں، جب نبی عصر کے بعد ان کے پاس آئے اور معمول سے زیادہ ٹھہرے"
+    fr: "À Médine, dans la maison de Hafsa, quand le Prophète vint chez elle après la prière de l'après-midi et resta plus longtemps que d'habitude"
+    es: "En Medina, en la casa de Hafsa, cuando el Profeta vino a ella tras la oración de la tarde y se quedó más de lo habitual"
+    tr: "Medine'de, Hafsa'nın evinde; Peygamber ikindi namazından sonra ona gelip alışıldığından uzun kaldığında"
+    id: "Di Madinah, di rumah Hafshah, ketika Nabi datang kepadanya setelah salat asar dan tinggal lebih lama dari biasanya"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 10 p. 83-84, hadith 12252 (via Aisha's report, Hafsa bint Umar, entry 4959)"
+  form: verbatim
+  excerpt: "فلما دخل على حفصة قالت له: يا رسول الله ألا أسقيك منه؟ قال: لا حاجة لي به"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 10 pp. 83-84, hadith 12252 (Aisha's report of the honey incident), OpenITI text held locally"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-hafsa-2026-12-08
+status:
+  review: draft
