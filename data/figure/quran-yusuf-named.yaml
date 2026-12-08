@@ -1,0 +1,58 @@
+id: figure/quran-yusuf-named
+class: figure
+label:
+  ar: ذكر اسم يوسف في القرآن
+  en: The name of Joseph in the Qur'an
+  ur: قرآن میں یوسف کا نام
+  fr: Le nom de Joseph dans le Coran
+  es: El nombre de José en el Corán
+  tr: Kur'an'da Yusuf'un adı
+  id: Nama Yusuf dalam Al-Qur'an
+summary:
+  ar: ورد اسم يوسف في المصحف سبعًا وعشرين مرة، أكثرها في سورته التي سميت به — تعدادًا على مدونة المصحف نفسه.
+  en: The name of Joseph occurs in the mushaf twenty-seven times, most of them in the sura named after him — an enumeration over the
+    mushaf text itself.
+  ur: یوسف کا نام مصحف میں ستائیس بار آیا ہے، اکثر اسی کی سورت میں — خود مصحف کے متن پر کی گئی شمار۔
+  fr: Le nom de Joseph apparaît vingt-sept fois dans le mushaf, la plupart dans la sourate qui porte son nom — un dénombrement sur le
+    texte du mushaf lui-même.
+  es: El nombre de José aparece veintisiete veces en el mushaf, la mayoría en la sura que lleva su nombre — una enumeración sobre el
+    texto del propio mushaf.
+  tr: Yusuf'un adı mushafta yirmi yedi kez geçer, çoğu adını taşıyan surededir — mushaf metni üzerinden yapılan bir dökümdür.
+  id: Nama Yusuf disebut dalam mushaf dua puluh tujuh kali, sebagian besar dalam surah yang dinamai menurut namanya — enumerasi atas
+    teks mushaf itu sendiri.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد الاسم في المصحف
+    en: the occurrences of the name in the mushaf
+    ur: مصحف میں نام کے مقامات
+    fr: les occurrences du nom dans le mushaf
+    es: las apariciones del nombre en el mushaf
+    tr: mushaftaki ad geçme yerleri
+    id: kemunculan nama dalam mushaf
+  about:
+  - concept/mushaf
+  - person/yusuf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 27
