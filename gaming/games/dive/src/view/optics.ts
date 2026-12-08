@@ -25,7 +25,7 @@ type Rgb = readonly [number, number, number];
 /** Per metre, red green blue. */
 export const WATER = {
   kd: [0.082, 0.024, 0.0125] as Rgb,
-  c: [0.15, 0.058, 0.044] as Rgb,
+  c: [0.105, 0.058, 0.044] as Rgb,
   scatter: [0.0003, 0.00175, 0.0031] as Rgb,
 };
 export const IOR = 1.333;
@@ -64,6 +64,8 @@ export class Medium {
   readonly scatter = vec3(...WATER.scatter);
   /** how strongly the shafts and the dancing light show: 0 for the comfort setting */
   readonly shimmer = uniform(1);
+  /** how bright a lit thing (a lantern's flame) is drawn: the stage lowers it as the eye opens to the dark */
+  readonly glow = uniform(1);
 
   /** Set the sun from its bearing (degrees from north toward east) and height, and derive what depends on it. */
   setSun(azimuthDeg: number, elevationDeg: number, colour: Rgb = [1, 0.955, 0.88], strength = 4.1): void {

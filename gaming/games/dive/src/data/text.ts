@@ -8,9 +8,18 @@ import type { Cite, Lang, Localized } from "./types";
 
 /** The same pattern as site/src/lib/graph.ts NEEDS_SOURCE. */
 const NEEDS_SOURCE = /⁦?\(\s*needs_source(?:[^()]|\([^()]*\))*\)⁩?|\bneeds_source\b/g;
-const CITE = /\{cite:([^}]*)\}/g;
+/** A citation mark. One closed twice by mistake (`…}}`) is still one mark. */
+const CITE = /\{cite:([^{}]*)\}+/g;
 /** What stands inside a sound citation mark: the source's id, then where in the source. */
 const CITE_BODY = /^\s*([a-z0-9][a-z0-9-]*)\s*([^}]*)$/;
+/** Where in a source: a short word and a page or a range of pages (" p. 408-409", "، ص 12", ", hlm. 3"). */
+const LOCATOR = "(?:[\\s,،]*(?:\\p{L}{1,5}\\.?)?\\s*[\\d٠-٩۰-۹]+(?:\\s*[-–/:]\\s*[\\d٠-٩۰-۹]+)*)?";
+// A mark its writer never closed runs on into the sentences after it, up to the next mark. Close it where its
+// locator ends, so that those sentences stay sentences and the citation stays a citation.
+const UNCLOSED = new RegExp(`\\{cite:(?![^{}]*\\})\\s*([A-Za-z0-9][A-Za-z0-9_-]*)(${LOCATOR})`, "gu");
+const LOCATOR_AT_START = new RegExp(`^${LOCATOR}`, "u");
+/** A locator longer than this is not a locator: the mark has swallowed prose (closed late, by a stray brace). */
+const LOCATOR_MAX = 60;
 const WIKI = /\[\[([a-z]+\/[a-z0-9-]+)(?:\|([^\]]*))?\]\]/g;
 // A mark that a translation has damaged (a source id it capitalised, a record id it translated) names nothing any
 // more. The museum's plain-text path drops such a citation whole (summaryOf: /\{cite:[^}]*\}/); DIVE does the same,
@@ -44,6 +53,10 @@ export function cleanText(raw: string, labelOf: (id: string) => string | undefin
     broken++;
     return inner.includes("|") ? inner.slice(inner.lastIndexOf("|") + 1) : inner;
   });
+  s = s.replace(UNCLOSED, (_m, id: string, where: string) => {
+    broken++;
+    return `{cite:${id}${where}}`;
+  });
   // Walk the text once, taking each citation out and noting where it stood.
   const cites: Cite[] = [];
   let out = "";
@@ -53,8 +66,15 @@ export function cleanText(raw: string, labelOf: (id: string) => string | undefin
     // the citation follows its sentence: spaces before it belong to the mark, not to the text
     out = out.replace(/[ \t]+$/, "");
     const body = CITE_BODY.exec(m[1] ?? "");
-    if (body) cites.push([out.length, body[1]!, (body[2] ?? "").trim()]);
-    else broken++;
+    if (!body) broken++;
+    else if ((body[2] ?? "").length <= LOCATOR_MAX) cites.push([out.length, body[1]!, (body[2] ?? "").trim()]);
+    else {
+      // the mark closed late: what follows its locator is the sentence, and goes back where it belongs
+      const where = LOCATOR_AT_START.exec(body[2]!)?.[0] ?? "";
+      cites.push([out.length, body[1]!, where.replace(/^[\s,،]+/, "").trim()]);
+      out += body[2]!.slice(where.length);
+      broken++;
+    }
     last = m.index! + m[0].length;
   }
   out += s.slice(last);

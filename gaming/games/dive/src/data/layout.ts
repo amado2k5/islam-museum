@@ -34,7 +34,11 @@ const DEG = Math.PI / 180;
 const GOLDEN = 2.399963229728653;
 const WEDGE = 24;
 const round1 = (n: number) => Math.round(n * 10) / 10;
-export const clusterRadius = (n: number, weight = n) => 17 + 7.2 * Math.sqrt(Math.max(n, weight));
+// A cluster is a garden a diver can take in at once: its records stand some six metres apart, so that from its edge
+// most of it is in sight through fifty metres of water. (The first ocean spaced them at thirteen, and a photograph
+// from inside a cluster showed one record and open sand.)
+export const SPACING = 3.6;
+export const clusterRadius = (n: number, weight = n) => 12 + SPACING * Math.sqrt(Math.max(n, weight));
 const FOOT: Record<0 | 1 | 2 | 3, number> = { 0: 1, 1: 2.4, 2: 3.6, 3: 0 };
 export const ERA_RING = 78;
 export const ERA_Y = -10;
@@ -121,7 +125,7 @@ export function layout(groups: Group[], signatures: readonly SignatureSource[], 
     members.forEach((m, i) => {
       const t = tiers[i]!;
       const centre = i === 0 && g.hub === m.id;
-      const rho = centre ? 0 : 11 + 7.2 * Math.sqrt(w + FOOT[t] * 0.5);
+      const rho = centre ? 0 : 6.5 + SPACING * Math.sqrt(w + FOOT[t] * 0.5);
       const a = phase + i * GOLDEN;
       pos.set(m.id, [round1(cx + Math.cos(a) * rho), 0, round1(cz + Math.sin(a) * rho)]);
       tier.set(m.id, t);

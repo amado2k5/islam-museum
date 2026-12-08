@@ -36,12 +36,14 @@ export interface Quality {
   bloom: boolean;
   /** metres of floor drawn round the diver */
   reach: number;
+  /** side of the sun's shadow map in texels; 0 for no shadows */
+  shadow: number;
 }
 export const QUALITY: Record<Tier, Quality> = {
-  ultra: { tier: "ultra", pixelRatio: 2, samples: 4, rings: 440, spokes: 540, ripple: 512, caustic: 1024, causticGrid: 640, shafts: 40, cloud: 4, bloom: true, reach: 520 },
-  high: { tier: "high", pixelRatio: 1.5, samples: 4, rings: 360, spokes: 448, ripple: 256, caustic: 1024, causticGrid: 448, shafts: 28, cloud: 3, bloom: true, reach: 420 },
-  balanced: { tier: "balanced", pixelRatio: 1.25, samples: 2, rings: 260, spokes: 320, ripple: 256, caustic: 512, causticGrid: 288, shafts: 18, cloud: 2, bloom: true, reach: 320 },
-  mobile: { tier: "mobile", pixelRatio: 1, samples: 0, rings: 170, spokes: 200, ripple: 128, caustic: 256, causticGrid: 160, shafts: 0, cloud: 0, bloom: false, reach: 240 },
+  ultra: { tier: "ultra", pixelRatio: 2, samples: 4, rings: 440, spokes: 540, ripple: 512, caustic: 1024, causticGrid: 640, shafts: 40, cloud: 4, bloom: true, reach: 520, shadow: 4096 },
+  high: { tier: "high", pixelRatio: 1.5, samples: 4, rings: 360, spokes: 448, ripple: 256, caustic: 1024, causticGrid: 448, shafts: 28, cloud: 3, bloom: true, reach: 420, shadow: 2048 },
+  balanced: { tier: "balanced", pixelRatio: 1.25, samples: 2, rings: 260, spokes: 320, ripple: 256, caustic: 512, causticGrid: 288, shafts: 18, cloud: 2, bloom: true, reach: 320, shadow: 1024 },
+  mobile: { tier: "mobile", pixelRatio: 1, samples: 0, rings: 170, spokes: 200, ripple: 128, caustic: 256, causticGrid: 160, shafts: 0, cloud: 0, bloom: false, reach: 240, shadow: 0 },
 };
 
 export interface StageOptions {
@@ -65,6 +67,8 @@ const FOV = 62;
 const NEAR = 0.12;
 const FAR = 9000;
 const LUMA = [0.2126, 0.7152, 0.0722] as const;
+/** half the side of the square of ground the sun's shadows are drawn for, in metres */
+const SHADOW_SPAN = 85;
 
 export class Stage {
   readonly renderer: THREE.WebGPURenderer;
@@ -75,7 +79,7 @@ export class Stage {
   readonly floor: Floor;
   readonly sun = new THREE.DirectionalLight(0xffffff, 1);
   /** the diver's lamp: lit by the layers above when the water is dark */
-  readonly lamp = new THREE.SpotLight(0xdff2ff, 0, 60, 0.5, 0.6, 1.4);
+  readonly lamp = new THREE.SpotLight(0xe6f4ff, 0, 60, 0.66, 0.95, 1);
   quality: Quality;
   /** seconds of sea time; the page advances it, a test freezes it */
   time = 0;
@@ -88,7 +92,10 @@ export class Stage {
   private readonly focus = uniform(8);
   private readonly shaftsOn = uniform(1);
   private readonly lineOn = uniform(0);
+  private readonly band = uniform(0);
   private exposureNow = 1;
+  /** the diver may put the lamp out */
+  lampOn = true;
   private readonly crest: number;
   private width = 1;
   private height = 1;
@@ -117,6 +124,23 @@ export class Stage {
     const sunHere: V3 = m.sunColor.mul(0.96).mul(exp(m.kd.mul(sunPath).negate())).mul(causticColour(m, this.caustics.texture, q.caustic, positionWorld, depth));
     (this.sun as unknown as { colorNode: V3 }).colorNode = sunHere;
     this.sun.target.position.set(0, 0, 0);
+    if (q.shadow > 0) {
+      // the sun's shadows, drawn for the ground round the diver: what stands on the floor is seen to stand on it
+      this.renderer.shadowMap.enabled = true;
+      this.renderer.shadowMap.type = THREE.PCFShadowMap;
+      this.sun.castShadow = true;
+      this.sun.shadow.mapSize.set(q.shadow, q.shadow);
+      const cam = this.sun.shadow.camera;
+      cam.left = cam.bottom = -SHADOW_SPAN;
+      cam.right = cam.top = SHADOW_SPAN;
+      cam.near = 1;
+      cam.far = 700;
+      cam.updateProjectionMatrix();
+      // (no depth bias: in this renderer a negative one takes every shadow off; the slope bias alone keeps the floor clean)
+      this.sun.shadow.bias = 0;
+      this.sun.shadow.normalBias = 0.03;
+      this.sun.shadow.radius = 2;
+    }
     this.scene.add(this.sun, this.sun.target);
     const skyLight = new THREE.HemisphereLight(0xffffff, 0x000000, 1);
     const skyHere: V3 = mix(m.skyZenith, m.skyHorizon, 0.4).mul(2.2).mul(daylight(m, depth));
@@ -127,6 +151,7 @@ export class Stage {
     (upLight as unknown as { colorNode: V3 }).colorNode = vec3(0, 0, 0);
     upLight.groundColor.setRGB(0.012, 0.03, 0.045);
     this.scene.add(upLight);
+    this.lamp.intensity = 0;
     this.lamp.position.set(0.25, -0.2, 0.1);
     this.lamp.target.position.set(0, -0.15, -10);
     this.camera.add(this.lamp, this.lamp.target);
@@ -207,6 +232,9 @@ export class Stage {
     }
 
     lit = lit.mul(this.exposure);
+    // The light left in deep water is a narrow band near 475 nm, which a screen can only show as its blue with about
+    // a tenth as much green: without this the deep is the flat blue of a screen and not of the sea.
+    lit = vec3(lit.x, lit.y.add(lit.z.mul(this.band)), lit.z);
     if (q.bloom) lit = lit.add(bloom(vec4(lit, 1), 0.34, 0.72, 1.15).rgb);
 
     // ---- the waterline on the lens: a thin dark-and-bright band where the surface cuts the glass
@@ -259,13 +287,24 @@ export class Stage {
   }
 
   /** How bright the eye should make the picture at a depth: it opens as the water darkens, though never fully. */
+  /** What follows from how far the eye has opened: lit things are drawn less bright, and the diver's lamp comes on. */
+  private adapt(): void {
+    const e = this.exposureNow;
+    this.medium.glow.value = Math.min(1.5, 3.4 / e);
+    const dark = Math.min(1, Math.max(0, (e - 2.2) / 3.5));
+    // (a spot light takes no colour node in this renderer, so the water's toll on the way out is in its colour and reach)
+    this.lamp.intensity = this.lampOn ? (dark * dark * (3 - 2 * dark) * 21) / e : 0;
+  }
+
   private exposureAt(depth: number): number {
     if (depth <= 0) return 0.82;
     const e0 = this.medium.e0.value;
     const E = [e0.x, e0.y, e0.z];
     let luma = 0;
     for (let ch = 0; ch < 3; ch++) luma += LUMA[ch]! * ((WATER.scatter[ch]! * E[ch]! * Math.exp(-WATER.kd[ch]! * depth)) / WATER.c[ch]!);
-    return Math.min(16, Math.max(0.8, (0.2 / luma) ** 0.62));
+    // The eye opens as the light goes, but not all the way: the sea is let grow darker with depth (a little over a
+    // hundred metres for each fall to a third), so that the twilight is dim and the abyss is night, and a lamp matters.
+    return Math.min(16, Math.max(0.8, (0.17 * Math.exp(-depth / 105)) / luma));
   }
 
   /** Draw one frame. `dt` is seconds since the last, used only to ease the eye's adaptation. */
@@ -284,14 +323,26 @@ export class Stage {
     this.lineOn.value = Math.abs(depth) < 0.6 ? 1 : 0;
     this.shaftsOn.value = depth > -0.5 && depth < 95 ? 1 : 0;
     const target = this.exposureAt(depth);
+    this.band.value = 0.1 * Math.min(1, Math.max(0, depth / 40));
     this.exposureNow += (target - this.exposureNow) * Math.min(1, dt * 1.6);
     this.exposure.value = this.exposureNow;
+    this.adapt();
     // the floor in sight decides the depth the dancing light is focused for
     const floorDepth = -this.terrain.height(cam.position.x, cam.position.z);
     // (deeper than about ten metres the short waves have crossed and re-crossed their light; the web of bright
     // lines a diver knows from the shallows is kept by focusing no deeper than that)
     this.focus.value = Math.min(10, Math.max(2.5, Math.min(floorDepth, Math.max(depth, 0) + 6) * 0.5));
-    this.sun.position.copy(m.sunWater.value).multiplyScalar(400);
+    // the sun light stands over the ground ahead of the diver, moved a whole texel at a time so its shadows do not crawl
+    const ahead = 0.45 * SHADOW_SPAN;
+    const texel = this.quality.shadow > 0 ? (2 * SHADOW_SPAN) / this.quality.shadow : 1;
+    const fx = Math.round((cam.position.x + m.camForward.value.x * ahead) / texel) * texel;
+    const fz = Math.round((cam.position.z + m.camForward.value.z * ahead) / texel) * texel;
+    const fy = Math.round(Math.max(this.terrain.height(fx, fz), cam.position.y - 40) / 4) * 4;
+    this.sun.target.position.set(fx, fy, fz);
+    this.sun.position.copy(m.sunWater.value).multiplyScalar(350).add(this.sun.target.position);
+    this.sun.target.updateMatrixWorld();
+    // a shadow is sharp in the shallows and gone in the deep, where the light has been scattered from every side
+    if (this.quality.shadow > 0) this.sun.shadow.intensity = Math.min(1, Math.max(0, 1 - Math.max(-fy, 0) / 170)) * 0.92;
 
     this.surface.follow(cam);
     this.backdrop.follow(cam);
@@ -308,6 +359,8 @@ export class Stage {
   settle(): void {
     const here = this.surfaceAt(this.camera.position.x, this.camera.position.z);
     this.exposureNow = this.exposureAt(here.y - this.camera.position.y);
+    this.band.value = 0.1 * Math.min(1, Math.max(0, (here.y - this.camera.position.y) / 40));
+    this.adapt();
   }
   /** Build every floor square in reach now (a still picture cannot wait for them to arrive one a frame). */
   fillFloor(): void {

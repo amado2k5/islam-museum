@@ -1,14 +1,17 @@
 // DIVE's page: loads the compiled ocean, starts the stage and hands the frame loop to the layers.
 // (First light: the sea, the floor and a free camera. The records, the instruments and the words come next.)
 import { Terrain } from "./data/terrain";
-import type { WorldManifest } from "./data/types";
+import type { Chunk, WorldIndex, WorldManifest } from "./data/types";
 import { QUALITY, Stage, type Pose, type Tier } from "./view/stage";
+import { furnish } from "./view/gardens";
+import { Landmarks } from "./view/landmarks";
+import { Things } from "./view/things";
 
 interface Hook {
   ready: boolean;
   error?: string;
   stage?: Stage;
-  setPose(p: Partial<Pose> & { above?: number }): void;
+  setPose(p: Partial<Pose> & { above?: number }): Promise<void> | void;
   freeze(t: number | null): void;
   frame(): void;
   info(): unknown;
@@ -32,6 +35,29 @@ async function start(): Promise<void> {
   const terrain = new Terrain(world.seed, world.clusters);
   const tier = (query.get("q") as Tier | null) ?? "high";
   const stage = await Stage.create(canvas, terrain, { quality: QUALITY[tier] ?? QUALITY.high, seed: world.seed, comfort: query.has("comfort") });
+  const index = (await (await fetch(`${DATA}index.json`)).json()) as WorldIndex;
+  const sight = Math.min(190, stage.quality.reach * 0.45);
+  const recordNo = new Map(index.ids.map((id, i) => [id, i]));
+  const landmarks = new Landmarks(world.signatures, (id) => recordNo.get(id) ?? -1, stage.medium);
+  const things = new Things(index, stage.medium, sight, new Set(landmarks.list.map((l) => l.record).filter((i) => i >= 0)));
+  const { index: furniture, gardens } = furnish(world.clusters, terrain, world.seed);
+  const props = new Things(furniture, stage.medium, sight);
+  stage.scene.add(things.group, props.group, landmarks.group);
+  // the Stacks are shelved the first time the diver comes within sight of the great hall
+  const hall = world.signatures.find((s) => s.key === "great-hall");
+  let stacks: Promise<void> | null = null;
+  const shelve = (x: number, z: number): Promise<void> | null => {
+    if (!hall || stacks || Math.hypot(hall.p[0] - x, hall.p[2] - z) > 520) return stacks;
+    const keys = world.chunks.filter((c) => c.spines > 0).map((c) => c.key);
+    stacks = Promise.all(keys.map(async (k) => (await (await fetch(`${DATA}chunks/${k}.json`)).json()) as Chunk)).then((chunks) => landmarks.shelve(chunks.flatMap((c) => c.spines ?? [])));
+    return stacks;
+  };
+  const place = (): void => {
+    things.update(pose.x, pose.y, pose.z);
+    props.update(pose.x, pose.y, pose.z);
+    landmarks.update(pose.x, pose.y, pose.z, sight);
+    void shelve(pose.x, pose.z);
+  };
   const pose: Pose = { x: 0, y: -6, z: 60, yaw: 0, pitch: 0.2 };
   const num = (k: string, v: number) => (query.has(k) ? Number(query.get(k)) : v);
   pose.x = num("x", pose.x);
@@ -72,9 +98,11 @@ async function start(): Promise<void> {
     else stage.time = frozen;
     step(dt);
     stage.setPose(pose);
+    place();
     stage.render(dt);
   };
   stage.setPose(pose);
+  place();
   stage.fillFloor();
   stage.settle();
   window.__DV__ = {
@@ -86,12 +114,14 @@ async function start(): Promise<void> {
       const above = (p as { above?: number }).above;
       if (above !== undefined) { stage.time = frozen ?? stage.time; pose.y = stage.surfaceAt(pose.x, pose.z).y + above; }
       stage.setPose(pose);
+      place();
       stage.fillFloor();
       stage.settle();
+      return (shelve(pose.x, pose.z) ?? Promise.resolve()).then(() => place());
     },
     freeze: (t) => (frozen = t),
     frame: () => frame(performance.now()),
-    info: () => ({ ...stage.info(), pose, world: world.digest.slice(0, 16), records: world.counts.records }),
+    info: () => ({ ...stage.info(), pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   stage.renderer.setAnimationLoop((now: number) => {
     frame(now);

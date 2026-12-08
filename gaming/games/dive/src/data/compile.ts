@@ -211,7 +211,9 @@ export function compile(input: CompileInput): CompileOutput {
   const labelIn = (id: string, lang: Lang): [string, string | undefined] => {
     const e = entityOf(id);
     const slug = id.split("/")[1] ?? id;
-    return pickLabel(e?.label ?? stubOf(id)?.label, lang, slug, e?.names);
+    const [label, from] = pickLabel(e?.label ?? stubOf(id)?.label, lang, slug, e?.names);
+    // a name is not a sentence, but a mining slip has left a citation inside one or two: the name is shown without it
+    return [/\{cite:|\[\[|\]\]/.test(label) ? cleanText(label, () => undefined).text : label, from];
   };
   const texts = new Map<string, ChunkText>(); // `${lang}/${chunk}`
   const labels = new Map<Lang, Labels>();
@@ -367,11 +369,14 @@ export function compile(input: CompileInput): CompileOutput {
   // ---- index, route graph, manifest
   const chunkKeys = [...chunks.keys()].sort();
   const chunkNo = new Map(chunkKeys.map((k, i) => [k, i]));
-  const index: WorldIndex = { ids, pos: [], chunk: [], meta: [], chunks: chunkKeys };
+  const forms = [...new Set([...records.values()].map((r) => r.a))].sort();
+  const formNo = new Map(forms.map((f, i) => [f, i]));
+  const index: WorldIndex = { ids, pos: [], chunk: [], meta: [], chunks: chunkKeys, forms, form: [] };
   const no = new Map<string, number>();
   ids.forEach((id, i) => {
     no.set(id, i);
     const r = records.get(id)!;
+    index.form.push(formNo.get(r.a)!);
     index.pos.push(r.p[0], r.p[1], r.p[2]);
     index.chunk.push(chunkNo.get(chunkOf.get(id)!)!);
     index.meta.push(ECOS.indexOf(r.e) * 8 + r.t + (r.g ? 4 : 0));

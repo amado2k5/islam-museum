@@ -199,6 +199,24 @@ describe("the text a visitor reads", () => {
     expect(d.text).not.toMatch(/\[\[|\]\]|\{cite/);
     expect(d.cites).toEqual([[d.text.length - 1, "a-b", "p.2"]]);
   });
+  it("closes a citation its writer left open, and gives the swallowed sentence back to the text", () => {
+    // as in person/yazid-ibn-al-walid: the first mark is never closed, and the second is closed twice
+    const c = cleanText("He drew them near {cite:tarikh-khulafa p. 408-409, and he was called the Lesser {cite:muruj-al-dhahab p. 204}}, and he died.", () => undefined);
+    expect(c.text).toBe("He drew them near, and he was called the Lesser, and he died.");
+    expect(c.cites).toEqual([[17, "tarikh-khulafa", "p. 408-409"], [47, "muruj-al-dhahab", "p. 204"]]);
+    expect(c.broken).toBe(1);
+    const ar = cleanText("وقرب أصحاب غيلان {cite:tarikh-khulafa ص ٤٠٨، وكان يزيد أحول {cite:muruj p. 204}}.", () => undefined);
+    expect(ar.text).toBe("وقرب أصحاب غيلان، وكان يزيد أحول.");
+    expect(ar.cites.map((x) => [x[1], x[2]])).toEqual([["tarikh-khulafa", "ص ٤٠٨"], ["muruj", "p. 204"]]);
+    // a mark closed late by a stray brace, with no second mark inside it
+    const late = cleanText("It was built in that year {cite:yaqut-buldan p. 12, and the town grew round it until the river moved, as the geographers say}.", () => undefined);
+    expect(late.text).toBe("It was built in that year, and the town grew round it until the river moved, as the geographers say.");
+    expect(late.cites).toEqual([[25, "yaqut-buldan", "p. 12"]]);
+    // a translation that damaged the id of an open mark loses the citation, and nothing of the sentence
+    const tr = cleanText("yakınlaştırdı {cite:History-Khulafa-1434, s. 408-409. Yezid sağlam bir adamdı {cite:muruj p. 204}}.", () => undefined);
+    expect(tr.text).toBe("yakınlaştırdı. Yezid sağlam bir adamdı.");
+    expect(tr.cites.map((x) => x[1])).toEqual(["muruj"]);
+  });
   it("keeps Arabic text and its isolated parentheses exactly", () => {
     const raw = "وُلد في البصرة ⁦(العراق)⁩ {cite:ibn-khallikan ص ٩}.";
     const c = cleanText(raw, () => undefined);
@@ -367,7 +385,8 @@ describe("a compiled ocean", () => {
       const [key, r] = where.get(id)!;
       expect(index.chunks[index.chunk[i]!]).toBe(key);
       expect([index.pos[i * 3], index.pos[i * 3 + 1], index.pos[i * 3 + 2]]).toEqual(r.p);
-      expect(index.meta[i]).toBe(ECOS.indexOf(r.e) * 8 + r.t);
+      expect(index.meta[i]).toBe(ECOS.indexOf(r.e) * 8 + r.t + (r.g ? 4 : 0));
+      expect(index.forms[index.form[i]!]).toBe(r.a);
     });
   });
 });

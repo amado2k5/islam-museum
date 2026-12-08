@@ -267,9 +267,12 @@ export interface WorldIndex {
   pos: number[];
   /** chunk number of each id */
   chunk: number[];
-  /** eco number (ECOS order) * 8 + tier, of each id */
+  /** eco number (ECOS order) * 8 + tier (+ 4 for a wanted record), of each id */
   meta: number[];
   chunks: string[];
+  /** the drawn forms in use, and which one stands for each id: enough to raise the whole ocean before any chunk loads */
+  forms: string[];
+  form: number[];
 }
 /** Each label in the order of WorldIndex.ids; a pair when the label is a fallback in another language. */
 export type Labels = (string | [string, string])[];

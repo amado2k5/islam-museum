@@ -108,6 +108,7 @@ export class Floor {
         old.mesh.geometry.dispose();
       }
       const mesh = new THREE.Mesh(this.build(best.cx, best.cz, best.cells), this.material);
+      mesh.receiveShadow = true;
       mesh.matrixAutoUpdate = false;
       this.group.add(mesh);
       this.squares.set(k, { mesh, cells: best.cells });

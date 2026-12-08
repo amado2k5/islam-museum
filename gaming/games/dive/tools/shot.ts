@@ -52,6 +52,24 @@ export const VIEWS: Record<string, View> = {
   twilight: { x: -380, y: -112, z: 230, yaw: 240, pitch: -6 },
   archives: { x: 0, y: -216, z: -560, yaw: 0, pitch: -4 },
   abyss: { x: -560, y: -330, z: -322, yaw: 300, pitch: -8 },
+  // the seven landmarks, each from where a diver first makes it out
+  "rosette-reef": { x: 0, y: -41, z: 282, yaw: 180, pitch: -14 },
+  "round-city-gate": { x: 290.6, y: -66, z: 267.6, yaw: 79, pitch: 2 },
+  "round-city-hall": { x: 346, y: -62, z: 233.5, yaw: 124, pitch: 4 },
+  "andalus-gardens": { x: 643.1, y: -84.5, z: 148.5, yaw: 103, pitch: -6 },
+  "great-astrolabe": { x: 362, y: -79.5, z: -209, yaw: 60, pitch: 6 },
+  "great-hall": { x: 0, y: -214, z: -502, yaw: 0, pitch: 8 },
+  stacks: { x: 52, y: -223, z: -550, yaw: 120, pitch: 6 },
+  "compass-of-routes": { x: -370.7, y: -102.8, z: 214, yaw: 240, pitch: -24 },
+  "well-of-questions": { x: -533.5, y: -328.2, z: -308, yaw: 300, pitch: 6 },
+  // a field of records in each ecosystem: the densest cluster, seen from its uphill side
+  "garden-reef": { x: 189.1, y: -64.3, z: 451.7, yaw: 157, pitch: -7 },
+  "garden-city": { x: 844.9, y: -98.3, z: 508.4, yaw: 121, pitch: -7 },
+  "garden-inv": { x: 564.1, y: -101.3, z: -141.4, yaw: 76, pitch: -7 },
+  "garden-lib": { x: 230.4, y: -247.5, z: -715.5, yaw: 18, pitch: -7 },
+  "garden-trade": { x: -193.4, y: -106.5, z: 257.0, yaw: 217, pitch: -7 },
+  "garden-abyss": { x: -445.6, y: -327.3, z: -120.4, yaw: 285, pitch: -7 },
+  eras: { x: 0, y: -13, z: 0, yaw: 0, pitch: 4 },
 };
 
 const only = opt("only", "").split(",").filter(Boolean);
@@ -66,7 +84,7 @@ page.on("console", (m) => {
 });
 const t = Number(opt("t", "12"));
 await page.goto(`${served.base}/games/dive/index.html?q=${opt("q", "high")}&t=${t}&${opt("query", "")}`);
-type Hook = { ready?: boolean; error?: string; setPose(p: unknown): void; freeze(t: number | null): void; info(): unknown };
+type Hook = { ready?: boolean; error?: string; setPose(p: unknown): Promise<void> | void; freeze(t: number | null): void; info(): unknown };
 const hook = () => (window as unknown as { __DV__?: Hook }).__DV__;
 let failed = "";
 try {
@@ -90,7 +108,7 @@ for (const name of names) {
   await page.evaluate(([p, time]) => {
     const d = (window as unknown as { __DV__: Hook }).__DV__;
     d.freeze(time as number);
-    d.setPose(p);
+    return d.setPose(p);
   }, [{ x: v.x, y: v.y, z: v.z, yaw: v.yaw * deg, pitch: v.pitch * deg, ...(v.above !== undefined ? { above: v.above } : {}) }, v.t ?? t] as const);
   await page.waitForTimeout(900);
   await page.locator("#sea").screenshot({ path: resolve(out, `${name}.png`) });
