@@ -1,0 +1,70 @@
+id: quote/umar2-mend-their-afterlife
+class: quote
+label:
+  ar: أصلح لهم آخرتهم يصلح الله لهم دنياهم
+  en: Mend their Hereafter for them
+  ur: ان کی آخرت ان کے لیے سنوارو تو اللہ
+  fr: Réforme leur au-delà pour eux
+  es: Enmienda su otra vida para ellos
+  tr: Onların ahiretlerini ıslah
+  id: Perbaiki akhirat mereka
+summary:
+  ar: 'قول منسوب إلى عمر بن عبد العزيز: «أصلح لهم آخرتهم يصلح الله لهم دنياهم».'
+  en: 'A saying attributed to Umar ibn Abd al-Aziz: “Mend their Hereafter for them”.'
+  ur: 'عمر بن عبدالعزیز سے منسوب قول: «ان کی آخرت ان کے لیے سنوارو تو اللہ».'
+  fr: 'Parole attribuée à Umar ibn Abd al-Aziz : « Réforme leur au-delà pour eux ».'
+  es: 'Dicho atribuido a Úmar ibn Abd al-Aziz: «Enmienda su otra vida para ellos».'
+  tr: 'Ömer bin Abdülaziz atfedilen söz: “Onların ahiretlerini ıslah”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar bin Abdul Aziz: “Perbaiki akhirat mereka”.'
+text:
+  original:
+    lang: ar
+    text: أصلح لهم آخرتهم يصلح الله لهم دنياهم
+  translations:
+    en:
+      text: Mend their Hereafter for them and Allah will mend their worldly life for them
+      license: AI-GENERATED
+    ur:
+      text: ان کی آخرت ان کے لیے سنوارو تو اللہ ان کی دنیا ان کے لیے سنوار دے گا
+      license: AI-GENERATED
+    fr:
+      text: Réforme leur au-delà pour eux, et Allah réformera leur vie d'ici-bas
+      license: AI-GENERATED
+    es:
+      text: Enmienda su otra vida para ellos y Alá les enmendará su vida terrenal
+      license: AI-GENERATED
+    tr:
+      text: Onların ahiretlerini ıslah et ki Allah da dünyalarını ıslah etsin
+      license: AI-GENERATED
+    id:
+      text: Perbaiki akhirat mereka, niscaya Allah memperbaiki dunia mereka
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-abd-al-aziz
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/tarikh-umar-ibn-al-jawzi
+  - source/siyar-alam-nubala
+delivery:
+  mode: letter
+  occasion:
+    ar: من وصاياه لولاة الأمصار
+    en: From his instructions to his provincial governors
+attestations:
+- source: source/tarikh-umar-ibn-al-jawzi
+  locator: the letters and instructions of Umar ibn Abd al-Aziz
+  form: verbatim
+  excerpt: يصلح الله لهم دنياهم
+sources:
+- source/tarikh-umar-ibn-al-jawzi
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/tarikh-umar-ibn-al-jawzi — instructions to governors
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar2-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,68 @@
+id: quote/umar2-what-i-fear-most
+class: quote
+label:
+  ar: إن أخوف ما أخاف عليكم شهوة البطن والفرج
+  en: What I fear most for you is the appetite
+  ur: میں تمھارے بارے میں سب سے زیادہ پیٹ اور
+  fr: Ce que je crains le plus pour vous
+  es: Lo que más temo por vosotros es el apetito
+  tr: Sizin hakkınızda en çok korktuğum şey
+  id: Yang paling aku takutkan atas kalian adalah syahwat perut
+summary:
+  ar: 'قول منسوب إلى عمر بن عبد العزيز: «إن أخوف ما أخاف عليكم شهوة البطن والفرج».'
+  en: 'A saying attributed to Umar ibn Abd al-Aziz: “What I fear most for you is the appetite”.'
+  ur: 'عمر بن عبدالعزیز سے منسوب قول: «میں تمھارے بارے میں سب سے زیادہ پیٹ اور».'
+  fr: 'Parole attribuée à Umar ibn Abd al-Aziz : « Ce que je crains le plus pour vous ».'
+  es: 'Dicho atribuido a Úmar ibn Abd al-Aziz: «Lo que más temo por vosotros es el apetito».'
+  tr: 'Ömer bin Abdülaziz atfedilen söz: “Sizin hakkınızda en çok korktuğum şey”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar bin Abdul Aziz: “Yang paling aku takutkan atas kalian adalah syahwat perut”.'
+text:
+  original:
+    lang: ar
+    text: إن أخوف ما أخاف عليكم شهوة البطن والفرج
+  translations:
+    en:
+      text: What I fear most for you is the appetite of the belly and the private parts
+      license: AI-GENERATED
+    ur:
+      text: میں تمھارے بارے میں سب سے زیادہ پیٹ اور شرمگاہ کی خواہشات سے ڈرتا ہوں
+      license: AI-GENERATED
+    fr:
+      text: Ce que je crains le plus pour vous, c'est l'appétit du ventre et des parties intimes
+      license: AI-GENERATED
+    es:
+      text: Lo que más temo por vosotros es el apetito del vientre y de las partes íntimas
+      license: AI-GENERATED
+    tr:
+      text: Sizin hakkınızda en çok korktuğum şey, karın ve tenasül organı şehvetleridir
+      license: AI-GENERATED
+    id:
+      text: Yang paling aku takutkan atas kalian adalah syahwat perut dan kemaluan
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-abd-al-aziz
+  standing: traditional
+  confidence: high
+  rank: 3
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  occasion:
+    ar: من مواعظه في أهل دولته
+    en: From his admonitions to the people of his realm
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Umar ibn Abd al-Aziz
+  form: verbatim
+  excerpt: شهوة البطن والفرج
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — his admonitions
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar2-2026-12-07
+status:
+  review: draft

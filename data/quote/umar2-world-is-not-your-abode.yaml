@@ -1,0 +1,68 @@
+id: quote/umar2-world-is-not-your-abode
+class: quote
+label:
+  ar: إن الدنيا ليست بدار مقامكم ولا منزل قراركم
+  en: This world is not your lasting home nor the
+  ur: یہ دنیا تمھارا ہمیشہ کا ٹھکانہ اور مستقل منزل
+  fr: Ce monde n'est ni votre demeure permanente ni la
+  es: Este mundo no es vuestra morada permanente ni la
+  tr: Bu dünya sizin kalıcı yurdunuz ve yerleşeceğiniz menzil değildir
+  id: Dunia ini bukanlah tempat tinggal abadimu
+summary:
+  ar: 'قول منسوب إلى عمر بن عبد العزيز: «إن الدنيا ليست بدار مقامكم ولا منزل قراركم».'
+  en: 'A saying attributed to Umar ibn Abd al-Aziz: “This world is not your lasting home nor the”.'
+  ur: 'عمر بن عبدالعزیز سے منسوب قول: «یہ دنیا تمھارا ہمیشہ کا ٹھکانہ اور مستقل منزل».'
+  fr: 'Parole attribuée à Umar ibn Abd al-Aziz : « Ce monde n''est ni votre demeure permanente ni la ».'
+  es: 'Dicho atribuido a Úmar ibn Abd al-Aziz: «Este mundo no es vuestra morada permanente ni la».'
+  tr: 'Ömer bin Abdülaziz atfedilen söz: “Bu dünya sizin kalıcı yurdunuz ve yerleşeceğiniz menzil değildir”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar bin Abdul Aziz: “Dunia ini bukanlah tempat tinggal abadimu”.'
+text:
+  original:
+    lang: ar
+    text: إن الدنيا ليست بدار مقامكم ولا منزل قراركم
+  translations:
+    en:
+      text: This world is not your lasting home nor the dwelling where you will settle
+      license: AI-GENERATED
+    ur:
+      text: یہ دنیا تمھارا ہمیشہ کا ٹھکانہ اور مستقل منزل نہیں ہے
+      license: AI-GENERATED
+    fr:
+      text: Ce monde n'est ni votre demeure permanente ni la demeure où vous vous installerez
+      license: AI-GENERATED
+    es:
+      text: Este mundo no es vuestra morada permanente ni la morada en la que os estableceréis
+      license: AI-GENERATED
+    tr:
+      text: Bu dünya sizin kalıcı yurdunuz ve yerleşeceğiniz menzil değildir
+      license: AI-GENERATED
+    id:
+      text: Dunia ini bukanlah tempat tinggal abadimu dan bukan pula tempat menetapmu
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-abd-al-aziz
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/tarikh-umar-ibn-al-jawzi
+delivery:
+  mode: spoken
+  occasion:
+    ar: من خطبه في الناس
+    en: From his sermons to the people
+attestations:
+- source: source/tarikh-umar-ibn-al-jawzi
+  locator: the sermons and sayings of Umar ibn Abd al-Aziz
+  form: verbatim
+  excerpt: لا دار مقامكم ولا منزل قراركم
+sources:
+- source/tarikh-umar-ibn-al-jawzi
+provenance:
+  layer: own-research
+  source: source/tarikh-umar-ibn-al-jawzi — his sermons
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar2-2026-12-07
+status:
+  review: draft
