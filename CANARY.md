@@ -20,6 +20,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Three more work pages: Yaqut's Irshad al-Arib (conceived at twenty and fed to the end of his life), al-Maydani's Majma' al-Amthal (over six thousand proverbs, the days of the Arabs and the caliphs' sayings) and al-Dardir's al-Kharida al-Bahiyya (the Azhar creed poem).
 - Three work pages: al-Rammah's Kitab al-Furusiyya (the two Paris manuscripts and the pyrotechnics, with no firearm), Butrus al-Bustani's Muhit al-Muhit (the first modern Arabic-Arabic dictionary) and al-Tabrizi's Mishkat al-Masabih.
 - Three first pages: al-Qazwini's Aja'ib al-Makhluqat (the two halves of the cosmography), volume 1 of al-Tabari's Jami' al-Bayan in the Shakir edition, and Qadi Abu Bakr al-Jiri (who prayed over al-Hakim's funeral in 405).
 - Three more new records from deeper cited stubs: Abu Amr ibn Nujayd (from whom Abd al-Qahir al-Baghdadi heard), Abu Bakr al-Tusi (the Shafi'i jurist of Tus, al-Qushayri's teacher) and al-Quda'i (the Meccan traditionist al-Khatib met on hajj); Affan ibn Muslim's existing page gains the notice that Abu Dawud prayed over him.
