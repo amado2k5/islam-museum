@@ -347,7 +347,7 @@ export function capacity(p: Projection, tier: string): Capacity {
  */
 export const CLASS_PRIORITY = [
   "person", "work", "quote", "group", "concept", "period", "place", "polity", "event", "practice", "language", "journey", "invention",
-  "building", "object", "question", "exhibit", "job", "award", "sport", "course", "screen", "listing", "dataset", "media", "source", "passage",
+  "building", "object", "question", "exhibit", "job", "award", "sport", "course", "figure", "screen", "listing", "dataset", "media", "source", "passage",
 ];
 /** Relationship types given up first when the relationship limit is the one that binds. */
 export const LOW_PRIORITY_TYPES = ["MENTIONS", "ABOUT", "RELATED_TO"];
