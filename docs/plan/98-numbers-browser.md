@@ -276,3 +276,26 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   regenerated coverage, land batch 4 from `/tmp/numbers-batch4-staging/` (quoting already verified:
   hijri years are quoted strings), revalidate, commit. The browser workspace remains inaccessible
   ("workspace is not on screen") — Gemini tab closure and the ChatGPT round still pending on it.
+
+- 8 December 2026 (research continues during the chain) — while the gate chain runs, four
+  further batches were verified and staged in `/tmp` (never touching `data/` mid-build):
+  batch 6 — the mushaf counted upon itself, all programmatically reproducible over the frozen
+  Tanzil text: 82,378 words and 330,923 letters (imla'i, without opening basmalas), with the
+  classical counting transmissions of al-Dani's *al-Bayan* as variants (Ata' ibn Yasar's 77,439
+  words; five chained letter-counts from 321,250 to 323,671) — the museum's letter count lands
+  within two hundred of the Kuwaiti ministry's printed 330,733; the longest verse (al-Baqara 282,
+  551 letters, 145 words) and the shortest (nine two-letter verses: Ta-Ha, Ya-Sin and the seven
+  Ha-Mim openings) verified by enumeration; 14,877 distinct word-forms. Batch 7 — the wonders
+  corner: the name Allah 2,704 times with the clitic-inclusive methodology (standalone 2,153;
+  the popular 2,699 explicitly noted as methodologically irreproducible), 114 basmalas, the
+  command 'say' 333 times, the address 'O you who believe' 89 times. Batch 8 — places: the
+  Kaaba's height 12.95 m since Ibn al-Zubayr's rebuild with the historical variants (4.32
+  Abraham's, 8.64 Quraysh's) and the longest wall 12.04 m, sourced to the official measurements
+  via Saudipedia. Batch 9 — quran-today: KFQPC's 18m/year capacity as of 2018 with the 20m
+  variant as of 2023, translations in 78 languages, cumulative 361m copies as of 2018. Batch 10 —
+  seerah: the nine documented letters to the kings with Ibn Sa'd's six-envoys-of-one-day variant
+  and Ibn Hisham's own 'I forgot' as testimony to the transmission. New source records staged:
+  al-Bayan of al-Dani, the Sira of Ibn Hisham, two Saudipedia pages. All 21 staged files
+  YAML-validated; they land after the chain completes. Also discovered this morning: the first
+  chain attempt died silently when its background shell was killed at a session boundary — the
+  chain now runs detached under `nohup` (`/tmp/gate-chain-runner.sh`) and survives sessions.
