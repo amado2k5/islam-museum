@@ -1,0 +1,75 @@
+id: quote/zubayr-sword-was-not-sharp
+class: quote
+label:
+  ar: "وَاللَّهِ مَا كَانَ صَارِمًا، وَلَكِنِّي أَكْرَهْتُهُ"
+  en: "By God, it was not a sharp sword; but I disliked it"
+  ur: "اللہ کی قسم وہ تیز تلوار نہیں تھی؛ مگر میں اسے ناپسند کرتا تھا"
+  fr: "Par Dieu, ce n'était pas une épée affûtée ; mais je la détestais"
+  es: "Por Dios, no era una espada afilada; pero yo la detestaba"
+  tr: "Allah'a yemin ederim, keskin bir kılıç değildi; ama ben onu sevmezdim"
+  id: "Demi Allah, ia bukanlah pedang yang tajam; tetapi aku membencinya"
+summary:
+  ar: "الزبير بن العوام؛ أجاب هذا حين قيل له إن سيفه يوم أحد لم يكن صارما."
+  en: "Al-Zubayr ibn al-Awwam; he answered this when told his sword on Uhud was not sharp."
+  ur: "زبیر بن عوام نے یہ جواب دیا جب اسے کہا گیا کہ احد کے دن اس کی تلوار تیز نہیں تھی۔"
+  fr: "Az-Zubayr ibn al-'Awwâm ; il répondit ainsi quand on lui dit que son épée à Uhud n'était pas affûtée."
+  es: "Al-Zubayr ibn al-Awwam; respondió así cuando le dijeron que su espada en Uhud no era afilada."
+  tr: "Zübeyr bin Avvam; Uhud'daki kılıcının keskin olmadığı söylenince böyle cevap verdi."
+  id: "Zubair bin Awwam; ia menjawab demikian ketika dikatakan pedangnya di Uhud tidak tajam."
+text:
+  original:
+    lang: ar
+    text: "وَاللَّهِ مَا كَانَ صَارِمًا، وَلَكِنِّي أَكْرَهْتُهُ"
+  translations:
+    en:
+      text: "By God, it was not a sharp sword; but I disliked it"
+      license: AI-GENERATED
+    ur:
+      text: "اللہ کی قسم وہ تیز تلوار نہیں تھی؛ مگر میں اسے ناپسند کرتا تھا"
+      license: AI-GENERATED
+    fr:
+      text: "Par Dieu, ce n'était pas une épée affûtée ; mais je la détestais"
+      license: AI-GENERATED
+    es:
+      text: "Por Dios, no era una espada afilada; pero yo la detestaba"
+      license: AI-GENERATED
+    tr:
+      text: "Allah'a yemin ederim, keskin bir kılıç değildi; ama ben onu sevmezdim"
+      license: AI-GENERATED
+    id:
+      text: "Demi Allah, ia bukanlah pedang yang tajam; tetapi aku membencinya"
+      license: AI-GENERATED
+attributions:
+- entity: person/zubayr-ibn-al-awwam
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/ibn-hisham-saqqa-1955
+delivery:
+  mode: spoken
+  place: place/uhud
+  occasion:
+    ar: "بعد قتاله لياسر أخي مرحب يوم أحد، حين قيل له إن سيفه لم يكن صارما"
+    en: "After his duel with Yasir brother of Marhab on Uhud, when told his sword was not sharp"
+    ur: "احد کے دن یاسر، مرحب کے بھائی کے ساتھ لڑائی کے بعد، جب کہا گیا کہ اس کی تلوار تیز نہیں تھی"
+    fr: "Après son duel avec Yâsir frère de Marhab à Uhud, quand on lui dit que son épée n'était pas affûtée"
+    es: "Tras su duelo con Yasir hermano de Marhab en Uhud, cuando le dijeron que su espada no era afilada"
+    tr: "Uhud'da Mürreb'in kardeşi Yâsir ile düellosundan sonra, kılıcının keskin olmadığı söylenince"
+    id: "Setelah duelnya dengan Yasir saudara Marhab pada hari Uhud, ketika dikatakan pedangnya tidak tajam"
+attestations:
+- source: source/ibn-hisham-saqqa-1955
+  work: work/sira-ibn-ishaq-ibn-hisham
+  locator: "al-Sira al-Nabawiyya (Ibn Hisham), vol. 2 p. 334, account of Zubayr killing Yasir ibn Marhab"
+  form: verbatim
+  excerpt: "أن الزبير كان إذا قيل له: والله إن كان سيفك يومئذ لصارما عضبا, قال: والله ما كان صارما, ولكني أكرهته"
+sources:
+- source/ibn-hisham-saqqa-1955
+provenance:
+  layer: own-research
+  source: "source/ibn-hisham-saqqa-1955 — al-Sira al-Nabawiyya (Ibn Hisham), vol. 2 p. 334, account of Zubayr killing Yasir ibn Marhab, OpenITI completed text held locally on the harvest drive"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-zubayr-ibn-al-awwam-2026-12-08
+status:
+  review: draft

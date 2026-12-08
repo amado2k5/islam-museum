@@ -1,0 +1,74 @@
+id: quote/zubayr-came-for-thrust-and-plague
+class: quote
+label:
+  ar: "إِنَّمَا جِئْنَا لِلطَّعْنِ وَالطَّاعُونِ"
+  en: "We only came for the thrust of the spear and for the plague"
+  ur: "ہم صرف وار اور طاعون کے لیے آئے ہیں"
+  fr: "Nous ne sommes venus que pour la lance et la peste"
+  es: "Solo vinimos por la estocada y la peste"
+  tr: "Biz sadece mızrağın saplanması ve veba için geldik"
+  id: "Kami hanya datang untuk tusukan tombak dan wabah"
+summary:
+  ar: "الزبير بن العوام؛ قال هذا حين بُعث إلى مصر فقيل له إن بها الطاعون."
+  en: "Al-Zubayr ibn al-Awwam; he said this when sent to Egypt and told there was plague there."
+  ur: "زبیر بن عوام نے کہا؛ جب اسے مصر بھیجا گیا اور اسے بتایا گیا کہ وہاں طاعون ہے۔"
+  fr: "Az-Zubayr ibn al-'Awwâm ; il le dit lorsqu'on l'envoya en Égypte et qu'on lui annonça la peste."
+  es: "Al-Zubayr ibn al-Awwam; lo dijo cuando fue enviado a Egipto y le dijeron que había peste."
+  tr: "Zübeyr bin Avvam; Mısır'a gönderildiğinde orada veba olduğunu öğrenince söyledi."
+  id: "Zubair bin Awwam; ia mengatakannya ketika dikirim ke Mesir dan diberitahu adanya wabah di sana."
+text:
+  original:
+    lang: ar
+    text: "إِنَّمَا جِئْنَا لِلطَّعْنِ وَالطَّاعُونِ"
+  translations:
+    en:
+      text: "We only came for the thrust of the spear and for the plague"
+      license: AI-GENERATED
+    ur:
+      text: "ہم صرف وار اور طاعون کے لیے آئے ہیں"
+      license: AI-GENERATED
+    fr:
+      text: "Nous ne sommes venus que pour la lance et la peste"
+      license: AI-GENERATED
+    es:
+      text: "Solo vinimos por la estocada y la peste"
+      license: AI-GENERATED
+    tr:
+      text: "Biz sadece mızrağın saplanması ve veba için geldik"
+      license: AI-GENERATED
+    id:
+      text: "Kami hanya datang untuk tusukan tombak dan wabah"
+      license: AI-GENERATED
+attributions:
+- entity: person/zubayr-ibn-al-awwam
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  place: place/misr
+  occasion:
+    ar: "في مصر، حين أُرسل إليها وقيل له إن بها الطاعون"
+    en: "In Egypt, when he was sent there and told of the plague"
+    ur: "مصر میں، جب اسے وہاں بھیجا گیا اور طاعون کی خبر ملی"
+    fr: "En Égypte, lorsqu'il y fut envoyé et qu'on lui parla de la peste"
+    es: "En Egipto, cuando fue enviado allí y le hablaron de la peste"
+    tr: "Mısır'da, oraya gönderildiğinde ve kendisine vebadan bahsedildiğinde"
+    id: "Di Mesir, ketika ia dikirim ke sana dan diberitahu tentang wabah"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  locator: "al-Tabaqat al-Kubra, vol. 3 p. 100, entry 54 (al-Zubayr ibn al-Awwam), hadith 3124"
+  form: verbatim
+  excerpt: "الزبير بعث إلى مصر, فقيل له: إن بها الطاعون, فقال: إنما جئنا للطعن والطاعون"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 3 p. 100, entry 54 (al-Zubayr ibn al-Awwam), hadith 3124, OpenITI completed text held locally on the harvest drive"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-zubayr-ibn-al-awwam-2026-12-08
+status:
+  review: draft
