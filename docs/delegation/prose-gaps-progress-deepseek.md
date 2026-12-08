@@ -236,3 +236,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-thin-7` (2 first pages).** Resumed after the round-limit pause; first thin-page batch from the restarted queue.
 - **8 Dec 2026, packet `deepseek-thin-8` (1 first page and 1 added sentence).** Closes the usable anchored leads and opens one more thin page.
 - **8 Dec 2026, packet `deepseek-fix-5` (1 page).** Rewrite of the mistranslated Asim ibn Thabit page.
+- **8 Dec 2026, packet `deepseek-new-1` (3 new records).** First new-records batch from the person-stub queue; each record is built from the fact and citation in its stub.
