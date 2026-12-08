@@ -274,3 +274,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-fix-10` (1 page).** Correction of the mistranslated Yazid ibn Hatim campaign page.
 - **8 Dec 2026, packet `deepseek-fix-11` (2 pages).** Corrections of the Rhodes and Uhud-farewell translations.
 - **8 Dec 2026, packet `deepseek-fix-12` (2 pages).** Corrections of the Khiwan and Sarajevo translations.
+- **8 Dec 2026, packet `deepseek-fix-13` (4 pages).** Corrections of the Yanbu, Safad, Tokat and Manisa translations.
