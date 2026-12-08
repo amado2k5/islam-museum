@@ -1,0 +1,69 @@
+id: quote/aisha-too-small-for-revelation
+class: quote
+label:
+  ar: والله ما كنت أظن أن ينزل الله في شأني
+  en: By Allah, I never thought Allah would send down
+  ur: اللہ کی قسم! میں نہیں سوچتی تھی کہ اللہ
+  fr: Par Allah, je ne pensais pas qu'Allah ferait descendre
+  es: Por Alá, no pensé que Alá fuera a revelar
+  tr: Allah'a yemin olsun
+  id: Demi Allah, aku tidak menyangka Allah akan menurunkan wahyu
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «والله ما كنت أظن أن ينزل الله في شأني».'
+  en: 'A saying attributed to Aisha: “By Allah, I never thought Allah would send down”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «اللہ کی قسم! میں نہیں سوچتی تھی کہ اللہ».'
+  fr: 'Parole attribuée à Aïcha : « Par Allah, je ne pensais pas qu''Allah ferait descendre ».'
+  es: 'Dicho atribuido a Aisha: «Por Alá, no pensé que Alá fuera a revelar».'
+  tr: 'Aişe''ye atfedilen söz: “Allah''a yemin olsun”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Demi Allah, aku tidak menyangka Allah akan menurunkan wahyu”.'
+text:
+  original:
+    lang: ar
+    text: والله ما كنت أظن أن ينزل الله في شأني وحياً يتلى، ولقد كنت أحقر شأني عند نفسي من أن يتكلم الله في بأمر يتلى
+  translations:
+    en:
+      text: By Allah, I never thought Allah would send down recited revelation about me; I held myself too lowly for Allah to speak of me in recited words
+      license: AI-GENERATED
+    ur:
+      text: اللہ کی قسم! میں نہیں سوچتی تھی کہ اللہ میرے معاملے میں تلاوت کی جانے والی وحی نازل کرے؛ میں اپنے نزدیک اپنی حیثیت اس سے کہیں چھوٹی سمجھتی تھی کہ اللہ میرے بارے میں ایسی بات فرمائے جو پڑھی جائے
+      license: AI-GENERATED
+    fr:
+      text: Par Allah, je ne pensais pas qu'Allah ferait descendre à mon sujet une révélation récitée ; je m'estimais trop insignifiante pour qu'Allah parlât de moi en parole récitée
+      license: AI-GENERATED
+    es:
+      text: Por Alá, no pensé que Alá fuera a revelar sobre mí una revelación recitada; me tenía en tan poco como para que Alá hablara de mí en palabra recitada
+      license: AI-GENERATED
+    tr:
+      text: Allah'a yemin olsun, benim hakkımda okunacak bir vahiy indirileceğini sanmazdım; kendimi, Allah'ın hakkımda okunacak söz indireceği kadar büyük görmezdim
+      license: AI-GENERATED
+    id:
+      text: Demi Allah, aku tidak menyangka Allah akan menurunkan wahyu yang dibaca tentangku; aku memandang diriku terlalu kecil untuk dibicarakan Allah dalam ayat yang dibaca
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 4
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: من حديثها في قصة الإفك
+    en: From her account of the slander affair
+attestations:
+- source: source/sahih-al-bukhari
+  locator: the long report of the slander (al-Ifk)
+  form: verbatim
+  excerpt: وحياً يتلى
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — Aisha's account of the slander affair
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

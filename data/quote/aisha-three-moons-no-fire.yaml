@@ -1,0 +1,69 @@
+id: quote/aisha-three-moons-no-fire
+class: quote
+label:
+  ar: إنا كنا ننظر إلى الهلال ثم الهلال ثم الهلال
+  en: We would watch for the new moon
+  ur: ہم ہلال کے بعد ہلال
+  fr: Nous guettions le croissant puis le croissant puis le
+  es: Aguardábamos el creciente tras el creciente tras el creciente
+  tr: Hilali, sonra hilali, sonra hilali gözlerdik — iki ayda
+  id: Kami menanti hilal
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «إنا كنا ننظر إلى الهلال ثم الهلال ثم الهلال».'
+  en: 'A saying attributed to Aisha: “We would watch for the new moon”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «ہم ہلال کے بعد ہلال».'
+  fr: 'Parole attribuée à Aïcha : « Nous guettions le croissant puis le croissant puis le ».'
+  es: 'Dicho atribuido a Aisha: «Aguardábamos el creciente tras el creciente tras el creciente».'
+  tr: 'Aişe''ye atfedilen söz: “Hilali, sonra hilali, sonra hilali gözlerdik — iki ayda”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Kami menanti hilal”.'
+text:
+  original:
+    lang: ar
+    text: إنا كنا ننظر إلى الهلال ثم الهلال ثم الهلال، ثلاثة أهلة في شهرين، وما أوقد في أبيات رسول الله نار
+  translations:
+    en:
+      text: We would watch for the new moon, then the next, then the next — three moons in two months — and no fire was kindled in the Messenger of Allah's rooms
+      license: AI-GENERATED
+    ur:
+      text: ہم ہلال کے بعد ہلال، پھر ہلال دیکھتے رہتے — دو مہینوں میں تین ہلال — اور رسول اللہ کے حجروں میں آگ نہیں جلائی جاتی تھی
+      license: AI-GENERATED
+    fr:
+      text: Nous guettions le croissant puis le croissant puis le croissant — trois croissants en deux mois — sans qu'un feu fût allumé dans les demeures du Messager d'Allah
+      license: AI-GENERATED
+    es:
+      text: Aguardábamos el creciente tras el creciente tras el creciente — tres lunas en dos meses — sin que se encendiera fuego en las moradas del Mensajero de Alá
+      license: AI-GENERATED
+    tr:
+      text: Hilali, sonra hilali, sonra hilali gözlerdik — iki ayda üç hilal — ve Resulullah'ın evlerinde ateş yakılmazdı
+      license: AI-GENERATED
+    id:
+      text: Kami menanti hilal, lalu hilal, lalu hilal — tiga hilal dalam dua bulan — dan tidak ada api yang dinyalakan di rumah-rumah Rasulullah
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: قولها لعروة بن الزبير في زمانة النبي
+    en: Her recollection to Urwa ibn al-Zubayr of the Prophet's household
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab al-Zuhd wa-l-Raqa'iq, the report to Urwa
+  form: verbatim
+  excerpt: ثلاثة أهلة في شهرين
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — Aisha's recollection to Urwa
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,69 @@
+id: quote/aisha-ordered-to-make-up-fasts
+class: quote
+label:
+  ar: كنا نحيض على عهد رسول الله فنؤمر بقضاء الصوم
+  en: We used to menstruate in the time of the
+  ur: ہم رسول اللہ کے عہد میں حیض آتی تھیں
+  fr: Nous avions nos règles à l'époque du Messager d'Allah
+  es: Menstruábamos en la época del Mensajero de Alá
+  tr: Resulullah döneminde hayız olurduk
+  id: Kami mengalami haid pada masa Rasulullah
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «كنا نحيض على عهد رسول الله فنؤمر بقضاء الصوم».'
+  en: 'A saying attributed to Aisha: “We used to menstruate in the time of the”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «ہم رسول اللہ کے عہد میں حیض آتی تھیں».'
+  fr: 'Parole attribuée à Aïcha : « Nous avions nos règles à l''époque du Messager d''Allah ».'
+  es: 'Dicho atribuido a Aisha: «Menstruábamos en la época del Mensajero de Alá».'
+  tr: 'Aişe''ye atfedilen söz: “Resulullah döneminde hayız olurduk”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Kami mengalami haid pada masa Rasulullah”.'
+text:
+  original:
+    lang: ar
+    text: كنا نحيض على عهد رسول الله فنؤمر بقضاء الصوم ولا نؤمر بقضاء الصلاة
+  translations:
+    en:
+      text: We used to menstruate in the time of the Messenger of Allah, and we were ordered to make up the fast but were not ordered to make up the prayer
+      license: AI-GENERATED
+    ur:
+      text: ہم رسول اللہ کے عہد میں حیض آتی تھیں تو ہمیں روزے کی قضا کا حکم دیا جاتا تھا لیکن نماز کی قضا کا حکم نہیں دیا جاتا تھا
+      license: AI-GENERATED
+    fr:
+      text: Nous avions nos règles à l'époque du Messager d'Allah ; il nous était ordonné d'accomplir les jeûnes manqués mais non les prières manquées
+      license: AI-GENERATED
+    es:
+      text: Menstruábamos en la época del Mensajero de Alá; se nos ordenaba recuperar el ayuno pero no se nos ordenaba recuperar la oración
+      license: AI-GENERATED
+    tr:
+      text: Resulullah döneminde hayız olurduk; orucu kaza etmemiz emredilirdi ama namazı kaza etmemiz emredilmezdi
+      license: AI-GENERATED
+    id:
+      text: Kami mengalami haid pada masa Rasulullah; kami diperintahkan mengqada puasa tetapi tidak diperintahkan mengqada salat
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 8
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: جوابها عن قضاء الحائض
+    en: Her answer on what menstruating women make up
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab al-Hayd, the report on making up acts of worship
+  form: verbatim
+  excerpt: فنؤمر بقضاء الصوم ولا نؤمر بقضاء الصلاة
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — Aisha on making up fasts, not prayers
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

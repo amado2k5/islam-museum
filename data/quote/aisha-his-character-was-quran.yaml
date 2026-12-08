@@ -1,0 +1,69 @@
+id: quote/aisha-his-character-was-quran
+class: quote
+label:
+  ar: كان خلقه القرآن
+  en: His character was the Qur'an
+  ur: اس کا اخلاق قرآن تھا
+  fr: Son caractère était le Coran
+  es: Su carácter era el Corán
+  tr: Onun ahlakı Kur'an'dı
+  id: Akhlaknya adalah Al-Qur'an
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «كان خلقه القرآن».'
+  en: 'A saying attributed to Aisha: “His character was the Qur''an”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «اس کا اخلاق قرآن تھا».'
+  fr: 'Parole attribuée à Aïcha : « Son caractère était le Coran ».'
+  es: 'Dicho atribuido a Aisha: «Su carácter era el Corán».'
+  tr: 'Aişe''ye atfedilen söz: “Onun ahlakı Kur''an''dı”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Akhlaknya adalah Al-Qur''an”.'
+text:
+  original:
+    lang: ar
+    text: كان خلقه القرآن
+  translations:
+    en:
+      text: His character was the Qur'an
+      license: AI-GENERATED
+    ur:
+      text: اس کا اخلاق قرآن تھا
+      license: AI-GENERATED
+    fr:
+      text: Son caractère était le Coran
+      license: AI-GENERATED
+    es:
+      text: Su carácter era el Corán
+      license: AI-GENERATED
+    tr:
+      text: Onun ahlakı Kur'an'dı
+      license: AI-GENERATED
+    id:
+      text: Akhlaknya adalah Al-Qur'an
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: جوابها لسعد بن هشام عن خلق النبي
+    en: Her answer to Sa'd ibn Hisham about the Prophet's character
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab Salat al-Musafirin, the report on the Prophet's character
+  form: verbatim
+  excerpt: كان خلقه القرآن
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — Aisha's answer on the Prophet's character
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft
