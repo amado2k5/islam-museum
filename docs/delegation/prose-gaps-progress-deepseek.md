@@ -246,3 +246,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-thin-10` (2 first pages).** Records with dated source notes and no page.
 - **8 Dec 2026, packet `deepseek-new-6` (4 new records).** Sixth new-records batch; two Umari brothers wired to their father and to Shihab al-Din.
 - **8 Dec 2026, packet `deepseek-new-7` (4 new records).** Seventh new-records batch; al-Dhuhli and al-Saymari wired to al-Daraqutni and al-Kulayni.
+- **8 Dec 2026, packet `deepseek-new-8` (3 new records and 1 enrichment).** Eighth new-records batch; the Affan stub turned out to be the existing `afan-ibn-muslim`, so the fact was added there.

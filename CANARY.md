@@ -20,6 +20,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Three more new records from deeper cited stubs: Abu Amr ibn Nujayd (from whom Abd al-Qahir al-Baghdadi heard), Abu Bakr al-Tusi (the Shafi'i jurist of Tus, al-Qushayri's teacher) and al-Quda'i (the Meccan traditionist al-Khatib met on hajj); Affan ibn Muslim's existing page gains the notice that Abu Dawud prayed over him.
 - Four more new records from deeper cited stubs: al-Hamidi (the Khwarazmshah's vizier for whom al-Tha'alibi wrote), al-Dhuhli (the qadi from whom al-Daraqutni heard in Syria), Abu Qirat al-Hasani (who prayed over al-Kulayni's funeral) and al-Saymari (who narrated from al-Kulayni).
 - Four more new records from deeper in the stub queue: the daughter of Mudad al-Jurhumi (Isma'il's wife and mother of his twelve sons), the two Umari brothers 'Ala' al-Din and Badr al-Din (sons of Muhyi al-Din and brothers of Shihab al-Din), and Abu Ahmad ibn Adi al-Jurjani (the hafiz from whom al-Khatib al-Baghdadi heard).
 - Two first pages from records with dated notes: Mehmed Rashid (the Ottoman historian and qadi, c. 1670–1735) and Ali ibn Umayya (the Qurashi killed at Badr beside his father).
