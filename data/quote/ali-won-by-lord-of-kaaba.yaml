@@ -1,0 +1,79 @@
+id: quote/ali-won-by-lord-of-kaaba
+class: quote
+label:
+  ar: فزت ورب الكعبة
+  en: I have triumphed
+  ur: میں کامیاب ہو گیا، کعبہ کے رب کی قسم
+  fr: J'ai triomphé, par le Seigneur de la Ka'ba
+  es: He triunfado, por el Señor de la Kaaba
+  tr: Kâbe'nin Rabbine andolsun kazandım
+  id: Aku menang, demi Tuhan Ka'bah
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «فزت ورب الكعبة».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “I have triumphed”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «میں کامیاب ہو گیا، کعبہ کے رب کی قسم».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « J''ai triomphé, par le Seigneur de la Ka''ba ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «He triunfado, por el Señor de la Kaaba».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “Kâbe''nin Rabbine andolsun kazandım”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Aku menang, demi Tuhan Ka''bah”.'
+text:
+  original:
+    lang: ar
+    text: فزت ورب الكعبة
+  translations:
+    en:
+      text: I have triumphed, by the Lord of the Ka'ba
+      license: AI-GENERATED
+    ur:
+      text: میں کامیاب ہو گیا، کعبہ کے رب کی قسم
+      license: AI-GENERATED
+    fr:
+      text: J'ai triomphé, par le Seigneur de la Ka'ba
+      license: AI-GENERATED
+    es:
+      text: He triunfado, por el Señor de la Kaaba
+      license: AI-GENERATED
+    tr:
+      text: Kâbe'nin Rabbine andolsun kazandım
+      license: AI-GENERATED
+    id:
+      text: Aku menang, demi Tuhan Ka'bah
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: high
+  rank: 5
+  sources:
+  - source/tarikh-al-tabari
+  - source/kamil-ibn-al-athir
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: spoken
+  date:
+    edtf: '0661'
+    hijri: '0040'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/kufa
+  occasion:
+    ar: قوله بعد أن ضربه ابن ملجم
+    en: His words after Ibn Muljim struck him
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 40 AH, the assassination of Ali
+  form: verbatim
+  excerpt: فزت ورب الكعبة
+sources:
+- source/tarikh-al-tabari
+- source/kamil-ibn-al-athir
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari, source/kamil-ibn-al-athir and source/al-bidaya-wal-nihaya — the assassination
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

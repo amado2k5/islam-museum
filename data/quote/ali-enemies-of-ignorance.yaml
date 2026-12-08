@@ -1,0 +1,70 @@
+id: quote/ali-enemies-of-ignorance
+class: quote
+label:
+  ar: الناس أعداء ما جهلوا
+  en: People are enemies of what they do not know
+  ur: لوگ اس چیز کے دشمن ہیں جسے وہ نہیں
+  fr: Les hommes sont ennemis de ce qu'ils ignorent
+  es: Los hombres son enemigos de lo que ignoran
+  tr: İnsanlar bilmedikleri şeye düşmandır
+  id: Manusia adalah musuh bagi apa yang tidak mereka ketahui
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «الناس أعداء ما جهلوا».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “People are enemies of what they do not know”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «لوگ اس چیز کے دشمن ہیں جسے وہ نہیں».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « Les hommes sont ennemis de ce qu''ils ignorent ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «Los hombres son enemigos de lo que ignoran».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “İnsanlar bilmedikleri şeye düşmandır”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Manusia adalah musuh bagi apa yang tidak mereka ketahui”.'
+text:
+  original:
+    lang: ar
+    text: الناس أعداء ما جهلوا
+  translations:
+    en:
+      text: People are enemies of what they do not know
+      license: AI-GENERATED
+    ur:
+      text: لوگ اس چیز کے دشمن ہیں جسے وہ نہیں جانتے
+      license: AI-GENERATED
+    fr:
+      text: Les hommes sont ennemis de ce qu'ils ignorent
+      license: AI-GENERATED
+    es:
+      text: Los hombres son enemigos de lo que ignoran
+      license: AI-GENERATED
+    tr:
+      text: İnsanlar bilmedikleri şeye düşmandır
+      license: AI-GENERATED
+    id:
+      text: Manusia adalah musuh bagi apa yang tidak mereka ketahui
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: medium
+  rank: 7
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+  - source/iqd-farid-jamaliyya-1913
+delivery:
+  mode: spoken
+  occasion:
+    ar: من كلماته الحكمية
+    en: From his transmitted aphorisms
+attestations:
+- source: source/tarikh-dimashq-ibn-asakir-fikr-1995
+  locator: sayings of Ali ibn Abi Talib
+  form: verbatim
+  excerpt: الناس أعداء ما جهلوا
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+- source/iqd-farid-jamaliyya-1913
+provenance:
+  layer: own-research
+  source: source/tarikh-dimashq-ibn-asakir-fikr-1995 and source/iqd-farid-jamaliyya-1913 — aphorisms of Ali
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

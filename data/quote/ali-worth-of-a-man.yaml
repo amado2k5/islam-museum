@@ -1,0 +1,70 @@
+id: quote/ali-worth-of-a-man
+class: quote
+label:
+  ar: قيمة كل امرئ ما يحسنه
+  en: A man's worth is what he does well
+  ur: ہر شخص کی قیمت وہ ہے جو وہ اچھا
+  fr: La valeur de chaque homme est ce qu'il sait
+  es: El valor de cada hombre es lo que sabe
+  tr: Herkesin değeri iyi yaptığı iş kadardır
+  id: Nilai seseorang adalah apa yang ia kuasai
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «قيمة كل امرئ ما يحسنه».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “A man''s worth is what he does well”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «ہر شخص کی قیمت وہ ہے جو وہ اچھا».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « La valeur de chaque homme est ce qu''il sait ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «El valor de cada hombre es lo que sabe».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “Herkesin değeri iyi yaptığı iş kadardır”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Nilai seseorang adalah apa yang ia kuasai”.'
+text:
+  original:
+    lang: ar
+    text: قيمة كل امرئ ما يحسنه
+  translations:
+    en:
+      text: A man's worth is what he does well
+      license: AI-GENERATED
+    ur:
+      text: ہر شخص کی قیمت وہ ہے جو وہ اچھا کرتا ہے
+      license: AI-GENERATED
+    fr:
+      text: La valeur de chaque homme est ce qu'il sait bien faire
+      license: AI-GENERATED
+    es:
+      text: El valor de cada hombre es lo que sabe hacer bien
+      license: AI-GENERATED
+    tr:
+      text: Herkesin değeri iyi yaptığı iş kadardır
+      license: AI-GENERATED
+    id:
+      text: Nilai seseorang adalah apa yang ia kuasai
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: medium
+  rank: 9
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+  - source/iqd-farid-jamaliyya-1913
+delivery:
+  mode: spoken
+  occasion:
+    ar: من كلماته الحكمية
+    en: From his transmitted aphorisms
+attestations:
+- source: source/tarikh-dimashq-ibn-asakir-fikr-1995
+  locator: sayings of Ali ibn Abi Talib
+  form: verbatim
+  excerpt: قيمة كل امرئ ما يحسنه
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+- source/iqd-farid-jamaliyya-1913
+provenance:
+  layer: own-research
+  source: source/tarikh-dimashq-ibn-asakir-fikr-1995 and source/iqd-farid-jamaliyya-1913 — aphorisms of Ali
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

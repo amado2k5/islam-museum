@@ -1,0 +1,80 @@
+id: quote/ali-word-of-truth
+class: quote
+label:
+  ar: كلمة حق أريد بها باطل
+  en: A word of truth by which falsehood is intended
+  ur: سچی بات جس سے باطل مراد لیا گیا
+  fr: Une parole de vérité par laquelle on vise le
+  es: Una palabra de verdad con la que se pretende
+  tr: Bununla batılın kastedildiği bir hak söz
+  id: Kata kebenaran yang dimaksudkan untuk kebatilan
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «كلمة حق أريد بها باطل».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “A word of truth by which falsehood is intended”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «سچی بات جس سے باطل مراد لیا گیا».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « Une parole de vérité par laquelle on vise le ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «Una palabra de verdad con la que se pretende».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “Bununla batılın kastedildiği bir hak söz”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Kata kebenaran yang dimaksudkan untuk kebatilan”.'
+text:
+  original:
+    lang: ar
+    text: كلمة حق أريد بها باطل
+  translations:
+    en:
+      text: A word of truth by which falsehood is intended
+      license: AI-GENERATED
+    ur:
+      text: سچی بات جس سے باطل مراد لیا گیا
+      license: AI-GENERATED
+    fr:
+      text: Une parole de vérité par laquelle on vise le mensonge
+      license: AI-GENERATED
+    es:
+      text: Una palabra de verdad con la que se pretende la falsedad
+      license: AI-GENERATED
+    tr:
+      text: Bununla batılın kastedildiği bir hak söz
+      license: AI-GENERATED
+    id:
+      text: Kata kebenaran yang dimaksudkan untuk kebatilan
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: high
+  rank: 3
+  sources:
+  - source/tarikh-al-tabari
+  - source/kamil-ibn-al-athir
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: spoken
+  date:
+    edtf: '0657'
+    hijri: '0037'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/kufa
+  event: event/arbitration-of-siffin
+  occasion:
+    ar: قوله في شعار «لا حكم إلا لله»
+    en: His verdict on the slogan “no judgement but Allah's” raised at the arbitration
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 37 AH, the arbitration at Siffin
+  form: verbatim
+  excerpt: كلمة حق أريد بها باطل
+sources:
+- source/tarikh-al-tabari
+- source/kamil-ibn-al-athir
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari, source/kamil-ibn-al-athir and source/al-bidaya-wal-nihaya — the arbitration
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

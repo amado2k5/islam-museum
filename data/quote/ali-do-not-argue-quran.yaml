@@ -1,0 +1,76 @@
+id: quote/ali-do-not-argue-quran
+class: quote
+label:
+  ar: لا تخاصمهم بالقرآن، فإن القرآن حمال ذو وجوه
+  en: Do not dispute with them by the Qur'an
+  ur: ان سے قرآن کے ذریعے جھگڑا نہ کرنا
+  fr: Ne les combats pas par le Coran
+  es: No les disputes mediante el Corán
+  tr: Onlarla Kur'an'la tartışma; çünkü Kur'an birçok yüzü olan hamaldır
+  id: Jangan mendebat mereka dengan Al-Qur'an
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «لا تخاصمهم بالقرآن، فإن القرآن حمال ذو وجوه».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “Do not dispute with them by the Qur''an”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «ان سے قرآن کے ذریعے جھگڑا نہ کرنا».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « Ne les combats pas par le Coran ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «No les disputes mediante el Corán».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “Onlarla Kur''an''la tartışma; çünkü Kur''an birçok yüzü olan hamaldır”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Jangan mendebat mereka dengan Al-Qur''an”.'
+text:
+  original:
+    lang: ar
+    text: لا تخاصمهم بالقرآن، فإن القرآن حمال ذو وجوه
+  translations:
+    en:
+      text: Do not dispute with them by the Qur'an, for the Qur'an bears many faces
+      license: AI-GENERATED
+    ur:
+      text: ان سے قرآن کے ذریعے جھگڑا نہ کرنا، کیونکہ قرآن کئی پہلوؤں کو اٹھاتا ہے
+      license: AI-GENERATED
+    fr:
+      text: Ne les combats pas par le Coran, car le Coran porte plusieurs faces
+      license: AI-GENERATED
+    es:
+      text: No les disputes mediante el Corán, pues el Corán admite varias caras
+      license: AI-GENERATED
+    tr:
+      text: Onlarla Kur'an'la tartışma; çünkü Kur'an birçok yüzü olan hamaldır
+      license: AI-GENERATED
+    id:
+      text: Jangan mendebat mereka dengan Al-Qur'an, karena Al-Qur'an memiliki banyak wajah
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: high
+  rank: 4
+  sources:
+  - source/sunan-abi-dawud
+delivery:
+  mode: conversation
+  date:
+    edtf: '0657'
+    hijri: '0037'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/kufa
+  event: event/arbitration-of-siffin
+  occasion:
+    ar: وصيته لابن عباس قبل محاورة الخوارج
+    en: His instruction to Ibn Abbas before the debate with the Khawarij
+attestations:
+- source: source/sunan-abi-dawud
+  locator: Kitab al-Adab, Ali's counsel to Ibn Abbas
+  form: verbatim
+  excerpt: إن القرآن حمال ذو وجوه
+sources:
+- source/sunan-abi-dawud
+provenance:
+  layer: own-research
+  source: source/sunan-abi-dawud — counsel to Ibn Abbas on arguing
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft
