@@ -259,13 +259,45 @@ describe("the shape of the ocean", () => {
       expect(sectorAt(Math.cos(a) * 800, Math.sin(a) * 800).blend).toBeCloseTo(0, 5);
     }
   });
+  it("keeps the reef a living floor: a garden eases its ground, a landmark levels only its court, the eras level nothing", () => {
+    // (the founder's correction of 8 December 2026: the seabed is not a display floor)
+    const garden = { key: "reef:t", e: "reef" as const, x: 60, z: 330, y: -30, r: 40, n: 3 };
+    const eased = new Terrain(5, [garden]);
+    const natural = baseHeight(60, 330, 5);
+    expect(eased.height(60, 330)).toBeCloseTo(natural + (garden.y - natural) * 0.55, 6);
+    expect(eased.height(60 + 80, 330)).toBe(baseHeight(140, 330, 5));
+    const court = { key: "sig:t", e: "reef" as const, x: 0, z: 340, y: -17, r: 95, n: 1 };
+    const levelled = new Terrain(5, [court]);
+    expect(levelled.height(0, 340)).toBeCloseTo(-17, 6);
+    expect(levelled.height(20, 350)).toBeCloseTo(-17, 6);
+    expect(levelled.height(0, 340 + 60)).toBe(baseHeight(0, 400, 5));
+    const eras = { key: "surface:eras", e: "surface" as const, x: 0, z: 0, y: -40, r: 96, n: 13 };
+    expect(new Terrain(5, [eras]).height(10, 10)).toBe(baseHeight(10, 10, 5));
+  });
+  it("gives the reef a terrace in the light, a fore-reef, a wall and relief at more than one scale", () => {
+    // the profile along the reef's own bearing, averaged across the slope so that one mound or groove does not decide it
+    const mean = (r: number) => { let sum = 0; for (let k = -10; k <= 10; k++) { const a = Math.PI / 2 + k * 0.012; sum += baseHeight(Math.cos(a) * r, Math.sin(a) * r, 5); } return sum / 21; };
+    // the flat lies in the light (the sun still has its red there) and well under the waves
+    expect(mean(300)).toBeGreaterThan(-15);
+    expect(mean(300)).toBeLessThan(-6);
+    // the crest is the shallowest ground of the reef
+    expect(mean(430)).toBeGreaterThan(mean(300));
+    expect(mean(500)).toBeLessThan(mean(400) - 4);
+    expect(mean(600)).toBeLessThan(mean(520) - 18);
+    // the terrace is not a plane: within a hundred metres of the rosette the ground rises and falls by metres
+    let lo = 0;
+    let hi = -1e9;
+    for (let x = -100; x <= 100; x += 2) for (let z = 240; z <= 440; z += 2) { const y = baseHeight(x, z, 5); lo = Math.min(lo, y); hi = Math.max(hi, y); }
+    expect(hi - lo).toBeGreaterThan(6);
+    expect(hi).toBeLessThanOrEqual(-3.5);
+  });
   it("levels the ground of a cluster and leaves the floor beyond it alone", () => {
-    const c = { key: "t", e: "reef" as const, x: 100, z: 600, y: -70, r: 40, n: 3 };
+    const c = { key: "t", e: "city" as const, x: 600, z: 340, y: -70, r: 40, n: 3 };
     const t = new Terrain(5, [c]);
-    expect(t.height(100, 600)).toBeCloseTo(-70, 6);
-    expect(t.height(100 + 30, 600)).toBeCloseTo(-70, 6);
-    expect(t.height(100 + 200, 600)).toBe(baseHeight(300, 600, 5));
-    const n = t.normal(100, 600);
+    expect(t.height(600, 340)).toBeCloseTo(-70, 6);
+    expect(t.height(600 + 30, 340)).toBeCloseTo(-70, 6);
+    expect(t.height(600 + 200, 340)).toBe(baseHeight(800, 340, 5));
+    const n = t.normal(600, 340);
     expect(n[1]).toBeCloseTo(1, 6);
     expect(Math.hypot(...n)).toBeCloseTo(1, 9);
   });

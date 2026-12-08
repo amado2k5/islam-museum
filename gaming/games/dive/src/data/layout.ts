@@ -41,7 +41,7 @@ export const SPACING = 3.6;
 export const clusterRadius = (n: number, weight = n) => 12 + SPACING * Math.sqrt(Math.max(n, weight));
 const FOOT: Record<0 | 1 | 2 | 3, number> = { 0: 1, 1: 2.4, 2: 3.6, 3: 0 };
 export const ERA_RING = 78;
-export const ERA_Y = -10;
+export const ERA_Y = -7.5;
 
 export function layout(groups: Group[], signatures: readonly SignatureSource[], seed: number, stopsOf: (journeyId: string) => string[]): Placed {
   const pos = new Map<string, Vec3>();

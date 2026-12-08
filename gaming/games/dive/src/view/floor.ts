@@ -5,16 +5,18 @@
 // ground that is drawn under it. Squares near the diver are finer than squares far away; each hangs a short skirt
 // below its edge so that no gap shows where a fine square meets a coarse one.
 import * as THREE from "three/webgpu";
-import { cameraPosition, cross, dFdx, dFdy, dot, float, mix, mx_fractal_noise_float, mx_noise_float, normalWorld, normalize, positionWorld, sin, smoothstep, transformNormalToView, vec3, vertexColor } from "three/tsl";
+import { attribute, cameraPosition, cross, dFdx, dFdy, dot, float, mix, mx_fractal_noise_float, mx_noise_float, normalWorld, normalize, positionWorld, sin, smoothstep, texture, transformNormalToView, vec2, vec3, vertexColor } from "three/tsl";
 import { CHUNK_SIZE } from "../data/compile";
 import { type Terrain, WORLD_RADIUS, sectorAt } from "../data/terrain";
 import type { Eco } from "../data/types";
+import type { Media } from "./media";
+import { luma, planar, reefGrowth, triplanar } from "./surfaces";
 import type { F, V3 } from "./tsl";
 
 /** The colour of the ground of each slope, before the water takes the red out of it. */
 const GROUND: Record<Eco, readonly [number, number, number]> = {
-  surface: [0.8, 0.74, 0.6],
-  reef: [0.82, 0.74, 0.58],
+  surface: [0.86, 0.81, 0.7],
+  reef: [0.86, 0.81, 0.7],
   city: [0.74, 0.68, 0.56],
   inv: [0.62, 0.6, 0.54],
   lib: [0.44, 0.47, 0.5],
@@ -33,7 +35,53 @@ export function bumped(normal: V3, world: V3, height: F): V3 {
   return normalize(normal.mul(det.abs()).sub(grad));
 }
 
-export function floorMaterial(): THREE.MeshStandardNodeMaterial {
+/** The photographs the ground is made of. */
+export const GROUND_PHOTOGRAPHS = ["aerial_beach_01", "shell_floor_01", "coral_mud_01"] as const;
+
+/**
+ * The floor in photographs: coral sand with its ripples, a skirt of shell and rubble where sand meets rock, and old
+ * reef limestone, pitted, with the pink crust of coralline algae and the olive turf that grow on it in the light.
+ * Where the ground is rock comes from the reef's own shape (data/terrain.ts reefRock) and from how steep it is.
+ */
+function photographedFloor(media: Media): THREE.MeshStandardNodeMaterial | undefined {
+  const sandP = media.pair("aerial_beach_01");
+  const rubbleP = media.pair("shell_floor_01");
+  const rockP = media.pair("coral_mud_01");
+  if (!sandP || !rubbleP || !rockP) return undefined;
+  const material = new THREE.MeshStandardNodeMaterial();
+  const p = positionWorld;
+  const n = normalWorld;
+  const near = smoothstep(46, 9, p.sub(cameraPosition).length());
+  const fine = mx_noise_float(p.mul(0.37));
+  const broad = mx_fractal_noise_float(p.mul(0.043), 3, 2, 0.5);
+  const raw = attribute("rock", "float").add(float(1).sub(n.y).mul(2.4)).add(fine.mul(0.1)).add(broad.mul(0.08));
+  const rock = smoothstep(0.4, 0.6, raw);
+  // sand: the photograph for its grain, a far wider reading of the same photograph so no two metres are alike
+  const s = planar(sandP, p.mul(0.52), n, 0.7);
+  const wide = luma(texture(sandP.c, vec2(p.x, p.z).mul(0.037).add(vec2(0.31, 0.17))).rgb).div(0.45);
+  const tint = vertexColor().rgb;
+  let sand: V3 = s.colour.div(0.45).mul(tint).mul(mix(float(1), wide, 0.55)).mul(broad.mul(0.1).add(0.97));
+  const rubble = planar(rubbleP, p.mul(0.61), n, 1);
+  const skirt = smoothstep(0.16, 0.38, raw).mul(float(1).sub(rock)).mul(fine.mul(0.5).add(0.75)).clamp(0, 1);
+  sand = mix(sand, rubble.colour.div(0.42).mul(tint).mul(0.78), skirt);
+  // ripples the waves leave: long ones a pace apart, and a hand's breadth between the small ones seen from close
+  const rows = sin(p.x.mul(5.6).add(p.z.mul(2.9)).add(broad.mul(7)).add(fine.mul(1.6))).mul(0.012);
+  const small = sin(p.x.mul(31).add(p.z.mul(17)).add(fine.mul(5)).add(broad.mul(11))).mul(0.0016);
+  const sandNormal = bumped(mix(s.normal, rubble.normal, skirt), p, rows.add(small).mul(near).mul(float(1).sub(skirt)));
+  // rock
+  const k = triplanar(rockP, p.mul(0.23), n, 1.15);
+  const stone = reefGrowth(k.colour.mul(vec3(1.06, 1.02, 0.96)), p, k.normal.y);
+  material.colorNode = mix(sand, stone, rock);
+  material.roughnessNode = mix(mix(s.rough, rubble.rough, skirt).mul(0.2).add(0.78), k.rough.mul(0.3).add(0.62), rock);
+  material.metalnessNode = float(0);
+  material.normalNode = transformNormalToView(normalize(mix(sandNormal, k.normal, rock)));
+  material.vertexColors = true;
+  return material;
+}
+
+export function floorMaterial(media?: Media): THREE.MeshStandardNodeMaterial {
+  const photographed = media ? photographedFloor(media) : undefined;
+  if (photographed) return photographed;
   const material = new THREE.MeshStandardNodeMaterial();
   const p = positionWorld;
   const steep = float(1).sub(normalWorld.y);
@@ -65,9 +113,11 @@ const key = (cx: number, cz: number) => `${cx},${cz}`;
 export class Floor {
   readonly group = new THREE.Group();
   private readonly squares = new Map<string, Square>();
-  private readonly material = floorMaterial();
+  private readonly material: THREE.MeshStandardNodeMaterial;
   /** `reach` is how many metres from the diver the floor is drawn. */
-  constructor(private readonly terrain: Terrain, private reach: number) {}
+  constructor(private readonly terrain: Terrain, private reach: number, media?: Media) {
+    this.material = floorMaterial(media);
+  }
 
   setReach(reach: number): void {
     this.reach = reach;
@@ -88,7 +138,8 @@ export class Floor {
         if (d > this.reach || Math.hypot(mx, mz) > WORLD_RADIUS + 420) continue;
         const k = key(cx, cz);
         wanted.add(k);
-        const cells = d < 60 ? 100 : d < 220 ? 50 : 25;
+        // a metre between samples under the diver, where a patch reef's flank and a groove's edge are read from close
+        const cells = d < 24 ? 200 : d < 90 ? 100 : d < 240 ? 50 : 25;
         const have = this.squares.get(k);
         if (have && have.cells >= cells) continue;
         pending++;
@@ -129,6 +180,7 @@ export class Floor {
     const positions = new Float32Array((n * n + ring) * 3);
     const normals = new Float32Array((n * n + ring) * 3);
     const colours = new Float32Array((n * n + ring) * 3);
+    const rock = new Float32Array(n * n + ring);
     let min = Infinity;
     let max = -Infinity;
     for (let j = 0; j < n; j++)
@@ -148,6 +200,7 @@ export class Floor {
         normals[o] = -dx / l;
         normals[o + 1] = (2 * step) / l;
         normals[o + 2] = -dz / l;
+        rock[j * n + i] = this.terrain.rock(x, z);
         const s = sectorAt(x, z);
         const a = Math.hypot(x, z) < 150 ? GROUND.surface : GROUND[s.main.eco];
         const b = GROUND[s.other.eco];
@@ -176,6 +229,7 @@ export class Floor {
       positions[o + 2] = positions[v * 3 + 2]!;
       normals.set(normals.subarray(v * 3, v * 3 + 3), o);
       colours.set(colours.subarray(v * 3, v * 3 + 3), o);
+      rock[n * n + e] = rock[v]!;
     });
     for (let e = 0; e < ring; e++) {
       const a = edge[e]!;
@@ -188,6 +242,7 @@ export class Floor {
     g.setAttribute("position", new THREE.BufferAttribute(positions, 3));
     g.setAttribute("normal", new THREE.BufferAttribute(normals, 3));
     g.setAttribute("color", new THREE.BufferAttribute(colours, 3));
+    g.setAttribute("rock", new THREE.BufferAttribute(rock, 1));
     g.setIndex(index);
     const centre = new THREE.Vector3(x0 + CHUNK_SIZE / 2, (min + max) / 2 - drop / 2, z0 + CHUNK_SIZE / 2);
     g.boundingSphere = new THREE.Sphere(centre, Math.hypot(CHUNK_SIZE * 0.71, (max - min) / 2 + drop));

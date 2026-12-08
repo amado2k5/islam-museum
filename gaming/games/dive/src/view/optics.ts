@@ -11,8 +11,11 @@
 //       scatter · E(d0) · (1 − exp(−(c − Kd·v.y) · s)) / (c − Kd·v.y)
 // Kd is the diffuse attenuation of daylight, c the beam attenuation, and Kd < c for every channel, so the last
 // expression is always finite: looking up the water is brighter, looking down it is darker, by the same rule.
-// The numbers are those of clear open-ocean water, eased so that a world four hundred metres deep stays readable
-// (the depth gauge of DIVE is symbolic; see data/terrain.ts).
+// The numbers are those of the clearest tropical water (a diver sees a reef wall forty metres off and makes out a
+// large shape at a hundred), with the loss of red eased: real water takes the red out of daylight within ten
+// metres, and a camera or an eye answers by rebalancing; DIVE does part of that in the water's own numbers and part
+// in the eye (view/stage.ts), so that a coral at twelve metres keeps its orange and the far water is still blue.
+// They are uniforms, so a test can put them to nothing and see what each one does to the picture.
 //
 // Written in the Three.js shading language (TSL), so the same source runs on WebGPU and on the WebGL 2 fallback.
 import * as THREE from "three/webgpu";
@@ -24,9 +27,9 @@ type Rgb = readonly [number, number, number];
 
 /** Per metre, red green blue. */
 export const WATER = {
-  kd: [0.082, 0.024, 0.0125] as Rgb,
-  c: [0.105, 0.058, 0.044] as Rgb,
-  scatter: [0.0003, 0.00175, 0.0031] as Rgb,
+  kd: [0.055, 0.021, 0.0135] as Rgb,
+  c: [0.1, 0.036, 0.028] as Rgb,
+  scatter: [0.0003, 0.0016, 0.0021] as Rgb,
 };
 export const IOR = 1.333;
 export const AIR_HAZE = 0.00011;
@@ -59,9 +62,9 @@ export class Medium {
   readonly near = uniform(0.1);
   /** radians a pixel spans */
   readonly pixelAngle = uniform(0.001);
-  readonly kd = vec3(...WATER.kd);
-  readonly c = vec3(...WATER.c);
-  readonly scatter = vec3(...WATER.scatter);
+  readonly kd = uniform(new THREE.Vector3(...WATER.kd));
+  readonly c = uniform(new THREE.Vector3(...WATER.c));
+  readonly scatter = uniform(new THREE.Vector3(...WATER.scatter));
   /** how strongly the shafts and the dancing light show: 0 for the comfort setting */
   readonly shimmer = uniform(1);
   /** how bright a lit thing (a lantern's flame) is drawn: the stage lowers it as the eye opens to the dark */

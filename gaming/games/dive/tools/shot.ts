@@ -1,6 +1,7 @@
 // Takes still pictures of DIVE in real Chrome, on this machine's GPU, from named viewpoints.
 //
 //   npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high] [--w 1920] [--h 1080] [--t 12] [--query "comfort=1"]
+//       [--pose "name=x,y,z,yaw,pitch;..."] [--seq 8:250] [--fps]
 //
 // Each viewpoint is a camera pose and a moment of sea time; the page's own test hook (window.__DV__) sets them, so
 // a picture can be taken again later and compared. Nothing is drawn by this tool: it only photographs the page.
@@ -69,11 +70,49 @@ export const VIEWS: Record<string, View> = {
   "garden-lib": { x: 230.4, y: -247.5, z: -715.5, yaw: 18, pitch: -7 },
   "garden-trade": { x: -193.4, y: -106.5, z: 257.0, yaw: 217, pitch: -7 },
   "garden-abyss": { x: -445.6, y: -327.3, z: -120.4, yaw: 285, pitch: -7 },
-  eras: { x: 0, y: -13, z: 0, yaw: 0, pitch: 4 },
+  eras: { x: 0, y: -9, z: 0, yaw: 0, pitch: 4 },
+  // the vertical slice: the Rosette Reef, from arrival to the wall
+  // the vertical slice: the Rosette Reef and its court, at the three distances
+  "slice-arrival": { x: 7, y: -8.4, z: 363, yaw: 339, pitch: 1 },
+  "slice-court": { x: 2.5, y: -8.4, z: 351.5, yaw: 354, pitch: -2 },
+  "slice-court-through": { x: 0, y: -9.3, z: 337.5, yaw: 180, pitch: 4 },
+  "slice-dado": { x: -3, y: -9.6, z: 336.5, yaw: 0, pitch: 2 },
+  "slice-cornice": { x: -1, y: -7.9, z: 338.4, yaw: 5, pitch: 26 },
+  "slice-capital": { x: 3.4, y: -8.1, z: 345.5, yaw: 36, pitch: -8 },
+  "slice-head": { x: 6, y: -8.2, z: 268.5, yaw: 180, pitch: -22 },
+  "slice-head-close": { x: 6, y: -9, z: 271.6, yaw: 180, pitch: -28 },
+  "slice-crest": { x: 10, y: -5.2, z: 418, yaw: 180, pitch: -16 },
+  "slice-meadow": { x: -30, y: -9.5, z: 300, yaw: 200, pitch: -18 },
+  "slice-channel": { x: 40, y: -8.5, z: 296, yaw: 215, pitch: -2 },
+  "slice-up-sun": { x: 0, y: -8, z: 352, yaw: 138, pitch: 45 },
+  "slice-forereef": { x: 20, y: -8, z: 462, yaw: 180, pitch: -12 },
+  "slice-wall": { x: 14, y: -29, z: 588, yaw: 345, pitch: 2 },
+  // the close-up test: what a diver sees from a few metres. A thing that only looks well from far away is not finished.
+  "close-gate": { x: 302.4, y: -70.5, z: 265.4, yaw: 79, pitch: 8 },
+  "close-hall-door": { x: 0, y: -219, z: -534, yaw: 0, pitch: 8 },
+  "close-arcade": { x: 677.3, y: -88, z: 133.8, yaw: 13, pitch: 3 },
+  "close-path": { x: 664, y: -88.5, z: 153.3, yaw: 103, pitch: -10 },
+  "close-shelves": { x: 58.9, y: -224.5, z: -546, yaw: 120, pitch: 4 },
+  "close-astrolabe": { x: 384.5, y: -77.5, z: -222, yaw: 60, pitch: 4 },
+  "close-coral": { x: 0, y: -53.5, z: 293, yaw: 180, pitch: -12 },
+  "close-lantern": { x: 187.5, y: -65.3, z: 481.8, yaw: 144, pitch: -12 },
+  "close-compass": { x: -404, y: -119.5, z: 233, yaw: 240, pitch: -8 },
+  "close-well": { x: -557, y: -333.5, z: -321.5, yaw: 300, pitch: 4 },
 };
 
+// --pose "name=x,y,z,yaw,pitch;other=..." adds viewpoints for one run, without writing them into this file
+for (const part of opt("pose", "").split(";").filter(Boolean)) {
+  const [name, numbers] = part.split("=");
+  const [x, y, z, yaw, pitch] = (numbers ?? "").split(",").map(Number);
+  if (!name || [x, y, z, yaw, pitch].some((n) => n === undefined || Number.isNaN(n))) throw new Error(`--pose wants name=x,y,z,yaw,pitch, got ${part}`);
+  VIEWS[name] = { x: x!, y: y!, z: z!, yaw: yaw!, pitch: pitch! };
+}
 const only = opt("only", "").split(",").filter(Boolean);
 const names = only.length ? only : Object.keys(VIEWS);
+// --seq 8:250 after each still lets the sea run and takes that many more pictures, that many milliseconds apart:
+// a sequence of the same view in motion. --fps measures how many frames the page draws in two seconds of running.
+const [seqCount, seqGap] = opt("seq", "0:250").split(":").map(Number);
+const measure = args.includes("--fps");
 const served = await serveWorkspace();
 const browser = await chromium.launch({ channel: "chrome", headless: false, args: [`--window-size=${w},${h + 90}`, "--window-position=0,0", "--force-device-scale-factor=1", "--enable-unsafe-webgpu", "--ignore-gpu-blocklist"] });
 const page = await (await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1 })).newPage();
@@ -102,6 +141,14 @@ if (failed) {
   process.exit(1);
 }
 const report: Record<string, unknown> = {};
+// what these pictures were taken with: the graphics adapter the browser gave the page, and the page's own settings
+const machine = await page.evaluate(async () => {
+  const gpu = (navigator as unknown as { gpu?: { requestAdapter(): Promise<{ info?: Record<string, unknown>; isFallbackAdapter?: boolean } | null> } }).gpu;
+  const adapter = gpu ? await gpu.requestAdapter() : null;
+  const info = adapter?.info ?? {};
+  const canvas = document.getElementById("sea") as HTMLCanvasElement;
+  return { webgpu: !!gpu, adapter: adapter ? { vendor: info.vendor, architecture: info.architecture, device: info.device, description: info.description, fallback: adapter.isFallbackAdapter ?? info.isFallbackAdapter ?? false } : null, devicePixelRatio, canvas: [canvas.width, canvas.height], css: [canvas.clientWidth, canvas.clientHeight], userAgent: navigator.userAgent.replace(/\s*\(.*?\)/, "") };
+});
 for (const name of names) {
   const v = VIEWS[name];
   if (!v) throw new Error(`no viewpoint named ${name}`);
@@ -113,8 +160,20 @@ for (const name of names) {
   await page.waitForTimeout(900);
   await page.locator("#sea").screenshot({ path: resolve(out, `${name}.png`) });
   report[name] = await page.evaluate(() => (window as unknown as { __DV__: Hook }).__DV__.info());
+  if (seqCount || measure) {
+    await page.evaluate(() => (window as unknown as { __DV__: Hook }).__DV__.freeze(null));
+    for (let i = 1; i <= (seqCount ?? 0); i++) {
+      await page.waitForTimeout(seqGap ?? 250);
+      await page.locator("#sea").screenshot({ path: resolve(out, `${name}.${String(i).padStart(2, "0")}.png`) });
+    }
+    if (measure) {
+      // (given as text: a function with a name in it is rewritten by the tool that runs this file, and the page does not know the helper)
+      const frames = (await page.evaluate("new Promise((done) => { let n = 0; const t0 = performance.now(); function tick() { n++; if (performance.now() - t0 < 2000) requestAnimationFrame(tick); else done((n * 1000) / (performance.now() - t0)); } requestAnimationFrame(tick); })")) as number;
+      (report[name] as Record<string, unknown>).framesPerSecond = Number(frames.toFixed(1));
+    }
+  }
 }
-writeFileSync(resolve(out, "report.json"), `${JSON.stringify({ taken: new Date().toISOString(), size: [w, h], views: report, errors: [...new Set(errors)].slice(0, 40) }, null, 1)}\n`);
+writeFileSync(resolve(out, "report.json"), `${JSON.stringify({ taken: new Date().toISOString(), size: [w, h], tier: opt("q", "high"), machine, views: report, errors: [...new Set(errors)].slice(0, 40) }, null, 1)}\n`);
 await browser.close();
 await served.close();
 console.log(JSON.stringify({ out, views: names.length, errors: [...new Set(errors)].slice(0, 12) }, null, 1));

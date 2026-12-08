@@ -13,7 +13,8 @@ import { Fn, Loop, dot, exp, float, getViewPosition, interleavedGradientNoise, m
 import { bloom } from "three/addons/tsl/display/BloomNode.js";
 import type { Terrain } from "../data/terrain";
 import { Floor } from "./floor";
-import { Medium, WATER, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
+import type { Media } from "./media";
+import { Medium, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
 import { Caustics, RippleCascade, causticColour, causticLight } from "./sea";
 import { Backdrop, SeaSurface } from "./surface";
 import type { F, V3 } from "./tsl";
@@ -51,6 +52,8 @@ export interface StageOptions {
   seed: number;
   /** still water effects for people who are unwell with motion: no shafts, no dancing light, a calmer sea */
   comfort: boolean;
+  /** the photographs and scans, when the page found them */
+  media?: Media;
 }
 export interface Pose {
   x: number;
@@ -93,6 +96,14 @@ export class Stage {
   private readonly shaftsOn = uniform(1);
   private readonly lineOn = uniform(0);
   private readonly band = uniform(0);
+  /** the eye's white balance: it leans against the colour of the light at this depth, part of the way */
+  private readonly balance = uniform(new THREE.Vector3(1, 1, 1));
+  /** the angle one pixel of the picture covers, radians */
+  private readonly pixel = uniform(0.001);
+  /** false until the white balance has been set once; after that it is eased */
+  private settled = false;
+  private readonly waterFill = new THREE.AmbientLight(0xffffff, 1);
+  private readonly bounce = new THREE.HemisphereLight(0x000000, 0xffffff, 1);
   private exposureNow = 1;
   /** the diver may put the lamp out */
   lampOn = true;
@@ -114,14 +125,16 @@ export class Stage {
     this.caustics = new Caustics(this.sea, this.ripples[0].texture, q.caustic, q.causticGrid, m.time, this.focus);
     this.surface = new SeaSurface(this.sea, m, [this.ripples[0].texture, this.ripples[1].texture], { rings: q.rings, spokes: q.spokes, cloud: q.cloud });
     this.backdrop = new Backdrop(m, q.cloud);
-    this.floor = new Floor(terrain, q.reach);
+    this.floor = new Floor(terrain, q.reach, options.media);
     this.scene.add(this.backdrop.mesh, this.surface.mesh, this.floor.group);
 
     // ---- light. Under water the sun comes from where refraction puts it, dimmed and coloured by the depth it has
     // crossed, and gathered into bright lines by the waves; the rest of the sky arrives as soft light from above.
     const depth: F = max(positionWorld.y.negate(), 0);
     const sunPath = depth.div(m.sunWater.y);
-    const sunHere: V3 = m.sunColor.mul(0.96).mul(exp(m.kd.mul(sunPath).negate())).mul(causticColour(m, this.caustics.texture, q.caustic, positionWorld, depth));
+    // (the pattern is softened by the size of a pixel where it falls, so far ground does not sparkle)
+    const pixelHere: F = positionWorld.sub(m.eye).length().mul(this.pixel).mul(2.2);
+    const sunHere: V3 = m.sunColor.mul(0.96).mul(exp(m.kd.mul(sunPath).negate())).mul(causticColour(m, this.caustics.texture, q.caustic, positionWorld, depth, pixelHere));
     (this.sun as unknown as { colorNode: V3 }).colorNode = sunHere;
     this.sun.target.position.set(0, 0, 0);
     if (q.shadow > 0) {
@@ -146,11 +159,14 @@ export class Stage {
     const skyHere: V3 = mix(m.skyZenith, m.skyHorizon, 0.4).mul(2.2).mul(daylight(m, depth));
     (skyLight as unknown as { colorNode: V3 }).colorNode = skyHere;
     this.scene.add(skyLight);
-    // light that has been down and come back: the floor and the water itself throw a little upward
-    const upLight = new THREE.HemisphereLight(0x000000, 0xffffff, 1);
-    (upLight as unknown as { colorNode: V3 }).colorNode = vec3(0, 0, 0);
-    upLight.groundColor.setRGB(0.012, 0.03, 0.045);
-    this.scene.add(upLight);
+    // The water is a light of its own: what it scatters arrives from every side, blue, and fills the shade that the
+    // warm sun leaves. A surface in a uniform glow L receives π·L.
+    const waterHere: V3 = m.scatter.mul(m.e0).div(m.c).mul(daylight(m, depth)).mul(Math.PI * 0.8);
+    (this.waterFill as unknown as { colorNode: V3 }).colorNode = waterHere;
+    this.scene.add(this.waterFill);
+    // light that has been down and come back: pale sand throws a third of the daylight upward, warm, into the
+    // undersides of ledges, arches and coral tables (set each frame from the depth of the floor below the diver)
+    this.scene.add(this.bounce);
     this.lamp.intensity = 0;
     this.lamp.position.set(0.25, -0.2, 0.1);
     this.lamp.target.position.set(0, -0.15, -10);
@@ -231,7 +247,7 @@ export class Stage {
       lit = max(lit.add(shafts()), vec3(0, 0, 0));
     }
 
-    lit = lit.mul(this.exposure);
+    lit = lit.mul(this.balance).mul(this.exposure);
     // The light left in deep water is a narrow band near 475 nm, which a screen can only show as its blue with about
     // a tenth as much green: without this the deep is the flat blue of a screen and not of the sea.
     lit = vec3(lit.x, lit.y.add(lit.z.mul(this.band)), lit.z);
@@ -296,15 +312,47 @@ export class Stage {
     this.lamp.intensity = this.lampOn ? (dark * dark * (3 - 2 * dark) * 21) / e : 0;
   }
 
-  private exposureAt(depth: number): number {
+  private exposureAt(depth: number, floorDepth = 1e9): number {
     if (depth <= 0) return 0.82;
-    const e0 = this.medium.e0.value;
-    const E = [e0.x, e0.y, e0.z];
-    let luma = 0;
-    for (let ch = 0; ch < 3; ch++) luma += LUMA[ch]! * ((WATER.scatter[ch]! * E[ch]! * Math.exp(-WATER.kd[ch]! * depth)) / WATER.c[ch]!);
+    const m = this.medium;
+    const e0 = m.e0.value.toArray();
+    const kd = m.kd.value.toArray();
+    const c = m.c.value.toArray();
+    const sc = m.scatter.value.toArray();
+    const bal = this.balanceAt(depth, floorDepth);
+    let water = 0;
+    let floor = 0;
+    for (let ch = 0; ch < 3; ch++) {
+      water += LUMA[ch]! * bal[ch]! * ((sc[ch]! * e0[ch]! * Math.exp(-kd[ch]! * depth)) / c[ch]!);
+      // a sunlit surface of middling albedo on the floor below, seen through the water between
+      floor += LUMA[ch]! * bal[ch]! * ((0.42 * e0[ch]! * Math.exp(-kd[ch]! * floorDepth)) / Math.PI) * Math.exp(-c[ch]! * Math.max(0, floorDepth - depth) * 0.6);
+    }
     // The eye opens as the light goes, but not all the way: the sea is let grow darker with depth (a little over a
     // hundred metres for each fall to a third), so that the twilight is dim and the abyss is night, and a lamp matters.
-    return Math.min(16, Math.max(0.8, (0.17 * Math.exp(-depth / 105)) / luma));
+    const forWater = Math.min(16, Math.max(0.8, (0.17 * Math.exp(-depth / 105)) / Math.max(water, 1e-6)));
+    // Over a bright floor it is the floor the eye sets itself by, or sunlit sand burns out to white.
+    const near = Math.exp(-Math.max(0, floorDepth - depth) / 22);
+    const forFloor = 0.4 / Math.max(floor, 1e-6);
+    return Math.min(forWater, forWater + (forFloor - forWater) * near);
+  }
+  /**
+   * The gains of the eye's white balance: green held, red raised and blue lowered as the water takes the red.
+   * An eye (and a diver's camera) takes for white the light on what it is looking at. Over a floor that is near,
+   * that is the daylight at the floor's depth, seen through a few metres of water; in open water it is the light at
+   * the eye's own depth. The correction is nearly whole in the shallows and half by sixty metres, so the deep keeps
+   * its blue. It was measured before it was chosen: with the correction made for the eye's depth alone, sand twenty
+   * metres off on the reef had a seventh of the red it had of green.
+   */
+  private balanceAt(depth: number, floorDepth = 1e9): [number, number, number] {
+    const kd = this.medium.kd.value;
+    const c = this.medium.c.value;
+    const d = Math.max(0, depth);
+    const near = Math.exp(-Math.max(0, floorDepth - d) / 25);
+    const ref = d + Math.max(0, Math.min(floorDepth, 400) - d) * near;
+    const t = Math.min(1, Math.max(0, (ref - 12) / 48));
+    const whole = 0.8 - 0.4 * t * t * (3 - 2 * t);
+    const through = 2.5 * near;
+    return [Math.min(3, Math.exp(((kd.x - kd.y) * ref + (c.x - c.y) * through) * whole)), 1, Math.exp(((kd.z - kd.y) * ref + (c.z - c.y) * through) * whole)];
   }
 
   /** Draw one frame. `dt` is seconds since the last, used only to ease the eye's adaptation. */
@@ -322,13 +370,25 @@ export class Stage {
     // the line of the water crosses the lens only while the camera is within its own height of the surface
     this.lineOn.value = Math.abs(depth) < 0.6 ? 1 : 0;
     this.shaftsOn.value = depth > -0.5 && depth < 95 ? 1 : 0;
-    const target = this.exposureAt(depth);
-    this.band.value = 0.1 * Math.min(1, Math.max(0, depth / 40));
+    const floorDepth = here.y - this.terrain.height(cam.position.x, cam.position.z);
+    const target = this.exposureAt(depth, floorDepth);
+    const bal = this.balanceAt(depth, floorDepth);
+    // eased like the exposure, so the colour of the sea does not jump as the floor falls away under the diver
+    const ease = this.settled ? Math.min(1, dt * 1.6) : 1;
+    this.balance.value.set(this.balance.value.x + (bal[0] - this.balance.value.x) * ease, 1, this.balance.value.z + (bal[2] - this.balance.value.z) * ease);
+    this.settled = true;
+    this.pixel.value = (cam.fov * Math.PI) / 180 / Math.max(1, this.renderer.domElement.height);
+    // the sand's answer to the daylight that reaches it: about a third comes back, the colour of the sand
+    const e0 = m.e0.value;
+    const kd = m.kd.value;
+    const fd = Math.max(0, floorDepth);
+    const up = 0.3 * Math.exp(-Math.max(0, floorDepth - Math.max(depth, 0)) * 0.03);
+    this.bounce.groundColor.setRGB(0.86 * e0.x * Math.exp(-kd.x * fd) * up, 0.8 * e0.y * Math.exp(-kd.y * fd) * up, 0.66 * e0.z * Math.exp(-kd.z * fd) * up);
+    this.band.value = 0.1 * Math.min(1, Math.max(0, (depth - 40) / 60));
     this.exposureNow += (target - this.exposureNow) * Math.min(1, dt * 1.6);
     this.exposure.value = this.exposureNow;
     this.adapt();
     // the floor in sight decides the depth the dancing light is focused for
-    const floorDepth = -this.terrain.height(cam.position.x, cam.position.z);
     // (deeper than about ten metres the short waves have crossed and re-crossed their light; the web of bright
     // lines a diver knows from the shallows is kept by focusing no deeper than that)
     this.focus.value = Math.min(10, Math.max(2.5, Math.min(floorDepth, Math.max(depth, 0) + 6) * 0.5));
@@ -358,8 +418,9 @@ export class Stage {
   /** Jump the eye's adaptation to where it would settle: for a still picture taken at once. */
   settle(): void {
     const here = this.surfaceAt(this.camera.position.x, this.camera.position.z);
-    this.exposureNow = this.exposureAt(here.y - this.camera.position.y);
-    this.band.value = 0.1 * Math.min(1, Math.max(0, (here.y - this.camera.position.y) / 40));
+    this.settled = false;
+    this.exposureNow = this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z));
+    this.band.value = 0.1 * Math.min(1, Math.max(0, (here.y - this.camera.position.y - 40) / 60));
     this.adapt();
   }
   /** Build every floor square in reach now (a still picture cannot wait for them to arrive one a frame). */

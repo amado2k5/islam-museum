@@ -1,0 +1,212 @@
+// Many things of a few kinds, drawn by instancing, each at the level of detail its distance deserves.
+//
+// A kind is one shape in several finenesses (finest first) with one material. An item is one placing of a kind:
+// a matrix, a size, a colour and four numbers of its own for the material to read. Items arrive in cells (squares
+// of the map made when the diver nears them and dropped when the diver leaves); each time the diver has moved a few
+// metres every item in reach is given the fineness its apparent size calls for, and the instance buffers are
+// refilled. Nothing here knows what a rock or a coral is.
+import * as THREE from "three/webgpu";
+
+export interface Kind {
+  name: string;
+  /** finest first */
+  lods: THREE.BufferGeometry[];
+  material: THREE.Material;
+  /** how many of each fineness may be drawn at once */
+  capacity: number[];
+  /** an item is drawn at fineness i while (distance / size) is under near[i]; beyond the last it is not drawn */
+  near: number[];
+  /** which finenesses throw a shadow */
+  shadow?: boolean[];
+}
+export interface Item {
+  kind: number;
+  /** column-major, as THREE.Matrix4.elements */
+  matrix: Float32Array;
+  x: number;
+  y: number;
+  z: number;
+  /** the size the eye judges it by, metres */
+  size: number;
+  /** multiplies whatever the material draws */
+  colour?: readonly [number, number, number];
+  aux?: readonly [number, number, number, number];
+  /** a colour of its own for the material to use as it sees fit (the living tissue of a coral): attribute "tone" */
+  tone?: readonly [number, number, number];
+}
+
+/** A square's worth of items with the ball that holds them all, so a whole square can be passed over at once. */
+interface Cell {
+  items: Item[];
+  x: number;
+  y: number;
+  z: number;
+  r: number;
+}
+interface Slot {
+  mesh: THREE.InstancedMesh;
+  aux: THREE.InstancedBufferAttribute;
+  tone: THREE.InstancedBufferAttribute;
+  count: number;
+}
+
+export class Scatter {
+  readonly group = new THREE.Group();
+  private readonly slots: Slot[][] = [];
+  private readonly cells = new Map<string, Cell>();
+  private last = new THREE.Vector3(1e9, 1e9, 1e9);
+  private dirty = true;
+  /** how many items were drawn at each fineness at the last refill, for the page's own report */
+  drawn: number[] = [];
+  /**
+   * `step`: metres the diver moves before the finenesses are dealt again. `reach`: beyond this nothing is drawn.
+   * `hold`: an item is kept at its finer level until it is this much farther than where it would take it, so a
+   * diver hovering at a boundary does not see it flicker.
+   */
+  constructor(readonly kinds: readonly Kind[], private reach: number, private readonly step = 3) {
+    for (const k of kinds) {
+      const row: Slot[] = [];
+      k.lods.forEach((geometry, level) => {
+        const capacity = k.capacity[level] ?? k.capacity[k.capacity.length - 1] ?? 64;
+        const mesh = new THREE.InstancedMesh(geometry, k.material, capacity);
+        mesh.count = 0;
+        mesh.frustumCulled = false;
+        mesh.castShadow = k.shadow?.[level] ?? level < 2;
+        mesh.receiveShadow = true;
+        mesh.name = `${k.name}#${level}`;
+        mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+        mesh.setColorAt(0, new THREE.Color(1, 1, 1));
+        mesh.instanceColor!.setUsage(THREE.DynamicDrawUsage);
+        const aux = new THREE.InstancedBufferAttribute(new Float32Array(capacity * 4), 4);
+        aux.setUsage(THREE.DynamicDrawUsage);
+        // each fineness needs the attribute on its own geometry: a geometry shared between two meshes would share it
+        const own = geometry.clone();
+        own.setAttribute("aux", aux);
+        const tone = new THREE.InstancedBufferAttribute(new Float32Array(capacity * 3).fill(1), 3);
+        tone.setUsage(THREE.DynamicDrawUsage);
+        own.setAttribute("tone", tone);
+        mesh.geometry = own;
+        this.group.add(mesh);
+        row.push({ mesh, aux, tone, count: 0 });
+      });
+      this.slots.push(row);
+    }
+  }
+
+  setReach(reach: number): void {
+    this.reach = reach;
+    this.dirty = true;
+  }
+  has(cell: string): boolean {
+    return this.cells.has(cell);
+  }
+  keys(): IterableIterator<string> {
+    return this.cells.keys();
+  }
+  add(cell: string, items: Item[]): void {
+    let x = 0;
+    let y = 0;
+    let z = 0;
+    for (const i of items) {
+      x += i.x;
+      y += i.y;
+      z += i.z;
+    }
+    const n = Math.max(1, items.length);
+    x /= n;
+    y /= n;
+    z /= n;
+    let r = 0;
+    for (const i of items) r = Math.max(r, Math.hypot(i.x - x, i.y - y, i.z - z));
+    this.cells.set(cell, { items, x, y, z, r });
+    this.dirty = true;
+  }
+  remove(cell: string): void {
+    if (this.cells.delete(cell)) this.dirty = true;
+  }
+  get items(): number {
+    let n = 0;
+    for (const c of this.cells.values()) n += c.items.length;
+    return n;
+  }
+
+  /** Deal the finenesses again if the diver has moved or the cells have changed. Returns true when it did. */
+  update(x: number, y: number, z: number, force = false): boolean {
+    if (!force && !this.dirty && Math.hypot(x - this.last.x, y - this.last.y, z - this.last.z) < this.step) return false;
+    this.last.set(x, y, z);
+    this.dirty = false;
+    for (const row of this.slots) for (const s of row) s.count = 0;
+    const reach2 = this.reach * this.reach;
+    // the squares nearest first (not the items one by one: there may be a hundred thousand), so that when a
+    // fineness is full it is the far squares' items that are passed down
+    const order: { cell: Cell; d: number }[] = [];
+    for (const cell of this.cells.values()) {
+      const d = Math.hypot(cell.x - x, cell.y - y, cell.z - z) - cell.r;
+      if (d < this.reach) order.push({ cell, d });
+    }
+    order.sort((a, b) => a.d - b.d);
+    for (const { cell } of order)
+      for (const item of cell.items) {
+      const dx = item.x - x;
+      const dy = item.y - y;
+      const dz = item.z - z;
+      const d2 = dx * dx + dy * dy + dz * dz;
+      if (d2 > reach2) continue;
+      const kind = this.kinds[item.kind]!;
+      const row = this.slots[item.kind]!;
+      const ratio = Math.sqrt(d2) / Math.max(item.size, 0.05);
+      let level = 0;
+      while (level < kind.near.length && ratio > kind.near[level]!) level++;
+      if (level >= kind.near.length) continue;
+      level = Math.min(level, row.length - 1);
+      // a full fineness passes the item to the next coarser one
+      while (level < row.length && row[level]!.count >= row[level]!.mesh.instanceMatrix.count) level++;
+      if (level >= row.length) continue;
+      const slot = row[level]!;
+      const i = slot.count++;
+      slot.mesh.instanceMatrix.array.set(item.matrix, i * 16);
+      const c = item.colour;
+      const colours = slot.mesh.instanceColor!.array as Float32Array;
+      colours[i * 3] = c ? c[0] : 1;
+      colours[i * 3 + 1] = c ? c[1] : 1;
+      colours[i * 3 + 2] = c ? c[2] : 1;
+      const a = item.aux;
+      const aux = slot.aux.array as Float32Array;
+      aux[i * 4] = a ? a[0] : 0;
+      aux[i * 4 + 1] = a ? a[1] : 0;
+      aux[i * 4 + 2] = a ? a[2] : 0;
+      aux[i * 4 + 3] = a ? a[3] : 0;
+      const t = item.tone;
+      const tones = slot.tone.array as Float32Array;
+      tones[i * 3] = t ? t[0] : 1;
+      tones[i * 3 + 1] = t ? t[1] : 1;
+      tones[i * 3 + 2] = t ? t[2] : 1;
+    }
+    this.drawn = [];
+    for (const row of this.slots)
+      row.forEach((s, level) => {
+        s.mesh.count = s.count;
+        s.mesh.instanceMatrix.needsUpdate = true;
+        s.mesh.instanceColor!.needsUpdate = true;
+        s.aux.needsUpdate = true;
+        s.tone.needsUpdate = true;
+        this.drawn[level] = (this.drawn[level] ?? 0) + s.count;
+      });
+    return true;
+  }
+
+  dispose(): void {
+    for (const row of this.slots) for (const s of row) { s.mesh.geometry.dispose(); s.mesh.dispose(); }
+    this.cells.clear();
+  }
+}
+
+const M = new THREE.Matrix4();
+const Q = new THREE.Quaternion();
+const P = new THREE.Vector3();
+const S = new THREE.Vector3();
+/** The matrix of a placing: a position, a rotation and three scales. */
+export function placing(x: number, y: number, z: number, q: THREE.Quaternion, sx: number, sy: number, sz: number): Float32Array {
+  M.compose(P.set(x, y, z), Q.copy(q), S.set(sx, sy, sz));
+  return new Float32Array(M.elements);
+}

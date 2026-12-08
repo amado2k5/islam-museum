@@ -8,7 +8,7 @@
 //     where it stretches the floor is dim, and where it folds over itself the folds add. That is the geometry of
 //     real caustics, and the total light is conserved: the texture's mean is one.
 import * as THREE from "three/webgpu";
-import { cos, cross, dFdx, dFdy, float, log2, max, normalize, positionGeometry, sin, texture, uv, varying, vec2, vec3, vec4 } from "three/tsl";
+import { cos, cross, dFdx, dFdy, float, log2, max, mx_noise_float, normalize, positionGeometry, sin, texture, uv, varying, vec2, vec3, vec4 } from "three/tsl";
 import type { Medium } from "./optics";
 import type { F, V2, V3 } from "./tsl";
 import { CASCADE_TILE, TILE, type Ripple, type SeaState } from "./waves";
@@ -206,13 +206,20 @@ export function causticLight(m: Medium, caustic: THREE.Texture, size: number, wo
   const g = texture(caustic, causticEntry(m, world, depth)).level(causticLod(size, depth, extraBlur)).x;
   return g.sub(1).mul(causticKeep(m, depth)).add(1).max(0);
 }
-/** As causticLight, per colour: red bends a little less than blue, so the bright lines have faintly coloured edges. */
-export function causticColour(m: Medium, caustic: THREE.Texture, size: number, world: V3, depth: F): V3 {
+/**
+ * As causticLight, per colour: red bends a little less than blue, so the bright lines have faintly coloured edges.
+ * `blur` is a further softening in metres (the size of one pixel on the lit surface, so that far ground does not
+ * sparkle with a pattern too fine for the picture). The strength is not the same everywhere: as the longer waves
+ * pass, the light is gathered more over one stretch of floor and less over the next, in patches that drift.
+ */
+export function causticColour(m: Medium, caustic: THREE.Texture, size: number, world: V3, depth: F, blur: F | number = 0): V3 {
   const at = causticEntry(m, world, depth);
-  const lod = causticLod(size, depth, 0);
-  const fringe = vec2(0.0011, 0.0007).mul(depth.mul(0.05).add(0.6).clamp(0.6, 2));
+  const lod = causticLod(size, depth, blur);
+  const fringe = vec2(0.00042, 0.00027).mul(depth.mul(0.05).add(0.6).clamp(0.6, 2));
   const g = texture(caustic, at).level(lod).x;
   const r = texture(caustic, at.sub(fringe)).level(lod).x;
   const b = texture(caustic, at.add(fringe)).level(lod).x;
-  return vec3(r, g, b).sub(1).mul(causticKeep(m, depth)).add(1).max(0);
+  const drift = vec2(m.time.mul(0.9), m.time.mul(0.55));
+  const patches = mx_noise_float(vec3(world.x.add(drift.x).mul(0.045), world.z.add(drift.y).mul(0.045), m.time.mul(0.05))).mul(0.34).add(1);
+  return vec3(r, g, b).sub(1).mul(causticKeep(m, depth)).mul(patches).add(1).max(0);
 }

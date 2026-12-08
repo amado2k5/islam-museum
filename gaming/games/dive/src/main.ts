@@ -1,9 +1,14 @@
 // DIVE's page: loads the compiled ocean, starts the stage and hands the frame loop to the layers.
 // (First light: the sea, the floor and a free camera. The records, the instruments and the words come next.)
 import { Terrain } from "./data/terrain";
-import type { Chunk, WorldIndex, WorldManifest } from "./data/types";
+import { ECOS, type Chunk, type WorldIndex, type WorldManifest } from "./data/types";
+import { GROUND_PHOTOGRAPHS } from "./view/floor";
+import { Media } from "./view/media";
+import { Life } from "./view/life/life";
+import { Reef } from "./view/reef/reef";
 import { QUALITY, Stage, type Pose, type Tier } from "./view/stage";
 import { furnish } from "./view/gardens";
+import { Court } from "./view/court/court";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
 
@@ -34,15 +39,49 @@ async function start(): Promise<void> {
   const world = (await (await fetch(`${DATA}world.json`)).json()) as WorldManifest;
   const terrain = new Terrain(world.seed, world.clusters);
   const tier = (query.get("q") as Tier | null) ?? "high";
-  const stage = await Stage.create(canvas, terrain, { quality: QUALITY[tier] ?? QUALITY.high, seed: world.seed, comfort: query.has("comfort") });
+  const quality = QUALITY[tier] ?? QUALITY.high;
+  // the photographs and scans, when this host has them (?media=off draws the fallback on purpose)
+  const media = await Media.open(quality.tier === "ultra" || quality.tier === "high" ? "2k" : "1k", quality.tier === "mobile" ? 2 : 8, query.get("media") === "off" ? "about:blank/" : undefined);
+  if (quality.tier !== "mobile") await media.loadPairs(GROUND_PHOTOGRAPHS);
+  const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: query.has("comfort"), media });
   const index = (await (await fetch(`${DATA}index.json`)).json()) as WorldIndex;
   const sight = Math.min(190, stage.quality.reach * 0.45);
   const recordNo = new Map(index.ids.map((id, i) => [id, i]));
-  const landmarks = new Landmarks(world.signatures, (id) => recordNo.get(id) ?? -1, stage.medium);
-  const things = new Things(index, stage.medium, sight, new Set(landmarks.list.map((l) => l.record).filter((i) => i >= 0)));
-  const { index: furniture, gardens } = furnish(world.clusters, terrain, world.seed);
+  // The reef is the vertical slice: nothing of the first blockout stands in it. Its landmark, its records and its
+  // ground are made by the reef's own layers (view/reef/); the other slopes keep their first forms until the
+  // slice's standard is carried to them.
+  const reefNo = ECOS.indexOf("reef");
+  const surfaceNo = ECOS.indexOf("surface");
+  const inSlice = (i: number) => { const eco = Math.floor(index.meta[i]! / 8); return eco === reefNo || eco === surfaceNo; };
+  const landmarks = new Landmarks(world.signatures.filter((s) => s.e !== "reef"), (id) => recordNo.get(id) ?? -1, stage.medium);
+  const things = new Things(index, stage.medium, sight, new Set([...landmarks.list.map((l) => l.record).filter((i) => i >= 0), ...index.ids.map((_, i) => i).filter(inSlice)]));
+  const { index: furniture, gardens } = furnish(world.clusters.filter((c) => c.e !== "reef" && c.e !== "surface"), terrain, world.seed);
   const props = new Things(furniture, stage.medium, sight);
-  stage.scene.add(things.group, props.group, landmarks.group);
+  // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
+  const reef = await Reef.create(terrain, world.seed, media, stage.medium, {
+    rockReach: Math.min(130, stage.quality.reach * 0.4),
+    lifeReach: quality.tier === "ultra" || quality.tier === "high" ? 70 : 45,
+    clearings: world.signatures.filter((s) => s.e === "reef").map((s) => ({ x: s.p[0], z: s.p[2], r: 12.5 })),
+    corals: query.get("corals") !== "off",
+  });
+  // the reef's landmark: the Court of Patterns, where the clearing was kept
+  const courtAt = world.signatures.find((s) => s.key === "rosette-reef");
+  const court = courtAt && query.get("court") !== "off" ? await Court.create(terrain, media.flagship ? media : undefined, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed, quality.tier === "mobile" ? 1024 : 2048) : undefined;
+  if (court) {
+    stage.scene.add(court.group);
+    reef.settle(court.footings(world.seed));
+  }
+  // the animals: they are told where the rock is, and which rocks are homes (?life=off leaves the sea empty of them)
+  const life = query.get("life") === "off" ? undefined : await Life.create({
+    terrain,
+    seed: world.seed,
+    medium: stage.medium,
+    quality: stage.quality,
+    obstacles: (x, z, r) => reef.near(x, z, r).map((p) => ({ x: p.item.x, y: p.item.y, z: p.item.z, r: p.item.size * 0.5 })),
+    homes: (x, z, r) => reef.near(x, z, r).filter((p) => p.cover >= 0.85 && p.wide >= 3).map((p) => ({ x: p.item.x, y: p.top, z: p.item.z, r: p.wide * 0.5, kind: p.kind })),
+  });
+  stage.scene.add(things.group, props.group, landmarks.group, reef.group);
+  if (life) stage.scene.add(life.group);
   // the Stacks are shelved the first time the diver comes within sight of the great hall
   const hall = world.signatures.find((s) => s.key === "great-hall");
   let stacks: Promise<void> | null = null;
@@ -56,15 +95,23 @@ async function start(): Promise<void> {
     things.update(pose.x, pose.y, pose.z);
     props.update(pose.x, pose.y, pose.z);
     landmarks.update(pose.x, pose.y, pose.z, sight);
+    reef.update(pose.x, pose.y, pose.z);
     void shelve(pose.x, pose.z);
   };
-  const pose: Pose = { x: 0, y: -6, z: 60, yaw: 0, pitch: 0.2 };
+  // a visitor arrives over the reef terrace, looking down the slope toward the court of the Rosette Reef
+  const pose: Pose = { x: 7, y: -8.4, z: 363, yaw: -0.36, pitch: 0.02 };
   const num = (k: string, v: number) => (query.has(k) ? Number(query.get(k)) : v);
   pose.x = num("x", pose.x);
   pose.y = num("y", pose.y);
   pose.z = num("z", pose.z);
-  pose.yaw = (num("yaw", 0) * Math.PI) / 180;
-  pose.pitch = (num("pitch", 12) * Math.PI) / 180;
+  pose.yaw = (num("yaw", 180) * Math.PI) / 180;
+  pose.pitch = (num("pitch", -6) * Math.PI) / 180;
+  // for telling causes apart (never for a picture that is shown as the game): ?water=clear takes the water's
+  // absorption and scattering away, ?water=noscatter only its own light, ?water=noloss only the loss of daylight
+  const water = query.get("water");
+  if (water === "clear") { stage.medium.kd.value.set(0, 0, 0); stage.medium.c.value.set(1e-5, 1e-5, 1e-5); stage.medium.scatter.value.set(0, 0, 0); }
+  if (water === "noscatter") stage.medium.scatter.value.set(0, 0, 0);
+  if (water === "noloss") stage.medium.kd.value.set(0, 0, 0);
   let frozen: number | null = query.has("t") ? Number(query.get("t")) : null;
   let last = performance.now();
   const keys = new Set<string>();
@@ -99,6 +146,8 @@ async function start(): Promise<void> {
     step(dt);
     stage.setPose(pose);
     place();
+    const cp = Math.cos(pose.pitch);
+    life?.update(frozen === null ? dt : 0, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
     stage.render(dt);
   };
   stage.setPose(pose);
@@ -119,9 +168,12 @@ async function start(): Promise<void> {
       stage.settle();
       return (shelve(pose.x, pose.z) ?? Promise.resolve()).then(() => place());
     },
-    freeze: (t) => (frozen = t),
+    freeze: (t) => {
+      frozen = t;
+      last = performance.now();
+    },
     frame: () => frame(performance.now()),
-    info: () => ({ ...stage.info(), pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
+    info: () => ({ ...stage.info(), media: media.describe(), reef: reef.info(), court: court?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   stage.renderer.setAnimationLoop((now: number) => {
     frame(now);
