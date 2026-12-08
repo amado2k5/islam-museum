@@ -1,0 +1,70 @@
+id: quote/ibn-taymiyya-whoever-wronged-me-free
+class: quote
+label:
+  ar: من آذاني فهو في حل، أنا لا أنتصر لنفسي
+  en: Whoever harms me is absolved — I do not
+  ur: جس نے مجھے تکلیف دی وہ معاف ہے —
+  fr: Quiconque me nuit est absous — je ne me
+  es: Quien me perjudique queda absuelto — no me vengo
+  tr: Bana eziyet eden helaldir — ben kendim için intikam
+  id: Siapa pun yang menyakitiku
+summary:
+  ar: 'قول منسوب إلى تقي الدين ابن تيمية: «من آذاني فهو في حل، أنا لا أنتصر لنفسي».'
+  en: 'A saying attributed to Taqi al-Din ibn Taymiyya: “Whoever harms me is absolved — I do not”.'
+  ur: 'تقی الدین ابن تیمیہ سے منسوب قول: «جس نے مجھے تکلیف دی وہ معاف ہے —».'
+  fr: 'Parole attribuée à Taqi al-Din ibn Taymiyya : « Quiconque me nuit est absous — je ne me ».'
+  es: 'Dicho atribuido a Taqui al-Din ibn Taimiya: «Quien me perjudique queda absuelto — no me vengo».'
+  tr: 'Takiyyüddin İbn Teymiyye atfedilen söz: “Bana eziyet eden helaldir — ben kendim için intikam”.'
+  id: 'Perkataan yang dinisbahkan kepada Taqiuddin Ibnu Taimiyah: “Siapa pun yang menyakitiku”.'
+text:
+  original:
+    lang: ar
+    text: من آذاني فهو في حل، أنا لا أنتصر لنفسي
+  translations:
+    en:
+      text: Whoever harms me is absolved — I do not avenge myself
+      license: AI-GENERATED
+    ur:
+      text: جس نے مجھے تکلیف دی وہ معاف ہے — میں اپنے لیے انتقام نہیں لیتا
+      license: AI-GENERATED
+    fr:
+      text: Quiconque me nuit est absous — je ne me venge pas pour moi-même
+      license: AI-GENERATED
+    es:
+      text: Quien me perjudique queda absuelto — no me vengo por mí mismo
+      license: AI-GENERATED
+    tr:
+      text: Bana eziyet eden helaldir — ben kendim için intikam almam
+      license: AI-GENERATED
+    id:
+      text: Siapa pun yang menyakitiku, ia bebas — aku tidak membela diriku
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-taymiyya
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/al-bidaya-wal-nihaya
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  occasion:
+    ar: عفوه عمن آذاه من خصومه
+    en: His pardon of those who had wronged him
+attestations:
+- source: source/al-bidaya-wal-nihaya
+  locator: the biography of Ibn Taymiyya
+  form: verbatim
+  excerpt: أنا لا أنتصر لنفسي
+sources:
+- source/al-bidaya-wal-nihaya
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/al-bidaya-wal-nihaya — his pardon
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-taymiyya-2026-12-07
+status:
+  review: draft

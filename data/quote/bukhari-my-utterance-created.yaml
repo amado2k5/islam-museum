@@ -1,0 +1,69 @@
+id: quote/bukhari-my-utterance-created
+class: quote
+label:
+  ar: لفظي بالقرآن مخلوق
+  en: My utterance of the Qur'an is created
+  ur: قرآن کا میرا تلفظ مخلوق ہے
+  fr: Ma récitation du Coran est créée
+  es: Mi recitación del Corán es creada
+  tr: Kur'an'ı telaffuzum mahlûktur
+  id: Lafazku atas Al-Qur'an adalah makhluk
+summary:
+  ar: 'قول منسوب إلى محمد بن إسماعيل البخاري: «لفظي بالقرآن مخلوق».'
+  en: 'A saying attributed to Muhammad ibn Isma''il al-Bukhari: “My utterance of the Qur''an is created”.'
+  ur: 'محمد بن اسماعیل بخاری سے منسوب قول: «قرآن کا میرا تلفظ مخلوق ہے».'
+  fr: 'Parole attribuée à Muhammad ibn Isma''il al-Bukhari : « Ma récitation du Coran est créée ».'
+  es: 'Dicho atribuido a Muhammad ibn Isma''il al-Bujari: «Mi recitación del Corán es creada».'
+  tr: 'Muhammed bin İsmail el-Buhari atfedilen söz: “Kur''an''ı telaffuzum mahlûktur”.'
+  id: 'Perkataan yang dinisbahkan kepada Muhammad bin Isma''il al-Bukhari: “Lafazku atas Al-Qur''an adalah makhluk”.'
+text:
+  original:
+    lang: ar
+    text: لفظي بالقرآن مخلوق
+  translations:
+    en:
+      text: My utterance of the Qur'an is created
+      license: AI-GENERATED
+    ur:
+      text: قرآن کا میرا تلفظ مخلوق ہے
+      license: AI-GENERATED
+    fr:
+      text: Ma récitation du Coran est créée
+      license: AI-GENERATED
+    es:
+      text: Mi recitación del Corán es creada
+      license: AI-GENERATED
+    tr:
+      text: Kur'an'ı telaffuzum mahlûktur
+      license: AI-GENERATED
+    id:
+      text: Lafazku atas Al-Qur'an adalah makhluk
+      license: AI-GENERATED
+attributions:
+- entity: person/al-bukhari
+  standing: traditional
+  confidence: medium
+  rank: 5
+  sources:
+  - source/tarikh-baghdad-khatib
+delivery:
+  mode: spoken
+  place: place/nishapur
+  occasion:
+    ar: قوله في مسألة اللفظ بنيسابور
+    en: The 'utterance' (lafz) position that provoked controversy in Nishapur
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the lafz affair in the tarjama of al-Bukhari
+  form: verbatim
+  excerpt: لفظي بالقرآن مخلوق
+sources:
+- source/tarikh-baghdad-khatib
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — the lafz affair
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-bukhari-2026-12-07
+status:
+  review: draft

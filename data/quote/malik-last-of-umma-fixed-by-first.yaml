@@ -1,0 +1,71 @@
+id: quote/malik-last-of-umma-fixed-by-first
+class: quote
+label:
+  ar: لا يصلح آخر هذه الأمة إلا ما أصلح أولها
+  en: The last of this community will only be set
+  ur: اس امت کا آخری حصہ صرف اسی چیز سے
+  fr: La dernière partie de cette communauté ne se réformera
+  es: La última parte de esta comunidad solo se enderezará
+  tr: Bu ümmetin sonu ancak başını ıslah eden şeyle ıslah
+  id: Generasi akhir umat ini tidak akan baik kecuali dengan
+summary:
+  ar: 'قول منسوب إلى مالك بن أنس: «لا يصلح آخر هذه الأمة إلا ما أصلح أولها».'
+  en: 'A saying attributed to Malik ibn Anas: “The last of this community will only be set”.'
+  ur: 'مالک بن انس سے منسوب قول: «اس امت کا آخری حصہ صرف اسی چیز سے».'
+  fr: 'Parole attribuée à Malik ibn Anas : « La dernière partie de cette communauté ne se réformera ».'
+  es: 'Dicho atribuido a Málik ibn Anas: «La última parte de esta comunidad solo se enderezará».'
+  tr: 'Malik bin Enes atfedilen söz: “Bu ümmetin sonu ancak başını ıslah eden şeyle ıslah”.'
+  id: 'Perkataan yang dinisbahkan kepada Malik bin Anas: “Generasi akhir umat ini tidak akan baik kecuali dengan”.'
+text:
+  original:
+    lang: ar
+    text: لا يصلح آخر هذه الأمة إلا ما أصلح أولها
+  translations:
+    en:
+      text: The last of this community will only be set right by what set its first right
+      license: AI-GENERATED
+    ur:
+      text: اس امت کا آخری حصہ صرف اسی چیز سے درست ہوگا جس سے اس کا پہلا حصہ درست ہوا
+      license: AI-GENERATED
+    fr:
+      text: La dernière partie de cette communauté ne se réformera que par ce qui a réformé sa première
+      license: AI-GENERATED
+    es:
+      text: La última parte de esta comunidad solo se enderezará con lo que enderezó a la primera
+      license: AI-GENERATED
+    tr:
+      text: Bu ümmetin sonu ancak başını ıslah eden şeyle ıslah olur
+      license: AI-GENERATED
+    id:
+      text: Generasi akhir umat ini tidak akan baik kecuali dengan apa yang memperbaiki generasi awalnya
+      license: AI-GENERATED
+attributions:
+- entity: person/malik-ibn-anas
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tarikh-baghdad-khatib
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: قوله في الإصلاح بالرجوع إلى عهد السلف
+    en: On reform by returning to the way of the first generations
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Malik ibn Anas
+  form: verbatim
+  excerpt: إلا ما أصلح أولها
+sources:
+- source/tarikh-baghdad-khatib
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — reform by the first generations
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-malik-2026-12-07
+status:
+  review: draft

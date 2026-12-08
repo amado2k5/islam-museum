@@ -1,0 +1,69 @@
+id: quote/abu-hurayra-brothers-busy-in-markets
+class: quote
+label:
+  ar: إن إخوتي من المهاجرين كان يشغلهم الصفق في الأسواق
+  en: My brothers among the Emigrants were kept busy by
+  ur: میرے مہاجر بھائیوں کو بازاروں کی تجارت نے اور
+  fr: Mes frères des Émigrés étaient occupés par le négoce
+  es: Mis hermanos de los Emigrantes estaban ocupados por el
+  tr: Muhacir kardeşlerimi çarşılardaki alışverişleri
+  id: Saudara-saudaraku dari Muhajirin disibukkan oleh jual beli di pasar
+summary:
+  ar: 'قول منسوب إلى أبي هريرة: «إن إخوتي من المهاجرين كان يشغلهم الصفق في الأسواق».'
+  en: 'A saying attributed to Abu Hurayra: “My brothers among the Emigrants were kept busy by”.'
+  ur: 'ابوہریرہ سے منسوب قول: «میرے مہاجر بھائیوں کو بازاروں کی تجارت نے اور».'
+  fr: 'Parole attribuée à Abu Hurayra : « Mes frères des Émigrés étaient occupés par le négoce ».'
+  es: 'Dicho atribuido a Abu Hurayra: «Mis hermanos de los Emigrantes estaban ocupados por el».'
+  tr: 'Ebu Hureyre''ye atfedilen söz: “Muhacir kardeşlerimi çarşılardaki alışverişleri”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hurairah: “Saudara-saudaraku dari Muhajirin disibukkan oleh jual beli di pasar”.'
+text:
+  original:
+    lang: ar
+    text: إن إخوتي من المهاجرين كان يشغلهم الصفق في الأسواق، وإن إخوتي من الأنصار كان يشغلهم العمل في أموالهم، وكنت امرءاً مسكيناً من مساكين أهل الصفة، ألزم رسول الله على شبع بطني
+  translations:
+    en:
+      text: My brothers among the Emigrants were kept busy by trading in the markets, and my brothers among the Helpers were kept busy working their properties; I was a poor man of the poor of the Suffa, keeping to the Messenger of Allah for a full belly
+      license: AI-GENERATED
+    ur:
+      text: میرے مہاجر بھائیوں کو بازاروں کی تجارت نے اور میرے انصار بھائیوں کو ان کی جائیدادوں کے کام نے مشغول رکھا؛ میں اہل صفہ کے مسکینوں میں سے ایک مسکین تھا اور پیٹ بھر کے عوض رسول اللہ سے لگا رہتا تھا
+      license: AI-GENERATED
+    fr:
+      text: Mes frères des Émigrés étaient occupés par le négoce aux marchés, et mes frères des Auxiliaires par le travail de leurs biens ; j'étais un pauvre parmi les pauvres de la Suffa, attaché au Messager d'Allah pour un ventre plein
+      license: AI-GENERATED
+    es:
+      text: Mis hermanos de los Emigrantes estaban ocupados por el comercio en los mercados y mis hermanos de los Auxiliares por el trabajo de sus bienes; yo era un pobre de los pobres de la Suffa, pegado al Mensajero de Alá por un vientre lleno
+      license: AI-GENERATED
+    tr:
+      text: Muhacir kardeşlerimi çarşılardaki alışverişleri, Ensar kardeşlerimi de mallarındaki işleri meşgul ederdi; ben ise Suffa yoksullarından bir yoksuldum, karnımı doyurmak için Resulullah'a yapışırdım
+      license: AI-GENERATED
+    id:
+      text: Saudara-saudaraku dari Muhajirin disibukkan oleh jual beli di pasar, dan saudara-saudaraku dari Ansar disibukkan oleh pengurusan harta mereka; aku orang miskin dari kalangan miskin ahl al-Suffah, selalu mengikuti Rasulullah demi perut yang kenyang
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-hurayra
+  standing: established
+  confidence: high
+  rank: 3
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: تعليله لكثرة ما حفظ من الحديث
+    en: Explaining why he retained so much of the Prophet's teaching
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab al-Zuhd wa-l-Raqa'iq, his account of the people of the Suffa
+  form: verbatim
+  excerpt: ألزم رسول الله على شبع بطني
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — how he came to know so much
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-hurayra-2026-12-07
+status:
+  review: draft

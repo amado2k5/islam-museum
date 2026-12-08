@@ -1,0 +1,68 @@
+id: quote/uthman-pure-hearts
+class: quote
+label:
+  ar: لو طهرت قلوبكم ما شبعتم من كلام ربكم
+  en: If your hearts were purified
+  ur: اگر تمھارے دل پاک ہو جائیں تو تم اپنے
+  fr: Si vos cœurs étaient purifiés
+  es: Si vuestros corazones se purificaran
+  tr: Kalpleriniz arınsaydı, Rabbinizin kelamına doyamazdınız
+  id: Seandainya hati kalian suci
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «لو طهرت قلوبكم ما شبعتم من كلام ربكم».'
+  en: 'A saying attributed to Uthman ibn Affan: “If your hearts were purified”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «اگر تمھارے دل پاک ہو جائیں تو تم اپنے».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Si vos cœurs étaient purifiés ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «Si vuestros corazones se purificaran».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Kalpleriniz arınsaydı, Rabbinizin kelamına doyamazdınız”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Seandainya hati kalian suci”.'
+text:
+  original:
+    lang: ar
+    text: لو طهرت قلوبكم ما شبعتم من كلام ربكم
+  translations:
+    en:
+      text: If your hearts were purified, you would never have enough of your Lord's speech
+      license: AI-GENERATED
+    ur:
+      text: اگر تمھارے دل پاک ہو جائیں تو تم اپنے رب کے کلام سے سیر نہ ہوتے
+      license: AI-GENERATED
+    fr:
+      text: Si vos cœurs étaient purifiés, vous ne seriez jamais rassasiés des paroles de votre Seigneur
+      license: AI-GENERATED
+    es:
+      text: Si vuestros corazones se purificaran, nunca os saciaríais de la palabra de vuestro Señor
+      license: AI-GENERATED
+    tr:
+      text: Kalpleriniz arınsaydı, Rabbinizin kelamına doyamazdınız
+      license: AI-GENERATED
+    id:
+      text: Seandainya hati kalian suci, kalian tidak akan pernah kenyang dengan kalam Tuhan kalian
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: medium
+  rank: 6
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+delivery:
+  mode: spoken
+  occasion:
+    ar: من مواعظه في القرآن
+    en: From his exhortations on the Qur'an
+attestations:
+- source: source/tarikh-dimashq-ibn-asakir-fikr-1995
+  locator: sayings of Uthman ibn Affan
+  form: verbatim
+  excerpt: ما شبعتم من كلام ربكم
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+provenance:
+  layer: own-research
+  source: source/tarikh-dimashq-ibn-asakir-fikr-1995 — sayings of Uthman
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

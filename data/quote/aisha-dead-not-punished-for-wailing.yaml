@@ -1,0 +1,69 @@
+id: quote/aisha-dead-not-punished-for-wailing
+class: quote
+label:
+  ar: معاذ الله! ما قال رسول الله إن الميت يعذب
+  en: God forbid! The Messenger of Allah did not say
+  ur: اللہ کی پناہ! رسول اللہ نے یہ نہیں فرمایا
+  fr: Qu'Allah nous en garde ! Le Messager d'Allah n'a
+  es: ¡Alá nos libre! El Mensajero de Alá no dijo
+  tr: Allah korusun! Resulullah
+  id: Allah melindungi! Rasulullah tidak pernah bersabda bahwa mayit disiksa
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «معاذ الله! ما قال رسول الله إن الميت يعذب».'
+  en: 'A saying attributed to Aisha: “God forbid! The Messenger of Allah did not say”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «اللہ کی پناہ! رسول اللہ نے یہ نہیں فرمایا».'
+  fr: 'Parole attribuée à Aïcha : « Qu''Allah nous en garde ! Le Messager d''Allah n''a ».'
+  es: 'Dicho atribuido a Aisha: «¡Alá nos libre! El Mensajero de Alá no dijo».'
+  tr: 'Aişe''ye atfedilen söz: “Allah korusun! Resulullah”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Allah melindungi! Rasulullah tidak pernah bersabda bahwa mayit disiksa”.'
+text:
+  original:
+    lang: ar
+    text: معاذ الله! ما قال رسول الله إن الميت يعذب ببكاء أهله
+  translations:
+    en:
+      text: God forbid! The Messenger of Allah did not say that the dead are punished for their family's weeping
+      license: AI-GENERATED
+    ur:
+      text: اللہ کی پناہ! رسول اللہ نے یہ نہیں فرمایا کہ مردہ اپنے گھر والوں کے رونے سے عذاب پاتا ہے
+      license: AI-GENERATED
+    fr:
+      text: Qu'Allah nous en garde ! Le Messager d'Allah n'a pas dit que le mort est châtié pour les pleurs des siens
+      license: AI-GENERATED
+    es:
+      text: ¡Alá nos libre! El Mensajero de Alá no dijo que el difunto es castigado por el llanto de los suyos
+      license: AI-GENERATED
+    tr:
+      text: Allah korusun! Resulullah, ölünün yakınlarının ağlaması sebebiyle azap gördüğünü söylemedi
+      license: AI-GENERATED
+    id:
+      text: Allah melindungi! Rasulullah tidak pernah bersabda bahwa mayit disiksa karena tangisan keluarganya
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 7
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: تصحيحها لرواية عذاب الميت ببكاء أهله
+    en: Her correction of the report that the dead are punished for mourning
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Jana'iz, her correction of the report
+  form: verbatim
+  excerpt: ما قال رسول الله إن الميت يعذب
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — Aisha's correction
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

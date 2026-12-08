@@ -1,0 +1,76 @@
+id: quote/salman-we-dug-trenches-in-persia
+class: quote
+label:
+  ar: يا رسول الله! إنا كنا إذا حوصرنا في بلادنا
+  en: O Messenger of Allah
+  ur: اے اللہ کے رسول! ہم اپنے ملک میں جب
+  fr: Ô Messager d'Allah
+  es: ¡Mensajero de Alá! Cuando nos sitiaban en nuestra tierra
+  tr: Ey Allah'ın Resulü! Ülkemizde kuşatıldığımızda etrafımıza hendekler kazardık
+  id: Wahai Rasulullah, ketika kami dikepung di negeri kami, kami
+summary:
+  ar: 'قول منسوب إلى سلمان الفارسي: «يا رسول الله! إنا كنا إذا حوصرنا في بلادنا».'
+  en: 'A saying attributed to Salman al-Farisi: “O Messenger of Allah”.'
+  ur: 'سلمان فارسی سے منسوب قول: «اے اللہ کے رسول! ہم اپنے ملک میں جب».'
+  fr: 'Parole attribuée à Salman al-Farisi : « Ô Messager d''Allah ».'
+  es: 'Dicho atribuido a Salmán al-Farisí: «¡Mensajero de Alá! Cuando nos sitiaban en nuestra tierra».'
+  tr: 'Selman-ı Farisi atfedilen söz: “Ey Allah''ın Resulü! Ülkemizde kuşatıldığımızda etrafımıza hendekler kazardık”.'
+  id: 'Perkataan yang dinisbahkan kepada Salman al-Farisi: “Wahai Rasulullah, ketika kami dikepung di negeri kami, kami”.'
+text:
+  original:
+    lang: ar
+    text: يا رسول الله! إنا كنا إذا حوصرنا في بلادنا خندقنا علينا
+  translations:
+    en:
+      text: O Messenger of Allah, when we were besieged in our own land we used to dig trenches around ourselves
+      license: AI-GENERATED
+    ur:
+      text: اے اللہ کے رسول! ہم اپنے ملک میں جب محاصرے میں آتے تو اپنے گرد خندقیں کھودتے تھے
+      license: AI-GENERATED
+    fr:
+      text: Ô Messager d'Allah, quand nous étions assiégés dans notre pays, nous creusions des tranchées autour de nous
+      license: AI-GENERATED
+    es:
+      text: ¡Mensajero de Alá! Cuando nos sitiaban en nuestra tierra, cavábamos fosas a nuestro alrededor
+      license: AI-GENERATED
+    tr:
+      text: Ey Allah'ın Resulü! Ülkemizde kuşatıldığımızda etrafımıza hendekler kazardık
+      license: AI-GENERATED
+    id:
+      text: Wahai Rasulullah, ketika kami dikepung di negeri kami, kami biasa menggali parit di sekeliling kami
+      license: AI-GENERATED
+attributions:
+- entity: person/salman-al-farisi
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/ibn-ishaq-guillaume
+delivery:
+  mode: conversation
+  date:
+    edtf: '0627'
+    hijri: '0005'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  event: event/battle-of-the-trench
+  occasion:
+    ar: اقتراحه الخندق يوم الأحزاب
+    en: Proposing the trench before the Battle of the Confederates
+attestations:
+- source: source/ibn-ishaq-guillaume
+  locator: the account of the Battle of the Trench (al-Khandaq)
+  form: verbatim
+  excerpt: كنا إذا حوصرنا في بلادنا خندقنا علينا
+sources:
+- source/ibn-ishaq-guillaume
+provenance:
+  layer: own-research
+  source: source/ibn-ishaq-guillaume — the trench proposal
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-salman-2026-12-07
+status:
+  review: draft

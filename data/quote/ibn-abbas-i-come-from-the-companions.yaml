@@ -1,0 +1,76 @@
+id: quote/ibn-abbas-i-come-from-the-companions
+class: quote
+label:
+  ar: جئتكم من عند أصحاب رسول الله
+  en: I come to you from the companions of the
+  ur: میں رسول اللہ کے صحابہ مہاجرین اور انصار کی
+  fr: Je viens vers vous de la part des compagnons
+  es: Vengo a vosotros de parte de los compañeros del
+  tr: Ben size Resulullah'ın ashabından — Muhacir ve Ensar'dan —
+  id: Aku datang kepada kalian dari para sahabat Rasulullah —
+summary:
+  ar: 'قول منسوب إلى عبد الله بن عباس: «جئتكم من عند أصحاب رسول الله».'
+  en: 'A saying attributed to Abdullah ibn Abbas: “I come to you from the companions of the”.'
+  ur: 'عبداللہ بن عباس سے منسوب قول: «میں رسول اللہ کے صحابہ مہاجرین اور انصار کی».'
+  fr: 'Parole attribuée à Abdullah ibn Abbas : « Je viens vers vous de la part des compagnons ».'
+  es: 'Dicho atribuido a Abdulá ibn Abbás: «Vengo a vosotros de parte de los compañeros del».'
+  tr: 'Abdullah bin Abbas''a atfedilen söz: “Ben size Resulullah''ın ashabından — Muhacir ve Ensar''dan —”.'
+  id: 'Perkataan yang dinisbahkan kepada Abdullah bin Abbas: “Aku datang kepada kalian dari para sahabat Rasulullah —”.'
+text:
+  original:
+    lang: ar
+    text: جئتكم من عند أصحاب رسول الله، من المهاجرين والأنصار، وعليهم نزل القرآن
+  translations:
+    en:
+      text: I come to you from the companions of the Messenger of Allah — the Emigrants and the Helpers — upon whom the Qur'an came down
+      license: AI-GENERATED
+    ur:
+      text: میں رسول اللہ کے صحابہ مہاجرین اور انصار کی طرف سے تمھارے پاس آیا ہوں جن پر قرآن نازل ہوا
+      license: AI-GENERATED
+    fr:
+      text: Je viens vers vous de la part des compagnons du Messager d'Allah — Émigrés et Auxiliaires — sur qui le Coran est descendu
+      license: AI-GENERATED
+    es:
+      text: Vengo a vosotros de parte de los compañeros del Mensajero de Alá — Emigrantes y Auxiliares — sobre quienes descendió el Corán
+      license: AI-GENERATED
+    tr:
+      text: Ben size Resulullah'ın ashabından — Muhacir ve Ensar'dan — geliyorum; Kur'an onlara indi
+      license: AI-GENERATED
+    id:
+      text: Aku datang kepada kalian dari para sahabat Rasulullah — Muhajirin dan Ansar — yang kepada merekalah Al-Qur'an diturunkan
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-abbas
+  standing: traditional
+  confidence: high
+  rank: 3
+  sources:
+  - source/musnad-darimi-tasil-2015
+delivery:
+  mode: spoken
+  date:
+    edtf: '0657'
+    hijri: '0037'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/kufa
+  event: event/arbitration-of-siffin
+  occasion:
+    ar: افتتاح محاورته للخوارج بحروراء
+    en: Opening of his debate with the Khawarij at Harura
+attestations:
+- source: source/musnad-darimi-tasil-2015
+  locator: the report of Ibn Abbas's debate with the Khawarij
+  form: verbatim
+  excerpt: وعليهم نزل القرآن
+sources:
+- source/musnad-darimi-tasil-2015
+provenance:
+  layer: own-research
+  source: source/musnad-darimi-tasil-2015 — the Harura debate
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-abbas-2026-12-07
+status:
+  review: draft

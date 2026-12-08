@@ -1,0 +1,77 @@
+id: quote/abu-bakr-obey-while-i-obey
+class: quote
+label:
+  ar: أطيعوني ما أطعت الله ورسوله
+  en: Obey me as long as I obey Allah
+  ur: جب تک میں تم میں اللہ اور اس کے
+  fr: Obéissez-moi tant que j'obéis à Allah
+  es: Obedecedme mientras yo obedezca a Alá
+  tr: Allah ve Resulüne itaat ettiğim sürece bana itaat edin
+  id: Taatilah aku selama aku menaati Allah
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «أطيعوني ما أطعت الله ورسوله».'
+  en: 'A saying attributed to Abu Bakr: “Obey me as long as I obey Allah”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «جب تک میں تم میں اللہ اور اس کے».'
+  fr: 'Parole attribuée à Abu Bakr : « Obéissez-moi tant que j''obéis à Allah ».'
+  es: 'Dicho atribuido a Abu Bakr: «Obedecedme mientras yo obedezca a Alá».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Allah ve Resulüne itaat ettiğim sürece bana itaat edin”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Taatilah aku selama aku menaati Allah”.'
+text:
+  original:
+    lang: ar
+    text: أطيعوني ما أطعت الله ورسوله، فإذا عصيت الله ورسوله فلا طاعة لي عليكم
+  translations:
+    en:
+      text: Obey me as long as I obey Allah and His Messenger among you; if I disobey Allah and His Messenger, you owe me no obedience
+      license: AI-GENERATED
+    ur:
+      text: جب تک میں تم میں اللہ اور اس کے رسول کی اطاعت کروں میری اطاعت کرو؛ پھر اگر میں اللہ اور اس کے رسول کی نافرمانی کروں تو تم پر میری اطاعت نہیں
+      license: AI-GENERATED
+    fr:
+      text: Obéissez-moi tant que j'obéis à Allah et à Son Messager parmi vous ; si je désobéis à Allah et à Son Messager, vous ne me devez plus obéissance
+      license: AI-GENERATED
+    es:
+      text: Obedecedme mientras yo obedezca a Alá y a Su Mensajero entre vosotros; si desobedezco a Alá y a Su Mensajero, no me debéis obediencia
+      license: AI-GENERATED
+    tr:
+      text: Allah ve Resulüne itaat ettiğim sürece bana itaat edin; Allah ve Resulüne isyan edersem bana itaat borcunuz kalmaz
+      license: AI-GENERATED
+    id:
+      text: Taatilah aku selama aku menaati Allah dan Rasul-Nya di tengah kalian; jika aku mendurhakai Allah dan Rasul-Nya, tidak ada kewajiban taat kepadaku
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: established
+  confidence: high
+  rank: 3
+  sources:
+  - source/al-bidaya-wal-nihaya
+  - source/tarikh-al-tabari
+delivery:
+  mode: sermon
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: من خطبته الأولى بعد البيعة
+    en: From his first address after the pledge
+attestations:
+- source: source/al-bidaya-wal-nihaya
+  locator: year 11 AH, accession sermon
+  form: verbatim
+  excerpt: فإذا عصيت الله ورسوله فلا طاعة لي عليكم
+sources:
+- source/al-bidaya-wal-nihaya
+- source/tarikh-al-tabari
+provenance:
+  layer: own-research
+  source: source/al-bidaya-wal-nihaya and source/tarikh-al-tabari — accession address
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

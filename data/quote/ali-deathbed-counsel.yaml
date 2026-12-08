@@ -1,0 +1,77 @@
+id: quote/ali-deathbed-counsel
+class: quote
+label:
+  ar: أوصيكم بتقوى الله، ونظام أمركم، وصلاح ذات بينكم
+  en: I counsel you to be mindful of Allah
+  ur: میں تمھیں اللہ کی تقویٰ
+  fr: Je vous recommande la crainte d'Allah
+  es: Os recomiendo el temor de Alá
+  tr: Size Allah'tan sakınmayı
+  id: Aku wasiatkan kepada kalian takwa kepada Allah
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «أوصيكم بتقوى الله، ونظام أمركم، وصلاح ذات بينكم».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “I counsel you to be mindful of Allah”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «میں تمھیں اللہ کی تقویٰ».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « Je vous recommande la crainte d''Allah ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «Os recomiendo el temor de Alá».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “Size Allah''tan sakınmayı”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Aku wasiatkan kepada kalian takwa kepada Allah”.'
+text:
+  original:
+    lang: ar
+    text: أوصيكم بتقوى الله، ونظام أمركم، وصلاح ذات بينكم
+  translations:
+    en:
+      text: I counsel you to be mindful of Allah, to keep your affairs in order, and to set right what is between you
+      license: AI-GENERATED
+    ur:
+      text: میں تمھیں اللہ کی تقویٰ، اپنے معاملات کی تنظیم اور آپس کے باہمی تعلقات کی اصلاح کی وصیت کرتا ہوں
+      license: AI-GENERATED
+    fr:
+      text: Je vous recommande la crainte d'Allah, l'ordre de vos affaires et la réforme de vos relations
+      license: AI-GENERATED
+    es:
+      text: Os recomiendo el temor de Alá, el orden de vuestros asuntos y la reforma de vuestras relaciones
+      license: AI-GENERATED
+    tr:
+      text: Size Allah'tan sakınmayı, işlerinizi düzenli tutmayı ve aranızı ıslah etmeyi vasiyet ederim
+      license: AI-GENERATED
+    id:
+      text: Aku wasiatkan kepada kalian takwa kepada Allah, mengatur urusan kalian, dan memperbaiki hubungan di antara kalian
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: high
+  rank: 6
+  sources:
+  - source/kamil-ibn-al-athir
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: testament
+  date:
+    edtf: '0661'
+    hijri: '0040'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/kufa
+  occasion:
+    ar: من وصيته الأخيرة
+    en: From his final testament
+attestations:
+- source: source/kamil-ibn-al-athir
+  locator: events of year 40 AH, Ali's last counsel
+  form: verbatim
+  excerpt: أوصيكم بتقوى الله ونظام أمركم
+sources:
+- source/kamil-ibn-al-athir
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/kamil-ibn-al-athir and source/al-bidaya-wal-nihaya — the last testament
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

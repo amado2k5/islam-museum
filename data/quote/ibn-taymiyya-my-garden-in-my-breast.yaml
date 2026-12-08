@@ -1,0 +1,70 @@
+id: quote/ibn-taymiyya-my-garden-in-my-breast
+class: quote
+label:
+  ar: جنتي وحديقتي في صدري، أينما ذهبت فهي معي
+  en: My paradise and my garden are in my breast
+  ur: میری جنت اور میرا باغ میرے سینے میں ہے
+  fr: Mon paradis et mon jardin sont dans ma poitrine
+  es: Mi paraíso y mi jardín están en mi pecho
+  tr: Cennetim ve bahçem göğsümdedir; nereye gidersem onlar da benimledir
+  id: Surgaku dan tamanku ada di dadaku
+summary:
+  ar: 'قول منسوب إلى تقي الدين ابن تيمية: «جنتي وحديقتي في صدري، أينما ذهبت فهي معي».'
+  en: 'A saying attributed to Taqi al-Din ibn Taymiyya: “My paradise and my garden are in my breast”.'
+  ur: 'تقی الدین ابن تیمیہ سے منسوب قول: «میری جنت اور میرا باغ میرے سینے میں ہے».'
+  fr: 'Parole attribuée à Taqi al-Din ibn Taymiyya : « Mon paradis et mon jardin sont dans ma poitrine ».'
+  es: 'Dicho atribuido a Taqui al-Din ibn Taimiya: «Mi paraíso y mi jardín están en mi pecho».'
+  tr: 'Takiyyüddin İbn Teymiyye atfedilen söz: “Cennetim ve bahçem göğsümdedir; nereye gidersem onlar da benimledir”.'
+  id: 'Perkataan yang dinisbahkan kepada Taqiuddin Ibnu Taimiyah: “Surgaku dan tamanku ada di dadaku”.'
+text:
+  original:
+    lang: ar
+    text: جنتي وحديقتي في صدري، أينما ذهبت فهي معي
+  translations:
+    en:
+      text: My paradise and my garden are in my breast; wherever I go, they go with me
+      license: AI-GENERATED
+    ur:
+      text: میری جنت اور میرا باغ میرے سینے میں ہے؛ میں جہاں بھی جاؤں وہ میرے ساتھ ہیں
+      license: AI-GENERATED
+    fr:
+      text: Mon paradis et mon jardin sont dans ma poitrine ; où que j'aille, ils vont avec moi
+      license: AI-GENERATED
+    es:
+      text: Mi paraíso y mi jardín están en mi pecho; adondequiera que vaya, van conmigo
+      license: AI-GENERATED
+    tr:
+      text: Cennetim ve bahçem göğsümdedir; nereye gidersem onlar da benimledir
+      license: AI-GENERATED
+    id:
+      text: Surgaku dan tamanku ada di dadaku; ke mana pun aku pergi, keduanya bersamaku
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-taymiyya
+  standing: traditional
+  confidence: high
+  rank: 2
+  sources:
+  - source/al-bidaya-wal-nihaya
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  occasion:
+    ar: قوله أيام محبسه في القلعة
+    en: Said during his imprisonment in the Citadel
+attestations:
+- source: source/al-bidaya-wal-nihaya
+  locator: the biography of Ibn Taymiyya, his imprisonment
+  form: verbatim
+  excerpt: جنتي وحديقتي في صدري
+sources:
+- source/al-bidaya-wal-nihaya
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/al-bidaya-wal-nihaya — the prison saying
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-taymiyya-2026-12-07
+status:
+  review: draft

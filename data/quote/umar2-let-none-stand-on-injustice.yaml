@@ -1,0 +1,77 @@
+id: quote/umar2-let-none-stand-on-injustice
+class: quote
+label:
+  ar: من كان يؤمن بالله وباليوم الآخر فلا يقيم على
+  en: Whoever believes in Allah
+  ur: جو اللہ اور روز آخرت پر ایمان رکھتا ہے
+  fr: Que quiconque croit en Allah
+  es: Quien crea en Alá
+  tr: Allah'a ve ahiret gününe iman eden kimse bir zulüm
+  id: Barangsiapa beriman kepada Allah dan hari akhirat
+summary:
+  ar: 'قول منسوب إلى عمر بن عبد العزيز: «من كان يؤمن بالله وباليوم الآخر فلا يقيم على».'
+  en: 'A saying attributed to Umar ibn Abd al-Aziz: “Whoever believes in Allah”.'
+  ur: 'عمر بن عبدالعزیز سے منسوب قول: «جو اللہ اور روز آخرت پر ایمان رکھتا ہے».'
+  fr: 'Parole attribuée à Umar ibn Abd al-Aziz : « Que quiconque croit en Allah ».'
+  es: 'Dicho atribuido a Úmar ibn Abd al-Aziz: «Quien crea en Alá».'
+  tr: 'Ömer bin Abdülaziz atfedilen söz: “Allah''a ve ahiret gününe iman eden kimse bir zulüm”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar bin Abdul Aziz: “Barangsiapa beriman kepada Allah dan hari akhirat”.'
+text:
+  original:
+    lang: ar
+    text: من كان يؤمن بالله وباليوم الآخر فلا يقيم على مظلمة
+  translations:
+    en:
+      text: Whoever believes in Allah and the Last Day must not stand upon an injustice
+      license: AI-GENERATED
+    ur:
+      text: جو اللہ اور روز آخرت پر ایمان رکھتا ہے وہ کسی ناانصافی پر قائم نہ رہے
+      license: AI-GENERATED
+    fr:
+      text: Que quiconque croit en Allah et au Jour dernier ne demeure pas sur une injustice
+      license: AI-GENERATED
+    es:
+      text: Quien crea en Alá y en el Último Día que no se mantenga sobre una injusticia
+      license: AI-GENERATED
+    tr:
+      text: Allah'a ve ahiret gününe iman eden kimse bir zulüm üzere durmasın
+      license: AI-GENERATED
+    id:
+      text: Barangsiapa beriman kepada Allah dan hari akhirat, janganlah ia bertahan di atas kezaliman
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-abd-al-aziz
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/jamharat-khutab-al-arab-safwat-1352
+  - source/tarikh-umar-ibn-al-jawzi
+delivery:
+  mode: spoken
+  date:
+    edtf: '0717'
+    hijri: "0099"
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/marj-dabiq
+  occasion:
+    ar: من خطبته الأولى عند البيعة بدابق
+    en: From his first sermon at the accession at Dabiq
+attestations:
+- source: source/jamharat-khutab-al-arab-safwat-1352
+  locator: the sermon of Umar ibn Abd al-Aziz
+  form: verbatim
+  excerpt: فلا يقيم على مظلمة
+sources:
+- source/jamharat-khutab-al-arab-safwat-1352
+- source/tarikh-umar-ibn-al-jawzi
+provenance:
+  layer: own-research
+  source: source/jamharat-khutab-al-arab-safwat-1352 — the accession sermon
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar2-2026-12-07
+status:
+  review: draft

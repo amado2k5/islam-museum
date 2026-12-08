@@ -1,0 +1,68 @@
+id: quote/ghazali-knowledge-without-action
+class: quote
+label:
+  ar: العلم بلا عمل جنون، والعمل بلا علم لا يكون
+  en: Knowledge without action is madness
+  ur: عمل کے بغیر علم جنون ہے اور علم کے
+  fr: Le savoir sans action est folie
+  es: El conocimiento sin acción es locura
+  tr: Amelsiz ilim deliliktir; ilimsiz amel ise olmaz
+  id: Ilmu tanpa amal adalah kegilaan
+summary:
+  ar: 'قول منسوب إلى أبو حامد الغزالي: «العلم بلا عمل جنون، والعمل بلا علم لا يكون».'
+  en: 'A saying attributed to Abu Hamid al-Ghazali: “Knowledge without action is madness”.'
+  ur: 'ابو حامد غزالی سے منسوب قول: «عمل کے بغیر علم جنون ہے اور علم کے».'
+  fr: 'Parole attribuée à Abu Hamid al-Ghazali : « Le savoir sans action est folie ».'
+  es: 'Dicho atribuido a Abu Hamid al-Gazalí: «El conocimiento sin acción es locura».'
+  tr: 'Ebu Hamid el-Gazali atfedilen söz: “Amelsiz ilim deliliktir; ilimsiz amel ise olmaz”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hamid al-Ghazali: “Ilmu tanpa amal adalah kegilaan”.'
+text:
+  original:
+    lang: ar
+    text: العلم بلا عمل جنون، والعمل بلا علم لا يكون
+  translations:
+    en:
+      text: Knowledge without action is madness, and action without knowledge cannot be
+      license: AI-GENERATED
+    ur:
+      text: عمل کے بغیر علم جنون ہے اور علم کے بغیر عمل ممکن نہیں
+      license: AI-GENERATED
+    fr:
+      text: Le savoir sans action est folie, et l'action sans savoir ne peut être
+      license: AI-GENERATED
+    es:
+      text: El conocimiento sin acción es locura, y la acción sin conocimiento no puede ser
+      license: AI-GENERATED
+    tr:
+      text: Amelsiz ilim deliliktir; ilimsiz amel ise olmaz
+      license: AI-GENERATED
+    id:
+      text: Ilmu tanpa amal adalah kegilaan, dan amal tanpa ilmu tidak mungkin ada
+      license: AI-GENERATED
+attributions:
+- entity: person/al-ghazali
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/ihya-shamela-dar-al-marifa
+delivery:
+  mode: written
+  occasion:
+    ar: قوله في إحياء علوم الدين
+    en: From Ihya Ulum al-Din
+attestations:
+- source: source/ihya-shamela-dar-al-marifa
+  locator: Ihya Ulum al-Din, Kitab al-Ilm
+  form: verbatim
+  excerpt: والعمل بلا علم لا يكون
+sources:
+- source/ihya-shamela-dar-al-marifa
+provenance:
+  layer: own-research
+  source: source/ihya-shamela-dar-al-marifa — knowledge and action
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ghazali-2026-12-07
+status:
+  review: draft

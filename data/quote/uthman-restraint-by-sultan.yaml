@@ -1,0 +1,68 @@
+id: quote/uthman-restraint-by-sultan
+class: quote
+label:
+  ar: إن الله يزع بالسلطان ما لا يزع بالقرآن
+  en: Allah restrains through the ruler what He does not
+  ur: اللہ سلطان کے ذریعے اس چیز سے روکتا ہے
+  fr: Allah réprime par l'autorité ce qu'Il ne réprime pas
+  es: Alá refrena mediante el poder lo que no refrena
+  tr: Allah, Kur'an ile engellemediğini yönetici gücüyle engeller
+  id: Allah mencegah melalui kekuasaan apa yang tidak dicegah melalui
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «إن الله يزع بالسلطان ما لا يزع بالقرآن».'
+  en: 'A saying attributed to Uthman ibn Affan: “Allah restrains through the ruler what He does not”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «اللہ سلطان کے ذریعے اس چیز سے روکتا ہے».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Allah réprime par l''autorité ce qu''Il ne réprime pas ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «Alá refrena mediante el poder lo que no refrena».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Allah, Kur''an ile engellemediğini yönetici gücüyle engeller”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Allah mencegah melalui kekuasaan apa yang tidak dicegah melalui”.'
+text:
+  original:
+    lang: ar
+    text: إن الله يزع بالسلطان ما لا يزع بالقرآن
+  translations:
+    en:
+      text: Allah restrains through the ruler what He does not restrain through the Qur'an
+      license: AI-GENERATED
+    ur:
+      text: اللہ سلطان کے ذریعے اس چیز سے روکتا ہے جس سے قرآن نہیں روکتا
+      license: AI-GENERATED
+    fr:
+      text: Allah réprime par l'autorité ce qu'Il ne réprime pas par le Coran
+      license: AI-GENERATED
+    es:
+      text: Alá refrena mediante el poder lo que no refrena mediante el Corán
+      license: AI-GENERATED
+    tr:
+      text: Allah, Kur'an ile engellemediğini yönetici gücüyle engeller
+      license: AI-GENERATED
+    id:
+      text: Allah mencegah melalui kekuasaan apa yang tidak dicegah melalui Al-Qur'an
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: medium
+  rank: 5
+  sources:
+  - source/uyun-al-akhbar-dar-al-kutub-1996
+delivery:
+  mode: spoken
+  occasion:
+    ar: من كلماته في سلطان الدولة
+    en: On the restraining role of authority
+attestations:
+- source: source/uyun-al-akhbar-dar-al-kutub-1996
+  locator: sayings on authority
+  form: verbatim
+  excerpt: يزع بالسلطان ما لا يزع بالقرآن
+sources:
+- source/uyun-al-akhbar-dar-al-kutub-1996
+provenance:
+  layer: own-research
+  source: source/uyun-al-akhbar-dar-al-kutub-1996 — the maxim on authority
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

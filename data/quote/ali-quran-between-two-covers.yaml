@@ -1,0 +1,75 @@
+id: quote/ali-quran-between-two-covers
+class: quote
+label:
+  ar: إن هذا القرآن إنما هو خط مسطور بين دفتين
+  en: This Qur'an is only a line inscribed between two
+  ur: یہ قرآن دو جلدوں کے درمیان محض لکھی ہوئی
+  fr: Ce Coran n'est qu'une ligne tracée entre deux couvertures
+  es: Este Corán no es más que una línea trazada
+  tr: Bu Kur'an iki kapak arasında yazılmış satırlardan ibarettir
+  id: Al-Qur'an ini hanyalah tulisan tersusun di antara dua sampul
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «إن هذا القرآن إنما هو خط مسطور بين دفتين».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “This Qur''an is only a line inscribed between two”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «یہ قرآن دو جلدوں کے درمیان محض لکھی ہوئی».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « Ce Coran n''est qu''une ligne tracée entre deux couvertures ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «Este Corán no es más que una línea trazada».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “Bu Kur''an iki kapak arasında yazılmış satırlardan ibarettir”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Al-Qur''an ini hanyalah tulisan tersusun di antara dua sampul”.'
+text:
+  original:
+    lang: ar
+    text: إن هذا القرآن إنما هو خط مسطور بين دفتين، لا ينطق، وإنما يتكلم به الرجال
+  translations:
+    en:
+      text: This Qur'an is only a line inscribed between two covers; it does not speak — men speak by it
+      license: AI-GENERATED
+    ur:
+      text: یہ قرآن دو جلدوں کے درمیان محض لکھی ہوئی سطر ہے؛ یہ خود نہیں بولتا بلکہ لوگ اس کے ذریعے بولتے ہیں
+      license: AI-GENERATED
+    fr:
+      text: Ce Coran n'est qu'une ligne tracée entre deux couvertures ; il ne parle pas — les hommes parlent par lui
+      license: AI-GENERATED
+    es:
+      text: Este Corán no es más que una línea trazada entre dos cubiertas; no habla — los hombres hablan por él
+      license: AI-GENERATED
+    tr:
+      text: Bu Kur'an iki kapak arasında yazılmış satırlardan ibarettir; kendisi konuşmaz, insanlar onunla konuşur
+      license: AI-GENERATED
+    id:
+      text: Al-Qur'an ini hanyalah tulisan tersusun di antara dua sampul; ia tidak berbicara — manusialah yang berbicara dengannya
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: sermon
+  date:
+    edtf: '0657'
+    hijri: '0037'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/kufa
+  occasion:
+    ar: قوله في الأمر بالتحكيم بعد صفين
+    en: On the arbitration proposal after Siffin
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab al-Zakat, the account of the Khawarij dispute
+  form: verbatim
+  excerpt: خط مسطور بين دفتين لا ينطق
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — Ali on the written Qur'an and its interpreters
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

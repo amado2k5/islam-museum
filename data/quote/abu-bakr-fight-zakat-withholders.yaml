@@ -1,0 +1,76 @@
+id: quote/abu-bakr-fight-zakat-withholders
+class: quote
+label:
+  ar: والله لأقاتلن من فرّق بين الصلاة والزكاة
+  en: By Allah, I will surely fight whoever separates prayer
+  ur: اللہ کی قسم! میں اس شخص سے ضرور لڑوں
+  fr: Par Allah, je combattrai quiconque sépare la prière de
+  es: Por Alá, lucharé contra quien separe la oración del
+  tr: Allah'a yemin olsun
+  id: Demi Allah, aku akan memerangi siapa pun yang memisahkan
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «والله لأقاتلن من فرّق بين الصلاة والزكاة».'
+  en: 'A saying attributed to Abu Bakr: “By Allah, I will surely fight whoever separates prayer”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «اللہ کی قسم! میں اس شخص سے ضرور لڑوں».'
+  fr: 'Parole attribuée à Abu Bakr : « Par Allah, je combattrai quiconque sépare la prière de ».'
+  es: 'Dicho atribuido a Abu Bakr: «Por Alá, lucharé contra quien separe la oración del».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Allah''a yemin olsun”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Demi Allah, aku akan memerangi siapa pun yang memisahkan”.'
+text:
+  original:
+    lang: ar
+    text: والله لأقاتلن من فرّق بين الصلاة والزكاة، فإن الزكاة حق المال
+  translations:
+    en:
+      text: By Allah, I will surely fight whoever separates prayer from zakah, for zakah is the due on wealth
+      license: AI-GENERATED
+    ur:
+      text: اللہ کی قسم! میں اس شخص سے ضرور لڑوں گا جو نماز اور زکوٰۃ میں فرق کرے، کیونکہ زکوٰۃ مال کا حق ہے
+      license: AI-GENERATED
+    fr:
+      text: Par Allah, je combattrai quiconque sépare la prière de l'aumône légale, car l'aumône légale est le droit de la richesse
+      license: AI-GENERATED
+    es:
+      text: Por Alá, lucharé contra quien separe la oración del azaque, pues el azaque es el derecho de la riqueza
+      license: AI-GENERATED
+    tr:
+      text: Allah'a yemin olsun, namaz ile zekâtı birbirinden ayıran kimseyle savaşacağım; çünkü zekât malın hakkıdır
+      license: AI-GENERATED
+    id:
+      text: Demi Allah, aku akan memerangi siapa pun yang memisahkan salat dari zakat, karena zakat adalah hak harta
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: established
+  confidence: high
+  rank: 5
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  event: event/ridda-wars
+  occasion:
+    ar: رداً على عمر في قتال مانعي الزكاة
+    en: His reply to Umar about fighting those who withheld the zakah in the ridda wars
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Zakat, the report on fighting the withholders of zakah
+  form: verbatim
+  excerpt: لأقاتلن من فرّق بين الصلاة والزكاة
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — hadith on fighting those who withheld zakah
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,71 @@
+id: quote/umar-mule-in-iraq
+class: quote
+label:
+  ar: لو تعثرت بغلة في العراق لخشيت أن يسألني الله
+  en: If a mule stumbled in Iraq
+  ur: اگر عراق میں ایک خچر بھی لڑکھڑا جائے تو
+  fr: Si une mule trébuchait en Irak
+  es: Si una mula tropezara en Irak
+  tr: Irak'ta bir katır sendelese
+  id: Andai seekor bagal tersandung di Irak
+summary:
+  ar: 'قول منسوب إلى عمر بن الخطاب: «لو تعثرت بغلة في العراق لخشيت أن يسألني الله».'
+  en: 'A saying attributed to Umar ibn al-Khattab: “If a mule stumbled in Iraq”.'
+  ur: 'عمر بن خطاب سے منسوب قول: «اگر عراق میں ایک خچر بھی لڑکھڑا جائے تو».'
+  fr: 'Parole attribuée à Umar ibn al-Khattab : « Si une mule trébuchait en Irak ».'
+  es: 'Dicho atribuido a Umar ibn al-Jattab: «Si una mula tropezara en Irak».'
+  tr: 'Ömer bin Hattab''a atfedilen söz: “Irak''ta bir katır sendelese”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar ibn al-Khattab: “Andai seekor bagal tersandung di Irak”.'
+text:
+  original:
+    lang: ar
+    text: 'لو تعثرت بغلة في العراق لخشيت أن يسألني الله عنها: لم لا فرّجت لها طريقها يا عمر'
+  translations:
+    en:
+      text: 'If a mule stumbled in Iraq, I would fear that Allah would ask me: why did you not level its road, Umar?'
+      license: AI-GENERATED
+    ur:
+      text: 'اگر عراق میں ایک خچر بھی لڑکھڑا جائے تو مجھے خوف ہوتا ہے کہ اللہ مجھ سے پوچھے گا: عمر! تم نے اس کے لیے راستہ ہموار کیوں نہیں کیا؟'
+      license: AI-GENERATED
+    fr:
+      text: 'Si une mule trébuchait en Irak, je craindrais qu''Allah ne me demande : pourquoi n''as-tu pas aplani sa route, Umar ?'
+      license: AI-GENERATED
+    es:
+      text: 'Si una mula tropezara en Irak, temería que Alá me preguntara: ¿por qué no le allanaste el camino, Umar?'
+      license: AI-GENERATED
+    tr:
+      text: Irak'ta bir katır sendelese, Allah'ın bana 'Onun yolunu neden düzeltmedin ya Ömer?' diye sormasından korkarım
+      license: AI-GENERATED
+    id:
+      text: 'Andai seekor bagal tersandung di Irak, aku khawatir Allah bertanya kepadaku: mengapa engkau tidak meratakan jalannya, wahai Umar?'
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-al-khattab
+  standing: traditional
+  confidence: medium
+  rank: 5
+  sources:
+  - source/tarikh-umar-ibn-al-jawzi
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+delivery:
+  mode: sermon
+  place: place/medina
+  occasion:
+    ar: من كلماته في المسؤولية عن الرعية
+    en: On his sense of responsibility for the realm
+attestations:
+- source: source/tarikh-umar-ibn-al-jawzi
+  locator: sayings on public responsibility
+  form: verbatim
+  excerpt: لو تعثرت بغلة في العراق
+sources:
+- source/tarikh-umar-ibn-al-jawzi
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+provenance:
+  layer: own-research
+  source: source/tarikh-umar-ibn-al-jawzi and source/tarikh-dimashq-ibn-asakir-fikr-1995 — sayings on responsibility
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar-2026-12-07
+status:
+  review: draft

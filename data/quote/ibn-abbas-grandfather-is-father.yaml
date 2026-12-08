@@ -1,0 +1,68 @@
+id: quote/ibn-abbas-grandfather-is-father
+class: quote
+label:
+  ar: الجد أب
+  en: The grandfather is a father
+  ur: دادا باپ کی حیثیت رکھتا ہے
+  fr: Le grand-père est un père
+  es: El abuelo es un padre
+  tr: Dede baba hükmündedir
+  id: Kakek itu (berkedudukan sebagai) ayah
+summary:
+  ar: 'قول منسوب إلى عبد الله بن عباس: «الجد أب».'
+  en: 'A saying attributed to Abdullah ibn Abbas: “The grandfather is a father”.'
+  ur: 'عبداللہ بن عباس سے منسوب قول: «دادا باپ کی حیثیت رکھتا ہے».'
+  fr: 'Parole attribuée à Abdullah ibn Abbas : « Le grand-père est un père ».'
+  es: 'Dicho atribuido a Abdulá ibn Abbás: «El abuelo es un padre».'
+  tr: 'Abdullah bin Abbas''a atfedilen söz: “Dede baba hükmündedir”.'
+  id: 'Perkataan yang dinisbahkan kepada Abdullah bin Abbas: “Kakek itu (berkedudukan sebagai) ayah”.'
+text:
+  original:
+    lang: ar
+    text: الجد أب
+  translations:
+    en:
+      text: The grandfather is a father
+      license: AI-GENERATED
+    ur:
+      text: دادا باپ کی حیثیت رکھتا ہے
+      license: AI-GENERATED
+    fr:
+      text: Le grand-père est un père
+      license: AI-GENERATED
+    es:
+      text: El abuelo es un padre
+      license: AI-GENERATED
+    tr:
+      text: Dede baba hükmündedir
+      license: AI-GENERATED
+    id:
+      text: Kakek itu (berkedudukan sebagai) ayah
+      license: AI-GENERATED
+attributions:
+- entity: person/abdullah-ibn-abbas
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/musannaf-abd-al-razzaq
+delivery:
+  mode: spoken
+  occasion:
+    ar: من فتاواه في الفرائض
+    en: His ruling on the grandfather in inheritance
+attestations:
+- source: source/musannaf-abd-al-razzaq
+  locator: the reports on inheritance rulings
+  form: verbatim
+  excerpt: الجد أب
+sources:
+- source/musannaf-abd-al-razzaq
+provenance:
+  layer: own-research
+  source: source/musannaf-abd-al-razzaq — the grandfather's share
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-abbas-2026-12-07
+status:
+  review: draft

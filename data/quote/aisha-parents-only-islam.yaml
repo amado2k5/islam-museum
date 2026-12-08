@@ -1,0 +1,69 @@
+id: quote/aisha-parents-only-islam
+class: quote
+label:
+  ar: ما عرفت أبوي قط يدينان بدين غير الإسلام
+  en: I never knew my two parents to follow any
+  ur: میں نے اپنے والدین کو کبھی اسلام کے سوا
+  fr: Je n'ai jamais connu mes parents pratiquant une autre
+  es: Nunca conocí a mis padres profesando otra religión que
+  tr: Anne babamı İslam'dan başka bir din üzerinde hiç tanımadım
+  id: Aku tidak pernah mengenal kedua orang tuaku beragama selain
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «ما عرفت أبوي قط يدينان بدين غير الإسلام».'
+  en: 'A saying attributed to Aisha: “I never knew my two parents to follow any”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «میں نے اپنے والدین کو کبھی اسلام کے سوا».'
+  fr: 'Parole attribuée à Aïcha : « Je n''ai jamais connu mes parents pratiquant une autre ».'
+  es: 'Dicho atribuido a Aisha: «Nunca conocí a mis padres profesando otra religión que».'
+  tr: 'Aişe''ye atfedilen söz: “Anne babamı İslam''dan başka bir din üzerinde hiç tanımadım”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Aku tidak pernah mengenal kedua orang tuaku beragama selain”.'
+text:
+  original:
+    lang: ar
+    text: ما عرفت أبوي قط يدينان بدين غير الإسلام
+  translations:
+    en:
+      text: I never knew my two parents to follow any religion but Islam
+      license: AI-GENERATED
+    ur:
+      text: میں نے اپنے والدین کو کبھی اسلام کے سوا کسی دین پر نہیں پایا
+      license: AI-GENERATED
+    fr:
+      text: Je n'ai jamais connu mes parents pratiquant une autre religion que l'islam
+      license: AI-GENERATED
+    es:
+      text: Nunca conocí a mis padres profesando otra religión que el islam
+      license: AI-GENERATED
+    tr:
+      text: Anne babamı İslam'dan başka bir din üzerinde hiç tanımadım
+      license: AI-GENERATED
+    id:
+      text: Aku tidak pernah mengenal kedua orang tuaku beragama selain Islam
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 6
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: من كلامها عن نشأتها
+    en: On her upbringing
+attestations:
+- source: source/sahih-muslim
+  locator: her reports on the Prophet's household
+  form: verbatim
+  excerpt: ما عرفت أبوي قط
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — Aisha on her parents' faith
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

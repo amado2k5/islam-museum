@@ -1,0 +1,74 @@
+id: quote/umar-letter-to-sad-qadisiyya
+class: quote
+label:
+  ar: إني آمرك ومن معك من الأجناد بتقوى الله على
+  en: I charge you
+  ur: میں تمھیں اور تمھارے ساتھ سپاہیوں کو ہر حال
+  fr: Je t'ordonne, ainsi qu'aux troupes qui sont avec toi,
+  es: Te ordeno a ti
+  tr: Sana ve beraberindeki askerlere her halükârda Allah'tan sakınmalarını emrediyorum
+  id: Aku memerintahkanmu dan pasukan bersamamu untuk bertakwa kepada Allah
+summary:
+  ar: 'قول منسوب إلى عمر بن الخطاب: «إني آمرك ومن معك من الأجناد بتقوى الله على».'
+  en: 'A saying attributed to Umar ibn al-Khattab: “I charge you”.'
+  ur: 'عمر بن خطاب سے منسوب قول: «میں تمھیں اور تمھارے ساتھ سپاہیوں کو ہر حال».'
+  fr: 'Parole attribuée à Umar ibn al-Khattab : « Je t''ordonne, ainsi qu''aux troupes qui sont avec toi, ».'
+  es: 'Dicho atribuido a Umar ibn al-Jattab: «Te ordeno a ti».'
+  tr: 'Ömer bin Hattab''a atfedilen söz: “Sana ve beraberindeki askerlere her halükârda Allah''tan sakınmalarını emrediyorum”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar ibn al-Khattab: “Aku memerintahkanmu dan pasukan bersamamu untuk bertakwa kepada Allah”.'
+text:
+  original:
+    lang: ar
+    text: إني آمرك ومن معك من الأجناد بتقوى الله على كل حال، فإن تقوى الله أفضل العدة على العدو، وأقوى المكيدة في الحرب
+  translations:
+    en:
+      text: I charge you and the troops with you to be mindful of Allah in every circumstance, for mindfulness of Allah is the best equipment against the enemy and the strongest stratagem in war
+      license: AI-GENERATED
+    ur:
+      text: میں تمھیں اور تمھارے ساتھ سپاہیوں کو ہر حال میں اللہ کی تقویٰ اختیار کرنے کا حکم دیتا ہوں، کیونکہ اللہ کی تقویٰ دشمن کے مقابل بہترین سازوسامان اور جنگ میں مضبوط ترین تدبیر ہے
+      license: AI-GENERATED
+    fr:
+      text: Je t'ordonne, ainsi qu'aux troupes qui sont avec toi, la crainte d'Allah en toute situation, car la crainte d'Allah est le meilleur équipement contre l'ennemi et la plus forte ruse de guerre
+      license: AI-GENERATED
+    es:
+      text: Te ordeno a ti y a las tropas contigo el temor de Alá en toda situación, pues el temor de Alá es el mejor pertrecho contra el enemigo y la más fuerte estratagema en la guerra
+      license: AI-GENERATED
+    tr:
+      text: Sana ve beraberindeki askerlere her halükârda Allah'tan sakınmalarını emrediyorum; çünkü Allah'tan sakınmak düşmana karşı en iyi donanım ve savaşta en güçlü taktiktir
+      license: AI-GENERATED
+    id:
+      text: Aku memerintahkanmu dan pasukan bersamamu untuk bertakwa kepada Allah dalam setiap keadaan, karena takwa kepada Allah adalah bekal terbaik menghadapi musuh dan strategi terkuat dalam perang
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-al-khattab
+  standing: established
+  confidence: high
+  rank: 7
+  sources:
+  - source/tarikh-al-tabari
+delivery:
+  mode: letter
+  date:
+    edtf: '0636'
+    hijri: '0015'
+    calendar: julian
+    precision: year
+    status: tradition
+  occasion:
+    ar: من كتابه إلى سعد بن أبي وقاص قبل القادسية
+    en: From his letter to Sa'd ibn Abi Waqqas before al-Qadisiyya
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 15 AH, the letter to Sa'd before al-Qadisiyya
+  form: verbatim
+  excerpt: فإن تقوى الله أفضل العدة على العدو
+sources:
+- source/tarikh-al-tabari
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari — Umar's letter to Sa'd before al-Qadisiyya
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar-2026-12-07
+status:
+  review: draft

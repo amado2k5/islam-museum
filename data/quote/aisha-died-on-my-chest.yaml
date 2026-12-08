@@ -1,0 +1,75 @@
+id: quote/aisha-died-on-my-chest
+class: quote
+label:
+  ar: والله لقد مات وإن رأسه على حجري
+  en: By Allah, he died while his head lay on
+  ur: اللہ کی قسم! وہ فوت ہوئے اور اس حال
+  fr: Par Allah, il est mort alors que sa tête
+  es: Por Alá, murió con la cabeza sobre mi regazo
+  tr: Allah'a yemin olsun
+  id: Demi Allah, ia wafat sementara kepalanya berada di pangkuanku
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «والله لقد مات وإن رأسه على حجري».'
+  en: 'A saying attributed to Aisha: “By Allah, he died while his head lay on”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «اللہ کی قسم! وہ فوت ہوئے اور اس حال».'
+  fr: 'Parole attribuée à Aïcha : « Par Allah, il est mort alors que sa tête ».'
+  es: 'Dicho atribuido a Aisha: «Por Alá, murió con la cabeza sobre mi regazo».'
+  tr: 'Aişe''ye atfedilen söz: “Allah''a yemin olsun”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Demi Allah, ia wafat sementara kepalanya berada di pangkuanku”.'
+text:
+  original:
+    lang: ar
+    text: والله لقد مات وإن رأسه على حجري
+  translations:
+    en:
+      text: By Allah, he died while his head lay on my lap
+      license: AI-GENERATED
+    ur:
+      text: اللہ کی قسم! وہ فوت ہوئے اور اس حال میں کہ ان کا سر میری گود میں تھا
+      license: AI-GENERATED
+    fr:
+      text: Par Allah, il est mort alors que sa tête reposait sur ma poitrine
+      license: AI-GENERATED
+    es:
+      text: Por Alá, murió con la cabeza sobre mi regazo
+      license: AI-GENERATED
+    tr:
+      text: Allah'a yemin olsun, başı kucağımdayken vefat etti
+      license: AI-GENERATED
+    id:
+      text: Demi Allah, ia wafat sementara kepalanya berada di pangkuanku
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 5
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: conversation
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: قولها في وفاة النبي
+    en: Her recollection of the Prophet's death
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab al-Fada'il, the report of the Prophet's death
+  form: verbatim
+  excerpt: وإن رأسه على حجري
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — the Prophet's death on her lap
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

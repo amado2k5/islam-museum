@@ -1,0 +1,70 @@
+id: quote/ali-knowledge-better-than-wealth
+class: quote
+label:
+  ar: العلم خير من المال، العلم يحرسك وأنت تحرس المال
+  en: 'Knowledge is better than wealth: knowledge guards you'
+  ur: علم مال سے بہتر ہے
+  fr: Le savoir est meilleur que la richesse
+  es: El saber es mejor que la riqueza
+  tr: 'İlim maldan hayırlıdır: ilim seni korur'
+  id: 'Ilmu lebih baik daripada harta: ilmu menjagamu'
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «العلم خير من المال، العلم يحرسك وأنت تحرس المال».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “Knowledge is better than wealth: knowledge guards you”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «علم مال سے بہتر ہے».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « Le savoir est meilleur que la richesse ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «El saber es mejor que la riqueza».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “İlim maldan hayırlıdır: ilim seni korur”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Ilmu lebih baik daripada harta: ilmu menjagamu”.'
+text:
+  original:
+    lang: ar
+    text: العلم خير من المال، العلم يحرسك وأنت تحرس المال
+  translations:
+    en:
+      text: 'Knowledge is better than wealth: knowledge guards you, while you must guard wealth'
+      license: AI-GENERATED
+    ur:
+      text: 'علم مال سے بہتر ہے: علم تمھاری حفاظت کرتا ہے جبکہ تمہیں مال کی حفاظت کرنی پڑتی ہے'
+      license: AI-GENERATED
+    fr:
+      text: 'Le savoir est meilleur que la richesse : le savoir te garde, alors que tu dois garder la richesse'
+      license: AI-GENERATED
+    es:
+      text: 'El saber es mejor que la riqueza: el saber te guarda, mientras que tú debes guardar la riqueza'
+      license: AI-GENERATED
+    tr:
+      text: 'İlim maldan hayırlıdır: ilim seni korur, malı ise sen korursun'
+      license: AI-GENERATED
+    id:
+      text: 'Ilmu lebih baik daripada harta: ilmu menjagamu, sedangkan engkau yang menjaga harta'
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: medium
+  rank: 10
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+  - source/iqd-farid-jamaliyya-1913
+delivery:
+  mode: spoken
+  occasion:
+    ar: من كلماته الحكمية
+    en: From his transmitted aphorisms
+attestations:
+- source: source/iqd-farid-jamaliyya-1913
+  locator: Ali's wisdom sayings in al-Iqd al-Farid
+  form: verbatim
+  excerpt: العلم يحرسك وأنت تحرس المال
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+- source/iqd-farid-jamaliyya-1913
+provenance:
+  layer: own-research
+  source: source/tarikh-dimashq-ibn-asakir-fikr-1995 and source/iqd-farid-jamaliyya-1913 — aphorisms of Ali
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

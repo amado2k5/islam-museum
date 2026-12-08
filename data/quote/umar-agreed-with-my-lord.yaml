@@ -1,0 +1,69 @@
+id: quote/umar-agreed-with-my-lord
+class: quote
+label:
+  ar: وافقت ربي في ثلاث
+  en: I agreed with my Lord in three matters
+  ur: میں نے اپنے رب کی تین باتوں سے اتفاق
+  fr: Je fus en accord avec mon Seigneur en trois
+  es: 'Coincidí con mi Señor en tres cosas: el velo'
+  tr: 'Rabbim üç konuda benimle aynı hükmü verdi: tesettür'
+  id: 'Aku sependapat dengan Tuhanku dalam tiga perkara: hijab'
+summary:
+  ar: 'قول منسوب إلى عمر بن الخطاب: «وافقت ربي في ثلاث».'
+  en: 'A saying attributed to Umar ibn al-Khattab: “I agreed with my Lord in three matters”.'
+  ur: 'عمر بن خطاب سے منسوب قول: «میں نے اپنے رب کی تین باتوں سے اتفاق».'
+  fr: 'Parole attribuée à Umar ibn al-Khattab : « Je fus en accord avec mon Seigneur en trois ».'
+  es: 'Dicho atribuido a Umar ibn al-Jattab: «Coincidí con mi Señor en tres cosas: el velo».'
+  tr: 'Ömer bin Hattab''a atfedilen söz: “Rabbim üç konuda benimle aynı hükmü verdi: tesettür”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar ibn al-Khattab: “Aku sependapat dengan Tuhanku dalam tiga perkara: hijab”.'
+text:
+  original:
+    lang: ar
+    text: 'وافقت ربي في ثلاث: في الحجاب، وفي أسارى بدر، وفي مقام إبراهيم'
+  translations:
+    en:
+      text: 'I agreed with my Lord in three matters: the hijab, the captives of Badr, and the Station of Abraham'
+      license: AI-GENERATED
+    ur:
+      text: 'میں نے اپنے رب کی تین باتوں سے اتفاق کیا: حجاب، بدر کے قیدی اور مقام ابراہیم میں'
+      license: AI-GENERATED
+    fr:
+      text: 'Je fus en accord avec mon Seigneur en trois choses : le voile, les captifs de Badr et la station d''Abraham'
+      license: AI-GENERATED
+    es:
+      text: 'Coincidí con mi Señor en tres cosas: el velo, los cautivos de Badr y la Estación de Abraham'
+      license: AI-GENERATED
+    tr:
+      text: 'Rabbim üç konuda benimle aynı hükmü verdi: tesettür, Bedir esirleri ve Makam-ı İbrahim'
+      license: AI-GENERATED
+    id:
+      text: 'Aku sependapat dengan Tuhanku dalam tiga perkara: hijab, tawanan Badar, dan Makam Ibrahim'
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-al-khattab
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: قوله فيما وافقه فيه الوحي
+    en: His account of three rulings in which revelation confirmed his view
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Ilm, the hadith of Umar's agreement in three matters
+  form: verbatim
+  excerpt: وافقت ربي في ثلاث
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — Umar's three agreements
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar-2026-12-07
+status:
+  review: draft

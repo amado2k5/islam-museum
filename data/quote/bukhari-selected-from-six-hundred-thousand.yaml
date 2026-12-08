@@ -1,0 +1,71 @@
+id: quote/bukhari-selected-from-six-hundred-thousand
+class: quote
+label:
+  ar: انتقيت هذا الكتاب من ستمائة ألف حديث
+  en: I selected this book from six hundred thousand hadith
+  ur: میں نے یہ کتاب چھ لاکھ حدیثوں میں سے
+  fr: J'ai tiré ce livre de six cent mille hadiths
+  es: Seleccioné este libro de entre seiscientos mil hadices
+  tr: Bu kitabı altı yüz bin hadisten seçtim
+  id: Aku menyeleksi kitab ini dari enam ratus ribu hadis
+summary:
+  ar: 'قول منسوب إلى محمد بن إسماعيل البخاري: «انتقيت هذا الكتاب من ستمائة ألف حديث».'
+  en: 'A saying attributed to Muhammad ibn Isma''il al-Bukhari: “I selected this book from six hundred thousand hadith”.'
+  ur: 'محمد بن اسماعیل بخاری سے منسوب قول: «میں نے یہ کتاب چھ لاکھ حدیثوں میں سے».'
+  fr: 'Parole attribuée à Muhammad ibn Isma''il al-Bukhari : « J''ai tiré ce livre de six cent mille hadiths ».'
+  es: 'Dicho atribuido a Muhammad ibn Isma''il al-Bujari: «Seleccioné este libro de entre seiscientos mil hadices».'
+  tr: 'Muhammed bin İsmail el-Buhari atfedilen söz: “Bu kitabı altı yüz bin hadisten seçtim”.'
+  id: 'Perkataan yang dinisbahkan kepada Muhammad bin Isma''il al-Bukhari: “Aku menyeleksi kitab ini dari enam ratus ribu hadis”.'
+text:
+  original:
+    lang: ar
+    text: انتقيت هذا الكتاب من ستمائة ألف حديث
+  translations:
+    en:
+      text: I selected this book from six hundred thousand hadith
+      license: AI-GENERATED
+    ur:
+      text: میں نے یہ کتاب چھ لاکھ حدیثوں میں سے چن کر مرتب کی
+      license: AI-GENERATED
+    fr:
+      text: J'ai tiré ce livre de six cent mille hadiths
+      license: AI-GENERATED
+    es:
+      text: Seleccioné este libro de entre seiscientos mil hadices
+      license: AI-GENERATED
+    tr:
+      text: Bu kitabı altı yüz bin hadisten seçtim
+      license: AI-GENERATED
+    id:
+      text: Aku menyeleksi kitab ini dari enam ratus ribu hadis
+      license: AI-GENERATED
+attributions:
+- entity: person/al-bukhari
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tarikh-baghdad-khatib
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  place: place/bukhara
+  occasion:
+    ar: قوله في تصنيف الجامع الصحيح
+    en: On compiling the Sahih
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the tarjama of al-Bukhari
+  form: verbatim
+  excerpt: من ستمائة ألف حديث
+sources:
+- source/tarikh-baghdad-khatib
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — compiling the Sahih
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-bukhari-2026-12-07
+status:
+  review: draft

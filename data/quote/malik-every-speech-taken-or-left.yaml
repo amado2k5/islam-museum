@@ -1,0 +1,69 @@
+id: quote/malik-every-speech-taken-or-left
+class: quote
+label:
+  ar: كل أحد يؤخذ من قوله ويترك إلا صاحب هذا
+  en: Everyone's word may be taken or left
+  ur: ہر کسی کی بات لی جا سکتی ہے اور
+  fr: La parole de quiconque peut être prise ou laissée
+  es: La palabra de cualquiera puede tomarse o dejarse
+  tr: Bu kabrin sahibi hariç
+  id: Setiap perkataan manusia bisa diambil atau ditinggalkan
+summary:
+  ar: 'قول منسوب إلى مالك بن أنس: «كل أحد يؤخذ من قوله ويترك إلا صاحب هذا».'
+  en: 'A saying attributed to Malik ibn Anas: “Everyone''s word may be taken or left”.'
+  ur: 'مالک بن انس سے منسوب قول: «ہر کسی کی بات لی جا سکتی ہے اور».'
+  fr: 'Parole attribuée à Malik ibn Anas : « La parole de quiconque peut être prise ou laissée ».'
+  es: 'Dicho atribuido a Málik ibn Anas: «La palabra de cualquiera puede tomarse o dejarse».'
+  tr: 'Malik bin Enes atfedilen söz: “Bu kabrin sahibi hariç”.'
+  id: 'Perkataan yang dinisbahkan kepada Malik bin Anas: “Setiap perkataan manusia bisa diambil atau ditinggalkan”.'
+text:
+  original:
+    lang: ar
+    text: كل أحد يؤخذ من قوله ويترك إلا صاحب هذا القبر
+  translations:
+    en:
+      text: Everyone's word may be taken or left, except the occupant of this grave
+      license: AI-GENERATED
+    ur:
+      text: ہر کسی کی بات لی جا سکتی ہے اور چھوڑی جا سکتی ہے سوائے اس قبر والے کے
+      license: AI-GENERATED
+    fr:
+      text: La parole de quiconque peut être prise ou laissée, sauf celle du occupant de cette tombe
+      license: AI-GENERATED
+    es:
+      text: La palabra de cualquiera puede tomarse o dejarse, excepto la del morador de esta tumba
+      license: AI-GENERATED
+    tr:
+      text: Bu kabrin sahibi hariç, herkesin sözü alınır da bırakılır da
+      license: AI-GENERATED
+    id:
+      text: Setiap perkataan manusia bisa diambil atau ditinggalkan, kecuali penghuni kubur ini
+      license: AI-GENERATED
+attributions:
+- entity: person/malik-ibn-anas
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: قوله وهو يشير إلى قبر النبي
+    en: Said, it is reported, while pointing to the Prophet's grave
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Malik ibn Anas
+  form: verbatim
+  excerpt: يؤخذ من قوله ويترك
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — speech taken or left
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-malik-2026-12-07
+status:
+  review: draft

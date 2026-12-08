@@ -1,0 +1,71 @@
+id: quote/abu-hanifa-i-take-from-the-book
+class: quote
+label:
+  ar: آخذ من كتاب الله إن وجدت
+  en: I take from the Book of Allah if I
+  ur: میں پہلے اللہ کی کتاب سے لیتا ہوں اگر
+  fr: Je prends dans le Livre d'Allah si j'y trouve
+  es: Tomo del Libro de Alá si lo encuentro
+  tr: Allah'ın Kitabı'ndan alırım eğer bulursam
+  id: Aku mengambil dari Kitab Allah bila menemukannya; jika tidak
+summary:
+  ar: 'قول منسوب إلى أبو حنيفة النعمان بن ثابت: «آخذ من كتاب الله إن وجدت».'
+  en: 'A saying attributed to Abu Hanifa al-Nu''man ibn Thabit: “I take from the Book of Allah if I”.'
+  ur: 'ابو حنیفہ نعمان بن ثابت سے منسوب قول: «میں پہلے اللہ کی کتاب سے لیتا ہوں اگر».'
+  fr: 'Parole attribuée à Abu Hanifa al-Nu''man ibn Thabit : « Je prends dans le Livre d''Allah si j''y trouve ».'
+  es: 'Dicho atribuido a Abu Hanifa al-Nu''mán ibn Zábit: «Tomo del Libro de Alá si lo encuentro».'
+  tr: 'Ebu Hanife Numan bin Sabit atfedilen söz: “Allah''ın Kitabı''ndan alırım eğer bulursam”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hanifah al-Nu''man bin Tsabit: “Aku mengambil dari Kitab Allah bila menemukannya; jika tidak”.'
+text:
+  original:
+    lang: ar
+    text: آخذ من كتاب الله إن وجدت، فإن لم أجد فمن سنة رسول الله، فإن لم أجد فمن أقوال أصحابه، فإن لم أجد اجتهدت رأيي
+  translations:
+    en:
+      text: I take from the Book of Allah if I find it there; if not, then from the Sunna of the Messenger of Allah; if not, then from the sayings of his companions; and if not, I exercise my own reasoned judgement
+      license: AI-GENERATED
+    ur:
+      text: میں پہلے اللہ کی کتاب سے لیتا ہوں اگر وہاں پاؤں؛ اگر نہ پاؤں تو رسول اللہ کی سنت سے؛ اگر نہ پاؤں تو ان کے صحابہ کے اقوال سے؛ اور اگر نہ پاؤں تو اپنی رائے سے اجتہاد کرتا ہوں
+      license: AI-GENERATED
+    fr:
+      text: Je prends dans le Livre d'Allah si j'y trouve ; sinon, dans la Sunna du Messager d'Allah ; sinon, dans les paroles de ses compagnons ; et sinon, j'exerce mon jugement raisonné
+      license: AI-GENERATED
+    es:
+      text: Tomo del Libro de Alá si lo encuentro; si no, de la Sunna del Mensajero de Alá; si no, de las palabras de sus compañeros; y si no, ejerzo mi juicio razonado
+      license: AI-GENERATED
+    tr:
+      text: Allah'ın Kitabı'ndan alırım eğer bulursam; bulamazsam Resulullah'ın sünnetinden; bulamazsam ashabının sözlerinden; bulamazsam kendi reyimle ictihad ederim
+      license: AI-GENERATED
+    id:
+      text: Aku mengambil dari Kitab Allah bila menemukannya; jika tidak, dari sunah Rasulullah; jika tidak, dari perkataan para sahabatnya; dan jika tidak, aku berijtihad dengan pendapatku
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-hanifa
+  standing: traditional
+  confidence: high
+  rank: 2
+  sources:
+  - source/tarikh-baghdad-khatib
+  - source/siyar-alam-nubala
+delivery:
+  mode: conversation
+  place: place/kufa
+  occasion:
+    ar: جوابه عن منهجه في الاستنباط
+    en: His answer when asked about his method of deduction
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the tarjama of Abu Hanifa, his method of legal deduction
+  form: verbatim
+  excerpt: فإن لم أجد اجتهدت رأيي
+sources:
+- source/tarikh-baghdad-khatib
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — his method of deduction
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-hanifa-2026-12-07
+status:
+  review: draft

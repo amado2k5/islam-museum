@@ -1,0 +1,68 @@
+id: quote/ghazali-love-fruit-of-knowledge
+class: quote
+label:
+  ar: المحبة ثمرة المعرفة
+  en: Love is the fruit of knowing
+  ur: محبت معرفت کا پھل ہے
+  fr: L'amour est le fruit de la connaissance
+  es: El amor es el fruto del conocimiento
+  tr: Sevgi marifetin meyvesidir
+  id: Cinta adalah buah dari makrifat
+summary:
+  ar: 'قول منسوب إلى أبو حامد الغزالي: «المحبة ثمرة المعرفة».'
+  en: 'A saying attributed to Abu Hamid al-Ghazali: “Love is the fruit of knowing”.'
+  ur: 'ابو حامد غزالی سے منسوب قول: «محبت معرفت کا پھل ہے».'
+  fr: 'Parole attribuée à Abu Hamid al-Ghazali : « L''amour est le fruit de la connaissance ».'
+  es: 'Dicho atribuido a Abu Hamid al-Gazalí: «El amor es el fruto del conocimiento».'
+  tr: 'Ebu Hamid el-Gazali atfedilen söz: “Sevgi marifetin meyvesidir”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hamid al-Ghazali: “Cinta adalah buah dari makrifat”.'
+text:
+  original:
+    lang: ar
+    text: المحبة ثمرة المعرفة
+  translations:
+    en:
+      text: Love is the fruit of knowing
+      license: AI-GENERATED
+    ur:
+      text: محبت معرفت کا پھل ہے
+      license: AI-GENERATED
+    fr:
+      text: L'amour est le fruit de la connaissance
+      license: AI-GENERATED
+    es:
+      text: El amor es el fruto del conocimiento
+      license: AI-GENERATED
+    tr:
+      text: Sevgi marifetin meyvesidir
+      license: AI-GENERATED
+    id:
+      text: Cinta adalah buah dari makrifat
+      license: AI-GENERATED
+attributions:
+- entity: person/al-ghazali
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/ihya-shamela-dar-al-marifa
+delivery:
+  mode: written
+  occasion:
+    ar: قوله في باب المحبة من الإحياء
+    en: From the book of love in the Ihya
+attestations:
+- source: source/ihya-shamela-dar-al-marifa
+  locator: Ihya Ulum al-Din, Kitab al-Mahabba wa-l-Shawq wa-l-Uns wa-l-Rida
+  form: verbatim
+  excerpt: ثمرة المعرفة
+sources:
+- source/ihya-shamela-dar-al-marifa
+provenance:
+  layer: own-research
+  source: source/ihya-shamela-dar-al-marifa — love and knowledge
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ghazali-2026-12-07
+status:
+  review: draft

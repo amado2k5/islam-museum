@@ -1,0 +1,75 @@
+id: quote/fatima-how-fine-the-bier
+class: quote
+label:
+  ar: ما أحسن هذا! يستر النساء من الرجال
+  en: How fine this is! It screens women from men
+  ur: یہ کتنا اچھا ہے! عورتوں کو مردوں سے پردہ
+  fr: Que ceci est beau ! Il voile les femmes
+  es: ¡Qué bello es esto! Resguarda a las mujeres de
+  tr: Bu ne güzel bir şey! Kadınları erkeklerden örtüyor
+  id: Alangkah baiknya ini! Ia menutupi wanita dari laki-laki
+summary:
+  ar: 'قول منسوب إلى فاطمة الزهراء: «ما أحسن هذا! يستر النساء من الرجال».'
+  en: 'A saying attributed to Fatima: “How fine this is! It screens women from men”.'
+  ur: 'فاطمہ الزہرا سے منسوب قول: «یہ کتنا اچھا ہے! عورتوں کو مردوں سے پردہ».'
+  fr: 'Parole attribuée à Fatima : « Que ceci est beau ! Il voile les femmes ».'
+  es: 'Dicho atribuido a Fátima: «¡Qué bello es esto! Resguarda a las mujeres de».'
+  tr: 'Fatıma''ya atfedilen söz: “Bu ne güzel bir şey! Kadınları erkeklerden örtüyor”.'
+  id: 'Perkataan yang dinisbahkan kepada Fatimah: “Alangkah baiknya ini! Ia menutupi wanita dari laki-laki”.'
+text:
+  original:
+    lang: ar
+    text: ما أحسن هذا! يستر النساء من الرجال
+  translations:
+    en:
+      text: How fine this is! It screens women from men
+      license: AI-GENERATED
+    ur:
+      text: یہ کتنا اچھا ہے! عورتوں کو مردوں سے پردہ کرتا ہے
+      license: AI-GENERATED
+    fr:
+      text: Que ceci est beau ! Il voile les femmes des hommes
+      license: AI-GENERATED
+    es:
+      text: ¡Qué bello es esto! Resguarda a las mujeres de los hombres
+      license: AI-GENERATED
+    tr:
+      text: Bu ne güzel bir şey! Kadınları erkeklerden örtüyor
+      license: AI-GENERATED
+    id:
+      text: Alangkah baiknya ini! Ia menutupi wanita dari laki-laki
+      license: AI-GENERATED
+attributions:
+- entity: person/fatima
+  standing: traditional
+  confidence: low
+  rank: 5
+  sources:
+  - source/ansab-al-ashraf
+delivery:
+  mode: spoken
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: قولها لأسماء بنت عميس في النعش
+    en: Her words to Asma bint Umays on the covered bier
+attestations:
+- source: source/ansab-al-ashraf
+  locator: the account of her funeral
+  form: verbatim
+  excerpt: يستر النساء من الرجال
+sources:
+- source/ansab-al-ashraf
+provenance:
+  layer: own-research
+  source: source/ansab-al-ashraf — the covered bier
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-fatima-2026-12-07
+status:
+  review: draft

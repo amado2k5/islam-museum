@@ -1,0 +1,69 @@
+id: quote/salman-your-body-has-a-right
+class: quote
+label:
+  ar: إن لجسدك عليك حقاً
+  en: Your body has a right over you
+  ur: تمھارے جسم کا تم پر حق ہے
+  fr: Ton corps a un droit sur toi
+  es: Tu cuerpo tiene un derecho sobre ti
+  tr: Bedeninin senin üzerinde hakkı var
+  id: Sesungguhnya tubuhmu punya hak atasmu
+summary:
+  ar: 'قول منسوب إلى سلمان الفارسي: «إن لجسدك عليك حقاً».'
+  en: 'A saying attributed to Salman al-Farisi: “Your body has a right over you”.'
+  ur: 'سلمان فارسی سے منسوب قول: «تمھارے جسم کا تم پر حق ہے».'
+  fr: 'Parole attribuée à Salman al-Farisi : « Ton corps a un droit sur toi ».'
+  es: 'Dicho atribuido a Salmán al-Farisí: «Tu cuerpo tiene un derecho sobre ti».'
+  tr: 'Selman-ı Farisi atfedilen söz: “Bedeninin senin üzerinde hakkı var”.'
+  id: 'Perkataan yang dinisbahkan kepada Salman al-Farisi: “Sesungguhnya tubuhmu punya hak atasmu”.'
+text:
+  original:
+    lang: ar
+    text: إن لجسدك عليك حقاً، وإن لعينك عليك حقاً، وإن لزوجك عليك حقاً، وإن لضيفك عليك حقاً
+  translations:
+    en:
+      text: Your body has a right over you, your eye has a right over you, your wife has a right over you, and your guest has a right over you
+      license: AI-GENERATED
+    ur:
+      text: تمھارے جسم کا تم پر حق ہے، تمھاری آنکھ کا تم پر حق ہے، تمھاری بیوی کا تم پر حق ہے اور تمھارے مہمان کا تم پر حق ہے
+      license: AI-GENERATED
+    fr:
+      text: Ton corps a un droit sur toi, ton œil a un droit sur toi, ton épouse a un droit sur toi et ton hôte a un droit sur toi
+      license: AI-GENERATED
+    es:
+      text: Tu cuerpo tiene un derecho sobre ti, tu ojo tiene un derecho sobre ti, tu esposa tiene un derecho sobre ti y tu huésped tiene un derecho sobre ti
+      license: AI-GENERATED
+    tr:
+      text: Bedeninin senin üzerinde hakkı var, gözünün senin üzerinde hakkı var, eşinin senin üzerinde hakkı var ve misafirinin senin üzerinde hakkı var
+      license: AI-GENERATED
+    id:
+      text: Sesungguhnya tubuhmu punya hak atasmu, matamu punya hak atasmu, istrimu punya hak atasmu, dan tamumu punya hak atasmu
+      license: AI-GENERATED
+attributions:
+- entity: person/salman-al-farisi
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: كلامه لأبي الدرداء في موازنة الحقوق
+    en: His counsel to Abu al-Darda on balancing the claims of worship and life
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Sawm, the account of Salman's visit to Abu al-Darda
+  form: verbatim
+  excerpt: إن لجسدك عليك حقاً
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — the counsel to Abu al-Darda
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-salman-2026-12-07
+status:
+  review: draft

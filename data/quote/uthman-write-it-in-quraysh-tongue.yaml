@@ -1,0 +1,75 @@
+id: quote/uthman-write-it-in-quraysh-tongue
+class: quote
+label:
+  ar: إذا اختلفتم أنتم وزيد بن ثابت في شيء من
+  en: If you and Zayd ibn Thabit disagree over anything
+  ur: اگر تم اور زید بن ثابت قرآن کی کسی
+  fr: Si vous et Zayd ibn Thabit divergez sur quelque
+  es: Si vosotros y Zayd ibn Zabit discrepáis sobre algo
+  tr: Siz ve Zeyd bin Sabit Kur'an'da bir şeyde ihtilaf
+  id: Jika kalian dan Zaid ibn Tsabit berselisih tentang sesuatu
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «إذا اختلفتم أنتم وزيد بن ثابت في شيء من».'
+  en: 'A saying attributed to Uthman ibn Affan: “If you and Zayd ibn Thabit disagree over anything”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «اگر تم اور زید بن ثابت قرآن کی کسی».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Si vous et Zayd ibn Thabit divergez sur quelque ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «Si vosotros y Zayd ibn Zabit discrepáis sobre algo».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Siz ve Zeyd bin Sabit Kur''an''da bir şeyde ihtilaf”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Jika kalian dan Zaid ibn Tsabit berselisih tentang sesuatu”.'
+text:
+  original:
+    lang: ar
+    text: إذا اختلفتم أنتم وزيد بن ثابت في شيء من القرآن فاكتبوه بلسان قريش، فإنه إنما نزل بلسانهم
+  translations:
+    en:
+      text: If you and Zayd ibn Thabit disagree over anything of the Qur'an, write it in the tongue of Quraysh, for it was revealed in their tongue
+      license: AI-GENERATED
+    ur:
+      text: اگر تم اور زید بن ثابت قرآن کی کسی بات میں اختلاف کرو تو اسے قریش کی زبان میں لکھو، کیونکہ وہ انھی کی زبان میں نازل ہوا ہے
+      license: AI-GENERATED
+    fr:
+      text: Si vous et Zayd ibn Thabit divergez sur quelque chose du Coran, écrivez-le dans la langue de Quraysh, car il a été révélé dans leur langue
+      license: AI-GENERATED
+    es:
+      text: Si vosotros y Zayd ibn Zabit discrepáis sobre algo del Corán, escribidlo en la lengua de Quraysh, pues fue revelado en su lengua
+      license: AI-GENERATED
+    tr:
+      text: Siz ve Zeyd bin Sabit Kur'an'da bir şeyde ihtilaf ederseniz onu Kureyş lehçesiyle yazın; çünkü o onların diliyle indirilmiştir
+      license: AI-GENERATED
+    id:
+      text: Jika kalian dan Zaid ibn Tsabit berselisih tentang sesuatu dalam Al-Qur'an, tulislah dengan bahasa Quraisy, karena ia diturunkan dalam bahasa mereka
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  date:
+    edtf: '0650'
+    hijri: '0030'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: توجيهه للجنة نسخ المصاحف
+    en: His instruction to the committee copying the codices
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab Fada'il al-Qur'an, the account of Uthman's codices
+  form: verbatim
+  excerpt: فاكتبوه بلسان قريش
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — instruction to the codex committee
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

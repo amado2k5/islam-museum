@@ -1,0 +1,77 @@
+id: quote/uthman-no-love-after-killing
+class: quote
+label:
+  ar: فوالله لو قتلتموني لما كنتم بعدي متحابين أبداً
+  en: By Allah, if you killed me you would never
+  ur: اللہ کی قسم! اگر تم مجھے قتل کرو گے
+  fr: Par Allah, si vous me tuez, vous ne serez
+  es: Por Alá, si me matáis, jamás volveréis a estar
+  tr: Allah'a yemin olsun
+  id: Demi Allah, jika kalian membunuhku, kalian tidak akan bersatu
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «فوالله لو قتلتموني لما كنتم بعدي متحابين أبداً».'
+  en: 'A saying attributed to Uthman ibn Affan: “By Allah, if you killed me you would never”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «اللہ کی قسم! اگر تم مجھے قتل کرو گے».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Par Allah, si vous me tuez, vous ne serez ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «Por Alá, si me matáis, jamás volveréis a estar».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Allah''a yemin olsun”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Demi Allah, jika kalian membunuhku, kalian tidak akan bersatu”.'
+text:
+  original:
+    lang: ar
+    text: فوالله لو قتلتموني لما كنتم بعدي متحابين أبداً
+  translations:
+    en:
+      text: By Allah, if you killed me you would never again be united in love
+      license: AI-GENERATED
+    ur:
+      text: اللہ کی قسم! اگر تم مجھے قتل کرو گے تو اس کے بعد تم کبھی آپس میں محبت کرنے والے نہ ہو گے
+      license: AI-GENERATED
+    fr:
+      text: Par Allah, si vous me tuez, vous ne serez jamais plus unis dans l'affection
+      license: AI-GENERATED
+    es:
+      text: Por Alá, si me matáis, jamás volveréis a estar unidos en afecto
+      license: AI-GENERATED
+    tr:
+      text: Allah'a yemin olsun, beni öldürürseniz benden sonra bir daha sevgi içinde birleşemezsiniz
+      license: AI-GENERATED
+    id:
+      text: Demi Allah, jika kalian membunuhku, kalian tidak akan bersatu dalam kasih sayang selamanya
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/tarikh-al-tabari
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: spoken
+  date:
+    edtf: '0656'
+    hijri: '0035'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: إنذاره المقتحمين يوم الدار
+    en: His warning to the insurgents on the Day of the House
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 35 AH, the siege dialogue
+  form: verbatim
+  excerpt: لو قتلتموني لما كنتم بعدي متحابين
+sources:
+- source/tarikh-al-tabari
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari and source/al-bidaya-wal-nihaya — warning during the siege
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

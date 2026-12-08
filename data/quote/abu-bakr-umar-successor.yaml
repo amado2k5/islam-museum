@@ -1,0 +1,77 @@
+id: quote/abu-bakr-umar-successor
+class: quote
+label:
+  ar: إني قد استخلفت عليكم عمر بن الخطاب
+  en: I have appointed Umar ibn al-Khattab as my successor
+  ur: میں نے عمر بن خطاب کو تم پر اپنا
+  fr: J'ai désigné Umar ibn al-Khattab comme mon successeur sur
+  es: He nombrado a Umar ibn al-Jattab como mi sucesor
+  tr: Sizin üzerinize Ömer bin Hattab'ı halef tayin ettim
+  id: Aku telah mengangkat Umar ibn al-Khattab sebagai penggantiku atas
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «إني قد استخلفت عليكم عمر بن الخطاب».'
+  en: 'A saying attributed to Abu Bakr: “I have appointed Umar ibn al-Khattab as my successor”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «میں نے عمر بن خطاب کو تم پر اپنا».'
+  fr: 'Parole attribuée à Abu Bakr : « J''ai désigné Umar ibn al-Khattab comme mon successeur sur ».'
+  es: 'Dicho atribuido a Abu Bakr: «He nombrado a Umar ibn al-Jattab como mi sucesor».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Sizin üzerinize Ömer bin Hattab''ı halef tayin ettim”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Aku telah mengangkat Umar ibn al-Khattab sebagai penggantiku atas”.'
+text:
+  original:
+    lang: ar
+    text: إني قد استخلفت عليكم عمر بن الخطاب
+  translations:
+    en:
+      text: I have appointed Umar ibn al-Khattab as my successor over you
+      license: AI-GENERATED
+    ur:
+      text: میں نے عمر بن خطاب کو تم پر اپنا جانشین مقرر کیا ہے
+      license: AI-GENERATED
+    fr:
+      text: J'ai désigné Umar ibn al-Khattab comme mon successeur sur vous
+      license: AI-GENERATED
+    es:
+      text: He nombrado a Umar ibn al-Jattab como mi sucesor sobre vosotros
+      license: AI-GENERATED
+    tr:
+      text: Sizin üzerinize Ömer bin Hattab'ı halef tayin ettim
+      license: AI-GENERATED
+    id:
+      text: Aku telah mengangkat Umar ibn al-Khattab sebagai penggantiku atas kalian
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: traditional
+  confidence: medium
+  rank: 10
+  sources:
+  - source/tarikh-al-tabari
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: testament
+  date:
+    edtf: '0634'
+    hijri: '0013'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: وصيته التي أملاها على عثمان عند احتضاره
+    en: The testament he dictated to Uthman ibn Affan in his final illness
+attestations:
+- source: source/tarikh-al-tabari
+  locator: events of year 13 AH, Abu Bakr's testament
+  form: verbatim
+  excerpt: إني قد استخلفت عليكم عمر بن الخطاب
+sources:
+- source/tarikh-al-tabari
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-al-tabari and source/al-bidaya-wal-nihaya — the written testament naming Umar
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

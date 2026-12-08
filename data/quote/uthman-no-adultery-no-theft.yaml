@@ -1,0 +1,70 @@
+id: quote/uthman-no-adultery-no-theft
+class: quote
+label:
+  ar: ما زنيت في جاهلية ولا إسلام
+  en: I never fornicated in the days of ignorance
+  ur: میں نے نہ جاہلیت میں بدکاری کی اور نہ
+  fr: Je n'ai forniqué ni à l'époque de l'ignorance ni
+  es: No forniqué ni en la época de la ignorancia
+  tr: Ne cahiliye döneminde ne de İslam'da zina ettim
+  id: Aku tidak pernah berzina di masa jahiliah maupun Islam
+summary:
+  ar: 'قول منسوب إلى عثمان بن عفان: «ما زنيت في جاهلية ولا إسلام».'
+  en: 'A saying attributed to Uthman ibn Affan: “I never fornicated in the days of ignorance”.'
+  ur: 'عثمان بن عفان سے منسوب قول: «میں نے نہ جاہلیت میں بدکاری کی اور نہ».'
+  fr: 'Parole attribuée à Uthman ibn Affan : « Je n''ai forniqué ni à l''époque de l''ignorance ni ».'
+  es: 'Dicho atribuido a Uthman ibn Affan: «No forniqué ni en la época de la ignorancia».'
+  tr: 'Osman bin Affan''a atfedilen söz: “Ne cahiliye döneminde ne de İslam''da zina ettim”.'
+  id: 'Perkataan yang dinisbahkan kepada Uthman ibn Affan: “Aku tidak pernah berzina di masa jahiliah maupun Islam”.'
+text:
+  original:
+    lang: ar
+    text: ما زنيت في جاهلية ولا إسلام، وما سرقت في جاهلية ولا إسلام
+  translations:
+    en:
+      text: I never fornicated in the days of ignorance or in Islam, and I never stole in the days of ignorance or in Islam
+      license: AI-GENERATED
+    ur:
+      text: میں نے نہ جاہلیت میں بدکاری کی اور نہ اسلام میں، اور نہ جاہلیت میں چوری کی اور نہ اسلام میں
+      license: AI-GENERATED
+    fr:
+      text: Je n'ai forniqué ni à l'époque de l'ignorance ni en islam, et je n'ai volé ni à l'époque de l'ignorance ni en islam
+      license: AI-GENERATED
+    es:
+      text: No forniqué ni en la época de la ignorancia ni en el islam, y no robé ni en la época de la ignorancia ni en el islam
+      license: AI-GENERATED
+    tr:
+      text: Ne cahiliye döneminde ne de İslam'da zina ettim; ne cahiliyede ne de İslam'da hırsızlık ettim
+      license: AI-GENERATED
+    id:
+      text: Aku tidak pernah berzina di masa jahiliah maupun Islam, dan tidak pernah mencuri di masa jahiliah maupun Islam
+      license: AI-GENERATED
+attributions:
+- entity: person/uthman-ibn-affan
+  standing: traditional
+  confidence: medium
+  rank: 7
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+  - source/al-bidaya-wal-nihaya
+delivery:
+  mode: spoken
+  occasion:
+    ar: من شهادته على نفسه في مواقف حياته
+    en: From his self-testimony recalled in the biographical sources
+attestations:
+- source: source/tarikh-dimashq-ibn-asakir-fikr-1995
+  locator: reports on Uthman's conduct
+  form: verbatim
+  excerpt: ما زنيت في جاهلية ولا إسلام
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+- source/al-bidaya-wal-nihaya
+provenance:
+  layer: own-research
+  source: source/tarikh-dimashq-ibn-asakir-fikr-1995 and source/al-bidaya-wal-nihaya — self-testimony
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-uthman-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,68 @@
+id: quote/umar2-support-the-wronged
+class: quote
+label:
+  ar: انصر المظلوم واربط على الظالم وابتن العدل
+  en: Support the wronged
+  ur: مظلوم کی مدد کرو
+  fr: Secours l'opprimé, enchaîne l'oppresseur et bâtis sur la justice
+  es: Socorre al oprimido
+  tr: Mazluma yardım et
+  id: Tolonglah yang terzalimi
+summary:
+  ar: 'قول منسوب إلى عمر بن عبد العزيز: «انصر المظلوم واربط على الظالم وابتن العدل».'
+  en: 'A saying attributed to Umar ibn Abd al-Aziz: “Support the wronged”.'
+  ur: 'عمر بن عبدالعزیز سے منسوب قول: «مظلوم کی مدد کرو».'
+  fr: 'Parole attribuée à Umar ibn Abd al-Aziz : « Secours l''opprimé, enchaîne l''oppresseur et bâtis sur la justice ».'
+  es: 'Dicho atribuido a Úmar ibn Abd al-Aziz: «Socorre al oprimido».'
+  tr: 'Ömer bin Abdülaziz atfedilen söz: “Mazluma yardım et”.'
+  id: 'Perkataan yang dinisbahkan kepada Umar bin Abdul Aziz: “Tolonglah yang terzalimi”.'
+text:
+  original:
+    lang: ar
+    text: انصر المظلوم واربط على الظالم وابتن العدل
+  translations:
+    en:
+      text: Support the wronged, restrain the wrongdoer, and build upon justice
+      license: AI-GENERATED
+    ur:
+      text: مظلوم کی مدد کرو، ظالم کو روکو اور انصاف کی بنیاد رکھو
+      license: AI-GENERATED
+    fr:
+      text: Secours l'opprimé, enchaîne l'oppresseur et bâtis sur la justice
+      license: AI-GENERATED
+    es:
+      text: Socorre al oprimido, ata al opresor y edifica sobre la justicia
+      license: AI-GENERATED
+    tr:
+      text: Mazluma yardım et, zalimi engelle ve adaleti esas al
+      license: AI-GENERATED
+    id:
+      text: Tolonglah yang terzalimi, cegah yang menzalimi, dan tegakkan keadilan
+      license: AI-GENERATED
+attributions:
+- entity: person/umar-ibn-abd-al-aziz
+  standing: traditional
+  confidence: medium
+  rank: 6
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: letter
+  occasion:
+    ar: من كتبه إلى عماله في الولايات
+    en: From his letters to his officers in the provinces
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the letters of Umar ibn Abd al-Aziz to his agents
+  form: verbatim
+  excerpt: انصر المظلوم
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — letters to his officers
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-umar2-2026-12-07
+status:
+  review: draft

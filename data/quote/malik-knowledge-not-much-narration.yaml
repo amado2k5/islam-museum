@@ -1,0 +1,69 @@
+id: quote/malik-knowledge-not-much-narration
+class: quote
+label:
+  ar: ليس العلم بكثرة الرواية
+  en: Knowledge is not a wealth of narration
+  ur: علم روایت کی کثرت کا نام نہیں
+  fr: Le savoir n'est pas l'abondance de la transmission
+  es: El conocimiento no es la abundancia de transmisiones
+  tr: İlim, rivayet çokluğu değildir
+  id: Ilmu itu bukan banyaknya riwayat
+summary:
+  ar: 'قول منسوب إلى مالك بن أنس: «ليس العلم بكثرة الرواية».'
+  en: 'A saying attributed to Malik ibn Anas: “Knowledge is not a wealth of narration”.'
+  ur: 'مالک بن انس سے منسوب قول: «علم روایت کی کثرت کا نام نہیں».'
+  fr: 'Parole attribuée à Malik ibn Anas : « Le savoir n''est pas l''abondance de la transmission ».'
+  es: 'Dicho atribuido a Málik ibn Anas: «El conocimiento no es la abundancia de transmisiones».'
+  tr: 'Malik bin Enes atfedilen söz: “İlim, rivayet çokluğu değildir”.'
+  id: 'Perkataan yang dinisbahkan kepada Malik bin Anas: “Ilmu itu bukan banyaknya riwayat”.'
+text:
+  original:
+    lang: ar
+    text: ليس العلم بكثرة الرواية، إنما العلم نور يقذفه الله في القلب
+  translations:
+    en:
+      text: Knowledge is not a wealth of narration; knowledge is a light Allah casts into the heart
+      license: AI-GENERATED
+    ur:
+      text: علم روایت کی کثرت کا نام نہیں؛ علم تو وہ نور ہے جو اللہ دل میں ڈالتا ہے
+      license: AI-GENERATED
+    fr:
+      text: Le savoir n'est pas l'abondance de la transmission ; le savoir est une lumière qu'Allah jette dans le cœur
+      license: AI-GENERATED
+    es:
+      text: El conocimiento no es la abundancia de transmisiones; el conocimiento es una luz que Alá arroja al corazón
+      license: AI-GENERATED
+    tr:
+      text: İlim, rivayet çokluğu değildir; ilim, Allah'ın kalbe attığı bir nurdur
+      license: AI-GENERATED
+    id:
+      text: Ilmu itu bukan banyaknya riwayat; ilmu adalah cahaya yang Allah lemparkan ke dalam hati
+      license: AI-GENERATED
+attributions:
+- entity: person/malik-ibn-anas
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: قوله في حقيقة العلم
+    en: On the true nature of knowledge
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Malik ibn Anas
+  form: verbatim
+  excerpt: نور يقذفه الله في القلب
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — the nature of knowledge
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-malik-2026-12-07
+status:
+  review: draft

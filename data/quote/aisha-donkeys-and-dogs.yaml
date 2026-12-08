@@ -1,0 +1,69 @@
+id: quote/aisha-donkeys-and-dogs
+class: quote
+label:
+  ar: لقد شبهتمونا بالحمير والكلاب
+  en: You have likened us to donkeys and dogs
+  ur: تم نے ہمیں گدھوں اور کتوں سے تشبیہ دی
+  fr: Vous nous avez comparées aux ânes et aux chiens
+  es: Nos habéis comparado con los asnos y los perros
+  tr: Bizi eşeklere ve köpeklere benzettiniz
+  id: Kalian telah menyerupakan kami dengan keledai dan anjing
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «لقد شبهتمونا بالحمير والكلاب».'
+  en: 'A saying attributed to Aisha: “You have likened us to donkeys and dogs”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «تم نے ہمیں گدھوں اور کتوں سے تشبیہ دی».'
+  fr: 'Parole attribuée à Aïcha : « Vous nous avez comparées aux ânes et aux chiens ».'
+  es: 'Dicho atribuido a Aisha: «Nos habéis comparado con los asnos y los perros».'
+  tr: 'Aişe''ye atfedilen söz: “Bizi eşeklere ve köpeklere benzettiniz”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Kalian telah menyerupakan kami dengan keledai dan anjing”.'
+text:
+  original:
+    lang: ar
+    text: لقد شبهتمونا بالحمير والكلاب
+  translations:
+    en:
+      text: You have likened us to donkeys and dogs
+      license: AI-GENERATED
+    ur:
+      text: تم نے ہمیں گدھوں اور کتوں سے تشبیہ دی
+      license: AI-GENERATED
+    fr:
+      text: Vous nous avez comparées aux ânes et aux chiens
+      license: AI-GENERATED
+    es:
+      text: Nos habéis comparado con los asnos y los perros
+      license: AI-GENERATED
+    tr:
+      text: Bizi eşeklere ve köpeklere benzettiniz
+      license: AI-GENERATED
+    id:
+      text: Kalian telah menyerupakan kami dengan keledai dan anjing
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 3
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  place: place/medina
+  occasion:
+    ar: ردها على رواية قطع الصلاة
+    en: Her retort to the report that women, donkeys and dogs interrupt prayer
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Hayd, the report on what interrupts prayer
+  form: verbatim
+  excerpt: شبهتمونا بالحمير والكلاب
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — Aisha's retort on the interrupted-prayer report
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

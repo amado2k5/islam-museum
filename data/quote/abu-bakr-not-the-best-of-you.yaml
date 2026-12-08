@@ -1,0 +1,78 @@
+id: quote/abu-bakr-not-the-best-of-you
+class: quote
+label:
+  ar: أيها الناس، إني قد وليت عليكم ولست بخيركم، فإن
+  en: O people, I have been put in charge of
+  ur: اے لوگو! مجھے تم پر منتظم کیا گیا ہے
+  fr: Ô gens, j'ai été chargé de vous alors que
+  es: Oh gentes, he sido puesto a cargo de vosotros
+  tr: Ey insanlar! En hayırlınız olmadığım hâlde size yönetici kılındım
+  id: Wahai manusia, aku telah diangkat memimpin kalian padahal aku
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «أيها الناس، إني قد وليت عليكم ولست بخيركم، فإن».'
+  en: 'A saying attributed to Abu Bakr: “O people, I have been put in charge of”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «اے لوگو! مجھے تم پر منتظم کیا گیا ہے».'
+  fr: 'Parole attribuée à Abu Bakr : « Ô gens, j''ai été chargé de vous alors que ».'
+  es: 'Dicho atribuido a Abu Bakr: «Oh gentes, he sido puesto a cargo de vosotros».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Ey insanlar! En hayırlınız olmadığım hâlde size yönetici kılındım”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Wahai manusia, aku telah diangkat memimpin kalian padahal aku”.'
+text:
+  original:
+    lang: ar
+    text: أيها الناس، إني قد وليت عليكم ولست بخيركم، فإن أحسنت فأعينوني وإن أسأت فقوموني
+  translations:
+    en:
+      text: O people, I have been put in charge of you although I am not the best of you; if I do well, support me, and if I do wrong, set me right
+      license: AI-GENERATED
+    ur:
+      text: اے لوگو! مجھے تم پر منتظم کیا گیا ہے حالانکہ میں تم میں بہتر نہیں ہوں؛ اگر میں بھلائی کروں تو میری مدد کرو، اور اگر خطا کروں تو مجھے سیدھا کرو
+      license: AI-GENERATED
+    fr:
+      text: Ô gens, j'ai été chargé de vous alors que je ne suis pas le meilleur d'entre vous ; si je fais bien, aidez-moi, et si je fais mal, redressez-moi
+      license: AI-GENERATED
+    es:
+      text: Oh gentes, he sido puesto a cargo de vosotros aunque no soy el mejor de vosotros; si hago bien, ayudadme, y si hago mal, enderezadme
+      license: AI-GENERATED
+    tr:
+      text: Ey insanlar! En hayırlınız olmadığım hâlde size yönetici kılındım; iyilik yaparsam bana yardım edin, hata edersem beni doğrultun
+      license: AI-GENERATED
+    id:
+      text: Wahai manusia, aku telah diangkat memimpin kalian padahal aku bukan yang terbaik di antara kalian; jika aku berbuat baik, bantulah aku, dan jika aku keliru, luruskanlah aku
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/al-bidaya-wal-nihaya
+  - source/tarikh-al-tabari
+delivery:
+  mode: sermon
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  event: event/saqifa
+  occasion:
+    ar: أول خطبة بعد بيعة السقيفة
+    en: Opening words of the first address after the pledge of allegiance at the Saqifa
+attestations:
+- source: source/al-bidaya-wal-nihaya
+  locator: year 11 AH, the pledge to Abu Bakr
+  form: verbatim
+  excerpt: إني قد وليت عليكم ولست بخيركم
+sources:
+- source/al-bidaya-wal-nihaya
+- source/tarikh-al-tabari
+provenance:
+  layer: own-research
+  source: source/al-bidaya-wal-nihaya and source/tarikh-al-tabari — accession address after the Saqifa pledge
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

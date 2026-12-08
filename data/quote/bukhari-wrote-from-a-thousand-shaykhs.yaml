@@ -1,0 +1,70 @@
+id: quote/bukhari-wrote-from-a-thousand-shaykhs
+class: quote
+label:
+  ar: كتبت عن ألف وثمانين رجلاً من أهل العلم
+  en: I wrote down hadith from a thousand
+  ur: میں نے ایک ہزار اسی اہل علم سے حدیثیں
+  fr: J'ai écrit auprès de mille quatre-vingts savants
+  es: Escribí a nombre de mil ochenta hombres de ciencia
+  tr: Bin seksen ilim ehli adamdan yazdım
+  id: Aku menulis dari seribu delapan puluh orang ahli ilmu
+summary:
+  ar: 'قول منسوب إلى محمد بن إسماعيل البخاري: «كتبت عن ألف وثمانين رجلاً من أهل العلم».'
+  en: 'A saying attributed to Muhammad ibn Isma''il al-Bukhari: “I wrote down hadith from a thousand”.'
+  ur: 'محمد بن اسماعیل بخاری سے منسوب قول: «میں نے ایک ہزار اسی اہل علم سے حدیثیں».'
+  fr: 'Parole attribuée à Muhammad ibn Isma''il al-Bukhari : « J''ai écrit auprès de mille quatre-vingts savants ».'
+  es: 'Dicho atribuido a Muhammad ibn Isma''il al-Bujari: «Escribí a nombre de mil ochenta hombres de ciencia».'
+  tr: 'Muhammed bin İsmail el-Buhari atfedilen söz: “Bin seksen ilim ehli adamdan yazdım”.'
+  id: 'Perkataan yang dinisbahkan kepada Muhammad bin Isma''il al-Bukhari: “Aku menulis dari seribu delapan puluh orang ahli ilmu”.'
+text:
+  original:
+    lang: ar
+    text: كتبت عن ألف وثمانين رجلاً من أهل العلم
+  translations:
+    en:
+      text: I wrote down hadith from a thousand and eighty men of knowledge
+      license: AI-GENERATED
+    ur:
+      text: میں نے ایک ہزار اسی اہل علم سے حدیثیں لکھیں
+      license: AI-GENERATED
+    fr:
+      text: J'ai écrit auprès de mille quatre-vingts savants
+      license: AI-GENERATED
+    es:
+      text: Escribí a nombre de mil ochenta hombres de ciencia
+      license: AI-GENERATED
+    tr:
+      text: Bin seksen ilim ehli adamdan yazdım
+      license: AI-GENERATED
+    id:
+      text: Aku menulis dari seribu delapan puluh orang ahli ilmu
+      license: AI-GENERATED
+attributions:
+- entity: person/al-bukhari
+  standing: traditional
+  confidence: medium
+  rank: 3
+  sources:
+  - source/tarikh-baghdad-khatib
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  occasion:
+    ar: قوله في عدد مشايخه
+    en: On the number of his teachers
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the tarjama of al-Bukhari
+  form: verbatim
+  excerpt: ألف وثمانين رجلاً من أهل العلم
+sources:
+- source/tarikh-baghdad-khatib
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — his teachers
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-bukhari-2026-12-07
+status:
+  review: draft

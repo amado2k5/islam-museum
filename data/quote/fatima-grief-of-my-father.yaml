@@ -1,0 +1,75 @@
+id: quote/fatima-grief-of-my-father
+class: quote
+label:
+  ar: وا كرب أبتاه
+  en: Oh, the anguish of my father!
+  ur: ہائے میرے والد کی شدت!
+  fr: Ô l'angoisse de mon père !
+  es: ¡Oh, la angustia de mi padre!
+  tr: Babamın ıstırabı vay!
+  id: Wah, kesedihan ayahku!
+summary:
+  ar: 'قول منسوب إلى فاطمة الزهراء: «وا كرب أبتاه».'
+  en: 'A saying attributed to Fatima: “Oh, the anguish of my father!”.'
+  ur: 'فاطمہ الزہرا سے منسوب قول: «ہائے میرے والد کی شدت!».'
+  fr: 'Parole attribuée à Fatima : « Ô l''angoisse de mon père ! ».'
+  es: 'Dicho atribuido a Fátima: «¡Oh, la angustia de mi padre!».'
+  tr: 'Fatıma''ya atfedilen söz: “Babamın ıstırabı vay!”.'
+  id: 'Perkataan yang dinisbahkan kepada Fatimah: “Wah, kesedihan ayahku!”.'
+text:
+  original:
+    lang: ar
+    text: وا كرب أبتاه
+  translations:
+    en:
+      text: Oh, the anguish of my father!
+      license: AI-GENERATED
+    ur:
+      text: ہائے میرے والد کی شدت!
+      license: AI-GENERATED
+    fr:
+      text: Ô l'angoisse de mon père !
+      license: AI-GENERATED
+    es:
+      text: ¡Oh, la angustia de mi padre!
+      license: AI-GENERATED
+    tr:
+      text: Babamın ıstırabı vay!
+      license: AI-GENERATED
+    id:
+      text: Wah, kesedihan ayahku!
+      license: AI-GENERATED
+attributions:
+- entity: person/fatima
+  standing: established
+  confidence: high
+  rank: 4
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: spoken
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: قولها عندما سمعت النبي يجود بنفسه
+    en: Her cry when she heard the Prophet in his final illness
+attestations:
+- source: source/sahih-al-bukhari
+  locator: the account of the Prophet's illness
+  form: verbatim
+  excerpt: وا كرب أبتاه
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — her cry at the Prophet's illness
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-fatima-2026-12-07
+status:
+  review: draft

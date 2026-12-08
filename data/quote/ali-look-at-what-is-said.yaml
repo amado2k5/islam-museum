@@ -1,0 +1,70 @@
+id: quote/ali-look-at-what-is-said
+class: quote
+label:
+  ar: انظر إلى ما قال ولا تنظر إلى من قال
+  en: Look at what is said
+  ur: دیکھو کہ کیا کہا گیا
+  fr: Regarde ce qui est dit
+  es: Mira lo que se dice
+  tr: Kimin söylediğine değil
+  id: Lihatlah apa yang dikatakan
+summary:
+  ar: 'قول منسوب إلى علي بن أبي طالب: «انظر إلى ما قال ولا تنظر إلى من قال».'
+  en: 'A saying attributed to Ali ibn Abi Talib: “Look at what is said”.'
+  ur: 'علی بن ابی طالب سے منسوب قول: «دیکھو کہ کیا کہا گیا».'
+  fr: 'Parole attribuée à Ali ibn Abi Talib : « Regarde ce qui est dit ».'
+  es: 'Dicho atribuido a Ali ibn Abi Talib: «Mira lo que se dice».'
+  tr: 'Ali bin Ebi Talib''e atfedilen söz: “Kimin söylediğine değil”.'
+  id: 'Perkataan yang dinisbahkan kepada Ali ibn Abi Thalib: “Lihatlah apa yang dikatakan”.'
+text:
+  original:
+    lang: ar
+    text: انظر إلى ما قال ولا تنظر إلى من قال
+  translations:
+    en:
+      text: Look at what is said, not at who said it
+      license: AI-GENERATED
+    ur:
+      text: دیکھو کہ کیا کہا گیا، یہ نہ دیکھو کہ کس نے کہا
+      license: AI-GENERATED
+    fr:
+      text: Regarde ce qui est dit, et non qui l'a dit
+      license: AI-GENERATED
+    es:
+      text: Mira lo que se dice, no quién lo dice
+      license: AI-GENERATED
+    tr:
+      text: Kimin söylediğine değil, ne söylediğine bak
+      license: AI-GENERATED
+    id:
+      text: Lihatlah apa yang dikatakan, bukan siapa yang mengatakannya
+      license: AI-GENERATED
+attributions:
+- entity: person/ali-ibn-abi-talib
+  standing: traditional
+  confidence: medium
+  rank: 8
+  sources:
+  - source/iqd-farid-jamaliyya-1913
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+delivery:
+  mode: spoken
+  occasion:
+    ar: من كلماته الحكمية
+    en: From his transmitted aphorisms
+attestations:
+- source: source/iqd-farid-jamaliyya-1913
+  locator: Ali's wisdom sayings in al-Iqd al-Farid
+  form: verbatim
+  excerpt: انظر إلى ما قال
+sources:
+- source/iqd-farid-jamaliyya-1913
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+provenance:
+  layer: own-research
+  source: source/iqd-farid-jamaliyya-1913 and source/tarikh-dimashq-ibn-asakir-fikr-1995 — aphorisms of Ali
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ali-2026-12-07
+status:
+  review: draft

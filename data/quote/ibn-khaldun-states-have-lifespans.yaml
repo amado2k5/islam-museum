@@ -1,0 +1,68 @@
+id: quote/ibn-khaldun-states-have-lifespans
+class: quote
+label:
+  ar: للدولة أعمار طبيعية كما للأشخاص
+  en: States have natural lifespans
+  ur: ریاستوں کی فطری عمریں ہوتی ہیں جیسے افراد کی
+  fr: Les États ont des âges naturels
+  es: Los Estados tienen edades naturales
+  tr: Devletlerin, tıpkı kişiler gibi, tabii ömürleri vardır
+  id: Negara memiliki umur alami sebagaimana manusia
+summary:
+  ar: 'قول منسوب إلى عبد الرحمن بن خلدون: «للدولة أعمار طبيعية كما للأشخاص».'
+  en: 'A saying attributed to Abd al-Rahman ibn Khaldun: “States have natural lifespans”.'
+  ur: 'عبدالرحمٰن بن خلدون سے منسوب قول: «ریاستوں کی فطری عمریں ہوتی ہیں جیسے افراد کی».'
+  fr: 'Parole attribuée à Abd al-Rahman ibn Khaldun : « Les États ont des âges naturels ».'
+  es: 'Dicho atribuido a Abderramán ibn Jaldún: «Los Estados tienen edades naturales».'
+  tr: 'Abdürrahman bin Haldun atfedilen söz: “Devletlerin, tıpkı kişiler gibi, tabii ömürleri vardır”.'
+  id: 'Perkataan yang dinisbahkan kepada Abdurrahman bin Khaldun: “Negara memiliki umur alami sebagaimana manusia”.'
+text:
+  original:
+    lang: ar
+    text: للدولة أعمار طبيعية كما للأشخاص
+  translations:
+    en:
+      text: States have natural lifespans, just as persons do
+      license: AI-GENERATED
+    ur:
+      text: ریاستوں کی فطری عمریں ہوتی ہیں جیسے افراد کی ہوتی ہیں
+      license: AI-GENERATED
+    fr:
+      text: Les États ont des âges naturels, comme les personnes
+      license: AI-GENERATED
+    es:
+      text: Los Estados tienen edades naturales, igual que las personas
+      license: AI-GENERATED
+    tr:
+      text: Devletlerin, tıpkı kişiler gibi, tabii ömürleri vardır
+      license: AI-GENERATED
+    id:
+      text: Negara memiliki umur alami sebagaimana manusia
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-khaldun
+  standing: established
+  confidence: medium
+  rank: 5
+  sources:
+  - source/muqaddima-ibn-khaldun
+delivery:
+  mode: written
+  occasion:
+    ar: قوله في أطوار الدولة من المقدمة
+    en: On the life-stages of states in the Muqaddima
+attestations:
+- source: source/muqaddima-ibn-khaldun
+  locator: the Muqaddima, the chapter on the life of dynasties
+  form: verbatim
+  excerpt: أعمار طبيعية كما للأشخاص
+sources:
+- source/muqaddima-ibn-khaldun
+provenance:
+  layer: own-research
+  source: source/muqaddima-ibn-khaldun — the lifespan of states
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-khaldun-2026-12-07
+status:
+  review: draft

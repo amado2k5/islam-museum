@@ -1,0 +1,69 @@
+id: quote/aisha-combed-his-hair-while-menstruating
+class: quote
+label:
+  ar: كنت أترجل رسول الله وأنا حائض
+  en: I used to comb the Messenger of Allah's hair
+  ur: میں رسول اللہ کے بال کنگھی کرتی تھی اور
+  fr: Je coiffais le Messager d'Allah alors que j'avais mes
+  es: Peinaba al Mensajero de Alá estando menstruante
+  tr: Hayızlı olduğum hâlde Resulullah'ın saçını tarardım
+  id: Aku menyisir rambut Rasulullah padahal aku sedang haid
+summary:
+  ar: 'قول منسوب إلى عائشة أم المؤمنين: «كنت أترجل رسول الله وأنا حائض».'
+  en: 'A saying attributed to Aisha: “I used to comb the Messenger of Allah''s hair”.'
+  ur: 'عائشہ ام المؤمنین سے منسوب قول: «میں رسول اللہ کے بال کنگھی کرتی تھی اور».'
+  fr: 'Parole attribuée à Aïcha : « Je coiffais le Messager d''Allah alors que j''avais mes ».'
+  es: 'Dicho atribuido a Aisha: «Peinaba al Mensajero de Alá estando menstruante».'
+  tr: 'Aişe''ye atfedilen söz: “Hayızlı olduğum hâlde Resulullah''ın saçını tarardım”.'
+  id: 'Perkataan yang dinisbahkan kepada Aisyah: “Aku menyisir rambut Rasulullah padahal aku sedang haid”.'
+text:
+  original:
+    lang: ar
+    text: كنت أترجل رسول الله وأنا حائض
+  translations:
+    en:
+      text: I used to comb the Messenger of Allah's hair while I was menstruating
+      license: AI-GENERATED
+    ur:
+      text: میں رسول اللہ کے بال کنگھی کرتی تھی اور میں حیض کی حالت میں ہوتی تھی
+      license: AI-GENERATED
+    fr:
+      text: Je coiffais le Messager d'Allah alors que j'avais mes règles
+      license: AI-GENERATED
+    es:
+      text: Peinaba al Mensajero de Alá estando menstruante
+      license: AI-GENERATED
+    tr:
+      text: Hayızlı olduğum hâlde Resulullah'ın saçını tarardım
+      license: AI-GENERATED
+    id:
+      text: Aku menyisir rambut Rasulullah padahal aku sedang haid
+      license: AI-GENERATED
+attributions:
+- entity: person/aisha
+  standing: established
+  confidence: high
+  rank: 9
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: من أخبارها عن حياتهما
+    en: From her reports of their life together
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Hayd, the report on combing his hair
+  form: verbatim
+  excerpt: كنت أترجل رسول الله
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — her report of daily life
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-aisha-2026-12-07
+status:
+  review: draft

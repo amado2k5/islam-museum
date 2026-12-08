@@ -1,0 +1,68 @@
+id: quote/bukhari-nothing-but-sound-in-jami
+class: quote
+label:
+  ar: لم أضع في كتابي الجامع إلا حديثاً صحيحاً
+  en: I placed in my book al-Jami' nothing but sound
+  ur: میں نے اپنی کتاب الجامع میں صرف صحیح حدیثیں
+  fr: Je n'ai mis dans mon livre al-Jami' que des
+  es: No puse en mi libro al-Jami' más que hadices
+  tr: El-Cami adlı kitabıma ancak sahih hadis koydum
+  id: Aku tidak memasukkan ke dalam kitabku al-Jami' kecuali hadis
+summary:
+  ar: 'قول منسوب إلى محمد بن إسماعيل البخاري: «لم أضع في كتابي الجامع إلا حديثاً صحيحاً».'
+  en: 'A saying attributed to Muhammad ibn Isma''il al-Bukhari: “I placed in my book al-Jami'' nothing but sound”.'
+  ur: 'محمد بن اسماعیل بخاری سے منسوب قول: «میں نے اپنی کتاب الجامع میں صرف صحیح حدیثیں».'
+  fr: 'Parole attribuée à Muhammad ibn Isma''il al-Bukhari : « Je n''ai mis dans mon livre al-Jami'' que des ».'
+  es: 'Dicho atribuido a Muhammad ibn Isma''il al-Bujari: «No puse en mi libro al-Jami'' más que hadices».'
+  tr: 'Muhammed bin İsmail el-Buhari atfedilen söz: “El-Cami adlı kitabıma ancak sahih hadis koydum”.'
+  id: 'Perkataan yang dinisbahkan kepada Muhammad bin Isma''il al-Bukhari: “Aku tidak memasukkan ke dalam kitabku al-Jami'' kecuali hadis”.'
+text:
+  original:
+    lang: ar
+    text: لم أضع في كتابي الجامع إلا حديثاً صحيحاً
+  translations:
+    en:
+      text: I placed in my book al-Jami' nothing but sound hadith
+      license: AI-GENERATED
+    ur:
+      text: میں نے اپنی کتاب الجامع میں صرف صحیح حدیثیں رکھی ہیں
+      license: AI-GENERATED
+    fr:
+      text: Je n'ai mis dans mon livre al-Jami' que des hadiths authentiques
+      license: AI-GENERATED
+    es:
+      text: No puse en mi libro al-Jami' más que hadices auténticos
+      license: AI-GENERATED
+    tr:
+      text: El-Cami adlı kitabıma ancak sahih hadis koydum
+      license: AI-GENERATED
+    id:
+      text: Aku tidak memasukkan ke dalam kitabku al-Jami' kecuali hadis yang sahih
+      license: AI-GENERATED
+attributions:
+- entity: person/al-bukhari
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources:
+  - source/tarikh-baghdad-khatib
+delivery:
+  mode: spoken
+  occasion:
+    ar: قوله في شرط كتابه الصحيح
+    en: On the criterion of his Sahih
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the tarjama of al-Bukhari, reports of al-Firabri
+  form: verbatim
+  excerpt: إلا حديثاً صحيحاً
+sources:
+- source/tarikh-baghdad-khatib
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — the Sahih criterion
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-bukhari-2026-12-07
+status:
+  review: draft

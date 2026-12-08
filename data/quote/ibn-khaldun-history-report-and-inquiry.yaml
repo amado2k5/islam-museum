@@ -1,0 +1,68 @@
+id: quote/ibn-khaldun-history-report-and-inquiry
+class: quote
+label:
+  ar: التاريخ في ظاهره لا يزيد عن الإخبار
+  en: History, on the face of it, is no more
+  ur: تاریخ ظاہراً محض خبر دینے سے زیادہ کچھ نہیں
+  fr: L'histoire, en apparence, n'est que récit
+  es: La historia, en apariencia, no es más que relato
+  tr: Tarih, zahirde haber vermekten ibarettir
+  id: Sejarah, pada lahirnya, tidak lebih dari sekadar pemberitaan
+summary:
+  ar: 'قول منسوب إلى عبد الرحمن بن خلدون: «التاريخ في ظاهره لا يزيد عن الإخبار».'
+  en: 'A saying attributed to Abd al-Rahman ibn Khaldun: “History, on the face of it, is no more”.'
+  ur: 'عبدالرحمٰن بن خلدون سے منسوب قول: «تاریخ ظاہراً محض خبر دینے سے زیادہ کچھ نہیں».'
+  fr: 'Parole attribuée à Abd al-Rahman ibn Khaldun : « L''histoire, en apparence, n''est que récit ».'
+  es: 'Dicho atribuido a Abderramán ibn Jaldún: «La historia, en apariencia, no es más que relato».'
+  tr: 'Abdürrahman bin Haldun atfedilen söz: “Tarih, zahirde haber vermekten ibarettir”.'
+  id: 'Perkataan yang dinisbahkan kepada Abdurrahman bin Khaldun: “Sejarah, pada lahirnya, tidak lebih dari sekadar pemberitaan”.'
+text:
+  original:
+    lang: ar
+    text: التاريخ في ظاهره لا يزيد عن الإخبار، وفي باطنه نظر وتحقيق
+  translations:
+    en:
+      text: History, on the face of it, is no more than reporting; in its core, it is scrutiny and verification
+      license: AI-GENERATED
+    ur:
+      text: تاریخ ظاہراً محض خبر دینے سے زیادہ کچھ نہیں، مگر باطن میں وہ نظر و تحقیق ہے
+      license: AI-GENERATED
+    fr:
+      text: L'histoire, en apparence, n'est que récit ; en son fond, elle est examen et vérification
+      license: AI-GENERATED
+    es:
+      text: La historia, en apariencia, no es más que relato; en su fondo es examen y comprobación
+      license: AI-GENERATED
+    tr:
+      text: Tarih, zahirde haber vermekten ibarettir; batınında ise nazar ve tahkiktir
+      license: AI-GENERATED
+    id:
+      text: Sejarah, pada lahirnya, tidak lebih dari sekadar pemberitaan; pada batinnya adalah penelitian dan pembuktian
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-khaldun
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/muqaddima-ibn-khaldun
+delivery:
+  mode: written
+  occasion:
+    ar: مطلع كلامه في المقدمة عن فن التاريخ
+    en: His opening definition of history in the Muqaddima
+attestations:
+- source: source/muqaddima-ibn-khaldun
+  locator: the Muqaddima, introduction on the craft of history
+  form: verbatim
+  excerpt: وفي باطنه نظر وتحقيق
+sources:
+- source/muqaddima-ibn-khaldun
+provenance:
+  layer: own-research
+  source: source/muqaddima-ibn-khaldun — the craft of history
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ibn-khaldun-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,69 @@
+id: quote/abu-hurayra-my-intimate-friends-three
+class: quote
+label:
+  ar: كان خليلي أوصاني بثلاث
+  en: My intimate friend counselled me with three things
+  ur: میرے دوست نے مجھے تین باتوں کی وصیت کی
+  fr: Mon ami intime m'a recommandé trois choses
+  es: Mi amigo íntimo me recomendó tres cosas
+  tr: Dostum bana üç şeyi vasiyet etti
+  id: Kekasihku mewasiatkan tiga hal kepadaku
+summary:
+  ar: 'قول منسوب إلى أبي هريرة: «كان خليلي أوصاني بثلاث».'
+  en: 'A saying attributed to Abu Hurayra: “My intimate friend counselled me with three things”.'
+  ur: 'ابوہریرہ سے منسوب قول: «میرے دوست نے مجھے تین باتوں کی وصیت کی».'
+  fr: 'Parole attribuée à Abu Hurayra : « Mon ami intime m''a recommandé trois choses ».'
+  es: 'Dicho atribuido a Abu Hurayra: «Mi amigo íntimo me recomendó tres cosas».'
+  tr: 'Ebu Hureyre''ye atfedilen söz: “Dostum bana üç şeyi vasiyet etti”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hurairah: “Kekasihku mewasiatkan tiga hal kepadaku”.'
+text:
+  original:
+    lang: ar
+    text: 'كان خليلي أوصاني بثلاث: بصيام ثلاثة أيام من كل شهر، وركعتي الضحى، وأن أوتر قبل أن أنام'
+  translations:
+    en:
+      text: 'My intimate friend counselled me with three things: fasting three days of every month, the two duha rak''as, and praying witr before I sleep'
+      license: AI-GENERATED
+    ur:
+      text: 'میرے دوست نے مجھے تین باتوں کی وصیت کی: ہر مہینے تین دن روزے رکھنا، چاشت کی دو رکعتیں اور سونے سے پہلے وتر پڑھنا'
+      license: AI-GENERATED
+    fr:
+      text: 'Mon ami intime m''a recommandé trois choses : jeûner trois jours de chaque mois, les deux rak''a du duha et faire le witr avant de dormir'
+      license: AI-GENERATED
+    es:
+      text: 'Mi amigo íntimo me recomendó tres cosas: ayunar tres días de cada mes, las dos rak''as del duha y rezar el witr antes de dormir'
+      license: AI-GENERATED
+    tr:
+      text: 'Dostum bana üç şeyi vasiyet etti: her ay üç gün oruç tutmak, kuşluk namazının iki rekâtı ve uyumadan önce vitir kılmak'
+      license: AI-GENERATED
+    id:
+      text: 'Kekasihku mewasiatkan tiga hal kepadaku: berpuasa tiga hari setiap bulan, dua rakaat duha, dan witir sebelum tidur'
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-hurayra
+  standing: established
+  confidence: high
+  rank: 7
+  sources:
+  - source/sahih-muslim
+delivery:
+  mode: conversation
+  place: place/medina
+  occasion:
+    ar: من وصية النبي له
+    en: The Prophet's counsel to him, as he told it
+attestations:
+- source: source/sahih-muslim
+  locator: Kitab Salat al-Musafirin, the counsel of three things
+  form: verbatim
+  excerpt: أن أوتر قبل أن أنام
+sources:
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  source: source/sahih-muslim — the three counsels
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-hurayra-2026-12-07
+status:
+  review: draft

@@ -1,0 +1,75 @@
+id: quote/abu-bakr-whoever-worshipped-muhammad
+class: quote
+label:
+  ar: من كان يعبد محمداً فإن محمداً قد مات
+  en: Whoever worshipped Muhammad
+  ur: جو شخص محمد کی عبادت کرتا تھا تو محمد
+  fr: Quiconque adorait Muhammad
+  es: Quien adoraba a Muhammad
+  tr: Kim Muhammed'e tapıyorduysa
+  id: Barangsiapa menyembah Muhammad
+summary:
+  ar: 'قول منسوب إلى أبي بكر الصديق: «من كان يعبد محمداً فإن محمداً قد مات».'
+  en: 'A saying attributed to Abu Bakr: “Whoever worshipped Muhammad”.'
+  ur: 'ابوبکر صدیق سے منسوب قول: «جو شخص محمد کی عبادت کرتا تھا تو محمد».'
+  fr: 'Parole attribuée à Abu Bakr : « Quiconque adorait Muhammad ».'
+  es: 'Dicho atribuido a Abu Bakr: «Quien adoraba a Muhammad».'
+  tr: 'Ebu Bekir''e atfedilen söz: “Kim Muhammed''e tapıyorduysa”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Bakr: “Barangsiapa menyembah Muhammad”.'
+text:
+  original:
+    lang: ar
+    text: من كان يعبد محمداً فإن محمداً قد مات، ومن كان يعبد الله فإن الله حي لا يموت
+  translations:
+    en:
+      text: Whoever worshipped Muhammad, Muhammad is dead; whoever worshipped Allah, Allah is ever-living and does not die
+      license: AI-GENERATED
+    ur:
+      text: جو شخص محمد کی عبادت کرتا تھا تو محمد فوت ہو چکے ہیں، اور جو اللہ کی عبادت کرتا ہے تو اللہ زندہ ہے جو نہیں مرتا
+      license: AI-GENERATED
+    fr:
+      text: Quiconque adorait Muhammad, Muhammad est mort ; quiconque adore Allah, Allah est vivant et ne meurt pas
+      license: AI-GENERATED
+    es:
+      text: Quien adoraba a Muhammad, Muhammad ha muerto; quien adora a Alá, Alá está vivo y no muere
+      license: AI-GENERATED
+    tr:
+      text: Kim Muhammed'e tapıyorduysa, Muhammed ölmüştür; kim Allah'a tapıyorsa, Allah diridir, ölmez
+      license: AI-GENERATED
+    id:
+      text: Barangsiapa menyembah Muhammad, maka Muhammad telah wafat; barangsiapa menyembah Allah, maka Allah hidup dan tidak mati
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-bakr
+  standing: established
+  confidence: high
+  rank: 6
+  sources:
+  - source/sahih-al-bukhari
+delivery:
+  mode: sermon
+  date:
+    edtf: '0632'
+    hijri: '0011'
+    calendar: julian
+    precision: year
+    status: tradition
+  place: place/medina
+  occasion:
+    ar: كلمته للناس يوم وفاة النبي
+    en: His words to the people on the day the Prophet died
+attestations:
+- source: source/sahih-al-bukhari
+  locator: Kitab al-Maghazi, the report on the day of the Prophet's death
+  form: verbatim
+  excerpt: من كان يعبد محمداً فإن محمداً قد مات
+sources:
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  source: source/sahih-al-bukhari — report of Abu Bakr's address after the Prophet's death
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-bakr-2026-12-07
+status:
+  review: draft

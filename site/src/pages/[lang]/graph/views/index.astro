@@ -8,6 +8,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { repoPath } from "../../../../lib/paths";
 import { VIEWS, LIBRARIES, viewKey } from "../../../../lib/graph-views";
+import { siNeo4j } from "simple-icons";
 
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
 const { lang } = Astro.props as { lang: Lang };
@@ -16,9 +17,9 @@ const V = T.views;
 const assetVersion = (file: string) => createHash("sha256").update(readFileSync(repoPath("site", "public", "shell", file))).digest("hex").slice(0, 10);
 const credit = (ids: string[]) => ids.map((id) => LIBRARIES.find((l) => l.id === id)!);
 const cards = [
-  { href: `/${lang}/graph/workbench/`, title: V.workbench_title, lede: V.workbench_lede, libs: credit(["cytoscape"]) },
-  ...VIEWS.map((v) => ({ href: `/${lang}/graph/views/${v.id}/`, title: V[`${viewKey(v.id)}_title`], lede: V[`${viewKey(v.id)}_lede`], libs: credit(v.libraries) })),
-  { href: `/${lang}/graph/views/tools/`, title: V.tools_title, lede: V.tools_lede, libs: [] },
+  { href: `/${lang}/graph/workbench/`, title: V.workbench_title, lede: V.workbench_lede, libs: credit(["cytoscape"]), img: "workbench" },
+  ...VIEWS.map((v) => ({ href: `/${lang}/graph/views/${v.id}/`, title: V[`${viewKey(v.id)}_title`], lede: V[`${viewKey(v.id)}_lede`], libs: credit(v.libraries), img: v.id })),
+  { href: `/${lang}/graph/views/tools/`, title: V.tools_title, lede: V.tools_lede, libs: [], img: "tools" },
 ];
 ---
 <BaseLayout lang={lang} title={V.title} description={V.lede} path={`/${lang}/graph/views/`}>
@@ -27,9 +28,15 @@ const cards = [
 
   <div class="wrap" style="padding-block:20px 30px" data-pagefind-body>
     <p class="ui muted">{V.hub_note} <a href={`/${lang}/graph/`}>{V.open_constellation}</a></p>
+    <p class="ui gv-powered">
+      {V.powered_by}
+      <span class="gv-tech"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d={siNeo4j.path} /></svg><span dir="ltr">Neo4j</span></span>
+      <span class="gv-tech gv-aura"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><span dir="ltr">AuraDB</span></span>
+    </p>
     <ul class="gv-hub">
       {cards.map((c) => (
         <li>
+          <div class="gv-shot"><img src={`/media/graph-views/${c.img}.webp`} alt={c.title} loading="lazy" decoding="async" /></div>
           <h2><a href={c.href}>{c.title}</a></h2>
           <p>{c.lede}</p>
           {c.libs.length > 0 && <p class="gv-credit ui">{V.built_with} {c.libs.map((l, i) => <Fragment>{i > 0 && ", "}<span dir="ltr">{l.name}</span></Fragment>)} <span dir="ltr">({[...new Set(c.libs.map((l) => l.licence))].join(", ")})</span></p>}

@@ -1,0 +1,68 @@
+id: quote/abu-hanifa-but-for-the-two-years
+class: quote
+label:
+  ar: لولا السنتان لهلك النعمان
+  en: But for the two years
+  ur: اگر وہ دو سال نہ ہوتے تو نعمان ہلاک
+  fr: Sans ces deux années
+  es: De no ser por aquellos dos años
+  tr: O iki sene olmasaydı Numan helak olurdu
+  id: Kalau bukan karena dua tahun itu
+summary:
+  ar: 'قول منسوب إلى أبو حنيفة النعمان بن ثابت: «لولا السنتان لهلك النعمان».'
+  en: 'A saying attributed to Abu Hanifa al-Nu''man ibn Thabit: “But for the two years”.'
+  ur: 'ابو حنیفہ نعمان بن ثابت سے منسوب قول: «اگر وہ دو سال نہ ہوتے تو نعمان ہلاک».'
+  fr: 'Parole attribuée à Abu Hanifa al-Nu''man ibn Thabit : « Sans ces deux années ».'
+  es: 'Dicho atribuido a Abu Hanifa al-Nu''mán ibn Zábit: «De no ser por aquellos dos años».'
+  tr: 'Ebu Hanife Numan bin Sabit atfedilen söz: “O iki sene olmasaydı Numan helak olurdu”.'
+  id: 'Perkataan yang dinisbahkan kepada Abu Hanifah al-Nu''man bin Tsabit: “Kalau bukan karena dua tahun itu”.'
+text:
+  original:
+    lang: ar
+    text: لولا السنتان لهلك النعمان
+  translations:
+    en:
+      text: But for the two years, al-Nu'man would have perished
+      license: AI-GENERATED
+    ur:
+      text: اگر وہ دو سال نہ ہوتے تو نعمان ہلاک ہو جاتا
+      license: AI-GENERATED
+    fr:
+      text: Sans ces deux années, al-Nu'man eût été perdu
+      license: AI-GENERATED
+    es:
+      text: De no ser por aquellos dos años, al-Nu'mán habría perecido
+      license: AI-GENERATED
+    tr:
+      text: O iki sene olmasaydı Numan helak olurdu
+      license: AI-GENERATED
+    id:
+      text: Kalau bukan karena dua tahun itu, niscaya al-Nu'man binasa
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-hanifa
+  standing: traditional
+  confidence: medium
+  rank: 4
+  sources:
+  - source/tarikh-baghdad-khatib
+delivery:
+  mode: spoken
+  occasion:
+    ar: قوله فيما أفاده من لزوم العلماء
+    en: On what he gained from keeping company with the scholars
+attestations:
+- source: source/tarikh-baghdad-khatib
+  locator: the tarjama of Abu Hanifa
+  form: verbatim
+  excerpt: لهلك النعمان
+sources:
+- source/tarikh-baghdad-khatib
+provenance:
+  layer: own-research
+  source: source/tarikh-baghdad-khatib — the two years
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-abu-hanifa-2026-12-07
+status:
+  review: draft

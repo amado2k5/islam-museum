@@ -1,0 +1,69 @@
+id: quote/ahmad-need-of-knowledge-over-food
+class: quote
+label:
+  ar: الناس إلى العلم أحوج منهم إلى الطعام والشراب
+  en: People need knowledge more than they need food
+  ur: لوگوں کو علم کی ضرورت کھانے پینے سے زیادہ
+  fr: Les gens ont plus besoin du savoir que de
+  es: La gente necesita el conocimiento más que el alimento
+  tr: İnsanların ilme ihtiyacı yeme içmeye olan ihtiyaçlarından daha fazladır
+  id: Manusia lebih membutuhkan ilmu daripada makanan dan minuman
+summary:
+  ar: 'قول منسوب إلى أحمد بن حنبل: «الناس إلى العلم أحوج منهم إلى الطعام والشراب».'
+  en: 'A saying attributed to Ahmad ibn Hanbal: “People need knowledge more than they need food”.'
+  ur: 'احمد بن حنبل سے منسوب قول: «لوگوں کو علم کی ضرورت کھانے پینے سے زیادہ».'
+  fr: 'Parole attribuée à Ahmad ibn Hanbal : « Les gens ont plus besoin du savoir que de ».'
+  es: 'Dicho atribuido a Áhmad ibn Hanbal: «La gente necesita el conocimiento más que el alimento».'
+  tr: 'Ahmed bin Hanbel atfedilen söz: “İnsanların ilme ihtiyacı yeme içmeye olan ihtiyaçlarından daha fazladır”.'
+  id: 'Perkataan yang dinisbahkan kepada Ahmad bin Hanbal: “Manusia lebih membutuhkan ilmu daripada makanan dan minuman”.'
+text:
+  original:
+    lang: ar
+    text: الناس إلى العلم أحوج منهم إلى الطعام والشراب، لأن الرجل يحتاج إلى الطعام والشراب في اليوم مرة أو مرتين، وحاجته إلى العلم بعدد أنفاسه
+  translations:
+    en:
+      text: People need knowledge more than they need food and drink, for a man needs food and drink once or twice a day, but his need for knowledge is as many as his breaths
+      license: AI-GENERATED
+    ur:
+      text: لوگوں کو علم کی ضرورت کھانے پینے سے زیادہ ہے، کیونکہ آدمی کو کھانا پینا دن میں ایک دو بار درکار ہوتا ہے مگر علم کی ضرورت اس کی سانسوں کی تعداد کے برابر ہے
+      license: AI-GENERATED
+    fr:
+      text: Les gens ont plus besoin du savoir que de la nourriture et de la boisson, car l'homme a besoin de manger et boire une ou deux fois par jour, mais son besoin de savoir égale ses souffles
+      license: AI-GENERATED
+    es:
+      text: La gente necesita el conocimiento más que el alimento y la bebida, pues el hombre precisa comida y bebida una o dos veces al día, pero su necesidad de conocimiento es como sus alientos
+      license: AI-GENERATED
+    tr:
+      text: İnsanların ilme ihtiyacı yeme içmeye olan ihtiyaçlarından daha fazladır; çünkü kişi günde bir iki kez yeme içmeye muhtaçtır ama ilme ihtiyacı nefesleri sayısıncadır
+      license: AI-GENERATED
+    id:
+      text: Manusia lebih membutuhkan ilmu daripada makanan dan minuman, karena seseorang butuh makan dan minum sekali atau dua kali sehari, sedangkan kebutuhannya pada ilmu sebanyak hembus napasnya
+      license: AI-GENERATED
+attributions:
+- entity: person/ahmad-ibn-hanbal
+  standing: traditional
+  confidence: medium
+  rank: 1
+  sources:
+  - source/siyar-alam-nubala
+delivery:
+  mode: spoken
+  place: place/baghdad
+  occasion:
+    ar: قوله في الحاجة الدائمة إلى العلم
+    en: On the constant need for knowledge
+attestations:
+- source: source/siyar-alam-nubala
+  locator: the biography of Ahmad ibn Hanbal
+  form: verbatim
+  excerpt: حاجته إلى العلم بعدد أنفاسه
+sources:
+- source/siyar-alam-nubala
+provenance:
+  layer: own-research
+  source: source/siyar-alam-nubala — the need for knowledge
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: quotes-pilot-person-ahmad-2026-12-07
+status:
+  review: draft
