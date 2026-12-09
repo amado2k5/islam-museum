@@ -320,3 +320,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-55` (4 event pages).** Palestine, Moldavia, Cilicia and the Maghreb.
 - **9 Dec 2026, packet `deepseek-work-56` (4 event pages).** Central Asia, Georgia, Egypt and the Crusades.
 - **9 Dec 2026, packet `deepseek-work-57` (4 event pages).** Ottoman, Hungarian and crusade battles.
+- **9 Dec 2026, packet `deepseek-work-58` (4 event pages).** Caucasus, Khwarazm and the Abbasid Jazira.
