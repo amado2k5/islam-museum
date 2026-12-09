@@ -34,6 +34,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four event pages: the Celali revolts of the late sixteenth century, Vlad III's night attack on Mehmed the Conqueror's camp at Targoviste (1462), the Arab and Allied capture of Damascus (October 1918) and the Ottoman victory at Cenei (1696).
 - Four event pages: the Ottoman-Safavid war of 1532-1555 (Suleiman, the Peace of Amasya), the battle of the Alma (1854, the Crimean War's first action), the First Battle of Gaza (1917) and the Greco-Turkish War of 1897 (the Thirty Days' War over Crete).
 - Four event pages: the Ottoman-Safavid war of 1623-1639 (Murad IV, the Treaty of Zuhab), the Mamluk-Portuguese naval wars of 1505-1517 (Diu to Jeddah), the battle of Sisak (1593, the defeat that opened the Long War) and the battle of Merv (1510, Shaybani's death ending Uzbek power in Khurasan).
 - The Woking Muslim Mission enters the graph with its journal The Islamic Review and first editor Khwaja Kamal-ud-Din, mined from the newly registered scanned archive: the journal's 1913 title history, Richmond-to-Woking editorial office, Browne's first-issue welcome, Kamal-ud-Din's documented founder status, and the journal's own 1971 description as the mission trust's monthly organ are now recorded with citations.
