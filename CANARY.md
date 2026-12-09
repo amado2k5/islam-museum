@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Bolu (1423, the Jandarids and the Ottomans), Bosra (1147, the Crusaders and the Damascus army), Biskra (1401, the Hafsids and the Zab emirate) and Bizani (1913, the Greek and Ottoman armies).
 - **Open Islamic Education: ARB101 module 7 written.** Four lessons on the hamza: at the start of a word, in the middle and at the end with the rule that the stronger vowel chooses the seat, the linking and cutting hamza, and core vocabulary set 4 (forty-five words for people, family and community). AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 6 written.** Four lessons on tanwin and its alif seat, the shadda, a workshop reading and proofreading words that carry every mark so far, and core vocabulary set 3 (forty-five terms of belief and worship). AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 5 written.** Four lessons on the long vowels, waw and ya' as consonants and diphthongs, the small upright alif, the madda and alif maqsura, and core vocabulary set 2 (forty-five words) with syllable length. AI drafts that no qualified person has reviewed.
