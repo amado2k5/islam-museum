@@ -26,6 +26,7 @@ export function forbidden(raw) {
   if (/\((?:pbuh|saws?|swt|r\.?a\.?)\)|\bpbuh\b|peace be upon him|sallallahu|صلى الله عليه وسلم|رضي الله عن|عليه السلام|عليه الصلاة/i.test(raw)) out.push("contains a typed honorific phrase (never type honorifics)");
   if (/[ٱۖ-ۭ]/.test(raw)) out.push("contains Qur'anic orthography (alef wasla or annotation signs): the Qur'an is never typed, cite it by reference");
   if (/—/.test(raw)) out.push("contains an em dash: use a comma, a colon or parentheses");
+  { const m = /(?<![\u2066\]])\([^()\n]*[\u0600-\u06FF][^()\n]*\)(?!\u2069)/.exec(raw); if (m) out.push(`a parenthetical with Arabic script must be wrapped in U+2066 ... U+2069 so it does not draw the wrong way round: ${m[0].slice(0, 50)}`); }
   return out;
 }
 

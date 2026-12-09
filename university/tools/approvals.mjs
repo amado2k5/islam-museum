@@ -1,32 +1,68 @@
 #!/usr/bin/env node
 // The approval registry from the command line (docs/authoring/review.md).
-//   node tools/approvals.mjs hash ISL101/01-01   print the hashes a record for that unit must carry
-//   node tools/approvals.mjs check               list every record and whether it approves its unit as it stands
+//
+//   node tools/approvals.mjs template <unit>            print a record for the unit as it stands (hashes filled in)
+//   node tools/approvals.mjs keygen <private-key-file>  a reviewer makes a key pair: the private key goes to the file
+//                                                       (keep it yourself, never in the repository); the public key is
+//                                                       printed for the founder to enrol in the trust root
+//   node tools/approvals.mjs sign <record> --reviewer <id> --role <role> --date <YYYY-MM-DD> --key <private-key-file>
+//                                                       a reviewer adds their signature to a record
+//   node tools/approvals.mjs check [--approvals <dir>] [--trust <file>]
+//                                                       every record, and whether it approves its unit as it stands
+//
+// <unit> is CODE (a course specification), CODE/NN-NN (a lesson) or lab/<id>.
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
+import { parse, stringify } from "yaml";
 import { UNI, parseLesson } from "./lib/lesson.mjs";
-import { approvalProblems, fileHash, lessonSources, loadApprovals, sourcesHash } from "./lib/approvals.mjs";
+import { APPROVALS, approvalProblems, envelope, fileHash, lessonSources, loadApprovals, loadTrust, sourcesHash } from "./lib/approvals.mjs";
 
-const [cmd, unit] = process.argv.slice(2);
-const filesOf = (u) => {
+const argv = process.argv.slice(2);
+const opt = (n, d) => { const i = argv.indexOf("--" + n); return i >= 0 ? argv[i + 1] : d; };
+const [cmd, arg1] = argv;
+const dir = path.resolve(opt("approvals", APPROVALS));
+const trustFile = opt("trust", process.env.OIE_TRUST_ROOT || path.join(dir, "trust.yaml"));
+
+/** The files a unit is judged on: its own text, and the sources it rests on. */
+function filesOf(u) {
+  if (u.startsWith("lab/")) return { kind: "lab", contentFile: path.join(UNI, "src", "client", "labs", u.slice(4) + ".ts"), sourceFiles: [path.join(UNI, "curriculum", "labs.yaml")] };
   const [code, id] = u.split("/");
   const spec = path.join(UNI, "curriculum", "courses", code, "course.yaml");
-  if (!id) return { contentFile: spec, sourceFiles: [] };
+  if (!id) return { kind: "course", contentFile: spec, sourceFiles: [] };
   const f = path.join(UNI, "curriculum", "courses", code, "lessons", `${id}.en.md`);
   if (!fs.existsSync(f)) throw new Error(`no lesson ${u}`);
-  return { contentFile: f, sourceFiles: lessonSources(spec, parseLesson(fs.readFileSync(f, "utf8"))) };
-};
+  return { kind: "lesson", contentFile: f, sourceFiles: lessonSources(spec, parseLesson(fs.readFileSync(f, "utf8"))) };
+}
 
-if (cmd === "hash" && unit) {
-  const x = filesOf(unit);
-  console.log(`unit: ${unit}\ncontent_sha256: ${fileHash(x.contentFile)}\nsources_sha256: ${sourcesHash(x.sourceFiles)}`);
+if (cmd === "template" && arg1) {
+  const x = filesOf(arg1);
+  const { trust } = loadTrust(trustFile);
+  process.stdout.write(stringify({ unit: arg1, kind: x.kind, locale: "en", revision: 1, decision: "approved", rights: "cleared", content_sha256: fileHash(x.contentFile), sources_sha256: sourcesHash(x.sourceFiles), policy: trust.policy ?? 1, signatures: [], notes: "" }));
+} else if (cmd === "keygen" && arg1) {
+  if (fs.existsSync(arg1)) { console.error(`${arg1} exists; refusing to overwrite a key`); process.exit(1); }
+  if (path.resolve(arg1).startsWith(path.resolve(UNI, ".."))) console.error("warning: the private key is inside the repository folder; move it somewhere only you can read");
+  const { publicKey, privateKey } = crypto.generateKeyPairSync("ed25519");
+  fs.writeFileSync(arg1, privateKey.export({ type: "pkcs8", format: "pem" }), { mode: 0o600 });
+  console.log(`private key written to ${arg1}. Public key, for the trust root:\n${publicKey.export({ type: "spki", format: "der" }).toString("base64")}`);
+} else if (cmd === "sign" && arg1) {
+  const rec = parse(fs.readFileSync(arg1, "utf8"));
+  const sig = { reviewer: opt("reviewer"), role: opt("role"), date: opt("date") };
+  if (!sig.reviewer || !sig.role || !/^\d{4}-\d{2}-\d{2}$/.test(String(sig.date)) || !opt("key")) { console.error("sign needs --reviewer, --role, --date YYYY-MM-DD and --key"); process.exit(1); }
+  const key = crypto.createPrivateKey(fs.readFileSync(opt("key")));
+  sig.signature = crypto.sign(null, Buffer.from(envelope(rec, sig)), key).toString("base64");
+  rec.signatures = [...(rec.signatures || []).filter((s) => !(s.reviewer === sig.reviewer && s.role === sig.role)), sig];
+  fs.writeFileSync(arg1, stringify(rec));
+  console.log(`signed ${rec.unit} as ${sig.reviewer} (${sig.role})`);
 } else if (cmd === "check") {
-  const { records, errors } = loadApprovals();
-  for (const e of errors) console.log(`ERR  ${e}`);
-  for (const [u, r] of records) { const p = approvalProblems(r, filesOf(u)); console.log(p.length ? `no   ${u}: ${p.join("; ")}` : `ok   ${u}`); }
-  console.log(`${records.size} records, ${errors.length} registry errors`);
-  process.exit(errors.length ? 1 : 0);
+  const { records, errors } = loadApprovals(dir);
+  const { trust, errors: te } = loadTrust(trustFile);
+  for (const e of [...te, ...errors]) console.log(`ERR  ${e}`);
+  console.log(`trust root: ${fs.existsSync(trustFile) ? trustFile : "none"}; ${trust.reviewers.size} enrolled reviewers`);
+  for (const [u, r] of records) { let p; try { const x = filesOf(u); p = approvalProblems(r, { ...x, trust }); } catch (e) { p = [String(e.message)]; } console.log(p.length ? `no   ${u}: ${p.join("; ")}` : `ok   ${u}`); }
+  console.log(`${records.size} records, ${errors.length + te.length} registry errors`);
+  process.exit(errors.length + te.length ? 1 : 0);
 } else {
-  console.log("usage: node tools/approvals.mjs hash <CODE>[/<lesson>] | check");
+  console.log("usage: node tools/approvals.mjs template <unit> | keygen <file> | sign <record> --reviewer --role --date --key | check");
   process.exit(1);
 }

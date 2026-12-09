@@ -4,7 +4,7 @@ import { state, today, addDays, save, type CardRec } from "./store";
 /** A name in the interface languages; English is always there. */
 export type Names = { en: string } & Record<string, string | undefined>;
 export interface Course { k: string; y: number; s: number; st: string; h: number; t: Names; r: string[]; cc: string[]; tr: string | null; ei: number | null; sp: number; l: [string, number, number][] }
-export interface Catalog { v: string; courses: Record<string, Course>; slots: { c: string; s: number; y: number; k: string; st: string; ei: number | null }[]; tracks: { id: string; p: string; t: Names; c: string[]; f: string[] }[]; strands: { id: string; t: Names }[] }
+export interface Catalog { v: string; courses: Record<string, Course>; slots: { c: string; s: number; y: number; k: string; st: string; ei: number | null }[]; tracks: { id: string; p: string; t: Names; c: string[]; f: string[]; a: string[] }[]; strands: { id: string; t: Names }[] }
 export type Mastery = "not_started" | "learning" | "practiced" | "demonstrated" | "retained" | "needs_review";
 
 export let cat: Catalog = { v: "", courses: {}, slots: [], tracks: [], strands: [] };
@@ -88,7 +88,7 @@ export function pct(key: string): number {
   if (kind === "year") return mean(cat.slots.filter((s) => s.y === +id).map(slotPct));
   if (kind === "semester") return mean(cat.slots.filter((s) => s.s === +id).map(slotPct));
   if (kind === "strand") return mean(cat.slots.filter((s) => s.st === id).map(slotPct));
-  if (kind === "track") { const tr = cat.tracks.find((x) => x.id === id); return tr ? mean([...tr.f, ...tr.c].map(coursePct)) : 0; }
+  if (kind === "track") { const tr = cat.tracks.find((x) => x.id === id); return tr ? mean([...tr.f, ...tr.a, ...tr.c].map(coursePct)) : 0; }
   return 0;
 }
 export function streak(): number {

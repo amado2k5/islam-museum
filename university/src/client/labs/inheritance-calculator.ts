@@ -102,8 +102,9 @@ export function solve(i: In): Out {
 }
 
 // A study tool for the textbook cases of the law of inheritance, not a calculator for a real estate (review B06).
-// A learner starts from one of the classical cases, may vary the heirs of that case to see how the rules respond, and
-// sees shares as fractions and parts of the base only: no estate, money, debts or bequests are entered or shown.
+// A learner chooses one of a fixed list of classical cases and sees its shares as fractions and parts of the base
+// only. There is no free input of heirs (second review, R2-11): only these cases are offered until a qualified jurist
+// has reviewed them and any wider set. No estate, money, debts or bequests are entered or shown.
 const CASES: [string, string][] = [
   ["w,1,1,2,0,1,0,0,0", "Wife, mother, one son, two daughters"],
   ["h,1,0,0,1,1,0,0,0", "Husband, mother, father (first case of Umar)"],
@@ -122,8 +123,9 @@ export function mount(el: HTMLElement): void {
   const father = select([["0", "Not living"], ["1", "Living"]], "0"), mother = select([["0", "Not living"], ["1", "Living"]], "1");
   const r1 = h("div", "lab-row"); r1.append(field("Spouse", spouse), field("Number of wives", wives), field("Father", father), field("Mother", mother));
   const r2 = h("div", "lab-row"); r2.append(field("Sons", sons), field("Daughters", daughters), field("Full brothers", bro), field("Full sisters", sis), field("Maternal half-siblings", mat, "same mother, different father"));
-  const vary = h("details", "lab-vary", "<summary>Vary the heirs of this case, to see how the rules respond</summary>");
-  vary.append(r1, r2);
+  // The heirs of the chosen case, read only. The inputs hold the case for the solver and are never shown for editing.
+  void r1; void r2;
+  const heirs = h("p", "lab-heirs");
   const caseName = h("p", "lab-case");
   const out = h("div");
 
@@ -156,15 +158,20 @@ ${o.notes.map((n) => `<p class="callout callout-careful">${esc(n)}</p>`).join(""
     spouse.value = s === "h" ? "husband" : s === "w" ? "wife" : "none";
     wives.value = w; sons.value = so; daughters.value = d; father.value = f; mother.value = m; bro.value = b; sis.value = si; mat.value = ma;
     caseName.textContent = "Practice case: " + (CASES.find((c) => c[0] === cases.value)?.[1] ?? "");
+    const list: string[] = [];
+    if (s !== "n") list.push(s === "h" ? "a husband" : +w > 1 ? `${w} wives` : "a wife");
+    if (f === "1") list.push("the father"); if (m === "1") list.push("the mother");
+    const cnt = (n: string, one: string, many: string): void => { if (+n > 0) list.push(+n === 1 ? one : `${n} ${many}`); };
+    cnt(so, "one son", "sons"); cnt(d, "one daughter", "daughters"); cnt(b, "one full brother", "full brothers"); cnt(si, "one full sister", "full sisters"); cnt(ma, "one maternal half-sibling", "maternal half-siblings");
+    heirs.textContent = "Living heirs in this case: " + list.join(", ") + ". No other relative survives.";
     draw();
   };
-  for (const e of [spouse, wives, sons, daughters, bro, sis, mat, father, mother]) e.addEventListener("input", () => { caseName.textContent = "A variation you made on a practice case"; draw(); });
   cases.addEventListener("change", load);
   const r0 = h("div", "lab-row");
   r0.append(field("Choose a practice case from the books", cases));
   el.append(
-    h("p", "callout callout-careful", "<b>A study tool for textbook cases.</b> It shows how the classical fractions are reached in a few simplified cases. It is not for dividing a real estate: it leaves out many heirs, the differences between the schools, debts, bequests and national law, and no qualified person has reviewed it yet. For a real estate, consult a qualified jurist and the law of the country concerned."),
-    r0, caseName, vary, h("h2", "", "The shares"), out,
+    h("p", "callout callout-careful", "<b>A study tool for textbook cases.</b> It shows how the classical fractions are reached in a few simplified cases. It is not for dividing a real estate: it leaves out many heirs, the differences between the schools, debts, bequests and national law, and no qualified person has reviewed it yet. Only the fixed cases below are offered; where the schools differ, the notes say so. For a real estate, consult a qualified jurist and the law of the country concerned."),
+    r0, caseName, heirs, h("h2", "", "The shares"), out,
     h("details", "lab-note", "<summary>What this lab covers, and what it leaves out</summary><p>An estate is settled in this order: the costs of burial, then debts, then bequests up to one third of what remains, then the heirs. Only the shares of the last step are shown here, as fractions, never as amounts of money.</p><p>The lab covers the spouse, children, parents, full brothers and sisters, and maternal half-siblings. It does not cover grandparents, grandchildren, paternal half-siblings, more distant relatives, a missing heir, an unborn child, or heirs barred from inheriting. A grandfather together with brothers and sisters is a famous point of difference between the schools and is taught in the law courses.</p><p>The rules rest on Qur'an 4:11, 4:12 and 4:176 and on their reading by the jurists.</p>"),
   );
   load();

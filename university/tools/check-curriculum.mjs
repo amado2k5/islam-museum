@@ -46,7 +46,7 @@ for (const t of cur.tracks) {
   const first = Math.min(...t.courses.map((c) => cur.courses.get(c)?.semester || 99));
   for (const c of t.foundation || []) if (codes.has(c) && cur.courses.get(c).semester >= first) err(`track ${t.id}: foundation ${c} (semester ${cur.courses.get(c).semester}) is not finished before the first course (semester ${first}); list it under alongside`);
   for (const c of t.alongside || []) if (codes.has(c) && cur.courses.get(c).semester !== first) err(`track ${t.id}: ${c} is listed alongside but is in semester ${cur.courses.get(c).semester}, not ${first}`);
-  for (const c of t.courses) { const k = cur.courses.get(c); for (const r of k?.requires || []) if (!cur.courses.has(r)) err(`${c} requires ${r}, which does not exist`); else if ((cur.courses.get(r).semester || 0) >= k.semester && !t.courses.includes(r)) err(`${c} (semester ${k.semester}) requires ${r} (semester ${cur.courses.get(r).semester}), which is not earlier`); }
+  for (const c of t.courses) { const k = cur.courses.get(c); for (const r of k?.requires || []) if (!cur.courses.has(r)) err(`${c} requires ${r}, which does not exist`); else if (t.courses.includes(r)) { const a = cur.courses.get(r); if (!(a.elective_index < k.elective_index)) err(`track ${t.id}: ${c} (place ${k.elective_index}) requires ${r} (place ${a.elective_index}), which does not come earlier in the specialization`); } else if ((cur.courses.get(r).semester || 0) >= k.semester) err(`${c} (semester ${k.semester}) requires ${r} (semester ${cur.courses.get(r).semester}), which is not earlier`); }
 }
 
 // 4. Labs that courses name must exist.

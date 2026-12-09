@@ -31,6 +31,7 @@ export function forbidden(raw) {
   // The Tanzil Uthmani text uses alef wasla and the Qur'anic annotation signs; authored text never does.
   if (/[ٱۖ-ۭ]/.test(raw)) out.push("contains Qur'anic orthography (alef wasla or annotation signs): the Qur'an is never typed, cite it as quran:SURA:AYA");
   if (/—/.test(raw)) out.push("contains an em dash: use a comma, a colon or parentheses");
+  { const m = /(?<![\u2066\]])\([^()\n]*[\u0600-\u06FF][^()\n]*\)(?!\u2069)/.exec(raw); if (m) out.push(`a parenthetical with Arabic script must be wrapped in U+2066 ... U+2069 so it does not draw the wrong way round: ${m[0].slice(0, 50)}`); }
   return out;
 }
 
