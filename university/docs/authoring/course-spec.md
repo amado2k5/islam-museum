@@ -11,7 +11,7 @@ when the checker prints `ok`. Fix every error it reports; never weaken the check
 
 Eighty hours of real study for one adult learner working alone, with no teacher to ask. Twelve modules is the
 target (ten to fourteen allowed), each about six hours: three to six lessons of 30 to 180 minutes, plus a practice
-set. Add the authentic assignment and the final assessment and the minutes must come to 4,800, within five per cent.
+set. Add the authentic assignment and the final assessment and the minutes must come to exactly 4,800 (80 hours): the checker allows no slack, because every total on the site is summed from these figures.
 The checker adds them up.
 
 A course is not a survey. Each module must teach something a learner can then do, and each lesson's objectives

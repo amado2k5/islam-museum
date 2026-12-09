@@ -42,6 +42,8 @@ curriculum/
   labs.yaml          the labs and what each one must not be used for
   courses/<CODE>/course.yaml          specification: outcomes, modules, lessons, readings, assessment
   courses/<CODE>/lessons/MM-LL.en.md  one lesson
+  names/<lang>.yaml  names of years, strands, specializations, domains, labs and courses in the
+                     other interface languages (`node tools/names.mjs check | source | missing <lang>`)
 docs/
   authoring/         the contracts authors write to (course-spec, lesson, course-table, progressions)
   decisions.md       architecture and policy decisions, with reasons

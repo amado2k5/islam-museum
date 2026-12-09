@@ -75,7 +75,7 @@ level:
   create: Create
 home:
   h1: Five years of Islamic studies. Open to everyone.
-  lede: "Sixty courses in order, from the alphabet to original research. Every lesson is on this site, with its sources, its practice and its review. Free. No account. At your own pace."
+  lede: "Sixty courses in order, from the alphabet to original research, planned so that every lesson holds its sources, its practice and its review on this site. Lessons are being drafted now, and none has yet been reviewed. Free. No account. At your own pace."
   start: Start with lesson one
   resume: Continue where you stopped
   map: Open the explorer
@@ -86,10 +86,10 @@ home:
   statTracks: specializations
   statDomains: fields of knowledge
   statFree: fees, accounts or ads
-  covTitle: "Written so far"
-  covLessons: "Lessons written: {n} of {m}"
+  covTitle: "Drafted so far"
+  covLessons: "Lessons drafted: {n} of {m}"
   covSpecs: "Courses with a full specification: {n} of {m}"
-  covNote: "Lessons are being written in order, starting from year one. Everything shown is a draft until reviewed."
+  covNote: "Lessons are drafted in order, starting from year one. A drafted lesson has passed an automatic check of its structure only; no lesson has yet been reviewed by a qualified scholar."
   yoursTitle: Your study
   yoursEmpty: "You have not started yet. Your progress is kept on this device only; nothing is sent anywhere."
   yoursDue: cards to review today
@@ -222,9 +222,9 @@ course:
   continue: Continue
   practice: Practice set
   source: Primary source
-  written: Ready
+  written: "Draft"
   pending: In preparation
-  lessonsReady: "{n} of {m} lessons ready"
+  lessonsReady: "{n} of {m} lessons drafted"
   labs: Labs used
   english: in English
   workload: Workload
@@ -339,9 +339,9 @@ foot:
 state:
   not_started: Not started
   learning: Learning
-  practiced: Practised
-  demonstrated: Demonstrated
-  retained: Retained
+  practiced: "Completed"
+  demonstrated: "Recalled, self-rated"
+  retained: "Recalled over weeks, self-rated"
   needs_review: Needs review
 js:
   check: Check

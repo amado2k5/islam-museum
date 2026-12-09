@@ -73,7 +73,8 @@ tracks:
     title: { en: Manuscripts and digital heritage, ar: المخطوطات والتراث الرقمي }
     becomes: { en: "A cataloguer and transcriber of manuscripts", ar: مفهرس وناسخ محقّق للمخطوطات }
     courses: [MSP410, MSP510, MSP511, MSP512]
-    foundation: [HER401, ARB302, ARB401, RES401, RES402]
+    foundation: [ARB302, ARB401, RES401]
+    alongside: [HER401, RES402]
     also_useful: [HAD301, HIS301, RES501, HER501]
     culminating: { en: "A rights-cleared edition or transcription with uncertainty annotations." }
     boundary: { en: "Marks every doubtful reading; it corrects nothing silently." }
@@ -82,7 +83,8 @@ tracks:
     title: { en: "Society, ethics and community", ar: المجتمع والأخلاق والجماعة }
     becomes: { en: "A researcher of Muslim societies and their ethical questions", ar: باحث في المجتمعات المسلمة وأسئلتها الأخلاقية }
     courses: [ESP410, ESP510, ESP511, ESP512]
-    foundation: [ETH101, SOC301, ETH401, ECO401, RES401]
+    foundation: [ETH101, SOC301, RES401]
+    alongside: [ETH401, ECO401]
     also_useful: [EDU401, RES402, SEM501, CMP401]
     culminating: { en: "An ethical research case study. No clinical or professional credential." }
     boundary: { en: "Describes and analyses; it does not train counsellors, chaplains or advisers." }
@@ -91,7 +93,8 @@ tracks:
     title: { en: Education and computational humanities, ar: التعليم والإنسانيات الرقمية }
     becomes: { en: "A maker of open, tested learning resources and datasets", ar: صانع موارد تعليمية وبيانات مفتوحة ومختبَرة }
     courses: [DSP410, DSP510, DSP511, DSP512]
-    foundation: [SKL101, EDU401, RES401, RES402]
+    foundation: [SKL101, RES401]
+    alongside: [EDU401, RES402]
     also_useful: [HER401, RES501, HER501]
     culminating: { en: "An accessible, reproducible educational resource with its evaluation." }
     boundary: { en: "Publishes its data and method; it claims no learning benefit it has not measured." }
