@@ -1,0 +1,193 @@
+id: BRG001
+kind: bridge
+title:
+  en: Arabic script and pronunciation
+  ar: الخط العربي والنطق
+short:
+  en: Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.
+  ar: تعرّف الحروف العربية الثمانية والعشرين أسرة بعد أسرة حتى تنطق كل حرف وتقرأه وتكتبه.
+domain: arabic
+domains: [arabic]
+hours: 30
+requires: []
+concurrent: []
+description:
+  en: >-
+    This optional unit is for anyone who has never read Arabic, or who tried once and gave up. It assumes
+    nothing and hurries no one. You begin with how Arabic writing works: it runs from right to left, its
+    letters join, it has no capitals, and dots tell apart letters that share a shape. Then you meet the
+    twenty-eight letters in small families, a few at a time. For each letter you hear its sound, say it, see
+    its shape alone and at the start, middle and end of a word, trace it and write it. The sounds that English
+    does not have are given extra time, with plain directions for where in the mouth or throat each is made. The
+    three short vowel marks are used from the first week, so that you read real syllables from the start, and
+    the sign for no vowel completes the set. By the end you can name any letter, pronounce it, write it joined,
+    and read short words marked with vowels, which is where ARB101 begins.
+why:
+  en: >-
+    Every course in the programme leans on Arabic, and ARB101 moves quickly through the alphabet in its first
+    weeks. A learner who has already met the letters calmly can give that course's attention to reading. This
+    unit lies outside the 4,800 hours of the programme; take it if the entry diagnostic or your own judgment
+    suggests it.
+outcomes:
+  - { id: BRG001.O1, level: remember, text: { en: "Recognise and name the twenty-eight letters of the Arabic alphabet in any order and in each of their positional forms." } }
+  - { id: BRG001.O2, level: apply, text: { en: "Pronounce the sound of each letter, including the sounds that English lacks, clearly enough for a listener to tell them apart." } }
+  - { id: BRG001.O3, level: apply, text: { en: "Write each letter by hand alone and at the start, middle and end of a word, and join letters into words from right to left." } }
+  - { id: BRG001.O4, level: apply, text: { en: "Read aloud and write from dictation syllables and short words marked with the three short vowels and the sukun." } }
+  - { id: BRG001.O5, level: understand, text: { en: "Explain how Arabic writing works: its direction, its joining, the work of the dots, and the difference between letters and vowel marks." } }
+  - { id: BRG001.O6, level: analyze, text: { en: "Distinguish by eye and by ear the pairs of letters that beginners most often confuse with one another." } }
+modules:
+  - n: 1
+    title: { en: "How Arabic writing works", ar: "كيف تعمل الكتابة العربية" }
+    summary: { en: "Before any letter is learned, you look at the whole system so that nothing later comes as a surprise. Arabic runs from right to left. Its letters join inside a word, in print as in handwriting. There are no capitals. Twenty-eight letters are built from far fewer shapes, told apart by dots. Letters write consonants; small marks above and below write the short vowels. You end by writing your first letter." }
+    outcomes: [BRG001.O5, BRG001.O3]
+    practice_minutes: 40
+    practice: { en: "Point to where a line of Arabic begins and ends on five sample pages; circle the dots on a printed line and count the letters that have none; trace and then write a row of alif twenty times, checking height and direction." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Right to left, joined, no capitals", ar: "من اليمين إلى اليسار، حروف موصولة، بلا حروف كبيرة" }, objectives: ["State the direction in which Arabic is written and read", "Explain that most letters join to their neighbours inside a word, in print as in handwriting", "Explain that Arabic has no capital letters"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Twenty-eight letters, a few shapes, and dots", ar: "ثمانية وعشرون حرفًا وأشكال قليلة ونقط" }, objectives: ["State that the alphabet has twenty-eight letters", "Explain how dots above or below tell apart letters that share one shape", "Sort a page of printed letters into families of shape without yet naming them"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Letters for consonants, small marks for short vowels", ar: "حروف للصوامت وعلامات صغيرة للحركات" }, objectives: ["Explain that the letters write consonants and that small marks write the short vowels", "Recognise the marks for short a, short i and short u above or below a letter", "Explain why texts for beginners carry these marks and most texts for adults do not"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "First strokes: alif, and how to practise", ar: "ورشة: أول الخطوط: الألف وطريقة التدرب" }, objectives: ["Place the paper and hold the pen for writing from right to left, with either hand", "Write alif ⁦(ا)⁩ as one downward stroke standing on the line", "Follow the routine of every lesson: listen, say, trace, write, check"] }
+  - n: 2
+    title: { en: "The first family: ba, ta, tha, nun, ya", ar: "الأسرة الأولى: الباء والتاء والثاء والنون والياء" }
+    summary: { en: "Five letters share one small shape at the start and in the middle of a word and differ only in their dots: one below, two above, three above, one above, two below. You learn each with the three short vowels, so that from the first day you read syllables such as ba, bi, bu. Then you meet the idea that carries the whole unit: one letter, up to four forms." }
+    outcomes: [BRG001.O1, BRG001.O2, BRG001.O3]
+    practice_minutes: 40
+    practice: { en: "Name forty letters of this family from a mixed line by their dots alone; read thirty syllables aloud after the recording; write each letter in its four positions five times; copy six short vowelled words built from these letters." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Ba, with the three short vowels", ar: "الباء مع الحركات الثلاث" }, objectives: ["Recognise and write ba ⁦(ب)⁩ with its one dot below", "Say ba, bi and bu from the marked letter", "Write ba alone and joined to a following alif"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Ta and tha", ar: "التاء والثاء" }, objectives: ["Recognise and write ta ⁦(ت)⁩ with two dots above and tha ⁦(ث)⁩ with three", "Pronounce tha as the th of the English word think", "Read aloud syllables of ba, ta and tha with the three short vowels"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Nun and ya", ar: "النون والياء" }, objectives: ["Recognise and write nun ⁦(ن)⁩ with one dot above and ya ⁦(ي)⁩ with two dots below", "Pronounce ya as the y of the English word yes", "Explain that the five letters look alike at the start and in the middle of a word and differ at the end"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Four positions: alone, first, middle, last", ar: "ورشة: أربعة مواضع: مفردًا وأولًا ووسطًا وآخرًا" }, objectives: ["Write each of the five letters alone, at the start, in the middle and at the end of a word", "Tell the five letters apart in a line of joined writing by their dots alone", "Read short vowelled words built from these letters and alif"] }
+  - n: 3
+    title: { en: "Jim, ha, kha; dal, dhal; ra, zay; waw", ar: "الجيم والحاء والخاء، والدال والذال، والراء والزاي، والواو" }
+    summary: { en: "Eight letters in four small groups. Jim, ha and kha share a shape and differ by a dot; two of them bring your first new sounds, both made in the throat. Dal and dhal, ra and zay are pairs told apart by a single dot. Waw completes the group. Five of these, with alif, are the six letters that never join to the letter after them." }
+    outcomes: [BRG001.O1, BRG001.O2, BRG001.O3]
+    practice_minutes: 40
+    practice: { en: "Sort thirty letters into the four groups and name each; repeat the breathy ha and kha after the recording ten times each and record yourself; write each letter in its forms; read twenty syllables and eight short words that contain a non-joining letter." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Jim, ha and kha", ar: "الجيم والحاء والخاء" }, objectives: ["Recognise and write jim ⁦(ج)⁩, ha ⁦(ح)⁩ and kha ⁦(خ)⁩ and tell them apart by the dot", "Pronounce kha as the ch of the Scottish word loch", "Begin to make the breathy ha in the middle of the throat by whispering a strong h"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Dal and dhal", ar: "الدال والذال" }, objectives: ["Recognise and write dal ⁦(د)⁩ and dhal ⁦(ذ)⁩", "Pronounce dhal as the th of the English word this, and keep it apart from tha", "Explain that these two letters never join to the letter after them"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Ra and zay", ar: "الراء والزاي" }, objectives: ["Recognise and write ra ⁦(ر)⁩ and zay ⁦(ز)⁩, which dip below the line", "Pronounce ra with a light tap of the tip of the tongue", "Tell ra and zay from dal and dhal by where they sit on the line"] }
+      - { n: 4, kind: lesson, minutes: 40, title: { en: "Waw, and the six letters that do not join forward", ar: "الواو والحروف الستة التي لا تتصل بما بعدها" }, objectives: ["Recognise and write waw ⁦(و)⁩ and pronounce it as the w of the English word wet", "List the six letters that never join to the following letter: alif, dal, dhal, ra, zay and waw", "Read vowelled words in which a small gap appears inside the word after one of the six"] }
+  - n: 4
+    title: { en: "Sin, shin and the four heavy letters", ar: "السين والشين وحروف الإطباق الأربعة" }
+    summary: { en: "Sin and shin are easy sounds with a shape of three small teeth. The next four letters are the heavy, or emphatic, consonants: sad, dad, and the heavy ta and za. Each is a deeper twin of a sound you already know, made with the back of the tongue raised. Most learners need time with these. You practise them in pairs, light beside heavy, until your ear separates them." }
+    outcomes: [BRG001.O1, BRG001.O2, BRG001.O6]
+    practice_minutes: 40
+    practice: { en: "Mark twenty recorded syllables as light or heavy and check the key; say eight pairs of light and heavy syllables after the model and record them; write the six letters in their forms; read twelve short vowelled words containing heavy letters." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Sin and shin", ar: "السين والشين" }, objectives: ["Recognise and write sin ⁦(س)⁩ and shin ⁦(ش)⁩ with their three small teeth", "Pronounce shin as the sh of the English word ship", "Count the teeth so that sin is not misread as a run of smaller letters"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Sad and dad", ar: "الصاد والضاد" }, objectives: ["Recognise and write sad ⁦(ص)⁩ and dad ⁦(ض)⁩", "Make the heavy s of sad by raising the back of the tongue while the tip stays in place", "Hear the difference between sin and sad, and between dal and dad, in paired syllables"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "The heavy ta and the heavy za", ar: "الطاء والظاء" }, objectives: ["Recognise and write the heavy ta ⁦(ط)⁩ and the heavy za ⁦(ظ)⁩, which keep nearly one shape in every position", "Hear the difference between light ta and heavy ta, and between dhal and the heavy za", "Notice that the vowel a sounds darker beside a heavy letter"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Light and heavy by ear", ar: "ورشة: المرقق والمفخم بالسمع" }, objectives: ["Sort twenty recorded syllables into light and heavy", "Record yourself saying four light and heavy pairs and compare with the model", "Read short vowelled words that contain the heavy letters"] }
+  - n: 5
+    title: { en: "'Ayn, ghayn, fa and qaf", ar: "العين والغين والفاء والقاف" }
+    summary: { en: "Two pairs. 'Ayn and ghayn share a shape that changes more than most from one position to the next, and both sounds are new to an English speaker: 'ayn is voiced in the middle of the throat, ghayn is a soft gargle. Fa is familiar; qaf is a k made as far back as the tongue will reach. A simple drawing of the mouth and throat shows where each sound is made." }
+    outcomes: [BRG001.O1, BRG001.O2, BRG001.O6]
+    practice_minutes: 40
+    practice: { en: "Find every 'ayn and ghayn in a printed paragraph, in whatever shape they appear; repeat the five throat and back sounds after the recording and record yourself; write the four letters in their forms; read twenty syllables and ten short words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "'Ayn and its four shapes", ar: "العين وأشكالها الأربعة" }, objectives: ["Recognise 'ayn ⁦(ع)⁩ in each of its four different shapes", "Make the sound of 'ayn by tightening the middle of the throat while voicing", "Hear the difference between 'ayn and a plain vowel at the start of a syllable"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Ghayn", ar: "الغين" }, objectives: ["Recognise and write ghayn ⁦(غ)⁩, which is the shape of 'ayn with one dot above", "Pronounce ghayn as a soft gargled sound, close to the r of Parisian French", "Tell ghayn from kha by ear: the first is voiced and the second is not"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Fa and qaf", ar: "الفاء والقاف" }, objectives: ["Recognise and write fa ⁦(ف)⁩ with one dot above and qaf ⁦(ق)⁩ with two", "Pronounce qaf as a k made at the very back of the tongue", "Tell fa from qaf at the end of a word, where qaf drops below the line"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "The sounds of the throat and the back of the mouth", ar: "ورشة: أصوات الحلق وأقصى الفم" }, objectives: ["Place the breathy ha, kha, 'ayn, ghayn and qaf on a simple drawing of the mouth and throat", "Say each of the five after the model and record yourself", "Read short vowelled words that contain these letters"] }
+  - n: 6
+    title: { en: "Kaf, lam, mim, ha and the hamza", ar: "الكاف واللام والميم والهاء والهمزة" }
+    summary: { en: "The last four letters, and the alphabet is complete. Kaf and lam are tall letters; lam must be told from alif. Mim is a small loop. The light ha, an ordinary h, has four shapes that look little alike. You also meet the hamza, the small catch in the throat, here only as it sits on alif at the start of a word, and the special joined form of lam with alif." }
+    outcomes: [BRG001.O1, BRG001.O2, BRG001.O3, BRG001.O6]
+    practice_minutes: 40
+    practice: { en: "Tell lam from alif in thirty joined words; find the light ha in each of its four shapes in a printed paragraph; say ten pairs contrasting kaf with qaf and the light ha with the breathy ha; recite the alphabet in order and name thirty letters shown at random." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Kaf and lam", ar: "الكاف واللام" }, objectives: ["Recognise and write kaf ⁦(ك)⁩ and lam ⁦(ل)⁩ in their four positions", "Tell lam from alif: lam joins to the next letter and alif does not", "Hear and say the difference between kaf and qaf"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Mim and the light ha", ar: "الميم والهاء" }, objectives: ["Recognise and write mim ⁦(م)⁩ in its four positions", "Recognise the light ha ⁦(ه)⁩ in its four quite different shapes", "Hear and say the difference between the light ha and the breathy ha"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Hamza, the catch in the throat", ar: "الهمزة" }, objectives: ["Recognise the sign of hamza ⁦(ء)⁩ sitting on alif at the start of a word", "Pronounce hamza as the catch in the middle of the English uh-oh", "Explain that the full rules for writing hamza are taught in ARB101"] }
+      - { n: 4, kind: lesson, minutes: 40, title: { en: "Lam with alif, and the alphabet complete", ar: "لام ألف واكتمال الحروف" }, objectives: ["Recognise and write the joined form of lam followed by alif ⁦(لا)⁩", "Recognise the tied ta ⁦(ة)⁩ at the end of a word as a letter that ARB101 will teach", "Recite the twenty-eight letters in order and name any letter shown at random"] }
+  - n: 7
+    title: { en: "The short vowels and the sukun", ar: "الحركات القصيرة والسكون" }
+    summary: { en: "You have used the three short vowel marks since the second module. Now you study them on their own with every letter, and add the last sign of this unit: the sukun, a small circle meaning that a consonant carries no vowel. With it you can read syllables that close on a consonant, and so whole words. You read slowly, without guessing, and you write what you hear." }
+    outcomes: [BRG001.O4, BRG001.O5]
+    practice_minutes: 40
+    practice: { en: "Read sixty mixed syllables with the three short vowels and the sukun; divide twenty vowelled words into syllables; write twenty syllables and ten short words from dictation and check them mark by mark against the key." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Fatha, kasra and damma with every letter", ar: "الفتحة والكسرة والضمة مع كل حرف" }, objectives: ["Name the three short vowel marks and say where each is written", "Read any letter of the alphabet with each of the three short vowels", "Keep short vowels short, without stretching them"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Sukun: a letter with no vowel", ar: "السكون: حرف بلا حركة" }, objectives: ["Recognise the small circle of the sukun and explain what it means", "Read syllables that end in a consonant, such as min, qul and bal", "Divide a short vowelled word into its syllables"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Reading vowelled words", ar: "قراءة كلمات مشكولة" }, objectives: ["Read aloud words of two and three syllables marked with short vowels and the sukun", "Read slowly from right to left without guessing from the outline of the word", "Mark the words you misread and read them again the next day"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Writing what you hear", ar: "ورشة: كتابة ما تسمع" }, objectives: ["Write vowelled syllables and short words from dictation", "Check each word against the key, letter by letter and mark by mark", "Name the letters you still confuse by ear"] }
+  - n: 8
+    title: { en: "Joining, reading and readiness", ar: "الوصل والقراءة والاستعداد" }
+    summary: { en: "The last module gathers everything. You complete from memory a table of all twenty-eight letters in their positions, join loose letters into words and take words apart, and read a full page of vowelled words aloud. A readiness check shows whether you are ready for ARB101 or would gain from repeating a module, which is an ordinary thing to do. You learn what ARB101 will add." }
+    outcomes: [BRG001.O1, BRG001.O3, BRG001.O4, BRG001.O6]
+    practice_minutes: 40
+    practice: { en: "Fill a blank table of the twenty-eight letters in four positions twice, a day apart; join fifteen strings of letters into words and separate fifteen words into letters; read two pages of vowelled words in different typefaces and list every hesitation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "All twenty-eight letters in their positions", ar: "الحروف كلها في مواضعها" }, objectives: ["Complete from memory a table of the twenty-eight letters alone, first, in the middle and last", "Mark the six letters that have only two forms", "Identify the letters whose middle form differs most from the form written alone"] }
+      - { n: 2, kind: workshop, minutes: 40, title: { en: "Joining letters into words and taking words apart", ar: "ورشة: وصل الحروف وتفكيك الكلمات" }, objectives: ["Join a given string of separate letters into one written word", "Separate a written word into its letters and name each", "Copy ten vowelled words neatly on the line"] }
+      - { n: 3, kind: workshop, minutes: 40, title: { en: "Reading a page of vowelled words", ar: "ورشة: قراءة صفحة من الكلمات المشكولة" }, objectives: ["Read aloud a page of sixty vowelled words and record it", "Compare the recording with the model and mark each difference", "Read the same words in a second typeface and in clear handwriting"] }
+      - { n: 4, kind: review, minutes: 40, title: { en: "Review, and what ARB101 will add", ar: "مراجعة وما سيضيفه مقرر العربية الأول" }, objectives: ["Recall every letter, its sound and its forms without the chart", "List what ARB101 adds: long vowels, doubled letters, the n-endings, the rules of hamza and the definite article", "Decide from the readiness check whether to go on or to repeat a module"] }
+readings:
+  - { id: r1, kind: secondary, access: purchase, cite: "Kristen Brustad, Mahmoud Al-Batal and Abbas Al-Tonsi, Alif Baa: Introduction to Arabic Letters and Sounds, 3rd ed. (Georgetown University Press, 2010).", note: { en: "A widely used first book for the alphabet, with recordings. Optional: the lessons here are complete without it." } }
+  - { id: r2, kind: secondary, access: library, cite: "T. F. Mitchell, Writing Arabic: A Practical Introduction to Ruq'ah Script (Oxford University Press, 1953).", note: { en: "A careful guide to everyday handwriting, stroke by stroke. For later, once the printed forms are secure." } }
+  - { id: r3, kind: secondary, access: library, cite: "J. A. Haywood and H. M. Nahmad, A New Arabic Grammar of the Written Language (Lund Humphries, 1962), chapter 1.", note: { en: "A traditional textbook whose first chapter sets out the alphabet in a table." } }
+  - { id: r4, kind: reference, access: library, cite: "Karin C. Ryding, A Reference Grammar of Modern Standard Arabic (Cambridge University Press, 2005), the chapter on phonology and script.", note: { en: "A modern description of the sounds and the script. For looking things up, not for reading through." } }
+  - { id: r5, kind: reference, access: public-domain, cite: "W. Wright, A Grammar of the Arabic Language, 3rd ed., revised by W. Robertson Smith and M. J. de Goeje (Cambridge University Press, 1896 to 1898), volume 1, part 1.", note: { en: "The classic reference grammar, which opens with the letters. Old and dense; only for the curious." } }
+  - { id: r6, kind: primary, access: library, cite: "Ibn al-Jazari (d. 833/1429), al-Muqaddima al-Jazariyya, the lines on the points of articulation of the letters.", note: { en: "The traditional verse primer on where each sound is made. Not for reading now; module 5 follows its account in simplified form." } }
+  - { id: r7, kind: reference, access: library, cite: "Peter T. Daniels and William Bright (eds), The World's Writing Systems (Oxford University Press, 1996), the section on Arabic writing.", note: { en: "Where the Arabic script comes from and how it compares with others. Background only." } }
+terms:
+  - { term: harf, ar: الحرف, gloss: { en: "A letter of the alphabet; plural huruf." } }
+  - { term: alphabet, ar: حروف الهجاء, gloss: { en: "The twenty-eight letters of Arabic in their usual order." } }
+  - { term: nuqta, ar: النقطة, gloss: { en: "A dot; dots tell apart letters that share a shape." } }
+  - { term: haraka, ar: الحركة, gloss: { en: "A short vowel mark written above or below a letter." } }
+  - { term: fatha, ar: الفتحة, gloss: { en: "A small slanting stroke above a letter: the short vowel a." } }
+  - { term: kasra, ar: الكسرة, gloss: { en: "A small slanting stroke below a letter: the short vowel i." } }
+  - { term: damma, ar: الضمة, gloss: { en: "A small looped mark above a letter: the short vowel u." } }
+  - { term: sukun, ar: السكون, gloss: { en: "A small circle above a letter showing that it carries no vowel." } }
+  - { term: hamza, ar: الهمزة, gloss: { en: "The glottal stop, a catch in the throat, written with its own small sign." } }
+  - { term: alif, ar: الألف, gloss: { en: "The first letter, an upright stroke; it often carries the hamza." } }
+  - { term: positional form, gloss: { en: "The shape a letter takes alone, or at the start, middle or end of a word." } }
+  - { term: joining, ar: الوصل, gloss: { en: "Writing a letter attached to its neighbour inside a word." } }
+  - { term: non-joining letter, gloss: { en: "One of six letters that never attach to the letter after them." } }
+  - { term: lam-alif, ar: لام ألف, gloss: { en: "The special joined shape of lam followed by alif." } }
+  - { term: ta marbuta, ar: التاء المربوطة, gloss: { en: "The tied ta, a letter found only at the end of a word; taught in ARB101." } }
+  - { term: heavy letter, ar: حرف مفخم, gloss: { en: "A consonant said with the back of the tongue raised, giving a deep sound." } }
+  - { term: makhraj, ar: المخرج, gloss: { en: "The place in the mouth or throat where a sound is made." } }
+  - { term: voiced sound, gloss: { en: "A sound made with the vocal cords humming, such as z and not s." } }
+  - { term: syllable, ar: المقطع, gloss: { en: "One beat of a word: a consonant with its vowel, sometimes closed by another consonant." } }
+  - { term: baseline, ar: السطر, gloss: { en: "The line on which most letters sit and below which some descend." } }
+  - { term: vowelled text, ar: النص المشكول, gloss: { en: "Text printed with its vowel marks, as in books for learners." } }
+  - { term: naskh, ar: النسخ, gloss: { en: "The clear rounded script used in most printed books." } }
+  - { term: dictation, ar: الإملاء, gloss: { en: "Writing down what one hears read aloud." } }
+  - { term: transliteration, gloss: { en: "Arabic words written in Latin letters; a help at first, not a substitute for the script." } }
+assessment:
+  formative: { en: "Every lesson follows one routine: listen, say, trace, write, check. Each ends with a short self-check with a key and a recording to compare. Earlier letters return in every practice set, so nothing is met only once. Nothing is timed, and any lesson can be repeated as often as you like." }
+  authentic:
+    title: { en: "A letter, sound and reading record" }
+    minutes: 120
+    brief: { en: "Make a small record of what you can now do, in four parts. One: on a blank table, write from memory all twenty-eight letters alone and at the start, middle and end of a word. Two: copy by hand thirty vowelled words from the list provided, joined and on the line. Three: record yourself reading the list of forty vowelled syllables and words, including the pairs of light and heavy letters and the throat sounds, then compare your recording with the model and mark each difference. Four: write fifteen words from the dictation recording and check them against the key. Finish with three lines naming the letters or sounds you will keep practising. If a teacher, a friend or a family member who reads Arabic can listen to your recording, ask them; if not, your own careful comparison is enough." }
+    rubric:
+      - { criterion: "Knowing the letters", levels: ["Fewer than half the letters are named correctly", "Most letters are named; several look-alikes are confused", "All twenty-eight are named, with at most two slips", "All are named at once in any order and in any position"] }
+      - { criterion: "Writing and joining", levels: ["Letters are drawn from left to right or left unjoined", "Letters are joined, with frequent wrong forms", "Correct forms and joins, written on the line, readable by another person", "Correct and even, with dots and vowel marks placed exactly"] }
+      - { criterion: "Sounds", levels: ["New sounds are replaced by English ones throughout", "Some new sounds are attempted; light and heavy are not kept apart", "Each sound is distinct from its neighbours, with a few lapses", "Every sound is clear and consistent, including the throat sounds and the heavy letters"] }
+      - { criterion: "Reading with short vowels", levels: ["Words are guessed or the marks are ignored", "Reads letter by letter, with frequent vowel errors", "Reads vowelled words slowly and correctly", "Reads vowelled words steadily and correctly, and corrects own slips"] }
+  final:
+    minutes: 80
+    description: { en: "A readiness check for ARB101 in four parts: naming letters shown in different positions, reading aloud vowelled syllables and words, joining letters and separating words, and a short dictation. It is not timed and can be taken again whenever you wish; its only purpose is to tell you whether to go on." }
+    blueprint:
+      - { outcome: BRG001.O1, weight: 20, demand: remember }
+      - { outcome: BRG001.O2, weight: 20, demand: apply }
+      - { outcome: BRG001.O3, weight: 20, demand: apply }
+      - { outcome: BRG001.O4, weight: 25, demand: apply }
+      - { outcome: BRG001.O5, weight: 5, demand: understand }
+      - { outcome: BRG001.O6, weight: 10, demand: analyze }
+labs: [arabic-script]
+scope_notes:
+  en: >-
+    This unit teaches the letters, their sounds, their joined forms, the three short vowels and the sukun. It
+    does not teach long vowels, doubled letters, the n-endings, the rules for writing hamza, grammar or
+    vocabulary: those begin in ARB101. It does not teach the rules of Qur'anic recitation, and it uses no
+    Qur'anic text as practice material. Recordings help with pronunciation, and a person who reads Arabic
+    helps more. The unit is optional and outside the programme's hours. It gives no credit, certificate or
+    licence of any kind.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

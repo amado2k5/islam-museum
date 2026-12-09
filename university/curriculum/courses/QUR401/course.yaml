@@ -1,0 +1,276 @@
+id: QUR401
+kind: core
+title:
+  en: "Advanced Qur'anic interpretation seminar"
+  ar: "حلقة بحث متقدمة في تفسير القرآن"
+short:
+  en: "Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation."
+  ar: "مقارنة مناهج كبار المفسرين في المواضع المشكلة: آيات الأحكام وآيات العقيدة وحدود التأويل."
+domain: quran
+domains: [quran]
+year: 4
+semester: 7
+hours: 80
+requires: [QUR301, ARB301]
+concurrent: []
+description:
+  en: >-
+    QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi closely. This seminar adds three
+    commentators whose methods differ sharply, al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur, and turns from
+    reading one commentary to comparing several on passages where the difficulty is real. You start by building the
+    instrument of the course, a comparison table, on a single passage. You then study each of the three new
+    commentators through his own preface and practice. The middle modules take legal verses, where grammar, variant
+    readings and hadith feed different derivations in the schools, and theological verses, where Athari, Ash'ari,
+    Maturidi and Mu'tazili readers part ways. A module on Qur'an 3:7 asks where interpretation stops, and one on
+    coherence asks how commentators relate a verse to its surroundings. You meet other voices, Shi'i, Sufi and
+    academic, in their own terms, and finish with an extended comparative analysis of a passage of your choice. No
+    verse is typed in Arabic in this course: passages are cited by number and displayed from the site's copy.
+why:
+  en: >-
+    SYN501 requires this course: it reads one classical text with language, interpretation and source criticism
+    together. The Qur'an and tafsir track starts from here: QSP410 surveys the exegetical schools, QSP510 treats
+    thematic interpretation, QSP511 rhetoric in tafsir and QSP512 the comparative dossier. ARB401, taken alongside,
+    trains the commentary prose that this seminar reads for its arguments.
+outcomes:
+  - { id: QUR401.O1, level: analyze, text: { en: "Compare the documented interpretive methods of at least four commentators on a selected passage, showing what each asks of the text, what evidence each uses and where they diverge." } }
+  - { id: QUR401.O2, level: understand, text: { en: "Describe the method, sources and commitments of al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur from their own prefaces and practice." } }
+  - { id: QUR401.O3, level: apply, text: { en: "Read a passage of each commentary in Arabic and summarise its argument accurately, separating the opinions a commentator reports from the one he prefers." } }
+  - { id: QUR401.O4, level: analyze, text: { en: "Trace how grammar, variant readings, hadith and legal theory lead to different derivations from a legal verse in the schools, without issuing a ruling." } }
+  - { id: QUR401.O5, level: analyze, text: { en: "Set out the Athari, Ash'ari, Maturidi and Mu'tazili readings of a theological verse in each tradition's own terms, without ranking them." } }
+  - { id: QUR401.O6, level: evaluate, text: { en: "Assess whether a given interpretation meets the conditions the classical scholars set for valid commentary, and state where the scholars themselves disagree about those conditions." } }
+  - { id: QUR401.O7, level: understand, text: { en: "Explain how commentators relate a verse to its context and to its sura, and describe Shi'i, Sufi and modern academic approaches accurately." } }
+  - { id: QUR401.O8, level: create, text: { en: "Write an extended comparative analysis of one passage across at least five commentaries, with full attribution and a statement of what remains open." } }
+modules:
+  - n: 1
+    title: { en: "One passage, five commentators: building the comparison table", ar: "موضع واحد وخمسة مفسرين: بناء جدول المقارنة" }
+    summary: { en: "The seminar begins with its working instrument. On Qur'an 2:30 to 2:33 you set five commentaries side by side (al-Tabari, al-Zamakhshari, al-Razi, al-Qurtubi and Ibn 'Ashur) and record for each the questions it raises, the evidence it brings, the opinions it reports and the one it prefers. Two of the five you know from QUR301; three are new. The table you build here is the form of every later module and of the final analysis." }
+    outcomes: [QUR401.O1, QUR401.O3]
+    practice_minutes: 60
+    practice: { en: "Build a second comparison table on a shorter passage supplied by the course, from extracts of the same five commentaries; for ten sentences of commentary say whether the author reports or prefers; write five sentences that describe each method as the table shows it." }
+    primary_source: { en: "The commentaries of al-Tabari, al-Zamakhshari, al-Razi, al-Qurtubi and Ibn 'Ashur on Qur'an 2:30 to 2:33: read in Arabic in selected extracts and entered into a comparison table with one row per question and one column per commentator." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What to compare: questions, evidence, reports, preference", ar: "ما الذي نقارنه: الأسئلة والأدلة والأقوال والترجيح" }, objectives: ["List the kinds of question a commentator may raise on a verse (lexical, grammatical, variant reading, occasion, legal, theological, structural)", "Distinguish an opinion a commentator reports from the one he prefers", "Set up a comparison table with defined rows and columns"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Two known voices: al-Tabari and al-Qurtubi on Qur'an 2:30", ar: "صوتان معروفان: الطبري والقرطبي في الآية الثلاثين من البقرة" }, objectives: ["Summarise the reports al-Tabari gathers on the word khalifa and his stated preference", "List the questions al-Qurtubi attaches to the verse", "Enter both into the table with volume and page references"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Three new voices on the same passage", ar: "ثلاثة أصوات جديدة في الموضع نفسه" }, objectives: ["Summarise al-Zamakhshari's treatment of the angels' question", "List the numbered questions al-Razi raises and one answer he gives to each", "Summarise how Ibn 'Ashur relates the passage to what precedes it"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Tafsir comparison studio: reading the table", ar: "مختبر مقارنة التفاسير: قراءة الجدول" }, objectives: ["Identify the questions all five raise and those only one raises", "State two divergences and the evidence behind each side", "Write a paragraph describing the five methods as the table shows them"] }
+  - n: 2
+    title: { en: "al-Zamakhshari and the Kashshaf", ar: "الزمخشري والكشاف" }
+    summary: { en: "al-Zamakhshari, a Mu'tazili grammarian from Khwarazm, wrote the commentary that set the standard for the rhetorical analysis of the Qur'an. Sunni scholars studied it, glossed it and answered its theology for centuries. You read his preface, learn his device of question and answer, see how a figurative reading serves both rhetoric and his doctrinal commitments on Qur'an 2:7, and read Ibn al-Munayyir's rejoinder printed beside it. ARB301 gave the rhetorical terms; QSP511 goes deeper." }
+    outcomes: [QUR401.O2, QUR401.O3, QUR401.O5]
+    practice_minutes: 80
+    practice: { en: "Mark the question-and-answer units in two further extracts of the Kashshaf; classify twelve of its observations as rhetorical only or as rhetorical with doctrinal weight; state al-Zamakhshari's reading and Ibn al-Munayyir's reply on one verse in words each would accept." }
+    primary_source: { en: "al-Zamakhshari, al-Kashshaf, the preface and the commentary on Qur'an 2:6 to 2:7, with Ibn al-Munayyir's al-Intisaf on the same verses: read in Arabic, the question-and-answer units marked and the rhetorical terms identified." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The author, the preface and the claim for rhetoric", ar: "المؤلف والمقدمة ومكانة علمي المعاني والبيان" }, objectives: ["Place al-Zamakhshari in time, region and theological school", "Summarise the preface's claim that the sciences of ma'ani and bayan are the commentator's first need", "Explain how the work was received and used by Sunni scholars"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "If you say, I say: Qur'an 2:6 to 2:7 in the Kashshaf", ar: "فإن قلتَ قلتُ: الآيتان السادسة والسابعة من البقرة في الكشاف" }, objectives: ["Mark the question-and-answer units in the passage", "Explain his reading of the sealing of hearts as figurative and the terms he uses for it", "Identify the theological premise behind the reading"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The rejoinder: Ibn al-Munayyir and al-Baydawi", ar: "التعقيب: ابن المنيّر والبيضاوي" }, objectives: ["Summarise Ibn al-Munayyir's objection on the same verses", "Compare al-Baydawi's reworking of the passage with the original", "State both positions in terms each side would accept"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Rhetorical analysis as a method of commentary", ar: "التحليل البلاغي منهجًا في التفسير" }, objectives: ["Identify three rhetorical observations in the Kashshaf that carry no doctrinal weight", "Identify one where rhetoric and doctrine are joined", "Explain how you told the two kinds apart"] }
+  - n: 3
+    title: { en: "Fakhr al-Din al-Razi and Mafatih al-ghayb", ar: "فخر الدين الرازي ومفاتيح الغيب" }
+    summary: { en: "al-Razi's commentary is the largest and most argumentative of the classical period. He divides each verse into numbered questions, sets out every position with its proofs, and brings kalam, philosophy, legal theory and natural science to bear. Admirers called it comprehensive; a saying that circulated among critics held that it contained everything except commentary. You learn to navigate its structure, read his treatment of the argument in Qur'an 21:22, and weigh the classical criticism of his method." }
+    outcomes: [QUR401.O2, QUR401.O3, QUR401.O6]
+    practice_minutes: 80
+    practice: { en: "Outline al-Razi's questions on two further verses from their headings alone; reconstruct one of his arguments and one objection he raises against it; write 250 words for and 250 words against the criticism of his method, each side citing a passage." }
+    primary_source: { en: "Fakhr al-Din al-Razi, Mafatih al-ghayb, on Qur'an 21:22, with his parallel treatment of Qur'an 23:91: read in Arabic, the numbered questions outlined and the argument from mutual hindrance reconstructed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The method of numbered questions", ar: "طريقة المسائل والوجوه" }, objectives: ["Describe how al-Razi divides a verse into questions and aspects", "Find a given discussion in the commentary from its structure", "Place al-Razi in the Ash'ari and Shafi'i traditions and name his main sources, the Kashshaf among them"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A proof in the text: Qur'an 21:22", ar: "دليل في النص: الآية الثانية والعشرون من الأنبياء" }, objectives: ["Outline al-Razi's questions on the verse", "Reconstruct the argument from mutual hindrance as he presents it", "State one objection he raises against the argument and his answer to it"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Science and philosophy in the commentary", ar: "العلوم الطبيعية والفلسفة في التفسير" }, objectives: ["Read a passage where al-Razi brings astronomy or natural philosophy to a verse", "State what he uses it to show", "Summarise the criticism of this practice by later scholars and the defence of it"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Everything except commentary? Weighing a classical criticism", ar: "فيه كل شيء إلا التفسير؟ وزن نقد قديم" }, objectives: ["State the saying reported about al-Razi's commentary and trace who reports it", "List what his method adds that a commentary by transmission does not", "Evaluate the criticism from two passages you have read"] }
+  - n: 4
+    title: { en: "Legal verses I: Qur'an 5:6 and the genre of ahkam al-Qur'an", ar: "آيات الأحكام ١: آية الوضوء وكتب أحكام القرآن" }
+    summary: { en: "A legal verse is read differently by a commentator whose aim is law. You meet the genre of ahkam al-Qur'an in three school voices, al-Jassas the Hanafi, Ibn al-'Arabi the Maliki and al-Kiya al-Harrasi the Shafi'i, with al-Qurtubi as the great synthesis. On the verse of ablution you follow how two canonical readings of one word, a point of grammar and the transmitted practice lead to the positions recorded in the Sunni schools and, on the feet, in Twelver Shi'i law. You describe derivations and issue no ruling." }
+    outcomes: [QUR401.O3, QUR401.O4]
+    practice_minutes: 80
+    practice: { en: "Map the chain from evidence to position for two further points of the same verse in two schools, labelling each link as linguistic, transmitted or theoretical; match eight extracts to the legal commentary they come from by method; rewrite three prescriptive sentences as attributed descriptions." }
+    primary_source: { en: "al-Jassas, Ibn al-'Arabi and al-Qurtubi on Qur'an 5:6, with al-Tabari's discussion of the two readings: read in Arabic in extracts and mapped as a chain from evidence to position for each school." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The ahkam al-Qur'an genre and its school voices", ar: "كتب أحكام القرآن وأصواتها المذهبية" }, objectives: ["Name four works of ahkam al-Qur'an with their authors, death dates and schools", "Explain how a legal commentary selects and orders its material", "Explain why reading one school's commentary alone gives a partial picture"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Two readings of one word in Qur'an 5:6", ar: "قراءتان في كلمة واحدة من آية الوضوء" }, objectives: ["State the two canonical readings of the word for feet and the grammatical analysis of each", "Summarise al-Tabari's discussion and his own stated view", "Explain how each reading has been reconciled with the practice of washing"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "From verse to positions: al-Jassas, Ibn al-'Arabi, al-Qurtubi", ar: "من الآية إلى الأقوال: الجصاص وابن العربي والقرطبي" }, objectives: ["Trace each author's derivation on the order of the acts and on wiping the head", "Identify where a point of legal theory, such as the force of a conjunction or a preposition, decides the matter", "Record the Twelver Shi'i position on the feet as its own sources state it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Mapping a derivation without ruling", ar: "رسم طريق الاستنباط من غير إفتاء" }, objectives: ["Draw the chain from textual evidence to position for two schools", "Mark each link as linguistic, transmitted or theoretical", "Write the comparison in attributed, non-prescriptive language"] }
+  - n: 5
+    title: { en: "Legal verses II: one word, two meanings", ar: "آيات الأحكام ٢: لفظ واحد ومعنيان" }
+    summary: { en: "Two classic cases where one word carries two established meanings and the schools divide accordingly: the waiting period in Qur'an 2:228 and the touching in Qur'an 4:43. You study how commentators argue from lexicon, poetry, context, hadith and the practice of the Companions, how legal theory names the problem (the homonym, the literal and the figurative), and how al-Razi and Ibn 'Ashur each handle a dispute their predecessors left open. USL301 gave the theory; here you watch it work inside commentary." }
+    outcomes: [QUR401.O1, QUR401.O4]
+    practice_minutes: 80
+    practice: { en: "Tabulate the evidence cited for each meaning in both verses by kind (lexical, poetic, contextual, hadith, practice) and by commentator; identify the rule of legal theory invoked in six extracts; write an attributed summary of one dispute that prefers no side." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Qur'an 2:228: the word quru'", ar: "الآية ٢٢٨ من البقرة: لفظ القروء" }, objectives: ["State the two meanings of the word and the lexical evidence cited for each", "Attribute each meaning to the schools that adopt it", "Summarise how al-Tabari and al-Qurtubi argue the point"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Qur'an 4:43: touching", ar: "الآية ٤٣ من النساء: معنى الملامسة" }, objectives: ["State the literal and the figurative reading of the verb and the variant reading reported", "Attribute each reading to Companions and schools as the commentators report them", "Identify the hadith evidence each side cites, with its source as the commentators give it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What legal theory calls the problem", ar: "تسمية المشكلة عند الأصوليين" }, objectives: ["Define mushtarak, haqiqa and majaz as the works of legal theory do", "State the positions on whether a homonym may be taken in both senses at once", "Show where a commentator invokes one of these rules"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Two later commentators on old disputes", ar: "مفسران متأخران في خلاف قديم" }, objectives: ["Compare al-Razi's treatment of one of the two verses with al-Qurtubi's", "Describe how Ibn 'Ashur presents the dispute and what he adds", "Explain what it means for a commentator to prefer a view without closing the question"] }
+  - n: 6
+    title: { en: "Theological verses I: the attributes", ar: "آيات العقيدة ١: آيات الصفات" }
+    summary: { en: "On verses that describe God, a commentator's method is at its most visible. Taking Qur'an 20:5, 75:22 to 75:23 and 42:11, you set out the approaches found in the commentaries: affirming the text while consigning its meaning or modality to God, interpreting it figuratively, and affirming it in its apparent sense without likeness. You read each in a commentator who holds it, including the Mu'tazili reading of the vision of God in the Kashshaf and the Sunni replies. Each position is stated in its holders' words; none is ranked." }
+    outcomes: [QUR401.O1, QUR401.O5]
+    practice_minutes: 80
+    practice: { en: "Attribute twelve short extracts on these verses to the approach each represents, with the phrase that shows it; complete the comparison table for a further verse of the same kind; rewrite a partisan paragraph so that each tradition would accept the description of its view." }
+    primary_source: { en: "al-Tabari, al-Zamakhshari, al-Razi, Ibn Kathir and Ibn 'Ashur on Qur'an 20:5 and on Qur'an 75:22 to 75:23: read in Arabic in extracts and entered into a table that records each commentator's stated approach and evidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three approaches and their names", ar: "ثلاثة مسالك وأسماؤها" }, objectives: ["Define tafwid, ta'wil and ithbat as each is used by its proponents", "Attribute each approach to scholars and texts, noting where the labels themselves are disputed", "Explain how Qur'an 42:11 serves as a governing verse for all parties"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Qur'an 20:5 in five commentaries", ar: "الآية الخامسة من طه في خمسة تفاسير" }, objectives: ["Summarise what each of the five commentators says and declines to say on the verse", "Identify the saying reported from Malik on the question and how each commentator uses it", "Record each position without translating it into another tradition's vocabulary"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Qur'an 75:22 to 75:23 and the vision of God", ar: "الآيتان ٢٢ و٢٣ من القيامة ومسألة الرؤية" }, objectives: ["State al-Zamakhshari's reading of the verses and the linguistic argument he gives", "State the Sunni reply in al-Razi and Ibn Kathir, with the hadith evidence they cite", "Locate the exact point of disagreement between the readings"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Describing without ranking", ar: "الوصف من غير ترجيح بين المدارس" }, objectives: ["Rewrite a partisan summary of the three approaches into a fair one", "State what Athari, Ash'ari and Maturidi readers hold in common on these verses", "Explain why this course does not adjudicate between them"] }
+  - n: 7
+    title: { en: "Theological verses II: guidance, will and human acts", ar: "آيات العقيدة ٢: الهداية والمشيئة وأفعال العباد" }
+    summary: { en: "Verses on guidance and misguidance, divine will and human choice divide the commentators along the lines THE201 described. You return to Qur'an 2:6 to 2:7, add Qur'an 18:29, 76:30 and 37:96, and bring in a Maturidi voice, the Ta'wilat of al-Maturidi himself. You compare how each commentator handles the verses that seem to favour the other side, which is the real test of a method." }
+    outcomes: [QUR401.O3, QUR401.O5]
+    practice_minutes: 80
+    practice: { en: "For each of four verses record how two commentators of different schools read it and name the interpretive move each makes; parse the disputed clause of Qur'an 37:96 both ways from the commentators' wording; summarise al-Maturidi's method from a second extract of the Ta'wilat." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The doctrinal map in brief", ar: "خريطة الأقوال بإيجاز" }, objectives: ["State the Ash'ari, Maturidi, Athari and Mu'tazili positions on human acts in one sentence each, from THE201", "Explain kasb and its Maturidi counterpart in their proponents' terms", "Predict which verses each side will need to interpret"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Qur'an 18:29 and 76:30: choice and will", ar: "الآية ٢٩ من الكهف والآية ٣٠ من الإنسان: الاختيار والمشيئة" }, objectives: ["Compare al-Zamakhshari and al-Razi on each verse", "Identify how each handles the verse less favourable to his position", "Name the interpretive move each makes (restriction, figurative reading, appeal to context)"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "al-Maturidi's Ta'wilat on guidance", ar: "تأويلات الماتريدي في مسألة الهداية" }, objectives: ["Read a passage of the Ta'wilat on Qur'an 2:6 to 2:7", "Describe al-Maturidi's way of listing the possible meanings of a verse", "Compare his reading with those of al-Razi and al-Zamakhshari"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Qur'an 37:96: one clause, two parsings", ar: "الآية ٩٦ من الصافات: جملة واحدة وإعرابان" }, objectives: ["State the two grammatical analyses of the particle ma in the verse", "Show how each analysis serves a theological reading", "Explain what the case teaches about grammar and doctrine in commentary"] }
+  - n: 8
+    title: { en: "The limits of interpretation: Qur'an 3:7", ar: "حدود التأويل: الآية السابعة من آل عمران" }
+    summary: { en: "One verse governs the question of how far interpretation may go. Qur'an 3:7 distinguishes verses that are clear from others that are ambiguous, and where the reader pauses in it decides whether those firmly grounded in knowledge know the interpretation of the ambiguous. You study the two pauses and who held each, the senses of the word ta'wil, the conditions scholars set for commentary by reasoned opinion, and two limit cases: the disconnected letters and material from earlier scriptures. QUR201 introduced the clear and the ambiguous; here the question is method." }
+    outcomes: [QUR401.O1, QUR401.O6]
+    practice_minutes: 80
+    practice: { en: "Tabulate four commentators on the pause, on the definitions of clear and ambiguous and on their conclusions; identify which sense of ta'wil each of ten extracts uses; test three sample interpretations against the classical conditions and state which conditions are themselves disputed." }
+    primary_source: { en: "al-Tabari, al-Zamakhshari, al-Razi and Ibn 'Ashur on Qur'an 3:7: read in Arabic in extracts, with the two pauses, the definitions of the clear and the ambiguous, and each commentator's conclusion tabulated." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Where to pause in Qur'an 3:7", ar: "موضع الوقف في الآية السابعة من آل عمران" }, objectives: ["State the two positions on the pause and the Companions and scholars to whom each is attributed", "Explain the grammatical analysis behind each", "State how each commentator chooses or reconciles"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Three senses of ta'wil", ar: "ثلاثة معانٍ للتأويل" }, objectives: ["Distinguish ta'wil as explanation, as the reality a statement refers to, and as turning a word from its apparent sense", "Attribute this threefold distinction to Ibn Taymiyya and note who contests his use of it", "Identify which sense a given passage of commentary uses"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Conditions for commentary by reasoned opinion", ar: "شروط التفسير بالرأي" }, objectives: ["List the conditions the classical authors set for commentary by reasoned opinion", "State al-Razi's rule for departing from an apparent sense and Ibn Taymiyya's criticism of it", "Apply the conditions to two sample interpretations and say which each meets"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Limit cases: the disconnected letters and reports from earlier scriptures", ar: "حالات حدّية: الحروف المقطعة والإسرائيليات" }, objectives: ["Summarise the main opinions on the disconnected letters and what each commentator does with them", "State the threefold rule on reports from earlier scriptures given in Ibn Taymiyya's Muqaddima", "Explain why some commentators exclude what others include"] }
+  - n: 9
+    title: { en: "Coherence: the verse in its sura", ar: "المناسبة والنظم: الآية في سورتها" }
+    summary: { en: "Does the order of verses and suras carry meaning? al-Razi often says so. al-Biqa'i built a whole commentary on the connections between verses. In the twentieth century Hamid al-Din al-Farahi and Amin Ahsan Islahi made the coherence of each sura a first principle of interpretation, and Ibn 'Ashur states the purposes of every sura before he begins. You study the classical science of connection and its critics, and practise on a short sura." }
+    outcomes: [QUR401.O6, QUR401.O7]
+    practice_minutes: 80
+    practice: { en: "Outline two short suras in sections with a reason for each division; classify ten asserted connections between verses as resting on wording or on inference; compare your outline of one sura with al-Biqa'i's and Ibn 'Ashur's and state what each sees that you missed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The science of connection and its critics", ar: "علم المناسبات ونقّاده" }, objectives: ["Define munasaba and nazm", "Name classical authors who wrote on the connection of verses, and the caution against forcing it quoted by al-Zarkashi and al-Suyuti", "State that caution as its author puts it"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Biqa'i at work", ar: "البقاعي في نظم الدرر" }, objectives: ["Read al-Biqa'i's Nazm al-durar on a short sura", "Identify the kind of connection he asserts between consecutive verses", "Judge which connections rest on wording and which on inference"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The sura as a unit: al-Farahi, Islahi and Ibn 'Ashur", ar: "السورة وحدةً: الفراهي والإصلاحي وابن عاشور" }, objectives: ["Describe the idea of a sura's central theme in the Farahi school, as Mustansir Mir reports it", "Describe Ibn 'Ashur's practice of stating the purposes of a sura", "Compare the two approaches on one short sura"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Reading a short sura whole", ar: "قراءة سورة قصيرة قراءة كلية" }, objectives: ["Outline Qur'an 93 or Qur'an 107 in sections with a reason for each division", "Compare your outline with those of two commentators", "State what a structural reading adds to verse-by-verse commentary and what it risks"] }
+  - n: 10
+    title: { en: "Ibn 'Ashur and al-Tahrir wa-l-tanwir", ar: "ابن عاشور والتحرير والتنوير" }
+    summary: { en: "Muhammad al-Tahir Ibn 'Ashur, the Maliki scholar of the Zaytuna in Tunis, wrote one of the major Sunni commentaries of the twentieth century. Its ten prefaces are a treatise on method; its practice joins close rhetorical analysis with attention to the purposes of the law. You read from the prefaces, follow his treatment of Qur'an 2:256 against al-Tabari and al-Razi, and set him beside the Manar commentary to see what is new in modern commentary and what is inherited." }
+    outcomes: [QUR401.O1, QUR401.O2, QUR401.O3]
+    practice_minutes: 80
+    practice: { en: "Summarise two of the ten prefaces in 150 words each; complete the comparison table for Qur'an 2:256 across three commentators; identify in an unseen extract of al-Tahrir wa-l-tanwir what Ibn 'Ashur takes from the Kashshaf and where he departs from it." }
+    primary_source: { en: "Ibn 'Ashur, al-Tahrir wa-l-tanwir, selections from the ten prefaces and the commentary on Qur'an 2:256, with al-Tabari and al-Razi on the same verse: read in Arabic and compared in the course table." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The ten prefaces", ar: "المقدمات العشر" }, objectives: ["List the subjects of the ten prefaces", "Summarise his position on commentary by opinion and on the sciences a commentator draws on", "Summarise what he says about the purposes the Qur'an came to serve"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Qur'an 2:256 in three commentaries", ar: "الآية ٢٥٦ من البقرة في ثلاثة تفاسير" }, objectives: ["Summarise the reports al-Tabari gathers on the occasion and scope of the verse and his preference", "Summarise the questions al-Razi raises on the verse", "Summarise Ibn 'Ashur's reading and the reasoning he gives for it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Language first: Ibn 'Ashur's rhetorical practice", ar: "اللغة أولًا: الصنعة البلاغية عند ابن عاشور" }, objectives: ["Identify three rhetorical observations in a passage of his commentary", "Show how he uses the Kashshaf and where he departs from it", "Explain how he relates the wording of a verse to its purpose"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The Manar commentary and the modern setting", ar: "تفسير المنار والسياق الحديث" }, objectives: ["Describe the Tafsir al-Manar of Muhammad 'Abduh and Rashid Rida and its stated aims", "State two features that distinguish modern commentaries from classical ones, as described by Johanna Pink", "Compare Ibn 'Ashur and the Manar on one point of method"] }
+  - n: 11
+    title: { en: "Other voices: Shi'i, Sufi and academic readings", ar: "أصوات أخرى: التفسير الشيعي والإشاري والدراسات الأكاديمية" }
+    summary: { en: "The Sunni commentaries are the centre of this seminar, not its edge. You read a Twelver Shi'i commentator, al-Tabrisi, whose method is close to the philological tradition you know, and learn how al-Tabataba'i's modern commentary works. You read an allusive Sufi commentary, al-Qushayri's, with the conditions Sunni scholars set for accepting such readings. You then survey how the modern university studies the Qur'an and its commentaries. Each is described in terms its practitioners would accept." }
+    outcomes: [QUR401.O7]
+    practice_minutes: 80
+    practice: { en: "Add a sixth column to one of your earlier comparison tables from al-Tabrisi or al-Tabataba'i; classify eight extracts as lexical, legal, theological or allusive commentary; write an accurate 200-word description of each of the three approaches of this module." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "al-Tabrisi and the Twelver Shi'i tradition", ar: "الطبرسي والتفسير عند الإمامية" }, objectives: ["Describe the fixed order of headings in al-Tabrisi's Majma' al-bayan", "Compare his treatment of one verse studied earlier with a Sunni commentator's", "State what is distinctive in the Twelver sources of interpretation, as Twelver scholars describe them"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "al-Tabataba'i: the Qur'an interpreted by the Qur'an", ar: "الطباطبائي: تفسير القرآن بالقرآن" }, objectives: ["Describe the method stated in the preface of al-Mizan", "Compare it with the principle of interpreting the Qur'an by the Qur'an in Ibn Taymiyya's Muqaddima", "Label the author's tradition and period accurately"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Allusive commentary: al-Qushayri", ar: "التفسير الإشاري: القشيري" }, objectives: ["Read a passage of Lata'if al-isharat and distinguish its allusive reading from a lexical one", "State the conditions that scholars such as al-Shatibi set for accepting allusive readings", "Explain the difference between allusive commentary and claims that deny the apparent sense"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The Qur'an and its commentaries in the modern university", ar: "القرآن وتفاسيره في الجامعة الحديثة" }, objectives: ["Describe in outline the questions academic Qur'anic studies asks and how they differ from a commentator's", "Summarise Walid Saleh's account of the commentary tradition as genealogical", "Cite academic work with attribution and without adopting its premises unexamined"] }
+  - n: 12
+    title: { en: "The extended comparative analysis and cumulative review", ar: "التحليل المقارن الموسّع والمراجعة الشاملة" }
+    summary: { en: "You choose a passage, read it in at least five commentaries, build the table and write the analysis. Workshops take you through choosing a passage that repays comparison, turning a table into an argument, and revising for fairness and attribution. A cumulative review then returns to every module: the three commentators, legal and theological verses, the limits of interpretation, coherence, and the other voices." }
+    outcomes: [QUR401.O1, QUR401.O6, QUR401.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: identify the commentator from an unseen extract by method, attribute positions on legal and theological verses, test an interpretation against the classical conditions, and complete a partial comparison table from supplied extracts." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Choosing the passage and building the table", ar: "اختيار الموضع وبناء الجدول" }, objectives: ["Choose a passage on which the commentators really differ and say why it repays comparison", "Locate the passage in five commentaries and record the references", "Fill the table with one row for each question raised"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "From table to analysis", ar: "من الجدول إلى التحليل" }, objectives: ["Select two divergences to analyse in depth", "Trace each divergence to the evidence and principles behind it", "Draft a description of each commentator's method as the passage shows it"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: fairness, attribution and limits", ar: "مختبر المراجعة: الإنصاف والعزو وبيان الحدود" }, objectives: ["Check that every opinion in your draft is attributed with a reference", "Remove any sentence that ranks a tradition or derives a ruling", "State in a closing paragraph what the commentators leave open"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the method of each commentator studied without notes", "Explain the main points of divergence on the legal and theological verses of the course", "Name the later courses that build on this seminar and what each adds"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1), displayed verse by verse on the site.", note: { en: "Every passage of the seminar is cited by sura and verse number and shown from this frozen copy. The text is never typed in a lesson." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Zamakhshari (d. 538/1144), al-Kashshaf 'an haqa'iq ghawamid al-tanzil, with Ibn al-Munayyir (d. 683/1284), al-Intisaf.", note: { en: "The first of the three new commentaries, studied in module 2 and compared throughout. Extracts are given in Arabic with support." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Fakhr al-Din al-Razi (d. 606/1210), Mafatih al-ghayb, also known as al-Tafsir al-kabir.", note: { en: "The second new commentary, studied in module 3 and compared throughout." } }
+  - { id: r4, kind: primary, access: library, cite: "Muhammad al-Tahir Ibn 'Ashur (d. 1393/1973), al-Tahrir wa-l-tanwir, 30 vols (Tunis: al-Dar al-Tunisiyya li-l-Nashr, 1984).", note: { en: "The third new commentary, studied in module 10 and compared throughout. The lessons quote short passages and summarise the rest." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Tabari (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an.", note: { en: "Known from QUR301. The baseline of reported opinions in every comparison table." } }
+  - { id: r6, kind: primary, access: onsite, cite: "al-Qurtubi (d. 671/1273), al-Jami' li-ahkam al-Qur'an.", note: { en: "Known from QUR301. The synthesis of legal commentary used in modules 4 and 5." } }
+  - { id: r7, kind: primary, access: onsite, cite: "al-Jassas (d. 370/981), Ahkam al-Qur'an, and Abu Bakr Ibn al-'Arabi (d. 543/1148), Ahkam al-Qur'an.", note: { en: "A Hanafi and a Maliki legal commentary, read in extracts in modules 4 and 5." } }
+  - { id: r8, kind: primary, access: onsite, cite: "Ibn Kathir (d. 774/1373), Tafsir al-Qur'an al-'azim.", note: { en: "Known from QUR301. Used in module 6 for its treatment of the attribute verses." } }
+  - { id: r9, kind: primary, access: onsite, cite: "Abu Mansur al-Maturidi (d. 333/944), Ta'wilat ahl al-sunna.", note: { en: "The commentary of the eponym of the Maturidi tradition, read in extract in module 7." } }
+  - { id: r10, kind: primary, access: onsite, cite: "Burhan al-Din al-Biqa'i (d. 885/1480), Nazm al-durar fi tanasub al-ayat wa-l-suwar.", note: { en: "The classical commentary devoted to the connection of verses and suras. Read in module 9." } }
+  - { id: r11, kind: primary, access: onsite, cite: "al-Tabrisi (d. 548/1154), Majma' al-bayan fi tafsir al-Qur'an.", note: { en: "A Twelver Shi'i commentary of the classical period, read in extract in module 11." } }
+  - { id: r12, kind: primary, access: library, cite: "Muhammad Husayn al-Tabataba'i (d. 1402/1981), al-Mizan fi tafsir al-Qur'an.", note: { en: "A modern Twelver Shi'i commentary. Its preface on method is summarised in module 11." } }
+  - { id: r13, kind: primary, access: onsite, cite: "al-Qushayri (d. 465/1072), Lata'if al-isharat.", note: { en: "An allusive Sufi commentary by an Ash'ari scholar, read in extract in module 11." } }
+  - { id: r14, kind: primary, access: public-domain, cite: "Muhammad 'Abduh (d. 1323/1905) and Muhammad Rashid Rida (d. 1354/1935), Tafsir al-Qur'an al-hakim, known as Tafsir al-Manar.", note: { en: "The commentary of the Manar school, set beside Ibn 'Ashur in module 10." } }
+  - { id: r15, kind: secondary, access: library, cite: "Walid A. Saleh, The Formation of the Classical Tafsir Tradition: The Qur'an Commentary of al-Tha'labi (Leiden: Brill, 2004).", note: { en: "On how the commentary tradition builds on itself. Discussed in module 11 and useful for module 1." } }
+  - { id: r16, kind: secondary, access: library, cite: "Andrew J. Lane, A Traditional Mu'tazilite Qur'an Commentary: The Kashshaf of Jar Allah al-Zamakhshari (Leiden: Brill, 2006).", note: { en: "A study of the Kashshaf, its method and its reception. Companion to module 2." } }
+  - { id: r17, kind: secondary, access: library, cite: "Tariq Jaffer, Razi: Master of Qur'anic Interpretation and Theological Reasoning (Oxford University Press, 2015).", note: { en: "A study of al-Razi's method in the commentary. Companion to module 3." } }
+  - { id: r18, kind: secondary, access: library, cite: "Mustansir Mir, Coherence in the Qur'an: A Study of Islahi's Concept of Nazm in Tadabbur-i Qur'an (American Trust Publications, 1986).", note: { en: "The standard account in English of the Farahi and Islahi approach to the sura as a unit. Used in module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Karen Bauer (ed.), Aims, Methods and Contexts of Qur'anic Exegesis (2nd/8th to 9th/15th Centuries) (Oxford University Press in association with the Institute of Ismaili Studies, 2013).", note: { en: "Studies of the commentators' own prefaces and stated methods. Companion to modules 1 to 3 and 8." } }
+  - { id: r20, kind: secondary, access: library, cite: "Feras Hamza and Sajjad Rizvi, with Farhana Mayer (eds), An Anthology of Qur'anic Commentaries, vol. 1: On the Nature of the Divine (Oxford University Press in association with the Institute of Ismaili Studies, 2008).", note: { en: "Translated extracts from Sunni, Shi'i, Sufi and other commentaries on selected verses, set side by side. A model for the comparison of module 6." } }
+  - { id: r21, kind: secondary, access: library, cite: "Johanna Pink, Muslim Qur'anic Interpretation Today: Media, Genealogies and Interpretive Communities (Equinox, 2019).", note: { en: "On modern and contemporary commentary. Further reading for modules 10 and 11." } }
+  - { id: r22, kind: reference, access: library, cite: "Jane Dammen McAuliffe (ed.), Encyclopaedia of the Qur'an, 5 vols and index (Leiden: Brill, 2001 to 2006).", note: { en: "The standard academic reference work. Use it for the articles on exegesis and on individual terms, with attribution." } }
+terms:
+  - { term: "tafsir", ar: "التفسير", gloss: { en: "Commentary on the Qur'an; the explanation of its meanings." } }
+  - { term: "ta'wil", ar: "التأويل", gloss: { en: "Interpretation; in different authors, explanation, the reality referred to, or a departure from the apparent sense." } }
+  - { term: "tafsir bi-l-ma'thur", ar: "التفسير بالمأثور", gloss: { en: "Commentary by transmitted reports from the Prophet, the Companions and their successors." } }
+  - { term: "tafsir bi-l-ra'y", ar: "التفسير بالرأي", gloss: { en: "Commentary by reasoned opinion, accepted by the scholars under conditions." } }
+  - { term: "muhkam", ar: "المحكم", gloss: { en: "Clear or decisive: a verse whose meaning is established." } }
+  - { term: "mutashabih", ar: "المتشابه", gloss: { en: "Ambiguous: a verse whose meaning is not plain, variously defined by the scholars." } }
+  - { term: "mas'ala", ar: "المسألة", gloss: { en: "A question; the numbered unit of discussion in al-Razi's commentary." } }
+  - { term: "wajh", ar: "الوجه", gloss: { en: "An aspect or possible reading; one of several ways a verse may be taken." } }
+  - { term: "qira'a", ar: "القراءة", gloss: { en: "A transmitted reading of the Qur'anic text." } }
+  - { term: "sabab al-nuzul", ar: "سبب النزول", gloss: { en: "The occasion on which a verse is reported to have been revealed." } }
+  - { term: "siyaq", ar: "السياق", gloss: { en: "Context: what precedes and follows a verse and bears on its meaning." } }
+  - { term: "ahkam al-Qur'an", ar: "أحكام القرآن", gloss: { en: "The genre of commentary devoted to the legal verses." } }
+  - { term: "mushtarak", ar: "المشترك", gloss: { en: "A homonym: one word established for two or more meanings." } }
+  - { term: "haqiqa", ar: "الحقيقة", gloss: { en: "The literal use of a word, in the sense for which it was first established." } }
+  - { term: "majaz", ar: "المجاز", gloss: { en: "The figurative use of a word, in a sense other than its first one, with an indication." } }
+  - { term: "zahir", ar: "الظاهر", gloss: { en: "The apparent sense: the meaning a text most readily conveys." } }
+  - { term: "tarjih", ar: "الترجيح", gloss: { en: "A commentator's stated preference for one opinion over others." } }
+  - { term: "tafwid", ar: "التفويض", gloss: { en: "Consigning to God the meaning or the modality of a text that describes Him, while affirming the text." } }
+  - { term: "ithbat", ar: "الإثبات", gloss: { en: "Affirming an attribute as the text states it, without likening and without asking how." } }
+  - { term: "tanzih", ar: "التنزيه", gloss: { en: "Declaring God free of any likeness to creation." } }
+  - { term: "i'tizal", ar: "الاعتزال", gloss: { en: "The doctrine of the Mu'tazila, the theological school to which al-Zamakhshari belonged." } }
+  - { term: "kasb", ar: "الكسب", gloss: { en: "Acquisition: the Ash'ari term for the human share in an act that God creates." } }
+  - { term: "burhan al-tamanu'", ar: "برهان التمانع", gloss: { en: "The argument from mutual hindrance for the oneness of God, linked to Qur'an 21:22." } }
+  - { term: "munasaba", ar: "المناسبة", gloss: { en: "The connection between one verse or sura and the next." } }
+  - { term: "nazm", ar: "النظم", gloss: { en: "Arrangement or coherence: the ordered composition of the text." } }
+  - { term: "'amud", ar: "العمود", gloss: { en: "The pillar: the central theme of a sura in the Farahi school." } }
+  - { term: "maqasid", ar: "المقاصد", gloss: { en: "Purposes: the aims a sura, or the law, is understood to serve." } }
+  - { term: "tafsir ishari", ar: "التفسير الإشاري", gloss: { en: "Allusive commentary: meanings a Sufi reader takes as pointed to by a verse, beside its apparent sense." } }
+  - { term: "isra'iliyyat", ar: "الإسرائيليات", gloss: { en: "Reports that go back to Jewish and Christian tradition, found in some commentaries." } }
+  - { term: "al-huruf al-muqatta'a", ar: "الحروف المقطعة", gloss: { en: "The disconnected letters that open twenty-nine suras." } }
+  - { term: "waqf", ar: "الوقف", gloss: { en: "A pause in recitation; where one pauses can change the syntax and the meaning." } }
+  - { term: "i'jaz", ar: "الإعجاز", gloss: { en: "The inimitability of the Qur'an." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback on each answer: extracts to attribute, positions to state fairly, table cells to fill from a passage of commentary. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated with different extracts." }
+  authentic:
+    title: { en: "An extended comparative analysis of one passage" }
+    minutes: 300
+    brief: { en: "Choose a passage of one to five verses that was not the main passage of any module. Read the commentary on it in at least five works: al-Tabari or Ibn Kathir; al-Zamakhshari; al-Razi; al-Qurtubi or another legal commentary; and Ibn 'Ashur. You may add a sixth voice from module 11. Build a comparison table with one row for each question raised (lexical, grammatical, variant reading, occasion, legal, theological, structural) and one column per commentator, with a volume and page reference in every filled cell. Then write 2,500 to 3,000 words. Describe each commentator's method as this passage shows it. Analyse two points of divergence in depth, tracing each to the evidence and the principles behind it. State what the commentators agree on and what remains open. Cite verses by number only and attribute every opinion. You do not choose a correct interpretation and you derive no ruling." }
+    rubric:
+      - { criterion: "Reading of the sources", levels: ["Commentaries misread or summarised from translations", "Mostly accurate; reported and preferred opinions sometimes confused", "Accurate reading of all five, with report and preference kept apart", "Accurate and exact, including what each commentator declines to say"] }
+      - { criterion: "Comparison table", levels: ["Incomplete or without references", "Complete for some commentators; rows ill defined", "Complete, with a reference in every filled cell", "Complete, well designed, and used to reveal patterns of method"] }
+      - { criterion: "Analysis of divergence", levels: ["Differences listed, not explained", "Explained by school label alone", "Each divergence traced to its evidence and principles", "Traced precisely, with the decisive point located and the strength of each side shown"] }
+      - { criterion: "Fairness and attribution", levels: ["Positions ranked or caricatured; opinions unattributed", "Mostly neutral; some loaded wording or loose attribution", "Every position attributed and stated neutrally", "Each position stated in words its holders would accept, with texts cited"] }
+      - { criterion: "Limits", levels: ["Chooses a correct interpretation or derives a ruling", "Avoids ruling but overstates agreement", "States what is agreed and what is open", "States the open questions exactly and why the sources leave them open"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of commentators and methods from unseen extracts; a comparison table and commentary on a short unseen passage from supplied extracts of four commentaries; and one extended answer on a legal or theological verse that states each position fairly. It is not timed and can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: QUR401.O1, weight: 20, demand: analyze }
+      - { outcome: QUR401.O2, weight: 10, demand: understand }
+      - { outcome: QUR401.O3, weight: 15, demand: apply }
+      - { outcome: QUR401.O4, weight: 15, demand: analyze }
+      - { outcome: QUR401.O5, weight: 15, demand: analyze }
+      - { outcome: QUR401.O6, weight: 10, demand: evaluate }
+      - { outcome: QUR401.O7, weight: 5, demand: understand }
+      - { outcome: QUR401.O8, weight: 10, demand: create }
+labs: [tafsir-comparison, quran-word-explorer, rhetoric-annotation, fiqh-comparison, review-studio]
+scope_notes:
+  en: >-
+    This seminar compares what commentators wrote. It produces no new authoritative interpretation, derives no
+    ruling from any verse and does not adjudicate between the Athari, Ash'ari and Maturidi readings of theological
+    verses; Mu'tazili, Shi'i and Sufi readings are described accurately and labelled. The Qur'an is never typed in
+    Arabic here: verses are cited by number and displayed from the site's copy. The history of the exegetical
+    schools belongs to QSP410, thematic interpretation to QSP510 and rhetoric in tafsir to QSP511. Recitation is
+    neither taught nor certified. Academic theories about the history of the text are noted with attribution in
+    module 11 and are not the subject of the course.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

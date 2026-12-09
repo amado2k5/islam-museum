@@ -1,0 +1,287 @@
+id: THE201
+kind: core
+title:
+  en: "Theology II: Sunni traditions and historical debates"
+  ar: "العقيدة ٢: مذاهب أهل السنة والمسائل الكلامية في تاريخها"
+short:
+  en: The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.
+  ar: المذاهب الأثرية والأشعرية والماتريدية، كلٌّ من متونه، وأربع مسائل شكّلتها، مع وصف دقيق للمعتزلة وغيرهم، من غير ترجيح.
+domain: theology
+domains: [theology]
+year: 2
+semester: 4
+hours: 80
+requires: [THE101, LOG201]
+concurrent: []
+description:
+  en: >-
+    THE101 read one creed, that of al-Tahawi, and left its history aside. This course supplies the history. It
+    begins with the first disputes of the community, over the grave sinner, the decree and leadership, and with
+    the Mu'tazila, whom you read in their own words. It then follows how Sunni theology took three scholarly
+    forms. You study each from texts its own teachers use: the Athari tradition from the Usul al-sunna
+    attributed to Ahmad ibn Hanbal, the Lum'a of Ibn Qudama and the Wasitiyya of Ibn Taymiyya; the Ash'ari from
+    al-Ash'ari and from Umm al-barahin of al-Sanusi; the Maturidi from the creed texts attributed to Abu Hanifa
+    and from the Nasafi creed with al-Taftazani's commentary. Four debates are then worked through, tradition by
+    tradition: the divine attributes, the speech of God and the Qur'an, human acts and the decree, and faith and
+    works. For each you state every position in words its holders would accept, map its argument with the tools
+    of LOG201, and find the exact point of difference. Other Muslim traditions are described in outline in
+    their own terms. The course ranks none of them.
+why:
+  en: >-
+    THE401 evaluates kalam and philosophical arguments and assumes you can already tell the traditions apart and
+    state each fairly. CMP401 applies the same discipline of accurate description to other religions, and the
+    theology track reads the creed texts whole. Commentaries on the Qur'an and on hadith also take sides in these
+    debates, and you will read them better for knowing where each author stands.
+outcomes:
+  - { id: THE201.O1, level: understand, text: { en: "Explain the Athari, Ash'ari and Maturidi approaches to the attributes, the speech of God, human acts and faith, each attributed to its own texts and stated in terms its holders would accept, without ranking them." } }
+  - { id: THE201.O2, level: remember, text: { en: "Recall the principal figures, texts, places and dates of the three Sunni traditions, of the Mu'tazila and of the early groups." } }
+  - { id: THE201.O3, level: understand, text: { en: "Describe the early disputes and the Mu'tazili school accurately, distinguishing what a group's own texts say from what its opponents report of it." } }
+  - { id: THE201.O4, level: analyze, text: { en: "Map an argument from a creed or kalam text into premises and conclusion, and identify the kind of evidence on which each premise rests." } }
+  - { id: THE201.O5, level: analyze, text: { en: "Locate the exact point at which two traditions differ on a question, and report which differences classical scholars called verbal and which real." } }
+  - { id: THE201.O6, level: apply, text: { en: "Attribute an unlabelled passage to its tradition from its vocabulary and its argument, and give the reasons for the attribution." } }
+  - { id: THE201.O7, level: understand, text: { en: "Explain the positions on faith and works and the restrictions classical scholars placed on charging a Muslim with unbelief." } }
+  - { id: THE201.O8, level: understand, text: { en: "Describe Twelver, Zaydi, Isma'ili and Ibadi theology in outline, in terms each tradition would accept." } }
+  - { id: THE201.O9, level: evaluate, text: { en: "Judge whether a description of a theological tradition is accurate, attributed and fair, and rewrite one that is not." } }
+modules:
+  - n: 1
+    title: { en: "The first disputes", ar: "الخلافات الأولى: مرتكب الكبيرة والقدر والإمامة" }
+    summary: { en: "The creed you read in THE101 is full of sentences that answer someone. This module meets the questions. After the first civil war three disputes would not go away: whether a Muslim who commits a grave sin is still a believer, whether human beings determine their own acts, and who may lead the community. You learn the groups named for their answers, the Khawarij, the Murji'a, the Qadariyya, the followers of Jahm ibn Safwan and the early Shi'a, and you learn the first rule of the course: most of what we know of them was written by their opponents." }
+    outcomes: [THE201.O3, THE201.O2, THE201.O9]
+    practice_minutes: 80
+    practice: { en: "Match eight sentences of the creed of al-Tahawi to the dispute each answers; place ten early figures and events on a timeline; sort twelve statements about early groups into those quoted from the group and those reported by an opponent; rewrite four loaded descriptions in neutral words." }
+    primary_source: { en: "A few pages of the Maqalat al-Islamiyyin of al-Ash'ari on the Khawarij and the Murji'a, in Arabic with a facing translation: you mark which statements he reports as the group's own words and which are his summary, and note how seldom he adds a judgment." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From a creed to its history", ar: "من متن العقيدة إلى تاريخها" }, objectives: ["Explain why a creed states some points at length and others in a word", "Match five sentences of the creed of al-Tahawi to the dispute each answers", "State the three questions that divided the community after the first civil war"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The grave sinner: Khawarij, Murji'a and the circle of al-Hasan al-Basri", ar: "مرتكب الكبيرة: الخوارج والمرجئة وحلقة الحسن البصري" }, objectives: ["State the answer associated with the Khawarij and its consequence for the community", "State what deferring judgment meant for those called Murji'a", "Report the account of how Wasil ibn 'Ata' left the circle of al-Hasan al-Basri and say why historians treat it with caution"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The decree and human power: the Qadariyya and Jahm ibn Safwan", ar: "القدر والاستطاعة: القدرية وجهم بن صفوان" }, objectives: ["State the position attributed to Ma'bad al-Juhani and Ghaylan al-Dimashqi and the concern behind it", "State the positions attributed to Jahm ibn Safwan on compulsion and on the attributes", "Explain why later authors of every school used Qadari and Jahmi as terms of blame"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Reading the books of sects: who is describing whom", ar: "قراءة كتب المقالات: من يصف من" }, objectives: ["Name three classical books of sects with their authors and dates", "Distinguish a report of a doctrine from a refutation of it in a passage of al-Ash'ari's Maqalat", "List three checks to make before repeating a claim about a group whose own books are lost"] }
+  - n: 2
+    title: { en: "The Mu'tazila in their own words", ar: "المعتزلة بألسنتهم" }
+    summary: { en: "The Mu'tazila were the first to build theology into a system, and every later school defined itself partly against them. They called themselves the people of unity and justice and summed up their teaching in five principles. You study the schools of Basra and Baghdad and their chief names, and you read the five principles in the short book of the judge 'Abd al-Jabbar (d. 415/1025), one of the few Mu'tazili works to survive whole. The aim is to state their case as they would, and to see what each principle was meant to protect." }
+    outcomes: [THE201.O3, THE201.O4, THE201.O2]
+    practice_minutes: 80
+    practice: { en: "List the five principles from memory with a one-sentence statement of each in Mu'tazili terms; assign ten doctrines to the principle they follow from; map two arguments from 'Abd al-Jabbar; compare his own statement of one doctrine with an opponent's report of it and list the differences." }
+    primary_source: { en: "The Kitab al-Usul al-khamsa of 'Abd al-Jabbar, read whole in English translation with selected paragraphs in Arabic: you list the five principles with the author's own explanation of each and map one argument for the principle of justice." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Origins and schools: Basra and Baghdad", ar: "النشأة والمدرستان: البصرة وبغداد" }, objectives: ["Name six leading Mu'tazili scholars with their schools and approximate dates", "Explain the name they gave themselves and the name others gave them", "Describe where Mu'tazili doctrine lived on after the school declined among Sunnis"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The five principles in 'Abd al-Jabbar's short book", ar: "الأصول الخمسة في كتاب القاضي عبد الجبار" }, objectives: ["State the five principles in the author's order", "Summarise his explanation of unity and of justice", "Explain what he means by the promise and the threat and by the intermediate rank"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Unity and justice: what each principle was meant to protect", ar: "التوحيد والعدل: ما الذي أراد كل أصل أن يحفظه" }, objectives: ["Explain why the Mu'tazila held that God knows by His essence and not by an attribute added to it", "Explain why they held that humans originate their own acts", "Explain how the thesis that the Qur'an is created follows from their account of unity"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Mapping a Mu'tazili argument", ar: "رسم حجة من حجج المعتزلة" }, objectives: ["Map an argument of 'Abd al-Jabbar into premises and conclusion", "Label each premise as resting on reason, on revelation or on a shared assumption", "State the premise a Sunni opponent would deny, without arguing for either side"] }
+  - n: 3
+    title: { en: "The people of hadith, the mihna and the rise of Sunni kalam", ar: "أهل الحديث والمحنة ونشأة الكلام السني" }
+    summary: { en: "Many scholars of hadith held that the questions the theologians asked should not be asked in that way at all. The dispute came to a head in 218/833, when the caliph al-Ma'mun required judges and scholars to affirm that the Qur'an is created. Ahmad ibn Hanbal (d. 241/855) refused, and his refusal became a model. HIS201 told the political story; here you study the doctrine. You then meet Ibn Kullab, who defended the old positions with the theologians' tools, and three contemporaries in three regions: al-Ash'ari, al-Maturidi and al-Tahawi." }
+    outcomes: [THE201.O2, THE201.O3, THE201.O1]
+    practice_minutes: 80
+    practice: { en: "Order ten events from 218/833 to 333/944; state in your own words what the scholars of hadith objected to in kalam and what its defenders replied; place al-Ash'ari, al-Maturidi and al-Tahawi on a map with their teachers; identify the speaker of six short statements from the period." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The people of hadith and their objection to kalam", ar: "أهل الحديث وموقفهم من علم الكلام" }, objectives: ["State the method of the people of hadith in creed in their own terms", "Report two early statements censuring kalam with the name of the person each is attributed to", "Explain the reply that kalam is needed to answer those who already argue"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The mihna as a question of doctrine", ar: "المحنة من جهة العقيدة" }, objectives: ["State what al-Ma'mun required scholars to affirm in 218/833", "Report the answer of Ahmad ibn Hanbal as the sources give it", "Explain why the episode made the statement that the Qur'an is uncreated a mark of identity for all later Sunni schools"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ibn Kullab, al-Muhasibi and a middle way", ar: "ابن كلاب والمحاسبي وطريق وسط" }, objectives: ["State the doctrine of Ibn Kullab on the attributes and on the speech of God", "Explain why some scholars of hadith opposed him although he opposed the Mu'tazila", "Name the later school most indebted to his formulations and one point it kept from him"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Three contemporaries: al-Ash'ari, al-Maturidi and al-Tahawi", ar: "ثلاثة متعاصرون: الأشعري والماتريدي والطحاوي" }, objectives: ["Give the city, the school of law and the death date of each of the three", "Report the account of al-Ash'ari's break with his Mu'tazili teacher", "Explain why the creed of al-Tahawi is widely taught and commented on across the three Sunni traditions"] }
+  - n: 4
+    title: { en: "The Athari tradition and its texts", ar: "المذهب الأثري ومتونه" }
+    summary: { en: "Athari means following what is transmitted. The tradition takes its creed from the Qur'an, the Sunna and the statements of the early generations, and declines to rebuild it on the categories of kalam. Its authorities include Ahmad ibn Hanbal and the hadith scholars, and its later teaching texts are mostly Hanbali. You read three short ones: the Usul al-sunna attributed to Ahmad, the Lum'a of Ibn Qudama (d. 620/1223) and the Wasitiyya of Ibn Taymiyya (d. 728/1328), and you learn that the tradition has its own internal discussions." }
+    outcomes: [THE201.O1, THE201.O2, THE201.O6]
+    practice_minutes: 80
+    practice: { en: "Outline the three texts from memory; state the Athari method in five sentences using only the tradition's own terms; explain the four things the Wasitiyya says affirmation must be free of; place eight Athari authors on a timeline; identify four passages as Athari and give the reason." }
+    primary_source: { en: "The opening section of al-'Aqida al-Wasitiyya of Ibn Taymiyya on the method of affirming the attributes, in Arabic with a facing translation, read beside the corresponding lines of Lum'at al-i'tiqad: you copy the key terms and compare the wording of the two texts." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Names and lineage", ar: "الأسماء والسلسلة العلمية" }, objectives: ["Explain the names people of hadith, Athari and Hanbali in creed, and the modern use of the name Salafi", "Name eight authorities of the tradition from Ahmad ibn Hanbal to al-Saffarini with their death dates", "Explain why a scholar could be Athari in creed and Shafi'i or Maliki in law"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Usul al-sunna and Lum'at al-i'tiqad", ar: "أصول السنة ولمعة الاعتقاد" }, objectives: ["Summarise the opening of the Usul al-sunna on holding to what the Companions were upon", "State how Ibn Qudama words the treatment of the revealed attributes", "List the topics the Lum'a covers in order"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-'Aqida al-Wasitiyya: plan and method", ar: "العقيدة الواسطية: خطتها ومنهجها" }, objectives: ["State when and for whom the Wasitiyya was written", "State its rule of affirmation without distortion, denial, asking how or likening", "Outline its sections on the attributes, the decree, faith and the Companions"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Variety within the tradition", ar: "التنوع داخل المذهب" }, objectives: ["Compare the wording of Ibn Qudama with that of Ibn Taymiyya on whether the meaning of a revealed attribute is known", "Report the criticism Ibn al-Jawzi made of some earlier Hanbali authors", "Explain why the tradition should not be described from one author alone"] }
+  - n: 5
+    title: { en: "The Ash'ari tradition and its texts", ar: "المذهب الأشعري ومتونه" }
+    summary: { en: "Abu al-Hasan al-Ash'ari (d. 324/936) was trained as a Mu'tazili and turned the methods of kalam to the defence of the positions of the people of the Sunna. His school grew through al-Baqillani, al-Juwayni, al-Ghazali and al-Razi, became the creed of most Shafi'i and Maliki scholars, and was taught for centuries from short texts. You study the founder and his works, the growth of the school, and its best-known primer, Umm al-barahin of al-Sanusi (d. 895/1490), with its three judgments of reason and twenty attributes." }
+    outcomes: [THE201.O1, THE201.O2, THE201.O4, THE201.O6]
+    practice_minutes: 80
+    practice: { en: "Place eight Ash'ari authors and their main works on a timeline; reproduce the classification of the twenty attributes of Umm al-barahin; sort fifteen propositions into necessary, impossible and possible as al-Sanusi defines them; map his proof for the existence of the Maker and label each premise." }
+    primary_source: { en: "Umm al-barahin of al-Sanusi, read whole in Arabic with a facing translation: you tabulate the necessary, impossible and possible attributes and copy the proof he gives for the first of them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Ash'ari: life, works and the question of his stages", ar: "الأشعري: حياته ومؤلفاته ومسألة أطواره" }, objectives: ["Name four works of al-Ash'ari and what each contains", "Report the two accounts of whether his works represent different stages, with who holds each", "Explain why both Ash'ari and Athari authors cite his Ibana"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "From al-Baqillani to al-Razi and after", ar: "من الباقلاني إلى الرازي ومن بعده" }, objectives: ["Name the contribution associated with al-Baqillani, al-Juwayni, al-Ghazali and al-Razi in a sentence each", "Describe how the school spread through the Nizamiyya colleges and in the Maghrib", "Name three teaching texts of the later school with their authors"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Umm al-barahin: the judgments of reason and the twenty attributes", ar: "أم البراهين: أقسام الحكم العقلي والصفات العشرون" }, objectives: ["Define the necessary, the impossible and the possible as al-Sanusi does", "List the twenty necessary attributes in their four groups", "Explain how the text derives its whole content from the two testimonies of faith"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Mapping al-Sanusi's proof", ar: "رسم برهان السنوسي" }, objectives: ["Set out the proof from the origination of the world as a syllogism", "Identify which premise is argued for and which is taken as evident", "State how an Athari author would describe the place of such a proof, in his own terms"] }
+  - n: 6
+    title: { en: "The Maturidi tradition and its texts", ar: "المذهب الماتريدي ومتونه" }
+    summary: { en: "In Samarqand, Abu Mansur al-Maturidi (d. 333/944) gave systematic form to the theology taught among Hanafi scholars, who traced it to short creed texts attributed to Abu Hanifa (d. 150/767). The school was carried by Abu al-Mu'in al-Nasafi and summed up in the creed of Najm al-Din al-Nasafi (d. 537/1142), which with the commentary of al-Taftazani (d. 792/1390) became a standard text from Anatolia to India. You study the lineage, read the creed's opening on the sources of knowledge, and set the three Sunni lineages on one chart." }
+    outcomes: [THE201.O1, THE201.O2, THE201.O6]
+    practice_minutes: 80
+    practice: { en: "Place eight Maturidi authors and their works on a timeline and a map; summarise the three sources of knowledge in the Nasafi creed; list four doctrines characteristic of the school in its own terms; identify the tradition of ten unlabelled passages and give the reason for each." }
+    primary_source: { en: "The opening of al-'Aqa'id al-Nasafiyya on the reality of things and the sources of knowledge, with the commentary of al-Taftazani on those lines, in Arabic with a facing translation: you restate each source of knowledge and the commentator's explanation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The creed texts attributed to Abu Hanifa, and the scholars of Samarqand", ar: "رسائل العقيدة المنسوبة إلى أبي حنيفة وعلماء سمرقند" }, objectives: ["Name three creed texts attributed to Abu Hanifa", "Report what historians say about the attribution and dating of al-Fiqh al-akbar", "Describe the Hanafi circle of Samarqand in which al-Maturidi was trained"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Al-Maturidi and the two Nasafis", ar: "الماتريدي والنسفيان" }, objectives: ["Name the two surviving works of al-Maturidi and their subjects", "State the role of Abu al-Mu'in al-Nasafi in shaping the school", "Explain how the short creed of Najm al-Din al-Nasafi became its standard text"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The Nasafi creed with al-Taftazani: the sources of knowledge", ar: "العقائد النسفية بشرح التفتازاني: أسباب العلم" }, objectives: ["State the three sources of knowledge the creed names", "Explain the two kinds of true report it distinguishes", "Relate its opening to what LOG201 taught about the matter of arguments"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Three lineages on one chart", ar: "ثلاث سلاسل علمية في مخطط واحد" }, objectives: ["Chart teacher and student links for the main names of the three traditions", "Mark the regions and schools of law in which each tradition was mainly taught", "Find two scholars who are claimed or cited by more than one tradition"] }
+  - n: 7
+    title: { en: "Debate I: the divine attributes", ar: "المسألة الأولى: الصفات الإلهية" }
+    summary: { en: "All three Sunni traditions affirm that God has attributes and deny that anything is like Him. They differ on how the affirmation is to be stated and defended. You begin with the Mu'tazili position they all rejected, then study the attributes that the Ash'ari and Maturidi texts establish by reason, and then the attributes known only from revelation, where three stances are found: affirmation without asking how, consigning the meaning to God, and interpretation. Each is read in a text of those who hold it." }
+    outcomes: [THE201.O1, THE201.O5, THE201.O4]
+    practice_minutes: 80
+    practice: { en: "Define ten terms of the debate; attribute twelve short statements on the attributes to a tradition; state each of the three stances on the revealed attributes in words its holders would accept; fill a comparison table for one revealed attribute from four supplied texts and mark the exact point of difference." }
+    primary_source: { en: "Four short passages on the revealed attributes set side by side: al-Fiqh al-akbar attributed to Abu Hanifa, the Ibana of al-Ash'ari, the Wasitiyya, and a later Ash'ari text that permits interpretation. You record what each affirms, what each denies and what each declines to say." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The question, and the Mu'tazili answer", ar: "السؤال وجواب المعتزلة" }, objectives: ["State the problem of how many eternal things there are, as the Mu'tazila posed it", "State the Mu'tazili answer and the Sunni objection that it empties the attributes", "Define likening and denial as the two errors every Sunni text warns against"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The attributes established by reason: Ash'ari and Maturidi accounts", ar: "الصفات العقلية عند الأشاعرة والماتريدية" }, objectives: ["List the seven attributes of meaning common to both schools", "Explain the formula that the attributes are neither He nor other than He", "State the Maturidi doctrine of bringing into being as an eternal attribute and the Ash'ari account of the same matter"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The revealed attributes: three stances in their own texts", ar: "الصفات الخبرية: ثلاثة مواقف من نصوص أصحابها" }, objectives: ["State affirmation without asking how from an Athari text", "State consigning and interpretation from Ash'ari and Maturidi texts, with the condition each sets", "Report the saying attributed to Malik on the establishment upon the Throne and how each tradition reads it"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Where exactly is the difference?", ar: "أين موضع الخلاف على التحقيق؟" }, objectives: ["List what all three traditions affirm and deny in common", "Locate the point of difference as a question about meaning, about method or about both", "Write a description of the difference that a holder of each position would sign"] }
+  - n: 8
+    title: { en: "Debate II: the speech of God and the Qur'an", ar: "المسألة الثانية: كلام الله والقرآن" }
+    summary: { en: "That the Qur'an is the speech of God, uncreated, is common to the three Sunni traditions; what that statement means was argued for centuries. You start from the Mu'tazili thesis and the answer of Ahmad ibn Hanbal. You then study the dispute over whether one's own recitation is created, in which al-Bukhari was caught up; the doctrine of inner speech held by Ibn Kullab, the Ash'aris and the Maturidis; and the Hanbali statement that God speaks with letters and sound, with the account Ibn Taymiyya gives of it." }
+    outcomes: [THE201.O1, THE201.O5, THE201.O3]
+    practice_minutes: 80
+    practice: { en: "Order six stages of the debate from the Mu'tazili thesis to the later schools; state each of four positions in two sentences using its own vocabulary; say for each position what is uncreated and what is created when a person recites; map one argument for inner speech and one for letters and sound." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Mu'tazili thesis and the reply of Ahmad", ar: "قول المعتزلة وجواب أحمد بن حنبل" }, objectives: ["State the Mu'tazili argument that speech is an act God creates", "State Ahmad ibn Hanbal's position and what he refused to add", "Quote the sentence of the creed of al-Tahawi on the Qur'an in translation and say whom it answers"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The question of the utterance", ar: "مسألة اللفظ" }, objectives: ["Explain the question whether a person's utterance of the Qur'an is created", "Report the positions attributed to Ahmad ibn Hanbal and to al-Bukhari and how later scholars reconcile them", "Distinguish what is recited from the act of reciting"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Inner speech: Ibn Kullab, the Ash'aris and the Maturidis", ar: "الكلام النفسي عند ابن كلاب والأشاعرة والماتريدية" }, objectives: ["Define inner speech as an eternal attribute that is not letters or sounds", "Explain how these schools describe the recited, written and memorised Qur'an in relation to it", "State the difference between al-Ash'ari and al-Maturidi on whether the eternal speech is heard"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Letters and sound: the Hanbali statement and Ibn Taymiyya's account", ar: "الحرف والصوت: قول الحنابلة وتقرير ابن تيمية" }, objectives: ["State the position that God speaks with letters and sound when He wills", "Summarise Ibn Qudama's objection to the doctrine of inner speech", "Summarise how Ibn Taymiyya relates God's speech to His will, in his own terms"] }
+  - n: 9
+    title: { en: "Debate III: human acts, power and the decree", ar: "المسألة الثالثة: أفعال العباد والقدر" }
+    summary: { en: "If God creates everything, in what sense does a person act, and how is he justly held to account? The Mu'tazila answered that humans originate their own acts. The three Sunni traditions agree that God creates the acts of His servants and that the servants are responsible, and they explain the human share differently: the Ash'aris by acquisition, the Maturidis by choice, and the Athari texts by affirming that the servant truly acts with a power and will that God created. The related question of whether reason knows good and evil is studied beside it." }
+    outcomes: [THE201.O1, THE201.O5, THE201.O4]
+    practice_minutes: 80
+    practice: { en: "State four positions on human acts in two sentences each using their own terms; attribute ten statements to a tradition; map the Mu'tazili argument from justice and one Sunni reply; fill a table of three positions on whether reason knows good and evil and what follows from each." }
+    primary_source: { en: "The lines on the decree and on the acts of servants in the Wasitiyya, in Umm al-barahin or its commentary, and in the Nasafi creed with al-Taftazani, set side by side in Arabic with a facing translation: you underline in each the words that name the human share in the act." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Justice and human authorship: the Mu'tazili argument", ar: "العدل وخلق الأفعال: حجة المعتزلة" }, objectives: ["Set out the argument that responsibility requires that humans originate their acts", "State the verses and reports the Sunni schools cite in reply, by number and collection", "Explain why all three Sunni traditions also reject compulsion"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Acquisition: the Ash'ari account", ar: "الكسب عند الأشاعرة" }, objectives: ["Define acquisition as the Ash'ari texts do", "Explain the doctrine that the created power accompanies the act", "Report how al-Juwayni restated the account in a late work"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Choice: the Maturidi account", ar: "الاختيار عند الماتريدية" }, objectives: ["State the Maturidi account of the servant's choice and resolve", "Explain the doctrine that the power is fit for an act and its opposite", "State the Maturidi position on being charged with what cannot be done and the Ash'ari position beside it"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The Athari account, and the question of good and evil", ar: "تقرير الأثرية ومسألة الحسن والقبح" }, objectives: ["State the Wasitiyya's wording that servants truly act and God creates their acts", "Explain the distinction Ibn Taymiyya draws between what God wills to exist and what He commands and loves", "Compare the Mu'tazili, Ash'ari, Maturidi and Athari statements on whether reason knows good and evil"] }
+  - n: 10
+    title: { en: "Debate IV: faith, works and the limits of charging unbelief", ar: "المسألة الرابعة: الإيمان والعمل وضوابط التكفير" }
+    summary: { en: "The oldest dispute returns in its mature form. The people of hadith define faith as speech and action that increases and decreases. The Hanafi and Maturidi texts define it as assent and affirmation and place works outside its essence. Ash'ari authors define it as assent, with works as its completion. Yet all three hold that a Muslim who sins gravely remains a believer, against the Khawarij and the Mu'tazila. You study the definitions, what turns on them, and the strict limits classical scholars set on charging any Muslim with unbelief." }
+    outcomes: [THE201.O7, THE201.O1, THE201.O5]
+    practice_minutes: 80
+    practice: { en: "State three Sunni definitions of faith with a text for each; decide for six sub-questions whether named classical scholars called the difference verbal or real; list the conditions and cautions al-Ghazali sets in the Faysal; correct six statements that misuse the vocabulary of unbelief." }
+    primary_source: { en: "Selections from Faysal al-tafriqa of al-Ghazali on the rule for charging unbelief and his warning against haste, in English translation with key sentences in Arabic: you extract his rule and list every caution he attaches to it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What faith is: three Sunni definitions", ar: "حقيقة الإيمان: ثلاثة تعريفات عند أهل السنة" }, objectives: ["State the definition of faith in the Wasitiyya, in the Nasafi creed and in an Ash'ari text", "Explain what each definition says about the place of works", "Report the two wordings transmitted from al-Ash'ari himself"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Increase, decrease and saying if God wills", ar: "الزيادة والنقصان والاستثناء في الإيمان" }, objectives: ["State each tradition's position on whether faith increases and decreases", "State each tradition's position on saying I am a believer if God wills, with the reason given", "Report the judgment of named scholars that much of this difference is verbal"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The grave sinner: where the three agree", ar: "مرتكب الكبيرة: موضع اتفاق المذاهب الثلاثة" }, objectives: ["Quote the sentence of the creed of al-Tahawi on not charging the people of the qibla with unbelief for a sin", "State the common Sunni position on the grave sinner in this life and the next", "Contrast it accurately with the positions of the Khawarij and the Mu'tazila"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "The limits of charging unbelief: al-Ghazali's Faysal", ar: "ضوابط التكفير: فيصل التفرقة للغزالي" }, objectives: ["State al-Ghazali's rule for what counts as unbelief", "Explain the classical distinction between judging a statement and judging the person who made it", "Explain why scholars reserved such judgments for qualified judges and describe the Amman Message of 2004 to 2005 as a modern statement of the same caution"] }
+  - n: 11
+    title: { en: "The wider map", ar: "الخريطة الأوسع: المذاهب الإسلامية الأخرى ووصف أهل السنة لاتفاقهم" }
+    summary: { en: "Two tasks of accurate description remain. The first is the theology of other living Muslim traditions: Twelver and Zaydi Shi'ism, the Isma'ilis and the Ibadis, each outlined from its own teaching texts and in its own terms, without the labels its opponents used. The second is how Sunni scholars have described their own unity and difference: the lists of points on which Ash'aris and Maturidis differ, most of them judged verbal; the statement of al-Saffarini that the people of the Sunna are three groups; and the polemics that also exist and must be reported honestly." }
+    outcomes: [THE201.O8, THE201.O5, THE201.O9, THE201.O2]
+    practice_minutes: 80
+    practice: { en: "Write a five-sentence outline of each of four traditions that a member would accept; list six of the points on which Ash'aris and Maturidis differ and mark each verbal or real as the classical lists do; audit two encyclopaedia-style paragraphs for inaccurate or loaded wording and rewrite them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Twelver and Zaydi theology in outline", ar: "عقائد الإمامية والزيدية بإيجاز" }, objectives: ["State the five principles of religion as Twelver texts list them", "Name three Twelver theologians and one teaching text", "State what distinguishes the Zaydi doctrine of the imamate and its closeness to Mu'tazili theology"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Ibadi and Isma'ili theology in outline", ar: "عقائد الإباضية والإسماعيلية بإيجاز" }, objectives: ["Explain where Ibadis live today and why they reject being called Khawarij", "State three Ibadi positions on questions studied in this course", "Describe the Isma'ili doctrine of the imamate in outline and name its two main living branches"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ash'aris and Maturidis: thirteen points", ar: "بين الأشاعرة والماتريدية: ثلاث عشرة مسألة" }, objectives: ["Report the count of thirteen points given by Taj al-Din al-Subki and followed by Abu 'Udhba", "State six of the points with the position of each school", "Explain what it means to call a difference verbal"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Three groups, one name?", ar: "ثلاث طوائف واسم واحد؟" }, objectives: ["Quote al-Saffarini's statement on the three groups in translation", "Report that some authors in each tradition have drawn the boundary more narrowly, with one example each", "Describe such polemics accurately without adopting them"] }
+  - n: 12
+    title: { en: "Comparing arguments and sources: integration and review", ar: "مقارنة الحجج والمصادر: تطبيق جامع ومراجعة" }
+    summary: { en: "The assignment asks for one thing done well: a fair comparison. You take one question, let each tradition speak from its own text, restate it in words its holders would accept, map its argument, and say precisely where the traditions part. You do not decide who is right. The module teaches the method, works one comparison with guidance, trains you to find and remove wording that takes a side, and reviews the figures, texts and positions of the whole course." }
+    outcomes: [THE201.O1, THE201.O4, THE201.O5, THE201.O9]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: figures and dates, the content of each short text, the positions on the four debates; then a complete practice comparison on a question not chosen for the assignment, checked against a worked key and a fairness checklist." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The method of fair comparison", ar: "منهج المقارنة المنصفة" }, objectives: ["State the four steps: own text, own terms, argument map, point of difference", "Explain the test that a holder of the position would recognise your statement of it", "Choose which texts may speak for a tradition and justify the choice"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A guided comparison on one question", ar: "مقارنة بإرشاد في مسألة واحدة" }, objectives: ["Extract the position of each of three traditions from a supplied passage", "Map the main argument of each with its kinds of evidence", "State the point of difference and whether classical scholars called it verbal or real"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing without ranking", ar: "الكتابة من غير ترجيح" }, objectives: ["Find ten words in a draft that take a side", "Replace each with attributed and neutral wording", "Write a conclusion that states the difference and gives no verdict"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the main figures, texts and dates of each tradition without notes", "State each tradition's position on the four debates from memory", "Say what THE401 will ask you to do with these skills"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Taymiyya (d. 728/1328), al-'Aqida al-Wasitiyya.", note: { en: "The Athari backbone text. Its plan is studied in module 4 and its sections are read beside the others in modules 7 to 10." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Muhammad ibn Yusuf al-Sanusi (d. 895/1490), Umm al-barahin, also known as al-'Aqida al-sughra.", note: { en: "The Ash'ari backbone text, read whole in module 5 and used in modules 7 and 9." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Najm al-Din 'Umar al-Nasafi (d. 537/1142), al-'Aqa'id, with the commentary of Sa'd al-Din al-Taftazani (d. 792/1390). English: A Commentary on the Creed of Islam, trans. Earl Edgar Elder (Columbia University Press, 1950).", note: { en: "The Maturidi backbone text. Its opening is read in module 6 and its sections in modules 7 to 10." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Tahawi (d. 321/933), Bayan al-sunna wa-l-jama'a, known as al-'Aqida al-Tahawiyya.", note: { en: "Read in full in THE101. Its sentences are matched to the disputes they answer in modules 1, 8 and 10." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Usul al-sunna, attributed to Ahmad ibn Hanbal (d. 241/855) in the transmission of 'Abdus ibn Malik al-'Attar.", note: { en: "A short statement of the principles of the people of hadith. Read in module 4." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Ibn Qudama (d. 620/1223), Lum'at al-i'tiqad.", note: { en: "A short Hanbali creed. Read in module 4 and compared with the Wasitiyya." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Qudama (d. 620/1223), Tahrim al-nazar fi kutub ahl al-kalam. English: Ibn Qudama's Censure of Speculative Theology, ed. and trans. George Makdisi (London: Luzac, 1962).", note: { en: "The objection to kalam stated by a leading Hanbali. Used in modules 3 and 8." } }
+  - { id: r8, kind: primary, access: library, cite: "Abu al-Hasan al-Ash'ari (d. 324/936), Kitab al-Luma'. Arabic text and English in Richard J. McCarthy, The Theology of al-Ash'ari (Beirut: Imprimerie Catholique, 1953).", note: { en: "The founder's short kalam work. Used in modules 5, 9 and 10." } }
+  - { id: r9, kind: primary, access: library, cite: "Abu al-Hasan al-Ash'ari (d. 324/936), al-Ibana 'an usul al-diyana. English: The Elucidation of Islam's Foundation, trans. Walter C. Klein (American Oriental Society, 1940).", note: { en: "His creed in the manner of the people of hadith, cited by both Ash'ari and Athari authors. Used in modules 5 and 7." } }
+  - { id: r10, kind: primary, access: library, cite: "Abu al-Hasan al-Ash'ari (d. 324/936), Maqalat al-Islamiyyin wa-ikhtilaf al-musallin, ed. Hellmut Ritter.", note: { en: "The earliest large survey of Muslim doctrines to survive, notable for reporting before refuting. Read in module 1." } }
+  - { id: r11, kind: primary, access: library, cite: "Abu Mansur al-Maturidi (d. 333/944), Kitab al-Tawhid.", note: { en: "The founder's work of theology, difficult in style. Described in module 6; selected lines are quoted in modules 7 and 9." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "al-Fiqh al-akbar and al-Wasiyya, attributed to Abu Hanifa (d. 150/767). English in A. J. Wensinck, The Muslim Creed: Its Genesis and Historical Development (Cambridge University Press, 1932).", note: { en: "The short creed texts from which the Hanafi and Maturidi tradition traces its teaching. Their attribution is discussed in module 6; one passage is read in module 7." } }
+  - { id: r13, kind: primary, access: library, cite: "'Abd al-Jabbar (d. 415/1025), Kitab al-Usul al-khamsa. English in Richard C. Martin, Mark R. Woodward and Dwi S. Atmaja, Defenders of Reason in Islam: Mu'tazilism from Medieval School to Modern Symbol (Oneworld, 1997).", note: { en: "The Mu'tazila in their own words. Read whole in translation in module 2." } }
+  - { id: r14, kind: primary, access: library, cite: "al-Juwayni (d. 478/1085), Kitab al-Irshad. English: A Guide to Conclusive Proofs for the Principles of Belief, trans. Paul E. Walker (Garnet, 2000).", note: { en: "A full Ash'ari manual from the generation before al-Ghazali. Consulted in modules 5, 8 and 9." } }
+  - { id: r15, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), al-Iqtisad fi al-i'tiqad. English: Moderation in Belief, trans. Aladdin M. Yaqub (University of Chicago Press, 2013).", note: { en: "A middle-length Ash'ari work with careful arguments. Consulted in modules 5 and 7." } }
+  - { id: r16, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Faysal al-tafriqa bayn al-Islam wa-l-zandaqa. English in Sherman A. Jackson, On the Boundaries of Theological Tolerance in Islam (Oxford University Press, 2002).", note: { en: "The classical treatise on the limits of charging unbelief. Read in module 10." } }
+  - { id: r17, kind: primary, access: library, cite: "Abu 'Udhba (d. c. 1172/1759), al-Rawda al-bahiyya fi ma bayn al-Asha'ira wa-l-Maturidiyya.", note: { en: "A short work listing the points on which the two schools differ and sorting them into verbal and real. Used in module 11." } }
+  - { id: r18, kind: primary, access: library, cite: "Muhammad ibn Ahmad al-Saffarini (d. 1188/1774), Lawami' al-anwar al-bahiyya.", note: { en: "A late Hanbali commentary on the author's own creed in verse. Its statement on the three groups is read in module 11." } }
+  - { id: r19, kind: secondary, access: library, cite: "W. Montgomery Watt, The Formative Period of Islamic Thought (Edinburgh University Press, 1973); and Islamic Creeds: A Selection (Edinburgh University Press, 1994).", note: { en: "A history of the early groups that weighs the sources critically, and a volume of creeds in English translation. Further reading for modules 1 to 3." } }
+  - { id: r20, kind: secondary, access: library, cite: "Ulrich Rudolph, Al-Maturidi and the Development of Sunni Theology in Samarqand, trans. Rodrigo Adem (Brill, 2015).", note: { en: "The standard academic study of al-Maturidi and his background. Further reading for module 6." } }
+  - { id: r21, kind: secondary, access: purchase, cite: "Jon Hoover, Ibn Taymiyya (Oneworld, 2019).", note: { en: "A short academic introduction to his life and thought. Further reading for modules 4, 8 and 9." } }
+  - { id: r22, kind: reference, access: library, cite: "Sabine Schmidtke (ed.), The Oxford Handbook of Islamic Theology (Oxford University Press, 2016).", note: { en: "Chapters by specialists on every school and period treated here, including the Shi'i and Ibadi traditions. Consult by chapter." } }
+terms:
+  - { term: kalam, ar: علم الكلام, gloss: { en: "The discipline that states and defends doctrine by argument." } }
+  - { term: "'aqida", ar: العقيدة, gloss: { en: "Creed: what is held as belief, and a text that states it." } }
+  - { term: ahl al-sunna wa-l-jama'a, ar: أهل السنة والجماعة, gloss: { en: "The people of the Sunna and the community: the name Sunnis give themselves." } }
+  - { term: Athari, ar: الأثري, gloss: { en: "Following transmitted reports; the tradition of the people of hadith in creed." } }
+  - { term: Ash'ari, ar: الأشعري, gloss: { en: "Of the school of Abu al-Hasan al-Ash'ari (d. 324/936)." } }
+  - { term: Maturidi, ar: الماتريدي, gloss: { en: "Of the school of Abu Mansur al-Maturidi (d. 333/944)." } }
+  - { term: Mu'tazila, ar: المعتزلة, gloss: { en: "The school of the five principles, who called themselves the people of unity and justice." } }
+  - { term: maqalat, ar: المقالات, gloss: { en: "Doctrines; the genre of books that report the positions of the sects." } }
+  - { term: dhat, ar: الذات, gloss: { en: "The essence, as distinct from the attributes." } }
+  - { term: sifat, ar: الصفات, gloss: { en: "The attributes of God." } }
+  - { term: tanzih, ar: التنزيه, gloss: { en: "Declaring God free of any likeness to creation." } }
+  - { term: tashbih, ar: التشبيه, gloss: { en: "Likening God to creation, rejected by every school." } }
+  - { term: ta'til, ar: التعطيل, gloss: { en: "Denial of the attributes, literally emptying." } }
+  - { term: tahrif, ar: التحريف, gloss: { en: "Distortion of the wording or the meaning of a text." } }
+  - { term: takyif, ar: التكييف, gloss: { en: "Asking or stating how an attribute is." } }
+  - { term: tamthil, ar: التمثيل, gloss: { en: "Asserting that an attribute of God is like that of a creature." } }
+  - { term: bila kayf, ar: بلا كيف, gloss: { en: "Without asking how: the formula of affirmation without modality." } }
+  - { term: tafwid, ar: التفويض, gloss: { en: "Consigning the meaning or the modality of a revealed attribute to God." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpreting a phrase away from its apparent meaning for an indication." } }
+  - { term: sifat al-ma'ani, ar: صفات المعاني, gloss: { en: "The seven attributes of meaning: power, will, knowledge, life, hearing, sight and speech." } }
+  - { term: al-sifat al-khabariyya, ar: الصفات الخبرية, gloss: { en: "Attributes known only from the revealed texts." } }
+  - { term: takwin, ar: التكوين, gloss: { en: "Bringing into being, an eternal attribute in the Maturidi account." } }
+  - { term: khalq al-Qur'an, ar: خلق القرآن, gloss: { en: "The thesis that the Qur'an is created, held by the Mu'tazila." } }
+  - { term: mihna, ar: المحنة, gloss: { en: "The trial of scholars over the createdness of the Qur'an, begun in 218/833." } }
+  - { term: al-kalam al-nafsi, ar: الكلام النفسي, gloss: { en: "Inner speech: God's eternal speech as an attribute that is not letters or sounds." } }
+  - { term: lafz, ar: اللفظ, gloss: { en: "Utterance: a person's own pronouncing of the Qur'an, the subject of a famous dispute." } }
+  - { term: qadar, ar: القدر, gloss: { en: "The decree: God's determining of all things." } }
+  - { term: jabr, ar: الجبر, gloss: { en: "Compulsion: the denial that humans have any real act, rejected by the Sunni schools." } }
+  - { term: kasb, ar: الكسب, gloss: { en: "Acquisition: the human share in an act that God creates, in the Ash'ari account." } }
+  - { term: ikhtiyar, ar: الاختيار, gloss: { en: "Choice: the human share in the act as the Maturidi texts name it." } }
+  - { term: istita'a, ar: الاستطاعة, gloss: { en: "Capacity: the power by which a person acts." } }
+  - { term: al-husn wa-l-qubh, ar: الحسن والقبح, gloss: { en: "Good and evil, and the question whether reason knows them." } }
+  - { term: "'adl", ar: العدل, gloss: { en: "Justice: the second Mu'tazili principle, and an attribute all schools affirm." } }
+  - { term: iman, ar: الإيمان, gloss: { en: "Faith, defined differently by the traditions." } }
+  - { term: tasdiq, ar: التصديق, gloss: { en: "Assent of the heart." } }
+  - { term: iqrar, ar: الإقرار, gloss: { en: "Affirmation with the tongue." } }
+  - { term: istithna', ar: الاستثناء, gloss: { en: "Adding if God wills when saying I am a believer." } }
+  - { term: murtakib al-kabira, ar: مرتكب الكبيرة, gloss: { en: "One who commits a grave sin." } }
+  - { term: al-manzila bayn al-manzilatayn, ar: المنزلة بين المنزلتين, gloss: { en: "The intermediate rank: the Mu'tazili position on the grave sinner." } }
+  - { term: takfir, ar: التكفير, gloss: { en: "Charging a person with unbelief, which classical scholars hedged with strict conditions." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier figures, texts and positions and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set that includes attributing unlabelled passages and auditing descriptions for fairness. None of it is timed and all of it can be repeated; later attempts draw different passages." }
+  authentic:
+    title: { en: "An argument and source comparison on one debated question" }
+    minutes: 300
+    brief: { en: "Choose one of four questions: the revealed attributes, the speech of God, human acts, or the definition of faith. The site supplies for each a passage from an Athari, an Ash'ari and a Maturidi text and one from a Mu'tazili text, in Arabic with a facing translation. First, for each of the three Sunni traditions, quote the key sentence, name the text and its author, and restate the position in words its holders would accept. Second, map the main argument of each: premises, conclusion, and the kind of evidence each premise rests on. Third, describe the Mu'tazili position from its own text with the same care. Fourth, write 800 to 1,000 words that say what the three hold in common, where exactly they differ, and whether named classical scholars called that difference verbal or real. Do not rank the traditions and do not give a verdict. Finish by running the fairness checklist and recording what you changed." }
+    rubric:
+      - { criterion: "Attribution to each tradition's own text", levels: ["Positions are stated without texts or from opponents' reports", "Texts are cited for some positions; others are attributed loosely", "Every position is quoted from a named text of its own tradition", "Every position is so quoted, and variety within a tradition is noted where the texts show it"] }
+      - { criterion: "Accuracy and recognisability", levels: ["A holder of the position would not recognise the statement of it", "Broadly right, with vocabulary borrowed from another tradition", "Accurate, in the tradition's own vocabulary", "Accurate, in its own vocabulary, including what the tradition declines to say"] }
+      - { criterion: "Argument maps", levels: ["No argument is separated from the position", "Premises and conclusion are given; the evidence is not labelled", "Each map has premises, conclusion and the kind of evidence for each premise", "Maps also show the premise the other traditions would question, without arguing it"] }
+      - { criterion: "Point of difference and fairness", levels: ["A tradition is ranked or a verdict is given", "No verdict, but the wording leans or the difference is left vague", "The point of difference is exact, attributed, and no side is taken", "Exact and attributed, with the classical judgments of verbal or real reported and the common ground stated first"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: recall of figures, texts and dates; attribution of unlabelled passages to their traditions with reasons; a map of one unseen argument; and two short written tasks, one stating the three Sunni positions on a given question with the point of difference, one correcting an inaccurate description of a tradition. It is not timed and can be retaken with different passages." }
+    blueprint:
+      - { outcome: THE201.O1, weight: 22, demand: understand }
+      - { outcome: THE201.O2, weight: 10, demand: remember }
+      - { outcome: THE201.O3, weight: 10, demand: understand }
+      - { outcome: THE201.O4, weight: 12, demand: analyze }
+      - { outcome: THE201.O5, weight: 14, demand: analyze }
+      - { outcome: THE201.O6, weight: 10, demand: apply }
+      - { outcome: THE201.O7, weight: 8, demand: understand }
+      - { outcome: THE201.O8, weight: 6, demand: understand }
+      - { outcome: THE201.O9, weight: 8, demand: evaluate }
+labs: [argument-map, source-comparison, intellectual-lineage]
+scope_notes:
+  en: >-
+    This course describes and compares; it does not rank the Athari, Ash'ari and Maturidi traditions, declare any
+    of them the correct one, or tell the learner what to believe. Each tradition is presented from its own texts
+    and in its own terms, and its internal variety is noted. The Mu'tazila and the Shi'i and Ibadi traditions are
+    described accurately and without the labels their opponents used. The course issues no judgment of unbelief
+    on any person or group and teaches the classical restrictions on such judgments; it uses no material from
+    violent extremist organisations. Philosophy and later kalam belong to THE401, the books of sects as a
+    literature to CMP401, and the creed texts read whole to the theology track.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

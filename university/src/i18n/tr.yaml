@@ -1,0 +1,386 @@
+# Arayüz metinleri, Türkçe. Anahtarlar en.yaml ile aynıdır; eksik bir anahtar İngilizceye döner.
+# "js" altındaki anahtarlar sayfanın betiklerine de gönderilir.
+site:
+  name: Açık İslam Eğitimi
+  by: islam.museum
+  tagline: "Beş yıllık İslami ilimler eğitimi. Ücretsiz, açık, kendi hızınızda."
+  desc: "Ücretsiz, kendi hızınızda ilerlediğiniz bir İslami ilimler programı: sırayla 60 ders, bütün konular bu sitede, hesap yok, ücret yok. Diploma veya akademik kredi vermez."
+  skip: İçeriğe geç
+  draft: "Ön izleme. Bu dersler yapay zekâ ile yazılmış taslaklardır ve henüz ehil âlimlerce incelenmemiştir. Program diploma, kredi veya yetki belgesi vermez."
+  draftMore: Bu ne anlama geliyor
+  nodegree: "Bu bir açık öğrenme programıdır. Diploma, akademik kredi, icazet veya yetki belgesi vermez."
+  museum: Müzeye dön
+nav:
+  home: Ana sayfa
+  programme: Program
+  explore: Gezgin
+  pathways: Yollar
+  courses: Dersler
+  labs: Laboratuvarlar
+  review: Tekrar
+  progress: İlerlemem
+  glossary: Sözlük
+  search: Arama
+  about: Hakkında
+  language: Dil
+  theme: Tema
+  menu: Menü
+  full: Tam ekran
+theme:
+  light: Açık
+  dark: Koyu
+  sepia: Sepya
+unit:
+  h: sa
+  hours: saat
+  min: dk
+  courses: ders
+  course: ders
+  lessons: konu
+  lesson: konu
+  modules: modül
+  weeks: hafta
+  years: yıl
+  year: Yıl
+  semester: Dönem
+  module: Modül
+  words: kelime
+kind:
+  core: Çekirdek ders
+  capstone: Kapanış projesi
+  elective: Uzmanlık alanı seçmelisi
+  bridge: Hazırlık birimi
+  primary: Birincil
+  secondary: İkincil
+  reference: Referans
+  lesson: Konu
+  reading: Okuma
+  workshop: Atölye
+  lab: Laboratuvar
+  seminar: Seminer
+  review: Tekrar
+  project: Proje
+access:
+  onsite: Bu sitede
+  open: Açık erişim
+  public-domain: Kamu malı
+  library: Kütüphane
+  purchase: Satın alınır
+level:
+  remember: Hatırlama
+  understand: Anlama
+  apply: Uygulama
+  analyze: Çözümleme
+  evaluate: Değerlendirme
+  create: Yaratma
+home:
+  h1: "Beş yıllık İslami ilimler eğitimi. Herkese açık."
+  lede: "Alfabeden özgün araştırmaya uzanan, sırayla altmış ders; her konu kaynakları, alıştırmaları ve tekrarıyla bu sitede yer alacak şekilde planlandı. Konuların taslakları şu anda yazılıyor ve henüz hiçbiri incelenmedi. Ücretsiz. Hesap gerekmez. Kendi hızınızda."
+  start: Birinci konuyla başla
+  resume: Kaldığım yerden devam et
+  map: Gezgini aç
+  choose: Bir yol seç
+  statCourses: programdaki ders
+  statHours: saatlik çalışma
+  statLessons: "planlanan konu"
+  statTracks: uzmanlık alanı
+  statDomains: bilgi alanı
+  statFree: "ücret, hesap veya reklam"
+  covTitle: "Şimdiye kadarki taslaklar"
+  covLessons: "Taslağı yazılan konular: {n}/{m}"
+  covSpecs: "Tam tanımı hazır dersler: {n}/{m}"
+  covNote: "Konuların taslakları birinci yıldan başlayarak sırayla yazılıyor. Bir taslak yalnızca yapısının otomatik denetiminden geçmiştir; henüz hiçbir konu yetkin bir âlim tarafından incelenmedi."
+  yoursTitle: Çalışmanız
+  yoursEmpty: "Henüz başlamadınız. İlerlemeniz yalnızca bu cihazda tutulur, hiçbir yere gönderilmez."
+  yoursDue: kart bugün tekrar edilecek
+  yoursDone: konu tamamlandı
+  yoursStreak: gün art arda
+  yearsTitle: Beş yıl
+  yearsLede: "Her yılın sonunda, daha önce yapamadığınız bir şeyi yapabilir hâle gelirsiniz."
+  canDo: "Yıl sonunda yapabilecekleriniz:"
+  waysTitle: Çalışmanın dört yolu
+  way1: Programın tamamı
+  way1d: "Sırayla altmış dersin hepsi, on dönem, bir uzmanlık alanı ve bir kapanış projesi."
+  way2: Bir uzmanlık alanı
+  way2d: "On alandan birini seçin. Harita, o alana götüren dersleri ve onu tamamlayan dört dersi gösterir."
+  way3: Tek bir dal
+  way3d: "Arapça veya hadis gibi tek bir dalı ilk dersinden son dersine kadar izleyin."
+  way4: Serbest seçim
+  way4d: "İstediğiniz dersi veya konuyu açın. Her biri neleri bildiğinizi varsaydığını söyler, kararı siz verirsiniz."
+  howTitle: Bir konunun işleyişi
+  how1: Bir soru
+  how1d: "Her konu, çözmeye değer gerçek bir problemle açılır."
+  how2: Hatırlama
+  how2d: "Daha önce öğrendiklerinizi bellekten geri çağırırsınız, çünkü bilgiyi kalıcı kılan budur."
+  how3: Anlatım
+  how3d: "Sayfada eksiksiz açıklama. Her seferinde tek bir fikir ve her fikir için bir örnek."
+  how4: Kaynak
+  how4d: "Birincil metnin kendisini Arapça ve İngilizce okur, neyi ortaya koyduğunu ve neyi koymadığını öğrenirsiniz."
+  how5: Alıştırma
+  how5d: "Açıklayıcı geri bildirim veren alıştırmalar. Sonunda kendi yazdığınız bir metin yer alır."
+  how6: Tekrar
+  how6d: "Kartlar, bilgi sizin olana kadar giderek uzayan aralıklarla geri gelir."
+  strandsTitle: On ilim dalı
+  strandsLede: "Program on daldan örülmüştür. Her çubuğun genişliği, o dalın 4.800 saat içindeki payıdır."
+  honestTitle: "Bu nedir, ne değildir"
+  honest1: "Tek başınıza, sırayla ya da dilediğiniz gibi izleyebileceğiniz eksiksiz bir öğrenim programı."
+  honest2: "Merkezinde ana akım Sünni gelenek yer alır, diğer bütün gelenekleri de doğru ve adil biçimde ele alır."
+  honest3: "Yapay zekâ ile taslak olarak yazılmıştır ve ehil âlimler inceleyene kadar bu şekilde etiketlenir."
+  honest4: "Üniversite değildir, diploma vermez, fetva hizmeti değildir ve bir hocanın yerini tutmaz."
+prog:
+  title: Program
+  lede: "Seksen saatlik altmış ders, on dönem. Haftada yaklaşık yirmi saatle beş yıllık yarı zamanlı çalışma, ya da size ne kadar süre gerekiyorsa."
+  rules: Programın yapısı
+  rule1: "Her dönem altı ders, toplam altmış ders, 4.800 saat."
+  rule2: "Arapça ilk yedi dönem boyunca sürer, geri kalan her şey ona dayanır."
+  rule3: "Her ders, önce hangi derslere ihtiyaç duyduğunu belirtir. Hiçbir şey kilitli değildir: harita bilgi verir, kararı siz verirsiniz."
+  rule4: "Dördüncü ve beşinci yıllarda tek bir uzmanlık alanından dört ders alır, programı iki bölümlü bir kapanış projesiyle tamamlarsınız."
+  bridge: Başlamadan önce
+  bridgeLede: "Önce bunları görmek isteyenler için altı kısa ve isteğe bağlı birim. 4.800 saatin dışındadır."
+  grid: Dallara ve yıllara göre saatler
+  milestone: Kilometre taşı
+  slotElective: Uzmanlık alanı seçmelisi
+  slotPick: Bu yeri doldurmak için bir uzmanlık alanı seçin
+  notYet: Ders tanımı hazırlanıyor
+explore:
+  title: Gezgin
+  lede: "Bütün dersler, her birinin önce neye ihtiyaç duyduğu ve neyin önünü açtığı. Zincirini izlemek için bir ders seçin."
+  needs: Önce gerekenler
+  opens: Önünü açtığı dersler
+  with: Birlikte alınanlar
+  none: "Yok. Buradan başlayabilirsiniz."
+  noneOpen: Bu ders bir zincirin son halkasıdır.
+  towards: Katkı sağladığı alanlar
+  foundation: temelini oluşturduğu alan
+  open: Dersi aç
+  track: Bir uzmanlık alanını vurgula
+  trackNone: Uzmanlık alanı yok
+  strand: Dallar
+  fit: Ekrana sığdır
+  actual: Gerçek boyut
+  legendReq: ön koşul
+  legendCon: birlikte alınır
+  legendDone: tamamlandı
+  hint: "Bir ders seçin. Ön koşulları geride, önünü açtığı her şey ileride aydınlanır."
+  all: Bütün dersler liste hâlinde
+  upstream: ders bundan önce
+  downstream: ders bundan sonra
+path:
+  title: Yollar
+  lede: "Programı izlemenin birden fazla yolu var. Bütün programı izleyin, bir uzmanlık alanını hedefleyin, tek bir dalı baştan sona alın ya da kendi planınızı kurun."
+  whole: Programın tamamı
+  wholeLede: "Art arda beş kilometre taşı."
+  spec: On uzmanlık alanı
+  specLede: "Her uzmanlık alanı, dördüncü ve beşinci yıllardaki dört dersten oluşur ve çekirdek derslerden kurulu bir temele dayanır. Birini seçin, gezgin onun zincirini göstersin."
+  becomes: Kazanacağınız yetkinlik
+  foundation: Çekirdek derslerdeki temel
+  four: Dört ders
+  culminating: Nihai çalışma
+  boundary: Sınır
+  follow: Bu yolu izle
+  following: Bu yolu izliyorsunuz
+  unfollow: İzlemeyi bırak
+  strands: Baştan sona tek bir dal
+  strandsLede: "Her dal tek başına çalışılabilir. Dalın dayandığı, dal dışındaki dersler de listelenir, böylece neyi atladığınızı bilirsiniz."
+  relies: Dayandığı dersler
+  alacarte: Serbest seçim
+  alacarteLede: "İstediğiniz dersleri kendi planınıza ekleyin. Plan, her dersin neyi varsaydığını denetler ve dersleri uygulanabilir bir sıraya koyar."
+  add: Planıma ekle
+  remove: Planımdan çıkar
+  inplan: Planımda
+  myplan: Planım
+  planEmpty: "Planınız boş. Herhangi bir sayfadan ders ekleyin ya da bir uzmanlık alanını izleyin."
+  planMissing: "Planınızda, bu derslerin dayandığı şu dersler eksik:"
+  planAddMissing: Bunları ekle
+  planner: Ne kadar sürer?
+  pace: Haftalık saat
+  paceResult: "Haftada {h} saatle: programın tamamı yaklaşık {y} yıl, tek bir ders yaklaşık {w} hafta sürer."
+  planResult: "{n} derslik planınız {h} saat tutuyor: bu tempoyla yaklaşık {w} hafta."
+  compare: Benzerleriyle karşılaştırma
+  compareLede: "Diğer açık ve çevrim içi programlar, sabit yollar üzerinden sertifika, diploma veya akademik derece sunar. Bu program ise eksiksiz bir sıra ve serbest seçim sunar, kayıtlarınızı da kendiniz tutarsınız. Hiçbir belge vermez."
+course:
+  overview: Genel bakış
+  why: Neye zemin hazırlar
+  outcomes: Neler yapabileceksiniz
+  modules: Modüller ve konular
+  readings: Kaynaklar ve okumalar
+  terms: Temel terimler
+  assessment: Değerlendirme
+  formative: Ders boyunca
+  authentic: Ödev
+  final: Ders sonu değerlendirmesi
+  rubric: Ödev nasıl değerlendirilir
+  blueprint: Ders sonu değerlendirmesinin kapsamı
+  weight: Ağırlık
+  demand: Bilişsel düzey
+  outcome: Kazanım
+  scope: Kapsam ve sınırlar
+  status: Durum
+  statusDraft: "Yapay zekâ ile yazılmış taslak ({by}). Ehil âlimlerin incelemesi bekleniyor: {needs}."
+  path: Bu dersin programdaki yeri
+  start: Derse başla
+  continue: Devam et
+  practice: Alıştırma seti
+  source: Birincil kaynak
+  written: "Taslak"
+  pending: Hazırlanıyor
+  lessonsReady: "{n}/{m} konu taslak halinde"
+  labs: Kullanılan laboratuvarlar
+  english: İngilizce
+  workload: Çalışma yükü
+  wLessons: Konular
+  wPractice: Alıştırma
+  wAssign: Ödev
+  wFinal: Ders sonu
+  yourProgress: İlerlemeniz
+  mastery: Ustalık
+  filterAll: Tümü
+  filterYear: Yıl
+  filterStrand: Dal
+  filterKind: Tür
+  find: Ders bul
+  catalogue: Bütün dersler
+  catalogueLede: "Programdaki bütün dersler. İstediğinizi açın, her biri neyi varsaydığını söyler."
+lesson:
+  outline: İçindekiler
+  course: Dersin içindekileri
+  tools: Araçlar
+  sources: Kaynaklar
+  notes: Notlar
+  notesHint: "Bu konuya ait notlarınız. Yalnızca bu cihazda tutulur."
+  glossary: Terimler
+  objectives: Bu konunun sonunda yapabilecekleriniz
+  prev: Önceki
+  next: Sonraki
+  done: Tamamlandı olarak işaretle
+  undone: Tamamlandı
+  doneHint: "Alıştırmaları yanıtlayın, sonra konuyu tamamlandı olarak işaretleyin. Kartları tekrarınıza eklenir."
+  focus: Odak
+  size: Yazı boyutu
+  progress: "{n}/{m} alıştırma tamamlandı"
+  english: "Bu konu İngilizcedir. Çeviriler daha sonra eklenecek."
+  draft: "Yapay zekâ ile yazılmış taslak, henüz ehil bir âlim tarafından incelenmedi."
+  time: "{n} dk"
+  pendingTitle: Bu konu yazılıyor
+  pendingBody: "Hedefleri aşağıdadır. Konunun tamamı, denetimlerinden geçtiğinde burada yer alacak."
+sec:
+  why: Neden önemli
+  before: Başlamadan önce
+  learn: Öğrenin
+  source: Kaynağı okuyun
+  example: Çözümlü örnek
+  turn: Sıra sizde
+  mistakes: Sık yapılan hatalar
+  summary: Özet
+  cards: Tekrar kartları
+  further: Daha ilerisi için
+  sources: Bu konunun kaynakları
+p:
+  quran: "Kur'an"
+  primary: Birincil metin
+  quranCredit: "Arapça: Tanzil Resm-i Osmani metni, değiştirilmeden. İngilizce: Marmaduke Pickthall, 1930."
+  translation: İngilizce
+  course: dersin çevirisi
+  paraphrase: Dersin serbest aktarımı
+  museum: Arapça metin müzenin kaydından
+ex:
+  show: Yanıtı göster
+  write: "En az {n} kelime yazın, sonra aşağıdaki noktalarla karşılaştırın."
+progress:
+  title: İlerlemem
+  lede: "Buradaki her şey yalnızca bu cihazda tutulur, başka hiçbir yerde değil. Güvende tutmak veya taşımak için bir kopyasını dışa aktarın."
+  overall: Programın tamamı
+  byYear: Yıllara göre
+  byStrand: Dallara göre
+  byTrack: Her uzmanlık alanına doğru
+  hours: Çalışılan saat
+  streak: Art arda gün
+  due: Tekrarı gelen kart
+  states: Konularınızın durumu
+  recent: Son konular
+  export: Verilerimi dışa aktar
+  import: Bir kopyayı içe aktar
+  reset: Bu cihazdaki her şeyi sil
+  record: Tamamlama kayıtları
+  recordLede: "Kayıt, neyi ne zaman tamamladığınızı listeler. Onu siz oluşturursunuz. Bir sertifika değildir ve başkasına hiçbir şey kanıtlamaz."
+  empty: "Henüz bir şey yok. Bir konu açın, burada görünecektir."
+review:
+  title: Tekrar
+  lede: "Tamamladığınız konuların kartları buraya giderek uzayan aralıklarla geri gelir: bir gün, üç gün, bir hafta, iki hafta, bir ay, üç ay."
+  none: "Tekrarı gelen kart yok. Bir konuyu tamamlayın, kartları yarın burada görünecek."
+  show: Yanıtı göster
+  again: Yeniden
+  hard: Zor
+  good: İyi
+  easy: Kolay
+  left: "Bugün {n} kart kaldı"
+  done: "Bugünlük bu kadar. {n} kart tekrar edildi."
+labs:
+  title: Laboratuvarlar
+  lede: "Bir alanı yalnızca okumak için değil, bizzat uygulamak için çalışma tezgâhları. Her laboratuvar, sonuçlarının ne için kullanılabileceğini ve ne için kullanılamayacağını belirtir."
+  open: Laboratuvarı aç
+  soon: Hazırlanıyor
+  used: Kullanıldığı dersler
+  englishOnly: "Bu etkinlik yalnızca İngilizce olarak sunulmaktadır."
+gloss:
+  title: Sözlük
+  lede: "Bütün derslerin bütün temel terimleri, her terimi öğreten dersle birlikte."
+  filter: Terimleri filtrele
+search:
+  title: Arama
+  placeholder: "Derslerde, konularda ve terimlerde ara"
+  none: Hiçbir şey bulunamadı.
+  hint: "İngilizce veya Arapça arayın. Arapça, harekeleri dikkate alınmadan eşleştirilir."
+about:
+  title: Bu program hakkında
+foot:
+  rights: "Ders metinleri: CC BY-SA 4.0. Kur'an metni: Tanzil Projesi, değiştirilmeden. Kod: MIT."
+  privacy: "Hesap yok, izleme yok. İlerlemeniz cihazınızda kalır."
+  status: Kapsam ve durum
+state:
+  not_started: Başlanmadı
+  learning: Öğreniliyor
+  practiced: "Tamamlandı"
+  demonstrated: "Hatırlandı, öz değerlendirme"
+  retained: "Haftalarca hatırlandı, öz değerlendirme"
+  needs_review: Tekrar gerekli
+js:
+  check: Kontrol et
+  retry: Yeniden dene
+  correct: Doğru.
+  notQuite: Tam olmadı.
+  partly: Kısmen doğru.
+  answer: Yanıt
+  yourAnswer: Yanıtınız
+  choose: Seçin
+  drag: "Bunları sıraya koymak için okları kullanın."
+  up: Yukarı taşı
+  down: Aşağı taşı
+  typeHere: buraya yazın
+  words: kelime
+  compare: Örnek yanıtla karşılaştır
+  selfCheck: "Yanıtınızın karşıladığı noktaları işaretleyin:"
+  save: Kaydet
+  saved: Kaydedildi
+  model: Örnek yanıt
+  steps: Çözüm adımları
+  exDone: "{n}/{m} alıştırma tamamlandı"
+  lessonDone: "Konu tamamlandı. Kartları tekrar için geri gelecek."
+  addedCards: "Tekrarınıza {n} kart eklendi."
+  noResults: Hiçbir şey bulunamadı.
+  confirmReset: "Bu cihazda tutulan bütün ilerleme, notlar ve planlar silinsin mi? Bu işlem geri alınamaz."
+  imported: İçe aktarıldı.
+  importBad: Bu dosya verilerinizin bir kopyası değil.
+  dueNow: şimdi tekrar edilecek
+  pct: "%{n}"
+  resumeAt: "Devam et: {t}"
+  startAt: "Başla: {t}"
+  planCount: "{n} ders, {h} saat"
+  offlineReady: Bu ders çevrim dışı kullanım için kaydedildi.
+  saveOffline: Çevrim dışı kullanım için kaydet
+  saving: Kaydediliyor
+  select: Seç
+  selected: Seçildi
+  matchHint: "Soldan bir öğe, sonra sağdan onun eşini seçin."
+  labelHint: "Her bölüm için bir etiket seçin."
+  classifyHint: "Her öğenin nereye ait olduğunu seçin."

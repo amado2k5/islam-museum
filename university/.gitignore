@@ -1,0 +1,12 @@
+dist/
+node_modules/
+.cache/
+
+# the review package (screenshots, video) is built on demand and is not part of the source
+review-package/
+review-package-*/
+release/
+release.staging/
+release.staging-*/
+release.lock
+dist.lock

@@ -1,0 +1,111 @@
+# The ten specializations. Each is four courses of 80 hours (320 hours inside the programme) that fill the four
+# elective slots SP401, SP501, SP502 and SP503, in this order, and end in one culminating piece of work.
+# `foundation` lists the core courses a learner should have behind them before the first elective: it is what the
+# explorer lights up when a visitor asks "what leads to this specialization?".
+# `also_useful` are core courses that strengthen the track without being required.
+# No track licenses anyone to give rulings, grade hadith, teach recitation, counsel or practise a profession.
+tracks:
+  - id: quran-tafsir
+    prefix: QSP
+    title: { en: "Qur'an and tafsir", ar: القرآن والتفسير }
+    becomes: { en: "A careful reader of the Qur'an's commentary tradition", ar: قارئ متمكّن من تراث التفسير }
+    courses: [QSP410, QSP510, QSP511, QSP512]
+    foundation: [QUR101, QUR102, QUR201, QUR202, QUR301, QUR401, ARB301]
+    also_useful: [HAD201, USL301, ARB302, ARB401]
+    culminating: { en: "An attributed comparative commentary dossier on one passage. No independent religious ruling." }
+    boundary: { en: "Compares what commentators wrote; it does not produce a new authoritative interpretation." }
+  - id: hadith-transmission
+    prefix: HSP
+    title: { en: Hadith and transmission, ar: الحديث والرواية }
+    becomes: { en: "A researcher who can trace a report through its sources", ar: باحث يتتبّع الرواية في مصادرها }
+    courses: [HSP410, HSP510, HSP511, HSP512]
+    foundation: [HAD101, HAD201, HAD202, HAD301, HAD401, ARB301]
+    also_useful: [QUR201, HIS301, RES402, HER401]
+    culminating: { en: "A reproducible comparison of documented scholarly assessments of one set of reports." }
+    boundary: { en: "Reports and compares the gradings of the scholars; it does not issue gradings of its own." }
+  - id: fiqh-usul
+    prefix: FSP
+    title: { en: Fiqh and usul, ar: الفقه وأصوله }
+    becomes: { en: "A student of legal reasoning across the four schools", ar: دارس للاستدلال الفقهي في المذاهب الأربعة }
+    courses: [FSP410, FSP510, FSP511, FSP512]
+    foundation: [FIQ101, FIQ201, FIQ202, FIQ301, FIQ302, USL301, USL302]
+    also_useful: [HAD201, ARB302, ETH401, ECO401]
+    culminating: { en: "A comparison of documented scholarly reasoning on one question. No personal fatwa." }
+    boundary: { en: "Studies how jurists reasoned; it gives no ruling for any person's case and ranks no school." }
+  - id: theology-intellectual-history
+    prefix: TSP
+    title: { en: Theology and intellectual history, ar: العقيدة وتاريخ الفكر }
+    becomes: { en: "A fair reader of creed, kalam and philosophy", ar: قارئ منصف للعقيدة والكلام والفلسفة }
+    courses: [TSP410, TSP510, TSP511, TSP512]
+    foundation: [THE101, THE201, THE401, LOG201, HIS301]
+    also_useful: [CMP401, ARB302, SEM501, USL301]
+    culminating: { en: "A critical, edition-based essay with fair attribution of every position." }
+    boundary: { en: "Explains the Athari, Ash'ari and Maturidi traditions and their debates without ranking them." }
+  - id: arabic-literature
+    prefix: ASP
+    title: { en: Arabic language and literature, ar: اللغة العربية وآدابها }
+    becomes: { en: "A close reader and translator of classical Arabic", ar: قارئ ومترجم متمكّن للعربية التراثية }
+    courses: [ASP410, ASP510, ASP511, ASP512]
+    foundation: [ARB101, ARB102, ARB201, ARB202, ARB301, ARB302, ARB401]
+    also_useful: [QUR301, HER401, SYN501]
+    culminating: { en: "An annotated bilingual text portfolio." }
+    boundary: { en: "A reading and translation portfolio; it is not a certificate of proficiency." }
+  - id: history-civilization
+    prefix: CSP
+    title: { en: History and civilization, ar: التاريخ والحضارة }
+    becomes: { en: "A historian of Muslim societies who works from sources", ar: مؤرّخ للمجتمعات المسلمة يعمل من المصادر }
+    courses: [CSP410, CSP510, CSP511, CSP512]
+    foundation: [SIR101, SIR102, HIS201, HIS202, HIS301, RES401]
+    also_useful: [SOC301, ART301, HIS501, RES402]
+    culminating: { en: "A multi-source historical study." }
+    boundary: { en: "Treats no civilization as one uniform thing; every claim is tied to its evidence." }
+  - id: science-architecture
+    prefix: SSP
+    title: { en: Science and architecture, ar: العلوم والعمارة }
+    becomes: { en: "A student who can reproduce historical science and read a building", ar: دارس يعيد بناء التجربة العلمية التاريخية ويقرأ العمارة }
+    courses: [SSP410, SSP510, SSP511, SSP512]
+    foundation: [SCI301, ART301, HIS202, HIS301]
+    also_useful: [RES402, HER401, LOG201]
+    culminating: { en: "A reproducible scientific or architectural experiment." }
+    boundary: { en: "Keeps historical reconstruction apart from modern science, and says which is which." }
+  - id: manuscripts-digital-heritage
+    prefix: MSP
+    title: { en: Manuscripts and digital heritage, ar: المخطوطات والتراث الرقمي }
+    becomes: { en: "A cataloguer and transcriber of manuscripts", ar: مفهرس وناسخ محقّق للمخطوطات }
+    courses: [MSP410, MSP510, MSP511, MSP512]
+    foundation: [ARB302, ARB401, RES401]
+    alongside: [HER401, RES402]
+    also_useful: [HAD301, HIS301, RES501, HER501]
+    culminating: { en: "A rights-cleared edition or transcription with uncertainty annotations." }
+    boundary: { en: "Marks every doubtful reading; it corrects nothing silently." }
+  - id: society-ethics-community
+    prefix: ESP
+    title: { en: "Society, ethics and community", ar: المجتمع والأخلاق والجماعة }
+    becomes: { en: "A researcher of Muslim societies and their ethical questions", ar: باحث في المجتمعات المسلمة وأسئلتها الأخلاقية }
+    courses: [ESP410, ESP510, ESP511, ESP512]
+    foundation: [ETH101, SOC301, RES401]
+    alongside: [ETH401, ECO401]
+    also_useful: [EDU401, RES402, SEM501, CMP401]
+    culminating: { en: "An ethical research case study. No clinical or professional credential." }
+    boundary: { en: "Describes and analyses; it does not train counsellors, chaplains or advisers." }
+  - id: education-computational
+    prefix: DSP
+    title: { en: Education and computational humanities, ar: التعليم والإنسانيات الرقمية }
+    becomes: { en: "A maker of open, tested learning resources and datasets", ar: صانع موارد تعليمية وبيانات مفتوحة ومختبَرة }
+    courses: [DSP410, DSP510, DSP511, DSP512]
+    foundation: [SKL101, RES401]
+    alongside: [EDU401, RES402]
+    also_useful: [HER401, RES501, HER501]
+    culminating: { en: "An accessible, reproducible educational resource with its evaluation." }
+    boundary: { en: "Publishes its data and method; it claims no learning benefit it has not measured." }
+
+# The four elective slots, in order. A track's nth course fills the nth slot.
+slots: [SP401, SP501, SP502, SP503]
+
+# Optional school strands inside the fiqh courses: a learner may follow the texts of one school alongside the
+# comparative core. They are reading routes, not rankings, and no strand mixes the schools into one ruling.
+fiqh_strands:
+  - { id: hanafi, title: { en: Hanafi strand, ar: المسار الحنفي } }
+  - { id: maliki, title: { en: Maliki strand, ar: المسار المالكي } }
+  - { id: shafii, title: { en: Shafi'i strand, ar: المسار الشافعي } }
+  - { id: hanbali, title: { en: Hanbali strand, ar: المسار الحنبلي } }

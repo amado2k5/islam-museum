@@ -1,0 +1,282 @@
+id: ARB301
+kind: core
+title:
+  en: "Arabic V: rhetoric, semantics and classical literature"
+  ar: "اللغة العربية ٥: البلاغة والدلالة والأدب القديم"
+short:
+  en: The three sciences of Arabic rhetoric read from al-Qazwini's Talkhis, and how to say what a passage does without claiming more than it shows.
+  ar: علوم البلاغة الثلاثة من تلخيص المفتاح للقزويني، وكيف تصف صنيع النص من غير أن تحمّله ما لا يحتمل.
+domain: arabic
+domains: [arabic]
+year: 3
+semester: 5
+hours: 80
+requires: [ARB202]
+concurrent: []
+description:
+  en: >-
+    Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence was chosen and not another
+    that says nearly the same thing. In this course you learn the three sciences of classical Arabic rhetoric from
+    their standard school text, the Talkhis al-miftah of al-Qazwini, read in Arabic in selections with support. You
+    begin with examples: two ways of saying one thing, and what changes. You then work through the science of
+    meanings (statement and performative, emphasis, word order, omission, restriction, joining and separating,
+    brevity and length), the science of figurative expression (simile, figurative use, metaphor, allusion) and the
+    embellishments. Alongside, you study how words carry meaning: literal and figurative sense, polysemy, and how
+    to use the classical dictionaries. The last third applies all of this to verse and prose: lines of the
+    pre-Islamic and Abbasid poets, al-Jahiz, a maqama, short Prophetic sayings. Throughout you practise one
+    discipline: every remark you make about a passage is tied to a feature of the text and to a named authority,
+    and you say what your analysis does not establish. Verses of the Qur'an are discussed by reference only, and
+    only through what named scholars wrote about them.
+why:
+  en: >-
+    Commentary, legal theory and theology all argue from features of language that this course names. ARB302
+    builds its translation method on it. QUR401 and HAD401 require it, because advanced commentary cannot be
+    followed without the vocabulary of ma'ani and bayan. The Arabic literature track (ASP510, ASP511) and QSP511,
+    rhetoric in tafsir, take its subjects further.
+outcomes:
+  - { id: ARB301.O1, level: analyze, text: { en: "Analyse the rhetoric (ma'ani, bayan, badi') and the meaning of a classical Arabic passage, tying each observation to a feature of the text and a named authority, and stating what the analysis does not establish." } }
+  - { id: ARB301.O2, level: remember, text: { en: "Define the technical terms of the three sciences of rhetoric as al-Qazwini's Talkhis defines them and give a classical example of each." } }
+  - { id: ARB301.O3, level: apply, text: { en: "Classify sentences as khabar or insha', identify the degree of emphasis, and explain a departure from the expected form by the situation of the addressee." } }
+  - { id: ARB301.O4, level: analyze, text: { en: "Explain the rhetorical effect of word order, omission, definiteness, restriction, joining and separation, and brevity or length in a given sentence." } }
+  - { id: ARB301.O5, level: analyze, text: { en: "Identify and take apart simile, majaz mursal, metaphor and kinaya in verse and prose, naming the parts and the indicator that blocks the literal sense." } }
+  - { id: ARB301.O6, level: apply, text: { en: "Use classical and modern dictionaries to establish the literal, figurative and contextual senses of a word, and record polysemy without choosing beyond the evidence." } }
+  - { id: ARB301.O7, level: understand, text: { en: "Read selected passages of the Talkhis al-miftah and its commentary tradition in Arabic with tools and summarise their argument accurately." } }
+  - { id: ARB301.O8, level: evaluate, text: { en: "Judge a rhetorical or interpretive claim about a passage as shown by the text, supported by a named authority, or overclaimed, and give the reason." } }
+  - { id: ARB301.O9, level: create, text: { en: "Produce an annotated analysis of a literary passage with parsing, lexical notes, rhetorical notes and a statement of limits." } }
+modules:
+  - n: 1
+    title: { en: "Correct, clear, fitting: what rhetoric studies", ar: "الفصاحة والبلاغة: ما الذي يدرسه علم البلاغة" }
+    summary: { en: "You start with pairs of sentences that grammar accepts equally and ask what separates them. From the examples come the two founding ideas of the discipline: fasaha, the soundness of the word and the sentence, and balagha, speech that fits its situation. You meet the three sciences, the authors who shaped them, and the opening of the Talkhis in Arabic." }
+    outcomes: [ARB301.O2, ARB301.O7]
+    practice_minutes: 70
+    practice: { en: "Sort twelve words and sentences by the fault of fasaha they show, or mark them sound; match six situations to the fitting form of one statement; place five authors and their books on a timeline." }
+    primary_source: { en: "The introduction of al-Qazwini's Talkhis al-miftah on fasaha and balagha, read in Arabic with vowelling and a glossary: you mark each definition and the example given for it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Two sentences, one meaning: what grammar leaves unexplained", ar: "جملتان ومعنى واحد: ما لا يفسّره النحو" }, objectives: ["Compare two grammatical sentences with the same content and state what differs in emphasis or focus", "Distinguish a grammatical question about a sentence from a rhetorical one", "Explain why rhetoric presupposes the grammar of ARB102 to ARB202"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Fasaha: the sound word and the sound sentence", ar: "الفصاحة في الكلمة والكلام والمتكلم" }, objectives: ["Define fasaha of the word, of speech and of the speaker as the Talkhis does", "Identify dissonance of letters, strangeness and breach of morphological rule in given words", "Identify weak construction and verbal or semantic knottiness in given sentences"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Balagha: speech that fits its situation", ar: "البلاغة: مطابقة الكلام لمقتضى الحال" }, objectives: ["Define balagha as conformity of sound speech to the requirement of the situation", "Give three examples of a situation changing the fitting form of one statement", "Name the three sciences and the error each one guards against"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Reading the introduction of the Talkhis", ar: "قراءة مقدمة تلخيص المفتاح" }, objectives: ["Read the opening definitions of the Talkhis in Arabic with a glossary", "Place al-Jahiz, al-Jurjani, al-Sakkaki, al-Qazwini and al-Taftazani in order with their death dates", "Explain how a base text, its abridgement and its commentaries relate"] }
+  - n: 2
+    title: { en: "The science of meanings I: statement, emphasis and attribution", ar: "علم المعاني ١: الخبر والتوكيد والإسناد" }
+    summary: { en: "The science of meanings studies how a sentence is shaped to fit its hearer. This module takes the statement: what a statement is, why one is made, and how much emphasis a hearer who is unaware, doubtful or denying is given. The classical example of rising emphasis, Qur'an 36:14 and 36:16, is studied by reference through what the rhetoricians wrote about it. The module ends with attribution, real and figurative." }
+    outcomes: [ARB301.O2, ARB301.O3]
+    practice_minutes: 70
+    practice: { en: "Classify twenty sentences as khabar or insha'; count and name the devices of emphasis in ten statements and say which kind of hearer each assumes; label eight attributions as real or figurative with the relation." }
+    primary_source: { en: "The chapter on the states of predicative attribution in the Talkhis, in Arabic: you match each rule to its example and add one example of your own from a text read in ARB202." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Khabar and insha'", ar: "الخبر والإنشاء" }, objectives: ["Define khabar and insha' by the test of truth and falsehood", "Classify fifteen sentences as khabar or insha'", "Identify the musnad and the musnad ilayh in nominal and verbal sentences"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Why a statement is made", ar: "أغراض الخبر" }, objectives: ["Distinguish informing the hearer of a content from informing him that the speaker knows it", "Identify secondary purposes such as regret, weakness or praise in given lines", "State the evidence in the context for the purpose you name"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Three hearers, three degrees of emphasis", ar: "أضرب الخبر: الابتدائي والطلبي والإنكاري" }, objectives: ["Define the initial, the requesting and the denying kinds of statement", "List the particles and devices of emphasis and count them in a sentence", "Explain a sentence that treats a hearer who does not deny as one who does, or the reverse"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Real and figurative attribution", ar: "الإسناد الحقيقي والمجاز العقلي" }, objectives: ["Define real attribution and majaz 'aqli", "Identify the relation of time, place or cause behind a figurative attribution", "Explain how the classical authors distinguish figurative attribution from a false statement"] }
+  - n: 3
+    title: { en: "The science of meanings II: omission, definiteness and word order", ar: "علم المعاني ٢: الحذف والتعريف والتقديم" }
+    summary: { en: "Each part of the sentence can be mentioned or left out, made definite or indefinite, placed early or late. The rhetoricians list what each choice can do, and al-Jurjani warns that a label is not yet an explanation. You learn the lists, test them on real sentences and annotate a short oration." }
+    outcomes: [ARB301.O2, ARB301.O4]
+    practice_minutes: 70
+    practice: { en: "Restore what has been omitted in ten sentences and name the indicator; explain the effect of definiteness or indefiniteness in ten noun phrases; identify fronting in twelve sentences and choose between two explanations with a reason." }
+    primary_source: { en: "A short oration as transmitted in al-Jahiz's al-Bayan wa-l-tabyin, read in Arabic with a glossary: you annotate omission, definiteness and fronting line by line." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Saying it or leaving it out", ar: "الذكر والحذف" }, objectives: ["Identify what has been omitted in a sentence and the indicator that allows it", "Give four reasons the rhetoricians list for omitting the subject or the object", "Explain when mention is the marked choice"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Definite and indefinite", ar: "التعريف والتنكير" }, objectives: ["List the ways a noun is made definite and one effect the Talkhis gives for each", "Explain indefiniteness for singling out, for kind, for magnifying and for belittling, with examples", "State when the context does not decide between two effects"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What comes first", ar: "التقديم والتأخير" }, objectives: ["Identify fronting of the predicate, the object or an adverbial in given sentences", "Explain fronting for restriction, for concern and for suspense, with examples", "Summarise al-Jurjani's criticism of explaining fronting by concern alone"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: annotating a short oration", ar: "ورشة: تحليل خطبة قصيرة من جهة الحذف والتقديم" }, objectives: ["Mark every omission and every fronting in a passage of twelve lines", "Write a one-line note on each with the term and the textual evidence", "Flag the notes where another reading is possible"] }
+  - n: 4
+    title: { en: "The science of meanings III: restriction and the performative", ar: "علم المعاني ٣: القصر والإنشاء" }
+    summary: { en: "Restriction confines one thing to another and has four main instruments. The performative sentence commands, forbids, asks, wishes or calls, and each of these is often used for something other than its plain force. This module stays on the rhetorical side: what a command implies in law is the business of USL301 and is not decided here." }
+    outcomes: [ARB301.O2, ARB301.O3, ARB301.O4]
+    practice_minutes: 70
+    practice: { en: "Identify the method and the two terms of restriction in twelve sentences; name the non-literal meaning of fifteen commands, prohibitions and questions and the indicator for it; rewrite five plain statements as restrictions by two different methods." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Restriction and its four methods", ar: "القصر وطرقه" }, objectives: ["Define qasr and name its two terms", "Identify restriction by negation and exception, by innama, by coordination and by fronting", "Distinguish real restriction from relative restriction"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Command and prohibition beyond their plain force", ar: "الأمر والنهي ومعانيهما البلاغية" }, objectives: ["Identify the four forms of the command", "Recognise command or prohibition used for supplication, request between equals, guidance, threat or permission", "State which questions about the command belong to legal theory and are left to USL301"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Question, wish and call", ar: "الاستفهام والتمني والنداء" }, objectives: ["Match the interrogative particles to what each asks about", "Recognise a question used for denial, affirmation, wonder or rebuke", "Identify wish and vocative and one non-literal use of each"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: performatives in lines of al-Mutanabbi", ar: "ورشة: الأساليب الإنشائية في أبيات للمتنبي" }, objectives: ["Classify every performative sentence in twenty lines", "Name the non-literal meaning where there is one and the indicator for it", "Compare your notes with al-Wahidi's commentary on two of the lines"] }
+  - n: 5
+    title: { en: "The science of meanings IV: joining, separating and the measure of speech", ar: "علم المعاني ٤: الفصل والوصل والإيجاز والإطناب" }
+    summary: { en: "When are two sentences joined with waw and when are they set side by side without it? An old saying reported by al-Jahiz makes this the whole of rhetoric. You learn the cases, then the three measures of speech: brevity, length with a purpose, and exact equivalence. This completes the science of meanings." }
+    outcomes: [ARB301.O4, ARB301.O7]
+    practice_minutes: 70
+    practice: { en: "Decide joining or separation for fifteen sentence pairs and name the case; classify fifteen passages as brevity by compression, brevity by omission, purposeful length or padding; a cumulative set on the whole science of meanings." }
+    primary_source: { en: "The chapter on fasl and wasl in the Talkhis with excerpts from al-Taftazani's Mukhtasar al-ma'ani, in Arabic: you rewrite each case as a rule and test it on new sentence pairs." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Joining and separating sentences", ar: "الوصل والفصل" }, objectives: ["Define wasl and fasl", "Identify complete connection, complete disconnection and the cases between them", "Explain the saying reported by al-Jahiz that rhetoric is knowing where to join and where to separate"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Brevity", ar: "الإيجاز" }, objectives: ["Distinguish brevity by compression from brevity by omission", "Identify what is omitted: a letter, a word, a sentence or more", "Explain why the short Prophetic sayings called jawami' al-kalim are classed as brevity by compression"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Length with a purpose, and equivalence", ar: "الإطناب والمساواة" }, objectives: ["Distinguish itnab from padding and from prolixity", "Identify clarification after vagueness, the specific after the general, repetition, parenthesis and completion", "Define musawat and say why its examples are disputed"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Reading the Talkhis on joining and separating", ar: "قراءة باب الفصل والوصل في التلخيص" }, objectives: ["Read the chapter in Arabic with excerpts from al-Taftazani's short commentary", "Restate each case of separation as a rule with its example", "Apply the rules to ten sentence pairs from prose read earlier"] }
+  - n: 6
+    title: { en: "The science of figurative expression I: simile", ar: "علم البيان ١: التشبيه" }
+    summary: { en: "The science of bayan studies the different ways one meaning can be conveyed, some plainer and some more vivid. It begins with simile, because metaphor is built on it. You learn the four parts of a simile, its kinds and its purposes, and analyse the similes of a famous ode with a classical commentator beside you." }
+    outcomes: [ARB301.O2, ARB301.O5]
+    practice_minutes: 70
+    practice: { en: "Analyse twenty similes from verse and prose into their four parts; classify each by kind; supply the omitted point of likeness in eight and justify it; name the purpose of ten." }
+    primary_source: { en: "Lines on the night and the horse from the Mu'allaqa of Imru' al-Qays with the commentary of al-Zawzani, in Arabic with a glossary: you analyse each simile and check your reading against the commentator." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The four parts of a simile", ar: "أركان التشبيه" }, objectives: ["Identify the thing compared, the thing it is compared to, the particle and the point of likeness", "Classify the two terms as perceived by the senses or grasped by the mind", "Supply an omitted point of likeness and justify it from the context"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kinds of simile", ar: "أقسام التشبيه" }, objectives: ["Distinguish the mursal from the mu'akkad simile and the mujmal from the mufassal", "Define the baligh simile and recognise it", "Define the composite simile, tamthil, and take one apart"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Implied and reversed simile, and what similes are for", ar: "التشبيه الضمني والمقلوب وأغراض التشبيه" }, objectives: ["Recognise an implied simile in a line of verse", "Recognise a reversed simile and say what it claims", "Name the purpose of a simile: clarifying, measuring, affirming, adorning or disparaging"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: similes in the Mu'allaqa of Imru' al-Qays", ar: "ورشة: التشبيه في وصف الليل والفرس من معلقة امرئ القيس" }, objectives: ["Analyse eight similes into their parts", "Classify each by kind and purpose", "Compare your analysis with al-Zawzani's commentary on two lines"] }
+  - n: 7
+    title: { en: "Figurative expression II: literal and figurative, metonymy and metaphor", ar: "علم البيان ٢: الحقيقة والمجاز والاستعارة" }
+    summary: { en: "A word is used literally when it keeps the meaning it was coined for and figuratively when an indicator blocks that meaning. If the link to the new meaning is likeness, the figure is metaphor; if it is some other relation, it is majaz mursal. You learn to name the relation, the indicator and the kind, and you meet the scholars who denied or limited majaz, reported with attribution." }
+    outcomes: [ARB301.O2, ARB301.O5]
+    practice_minutes: 70
+    practice: { en: "Label thirty expressions as literal, majaz mursal or metaphor; name the relation and the indicator for each figure; classify fifteen metaphors as explicit or implicit and as primary or derivative." }
+    primary_source: { en: "The section on majaz and isti'ara in the Talkhis with two short passages of al-Jurjani's Asrar al-balagha, in Arabic: you outline the classification and attach an example to every branch." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Literal and figurative use", ar: "الحقيقة والمجاز" }, objectives: ["Define haqiqa and majaz by the meaning a word was coined for", "Identify the indicator that blocks the literal sense", "Report the positions of scholars who denied or limited majaz, with attribution and without ranking"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Majaz mursal and its relations", ar: "المجاز المرسل وعلاقاته" }, objectives: ["Define majaz mursal as figurative use on a relation other than likeness", "Identify the relations of cause, effect, part, whole, place, what was and what will be", "Analyse six examples, naming the relation and the indicator"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Metaphor, explicit and implicit", ar: "الاستعارة التصريحية والمكنية" }, objectives: ["Explain metaphor as a simile with one term dropped", "Distinguish explicit from implicit metaphor and name the borrowed term", "Distinguish primary from derivative metaphor"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Extended metaphor, proverbs and lines of Abu Tammam", ar: "الاستعارة التمثيلية والأمثال وأبيات لأبي تمام" }, objectives: ["Define the composite metaphor and recognise it in proverbs", "Distinguish the murashshaha, mujarrada and mutlaqa metaphors", "Analyse four lines of Abu Tammam with every term named"] }
+  - n: 8
+    title: { en: "Figurative expression III: allusion, and how words mean", ar: "علم البيان ٣: الكناية ودلالة الألفاظ" }
+    summary: { en: "Kinaya says one thing and intends what follows from it, while the plain sense remains possible. That completes bayan. The second half of the module is semantics: the three ways a word signifies, already met in LOG201, polysemy and synonymy, and the dictionaries that record literal and figurative use. You learn to write a lexical note that shows its evidence." }
+    outcomes: [ARB301.O5, ARB301.O6]
+    practice_minutes: 70
+    practice: { en: "Classify fifteen expressions as kinaya, majaz or literal and say what each alludes to; look up ten roots in two dictionaries and record their senses; write five lexical notes with the dictionary cited and alternatives stated." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Kinaya", ar: "الكناية" }, objectives: ["Define kinaya as an expression whose literal sense remains possible", "Distinguish kinaya of an attribute, of a described thing and of a relation", "Distinguish kinaya from majaz by the test of the literal sense"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How a word signifies", ar: "دلالة اللفظ: المطابقة والتضمن والالتزام" }, objectives: ["Recall the three significations from LOG201 and apply them to rhetorical examples", "Explain why bayan is said to rest on signification by implication", "Distinguish coined meaning, customary usage and contextual meaning"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "One word with several meanings, several words with one", ar: "المشترك والمترادف والأضداد" }, objectives: ["Define ishtirak, taraduf and addad with two examples each", "Report the classical dispute over whether true synonyms exist, naming Abu Hilal al-'Askari's position", "Record the senses of a polysemous word without choosing beyond the context"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Dictionary laboratory: four dictionaries, one root", ar: "مختبر المعاجم: أربعة معاجم وجذر واحد" }, objectives: ["Find a root in the Asas al-balagha, the Mufradat, Lisan al-'Arab and Lane and describe how each arranges its entry", "Use the Asas al-balagha to separate the literal from the figurative uses of a word", "Write a lexical note that cites the dictionary and the sense chosen, with alternatives"] }
+  - n: 9
+    title: { en: "The embellishments", ar: "علم البديع" }
+    summary: { en: "The third science lists the ornaments of speech once it is already fitting and clear: ornaments of meaning such as antithesis and double meaning, and ornaments of wording such as paronomasia and rhymed prose. You learn the main figures and al-Jurjani's test for them: an ornament is good when the meaning calls for it. You read a maqama, the genre where ornament is pushed furthest." }
+    outcomes: [ARB301.O2, ARB301.O8]
+    practice_minutes: 70
+    practice: { en: "Name the figure in thirty short examples; mark the near and the far meaning in six cases of tawriya; judge ten ornamented sentences by al-Jurjani's test and give the reason." }
+    primary_source: { en: "One maqama from the Maqamat of al-Hariri, in Arabic with a glossary: you mark the figures of badi' and apply al-Jurjani's test of whether the meaning calls for them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ornaments of meaning I: antithesis and pairing", ar: "المحسّنات المعنوية ١: الطباق والمقابلة ومراعاة النظير" }, objectives: ["Define tibaq, positive and negative, and muqabala", "Identify mura'at al-nazir and laff wa-nashr", "Explain what an antithesis adds to the meaning of a given line"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Ornaments of meaning II: double meaning and fanciful cause", ar: "المحسّنات المعنوية ٢: التورية وحسن التعليل" }, objectives: ["Define tawriya and name the near and the far meaning", "Recognise husn al-ta'lil and state the real cause it replaces", "Recognise praise in the form of blame and blame in the form of praise"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ornaments of wording", ar: "المحسّنات اللفظية: الجناس والسجع وردّ العجز على الصدر" }, objectives: ["Distinguish complete from incomplete jinas", "Identify saj' and its kinds in rhymed prose", "Identify radd al-'ajuz 'ala al-sadr and luzum ma la yalzam"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Reading a maqama of al-Hariri for its ornament", ar: "قراءة مقامة للحريري من جهة البديع" }, objectives: ["Read one short maqama in Arabic with a glossary", "Mark every figure of badi' in a passage of fifteen lines", "Judge where the ornament serves the sense, using the test al-Jurjani states in the Asrar al-balagha"] }
+  - n: 10
+    title: { en: "Reading verse with the three sciences", ar: "قراءة الشعر بعلوم البلاغة الثلاثة" }
+    summary: { en: "Now the three sciences work together on poetry. You learn the shape of the classical ode in outline, without scanning metre, then read wisdom lines of Zuhayr and lines of Abu Tammam and al-Mutanabbi. Parsing comes first, then lexical notes, then rhetoric. The poets and their history in depth belong to ASP511; here the lines are material for analysis." }
+    outcomes: [ARB301.O1, ARB301.O4, ARB301.O5]
+    practice_minutes: 70
+    practice: { en: "Parse and annotate twenty further lines of verse under all three sciences; for each note give the term, the feature and the effect claimed; mark the notes that rest on a commentator and those that are your own." }
+    primary_source: { en: "The closing wisdom lines of the Mu'allaqa of Zuhayr with al-Zawzani's commentary, and selected lines of Abu Tammam and al-Mutanabbi, in Arabic with a glossary: you parse, gloss and annotate them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The ode: line, rhyme and parts", ar: "القصيدة: البيت والقافية والأغراض" }, objectives: ["Describe the line, its two halves, the single rhyme and the idea of metre without scanning", "Name the conventional parts of the classical ode", "Explain why a line is usually a unit of sense and what that means for analysis"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Wisdom lines of Zuhayr", ar: "أبيات الحكمة من معلقة زهير" }, objectives: ["Read the closing wisdom lines of Zuhayr's Mu'allaqa with al-Zawzani's commentary", "Parse each line fully before commenting on it", "Annotate the conditionals, antitheses and general statements in the lines"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Abu Tammam and al-Mutanabbi", ar: "أبو تمام والمتنبي" }, objectives: ["Read ten lines of Abu Tammam's ode on Amorium and ten lines of al-Mutanabbi", "Analyse metaphor, antithesis and word order in the lines", "Report one classical critical judgment on each poet from al-Amidi's Muwazana or al-Qadi al-Jurjani's Wasata"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: a full annotation of twelve lines", ar: "ورشة: تحليل كامل لاثني عشر بيتًا" }, objectives: ["Produce parsing, lexical and rhetorical notes on twelve lines in the format of the final assignment", "Tie every rhetorical note to a term and a textual feature", "Write a statement of what your annotation does not establish"] }
+  - n: 11
+    title: { en: "Reading prose with the three sciences", ar: "قراءة النثر بعلوم البلاغة الثلاثة" }
+    summary: { en: "The same method on prose. Short Prophetic sayings show brevity and balance; al-Jahiz shows the long paired sentence and his own, older use of the word bayan; an epistle of the Umayyad chancery and an oration show how genre and audience set the style. In each reading you keep a rhetorical observation apart from any legal or theological conclusion." }
+    outcomes: [ARB301.O1, ARB301.O4, ARB301.O8]
+    practice_minutes: 70
+    practice: { en: "Annotate three unseen prose passages of ten lines each under the three sciences; sort fifteen sentences about the passages into rhetorical observation, legal conclusion and theological conclusion." }
+    primary_source: { en: "Five short reports from al-Nawawi's Forty, a passage of al-Jahiz's al-Bayan wa-l-tabyin and a passage of the epistle of 'Abd al-Hamid al-Katib to the secretaries, in Arabic: you annotate each for brevity, balance, joining and figures." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Short Prophetic sayings: brevity and balance", ar: "جوامع الكلم: الإيجاز والتوازن" }, objectives: ["Analyse five short reports from al-Nawawi's Forty for brevity, antithesis and restriction", "Separate a rhetorical observation from a legal or theological conclusion", "Cite one remark on the wording of a report from Ibn Rajab's commentary"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Jahiz on clear expression", ar: "الجاحظ والبيان" }, objectives: ["Read a passage of al-Bayan wa-l-tabyin on bayan and the kinds of signification", "Describe al-Jahiz's sentence rhythm, pairing and digression", "Compare his use of the word bayan with its later technical sense"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The epistle and the oration", ar: "الرسالة والخطبة" }, objectives: ["Read a passage of the epistle of 'Abd al-Hamid al-Katib and a short oration, with a glossary", "Identify balanced clauses, rhymed prose and joining and separating in each", "Explain how genre and audience change the fitting style"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: annotating a prose passage", ar: "ورشة: تحليل نص نثري" }, objectives: ["Produce parsing, lexical and rhetorical notes on fifteen lines of prose", "Mark which notes rest on a named authority and which are your own observation", "Revise three notes that claim more than the text shows"] }
+  - n: 12
+    title: { en: "Rhetoric, the Qur'an and the limits of a rhetorical claim", ar: "البلاغة والقرآن وحدود القول البلاغي" }
+    summary: { en: "The sciences of rhetoric grew up largely to describe the language of the Qur'an. This module reports al-Jurjani's theory of composition and the classical accounts of inimitability, and shows how commentators use rhetorical terms on verses cited by number. You do not originate such remarks: you report them. Then you test claims for overreach, review the whole course and plan the annotated passage." }
+    outcomes: [ARB301.O1, ARB301.O7, ARB301.O8, ARB301.O9]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of the terms of all three sciences with examples; an unseen passage of verse and one of prose to annotate; a set of fifteen claims to grade as shown, supported or overclaimed." }
+    primary_source: { en: "A short passage of al-Jurjani's Dala'il al-i'jaz on composition, in Arabic with a glossary: you summarise the argument in five sentences and identify the example he analyses." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Jurjani's theory of composition", ar: "نظرية النظم عند عبد القاهر الجرجاني" }, objectives: ["Summarise al-Jurjani's claim that eloquence lies in arranging meanings according to grammar", "Read a short passage of Dala'il al-i'jaz in Arabic", "Explain how the theory joins grammar to rhetoric"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Inimitability and rhetoric: the accounts, and what commentators do", ar: "الإعجاز والبلاغة: الأقوال وصنيع المفسرين" }, objectives: ["Report the accounts of i'jaz given by al-Rummani, al-Khattabi, al-Baqillani and al-Jurjani", "Describe from two named commentaries how a rhetorical remark is made on a verse cited by number", "State why this course reports such remarks and does not originate them"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "What the analysis does not show: testing claims", ar: "ما لا يثبته التحليل: اختبار الدعاوى" }, objectives: ["Sort twelve claims about passages into shown by the text, supported by an authority, and overclaimed", "Rewrite three overclaimed statements so that they claim only what is shown", "Write a statement of limits for an analysis of your own"] }
+      - { n: 4, kind: review, minutes: 80, title: { en: "Cumulative review and the plan of the annotated passage", ar: "مراجعة شاملة وخطة النص المشروح" }, objectives: ["Recall the terms of the three sciences with an example of each, without notes", "Analyse an unseen six-line passage under each of the three sciences", "Plan the annotated passage: text, parsing, lexical notes, rhetorical notes and limits"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Qazwini, Jalal al-Din Muhammad ibn 'Abd al-Rahman (d. 739/1338), Talkhis al-miftah.", note: { en: "The backbone of the course, read in Arabic in selections in modules 1 to 9. The site gives the passages with vowelling and a glossary." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "al-Qazwini (d. 739/1338), al-Idah fi 'ulum al-balagha.", note: { en: "The author's own fuller treatment of the same chapters. Consult it when the Talkhis is too compressed." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "al-Taftazani, Sa'd al-Din (d. 792/1390), Mukhtasar al-ma'ani, a commentary on the Talkhis al-miftah.", note: { en: "The standard short commentary of the schools. Excerpts are read in module 5 and quoted elsewhere." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Jurjani, 'Abd al-Qahir (d. 471/1078), Dala'il al-i'jaz.", note: { en: "The founding work on composition and on the science of meanings. A passage is read in module 12." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Jurjani, 'Abd al-Qahir (d. 471/1078), Asrar al-balagha.", note: { en: "The founding work on simile, metaphor and the test of ornament. Passages are read in modules 7 and 9." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-Sakkaki, Abu Ya'qub Yusuf (d. 626/1229), Miftah al-'ulum, part three.", note: { en: "The work al-Qazwini abridged. Named so that you know what the Talkhis is a summary of; not read in this course." } }
+  - { id: r7, kind: primary, access: onsite, cite: "al-Zawzani (d. 486/1093), Sharh al-mu'allaqat al-sab'.", note: { en: "Commentary on the seven odes. Lines of Imru' al-Qays and Zuhayr are read with it in modules 6 and 10." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Jahiz (d. 255/869), al-Bayan wa-l-tabyin, ed. 'Abd al-Salam Muhammad Harun (Cairo: Maktabat al-Khanji).", note: { en: "Source of the oration in module 3 and the prose passage in module 11. The lessons reproduce the passages." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "al-Mutanabbi (d. 354/965), Diwan, with the commentary of al-Wahidi (d. 468/1076).", note: { en: "Lines are read in modules 4 and 10 with the commentator's remarks." } }
+  - { id: r10, kind: primary, access: library, cite: "Abu Tammam (d. 231/846), Diwan, with the commentary of al-Khatib al-Tibrizi (d. 502/1109).", note: { en: "Lines of the ode on Amorium are read in modules 7 and 10." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "al-Hariri (d. 516/1122), al-Maqamat.", note: { en: "One short maqama is read in module 9 for the figures of badi'." } }
+  - { id: r12, kind: reference, access: public-domain, cite: "al-Zamakhshari (d. 538/1144), Asas al-balagha.", note: { en: "A dictionary that sets the literal uses of each root apart from the figurative. Used in the dictionary laboratory of module 8." } }
+  - { id: r13, kind: reference, access: public-domain, cite: "Ibn Manzur (d. 711/1311), Lisan al-'Arab.", note: { en: "The large classical dictionary, arranged by the last root letter in the old printings. Used from module 8 onward." } }
+  - { id: r14, kind: reference, access: public-domain, cite: "al-Raghib al-Isfahani (d. c. 502/1108), Mufradat alfaz al-Qur'an.", note: { en: "A dictionary of Qur'anic vocabulary that grades the senses of a word. Used in module 8." } }
+  - { id: r15, kind: reference, access: public-domain, cite: "Edward William Lane, An Arabic-English Lexicon, 8 parts (London: Williams and Norgate, 1863 to 1893).", note: { en: "Built from the classical dictionaries and still the fullest Arabic-English lexicon for the classical language." } }
+  - { id: r16, kind: secondary, access: library, cite: "Ahmad al-Hashimi (d. 1943), Jawahir al-balagha fi al-ma'ani wa-l-bayan wa-l-badi'.", note: { en: "A modern Arabic handbook that follows the classical order with many examples. Useful for extra drill." } }
+  - { id: r17, kind: secondary, access: library, cite: "'Ali al-Jarim and Mustafa Amin, al-Balagha al-wadiha.", note: { en: "A twentieth-century school textbook with graded exercises. A gentler second explanation; the course follows the classical line, not this book's order." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "Hussein Abdul-Raof, Arabic Rhetoric: A Pragmatic Analysis (Routledge, 2006).", note: { en: "An English account of the three sciences with the Arabic terms. Further reading for modules 2 to 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Kamal Abu Deeb, Al-Jurjani's Theory of Poetic Imagery (Warminster: Aris and Phillips, 1979).", note: { en: "A study of al-Jurjani on simile and metaphor. Further reading for modules 6, 7 and 12." } }
+  - { id: r20, kind: secondary, access: library, cite: "A. J. Arberry, The Seven Odes: The First Chapter in Arabic Literature (London: George Allen and Unwin, 1957).", note: { en: "English versions of the Mu'allaqat with their history. Use it to check your understanding after you have parsed a line yourself." } }
+  - { id: r21, kind: secondary, access: purchase, cite: "Geert Jan van Gelder, Classical Arabic Literature: A Library of Arabic Literature Anthology (New York University Press, 2013).", note: { en: "Translated samples of verse and prose across the classical genres. Context for modules 10 and 11." } }
+terms:
+  - { term: balagha, ar: البلاغة, gloss: { en: "Rhetoric: sound speech that fits the requirement of its situation." } }
+  - { term: fasaha, ar: الفصاحة, gloss: { en: "Soundness and clarity of a word, a sentence or a speaker, free of the listed faults." } }
+  - { term: muqtada al-hal, ar: مقتضى الحال, gloss: { en: "What the situation of speaker and hearer requires of the form of a sentence." } }
+  - { term: "'ilm al-ma'ani", ar: علم المعاني, gloss: { en: "The science of meanings: how the sentence is shaped to fit the situation." } }
+  - { term: "'ilm al-bayan", ar: علم البيان, gloss: { en: "The science of figurative expression: conveying one meaning in ways of differing clarity." } }
+  - { term: "'ilm al-badi'", ar: علم البديع, gloss: { en: "The science of embellishments added to speech that is already fitting and clear." } }
+  - { term: khabar, ar: الخبر, gloss: { en: "A statement: a sentence that can be called true or false." } }
+  - { term: "insha'", ar: الإنشاء, gloss: { en: "A performative sentence, such as a command or question, that cannot be called true or false." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "In rhetoric, the attribution of a predicate to a subject. Not the chain of a hadith." } }
+  - { term: musnad ilayh, ar: المسند إليه, gloss: { en: "That to which something is attributed: the subject or agent." } }
+  - { term: musnad, ar: المسند, gloss: { en: "What is attributed: the predicate or verb." } }
+  - { term: "majaz 'aqli", ar: المجاز العقلي, gloss: { en: "Figurative attribution: an act ascribed to something other than its real agent on a relation." } }
+  - { term: hadhf, ar: الحذف, gloss: { en: "Omission of a part of the sentence that an indicator lets the hearer restore." } }
+  - { term: taqdim wa-ta'khir, ar: التقديم والتأخير, gloss: { en: "Fronting and postponing: placing a part of the sentence before or after its usual position." } }
+  - { term: qasr, ar: القصر, gloss: { en: "Restriction: confining one thing to another by a recognised method." } }
+  - { term: fasl wa-wasl, ar: الفصل والوصل, gloss: { en: "Separating sentences and joining them with the conjunction waw." } }
+  - { term: ijaz, ar: الإيجاز, gloss: { en: "Brevity: full meaning in fewer words than usual, by compression or by omission." } }
+  - { term: itnab, ar: الإطناب, gloss: { en: "Length with a purpose: more words than usual for a rhetorical benefit." } }
+  - { term: tashbih, ar: التشبيه, gloss: { en: "Simile: stating that one thing shares a quality with another, with a particle." } }
+  - { term: wajh al-shabah, ar: وجه الشبه, gloss: { en: "The point of likeness shared by the two terms of a simile." } }
+  - { term: haqiqa, ar: الحقيقة, gloss: { en: "Literal use: a word used for the meaning it was coined for." } }
+  - { term: majaz, ar: المجاز, gloss: { en: "Figurative use: a word used for another meaning, with a relation and an indicator." } }
+  - { term: majaz mursal, ar: المجاز المرسل, gloss: { en: "Figurative use on a relation other than likeness, such as cause or part." } }
+  - { term: "isti'ara", ar: الاستعارة, gloss: { en: "Metaphor: figurative use on the relation of likeness; a simile with one term dropped." } }
+  - { term: qarina, ar: القرينة, gloss: { en: "The indicator in word or context that blocks the literal sense." } }
+  - { term: kinaya, ar: الكناية, gloss: { en: "Allusion: saying one thing and intending what follows from it, the plain sense remaining possible." } }
+  - { term: dalala, ar: الدلالة, gloss: { en: "Signification: how a word points to a meaning, by correspondence, inclusion or implication." } }
+  - { term: mushtarak, ar: المشترك, gloss: { en: "A polysemous word: one word coined for more than one meaning." } }
+  - { term: tibaq, ar: الطباق, gloss: { en: "Antithesis: bringing two opposites together in one statement." } }
+  - { term: jinas, ar: الجناس, gloss: { en: "Paronomasia: two words alike in sound and different in meaning." } }
+  - { term: "saj'", ar: السجع, gloss: { en: "Rhymed prose: clauses that end on the same sound." } }
+  - { term: tawriya, ar: التورية, gloss: { en: "Double meaning: a word with a near sense that is not meant and a far sense that is." } }
+  - { term: nazm, ar: النظم, gloss: { en: "Composition: in al-Jurjani, the ordering of meanings by the relations of grammar." } }
+  - { term: "i'jaz", ar: الإعجاز, gloss: { en: "The inimitability of the Qur'an, of which the scholars gave several accounts." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier terms and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set on fresh sentences. None of it is timed and all of it can be repeated; later attempts draw different examples." }
+  authentic:
+    title: { en: "An annotated literary passage" }
+    minutes: 300
+    brief: { en: "Choose one of three set passages: fifteen lines of al-Mutanabbi, twenty-five lines of al-Jahiz, or a passage of a maqama of al-Hariri. No passage of the Qur'an may be chosen. Hand in five things. First, the text fully vowelled by you. Second, a parsing of every sentence the task sheet flags as difficult. Third, lexical notes on at least ten words, each citing a dictionary and the sense chosen, with alternatives where the context does not decide. Fourth, at least twenty rhetorical notes spread over the three sciences, each giving the term, the feature of the text, the effect you claim and the authority you rely on or the words 'my observation'. Fifth, a summary of the passage in 300 words and a statement of limits in 200 words that says what your analysis does not establish. The work is assessed on accuracy, evidence and restraint, not on praise of the passage." }
+    rubric:
+      - { criterion: "Parsing and lexical accuracy", levels: ["Vowelling and parsing contain many errors; words are glossed without a dictionary", "Mostly correct; some lexical notes lack a source", "Correct vowelling and parsing; every lexical note cites a dictionary", "Correct throughout, with alternatives recorded where the context leaves a word open"] }
+      - { criterion: "Identification of rhetorical features", levels: ["Terms are misapplied or the three sciences are confused", "Common figures are found; the science of meanings is thin", "Features of all three sciences are correctly named and placed", "Correct, complete and discriminating, including cases that fall between two categories"] }
+      - { criterion: "Evidence and attribution", levels: ["Notes assert effects with no textual feature named", "Features are named; sources are rarely given", "Every note names the feature and either an authority or 'my observation'", "As before, and where authorities differ both are reported"] }
+      - { criterion: "Restraint and statement of limits", levels: ["The analysis is used to make claims the text does not support", "Some overclaiming; the statement of limits is general", "Claims match the evidence; the limits are specific to this passage", "Claims are exact, alternatives are kept open, and the limits name what further evidence would be needed"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: definitions and examples of the terms of the three sciences; analysis of unseen sentences and of one unseen passage of verse and one of prose; and a set of claims about a passage to evaluate. It is not timed. It can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: ARB301.O1, weight: 20, demand: analyze }
+      - { outcome: ARB301.O2, weight: 10, demand: remember }
+      - { outcome: ARB301.O3, weight: 10, demand: apply }
+      - { outcome: ARB301.O4, weight: 15, demand: analyze }
+      - { outcome: ARB301.O5, weight: 15, demand: analyze }
+      - { outcome: ARB301.O6, weight: 10, demand: apply }
+      - { outcome: ARB301.O7, weight: 5, demand: understand }
+      - { outcome: ARB301.O8, weight: 10, demand: evaluate }
+      - { outcome: ARB301.O9, weight: 5, demand: create }
+labs: [rhetoric-annotation, arabic-parsing]
+scope_notes:
+  en: >-
+    This course teaches the three sciences of rhetoric in outline and how to apply them to verse and prose. It
+    does not teach prosody, the history of Arabic literature or the poets in depth (ASP511), nor the rhetoric
+    tradition in depth (ASP510). It does not interpret the Qur'an: rhetorical remarks on verses are reported from
+    named scholars, the verses are cited by number, and the learner originates none. A rhetorical observation is
+    not a legal or theological conclusion, and the course draws none. Positions on majaz and on inimitability are
+    reported with attribution and are not ranked.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

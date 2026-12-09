@@ -1,0 +1,274 @@
+id: SSP410
+kind: elective
+track: science-architecture
+elective_index: 1
+title:
+  en: "Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources"
+  ar: "الرياضيات التاريخية: الحساب والجبر والهندسة والمثلثات من مصادرها"
+short:
+  en: Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.
+  ar: حلّ مسائل الخوارزمي وأبي كامل والسموأل وعمر الخيام والكاشي بطرائقهم، مع التحقق من كل نتيجة والفصل بين الطريقة التاريخية وصياغتها الحديثة.
+domain: science
+domains: [science, history]
+year: 4
+semester: 8
+hours: 80
+requires: [SCI301, HIS301]
+concurrent: []
+description:
+  en: >-
+    SCI301 let you reproduce a few famous results. This course makes you a careful worker of historical
+    mathematics across four centuries of texts. Every module has the same discipline: first carry out the
+    procedure as the author states it, in his terms and with his numbers; then restate it in modern notation,
+    labelled as modern; then check the result independently. You begin with the three arithmetics in use (finger
+    reckoning, the astronomers' base sixty and Hindu reckoning on the dust board) and with decimal fractions in
+    al-Uqlidisi. You work al-Khwarizmi's equations and their geometric proofs in full, then the algebra of Abu
+    Kamil with irrational quantities, the arithmetic of polynomials in al-Karaji and al-Samaw'al, and Omar
+    Khayyam's solution of cubic equations by intersecting conics. In geometry you study the Arabic debate on
+    Euclid's parallel postulate and the constructions and measurements of the Banu Musa and Abu l-Wafa'. You
+    build plane trigonometry from chord to sine, follow al-Kashi's great computations, and work through amicable
+    numbers and counting problems. The course ends with transmission to Latin and with the careful weighing of
+    claims about who discovered what.
+why:
+  en: >-
+    This is the first course of the Science and architecture track. SSP510 needs its trigonometry for astronomy
+    and the astrolabe, SSP511 its geometry and conics for optics and machines, and SSP512 its constructions for
+    architectural geometry. The habit it trains, of separating reconstruction from modern restatement, is the
+    boundary the whole track keeps, up to the reproducible experiment of the fourth course.
+outcomes:
+  - { id: SSP410.O1, level: apply, text: { en: "Reproduce documented methods of arithmetic, algebra, geometry and trigonometry step by step as the sources state them, and verify each result by an independent check." } }
+  - { id: SSP410.O2, level: understand, text: { en: "Describe the principal mathematical authors and works from the third/ninth to the ninth/fifteenth century, with dates, and state what each contains according to the texts and to attributed scholarship." } }
+  - { id: SSP410.O3, level: analyze, text: { en: "Separate, in any worked problem, the historical procedure from its modern restatement, and identify what the modern notation adds that the text does not contain." } }
+  - { id: SSP410.O4, level: apply, text: { en: "Compute in the historical number systems (alphabetic numerals, base sixty, decimal fractions) and convert a value correctly between them." } }
+  - { id: SSP410.O5, level: analyze, text: { en: "Analyse a historical proof or construction into its givens, its steps and its unstated assumptions." } }
+  - { id: SSP410.O6, level: evaluate, text: { en: "Evaluate a claim of priority or influence in the history of mathematics against the textual evidence and the positions of named scholars." } }
+  - { id: SSP410.O7, level: understand, text: { en: "Explain how mathematical texts and methods passed between Greek, Sanskrit, Arabic, Persian and Latin, and what the evidence for each passage is." } }
+  - { id: SSP410.O8, level: create, text: { en: "Produce a reproducible reconstruction dossier of one documented method, with worked problems, modern restatement, verification and a statement of what is and is not established." } }
+modules:
+  - n: 1
+    title: { en: "Reading a mathematical text historically", ar: "قراءة النص الرياضي قراءة تاريخية" }
+    summary: { en: "Classical algebra is written in words, without symbols, and its numbers may be written in letters or in base sixty. You learn the three arithmetics a scholar of the fourth/tenth century could choose between, read al-Khwarizmi's opening definitions, and set up the two-column method used all through the course: on the left the author's procedure in his own terms, on the right the modern restatement, clearly marked, with an independent check below." }
+    outcomes: [SSP410.O3, SSP410.O4]
+    practice_minutes: 80
+    practice: { en: "Convert twelve numbers between alphabetic numerals, base sixty and decimal notation; restate four rhetorical sentences of algebra in modern notation and say what the notation added; lay out one worked problem in the two-column form with a check." }
+    primary_source: { en: "The opening of al-Khwarizmi's Kitab al-jabr wa-l-muqabala, where he defines roots, squares and simple numbers, in Arabic with Rosen's translation: the learner restates each definition and marks where modern notation goes beyond the text." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three arithmetics: fingers, base sixty and Hindu numerals", ar: "ثلاثة أنواع من الحساب: اليد والستيني والهندي" }, objectives: ["Describe finger reckoning, the astronomers' base-sixty arithmetic and Hindu reckoning and who used each", "Read and write numbers in alphabetic numerals up to one thousand", "Convert a base-sixty value with two fractional places to a decimal and back"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Root, square and number: al-Khwarizmi's definitions", ar: "الجذر والمال والعدد: تعريفات الخوارزمي" }, objectives: ["Define root, square and simple number as al-Khwarizmi uses the words", "Explain why the unknown square is called by a word meaning wealth or property", "Restate three of his sentences in modern notation and mark the restatement as modern"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reconstruction and restatement: keeping them apart", ar: "إعادة البناء والصياغة الحديثة: الفصل بينهما" }, objectives: ["Distinguish reproducing a historical procedure from translating it into modern notation", "Give two examples of ideas that modern notation suggests but a rhetorical text does not state", "Lay out a worked problem in two labelled columns"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Checking a historical computation", ar: "التحقق من حساب تاريخي" }, objectives: ["Verify a stated result by substitution or by an independent method", "Record rounding and the number of places kept at each step", "Report a discrepancy between the text and the check without silently correcting the text"] }
+  - n: 2
+    title: { en: "Hindu reckoning and decimal fractions", ar: "الحساب الهندي والكسور العشرية" }
+    summary: { en: "The earliest surviving Arabic books on Hindu arithmetic are those of al-Uqlidisi, written in Damascus in 341/952, and of Kushyar ibn Labban. You carry out their procedures for multiplication, division and the extraction of roots as they were done on the dust board, where figures are erased and shifted, and you follow al-Uqlidisi as he adapts them for pen and paper and writes decimal fractions with a mark over the units place." }
+    outcomes: [SSP410.O1, SSP410.O2, SSP410.O4]
+    practice_minutes: 80
+    practice: { en: "Multiply and divide three pairs of numbers by the dust-board procedure, recording each state of the board; halve an odd number five times in al-Uqlidisi's decimal notation; extract two square roots by Kushyar's procedure and check by squaring." }
+    primary_source: { en: "Worked examples from Kushyar ibn Labban's Principles of Hindu Reckoning and from al-Uqlidisi's Kitab al-fusul, in the Levey and Petruck and the Saidan translations: the learner reproduces each state of the board and checks the result." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Place value and the dust board", ar: "المنازل العددية وتخت التراب" }, objectives: ["Explain place value and the use of the zero sign in the Arabic texts", "Describe how the dust board allows figures to be erased and shifted", "Add and subtract two numbers by the dust-board procedure"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Kushyar's multiplication and division", ar: "الضرب والقسمة عند كوشيار" }, objectives: ["Reproduce Kushyar's multiplication of two three-digit numbers state by state", "Reproduce his division with a remainder", "Check both results by the modern algorithm and by casting out nines as the texts do"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Uqlidisi and the decimal fraction", ar: "الإقليدسي والكسر العشري" }, objectives: ["Explain the mark al-Uqlidisi places over the units and what it does", "Halve nineteen five times in his notation and obtain 0.59375", "State the scholarly discussion of his priority in decimal fractions, with attribution"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Extracting a square root on the board", ar: "استخراج الجذر التربيعي على التخت" }, objectives: ["Extract the square root of a five-digit number by Kushyar's procedure", "Express the remainder as a fraction by his rule of approximation", "Compare the approximation with the modern decimal value and state the error"] }
+  - n: 3
+    title: { en: "Al-Khwarizmi's algebra in full", ar: "جبر الخوارزمي كاملًا" }
+    summary: { en: "SCI301 introduced the six types of equation. Here you work the whole first part of the book: the reduction of a problem by restoration and balancing, the rule for each compound type, the geometric demonstrations with their figures, the case that has two solutions and the case that is impossible, and the problems of dividing ten into two parts. A last lesson treats the problems of legacies purely as applied algebra on invented estates; their law belongs to FIQ302." }
+    outcomes: [SSP410.O1, SSP410.O3, SSP410.O5]
+    practice_minutes: 80
+    practice: { en: "Reduce eight word problems to one of the six types by restoration and balancing; solve each by al-Khwarizmi's rule and draw the figure for three; find the two solutions of a problem of the fifth type and show why one stated problem is impossible." }
+    primary_source: { en: "The rules and geometric demonstrations for the three compound types in al-Khwarizmi's Kitab al-jabr wa-l-muqabala, in Arabic with Rosen's translation: the learner redraws each figure and follows the demonstration line by line." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Restoration, balancing and the six types", ar: "الجبر والمقابلة والأنواع الستة" }, objectives: ["Define restoration and balancing as operations on a stated equation", "Reduce a word problem to one of the six types", "Explain why six types are needed when all terms must be positive"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Squares and roots equal numbers: two demonstrations", ar: "أموال وجذور تعدل عددًا: برهانان" }, objectives: ["Solve the problem of a square and ten roots equal to thirty-nine by the rule and obtain three", "Redraw both of al-Khwarizmi's figures and explain each step", "Restate the completion of the square in modern notation, marked as modern"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Two solutions and the impossible case", ar: "حلّان والمسألة المستحيلة" }, objectives: ["Solve a square and twenty-one equal to ten roots and obtain both three and seven", "State the condition al-Khwarizmi gives for the problem to be impossible", "Solve three roots and four equal to a square and obtain four"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Ten divided into two parts, and invented legacies", ar: "العشرة مقسومةً قسمين ووصايا مفترضة" }, objectives: ["Solve three problems of dividing ten into two parts under a stated condition", "Set up one invented legacy problem as a linear equation and solve it", "State that the legal rules behind the legacy problems are outside this course"] }
+  - n: 4
+    title: { en: "Abu Kamil and Thabit ibn Qurra: algebra grows", ar: "أبو كامل وثابت بن قرة: اتساع الجبر" }
+    summary: { en: "Within two generations of al-Khwarizmi, Thabit ibn Qurra tied the rules of algebra to propositions of Euclid, and Abu Kamil of Egypt wrote an algebra that accepts irrational quantities as coefficients and solutions and reckons freely with roots. You work his rules for adding and subtracting roots, a problem on the pentagon, and the problems of his Book of Birds, where one seeks whole-number solutions to two equations in three unknowns." }
+    outcomes: [SSP410.O1, SSP410.O2, SSP410.O5]
+    practice_minutes: 80
+    practice: { en: "Add and subtract four pairs of square roots by Abu Kamil's rule and check numerically; match al-Khwarizmi's three compound rules to the propositions of Euclid that Thabit uses; find all whole-number solutions of two bird problems." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Thabit ibn Qurra: the rules proved from Euclid", ar: "ثابت بن قرة: إثبات القواعد من أقليدس" }, objectives: ["State propositions 5 and 6 of Book II of the Elements", "Show how Thabit uses them to justify the rules for the compound types", "Explain the difference between al-Khwarizmi's figures and a proof from Euclid"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Abu Kamil's reckoning with roots", ar: "حساب الجذور عند أبي كامل" }, objectives: ["State Abu Kamil's rule for the sum and difference of two square roots", "Apply it to the roots of nine and four and obtain five", "Apply it to the roots of eighteen and eight and check the result numerically"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Irrational answers: a problem on the pentagon", ar: "أجوبة صمّاء: مسألة في المخمّس" }, objectives: ["Set up Abu Kamil's relation between the side of a regular pentagon and the diameter of its circle", "Solve the resulting equation and leave the answer as an expression in roots", "Check the answer against a modern decimal value, labelled as modern"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The Book of Birds: a hundred birds for a hundred dirhams", ar: "كتاب الطير: مئة طائر بمئة درهم" }, objectives: ["Set up the problem of ducks, sparrows and hens as two equations in three unknowns", "Find the whole-number solution of nineteen ducks, eighty sparrows and one hen and prove it is the only one", "Count the solutions of a second problem with more kinds of bird"] }
+  - n: 5
+    title: { en: "The arithmetic of polynomials: al-Karaji and al-Samaw'al", ar: "حساب كثيرات الحدود: الكرجي والسموأل" }
+    summary: { en: "Al-Karaji and his successor al-Samaw'al treated expressions in the unknown as numbers are treated in arithmetic. You build al-Samaw'al's table of powers and their reciprocals, apply the rule for multiplying powers, multiply and divide polynomials in his tabular layout, state the rules of signs as he gives them, write out the triangle of binomial coefficients that he credits to al-Karaji, and follow al-Karaji's argument for the sum of the cubes." }
+    outcomes: [SSP410.O1, SSP410.O3, SSP410.O5]
+    practice_minutes: 80
+    practice: { en: "Multiply two polynomials and divide one by another in the tabular layout and check by modern long division; write the binomial triangle to the seventh row and expand one binomial with it; verify the sum of the first ten cubes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Powers of the unknown and their reciprocals", ar: "مراتب المجهول وأجزاؤها" }, objectives: ["Name the powers of the unknown up to the sixth as the texts do", "Build the table of powers and reciprocals and state the rule for multiplying two entries", "Restate the rule as the addition of exponents, marked as modern"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Multiplying and dividing in tables", ar: "الضرب والقسمة في الجداول" }, objectives: ["Multiply two polynomials in al-Samaw'al's tabular layout", "Divide one polynomial by another in the same layout", "State the rules of signs for additive and subtractive quantities as he gives them"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The binomial triangle", ar: "مثلث معاملات ذات الحدّين" }, objectives: ["Write the triangle of coefficients to the seventh row by the rule of adding neighbours", "Expand a binomial to the fourth power using the triangle", "Report al-Samaw'al's attribution of the table to al-Karaji and why that matters for dating"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The sum of the cubes: is it a proof by induction?", ar: "مجموع المكعبات: هل هو برهان بالاستقراء الرياضي؟" }, objectives: ["Verify that the sum of the first ten cubes is the square of fifty-five", "Follow al-Karaji's argument by gnomons from ten down to one", "Evaluate the claim that the argument is a proof by induction, stating what it has and what it lacks"] }
+  - n: 6
+    title: { en: "Omar Khayyam and the cubic", ar: "عمر الخيام ومعادلات الدرجة الثالثة" }
+    summary: { en: "Khayyam classified all equations up to the third degree into twenty-five types and solved those that are properly cubic by the intersection of conic sections, saying plainly that a solution in numbers had not been found. You study the classification, read his solution of a cube and sides equal to a number, construct it and measure the root, and consider Sharaf al-Din al-Tusi's later work on when such equations have solutions, with the disagreement of modern scholars over how to read it." }
+    outcomes: [SSP410.O1, SSP410.O3, SSP410.O5, SSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Sort ten equations into Khayyam's types; construct the parabola and the circle for one cubic and measure the root; confirm by modern algebra, labelled as modern, that the abscissa of the intersection satisfies the equation, and check with a numerical example whose root is two." }
+    primary_source: { en: "Khayyam's solution of a cube and sides equal to a number from his treatise on the demonstrations of problems of algebra, in Kasir's translation with the Arabic terms: the learner reproduces the construction and follows the proof." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Twenty-five types of equation", ar: "خمسة وعشرون نوعًا من المعادلات" }, objectives: ["Explain how Khayyam arrives at twenty-five types", "Identify which types he reduces to earlier ones and which need conic sections", "Report his statement that a solution of the cubic in numbers had not been found"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A cube and sides equal to a number", ar: "مكعب وأضلاع تعدل عددًا" }, objectives: ["State the givens of the construction: a parabola and a semicircle", "Follow Khayyam's proof that the intersection gives the side sought", "Explain why he treats the number as a solid so that all terms are of the same kind"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Constructing the solution and measuring the root", ar: "إنشاء الحل وقياس الجذر" }, objectives: ["Construct the parabola and the circle for the equation of a cube and four sides equal to sixteen", "Measure the root on the drawing and compare it with the exact value two", "Derive the equation from the two curves in modern notation, marked as modern"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Sharaf al-Din al-Tusi and how to read him", ar: "شرف الدين الطوسي وكيف يُقرأ" }, objectives: ["Describe what Sharaf al-Din's treatise does with the conditions for a solution", "State Rashed's interpretation and Hogendijk's alternative and attribute each", "Explain why reading a later concept into an earlier text is a risk in this field"] }
+  - n: 7
+    title: { en: "Euclid in Arabic and the parallel postulate", ar: "أقليدس بالعربية ومصادرة التوازي" }
+    summary: { en: "The Elements was translated into Arabic more than once and studied critically. Its fifth postulate drew a long series of attempted proofs. You read Khayyam's attempt, with the quadrilateral that has two equal sides perpendicular to the base and the three hypotheses about its upper angles, and Nasir al-Din al-Tusi's, find the assumption each one makes, and then learn, as modern mathematics clearly marked, what later geometry made of the three hypotheses." }
+    outcomes: [SSP410.O2, SSP410.O5, SSP410.O6, SSP410.O7]
+    practice_minutes: 80
+    practice: { en: "State the fifth postulate and two statements equivalent to it; find the unstated assumption in three attempted proofs; set out the three hypotheses about the quadrilateral and match each, in a column marked modern, to a geometry." }
+    primary_source: { en: "Khayyam's argument on the quadrilateral from his commentary on the difficulties in the postulates of Euclid, in English translation with the Arabic terms: the learner lists the givens and locates the principle he adds." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Arabic Elements", ar: "كتاب الأصول بالعربية" }, objectives: ["Name the translations of al-Hajjaj and of Ishaq ibn Hunayn revised by Thabit", "State the five postulates of Book I", "Explain why the fifth was thought to need proof"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Khayyam's quadrilateral", ar: "ذو الأضلاع الأربعة عند الخيام" }, objectives: ["Construct the quadrilateral with two equal perpendicular sides", "State the three hypotheses about its upper angles", "Identify the principle Khayyam adds in order to reject two of them"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Finding the hidden assumption", ar: "البحث عن الفرضية المضمرة" }, objectives: ["Analyse an attempted proof by Ibn al-Haytham that uses motion", "Analyse an attempted proof by Nasir al-Din al-Tusi", "Show that each assumption is equivalent to the postulate it was meant to prove"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "From Maragha to Saccheri, and what modern geometry says", ar: "من مراغة إلى ساكيري وما تقوله الهندسة الحديثة" }, objectives: ["Describe the Rome printing of 1594 of a version of the Elements attributed to al-Tusi and its use by Wallis and Saccheri", "State, as modern mathematics, which geometries correspond to the three hypotheses", "Distinguish what the Arabic authors proved from what later geometry showed"] }
+  - n: 8
+    title: { en: "Measurement and construction: the Banu Musa and Abu l-Wafa'", ar: "المساحة والإنشاء الهندسي: بنو موسى وأبو الوفاء" }
+    summary: { en: "Two traditions of practical geometry. The Banu Musa wrote on the measurement of plane and spherical figures, giving the rule for the circle, the bounds for the ratio of circumference to diameter, and a proof of the rule for the area of a triangle from its sides. Abu l-Wafa' wrote for craftsmen, with constructions by a compass of fixed opening and exact dissections of squares, and he corrected the workshop methods that were only approximate." }
+    outcomes: [SSP410.O1, SSP410.O5]
+    practice_minutes: 80
+    practice: { en: "Compute the area of the triangle with sides thirteen, fourteen and fifteen by the rule of the three sides and check by base and height; carry out three constructions with a fixed compass opening; test an approximate workshop dissection and measure its error." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Banu Musa on the circle and the triangle", ar: "بنو موسى في الدائرة والمثلث" }, objectives: ["State their rule for the area of the circle as radius times half the circumference", "State the two bounds they give for the ratio of circumference to diameter", "Compute the area of the 13, 14, 15 triangle by the rule of the three sides and obtain 84"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Constructions with one opening of the compass", ar: "إنشاءات بفتحة واحدة للفرجار" }, objectives: ["Erect a perpendicular at the end of a segment with a fixed compass opening", "Construct an equilateral triangle and a square on a given side with the same opening", "Explain why a craftsman would prefer a fixed opening"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Three squares into one: Abu l-Wafa' corrects the craftsmen", ar: "ثلاثة مربعات في مربع واحد: أبو الوفاء يصحّح الصنّاع" }, objectives: ["Carry out Abu l-Wafa's exact dissection of three equal squares into one", "Verify the side of the large square by computation", "Test an approximate method he criticises and measure its error"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Thabit ibn Qurra on the theorem of Pythagoras", ar: "ثابت بن قرة ونظرية فيثاغورس" }, objectives: ["Follow Thabit's proof of the theorem by cutting and moving pieces", "State his generalisation of the theorem to any triangle", "Check the generalisation numerically on one triangle"] }
+  - n: 9
+    title: { en: "From chord to sine: plane trigonometry", ar: "من الوتر إلى الجيب: حساب المثلثات المستوية" }
+    summary: { en: "Greek astronomy computed with chords; Indian astronomy with the half-chord, which became the Arabic jayb and the Latin sinus. You compute with a radius of sixty as the tables do, define the functions that came from the shadows of a gnomon, work the sine rule for plane triangles, and study Nasir al-Din al-Tusi's treatise on the sector figure, the first to treat trigonometry as a subject of its own. The trigonometry of the sphere is taken up in SSP510." }
+    outcomes: [SSP410.O1, SSP410.O2, SSP410.O4, SSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Convert six chords to sines and back with a radius of sixty; compute tangent and cotangent as shadow lengths for four altitudes; solve three plane triangles by the sine rule in the historical form and check with a modern calculator." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Chord, half-chord and the word sine", ar: "الوتر ونصف الوتر وكلمة الجيب" }, objectives: ["State the relation between the chord of an arc and the sine of half the arc", "Compute with a radius of sixty and convert to the modern sine", "Explain how the Sanskrit word became jayb in Arabic and sinus in Latin"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Shadows: tangent and cotangent", ar: "الظلال: الظل وظل التمام" }, objectives: ["Define the horizontal and the reversed shadow of a gnomon", "Compute the shadow of a gnomon of twelve digits for four solar altitudes", "Relate the two shadows to the modern tangent and cotangent, marked as modern"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The sine rule and the solving of triangles", ar: "قاعدة الجيوب وحلّ المثلثات" }, objectives: ["State the sine rule for plane triangles as al-Tusi gives it", "Solve three triangles from two angles and a side", "Report the dispute over priority for the sine rule as al-Biruni records it"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Al-Tusi's treatise on the sector figure", ar: "كتاب الشكل القطّاع للطوسي" }, objectives: ["Describe the plan of the treatise in five books", "Explain what the sector figure is and why it was the older tool", "State why the treatise is regarded as the first independent work on trigonometry"] }
+  - n: 10
+    title: { en: "Al-Kashi and the art of calculation", ar: "الكاشي وفنّ الحساب" }
+    summary: { en: "Al-Kashi worked at Ulugh Beg's observatory in Samarqand and wrote the Key to Arithmetic in 830/1427. You survey its five books, use decimal fractions as he sets them out beside base sixty, extract a fifth root by his procedure, apply the rule of double false position, and study his two famous computations: the ratio of circumference to diameter correct to sixteen decimal places, and the sine of one degree found by iterating on a cubic equation." }
+    outcomes: [SSP410.O1, SSP410.O3, SSP410.O4]
+    practice_minutes: 80
+    practice: { en: "Convert al-Kashi's base-sixty value for twice the ratio of circumference to diameter into decimals to ten places; verify his fifth root by raising 536 to the fifth power; run four steps of his iteration for the sine of one degree and compare with the modern value." }
+    primary_source: { en: "Al-Kashi's worked extraction of the fifth root of 44,240,899,506,197 from the Miftah al-hisab, in Arabic with a translation: the learner follows the layout and verifies the whole part and the remainder." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Key to Arithmetic: plan and decimal fractions", ar: "مفتاح الحساب: خطته والكسور العشرية" }, objectives: ["Describe the five books of the Miftah al-hisab", "Write a number with decimal fractions as al-Kashi does and convert it to base sixty", "Compare his systematic use of decimal fractions with al-Uqlidisi's earlier use"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A fifth root", ar: "استخراج الجذر الخامس" }, objectives: ["Follow the layout of al-Kashi's extraction of the fifth root of a fourteen-digit number", "Verify that 536 to the fifth power leaves a remainder of 21", "Apply his rule for the fractional part and state it as an approximation"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Circumference and diameter to sixteen places", ar: "نسبة المحيط إلى القطر بستة عشر رقمًا عشريًا" }, objectives: ["Explain al-Kashi's method of inscribed and circumscribed polygons with repeated doubling", "Convert his base-sixty result to decimals", "State how he chose the number of sides from the accuracy he wanted"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The sine of one degree by iteration, and double false position", ar: "جيب الدرجة الواحدة بالتكرار وحساب الخطأين" }, objectives: ["Set up the cubic relation between the sine of three degrees and the sine of one degree", "Run four steps of the iteration and compare with the modern value", "Solve one linear problem by double false position and check it"] }
+  - n: 11
+    title: { en: "Numbers and counting", ar: "الأعداد والعدّ" }
+    summary: { en: "Beside reckoning and algebra there was a tradition of the properties of numbers. You state and apply Thabit ibn Qurra's rule for amicable numbers and follow its later use by Kamal al-Din al-Farisi, construct magic squares by the classical procedures as mathematics only, and work the counting problems of Ibn Mun'im and Ibn al-Banna', where the arithmetical triangle reappears as a tool for counting combinations." }
+    outcomes: [SSP410.O1, SSP410.O2, SSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Verify that 220 and 284 are amicable by summing proper divisors; apply Thabit's rule to produce the pair 17,296 and 18,416 and check the primality it requires; construct magic squares of order three and five; count the combinations in three problems by Ibn al-Banna's rule." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Thabit's rule for amicable numbers", ar: "قاعدة ثابت في الأعداد المتحابة" }, objectives: ["Define amicable numbers and verify the pair 220 and 284", "State Thabit's rule and the three primes it requires", "Apply the rule to obtain the pair 17,296 and 18,416"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Al-Farisi: factors and divisors", ar: "الفارسي: العوامل والقواسم" }, objectives: ["Describe al-Farisi's treatment of the factorisation of a number and its divisors", "Use factorisation to compute the sum of the divisors of two numbers", "Report the later rediscovery of the same pair in Europe and state what that does and does not show"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Magic squares as mathematics", ar: "الأوفاق من جهة الرياضيات" }, objectives: ["Construct a magic square of order three and state its constant", "Construct a magic square of order five by a classical procedure", "Verify rows, columns and diagonals and state that the course treats the squares as mathematics only"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Counting combinations: Ibn Mun'im and Ibn al-Banna'", ar: "عدّ التوافيق: ابن منعم وابن البنّاء" }, objectives: ["Reproduce Ibn Mun'im's table for counting tassels of several colours", "State Ibn al-Banna's rule for the number of combinations", "Count the combinations of three, four and five things out of ten and check against the triangle"] }
+  - n: 12
+    title: { en: "Notation, transmission and the weighing of claims", ar: "الترميز والانتقال ووزن الدعاوى" }
+    summary: { en: "In the Islamic West a symbolic notation for algebra developed, seen in al-Qalasadi. In the twelfth century Latin translators carried al-Khwarizmi's arithmetic and algebra into Europe, and Fibonacci drew on Abu Kamil. You read a line of the western notation, trace two transmissions with their evidence, and learn to weigh statements about who was first. The module ends with the planning of your reconstruction dossier and a review." }
+    outcomes: [SSP410.O6, SSP410.O7, SSP410.O8]
+    practice_minutes: 80
+    practice: { en: "Transcribe two equations from the western notation into words and into modern symbols; rewrite four popular claims of priority as careful statements with evidence; draft the plan of your dossier and complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The notation of the Islamic West", ar: "الترميز الجبري في الغرب الإسلامي" }, objectives: ["Identify the signs for the unknown, the square, the cube and equality in al-Qalasadi", "Read two equations written in this notation", "Explain why scholars hesitate to call it a full symbolic algebra"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Into Latin: translators and Fibonacci", ar: "إلى اللاتينية: المترجمون وفيبوناتشي" }, objectives: ["Name Robert of Chester and Gerard of Cremona and what each translated", "Explain how the name of al-Khwarizmi became the word algorithm", "Identify problems in the Liber abaci that match problems of Abu Kamil"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Who was first? Weighing claims of priority", ar: "من السابق؟ وزن دعاوى الأسبقية" }, objectives: ["Distinguish first known use, independent discovery and documented transmission", "Rewrite four popular claims as careful statements with their evidence", "State what would have to be found to change each statement"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the dossier, and review", ar: "تخطيط الملف والمراجعة" }, objectives: ["Choose a documented method and three problems to reproduce", "Plan the verification of each result", "Recall the authors, dates and methods of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Khwarizmi (d. c. 235/850), al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala. Arabic and English: The Algebra of Mohammed ben Musa, ed. and trans. Frederic Rosen (London: Oriental Translation Fund, 1831).", note: { en: "The base text of modules 1 and 3. The lessons give the Arabic with support." } }
+  - { id: r2, kind: primary, access: library, cite: "'Umar al-Khayyam (d. c. 526/1131), Risala fi l-barahin 'ala masa'il al-jabr wa-l-muqabala. English: The Algebra of Omar Khayyam, trans. Daoud S. Kasir (Columbia University, 1931).", note: { en: "The treatise on cubic equations, read in module 6." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Uqlidisi (fl. 341/952), Kitab al-fusul fi l-hisab al-hindi. English: The Arithmetic of al-Uqlidisi, trans. A. S. Saidan (Reidel, 1978).", note: { en: "The earliest surviving Arabic arithmetic with decimal fractions, used in module 2." } }
+  - { id: r4, kind: primary, access: library, cite: "Kushyar ibn Labban (fl. c. 390/1000), Kitab fi usul hisab al-hind. English: Principles of Hindu Reckoning, trans. Martin Levey and Marvin Petruck (University of Wisconsin Press, 1965).", note: { en: "Dust-board procedures worked state by state in module 2." } }
+  - { id: r5, kind: primary, access: library, cite: "Abu Kamil (d. c. 318/930), Kitab al-jabr wa-l-muqabala, and Kitab al-tayr. English of the former from the Hebrew version: The Algebra of Abu Kamil, trans. Martin Levey (University of Wisconsin Press, 1966).", note: { en: "The source of the rules for roots and of the bird problems in module 4. The lessons reproduce what is needed." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Samaw'al (d. c. 570/1175), al-Bahir fi l-jabr, ed. Salah Ahmad and Roshdi Rashed (Damascus, 1972).", note: { en: "The arithmetic of polynomials and the binomial table, used in module 5." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Euclid, The Thirteen Books of the Elements, trans. Thomas L. Heath, 3 vols (Cambridge University Press, 1908).", note: { en: "The reference text for the propositions cited in modules 4, 7 and 8." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Kashi (d. 832/1429), Miftah al-hisab. English: Al-Kashi's Miftah al-Hisab: Translation and Commentary, trans. Nuh Aydin and Lakhdar Hammoudi (Birkhauser, from 2019).", note: { en: "The Key to Arithmetic. The fifth root and the plan of the work are studied in module 10." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "Nasir al-Din al-Tusi (d. 672/1274), Kitab al-shakl al-qatta'. Arabic and French: Traite du quadrilatere, ed. and trans. Alexandre Caratheodory (Constantinople, 1891).", note: { en: "The treatise on the sector figure, described and sampled in module 9." } }
+  - { id: r10, kind: primary, access: onsite, cite: "Abu l-Wafa' al-Buzjani (d. 388/998), Kitab fi ma yahtaju ilayhi al-sani' min a'mal al-handasa.", note: { en: "Geometric constructions for craftsmen. Selected constructions are reproduced in module 8 and taken further in SSP512." } }
+  - { id: r11, kind: primary, access: library, cite: "Victor J. Katz (ed.), The Mathematics of Egypt, Mesopotamia, China, India, and Islam: A Sourcebook (Princeton University Press, 2007).", note: { en: "The chapter on Islam, edited by J. L. Berggren, gives translated extracts for most modules." } }
+  - { id: r12, kind: secondary, access: purchase, cite: "J. L. Berggren, Episodes in the Mathematics of Medieval Islam (Springer, 1986; 2nd ed. 2016).", note: { en: "The main companion to the course, with worked examples close to the texts." } }
+  - { id: r13, kind: secondary, access: library, cite: "Roshdi Rashed, The Development of Arabic Mathematics: Between Arithmetic and Algebra, trans. A. F. W. Armstrong (Kluwer, 1994).", note: { en: "Studies of al-Karaji, al-Samaw'al and Sharaf al-Din al-Tusi. One side of the debate in module 6." } }
+  - { id: r14, kind: secondary, access: library, cite: "J. P. Hogendijk, 'Sharaf al-Din al-Tusi on the Number of Positive Roots of Cubic Equations', Historia Mathematica 16 (1989).", note: { en: "The other side of the debate in module 6." } }
+  - { id: r15, kind: secondary, access: library, cite: "Jeffrey A. Oaks and Haitham M. Alkhateeb, 'Simplifying Equations in Arabic Algebra', Historia Mathematica 34 (2007).", note: { en: "On what restoration and balancing meant to those who used them. Used in modules 1 and 3." } }
+  - { id: r16, kind: secondary, access: library, cite: "Glen Van Brummelen, The Mathematics of the Heavens and the Earth: The Early History of Trigonometry (Princeton University Press, 2009).", note: { en: "The standard history of trigonometry. Used in module 9 and again in SSP510." } }
+  - { id: r17, kind: primary, access: library, cite: "Leonardo of Pisa (Fibonacci), Liber abaci (1202). English: Fibonacci's Liber Abaci, trans. L. E. Sigler (Springer, 2002).", note: { en: "Used in module 12 to trace problems taken from the Arabic tradition." } }
+  - { id: r18, kind: reference, access: library, cite: "Roshdi Rashed (ed.), Encyclopedia of the History of Arabic Science, 3 vols (Routledge, 1996).", note: { en: "Survey chapters on numeration, algebra, geometry, trigonometry and combinatorics." } }
+terms:
+  - { term: "hisab", ar: "الحساب", gloss: { en: "Reckoning; arithmetic as a practical art." } }
+  - { term: "hisab al-hind", ar: "حساب الهند", gloss: { en: "Hindu reckoning: arithmetic with nine figures and a zero in place value." } }
+  - { term: "takht", ar: "التخت", gloss: { en: "The dust board on which figures were written, erased and shifted." } }
+  - { term: "hisab al-yad", ar: "حساب اليد", gloss: { en: "Finger reckoning, the mental arithmetic of scribes and merchants." } }
+  - { term: "hisab al-jummal", ar: "حساب الجُمَّل", gloss: { en: "The use of the letters of the alphabet as numerals." } }
+  - { term: "sittini", ar: "الستيني", gloss: { en: "Base sixty, the arithmetic of the astronomers." } }
+  - { term: "kasr 'ushri", ar: "الكسر العشري", gloss: { en: "A decimal fraction, written with tenths, hundredths and so on in place value." } }
+  - { term: "al-jabr", ar: "الجبر", gloss: { en: "Restoration: removing a subtracted term by adding it to both sides; later the name of the whole art." } }
+  - { term: "al-muqabala", ar: "المقابلة", gloss: { en: "Balancing: cancelling like terms on the two sides of an equation." } }
+  - { term: "shay'", ar: "الشيء", gloss: { en: "The thing: the unknown quantity." } }
+  - { term: "jidhr", ar: "الجذر", gloss: { en: "Root: the unknown when its square is in question." } }
+  - { term: "mal", ar: "المال", gloss: { en: "Wealth or property: the square of the unknown." } }
+  - { term: "ka'b", ar: "الكعب", gloss: { en: "Cube: the third power of the unknown." } }
+  - { term: "mu'adala", ar: "المعادلة", gloss: { en: "An equation: a statement that two quantities are equal." } }
+  - { term: "asamm", ar: "الأصمّ", gloss: { en: "Deaf, that is surd: an irrational quantity." } }
+  - { term: "muntaq", ar: "المُنطَق", gloss: { en: "Expressible, that is rational." } }
+  - { term: "hisab al-khata'ayn", ar: "حساب الخطأين", gloss: { en: "Double false position: solving a linear problem from two wrong guesses." } }
+  - { term: "mu'amalat", ar: "المعاملات", gloss: { en: "Commercial arithmetic, especially the rule of three." } }
+  - { term: "misaha", ar: "المساحة", gloss: { en: "Mensuration: the measurement of lengths, areas and volumes." } }
+  - { term: "handasa", ar: "الهندسة", gloss: { en: "Geometry, the science of figures and magnitudes." } }
+  - { term: "musadara", ar: "المصادرة", gloss: { en: "A postulate: a statement assumed without proof at the start of a science." } }
+  - { term: "burhan", ar: "البرهان", gloss: { en: "A demonstration or proof." } }
+  - { term: "qat' makhruti", ar: "القطع المخروطي", gloss: { en: "A conic section: the curve made by cutting a cone with a plane." } }
+  - { term: "qat' mukafi'", ar: "القطع المكافئ", gloss: { en: "The parabola, one of the three conic sections." } }
+  - { term: "watar", ar: "الوتر", gloss: { en: "The chord of an arc." } }
+  - { term: "jayb", ar: "الجيب", gloss: { en: "The sine, originally the half-chord of the doubled arc for a given radius." } }
+  - { term: "zill", ar: "الظلّ", gloss: { en: "Shadow: the tangent or cotangent, from the shadow of a gnomon." } }
+  - { term: "al-shakl al-qatta'", ar: "الشكل القطّاع", gloss: { en: "The sector figure: the theorem of Menelaus, the older tool of spherical computation." } }
+  - { term: "a'dad mutahabba", ar: "الأعداد المتحابّة", gloss: { en: "Amicable numbers: two numbers each equal to the sum of the other's proper divisors." } }
+  - { term: "wafq", ar: "الوفق", gloss: { en: "A magic square, treated here only as a mathematical object." } }
+  - { term: "rhetorical algebra", gloss: { en: "Algebra written out wholly in words, without symbols." } }
+  - { term: "reconstruction", gloss: { en: "Carrying out a historical procedure as its source states it, before any modern restatement." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with worked problems that are checked step by step, each with a known result. Every module ends with a mixed set in which at least one problem must be laid out in the two-column form. Nothing is timed and everything can be repeated; later attempts draw different numbers." }
+  authentic:
+    title: { en: "A reconstruction dossier of one documented method" }
+    minutes: 300
+    brief: { en: "Choose one method studied in this course: a dust-board procedure, a rule of al-Khwarizmi with its figure, Abu Kamil's reckoning with roots, al-Samaw'al's division of polynomials, Khayyam's solution of a cubic, a construction of Abu l-Wafa', the sine rule, or a computation of al-Kashi. Name the source, the edition and the translation you used. Reproduce three problems by the method, step by step, in the author's terms. Beside each, in a column marked modern, restate it in present-day notation, and below each give an independent check. Then write 600 to 800 words on what the method does, what the modern restatement adds that the text does not contain, and one claim often made about the method's originality, weighed against the evidence with scholars named. Another reader must be able to repeat every step from your dossier alone." }
+    rubric:
+      - { criterion: "Fidelity of the reconstruction", levels: ["The problems are solved by modern methods only", "The historical steps are followed in part, with gaps", "All three problems follow the source's procedure step by step", "As before, with the author's terms and layout kept and each departure noted"] }
+      - { criterion: "Separation of historical and modern", levels: ["Historical and modern are mixed without labels", "A modern restatement is given but not clearly marked", "Reconstruction and restatement are separate and labelled throughout", "As before, and what the notation adds is identified precisely"] }
+      - { criterion: "Verification", levels: ["No checks are given", "Checks are given for some results", "Every result has an independent check", "Every result is checked and rounding or approximation error is quantified"] }
+      - { criterion: "Weighing of a claim", levels: ["A popular claim is repeated without evidence", "Evidence is mentioned but scholars are not named", "The claim is weighed against the text with scholars named", "The claim is weighed fairly and what would change the judgment is stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of authors, works, dates and terms; six problems to be worked by a named historical method with a modern restatement and a check; and one extended answer weighing a claim of priority or influence. It is not timed and can be retaken after review with different numbers." }
+    blueprint:
+      - { outcome: SSP410.O1, weight: 25, demand: apply }
+      - { outcome: SSP410.O2, weight: 10, demand: understand }
+      - { outcome: SSP410.O3, weight: 15, demand: analyze }
+      - { outcome: SSP410.O4, weight: 10, demand: apply }
+      - { outcome: SSP410.O5, weight: 15, demand: analyze }
+      - { outcome: SSP410.O6, weight: 10, demand: evaluate }
+      - { outcome: SSP410.O7, weight: 5, demand: understand }
+      - { outcome: SSP410.O8, weight: 10, demand: create }
+labs: [science-lab, geometric-design]
+scope_notes:
+  en: >-
+    This course reconstructs documented historical methods and checks them. It keeps historical reconstruction
+    apart from modern mathematics and says which is which at every step: a modern restatement is always labelled
+    and is never attributed to the historical author. It makes no claim of priority that the texts and named
+    scholarship do not support. Problems of legacies are worked as algebra on invented estates only; the law of
+    inheritance belongs to FIQ302 and no ruling is given. Magic squares are treated as mathematics, with no
+    attention to their other uses. The course is not a modern mathematics course and assumes only the
+    mathematics of SCI301 and its bridge unit.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

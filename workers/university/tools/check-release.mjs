@@ -1,0 +1,105 @@
+// Verifies a packed release of the open-learning programme before anything is published, and again after it has been
+// read back from the bucket. Plain Node, no install, so the deploy workflow runs it on a downloaded artifact.
+//
+//   node workers/university/tools/check-release.mjs <release dir> [--expect-commit <sha>] [--expect-target <release|preview>] [--allow-dirty]
+//
+// It fails if: the manifest is missing or of another format; a listed file is missing or has another size or SHA-256;
+// a file is present that the manifest does not list; the root page, the 404 page or a language's home page is missing;
+// a headers file or a source map is in the release; a page loads a script, stylesheet, font or picture from another
+// origin, carries an event-handler attribute, or runs an inline script the manifest does not name; a page says it is
+// of another kind of build than the manifest; a preview page lacks its noindex tag; the release was built from another
+// commit, or from uncommitted changes.
+import { createHash } from "node:crypto";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { join, relative, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { MANIFEST, RELEASE_ID } from "../src/route.js";
+import { FORMAT, inlineScripts, releaseIdOf, scriptHash } from "./pack.mjs";
+
+const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
+const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
+
+/** Returns { manifest, problems }. */
+export function checkRelease(dir, { expectCommit = null, expectTarget = null, allowDirty = false } = {}) {
+  const problems = [];
+  if (!existsSync(join(dir, MANIFEST))) return { manifest: null, problems: [`${MANIFEST} is missing: pack the build first (workers/university/tools/pack.mjs)`] };
+  const manifest = JSON.parse(readFileSync(join(dir, MANIFEST), "utf8"));
+  if (manifest.format !== FORMAT || manifest.version !== 1) problems.push(`${MANIFEST} is ${manifest.format} version ${manifest.version}, not ${FORMAT} version 1`);
+  if (manifest.target !== "release" && manifest.target !== "preview") problems.push(`the manifest's target is "${manifest.target}"`);
+  if (expectTarget && manifest.target !== expectTarget) problems.push(`this is a ${manifest.target} build, not a ${expectTarget} build`);
+  if (expectCommit && manifest.commit !== expectCommit) problems.push(`the release was built from ${manifest.commit}, not from ${expectCommit}`);
+  if (manifest.dirty && !allowDirty) problems.push("the release was built from a tree with uncommitted changes");
+  if (!RELEASE_ID.test(releaseIdOf(manifest))) problems.push(`the manifest gives no usable commit and date (release id "${releaseIdOf(manifest)}")`);
+
+  const onDisk = new Set(walk(dir).map((f) => relative(dir, f).split("\\").join("/")));
+  onDisk.delete(MANIFEST);
+  let bytes = 0;
+  for (const f of manifest.files ?? []) {
+    if (!onDisk.delete(f.path)) {
+      problems.push(`${f.path} is in the manifest and not in the folder`);
+      continue;
+    }
+    const body = readFileSync(join(dir, f.path));
+    bytes += body.length;
+    if (statSync(join(dir, f.path)).size !== f.bytes) problems.push(`${f.path} is ${body.length} bytes, the manifest says ${f.bytes}`);
+    if (createHash("sha256").update(body).digest("hex") !== f.sha256) problems.push(`${f.path} does not match its SHA-256`);
+    if (/\.map$/.test(f.path)) problems.push(`${f.path} is a source map`);
+    // The host decides a file's type from its name, and the publisher uploads by kind of file.
+    if (!/\/?[^/]+\.[A-Za-z0-9]+$/.test(f.path)) problems.push(`${f.path} has no file extension`);
+    if (f.path === "_headers" || f.path === "_redirects") problems.push(`${f.path}: a release carries no headers or redirects file, the host decides them`);
+  }
+  for (const extra of onDisk) problems.push(`${extra} is in the folder and not in the manifest`);
+  if (bytes !== manifest.totalBytes) problems.push(`the files add up to ${bytes} bytes, the manifest says ${manifest.totalBytes}`);
+
+  const listed = new Set((manifest.files ?? []).map((f) => f.path));
+  for (const need of ["index.html", "404.html", ...LANGS.map((l) => `${l}/index.html`)]) if (!listed.has(need)) problems.push(`${need} is missing`);
+  const allowed = new Set(Array.isArray(manifest.scriptHashes) ? manifest.scriptHashes : []);
+  const used = new Set();
+  let pages = 0;
+  for (const path of listed) {
+    if (!path.endsWith(".html") || !existsSync(join(dir, path))) continue;
+    pages += 1;
+    const html = readFileSync(join(dir, path), "utf8");
+    // What a page loads (not where its links go): scripts, stylesheets, icons, pictures, frames.
+    for (const m of html.matchAll(/<(script|link|img|source|iframe|embed|object)\b[^>]*?\b(src|href|srcset|data)\s*=\s*"([^"]*)"/gi)) {
+      const tag = m[1].toLowerCase();
+      // <link rel="canonical"> and <link rel="alternate"> name addresses; they load nothing.
+      if (tag === "link" && /\brel\s*=\s*"(canonical|alternate)"/i.test(m[0])) continue;
+      if (/^(?:[a-z]+:)?\/\//i.test(m[3])) problems.push(`${path} loads ${m[3]} from another origin`);
+    }
+    if (/<(iframe|embed|object)\b/i.test(html)) problems.push(`${path} embeds a frame or object`);
+    if (/\son[a-z]+\s*=\s*["']/i.test(html.replace(/<script[\s\S]*?<\/script>/gi, ""))) problems.push(`${path} has an event-handler attribute, which the content security policy refuses`);
+    for (const s of inlineScripts(html)) {
+      const h = scriptHash(s);
+      used.add(h);
+      if (!allowed.has(h)) problems.push(`${path} runs an inline script the manifest does not name (${h.slice(0, 20)}…)`);
+    }
+    const kind = (html.match(/<html[^>]*\bdata-target="([a-z]+)"/) ?? [])[1];
+    if (kind && kind !== manifest.target) problems.push(`${path} says it is a ${kind} build, the manifest says ${manifest.target}`);
+    if (manifest.target === "preview" && path !== "404.html" && !/<meta name="robots" content="noindex/.test(html)) problems.push(`${path} is a preview page without its noindex tag`);
+  }
+  for (const h of allowed) if (!used.has(h)) problems.push(`the manifest allows an inline script no page runs (${h.slice(0, 20)}…)`);
+  if (pages !== manifest.pages) problems.push(`the release has ${pages} pages, the manifest says ${manifest.pages}`);
+  return { manifest, problems };
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+  const arg = (name) => {
+    const i = process.argv.indexOf(`--${name}`);
+    return i > 0 ? process.argv[i + 1] : null;
+  };
+  const dir = process.argv[2] && !process.argv[2].startsWith("--") ? resolve(process.argv[2]) : null;
+  if (!dir) {
+    console.error("usage: node workers/university/tools/check-release.mjs <release dir> [--expect-commit <sha>] [--expect-target <release|preview>] [--allow-dirty]");
+    process.exit(2);
+  }
+  const { manifest, problems } = checkRelease(dir, { expectCommit: arg("expect-commit"), expectTarget: arg("expect-target"), allowDirty: process.argv.includes("--allow-dirty") });
+  if (manifest) console.log(`Open Islamic Education ${manifest.target} ${releaseIdOf(manifest)}: ${manifest.files?.length ?? 0} files, ${manifest.pages} pages, ${((manifest.totalBytes ?? 0) / 1048576).toFixed(2)} MB`);
+  if (problems.length) {
+    for (const p of problems.slice(0, 50)) console.error(`PROBLEM  ${p}`);
+    if (problems.length > 50) console.error(`… and ${problems.length - 50} more`);
+    console.error(`${problems.length} problem${problems.length === 1 ? "" : "s"}: do not publish this release`);
+    process.exit(1);
+  }
+  console.log("the release matches its manifest");
+}

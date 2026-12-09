@@ -1,0 +1,275 @@
+id: HAD301
+kind: core
+title:
+  en: "Hadith IV: takhrij and variant reports"
+  ar: "الحديث ٤: التخريج واختلاف الروايات"
+short:
+  en: Trace a report through the collections, draw its chains as a tree, set its wordings side by side, and report what named scholars said of it.
+  ar: تتبّع الحديث في مصادره، ورسم أسانيده شجرةً، ومقابلة ألفاظه، ونقل أحكام العلماء عليه بنصوصها.
+domain: hadith
+domains: [hadith, arabic]
+year: 3
+semester: 5
+hours: 80
+requires: [HAD202, ARB202]
+concurrent: []
+description:
+  en: >-
+    Takhrij is the craft of finding where a report is recorded and with which chains. In this course you learn it
+    by doing it, in Arabic. You start with what a finished takhrij looks like and with the map of the sources:
+    which kinds of book record reports with their compilers' own chains and which only point to others. You then
+    learn the classical ways of searching, one at a time: by the opening words, by a rare word through the
+    Concordance, by the Companion through the musnads and al-Mizzi's Tuhfat al-ashraf, by subject, and by a
+    feature of the chain or text. You learn what digital search adds and where it misleads. With the references
+    in hand you extract every chain, settle who each narrator is with the tools of HAD202, and draw the chains as
+    a tree that shows where they meet. You set the wordings side by side in a matrix and describe additions,
+    omissions and changes of order. Last, you learn where scholars' gradings are found and how to quote one
+    exactly: who, where, of which chain, in which words. You trace, compare and report. You never issue a grading.
+why:
+  en: >-
+    HAD401 requires this course and builds on its citation trails when it studies editions, hidden defects and
+    modern scholarship on hadith. SYN501 depends on it through HAD401. The hadith and transmission track (HSP410
+    to HSP512) begins from the chain tree and the variant matrix made here, and the manuscripts track lists the
+    course as useful preparation.
+outcomes:
+  - { id: HAD301.O1, level: analyze, text: { en: "Trace a given report through the primary collections to documented references and compare its variant chains and wordings, reporting the gradings of named scholars and issuing none of your own." } }
+  - { id: HAD301.O2, level: remember, text: { en: "Name the kinds of hadith source and the main finding aids (the Concordance, Tuhfat al-ashraf, al-Jami' al-saghir, the books of takhrij and of additional reports) and say what each one indexes." } }
+  - { id: HAD301.O3, level: apply, text: { en: "Choose and carry out the fitting method of search for a report from what is known of it: its opening words, a rare word, its Companion, its subject, or a feature of its chain or text." } }
+  - { id: HAD301.O4, level: apply, text: { en: "Write a reference to a report that a reader with a different edition can follow: collection, book, chapter and number, with the numbering system named." } }
+  - { id: HAD301.O5, level: analyze, text: { en: "Extract the chains of a report from several sources, settle the identity of each narrator, and draw a chain tree that shows where the chains meet and which routes corroborate one another." } }
+  - { id: HAD301.O6, level: analyze, text: { en: "Align the wordings of a report in a matrix and describe additions, omissions, substitutions and changes of order without judging which wording is original." } }
+  - { id: HAD301.O7, level: understand, text: { en: "Explain where scholars' gradings are found, why gradings of one report can differ, and what a grading of a chain does and does not say about a text." } }
+  - { id: HAD301.O8, level: evaluate, text: { en: "Assess a takhrij found in a book or online for completeness and accuracy, and state what it fails to document." } }
+  - { id: HAD301.O9, level: create, text: { en: "Compile a citation trail and variant matrix for one report, with a search log, a chain tree and the gradings of named scholars quoted with their sources." } }
+modules:
+  - n: 1
+    title: { en: "What a takhrij is", ar: "ما التخريج" }
+    summary: { en: "You begin with the finished product. A modern editor's footnote and a paragraph from a classical book of takhrij are read in Arabic and taken apart: references, remarks on chains, reported gradings. From them you learn the two senses of the word, the short history of the genre, and the limit that governs the whole course: you trace, compare and report, and you never grade." }
+    outcomes: [HAD301.O2, HAD301.O7]
+    practice_minutes: 60
+    practice: { en: "Take apart four published takhrij paragraphs into references, remarks and gradings; rewrite eight sentences that assert a grading as attributed reports; repeat the guided trace on the second report of the Forty and keep a search log." }
+    primary_source: { en: "A paragraph of Ibn Hajar's al-Talkhis al-habir and an editor's footnote from the Musnad of Ahmad, in Arabic with a glossary: you list every source named and every judgment reported, with its author." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Reading a finished takhrij", ar: "قراءة تخريج جاهز" }, objectives: ["Read a modern editor's footnote and a classical takhrij paragraph in Arabic and list the sources each names", "Identify in each the references, the remarks on chains and the reported gradings", "State what a reader can and cannot verify from each"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Two senses of the word, and a short history", ar: "معنيا التخريج وتاريخ موجز" }, objectives: ["Distinguish the compiler's sense, to record a report with his own chain, from the later sense, to trace a report to its sources", "Name the takhrij works of al-Zayla'i, al-'Iraqi and Ibn Hajar and the books whose reports they trace", "Explain why books of law and of preaching needed takhrij"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Trace, compare, report: the limits of the learner's role", ar: "التتبع والمقابلة والنقل: حدود عمل الدارس" }, objectives: ["State the three things this course trains and the one it forbids", "Distinguish reporting a scholar's grading from issuing one", "Rewrite five sentences that assert a grading as attributed reports"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "A first trace, guided", ar: "تخريج أول بإرشاد" }, objectives: ["Follow a guided trace of the first report of al-Nawawi's Forty through three collections", "Record each reference in a search log", "Compare the three chains and say where they meet"] }
+  - n: 2
+    title: { en: "The map of the sources", ar: "خريطة المصادر" }
+    summary: { en: "HAD101 and HAD202 described the collections as books with authors and histories. Here they become a space to search. You sort sources into those that carry their compiler's own chain and those that cite others, learn how each kind of collection is arranged and therefore how a report is found in it, and face the practical problem of editions and numbering." }
+    outcomes: [HAD301.O2, HAD301.O4]
+    practice_minutes: 70
+    practice: { en: "Classify twenty-five titles as original or derivative sources and by kind of collection; predict where five reports would sit in a sunan and in a musnad; convert eight references between two numbering systems with a table." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sources with their own chains, and sources that point to others", ar: "المصادر الأصلية والمصادر الفرعية" }, objectives: ["Distinguish a source that records a report with its compiler's chain from one that cites other books", "Classify twenty titles as original or derivative", "Explain why a takhrij must end in original sources"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kinds of collection as a search space", ar: "أنواع المصنفات من جهة البحث" }, objectives: ["Describe how a jami', a sunan, a musannaf, a musnad, a mu'jam and a juz' are arranged", "Predict from its arrangement how a report is found in each", "Name one work of each kind with its compiler and death date"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Mustadrak, mustakhraj and the books of additional reports", ar: "المستدركات والمستخرجات وكتب الزوائد" }, objectives: ["Define mustadrak, mustakhraj and zawa'id", "Explain what a mustakhraj adds to the chain tree of a report in al-Bukhari or Muslim", "Describe what al-Haythami's Majma' al-zawa'id gathers and from which books"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: editions and numbering systems", ar: "ورشة: الطبعات وأنظمة الترقيم" }, objectives: ["Explain why one report carries different numbers in different printings", "Identify the numbering system a given reference uses", "Convert five references between two numbering systems using a table"] }
+  - n: 3
+    title: { en: "Searching by the opening words", ar: "البحث بأول المتن" }
+    summary: { en: "The first method: you know how the report begins. Alphabetical works such as al-Suyuti's al-Jami' al-saghir, the books on widely quoted sayings and the indexes of printed editions all start from the opening words. You learn to use each, to read its abbreviations, and to recognise when this method fails and another is needed." }
+    outcomes: [HAD301.O3, HAD301.O4]
+    practice_minutes: 70
+    practice: { en: "Trace six reports from their opening words with two different aids; decode twenty abbreviations of al-Jami' al-saghir; for three failed searches name the reason and the method you would try next." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Alphabetical finding aids: al-Jami' al-saghir", ar: "الفهارس الهجائية: الجامع الصغير" }, objectives: ["Describe how al-Suyuti's al-Jami' al-saghir is arranged", "Read its abbreviations for the collections", "Explain that its marks of grading are al-Suyuti's and that later scholars reviewed them"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Books of widely quoted sayings", ar: "كتب الأحاديث المشتهرة على الألسنة" }, objectives: ["Describe al-Sakhawi's al-Maqasid al-hasana and al-'Ajluni's Kashf al-khafa'", "Use one of them to find what scholars said of a popular saying", "Report the finding with its source and in the author's words"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Indexes of editions, and their limits", ar: "فهارس الطبعات وحدودها" }, objectives: ["Use the index of opening words of a printed collection", "List three reasons a search by opening words fails: variant openings, abridgement, and reports of acts", "Decide when to change method"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: five reports from their opening words", ar: "ورشة: خمسة أحاديث من أوائل متونها" }, objectives: ["Trace five reports of the Forty from their opening words", "Log each step and each dead end", "Write each reference so that a reader with another edition can follow it"] }
+  - n: 4
+    title: { en: "Searching by a word: the Concordance", ar: "البحث بلفظة: المعجم المفهرس لألفاظ الحديث النبوي" }
+    summary: { en: "The second method: you remember a distinctive word. The Concordance begun by A. J. Wensinck indexes the vocabulary of nine books by root. You learn what it covers, how to read its sigla and its three styles of reference, how to choose the best word to search, and how to verify every reference in the collection itself." }
+    outcomes: [HAD301.O3, HAD301.O4]
+    practice_minutes: 70
+    practice: { en: "Decode twenty Concordance references to their collections; choose the search word for eight reports and justify the choice; trace four reports through the Concordance and verify each reference in the source." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What the Concordance covers", ar: "ما يشمله المعجم المفهرس" }, objectives: ["Name the nine books the Concordance indexes", "Describe its arrangement by root and derived form", "Explain who made it, over what years, and that its references assume particular printings"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Reading an entry", ar: "قراءة مادة من المعجم المفهرس" }, objectives: ["Read the sigla for the nine books", "Decode a reference by book name and chapter number, by book name and report number, and by volume and page", "State which of the nine books is cited in which style"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Choosing the word", ar: "اختيار اللفظة" }, objectives: ["Choose the rarest word of a report as the search key", "Find the root of a derived or weak form with the skills of ARB201", "Recover when the word you chose is not indexed"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: tracing through the Concordance", ar: "ورشة: التخريج بالمعجم المفهرس" }, objectives: ["Trace four reports through the Concordance to the nine books", "Verify each reference in the collection itself", "Note where the Concordance missed a place and how you found it"] }
+  - n: 5
+    title: { en: "Searching by the Companion: musnads and the Tuhfa", ar: "البحث بالراوي الأعلى: المسانيد وتحفة الأشراف" }
+    summary: { en: "The third method: you know which Companion narrates the report. Musnads and mu'jams are arranged by Companion, and the atraf genre indexes the six books the same way. Al-Mizzi's Tuhfat al-ashraf is the masterpiece of the genre and gives chains as well as references. You learn to read an entry and see the chains begin to form a tree." }
+    outcomes: [HAD301.O2, HAD301.O3, HAD301.O5]
+    practice_minutes: 70
+    practice: { en: "Find the section of five Companions in the Musnad of Ahmad; read four entries of the Tuhfa and list the collections and chains each records; for two reports compare what the Tuhfa and the Concordance each found." }
+    primary_source: { en: "Entries from al-Mizzi's Tuhfat al-ashraf, in Arabic with a key to the sigla: you list each collection and chain an entry records and mark where the chains meet." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Musnads and mu'jams", ar: "المسانيد والمعاجم" }, objectives: ["Describe the arrangement of Ahmad's Musnad and of al-Tabarani's al-Mu'jam al-kabir", "Find the section of a Companion in each", "Explain why the section of a prolific Companion is hard to search"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The atraf genre", ar: "كتب الأطراف" }, objectives: ["Define taraf and explain what an atraf work records", "Describe al-Mizzi's Tuhfat al-ashraf: its sources and its arrangement by Companion and then by those who narrate from him", "Read its sigla for the six books"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Reading an entry of the Tuhfa", ar: "قراءة مادة من تحفة الأشراف" }, objectives: ["Read one entry in Arabic and list each collection and chain it records", "Identify the narrator at whom the chains of the entry meet", "State what the Tuhfa does not cover and name Ibn Hajar's Ithaf al-mahara as a complement"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: from the Companion to the chains", ar: "ورشة: من الصحابي إلى الأسانيد" }, objectives: ["Trace three reports starting from the Companion", "Compare what the Tuhfa gave with what the Concordance gave", "Record the chains for use in module 7"] }
+  - n: 6
+    title: { en: "Searching by subject, by feature, and by machine", ar: "البحث بالموضوع وبالصفة وبالحاسوب" }
+    summary: { en: "The remaining methods. When you know only the subject, the chaptered collections, the subject indexes and the takhrij books of the legal manuals lead you in. When the report has a known feature, a specialised collection may hold it. Digital search is fast and wide, and it produces hits, not a takhrij: every hit must be verified in an edition." }
+    outcomes: [HAD301.O2, HAD301.O3, HAD301.O8]
+    practice_minutes: 70
+    practice: { en: "Find the reports behind one chapter of a fiqh primer through Nasb al-raya or al-Talkhis al-habir; run three digital searches, verify each hit in an edition and list the hits that failed verification with the reason." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "By subject", ar: "البحث بموضوع الحديث" }, objectives: ["Predict the book and chapter of a report from its subject", "Use Wensinck's Handbook of Early Muhammadan Tradition or its Arabic version, Miftah kunuz al-sunna", "Use al-Muttaqi al-Hindi's Kanz al-'ummal as a subject index and state its limits"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Takhrij books of the legal manuals", ar: "كتب تخريج أحاديث الفقه" }, objectives: ["Use al-Zayla'i's Nasb al-raya and Ibn Hajar's al-Talkhis al-habir to find the reports behind a legal chapter", "Describe what each records beyond references", "Name al-Albani's Irwa' al-ghalil as a modern example and report its gradings as his"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "By a feature of chain or text", ar: "البحث بصفة في السند أو المتن" }, objectives: ["Name collections devoted to mass-transmitted, mursal and fabricated reports", "Use one such collection to find what is said of a report", "Explain why finding a report in a book of fabrications is a reported judgment and not a proof"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Digital search and its traps", ar: "البحث الرقمي ومزالقه" }, objectives: ["Run a full-text search and explain why a list of hits is not a takhrij", "Identify three traps: spelling variants, unverified texts and missing chains", "Verify every digital hit in a printed or scanned edition and record both"] }
+  - n: 7
+    title: { en: "The chain tree", ar: "شجرة الإسناد" }
+    summary: { en: "With the references found, the chains are copied out link by link, each narrator is identified, and the chains are drawn as one tree. The tree shows the narrator on whom the routes converge, the routes that corroborate one another, and the supporting reports from other Companions. You describe the tree. You draw no conclusion about authenticity from it." }
+    outcomes: [HAD301.O1, HAD301.O5]
+    practice_minutes: 70
+    practice: { en: "Extract and number the chains of two reports from five sources each; identify eight narrators named ambiguously and mark each identification as certain, probable or unresolved; draw both trees and describe each in a paragraph." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Extracting chains", ar: "استخراج الأسانيد" }, objectives: ["Copy each chain of a report from its source, link by link, with the formula of transmission", "Recognise the sign of a change of chain and expand it", "Number the chains and record the source of each"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Who is this narrator?", ar: "تعيين الرواة" }, objectives: ["Settle the identity of a narrator named only by first name, kunya or nisba, with the method of HAD202", "Use Ibn Hajar's Taqrib al-tahdhib and report his summary judgment as his", "Mark an identification as certain, probable or unresolved"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Where the chains meet", ar: "مدار الحديث والمتابعات والشواهد" }, objectives: ["Find the narrator on whom the chains converge", "Distinguish a full corroboration, a partial one, and a supporting report from another Companion", "State what a single-strand section of a tree shows and what it does not"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: drawing the tree", ar: "مختبر: رسم شجرة الإسناد" }, objectives: ["Enter the chains of one report in the chain explorer and draw the tree", "Label each branch with its collection and reference", "Describe the tree in one paragraph without a conclusion about authenticity"] }
+  - n: 8
+    title: { en: "Reading the tree: features of transmission", ar: "قراءة الشجرة: أحوال الرواية" }
+    summary: { en: "A tree records more than names. Branches differ in how transmission is stated, in whether the report is raised to the Prophet or stops at a Companion, in whether the chain is connected or loose, and in whether a narrator stands alone. You learn to record each feature as a documented fact and to quote any critic who weighed it. A workshop applies this to a report with famously complex routes." }
+    outcomes: [HAD301.O1, HAD301.O5, HAD301.O7]
+    practice_minutes: 70
+    practice: { en: "Annotate two trees for formula of transmission, raising and stopping, connection and looseness, and solitary strands; for each feature found, search for a critic's remark and quote it with its source or record that none was found." }
+    primary_source: { en: "Report 32 of al-Nawawi's Forty in the Muwatta of Malik, the Sunan of Ibn Majah and the Sunan of al-Daraqutni, with al-Nawawi's note and Ibn Rajab's discussion in Jami' al-'ulum wa-l-hikam, in Arabic: you draw the tree and quote what the two scholars say of its routes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Formulas of transmission in the tree", ar: "صيغ التحمل والأداء في الشجرة" }, objectives: ["Mark on a tree where transmission is stated as direct hearing and where by the word 'an", "Recall from HAD201 why the difference matters and for which narrators", "Report a scholar's remark on a narrator's use of 'an without applying it yourself"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Raised and stopped, connected and loose", ar: "الرفع والوقف والوصل والإرسال" }, objectives: ["Identify branches that raise a report to the Prophet and branches that stop at a Companion", "Identify branches that are connected and branches that are mursal", "Record the difference as a documented feature and quote any scholar who weighed it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Solitary strands and additions in the chain", ar: "التفرد والزيادة في السند" }, objectives: ["Identify a narrator who alone transmits a branch", "Identify a link added or dropped between two versions of a chain", "Quote what a named critic said of it, with the source"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: the report on harm and counter-harm", ar: "ورشة: حديث نفي الضرر والضرار" }, objectives: ["Trace report 32 of the Forty through the Muwatta, Ibn Majah and al-Daraqutni", "Draw its tree with the mursal and the connected branches", "Report what al-Nawawi and Ibn Rajab say of its routes, in their words"] }
+  - n: 9
+    title: { en: "The variant matrix", ar: "جدول مقابلة الألفاظ" }
+    summary: { en: "Now the texts. One report rarely has one wording: narrators transmitted by meaning, abridged, and compilers split long reports across chapters. You learn to divide a text into segments, align versions in columns and mark what is added, dropped, replaced or reordered. You describe the differences and quote commentators who explain them. You do not rule on which wording is original." }
+    outcomes: [HAD301.O1, HAD301.O6]
+    practice_minutes: 70
+    practice: { en: "Build variant matrices for two reports with four wordings each; mark every difference with the fixed symbols; write a description of each matrix in 150 words and attach one commentator's remark on a difference." }
+    primary_source: { en: "The report of intentions in the several places al-Bukhari records it and in Muslim, and the hadith of Jibril as narrated from 'Umar in Muslim and from Abu Hurayra in al-Bukhari and Muslim, in Arabic: you align the wordings in a matrix." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why wordings differ", ar: "لماذا تختلف الألفاظ" }, objectives: ["Explain transmission by meaning, abridgement and the splitting of a report across chapters", "Recall from HAD201 the conditions scholars set for transmitting by meaning", "Distinguish a variant wording from a different report"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Segmenting and aligning", ar: "تقطيع المتن ومحاذاته" }, objectives: ["Divide a text into segments of sense", "Align the same segment across versions in columns", "Mark additions, omissions, substitutions and changes of order with fixed symbols"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "The report of intentions across its places", ar: "حديث الأعمال بالنيات في مواضعه" }, objectives: ["Read the report of intentions in the several places al-Bukhari records it and in Muslim", "Align the wordings in a matrix", "Describe the differences and what al-Bukhari's chapter headings show of his use of each"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: the hadith of Jibril in two transmissions", ar: "مختبر: حديث جبريل بروايتين" }, objectives: ["Align the version of 'Umar in Muslim with the version of Abu Hurayra in al-Bukhari and Muslim", "List the segments unique to each", "Quote one commentator's explanation of a difference, with the source"] }
+  - n: 10
+    title: { en: "Reporting the gradings of scholars", ar: "نقل أحكام العلماء على الحديث" }
+    summary: { en: "A citation trail is complete when it records what qualified scholars said of the report. You learn where gradings are found, how to quote one with its four elements (who, where, of which chain or text, in which words), and why two scholars can grade one report differently. You set their gradings side by side and choose none. Hidden defects as a field are left to HAD401." }
+    outcomes: [HAD301.O7, HAD301.O8]
+    practice_minutes: 70
+    practice: { en: "Locate gradings of four reports in at least three kinds of source each; record each with its four elements; translate fifteen grading phrases exactly; audit a sample table and strike every sentence that grades on the writer's own authority." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Where gradings are found", ar: "مظانّ الأحكام على الأحاديث" }, objectives: ["List the places a grading may be found: the compiler's own remark, books of takhrij, commentaries, books of defects and editors' notes", "Read al-Tirmidhi's grading remarks and state that later scholars discuss what his compound terms mean", "Read al-Dhahabi's notes on al-Hakim's Mustadrak"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Quoting a grading exactly", ar: "نقل الحكم بدقة" }, objectives: ["Record a grading with four elements: who, where, of which chain or text, in which words", "Distinguish a grading of one chain from a grading of the report with all its routes", "Translate ten grading phrases without strengthening or weakening them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Why gradings differ", ar: "أسباب اختلاف الأحكام" }, objectives: ["Explain differences that come from different chains, from corroboration, and from differing assessments of a narrator", "Describe how scholars characterise some critics as strict and others as lenient", "Set three scholars' gradings of one report side by side without choosing"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: a table of gradings", ar: "ورشة: جدول الأحكام" }, objectives: ["Compile the gradings of one report from five sources, classical and modern", "Quote each in Arabic with a reference and translate it", "Audit your table for any sentence that issues a grading of your own"] }
+  - n: 11
+    title: { en: "Writing the takhrij", ar: "صياغة التخريج" }
+    summary: { en: "The pieces are assembled into a written takhrij. You learn its brief, medium and extended forms, the conventions for ordering sources, and a standard of documentation strict enough that another person could repeat your work. You then turn the standard on a published takhrij and assess it fairly: what it documents, and what it leaves out." }
+    outcomes: [HAD301.O1, HAD301.O4, HAD301.O8, HAD301.O9]
+    practice_minutes: 70
+    practice: { en: "Write a brief and a medium takhrij of two reports; check two published takhrij notes against the sources they name and list what each leaves undocumented; revise your own work from module 7 to the documentation standard." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Brief, medium and extended forms", ar: "التخريج المختصر والمتوسط والموسّع" }, objectives: ["Describe the three forms and when each is used", "Order sources by the convention of the six books first, or by date, and say which you follow", "Write a brief takhrij of one report in two lines"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Documentation standards", ar: "معايير التوثيق" }, objectives: ["Give for each source the book, chapter, number and edition, and the chain from the compiler to the meeting point", "Mark which wording is quoted and note the others", "Keep a search log that lets another person repeat the work"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Evaluating a takhrij", ar: "تقويم التخريج" }, objectives: ["Check a published takhrij against the sources it names", "List what it leaves undocumented: missing sources, unverified references, unattributed gradings", "Write a fair assessment of 200 words"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: a complete takhrij", ar: "ورشة: تخريج كامل" }, objectives: ["Produce an extended takhrij of one report with tree, matrix and table of gradings", "Verify every reference in the source itself", "State the limits of your trail: sources not searched and questions left open"] }
+  - n: 12
+    title: { en: "The citation trail and variant matrix, and review", ar: "مسار العزو وجدول المقابلة والمراجعة" }
+    summary: { en: "You plan the final assignment and learn to audit a trail with a checklist. You also learn what even a perfect trail does not show: it is a record of documentation, not a verdict. The study of hidden defects, and the modern academic methods that date reports from chains and texts, are named here and treated in HAD401. The course closes with cumulative review." }
+    outcomes: [HAD301.O1, HAD301.O7, HAD301.O9]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of the sources, aids and methods; one unseen report to trace by two methods under no time limit; one sample trail to audit with the checklist, listing every undocumented step." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Planning the project", ar: "تخطيط المشروع" }, objectives: ["Choose a report from the set list and decide the order of search methods", "Set up the search log, the reference table, the tree and the matrix", "Estimate which sources beyond the nine books are worth searching"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "What the trail does not show", ar: "ما لا يثبته مسار العزو" }, objectives: ["Explain why a complete trail is not a judgment of authenticity", "Describe in outline what the study of hidden defects adds, and that HAD401 treats it", "Note that modern academic methods of dating reports from chains and texts are debated and are reported in HAD401"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Auditing a trail", ar: "تدقيق مسار العزو" }, objectives: ["Audit a sample trail against a checklist of documentation", "Find references that cannot be followed and gradings that are not attributed", "Rewrite the faulty entries to the standard"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Recall the kinds of source and what each finding aid indexes, without notes", "Choose the search method for ten reports from what is given of each", "Read an unseen tree and an unseen matrix and describe each accurately"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya.", note: { en: "Known in full from HAD101. Its reports are the set material for tracing throughout the course and for the final assignment." } }
+  - { id: r2, kind: primary, access: onsite, cite: "The nine books indexed by the Concordance: the Sahih of al-Bukhari (d. 256/870), the Sahih of Muslim (d. 261/875), the Sunan of Abu Dawud (d. 275/889), the Jami' of al-Tirmidhi (d. 279/892), the Sunan of al-Nasa'i (d. 303/915), the Sunan of Ibn Majah (d. 273/887), the Muwatta of Malik (d. 179/795), the Musnad of Ahmad ibn Hanbal (d. 241/855) and the Sunan of al-Darimi (d. 255/869).", note: { en: "The sources every trail in this course must search. The site shows the reports traced with their chains and references." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Mizzi, Jamal al-Din Yusuf (d. 742/1341), Tuhfat al-ashraf bi-ma'rifat al-atraf, ed. 'Abd al-Samad Sharaf al-Din (Bombay: al-Dar al-Qayyima).", note: { en: "The index of the six books by Companion, with chains. Entries are read in module 5 and used for every chain tree." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Zayla'i, Jamal al-Din (d. 762/1360), Nasb al-raya li-ahadith al-Hidaya.", note: { en: "Takhrij of the reports in al-Marghinani's Hanafi manual. A model of the genre, used in modules 1 and 6." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), al-Talkhis al-habir fi takhrij ahadith al-Rafi'i al-kabir.", note: { en: "Takhrij of the reports in al-Rafi'i's Shafi'i commentary. A paragraph is read in module 1; used again in module 6." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Ibn Rajab al-Hanbali (d. 795/1393), Jami' al-'ulum wa-l-hikam.", note: { en: "An extended commentary on the Forty that discusses the routes of each report. Read on report 32 in module 8." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Suyuti (d. 911/1505), al-Jami' al-saghir min hadith al-bashir al-nadhir.", note: { en: "An alphabetical collection with abbreviated references. The aid for searching by opening words in module 3." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "al-Sakhawi (d. 902/1497), al-Maqasid al-hasana fi bayan kathir min al-ahadith al-mushtahira 'ala al-alsina.", note: { en: "On sayings that circulate widely, with what scholars said of each. Used in module 3." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "al-Haythami, Nur al-Din (d. 807/1405), Majma' al-zawa'id wa-manba' al-fawa'id.", note: { en: "Gathers reports in other collections that the six books lack, with his remarks on their chains, which are reported as his." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "al-Hakim al-Naysaburi (d. 405/1014), al-Mustadrak 'ala al-Sahihayn, with the Talkhis of al-Dhahabi (d. 748/1348).", note: { en: "The best-known mustadrak, read with al-Dhahabi's notes as an example of one scholar reviewing another's gradings." } }
+  - { id: r11, kind: reference, access: public-domain, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Taqrib al-tahdhib.", note: { en: "One-line entries on the narrators of the six books. Known from HAD202; used to identify narrators in every tree." } }
+  - { id: r12, kind: reference, access: library, cite: "A. J. Wensinck and others, Concordance et indices de la tradition musulmane, 8 vols (Leiden: Brill, 1936 to 1988).", note: { en: "The word index to nine books, known in Arabic as al-Mu'jam al-mufahras li-alfaz al-hadith al-nabawi. The subject of module 4." } }
+  - { id: r13, kind: reference, access: library, cite: "A. J. Wensinck, A Handbook of Early Muhammadan Tradition, Alphabetically Arranged (Leiden: Brill, 1927).", note: { en: "A subject index to the major collections, translated into Arabic as Miftah kunuz al-sunna. Used in module 6." } }
+  - { id: r14, kind: reference, access: public-domain, cite: "al-Muttaqi al-Hindi (d. 975/1567), Kanz al-'ummal fi sunan al-aqwal wa-l-af'al.", note: { en: "A very large rearrangement of al-Suyuti's collections by subject. A derivative source: use it to find, then verify elsewhere." } }
+  - { id: r15, kind: reference, access: library, cite: "Ahmad ibn Hanbal (d. 241/855), al-Musnad, ed. Shu'ayb al-Arna'ut and others, 50 vols (Beirut: Mu'assasat al-Risala).", note: { en: "An edition whose footnotes give a takhrij and a grading for each report. The gradings are the editors' and are reported as theirs." } }
+  - { id: r16, kind: secondary, access: library, cite: "Mahmud al-Tahhan, Usul al-takhrij wa-dirasat al-asanid.", note: { en: "The standard modern Arabic textbook of the craft. The five methods of search in modules 3 to 6 follow its arrangement." } }
+  - { id: r17, kind: secondary, access: library, cite: "Muhammad Nasir al-Din al-Albani (d. 1420/1999), Irwa' al-ghalil fi takhrij ahadith Manar al-sabil.", note: { en: "A modern extended takhrij of the reports in a Hanbali manual. Read as an example of form; its gradings are reported as his." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Hadith: Muhammad's Legacy in the Medieval and Modern World (Oneworld, 2009; 2nd ed. 2017).", note: { en: "Background on the collections and on how criticism worked. Reread the chapters on the collections before module 2." } }
+  - { id: r19, kind: secondary, access: library, cite: "Mohammad Hashim Kamali, A Textbook of Hadith Studies: Authenticity, Compilation, Classification and Criticism of Hadith (Leicester: The Islamic Foundation, 2005).", note: { en: "An English textbook of the hadith sciences. Useful for the terms recalled from HAD201 in modules 8 to 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "Muhammad Mustafa al-A'zami, Studies in Hadith Methodology and Literature (Indianapolis: American Trust Publications, 1977).", note: { en: "A concise account of the collections and of how reports were recorded. Further reading for module 2." } }
+  - { id: r21, kind: secondary, access: library, cite: "Harald Motzki, 'Dating Muslim Traditions: A Survey', Arabica 52 (2005).", note: { en: "A survey of modern academic methods that use chains and wordings to date reports. Named in module 12; the debate is treated in HAD401." } }
+terms:
+  - { term: takhrij, ar: التخريج, gloss: { en: "Tracing a report to the sources that record it, with their chains and what scholars said of it." } }
+  - { term: "'azw", ar: العزو, gloss: { en: "Attributing a report to a source by an exact reference." } }
+  - { term: masdar asli, ar: المصدر الأصلي, gloss: { en: "An original source: one whose compiler records the report with his own chain." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "The chain of narrators from the compiler back to the origin of the report." } }
+  - { term: matn, ar: المتن, gloss: { en: "The text of a report, the thing reported." } }
+  - { term: taraf, ar: الطرف, gloss: { en: "The opening or distinctive part of a text, enough to identify the report." } }
+  - { term: atraf, ar: الأطراف, gloss: { en: "A genre that lists reports by their opening part under each Companion, with their chains." } }
+  - { term: musnad, ar: المسند, gloss: { en: "A collection arranged by the Companion who narrates each report." } }
+  - { term: "mu'jam", ar: المعجم, gloss: { en: "A collection arranged alphabetically, usually by Companion or by the compiler's teachers." } }
+  - { term: "juz'", ar: الجزء, gloss: { en: "A small collection on one subject or from one narrator." } }
+  - { term: mustadrak, ar: المستدرك, gloss: { en: "A collection of reports that its compiler holds meet the conditions of an earlier book but are not in it." } }
+  - { term: mustakhraj, ar: المستخرج, gloss: { en: "A collection that gives the reports of an earlier book through the later compiler's own chains." } }
+  - { term: "zawa'id", ar: الزوائد, gloss: { en: "Additional reports: those in one set of collections and absent from another." } }
+  - { term: tariq, ar: الطريق, gloss: { en: "A route: one line of transmission of a report." } }
+  - { term: madar, ar: المدار, gloss: { en: "The pivot: the narrator on whom the routes of a report converge." } }
+  - { term: "mutaba'a", ar: المتابعة, gloss: { en: "Corroboration: another narrator transmitting the same report from the same source, fully or partly." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "A supporting report: the same content narrated from a different Companion." } }
+  - { term: "i'tibar", ar: الاعتبار, gloss: { en: "The search through the collections for corroborating and supporting routes." } }
+  - { term: tahwil, ar: التحويل, gloss: { en: "A change of chain within one entry, marked in the books by a single letter." } }
+  - { term: "'an'ana", ar: العنعنة, gloss: { en: "Transmission stated with the word 'an, which does not itself declare direct hearing." } }
+  - { term: "marfu'", ar: المرفوع, gloss: { en: "Raised: a report attributed to the Prophet." } }
+  - { term: mawquf, ar: الموقوف, gloss: { en: "Stopped: a report attributed to a Companion." } }
+  - { term: mursal, ar: المرسل, gloss: { en: "Loose: a report in which a Successor cites the Prophet without naming the Companion." } }
+  - { term: tafarrud, ar: التفرد, gloss: { en: "A narrator's being the only one to transmit a report or a route." } }
+  - { term: ziyada, ar: الزيادة, gloss: { en: "An addition in the chain or the text found in one version and not in others." } }
+  - { term: lafz, ar: اللفظ, gloss: { en: "A wording: the exact words of one version of a report." } }
+  - { term: "riwaya bi-l-ma'na", ar: الرواية بالمعنى, gloss: { en: "Transmission of the meaning in the narrator's own words." } }
+  - { term: ikhtisar, ar: الاختصار, gloss: { en: "Abridgement of a report by a narrator or compiler." } }
+  - { term: "taqti'", ar: التقطيع, gloss: { en: "Splitting one report into parts placed under different chapters." } }
+  - { term: hukm, ar: الحكم, gloss: { en: "Here, a scholar's grading of a chain or a report, always quoted with its author." } }
+  - { term: "'illa", ar: العلة, gloss: { en: "A hidden defect in a report that appears sound; the subject of a field left to HAD401." } }
+  - { term: muhaqqiq, ar: المحقق, gloss: { en: "The editor of a printed text, whose notes may include a takhrij and gradings of his own." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on sources, aids and terms, and closes with a search or reading task that gives feedback on each step. Every module ends with reports to trace unaided. None of it is timed and all of it can be repeated; later attempts draw different reports." }
+  authentic:
+    title: { en: "A citation trail and variant matrix for one report" }
+    minutes: 300
+    brief: { en: "Choose one report from a set list of six from al-Nawawi's Forty that the lessons did not work through. Hand in six things. First, a search log that names the methods you used and records every step, including dead ends. Second, a citation trail: every place the report is recorded in the nine books and in at least two original sources beyond them, each with a full reference that you verified in the source. Third, a chain tree with each narrator identified and the meeting point marked. Fourth, a variant matrix that aligns at least four wordings and marks every difference. Fifth, a table of gradings by at least three named scholars, each quoted in Arabic with its reference and translated. Sixth, a statement of limits in 200 words: sources you did not search and questions you leave open. Issue no grading of your own. A single sentence that does so fails the criterion of restraint." }
+    rubric:
+      - { criterion: "Completeness and accuracy of the trail", levels: ["Places in the nine books are missed and references cannot be followed", "The main places are found; some references are unverified or incomplete", "All places in the nine books and two further sources are found, with verified references", "As before, with further sources found and the numbering system named for every reference"] }
+      - { criterion: "Chain tree", levels: ["Chains are miscopied or narrators confused", "Chains are correct; some narrators are unidentified without comment", "Chains are correct, narrators identified and the meeting point marked", "As before, with corroborating and supporting routes distinguished and uncertain identifications flagged"] }
+      - { criterion: "Variant matrix", levels: ["Wordings are listed and not aligned", "Aligned, with differences only partly marked", "At least four wordings aligned by segment with every difference marked", "As before, with an accurate description and a commentator's remark on a difference quoted"] }
+      - { criterion: "Reported gradings", levels: ["Gradings are asserted without a source", "Gradings are attributed loosely, in English only", "Three scholars are quoted in Arabic with references, and which chain each grades is stated", "As before, with differences between the gradings described and not resolved"] }
+      - { criterion: "Reproducibility", levels: ["No search log", "A log that records results but not steps", "A log from which another person could repeat the search", "A full log with dead ends and digital hits verified against editions"] }
+      - { criterion: "Restraint", levels: ["The learner grades the report", "No explicit grading, but wording implies a verdict", "Wholly descriptive and attributed", "Wholly descriptive, with a statement of limits specific to this report"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: the sources and finding aids and what each indexes; two unseen reports to trace by stated methods, with references written to the course standard; and one supplied set of chains and wordings to draw as a tree and a matrix, describe, and set beside quoted gradings. It is not timed and can be retaken with different reports." }
+    blueprint:
+      - { outcome: HAD301.O1, weight: 20, demand: analyze }
+      - { outcome: HAD301.O2, weight: 10, demand: remember }
+      - { outcome: HAD301.O3, weight: 15, demand: apply }
+      - { outcome: HAD301.O4, weight: 10, demand: apply }
+      - { outcome: HAD301.O5, weight: 15, demand: analyze }
+      - { outcome: HAD301.O6, weight: 10, demand: analyze }
+      - { outcome: HAD301.O7, weight: 10, demand: understand }
+      - { outcome: HAD301.O8, weight: 5, demand: evaluate }
+      - { outcome: HAD301.O9, weight: 5, demand: create }
+labs: [hadith-chain-explorer, narrator-identity, source-comparison, evidence-inspector]
+scope_notes:
+  en: >-
+    This course teaches how to find, document and compare. It does not teach how to grade, and the learner never
+    grades a report or a narrator: every judgment is quoted from a named scholar with its source, and differing
+    judgments are set side by side without a choice between them. A complete citation trail is a record of
+    documentation, not a verdict on authenticity. Hidden defects as a field, editions and manuscripts of the
+    collections, and modern academic debates about dating reports belong to HAD401. The collections of other
+    Muslim traditions, such as the Twelver Shi'i four books, are outside the course and are not judged by it. No
+    ruling is drawn from any report traced here.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

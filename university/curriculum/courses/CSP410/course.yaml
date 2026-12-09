@@ -1,0 +1,278 @@
+id: CSP410
+kind: elective
+track: history-civilization
+elective_index: 1
+title:
+  en: "Regional historiography: how the regions of the Muslim world wrote their past"
+  ar: "التأريخ الإقليمي: كيف كتبت أقاليم العالم الإسلامي ماضيها"
+short:
+  en: The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.
+  ar: مؤرخو العراق والشام ومصر والمغرب وإيران والديار العثمانية والهند وإفريقيا وجنوب شرق آسيا، يُقرؤون مؤلفين لهم مناهج ورعاة ومصالح.
+domain: history
+domains: [history, research]
+year: 4
+semester: 8
+hours: 80
+requires: [HIS301, RES401]
+concurrent: []
+description:
+  en: >-
+    The history courses so far have told you what happened. This course asks who told it, where, in what language
+    and for whom. You begin with the forms of historical writing in the Islamic tradition (the collected report,
+    the annal, the universal chronicle, the dynastic history, the history of a city, the biographical dictionary
+    and the topography) and with two classical defences of history as a discipline. Then you travel region by
+    region: Iraq and the universal chronicle, the city histories, Syria and Egypt under the Ayyubids and Mamluks,
+    al-Andalus and the Maghrib, Ibn Khaldun as a critic of historians, Persian historical writing in Iran and
+    Central Asia, the Ottoman lands, the Indo-Persian tradition, Africa south of the Sahara, and Southeast Asia
+    and China. In each region you read one author closely, in Arabic with support where the text is Arabic and in
+    a named translation where it is Persian, Turkish or Malay, and you ask the same five questions of every
+    chronicle. You end with the modern editing and nationalist rereading of these works, and you write a
+    comparative essay on two traditions.
+why:
+  en: >-
+    This is the first course of the History and civilization track. CSP510 on networks, CSP511 on institutions
+    and gender and the multi-source study of CSP512 all depend on a reader who can weigh a chronicle before
+    quoting it. The course also prepares the regional comparisons of HIS501 and any capstone that works from
+    narrative sources.
+outcomes:
+  - { id: CSP410.O1, level: analyze, text: { en: "Compare how historians of different regions narrate a comparable kind of event, naming for each work its genre, language, date, patron and sources." } }
+  - { id: CSP410.O2, level: understand, text: { en: "Describe the main genres of Islamic historical writing and name a representative work of each with its author, death date and region." } }
+  - { id: CSP410.O3, level: apply, text: { en: "Place a historian in time, region, office and patronage from a biographical notice and a standard reference work, stating how certain each fact is." } }
+  - { id: CSP410.O4, level: analyze, text: { en: "Separate, in a chronicle passage, the layers of earlier sources, the author's own voice and the formal devices used, such as chains, annalistic framing, speeches, verse and quoted documents." } }
+  - { id: CSP410.O5, level: evaluate, text: { en: "Assess the value and the limits of a regional chronicle as evidence for a stated question, weighing its date, distance, interest and corroboration." } }
+  - { id: CSP410.O6, level: understand, text: { en: "Explain the main modern debates about reading these histories (source-critical, sceptical and literary approaches, oral tradition, colonial and nationalist editing) and attribute each position to its holders." } }
+  - { id: CSP410.O7, level: apply, text: { en: "Read a short dated entry of Arabic chronicle prose with a glossary, and summarise a Persian, Turkish or Malay source from a named translation, stating which edition or recension the translation follows." } }
+  - { id: CSP410.O8, level: create, text: { en: "Write a comparative historiographical essay on two regional traditions, supported by a source inventory that names editions and translations." } }
+modules:
+  - n: 1
+    title: { en: "History as a discipline in the Islamic tradition", ar: "التاريخ علمًا في التراث الإسلامي" }
+    summary: { en: "RES401 taught you historical method in general. This module turns to the forms Muslim historians themselves used: the single report with its chain, the dated annal, the universal chronicle, the dynastic and local history, the biographical dictionary and the topography. You read two fifteenth-century defences of history, draw a regional map of historical writing, and fix the five questions that the rest of the course asks of every work." }
+    outcomes: [CSP410.O2, CSP410.O3]
+    practice_minutes: 80
+    practice: { en: "Classify twelve short extracts by genre from their form alone; match fifteen works to author, death date, region and language; write the five questions of the course in your own words and apply them to one extract." }
+    primary_source: { en: "Extracts from al-Sakhawi's al-I'lan bi-l-tawbikh and al-Kafiyaji's al-Mukhtasar fi 'ilm al-tarikh, in Arabic with a facing translation: the learner summarises each author's definition and defence of history." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Khabar, tarikh and the forms of historical writing", ar: "الخبر والتاريخ وأشكال الكتابة التاريخية" }, objectives: ["Define khabar and tarikh and explain how the dated chronicle grew out of the collected report", "List seven genres of historical writing with one representative work of each", "Classify five short extracts by genre from their form alone"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Who wrote history, for whom and from what", ar: "من كتب التاريخ ولمن ومن أي مصادر" }, objectives: ["Distinguish the scholar-historian, the secretary-historian and the court historian", "Name three kinds of source a chronicler used and how each is signalled in the text", "Explain how patronage shapes what a chronicle includes and leaves out"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A defence of history: al-Sakhawi and al-Kafiyaji", ar: "دفاع عن علم التاريخ: السخاوي والكافيجي" }, objectives: ["Summarise al-Sakhawi's case for the usefulness of history", "State how al-Kafiyaji defines the subject matter of history", "Explain why history needed defending among the religious sciences"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A regional map of historical writing", ar: "خريطة إقليمية للكتابة التاريخية" }, objectives: ["Place twenty historians on a map and a timeline from their death dates and cities", "State the main language of historical writing in each region by century", "Formulate the five questions this course asks of every chronicle"] }
+  - n: 2
+    title: { en: "Iraq and the universal chronicle", ar: "العراق والتاريخ العام" }
+    summary: { en: "The earliest collectors of reports worked in Kufa, Basra and Baghdad, and their books survive mostly inside later compilations. You study how al-Tabari arranged their material year by year with its chains, how al-Baladhuri, al-Ya'qubi, al-Mas'udi and Miskawayh chose other designs, and how Ibn al-Athir rewrote al-Tabari three centuries later. HIS201 used these works for their content; here you study how they were made." }
+    outcomes: [CSP410.O1, CSP410.O4, CSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Mark chains, parallel versions and the compiler's voice in two annals; translate a four-line dated entry with a glossary; tabulate what Ibn al-Athir cut, merged or added in one episode and say what the change costs the reader." }
+    primary_source: { en: "One year-entry from al-Tabari's Tarikh al-rusul wa-l-muluk beside the same year in Ibn al-Athir's al-Kamil, in Arabic with support: the learner marks the layers of each and lists the differences." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The akhbaris and the first collections", ar: "الأخباريون والمجموعات الأولى" }, objectives: ["Name four early collectors of reports and the subjects each is cited for", "Explain how their lost works survive inside later chronicles", "State the sceptical and the source-critical views of this material and attribute each"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A year in al-Tabari", ar: "سنة في تاريخ الطبري" }, objectives: ["Identify chains, parallel versions and the compiler's voice in one annal", "Explain what al-Tabari says in his preface about his responsibility for the reports he transmits", "Translate a dated entry of four lines with a glossary"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Other designs: al-Baladhuri, al-Ya'qubi, al-Mas'udi, Miskawayh", ar: "تصاميم أخرى: البلاذري واليعقوبي والمسعودي ومسكويه" }, objectives: ["Contrast arrangement by conquest, by reign, by theme and by lesson of experience", "Describe al-Mas'udi's use of travel and personal inquiry", "Explain what Miskawayh means by the experiences of nations"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "From al-Tabari to Ibn al-Athir: one event rewritten", ar: "من الطبري إلى ابن الأثير: حدث واحد يعاد كتابته" }, objectives: ["Compare an annal of al-Tabari with Ibn al-Athir's reworking and list what was cut, merged or added", "Explain what the removal of chains does to a reader's ability to check a report", "State one question that each version answers better than the other"] }
+  - n: 3
+    title: { en: "Cities and their histories", ar: "المدن وتواريخها" }
+    summary: { en: "A history of a city is usually a short topography followed by thousands of biographical notices. You study the plan of the histories of Baghdad and Damascus, the local traditions of Makka, Yemen and Nishapur, and what can and cannot be counted from such notices. HAD202 used the biographical dictionaries to identify narrators; this course uses them as evidence for the society of a city." }
+    outcomes: [CSP410.O2, CSP410.O3, CSP410.O5]
+    practice_minutes: 80
+    practice: { en: "Extract origin, occupation, teachers and death date from twenty notices into a table; name two biases in who is included; write a paragraph on what the table supports and what it cannot support." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The history of a city as a dictionary of its people", ar: "تاريخ المدينة معجمًا لأهلها" }, objectives: ["Describe the plan of the Tarikh Baghdad and the Tarikh madinat Dimashq", "Explain why hadith scholars wrote the histories of cities", "Extract six data points from one biographical notice"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Makka, Yemen and Nishapur: three local traditions", ar: "مكة واليمن ونيسابور: ثلاثة تقاليد محلية" }, objectives: ["Name al-Azraqi, al-Fasi, al-Khazraji and al-Hakim al-Naysaburi with the work of each", "Describe what a local history preserves that a universal chronicle omits", "Give one example of local pride shaping the selection of material"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reading a notice from the Tarikh Baghdad", ar: "قراءة ترجمة من تاريخ بغداد" }, objectives: ["Read a short notice in Arabic with a glossary and mark its parts", "Identify the sources the author names for each statement", "State what the notice is evidence for and what it is not"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Counting from notices: what a city history can tell", ar: "الإحصاء من التراجم: ما يقوله تاريخ المدينة" }, objectives: ["Tabulate origin, occupation and death date from twenty notices", "State two biases in who is included in a biographical dictionary", "Explain Bulliet's use of the dictionaries of Nishapur and one criticism made of it"] }
+  - n: 4
+    title: { en: "Syria and Egypt from the Crusades to the Ottoman conquest", ar: "الشام ومصر من الحروب الصليبية إلى الفتح العثماني" }
+    summary: { en: "Between the sixth/twelfth and the tenth/sixteenth century Damascus and Cairo produced the densest historical literature of the pre-modern Muslim world: chronicles, memoirs, royal biographies, encyclopaedias and topographies, written by scholars who knew and criticised one another. You learn the shape of a Mamluk year-entry, read al-Maqrizi on his city, and compare two accounts of the Ottoman entry into Cairo." }
+    outcomes: [CSP410.O1, CSP410.O4, CSP410.O5]
+    practice_minutes: 80
+    practice: { en: "Order ten Mamluk-period historians by death date and office; divide a year-entry into events and obituaries; compare two accounts of 923/1517 and write a three-sentence statement of what both agree happened." }
+    primary_source: { en: "The preface and one notice from al-Maqrizi's Khitat, and Ibn Iyas on the events of 923/1517, in Arabic with support: the learner identifies document, memory and borrowed text in each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ayyubid Syria: chronicle, memoir and royal biography", ar: "الشام الأيوبي: الحولية والمذكرات والسيرة السلطانية" }, objectives: ["Name Ibn al-Qalanisi, Usama ibn Munqidh, Ibn Shaddad and Abu Shama with the work of each", "Distinguish a royal biography from a chronicle by form and purpose", "Explain Hirschler's argument that authors made meaning through arrangement"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Mamluk historians and their rivalries", ar: "مؤرخو العصر المملوكي وتنافسهم" }, objectives: ["Order al-Nuwayri, al-Dhahabi, Ibn Kathir, al-Maqrizi, al-'Ayni, Ibn Taghribirdi and Ibn Iyas by death date", "Describe the year-entry that sets events before obituaries", "Explain how nearness to the court and scholarly rivalry affect what each author reports"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Topography as history: the Khitat of al-Maqrizi", ar: "الخطط تاريخًا: خطط المقريزي" }, objectives: ["Summarise the purpose al-Maqrizi states in his preface", "Describe how a notice on one building combines document, memory and earlier books", "Report the modern finding on his use of al-Awhadi's draft and attribute it to its author"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The fall of Cairo in two voices: Ibn Iyas and an Ottoman account", ar: "سقوط القاهرة بصوتين: ابن إياس ورواية عثمانية" }, objectives: ["Compare Ibn Iyas on the Ottoman entry into Cairo with a summary of an Ottoman chronicle", "Identify the vocabulary of loyalty and of loss in each account", "Write a three-sentence statement of what both accounts agree happened"] }
+  - n: 5
+    title: { en: "Al-Andalus and the Maghrib", ar: "الأندلس والمغرب" }
+    summary: { en: "The historians of the Islamic West wrote far from Baghdad and often long after the events they describe. You weigh the conquest narratives against their dates, read a court historian and a deposed ruler's memoir, match the dynastic chronicles to the Almoravids, Almohads, Marinids and Nasrids, and study how al-Maqqari, writing in Cairo around 1038/1629, more than a century after the fall of Granada, turned al-Andalus into a memory." }
+    outcomes: [CSP410.O1, CSP410.O5, CSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Place six western chronicles on a line against the events they describe and measure the distance in years; separate legendary motif from administrative detail in two passages; compare two portraits of one ruler." }
+    primary_source: { en: "A passage from Ibn al-Qutiyya's Tarikh iftitah al-Andalus and one from the Tibyan of 'Abd Allah ibn Buluggin, in Arabic with a facing translation: the learner states each author's interest in the story he tells." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Conquest narratives and their critics", ar: "روايات الفتح ونقّادها" }, objectives: ["Name Ibn 'Abd al-Hakam, Ibn al-Qutiyya and the anonymous Akhbar majmu'a and date each against the events of 92/711", "Explain why distance in time matters and how modern historians differ over these accounts", "Separate legendary motif from administrative detail in one passage"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Court and party kingdoms: Ibn Hayyan and the memoir of 'Abd Allah ibn Buluggin", ar: "البلاط وملوك الطوائف: ابن حيان ومذكرات عبد الله بن بلقين" }, objectives: ["Describe how Ibn Hayyan quotes earlier historians by name in al-Muqtabis", "Explain what a ruler's memoir offers and whose interest it serves", "Compare two portraits of the same ruler"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Almoravids, Almohads, Marinids and Nasrids in their chronicles", ar: "المرابطون والموحدون والمرينيون وبنو نصر في حولياتهم" }, objectives: ["Match Ibn 'Idhari, 'Abd al-Wahid al-Marrakushi, Ibn Abi Zar' and Ibn al-Khatib to dynasty and work", "Explain how a dynastic chronicle legitimises a ruling house", "Describe the memoir of al-Baydhaq as an insider's source and state its limits"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Memory of a lost land: al-Maqqari's Nafh al-tib", ar: "ذاكرة أرض مفقودة: نفح الطيب للمقّري" }, objectives: ["State when, where and for whom the Nafh al-tib was written", "Explain how nostalgia shapes the selection of material", "Evaluate the rearrangement made in the Gayangos translation as a nineteenth-century intervention"] }
+  - n: 6
+    title: { en: "Ibn Khaldun as a critic of historians", ar: "ابن خلدون ناقدًا للمؤرخين" }
+    summary: { en: "SOC301 read Ibn Khaldun as a founder of social thought. This module reads him as a historian judging other historians. You study the causes of error he lists at the opening of the Muqaddima and his test of what is possible, look at the Kitab al-'Ibar as a regional history of the Maghrib, follow his Ottoman, colonial and modern readers, and try his test on reports from earlier modules to see where it helps and where it fails." }
+    outcomes: [CSP410.O5, CSP410.O6]
+    practice_minutes: 80
+    practice: { en: "List the causes of error in the Muqaddima with an example of each; apply the test of possibility to three reports and record the verdict and its weakness; attribute three modern readings of Ibn Khaldun to their authors." }
+    primary_source: { en: "The opening of the Muqaddima on the errors of historians, in Arabic with a facing translation: the learner lists the causes of error and reconstructs the argument about the numbers of an army." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The opening of the Muqaddima: the errors of historians", ar: "فاتحة المقدمة: أغلاط المؤرخين" }, objectives: ["List the causes of error that Ibn Khaldun names", "Reconstruct his test of possibility on the example of the numbers of an army", "Distinguish his criticism of content from the hadith scholars' criticism of narrators"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Kitab al-'Ibar as a history of the Maghrib", ar: "كتاب العبر تاريخًا للمغرب" }, objectives: ["Describe the three books of the Kitab al-'Ibar", "Explain why the sections on the Arabs and Berbers of the Maghrib are valued as a regional source", "State the old charge that the history does not apply the theory of the Muqaddima, and one reply to it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Readers of Ibn Khaldun: Ottoman, colonial, modern", ar: "قرّاء ابن خلدون: العثمانيون والمستعمرون والمحدثون" }, objectives: ["Describe the Ottoman reception of the Muqaddima from Katib Celebi to Naima", "Explain how French scholarship in colonial Algeria used de Slane's translations", "Attribute three modern readings of Ibn Khaldun to their authors"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Applying the test of possibility, and its limits", ar: "تطبيق قانون الإمكان وحدوده" }, objectives: ["Apply Ibn Khaldun's criteria to two reports from earlier modules", "State a case in which his criteria would reject a report that documents support", "Write a paragraph that judges the method fairly"] }
+  - n: 7
+    title: { en: "Iran and Central Asia: history in Persian", ar: "إيران وآسيا الوسطى: التاريخ بالفارسية" }
+    summary: { en: "From the fourth/tenth century Persian became a second language of history. You study what the Samanid adaptation did to al-Tabari, the local histories of Bukhara and Sistan, Bayhaqi's account of the Ghaznavid court by a secretary who kept its papers, the histories written under Mongol rule, and the ornate court chronicles of the Timurids and Safavids. Persian texts are read in named English translations with the key terms given in the original." }
+    outcomes: [CSP410.O1, CSP410.O4, CSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Summarise one episode from Bayhaqi and one from Juvayni in 150 words each from the named translations; identify each author's office, patron and claims to eyewitness; rewrite one ornate sentence as a plain statement of fact." }
+    primary_source: { en: "The trial and execution of Hasanak in Bayhaqi's History and the fall of Bukhara in Juvayni's History of the World-Conqueror, in the Bosworth and Boyle translations: the learner identifies each author's claims to knowledge and his purpose." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From Arabic to Persian: Bal'ami, Narshakhi and the local histories", ar: "من العربية إلى الفارسية: البلعمي والنرشخي والتواريخ المحلية" }, objectives: ["Explain what Bal'ami's adaptation changed in al-Tabari's history", "Describe how Narshakhi's history of Bukhara survives only in a later Persian abridgement", "Name two Persian local histories and their regions"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Bayhaqi: the secretary as historian", ar: "البيهقي: الكاتب مؤرخًا" }, objectives: ["Summarise the episode of the execution of Hasanak", "Identify Bayhaqi's claims about eyewitness testimony and documents", "Explain Meisami's reading of his ethical and rhetorical purpose"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Writing under the Mongols: Juvayni and Rashid al-Din", ar: "الكتابة في ظل المغول: الجويني ورشيد الدين" }, objectives: ["Describe the office and the patron of each author", "Explain how Juvayni frames conquest for Muslim readers living under non-Muslim rulers", "Describe the scope of the Jami' al-tawarikh and its production by a team"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Timurid and Safavid court histories", ar: "تواريخ البلاط التيموري والصفوي" }, objectives: ["Name Yazdi, Mirkhwand, Khwandamir and Iskandar Beg Munshi with the work of each", "Explain the ornate chancery style and how to read through it", "Describe how Safavid chronicles present the dynasty's Twelver Shi'i identity, using accurate labels"] }
+  - n: 8
+    title: { en: "The Ottoman lands", ar: "الديار العثمانية" }
+    summary: { en: "Ottoman historical writing begins with frontier narratives set down a century after the events and ends with salaried court chroniclers and provincial diarists. You study the debate over Ottoman origins as a debate about sources, the bureaucrat historians who diagnosed their own state, al-Jabarti's three accounts of the French occupation of Egypt, and a barber's chronicle of Damascus that survives in both a raw and an edited form." }
+    outcomes: [CSP410.O4, CSP410.O5, CSP410.O6, CSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Attribute four positions in the debate on Ottoman origins to their authors; read a dated entry of al-Jabarti in Arabic with a glossary; compare a passage of the barber's chronicle before and after its nineteenth-century editing." }
+    primary_source: { en: "Dated entries from al-Jabarti on the year 1213/1798, in Arabic with support and in Moreh's translation: the learner compares the wording of his separate accounts and explains the changes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Early Ottoman chronicles and the debate over origins", ar: "الحوليات العثمانية المبكرة وجدل النشأة" }, objectives: ["Name Ashikpashazade, Neshri and the anonymous chronicles of the House of Osman", "State the positions of Wittek, Koprulu and Kafadar on Ottoman origins and attribute each", "Explain why the earliest narratives date from a century or more after the events"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Bureaucrat historians: Mustafa Ali, Katib Celebi, Naima", ar: "المؤرخون الكتّاب: مصطفى عالي وكاتب جلبي ونعيما" }, objectives: ["Describe Mustafa Ali's universal history and its complaint of decline", "Explain the office of the court chronicler", "Summarise Naima's use of the circle of justice and of Ibn Khaldun's stages in his preface"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Cairo, 1213/1798: the three accounts of al-Jabarti", ar: "القاهرة سنة 1213: روايات الجبرتي الثلاث" }, objectives: ["Identify the three texts al-Jabarti wrote on the French occupation and how they differ", "Read one dated entry in Arabic with a glossary", "Explain how a change of rulers changed the wording of the account"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Voices outside the elite: a barber's chronicle of Damascus", ar: "أصوات من خارج النخبة: حولية حلاق دمشقي" }, objectives: ["Describe the chronicle of Ibn Budayr and its later edited version", "Explain what Sajdi means by nouveau literacy", "State what the editing did to the text and why the manuscript matters"] }
+  - n: 9
+    title: { en: "South Asia: the Indo-Persian tradition", ar: "جنوب آسيا: التقليد الهندي الفارسي" }
+    summary: { en: "From the Delhi Sultanate to the Mughals, history in India was written in Persian by courtiers, secretaries and scholars, and once by a princess. You study the didactic histories of the Sultanate, the memoirs of Babur and Gulbadan Begum, the official and the private history of one reign, and the colonial anthology through which most English readers first met these authors." }
+    outcomes: [CSP410.O1, CSP410.O5, CSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Compare the official and the private account of one episode of Akbar's reign in a two-column table; identify the position and interest of each author; list three ways the colonial anthology shaped the text it presents." }
+    primary_source: { en: "One episode in Abu l-Fazl's Akbarnama and in Bada'uni's Muntakhab al-tawarikh, with a passage of Gulbadan Begum's Humayun-nama, in public-domain English translations: the learner compares position, interest and wording." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The historians of the Delhi Sultanate", ar: "مؤرخو سلطنة دهلي" }, objectives: ["Name Juzjani, Barani, 'Afif and 'Isami with the work of each", "Explain Barani's idea of history as moral instruction", "State Hardy's criticism of reading these works as plain records"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Memoir and household: Babur and Gulbadan Begum", ar: "المذكرات والبيت السلطاني: بابر وكلبدن بيكم" }, objectives: ["Describe the Baburnama as a memoir in Chaghatay Turkish and its Persian translation under Akbar", "Summarise a passage of Gulbadan Begum's Humayun-nama and state its point of view", "Compare a memoir and a court chronicle on one event"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Abu l-Fazl and Bada'uni on one reign", ar: "أبو الفضل والبداؤني في عهد واحد" }, objectives: ["Compare the official Akbarnama with the privately kept Muntakhab al-tawarikh on one episode", "Identify the position and the interest of each author", "Explain why agreement between hostile witnesses carries weight"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The colonial anthology: Elliot and Dowson", ar: "المختارات الاستعمارية: إليوت وداوسن" }, objectives: ["State the purpose Elliot gives for the anthology in his preface", "Identify three ways in which selection and translation shaped later views", "Describe how historians now use the anthology and with what cautions"] }
+  - n: 10
+    title: { en: "Africa south of the Sahara", ar: "إفريقيا جنوب الصحراء" }
+    summary: { en: "For West and East Africa the written record begins with outside observers in Arabic and continues with chronicles written by African scholars in Timbuktu, Kano, Bornu, Sennar and Kilwa. You study the limits of the external sources, the Timbuktu chronicles and the recent argument about how one of them was put together, the king lists and saints' lives of other regions, and the use of oral tradition beside the written text." }
+    outcomes: [CSP410.O3, CSP410.O5, CSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Sort ten statements from the external Arabic sources into eyewitness and hearsay; list the sources named in a passage of al-Sa'di; weigh one oral tradition against two written notices and state what each can support." }
+    primary_source: { en: "A passage on the scholars of Timbuktu from al-Sa'di's Tarikh al-Sudan, in Arabic with Hunwick's translation: the learner lists the author's sources and marks what he saw, heard or read." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The external Arabic sources and their limits", ar: "المصادر العربية الخارجية وحدودها" }, objectives: ["Name al-Bakri, al-Idrisi, Ibn Battuta and al-'Umari and what each reports of West Africa", "Distinguish eyewitness from hearsay within their accounts", "Locate a passage in Levtzion and Hopkins's Corpus"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Timbuktu chronicles", ar: "تواريخ تنبكتو" }, objectives: ["Describe al-Sa'di's Tarikh al-Sudan, its author and its date", "State the argument of Nobili and Mathee about the Tarikh al-fattash and the chronicle of Ibn al-Mukhtar", "Read a passage on the scholars of Timbuktu and list its sources"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Hausaland, Bornu, the Nile and the coast", ar: "بلاد الهوسا وبرنو والنيل والساحل" }, objectives: ["Name the Kano Chronicle, the account of Ibn Furtu, the Funj Chronicle, the Tabaqat of Wad Dayf Allah and the Kilwa Chronicle", "State the debate over the date of the Kano Chronicle", "Explain what a king list does for those who keep it"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Oral tradition as a historical source", ar: "الرواية الشفوية مصدرًا تاريخيًا" }, objectives: ["Summarise Vansina's criteria for using oral tradition", "Explain how written chronicles absorbed oral tradition", "Weigh the Sunjata tradition against the notices of Ibn Khaldun and Ibn Battuta on Mali"] }
+  - n: 11
+    title: { en: "Southeast Asia and China", ar: "جنوب شرق آسيا والصين" }
+    summary: { en: "In the Malay world history was written as hikayat and as genealogy, in Malay in the Arabic script, at the courts of Pasai, Melaka, Aceh and Riau; in Java as babad; and in China in literary Chinese by Muslim scholars who used Confucian terms. You read the Malay Annals on the coming of Islam to Melaka, and you learn the debate over how to read miracle and genealogy as history." }
+    outcomes: [CSP410.O1, CSP410.O6, CSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Summarise the conversion narrative of the Malay Annals and separate motif from datable detail; state which recension each named translation follows; match five Southeast Asian and Chinese works to language, court and century." }
+    primary_source: { en: "The account of the coming of Islam to Melaka in the Sejarah Melayu, in Leyden's translation of 1821 and Brown's of 1952: the learner separates the conversion motif from datable detail and notes which recension each follows." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Hikayat and genealogy: the Malay court histories", ar: "الحكاية وشجرة النسب: تواريخ البلاط الملايوي" }, objectives: ["Name the Hikayat Raja-raja Pasai, the Sejarah Melayu and the Hikayat Aceh with their approximate dates", "Explain the genealogical and legitimising function of these works", "State the debate over how to read myth and miracle in them"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading the Malay Annals", ar: "قراءة في سلالة السلاطين" }, objectives: ["Summarise the account of the coming of Islam to Melaka", "Separate the conversion motif from datable detail", "State which recension each of two translations follows"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Aceh, Java and Riau: scholars' histories", ar: "آتشيه وجاوة ورياو: تواريخ العلماء" }, objectives: ["Describe al-Raniri's Bustan al-salatin as a universal history in Malay on Arabic and Persian models", "Describe the Javanese babad as a genre", "Explain how Raja Ali Haji's Tuhfat al-nafis treats dates and sources"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Muslim history written in Chinese", ar: "التاريخ الإسلامي المكتوب بالصينية" }, objectives: ["Describe the Han Kitab and Liu Zhi's life of the Prophet", "Explain how Chinese Muslim authors used Confucian vocabulary", "State what mosque steles and family genealogies add to the record"] }
+  - n: 12
+    title: { en: "Print, nation and empire: modern historiography, and your essay", ar: "الطباعة والأمة والاستعمار: التأريخ الحديث ومقالتك" }
+    summary: { en: "The chronicles you have read reached modern readers through printed editions, colonial translations and national histories, each of which chose and framed. You study how an edition fixes one text out of several manuscripts, how nationalist historians reread the regional past, and how to spot anachronism. Then you plan and draft the comparative essay and review the whole course." }
+    outcomes: [CSP410.O6, CSP410.O8, CSP410.O2]
+    practice_minutes: 80
+    practice: { en: "Check which edition three translations used; find the anachronism in four modern passages; build the source inventory for your essay and outline its argument, then complete a cumulative retrieval set across all twelve modules." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Editing the chronicles: Leiden, Bulaq and after", ar: "تحقيق الحوليات: ليدن وبولاق وما بعدهما" }, objectives: ["Describe the Leiden edition of al-Tabari and the Bulaq printings of the chronicles", "Explain how an edition fixes one text out of several manuscripts", "Check which edition a given translation used"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "National histories and their uses of the medieval past", ar: "التواريخ القومية واستعمالها للماضي الوسيط" }, objectives: ["Name Jurji Zaydan, Shibli Nu'mani, Muhammad Kurd 'Ali and Fuat Koprulu with one work of each", "Explain how nationalism reread the regional chronicles", "Identify an anachronism in a modern passage"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Planning the comparative essay", ar: "تخطيط المقالة المقارنة" }, objectives: ["Formulate a theme that can be compared across two traditions", "Build a source inventory with editions and translations", "Outline an argument with its evidence and its stated uncertainty"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review: the questions asked of every historian", ar: "مراجعة: الأسئلة التي تُطرح على كل مؤرخ" }, objectives: ["Recall the author, date, region, language and genre of twenty works", "Apply the five questions to an unseen passage", "State what the next course of the track adds to this one"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Tabari (d. 310/923), Tarikh al-rusul wa-l-muluk. English: The History of al-Tabari, 40 vols (State University of New York Press, 1985 to 2007).", note: { en: "Selected annals are read in Arabic with support in module 2. The full translation is a library work." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Athir (d. 630/1233), al-Kamil fi l-tarikh. Partial English: The Chronicle of Ibn al-Athir for the Crusading Period, trans. D. S. Richards, 3 vols (Ashgate, 2006 to 2008).", note: { en: "Compared with al-Tabari in module 2 to show how a later historian rewrites an earlier one." } }
+  - { id: r3, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "The opening on the errors of historians is read in module 6. The lessons quote short passages in a translation of our own." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Maqrizi (d. 845/1442), al-Mawa'iz wa-l-i'tibar fi dhikr al-khitat wa-l-athar.", note: { en: "The preface and one notice are read in Arabic with support in module 4." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn al-Qutiyya (d. 367/977), Tarikh iftitah al-Andalus. English: Early Islamic Spain: The History of Ibn al-Qutiya, trans. David James (Routledge, 2009).", note: { en: "A conquest narrative by a descendant of the Visigothic royal house, read in module 5." } }
+  - { id: r6, kind: primary, access: library, cite: "Abu l-Fadl Bayhaqi (d. 470/1077), Tarikh-i Bayhaqi. English: The History of Beyhaqi, trans. C. E. Bosworth, revised by Mohsen Ashtiany, 3 vols (2011).", note: { en: "The execution of Hasanak is read in translation in module 7." } }
+  - { id: r7, kind: primary, access: library, cite: "'Ata-Malik Juvayni (d. 681/1283), Tarikh-i Jahan-gusha. English: The History of the World-Conqueror, trans. John Andrew Boyle, 2 vols (Manchester University Press, 1958).", note: { en: "The fall of Bukhara is read in translation in module 7." } }
+  - { id: r8, kind: primary, access: onsite, cite: "al-Jabarti (d. 1240/1825), 'Aja'ib al-athar fi l-tarajim wa-l-akhbar, and Tarikh muddat al-Faransis bi-Misr. English of the latter: Napoleon in Egypt: Al-Jabarti's Chronicle of the French Occupation, 1798, trans. Shmuel Moreh (Markus Wiener, 1993).", note: { en: "Dated entries are read in Arabic with support in module 8 and compared across his accounts." } }
+  - { id: r9, kind: primary, access: library, cite: "'Abd al-Rahman al-Sa'di (d. after 1065/1655), Tarikh al-Sudan. English in John O. Hunwick, Timbuktu and the Songhay Empire: Al-Sa'di's Ta'rikh al-Sudan down to 1613 and Other Contemporary Documents (Brill, 1999).", note: { en: "The chapter on the scholars of Timbuktu is read in module 10." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Abu l-Fazl 'Allami (d. 1011/1602), Akbarnama. English: The Akbarnama of Abu-l-Fazl, trans. H. Beveridge, 3 vols (Asiatic Society of Bengal, 1897 to 1939).", note: { en: "The official history of Akbar's reign, compared with Bada'uni in module 9." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "Gulbadan Begum (d. 1011/1603), Humayun-nama. English: The History of Humayun, trans. Annette S. Beveridge (Royal Asiatic Society, 1902).", note: { en: "A memoir of the Mughal household by a daughter of Babur, read in module 9." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "Sejarah Melayu (Sulalat al-salatin). English: Malay Annals, trans. John Leyden (London, 1821); and Sejarah Melayu or Malay Annals, trans. C. C. Brown (1952).", note: { en: "Read in module 11. Leyden's translation is in the public domain; Brown's is a library work and follows a different recension." } }
+  - { id: r13, kind: primary, access: public-domain, cite: "H. M. Elliot and John Dowson (eds), The History of India, as Told by Its Own Historians: The Muhammadan Period, 8 vols (London: Trubner, 1867 to 1877).", note: { en: "Studied in module 9 as a colonial anthology: the object of criticism as much as a source." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "Chase F. Robinson, Islamic Historiography (Cambridge University Press, 2003).", note: { en: "The best single introduction to the Arabic tradition to about 1500. Further reading for modules 1 to 4." } }
+  - { id: r15, kind: secondary, access: library, cite: "Franz Rosenthal, A History of Muslim Historiography, 2nd ed. (Leiden: Brill, 1968).", note: { en: "Contains translations of al-Kafiyaji and al-Sakhawi, used in module 1." } }
+  - { id: r16, kind: secondary, access: library, cite: "Tarif Khalidi, Arabic Historical Thought in the Classical Period (Cambridge University Press, 1994).", note: { en: "On the changing ideas of what history was for. Further reading for modules 2 and 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Konrad Hirschler, Medieval Arabic Historiography: Authors as Actors (Routledge, 2006).", note: { en: "A close study of two Syrian chronicles as shaped works. Used in module 4." } }
+  - { id: r18, kind: secondary, access: library, cite: "Julie Scott Meisami, Persian Historiography to the End of the Twelfth Century (Edinburgh University Press, 1999).", note: { en: "The standard study of early Persian historical writing. Used in module 7." } }
+  - { id: r19, kind: secondary, access: library, cite: "Cornell H. Fleischer, Bureaucrat and Intellectual in the Ottoman Empire: The Historian Mustafa Ali (1541-1600) (Princeton University Press, 1986).", note: { en: "A historian's life and work in its bureaucratic setting. Used in module 8." } }
+  - { id: r20, kind: secondary, access: library, cite: "Mauro Nobili, Sultan, Caliph, and the Renewer of the Faith: Ahmad Lobbo, the Tarikh al-fattash and the Making of an Islamic State in West Africa (Cambridge University Press, 2020).", note: { en: "The argument about the composition of the Tarikh al-fattash, reported with attribution in module 10." } }
+  - { id: r21, kind: secondary, access: library, cite: "Peter Hardy, Historians of Medieval India: Studies in Indo-Muslim Historical Writing (London: Luzac, 1960).", note: { en: "The classic warning against reading the Sultanate historians as plain records. Used in module 9." } }
+  - { id: r22, kind: reference, access: library, cite: "R. Stephen Humphreys, Islamic History: A Framework for Inquiry, revised ed. (Princeton University Press, 1991).", note: { en: "A guide to sources and research problems, period by period. Use it to plan the essay." } }
+terms:
+  - { term: "tarikh", ar: "التاريخ", gloss: { en: "History; originally the fixing of a date, then dated narrative as a genre." } }
+  - { term: "khabar", ar: "الخبر", gloss: { en: "A single report of an event, the basic unit of early historical writing." } }
+  - { term: "akhbari", ar: "الأخباري", gloss: { en: "A collector and transmitter of historical reports in the early period." } }
+  - { term: "isnad", ar: "الإسناد", gloss: { en: "The chain of transmitters attached to a report, used by early historians as by hadith scholars." } }
+  - { term: "hawliyyat", ar: "الحوليات", gloss: { en: "Annals: history arranged year by year." } }
+  - { term: "tabaqat", ar: "الطبقات", gloss: { en: "Biographies arranged by generation or class." } }
+  - { term: "tarjama", ar: "الترجمة", gloss: { en: "A biographical notice in a dictionary or at the end of a year-entry." } }
+  - { term: "wafayat", ar: "الوفيات", gloss: { en: "Obituaries; the list of those who died in a year." } }
+  - { term: "futuh", ar: "الفتوح", gloss: { en: "Narratives of the early conquests, arranged by region." } }
+  - { term: "khitat", ar: "الخطط", gloss: { en: "Topography: the history of a city told through its quarters and buildings." } }
+  - { term: "fada'il", ar: "الفضائل", gloss: { en: "The merits of a city, land or people, a genre of local pride." } }
+  - { term: "dhayl", ar: "الذيل", gloss: { en: "A continuation written to bring an earlier chronicle up to date." } }
+  - { term: "mukhtasar", ar: "المختصر", gloss: { en: "An abridgement of a longer work." } }
+  - { term: "ansab", ar: "الأنساب", gloss: { en: "Genealogies; history arranged by descent." } }
+  - { term: "universal history", ar: "التاريخ العام", gloss: { en: "A chronicle that begins with creation or the ancient nations and comes down to the author's day." } }
+  - { term: "local history", ar: "التاريخ المحلي", gloss: { en: "The history of one city or province, often as a dictionary of its people." } }
+  - { term: "'ibra", ar: "العبرة", gloss: { en: "The lesson or warning to be drawn from past events." } }
+  - { term: "'asabiyya", ar: "العصبية", gloss: { en: "Group solidarity, the force that in Ibn Khaldun's account makes and unmakes dynasties." } }
+  - { term: "'umran", ar: "العمران", gloss: { en: "Civilization or human social organisation, the subject of Ibn Khaldun's new science." } }
+  - { term: "insha'", ar: "الإنشاء", gloss: { en: "The art of chancery composition, whose ornate style marks many court histories." } }
+  - { term: "munshi", ar: "المنشئ", gloss: { en: "A secretary trained in chancery composition; many Persian historians held this office." } }
+  - { term: "tadhkira", ar: "التذكرة", gloss: { en: "A memorial collection of biographies, common in Persian and Turkish." } }
+  - { term: "vak'anuvis", gloss: { en: "The salaried court chronicler of the Ottoman state from the eighteenth century." } }
+  - { term: "hikayat", ar: "الحكاية", gloss: { en: "In Malay, a prose narrative, including court histories." } }
+  - { term: "sejarah", gloss: { en: "In Malay, genealogy and hence history; from the Arabic word for tree." } }
+  - { term: "babad", gloss: { en: "A Javanese chronicle, usually in verse." } }
+  - { term: "Han Kitab", gloss: { en: "The body of Islamic writing in literary Chinese from the seventeenth and eighteenth centuries." } }
+  - { term: "recension", gloss: { en: "One of several distinct versions in which a work has come down." } }
+  - { term: "topos", gloss: { en: "A stock motif that recurs across narratives and may not report a particular event." } }
+  - { term: "oral tradition", ar: "الرواية الشفوية", gloss: { en: "Testimony about the past passed on by word of mouth across generations." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier authors and works and closes with practice that gives feedback on each answer. Every module ends with a mixed set that includes an unseen passage to place and weigh. Nothing is timed and everything can be repeated; later attempts draw different passages." }
+  authentic:
+    title: { en: "A comparative historiographical essay on two regional traditions" }
+    minutes: 300
+    brief: { en: "Choose one theme that historians of two different regions both treat: the fall of a city, the accession of a ruler, a famine or plague, the arrival of outsiders, or the life of a scholar. Choose one work from each region studied in this course. Write 1,800 to 2,200 words that compare how the two authors tell it. For each work state the author, date, region, language, genre, patron and sources, and the edition and translation you used. Show at least one layer of earlier material inside each text. Say what each account is good evidence for and what it is not. Attribute every modern judgment to the scholar who made it. Attach a source inventory. Do not decide which author was the better Muslim or the better historian: compare methods and interests, and state what remains uncertain." }
+    rubric:
+      - { criterion: "Placing the two works", levels: ["Author, date or genre is wrong or missing", "The works are placed but patron, sources or edition are missing", "Both works are fully and accurately placed", "Fully placed, with the degree of certainty of each fact stated"] }
+      - { criterion: "Analysis of the texts", levels: ["The accounts are retold, not analysed", "Some features of form are noticed without consequence", "Layers, voice and devices are identified in both texts", "Layers, voice and devices are identified and used to explain the differences between the accounts"] }
+      - { criterion: "Weighing as evidence", levels: ["The accounts are taken at face value", "Reliability is asserted without reasons", "Date, distance, interest and corroboration are weighed for each", "The weighing is tied to a stated question and its limits are admitted"] }
+      - { criterion: "Attribution and inventory", levels: ["Modern views are unattributed and no inventory is given", "An inventory is given but editions or translations are not named", "Views are attributed and the inventory names editions and translations", "As before, with recensions and the choices of editors noted where they matter"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of authors, works, regions and genres; analysis of two unseen chronicle passages, one in Arabic with a glossary and one in translation; and one extended comparative answer with attributed positions. It is not timed and can be retaken after review with different passages." }
+    blueprint:
+      - { outcome: CSP410.O1, weight: 20, demand: analyze }
+      - { outcome: CSP410.O2, weight: 10, demand: understand }
+      - { outcome: CSP410.O3, weight: 10, demand: apply }
+      - { outcome: CSP410.O4, weight: 15, demand: analyze }
+      - { outcome: CSP410.O5, weight: 15, demand: evaluate }
+      - { outcome: CSP410.O6, weight: 10, demand: understand }
+      - { outcome: CSP410.O7, weight: 10, demand: apply }
+      - { outcome: CSP410.O8, weight: 10, demand: create }
+labs: [source-comparison, timeline-atlas, evidence-inspector]
+scope_notes:
+  en: >-
+    This course studies how history was written; it does not retell the political history that HIS201, HIS202 and
+    HIS501 cover. It treats no region and no civilization as one uniform thing, and every claim about an author is
+    tied to a text and an edition. It does not rank historians by piety or school, and where Sunni, Twelver Shi'i,
+    Isma'ili or other authors are read, each is labelled accurately and described in terms its tradition would
+    accept. Persian, Turkish, Malay and Chinese works are read in named translations; the course does not teach
+    those languages. Modern debates are reported with attribution and are not settled here.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

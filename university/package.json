@@ -1,0 +1,37 @@
+{
+  "name": "islam-museum-university",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "ISLAM.MUSEUM Open Islamic Education: a free, self-paced, non-degree five-year programme of study. Built, tested and released apart from the museum website, on a host of its own.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node tools/check-curriculum.mjs",
+    "check:course": "node tools/check-course.mjs",
+    "check:lesson": "node tools/check-lesson.mjs",
+    "coverage": "node tools/coverage.mjs",
+    "names": "node tools/names.mjs",
+    "build": "node tools/build.mjs --target preview",
+    "build:release": "node tools/build.mjs --target release",
+    "serve": "node tools/serve.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "dependencies": {
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "@fontsource/amiri-quran": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/noto-naskh-arabic": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "@types/node": "^22.20.7",
+    "esbuild": "^0.24.0",
+    "marked": "^14.1.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

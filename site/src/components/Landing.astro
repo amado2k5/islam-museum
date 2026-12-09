@@ -21,13 +21,22 @@ import CoursesPromo from "./CoursesPromo.astro";
 import { isCourseLang, homePath } from "../lib/courses";
 import FestivityFront from "./FestivityFront.astro";
 import DiveFront from "./DiveFront.astro";
+import UniversityFront from "./UniversityFront.astro";
 import { festRegistry, festPath } from "../../../scripts/festivities";
 const { lang, path } = Astro.props as { lang: Lang; path: string };
-// The "Dive in" banner (DiveFront) is switched on only once DIVE's own host answers. DIVE is deployed apart from the
-// website, by its own workflows, and the landing page must not offer a door to an address that is not there yet:
-// set this to true in the change that follows DIVE's first production release
-// (docs/gaming/dive/release-and-deploy.md, section 4). Until then the seven landing pages are unchanged.
-const DIVE_IS_LIVE = false;
+// The "Dive in" banner (DiveFront) is shown only once DIVE's own host answers. DIVE is deployed apart from the
+// website, by its own workflows, and the landing page must not offer a door to an address that is not there
+// (docs/gaming/dive/release-and-deploy.md, sections 4 and 6). Switched on on 9 December 2026 by the founder's word,
+// after DIVE's first production release: https://dive.islam.museum answered that day. To take the banner off the
+// seven landing pages again, set this to false.
+const DIVE_IS_LIVE = true;
+// The "Learn as a university student" banner (UniversityFront), right below the arcade of doors. The open-learning
+// programme is built and deployed apart from the website, by its own workflows (university-build.yml,
+// university-deploy-uat.yml, university-deploy.yml), on a host of its own, university.islam.museum. Switched on by
+// the founder's instruction of 9 December 2026, so that the museum's next deploy shows it. Its note says in seven
+// languages that the programme grants no degree and that the courses are AI-written drafts no qualified reviewer has
+// checked. Until the programme's first release the host still serves its holding page (university/hosting/README.md).
+const UNIVERSITY_IS_LIVE = true;
 const T = ui(lang);
 const L = T.learn;
 const ORDER = ["path-islam-in-30-minutes", "path-meccan-period", "path-abyssinia-migrations", "path-women-around-the-prophet", "path-from-opposition-to-islam"];
@@ -66,6 +75,7 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
       <h1 id="hero-title" class="display">{T.landing.title_pre} <span class="hl">{T.landing.title_strong}</span> {T.landing.title_post}</h1>{TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
       {DIVE_IS_LIVE && <DiveFront lang={lang} />}
       <ViewpointArcade lang={lang} />
+      {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}
       <TodayCards lang={lang} />
     </div>
   </section>

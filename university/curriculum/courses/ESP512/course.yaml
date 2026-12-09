@@ -1,0 +1,276 @@
+id: ESP512
+kind: elective
+track: society-ethics-community
+elective_index: 4
+title:
+  en: "Contemporary social research: ethics, evidence and the case study"
+  ar: "البحث الاجتماعي المعاصر: الأخلاقيات والأدلة ودراسة الحالة"
+short:
+  en: Learn the ethics of research on people and communities, how to read surveys, statistics and published studies critically, how to review a body of research, and complete the track with an ethical research case study built only on public data and published work.
+  ar: تعلّم أخلاقيات البحث في الناس والجماعات، وكيف تُقرأ المسوح والإحصاءات والدراسات المنشورة قراءة ناقدة، وكيف تُراجَع حصيلة البحوث، واختم المسار بدراسة حالة بحثية أخلاقية تقوم على البيانات العامة والأعمال المنشورة وحدها.
+domain: sociology
+domains: [sociology, research]
+year: 5
+semester: 10
+hours: 80
+requires: [SOC301, RES401, ETH401, ESP410, ESP510, ESP511]
+concurrent: []
+description:
+  en: >-
+    This is the last course of the Society, ethics and community track and it carries the track's culminating
+    work: an ethical research case study. It gives no clinical or professional credential, and it uses public
+    data and published studies only. The learner carries out no interviews, surveys or observation, and collects
+    no personal data, because research with human participants requires approval by an ethics committee and
+    trained supervision, which this course does not supply. Within that limit there is much to learn. You study
+    research design and the case study, the history and principles of research ethics from the Nuremberg Code
+    to the Belmont Report, and the particular risks of research on Muslim communities. You learn to compute and
+    interpret survey estimates with their uncertainty, to read official statistics and indices, to analyse
+    published quantitative and qualitative studies, to conduct a small structured review, and to judge the
+    ethics of digital data. Modules 11 and 12 are stages of your own case study.
+why:
+  en: >-
+    The course completes the track by turning its analysis into a disciplined piece of research. It draws on the
+    theories of ESP410, the ethics of care and competence of ESP510 and the institutional analysis of ESP511,
+    and it asks for one study in which the question, the ethics, the evidence and the limits are all stated. The
+    result can stand alone or serve as the pilot of a capstone, and its methods serve RES501.
+outcomes:
+  - { id: ESP512.O1, level: create, text: { en: "Design and complete an ethical research case study on a stated question, using public data and published studies only, with protocol, ethics assessment, analysis and limits." } }
+  - { id: ESP512.O2, level: understand, text: { en: "Explain the history and principles of research ethics and what is required before any research with human participants may begin." } }
+  - { id: ESP512.O3, level: apply, text: { en: "Apply ethical principles to a research design, identifying risks to persons and to groups, including risks from publication and from digital data." } }
+  - { id: ESP512.O4, level: apply, text: { en: "Compute and interpret survey estimates from public data: proportions, weighted estimates, margins of error and differences between groups." } }
+  - { id: ESP512.O5, level: analyze, text: { en: "Analyse a published quantitative study for its design, its measures, its treatment of confounding and what its tables do and do not show." } }
+  - { id: ESP512.O6, level: analyze, text: { en: "Analyse a published qualitative study for its method, its evidence and the researcher's account of their own position." } }
+  - { id: ESP512.O7, level: evaluate, text: { en: "Evaluate a body of published studies by a small structured review with a stated search, inclusion criteria, appraisal and synthesis." } }
+  - { id: ESP512.O8, level: evaluate, text: { en: "Evaluate a claim made in public debate about a Muslim community against public data and published research." } }
+modules:
+  - n: 1
+    title: { en: "Questions, designs and the case study", ar: "الأسئلة والتصاميم ودراسة الحالة" }
+    summary: { en: "Research begins with a question that evidence could answer. You learn the kinds of question (descriptive, comparative, explanatory, interpretive), the designs that suit each, and the case study as a design in its own right: the intensive study of one instance to learn about a class of things. Flyvbjerg's defence of the case study and the rules of inference of King, Keohane and Verba frame what a single case can and cannot establish." }
+    outcomes: [ESP512.O1, ESP512.O5]
+    practice_minutes: 75
+    practice: { en: "Rewrite eight vague topics as answerable questions and name the kind of each; state for five published studies what the case is a case of; list what one case study could and could not establish about a wider class." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "From a topic to a question", ar: "من الموضوع إلى السؤال" }, objectives: ["Distinguish descriptive, comparative, explanatory and interpretive questions", "Rewrite a topic as a question that evidence could answer", "State what would count as an answer before looking at the data"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Designs and what they can show", ar: "التصاميم وما تستطيع بيانه" }, objectives: ["Describe cross-sectional, longitudinal, comparative and experimental designs", "Match a design to a question", "Explain why some questions cannot be answered with the data that exist"] }
+      - { n: 3, kind: reading, minutes: 65, title: { en: "The case study and its critics", ar: "دراسة الحالة ونقّادها" }, objectives: ["Define a case study as Yin presents it", "Summarise two of the five misunderstandings Flyvbjerg answers", "Explain what makes a case critical, typical or extreme"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "A case of what?", ar: "حالة تمثّل ماذا؟" }, objectives: ["State the wider class of which a given case is an instance", "Give reasons for choosing a case", "State what the case cannot tell us about the class"] }
+  - n: 2
+    title: { en: "Research ethics: history and principles", ar: "أخلاقيات البحث: تاريخها ومبادئها" }
+    summary: { en: "Modern research ethics was written after abuses. You read the Nuremberg Code, the Declaration of Helsinki and the Belmont Report with its three principles of respect for persons, beneficence and justice, and learn how ethics committees apply them. You set beside them the tradition's own duties: trust, the avoidance of harm, the verification of reports and the prohibition of prying. The module explains why this course does no research with human participants." }
+    outcomes: [ESP512.O2, ESP512.O3]
+    practice_minutes: 75
+    practice: { en: "Match ten requirements of an ethics application to the Belmont principle each serves; summarise the Nuremberg Code in ten points; list what a researcher would need in place before interviewing anyone, and say which of these this course does not supply." }
+    primary_source: { en: "The Belmont Report of 1979, read in full, with the ten points of the Nuremberg Code: the learner states each principle, its application (informed consent, assessment of risks and benefits, selection of subjects) and one example." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Why the codes were written", ar: "لماذا كُتبت المواثيق" }, objectives: ["Describe the abuses that led to the Nuremberg Code and to the Belmont Report", "State the first requirement of the Nuremberg Code", "Explain why social research can also harm"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "The Belmont Report", ar: "تقرير بلمونت" }, objectives: ["State the three principles of the report", "Explain the three applications: informed consent, assessment of risks and benefits, selection of subjects", "Distinguish practice from research as the report does"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Ethics committees and what they require", ar: "لجان الأخلاقيات ومتطلباتها" }, objectives: ["Describe what an ethics committee reviews before research begins", "List the elements of informed consent", "State why approval and trained supervision are required before any contact with participants"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Trust, verification and the prohibition of prying", ar: "الأمانة والتثبّت والنهي عن التجسس" }, objectives: ["State the tradition's duties of trust, verification of reports and concealment of faults", "Compare them with the Belmont principles without equating them", "Apply both to the question of what a researcher may publish about others"] }
+  - n: 3
+    title: { en: "Researching Muslim communities: particular risks", ar: "البحث في الجماعات المسلمة: مخاطر خاصة" }
+    summary: { en: "Some communities are studied often, by people with other purposes, and bear the cost. Research framed by security concerns, findings that stigmatise a whole group, and reports that expose small or vulnerable communities all do harm even when no individual is named. You study harm to groups, the researcher's position as insider or outsider, fair representation, and Smith's argument that the researched should have a say in research about them." }
+    outcomes: [ESP512.O3, ESP512.O8]
+    practice_minutes: 75
+    practice: { en: "Identify the possible harms to persons and to the group in four described research designs; rewrite three research questions that presuppose a stigmatising frame; write a positionality statement of 150 words for a described researcher and say what it changes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Harm to groups", ar: "الضرر الواقع على الجماعات" }, objectives: ["Explain how a group can be harmed when no individual is identified", "Describe over-research and research fatigue", "Identify a stigmatising frame in a research question"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Insider, outsider and the researcher's position", ar: "الباحث من الداخل ومن الخارج" }, objectives: ["State the advantages and risks of studying one's own community", "Write a short statement of a researcher's position", "Explain how position can shape access, questions and reading of evidence"] }
+      - { n: 3, kind: reading, minutes: 65, title: { en: "Who decides what is researched?", ar: "من يقرّر موضوع البحث؟" }, objectives: ["Summarise Smith's criticism of research done on communities without them", "State what she asks of researchers", "Consider with care how far her argument applies to Muslim minorities"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Fair representation in reporting", ar: "الإنصاف في العرض" }, objectives: ["Distinguish a finding about some members from a claim about a community", "State the checks that keep a report from stigmatising", "Rewrite a headline so that it matches the finding behind it"] }
+  - n: 4
+    title: { en: "Public data I: surveys", ar: "البيانات العامة: المسوح" }
+    summary: { en: "A survey estimates something about many people from answers given by a few. You learn how samples are drawn, why answers are weighted, how to compute a margin of error and what it leaves out, and how the public surveys identify religion. You work with published tables and documentation from the Pew Research Center, the World Values Survey, the Arab Barometer, the European Social Survey and Afrobarometer." }
+    outcomes: [ESP512.O4, ESP512.O5]
+    practice_minutes: 75
+    practice: { en: "Compute the margin of error at the 95 per cent level for six proportions and sample sizes, including a subgroup; compute a weighted estimate from a small table; test whether the difference between two groups exceeds its margin of error and state the conclusion in plain words." }
+    primary_source: { en: "Published tables, questionnaires and methods documentation of a public cross-national survey such as the Arab Barometer or the European Social Survey: the learner locates the question wording, the sample size and the weights, and recomputes two reported figures with their margins of error." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Population, sample and weights", ar: "المجتمع والعيّنة والأوزان" }, objectives: ["Distinguish the population, the sampling frame and the sample", "Explain why a probability sample allows inference and a convenience sample does not", "Explain why answers are weighted"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "The margin of error", ar: "هامش الخطأ" }, objectives: ["Compute the margin of error of a proportion at the 95 per cent level", "Show that a sample of 1,000 gives about three points either way for a proportion near one half", "Compute the larger margin for a subgroup of the sample"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Comparing two groups", ar: "المقارنة بين مجموعتين" }, objectives: ["Compute the difference between two proportions and its margin of error", "State whether the data support a difference", "Explain why many comparisons produce some differences by chance"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "How surveys identify religion, and what they miss", ar: "كيف تحدّد المسوحُ الدينَ وما الذي يفوتها" }, objectives: ["Describe how the main public surveys ask about religion", "Explain why some countries record religion in a census and others do not", "List errors a margin of error does not cover: wording, non-response and untruthful answers"] }
+  - n: 5
+    title: { en: "Public data II: official statistics and indices", ar: "البيانات العامة: الإحصاءات الرسمية والمؤشرات" }
+    summary: { en: "Censuses, registers and international databases such as the World Bank's indicators and the Human Development Reports describe whole populations, but their categories are made by people. You learn to read definitions, to compute rates with the right denominator, to compare groups of different age structure fairly, to recognise how a composite index hides its choices, and to avoid two classic errors: the ecological fallacy and the reversal known as Simpson's paradox." }
+    outcomes: [ESP512.O4, ESP512.O8]
+    practice_minutes: 75
+    practice: { en: "Compute rates per thousand from counts with the correct denominator for five cases; work one example in which a comparison reverses when a third variable is taken into account; recompute a simple composite index with a different weighting and report how the ranking changes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Categories are made, not found", ar: "التصنيفات تُصنع ولا توجد جاهزة" }, objectives: ["Explain how a census category for religion or ethnicity is defined", "Find the definition behind a published figure", "State how a change of definition can change a trend"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Rates, denominators and age", ar: "المعدّلات والمقامات والعمر" }, objectives: ["Compute a rate with the correct denominator", "Explain why a young population and an old one cannot be compared by crude rates", "Compare two groups within the same age bands"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Two classic errors", ar: "خطآن مشهوران" }, objectives: ["Work an example in which the overall comparison reverses within every subgroup", "Explain the ecological fallacy with an example of countries and persons", "State the check that guards against each error"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Inside a composite index", ar: "داخل المؤشر المركّب" }, objectives: ["List the components and weights of a published index", "Recompute it with a different weighting", "Explain why a rank in an index is not a measurement"] }
+  - n: 6
+    title: { en: "Reading quantitative studies", ar: "قراءة الدراسات الكمية" }
+    summary: { en: "Most quantitative studies in the social sciences report associations and argue about causes. You learn to find the design, the sample, the measures and the comparison in a paper, to read a regression table for the direction, size and uncertainty of an effect, to ask what else could explain it, and to recognise the practices that make findings unreliable, which the replication project of 2015 brought to light." }
+    outcomes: [ESP512.O5, ESP512.O7]
+    practice_minutes: 75
+    practice: { en: "Extract design, sample, measures and main comparison from two published papers into a standard form; read two regression tables and state each main result in one plain sentence with its uncertainty; list three alternative explanations for one reported association." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "The anatomy of a paper", ar: "بنية الورقة البحثية" }, objectives: ["Locate the question, design, sample, measures and results of a paper", "Distinguish what the authors found from what they conclude", "Record the limits the authors themselves state"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Reading a regression table", ar: "قراءة جدول الانحدار" }, objectives: ["Identify the outcome, the predictors and the controls in a table", "State the direction and size of a coefficient in plain words", "Interpret a standard error or a confidence interval"] }
+      - { n: 3, kind: seminar, minutes: 65, title: { en: "Association and cause", ar: "الارتباط والسببية" }, objectives: ["Define confounding with an example", "List alternative explanations for a reported association", "State what design would be needed to support a causal claim"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Why findings fail to repeat", ar: "لماذا لا تتكرّر النتائج" }, objectives: ["Describe selective reporting and the testing of many comparisons", "Summarise what the replication project of 2015 found", "Explain how stating the analysis in advance protects a study"] }
+  - n: 7
+    title: { en: "Reading qualitative studies", ar: "قراءة الدراسات الكيفية" }
+    summary: { en: "Interviews and long observation show meaning and process that numbers miss, and they are judged by other standards. You learn what ethnography and interview studies claim, what Geertz meant by thick description, the criteria of trustworthiness proposed by Lincoln and Guba, and how anonymity is protected. You practise assessing published studies; you do not conduct interviews or observation yourself." }
+    outcomes: [ESP512.O6, ESP512.O3]
+    practice_minutes: 75
+    practice: { en: "Assess two published qualitative studies with a standard form: setting, access, time in the field, number and kind of participants, analysis and reflexivity; identify three claims in one study and the evidence given for each; list the steps one study took to protect participants." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "What qualitative research claims", ar: "ما الذي يدّعيه البحث الكيفي" }, objectives: ["Describe ethnography and the interview study", "Explain what kind of generalisation such studies offer", "State what they cannot show: how common something is"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Thick description", ar: "الوصف الكثيف" }, objectives: ["Explain Geertz's notion of thick description with his example", "Distinguish description of behaviour from interpretation of meaning", "Identify thick description in a passage of a published study"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Assessing a qualitative study", ar: "تقويم دراسة كيفية" }, objectives: ["Record setting, access, duration, participants and method of analysis", "Apply the criteria of credibility, transferability, dependability and confirmability", "Assess the researcher's account of their own position"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Protecting those who spoke", ar: "حماية من تكلّموا" }, objectives: ["Describe anonymisation and its limits in small communities", "Explain how a detail can identify a person to those who know the setting", "State why this course assesses such studies and does not conduct them"] }
+  - n: 8
+    title: { en: "The structured review", ar: "المراجعة المنهجية المصغّرة" }
+    summary: { en: "One study proves little; the question is what the studies show together. A structured review states its question, searches by a recorded method, applies inclusion criteria fixed in advance, appraises each study and synthesises without counting votes. You learn the PRISMA 2020 reporting guideline and the scoping review of Arksey and O'Malley, and you carry out a small review whose every step another reader could repeat." }
+    outcomes: [ESP512.O7]
+    practice_minutes: 75
+    practice: { en: "Write a review question with inclusion and exclusion criteria; run and record a search, screen twenty records and draw the flow diagram with counts at each stage; extract five included studies into a table and write a synthesis of 200 words that reports disagreement." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Why reviews, and what kinds", ar: "لماذا المراجعات وما أنواعها" }, objectives: ["Explain the weakness of choosing studies that support a view", "Distinguish a systematic review, a scoping review and a narrative review", "State the stages of the scoping framework"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Question, criteria and search", ar: "السؤال والمعايير والبحث" }, objectives: ["Write a review question with its inclusion and exclusion criteria", "Record a search with its terms, sources and date", "Explain why the criteria are fixed before screening"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Screening and the flow diagram", ar: "الفرز ومخطط سير الاختيار" }, objectives: ["Screen records against the criteria and record the reason for each exclusion", "Draw a flow diagram with the count at each stage", "Check that the counts add up"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Appraisal and synthesis", ar: "التقويم والتوليف" }, objectives: ["Extract design, sample, measure and finding from each included study", "Appraise the risk of bias in each", "Synthesise without counting votes and report where studies disagree"] }
+  - n: 9
+    title: { en: "Digital data and its ethics", ar: "البيانات الرقمية وأخلاقياتها" }
+    summary: { en: "Posts on social media can be read by anyone, but that does not make them free material for research. Nissenbaum's idea of contextual integrity explains why: information flows carry the norms of the setting in which it was shared. You study the guidelines of the Association of Internet Researchers, the special protection that data-protection law gives to data revealing religious belief, and the rule of this course: no collection of personal posts or profiles." }
+    outcomes: [ESP512.O3, ESP512.O2]
+    practice_minutes: 75
+    practice: { en: "Apply the test of contextual integrity to five described uses of online material; classify eight data sources as aggregate and published, or personal and excluded from this course; write the ethical questions the internet research guidelines would raise for one described project." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "Public is not the same as free to use", ar: "العلني ليس مباحًا للاستعمال بالضرورة" }, objectives: ["Explain contextual integrity in Nissenbaum's sense", "Apply the test to a described use of online posts", "Explain why visibility is not consent"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "The internet research guidelines", ar: "إرشادات أخلاقيات البحث في الإنترنت" }, objectives: ["Describe the case-by-case approach of the guidelines of the Association of Internet Researchers", "List the questions they ask at each stage of a project", "State what they say about vulnerable groups and sensitive topics"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Data that reveal religious belief", ar: "البيانات الكاشفة عن المعتقد الديني" }, objectives: ["State that European data-protection law treats data revealing religious belief as a special category", "Explain why a list of people identified by religion is dangerous", "Describe re-identification from data thought to be anonymous"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "What this course allows", ar: "ما يسمح به هذا المقرر" }, objectives: ["Classify data sources as aggregate and published or as personal", "State the rule that no personal posts, profiles or messages are collected", "Find a published, aggregate alternative for a described need"] }
+  - n: 10
+    title: { en: "Measuring sensitive things", ar: "قياس الأمور الحسّاسة" }
+    summary: { en: "Religiosity, discrimination, prejudice and wellbeing are hard to measure because people may not say what they do or think. You learn validity and reliability, how scales are built and tested, how translation can change a question, and the designs researchers use when direct questions fail, such as matched applications and list experiments. You also learn why counts of recorded incidents measure reporting as well as events." }
+    outcomes: [ESP512.O5, ESP512.O8, ESP512.O4]
+    practice_minutes: 75
+    practice: { en: "Assess the validity of three published measures of religiosity against what they claim to measure; compute the estimate from a described list experiment; test a public claim about rising incidents against the recording rules behind the figures." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Validity and reliability", ar: "الصدق والثبات" }, objectives: ["Distinguish validity from reliability", "Explain how several questions are combined into a scale and tested for consistency", "Give an example of a reliable measure that is not valid"] }
+      - { n: 2, kind: workshop, minutes: 65, title: { en: "Measuring religiosity", ar: "قياس التديّن" }, objectives: ["List the dimensions that measures of religiosity try to capture", "Assess whether a measure built for one religion fits another", "Explain how translation can change what a question asks"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "When people will not say: indirect designs", ar: "حين لا يُفصح الناس: التصاميم غير المباشرة" }, objectives: ["Describe the design of a list experiment", "Compute its estimate from the two group means", "Describe matched applications as a measure of discrimination"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Recorded incidents and real events", ar: "الحوادث المسجّلة والوقائع الفعلية" }, objectives: ["Explain why recorded incidents depend on reporting and recording rules", "Compare a figure from police records with one from a victimisation survey", "Evaluate a public claim of a rise or fall against both"] }
+  - n: 11
+    title: { en: "Designing the case study", ar: "تصميم دراسة الحالة" }
+    summary: { en: "The first project stage. You choose a question about a Muslim community or society that public data and published studies can answer, select the case and say what it is a case of, write the protocol before looking at results, and complete an ethics assessment: who could be harmed by this study or its publication, how the harm is avoided, and what would be required to go further with human participants." }
+    outcomes: [ESP512.O1, ESP512.O3]
+    practice_minutes: 75
+    practice: { en: "Write the protocol of your case study: question, case, sources, measures, analysis and what would count as an answer; complete the ethics assessment form; list the public datasets and the search for published studies with the date of each." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "Question and case", ar: "السؤال والحالة" }, objectives: ["State the research question and the kind of question it is", "State what the case is a case of and why it was chosen", "Confirm that public data and published studies can answer it"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "The protocol", ar: "خطة البحث المسبقة" }, objectives: ["List the sources, the measures and the analysis before looking at results", "State what result would count against your expectation", "Record the date and version of the protocol"] }
+      - { n: 3, kind: project, minutes: 65, title: { en: "The ethics assessment", ar: "التقويم الأخلاقي" }, objectives: ["Identify who could be harmed by the study or its publication", "State how each risk is avoided or reduced", "State what approval and supervision further work with participants would require"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Checking the design", ar: "مراجعة التصميم" }, objectives: ["Check the design against the errors of modules 4 to 6", "Check the question for a stigmatising frame", "Revise the protocol and record the changes"] }
+  - n: 12
+    title: { en: "Carrying out, reporting and reviewing the case study", ar: "تنفيذ دراسة الحالة وكتابتها ومراجعتها" }
+    summary: { en: "The second project stage. You carry out the review and the analysis to the protocol, record every departure from it, report estimates with their uncertainty, weigh rival explanations, and write the study so that another reader can repeat it from the appendix. You review it against the published criteria, with particular attention to fair representation. The course and the track close with a cumulative review." }
+    outcomes: [ESP512.O1, ESP512.O7, ESP512.O8]
+    practice_minutes: 75
+    practice: { en: "Complete the analysis and log every departure from the protocol; write the method appendix with sources, dates and computations; review the study against the rubric, revise it, and complete a cumulative retrieval set across the track." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "Review and analysis", ar: "المراجعة والتحليل" }, objectives: ["Carry out the structured review as planned and record the counts", "Compute the planned estimates with their margins of error", "Log every departure from the protocol with its reason"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "Writing the study", ar: "كتابة الدراسة" }, objectives: ["Report findings with their uncertainty and their sources", "Weigh at least two rival explanations", "State the limits of the case and of the data"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "The appendix and the review for fairness", ar: "الملحق ومراجعة الإنصاف" }, objectives: ["Write an appendix from which the work could be repeated", "Check every general statement against the finding behind it", "Review the study against the rubric and plan revisions"] }
+      - { n: 4, kind: review, minutes: 65, title: { en: "Review of the course and the track", ar: "مراجعة المقرر والمسار" }, objectives: ["Recall the principles, measures and methods of the twelve modules", "Recall one method from each of the four courses of the track and where it was used", "State what a capstone project would add and what approvals it would need"] }
+readings:
+  - { id: r1, kind: primary, access: open, cite: "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (1979).", note: { en: "Read in full in module 2. The basis of the ethics assessment of the project." } }
+  - { id: r2, kind: primary, access: open, cite: "The Nuremberg Code (1947), and World Medical Association, Declaration of Helsinki (1964, with later revisions).", note: { en: "The founding documents of modern research ethics, read in module 2." } }
+  - { id: r3, kind: primary, access: open, cite: "aline shakti franzke, Anja Bechmann, Michael Zimmer, Charles M. Ess and the Association of Internet Researchers, Internet Research: Ethical Guidelines 3.0 (2019).", note: { en: "The guidelines studied in module 9." } }
+  - { id: r4, kind: primary, access: open, cite: "Public survey data with questionnaires and methods: Pew Research Center; World Values Survey; Arab Barometer; European Social Survey; Afrobarometer.", note: { en: "The surveys used as data in modules 4 and 10 and in the project. Some require free registration." } }
+  - { id: r5, kind: primary, access: open, cite: "Public statistical databases: World Bank, World Development Indicators; United Nations Development Programme, Human Development Reports and data.", note: { en: "Official statistics and indices used in module 5 and in the project." } }
+  - { id: r6, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), Riyad al-salihin, chapters on concealing the faults of others, on verifying what one says and reports, and on the prohibition of prying.", note: { en: "The tradition's own duties set beside the modern codes in the seminar of module 2." } }
+  - { id: r7, kind: reference, access: open, cite: "Matthew J. Page and others, 'The PRISMA 2020 Statement: An Updated Guideline for Reporting Systematic Reviews', BMJ 372 (2021).", note: { en: "The reporting guideline and flow diagram used in module 8 and in the project." } }
+  - { id: r8, kind: secondary, access: library, cite: "Robert K. Yin, Case Study Research: Design and Methods (Sage, first published 1984; later editions).", note: { en: "The standard guide to the case study as a design. Used in modules 1 and 11." } }
+  - { id: r9, kind: secondary, access: library, cite: "Bent Flyvbjerg, 'Five Misunderstandings About Case-Study Research', Qualitative Inquiry 12 (2006).", note: { en: "A defence of what a single case can show. Read in module 1." } }
+  - { id: r10, kind: secondary, access: library, cite: "Gary King, Robert O. Keohane and Sidney Verba, Designing Social Inquiry: Scientific Inference in Qualitative Research (Princeton University Press, 1994).", note: { en: "Rules of inference for small numbers of cases. Background for modules 1 and 6." } }
+  - { id: r11, kind: secondary, access: library, cite: "Alan Bryman, Social Research Methods (Oxford University Press, first published 2001; later editions).", note: { en: "A general textbook, used as a reference for designs and methods throughout." } }
+  - { id: r12, kind: secondary, access: library, cite: "Mark Israel and Iain Hay, Research Ethics for Social Scientists (Sage, 2006).", note: { en: "On how ethical principles are applied in social research. Companion to modules 2 and 3." } }
+  - { id: r13, kind: secondary, access: library, cite: "Linda Tuhiwai Smith, Decolonizing Methodologies: Research and Indigenous Peoples (Zed Books, 1999).", note: { en: "Written from the experience of indigenous peoples. Read in module 3 with care about how far it transfers." } }
+  - { id: r14, kind: secondary, access: library, cite: "Robert M. Groves and others, Survey Methodology, 2nd edn (Wiley, 2009).", note: { en: "The standard account of sampling, weighting and the sources of survey error. Background for module 4." } }
+  - { id: r15, kind: secondary, access: library, cite: "Joel Best, Damned Lies and Statistics: Untangling Numbers from the Media, Politicians, and Activists (University of California Press, 2001).", note: { en: "On how social statistics are produced and misused. Background for modules 5 and 10." } }
+  - { id: r16, kind: secondary, access: library, cite: "Open Science Collaboration, 'Estimating the Reproducibility of Psychological Science', Science 349 (2015).", note: { en: "The replication project discussed in module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Clifford Geertz, 'Thick Description: Toward an Interpretive Theory of Culture', in The Interpretation of Cultures (Basic Books, 1973).", note: { en: "The essay read in module 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Yvonna S. Lincoln and Egon G. Guba, Naturalistic Inquiry (Sage, 1985).", note: { en: "The source of the criteria of trustworthiness applied in module 7." } }
+  - { id: r19, kind: secondary, access: library, cite: "Hilary Arksey and Lisa O'Malley, 'Scoping Studies: Towards a Methodological Framework', International Journal of Social Research Methodology 8 (2005).", note: { en: "The framework for a small structured review, used in module 8." } }
+  - { id: r20, kind: secondary, access: library, cite: "Helen Nissenbaum, 'Privacy as Contextual Integrity', Washington Law Review 79 (2004).", note: { en: "The concept applied to online material in module 9." } }
+  - { id: r21, kind: secondary, access: library, cite: "Sophie Gilliat-Ray, Muslims in Britain: An Introduction (Cambridge University Press, 2010).", note: { en: "An example of a careful synthesis built from census data and published studies." } }
+terms:
+  - { term: "research question", gloss: { en: "A question stated so that evidence could answer it." } }
+  - { term: "case study", gloss: { en: "The intensive study of one instance in order to learn about a class." } }
+  - { term: "protocol", gloss: { en: "The written plan of a study, fixed before results are seen." } }
+  - { term: "informed consent", gloss: { en: "Agreement to take part, given freely with understanding of what is involved." } }
+  - { term: "respect for persons", gloss: { en: "The Belmont principle that people decide for themselves and the vulnerable are protected." } }
+  - { term: "beneficence", gloss: { en: "The Belmont principle of avoiding harm and increasing benefit." } }
+  - { term: "justice", gloss: { en: "The Belmont principle that the burdens and benefits of research are fairly shared." } }
+  - { term: "ethics committee", gloss: { en: "A body that reviews research with human participants before it may begin." } }
+  - { term: "group harm", gloss: { en: "Damage to the standing or safety of a community from research about it." } }
+  - { term: "positionality", gloss: { en: "The researcher's relation to those studied and its effect on the work." } }
+  - { term: "amana", ar: "الأمانة", gloss: { en: "Trust: what is confided or entrusted must be kept faithfully." } }
+  - { term: "tathabbut", ar: "التثبّت", gloss: { en: "Verification of a report before acting on it or passing it on." } }
+  - { term: "tajassus", ar: "التجسس", gloss: { en: "Prying into what people keep private, which the tradition forbids." } }
+  - { term: "sitr", ar: "السَّتر", gloss: { en: "Concealing the faults of others." } }
+  - { term: "darar", ar: "الضرر", gloss: { en: "Harm, which the legal tradition requires to be avoided and removed." } }
+  - { term: "population", gloss: { en: "All the people or units a study wants to describe." } }
+  - { term: "probability sample", gloss: { en: "A sample in which every unit has a known chance of selection." } }
+  - { term: "weight", gloss: { en: "A factor that adjusts answers so the sample matches the population." } }
+  - { term: "margin of error", gloss: { en: "The range around an estimate that reflects sampling uncertainty alone." } }
+  - { term: "confidence interval", gloss: { en: "The range within which the true value plausibly lies at a stated level." } }
+  - { term: "non-response", gloss: { en: "The failure of selected people to take part or to answer a question." } }
+  - { term: "denominator", gloss: { en: "The number of people at risk, by which a count is divided to give a rate." } }
+  - { term: "composite index", gloss: { en: "A single score built from several indicators with chosen weights." } }
+  - { term: "ecological fallacy", gloss: { en: "Drawing conclusions about persons from data about groups." } }
+  - { term: "Simpson's paradox", gloss: { en: "A comparison that reverses when the data are divided by a third variable." } }
+  - { term: "confounding", gloss: { en: "The presence of a third factor that explains an apparent link." } }
+  - { term: "validity", gloss: { en: "Whether a measure captures what it claims to measure." } }
+  - { term: "reliability", gloss: { en: "Whether a measure gives consistent results." } }
+  - { term: "list experiment", gloss: { en: "An indirect survey design that estimates a sensitive answer without asking anyone directly." } }
+  - { term: "thick description", gloss: { en: "Description that conveys the meaning of an act to those who perform it." } }
+  - { term: "anonymisation", gloss: { en: "Removing what could identify a person, never perfectly in small settings." } }
+  - { term: "structured review", gloss: { en: "A review of studies with a recorded search and criteria fixed in advance." } }
+  - { term: "inclusion criteria", gloss: { en: "The stated rules that decide which studies enter a review." } }
+  - { term: "risk of bias", gloss: { en: "Features of a study's design that could distort its result." } }
+  - { term: "contextual integrity", gloss: { en: "The idea that information should flow according to the norms of its setting." } }
+  - { term: "special category data", gloss: { en: "Personal data, including data revealing religious belief, given stronger legal protection." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task that has a checkable result: a computed margin of error, an extraction form, a flow diagram whose counts add up, an ethics assessment of a written design. Modules 1 to 10 end with a mixed set that includes one public claim to evaluate. Modules 11 and 12 are checked against the rubric of the case study. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "An ethical research case study" }
+    minutes: 600
+    brief: { en: "Carry out one research case study on a stated question about a Muslim community or society at a named time and place, using public data and published studies only. Do not interview, survey, observe or contact anyone, and do not collect personal posts, profiles or messages. Write the protocol first and date it: question, the case and what it is a case of, sources, measures, analysis, and what would count against your expectation. Complete an ethics assessment: who could be harmed by the study or its publication, how each risk is avoided, and what approval and trained supervision would be required to extend the work to human participants. Then conduct a small structured review of at least eight published studies with a recorded search, criteria and flow diagram; analyse at least one public dataset or published table, reporting estimates with margins of error; weigh at least two rival explanations; and write the study in 3,000 to 4,000 words with a method appendix from which it could be repeated. Log every departure from the protocol. State the limits plainly and make no claim about Muslims at large. The study earns no clinical or professional credential." }
+    rubric:
+      - { criterion: "Ethics assessment and boundary", levels: ["Human participants or personal data are used, or ethics is ignored", "The boundary is kept but risks are not assessed", "Risks to persons and groups are identified and avoided; only public data and published studies are used", "As before, with a precise account of the approvals and supervision further work would need"] }
+      - { criterion: "Protocol and reproducibility", levels: ["No protocol; the work cannot be repeated", "A protocol written after the analysis or incomplete", "A dated prior protocol and an appendix that allow repetition", "As before, with every departure logged and its effect on the findings assessed"] }
+      - { criterion: "Structured review", levels: ["Studies chosen to support a view", "A search is described but criteria or counts are missing", "Recorded search, stated criteria, flow diagram and appraisal", "As before, with a synthesis that reports disagreement and the weight of each study"] }
+      - { criterion: "Analysis of public data", levels: ["Figures are quoted without source or uncertainty", "Figures are sourced but misread", "Estimates are correctly computed with margins of error and question wording", "As before, with checks for the classic errors and rival explanations weighed"] }
+      - { criterion: "Fair representation and limits", levels: ["The case is generalised to Muslims at large or framed in a stigmatising way", "Some over-generalisation remains", "Claims are limited to the case and fairly worded", "As before, with every general statement tied to the finding behind it and the limits stated plainly"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of principles, designs and terms; practical tasks (margins of error and a comparison of groups, a rate with the right denominator, a regression table to read, an extraction and appraisal of a short study, an ethics assessment of a written design); and one extended answer evaluating a claim from public debate against data and studies supplied. It is not timed and can be retaken after review with different material." }
+    blueprint:
+      - { outcome: ESP512.O1, weight: 10, demand: create }
+      - { outcome: ESP512.O2, weight: 10, demand: understand }
+      - { outcome: ESP512.O3, weight: 15, demand: apply }
+      - { outcome: ESP512.O4, weight: 15, demand: apply }
+      - { outcome: ESP512.O5, weight: 15, demand: analyze }
+      - { outcome: ESP512.O6, weight: 10, demand: analyze }
+      - { outcome: ESP512.O7, weight: 15, demand: evaluate }
+      - { outcome: ESP512.O8, weight: 10, demand: evaluate }
+labs: [ethical-case-studio, evidence-inspector, source-comparison, review-studio]
+scope_notes:
+  en: >-
+    This course uses public data and published studies only. It involves no research with human participants:
+    no interviews, surveys, observation or collection of personal data, online or offline. Anyone who wishes to
+    do such research needs the approval of an ethics committee and trained supervision, which this course does
+    not provide and cannot replace. It keeps the boundary of its track: it describes and analyses, and it does
+    not train counsellors, chaplains or advisers. It gives no clinical or professional credential and does not
+    qualify anyone as a professional researcher. It makes no claim about Muslims at large from one case, and it
+    treats no community as a problem to be explained.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

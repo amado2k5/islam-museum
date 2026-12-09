@@ -1,0 +1,288 @@
+id: HER401
+kind: core
+title:
+  en: "Manuscripts, codicology and digital preservation"
+  ar: "المخطوطات وعلم المخطوط والحفظ الرقمي"
+short:
+  en: "Reading a digitised Arabic manuscript as an object and as a text: describing it, transcribing it with every doubt marked, and checking what its images and metadata may be used for."
+  ar: "قراءة المخطوط العربي المرقمن بوصفه أثرًا ماديًّا ونصًّا: وصفه، ونقل نصه مع بيان كل موضع شك، والتحقق مما يجوز فعله بصوره وبياناته."
+domain: manuscripts
+domains: [manuscripts, research, arabic]
+year: 4
+semester: 8
+hours: 80
+requires: [ARB302, RES401]
+concurrent: []
+description:
+  en: >-
+    Almost everything you have read in this programme reached print from handwritten copies. This course takes you
+    to those copies, through the high-resolution images that libraries now publish. You begin by opening one
+    digitised Arabic manuscript in a viewer and learning to say exactly what you are looking at: an object, its
+    images and its catalogue record are three different things. You then study the book as an object (paper,
+    quires, catchwords, ruling, binding), the main families of script in outline, and the apparatus of the page:
+    headings, corrections, collation marks and marginal notes. You learn to read the notes that give a copy its
+    history: the colophon, ownership and endowment notes, and certificates of audition. The centre of the course is
+    transcription, taught as a discipline of honesty: you reproduce what the page has, mark what is unclear, lost
+    or supplied, and never correct silently. You then write a catalogue record, learn how the IIIF standard lets an
+    image be cited down to a region of a page, audit the rights and licences attached to images and metadata, and
+    learn the first rules of keeping digital work alive. The course ends with a dossier on one manuscript.
+why:
+  en: >-
+    RES501 and HER501 both require this course: the first builds its ethics of provenance and its data plans on the
+    description and the rights audit taught here, and the second turns them into a contribution fit for public
+    reuse. The manuscripts and digital heritage track starts from this course and continues with MSP410 on
+    palaeography, MSP510 on codicology and bibliography, MSP511 on digital editions and MSP512 on preservation.
+    Several other tracks list it as useful preparation for work on unpublished texts.
+outcomes:
+  - { id: HER401.O1, level: evaluate, text: { en: "Catalogue a digitised Arabic manuscript, transcribe from its images with every uncertainty marked, and audit the metadata and the licensing of its digital surrogate." } }
+  - { id: HER401.O2, level: remember, text: { en: "Identify the physical parts of a codex and the main families of Arabic book script, with the Arabic and English terms for each." } }
+  - { id: HER401.O3, level: analyze, text: { en: "Interpret colophons, ownership and endowment notes, collation notes and audition certificates as evidence for the history of a copy." } }
+  - { id: HER401.O4, level: apply, text: { en: "Transcribe a folio by stated conventions, in a diplomatic and a normalised form, marking unclear, lost, supplied, deleted and added text and correcting nothing silently." } }
+  - { id: HER401.O5, level: apply, text: { en: "Write a catalogue record with the standard elements and identify a text and its author from incipit, title and reference works." } }
+  - { id: HER401.O6, level: apply, text: { en: "Read an IIIF manifest, cite a manuscript image by canvas and region, and compare two manuscripts in a viewer." } }
+  - { id: HER401.O7, level: analyze, text: { en: "Distinguish the rights status of a manuscript, of its images and of its metadata, and determine from the stated licence what may be done with each." } }
+  - { id: HER401.O8, level: understand, text: { en: "Explain the first principles of digital preservation: open formats, descriptive metadata, fixity, multiple copies and persistent identifiers." } }
+  - { id: HER401.O9, level: create, text: { en: "Assemble a transcription dossier on one manuscript that another reader can check against the images line by line." } }
+modules:
+  - n: 1
+    title: { en: "Meeting a manuscript on screen", ar: "لقاء المخطوط على الشاشة" }
+    summary: { en: "You open one digitised Arabic manuscript, supplied by the course from a library that publishes its images openly, and learn to find your way: the shelfmark, the folio and its two sides, the difference between an image number and a folio number. You learn that the object, its digital surrogate and its catalogue record are three things that can disagree, and what images cannot show. You write a first description in three columns: what I see, what I infer, what I cannot tell." }
+    outcomes: [HER401.O2, HER401.O6]
+    practice_minutes: 60
+    practice: { en: "For three further digitised manuscripts record institution, shelfmark, number of folios and the folio reference of five given images; for each, list two things the images cannot tell you; sort twelve statements about a manuscript into observed, inferred and taken from the record." }
+    primary_source: { en: "One complete digitised Arabic manuscript of a text already read in the programme, opened in the manuscript workspace from the holding library's IIIF images: the learner pages through it from cover to cover and records what is on each of the first and last ten images." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Manuscript workspace: opening a codex in a viewer", ar: "مختبر المخطوطات: فتح مخطوط في برنامج العرض" }, objectives: ["Open a digitised manuscript and move through it by page, by thumbnail and by zoom", "Record the institution, collection and shelfmark exactly as the library gives them", "Give a folio reference with recto or verso for five images"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Object, surrogate, record: three things under one shelfmark", ar: "الأصل والصورة والبطاقة: ثلاثة أشياء تحت رقم حفظ واحد" }, objectives: ["Distinguish the manuscript, its digital surrogate and its catalogue record", "List five things that images do not show, such as size, the feel of the paper and the structure of the quires", "Explain why a statement about a manuscript should say which of the three it rests on"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Work, text, copy: the vocabulary of the handwritten book", ar: "التأليف والنص والنسخة: مفردات الكتاب المخطوط" }, objectives: ["Distinguish a work, a recension, a copy and a witness", "Define autograph, exemplar, apograph and composite volume", "Explain in outline who copied books and how copies were paid for, corrected and transmitted"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A first description: seen, inferred, unknown", ar: "وصف أول: المشاهَد والمستنتَج والمجهول" }, objectives: ["Describe the first and last pages of the manuscript in plain words", "Separate each statement into seen, inferred or unknown", "Compare your description with the library's record and list the differences without resolving them yet"] }
+  - n: 2
+    title: { en: "The codex as an object: materials and making", ar: "الكتاب المخطوط: مادته وصناعته" }
+    summary: { en: "A manuscript is made before it is written. You learn the supports (papyrus, parchment and above all paper, whose spread Jonathan Bloom describes), how sheets were folded into quires and the quires kept in order by signatures and catchwords, how the page was ruled and the inks prepared, and how the Islamic binding with its flap protected the book. For each feature you learn what can be seen in images and what needs the object in the hand, and you read a medieval treatise on inks as a craftsman's source." }
+    outcomes: [HER401.O2]
+    practice_minutes: 80
+    practice: { en: "Label the parts of a codex on six images; check the catchwords across twenty openings of the course manuscript and report any break in sequence; count lines per page on ten pages and say whether a ruling board was used; describe a binding from its images in five sentences." }
+    primary_source: { en: "The treatise on inks and bookmaking attributed to al-Mu'izz b. Badis, 'Umdat al-kuttab, a recipe for black ink and the passage on preparing the pen: read in Arabic with support beside Martin Levey's translation, and the ingredients and steps listed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Papyrus, parchment, paper", ar: "البردي والرَّق والورق" }, objectives: ["Describe the three supports and the periods and regions in which each was used for Arabic books", "Summarise Bloom's account of how paper spread through the Islamic world and what it changed", "Distinguish laid lines, chain lines and a watermark, and say what a watermark can date"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Quires, signatures and catchwords", ar: "الكراريس وأرقامها والتعقيبات" }, objectives: ["Explain how bifolia are nested into a quire and name the common quire of five bifolia", "Find catchwords on a run of pages and use them to test whether leaves are in order", "Distinguish original foliation from a later librarian's numbering"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Ruling, pens and inks: a craftsman's treatise", ar: "التسطير والأقلام والأحبار: رسالة من أهل الصنعة" }, objectives: ["Describe the ruling board and the traces it leaves on a page", "Read a recipe for ink from the treatise attributed to Ibn Badis and list its ingredients", "Distinguish carbon ink from iron-gall ink by their behaviour on the page over time"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Binding and what images show of it", ar: "التجليد وما تُظهره الصور منه" }, objectives: ["Name the parts of an Islamic binding, including the fore-edge flap and the envelope flap", "Explain why a binding is often later than the text block it protects", "Describe a binding from images and state what cannot be judged from them"] }
+  - n: 3
+    title: { en: "Scripts in outline", ar: "الخطوط: نظرة إجمالية" }
+    summary: { en: "You learn to recognise the main families of Arabic book hand: the angular early scripts, the round scripts that tradition groups as the Six Pens, the Maghribi hands of the west, the hanging scripts of the Persianate east, and the rapid, sparsely pointed hands in which scholars copied for themselves. The aim is recognition and reading, not connoisseurship: you build a table of letterforms for one hand and learn why script alone dates a manuscript only loosely. MSP410 takes palaeography further." }
+    outcomes: [HER401.O2, HER401.O4]
+    practice_minutes: 80
+    practice: { en: "Assign fifteen images to a family of script with the features that decided you; complete a table of letterforms for a second hand; read aloud ten lines in a sparsely pointed scholar's hand with a printed text as control, and list the letters that gave trouble." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The early scripts", ar: "الخطوط الأولى" }, objectives: ["Describe the slanting Hijazi script and the angular scripts called Kufic, with their approximate periods", "Explain how the marking of consonants and vowels developed in early copies", "State why early Qur'an fragments are central evidence for the history of Arabic script"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The round scripts and the Six Pens", ar: "الخطوط اللينة والأقلام الستة" }, objectives: ["Name the Six Pens and the three calligraphers tradition credits with shaping them: Ibn Muqla, Ibn al-Bawwab and Yaqut al-Musta'simi", "Recognise naskh as the ordinary book hand of the central lands", "Explain why the traditional account is treated with caution by historians of script"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Maghribi, nasta'liq and the scholar's hand", ar: "الخط المغربي والنستعليق وخط العلماء" }, objectives: ["Recognise Maghribi script by its letter shapes and its pointing of fa' and qaf", "Recognise nasta'liq by its hanging line and say where and for which languages it was used", "Describe the features of a rapid scholar's hand: missing points, ligatures, abbreviations"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Arabic script lab: a table of letterforms for one hand", ar: "مختبر الخط العربي: جدول صور الحروف في خط واحد" }, objectives: ["Collect the initial, medial, final and isolated form of each letter from one manuscript", "Note the scribe's characteristic ligatures and his habit with points", "State why script is weak evidence for a date when taken alone"] }
+  - n: 4
+    title: { en: "The page and its apparatus", ar: "الصفحة وما عليها من علامات" }
+    summary: { en: "A manuscript page carries more than its text. You learn how a book opens and announces itself, how headings and divisions are marked in red or by overlining, and the system by which copyists and readers corrected a text: collation against the exemplar, the omission sign that sends the eye to the margin, the cancelling stroke, the mark of a doubtful reading and the note of a variant from another copy. You read what the hadith scholars, who codified these practices, say about them. ARB401 taught the layout of commentary and gloss; here you read the marks." }
+    outcomes: [HER401.O2, HER401.O3]
+    practice_minutes: 80
+    practice: { en: "On ten pages of the course manuscript find and classify every correction, omission sign, cancellation and variant note; expand twelve common abbreviations; from the collation notes, state how far the copy was checked against its exemplar and by whom, if it says." }
+    primary_source: { en: "Ibn al-Salah, Ma'rifat anwa' 'ilm al-hadith, the chapter on writing down hadith and fixing the text of a book, with a parallel passage from al-Qadi 'Iyad's al-Ilma': read in Arabic with support, and each rule on collation, insertion and cancellation matched to an example on a manuscript page." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How a book opens: title page, preface, incipit", ar: "كيف يُفتتح الكتاب: صفحة العنوان والخطبة وفاتحة النص" }, objectives: ["Identify the title page and distinguish what the scribe wrote on it from later additions", "Recognise the opening formulae and find where the author's own words begin", "Record an incipit and an explicit in the form catalogues use"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Headings, rubrication and abbreviations", ar: "العناوين والكتابة بالحمرة والاختصارات" }, objectives: ["Describe how chapters, sections and lemmata are marked by red ink, larger script or overlining", "Expand the common abbreviations of hadith chains and of commentary", "Explain how the loss of colour in a black and white image can hide the structure of a page"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Collation and correction: the scholars' rules", ar: "المقابلة والتصحيح: قواعد أهل العلم" }, objectives: ["Summarise what Ibn al-Salah requires of a copyist who collates his copy", "Identify on a page the omission sign, the cancelling stroke, the mark of confirmation and the mark of a doubtful reading", "Explain what a note of collation in the margin records"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Reading the margins", ar: "قراءة الحواشي" }, objectives: ["Distinguish a correction, a variant from another copy, a gloss and a reader's remark", "Identify which marginal notes are in the scribe's hand and which are later", "Record each marginal note with its place on the page and the word it attaches to"] }
+  - n: 5
+    title: { en: "The history of a copy: colophons, notes and certificates", ar: "تاريخ النسخة: قيود الختام والتملك والوقف والسماع" }
+    summary: { en: "Around the text a manuscript carries documents of its own life. The colophon may name the scribe, the date, the place and the exemplar. Ownership notes and seals trace the hands the book passed through, endowment notes fix it in a library, and certificates of audition, which you met in HAD401, record who read it with whom. You learn the formulae of each, how dates are expressed and converted, and the cautions: a colophon can be copied from the exemplar, and a note can be added to raise a book's value. You apply RES401's source criticism to each note." }
+    outcomes: [HER401.O3]
+    practice_minutes: 80
+    practice: { en: "Extract scribe, date, place and exemplar from six colophons and convert each date; read eight ownership and endowment notes and order them in time; list the persons in two audition certificates by role; for each of three notes, state one reason to trust it and one to doubt it." }
+    primary_source: { en: "A colophon, a set of ownership and endowment notes and one audition certificate from digitised manuscripts supplied by the course: transcribed, translated and arranged as a dated history of each copy." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The colophon and its formulae", ar: "قيد الختام وصيغه" }, objectives: ["Identify the parts of a colophon: completion formula, scribe, date, place, exemplar, prayer", "Read a date expressed in words, including the day counted from the end of the month", "Convert a Hijri date to the Common Era and say when the result is a span of two years"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Owners, seals and endowments", ar: "التملكات والأختام والوقفيات" }, objectives: ["Read the common formulae of ownership, purchase and reading notes", "Read an endowment note and state the founder, the beneficiary and the condition", "Describe what a seal impression adds and why seals are hard to read from images"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Certificates of audition and licences to transmit", ar: "السماعات والإجازات" }, objectives: ["Identify in a certificate the authority, the reader, the listeners, the writer of the record, the place and the date", "Explain, with Konrad Hirschler's work, what such certificates show about who read what", "Distinguish an audition certificate from a licence to transmit"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A dated history of one copy, and its doubts", ar: "تاريخ مؤرَّخ لنسخة واحدة وما فيه من شكوك" }, objectives: ["Arrange every dated note of a manuscript on a timeline of its life", "Give two ways a colophon or note can mislead, with the signs to look for", "State the provenance of the copy in calibrated language with the gaps shown"] }
+  - n: 6
+    title: { en: "Transcription I: conventions and marks of uncertainty", ar: "نقل النص ١: الاصطلاحات وعلامات الشك" }
+    summary: { en: "A transcription is a report on a page, and its first duty is to say what is there. You learn the difference between a diplomatic transcription, a normalised one and an edition, and a fixed set of marks adapted from the Leiden conventions: for letters read with doubt, for text lost and its extent, for text you supply, for what the scribe deleted or added, and for abbreviations you expand. You learn how the same distinctions are named in the TEI Guidelines. From now on you never correct silently: every intervention is visible." }
+    outcomes: [HER401.O4]
+    practice_minutes: 80
+    practice: { en: "Transcribe twenty clear lines diplomatically and then normalise them, listing every change you made; mark up eight short damaged passages with the correct signs; find the unmarked interventions in a sample transcription set beside its image and mark each properly." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Diplomatic, normalised, edited: three kinds of text", ar: "النقل الحرفي والنقل المضبوط والنص المحقق: ثلاثة أنواع" }, objectives: ["Distinguish a diplomatic transcription, a normalised transcription and a critical edition by aim and by what each may change", "State which features a diplomatic transcription keeps: line breaks, missing points, the scribe's spelling", "Explain why a transcription must say which kind it is"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The marks: unclear, lost, supplied, deleted, added", ar: "العلامات: المشكوك فيه والساقط والمضاف من الناقل والمضروب عليه والملحق" }, objectives: ["Apply the course's sign for each of the five cases and for the expansion of an abbreviation", "Estimate and record the extent of a loss in letters or lines", "Name the TEI elements that carry the same distinctions: unclear, gap, supplied, del and add"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Layout, spelling and points: what to keep", ar: "هيئة الصفحة والرسم والإعجام: ما الذي يُحفظ" }, objectives: ["Record folio and line breaks, rubrics and the position of marginal text", "Decide and state a rule for missing points, hamza and the scribe's spellings", "Keep the diplomatic and the normalised text as separate layers and never mix them"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Ten lines, twice", ar: "عشرة أسطر مرتين" }, objectives: ["Transcribe ten clear lines diplomatically from an image", "Produce a normalised version and list every difference from the diplomatic one", "Compare with the printed text only afterwards, and where the two differ keep your reading and record the other beside it"] }
+  - n: 7
+    title: { en: "Transcription II: hard folios and second witnesses", ar: "نقل النص ٢: الأوراق العسيرة والنسخ الأخرى" }
+    summary: { en: "Real folios resist. Words stand without points, a worm has eaten the line, a binder has trimmed the marginal note. You learn to list the possible readings of an ambiguous word and choose with reasons, to describe damage and estimate what is lost, and to use a printed edition or a second copy as a control without letting it write your transcription for you. You meet the classical names for copyists' errors and, in outline, the idea of collating witnesses and recording variants, which MSP511 develops into the making of an edition." }
+    outcomes: [HER401.O4, HER401.O9]
+    practice_minutes: 80
+    practice: { en: "Transcribe a damaged folio with every sign needed; for ten unpointed words list the possible readings and justify your choice; collate fifteen lines against a second witness and record the variants in a table; grade your own confidence line by line as high, medium or low." }
+    primary_source: { en: "'Abd al-Salam Harun, Tahqiq al-nusus wa-nashruha, the pages on misreading and miscopying: read in Arabic, the kinds of copyists' error listed with his examples, and each matched to a case found in the course manuscript." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Words without points: listing the possible readings", ar: "كلمات بلا نقط: حصر القراءات المحتملة" }, objectives: ["List every reading that an unpointed letter skeleton allows", "Choose among them by grammar, sense and the scribe's habits, with the reason stated", "Mark the chosen reading as uncertain and record the alternatives in a note"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Damage, loss and repair", ar: "التلف والسقط والترميم" }, objectives: ["Describe damage from damp, insects, ink corrosion and trimming in standard terms", "Estimate the number of lost letters from the line length", "Supply lost text only with a stated source and always inside the sign for supplied text"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Copyists' errors and a second witness", ar: "أخطاء النساخ والنسخة الثانية" }, objectives: ["Define the classical terms for misreading of points and for alteration of letters, with an example of each", "Collate ten lines against a second witness and record the variants in a table", "Explain why a difference from the printed edition is a variant to record and not an error to fix"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Manuscript workspace: one hard folio", ar: "مختبر المخطوطات: ورقة عسيرة واحدة" }, objectives: ["Transcribe a damaged or sparsely pointed folio with every doubt marked", "Make a second pass a day later and log each reading you changed and why", "Attach a level of confidence to each line"] }
+  - n: 8
+    title: { en: "Cataloguing: describing a manuscript and identifying its text", ar: "الفهرسة: وصف المخطوط وتعيين نصه" }
+    summary: { en: "A catalogue record lets another scholar find a manuscript and know what it is. You learn the elements of a record and the order in which catalogues give them, how to identify a text from its incipit and title with the great reference works, how to establish an author's name in an authorised form, and how to read an existing record critically: older catalogues contain misattributions, and composite volumes hide texts. You see in outline how a record is encoded in TEI and gathered into a union catalogue such as Fihrist." }
+    outcomes: [HER401.O5, HER401.O1]
+    practice_minutes: 80
+    practice: { en: "Identify four texts from incipits and title pages using the reference works named; give the authorised form of ten authors' names with death dates; write full records for two manuscripts; find and document three discrepancies between a library's record and what its images show." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The elements of a record", ar: "عناصر البطاقة الوصفية" }, objectives: ["List the elements of a manuscript record: shelfmark, title, author, incipit and explicit, extent, layout, script, date, scribe, notes, provenance, literature", "Distinguish what describes the text from what describes the copy", "Mark in a record which statements were observed and which were taken from another source"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Identifying a text: incipit, title, reference works", ar: "تعيين النص: فاتحته وعنوانه وكتب المراجع" }, objectives: ["Search for an incipit and a title in Hajji Khalifa's Kashf al-zunun and in the indexes of Brockelmann and Sezgin", "Explain why the title on a title page may be wrong or later", "Describe how the parts of a composite volume are recorded one by one"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Names, dates and authority files", ar: "الأسماء والتواريخ وملفات الإسناد" }, objectives: ["Give an author's name in an authorised form with both death dates", "Apply one stated system of transliteration consistently", "Explain what an authority file such as the Virtual International Authority File is for"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing a record and testing an old one", ar: "كتابة بطاقة واختبار بطاقة قديمة" }, objectives: ["Write a complete record for the course manuscript", "Compare it with the library's own record and document each discrepancy with evidence", "Describe in outline how a record is encoded with the TEI manuscript description and shared in a union catalogue"] }
+  - n: 9
+    title: { en: "IIIF: images that can be cited", ar: "الإطار الدولي لتبادل الصور IIIF: صور يصح الاستشهاد بها" }
+    summary: { en: "The International Image Interoperability Framework is the set of shared standards by which libraries such as the Bibliothèque nationale de France, the Staatsbibliothek zu Berlin, Leiden University Libraries, Cambridge University Library and the Bodleian Libraries publish their images so that any compatible viewer can show them. You learn what the Image API and the Presentation API each do, how to read a manifest and find its label, metadata and rights, how to cite a page and a region of a page, and how to set two manuscripts from two libraries side by side." }
+    outcomes: [HER401.O6, HER401.O1]
+    practice_minutes: 80
+    practice: { en: "Locate the manifests of four manuscripts in four libraries and record label, provider and rights for each; cite six details by canvas and region so that another reader lands on the same letters; compare the opening page of one text in two copies side by side and list five differences." }
+    primary_source: { en: "The manifest of the course manuscript, read as a document in a browser: the learner finds the label, the descriptive metadata, the rights and required statement, and the list of canvases, and annotates a printout of its first lines in plain words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What IIIF is for: the Image API", ar: "الغاية من IIIF: واجهة الصور" }, objectives: ["Explain the problem of images locked in separate viewers that IIIF was made to solve", "Describe what the Image API lets a viewer request: a region, a size, a rotation, a quality and a format", "Request a detail of a page at full resolution in a viewer"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading a manifest: the Presentation API", ar: "قراءة ملف البيان: واجهة العرض" }, objectives: ["Define manifest, canvas and annotation", "Find the label, metadata, rights and required statement in a manifest opened in a browser", "Explain why the metadata in a manifest are for display and may be thinner than the catalogue record"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Citing a page and a region", ar: "الإحالة إلى صفحة وإلى موضع منها" }, objectives: ["Write a citation that gives institution, shelfmark, folio, the manifest and the date of access", "Record a region of a canvas so that another reader can find the same detail", "Explain why a web address can fail and what a stable identifier adds"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Manuscript workspace: two copies side by side", ar: "مختبر المخطوطات: نسختان جنبًا إلى جنب" }, objectives: ["Load two manifests from two libraries into one workspace, as open viewers such as Mirador allow", "Compare the same passage in the two copies and record the differences", "Save the references needed to rebuild the comparison"] }
+  - n: 10
+    title: { en: "Rights and licences: an audit", ar: "الحقوق والتراخيص: تدقيق ومراجعة" }
+    summary: { en: "That an image is online does not mean it is free to reuse. You learn to separate three layers, the manuscript, its images and its metadata, each of which may have a different status, and to read the instruments libraries use: the Creative Commons licences and public-domain tools, and the standard statements of RightsStatements.org. You audit manifests from several libraries, find where the terms are stated, and learn what to do when they are silent or in conflict. You learn to record how a manuscript reached its library. This is education about licences, not legal advice." }
+    outcomes: [HER401.O7, HER401.O1]
+    practice_minutes: 80
+    practice: { en: "Audit the manifests and terms pages of five manuscripts from five libraries on a fixed form: status of images, status of metadata, where stated, what is allowed, what is unclear; for six proposed uses decide allowed, not allowed or ask, with the clause that decides it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three layers: object, image, metadata", ar: "ثلاث طبقات: الأصل والصورة والبيانات الوصفية" }, objectives: ["Explain why a text can be in the public domain while rights are claimed in photographs of its manuscript", "State that the law on reproductions differs between countries and that the library's own terms must be read", "Distinguish the licence of images from the licence of catalogue data"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Reading a licence: Creative Commons and rights statements", ar: "قراءة الترخيص: رخص المشاع الإبداعي وبيانات الحقوق" }, objectives: ["Explain the elements attribution, share-alike, non-commercial and no-derivatives, and the tools CC0 and the Public Domain Mark", "Distinguish a licence from a rights statement and name the three groups of statements at RightsStatements.org", "Write a correct attribution line for a reused image"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Auditing a manifest and a terms page", ar: "تدقيق ملف البيان وصفحة شروط الاستخدام" }, objectives: ["Find the rights value and the required statement in a manifest and compare them with the library's terms page", "Record silence or conflict between the two without guessing in your own favour", "Decide for a stated use whether to proceed, to link instead of copying, or to ask the library"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Provenance in the record, and the licence of your own work", ar: "مصدر المخطوط في السجل وترخيص عملك أنت" }, objectives: ["Record what the catalogue says about how and when the manuscript was acquired, and what it does not say", "Choose a licence for your own transcription that is compatible with the terms of the images", "Name the questions of ownership and return that RES501 treats and that this course does not settle"] }
+  - n: 11
+    title: { en: "Keeping digital work alive", ar: "الحفظ الرقمي: إبقاء العمل الرقمي حيًّا" }
+    summary: { en: "Digital files are more fragile than paper: formats die, links rot and a single copy is no copy. You learn the first rules of digital preservation as they apply to a scholar's own work: open and documented formats, plain text in UTF-8, descriptive metadata in the fifteen elements of Dublin Core, checksums to prove a file has not changed, three copies in more than one place, and persistent identifiers from a repository. You also learn why digitising a manuscript does not preserve the object. MSP512 treats conservation and preservation data in depth." }
+    outcomes: [HER401.O8, HER401.O9]
+    practice_minutes: 80
+    practice: { en: "Convert a transcription from a word-processor file to plain text in UTF-8 and check that nothing was lost; describe three files with Dublin Core elements; compute checksums for a folder, alter one file and find it; write a plan of copies for your dossier." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Formats that last", ar: "صيغ تبقى" }, objectives: ["Distinguish a master image from a derivative and name formats used for each", "Explain why plain text in UTF-8 and open, documented formats outlive proprietary ones", "Name files so that their content, order and version are clear"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Describing files: metadata for the future", ar: "وصف الملفات: بيانات وصفية للمستقبل" }, objectives: ["Distinguish descriptive, technical and rights metadata", "Describe a transcription file with Dublin Core elements", "Write a README that tells a stranger what each file in a folder is"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Fixity, copies and persistent identifiers", ar: "ثبات الملف وتعدد النسخ والمعرّفات الدائمة" }, objectives: ["Compute a checksum for a file and explain what a changed checksum means", "State the rule of three copies, two kinds of storage and one other place", "Explain what a persistent identifier such as a DOI is and how a repository assigns one"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The object and its image: what digitisation does not preserve", ar: "الأصل وصورته: ما لا تحفظه الرقمنة" }, objectives: ["List the main threats to a manuscript: damp, light, insects, ink corrosion, handling, fire and war", "Explain why a digital surrogate reduces handling but does not replace care of the object", "Package a sample folder with README, metadata and checksums"] }
+  - n: 12
+    title: { en: "The transcription dossier and cumulative review", ar: "ملف نقل النص والمراجعة الشاملة" }
+    summary: { en: "You choose one digitised Arabic manuscript and produce the dossier: identification and citation, a catalogue record, the transcription of two pages with every doubt marked, an audit of the library's metadata and of the rights in images and data, and a preserved package. A review session tests the dossier as a stranger would, against the images. A cumulative review then returns to every module, from the quire to the checksum." }
+    outcomes: [HER401.O1, HER401.O7, HER401.O9]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: label the parts of a codex, assign scripts, read a colophon and an ownership note, mark up a damaged passage, complete a catalogue record, read a manifest, audit a rights statement and repair a faulty file package." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Choosing the manuscript; identification and record", ar: "اختيار المخطوط وتعريفه وبطاقته" }, objectives: ["Choose a manuscript whose images you may lawfully study and cite, and record why", "Write its identification, its citation and a full catalogue record", "Mark each statement of the record as observed, inferred or taken from the library"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Transcribing two pages", ar: "نقل صفحتين" }, objectives: ["Transcribe one page of text and one page that carries a colophon or notes, diplomatically, with every doubt marked", "Add a normalised version and a list of unresolved readings", "Cite each page by canvas so that a reader can check each line"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: the dossier against the images", ar: "مختبر المراجعة: عرض الملف على الصور" }, objectives: ["Check every line of your transcription against the image a day after writing it", "Complete the metadata audit and the rights audit on the fixed forms", "Package the dossier with README and checksums and revise its weakest part"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the terms for the parts of a codex, the scripts and the notes without aids", "Explain each transcription mark and when it is used", "Name the later courses that build on this one and what each adds"] }
+readings:
+  - { id: r1, kind: primary, access: open, cite: "Digitised Arabic manuscripts published as IIIF images by their holding libraries, among them the Bibliothèque nationale de France (Gallica), the Staatsbibliothek zu Berlin, Leiden University Libraries, Cambridge University Digital Library, the Bodleian Libraries (Digital Bodleian) and the Wellcome Collection.", note: { en: "The primary sources of the course. Each lesson names the manuscript it uses by institution and shelfmark and states the terms under which its images are offered; those terms differ from library to library and are audited in module 10." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith (the Muqaddima), the chapter on writing down hadith and fixing the text of a book. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Reading: Garnet, 2006).", note: { en: "The classical rules of collation and correction, read in module 4. The Arabic is given on the site." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Qadi 'Iyad (d. 544/1149), al-Ilma' ila ma'rifat usul al-riwaya wa-taqyid al-sama'.", note: { en: "The chapters on fixing a text, insertion, cancellation and marks of doubt are read beside Ibn al-Salah in module 4." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim, the chapter on conduct with books.", note: { en: "On copying, correcting, borrowing and handling books. Used in modules 2 and 4; HER501 and EDU401 return to it." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Mu'izz b. Badis (d. 454/1062), attributed, 'Umdat al-kuttab wa-'uddat dhawi al-albab. English: Martin Levey, Mediaeval Arabic Bookmaking and Its Relation to Early Chemistry and Pharmacology, Transactions of the American Philosophical Society 52, part 4 (1962).", note: { en: "A treatise on pens, inks, colours and binding, read in module 2 as a craftsman's source." } }
+  - { id: r6, kind: primary, access: library, cite: "'Abd al-Salam Muhammad Harun, Tahqiq al-nusus wa-nashruha (Cairo, 1954, and later editions).", note: { en: "The first modern Arabic manual of text editing. Its pages on copyists' errors are read in module 7." } }
+  - { id: r7, kind: secondary, access: purchase, cite: "Adam Gacek, Arabic Manuscripts: A Vademecum for Readers (Leiden: Brill, 2009).", note: { en: "The handbook of the course: an illustrated alphabetical guide to every feature of the Arabic manuscript. Consult it for each module." } }
+  - { id: r8, kind: reference, access: library, cite: "Adam Gacek, The Arabic Manuscript Tradition: A Glossary of Technical Terms and Bibliography (Leiden: Brill, 2001), with its Supplement (2008).", note: { en: "The Arabic technical vocabulary of the book with references to the sources. The authority for the terms of this course." } }
+  - { id: r9, kind: secondary, access: library, cite: "François Déroche and others, Islamic Codicology: An Introduction to the Study of Manuscripts in Arabic Script (London: Al-Furqan Islamic Heritage Foundation, 2005).", note: { en: "The standard systematic manual of codicology for manuscripts in Arabic script. Companion to modules 2 to 5." } }
+  - { id: r10, kind: secondary, access: open, cite: "Alessandro Bausi and others (eds), Comparative Oriental Manuscript Studies: An Introduction (Hamburg: COMSt, 2015).", note: { en: "An open-access handbook covering codicology, palaeography, cataloguing, textual criticism and conservation across manuscript traditions, with chapters on Arabic." } }
+  - { id: r11, kind: secondary, access: library, cite: "Jonathan M. Bloom, Paper before Print: The History and Impact of Paper in the Islamic World (Yale University Press, 2001).", note: { en: "On the coming of paper and what it changed. Read with module 2." } }
+  - { id: r12, kind: secondary, access: library, cite: "Franz Rosenthal, The Technique and Approach of Muslim Scholarship (Rome: Pontificium Institutum Biblicum, 1947).", note: { en: "On how scholars copied, collated and corrected books, with translated passages from the classical manuals. Companion to module 4." } }
+  - { id: r13, kind: secondary, access: library, cite: "Johannes Pedersen, The Arabic Book, trans. Geoffrey French (Princeton University Press, 1984).", note: { en: "A readable older account of authorship, copying, the book trade and libraries. Background for module 1." } }
+  - { id: r14, kind: secondary, access: library, cite: "Konrad Hirschler, The Written Word in the Medieval Arabic Lands: A Social and Cultural History of Reading Practices (Edinburgh University Press, 2012).", note: { en: "On who read and heard books, built largely on audition certificates. Used in module 5." } }
+  - { id: r15, kind: secondary, access: library, cite: "Andreas Görke and Konrad Hirschler (eds), Manuscript Notes as Documentary Sources (Beirut: Orient-Institut; Würzburg: Ergon, 2011).", note: { en: "Studies of ownership notes, reading notes and certificates as historical evidence. Further reading for module 5." } }
+  - { id: r16, kind: secondary, access: library, cite: "Sheila S. Blair, Islamic Calligraphy (Edinburgh University Press, 2006).", note: { en: "A full history of the scripts with careful treatment of the traditional accounts. Companion to module 3." } }
+  - { id: r17, kind: secondary, access: library, cite: "Karin Scheper, The Technique of Islamic Bookbinding: Methods, Materials and Regional Varieties (Leiden: Brill, 2015).", note: { en: "The fullest study of how Islamic bindings were made, based on the Leiden collections. Further reading for module 2." } }
+  - { id: r18, kind: reference, access: library, cite: "Hajji Khalifa (d. 1067/1657), Kashf al-zunun 'an asami al-kutub wa-l-funun; Carl Brockelmann, Geschichte der arabischen Litteratur, 2 vols and 3 supplement vols (Leiden: Brill, 1937 to 1949); Fuat Sezgin, Geschichte des arabischen Schrifttums (Leiden: Brill, 1967 onward).", note: { en: "The reference works used to identify a text and its author in module 8. RES401 introduced the last two." } }
+  - { id: r19, kind: reference, access: open, cite: "Fihrist: Union Catalogue of Manuscripts from the Islamicate World; with, as an example of an older printed catalogue, Wilhelm Ahlwardt, Verzeichniss der arabischen Handschriften der Königlichen Bibliothek zu Berlin, 10 vols (Berlin, 1887 to 1899).", note: { en: "A modern union catalogue built on TEI records and a great nineteenth-century catalogue, compared in module 8. Ahlwardt's volumes are in the public domain." } }
+  - { id: r20, kind: reference, access: open, cite: "IIIF Consortium, Image API 3.0 and Presentation API 3.0 (2020).", note: { en: "The two specifications explained in module 9. You read them as a user, for their vocabulary, not as a developer." } }
+  - { id: r21, kind: reference, access: open, cite: "TEI Consortium, TEI P5: Guidelines for Electronic Text Encoding and Interchange, the chapters on manuscript description and on the representation of primary sources.", note: { en: "The standard vocabulary for encoding a description and a transcription. Introduced in outline in modules 6 and 8; MSP511 teaches it fully." } }
+  - { id: r22, kind: reference, access: open, cite: "Creative Commons, licences version 4.0 and public-domain tools; RightsStatements.org, the standardised rights statements; Digital Preservation Coalition, Digital Preservation Handbook, 2nd edition (2015).", note: { en: "The instruments read in module 10 and the open handbook behind module 11." } }
+terms:
+  - { term: "makhtut", ar: "المخطوط", gloss: { en: "A manuscript: a book or document written by hand." } }
+  - { term: "nuskha", ar: "النسخة", gloss: { en: "A copy of a work; one witness to its text." } }
+  - { term: "nasikh", ar: "الناسخ", gloss: { en: "The copyist or scribe of a manuscript." } }
+  - { term: "codex", gloss: { en: "A book made of folded sheets sewn along one edge." } }
+  - { term: "folio, recto and verso", gloss: { en: "A leaf of a book, its front side and its back side; cited as a number with r or v, or with a and b." } }
+  - { term: "shelfmark", gloss: { en: "The reference by which a library identifies one manuscript in its collection." } }
+  - { term: "surrogate", gloss: { en: "A reproduction that stands in for the object, such as a set of digital images." } }
+  - { term: "kurrasa", ar: "الكراسة", gloss: { en: "A quire: a gathering of folded sheets nested one inside another." } }
+  - { term: "ta'qiba", ar: "التعقيبة", gloss: { en: "A catchword: the first word of the next page written below the last line to keep leaves in order." } }
+  - { term: "mistara", ar: "المسطرة", gloss: { en: "A ruling board with stretched cords, pressed into the paper to guide the lines." } }
+  - { term: "raqq", ar: "الرَّق", gloss: { en: "Parchment: prepared animal skin used as a writing surface." } }
+  - { term: "midad and hibr", ar: "المداد والحبر", gloss: { en: "Ink; in the technical literature often carbon ink and iron-gall ink respectively." } }
+  - { term: "rubrication", gloss: { en: "The writing of headings or key words in red to mark the structure of a text." } }
+  - { term: "incipit", gloss: { en: "The opening words of a text, used to identify it." } }
+  - { term: "explicit", gloss: { en: "The closing words of a text." } }
+  - { term: "colophon", ar: "قيد الختام", gloss: { en: "The scribe's closing statement, which may give his name, the date, the place and the exemplar; modern Arabic also calls it hard al-matn." } }
+  - { term: "tamalluk", ar: "التملك", gloss: { en: "An ownership note written in a book by one who owned it." } }
+  - { term: "waqf note", ar: "قيد الوقف", gloss: { en: "A note recording that the book was endowed, for whom and on what condition." } }
+  - { term: "sama'", ar: "السماع", gloss: { en: "Audition; the certificate recording who heard a book read, before whom, where and when." } }
+  - { term: "ijaza", ar: "الإجازة", gloss: { en: "A licence to transmit a text, often written in the copy itself." } }
+  - { term: "muqabala", ar: "المقابلة", gloss: { en: "Collation: checking a copy against its exemplar or another copy." } }
+  - { term: "tashih", ar: "التصحيح", gloss: { en: "The mark that confirms a reading as correct as written." } }
+  - { term: "lahaq", ar: "اللَّحَق", gloss: { en: "Words omitted in copying and supplied in the margin, joined to the text by an omission sign." } }
+  - { term: "darb", ar: "الضرب", gloss: { en: "Cancellation: a stroke drawn over words to delete them while leaving them legible." } }
+  - { term: "tadbib", ar: "التضبيب", gloss: { en: "The mark placed over a reading that is faithfully transmitted but doubtful in wording or sense." } }
+  - { term: "hashiya", ar: "الحاشية", gloss: { en: "The margin of a page, and a note or gloss written in it." } }
+  - { term: "tashif", ar: "التصحيف", gloss: { en: "A copyist's error that arises from misreading or misplacing the points of letters." } }
+  - { term: "tahrif", ar: "التحريف", gloss: { en: "In textual criticism, a copyist's error that alters the shape of letters or words." } }
+  - { term: "majmu'", ar: "المجموع", gloss: { en: "A composite volume holding several texts, copied together or bound together later." } }
+  - { term: "naskh", ar: "النسخ", gloss: { en: "The round, clear script that became the ordinary book hand of the central Islamic lands." } }
+  - { term: "diplomatic transcription", gloss: { en: "A transcription that reproduces what the page has, including its spelling, its lines and its errors." } }
+  - { term: "normalised transcription", gloss: { en: "A transcription with points, spelling and word division regularised by stated rules." } }
+  - { term: "Leiden conventions", gloss: { en: "A set of editorial signs agreed in 1931 for marking lost, doubtful, supplied and deleted text." } }
+  - { term: "provenance", gloss: { en: "The documented history of an object's ownership and movement." } }
+  - { term: "IIIF", gloss: { en: "The International Image Interoperability Framework: shared standards for delivering and describing images on the web." } }
+  - { term: "manifest", gloss: { en: "The IIIF document that describes one object: its label, metadata, rights and sequence of canvases." } }
+  - { term: "canvas", gloss: { en: "In IIIF, the virtual surface that stands for one view of an object, such as one page." } }
+  - { term: "TEI", gloss: { en: "The Text Encoding Initiative: guidelines for encoding texts and manuscript descriptions in XML." } }
+  - { term: "checksum", gloss: { en: "A short value computed from a file; if the file changes, the value changes." } }
+  - { term: "persistent identifier", gloss: { en: "A lasting reference to a digital object that continues to resolve when its location changes." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task on real images that gives feedback: a feature to label, a note to read, a line to transcribe with its marks, a record to complete, a rights statement to interpret. Every module ends with a practice set on manuscripts supplied by the course. None of it is timed and all of it can be repeated on different folios." }
+  authentic:
+    title: { en: "An IIIF-based transcription dossier" }
+    minutes: 300
+    brief: { en: "Choose one digitised Arabic manuscript, not a copy of the Qur'an, from a library that publishes IIIF images on terms that allow study and citation. Produce a dossier with six parts. First, identification: institution, shelfmark, the manifest, the date of access and a correct citation. Second, a catalogue record with all the standard elements, each statement marked as observed, inferred or taken from the library. Third, a transcription of two pages, one of running text and one that carries a colophon or other notes: diplomatic, with every unclear, lost, supplied, deleted and added element marked, followed by a normalised version and a list of unresolved readings, each page cited by canvas. Fourth, a metadata audit: the library's record checked against the images and against reference works, with each discrepancy documented and none silently corrected. Fifth, a rights audit: the status of the object, the images and the metadata, where each is stated, what you may and may not do, and the licence you give your own transcription. Sixth, a preserved package: plain-text files, a README, descriptive metadata and checksums. A stranger should be able to check every line against the images." }
+    rubric:
+      - { criterion: "Transcription and marks of uncertainty", levels: ["Silent corrections; doubts unmarked; text follows the printed edition, not the page", "Mostly faithful; marks used inconsistently; some silent normalising", "Faithful diplomatic text with every doubt, loss and intervention marked by the stated conventions", "As before, with alternatives recorded for doubtful readings and confidence stated line by line"] }
+      - { criterion: "Catalogue record", levels: ["Elements missing; text unidentified or copied from the library without checking", "Most elements present; identification unsupported", "Complete record; text and author identified with reference works; statements marked by basis", "Complete and precise, with the history of the copy reconstructed from its notes in calibrated language"] }
+      - { criterion: "Metadata audit", levels: ["Library's record accepted or dismissed without evidence", "Some discrepancies noted without documentation", "Each discrepancy documented with image references and sources", "Discrepancies documented and weighed, with what remains uncertain stated and nothing overclaimed"] }
+      - { criterion: "Rights and licence audit", levels: ["Assumes online means free; no statement located", "Statement located; layers of object, image and metadata confused", "Status of each layer stated with its source; permitted uses correctly drawn", "As before, with silences and conflicts reported honestly and a compatible licence chosen for the learner's own work"] }
+      - { criterion: "Citation, checkability and preservation", levels: ["Pages cannot be found from the references; files undocumented", "References partial; package incomplete", "Every page cited by canvas; open formats; README, metadata and checksums present", "A stranger can verify each line and rebuild the dossier from the package alone"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of codicological features, scripts and notes on unseen images; the transcription of a short unseen passage with the correct marks, and the completion of a catalogue record from images and reference extracts; and the reading of an unseen manifest with an audit of its rights statement and a short question on preservation. Reference works are open. It is not timed and can be retaken on different images." }
+    blueprint:
+      - { outcome: HER401.O1, weight: 15, demand: evaluate }
+      - { outcome: HER401.O2, weight: 10, demand: remember }
+      - { outcome: HER401.O3, weight: 15, demand: analyze }
+      - { outcome: HER401.O4, weight: 20, demand: apply }
+      - { outcome: HER401.O5, weight: 10, demand: apply }
+      - { outcome: HER401.O6, weight: 10, demand: apply }
+      - { outcome: HER401.O7, weight: 10, demand: analyze }
+      - { outcome: HER401.O8, weight: 5, demand: understand }
+      - { outcome: HER401.O9, weight: 5, demand: create }
+labs: [manuscript-workspace, arabic-script, evidence-inspector, review-studio]
+scope_notes:
+  en: >-
+    This course works from digital images and teaches description, transcription and audit. It does not teach the
+    handling or conservation of manuscripts, and it trains no one to date or attribute a manuscript by script or
+    paper alone: palaeography, codicology, the making of editions and preservation are deepened in MSP410, MSP510,
+    MSP511 and MSP512. It does not produce a critical edition. Its treatment of rights and licences is education
+    about how they are stated and read, not legal advice; the law differs between countries and the holding
+    library's terms govern. Questions of contested ownership and return are named here and treated in RES501.
+    Qur'an manuscripts are studied as objects for their script and layout and are never set for transcription.
+    Grading hadith from the chains found in audition notes is outside the course.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]
