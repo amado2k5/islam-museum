@@ -90,7 +90,7 @@ export const VIEWS: Record<string, View> = {
   "slice-court-through": { x: 7.9, y: -8.2, z: 375.4, yaw: 180, pitch: 4 },
   "slice-dado": { x: 4.9, y: -8.5, z: 374.4, yaw: 0, pitch: 2 },
   "slice-cornice": { x: 6.9, y: -6.8, z: 376.3, yaw: 5, pitch: 26 },
-  "slice-capital": { x: 11.3, y: -7, z: 383.4, yaw: 36, pitch: -8 },
+  "slice-capital": { x: 10.45, y: -7.05, z: 383.4, yaw: 36, pitch: -8 },
   "slice-head": { x: 6, y: -8.2, z: 268.5, yaw: 180, pitch: -22 },
   "slice-head-close": { x: 6, y: -9, z: 271.6, yaw: 180, pitch: -28 },
   "slice-crest": { x: 10, y: -5.2, z: 418, yaw: 180, pitch: -16 },

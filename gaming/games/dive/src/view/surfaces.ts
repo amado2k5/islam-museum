@@ -59,6 +59,24 @@ export function mapped(pair: Pair, uv: ReturnType<typeof vec2>): { colour: V3; d
   return { colour: texture(pair.c, uv).rgb, data: texture(pair.n, uv).rgb };
 }
 
+/**
+ * The grain of reef limestone, finer than its photograph holds (review of 8 December 2026, D07: the rock's
+ * photograph goes soft at arm's length): grains the size of coarse sand, and the pin-holes of the worms and
+ * sponges that bore into lime, which keep to colonies. It is DIVE's own, by rule, and is drawn only as near as a
+ * pixel can hold it. `far` is the distance from the eye in metres. Returns what to multiply the colour by, and a
+ * height in metres for the relief.
+ */
+export function limeGrain(p: V3, far: F): { shade: F; height: F } {
+  const near = smoothstep(1.5, 0.5, far);
+  const nearest = smoothstep(0.85, 0.32, far);
+  // (turned off the world's axes, so that the grain shows no lines along them)
+  const q = vec3(p.x.mul(0.8).sub(p.y.mul(0.36)).add(p.z.mul(0.48)), p.x.mul(0.6).add(p.y.mul(0.48)).sub(p.z.mul(0.64)), p.y.mul(0.8).add(p.z.mul(0.6)));
+  const grain = mx_noise_float(q.mul(210)).mul(near).mul(0.6).add(mx_noise_float(q.mul(620).add(vec3(3.1, 7.7, 1.9))).mul(nearest).mul(0.4));
+  const colony = smoothstep(0.05, 0.45, mx_noise_float(q.mul(6.3).add(vec3(9.2, 1.4, 5.5))));
+  const hole = smoothstep(0.5, 0.7, mx_noise_float(q.mul(330).add(vec3(1.7, 4.2, 8.8)))).mul(colony).mul(nearest);
+  return { shade: grain.mul(0.2).add(1).mul(float(1).sub(hole.mul(0.6))) as unknown as F, height: grain.mul(0.0006).sub(hole.mul(0.0018)) as unknown as F };
+}
+
 /** The brightness of a colour, for keeping a photograph's light and shade while changing its hue. */
 export const luma = (c: V3): F => dot(c, vec3(0.2126, 0.7152, 0.0722));
 

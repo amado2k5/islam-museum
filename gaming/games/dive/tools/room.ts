@@ -1,11 +1,15 @@
-// Photographs DIVE's test room: every kind of coral alone, in the conditions an asset is judged in before it is
-// trusted in the sea (docs/gaming/dive/review-2026-12-08-chatgpt.md, section 4; src/room.ts).
+// Photographs DIVE's test room: every kind of coral, every piece of the court and every animal alone, in the
+// conditions an asset is judged in before it is trusted in the sea (docs/gaming/dive/review-2026-12-08-chatgpt.md,
+// section 4; src/room.ts).
 //
-//   npx tsx --tsconfig tsconfig.json games/dive/tools/room.ts <out dir> [--only coral:fan,coral:pavona-cactus] [--q high] [--w 1600] [--h 900] [--t 12]
+//   npx tsx --tsconfig tsconfig.json games/dive/tools/room.ts <out dir> [--only coral:fan,court:capital,animal:turtle] [--q high] [--w 1600] [--h 900] [--t 12]
 //
 // For each kind it writes <out dir>/<kind>/<picture>.png for the six pictures (plain studio light with no water;
 // the light of the shallows; the diver's lamp alone, from an arm's length; very close in the shallows; very close
-// in plain light; from above in the shallows), and one report.json for the run. Nothing is drawn by this tool: it only photographs the page.
+// in plain light; and from above in the shallows, which for a piece of the court is taken aslant and filed as
+// aslant.png, and for an animal from ahead of it and filed as ahead.png), and one report.json for the run, in
+// which the sixth picture stands under the name of its view, "above", whatever it was filed as. Nothing is drawn
+// by this tool: it only photographs the page.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { loadavg } from "node:os";
 import { resolve } from "node:path";
@@ -55,7 +59,7 @@ if (missing.length) throw new Error(`no kind named ${missing.join(", ")}; the ro
 const report: Record<string, unknown> = {};
 for (const kind of only.length ? only : kinds) {
   // (a folder name that every system can hold: the reef's `coral:` is left off)
-  const folder = resolve(out, kind.replace(/^coral:/, ""));
+  const folder = resolve(out, kind.replace(/^coral:/, "").replace(":", "-"));
   mkdirSync(folder, { recursive: true });
   const pictures: Record<string, unknown> = {};
   for (const picture of PICTURES) {
@@ -63,7 +67,8 @@ for (const kind of only.length ? only : kinds) {
     const shown = await page.evaluate(`window.__DV__.room.show(${JSON.stringify(kind)}, ${JSON.stringify(picture)})`);
     // (the eye opens to the lamp over a moment, and a scan's finest shape may arrive a frame late)
     await page.waitForTimeout(picture === "lamp" ? 1300 : 800);
-    await page.locator("#sea").screenshot({ path: resolve(folder, `${picture}.png`) });
+    // (a piece of the court is not seen from above: its sixth picture is named for what it is)
+    await page.locator("#sea").screenshot({ path: resolve(folder, `${(shown as { as?: string } | null)?.as ?? picture}.png`) });
     pictures[picture] = { ...(shown as object), ...((await page.evaluate("(() => { const i = window.__DV__.info(); return { triangles: i.triangles, drawCalls: i.drawCalls, exposure: i.exposure, drawn: i.room.drawn }; })()")) as object) };
   }
   report[kind] = pictures;

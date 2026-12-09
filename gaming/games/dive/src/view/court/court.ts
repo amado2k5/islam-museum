@@ -18,15 +18,17 @@ import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
 import { bumped } from "../floor";
-import type { Medium } from "../optics";
+import { type Medium, seaAround, wet } from "../optics";
 import type { Media, Pair } from "../media";
 import { fbm3 } from "../reef/forms";
-import { seeded } from "../reef/rocks";
+import { builtRockMaterial, seeded } from "../reef/rocks";
 import { reefGrowth, triplanar } from "../surfaces";
 import type { F, V2, V3 } from "../tsl";
-import { Astrolabe } from "./astrolabe";
-import { GLAZE, type Pattern, merlons, sebka, tilework } from "./patterns";
-import { CAPITAL, type Carving, capitalCarving, carvingPlace } from "./capital";
+import { Astrolabe, brass } from "./astrolabe";
+import { goldMaterial } from "./hoard";
+import { GLAZE, type Pattern, diaper, merlons, piercedWork, tilework } from "./patterns";
+import { CAPITAL, type Carving, WIDE, capitalCarving, capitalProfile, capitalSquare, carvingPlace } from "./capital";
+import { muqarnasRun, reach } from "./muqarnas";
 
 // ---------------------------------------------------------------------------------------------------------------
 // The measurements (metres; x east, z south, y up from the paving)
@@ -43,10 +45,21 @@ const PANEL: readonly [number, number] = [1.85, 3.72];
 /** the portico */
 const PORTICO_Z = -4.4;
 const PORTICO_T = 0.32;
-const COLUMNS = [-6.7, -4.2, -1.7, 1.7, 4.2] as const;
-const IMPOST_Y = 2.95;
-const ARCADE_TOP = 5.95;
-const PIERCED: readonly [number, number] = [4.86, 5.36];
+// The arcade is set out by Owen Jones's elevation of the side arcade of the Court of the Lions ("The Alhambra Court
+// in the Crystal Palace", London, 1854, p. 72), measured in heights of a column to the top of its capital: a side
+// bay 0.63 from column to column, of which the arch's opening is 0.40 and the pier 0.24; the middle bay 1.3; the
+// arches springing 0.21 above the capitals; the whole 2.14 tall. The column here is 2.61 m.
+export const COLUMNS = [-6.65, -5.0, -3.35, -1.7, 1.7, 3.35, 5.0] as const;
+/** How wide a pier is where the arches spring from it, and the height at which they spring. */
+const PIER = 0.62;
+const SPRING = 3.16;
+const ARCADE_TOP = 5.6;
+/** The arcade's measures, for what checks them against the document. */
+export const ARCADE = { pier: PIER, spring: SPRING, top: ARCADE_TOP } as const;
+/** The plain band over the pierced work, under the cornice: its foot and its top. */
+const FRIEZE: readonly [number, number] = [4.86, 5.02];
+/** The shape of an arch of the arcade, as shares of its opening: how far it stands upright before it turns, and how far to either side of its middle its two centres lie. */
+export const ARCH = { side: { stilt: 0.26, apart: 0.06 }, middle: { stilt: 0.036, apart: 0.05 } } as const;
 /** where the astrolabe stands (x, z) and the way its face looks (x, z) */
 const ASTROLABE: readonly [number, number, number, number] = [5.0, 1.6, -0.6, -0.8];
 
@@ -101,19 +114,40 @@ function stone(pair: Pair | undefined, p: V3, n: V3, tiles: number, tint: readon
 const PLASTER: readonly [number, number, number] = [2.5, 2.36, 2.02];
 
 interface Looks {
+  /** the water, for what a glaze gives back of it */
+  medium?: Medium;
   plaster?: Pair;
   blocks?: Pair;
   tiles: Pattern;
   border: Pattern;
   crest: Pattern;
   net: Pattern;
+  pierced: Pattern;
+}
+
+/**
+ * What a glaze gives back of its surroundings (review of 8 December 2026, D12: "glazed tile does not shine as
+ * itself"). A glaze is glass: it mirrors what is about it, faintly seen square on and strongly seen along the wall,
+ * and that mirror is what the eye knows it by. Under water the glass and the water are nearly alike to light, so
+ * far less comes back than in air (the true share seen square on is under half of one in a hundred; it is set at two
+ * here, which is a liberty, taken so that the glaze can be told from the plaster in a picture). `gloss` is where the
+ * glaze is and how whole.
+ */
+function sheen(m: Medium, normal: V3, gloss: F): V3 {
+  const p = positionWorld as unknown as V3;
+  const view = normalize(p.sub(cameraPosition as unknown as V3));
+  const square = max(dot(normal, view.negate()), 0);
+  const least = mix(float(0.045), float(0.02), wet(m));
+  const share = least.add(float(1).sub(least).mul(float(1).sub(square).pow(5)));
+  const back = view.sub(normal.mul(dot(view, normal).mul(2)));
+  return seaAround(m, back as unknown as V3, max(p.y.negate(), 0) as unknown as F).mul(share).mul(gloss) as unknown as V3;
 }
 
 /**
  * A wall of the court. From the paving up: cut tile, the crest of battlements, plain plaster, carved plaster in its
  * panel, plain plaster. `pierce` gives the heights between which the carved plaster is cut right through.
  */
-function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [number, number] | undefined, pierce?: readonly [number, number], inside?: readonly [number, number]): THREE.MeshStandardNodeMaterial {
+function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [number, number] | undefined, pierce?: readonly [number, number], inside?: readonly [number, number], carving: Pattern = k.net): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const p = positionWorld as unknown as V3;
   const n = normalWorld as unknown as V3;
@@ -130,7 +164,7 @@ function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [numbe
   let rough: F = plain.rough;
   let cut: F = float(1);
   if (panel) {
-    const net = lay(k.net, vec2(u.div(1.5), y.sub(panel[0]).div(1.5)), n, t, b, 1.4);
+    const net = lay(carving, vec2(u.div(1.5), y.sub(panel[0]).div(1.5)), n, t, b, 1.4);
     // the plaster's own grain over the drawn colour, dark in the deep of the carving where silt has settled
     const carved = net.colour.mul(plain.colour.div(0.44)).mul(smoothstep(0.0, 0.7, net.height).mul(0.45).add(0.6));
     const here = band(y, panel[0], panel[1]).mul(upright);
@@ -158,9 +192,12 @@ function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [numbe
   const glazed = dado > 0 ? band(y, 0.3, dado + CREST) : float(0);
   const aged = sea(colour, rough, p, n.y, y, 1);
   material.colorNode = mix(aged.colour, colour, glazed.mul(0.8));
-  material.roughnessNode = mix(aged.rough, rough, glazed.mul(0.8));
+  const roughness = mix(aged.rough, rough, glazed.mul(0.8));
+  material.roughnessNode = roughness;
   material.normalNode = seen(normal);
   material.metalnessNode = float(0);
+  // (the glaze mirrors the water and the sky; a lost tile, its mortar and the plaster do not)
+  if (dado > 0 && k.medium) material.emissiveNode = sheen(k.medium, normal, glazed.mul(upright).mul(float(1).sub(smoothstep(0.25, 0.6, roughness))) as unknown as F);
   if (pierce) {
     material.opacityNode = cut;
     material.alphaTest = 0.3;
@@ -240,6 +277,8 @@ function pavingMaterial(k: Looks, cx: number, cz: number): THREE.MeshStandardNod
   material.roughnessNode = aged.rough;
   material.normalNode = seen(normal);
   material.metalnessNode = float(0);
+  // (the small glazed tiles and the cut-tile border give back the window of sky to an eye that looks along the floor)
+  if (k.medium) material.emissiveNode = sheen(k.medium, normal, flat.mul(float(1).sub(drift)).mul(float(1).sub(smoothstep(0.3, 0.62, aged.rough))) as unknown as F);
   return material;
 }
 
@@ -415,11 +454,19 @@ export const wayAt = (t: number): [number, number] => [0.3 + 2.1 * t * t + 0.35 
 /** A column that fell beside the walk, far from the others: where its middle lies, and how it is turned. */
 const FAR_COLUMN = { x: -2.9, z: -16.2, turn: -0.95 } as const;
 
+/** The shaft's diameter at its neck: the measure the capital is set out by (capital.ts). */
+const NECK = 0.196;
+/** Where the capital stands on the shaft, and where it ends: two and a half diameters higher. */
+const CAPITAL_FOOT = 2.12;
+export const CAPITAL_TOP = CAPITAL_FOOT + WIDE.high * NECK;
+/** The top of the slab the capital carries, on which the pier of the arcade stands. */
+const COLUMN_TOP = CAPITAL_TOP + 0.045;
+
 /**
- * A column of the Nasrid kind, 2.95 m to the top of its impost: a square plinth, a low base, a slender shaft, the
- * rings at its neck, and the capital (capital.ts): a collar of upright leaves no wider than the shaft, a ring, a
- * block that swells from the ring and is square by a third of its height, each face a framed panel of leafwork
- * cut in two planes, and a moulded abacus; then the impost block.
+ * A column of the Nasrid kind, 2.61 m to the top of its capital: a square plinth, a low base, a slender shaft, the
+ * rings at its neck, and the capital, whose form and proportions are those Owen Jones drew in the Court of the
+ * Lions (capital.ts, where the document is named): a ring, a drum with a ribbon bent round it in loops, a square
+ * block that grows out of the drum, a round moulding and a hollow one; then a plain slab.
  */
 function column(carving?: Carving): THREE.BufferGeometry {
   const parts: THREE.BufferGeometry[] = [box(0.4, 0.09, 0.4, 0, 0, 0)];
@@ -428,7 +475,7 @@ function column(carving?: Carving): THREE.BufferGeometry {
     turned(150, 40, (t) => 0.09 + t * 2.03, (t) => {
       const yy = t * 2.03;
       if (yy < 0.16) return 0.172 - 0.056 * ease(ramp(yy, 0.02, 0.16)) + 0.018 * Math.sin(ramp(yy, 0, 0.16) * Math.PI * 3);
-      let rr = lerp(0.107, 0.098, ramp(yy, 0.16, 1.8));
+      let rr = lerp(0.107, NECK / 2, ramp(yy, 0.16, 1.8));
       // the rings of the neck: four, close together, each a small round moulding
       for (const at of [1.78, 1.84, 1.9, 1.96]) rr += 0.013 * Math.exp(-(((yy - at) / 0.013) ** 2));
       return rr;
@@ -436,25 +483,10 @@ function column(carving?: Carving): THREE.BufferGeometry {
   );
   const C = CAPITAL;
   const AROUND = 288;
-  const RINGS = 168;
-  // how square the section is at a height: round at the ring, square by a third of the way up the block
-  const squared = (t: number): number => ease(ramp(t, C.block, C.block + 0.17));
+  const RINGS = 176;
   parts.push(
-    turned(RINGS, AROUND, (t) => 2.12 + t * 0.58, (t) => {
-      // the collar: hardly wider than the shaft, the tips of its leaves turned out under the ring
-      if (t < C.collar) return 0.103 + 0.006 * ease(t / C.collar) + 0.016 * ease(ramp(t, C.collar - 0.07, C.collar));
-      // the ring: a round moulding
-      if (t < C.block) return 0.11 + 0.017 * Math.sin(Math.PI * ramp(t, C.collar, C.block));
-      if (t < C.abacus) {
-        // the block: it swells out of the ring like a bell and then stands straight
-        const q = ramp(t, C.block, C.abacus);
-        return lerp(0.118, 0.2, 1 - Math.pow(1 - ramp(q, 0, 0.45), 2.2)) + 0.004 * q;
-      }
-      // the abacus: a fillet, a hollow moulding, a fillet
-      const q = ramp(t, C.abacus, 1);
-      return q < 0.18 ? 0.198 : q < 0.75 ? 0.198 + 0.024 * (1 - Math.cos(((q - 0.18) / 0.57) * (Math.PI / 2))) : 0.222;
-    }, squared, (a, t) => {
-      const deep = t < C.collar ? 0.009 : t > C.block && t < C.abacus ? 0.012 : 0;
+    turned(RINGS, AROUND, (t) => CAPITAL_FOOT + t * (CAPITAL_TOP - CAPITAL_FOOT), (t) => capitalProfile(t) * NECK, capitalSquare, (a, t) => {
+      const deep = t > C.neck && t < C.drum ? 0.008 : t > C.drum && t < C.block ? 0.011 : 0;
       if (!deep || !carving) return 0;
       // The shape takes the cut softly, read over a facet and a half each way: a mesh cannot hold an edge finer
       // than its own facets, and a cut it half holds comes out as a saw. The edge itself is the marble's to draw.
@@ -465,15 +497,15 @@ function column(carving?: Carving): THREE.BufferGeometry {
       for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) face += carving.at(u + i * du, v + j * dv) * (i === 0 ? 2 : 1) * (j === 0 ? 2 : 1);
       return -deep * (1 - face / 16);
     }, undefined, carvingPlace, (s, t) => {
-      // round the collar the points are even by angle; along each flat face of the block they are even by length
+      // round the drum the points are even by angle; along each flat face of the block they are even by length
       // (even by angle, they would lie twice as far apart toward a corner as at the middle of a face)
       const even = -Math.PI / 4 + s * Math.PI * 2;
       const k = Math.min(3, Math.floor(s * 4));
       const flat = (k * Math.PI) / 2 + Math.atan((s * 4 - k) * 2 - 1);
-      return lerp(even, flat, squared(t));
+      return lerp(even, flat, capitalSquare(t));
     }),
   );
-  parts.push(box(0.46, 0.04, 0.46, 0, 2.7, 0), box(0.39, 0.17, 0.39, 0, 2.74, 0), box(0.44, 0.04, 0.44, 0, 2.91, 0));
+  parts.push(box(0.37, COLUMN_TOP - CAPITAL_TOP, 0.37, 0, CAPITAL_TOP, 0));
   return join(parts);
 }
 
@@ -489,6 +521,59 @@ function archLine(x0: number, x1: number, spring: number, stilt: number, lobes: 
     out.push([cx + Math.cos(phi) * rr, spring + stilt + Math.sin(phi) * rr]);
   }
   out.push([x1, spring]);
+  return out;
+}
+
+/**
+ * The line of an arch of the arcade from its left springing to its right: upright for `stilt`, then struck from two
+ * centres, each `apart` beyond the middle (Jones 1854, p. 72: the side arches of the Court of the Lions are "stilted
+ * and struck from two centres, yet so slightly pointed" that they are only just not round). `out` sets the line
+ * that far outside the opening, for the band that runs round an arch.
+ */
+export function stiltedArch(x0: number, x1: number, spring: number, stilt: number, apart: number, out = 0): [number, number][] {
+  const cx = (x0 + x1) / 2;
+  const r = (x1 - x0) / 2 + apart + out;
+  const turn = spring + stilt;
+  // each side is an arc about the centre beyond the middle, from the level of the centres up to the point
+  const point = Math.acos(apart / r);
+  const pts: [number, number][] = [[x0 - out, spring]];
+  const n = 28;
+  for (let i = 0; i <= n; i++) {
+    const a = (point * i) / n;
+    pts.push([cx + apart - r * Math.cos(a), turn + r * Math.sin(a)]);
+  }
+  for (let i = n - 1; i >= 0; i--) {
+    const a = (point * i) / n;
+    pts.push([cx - apart + r * Math.cos(a), turn + r * Math.sin(a)]);
+  }
+  pts.push([x1 + out, spring]);
+  return pts;
+}
+
+/** How high an arch of the arcade rises above its springing. */
+export const archRise = (wide: number, stilt: number, apart: number): number => stilt + Math.sqrt((wide / 2 + apart) ** 2 - apart ** 2);
+
+/**
+ * What is left of the wall over an arch, between the band round it and the frieze, and between the two piers: the
+ * place of the pierced work. One figure, or two where the arch's crown reaches the frieze.
+ */
+function spandrels(x0: number, x1: number, spring: number, stilt: number, apart: number, band: number, margin: number, top: number): [number, number][][] {
+  const cx = (x0 + x1) / 2;
+  const r = (x1 - x0) / 2 + apart + band;
+  const over = (x: number): number => spring + stilt + Math.sqrt(Math.max(0, r * r - (Math.abs(x - cx) + apart) ** 2));
+  const out: [number, number][][] = [];
+  let run: [number, number][] = [];
+  const close = (): void => {
+    if (run.length > 2) out.push([...run, [run[run.length - 1]![0], top], [run[0]![0], top]]);
+    run = [];
+  };
+  const n = 80;
+  for (let i = 0; i <= n; i++) {
+    const x = x0 + margin + ((x1 - x0 - 2 * margin) * i) / n;
+    if (over(x) < top - 0.07) run.push([x, over(x)]);
+    else close();
+  }
+  close();
   return out;
 }
 
@@ -574,104 +659,18 @@ function ragged(x0: number, x1: number, level: number, seed: number): [number, n
 }
 
 /**
- * A cornice of muqarnas along x from 0 to `length`, built upward from y = 0 and facing north (toward -z) from the
- * wall face at z = 0: `tiers` rows of cells, each row standing farther out than the one below and half a cell
- * aside. `cell` is the width of a cell, `rise` the height of a row, `out` how far each row oversails the last.
- *
- * What makes muqarnas is that it has no wall face and no shelf: it is all corbel. Seen from above, the line along
- * the top of a row is not straight but folded, a prow standing out at every rib and a notch drawn back over the
- * middle of every cell; the next row springs from that very line, its cells standing on the prows and its ribs
- * hanging over the notches. So each cell is a little vault that carries the wall from one folded line out to the
- * next, each rib comes down to a pointed foot that hangs in the open, and between the heads of two cells the face
- * is folded along the rib into two flat facets. The cells are of two kinds by turns, a tall hooded niche whose
- * pointed head reaches the top of its row and a lower, shallower one with the folded face standing over it; the
- * rows differ in the form of their heads; and from the feet hang turned drops, large under the lowest row and
- * small above.
+ * A cornice of muqarnas for a wall: the run of prisms (muqarnas.ts, where its document is named), the fillet and
+ * coping it carries, and the bead it springs from. Local frame: x along the wall from 0, y up from the foot of the
+ * lowest row, standing out toward -z. `high` is the height of the prisms.
  */
-function muqarnas(length: number, tiers: number, cell: number, rise: number, out: number): THREE.BufferGeometry {
-  const pos: number[] = [];
-  const idx: number[] = [];
-  const hollow: number[] = [];
-  const NU = 12;
-  const NV = 10;
-  const NOTCH = 0.4;
-  const half = cell / 2;
-  const drops: THREE.BufferGeometry[] = [];
-  const clamp = (x: number): number => Math.max(0, Math.min(length, x));
-  const shiftOf = (t: number): number => (t % 2 === 0 ? 0 : half);
-  /** how far the line along the top of row `t` stands from the wall at `x` (row -1 is the wall's own face) */
-  const line = (t: number, x: number): number => {
-    if (t < 0) return 0;
-    const from = x + shiftOf(t);
-    const side = Math.abs(from - Math.floor(from / cell) * cell - half) / half;
-    return (t + 1) * out - NOTCH * out * (1 - side);
+function cornice(length: number, a: number, rows: number): { geometry: THREE.BufferGeometry; high: number } {
+  const rise = 1.5 * a;
+  const high = rows * rise + 1.4 * a;
+  const out = reach(a, rows);
+  return {
+    geometry: join([muqarnasRun(length, a, rows, rise, high), box(length, 0.035, out + 0.03, length / 2, high, -(out + 0.03) / 2), box(length, 0.085, out + 0.08, length / 2, high + 0.035, -(out + 0.08) / 2), box(length, 0.05, 0.05, length / 2, -0.05, -0.025)]),
+    high,
   };
-  /** a sheet of the surface: `at` gives a point (x, height, distance out from the wall, how hollow) */
-  const sheet = (nu: number, nv: number, at: (a: number, b: number) => [number, number, number, number]): void => {
-    const base = pos.length / 3;
-    for (let b = 0; b <= nv; b++)
-      for (let a = 0; a <= nu; a++) {
-        const [x, y, z, h] = at(a / nu, b / nv);
-        pos.push(clamp(x), y, -z);
-        hollow.push(h);
-      }
-    for (let b = 0; b < nv; b++)
-      for (let a = 0; a < nu; a++) {
-        const q = base + b * (nu + 1) + a;
-        // (wound to face out from the wall, toward -z)
-        idx.push(q, q + nu + 1, q + 1, q + 1, q + nu + 1, q + nu + 2);
-      }
-  };
-  // a drop: a small turned pendant, eight-sided
-  const drop = (r: number, h: number): THREE.BufferGeometry =>
-    new THREE.LatheGeometry([[0.0005, -h], [r * 0.5, -h * 0.84], [r, -h * 0.55], [r * 0.86, -h * 0.3], [r * 0.4, -h * 0.12], [r * 0.56, 0]].map(([x, y]) => new THREE.Vector2(x, y)), 8);
-  for (let t = 0; t < tiers; t++) {
-    const shift = shiftOf(t);
-    const count = Math.ceil(length / cell) + 2;
-    for (let i = -1; i < count; i++) {
-      const x0 = i * cell - shift;
-      if (x0 + cell <= 0 || x0 >= length) continue;
-      const xc = x0 + half;
-      // the kinds by turns on the even rows; the odd rows are all tall niches, of a narrower head
-      const tall = t % 2 === 1 || (i + (t >> 1)) % 2 === 0;
-      const head = (side: number): number => Math.max(1e-4, tall ? Math.pow(1 - side, t % 2 === 1 ? 0.58 : 0.4) : 0.68 * Math.pow(1 - side, 0.5));
-      // the vault: from the folded line beneath to its own head
-      sheet(NU, NV, (a, q) => {
-        const u = 2 * a - 1;
-        const side = Math.abs(u);
-        const x = xc + u * half;
-        const low = line(t - 1, x);
-        const top = line(t, x);
-        // (a niche rises from the line beneath and leans out as it climbs, until it is a hood under its head;
-        // the lower kind leans more evenly and is hooded less)
-        const g = 1 - Math.pow(Math.max(0, 1 - Math.pow(q, tall ? 1.9 : 1.5)), tall ? 0.62 : 0.8);
-        return [x, (t + q * head(side)) * rise, low + (top - low) * g, (tall ? 1 : 0.7) * (1 - 0.5 * q) * Math.pow(Math.max(0, 1 - side ** 2.2), 0.7)];
-      });
-      // the two facets over its head, one to each side, folded along the ribs
-      for (const from of [-1, 0])
-        sheet(NU / 2, 2, (a, r) => {
-          const u = from + a;
-          const side = Math.abs(u);
-          const x = xc + u * half;
-          const h = head(side);
-          return [x, (t + h + r * (1 - h)) * rise, line(t, x), 0.04];
-        });
-      // a drop from the foot of the rib at the cell's west side
-      if (x0 > 0.02 && x0 < length - 0.02) {
-        const low = t === 0;
-        const d = drop(cell * (low ? 0.15 : 0.1), rise * (low ? 0.4 : 0.2));
-        drops.push(d.translate(x0, t * rise + 0.004, -(line(t, x0) - out * (low ? 0.3 : 0.24))));
-      }
-    }
-  }
-  const g = new THREE.BufferGeometry();
-  g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
-  g.setAttribute("cavity", new THREE.Float32BufferAttribute(hollow, 1));
-  g.setIndex(idx);
-  g.computeVertexNormals();
-  // the mouldings that the rows carry (a fillet and the coping over it), and the bead they spring from
-  const reach = tiers * out;
-  return join([g, ...drops, box(length, 0.035, reach + 0.03, length / 2, tiers * rise, -(reach + 0.03) / 2), box(length, 0.085, reach + 0.08, length / 2, tiers * rise + 0.035, -(reach + 0.08) / 2), box(length, 0.05, 0.05, length / 2, -0.05, -0.025)]);
 }
 
 /** An eight-pointed star in plan (two squares crossed), for the basin. */
@@ -687,6 +686,73 @@ function starPlan(radius: number): THREE.Vector2[] {
 }
 
 // ---------------------------------------------------------------------------------------------------------------
+
+/**
+ * The arcade over a row of columns standing at `columns` along x, its middle plane at `z`: the piers on the
+ * capitals, the arches between them, the pierced work in the spandrels, the frieze and the cornice of muqarnas
+ * (the document for each is named where it is built: the measures above, `stiltedArch`, patterns.ts, muqarnas.ts).
+ * `broken`, if given, is the seed of a broken east end: the springing of a fallen arch juts out there and the wall
+ * above it is broken back. Returned: the wall (with the lights for the pierced work cut in it), the screens that
+ * stand in those lights, the trim (the bands round the arches, the fillets of the frieze, the cornice), and the
+ * wall's outline in elevation.
+ */
+function arcadeOver(columns: readonly number[], z: number, broken?: number): { wall: THREE.BufferGeometry; screens: THREE.BufferGeometry; trim: THREE.BufferGeometry; outline: [number, number][] } {
+  const west = columns[0]! - PIER / 2;
+  const east = columns[columns.length - 1]! + PIER / 2;
+  // The foot of a pier on its column: as wide as the capital's slab, then a hollow bracket to either side that
+  // carries the springing out over the opening.
+  const hollow = (cx: number, s: number): [number, number][] => {
+    const pts: [number, number][] = [];
+    const high = SPRING - 0.14 - (COLUMN_TOP + 0.1);
+    for (let k = 0; k <= 8; k++) {
+      const a = (k / 8) * (Math.PI / 2);
+      pts.push([cx + s * (PIER / 2 - (PIER / 2 - 0.18) * Math.sin(a)), SPRING - 0.14 - high * (1 - Math.cos(a))]);
+    }
+    return pts;
+  };
+  const pierFoot = (cx: number): [number, number][] => [[cx - PIER / 2, SPRING], ...hollow(cx, -1), [cx - 0.18, COLUMN_TOP], [cx + 0.18, COLUMN_TOP], ...hollow(cx, 1).reverse(), [cx + PIER / 2, SPRING]];
+  const BAND = 0.08;
+  const bays: { x0: number; x1: number; stilt: number; apart: number }[] = [];
+  const outline: [number, number][] = [];
+  for (let i = 0; i < columns.length; i++) {
+    outline.push(...pierFoot(columns[i]!));
+    if (i === columns.length - 1) break;
+    const x0 = columns[i]! + PIER / 2;
+    const x1 = columns[i + 1]! - PIER / 2;
+    const form = x1 - x0 > 2 ? ARCH.middle : ARCH.side;
+    const bay = { x0, x1, stilt: form.stilt * (x1 - x0), apart: form.apart * (x1 - x0) };
+    bays.push(bay);
+    // (the piers' own corners are in already: only the line between them)
+    outline.push(...stiltedArch(x0, x1, SPRING, bay.stilt, bay.apart).slice(1, -1));
+  }
+  let end = east;
+  if (broken === undefined) outline.push([east, ARCADE_TOP], [west, ARCADE_TOP]);
+  else {
+    // east of the last column the springing of the fallen arch still juts out; above it the wall is broken back
+    const wide = (PIER / 0.24) * 0.4;
+    const stub = stiltedArch(east, east + wide, SPRING, ARCH.side.stilt * wide, ARCH.side.apart * wide).slice(1, 15);
+    const jut = stub[stub.length - 1]!;
+    end = east - 0.5;
+    outline.push(...stub, ...stair(jut[0], jut[1], end, ARCADE_TOP, broken), [west, ARCADE_TOP]);
+  }
+  // the pierced work: a screen in each spandrel, set back in the thickness of the wall
+  const lights: [number, number][][] = [];
+  const screens: THREE.BufferGeometry[] = [];
+  const trim: THREE.BufferGeometry[] = [];
+  for (const bay of bays) {
+    lights.push(...spandrels(bay.x0, bay.x1, SPRING, bay.stilt, bay.apart, BAND, 0.05, FRIEZE[0]).map((w) => w.reverse()));
+    for (const w of spandrels(bay.x0, bay.x1, SPRING, bay.stilt, bay.apart, BAND - 0.03, 0.02, FRIEZE[0] + 0.03)) screens.push(slab(w, z - 0.09, 0.18));
+    // the band round the arch, a little proud of the wall on both its faces
+    // (one figure: out along the outer line and back along the opening's)
+    const ring = new THREE.Shape([...stiltedArch(bay.x0, bay.x1, SPRING, bay.stilt, bay.apart, BAND), ...stiltedArch(bay.x0, bay.x1, SPRING, bay.stilt, bay.apart).reverse()].map(([x, y]) => new THREE.Vector2(x, y)));
+    trim.push(new THREE.ExtrudeGeometry(ring, { depth: PORTICO_T + 0.036, bevelEnabled: false, curveSegments: 1 }).translate(0, 0, z - PORTICO_T / 2 - 0.018));
+  }
+  // the fillets of the frieze, on both faces of the wall, and the cornice on its outer face
+  for (const y of FRIEZE) trim.push(box(end - west, 0.035, PORTICO_T + 0.036, (west + end) / 2, y - 0.0175, z));
+  const eaves = cornice(end - west, 0.12, 2);
+  trim.push(eaves.geometry.translate(west, ARCADE_TOP - eaves.high, z - PORTICO_T / 2));
+  return { wall: slab(outline, z - PORTICO_T / 2, PORTICO_T, lights), screens: join(screens), trim: join(trim), outline };
+}
 
 /**
  * A wall's outline (in elevation) as upright blocks, for whoever must not pass through it: rows of `cell` metres,
@@ -730,6 +796,59 @@ export function blocksOf(outline: readonly (readonly [number, number])[], cell =
   return out;
 }
 
+/** The court's surfaces: the two photographs it uses, and its patterns, drawn once. */
+async function looksOf(media: Media | undefined, seed: number, textureSize: number, medium?: Medium): Promise<Looks> {
+  await media?.loadPairs(["white_plaster_02", "sandstone_blocks_05"]);
+  return {
+    medium,
+    plaster: media?.pair("white_plaster_02"),
+    blocks: media?.pair("sandstone_blocks_05"),
+    tiles: tilework(textureSize, 4, (67.5 * Math.PI) / 180, seed + 1, 0.05),
+    border: tilework(textureSize / 2, 4, (58 * Math.PI) / 180, seed + 2, 0.08),
+    crest: merlons(textureSize / 4, 8, seed + 3),
+    net: diaper(textureSize, 5, 6, seed + 4),
+    pierced: piercedWork(textureSize, 6, 6, seed + 5),
+  };
+}
+/** The arcade's wall: carved plaster from under the springing to the frieze. */
+const arcadeMaterial = (k: Looks, y0: number): THREE.MeshStandardNodeMaterial => wallMaterial(k, y0, 0, [SPRING - 0.1, FRIEZE[0]]);
+/** The screens in its spandrels: the pierced work, cut through. */
+const screenMaterial = (k: Looks, y0: number): THREE.MeshStandardNodeMaterial => wallMaterial(k, y0, 0, [SPRING, FRIEZE[1]], [SPRING, FRIEZE[1]], undefined, k.pierced);
+
+/** The pieces of the court that are judged alone before they are trusted in it (room.ts), named as the reef names its kinds. */
+export const PIECES = ["court:capital", "court:bay", "court:panel", "court:muqarnas", "court:astrolabe", "court:astrolabe-open", "court:materials", "court:metals", "court:stones"] as const;
+export type PieceName = (typeof PIECES)[number];
+export interface Piece {
+  group: THREE.Group;
+  /** how wide and how tall it stands */
+  wide: number;
+  tall: number;
+  /** the part of it to be seen close: how high over the floor, how far its face stands toward the eye, and (if not its middle) how far to the east */
+  detail: { y: number; out: number; x?: number };
+  /** the sixth picture, which for a coral is taken from above: for masonry, from where a diver sees it aslant (degrees, and metres off) */
+  aslant: { yaw: number; pitch: number; far: number };
+  /** what is done to it as it is brought out to be looked at (the instrument is shut, or opened) */
+  prepare?: () => void;
+}
+
+/** The stand the instrument is set on: a short fluted drum of marble with a cradle for the instrument's edge. */
+function instrumentStand(): THREE.BufferGeometry {
+  const flute = (a: number): number => 1 - Math.pow(Math.abs(Math.cos(a * 8)), 0.6);
+  const drum = turned(60, 96, (t) => t * 0.8, (t) => {
+    const yy = t * 0.8;
+    if (yy < 0.07) return 0.37;
+    if (yy < 0.14) return lerp(0.37, 0.285, ease(ramp(yy, 0.07, 0.14)));
+    if (yy < 0.64) return 0.285 - 0.015 * ramp(yy, 0.14, 0.64) + 0.012 * Math.exp(-(((yy - 0.17) / 0.012) ** 2)) + 0.012 * Math.exp(-(((yy - 0.61) / 0.012) ** 2));
+    if (yy < 0.73) return lerp(0.27, 0.35, ease(ramp(yy, 0.64, 0.73)));
+    return 0.36;
+  }, () => 0, (a, t) => (t > 0.25 && t < 0.72 ? -0.014 * flute(a) * Math.sin(ramp(t, 0.25, 0.72) * Math.PI) ** 0.5 : 0));
+  return join([drum, new THREE.CylinderGeometry(0.36, 0.36, 0.03, 96).translate(0, 0.815, 0), box(0.4, 0.04, 0.035, 0, 0.83, 0.04), box(0.4, 0.04, 0.035, 0, 0.83, -0.04)]);
+}
+/** the row of materials in the test room: a slab of each (wide by tall) a step apart, and a ball this far before it */
+export const MATERIALS = { step: 0.62, wide: 0.46, tall: 0.72, ball: 0.15, before: 0.3 } as const;
+/** how high over the floor the instrument's middle stands on its stand, and how great it is made (a radius of half a metre) */
+const INSTRUMENT = { y: 0.83 + 0.5 - 0.03, scale: 0.5 } as const;
+
 export class Court {
   readonly group = new THREE.Group();
   /** the height of the paving in the world */
@@ -755,15 +874,7 @@ export class Court {
     for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) high = Math.max(high, terrain.height(at.x + (i / 4) * (HALF_W + 1), at.z + (j / 4) * (HALF_D + 1)));
     const court = new Court(at.x, at.z, high + 0.35);
     const y0 = court.floor;
-    await media?.loadPairs(["white_plaster_02", "sandstone_blocks_05"]);
-    const looks: Looks = {
-      plaster: media?.pair("white_plaster_02"),
-      blocks: media?.pair("sandstone_blocks_05"),
-      tiles: tilework(textureSize, 4, (67.5 * Math.PI) / 180, seed + 1, 0.05),
-      border: tilework(textureSize / 2, 4, (58 * Math.PI) / 180, seed + 2, 0.08),
-      crest: merlons(textureSize / 4, 8, seed + 3),
-      net: sebka(textureSize, 6, 6, seed + 4),
-    };
+    const looks = await looksOf(media, seed, textureSize, medium);
     const add = (geometry: THREE.BufferGeometry, material: THREE.Material, name: string): THREE.Mesh => {
       const mesh = new THREE.Mesh(geometry, material);
       mesh.name = name;
@@ -814,8 +925,9 @@ export class Court {
     for (const [a, b2, low, top] of blocksOf(wall)) upright(a, b2, low, top, WALL_Z, WALL_Z + WALL_T);
     // (the cornice oversails the wall's inner face by degrees: half its reach is kept solid)
     upright(-5.0, HALF_W, WALL_H - 0.6, WALL_H, WALL_Z - 0.32, WALL_Z);
-    const cornice = corniceMaterial(looks, y0);
-    add(muqarnas(HALF_W + 5.0, 3, 0.21, 0.88 / 3, 0.2).translate(-5.0, WALL_H - 0.88, WALL_Z), cornice, "far-cornice");
+    const painted = corniceMaterial(looks, y0);
+    const over = cornice(HALF_W + 5.0, 0.14, 3);
+    add(over.geometry.translate(-5.0, WALL_H - over.high, WALL_Z), painted, "far-cornice");
 
     // ---- the low side walls, tile to the crest and broken above it
     for (const side of [-1, 1]) {
@@ -830,31 +942,24 @@ export class Court {
     const col = column(carving);
     const standing = COLUMNS.map((cx) => col.clone().translate(cx, 0, PORTICO_Z));
     // the fallen one: lying where the east bay stood, its foot toward the platform's edge
-    const fallen = col.clone().rotateZ(-Math.PI / 2 + 0.05).rotateY(0.5).translate(5.4, 0.12, PORTICO_Z + 1.5);
+    const fallen = col.clone().rotateZ(-Math.PI / 2 + 0.05).rotateY(0.5).translate(6.0, 0.12, PORTICO_Z + 1.5);
     // and one more, beside the walk outside: half in the sand, the first worked stone a diver comes on
     const out = (lx: number, lz: number): number => terrain.height(at.x - lx, at.z - lz) - y0;
     const far = col.clone().translate(0, -1.5, 0).rotateZ(-Math.PI / 2 + 0.07).rotateY(FAR_COLUMN.turn).translate(FAR_COLUMN.x, out(FAR_COLUMN.x, FAR_COLUMN.z) + 0.03, FAR_COLUMN.z);
     add(join([...standing, fallen, far]), marbleMaterial(y0, carving.texture), "columns");
     for (const along of [-0.9, 0.2, 1.1]) court.strewn.push([FAR_COLUMN.x + Math.cos(FAR_COLUMN.turn) * along, out(FAR_COLUMN.x, FAR_COLUMN.z) + 0.15, FAR_COLUMN.z - Math.sin(FAR_COLUMN.turn) * along]);
-    const west = COLUMNS[0] - 0.2;
-    const east = COLUMNS[COLUMNS.length - 1]! + 0.2;
-    const arcade: [number, number][] = [[west, IMPOST_Y]];
-    for (let i = 0; i < COLUMNS.length - 1; i++) {
-      const centre = i === 2;
-      arcade.push(...archLine(COLUMNS[i]! + 0.19, COLUMNS[i + 1]! - 0.19, IMPOST_Y, centre ? 0.35 : 0.55, centre ? 13 : 9));
-    }
-    // east of the last column the springing of the fallen arch still juts out; above it the wall is broken back
-    arcade.push([east, IMPOST_Y], [east + 0.45, IMPOST_Y + 0.3], ...stair(east + 0.45, IMPOST_Y + 0.3, east - 0.7, ARCADE_TOP, seed + 21), [west, ARCADE_TOP]);
-    add(slab(arcade, PORTICO_Z - PORTICO_T / 2, PORTICO_T), wallMaterial(looks, y0, 0, [3.05, PIERCED[1]], PIERCED), "arcade");
-    for (const [a, b2, low, top] of blocksOf(arcade)) upright(a, b2, low, top, PORTICO_Z - PORTICO_T / 2, PORTICO_Z + PORTICO_T / 2);
-    // the columns: the shaft, and the capital that carries the springing
+    const portico = arcadeOver(COLUMNS, PORTICO_Z, seed + 21);
+    add(portico.wall, arcadeMaterial(looks, y0), "arcade");
+    add(portico.screens, screenMaterial(looks, y0), "arcade-pierced");
+    for (const [a, b2, low, top] of blocksOf(portico.outline)) upright(a, b2, low, top, PORTICO_Z - PORTICO_T / 2, PORTICO_Z + PORTICO_T / 2);
+    // the columns: the shaft, and the capital that carries the pier
     for (const cx of COLUMNS) {
       upright(cx - 0.12, cx + 0.12, 0, 2.2, PORTICO_Z - 0.12, PORTICO_Z + 0.12);
-      upright(cx - 0.2, cx + 0.2, 2.2, IMPOST_Y, PORTICO_Z - 0.2, PORTICO_Z + 0.2);
+      upright(cx - 0.18, cx + 0.18, 2.2, COLUMN_TOP, PORTICO_Z - 0.18, PORTICO_Z + 0.18);
     }
     // the bowl of the basin on its stem
     hard.push({ x: 0, y: 0.3, z: 0, rx: 0.14, ry: 0.34, rz: 0.14 }, { x: 0, y: 0.72, z: 0, rx: 0.6, ry: 0.15, rz: 0.6 });
-    add(muqarnas(east - 0.7 - west, 2, 0.19, 0.27, 0.17).translate(west, ARCADE_TOP - 0.54, PORTICO_Z - PORTICO_T / 2), cornice, "arcade-cornice");
+    add(portico.trim, painted, "arcade-cornice");
 
     // ---- what fell: blocks of the east bay on the paving and over the platform's edge
     const rubble: THREE.BufferGeometry[] = [];
@@ -863,7 +968,7 @@ export class Court {
       const g = chipped(w, 0.16 + 0.26 * rnd(), 0.2 + 0.3 * rnd(), seed + 300 + i * 7);
       g.rotateX((rnd() - 0.5) * 0.7).rotateY(rnd() * 6.28).rotateZ((rnd() - 0.5) * 0.5);
       const far = rnd();
-      const x = 5.2 + (rnd() - 0.3) * 4.4;
+      const x = 5.9 + (rnd() - 0.3) * 4.0;
       const z = PORTICO_Z + (rnd() - 0.6) * 4.2 * (0.4 + far);
       const outside = Math.abs(z) > HALF_D + 0.5 || x > HALF_W + 0.5;
       g.translate(x, outside ? terrain.height(at.x - x, at.z - z) - y0 + 0.08 : 0.08 + 0.2 * rnd() * (1 - far), z);
@@ -909,23 +1014,14 @@ export class Court {
     stand.name = "astrolabe-stand";
     stand.position.set(ASTROLABE[0], 0, ASTROLABE[1]);
     stand.rotation.y = Math.atan2(ASTROLABE[2], ASTROLABE[3]);
-    const flute = (a: number): number => 1 - Math.pow(Math.abs(Math.cos(a * 8)), 0.6);
-    const drum = turned(60, 96, (t) => t * 0.8, (t) => {
-      const yy = t * 0.8;
-      if (yy < 0.07) return 0.37;
-      if (yy < 0.14) return lerp(0.37, 0.285, ease(ramp(yy, 0.07, 0.14)));
-      if (yy < 0.64) return 0.285 - 0.015 * ramp(yy, 0.14, 0.64) + 0.012 * Math.exp(-(((yy - 0.17) / 0.012) ** 2)) + 0.012 * Math.exp(-(((yy - 0.61) / 0.012) ** 2));
-      if (yy < 0.73) return lerp(0.27, 0.35, ease(ramp(yy, 0.64, 0.73)));
-      return 0.36;
-    }, () => 0, (a, t) => (t > 0.25 && t < 0.72 ? -0.014 * flute(a) * Math.sin(ramp(t, 0.25, 0.72) * Math.PI) ** 0.5 : 0));
-    const standG = join([drum, new THREE.CylinderGeometry(0.36, 0.36, 0.03, 96).translate(0, 0.815, 0), box(0.4, 0.04, 0.035, 0, 0.83, 0.04), box(0.4, 0.04, 0.035, 0, 0.83, -0.04)]);
+    const standG = instrumentStand();
     const standMesh = new THREE.Mesh(standG, marble);
     standMesh.castShadow = standMesh.receiveShadow = true;
     stand.add(standMesh);
     court.triangles += standG.getAttribute("position").count / 3;
     const astrolabe = new Astrolabe(medium, textureSize);
-    astrolabe.group.scale.setScalar(0.5);
-    astrolabe.group.position.set(0, 0.83 + 0.5 - 0.03, 0);
+    astrolabe.group.scale.setScalar(INSTRUMENT.scale);
+    astrolabe.group.position.set(0, INSTRUMENT.y, 0);
     stand.add(astrolabe.group);
     court.group.add(stand);
     // the stand, and the instrument on it: a thin disc, so that a diver can come to an arm's length of its face
@@ -933,6 +1029,105 @@ export class Court {
     court.astrolabe = astrolabe;
     court.triangles += astrolabe.triangles;
     return court;
+  }
+
+  /**
+   * The court's pieces standing alone on a level floor, for the test room: each built by the same code and of the
+   * same materials as in the court, and turned as the court is (its face toward +z in the world). One column with
+   * its capital; one bay of the arcade whole; a length of the far wall with its carved panel; a run of the cornice
+   * on a stub of wall, low enough to be seen from under.
+   */
+  static async pieces(media: Media | undefined, medium: Medium, at: { x: number; z: number }, floor: number, seed: number, textureSize = 2048): Promise<Record<PieceName, Piece>> {
+    const looks = await looksOf(media, seed, textureSize, medium);
+    const carving = capitalCarving();
+    const stand = (name: string): THREE.Group => {
+      const g = new THREE.Group();
+      g.name = name;
+      g.position.set(at.x, floor, at.z);
+      g.rotation.y = Math.PI;
+      return g;
+    };
+    const put = (g: THREE.Group, geometry: THREE.BufferGeometry, material: THREE.Material): void => {
+      const mesh = new THREE.Mesh(geometry, material);
+      mesh.castShadow = true;
+      mesh.receiveShadow = true;
+      g.add(mesh);
+    };
+    const painted = corniceMaterial(looks, floor);
+    const marble = marbleMaterial(floor, carving.texture);
+    const capital = stand("court:capital");
+    put(capital, column(carving), marble);
+    const bay = stand("court:bay");
+    const side = COLUMNS[1] - COLUMNS[0];
+    const pair = [-side / 2, side / 2];
+    const over = arcadeOver(pair, 0);
+    put(bay, join(pair.map((cx) => column(carving).translate(cx, 0, 0))), marble);
+    put(bay, over.wall, arcadeMaterial(looks, floor));
+    put(bay, over.screens, screenMaterial(looks, floor));
+    put(bay, over.trim, painted);
+    const panel = stand("court:panel");
+    const high = PANEL[1] + 0.4;
+    put(panel, slab([[-1.6, -0.1], [1.6, -0.1], [1.6, high], [-1.6, high]], 0, WALL_T), wallMaterial(looks, floor, DADO, PANEL, undefined, [0, 1]));
+    const muqarnas = stand("court:muqarnas");
+    const run = cornice(2.6, 0.14, 3);
+    const top = 2.3;
+    put(muqarnas, slab([[-1.3, -0.1], [1.3, -0.1], [1.3, top], [-1.3, top]], 0, 0.4), wallMaterial(looks, floor, 0, undefined, undefined, [0, 1]));
+    put(muqarnas, run.geometry.translate(-1.3, top - run.high, 0), painted);
+    // the instrument on its stand, its face to the south as the others face: one instrument, shown shut and shown open
+    const instrument = new THREE.Group();
+    instrument.name = "court:astrolabe";
+    instrument.position.set(at.x, floor, at.z);
+    put(instrument, instrumentStand(), marbleMaterial(floor));
+    const astrolabe = new Astrolabe(medium, textureSize);
+    astrolabe.group.scale.setScalar(INSTRUMENT.scale);
+    astrolabe.group.position.set(0, INSTRUMENT.y, 0);
+    instrument.add(astrolabe.group);
+    const seen = { wide: 1.0, tall: INSTRUMENT.y + INSTRUMENT.scale * 1.7, detail: { y: INSTRUMENT.y + 0.12, out: 0.03 } };
+    // The materials side by side under one light (review of 8 December 2026, D12: "surfaces all scatter light
+    // alike"): of each, an upright slab, and of most a ball before it, so that a flat and a round of every material
+    // are seen in the same sun, the same water and the same lamp. Each is the material the sea itself uses, made
+    // by the same function. They are shown three times: the whole row with the tile for its detail, then the
+    // metals close, then the stones close.
+    const row = new THREE.Group();
+    row.name = "court:materials";
+    row.position.set(at.x, floor, at.z);
+    await media?.loadPairs(["coral_mud_01"]);
+    const rock = media?.pair("coral_mud_01");
+    const samples: { name: string; material: THREE.Material; ball: boolean }[] = [
+      ...(rock ? [{ name: "rock", material: builtRockMaterial(rock, 0.85, 0.16), ball: true }] : []),
+      { name: "marble", material: marbleMaterial(floor), ball: true },
+      { name: "plaster", material: wallMaterial(looks, floor, 0, undefined), ball: true },
+      { name: "carved plaster", material: wallMaterial(looks, floor, 0, [0.03, 0.69]), ball: false },
+      { name: "tile", material: wallMaterial(looks, floor, MATERIALS.tall - CREST - 0.04, undefined), ball: false },
+      { name: "brass", material: brass(medium), ball: true },
+      { name: "gold", material: goldMaterial(medium, false), ball: true },
+    ];
+    const east = (name: string): number => (samples.findIndex((sample) => sample.name === name) - (samples.length - 1) / 2) * MATERIALS.step;
+    for (const sample of samples) {
+      const x = east(sample.name);
+      const slabOf = box(MATERIALS.wide, MATERIALS.tall, 0.07, x, 0, 0);
+      // (the rock's material reads how deep each point lies in its own hollows; a flat face has none)
+      slabOf.setAttribute("cavity", new THREE.BufferAttribute(new Float32Array(slabOf.getAttribute("position").count), 1));
+      put(row, slabOf, sample.material);
+      if (!sample.ball) continue;
+      const ball = new THREE.SphereGeometry(MATERIALS.ball, 64, 40).translate(x, MATERIALS.ball, MATERIALS.before);
+      ball.setAttribute("cavity", new THREE.BufferAttribute(new Float32Array(ball.getAttribute("position").count), 1));
+      put(row, ball, sample.material);
+    }
+    // (and a square of the paving lying before the tile: of the open floor, between the basin's border and the court's)
+    put(row, box(0.6, 0.04, 0.6, east("tile"), 0, MATERIALS.before + 0.5), pavingMaterial(looks, at.x + east("tile") - 1.9, at.z + MATERIALS.before + 0.5));
+    const shown = { group: row, wide: samples.length * MATERIALS.step, tall: MATERIALS.tall };
+    return {
+      "court:materials": { ...shown, detail: { y: 0.3, out: 0.035, x: east("tile") }, aslant: { yaw: 52, pitch: 14, far: 1.7 } },
+      "court:metals": { ...shown, detail: { y: 0.42, out: 0.035, x: east("brass") }, aslant: { yaw: 64, pitch: 6, far: 0.9 } },
+      "court:stones": { ...shown, detail: { y: 0.42, out: 0.035, x: east("rock") }, aslant: { yaw: -58, pitch: 6, far: 0.9 } },
+      "court:astrolabe": { group: instrument, ...seen, aslant: { yaw: 152, pitch: 4, far: 1.25 }, prepare: () => astrolabe.set(0, 0) },
+      "court:astrolabe-open": { group: instrument, ...seen, aslant: { yaw: 58, pitch: 10, far: 1.5 }, prepare: () => astrolabe.set(1, -0.33) },
+      "court:capital": { group: capital, wide: 0.5, tall: COLUMN_TOP, detail: { y: (CAPITAL_FOOT + CAPITAL_TOP) / 2, out: 0.18 }, aslant: { yaw: 38, pitch: 24, far: 0.75 } },
+      "court:bay": { group: bay, wide: side + PIER, tall: ARCADE_TOP + 0.12, detail: { y: (SPRING + FRIEZE[0]) / 2 + 0.3, out: PORTICO_T / 2 }, aslant: { yaw: 40, pitch: 22, far: 2.6 } },
+      "court:panel": { group: panel, wide: 3.2, tall: high, detail: { y: (PANEL[0] + PANEL[1]) / 2, out: 0 }, aslant: { yaw: 62, pitch: 4, far: 1.1 } },
+      "court:muqarnas": { group: muqarnas, wide: 2.6, tall: top + 0.12, detail: { y: top - run.high / 2, out: reach(0.14, 3) }, aslant: { yaw: 25, pitch: 48, far: 0.9 } },
+    };
   }
 
   /**
@@ -947,7 +1142,7 @@ export class Court {
       // (the group is turned half round: a place given here at x stands at −x in the world)
       { id: "concept/islamic-geometric-patterns", ...at(3.0, 0.9, 3.9), r: 2.2, note: "own_tile", also: ["concept/zellij"] },
       { id: "invention/muqarnas", ...at(0, 4.2, 4.2), r: 3.2, note: "own_muqarnas", also: ["invention/kashi-muqarnas-mensuration"] },
-      { id: "invention/ibn-al-saffar-astrolabe-manual", ...at(ASTROLABE[0] + ASTROLABE[2] * 1.2, 1.3, ASTROLABE[1] + ASTROLABE[3] * 1.2), r: 2.9, note: "own_astrolabe", also: ["object/astrolabe-umar-ibn-yusuf", "invention/universal-astrolabe-al-zarqali", "person/al-zarqali"] },
+      { id: "object/astrolabe-umar-ibn-yusuf", ...at(ASTROLABE[0] + ASTROLABE[2] * 1.2, 1.3, ASTROLABE[1] + ASTROLABE[3] * 1.2), r: 2.9, note: "own_astrolabe", also: ["invention/ibn-al-saffar-astrolabe-manual", "invention/universal-astrolabe-al-zarqali", "person/al-zarqali"] },
     ];
   }
 
@@ -1008,9 +1203,9 @@ export class Court {
       out.push({ x: this.x - lx, y: this.floor + ly, z: this.z - lz, nx: 0, ny: 1, nz: 0, cover, most });
     };
     for (let i = 0; i < 46; i++) put(-5 + rnd() * (HALF_W + 5), WALL_H + 0.12, WALL_Z - 0.5 + rnd() * (WALL_T + 0.5), 0.75);
-    for (let i = 0; i < 30; i++) put(COLUMNS[0] + rnd() * (COLUMNS[4] - COLUMNS[0]), ARCADE_TOP + 0.12, PORTICO_Z - 0.4 + rnd() * 0.6, 0.7, 0.34);
+    for (let i = 0; i < 30; i++) put(COLUMNS[0] + rnd() * (COLUMNS[COLUMNS.length - 1]! - 0.6 - COLUMNS[0]), ARCADE_TOP + 0.12, PORTICO_Z - 0.4 + rnd() * 0.6, 0.7, 0.34);
     for (const side of [-1, 1]) for (let i = 0; i < 14; i++) put(side > 0 ? HALF_W + 0.25 : -HALF_W - 0.25, (side < 0 ? 1.75 : 2.3) + 0.1, -HALF_D + 1.6 + rnd() * (HALF_D + WALL_Z - 1.8), 0.6);
-    for (let i = 0; i < 18; i++) put(5.2 + (rnd() - 0.3) * 4, 0.3 + 0.2 * rnd(), PORTICO_Z + (rnd() - 0.6) * 3, 0.7);
+    for (let i = 0; i < 18; i++) put(5.9 + (rnd() - 0.3) * 3.6, 0.3 + 0.2 * rnd(), PORTICO_Z + (rnd() - 0.6) * 3, 0.7);
     // on the stone that lies outside, along the way in (small: a slab is a narrow footing, and the walk is to be read)
     for (const [lx, ly, lz] of this.strewn ?? []) put(lx, ly, lz, 0.6, 0.3);
     // in the sand of the basin

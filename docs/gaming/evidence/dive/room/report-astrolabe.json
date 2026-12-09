@@ -1,0 +1,468 @@
+{
+ "taken": "2026-12-09T09:38:15.384Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  4.2,
+  3.4,
+  2.9
+ ],
+ "pictures": [
+  "studio",
+  "shallow",
+  "lamp",
+  "close",
+  "close-studio",
+  "aslant"
+ ],
+ "errors": [],
+ "note": "The court's instrument alone in the test room, shut and opened (review of 8 December 2026, task 6): each sheet room/court-astrolabe*.webp is its six pictures in the order of 'pictures', left to right and top to bottom. It stands on its stand as it does in the court, half a metre in radius. The first two pictures take it in whole from the front; the third is at an arm's length of its face by the lamp alone; the fourth and fifth are 0.3 m from its face; the sixth is aslant: of the shut instrument from behind, to show its back, and of the opened one from the side, to show its parts apart along the pin. 'pairs' gives, for each before/after sheet in ../pairs, the room's view both halves were taken in: the 'before' is the instrument as it stood at commit 61fb57d4919 (DIVE's own model for the latitude of Granada), the 'after' the reconstruction of the Metropolitan Museum of Art's 91.1.535a-h. Judged by the session that built them; no outside reviewer has seen these.",
+ "shown": {
+  "court:astrolabe": {
+   "studio": {
+    "name": "court:astrolabe",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1067860,
+    "drawCalls": 50,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:astrolabe",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410948,
+    "drawCalls": 53,
+    "exposure": 0.849,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:astrolabe",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -3.58,
+     362.73,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410948,
+    "drawCalls": 53,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:astrolabe",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1399020,
+    "drawCalls": 52,
+    "exposure": 0.862,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:astrolabe",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1055932,
+    "drawCalls": 49,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "aslant": {
+    "name": "court:astrolabe",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     2.41,
+     -3.67,
+     360.93,
+     152,
+     4
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "as": "aslant",
+    "triangles": 1452148,
+    "drawCalls": 52,
+    "exposure": 0.86,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:astrolabe-open": {
+   "studio": {
+    "name": "court:astrolabe-open",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1067860,
+    "drawCalls": 50,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:astrolabe-open",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410948,
+    "drawCalls": 53,
+    "exposure": 0.849,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:astrolabe-open",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -3.58,
+     362.73,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410948,
+    "drawCalls": 53,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:astrolabe-open",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1398732,
+    "drawCalls": 51,
+    "exposure": 0.862,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:astrolabe-open",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1055644,
+    "drawCalls": 48,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "aslant": {
+    "name": "court:astrolabe-open",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     1.75,
+     -3.84,
+     362.81,
+     58,
+     10
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "as": "aslant",
+    "triangles": 1431748,
+    "drawCalls": 54,
+    "exposure": 0.85,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "pair-33-astrolabe-in-plain-light": {
+   "piece": "court:astrolabe",
+   "picture": "studio",
+   "before": {
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "triangles": 1063660,
+    "drawCalls": 44,
+    "taken": "2026-12-09T09:22:51.979Z"
+   },
+   "after": {
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "triangles": 1067860,
+    "drawCalls": 50
+   }
+  },
+  "pair-34-astrolabe-face-close": {
+   "piece": "court:astrolabe",
+   "picture": "close-studio",
+   "before": {
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "triangles": 1051732,
+    "drawCalls": 43,
+    "taken": "2026-12-09T09:22:51.979Z"
+   },
+   "after": {
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "triangles": 1055932,
+    "drawCalls": 49
+   }
+  },
+  "pair-35-astrolabe-back": {
+   "piece": "court:astrolabe",
+   "picture": "aslant",
+   "before": {
+    "pose": [
+     2.41,
+     -3.67,
+     360.93,
+     152,
+     4
+    ],
+    "triangles": 1447948,
+    "drawCalls": 46,
+    "taken": "2026-12-09T09:22:51.979Z"
+   },
+   "after": {
+    "pose": [
+     2.41,
+     -3.67,
+     360.93,
+     152,
+     4
+    ],
+    "triangles": 1452148,
+    "drawCalls": 52
+   }
+  },
+  "pair-36-astrolabe-opened": {
+   "piece": "court:astrolabe-open",
+   "picture": "aslant",
+   "before": {
+    "pose": [
+     1.75,
+     -3.84,
+     362.81,
+     58,
+     10
+    ],
+    "triangles": 1427548,
+    "drawCalls": 48,
+    "taken": "2026-12-09T09:22:51.979Z"
+   },
+   "after": {
+    "pose": [
+     1.75,
+     -3.84,
+     362.81,
+     58,
+     10
+    ],
+    "triangles": 1431748,
+    "drawCalls": 54
+   }
+  },
+  "pair-37-astrolabe-by-the-lamp": {
+   "piece": "court:astrolabe",
+   "picture": "lamp",
+   "before": {
+    "pose": [
+     3,
+     -3.58,
+     362.73,
+     0,
+     0
+    ],
+    "triangles": 1406748,
+    "drawCalls": 47,
+    "taken": "2026-12-09T09:22:51.979Z"
+   },
+   "after": {
+    "pose": [
+     3,
+     -3.58,
+     362.73,
+     0,
+     0
+    ],
+    "triangles": 1410948,
+    "drawCalls": 53
+   }
+  }
+ }
+}

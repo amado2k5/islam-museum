@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { ARCH, ARRIVAL, GAP } from "../src/arrival";
 import { REEF, Terrain, baseHeight, sectorOf } from "../src/data/terrain";
-import { Court, WAY, wayAt } from "../src/view/court/court";
+import { COLUMNS, Court, WAY, wayAt } from "../src/view/court/court";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const SEED = 20261208;
@@ -109,9 +109,9 @@ describe("the way in", () => {
     const heads = Court.bommies(court);
     const head = heads[0]!;
     // from the gap, the line of sight to the foot of the westernmost standing column passes through the head
-    expect(passes(GAP, world(4.2, -4.4), head)).toBeLessThan(head.r);
+    expect(passes(GAP, world(COLUMNS[COLUMNS.length - 1]!, -4.4), head)).toBeLessThan(head.r);
     // but not the line to the easternmost column: the eastern bays are seen beside it
-    expect(passes(GAP, world(-6.7, -4.4), head)).toBeGreaterThan(head.r + 1);
+    expect(passes(GAP, world(COLUMNS[0], -4.4), head)).toBeGreaterThan(head.r + 1);
     // the walk keeps clear of every head's crown
     for (let i = 0; i <= 40; i++) {
       const [lx, lz] = wayAt(i / 40);

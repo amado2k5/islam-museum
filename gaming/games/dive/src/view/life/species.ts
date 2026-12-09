@@ -5,7 +5,7 @@
 // and ends, how many spines and soft rays it has, the shape of the tail. Colours are those of the living fish in
 // daylight at a few metres (the water then takes its share).
 import { type FishShape, type Outline } from "./fish";
-import { type Painter, type Rgb, finMask, hash1, mixc, rayLine, scaleCell as scaleCellOf, segDist, shade } from "./skin";
+import { type Painter, type Rgb, finMask, finRayLine, hash1, mixc, scaleCell as scaleCellOf, segDist, shade } from "./skin";
 import { fbm, noise2, smooth } from "./util";
 
 /** How a species swims: the shader's body wave and fin beat, the simulation's speeds. */
@@ -116,7 +116,7 @@ const ANTHIAS_PAINT: Painter = {
     } else {
       c = male ? [0.85, 0.3, 0.55] : [1, 0.7, 0.25];
     }
-    const ray = rayLine(u, tile === 2 ? 15 : tile === 0 ? 26 : 12);
+    const ray = finRayLine(ANTHIAS_SHAPE, tile, u);
     c = shade(c, 1 - 0.18 * ray);
     // the membrane near the margin thins and pales
     c = mixc(c, [1, 0.95, 0.85], smooth(0.75, 1, v) * 0.25);
@@ -160,7 +160,7 @@ const CHROMIS_PAINT: Painter = {
     if (tile === 0) mask = finMask(u, v, 12, 0.55, ragged);
     if (tile === 1) mask = finMask(u, v, 2, 0.15, ragged);
     if (tile === 2) c = mixc(c, [0.45, 0.7, 0.85], smooth(0.3, 0.48, Math.abs(u - 0.5)) * 0.5);
-    c = shade(c, 1 - 0.15 * rayLine(u, tile === 2 ? 15 : 18));
+    c = shade(c, 1 - 0.15 * finRayLine(CHROMIS_SHAPE, tile, u));
     return [c[0], c[1], c[2], mask];
   },
 };
@@ -205,7 +205,7 @@ const FUSILIER_PAINT: Painter = {
       c = mixc([0.42, 0.58, 0.88], [0.05, 0.05, 0.08], lobe * smooth(0.55, 0.75, v));
     }
     if (tile === 3 || tile === 4) c = [0.85, 0.88, 0.95];
-    c = shade(c, 1 - 0.12 * rayLine(u, tile === 2 ? 17 : 16));
+    c = shade(c, 1 - 0.12 * finRayLine(FUSILIER_SHAPE, tile, u));
     return [c[0], c[1], c[2], mask];
   },
 };
@@ -262,7 +262,7 @@ const SERGEANT_PAINT: Painter = {
     if (tile === 1) { mask = finMask(u, v, 2, 0.15, ragged); c = mixc(c, [0.3, 0.32, 0.35], 0.4); }
     if (tile === 2) c = mixc([0.78, 0.78, 0.68], [0.9, 0.88, 0.75], v);
     if (tile === 3) c = [0.88, 0.88, 0.82];
-    c = shade(c, 1 - 0.14 * rayLine(u, tile === 2 ? 15 : 16));
+    c = shade(c, 1 - 0.14 * finRayLine(SERGEANT_SHAPE, tile, u));
     return [c[0], c[1], c[2], mask];
   },
 };
@@ -332,48 +332,67 @@ const BUTTERFLY_PAINT: Painter = {
       c = mixc(c, [0.92, 0.94, 0.9], smooth(0.85, 0.95, v));
     }
     if (tile === 3) c = [0.95, 0.88, 0.55];
-    c = shade(c, 1 - 0.14 * rayLine(u, tile === 2 ? 16 : 28));
+    c = shade(c, 1 - 0.14 * finRayLine(BUTTERFLY_SHAPE, tile, u));
     return [c[0], c[1], c[2], mask];
   },
 };
 
 // ---------------------------------------------------------------------------------------------------------------
-// Sohal surgeonfish, Acanthurus sohal (Red Sea): grey-white, closely lined with dark stripes, dark fins edged
-// electric blue, an orange mark round the scalpel at the base of its lunate, streamer-tipped tail.
+// Sohal surgeonfish, Acanthurus sohal (Red Sea and Arabian Gulf): pale grey, closely lined with dark stripes that
+// run level along the upper body and the head, dark fins edged electric blue, an orange mark round the blade at the
+// base of its lunate tail, whose lobes run out into points.
+//
+// Meant to follow the species as it is described, as the builder recalls it (J. E. Randall's account of the
+// surgeonfishes of the Red Sea; FishBase's summary of the counts): nine dorsal spines and thirty or thirty-one soft
+// rays, three anal spines and twenty-eight or twenty-nine soft rays; a deep, thin, oval body whose depth is about
+// half its standard length; a steep convex forehead over a small mouth set low; a single fixed blade in a groove on
+// each side of the tail's base. Written from memory on 9 December 2026: FishBase would not serve its page to this
+// session (a check that the reader is not a robot stood in the way, and was left alone), so no count here was read
+// against a source that day, and each is to be checked before anything public rests on it. The outline's own
+// proportions are the builder's estimate, measured from no specimen.
 const SOHAL_SHAPE: FishShape = {
-  top: [[0, 0.04], [0.04, 0.08], [0.12, 0.18], [0.22, 0.248], [0.35, 0.27], [0.5, 0.258], [0.68, 0.2], [0.85, 0.1], [0.95, 0.06], [1, 0.055]],
-  bottom: [[0, 0.03], [0.06, 0.07], [0.18, 0.17], [0.32, 0.228], [0.48, 0.238], [0.65, 0.2], [0.82, 0.11], [0.95, 0.06], [1, 0.05]],
-  width: [[0, 0.02], [0.1, 0.05], [0.3, 0.07], [0.55, 0.064], [0.8, 0.04], [1, 0.02]],
-  mouthY: 0.012,
-  nose: 0.08,
+  top: [[0, 0.0], [0.03, 0.075], [0.08, 0.155], [0.15, 0.218], [0.24, 0.256], [0.36, 0.27], [0.5, 0.258], [0.68, 0.2], [0.85, 0.1], [0.95, 0.06], [1, 0.055]],
+  bottom: [[0, 0.06], [0.05, 0.088], [0.12, 0.135], [0.22, 0.198], [0.34, 0.232], [0.48, 0.238], [0.65, 0.2], [0.82, 0.11], [0.95, 0.06], [1, 0.05]],
+  width: [[0, 0.018], [0.06, 0.04], [0.16, 0.062], [0.3, 0.07], [0.55, 0.062], [0.8, 0.036], [0.95, 0.02], [1, 0.018]],
+  mouthY: -0.045,
+  nose: 0.07,
   section: 1.12,
-  eye: { t: 0.17, y: 0.1, r: 0.036 },
-  dorsal: { t0: 0.22, t1: 0.92, h: [[0, 0.05], [0.1, 0.09], [0.5, 0.1], [0.85, 0.11], [1, 0.03]], rake: 0.25, spines: 9, spineEnd: 0.35, rays: 30 },
-  anal: { t0: 0.42, t1: 0.9, h: [[0, 0.05], [0.15, 0.1], [0.8, 0.11], [1, 0.03]], rake: 0.3, spines: 3, spineEnd: 0.12, rays: 28 },
+  eye: { t: 0.175, y: 0.108, r: 0.029 },
+  dorsal: { t0: 0.22, t1: 0.92, h: [[0, 0.035], [0.1, 0.085], [0.5, 0.1], [0.85, 0.11], [0.96, 0.07], [1, 0.02]], rake: 0.25, spines: 9, spineEnd: 0.35, rays: 30 },
+  anal: { t0: 0.42, t1: 0.9, h: [[0, 0.035], [0.15, 0.095], [0.8, 0.11], [0.95, 0.07], [1, 0.02]], rake: 0.3, spines: 3, spineEnd: 0.12, rays: 28 },
   caudal: { shape: "lunate", mid: 0.12, lobe: 0.32, spread: 0.72, rays: 16 },
-  pectoral: { t: 0.28, y: -0.04, base: 0.085, len: 0.25, shape: "pointed", rest: 0.3, tilt: 0.45, fan: 0.9, rays: 16 },
+  pectoral: { t: 0.285, y: -0.04, base: 0.08, len: 0.25, shape: "pointed", rest: 0.22, tilt: 0.45, fan: 0.8, rays: 16 },
   pelvic: { t: 0.3, y: 0, base: 0.03, len: 0.15, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
-  gill: 0.26,
+  gill: 0.265,
+  lips: { t: 0.04, out: 0.005, thick: 0.013 },
 };
 const SOHAL_PAINT: Painter = {
-  scale: 0.014,
-  scaleShow: 0.25,
+  scale: 0.012,
+  scaleShow: 0.2,
   iris: [0.2, 0.25, 0.35],
+  lips: [0.2, 0.22, 0.3],
+  lipWidth: 0.005,
   body(t, y, _v, o) {
     const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
-    let c = mixc([0.84, 0.86, 0.88], [0.56, 0.6, 0.68], smooth(-0.6, 0.6, rel));
-    // close dark stripes along the body, following its outline
-    const ky = rel * 11;
-    const f = Math.abs(ky - Math.round(ky));
-    const stripe = (1 - smooth(0.1, 0.2, f)) * smooth(-0.55, -0.2, rel) * smooth(0.12, 0.2, t) * (1 - smooth(0.88, 0.95, t));
-    c = mixc(c, [0.16, 0.18, 0.26], stripe * 0.75);
-    // the orange round the caudal spine, ringed dark
+    // pale grey, lighter below; the chest and the lower head are nearly white
+    let c = mixc([0.87, 0.88, 0.88], [0.6, 0.63, 0.69], smooth(-0.5, 0.7, rel));
+    // close dark stripes run level along the upper two-thirds of the body and over the head, a little wavy, each
+    // of its own length; they fade at the belly and stop short of the tail's base
+    const wave = 0.0016 * Math.sin(t * 21) + 0.0022 * Math.sin(t * 8 + 1.7);
+    const ky = (y + wave) / 0.0195;
+    const row = Math.round(ky);
+    const f = Math.abs(ky - row);
+    const ends = smooth(0.03 + 0.03 * hash1(row * 3.1), 0.09 + 0.03 * hash1(row * 3.1), t) * (1 - smooth(0.86 + 0.06 * hash1(row * 7.7), 0.95, t));
+    const stripe = (1 - smooth(0.1, 0.2, f)) * smooth(-0.45, -0.2, rel) * ends;
+    c = mixc(c, [0.14, 0.16, 0.23], stripe * 0.78);
+    // the orange round the caudal spine, ringed dark, and the pale blade lying in it
     const sp = Math.hypot((t - 0.905) / 0.045, (y - 0.012) / 0.016);
     c = mixc(c, [0.08, 0.08, 0.12], 1 - smooth(1, 1.3, sp));
     c = mixc(c, [1, 0.55, 0.08], 1 - smooth(0.75, 1, sp));
-    // orange under the pectoral base, and the dark of the head
+    c = mixc(c, [0.93, 0.9, 0.8], 1 - smooth(0.6, 1, Math.hypot((t - 0.9) / 0.03, (y - 0.012) / 0.0035)));
+    // orange under the pectoral base, and the darker crown of the head
     c = mixc(c, [1, 0.6, 0.15], 1 - smooth(0.012, 0.03, Math.hypot(t - 0.3, (y + 0.085) * 0.8)));
-    c = mixc(c, [0.25, 0.28, 0.36], (1 - smooth(0.12, 0.22, t)) * smooth(-0.6, 0.2, rel) * 0.5);
+    c = mixc(c, [0.25, 0.28, 0.36], (1 - smooth(0.1, 0.2, t)) * smooth(-0.2, 0.5, rel) * 0.35);
     return [c[0], c[1], c[2], 0.03];
   },
   fin(tile, u, v) {
@@ -387,7 +406,7 @@ const SOHAL_PAINT: Painter = {
     if (tile === 2) c = mixc(c, blue, smooth(0.85, 0.93, v) + (1 - smooth(0.04, 0.08, Math.abs(Math.abs(u - 0.5) - 0.47))) * 0.7);
     if (tile === 3) c = mixc([0.12, 0.13, 0.18], [0.95, 0.6, 0.2], (1 - smooth(0.1, 0.3, v)) * 0.6);
     if (tile === 4) c = mixc(c, blue, smooth(0.6, 0.85, v));
-    c = shade(c, 1 + 0.25 * rayLine(u, tile === 2 ? 16 : 30));
+    c = shade(c, 1 + 0.25 * finRayLine(SOHAL_SHAPE, tile, u));
     return [c[0], c[1], c[2], mask];
   },
 };
@@ -457,7 +476,7 @@ const PARROT_PAINT: Painter = {
       c = mixc(c, [0.92, 0.55, 0.4], smooth(0.12, 0.3, v) * (1 - smooth(0.35, 0.55, v)) * 0.6);
     } else if (tile === 3) c = mixc([0.2, 0.55, 0.55], [0.95, 0.6, 0.45], smooth(0.75, 0.95, u) * 0.8);
     else c = [0.4, 0.7, 0.65];
-    c = shade(c, 1 - 0.14 * rayLine(u, tile === 2 ? 13 : 14));
+    c = shade(c, 1 - 0.14 * finRayLine(PARROT_SHAPE, tile, u));
     return [c[0], c[1], c[2], mask];
   },
 };
@@ -530,7 +549,7 @@ const NAPOLEON_PAINT: Painter = {
       c = mixc(c, [0.75, 0.72, 0.45], smooth(0.85, 0.95, v) * 0.6);
     }
     if (tile === 3) c = mixc([0.32, 0.48, 0.4], [0.72, 0.68, 0.38], smooth(0.6, 1, v) * 0.6);
-    c = shade(c, 1 - 0.2 * rayLine(u, tile === 2 ? 14 : 12));
+    c = shade(c, 1 - 0.2 * finRayLine(NAPOLEON_SHAPE, tile, u));
     return [c[0], c[1], c[2], mask];
   },
 };

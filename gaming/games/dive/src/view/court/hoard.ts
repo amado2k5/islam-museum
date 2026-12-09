@@ -227,7 +227,7 @@ function ironMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
 }
 
 /** Gold: bright, because the sea does not touch it. `coined` gives it the relief of a heap of coin. */
-function goldMaterial(m: Medium, coined: boolean): THREE.MeshStandardNodeMaterial {
+export function goldMaterial(m: Medium, coined: boolean): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial({ side: THREE.DoubleSide });
   const p = positionWorld as unknown as V3;
   const tone = mx_noise_float(p.mul(31)).mul(0.5).add(0.5);
