@@ -6,7 +6,7 @@
 // the faces of the wall are built of them too. Every rock is half in the ground, so none sits on the sand like a
 // thing put down. Where each stands comes from the seed and the place alone: the same reef on every machine.
 import * as THREE from "three/webgpu";
-import { attribute, cameraPosition, cameraViewMatrix, cameraWorldMatrix, dot, float, max, mix, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalMap, normalize, normalWorld, positionWorld, smoothstep, sqrt, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
+import { abs, attribute, cameraPosition, cameraViewMatrix, cameraWorldMatrix, cross, dFdx, dFdy, dot, float, max, mix, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalMap, normalize, normalWorld, positionWorld, pow, smoothstep, sqrt, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
 import { REEF, type Terrain, patchReefsIn, reefShare } from "../../data/terrain";
 import { bumped } from "../floor";
 import type { Model, Pair } from "../media";
@@ -70,13 +70,31 @@ export function rockMaterial(model: Model, stone: Pair): THREE.MeshStandardNodeM
   const z = sqrt(max(float(1).sub(dot(xy, xy)), 0.04));
   const relief = transformDirection(normalMap(vec3(data.x, data.y, z.mul(0.5).add(0.5)), vec2(1.2, 1.2)), cameraWorldMatrix);
   const p = positionWorld;
-  const near = triplanar(stone, p.mul(0.61), relief, 1.1);
-  const far = triplanar(stone, p.mul(0.083).add(vec3(0.37, 0.11, 0.73)), relief, 0.5);
-  const shade = smoothstep(0.015, 0.33, luma(photo)).mul(0.62).add(0.5);
+  // The stone is laid on from three sides, and which side is chosen by the way the face itself looks, not by the
+  // scan's carved normal: a coarse face that stands upright while its carving says "up" was painted from above,
+  // and the photograph ran down it in streaks (the first thing seen at arm's length).
+  // (the true face, eased toward the shape's own smooth normal so that the choice does not jump at every edge of
+  // a coarse scan and draw its triangles)
+  const flat = normalize(cross(dFdx(p), dFdy(p)));
+  const smooth = normalWorld as unknown as V3;
+  const face = normalize(flat.mul(dot(flat, smooth).sign()).mul(0.45).add(smooth.mul(0.55)));
+  const near = triplanar(stone, p.mul(0.61), relief, 1.1, 3, face);
+  const far = triplanar(stone, p.mul(0.083).add(vec3(0.37, 0.11, 0.73)), relief, 0.5, 3, face);
+  // (the scan's own photograph gives the rock its dark cracks and hollows; within arm's reach it is a blur of
+  // large blots, so half of its say is given up there to the closer reading below)
+  const armsReach = smoothstep(3.4, 0.9, p.sub(cameraPosition).length());
+  const shade = mix(smoothstep(0.015, 0.33, luma(photo)).mul(0.62).add(0.5), float(0.88), armsReach.mul(0.5));
   // (the photograph is of broken shell and mud: taken whole it was a crackle of black and white on a rock a metre
   // away, so a third of its contrast is given up to its own mean)
   const grain = mix(near.colour, vec3(0.3, 0.285, 0.26), 0.42).max(vec3(0.1, 0.096, 0.088));
-  const limestone: V3 = grain.mul(luma(far.colour).div(0.3).mul(0.5).add(0.5)).mul(shade).mul(vec3(1.5, 1.42, 1.3));
+  // a third and closer reading of the same photograph for a diver within arm's reach, where the first has gone soft
+  const arm = armsReach;
+  const w0 = pow(abs(face), vec3(3, 3, 3));
+  const w = w0.div(w0.x.add(w0.y).add(w0.z));
+  const q = p.mul(2.3).add(vec3(0.61, 0.27, 0.43));
+  const fine = luma(texture(stone.c, vec2(q.z, q.y)).rgb.mul(w.x).add(texture(stone.c, vec2(q.x, q.z)).rgb.mul(w.y)).add(texture(stone.c, vec2(q.x, q.y)).rgb.mul(w.z)));
+  const closer = mix(float(1), fine.div(0.3).mul(0.62).add(0.38), arm);
+  const limestone: V3 = grain.mul(closer).mul(luma(far.colour).div(0.3).mul(0.5).add(0.5)).mul(shade).mul(vec3(1.5, 1.42, 1.3));
   let colour = reefGrowth(limestone, p, relief.y);
   // sponge and crust in patches, where the rock carries life (the instance's own measure of it)
   const life = (attribute("aux", "vec4") as unknown as { y: F }).y;
