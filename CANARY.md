@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Shaiba (1915, the Ottoman assault near Basra), Oranik (1448, Skanderbeg's defeat in Macedonia), Samarra (1733, Nader Shah against Topal Osman) and Meskiana (698, the North African clash of Hassan's era).
 - Four event pages: Rhodes (1912, Italy's capture in the Tripolitanian war), the first siege of Coria (1138, Alfonso VII's failure against the Almoravids), Rafah (1917, the completion of the Sinai recapture) and the Mughal-Safavid war of 1637 over Kandahar.
 - Four event pages: Krithia Vineyard (1915, the Ottoman repulse at Gallipoli), Aga Cayiri (1488, the Ottomans and their Anatolian rivals), the 1906 Ottoman invasion of Persia and the Second Battle of Agordat (1893, the Italian victory in Eritrea).
 - Four event pages: Arachova (1826, Karaiskakis against Mustafa Bey), Kochisar (1516, Selim I against the Qizilbash on the Chaldiran road), the Castille War of 1578 (Spain and Brunei over Borneo and the Philippines) and Vezekeny (1652, four Esterházys' fall).
