@@ -4,8 +4,9 @@
 //   node tools/build.mjs --target release    only courses, lessons and labs signed by enrolled reviewers in the
 //                                            approval registry (approvals/, docs/authoring/review.md), for the exact
 //                                            text and sources they read. Writes to release/ by default, through a
-//                                            staging folder that replaces it only when every gate passes; on any
-//                                            failure no release folder is left at all.
+//                                            staging folder that replaces it only when every gate passes; on a
+//                                            refusal or a caught failure no release folder is left (a hard kill can
+//                                            leave a staging folder or a lock: a folder existing never authorises it).
 //   options: --out <dir>  --approvals <registry dir>  --trust <trust root file> (or OIE_TRUST_ROOT)
 //   A release also needs OIE_TRUST_SHA256, the SHA-256 of the trust root, set by the protected release environment;
 //   the trust root must lie outside the repository. Neither is a defence against someone who controls the machine
@@ -26,23 +27,49 @@ const arg = (name, def) => { const i = process.argv.indexOf("--" + name); return
 const target = arg("target", "preview");
 if (!["preview", "release"].includes(target)) { console.error("target must be preview or release"); process.exit(1); }
 const FINAL = path.resolve(UNI, arg("out", target === "release" ? "release" : "dist"));
-// The output may not be a drive root, the home folder, the repository, or any folder that contains them.
-{ const home = path.resolve(process.env.HOME || process.env.USERPROFILE || "/"); const under = (a, b) => { const r = path.relative(a, b); return r === "" || (!r.startsWith("..") && !path.isAbsolute(r)); };
-  if (FINAL === path.parse(FINAL).root || [UNI, REPO, home].some((p) => under(FINAL, p))) { console.error(`refusing to write the site to ${FINAL}: it is or contains a protected folder`); process.exit(1); } }
+const APPROVALS_DIR = path.resolve(UNI, arg("approvals", "approvals"));
+const TRUST_FILE = path.resolve(arg("trust", process.env.OIE_TRUST_ROOT || path.join(APPROVALS_DIR, "trust.yaml")));
+// Paths are compared as they really are on disk (links, junctions and case aliases resolved, for the part that exists)
+// and by whole path segments, so a folder named "..cache" inside the repository counts as inside it.
+const canon = (p) => (process.platform === "win32" ? p.toLowerCase() : p);
+const real = (p) => { let cur = path.resolve(p); const rest = []; for (;;) { try { return path.join(fs.realpathSync.native(cur), ...rest); } catch { const up = path.dirname(cur); if (up === cur) return path.resolve(p); rest.unshift(path.basename(cur)); cur = up; } } };
+/** True if `child` is `parent` or lies inside it. */
+const inside = (child, parent) => { const r = path.relative(canon(real(parent)), canon(real(child))); return r === "" || !(r === ".." || r.startsWith(".." + path.sep) || path.isAbsolute(r)); };
+// The output may not be a drive root, the home folder, the repository, or any folder that contains them; inside the
+// repository it may only be one of the dedicated build outputs, never a source folder; and it may not hold or lie in
+// the approval registry or hold the trust root. All of this is decided before anything is deleted.
+{ const home = path.resolve(process.env.HOME || process.env.USERPROFILE || "/");
+  const why = real(FINAL) === path.parse(real(FINAL)).root ? "it is a drive root"
+    : [UNI, REPO, home].some((p) => inside(p, FINAL)) ? "it is or contains a protected folder"
+    : inside(FINAL, REPO) && !["dist", "release"].some((d) => inside(FINAL, path.join(UNI, d))) ? "inside the repository only university/dist or university/release may be written"
+    : inside(FINAL, APPROVALS_DIR) || inside(APPROVALS_DIR, FINAL) || inside(TRUST_FILE, FINAL) ? "it overlaps the approval registry or the trust root"
+    : null;
+  if (why) { console.error(`refusing to write the site to ${FINAL}: ${why}`); process.exit(1); } }
 // A release is written to a staging folder of its own and only moved into place once every gate has passed. A lock
-// stops two release builds writing the same output at once.
+// stops two builds (release or preview) writing the same output at once.
 const OUT = target === "release" ? `${FINAL}.staging-${process.pid}-${crypto.randomBytes(4).toString("hex")}` : FINAL;
 const LOCK = FINAL + ".lock";
 const t0 = Date.now();
-let locked = false;
-/** Stop the release: remove the staging folder and any earlier release folder, so nothing stale can be uploaded. */
-const fail = (code, msg) => { console.error(msg); if (target === "release") { try { fs.rmSync(OUT, { recursive: true, force: true }); fs.rmSync(FINAL, { recursive: true, force: true }); } catch (e) { console.error("release: could not clean up: " + e.message); } if (locked) fs.rmSync(LOCK, { force: true }); } process.exit(code); };
-if (target === "release") {
-  for (const ev of ["uncaughtException", "unhandledRejection"]) process.on(ev, (e) => fail(1, "release: the build failed, so nothing is published: " + (e?.stack || e)));
-  for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => fail(1, `release: stopped by ${sig}, so nothing is published`));
-  try { fs.writeFileSync(LOCK, String(process.pid), { flag: "wx" }); locked = true; } catch { console.error(`release: another release build holds ${LOCK}; if none is running, remove that file and try again`); process.exit(7); }
-  fs.rmSync(FINAL, { recursive: true, force: true });
+let locked = false, promoted = false;
+/**
+ * Stop the build. Before promotion a release removes its own staging folder and the output it emptied under its lock,
+ * so nothing stale can be uploaded. Once its staging folder has been moved into place and the lock released, the
+ * output may already belong to another build: then nothing is removed. A preview removes only its lock.
+ */
+const fail = (code, msg) => {
+  console.error(msg);
+  if (target === "release" && locked && !promoted) { try { fs.rmSync(OUT, { recursive: true, force: true }); fs.rmSync(FINAL, { recursive: true, force: true }); } catch (e) { console.error("release: could not clean up: " + e.message); } }
+  if (locked) { try { fs.rmSync(LOCK, { force: true }); } catch {} locked = false; }
+  process.exit(code);
+};
+for (const ev of ["uncaughtException", "unhandledRejection"]) process.on(ev, (e) => fail(1, `${target}: the build failed${target === "release" ? ", so nothing is published" : ""}: ` + (e?.stack || e)));
+for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => fail(1, `${target}: stopped by ${sig}${target === "release" ? ", so nothing is published" : ""}`));
+fs.mkdirSync(path.dirname(FINAL), { recursive: true });
+try { fs.writeFileSync(LOCK, String(process.pid), { flag: "wx" }); locked = true; } catch (e) {
+  if (e?.code === "EEXIST") { let holder = "?"; try { holder = fs.readFileSync(LOCK, "utf8").trim(); } catch {} console.error(`${target}: another build holds ${LOCK} (process ${holder}); wait for it, or remove the file only once you are sure that process is no longer running`); process.exit(7); }
+  console.error(`${target}: could not take the build lock ${LOCK}: ${e?.message || e}`); process.exit(1);
 }
+if (target === "release") fs.rmSync(FINAL, { recursive: true, force: true });
 
 // ---- interface text
 const flatten = (o, pre = "", out = {}) => { for (const [k, v] of Object.entries(o || {})) { if (v && typeof v === "object") flatten(v, pre + k + ".", out); else out[pre + k] = String(v); } return out; };
@@ -55,7 +82,7 @@ const missing = new Set();
 const cur = loadCurriculum();
 // A release carries only what the approval registry approves for the text as it stands now. A review status written
 // inside a unit's own file counts for nothing.
-const approval = applyApprovals(cur, { dir: path.resolve(UNI, arg("approvals", "approvals")), trustFile: arg("trust", process.env.OIE_TRUST_ROOT || path.join(path.resolve(UNI, arg("approvals", "approvals")), "trust.yaml")) });
+const approval = applyApprovals(cur, { dir: APPROVALS_DIR, trustFile: TRUST_FILE });
 // Text from every lesson that will NOT be released, kept to search the finished output for leaks.
 const canaries = [], noCanary = [];
 if (target === "release") {
@@ -68,8 +95,7 @@ if (target === "release") {
   if (approval.lessons === 0) fail(2, "release: nothing is approved yet, so there is nothing to publish.");
   // The trust root must lie outside the repository and match the pin the protected release environment holds, so that
   // enrolling a key in a file the authors can edit approves nothing.
-  const tf = path.resolve(approval.trustFile), rel = path.relative(REPO, tf);
-  if (!rel.startsWith("..") && !path.isAbsolute(rel)) fail(6, `release: the trust root ${rel} is inside the repository, where authors can edit it; a release needs one held outside it`);
+  if (inside(approval.trustFile, REPO)) fail(6, `release: the trust root ${path.relative(REPO, approval.trustFile)} is inside the repository, where authors can edit it; a release needs one held outside it`);
   const pin = process.env.OIE_TRUST_SHA256;
   if (!pin || !/^[0-9a-f]{64}$/.test(pin)) fail(6, "release: OIE_TRUST_SHA256 is not set; a release needs the trust root's SHA-256 pinned by the protected release environment");
   if (approval.trust.digest !== pin) fail(6, `release: the trust root's SHA-256 (${approval.trust.digest}) does not match the pinned value`);
@@ -193,6 +219,9 @@ if (target === "release") {
     files: Object.fromEntries(files.map((p) => [path.relative(OUT, p).replace(/\\/g, "/"), hashFile(p)])) }, null, 1));
   fs.rmSync(FINAL, { recursive: true, force: true });
   fs.renameSync(OUT, FINAL);
+  promoted = true; // from here on a failure must not touch FINAL: once the lock is gone it may be another build's
   fs.rmSync(LOCK, { force: true }); locked = false;
   console.log(`release: ${units.length} approved units, ${files.length} files, ${canaries.length} canaries absent (${noCanary.length} unreleased lessons had none) -> ${path.relative(UNI, FINAL)}`);
 }
+// A preview releases its lock once everything is written.
+if (target === "preview" && locked) { fs.rmSync(LOCK, { force: true }); locked = false; }

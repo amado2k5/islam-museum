@@ -1,0 +1,41 @@
+# The open-learning programme's host. Deployed by the programme's own workflows (.github/workflows/university-deploy*.yml),
+# started by the founder, never by the website's, the games' or DIVE's deploy and never by an agent. It reads objects
+# under university/ in the environment's bucket and nothing else.
+#
+# Production: https://university.islam.museum, Worker islam-museum-university, bucket islam-museum-search.
+# The Worker of that name and its Custom Domain already exist: the founder had them made on 9 December 2026 to serve a
+# holding page from static assets (university/hosting/README.md). The first production deploy replaces that holding
+# page with this Worker, under the same name and on the same domain, so nothing in DNS changes on that day.
+# The first UAT deploy creates the Worker islam-museum-university-uat and the DNS record and certificate for
+# uat-university.islam.museum in the islam.museum zone.
+name = "islam-museum-university"
+main = "src/index.js"
+compatibility_date = "2025-10-11"
+routes = [{ pattern = "university.islam.museum", custom_domain = true }]
+
+[observability]
+enabled = false
+
+[[r2_buckets]]
+binding = "UNIVERSITY_BUCKET"
+bucket_name = "islam-museum-search"
+
+[vars]
+# Every course is an AI-written draft that no qualified person has reviewed yet, so no page here is offered to a
+# search engine until the founder decides otherwise.
+ROBOTS = "disallow"
+
+# ---------------------------------------------------------------------------------------------
+# UAT: the same Worker code and the same release, deployed with the --env uat option as a second, independent
+# Worker islam-museum-university-uat on the UAT bucket, reached at https://uat-university.islam.museum. Bindings and
+# vars are not inherited by a wrangler environment, so they are stated again. Nothing in this section names a
+# production resource, so a UAT deploy cannot touch university.islam.museum or islam-museum-search.
+[env.uat]
+routes = [{ pattern = "uat-university.islam.museum", custom_domain = true }]
+
+[[env.uat.r2_buckets]]
+binding = "UNIVERSITY_BUCKET"
+bucket_name = "islam-museum-uat"
+
+[env.uat.vars]
+ROBOTS = "disallow"

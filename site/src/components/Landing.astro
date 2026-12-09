@@ -30,11 +30,12 @@ const { lang, path } = Astro.props as { lang: Lang; path: string };
 // (docs/gaming/dive/release-and-deploy.md, section 4). Until then the seven landing pages are unchanged.
 const DIVE_IS_LIVE = false;
 // The "Learn as a university student" banner (UniversityFront), right below the arcade of doors. The open-learning
-// programme is built and deployed apart from the website and has a host of its own, university.islam.museum, which
-// serves a holding page until the programme's first release. The landing page must not send a visitor to a holding
-// page: set this to true in the change that follows that first release (university/hosting/README.md). Until then
-// the seven landing pages are unchanged.
-const UNIVERSITY_IS_LIVE = false;
+// programme is built and deployed apart from the website, by its own workflows (university-build.yml,
+// university-deploy-uat.yml, university-deploy.yml), on a host of its own, university.islam.museum. Switched on by
+// the founder's instruction of 9 December 2026, so that the museum's next deploy shows it. Its note says in seven
+// languages that the programme grants no degree and that the courses are AI-written drafts no qualified reviewer has
+// checked. Until the programme's first release the host still serves its holding page (university/hosting/README.md).
+const UNIVERSITY_IS_LIVE = true;
 const T = ui(lang);
 const L = T.learn;
 const ORDER = ["path-islam-in-30-minutes", "path-meccan-period", "path-abyssinia-migrations", "path-women-around-the-prophet", "path-from-opposition-to-islam"];
