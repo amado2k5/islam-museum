@@ -1,0 +1,111 @@
+---
+// "Dive in": the full-width banner on the landing page, between the Grand Tour link and the arcade of doors
+// (founder's instruction, December 2026; the layout follows the concept he sent on 8 December 2026: a gold eyebrow, a
+// large title, one line, an outlined button, dark water on the side of the words and the scene on the other; and, by
+// his word of the same day, treasure on the sea floor with bright jewels and books bound in gold beside it).
+// It leads to DIVE, the museum's underwater world of its records. DIVE is an immersive experience with a host of
+// its own (dive.islam.museum; the UAT museum's Worker turns that into uat-dive.islam.museum) and is not one of the
+// games: it is not listed on the games page, on the Play pages or in a menu, and this banner is its one door from
+// the museum.
+//
+// A plain link, usable without a script. Two pictures lie under the words. The lower one is drawn here (a reef, a
+// sunken court's arcade, a hoard of gold with books bound in gold beside it, a school and a turtle), so the banner
+// never needs a file. The upper one is a real view of
+// DIVE, taken from the running page and served by DIVE's own host with its media (gaming/art/dive/front.py makes
+// it): it is a background, not an <img>, so that until it is on the host, and whenever it cannot be loaded, the
+// drawn sea shows and nothing is broken (the games page does the same with its emblems). No painted or generated
+// picture stands for DIVE here: what the banner shows is what a visitor will find.
+// Under the pointer or the keyboard's focus the banner answers: the box lifts, the view swims a little closer, sunlight
+// comes down through the water and drifts, the jewels of the hoard sparkle, the rim and the button turn gold, the
+// line grows and the arrow moves on.
+// It is all CSS, and a reader who has asked for no motion gets the colours without the movement.
+// The styles are written into the landing page only (the shared stylesheet is inlined into every page of the site),
+// and the strings are the `dive` block of i18n/<lang>.yaml, which no component of the page shell reads.
+import css from "./dive-front.css?raw";
+import { ui, type Lang } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const D = ui(lang).dive;
+const HOST = "https://dive.islam.museum";
+const pic = `background-image: url("${HOST}/media/front/banner-1600.webp"); background-image: image-set(url("${HOST}/media/front/banner-1600.webp") 1x, url("${HOST}/media/front/banner-2560.webp") 2x)`;
+const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}");
+// Six columns and five horseshoe arches of a palace court, standing on the sand: the wall with its openings cut out.
+const BAYS = [0, 1, 2, 3, 4].map((i) => 836 + i * 64);
+const wall = `M800 128H1128V236H800Z${BAYS.map((cx) => `M${cx - 22} 236V182A28 28 0 1 1 ${cx + 22} 182V236Z`).join("")}`;
+// A small fish, nose to the left: the school is the same fish at nine places and sizes.
+const SCHOOL: [number, number, number][] = [[610, 96, 1], [650, 84, 0.8], [668, 112, 1.1], [706, 98, 0.9], [722, 128, 0.8], [748, 82, 0.7], [760, 114, 1], [800, 100, 0.75], [690, 140, 0.7]];
+---
+<section class="dvf" aria-labelledby="dvf-t">
+  <style is:inline set:html={min}></style>
+  <a class="dvf-box" href={`${HOST}/?lang=${lang}`} rel="noopener">
+    <svg class="dvf-sea" viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="dvf-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#46bcd4" /><stop offset=".3" stop-color="#1a8dab" /><stop offset=".72" stop-color="#0c5d7e" /><stop offset="1" stop-color="#073c57" /></linearGradient>
+        <radialGradient id="dvf-s" cx="900" cy="-40" r="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".62" /><stop offset=".45" stop-color="#d9f7ff" stop-opacity=".2" /><stop offset="1" stop-color="#d9f7ff" stop-opacity="0" /></radialGradient>
+        <linearGradient id="dvf-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient>
+        <linearGradient id="dvf-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc6cf" /><stop offset="1" stop-color="#2b7f97" /></linearGradient>
+        <linearGradient id="dvf-st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8dfe3" /><stop offset="1" stop-color="#6fb1bf" /></linearGradient>
+      </defs>
+      <rect width="1200" height="300" fill="url(#dvf-w)" />
+      <rect width="1200" height="300" fill="url(#dvf-s)" />
+      <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".42"><path d="M560 10q40-9 80 0t80 0" stroke-width="3" /><path d="M770 22q50-10 100 0t100 0" stroke-width="4" /><path d="M1010 9q36-8 72 0t72 0" stroke-width="3" /><path d="M900 40q30-6 60 0t60 0" stroke-width="2" /></g>
+      <g fill="url(#dvf-r)"><path class="dvf-ray" d="M700 0h44L600 300h-86Z" /><path class="dvf-ray" d="M812 0h70L770 300H660Z" /><path class="dvf-ray" d="M930 0h36L890 300h-70Z" /><path class="dvf-ray" d="M1010 0h64l-40 300H924Z" /><path class="dvf-ray" d="M1120 0h30l10 300h-80Z" /></g>
+      <path d="M0 214q90-34 190-14t170-10 190 6 150-12 200 4 300-2v114H0Z" fill="#0f6c8c" opacity=".75" />
+      <path d="M0 240q160-16 330-6t330-4 300 2 240-4v72H0Z" fill="url(#dvf-f)" />
+      <g fill="none" stroke="#e6fbff" stroke-linecap="round" stroke-width="2" opacity=".3"><path d="M520 262q30-10 60 0t60 0 60 0" /><path d="M690 282q36-10 72 0t72 0" /><path d="M880 258q28-8 56 0t56 0 56 0" /><path d="M960 284q34-9 68 0t68 0" /></g>
+      <g>
+        <rect x="792" y="118" width="344" height="12" fill="#cfeaec" />
+        <path d={wall} fill="url(#dvf-st)" fill-rule="evenodd" />
+        <g fill="none" stroke="#e9fbfc" stroke-width="1.5" opacity=".7">{BAYS.map((cx) => <path d={`M${cx - 27} 190V140H${cx + 27}V190`} />)}</g>
+        <g fill="#4f9aae">{BAYS.map((cx) => <rect x={cx - 31} y="186" width="6" height="50" />)}<rect x="1123" y="186" width="6" height="50" /></g>
+        <g fill="#d6eff1">{BAYS.map((cx) => <rect x={cx - 33} y="180" width="10" height="7" rx="1" />)}<rect x="1121" y="180" width="10" height="7" rx="1" /></g>
+        <path d="M800 236h328v7H800z" fill="#5aa4b5" />
+        <path d="M800 128H1128V236H800Z" fill="#0b587a" opacity=".2" />
+      </g>
+      <path d="M430 300q20-40 70-44t70 22 34 22Z" fill="#0a4763" />
+      <path d="M980 300q30-34 90-36t130 26v10Z" fill="#0a4763" />
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke="#f09783" stroke-width="5" transform="translate(-62 2)"><path d="M590 268v-30m0 12l-16-20m16 6l14-22m-30 20l-10-14m40 8l10-16" /><path d="M560 272q-6-16-18-24m12 10l-2-16" stroke-width="4" /></g>
+        <g stroke="#d88fb6" stroke-width="2.4"><path d="M1090 270q-4-34-34-52m34 52q2-38-10-64m10 64q14-34 12-62m-12 62q24-28 36-50m-36 50q-18-26-40-34" /><path d="M1062 226q14-8 30-22m-14 34q22-6 44-26m-58 22q-8-6-10-18" stroke-width="1.6" /></g>
+        <g stroke="#43b08e" stroke-width="3"><path d="M470 300q-10-30 4-56m8 56q6-26-2-44m12 44q10-20 22-30" /><path d="M1166 300q-8-26 6-48m6 48q8-18 4-34" /></g>
+      </g>
+      <g>
+        <rect x="556" y="251" width="38" height="21" rx="1.5" fill="#3b2a1c" />
+        <path d="M556 256h38M556 267h38" stroke="#9a7a34" stroke-width="2" />
+        <path d="M662 250v-10a18 13 0 0 1 36 0v10Z" fill="#2c1f14" />
+        <ellipse cx="680" cy="249" rx="17" ry="6.5" fill="#e8b93f" />
+        <rect x="660" y="250" width="40" height="23" rx="1.5" fill="#4a3421" />
+        <path d="M660 256h40M660 268h40M680 250v23" stroke="#9a7a34" stroke-width="2" />
+        <path d="M552 278q16-15 40-13t30 13ZM656 280q18-14 42-13t34 13Z" fill="#e8b93f" />
+        <path d="M562 271q14-7 30-6M668 273q14-6 32-5" fill="none" stroke="#f8dc86" stroke-width="2" stroke-linecap="round" />
+        <path d="M664 251q-2 16 8 24M696 251q4 14 16 20" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-dasharray=".1 4" />
+        <g fill="#f0c654"><ellipse cx="746" cy="267" rx="7.5" ry="8" /><path d="M744 252h4v9h-4ZM742 252h8l-1.5-3h-5Z" /></g>
+        <path d="M750 255q9 2 4 11M739.5 264l-7-9" fill="none" stroke="#f0c654" stroke-width="1.8" stroke-linecap="round" />
+        <path d="M776 270h32v6h-32ZM777 263h31v6h-31ZM775 256h32v6h-32ZM777 249h30v6h-30ZM776 242h32v6h-32ZM838 270h34v6h-34ZM840 263h31v6h-31ZM837 256h33v6h-33ZM700 284l26-3 8 5-26 3Z" fill="#e8b93f" />
+        <path d="M780 273h24M781 266h23M779 259h24M781 252h22M780 245h24M842 273h26M843 266h25M841 259h25" stroke="#9c7524" stroke-width="1.4" />
+        <rect x="757" y="250" width="18" height="26" rx="1.2" fill="#f0c654" />
+        <rect x="759.5" y="252.5" width="13" height="21" fill="none" stroke="#9c7524" stroke-width=".9" />
+        <ellipse cx="766" cy="263" rx="3" ry="6" fill="#9c7524" />
+        <path d="M570 267l3 3-3 3-3-3ZM681 241l3 3-3 3-3-3ZM704 269l3 3-3 3-3-3Z" fill="#e8455f" />
+        <path d="M584 264l3 3-3 3-3-3ZM690 267l3 3-3 3-3-3Z" fill="#37d6d0" />
+        <path d="M598 267l3 3-3 3-3-3ZM689 244l3 3-3 3-3-3Z" fill="#4f83ff" />
+        <path d="M608 271l3 3-3 3-3-3ZM676 271l3 3-3 3-3-3Z" fill="#b678f2" />
+        <path d="M672 244l3 3-3 3-3-3ZM716 273l3 3-3 3-3-3Z" fill="#3ccf8e" />
+      </g>
+      <g transform="translate(-62 6)"><path d="M506 284a26 20 0 0 1 52 0Z" fill="#8fd0b6" /><path d="M514 280q6-10 12-2t12-4 12 4" fill="none" stroke="#3f8f79" stroke-width="2" stroke-linecap="round" /></g>
+      <g class="dvf-school" fill="#ffe2a0">{SCHOOL.map(([x, y, s]) => <path transform={`translate(${x} ${y}) scale(${s})`} d="M0 0q9-8 20-1l8-6v14l-8-6q-11 7-20-1Z" />)}</g>
+      <g class="dvf-turtle" transform="translate(1000 78) rotate(-10)"><path d="M-30 0a30 16 0 0 1 60 0q-30 11-60 0Z" fill="#2f7f73" /><path d="M-30 0q30 11 60 0-30 16-60 0Z" fill="#e3d7a4" /><path d="M-30 1q-12-4-18 2 8 6 18 0ZM-12 6q-16 12-30 12 4-12 22-16ZM22 5q12 6 22 6-4-8-16-10ZM-6-12q6-6 14-6M8-14q8-2 14 2" fill="#3f9485" stroke="#3f9485" stroke-width="1" /><circle cx="-41" cy="2" r="1.4" fill="#0a2533" /></g>
+      <g fill="none" stroke="#fff" stroke-width="1.5" opacity=".6"><circle cx="534" cy="214" r="3" /><circle cx="542" cy="196" r="2" /><circle cx="530" cy="180" r="4" /><circle cx="1070" cy="190" r="2.5" /><circle cx="1076" cy="172" r="1.8" /></g>
+    </svg>
+    <span class="dvf-pic" style={pic} aria-hidden="true"><span class="dvf-glints"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
+    <span class="dvf-light" aria-hidden="true"></span>
+    <span class="dvf-text">
+      <span class="dvf-eyebrow ui">{D.eyebrow}</span>
+      <h2 id="dvf-t" class="dvf-title display">{D.title}</h2>
+      <span class="dvf-lede">{D.lede}</span>
+      <span class="dvf-go ui">{D.go} <span class="flip" aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <p class="dvf-note ui">{D.note}</p>
+</section>

@@ -1,0 +1,85 @@
+/* "Dive in": the full-width banner on the landing page, between the Grand Tour link and the arcade of doors
+   (DiveFront.astro). Written into the landing page only, never into the shared stylesheet, which is inlined into
+   every page. The banner is wider than the page's column: it runs almost from edge to edge of the window. */
+.dvf { width: min(100vw - 64px, 92rem); margin: 2.4rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.dvf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(250px, 23vw, 344px); color: #f4fbfd; text-decoration: none; background: #06202e; box-shadow: 0 1px 0 rgba(10, 37, 51, .2), 0 18px 40px -22px rgba(10, 37, 51, .65); transition: transform .5s cubic-bezier(.2, .7, .2, 1), box-shadow .5s; }
+/* Two pictures, one over the other: the sea drawn here, and over it a real view of DIVE from DIVE's own host. The
+   drawn one is what shows until the real one is on the host, and whenever it cannot be loaded. */
+.dvf-sea, .dvf-pic { position: absolute; inset: 0; z-index: -2; display: block; width: 100%; height: 100%; }
+.dvf-pic { background-position: right center; background-size: cover; background-repeat: no-repeat; }
+.dvf-sea, .dvf-pic { transition: transform 1.6s cubic-bezier(.2, .6, .2, 1); }
+[dir="rtl"] .dvf-sea, [dir="rtl"] .dvf-pic { transform: scaleX(-1); }
+/* The words stand on dark water, whatever the picture does behind them. */
+.dvf-box::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(4, 24, 38, .96) 0%, rgba(4, 28, 44, .88) 22%, rgba(4, 34, 52, .46) 40%, rgba(4, 34, 52, 0) 56%); }
+[dir="rtl"] .dvf-box::before { background: linear-gradient(270deg, rgba(4, 24, 38, .96) 0%, rgba(4, 28, 44, .88) 22%, rgba(4, 34, 52, .46) 40%, rgba(4, 34, 52, 0) 56%); }
+.dvf-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: 40rem; padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
+.dvf-eyebrow { display: flex; align-items: center; gap: .9rem; color: #e8c97a; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+.dvf-eyebrow::after { content: ""; width: 3.4rem; height: 1px; background: #e8c97a; }
+html:is([lang="ar"], [lang="ur"]) .dvf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.dvf-title { margin: 0; color: #fff; font-size: clamp(2.7rem, 6.4vw, 5.2rem); font-weight: 500; line-height: 1.04; letter-spacing: -.01em; text-wrap: balance; }
+html:is([lang="ar"], [lang="ur"]) .dvf-title { font-size: clamp(2.3rem, 5.4vw, 4.3rem); line-height: 1.3; letter-spacing: 0; }
+.dvf-lede { max-width: 27rem; color: #f1f8fa; font-family: var(--serif); font-size: clamp(1.1rem, 1.9vw, 1.5rem); line-height: 1.3; }
+html:is([lang="ar"], [lang="ur"]) .dvf-lede { font-family: var(--ar-body); line-height: 1.6; }
+.dvf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid #e8c97a; border-radius: 999px; color: #f6e3a8; font-size: 1.08rem; font-weight: 600; transition: background-color .2s, color .2s; }
+.dvf-go .flip { display: inline-block; transition: translate .35s cubic-bezier(.2, .7, .2, 1); }
+.dvf-eyebrow::after { transition: width .5s cubic-bezier(.2, .7, .2, 1); }
+/* A gold rim, and sunlight that comes down through the water on the side of the picture: both wait for the pointer. */
+.dvf-box::after { content: ""; position: absolute; inset: 0; border: 1.5px solid rgba(232, 201, 122, 0); border-radius: inherit; pointer-events: none; transition: border-color .4s; }
+.dvf-light { position: absolute; inset-block: 0; inset-inline: 34% 0; z-index: -1; opacity: 0; pointer-events: none; background: repeating-linear-gradient(103deg, rgba(255, 255, 255, 0) 0 70px, rgba(214, 246, 255, .2) 104px, rgba(255, 255, 255, 0) 150px 230px); mix-blend-mode: screen; -webkit-mask-image: radial-gradient(120% 135% at 62% 0%, #000 0%, rgba(0, 0, 0, .55) 46%, transparent 80%); mask-image: radial-gradient(120% 135% at 62% 0%, #000 0%, rgba(0, 0, 0, .55) 46%, transparent 80%); transition: opacity .7s; }
+[dir="rtl"] .dvf-light { background-image: repeating-linear-gradient(77deg, rgba(255, 255, 255, 0) 0 70px, rgba(214, 246, 255, .2) 104px, rgba(255, 255, 255, 0) 150px 230px); -webkit-mask-image: radial-gradient(120% 135% at 38% 0%, #000 0%, rgba(0, 0, 0, .55) 46%, transparent 80%); mask-image: radial-gradient(120% 135% at 38% 0%, #000 0%, rgba(0, 0, 0, .55) 46%, transparent 80%); }
+/* The jewels of the hoard catch the light: seven glints, which sparkle only under the pointer. They stand in a box of
+   the picture's own shape (4.3 to 1, as tall as the banner, at the picture's end of it), so each keeps its place over
+   the hoard at any width; and inside the picture, so that they are mirrored with it. */
+.dvf-glints { position: absolute; top: 0; right: 0; height: 100%; aspect-ratio: 2560 / 595; pointer-events: none; }
+.dvf-glints i { position: absolute; width: 1.6%; aspect-ratio: 1; margin: -.8% 0 0 -.8%; opacity: 0; background: radial-gradient(closest-side, #fff 0 14%, rgba(255, 238, 180, .95) 28%, rgba(255, 238, 180, 0) 64%); clip-path: polygon(50% 0, 57% 43%, 100% 50%, 57% 57%, 50% 100%, 43% 57%, 0 50%, 43% 43%); }
+.dvf-glints i:nth-child(1) { left: 59.6%; top: 81%; }
+.dvf-glints i:nth-child(2) { left: 52%; top: 91.6%; animation-delay: .7s; }
+.dvf-glints i:nth-child(3) { left: 60.7%; top: 92.4%; animation-delay: 1.5s; }
+.dvf-glints i:nth-child(4) { left: 64.7%; top: 86.2%; animation-delay: .35s; }
+.dvf-glints i:nth-child(5) { left: 68.4%; top: 88.4%; animation-delay: 1.1s; }
+.dvf-glints i:nth-child(6) { left: 73.2%; top: 86.4%; animation-delay: 1.9s; }
+.dvf-glints i:nth-child(7) { left: 68.3%; top: 79.4%; animation-delay: 2.3s; }
+/* Under the pointer, or under the keyboard's focus: the box lifts, the view swims a little closer, the light comes
+   down and drifts, the rim and the button turn gold, the line grows and the arrow moves on. */
+.dvf-box:hover, .dvf-box:focus-visible { transform: translateY(-3px); box-shadow: 0 1px 0 rgba(10, 37, 51, .2), 0 28px 54px -24px rgba(10, 37, 51, .8); }
+.dvf-box:hover::after, .dvf-box:focus-visible::after { border-color: rgba(232, 201, 122, .75); }
+.dvf-box:hover :is(.dvf-sea, .dvf-pic), .dvf-box:focus-visible :is(.dvf-sea, .dvf-pic) { transform: scale(1.05); }
+[dir="rtl"] .dvf-box:hover :is(.dvf-sea, .dvf-pic), [dir="rtl"] .dvf-box:focus-visible :is(.dvf-sea, .dvf-pic) { transform: scaleX(-1) scale(1.05); }
+.dvf-box:hover .dvf-light, .dvf-box:focus-visible .dvf-light { opacity: 1; animation: dvf-light 9s linear infinite; }
+.dvf-box:hover .dvf-glints i, .dvf-box:focus-visible .dvf-glints i { animation-name: dvf-glint; animation-duration: 2.6s; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+.dvf-box:hover .dvf-go, .dvf-box:focus-visible .dvf-go { background: #e8c97a; color: #06202e; }
+.dvf-box:hover .dvf-go .flip, .dvf-box:focus-visible .dvf-go .flip { translate: 5px 0; }
+[dir="rtl"] .dvf-box:hover .dvf-go .flip, [dir="rtl"] .dvf-box:focus-visible .dvf-go .flip { translate: -5px 0; }
+.dvf-box:hover .dvf-eyebrow::after, .dvf-box:focus-visible .dvf-eyebrow::after { width: 6.4rem; }
+.dvf-box:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.dvf-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
+/* The drawn sea moves a little: the light breathes and the school drifts. The site's reduced-motion rules stop both. */
+.dvf-ray { animation: dvf-ray 9s ease-in-out infinite; }
+.dvf-ray:nth-of-type(2n) { animation-duration: 13s; animation-delay: -4s; }
+.dvf-ray:nth-of-type(3n) { animation-duration: 17s; animation-delay: -9s; }
+.dvf-school { animation: dvf-drift 22s ease-in-out infinite alternate; }
+.dvf-turtle { animation: dvf-glide 30s ease-in-out infinite alternate; }
+@keyframes dvf-ray { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+@keyframes dvf-drift { from { transform: translate(0, 0); } to { transform: translate(-46px, 8px); } }
+@keyframes dvf-glint { 0%, 62%, 100% { opacity: 0; transform: scale(.2) rotate(0deg); } 30% { opacity: 1; transform: scale(1) rotate(45deg); } }
+@keyframes dvf-light { from { background-position: 0 0; } to { background-position: 236px 0; } }
+@keyframes dvf-glide { from { transform: translate(0, 0); } to { transform: translate(-70px, -10px); } }
+@media (max-width: 720px) {
+  /* On a phone the words stand above and the picture below them, cut to the arcade. */
+  .dvf { width: auto; margin: 2rem 0 0; }
+  .dvf-box { min-height: 420px; border-radius: 14px; }
+  .dvf-sea, .dvf-pic { top: auto; bottom: 0; height: 56%; }
+  .dvf-pic { background-position: 66% 100%; background-size: auto 100%; }
+  [dir="rtl"] .dvf-pic { background-position: 66% 100%; }
+  .dvf-box::before, [dir="rtl"] .dvf-box::before { background: linear-gradient(180deg, #06202e 0%, #06202e 44%, rgba(6, 32, 46, .55) 58%, rgba(6, 32, 46, 0) 76%); }
+  .dvf-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 0; }
+  .dvf-eyebrow::after { display: none; }
+  .dvf-light { inset-inline: 0; top: 44%; }
+  .dvf-glints { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .dvf-box:hover .dvf-glints i:nth-child(odd), .dvf-box:focus-visible .dvf-glints i:nth-child(odd) { animation: none; opacity: .9; } .dvf-box:hover, .dvf-box:focus-visible { transform: none; } .dvf-box:hover :is(.dvf-sea, .dvf-pic), .dvf-box:focus-visible :is(.dvf-sea, .dvf-pic) { transform: none; } [dir="rtl"] .dvf-box:hover :is(.dvf-sea, .dvf-pic), [dir="rtl"] .dvf-box:focus-visible :is(.dvf-sea, .dvf-pic) { transform: scaleX(-1); } }
+html[data-motion="reduce"] .dvf-box:hover .dvf-glints i:nth-child(odd), html[data-motion="reduce"] .dvf-box:focus-visible .dvf-glints i:nth-child(odd) { animation: none; opacity: .9; }
+html[data-motion="reduce"] .dvf-box:hover, html[data-motion="reduce"] .dvf-box:focus-visible, html[data-motion="reduce"] .dvf-box:hover :is(.dvf-sea, .dvf-pic), html[data-motion="reduce"] .dvf-box:focus-visible :is(.dvf-sea, .dvf-pic) { transform: none; }
+html[data-motion="reduce"][dir="rtl"] .dvf-box:hover :is(.dvf-sea, .dvf-pic), html[data-motion="reduce"][dir="rtl"] .dvf-box:focus-visible :is(.dvf-sea, .dvf-pic) { transform: scaleX(-1); }
+@media (forced-colors: active) { .dvf-box { border: 1px solid CanvasText; } .dvf-sea, .dvf-pic, .dvf-light, .dvf-box::before { display: none; } }
+@media print { .dvf { display: none; } }

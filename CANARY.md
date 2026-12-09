@@ -13,6 +13,11 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.3.0 — 2026-12-08
+
+### Added
+- **A "Dive in" banner for the landing page, written and switched off.** A full-width banner, in seven languages, that will lead from the museum's front page to DIVE, the museum's underwater world of its records: a gold line "A new immersive experience", the title "Dive in.", one sentence and a button, over a real view of DIVE's reef and sunken court with a hoard of gold, jewels and gilt-covered books on the sand. Under the pointer or the keyboard's focus the view swims closer, sunlight drifts down through the water and the jewels sparkle; a reader who has asked for no motion gets the colours without the movement, and where the picture cannot be loaded a sea drawn in the page itself shows in its place. It is a plain link and needs no script. **It is not on the page yet**: a switch in the landing page keeps it off until DIVE's own host answers, so the museum never offers a door to an address that is not there. Its picture will come from DIVE's own host, since pictures are not kept on Pages: the museum's pages may now load a picture from `dive.islam.museum`, and the UAT museum points the banner at the UAT copy of DIVE. DIVE is an immersive experience and is not listed among the games.
+
 ## v3.2.1 — 2026-12-07
 
 ### Changed

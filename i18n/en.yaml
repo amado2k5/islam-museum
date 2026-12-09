@@ -13259,3 +13259,11 @@ quote:
     translation: translation
     paraphrase: paraphrase
     report: report
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "A new immersive experience"
+  title: "Dive in."
+  lede: "Discover a world of Islamic history beneath the surface."
+  go: "Start your dive"
+  note: "An early preview: parts are unfinished. It opens on dive.islam.museum and needs a recent desktop browser with WebGPU, such as Chrome or Edge."
