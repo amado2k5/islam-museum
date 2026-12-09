@@ -1,0 +1,66 @@
+id: quote/ibn-ishaq-malik-books-defects
+class: quote
+label:
+  ar: "ائتوني ببعض كتبه حتى أبين عيوبه أنا بيطار كتبه"
+  en: "Bring me one of his books so that I may lay bare its faults; I am the veterinarian of his books."
+  ur: "اس کی کتابوں میں سے کوئی کتاب میرے پاس لاؤ تاکہ میں اس کے عیوب بتا دوں؛ میں اس کی کتابوں کا بيطار ہوں۔"
+  fr: "Apportez-moi l'un de ses livres pour que j'en expose les défauts ; je suis le vétérinaire de ses livres."
+  es: "Traedme uno de sus libros para que muestre sus defectos; yo soy el veterinario de sus libros."
+  tr: "Kitaplarından birini bana getirin de kusurlarını açıklayayım; ben onun kitaplarının baytarıyım."
+  id: "Bawakan padaku salah satu kitabnya agar aku tunjukkan cacatnya; akulah tabib kitab-kitabnya."
+summary:
+  ar: "أشد ما روي عنه في مالك بن أنس في خصومة العلماء بينهما، يثبتها المتحفظ للخبر لا للحكم على أحد."
+  en: "The sharpest words reported from him about Malik ibn Anas in the scholars' rivalry between them; the museum records the report without taking sides."
+  ur: "علماء کی باہمی رقابت میں مالک بن انس کے بارے میں ان سے منقول شدید ترین کلمات؛ عجائب گھر اس روایت کو بیان کرتا ہے، کسی فریق کی طرفداری نہیں کرتا۔"
+  fr: "Les mots les plus vifs rapportés de lui sur Malik ibn Anas dans la rivalité des savants ; le musée consigne le récit sans prendre parti."
+  es: "Las palabras más duras que se le atribuyen sobre Malik ibn Anas en la rivalidad de los eruditos; el museo registra el relato sin tomar partido."
+  tr: "Âlimlerin rekabetinde Malik bin Enes hakkında ondan nakledilen en keskin sözler; müze haberi taraf tutmadan kaydeder."
+  id: "Kata-kata paling tajam yang diriwayatkan darinya tentang Malik bin Anas dalam persaingan para ulama; museum mencatat riwayat ini tanpa memihak."
+text:
+  original:
+    lang: ar
+    text: "ائتوني ببعض كتبه حتى أبين عيوبه أنا بيطار كتبه"
+  translations:
+    en:
+      text: "Bring me one of his books so that I may lay bare its faults; I am the veterinarian of his books."
+      license: AI-GENERATED
+    ur:
+      text: "اس کی کتابوں میں سے کوئی کتاب میرے پاس لاؤ تاکہ میں اس کے عیوب بتا دوں؛ میں اس کی کتابوں کا بيطار ہوں۔"
+      license: AI-GENERATED
+    fr:
+      text: "Apportez-moi l'un de ses livres pour que j'en expose les défauts ; je suis le vétérinaire de ses livres."
+      license: AI-GENERATED
+    es:
+      text: "Traedme uno de sus libros para que muestre sus defectos; yo soy el veterinario de sus libros."
+      license: AI-GENERATED
+    tr:
+      text: "Kitaplarından birini bana getirin de kusurlarını açıklayayım; ben onun kitaplarının baytarıyım."
+      license: AI-GENERATED
+    id:
+      text: "Bawakan padaku salah satu kitabnya agar aku tunjukkan cacatnya; akulah tabib kitab-kitabnya."
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-ishaq
+  standing: traditional
+  confidence: medium
+  rank: 8
+  sources:
+  - source/tarikh-baghdad-khatib-gharb
+delivery:
+  mode: spoken
+attestations:
+- source: source/tarikh-baghdad-khatib-gharb
+  work: work/tarikh-baghdad-khatib
+  locator: "Tarikh Baghdad, vol. 2 printed pp. 20-21 (OpenITI text between PageV02P020 and PageV02P022; marker PageV02P021 absent in the corpus)"
+  form: verbatim
+  excerpt: "ائتوني ببعض كتبه حتى أبين عيوبه أنا بيطار كتبه"
+sources:
+- source/tarikh-baghdad-khatib-gharb
+provenance:
+  layer: own-research
+  source: "source/tarikh-baghdad-khatib-gharb — Tarikh Baghdad, vol. 2 printed pp. 20-21 (OpenITI text between PageV02P020 and PageV02P022; marker PageV02P021 absent in the corpus), Tarikh Baghdad of al-Khatib al-Baghdadi, OpenITI text (Shamela 736) checked against the local harvest"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-ishaq-2026-12-08
+status:
+  review: draft
