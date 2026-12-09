@@ -150,8 +150,17 @@ And for the release as a whole:
   of the trust root and of the registry, the approved units and the SHA-256 of every file shipped (all but itself).
   It is not signed by the build: the protected release job must verify the build and sign it before any deployment.
 
-The preview build (`--target preview`, the default) writes to `dist/` with `PREVIEW-NOT-FOR-RELEASE.txt` and must
-never be deployed.
+The preview build (`--target preview`, the default) writes to `dist/` with `PREVIEW-NOT-FOR-RELEASE.txt`. It is not
+a release and is never published as one. Since 9 December 2026 the founder may publish a preview as a labelled preview
+(every page marked as an unreviewed draft, closed to search engines), and only he: the deploy workflow refuses a
+preview, and a rollback to one, unless `allow_preview` is ticked for that run (`university/hosting/README.md`). The
+fifth review (9 December 2026) recommends that no preview be made public until the yes/no checklist in its section
+A5.2 is met; that is the founder's decision, recorded in the response ledger.
+
+The host's release check (`workers/university/tools/check-release.mjs`) also refuses a pack labelled release that
+does not carry this build's `release-manifest.json`, whose file hashes must cover every packed file, and, given the
+founder's pin, a release built under any other trust root. It is a consistency check run by code in this repository,
+not the independent verifier the reviews ask for (R4-11).
 
 `test/approvals.test.ts` tries the forgeries and failures with throwaway keys: names typed without a key, an
 unenrolled key, one person in two roles, a role or date outside the enrolment, a future date, an edited signed field,
