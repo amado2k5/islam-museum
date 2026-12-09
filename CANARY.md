@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages built from the records' own sides and dates: Guadalquivir (1138, Almoravids and Castile), Takht-e Soleyman (1554, Safavids and Ottomans), the Algami canal (1402, Qara Qoyunlu and Timurids) and Santa Monica (1561, the Spanish monarchy and the Ottomans).
 - Four event pages: Koyun Gecidi (1578, the Ottoman-Safavid war), the capture of La Mamora (1614, the Spanish seizure of the Moroccan port), Ovacik (1515, Baba Zun'un and the Qizilbash revolt) and Nakhchivan (1406, the Qara Qoyunlu-Timurid clash).
 - Four event pages: Hodow (1694, the Polish stand against the Tatar-Ottoman raid), Nigoiti (1854, the Caucasus front of the Crimean War), Dujaila (1916, the Ottoman repulse of the Kut relief) and Achir (1016, the Zirid defeat of the Zenata coalition).
 - Four event pages: Trembowla (1675, the Polish repulse of the Ottomans), Shamkir (1826, the Russian victory over the Qajar army), Teleti (1522, the Safavid victory over Kartli) and Gallabat (1889, the Ethiopian assault on the Mahdists).
