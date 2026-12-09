@@ -32,6 +32,13 @@ export const WATER = {
   scatter: [0.0003, 0.0016, 0.0021] as Rgb,
 };
 export const IOR = 1.333;
+/**
+ * The slope (root mean square) of the ripples too small for any of the sea's wave textures to carry: capillaries a
+ * centimetre or two long. From above they only widen the glitter a little; from below they smear everything seen
+ * through the surface, and widen the ragged edge of the window. Chosen, not measured: about a third of the 0.15
+ * that Cox and Munk's rule gives a sea under a wind of four metres a second for all its waves together.
+ */
+export const CAPILLARY = 0.05;
 export const AIR_HAZE = 0.00011;
 
 const DEG = Math.PI / 180;
@@ -95,9 +102,10 @@ export const daylight = (m: Medium, depth: F): V3 => exp(m.kd.mul(max(depth, 0))
 
 /**
  * The sky in a direction: a clear day with a low haze, high thin cloud, and the sun.
- * `sun` adds the disc and its glare; `cloud` is how many octaves of cloud to draw (0 for none).
+ * `sun` adds the disc and its glare; `cloud` is how many octaves of cloud to draw (0 for none). `soft` (0 to 1) is for
+ * a sky seen through something that smears it, as the sea's surface does from below: the clouds' edges widen.
  */
-export function skyRadiance(m: Medium, dir: V3, sun: boolean, cloud: number): V3 {
+export function skyRadiance(m: Medium, dir: V3, sun: boolean, cloud: number, soft: F | number = 0): V3 {
   const up = max(dir.y, 0);
   const haze = pow(float(1).sub(up), 4.2);
   let sky: V3 = mix(m.skyZenith, m.skyHorizon, haze);
@@ -108,7 +116,8 @@ export function skyRadiance(m: Medium, dir: V3, sun: boolean, cloud: number): V3
     // thin cloud on a level sheet far overhead, drifting with the wind
     const sheet = vec2(dir.x, dir.z).div(up.add(0.12)).mul(1.15).add(vec2(m.time.mul(0.0035), m.time.mul(0.0012)));
     const n = mx_fractal_noise_float(vec3(sheet.x, sheet.y, m.time.mul(0.004)), cloud, 2.1, 0.52).mul(0.5).add(0.5);
-    const cover = smoothstep(0.5, 0.82, n).mul(smoothstep(0.02, 0.28, up)).mul(0.82);
+    const blur = (typeof soft === "number" ? float(soft) : soft).mul(0.16);
+    const cover = smoothstep(float(0.5).sub(blur), float(0.82).add(blur), n).mul(smoothstep(0.02, 0.28, up)).mul(0.82);
     const lit = mix(m.skyHorizon.mul(1.05), m.sunColor.mul(0.3).add(m.skyHorizon.mul(0.55)), smoothstep(0.55, 0.95, n));
     sky = mix(sky, lit, cover);
   }
