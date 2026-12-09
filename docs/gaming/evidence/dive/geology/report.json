@@ -1,14 +1,14 @@
 {
- "taken": "2026-12-09T05:03:00.019Z",
+ "taken": "2026-12-09T05:21:11.784Z",
  "size": [
   1600,
   900
  ],
  "tier": "high",
  "load": [
-  7.4,
-  6.3,
-  6.6
+  7.6,
+  7.5,
+  7.9
  ],
  "machine": {
   "webgpu": true,
@@ -31,7 +31,7 @@
   "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
  },
  "errors": [],
- "note": "Views of the fore-reef after its ground, walls and rims were rebuilt (review of 8 December 2026, task 1). Taken from the running page on a machine under other load: no frame rate was measured. 'crust' is the built rock of the walls: squares held and shown, triangles shown, squares made since the page opened, and the slowest of them in milliseconds. Retaken on the night of 8 December 2026 after five coral kinds grown by rule were taken out of the reef (task 2): what grows in these pictures is the scans, the sea fan, the sea whips and the barrel sponge.",
+ "note": "Views of the fore-reef after its ground, walls and rims were rebuilt (review of 8 December 2026, task 1). Taken from the running page on a machine under other load: no frame rate was measured. 'crust' is the built rock of the walls: squares held and shown, triangles shown, squares made since the page opened, and the slowest of them in milliseconds. Retaken on 9 December 2026 after five coral kinds grown by rule were taken out of the reef and five scans were re-stood as they grew (task 2): what grows in these pictures is the scans, the sea fan, the sea whips and the barrel sponge.",
  "views": {
   "grooves-high": {
    "pose": {
@@ -41,8 +41,8 @@
     "yaw": 3.141592653589793,
     "pitch": -0.5235987755982988
    },
-   "triangles": 19064644,
-   "drawCalls": 292,
+   "triangles": 18755916,
+   "drawCalls": 291,
    "crust": {
     "fine": 24,
     "coarse": 83,
@@ -50,7 +50,7 @@
     "coarseShown": 55,
     "triangles": 503398,
     "made": 141,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -66,7 +66,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 138856
+   "colonies": 136122
   },
   "wall-near": {
    "pose": {
@@ -76,8 +76,8 @@
     "yaw": 2.530727415391778,
     "pitch": -0.05235987755982989
    },
-   "triangles": 19336541,
-   "drawCalls": 262,
+   "triangles": 19883740,
+   "drawCalls": 266,
    "crust": {
     "fine": 24,
     "coarse": 93,
@@ -85,7 +85,7 @@
     "coarseShown": 65,
     "triangles": 607752,
     "made": 167,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -101,7 +101,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 140213
+   "colonies": 137621
   },
   "wall-close": {
    "pose": {
@@ -111,8 +111,8 @@
     "yaw": 3.5779249665883754,
     "pitch": 0
    },
-   "triangles": 19514325,
-   "drawCalls": 275,
+   "triangles": 20061524,
+   "drawCalls": 279,
    "crust": {
     "fine": 24,
     "coarse": 93,
@@ -120,7 +120,7 @@
     "coarseShown": 65,
     "triangles": 607752,
     "made": 167,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -136,7 +136,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 140213
+   "colonies": 137621
   },
   "wall-face": {
    "pose": {
@@ -146,8 +146,8 @@
     "yaw": 1.5707963267948966,
     "pitch": 0.08726646259971647
    },
-   "triangles": 19885941,
-   "drawCalls": 263,
+   "triangles": 20229306,
+   "drawCalls": 266,
    "crust": {
     "fine": 24,
     "coarse": 92,
@@ -155,7 +155,7 @@
     "coarseShown": 65,
     "triangles": 607752,
     "made": 167,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -171,7 +171,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 140213
+   "colonies": 137621
   },
   "rim": {
    "pose": {
@@ -181,8 +181,8 @@
     "yaw": 3.4033920413889427,
     "pitch": -0.4886921905584123
    },
-   "triangles": 19530524,
-   "drawCalls": 274,
+   "triangles": 19586610,
+   "drawCalls": 277,
    "crust": {
     "fine": 32,
     "coarse": 92,
@@ -190,7 +190,7 @@
     "coarseShown": 63,
     "triangles": 668090,
     "made": 175,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -206,7 +206,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 140213
+   "colonies": 137621
   },
   "slice-crest": {
    "pose": {
@@ -216,7 +216,7 @@
     "yaw": 3.141592653589793,
     "pitch": -0.2792526803190927
    },
-   "triangles": 21459283,
+   "triangles": 21338041,
    "drawCalls": 324,
    "crust": {
     "fine": 32,
@@ -225,7 +225,7 @@
     "coarseShown": 63,
     "triangles": 613414,
     "made": 189,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -241,7 +241,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 144604
+   "colonies": 142016
   },
   "arch-far": {
    "pose": {
@@ -251,8 +251,8 @@
     "yaw": 3.141592653589793,
     "pitch": -0.24434609527920614
    },
-   "triangles": 20437601,
-   "drawCalls": 307,
+   "triangles": 20397519,
+   "drawCalls": 304,
    "crust": {
     "fine": 24,
     "coarse": 79,
@@ -276,7 +276,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 144604
+   "colonies": 142016
   },
   "forereef": {
    "pose": {
@@ -286,7 +286,7 @@
     "yaw": 3.141592653589793,
     "pitch": -0.3490658503988659
    },
-   "triangles": 19942792,
+   "triangles": 19792197,
    "drawCalls": 261,
    "crust": {
     "fine": 32,
@@ -311,7 +311,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 145767
+   "colonies": 143100
   },
   "slice-arrival": {
    "pose": {
@@ -321,8 +321,8 @@
     "yaw": 6.14355896702004,
     "pitch": -0.017453292519943295
    },
-   "triangles": 18184242,
-   "drawCalls": 252,
+   "triangles": 18301512,
+   "drawCalls": 259,
    "crust": {
     "fine": 24,
     "coarse": 86,
@@ -330,7 +330,7 @@
     "coarseShown": 58,
     "triangles": 371458,
     "made": 190,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -346,7 +346,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 126400
+   "colonies": 124163
   },
   "slice-court": {
    "pose": {
@@ -356,8 +356,8 @@
     "yaw": 6.178465552059927,
     "pitch": -0.03490658503988659
    },
-   "triangles": 16940251,
-   "drawCalls": 217,
+   "triangles": 16906502,
+   "drawCalls": 216,
    "crust": {
     "fine": 16,
     "coarse": 89,
@@ -365,7 +365,7 @@
     "coarseShown": 57,
     "triangles": 324474,
     "made": 192,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -381,7 +381,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 129877
+   "colonies": 128303
   },
   "passage-mouth": {
    "pose": {
@@ -391,8 +391,8 @@
     "yaw": 2.9670597283903604,
     "pitch": 0.06981317007977318
    },
-   "triangles": 20161240,
-   "drawCalls": 296,
+   "triangles": 20201063,
+   "drawCalls": 293,
    "crust": {
     "fine": 24,
     "coarse": 83,
@@ -416,7 +416,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 162090
+   "colonies": 159806
   },
   "passage-in": {
    "pose": {
@@ -426,8 +426,8 @@
     "yaw": 2.9670597283903604,
     "pitch": 0.17453292519943295
    },
-   "triangles": 18935945,
-   "drawCalls": 260,
+   "triangles": 18884405,
+   "drawCalls": 262,
    "crust": {
     "fine": 24,
     "coarse": 82,
@@ -451,18 +451,18 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 152199
+   "colonies": 149871
   },
   "passage-swim": {
    "pose": {
-    "x": 2.6367688022690268,
-    "y": -8.710066249177535,
-    "z": 454.5296549565123,
+    "x": 2.4679624296704388,
+    "y": -8.754913999594656,
+    "z": 454.38790563483707,
     "yaw": 2.9670597283903604,
     "pitch": 0
    },
-   "triangles": 20145369,
-   "drawCalls": 273,
+   "triangles": 20736991,
+   "drawCalls": 276,
    "crust": {
     "fine": 24,
     "coarse": 79,
@@ -470,7 +470,7 @@
     "coarseShown": 54,
     "triangles": 544898,
     "made": 126,
-    "slowestMs": 64
+    "slowestMs": 62
    },
    "arch": {
     "at": [
@@ -486,7 +486,7 @@
     "triangles": 43904,
     "footings": 232
    },
-   "colonies": 152199,
+   "colonies": 149871,
    "swam": {
     "x": 1.9792132694226645,
     "y": -9.3,

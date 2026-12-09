@@ -205,7 +205,9 @@ const SCANS: Record<string, { look: ScanLook; species: Omit<Species, "kind" | "u
   },
   "acropora-tutuilensis": {
     look: { tip: [0.86, 0.8, 0.7], tipShare: 0.6, polyp: 0.012 },
-    species: { size: [0.3, 0.6], along: 0.5, sink: 0.14, bulk: 1, foot: 0.6, palette: [[0.44, 0.34, 0.18], [0.3, 0.42, 0.26], [0.5, 0.33, 0.3]], habit: "any", zone: [0.7, 0.6, 0.15] },
+    // (a piece of a plate: laid on its flat underside since 9 December 2026, branchlets up, where it stood on its
+    // broken end. Five times as wide as it is tall)
+    species: { size: [0.065, 0.21], along: 0.5, sink: 0.14, bulk: 5.3, foot: 4.5, palette: [[0.44, 0.34, 0.18], [0.3, 0.42, 0.26], [0.5, 0.33, 0.3]], habit: "any", zone: [0.7, 0.6, 0.15] },
   },
   "seriatopora-hystrix": {
     look: { tip: [0.95, 0.9, 0.85], tipShare: 0.7, polyp: 0.008 },
@@ -235,7 +237,9 @@ const SCANS: Record<string, { look: ScanLook; species: Omit<Species, "kind" | "u
   },
   "porites-evermanni": {
     look: { tip: [0.82, 0.8, 0.6], tipShare: 0.3, polyp: 0.004 },
-    species: { size: [0.35, 1.25], along: 0.7, sink: 0.2, bulk: 1.5, foot: 1.3, palette: [[0.5, 0.42, 0.2], [0.46, 0.4, 0.5], [0.36, 0.4, 0.24], [0.55, 0.46, 0.3]], habit: "any", zone: [0.55, 0.8, 0.45] },
+    // (the scan sits on its cut base since 9 December 2026, where it leaned 60 degrees on it: a mound nearly three
+    // times as wide as it is tall, so its height is less and its breadth, in heights, more)
+    species: { size: [0.2, 0.7], along: 0.7, sink: 0.2, bulk: 2.8, foot: 2.4, palette: [[0.5, 0.42, 0.2], [0.46, 0.4, 0.5], [0.36, 0.4, 0.24], [0.55, 0.46, 0.3]], habit: "any", zone: [0.55, 0.8, 0.45] },
   },
   "diploria-labyrinthiformis": {
     look: { tip: [0.72, 0.74, 0.4], tipShare: 0.2, polyp: 0.02 },
@@ -249,7 +253,8 @@ const SCANS: Record<string, { look: ScanLook; species: Omit<Species, "kind" | "u
   // it showed as a sheaf of flat blades)
   "favia-matthaii": {
     look: { tip: [0.7, 0.78, 0.5], tipShare: 0.25, polyp: 0.012 },
-    species: { size: [0.2, 0.55], along: 0.85, sink: 0.3, bulk: 1.4, foot: 1.5, palette: [[0.42, 0.4, 0.18], [0.3, 0.42, 0.26], [0.5, 0.38, 0.2]], habit: "any", zone: [0.5, 0.6, 0.3] },
+    // (set on its flat base since 9 December 2026, where it stood 48 degrees off it, a wedge on its point: a low dome)
+    species: { size: [0.08, 0.26], along: 0.85, sink: 0.3, bulk: 3.1, foot: 2.8, palette: [[0.42, 0.4, 0.18], [0.3, 0.42, 0.26], [0.5, 0.38, 0.2]], habit: "any", zone: [0.5, 0.6, 0.3] },
   },
   "goniastrea-favulus": {
     look: { tip: [0.74, 0.74, 0.5], tipShare: 0.2, polyp: 0.008 },
@@ -286,7 +291,8 @@ const SCANS: Record<string, { look: ScanLook; species: Omit<Species, "kind" | "u
   // (the mushroom corals are not fixed to the reef: they lie loose on it, each the size it was in life)
   "fungia-crassa": {
     look: { tip: [0.8, 0.7, 0.5], tipShare: 0.2, polyp: 0.05 },
-    species: { size: [0.09, 0.17], along: 1, sink: 0.12, bulk: 1.7, foot: 1.7, palette: [[0.5, 0.38, 0.22], [0.42, 0.4, 0.3], [0.5, 0.3, 0.36], [0.36, 0.44, 0.3]], habit: "top", zone: [0.12, 0.16, 0.1] },
+    // (a mushroom coral lies free on the bottom: levelled on 9 December 2026, where it lay tilted 38 degrees)
+    species: { size: [0.045, 0.11], along: 1, sink: 0.12, bulk: 3.1, foot: 2.8, palette: [[0.5, 0.38, 0.22], [0.42, 0.4, 0.3], [0.5, 0.3, 0.36], [0.36, 0.44, 0.3]], habit: "top", zone: [0.12, 0.16, 0.1] },
   },
   "fungia-papillosa": {
     look: { tip: [0.82, 0.74, 0.56], tipShare: 0.2, polyp: 0.05 },
