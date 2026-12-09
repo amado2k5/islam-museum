@@ -97,7 +97,7 @@ export function solve(i: In): Out {
     } else if (spouse) notes.push(`The spouse is the only heir, and ${show(left)} remains. The classical rule sends it to the public treasury; some later jurists and several modern codes return it to the spouse. The lab leaves it unassigned.`);
   }
   for (const r of rows) if (r.kind === "residue" && cmp(r.share, ZERO) === 0) r.why += " In this case the fixed shares use up the whole estate, so nothing is left: a residuary with nothing remaining, not an excluded heir.";
-  if (father && fatherFixed && cmp(father.share, fatherFixed) === 0) father.why += raised ? " Here the fixed shares already exceed the estate, so no residue is left for him and he keeps only his reduced sixth." : " Here the fixed shares use up the estate, so no residue is left for him.";
+  if (father && fatherFixed && cmp(father.share, fatherFixed) === 0) father.why += raised ? " Here the fixed shares already exceed the estate, so he is eligible for the residue but none remains: he keeps his sixth, reduced with every other share when the base is raised." : " Here the fixed shares use up the estate, so no residue is left for him.";
   if (isShared(i)) notes.push(`This is the case known as the shared case (al-mushtaraka). The fixed shares use up the estate, so the full brothers, who are residuaries, receive nothing under the treatment shown in the table: the Hanafi and Hanbali position. The Maliki and Shafii schools let the full brothers and sisters share the maternal siblings' third with them in equal parts, since they have the same mother: each of the ${i.mat + i.bro + i.sis} would then receive ${show(div(fr(1, 3), fr(i.mat + i.bro + i.sis)))}. Both profiles are set out side by side below.`);
   if (!rows.length) notes.push("No heir from the list is selected.");
   return { rows, base, raised, notes, left };
@@ -138,7 +138,7 @@ export function sharedProfiles(i: In): Profile[] | null {
   });
   return [
     { id: "primary", title: "Profile 1: the full brothers receive nothing", held: "Attributed to the Hanafi and Hanbali schools; the treatment shown in the table above.", rows: prim, why: "The fixed shares (one half, one sixth, one third) use up the estate. The full brothers are residuaries, so nothing remains for them; they are not excluded." },
-    { id: "sharing", title: "Profile 2: the full siblings share the third", held: "Attributed to the Maliki and Shafii schools.", rows: sharing, why: `The full brothers share one mother with the maternal siblings, so all ${k} share the third in equal parts, male and female alike.` },
+    { id: "sharing", title: "Profile 2: the full brothers share the third with the maternal siblings", held: "Attributed to the Maliki and Shafii schools.", rows: sharing, why: `In this profile the full brothers are counted with the maternal siblings, because they have the same mother: all ${k} share the one third equally, so each receives 1/${3 * k}.` },
   ];
 }
 
@@ -193,7 +193,7 @@ export function caseHtml(c: Case): string {
     const eachCell = !blocked && !zero && r.n > 1 ? `${show(each)} each<small> = ${partsOf(each)} of ${N} parts</small>` : "";
     return `<tr class="${blocked ? "fb-blocked" : zero ? "fb-zero" : ""}"><th scope="row"><i class="sw" style="background:${r.color}"></i>${esc(r.who)}${many}<span class="fkind">${KIND[r.kind]}</span></th><td>${share}</td><td>${eachCell}</td><td>${esc(r.why)}</td></tr>`;
   };
-  const dl = [`<dt>Base of the case ${ar("أصل المسألة")}</dt><dd><b>${d.base}</b>: the smallest number that every fixed share divides.</dd>`];
+  const dl = [`<dt>Base of the case ${ar("أصل المسألة")}</dt><dd><b>${d.base}</b>: the least common multiple of the denominators of the fixed shares.</dd>`];
   if (d.raised) dl.push(`<dt>Raised base, awl ${ar("العول")}</dt><dd><b>${d.raised}</b>: the fixed shares come to ${d.raised} parts of ${d.base}, more than the whole, so every share is taken out of ${d.raised} instead.</dd>`);
   if (d.returned) dl.push(`<dt>Recalculated for the return, radd ${ar("الرد")}</dt><dd><b>${d.returned}</b>: a new denominator, not the base. ${c.heirs.spouse === "none" ? "With no spouse, as here, the sharers' parts of the base are added up and the estate is divided on that total, so that the remainder goes back to them in proportion." : "The spouse's share is set aside first, and what is left is divided among the other sharers in proportion to their parts."}</dd>`);
   if (d.corrected) dl.push(`<dt>Corrected denominator, tashih ${ar("تصحيح المسألة")}</dt><dd><b>${d.corrected}</b>: a share that several heirs divide does not come out in whole parts of ${d.raised ?? d.returned ?? d.base}, so the number is multiplied until every single heir has a whole number of parts.</dd>`);
