@@ -316,3 +316,14 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-51` (4 event pages).** Two modern campaigns and two medieval battles.
 - **9 Dec 2026, packet `deepseek-work-52` (4 event pages).** Early conquest, crusade and two later wars.
 - **9 Dec 2026, packet `deepseek-work-53` (4 event pages).** The final train of this 100-round budget.
+- **9 Dec 2026, packet `deepseek-work-54` (4 event pages).** Resumed at the 120-round budget; Morocco, Egypt and the Caucasus.
+- **9 Dec 2026, packet `deepseek-work-55` (4 event pages).** Palestine, Moldavia, Cilicia and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-56` (4 event pages).** Central Asia, Georgia, Egypt and the Crusades.
+- **9 Dec 2026, packet `deepseek-work-57` (4 event pages).** Ottoman, Hungarian and crusade battles.
+- **9 Dec 2026, packet `deepseek-work-58` (4 event pages).** Caucasus, Khwarazm and the Abbasid Jazira.
+- **9 Dec 2026, packet `deepseek-work-59` (4 event pages).** The Rif, Melilla, Mesopotamia and Upper Hungary.
+- **9 Dec 2026, packet `deepseek-work-60` (4 event pages).** Thessaly, Mesopotamia and Palestine.
+- **9 Dec 2026, packet `deepseek-work-61` (4 event pages).** Albania, Aragon, the Rif and Transjordan.
+- **9 Dec 2026, packet `deepseek-work-62` (4 event pages).** Nigeria, Palestine, Gallipoli and Thessaly.
+- **9 Dec 2026, packet `deepseek-work-63` (4 event pages).** Greece, Palestine, Bosnia and Mallorca.
+- **9 Dec 2026, packet `deepseek-work-64` (4 event pages).** Greece, Anatolia, Borneo and Hungary.
