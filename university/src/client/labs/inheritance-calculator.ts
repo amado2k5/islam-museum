@@ -101,37 +101,71 @@ export function solve(i: In): Out {
   return { rows, base, raised, notes, left };
 }
 
+// A study tool for the textbook cases of the law of inheritance, not a calculator for a real estate (review B06).
+// A learner starts from one of the classical cases, may vary the heirs of that case to see how the rules respond, and
+// sees shares as fractions and parts of the base only: no estate, money, debts or bequests are entered or shown.
+const CASES: [string, string][] = [
+  ["w,1,1,2,0,1,0,0,0", "Wife, mother, one son, two daughters"],
+  ["h,1,0,0,1,1,0,0,0", "Husband, mother, father (first case of Umar)"],
+  ["w,1,0,0,1,1,0,0,0", "Wife, mother, father (second case of Umar)"],
+  ["w,1,0,2,1,1,0,0,0", "Wife, two daughters, father, mother (base 24 raised to 27)"],
+  ["h,1,0,0,0,0,0,2,0", "Husband and two full sisters (base 6 raised to 7)"],
+  ["n,1,0,1,0,1,0,0,0", "Mother and one daughter (the remainder returns)"],
+  ["h,1,0,0,0,1,2,0,2", "Husband, mother, two maternal siblings, two full brothers (the shared case)"],
+  ["n,1,0,1,0,0,0,1,0", "One daughter and one full sister"],
+];
+
 export function mount(el: HTMLElement): void {
+  const cases = select(CASES, CASES[0][0]);
   const spouse = select([["none", "No spouse"], ["husband", "Husband"], ["wife", "Wife or wives"]], "wife");
   const wives = num(1, 1, 4), sons = num(1, 0, 12), daughters = num(2, 0, 12), bro = num(0, 0, 12), sis = num(0, 0, 12), mat = num(0, 0, 12);
   const father = select([["0", "Not living"], ["1", "Living"]], "0"), mother = select([["0", "Not living"], ["1", "Living"]], "1");
-  const estate = num(120000, 0, 1e12, 1), debts = num(0, 0, 1e12, 1), bequest = num(0, 0, 1e12, 1);
   const r1 = h("div", "lab-row"); r1.append(field("Spouse", spouse), field("Number of wives", wives), field("Father", father), field("Mother", mother));
   const r2 = h("div", "lab-row"); r2.append(field("Sons", sons), field("Daughters", daughters), field("Full brothers", bro), field("Full sisters", sis), field("Maternal half-siblings", mat, "same mother, different father"));
-  const r3 = h("div", "lab-row"); r3.append(field("Estate", estate, "any currency"), field("Debts and funeral costs", debts, "paid first"), field("Bequests", bequest, "at most one third of what is left after debts"));
-  const cases = select([["", "A classical case…"], ["w,1,1,2,0,1,0,0,0", "Wife, mother, one son, two daughters"], ["h,1,0,0,1,1,0,0,0", "Husband, mother, father (first case of Umar)"], ["w,1,0,0,1,1,0,0,0", "Wife, mother, father (second case of Umar)"], ["w,1,0,2,1,1,0,0,0", "Wife, two daughters, father, mother (base 24 raised to 27)"], ["h,1,0,0,0,0,0,2,0", "Husband and two full sisters (base 6 raised to 7)"], ["n,1,0,1,0,1,0,0,0", "Mother and one daughter (the remainder returns)"], ["h,1,0,0,0,1,2,0,2", "Husband, mother, two maternal siblings, two full brothers (the shared case)"], ["n,1,0,1,0,0,0,1,0", "One daughter and one full sister"]]);
+  const vary = h("details", "lab-vary", "<summary>Vary the heirs of this case, to see how the rules respond</summary>");
+  vary.append(r1, r2);
+  const caseName = h("p", "lab-case");
   const out = h("div");
+
   const draw = (): void => {
     wives.closest("label")!.hidden = spouse.value !== "wife";
     const inp: In = { spouse: spouse.value as In["spouse"], wives: +wives.value || 1, sons: +sons.value || 0, daughters: +daughters.value || 0, father: father.value === "1", mother: mother.value === "1", bro: +bro.value || 0, sis: +sis.value || 0, mat: +mat.value || 0 };
     const o = solve(inp);
-    const gross = +estate.value || 0, afterDebts = Math.max(0, gross - (+debts.value || 0)), cap = afterDebts / 3, beq = Math.min(+bequest.value || 0, cap), net = afterDebts - beq;
-    const money = (x: number): string => x.toLocaleString(undefined, { maximumFractionDigits: 2 });
     const pctOf = (s: Fr): number => (s[0] / s[1]) * 100;
     const live = o.rows.filter((r) => cmp(r.share, ZERO) > 0);
     const denom = o.raised ?? live.reduce((a, r) => lcm(a, r.share[1]), 1);
-    const bar = live.map((r) => `<i style="flex:${pctOf(r.share)};background:${r.color}" title="${esc(r.who)}: ${show(r.share)}"><span>${esc(r.who)} ${pctOf(r.share).toFixed(1)}%</span></i>`).join("") + (cmp(o.left, ZERO) > 0 ? `<i class="fb-left" style="flex:${pctOf(o.left)}"><span>Unassigned ${pctOf(o.left).toFixed(1)}%</span></i>` : "");
-    const rows = o.rows.map((r) => { const each = div(r.share, fr(r.n)); return `<tr class="${r.kind === "blocked" ? "fb-blocked" : ""}"><th scope="row"><i class="sw" style="background:${r.color}"></i>${esc(r.who)}${r.n > 1 ? ` <small>× ${r.n}</small>` : ""}</th><td><b>${r.kind === "blocked" ? "excluded" : show(r.share)}</b>${r.kind !== "blocked" && cmp(r.share, ZERO) > 0 ? `<small> = ${(r.share[0] * denom) / r.share[1]} of ${denom} parts</small>` : ""}</td><td>${r.kind === "blocked" || cmp(r.share, ZERO) === 0 ? "" : r.n > 1 ? `${show(each)} each` : ""}</td><td>${cmp(r.share, ZERO) > 0 ? money((net * r.share[0]) / r.share[1]) + (r.n > 1 ? `<small> (${money((net * each[0]) / each[1])} each)</small>` : "") : ""}</td><td>${esc(r.why)}</td></tr>`; }).join("");
-    out.innerHTML = `<div class="fbar" role="img" aria-label="The estate divided among the heirs">${bar}</div>
-<p><b>Base of the case</b> ${ar("أصل المسألة")}: ${o.base}${o.raised ? `, raised to ${o.raised} ${ar("عول")}` : ""}. <b>Net estate:</b> ${money(net)}${gross !== net ? ` <small>(${money(gross)} less debts ${money(gross - afterDebts)}${beq ? ` and bequests ${money(beq)}` : ""})</small>` : ""}.${(+bequest.value || 0) > cap + 1e-9 ? ` <b>The bequests exceed one third of the estate after debts; the excess takes effect only if the heirs consent, and it is left out here.</b>` : ""}</p>
-<div class="table-wrap"><table class="ftable"><thead><tr><th>Heir</th><th>Share</th><th>Each</th><th>Amount</th><th>The rule</th></tr></thead><tbody>${rows}</tbody></table></div>
+    const seg = (r: (typeof live)[number]): string => `<i style="flex:${pctOf(r.share)};background:${r.color}" title="${esc(r.who)}: ${show(r.share)}"><span>${esc(r.who)} ${show(r.share)}</span></i>`;
+    const left = cmp(o.left, ZERO) > 0 ? `<i class="fb-left" style="flex:${pctOf(o.left)}"><span>Unassigned ${show(o.left)}</span></i>` : "";
+    const row = (r: (typeof o.rows)[number]): string => {
+      const each = div(r.share, fr(r.n));
+      const has = r.kind !== "blocked" && cmp(r.share, ZERO) > 0;
+      const many = r.n > 1 ? ` <small>× ${r.n}</small>` : "";
+      const parts = has ? `<small> = ${(r.share[0] * denom) / r.share[1]} of ${denom} parts</small>` : "";
+      const eachCell = has && r.n > 1 ? `${show(each)} each` : "";
+      return `<tr class="${r.kind === "blocked" ? "fb-blocked" : ""}"><th scope="row"><i class="sw" style="background:${r.color}"></i>${esc(r.who)}${many}</th><td><b>${r.kind === "blocked" ? "excluded" : show(r.share)}</b>${parts}</td><td>${eachCell}</td><td>${esc(r.why)}</td></tr>`;
+    };
+    const raised = o.raised ? `, raised to ${o.raised} ${ar("عول")}` : "";
+    out.innerHTML = `<div class="fbar" role="img" aria-label="The shares of the heirs in this practice case">${live.map(seg).join("")}${left}</div>
+<p><b>Base of the case</b> ${ar("أصل المسألة")}: ${o.base}${raised}.</p>
+<div class="table-wrap"><table class="ftable"><caption>Shares in this practice case, as fractions of what passes to the heirs</caption><thead><tr><th scope="col">Heir</th><th scope="col">Share</th><th scope="col">Each</th><th scope="col">The rule</th></tr></thead><tbody>${o.rows.map(row).join("")}</tbody></table></div>
 ${o.notes.map((n) => `<p class="callout callout-careful">${esc(n)}</p>`).join("")}`;
   };
-  for (const e of [spouse, wives, sons, daughters, bro, sis, mat, father, mother, estate, debts, bequest]) e.addEventListener("input", draw);
-  cases.addEventListener("change", () => { if (!cases.value) return; const [s, w, so, d, f, m, b, si, ma] = cases.value.split(","); spouse.value = s === "h" ? "husband" : s === "w" ? "wife" : "none"; wives.value = w; sons.value = so; daughters.value = d; father.value = f; mother.value = m; bro.value = b; sis.value = si; mat.value = ma; draw(); });
-  const reset = button("Clear the heirs", "btn btn-s"); reset.addEventListener("click", () => { spouse.value = "none"; for (const e of [sons, daughters, bro, sis, mat]) e.value = "0"; father.value = "0"; mother.value = "0"; cases.value = ""; draw(); });
-  const r0 = h("div", "lab-row"); r0.append(field("Load a case from the books", cases), reset);
-  el.append(h("h2", "", "Who survives the deceased?"), r0, r1, r2, h("h2", "", "The estate"), r3, h("h2", "", "The division"), out,
-    h("details", "lab-note", `<summary>What this lab covers, and the order in which an estate is settled</summary><p>An estate is settled in this order: the costs of burial, then debts, then bequests up to one third of what remains, then the heirs. Only the last step is calculated here.</p><p>The lab covers the spouse, children, parents, full brothers and sisters, and maternal half-siblings. It does not cover grandparents, grandchildren, paternal half-siblings, more distant relatives, a missing heir, an unborn child, or heirs barred from inheriting. A grandfather together with brothers and sisters is a famous point of difference between the schools and is taught in the law courses.</p><p>The rules rest on Qur'an 4:11, 4:12 and 4:176 and on their reading by the jurists. National laws differ from one another and from the classical texts. For a real estate, consult a qualified jurist and the law of the country concerned.</p>`));
-  draw();
+
+  const load = (): void => {
+    const [s, w, so, d, f, m, b, si, ma] = cases.value.split(",");
+    spouse.value = s === "h" ? "husband" : s === "w" ? "wife" : "none";
+    wives.value = w; sons.value = so; daughters.value = d; father.value = f; mother.value = m; bro.value = b; sis.value = si; mat.value = ma;
+    caseName.textContent = "Practice case: " + (CASES.find((c) => c[0] === cases.value)?.[1] ?? "");
+    draw();
+  };
+  for (const e of [spouse, wives, sons, daughters, bro, sis, mat, father, mother]) e.addEventListener("input", () => { caseName.textContent = "A variation you made on a practice case"; draw(); });
+  cases.addEventListener("change", load);
+  const r0 = h("div", "lab-row");
+  r0.append(field("Choose a practice case from the books", cases));
+  el.append(
+    h("p", "callout callout-careful", "<b>A study tool for textbook cases.</b> It shows how the classical fractions are reached in a few simplified cases. It is not for dividing a real estate: it leaves out many heirs, the differences between the schools, debts, bequests and national law, and no qualified person has reviewed it yet. For a real estate, consult a qualified jurist and the law of the country concerned."),
+    r0, caseName, vary, h("h2", "", "The shares"), out,
+    h("details", "lab-note", "<summary>What this lab covers, and what it leaves out</summary><p>An estate is settled in this order: the costs of burial, then debts, then bequests up to one third of what remains, then the heirs. Only the shares of the last step are shown here, as fractions, never as amounts of money.</p><p>The lab covers the spouse, children, parents, full brothers and sisters, and maternal half-siblings. It does not cover grandparents, grandchildren, paternal half-siblings, more distant relatives, a missing heir, an unborn child, or heirs barred from inheriting. A grandfather together with brothers and sisters is a famous point of difference between the schools and is taught in the law courses.</p><p>The rules rest on Qur'an 4:11, 4:12 and 4:176 and on their reading by the jurists.</p>"),
+  );
+  load();
 }

@@ -215,9 +215,10 @@ export function checkCourse(code, spine = loadSpine()) {
   if (bp.length && weight !== 100) E(`assessment.final.blueprint weights must sum to 100 (sum is ${weight})`);
   minutes += (au.minutes || 0) + (fin.minutes || 0);
 
-  // Workload: the parts must reconcile with the notional hours, within five per cent.
+  // Workload: the parts must add up to the notional hours exactly. A learner's plan and every total on the site
+  // are summed from these figures, so a small slack here becomes a visible mismatch there.
   const target = targetHours * 60;
-  if (Math.abs(minutes - target) > target * 0.05) E(`workload does not reconcile: lessons + practice + assignment + final = ${minutes} minutes, the course is ${target} (allowed ${Math.round(target * 0.95)} to ${Math.round(target * 1.05)})`);
+  if (minutes !== target) E(`workload does not add up: lessons + practice + assignment + final = ${minutes} minutes; the course is ${target} (${targetHours} h)`);
 
   if (c.review?.status !== "draft") E('review.status must be "draft": nothing here has been reviewed by a qualified person yet');
   if (!isStr(c.review?.authored_by)) E("review.authored_by is missing");

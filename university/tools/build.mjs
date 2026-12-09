@@ -1,13 +1,15 @@
 #!/usr/bin/env node
 // Builds the site into dist/. Static HTML that reads without scripts, one stylesheet, one script bundle.
 //   node tools/build.mjs --target preview    everything, drafts labelled, closed to search engines (default)
-//   node tools/build.mjs --target release    only courses and lessons whose review status is "approved"
+//   node tools/build.mjs --target release    only courses and lessons approved in the approval registry (approvals/),
+//                                            for the exact text and sources the reviewers read; fails closed
 import fs from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
 import * as esbuild from "esbuild";
 import { UNI, REPO } from "./lib/lesson.mjs";
 import { loadCurriculum, coverage } from "./lib/curriculum.mjs";
+import { applyApprovals } from "./lib/approvals.mjs";
 import * as P from "./lib/pages.mjs";
 import * as C from "./lib/pages-course.mjs";
 
@@ -26,10 +28,14 @@ const missing = new Set();
 
 // ---- curriculum
 const cur = loadCurriculum();
+// A release carries only what the approval registry approves for the text as it stands now. A review status written
+// inside a unit's own file counts for nothing.
+const approval = applyApprovals(cur);
 if (target === "release") {
+  if (approval.errors.length) { console.error("release: the approval registry has problems, so nothing is published:\n  " + approval.errors.join("\n  ")); process.exit(3); }
   for (const c of cur.courses.values()) {
-    if (c.spec?.review?.status !== "approved") { c.spec = null; c.hasSpec = false; c.lessons = []; continue; }
-    for (const l of c.lessons) if (l.parsed?.meta?.review?.status !== "approved") l.written = false;
+    if (!c.approved) { c.spec = null; c.hasSpec = false; c.lessons = []; continue; }
+    for (const l of c.lessons) if (!l.approved) l.written = false;
   }
 }
 const cov = coverage(cur);
@@ -74,7 +80,7 @@ const catalog = {
   v: stamp,
   courses: Object.fromEntries([...cur.courses.values()].map((c) => [c.code, { k: c.kind, y: c.year, s: c.semester, st: c.strand, h: c.hours, t: c.title, r: c.requires, cc: c.concurrent || [], tr: c.track || null, ei: c.elective_index || null, sp: c.hasSpec ? 1 : 0, l: c.lessons.map((l) => [l.id, l.minutes, l.written ? 1 : 0]) }])),
   slots: cur.slots.map((s) => ({ c: s.code, s: s.semester, y: s.year, k: s.kind, st: s.strand, ei: s.elective_index || null })),
-  tracks: cur.tracks.map((t) => ({ id: t.id, p: t.prefix, t: t.title, c: t.courses, f: t.foundation || [] })),
+  tracks: cur.tracks.map((t) => ({ id: t.id, p: t.prefix, t: t.title, c: t.courses, f: [...(t.foundation || []), ...(t.alongside || [])] })),
   strands: cur.programme.strands.map((s) => ({ id: s.id, t: s.title })),
 };
 write("assets/data/catalog.json", JSON.stringify(catalog));
@@ -112,4 +118,16 @@ if (missing.size) console.log(`interface keys with no text: ${[...missing].join(
 const bad = [...cur.courses.values()].flatMap((c) => c.lessons.filter((l) => l.file && !l.written && target !== "release").map((l) => `${c.code} ${l.id}`));
 if (bad.length) console.log(`lessons left out because they fail their checks: ${bad.slice(0, 20).join(", ")}${bad.length > 20 ? " ..." : ""}`);
 console.log(`${target}: ${pages} pages (${lessons} lessons), ${(bytes / 1048576).toFixed(1)} MB, ${cov.specified}/${cov.courses} units specified, ${cov.written}/${cov.lessons} lessons written, ${((Date.now() - t0) / 1000).toFixed(1)} s -> ${path.relative(UNI, OUT)}`);
+// The last gate: walk what was written and refuse the release if anything unapproved got through.
+if (target === "release") {
+  const ok = new Set([...cur.courses.values()].flatMap((c) => (c.approved ? [c.code, ...c.lessons.filter((l) => l.approved).map((l) => `${c.code}/${l.id}`)] : [])));
+  const leaks = [];
+  // Every lesson page must be an approved lesson. (A course's landing page exists for every course, as the roadmap;
+  // for a course that is not approved it is built from the programme table alone, with no specification behind it.)
+  const walkOut = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walkOut(p); else if (e.name === "index.html") { const m = /courses[\\/]([A-Z]{3}\d{3})[\\/](\d\d-\d\d)[\\/]index\.html$/.exec(p); if (m && !ok.has(`${m[1]}/${m[2]}`)) leaks.push(path.relative(OUT, p)); } } };
+  walkOut(OUT);
+  // Search may carry only approved courses, and a lesson entry may point to a lesson page only if that lesson is approved.
+  for (const e of search) if (!ok.has(e.c) || (e.k === "l" && e.w && !ok.has(e.u.replace(/^courses\/|\/$/g, "")))) leaks.push(`search entry ${e.k} ${e.u}`);
+  if (leaks.length) { console.error(`release: ${leaks.length} unapproved pages or entries were produced; refusing to finish:\n  ${leaks.slice(0, 20).join("\n  ")}`); fs.rmSync(OUT, { recursive: true, force: true }); process.exit(4); }
+}
 if (target === "release" && cov.specified === 0) { console.error("release: nothing is approved yet, so there is nothing to publish."); process.exit(2); }

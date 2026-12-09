@@ -177,7 +177,7 @@ export function pathwaysPage(site, lang) {
     return `<article class="track" id="track-${t.id}" data-track="${t.id}">
   <header><div><span class="track-p">${t.prefix}</span><h3>${esc(tx(t.title, lang))}</h3></div>${ring("track:" + t.id, "ring-l")}</header>
   <p class="track-b"><b>${esc(T("path.becomes"))}.</b> ${esc(tx(t.becomes, lang))}</p>
-  <div class="track-cols"><div><h4>${esc(T("path.foundation"))}</h4><p class="chips">${(t.foundation || []).map((c) => chip(site, lang, c)).join("")}</p></div><div><h4>${esc(T("path.four"))}</h4><ol class="four">${four}</ol></div></div>
+  <div class="track-cols"><div><h4>${esc(T("path.foundation"))}</h4><p class="chips">${(t.foundation || []).map((c) => chip(site, lang, c)).join("")}</p>${t.alongside?.length ? `<h4>${esc(T("explore.with"))}</h4><p class="chips">${t.alongside.map((c) => chip(site, lang, c)).join("")}</p>` : ""}</div><div><h4>${esc(T("path.four"))}</h4><ol class="four">${four}</ol></div></div>
   <p class="track-c"><b>${esc(T("path.culminating"))}.</b> ${esc(tx(t.culminating, lang))}</p>
   <p class="track-x"><b>${esc(T("path.boundary"))}.</b> ${esc(tx(t.boundary, lang))}</p>
   <p class="track-a"><button class="btn btn-primary" type="button" data-follow="${t.id}" data-on="${esc(T("path.following"))}" data-off="${esc(T("path.follow"))}">${esc(T("path.follow"))}</button><a class="btn" href="${u(lang, "explore")}?track=${t.id}">${esc(T("nav.explore"))} ${ICON.arrow}</a></p>

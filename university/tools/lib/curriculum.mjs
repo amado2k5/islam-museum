@@ -70,7 +70,7 @@ export function loadCurriculum({ withLessons = true } = {}) {
     c.unlocks = unlocks.get(c.code) || [];
     c.ancestors = closure(c.code, (k) => courses.get(k)?.requires || []);
     c.descendants = closure(c.code, (k) => unlocks.get(k) || []);
-    c.foundationOf = tracks.filter((t) => (t.foundation || []).includes(c.code)).map((t) => t.id);
+    c.foundationOf = tracks.filter((t) => [...(t.foundation || []), ...(t.alongside || [])].includes(c.code)).map((t) => t.id);
     c.usefulFor = tracks.filter((t) => (t.also_useful || []).includes(c.code)).map((t) => t.id);
   }
   const slots = programme.slots.map((s) => ({ ...s, year: semYear.get(s.semester) }));

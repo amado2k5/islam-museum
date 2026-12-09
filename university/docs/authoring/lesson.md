@@ -6,7 +6,7 @@ teacher, no textbook to buy and nowhere else to go: if the learner needs it to m
 
 Read the model first: `curriculum/courses/ISL101/lessons/01-01.en.md`. Check your work with
 `node tools/check-lesson.mjs <CODE>` (all lessons of a course) or `node tools/check-lesson.mjs <CODE> 03-02`.
-A lesson is finished when the checker prints `ok`. Never weaken the checker.
+A lesson counts as **drafted** when the checker prints `ok`: its structure and the rules a program can see are met. That is all `ok` means. The checker cannot tell whether a statement is true, a source is quoted fairly or an exercise teaches what it should, so a drafted lesson is not a finished one. A lesson is **approved** only when qualified human reviewers have approved that exact text in the approval registry (`docs/authoring/review.md`), and only approved lessons can be released. Never weaken the checker, and never describe a drafted lesson as ready, finished or reviewed.
 
 ## Who you are writing for
 

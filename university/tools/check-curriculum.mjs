@@ -41,7 +41,11 @@ const seenElective = new Set();
 for (const t of cur.tracks) {
   if (t.courses.length !== 4) err(`track ${t.id} has ${t.courses.length} courses, not 4`);
   for (const c of t.courses) { if (seenElective.has(c) || codes.has(c)) err(`track ${t.id}: ${c} is used twice`); seenElective.add(c); }
-  for (const c of [...(t.foundation || []), ...(t.also_useful || [])]) if (!codes.has(c)) err(`track ${t.id} names ${c}, which has no place`);
+  for (const c of [...(t.foundation || []), ...(t.alongside || []), ...(t.also_useful || [])]) if (!codes.has(c)) err(`track ${t.id} names ${c}, which has no place`);
+  // A foundation is finished before the specialization's first course; a course taken alongside shares its semester.
+  const first = Math.min(...t.courses.map((c) => cur.courses.get(c)?.semester || 99));
+  for (const c of t.foundation || []) if (codes.has(c) && cur.courses.get(c).semester >= first) err(`track ${t.id}: foundation ${c} (semester ${cur.courses.get(c).semester}) is not finished before the first course (semester ${first}); list it under alongside`);
+  for (const c of t.alongside || []) if (codes.has(c) && cur.courses.get(c).semester !== first) err(`track ${t.id}: ${c} is listed alongside but is in semester ${cur.courses.get(c).semester}, not ${first}`);
   for (const c of t.courses) { const k = cur.courses.get(c); for (const r of k?.requires || []) if (!cur.courses.has(r)) err(`${c} requires ${r}, which does not exist`); else if ((cur.courses.get(r).semester || 0) >= k.semester && !t.courses.includes(r)) err(`${c} (semester ${k.semester}) requires ${r} (semester ${cur.courses.get(r).semester}), which is not earlier`); }
 }
 
