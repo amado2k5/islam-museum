@@ -123,7 +123,25 @@ export function parseChannel(text) {
   if (!data || data.format !== "im.university.channel" || data.version !== 1) return null;
   if (typeof data.current !== "string" || !RELEASE_ID.test(data.current)) return null;
   if (data.previous != null && (typeof data.previous !== "string" || !RELEASE_ID.test(data.previous))) return null;
-  return { format: data.format, version: 1, current: data.current, previous: data.previous ?? null, commit: typeof data.commit === "string" ? data.commit : null, target: data.target === "release" || data.target === "preview" ? data.target : null, updatedAt: typeof data.updatedAt === "string" ? data.updatedAt : null };
+  // R5-07: the pointer must agree with itself. Its kind is the kind its release id says; its commit is the commit
+  // the id was made from; it says when it was set; and a release is never its own predecessor.
+  const kind = data.current.endsWith("-p") ? "preview" : "release";
+  if (data.target !== kind) return null;
+  if (typeof data.commit !== "string" || !/^[0-9a-f]{11,40}$/.test(data.commit) || data.commit.slice(0, 11) !== data.current.slice(9, 20)) return null;
+  if (typeof data.updatedAt !== "string" || !/^\d{4}-\d\d-\d\dT/.test(data.updatedAt) || Number.isNaN(Date.parse(data.updatedAt))) return null;
+  if (data.previous === data.current) return null;
+  return { format: data.format, version: 1, current: data.current, previous: data.previous ?? null, commit: data.commit, target: kind, updatedAt: data.updatedAt };
+}
+
+/** The deploy manifest of a release, if it is one this host can serve: right format, and a list of script hashes. */
+export function readManifest(text) {
+  try {
+    const m = JSON.parse(text);
+    if (!m || m.format !== "im.university.release" || m.version !== 1 || !Array.isArray(m.scriptHashes)) return null;
+    return m;
+  } catch {
+    return null;
+  }
 }
 
 /** The inline-script hashes a deploy manifest names, or none if it cannot be read. */
@@ -137,4 +155,8 @@ export function scriptHashesOf(text) {
 }
 
 export const ROBOTS_DISALLOW_TEXT = "User-agent: *\nDisallow: /\n";
-export const robotsDisallowed = (env) => (env?.ROBOTS ?? "disallow") === "disallow";
+/**
+ * R5-11: search engines are kept out unless the environment says exactly "allow". A typo, an empty value or anything
+ * unexpected keeps them out. (A preview is kept out whatever this says: see index.js.)
+ */
+export const robotsDisallowed = (env) => env?.ROBOTS !== "allow";

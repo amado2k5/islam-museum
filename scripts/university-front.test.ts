@@ -85,6 +85,11 @@ describe("the university banner on the landing page", () => {
     // While the courses are unreviewed drafts the banner says so, in every language (founder, 9 December 2026: the
     // banner is switched on before any course is reviewed, so it must not read as a finished programme).
     expect(en.note).toMatch(/AI-written drafts that no qualified reviewer has checked yet/);
+    // Fifth review (R5-13): no promise the programme cannot yet keep (retention, entry to an institution), and the
+    // lede says the programme is planned. The title and the switch stay the founder's.
+    expect(en.lede).toMatch(/^A planned five-year programme/);
+    expect(en.go).toBe("See the programme");
+    expect(`${en.lede} ${en.go}`).not.toMatch(/stays with you|Enter the university/);
     for (const lang of LANGS) expect((parse(read(`i18n/${lang}.yaml`)) as any).university.note.split(/[.。۔]\s/).length, lang).toBeGreaterThanOrEqual(3);
   });
 

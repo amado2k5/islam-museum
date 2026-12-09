@@ -138,6 +138,26 @@ const le = (b) => { let n = 0n; for (let i = b.length - 1; i >= 0; i--) n = (n <
 const SMALL_ORDER_Y = new Set([0n, 1n, ED_P - 1n,
   le(Buffer.from("c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a", "hex")),
   le(Buffer.from("26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc05", "hex"))]);
+// R5-02: an encoding can be canonical and still name no point at all. RFC 8032 section 5.1.3 decodes y by solving
+// x^2 = (y^2 - 1) / (d y^2 + 1) mod p; when the right side is not a square there is no x, and the 32 bytes are not
+// a point on the curve. We test exactly that (Euler's criterion), and the rule that x = 0 cannot carry a sign bit of 1.
+// This only refuses encodings; it does not replace the verifier, which stays node:crypto. Not checked here: whether a
+// point that IS on the curve lies outside the prime-order subgroup (a "mixed-order" point); see the response ledger.
+const ED_D = (-121665n * modPow(121666n, ED_P - 2n, ED_P)) % ED_P + ED_P;
+function modPow(b, e, m) { let r = 1n; b %= m; while (e > 0n) { if (e & 1n) r = (r * b) % m; b = (b * b) % m; e >>= 1n; } return r; }
+/** True when the 32-byte encoding (y, sign of x) decodes to a point of the curve, by RFC 8032 section 5.1.3. */
+export function onCurve(enc) {
+  const sign = enc[31] >> 7;
+  const b = Buffer.from(enc); b[31] &= 0x7f;
+  const y = le(b);
+  if (y >= ED_P) return false;
+  const y2 = (y * y) % ED_P;
+  const u = (y2 - 1n + ED_P) % ED_P;
+  const v = (((ED_D % ED_P) * y2) % ED_P + 1n) % ED_P;
+  const x2 = (u * modPow(v, ED_P - 2n, ED_P)) % ED_P;
+  if (x2 === 0n) return sign === 0;
+  return modPow(x2, (ED_P - 1n) / 2n, ED_P) === 1n;
+}
 /** Null for an acceptable 32-byte point encoding, else why it is refused. */
 export function pointProblem(enc) {
   if (!enc || enc.length !== 32) return "not 32 bytes";
@@ -145,6 +165,7 @@ export function pointProblem(enc) {
   const y = le(b);
   if (y >= ED_P) return "a non-canonical encoding (y is not below p)";
   if (SMALL_ORDER_Y.has(y)) return "a point of small order (such as the identity)";
+  if (!onCurve(enc)) return "not a point of the curve (no x exists for its y)";
   return null;
 }
 /** Null for a signature whose R and S are strictly encoded, else why it is refused. */
@@ -191,7 +212,8 @@ export function parseTrust(bytes) {
     if (typeof r.name !== "string" || !r.name.trim()) { errors.push(`${at}: name must be non-empty text (it may be a private reference)`); continue; }
     let key = null, raw = null;
     try {
-      const der = Buffer.from(String(r.public_key), "base64");
+      if (typeof r.public_key !== "string") throw new Error();
+      const der = Buffer.from(r.public_key, "base64");
       key = crypto.createPublicKey({ key: der, format: "der", type: "spki" });
       if (key.asymmetricKeyType !== "ed25519" || der.toString("base64") !== r.public_key || !der.equals(key.export({ type: "spki", format: "der" }))) throw new Error();
       raw = Buffer.from(key.export({ format: "jwk" }).x, "base64url");
@@ -211,10 +233,14 @@ export function parseTrust(bytes) {
   const sensitive = new Set();
   if (!Array.isArray(t.two_subject_reviews) || t.two_subject_reviews.some((x) => typeof x !== "string" || !SCOPE_RE.test(x) || x === "*")) errors.push("trust root: two_subject_reviews is required: a list (empty if none) of course codes or lab/<id>");
   else for (const x of t.two_subject_reviews) sensitive.add(x);
+  if (sensitive.size !== (Array.isArray(t.two_subject_reviews) ? t.two_subject_reviews.length : 0) && Array.isArray(t.two_subject_reviews) && errors.every((e) => !e.includes("two_subject_reviews"))) errors.push("trust root: two_subject_reviews names a unit twice");
   const revoked = new Set();
   if (!Array.isArray(t.revoked)) errors.push("trust root: revoked is required: a list, empty if nothing is revoked");
   else for (const x of t.revoked) {
-    if (!x || typeof x !== "object" || Array.isArray(x) || Object.keys(x).some((k) => !REVOKED_KEYS.has(k)) || !HEX64.test(String(x.signature_sha256)) || typeof x.reason !== "string" || !x.reason.trim()) errors.push("trust root: each revocation is { signature_sha256: <64 hex>, reason: <non-empty text> }");
+    // R5-01: the digest must BE a string of 64 hex characters, not something that turns into one (a list of one
+    // string, for example, would pass a String() test and then never match a signature).
+    if (!x || typeof x !== "object" || Array.isArray(x) || Object.keys(x).some((k) => !REVOKED_KEYS.has(k)) || typeof x.signature_sha256 !== "string" || !HEX64.test(x.signature_sha256) || typeof x.reason !== "string" || !x.reason.trim()) errors.push("trust root: each revocation is { signature_sha256: <64 hex>, reason: <non-empty text> }");
+    else if (revoked.has(x.signature_sha256)) errors.push("trust root: a signature is revoked twice");
     else revoked.add(x.signature_sha256);
   }
   return { trust: { schema: t.schema ?? null, policy: t.policy ?? null, reviewers, sensitive, revoked, digest }, errors };

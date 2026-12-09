@@ -9,7 +9,7 @@
 // It needs plain Node and git. It writes only to <out dir>, which must not exist yet. It changes nothing in the build.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { MANIFEST } from "../src/route.js";
@@ -33,7 +33,22 @@ export function inlineScripts(html) {
 }
 export const scriptHash = (text) => `sha256-${createHash("sha256").update(text, "utf8").digest("base64")}`;
 
-const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
+/**
+ * R5-16: every file of the built site, refusing anything that could bring in bytes from outside it: a symbolic link
+ * or junction (to a file or a folder), a hard link, a device, a pipe or a socket. Only plain folders and plain files
+ * with one name are packed.
+ */
+export function walk(d) {
+  return readdirSync(d, { withFileTypes: true }).flatMap((e) => {
+    const p = join(d, e.name);
+    const st = lstatSync(p);
+    if (st.isSymbolicLink()) throw new Error(`${p} is a link: a release is packed from plain files only`);
+    if (st.isDirectory()) return walk(p);
+    if (!st.isFile()) throw new Error(`${p} is not a plain file`);
+    if (st.nlink > 1) throw new Error(`${p} has more than one name (a hard link): a release is packed from plain files only`);
+    return [p];
+  });
+}
 
 /** The release id: the commit's date and the first eleven characters of its hash, with -p for a preview. */
 export function releaseIdOf(manifest) {
@@ -56,7 +71,8 @@ export function pack(builtDir, outDir, { target, commit, commitDate, dirty }) {
     const bytes = readFileSync(abs);
     if (path.endsWith(".html")) for (const s of inlineScripts(bytes.toString("utf8"))) hashes.add(scriptHash(s));
     mkdirSync(dirname(join(outDir, path)), { recursive: true });
-    copyFileSync(abs, join(outDir, path));
+    // The bytes written are the bytes hashed: the file is read once.
+    writeFileSync(join(outDir, path), bytes, { flag: "wx" });
     files.push({ path, bytes: bytes.length, sha256: createHash("sha256").update(bytes).digest("hex") });
   }
   const manifest = {

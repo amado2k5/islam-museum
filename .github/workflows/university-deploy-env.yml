@@ -193,10 +193,17 @@ jobs:
         env:
           SHA: ${{ steps.build.outputs.sha }}
           ALLOW_PREVIEW: ${{ inputs.allow_preview }}
+          TRUST_SHA256: ${{ vars.OIE_TRUST_SHA256 }}
         run: |
           set -euo pipefail
-          node workers/university/tools/check-release.mjs pack --expect-commit "$SHA"
           target=$(jq -r .target pack/deploy-manifest.json)
+          # A release must have been built under the trust root the founder pinned (R5-03).
+          if [ "$target" = "release" ]; then
+            if [ -z "$TRUST_SHA256" ]; then echo "::error::A release needs the OIE_TRUST_SHA256 variable, the pin of the trust root."; exit 1; fi
+            node workers/university/tools/check-release.mjs pack --expect-commit "$SHA" --expect-trust "$TRUST_SHA256"
+          else
+            node workers/university/tools/check-release.mjs pack --expect-commit "$SHA"
+          fi
           if [ "$target" = "preview" ] && [ "$ALLOW_PREVIEW" != "true" ]; then
             echo "::error::Build ${{ steps.build.outputs.run_id }} is a preview (unreviewed drafts). Start again with allow_preview ticked to publish it as a labelled preview, or build with target release."
             exit 1
@@ -215,12 +222,19 @@ jobs:
           ACTION: ${{ inputs.action }}
           TARGET: ${{ steps.verify.outputs.target }}
           RUN: ${{ github.run_id }}
+          ALLOW_PREVIEW: ${{ inputs.allow_preview }}
+          TRUST_SHA256: ${{ vars.OIE_TRUST_SHA256 }}
         run: |
           set -euo pipefail
+          trust=()
+          if [ "$TARGET" = "release" ]; then trust=(--expect-trust "$TRUST_SHA256"); fi
+          # Going back to a preview is a publication of a preview: it needs allow_preview too (R5-04).
+          back=()
+          if [ "$ALLOW_PREVIEW" = "true" ]; then back=(--allow-preview); fi
           case "$ACTION" in
-            check)    node workers/university/publish.mjs release  --bucket "$BUCKET" --endpoint "$ENDPOINT" --release pack --target "$TARGET" --run "$RUN" --dry-run | tee publish.log ;;
-            release)  node workers/university/publish.mjs release  --bucket "$BUCKET" --endpoint "$ENDPOINT" --release pack --target "$TARGET" --run "$RUN" | tee publish.log ;;
-            rollback) node workers/university/publish.mjs rollback --bucket "$BUCKET" --endpoint "$ENDPOINT" --run "$RUN" | tee publish.log ;;
+            check)    node workers/university/publish.mjs release  --bucket "$BUCKET" --endpoint "$ENDPOINT" --release pack --target "$TARGET" "${trust[@]}" --run "$RUN" --dry-run | tee publish.log ;;
+            release)  node workers/university/publish.mjs release  --bucket "$BUCKET" --endpoint "$ENDPOINT" --release pack --target "$TARGET" "${trust[@]}" --run "$RUN" | tee publish.log ;;
+            rollback) node workers/university/publish.mjs rollback --bucket "$BUCKET" --endpoint "$ENDPOINT" "${back[@]}" --run "$RUN" | tee publish.log ;;
           esac
           {
             echo "### $ACTION"

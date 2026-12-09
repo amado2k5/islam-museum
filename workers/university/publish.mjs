@@ -4,7 +4,7 @@
 //
 //   node workers/university/publish.mjs status   --bucket <name> --endpoint <url>
 //   node workers/university/publish.mjs release  --bucket <name> --endpoint <url> --release <dir> [--target <release|preview>] [--run <id>] [--dry-run]
-//   node workers/university/publish.mjs rollback --bucket <name> --endpoint <url> [--run <id>] [--dry-run]
+//   node workers/university/publish.mjs rollback --bucket <name> --endpoint <url> [--run <id>] [--allow-preview] [--dry-run]
 //
 // What it may touch: objects under university/ and nothing else. What it never does: delete or overwrite a release.
 // A release folder (university/r/<id>/) is written once; releasing and rolling back change one small file, the pointer.
@@ -13,7 +13,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { CHANNEL_KEY, MANIFEST, PREFIX, RELEASE_ID, contentType, parseChannel, releaseKey } from "./src/route.js";
+import { CHANNEL_KEY, MANIFEST, PREFIX, RELEASE_ID, contentType, parseChannel, readManifest, releaseKey } from "./src/route.js";
 import { checkRelease } from "./tools/check-release.mjs";
 import { releaseIdOf } from "./tools/pack.mjs";
 
@@ -24,10 +24,14 @@ export function nextPointer(old, id, manifest, now, run = null) {
   return { format: "im.university.channel", version: 1, current: id, previous: old ? old.current : null, commit: manifest.commit, target: manifest.target, updatedAt: now, run };
 }
 
-/** The pointer after going back to the release before. There must be one. */
-export function rollbackPointer(old, now, run = null) {
+/**
+ * The pointer after going back to the release before. There must be one. R5-04: going back is a publication like any
+ * other, so going back to a preview needs the same explicit permission as publishing one (`allowPreview`).
+ */
+export function rollbackPointer(old, now, run = null, { allowPreview = false } = {}) {
   if (!old) throw new Error("nothing has been released, so there is nothing to roll back");
   if (!old.previous) throw new Error(`the live release ${old.current} has no release before it to go back to`);
+  if (old.previous.endsWith("-p") && !allowPreview) throw new Error(`the release before is a preview (${old.previous}); rolling back to it needs allow_preview, like publishing one`);
   return { format: "im.university.channel", version: 1, current: old.previous, previous: old.current, commit: old.previous.slice(9).replace(/-p$/, ""), target: old.previous.endsWith("-p") ? "preview" : "release", updatedAt: now, run };
 }
 
@@ -87,8 +91,11 @@ function main() {
   if (action === "status") return;
 
   if (action === "rollback") {
-    const next = rollbackPointer(pointer, now, run);
-    if (read(releaseKey(next.current, MANIFEST)) === null) throw new Error(`release ${next.current} is not in the bucket any more, so the pointer is left where it is`);
+    const next = rollbackPointer(pointer, now, run, { allowPreview: rest.includes("--allow-preview") });
+    const text = read(releaseKey(next.current, MANIFEST));
+    if (text === null) throw new Error(`release ${next.current} is not in the bucket any more, so the pointer is left where it is`);
+    const before = readManifest(text);
+    if (!before || before.target !== next.target) throw new Error(`release ${next.current} has no usable deploy manifest of kind ${next.target}, so the pointer is left where it is`);
     say(`${dry ? "would roll back" : "rolling back"} from ${pointer.current} to ${next.current}`);
     if (!dry) writePointer(next);
     return;
@@ -96,7 +103,8 @@ function main() {
 
   const dir = resolve(opt("release") ?? "");
   const expectTarget = opt("target") ?? null;
-  const { manifest, problems } = checkRelease(dir, { expectTarget });
+  const expectTrust = opt("expect-trust") ?? null;
+  const { manifest, problems } = checkRelease(dir, { expectTarget, expectTrust });
   if (problems.length) fail(problems);
   const manifestText = readFileSync(join(dir, MANIFEST), "utf8");
   const id = releaseIdOf(manifest);
@@ -121,7 +129,9 @@ function main() {
     // Read the whole release back and check it against its manifest, before anything points at it.
     const back = mkdtempSync(join(tmpdir(), "im-university-verify-"));
     aws(["s3", "cp", s3(releaseKey(id, "")), back, "--recursive", "--only-show-errors"], { stdio: "inherit" });
-    const again = checkRelease(back, { expectTarget, expectCommit: manifest.commit });
+    const again = checkRelease(back, { expectTarget, expectCommit: manifest.commit, expectTrust });
+    // The bucket's copy must be this manifest, byte for byte, not merely a manifest that agrees with itself.
+    if (readFileSync(join(back, MANIFEST), "utf8") !== manifestText) again.problems.push("the bucket's deploy manifest is not the one that was uploaded");
     rmSync(back, { recursive: true, force: true });
     if (again.problems.length) fail(again.problems);
     say(`the bucket's copy of ${id} matches its manifest`);
