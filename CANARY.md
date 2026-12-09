@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Akroinon (740, the Umayyad army and Leo III's Byzantines), al-Atharib (1130, Zengid forces and Joscelin's Crusaders), al-Baida (874, the Tulunid and Abbasid armies) and al-Fule (1183, Saladin's Ayyubids and Baldwin IV's Crusaders).
 - Four event pages from the records' own sides and dates: al-Khader (1936, Palestinians and the British Empire), al-Lith (1803, the Al Mutahmi emirate and the Ottomans), the Wathbah uprising (1948, Iraqi protesters and the Iraqi government) and the Abaza uprisings (1833-1844, the rebels and Mahmud II's authorities).
 - Four event pages from the records' own sides and dates: the attack on Jeddah (1541, the Portuguese and the Ottoman garrison), the attack on al-Balat (1233, al-Rashid ibn al-Mamun's forces and the garrison), the assault on Alaro castle (1285, Aragon and Majorca) and the Acehnese-Portuguese conflicts (1519-1639).
 - **Eight exact phrases of the mushaf are counted in Islam in Numbers.** “O people”, “praise belongs to God”, “glory be to God”, the thirty-onefold refrain of al-Rahman, “a straight path”, “a painful punishment”, “Forgiving, Merciful” and “the Mighty, the Wise” are counted only as consecutive words written exactly in that form over the frozen Tanzil text. Where the same sequence also occurs with an attached particle on its first word, the plate keeps the exact count primary and shows the broader total as a variant.
