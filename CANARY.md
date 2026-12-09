@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Changed
+- Completed the truncated Spanish label of Hassan's satire of Abu Sufyan ibn al-Harith (the ellipsis that held it back last train), and added its page together with three more Hassan pages: 'Wa-Ghibna fa-Lam Nashhad', the wafir satire of Banu Abid, and 'Sail Quraysh wa-Ahlafaha'.
 - Three place pages rewritten from their sources: Gibraltar (the strait and Jabal Tariq, and al-Maqqari's Alexander account with its twin causeways), Muscat (the Omani capital and Yaqut's entries, with the correct 'Kisra Anushirwan' and 'Bab al-Abwab') and Gelibolu (its iDAI gazetteer record).
 - Four place pages rewritten from their sources: Yanbu (the Red Sea port and Yaqut's entries on Wadi Yanbu, Yalil and Jabal Yanbu), Safad (the Frankish fortress, Saladin, al-Mu'azzam Isa and the Mamluk province, plus Yaqut's description), Tokat and Manisa (their iDAI gazetteer records).
 - Two place pages rewritten from their sources: Khiwan (the fortress and its two pools, Yaqut's geography and the idol Yaghuth kept there) and Sarajevo (the Ottoman foundation and the Gazi Husrev-beg Mosque, with the iDAI gazetteer record).
