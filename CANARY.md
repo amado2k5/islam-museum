@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Rovine (1394, Mircea the Elder against Bayezid I), the Ramganga (1020, Mahmud of Ghazna's Indian campaigns), Trancoso (1140, a Portuguese-Almoravid clash) and Nakhiduri (1599, an Ottoman-Georgian clash).
 - Four event pages: Herat (1729, Nader over the Abdalis), Sari Bair (1915, the fiercest Gallipoli fighting), Tednest (1514, the Saadians over the Portuguese near Marrakesh) and the Safavid capture of Tabriz (1603, Shah Abbas retaking the city). Herat and Tednest cite Wikidata because the record's listed Ibn al-Athir/Ibn Khaldun sources predate the events.
 - Four event pages: Bolnisi (1228, Jalal al-Din Khwarazmshah over Georgia), the capture of Muscat (1581, Mir Ali Beg's raid on the Portuguese garrison), Jaffa (1917, the British capture) and Lesbos (1912, the Greek capture).
 - Four event pages: the siege of Bamyan (1221, Chinggis Khan's destruction after his grandson's death), Sirp Sindigi (1364, the Ottomans' first major victory in Europe), Otonete (1446, Skanderbeg against Murad II's army) and Anjar (1623, Fakhr al-Din II over the Damascus governor's army).
