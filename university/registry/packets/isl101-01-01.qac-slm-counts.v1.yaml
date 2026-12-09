@@ -1,0 +1,244 @@
+# Evidence packet for one claim of lesson ISL101-01-01 (fifth independent review, section B3.2), as a real draft.
+# Nothing here is approved. Missing bytes are stated with their reason, never filled with an invented digest.
+# Check it: node tools/registry.mjs check registry/packets/isl101-01-01.qac-slm-counts.v1.yaml
+schema_version: 1
+packet_id: packet.isl101-01-01.qac-slm-counts.v1
+synthetic_test_fixture: false
+status: draft
+title: "Quranic Arabic Corpus counts for the root s-l-m, form IV (lesson ISL101-01-01)"
+lesson:
+  lesson_id: ISL101-01-01
+  revision:
+    state: present
+    path: curriculum/courses/ISL101/lessons/01-01.en.md
+    sha256_lf: 9f904551813d79c8a6968e4777c958378025ee8c5045205448e05e021c4edb37
+    length_lf: 36585
+notes:
+  - "The lesson revision above is the file on main on 9 December 2026. If the lesson changes, the validator reports this packet as bound to an older revision until it is re-recorded."
+  - "The version 0.4 morphology file is offered only after a contact e-mail address is entered on the corpus download page. An agent may not submit personal data, so the file was not acquired: the founder, or someone the founder names, acquires it, stores it under registry/objects/<sha256>, records the digest here and runs tools/registry-recount-qac.mjs."
+  - "The English claim is an original description of two published counts. It quotes no verse and no dictionary text, and it is not a translation."
+
+works:
+  - id: work.qac
+    title: "Quranic Arabic Corpus: morphological annotation and Quran dictionary"
+    languages: [ar, en]
+    responsible: { kind: project, name: "Quranic Arabic Corpus project (University of Leeds)" }
+    authorship_uncertainty: "Attributed to the project. The individual annotators of these entries are not established here."
+    type: annotated_corpus_dictionary
+    discovery_urls:
+      - https://corpus.quran.com/qurandictionary.jsp?q=slm
+      - https://corpus.quran.com/documentation/
+    original_public_domain:
+      status: not_claimed
+      basis: "A modern annotation project. No public-domain status is claimed; the project's own licence statement governs."
+    related_works: []
+
+editions:
+  - id: edition.qac.dictionary.live-2026-12-09
+    work_id: work.qac
+    version: "live dictionary page, release not stated on the page"
+    version_kind: live_web_page
+    editors: []
+    publisher: "Quranic Arabic Corpus project"
+    language: en
+    acquisition: { url: "https://corpus.quran.com/qurandictionary.jsp?q=slm", date: "2026-12-09", mode: consulted_online }
+    source_format: live_web_dictionary
+    candidate: { url: "https://corpus.quran.com/download/default.jsp", version: "morphology 0.4", equivalence_verified: false }
+    artifact:
+      state: missing
+      missing_reason: "The live page was read online and not saved as bytes. A saved copy of a mutable page would not identify the underlying release, and republishing the page is not authorised by any record here."
+    provenance: "Read on 9 December 2026 by the fifth independent review and again by the registry agent (web fetch). Both readings report the same two counts."
+    completeness: "Only the displayed counts for the root s-l-m were inspected; the full dataset was not collated."
+    transcription_status: born_digital
+  - id: edition.qac.morphology-0-4
+    work_id: work.qac
+    version: "Quranic Arabic Corpus morphology, version 0.4"
+    version_kind: identified_release
+    editors: []
+    publisher: "Quranic Arabic Corpus project"
+    language: ar
+    acquisition: { url: "https://corpus.quran.com/download/default.jsp", date: "2026-12-09", mode: consulted_online }
+    source_format: dataset_text
+    artifact:
+      state: missing
+      missing_reason: "Not acquired: the download page asks for a contact e-mail address first, which an agent may not submit. Its SHA-256 is recorded only after someone acquires the file."
+    provenance: "Download page read on 9 December 2026. The page offers version 0.4 under the GNU licence after an e-mail address is entered."
+    completeness: "Not acquired."
+    transcription_status: born_digital
+
+locators:
+  - id: locator.qac.slm.form4-counts
+    edition_id: edition.qac.dictionary.live-2026-12-09
+    target: { kind: entry, query: "q=slm", entry: "Root s-l-m: the form IV verb and form IV verbal noun lines of the dictionary entry, with their occurrence counts" }
+    numbering_system: "corpus dictionary occurrence counts, by lemma, inflected forms included"
+    method: "The exact root URL and the labelled lines of the dictionary entry."
+    canonical_reference: false
+    canonical_text: { rendered: false, origin: none }
+    observed:
+      - { label: "form IV verb (aslama)", value: 22, observed_on: "2026-12-09", observed_by: independent_ai_review }
+      - { label: "form IV verbal noun (islam)", value: 8, observed_on: "2026-12-09", observed_by: independent_ai_review }
+      - { label: "form IV verb (aslama)", value: 22, observed_on: "2026-12-09", observed_by: ai_agent }
+      - { label: "form IV verbal noun (islam)", value: 8, observed_on: "2026-12-09", observed_by: ai_agent }
+    verification:
+      state: pending
+      method: "Recount from the acquired morphology file with tools/registry-recount-qac.mjs (counts by lemma for ROOT:slm), then record against_sha256 and result_sha256."
+  - id: locator.qac.morphology-0-4.slm
+    edition_id: edition.qac.morphology-0-4
+    target: { kind: dataset_query, query: "STEM segments with ROOT:slm, counted by word position and grouped by lemma", description: "The form IV verb lemma and the form IV verbal noun lemma of the root s-l-m" }
+    numbering_system: "corpus locations (sura:verse:word:segment)"
+    method: "node tools/registry-recount-qac.mjs <file>"
+    canonical_reference: false
+    canonical_text: { rendered: false, origin: none }
+    verification:
+      state: pending
+      method: "Not run: the file is not acquired."
+
+translations:
+  - id: translation.qac.slm.none
+    state: not_applicable
+    reason: "The claim is an original English description of published counts. It translates no Arabic quotation or verse."
+
+rights:
+  - id: rights.qac.dictionary.live
+    applies_to: { type: edition, id: edition.qac.dictionary.live-2026-12-09 }
+    scope: text
+    licence: { identifier: GPL, version_stated: false, url: "https://corpus.quran.com/license.jsp" }
+    evidence:
+      url: https://corpus.quran.com/download/default.jsp
+      date: "2026-12-09"
+      copy:
+        state: missing
+        missing_reason: "The licence and download pages were read online; no copy of them was kept, so there is no digest to record."
+    jurisdiction: "worldwide assessment pending"
+    requirements:
+      local_hosting: pending
+      adaptation: pending
+      commercial: not_determined
+      attribution: "Quranic Arabic Corpus, root s-l-m dictionary entry, with a link to the corpus site."
+      share_alike: pending
+    allowed_use: "An original factual paraphrase of the counts, with a citation and link, for private review."
+    not_authorised: "Copying or republishing the dictionary page's HTML; mirroring or altering the dataset."
+    status: pending
+    notes: "The site states that the morphological data is under the GNU General Public License; the download page does not name a version. Whether that licence reaches the live dictionary pages, and its exact conditions, are for the rights reviewer and the founder (decision F6)."
+  - id: rights.qac.morphology-0-4
+    applies_to: { type: edition, id: edition.qac.morphology-0-4 }
+    scope: dataset
+    licence: { identifier: GPL, version_stated: false, url: "https://corpus.quran.com/license.jsp" }
+    evidence:
+      url: https://corpus.quran.com/download/default.jsp
+      date: "2026-12-09"
+      copy:
+        state: missing
+        missing_reason: "The file, and the notice it carries, are not acquired."
+    jurisdiction: "worldwide assessment pending"
+    requirements:
+      local_hosting: pending
+      adaptation: pending
+      commercial: not_determined
+      attribution: "Quranic Arabic Corpus, with a link to the corpus site, as the corpus asks."
+      share_alike: pending
+    allowed_use: "Local recount for research, if the notice in the acquired file allows it."
+    not_authorised: "Redistribution or modification of the dataset."
+    status: pending
+
+evidence:
+  - id: evidence.qac.slm.counts.v1
+    locator_ids: [locator.qac.slm.form4-counts]
+    type: factual_observation
+    language: en
+    extract: { kind: none }
+    fidelity_check: "The two labelled counts were read on the live page by two separate AI readings on the same day; no bytes were collated."
+    independence:
+      depends_on_evidence_ids: []
+      note: "One source: the corpus's own annotation. No independent witness is claimed."
+    uncertainty: "The counts depend on the corpus's annotation and on the unstated release behind the live page."
+  - id: evidence.qac.slm.recount-0-4
+    locator_ids: [locator.qac.morphology-0-4.slm]
+    type: factual_observation
+    language: en
+    extract: { kind: none }
+    fidelity_check: "Pending: the recount has not been run."
+    independence:
+      depends_on_evidence_ids: []
+      note: "Same work as evidence.qac.slm.counts.v1, so the validator never counts the two as independent witnesses."
+    uncertainty: "Whether version 0.4 is the release behind the live page is not established."
+
+claims:
+  - id: claim.isl101-01-01.qac-slm-counts.en.v1
+    text: "In the Quranic Arabic Corpus dictionary's annotation of the root s-l-m, 22 occurrences are listed as the form-IV verb and eight as the form-IV verbal noun."
+    lesson:
+      lesson_id: ISL101-01-01
+      revision:
+        state: present
+        path: curriculum/courses/ISL101/lessons/01-01.en.md
+        sha256_lf: 9f904551813d79c8a6968e4777c958378025ee8c5045205448e05e021c4edb37
+        length_lf: 36585
+    language: en
+    locale_status: original
+    class: attributed_corpus_observation
+    risk: medium
+    evidence_links:
+      - evidence_id: evidence.qac.slm.counts.v1
+        relation: supports
+        rationale: "The two labelled dictionary counts directly support this bounded statement, once the bytes behind them are identified."
+      - evidence_id: evidence.qac.slm.recount-0-4
+        relation: context
+        rationale: "The local recount that would identify the bytes; not yet run."
+    independent_witnesses_required: 1
+    translation_ids: [translation.qac.slm.none]
+    limitations:
+      - "Counts are annotation-dependent and say nothing about all historical Arabic usage."
+      - "A shared root does not establish one identical translation in every context."
+      - "The release behind the live dictionary is not identified with exact bytes."
+      - "The lesson states these two counts inside a longer sentence that also gives participle counts; this claim covers only the two counts, as the fifth review proposes."
+    disposition: pending
+    author: "AI draft (Claude Opus 5.5), from the wording proposed by the fifth independent review, 2026-12-09"
+    status: draft
+
+activities:
+  - id: activity.isl101-01-01.evidence-explorer.v1
+    lesson:
+      lesson_id: ISL101-01-01
+      revision:
+        state: present
+        path: curriculum/courses/ISL101/lessons/01-01.en.md
+        sha256_lf: 9f904551813d79c8a6968e4777c958378025ee8c5045205448e05e021c4edb37
+        length_lf: 36585
+    locale: en
+    outcome_ids: [ISL101.O2, ISL101.O7]
+    required:
+      claim_ids: [claim.isl101-01-01.qac-slm-counts.en.v1]
+      evidence_ids: [evidence.qac.slm.counts.v1]
+      rights_ids: [rights.qac.dictionary.live]
+      asset_ids: []
+    optional:
+      claim_ids: []
+      evidence_ids: [evidence.qac.slm.recount-0-4]
+      rights_ids: [rights.qac.morphology-0-4]
+      asset_ids: []
+    assessment:
+      state: missing
+      missing_reason: "No unseen item tests this claim yet. The pilot's item bank (fifth review, B2.3) is a separate workstream."
+    duration_minutes: 12
+    offline_required: true
+    accessible_alternative: "An equivalent text table of the two counts, with keyboard-operated evidence links."
+    status: draft
+    notes:
+      - "Outcomes: ISL101.O2 (what a source type does and does not establish) and ISL101.O7 (attribute a claim). The review's draft named O2, O3 and O4; O3 (references) and O4 (disciplines) are not what this activity practises."
+
+assets: []
+reviews: []
+
+machine_checks:
+  - id: check.qac.slm.fifth-review
+    subject_id: locator.qac.slm.form4-counts
+    by: ai_model
+    model: "ChatGPT (fifth independent review)"
+    date: "2026-12-09"
+    finding: "The live dictionary lists 22 form IV verb and 8 form IV verbal noun occurrences for s-l-m, among 140 occurrences in 16 derived forms."
+  - id: check.qac.slm.registry-agent
+    subject_id: locator.qac.slm.form4-counts
+    by: ai_model
+    model: "Claude Opus 5.5 (registry agent, web fetch)"
+    date: "2026-12-09"
+    finding: "Read again: 140 occurrences in 16 derived forms, summing to 140; form IV verb 22; form IV verbal noun 8. Not a review and not a collation of bytes."
