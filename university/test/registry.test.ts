@@ -94,7 +94,7 @@ const key = (id: string): Key => { const k = crypto.generateKeyPairSync("ed25519
 const SUBJ = key("test-subject"), PED = key("test-pedagogy"), RIGHTS = key("test-rights");
 const enrol = (k: Key, roles: string[]) => ({ id: k.id, person: `p-${k.id}`, name: `Test ${k.id}`, roles, courses: ["*"], public_key: k.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" });
 const TRUST = (() => {
-  const { trust, errors } = parseTrust(Buffer.from(stringify({ schema: 2, policy: 1, reviewers: [enrol(SUBJ, ["subject"]), enrol(PED, ["pedagogy"]), enrol(RIGHTS, ["rights"])], revoked: [], two_subject_reviews: [] })));
+  const { trust, errors } = parseTrust(Buffer.from(stringify({ schema: 3, epoch: 1, policy: 1, reviewers: [enrol(SUBJ, ["subject"]), enrol(PED, ["pedagogy"]), enrol(RIGHTS, ["rights"])], revoked: [], two_subject_reviews: [] })));
   if (errors.length) throw new Error(errors.join("; "));
   return trust;
 })();
