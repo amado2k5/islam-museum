@@ -372,7 +372,7 @@ function reteOf(size: number): Pattern {
 // Brass that has been under the sea
 
 /** The light that polished metal gives back: the bright surface overhead, the blue of the water round, the sand below. */
-function surroundings(m: Medium): V3 {
+export function surroundings(m: Medium): V3 {
   const depth = max(positionWorld.y.negate(), 0) as unknown as F;
   const day = daylight(m, depth);
   const above = mix(m.skyZenith, m.skyHorizon, 0.4).mul(2.2).mul(day).mul(0.5) as unknown as V3;

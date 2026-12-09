@@ -19,6 +19,11 @@ describe("museumBase", () => {
     expect(museumBase("games.islam.museum")).toBe("https://islam.museum");
     expect(museumBase("localhost")).toBe("https://islam.museum");
   });
+
+  it("belongs the UAT copy of DIVE to the UAT museum, and DIVE's own host to the museum", () => {
+    expect(museumBase("uat-dive.islam.museum")).toBe("https://uat.islam.museum");
+    expect(museumBase("dive.islam.museum")).toBe("https://islam.museum");
+  });
 });
 
 describe("browserLangs", () => {

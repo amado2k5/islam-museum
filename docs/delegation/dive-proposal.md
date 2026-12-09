@@ -1,10 +1,10 @@
 # Proposal: DIVE, an underwater world of the museum's knowledge graph
 
-Status: **the build was ordered by the founder in chat on 8 December 2026** (the hand-off and the directives quoted in `docs/gaming/dive/README.md`, section 1); under `docs/ai-change-gates.md` that instruction is the approval for the work in section 2. **The items of section 4 are not approved and wait for him.** Nothing is merged, registered, released or deployed. Written 8 December 2026 by Claude Code (claude-fable-5-2).
+Status: **the build was ordered by the founder in chat on 8 December 2026** (the hand-off and the directives quoted in `docs/gaming/dive/README.md`, section 1); under `docs/ai-change-gates.md` that instruction is the approval for the work in section 2. **The items of section 4 are not approved and wait for him.** Nothing is merged, released or deployed, and nothing is configured in Cloudflare. Written 8 December 2026 by Claude Code (claude-fable-5-2); revised the same day after the founder's further instructions (section 2a).
 
 ## 1. What DIVE is
 
-A browser-native world in which the records of the museum's graph stand in a sea that a visitor swims through, to be served at `games.islam.museum/dive/` and `dive.islam.museum`. It is one of the games (`gaming/**`), built, tested and released apart from the website (founder rule, 25 November 2026). It is static: the world is compiled from the graph at build time, nothing calls a model or a server per visitor, and every card links to the record's own page in the museum.
+A browser-native world in which the records of the museum's graph stand in a sea that a visitor swims through, to be served at `dive.islam.museum`. It is an immersive experience and not one of the games (founder, 8 December 2026): its code lives in the gaming workspace (`gaming/games/dive/`) and shares two of its packages, and it is built, tested, released and hosted apart from both the website and the games. It is static: the world is compiled from the graph at build time, nothing calls a model or a server per visitor, and every card links to the record's own page in the museum.
 
 ## 2. Scope of the work the founder ordered
 
@@ -15,9 +15,28 @@ A browser-native world in which the records of the museum's graph stand in a sea
 | `gaming/package.json` | The `dive:compile` script and DIVE's strings in the `strings` check |
 | `docs/gaming/dive/**`, `docs/gaming/evidence/dive/**`, `docs/delegation/dive-proposal.md` | The continuity record, the evidence and this proposal |
 
-Not touched: `site/`, `data/`, `content/`, `schema/`, root `i18n/`, any workflow, any Worker, the validator, the no-go files of `docs/ai-change-gates.md`.
+Not touched: `data/`, `content/`, `schema/`, the validator, the games' registry and release, the no-go files of `docs/ai-change-gates.md`.
 
 Every commit so far is a work-in-progress checkpoint on the branch `gaming/dive-claude-fable-5-2`; no pull request is open.
+
+## 2a. Added by the founder's instructions of 8 December 2026
+
+In chat, in his words: "pleas create a separate build and deployment workflow for the dive and did you configure it in cloudflare as dive.islam.museum, also did you make the changes to add it on the landing page"; "i dont want dive to be added as a game, it is an immersive experience, and it does not need to be added under games browser or under play or under games"; a concept picture of the banner for the landing page; "think of highlights and a small animation when the user hovers over the banner"; "show some konooz in the distance on the ocean floor in the banner with colorful reflective jeewllery" "and beside them books in gold cover". Under `docs/ai-change-gates.md` these are the approval for the following, and for nothing wider:
+
+| Paths | Intent |
+|---|---|
+| `.github/workflows/dive-build.yml`, `dive-deploy-env.yml`, `dive-deploy-uat.yml`, `dive-deploy.yml`, `dive-media.yml` | DIVE's own build, its deploys to UAT and production and its media upload. Written after the games' workflows and sharing none of them. Only the founder starts a deploy or an upload |
+| `workers/dive/**` | DIVE's host Worker (`islam-museum-dive`, `islam-museum-dive-uat`), its configuration naming `dive.islam.museum` and `uat-dive.islam.museum`, its publisher and their tests. **Written, never deployed** |
+| `gaming/games/dive/tools/{build.ts,check-release.mjs,local-host.ts,release-smoke.ts}`, four scripts in `gaming/package.json` | The release build and its checks on the local host |
+| `gaming/games/dive/src/view/court/hoard.ts` and its place in `main.ts` | The treasure and the gilt books he asked for, built into DIVE so that the banner's picture is a photograph of the place and not a painting |
+| `site/src/components/DiveFront.astro`, `dive-front.css`, an import, a switch and one line in `Landing.astro`, a `dive:` block in the seven `i18n/*.yaml` | The banner on the landing page, in seven languages, **switched off** until DIVE's host is live. It is in no layout: when it is on, only the seven landing pages change |
+| `site/public/_headers` (one host added to `img-src`), `workers/site/wrangler.production.toml` (one pair added to the UAT host swap) | So that the banner's picture loads from DIVE's host, and the UAT museum points at the UAT copy of DIVE |
+| `.github/workflows/games-build.yml` (DIVE's two folders left out), `validate.yml` and `build.yml` (DIVE's Worker and workflows added to the ignored paths) | So that a change to DIVE alone starts DIVE's build and neither the games' nor the website's |
+| `scripts/games-separation.test.ts`, `workers/games/test/separation.test.mjs`, `workers/site/test/route.test.mjs`, `workers/dive/test/separation.test.mjs`, `workers/dive/test/spacing.test.mjs` | The walls between the website, the games and DIVE, extended to DIVE. No existing assertion was removed or loosened; the games' build list is pinned to its new exact form |
+| `gaming/packages/platform/src/host.ts` and its test | `uat-dive.islam.museum` belongs to the UAT museum, as `uat-games.islam.museum` does |
+| `.claude/settings.json` | Three more denials: DIVE's publisher and DIVE's media workflow, beside the website's and the games'. A strengthening only |
+
+Not done and not an agent's to do: any deploy, any upload, any change in Cloudflare. `docs/gaming/dive/release-and-deploy.md` has the founder's steps.
 
 ## 3. What DIVE holds itself to
 
@@ -31,16 +50,16 @@ Every commit so far is a work-in-progress checkpoint on the branch `gaming/dive-
 
 | # | Decision | Why it is his |
 |---|---|---|
-| 1 | Whether DIVE's pull request is `submission-impacting` | A new game, a new hostname and (last) a box on the landing page could bear on the filed DPGA and UNESCO texts; the label is his |
-| 2 | A third media kind, `dive`, in `games-media.yml` and its publisher, then the upload of the pack (341 files, 168.0 MB, 341 bucket writes for each environment, once) | A new media kind and every upload are his (hard block of 28 November 2026). The exact steps are in `gaming/art/dive/README.md`. Without the pack a release shows the sea and the court and no reef |
-| 3 | Registration of DIVE in the games' build with status `prototype`, and its first release | Release status is his |
-| 4 | The `dive.islam.museum` route and DNS | Cloudflare is his |
-| 5 | The full-width "Dive into Islam" box on the landing page above the ten doors | It changes a file baked into every landing page; it is done last and only on his word |
+| 1 | Whether DIVE's pull request is `submission-impacting` | A new hostname and a banner on the landing page could bear on the filed DPGA and UNESCO texts; the label is his |
+| 2 | The upload of the media pack through "Upload DIVE's media" (343 files, 168.2 MB, 343 bucket writes for each environment, once) | Every upload is his (hard block of 28 November 2026). The steps are in `docs/gaming/dive/release-and-deploy.md`. Without the pack a release shows the sea and the court and no reef |
+| 3 | DIVE's first release to UAT and to production, and when it stops being a prototype (both hosts answer `Disallow: /` until he says otherwise) | Every deploy and the release status are his |
+| 4 | `dive.islam.museum` and `uat-dive.islam.museum` in Cloudflare | They are created by his first deploy to each environment, from the Worker's configuration; nothing is created before |
+| 5 | When the banner is switched on (`DIVE_IS_LIVE` in `site/src/components/Landing.astro`, off in this change) | It must follow DIVE's own production release, or the museum's front page offers a door to an address that does not answer. The website's deploy is his |
 | 6 | His judgement of the pictures | The directive of 8 December 2026 says that silence is not approval |
 
 ## 5. Costs and risks
 
 - Money: none spent. No paid service, no purchased asset.
-- Hosting: the pack adds 168.0 MB to each environment's bucket under `games/media/dive/` and 341 writes once per environment; a release of the game adds code only.
-- Reversibility: the game is confined to its own folders and is not registered; removing it removes nothing else. An uploaded pack can be left unused.
+- Hosting: one more Worker per environment and one folder, `dive/`, in each bucket. The pack adds 168.2 MB and 343 writes once per environment. A release adds about 1,345 writes and 53 MB each time (nearly all of it the compiled ocean; a release is never deleted), and production releases are spaced an hour apart. A first visit asks the host for about 230 files. The figures are of 8 December 2026 (`docs/gaming/dive/release-and-deploy.md`, section 5).
+- Reversibility: DIVE is confined to its own folders, Worker and bucket folder; removing it removes nothing else. A release can be rolled back by moving a pointer. The banner is one component placed by one line of the landing page.
 - Open weaknesses are listed, with the pictures, in `docs/gaming/dive/visual-comparison-2026-12-08.md`.

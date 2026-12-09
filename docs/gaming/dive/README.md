@@ -1,10 +1,10 @@
 # DIVE: continuity record
 
-DIVE is a browser-native underwater world of the museum's knowledge graph: the records of the graph stand in a sea that a visitor swims through. It is to be served at `games.islam.museum/dive/` and `dive.islam.museum`.
+DIVE is a browser-native underwater world of the museum's knowledge graph: the records of the graph stand in a sea that a visitor swims through. It is an immersive experience with a host of its own, `dive.islam.museum` (UAT: `uat-dive.islam.museum`), and it is not one of the games: it is not in the games' registry, not on the games page and not under `games.islam.museum` (founder's instructions, 8 December 2026).
 
 This file is where a new session starts. It says what exists, how to run it, what the founder asked for, what is done, what is owed and what only the founder may do. It is kept current by whoever works on DIVE; every figure in it carries its date.
 
-**State on 8 December 2026:** an unregistered prototype on the branch `gaming/dive-claude-fable-5-2`. It is not in the games' build list, not released, not deployed, and no pull request is open. It runs on the local development host only.
+**State on 8 December 2026:** a prototype on the branch `gaming/dive-claude-fable-5-2`. It has a release build, a host Worker and five workflows of its own, all proven on the local host only (`release-and-deploy.md`). Nothing is deployed, nothing is configured in Cloudflare, the media pack is not uploaded, and no pull request is open.
 
 ## 1. What the founder asked for
 
@@ -12,7 +12,8 @@ This file is where a new session starts. It says what exists, how to run it, wha
 2. The diver: "diver character can be male adult, female adult, boy , girl, but all wearing modest full scooba gear and no body revealing clothes".
 3. The first critique of the pictures: not acceptable as final quality; a dedicated object-detail and landmark-detail pass with before and after; "If something only looks acceptable from far away, it is not finished".
 4. **The governing instruction: the "Fundamental environmental quality correction and AAA vertical slice directive"** (twenty-four sections, 8 December 2026). In his words: "You are currently rendering objects inside an underwater environment. I want you to create an underwater WORLD." and "I would rather have one magnificent coral reef and one breathtaking architectural landmark than twenty visually mediocre environments. Establish a production-quality vertical slice before expanding the world further." The slice must hold a convincing surface from below, sunlight in the water, real geology, a rich coral ecosystem, several species of marine life with true anatomy and behaviour, natural motion, photographic materials, underwater optics, one Islamic architectural landmark, one explorable historical artifact, real connections to the museum's records and spatial sound. Earlier pictures are "early blockout and diagnostic quality only"; silence about a picture is not approval. Professional, licence-verified assets are "a current requirement". Evidence comes only from the running application, at three distances, with before and after from matching viewpoints, and with independent review that names concrete deficiencies and gives no scores.
-5. Older, still owed, last: a full-width "Dive into Islam" box on the museum's landing page above the ten doors, in seven languages.
+5. A banner on the museum's landing page that takes the visitor to DIVE, in seven languages (first asked as a full-width "Dive into Islam" box; on 8 December 2026 he sent the concept: a gold line "A new immersive experience", the title "Dive in.", a short lede and a button "Start your dive", dark at the reading side with the sea at the other, between the Grand Tour and the doors). Then: "think of highlights and a small animation when the user hovers over the banner", and "show some konooz in the distance on the ocean floor in the banner with colorful reflective jeewllery" "and beside them books in gold cover".
+6. 8 December 2026: "pleas create a separate build and deployment workflow for the dive" and its configuration as `dive.islam.museum`; and "i dont want dive to be added as a game, it is an immersive experience, and it does not need to be added under games browser or under play or under games".
 
 ## 2. Rules that bind this work
 
@@ -36,10 +37,12 @@ All commands from `gaming/`.
 | DIVE's tests (75 on 8 December 2026: data, life, court, reef, diver) | `npx vitest run games/dive` |
 | The whole games suite | `npm test` |
 | The strings in seven languages | `npm run strings` |
+| The release: build, check, serve on the local host, open in Chrome | `npm run dive:build`, `npm run dive:check`, `npm run dive:serve`, `npm run dive:smoke` (`release-and-deploy.md`) |
+| The host Worker's and the publisher's tests (from the repository's root) | `node --test workers/dive/test/*.test.mjs` |
 | Pictures of the running page | `npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high\|ultra\|balanced\|mobile] [--w px] [--h px] [--pose "name=x,y,z,yawDeg,pitchDeg;..."] [--seq N:ms] [--fps] [--hud] [--query "..."]` |
 | A recording and measurement of the page's own sound | `npx tsx --tsconfig tsconfig.json games/dive/tools/hear.ts <out dir> [--seconds 14]` |
 
-The page reads these from its address: `q=<tier>`, `t=<seconds>` (frozen time), `lang=<code>`, `comfort`, and `media=off`, `court=off`, `arch=off`, `life=off`, `motes=off`, `hud=off` to leave one thing out.
+The page reads these from its address: `q=<tier>`, `t=<seconds>` (frozen time), `lang=<code>`, `comfort`, and `media=off`, `court=off`, `hoard=off`, `arch=off`, `life=off`, `motes=off`, `hud=off` to leave one thing out.
 
 The camera's yaw: looking along (sin ψ, 0, −cos ψ); 0 is north (−Z), 180° is south (+Z). The tool takes degrees.
 
@@ -52,6 +55,7 @@ The slice is the reef sector due south of the summit (+Z). Depths are metres bel
 | Lagoon floor and sea-grass meadow | z 260 to 330, about 10 m deep | photographed sand with ripples, shell skirt, sea grass in beds, patch reefs sown in fields and crowned with scanned rock, six heads of reef grown up beside the court |
 | **The court** (the landmark) | centre (0, −10.95, 340), turned to face north | a ruined Nasrid court after the Alhambra: four-bay arcade with muqarnas cornice, zellij dado, paving, fallen blocks, grown over |
 | **The astrolabe** (the artifact) | in the court, on its stand | a planispheric astrolabe laid out by true stereographic projection for the latitude of Granada; it opens into mater, plates, rete and rule as the diver comes close. No writing is cut on it |
+| **The hoard** | on the sand before the court, 2.5 m east and 10.5 m south of its middle | two chests, one open and one fallen, with heaps of blank gold coins, cut stones in six colours, strings of pearls, ewers, a bowl, bangles, and gilt-covered books in stacks. It is DIVE's own invention, asked for by the founder for the landing page's banner; it stands for no find and no object in a collection, nothing on it is written, and no book is marked as any book |
 | Reef flat and crest | z 300 to 430 | coral in zones by depth and exposure |
 | Fore-reef, spurs and grooves | z 430 to 525 | radial grooves 3 to 5 m wide; **the passage**: two spans of rock over the groove near (−8.25, −12.4, 464) with open water between them |
 | The wall | z 525 to 580, falling to about 30 m | rock buttresses, sponges, sea whips; the diver's lamp comes on from about 13 m |
@@ -74,7 +78,9 @@ What the directive asked of the slice, and where each stands (8 December 2026, t
 
 Built since the first version of this record: the diver moves as a body in water (inertia, glide) and the seabed, the reef's rocks, the court's masonry, the passage's spans and every coral colony from 0.3 m up are solid (`src/ui/diver.ts`, `src/view/reef/thicket.ts`; tried in the running page, `docs/gaming/evidence/dive/swim-check.json`). A rock or a wall stops the diver; a coral colony is swum over (a diver pressing into one is carried up its side), because a reef top that stopped a swimmer at every coral would be a maze. The fallen column and the loose rubble are not yet solid.
 
-Not built at all yet: the four diver characters, click-to-swim, labels, the inspector and evidence panel, search, settings, the full accessibility pass, registration in the games' build, the release path, the landing-page box.
+The hoard (`src/view/court/hoard.ts`) holds from the distance the banner shows it at. At arm's length it is a first version: the ewers are plain turned shapes, the stones read as cut glass, the covers' tooling is one simple pattern, the chests are plain planks and bands. Two liberties are taken and stated in the code: gold's reflected light is brought part of the way to white (true reflection of this water turns gold silver-blue), and each stone keeps a little of its own colour at depth (true only of ruby's fluorescence).
+
+Not built at all yet: the four diver characters, click-to-swim, labels, the inspector and evidence panel, search, settings, the full accessibility pass.
 
 ## 5. Where the code is (`gaming/games/dive/`)
 
@@ -83,16 +89,18 @@ Not built at all yet: the four diver characters, click-to-swim, labels, the insp
 - `src/view/{optics,sea,waves,surface}.ts`: the water's optics, the wave cascade, caustics, the surface and backdrop.
 - `src/view/{floor,surfaces,media,motes}.ts`: the photographed ground, shared material rules, the media pack loader, what hangs in the water.
 - `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`, `thicket.ts` (the bodies of the coral colonies, for the diver).
-- `src/view/court/`: `court.ts`, `patterns.ts`, `astrolabe.ts`.
+- `src/view/court/`: `court.ts`, `patterns.ts`, `astrolabe.ts`, `hoard.ts`.
 - `src/view/life/`: fish, schools, turtle, manta, jellies and their behaviour.
 - `src/ui/`: `diver.ts` (how the diver moves and what is solid to them), `plaques.ts` (the cards), `sound.ts`, `dive.css`.
 - `i18n/`: seven tables. They are drafted by an AI agent and say so in `_meta`.
 - `test/`: `data`, `life`, `court`, `reef`, `diver`.
-- `tools/`: `compile.ts`, `shot.ts` (pictures, sequences, frame rates, `--swim` to have the diver kick from a viewpoint, `--beside` to go to an animal), `hear.ts`.
+- `tools/`: `compile.ts`, `shot.ts` (pictures, sequences, frame rates, `--swim` to have the diver kick from a viewpoint, `--beside` to go to an animal), `hear.ts`; the release: `build.ts`, `check-release.mjs`, `local-host.ts`, `release-smoke.ts`.
+
+Outside that folder: the host Worker and the publisher (`workers/dive/`), the five workflows (`.github/workflows/dive-*.yml`), the media pack's scripts and manifest (`gaming/art/dive/`), and the landing page's banner (`site/src/components/DiveFront.astro`, `dive-front.css`, the `dive:` block of the seven `i18n/*.yaml`).
 
 ## 6. The media pack
 
-Made by the scripts in `gaming/art/dive/` (its `README.md` has the method, the licence checks and the founder's upload steps); listed with sizes and SHA-256 in `gaming/art/dive/manifest.json`. On 8 December 2026: 20 photographed materials and 14 scanned rocks from Poly Haven, 27 scanned coral skeletons from the Smithsonian's Open Access 3D collection, every one CC0 and verified per asset; 341 files with the pack's index, 168.0 MB.
+Made by the scripts in `gaming/art/dive/` (its `README.md` has the method, the licence checks and the founder's upload steps); listed with sizes and SHA-256 in `gaming/art/dive/manifest.json`. On 8 December 2026: 20 photographed materials and 14 scanned rocks from Poly Haven, 27 scanned coral skeletons from the Smithsonian's Open Access 3D collection, every one CC0 and verified per asset; and the two pictures of the landing page's banner (`front/`), which are photographs of DIVE itself. 343 files with the pack's index, 168.2 MB.
 
 - **The pack exists only on the machine that made it**, in the git-ignored `gaming/media/dive/` of this worktree (758 MB with the originals). If that folder is lost it can be rebuilt from the scripts, but the Smithsonian's public key allows about ten requests an hour, so a rebuild takes hours.
 - One specimen, *Heliopora coerulea*, was still held by that request limit and is neither built nor used.
@@ -115,16 +123,16 @@ Pictures of animals are taken by going to the animal, not to a place: `shot.ts -
 3. The four modest divers; the fallen column and loose rubble made solid; a viewpoint set down by coordinates kept out of rock; the pauses of 90 to 230 ms while reef cells are built during a swim.
 4. The standard of the slice carried to the other six sectors (their landmarks are still the first blockouts).
 5. Labels, inspector and evidence panel, search, settings, accessibility pass.
-6. Registration with status `prototype`, the release path, the games' gates, the `CANARY.md` entry, the pull request.
-7. The landing-page box, last.
+6. The pull request (the release path, the workflows and the banner are written; `release-and-deploy.md` section 7 says what is not proven).
+7. A fallback reef for a visit without the media pack; fewer, larger files for the ocean if releases become frequent.
 
 ## 9. For the founder
 
 Only he can do these, and none is done:
 
-- Upload the media pack (341 files, 168.0 MB; the steps are in `gaming/art/dive/README.md`); it needs a new media kind, `dive`, in `games-media.yml`, which is his to approve.
-- Say whether DIVE's pull request is `submission-impacting` (a new game, a new hostname, a box on the landing page).
-- The `dive.islam.museum` route and every deploy.
+- Every step of `release-and-deploy.md` section 4: the deploys to UAT and production (the first of each creates the Worker, the DNS record and the certificate for `uat-dive.islam.museum` and `dive.islam.museum`), and the upload of the media pack (343 files, 168.2 MB) through DIVE's own workflow, "Upload DIVE's media".
+- Say when the banner is to be switched on. It is written and off (`DIVE_IS_LIVE = false` in `site/src/components/Landing.astro`), so that a website deploy cannot offer a door to DIVE before DIVE's host answers; turning it on is a one-line change, made after DIVE's first production release.
+- Say whether DIVE's pull request is `submission-impacting` (a new hostname, a banner on the landing page).
 - Judge the pictures. Nothing in this record is his approval.
 
 ## 10. Found in the museum's data and reported, not changed

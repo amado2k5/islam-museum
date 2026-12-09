@@ -21,6 +21,7 @@ import { Reef } from "./view/reef/reef";
 import { QUALITY, Stage, type Pose, type Tier } from "./view/stage";
 import { furnish } from "./view/gardens";
 import { Court } from "./view/court/court";
+import { Hoard } from "./view/court/hoard";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
 
@@ -53,6 +54,8 @@ const boot = document.getElementById("boot")!;
 const bootText = document.getElementById("boot-text")!;
 const canvas = document.getElementById("sea") as HTMLCanvasElement;
 /** Where the compiled ocean is served from: beside the page while developing, a snapshot folder in a release. */
+/** where the hoard lies, from the middle of the court (metres east, metres south): on the open sand before the portico */
+const HOARD: readonly [number, number] = [2.5, 10.5];
 const DATA = (import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_DIVE_DATA ?? "./data/generated/";
 
 async function start(): Promise<void> {
@@ -93,6 +96,10 @@ async function start(): Promise<void> {
     stage.scene.add(court.group);
     reef.settle(court.footings(world.seed));
   }
+  // what lies on the sand before it: the hoard, two chests of gold and jewels and, beside them, books bound in gold
+  // (?hoard=off leaves the sand bare)
+  const hoard = courtAt && query.get("hoard") !== "off" ? new Hoard(terrain, stage.medium, { x: courtAt.p[0] + HOARD[0], z: courtAt.p[2] + HOARD[1] }, world.seed) : undefined;
+  if (hoard) stage.scene.add(hoard.group);
   // ---- the words: the museum's records where the diver meets them, and the few controls there are so far
   // (?hud=off leaves the sea alone, for photographs of it)
   const hud = document.getElementById("hud")!;
@@ -192,7 +199,7 @@ async function start(): Promise<void> {
   // The diver is a body in the water (ui/diver.ts): it gathers speed and glides, and the seabed, the rock of the
   // reef, the masonry of the court and the spans of the passage are solid to it.
   const diver = new Diver();
-  const masonry = court?.solids() ?? [];
+  const masonry = [...(court?.solids() ?? []), ...(hoard?.solids() ?? [])];
   const close: Solid[] = [];
   const waters: Waters = {
     floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9),
@@ -300,7 +307,7 @@ async function start(): Promise<void> {
       }
       return null;
     },
-    info: () => ({ ...stage.info(), lang, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
+    info: () => ({ ...stage.info(), lang, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   stage.renderer.setAnimationLoop((now: number) => {
     frame(now);

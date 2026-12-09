@@ -65,7 +65,11 @@
     "platform:save": "tsx --tsconfig tsconfig.json tools/platform-save.ts",
     "platform:gate": "tsx --tsconfig tsconfig.json tools/platform-gate.ts",
     "lamp:records": "tsx --tsconfig tsconfig.json games/lamp/tools/build-records.ts",
-    "dive:compile": "tsx --tsconfig tsconfig.json games/dive/tools/compile.ts"
+    "dive:compile": "tsx --tsconfig tsconfig.json games/dive/tools/compile.ts",
+    "dive:build": "tsx --tsconfig tsconfig.json games/dive/tools/build.ts",
+    "dive:check": "node games/dive/tools/check-release.mjs dist/dive",
+    "dive:serve": "tsx --tsconfig tsconfig.json games/dive/tools/local-host.ts",
+    "dive:smoke": "tsx --tsconfig tsconfig.json games/dive/tools/release-smoke.ts"
   },
   "dependencies": {
     "@babylonjs/core": "9.37.2",

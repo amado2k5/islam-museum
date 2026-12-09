@@ -1,6 +1,6 @@
 # DIVE media pack
 
-The local, licence-verified media for DIVE's underwater world: photographic PBR ground and rock materials, scanned rocks and real coral skeletons. Everything in it is CC0 and comes from two sources. The pack is **never committed**: it lives under `gaming/media/dive/` (git-ignored), and reaches the games host only through the founder's own media upload. What is in git is this folder: the scripts, `sources.json` (where each asset came from, its licence evidence and the checksum of every original) and `manifest.json` (every pack file with size and SHA-256).
+The local, licence-verified media for DIVE's underwater world: photographic PBR ground and rock materials, scanned rocks and real coral skeletons. Everything in it is CC0 and comes from two sources. The pack is **never committed**: it lives under `gaming/media/dive/` (git-ignored), and reaches DIVE's host (`dive.islam.museum`) only through the founder's own media upload. What is in git is this folder: the scripts, `sources.json` (where each asset came from, its licence evidence and the checksum of every original) and `manifest.json` (every pack file with size and SHA-256).
 
 ## Sources and how each licence is verified
 
@@ -51,27 +51,23 @@ DIVE runs with or without this pack. With it (`Media.flagship` true) the ground,
 
 Without it the page does not fail, and it is a far poorer place. Tried on 8 December 2026 with `?media=off`: the sea, its light and the court are drawn, on bare pale sand; **the reef is not built at all** (no rock, no coral, no sea grass, no passage). The fallback is there so that a page never breaks; it is not what DIVE is judged by, and a release without the pack would show a visitor an empty sea. A reef of grown shapes for the fallback is owed. The capture tool's `report.json` records which of the two a picture was made with (`media.flagship`, `reef.built`).
 
-## Carrying the pack to a release (the founder's steps; nothing here is done)
+## Carrying the pack to DIVE's host (the founder's steps; nothing here is done)
 
-No agent uploads media or starts a workflow (`AGENTS.md`, the hard block of 28 November 2026). The pack is ready on the machine that made it; these are the steps, in order, for the founder.
+No agent uploads media or starts a workflow (`AGENTS.md`, the hard block of 28 November 2026). The pack is ready on the machine that made it; these are the steps, in order, for the founder. The whole release path is in `docs/gaming/dive/release-and-deploy.md`.
 
-**What goes:** the 341 files of `manifest.json` (340 media files and the pack's index, `models/_info.json`), 168.0 MB, each with its size and SHA-256 recorded. One file is one write to the bucket: 341 writes for each environment, once. Nothing changes after that unless an asset is rebuilt.
+**What goes:** the 343 files of `manifest.json` (340 media files, the pack's index `models/_info.json`, and the two pictures of the landing page's banner under `front/`), 168.2 MB, each with its size and SHA-256 recorded. One file is one write to the bucket: 343 writes for each environment, once. Nothing changes after that unless an asset is rebuilt or the banner's picture is retaken.
 
-**What is needed first, and is his to approve:** `games-media.yml` carries two kinds today, `music` and `models`. DIVE's pack needs a third, `dive`:
+**How it travels.** DIVE has a media workflow of its own, **Upload DIVE's media** (`.github/workflows/dive-media.yml`), and a publisher of its own (`workers/dive/publish.mjs`, action `media`). It is not a kind of the games' media: the files go under `dive/media/<path>` in the bucket and DIVE's host serves them at `/media/<path>`. The publisher uploads only the files this manifest names, refuses a file that is not byte for byte what the manifest records, leaves an identical file alone, refuses a different one unless its exact path is named in `replace`, deletes nothing, and reads each file back.
 
-- manifest `gaming/art/dive/manifest.json` (its files are under `assets[].files[]` and `other_files[]`, each `{path, bytes, sha256}`);
-- destination `games/media/dive/<path>`, so the games host serves it at `/media/dive/<path>`;
-- the files fetched from the draft release are `*.glb`, `*.webp` and `*.json`, under the flat names this folder's `stage.py` writes (`dive__` in front, `/` written as `__`);
-- the same rules as the other kinds: refuse a file that is not byte for byte what the manifest records, leave an identical file alone, refuse a different one, delete nothing, read each back.
+1. On this machine, from `gaming/`: `python3 -I art/dive/fetch.py` (the originals still match `sources.json`), then `python3 -I art/dive/manifest.py --check` (the pack still matches `manifest.json`), then `python3 -I art/dive/stage.py <an empty folder outside the repository>` (343 files under their flat names, `/` written as `__`, each checked again).
+2. Attach the staged files to a draft release of their own: `gh release create dive-media --draft --title "DIVE media (transport only)" --notes "Not a release of anything." <the folder>/*`. A draft release is not public. (Later changes: `gh release upload dive-media <file> --clobber`.)
+3. Start **Upload DIVE's media** by hand from the Actions tab: environment `uat`, action `check`; read what it says it would upload; then action `upload`. Then the same for `production`.
 
-That is a change to the workflow and to the publisher it calls. It is not made in this branch: a new media kind is the founder's decision. On his word it is a small change with its own tests.
+The release build asks for the pack beside the page on DIVE's own host (`VITE_DIVE_MEDIA=./media/`, set by `games/dive/tools/build.ts`); a release holds no media, and its check refuses one that does.
 
-**Then:**
+## The banner's picture
 
-1. On this machine, from `gaming/`: `python3 -I art/dive/fetch.py` (the originals still match `sources.json`), then `python3 -I art/dive/manifest.py --check` (the pack still matches `manifest.json`), then `python3 -I art/dive/stage.py <an empty folder>` (341 files under their flat names, each checked again).
-2. Attach the staged files to the draft release `games-media` (the same transport as the music and the models): `gh release upload games-media <the folder>/*`.
-3. Start **Upload the games' media** by hand from the Actions tab: kind `dive`, environment `uat`, action `check`; read what it says it would upload; then action `upload`. Then the same for `production`.
-4. A release of DIVE is then built with the pack's address beside the game on the games host (`VITE_DIVE_MEDIA=../media/dive/`), as the other games ask for their music and models.
+`front/banner-1600.webp` and `front/banner-2560.webp` are what the museum's landing page shows in its "Dive in" banner (`site/src/components/DiveFront.astro`). They are a photograph of DIVE itself, taken by the capture tool at the viewpoint written in `front.py` and cut to the banner's shape by that script; nothing in them is painted or generated. They are in the pack because pictures are never kept on Pages. When the place they show changes: retake the capture, run `front.py`, then `manifest.py`, and upload with `replace` set to both paths.
 
 **Upload before you release.** A page that cannot fetch `models/_info.json` draws the fallback described above: the sea and the court, and no reef.
 

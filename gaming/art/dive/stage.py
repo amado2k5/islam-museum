@@ -1,10 +1,12 @@
 """Lay the DIVE media pack out for carrying to a media upload.
 
 A draft release has no folders, so each file travels under a flat name: the pack's own path with "/" written as
-"__" and "dive__" in front (tex/sand_01_c.webp is dive__tex__sand_01_c.webp), as the games' models do
-(docs/gaming/release-and-deploy.md, "The models"). This script copies every file the manifest lists into one
-folder under its flat name, after checking it byte for byte against the size and SHA-256 the manifest records.
-It uploads nothing and contacts nothing: the upload is the founder's own step.
+"__" (tex/sand_01_c.webp is tex__sand_01_c.webp, front/banner-1600.webp is front__banner-1600.webp). That is the
+name DIVE's publisher looks for (workers/dive/publish.mjs, flatName). DIVE has a draft release of its own,
+dive-media, so no name needs a prefix to keep it apart from the games' files. This script copies every file the
+manifest lists into one folder under its flat name, after checking it byte for byte against the size and SHA-256
+the manifest records. It uploads nothing and contacts nothing: the upload is the founder's own step
+(docs/gaming/dive/release-and-deploy.md).
 
     python3 -I art/dive/stage.py <empty folder>      (run from gaming/)
 
@@ -29,7 +31,7 @@ def sha256(p):
 
 
 def flat(rel):
-    return "dive__" + rel.replace("/", "__")
+    return rel.replace("/", "__")
 
 
 def main():

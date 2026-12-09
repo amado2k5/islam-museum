@@ -1,0 +1,49 @@
+name: Deploy DIVE to UAT
+
+# UAT for DIVE: https://uat-dive.islam.museum. Manual only, like every deploy here, and started by the founder.
+# It publishes a release already built and tested by "Build DIVE" into the `uat` GitHub Environment: bucket
+# islam-museum-uat (under dive/), Worker islam-museum-dive-uat. Nothing it does reaches dive.islam.museum,
+# islam-museum-search, the games or anything of the website: the shared workflow refuses a UAT run that names a
+# production resource, and the UAT S3 keys are scoped to the UAT bucket.
+#
+# The first run creates the Worker and, because its Custom Domain is declared in workers/dive/wrangler.production.toml,
+# the DNS record and certificate for uat-dive.islam.museum. Start with action "check": it writes nothing.
+#
+# Review flow, the same as the games': start this workflow (empty build_run_id: the latest successful DIVE build of
+# main), look at https://uat-dive.islam.museum, then start "Deploy DIVE to production" with the same build_run_id
+# (shown in this run's summary) to publish the identical release. The media pack is carried on its own, once per
+# environment, by "Upload DIVE's media".
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check: verify the release and say what would happen, writing nothing. release: publish it and make it live. rollback: make the release before the live one live again."
+        required: true
+        type: choice
+        options: [check, release, rollback]
+        default: check
+      build_run_id:
+        description: "Run id of \"Build DIVE\" to deploy. Empty: the latest successful build of main. Ignored by rollback."
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  deployments: write
+  # Read another run's artifact.
+  actions: read
+
+concurrency:
+  group: dive-deploy-uat
+  cancel-in-progress: false
+
+jobs:
+  uat:
+    uses: ./.github/workflows/dive-deploy-env.yml
+    with:
+      environment: uat
+      action: ${{ inputs.action }}
+      build_run_id: ${{ inputs.build_run_id }}
+    # The `uat` Environment's own R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY override the repository ones of the
+    # same name; CLOUDFLARE_* are shared.
+    secrets: inherit
