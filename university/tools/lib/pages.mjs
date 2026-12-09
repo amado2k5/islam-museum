@@ -270,7 +270,14 @@ export function labsPage(site, lang) {
 
 export function labPage(site, lang, lab) {
   const T = site.T(lang);
-  const body = `<header class="page-h"><div><p class="crumbs"><a href="${u(lang, "labs")}">${esc(T("labs.title"))}</a></p><h1>${esc(tx(lab.title, lang))}</h1><p class="lede">${esc(tx(lab.summary, lang))}</p></div></header><p class="lab-limits callout callout-careful"><strong class="callout-label">${esc(T("course.scope"))}</strong> ${esc(tx(lab.limits, lang))}</p><section class="lab" data-lab="${lab.id}"><noscript><p>This lab needs scripts to run.</p></noscript></section>`;
+  // The labs themselves are written in English only (fourth review, A3 and screenshot 06). On a page in any other
+  // language, a text that falls back to English and the whole lab body are marked lang="en" dir="ltr", so that a
+  // right-to-left page does not reorder their punctuation or give them an Arabic-script font, and one caution, in
+  // the page's language, says so. The scope statement and that notice are a single box just above the activity.
+  const en = lang !== "en";
+  const fb = (o) => (en && !(o && typeof o === "object" && o[lang]) ? ' lang="en" dir="ltr"' : "");
+  const enOnly = en ? `<span class="lab-en-only">${esc(T("labs.englishOnly"))}</span>` : "";
+  const body = `<header class="page-h"><div><p class="crumbs"><a href="${u(lang, "labs")}">${esc(T("labs.title"))}</a></p><h1${fb(lab.title)}>${esc(tx(lab.title, lang))}</h1><p class="lede"${fb(lab.summary)}>${esc(tx(lab.summary, lang))}</p></div></header><p class="lab-limits callout callout-careful"><strong class="callout-label">${esc(T("course.scope"))}</strong> <span${fb(lab.limits)}>${esc(tx(lab.limits, lang))}</span>${enOnly}</p><section class="lab" data-lab="${lab.id}"${en ? ' lang="en" dir="ltr"' : ""}><noscript><p>This lab needs scripts to run.</p></noscript></section>`;
   return shell(site, lang, { page: "labs", title: tx(lab.title, lang), desc: tx(lab.summary, lang), body, rest: `labs/${lab.id}/` });
 }
 

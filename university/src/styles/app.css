@@ -257,3 +257,11 @@ a.cite { display: inline-block; min-width: 1.5em; padding: 0 .35em; margin-inlin
 
 /* a specialization chosen in the explorer: its four courses and its foundations stand out, the rest steps back */
 .xp.trk:not(.sel) .nd:not(.tr-f):not(.tr-a):not(.tr-c) { opacity: .3; } .xp.trk:not(.sel) .edge { opacity: .14; }
+
+/* a lab page: one compact caution above the activity; on a page in another language, the English-only notice under it. The lab body
+   itself carries lang="en" dir="ltr" there, so it keeps the Latin reading font and left-to-right punctuation. */
+.lab-limits { margin-block: 0 14px; padding-block: 10px; padding-inline: 14px; font-size: .9rem; line-height: 1.45; } .lab-en-only { display: block; margin-block-start: 4px; font-weight: 700; }
+.lab[lang="en"], .page-h [lang="en"], .lab-limits [lang="en"] { font-family: var(--ui); } .lab[lang="en"] { font-size: 16px; line-height: 1.55; text-align: start; }
+.fden { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 14px; font-size: .92rem; } .fden dt { font-weight: 700; } .fden dd { margin: 0; color: var(--ink-2); } .fden dd b { color: var(--ink); }
+.fprof { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 14px; margin: 14px 0; } .fprof article { padding: 14px 16px; border-radius: var(--r); border: 1px solid var(--line); background: var(--paper-2); } .fprof h3 { margin: 0 0 6px; font-size: 1rem; } .fprof ul { margin: 6px 0; padding-inline-start: 1.2em; } .fprof p { margin: 6px 0 0; font-size: .88rem; color: var(--ink-2); }
+.fb-zero { color: var(--ink-3); } .fkind { display: block; font: 600 .74rem var(--ui); color: var(--ink-3); }
