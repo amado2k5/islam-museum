@@ -59,7 +59,7 @@ This optional unit is for anyone who has not done mathematics since school, or w
 
 #### ARB101: Arabic I: script, sound, reading and core vocabulary
 
-core · 80 hours · 48 lessons, 16 written
+core · 80 hours · 48 lessons, 20 written
 
 *From the alphabet to reading fully vowelled text aloud, with the 400 words the rest of year 1 uses most.*
 
