@@ -276,7 +276,7 @@ export function packManifest(OUT, st, lang, files, target) {
   const list = files.map((rel) => { const f = path.join(OUT, rel.replace(/^\//, "").replace(/\/$/, "/index.html")); const b = fs.readFileSync(f); return { path: rel, sha256: crypto.createHash("sha256").update(b).digest("hex"), bytes: b.length }; });
   const bytes = list.reduce((a, f) => a + f.bytes, 0);
   const version = sha(canonical(list)).slice(0, 16);
-  return { pack: `oie-studio-${target}-${st.slug}-${lang}`, version, target, locale_ui: lang, locale_content: st.meta.locale_content, lesson_id: st.meta.lesson_id, source_packets: st.lesson.sources.map((s) => ({ id: s.id, availability: s.availability })), licences: ["Lesson text and items: CC BY-SA 4.0 (draft)", "Code: MIT", "Fonts: SIL Open Font License 1.1"], bytes, files: list };
+  return { pack: `oie-studio-${target}-${st.slug}-${lang}`, version, target, locale_ui: lang, locale_content: st.meta.locale_content, lesson_id: st.meta.lesson_id, source_packets: st.lesson.sources.map((s) => ({ id: s.id, availability: s.availability })), licences: ["Lesson text and items: licence not yet decided (founder decision F6); test fixtures only, not for reuse", "Code: MIT", "Fonts: SIL Open Font License 1.1"], bytes, files: list };
 }
 
 export { STEPS, RELATIONS, AVAILABILITY, dirOf };
