@@ -1,0 +1,74 @@
+id: quote/ibn-sina-divided-canon-five-books
+class: quote
+label:
+  ar: "وأما الآن فإني أجمع هذا الكتاب وأقسمه إلى كتب خمسة على هذا المثال"
+  en: "Now I am collecting this book and dividing it into five books according to this pattern."
+  ur: "اب میں اس کتاب کو جمع کر رہا ہوں اور اسے اس نقشے کے مطابق پانچ کتابوں میں تقسیم کر رہا ہوں۔"
+  fr: "Je rassemble maintenant ce livre et je le divise en cinq livres selon ce plan."
+  es: "Ahora reúno este libro y lo divido en cinco libros según este modelo."
+  tr: "Şimdi bu kitabı bir araya getiriyor ve onu şu düzene göre beş kitaba ayırıyorum."
+  id: "Sekarang aku menghimpun kitab ini dan membaginya menjadi lima kitab menurut pola berikut."
+summary:
+  ar: "يعلن ابن سينا خطة القانون الكبرى: جمعه في خمسة كتب."
+  en: "Ibn Sina announces the Canon’s broad plan: a collection in five books."
+  ur: "ابن سینا قانون کا مجموعی نقشہ بیان کرتے ہیں: پانچ کتابوں پر مشتمل مجموعہ۔"
+  fr: "Ibn Sina annonce le plan général du Canon: un ensemble en cinq livres."
+  es: "Ibn Sina anuncia el plan general del Canon: una obra reunida en cinco libros."
+  tr: "İbn Sînâ, Kânûn’un genel planını açıklar: beş kitaptan oluşan bir derleme."
+  id: "Ibn Sina mengumumkan rencana besar Canon: himpunan dalam lima kitab."
+text:
+  original:
+    lang: ar
+    text: "وأما الآن فإني أجمع هذا الكتاب وأقسمه إلى كتب خمسة على هذا المثال"
+  translations:
+    en:
+      text: "Now I am collecting this book and dividing it into five books according to this pattern."
+      license: AI-GENERATED
+    ur:
+      text: "اب میں اس کتاب کو جمع کر رہا ہوں اور اسے اس نقشے کے مطابق پانچ کتابوں میں تقسیم کر رہا ہوں۔"
+      license: AI-GENERATED
+    fr:
+      text: "Je rassemble maintenant ce livre et je le divise en cinq livres selon ce plan."
+      license: AI-GENERATED
+    es:
+      text: "Ahora reúno este libro y lo divido en cinco libros según este modelo."
+      license: AI-GENERATED
+    tr:
+      text: "Şimdi bu kitabı bir araya getiriyor ve onu şu düzene göre beş kitaba ayırıyorum."
+      license: AI-GENERATED
+    id:
+      text: "Sekarang aku menghimpun kitab ini dan membaginya menjadi lima kitab menurut pola berikut."
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-sina
+  standing: established
+  confidence: high
+  rank: 2
+  sources:
+  - source/canon-ibn-sina-print-v1
+delivery:
+  mode: written
+  occasion:
+    ar: "من خطبة ابن سينا لكتاب القانون في الطب."
+    en: "From Ibn Sina’s preface to the Canon of Medicine."
+    ur: "ابن سینا کی کتاب القانون فی الطب کے دیباچے سے۔"
+    fr: "Extrait de la préface d’Ibn Sina au Canon de la médecine."
+    es: "Del prefacio de Ibn Sina al Canon de medicina."
+    tr: "İbn Sînâ’nın el-Kānûn fî’t-Tıb adlı eserinin önsözünden."
+    id: "Dari kata pengantar Ibn Sina untuk Canon of Medicine."
+attestations:
+- source: source/canon-ibn-sina-print-v1
+  work: work/al-qanun-fi-al-tibb
+  locator: "scan p. 10"
+  form: verbatim
+  excerpt: "وأما الآن فإني أجمع هذا الكتاب وأقسمه إلى كتب خمسة على هذا المثال"
+sources:
+- source/canon-ibn-sina-print-v1
+provenance:
+  layer: own-research
+  source: "source/canon-ibn-sina-print-v1 — Dar al-Kutub al-Ilmiyya scan OCR checked against rendered scan pages, Canon vol. 1, scan p. 10"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-sina-2026-12-08
+status:
+  review: draft

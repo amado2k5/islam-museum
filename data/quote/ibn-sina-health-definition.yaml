@@ -1,0 +1,74 @@
+id: quote/ibn-sina-health-definition
+class: quote
+label:
+  ar: "الصحة ملكة أو حالة تصدر عنها الأفعال من الموضوع لها سليمة"
+  en: "Health is a disposition or state from which the actions of the subject possessing it proceed soundly."
+  ur: "صحت ایک ملکہ یا حالت ہے جس سے اس کے حامل بدن کے افعال صحیح طور پر صادر ہوتے ہیں۔"
+  fr: "La santé est une disposition ou un état duquel les actes du sujet qui la possède procèdent sainement."
+  es: "La salud es una disposición o estado del que proceden sanamente las acciones del sujeto que la posee."
+  tr: "Sağlık, sahibinin fiillerinin düzgün biçimde kaynaklandığı bir yetenek veya hâldir."
+  id: "Kesehatan adalah disposisi atau keadaan yang darinya tindakan pemiliknya berlangsung dengan baik."
+summary:
+  ar: "يربط ابن سينا الصحة بسلامة الأفعال الصادرة عن البدن لا بمجرد غياب المرض."
+  en: "Ibn Sina ties health to the sound performance of bodily functions, not merely to the absence of disease."
+  ur: "ابن سینا صحت کو محض مرض کی عدم موجودگی نہیں بلکہ بدنی افعال کے صحیح انجام سے جوڑتے ہیں۔"
+  fr: "Ibn Sina relie la santé au bon accomplissement des fonctions corporelles, et non à la seule absence de maladie."
+  es: "Ibn Sina vincula la salud al desempeño correcto de las funciones corporales, no solo a la ausencia de enfermedad."
+  tr: "İbn Sînâ sağlığı yalnızca hastalığın yokluğuna değil, bedensel işlevlerin düzgün işlemesine bağlar."
+  id: "Ibn Sina mengaitkan kesehatan dengan berfungsinya tubuh secara baik, bukan semata ketiadaan penyakit."
+text:
+  original:
+    lang: ar
+    text: "الصحة ملكة أو حالة تصدر عنها الأفعال من الموضوع لها سليمة"
+  translations:
+    en:
+      text: "Health is a disposition or state from which the actions of the subject possessing it proceed soundly."
+      license: AI-GENERATED
+    ur:
+      text: "صحت ایک ملکہ یا حالت ہے جس سے اس کے حامل بدن کے افعال صحیح طور پر صادر ہوتے ہیں۔"
+      license: AI-GENERATED
+    fr:
+      text: "La santé est une disposition ou un état duquel les actes du sujet qui la possède procèdent sainement."
+      license: AI-GENERATED
+    es:
+      text: "La salud es una disposición o estado del que proceden sanamente las acciones del sujeto que la posee."
+      license: AI-GENERATED
+    tr:
+      text: "Sağlık, sahibinin fiillerinin düzgün biçimde kaynaklandığı bir yetenek veya hâldir."
+      license: AI-GENERATED
+    id:
+      text: "Kesehatan adalah disposisi atau keadaan yang darinya tindakan pemiliknya berlangsung dengan baik."
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-sina
+  standing: established
+  confidence: high
+  rank: 5
+  sources:
+  - source/canon-ibn-sina-print-v1
+delivery:
+  mode: written
+  occasion:
+    ar: "من تأسيس ابن سينا لموضوعات علم الطب في الكتاب الأول من القانون."
+    en: "From Ibn Sina’s foundation of the subjects of medicine in Book I of the Canon."
+    ur: "قانون کی پہلی کتاب میں علمِ طب کے موضوعات کی ابن سینا کی بنیاد سے۔"
+    fr: "Extrait des fondements des objets de la médecine dans le Livre I du Canon."
+    es: "De la fundamentación de los temas de la medicina en el Libro I del Canon."
+    tr: "Kânûn’un birinci kitabında İbn Sînâ’nın tıp ilminin konularını temellendirmesinden."
+    id: "Dari pembahasan dasar Ibn Sina tentang objek ilmu kedokteran dalam Kitab I Canon."
+attestations:
+- source: source/canon-ibn-sina-print-v1
+  work: work/al-qanun-fi-al-tibb
+  locator: "scan p. 14"
+  form: verbatim
+  excerpt: "الصحة ملكة أو حالة تصدر عنها الأفعال من الموضوع لها سليمة"
+sources:
+- source/canon-ibn-sina-print-v1
+provenance:
+  layer: own-research
+  source: "source/canon-ibn-sina-print-v1 — Dar al-Kutub al-Ilmiyya scan OCR checked against rendered scan pages, Canon vol. 1, scan p. 14"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-sina-2026-12-08
+status:
+  review: draft
