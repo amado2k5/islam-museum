@@ -17,7 +17,7 @@ A browser-native world in which the records of the museum's graph stand in a sea
 
 Not touched: `data/`, `content/`, `schema/`, the validator, the games' registry and release, the no-go files of `docs/ai-change-gates.md`.
 
-Every commit so far is a work-in-progress checkpoint on the branch `gaming/dive-claude-fable-5-2`; no pull request is open.
+The work is on the branch `gaming/dive-claude-fable-5-2`. Its pull request to `main` was opened on 8 December 2026 at the founder's word and is not merged: https://github.com/amado2k5/islam-museum/pull/10028. The merge is his (section 4).
 
 ## 2a. Added by the founder's instructions of 8 December 2026
 

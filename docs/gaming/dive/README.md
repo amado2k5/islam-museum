@@ -4,7 +4,7 @@ DIVE is a browser-native underwater world of the museum's knowledge graph: the r
 
 This file is where a new session starts. It says what exists, how to run it, what the founder asked for, what is done, what is owed and what only the founder may do. It is kept current by whoever works on DIVE; every figure in it carries its date.
 
-**State on 8 December 2026:** a prototype on the branch `gaming/dive-claude-fable-5-2`. It has a release build, a host Worker and five workflows of its own, all proven on the local host only (`release-and-deploy.md`). Nothing is deployed, nothing is configured in Cloudflare, the media pack is not uploaded, and no pull request is open.
+**State on 8 December 2026:** a prototype on the branch `gaming/dive-claude-fable-5-2`. It has a release build, a host Worker and five workflows of its own, all proven on the local host only (`release-and-deploy.md`). Nothing is deployed, nothing is configured in Cloudflare and the media pack is not uploaded. Its pull request to `main` was opened on 8 December 2026 at the founder's word and is not merged: https://github.com/amado2k5/islam-museum/pull/10028 (the merge and the `submission-impacting` label are his).
 
 ## 1. What the founder asked for
 
