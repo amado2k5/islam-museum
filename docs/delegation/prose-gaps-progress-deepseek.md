@@ -301,3 +301,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-36` (4 person pages).** The works vein is exhausted; the person draft-card queue is next.
 - **8 Dec 2026, packet `deepseek-work-37` (4 person pages).** Four Ottoman/Timurid cards.
 - **8 Dec 2026, packet `deepseek-work-38` (4 person pages).** Four Ottoman/Indo-Persian cards.
+- **8 Dec 2026, packet `deepseek-work-39` (4 person pages).** Turkish, Persian and Turkmen religious/literary figures.
