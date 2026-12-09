@@ -34,6 +34,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four event pages: the Second Battle of Abukir (1801, the British landing that ended the French campaign in Egypt), Scimitar Hill (1915, the last major British attack at Suvla repulsed), the Ottoman-Mamluk War of 1485-1491 and the Polish-Ottoman War of 1633-1634.
 - Four battle pages: Montiel (1143, Alfonso VII against the Almoravids), the Second Battle of Dorylaeum (1147, the Seljuk ambush of Conrad III), the naval Battle of Lemnos (1913) and Kulevicha (1829, the Russian victory in Bulgaria).
 - Four event pages: the Celali revolts of the late sixteenth century, Vlad III's night attack on Mehmed the Conqueror's camp at Targoviste (1462), the Arab and Allied capture of Damascus (October 1918) and the Ottoman victory at Cenei (1696).
 - Four event pages: the Ottoman-Safavid war of 1532-1555 (Suleiman, the Peace of Amasya), the battle of the Alma (1854, the Crimean War's first action), the First Battle of Gaza (1917) and the Greco-Turkish War of 1897 (the Thirty Days' War over Crete).
