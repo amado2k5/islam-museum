@@ -1,0 +1,66 @@
+id: quote/ibn-ishaq-i-am-their-expert
+class: quote
+label:
+  ar: "أنا بيطارها"
+  en: "I am their veterinarian."
+  ur: "میں ان کا بيطار ہوں۔"
+  fr: "J'en suis le vétérinaire."
+  es: "Yo soy su veterinario."
+  tr: "Onların baytarıyım."
+  id: "Akulah tabib mereka."
+summary:
+  ar: "قالها في المغازي يدعي حذاقتها كما يعرف البيطار الخيل، فبلغت مالك بن أنس فأنكرها، من أخبار المنافسة العلمية بينهما."
+  en: "He said it of the maghazi literature, claiming mastery of it as a veterinarian knows horses; the words reached Malik ibn Anas, who resented them, in the reports of their scholarly rivalry."
+  ur: "یہ انہوں نے مغازی کے علم کے بارے میں کہا، اس پر ایسے دستبرداری کا دعویٰ جیسے بيطار گھوڑوں کو جانتا ہے؛ یہ بات مالک بن انس تک پہنچی تو انہوں نے ناپسند کیا۔"
+  fr: "Il le disait de la littérature des maghazi, prétendant la connaître comme un vétérinaire connaît les chevaux ; les mots parvinrent à Malik ibn Anas, qui les dénonça, dans les récits de leur rivalité savante."
+  es: "Lo decía de la literatura de los maghazi, alegando conocerla como un veterinario conoce los caballos; las palabras llegaron a Malik ibn Anas, que las reprochó, en los relatos de su rivalidad erudita."
+  tr: "Megazi ilmi hakkında söylemiştir; baytarın atları tanıdığı gibi ona vâkıf olduğunu iddia ediyordu. Bu söz Malik bin Enes'e ulaşınca onu kınamıştır; ikisi arasındaki ilmî rekabet haberlerindendir."
+  id: "Ia mengatakannya tentang ilmu maghazi, mengaku menguasainya seperti tabib mengenal kuda; ucapan itu sampai kepada Malik bin Anas yang mencelanya, dalam kisah persaingan ilmiah mereka."
+text:
+  original:
+    lang: ar
+    text: "أنا بيطارها"
+  translations:
+    en:
+      text: "I am their veterinarian."
+      license: AI-GENERATED
+    ur:
+      text: "میں ان کا بيطار ہوں۔"
+      license: AI-GENERATED
+    fr:
+      text: "J'en suis le vétérinaire."
+      license: AI-GENERATED
+    es:
+      text: "Yo soy su veterinario."
+      license: AI-GENERATED
+    tr:
+      text: "Onların baytarıyım."
+      license: AI-GENERATED
+    id:
+      text: "Akulah tabib mereka."
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-ishaq
+  standing: traditional
+  confidence: medium
+  rank: 7
+  sources:
+  - source/tarikh-baghdad-khatib-gharb
+delivery:
+  mode: spoken
+attestations:
+- source: source/tarikh-baghdad-khatib-gharb
+  work: work/tarikh-baghdad-khatib
+  locator: "Tarikh Baghdad, vol. 2 printed p. 20 (OpenITI PageV02P020)"
+  form: verbatim
+  excerpt: "قلت لمالك بن أنس، وذكر المغازي، فقلت: قال ابن إسحاق أنا بيطارها"
+sources:
+- source/tarikh-baghdad-khatib-gharb
+provenance:
+  layer: own-research
+  source: "source/tarikh-baghdad-khatib-gharb — Tarikh Baghdad, vol. 2 printed p. 20 (OpenITI PageV02P020), Tarikh Baghdad of al-Khatib al-Baghdadi, OpenITI text (Shamela 736) checked against the local harvest"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-ishaq-2026-12-08
+status:
+  review: draft
