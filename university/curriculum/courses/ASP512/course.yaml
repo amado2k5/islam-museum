@@ -1,0 +1,275 @@
+id: ASP512
+kind: elective
+track: arabic-literature
+elective_index: 4
+title:
+  en: "Translation seminar"
+  ar: "حلقة الترجمة"
+short:
+  en: "Translating classical Arabic across its genres, with lexica, a terms policy and notes, ending in an annotated bilingual portfolio."
+  ar: "ترجمة النصوص العربية التراثية على اختلاف فنونها، بالمعاجم وسياسة للمصطلح وحواشٍ، تنتهي بملف مشروح ثنائي اللغة."
+domain: arabic
+domains: [arabic, research]
+year: 5
+semester: 10
+hours: 80
+requires: [ARB302, ASP410, ASP510, ASP511]
+concurrent: []
+description:
+  en: >-
+    The track ends with the reader becoming a translator. ARB302 introduced translation method; this seminar
+    practises it across the genres read in the earlier electives and asks for a finished body of work. You begin
+    with what a scholarly translation is for and the long debate between closeness and readability, and you look
+    at translation into and out of Arabic as history, reading Hunayn b. Ishaq on his own method and al-Jahiz on
+    what a translator must know. Three modules build the tools: the lexica, from Lisan al-'Arab to Lane; the
+    reshaping of Arabic syntax into English; and a policy for technical terms, names and transliteration. Five
+    workshop modules then translate historical and biographical prose, legal and theological prose, adab and
+    rhymed prose, poetry, and passages of commentary that quote scripture, each time setting your version beside
+    published ones. The last modules teach annotation, revision and the apparatus of a bilingual edition. The
+    course carries the track's culminating work, an annotated bilingual text portfolio. The portfolio is a record
+    of careful reading; it is not a certificate of proficiency.
+why:
+  en: >-
+    Translating a passage is the hardest test of whether it has been understood, and it draws on everything in the
+    track: the grammar of ASP410, the rhetoric of ASP510 and the literary range of ASP511. A learner who can
+    present a text with a faithful translation and honest notes is ready for capstone work on a source.
+outcomes:
+  - { id: ASP512.O1, level: remember, text: { en: "Recall the main reference works for translating classical Arabic and the principal positions in the theory and history of translation, with their authors." } }
+  - { id: ASP512.O2, level: understand, text: { en: "Explain the choices a translator faces between closeness and readability and how purpose and reader decide them." } }
+  - { id: ASP512.O3, level: apply, text: { en: "Use the classical and modern lexica to establish the sense of a word in its context and period, documenting the evidence." } }
+  - { id: ASP512.O4, level: apply, text: { en: "Translate classical Arabic prose of several genres into accurate, readable English, handling syntax, technical terms and formulas by a stated policy." } }
+  - { id: ASP512.O5, level: analyze, text: { en: "Compare published translations of the same passage and identify the decisions and principles behind their differences." } }
+  - { id: ASP512.O6, level: analyze, text: { en: "Analyse a source passage for the features of grammar and rhetoric that a translation must carry or compensate for." } }
+  - { id: ASP512.O7, level: evaluate, text: { en: "Evaluate a translation, your own or a published one, against the Arabic for accuracy, register and consistency, and revise it accordingly." } }
+  - { id: ASP512.O8, level: create, text: { en: "Produce an annotated bilingual portfolio of texts in several genres, with preface, notes and glossary." } }
+modules:
+  - n: 1
+    title: { en: "Translation as an argued reading", ar: "الترجمة قراءةً معلَّلة" }
+    summary: { en: "Every translation is a reading that can be defended or faulted. You start from purpose: who the translation is for decides how it should be made. You study the old choice between bringing the reader to the author and the author to the reader, in the terms of Schleiermacher, Nida and Venuti. A diagnostic translation of an unseen passage shows where your own difficulties lie, and you plan the portfolio that the course will build." }
+    outcomes: [ASP512.O1, ASP512.O2]
+    practice_minutes: 60
+    practice: { en: "Write a one-paragraph brief for translating one classical text for two different readers and say how the two versions would differ; classify the difficulties of your diagnostic translation; list your provisional portfolio texts with editions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a scholarly translation is for", ar: "غاية الترجمة العلمية" }, objectives: ["State the purpose and intended reader of a scholarly translation", "Explain Nord's idea that purpose governs method", "Write a one-paragraph brief for a translation of a classical text"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Closeness and readability: the old debate", ar: "الأمانة والسلاسة: خلاف قديم" }, objectives: ["State Schleiermacher's two paths for the translator", "Define formal and dynamic equivalence in Nida's terms", "Define foreignizing and domesticating in Venuti's terms and apply them to one example"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A diagnostic translation", ar: "ترجمة تشخيصية" }, objectives: ["Translate an unseen passage of 150 words with a dictionary", "Mark every place where you hesitated and why", "Classify your difficulties as of word, syntax, term or reference"] }
+      - { n: 4, kind: project, minutes: 70, title: { en: "Planning the portfolio", ar: "تخطيط ملف الترجمة" }, objectives: ["State the requirements of the portfolio", "Choose provisional texts in four genres from named editions", "Draft a timetable that ties each text to a workshop module"] }
+  - n: 2
+    title: { en: "Translation into and out of Arabic as history", ar: "الترجمة من العربية وإليها في التاريخ" }
+    summary: { en: "Arabic has one of the great translation histories. In Abbasid Baghdad, over two centuries, almost the whole of Greek science and philosophy was put into Arabic, a movement Gutas has explained through its patrons and its society. Hunayn b. Ishaq left an account of his own practice: collecting manuscripts, collating them, and revising earlier versions. al-Jahiz reflected on what a translator must know and denied that poetry can be translated. You read both and weigh a famous later account of two methods." }
+    outcomes: [ASP512.O1, ASP512.O2]
+    practice_minutes: 60
+    practice: { en: "Summarise Gutas's explanation of the translation movement in 200 words; list the steps of Hunayn's method from his own words; set out al-Jahiz's conditions for a translator and say which you meet and which you do not." }
+    primary_source: { en: "Hunayn b. Ishaq, the epistle on his translations of Galen, a section, and al-Jahiz, Kitab al-Hayawan, the passage on translators: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The translation movement of Baghdad", ar: "حركة النقل في بغداد" }, objectives: ["Summarise Gutas on who sponsored the translations and why", "Name four translators and the fields they worked in", "Describe how an Arabic technical vocabulary was formed"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Hunayn b. Ishaq on his own method", ar: "حنين بن إسحاق ومنهجه في النقل" }, objectives: ["Read a section of the epistle in Arabic", "Describe how he collated manuscripts and revised earlier versions", "List what he records about each translation: language, patron and quality"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "al-Jahiz on what a translator must know", ar: "الجاحظ وشروط الترجمان" }, objectives: ["Read the passage of al-Hayawan in Arabic", "State his conditions for a competent translator", "State his claim that poetry cannot be translated and his reason"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Word for word or sense for sense?", ar: "لفظًا بلفظ أم معنًى بمعنى؟" }, objectives: ["Report al-Safadi's account of two methods of translation", "State Gutas's criticism of that account", "Relate the classical contrast to the modern pairs studied in module 1"] }
+  - n: 3
+    title: { en: "Words: working with the lexica", ar: "الألفاظ: العمل بالمعاجم" }
+    summary: { en: "Most errors in translation are errors about single words. You learn how the classical dictionaries are arranged and how they argue from verse and report; how to read an entry in Lane's Lexicon, which digests them into English, and what Lane leaves out; and where to turn for later and technical senses. You practise choosing among senses by context and period, and begin a word file in which every hard decision is recorded with its evidence." }
+    outcomes: [ASP512.O1, ASP512.O3]
+    practice_minutes: 60
+    practice: { en: "Look up fifteen words in Lisan al-'Arab and in Lane and compare the entries; find ten words whose modern sense misleads a reader of classical texts; add each to the word file with the passage, the sense chosen and two references." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The classical dictionaries", ar: "المعاجم العربية القديمة" }, objectives: ["Describe the arrangement of Lisan al-'Arab and how to find a word", "Explain how the lexicographers cite verse and reports as evidence", "Name three other classical dictionaries and their authors"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Reading an entry in Lane", ar: "قراءة مادة في معجم لين" }, objectives: ["Read a full entry in Lane and identify his sources", "Explain his abbreviations and the order of senses", "State what Lane does not cover and where to turn instead"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Sense, context and period", ar: "المعنى والسياق والعصر" }, objectives: ["Choose among the senses of a word by context and period", "Identify ten words whose modern sense misleads a reader of classical texts", "Use Dozy and the technical dictionaries for later and technical senses"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Translation workshop: twenty hard words", ar: "ورشة الترجمة: عشرون لفظة عسيرة" }, objectives: ["Establish the sense of twenty words in their passages", "Document the evidence for each from two works of reference", "Record each decision in a reusable word file"] }
+  - n: 4
+    title: { en: "Sentences: Arabic syntax into English", ar: "التراكيب: من النحو العربي إلى الإنجليزية" }
+    summary: { en: "Arabic and English build sentences differently. Classical prose links clause to clause with a few connectives whose logic the translator must make explicit, and it uses circumstantial clauses, emphasis and the absolute object where English uses other means. Drawing on ASP410 and ASP510, you learn to divide and reorder long sentences, to render tense and emphasis by context, and to carry the force of fronting and restriction. You write three versions of one paragraph and defend a choice." }
+    outcomes: [ASP512.O4, ASP512.O6]
+    practice_minutes: 60
+    practice: { en: "Divide and translate five long sentences, noting the logical force you gave each connective; render ten emphatic sentences and ten absolute objects in natural English; write a close, a middle and a free version of one paragraph and choose among them for a stated reader." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The long sentence and its connectives", ar: "الجملة الطويلة وأدوات الربط" }, objectives: ["Identify the connectives of a long Arabic sentence and their logical force", "Divide and reorder a sentence of sixty words into clear English", "Decide when a circumstantial clause should become a main clause"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Tense, emphasis and the absolute object", ar: "الزمن والتوكيد والمفعول المطلق" }, objectives: ["Render the perfect, the imperfect and compounds with kana by context", "Decide when Arabic emphasis needs an English word and when it does not", "Give four ways of rendering the absolute object"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Carrying rhetorical force", ar: "نقل الأثر البلاغي" }, objectives: ["Identify fronting, restriction and omission in a passage", "Choose an English means that carries each effect", "Explain one place where the effect must be given up or moved"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Three versions of one paragraph", ar: "ثلاث صيغ لفقرة واحدة" }, objectives: ["Write a close, a middle and a free version of one paragraph", "State what each version gains and loses", "Justify a choice among them for a stated reader"] }
+  - n: 5
+    title: { en: "Technical terms, names and transliteration", ar: "المصطلحات والأعلام والرسم بالحروف اللاتينية" }
+    summary: { en: "Scholarly Arabic is dense with terms that have no ready English equivalent. Each can be translated, kept in transliteration, or kept with a gloss, and a translator needs a policy, not a mood. You build a glossary from the classical dictionaries of technical terms, choose a transliteration system and apply it to names and titles, settle how to give dates and the formulas that follow names in the sources, and weigh whether one term should always receive one rendering." }
+    outcomes: [ASP512.O3, ASP512.O4]
+    practice_minutes: 60
+    practice: { en: "Write a five-sentence policy on terms; build glossary entries for twenty terms from al-Jurjani's Ta'rifat with a rendering and a note; transliterate thirty names and titles by one system and check them against a published authority." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Translate, transliterate or both?", ar: "ترجمة المصطلح أم نقله بلفظه؟" }, objectives: ["State the case for translating a technical term and the case for keeping it", "Classify twenty terms as translated, kept or kept with a gloss", "Write a policy on terms in five sentences"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Building a glossary", ar: "بناء مسرد المصطلحات" }, objectives: ["Define fifteen terms from al-Jurjani's Ta'rifat in English", "Check each against al-Tahanawi or a specialist work", "Set out a glossary entry with term, Arabic, rendering and note"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Names, dates, titles and formulas", ar: "الأعلام والتواريخ وعناوين الكتب والصيغ" }, objectives: ["Apply one transliteration system consistently to thirty names and titles", "State a policy for dates in the two calendars and for titles of books", "State a policy for the formulas of blessing that follow names in the sources"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "One term, one rendering?", ar: "هل يُلتزم مقابل واحد للمصطلح؟" }, objectives: ["State the argument for one fixed rendering of each term", "State the argument for rendering by context", "Evaluate both on three words that shift sense across disciplines"] }
+  - n: 6
+    title: { en: "Workshop: historical and biographical prose", ar: "ورشة: النثر التاريخي والتراجم" }
+    summary: { en: "The first workshop takes the plainest genres, which have their own traps: strings of names and lineages, dates, embedded verse, and the formulas of a chain of narrators. You translate a biographical entry and compare it with a nineteenth-century version, translate a report with its chain, and translate a page of Ibn Khaldun before setting it beside Rosenthal. One passage is revised, annotated and filed as the first piece of the portfolio." }
+    outcomes: [ASP512.O4, ASP512.O5]
+    practice_minutes: 60
+    practice: { en: "Translate a further biographical entry of 200 words; list the formulas of transmission with one fixed English rendering for each; write 200 words on two places where Rosenthal's choice of term shapes the reader's understanding." }
+    primary_source: { en: "Ibn Khallikan, Wafayat al-a'yan, one entry, and Ibn Khaldun, al-Muqaddima, one page: translated from the Arabic before the published English versions are consulted." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "A biographical entry", ar: "ترجمة علَم من كتب التراجم" }, objectives: ["Translate an entry from Ibn Khallikan of about 250 words", "Handle names, lineages, dates and embedded verse by your policy", "Compare your version with de Slane's and note three differences"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A report with its chain of narrators", ar: "خبر بإسناده" }, objectives: ["Translate a report with its chain of narrators", "Render the formulas of transmission consistently and distinctly", "Set out the chain so that a reader can follow it"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A page of Ibn Khaldun beside Rosenthal", ar: "صفحة من مقدمة ابن خلدون وترجمة روزنتال" }, objectives: ["Translate a page of the Muqaddima before reading Rosenthal", "Compare the two versions sentence by sentence", "Identify two places where Rosenthal's choice of term shapes the meaning"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Translation workshop: the first portfolio piece", ar: "ورشة الترجمة: القطعة الأولى من الملف" }, objectives: ["Revise one of the three passages against the Arabic", "Add notes where a reader needs them", "File the passage as the first piece of the portfolio"] }
+  - n: 7
+    title: { en: "Workshop: legal and theological prose", ar: "ورشة: النثر الفقهي والكلامي" }
+    summary: { en: "The prose of the disciplines is compressed, layered and exact. A legal primer is read through its commentary, and the translator must show which words belong to which. A term may be used differently by different schools. You translate a primer with commentary, compare two published translations of al-Shafi'i's Risala, and translate a passage of creed or kalam. The task is translation only: you render what the author says and give no ruling or position of your own." }
+    outcomes: [ASP512.O4, ASP512.O5]
+    practice_minutes: 60
+    practice: { en: "Translate a further 200 words of a primer with commentary, marking the two layers; tabulate five terms in Khadduri's and Lowry's versions of the Risala with the principle behind each choice; revise your creed passage so that its structure of objection and reply is visible." }
+    primary_source: { en: "al-Shafi'i, al-Risala, one page: translated from the Arabic and then compared with the published versions of Khadduri and of Lowry." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Base text and commentary", ar: "المتن والشرح" }, objectives: ["Translate a passage of a legal primer with its commentary", "Show on the page which words are base text and which commentary", "Render the technical terms by your glossary without stating any ruling of your own"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A page of al-Shafi'i in two translations", ar: "صفحة من رسالة الشافعي في ترجمتين" }, objectives: ["Translate a page of the Risala before reading the published versions", "Compare the versions of Khadduri and Lowry on five terms", "State the principle behind each translator's choices"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A passage of creed or kalam", ar: "نص في العقيدة أو الكلام" }, objectives: ["Translate a passage of creed or kalam of about 250 words", "Render each technical term consistently, with a note where the schools use it differently", "Keep the structure of objection and reply visible in English"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Translating without taking sides", ar: "الترجمة دون انحياز" }, objectives: ["Identify five terms whose rendering would decide a disputed question", "Render the wording neutrally and attribute the readings in a note", "Test each rendering by asking whether every school would accept it as fair"] }
+  - n: 8
+    title: { en: "Workshop: adab and rhymed prose", ar: "ورشة: نثر الأدب والسجع" }
+    summary: { en: "Literary prose asks for more than accuracy. An anecdote of al-Jahiz depends on tone and timing. A maqama is built on rhyme, rare words and wordplay, and its translators have chosen very different paths: Chenery's dignified prose with notes, and Cooperson's recent experiment of giving each piece a different English idiom. You translate an anecdote, try three strategies on rhymed clauses, and evaluate Cooperson's approach against the Arabic." }
+    outcomes: [ASP512.O5, ASP512.O6]
+    practice_minutes: 60
+    practice: { en: "Translate a second anecdote and revise it for tone; try plain prose, rhyme and marked rhythm on twelve rhymed clauses and note what each costs; write 300 words evaluating one version by Cooperson against the Arabic and against Chenery." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "An anecdote of al-Jahiz: tone and humour", ar: "نادرة للجاحظ: النبرة والفكاهة" }, objectives: ["Translate an anecdote from the Misers", "Identify how the Arabic produces its comic effect", "Compare your version with Serjeant's for tone"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Rhymed prose: three strategies", ar: "السجع: ثلاث طرائق" }, objectives: ["Describe three strategies for rhymed prose: plain prose, rhyme and marked rhythm", "Try each strategy on six clauses", "State what each strategy costs in accuracy"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Cooperson's Impostures", ar: "تجربة كوبرسون في ترجمة المقامات" }, objectives: ["Describe what Cooperson does with each maqama and why", "State the case for and against his approach", "Evaluate one of his versions against the Arabic and against Chenery"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Translation workshop: one passage, two ways", ar: "ورشة الترجمة: مقطع واحد على وجهين" }, objectives: ["Translate twelve lines of a maqama as close prose", "Translate the same lines in a way that shows the rhyme", "Write a note choosing one for the portfolio, with reasons"] }
+  - n: 9
+    title: { en: "Workshop: poetry", ar: "ورشة: الشعر" }
+    summary: { en: "al-Jahiz held that poetry translated loses its metre and its wonder, and every translator of Arabic verse has had to answer him. You compare the main strategies in published versions of a suspended ode: the scholar's prose crib, the measured version, and modern free verse. You then make two versions of your own, one plain and one that attends to rhythm and image, and decide what belongs in the notes." }
+    outcomes: [ASP512.O5, ASP512.O6]
+    practice_minutes: 60
+    practice: { en: "Set ten further lines beside four published versions and check each against a classical commentary; write a plain and a literary version of fifteen lines; write notes of no more than forty words for six names or allusions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Can poetry be translated?", ar: "هل يُترجم الشعر؟" }, objectives: ["Recall al-Jahiz's denial that poetry can be translated", "Describe the strategies of the prose crib, the measured version and free verse", "Name a published translator of early Arabic verse for each strategy"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Four translators, ten lines", ar: "أربعة مترجمين وعشرة أبيات" }, objectives: ["Set ten lines of a suspended ode beside four published versions", "Identify what each translator does with image, word order and sound", "Check each version against a classical commentary for accuracy"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A plain version and a literary version", ar: "ترجمة حرفية وأخرى أدبية" }, objectives: ["Write a plain line-by-line version of fifteen lines", "Write a second version that attends to rhythm and image", "State three losses in the second version and whether they are worth it"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What belongs in the notes", ar: "ما موضعه الحاشية" }, objectives: ["Decide which names, customs and allusions need a note", "Write notes of no more than forty words each", "Explain when explanation belongs in the text and when below it"] }
+  - n: 10
+    title: { en: "Workshop: texts that quote and explain scripture", ar: "ورشة: نصوص التفسير وشروح الحديث" }
+    summary: { en: "Much classical prose is commentary on the Qur'an or on hadith, and translating it raises a prior question that scholars have long discussed: in what sense can the Qur'an be translated at all? You study that discussion as history, compare how published translations of the meanings handle one short sura, and then translate passages of commentary. In this course verses are cited by number and their meaning given from a named published translation; you do not make new translations of verses." }
+    outcomes: [ASP512.O2, ASP512.O4, ASP512.O5]
+    practice_minutes: 60
+    practice: { en: "Tabulate how four published translations of the meanings render one particle and one key word of Qur'an 103; translate a further 150 words of commentary with verses cited by number; set out a hadith, its chain and its commentary so that the three are distinct on the page." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The debate over translating the Qur'an", ar: "الخلاف في ترجمة القرآن" }, objectives: ["Report al-Shatibi's distinction between primary and subordinate meanings and what he says can be conveyed", "Describe the modern scholarly debate and the phrase translation of the meanings", "Summarise Zadeh on the early Persian renderings"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Comparing published translations of the meanings", ar: "موازنة بين ترجمات المعاني المنشورة" }, objectives: ["Set four published translations of the meanings of Qur'an 103 side by side", "Identify how each handles one particle and one key word", "Summarise Lawrence on the aims of the translators compared"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A passage of commentary on the Qur'an", ar: "نص من كتب التفسير" }, objectives: ["Translate a passage of commentary of about 250 words", "Cite each verse by number and give its meaning from a named published translation", "Handle a gloss that explains one Arabic word by another"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A passage of hadith commentary", ar: "نص من شروح الحديث" }, objectives: ["Translate a hadith with its chain and a passage of commentary on it", "Distinguish text, chain and commentary on the page", "Render the commentator's technical terms by your glossary"] }
+  - n: 11
+    title: { en: "Annotation, apparatus and revision", ar: "التعليق والملاحق والمراجعة" }
+    summary: { en: "A bilingual text is more than two columns. You study the parts of a facing-page edition and what each is for, learn to write notes that a reader needs and to cut those that only repeat the text, and practise revision in separate passes for accuracy, for English and for consistency. The module ends with the duties that surround the work: naming the edition used, respecting the rights in modern editions and translations, and acknowledging earlier translators and any tools." }
+    outcomes: [ASP512.O7, ASP512.O8]
+    practice_minutes: 60
+    practice: { en: "Set up one portfolio piece as a facing-page text; write its notes and then cut a third of them; revise it in three passes and list the errors found in each; write the acknowledgement of editions, earlier translations and tools used." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The parts of a bilingual edition", ar: "أجزاء الطبعة ثنائية اللغة" }, objectives: ["List the parts of a bilingual edition and the work of each", "Describe the conventions of one published series with facing pages", "Set up a page with Arabic and English aligned by paragraph"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Writing notes", ar: "كتابة الحواشي" }, objectives: ["Distinguish textual, linguistic and explanatory notes", "Write ten notes on a portfolio piece", "Remove every note that tells the reader what the text already says"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Revision in passes", ar: "المراجعة على مراحل" }, objectives: ["Revise in separate passes for accuracy, for English and for consistency", "Check a passage back against the Arabic clause by clause", "List your ten commonest errors from the workshops"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Editions, rights and acknowledgement", ar: "الطبعات والحقوق وذكر الفضل" }, objectives: ["State the edition used for each text and why", "Explain what is protected in a modern edition and in a published translation", "State a rule for acknowledging earlier translators and any tools used"] }
+  - n: 12
+    title: { en: "Assembling and defending the portfolio", ar: "جمع ملف الترجمة ومناقشته" }
+    summary: { en: "The pieces become one work. You order the texts, apply one layout, compile the glossary and the list of editions, and audit every sentence against the Arabic and every term against the glossary. You write a preface that states your reader, purpose and policies, and a commentary on your hardest decisions. The review looks back over the four electives and states plainly what the portfolio shows and what it does not." }
+    outcomes: [ASP512.O7, ASP512.O8]
+    practice_minutes: 60
+    practice: { en: "Complete the fidelity audit of two portfolio pieces and log every correction; check the glossary against every occurrence of each term; retrieve from memory the reference works of the course and the main positions in translation theory." }
+    lessons:
+      - { n: 1, kind: project, minutes: 70, title: { en: "Assembling the portfolio", ar: "جمع الملف" }, objectives: ["Order the texts and apply one layout throughout", "Compile the glossary and the list of editions", "Check every cross-reference and note number"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The fidelity audit", ar: "تدقيق الأمانة" }, objectives: ["Check every sentence of the portfolio against the Arabic", "Check every technical term against the glossary", "Record and correct each error found"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "The translator's preface and commentary", ar: "مقدمة المترجم وتعليقه" }, objectives: ["State your reader, purpose and policies in a preface", "Write a commentary on six hard decisions", "State plainly what the portfolio does and does not show"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review of the track", ar: "مراجعة المسار" }, objectives: ["Recall the reference works and their uses without notes", "State the main positions in translation theory with their authors", "Explain how the four electives of the track led to the portfolio"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Hunayn b. Ishaq (d. 260/873), Hunayn ibn Ishaq on His Galen Translations, ed. and trans. John C. Lamoreaux (Provo: Brigham Young University Press, 2016).", note: { en: "A translator's account of his own method. Read in module 2." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Jahiz (d. 255/869), Kitab al-Hayawan, ed. 'Abd al-Salam Muhammad Harun, 7 vols (Cairo, 1938 to 1945), the passage on translators in the first volume.", note: { en: "On what a translator must know and on poetry. Read in modules 2 and 9." } }
+  - { id: r3, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah: An Introduction to History, trans. Franz Rosenthal, 3 vols (Princeton University Press, 1958).", note: { en: "A page is translated and compared with Rosenthal in module 6." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "Ibn Khallikan (d. 681/1282), Wafayat al-a'yan. English: Ibn Khallikan's Biographical Dictionary, trans. William MacGuckin de Slane, 4 vols (Paris, 1842 to 1871).", note: { en: "Biographical entries for translation, with an early English version. Used in module 6." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Shafi'i (d. 204/820), al-Risala. English: The Epistle on Legal Theory, ed. and trans. Joseph E. Lowry (New York University Press, 2013); and Majid Khadduri, Islamic Jurisprudence: Shafi'i's Risala (Johns Hopkins Press, 1961).", note: { en: "One text in two translations a half century apart. Used in module 7." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Hariri (d. 516/1122), Maqamat. English: Impostures, trans. Michael Cooperson (New York University Press, 2020); and The Assemblies of al-Hariri, trans. Thomas Chenery and F. Steingass, 2 vols (London, 1867 and 1898).", note: { en: "Two opposite strategies for rhymed prose. Compared in module 8." } }
+  - { id: r7, kind: primary, access: library, cite: "The suspended odes in English: A. J. Arberry, The Seven Odes (London: Allen and Unwin, 1957); Michael A. Sells, Desert Tracings: Six Classic Arabian Odes (Wesleyan University Press, 1989); Alan Jones, Early Arabic Poetry, 2 vols (Reading: Ithaca Press, 1992 and 1996).", note: { en: "Three strategies for early verse, compared in module 9." } }
+  - { id: r8, kind: reference, access: public-domain, cite: "Ibn Manzur (d. 711/1311), Lisan al-'Arab; and Murtada al-Zabidi (d. 1205/1791), Taj al-'arus min jawahir al-Qamus.", note: { en: "The two largest classical dictionaries. Used from module 3 onward." } }
+  - { id: r9, kind: reference, access: public-domain, cite: "Edward William Lane, An Arabic-English Lexicon, 8 parts (London: Williams and Norgate, 1863 to 1893).", note: { en: "The classical dictionaries digested into English. Used from module 3 onward." } }
+  - { id: r10, kind: reference, access: library, cite: "Hans Wehr, A Dictionary of Modern Written Arabic, ed. J Milton Cowan, 4th ed. (Wiesbaden: Harrassowitz, 1979); and R. Dozy, Supplement aux dictionnaires arabes, 2 vols (Leiden: Brill, 1881).", note: { en: "For modern senses and for later usage the classical dictionaries omit." } }
+  - { id: r11, kind: reference, access: public-domain, cite: "al-Sayyid al-Sharif al-Jurjani (d. 816/1413), Kitab al-Ta'rifat; and al-Tahanawi (d. after 1158/1745), Kashshaf istilahat al-funun.", note: { en: "Dictionaries of technical terms, the basis of the glossary in module 5." } }
+  - { id: r12, kind: reference, access: purchase, cite: "M. A. S. Abdel Haleem (trans.), The Qur'an: A New Translation (Oxford University Press, 2004).", note: { en: "A published translation of the meanings, for citing verses quoted in a source." } }
+  - { id: r13, kind: secondary, access: library, cite: "Dimitri Gutas, Greek Thought, Arabic Culture: The Graeco-Arabic Translation Movement in Baghdad and Early 'Abbasid Society (Routledge, 1998).", note: { en: "The standard account of the translation movement. Read for module 2." } }
+  - { id: r14, kind: secondary, access: library, cite: "Lawrence Venuti (ed.), The Translation Studies Reader (Routledge, 2000).", note: { en: "Key essays, including Schleiermacher on the two paths. Read for module 1." } }
+  - { id: r15, kind: secondary, access: library, cite: "Lawrence Venuti, The Translator's Invisibility: A History of Translation (Routledge, 1995).", note: { en: "On foreignizing and domesticating translation. Read for module 1." } }
+  - { id: r16, kind: secondary, access: library, cite: "Eugene A. Nida, Toward a Science of Translating (Leiden: Brill, 1964).", note: { en: "The source of formal and dynamic equivalence. Read for module 1." } }
+  - { id: r17, kind: secondary, access: library, cite: "Christiane Nord, Translating as a Purposeful Activity: Functionalist Approaches Explained (Manchester: St Jerome, 1997).", note: { en: "On how purpose governs method. Read for module 1." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "James Dickins, Sandor Hervey and Ian Higgins, Thinking Arabic Translation: A Course in Translation Method, Arabic to English (Routledge, 2002).", note: { en: "A practical method for Arabic into English. Used in modules 4 and 5." } }
+  - { id: r19, kind: secondary, access: library, cite: "Mona Baker, In Other Words: A Coursebook on Translation (Routledge, 1992).", note: { en: "On equivalence at the level of word, sentence and text." } }
+  - { id: r20, kind: secondary, access: library, cite: "Peter Newmark, A Textbook of Translation (New York: Prentice Hall, 1988).", note: { en: "A working translator's handbook, useful on procedures and revision." } }
+  - { id: r21, kind: secondary, access: library, cite: "Bruce B. Lawrence, The Koran in English: A Biography (Princeton University Press, 2017).", note: { en: "A history of the English translations and their aims. Read for module 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Travis Zadeh, The Vernacular Qur'an: Translation and the Rise of Persian Exegesis (Oxford University Press, 2012).", note: { en: "On the early debate over translating scripture. Read for module 10." } }
+terms:
+  - { term: tarjama, ar: الترجمة, gloss: { en: "Translation; in older usage also a biographical entry." } }
+  - { term: mutarjim, ar: المترجم, gloss: { en: "A translator; the older word is turjuman." } }
+  - { term: naql, ar: النقل, gloss: { en: "Transfer: the classical word for translating a work into Arabic." } }
+  - { term: ta'rib, ar: التعريب, gloss: { en: "Arabicising a foreign word or text." } }
+  - { term: lafz, ar: اللفظ, gloss: { en: "Wording: the expression as distinct from its sense." } }
+  - { term: ma'na, ar: المعنى, gloss: { en: "Meaning: the sense an expression conveys." } }
+  - { term: mustalah, ar: المصطلح, gloss: { en: "A technical term agreed on within a discipline." } }
+  - { term: mu'jam, ar: المعجم, gloss: { en: "A dictionary of the language." } }
+  - { term: madda, ar: المادّة, gloss: { en: "A dictionary entry, under the root of the word." } }
+  - { term: siyaq, ar: السياق, gloss: { en: "Context, which fixes the sense of a word." } }
+  - { term: mushtarak lafzi, ar: المشترك اللفظي, gloss: { en: "A word with more than one unrelated sense." } }
+  - { term: taraduf, ar: الترادف, gloss: { en: "Synonymy, whose existence the lexicographers debated." } }
+  - { term: matn, ar: المتن, gloss: { en: "A base text, as distinct from its commentary." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary woven around a base text." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss or marginal note; in modern use, a footnote." } }
+  - { term: ta'liq, ar: التعليق, gloss: { en: "Annotation added by an editor or translator." } }
+  - { term: saj', ar: السجع, gloss: { en: "Rhymed prose, a standing problem for translators." } }
+  - { term: tarjamat al-ma'ani, ar: ترجمة المعاني, gloss: { en: "Translation of the meanings, the phrase used for renderings of the Qur'an." } }
+  - { term: source text, gloss: { en: "The text being translated, here the Arabic." } }
+  - { term: target text, gloss: { en: "The translation produced, here the English." } }
+  - { term: equivalence, gloss: { en: "The relation a translation claims to its source." } }
+  - { term: formal equivalence, gloss: { en: "Nida's term for keeping close to the form of the source." } }
+  - { term: dynamic equivalence, gloss: { en: "Nida's term for reproducing the effect on the reader." } }
+  - { term: foreignizing, gloss: { en: "Venuti's term for letting the source's strangeness show." } }
+  - { term: domesticating, gloss: { en: "Venuti's term for making the text read as native English." } }
+  - { term: skopos, gloss: { en: "The purpose of a translation, which governs its method." } }
+  - { term: register, gloss: { en: "The level of formality and field of a piece of language." } }
+  - { term: calque, gloss: { en: "A word-for-word copy of a foreign expression." } }
+  - { term: transliteration, gloss: { en: "Writing Arabic words in Latin letters by a fixed system." } }
+  - { term: crib, gloss: { en: "A plain, literal version made as an aid to the original." } }
+  - { term: compensation, gloss: { en: "Making up for a lost effect by another means or place." } }
+  - { term: apparatus, gloss: { en: "The notes, glossary and lists that accompany a text." } }
+  - { term: facing-page edition, gloss: { en: "An edition with source and translation on opposite pages." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with translation practice set beside a published version or a model for self-correction. Every module ends with a practice set. From module 6 each workshop yields a draft piece that is revised in module 11, so the portfolio grows by stages. A word file and an error log are kept throughout. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "An annotated bilingual text portfolio" }
+    minutes: 540
+    brief: { en: "This is the culminating work of the Arabic track. Assemble a portfolio of four texts translated from Arabic into English, each of 300 to 400 Arabic words or, for verse, fifteen to twenty lines, from named editions: one of historical or biographical prose; one from a scholarly discipline, whether law, theology, commentary on the Qur'an or commentary on hadith; one of adab or rhymed prose; and one of verse. Present each as a bilingual text, the Arabic vowelled where a reader needs it, facing your English. Add textual, linguistic and explanatory notes. Supply a translator's preface stating your reader, purpose and policies on terms, names, transliteration and formulas; a glossary of technical terms; a list of editions and of earlier translations consulted; and a commentary of 1,200 words on six hard decisions, at least two compared with a published translation. Verses of the Qur'an quoted in a source are cited by number with their meaning from a named published translation. Legal and theological passages are translated without any ruling or position of your own. The portfolio records careful reading; it is not a certificate of proficiency." }
+    rubric:
+      - { criterion: "Accuracy against the Arabic", levels: ["Frequent errors of sense", "The general sense is right; hard sentences are wrong or evaded", "The translation is accurate throughout, with few slips", "Accurate in every sentence, including particles, emphasis and reference, and difficult places are resolved with evidence"] }
+      - { criterion: "English and register", levels: ["The English is hard to follow", "Readable but uneven, with the Arabic sentence shape showing through", "Clear, natural English in a register suited to each genre", "Each genre has its own fitting voice, and the form of verse and rhymed prose is handled by a stated strategy"] }
+      - { criterion: "Terms and consistency", levels: ["Terms are rendered at random", "A policy is stated but not kept", "Terms, names and transliteration follow the stated policy and the glossary", "The glossary is exact, and contested terms are rendered neutrally with readings attributed in notes"] }
+      - { criterion: "Notes and apparatus", levels: ["No notes, or notes that repeat the text", "Notes are present but uneven or unsourced", "Textual, linguistic and explanatory notes are apt and sourced, with editions listed", "The apparatus would let another reader check every decision, and earlier translations are acknowledged"] }
+      - { criterion: "Method and honesty", levels: ["No account of method", "The preface is general and the commentary describes without reasons", "Preface and commentary state policies and justify six decisions against alternatives", "The commentary weighs published versions fairly, admits what was lost, and states the limits of the portfolio"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of reference works and of positions in translation theory and history; translation of an unseen passage of classical prose with dictionaries, with notes on three decisions and the evidence for three words; and a comparison of two published translations of a short passage against the Arabic, with a reasoned evaluation. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: ASP512.O1, weight: 5, demand: remember }
+      - { outcome: ASP512.O2, weight: 10, demand: understand }
+      - { outcome: ASP512.O3, weight: 15, demand: apply }
+      - { outcome: ASP512.O4, weight: 30, demand: apply }
+      - { outcome: ASP512.O5, weight: 15, demand: analyze }
+      - { outcome: ASP512.O6, weight: 10, demand: analyze }
+      - { outcome: ASP512.O7, weight: 10, demand: evaluate }
+      - { outcome: ASP512.O8, weight: 5, demand: create }
+labs: [translation-workshop]
+scope_notes:
+  en: >-
+    The track's culminating work is a reading and translation portfolio; it is not a certificate of proficiency,
+    and the course does not train interpreters or commercial, legal or sworn translators. It works from Arabic
+    into English only. Legal and theological passages are translated without any ruling or position, and contested
+    terms are rendered neutrally with the readings attributed in notes. The course does not produce new
+    translations of Qur'anic verses: verses are cited by number and their meaning is taken from a named published
+    translation. Any tool used in drafting is disclosed, and every sentence is checked against the Arabic by the
+    learner.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

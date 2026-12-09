@@ -75,7 +75,7 @@ level:
   create: Yaratma
 home:
   h1: "Beş yıllık İslami ilimler eğitimi. Herkese açık."
-  lede: "Alfabeden özgün araştırmaya uzanan, sırayla altmış ders. Her konu kaynakları, alıştırmaları ve tekrarıyla bu sitede. Ücretsiz. Hesap gerekmez. Kendi hızınızda."
+  lede: "Alfabeden özgün araştırmaya uzanan, sırayla altmış ders; her konu kaynakları, alıştırmaları ve tekrarıyla bu sitede yer alacak şekilde planlandı. Konuların taslakları şu anda yazılıyor ve henüz hiçbiri incelenmedi. Ücretsiz. Hesap gerekmez. Kendi hızınızda."
   start: Birinci konuyla başla
   resume: Kaldığım yerden devam et
   map: Gezgini aç
@@ -86,10 +86,10 @@ home:
   statTracks: uzmanlık alanı
   statDomains: bilgi alanı
   statFree: "ücret, hesap veya reklam"
-  covTitle: "Şimdiye kadar yazılanlar"
-  covLessons: "Yazılan konular: {n}/{m}"
+  covTitle: "Şimdiye kadarki taslaklar"
+  covLessons: "Taslağı yazılan konular: {n}/{m}"
   covSpecs: "Tam tanımı hazır dersler: {n}/{m}"
-  covNote: "Konular birinci yıldan başlayarak sırayla yazılıyor. Gösterilen her şey incelenene kadar taslaktır."
+  covNote: "Konuların taslakları birinci yıldan başlayarak sırayla yazılıyor. Bir taslak yalnızca yapısının otomatik denetiminden geçmiştir; henüz hiçbir konu yetkin bir âlim tarafından incelenmedi."
   yoursTitle: Çalışmanız
   yoursEmpty: "Henüz başlamadınız. İlerlemeniz yalnızca bu cihazda tutulur, hiçbir yere gönderilmez."
   yoursDue: kart bugün tekrar edilecek
@@ -222,9 +222,9 @@ course:
   continue: Devam et
   practice: Alıştırma seti
   source: Birincil kaynak
-  written: Hazır
+  written: "Taslak"
   pending: Hazırlanıyor
-  lessonsReady: "{n}/{m} konu hazır"
+  lessonsReady: "{n}/{m} konu taslak halinde"
   labs: Kullanılan laboratuvarlar
   english: İngilizce
   workload: Çalışma yükü
@@ -321,6 +321,7 @@ labs:
   open: Laboratuvarı aç
   soon: Hazırlanıyor
   used: Kullanıldığı dersler
+  englishOnly: "Bu etkinlik yalnızca İngilizce olarak sunulmaktadır."
 gloss:
   title: Sözlük
   lede: "Bütün derslerin bütün temel terimleri, her terimi öğreten dersle birlikte."
@@ -339,9 +340,9 @@ foot:
 state:
   not_started: Başlanmadı
   learning: Öğreniliyor
-  practiced: Pekiştirildi
-  demonstrated: Kanıtlandı
-  retained: Kalıcı
+  practiced: "Tamamlandı"
+  demonstrated: "Hatırlandı, öz değerlendirme"
+  retained: "Haftalarca hatırlandı, öz değerlendirme"
   needs_review: Tekrar gerekli
 js:
   check: Kontrol et

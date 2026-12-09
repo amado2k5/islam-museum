@@ -75,7 +75,7 @@ level:
   create: Crear
 home:
   h1: "Cinco años de estudios islámicos. Abiertos a todo el mundo."
-  lede: "Sesenta cursos en orden, del alfabeto a la investigación original. Cada lección está en este sitio, con sus fuentes, su práctica y su repaso. Gratis. Sin cuenta. A tu ritmo."
+  lede: "Sesenta cursos en orden, del alfabeto a la investigación original, pensados para que cada lección reúna en este sitio sus fuentes, su práctica y su repaso. Las lecciones se están redactando ahora y ninguna ha sido revisada todavía. Gratis. Sin cuenta. A tu ritmo."
   start: Empezar por la primera lección
   resume: Continuar donde lo dejaste
   map: Abrir el explorador
@@ -86,10 +86,10 @@ home:
   statTracks: especializaciones
   statDomains: campos del saber
   statFree: pagos, cuentas o anuncios
-  covTitle: "Escrito hasta ahora"
-  covLessons: "Lecciones escritas: {n} de {m}"
+  covTitle: "Borradores hasta ahora"
+  covLessons: "Lecciones en borrador: {n} de {m}"
   covSpecs: "Cursos con especificación completa: {n} de {m}"
-  covNote: "Las lecciones se escriben en orden, empezando por el primer año. Todo lo que se muestra es un borrador hasta su revisión."
+  covNote: "Las lecciones se redactan en orden, empezando por el primer año. Un borrador solo ha pasado una comprobación automática de su estructura; ninguna lección ha sido revisada aún por un especialista cualificado."
   yoursTitle: Tu estudio
   yoursEmpty: "Aún no has empezado. Tu progreso se guarda solo en este dispositivo; no se envía nada a ningún sitio."
   yoursDue: tarjetas para repasar hoy
@@ -222,9 +222,9 @@ course:
   continue: Continuar
   practice: Serie de ejercicios
   source: Fuente primaria
-  written: Disponible
+  written: "Borrador"
   pending: En preparación
-  lessonsReady: "{n} de {m} lecciones listas"
+  lessonsReady: "{n} de {m} lecciones en borrador"
   labs: Laboratorios utilizados
   english: en inglés
   workload: Carga de trabajo
@@ -321,6 +321,7 @@ labs:
   open: Abrir el laboratorio
   soon: En preparación
   used: Se usa en
+  englishOnly: "Esta actividad solo está disponible en inglés."
 gloss:
   title: Glosario
   lede: "Todos los términos clave de todos los cursos, con el curso que los enseña."
@@ -339,9 +340,9 @@ foot:
 state:
   not_started: Sin empezar
   learning: Aprendiendo
-  practiced: Practicado
-  demonstrated: Demostrado
-  retained: Retenido
+  practiced: "Completado"
+  demonstrated: "Recordado, autoevaluado"
+  retained: "Recordado durante semanas, autoevaluado"
   needs_review: Por repasar
 js:
   check: Comprobar

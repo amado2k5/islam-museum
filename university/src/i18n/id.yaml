@@ -75,7 +75,7 @@ level:
   create: Mencipta
 home:
   h1: "Lima tahun studi Islam. Terbuka untuk semua."
-  lede: "Enam puluh kursus berurutan, dari mengenal huruf hingga penelitian orisinal. Setiap pelajaran ada di situs ini, lengkap dengan sumber, latihan, dan ulangannya. Gratis. Tanpa akun. Sesuai kecepatan Anda sendiri."
+  lede: "Enam puluh kursus berurutan, dari mengenal huruf hingga penelitian orisinal, dirancang agar setiap pelajaran memuat sumber, latihan, dan ulangannya di situs ini. Pelajaran sedang disusun sebagai draf dan belum ada yang ditelaah. Gratis. Tanpa akun. Sesuai kecepatan Anda sendiri."
   start: Mulai dari pelajaran pertama
   resume: Lanjutkan dari tempat terakhir
   map: Buka penjelajah
@@ -86,10 +86,10 @@ home:
   statTracks: spesialisasi
   statDomains: bidang ilmu
   statFree: "biaya, akun, atau iklan"
-  covTitle: "Yang sudah ditulis"
-  covLessons: "Pelajaran yang sudah ditulis: {n} dari {m}"
+  covTitle: "Draf sejauh ini"
+  covLessons: "Pelajaran berupa draf: {n} dari {m}"
   covSpecs: "Kursus dengan spesifikasi lengkap: {n} dari {m}"
-  covNote: "Pelajaran ditulis berurutan, mulai dari tahun pertama. Semua yang ditampilkan adalah draf sampai ditelaah."
+  covNote: "Pelajaran disusun berurutan, mulai dari tahun pertama. Sebuah draf hanya lolos pemeriksaan otomatis atas strukturnya; belum ada pelajaran yang ditelaah oleh ulama yang berkompeten."
   yoursTitle: Studi Anda
   yoursEmpty: "Anda belum memulai. Kemajuan Anda hanya disimpan di perangkat ini; tidak ada yang dikirim ke mana pun."
   yoursDue: kartu untuk diulang hari ini
@@ -222,9 +222,9 @@ course:
   continue: Lanjutkan
   practice: Kumpulan latihan
   source: Sumber primer
-  written: Siap
+  written: "Draf"
   pending: Sedang disiapkan
-  lessonsReady: "{n} dari {m} pelajaran siap"
+  lessonsReady: "{n} dari {m} pelajaran berupa draf"
   labs: Lab yang digunakan
   english: dalam bahasa Inggris
   workload: Beban belajar
@@ -321,6 +321,7 @@ labs:
   open: Buka lab
   soon: Sedang disiapkan
   used: Digunakan di
+  englishOnly: "Aktivitas ini hanya tersedia dalam bahasa Inggris."
 gloss:
   title: Glosarium
   lede: "Setiap istilah kunci dari setiap kursus, beserta kursus yang mengajarkannya."
@@ -339,9 +340,9 @@ foot:
 state:
   not_started: Belum dimulai
   learning: Sedang dipelajari
-  practiced: Sudah dilatih
-  demonstrated: Terbukti
-  retained: Melekat
+  practiced: "Selesai"
+  demonstrated: "Teringat, penilaian diri"
+  retained: "Teringat selama berminggu-minggu, penilaian diri"
   needs_review: Perlu diulang
 js:
   check: Periksa

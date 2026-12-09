@@ -75,7 +75,7 @@ level:
   create: Créer
 home:
   h1: "Cinq années d'études islamiques. Ouvertes à tous."
-  lede: "Soixante cours à suivre dans l'ordre, de l'alphabet à la recherche originale. Chaque leçon se trouve sur ce site, avec ses sources, son entraînement et sa révision. Gratuit. Sans compte. À votre rythme."
+  lede: "Soixante cours à suivre dans l'ordre, de l'alphabet à la recherche originale, conçus pour que chaque leçon réunisse sur ce site ses sources, son entraînement et sa révision. Les leçons sont en cours de rédaction et aucune n'a encore été relue. Gratuit. Sans compte. À votre rythme."
   start: Commencer par la première leçon
   resume: Reprendre où vous en étiez
   map: Ouvrir l'explorateur
@@ -86,10 +86,10 @@ home:
   statTracks: spécialisations
   statDomains: domaines du savoir
   statFree: frais, compte ou publicité
-  covTitle: "Rédigé à ce jour"
-  covLessons: "Leçons rédigées : {n} sur {m}"
+  covTitle: "Brouillons à ce jour"
+  covLessons: "Leçons à l'état de brouillon : {n} sur {m}"
   covSpecs: "Cours entièrement décrits : {n} sur {m}"
-  covNote: "Les leçons sont rédigées dans l'ordre, à partir de la première année. Tout ce qui est affiché reste un brouillon jusqu'à sa relecture."
+  covNote: "Les leçons sont rédigées dans l'ordre, à partir de la première année. Un brouillon n'a passé qu'un contrôle automatique de sa structure ; aucune leçon n'a encore été relue par un savant qualifié."
   yoursTitle: Votre apprentissage
   yoursEmpty: "Vous n'avez pas encore commencé. Votre progression est conservée sur cet appareil uniquement. Rien n'est envoyé nulle part."
   yoursDue: cartes à réviser aujourd'hui
@@ -222,9 +222,9 @@ course:
   continue: Continuer
   practice: Série d'exercices
   source: Source primaire
-  written: Disponible
+  written: "Brouillon"
   pending: En préparation
-  lessonsReady: "{n} sur {m} leçons prêtes"
+  lessonsReady: "{n} sur {m} leçons en brouillon"
   labs: Laboratoires utilisés
   english: en anglais
   workload: Charge de travail
@@ -321,6 +321,7 @@ labs:
   open: Ouvrir le laboratoire
   soon: En préparation
   used: Utilisé dans
+  englishOnly: "Cette activité n'est disponible qu'en anglais."
 gloss:
   title: Glossaire
   lede: "Tous les termes clés de tous les cours, avec le cours qui les enseigne."
@@ -339,9 +340,9 @@ foot:
 state:
   not_started: Non commencé
   learning: En apprentissage
-  practiced: Pratiqué
-  demonstrated: Démontré
-  retained: Retenu
+  practiced: "Terminé"
+  demonstrated: "Rappelé, auto-évalué"
+  retained: "Rappelé sur plusieurs semaines, auto-évalué"
   needs_review: À réviser
 js:
   check: Vérifier

@@ -89,8 +89,9 @@ ${bare ? "" : `<footer class="foot">
 export function courseCard(site, lang, c, { compact = false } = {}) {
   const T = site.T(lang);
   const ready = c.lessons.filter((l) => l.written).length;
-  const sub = c.hasSpec ? `${c.hours} ${T("unit.h")} · ${c.lessons.length} ${T("unit.lessons")}` : T("prog.notYet");
-  return `<a class="cc st-${c.strand} k-${c.kind}${c.hasSpec ? "" : " cc-empty"}" href="${u(lang, "courses", c.code)}" data-course="${c.code}" data-year="${c.year}" data-strand="${c.strand}" data-kind="${c.kind}"><span class="cc-top"><b class="cc-code">${c.code}</b><span class="cc-state" data-state="course:${c.code}"></span></span><span class="cc-title">${esc(tx(c.title, lang))}</span>${compact ? "" : `<span class="cc-short">${esc(tx(c.short, lang))}</span>`}<span class="cc-meta">${esc(sub)}${c.hasSpec && ready < c.lessons.length ? ` · <span class="cc-ready">${ready}/${c.lessons.length}</span>` : ""}</span><span class="bar"><i data-bar="course:${c.code}"></i></span></a>`;
+  // Say what the count is: drafted lessons (passed the structural checker), never "ready" ones.
+  const sub = c.hasSpec ? `${c.hours} ${T("unit.h")} · ${ready ? T("course.lessonsReady", { n: ready, m: c.lessons.length }) : `${c.lessons.length} ${T("unit.lessons")}`}` : T("prog.notYet");
+  return `<a class="cc st-${c.strand} k-${c.kind}${c.hasSpec ? "" : " cc-empty"}" href="${u(lang, "courses", c.code)}" data-course="${c.code}" data-year="${c.year}" data-strand="${c.strand}" data-kind="${c.kind}"><span class="cc-top"><b class="cc-code">${c.code}</b><span class="cc-state" data-state="course:${c.code}"></span></span><span class="cc-title">${esc(tx(c.title, lang))}</span>${compact ? "" : `<span class="cc-short">${esc(tx(c.short, lang))}</span>`}<span class="cc-meta">${esc(sub)}</span><span class="bar"><i data-bar="course:${c.code}"></i></span></a>`;
 }
 const chip = (site, lang, code) => { const c = site.cur.courses.get(code); return c ? `<a class="chip st-${c.strand}" href="${u(lang, "courses", code)}" data-chip="${code}" title="${esc(tx(c.title, lang))}"><b>${code}</b> <span>${esc(tx(c.title, lang))}</span></a>` : `<span class="chip">${esc(code)}</span>`; };
 export { chip };
@@ -177,7 +178,7 @@ export function pathwaysPage(site, lang) {
     return `<article class="track" id="track-${t.id}" data-track="${t.id}">
   <header><div><span class="track-p">${t.prefix}</span><h3>${esc(tx(t.title, lang))}</h3></div>${ring("track:" + t.id, "ring-l")}</header>
   <p class="track-b"><b>${esc(T("path.becomes"))}.</b> ${esc(tx(t.becomes, lang))}</p>
-  <div class="track-cols"><div><h4>${esc(T("path.foundation"))}</h4><p class="chips">${(t.foundation || []).map((c) => chip(site, lang, c)).join("")}</p></div><div><h4>${esc(T("path.four"))}</h4><ol class="four">${four}</ol></div></div>
+  <div class="track-cols"><div><h4>${esc(T("path.foundation"))}</h4><p class="chips">${(t.foundation || []).map((c) => chip(site, lang, c)).join("")}</p>${t.alongside?.length ? `<h4>${esc(T("explore.with"))}</h4><p class="chips">${t.alongside.map((c) => chip(site, lang, c)).join("")}</p>` : ""}</div><div><h4>${esc(T("path.four"))}</h4><ol class="four">${four}</ol></div></div>
   <p class="track-c"><b>${esc(T("path.culminating"))}.</b> ${esc(tx(t.culminating, lang))}</p>
   <p class="track-x"><b>${esc(T("path.boundary"))}.</b> ${esc(tx(t.boundary, lang))}</p>
   <p class="track-a"><button class="btn btn-primary" type="button" data-follow="${t.id}" data-on="${esc(T("path.following"))}" data-off="${esc(T("path.follow"))}">${esc(T("path.follow"))}</button><a class="btn" href="${u(lang, "explore")}?track=${t.id}">${esc(T("nav.explore"))} ${ICON.arrow}</a></p>
@@ -269,7 +270,14 @@ export function labsPage(site, lang) {
 
 export function labPage(site, lang, lab) {
   const T = site.T(lang);
-  const body = `<header class="page-h"><div><p class="crumbs"><a href="${u(lang, "labs")}">${esc(T("labs.title"))}</a></p><h1>${esc(tx(lab.title, lang))}</h1><p class="lede">${esc(tx(lab.summary, lang))}</p></div></header><p class="lab-limits callout callout-careful"><strong class="callout-label">${esc(T("course.scope"))}</strong> ${esc(tx(lab.limits, lang))}</p><section class="lab" data-lab="${lab.id}"><noscript><p>This lab needs scripts to run.</p></noscript></section>`;
+  // The labs themselves are written in English only (fourth review, A3 and screenshot 06). On a page in any other
+  // language, a text that falls back to English and the whole lab body are marked lang="en" dir="ltr", so that a
+  // right-to-left page does not reorder their punctuation or give them an Arabic-script font, and one caution, in
+  // the page's language, says so. The scope statement and that notice are a single box just above the activity.
+  const en = lang !== "en";
+  const fb = (o) => (en && !(o && typeof o === "object" && o[lang]) ? ' lang="en" dir="ltr"' : "");
+  const enOnly = en ? `<span class="lab-en-only">${esc(T("labs.englishOnly"))}</span>` : "";
+  const body = `<header class="page-h"><div><p class="crumbs"><a href="${u(lang, "labs")}">${esc(T("labs.title"))}</a></p><h1${fb(lab.title)}>${esc(tx(lab.title, lang))}</h1><p class="lede"${fb(lab.summary)}>${esc(tx(lab.summary, lang))}</p></div></header><p class="lab-limits callout callout-careful"><strong class="callout-label">${esc(T("course.scope"))}</strong> <span${fb(lab.limits)}>${esc(tx(lab.limits, lang))}</span>${enOnly}</p><section class="lab" data-lab="${lab.id}"${en ? ' lang="en" dir="ltr"' : ""}><noscript><p>This lab needs scripts to run.</p></noscript></section>`;
   return shell(site, lang, { page: "labs", title: tx(lab.title, lang), desc: tx(lab.summary, lang), body, rest: `labs/${lab.id}/` });
 }
 

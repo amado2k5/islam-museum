@@ -21,9 +21,12 @@ const isStr = (s) => typeof s === "string" && s.trim().length > 0;
 export function forbidden(raw) {
   const out = [];
   if (/[ﷺﷻﷰ-ﷹ]/.test(raw)) out.push("contains a typed honorific ligature (never type honorifics; the site adds them)");
-  if (/\((?:pbuh|saws?|swt|r\.?a\.?|a\.?s\.?)\)|\bpbuh\b|peace be upon him|sallallahu|صلى الله عليه وسلم|رضي الله عن|عليه السلام|عليه الصلاة/i.test(raw)) out.push("contains a typed honorific phrase (never type honorifics)");
+  // "(as)" in lower case is ordinary English; the abbreviation is caught in capitals or with full stops.
+  if (/\((?:AS|A\.S\.?|a\.s\.?)\)/.test(raw)) out.push("contains a typed honorific phrase (never type honorifics)");
+  if (/\((?:pbuh|saws?|swt|r\.?a\.?)\)|\bpbuh\b|peace be upon him|sallallahu|صلى الله عليه وسلم|رضي الله عن|عليه السلام|عليه الصلاة/i.test(raw)) out.push("contains a typed honorific phrase (never type honorifics)");
   if (/[ٱۖ-ۭ]/.test(raw)) out.push("contains Qur'anic orthography (alef wasla or annotation signs): the Qur'an is never typed, cite it by reference");
   if (/—/.test(raw)) out.push("contains an em dash: use a comma, a colon or parentheses");
+  { const m = /(?<![\u2066\]])\([^()\n]*[\u0600-\u06FF][^()\n]*\)(?!\u2069)/.exec(raw); if (m) out.push(`a parenthetical with Arabic script must be wrapped in U+2066 ... U+2069 so it does not draw the wrong way round: ${m[0].slice(0, 50)}`); }
   return out;
 }
 
@@ -108,7 +111,7 @@ export function parseLesson(raw) {
   return { meta, sections, blocks, prose: prose.join("\n"), errors, raw: text };
 }
 
-function checkExercise(x, at, E) {
+function checkExercise(x, at, E, W = () => {}) {
   if (!x || typeof x !== "object") return E(`${at}: empty exercise`);
   if (!EXERCISE_TYPES.includes(x.type)) return E(`${at}: type must be one of ${EXERCISE_TYPES.join(", ")}`);
   if (words(x.prompt) < 3) E(`${at}: prompt is missing`);
@@ -151,7 +154,8 @@ function checkExercise(x, at, E) {
   } else if (x.type === "respond") {
     if (!(x.min_words >= 10 && x.min_words <= 1500)) E(`${at}: min_words must be 10 to 1500`);
     if (!Array.isArray(x.rubric) || x.rubric.length < 3 || x.rubric.length > 6) E(`${at}: rubric needs 3 to 6 points`);
-    if (words(x.model) < 40) E(`${at}: model answer must be at least 40 words`);
+    if (words(x.model) < 60) E(`${at}: model answer must be at least 60 words`);
+    else if (words(x.model) > 200) W(`${at}: the model answer is ${words(x.model)} words; the contract asks for 60 to 200`);
   }
 }
 
@@ -230,7 +234,7 @@ export function checkLesson(L, spec, fileName) {
     const where = `exercise ${x?.id || i + 1}`;
     if (!/^[a-z][a-z0-9-]*$/.test(String(x?.id || "")) || ids.has(x.id)) E(`${where}: id must be unique in the lesson, like q1`);
     ids.add(x?.id);
-    checkExercise(x, where, E);
+    checkExercise(x, where, E, W);
   });
   if (ex.length < 6) E(`a lesson needs at least six exercises (has ${ex.length})`);
   if (new Set(ex.map((b) => b.data.type)).size < 3) E("use at least three different exercise types");
