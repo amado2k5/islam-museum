@@ -14,6 +14,9 @@ import { ATLAS, BODY_PX, FIN_PAD, FIN_PX, FIN_TILES, GILL, type MedianFin, NOSE_
 import { SCALE_TILT } from "./skin";
 import type { FishSpecies } from "./species";
 
+/** how much of a wholly silver skin is mirror, and so is not there to scatter light as paint does */
+export const SILVER = 0.8;
+
 /** Turn a vector by a unit quaternion. */
 export const rotateQ = (q: V4, v: V3): V3 => v.add(cross(q.xyz, cross(q.xyz, v).add(v.mul(q.w))).mul(2));
 /** Turn a vector about a unit axis (Rodrigues). */
@@ -115,8 +118,14 @@ export function fishMaterial(sp: FishSpecies, atlas: THREE.Texture, m: Medium): 
   // the fins' membranes are partly see-through: their alpha becomes the share of the pixel's samples they cover
   // (the picture is drawn with four samples and its alpha is set to one at the end), their cut margins none
   mat.alphaToCoverage = true;
-  mat.roughnessNode = mix(float(0.55), mix(float(sp.rough), float(0.12), inEye), body);
-  mat.metalnessNode = float(0);
+  // Silvery skin is a mirror, not white paint (review of 8 December 2026, D12: "some fish look lit apart from
+  // their surroundings"): its plates of guanine give the light back as a mirror does, so a silver flank in the
+  // sea is the colour of the water it mirrors, and flashes only where it catches the sun or a lamp. Painted as a
+  // white that scatters light it was the brightest thing in every view, and a school stood off its reef like
+  // paper. So where the skin is silver it is given to the lights as metal, which takes it out of what scatters.
+  const silver = tex.a.mul(body);
+  mat.roughnessNode = mix(float(0.55), mix(mix(float(sp.rough), float(0.34), silver), float(0.12), inEye), body);
+  mat.metalnessNode = silver.mul(SILVER).mul(float(1).sub(inEye));
   // scales: rows of overlapping scales, each a low dome that rises toward its free edge behind; drawn as a relief in
   // metres and faded where a scale is smaller than a few pixels
   const sz = sp.paint.scale;
@@ -153,8 +162,7 @@ export function fishMaterial(sp: FishSpecies, atlas: THREE.Texture, m: Medium): 
   // the water, and less of the light scattered from all round than the back does (indirect light only)
   const nWo = normalize(normalWorld);
   mat.aoNode = mix(float(1), mix(float(0.38), float(1), smoothstep(-0.85, 0.7, nWo.y)), body);
-  // silvery skin mirrors the water about it: the open water in the reflected direction, by its silver share
-  const silver = tex.a.mul(body);
+  // and it mirrors the water about it: the open water in the reflected direction, by its silver share
   const view = normalize(positionWorld.sub(m.eye));
   const nW = normalize(normalWorld);
   const r = reflect(view, nW);

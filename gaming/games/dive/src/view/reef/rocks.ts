@@ -10,7 +10,7 @@ import { abs, attribute, cameraPosition, cameraViewMatrix, cameraWorldMatrix, cr
 import { REEF, type Terrain, patchReefsIn, reefShare } from "../../data/terrain";
 import { bumped } from "../floor";
 import type { Model, Pair } from "../media";
-import { luma, reefGrowth, triplanar } from "../surfaces";
+import { limeGrain, luma, reefGrowth, triplanar } from "../surfaces";
 import type { F, V3 } from "../tsl";
 import { type Item, placing } from "./scatter";
 
@@ -94,7 +94,9 @@ export function rockMaterial(model: Model, stone: Pair): THREE.MeshStandardNodeM
   const q = p.mul(2.3).add(vec3(0.61, 0.27, 0.43));
   const fine = luma(texture(stone.c, vec2(q.z, q.y)).rgb.mul(w.x).add(texture(stone.c, vec2(q.x, q.z)).rgb.mul(w.y)).add(texture(stone.c, vec2(q.x, q.y)).rgb.mul(w.z)));
   const closer = mix(float(1), fine.div(0.3).mul(0.62).add(0.38), arm);
-  const limestone: V3 = grain.mul(closer).mul(luma(far.colour).div(0.3).mul(0.5).add(0.5)).mul(shade).mul(vec3(1.5, 1.42, 1.3));
+  // (and nearer than any reading of the photograph holds, the stone's own grain and bore-holes)
+  const lime = limeGrain(p, p.sub(cameraPosition).length() as unknown as F);
+  const limestone: V3 = grain.mul(closer).mul(lime.shade).mul(luma(far.colour).div(0.3).mul(0.5).add(0.5)).mul(shade).mul(vec3(1.5, 1.42, 1.3));
   let colour = reefGrowth(limestone, p, relief.y);
   // sponge and crust in patches, where the rock carries life (the instance's own measure of it)
   const life = (attribute("aux", "vec4") as unknown as { y: F }).y;
@@ -105,7 +107,7 @@ export function rockMaterial(model: Model, stone: Pair): THREE.MeshStandardNodeM
   const settled = smoothstep(0.86, 0.98, relief.y).mul(smoothstep(-0.2, 0.5, mx_noise_float(p.mul(0.9))));
   colour = mix(colour, vec3(0.78, 0.74, 0.64), settled.mul(0.5));
   material.colorNode = colour;
-  material.normalNode = transformNormalToView(grown.normal);
+  material.normalNode = transformNormalToView(bumped(grown.normal, p, lime.height));
   material.roughnessNode = near.rough.mul(0.3).add(0.64);
   material.metalnessNode = float(0);
   return material;
@@ -126,7 +128,12 @@ export function builtRockMaterial(stone: Pair, life: number, silt = 0.5): THREE.
   // a second, closer reading of the same photograph gives it grain at arm's length
   const k = triplanar(stone, p.mul(0.23), relief, 1.3);
   const close = triplanar(stone, p.mul(0.71).add(vec3(0.37, 0.11, 0.73)), relief, 1.1);
-  const grain = luma(close.colour).div(0.3).mul(0.45).add(0.55);
+  // (a third reading, closer again, for a diver within arm's reach, as the scanned rocks have; and below what
+  // any reading of the photograph holds, the stone's own grain and bore-holes)
+  const reach = p.sub(cameraPosition).length() as unknown as F;
+  const closest = triplanar(stone, p.mul(2.3).add(vec3(0.61, 0.27, 0.43)), relief, 1.0);
+  const lime = limeGrain(p, reach);
+  const grain = luma(close.colour).div(0.3).mul(0.45).add(0.55).mul(mix(float(1), luma(closest.colour).div(0.3).mul(0.55).add(0.45), smoothstep(3.4, 0.9, reach))).mul(lime.shade);
   // the hollows are dark, and what looks down sees no sky at all
   const under = smoothstep(0.3, -0.55, relief.y);
   const shade = float(1.08).sub(cavity.mul(0.6)).mul(mix(float(1), float(0.6), under));
@@ -134,12 +141,12 @@ export function builtRockMaterial(stone: Pair, life: number, silt = 0.5): THREE.
   let colour = reefGrowth(limestone, p, relief.y);
   // sponge and crust in patches; thickest in the shade, where no coral crowds them out
   const where = smoothstep(0.1, 0.3, mx_noise_float(p.mul(0.37).add(vec3(2.2, 9.1, 4.4)))).mul(under.mul(0.5).add(0.55)).mul(life);
-  const grown = crusted(colour, normalize(mix(k.normal, close.normal, 0.4)), p, where, grain.mul(0.7).add(0.3).mul(shade.mul(0.5).add(0.5)));
+  const grown = crusted(colour, normalize(mix(mix(k.normal, close.normal, 0.4), closest.normal, smoothstep(2.4, 0.7, reach).mul(0.45))), p, where, grain.mul(0.7).add(0.3).mul(shade.mul(0.5).add(0.5)));
   colour = grown.colour;
   const settled = smoothstep(0.86, 0.98, relief.y).mul(smoothstep(-0.2, 0.5, mx_noise_float(p.mul(0.9))));
   colour = mix(colour, vec3(0.78, 0.74, 0.64), settled.mul(silt));
   material.colorNode = colour;
-  material.normalNode = (cameraViewMatrix as unknown as { transformDirection(v: V3): V3 }).transformDirection(grown.normal);
+  material.normalNode = (cameraViewMatrix as unknown as { transformDirection(v: V3): V3 }).transformDirection(bumped(grown.normal, p, lime.height));
   material.roughnessNode = k.rough.mul(0.3).add(0.62);
   material.metalnessNode = float(0);
   return material;

@@ -18,13 +18,14 @@ import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
 import { bumped } from "../floor";
-import type { Medium } from "../optics";
+import { type Medium, seaAround, wet } from "../optics";
 import type { Media, Pair } from "../media";
 import { fbm3 } from "../reef/forms";
-import { seeded } from "../reef/rocks";
+import { builtRockMaterial, seeded } from "../reef/rocks";
 import { reefGrowth, triplanar } from "../surfaces";
 import type { F, V2, V3 } from "../tsl";
-import { Astrolabe } from "./astrolabe";
+import { Astrolabe, brass } from "./astrolabe";
+import { goldMaterial } from "./hoard";
 import { GLAZE, type Pattern, diaper, merlons, piercedWork, tilework } from "./patterns";
 import { CAPITAL, type Carving, WIDE, capitalCarving, capitalProfile, capitalSquare, carvingPlace } from "./capital";
 import { muqarnasRun, reach } from "./muqarnas";
@@ -113,6 +114,8 @@ function stone(pair: Pair | undefined, p: V3, n: V3, tiles: number, tint: readon
 const PLASTER: readonly [number, number, number] = [2.5, 2.36, 2.02];
 
 interface Looks {
+  /** the water, for what a glaze gives back of it */
+  medium?: Medium;
   plaster?: Pair;
   blocks?: Pair;
   tiles: Pattern;
@@ -120,6 +123,24 @@ interface Looks {
   crest: Pattern;
   net: Pattern;
   pierced: Pattern;
+}
+
+/**
+ * What a glaze gives back of its surroundings (review of 8 December 2026, D12: "glazed tile does not shine as
+ * itself"). A glaze is glass: it mirrors what is about it, faintly seen square on and strongly seen along the wall,
+ * and that mirror is what the eye knows it by. Under water the glass and the water are nearly alike to light, so
+ * far less comes back than in air (the true share seen square on is under half of one in a hundred; it is set at two
+ * here, which is a liberty, taken so that the glaze can be told from the plaster in a picture). `gloss` is where the
+ * glaze is and how whole.
+ */
+function sheen(m: Medium, normal: V3, gloss: F): V3 {
+  const p = positionWorld as unknown as V3;
+  const view = normalize(p.sub(cameraPosition as unknown as V3));
+  const square = max(dot(normal, view.negate()), 0);
+  const least = mix(float(0.045), float(0.02), wet(m));
+  const share = least.add(float(1).sub(least).mul(float(1).sub(square).pow(5)));
+  const back = view.sub(normal.mul(dot(view, normal).mul(2)));
+  return seaAround(m, back as unknown as V3, max(p.y.negate(), 0) as unknown as F).mul(share).mul(gloss) as unknown as V3;
 }
 
 /**
@@ -171,9 +192,12 @@ function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [numbe
   const glazed = dado > 0 ? band(y, 0.3, dado + CREST) : float(0);
   const aged = sea(colour, rough, p, n.y, y, 1);
   material.colorNode = mix(aged.colour, colour, glazed.mul(0.8));
-  material.roughnessNode = mix(aged.rough, rough, glazed.mul(0.8));
+  const roughness = mix(aged.rough, rough, glazed.mul(0.8));
+  material.roughnessNode = roughness;
   material.normalNode = seen(normal);
   material.metalnessNode = float(0);
+  // (the glaze mirrors the water and the sky; a lost tile, its mortar and the plaster do not)
+  if (dado > 0 && k.medium) material.emissiveNode = sheen(k.medium, normal, glazed.mul(upright).mul(float(1).sub(smoothstep(0.25, 0.6, roughness))) as unknown as F);
   if (pierce) {
     material.opacityNode = cut;
     material.alphaTest = 0.3;
@@ -253,6 +277,8 @@ function pavingMaterial(k: Looks, cx: number, cz: number): THREE.MeshStandardNod
   material.roughnessNode = aged.rough;
   material.normalNode = seen(normal);
   material.metalnessNode = float(0);
+  // (the small glazed tiles and the cut-tile border give back the window of sky to an eye that looks along the floor)
+  if (k.medium) material.emissiveNode = sheen(k.medium, normal, flat.mul(float(1).sub(drift)).mul(float(1).sub(smoothstep(0.3, 0.62, aged.rough))) as unknown as F);
   return material;
 }
 
@@ -771,9 +797,10 @@ export function blocksOf(outline: readonly (readonly [number, number])[], cell =
 }
 
 /** The court's surfaces: the two photographs it uses, and its patterns, drawn once. */
-async function looksOf(media: Media | undefined, seed: number, textureSize: number): Promise<Looks> {
+async function looksOf(media: Media | undefined, seed: number, textureSize: number, medium?: Medium): Promise<Looks> {
   await media?.loadPairs(["white_plaster_02", "sandstone_blocks_05"]);
   return {
+    medium,
     plaster: media?.pair("white_plaster_02"),
     blocks: media?.pair("sandstone_blocks_05"),
     tiles: tilework(textureSize, 4, (67.5 * Math.PI) / 180, seed + 1, 0.05),
@@ -789,15 +816,15 @@ const arcadeMaterial = (k: Looks, y0: number): THREE.MeshStandardNodeMaterial =>
 const screenMaterial = (k: Looks, y0: number): THREE.MeshStandardNodeMaterial => wallMaterial(k, y0, 0, [SPRING, FRIEZE[1]], [SPRING, FRIEZE[1]], undefined, k.pierced);
 
 /** The pieces of the court that are judged alone before they are trusted in it (room.ts), named as the reef names its kinds. */
-export const PIECES = ["court:capital", "court:bay", "court:panel", "court:muqarnas", "court:astrolabe", "court:astrolabe-open"] as const;
+export const PIECES = ["court:capital", "court:bay", "court:panel", "court:muqarnas", "court:astrolabe", "court:astrolabe-open", "court:materials", "court:metals", "court:stones"] as const;
 export type PieceName = (typeof PIECES)[number];
 export interface Piece {
   group: THREE.Group;
   /** how wide and how tall it stands */
   wide: number;
   tall: number;
-  /** the part of it to be seen close: how high over the floor, and how far its face stands toward the eye */
-  detail: { y: number; out: number };
+  /** the part of it to be seen close: how high over the floor, how far its face stands toward the eye, and (if not its middle) how far to the east */
+  detail: { y: number; out: number; x?: number };
   /** the sixth picture, which for a coral is taken from above: for masonry, from where a diver sees it aslant (degrees, and metres off) */
   aslant: { yaw: number; pitch: number; far: number };
   /** what is done to it as it is brought out to be looked at (the instrument is shut, or opened) */
@@ -817,6 +844,8 @@ function instrumentStand(): THREE.BufferGeometry {
   }, () => 0, (a, t) => (t > 0.25 && t < 0.72 ? -0.014 * flute(a) * Math.sin(ramp(t, 0.25, 0.72) * Math.PI) ** 0.5 : 0));
   return join([drum, new THREE.CylinderGeometry(0.36, 0.36, 0.03, 96).translate(0, 0.815, 0), box(0.4, 0.04, 0.035, 0, 0.83, 0.04), box(0.4, 0.04, 0.035, 0, 0.83, -0.04)]);
 }
+/** the row of materials in the test room: a slab of each (wide by tall) a step apart, and a ball this far before it */
+export const MATERIALS = { step: 0.62, wide: 0.46, tall: 0.72, ball: 0.15, before: 0.3 } as const;
 /** how high over the floor the instrument's middle stands on its stand, and how great it is made (a radius of half a metre) */
 const INSTRUMENT = { y: 0.83 + 0.5 - 0.03, scale: 0.5 } as const;
 
@@ -845,7 +874,7 @@ export class Court {
     for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) high = Math.max(high, terrain.height(at.x + (i / 4) * (HALF_W + 1), at.z + (j / 4) * (HALF_D + 1)));
     const court = new Court(at.x, at.z, high + 0.35);
     const y0 = court.floor;
-    const looks = await looksOf(media, seed, textureSize);
+    const looks = await looksOf(media, seed, textureSize, medium);
     const add = (geometry: THREE.BufferGeometry, material: THREE.Material, name: string): THREE.Mesh => {
       const mesh = new THREE.Mesh(geometry, material);
       mesh.name = name;
@@ -1009,7 +1038,7 @@ export class Court {
    * on a stub of wall, low enough to be seen from under.
    */
   static async pieces(media: Media | undefined, medium: Medium, at: { x: number; z: number }, floor: number, seed: number, textureSize = 2048): Promise<Record<PieceName, Piece>> {
-    const looks = await looksOf(media, seed, textureSize);
+    const looks = await looksOf(media, seed, textureSize, medium);
     const carving = capitalCarving();
     const stand = (name: string): THREE.Group => {
       const g = new THREE.Group();
@@ -1054,7 +1083,44 @@ export class Court {
     astrolabe.group.position.set(0, INSTRUMENT.y, 0);
     instrument.add(astrolabe.group);
     const seen = { wide: 1.0, tall: INSTRUMENT.y + INSTRUMENT.scale * 1.7, detail: { y: INSTRUMENT.y + 0.12, out: 0.03 } };
+    // The materials side by side under one light (review of 8 December 2026, D12: "surfaces all scatter light
+    // alike"): of each, an upright slab, and of most a ball before it, so that a flat and a round of every material
+    // are seen in the same sun, the same water and the same lamp. Each is the material the sea itself uses, made
+    // by the same function. They are shown three times: the whole row with the tile for its detail, then the
+    // metals close, then the stones close.
+    const row = new THREE.Group();
+    row.name = "court:materials";
+    row.position.set(at.x, floor, at.z);
+    await media?.loadPairs(["coral_mud_01"]);
+    const rock = media?.pair("coral_mud_01");
+    const samples: { name: string; material: THREE.Material; ball: boolean }[] = [
+      ...(rock ? [{ name: "rock", material: builtRockMaterial(rock, 0.85, 0.16), ball: true }] : []),
+      { name: "marble", material: marbleMaterial(floor), ball: true },
+      { name: "plaster", material: wallMaterial(looks, floor, 0, undefined), ball: true },
+      { name: "carved plaster", material: wallMaterial(looks, floor, 0, [0.03, 0.69]), ball: false },
+      { name: "tile", material: wallMaterial(looks, floor, MATERIALS.tall - CREST - 0.04, undefined), ball: false },
+      { name: "brass", material: brass(medium), ball: true },
+      { name: "gold", material: goldMaterial(medium, false), ball: true },
+    ];
+    const east = (name: string): number => (samples.findIndex((sample) => sample.name === name) - (samples.length - 1) / 2) * MATERIALS.step;
+    for (const sample of samples) {
+      const x = east(sample.name);
+      const slabOf = box(MATERIALS.wide, MATERIALS.tall, 0.07, x, 0, 0);
+      // (the rock's material reads how deep each point lies in its own hollows; a flat face has none)
+      slabOf.setAttribute("cavity", new THREE.BufferAttribute(new Float32Array(slabOf.getAttribute("position").count), 1));
+      put(row, slabOf, sample.material);
+      if (!sample.ball) continue;
+      const ball = new THREE.SphereGeometry(MATERIALS.ball, 64, 40).translate(x, MATERIALS.ball, MATERIALS.before);
+      ball.setAttribute("cavity", new THREE.BufferAttribute(new Float32Array(ball.getAttribute("position").count), 1));
+      put(row, ball, sample.material);
+    }
+    // (and a square of the paving lying before the tile: of the open floor, between the basin's border and the court's)
+    put(row, box(0.6, 0.04, 0.6, east("tile"), 0, MATERIALS.before + 0.5), pavingMaterial(looks, at.x + east("tile") - 1.9, at.z + MATERIALS.before + 0.5));
+    const shown = { group: row, wide: samples.length * MATERIALS.step, tall: MATERIALS.tall };
     return {
+      "court:materials": { ...shown, detail: { y: 0.3, out: 0.035, x: east("tile") }, aslant: { yaw: 52, pitch: 14, far: 1.7 } },
+      "court:metals": { ...shown, detail: { y: 0.42, out: 0.035, x: east("brass") }, aslant: { yaw: 64, pitch: 6, far: 0.9 } },
+      "court:stones": { ...shown, detail: { y: 0.42, out: 0.035, x: east("rock") }, aslant: { yaw: -58, pitch: 6, far: 0.9 } },
       "court:astrolabe": { group: instrument, ...seen, aslant: { yaw: 152, pitch: 4, far: 1.25 }, prepare: () => astrolabe.set(0, 0) },
       "court:astrolabe-open": { group: instrument, ...seen, aslant: { yaw: 58, pitch: 10, far: 1.5 }, prepare: () => astrolabe.set(1, -0.33) },
       "court:capital": { group: capital, wide: 0.5, tall: COLUMN_TOP, detail: { y: (CAPITAL_FOOT + CAPITAL_TOP) / 2, out: 0.18 }, aslant: { yaw: 38, pitch: 24, far: 0.75 } },

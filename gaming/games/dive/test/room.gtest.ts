@@ -98,8 +98,8 @@ describe("the conditions an asset is judged in", () => {
   it("are the four of the review record and two more, each with a light and a view of its own", () => {
     expect([...PICTURES]).toEqual(["studio", "shallow", "lamp", "close", "close-studio", "above"]);
     // plain light with no water; the light of the shallows; the lamp alone; very close (in the sea, and in plain
-    // light); and from above in the shallows
-    expect(LIGHT_OF).toEqual({ studio: "studio", shallow: "sea", lamp: "night", close: "sea", "close-studio": "studio", above: "sea" });
+    // light raked across the face, which is what shows relief and gloss); and from above in the shallows
+    expect(LIGHT_OF).toEqual({ studio: "studio", shallow: "sea", lamp: "night", close: "sea", "close-studio": "raked", above: "sea" });
     expect(VIEW_OF.above).toBe("above");
     expect(VIEW_OF.studio).toBe("whole");
     expect(VIEW_OF.shallow).toBe("whole");
@@ -111,14 +111,22 @@ describe("the conditions an asset is judged in", () => {
 
 describe("where the camera stands for a piece of the court", () => {
   // (a column: narrow and tall, its capital the detail; and a length of wall with a cornice that stands out from it)
-  const column = { wide: 0.5, tall: 2.66, detail: { y: 2.37, out: 0.18 }, aslant: { yaw: 38, pitch: 24, far: 0.75 } };
-  const cornice = { wide: 2.6, tall: 2.42, detail: { y: 1.9, out: 0.34 }, aslant: { yaw: 25, pitch: 48, far: 0.9 } };
+  type Shown = Parameters<typeof pieceViews>[0];
+  const column: Shown = { wide: 0.5, tall: 2.66, detail: { y: 2.37, out: 0.18 }, aslant: { yaw: 38, pitch: 24, far: 0.75 } };
+  const cornice: Shown = { wide: 2.6, tall: 2.42, detail: { y: 1.9, out: 0.34 }, aslant: { yaw: 25, pitch: 48, far: 0.9 } };
+  // (and one sample in a row of samples: the detail is off to one side of the piece's middle, and is looked at from the other side)
+  const sample: Shown = { wide: 4.34, tall: 0.72, detail: { y: 0.42, out: 0.035, x: -1.86 }, aslant: { yaw: -58, pitch: 6, far: 0.9 } };
 
-  it("names the four pieces the review asked for (a capital, a bay, a plaster panel, a run of muqarnas) and the instrument, shut and open", () => {
-    expect([...PIECES]).toEqual(["court:capital", "court:bay", "court:panel", "court:muqarnas", "court:astrolabe", "court:astrolabe-open"]);
+  it("names the four pieces the review asked for (a capital, a bay, a plaster panel, a run of muqarnas), the instrument, shut and open, and the row of materials", () => {
+    expect([...PIECES]).toEqual([
+      "court:capital", "court:bay", "court:panel", "court:muqarnas", "court:astrolabe", "court:astrolabe-open",
+      // the review's seventh task: every material of the sea side by side under one light, then its metals and its stones close
+      "court:materials", "court:metals", "court:stones",
+    ]);
   });
 
-  for (const [name, piece] of [["a column", column], ["a cornice", cornice]] as const) {
+  for (const [name, piece] of [["a column", column], ["a cornice", cornice], ["one sample of a row", sample]] as const) {
+    const east = piece.detail.x ?? 0;
     it(`takes in the whole of ${name}, and comes to its detail at an arm's length and at a hand's`, () => {
       const views = pieceViews(piece, 16 / 9);
       const fov = (62 * Math.PI) / 180;
@@ -129,7 +137,7 @@ describe("where the camera stands for a piece of the court", () => {
       expect(Math.tan(fov / 2) * (16 / 9) * back).toBeGreaterThan(piece.wide / 2);
       // the detail: square on, level with it, from in front of its face
       for (const [view, off] of [[views.arm, 0.7], [views.close, 0.3]] as const) {
-        expect(view.x).toBe(ROOM.x);
+        expect(view.x).toBeCloseTo(ROOM.x + east, 9);
         expect(view.y - ROOM.floor).toBeCloseTo(piece.detail.y, 6);
         expect(view.z - ROOM.z - piece.detail.out).toBeCloseTo(off, 6);
         expect(view.pitch).toBe(0);
@@ -138,7 +146,7 @@ describe("where the camera stands for a piece of the court", () => {
 
     it(`looks at the detail of ${name} aslant, from below, from as far off as it says`, () => {
       const v = pieceViews(piece, 16 / 9).above;
-      const eye = [v.x - ROOM.x, v.y - ROOM.floor - piece.detail.y, v.z - ROOM.z - piece.detail.out];
+      const eye = [v.x - ROOM.x - east, v.y - ROOM.floor - piece.detail.y, v.z - ROOM.z - piece.detail.out];
       expect(Math.hypot(...eye)).toBeCloseTo(piece.aslant.far, 6);
       expect(eye[1]).toBeLessThan(0);
       expect(eye[2]).toBeGreaterThan(0);

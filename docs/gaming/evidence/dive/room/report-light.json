@@ -1,0 +1,1244 @@
+{
+ "taken": "2026-12-09T10:44:12.273Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  6.7,
+  5,
+  4.3
+ ],
+ "pictures": [
+  "studio",
+  "shallow",
+  "lamp",
+  "close",
+  "close-studio",
+  "aslant"
+ ],
+ "errors": [],
+ "note": "Light and material in the test room (review of 8 December 2026, task 7). room/court-materials.webp is the row of the sea's own materials side by side (reef rock, marble, plaster, carved plaster, glazed tile over a square of paving, brass, gold), room/court-metals.webp the same row with its close pictures taken at the brass, room/court-stones.webp at the rock: six pictures each in the order of 'pictures', left to right and top to bottom. 'close-studio' is taken in plain light raked across the face, with a lamp box for a glossy thing to mirror. The pictures were taken from the working tree on the day stated, before the change was committed.",
+ "shown": {
+  "court:materials": {
+   "studio": {
+    "name": "court:materials",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -4.64,
+     364.37,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1046445,
+    "drawCalls": 57,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:materials",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -4.64,
+     364.37,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1389533,
+    "drawCalls": 60,
+    "exposure": 0.821,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:materials",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.62,
+     -4.7,
+     362.74,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1369541,
+    "drawCalls": 54,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:materials",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.62,
+     -4.7,
+     362.34,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1364513,
+    "drawCalls": 50,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:materials",
+    "picture": "close-studio",
+    "light": "raked",
+    "pose": [
+     3.62,
+     -4.7,
+     362.34,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1021425,
+    "drawCalls": 47,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "aslant": {
+    "name": "court:materials",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     2.32,
+     -5.11,
+     363.05,
+     52,
+     14
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "as": "aslant",
+    "triangles": 1405725,
+    "drawCalls": 58,
+    "exposure": 0.806,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:metals": {
+   "studio": {
+    "name": "court:metals",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -4.64,
+     364.37,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1046445,
+    "drawCalls": 57,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:metals",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -4.64,
+     364.37,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1389533,
+    "drawCalls": 60,
+    "exposure": 0.821,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:metals",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     4.24,
+     -4.58,
+     362.74,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1374509,
+    "drawCalls": 53,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:metals",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     4.24,
+     -4.58,
+     362.34,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1364513,
+    "drawCalls": 50,
+    "exposure": 0.829,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:metals",
+    "picture": "close-studio",
+    "light": "raked",
+    "pose": [
+     4.24,
+     -4.58,
+     362.34,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1021425,
+    "drawCalls": 47,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "aslant": {
+    "name": "court:metals",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.44,
+     -4.67,
+     362.43,
+     64,
+     6
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "as": "aslant",
+    "triangles": 1396759,
+    "drawCalls": 55,
+    "exposure": 0.823,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:stones": {
+   "studio": {
+    "name": "court:stones",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -4.64,
+     364.37,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1046445,
+    "drawCalls": 57,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:stones",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -4.64,
+     364.37,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1389533,
+    "drawCalls": 60,
+    "exposure": 0.821,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:stones",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     1.14,
+     -4.58,
+     362.74,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1374497,
+    "drawCalls": 52,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:stones",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     1.14,
+     -4.58,
+     362.34,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1364501,
+    "drawCalls": 49,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:stones",
+    "picture": "close-studio",
+    "light": "raked",
+    "pose": [
+     1.14,
+     -4.58,
+     362.34,
+     0,
+     0
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "triangles": 1021413,
+    "drawCalls": 46,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "aslant": {
+    "name": "court:stones",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     1.9,
+     -4.67,
+     362.51,
+     -58,
+     6
+    ],
+    "wide": [
+     4.34
+    ],
+    "tall": 0.72,
+    "as": "aslant",
+    "triangles": 1395285,
+    "drawCalls": 52,
+    "exposure": 0.818,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:astrolabe": {
+   "studio": {
+    "name": "court:astrolabe",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1067861,
+    "drawCalls": 51,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:astrolabe",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410949,
+    "drawCalls": 54,
+    "exposure": 0.849,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:astrolabe",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -3.58,
+     362.73,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410949,
+    "drawCalls": 54,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:astrolabe",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1399021,
+    "drawCalls": 53,
+    "exposure": 0.862,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:astrolabe",
+    "picture": "close-studio",
+    "light": "raked",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1055933,
+    "drawCalls": 50,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "aslant": {
+    "name": "court:astrolabe",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     2.41,
+     -3.67,
+     360.93,
+     152,
+     4
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "as": "aslant",
+    "triangles": 1452149,
+    "drawCalls": 53,
+    "exposure": 0.86,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:astrolabe-open": {
+   "studio": {
+    "name": "court:astrolabe-open",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1067861,
+    "drawCalls": 51,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:astrolabe-open",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.92,
+     364.09,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410949,
+    "drawCalls": 54,
+    "exposure": 0.849,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:astrolabe-open",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -3.58,
+     362.73,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1410949,
+    "drawCalls": 54,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:astrolabe-open",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1398733,
+    "drawCalls": 52,
+    "exposure": 0.862,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:astrolabe-open",
+    "picture": "close-studio",
+    "light": "raked",
+    "pose": [
+     3,
+     -3.58,
+     362.33,
+     0,
+     0
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "triangles": 1055645,
+    "drawCalls": 49,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "aslant": {
+    "name": "court:astrolabe-open",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     1.75,
+     -3.84,
+     362.81,
+     58,
+     10
+    ],
+    "wide": [
+     1
+    ],
+    "tall": 2.15,
+    "as": "aslant",
+    "triangles": 1431749,
+    "drawCalls": 55,
+    "exposure": 0.85,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:fusilier": {
+   "studio": {
+    "name": "animal:fusilier",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.91,
+     -4.67,
+     362.23,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1003841,
+    "drawCalls": 33,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:fusilier",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.91,
+     -4.67,
+     362.23,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1346929,
+    "drawCalls": 36,
+    "exposure": 0.821,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:fusilier",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.07,
+     -4.66,
+     362.72,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1346929,
+    "drawCalls": 36,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:fusilier",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.07,
+     -4.66,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1346929,
+    "drawCalls": 36,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:fusilier",
+    "picture": "close-studio",
+    "light": "raked",
+    "pose": [
+     3.07,
+     -4.66,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1003841,
+    "drawCalls": 33,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:fusilier",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.15,
+     -4.51,
+     362.26,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "as": "ahead",
+    "triangles": 1367729,
+    "drawCalls": 37,
+    "exposure": 0.828,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "pair-38-materials-by-the-lamp": {
+   "note": "The row of materials by the lamp alone, an arm's length from the tile. Before: the lamp as it was (a point, the inverse square, nothing closing the eye). The row itself was new in both, and in the 'before' its samples stand in another order and float over the sand, a fault of placing that was corrected with the rest.",
+   "before": {
+    "taken": "2026-12-09T09:47:27.803Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   },
+   "after": {
+    "taken": "2026-12-09T10:44:12.273Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   }
+  },
+  "pair-39-materials-in-the-shallows": {
+   "note": "The row in the light of the shallows. Before: metal mirrored three flat colours, the water's brightened by 1.7; the samples float and stand in another order (see pair-38).",
+   "before": {
+    "taken": "2026-12-09T09:47:27.803Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   },
+   "after": {
+    "taken": "2026-12-09T10:44:12.273Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   }
+  },
+  "pair-40-astrolabe-by-the-lamp-corrected": {
+   "note": "The instrument by the lamp alone at arm's length: task 6's last picture (pair-37's 'after') against the same view now.",
+   "before": {
+    "taken": "2026-12-09T09:38:15.384Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   },
+   "after": {
+    "taken": "2026-12-09T10:44:12.273Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   }
+  },
+  "pair-41-astrolabe-back-in-the-shade": {
+   "note": "The back of the instrument in the sea, turned from the sun: task 6's picture court/12 against the same view now.",
+   "before": {
+    "taken": "2026-12-09T09:38:42.634Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   },
+   "after": {
+    "taken": "2026-12-09T10:46:23.407Z",
+    "size": [
+     1920,
+     1080
+    ],
+    "tier": "high"
+   }
+  },
+  "pair-42-fusilier-by-the-lamp": {
+   "note": "A silver fish by the lamp alone: task 5's picture against the same view now.",
+   "before": {
+    "taken": "2026-12-09T08:56:27.809Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   },
+   "after": {
+    "taken": "2026-12-09T10:44:12.273Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   }
+  },
+  "pair-43-fusilier-in-the-shallows": {
+   "note": "The same fish in the light of the shallows: silver as white paint, and silver as a mirror.",
+   "before": {
+    "taken": "2026-12-09T08:56:27.809Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   },
+   "after": {
+    "taken": "2026-12-09T10:44:12.273Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   }
+  },
+  "pair-44-school-over-the-reef": {
+   "note": "A school of fusiliers over the fore-reef, the camera set beside its nearest fish. Both pictures have the corrected lamp; only the silver differs.",
+   "before": {
+    "taken": "2026-12-09T10:34:17.268Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high"
+   },
+   "after": {
+    "taken": "2026-12-09T10:46:23.407Z",
+    "size": [
+     1920,
+     1080
+    ],
+    "tier": "high"
+   }
+  }
+ },
+ "sea": {
+  "taken": "2026-12-09T10:46:23.407Z",
+  "size": [
+   1920,
+   1080
+  ],
+  "tier": "high",
+  "machine": {
+   "webgpu": true,
+   "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "device": "",
+    "description": "",
+    "fallback": false
+   },
+   "devicePixelRatio": 1,
+   "canvas": [
+    1920,
+    1080
+   ],
+   "css": [
+    1920,
+    1080
+   ],
+   "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  },
+  "errors": [],
+  "views": {
+   "instrument-far": {
+    "pose": {
+     "x": 7.1,
+     "y": -8.3,
+     "z": 381.9,
+     "yaw": -0.6435028952103092,
+     "pitch": 0
+    },
+    "triangles": 18520793,
+    "drawCalls": 239,
+    "beside": null
+   },
+   "instrument-near": {
+    "pose": {
+     "x": 4.22,
+     "y": -8.5,
+     "z": 378.06,
+     "yaw": -0.6435028952103092,
+     "pitch": 0
+    },
+    "triangles": 18215849,
+    "drawCalls": 238,
+    "beside": null
+   },
+   "instrument-close": {
+    "pose": {
+     "x": 3.5,
+     "y": -8.45,
+     "z": 377.1,
+     "yaw": -0.6435028952103092,
+     "pitch": 0
+    },
+    "triangles": 17185371,
+    "drawCalls": 235,
+    "beside": null
+   },
+   "instrument-back": {
+    "pose": {
+     "x": 1.94,
+     "y": -8.5,
+     "z": 375.02,
+     "yaw": 2.498089758379484,
+     "pitch": 0
+    },
+    "triangles": 19206673,
+    "drawCalls": 306,
+    "beside": null
+   },
+   "school": {
+    "pose": {
+     "x": 43.75646252878947,
+     "y": -3.1245658440788158,
+     "z": 437.47328686277905,
+     "yaw": 2.0943951023931815,
+     "pitch": -0.10471975511965984
+    },
+    "triangles": 20735702,
+    "drawCalls": 281,
+    "beside": {
+     "animal": [
+      44.79,
+      -3.25,
+      438.07,
+      -150
+     ],
+     "pose": [
+      43.76,
+      -3.12,
+      437.47,
+      120,
+      -6
+     ]
+    }
+   }
+  }
+ },
+ "day": {
+  "note": "Whether the day's brightness moved: mean luma (0 to 255) of three areas of task 6's four pictures of the instrument in the sea, and of the same views taken after task 7. The areas hold water and floor, not the instrument.",
+  "views": {
+   "instrument-far": {
+    "water, top left": {
+     "before": 94.4,
+     "after": 94.4
+    },
+    "floor, bottom left": {
+     "before": 83.3,
+     "after": 83.5
+    },
+    "floor, bottom right": {
+     "before": 112.2,
+     "after": 112.2
+    }
+   },
+   "instrument-near": {
+    "water, top left": {
+     "before": 94.7,
+     "after": 94.6
+    },
+    "floor, bottom left": {
+     "before": 137.8,
+     "after": 137.7
+    },
+    "floor, bottom right": {
+     "before": 121.0,
+     "after": 121.2
+    }
+   },
+   "instrument-close": {
+    "water, top left": {
+     "before": 95.7,
+     "after": 95.3
+    },
+    "floor, bottom left": {
+     "before": 113.2,
+     "after": 112.9
+    },
+    "floor, bottom right": {
+     "before": 121.6,
+     "after": 121.1
+    }
+   },
+   "instrument-back": {
+    "water, top left": {
+     "before": 97.7,
+     "after": 97.5
+    },
+    "floor, bottom left": {
+     "before": 124.4,
+     "after": 124.8
+    },
+    "floor, bottom right": {
+     "before": 139.1,
+     "after": 139.2
+    }
+   }
+  }
+ }
+}

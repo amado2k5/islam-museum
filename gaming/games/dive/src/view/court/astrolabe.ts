@@ -69,7 +69,7 @@
 import * as THREE from "three/webgpu";
 import { float, length, max, mix, mx_fractal_noise_float, mx_noise_float, normalLocal, normalWorld, normalize, positionLocal, positionWorld, reflectVector, smoothstep, texture, transformNormalToView, vec2, vec3 } from "three/tsl";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
-import { type Medium, daylight } from "../optics";
+import { type Medium, daylight, seaAround } from "../optics";
 import type { F, V3 } from "../tsl";
 import { type Drawing, type Pattern, pattern } from "./patterns";
 
@@ -457,15 +457,15 @@ function reteOf(size: number): Pattern {
 // ---------------------------------------------------------------------------------------------------------------
 // Brass that has been under the sea
 
-/** The light that polished metal gives back: the bright surface overhead, the blue of the water round, the sand below. */
-export function surroundings(m: Medium): V3 {
+/**
+ * The light that polished metal gives back: the window of sky overhead, the dark blue of the water round, the sand
+ * in the sun below (`seaAround`). It is given at its true strength: metal under water is a dark mirror with a
+ * bright top and a warm foot, and it is by that contrast, not by being pale, that it reads as metal.
+ */
+export function surroundings(m: Medium, rough?: F): V3 {
   const depth = max(positionWorld.y.negate(), 0) as unknown as F;
-  const day = daylight(m, depth);
-  const above = mix(m.skyZenith, m.skyHorizon, 0.4).mul(2.2).mul(day).mul(0.5) as unknown as V3;
-  const round = m.scatter.mul(m.e0).div(m.c).mul(day).mul(1.7) as unknown as V3;
-  const below = m.e0.mul(day).mul(vec3(0.3, 0.27, 0.2)).div(Math.PI) as unknown as V3;
-  const r = reflectVector as unknown as V3;
-  return mix(mix(round, below, smoothstep(0.0, -0.7, r.y)), above, smoothstep(0.25, 0.9, r.y));
+  // (a rough mirror smears what it shows by about the square of its roughness)
+  return seaAround(m, reflectVector as unknown as V3, depth, 1.2, rough ? (rough.mul(rough).mul(0.9) as unknown as F) : float(0));
 }
 
 /**
@@ -474,7 +474,7 @@ export function surroundings(m: Medium): V3 {
  * from the middle (the case's limb, and not the floor of its hollow). The sea has greened the cuts and crept out
  * from them in patches, and left the proud metal rubbed and still bright.
  */
-function brass(m: Medium, face?: Pattern, back?: Pattern, worn = 0.5, outside = 0): THREE.MeshStandardNodeMaterial {
+export function brass(m: Medium, face?: Pattern, back?: Pattern, worn = 0.5, outside = 0): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const pl = positionLocal as unknown as V3;
   const nl = normalLocal as unknown as V3;
@@ -540,9 +540,10 @@ function brass(m: Medium, face?: Pattern, back?: Pattern, worn = 0.5, outside = 
   c = mix(c, vec3(0.36, 0.35, 0.3), lime);
   material.colorNode = c;
   material.metalnessNode = float(0.82).sub(tarnish.mul(0.46)).mul(float(1).sub(green)).mul(float(1).sub(pits.mul(0.8))).mul(float(1).sub(lime));
-  material.roughnessNode = mix(mix(mix(rough.add(tarnish.mul(0.26)).min(0.95), float(0.92), green), float(0.9), pits), float(0.95), lime);
+  const roughness = mix(mix(mix(rough.add(tarnish.mul(0.26)).min(0.95), float(0.92), green), float(0.9), pits), float(0.95), lime) as unknown as F;
+  material.roughnessNode = roughness;
   material.normalNode = transformNormalToView(normal);
-  material.envNode = surroundings(m);
+  material.envNode = surroundings(m, roughness);
   return material;
 }
 

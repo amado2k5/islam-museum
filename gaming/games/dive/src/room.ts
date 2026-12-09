@@ -42,7 +42,7 @@ export class Level extends Terrain {
  */
 export const PICTURES = ["studio", "shallow", "lamp", "close", "close-studio", "above"] as const;
 export type Picture = (typeof PICTURES)[number];
-export const LIGHT_OF: Record<Picture, Light> = { studio: "studio", shallow: "sea", lamp: "night", close: "sea", "close-studio": "studio", above: "sea" };
+export const LIGHT_OF: Record<Picture, Light> = { studio: "studio", shallow: "sea", lamp: "night", close: "sea", "close-studio": "raked", above: "sea" };
 
 /**
  * The three colonies of a kind that the room shows: the oldest (the greatest of its kind), a middling one and a
@@ -109,7 +109,8 @@ export function viewsOf(stand: readonly Standing[], tall: number, aspect: number
 export function pieceViews(piece: Pick<Piece, "wide" | "tall" | "detail" | "aslant">, aspect: number): Record<View, Pose> {
   const half = Math.atan(Math.tan(FOV / 2) * aspect);
   const back = Math.max((piece.wide / 2 / Math.tan(half)) * 1.15, (piece.tall / 2 / Math.tan(FOV / 2)) * 1.15) + piece.detail.out;
-  const at = (off: number): Pose => ({ x: ROOM.x, y: ROOM.floor + piece.detail.y, z: ROOM.z + piece.detail.out + off, yaw: 0, pitch: 0 });
+  const east = piece.detail.x ?? 0;
+  const at = (off: number): Pose => ({ x: ROOM.x + east, y: ROOM.floor + piece.detail.y, z: ROOM.z + piece.detail.out + off, yaw: 0, pitch: 0 });
   const rad = Math.PI / 180;
   const yaw = piece.aslant.yaw * rad;
   const pitch = piece.aslant.pitch * rad;
@@ -119,7 +120,7 @@ export function pieceViews(piece: Pick<Piece, "wide" | "tall" | "detail" | "asla
     whole: { x: ROOM.x, y: ROOM.floor + piece.tall / 2, z: ROOM.z + back, yaw: 0, pitch: 0 },
     arm: at(0.7),
     close: at(0.3),
-    above: { x: ROOM.x - Math.sin(yaw) * Math.cos(pitch) * far, y: ROOM.floor + piece.detail.y - Math.sin(pitch) * far, z: ROOM.z + piece.detail.out + Math.cos(yaw) * Math.cos(pitch) * far, yaw, pitch },
+    above: { x: ROOM.x + east - Math.sin(yaw) * Math.cos(pitch) * far, y: ROOM.floor + piece.detail.y - Math.sin(pitch) * far, z: ROOM.z + piece.detail.out + Math.cos(yaw) * Math.cos(pitch) * far, yaw, pitch },
   };
 }
 /**

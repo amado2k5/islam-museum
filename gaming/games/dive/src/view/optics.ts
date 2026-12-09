@@ -19,7 +19,7 @@
 //
 // Written in the Three.js shading language (TSL), so the same source runs on WebGPU and on the WebGL 2 fallback.
 import * as THREE from "three/webgpu";
-import { Fn, abs, clamp, dot, exp, float, max, mix, mx_fractal_noise_float, normalize, pow, select, smoothstep, uniform, vec2, vec3 } from "three/tsl";
+import { Fn, abs, clamp, dot, exp, float, max, mix, mx_fractal_noise_float, normalize, pow, select, smoothstep, step, uniform, vec2, vec3 } from "three/tsl";
 
 import type { B, F, V3 } from "./tsl";
 
@@ -133,6 +133,40 @@ export function throughWater(m: Medium, colour: V3, path: F, startDepth: F, dir:
 }
 /** The colour of open water with nothing in it, looking in a direction from a depth. */
 export const openWater = (m: Medium, startDepth: F, dir: V3): V3 => throughWater(m, vec3(0, 0, 0), float(1e5), startDepth, dir);
+
+/** 1 where there is water about, 0 in the test room's studio, which has taken it away. */
+export const wet = (m: Medium): F => step(1e-3, m.c.y) as unknown as F;
+/** the cosine of the angle the whole sky is squeezed into, seen from under water (48.6° from straight up) */
+export const WINDOW = Math.sqrt(1 - 1 / (IOR * IOR));
+/**
+ * What a mirror under water shows in a direction, from a depth: overhead the window of sky, and outside the window
+ * the surface as a mirror of the water under it; all round, the open water; below, the sand in the sun `floorBelow`
+ * metres under the mirror. Each is seen through the water that lies between, so the window dims and blues with
+ * depth and the sand fades into the water toward the level. This is what polished metal, a glaze and a silver
+ * flank give back; in the studio, where there is no water, the whole of the sky is overhead.
+ */
+export function seaAround(m: Medium, dir: V3, depth: F, floorBelow = 1.2, soft: F = float(0)): V3 {
+  const up = dir.y as unknown as F;
+  const water = wet(m);
+  // (`soft` is how far a rough mirror smears what it shows, as a share of a right angle: every edge is that wide)
+  const edge = soft.add(0.05);
+  const window = mix(float(1), smoothstep(float(WINDOW).sub(edge), float(WINDOW).add(edge), up), water);
+  const sky = mix(m.skyZenith, m.skyHorizon, 0.4).mul(0.96);
+  const under = openWater(m, float(0), vec3(dir.x, abs(up).negate(), dir.z));
+  // In the studio a long lamp hangs behind the eye and over it, as a photographer hangs one to show a gloss: a
+  // glaze mirrors it as a hard-edged bar, brass as a soft one, and plaster not at all.
+  const lampBox = smoothstep(float(0.24).sub(edge), float(0.24).add(edge), up)
+    .mul(float(1).sub(smoothstep(float(0.5).sub(edge), float(0.5).add(edge), up)))
+    .mul(smoothstep(float(0.1).sub(edge), float(0.1).add(edge), dir.z))
+    .mul(float(1).sub(water));
+  // (a rough mirror cannot show the thin dark line of the level, where the eye looks through the most water)
+  const least = soft.add(0.03);
+  const above = throughWater(m, mix(under, sky, window).add(vec3(1.6, 1.6, 1.6).mul(lampBox)), depth.div(max(up, least)), depth, dir);
+  const sand = m.e0.mul(daylight(m, depth.add(floorBelow))).mul(vec3(0.3, 0.27, 0.2)).div(Math.PI);
+  const below = throughWater(m, sand, float(floorBelow).div(max(up.negate(), least)), depth, dir);
+  const level = soft.add(0.02);
+  return mix(below, above, smoothstep(level.negate(), level, up)) as unknown as V3;
+}
 
 /** What a path through air does: a little haze toward the horizon. */
 export const throughAir = (m: Medium, colour: V3, path: F): V3 => mix(m.skyHorizon.mul(0.96), colour, exp(path.mul(-AIR_HAZE)));
