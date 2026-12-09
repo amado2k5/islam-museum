@@ -1,0 +1,69 @@
+id: person/yvonne-ridley
+class: person
+label:
+  ar: إيفون ريدلي
+  en: Yvonne Ridley
+  ur: ایون رڈلی
+  es: Yvonne Ridley
+  fr: Yvonne Ridley
+  tr: Yvonne Ridley
+  id: Yvonne Ridley
+summary:
+  ar: صحفية بريطانية، وُلدت في الشمال الشرقي لإنجلترا ونشأت في أسرة بروتستانتية من كنيسة إنجلترا وعملت معلمة لمدرسة الأحد. بعد اعتقالها في أفغانستان سنة 2001 وقراءتها للقرآن أثناء الاحتجاز، اعتنقت الإسلام في أغسطس 2003، ثم عملت لاحقاً مع القناة الإنجليزية لشبكة الجزيرة.
+  en: British journalist born in the North East of England and raised in a Protestant Church of England family, where she sang in the church choir and taught Sunday school. After her detention in Afghanistan in 2001 and reading the Qur’an while in custody, she adopted Islam in August 2003 and later worked for Al Jazeera’s English website.
+  ur: برطانوی صحافی، شمال مشرقی انگلینڈ میں پیدا ہوئیں اور چرچ آف انگلینڈ کے پروٹسٹنٹ خاندان میں پلی، جہاں چرچ کاتر کی گائیں اور اتوار اسکول کی استانی رہی۔ 2001 میں افغانستان میں حراست اور قید کے دوران قرآن پڑھنے کے بعد انہوں نے اگست 2003 میں اسلام قبول کیا، اور بعد میں الجزیرہ کے انگریزی ویب سائٹ کے لیے کام کیا۔
+  es: Periodista británica nacida en el noreste de Inglaterra y educada en una familia protestante de la Iglesia de Inglaterra, donde cantó en el coro y enseñó en la escuela dominical. Tras su detención en Afganistán en 2001 y la lectura del Corán durante el cautiverio, adoptó el islam en agosto de 2003 y más tarde trabajó para la web en inglés de Al Jazeera.
+  fr: Journaliste britannique née dans le nord-est de l’Angleterre et élevée dans une famille protestante de l’Église d’Angleterre, où elle chanta dans la chorale et enseigna à l’école du dimanche. Après sa détention en Afghanistan en 2001 et la lecture du Coran pendant sa captivité, elle adopta l’islam en août 2003 puis travailla plus tard pour le site anglais d’Al Jazeera.
+  tr: İngiltere’nin kuzeydoğusunda doğan İngiliz gazeteci; İngiltere Kilisesi’ne bağlı Protestan bir ailede büyüdü, kilise korosunda şarkı söyledi ve pazar okulu öğretmenliği yaptı. 2001’de Afganistan’daki gözalttan ve esaret sırasında Kur’an okumasından sonra Ağustos 2003’te İslam’ı kabul etti; daha sonra El Cezire’nin İngilizce web sitesinde çalıştı.
+  id: Jurnalis Inggris yang lahir di Timur Laut Inggris dan dibesarkan dalam keluarga Protestan Church of England, menyanyi di paduan suara gereja serta mengajar sekolah Minggu. Setelah ditahan di Afghanistan pada 2001 dan membaca Al-Qur’an selama ditawan, ia masuk Islam pada Agustus 2003 dan kemudian bekerja untuk situs berbahasa Inggris Al Jazeera.
+names:
+- value: Yvonne Ridley
+  kind: full
+- value: إيفون ريدلي
+  kind: full
+gender: female
+roles:
+- journalist
+wings:
+- people
+- living
+regions:
+- andalus-europe
+themes:
+- converts-and-leavers
+- muslim-minorities-under-non-muslim-rule
+story_roles:
+- role: convert
+  start:
+    edtf: 2003-08
+    calendar: gregorian
+    precision: month
+    status: historical
+  note: BBC Inside Out states that she took on the Muslim faith in August 2003 after detention in Afghanistan and reading the Qur’an while in custody.
+  sources:
+  - source/bbc-inside-out-yvonne-ridley-2003
+faith:
+- value: unknown
+  basis: unknown
+  note: Her conversion to Islam in August 2003 is documented, but the cited BBC programme does not name a school or madhhab for her personally.
+  sources:
+  - source/bbc-inside-out-yvonne-ridley-2003
+relations:
+- type: lived_in
+  target: place/qatar
+  confidence: medium
+  note: BBC Inside Out describes Qatar as her new home in 2003.
+  sources:
+  - source/bbc-inside-out-yvonne-ridley-2003
+sources:
+- source/bbc-inside-out-yvonne-ridley-2003
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited BBC programme page read on 8 December 2026.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-1
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin

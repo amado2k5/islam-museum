@@ -1,0 +1,70 @@
+{
+  "about": "The cut of DIVE's promotional film (9 December 2026): the order and length of the shots of film-shots.ts, where each spoken line falls, what is written over the picture, and how the sound is laid. film-cut.py lays the sound and joins the film; film-overlay.ts draws the writing. Times are seconds of the film unless a line says otherwise; a line's `from` and `to` and the first number of each caption are seconds of that language's narration recording.",
+  "framesASecond": 60,
+  "picture": [3840, 2160],
+  "shots": [["arcade", 6], ["plunge", 7], ["descent", 7], ["passage", 6], ["found", 6.5], ["hoard", 3], ["capitals", 4], ["tile", 4], ["astrolabe", 12.5], ["round", 8.5], ["turtle", 4], ["above", 4.5], ["ascent", 19.5]],
+  "underWater": [[0, 6.0], [9.3, 78.2]],
+  "music": { "from": 55, "gain": 0.45 },
+  "seaSound": { "from": 100, "gain": 0.3 },
+  "marks": { "filmed": [0.8, 5.4], "name": [13.7, 19.5], "court": [27.0, 32.2], "end": 82.6 },
+  "en": {
+    "direction": "ltr",
+    "words": {
+      "filmed": "Filmed inside DIVE · in a web browser",
+      "name": "DIVE",
+      "nameUnder": "islam.museum",
+      "court": "A court of DIVE's own · in the manner of the Nasrid palaces of Granada",
+      "endTitle": "Dive in.",
+      "endAddress": "islam.museum",
+      "endNote": "An early preview: parts are unfinished · it needs a recent desktop browser with WebGPU, such as Chrome or Edge",
+      "credits": "Filmed inside DIVE in a web browser, frame by frame at its highest setting · AI-narrated (voice by ElevenLabs) · Music: the museum's own “Fourteen Centuries”"
+    },
+    "lines": [
+      { "id": "wonder", "from": 0.0, "to": 4.25, "at": 0.7, "says": [[0.0, "Ever wondered"], [0.78, "what the palaces of al-Andalus"], [2.5, "felt like… in person?"]] },
+      { "id": "come", "from": 4.72, "to": 6.13, "at": 8.3, "says": [[4.72, "Come."], [5.32, "Dive in."]] },
+      { "id": "name", "from": 6.47, "to": 12.95, "at": 13.3, "says": [[6.47, "This is DIVE,"], [7.4, "at islam.museum:"], [9.2, "an immersive world"], [10.56, "beneath the sea,"], [11.54, "right in your browser."]] },
+      { "id": "reef", "from": 13.42, "to": 16.42, "at": 20.6, "says": [[13.42, "Drift over the reef."], [14.8, "Follow the light through the rock…"]] },
+      { "id": "court", "from": 16.81, "to": 20.63, "at": 26.6, "says": [[16.81, "…and find a court,"], [18.2, "built in the manner of"], [19.14, "the Alhambra's palaces."]] },
+      { "id": "arch", "from": 21.06, "to": 22.25, "at": 36.1, "says": [[21.06, "Arch by arch."]] },
+      { "id": "star", "from": 22.45, "to": 23.86, "at": 40.1, "says": [[22.45, "Star by star."]] },
+      { "id": "closer", "from": 24.24, "to": 25.03, "at": 43.8, "says": [[24.24, "Come closer."]] },
+      { "id": "astrolabe", "from": 25.47, "to": 33.47, "at": 45.6, "says": [[25.47, "An astrolabe,"], [26.6, "modeled on one made"], [27.56, "in the year 1291,"], [28.84, "opens right before your eyes…"], [30.94, "…and leads you"], [31.92, "to its record in the museum."]] },
+      { "id": "free", "from": 33.82, "to": 40.02, "at": 56.6, "says": [[33.82, "And you are free."], [35.0, "Look anywhere."], [36.24, "Swim anywhere."], [37.7, "All 360 degrees."]] },
+      { "id": "first", "from": 40.36, "to": 42.6, "at": 65.0, "says": [[40.36, "We believe it's"], [41.24, "the first of its kind."]] },
+      { "id": "more", "from": 42.84, "to": 46.04, "at": 69.0, "says": [[42.84, "And it's only the first dive."], [44.65, "More places are on the way."]] },
+      { "id": "air", "from": 46.4, "to": 48.55, "at": 73.6, "says": [[46.4, "So come up for air,"], [47.79, "and look up…"]] },
+      { "id": "sky", "from": 48.84, "to": 51.24, "at": 78.6, "says": [[48.84, "…because here,"], [49.8, "the sky is the limit."]] },
+      { "id": "back", "from": 51.61, "to": 57.1, "at": 83.0, "says": [[51.61, "Keep coming back."], [52.88, "Every time you visit"], [53.84, "islam.museum,"], [55.06, "you'll find something"], [55.92, "you didn't expect."]] }
+    ]
+  },
+  "ar": {
+    "direction": "rtl",
+    "words": {
+      "filmed": "صُوِّر داخل DIVE · في متصفّح الويب",
+      "name": "DIVE",
+      "nameUnder": "متحف الإسلام · islam.museum",
+      "court": "فِناءٌ من صُنع DIVE · على طراز القصور النصرية في غرناطة",
+      "endTitle": "غُصْ في الأعماق.",
+      "endAddress": "islam.museum",
+      "endNote": "نسخة أولية لم تكتمل أجزاؤها بعد · تحتاج إلى متصفّح حديث على الحاسوب يدعم WebGPU مثل Chrome أو Edge",
+      "credits": "صُوِّر داخل DIVE في متصفّح الويب، إطارًا إطارًا بأعلى إعداداته · التعليق بصوتٍ مولَّد بالذكاء الاصطناعي من ElevenLabs · الموسيقى: Fourteen Centuries، من إنتاج المتحف"
+    },
+    "lines": [
+      { "id": "wonder", "from": 0.0, "to": 4.26, "at": 0.7, "says": [[0.0, "هل تساءلتَ يومًا"], [1.79, "كيف كان الوقوفُ"], [2.9, "في قصور الأندلس؟"]] },
+      { "id": "come", "from": 4.62, "to": 6.71, "at": 7.95, "says": [[4.62, "تعالَ…"], [5.45, "غُصْ في الأعماق."]] },
+      { "id": "name", "from": 7.07, "to": 13.79, "at": 13.2, "says": [[7.07, "هذا DIVE، من متحف الإسلام:"], [9.77, "عالمٌ غامرٌ تحت سطح البحر،"], [12.2, "داخل متصفّحك."]] },
+      { "id": "reef", "from": 14.09, "to": 18.21, "at": 20.5, "says": [[14.09, "مُرَّ فوق الشِّعاب المرجانية،"], [16.4, "واتبعِ الضوءَ بين الصخور…"]] },
+      { "id": "court", "from": 18.52, "to": 22.77, "at": 26.5, "says": [[18.52, "…حتى تجدَ فِناءً،"], [20.33, "بُنِيَ على طراز قصور الحمراء."]] },
+      { "id": "arch", "from": 23.07, "to": 24.56, "at": 36.0, "says": [[23.07, "قوسًا بعد قوس."]] },
+      { "id": "star", "from": 24.75, "to": 26.27, "at": 40.0, "says": [[24.75, "ونجمةً بعد نجمة."]] },
+      { "id": "closer", "from": 26.68, "to": 27.32, "at": 43.7, "says": [[26.68, "اقترب."]] },
+      { "id": "astrolabe", "from": 27.71, "to": 38.41, "at": 44.9, "says": [[27.71, "أسطرلابٌ،"], [28.82, "صُنِعَ على مثال أسطرلابٍ"], [30.6, "يعود إلى سنة 690 للهجرة،"], [34.19, "ينفتح أمام عينيك…"], [36.06, "…ويقودك إلى سجلّه في المتحف."]] },
+      { "id": "free", "from": 38.73, "to": 46.1, "at": 56.5, "says": [[38.73, "وأنت حرّ."], [39.81, "انظر حيث شئت."], [41.0, "واسبح حيث شئت."], [42.6, "في كل اتجاه،"], [43.8, "360 درجة."]] },
+      { "id": "first", "from": 46.39, "to": 48.98, "at": 64.9, "says": [[46.39, "نحسبها أولَ تجربةٍ من نوعها."]] },
+      { "id": "more", "from": 49.21, "to": 53.28, "at": 68.8, "says": [[49.21, "وما هذه إلا الغطسة الأولى."], [51.66, "أماكنُ أخرى في الطريق."]] },
+      { "id": "air", "from": 53.63, "to": 56.26, "at": 73.5, "says": [[53.63, "ثم اصعد إلى السطح،"], [55.2, "وارفع رأسك…"]] },
+      { "id": "sky", "from": 56.46, "to": 58.61, "at": 78.6, "says": [[56.46, "…فهنا، السماءُ هي الحدّ."]] },
+      { "id": "back", "from": 58.93, "to": 66.6, "at": 83.0, "says": [[58.93, "عُد إلينا دائمًا."], [60.47, "ففي كل زيارةٍ لمتحف الإسلام،"], [62.8, "على islam.museum،"], [64.3, "ستجد ما لم تتوقّعه."]] }
+    ]
+  }
+}

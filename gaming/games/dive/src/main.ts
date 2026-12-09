@@ -36,6 +36,12 @@ interface Hook {
   setPose(p: Partial<Pose> & { above?: number }): Promise<void> | void;
   freeze(t: number | null): void;
   frame(): void;
+  /**
+   * for the film tool (tools/film.ts): one frame of a film. The sea's time goes on by exactly `dt` seconds whatever
+   * the clock says (or is set to `at`), the camera stands where it is told, and the page's own loop draws nothing
+   * more until `film(null)`. Nothing is drawn differently: it is the same frame a visitor's browser would draw there.
+   */
+  film?(p: (Partial<Pose> & { above?: number }) | null, dt?: number, at?: number, quiet?: boolean): void;
   /** for checks: kick for so many seconds, in steps of a sixtieth, and say where the diver came to */
   swim?(kick: Partial<Kick>, seconds: number): { x: number; y: number; z: number; speed: number; floor: number; entered: number };
   beside?(kind: string, distance: number, nth?: number): Promise<{ animal: number[]; pose: number[] } | null>;
@@ -191,6 +197,8 @@ async function start(): Promise<void> {
   if (water === "noscatter") stage.medium.scatter.value.set(0, 0, 0);
   if (water === "noloss") stage.medium.kd.value.set(0, 0, 0);
   let frozen: number | null = query.has("t") ? Number(query.get("t")) : null;
+  // (a film is drawn a frame at a time by its tool, not by the clock: `film` below)
+  let filming = false;
   let heard = 0;
   let last = performance.now();
   const keys = new Set<string>();
@@ -284,6 +292,26 @@ async function start(): Promise<void> {
       last = performance.now();
     },
     frame: () => frame(performance.now()),
+    film: (p, dt = 0, at, quiet = false) => {
+      if (p === null) { filming = false; last = performance.now(); return; }
+      filming = true;
+      frozen = null;
+      stage.time = at ?? stage.time + dt;
+      const { above, ...where } = p;
+      Object.assign(pose, where);
+      if (above !== undefined) pose.y = stage.surfaceAt(pose.x, pose.z).y + above;
+      stage.setPose(pose);
+      place();
+      // (a visitor's page builds the reef and the floor newly in reach a little each frame; a film frame waits for all of it)
+      reef.fill(pose.x, pose.z);
+      stage.fillFloor();
+      const cp = Math.cos(pose.pitch);
+      court?.update(stage.time, pose);
+      plaques?.update(pose);
+      life?.update(dt, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
+      // (quiet: the sea and its animals go on by the step and nothing is drawn, for the seconds before a shot begins)
+      if (!quiet) stage.render(dt);
+    },
     swim: (kick, seconds) => {
       // `entered`: in how many of the steps the mask itself was inside rock, masonry or a coral's body (it should be none)
       let entered = 0;
@@ -361,6 +389,7 @@ async function start(): Promise<void> {
     info: () => ({ ...stage.info(), lang, help: help.open, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   stage.renderer.setAnimationLoop((now: number) => {
+    if (filming) return;
     frame(now);
     if (!window.__DV__!.ready) {
       window.__DV__!.ready = true;
