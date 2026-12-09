@@ -1,0 +1,286 @@
+id: TSP510
+kind: elective
+track: theology-intellectual-history
+elective_index: 2
+title:
+  en: "Kalam arguments"
+  ar: "أدلة علم الكلام"
+short:
+  en: "The great arguments of the theologians, reconstructed from their Arabic texts with the objections and replies of every tradition."
+  ar: "كبرى أدلة المتكلمين، تُستخرج من نصوصها العربية مع اعتراضات كل مذهب وأجوبته."
+domain: theology
+domains: [theology, philosophy]
+year: 5
+semester: 9
+hours: 80
+requires: [THE401, TSP410]
+concurrent: []
+description:
+  en: >-
+    TSP410 taught what each tradition professes. This course studies how the theologians argued for it, and how
+    others answered. You read the arguments in the books where they were worked out: al-Juwayni's Irshad and
+    al-Ghazali's Iqtisad, al-Razi and the later handbooks of al-Iji and al-Taftazani for the Ash'aris; al-Maturidi
+    and Abu al-Mu'in al-Nasafi for the Maturidis; the commentary on the Five Principles for the Mu'tazila; and for
+    the Athari tradition both Ibn Qudama's censure of the whole enterprise and Ibn Taymiyya's detailed engagement
+    with it. For each great question you learn to set an argument out premise by premise, to find what supports
+    each premise, and to follow the objections: the proof of the Creator from origination and its critics from
+    Ibn Rushd to Ibn Taymiyya, contingency and particularisation, mutual hindrance and the unity of God, the
+    attributes, the divine speech, human acts, good and evil, prophecy and miracle. You test each reconstruction
+    for validity and locate the premise on which a disagreement turns. The course states every position in
+    words its holders would accept and ranks none. It also takes seriously the old question of whether this kind
+    of argument should be pursued at all.
+why:
+  en: >-
+    THE401 surveyed kalam and its meeting with philosophy. The study of philosophy and epistemology in TSP511 and
+    the track's culminating essay in TSP512 both need a reader who can take one argument apart in its original
+    text, state the strongest objection to it fairly, and say exactly where two traditions part.
+outcomes:
+  - { id: TSP510.O1, level: remember, text: { en: "Recall the principal works of kalam in each tradition, with authors and death dates, and the standard order of topics in a theological handbook." } }
+  - { id: TSP510.O2, level: apply, text: { en: "Read an argument in a classical kalam text in Arabic and set it out as numbered premises and a conclusion." } }
+  - { id: TSP510.O3, level: analyze, text: { en: "Reconstruct a major kalam argument in standard form, identifying the support for each premise and the objections raised against it." } }
+  - { id: TSP510.O4, level: understand, text: { en: "Explain the positions of the Ash'ari, Maturidi, Athari and Mu'tazili traditions on the attributes, the divine speech, human acts and moral value in words their holders would accept." } }
+  - { id: TSP510.O5, level: analyze, text: { en: "Compare how different traditions answer the same objection and distinguish a disagreement over a premise from a disagreement over method." } }
+  - { id: TSP510.O6, level: evaluate, text: { en: "Evaluate the logical validity of a reconstructed argument and identify the premises that carry its weight, without declaring any tradition correct." } }
+  - { id: TSP510.O7, level: understand, text: { en: "Explain the debate over the legitimacy of kalam itself, from its early censure to its later defence and critique." } }
+  - { id: TSP510.O8, level: create, text: { en: "Produce a reconstruction of one kalam argument with its objections and replies across traditions, fairly attributed." } }
+modules:
+  - n: 1
+    title: { en: "What a kalam argument is", ar: "ما الدليل الكلامي" }
+    summary: { en: "The tools of the course. You learn the plan of a theological handbook, from knowledge and existence through the divine attributes and acts to prophecy and what is known by report. You read Ibn Khaldun on the method of the earlier theologians and of the later ones who took over the terms of the philosophers, learn the forms of argument the theologians favour, and practise the basic skill: turning a paragraph of Arabic argument into numbered premises and a conclusion." }
+    outcomes: [TSP510.O1, TSP510.O2]
+    practice_minutes: 60
+    practice: { en: "Draw the plan of al-Iji's Mawaqif in its six parts; identify the form of argument in ten short passages; set out three short arguments from the Irshad as numbered premises and a conclusion and state what each premise would need for support." }
+    primary_source: { en: "Ibn Khaldun, al-Muqaddima, the chapter on the science of kalam: read in Arabic, extracting his account of the method of the earlier and the later theologians and his judgment of the science's use." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The plan of a theological handbook", ar: "خطة كتاب الكلام" }, objectives: ["List the standard divisions of a handbook from preliminaries to matters known by report", "Name eight handbooks with authors and death dates", "Explain why the later handbooks begin with long sections on knowledge and being"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Khaldun on the earlier and later method", ar: "ابن خلدون وطريقة المتقدمين والمتأخرين" }, objectives: ["Read the chapter in Arabic", "State the difference he draws between the two methods and whom he names for each", "State his view of what the science is for and when it is needed"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The forms of argument the theologians use", ar: "صور الاستدلال عند المتكلمين" }, objectives: ["Define the argument from the seen to the unseen and its four links", "Define exhaustive division, forcing a consequence on an opponent, and reduction to absurdity", "Identify each form in a short passage"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "From paragraph to premises", ar: "من الفقرة إلى المقدمات" }, objectives: ["Set out a short Arabic argument as numbered premises and a conclusion", "Mark the premises the author supports and those he takes as agreed", "Supply an unstated premise and mark it as supplied"] }
+  - n: 2
+    title: { en: "For and against kalam itself", ar: "في مشروعية علم الكلام" }
+    summary: { en: "Before the arguments, the argument about arguing. Statements censuring kalam are transmitted from the early imams, and a literature gathers them. A short treatise attributed to al-Ash'ari defends rational inquiry into creed from the Qur'an itself. Ibn Qudama forbids the reading of the theologians' books. al-Ghazali treats kalam as a medicine needed by some and harmful to others, and Ibn Taymiyya distinguishes the censured kind from sound rational argument. You read both sides and state each as its holders would." }
+    outcomes: [TSP510.O4, TSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Summarise the argument of the treatise attributed to al-Ash'ari and of Ibn Qudama's censure in 200 words each; list five early statements against kalam with their sources and how each side reads them; state al-Ghazali's and Ibn Taymiyya's positions in two lines each." }
+    primary_source: { en: "The treatise in favour of engaging in kalam attributed to al-Ash'ari, and Ibn Qudama, Tahrim al-nazar fi kutub ahl al-kalam, the opening: read in Arabic, setting out the argument of each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The early censure of kalam", ar: "ذمّ الكلام عند المتقدمين" }, objectives: ["Report statements against kalam attributed to four early imams, with their sources", "State how Athari writers read these statements", "State how Ash'ari and Maturidi writers read the same statements"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The defence attributed to al-Ash'ari", ar: "رسالة استحسان الخوض في علم الكلام" }, objectives: ["Read the treatise in Arabic", "Set out its main argument as premises and conclusion", "List the Qur'anic passages it cites as models of rational argument, by reference"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn Qudama's censure", ar: "تحريم النظر في كتب أهل الكلام لابن قدامة" }, objectives: ["Read the opening in Arabic", "State the occasion of the work and its main argument", "Identify what exactly he forbids and on what grounds"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "al-Ghazali's medicine and Ibn Taymiyya's distinction", ar: "دواء الغزالي وتفصيل ابن تيمية" }, objectives: ["State al-Ghazali's view of who needs kalam and who is harmed by it", "State Ibn Taymiyya's distinction between censured kalam and sound rational proof", "Describe the three positions in terms each holder would accept"] }
+  - n: 3
+    title: { en: "Atoms, accidents and the world's furniture", ar: "الجوهر والعرض وبنية العالم" }
+    summary: { en: "The classical proofs rest on a picture of the world: bodies made of indivisible parts, each bearing accidents that do not last, with every event created directly and the regular order of things a custom, not a necessity. You learn the terms, read al-Juwayni's establishment of accidents, and study the alternatives: al-Nazzam's denial of the indivisible part and the later theologians' adoption of the philosophers' language of the necessary and the possible." }
+    outcomes: [TSP510.O2, TSP510.O3]
+    practice_minutes: 60
+    practice: { en: "Define ten terms of the theologians' physics from a primary text; set out al-Juwayni's argument for the existence of accidents as premises and conclusion; explain in 200 words why the doctrine that accidents do not endure matters for the proof from origination." }
+    primary_source: { en: "al-Juwayni, Kitab al-Irshad, the section establishing accidents and their origination: read in Arabic and set out as numbered premises with the support he gives for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The indivisible part, the accident and the body", ar: "الجوهر الفرد والعرض والجسم" }, objectives: ["Define the indivisible part, the accident and the body as the theologians use them", "State the doctrine that accidents do not last two moments and who holds it", "Summarise Dhanani's account of the theologians' physics"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Juwayni on accidents", ar: "الجويني في إثبات الأعراض" }, objectives: ["Read the section in Arabic", "Set out the argument for the existence of accidents", "Identify the opponent he has in view"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Custom, causes and the dissenters", ar: "العادة والأسباب والمخالفون" }, objectives: ["State the Ash'ari account of regular sequence as custom", "State the Mu'tazili doctrine of generated effects and al-Nazzam's denial of the indivisible part", "State Ibn Taymiyya's affirmation of real causes created by God"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "From atoms to necessity and possibility", ar: "من الجوهر والعرض إلى الواجب والممكن" }, objectives: ["Describe the shift of vocabulary in the handbooks after al-Razi", "Explain what the shift changes in the proofs and what it leaves", "State which later authors kept the older physics and why"] }
+  - n: 4
+    title: { en: "Proving the Creator I: the argument from origination", ar: "إثبات الصانع: دليل الحدوث" }
+    summary: { en: "The signature argument of kalam: bodies are never free of originated accidents; what is never free of originated things is itself originated; so the world is originated, and what is originated needs an originator. You read it in al-Juwayni's four premises and in al-Ghazali's compact form, with the supporting argument that an infinite past series is impossible. You then follow two critics: Ibn Rushd, who finds it too hard for the public and short of demonstration, and Ibn Taymiyya, who holds it neither the prophets' way nor sound." }
+    outcomes: [TSP510.O2, TSP510.O3, TSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Set out the argument in al-Juwayni's form and in al-Ghazali's form and mark the differences; list the support for each premise; state Ibn Rushd's and Ibn Taymiyya's objections each as a challenge to a named premise or to the method, with references." }
+    primary_source: { en: "al-Juwayni, Kitab al-Irshad, the chapter on the origination of the world, and al-Ghazali, al-Iqtisad fi al-i'tiqad, the first proposition: read in Arabic and reconstructed premise by premise." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "al-Juwayni's four premises", ar: "الأصول الأربعة عند الجويني" }, objectives: ["Read the chapter in Arabic", "State the four premises in order", "Give the support he offers for each"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Ghazali's form and the infinite series", ar: "صياغة الغزالي ومسألة التسلسل" }, objectives: ["Read the first proposition of the Iqtisad in Arabic", "Set out his syllogism and the support for its second premise", "Explain one argument against an infinite past series"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Ibn Rushd's critique", ar: "نقد ابن رشد" }, objectives: ["State his objections to the Ash'ari proof in the Kashf", "Identify which premises he challenges", "State his claim about what kind of proof revelation itself uses"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Ibn Taymiyya's critique and the replies", ar: "نقد ابن تيمية والأجوبة عنه" }, objectives: ["State Ibn Taymiyya's objections to the proof and what he says it led to", "Classify each objection as against a premise or against the method", "Report how defenders of the proof reply"] }
+  - n: 5
+    title: { en: "Proving the Creator II: contingency, particularisation, providence, innate disposition", ar: "إثبات الصانع: الإمكان والتخصيص والعناية والفطرة" }
+    summary: { en: "The theologians had other routes. Ibn Sina's proof from the contingency of all things but one was taken into later kalam by al-Razi. al-Juwayni's late creed argues from the fact that the world could have been otherwise and so needs something to particularise it. al-Maturidi argues in his own way; Ibn Rushd proposes the two proofs he finds in the Qur'an, from providence and from invention; Ibn Taymiyya appeals to the innate disposition and to the signs. You reconstruct each and ask what audience each is for." }
+    outcomes: [TSP510.O2, TSP510.O3, TSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Reconstruct the argument from particularisation and the argument from contingency as premises and conclusion; state Ibn Rushd's two proofs with one Qur'anic reference he gives for each; tabulate the five routes by starting point, key premise and stated audience." }
+    primary_source: { en: "al-Juwayni, al-'Aqida al-Nizamiyya, the argument from the possibility of the world being otherwise, and Ibn Rushd, al-Kashf 'an manahij al-adilla, the section on the two proofs of the Law: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The argument from contingency in later kalam", ar: "دليل الإمكان عند المتأخرين" }, objectives: ["State the argument from contingency in its Avicennan form", "Explain how al-Razi relates it to the argument from origination", "Identify the premise about the impossibility of an infinite chain of causes"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Juwayni's argument from particularisation", ar: "دليل التخصيص عند الجويني" }, objectives: ["Read the passage in Arabic", "Set out the argument as premises and conclusion", "State Ibn Rushd's objection to its first premise"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn Rushd's two proofs and al-Maturidi's arguments", ar: "دليلا العناية والاختراع وأدلة الماتريدي" }, objectives: ["Read Ibn Rushd's section in Arabic and state the two proofs", "Summarise two of al-Maturidi's arguments for the world's origination from Kitab al-Tawhid", "Compare the starting points of the three authors"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Innate disposition, signs, and the audience of a proof", ar: "الفطرة والآيات ومخاطَب الدليل" }, objectives: ["State Ibn Taymiyya's appeal to the innate disposition and to signs in his own terms", "Explain his argument from what is more fitting", "Compare what each author says about the audience his proof is for"] }
+  - n: 6
+    title: { en: "The unity of God: mutual hindrance", ar: "الوحدانية: برهان التمانع" }
+    summary: { en: "If there were two gods and their wills differed, one or both would be thwarted. The argument from mutual hindrance is tied by the theologians to Qur'an 21:22. You read it in the classical handbooks and then al-Taftazani's remark that the verse, taken as it stands, argues persuasively and not demonstratively, with the storm that remark raised. You also study the later argument from necessary existence, and how Ibn Taymiyya frames the oneness the prophets chiefly called to, with the replies to his framing." }
+    outcomes: [TSP510.O2, TSP510.O3, TSP510.O6]
+    practice_minutes: 60
+    practice: { en: "Reconstruct the argument from mutual hindrance and test it for validity; state the objection that two gods might always agree and two replies to it; summarise al-Taftazani's remark and one criticism and one defence of it, with references." }
+    primary_source: { en: "al-Taftazani, Sharh al-'Aqa'id al-Nasafiyya, the passage on the unity of God and the argument from mutual hindrance: read in Arabic, with the note of one of his glossators." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The argument in the handbooks", ar: "برهان التمانع في كتب الكلام" }, objectives: ["Set out the argument from mutual hindrance as premises and conclusion", "State the objection from the possibility of agreement", "Give two replies the theologians make"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Taftazani's remark and its reception", ar: "عبارة التفتازاني وما أثارته" }, objectives: ["Read the passage in Arabic", "State exactly what he says about the verse and about the full argument", "Report one criticism and one defence of the remark"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Other routes to unity", ar: "مسالك أخرى في إثبات الوحدانية" }, objectives: ["State the argument that necessary existence cannot be shared", "State Ibn Taymiyya's distinction between oneness of lordship and oneness in worship, in his terms", "Report how Ash'ari and Maturidi writers respond to that framing"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Argument studio: mapping mutual hindrance", ar: "مختبر الحِجاج: رسم برهان التمانع" }, objectives: ["Map the argument with its objections and replies", "Mark the premise on which the objection from agreement bears", "Record which reply addresses the premise and which changes the argument"] }
+  - n: 7
+    title: { en: "The divine attributes", ar: "الصفات الإلهية" }
+    summary: { en: "Here the traditions argue most closely. The Mu'tazila hold that God knows by His essence, to protect unity. The Ash'aris and Maturidis argue for attributes additional to the essence, neither identical with it nor other than it; some adopted the theory of states. On texts whose wording seems to liken, al-Razi sets out a general rule for a conflict of reason and report, and Ibn Taymiyya answers it at length, with his own two principles for all the attributes. You read each in its text." }
+    outcomes: [TSP510.O3, TSP510.O4, TSP510.O5]
+    practice_minutes: 60
+    practice: { en: "State the Mu'tazili, Ash'ari, Maturidi and Athari positions on the attributes in two lines each from a primary text; set out al-Razi's general rule as an argument and three of Ibn Taymiyya's replies to it; state the two principles of the Tadmuriyya with his examples." }
+    primary_source: { en: "Fakhr al-Din al-Razi, Asas al-taqdis, the statement of the general rule, and Ibn Taymiyya, al-Risala al-Tadmuriyya, the two principles: read in Arabic, each set out as an argument." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Essence and attributes: the Mu'tazili argument", ar: "الذات والصفات: دليل المعتزلة" }, objectives: ["State the Mu'tazili position from the commentary on the Five Principles", "Set out the argument from the unity of the eternal", "Explain Abu Hashim's theory of states and why some Ash'aris adopted it"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The Ash'ari and Maturidi arguments", ar: "أدلة الأشاعرة والماتريدية" }, objectives: ["Set out the argument from the seen to the unseen for attributes additional to the essence", "Explain the formula that the attributes are neither the essence nor other than it", "State the Maturidi argument for bringing into being as an eternal attribute"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Razi's general rule", ar: "القانون الكلي عند الرازي" }, objectives: ["Read the statement of the rule in Arabic", "Set it out as an argument by exhaustive division", "Identify the premise that reason is the ground of report"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "Ibn Taymiyya's two principles and his reply to the rule", ar: "أصلا التدمرية وجواب درء التعارض" }, objectives: ["Read the two principles in Arabic and state each", "State three of his replies to the general rule, following El-Tobgui's account", "Classify each reply as against a premise or against the framing of the question"] }
+  - n: 8
+    title: { en: "The divine speech", ar: "كلام الله" }
+    summary: { en: "All agree that God speaks and that the Qur'an is His speech; the dispute is what that means. The Mu'tazila argue that speech is letters and sounds created in a substrate. The Ash'aris and Maturidis argue for an eternal speech that is a meaning subsisting in the divine essence, of which the recited words are the expression. The Hanbalis hold that God speaks with letter and sound, uncreated, and Ibn Taymiyya adds that He speaks when He wills. You reconstruct each argument and locate the premise in dispute." }
+    outcomes: [TSP510.O3, TSP510.O4, TSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Reconstruct the Mu'tazili and the Ash'ari arguments on the divine speech as premises and conclusion; state the Hanbali position from Ibn Qudama and Ibn Taymiyya's elaboration in their own terms; identify the one premise about what speech is on which the three part." }
+    primary_source: { en: "al-Juwayni, Kitab al-Irshad, the chapter on the reality of speech, and the corresponding section of the commentary on the Five Principles: read in Arabic and reconstructed side by side." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "The Mu'tazili argument", ar: "دليل المعتزلة" }, objectives: ["Read the section of the commentary on the Five Principles in Arabic", "Set out the argument that speech is an originated act", "State how the Mu'tazila read the texts that call the Qur'an God's speech"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The Ash'ari argument for inner speech", ar: "دليل الأشاعرة على الكلام النفسي" }, objectives: ["Read al-Juwayni's chapter in Arabic", "Set out the argument that speech is a meaning in the self", "State the difference between al-Ash'ari and al-Maturidi on whether that speech is heard"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The Hanbali position and Ibn Taymiyya", ar: "مذهب الحنابلة وتقرير ابن تيمية" }, objectives: ["State the Hanbali position in Ibn Qudama's terms", "State Ibn Taymiyya's account of speech eternal in kind with particular utterances by will", "Report the Ash'ari objection to it and his reply"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Locating the disagreement", ar: "تحرير محل النزاع" }, objectives: ["List what all three positions affirm in common", "Identify the premise about the nature of speech on which they part", "State each position in a form its holders would accept"] }
+  - n: 9
+    title: { en: "Human acts", ar: "أفعال العباد" }
+    summary: { en: "Who makes a human act? The Mu'tazila argue from divine justice that people originate their own acts. The Ash'aris argue from the universality of divine power that God creates the act and the person acquires it; al-Razi presses the argument from the need for a preponderating cause until choice itself seems determined. The Maturidis hold a real human choice within God's creating. Ibn Taymiyya affirms that people are true agents whose power God has created as a cause. You reconstruct all four." }
+    outcomes: [TSP510.O3, TSP510.O4, TSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Reconstruct the Mu'tazili argument from justice and the Ash'ari argument from the universality of power; set out al-Razi's argument from preponderation and one reply; state the Maturidi and Taymiyyan positions from a primary text and say how each claims to differ from acquisition." }
+    primary_source: { en: "al-Juwayni, Kitab al-Irshad, the chapter on the creation of acts, and Abu al-Mu'in al-Nasafi, Tabsirat al-adilla, the corresponding discussion: read in Arabic and compared." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Mu'tazili argument from justice", ar: "دليل المعتزلة من العدل" }, objectives: ["Set out the argument that command, praise and blame require that people originate their acts", "State how the Mu'tazila read the texts on God's creating all things", "Identify the premise about justice the argument relies on"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The Ash'ari argument and acquisition", ar: "دليل الأشاعرة والكسب" }, objectives: ["Read al-Juwayni's chapter in Arabic", "Set out the argument from the universality of divine power", "State what acquisition means in this text and al-Juwayni's later view in his creed"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "al-Razi's argument from preponderation", ar: "دليل المرجِّح عند الرازي" }, objectives: ["Set out the argument that an act needs a preponderating motive not of the agent's making", "Report his phrase about the one compelled in the form of one who chooses", "State one Mu'tazili and one Maturidi reply"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "The Maturidi position and Ibn Taymiyya", ar: "مذهب الماتريدية وتقرير ابن تيمية" }, objectives: ["Read the Maturidi discussion in Arabic and state the place it gives to choice", "State Ibn Taymiyya's position that the person is a true agent with a created effective power", "Say how each distinguishes itself from the Ash'ari and the Mu'tazili positions"] }
+  - n: 10
+    title: { en: "Good and evil, wisdom and justice", ar: "التحسين والتقبيح والحكمة والعدل" }
+    summary: { en: "Is an act good because God commands it, or does He command it because it is good? The Mu'tazila hold that reason knows moral value and that God must do what is best. The Ash'aris answer by analysing what good and obligatory can mean, and deny that anything is obligatory on God. The Maturidis and Ibn Taymiyya take differing middle positions. You read al-Ghazali's analysis, study the story of the three brothers and what Gwynne showed of its history, and survey the debate over wise purpose in God's acts." }
+    outcomes: [TSP510.O3, TSP510.O4, TSP510.O6]
+    practice_minutes: 60
+    practice: { en: "Set out al-Ghazali's analysis of the senses of obligatory, good and bad and show how it is used against the Mu'tazili claim; state the four traditions' positions on rational knowledge of moral value in two lines each with a source; retell the story of the three brothers and say what it is meant to show." }
+    primary_source: { en: "al-Ghazali, al-Iqtisad fi al-i'tiqad, the opening of the third part, on the meaning of obligatory, good and bad: read in Arabic and set out as an argument." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Mu'tazili position: reason, the best and compensation", ar: "مذهب المعتزلة: العقل والأصلح والعوض" }, objectives: ["State the claim that reason knows the goodness and badness of some acts", "Explain the doctrines of the best and of compensation for undeserved pain", "Summarise Hourani's account of 'Abd al-Jabbar's ethics"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Ghazali's analysis", ar: "تحليل الغزالي لمعاني الواجب والحسن والقبيح" }, objectives: ["Read the passage in Arabic", "State the senses he distinguishes for each term", "Show how the analysis is used to deny obligation on God"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The Maturidi position and Ibn Taymiyya", ar: "مذهب الماتريدية وابن تيمية" }, objectives: ["State the Maturidi view that reason grasps the value of some acts and its limits", "State Ibn Taymiyya's view that acts have real qualities while accountability follows revelation", "Summarise Hoover's account of wise purpose in Ibn Taymiyya"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "The three brothers and what an example can prove", ar: "قصة الإخوة الثلاثة وما يثبته المثال" }, objectives: ["Retell the story as the later sources give it", "Summarise Gwynne's findings on its history", "Assess what the example shows about the doctrine of the best and what it does not"] }
+  - n: 11
+    title: { en: "Prophecy, miracle and the vision", ar: "النبوة والمعجزة والرؤية" }
+    summary: { en: "How is a prophet known? The handbooks define the miracle as a break in custom joined to a claim and a challenge that none can meet, and they differ on why it proves truthfulness. al-Ghazali, al-Razi and Ibn Taymiyya each point to further routes. You then study an argument that tests the limits of reason in theology: the Ash'ari rational proof that God can be seen, which al-Razi himself judged weak, preferring the textual proof, and the Mu'tazili denial with its own textual and rational case." }
+    outcomes: [TSP510.O3, TSP510.O5, TSP510.O6]
+    practice_minutes: 60
+    practice: { en: "State the conditions of a miracle from the Irshad and the two accounts of how it indicates truthfulness; list three further routes to knowing a prophet with their authors; reconstruct the rational argument for the possibility of the vision, test it, and report al-Razi's assessment." }
+    primary_source: { en: "al-Juwayni, Kitab al-Irshad, the chapter on miracles and their conditions: read in Arabic, listing the conditions and reconstructing the account of how a miracle indicates truthfulness." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "The miracle and how it proves", ar: "المعجزة ووجه دلالتها" }, objectives: ["Read the chapter in Arabic and list the conditions of a miracle", "State the Ash'ari account of its indication by analogy with a king's sign", "State the Mu'tazili account from divine wisdom"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Further routes to knowing a prophet", ar: "مسالك أخرى في معرفة النبي" }, objectives: ["State al-Ghazali's route in the Munqidh from the whole of a prophet's states and effects", "State al-Razi's argument from the perfecting of souls", "State Ibn Taymiyya's widening of the signs of prophecy"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The vision: a rational proof and its critics", ar: "الرؤية: الدليل العقلي ونقده" }, objectives: ["Set out the argument that whatever exists can be seen", "Report al-Razi's judgment of it and what he relies on instead", "State the Mu'tazili rational and textual case against the vision, citing verses by reference"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Logic studio: testing three arguments", ar: "مختبر المنطق: اختبار ثلاثة أدلة" }, objectives: ["Formalise three arguments from this module", "Test each for validity", "Mark for each the premise that its critics deny"] }
+  - n: 12
+    title: { en: "Mapping and evaluating one argument", ar: "رسم دليل واحد وتقويمه" }
+    summary: { en: "The course ends by doing in full what each module has done in part. You choose one argument, reconstruct it from its Arabic text, find the support for each premise, gather the objections of named authors from other traditions and the replies, map the whole, and test it. You say which premise carries the weight and where the traditions truly part. You do not say who is right. The review gathers the works, the arguments and the vocabulary." }
+    outcomes: [TSP510.O3, TSP510.O6, TSP510.O8]
+    practice_minutes: 60
+    practice: { en: "Complete the map of your chosen argument with at least three objections and their replies; check every attribution against its source; retrieve from memory the standard form of six arguments of the course and the author of one objection to each." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 75, title: { en: "Argument studio: a full reconstruction", ar: "مختبر الحِجاج: بناء الدليل كاملًا" }, objectives: ["Reconstruct your chosen argument from its Arabic text", "Attach the support for each premise with a reference", "Add three objections from named authors with references"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Validity and the weight-bearing premise", ar: "صحة الصورة والمقدمة التي عليها المدار" }, objectives: ["Test the reconstructed argument for validity", "Identify the premise on which the objections concentrate", "Distinguish an objection to a premise from an objection to the method"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "Drafting the reconstruction", ar: "صياغة الدراسة" }, objectives: ["Write the argument, objections and replies in order", "State each party's position in words it would accept", "State what remains in dispute without resolving it"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and philosophy next", ar: "المراجعة ثم الفلسفة" }, objectives: ["Recall the works of each tradition and the plan of a handbook without notes", "State six arguments in standard form from memory", "Explain how these arguments lead into the questions of TSP511"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Imam al-Haramayn al-Juwayni (d. 478/1085), Kitab al-Irshad ila qawati' al-adilla fi usul al-i'tiqad. English: A Guide to Conclusive Proofs for the Principles of Belief, trans. Paul E. Walker (Reading: Garnet, 2000). Also his al-'Aqida al-Nizamiyya.", note: { en: "The central Ash'ari text of the course. Read in modules 3, 4, 5, 8, 9 and 11." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), al-Iqtisad fi al-i'tiqad. English: Al-Ghazali's Moderation in Belief, trans. Aladdin M. Yaqub (University of Chicago Press, 2013).", note: { en: "Compact statements of the main arguments. Read in modules 4 and 10." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Sa'd al-Din al-Taftazani (d. 793/1390), Sharh al-'Aqa'id al-Nasafiyya, and Sharh al-Maqasid.", note: { en: "The passage on unity is read in module 6; the larger work is a reference throughout." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "'Adud al-Din al-Iji (d. 756/1355), al-Mawaqif fi 'ilm al-kalam, with al-Sayyid al-Sharif al-Jurjani (d. 816/1413), Sharh al-Mawaqif.", note: { en: "The standard later handbook, used for the plan of the science and as a reference." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Fakhr al-Din al-Razi (d. 606/1210), Muhassal afkar al-mutaqaddimin wa-l-muta'akhkhirin, and Asas al-taqdis.", note: { en: "The general rule on reason and report is read in module 7." } }
+  - { id: r6, kind: primary, access: library, cite: "Abu Mansur al-Maturidi (d. 333/944), Kitab al-Tawhid, ed. Fathalla Kholeif (Beirut, 1970); ed. Bekir Topaloglu and Muhammed Aruci (Ankara, 2003).", note: { en: "The founding Maturidi work. Used in module 5." } }
+  - { id: r7, kind: primary, access: library, cite: "Abu al-Mu'in al-Nasafi (d. 508/1114), Tabsirat al-adilla fi usul al-din.", note: { en: "The fullest Maturidi handbook. Read in module 9." } }
+  - { id: r8, kind: primary, access: library, cite: "Mankdim Shashdiw (d. 425/1034), Sharh al-Usul al-khamsa, ed. 'Abd al-Karim 'Uthman (Cairo, 1965), printed under the name of al-Qadi 'Abd al-Jabbar.", note: { en: "The main Mu'tazili text of the course. Read in modules 7 and 8." } }
+  - { id: r9, kind: primary, access: library, cite: "Richard J. McCarthy, The Theology of al-Ash'ari (Beirut: Imprimerie Catholique, 1953), containing the treatise in favour of engaging in kalam attributed to al-Ash'ari.", note: { en: "The defence of kalam read in module 2, with text and translation." } }
+  - { id: r10, kind: primary, access: library, cite: "Ibn Qudama al-Maqdisi (d. 620/1223), Tahrim al-nazar fi kutub ahl al-kalam, ed. and trans. George Makdisi, Ibn Qudama's Censure of Speculative Theology (London: Luzac, 1962).", note: { en: "The Hanbali censure of kalam. Read in module 2." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "Ibn Taymiyya (d. 728/1328), al-Risala al-Tadmuriyya.", note: { en: "The two principles on the attributes are read in module 7." } }
+  - { id: r12, kind: primary, access: library, cite: "Ibn Taymiyya (d. 728/1328), Dar' ta'arud al-'aql wa-l-naql, ed. Muhammad Rashad Salim, 11 vols (Riyadh, 1979 to 1983).", note: { en: "His reply to the general rule and to the proof from origination. Used in modules 4 and 7." } }
+  - { id: r13, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), al-Kashf 'an manahij al-adilla fi 'aqa'id al-milla. English: Faith and Reason in Islam: Averroes' Exposition of Religious Arguments, trans. Ibrahim Najjar (Oneworld, 2001).", note: { en: "His critique of the theologians' proofs and his own. Read in modules 4 and 5." } }
+  - { id: r14, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, the chapter on the science of kalam. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "On the earlier and later method of the theologians. Read in module 1." } }
+  - { id: r15, kind: secondary, access: library, cite: "Harry Austryn Wolfson, The Philosophy of the Kalam (Harvard University Press, 1976).", note: { en: "A large thematic study of the main problems. Reference throughout." } }
+  - { id: r16, kind: secondary, access: library, cite: "Herbert A. Davidson, Proofs for Eternity, Creation and the Existence of God in Medieval Islamic and Jewish Philosophy (Oxford University Press, 1987).", note: { en: "The standard analysis of the proofs studied in modules 4 and 5." } }
+  - { id: r17, kind: secondary, access: library, cite: "Alnoor Dhanani, The Physical Theory of Kalam: Atoms, Space, and Void in Basrian Mu'tazili Cosmology (Brill, 1994).", note: { en: "On the theologians' physics. Read for module 3." } }
+  - { id: r18, kind: secondary, access: library, cite: "Richard M. Frank, Beings and Their Attributes: The Teaching of the Basrian School of the Mu'tazila in the Classical Period (State University of New York Press, 1978).", note: { en: "On the Mu'tazili theory of attributes and states. Read for module 7." } }
+  - { id: r19, kind: secondary, access: library, cite: "George F. Hourani, Islamic Rationalism: The Ethics of 'Abd al-Jabbar (Oxford: Clarendon Press, 1971).", note: { en: "The main study of Mu'tazili ethics. Read for module 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "Rosalind W. Gwynne, 'Al-Jubba'i, al-Ash'ari and the Three Brothers: The Uses of Fiction', The Muslim World 75 (1985).", note: { en: "On the history of a famous teaching story. Read for module 10." } }
+  - { id: r21, kind: secondary, access: library, cite: "Jon Hoover, Ibn Taymiyya's Theodicy of Perpetual Optimism (Brill, 2007).", note: { en: "On wise purpose, human acts and evil in Ibn Taymiyya. Read for modules 9 and 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Carl Sharif El-Tobgui, Ibn Taymiyya on Reason and Revelation: A Study of Dar' ta'arud al-'aql wa-l-naql (Brill, 2020).", note: { en: "A guide to his reply to the general rule. Read for module 7." } }
+terms:
+  - { term: kalam, ar: علم الكلام, gloss: { en: "The discipline that argues for the articles of creed and answers objections." } }
+  - { term: mutakallim, ar: المتكلم, gloss: { en: "A practitioner of kalam; plural mutakallimun." } }
+  - { term: nazar, ar: النظر, gloss: { en: "Rational inquiry that leads to knowledge." } }
+  - { term: dalil, ar: الدليل, gloss: { en: "A proof or indicator that leads to knowledge of something." } }
+  - { term: burhan, ar: البرهان, gloss: { en: "A demonstrative proof that yields certainty." } }
+  - { term: jawhar fard, ar: الجوهر الفرد, gloss: { en: "The indivisible part of which bodies are composed." } }
+  - { term: "'arad", ar: العرض, gloss: { en: "An accident: a quality that subsists in a substrate." } }
+  - { term: jism, ar: الجسم, gloss: { en: "A body, composed of parts." } }
+  - { term: huduth, ar: الحدوث, gloss: { en: "Origination: coming to be after not being." } }
+  - { term: qidam, ar: القِدَم, gloss: { en: "Eternity in the past: existence without any beginning." } }
+  - { term: imkan, ar: الإمكان, gloss: { en: "Contingency: being able both to exist and not to exist." } }
+  - { term: wajib al-wujud, ar: واجب الوجود, gloss: { en: "The necessary existent, whose non-existence is impossible." } }
+  - { term: mukhassis, ar: المخصِّص, gloss: { en: "That which particularises one possibility over another." } }
+  - { term: murajjih, ar: المرجِّح, gloss: { en: "That which tips the balance between two equal possibilities." } }
+  - { term: tasalsul, ar: التسلسل, gloss: { en: "An infinite regress of causes or events." } }
+  - { term: dawr, ar: الدَّور, gloss: { en: "Circularity, in which a thing depends on itself." } }
+  - { term: tamanu', ar: التمانع, gloss: { en: "Mutual hindrance, the argument for the unity of God." } }
+  - { term: qiyas al-gha'ib 'ala al-shahid, ar: قياس الغائب على الشاهد, gloss: { en: "Arguing from the seen to the unseen." } }
+  - { term: al-sabr wa-l-taqsim, ar: السبر والتقسيم, gloss: { en: "Exhaustive division and elimination of alternatives." } }
+  - { term: ilzam, ar: الإلزام, gloss: { en: "Forcing on an opponent a consequence of his own premise." } }
+  - { term: sifat, ar: الصفات, gloss: { en: "The attributes of God." } }
+  - { term: hal, ar: الحال, gloss: { en: "A state: in the theory of Abu Hashim, neither existent nor non-existent." } }
+  - { term: kalam nafsi, ar: الكلام النفسي, gloss: { en: "Inner speech: a meaning subsisting in the self, in Ash'ari and Maturidi teaching." } }
+  - { term: khalq al-af'al, ar: خلق الأفعال, gloss: { en: "The creation of human acts, and the dispute over who brings them about." } }
+  - { term: kasb, ar: الكسب, gloss: { en: "Acquisition: the human relation to an act that God creates." } }
+  - { term: qudra, ar: القدرة, gloss: { en: "Power; in a human, the capacity whose effect the schools dispute." } }
+  - { term: jabr, ar: الجبر, gloss: { en: "Compulsion: the denial of any real human agency." } }
+  - { term: al-tahsin wa-l-taqbih, ar: التحسين والتقبيح, gloss: { en: "Judging acts good or bad, and whether reason can do so." } }
+  - { term: al-aslah, ar: الأصلح, gloss: { en: "The best for creatures, which the Mu'tazila hold God must do." } }
+  - { term: hikma, ar: الحكمة, gloss: { en: "Wise purpose in God's acts." } }
+  - { term: mu'jiza, ar: المعجزة, gloss: { en: "A miracle: a break in custom joined to a prophet's claim and challenge." } }
+  - { term: tahaddi, ar: التحدّي, gloss: { en: "The challenge to produce the like of a miracle." } }
+  - { term: "'ada", ar: العادة, gloss: { en: "Custom: the regular order of events, which God can break." } }
+  - { term: fitra, ar: الفطرة, gloss: { en: "The innate human disposition to know its Creator." } }
+  - { term: al-qanun al-kulli, ar: القانون الكلي, gloss: { en: "The general rule for a conflict of reason and report, as al-Razi states it." } }
+  - { term: ta'arud al-'aql wa-l-naql, ar: تعارض العقل والنقل, gloss: { en: "Conflict between reason and transmitted report." } }
+  - { term: tahrir mahall al-niza', ar: تحرير محل النزاع, gloss: { en: "Fixing exactly the point that is in dispute." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms, works and positions and closes with practice in setting out or testing an argument, with model reconstructions for self-correction. Every module ends with a practice set. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A reconstruction of one kalam argument with objections and replies across traditions" }
+    minutes: 300
+    brief: { en: "Choose one argument from the course list, for example the argument from origination, from particularisation, from mutual hindrance, for inner speech, or from justice for human origination of acts. Take it from a named Arabic text and quote the passage. Set it out as numbered premises and a conclusion, marking any premise you supply. Give the support the author offers for each premise. Add at least three objections made by named authors, at least two of them from other traditions, each tied to the premise or the method it attacks, with references, and the replies made to them. Map the whole. Test the argument for validity and say which premise carries the weight. State where the traditions part and what remains in dispute. Write 2,000 to 2,500 words. State each position in words its holders would accept, and do not say which tradition is right." }
+    rubric:
+      - { criterion: "Reconstruction from the text", levels: ["The argument is paraphrased from a secondary source", "Premises are listed but do not match the text", "The argument is set out faithfully from the quoted Arabic passage", "The reconstruction also notes how a second author states the same argument differently"] }
+      - { criterion: "Objections and replies", levels: ["No objections, or unattributed ones", "Objections are attributed but not tied to a premise", "Three attributed objections are tied to premises or method, with replies", "The strongest form of each objection is given, and it is shown which reply answers it and which changes the argument"] }
+      - { criterion: "Logical evaluation", levels: ["No evaluation of the form", "Validity is asserted without a test", "Validity is tested and the weight-bearing premise identified", "The evaluation separates validity from the truth of premises and shows exactly what a critic must deny"] }
+      - { criterion: "Fairness and restraint", levels: ["Declares a tradition right or caricatures a position", "Mostly fair, with some loaded wording", "Each position is stated in words its holders would accept and none is ranked", "The study states what remains in dispute and the limits of what a reconstruction can show"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of works, terms and the plan of a handbook; reconstruction of an argument from an unseen Arabic passage as premises and conclusion; and analysis of a supplied argument with two objections, testing validity and locating the disputed premise, with each position fairly stated. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: TSP510.O1, weight: 10, demand: remember }
+      - { outcome: TSP510.O2, weight: 20, demand: apply }
+      - { outcome: TSP510.O3, weight: 20, demand: analyze }
+      - { outcome: TSP510.O4, weight: 15, demand: understand }
+      - { outcome: TSP510.O5, weight: 10, demand: analyze }
+      - { outcome: TSP510.O6, weight: 15, demand: evaluate }
+      - { outcome: TSP510.O7, weight: 5, demand: understand }
+      - { outcome: TSP510.O8, weight: 5, demand: create }
+labs: [argument-map, logic-lab]
+scope_notes:
+  en: >-
+    This course explains the Athari, Ash'ari and Maturidi traditions and their debates without ranking them, and
+    it treats the Mu'tazili arguments with the same fairness. Testing an argument for validity is not a verdict on
+    a creed: the course asks whether a conclusion follows from stated premises and where the parties part, and
+    leaves the truth of the disputed premises to the traditions themselves. The view that kalam should not be
+    pursued at all is presented as a serious position. No one's faith is judged, and the philosophers are treated
+    more fully in TSP511.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

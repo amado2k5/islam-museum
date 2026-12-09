@@ -73,11 +73,12 @@ ${tracks.length ? `<h3>${t("explore.towards")}</h3><p class="chips chips-col">${
   function showTrack(id: string): void {
     const tr = cat.tracks.find((x) => x.id === id);
     for (const n of $$(".nd", xp)) { n.classList.toggle("tr-f", !!tr && tr.f.includes(n.dataset.code || "")); n.classList.toggle("tr-c", !!tr && !!n.dataset.slot); }
+    xp.classList.toggle("trk", !!tr);
     paint(xp);
     if (selected) select(selected);
   }
   sel.value = state.prefs.track || "";
-  sel.addEventListener("change", () => { if (sel.value) state.prefs.track = sel.value; else delete state.prefs.track; save(); showTrack(sel.value); });
+  sel.addEventListener("change", () => { if (sel.value) state.prefs.track = sel.value; else delete state.prefs.track; save(); select(null); showTrack(sel.value); });
 
   // Fit the whole map into the space, or show it at reading size.
   const fitBtn = $<HTMLButtonElement>("[data-xp-fit]", xp)!;

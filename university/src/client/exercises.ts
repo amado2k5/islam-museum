@@ -58,7 +58,7 @@ function match(d: Ex): Widget {
   const rOrder = shuffle(d.pairs!.map((_, i) => i));
   const pick: (number | null)[] = Array(n).fill(null); // left i -> right index
   let sel: number | null = null;
-  const lb = d.pairs!.map((p, i) => { const b = h("button", "", `<span class="pn" hidden></span>${p.l}`); b.type = "button"; b.addEventListener("click", () => { sel = sel === i ? null : i; draw(); }); left.append(b); return b; });
+  const lb = d.pairs!.map((p, i) => { const b = h("button", "", `<span class="pn" hidden></span>${p.l}`); b.type = "button"; b.addEventListener("click", () => { sel = i; draw(); }); left.append(b); return b; });
   const rb = rOrder.map((ri) => { const b = h("button", "", `<span class="pn" hidden></span>${d.pairs![ri].r}`); b.type = "button"; b.addEventListener("click", () => { if (sel === null) { const owner = pick.indexOf(ri); if (owner >= 0) { pick[owner] = null; draw(); } return; } for (let k = 0; k < n; k++) if (pick[k] === ri) pick[k] = null; pick[sel] = ri; sel = pick.findIndex((x, k) => x === null && k > sel!); if (sel < 0) sel = pick.findIndex((x) => x === null); if (sel < 0) sel = null; draw(); }); right.append(b); return { b, ri }; });
   function draw(): void {
     lb.forEach((b, i) => { b.classList.toggle("sel", sel === i); b.classList.toggle("paired", pick[i] !== null); b.style.setProperty("--pc", PAIR[i % PAIR.length]); const pn = $(".pn", b)!; pn.hidden = pick[i] === null; pn.textContent = String(i + 1); b.classList.remove("right", "wrong"); });
