@@ -323,3 +323,16 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-58` (4 event pages).** Caucasus, Khwarazm and the Abbasid Jazira.
 - **9 Dec 2026, packet `deepseek-work-59` (4 event pages).** The Rif, Melilla, Mesopotamia and Upper Hungary.
 - **9 Dec 2026, packet `deepseek-work-60` (4 event pages).** Thessaly, Mesopotamia and Palestine.
+- **9 Dec 2026, packet `deepseek-work-61` (4 event pages).** Albania, Aragon, the Rif and Transjordan.
+- **9 Dec 2026, packet `deepseek-work-62` (4 event pages).** Nigeria, Palestine, Gallipoli and Thessaly.
+- **9 Dec 2026, packet `deepseek-work-63` (4 event pages).** Greece, Palestine, Bosnia and Mallorca.
+- **9 Dec 2026, packet `deepseek-work-64` (4 event pages).** Greece, Anatolia, Borneo and Hungary.
+- **9 Dec 2026, packet `deepseek-work-65` (4 event pages).** Gallipoli, Anatolia, Azerbaijan and Eritrea.
+- **9 Dec 2026, packet `deepseek-work-66` (4 event pages).** The Aegean, Spain, Sinai and Kandahar.
+- **9 Dec 2026, packet `deepseek-work-67` (4 event pages).** Mesopotamia, Macedonia, Iraq and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-68` (4 event pages).** Greece, Transylvania, Croatia and Nigeria.
+- **9 Dec 2026, packet `deepseek-work-69` (4 event pages).** Poland, the Caucasus, Armenia and al-Andalus.
+- **9 Dec 2026, packet `deepseek-work-70` (4 event pages).** A travel account and three battles.
+- **9 Dec 2026, packet `deepseek-work-71` (4 event pages).** Anatolia, Georgia, Morocco and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-72` (4 event pages).** Antioch, Murcia, Mount Lebanon and Macedonia.
+- **9 Dec 2026, packet `deepseek-work-73` (4 event pages).** Slavonia, Aragon, Iraq and Syria.

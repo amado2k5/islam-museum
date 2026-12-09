@@ -13,7 +13,7 @@
 // imitates writing.
 import * as THREE from "three/webgpu";
 import type { Pair } from "../media";
-import { seeded } from "../reef/rocks";
+import { mixKey, seeded } from "../reef/rocks";
 
 export interface Drawing {
   size: number;
@@ -22,9 +22,24 @@ export interface Drawing {
   height: CanvasRenderingContext2D;
   /** white is rough, black is glazed */
   rough: CanvasRenderingContext2D;
+  /**
+   * Which piece a point of the drawing belongs to, asked at `size` points a side; set by a drawing that has pieces.
+   * The answer is the piece's number (1 to 255) and a point the whole piece is known by (a star's middle), in the
+   * drawing's own measure: a piece that lies across the picture's edge is one piece in two repeats, and the point
+   * says which repeat it is counted in.
+   */
+  ids?: { size: number; of(x: number, y: number): readonly [number, number, number] };
 }
 /** A pattern as a surface reads it: `c` is colour with the relief's height in alpha; `n` is normal (x, y) and roughness. */
-export type Pattern = Pair;
+export type Pattern = Pair & {
+  /**
+   * For a pattern made of pieces: which piece each point belongs to, as a number from 1 to 255 in red, read at the
+   * nearest point and never blended (a blend of two pieces' numbers is a third piece's). The same piece has the
+   * same number in every repeat of the picture: whoever reads it adds which repeat it is in, and green says which
+   * repeat a piece that lies across the picture's edge is counted in (`REPEAT_CODE`).
+   */
+  id?: THREE.Texture;
+};
 
 function layer(size: number, fill: string): CanvasRenderingContext2D {
   const canvas = document.createElement("canvas");
@@ -79,7 +94,24 @@ export function pattern(size: number, relief: number, draw: (d: Drawing) => void
     t.needsUpdate = true;
     return t;
   };
-  return { c: make(c, true), n: make(n, false) };
+  if (!d.ids) return { c: make(c, true), n: make(n, false) };
+  const m = d.ids.size;
+  const which = new Uint8Array(m * m * 2);
+  for (let y = 0; y < m; y++)
+    for (let x = 0; x < m; x++) {
+      const [piece, cx, cy] = d.ids.of(((x + 0.5) / m) * size, ((y + 0.5) / m) * size);
+      const o = ((m - 1 - y) * m + x) * 2;
+      which[o] = piece;
+      // (a canvas runs down and a texture up: the repeat above is the one the canvas calls the one before)
+      which[o + 1] = repeatCode(Math.floor(cx / size), Math.floor(1 - cy / size));
+    }
+  const id = new THREE.DataTexture(which, m, m, THREE.RGFormat);
+  id.colorSpace = THREE.NoColorSpace;
+  id.wrapS = id.wrapT = THREE.RepeatWrapping;
+  id.magFilter = id.minFilter = THREE.NearestFilter;
+  id.generateMipmaps = false;
+  id.needsUpdate = true;
+  return { c: make(c, true), n: make(n, false), id };
 }
 
 type P2 = [number, number];
@@ -111,6 +143,66 @@ export function contactStar(cx: number, cy: number, sides: number, radius: numbe
   return out;
 }
 
+/**
+ * How a pattern's picture says which repeat a piece is counted in: the repeat the point is in, or the next one
+ * along or up, or the one before (−1, 0 or 1 each way), packed in one byte.
+ */
+export const REPEAT_CODE = 28;
+export const repeatCode = (du: number, dv: number): number => ((du + 1) * 3 + (dv + 1)) * REPEAT_CODE;
+
+/** Whether a point lies inside an outline (even-odd). */
+function within(pts: readonly P2[], x: number, y: number): boolean {
+  let inside = false;
+  for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+    const [xi, yi] = pts[i]!;
+    const [xj, yj] = pts[j]!;
+    if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+
+/**
+ * Which piece of a wall of cut tile a point falls in, for the wall `tilework` draws (octagons and squares `L`
+ * across, `periods` of them to a repeat, stars at the contact angle `theta`): a number from 1 to 255 that is the
+ * same all over one piece and repeats with the picture, with the point the piece is known by (a star's middle, or
+ * the tiling's corner). A piece is a star, or one of the pieces between the stars;
+ * each of those lies about one corner of the tiling, where two octagons and a square meet, so it is known by the
+ * corner nearest the point. (The white bands run along the stars' outlines: half a band's breadth goes with the
+ * piece on either side of it.)
+ */
+export function pieceFinder(L: number, periods: number, theta: number): (x: number, y: number) => readonly [number, number, number] {
+  const octR = L / 2 / Math.cos(Math.PI / 8);
+  const sqR = L / (1 + Math.SQRT2) / Math.SQRT2;
+  const big = contactStar(0, 0, 8, octR, -Math.PI / 8, theta);
+  const small = contactStar(0, 0, 4, sqR, -Math.PI / 2, theta);
+  const corners: P2[] = Array.from({ length: 8 }, (_, k): P2 => [Math.cos(Math.PI / 8 + (k * Math.PI) / 4) * octR, Math.sin(Math.PI / 8 + (k * Math.PI) / 4) * octR]);
+  const wrap = (v: number, m: number): number => ((v % m) + m) % m;
+  const key = (a: number, b: number, c: number): number => 1 + (mixKey(a, b, c) % 255);
+  return (x, y) => {
+    const i0 = Math.round(x / L);
+    const j0 = Math.round(y / L);
+    if (within(big, x - i0 * L, y - j0 * L)) return [key(wrap(i0, periods), wrap(j0, periods), 11), i0 * L, j0 * L];
+    const i1 = Math.floor(x / L);
+    const j1 = Math.floor(y / L);
+    if (within(small, x - (i1 + 0.5) * L, y - (j1 + 0.5) * L)) return [key(wrap(i1, periods), wrap(j1, periods), 23), (i1 + 0.5) * L, (j1 + 0.5) * L];
+    let best = Infinity;
+    let bx = 0;
+    let by = 0;
+    for (let i = i1; i <= i1 + 1; i++)
+      for (let j = j1; j <= j1 + 1; j++)
+        for (const [cx, cy] of corners) {
+          const dd = (i * L + cx - x) ** 2 + (j * L + cy - y) ** 2;
+          if (dd < best) {
+            best = dd;
+            bx = i * L + cx;
+            by = j * L + cy;
+          }
+        }
+    const n = 64 * periods;
+    return [key(wrap(Math.round((bx / L) * 64), n), wrap(Math.round((by / L) * 64), n), 37), bx, by];
+  };
+}
+
 /** The colours of the glazes: tin white, manganese black, copper green, iron honey, cobalt blue. */
 export const GLAZE = {
   white: [0.84, 0.82, 0.72],
@@ -124,9 +216,10 @@ const MORTAR: readonly [number, number, number] = [0.56, 0.5, 0.41];
 
 /**
  * A wall of cut tile on the tiling of octagons and squares, `periods` octagons across, at one contact angle.
- * `lost` is the share of pieces that have fallen and left their bed of mortar.
+ * `lost` is the share of pieces that have fallen and left their bed of mortar. With `pieces` the pattern also says
+ * which piece each point belongs to, for a wall that loses more of them with the years.
  */
-export function tilework(size: number, periods: number, theta: number, seed: number, lost = 0.05): Pattern {
+export function tilework(size: number, periods: number, theta: number, seed: number, lost = 0.05, pieces = false): Pattern {
   return pattern(size, 0.012, (d) => {
     const rnd = seeded(seed);
     const L = size / periods;
@@ -181,6 +274,8 @@ export function tilework(size: number, periods: number, theta: number, seed: num
         ctx.stroke();
       }
     }
+    // which piece is which, for whoever lets pieces fall
+    if (pieces) d.ids = { size, of: pieceFinder(L, periods, theta) };
     // five centuries: fine crazing of the glaze, and here and there a chip
     for (let k = 0; k < periods * periods * 14; k++) {
       const x = rnd() * size;
