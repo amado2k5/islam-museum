@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Vac (1684, the Holy League's victory in Hungary), Kassa (1685, the Austrians near Kosice), al-Kura (1251, an Ayyubid-Mamluk clash) and Fahs al-Riyah (907, the Fatimid da'wa over the Aghlabids).
 - Four event pages: Mokra (1445, Skanderbeg's victory in Macedonia), Marabda (1625, the Georgian-Safavid victory over the Ottomans), Haydaran (1052, the Fatimid-Zirid clash at Qayrawan) and Brest (1592, the Ottoman victory in Croatia).
 - Four event pages: Peshawar (1001, Mahmud of Ghazna over Jayapala), Patras (1466, the Ottoman repulse of the Venetians in the Morea), the siege of Khujand (1220, Timur Malik against the Mongols) and Yeghvard (1735, Nader Shah near Yerevan).
 - Four event pages: Kanzhal (1708, the Kabardians and the Crimean Khanate's forces), Aghaiani (1625, the Georgian defeat by the Qizilbash), Miandoab (1921, Simko Shikak's revolt) and El Buggar Ridge (1917, the southern Palestine offensive).
