@@ -374,3 +374,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-109` (4 event pages).** Northern Syria, the Horn, the Maghreb and the Caspian.
 - **9 Dec 2026, packet `deepseek-work-110` (4 event pages).** The Caucasus three times and Khurasan.
 - **9 Dec 2026, packet `deepseek-work-111` (4 event pages).** Palestine, the Levantine coast, Bosnia and western Anatolia.
+- **9 Dec 2026, packet `deepseek-work-112` (4 event pages).** Sinai, eastern Anatolia, Thrace and the Aegean.
