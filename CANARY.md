@@ -31,6 +31,8 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- A Hassan page (two ramal verses to his wife Amra bint Samit of the Aws) and three more al-Muti'i titles: Haqiqat al-Islam (Cairo 1344), Tanbih al-Uqul al-Insaniyya (Cairo, the register's '1924 AH') and Hall al-Ramz (1908), the last two with the register's silence on their subject noted.
+- Three Mufaddaliyyat pages — Salama's 'Youth has gone' (basit, ba), alqama's 'If you ask me about women' (tawil, ba) and al-Hadira's 'Sumayya set out early' (kamil, ayn) — and Hassan's kamil satire of al-Harith ibn Awf al-Murri, with the museum's note that the satire is reported as literature.
 - Four Mutanabbi ode pages: the kamil ode praising the qadi Abu al-Fadl al-Antaki, the kamil ode of his youth on Abu al-Muntasir Shuja' al-Rida al-Azdi, the khafif ode on the secretary Harun al-Awraji and the khafif ode improvised at a drinking session with fruit and narcissus.
 - The last three Mu'allaqat pages — Labid (kamil, mim), Amr ibn Kulthum (wafir, nun) and al-Harith ibn Hilliza (khafif, hamza) — completing the seven, plus Hassan's tawil elegy for Hamza ibn Abd al-Muttalib.
 - Four Mu'allaqa pages: Imru' al-Qays (tawil, lam), Tarafa (tawil, dal), Antara (kamil, mim) and Zuhayr (tawil, mim), each with its metre, rhyme and opening line.
