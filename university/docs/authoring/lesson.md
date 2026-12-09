@@ -100,7 +100,7 @@ explain: "Usul al-fiqh is the discipline that studies how rulings are derived. T
 - `label`: `labels` and `segments`, each `{ text, label }`: the learner labels each part of a text in order (the
   chain and the text of a report, the parts of an Arabic sentence, the premises and conclusion of an argument).
   Add `dir: rtl` when the segments are Arabic.
-- `respond`: a written answer the learner checks against a list. `min_words`, `rubric` (three to five things a
+- `respond`: a written answer the learner checks against a list. `min_words`, `rubric` (three to six things a
   good answer does) and `model` (a model answer of 60 to 200 words). No `explain` needed.
 
 Use at least three different types in a lesson. Ask for understanding, not for the recall of a sentence: a good
