@@ -130,4 +130,4 @@ if (target === "release") {
   for (const e of search) if (!ok.has(e.c) || (e.k === "l" && e.w && !ok.has(e.u.replace(/^courses\/|\/$/g, "")))) leaks.push(`search entry ${e.k} ${e.u}`);
   if (leaks.length) { console.error(`release: ${leaks.length} unapproved pages or entries were produced; refusing to finish:\n  ${leaks.slice(0, 20).join("\n  ")}`); fs.rmSync(OUT, { recursive: true, force: true }); process.exit(4); }
 }
-if (target === "release" && cov.specified === 0) { console.error("release: nothing is approved yet, so there is nothing to publish."); process.exit(2); }
+if (target === "release" && cov.specified === 0) { console.error("release: nothing is approved yet, so there is nothing to publish."); fs.rmSync(OUT, { recursive: true, force: true }); process.exit(2); }
