@@ -181,7 +181,7 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
   const scatter = new Scatter(set.kinds, 60, 0.5);
   stage.scene.add(scatter.group);
   // the court's pieces: each built once, and shown one at a time
-  const pieces = await Court.pieces(media, { x: ROOM.x, z: ROOM.z }, ROOM.floor, world.seed, quality.tier === "mobile" ? 1024 : 2048);
+  const pieces = await Court.pieces(media, stage.medium, { x: ROOM.x, z: ROOM.z }, ROOM.floor, world.seed, quality.tier === "mobile" ? 1024 : 2048);
   for (const piece of Object.values(pieces)) {
     piece.group.visible = false;
     stage.scene.add(piece.group);
@@ -236,6 +236,7 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
         scatter.remove("room");
         shown = [];
         piece.group.visible = true;
+        piece.prepare?.();
         const light = LIGHT_OF[picture];
         Object.assign(pose, pieceViews(piece, canvas.clientWidth / Math.max(1, canvas.clientHeight))[VIEW_OF[picture]]);
         stage.setPose(pose);

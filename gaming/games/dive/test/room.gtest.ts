@@ -114,8 +114,8 @@ describe("where the camera stands for a piece of the court", () => {
   const column = { wide: 0.5, tall: 2.66, detail: { y: 2.37, out: 0.18 }, aslant: { yaw: 38, pitch: 24, far: 0.75 } };
   const cornice = { wide: 2.6, tall: 2.42, detail: { y: 1.9, out: 0.34 }, aslant: { yaw: 25, pitch: 48, far: 0.9 } };
 
-  it("names the four pieces the review asked for: a capital, a bay, a plaster panel and a run of muqarnas", () => {
-    expect([...PIECES]).toEqual(["court:capital", "court:bay", "court:panel", "court:muqarnas"]);
+  it("names the four pieces the review asked for (a capital, a bay, a plaster panel, a run of muqarnas) and the instrument, shut and open", () => {
+    expect([...PIECES]).toEqual(["court:capital", "court:bay", "court:panel", "court:muqarnas", "court:astrolabe", "court:astrolabe-open"]);
   });
 
   for (const [name, piece] of [["a column", column], ["a cornice", cornice]] as const) {

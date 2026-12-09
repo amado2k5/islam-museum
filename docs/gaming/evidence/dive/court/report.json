@@ -271,5 +271,147 @@
     "court": 1219573
    }
   }
+ },
+ "instrument": {
+  "taken": "2026-12-09T09:38:42.634Z",
+  "size": [
+   1600,
+   900
+  ],
+  "tier": "high",
+  "load": [
+   3.4,
+   3.3,
+   2.9
+  ],
+  "machine": {
+   "webgpu": true,
+   "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "device": "",
+    "description": "",
+    "fallback": false
+   },
+   "devicePixelRatio": 1,
+   "canvas": [
+    1600,
+    900
+   ],
+   "css": [
+    1600,
+    900
+   ],
+   "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  },
+  "errors": [],
+  "note": "The court's instrument in the sea after it was rebuilt as the Metropolitan Museum of Art's astrolabe of 'Umar ibn Yusuf (review of 8 December 2026, task 6): pictures 08 to 12 of this folder, new pictures at poses given to the picture tool (tools/shot.ts --pose), not retakes of earlier ones. 'instrument.open' is how far it had opened at each (0 shut, 1 open): it is shut at seven metres and open from two. Taken from the running page on a machine under other load: no frame rate was measured. Judged by the session that built it; no outside reviewer has seen these.",
+  "views": {
+   "08-the-instrument-from-seven-metres": {
+    "view": "instrument-far",
+    "pose": {
+     "x": 7.1,
+     "y": -8.3,
+     "z": 381.9,
+     "yaw": -0.6435028952103092,
+     "pitch": 0
+    },
+    "triangles": 18520792,
+    "drawCalls": 238,
+    "instrument": {
+     "at": [
+      2.9000000000000004,
+      -8.55,
+      376.29999999999995
+     ],
+     "open": 0,
+     "triangles": 23836
+    }
+   },
+   "09-the-instrument-at-two-metres": {
+    "view": "instrument-near",
+    "pose": {
+     "x": 4.22,
+     "y": -8.5,
+     "z": 378.06,
+     "yaw": -0.6435028952103092,
+     "pitch": 0
+    },
+    "triangles": 18215848,
+    "drawCalls": 237,
+    "instrument": {
+     "at": [
+      2.9000000000000004,
+      -8.55,
+      376.29999999999995
+     ],
+     "open": 1,
+     "triangles": 23836
+    }
+   },
+   "10-the-instrument-at-one-metre": {
+    "view": "instrument-close",
+    "pose": {
+     "x": 3.5,
+     "y": -8.45,
+     "z": 377.1,
+     "yaw": -0.6435028952103092,
+     "pitch": 0
+    },
+    "triangles": 17185370,
+    "drawCalls": 234,
+    "instrument": {
+     "at": [
+      2.9000000000000004,
+      -8.55,
+      376.29999999999995
+     ],
+     "open": 1,
+     "triangles": 23836
+    }
+   },
+   "11-the-instrument-opened-from-the-side": {
+    "view": "instrument-open-aslant",
+    "pose": {
+     "x": 2.446,
+     "y": -8.4,
+     "z": 378.248,
+     "yaw": 0.22863813201125716,
+     "pitch": -0.03490658503988659
+    },
+    "triangles": 17185728,
+    "drawCalls": 235,
+    "instrument": {
+     "at": [
+      2.9000000000000004,
+      -8.55,
+      376.29999999999995
+     ],
+     "open": 1,
+     "triangles": 23836
+    }
+   },
+   "12-the-back-of-the-instrument": {
+    "view": "instrument-back",
+    "pose": {
+     "x": 1.94,
+     "y": -8.5,
+     "z": 375.02,
+     "yaw": 2.498089758379484,
+     "pitch": 0
+    },
+    "triangles": 19206672,
+    "drawCalls": 305,
+    "instrument": {
+     "at": [
+      2.9000000000000004,
+      -8.55,
+      376.29999999999995
+     ],
+     "open": 1,
+     "triangles": 23836
+    }
+   }
+  }
  }
 }

@@ -789,7 +789,7 @@ const arcadeMaterial = (k: Looks, y0: number): THREE.MeshStandardNodeMaterial =>
 const screenMaterial = (k: Looks, y0: number): THREE.MeshStandardNodeMaterial => wallMaterial(k, y0, 0, [SPRING, FRIEZE[1]], [SPRING, FRIEZE[1]], undefined, k.pierced);
 
 /** The pieces of the court that are judged alone before they are trusted in it (room.ts), named as the reef names its kinds. */
-export const PIECES = ["court:capital", "court:bay", "court:panel", "court:muqarnas"] as const;
+export const PIECES = ["court:capital", "court:bay", "court:panel", "court:muqarnas", "court:astrolabe", "court:astrolabe-open"] as const;
 export type PieceName = (typeof PIECES)[number];
 export interface Piece {
   group: THREE.Group;
@@ -800,7 +800,25 @@ export interface Piece {
   detail: { y: number; out: number };
   /** the sixth picture, which for a coral is taken from above: for masonry, from where a diver sees it aslant (degrees, and metres off) */
   aslant: { yaw: number; pitch: number; far: number };
+  /** what is done to it as it is brought out to be looked at (the instrument is shut, or opened) */
+  prepare?: () => void;
 }
+
+/** The stand the instrument is set on: a short fluted drum of marble with a cradle for the instrument's edge. */
+function instrumentStand(): THREE.BufferGeometry {
+  const flute = (a: number): number => 1 - Math.pow(Math.abs(Math.cos(a * 8)), 0.6);
+  const drum = turned(60, 96, (t) => t * 0.8, (t) => {
+    const yy = t * 0.8;
+    if (yy < 0.07) return 0.37;
+    if (yy < 0.14) return lerp(0.37, 0.285, ease(ramp(yy, 0.07, 0.14)));
+    if (yy < 0.64) return 0.285 - 0.015 * ramp(yy, 0.14, 0.64) + 0.012 * Math.exp(-(((yy - 0.17) / 0.012) ** 2)) + 0.012 * Math.exp(-(((yy - 0.61) / 0.012) ** 2));
+    if (yy < 0.73) return lerp(0.27, 0.35, ease(ramp(yy, 0.64, 0.73)));
+    return 0.36;
+  }, () => 0, (a, t) => (t > 0.25 && t < 0.72 ? -0.014 * flute(a) * Math.sin(ramp(t, 0.25, 0.72) * Math.PI) ** 0.5 : 0));
+  return join([drum, new THREE.CylinderGeometry(0.36, 0.36, 0.03, 96).translate(0, 0.815, 0), box(0.4, 0.04, 0.035, 0, 0.83, 0.04), box(0.4, 0.04, 0.035, 0, 0.83, -0.04)]);
+}
+/** how high over the floor the instrument's middle stands on its stand, and how great it is made (a radius of half a metre) */
+const INSTRUMENT = { y: 0.83 + 0.5 - 0.03, scale: 0.5 } as const;
 
 export class Court {
   readonly group = new THREE.Group();
@@ -967,23 +985,14 @@ export class Court {
     stand.name = "astrolabe-stand";
     stand.position.set(ASTROLABE[0], 0, ASTROLABE[1]);
     stand.rotation.y = Math.atan2(ASTROLABE[2], ASTROLABE[3]);
-    const flute = (a: number): number => 1 - Math.pow(Math.abs(Math.cos(a * 8)), 0.6);
-    const drum = turned(60, 96, (t) => t * 0.8, (t) => {
-      const yy = t * 0.8;
-      if (yy < 0.07) return 0.37;
-      if (yy < 0.14) return lerp(0.37, 0.285, ease(ramp(yy, 0.07, 0.14)));
-      if (yy < 0.64) return 0.285 - 0.015 * ramp(yy, 0.14, 0.64) + 0.012 * Math.exp(-(((yy - 0.17) / 0.012) ** 2)) + 0.012 * Math.exp(-(((yy - 0.61) / 0.012) ** 2));
-      if (yy < 0.73) return lerp(0.27, 0.35, ease(ramp(yy, 0.64, 0.73)));
-      return 0.36;
-    }, () => 0, (a, t) => (t > 0.25 && t < 0.72 ? -0.014 * flute(a) * Math.sin(ramp(t, 0.25, 0.72) * Math.PI) ** 0.5 : 0));
-    const standG = join([drum, new THREE.CylinderGeometry(0.36, 0.36, 0.03, 96).translate(0, 0.815, 0), box(0.4, 0.04, 0.035, 0, 0.83, 0.04), box(0.4, 0.04, 0.035, 0, 0.83, -0.04)]);
+    const standG = instrumentStand();
     const standMesh = new THREE.Mesh(standG, marble);
     standMesh.castShadow = standMesh.receiveShadow = true;
     stand.add(standMesh);
     court.triangles += standG.getAttribute("position").count / 3;
     const astrolabe = new Astrolabe(medium, textureSize);
-    astrolabe.group.scale.setScalar(0.5);
-    astrolabe.group.position.set(0, 0.83 + 0.5 - 0.03, 0);
+    astrolabe.group.scale.setScalar(INSTRUMENT.scale);
+    astrolabe.group.position.set(0, INSTRUMENT.y, 0);
     stand.add(astrolabe.group);
     court.group.add(stand);
     // the stand, and the instrument on it: a thin disc, so that a diver can come to an arm's length of its face
@@ -999,7 +1008,7 @@ export class Court {
    * its capital; one bay of the arcade whole; a length of the far wall with its carved panel; a run of the cornice
    * on a stub of wall, low enough to be seen from under.
    */
-  static async pieces(media: Media | undefined, at: { x: number; z: number }, floor: number, seed: number, textureSize = 2048): Promise<Record<PieceName, Piece>> {
+  static async pieces(media: Media | undefined, medium: Medium, at: { x: number; z: number }, floor: number, seed: number, textureSize = 2048): Promise<Record<PieceName, Piece>> {
     const looks = await looksOf(media, seed, textureSize);
     const carving = capitalCarving();
     const stand = (name: string): THREE.Group => {
@@ -1035,7 +1044,19 @@ export class Court {
     const top = 2.3;
     put(muqarnas, slab([[-1.3, -0.1], [1.3, -0.1], [1.3, top], [-1.3, top]], 0, 0.4), wallMaterial(looks, floor, 0, undefined, undefined, [0, 1]));
     put(muqarnas, run.geometry.translate(-1.3, top - run.high, 0), painted);
+    // the instrument on its stand, its face to the south as the others face: one instrument, shown shut and shown open
+    const instrument = new THREE.Group();
+    instrument.name = "court:astrolabe";
+    instrument.position.set(at.x, floor, at.z);
+    put(instrument, instrumentStand(), marbleMaterial(floor));
+    const astrolabe = new Astrolabe(medium, textureSize);
+    astrolabe.group.scale.setScalar(INSTRUMENT.scale);
+    astrolabe.group.position.set(0, INSTRUMENT.y, 0);
+    instrument.add(astrolabe.group);
+    const seen = { wide: 1.0, tall: INSTRUMENT.y + INSTRUMENT.scale * 1.7, detail: { y: INSTRUMENT.y + 0.12, out: 0.03 } };
     return {
+      "court:astrolabe": { group: instrument, ...seen, aslant: { yaw: 152, pitch: 4, far: 1.25 }, prepare: () => astrolabe.set(0, 0) },
+      "court:astrolabe-open": { group: instrument, ...seen, aslant: { yaw: 58, pitch: 10, far: 1.5 }, prepare: () => astrolabe.set(1, -0.33) },
       "court:capital": { group: capital, wide: 0.5, tall: COLUMN_TOP, detail: { y: (CAPITAL_FOOT + CAPITAL_TOP) / 2, out: 0.18 }, aslant: { yaw: 38, pitch: 24, far: 0.75 } },
       "court:bay": { group: bay, wide: side + PIER, tall: ARCADE_TOP + 0.12, detail: { y: (SPRING + FRIEZE[0]) / 2 + 0.3, out: PORTICO_T / 2 }, aslant: { yaw: 40, pitch: 22, far: 2.6 } },
       "court:panel": { group: panel, wide: 3.2, tall: high, detail: { y: (PANEL[0] + PANEL[1]) / 2, out: 0 }, aslant: { yaw: 62, pitch: 4, far: 1.1 } },
@@ -1055,7 +1076,7 @@ export class Court {
       // (the group is turned half round: a place given here at x stands at −x in the world)
       { id: "concept/islamic-geometric-patterns", ...at(3.0, 0.9, 3.9), r: 2.2, note: "own_tile", also: ["concept/zellij"] },
       { id: "invention/muqarnas", ...at(0, 4.2, 4.2), r: 3.2, note: "own_muqarnas", also: ["invention/kashi-muqarnas-mensuration"] },
-      { id: "invention/ibn-al-saffar-astrolabe-manual", ...at(ASTROLABE[0] + ASTROLABE[2] * 1.2, 1.3, ASTROLABE[1] + ASTROLABE[3] * 1.2), r: 2.9, note: "own_astrolabe", also: ["object/astrolabe-umar-ibn-yusuf", "invention/universal-astrolabe-al-zarqali", "person/al-zarqali"] },
+      { id: "object/astrolabe-umar-ibn-yusuf", ...at(ASTROLABE[0] + ASTROLABE[2] * 1.2, 1.3, ASTROLABE[1] + ASTROLABE[3] * 1.2), r: 2.9, note: "own_astrolabe", also: ["invention/ibn-al-saffar-astrolabe-manual", "invention/universal-astrolabe-al-zarqali", "person/al-zarqali"] },
     ];
   }
 
