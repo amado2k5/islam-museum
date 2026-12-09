@@ -1,0 +1,98 @@
+id: person/fatima-cates
+class: person
+label:
+  ar: فاطمة إليزابيث كيتس
+  en: Fatima Elizabeth Cates
+  ur: فاطمہ الزبتھ کیٹس
+  es: Fatima Elizabeth Cates
+  fr: Fatima Elizabeth Cates
+  tr: Fatima Elizabeth Cates
+  id: Fatima Elizabeth Cates
+summary:
+  ar: مسلمة بريطانية وناشطة، وُلدت باسم فرانسيس إليزابيث موراي في بيركنهيد. اعتنقت الإسلام سنة 1887 بعد سماع عبد
+    الله كويليام، وشاركت في تأسيس معهد ليفربول الإسلامي وكانت أول أمينة صندوق له رغم معارضة أسرتها ومضايقات الناس.
+  en: British Muslim convert and activist, born Frances Elizabeth Murray in Birkenhead. She embraced Islam in 1887
+    after hearing Abdullah Quilliam, co-founded the Liverpool Muslim Institute and served as its first treasurer
+    despite family opposition and public harassment.
+  ur: برطانوی مسلمان خاتون اور کارکن، جو برکنہیڈ میں فرانسس الزبتھ مرے کے نام سے پیدی ہوئیں۔ انہوں نے عبداللہ کویلیم
+    کی تقریر سن کر 1887 میں اسلام قبول کیا، لیورپول مسلم انسٹیٹیوٹ کی شریک بانی رہیں اور خاندانی مخالفت اور ہراسانی
+    کے باوجود اس کی پہلی خزانچی رہیں۔
+  es: Conversa británica y activista, nacida Frances Elizabeth Murray en Birkenhead. Abrazó el islam en 1887 tras
+    escuchar a Abdullah Quilliam, cofundó el Liverpool Muslim Institute y fue su primera tesorera pese a la oposición
+    familiar y el hostigamiento público.
+  fr: Convertie britannique et militante, née Frances Elizabeth Murray à Birkenhead. Elle embrassa l’islam en 1887
+    après avoir entendu Abdullah Quilliam, cofonda le Liverpool Muslim Institute et en fut la première trésorière
+    malgré l’opposition familiale et le harcèlement.
+  tr: Birkenhead’de Frances Elizabeth Murray olarak doğan İngiliz Müslüman ve aktivist. Abdullah Quilliam’ı dinledikten
+    sonra 1887’de İslam’ı seçti, Liverpool Muslim Institute’ün kurucuları arasında yer aldı ve aile karşıtlığı ile
+    toplumsal tacize rağmen ilk saymanı oldu.
+  id: Muslimah Inggris dan aktivis, lahir dengan nama Frances Elizabeth Murray di Birkenhead. Ia masuk Islam pada
+    1887 setelah mendengar Abdullah Quilliam, ikut mendirikan Liverpool Muslim Institute, dan menjadi bendahara
+    pertamanya meski menghadapi penolakan keluarga dan pelecehan publik.
+names:
+- value: Fatima Elizabeth Cates
+  kind: full
+- value: Frances Elizabeth Murray
+  kind: full
+- value: فاطمة إليزابيث كيتس
+  kind: full
+gender: female
+roles:
+- activist
+wings:
+- people
+- living
+regions:
+- andalus-europe
+themes:
+- converts-and-leavers
+- muslim-minorities-under-non-muslim-rule
+- women
+born:
+  edtf: '1865-01-05'
+  calendar: gregorian
+  precision: day
+  status: historical
+  sources:
+  - source/europeana-fatima-cates-2023
+died:
+  edtf: '1900-10-29'
+  calendar: gregorian
+  precision: day
+  status: historical
+  sources:
+  - source/europeana-fatima-cates-2023
+story_roles:
+- role: convert
+  start:
+    edtf: 1887-07
+    calendar: gregorian
+    precision: month
+    status: historical
+  note: Europeana states that she officially converted and took the name Fatima in July 1887 after questioning Abdullah
+    Quilliam and reading the Qur’an for herself.
+  sources:
+  - source/europeana-fatima-cates-2023
+  - source/bbc-news-fatima-cates-2022
+faith:
+- value: unknown
+  basis: unknown
+  note: Her conversion to Islam is documented, but the cited accounts do not name a school or madhhab for her personally.
+  sources:
+  - source/bbc-news-fatima-cates-2022
+  - source/europeana-fatima-cates-2023
+sources:
+- source/bbc-news-fatima-cates-2022
+- source/europeana-fatima-cates-2023
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited publisher,
+    institutional or reference pages read on 8 December 2026. The person was selected as a documented convert absent
+    from the graph; no existing person or stub matched the name.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-2
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin

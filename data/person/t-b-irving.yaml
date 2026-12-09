@@ -1,0 +1,87 @@
+id: person/t-b-irving
+class: person
+label:
+  ar: توماس بالانتاين إيرفنغ
+  en: T. B. Irving
+  ur: ٹی بی اروِنگ
+  es: T. B. Irving
+  fr: T. B. Irving
+  tr: T. B. Irving
+  id: T. B. Irving
+summary:
+  ar: مترجم وكاتب كندي أمريكي، وُلد في أونتاريو سنة 1914 ومات سنة 2002، واعتنق الإسلام في خمسينيات القرن العشرين واتخذ اسم الحاج تعليم علي. اشتهر بترجمته الإنجليزية لمعاني القرآن «النسخة الأمريكية الأولى» سنة 1985، وهي أول ترجمة قرآنية بالإنجليزية الأمريكية.
+  en: 'Canadian-American translator and writer, born in Ontario in 1914 and deceased in 2002, who became Muslim in the 1950s and took the name al-Hajj Ta’lim Ali. He is known for The Qur’an: The First American Version (1985), the first Qur’an translation in American English.'
+  ur: 'کینیڈی امریکی مترجم اور مصنف، 1914 میں اونٹاریو میں پیدا ہوئے اور 2002 میں وفات پائی۔ پچاس کی دہائی میں مسلمان ہوئے اور الحاج تعلیم علی کا نام اختیار کیا۔ وہ 1985 کی ترجمہ «دی قرآن: دی فرسٹ امریکن ورژن» کے لیے مشہور ہیں، جو امریکی انگریزی میں قرآن کا پہلا ترجمہ تھا۔'
+  es: 'Traductor y escritor canadiense-estadounidense, nacido en Ontario en 1914 y fallecido en 2002, que se convirtió al islam en la década de 1950 y adoptó el nombre al-Hajj Ta’lim Ali. Es conocido por The Qur’an: The First American Version (1985), la primera traducción del Corán al inglés estadounidense.'
+  fr: 'Traducteur et écrivain canadien-américain, né en Ontario en 1914 et mort en 2002, qui devint musulman dans les années 1950 et prit le nom d’al-Hajj Ta’lim Ali. Il est connu pour The Qur’an: The First American Version (1985), première traduction du Coran en anglais américain.'
+  tr: 'Kanadalı-Amerikalı çevirmen ve yazar; 1914’te Ontario’da doğdu, 2002’de öldü, 1950’lerde Müslüman oldu ve el-Hac Talim Ali adını aldı. Amerikan İngilizcesiyle ilk Kur’an çevirisi olan The Qur’an: The First American Version (1985) ile tanınır.'
+  id: 'Penerjemah dan penulis Kanada-Amerika, lahir di Ontario pada 1914 dan wafat pada 2002, yang menjadi Muslim pada 1950-an dan memakai nama al-Hajj Ta’lim Ali. Ia dikenal melalui The Qur’an: The First American Version (1985), terjemahan Qur’an pertama dalam bahasa Inggris Amerika.'
+names:
+- value: Thomas Ballantyne Irving
+  kind: full
+- value: T. B. Irving
+  kind: alternate
+- value: al-Hajj Ta’lim Ali
+  kind: alternate
+- value: توماس بالانتاين إيرفنغ
+  kind: full
+gender: male
+roles:
+- writer
+- scholar
+wings:
+- people
+regions:
+- americas-oceania
+themes:
+- converts-and-leavers
+- scripture-and-its-sciences
+born:
+  edtf: '1914'
+  calendar: gregorian
+  precision: year
+  status: historical
+  note: Year given by the GloQur biography.
+  sources:
+  - source/gloqur-irving-first-american-version
+died:
+  edtf: '2002'
+  calendar: gregorian
+  precision: year
+  status: historical
+  note: Year given by the GloQur biography.
+  sources:
+  - source/gloqur-irving-first-american-version
+story_roles:
+- role: convert
+  start:
+    edtf: 1950~
+    calendar: gregorian
+    precision: year
+    status: tradition
+  note: The GloQur biography says that he became Muslim in the 1950s; the approximate year marks the decade rather than a precise year.
+  sources:
+  - source/gloqur-irving-first-american-version
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion to Islam in the 1950s is documented, but the cited scholarly source does not name a school or madhhab for him personally.
+  sources:
+  - source/gloqur-irving-first-american-version
+relations:
+- type: authored
+  target: work/quran-first-american-version-irving
+  sources:
+  - source/gloqur-irving-first-american-version
+sources:
+- source/gloqur-irving-first-american-version
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited publisher pages read on 8 December 2026. T. B. Irving’s record uses Johanna Pink’s GloQur article already registered in the repository; this fills the existing linked stub person/t-b-irving.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-1
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin

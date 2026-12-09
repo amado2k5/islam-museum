@@ -1,0 +1,99 @@
+id: person/vincent-mansour-monteil
+class: person
+label:
+  ar: فنسان منصور مونتي
+  en: Vincent-Mansour Monteil
+  ur: ونسن منصور مونتے
+  es: Vincent-Mansour Monteil
+  fr: Vincent-Mansour Monteil
+  tr: Vincent-Mansour Monteil
+  id: Vincent-Mansour Monteil
+summary:
+  ar: مستشرق وعسكري ودبلوماسي وكاتب فرنسي. بعد سنوات وصف فيها نفسه بأنه لا أدري يحترم معتقدات الآخرين، أعلن إسلامه
+    في نواكشوط سنة 1977 في الرابعة والستين من عمره وأضاف اسم منصور إلى اسمه.
+  en: French orientalist, soldier, diplomat and writer. After years as a self-described reverent agnostic, he announced
+    his conversion to Islam in Nouakchott in 1977 at the age of sixty-four and added the name Mansour.
+  ur: فرانسیسی مستشرق، فوجی، سفارتکار اور مصنف۔ دوسروں کے عقائد کا احترام کرنے والے لاادری کے طور پر برسوں گزارنے
+    کے بعد انہوں نے 1977 میں نواکشوط میں چونسٹھ برس کی عمر میں اسلام قبول کرنے کا اعلان کیا اور اپنے نام کے ساتھ
+    منصور شامل کیا۔
+  es: Orientalista, militar, diplomático y escritor francés. Tras años como un agnóstico respetuoso con las creencias
+    ajenas, anunció su conversión al islam en Nuakchot en 1977, a los sesenta y cuatro años, y añadió el nombre
+    Mansour.
+  fr: Orientaliste, militaire, diplomate et écrivain français. Après des années passées comme agnostique respectueux
+    des croyances d’autrui, il annonça sa conversion à l’islam à Nouakchott en 1977, à soixante-quatre ans, et ajouta
+    le nom Mansour.
+  tr: Fransız şarkiyatçı, asker, diplomat ve yazar. Başkalarının inançlarına saygılı bir agnostik olarak geçen yılların
+    ardından 1977’de, altmış dört yaşında Nouakchott’ta Müslüman olduğunu açıkladı ve Mansur adını ekledi.
+  id: Orientalis, tentara, diplomat, dan penulis Prancis. Setelah bertahun-tahun sebagai agnostik yang menghormati
+    keyakinan orang lain, ia mengumumkan masuk Islam di Nouakchott pada 1977 dalam usia enam puluh empat tahun dan
+    menambahkan nama Mansour.
+names:
+- value: Vincent-Mansour Monteil
+  kind: full
+- value: Vincent Monteil
+  kind: full
+- value: فنسان منصور مونتي
+  kind: full
+gender: male
+roles:
+- scholar
+- writer
+- diplomat
+- professor
+wings:
+- people
+- living
+regions:
+- andalus-europe
+- maghreb
+themes:
+- converts-and-leavers
+born:
+  edtf: '1913-05-27'
+  calendar: gregorian
+  precision: day
+  status: historical
+  sources:
+  - source/tdv-monteil-vincent-mansour
+died:
+  edtf: '2005-02-27'
+  calendar: gregorian
+  precision: day
+  status: historical
+  sources:
+  - source/tdv-monteil-vincent-mansour
+story_roles:
+- role: convert
+  start:
+    edtf: '1977'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: The Louis Massignon biography and TDV encyclopedia agree that he announced his conversion to Islam in Mauritania
+    in 1977 and took the name Mansour; TDV places the announcement in Nouakchott.
+  sources:
+  - source/louis-massignon-vincent-monteil
+  - source/tdv-monteil-vincent-mansour
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion to Islam is documented, but the cited biographies do not name a school or madhhab for him
+    personally.
+  sources:
+  - source/louis-massignon-vincent-monteil
+  - source/tdv-monteil-vincent-mansour
+sources:
+- source/louis-massignon-vincent-monteil
+- source/tdv-monteil-vincent-mansour
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited publisher,
+    institutional or reference pages read on 8 December 2026. The person was selected as a documented convert absent
+    from the graph; no existing person or stub matched the name.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-2
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin
