@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four final event pages: Gully Ravine (1915) and the First Battle of Krithia (1915) at Gallipoli, Mughar Ridge (1917, the British break of the Ottoman line) and Aqra Dagh (1920, the Iraqi revolt in Kurdistan).
 - Four event pages: Djakovo (1537, the Ottoman-Habsburg clash in Slavonia), Arnisol (1126, Alfonso I of Aragon over the Almoravids), Mosul (1745, Nader Shah's failed attempt) and the charge at Kaukab (1918, south of Damascus).
 - Four event pages: Ayn Saylam (1086, the Seljuks over the Fatimids near Antioch), Fahs al-Jullab (1165, the Almohads over Ibn Mardanish), the Mount Lebanon revolts of 752 and 759 and Stip (1689, the crushing of Karposh's uprising).
 - Four event pages: Elbistan (1277, Baybars' great victory over the Ilkhanids), the siege of Tbilisi (1386, Timur capturing Georgia's capital and Bagrat V), Tangier (1437, the Portuguese defeat by the Marinids) and Wadi al-Laban (1558, the Saadian victory near Fez).
