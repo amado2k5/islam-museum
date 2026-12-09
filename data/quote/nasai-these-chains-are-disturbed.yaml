@@ -1,0 +1,74 @@
+id: quote/nasai-these-chains-are-disturbed
+class: quote
+label:
+  ar: "هذه الأحاديثُ كُلُّها مضطربةُ الأسانيد."
+  en: "All these hadiths have disturbed chains."
+  ur: "ان تمام احادیث کے اسناد مضطرب ہیں۔"
+  fr: "Tous ces hadiths ont des chaînes perturbées."
+  es: "Todos estos hadices tienen cadenas perturbadas."
+  tr: "Bu hadislerin tamamının isnadları karışıktır."
+  id: "Semua hadis ini memiliki sanad yang mudtarib."
+summary:
+  ar: "جمع النسائي روايات قصة القافة وحكم على أسانيدها كلها بالاضطراب."
+  en: "al-Nasa’i gathered the reports of the qafah story and judged all their chains disturbed."
+  ur: "النسائی نے قافہ کی قصے کی روایتیں جمع کیں اور ان سب کے اسناد کو مضطرب قرار دیا۔"
+  fr: "al-Nasa’i réunit les récits de l’histoire de la qafa et jugea toutes leurs chaînes perturbées."
+  es: "al-Nasa’i reunió los relatos de la historia de la qafa y juzgó perturbadas todas sus cadenas."
+  tr: "Nesâî, kâfe rivayetlerini bir araya getirip bütün isnadlarının karışık olduğuna hükmetti."
+  id: "al-Nasa’i mengumpulkan riwayat-riwayat kisah qafah dan menilai seluruh sanadnya mudtarib."
+text:
+  original:
+    lang: ar
+    text: "هذه الأحاديثُ كُلُّها مضطربةُ الأسانيد."
+  translations:
+    en:
+      text: "All these hadiths have disturbed chains."
+      license: AI-GENERATED
+    ur:
+      text: "ان تمام احادیث کے اسناد مضطرب ہیں۔"
+      license: AI-GENERATED
+    fr:
+      text: "Tous ces hadiths ont des chaînes perturbées."
+      license: AI-GENERATED
+    es:
+      text: "Todos estos hadices tienen cadenas perturbadas."
+      license: AI-GENERATED
+    tr:
+      text: "Bu hadislerin tamamının isnadları karışıktır."
+      license: AI-GENERATED
+    id:
+      text: "Semua hadis ini memiliki sanad yang mudtarib."
+      license: AI-GENERATED
+attributions:
+- entity: person/al-nasai
+  standing: established
+  confidence: high
+  rank: 10
+  sources:
+  - source/sunan-al-kubra-nasai-arna-set
+delivery:
+  mode: written
+  occasion:
+    ar: "تعليق مكتوب على إسناد أو متن حديث داخل السنن الكبرى."
+    en: "A written comment on a hadith chain or text inside Sunan al-Kubra."
+    ur: "سنن الکبریٰ میں کسی حدیث کے سند یا متن پر تحریری تبصرہ۔"
+    fr: "Un commentaire écrit sur une chaîne ou un texte de hadith dans Sunan al-Kubra."
+    es: "Un comentario escrito sobre una cadena o un texto de hadiz en Sunan al-Kubra."
+    tr: "Sünenü’l-Kübrâ’da bir hadis isnadı veya metni üzerine yazılmış bir açıklama."
+    id: "Komentar tertulis tentang sanad atau teks hadis dalam Sunan al-Kubra."
+attestations:
+- source: source/sunan-al-kubra-nasai-arna-set
+  work: work/sunan-al-kubra-nasai
+  locator: "Sunan al-Kubra, scan p. 2307"
+  form: verbatim
+  excerpt: "هذه الأحاديثُ كُلُّها مضطربةُ الأسانيد."
+sources:
+- source/sunan-al-kubra-nasai-arna-set
+provenance:
+  layer: own-research
+  source: "source/sunan-al-kubra-nasai-arna-set — Sunan al-Kubra scan OCR, harvest SunanNissa3HassanHalabi, Sunan al-Kubra, scan p. 2307"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-nasai-2026-12-08
+status:
+  review: draft
