@@ -1,7 +1,7 @@
 // The rules of the diver's movement (src/ui/diver.ts): a body in water that gathers speed and glides, and a
 // world that is solid to it.
 import { describe, expect, it } from "vitest";
-import { BODY, CRUISE, Diver, KEEL, TOW, type Heading, type Kick, type Solid, type Waters } from "../src/ui/diver";
+import { BODY, CRUISE, Diver, KEEL, TOW, touches, type Heading, type Kick, type Solid, type Waters } from "../src/ui/diver";
 import { blocksOf } from "../src/view/court/court";
 import { seeded } from "../src/view/reef/rocks";
 import { colonyBody, Thicket, WIDEST } from "../src/view/reef/thicket";
@@ -181,6 +181,43 @@ describe("a wall's outline as blocks", () => {
     expect(area).toBeCloseTo(6 * 3 - 2, 1);
     // rows are joined: far fewer blocks than cells
     expect(blocks.length).toBeLessThan(30);
+  });
+});
+
+describe("setting a camera down", () => {
+  it("knows open water from the inside of a rock, a block and a turned block", () => {
+    const rock: Solid = { x: 0, y: -10, z: 0, rx: 2, ry: 1, rz: 1 };
+    expect(touches(rock, 0, -10, 0, 0)).toBe(true);
+    expect(touches(rock, 1.9, -10, 0, 0)).toBe(true);
+    expect(touches(rock, 2.2, -10, 0, 0)).toBe(false);
+    // a ball of 0.3 m reaches it from 2.2 m, not from 2.4 m
+    expect(touches(rock, 2.2, -10, 0, 0.3)).toBe(true);
+    expect(touches(rock, 2.4, -10, 0, 0.3)).toBe(false);
+    expect(touches(rock, 0, -8.6, 0, 0.3)).toBe(false);
+    const block: Solid = { x: 0, y: -10, z: 0, rx: 2, ry: 1, rz: 0.2, box: true };
+    expect(touches(block, 1.99, -9.01, 0.19, 0)).toBe(true);
+    expect(touches(block, 0, -10, 0.45, 0.2)).toBe(false);
+    expect(touches(block, 0, -10, 0.35, 0.2)).toBe(true);
+    // the same block turned a quarter: long in z now, thin in x
+    const turned: Solid = { ...block, yaw: Math.PI / 2 };
+    expect(touches(turned, 0, -10, 1.8, 0)).toBe(true);
+    expect(touches(turned, 1.8, -10, 0, 0)).toBe(false);
+  });
+
+  it("agrees with the diver: wherever a swim ends, the mask touches nothing", () => {
+    const solids: Solid[] = [
+      { x: 0, y: -11, z: -5, rx: 1.2, ry: 0.9, rz: 0.8, yaw: 0.6 },
+      { x: 1.5, y: -11.2, z: -7.5, rx: 0.5, ry: 0.5, rz: 0.5, over: true },
+      { x: -1, y: -10.5, z: -9, rx: 2, ry: 1.5, rz: 0.15, box: true, yaw: -0.3 },
+    ];
+    for (const x of [-1.2, -0.4, 0, 0.7, 1.6]) {
+      const at = north(x, -10.9, 0);
+      const d = new Diver();
+      for (let n = 0; n < 60 * 8; n++) {
+        d.step(at, ahead, 1 / 60, { floor: () => -12, solids: () => solids });
+        for (const s of solids) expect(touches(s, at.x, at.y, at.z, 0)).toBe(false);
+      }
+    }
   });
 });
 

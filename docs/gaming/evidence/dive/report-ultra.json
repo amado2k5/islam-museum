@@ -1,5 +1,5 @@
 {
- "taken": "2026-12-09T01:11:40.743Z",
+ "taken": "2026-12-09T01:34:48.631Z",
  "size": [
   1920,
   1080
@@ -25,6 +25,7 @@
   ],
   "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
  },
+ "frame_rates_note": "The frame rates in this file were taken while the Mac was running on its battery with other sessions' checks running on it (load averages 9 to 14): they measure that, not the page. An earlier run the same night on a quiet machine gave 68.9 to 77.6 frames a second over the same 24 views on the high tier and 66.5 to 74.6 over twelve on the highest; five views on the highest tier measured after the last change to the rock gave 75.3 to 88.0. The pictures, triangle counts and draw calls do not depend on the machine's load.",
  "views": {
   "slice-arrival": {
    "pose": {
@@ -34,7 +35,7 @@
     "yaw": 6.14355896702004,
     "pitch": -0.017453292519943295
    },
-   "framesPerSecond": 69.8,
+   "framesPerSecond": 45,
    "triangles": 18230140,
    "drawCalls": 209,
    "exposure": 1.042
@@ -47,7 +48,7 @@
     "yaw": 6.178465552059927,
     "pitch": -0.03490658503988659
    },
-   "framesPerSecond": 59.7,
+   "framesPerSecond": 39.7,
    "triangles": 17172828,
    "drawCalls": 181,
    "exposure": 1.035
@@ -60,8 +61,8 @@
     "yaw": 5.639158813193679,
     "pitch": -0.08726646259971647
    },
-   "framesPerSecond": 59.7,
-   "triangles": 16587269,
+   "framesPerSecond": 52.1,
+   "triangles": 16587381,
    "drawCalls": 181,
    "exposure": 0.989
   },
@@ -73,7 +74,7 @@
     "yaw": 3.141592653589793,
     "pitch": -0.3839724354387525
    },
-   "framesPerSecond": 60,
+   "framesPerSecond": 48.4,
    "triangles": 15454553,
    "drawCalls": 218,
    "exposure": 1.106
@@ -86,8 +87,8 @@
     "yaw": 3.141592653589793,
     "pitch": -0.4188790204786391
    },
-   "framesPerSecond": 59.6,
-   "triangles": 15609637,
+   "framesPerSecond": 48.9,
+   "triangles": 15609749,
    "drawCalls": 224,
    "exposure": 1.071
   },
@@ -99,7 +100,7 @@
     "yaw": 3.141592653589793,
     "pitch": -0.5585053606381855
    },
-   "framesPerSecond": 62.7,
+   "framesPerSecond": 57.2,
    "triangles": 17327753,
    "drawCalls": 246,
    "exposure": 0.954
@@ -112,7 +113,7 @@
     "yaw": 3.490658503988659,
     "pitch": -0.5235987755982988
    },
-   "framesPerSecond": 48.4,
+   "framesPerSecond": 52.4,
    "triangles": 17438297,
    "drawCalls": 255,
    "exposure": 1.023
@@ -125,7 +126,7 @@
     "yaw": 3.141592653589793,
     "pitch": -0.3490658503988659
    },
-   "framesPerSecond": 58.3,
+   "framesPerSecond": 49.1,
    "triangles": 18642465,
    "drawCalls": 177,
    "exposure": 0.877
@@ -138,7 +139,7 @@
     "yaw": 3.01941960595019,
     "pitch": 0.17453292519943295
    },
-   "framesPerSecond": 52.1,
+   "framesPerSecond": 47.1,
    "triangles": 18161040,
    "drawCalls": 155,
    "exposure": 0.995
@@ -151,8 +152,8 @@
     "yaw": 0.3490658503988659,
     "pitch": -0.10471975511965978
    },
-   "framesPerSecond": 54.6,
-   "triangles": 21573827,
+   "framesPerSecond": 50.3,
+   "triangles": 21574049,
    "drawCalls": 197,
    "exposure": 1.404
   },
@@ -164,10 +165,10 @@
     "yaw": 2.4085543677521746,
     "pitch": 0.7853981633974483
    },
-   "framesPerSecond": 73.6,
+   "framesPerSecond": 53.4,
    "triangles": 17338257,
    "drawCalls": 176,
-   "exposure": 1.045
+   "exposure": 1.046
   }
  },
  "errors": []

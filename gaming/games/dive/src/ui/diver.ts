@@ -73,7 +73,8 @@ export function touches(s: Solid, x: number, y: number, z: number, r: number): b
   const lx = wx * c - wz * sn;
   const ly = y - s.y;
   const lz = wx * sn + wz * c;
-  if (s.box) return Math.hypot(lx - Math.max(-s.rx, Math.min(s.rx, lx)), ly - Math.max(-s.ry, Math.min(s.ry, ly)), lz - Math.max(-s.rz, Math.min(s.rz, lz))) < r;
+  // (a point inside a block is no distance from it, and that counts: `<=`, or a ball of no size is never inside)
+  if (s.box) return Math.hypot(lx - Math.max(-s.rx, Math.min(s.rx, lx)), ly - Math.max(-s.ry, Math.min(s.ry, ly)), lz - Math.max(-s.rz, Math.min(s.rz, lz))) <= r;
   return (lx / (s.rx + r)) ** 2 + (ly / (s.ry + r)) ** 2 + (lz / (s.rz + r)) ** 2 < 1;
 }
 

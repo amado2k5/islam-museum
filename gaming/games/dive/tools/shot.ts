@@ -6,6 +6,7 @@
 // Each viewpoint is a camera pose and a moment of sea time; the page's own test hook (window.__DV__) sets them, so
 // a picture can be taken again later and compared. Nothing is drawn by this tool: it only photographs the page.
 import { mkdirSync, writeFileSync } from "node:fs";
+import { loadavg } from "node:os";
 import { resolve } from "node:path";
 import { chromium } from "playwright-core";
 import { serveWorkspace } from "../../../tools/serve";
@@ -205,7 +206,9 @@ for (const name of names) {
     }
   }
 }
-writeFileSync(resolve(out, "report.json"), `${JSON.stringify({ taken: new Date().toISOString(), size: [w, h], tier: opt("q", "high"), machine, views: report, errors: [...new Set(errors)].slice(0, 40) }, null, 1)}\n`);
+// (`load`: the machine's load averages over 1, 5 and 15 minutes as the run ended. A frame rate measured while other
+// work was running on the machine is a measurement of that, not of the page: read the two together.)
+writeFileSync(resolve(out, "report.json"), `${JSON.stringify({ taken: new Date().toISOString(), size: [w, h], tier: opt("q", "high"), load: loadavg().map((n) => Number(n.toFixed(1))), machine, views: report, errors: [...new Set(errors)].slice(0, 40) }, null, 1)}\n`);
 await browser.close();
 await served.close();
 console.log(JSON.stringify({ out, views: names.length, errors: [...new Set(errors)].slice(0, 12) }, null, 1));

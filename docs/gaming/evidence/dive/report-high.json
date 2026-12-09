@@ -1,5 +1,5 @@
 {
- "taken": "2026-12-09T01:10:46.903Z",
+ "taken": "2026-12-09T01:33:52.225Z",
  "size": [
   1920,
   1080
@@ -25,6 +25,7 @@
   ],
   "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
  },
+ "frame_rates_note": "The frame rates in this file were taken while the Mac was running on its battery with other sessions' checks running on it (load averages 9 to 14): they measure that, not the page. An earlier run the same night on a quiet machine gave 68.9 to 77.6 frames a second over the same 24 views on the high tier and 66.5 to 74.6 over twelve on the highest; five views on the highest tier measured after the last change to the rock gave 75.3 to 88.0. The pictures, triangle counts and draw calls do not depend on the machine's load.",
  "views": {
   "slice-arrival": {
    "pose": {
@@ -34,7 +35,7 @@
     "yaw": 6.14355896702004,
     "pitch": -0.017453292519943295
    },
-   "framesPerSecond": 73.3,
+   "framesPerSecond": 36.2,
    "triangles": 17220584,
    "drawCalls": 209,
    "exposure": 1.042
@@ -47,10 +48,10 @@
     "yaw": 6.178465552059927,
     "pitch": -0.03490658503988659
    },
-   "framesPerSecond": 75.1,
+   "framesPerSecond": 38.8,
    "triangles": 16163384,
    "drawCalls": 181,
-   "exposure": 1.035
+   "exposure": 1.036
   },
   "slice-capital": {
    "pose": {
@@ -60,10 +61,10 @@
     "yaw": 0.6283185307179586,
     "pitch": -0.13962634015954636
    },
-   "framesPerSecond": 75.9,
-   "triangles": 15724965,
+   "framesPerSecond": 44.4,
+   "triangles": 15724853,
    "drawCalls": 174,
-   "exposure": 1.046
+   "exposure": 1.047
   },
   "slice-cornice": {
    "pose": {
@@ -73,7 +74,7 @@
     "yaw": 0.08726646259971647,
     "pitch": 0.4537856055185257
    },
-   "framesPerSecond": 75.3,
+   "framesPerSecond": 39.4,
    "triangles": 15380305,
    "drawCalls": 169,
    "exposure": 1.046
@@ -86,10 +87,10 @@
     "yaw": 0.13962634015954636,
     "pitch": 0.5934119456780721
    },
-   "framesPerSecond": 74.9,
+   "framesPerSecond": 42.8,
    "triangles": 15371309,
    "drawCalls": 166,
-   "exposure": 1.022
+   "exposure": 1.023
   },
   "dado-arm": {
    "pose": {
@@ -99,10 +100,10 @@
     "yaw": 0,
     "pitch": 0
    },
-   "framesPerSecond": 73.8,
+   "framesPerSecond": 48.2,
    "triangles": 15189112,
    "drawCalls": 174,
-   "exposure": 0.986
+   "exposure": 0.985
   },
   "col-arm": {
    "pose": {
@@ -112,8 +113,8 @@
     "yaw": 0,
     "pitch": 0
    },
-   "framesPerSecond": 70,
-   "triangles": 15707997,
+   "framesPerSecond": 45.1,
+   "triangles": 15707885,
    "drawCalls": 178,
    "exposure": 0.993
   },
@@ -125,10 +126,10 @@
     "yaw": 5.235987755982989,
     "pitch": -0.3839724354387525
    },
-   "framesPerSecond": 70.2,
-   "triangles": 16347823,
+   "framesPerSecond": 45.3,
+   "triangles": 16348159,
    "drawCalls": 192,
-   "exposure": 0.967
+   "exposure": 0.968
   },
   "astro-mid": {
    "pose": {
@@ -138,7 +139,7 @@
     "yaw": 5.639158813193679,
     "pitch": -0.03490658503988659
    },
-   "framesPerSecond": 69,
+   "framesPerSecond": 42.4,
    "triangles": 15473036,
    "drawCalls": 182,
    "exposure": 0.989
@@ -151,8 +152,8 @@
     "yaw": 5.639158813193679,
     "pitch": -0.08726646259971647
    },
-   "framesPerSecond": 69.7,
-   "triangles": 15581713,
+   "framesPerSecond": 41.4,
+   "triangles": 15581937,
    "drawCalls": 179,
    "exposure": 0.989
   },
@@ -164,8 +165,8 @@
     "yaw": 5.639158813193679,
     "pitch": -0.06981317007977318
    },
-   "framesPerSecond": 69.9,
-   "triangles": 15568105,
+   "framesPerSecond": 43.1,
+   "triangles": 15568217,
    "drawCalls": 178,
    "exposure": 0.991
   },
@@ -177,8 +178,8 @@
     "yaw": 3.141592653589793,
     "pitch": -0.3839724354387525
    },
-   "framesPerSecond": 70.8,
-   "triangles": 14442501,
+   "framesPerSecond": 41.8,
+   "triangles": 14442613,
    "drawCalls": 216,
    "exposure": 1.106
   },
@@ -190,8 +191,8 @@
     "yaw": 3.141592653589793,
     "pitch": -0.4886921905584123
    },
-   "framesPerSecond": 69.8,
-   "triangles": 15489652,
+   "framesPerSecond": 42.6,
+   "triangles": 15489764,
    "drawCalls": 238,
    "exposure": 1.024
   },
@@ -203,7 +204,7 @@
     "yaw": 3.141592653589793,
     "pitch": -0.2792526803190927
    },
-   "framesPerSecond": 70.1,
+   "framesPerSecond": 40.4,
    "triangles": 19082334,
    "drawCalls": 191,
    "exposure": 1.061
@@ -216,10 +217,10 @@
     "yaw": 3.141592653589793,
     "pitch": -0.3490658503988659
    },
-   "framesPerSecond": 68.9,
+   "framesPerSecond": 44.6,
    "triangles": 17619059,
    "drawCalls": 174,
-   "exposure": 0.877
+   "exposure": 0.876
   },
   "arch-far": {
    "pose": {
@@ -229,7 +230,7 @@
     "yaw": 3.141592653589793,
     "pitch": -0.24434609527920614
    },
-   "framesPerSecond": 70.6,
+   "framesPerSecond": 46.1,
    "triangles": 17244719,
    "drawCalls": 169,
    "exposure": 0.999
@@ -242,10 +243,10 @@
     "yaw": 3.2114058236695664,
     "pitch": 0.06981317007977318
    },
-   "framesPerSecond": 69.5,
+   "framesPerSecond": 45.6,
    "triangles": 16789056,
    "drawCalls": 151,
-   "exposure": 0.99
+   "exposure": 0.991
   },
   "passage-in": {
    "pose": {
@@ -255,7 +256,7 @@
     "yaw": 3.01941960595019,
     "pitch": 0.17453292519943295
    },
-   "framesPerSecond": 69.8,
+   "framesPerSecond": 44.4,
    "triangles": 17166286,
    "drawCalls": 155,
    "exposure": 0.995
@@ -268,10 +269,10 @@
     "yaw": 3.5779249665883754,
     "pitch": 0.24434609527920614
    },
-   "framesPerSecond": 70.2,
-   "triangles": 17185316,
+   "framesPerSecond": 50,
+   "triangles": 17185204,
    "drawCalls": 164,
-   "exposure": 1.055
+   "exposure": 1.056
   },
   "slice-wall": {
    "pose": {
@@ -281,10 +282,10 @@
     "yaw": 6.021385919380437,
     "pitch": 0.03490658503988659
    },
-   "framesPerSecond": 74.2,
+   "framesPerSecond": 45.4,
    "triangles": 12587727,
    "drawCalls": 146,
-   "exposure": 1.499
+   "exposure": 1.498
   },
   "wall-close": {
    "pose": {
@@ -294,7 +295,7 @@
     "yaw": 0.3490658503988659,
     "pitch": -0.10471975511965978
    },
-   "framesPerSecond": 74,
+   "framesPerSecond": 45.2,
    "triangles": 20503095,
    "drawCalls": 197,
    "exposure": 1.404
@@ -307,10 +308,10 @@
     "yaw": 2.4085543677521746,
     "pitch": 0.7853981633974483
    },
-   "framesPerSecond": 76,
+   "framesPerSecond": 54.2,
    "triangles": 16421049,
    "drawCalls": 176,
-   "exposure": 1.045
+   "exposure": 1.046
   },
   "slice-meadow": {
    "pose": {
@@ -320,10 +321,10 @@
     "yaw": 3.490658503988659,
     "pitch": -0.3141592653589793
    },
-   "framesPerSecond": 77.6,
-   "triangles": 14883185,
+   "framesPerSecond": 45.9,
+   "triangles": 14883073,
    "drawCalls": 188,
-   "exposure": 0.976
+   "exposure": 0.975
   },
   "sand-near": {
    "pose": {
@@ -333,7 +334,7 @@
     "yaw": 6.14355896702004,
     "pitch": -1.2217304763960306
    },
-   "framesPerSecond": 76.4,
+   "framesPerSecond": 55.4,
    "triangles": 16272473,
    "drawCalls": 180,
    "exposure": 0.95

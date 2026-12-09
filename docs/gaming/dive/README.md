@@ -33,7 +33,7 @@ All commands from `gaming/`.
 |---|---|
 | Compile the world from the museum's graph (output git-ignored, `games/dive/data/generated/`) | `npm run dive:compile -- --cache <a cache folder>` |
 | Types | `npx tsc -p tsconfig.json --noEmit` |
-| DIVE's tests (73 on 8 December 2026: data, life, court, reef, diver) | `npx vitest run games/dive` |
+| DIVE's tests (75 on 8 December 2026: data, life, court, reef, diver) | `npx vitest run games/dive` |
 | The whole games suite | `npm test` |
 | The strings in seven languages | `npm run strings` |
 | Pictures of the running page | `npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high\|ultra\|balanced\|mobile] [--w px] [--h px] [--pose "name=x,y,z,yawDeg,pitchDeg;..."] [--seq N:ms] [--fps] [--hud] [--query "..."]` |
@@ -63,12 +63,12 @@ What the directive asked of the slice, and where each stands (8 December 2026, t
 | Surface from below, sunlight in the water | Built: a spectral sea, Snell's window with an edge as wide as the ripples a pixel cannot show, shafts read from the same focused light as the floor's caustics |
 | Geology | Built: lagoon, patch reefs, crest, spur and groove, wall; scanned rock; a swim-through. No cavern, no overhanging ledge on the wall |
 | Coral ecosystem | Built: 26 scanned coral skeletons (Smithsonian Open Access, CC0) in use, with grown tables, fans, whips, soft corals and sponges, placed by depth and exposure. Weak: the grown shapes beside the scans, repetition of single specimens in clusters |
-| Marine life | Two passes: reef fish in communities (sea goldies, chromis, sergeants, butterflyfish, parrotfish, surgeonfish, fusilier schools), a turtle, a manta, jellies; no pause when the diver arrives somewhere. Weak at a metre: the turtle's flippers, scales in regular rows, flat pectoral fins. The humphead wrasse is held back from the sea (`HUMPHEAD_READY` in `life.ts`) until its body is right |
+| Marine life | Two passes: reef fish in communities (sea goldies, chromis, sergeants, butterflyfish, parrotfish, surgeonfish, fusilier schools), a turtle, a manta, jellies; no pause when the diver arrives somewhere. Weak at a metre: the turtle is a thin shell with flat flippers and hardly a neck; the fish are rightly marked but flat-lit like an illustration; a school is one pose and one blue. The humphead wrasse is held back from the sea (`HUMPHEAD_READY` in `life.ts`) until its body is right |
 | Motion | Sway of soft growth and grass, schools, drifting specks, the surface and its light |
-| Materials | Photographed ground and stone (Poly Haven, CC0), scanned rock and coral; sponge crust with relief |
+| Materials | Photographed ground and stone (Poly Haven, CC0), scanned rock and coral; sponge crust with relief. The stone is laid on a rock by the true face of its surface (it ran in streaks down coarse faces when the scan's carved normal chose), with a closer reading within arm's reach. Weak: the scans' coarse faces show at arm's length; colour on a rock does not follow its form |
 | Optics | Spectral absorption and scattering, the eye's exposure and white balance by depth, caustics with slight colour fringes, a lamp that restores colour |
-| Landmark | The court. The cornice is rebuilt as rows of pointed niches with drops; the marble is pitted, filmed and crusted. Weak: the stone is evenly pale; rubble blocks are boxy; the arcade is a thin wall standing alone |
-| Artifact | The astrolabe, with a tarnish film on the brass. Weak: the metal is still one even colour; it is a metre across, and nothing says it is a monument and not an instrument |
+| Landmark | The court. The cornice is rows of pointed niches with drops, shaded as hollows; the marble is pitted, filmed and crusted in dull patches with ragged edges; the fallen blocks are chipped. Weak: the capitals are soft shapes and not Nasrid capitals; the cornice's tiers barely step out; the plaster's motif is DIVE's own simplification; the stone is evenly pale; the arcade is a thin wall standing alone; the sea has hardly touched the building |
+| Artifact | The astrolabe, with a tarnish film on the brass and its cut lines an old green-black. Weak: the metal is still one even colour; the rete's pointers are thick wedges; the rule has no sights; it is a metre across, and nothing says it is a monument and not an instrument |
 | Knowledge connections | Four places in the court open a card from the museum's own records (building/alhambra, concept/islamic-geometric-patterns, invention/muqarnas, invention/ibn-al-saffar-astrolabe-manual), in seven languages, with sources, related records, a link to the museum page, and a plain line saying what is DIVE's own making |
 | Sound | Made in the page (no audio file): rumble, surge, surface wash, the diver's breath, reef crackle placed at the nearest coral heads. Measured by `tools/hear.ts`; **not judged by ear** |
 
@@ -103,6 +103,8 @@ Made by the scripts in `gaming/art/dive/` (its `README.md` has the method, the l
 ## 7. Evidence
 
 `docs/gaming/evidence/dive/` holds the pictures of the running page and `docs/gaming/dive/visual-comparison-2026-12-08.md` reads them: the baseline of 8 December 2026 beside the slice from matching subjects, the three-distance sets, the measurements and the remaining weaknesses.
+
+Measure frame rates only on a quiet machine on mains: `shot.ts --fps` writes the machine's load averages into `report.json` (`load`), and a figure taken beside other work (tests running, another session's checks, the battery) measures that and not the page. Do not run tests or a type check while a measuring run is under way.
 
 Pictures of animals are taken by going to the animal, not to a place: `shot.ts --pose "sohal=20,-4,436,180,-10" --beside "sohal=sohal,1.0"` goes to that viewpoint (so that the animals of the place are made), then sets the camera down a metre off the flank of the nearest surgeonfish, in open water, looking at it. The kinds are the names in `info().life.species` (anthias, chromis, fusilier, sergeant, butterfly, sohal, parrot, napoleon) and `turtle`, `manta`, `jelly`. A viewpoint where an animal once was is worthless: the animals move, and the reef is planted afresh whenever the set of models changes. `animals/animals.json` beside the pictures has the poses used. `swim-check.json` records the diver kicking at the court's wall, doorway, columns and astrolabe, through the passage, into the sand and into the reef's growth, with the count of steps in which the mask was inside anything solid (none).
 

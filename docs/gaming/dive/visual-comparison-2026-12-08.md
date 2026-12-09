@@ -44,7 +44,7 @@ Each pair is one sheet in `pairs/`: baseline left, slice right.
 | Marine life | none | a red sea fan; small fish elsewhere on the head |
 | Density | one object | a dozen colonies in the frame |
 | Lighting and colour | blue only | sunlit rock in warm greys and ochres, coral in green, violet and red |
-| Remaining weaknesses | | a faceted olive lump in the top left corner is a coarse model seen too near; the violet cluster reads as beads; the rock's photograph goes soft at arm's length; the fan is thin and flat |
+| Remaining weaknesses | | a faceted olive lump in the top left corner is a coarse model seen too near; the violet cluster reads as beads; the rock's faces are flat facets at arm's length; the fan is thin and flat |
 
 ### 2.3 The reef itself (`pair-03-reef-garden`)
 
@@ -101,15 +101,17 @@ The founder's test: a thing that only looks right from far away is not finished.
 
 ## 6. Measurements
 
-Frames per second are the page's own count of frames drawn in two seconds of running, in a visible Chrome window at 1920×1080; triangles and draw calls are the renderer's own count for a frame.
+Triangles and draw calls are the renderer's own count for a frame. Frames per second are the page's own count of frames drawn in two seconds of running, in a visible Chrome window at 1920×1080; **they are only as good as the quiet of the machine they were taken on**, and the last run was not quiet.
 
-| Tier | Views | Frames per second | Triangles (millions) | Draw calls |
-|---|---|---|---|---|
-| high | 24 | 68.9 to 77.6 | 12.6 to 20.5 | 146 to 238 |
-| ultra | 11 | 48.4 to 73.6 | 15.5 to 21.6 | 155 to 255 |
-| baseline (1280×720) | 6 | not measured at the time | 1.6 to 2.6 | 52 to 65 |
+| Tier | Views | Triangles (millions) | Draw calls | Frames per second, quiet machine (earlier run, same night) | Frames per second, final run (machine busy, on battery) |
+|---|---|---|---|---|---|
+| high | 24 | 12.6 to 20.5 | 146 to 238 | 68.9 to 77.6 | 36.2 to 55.4 |
+| ultra | 11 | 15.5 to 21.6 | 155 to 255 | 66.5 to 74.6 (twelve views) | 39.7 to 57.2 |
+| baseline (1280×720) | 6 | 1.6 to 2.6 | 52 to 65 | not measured at the time | |
 
-The three slowest views on the highest tier are the ones with the eye nearest dense coral (`coral-arm-b` 48.4, `passage-in` 52.1, `wall-close` 54.6). An earlier run of the same tier the same evening, before the last fixes, gave 66.5 to 74.6 over twelve views; the difference has not been looked into (the machine had been drawing for some minutes by then), so the lower figures are the ones to go by. These are one machine's figures. Nothing has been measured on a phone, on Windows, on an integrated graphics chip or in Safari or Firefox. The animal worker measured two pauses of about 90 and 230 ms while swimming at 3 m/s which remain with the animals switched off; they come from building reef cells as the diver moves and are not yet fixed.
+What happened: the pictures in `high/` and `ultra/` are from the final run, after every change described here, and `report-high.json` and `report-ultra.json` carry that run's frame rates as measured. During it the Mac was on its battery and other sessions' checks were running on it (load averages of 9 to 14), so those figures measure the machine's evening, not the page. The quiet figures are from a run two changes earlier (before coral bodies, which draw nothing, and before the rock's closer reading); five views on the highest tier measured on a quieter machine after the rock change gave 75.3 to 88.0. A clean measurement of the final code on a quiet machine on mains is owed. The picture tool now writes the machine's load averages into every report, so a figure can no longer be read without them.
+
+These are one machine's figures in any case. Nothing has been measured on a phone, on Windows, on an integrated graphics chip or in Safari or Firefox. The animal worker measured two pauses of about 90 and 230 ms while swimming at 3 m/s which remain with the animals switched off; they come from building reef cells as the diver moves and are not yet fixed.
 
 The world is solid to the diver: `swim-check.json` records the diver kicking forward from fifteen places in the running page, and for each in how many steps the mask itself was inside rock, masonry or the body of a coral colony: none, in all fifteen. The diver stops with the mask 0.42 m from the court's wall, passes its doorway, stops under the head of the door and at the arcade above the columns, slides round the astrolabe, goes through the passage and under its span, and is held 0.55 m off the sand. Coral colonies from 0.3 m up have bodies too (about 53,000 of them stand within reach on the crest); a colony is swum over, not through: a diver pressing into one is carried up its side. Smaller growth is still brushed through, and a sea fan is thinner than its body.
 
@@ -117,7 +119,7 @@ The world is solid to the diver: `swim-check.json` records the diver kicking for
 
 Kept apart, as the directive asks.
 
-**Technical (checked by tool):** type check clean; 73 tests of DIVE pass (world data, the animals' rules, the court's projection and records, the passage, the diver's movement and the bodies of the corals); no error or warning in the page's console in any evidence run; the same world on every run (a fault found while taking these pictures: the coral models were planted in the order their files arrived, so two runs could differ; they are now ordered by name); frame rates as above; nothing deployed and nothing uploaded.
+**Technical (checked by tool):** type check clean; 75 tests of DIVE pass (world data, the animals' rules, the court's projection and records, the passage, the diver's movement and the bodies of the corals); no error or warning in the page's console in any evidence run; the same world on every run (a fault found while taking these pictures: the coral models were planted in the order their files arrived, so two runs could differ; they are now ordered by name); frame rates as above, with their caveat; nothing deployed and nothing uploaded.
 
 **Creative (judged by eye, and not accepted by the founder):** the slice is a different kind of thing from the baseline: a place with ground, growth, light and a building, where the baseline was objects on a plate. It is not yet at the standard the directive names. What stands between it and that standard is listed in section 9.
 
@@ -130,7 +132,7 @@ Two things about that review, said plainly:
 - **Its reading of five animals is void, by the session's error, not its own.** The pictures given to the reviewer as butterflyfish, sergeant, anthias, surgeonfish and parrotfish were taken from viewpoints where those animals had been earlier: the animals had moved on (the reef had been planted afresh when the model order was fixed) and were not in the frame. The reviewer said so ("I found none"). The picture tool now goes to the animal itself (`--beside`: the camera is set down on the flank of the nearest one of a kind, in open water), and every picture in `animals/` was taken again that way; `animals/animals.json` records where each animal was and where the camera stood. The damselfish (chromis) is left out: at half a metre it could not be found in its own picture. No independent eye has yet judged these animals at close range; the session's own judgement of them is in section 9.
 - **It was shown one picture the session had already set aside** (the first fore-reef view, with the eye inside a coral colony). The fault it shows is real and heads the list below.
 
-Six of its findings were acted on the same evening, and the evidence set was then taken again from the corrected code, so the pictures in `high/`, `ultra/`, `animals/` and `motion/` show the state after these fixes:
+Its findings were acted on in order the same night as far as the night allowed, and the evidence set was then taken again from the corrected code, so the pictures in `high/`, `ultra/`, `animals/` and `motion/` show the state after these fixes:
 
 | Finding | What was done |
 |---|---|
@@ -139,14 +141,15 @@ Six of its findings were acted on the same evening, and the evidence set was the
 | The growth on the marble was a bright patch with a drawn edge, like a sticker | the crust is a dull grey rose in the stone's own tone with a ragged fringe |
 | Rainbow fringes on bright caustics | the fringes are slight |
 | (the session's own, same evening) fallen blocks were boxes; sea-grass blades were bright flat ribbons | chipped blocks with broken corners; straps of deep green with veins and brown tips |
-| The eye could swim inside a coral, where a scan is hollow shards (the first point of its list) | every colony from 0.3 m up has a body the diver is carried over; checked by fifteen swims in the running page (section 6). The stills were taken before this change; it alters nothing that is drawn |
+| The eye could swim inside a coral, where a scan is hollow shards (the first point of its list) | every colony from 0.3 m up has a body the diver is carried over; checked by fifteen swims in the running page (section 6) |
+| Rock at arm's length: the photograph "dragged into long parallel streaks across flat polygon facets" (its second point) | the stone is laid on by the true face of the surface, not by the scan's carved normal, and a closer reading of the photograph comes in within arm's reach; `pairs/pair-07-rock-at-arms-length` shows the same piece of rock before and after this one change |
 
 ## 9. What is still wrong, most damaging first
 
-**R** marks what the reviewer raised, **S** what the session did, **R+S** both. Nothing in this list is fixed, except the part of point 1 that says so.
+**R** marks what the reviewer raised, **S** what the session did, **R+S** both. Nothing in this list is fixed, except the parts of points 1 and 2 that say so.
 
 1. **R+S. The eye could go inside the reef's growth: mended for the swimming diver, open at the edges.** Colonies from 0.3 m up now have bodies (see above). What remains: growth under 0.3 m is brushed through; a wide sea fan is thinner than its body, so the eye can pass through its edge; the fallen column and the loose rubble are not solid; and a viewpoint that is set down by coordinates (a teleport, a saved place, a test) can still be set inside a rock or a colony, where the picture is shards.
-2. **R+S. Scanned rock does not hold at arm's length.** The photograph on it goes soft and streaks across flat facets, and the blotches of colour on a boulder have nothing to do with its form: no crust following the hollows, no turf on the lit faces, no sediment in the pockets.
+2. **R+S. Scanned rock does not hold at arm's length: the streaks are mended, the rest is open.** The photograph no longer runs down coarse faces and has its grain back within reach. What remains: the nearest level of detail of the rock scans is too coarse for a diver's hand, so the rock's faces show as flat facets with straight edges where light and shadow meet (a finer near level means building the media pack again, and a heavier one); and the blotches of colour on a boulder still have nothing to do with its form: no crust following the hollows, no turf on the lit faces, no sediment in the pockets.
 3. **R+S. The corals DIVE grows by rule do not stand beside the scans.** The table coral is a flat shape with a smooth dark underside; sea fans are hairlines without flesh; a cluster reads as beads on a stalk; leaf-like plates are flat triangles; staghorn tips end in smooth grey cones where a living tip is pale and ringed with small cups. One foliose scan is repeated in near-identical clusters on a head.
 4. **R. The capitals are not Nasrid capitals.** Under two plain square slabs the capital is a soft wavy mass: no crisp ring of leaves, no carved cube, no decorated collar. The shafts are thin for the arcade they carry.
 5. **R. The cornice is niches now, but not yet muqarnas.** Its rows barely oversail one another and every cell is the same; real muqarnas steps outward tier over tier with facets between the niches.
@@ -160,4 +163,4 @@ Six of its findings were acted on the same evening, and the evidence set was the
 13. **R. Caustics on upright faces are thin vertical stripes**; the specks in the water are too few and too alike to give it depth.
 14. **S. The animals do not pass at a metre** (`animals/`). The turtle's shell is a thin lens with no depth of body under it, its fore flippers are flat blades with a drawn net of scales, and its neck is hardly there; the surgeonfish, the sergeant and the butterflyfish are clean and rightly marked but flat-lit, like an illustration: no sheen of scales, no translucent fin, no thickness at the head; the fusiliers of a school are all one pose and one blue (**R**); the parrotfish's beak and scales are drawn, not built. The humphead wrasse is held back from the sea until its body is right.
 15. **R. To be checked in motion:** a regular fine dot pattern on the cornice and capitals; a thin broken line across a capital's lower slab; faint banding in the deep water.
-16. **S. Outside the picture:** pauses of 90 to 230 ms while reef cells are built during a swim; without the media pack there is no reef at all; the sound has been measured and not listened to; nothing has been measured on any other machine or browser.
+16. **S. Outside the picture:** frame rates of the final code not yet measured on a quiet machine; pauses of 90 to 230 ms while reef cells are built during a swim; without the media pack there is no reef at all; the sound has been measured and not listened to; nothing has been measured on any other machine or browser.
