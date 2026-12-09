@@ -82,20 +82,45 @@ export function checkStudio(st) {
     for (const c of [p, p.remedy].filter((x) => x?.options)) { const n = c.options.filter((o) => o.correct).length; if (n !== 1) e.push(`practice ${p.id}: ${n} keyed options`); if (new Set(c.options.map((o) => o.id)).size !== c.options.length) e.push(`practice ${p.id}: option ids repeat`); }
     if (p.kind === "rewrite" && (!p.model || !p.rubric?.length)) e.push(`practice ${p.id}: a rewrite needs a model and a rubric`);
   }
+  // S1 is either the root explorer (kind: roots, the default) or a general explorer (kind: explore): key terms that a
+  // page shows without script, and an optional ordering activity.
+  const S1 = (L.steps || []).find((s) => s.id === "S1") || {};
+  if ((S1.kind || "roots") === "roots") { if (!S1.words?.length || !S1.letters?.answer) e.push("S1 (roots) needs words and a letters activity"); }
+  else if (S1.kind === "explore") {
+    if (!Array.isArray(S1.terms) || !S1.terms.length || S1.terms.some((x) => !x.term || !x.text)) e.push("S1 (explore) needs terms, each with a term and a text");
+    if (S1.order) e.push(...orderProblems(S1.order, "S1 order"));
+  } else e.push(`S1 kind ${S1.kind} is not roots or explore`);
+  for (const p of L.practice || []) if (p.kind === "order") e.push(...orderProblems(p, `practice ${p.id}`));
+  if (L.outcomes?.some((o) => !o.id || !o.text)) e.push("every outcome needs an id and a text");
   const S4 = (L.steps || []).find((s) => s.id === "S4") || {};
   for (const a of S4.activities || []) if (!pids.has(a)) e.push(`S4 names practice ${a}, which does not exist`);
   e.push(...checkBank(B));
   return e;
 }
 
+/** An ordering activity: a prompt, items with unique ids, and an answer that is an order of exactly those ids. */
+function orderProblems(o, at) {
+  const e = [];
+  const ids = (o.items || []).map((x) => x.id);
+  if (!o.prompt || ids.length < 3 || ids.length > 8) e.push(`${at}: a prompt and three to eight items`);
+  if (new Set(ids).size !== ids.length || (o.items || []).some((x) => !x.id || !x.text)) e.push(`${at}: each item needs a unique id and a text`);
+  const ans = o.answer || [];
+  if (ans.length !== ids.length || new Set(ans).size !== ans.length || !ans.every((x) => ids.includes(x))) e.push(`${at}: the answer must be an order of exactly its items`);
+  if (ans.join() === ids.join()) e.push(`${at}: the items are listed in the answer's order, so the task is already solved`);
+  if (!o.explain) e.push(`${at}: explanation missing`);
+  return e;
+}
+
 export function checkBank(B) {
   const e = [];
+  // A bank may declare its own outcome ids (another course has other outcomes); otherwise ISL101's apply.
+  const outcomes = Array.isArray(B.outcomes) && B.outcomes.length ? B.outcomes : OUTCOMES;
   if (!B.bank_version) e.push("bank_version missing");
   if (B.validated !== false) e.push("bank: validated must stay false until a specialist validates the forms");
   const items = new Map();
   for (const it of B.items || []) {
     if (items.has(it.id)) e.push(`item ${it.id} twice`); items.set(it.id, it);
-    if (!OUTCOMES.includes(it.outcome)) e.push(`item ${it.id}: outcome ${it.outcome}`);
+    if (!outcomes.includes(it.outcome)) e.push(`item ${it.id}: outcome ${it.outcome}`);
     for (const c of it.cards || []) if (!B.cards?.[c]) e.push(`item ${it.id}: card ${c} missing`);
     if (it.kind === "written") { if (!B.rubrics?.[it.rubric]) e.push(`item ${it.id}: rubric ${it.rubric} missing`); if (!it.model) e.push(`item ${it.id}: model answer missing`); continue; }
     const opts = it.options || [];
@@ -140,7 +165,7 @@ export function pageData(st, { lang, target }) {
   return {
     meta: st.meta, lang, target, title: L.title, availability: L.availability,
     steps: L.steps.map((s) => ({ id: s.id, minutes: s.minutes, title: s.title })),
-    entry: step("S0").entry, s1: { words: step("S1").words, letters: step("S1").letters, root: step("S1").root }, s2: (({ body, ...r }) => r)(step("S2")), s3: (({ minutes, title, ...r }) => r)(step("S3")),
+    entry: step("S0").entry, s1: (({ body, minutes, title, ...r }) => ({ kind: "roots", ...r }))(step("S1")), s2: (({ body, ...r }) => r)(step("S2")), s3: (({ minutes, title, ...r }) => r)(step("S3")),
     practice: L.practice, s4: step("S4").activities, form: publicForm(st.bank, st.meta.form), keyUrl: `/assets/studio/${st.slug}/key-${st.meta.form.toLowerCase()}.json`,
     sources: L.sources, next_step: L.next_step, packUrl: `/assets/studio/${st.slug}/pack-${lang}.json`,
   };
@@ -152,7 +177,7 @@ const ctx = (L) => { const ids = L.sources.map((s) => s.id); return { sourceIds:
 
 export function sourceCard(T, s, n, lang = "en") {
   const ui = ` lang="${lang}" dir="${dirOf(lang)}"`;
-  const ents = (s.entries || []).length ? `<table class="ls-entries"><caption${ui}>${esc(T("studio.entries"))}</caption><thead><tr><th scope="col"${ui}>${esc(T("studio.form"))}</th><th scope="col"${ui}>${esc(T("studio.annotation"))}</th><th scope="col"${ui}>${esc(T("studio.locator"))}</th></tr></thead><tbody>${s.entries.map((x) => `<tr id="ent-${esc(x.id)}"><th scope="row"><bdi lang="ar" dir="rtl" class="ar">${esc(x.ar)}</bdi> <i>${esc(x.form)}</i><br><small>${esc(x.label)}</small></th><td>${esc(x.annotation)}<p class="ls-author"><b${ui}>${esc(T("studio.authorNote"))}</b> ${esc(x.author)}</p></td><td><bdi>${esc(x.locator)}</bdi></td></tr>`).join("")}</tbody></table>` : "";
+  const ents = (s.entries || []).length ? `<table class="ls-entries"><caption${ui}>${esc(T("studio.entries"))}</caption><thead><tr><th scope="col"${ui}>${esc(T("studio.form"))}</th><th scope="col"${ui}>${esc(T("studio.annotation"))}</th><th scope="col"${ui}>${esc(T("studio.locator"))}</th></tr></thead><tbody>${s.entries.map((x) => `<tr id="ent-${esc(x.id)}"><th scope="row">${x.ar ? `<bdi lang="ar" dir="rtl" class="ar">${esc(x.ar)}</bdi> ` : ""}${x.form ? `<i>${esc(x.form)}</i><br>` : ""}<small>${esc(x.label)}</small></th><td>${esc(x.annotation)}<p class="ls-author"><b${ui}>${esc(T("studio.authorNote"))}</b> ${esc(x.author)}</p></td><td><bdi>${esc(x.locator)}</bdi></td></tr>`).join("")}</tbody></table>` : "";
   return `<article class="ls-src" id="src-${esc(s.id)}" data-src-card="${esc(s.id)}">
   <h3><span class="ls-srcn">${n}</span> ${esc(s.title)}</h3>
   <p><span${ui}>${badge(T, s.availability)}</span> <span class="ls-type">${esc(s.type)}</span></p>
@@ -172,17 +197,19 @@ export function studioPage(site, lang, st) {
   const ui = ` lang="${lang}" dir="${dirOf(lang)}"`;
   const langName = (code) => LANGS.find((l) => l.code === code)?.name || code;
   const steps = L.steps.map((s, i) => `<li><a href="#${s.id}" data-goto="${s.id}"><span class="ls-dot" aria-hidden="true">${i}</span><span class="ls-stt">${esc(s.title)}</span><small>${esc(T("studio.minutes", { n: s.minutes }))}</small></a></li>`).join("");
-  const words = `<div class="table-wrap"><table class="ls-words"><caption>${esc(T("studio.wordsCaption"))}</caption><thead><tr><th scope="col">${esc(T("studio.arabic"))}</th><th scope="col">${esc(T("studio.translit"))}</th><th scope="col">${esc(T("studio.kind"))}</th><th scope="col">${esc(T("studio.pattern"))}</th><th scope="col">${esc(T("studio.meaning"))}</th></tr></thead><tbody>${S1.words.map((w) => `<tr><td data-label="${esc(T("studio.arabic"))}"><bdi lang="ar" dir="rtl" class="ar ls-ar">${esc(w.ar)}</bdi></td><td data-label="${esc(T("studio.translit"))}"><i>${esc(w.tr)}</i></td><td data-label="${esc(T("studio.kind"))}">${esc(w.kind)}</td><td data-label="${esc(T("studio.pattern"))}"><bdi dir="ltr">${esc(w.pattern)}</bdi></td><td data-label="${esc(T("studio.meaning"))}">${esc(w.gloss)}</td></tr>`).join("")}</tbody></table></div>`;
+  const explore = (S1.kind || "roots") === "explore";
+  const terms = explore ? `<dl class="ls-terms">${S1.terms.map((x) => `<dt>${esc(x.term)}</dt><dd>${inline(x.text, c)}</dd>`).join("")}</dl>` : "";
+  const words = explore ? "" : `<div class="table-wrap"><table class="ls-words"><caption>${esc(T("studio.wordsCaption"))}</caption><thead><tr><th scope="col">${esc(T("studio.arabic"))}</th><th scope="col">${esc(T("studio.translit"))}</th><th scope="col">${esc(T("studio.kind"))}</th><th scope="col">${esc(T("studio.pattern"))}</th><th scope="col">${esc(T("studio.meaning"))}</th></tr></thead><tbody>${S1.words.map((w) => `<tr><td data-label="${esc(T("studio.arabic"))}"><bdi lang="ar" dir="rtl" class="ar ls-ar">${esc(w.ar)}</bdi></td><td data-label="${esc(T("studio.translit"))}"><i>${esc(w.tr)}</i></td><td data-label="${esc(T("studio.kind"))}">${esc(w.kind)}</td><td data-label="${esc(T("studio.pattern"))}"><bdi dir="ltr">${esc(w.pattern)}</bdi></td><td data-label="${esc(T("studio.meaning"))}">${esc(w.gloss)}</td></tr>`).join("")}</tbody></table></div>`;
   const body = `
 <div class="lstudio" data-lstudio="${esc(st.slug)}">
 <script type="application/json" id="studio-data">${json(data)}</script>
 <header class="ls-head">
-  <p class="ls-crumbs"><a href="/${lang}/courses/${esc(L.course)}/">${esc(L.course)}</a> · ${esc(T("studio.lessonN", { n: "1.1" }))} · ${esc(T("studio.kindLabel"))}</p>
+  <p class="ls-crumbs"><a href="/${lang}/courses/${esc(L.course)}/">${esc(L.course)}</a> · ${esc(T("studio.lessonN", { n: String(L.lesson || "").split("-").map((x) => String(Number(x))).join(".") }))} · ${esc(T("studio.kindLabel"))}</p>
   <h1 lang="en" dir="ltr">${esc(L.title)}<span class="ls-sub">${esc(L.subtitle)}</span></h1>
   <p class="ls-badges">${badge(T, L.availability)}<span class="ls-badge ls-draft">${esc(T("studio.unreviewed"))}</span><span class="ls-badge">${esc(T("studio.minutesTotal", { n: L.minutes }))}</span></p>
   <p class="ls-locales" data-locales><span>${esc(T("studio.uiLocale"))}: <b>${esc(langName(lang))}</b></span> <span>${esc(T("studio.contentLocale"))}: <b lang="en">English</b></span></p>
   ${notEn ? `<p class="ls-note ls-note-lang" role="note">${esc(T("studio.englishOnly", { ui: langName(lang) }))}</p>` : ""}
-  <p class="ls-note" role="note">${esc(T("studio.fixtureNote"))}</p>
+  <p class="ls-note" role="note">${esc(T("studio.fixtureAny"))}</p>
   <div class="ls-msgs" data-msgs role="status" aria-live="polite"></div>
   <p class="ls-nojs" data-nojs>${esc(T("studio.noScript"))}</p>
 </header>
@@ -210,10 +237,10 @@ export function studioPage(site, lang, st) {
   <section class="ls-step" id="S1" data-step="S1" aria-labelledby="h-S1">
     ${stepHead(T, S1, 1, lang)}
     ${md(S1.body, c)}
-    <div class="ls-layers" data-layers><p class="muted">${esc(S1.layers_note)}</p></div>
+    ${explore ? terms : `<div class="ls-layers" data-layers><p class="muted">${esc(S1.layers_note)}</p></div>`}
     ${words}
-    <div class="ls-act" data-letters><h3${ui}>${esc(T("studio.tryIt"))}</h3><p>${esc(S1.letters.prompt)}</p></div>
-    <details class="ls-adv"><summary${ui}>${esc(T("studio.advanced"))}</summary><p>${esc(S1.advanced)}</p></details>
+    ${explore ? (S1.order ? `<div class="ls-act" data-order><h3${ui}>${esc(T("studio.tryIt"))}</h3><p>${esc(S1.order.prompt)}</p><ol class="ls-order-static">${S1.order.items.map((x) => `<li>${esc(x.text)}</li>`).join("")}</ol></div>` : "") : `<div class="ls-act" data-letters><h3${ui}>${esc(T("studio.tryIt"))}</h3><p>${esc(S1.letters.prompt)}</p></div>`}
+    ${S1.advanced ? `<details class="ls-adv"><summary${ui}>${esc(T("studio.advanced"))}</summary><p>${esc(S1.advanced)}</p></details>` : ""}
   </section>
   <section class="ls-step" id="S2" data-step="S2" aria-labelledby="h-S2">
     ${stepHead(T, S2, 2, lang)}
@@ -265,6 +292,57 @@ ${site.target === "preview" ? `<section class="ls-tools ls-states" aria-labelled
 }
 
 /** The sources as a page of their own: the drawer's full-page alternative. */
+/** The pilot route (studio/pilot.yaml). */
+export function loadPilot(dir = STUDIO_DIR) {
+  const f = path.join(dir, "pilot.yaml");
+  return fs.existsSync(f) ? parse(fs.readFileSync(f, "utf8")) : null;
+}
+
+/** Problems of the route against the studios that exist: every lesson exists, minutes add up, prerequisites come first. */
+export function checkPilot(pilot, studios) {
+  const e = [];
+  const by = new Map(studios.map((st) => [st.slug, st]));
+  const seen = new Set(); let sum = 0;
+  for (const l of pilot.lessons || []) {
+    const st = by.get(l.slug);
+    if (!st) { e.push(`pilot: lesson ${l.slug} has no studio packet`); continue; }
+    if (seen.has(l.slug)) e.push(`pilot: lesson ${l.slug} twice`);
+    if (!l.goal) e.push(`pilot: lesson ${l.slug} has no goal`);
+    for (const a of l.after || []) if (!seen.has(a)) e.push(`pilot: ${l.slug} builds on ${a}, which does not come before it`);
+    seen.add(l.slug); sum += st.lesson.minutes;
+  }
+  if (sum !== pilot.minutes) e.push(`pilot: the lessons add up to ${sum} minutes, not ${pilot.minutes}`);
+  return e;
+}
+
+/** The route page: each lesson, its goal, its minutes and what it builds on. Readable without script. */
+export function pilotPage(site, lang, pilot, studios) {
+  const T = site.T(lang);
+  const by = new Map(studios.map((st) => [st.slug, st]));
+  const ui = ` lang="${lang}" dir="${dirOf(lang)}"`;
+  const title = (slug) => by.get(slug).lesson.title;
+  const items = pilot.lessons.map((l, i) => {
+    const L = by.get(l.slug).lesson;
+    const after = (l.after || []).length ? l.after.map((a) => `<a href="/${lang}/studio/${esc(a)}/" lang="en" dir="ltr">${esc(title(a))}</a>`).join(", ") : esc(T("studio.pilotNone"));
+    return `<li class="ls-route-item" data-route-lesson="${esc(L.lesson_id)}">
+  <h2><span class="ls-dot" aria-hidden="true">${i + 1}</span> <a href="/${lang}/studio/${esc(l.slug)}/" lang="en" dir="ltr">${esc(L.title)}</a></h2>
+  <p class="ls-crumbs" lang="en" dir="ltr">${esc(L.lesson_id)} · ${esc(L.subtitle)}</p>
+  <p lang="en" dir="ltr">${esc(l.goal)}</p>
+  <p class="ls-badges">${badge(T, L.availability)}<span class="ls-badge">${esc(T("studio.minutes", { n: L.minutes }))}</span></p>
+  <p><b${ui}>${esc(T("studio.pilotPrereq"))}:</b> ${after}</p>
+</li>`;
+  }).join("");
+  const body = `<div class="lstudio ls-route">
+<header class="ls-head"><h1>${esc(T("studio.pilotTitle"))}</h1>
+<p class="ls-badges"><span class="ls-badge ls-draft">${esc(T("studio.unreviewed"))}</span><span class="ls-badge">${esc(T("studio.pilotTotal", { n: pilot.minutes }))}</span></p>
+<p class="ls-note" role="note">${esc(T("studio.pilotLede"))}</p>
+${lang !== "en" ? `<p class="ls-note ls-note-lang" role="note">${esc(T("studio.englishOnly", { ui: LANGS.find((x) => x.code === lang)?.name || lang }))}</p>` : ""}
+</header>
+<ol class="ls-route-list">${items}</ol>
+</div>`;
+  return shell(site, lang, { page: "studio-route", title: T("studio.pilotTitle"), desc: T("studio.pilotLede"), body, rest: "studio/" });
+}
+
 export function sourcesPage(site, lang, st) {
   const T = site.T(lang); const L = st.lesson;
   const body = `<div class="lstudio ls-sources-page"><header class="ls-head"><p class="ls-crumbs"><a href="/${lang}/studio/${esc(st.slug)}/">${esc(L.title)}</a></p><h1>${esc(T("studio.evidence"))}</h1>${lang !== "en" ? `<p class="ls-note ls-note-lang" role="note">${esc(T("studio.englishOnly", { ui: LANGS.find((l) => l.code === lang)?.name || lang }))}</p>` : ""}</header><div class="ls-main" lang="en" dir="ltr">${L.sources.map((s, i) => sourceCard(T, s, i + 1, lang)).join("")}</div><p><a class="btn" href="/${lang}/studio/${esc(st.slug)}/#S2">${esc(T("studio.back"))}</a></p></div>`;

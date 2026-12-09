@@ -174,3 +174,17 @@ label.btn:has(.sr-only:focus-visible) { outline: 3px solid var(--gold); outline-
   .ls-dl { grid-template-columns: minmax(0, 1fr); }
   .ls-stepnav .btn { flex: 1 1 auto; }
 }
+
+/* The explorer step's key terms, the ordering activity and the pilot route (sixth review B2). */
+.ls-terms { display: grid; grid-template-columns: minmax(8rem, max-content) 1fr; gap: 6px 16px; margin: 12px 0; }
+.ls-terms dt { font-weight: 600; }
+.ls-terms dd { margin: 0; }
+@media (max-width: 599px) { .ls-terms { grid-template-columns: 1fr; } .ls-terms dd { margin-bottom: 8px; } }
+.ls-order-list { list-style: decimal; padding-inline-start: 1.6em; margin: 8px 0; }
+.ls-order-list li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.ls-order-list li .ls-toolrow { display: inline-flex; gap: 8px; }
+.ls-order-text { display: inline-block; min-width: 10rem; margin-inline-end: 8px; }
+.ls-mv { min-height: 44px; min-width: 44px; }
+.ls-route-list { list-style: none; padding: 0; display: grid; gap: 16px; }
+.ls-route-item { border: 1px solid var(--line); background: var(--card); border-radius: var(--r-s); padding: 12px 16px; }
+.ls-route-item h2 { font-size: 1.25rem; margin: 0 0 4px; }
