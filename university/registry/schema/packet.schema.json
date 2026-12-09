@@ -1,0 +1,519 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://university.islam.museum/registry/packet.schema.json",
+  "title": "Open Islamic Education evidence packet (registry schema 1)",
+  "description": "One packet: the works, editions, locators, translations, rights, evidence, claims, activities, assets, reviews and machine checks behind one lesson. Strict: every object is closed (additionalProperties false), every enum is typed, digests are 64 lower-case hex characters, and nothing is coerced. Read by tools/lib/registry.mjs, which interprets exactly the keywords used here and refuses any other. Field mapping to the fifth review, section B3.1: registry/README.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "packet_id", "synthetic_test_fixture", "status", "title", "lesson", "works", "editions", "locators", "translations", "rights", "evidence", "claims", "activities", "assets", "reviews", "machine_checks"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "packet_id": { "type": "string", "pattern": "^packet\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$", "maxLength": 120 },
+    "synthetic_test_fixture": { "type": "boolean", "description": "true for a neutral test-only packet. A synthetic packet is never release-eligible, whatever it contains." },
+    "status": { "enum": ["draft", "proposed"] },
+    "title": { "$ref": "#/$defs/text" },
+    "lesson": { "$ref": "#/$defs/lessonRef" },
+    "notes": { "type": "array", "maxItems": 50, "items": { "$ref": "#/$defs/text" } },
+    "works": { "type": "array", "maxItems": 500, "items": { "$ref": "#/$defs/work" } },
+    "editions": { "type": "array", "maxItems": 500, "items": { "$ref": "#/$defs/edition" } },
+    "locators": { "type": "array", "maxItems": 2000, "items": { "$ref": "#/$defs/locator" } },
+    "translations": { "type": "array", "maxItems": 500, "items": { "$ref": "#/$defs/translation" } },
+    "rights": { "type": "array", "maxItems": 500, "items": { "$ref": "#/$defs/rights" } },
+    "evidence": { "type": "array", "maxItems": 2000, "items": { "$ref": "#/$defs/evidence" } },
+    "claims": { "type": "array", "maxItems": 1000, "items": { "$ref": "#/$defs/claim" } },
+    "activities": { "type": "array", "maxItems": 200, "items": { "$ref": "#/$defs/activity" } },
+    "assets": { "type": "array", "maxItems": 1000, "items": { "$ref": "#/$defs/asset" } },
+    "reviews": { "type": "array", "maxItems": 2000, "items": { "$ref": "#/$defs/review" } },
+    "machine_checks": { "type": "array", "maxItems": 2000, "items": { "$ref": "#/$defs/machineCheck" } }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1, "maxLength": 2000 },
+    "shortText": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "day": { "type": "string", "format": "date" },
+    "url": { "type": "string", "format": "uri", "maxLength": 2000 },
+    "lang": { "type": "string", "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$" },
+    "relPath": { "type": "string", "maxLength": 240, "pattern": "^[A-Za-z0-9_-][A-Za-z0-9._-]*(?:/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$" },
+    "lessonId": { "type": "string", "pattern": "^[A-Z]{3}\\d{3}-\\d\\d-\\d\\d$" },
+    "outcomeId": { "type": "string", "pattern": "^[A-Z]{3}\\d{3}\\.O\\d{1,2}$" },
+    "workId": { "type": "string", "maxLength": 160, "pattern": "^work\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "editionId": { "type": "string", "maxLength": 160, "pattern": "^edition\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "locatorId": { "type": "string", "maxLength": 160, "pattern": "^locator\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "translationId": { "type": "string", "maxLength": 160, "pattern": "^translation\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "rightsId": { "type": "string", "maxLength": 160, "pattern": "^rights\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "evidenceId": { "type": "string", "maxLength": 160, "pattern": "^evidence\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "claimId": { "type": "string", "maxLength": 160, "pattern": "^claim\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "activityId": { "type": "string", "maxLength": 160, "pattern": "^activity\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "assetId": { "type": "string", "maxLength": 160, "pattern": "^asset\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "reviewId": { "type": "string", "maxLength": 160, "pattern": "^review\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "checkId": { "type": "string", "maxLength": 160, "pattern": "^check\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "anyId": { "type": "string", "maxLength": 160, "pattern": "^(?:work|edition|locator|translation|rights|evidence|claim|activity|asset|review)\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "itemId": { "type": "string", "maxLength": 160, "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$" },
+
+    "artifact": {
+      "description": "An immutable byte object in the content-addressed store (registry/objects/<sha256>, never in git), or an explicit statement that it is missing. A missing artifact is allowed in a draft and always fails eligibility.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["state", "sha256", "byte_length", "media_type", "acquired_from", "acquired_on"],
+          "properties": {
+            "state": { "const": "present" },
+            "sha256": { "$ref": "#/$defs/sha256" },
+            "byte_length": { "type": "integer", "minimum": 0, "maximum": 536870912 },
+            "media_type": { "enum": ["text/plain", "text/markdown", "text/html", "text/csv", "application/json", "application/xml", "application/pdf", "application/zip", "application/javascript", "image/png", "image/jpeg", "image/webp", "font/woff2", "audio/mpeg"] },
+            "acquired_from": { "$ref": "#/$defs/url" },
+            "acquired_on": { "$ref": "#/$defs/day" },
+            "note": { "$ref": "#/$defs/text" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["state", "missing_reason"],
+          "properties": {
+            "state": { "const": "missing" },
+            "missing_reason": { "$ref": "#/$defs/text" }
+          }
+        }
+      ]
+    },
+
+    "lessonRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lesson_id", "revision"],
+      "properties": {
+        "lesson_id": { "$ref": "#/$defs/lessonId" },
+        "revision": {
+          "description": "The exact lesson bytes: SHA-256 and length of the file with line endings normalised to LF, so a Windows checkout and Linux CI agree.",
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "path", "sha256_lf", "length_lf"],
+              "properties": {
+                "state": { "const": "present" },
+                "path": { "$ref": "#/$defs/relPath" },
+                "sha256_lf": { "$ref": "#/$defs/sha256" },
+                "length_lf": { "type": "integer", "minimum": 1, "maximum": 4194304 }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "missing_reason"],
+              "properties": {
+                "state": { "const": "missing" },
+                "missing_reason": { "$ref": "#/$defs/text" }
+              }
+            }
+          ]
+        }
+      }
+    },
+
+    "work": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "languages", "responsible", "authorship_uncertainty", "type", "discovery_urls", "original_public_domain", "related_works"],
+      "properties": {
+        "id": { "$ref": "#/$defs/workId" },
+        "title": { "$ref": "#/$defs/shortText" },
+        "languages": { "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/lang" } },
+        "responsible": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "name"],
+          "properties": {
+            "kind": { "enum": ["person", "institution", "project", "unknown"] },
+            "name": { "$ref": "#/$defs/shortText" },
+            "dates": { "$ref": "#/$defs/shortText" }
+          }
+        },
+        "authorship_uncertainty": { "$ref": "#/$defs/text" },
+        "type": { "enum": ["scripture", "hadith_collection", "lexicon", "annotated_corpus_dictionary", "annotated_corpus_dataset", "commentary", "legal_text", "historical_text", "modern_study", "catalogue_record", "test_fixture_text", "other"] },
+        "discovery_urls": { "type": "array", "minItems": 1, "maxItems": 10, "items": { "$ref": "#/$defs/url" } },
+        "original_public_domain": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "basis"],
+          "properties": {
+            "status": { "enum": ["public_domain", "not_public_domain", "not_claimed", "unknown"] },
+            "jurisdiction": { "$ref": "#/$defs/shortText" },
+            "basis": { "$ref": "#/$defs/text" }
+          }
+        },
+        "related_works": {
+          "description": "Typed research relationships: the only edges allowed to form cycles.",
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["work_id", "relation"],
+            "properties": {
+              "work_id": { "$ref": "#/$defs/workId" },
+              "relation": { "enum": ["derives_from", "translation_of", "abridgement_of", "commentary_on", "cites", "same_tradition", "distribution_of"] }
+            }
+          }
+        }
+      }
+    },
+
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "work_id", "version", "version_kind", "editors", "publisher", "language", "acquisition", "source_format", "artifact", "provenance", "completeness", "transcription_status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/editionId" },
+        "work_id": { "$ref": "#/$defs/workId" },
+        "version": { "$ref": "#/$defs/shortText" },
+        "version_kind": { "enum": ["identified_release", "printed_edition", "manuscript", "scan", "live_web_page"] },
+        "editors": { "type": "array", "maxItems": 30, "items": { "$ref": "#/$defs/shortText" } },
+        "publisher": { "$ref": "#/$defs/shortText" },
+        "year": { "type": "integer", "minimum": 1, "maximum": 2100 },
+        "language": { "$ref": "#/$defs/lang" },
+        "acquisition": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "date", "mode"],
+          "properties": {
+            "url": { "$ref": "#/$defs/url" },
+            "date": { "$ref": "#/$defs/day" },
+            "mode": { "enum": ["consulted_online", "downloaded", "photographed", "purchased", "generated_for_test"] }
+          }
+        },
+        "source_format": { "enum": ["live_web_dictionary", "html_page", "dataset_text", "digital_text", "pdf_scan", "image", "print"] },
+        "candidate": {
+          "description": "An identified release that may be the same as this edition, not yet proved to be.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "version", "equivalence_verified"],
+          "properties": {
+            "url": { "$ref": "#/$defs/url" },
+            "version": { "$ref": "#/$defs/shortText" },
+            "equivalence_verified": { "type": "boolean" }
+          }
+        },
+        "artifact": { "$ref": "#/$defs/artifact" },
+        "provenance": { "$ref": "#/$defs/text" },
+        "completeness": { "$ref": "#/$defs/text" },
+        "transcription_status": { "enum": ["not_applicable", "born_digital", "ocr_unchecked", "ocr_checked", "transcribed", "collated"] }
+      }
+    },
+
+    "locatorTarget": {
+      "oneOf": [
+        { "type": "object", "additionalProperties": false, "required": ["kind", "start_line", "end_line"], "properties": { "kind": { "const": "line_range" }, "start_line": { "type": "integer", "minimum": 1, "maximum": 10000000 }, "end_line": { "type": "integer", "minimum": 1, "maximum": 10000000 } } },
+        { "type": "object", "additionalProperties": false, "required": ["kind", "page"], "properties": { "kind": { "const": "page" }, "volume": { "$ref": "#/$defs/shortText" }, "page": { "$ref": "#/$defs/shortText" }, "lines": { "$ref": "#/$defs/shortText" } } },
+        { "type": "object", "additionalProperties": false, "required": ["kind", "entry"], "properties": { "kind": { "const": "entry" }, "entry": { "$ref": "#/$defs/text" }, "query": { "$ref": "#/$defs/shortText" } } },
+        { "type": "object", "additionalProperties": false, "required": ["kind", "query", "description"], "properties": { "kind": { "const": "dataset_query" }, "query": { "$ref": "#/$defs/text" }, "description": { "$ref": "#/$defs/text" } } },
+        { "type": "object", "additionalProperties": false, "required": ["kind", "sura", "aya"], "properties": { "kind": { "const": "quran_verse" }, "sura": { "type": "integer", "minimum": 1, "maximum": 114 }, "aya": { "type": "integer", "minimum": 1, "maximum": 286 } } }
+      ]
+    },
+
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "edition_id", "target", "numbering_system", "method", "canonical_reference", "canonical_text", "verification"],
+      "properties": {
+        "id": { "$ref": "#/$defs/locatorId" },
+        "edition_id": { "$ref": "#/$defs/editionId" },
+        "target": { "$ref": "#/$defs/locatorTarget" },
+        "numbering_system": { "$ref": "#/$defs/shortText" },
+        "method": { "$ref": "#/$defs/text" },
+        "comparison_witness": { "$ref": "#/$defs/text" },
+        "canonical_reference": { "type": "boolean" },
+        "canonical_text": {
+          "description": "Whether canonical (sacred) text is shown at this locator, and where its wording comes from. Only frozen_reference is accepted; manual is flagged for review and the source is never changed.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["rendered", "origin"],
+          "properties": {
+            "rendered": { "type": "boolean" },
+            "origin": { "enum": ["none", "frozen_reference", "manual"] }
+          }
+        },
+        "observed": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "value", "observed_on", "observed_by"],
+            "properties": {
+              "label": { "$ref": "#/$defs/shortText" },
+              "value": { "type": "integer", "minimum": 0, "maximum": 100000000 },
+              "observed_on": { "$ref": "#/$defs/day" },
+              "observed_by": { "enum": ["independent_ai_review", "ai_agent", "validator", "human"] }
+            }
+          }
+        },
+        "verification": {
+          "description": "A reproducible recount or collation against the exact bytes of the edition's artifact. Needed for every locator that the validator cannot resolve by itself (page, entry, dataset_query).",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["state", "method"],
+          "properties": {
+            "state": { "enum": ["pending", "reproduced", "mismatch", "not_applicable"] },
+            "method": { "$ref": "#/$defs/text" },
+            "against_sha256": { "$ref": "#/$defs/sha256" },
+            "result_sha256": { "$ref": "#/$defs/sha256" },
+            "date": { "$ref": "#/$defs/day" }
+          }
+        }
+      }
+    },
+
+    "translation": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "state", "reason"],
+          "properties": {
+            "id": { "$ref": "#/$defs/translationId" },
+            "state": { "const": "not_applicable" },
+            "reason": { "$ref": "#/$defs/text" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "state", "source_locator_ids", "translator", "version", "language", "type", "artifact", "verification"],
+          "properties": {
+            "id": { "$ref": "#/$defs/translationId" },
+            "state": { "const": "present" },
+            "source_locator_ids": { "type": "array", "minItems": 1, "maxItems": 50, "uniqueItems": true, "items": { "$ref": "#/$defs/locatorId" } },
+            "translator": { "$ref": "#/$defs/shortText" },
+            "version": { "$ref": "#/$defs/shortText" },
+            "language": { "$ref": "#/$defs/lang" },
+            "type": { "enum": ["published", "original", "paraphrase", "machine"] },
+            "artifact": { "$ref": "#/$defs/artifact" },
+            "verification": { "enum": ["pending", "checked"] }
+          }
+        }
+      ]
+    },
+
+    "requirement": { "enum": ["allowed", "not_allowed", "conditional", "pending", "not_determined"] },
+
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "applies_to", "scope", "licence", "evidence", "jurisdiction", "requirements", "allowed_use", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/rightsId" },
+        "applies_to": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "id"],
+          "properties": {
+            "type": { "enum": ["work", "edition", "translation", "asset"] },
+            "id": { "$ref": "#/$defs/anyId" }
+          }
+        },
+        "scope": { "enum": ["original", "edition", "scan", "text", "dataset", "translation", "notes", "asset"] },
+        "licence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["identifier"],
+          "properties": {
+            "identifier": { "type": "string", "pattern": "^(?:[A-Za-z0-9][A-Za-z0-9.+-]*|public-domain|unknown)$", "maxLength": 60 },
+            "version_stated": { "type": "boolean" },
+            "url": { "$ref": "#/$defs/url" }
+          }
+        },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "date", "copy"],
+          "properties": {
+            "url": { "$ref": "#/$defs/url" },
+            "date": { "$ref": "#/$defs/day" },
+            "copy": { "$ref": "#/$defs/artifact" }
+          }
+        },
+        "jurisdiction": { "$ref": "#/$defs/shortText" },
+        "persons_dates": { "$ref": "#/$defs/shortText" },
+        "requirements": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["local_hosting", "adaptation", "commercial", "attribution", "share_alike"],
+          "properties": {
+            "local_hosting": { "$ref": "#/$defs/requirement" },
+            "adaptation": { "$ref": "#/$defs/requirement" },
+            "commercial": { "$ref": "#/$defs/requirement" },
+            "attribution": { "$ref": "#/$defs/text" },
+            "share_alike": { "enum": ["required", "not_required", "pending"] }
+          }
+        },
+        "allowed_use": { "$ref": "#/$defs/text" },
+        "not_authorised": { "$ref": "#/$defs/text" },
+        "status": { "enum": ["unknown", "pending", "cleared", "restricted", "withdrawn"] },
+        "notes": { "$ref": "#/$defs/text" }
+      }
+    },
+
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "locator_ids", "type", "language", "extract", "fidelity_check", "independence", "uncertainty"],
+      "properties": {
+        "id": { "$ref": "#/$defs/evidenceId" },
+        "locator_ids": { "type": "array", "minItems": 1, "maxItems": 50, "uniqueItems": true, "items": { "$ref": "#/$defs/locatorId" } },
+        "type": { "enum": ["exact_quotation", "paraphrase", "factual_observation", "annotation", "independent_witness"] },
+        "language": { "$ref": "#/$defs/lang" },
+        "extract": {
+          "description": "No copyrighted content beyond a limited, counted quotation; the quotation itself is not stored here.",
+          "oneOf": [
+            { "type": "object", "additionalProperties": false, "required": ["kind"], "properties": { "kind": { "const": "none" } } },
+            { "type": "object", "additionalProperties": false, "required": ["kind", "words", "sha256"], "properties": { "kind": { "const": "limited_quotation" }, "words": { "type": "integer", "minimum": 1, "maximum": 40 }, "sha256": { "$ref": "#/$defs/sha256" } } }
+          ]
+        },
+        "fidelity_check": { "$ref": "#/$defs/text" },
+        "independence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["depends_on_evidence_ids", "note"],
+          "properties": {
+            "depends_on_evidence_ids": { "type": "array", "maxItems": 50, "uniqueItems": true, "items": { "$ref": "#/$defs/evidenceId" } },
+            "note": { "$ref": "#/$defs/text" }
+          }
+        },
+        "uncertainty": { "$ref": "#/$defs/text" }
+      }
+    },
+
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "lesson", "language", "locale_status", "class", "risk", "evidence_links", "independent_witnesses_required", "translation_ids", "limitations", "disposition", "author", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/claimId" },
+        "text": { "type": "string", "minLength": 1, "maxLength": 1000 },
+        "lesson": { "$ref": "#/$defs/lessonRef" },
+        "language": { "$ref": "#/$defs/lang" },
+        "source_claim_id": { "$ref": "#/$defs/claimId" },
+        "locale_status": { "enum": ["original", "translated_human_checked", "machine_draft", "untranslated"] },
+        "class": { "enum": ["attributed_corpus_observation", "lexical", "historical", "bibliographic", "numerical", "legal_attribution", "theological_attribution", "test_fixture"] },
+        "risk": { "enum": ["low", "medium", "high"] },
+        "evidence_links": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["evidence_id", "relation", "rationale"],
+            "properties": {
+              "evidence_id": { "$ref": "#/$defs/evidenceId" },
+              "relation": { "enum": ["supports", "partially_supports", "contradicts", "context", "insufficient"] },
+              "rationale": { "$ref": "#/$defs/text" }
+            }
+          }
+        },
+        "independent_witnesses_required": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "translation_ids": { "type": "array", "minItems": 1, "maxItems": 20, "uniqueItems": true, "items": { "$ref": "#/$defs/translationId" } },
+        "limitations": { "type": "array", "maxItems": 20, "items": { "$ref": "#/$defs/text" } },
+        "disposition": { "enum": ["core", "optional", "remove", "pending"] },
+        "author": { "$ref": "#/$defs/shortText" },
+        "status": { "enum": ["draft", "proposed", "withdrawn"] }
+      }
+    },
+
+    "idSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["claim_ids", "evidence_ids", "rights_ids", "asset_ids"],
+      "properties": {
+        "claim_ids": { "type": "array", "maxItems": 200, "uniqueItems": true, "items": { "$ref": "#/$defs/claimId" } },
+        "evidence_ids": { "type": "array", "maxItems": 200, "uniqueItems": true, "items": { "$ref": "#/$defs/evidenceId" } },
+        "rights_ids": { "type": "array", "maxItems": 200, "uniqueItems": true, "items": { "$ref": "#/$defs/rightsId" } },
+        "asset_ids": { "type": "array", "maxItems": 200, "uniqueItems": true, "items": { "$ref": "#/$defs/assetId" } }
+      }
+    },
+
+    "activity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "lesson", "locale", "outcome_ids", "required", "optional", "assessment", "duration_minutes", "offline_required", "accessible_alternative", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/activityId" },
+        "lesson": { "$ref": "#/$defs/lessonRef" },
+        "locale": { "$ref": "#/$defs/lang" },
+        "outcome_ids": { "type": "array", "minItems": 1, "maxItems": 20, "uniqueItems": true, "items": { "$ref": "#/$defs/outcomeId" } },
+        "required": { "$ref": "#/$defs/idSet" },
+        "optional": { "$ref": "#/$defs/idSet" },
+        "assessment": {
+          "oneOf": [
+            { "type": "object", "additionalProperties": false, "required": ["state", "item_ids", "rubric_ids"], "properties": { "state": { "const": "linked" }, "item_ids": { "type": "array", "minItems": 1, "maxItems": 100, "uniqueItems": true, "items": { "$ref": "#/$defs/itemId" } }, "rubric_ids": { "type": "array", "maxItems": 20, "uniqueItems": true, "items": { "$ref": "#/$defs/itemId" } } } },
+            { "type": "object", "additionalProperties": false, "required": ["state", "missing_reason"], "properties": { "state": { "const": "missing" }, "missing_reason": { "$ref": "#/$defs/text" } } }
+          ]
+        },
+        "duration_minutes": { "type": "integer", "minimum": 1, "maximum": 240 },
+        "offline_required": { "type": "boolean" },
+        "accessible_alternative": { "$ref": "#/$defs/text" },
+        "status": { "enum": ["draft", "proposed"] },
+        "notes": { "type": "array", "maxItems": 20, "items": { "$ref": "#/$defs/text" } }
+      }
+    },
+
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "artifact", "derived_from"],
+      "properties": {
+        "id": { "$ref": "#/$defs/assetId" },
+        "kind": { "enum": ["html", "json", "js", "css", "translation_file", "thumbnail", "image", "font", "service_worker", "offline_bundle", "audio"] },
+        "artifact": { "$ref": "#/$defs/artifact" },
+        "derived_from": { "type": "array", "maxItems": 50, "uniqueItems": true, "items": { "$ref": "#/$defs/anyId" } }
+      }
+    },
+
+    "review": {
+      "description": "A human decision, signed with the reviewer's Ed25519 key enrolled in the approvals trust root. Never written by an agent; AI checks go in machine_checks.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "subject", "role", "scope", "content_sha256", "dependency_sha256", "reviewer", "decision", "rationale", "policy", "date", "signature"],
+      "properties": {
+        "id": { "$ref": "#/$defs/reviewId" },
+        "subject": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "id"],
+          "properties": {
+            "type": { "enum": ["claim", "activity", "rights", "translation", "locator", "evidence", "asset"] },
+            "id": { "$ref": "#/$defs/anyId" }
+          }
+        },
+        "role": { "enum": ["subject", "pedagogy", "rights"] },
+        "scope": { "type": "string", "pattern": "^[A-Z]{3}\\d{3}$" },
+        "content_sha256": { "$ref": "#/$defs/sha256" },
+        "dependency_sha256": { "$ref": "#/$defs/sha256" },
+        "reviewer": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 80 },
+        "decision": { "enum": ["approved", "changes_requested", "rejected"] },
+        "rationale": { "$ref": "#/$defs/text" },
+        "policy": { "type": "integer", "minimum": 1, "maximum": 1000 },
+        "date": { "$ref": "#/$defs/day" },
+        "signature": { "type": "string", "pattern": "^[A-Za-z0-9+/]{86}==$" }
+      }
+    },
+
+    "machineCheck": {
+      "description": "A check made by a program or an AI model. Recorded for audit; never counted as a review.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "subject_id", "by", "date", "finding"],
+      "properties": {
+        "id": { "$ref": "#/$defs/checkId" },
+        "subject_id": { "$ref": "#/$defs/anyId" },
+        "by": { "enum": ["validator", "ai_model", "script"] },
+        "model": { "$ref": "#/$defs/shortText" },
+        "date": { "$ref": "#/$defs/day" },
+        "finding": { "$ref": "#/$defs/text" }
+      }
+    }
+  }
+}

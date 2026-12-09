@@ -10,3 +10,6 @@ release.staging/
 release.staging-*/
 release.lock
 dist.lock
+
+# the registry's byte store: source files stay out of git (registry/README.md)
+registry/objects/
