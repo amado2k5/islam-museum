@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Akkum (1108, the Burids and the County of Tripoli), Acroenus (1146, Byzantium and the Rum Seljuks), al-Mubarakah (1123, the Abbasids and the Mazyadid emirate) and al-Asabaa (1913, the Libyans and the Kingdom of Italy).
 - Four event pages from the records' own sides and dates: Alamin (1131, the Almoravids and Castile), Alcacer do Sal (1161, the Almohads and Portugal), al-Qarn (1160, Nur al-Din's Zengid army and the Crusaders) and al-Musalla (695, the Banu Hilal and the Zirids).
 - Four event pages from the records' own sides and dates: Santa Maria (1285, Aragon and France), Sulaymaniyah (1678, the Safavids and Ottomans), the Diyala river (1822, the Ottomans and Qajars) and Kushkunkiran (1633, the Safavids and Ottomans).
 - Four final event pages from the records' own sides and dates: Monteagudo (1190, Castile and Aragon), Nowosiolka (1688, the Crimean Khanate and the Polish-Lithuanian Commonwealth), the Tausi river (1014, the Ghaznavids and the Hindu shahs) and Tupraq Qaleh (1821, the Ottomans and the Qajars).
