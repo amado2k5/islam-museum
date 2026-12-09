@@ -2345,7 +2345,7 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Pocillopora+danae+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
     "record_id": "ld1-1643411885645-1643411907157-1",
     "unitCode": "NMNHINV",
@@ -3286,8 +3286,9 @@
    "licence_evidence": {
     "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Heliopora+coerulea+3d&api_key=DEMO_KEY&rows=10",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429, retry-after 17281 s)"
+    "passed": false,
+    "pending": "rate limited (HTTP 429, retry-after 17281 s)",
+    "error": "no Open Access record with this 3D package found in the cached searches"
    },
    "files": [
     {
