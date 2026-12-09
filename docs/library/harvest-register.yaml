@@ -4,7 +4,7 @@
 # Unknown values are null or "unknown"; never invent. Fields not checked are listed in `unverified`.
 # Each segment owner appends only inside its own BEGIN/END block, so parallel PRs do not collide.
 schema_version: 1
-updated: "2026-12-06"
+updated: "2026-12-08"
 
 books:
   # BEGIN books
@@ -32451,6 +32451,27 @@ websites:
     - operator
     - licence
   # END websites:terminologyenc
+  # BEGIN websites:woking-islamic-review
+  - id: web-woking-islamic-review
+    title: The Islamic Review archive, Woking Muslim Mission (1913-1971)
+    site_url: https://www.wokingmuslim.org/work/islamic-review/index.htm
+    licence: no licence or terms page found (read 8 Dec 2026) — facts-only, scans and article text never republished
+    lane: web-sources
+    location: sources/wokingmuslim/islamic-review
+    acquisition: {method: 'polite HTTPS download at two-second spacing; manifests/manifest.csv records relpath, bytes and sha256; harvester rejects non-PDF bodies', date: '2026-12-08', files: 646, acquired: 643, missing: 3, bytes: 2486124646, sha256_status: computed}
+    ocr: {state: partial, date: '2026-12-08', note: 'all 57 available annual contents files OCR complete; pilot issues February 1913 and January 1971 OCR complete; remaining issue scans are image-only and not yet OCR'}
+    mining: {state: in_progress, entities: '4 in packet web-woking-islamic-review-1 (drafting, not landed)'}
+    ingestion: {state: none}
+    completion: mining
+    state: index and founding page read 8 Dec 2026; 646 linked files inventoried, 643 PDFs downloaded and hashed (586 issue files and 57 annual contents files, 2,486,124,646 bytes); 3 links return the server HTML 404 page and are recorded missing in manifests/manifest.csv (1955/nov55.pdf, isrevconts-1970.pdf, isrevconts-1971.pdf); pilot packet web-woking-islamic-review-1 drafted with work/the-islamic-review, person/khwaja-kamal-ud-din, group/woking-muslim-mission and source/woking-islamic-review-archive; existing repository citations use the related per-page records source/wokingmuslim-converts-islamic-review and source/wokingmuslim-lord-headley
+    pages:
+    - {url: 'https://www.wokingmuslim.org/work/islamic-review/index.htm', taken: 'archive index, issue inventory and series notes', date: '2026-12-08', lane: web-sources, state: read}
+    - {url: 'https://www.wokingmuslim.org/history/is-rev/founding.htm', taken: 'reproduced contemporary reports on the journal founding, including the March 1913 Review of Religions announcement', date: '2026-12-08', lane: web-sources, state: read}
+    unverified:
+    - whether every PDF carries a text layer
+    - missing issue list
+    - ocr.quality
+  # END websites:woking-islamic-review
   # END websites
 
 datasets:
