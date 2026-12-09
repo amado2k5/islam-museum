@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Domokos (1897, the Ottoman victory in the Thirty Days' War), the battles of Ramadi (1917, the British capture on the Euphrates), Tell Asur (1918, north of Jerusalem) and Tel el Khuweilfe (1917, the Ottoman defence before Beersheba).
 - Four event pages: the Wolf Ravine (1909, the Rifian defeat of the Spanish column), the siege of Melilla (1694-96, Sultan Isma'il's attempt), Wadi (1916, the failed relief of Kut) and Eperjes (1685, Upper Hungary in the Holy League war).
 - Four event pages: the Choloki (1854, the Crimean War's Caucasian front), Sardarabad (1918, the Armenian stand against the Ottoman army), the siege of Gurganj (1220, the Khwarazmian capital's fall to the Mongols) and the Kharijite rebellion of 866-896.
 - Four event pages: Yaunis Khan (1516, Selim I opening Gaza), the Breadfield (1479, the Hungarian victory in Transylvania), the siege of Belgrade (1717, Prince Eugene's capture) and Philomelion (1190, Barbarossa against the Seljuks).
