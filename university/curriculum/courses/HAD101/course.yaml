@@ -1,0 +1,282 @@
+id: HAD101
+kind: core
+title:
+  en: "Hadith I: Sunna, collections, isnad and matn"
+  ar: "الحديث ١: السنة والمصنفات والإسناد والمتن"
+short:
+  en: What a hadith is made of, where the collections keep it and how to find it, learned by reading al-Nawawi's Forty in full.
+  ar: مم يتألف الحديث، وأين تحفظه المصنفات وكيف تهتدي إليه، من خلال قراءة الأربعين النووية كاملة.
+domain: hadith
+domains: [hadith]
+year: 1
+semester: 2
+hours: 80
+requires: [ISL101]
+concurrent: []
+description:
+  en: >-
+    This course teaches you to handle a hadith as scholars do: to see its two parts, to know where it is kept,
+    to find it, to cite it, and to report how it has been judged. Its backbone is the Forty of al-Nawawi
+    (d. 676/1277), forty-two reports that he chose as foundations of the religion, and you read all of them
+    with their sources. You begin with the words sunna and hadith and with the argument Muslim scholars make
+    for the authority of the Sunna. You study the chain and then the text: how a chain is built and why it
+    was demanded, and how wording varies between narrators. You follow the reports from memory and private
+    notebooks into the arranged books of the second and third centuries, learn how each of the great
+    collections is organised, and learn to find a report by book, chapter and number and to explain why
+    editions number differently. You learn how al-Nawawi cites his sources, how to report a grading in the
+    name of the scholar who made it, and how a commentary works, with Ibn Rajab as the guide. You finish by
+    comparing two transmitted versions of one report and documenting every step. You do not grade reports.
+why:
+  en: >-
+    Hadith II (HAD201) studies the terminology of grading and the conditions of a sound report, and it assumes
+    that you already know what a chain and a collection are and have read a body of reports. Fiqh I and the
+    ethics course cite hadith on every page, and from this course on you can find and check what they cite.
+    The later hadith courses build the tracing of reports on the referencing learned here.
+outcomes:
+  - { id: HAD101.O1, level: apply, text: { en: "Identify the chain and the text of a report, locate the report in the collections by reference, and attribute any classification of it to the scholar who made it." } }
+  - { id: HAD101.O2, level: understand, text: { en: "Explain the terms sunna, hadith, khabar and athar and the kinds of report, and outline how Muslim scholars argue for the authority of the Sunna." } }
+  - { id: HAD101.O3, level: remember, text: { en: "Name the six books, the Muwatta' and the Musnad with their compilers and death dates, and describe how each kind of collection is arranged." } }
+  - { id: HAD101.O4, level: apply, text: { en: "Read and write a reference to a hadith by collection, book, chapter and number, convert between two numberings with a table, and find a report with an index or a concordance." } }
+  - { id: HAD101.O5, level: understand, text: { en: "Summarise each of the forty-two reports of al-Nawawi's collection and state the Companion who narrates it and the source he gives for it." } }
+  - { id: HAD101.O6, level: analyze, text: { en: "Draw the chain of a report as a diagram and compare two transmitted versions of one report in their chains and their wording." } }
+  - { id: HAD101.O7, level: apply, text: { en: "Report a grading in a sentence that names the scholar and the work, and explain why gradings of one report can differ, without grading any report yourself." } }
+  - { id: HAD101.O8, level: analyze, text: { en: "Distinguish in a passage of commentary the sourcing of the report, the discussion of its chain and grading, the explanation of its words, and the lessons and rulings drawn from it." } }
+  - { id: HAD101.O9, level: evaluate, text: { en: "Evaluate a hadith citation met in a popular source: say whether it can be traced, whether it is complete and whether its grading is attributed, and repair it." } }
+modules:
+  - n: 1
+    title: { en: "Sunna and hadith", ar: "السنة والحديث" }
+    summary: { en: "ISL101 introduced the two words. Here you study them closely. You learn hadith and the neighbouring terms khabar and athar, the four things a report can transmit, and how hadith scholars, legal theorists and jurists each use the word sunna. You read in outline the argument for the authority of the Sunna as Muslim scholars make it, and you learn to say whose words a report carries: God's, the Prophet's, or a Companion's." }
+    outcomes: [HAD101.O2, HAD101.O1]
+    practice_minutes: 80
+    practice: { en: "Sorting twenty short reports by what they transmit: saying, act, approval or description; labelling ten reports by whose words they carry; a 150-word outline of the argument for the authority of the Sunna with three references." }
+    primary_source: { en: "Passages from al-Shafi'i's Risala on the obligation to follow the Sunna, in translation, with the verses he cites displayed by reference: you list his steps and the evidence he gives for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Hadith, khabar, athar: the words", ar: "الحديث والخبر والأثر: دلالة الألفاظ" }, objectives: ["Define hadith, khabar and athar and report how scholars distinguish them", "Classify a report as transmitting a saying, an act, a tacit approval or a description", "Give one example of each kind with its collection named"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Sunna in three disciplines", ar: "السنة عند المحدثين والأصوليين والفقهاء" }, objectives: ["State what sunna means to a hadith scholar, to a legal theorist and to a jurist", "Explain how one act can be sunna in one sense and obligatory in another", "Identify in which sense a given sentence uses the word"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The authority of the Sunna as scholars argue it", ar: "حجية السنة كما يقررها العلماء" }, objectives: ["Cite by reference three verses that scholars bring for the authority of the Sunna", "Outline al-Shafi'i's argument in the Risala in four steps", "State that the theory of the sources is studied in USL301 and what this course takes from it"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Whose words? Divine saying, Prophetic saying, Companion's saying", ar: "كلام من؟ الحديث القدسي والمرفوع والموقوف" }, objectives: ["Define the hadith qudsi and state two differences between it and the Qur'an", "Label a report as raised to the Prophet or as stopping at a Companion", "Find the hadith qudsi among al-Nawawi's forty-two reports from the words that introduce them"] }
+  - n: 2
+    title: { en: "Al-Nawawi and his Forty", ar: "النووي وأربعونه" }
+    summary: { en: "You meet the book that runs through the course and the scholar who made it. You read his preface, where he explains the custom of collecting forty reports, the rule by which he chose his, and why he left out the chains. You read the first three reports, and then you put back what he left out: the full chain of the first report as it stands in the Sahih of al-Bukhari, name by name." }
+    outcomes: [HAD101.O5, HAD101.O1, HAD101.O6]
+    practice_minutes: 80
+    practice: { en: "A summary card for each of reports 1 to 3: narrator, source as al-Nawawi gives it, and content in two sentences; the chain of report 1 drawn from al-Bukhari; five questions on the preface answered from the text." }
+    primary_source: { en: "The preface of al-Arba'un al-Nawawiyya and its reports 1 to 3, in Arabic with a facing translation, and report 1 with its full chain from the Sahih of al-Bukhari: you mark chain and text apart and name every person in the chain." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Nawawi: a life in books", ar: "النووي: سيرة في كتب" }, objectives: ["State where and when al-Nawawi lived and to which school of law he belonged", "Name five of his works and the discipline of each", "Explain why his short selections became teaching texts across the Muslim world"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The preface: why forty, and by what rule", ar: "المقدمة: لماذا أربعون وبأي شرط" }, objectives: ["Report what al-Nawawi says of the hadith on preserving forty reports and of its grading", "State the rule he sets himself: sound reports, most of them from the two Sahihs, each a foundation of the religion", "Explain why he omits the chains and what he keeps in their place"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reports 1 to 3: intention, the hadith of Jibril, the five pillars", ar: "الأحاديث من الأول إلى الثالث: النية وحديث جبريل وأركان الإسلام" }, objectives: ["Summarise each of the three reports and name its Companion", "State the source al-Nawawi gives for each", "Report why scholars called the first report a third or a quarter of the religion, naming who said so"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The full chain behind an abridged one", ar: "السند الكامل وراء السند المختصر" }, objectives: ["Read report 1 with its full chain in the Sahih of al-Bukhari", "Name each transmitter from al-Bukhari's teacher to the Companion", "Explain why this report is famous for reaching us through a single line for its first four links"] }
+  - n: 3
+    title: { en: "The chain", ar: "الإسناد" }
+    summary: { en: "Every report in a collection begins with a list of names. You learn to read that list: the words by which each person says how he received the report, the place of Companions and Successors, and the idea of a generation. You read the early statements on why the chain was demanded, which stand in the introduction to the Sahih of Muslim. In the lab you draw chains as diagrams. How chains are judged is the subject of HAD201 and HAD202." }
+    outcomes: [HAD101.O1, HAD101.O6]
+    practice_minutes: 80
+    practice: { en: "Marking the chain and the text in fifteen displayed reports; listing the words of transmission in each chain; drawing six chains as diagrams; placing each named person as Companion, Successor or later." }
+    primary_source: { en: "The statements of Ibn Sirin and of 'Abd Allah b. al-Mubarak on the chain, from the introduction to the Sahih of Muslim, in Arabic with a facing translation: you restate each and say what historical change the first describes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Parts of a chain and the words of transmission", ar: "أجزاء السند وصيغ الأداء" }, objectives: ["Mark where the chain ends and the text begins in a displayed report", "Recognise the common words of transmission: 'he told us', 'he informed us', 'I heard' and 'from'", "Distinguish the compiler, the compiler's teacher and the Companion in a chain"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Companions, Successors and the generations", ar: "الصحابة والتابعون والطبقات" }, objectives: ["Define Companion and Successor as hadith scholars define them", "Explain what a generation of transmitters is and why it matters for a chain", "Name the six Companions who narrate the most reports"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Why the chain was demanded: the early statements", ar: "لماذا طُلب الإسناد: أقوال المتقدمين" }, objectives: ["Restate the statement of Ibn Sirin on when people began to ask for the names of transmitters", "Restate the statement of Ibn al-Mubarak that the chain is part of the religion", "Explain what a chain allows a later scholar to check"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Chain explorer: drawing a chain", ar: "مستكشف الأسانيد: رسم السند" }, objectives: ["Draw the chain of a displayed report as a diagram from the compiler to the Prophet", "Draw two chains of one report that meet at a common transmitter", "Mark on a diagram the point where two chains join"] }
+  - n: 4
+    title: { en: "The text", ar: "المتن" }
+    summary: { en: "The second part of a report is what is reported. You learn that narrators sometimes transmitted the exact words and sometimes the sense, and the conditions scholars attached to the second. You see how one event yields a long version and a short one, and versions from several Companions. You then read reports 4 to 10 of the Forty. One of them, the eighth, is read with its classical commentary from the start, because its wording is often quoted without it." }
+    outcomes: [HAD101.O5, HAD101.O6, HAD101.O8]
+    practice_minutes: 80
+    practice: { en: "Summary cards for reports 4 to 10; aligning two versions of one report and underlining each difference of wording; sorting six differences into change of word, change of order, addition and abridgement." }
+    primary_source: { en: "Reports 4 to 10 of al-Arba'un al-Nawawiyya, in Arabic with a facing translation, and the commentary of Ibn Rajab on report 8 in translation: you summarise each report and outline how the commentator explains the eighth in its setting." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Wording and meaning", ar: "اللفظ والمعنى" }, objectives: ["Distinguish transmission of the wording from transmission of the meaning", "Report the conditions scholars set for transmitting by meaning", "Explain what the phrase 'or as he said' at the end of a report signals"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Long and short versions; one event, several narrators", ar: "الرواية المطولة والمختصرة وتعدد الرواة" }, objectives: ["Compare a long and a short version of one report and list what the short one omits", "Distinguish two versions from one Companion from versions by different Companions", "Describe a difference of wording without deciding which version is original"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reports 4 to 7", ar: "الأحاديث من الرابع إلى السابع" }, objectives: ["Summarise each of the four reports and name its Companion", "State the source al-Nawawi gives for each", "Identify the report that scholars link to the principle of avoiding doubtful matters"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Reports 8 to 10, read with a commentary", ar: "الأحاديث من الثامن إلى العاشر مع الشرح" }, objectives: ["Summarise each of the three reports and name its Companion", "Outline how Ibn Rajab explains report 8 in the setting of public authority and of the verses he cites", "State that no ruling is drawn from a report by a student and that jurists treat the legal questions"] }
+  - n: 5
+    title: { en: "From memory and notebook to book", ar: "من الحفظ والصحيفة إلى الكتاب المصنف" }
+    summary: { en: "The collections on the shelf are the end of a process. You study how reports were kept in the first century, in memory and in private notebooks, and the reports for and against writing. You then follow the two great ways of arranging a book that appeared in the second century: by subject, as in the Muwatta' of Malik, and by Companion, as in the Musnad. This is an outline. The compiling and transmission of each book is studied in HAD202." }
+    outcomes: [HAD101.O3, HAD101.O2]
+    practice_minutes: 80
+    practice: { en: "A timeline from the first notebooks to the six books; sorting eight early works into those arranged by subject and those arranged by Companion; a paragraph on the debate over writing, with each position attributed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Memory and writing in the first century", ar: "الحفظ والكتابة في القرن الأول" }, objectives: ["Report the hadith that discourages and the reports that permit writing, with their collections, and one way scholars reconciled them", "Describe a first-century notebook, with the Sahifa of Hammam b. Munabbih as the example", "Explain how oral and written transmission supported each other"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The first arranged books: the Muwatta' and the musannafs", ar: "أوائل الكتب المبوبة: الموطأ والمصنفات" }, objectives: ["Describe the arrangement and the contents of the Muwatta' of Malik", "Name two early musannaf works with their compilers and death dates", "Explain what these books mix that later Sahih works separate: Prophetic reports, Companions' statements and legal opinion"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The musnad: arrangement by Companion", ar: "المسند: الترتيب على أسماء الصحابة" }, objectives: ["Describe how a musnad is arranged, with the Musnad of Ahmad as the example", "Explain what a musnad makes easy to find and what it makes hard", "Find the reports of a given Companion in a musnad from its table of contents"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The third century and the making of the Sahih", ar: "القرن الثالث وتصنيف الصحيح" }, objectives: ["Explain what was new in a collection limited to sound reports", "Order the compilers of the six books by their death dates", "State which questions about the compiling of these books are left to HAD202"] }
+  - n: 6
+    title: { en: "The six books and their neighbours", ar: "الكتب الستة وما يلحق بها" }
+    summary: { en: "You now learn each of the great Sunni collections as a book with a plan. The two Sahihs are compared in arrangement and habit. The four Sunan are described by what each is known for. You meet the other kinds of collection and the later selections made from them, to which the Forty belongs. A last lesson describes the hadith collections of other Muslim traditions in terms that their own scholars would accept." }
+    outcomes: [HAD101.O3, HAD101.O4]
+    practice_minutes: 80
+    practice: { en: "Matching ten collections to compiler, death date and kind; finding a named chapter in the table of contents of four collections; describing in two sentences each what distinguishes the six books from one another." }
+    primary_source: { en: "The letter of Abu Dawud to the people of Makka describing his Sunan, in translation: you list what he says he included, what he says of weak reports, and how he describes his own aim." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Bukhari and Muslim", ar: "البخاري ومسلم" }, objectives: ["Describe the arrangement of the Sahih of al-Bukhari and the role of its chapter headings", "Describe how Muslim gathers the chains of one report in one place", "Explain the phrase 'agreed upon' and the title 'the two shaykhs'"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The four Sunan", ar: "السنن الأربعة" }, objectives: ["Name the four Sunan with their compilers and death dates", "State what each is known for, such as al-Tirmidhi's remarks on grading and on the practice of jurists", "Summarise what Abu Dawud says of his own book in his letter"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Other kinds of collection, and later selections", ar: "أنواع أخرى من المصنفات والمختارات المتأخرة" }, objectives: ["Define the mu'jam and the mustadrak and name one of each", "Name three later selections, among them Riyad al-salihin and Bulugh al-maram, and say what each was made for", "Explain why a later selection always sends the reader back to its sources"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Collections of other Muslim traditions", ar: "مصنفات الحديث عند المذاهب الإسلامية الأخرى" }, objectives: ["Name the four books of the Twelver Shi'a with their compilers", "Explain how the Twelver tradition understands a report from an Imam", "Name the principal collection of the Ibadi tradition and describe it accurately"] }
+  - n: 7
+    title: { en: "Finding and referencing a report", ar: "العثور على الحديث وتوثيقه" }
+    summary: { en: "A citation that cannot be followed is of no use. You learn the three coordinates of a report, book, chapter and number, why the number alone is the least stable of the three, and which numberings are in circulation for the main collections. You learn the printed tools that find a report from one of its words or from its subject, and how to use an online database without trusting it blindly. Then you trace reports of the Forty to their sources." }
+    outcomes: [HAD101.O4, HAD101.O1, HAD101.O9]
+    practice_minutes: 80
+    practice: { en: "Twenty references to resolve; ten displayed reports to reference in full; six references to convert between two numberings with the table; five reports to find from a single remembered word with the concordance." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Book, chapter, number", ar: "الكتاب والباب والرقم" }, objectives: ["Write a reference that gives the collection, the book, the chapter and the number", "Find a report from such a reference in a printed edition and on the site", "Explain why naming the book and chapter protects a reference against a change of numbering"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Why the numbers differ", ar: "لماذا تختلف الأرقام" }, objectives: ["Explain two causes of differing numbers: whether repeats are counted and how chapters are divided", "Name the numbering of Muhammad Fu'ad 'Abd al-Baqi and one other numbering for each of the two Sahihs", "Convert a reference between two numberings with a table and state which numbering you follow"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Indexes and concordances", ar: "الفهارس والمعاجم المفهرسة" }, objectives: ["Describe how Wensinck's concordance finds a report from one of its words and which nine books it covers", "Describe an index by subject and an index by the opening words of reports", "State three checks to make before relying on an online hadith database"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Locating the reports of the Forty", ar: "تتبع أحاديث الأربعين في مصادرها" }, objectives: ["Find reports 1 to 10 in the collections al-Nawawi names and record a full reference for each", "Note any report that stands in more places than he mentions", "Record one case where the wording in the source differs slightly from the wording in the Forty"] }
+  - n: 8
+    title: { en: "How al-Nawawi cites: reports 11 to 20", ar: "كيف يعزو النووي: الأحاديث من الحادي عشر إلى العشرين" }
+    summary: { en: "Each report in the Forty ends with a short formula: who transmitted it and, for reports outside the two Sahihs, how it is graded. You learn to read these formulas, including the gradings that al-Nawawi quotes from al-Tirmidhi. You read reports 11 to 20, and you check his attributions against the collections themselves, which is the first step of the tracing that HAD301 teaches in full." }
+    outcomes: [HAD101.O5, HAD101.O7, HAD101.O4]
+    practice_minutes: 80
+    practice: { en: "Summary cards for reports 11 to 20; a table of the closing formula of each of the first twenty reports, separated into source and grading; five attributions checked in the named collection with the reference recorded." }
+    primary_source: { en: "Reports 11 to 20 of al-Arba'un al-Nawawiyya, in Arabic with a facing translation: you summarise each, record its closing formula, and verify the attribution of three of them in the collections named." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The closing formula of a report", ar: "عبارة العزو في آخر الحديث" }, objectives: ["Read the formulas 'transmitted by al-Bukhari and Muslim' and 'a good report transmitted by al-Tirmidhi'", "Separate in a formula the statement of source from the statement of grading", "Report what al-Tirmidhi's phrase 'good and sound' is said to mean, noting that scholars explain it in more than one way"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reports 11 to 15", ar: "الأحاديث من الحادي عشر إلى الخامس عشر" }, objectives: ["Summarise each of the five reports and name its Companion", "State the source and any grading that al-Nawawi gives", "Identify which of the five stand in the two Sahihs and which do not"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reports 16 to 20", ar: "الأحاديث من السادس عشر إلى العشرين" }, objectives: ["Summarise each of the five reports and name its Companion", "State the source and any grading that al-Nawawi gives", "Explain why al-Nawawi gives report 19 in a second wording and from where he says he takes it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Checking an attribution", ar: "التحقق من العزو" }, objectives: ["Find a report of the Forty in the collection al-Nawawi names and record its book, chapter and number", "Compare his wording with the wording of the collection", "Record whether the grading he quotes appears in the collection itself"] }
+  - n: 9
+    title: { en: "Reporting a grading", ar: "نقل الحكم على الحديث" }
+    summary: { en: "To call a report sound, good or weak is to pass a judgment that rests on long training. In this programme you never pass it. You report it. You learn who the graders have been, from the compilers themselves to the critics of later centuries and the editors of modern printed editions, why two qualified scholars can grade one report differently, and how to write a sentence that carries a grading with its owner's name. The conditions behind each grade are taught in HAD201." }
+    outcomes: [HAD101.O7, HAD101.O9, HAD101.O1]
+    practice_minutes: 80
+    practice: { en: "Ten gradings to rewrite as attributed sentences with scholar and work named; four reports of the Forty for which two scholars' statements are set side by side and reported without a verdict; six citations from popular sources to assess." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sound, good and weak as judgments made by specialists", ar: "الصحيح والحسن والضعيف أحكام يصدرها أهل الاختصاص" }, objectives: ["Explain that a grade is a scholar's judgment on a particular chain and text", "Distinguish a grade given to one chain from a grade given to a report as a whole", "State why this programme reports gradings and does not make them"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Who graded: compilers, later critics, modern editors", ar: "من الذي حكم: المصنفون والنقاد المتأخرون والمحققون المعاصرون" }, objectives: ["Give an example of a compiler who grades in his own book", "Name three later critics and three modern editors whose gradings are often quoted, with death dates", "Find where a printed edition states the editor's grading of a report"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Why gradings differ: the Forty as a case", ar: "لماذا تختلف الأحكام: الأربعون مثالًا" }, objectives: ["Give three reasons two scholars may grade one report differently", "Report al-Nawawi's grading of three reports of the Forty and what Ibn Rajab says of the same reports", "Present such a difference without resolving it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The attributed grading sentence", ar: "صياغة الحكم المنسوب إلى قائله" }, objectives: ["Write a sentence that reports a grading with the scholar, the work and the place", "Recognise an unattributed grading and say what is missing", "Repair five citations from popular sources so that source and grading can be checked"] }
+  - n: 10
+    title: { en: "Reading with a commentary: reports 21 to 32", ar: "القراءة مع الشرح: الأحاديث من الحادي والعشرين إلى الثاني والثلاثين" }
+    summary: { en: "A report is rarely read alone. You learn what a hadith commentary does and in what order, with the commentary of Ibn Rajab on the Forty as the model: it sources the report, weighs its chain, explains its words, and only then draws lessons. You read reports 21 to 32, and you follow Ibn Rajab through one report from beginning to end, the short report on harm that jurists turned into a maxim." }
+    outcomes: [HAD101.O5, HAD101.O8, HAD101.O7]
+    practice_minutes: 80
+    practice: { en: "Summary cards for reports 21 to 32; a page of commentary divided and labelled as sourcing, chain and grading, wording, and lessons; an outline of Ibn Rajab's treatment of report 32 in ten points." }
+    primary_source: { en: "Reports 21 to 32 of al-Arba'un al-Nawawiyya, in Arabic with a facing translation, and the commentary of Ibn Rajab on report 32 in translation: you divide the commentary into its parts and outline each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a hadith commentary does", ar: "ماذا يصنع شرح الحديث" }, objectives: ["List the usual parts of a commentary on a report in order", "Describe Ibn Rajab's commentary and how he extended the Forty to fifty", "Label the parts of a displayed page of commentary"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reports 21 to 26", ar: "الأحاديث من الحادي والعشرين إلى السادس والعشرين" }, objectives: ["Summarise each of the six reports and name its Companion", "State the source al-Nawawi gives for each", "Identify the hadith qudsi among them and restate its opening"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reports 27 to 32", ar: "الأحاديث من السابع والعشرين إلى الثاني والثلاثين" }, objectives: ["Summarise each of the six reports and name its Companion", "State the source and any grading that al-Nawawi gives", "Note which of the six are transmitted outside the two Sahihs"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Ibn Rajab on one report, from beginning to end", ar: "ابن رجب في شرح حديث واحد من أوله إلى آخره" }, objectives: ["Outline what Ibn Rajab says of the sources and chains of report 32", "Summarise his explanation of its two key words", "State how jurists made the report a legal maxim, and that the maxims are studied in USL302"] }
+  - n: 11
+    title: { en: "Comparing versions: reports 33 to 42", ar: "المقارنة بين الروايات: الأحاديث من الثالث والثلاثين إلى الثاني والأربعين" }
+    summary: { en: "You finish reading the Forty and turn to the skill of the assignment. A well-known report usually stands in more than one collection, through more than one chain, in slightly different words. You take the hadith of Jibril, which you have known since ISL101, and compare the version of 'Umar with the version of Abu Hurayra. In the lab you work a full documented comparison: references, chain diagrams, aligned texts and reported gradings." }
+    outcomes: [HAD101.O5, HAD101.O6, HAD101.O4, HAD101.O7]
+    practice_minutes: 80
+    practice: { en: "Summary cards for reports 33 to 42; chain diagrams for two versions of one report; an alignment table of the two texts with every difference classified; a list of what each version contains that the other lacks." }
+    primary_source: { en: "Reports 33 to 42 of al-Arba'un al-Nawawiyya, in Arabic with a facing translation, and the hadith of Jibril as narrated from 'Umar in the Sahih of Muslim and from Abu Hurayra in the Sahih of al-Bukhari: you draw both chains and align both texts." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Reports 33 to 37", ar: "الأحاديث من الثالث والثلاثين إلى السابع والثلاثين" }, objectives: ["Summarise each of the five reports and name its Companion", "State the source and any grading that al-Nawawi gives", "Outline how commentators explain the degrees named in report 34 and to whom each applies"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reports 38 to 42", ar: "الأحاديث من الثامن والثلاثين إلى الثاني والأربعين" }, objectives: ["Summarise each of the five reports and name its Companion", "State the source and any grading that al-Nawawi gives", "Report what Ibn Rajab says of the grading of report 41"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "One report in two collections", ar: "حديث واحد في كتابين" }, objectives: ["Give full references for the hadith of Jibril from 'Umar and from Abu Hurayra", "List three differences between the two versions in content or order", "Explain how a commentator accounts for two versions of one event"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "A documented comparison, worked through", ar: "مقارنة موثقة: مثال تطبيقي" }, objectives: ["Draw the chains of both versions and mark where they are independent", "Align the two texts and classify each difference", "Record the gradings that named scholars give, with their sources"] }
+  - n: 12
+    title: { en: "The Forty as a whole, the comparison and review", ar: "الأربعون جملةً والمقارنة والمراجعة" }
+    summary: { en: "With all forty-two reports read, you look at the collection as a whole: its themes, the old statements about the few reports on which the religion turns, and the place of the book in teaching. You apply the course to a citation of the kind met every day. Then you draft your documented comparison and review the course, from the definition of a report to the reporting of a grade." }
+    outcomes: [HAD101.O5, HAD101.O9, HAD101.O1, HAD101.O3, HAD101.O2]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: terms, collections and compilers, the forty-two reports with narrator and source, and the forms of reference; a checklist review of the draft comparison for references, diagrams and attribution." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Forty as a whole: themes and standing", ar: "الأربعون جملة: موضوعاتها ومكانتها" }, objectives: ["Group the forty-two reports under five or six themes", "Report the statements, quoted by Ibn Rajab, of earlier scholars on the few reports on which the religion turns", "Explain how the law and ethics courses of the programme draw on these reports"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Checking a citation in the wild", ar: "فحص عزو متداول" }, objectives: ["Trace a hadith quoted without reference to a collection, or establish that you cannot", "Assess whether the citation is complete and whether its grading is attributed", "Rewrite the citation so that a reader can check it"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Drafting the documented comparison", ar: "إعداد المقارنة الموثقة" }, objectives: ["Choose a report from the list and locate two versions with full references", "Draft the two chain diagrams and the alignment table", "Collect the gradings of named scholars with their sources"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the collections, their compilers and their arrangement without notes", "Give the narrator and source of any report of the Forty from its opening words", "State what HAD201 will add: the conditions of each grade and the kinds of break in a chain"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya. English: An-Nawawi's Forty Hadith, trans. Ezzeddin Ibrahim and Denys Johnson-Davies (Damascus: The Holy Koran Publishing House, 1976).", note: { en: "The backbone of the course, read in full in Arabic with a facing translation of our own across modules 2, 4, 8, 10 and 11." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih.", note: { en: "The reports of the Forty that al-Nawawi takes from it are shown with their full chains. Its arrangement is studied in module 6." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Muslim b. al-Hajjaj (d. 261/875), Sahih Muslim, with the compiler's introduction.", note: { en: "The introduction holds the early statements on the chain read in module 3. The hadith of Jibril is compared from it in module 11." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn Rajab al-Hanbali (d. 795/1393), Jami' al-'ulum wa-l-hikam.", note: { en: "The fullest classical commentary on the Forty, extended to fifty reports. Its treatment of reports 8 and 32 is read in translation in modules 4 and 10." } }
+  - { id: r5, kind: primary, access: library, cite: "Malik b. Anas (d. 179/795), al-Muwatta'.", note: { en: "The earliest arranged book to survive whole in several transmissions. Described in module 5." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Tirmidhi (d. 279/892), al-Jami', known as Sunan al-Tirmidhi.", note: { en: "The source of several reports of the Forty and of the gradings al-Nawawi quotes. Studied in modules 6 and 8." } }
+  - { id: r7, kind: primary, access: library, cite: "Abu Dawud al-Sijistani (d. 275/889), Sunan, and his Risala ila ahl Makka fi wasf sunanih.", note: { en: "The letter in which a compiler describes his own book, read in translation in module 6." } }
+  - { id: r8, kind: primary, access: library, cite: "Ahmad b. Hanbal (d. 241/855), al-Musnad.", note: { en: "The great collection arranged by Companion, used in module 5 as the example of its kind." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Shafi'i (d. 204/820), al-Risala. English: The Epistle on Legal Theory, ed. and trans. Joseph E. Lowry (New York University Press, 2013).", note: { en: "The classic argument for the authority of the Sunna, read in short passages in module 1. The work as a whole belongs to the legal theory courses." } }
+  - { id: r10, kind: primary, access: library, cite: "al-Nawawi (d. 676/1277), Riyad al-salihin, and Ibn Hajar al-'Asqalani (d. 852/1449), Bulugh al-maram min adillat al-ahkam.", note: { en: "Two later selections, one for conduct and one for the evidence of law. Named in module 6; the first is read in ETH101." } }
+  - { id: r11, kind: primary, access: library, cite: "al-Kulayni (d. 329/941), al-Kafi.", note: { en: "The first of the four books of the Twelver Shi'a. Named in module 6 so that the collections of that tradition are described accurately." } }
+  - { id: r12, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Hadith: Muhammad's Legacy in the Medieval and Modern World, 2nd ed. (London: Oneworld, 2017).", note: { en: "The best single introduction in English to the collections, the criticism of reports and the modern debates. Read chapters 1 to 3 beside modules 1 to 6." } }
+  - { id: r13, kind: secondary, access: library, cite: "Muhammad Zubayr Siddiqi, Hadith Literature: Its Origin, Development and Special Features, ed. Abdal Hakim Murad (Cambridge: Islamic Texts Society, 1993).", note: { en: "A survey of the collections and their compilers. Further reading for modules 5 and 6." } }
+  - { id: r14, kind: secondary, access: library, cite: "Muhammad Mustafa Azami, Studies in Hadith Methodology and Literature (Indianapolis: American Trust Publications, 1977).", note: { en: "A short account of early writing, the chain and the main books by a specialist in early hadith manuscripts. Further reading for modules 3 and 5." } }
+  - { id: r15, kind: secondary, access: library, cite: "Mohammad Hashim Kamali, A Textbook of Hadith Studies: Authenticity, Compilation, Classification and Criticism of Hadith (Leicester: The Islamic Foundation, 2005).", note: { en: "A textbook that covers the ground of this course and of HAD201 in outline." } }
+  - { id: r16, kind: secondary, access: library, cite: "Harald Motzki (ed.), Hadith: Origins and Developments (Aldershot: Ashgate, 2004).", note: { en: "A collection of academic articles on the early history of hadith. Demanding; the debates it documents are treated in HAD401." } }
+  - { id: r17, kind: reference, access: library, cite: "A. J. Wensinck and others, Concordance et indices de la tradition musulmane, 8 vols (Leiden: Brill, 1936 to 1988).", note: { en: "The concordance of the words of nine collections, described in module 7. Its Arabic title is al-Mu'jam al-mufahras li-alfaz al-hadith al-nabawi." } }
+  - { id: r18, kind: reference, access: library, cite: "A. J. Wensinck, A Handbook of Early Muhammadan Tradition, Alphabetically Arranged (Leiden: Brill, 1927).", note: { en: "An index of the same collections by subject, in English. Described in module 7; its Arabic version is known as Miftah kunuz al-sunna." } }
+  - { id: r19, kind: reference, access: library, cite: "Muhammad Fu'ad 'Abd al-Baqi, al-Lu'lu' wa-l-marjan fima ittafaqa 'alayhi al-shaykhan.", note: { en: "A collection of the reports found in both Sahihs. Useful for checking the formula 'agreed upon' in module 8." } }
+terms:
+  - { term: sunna, ar: السنة, gloss: { en: "The established way of the Prophet: his words, acts and approvals." } }
+  - { term: hadith, ar: الحديث, gloss: { en: "A report of a saying, act, approval or description, with a chain and a text." } }
+  - { term: khabar, ar: الخبر, gloss: { en: "A report; used by some as a synonym of hadith and by others more widely." } }
+  - { term: athar, ar: الأثر, gloss: { en: "A transmitted statement, often of a Companion or Successor." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "The chain of transmitters that leads to the text; also called the sanad." } }
+  - { term: matn, ar: المتن, gloss: { en: "The text of a report: what the chain leads to." } }
+  - { term: rawi, ar: الراوي, gloss: { en: "A narrator: one link in a chain." } }
+  - { term: musannif, ar: المصنف, gloss: { en: "The compiler of a collection, who stands at the near end of the chain." } }
+  - { term: sahabi, ar: الصحابي, gloss: { en: "A Companion: one who met the Prophet as a believer and died as one." } }
+  - { term: tabi'i, ar: التابعي, gloss: { en: "A Successor: one who met a Companion." } }
+  - { term: tabaqa, ar: الطبقة, gloss: { en: "A generation of transmitters close in age and teachers." } }
+  - { term: hadith qudsi, ar: الحديث القدسي, gloss: { en: "A report in which the Prophet relates words from God that are not part of the Qur'an." } }
+  - { term: marfu', ar: المرفوع, gloss: { en: "Raised: a report attributed to the Prophet himself." } }
+  - { term: mawquf, ar: الموقوف, gloss: { en: "Stopped: a report attributed to a Companion." } }
+  - { term: lafz, ar: اللفظ, gloss: { en: "The exact wording of a report." } }
+  - { term: riwaya bi-l-ma'na, ar: الرواية بالمعنى, gloss: { en: "Transmitting the sense of a report in other words." } }
+  - { term: tariq, ar: الطريق, gloss: { en: "A route: one chain by which a report is transmitted." } }
+  - { term: haddathana, ar: حدثنا, gloss: { en: "'He told us': a word of transmission that states direct hearing." } }
+  - { term: "'an", ar: عن, gloss: { en: "'From': a word of transmission that does not state how the report was received." } }
+  - { term: sahifa, ar: الصحيفة, gloss: { en: "A private notebook of reports from the first century." } }
+  - { term: al-kutub al-sitta, ar: الكتب الستة, gloss: { en: "The six books: the two Sahihs and the four Sunan." } }
+  - { term: jami', ar: الجامع, gloss: { en: "A comprehensive collection covering every subject, such as the two Sahihs." } }
+  - { term: sunan, ar: السنن, gloss: { en: "A collection arranged by the chapters of law." } }
+  - { term: musnad, ar: المسند, gloss: { en: "A collection arranged by the Companion who narrates." } }
+  - { term: muwatta', ar: الموطأ, gloss: { en: "The 'well-trodden path': the title of Malik's book of reports and legal practice." } }
+  - { term: musannaf, ar: المصنف المبوب, gloss: { en: "An early collection by subject that includes Companions' statements." } }
+  - { term: mu'jam, ar: المعجم, gloss: { en: "A collection arranged by the names of the compiler's teachers or of Companions." } }
+  - { term: mustadrak, ar: المستدرك, gloss: { en: "A supplement that adds reports said to meet an earlier compiler's conditions." } }
+  - { term: arba'un, ar: الأربعون, gloss: { en: "A 'forty': a short selection of about forty reports." } }
+  - { term: kitab, ar: الكتاب, gloss: { en: "A 'book': a main division of a collection." } }
+  - { term: bab, ar: الباب, gloss: { en: "A chapter within a book of a collection." } }
+  - { term: tarjama, ar: الترجمة, gloss: { en: "A chapter heading, which in al-Bukhari often states a view." } }
+  - { term: al-shaykhan, ar: الشيخان, gloss: { en: "The two shaykhs: al-Bukhari and Muslim." } }
+  - { term: muttafaq 'alayh, ar: متفق عليه, gloss: { en: "Agreed upon: transmitted by both al-Bukhari and Muslim." } }
+  - { term: sahih, ar: الصحيح, gloss: { en: "Sound: the highest grade a scholar gives a report." } }
+  - { term: hasan, ar: الحسن, gloss: { en: "Good: a grade below sound that is still accepted." } }
+  - { term: da'if, ar: الضعيف, gloss: { en: "Weak: a grade given to a report that falls short of acceptance." } }
+  - { term: takhrij, ar: التخريج, gloss: { en: "Stating where a report is found; in full, tracing it through the sources." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary on a report or a collection." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms, collections and the reports read so far, and closes with reports to mark, reference or summarise, each with feedback. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different reports." }
+  authentic:
+    title: { en: "A documented comparison of one report in two collections" }
+    minutes: 300
+    brief: { en: "Choose from the list provided a report of the Forty that is transmitted in at least two collections or from two Companions. Document a comparison in six parts. One: the text of each version in translation, with the Arabic shown by the site. Two: a full reference for each by collection, book, chapter and number, with the numbering you follow stated. Three: a diagram of each chain from the compiler to the Prophet, with the point marked where the chains meet or a note that they do not. Four: a table that aligns the two texts and classifies every difference as wording, order, addition or abridgement. Five: the gradings that at least two named scholars give, each with its source. Six: 600 to 800 words that describe what the comparison shows and what it does not. You do not grade the report or prefer one version; you report." }
+    rubric:
+      - { criterion: "Location and reference", levels: ["Versions are not found or references cannot be followed", "Versions are found; references lack book, chapter or the numbering used", "Both versions are referenced in full with the numbering stated", "As before, and a second numbering is given or a further place of the report is noted"] }
+      - { criterion: "Chain and text", levels: ["Chain and text are not separated", "They are separated; the diagrams have gaps or confuse persons", "Both chains are drawn correctly and their meeting point is identified", "As before, with each person placed as Companion, Successor or later"] }
+      - { criterion: "Comparison of wording", levels: ["The versions are summarised without comparison", "Some differences are listed without classification", "Every difference is listed in an aligned table and classified", "As before, and the written account says what the differences do and do not affect"] }
+      - { criterion: "Reporting of gradings", levels: ["The learner grades the report, or gives a grade with no source", "A grading is reported loosely, without the work or place", "At least two gradings are reported with scholar, work and place", "As before, and any difference between them is presented without a verdict"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of terms, collections and the reports of the Forty; practical tasks on unseen reports, namely marking chain and text, drawing a chain, writing and resolving references and repairing a faulty citation; and a short documented comparison of two displayed versions of one report. It is not timed. It can be retaken after review, with different reports." }
+    blueprint:
+      - { outcome: HAD101.O1, weight: 20, demand: apply }
+      - { outcome: HAD101.O2, weight: 10, demand: understand }
+      - { outcome: HAD101.O3, weight: 10, demand: remember }
+      - { outcome: HAD101.O4, weight: 15, demand: apply }
+      - { outcome: HAD101.O5, weight: 10, demand: understand }
+      - { outcome: HAD101.O6, weight: 15, demand: analyze }
+      - { outcome: HAD101.O7, weight: 10, demand: apply }
+      - { outcome: HAD101.O8, weight: 5, demand: analyze }
+      - { outcome: HAD101.O9, weight: 5, demand: evaluate }
+labs: [hadith-chain-explorer, source-comparison]
+scope_notes:
+  en: >-
+    This course teaches how to read, find, cite and compare reports and how to report a grading in the name of
+    the scholar who made it. The learner grades no report, assesses no narrator and prefers no version on his or
+    her own authority; the conditions of each grade are HAD201 and the study of narrators is HAD202. No ruling
+    is drawn from a report, and reports whose wording is open to misuse are read with their classical
+    commentary. The collections of other Muslim traditions are described in their own terms. Modern academic
+    debates about the origins of hadith are named and left to HAD401.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

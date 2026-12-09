@@ -40,6 +40,15 @@
       "port": 4330
     },
     {
+      "name": "university",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "university/tools/serve.mjs",
+        "4340"
+      ],
+      "port": 4340
+    },
+    {
       "name": "gaming-dev-lan",
       "runtimeExecutable": "node",
       "runtimeArgs": [

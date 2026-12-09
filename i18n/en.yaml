@@ -13324,3 +13324,13 @@ dive:
   lede: "Discover a world of Islamic history beneath the surface."
   go: "Start your dive"
   note: "An early preview: parts are unfinished. It opens on dive.islam.museum and needs a recent desktop browser with WebGPU, such as Chrome or Edge."
+
+# The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
+# open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are
+# read by the landing page only.
+university:
+  eyebrow: "Free · Open · At your own pace"
+  title: "Learn as a university student"
+  lede: "Courses in order, sources you can check, practice that stays with you. No fees, no account."
+  go: "Enter the university"
+  note: "An independent open-learning programme of islam.museum. It grants no degree or academic credit."

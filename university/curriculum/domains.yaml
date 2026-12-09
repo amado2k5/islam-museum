@@ -1,0 +1,63 @@
+# The twenty subject domains. They are divisions of the catalogue, not faculties, departments or staff.
+# A course names one primary domain (and may name others); a domain page lists only courses that exist.
+domains:
+  - id: quran
+    title: { en: Qur'anic Studies, ar: الدراسات القرآنية }
+    scope: { en: "The text of the Qur'an, its structure and recitation traditions, the sciences of the Qur'an, and the commentary tradition and its methods." }
+  - id: hadith
+    title: { en: Hadith and Prophetic Sciences, ar: الحديث وعلومه }
+    scope: { en: "The Sunna and its collections, chains and texts, the terminology of hadith, narrator studies, tracing reports and comparing variants." }
+  - id: fiqh
+    title: { en: Jurisprudence, ar: الفقه }
+    scope: { en: "The law of worship, transactions, family and inheritance as the four Sunni schools set it out, with their history and disagreements. Study, not rulings." }
+  - id: usul
+    title: { en: Usul and Maqasid, ar: أصول الفقه والمقاصد }
+    scope: { en: "The theory of legal evidence and interpretation, legal maxims, the purposes of the law, and the causes of juristic disagreement." }
+  - id: theology
+    title: { en: Theology, ar: العقيدة وعلم الكلام }
+    scope: { en: "Creed and its terminology, the Athari, Ash'ari and Maturidi traditions, the history of theological debate, and kalam arguments." }
+  - id: ethics
+    title: { en: Ethics and Spirituality, ar: الأخلاق والتزكية }
+    scope: { en: "Character, the literature of spiritual discipline, virtue and conduct, and ethical reasoning on contemporary questions. Nobody's piety is graded." }
+  - id: arabic
+    title: { en: Arabic and Literature, ar: العربية وآدابها }
+    scope: { en: "Script and sound, grammar and morphology, rhetoric, classical prose and poetry, and translation." }
+  - id: sira
+    title: { en: Seerah, ar: السيرة النبوية }
+    scope: { en: "The Prophetic biography: its sources, Arabia before Islam, the Makkan and Madinan periods and the early community." }
+  - id: history
+    title: { en: History and Civilization, ar: التاريخ والحضارة }
+    scope: { en: "The caliphates and regional histories, medieval societies and exchange, the transmission of learning, and global comparison." }
+  - id: science
+    title: { en: Science and Technology Heritage, ar: تراث العلوم والتقنية }
+    scope: { en: "Mathematics, astronomy, optics, medicine and engineering in Islamic civilization, reproduced from the documented methods." }
+  - id: arts
+    title: { en: Arts and Architecture, ar: الفنون والعمارة }
+    scope: { en: "Objects, buildings, calligraphy, geometry, regional styles and patronage, read as evidence." }
+  - id: philosophy
+    title: { en: Philosophy and Logic, ar: الفلسفة والمنطق }
+    scope: { en: "Argument and inference, the logic taught in the schools, the philosophers and their critics, and theories of knowledge." }
+  - id: sociology
+    title: { en: Sociology and Community Studies, ar: علم الاجتماع ودراسات المجتمع }
+    scope: { en: "Muslim societies past and present, institutions, migration and diaspora, and the reading of social data." }
+  - id: psychology
+    title: { en: Psychology and Chaplaincy Studies, ar: علم النفس ودراسات الرعاية الروحية }
+    scope: { en: "The classical literature on the soul and its care, and the study of pastoral work. A field of study here, never a professional training." }
+  - id: economics
+    title: { en: Economics and Finance, ar: الاقتصاد والمالية }
+    scope: { en: "Economic thought, markets and the hisba, the waqf, and the study of Islamic finance. No investment advice." }
+  - id: comparative-religion
+    title: { en: Comparative Religion, ar: مقارنة الأديان }
+    scope: { en: "Other religious traditions described accurately in their own terms, and the history of Muslim writing about them." }
+  - id: education
+    title: { en: Education and Teaching, ar: التربية والتعليم }
+    scope: { en: "The history of Islamic education, the adab of learning, and the design of lessons, assessment and communication." }
+  - id: manuscripts
+    title: { en: Manuscripts and Preservation, ar: المخطوطات وحفظها }
+    scope: { en: "Palaeography, codicology, cataloguing, transcription, digital editions and the care of collections." }
+  - id: research
+    title: { en: Research and Computational Islamic Studies, ar: البحث والدراسات الإسلامية الحاسوبية }
+    scope: { en: "Study skills, source criticism, historiography, quantitative and computational methods, research ethics and the capstone." }
+  - id: contemporary
+    title: { en: Contemporary Islam and Global Challenges, ar: الإسلام المعاصر والتحديات العالمية }
+    scope: { en: "Present-day debates in Islamic studies, set out with attribution and with their uncertainties stated." }

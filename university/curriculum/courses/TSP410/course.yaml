@@ -1,0 +1,282 @@
+id: TSP410
+kind: elective
+track: theology-intellectual-history
+elective_index: 1
+title:
+  en: "Classical creed texts"
+  ar: "متون العقيدة التراثية"
+short:
+  en: "The short texts in which each tradition stated its creed, read in Arabic with their commentaries and compared clause by clause without ranking."
+  ar: "المتون التي صاغ بها كل مذهب عقيدته، تُقرأ بالعربية مع شروحها وتُقارَن عبارةً عبارة من غير ترجيح."
+domain: theology
+domains: [theology, history]
+year: 4
+semester: 8
+hours: 80
+requires: [THE201, THE401]
+concurrent: []
+description:
+  en: >-
+    For a thousand years Muslims have learned their creed from short texts made to be memorised and explained:
+    a page of prose, a poem of a hundred lines, a commentary, a gloss. THE101 and THE201 read four of them. This
+    course reads the genre across its whole range. You begin with the earliest statements attributed to Abu Hanifa
+    and Ahmad b. Hanbal and the traditionist creeds of the third and fourth centuries, and see one text, the
+    creed of al-Tahawi, read by three commentators of different outlook. You then read the teaching texts of each
+    Sunni tradition in turn: for the Ash'aris, al-Ash'ari, al-Ghazali, the series of al-Sanusi, the Jawhara and
+    the Kharida; for the Maturidis, Bad' al-amali and al-Sabuni; for the Atharis, Ibn Qudama, Ibn Taymiyya and
+    al-Saffarini. You compare how they word the same articles, using the lists of differences that classical
+    scholars themselves drew up, and you read Mu'tazili, Twelver, Zaydi and Ibadi creeds in their own words. The
+    course also teaches how questions of attribution and edition are argued. Every position is stated as its
+    holders would state it, and none is ranked.
+why:
+  en: >-
+    The later electives of this track reconstruct kalam arguments, study philosophy and epistemology, and write
+    modern intellectual history. All three assume that the learner knows what each tradition actually professed,
+    in its own wording and from its own teaching texts, and can find a clause in its book.
+outcomes:
+  - { id: TSP410.O1, level: remember, text: { en: "Recall the principal creed texts of the Athari, Ash'ari and Maturidi traditions and of the other traditions studied, with authors, death dates and main commentaries." } }
+  - { id: TSP410.O2, level: apply, text: { en: "Read a creed text and a passage of its commentary in Arabic and explain what each clause affirms, what it denies and whom it answers." } }
+  - { id: TSP410.O3, level: understand, text: { en: "Explain how the creed genre works through prose text, verse, commentary and gloss, and how each tradition states its own method." } }
+  - { id: TSP410.O4, level: analyze, text: { en: "Compare how texts of different traditions word the same article and sort the differences as agreement, difference of wording or difference of substance, as the classical lists do." } }
+  - { id: TSP410.O5, level: analyze, text: { en: "Analyse how commentators of different outlook read the same clause of one base text." } }
+  - { id: TSP410.O6, level: evaluate, text: { en: "Assess a claim about the attribution of a creed text or the reliability of an edition from the evidence and the published scholarship." } }
+  - { id: TSP410.O7, level: understand, text: { en: "State the creed of the Mu'tazili, Twelver, Zaydi and Ibadi traditions from their own texts in words their holders would accept." } }
+  - { id: TSP410.O8, level: create, text: { en: "Produce a comparative study of one article across four creed texts that attributes every position fairly and ranks none." } }
+modules:
+  - n: 1
+    title: { en: "The creed text as a genre", ar: "متن العقيدة فنًّا من فنون التأليف" }
+    summary: { en: "What a creed text is and what it is for. It teaches the young, marks a community's position on disputed points, and gives a commentator a frame. You learn the names the genre goes by, its forms in prose and verse, and the layers of commentary and gloss. A common method for the course is set: for every clause, ask what it affirms, what it denies, whom it answers and which text it echoes. You then draw the map of texts by tradition and century." }
+    outcomes: [TSP410.O1, TSP410.O3]
+    practice_minutes: 60
+    practice: { en: "Place twenty-five creed texts on a chart by tradition and century; apply the four questions to ten clauses of the creed of al-Tahawi, which you know from THE101; sort eight titles by the name each gives the subject." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "What a creed text is for", ar: "وظيفة متن العقيدة" }, objectives: ["State three purposes a creed text serves", "Distinguish a creed text from a work of kalam and from a heresiography", "Explain the names under which the subject is treated: creed, foundations of religion, the sunna, the greater understanding"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Prose, verse, commentary and gloss", ar: "النثر والنظم والشرح والحاشية" }, objectives: ["Describe the forms of creed text with an example of each", "Explain why creeds were versified", "Describe what a commentary and a gloss each add"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Four questions for every clause", ar: "أربعة أسئلة لكل عبارة" }, objectives: ["Ask of a clause what it affirms, what it denies, whom it answers and what text it echoes", "Apply the four questions to five clauses", "Explain why a clause that looks obvious often marks an old dispute"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "A map of the texts", ar: "خريطة المتون" }, objectives: ["Place the main creed texts on a chart by tradition and century", "Mark the texts on which the great commentaries were written", "Identify the texts already read in THE101 and THE201"] }
+  - n: 2
+    title: { en: "The earliest Sunni statements", ar: "أقدم النصوص السنية" }
+    summary: { en: "Two groups of short texts are attributed to founders of schools: al-Fiqh al-akbar and related texts to Abu Hanifa, and Usul al-sunna and other creeds to Ahmad b. Hanbal. You read from both. You also meet the question of attribution: the schools transmit these texts from their founders through named students, while Wensinck and later academic scholars have dated some of them later on internal grounds. You learn how such a question is argued and how to state each view fairly." }
+    outcomes: [TSP410.O2, TSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Apply the four questions to ten clauses of al-Fiqh al-akbar and ten of Usul al-sunna; set out the case for and against the early date of al-Fiqh al-akbar in a table with the kind of evidence each side uses; list the transmitters named for each text." }
+    primary_source: { en: "al-Fiqh al-akbar attributed to Abu Hanifa, the opening articles, and Usul al-sunna attributed to Ahmad b. Hanbal in the transmission of 'Abdus b. Malik: read in Arabic, clause by clause." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The texts attributed to Abu Hanifa", ar: "النصوص المنسوبة إلى أبي حنيفة" }, objectives: ["Name the five short texts transmitted under Abu Hanifa's name", "State the transmission the Hanafi tradition gives for al-Fiqh al-akbar", "State Wensinck's distinction of two texts of that name and his dating"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Fiqh al-akbar", ar: "الفقه الأكبر" }, objectives: ["Read the opening articles in Arabic", "Apply the four questions to each", "Note what 'Ali al-Qari's commentary says of two disputed clauses"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Usul al-sunna attributed to Ahmad", ar: "أصول السنة المنسوب إلى أحمد" }, objectives: ["Read the text in Arabic", "List the articles it treats and the order in which it treats them", "Identify how it defines holding to the sunna"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "How attribution is argued", ar: "كيف يُبحث في نسبة النص" }, objectives: ["List the kinds of evidence used: chains of transmission, manuscripts, citations and internal content", "State the traditional and the academic view of one text in terms each side would accept", "Say what would count as evidence capable of changing either view"] }
+  - n: 3
+    title: { en: "Traditionist creeds of the third and fourth centuries", ar: "عقائد أهل الحديث في القرنين الثالث والرابع" }
+    summary: { en: "After the trial over the createdness of the Qur'an, scholars of hadith wrote short statements of what the people of the sunna hold. You survey the literature, including al-Muzani, the two Razis, al-Tabari and the large compilations of al-Ajurri and al-Lalaka'i, and read al-Tabari's Sarih al-sunna and the creed that Ibn Abi Zayd of Qayrawan placed at the head of his Maliki primer. You then list the clauses these texts share and the formulas they repeat." }
+    outcomes: [TSP410.O1, TSP410.O2, TSP410.O4]
+    practice_minutes: 60
+    practice: { en: "Tabulate the articles treated in three traditionist creeds and mark the clauses shared by all; apply the four questions to ten clauses of Ibn Abi Zayd's creed; list six recurring formulas with the dispute each answers." }
+    primary_source: { en: "al-Tabari, Sarih al-sunna, and Ibn Abi Zayd al-Qayrawani, the creed that opens his Risala: read in Arabic, listing the articles of each and comparing their wording on the Qur'an, the vision and the divine decree." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The books of the sunna", ar: "كتب السنة والاعتقاد" }, objectives: ["Name eight traditionist creeds or compilations with authors and death dates", "Explain how the trial over the Qur'an shaped their concerns", "Describe how al-Lalaka'i's compilation preserves earlier creeds"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Tabari's Sarih al-sunna", ar: "صريح السنة للطبري" }, objectives: ["Read the text in Arabic", "List the articles in the order he gives them", "Explain his statement on the utterance of the Qur'an and why the question was live"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The creed of Ibn Abi Zayd", ar: "عقيدة ابن أبي زيد القيرواني" }, objectives: ["Read the creed in Arabic", "Apply the four questions to ten clauses", "Note the clause on which later commentators of different outlook wrote at length"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Shared clauses and recurring formulas", ar: "العبارات المشتركة والصيغ المتكررة" }, objectives: ["Tabulate the articles of three creeds side by side", "Identify six formulas repeated across them", "State the dispute each formula answers"] }
+  - n: 4
+    title: { en: "One text, three readings: the creed of al-Tahawi and its commentators", ar: "متن واحد وثلاث قراءات: العقيدة الطحاوية وشروحها" }
+    summary: { en: "The creed of al-Tahawi is accepted across the Sunni traditions, and that is why its commentaries are so instructive. al-Babarti reads it as a Hanafi of Maturidi outlook; Ibn Abi al-'Izz, also a Hanafi, reads it with the help of Ibn Taymiyya; al-Maydani returns to the Maturidi reading in the nineteenth century. You read two of them on the same clauses and learn to describe how a commentator's commitments shape what he finds in a shared text, without judging between them." }
+    outcomes: [TSP410.O2, TSP410.O5]
+    practice_minutes: 60
+    practice: { en: "For three clauses of the creed, set out in parallel columns what al-Babarti and Ibn Abi al-'Izz each say; mark where they agree, where they differ in emphasis and where they differ in substance; write 200 words describing each commentator's approach in terms he would accept." }
+    primary_source: { en: "al-Tahawi's creed with the commentaries of al-Babarti and Ibn Abi al-'Izz on the clauses about the divine attributes and about faith: read in Arabic, in parallel." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The text and its commentators", ar: "المتن وشُرّاحه" }, objectives: ["Recall the plan of the creed from THE101", "Name five commentators with death dates and outlook", "Explain why a text accepted by all invites differing commentaries"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Babarti on two clauses", ar: "البابرتي في عبارتين" }, objectives: ["Read his commentary on the two clauses in Arabic", "State how he explains each clause", "Identify the earlier Hanafi authorities he cites"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn Abi al-'Izz on the same clauses", ar: "ابن أبي العزّ في العبارتين نفسيهما" }, objectives: ["Read his commentary on the same clauses in Arabic", "State how he explains each clause", "Identify where he draws on Ibn Taymiyya and where he takes issue with the theologians"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Describing two readings without judging", ar: "وصف القراءتين من غير حكم" }, objectives: ["Set the two readings in parallel on each clause", "Classify each difference as of emphasis or of substance", "Describe each commentator's approach in terms he would accept"] }
+  - n: 5
+    title: { en: "Ash'ari texts I: from al-Ash'ari to al-Ghazali", ar: "متون الأشاعرة: من الأشعري إلى الغزالي" }
+    summary: { en: "al-Ash'ari left a statement of what the people of hadith hold, to which he says he adheres, and the Ibana, whose text and place in his thought later scholars and modern editors have discussed. You read his statement, then al-Ghazali's creed from the second book of the Ihya', written for memorisation before any proof. You study how al-Juwayni's late creed speaks of leaving the meaning of difficult texts to God, and the two ways the school recognises for such texts." }
+    outcomes: [TSP410.O1, TSP410.O2, TSP410.O3]
+    practice_minutes: 60
+    practice: { en: "Apply the four questions to fifteen clauses of al-Ghazali's creed; compare al-Ash'ari's statement of the creed of the people of hadith with the traditionist creeds of module 3 and list the common clauses; define the two ways of treating difficult texts with a source for each." }
+    primary_source: { en: "al-Ash'ari, the statement of the creed of the people of hadith and the sunna in Maqalat al-islamiyyin and al-Ibana, and al-Ghazali, Qawa'id al-'aqa'id, the opening creed: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Ash'ari's works and the question of the Ibana", ar: "مؤلفات الأشعري ومسألة كتاب الإبانة" }, objectives: ["Name al-Ash'ari's surviving works and what each is", "State the questions raised about the text of the Ibana and its relation to his other works", "State how Ash'ari and Athari writers have each read the book"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Ash'ari's statement of the creed", ar: "حكاية الأشعري لمذهب أهل الحديث والسنة" }, objectives: ["Read the statement in Arabic", "List its articles in the order he gives them", "Compare six of its clauses with the traditionist creeds already read"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Ghazali's creed in the Ihya'", ar: "عقيدة الغزالي في قواعد العقائد" }, objectives: ["Read the opening creed in Arabic", "Outline its order: the essence, the attributes, the acts and what is known by report", "Explain why he wants it learned before its proofs"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Two ways with difficult texts", ar: "مسلكا التفويض والتأويل" }, objectives: ["Define leaving the meaning to God and figurative interpretation as Ash'ari authors define them", "Report al-Juwayni's position in his late creed", "State the line of the Jawhara that names both ways"] }
+  - n: 6
+    title: { en: "Ash'ari texts II: al-Sanusi, the Jawhara and the Kharida", ar: "متون الأشاعرة: السنوسي والجوهرة والخريدة" }
+    summary: { en: "From the ninth century the Ash'ari creed was taught through a fixed scheme: what is necessary, impossible and possible for God and for the messengers, with twenty necessary attributes. al-Sanusi of Tilimsan set it out in a graded series of creeds that spread from the Maghrib to West Africa and the Malay world. You study the scheme and the debate his insistence on proof provoked, then read lines of al-Laqani's Jawhara with al-Bajuri and of al-Dardir's Kharida." }
+    outcomes: [TSP410.O1, TSP410.O2, TSP410.O3]
+    practice_minutes: 60
+    practice: { en: "Draw the scheme of the necessary, the impossible and the possible with the twenty attributes in their four groups; vowel and explain twenty lines of the Jawhara with al-Bajuri's help; summarise El-Rouayheb's account of the debate over imitation in creed." }
+    primary_source: { en: "Ibrahim al-Laqani, Jawharat al-tawhid, twenty lines with the commentary of al-Bajuri, Tuhfat al-murid: read in Arabic, vowelling each line and stating what the commentary adds." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Sanusi's series and its scheme", ar: "عقائد السنوسي ونسقها" }, objectives: ["Name the creeds of al-Sanusi's series in order of length", "Set out the twenty necessary attributes in their four groups", "Explain how the testimony of faith is said to contain the whole scheme"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Proof and imitation in creed", ar: "النظر والتقليد في العقائد" }, objectives: ["State al-Sanusi's position on one who believes by imitation alone", "Report the positions of later scholars who softened or opposed it", "Summarise El-Rouayheb's account of the debate"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The Jawhara with al-Bajuri", ar: "جوهرة التوحيد مع شرح الباجوري" }, objectives: ["Read twenty lines in Arabic with the commentary", "Explain each line and the technical terms in it", "Note where al-Bajuri reports more than one view within the school"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "al-Dardir's Kharida", ar: "الخريدة البهية للدردير" }, objectives: ["Read the lines on the attributes in Arabic with the author's own commentary", "Compare its order with that of the Jawhara", "Describe the place of the closing section on the spiritual path"] }
+  - n: 7
+    title: { en: "Maturidi texts", ar: "متون الماتريدية" }
+    summary: { en: "The Hanafi theologians of Transoxania taught their creed through the works of the Nasafis, the poem Bad' al-amali and handbooks such as al-Sabuni's Bidaya. You follow the line from al-Maturidi, read lines of the poem with 'Ali al-Qari's commentary and al-Sabuni's chapter on the attribute of bringing into being, and then study the lists in which later scholars counted the points where Maturidis and Ash'aris differ and sorted them into differences of wording and differences of substance." }
+    outcomes: [TSP410.O1, TSP410.O2, TSP410.O4]
+    practice_minutes: 60
+    practice: { en: "Vowel and explain fifteen lines of Bad' al-amali with the commentary; summarise al-Sabuni's chapter as claim, argument and reply; tabulate the differences counted by al-Subki with his sorting of each as verbal or substantive, and compare the count in one later list." }
+    primary_source: { en: "al-Ushi, Bad' al-amali, fifteen lines with 'Ali al-Qari's commentary, and Nur al-Din al-Sabuni, al-Bidaya fi usul al-din, the chapter on bringing into being: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From al-Maturidi to the Nasafis", ar: "من الماتريدي إلى النسفيَّين" }, objectives: ["Name the main Maturidi authors from al-Maturidi to al-Sabuni with death dates", "Summarise Rudolph's account of how the school took shape", "Name the teaching texts that carried it into the Ottoman and Indian curricula"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Bad' al-amali with 'Ali al-Qari", ar: "بدء الأمالي مع شرح علي القاري" }, objectives: ["Read fifteen lines in Arabic with the commentary", "Explain each line and its technical terms", "Identify the lines that state a characteristic Maturidi position"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Sabuni on bringing into being", ar: "الصابوني في صفة التكوين" }, objectives: ["Read the chapter in Arabic", "State the Maturidi position and its argument", "State the Ash'ari position as al-Sabuni reports it and check it against an Ash'ari text"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "The classical lists of differences", ar: "كتب الخلاف بين الأشاعرة والماتريدية" }, objectives: ["Name four lists of differences with their authors", "State al-Subki's count and his sorting into verbal and substantive", "Explain why later lists count more points and how they sort them"] }
+  - n: 8
+    title: { en: "Athari and Hanbali texts", ar: "متون أهل الأثر والحنابلة" }
+    summary: { en: "The tradition that calls itself the people of hadith or of transmitted report teaches its creed through texts that quote the Qur'an and reports and the words of the early generations. You read Ibn Qudama's Lum'at al-i'tiqad and the opening of Ibn Taymiyya's Hamawiyya, note how later Athari writers have understood Ibn Qudama's wording in more than one way, and study al-Saffarini's poem and commentary, with his statement that the people of the sunna are three groups and how it was received." }
+    outcomes: [TSP410.O1, TSP410.O2, TSP410.O3]
+    practice_minutes: 60
+    practice: { en: "Apply the four questions to fifteen clauses of Lum'at al-i'tiqad; state the method Ibn Taymiyya sets out at the opening of the Hamawiyya in his own terms; quote al-Saffarini's statement on the three groups and summarise two responses to it." }
+    primary_source: { en: "Ibn Qudama, Lum'at al-i'tiqad, the opening on the attributes, and Ibn Taymiyya, al-Fatwa al-Hamawiyya al-kubra, the opening section: read in Arabic, stating each author's method in his own words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Athari line of texts", ar: "سلسلة متون أهل الأثر" }, objectives: ["Name eight Athari creed texts from Abu 'Uthman al-Sabuni to al-Saffarini with authors and death dates", "State how these texts describe their own method", "Describe the form and aim of Ibn 'Abd al-Wahhab's Kitab al-Tawhid in terms its readers would accept"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Qudama's Lum'at al-i'tiqad", ar: "لمعة الاعتقاد لابن قدامة" }, objectives: ["Read the opening on the attributes in Arabic", "State the rule he gives for the texts on the attributes", "Report the two ways later Athari writers have understood his wording"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The opening of the Hamawiyya", ar: "فاتحة الفتوى الحموية" }, objectives: ["Read the opening section in Arabic", "State the question he was asked and his method of answering", "State his argument from the completeness of the Prophet's teaching"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "al-Saffarini and the three groups", ar: "السفاريني وقوله في الفرق الثلاث" }, objectives: ["Describe his poem and its commentary", "Quote his statement that the people of the sunna are three groups", "Report how later scholars accepted or qualified the statement"] }
+  - n: 9
+    title: { en: "Shared ground and marked differences", ar: "المشترك والمختلف فيه" }
+    summary: { en: "With the texts of three traditions read, you set them side by side. You build a matrix of articles against texts and fill it with each text's own wording. Two articles are studied closely, the divine attributes and the definition of faith, because here the wordings differ most. You then use the classical scholars' own categories, difference of wording and difference of substance, to describe each difference, and practise a description that every tradition would recognise as fair." }
+    outcomes: [TSP410.O4, TSP410.O5]
+    practice_minutes: 60
+    practice: { en: "Complete the matrix for eight articles across six texts with each text's Arabic wording; for the definition of faith, state each tradition's wording and how its commentators explain the difference from the others; write a 250-word description of one difference that names no winner." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "Building the matrix", ar: "بناء جدول المقارنة" }, objectives: ["Choose eight articles and six texts from three traditions", "Enter each text's own Arabic wording with a reference", "Mark the articles on which all six agree in wording"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "The attributes across the texts", ar: "الصفات في المتون" }, objectives: ["Set out each text's wording on the attributes mentioned in revelation", "State the method each names for itself", "Identify what all the texts deny in common"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Faith across the texts", ar: "الإيمان في المتون" }, objectives: ["Set out each text's definition of faith and its statement on increase and decrease", "Report how commentators of each tradition explain the other definitions", "State the view of those who call the difference one of wording and of those who do not"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Wording or substance?", ar: "خلاف لفظي أم معنوي؟" }, objectives: ["State the test the classical lists use for a difference of wording", "Apply it to three differences with the texts before you", "Write a description of one difference that each tradition would accept"] }
+  - n: 10
+    title: { en: "Other traditions in their own words", ar: "مذاهب أخرى بألفاظ أصحابها" }
+    summary: { en: "A fair account of the Sunni creeds requires knowing what the others actually say. You read the five principles of the Mu'tazila in al-Qadi 'Abd al-Jabbar's short statement; the Twelver creed of al-Saduq, al-Mufid's correction of it and al-Hilli's eleventh chapter; and a Zaydi and an Ibadi creed, the latter in Hoffman's translation. Each is read from its own text and described in terms its holders would accept. The Sunni refutations are noted as such and kept separate from the description." }
+    outcomes: [TSP410.O2, TSP410.O4, TSP410.O7]
+    practice_minutes: 60
+    practice: { en: "State the five Mu'tazili principles with one line on each from 'Abd al-Jabbar; list the articles of al-Hilli's eleventh chapter; add a Mu'tazili, a Twelver and an Ibadi text to three rows of your matrix; rewrite three sentences from a polemical account so that the position is stated as its holders state it." }
+    primary_source: { en: "al-Qadi 'Abd al-Jabbar, Kitab al-Usul al-khamsa, and al-'Allama al-Hilli, al-Bab al-hadi 'ashar: read in Arabic with the published English translations as an aid, listing the articles of each." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "The five principles of the Mu'tazila", ar: "الأصول الخمسة عند المعتزلة" }, objectives: ["Read 'Abd al-Jabbar's short statement in Arabic", "State each of the five principles in his terms", "Identify the articles on which his wording agrees with the Sunni texts"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Twelver creeds: al-Saduq, al-Mufid, al-Hilli", ar: "عقائد الإمامية: الصدوق والمفيد والحلّي" }, objectives: ["Describe al-Saduq's creed and al-Mufid's correction of it", "Read al-Hilli's eleventh chapter in Arabic and list its articles", "State the Twelver doctrine of the imamate in terms its holders would accept"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Zaydi and Ibadi creeds", ar: "عقائد الزيدية والإباضية" }, objectives: ["State the main articles of a Zaydi creed and its kinship with Mu'tazili teaching", "State the main articles of the Ibadi creed Hoffman translates", "Identify one article on which each agrees with the Sunni texts and one on which it differs"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Stating a position as its holders would", ar: "حكاية المذهب بلفظ أهله" }, objectives: ["State the test of a fair description: its holders would accept it", "Rewrite three polemical sentences as fair descriptions", "Explain why a refutation is reported separately from the position it refutes"] }
+  - n: 11
+    title: { en: "Commentary, gloss, verse and the curriculum", ar: "الشروح والحواشي والمنظومات ومناهج التدريس" }
+    summary: { en: "Creed texts lived in classrooms. You study how commentary and gloss grew around a base text, as on al-Nasafi's creed with al-Taftazani and his glossators, how verse served memory, and which texts each region taught: the Sanusi creeds in the Maghrib, West Africa and the Malay world, al-Taftazani in the Ottoman and Indian colleges, the Jawhara at al-Azhar, and the Athari texts in Hanbali circles. The lineage lab charts who commented on whom." }
+    outcomes: [TSP410.O1, TSP410.O3]
+    practice_minutes: 60
+    practice: { en: "Chart the commentaries and glosses on two base texts with authors and dates; list the creed texts taught in five regions with a source for each; memorise ten lines of one verse creed and explain them from its commentary." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "How commentary grows around a text", ar: "كيف تنمو الشروح حول المتن" }, objectives: ["Describe the layers on al-Nasafi's creed from al-Taftazani to his glossators", "Explain what a gloss does that a commentary does not", "Recognise the formulas by which a gloss quotes its base"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Verse creeds and memory", ar: "المنظومات والحفظ" }, objectives: ["Name six verse creeds with authors and traditions", "Explain how metre and rhyme shape wording", "Read and scan five lines of one poem"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Which texts were taught where", ar: "أين دُرّس كل متن" }, objectives: ["Match six creed texts to the regions and institutions that taught them", "Describe the spread of al-Sanusi's short creed with one example of a local commentary or translation", "Explain what a curriculum's choice of text shows about a region's scholarly ties"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Lineage studio: who commented on whom", ar: "مختبر السلاسل العلمية: من شرح مَن" }, objectives: ["Chart the commentaries and glosses on two base texts", "Add teacher and student links among the commentators", "Identify one commentator who wrote across the lines of school"] }
+  - n: 12
+    title: { en: "Editions, attribution and synthesis", ar: "الطبعات والنسبة وخلاصة جامعة" }
+    summary: { en: "A clause can differ from one printing to another, and a creed's meaning has sometimes been argued from a variant. You study what makes an edition of a creed text reliable, compare two printed editions of a short text line by line, and return to the question of attribution with the tools of the course. You then draft the comparative study and review the texts, authors and methods of each tradition." }
+    outcomes: [TSP410.O6, TSP410.O8]
+    practice_minutes: 60
+    practice: { en: "Collate two printed editions of a short creed and record every difference; assess one published claim about an attribution or a variant in 300 words; retrieve from memory the texts, authors and commentaries of each tradition." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "What makes an edition of a creed reliable", ar: "ما الذي يجعل طبعة المتن موثوقة" }, objectives: ["State the marks of a critical edition: manuscripts named, variants recorded, method stated", "Describe one documented case in which printings of a creed differ in a clause", "Explain why the edition used must always be cited"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Comparing two printed editions", ar: "مقابلة طبعتين" }, objectives: ["Collate two editions of a short creed line by line", "Classify each difference as of spelling, wording or content", "State which differences could affect the sense"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "Drafting the comparative study", ar: "صياغة الدراسة المقارنة" }, objectives: ["Set out your article in four texts with Arabic wording and references", "Draft the description of agreement and difference", "Check each description against the test of fairness"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and the arguments next", ar: "المراجعة ثم الأدلة" }, objectives: ["Recall the texts, authors and commentaries of each tradition without notes", "State each tradition's method in its own terms", "Explain how knowing the creeds prepares for the study of their arguments in TSP510"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Fiqh al-akbar, attributed to Abu Hanifa (d. 150/767), with the commentary of 'Ali al-Qari (d. 1014/1606), Minah al-rawd al-azhar.", note: { en: "An early Hanafi creed and its standard commentary. Read in module 2." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Early traditionist creeds: Usul al-sunna, attributed to Ahmad b. Hanbal (d. 241/855); al-Tabari (d. 310/923), Sarih al-sunna; Ibn Abi Zayd al-Qayrawani (d. 386/996), the creed opening al-Risala; and the creeds preserved in al-Lalaka'i (d. 418/1027), Sharh usul i'tiqad ahl al-sunna wa-l-jama'a.", note: { en: "The short statements of the people of hadith. Read in modules 2 and 3." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Tahawi (d. 321/933), al-'Aqida, with the commentaries of Akmal al-Din al-Babarti (d. 786/1384), Ibn Abi al-'Izz (d. 792/1390) and 'Abd al-Ghani al-Maydani (d. 1298/1881).", note: { en: "One base text read by three commentators of different outlook. Read in module 4." } }
+  - { id: r4, kind: primary, access: library, cite: "Abu al-Hasan al-Ash'ari (d. 324/936), al-Ibana 'an usul al-diyana, ed. Fawqiyya Husayn Mahmud (Cairo, 1977). English: Walter C. Klein, The Elucidation of Islam's Foundation (New Haven: American Oriental Society, 1940).", note: { en: "Read in module 5; its editions are discussed in module 12." } }
+  - { id: r5, kind: primary, access: library, cite: "Richard J. McCarthy, The Theology of al-Ash'ari: The Arabic Texts of al-Ash'ari's Kitab al-Luma' and Risalat Istihsan al-khawd fi 'ilm al-kalam, with translations (Beirut: Imprimerie Catholique, 1953).", note: { en: "Two works of al-Ash'ari with translation and useful appendices. Reference for module 5." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-Ghazali (d. 505/1111), Qawa'id al-'aqa'id, the second book of Ihya' 'ulum al-din.", note: { en: "The opening creed is read in module 5." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Muhammad b. Yusuf al-Sanusi (d. 895/1490), the creeds al-Kubra, al-Wusta and al-Sughra with his own commentaries.", note: { en: "The graded series behind the later Ash'ari curriculum. Studied in module 6." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Ibrahim al-Laqani (d. 1041/1631), Jawharat al-tawhid, with Ibrahim al-Bajuri (d. 1276/1860), Tuhfat al-murid.", note: { en: "The verse creed of al-Azhar with its standard commentary. Read in module 6." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "Ahmad al-Dardir (d. 1201/1786), al-Kharida al-bahiyya, with the author's commentary.", note: { en: "A short verse creed read in module 6." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Siraj al-Din al-Ushi (d. after 569/1173), Bad' al-amali, with 'Ali al-Qari (d. 1014/1606), Daw' al-ma'ali.", note: { en: "The Maturidi verse creed with its commentary. Read in module 7." } }
+  - { id: r11, kind: primary, access: library, cite: "Nur al-Din al-Sabuni (d. 580/1184), al-Bidaya fi usul al-din.", note: { en: "A compact Maturidi handbook. One chapter is read in module 7." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "Abu 'Udhba (d. after 1172/1759), al-Rawda al-bahiyya fima bayna al-Asha'ira wa-l-Maturidiyya; and the Nuniyya of Taj al-Din al-Subki (d. 771/1370) in his Tabaqat al-Shafi'iyya al-kubra.", note: { en: "Two classical lists of the differences between the two schools. Used in modules 7 and 9." } }
+  - { id: r13, kind: primary, access: public-domain, cite: "Ibn Qudama al-Maqdisi (d. 620/1223), Lum'at al-i'tiqad.", note: { en: "The standard short Hanbali creed. Read in module 8." } }
+  - { id: r14, kind: primary, access: public-domain, cite: "Ibn Taymiyya (d. 728/1328), al-Fatwa al-Hamawiyya al-kubra.", note: { en: "The opening section is read in module 8 for its statement of method." } }
+  - { id: r15, kind: primary, access: public-domain, cite: "Muhammad al-Saffarini (d. 1188/1774), Lawami' al-anwar al-bahiyya, his commentary on his poem al-Durra al-mudiyya.", note: { en: "A late Hanbali verse creed and commentary. Studied in module 8." } }
+  - { id: r16, kind: primary, access: library, cite: "al-Qadi 'Abd al-Jabbar (d. 415/1025), Kitab al-Usul al-khamsa, translated in Richard C. Martin, Mark R. Woodward and Dwi S. Atmaja, Defenders of Reason in Islam: Mu'tazilism from Medieval School to Modern Symbol (Oneworld, 1997).", note: { en: "The Mu'tazili five principles in a short statement. Read in module 10." } }
+  - { id: r17, kind: primary, access: library, cite: "Twelver creeds: al-Shaykh al-Saduq (d. 381/991), Risalat al-I'tiqadat, trans. Asaf A. A. Fyzee, A Shi'ite Creed (Oxford University Press, 1942); al-'Allama al-Hilli (d. 726/1325), al-Bab al-hadi 'ashar, trans. William McElwee Miller (London: Royal Asiatic Society, 1928).", note: { en: "Two Twelver creeds with English translations. Read in module 10." } }
+  - { id: r18, kind: primary, access: library, cite: "Valerie J. Hoffman, The Essentials of Ibadi Islam (Syracuse University Press, 2012).", note: { en: "Translations of Ibadi creed texts with an introduction. Used in module 10." } }
+  - { id: r19, kind: reference, access: library, cite: "W. Montgomery Watt, Islamic Creeds: A Selection (Edinburgh University Press, 1994).", note: { en: "English translations of many of the creeds read, as an aid to the Arabic." } }
+  - { id: r20, kind: secondary, access: library, cite: "A. J. Wensinck, The Muslim Creed: Its Genesis and Historical Development (Cambridge University Press, 1932).", note: { en: "The classic academic study, whose datings are discussed in module 2." } }
+  - { id: r21, kind: secondary, access: library, cite: "Ulrich Rudolph, Al-Maturidi and the Development of Sunni Theology in Samarqand, trans. Rodrigo Adem (Brill, 2015).", note: { en: "On the early Hanafi creeds and the making of the Maturidi school. Read for modules 2 and 7." } }
+  - { id: r22, kind: secondary, access: library, cite: "Khaled El-Rouayheb, Islamic Intellectual History in the Seventeenth Century: Scholarly Currents in the Ottoman Empire and the Maghreb (Cambridge University Press, 2015).", note: { en: "On al-Sanusi's influence and the debate over imitation in creed. Read for module 6." } }
+terms:
+  - { term: "'aqida", ar: العقيدة, gloss: { en: "A creed: what is held as belief, and a text that states it." } }
+  - { term: usul al-din, ar: أصول الدين, gloss: { en: "The foundations of religion; a name for the discipline of creed." } }
+  - { term: ahl al-sunna wa-l-jama'a, ar: أهل السنة والجماعة, gloss: { en: "The people of the sunna and the community, a name each Sunni tradition claims." } }
+  - { term: ahl al-hadith, ar: أهل الحديث, gloss: { en: "The people of hadith, who state creed chiefly from transmitted texts." } }
+  - { term: Athari, ar: الأثري, gloss: { en: "Of the tradition that grounds creed in transmitted report, associated with the Hanbalis." } }
+  - { term: Ash'ari, ar: الأشعري, gloss: { en: "Of the school that traces itself to Abu al-Hasan al-Ash'ari." } }
+  - { term: Maturidi, ar: الماتريدي, gloss: { en: "Of the school that traces itself to Abu Mansur al-Maturidi." } }
+  - { term: matn, ar: المتن, gloss: { en: "The short base text that a commentary explains." } }
+  - { term: manzuma, ar: المنظومة, gloss: { en: "A didactic poem that sets a subject in verse." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary on a base text." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss on a commentary." } }
+  - { term: sifat, ar: الصفات, gloss: { en: "The attributes of God." } }
+  - { term: sifat khabariyya, ar: الصفات الخبرية, gloss: { en: "Attributes known only from the wording of revelation." } }
+  - { term: sifat al-ma'ani, ar: صفات المعاني, gloss: { en: "In the Ash'ari scheme, the seven attributes such as power, will and knowledge." } }
+  - { term: tanzih, ar: التنزيه, gloss: { en: "Declaring God free of any likeness to creatures." } }
+  - { term: tashbih, ar: التشبيه, gloss: { en: "Likening God to creatures, which all the texts deny." } }
+  - { term: ta'til, ar: التعطيل, gloss: { en: "Denying or emptying the attributes, which all the texts deny." } }
+  - { term: ithbat, ar: الإثبات, gloss: { en: "Affirming the attributes as the texts state them." } }
+  - { term: tafwid, ar: التفويض, gloss: { en: "Leaving to God the knowledge of a text's meaning, or of its modality, as scholars variously define it." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpreting a text in a sense other than its first appearance, on stated grounds." } }
+  - { term: bi-la kayf, ar: بلا كيف, gloss: { en: "Without asking how: a formula of the early creeds." } }
+  - { term: imrar, ar: الإمرار, gloss: { en: "Passing the texts on as they came." } }
+  - { term: takwin, ar: التكوين, gloss: { en: "Bringing into being, an eternal attribute in Maturidi teaching." } }
+  - { term: kasb, ar: الكسب, gloss: { en: "Acquisition: the human share in an act that God creates." } }
+  - { term: iman, ar: الإيمان, gloss: { en: "Faith, which the traditions define in differing words." } }
+  - { term: tasdiq, ar: التصديق, gloss: { en: "Assent of the heart." } }
+  - { term: ru'ya, ar: الرؤية, gloss: { en: "The vision of God in the hereafter." } }
+  - { term: kalam Allah, ar: كلام الله, gloss: { en: "The speech of God, and the question of the Qur'an's uncreatedness." } }
+  - { term: qadar, ar: القدر, gloss: { en: "The divine decree and measure." } }
+  - { term: wajib, ar: الواجب, gloss: { en: "In al-Sanusi's scheme, what reason cannot conceive as absent." } }
+  - { term: mustahil, ar: المستحيل, gloss: { en: "What reason cannot conceive as existing." } }
+  - { term: ja'iz, ar: الجائز, gloss: { en: "What reason allows either to exist or not to exist." } }
+  - { term: taqlid, ar: التقليد, gloss: { en: "Here, holding a belief on another's word without knowing its proof." } }
+  - { term: khilaf lafzi, ar: الخلاف اللفظي, gloss: { en: "A difference in wording only." } }
+  - { term: khilaf ma'nawi, ar: الخلاف المعنوي, gloss: { en: "A difference of substance." } }
+  - { term: al-usul al-khamsa, ar: الأصول الخمسة, gloss: { en: "The five principles of the Mu'tazila." } }
+  - { term: imama, ar: الإمامة, gloss: { en: "The imamate, an article of creed in Twelver and Zaydi texts." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on texts, authors and terms and closes with practice on clauses from the texts, with model explanations for self-correction. Every module ends with a practice set, and the comparison matrix begun in module 9 is extended to the end. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A comparative study of one article across four creed texts" }
+    minutes: 300
+    brief: { en: "Choose one article of creed from the course list, such as the divine speech, the vision, faith or the decree. Choose four creed texts that treat it: one Athari, one Ash'ari, one Maturidi, and a fourth from any tradition studied. For each text give the Arabic wording of the clause with a reference to a named edition, your translation, and an explanation drawn from one of that text's own commentaries: what the clause affirms, what it denies and whom it answers. Set the four in a matrix. Describe where they agree and where they differ, and say how classical scholars themselves sorted the difference, as one of wording or of substance, quoting them. Note any variant between editions that touches the clause. Write 2,000 to 2,500 words. State every position in words its holders would accept. Do not rank the traditions and do not say which is correct." }
+    rubric:
+      - { criterion: "Accuracy of reading", levels: ["Clauses are misread or taken from summaries", "The wording is right; the explanation is from general knowledge", "Each clause is read correctly and explained from its own commentary", "Each clause is explained with its opponent and its echo of earlier texts identified"] }
+      - { criterion: "Fair attribution", levels: ["Positions are stated as their opponents state them", "Mostly fair, with some loaded terms", "Each position is stated in words its holders would accept", "Each tradition's internal variety is also shown, from its own sources"] }
+      - { criterion: "Comparison", levels: ["Texts are described one after another", "Differences are listed without analysis", "Agreement and difference are set out in a matrix and sorted as the classical lists sort them", "The comparison shows which differences the scholars called verbal and which substantive, and why they disagreed about that"] }
+      - { criterion: "Editions and restraint", levels: ["No edition is named, or a tradition is ranked", "Editions are named for some texts; some evaluative wording remains", "A named edition is cited for every text and nothing is ranked", "Variants between editions are checked, and the limits of the study are stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of texts, authors, commentaries and terms for each tradition; explanation of unseen clauses from two creed texts in Arabic by the four questions; and a fair comparison of how three supplied texts word one article, with a short judgment on a stated claim about attribution. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: TSP410.O1, weight: 15, demand: remember }
+      - { outcome: TSP410.O2, weight: 20, demand: apply }
+      - { outcome: TSP410.O3, weight: 10, demand: understand }
+      - { outcome: TSP410.O4, weight: 20, demand: analyze }
+      - { outcome: TSP410.O5, weight: 10, demand: analyze }
+      - { outcome: TSP410.O6, weight: 10, demand: evaluate }
+      - { outcome: TSP410.O7, weight: 10, demand: understand }
+      - { outcome: TSP410.O8, weight: 5, demand: create }
+labs: [source-comparison, intellectual-lineage]
+scope_notes:
+  en: >-
+    This course explains the Athari, Ash'ari and Maturidi traditions and their debates without ranking them. It
+    reads creed texts and reports what each says in words its holders would accept; it does not decide between
+    them, and it does not pronounce on anyone's faith. The Mu'tazili, Twelver, Zaydi and Ibadi creeds are described
+    from their own texts, and refutations are reported as refutations and kept apart from descriptions. Questions
+    of attribution are presented with the traditional and the academic arguments side by side. The arguments
+    behind the creeds are left to TSP510.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

@@ -1,0 +1,277 @@
+id: QSP410
+kind: elective
+track: quran-tafsir
+elective_index: 1
+title:
+  en: "Exegetical schools: the history and currents of Qur'an commentary"
+  ar: "مدارس التفسير: تاريخها واتجاهاتها"
+short:
+  en: A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.
+  ar: تاريخ مفصّل لتراث التفسير، يُقرأ من مقدمات المفسرين وصفحات كتبهم، مدرسةً بعد مدرسة.
+domain: quran
+domains: [quran, history, theology]
+year: 4
+semester: 8
+hours: 80
+requires: [QUR202, QUR401]
+concurrent: []
+description:
+  en: >-
+    QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 made you read seven or eight
+    commentators closely. This course fills in the whole map. You begin with the classifications themselves: the
+    closing chapter of al-Suyuti's Itqan, al-Dhahabi's survey and Goldziher's scheme, and you test the old division
+    into commentary by transmission and commentary by opinion against real pages. You then work through the
+    tradition in historical order: the first generations and the earliest written commentaries, the philologists,
+    al-Tabari and the transmission-based encyclopaedias, the Mu'tazili tradition and the Kashshaf, the kalam
+    commentaries of al-Maturidi and al-Razi and their heirs, legal commentary in the schools of law, Sufi allusive
+    commentary and the debate about it, Twelver, Zaydi and Ibadi works under their accurate names, the grammatical
+    commentaries and the glosses of the madrasa, and the modern currents. In every module you read a preface or a
+    sample passage in Arabic and ask the same questions: what does this author say he is doing, what are his
+    sources, and what does he do with them? You finish by writing a documented profile of one commentary.
+why:
+  en: >-
+    This is the first course of the Qur'an and tafsir track. The three that follow (QSP510 on thematic
+    interpretation, QSP511 on rhetoric in tafsir and QSP512, which carries the comparative commentary dossier)
+    assume that you can pick up any commentary, say where it stands in the tradition and choose a fair sample of
+    schools for a comparison.
+outcomes:
+  - { id: QSP410.O1, level: analyze, text: { en: "Place a given commentary in its period, region and school from its preface, its sources and its method, and justify the placing with evidence from the text itself." } }
+  - { id: QSP410.O2, level: remember, text: { en: "Name the principal commentators of each current with their death dates, regions and the titles of their works." } }
+  - { id: QSP410.O3, level: understand, text: { en: "Explain how the tradition and modern scholarship have classified commentaries, and what each classification shows and hides." } }
+  - { id: QSP410.O4, level: apply, text: { en: "Read a passage of an unfamiliar classical commentary in Arabic and mark its parts: the lemma, the reported opinions, the evidence and the author's own preference." } }
+  - { id: QSP410.O5, level: analyze, text: { en: "Trace in a sample passage what one commentary takes from earlier ones, whether it names them or not." } }
+  - { id: QSP410.O6, level: understand, text: { en: "Describe Athari, Ash'ari, Maturidi, Mu'tazili, Sufi, Twelver, Zaydi and Ibadi commentary in terms their authors would accept, without ranking them." } }
+  - { id: QSP410.O7, level: evaluate, text: { en: "Assess a published classification of a commentary against the evidence of the commentary's own pages." } }
+  - { id: QSP410.O8, level: create, text: { en: "Write a documented profile of one commentary in which every claim is tied to a page of a named edition or to a named study." } }
+modules:
+  - n: 1
+    title: { en: "Mapping the field: how commentaries have been classified", ar: "خريطة الميدان: كيف صُنّفت التفاسير" }
+    summary: { en: "Before the history, the maps. You read how al-Suyuti lists the generations of commentators at the end of the Itqan, how al-Dhahabi arranged the whole literature in the twentieth century and how Goldziher arranged it in 1920. You then test the most familiar division, transmission against opinion, on three real passages and see where it fails. The module ends with the working categories this course uses, which are descriptive and rank nothing." }
+    outcomes: [QSP410.O2, QSP410.O3, QSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Sort twenty commentaries into the categories of al-Suyuti, al-Dhahabi and Goldziher and record every case where the three disagree; write one paragraph on a commentary that fits none of the schemes cleanly." }
+    primary_source: { en: "al-Suyuti, al-Itqan, the closing chapter on the generations of commentators: read in Arabic, with the names, the works and his judgments on each group set out in a table." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Tafsir as a genre and as a library", ar: "التفسير فنًّا ومكتبةً" }, objectives: ["Describe the form of a running commentary: lemma, gloss, reported opinions, evidence and preference", "Distinguish a full commentary from the partial genres of meanings, rare words, legal verses and glosses", "Use a bibliographic survey to estimate how much of the corpus is printed, lost or still in manuscript"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Suyuti on the generations of commentators", ar: "طبقات المفسرين عند السيوطي" }, objectives: ["Read the closing chapter of the Itqan in Arabic and list the generations it names", "State which commentaries al-Suyuti praises, which he criticises and on what grounds", "Identify two kinds of commentary the chapter passes over"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "al-Dhahabi's map and Goldziher's map", ar: "خريطة الذهبي وخريطة غولدتسيهر" }, objectives: ["Summarise the plan of al-Tafsir wa-l-mufassirun and the standpoint from which it judges", "Summarise the plan of Goldziher's Richtungen and its assumptions", "Name two commentaries that the two schemes place differently and explain why"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "What a label hides: testing transmission against opinion", ar: "ما يخفيه التصنيف: اختبار ثنائية المأثور والرأي" }, objectives: ["Apply the labels ma'thur and ra'y to three sample passages and record where they fail", "Explain why Calder and Saleh question the division as a description of the genre", "Draft the descriptive categories used in the rest of the course"] }
+  - n: 2
+    title: { en: "The first generations and the earliest written commentaries", ar: "الطبقات الأولى وأوائل التفاسير المدوّنة" }
+    summary: { en: "From oral explanation to books. You review the account of three early centres at Makka, Madina and Kufa, then read the oldest complete commentary that survives, that of Muqatil b. Sulayman, and the notebooks and recensions that carry earlier names. Attribution is the skill of the module: a printed title is a claim, and you learn to check it. The module closes with the reports taken from earlier communities and the ways later commentators handled them." }
+    outcomes: [QSP410.O2, QSP410.O4, QSP410.O5]
+    practice_minutes: 60
+    practice: { en: "Mark the parts of two passages from Muqatil; record the attribution status of five early texts with the evidence for each; follow one narrative detail through three later commentaries and note how each treats it." }
+    primary_source: { en: "Muqatil b. Sulayman, Tafsir, a passage of narrative commentary: read in Arabic, with the paraphrase, the added narrative detail and the absence of chains marked." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Companions, the Successors and the three early centres", ar: "الصحابة والتابعون ومدارس مكة والمدينة والكوفة" }, objectives: ["Name the main figures linked to Makka, Madina and Kufa with their death dates", "Explain where the three-centre account comes from, including Ibn Taymiyya's Muqaddima", "State two reservations modern studies have about the account"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Muqatil b. Sulayman: the oldest complete commentary", ar: "مقاتل بن سليمان: أقدم تفسير كامل" }, objectives: ["Read a passage of Muqatil in Arabic and describe his paraphrastic method", "Identify narrative material he adds without a chain", "Report with references how the hadith critics and later commentators assessed him"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Notebooks, recensions and the problem of attribution", ar: "الصحف والروايات ومشكلة النسبة" }, objectives: ["Distinguish an author's own work from a later recension that carries his name", "Explain why the printed Tanwir al-miqbas cannot be quoted as the words of Ibn 'Abbas, citing the scholars' assessment of its chain", "Describe how the commentary of 'Abd al-Razzaq and the text ascribed to Mujahid reached us"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Reports from earlier communities and how they were handled", ar: "الإسرائيليات وطرائق التعامل معها" }, objectives: ["Define isra'iliyyat and state the three classes Ibn Taymiyya gives them", "Follow one narrative detail through Muqatil, al-Tabari and Ibn Kathir", "Describe each commentator's treatment without judging the report yourself"] }
+  - n: 3
+    title: { en: "The philologists: meanings, idiom and rare words", ar: "اللغويون: معاني القرآن ومجازه وغريبه" }
+    summary: { en: "In the second and third centuries the grammarians of Basra and Kufa wrote on the Qur'an as language. You read al-Farra' and al-Akhfash on syntax and readings, Abu 'Ubayda on the idiom of the Arabs, and Ibn Qutayba and al-Zajjaj after them. You learn that majaz in Abu 'Ubayda's title is not the later rhetorical term, and you follow one philological gloss forward into al-Tabari and al-Zamakhshari to see how this layer became part of every later commentary." }
+    outcomes: [QSP410.O2, QSP410.O4, QSP410.O5]
+    practice_minutes: 60
+    practice: { en: "Parse four short glosses from al-Farra' and Abu 'Ubayda and say what question each answers; match eight works of this layer to their authors, cities and genres; trace one gloss into two later commentaries." }
+    primary_source: { en: "Abu 'Ubayda, Majaz al-Qur'an, the introduction and a sample of entries: read in Arabic, listing the kinds of expression he calls majaz and comparing them with the later technical sense." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Grammarians as commentators: al-Farra' and al-Akhfash", ar: "النحاة مفسرين: الفراء والأخفش" }, objectives: ["Describe the aims of the ma'ani al-Qur'an genre", "Read an entry of al-Farra' and identify the grammatical question and the reading it concerns", "Contrast the Kufan and Basran habits visible in the two authors"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Abu 'Ubayda's Majaz al-Qur'an", ar: "مجاز القرآن لأبي عبيدة" }, objectives: ["Read the introduction in Arabic and list the kinds of expression it covers", "Explain what majaz means in this book and how that differs from the later term", "Report the criticism the book drew from his contemporaries"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Ibn Qutayba and al-Zajjaj: explaining and defending the idiom", ar: "ابن قتيبة والزجاج: بيان الأسلوب والدفاع عنه" }, objectives: ["State the purpose of Ta'wil mushkil al-Qur'an and of Gharib al-Qur'an", "Describe how al-Zajjaj joins grammar to transmitted explanation", "Place the rare-words genre in relation to the full commentary"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Following a philological gloss into the later commentaries", ar: "تتبّع تعليق لغوي في التفاسير المتأخرة" }, objectives: ["Locate one gloss of al-Farra' as it reappears in al-Tabari", "Locate the same point in al-Zamakhshari and record what changes", "Write a three-step account of the borrowing with page references"] }
+  - n: 4
+    title: { en: "al-Tabari and the encyclopaedias of transmitted commentary", ar: "الطبري وموسوعات التفسير بالمأثور" }
+    summary: { en: "You have read al-Tabari and Ibn Kathir in QUR301; here you study how the transmission-based tradition was built and rebuilt. You set al-Tabari's method beside the chain-based compilations of Ibn Abi Hatim and, much later, al-Suyuti's al-Durr al-manthur. You read al-Tha'labi's preface, with its list of sources, and meet the Nishapur line that runs through al-Wahidi to al-Baghawi. You end with Ibn Taymiyya's Muqaddima as a programme and Ibn Kathir as its fullest application." }
+    outcomes: [QSP410.O1, QSP410.O4, QSP410.O5, QSP410.O7]
+    practice_minutes: 60
+    practice: { en: "List and classify the sources al-Tha'labi names in his preface; compare how al-Tha'labi, al-Baghawi and Ibn Kathir each present the same report; summarise in a paragraph what al-Baghawi keeps and drops from his source." }
+    primary_source: { en: "al-Tha'labi, al-Kashf wa-l-bayan, the author's preface: read in Arabic, extracting his classification of earlier commentators and the list of books he says he used." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Tabari's method and its reception", ar: "منهج الطبري وأثره فيمن بعده" }, objectives: ["Set out the steps of a typical entry in Jami' al-bayan", "List four grounds on which al-Tabari states a preference", "Explain how later commentators used and abridged him"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Chains only: Ibn Abi Hatim to al-Durr al-manthur", ar: "التفسير المسند: من ابن أبي حاتم إلى الدر المنثور" }, objectives: ["Describe the commentaries that give reports with chains and no comment", "Explain what al-Suyuti keeps and omits in al-Durr al-manthur", "State what such a compilation can and cannot tell a reader about the reports it holds"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The Nishapur line: al-Tha'labi, al-Wahidi and al-Baghawi", ar: "مدرسة نيسابور: الثعلبي والواحدي والبغوي" }, objectives: ["Read al-Tha'labi's preface in Arabic and list the groups into which he sorts his predecessors", "Describe al-Wahidi's three commentaries and their different audiences", "Explain al-Baghawi's relation to al-Tha'labi as later scholars describe it"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Ibn Taymiyya's Muqaddima and Ibn Kathir: a programme applied", ar: "مقدمة ابن تيمية وتفسير ابن كثير: منهج وتطبيقه" }, objectives: ["Restate the order of sources in the Muqaddima and find it at work in a passage of Ibn Kathir", "Summarise Saleh's reading of the Muqaddima and one objection to it", "Compare Ibn Kathir's handling of one report with al-Tha'labi's"] }
+  - n: 5
+    title: { en: "The Mu'tazili tradition and the Kashshaf", ar: "تفاسير المعتزلة والكشاف" }
+    summary: { en: "Most early Mu'tazili commentary is lost and known through quotation. You survey what survives, then read the preface of al-Zamakhshari's Kashshaf and study how doctrine does and does not appear in its pages, using Lane's study as a check on the usual account. The last lesson follows the book into Sunni classrooms: the notes of Ibn al-Munayyir, the glosses of al-Tibi and al-Taftazani and the reworking by al-Baydawi. Mu'tazili positions are stated as their holders state them." }
+    outcomes: [QSP410.O1, QSP410.O4, QSP410.O6, QSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Mark in two passages of the Kashshaf what is grammar, what is rhetoric and what is doctrine; set Ibn al-Munayyir's note beside one passage and state both positions fairly; attribute six lost Mu'tazili commentaries to their authors and say how each is known." }
+    primary_source: { en: "al-Zamakhshari, al-Kashshaf, the author's preface: read in Arabic, noting what he says a commentator needs, why he wrote and for whom." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Mu'tazili commentary before al-Zamakhshari", ar: "تفاسير المعتزلة قبل الزمخشري" }, objectives: ["Name six Mu'tazili commentators before 500/1107 and say which works survive", "Describe the aims of al-Qadi 'Abd al-Jabbar's Mutashabih al-Qur'an", "Explain how lost commentaries are reconstructed from later quotation"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The preface of the Kashshaf", ar: "خطبة الكشاف" }, objectives: ["Read the preface in Arabic and state the two sciences al-Zamakhshari requires of a commentator", "Describe the circumstances of composition as he tells them", "Report the anecdote about the opening words as Ibn Khallikan gives it, and mark it as an anecdote"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "How doctrine appears on the page", ar: "كيف تظهر العقيدة في صفحات التفسير" }, objectives: ["State the five principles of the Mu'tazila in their own formulation", "Identify in two passages where a principle guides the reading and where it plays no part", "Summarise Lane's finding on how much of the Kashshaf is doctrinal"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "A Mu'tazili book in Sunni classrooms", ar: "كتاب معتزلي في حلقات أهل السنة" }, objectives: ["Describe the purpose of Ibn al-Munayyir's al-Intisaf", "Name three glosses on the Kashshaf with their authors and dates", "Explain what al-Baydawi took from the Kashshaf and what he changed"] }
+  - n: 6
+    title: { en: "Kalam commentary: al-Maturidi, al-Razi and their heirs", ar: "التفسير الكلامي: الماتريدي والرازي ومن تبعهما" }
+    summary: { en: "Theological argument inside commentary. You meet al-Maturidi's Ta'wilat and its distinction between tafsir and ta'wil, then learn to read al-Razi's Mafatih al-ghayb, which breaks each verse into numbered questions and brings in theology, philosophy, law and the sciences of his day. You follow the line into the textbook commentaries of al-Baydawi and al-Nasafi and on to Abu al-Su'ud and al-Alusi. Ash'ari and Maturidi positions are described in their own words, beside the Athari criticisms of this style." }
+    outcomes: [QSP410.O1, QSP410.O2, QSP410.O4, QSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Segment a passage of al-Razi into its numbered questions and label the discipline of each; identify in a passage of al-Baydawi what comes from the Kashshaf and what from al-Razi; state one Athari criticism of kalam commentary in its author's terms." }
+    primary_source: { en: "Fakhr al-Din al-Razi, Mafatih al-ghayb, one verse treated in several numbered questions: read in Arabic, outlining the questions and the disciplines each draws on." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Maturidi's Ta'wilat ahl al-sunna", ar: "تأويلات أهل السنة للماتريدي" }, objectives: ["Explain the distinction between tafsir and ta'wil reported at the opening of the Ta'wilat", "Describe how al-Maturidi sets out several possible readings without closing on one", "Place the work in Samarqand and in the Hanafi tradition"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Razi's Mafatih al-ghayb: reading by numbered questions", ar: "مفاتيح الغيب للرازي: القراءة بالمسائل" }, objectives: ["Read one verse in Mafatih al-ghayb and outline its numbered questions", "Label the discipline each question belongs to", "Report what the sources say about who completed the commentary"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "al-Baydawi, al-Nasafi and the textbook commentary", ar: "البيضاوي والنسفي والتفسير المدرسي" }, objectives: ["List the main sources of Anwar al-tanzil", "Explain why al-Baydawi's book became a teaching text from the Ottoman lands to India", "Compare al-Nasafi's Madarik with al-Baydawi on one passage"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "The long line: Abu al-Su'ud and al-Alusi", ar: "الامتداد المتأخر: أبو السعود والآلوسي" }, objectives: ["Describe the aims and the patronage of Irshad al-'aql al-salim", "Identify the layers of a passage of Ruh al-ma'ani, including its section on allusion", "Explain how al-Alusi reports earlier schools, including those he disagrees with"] }
+  - n: 7
+    title: { en: "Legal commentary in the schools of law", ar: "التفسير الفقهي: أحكام القرآن في المذاهب" }
+    summary: { en: "Books called Ahkam al-Qur'an treat only the verses from which jurists draw rulings, and each is written from inside a school. You read the Hanafi al-Jassas, the Shafi'i al-Kiya al-Harrasi and the Maliki Ibn al-'Arabi, then al-Qurtubi, who turned the genre into a complete commentary. In the workshop you tabulate how four books reason about one verse. The course reports the reasoning; it draws no ruling and ranks no school." }
+    outcomes: [QSP410.O1, QSP410.O4, QSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Tabulate for one legal verse the question each of four books asks, the evidence it cites and the conclusion it reports for its school; identify the passages where an author argues against another school and restate the other school's view fairly." }
+    primary_source: { en: "al-Qurtubi, al-Jami' li-ahkam al-Qur'an, the author's preface and one legal verse: read in Arabic, noting his stated conditions for himself and his way of numbering the questions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The genre and its Hanafi model: al-Jassas", ar: "فن أحكام القرآن ونموذجه الحنفي: الجصاص" }, objectives: ["Define the ahkam al-Qur'an genre and its selection of verses", "Describe the arrangement and the argumentative style of al-Jassas", "Identify where he defends a Hanafi principle of legal theory"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Shafi'i and Maliki works: al-Kiya al-Harrasi and Ibn al-'Arabi", ar: "عند الشافعية والمالكية: الكيا الهراسي وابن العربي" }, objectives: ["Describe the collection of al-Shafi'i's statements made by al-Bayhaqi and the work of al-Kiya al-Harrasi", "Describe the method of Ibn al-'Arabi's Ahkam al-Qur'an", "Explain where Hanbali reasoning on legal verses is to be found, given that no comparable Hanbali work is in print"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Qurtubi: from legal verses to a complete commentary", ar: "القرطبي: من آيات الأحكام إلى تفسير كامل" }, objectives: ["Read the preface in Arabic and state the conditions al-Qurtubi sets himself", "Outline one verse as he divides it into questions", "Show how he reports the views of schools other than his own"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "One legal verse in four books", ar: "آية أحكام واحدة في أربعة كتب" }, objectives: ["Build a table of question, evidence and reported conclusion for four books", "State each school's reasoning in words its jurists would accept", "Explain why the table is a description and not a ruling"] }
+  - n: 8
+    title: { en: "Sufi commentary: allusion and its conditions", ar: "التفسير الإشاري عند الصوفية وشروطه" }
+    summary: { en: "Sufi authors wrote of allusions that the verses bring to the heart of one who is travelling the path, and most of them said plainly that this is not commentary in the ordinary sense. You read the early layer in al-Tustari and al-Sulami, a passage of al-Qushayri, and the later works of Ruzbihan, al-Kashani and Isma'il Haqqi. The seminar sets out the debate: the conditions scholars laid down for accepting allusive readings and the objections of those who rejected them, each in its own words." }
+    outcomes: [QSP410.O2, QSP410.O4, QSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Separate outward explanation from allusion in two passages of al-Qushayri; list the conditions for allusive commentary reported by al-Shatibi and al-Suyuti; correct four common misattributions of Sufi commentaries." }
+    primary_source: { en: "al-Qushayri, Lata'if al-isharat, the preface and a sample passage: read in Arabic, marking what he presents as allusion and how he signals it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The earliest layer: al-Tustari and al-Sulami", ar: "الطبقة الأولى: التستري والسلمي" }, objectives: ["Describe how al-Tustari's sayings were gathered into a commentary", "Explain the method and the sources of al-Sulami's Haqa'iq al-tafsir", "Report the criticism al-Sulami's book received and from whom"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Qushayri's Lata'if al-isharat", ar: "لطائف الإشارات للقشيري" }, objectives: ["Read the preface and a passage in Arabic", "Distinguish allusion from explanation in his practice", "Relate his vocabulary to the terms of his Risala"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Later currents: Ruzbihan, al-Kashani and Isma'il Haqqi", ar: "الاتجاهات المتأخرة: روزبهان والكاشاني وإسماعيل حقي" }, objectives: ["Explain why the commentary printed under Ibn 'Arabi's name is attributed to al-Kashani", "Describe how Ruh al-bayan joins outward commentary, preaching and allusion", "Name Ibn 'Ajiba's commentary and describe its two-level plan"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "The debate over allusive commentary", ar: "الخلاف في التفسير الإشاري" }, objectives: ["State the conditions for accepting allusive readings as al-Shatibi and al-Suyuti report them", "State the objection reported from al-Wahidi against al-Sulami's book", "Present both sides in words each would accept"] }
+  - n: 9
+    title: { en: "Twelver, Zaydi, Isma'ili and Ibadi commentary, accurately labelled", ar: "تفاسير الإمامية والزيدية والإسماعيلية والإباضية بأسمائها الدقيقة" }
+    summary: { en: "A history of the commentary tradition is incomplete without the works written outside Sunni circles, and a careful reader labels them correctly. You study the early Twelver commentaries built on reports from the Imams, then the large works of al-Tusi and al-Tabrisi, which draw widely on Sunni and Mu'tazili material. You meet Zaydi commentary, Isma'ili ta'wil as a distinct genre, and the Ibadi commentaries of Hud b. Muhakkam and Atfayyish. Each tradition is described from its own books." }
+    outcomes: [QSP410.O2, QSP410.O4, QSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Label the sections of a passage of Majma' al-bayan; match ten works to the tradition that produced them and correct five mislabelled descriptions; state one doctrine of each tradition as it bears on commentary, in that tradition's own terms." }
+    primary_source: { en: "al-Tabrisi, Majma' al-bayan, one passage with all its headed sections: read in Arabic, naming each section and the sources it cites, Sunni and Twelver." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Twelver commentary: the early transmitted layer", ar: "تفسير الإمامية: الطبقة الروائية الأولى" }, objectives: ["Name the early commentaries ascribed to al-Qummi, al-'Ayyashi and Furat al-Kufi", "Explain the place of reports from the Imams in these works", "Describe what Twelver scholars themselves say about the transmission of these texts"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Tusi and al-Tabrisi", ar: "الطوسي والطبرسي" }, objectives: ["Read one passage of Majma' al-bayan in Arabic and name its headed sections", "Identify the Sunni and Mu'tazili sources al-Tabrisi cites", "Describe the plan of al-Tusi's al-Tibyan and its relation to the later work"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Zaydi commentary and Isma'ili ta'wil", ar: "تفسير الزيدية وتأويل الإسماعيلية" }, objectives: ["Describe the links between Zaydi commentary and Mu'tazili theology, with al-Hakim al-Jishumi as an example", "Explain where al-Shawkani's Fath al-qadir stands and why labels for it differ", "Distinguish Isma'ili ta'wil as a genre from verse-by-verse commentary"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Ibadi commentary: Hud b. Muhakkam and Atfayyish", ar: "تفسير الإباضية: هود بن محكّم وأطفيّش" }, objectives: ["Describe the relation of Hud b. Muhakkam's commentary to that of Yahya b. Sallam", "Name the commentaries of Atfayyish and their dates", "Use the name Ibadi correctly and avoid two common mislabellings"] }
+  - n: 10
+    title: { en: "Grammar, the Islamic West and the gloss", ar: "النحو والغرب الإسلامي والحواشي" }
+    summary: { en: "Two things often left out of surveys. The first is the Andalusian and Maghribi line, from Ibn 'Atiyya through Ibn Juzayy to Abu Hayyan, whose al-Bahr al-muhit makes grammar the centre of commentary, and the parsing literature that goes with it. The second is the gloss: for five centuries the most studied commentaries were al-Baydawi and the Jalalayn, read with layers of notes. You read a page of gloss and learn why recent scholarship treats this layer as evidence of thought and not of decline." }
+    outcomes: [QSP410.O1, QSP410.O4, QSP410.O5]
+    practice_minutes: 60
+    practice: { en: "Set out the ordered steps Abu Hayyan promises in his preface and check them against one passage; read a page of gloss and classify each note as explanation, objection, answer or cross-reference; trace one grammatical point from Ibn 'Atiyya to Abu Hayyan to al-Samin." }
+    primary_source: { en: "Abu Hayyan, al-Bahr al-muhit, the author's preface: read in Arabic, listing the steps of his method in his own order and his remarks on earlier commentators." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Ibn 'Atiyya and the Andalusian line", ar: "ابن عطية والمدرسة الأندلسية" }, objectives: ["Describe the method of al-Muharrar al-wajiz and its use of al-Tabari", "Name four commentators of al-Andalus and the Maghrib with dates and works", "Explain Ibn Juzayy's aim in the introductions to al-Tashil"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Abu Hayyan's al-Bahr al-muhit: preface and method", ar: "البحر المحيط لأبي حيان: المقدمة والمنهج" }, objectives: ["Read the preface in Arabic and list the steps of the method in order", "Find those steps in one passage of the commentary", "Describe his criticisms of al-Zamakhshari and of Ibn 'Atiyya"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "al-Samin al-Halabi and the parsing literature", ar: "السمين الحلبي وكتب إعراب القرآن" }, objectives: ["Name three works on the parsing of the Qur'an with their authors and dates", "Describe how al-Durr al-masun depends on and departs from al-Bahr al-muhit", "Explain what a parsing commentary can and cannot settle"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Reading a gloss on al-Baydawi and on the Jalalayn", ar: "قراءة حاشية على البيضاوي وعلى الجلالين" }, objectives: ["Read one page of a gloss in Arabic and separate base text, commentary and note", "Classify each note by what it does", "Summarise the case made in recent scholarship for studying glosses as intellectual history"] }
+  - n: 11
+    title: { en: "Modern currents", ar: "الاتجاهات الحديثة في التفسير" }
+    summary: { en: "From the late nineteenth century commentary reached new readers through print and the periodical. You study the reformist commentary of Muhammad 'Abduh and Rashid Rida, the line in the Indian subcontinent from Shah Wali Allah to al-Farahi, the literary approach of Amin al-Khuli and Bint al-Shati', scientific commentary and its critics, and the renewed transmission-based works of al-Shinqiti and al-Sa'di. The seminar reads Ibn 'Ashur's introductions as his own history of the field. Movements are described, not endorsed." }
+    outcomes: [QSP410.O2, QSP410.O3, QSP410.O6, QSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Place twelve modern commentaries on a timeline with city and current; summarise the stated aims of three of them from their prefaces; set out one criticism made of scientific commentary and one reply, each with its author." }
+    primary_source: { en: "Ibn 'Ashur, al-Tahrir wa-l-tanwir, the general preface and a selection from the ten introductions: read in Arabic, noting how he describes his predecessors and his own aim." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Reform and the Manar commentary", ar: "الإصلاح وتفسير المنار" }, objectives: ["Describe how Tafsir al-Manar came to be written and published", "State the aims 'Abduh and Rida give for commentary", "Report two criticisms made of the Manar approach by other scholars"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The Indian subcontinent: from Shah Wali Allah to al-Farahi", ar: "شبه القارة الهندية: من شاه ولي الله إلى الفراهي" }, objectives: ["Recall the main theses of al-Fawz al-kabir studied in QUR202", "Describe the place of translation and of Urdu commentary in the region", "Explain al-Farahi's idea of the ordered structure of a sura in outline"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Literary, scientific and transmission-based approaches", ar: "الاتجاه الأدبي والعلمي والأثري" }, objectives: ["State the method Amin al-Khuli proposed and how Bint al-Shati' applied it", "Describe Tantawi Jawhari's commentary and the objections raised to scientific commentary", "Describe the method announced in the title of al-Shinqiti's Adwa' al-bayan"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Ibn 'Ashur's introductions as a history of the field", ar: "مقدمات ابن عاشور تأريخًا لعلم التفسير" }, objectives: ["Summarise four of the ten introductions", "Identify how Ibn 'Ashur judges the commentators before him", "Assess whether his own practice in one passage matches his stated aim"] }
+  - n: 12
+    title: { en: "Synthesis: placing a commentary", ar: "الخلاصة: تعيين موقع تفسير" }
+    summary: { en: "The course ends by turning the history into a method. You learn a checklist for profiling any commentary: its preface, its sources, the shape of a typical entry, its affiliations in law and theology and its reception. You then run one passage through commentaries of eight currents in the comparison lab and draw the lines of dependence among them. The final lesson reviews the whole map and prepares the profile you will submit." }
+    outcomes: [QSP410.O1, QSP410.O3, QSP410.O5, QSP410.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval across all twelve modules; an untimed drill placing fifteen unseen extracts by current with one reason each; a first outline of the profile with its edition and page references." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "A method for profiling a commentary", ar: "طريقة لوصف تفسير وتعيين موقعه" }, objectives: ["Apply a five-part checklist to a commentary's preface and one sample passage", "Separate what the author claims from what the pages show", "Record every finding with edition, volume and page"] }
+      - { n: 2, kind: lab, minutes: 75, title: { en: "Comparison studio: one passage across eight currents", ar: "مختبر المقارنة: مقطع واحد في ثمانية اتجاهات" }, objectives: ["Align eight commentaries on one passage in the comparison lab", "Record what each adds that the others lack", "Describe the differences without deciding between them"] }
+      - { n: 3, kind: lab, minutes: 75, title: { en: "Lineage: who drew on whom", ar: "مختبر السلاسل العلمية: من أخذ عمّن" }, objectives: ["Draw a graph of dependence among at least ten commentaries from evidence met in the course", "Mark each link as stated by the author, shown by comparison or reported by a study", "Identify two links you could not confirm"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and the road to the next three courses", ar: "المراجعة والطريق إلى المقررات الثلاثة التالية" }, objectives: ["Recall the authors, dates and works of every current without notes", "Explain how this map serves thematic, rhetorical and comparative study", "Choose the commentary for your profile and justify the choice"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Suyuti (d. 911/1505), al-Itqan fi 'ulum al-Qur'an, the closing chapter on the generations of commentators.", note: { en: "The tradition's own short history of commentary. Read in Arabic in module 1." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "al-Tabari (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an.", note: { en: "The base of the transmission-based tradition. Passages are reproduced in the lessons of modules 2 to 4." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Tha'labi (d. 427/1035), al-Kashf wa-l-bayan 'an tafsir al-Qur'an, the author's preface.", note: { en: "A commentator's own list of sources and predecessors. Read in module 4." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Zamakhshari (d. 538/1144), al-Kashshaf 'an haqa'iq al-tanzil.", note: { en: "The preface and sample passages are read in module 5." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Fakhr al-Din al-Razi (d. 606/1210), Mafatih al-ghayb, also known as al-Tafsir al-kabir.", note: { en: "The model of commentary by numbered questions. Read in module 6." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-Qurtubi (d. 671/1273), al-Jami' li-ahkam al-Qur'an.", note: { en: "Preface and one legal verse, read in module 7 beside al-Jassas and Ibn al-'Arabi." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Qushayri (d. 465/1072), Lata'if al-isharat.", note: { en: "The chief text for allusive commentary in module 8. The lessons reproduce the passages studied." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Tabrisi (d. 548/1154), Majma' al-bayan fi tafsir al-Qur'an.", note: { en: "A Twelver commentary with clearly headed sections. Read in module 9." } }
+  - { id: r9, kind: primary, access: library, cite: "Abu Hayyan al-Andalusi (d. 745/1344), al-Bahr al-muhit.", note: { en: "The preface sets out a method step by step. Read in module 10." } }
+  - { id: r10, kind: primary, access: library, cite: "Muhammad al-Tahir Ibn 'Ashur (d. 1393/1973), al-Tahrir wa-l-tanwir, the general preface and the ten introductions.", note: { en: "A modern commentator's account of the field. Read in module 11." } }
+  - { id: r11, kind: secondary, access: library, cite: "Muhammad Husayn al-Dhahabi (d. 1397/1977), al-Tafsir wa-l-mufassirun.", note: { en: "The standard Arabic survey. Used for its data throughout; its verdicts are treated as one scholar's view." } }
+  - { id: r12, kind: secondary, access: public-domain, cite: "Ignaz Goldziher, Die Richtungen der islamischen Koranauslegung (Leiden: Brill, 1920).", note: { en: "The first Western scheme of exegetical schools. Studied in module 1 as a classification with assumptions of its own." } }
+  - { id: r13, kind: secondary, access: library, cite: "Walid A. Saleh, The Formation of the Classical Tafsir Tradition: The Qur'an Commentary of al-Tha'labi (d. 427/1035) (Brill, 2004).", note: { en: "The study behind module 4 and the source of the criticism of the transmission and opinion division." } }
+  - { id: r14, kind: secondary, access: library, cite: "Norman Calder, 'Tafsir from Tabari to Ibn Kathir: Problems in the Description of a Genre, Illustrated with Reference to the Story of Abraham', in G. R. Hawting and Abdul-Kader A. Shareef (eds), Approaches to the Qur'an (Routledge, 1993).", note: { en: "A short and influential description of the form of classical commentary. Read for module 1." } }
+  - { id: r15, kind: secondary, access: library, cite: "Andrew J. Lane, A Traditional Mu'tazilite Qur'an Commentary: The Kashshaf of Jar Allah al-Zamakhshari (d. 538/1144) (Brill, 2006).", note: { en: "Tests the usual account of the Kashshaf against its text. Used in module 5." } }
+  - { id: r16, kind: secondary, access: library, cite: "Kristin Zahra Sands, Sufi Commentaries on the Qur'an in Classical Islam (Routledge, 2006).", note: { en: "Background for module 8, including the debate over allusive readings." } }
+  - { id: r17, kind: secondary, access: library, cite: "Karen Bauer (ed.), Aims, Methods and Contexts of Qur'anic Exegesis (2nd/8th to 9th/15th c.) (Oxford University Press in association with the Institute of Ismaili Studies, 2013).", note: { en: "Studies of commentators' prefaces and stated aims, the method this course uses." } }
+  - { id: r18, kind: secondary, access: library, cite: "Andreas Görke and Johanna Pink (eds), Tafsir and Islamic Intellectual History: Exploring the Boundaries of a Genre (Oxford University Press in association with the Institute of Ismaili Studies, 2014).", note: { en: "Chapters on the edges of the genre, including modern commentary. Further reading for modules 10 and 11." } }
+  - { id: r19, kind: secondary, access: library, cite: "Walid A. Saleh, 'The Gloss as Intellectual History: The Hashiyahs on al-Kashshaf', Oriens 41 (2013).", note: { en: "The case for studying glosses, read for the workshop in module 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "Feras Hamza and Sajjad Rizvi, with Farhana Mayer (eds), An Anthology of Qur'anic Commentaries, vol. 1: On the Nature of the Divine (Oxford University Press in association with the Institute of Ismaili Studies, 2008).", note: { en: "Translated passages from Sunni, Shi'i, Ibadi and Sufi commentaries on the same verses, useful for module 12." } }
+  - { id: r21, kind: reference, access: library, cite: "Jane Dammen McAuliffe (ed.), Encyclopaedia of the Qur'an, 6 vols (Leiden: Brill, 2001 to 2006).", note: { en: "For articles on the periods of exegesis and on individual commentators." } }
+terms:
+  - { term: tafsir, ar: التفسير, gloss: { en: "Commentary on the Qur'an; in some authors, explanation resting on transmission." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpretation; early a synonym of tafsir, later often the choice of one possible sense on evidence." } }
+  - { term: tafsir bi-l-ma'thur, ar: التفسير بالمأثور, gloss: { en: "Commentary by transmitted reports from the Prophet, the Companions and the Successors." } }
+  - { term: tafsir bi-l-ra'y, ar: التفسير بالرأي, gloss: { en: "Commentary by reasoned opinion; divided by the tradition into the acceptable and the blameworthy." } }
+  - { term: tabaqat al-mufassirin, ar: طبقات المفسرين, gloss: { en: "The generations of commentators; also the title of biographical works about them." } }
+  - { term: mufassir, ar: المفسّر, gloss: { en: "A commentator on the Qur'an." } }
+  - { term: khutbat al-kitab, ar: خطبة الكتاب, gloss: { en: "An author's preface, where aims, sources and method are usually stated." } }
+  - { term: isra'iliyyat, ar: الإسرائيليات, gloss: { en: "Reports taken from Jewish and Christian tradition and used to fill out Qur'anic narratives." } }
+  - { term: ma'ani al-Qur'an, ar: معاني القرآن, gloss: { en: "A genre of grammatical and lexical notes on the Qur'an by early philologists." } }
+  - { term: gharib al-Qur'an, ar: غريب القرآن, gloss: { en: "The rare or difficult words of the Qur'an, and the works that explain them." } }
+  - { term: majaz, ar: المجاز, gloss: { en: "In Abu 'Ubayda, the ways of expression of the Arabs; later, figurative as opposed to literal usage." } }
+  - { term: i'rab al-Qur'an, ar: إعراب القرآن, gloss: { en: "The grammatical parsing of the Qur'an, and the works given to it." } }
+  - { term: qawl, ar: القول, gloss: { en: "An opinion reported from an earlier authority on the meaning of a verse." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "A commentator's stated preference for one reported opinion over others." } }
+  - { term: mas'ala, ar: المسألة, gloss: { en: "A numbered question into which a commentator such as al-Razi divides his treatment of a verse." } }
+  - { term: ahkam al-Qur'an, ar: أحكام القرآن, gloss: { en: "The legal verses, and the genre of commentary devoted to them within a school of law." } }
+  - { term: tafsir ishari, ar: التفسير الإشاري, gloss: { en: "Allusive commentary: meanings a verse suggests to those on the spiritual path, beside its outward sense." } }
+  - { term: zahir, ar: الظاهر, gloss: { en: "The outward or apparent sense of a text." } }
+  - { term: batin, ar: الباطن, gloss: { en: "The inward sense; a term used differently by Sufi and by Isma'ili authors." } }
+  - { term: i'tizal, ar: الاعتزال, gloss: { en: "The Mu'tazili school of theology, built on five principles beginning with divine unity and justice." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss: notes written on a commentary or on a base text." } }
+  - { term: mukhtasar, ar: المختصر, gloss: { en: "An abridgement of a longer work." } }
+  - { term: munasaba, ar: المناسبة, gloss: { en: "The connection between one verse or sura and the next, as commentators explain it." } }
+  - { term: asbab al-nuzul, ar: أسباب النزول, gloss: { en: "The occasions on which verses are reported to have been revealed." } }
+  - { term: qira'at, ar: القراءات, gloss: { en: "The transmitted readings of the Qur'an, which commentators cite and explain." } }
+  - { term: tafsir 'ilmi, ar: التفسير العلمي, gloss: { en: "Commentary that relates verses to the natural sciences; a modern current with its critics." } }
+  - { term: tafsir bayani, ar: التفسير البياني, gloss: { en: "The literary approach to commentary proposed by Amin al-Khuli and applied by Bint al-Shati'." } }
+  - { term: nazm, ar: النظم, gloss: { en: "The ordered arrangement of words, verses or a sura, taken as a key to meaning." } }
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law or doctrine to which a commentator belongs." } }
+  - { term: manhaj, ar: المنهج, gloss: { en: "A commentator's method, as stated in his preface and as shown in his practice." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on authors, dates and works met earlier and closes with practice on a passage, with feedback on each answer. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different passages." }
+  authentic:
+    title: { en: "A documented profile of one commentary" }
+    minutes: 300
+    brief: { en: "Choose one commentary from the course list that you did not read closely in QUR301 or QUR401. Read its preface and its treatment of two assigned passages in Arabic, one legal or doctrinal and one narrative. Write 1,500 to 1,800 words that set out: the author, his dates, region and affiliations in law and theology as the sources document them; what he says he is doing; the shape of a typical entry; at least three sources he uses, named or unnamed, traced to their origin; where al-Suyuti or al-Dhahabi and one modern study place the work; and whether the two passages bear that placing out. Tie every claim to a volume and page of a named edition or to a named study. Mark what you could not verify. Do not say which interpretation of the passages is correct: the profile describes a book." }
+    rubric:
+      - { criterion: "Accuracy of the description", levels: ["Author, date or school is wrong or confused", "Basic facts are right; the method is described vaguely", "Facts and method are accurate and drawn from the text", "Accurate, precise, and alert to where the author's practice departs from his preface"] }
+      - { criterion: "Use of the Arabic text", levels: ["Relies on secondary summaries only", "Quotes the text but misreads parts of it", "Reads the preface and both passages correctly and cites them by page", "Reads closely, marks the parts of each entry and notes difficulties of reading"] }
+      - { criterion: "Tracing of sources", levels: ["No sources are traced", "Sources are named but not checked", "Three sources are traced to their origin with references", "Sources are traced, unnamed borrowings are shown by comparison, and uncertain cases are marked"] }
+      - { criterion: "Fair attribution and restraint", levels: ["Ranks schools or decides between interpretations", "Mostly descriptive; some loaded labels", "Every position is attributed and neutrally labelled", "Each position is stated as its holders would state it, and the limits of the profile are stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of authors, dates, works and terms; placing and marking of unseen passages from commentaries of several currents; and one extended answer that tests a published classification against a passage supplied. It is not timed and can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: QSP410.O1, weight: 20, demand: analyze }
+      - { outcome: QSP410.O2, weight: 10, demand: remember }
+      - { outcome: QSP410.O3, weight: 10, demand: understand }
+      - { outcome: QSP410.O4, weight: 20, demand: apply }
+      - { outcome: QSP410.O5, weight: 10, demand: analyze }
+      - { outcome: QSP410.O6, weight: 10, demand: understand }
+      - { outcome: QSP410.O7, weight: 15, demand: evaluate }
+      - { outcome: QSP410.O8, weight: 5, demand: create }
+labs: [tafsir-comparison, intellectual-lineage]
+scope_notes:
+  en: >-
+    This course is a history of what commentators wrote and how. It compares their methods and does not produce a
+    new authoritative interpretation of any verse. It draws no legal ruling from the legal commentaries and ranks no
+    school of law or theology. Athari, Ash'ari, Maturidi, Mu'tazili, Sufi, Twelver, Zaydi, Isma'ili and Ibadi works
+    are described from their own books and labelled accurately. Assessments of narrators and reports are quoted
+    from the scholars who made them. No verse is typed here; verses are cited by number.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

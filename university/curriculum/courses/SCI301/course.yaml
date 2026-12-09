@@ -1,0 +1,284 @@
+id: SCI301
+kind: core
+title:
+  en: "History of science and mathematics in Islamic civilization"
+  ar: "تاريخ العلوم والرياضيات في الحضارة الإسلامية"
+short:
+  en: Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.
+  ar: الجبر وقياس الأرض ونماذج الكواكب والمناظر والطب والآلات، تُعاد من مصادرها وتُختبر بالمحاكاة، مع وزن كل دعوى بدليلها.
+domain: science
+domains: [science, history]
+year: 3
+semester: 6
+hours: 80
+requires: [HIS202]
+concurrent: []
+description:
+  en: >-
+    This course studies what the scientists of Islamic civilization did, by doing some of it again. It follows
+    the main fields from the eighth to the fifteenth century: reckoning, algebra, geometry and trigonometry, the
+    measurement of the Earth, astronomy, optics, medicine and engineering. In each you start from a documented
+    text in translation, with its key terms in Arabic: a problem of al-Khwarizmi solved in words, al-Biruni's
+    account of measuring the Earth from a mountain, Ibn al-Haytham's experiment with lamps and an aperture, a
+    machine of al-Jazari. You work the method as its author did, restate it in modern notation, and keep the two
+    apart. In the laboratories you run deterministic simulations, in which the same inputs always give the same
+    outputs, validate them against the figures in the source, and test how sensitive each result is to its
+    measurements. The second thread is judgment: you learn to grade claims of priority, of influence and of
+    decline against their evidence, and to rewrite an overstated claim so that it says what the sources support.
+    The course ends with a validated simulation and a lab report. The optional bridge unit BRG006 refreshes the
+    school mathematics the laboratories use.
+why:
+  en: >-
+    SSP410, SSP510 and SSP511 require this course and study the mathematical, astronomical and optical methods
+    in depth, and SSP512 builds its capstone experiment on them. It is a foundation course of the science and
+    architecture track. HIS301 traced the routes by which the sciences travelled; this course supplies their
+    content. Its habit of separating what a source says from what is claimed for it serves every later research
+    course.
+outcomes:
+  - { id: SCI301.O1, level: evaluate, text: { en: "Reproduce documented methods of the mathematicians, astronomers, opticians, physicians and engineers of Islamic civilization from their sources, and evaluate the historical claims made about them against the evidence." } }
+  - { id: SCI301.O2, level: remember, text: { en: "Identify the principal scientists, works, institutions and dates from the eighth to the fifteenth century and place them on a timeline and a map." } }
+  - { id: SCI301.O3, level: understand, text: { en: "Explain how a historical method worked in its author's own terms: reckoning in sixties, algebra in words, the sine and the shadow, models of circles, rays through an aperture." } }
+  - { id: SCI301.O4, level: apply, text: { en: "Carry out a historical procedure by hand as the source gives it, then restate it in modern notation, keeping the two versions apart." } }
+  - { id: SCI301.O5, level: apply, text: { en: "Run a deterministic simulation of a documented measurement or experiment and validate it against the figures or observations the source reports." } }
+  - { id: SCI301.O6, level: analyze, text: { en: "Distinguish historical reconstruction from modern science, and analyse the sources of error and the sensitivity of a historical result to its measurements." } }
+  - { id: SCI301.O7, level: evaluate, text: { en: "Grade a claim of priority, influence or decline as documented, probable, possible or unsupported, and rewrite an overstated claim to match its evidence." } }
+  - { id: SCI301.O8, level: create, text: { en: "Write a lab report that another person could reproduce, giving source, method, model, parameters, validation, sensitivity and limits." } }
+modules:
+  - n: 1
+    title: { en: "Studying the science of the past", ar: "دراسة علوم الماضي" }
+    summary: { en: "You begin with a single problem from al-Khwarizmi, written entirely in words, and follow his steps before any theory is given. From it come the working rules of the course: keep what the source says, its modern restatement and what is known today in three separate columns; ask who a scientist was, where, when and in what language; and test any claim of a first by asking what the earliest source says. A short diagnostic points you to the bridge unit BRG006 if the mathematics needs refreshing." }
+    outcomes: [SCI301.O1, SCI301.O6, SCI301.O7]
+    practice_minutes: 70
+    practice: { en: "Fill the three columns for five short passages; place twenty scientists on a timeline and a map with language and patron; grade six one-sentence claims by the evidence supplied; take the mathematics diagnostic and note which bridge topics, if any, to revise." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "A problem written in words", ar: "مسألة مكتوبة بالكلمات" }, objectives: ["Follow al-Khwarizmi's solution of a square and ten roots equal to thirty-nine dirhams, step by step", "List what is unfamiliar: no symbols, no negative numbers, money as the unit", "Check his answer, a root of three, by substitution"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Reconstruction and modern science, kept apart", ar: "إعادة البناء التاريخي والعلم الحديث: الفصل بينهما" }, objectives: ["Sort statements about a method into three columns: what the source says, a modern restatement, and what is known today", "Explain why a modern formula is a translation and not what the author wrote", "Name two errors of hindsight and give an example of each"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Who, where, when and in what language", ar: "مَن وأين ومتى وبأي لغة" }, objectives: ["Place the main centres of science from Baghdad to Samarqand and Cordoba on a map, recalling HIS202", "Recognise that the scientists were Muslims, Christians, Jews and Sabians who wrote mostly in Arabic and later also in Persian", "Explain the terms Arabic science and Islamic science and what each leaves out"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: testing a claim of a first", ar: "ورشة: اختبار دعوى الأسبقية" }, objectives: ["Ask three questions of any claim: what the source says, how early the source is, and what first is taken to mean", "Define the four grades: documented, probable, possible, unsupported", "Grade four claims from supplied evidence and justify each grade"] }
+  - n: 2
+    title: { en: "Numbers and reckoning", ar: "الأعداد والحساب" }
+    summary: { en: "Three systems of reckoning lived side by side: finger reckoning with numbers written out in words, the sexagesimal system of the astronomers written in letters, and Indian numerals worked on a dust board. You read the earliest surviving Arabic arithmetic, written in Damascus in 341/952 to 953, which moves the Indian methods to paper and uses decimal fractions, then compute in sixties, and end with al-Kashi's decimal fractions and his value for the circumference of the circle." }
+    outcomes: [SCI301.O2, SCI301.O3, SCI301.O4]
+    practice_minutes: 70
+    practice: { en: "Write twenty numbers in letter numerals and in sixties; add and multiply ten pairs of sexagesimal numbers by hand; work three of al-Uqlidisi's procedures as he describes them and then in modern notation; convert al-Kashi's sexagesimal value of the circle to decimals." }
+    primary_source: { en: "A passage of al-Uqlidisi's Kitab al-fusul fi al-hisab al-hindi in Saidan's translation, with the key terms in Arabic: you carry out the procedure he describes on paper and note where he uses a decimal fraction." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three ways of reckoning", ar: "ثلاث طرائق في الحساب" }, objectives: ["Describe finger reckoning, the letter numerals with sexagesimal fractions, and Indian reckoning on the dust board", "State what is known of al-Khwarizmi's lost Arabic treatise on Indian reckoning, which survives in Latin versions", "Explain how the word algorithm comes from his name"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Uqlidisi's arithmetic", ar: "كتاب الفصول للأقليدسي" }, objectives: ["Read a passage of al-Uqlidisi's book of 341/952 to 953 in translation with its Arabic terms", "Carry out one of his procedures on paper as he describes it", "Identify his use of decimal fractions and state how the claim of priority should be worded"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reckoning in sixties", ar: "الحساب الستيني" }, objectives: ["Read and write a sexagesimal number with degrees, minutes and seconds", "Add and multiply two sexagesimal numbers by hand", "Explain why astronomers kept this system for a thousand years"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Al-Kashi: decimal fractions and the circle", ar: "الكاشي: الكسور العشرية ومحيط الدائرة" }, objectives: ["Describe al-Kashi's Miftah al-hisab of 830/1427 and its systematic use of decimal fractions", "Describe his treatise on the circumference of 827/1424 and the precision of its value", "Outline his method of doubling the sides of a polygon, without reproducing every step"] }
+  - n: 3
+    title: { en: "Algebra I: al-Khwarizmi", ar: "الجبر ١: الخوارزمي" }
+    summary: { en: "Al-Khwarizmi's short book on restoration and balancing, written in Baghdad under al-Ma'mun, gave algebra its name. You read its preface and vocabulary, learn the six types to which every problem is reduced, work the rule for a square and roots equal to a number, and draw the figure by which he proves it. A final lesson looks at the two harder types and at what the book does not contain." }
+    outcomes: [SCI301.O1, SCI301.O3, SCI301.O4]
+    practice_minutes: 70
+    practice: { en: "Classify fifteen problems stated in words under the six types; solve ten by al-Khwarizmi's rules in words and then in symbols; draw the completion of the square for two further problems; state for five equations whether his rules give two roots, one or none." }
+    primary_source: { en: "The problem of a square and ten roots equal to thirty-nine dirhams from al-Khwarizmi's Kitab al-jabr wa-l-muqabala, in Arabic with Rosen's translation: you copy the solution step by step and label each step in modern notation in a separate column." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The book and its vocabulary", ar: "الكتاب ومصطلحاته" }, objectives: ["Read the preface in translation and state the uses the author names: inheritance, trade and surveying", "Define root, square and simple number in his vocabulary, with the Arabic terms", "Define restoration and balancing from his own examples"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The six types of equation", ar: "المسائل الست" }, objectives: ["State the three simple and the three compound types in his words", "Reduce a problem stated in words to one of the six types", "Explain why six types are needed when no negative numbers are admitted"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Workshop: the rule and its proof by a figure", ar: "ورشة: القاعدة وبرهانها بالشكل" }, objectives: ["Apply the rule to a square and ten roots equal to thirty-nine: halve the roots, square, add, take the root, subtract, giving three", "Draw his figure that completes the square, with the geometric design tool", "Explain why he gives a proof by a figure and what that owes to Greek geometry"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Two roots, no root, and what is absent", ar: "جذران ولا جذر وما غاب عن الكتاب" }, objectives: ["Work his example of a square and twenty-one equal to ten roots, with its two roots three and seven", "State his condition for a problem of this type to be impossible", "Summarise what is known and not known of his Babylonian, Greek and Indian antecedents"] }
+  - n: 4
+    title: { en: "Algebra II and geometry", ar: "الجبر ٢ والهندسة" }
+    summary: { en: "Within three centuries algebra had grown far beyond its first book. You survey the proof Thabit ibn Qurra supplied from Euclid, the work of Abu Kamil, and the algebra of polynomials in al-Karaji and al-Samaw'al. You then study al-Khayyam's treatment of cubic equations by intersecting conic sections and find one root yourself by drawing. The module ends with the attempts to prove Euclid's parallel postulate, and what may fairly be claimed for them." }
+    outcomes: [SCI301.O2, SCI301.O3, SCI301.O4, SCI301.O7]
+    practice_minutes: 70
+    practice: { en: "Place eight algebraists on a timeline with one contribution each; classify ten cubic equations by al-Khayyam's types; find the root of two cubics by drawing and check each numerically; grade four claims about the parallel postulate by the evidence supplied." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "After al-Khwarizmi", ar: "بعد الخوارزمي" }, objectives: ["Describe Thabit ibn Qurra's proof of the rules from Euclid's Elements", "Describe Abu Kamil's extension of algebra to irrational quantities", "Describe the algebra of polynomials in al-Karaji and al-Samaw'al"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Al-Khayyam and the cubic", ar: "الخيام ومعادلات الدرجة الثالثة" }, objectives: ["Describe al-Khayyam's classification of equations up to the third degree", "Follow his solution of a cube and sides equal to a number by a parabola and a circle", "State what he says he could not do: find the root by calculation"] }
+      - { n: 3, kind: lab, minutes: 80, title: { en: "Laboratory: a root found by a figure", ar: "مختبر: جذر يُستخرج بالشكل الهندسي" }, objectives: ["Draw the parabola and the circle for one cubic in the geometric design tool", "Read the root from the point of intersection", "Check the root numerically and record the difference between the drawn and the computed value"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The parallel postulate", ar: "مصادرة التوازي" }, objectives: ["State Euclid's parallel postulate and why it troubled geometers", "Describe the attempts of Ibn al-Haytham, al-Khayyam and Nasir al-Din al-Tusi to prove it", "Evaluate the claim that they anticipated non-Euclidean geometry"] }
+  - n: 5
+    title: { en: "Trigonometry and the sphere", ar: "علم المثلثات والكرة" }
+    summary: { en: "Astronomy needed a mathematics of arcs and angles. You follow the passage from Ptolemy's chord to the sine received from India, the addition of the tangent as the shadow of a gnomon, the theorems for triangles on a sphere, and the making of trigonometry into a discipline of its own by Nasir al-Din al-Tusi. The direction of Mecca is studied as the mathematical problem that drove much of this work, and one historical calculation is reproduced. The result is history, not a direction to use." }
+    outcomes: [SCI301.O2, SCI301.O3, SCI301.O4, SCI301.O6]
+    practice_minutes: 70
+    practice: { en: "Convert ten chords to sines for a radius of sixty; solve four right spherical triangles with the sine theorem; reproduce a second historical qibla calculation from its author's coordinates and compare it with a modern formula on the same inputs; list the sources of the difference." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the chord to the sine", ar: "من الوتر إلى الجيب" }, objectives: ["Explain the chord of Ptolemy and the half-chord received from Indian astronomy", "Trace the word sine through Sanskrit, Arabic jayb and Latin sinus", "Describe al-Battani's use of the sine in his astronomical handbook"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The shadow and the new theorems", ar: "الظل والنظريات الجديدة" }, objectives: ["Explain the tangent as the shadow of a gnomon and its tabulation by Abu al-Wafa'", "State the sine theorem for triangles on a sphere, and the dispute over its discoverer that al-Biruni reports", "Describe Nasir al-Din al-Tusi's treatise on the quadrilateral as trigonometry treated apart from astronomy"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The qibla as a problem of the sphere", ar: "القبلة مسألةً في الهندسة الكروية" }, objectives: ["State the problem: two places given by latitude and longitude, and the direction between them", "Distinguish the approximate methods from the exact methods of the ninth and tenth centuries", "Describe al-Khalili's qibla table of fourteenth-century Damascus"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: one historical calculation, reproduced", ar: "مختبر: إعادة حساب تاريخي واحد" }, objectives: ["Reproduce one historical qibla calculation from the coordinates its author used, such as al-Biruni's for Ghazna", "Compare the result with a modern formula on the same inputs and then on modern coordinates", "Show that most of the difference comes from the longitudes available, and state that the exercise is not for use"] }
+  - n: 6
+    title: { en: "Measuring the Earth", ar: "قياس الأرض" }
+    summary: { en: "How large is the Earth? You study two documented answers. Under al-Ma'mun, surveyors measured the length of a degree on a plain. Two centuries later al-Biruni, at the fort of Nandana, measured the height of a mountain and the dip of the horizon from its top and computed the radius by geometry. You read his account, derive the geometry, compute with his figures and then test in a simulation how much a small error in the angle changes the answer." }
+    outcomes: [SCI301.O1, SCI301.O5, SCI301.O6]
+    practice_minutes: 70
+    practice: { en: "Compute the circumference from three reported values of the degree and show the effect of the uncertain length of the mile; rederive al-Biruni's formula from a blank figure; run the simulation for five mountain heights and tabulate the dip; write 200 words on what may fairly be said of his accuracy." }
+    primary_source: { en: "Al-Biruni's account of his measurement at Nandana, from Tahdid nihayat al-amakin in Jamil Ali's translation with the key terms in Arabic: you list the quantities he measured, the instrument he used and the steps of his computation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The measurement ordered by al-Ma'mun", ar: "قياس المأمون" }, objectives: ["Describe the measurement of a degree on the plain of Sinjar from the reports", "State the values the sources give, which differ among themselves, such as 56 and two thirds miles", "Explain why the uncertain length of the cubit and the mile limits any modern comparison"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Biruni at Nandana", ar: "البيروني في نندنة" }, objectives: ["Read al-Biruni's account of his method in translation with its Arabic terms", "List the two things he measured: the height of the mountain and the dip of the horizon, which he gives as 34 minutes of arc", "State why he preferred this method to walking a degree across a desert"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Workshop: the geometry of the dip", ar: "ورشة: هندسة انحطاط الأفق" }, objectives: ["Draw the figure: the centre of the Earth, the mountain top and the tangent to the horizon", "Derive in modern notation that the radius equals the height times the cosine of the dip, divided by one minus that cosine", "Compute the radius from the figures he reports and compare it with the value he states"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: how sensitive is the result?", ar: "مختبر: ما مدى حساسية النتيجة؟" }, objectives: ["Run the simulation with his inputs and confirm that it returns the result of the hand computation", "Change the dip by one minute of arc and record the change in the radius, about six per cent", "Explain how atmospheric refraction, unknown to the method, lowers the observed dip, and what follows for claims about his accuracy"] }
+  - n: 7
+    title: { en: "Astronomy: tables, instruments and models", ar: "علم الفلك: الأزياج والآلات والنماذج" }
+    summary: { en: "Astronomy was the most continuously practised science. You learn what a zij contains and where the great observatories stood, how the astrolabe and the mosque timekeeper turned the sky into hours, and how astronomers from Ibn al-Haytham onward criticised Ptolemy's models on physical grounds and built new ones. In the laboratory you simulate the device of Nasir al-Din al-Tusi and then examine, as a question of evidence, what links these models to Copernicus." }
+    outcomes: [SCI301.O2, SCI301.O3, SCI301.O5, SCI301.O7]
+    practice_minutes: 70
+    practice: { en: "Label the parts of an astrolabe and read an altitude from a displayed one; place six zijes and three observatories on a timeline; run the Tusi couple for three sets of radii and describe the motion; sort twelve statements about Copernicus into documented, inferred and unsupported." }
+    primary_source: { en: "The passage of Nasir al-Din al-Tusi's Tadhkira that describes the device of two circles, in Ragep's translation with the key terms in Arabic: you restate the construction and say what motion he claims it produces." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The zij and the observatory", ar: "الزيج والمرصد" }, objectives: ["List what a zij contains: tables, parameters and instructions for their use", "Describe the observatories of Maragha, founded in 657/1259, and Samarqand, built about 823/1420", "Explain what an observatory needed: a patron, a staff, instruments and years"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The astrolabe and the timekeeper", ar: "الأسطرلاب والموقِّت" }, objectives: ["Name the parts of an astrolabe and state what each does", "Describe the office of the mosque timekeeper from the thirteenth century and the work of Ibn al-Shatir in Damascus", "Explain how the times of prayer were defined astronomically, as history and not as a timetable to use"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Doubts about Ptolemy and new models", ar: "الشكوك على بطلميوس والنماذج الجديدة" }, objectives: ["State Ibn al-Haytham's objection to the equant in his Doubts about Ptolemy", "Describe the device of al-Tusi and the lemma of al-'Urdi as tools for replacing the equant", "Describe the models of Ibn al-Shatir and what they removed"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: the Tusi couple, and the Copernicus question", ar: "مختبر: مزدوجة الطوسي ومسألة كوبرنيكوس" }, objectives: ["Simulate a circle rolling inside a circle of twice its radius and confirm the straight-line motion al-Tusi describes", "State what is documented: the mathematical likeness of Ibn al-Shatir's models to those of Copernicus, shown by Roberts and Kennedy in the 1950s", "State what is not documented, the route of transmission, and grade the claim accordingly"] }
+  - n: 8
+    title: { en: "Optics", ar: "علم المناظر" }
+    summary: { en: "Ibn al-Haytham's Book of Optics changed the question of vision from what leaves the eye to what enters it, and argued its case by arranged tests. You survey the theories he inherited, read his experiment with lamps and an aperture, and reproduce it in a simulation of rays, noting what a modern account would add. A last lesson follows refraction and the rainbow in Ibn Sahl and Kamal al-Din al-Farisi, and the book's long life in Latin." }
+    outcomes: [SCI301.O1, SCI301.O3, SCI301.O5, SCI301.O6]
+    practice_minutes: 70
+    practice: { en: "Attribute ten statements about vision to the theory that holds them; predict and then simulate the pattern on the wall for four arrangements of lamps, aperture and screen; fill the three columns for the experiment; grade three claims made about Ibn al-Haytham's method." }
+    primary_source: { en: "Ibn al-Haytham's description of the experiment with several lamps facing one aperture, from Book I of Kitab al-Manazir in Sabra's translation with the key terms in Arabic: you list the arrangement, what he observes and what he concludes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How do we see? The theories before Ibn al-Haytham", ar: "كيف نبصر؟ النظريات قبل ابن الهيثم" }, objectives: ["State the theory of visual rays from the eye in Euclid and Ptolemy", "State the theories of forms entering the eye, and Galen's account", "Describe al-Kindi's defence of visual rays and what Ibn al-Haytham kept from the mathematicians"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Ibn al-Haytham's experiment with lamps and an aperture", ar: "تجربة ابن الهيثم بالسُّرُج والثقب" }, objectives: ["Read his description of the experiment in translation with its Arabic terms", "List the arrangement, the observation and the conclusion: light from each lamp travels in straight lines and the lights do not mix", "Explain his term for testing by arranged observation"] }
+      - { n: 3, kind: lab, minutes: 80, title: { en: "Laboratory: the dark chamber", ar: "مختبر: البيت المظلم" }, objectives: ["Simulate three lamps, an aperture and a wall, and confirm the reversed order of the spots he reports", "Screen one lamp and confirm that only its spot disappears", "Vary the size of the aperture, record the result, and note what a modern account adds that his does not contain"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Refraction, the rainbow and the Latin Alhazen", ar: "الانعطاف وقوس قزح وابن الهيثم في اللاتينية" }, objectives: ["Describe Ibn Sahl's treatise on burning instruments and how historians word what it contains about refraction", "Describe Kamal al-Din al-Farisi's use of a glass sphere filled with water as a model of a raindrop", "Trace the Book of Optics into Latin and its printing in 1572"] }
+  - n: 9
+    title: { en: "Medicine", ar: "الطب" }
+    summary: { en: "Medicine joined a Greek theoretical inheritance to hospitals, case notes and large works of synthesis. You study the hospital as an endowed institution, read al-Razi distinguishing smallpox from measles, meet the Canon of Ibn Sina with its conditions for testing a drug, and the surgery of al-Zahrawi. A seminar examines what Ibn al-Nafis wrote about the passage of blood through the lungs and what is claimed for it. The theory of humours is explained as history. Nothing here is medical advice." }
+    outcomes: [SCI301.O2, SCI301.O3, SCI301.O7]
+    practice_minutes: 70
+    practice: { en: "Place three hospitals and six physicians on a timeline and map; tabulate the signs by which al-Razi separates the two diseases; restate Ibn Sina's conditions for testing a drug and compare them with a modern trial in the three columns; grade four claims about medical firsts." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Hospitals and the medical tradition", ar: "البيمارستانات والتقليد الطبي" }, objectives: ["Describe the hospitals of Baghdad, Damascus and Cairo, founded in 372/982, 549/1154 and 683/1284, as endowed institutions", "Explain the theory of the four humours as the framework physicians inherited, as history only", "Recall from HIS202 how an endowment paid for such an institution"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Razi at the bedside", ar: "الرازي عند سرير المريض" }, objectives: ["Read a passage of al-Razi's treatise on smallpox and measles in Greenhill's translation", "List the signs by which he tells the two diseases apart", "Describe his case notes and his book of doubts about Galen as evidence of his method"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Canon, the testing of drugs, and surgery", ar: "القانون واختبار الأدوية والجراحة" }, objectives: ["Outline the five books of Ibn Sina's Canon and its later use in Latin", "State the conditions the Canon sets for testing the power of a drug", "Describe the treatise on surgery in al-Zahrawi's Tasrif and its drawings of instruments"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Ibn al-Nafis: what he wrote and what is claimed", ar: "ابن النفيس: ما كتبه وما يُنسب إليه" }, objectives: ["State what Ibn al-Nafis wrote in his commentary on the anatomy of the Canon: blood passes from the right to the left side of the heart through the lungs", "Distinguish this from the circulation of the blood described by Harvey in 1628", "Grade the claim that sixteenth-century European writers took the idea from him"] }
+  - n: 10
+    title: { en: "Machines and the balance", ar: "الآلات والميزان" }
+    summary: { en: "The science of ingenious devices produced books in which machines are described closely enough to be built. You study the trick vessels and controls of the Banu Musa, read one device from al-Jazari's book of 602/1206, and learn how al-Khazini's balance of wisdom used weighing in air and in water to tell pure metal from alloy. In the laboratory you simulate that balance and compare the specific weights the source reports with modern values." }
+    outcomes: [SCI301.O2, SCI301.O3, SCI301.O5]
+    practice_minutes: 70
+    practice: { en: "Label the working parts of two devices from their descriptions; explain in your own words how one of al-Jazari's water clocks keeps a steady flow; run the balance simulation for five samples and compute the share of each metal; fill the three columns for the balance." }
+    primary_source: { en: "The description of one device from al-Jazari's book, in Hill's translation with the key terms in Arabic and the original drawing: you list its parts and the order in which he tells the reader to make and assemble them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Banu Musa and the ingenious devices", ar: "بنو موسى وكتاب الحيل" }, objectives: ["Describe the three brothers and their book of devices of the third/ninth century", "Explain how a siphon and a float valve work in one of their vessels", "Explain what automatic control means in these devices"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Jazari: a machine described so that it can be built", ar: "الجزري: آلة موصوفة لتُصنع" }, objectives: ["Read the description of one device in translation with its drawing", "List its parts, materials and order of assembly as he gives them", "Describe the range of the book: clocks, vessels, fountains and machines for raising water"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The balance of wisdom", ar: "ميزان الحكمة" }, objectives: ["Describe al-Khazini's book of 515/1121 and the balance it explains", "Explain how weighing a body in air and in water gives its specific weight", "Describe al-Biruni's earlier measurements, which al-Khazini reports"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: weighing in air and in water", ar: "مختبر: الوزن في الهواء وفي الماء" }, objectives: ["Simulate the weighing of a sample in air and in water and compute its specific weight", "Compute the shares of gold and silver in a simulated alloy", "Compare the specific weights the source reports with modern values and suggest reasons for the differences"] }
+  - n: 11
+    title: { en: "Evaluating historical claims", ar: "تقويم الدعاوى التاريخية" }
+    summary: { en: "By now you have met many claims in passing. This module treats judging them as a skill. You take apart claims of priority, including one that rests on a single late source; separate what is documented about transmission to Europe from what is inferred; and weigh the thesis that science declined after the twelfth century against the replies of Sabra, Saliba and Dallal. A workshop rewrites popular claims so that each says what its evidence supports." }
+    outcomes: [SCI301.O1, SCI301.O6, SCI301.O7]
+    practice_minutes: 70
+    practice: { en: "Grade twelve claims of priority or influence and justify each grade in two sentences; summarise both sides of the decline debate in 250 words; rewrite six claims from popular sources so that each matches its evidence, and note what was removed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The anatomy of a claim of priority", ar: "بنية دعوى الأسبقية" }, objectives: ["Break a claim into who, what, when, according to which source, and first in what sense", "Examine the report of Ibn Firnas's flight, which rests on a source written seven centuries later", "Reword the claims that al-Khwarizmi invented algebra and that Ibn al-Haytham was the first scientist so that each is defensible"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Transmission to Europe: documented and inferred", ar: "الانتقال إلى أوروبا: الموثَّق والمستنتَج" }, objectives: ["List cases of documented transmission: a named translator, a dated Latin version, surviving manuscripts", "List cases that are inferred from likeness alone", "Explain why likeness without a route is graded lower than a documented translation"] }
+      - { n: 3, kind: seminar, minutes: 80, title: { en: "The decline thesis and its critics", ar: "مقولة الانحطاط ونقّادها" }, objectives: ["State the older account in which science withered after al-Ghazali", "Summarise Sabra's account of appropriation and naturalization and the evidence of Saliba and Dallal for later work", "Name later institutions that the older account must explain, such as Maragha, Samarqand and the Istanbul observatory of 985/1577"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: rewriting a popular claim", ar: "ورشة: إعادة صياغة دعوى شائعة" }, objectives: ["Rewrite five popular claims so that each states what the sources support", "Mark in each what was removed and why", "State why this course neither reads modern science into scripture nor tests scripture by science"] }
+  - n: 12
+    title: { en: "The validated simulation and lab report, and review", ar: "المحاكاة المحقَّقة وتقرير المختبر والمراجعة" }
+    summary: { en: "The last module prepares the assessment and reviews the course. A simulation is validated when it reproduces the figures or observations of the source it models, and you practise this on a small model with three test cases from al-Khwarizmi. You learn the parts of a lab report that another person could repeat, and you review the people, the methods and the grades of evidence." }
+    outcomes: [SCI301.O1, SCI301.O5, SCI301.O8]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of scientists, works, dates and methods; validate one supplied simulation against its source and find the planted fault in another; draft the method and validation sections of a practice report; grade five unseen claims." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What validated means", ar: "معنى التحقق من المحاكاة" }, objectives: ["Define validation as agreement between a model and the figures or observations in its source", "Distinguish validating a model of a historical method from testing whether the method was right", "Choose test cases, including one the model should fail"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Laboratory: validating a small model", ar: "مختبر: التحقق من نموذج صغير" }, objectives: ["Set up al-Khwarizmi's rules as a model and run his three worked examples", "Confirm the roots he gives: three; three and seven; four", "Record inputs, outputs and the comparison in a table another person could check"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing the lab report", ar: "كتابة تقرير المختبر" }, objectives: ["Outline the report: source, method in the source's terms, model, parameters, validation, sensitivity, limits", "Keep the source's account and the modern restatement in separate sections", "Write a limits section that says what the simulation does not show"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Place twenty scientists, works and institutions on a timeline without notes", "Explain three methods in their authors' terms", "Grade five unseen claims and rewrite the two weakest"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Muhammad ibn Musa al-Khwarizmi (fl. c. 215/830), al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala. Arabic and English: The Algebra of Mohammed ben Musa, ed. and trans. Frederic Rosen (London: Oriental Translation Fund, 1831).", note: { en: "The set text of module 3. Its worked problems are read in Arabic with Rosen's translation." } }
+  - { id: r2, kind: primary, access: library, cite: "Roshdi Rashed, Al-Khwarizmi: The Beginnings of Algebra (London: Saqi, 2009).", note: { en: "A modern critical edition of the Arabic with an English translation and a long historical introduction. Use it to check Rosen." } }
+  - { id: r3, kind: primary, access: library, cite: "Abu al-Hasan al-Uqlidisi, Kitab al-fusul fi al-hisab al-hindi (341/952 to 953). English: The Arithmetic of al-Uqlidisi, trans. A. S. Saidan (Dordrecht: Reidel, 1978).", note: { en: "The earliest surviving Arabic arithmetic. A passage is worked in module 2." } }
+  - { id: r4, kind: primary, access: library, cite: "'Umar al-Khayyam (d. c. 526/1131), treatise on the demonstration of problems of algebra. English: The Algebra of Omar Khayyam, trans. Daoud S. Kasir (New York: Teachers College, Columbia University, 1931).", note: { en: "The source for the cubic equations of module 4." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Biruni (d. c. 440/1048), Tahdid nihayat al-amakin li-tashih masafat al-masakin. English: The Determination of the Coordinates of Positions for the Correction of Distances between Cities, trans. Jamil Ali (Beirut: American University of Beirut, 1967).", note: { en: "Contains his account of measuring the Earth and his qibla for Ghazna. Read in modules 5 and 6." } }
+  - { id: r6, kind: primary, access: library, cite: "Nasir al-Din al-Tusi (d. 672/1274), al-Tadhkira fi 'ilm al-hay'a. Arabic and English: F. J. Ragep, Nasir al-Din al-Tusi's Memoir on Astronomy, 2 vols (New York: Springer, 1993).", note: { en: "Contains the device of two circles. A passage is read in module 7." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn al-Haytham (d. c. 430/1040), Kitab al-Manazir. English: The Optics of Ibn al-Haytham, Books I to III: On Direct Vision, trans. A. I. Sabra, 2 vols (London: Warburg Institute, 1989).", note: { en: "The set text of module 8. The experiment with lamps and an aperture is read from Book I." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Abu Bakr al-Razi (d. c. 313/925), Kitab fi al-jadari wa-l-hasba. English: A Treatise on the Small-Pox and Measles, trans. William Alexander Greenhill (London: Sydenham Society, 1848).", note: { en: "A short clinical treatise. A passage is read in module 9." } }
+  - { id: r9, kind: primary, access: library, cite: "Max Meyerhof, 'Thirty-Three Clinical Observations by Rhazes (circa 900 A.D.)', Isis 23 (1935).", note: { en: "Case notes of al-Razi with translation. Evidence for his method at the bedside, used in module 9." } }
+  - { id: r10, kind: primary, access: library, cite: "Banu Musa ibn Shakir, Kitab al-hiyal. English: The Book of Ingenious Devices, trans. Donald R. Hill (Dordrecht: Reidel, 1979).", note: { en: "About a hundred devices of the third/ninth century. Two are studied in module 10." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn al-Razzaz al-Jazari (fl. 602/1206), al-Jami' bayna al-'ilm wa-l-'amal al-nafi' fi sina'at al-hiyal. English: The Book of Knowledge of Ingenious Mechanical Devices, trans. Donald R. Hill (Dordrecht: Reidel, 1974).", note: { en: "The set text of module 10. One device is read with its drawing." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "N. Khanikoff, 'Analysis and Extracts of Kitab mizan al-hikma (Book of the Balance of Wisdom), an Arabic Work on the Water-Balance, Written by al-Khazini in the Twelfth Century', Journal of the American Oriental Society 6 (1858 to 1860).", note: { en: "Extracts of al-Khazini's book in Arabic and English, with his tables of specific weights. The source for the laboratory of module 10." } }
+  - { id: r13, kind: primary, access: library, cite: "Victor J. Katz (ed.), The Mathematics of Egypt, Mesopotamia, China, India, and Islam: A Sourcebook (Princeton University Press, 2007).", note: { en: "Translated mathematical texts with commentary; the section on Islam is by J. L. Berggren. A source of worked passages for modules 2 to 5." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "J. L. Berggren, Episodes in the Mathematics of Medieval Islam (Springer, 1986; 2nd ed. 2016).", note: { en: "The best textbook for the mathematics of this course, with exercises. Read beside modules 2 to 5." } }
+  - { id: r15, kind: secondary, access: library, cite: "George Saliba, Islamic Science and the Making of the European Renaissance (MIT Press, 2007).", note: { en: "On the critique of Ptolemy, the new models and the question of Copernicus. Read for modules 7 and 11." } }
+  - { id: r16, kind: secondary, access: library, cite: "Ahmad Dallal, Islam, Science, and the Challenge of History (Yale University Press, 2010).", note: { en: "Short lectures on how the sciences related to religious thought and on the question of decline. Read for module 11." } }
+  - { id: r17, kind: secondary, access: library, cite: "A. I. Sabra, 'The Appropriation and Subsequent Naturalization of Greek Science in Medieval Islam: A Preliminary Statement', History of Science 25 (1987).", note: { en: "The article that reframed how the reception of Greek science is described. Read for the seminar of module 11." } }
+  - { id: r18, kind: secondary, access: library, cite: "Peter E. Pormann and Emilie Savage-Smith, Medieval Islamic Medicine (Edinburgh University Press, 2007).", note: { en: "The standard short history of medicine in the period. Read for module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Donald R. Hill, Islamic Science and Engineering (Edinburgh University Press, 1993).", note: { en: "A compact survey with a strong account of machines and the balance. Read for module 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "David A. King, In Synchrony with the Heavens: Studies in Astronomical Timekeeping and Instrumentation in Medieval Islamic Civilization, 2 vols (Brill, 2004 to 2005).", note: { en: "The fundamental study of timekeeping, the qibla and instruments. Consult for modules 5 and 7." } }
+  - { id: r21, kind: reference, access: library, cite: "E. S. Kennedy, 'A Survey of Islamic Astronomical Tables', Transactions of the American Philosophical Society 46 (1956).", note: { en: "The first catalogue of the zijes and what they contain. Reference for module 7." } }
+  - { id: r22, kind: reference, access: library, cite: "Roshdi Rashed (ed.), Encyclopedia of the History of Arabic Science, 3 vols (Routledge, 1996).", note: { en: "Survey chapters by specialists on every field of the course. Start here for further reading on any module." } }
+terms:
+  - { term: hisab, ar: الحساب, gloss: { en: "Reckoning; arithmetic as a practical art." } }
+  - { term: al-hisab al-hindi, ar: الحساب الهندي, gloss: { en: "Indian reckoning: arithmetic with nine figures and a zero in place value." } }
+  - { term: takht, ar: التخت, gloss: { en: "The dust board on which figures were written and erased." } }
+  - { term: al-hisab al-sittini, ar: الحساب الستيني, gloss: { en: "Reckoning in sixties, the system of the astronomers." } }
+  - { term: jabr, ar: الجبر, gloss: { en: "Restoration: removing a subtracted term by adding it to both sides." } }
+  - { term: muqabala, ar: المقابلة, gloss: { en: "Balancing: cancelling like terms on the two sides of an equation." } }
+  - { term: jidhr, ar: الجذر, gloss: { en: "Root: the unknown quantity; also called the thing." } }
+  - { term: "shay'", ar: الشيء, gloss: { en: "Thing: the algebraists' word for the unknown." } }
+  - { term: mal, ar: المال, gloss: { en: "Literally wealth; in algebra, the square of the root." } }
+  - { term: "ka'b", ar: الكعب, gloss: { en: "Cube: the third power of the root." } }
+  - { term: handasa, ar: الهندسة, gloss: { en: "Geometry; in later usage also engineering." } }
+  - { term: jayb, ar: الجيب, gloss: { en: "The sine, from a Sanskrit word for half-chord." } }
+  - { term: zill, ar: الظل, gloss: { en: "Shadow: the tangent or cotangent, from the shadow of a gnomon." } }
+  - { term: zij, ar: الزيج, gloss: { en: "An astronomical handbook of tables with instructions for their use." } }
+  - { term: rasad, ar: الرصد, gloss: { en: "Systematic observation of the heavens; also an observatory." } }
+  - { term: asturlab, ar: الأسطرلاب, gloss: { en: "The astrolabe: a flat model of the sky for observing and computing." } }
+  - { term: "'ilm al-miqat", ar: علم الميقات, gloss: { en: "The science of timekeeping by the sun and stars." } }
+  - { term: muwaqqit, ar: الموقِّت, gloss: { en: "The timekeeper employed by a mosque." } }
+  - { term: "'ilm al-hay'a", ar: علم الهيئة, gloss: { en: "The science of the configuration of the heavens: mathematical astronomy." } }
+  - { term: falak, ar: الفلك, gloss: { en: "A celestial orb or sphere carrying a heavenly body." } }
+  - { term: equant, gloss: { en: "Ptolemy's point about which a planet's motion is uniform, away from the centre of its circle." } }
+  - { term: "'ilm al-manazir", ar: علم المناظر, gloss: { en: "Optics: the science of vision and light." } }
+  - { term: "daw'", ar: الضوء, gloss: { en: "Light, as Ibn al-Haytham studies it." } }
+  - { term: "i'tibar", ar: الاعتبار, gloss: { en: "Ibn al-Haytham's word for testing by arranged observation." } }
+  - { term: al-bayt al-muzlim, ar: البيت المظلم, gloss: { en: "The dark chamber into which light enters through an aperture." } }
+  - { term: "in'itaf", ar: الانعطاف, gloss: { en: "Refraction: the bending of light between two media." } }
+  - { term: bimaristan, ar: البيمارستان, gloss: { en: "A hospital, usually founded and paid for by an endowment." } }
+  - { term: tibb, ar: الطب, gloss: { en: "Medicine as a learned discipline." } }
+  - { term: akhlat, ar: الأخلاط, gloss: { en: "The four humours of inherited Greek medical theory." } }
+  - { term: tajriba, ar: التجربة, gloss: { en: "Experience; in medicine, the testing of a remedy." } }
+  - { term: "'ilm al-hiyal", ar: علم الحيل, gloss: { en: "The science of ingenious devices: mechanics." } }
+  - { term: mizan al-hikma, ar: ميزان الحكمة, gloss: { en: "The balance of wisdom: al-Khazini's precision balance for weighing in air and water." } }
+  - { term: reconstruction, gloss: { en: "Working a historical method again from its source, in its own terms." } }
+  - { term: deterministic simulation, gloss: { en: "A model in which the same inputs always give the same outputs." } }
+  - { term: validation, gloss: { en: "Showing that a model reproduces the figures or observations of its source." } }
+  - { term: sensitivity, gloss: { en: "How much a result changes when one input changes a little." } }
+  - { term: priority claim, gloss: { en: "A statement that someone was the first to do or know something." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on people, works, dates or terms and closes with a procedure to carry out or a claim to grade, with feedback on each step. Every laboratory ends with a validation check against the source. None of it is timed and all of it can be repeated; later attempts draw different numbers and claims." }
+  authentic:
+    title: { en: "A validated simulation and lab report" }
+    minutes: 300
+    brief: { en: "Choose one of four documented methods: al-Biruni's measurement of the Earth from the dip of the horizon; Ibn al-Haytham's experiment with lamps and an aperture; the device of two circles of Nasir al-Din al-Tusi; or al-Khazini's weighing in air and in water. In the science laboratory, configure a deterministic simulation of the method; no programming is needed. Validate it against the figures or observations the source reports, with at least three test cases, one of which the model should fail. Test the sensitivity of the result to at least one input. Then write a lab report of 1,200 to 1,500 words with these sections: the source and its citation; the method in the source's own terms; the model in modern notation, kept apart from the source; parameters; validation; sensitivity and sources of error; one historical claim made about the method, graded as documented, probable, possible or unsupported with reasons; and limits. Attach the table of inputs and outputs so that another person can repeat the work." }
+    rubric:
+      - { criterion: "Fidelity to the source", levels: ["The method is described from memory or from a popular account", "The source is cited but its steps are paraphrased loosely", "The method is stated in the source's own terms with a precise reference", "As before, with differences between translations or editions noted where they matter"] }
+      - { criterion: "Validation", levels: ["No comparison with the source", "One comparison, without a table", "Three test cases tabulated against the source, including one the model should fail", "As before, with every mismatch explained or honestly left open"] }
+      - { criterion: "Sensitivity and error", levels: ["No analysis of error", "Error is mentioned in general terms", "One input is varied and the effect on the result is measured and reported", "As before, with the sources of error ranked and tied to the instruments and conditions of the time"] }
+      - { criterion: "Reconstruction and modern science kept apart", levels: ["Modern ideas are attributed to the historical author", "The two are separated in places but mixed in the argument", "The source's account and the modern restatement are in separate sections throughout", "As before, with a clear statement of what the author could not have known"] }
+      - { criterion: "Evaluation of a historical claim", levels: ["A claim is repeated without evidence", "A grade is given without reasons", "The claim is graded with reasons drawn from the sources", "As before, and the claim is reworded so that it states exactly what the evidence supports"] }
+      - { criterion: "Reproducibility", levels: ["Inputs or settings are missing", "Inputs are given but the steps cannot be followed", "Another person could repeat the work from the report and its table", "As before, with a limits section stating what the simulation does not show"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: people, works, institutions and dates; two historical procedures to carry out by hand and restate in modern notation; one supplied simulation to validate against its source, with a sensitivity question; and four claims of priority, influence or decline to grade and, where needed, rewrite. It is not timed and can be retaken with different procedures and claims." }
+    blueprint:
+      - { outcome: SCI301.O1, weight: 15, demand: evaluate }
+      - { outcome: SCI301.O2, weight: 10, demand: remember }
+      - { outcome: SCI301.O3, weight: 15, demand: understand }
+      - { outcome: SCI301.O4, weight: 15, demand: apply }
+      - { outcome: SCI301.O5, weight: 15, demand: apply }
+      - { outcome: SCI301.O6, weight: 10, demand: analyze }
+      - { outcome: SCI301.O7, weight: 15, demand: evaluate }
+      - { outcome: SCI301.O8, weight: 5, demand: create }
+labs: [science-lab, geometric-design, timeline-atlas]
+scope_notes:
+  en: >-
+    This course reconstructs historical methods. It does not teach modern science or mathematics, and its
+    simulations are teaching models, not instruments. Nothing in the module on medicine is medical advice, and
+    the theory of humours is explained as history only. The qibla and timekeeping calculations are historical
+    exercises and are not for use. The course does not read modern science into the Qur'an or the hadith and does
+    not test scripture by science; that literature lies outside it. Alchemy and astrology appear only as context.
+    It claims no more for any scientist than the sources support. The methods in depth belong to SSP410, SSP510
+    and SSP511, and the routes of transmission to HIS301.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

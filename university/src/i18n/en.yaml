@@ -1,0 +1,385 @@
+# Interface text, English. The other six languages mirror these keys; a missing key falls back to English.
+# Keys under "js" are also sent to the page's scripts.
+site:
+  name: Open Islamic Education
+  by: islam.museum
+  tagline: Five years of Islamic studies. Free, open, at your own pace.
+  desc: "A free, self-paced programme of Islamic studies: 60 courses in order, every lesson on this site, no account and no fees. It grants no degree or academic credit."
+  skip: Skip to the content
+  draft: "Preview. These courses are drafts written with AI and have not yet been reviewed by qualified scholars. The programme grants no degree, credit or licence."
+  draftMore: What this means
+  nodegree: This is an open-learning programme. It grants no degree, academic credit, ijaza or licence.
+  museum: Back to the museum
+nav:
+  home: Home
+  programme: Programme
+  explore: Explorer
+  pathways: Pathways
+  courses: Courses
+  labs: Labs
+  review: Review
+  progress: My progress
+  glossary: Glossary
+  search: Search
+  about: About
+  language: Language
+  theme: Theme
+  menu: Menu
+  full: Full screen
+theme:
+  light: Light
+  dark: Dark
+  sepia: Sepia
+unit:
+  h: h
+  hours: hours
+  min: min
+  courses: courses
+  course: course
+  lessons: lessons
+  lesson: lesson
+  modules: modules
+  weeks: weeks
+  years: years
+  year: Year
+  semester: Semester
+  module: Module
+  words: words
+kind:
+  core: Core course
+  capstone: Capstone
+  elective: Specialization elective
+  bridge: Bridge unit
+  primary: Primary
+  secondary: Secondary
+  reference: Reference
+  lesson: Lesson
+  reading: Reading
+  workshop: Workshop
+  lab: Lab
+  seminar: Seminar
+  review: Review
+  project: Project
+access:
+  onsite: On this site
+  open: Open access
+  public-domain: Public domain
+  library: Library
+  purchase: To buy
+level:
+  remember: Remember
+  understand: Understand
+  apply: Apply
+  analyze: Analyze
+  evaluate: Evaluate
+  create: Create
+home:
+  h1: Five years of Islamic studies. Open to everyone.
+  lede: "Sixty courses in order, from the alphabet to original research. Every lesson is on this site, with its sources, its practice and its review. Free. No account. At your own pace."
+  start: Start with lesson one
+  resume: Continue where you stopped
+  map: Open the explorer
+  choose: Choose a pathway
+  statCourses: courses in the programme
+  statHours: hours of study
+  statLessons: "lessons planned"
+  statTracks: specializations
+  statDomains: fields of knowledge
+  statFree: fees, accounts or ads
+  covTitle: "Written so far"
+  covLessons: "Lessons written: {n} of {m}"
+  covSpecs: "Courses with a full specification: {n} of {m}"
+  covNote: "Lessons are being written in order, starting from year one. Everything shown is a draft until reviewed."
+  yoursTitle: Your study
+  yoursEmpty: "You have not started yet. Your progress is kept on this device only; nothing is sent anywhere."
+  yoursDue: cards to review today
+  yoursDone: lessons completed
+  yoursStreak: days in a row
+  yearsTitle: The five years
+  yearsLede: Each year ends with something you can do that you could not do before.
+  canDo: By the end you can
+  waysTitle: Four ways to study
+  way1: The whole programme
+  way1d: "All sixty courses in order, ten semesters, one specialization and a capstone project."
+  way2: A specialization
+  way2d: "Choose one of ten fields. The map shows the courses that lead to it and the four that complete it."
+  way3: One subject
+  way3d: "Follow a single line, such as Arabic or hadith, from its first course to its last."
+  way4: À la carte
+  way4d: "Open any course or any lesson. Each one tells you what it assumes, and you decide."
+  howTitle: How a lesson works
+  how1: A question
+  how1d: Every lesson opens with a real problem worth solving.
+  how2: Recall
+  how2d: You retrieve what you learned before, because retrieval is what makes it stay.
+  how3: Teaching
+  how3d: "Full explanation on the page, one idea at a time, with an example for each."
+  how4: The source
+  how4d: "You read the primary text itself, in Arabic and in English, and learn what it does and does not establish."
+  how5: Practice
+  how5d: "Exercises with feedback that explains, ending with something you write yourself."
+  how6: Review
+  how6d: "Cards come back at growing intervals until the knowledge is yours."
+  strandsTitle: Ten lines of study
+  strandsLede: The programme is woven from ten strands. The width of each bar is its share of the 4,800 hours.
+  honestTitle: What this is, and what it is not
+  honest1: "A complete course of study that you can follow alone, in order or as you choose."
+  honest2: "Mainstream Sunni in its centre, and accurate and fair about every other tradition."
+  honest3: "Written as drafts with AI and labelled as such until qualified scholars have reviewed them."
+  honest4: "Not a university, not a degree, not a fatwa service, and not a replacement for a teacher."
+prog:
+  title: The programme
+  lede: "Sixty courses of eighty hours, ten semesters, five years of part-time study at about twenty hours a week, or as long as you need."
+  rules: How the programme is built
+  rule1: Six courses each semester, sixty in all, 4,800 hours.
+  rule2: Arabic runs through the first seven semesters and everything else leans on it.
+  rule3: "Each course names the courses it needs first. Nothing is locked: the map tells you, and you decide."
+  rule4: "In years four and five you take four courses in one specialization, and you finish with a two-part capstone project."
+  bridge: Before you start
+  bridgeLede: "Six short optional units for anyone who wants them first. They are outside the 4,800 hours."
+  grid: Hours by strand and year
+  milestone: Milestone
+  slotElective: Specialization elective
+  slotPick: Choose a specialization to fill this place
+  notYet: Specification in preparation
+explore:
+  title: The explorer
+  lede: "Every course, what it needs first and what it opens. Select a course to trace its line."
+  needs: Needs first
+  opens: Opens the way to
+  with: Taken alongside
+  none: Nothing. You can start here.
+  noneOpen: This is the end of a line.
+  towards: Counts toward
+  foundation: foundation of
+  open: Open the course
+  track: Highlight a specialization
+  trackNone: No specialization
+  strand: Strands
+  fit: Fit to screen
+  actual: Actual size
+  legendReq: prerequisite
+  legendCon: taken together
+  legendDone: completed
+  hint: "Select a course. Its prerequisites light up behind it and everything it opens lights up ahead."
+  all: All courses as a list
+  upstream: courses before it
+  downstream: courses after it
+path:
+  title: Pathways
+  lede: "There is more than one way through. Follow the whole programme, aim at a specialization, take one subject from start to finish, or build your own plan."
+  whole: The whole programme
+  wholeLede: Five milestones, one after another.
+  spec: Ten specializations
+  specLede: "Each specialization is four courses in years four and five, standing on a foundation of core courses. Choose one and the explorer will show its line."
+  becomes: What you become able to do
+  foundation: Foundation in the core
+  four: The four courses
+  culminating: Culminating work
+  boundary: Boundary
+  follow: Follow this pathway
+  following: You are following this pathway
+  unfollow: Stop following
+  strands: One subject from start to finish
+  strandsLede: "Each line can be studied on its own. The courses outside the line that it relies on are listed, so you know what you are skipping."
+  relies: Relies on
+  alacarte: À la carte
+  alacarteLede: "Add any courses to a plan of your own. The plan checks what each one assumes and puts them in a workable order."
+  add: Add to my plan
+  remove: Remove from my plan
+  inplan: In my plan
+  myplan: My plan
+  planEmpty: "Your plan is empty. Add courses from any page, or follow a specialization."
+  planMissing: "Your plan leaves out courses that these rely on:"
+  planAddMissing: Add them
+  planner: How long will it take?
+  pace: Hours a week
+  paceResult: "At {h} hours a week: the whole programme takes about {y} years; one course takes about {w} weeks."
+  planResult: "Your plan of {n} courses is {h} hours: about {w} weeks at this pace."
+  compare: How this compares
+  compareLede: "Other open and online programmes offer certificates, diplomas or degrees in fixed tracks. This one offers a full sequence and free choice, with records you keep yourself. It awards nothing."
+course:
+  overview: Overview
+  why: What it builds toward
+  outcomes: What you will be able to do
+  modules: Modules and lessons
+  readings: Sources and readings
+  terms: Key terms
+  assessment: Assessment
+  formative: As you go
+  authentic: The assignment
+  final: Final assessment
+  rubric: How the assignment is judged
+  blueprint: What the final assessment covers
+  weight: Weight
+  demand: Demand
+  outcome: Outcome
+  scope: Scope and limits
+  status: Status
+  statusDraft: "Draft written with AI ({by}). Awaiting review by qualified scholars: {needs}."
+  path: Where this course sits
+  start: Start the course
+  continue: Continue
+  practice: Practice set
+  source: Primary source
+  written: Ready
+  pending: In preparation
+  lessonsReady: "{n} of {m} lessons ready"
+  labs: Labs used
+  english: in English
+  workload: Workload
+  wLessons: Lessons
+  wPractice: Practice
+  wAssign: Assignment
+  wFinal: Final
+  yourProgress: Your progress
+  mastery: Mastery
+  filterAll: All
+  filterYear: Year
+  filterStrand: Strand
+  filterKind: Kind
+  find: Find a course
+  catalogue: All courses
+  catalogueLede: "Every course in the programme. Open any of them; each says what it assumes."
+lesson:
+  outline: Outline
+  course: Course outline
+  tools: Tools
+  sources: Sources
+  notes: Notes
+  notesHint: "Your notes for this lesson. Kept on this device only."
+  glossary: Terms
+  objectives: By the end of this lesson you can
+  prev: Previous
+  next: Next
+  done: Mark as complete
+  undone: Completed
+  doneHint: "Answer the exercises, then mark the lesson complete. Its cards join your review."
+  focus: Focus
+  size: Text size
+  progress: "{n} of {m} exercises done"
+  english: "This lesson is in English. Translations will follow."
+  draft: "Draft written with AI, not yet reviewed by a qualified scholar."
+  time: "{n} min"
+  pendingTitle: This lesson is being written
+  pendingBody: "Its objectives are below. The full lesson will appear here when it has passed its checks."
+sec:
+  why: Why this matters
+  before: Before you start
+  learn: Learn
+  source: Read the source
+  example: Worked example
+  turn: Your turn
+  mistakes: Common mistakes
+  summary: Summary
+  cards: Review cards
+  further: Going further
+  sources: Sources for this lesson
+p:
+  quran: "Qur'an"
+  primary: Primary text
+  quranCredit: "Arabic: Tanzil Uthmani text, unchanged. English: Marmaduke Pickthall, 1930."
+  translation: English
+  course: course translation
+  paraphrase: Paraphrase by the course
+  museum: Arabic from the museum's record
+ex:
+  show: Show the answer
+  write: "Write at least {n} words, then compare with the points below."
+progress:
+  title: My progress
+  lede: "Everything here is kept on this device and nowhere else. Export a copy to keep it safe or to move it."
+  overall: Whole programme
+  byYear: By year
+  byStrand: By strand
+  byTrack: Toward each specialization
+  hours: Hours studied
+  streak: Days in a row
+  due: Cards due
+  states: Where your lessons stand
+  recent: Recent lessons
+  export: Export my data
+  import: Import a copy
+  reset: Erase everything on this device
+  record: Completion records
+  recordLede: "A record lists what you completed and when. You make it yourself; it is not a certificate and proves nothing to anyone else."
+  empty: "Nothing yet. Open a lesson and it will appear here."
+review:
+  title: Review
+  lede: "Cards from the lessons you completed come back here at growing intervals: one day, three, a week, two weeks, a month, three months."
+  none: "Nothing is due. Complete a lesson and its cards will appear tomorrow."
+  show: Show the answer
+  again: Again
+  hard: Hard
+  good: Good
+  easy: Easy
+  left: "{n} left today"
+  done: "Done for today. {n} cards reviewed."
+labs:
+  title: Labs
+  lede: "Workbenches for doing the subject and not only reading about it. Every lab says what its results can and cannot be used for."
+  open: Open the lab
+  soon: In preparation
+  used: Used in
+gloss:
+  title: Glossary
+  lede: "Every key term of every course, with the course that teaches it."
+  filter: Filter the terms
+search:
+  title: Search
+  placeholder: "Search courses, lessons and terms"
+  none: Nothing found.
+  hint: "Search in English or Arabic. Arabic is matched without its vowels."
+about:
+  title: About this programme
+foot:
+  rights: "Course texts: CC BY-SA 4.0. Qur'an text: Tanzil Project, unchanged. Code: MIT."
+  privacy: "No account, no tracking. Your progress stays on your device."
+  status: Coverage and status
+state:
+  not_started: Not started
+  learning: Learning
+  practiced: Practised
+  demonstrated: Demonstrated
+  retained: Retained
+  needs_review: Needs review
+js:
+  check: Check
+  retry: Try again
+  correct: Correct.
+  notQuite: Not quite.
+  partly: Partly right.
+  answer: The answer
+  yourAnswer: Your answer
+  choose: Choose
+  drag: "Use the arrows to put these in order."
+  up: Move up
+  down: Move down
+  typeHere: type here
+  words: words
+  compare: Compare with a model answer
+  selfCheck: "Tick what your answer does:"
+  save: Save
+  saved: Saved
+  model: Model answer
+  steps: Worked solution
+  exDone: "{n} of {m} exercises done"
+  lessonDone: Lesson complete. Its cards will come back for review.
+  addedCards: "{n} cards added to your review."
+  noResults: Nothing found.
+  confirmReset: "Erase all progress, notes and plans kept on this device? This cannot be undone."
+  imported: Imported.
+  importBad: That file is not a copy of your data.
+  dueNow: due now
+  pct: "{n}%"
+  resumeAt: "Continue: {t}"
+  startAt: "Start: {t}"
+  planCount: "{n} courses, {h} hours"
+  offlineReady: This course is saved for offline use.
+  saveOffline: Save for offline use
+  saving: Saving
+  select: Select
+  selected: Selected
+  matchHint: "Select an item on the left, then its partner on the right."
+  labelHint: "Choose a label for each part."
+  classifyHint: "Choose where each item belongs."

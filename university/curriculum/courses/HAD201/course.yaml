@@ -1,0 +1,275 @@
+id: HAD201
+kind: core
+title:
+  en: "Hadith II: terminology and the methods of transmission"
+  ar: "الحديث ٢: مصطلح الحديث وطرق التحمل والأداء"
+short:
+  en: The vocabulary hadith scholars use to classify reports, learned from the Bayquniyya and the Nukhba, and used to compare what named scholars have said about a report.
+  ar: الألفاظ التي يصنّف بها المحدّثون الأخبار، من البيقونية ونخبة الفكر، مع استعمالها في المقارنة بين أحكام العلماء على الحديث الواحد.
+domain: hadith
+domains: [hadith]
+year: 2
+semester: 3
+hours: 80
+requires: [HAD101]
+concurrent: []
+description:
+  en: >-
+    In HAD101 you learned to tell a chain from a text, to find a report and to say who graded it. This course
+    gives you the vocabulary behind those gradings. You begin with the short teaching poem of al-Bayquni
+    (d. c. 1080/1669), which names thirty-two kinds of report in thirty-four lines: the sound, the fair and the
+    weak; the terms for whom a report goes back to; the terms for breaks in a chain; the terms for oddities and
+    defects. You then move to the tighter system of Ibn Hajar (d. 852/1449) in Nukhbat al-fikar and his own
+    commentary Nuzhat al-nazar: reports by the number of their routes, the accepted report and its ranks,
+    corroboration, the rejected report and its causes, and what is done when two reports conflict. You study how
+    reports were received and delivered and what each formula in a chain tells you. In the last part you learn why
+    two scholars can grade one report differently, and you compare documented gradings without adding one of
+    your own.
+why:
+  en: >-
+    HAD202 studies the narrators these terms keep pointing to, HAD301 traces a report through its sources and
+    HAD401 reads the commentaries, all in this vocabulary. Law, legal theory and tafsir courses (FIQ202, USL301,
+    QUR301) cite reports with these labels and expect you to know what a label does and does not claim.
+outcomes:
+  - { id: HAD201.O1, level: understand, text: { en: "Explain the classification terms of hadith, the five conditions of the sound report with continuity first among them, and the methods by which scholars tested a report against those conditions." } }
+  - { id: HAD201.O2, level: remember, text: { en: "Reproduce the definitions of the kinds of report named in the Bayquniyya and name the principal works of the discipline with their authors and death dates." } }
+  - { id: HAD201.O3, level: apply, text: { en: "Classify a displayed chain by its continuity (connected, mu'allaq, mursal, mu'dal, munqati') from the dates and data supplied, and identify 'an'ana and concealment where the dossier documents them." } }
+  - { id: HAD201.O4, level: apply, text: { en: "Classify a report by the one it is attributed to (marfu', mawquf, maqtu') and by the number of its routes (mutawatir, mashhur, 'aziz, gharib)." } }
+  - { id: HAD201.O5, level: understand, text: { en: "Explain the eight modes of receiving a report and the formulas of delivery, and state what each formula in a chain tells the reader." } }
+  - { id: HAD201.O6, level: analyze, text: { en: "Given the reason a named scholar states for a grading, identify which condition of the sound report it touches: continuity, integrity, precision, anomaly or hidden defect." } }
+  - { id: HAD201.O7, level: analyze, text: { en: "Compare the documented gradings of one report by several named scholars, locate the point at which they part, and attribute each view to its source without grading the report." } }
+  - { id: HAD201.O8, level: understand, text: { en: "Describe the attributed positions on the mursal report, on strengthening by corroboration, on the weak report in matters of virtue and on reports that appear to conflict." } }
+  - { id: HAD201.O9, level: evaluate, text: { en: "Judge whether a written statement about the status of a report is accurately worded, properly attributed and within what a student may say." } }
+modules:
+  - n: 1
+    title: { en: "The discipline of terminology and its books", ar: "علم مصطلح الحديث وكتبه" }
+    summary: { en: "You already report gradings. Now you ask what a grading means. The discipline that answers is called mustalah al-hadith, and it has a clear line of books: the first treatises of the fourth century, the Muqaddima of Ibn al-Salah (d. 643/1245) that fixed the list of kinds, and the abridgements, poems and commentaries built on it. You see where the Bayquniyya and the Nukhba sit in that line, learn how a teaching poem is meant to be used, and read the passage in which al-Shafi'i sets out the conditions for accepting a report from a single narrator." }
+    outcomes: [HAD201.O1, HAD201.O2]
+    practice_minutes: 80
+    practice: { en: "Order eight works of the discipline on a timeline with their authors; match six genres (treatise, manual, abridgement, poem, commentary, gloss) to examples; extract the conditions al-Shafi'i lists and restate each in one plain sentence." }
+    primary_source: { en: "The passage of the Risala of al-Shafi'i on the conditions for accepting the report of a single narrator, in Arabic with a facing translation: you number each condition and say what it protects against." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From reporting a grading to understanding one", ar: "من نقل الحكم إلى فهمه" }, objectives: ["State what HAD101 taught about gradings and what it left unexplained", "Define mustalah al-hadith and distinguish it from the study of narrators and from tracing reports", "Explain why a term must be learned with the name of the scholar who uses it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The books: from al-Ramahurmuzi to Ibn al-Salah and after", ar: "كتب المصطلح: من الرامهرمزي إلى ابن الصلاح ومن بعده" }, objectives: ["Name the early works of al-Ramahurmuzi, al-Hakim and al-Khatib and what each contributed", "Explain why the Muqaddima of Ibn al-Salah became the reference point", "Place the Taqrib of al-Nawawi, the Alfiyya of al-'Iraqi, the Nukhba and the Tadrib in relation to it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How a teaching poem is read", ar: "كيف تُقرأ المنظومة التعليمية" }, objectives: ["Describe the Bayquniyya: its length, its metre and the number of kinds it names", "Explain what a poem of this kind gives and what it leaves to its commentaries", "Read the opening lines aloud and identify the three kinds they define"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "An early statement of the conditions: al-Shafi'i in the Risala", ar: "شروط قبول خبر الواحد عند الشافعي في الرسالة" }, objectives: ["List the conditions al-Shafi'i sets for the narrator and for the chain", "Match each condition to the later term that names it", "State what the passage shows about the age of these criteria"] }
+  - n: 2
+    title: { en: "Sound, fair and weak", ar: "الصحيح والحسن والضعيف" }
+    summary: { en: "The poem opens with the three grades. A sound report has a connected chain of narrators who are upright and precise, and it is free of anomaly and of hidden defect: five conditions. The fair report meets them with a narrator whose precision is somewhat lighter, though scholars have defined it in more than one way. The weak report lacks one condition or more. You learn each condition well enough to say, for a stated criticism, which one it touches." }
+    outcomes: [HAD201.O1, HAD201.O2, HAD201.O6]
+    practice_minutes: 80
+    practice: { en: "Recite the definition of the sound report and name the five conditions from memory; match fifteen stated criticisms to the condition each touches; compare three attributed definitions of the fair report and say what each one stresses." }
+    primary_source: { en: "The opening lines of the Bayquniyya on the sound, the fair and the weak, with the definition of the sound report from the Muqaddima of Ibn al-Salah, in Arabic with a facing translation: you align the poem's words with the five conditions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The five conditions of the sound report", ar: "شروط الحديث الصحيح الخمسة" }, objectives: ["State the five conditions in order", "Give for each condition one way a report can fail it", "Explain why the definition speaks of the chain and of the text"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Integrity and precision", ar: "العدالة والضبط" }, objectives: ["Define 'adala and dabt and distinguish them", "Distinguish precision of memory from precision of a written record", "Explain how the scholars say each quality is known in a narrator"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The fair report and its definitions", ar: "الحديث الحسن وتعريفاته" }, objectives: ["State the definitions of the fair report attributed to al-Tirmidhi, al-Khattabi and Ibn Hajar", "Explain the two kinds Ibn al-Salah distinguishes", "Say why the grade lies between two others and is the hardest to fix"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The weak report: what is missing?", ar: "الحديث الضعيف: أي شرط اختلّ" }, objectives: ["Define the weak report by the conditions it lacks", "Match ten stated criticisms to a failed condition", "Explain why weakness comes in degrees"] }
+  - n: 3
+    title: { en: "To whom, and through what kind of chain", ar: "نسبة الخبر وأوصاف السند" }
+    summary: { en: "The next lines of the poem answer two questions. To whom does the report go back: the Prophet, a Companion or a Successor? And what does the chain look like: is it connected to the top, short or long, passed on with one repeated form of words, or joined by the word 'an where direct hearing is not stated? You learn the terms, the cases where a Companion's statement is treated as going back to the Prophet, and the two classical positions on when a chain with 'an counts as connected." }
+    outcomes: [HAD201.O2, HAD201.O4, HAD201.O3]
+    practice_minutes: 80
+    practice: { en: "Classify twenty displayed reports as marfu', mawquf or maqtu'; mark every 'an in six chains and state what would have to be known for the chain to count as connected; compare two chains of one report and say which is the more elevated and why." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Marfu', mawquf, maqtu'", ar: "المرفوع والموقوف والمقطوع" }, objectives: ["Define the three terms by the one the report goes back to", "Recognise wordings that scholars treat as going back to the Prophet in effect", "Explain that these terms describe attribution and say nothing yet of soundness"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Musnad and muttasil", ar: "المسند والمتصل" }, objectives: ["Define the two terms as the Bayquniyya gives them", "Explain the difference between them with one example", "Distinguish musnad as a kind of report from musnad as a kind of book"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Short and long chains, and the chain with a repeated form", ar: "العالي والنازل والمسلسل" }, objectives: ["Explain why scholars sought a chain with fewer links", "Define the musalsal report and describe one famous example", "State why elevation is a merit and not a condition of soundness"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The word 'an, and the narrator left unnamed", ar: "المعنعن والمبهم" }, objectives: ["Define the mu'an'an and the mubham report", "State the position Muslim argues in the introduction to his Sahih and the stricter position attributed to al-Bukhari", "Mark each 'an in a displayed chain and list what must be checked"] }
+  - n: 4
+    title: { en: "Breaks in the chain", ar: "الانقطاع في السند" }
+    summary: { en: "Continuity is the first condition, and its failures have names according to where the gap falls and how many narrators are missing. The mursal lacks the Companion, the mu'allaq lacks the beginning, the mu'dal lacks two in a row, the munqati' is broken elsewhere. Concealment, tadlis, is a gap that the wording hides. On the mursal the schools of law and the hadith scholars took different positions, and you learn each in its own terms. In the lab you find breaks from the dates in the dossier." }
+    outcomes: [HAD201.O3, HAD201.O8, HAD201.O2]
+    practice_minutes: 80
+    practice: { en: "Classify fifteen chains with supplied dates by the kind of break; attribute four positions on the mursal to those who held them; decide in ten cases whether the wording of a narrator known for concealment states direct hearing." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The mursal report and the positions on it", ar: "الحديث المرسل ومذاهب العلماء فيه" }, objectives: ["Define the mursal as the hadith scholars define it", "State the position of al-Shafi'i with his conditions, the position attributed to Abu Hanifa and Malik, and that of most hadith scholars", "Explain why the mursal of a Companion is treated differently"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Munqati', mu'dal and mu'allaq", ar: "المنقطع والمعضل والمعلَّق" }, objectives: ["Define each term by the place and the number of missing narrators", "Explain how Ibn Hajar describes the suspended reports in the Sahih of al-Bukhari", "Classify six chains from the names and dates given"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Concealment", ar: "التدليس" }, objectives: ["Define concealment in the chain and concealment of the teacher's name", "State the common rule on a concealer's report: accepted when he states that he heard it", "Distinguish concealment from the hidden mursal"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Finding the break", ar: "مختبر: تحديد موضع الانقطاع" }, objectives: ["Test from death dates and places whether two narrators could have met", "Name the kind of break in five displayed chains", "State what you could not determine from the data supplied"] }
+  - n: 5
+    title: { en: "Oddities and defects", ar: "الشذوذ والعلل وما يتصل بهما" }
+    summary: { en: "The last two conditions of soundness are the hardest: freedom from anomaly and from hidden defect. The second half of the poem names what can go wrong when a narrator stands alone, contradicts others, mixes one chain with another or lets his own words run into the text. You learn the definitions and the principle behind them all, that a report is tested by gathering its routes and comparing them. Hidden defects as a field of their own belong to HAD401. The module ends with the poem complete and recited." }
+    outcomes: [HAD201.O1, HAD201.O2, HAD201.O6]
+    practice_minutes: 80
+    practice: { en: "Match twelve terms of the poem's second half to their definitions; identify the inserted words in four displayed texts where a commentator has marked them; recite or write out the whole poem and gloss every term in a phrase." }
+    primary_source: { en: "The second half of the Bayquniyya, from the anomalous report to the forged, in Arabic with a facing translation: you write a one-line definition under each term and mark the ones on which commentators record another view." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Standing alone and contradicting others", ar: "الفرد والغريب والشاذ والمنكر" }, objectives: ["Define the fard and the gharib report", "State al-Shafi'i's definition of the anomalous report and one other definition", "Distinguish the anomalous from the munkar as Ibn Hajar does"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The hidden defect", ar: "الحديث المعلَّل" }, objectives: ["Define the 'illa as a hidden cause that harms an apparently sound report", "Explain why the critics say a defect shows only when the routes are gathered", "Name two classical works on defects and say where the programme returns to them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Confusion, inversion and insertion", ar: "المضطرب والمقلوب والمدرَج" }, objectives: ["Define the three terms with one example each", "Explain how insertion in a text is detected", "State when conflicting versions make a report mudtarib and when one version is preferred"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Look-alike names, the abandoned and the forged: the poem complete", ar: "المؤتلف والمختلف والمتروك والموضوع: ختام المنظومة" }, objectives: ["Define the mudabbaj, the muttafiq and muftariq, and the mu'talif and mukhtalif", "Define the abandoned and the forged report", "Reproduce the thirty-two kinds of the poem in order with a short definition of each"] }
+  - n: 6
+    title: { en: "From the poem to the system: the Nukhba of Ibn Hajar", ar: "من المنظومة إلى نخبة الفكر" }
+    summary: { en: "The poem lists; the Nukhba divides. Ibn Hajar starts from one question, by how many routes did the report reach us, and derives the kinds from it step by step. You learn his plan, then the first division: the report transmitted by so many that agreement on a lie is impossible, and the solitary report with its three kinds. You meet the debate over what kind of knowledge a solitary report gives and Ibn Hajar's view that surrounding indications can raise it. The debate as legal theory belongs to USL301." }
+    outcomes: [HAD201.O1, HAD201.O4, HAD201.O8]
+    practice_minutes: 80
+    practice: { en: "Draw Ibn Hajar's division as a tree from memory; classify twelve reports as mutawatir, mashhur, 'aziz or gharib from the route counts supplied; attribute three positions on the knowledge a solitary report gives." }
+    primary_source: { en: "The opening of Nukhbat al-fikar with Ibn Hajar's own commentary in Nuzhat al-nazar, in Arabic with a facing translation: you turn the text into a branching diagram." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn Hajar and the plan of the Nukhba", ar: "ابن حجر وخطة نخبة الفكر" }, objectives: ["State who Ibn Hajar was and how the Nukhba and the Nuzha relate", "Explain his method of division by exhaustive alternatives", "Draw the first three levels of his division"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The mutawatir report", ar: "الخبر المتواتر" }, objectives: ["State the conditions of the mutawatir as Ibn Hajar gives them", "Distinguish tawatur of wording from tawatur of meaning", "Name one classical collection of mutawatir reports"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The solitary report: mashhur, 'aziz, gharib", ar: "خبر الآحاد: المشهور والعزيز والغريب" }, objectives: ["Define the three kinds by the least number of narrators at any level", "Distinguish the absolutely solitary from the relatively solitary", "Distinguish mashhur as a term from a report that is merely famous among people"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What knowledge does a solitary report give?", ar: "ماذا يفيد خبر الواحد" }, objectives: ["State the view that it gives strong probability and the view that indications can raise it to knowledge", "List the three kinds of indication Ibn Hajar names", "Summarise the exchange between Ibn al-Salah and al-Nawawi on the reports of the two Sahihs"] }
+  - n: 7
+    title: { en: "The accepted report in the Nukhba", ar: "الخبر المقبول في النخبة" }
+    summary: { en: "Ibn Hajar gives the accepted report four names: sound in itself, sound by support, fair in itself, fair by support. The idea of support changes how you read every grading, since a report may be weak by one chain and accepted by several. You learn the ranks within the sound, the search for corroboration and its two kinds, and what the critics do when a reliable narrator adds something others did not transmit." }
+    outcomes: [HAD201.O1, HAD201.O6, HAD201.O8]
+    practice_minutes: 80
+    practice: { en: "Assign ten reports with supplied route data to one of Ibn Hajar's four accepted kinds as a named scholar classed them; label fifteen supporting chains as follow-up or witness; explain in eighty words why some weakness cannot be mended by support." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sound in itself, and the ranks of the sound", ar: "الصحيح لذاته ومراتب الصحيح" }, objectives: ["Restate the definition of the sound report in Ibn Hajar's words", "List the ranks of the sound by where it is transmitted, beginning with what al-Bukhari and Muslim agree on", "Explain what is meant by the soundest of chains and give one attributed example"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Fair in itself, sound by support, fair by support", ar: "الحسن لذاته والصحيح لغيره والحسن لغيره" }, objectives: ["Define the three terms", "Explain how several routes raise a report by one grade", "State which kinds of weakness the scholars say support cannot mend"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Looking for support: follow-up and witness", ar: "الاعتبار والمتابعة والشاهد" }, objectives: ["Define i'tibar as the search and mutaba'a and shahid as its results", "Distinguish complete from partial follow-up", "Label the supporting chains of one report in a displayed diagram"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "When a reliable narrator adds or differs", ar: "زيادة الثقة والمحفوظ والشاذ والمعروف والمنكر" }, objectives: ["State the positions on accepting an addition by a reliable narrator", "Pair mahfuz with shadhdh and ma'ruf with munkar as Ibn Hajar does", "Apply the pairs to two documented cases and report the judgment of the scholar cited"] }
+  - n: 8
+    title: { en: "The rejected report, and reports in conflict", ar: "الخبر المردود ومختلف الحديث" }
+    summary: { en: "Ibn Hajar reduces every cause of rejection to two: something missing from the chain, or a fault in a narrator. He lists ten faults, five that touch integrity and five that touch precision, and names the kind of report each produces. The narrators themselves are the subject of HAD202. The module ends with accepted reports that seem to contradict each other and the order of steps scholars follow: reconcile, establish that one abrogates, prefer, or suspend. This is abrogation among hadith; abrogation in the Qur'an was treated in QUR201." }
+    outcomes: [HAD201.O1, HAD201.O6, HAD201.O8]
+    practice_minutes: 80
+    practice: { en: "Reproduce the ten faults in Ibn Hajar's order and match each to the kind of report it produces; sort twelve attributed criticisms into the ten; follow two documented pairs of conflicting reports through the four steps as a named scholar treated them." }
+    primary_source: { en: "The passage of Nuzhat al-nazar on the ten causes of criticism in a narrator, in Arabic with a facing translation: you tabulate each cause, whether it touches integrity or precision, and the name of the resulting kind." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Rejection for a gap: the kinds in Ibn Hajar's order", ar: "المردود للسقط في السند" }, objectives: ["Place mu'allaq, mursal, mu'dal and munqati' in Ibn Hajar's order by where the gap falls", "Distinguish an evident gap from a hidden one", "State how each is detected"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Rejection for a fault in the narrator: the ten causes", ar: "المردود للطعن في الراوي: الأسباب العشرة" }, objectives: ["List the ten causes and sort them into those touching integrity and those touching precision", "Name the kind of report that each of the gravest three produces", "Explain why the list is ordered from the gravest to the lightest"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The unknown narrator, the innovator and the failing memory", ar: "الجهالة والبدعة وسوء الحفظ والاختلاط" }, objectives: ["Distinguish the narrator unknown in person from the one unknown in condition", "State the attributed positions on narrating from a person of innovation", "Explain how scholars treat a narrator whose memory declined late in life"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Reports in conflict", ar: "مختلف الحديث والناسخ والمنسوخ" }, objectives: ["State Ibn Hajar's four steps in order", "List the ways abrogation between two reports is known", "Name three classical works on reconciling reports with their authors"] }
+  - n: 9
+    title: { en: "Receiving and delivering", ar: "طرق التحمل وصيغ الأداء" }
+    summary: { en: "A chain is a record of acts of teaching. Scholars distinguished eight ways a student could receive a report, from hearing the teacher's own words to finding a text in his handwriting, and ranked them. Each way had its fitting formula, so the words haddathana, akhbarana, anba'ana and 'an are data about how transmission happened. You learn the modes, the formulas and the abbreviations in the printed collections, the rules on age and on writing, and the conditions for transmitting by meaning." }
+    outcomes: [HAD201.O5, HAD201.O2]
+    practice_minutes: 80
+    practice: { en: "Rank the eight modes as Ibn al-Salah ranks them; expand the abbreviations in five printed chains; infer the mode of reception from the formula in twelve links and say where the inference is unsafe; summarise the conditions for transmitting by meaning." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The eight modes of receiving", ar: "طرق التحمل الثماني" }, objectives: ["Name the eight modes from hearing to finding", "Explain the difference between hearing from the teacher and reading to him", "State the attributed positions on transmitting by licence alone"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The formulas of delivery and their abbreviations", ar: "صيغ الأداء واختصاراتها" }, objectives: ["Match each formula to the mode it normally signals", "Explain the care Muslim takes to distinguish haddathana from akhbarana", "Expand the written abbreviations and the sign that marks a change of chain"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Age, writing and the record of audition", ar: "سن التحمل وكتابة الحديث وطباق السماع" }, objectives: ["State the views on the age at which hearing is valid and the report usually cited", "Summarise how the reports for and against writing hadith were reconciled", "Describe what a record of audition on a manuscript contains"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Transmitting by meaning, abridging and the conduct of the transmitter", ar: "الرواية بالمعنى واختصار الحديث وآداب المحدّث" }, objectives: ["State the conditions most scholars set for transmitting by meaning", "Explain when abridging a report is allowed in the manuals", "List four points of conduct the manuals ask of teacher and student"] }
+  - n: 10
+    title: { en: "Weak and forged reports: what the scholars did with them", ar: "الضعيف والموضوع: موقف العلماء منهما" }
+    summary: { en: "Weak is a wide word, from a slight lapse of memory to a narrator accused of lying. You learn the degrees, then the three attributed positions on citing and acting on a weak report in matters of virtue, with the conditions that those who allow it attach. Forgery is a separate matter: you study its motives, the signs the critics list and the books that gather forged reports. The module ends with the practical question for a student: how to cite a report whose weakness has been stated, honestly." }
+    outcomes: [HAD201.O8, HAD201.O9, HAD201.O1]
+    practice_minutes: 80
+    practice: { en: "Order eight kinds of weak report from lightest to gravest as the manuals do; attribute the three positions on the weak report in virtues and list the conditions reported from Ibn Hajar; rewrite six careless citations so that the grading and its source are stated." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Degrees of weakness", ar: "مراتب الضعف" }, objectives: ["Explain why the weak report is not one thing", "Distinguish weakness that support can mend from weakness that it cannot", "Place eight named kinds on a scale"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "The weak report in matters of virtue: three positions", ar: "العمل بالضعيف في فضائل الأعمال: ثلاثة أقوال" }, objectives: ["State the three positions and attribute each", "List the conditions that al-Sakhawi reports from Ibn Hajar", "Explain how some scholars read the early statements that prefer a weak report to opinion"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Forgery: motives, signs and books", ar: "الوضع في الحديث: دوافعه وعلاماته وكتبه" }, objectives: ["List five motives for forgery that the manuals describe", "State the signs of forgery in a chain and in a text that the critics list", "Name three collections of forged reports with their authors"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Citing honestly", ar: "الأمانة في إيراد الحديث" }, objectives: ["Use the wordings the manuals recommend for a report not known to be sound", "Write a citation that gives collection, grading and the name of the scholar who graded", "Judge six citations as accurate, careless or misleading"] }
+  - n: 11
+    title: { en: "Why gradings differ", ar: "لماذا تختلف أحكام المحدّثين" }
+    summary: { en: "Two careful scholars can grade one report differently, and the difference can almost always be located. They may weigh one narrator differently, differ on whether a link was a direct hearing, see or not see a hidden defect, count or not count supporting routes, or use the same word in different senses. You learn the special usages of al-Tirmidhi, al-Hakim and Abu Dawud, the difference between a judgment on a chain and a judgment on a report, and how to read gradings from the early critics to scholars of the last century as named opinions." }
+    outcomes: [HAD201.O6, HAD201.O7, HAD201.O9]
+    practice_minutes: 80
+    practice: { en: "Locate the point of difference in six documented pairs of gradings; explain what each of ten grading phrases claims and does not claim; rewrite four statements that confuse a sound chain with a sound report." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Five places where scholars part", ar: "خمسة مواضع يفترق عندها النقاد" }, objectives: ["List the five points of difference: narrator, continuity, defect, support, terminology", "Assign a documented disagreement to one of the five", "Explain why a difference in grading is not a contradiction about facts in every case"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The usages of particular scholars", ar: "اصطلاحات خاصة لبعض الأئمة" }, objectives: ["Explain the readings offered for al-Tirmidhi's phrase fair and sound", "State what al-Hakim claims by the phrase on the condition of the two shaykhs and how al-Dhahabi's abridgement is used beside it", "State what Abu Dawud says in his letter about the reports he passes over in silence"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Chain or report? Early critics and later graders", ar: "الحكم على السند والحكم على الحديث" }, objectives: ["Distinguish its chain is sound from the report is sound and from its narrators are reliable", "Describe the difference of method often drawn between the early critics and later scholars", "Name four graders from different centuries and the work in which each one's gradings are found"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Reading a grading statement", ar: "مختبر: قراءة عبارة الحكم على الحديث" }, objectives: ["Identify in a grading statement the scholar, the object judged, the term and the reason", "Locate the reason among the five conditions", "Record the statement in a comparison table with its reference"] }
+  - n: 12
+    title: { en: "Comparing attributed classifications, and review", ar: "مقارنة أحكام العلماء على الحديث والمراجعة" }
+    summary: { en: "Everything in the course now serves one task. Given a report and what several scholars have said of it, you set their statements side by side, translate each term exactly, find where the scholars part and say which condition the difference turns on. You do not add a verdict. You practise the full comparison with guidance, write the attributed paragraph that reports it, and review the terms of the Bayquniyya and the divisions of the Nukhba before the assignment." }
+    outcomes: [HAD201.O7, HAD201.O9, HAD201.O1, HAD201.O2]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: the poem's kinds, Ibn Hajar's tree, the modes and formulas; then one complete practice comparison on a new report, checked against a worked key." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The comparison table", ar: "جدول المقارنة" }, objectives: ["Set up a table with scholar, work, term, object judged and stated reason", "Translate each term in the sense its author uses", "Mark an empty cell honestly where the source gives no reason"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A guided comparison: one report, four scholars", ar: "مقارنة بإرشاد: حديث واحد وأربعة علماء" }, objectives: ["Fill the table for a documented case from the dossier", "Identify the condition on which the gradings part", "State what further information would be needed to understand the difference fully"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "What a student may say", ar: "ما يجوز للطالب أن يقوله" }, objectives: ["Write a paragraph that reports the comparison with every judgment attributed", "Remove any wording that states a grading in your own voice", "Explain the difference between describing a disagreement and resolving it"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Define every kind named in the Bayquniyya without notes", "Draw the divisions of the Nukhba from memory", "State what HAD202 and HAD301 will add to each part of the course"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "'Umar ibn Muhammad al-Bayquni (d. c. 1080/1669), al-Manzuma al-Bayquniyya.", note: { en: "The teaching poem of thirty-four lines read in full in modules 2 to 5, in Arabic with a facing translation." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Nukhbat al-fikar fi mustalah ahl al-athar.", note: { en: "The short systematic manual that orders modules 6 to 8. Read in Arabic with a facing translation." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Nuzhat al-nazar fi tawdih Nukhbat al-fikar.", note: { en: "The author's own commentary on the Nukhba. Selected passages explain each division." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Garnet Publishing).", note: { en: "The work that fixed the list of kinds and the definitions later authors discuss. Quoted for the definition of the sound and the fair report." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Shafi'i (d. 204/820), al-Risala.", note: { en: "The passage on the conditions for accepting the report of a single narrator is read in module 1; his position on the mursal in module 4." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Muslim ibn al-Hajjaj (d. 261/875), the introduction to al-Musnad al-sahih.", note: { en: "An early statement by a compiler on narrators, on the chain with 'an and on the duty to transmit from the reliable. Read in modules 3 and 9." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Hakim al-Naysaburi (d. 405/1014), Ma'rifat 'ulum al-hadith.", note: { en: "One of the first works to divide the discipline into kinds. Consulted in modules 1 and 5." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Kifaya fi 'ilm al-riwaya.", note: { en: "The fullest early treatment of the rules of transmission. The source for much of module 9." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Tirmidhi (d. 279/892), Kitab al-'Ilal at the end of al-Jami'.", note: { en: "Contains al-Tirmidhi's own statement of what he means by a fair report. Read in modules 2 and 11." } }
+  - { id: r10, kind: primary, access: library, cite: "al-Suyuti (d. 911/1505), Tadrib al-rawi fi sharh Taqrib al-Nawawi.", note: { en: "A large commentary on al-Nawawi's abridgement of Ibn al-Salah that gathers the views of earlier scholars on each kind. A reference for every module." } }
+  - { id: r11, kind: secondary, access: library, cite: "Mahmud al-Tahhan, Taysir mustalah al-hadith.", note: { en: "A widely used modern textbook in simple Arabic that sets out each kind with a definition, an example and its ruling. Optional further reading." } }
+  - { id: r12, kind: secondary, access: library, cite: "Nur al-Din 'Itr (d. 1442/2020), Manhaj al-naqd fi 'ulum al-hadith (Damascus: Dar al-Fikr).", note: { en: "A modern synthesis in Arabic that presents the kinds as one connected method of criticism. Further reading for modules 6 to 8." } }
+  - { id: r13, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Hadith: Muhammad's Legacy in the Medieval and Modern World (Oneworld, 2009; 2nd ed. 2017).", note: { en: "The chapters on the methods of the critics and on the uses of weak reports give historical context for modules 2, 10 and 11." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "Mohammad Hashim Kamali, A Textbook of Hadith Studies: Authenticity, Compilation, Classification and Criticism of Hadith (The Islamic Foundation, 2005).", note: { en: "A clear survey in English of the same terms, useful to check your understanding of a definition." } }
+  - { id: r15, kind: secondary, access: library, cite: "Muhammad Zubayr Siddiqi, Hadith Literature: Its Origin, Development and Special Features, ed. Abdal Hakim Murad (Islamic Texts Society, 1993).", note: { en: "An account of how reports were taught, written and collected. Further reading for module 9." } }
+  - { id: r16, kind: secondary, access: library, cite: "Jonathan A. C. Brown, 'Even If It's Not True It's True: Using Unreliable Hadiths in Sunni Islam', Islamic Law and Society 18 (2011).", note: { en: "A historical study of the positions on weak reports in matters of virtue. Further reading for module 10." } }
+terms:
+  - { term: mustalah al-hadith, ar: مصطلح الحديث, gloss: { en: "The technical terminology of hadith and the discipline that defines it." } }
+  - { term: sahih, ar: الصحيح, gloss: { en: "Sound: a report that meets the five conditions." } }
+  - { term: hasan, ar: الحسن, gloss: { en: "Fair: an accepted report below the sound, defined in several ways." } }
+  - { term: da'if, ar: الضعيف, gloss: { en: "Weak: a report that lacks one or more conditions of acceptance." } }
+  - { term: ittisal, ar: الاتصال, gloss: { en: "Continuity: each narrator received the report directly from the one before." } }
+  - { term: "'adala", ar: العدالة, gloss: { en: "Integrity: the uprightness required of a narrator." } }
+  - { term: dabt, ar: الضبط, gloss: { en: "Precision: accurate retention of what was heard, by memory or in writing." } }
+  - { term: shudhudh, ar: الشذوذ, gloss: { en: "Anomaly: a reliable narrator's contradiction of those more reliable." } }
+  - { term: "'illa", ar: العلة, gloss: { en: "A hidden defect that harms a report whose surface appears sound." } }
+  - { term: marfu', ar: المرفوع, gloss: { en: "Raised: a report attributed to the Prophet." } }
+  - { term: mawquf, ar: الموقوف, gloss: { en: "Stopped: a report attributed to a Companion." } }
+  - { term: maqtu', ar: المقطوع, gloss: { en: "Cut: a report attributed to a Successor." } }
+  - { term: musnad, ar: المسند, gloss: { en: "A report with a connected chain to the Prophet; also a book arranged by Companion." } }
+  - { term: mu'an'an, ar: المعنعن, gloss: { en: "A report in whose chain a narrator says 'an, from, without stating direct hearing." } }
+  - { term: mursal, ar: المرسل, gloss: { en: "A report a Successor attributes to the Prophet without naming the Companion." } }
+  - { term: munqati', ar: المنقطع, gloss: { en: "A report whose chain is broken at some point other than those with a special name." } }
+  - { term: mu'dal, ar: المعضل, gloss: { en: "A report from whose chain two or more narrators in a row are missing." } }
+  - { term: mu'allaq, ar: المعلَّق, gloss: { en: "Suspended: a report whose chain is dropped from the compiler's end." } }
+  - { term: tadlis, ar: التدليس, gloss: { en: "Concealment: wording a chain so that a gap or a teacher's identity is hidden." } }
+  - { term: shadhdh, ar: الشاذ, gloss: { en: "Anomalous: what a reliable narrator transmits against those more reliable." } }
+  - { term: munkar, ar: المنكر, gloss: { en: "Disowned: in Ibn Hajar's usage, what a weak narrator transmits against the reliable." } }
+  - { term: mu'allal, ar: المعلَّل, gloss: { en: "A report in which a hidden defect has been found." } }
+  - { term: mudtarib, ar: المضطرب, gloss: { en: "Confused: transmitted in conflicting ways with none preferable." } }
+  - { term: mudraj, ar: المدرَج, gloss: { en: "Inserted: words of a narrator that have entered the text or chain." } }
+  - { term: maqlub, ar: المقلوب, gloss: { en: "Inverted: a report in which names or words have been switched." } }
+  - { term: mawdu', ar: الموضوع, gloss: { en: "Forged: a statement falsely attributed to the Prophet." } }
+  - { term: mutawatir, ar: المتواتر, gloss: { en: "Transmitted at every level by so many that agreement on a lie is impossible." } }
+  - { term: ahad, ar: الآحاد, gloss: { en: "Solitary: every report that falls short of the mutawatir." } }
+  - { term: mashhur, ar: المشهور, gloss: { en: "Well-known: transmitted by three or more at every level without reaching tawatur." } }
+  - { term: "'aziz", ar: العزيز, gloss: { en: "Rare: transmitted by no fewer than two at every level." } }
+  - { term: gharib, ar: الغريب, gloss: { en: "Solitary in the strict sense: transmitted by one narrator at some level." } }
+  - { term: i'tibar, ar: الاعتبار, gloss: { en: "The search through the sources for routes that support a report." } }
+  - { term: mutaba'a, ar: المتابعة, gloss: { en: "Follow-up: another narrator transmitting the same report from the same source." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "Witness: a supporting report from a different Companion." } }
+  - { term: tahammul, ar: التحمل, gloss: { en: "Receiving a report from a teacher." } }
+  - { term: ada', ar: الأداء, gloss: { en: "Delivering a report to others, with the formula that fits how it was received." } }
+  - { term: sama', ar: السماع, gloss: { en: "Hearing the teacher's own words: the highest mode of receiving." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "Licence: a teacher's permission to transmit without hearing or reading." } }
+  - { term: wijada, ar: الوجادة, gloss: { en: "Finding: transmitting from a text in a known hand without hearing or licence." } }
+  - { term: mukhtalif al-hadith, ar: مختلف الحديث, gloss: { en: "Accepted reports that appear to conflict, and the study of reconciling them." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier terms and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set in which earlier kinds return. Lines of the poem are recalled at spaced intervals. None of it is timed and all of it can be repeated; later attempts draw different chains and statements." }
+  authentic:
+    title: { en: "A comparison of attributed classifications of three reports" }
+    minutes: 300
+    brief: { en: "You receive a dossier on three reports. For each report it gives the text, one or more chains as displayed diagrams, and the statements of three to five named scholars about the report, each with its reference. For each report build a comparison table: scholar, work, the term used, what is being judged (the chain, the report, the narrators) and the reason stated. Translate each term in the sense its author uses. Then write 300 to 400 words on each report: where the scholars agree, where they part, which of the five conditions the difference turns on, and what you could not determine from the dossier. Use the terms of the Bayquniyya and the Nukhba exactly. You do not give a grading of your own and you do not say which scholar is right." }
+    rubric:
+      - { criterion: "Accuracy of terms", levels: ["Terms are misused or left untranslated", "Common terms are right; the special usages of particular scholars are missed", "Every term is explained correctly in its author's sense", "Correct, with fine distinctions drawn between chain, report and narrators"] }
+      - { criterion: "Locating the difference", levels: ["The gradings are listed without comparison", "A difference is noted but not located", "The difference is traced to a named condition with the scholar's stated reason", "Traced exactly, with the limits of the dossier's evidence stated"] }
+      - { criterion: "Attribution", levels: ["Judgments are stated in the learner's own voice", "Mostly attributed; some references are missing", "Every judgment names scholar and work with its reference", "Fully attributed, and silence or ambiguity in a source is reported as such"] }
+      - { criterion: "Restraint", levels: ["The learner grades a report or picks a winner", "No explicit grading, but the wording leans to one side", "Neutral description throughout", "Neutral, and the paragraph says plainly what a student is not placed to decide"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: definition and distinction of the kinds of report; classification of displayed chains and reports from supplied data; and one short comparison of documented gradings with an attributed written answer. It is not timed and can be retaken after review, with different chains and statements." }
+    blueprint:
+      - { outcome: HAD201.O1, weight: 18, demand: understand }
+      - { outcome: HAD201.O2, weight: 10, demand: remember }
+      - { outcome: HAD201.O3, weight: 12, demand: apply }
+      - { outcome: HAD201.O4, weight: 10, demand: apply }
+      - { outcome: HAD201.O5, weight: 8, demand: understand }
+      - { outcome: HAD201.O6, weight: 12, demand: analyze }
+      - { outcome: HAD201.O7, weight: 15, demand: analyze }
+      - { outcome: HAD201.O8, weight: 8, demand: understand }
+      - { outcome: HAD201.O9, weight: 7, demand: evaluate }
+labs: [hadith-chain-explorer, source-comparison]
+scope_notes:
+  en: >-
+    This course teaches the vocabulary of hadith criticism and how to read what scholars have said. The learner
+    grades no report, on any ground, and does not choose between scholars who differ. The positions of the schools
+    and of individual scholars on the mursal, on weak reports and on solitary reports are described and attributed,
+    not ranked, and nothing here tells anyone what to act on. The study of narrators belongs to HAD202, tracing a
+    report through the sources to HAD301, and hidden defects as a field to HAD401. Abrogation in the Qur'an is
+    treated in QUR201.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

@@ -1,0 +1,281 @@
+id: QSP511
+kind: elective
+track: quran-tafsir
+elective_index: 3
+title:
+  en: "Arabic rhetoric in tafsir"
+  ar: "البلاغة العربية في التفسير"
+short:
+  en: "How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs."
+  ar: "كيف يستعمل المفسرون علوم المعاني والبيان والبديع، قراءةً في الكشاف وحواشيه ومن جاء بعده."
+domain: quran
+domains: [quran, arabic]
+year: 5
+semester: 9
+hours: 80
+requires: [ARB301, QUR401, QSP410]
+concurrent: []
+description:
+  en: >-
+    ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. This course shows them at work in
+    commentary, where they were first needed. You begin with the question that produced the discipline, the
+    inimitability of the Qur'an, and with al-Jurjani's theory that eloquence lies in the arrangement of meanings
+    through grammar. You then take the topics of rhetoric one by one as the commentators apply them: degrees of
+    emphasis and word order, definiteness, ellipsis, restriction and the joining of sentences, shifts of person and
+    tense, simile and parable, figurative language, verse-endings and sound, and the explanation of verses that
+    differ by a word. For each you read al-Zamakhshari first, then those who glossed, compressed or answered him:
+    al-Tibi, al-Baydawi, Abu al-Su'ud, al-Alusi and Ibn 'Ashur. Two seminars set out contested ground fairly: whether
+    there is figurative language in the Qur'an at all, and how rhetoric has been used on the verses about the
+    divine attributes. Throughout you learn to say who made an observation, on what basis, and how far it reaches.
+why:
+  en: >-
+    Most of what distinguishes one classical commentary from another after the sixth century is rhetorical
+    argument. Without it the glosses and Ibn 'Ashur cannot be read. This course supplies that skill to QSP512, where
+    the comparative dossier must account for rhetorical differences among commentators, and to SYN501.
+outcomes:
+  - { id: QSP511.O1, level: analyze, text: { en: "Break a rhetorical note in a commentary into its parts: the feature observed, the device named, the alternative wording considered and the point drawn from the choice." } }
+  - { id: QSP511.O2, level: remember, text: { en: "Recall the terms of the three sciences of rhetoric as the commentators use them, and the chief authors and works of rhetorical commentary with their dates." } }
+  - { id: QSP511.O3, level: understand, text: { en: "Explain the main accounts of the inimitability of the Qur'an and al-Jurjani's theory of arrangement, with the positions that differ from them." } }
+  - { id: QSP511.O4, level: apply, text: { en: "Read rhetorical commentary in the Kashshaf and its glosses in Arabic and annotate a passage with the devices the commentators name." } }
+  - { id: QSP511.O5, level: analyze, text: { en: "Compare how at least three commentators explain the same feature of wording and classify their accounts as agreeing, complementary or conflicting." } }
+  - { id: QSP511.O6, level: understand, text: { en: "State the positions on figurative language in the Qur'an and on the rhetoric of the attribute verses in words each party would accept, without ranking them." } }
+  - { id: QSP511.O7, level: evaluate, text: { en: "Judge whether a rhetorical claim rests on grammar, attested usage and the commentary tradition or goes beyond them." } }
+  - { id: QSP511.O8, level: create, text: { en: "Produce an annotated rhetorical reading of one passage in which every observation is attributed to a named commentator." } }
+modules:
+  - n: 1
+    title: { en: "Rhetoric as the commentator's instrument", ar: "البلاغة آلةً للمفسر" }
+    summary: { en: "Why a commentator needs rhetoric and how a rhetorical note is built. You reread al-Zamakhshari's preface for its claim that commentary demands mastery of the sciences of meanings and of expression, and set it beside al-Suyuti's list of the sciences a commentator requires. A short history fixes the names and dates. The workshop teaches the anatomy of a note: a feature of the wording, the wording that could have stood in its place, and the point the commentator draws from the difference." }
+    outcomes: [QSP511.O1, QSP511.O2]
+    practice_minutes: 60
+    practice: { en: "Break six short notes from the Kashshaf into feature, alternative and point; place twelve authors on a timeline with one work each; restate in your own words what al-Zamakhshari says a commentator must know." }
+    primary_source: { en: "al-Zamakhshari, al-Kashshaf, the preface, with three of his question-and-answer notes: read in Arabic, marking in each note the feature, the alternative wording and the point." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From the handbook to the commentaries", ar: "من المتن البلاغي إلى كتب التفسير" }, objectives: ["Recall the three sciences and the idea of speech fitting its occasion from ARB301", "Explain what changes when the rules are applied to a text the reader holds to be inimitable", "List the topics of rhetoric this course will follow through the commentaries"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Zamakhshari's claim and al-Suyuti's list", ar: "دعوى الزمخشري وقائمة السيوطي" }, objectives: ["Read the passage of the preface in Arabic and state its claim about the two sciences", "List the sciences al-Suyuti requires of a commentator and find rhetoric among them", "Explain what the commentator is said to miss without rhetoric"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "A short history of rhetorical commentary", ar: "تاريخ موجز للتفسير البلاغي" }, objectives: ["Order the writers on inimitability, al-Jurjani, al-Zamakhshari, al-Sakkaki and al-Qazwini with dates", "Name four glossators or later commentators known for rhetoric", "Explain how the handbook tradition and the commentary tradition fed each other"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "The anatomy of a rhetorical note", ar: "بنية النكتة البلاغية" }, objectives: ["Identify the feature, the alternative and the point in a note", "Recognise al-Zamakhshari's question-and-answer device", "Rewrite a compressed note as three plain sentences"] }
+  - n: 2
+    title: { en: "Inimitability and the theory of arrangement", ar: "الإعجاز ونظرية النظم" }
+    summary: { en: "The discipline grew from one question: in what does the inimitability of the Qur'an lie? You study the answers of al-Rummani and al-Khattabi, al-Baqillani's comparison of the Qur'an with the best poetry, and al-Jurjani's answer, that eloquence belongs to the arrangement of meanings according to grammar and not to single words. The seminar sets out the view that people were turned away from imitating it and the replies, each stated as its holders stated it." }
+    outcomes: [QSP511.O2, QSP511.O3]
+    practice_minutes: 60
+    practice: { en: "Summarise each of four accounts of inimitability in three sentences with its author; explain al-Jurjani's definition of arrangement using one of his own examples; state the turning-away view and one reply to it." }
+    primary_source: { en: "'Abd al-Qahir al-Jurjani, Dala'il al-i'jaz, the passages defining arrangement: read in Arabic, extracting his definition and one worked example." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Rummani and al-Khattabi", ar: "الرماني والخطابي" }, objectives: ["List the ten parts into which al-Rummani divides eloquence", "State where al-Khattabi locates inimitability", "Compare the two accounts on the place of the single word"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "al-Baqillani: the Qur'an and poetry compared", ar: "الباقلاني: الموازنة بين القرآن والشعر" }, objectives: ["Describe the plan of al-Baqillani's book", "Explain why he analyses a famous ode and what he concludes", "State his view of the figures of embellishment as a proof"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Jurjani on arrangement", ar: "الجرجاني والنظم" }, objectives: ["Read the defining passages in Arabic", "Explain arrangement as the pursuit of the meanings of grammar among words", "Show with his example why changing the order changes the meaning"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "What is inimitable? The positions set out", ar: "فيمَ الإعجاز؟ عرض المذاهب" }, objectives: ["State the turning-away view and to whom it is attributed", "State two replies made to it", "Present the positions without deciding among them"] }
+  - n: 3
+    title: { en: "Meanings I: predication, emphasis and word order", ar: "علم المعاني أولًا: الإسناد والتوكيد والتقديم والتأخير" }
+    summary: { en: "The first topics of the science of meanings, as commentators apply them. A statement is plain, or strengthened once, or strengthened twice, according to the hearer's state: you see this in the commentary on Qur'an 36:14 to 16. You read al-Jurjani's chapter on bringing a word forward and holding it back, and study how al-Zamakhshari takes fronting to convey restriction at Qur'an 1:5, with the commentators who qualify the point." }
+    outcomes: [QSP511.O1, QSP511.O4, QSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Identify the degree of emphasis and the reason given for it in six commentary extracts; record what three commentators say about one case of fronting; rewrite four notes on word order as feature, alternative and point." }
+    primary_source: { en: "'Abd al-Qahir al-Jurjani, Dala'il al-i'jaz, the chapter on bringing forward and holding back: read in Arabic, summarising his rule and his criticism of earlier explanations." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Degrees of emphasis and the state of the hearer", ar: "أضرب الخبر وحال المخاطب" }, objectives: ["Name the three degrees of a statement and the hearer each suits", "Explain the commentators' account of the rising emphasis in Qur'an 36:14 to 16", "Identify cases where a hearer is treated as doubting although he does not doubt"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Jurjani on bringing forward and holding back", ar: "التقديم والتأخير عند الجرجاني" }, objectives: ["Read the chapter in Arabic and state his rule", "Explain why he rejects the bare explanation of fronting as care for the word", "Apply his distinction to a question with the verb first and with the noun first"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Fronting and restriction in the Kashshaf", ar: "التقديم وإفادة الاختصاص في الكشاف" }, objectives: ["Read al-Zamakhshari on the fronted object in Qur'an 1:5", "State the claim that fronting conveys restriction", "Report one commentator who limits or disputes the claim"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "One case of word order in three commentaries", ar: "موضع تقديم واحد في ثلاثة تفاسير" }, objectives: ["Record the explanations of three commentators for one fronted element", "Classify the explanations as agreeing, complementary or conflicting", "State which explanation rests on a rule of the handbooks and which on context"] }
+  - n: 4
+    title: { en: "Meanings II: definiteness, ellipsis, restriction and joining", ar: "علم المعاني ثانيًا: التعريف والتنكير والحذف والقصر والفصل والوصل" }
+    summary: { en: "Four more instruments. Why is a noun left indefinite, as the commentators ask at Qur'an 2:96 and 2:179? What is gained when the answer to a condition is left unsaid, as at Qur'an 39:73? How do the forms of restriction differ? Why do the opening sentences of the second sura follow one another with no conjunction? You read the commentators on each and see why the handbooks called the joining and separating of sentences the hardest part of rhetoric." }
+    outcomes: [QSP511.O1, QSP511.O4, QSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Classify ten commentary notes by topic (definiteness, ellipsis, restriction, joining); for three ellipses, record what each of two commentators supplies as the omitted element; explain in a paragraph the commentators' account of the missing conjunctions at Qur'an 2:1 to 5." }
+    primary_source: { en: "Abu al-Su'ud, Irshad al-'aql al-salim, on Qur'an 2:1 to 5: read in Arabic, noting how he explains the relation of each sentence to the one before it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Definite and indefinite", ar: "التعريف والتنكير" }, objectives: ["List four purposes the handbooks give for leaving a noun indefinite", "Report the commentators' accounts of the indefinite noun at Qur'an 2:96 and 2:179", "Explain the comparison the rhetoricians draw between Qur'an 2:179 and a saying of the Arabs"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Ellipsis, brevity and fullness", ar: "الحذف والإيجاز والإطناب" }, objectives: ["Distinguish brevity by ellipsis from brevity by compression", "Report what commentators supply for the omitted answer at Qur'an 39:73 and why they say it was omitted", "Give two kinds of fullness with an example of each from a commentary"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Restriction and its forms", ar: "القصر وطرقه" }, objectives: ["Name four ways of expressing restriction", "Explain the difference the rhetoricians draw between the restricting particle and negation with exception", "Identify real and relative restriction in two commentary notes"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Why is there no conjunction here?", ar: "لماذا تُرك العطف هنا؟" }, objectives: ["State the grounds for separating and for joining sentences", "Read Abu al-Su'ud on Qur'an 2:1 to 5 and name the ground he gives at each step", "Compare his account with al-Zamakhshari's"] }
+  - n: 5
+    title: { en: "Shifts of person, number and tense", ar: "الالتفات وما يشبهه من التحوّلات" }
+    summary: { en: "The Qur'an often moves from he to you, from I to we, from past to present within a passage. The rhetoricians called this iltifat and disagreed about its definition and its purpose. You compare the definitions of al-Zamakhshari and al-Sakkaki, read al-Zamakhshari on the shift in the opening sura, study Ibn al-Athir's objection that a general purpose explains nothing, and map the shifts in Qur'an 10:22 with three commentators." }
+    outcomes: [QSP511.O1, QSP511.O4, QSP511.O5, QSP511.O7]
+    practice_minutes: 60
+    practice: { en: "Mark every shift of person, number and tense in two assigned passages by verse number; for four of them record the purpose two commentators give; write a paragraph on one shift for which the commentators give different purposes." }
+    primary_source: { en: "al-Zamakhshari, al-Kashshaf, on the shift of person in the opening sura: read in Arabic, stating his general explanation and the particular one he adds." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Two definitions of iltifat", ar: "تعريفان للالتفات" }, objectives: ["State the definition followed by the majority and the wider one of al-Sakkaki", "Give an example that counts under one definition and not the other", "List the six shifts of person"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Zamakhshari on the opening sura", ar: "الزمخشري والالتفات في الفاتحة" }, objectives: ["Read the passage in Arabic", "Separate his general purpose for all shifts from the purpose special to this place", "Restate the note as feature, alternative and point"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Ibn al-Athir's objection and his catalogue", ar: "اعتراض ابن الأثير وتقسيمه" }, objectives: ["State Ibn al-Athir's objection to the general explanation", "List the kinds of shift he catalogues, including shifts of tense", "Explain his demand that each shift be explained from its own place"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Mapping the shifts in a passage", ar: "رسم مواضع الالتفات في مقطع" }, objectives: ["Mark the shifts in Qur'an 10:22 by kind", "Record the purpose given by three commentators", "Assess which explanations are tied to this place and which are general"] }
+  - n: 6
+    title: { en: "Expression I: simile and parable", ar: "علم البيان أولًا: التشبيه والتمثيل" }
+    summary: { en: "The science of expression begins with likeness. You review the parts of a simile and al-Jurjani's distinction between a simple likeness and a parable whose point lies in a whole scene, then read al-Zamakhshari on the two parables of Qur'an 2:17 to 20, where he asks whether each element stands for something or the picture works as a whole. You study what the commentators say parables are for, and compare four of them on one parable." }
+    outcomes: [QSP511.O1, QSP511.O4, QSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Label the parts of the likeness in five parables as two commentators analyse them; classify each as element-by-element or composite according to each commentator; tabulate four commentators on one parable." }
+    primary_source: { en: "al-Zamakhshari, al-Kashshaf, on Qur'an 2:17 to 20: read in Arabic, setting out his two ways of analysing the parables and the one he prefers." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Simile, and al-Jurjani's line between simile and parable", ar: "التشبيه والحدّ بينه وبين التمثيل عند الجرجاني" }, objectives: ["Name the four parts of a simile", "Explain al-Jurjani's distinction between likeness grasped by the senses and likeness that needs interpretation", "Distinguish a single simile from a composite one"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Zamakhshari on two parables", ar: "الزمخشري ومثلان من سورة البقرة" }, objectives: ["Read the passage in Arabic", "Set out the element-by-element analysis and the composite analysis", "State which he prefers and his reason"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "What the commentators say parables are for", ar: "أغراض ضرب الأمثال عند المفسرين" }, objectives: ["State the purposes al-Zamakhshari gives for parables", "Compare Ibn 'Ashur's account", "Relate their accounts to the classical topic of the parables met in QSP510"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "One parable in four commentaries", ar: "مثل واحد في أربعة تفاسير" }, objectives: ["Tabulate how four commentators analyse the parable of Qur'an 14:24 to 26", "Identify where they differ on what is likened to what", "Describe the differences without choosing among them"] }
+  - n: 7
+    title: { en: "Expression II: figurative language and the debate about it", ar: "علم البيان ثانيًا: المجاز والاستعارة والكناية والخلاف في المجاز" }
+    summary: { en: "Metaphor, metonymy and allusive expression, and the two debates they raise. You study al-Jurjani's celebrated analysis of the metaphor in Qur'an 19:4 and the kinds of figurative usage the commentators name. One seminar sets out the question of whether the Qur'an contains figurative language: the affirming majority, and the denial argued by Ibn Taymiyya, Ibn al-Qayyim and al-Shinqiti. The other shows how rhetoric was used on the attribute verses and states the Athari, Ash'ari, Maturidi and Mu'tazili positions fairly." }
+    outcomes: [QSP511.O2, QSP511.O4, QSP511.O6, QSP511.O7]
+    practice_minutes: 60
+    practice: { en: "Identify the kind of figure named in eight commentary notes; write a balanced page on the debate over figurative language with each position in its holders' terms; correct a paragraph that misstates one of the positions." }
+    primary_source: { en: "Ibn Taymiyya, Kitab al-Iman, the discussion of literal and figurative, with al-Jurjani's analysis of Qur'an 19:4 from Dala'il al-i'jaz: read in Arabic and summarised as two arguments." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Metaphor and allusive expression in the commentaries", ar: "الاستعارة والكناية في كتب التفسير" }, objectives: ["Explain al-Jurjani's analysis of the metaphor in Qur'an 19:4 and why he says its force lies in the arrangement", "Report how commentators analyse the expression at Qur'an 17:29", "Distinguish metaphor from allusive expression in two notes"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Figurative attribution and metonymy", ar: "المجاز العقلي والمجاز المرسل" }, objectives: ["Define figurative attribution and metonymy with their relations", "Identify each in four commentary notes", "Explain why the same phrase is classed differently by different commentators"] }
+      - { n: 3, kind: seminar, minutes: 75, title: { en: "Is there figurative language in the Qur'an?", ar: "هل في القرآن مجاز؟" }, objectives: ["State the position of the majority who affirm it, with two named authors", "State the arguments of Ibn Taymiyya, Ibn al-Qayyim and al-Shinqiti against the division", "Explain what each side says the other gets wrong, without deciding between them"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Rhetoric and the attribute verses", ar: "البلاغة وآيات الصفات" }, objectives: ["Report al-Zamakhshari's reading of Qur'an 39:67 as a picturing of majesty", "State the Athari, Ash'ari and Maturidi approaches to such verses in each one's own terms", "Explain why a rhetorical label does not by itself settle a doctrinal question"] }
+  - n: 8
+    title: { en: "Embellishment, verse-endings and sound", ar: "البديع والفواصل والإيقاع" }
+    summary: { en: "The third science and the ear. You study the debate over whether the rhymed endings of the verses may be called rhymed prose, the figures of embellishment that commentators name most often, and the most analysed verse in the rhetorical tradition, Qur'an 11:44, on which al-Sakkaki wrote pages and in which Ibn Abi al-Isba' counted more than twenty figures. In the annotation lab you mark up a passage with the figures two commentators find." }
+    outcomes: [QSP511.O1, QSP511.O2, QSP511.O4]
+    practice_minutes: 60
+    practice: { en: "Name the figure in twelve short notes from commentaries; list the figures al-Sakkaki and Ibn Abi al-Isba' each find in Qur'an 11:44 and mark the overlap; state both sides of the debate on rhymed prose with their authors." }
+    primary_source: { en: "al-Sakkaki, Miftah al-'ulum, the analysis of Qur'an 11:44: read in Arabic, outlining the four sides from which he examines the verse." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Verse-endings and the debate over rhymed prose", ar: "الفواصل والخلاف في السجع" }, objectives: ["Define the verse-ending and its kinds", "State why al-Rummani and al-Baqillani refuse the name rhymed prose for the Qur'an", "State the view of those who allow the name and their reasons"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The figures the commentators name most", ar: "أكثر المحسّنات ذكرًا عند المفسرين" }, objectives: ["Define antithesis, paired contrast, paronomasia and matching of terms", "Identify each in a commentary note", "Explain why commentators treat matching of terms with care in verses about God"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The most analysed verse: Qur'an 11:44", ar: "أكثر الآيات تحليلًا: الآية الرابعة والأربعون من سورة هود" }, objectives: ["Read al-Sakkaki's analysis in Arabic and outline its four sides", "List the figures Ibn Abi al-Isba' counts in the same verse", "Compare what the two analyses are trying to show"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Annotation studio: marking a passage", ar: "مختبر التحليل البلاغي: تعليم مقطع" }, objectives: ["Mark the figures two commentators find in an assigned passage", "Attach to each mark the commentator and the page", "Flag marks on which the two commentators differ"] }
+  - n: 9
+    title: { en: "Verses that differ by a word", ar: "المتشابه اللفظي وتوجيهه" }
+    summary: { en: "Many verses recur with a small change: a particle, an order, a word. A genre grew up to explain each difference from its context. You meet its authors, al-Iskafi, al-Kirmani, Ibn al-Zubayr al-Gharnati and Ibn Jama'a, and read two of them on the same pair, Qur'an 2:35 and 7:19. The workshop compares a modern treatment with the classical ones and practises the discipline of recording explanations that differ without choosing one." }
+    outcomes: [QSP511.O2, QSP511.O4, QSP511.O5, QSP511.O7]
+    practice_minutes: 60
+    practice: { en: "For four pairs of near-identical verses, state the difference by verse number and record the explanations of two classical authors; classify each pair of explanations as agreeing, complementary or conflicting; assess one explanation for overreach." }
+    primary_source: { en: "al-Iskafi, Durrat al-tanzil, and Ibn al-Zubayr, Milak al-ta'wil, on Qur'an 2:35 and 7:19: read in Arabic, stating each author's explanation of the difference." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The genre and its authors", ar: "الفن ومصنفوه" }, objectives: ["Define the near-identical verse and the task of explaining it", "Name four classical works with authors and dates", "Distinguish this sense of mutashabih from the sense met in QUR201"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Iskafi on a pair of verses", ar: "الإسكافي في موضعين متشابهين" }, objectives: ["Read his treatment of Qur'an 2:35 and 7:19 in Arabic", "State the difference and his explanation from context", "Identify the question-and-answer form of his entries"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn al-Zubayr on the same pair", ar: "ابن الزبير الغرناطي في الموضعين نفسيهما" }, objectives: ["Read his treatment in Arabic", "Compare his explanation with al-Iskafi's", "Note where he cites or corrects his predecessor"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Classical and modern explanations side by side", ar: "توجيهات القدماء والمحدثين جنبًا إلى جنب" }, objectives: ["Set a modern treatment of one pair beside two classical ones", "Record each explanation with its source", "Judge which explanations rest on the context and which could be reversed"] }
+  - n: 10
+    title: { en: "The Kashshaf and its glosses: a sustained reading", ar: "الكشاف وحواشيه: قراءة متصلة" }
+    summary: { en: "Having met the topics singly, you now read one short sura, Qur'an 93, through the layers of the tradition. First al-Zamakhshari, complete. Then al-Tibi's gloss, which explains, supports from hadith and sometimes objects. Then al-Baydawi's compression of the same material and a page of al-Shihab al-Khafaji's gloss upon it. The workshop asks of each layer what it adds, what it drops and what it disputes." }
+    outcomes: [QSP511.O1, QSP511.O4, QSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Annotate the Kashshaf on Qur'an 93 with the device named in each note; list what al-Tibi adds at three points; show in a table what al-Baydawi keeps, shortens and omits." }
+    primary_source: { en: "al-Zamakhshari, al-Kashshaf, on Qur'an 93, with al-Tibi's gloss Futuh al-ghayb on the same sura: read in Arabic in full, note by note." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "The Kashshaf on a short sura", ar: "الكشاف في سورة قصيرة" }, objectives: ["Read al-Zamakhshari on Qur'an 93 in Arabic without a translation", "Name the device in each of his rhetorical notes", "Explain his account of the omitted object in verse 3"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Tibi's gloss on the same sura", ar: "حاشية الطيبي على السورة نفسها" }, objectives: ["Read the gloss in Arabic and match each note to its place in the Kashshaf", "Classify each note as explanation, support, objection or addition", "Identify one place where al-Tibi answers a doctrinal point"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "al-Baydawi's compression and al-Shihab's gloss", ar: "اختصار البيضاوي وحاشية الشهاب" }, objectives: ["Compare al-Baydawi on the sura with the Kashshaf line by line", "Read one page of al-Shihab's gloss and say what each note does", "Explain why a compressed text called for glosses"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "What each layer adds", ar: "ما تضيفه كل طبقة" }, objectives: ["Build a table of four layers on three verses", "Mark additions, omissions and disputes", "Write a paragraph on how one note changes as it passes down the layers"] }
+  - n: 11
+    title: { en: "The later masters: Abu al-Su'ud, al-Alusi and Ibn 'Ashur", ar: "المتأخرون: أبو السعود والآلوسي وابن عاشور" }
+    summary: { en: "Three later commentators for whom rhetoric is central. Abu al-Su'ud, whose title promises the merits of the Book, is read on the same short sura. Al-Alusi gathers the notes of his predecessors and weighs them. Ibn 'Ashur makes rhetoric a declared method: you read his ninth and tenth introductions and his treatment of the sura. The seminar examines his principle that the meanings a wording can bear are all to be counted as intended, and its limits." }
+    outcomes: [QSP511.O3, QSP511.O4, QSP511.O5, QSP511.O7]
+    practice_minutes: 60
+    practice: { en: "Compare Abu al-Su'ud and Ibn 'Ashur on three verses of Qur'an 93 in a table; summarise Ibn 'Ashur's tenth introduction in 200 words; give one case where his principle of multiple meanings applies and one where he himself restricts it." }
+    primary_source: { en: "Ibn 'Ashur, al-Tahrir wa-l-tanwir, the ninth and tenth introductions and the commentary on Qur'an 93: read in Arabic, extracting his stated principles and finding them in his practice." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Abu al-Su'ud on the sura", ar: "أبو السعود في تفسير السورة" }, objectives: ["Read Abu al-Su'ud on Qur'an 93 in Arabic", "Identify what he takes from the Kashshaf and al-Baydawi and what is his own", "Describe his attention to the links between sentences"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "al-Alusi: gathering and weighing", ar: "الآلوسي: الجمع والموازنة" }, objectives: ["Describe how al-Alusi reports earlier rhetorical notes with their authors", "Identify the phrases by which he signals agreement, doubt or rejection", "Record his own preference at two points as his, not yours"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn 'Ashur: two introductions and a sura", ar: "ابن عاشور: مقدمتان وسورة" }, objectives: ["Read the ninth and tenth introductions in Arabic and state the thesis of each", "List the aspects of inimitability he names", "Find two of his principles at work in his commentary on Qur'an 93"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "All the meanings a wording can bear?", ar: "هل تُراد كل المعاني التي يحتملها اللفظ؟" }, objectives: ["State Ibn 'Ashur's principle and his reasons", "Identify the conditions he sets on it", "Assess one application of the principle against the context of the verse"] }
+  - n: 12
+    title: { en: "Limits of rhetorical analysis, and synthesis", ar: "حدود التحليل البلاغي والخلاصة" }
+    summary: { en: "A rhetorical point is an argument, and some are stronger than others. You learn the signs of overreach: a point that would be made equally of the opposite wording, a point no earlier commentator makes, a figure claimed where plain usage suffices, a doctrinal conclusion hung on a label. You practise recording rival explanations with their authors, prepare your annotated passage, and review the course." }
+    outcomes: [QSP511.O5, QSP511.O6, QSP511.O7, QSP511.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval of terms, authors and devices; assess ten rhetorical claims as well grounded, plausible or overreaching, with a reason for each; complete a first full draft of the annotated passage." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "When a point is too clever", ar: "متى تكون النكتة متكلَّفة" }, objectives: ["Name four signs that a rhetorical claim overreaches", "Explain the rhetoricians' saying that points do not crowd one another out, and its limit", "Apply the reversal test to two claims"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Recording rival explanations", ar: "تدوين التوجيهات المتعارضة" }, objectives: ["Record three explanations of one feature with author, work and page", "Classify them as agreeing, complementary or conflicting", "Write the comparison without adopting one"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Preparing the annotated passage", ar: "إعداد المقطع المشروح" }, objectives: ["Choose a passage of eight to twelve verses and four commentators", "Annotate each feature with the device and its source", "Draft the note on what remains disputed"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and rhetoric in the comparative dossier", ar: "المراجعة والبلاغة في ملف التفسير المقارن" }, objectives: ["Recall the terms and the authors of the course without notes", "Explain how rhetorical differences will enter the dossier of QSP512", "List the passages and editions you will carry forward"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Zamakhshari (d. 538/1144), al-Kashshaf 'an haqa'iq al-tanzil.", note: { en: "The central text of the course, read in every module and in full on Qur'an 93." } }
+  - { id: r2, kind: primary, access: library, cite: "'Abd al-Qahir al-Jurjani (d. 471/1078), Dala'il al-i'jaz, ed. Mahmud Muhammad Shakir (Cairo: Maktabat al-Khanji).", note: { en: "The theory of arrangement and the chapters on word order and metaphor. Read in modules 2, 3 and 7." } }
+  - { id: r3, kind: primary, access: library, cite: "'Abd al-Qahir al-Jurjani (d. 471/1078), Asrar al-balagha.", note: { en: "For the distinction between simile and parable in module 6." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Rummani (d. 384/994), al-Khattabi (d. 388/998) and 'Abd al-Qahir al-Jurjani, Thalath rasa'il fi i'jaz al-Qur'an, ed. Muhammad Khalaf Allah and Muhammad Zaghlul Sallam (Cairo: Dar al-Ma'arif).", note: { en: "Three early treatises on inimitability in one volume. Read in module 2." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Baqillani (d. 403/1013), I'jaz al-Qur'an.", note: { en: "The comparison of the Qur'an with poetry, studied in module 2 and for the debate on rhymed prose in module 8." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-Sakkaki (d. 626/1229), Miftah al-'ulum.", note: { en: "For the wider definition of iltifat and the analysis of Qur'an 11:44." } }
+  - { id: r7, kind: primary, access: onsite, cite: "al-Qazwini (d. 739/1338), al-Idah fi 'ulum al-balagha.", note: { en: "The handbook behind ARB301, kept at hand for definitions throughout." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Diya' al-Din Ibn al-Athir (d. 637/1239), al-Mathal al-sa'ir fi adab al-katib wa-l-sha'ir.", note: { en: "For the objection to al-Zamakhshari on iltifat, read in module 5." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Tibi (d. 743/1343), Futuh al-ghayb fi al-kashf 'an qina' al-rayb, a gloss on the Kashshaf.", note: { en: "The fullest rhetorical gloss on the Kashshaf. Read in module 10." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Abu al-Su'ud (d. 982/1574), Irshad al-'aql al-salim ila mazaya al-Kitab al-karim.", note: { en: "Read in modules 4 and 11 for the joining of sentences and on Qur'an 93." } }
+  - { id: r11, kind: primary, access: library, cite: "Muhammad al-Tahir Ibn 'Ashur (d. 1393/1973), al-Tahrir wa-l-tanwir.", note: { en: "The ninth and tenth introductions and the commentary on Qur'an 93, read in module 11." } }
+  - { id: r12, kind: primary, access: library, cite: "al-Khatib al-Iskafi (d. 420/1029), Durrat al-tanzil wa-ghurrat al-ta'wil.", note: { en: "The earliest surviving book on verses that differ by a word. Read in module 9." } }
+  - { id: r13, kind: primary, access: library, cite: "Ibn al-Zubayr al-Gharnati (d. 708/1308), Milak al-ta'wil.", note: { en: "Read beside al-Iskafi on the same pair of verses in module 9." } }
+  - { id: r14, kind: primary, access: library, cite: "Ibn Abi al-Isba' (d. 654/1256), Badi' al-Qur'an, ed. Hifni Muhammad Sharaf.", note: { en: "A catalogue of the figures of embellishment found in the Qur'an. Used in module 8." } }
+  - { id: r15, kind: primary, access: public-domain, cite: "Ibn Taymiyya (d. 728/1328), Kitab al-Iman, the discussion of the literal and the figurative.", note: { en: "The chief classical argument against the division, read for the seminar of module 7." } }
+  - { id: r16, kind: primary, access: library, cite: "Muhammad al-Amin al-Shinqiti (d. 1393/1974), Man' jawaz al-majaz fi al-munazzal li-l-ta'abbud wa-l-i'jaz.", note: { en: "A modern treatise against figurative language in the Qur'an, read beside its opponents in module 7." } }
+  - { id: r17, kind: secondary, access: purchase, cite: "M. A. S. Abdel Haleem, Understanding the Qur'an: Themes and Style (London: I.B. Tauris, 1999).", note: { en: "Includes his study of shifts of person and related features. Further reading for module 5." } }
+  - { id: r18, kind: secondary, access: library, cite: "Issa J. Boullata (ed.), Literary Structures of Religious Meaning in the Qur'an (Richmond: Curzon, 2000).", note: { en: "Essays on Qur'anic style and on the classical rhetorical tradition." } }
+  - { id: r19, kind: secondary, access: library, cite: "Margaret Larkin, The Theology of Meaning: 'Abd al-Qahir al-Jurjani's Theory of Discourse (New Haven: American Oriental Society, 1995).", note: { en: "On the theological setting of al-Jurjani's theory. Background for module 2." } }
+  - { id: r20, kind: secondary, access: library, cite: "Devin J. Stewart, 'Saj' in the Qur'an: Prosody and Structure', Journal of Arabic Literature 21 (1990).", note: { en: "On the verse-endings and the classical debate. Further reading for module 8." } }
+  - { id: r21, kind: secondary, access: purchase, cite: "Hussein Abdul-Raof, Arabic Rhetoric: A Pragmatic Analysis (Routledge, 2006).", note: { en: "An English account of the three sciences, useful for checking terms." } }
+  - { id: r22, kind: secondary, access: library, cite: "Fadil Salih al-Samarra'i, al-Ta'bir al-Qur'ani.", note: { en: "A modern Arabic study of wording choices, compared with the classical authors in module 9." } }
+terms:
+  - { term: balagha, ar: البلاغة, gloss: { en: "Eloquence: speech that fits its occasion while being correct and clear." } }
+  - { term: "'ilm al-ma'ani", ar: علم المعاني, gloss: { en: "The science of meanings: how sentence forms fit the occasion of speech." } }
+  - { term: "'ilm al-bayan", ar: علم البيان, gloss: { en: "The science of expression: conveying one meaning in ways that differ in clarity." } }
+  - { term: "'ilm al-badi'", ar: علم البديع, gloss: { en: "The science of embellishment: figures that adorn speech in sense or sound." } }
+  - { term: i'jaz, ar: الإعجاز, gloss: { en: "The inimitability of the Qur'an: that its like cannot be produced." } }
+  - { term: nazm, ar: النظم, gloss: { en: "Arrangement: in al-Jurjani, ordering words by the meanings of grammar." } }
+  - { term: sarfa, ar: الصَّرفة, gloss: { en: "The view that people were turned away from imitating the Qur'an; rejected by most theologians." } }
+  - { term: muqtada al-hal, ar: مقتضى الحال, gloss: { en: "What the occasion calls for; the measure of eloquent speech." } }
+  - { term: nukta, ar: النكتة, gloss: { en: "A fine point drawn by a commentator from a choice of wording." } }
+  - { term: khabar, ar: الخبر, gloss: { en: "A statement that can be true or false, as opposed to a performative utterance." } }
+  - { term: insha', ar: الإنشاء, gloss: { en: "A performative utterance such as a command, question or wish." } }
+  - { term: taqdim wa-ta'khir, ar: التقديم والتأخير, gloss: { en: "Bringing a word forward or holding it back from its usual place." } }
+  - { term: ta'rif wa-tankir, ar: التعريف والتنكير, gloss: { en: "Making a noun definite or leaving it indefinite." } }
+  - { term: hadhf, ar: الحذف, gloss: { en: "Ellipsis: leaving out a word or clause that context supplies." } }
+  - { term: ijaz, ar: الإيجاز, gloss: { en: "Brevity: full meaning in few words." } }
+  - { term: itnab, ar: الإطناب, gloss: { en: "Fullness: more words than the bare meaning needs, for a purpose." } }
+  - { term: qasr, ar: القصر, gloss: { en: "Restriction: confining one thing to another by a particular form." } }
+  - { term: fasl wa-wasl, ar: الفصل والوصل, gloss: { en: "Separating sentences or joining them with a conjunction." } }
+  - { term: iltifat, ar: الالتفات, gloss: { en: "A shift of person, and for some authors of number or tense, within a passage." } }
+  - { term: tashbih, ar: التشبيه, gloss: { en: "Simile: likening one thing to another with a stated or implied particle." } }
+  - { term: tamthil, ar: التمثيل, gloss: { en: "A parable or composite likeness whose point lies in a whole scene." } }
+  - { term: haqiqa, ar: الحقيقة, gloss: { en: "Literal usage: a word used for what it was first set down for." } }
+  - { term: majaz, ar: المجاز, gloss: { en: "Figurative usage; its presence in the Qur'an is affirmed by most and denied by some." } }
+  - { term: isti'ara, ar: الاستعارة, gloss: { en: "Metaphor: figurative usage resting on likeness." } }
+  - { term: kinaya, ar: الكناية, gloss: { en: "Allusive expression: saying one thing to convey what goes with it." } }
+  - { term: majaz 'aqli, ar: المجاز العقلي, gloss: { en: "Figurative attribution: assigning an act to something other than its real agent." } }
+  - { term: takhyil, ar: التخييل, gloss: { en: "Picturing: al-Zamakhshari's term for an image that conveys a meaning as a whole." } }
+  - { term: fasila, ar: الفاصلة, gloss: { en: "The final word of a verse, comparable to the rhyme word of a line." } }
+  - { term: saj', ar: السجع, gloss: { en: "Rhymed prose; whether the term may be applied to the Qur'an is disputed." } }
+  - { term: tibaq, ar: الطباق, gloss: { en: "Antithesis: bringing two opposites together." } }
+  - { term: jinas, ar: الجناس, gloss: { en: "Paronomasia: two words alike in sound and different in sense." } }
+  - { term: mushakala, ar: المشاكلة, gloss: { en: "Matching of terms: naming a thing by the word for its neighbour in the sentence." } }
+  - { term: mutashabih lafzi, ar: المتشابه اللفظي, gloss: { en: "Verses that recur with a small difference of wording." } }
+  - { term: tawjih, ar: التوجيه, gloss: { en: "Explaining why a wording was chosen in its place." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss written on a commentary." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms and authors and closes with practice on a passage of commentary, with feedback on each answer. Every module ends with a practice set. Nothing is timed and everything can be repeated; later attempts draw different passages." }
+  authentic:
+    title: { en: "An annotated rhetorical reading of one passage" }
+    minutes: 300
+    brief: { en: "Choose a passage of eight to twelve verses that was not read in full in this course, and four commentators, of whom one must be al-Zamakhshari and one Ibn 'Ashur. Cite the verses by number only. For every feature of wording on which at least one of the four comments, record the feature, the device named, the alternative wording the commentator considers and the point he draws, with edition, volume and page. Where the commentators differ, classify the difference as complementary or conflicting and leave it standing. Close with 500 words on what the comparison shows and on two claims you judge to go beyond the evidence, giving your reason. Make no rhetorical observation of your own, and draw no doctrinal or legal conclusion." }
+    rubric:
+      - { criterion: "Reading of the Arabic commentaries", levels: ["Notes are misread or taken from translations", "Most notes are read correctly; compressed ones are missed", "All four commentators are read correctly and cited by page", "Reads closely, including glossed or compressed notes, and marks doubtful readings"] }
+      - { criterion: "Identification of devices", levels: ["Devices are misnamed or unnamed", "Common devices are named; finer distinctions are lost", "Each device is named as the commentator names it", "Devices are named precisely and differences of terminology between commentators are noted"] }
+      - { criterion: "Comparison", levels: ["Commentators are listed, not compared", "Some differences are noticed", "Every difference is classified as complementary or conflicting", "Differences are classified and traced to their grounds in grammar, context or doctrine"] }
+      - { criterion: "Attribution and restraint", levels: ["Own observations are mixed in or conclusions are drawn", "Mostly attributed; a few unsourced claims", "Every observation is attributed and none is the writer's own", "Fully attributed, with a reasoned judgment of two overreaching claims and a clear statement of limits"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of terms, authors and works; analysis of unseen rhetorical notes from two commentaries into their parts; and a written comparison of three commentators on one feature, with a judgment of how far each claim reaches. It is not timed and can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: QSP511.O1, weight: 20, demand: analyze }
+      - { outcome: QSP511.O2, weight: 10, demand: remember }
+      - { outcome: QSP511.O3, weight: 10, demand: understand }
+      - { outcome: QSP511.O4, weight: 20, demand: apply }
+      - { outcome: QSP511.O5, weight: 15, demand: analyze }
+      - { outcome: QSP511.O6, weight: 10, demand: understand }
+      - { outcome: QSP511.O7, weight: 10, demand: evaluate }
+      - { outcome: QSP511.O8, weight: 5, demand: create }
+labs: [rhetoric-annotation, tafsir-comparison]
+scope_notes:
+  en: >-
+    This course reports and compares the rhetorical observations of named commentators. It does not add
+    observations of its own to the Qur'an and does not produce a new authoritative interpretation. On figurative
+    language and on the attribute verses it states the Athari, Ash'ari, Maturidi and Mu'tazili positions in their
+    own terms and ranks none. A rhetorical label settles no question of doctrine or law here. No verse is typed;
+    verses are cited by number.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

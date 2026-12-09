@@ -1,0 +1,275 @@
+id: HIS301
+kind: core
+title:
+  en: "Intellectual history: schools, libraries and transmission"
+  ar: "تاريخ الفكر: المدارس والمكتبات وانتقال العلوم"
+short:
+  en: How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.
+  ar: كيف انتقل العلم. الشيوخ والطلاب، والورق والكتب، والترجمة، والمدارس والمكتبات والإجازات، من واقع الوثائق.
+domain: history
+domains: [history, education]
+year: 3
+semester: 5
+hours: 80
+requires: [HIS202]
+concurrent: []
+description:
+  en: >-
+    HIS201 and HIS202 told the history of states and societies. This course tells the history of knowledge inside
+    them: who taught whom, from which books, in which buildings, paid for by whom, and how a text written in one
+    city came to be studied in another three centuries later. You begin with the sources themselves, an entry in a
+    biographical dictionary and a page of Ibn al-Nadim's Fihrist, read in Arabic. You then follow the story in
+    order: teaching by audition, the coming of paper and the book trade; the translation of Greek, Syriac, Persian
+    and Indian learning into Arabic, and what historians now say about the House of Wisdom; the classification of
+    the sciences; the formation of the schools of law and theology as bodies that reproduce themselves; the
+    madrasa and the endowment; libraries and their catalogues; the licence and the audition certificate; the
+    culture of commentary; the passage of Arabic learning into Latin and Hebrew; and the arrival of print.
+    Throughout you record each link between a person, a work, a place and an institution with its evidence and
+    its degree of certainty. The course ends with a small knowledge graph of your own.
+why:
+  en: >-
+    RES401 requires this course and turns its habits (reading a biographical entry, weighing a claim of
+    transmission, recording uncertainty) into research method. HIS501 requires it for the global synthesis. The
+    theology and intellectual history track and the science and architecture track list it as foundation, and the
+    hadith and manuscripts tracks as useful. SCI301 studies the content of the sciences whose routes are traced
+    here.
+outcomes:
+  - { id: HIS301.O1, level: analyze, text: { en: "Trace the documented movement of an idea, a text or an institution across people, places and generations, citing the evidence for each link and stating how certain it is." } }
+  - { id: HIS301.O2, level: remember, text: { en: "Identify the main kinds of source for intellectual history (biographical dictionary, bibliography, licence, audition certificate, colophon, endowment deed, catalogue) and what each records." } }
+  - { id: HIS301.O3, level: understand, text: { en: "Explain how knowledge was transmitted before print: audition, dictation, reading back, the licence, the journey, the copyist and the book trade." } }
+  - { id: HIS301.O4, level: understand, text: { en: "Describe the translation movement, the classification of the sciences, the formation of the schools, the madrasa and the library, with dates, places and named people." } }
+  - { id: HIS301.O5, level: apply, text: { en: "Extract people, works, places, dates and relations from an Arabic biographical entry or a certificate and record them as structured data." } }
+  - { id: HIS301.O6, level: analyze, text: { en: "Compare a popular account of an institution or episode, such as the House of Wisdom or the loss of the books of Baghdad, with what the sources document, and separate the two." } }
+  - { id: HIS301.O7, level: evaluate, text: { en: "Assess a claim of influence or transmission as documented, probable, possible or unsupported, and give the reason." } }
+  - { id: HIS301.O8, level: create, text: { en: "Build a small knowledge graph of people, works, places and institutions with a source and a certainty level on every link, and write the narrative it supports." } }
+modules:
+  - n: 1
+    title: { en: "A scholar's life as evidence: the sources of intellectual history", ar: "حياة عالِم شاهدًا: مصادر تاريخ الفكر" }
+    summary: { en: "You start by reading one entry of a biographical dictionary in Arabic and pulling out every teacher, student, book, place and date it names. From that exercise the kinds of source are introduced: dictionaries of lives, bibliographies, and the documents written on manuscripts themselves. You learn what each can prove, what each leaves out, and how to record a link with its evidence." }
+    outcomes: [HIS301.O2, HIS301.O5]
+    practice_minutes: 60
+    practice: { en: "Extract the people, works, places and dates from three further biographical entries into a table; classify ten displayed documents by kind; record five links between people, each with its source and a certainty level." }
+    primary_source: { en: "One entry of Ibn Khallikan's Wafayat al-a'yan and one page of Ibn al-Nadim's Fihrist, in Arabic with a glossary: you list every person, work, place and date and mark what the author knew himself and what he cites." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Reading a biographical entry in Ibn Khallikan", ar: "قراءة ترجمة من وفيات الأعيان" }, objectives: ["Read one entry of Ibn Khallikan's Wafayat al-a'yan in Arabic with a glossary", "List the teachers, students, works, places and dates it names", "Mark each statement as the author's own knowledge or a cited report"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Biographical dictionaries and what they leave out", ar: "كتب التراجم والطبقات وما تسكت عنه" }, objectives: ["Distinguish dictionaries by generation, by school, by city and by century, with one example of each", "Explain the conventions of an entry", "State three kinds of people or activity the genre under-records"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Bibliographies: the Fihrist and Kashf al-zunun", ar: "كتب الفهارس: الفهرست وكشف الظنون" }, objectives: ["Describe Ibn al-Nadim's Fihrist: its date, its ten parts and its author's trade", "Describe Katib Çelebi's Kashf al-zunun and how it is arranged", "Use each to find what had been written in a field by a given date"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Documents on the page: licences, certificates, colophons", ar: "وثائق على الصفحة: الإجازات والسماعات وخواتيم النسخ" }, objectives: ["Identify a licence, an audition certificate and a colophon in displayed examples", "State what each proves and what it does not", "Record a link between two people with its source and a certainty level"] }
+  - n: 2
+    title: { en: "Voice, pen and paper", ar: "السماع والكتابة والورق" }
+    summary: { en: "Before there were colleges there was a way of teaching: a text heard from a teacher who had heard it from his own. This module describes audition and dictation, the early debate over writing knowledge down, the coming of paper in the eighth century and the trade of the copyist and bookseller. Oral and written transmission turn out to be partners, not rivals." }
+    outcomes: [HIS301.O3, HIS301.O4]
+    practice_minutes: 60
+    practice: { en: "Match eight descriptions of a teaching session to the method used; sort ten statements about the coming of paper into documented and traditional; explain in a paragraph how one book passed from an author's lectures to a copy on sale." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Teaching by audition", ar: "التلقي بالسماع" }, objectives: ["Describe audition, dictation and reading back to the teacher", "Recall the ways of receiving a report from HAD201 and see them as general methods of teaching", "Explain why a book was held to need a living chain of transmitters"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The debate over writing knowledge down", ar: "الخلاف في كتابة العلم" }, objectives: ["Summarise the reports for and against writing that al-Khatib al-Baghdadi gathers in Taqyid al-'ilm", "Describe Gregor Schoeler's account of private notes, lecture notebooks and published books", "Explain why oral and written are not opposites in this culture"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Paper", ar: "الورق" }, objectives: ["State what is documented and what is tradition about the coming of papermaking to the Islamic lands in the eighth century", "Describe the spread of paper from Samarqand and Baghdad westward", "Explain what a cheaper writing material made possible"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Copyists and the book market", ar: "الورّاقون وسوق الكتب" }, objectives: ["Describe the trade of the warraq as copyist, stationer and bookseller", "Explain collation and how a copy was checked against its exemplar", "Describe from Ibn al-Nadim's own trade how a bookseller came to know the literature"] }
+  - n: 3
+    title: { en: "The translation movement", ar: "حركة الترجمة" }
+    summary: { en: "Between the eighth and the tenth century much of Greek science and philosophy, with Persian and Indian learning, was put into Arabic. You learn what was translated and what was not, who paid and who did the work, and you read Hunayn ibn Ishaq's own account of his method. A workshop tests the popular picture of the House of Wisdom against the early sources. The content of the sciences belongs to SCI301." }
+    outcomes: [HIS301.O4, HIS301.O6]
+    practice_minutes: 60
+    practice: { en: "Place twelve translators and patrons on a timeline with their languages; sort fifteen statements about the House of Wisdom into documented in early sources, inferred by historians, and unsupported; summarise two explanations of the movement in 150 words each." }
+    primary_source: { en: "Passages from the Risala of Hunayn ibn Ishaq on the translations of Galen, in Arabic with a facing translation: you list the stages a text passed through and how he checked his Greek copies." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What was translated, from what, and when", ar: "ما الذي تُرجم ومن أي لغة ومتى" }, objectives: ["Place the translations from Greek, Syriac, Middle Persian and Sanskrit between the eighth and the tenth century", "List the fields translated and the fields left alone, such as Greek poetry and drama", "Name Syriac Christian, Sabian and Persian scholars who did much of the work"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Patrons and motives", ar: "الرعاة والدوافع" }, objectives: ["Summarise Dimitri Gutas's argument that the movement was a social fact of early Abbasid Baghdad", "Name patrons beyond the caliphs: the Banu Musa, viziers and physicians", "Compare two explanations of why the movement happened"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Hunayn ibn Ishaq on his own method", ar: "حنين بن إسحاق يصف منهجه" }, objectives: ["Read passages of Hunayn's Risala on the translations of Galen", "Describe how he gathered and collated Greek manuscripts", "State what the Risala shows of the stages from Greek through Syriac to Arabic"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "The House of Wisdom: sources and legend", ar: "بيت الحكمة: ما في المصادر وما أضيف إليها" }, objectives: ["List what the early sources say of Bayt al-hikma, chiefly the Fihrist", "Compare this with a modern popular description", "Write a paragraph that states only what is documented and labels the rest"] }
+  - n: 4
+    title: { en: "Ordering knowledge: the classification of the sciences", ar: "ترتيب المعارف: تصنيف العلوم" }
+    summary: { en: "Once many sciences existed in Arabic, scholars drew maps of them. You compare three: al-Farabi's Enumeration, the Keys of the Sciences with its division into the sciences of the revealed law and the sciences of other peoples, and Ibn Khaldun's chapter, first met in ISL101. You end with a recorded debate of 326/938 over whether logic adds anything to grammar." }
+    outcomes: [HIS301.O1, HIS301.O4]
+    practice_minutes: 60
+    practice: { en: "Place twenty sciences in each of three classical schemes and note where a science moves; state each side of the debate over logic in three sentences its holder would accept; outline how one science changed place between the tenth and the fourteenth century." }
+    primary_source: { en: "Passages on the transmitted and the rational sciences from chapter 6 of Ibn Khaldun's Muqaddima, in Arabic with a glossary: you list the sciences in each class and compare the list with al-Farabi's." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Farabi's Enumeration of the Sciences", ar: "إحصاء العلوم للفارابي" }, objectives: ["Outline al-Farabi's Ihsa' al-'ulum in its five chapters", "Explain what a classification is for: an order of teaching, a ranking or a map", "Note where jurisprudence and theology sit in his scheme"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Keys of the Sciences", ar: "مفاتيح العلوم للخوارزمي الكاتب" }, objectives: ["Describe the Mafatih al-'ulum of Abu 'Abd Allah al-Khwarizmi and its two halves", "Compare its division with the ten parts of the Fihrist", "Explain the later terms transmitted sciences and rational sciences"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Ibn Khaldun on the kinds of science", ar: "ابن خلدون في أصناف العلوم" }, objectives: ["Read passages of chapter 6 of the Muqaddima in Arabic", "List his transmitted and his rational sciences", "Compare his fourteenth-century map with al-Farabi's tenth-century one"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The dispute over logic", ar: "المناظرة في المنطق والنحو" }, objectives: ["Summarise the debate between Abu Sa'id al-Sirafi and Abu Bishr Matta in 326/938 as al-Tawhidi records it", "State each side's claim about grammar and logic in its own terms", "Trace in outline how logic later entered the college curriculum, as LOG201 described"] }
+  - n: 5
+    title: { en: "Schools that reproduce themselves", ar: "مذاهب تجدّد نفسها" }
+    summary: { en: "FIQ202 told the formation of the law schools from the side of the law, and THE201 the theological traditions from the side of doctrine. Here the school is studied as a social body: how a circle around a teacher became a named affiliation with its own books, ranks and memory, among jurists, grammarians, theologians and Sufis, and how the trial of 218/833 shaped the relation of scholars to rulers." }
+    outcomes: [HIS301.O1, HIS301.O4, HIS301.O7]
+    practice_minutes: 60
+    practice: { en: "Trace one doctrine through three generations of a school's books with a reference for each; compare two historians' accounts of the formation of the law schools in a table; grade five claims about the trial of 218/833 by the evidence supplied." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From circles to schools", ar: "من الحلقات إلى المذاهب" }, objectives: ["Describe the personal circles and regional traditions of the second/eighth century", "Summarise Christopher Melchert's account of when the law schools became organised bodies and George Makdisi's comparison with a guild", "State what FIQ202 covered and what is added here"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How a school keeps its doctrine", ar: "كيف يحفظ المذهب مقالته" }, objectives: ["Explain the roles of the abridgement, the commentary and the dictionary of the school's generations", "Read the preface of a work of generations and state its purpose", "Trace one doctrine through three generations of a school's books"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Grammarians, theologians, Sufis", ar: "النحاة والمتكلمون والصوفية" }, objectives: ["Describe the tradition of Basran and Kufan grammarians and the question of how far later authors shaped that picture", "Describe the formation of the Ash'ari and Maturidi schools as chains of teachers", "Describe the Sufi chain of initiation as a form of transmission"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Rulers and scholars: the trial and after", ar: "السلطان والعلماء: المحنة وما بعدها" }, objectives: ["Describe the mihna, from 218/833 to about 234/848, from the sources", "Compare two historians' readings of what it settled", "Explain its place in the self-understanding of later Sunni scholars"] }
+  - n: 6
+    title: { en: "The madrasa and the endowment", ar: "المدرسة والوقف" }
+    summary: { en: "ISL101 introduced the madrasa in a paragraph. Here you study it from documents: where teaching happened before it, the founding of the Nizamiyya of Baghdad and the spread of colleges across the central lands, and an endowment deed with its posts and stipends. You then weigh a debate among historians over whether learning ran through institutions or through personal ties." }
+    outcomes: [HIS301.O2, HIS301.O4, HIS301.O6]
+    practice_minutes: 60
+    practice: { en: "Label the posts, stipends and conditions in two summarised endowment deeds; place twelve colleges on a map and timeline; state Makdisi's view and the replies to it in a fair two-sided summary of 250 words." }
+    primary_source: { en: "A summarised endowment deed of a Mamluk college, with key clauses in Arabic and a glossary: you list its posts, stipends and conditions and say what it leaves to custom." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Before the madrasa", ar: "قبل المدرسة" }, objectives: ["Describe teaching in the mosque, in the home and in the mosque with a hostel attached", "Explain what was missing that the madrasa supplied", "Place the early madrasas of Khurasan before the Nizamiyya"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Nizamiyya and the spread of colleges", ar: "النظامية وانتشار المدارس" }, objectives: ["Describe the founding of the Nizamiyya of Baghdad, opened in 459/1067, by the vizier Nizam al-Mulk", "Trace the spread of madrasas under the Seljuks, Zangids, Ayyubids and Mamluks", "Compare explanations of why rulers and officials founded them"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Reading the endowment deed of a college", ar: "قراءة وقفية مدرسة" }, objectives: ["Read a summarised madrasa deed and list its posts, stipends and conditions", "Define the professor, the repetitor and the resident student", "Explain what the deed fixes and what it leaves to custom"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Was learning institutional? Two views", ar: "هل كان العلم مؤسسيًا؟ رأيان" }, objectives: ["State George Makdisi's picture of the college of law", "State the replies of Jonathan Berkey and Michael Chamberlain that ties between persons mattered more than buildings", "Describe the documented part of women in transmission from Asma Sayeed's study"] }
+  - n: 7
+    title: { en: "Libraries", ar: "المكتبات" }
+    summary: { en: "Books need houses. You survey palace, mosque and college libraries from the sources, then study one surviving catalogue, that of the Ashrafiyya in thirteenth-century Damascus, as evidence of what was actually on the shelves. Notes of ownership and reading show the life of a single copy. A workshop examines accounts of the loss of libraries and sorts early reports from later elaboration." }
+    outcomes: [HIS301.O2, HIS301.O4, HIS301.O6]
+    practice_minutes: 60
+    practice: { en: "Compare the holdings of a catalogued library with a college reading list and note three surprises; trace the owners of one manuscript from its notes; arrange five accounts of a library's loss by date and say what each adds." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Palace, mosque and college libraries", ar: "خزائن الكتب في القصور والجوامع والمدارس" }, objectives: ["Describe the palace libraries of Baghdad, Cordoba and Fatimid Cairo from the sources", "Describe the Fatimid Dar al-'ilm founded in Cairo in 395/1005", "Describe the libraries attached to mosques and colleges"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "A library catalogue as a source", ar: "فهرس مكتبة مصدرًا تاريخيًا" }, objectives: ["Describe the thirteenth-century catalogue of the Ashrafiyya library in Damascus studied by Konrad Hirschler", "State what its arrangement and holdings show of what was read", "Compare the catalogue with what a college curriculum would predict"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Private collections and the life of a copy", ar: "الخزائن الخاصة وحياة النسخة" }, objectives: ["Describe private collecting and lending from biographical evidence", "Explain reading notes and ownership notes as evidence of a book's life", "Trace one manuscript's owners from its notes in a worked example"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Loss: what is documented", ar: "ضياع الكتب: ما توثّقه المصادر" }, objectives: ["List the kinds of loss the sources record: fire, sale, neglect, war and dispersal", "Compare accounts of the fate of Baghdad's books in 656/1258 by their date and distance from the event", "Write a paragraph that separates the early reports from later elaboration"] }
+  - n: 8
+    title: { en: "Licences, certificates and networks", ar: "الإجازات والسماعات والشبكات" }
+    summary: { en: "The documents that scholars wrote for one another let a historian rebuild who studied what with whom. You read a licence and an audition certificate in Arabic, learn the records in which scholars listed their own teachers, map a journey for learning, and build a first network of teachers and students with a source on every link." }
+    outcomes: [HIS301.O1, HIS301.O3, HIS301.O5]
+    practice_minutes: 60
+    practice: { en: "Extract every name, role, place and date from two further certificates; map one scholar's journey from his own record of teachers; add fifteen links to the network begun in the laboratory, each with source and certainty." }
+    primary_source: { en: "A licence and an audition certificate from manuscripts, transcribed in Arabic with a glossary: you list who licenses or hears whom, for which text, where and when." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The licence in detail", ar: "الإجازة تفصيلًا" }, objectives: ["Recall the kinds of licence from ISL101 and HAD201", "Read a licence in Arabic and list who licenses whom for what", "Explain the general licence and why some critics distrusted it"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Audition certificates", ar: "طباق السماع" }, objectives: ["Read an audition certificate in Arabic with a glossary", "List the teacher, the reader, the hearers, the place and the date", "Explain how certificates let historians reconstruct who studied together"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The journey and the record of teachers", ar: "الرحلة ومعاجم الشيوخ" }, objectives: ["Describe the journey in search of knowledge as a practice", "Define the mashyakha, the fahrasa and the thabat as records of one's teachers", "Map one scholar's journey from his own record"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: a network of teachers and students", ar: "مختبر: شبكة شيوخ وتلاميذ" }, objectives: ["Extract teacher and student links from ten biographical entries", "Enter them in the lineage tool with source and certainty", "Describe the network and name what the sources cannot show"] }
+  - n: 9
+    title: { en: "The culture of commentary and the curriculum", ar: "ثقافة الشروح والمناهج الدراسية" }
+    summary: { en: "From the thirteenth century most scholarship took the form of commentary on a set text. An older view called this decline; recent historians have shown original argument inside the commentaries. You learn the genres, weigh the debate, compare the curricula of four regions and follow one primer you have studied yourself from its author's desk to classrooms far away." }
+    outcomes: [HIS301.O1, HIS301.O4, HIS301.O7]
+    practice_minutes: 60
+    practice: { en: "Draw the family tree of one base text and five of its commentaries and glosses; list the texts shared by two regional curricula; write 200 words on what evidence would test the decline thesis for one field." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Base text, commentary, gloss, versification", ar: "المتن والشرح والحاشية والنظم" }, objectives: ["Define each genre and its use in teaching", "Draw the family tree of one base text and its commentaries", "Explain how a new commentary could contain original work"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "Decline or change? A debate among historians", ar: "انحطاط أم تحوّل؟ خلاف بين المؤرخين" }, objectives: ["State the older thesis that learning after the thirteenth century only repeated", "Summarise Khaled El-Rouayheb's evidence against it for the seventeenth century", "Say what evidence would decide the question for a given field"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Curricula across regions", ar: "المناهج الدراسية في الأقاليم" }, objectives: ["Describe in outline the Ottoman college curriculum, the Dars-i Nizami of India, the Azhar and the West African mahdara", "List the texts they share and those that differ", "Explain what a shared primer does for a scholarly world"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: the journey of one book", ar: "ورشة: رحلة كتاب واحد" }, objectives: ["Trace one primer, the Ajurrumiyya or the Waraqat, from its author to three regions", "Record each step with its evidence", "Mark the steps that are documented and those that are inferred"] }
+  - n: 10
+    title: { en: "Arabic learning in other languages", ar: "العلوم العربية في لغات أخرى" }
+    summary: { en: "Transmission did not stop at the edge of Arabic. In the twelfth and thirteenth centuries much Arabic science and philosophy passed into Latin and Hebrew; Persian and later Ottoman Turkish became languages of learning beside Arabic. You study the routes and the people, then learn to grade a claim of influence by its evidence. What was transmitted, the mathematics, astronomy and medicine, is the subject of SCI301." }
+    outcomes: [HIS301.O1, HIS301.O4, HIS301.O7]
+    practice_minutes: 60
+    practice: { en: "Match ten Arabic authors to their Latin names and translators; place the translation centres on a map with dates; grade ten claims of influence as documented, probable, possible or unsupported and justify each grade." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Into Latin: Toledo and other routes", ar: "إلى اللاتينية: طليطلة وطرق أخرى" }, objectives: ["Describe the translations made in twelfth-century Toledo and name Gerard of Cremona", "Describe the routes through Sicily and southern Italy", "List the fields that moved and the names under which Arabic authors were read in Latin"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Into Hebrew, and Jewish scholars writing in Arabic", ar: "إلى العبرية، والعلماء اليهود الكاتبون بالعربية" }, objectives: ["Describe Jewish scholarship written in Arabic, with Maimonides as the example", "Describe the Hebrew translations of the Ibn Tibbon family", "Explain the part Hebrew versions played in passing Ibn Rushd's commentaries to Europe"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Persian and Turkish as languages of learning", ar: "الفارسية والتركية لغتين للعلم" }, objectives: ["Describe the rise of Persian as a language of history, ethics and Sufism", "Describe Ottoman scholarship in Turkish and its use of Arabic", "Explain why Arabic remained the language of the core disciplines"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: weighing a claim of influence", ar: "ورشة: وزن دعوى التأثير" }, objectives: ["State the grades documented, probable, possible and unsupported, with a test for each", "Grade six claims of influence from the evidence supplied", "Rewrite two overstated claims to match their evidence"] }
+  - n: 11
+    title: { en: "Print and new institutions", ar: "الطباعة والمؤسسات الجديدة" }
+    summary: { en: "For a thousand years the book was a manuscript. Print in Arabic script was adopted widely only in the nineteenth century, and with it came the mass printing of classical texts, new kinds of school and the journal. This module treats these as changes in how knowledge moved. The intellectual movements of the period belong to HIS501 and TSP512." }
+    outcomes: [HIS301.O3, HIS301.O4, HIS301.O6]
+    practice_minutes: 60
+    practice: { en: "Place eight presses, schools and journals on a timeline; compare three explanations for the late adoption of print and name the evidence for each; list what an edition adds to and removes from a manuscript tradition." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why print came late, and how", ar: "لماذا تأخرت الطباعة وكيف جاءت" }, objectives: ["State the dates of Ibrahim Müteferrika's press in Istanbul, licensed in 1727, and of the Bulaq press near Cairo, founded about 1820", "Compare explanations for the late adoption of print in Arabic script", "Describe lithography and why it suited the habits of the manuscript"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Printing the heritage", ar: "طباعة التراث" }, objectives: ["Describe the nineteenth-century printing of classical texts at Bulaq and elsewhere", "Explain how print changed which texts were easy to reach", "Describe the work of the editor and why an edition is an argument"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "New schools and journals", ar: "مدارس وصحف جديدة" }, objectives: ["Describe the founding of the school at Deoband in 1866 and the college at Aligarh in 1875, and the reforms of the Azhar, as changes in how learning was organised", "Describe the journal al-Manar, 1898 to 1935, as a new channel of transmission", "State what this course leaves to HIS501 and TSP512"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "From manuscript to database", ar: "من المخطوط إلى قاعدة البيانات" }, objectives: ["Describe how digitised texts and catalogues change the tracing of a transmission", "List the risks: unverified texts, missing editions and false precision", "State what a knowledge graph adds and what it hides"] }
+  - n: 12
+    title: { en: "The knowledge-graph mini-project, and review", ar: "مشروع خريطة المعرفة والمراجعة" }
+    summary: { en: "You learn to model what you have been recording all along: people, works, places and institutions as nodes, relations as links, and on every link a source and a level of certainty. You build a small graph in the laboratory, turn it into a narrative that claims no more than the graph supports, and review the course." }
+    outcomes: [HIS301.O1, HIS301.O5, HIS301.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval of sources, institutions, dates and people; a practice graph of fifteen nodes from supplied entries with source and certainty on each link; a 200-word narrative from the practice graph, audited for unsupported claims." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Modelling: nodes, links, evidence, certainty", ar: "النمذجة: العُقد والروابط والدليل ودرجة اليقين" }, objectives: ["Define the kinds of node and the kinds of link the project uses", "Attach a source and a certainty level to a link", "Explain what a model leaves out of a life or a book"] }
+      - { n: 2, kind: lab, minutes: 80, title: { en: "Laboratory: building a small graph", ar: "مختبر: بناء خريطة معرفية صغيرة" }, objectives: ["Enter twenty nodes and their links in the research graph tool from supplied sources", "Resolve two cases of people with similar names", "Export the data as a table that another person could check"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "From graph to narrative", ar: "من الخريطة إلى السرد" }, objectives: ["Write a narrative of 300 words that the graph supports", "Mark every sentence that goes beyond the graph and remove or qualify it", "State what the sources used cannot show"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Recall the kinds of source and what each records, without notes", "Place twenty people, institutions and events on a timeline", "Grade five unseen claims of transmission by their evidence"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn al-Nadim (d. c. 380/990), al-Fihrist. English: The Fihrist of al-Nadim: A Tenth-Century Survey of Muslim Culture, trans. Bayard Dodge, 2 vols (Columbia University Press, 1970).", note: { en: "A Baghdad bookseller's catalogue of everything written in Arabic by 377/987. A page is read in module 1; used again in modules 3 and 4." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Ibn Khallikan (d. 681/1282), Wafayat al-a'yan wa-anba' abna' al-zaman. English: Ibn Khallikan's Biographical Dictionary, trans. William Mac Guckin de Slane, 4 vols (Paris, 1842 to 1871).", note: { en: "The best-known general biographical dictionary. An entry is read in Arabic in module 1, and entries supply data for the laboratories." } }
+  - { id: r3, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 6. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "On the sciences, their kinds and how they are taught. Passages are read in Arabic in module 4." } }
+  - { id: r4, kind: primary, access: library, cite: "Hunayn ibn Ishaq (d. 260/873), Risala on the translations of Galen. Arabic and English: Hunayn ibn Ishaq on His Galen Translations, ed. and trans. John C. Lamoreaux (Brigham Young University Press, 2016).", note: { en: "A translator's own account of his method and his patrons. Read in module 3." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Farabi (d. 339/950), Ihsa' al-'ulum.", note: { en: "A tenth-century philosopher's map of the sciences. Outlined in module 4." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Abu 'Abd Allah Muhammad ibn Ahmad al-Khwarizmi (fl. c. 366/977), Mafatih al-'ulum, ed. G. van Vloten (Leiden: Brill, 1895).", note: { en: "A secretary's dictionary of the technical terms of every science. Not the mathematician of the same name. Used in module 4." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Khatib al-Baghdadi (d. 463/1071), Taqyid al-'ilm.", note: { en: "Gathers the early reports for and against writing knowledge down. Summarised in module 2." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Abu Hayyan al-Tawhidi (d. 414/1023), al-Imta' wa-l-mu'anasa, the eighth night. English of the debate: D. S. Margoliouth, 'The Discussion between Abu Bishr Matta and Abu Sa'id al-Sirafi on the Merits of Logic and Grammar', Journal of the Royal Asiatic Society (1905).", note: { en: "The record of the debate over logic and grammar. Read in summary in module 4." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "Taj al-Din al-Subki (d. 771/1370), Tabaqat al-Shafi'iyya al-kubra.", note: { en: "A dictionary of the generations of one school. Its preface and sample entries show how a school remembers itself; used in module 5." } }
+  - { id: r10, kind: reference, access: public-domain, cite: "Katib Çelebi, known as Hajji Khalifa (d. 1067/1657), Kashf al-zunun 'an asami al-kutub wa-l-funun.", note: { en: "A seventeenth-century bibliography arranged by title. Use it to find the commentaries on a base text in module 9." } }
+  - { id: r11, kind: secondary, access: purchase, cite: "Dimitri Gutas, Greek Thought, Arabic Culture: The Graeco-Arabic Translation Movement in Baghdad and Early 'Abbasid Society (Routledge, 1998).", note: { en: "The standard study of the translation movement and of what the House of Wisdom was. Read for module 3." } }
+  - { id: r12, kind: secondary, access: library, cite: "George Makdisi, The Rise of Colleges: Institutions of Learning in Islam and the West (Edinburgh University Press, 1981).", note: { en: "The classic account of the madrasa, the endowment and the licence. One side of the debate in module 6." } }
+  - { id: r13, kind: secondary, access: library, cite: "Jonathan Berkey, The Transmission of Knowledge in Medieval Cairo: A Social History of Islamic Education (Princeton University Press, 1992).", note: { en: "Argues that personal ties mattered more than institutions. The other side of the debate in module 6." } }
+  - { id: r14, kind: secondary, access: library, cite: "Michael Chamberlain, Knowledge and Social Practice in Medieval Damascus, 1190-1350 (Cambridge University Press, 1994).", note: { en: "On learning as a social practice of the leading families of Damascus. Further reading for module 6." } }
+  - { id: r15, kind: secondary, access: library, cite: "Jonathan M. Bloom, Paper Before Print: The History and Impact of Paper in the Islamic World (Yale University Press, 2001).", note: { en: "On the coming of paper and what it changed. Read for module 2." } }
+  - { id: r16, kind: secondary, access: library, cite: "Gregor Schoeler, The Oral and the Written in Early Islam, trans. Uwe Vagelpohl, ed. James E. Montgomery (Routledge, 2006).", note: { en: "On how lecture, notebook and book related in the early centuries. Read for module 2." } }
+  - { id: r17, kind: secondary, access: library, cite: "Konrad Hirschler, Medieval Damascus: Plurality and Diversity in an Arabic Library. The Ashrafiya Library Catalogue (Edinburgh University Press, 2016).", note: { en: "An edition and study of a thirteenth-century library catalogue. The case study of module 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Christopher Melchert, The Formation of the Sunni Schools of Law, 9th-10th Centuries C.E. (Brill, 1997).", note: { en: "On when and how the law schools became organised bodies. Read for module 5." } }
+  - { id: r19, kind: secondary, access: library, cite: "Asma Sayeed, Women and the Transmission of Religious Knowledge in Islam (Cambridge University Press, 2013).", note: { en: "A documented history of women as transmitters across ten centuries. Read for module 6." } }
+  - { id: r20, kind: secondary, access: library, cite: "Khaled El-Rouayheb, Islamic Intellectual History in the Seventeenth Century: Scholarly Currents in the Ottoman Empire and the Maghreb (Cambridge University Press, 2015).", note: { en: "Evidence against the thesis of decline. Read for module 9." } }
+  - { id: r21, kind: secondary, access: library, cite: "Charles Burnett, Arabic into Latin in the Middle Ages: The Translators and their Intellectual and Social Context (Ashgate Variorum, 2009).", note: { en: "Collected studies of the translators into Latin. Further reading for module 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Johannes Pedersen, The Arabic Book, trans. Geoffrey French (Princeton University Press, 1984).", note: { en: "A short classic on authors, copyists, booksellers and libraries. Further reading for modules 2 and 7." } }
+terms:
+  - { term: tarjama, ar: الترجمة, gloss: { en: "A biographical entry; also, translation from one language to another." } }
+  - { term: tabaqat, ar: الطبقات, gloss: { en: "Generations; a genre of biographical dictionary arranged by generation, often of one school." } }
+  - { term: fihrist, ar: الفهرست, gloss: { en: "A catalogue or bibliography; the title of Ibn al-Nadim's book." } }
+  - { term: "sama'", ar: السماع, gloss: { en: "Audition: hearing a text read by or to a teacher; also the certificate that records it." } }
+  - { term: "qira'a", ar: القراءة, gloss: { en: "Here, reading a text back to the teacher for correction." } }
+  - { term: "imla'", ar: الإملاء, gloss: { en: "Dictation of a text by a teacher to a gathering." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "A licence from a teacher to transmit a text or teach a subject." } }
+  - { term: "tabaqat al-sama'", ar: طباق السماع, gloss: { en: "Audition certificates written on a manuscript, naming teacher, reader, hearers, place and date." } }
+  - { term: rihla, ar: الرحلة, gloss: { en: "The journey in search of knowledge." } }
+  - { term: mashyakha, ar: المشيخة, gloss: { en: "A scholar's list of his teachers and what he took from each." } }
+  - { term: fahrasa, ar: الفهرسة, gloss: { en: "In the Islamic West, a scholar's record of the books he studied and his chains for them." } }
+  - { term: thabat, ar: الثَّبَت, gloss: { en: "A record of a scholar's chains of transmission for the works he is licensed to teach." } }
+  - { term: warraq, ar: الورّاق, gloss: { en: "A copyist, stationer and bookseller." } }
+  - { term: nuskha, ar: النسخة, gloss: { en: "A copy of a work; a manuscript." } }
+  - { term: muqabala, ar: المقابلة, gloss: { en: "Collation: checking a copy against its exemplar." } }
+  - { term: waqfiyya, ar: الوقفية, gloss: { en: "The deed of an endowment, stating property, purpose, posts and conditions." } }
+  - { term: madrasa, ar: المدرسة, gloss: { en: "A college, usually endowed, for the teaching of law and the related sciences." } }
+  - { term: mudarris, ar: المدرّس, gloss: { en: "The professor who holds the teaching post of a college." } }
+  - { term: "mu'id", ar: المعيد, gloss: { en: "The repetitor, who goes over the professor's lesson with the students." } }
+  - { term: khizanat al-kutub, ar: خزانة الكتب, gloss: { en: "A library; literally a storehouse of books." } }
+  - { term: bayt al-hikma, ar: بيت الحكمة, gloss: { en: "The House of Wisdom: a palace library of the early Abbasids, much enlarged in later telling." } }
+  - { term: naql, ar: النقل, gloss: { en: "Transmission; also the usual classical word for translation from another language." } }
+  - { term: "'ulum naqliyya", ar: العلوم النقلية, gloss: { en: "The transmitted sciences, which rest on revelation and report." } }
+  - { term: "'ulum 'aqliyya", ar: العلوم العقلية, gloss: { en: "The rational sciences, which rest on reasoning and observation." } }
+  - { term: "'ulum al-awa'il", ar: علوم الأوائل, gloss: { en: "The sciences of the ancients: the learning inherited from the Greeks and others." } }
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law or thought: a doctrine and the tradition of scholars who carry it." } }
+  - { term: matn, ar: المتن, gloss: { en: "A base text, usually short, written to be memorised and commented on." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary on a base text." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss: a commentary on a commentary." } }
+  - { term: mukhtasar, ar: المختصر, gloss: { en: "An abridgement that states a school's doctrine briefly." } }
+  - { term: mihna, ar: المحنة, gloss: { en: "The trial of 218/833 onward, in which scholars were examined on the createdness of the Qur'an." } }
+  - { term: tahqiq, ar: التحقيق, gloss: { en: "The critical editing of a text from its manuscripts." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on people, institutions and dates and closes with a task on a source that gives feedback on each answer. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated; later attempts draw different sources." }
+  authentic:
+    title: { en: "A knowledge-graph research mini-project" }
+    minutes: 400
+    brief: { en: "Choose one of four set topics: the teachers and students of one scholar who has an entry in Ibn Khallikan; the transmission of one book across three generations; the circle of the translator Hunayn ibn Ishaq; or the Nizamiyya of Baghdad and its first professors. From the sources supplied and any you add, build a graph of 25 to 40 nodes (people, works, places, institutions) and the relations between them. Every link must carry a reference to its source, primary where possible, and one of three certainty levels: documented, probable or possible. Hand in the graph, the data as a table, a narrative of 1,000 to 1,200 words that claims no more than the graph supports and says what the sources cannot show, and a note of 200 words on method and limits. Include no living person. The project is desk research on published sources only." }
+    rubric:
+      - { criterion: "Accuracy of the data", levels: ["Names, dates or relations are often wrong or confused", "Mostly accurate; some people or works are conflated", "Accurate nodes and links, with people of similar names distinguished", "Accurate throughout, with conflicts between sources recorded and not silently resolved"] }
+      - { criterion: "Evidence on every link", levels: ["Links have no source", "Sources are named without a precise reference", "Every link has a reference that can be followed", "Every link has a reference, primary where possible, and secondary claims are checked against a primary source"] }
+      - { criterion: "Handling of uncertainty", levels: ["Everything is presented as fact", "Certainty levels are given but applied without a stated test", "Certainty levels follow a stated test consistently", "As before, and the narrative explains what further evidence would raise or lower a level"] }
+      - { criterion: "Narrative", levels: ["A list of facts, or a story the graph does not support", "A narrative with several claims beyond the data", "A clear narrative that the graph supports", "A clear narrative that also explains gaps, silences and what the sources cannot show"] }
+      - { criterion: "Reproducibility", levels: ["No data table or method note", "A table without the fields needed to check it", "A complete table and a method note", "A complete table, a method note and a list of sources searched without result"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: sources, institutions, people and dates; an unseen Arabic biographical entry and an unseen certificate from which to extract structured data; and two claims, one about an institution and one about influence, to compare with supplied evidence and grade. It is not timed and can be retaken with different sources." }
+    blueprint:
+      - { outcome: HIS301.O1, weight: 20, demand: analyze }
+      - { outcome: HIS301.O2, weight: 10, demand: remember }
+      - { outcome: HIS301.O3, weight: 10, demand: understand }
+      - { outcome: HIS301.O4, weight: 20, demand: understand }
+      - { outcome: HIS301.O5, weight: 15, demand: apply }
+      - { outcome: HIS301.O6, weight: 10, demand: analyze }
+      - { outcome: HIS301.O7, weight: 10, demand: evaluate }
+      - { outcome: HIS301.O8, weight: 5, demand: create }
+labs: [intellectual-lineage, research-graph, timeline-atlas, source-comparison]
+scope_notes:
+  en: >-
+    This course studies how knowledge was carried, not the content of the sciences carried: mathematics, astronomy
+    and medicine belong to SCI301, and the doctrines of the schools to the fiqh, usul and theology courses. It
+    does not teach palaeography or cataloguing (HER401), nor the intellectual movements of the modern period
+    (HIS501, TSP512). It treats no civilization as one uniform thing and makes no claim of influence beyond the
+    evidence. It does not rank the schools or traditions whose formation it describes. The project uses published
+    sources only and involves no research with human participants.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

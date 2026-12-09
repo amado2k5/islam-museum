@@ -1,0 +1,278 @@
+id: HSP510
+kind: elective
+track: hadith-transmission
+elective_index: 2
+title:
+  en: "Narrator disambiguation"
+  ar: "تمييز الرواة وتعيينهم"
+short:
+  en: "Who exactly is the person named in this chain? The classical sciences of names, and a method for answering with evidence."
+  ar: "من هو بالضبط هذا المذكور في الإسناد؟ علوم الأسماء عند المحدثين، وطريقة للجواب بالدليل."
+domain: hadith
+domains: [hadith, history, research]
+year: 5
+semester: 9
+hours: 80
+requires: [HAD401, HSP410]
+concurrent: []
+description:
+  en: >-
+    A chain says only "Sufyan" or "Hammad" or "a man", and two famous scholars bore each of those names. Two
+    names look identical in unpointed script and are pronounced differently. One man appears under a name, a
+    teknonym and a nickname and is taken for three; two men of one name are taken for one. Before anything can be
+    said about a chain, each link must be a known person. Hadith scholars built a whole group of sciences for this,
+    and this course teaches them from their books. You learn the anatomy of a name and the reference shelf from
+    al-Bukhari's Tarikh to al-Mizzi's Tahdhib al-Kamal. You then take the problems one at a time: the undetermined
+    name, shared names, names alike in script, one person under several names, and the anonymous person. You learn
+    to use generation, dates, place and the lists of teachers and students as evidence, to follow disputes among
+    the critics over merging and splitting persons, and to catch errors of copyists, printers and databases. The
+    course ends with an identification file in which every step is documented and every assessment of a narrator
+    is quoted from a named scholar.
+why:
+  en: >-
+    HAD202 introduced the biographical dictionaries and a first identity investigation. This course makes that
+    skill systematic. The analysis of variant routes in HSP511 and the comparison of scholarly assessments in
+    HSP512 both fail at the first wrongly identified narrator, and so does any capstone that builds a dataset of
+    chains.
+outcomes:
+  - { id: HSP510.O1, level: analyze, text: { en: "Identify an ambiguous narrator in a chain by combining the evidence of teachers and students, generation, place and the compiler's habits, and state how certain the identification is." } }
+  - { id: HSP510.O2, level: remember, text: { en: "Define the classical categories of problem in narrators' names and name the reference works written for each, with authors and death dates." } }
+  - { id: HSP510.O3, level: apply, text: { en: "Read entries in Tahdhib al-Kamal, Taqrib al-Tahdhib and the specialised works on names in Arabic, including their sigla, ranks and lists." } }
+  - { id: HSP510.O4, level: apply, text: { en: "Test a proposed identification against dates of birth and death, generation and the possibility of meeting." } }
+  - { id: HSP510.O5, level: analyze, text: { en: "Detect a probable error of copying or printing in a name and document the correction from parallel routes and reference works." } }
+  - { id: HSP510.O6, level: understand, text: { en: "Explain how the critics disagreed over merging and splitting persons and over unknown narrators, and what scholars say follows from each view." } }
+  - { id: HSP510.O7, level: evaluate, text: { en: "Assess the strength of an identification made by a scholar, an editor or a database and class it as established, probable or unresolved." } }
+  - { id: HSP510.O8, level: create, text: { en: "Produce a documented identification file for the narrators of a set of chains that reports the scholars' assessments and issues none of its own." } }
+modules:
+  - n: 1
+    title: { en: "The identity problem", ar: "مشكلة تعيين الراوي" }
+    summary: { en: "Why names fail and how the scholars mapped the failures. You learn the five parts of an Arabic name and how compilers shorten them in a chain, then survey the categories the tradition distinguished: the undetermined name, the shared name, names alike in script, the look-alike compound, one person under several names, and the anonymous. You read the closing section of Ibn Hajar's Nuzhat al-nazar, which lists what a student must know about narrators, and work a first small case." }
+    outcomes: [HSP510.O1, HSP510.O2]
+    practice_minutes: 60
+    practice: { en: "Label the parts of twenty full names; classify fifteen ambiguous names from real chains by category; list from the closing section of Nuzhat al-nazar the kinds of knowledge about narrators it requires." }
+    primary_source: { en: "Ibn Hajar, Nuzhat al-nazar, the closing section on the knowledge of narrators: read in Arabic, listing each category with his definition and example." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The anatomy of a name and how chains shorten it", ar: "أجزاء الاسم وطرائق اختصاره في الأسانيد" }, objectives: ["Identify the given name, lineage, teknonym, nickname and attributive in a full name", "Explain four ways a compiler shortens a name in a chain", "Expand five shortened names from the entry of a known narrator"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "A map of the problems", ar: "خريطة أنواع الإشكال في الأسماء" }, objectives: ["Define the six main categories of name problem", "Give one classical example of each", "Assign an ambiguous name to its category and say why"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The closing section of Nuzhat al-nazar", ar: "خاتمة نزهة النظر" }, objectives: ["Read the section in Arabic", "List the kinds of knowledge of narrators Ibn Hajar names", "Relate each to a chapter of Ibn al-Salah"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "A first case: one chain, three short names", ar: "حالة أولى: إسناد واحد وثلاثة أسماء مختصرة" }, objectives: ["State for each short name which persons it could be", "Say what evidence would settle each", "Record the open questions before consulting any reference"] }
+  - n: 2
+    title: { en: "The reference shelf", ar: "مكتبة الرجال وطريقة استعمالها" }
+    summary: { en: "Identification is done with books, and each has its own conventions. You trace the tradition from al-Bukhari's Tarikh and Ibn Abi Hatim's dictionary to al-Mizzi's Tahdhib al-Kamal and the works derived from it, and learn to read an entry: the full name, the lists of teachers and students with their sigla, the critics' statements and the dates. You read the preface of Ibn Hajar's Taqrib for its ranks, generations and sigla, and learn which book to open for a narrator outside the Six." }
+    outcomes: [HSP510.O2, HSP510.O3]
+    practice_minutes: 60
+    practice: { en: "Decode the sigla, rank and generation of fifteen entries in the Taqrib; extract from one entry of Tahdhib al-Kamal the teachers and students relevant to a given chain; choose the right reference for six narrators outside the Six." }
+    primary_source: { en: "Ibn Hajar, Taqrib al-Tahdhib, the preface: read in Arabic, setting out the twelve ranks of assessment, the twelve generations and the sigla of the collections." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From al-Bukhari's Tarikh to al-Mizzi", ar: "من تاريخ البخاري إلى تهذيب الكمال" }, objectives: ["Order the main biographical dictionaries by date", "Explain how al-Mizzi's work depends on its predecessor and what the later works do with it", "State what each of four dictionaries is best used for"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Reading an entry of Tahdhib al-Kamal", ar: "قراءة ترجمة في تهذيب الكمال" }, objectives: ["Read one full entry in Arabic and name its parts", "Use the sigla beside each teacher and student to see in which collections the link occurs", "Explain the entries al-Mizzi marks as added for distinction"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The preface of the Taqrib", ar: "مقدمة تقريب التهذيب" }, objectives: ["Read the preface in Arabic", "List the twelve generations with their approximate periods", "Decode the sigla and the rank in five sample entries"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Narrators outside the Six", ar: "رواة خارج الكتب الستة" }, objectives: ["Say what Ta'jil al-manfa'a and Lisan al-Mizan each cover", "Use Ibn Hibban's Thiqat and a regional history to find a narrator", "Record where a narrator could not be found and what that means"] }
+  - n: 3
+    title: { en: "The undetermined name", ar: "المهمل: الاسم غير المنسوب" }
+    summary: { en: "A narrator says 'Sufyan told us' and stops. The scholars resolved such names by the rule of teacher and student: who is known to transmit from whom. You study the two Sufyans and the two Hammads, read al-Dhahabi's statement of the rule for the latter pair, and then the chapter of Hady al-sari on the undetermined names in al-Bukhari, with the work of al-Jayyani behind it. The workshop applies the rule and shows where it runs out." }
+    outcomes: [HSP510.O1, HSP510.O3, HSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Resolve twelve undetermined names from real chains using the lists of teachers and students, stating the evidence for each; mark the cases where both candidates share the teacher and the student, and say what scholars do then." }
+    primary_source: { en: "Ibn Hajar, Hady al-sari, the chapter on the undetermined names in al-Bukhari's Sahih: read in Arabic, recording for five names the candidates and the evidence by which he decides." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The rule of teacher and student", ar: "قاعدة التمييز بالشيوخ والتلاميذ" }, objectives: ["Define the undetermined name and distinguish it from the anonymous", "State the rule of teacher and student", "Explain what is done when both candidates share teacher and student"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Two Sufyans and two Hammads", ar: "السفيانان والحمّادان" }, objectives: ["Give the names and death dates of the four scholars", "Read al-Dhahabi's statement of the rule for the two Hammads in Arabic", "Name three students who point to each of the two Sufyans"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Undetermined names in al-Bukhari: Ibn Hajar and al-Jayyani", ar: "المهمل في صحيح البخاري: ابن حجر والجيّاني" }, objectives: ["Read the chapter of Hady al-sari in Arabic", "Describe the aim of al-Jayyani's Taqyid al-muhmal", "Record how the recensions of the Sahih sometimes supply the missing part of a name"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Applying the rule and meeting its limits", ar: "تطبيق القاعدة والوقوف عند حدودها" }, objectives: ["Resolve six undetermined names with stated evidence", "Apply the report that links the bare name 'Abd Allah to a different Companion or scholar in each city", "Class each result as established, probable or unresolved"] }
+  - n: 4
+    title: { en: "Same name, different persons", ar: "المتفق والمفترق" }
+    summary: { en: "Several men may share a name and a father's name, and sometimes a grandfather's and an attributive as well. Ibn al-Salah sorts the kinds, and al-Khatib al-Baghdadi wrote the great book on them. You read from both, study the hard case of namesakes in the same generation who share teachers, and see how al-Mizzi adds entries purely to keep namesakes apart. The identity lab then gives you a set of namesakes to separate." }
+    outcomes: [HSP510.O1, HSP510.O2, HSP510.O3]
+    practice_minutes: 60
+    practice: { en: "Separate four sets of namesakes by generation, place and teachers, citing an entry for each person; list Ibn al-Salah's kinds of shared name with one example each; resolve six chain occurrences to the right namesake." }
+    primary_source: { en: "al-Khatib al-Baghdadi, al-Muttafiq wa-l-muftariq, one entry of several namesakes: read in Arabic, recording how he distinguishes each person and the report he gives through each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Kinds of shared name", ar: "أقسام المتفق والمفترق" }, objectives: ["Define the shared name as Ibn al-Salah does", "List his kinds, from a shared name and father to a shared teknonym and attributive", "Recall his example of the six men named al-Khalil b. Ahmad"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "An entry of al-Khatib's book", ar: "مادة من كتاب الخطيب" }, objectives: ["Read one entry in Arabic", "Record the mark by which he distinguishes each namesake", "Note the report he transmits through each and why he includes it"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Namesakes in one generation", ar: "المتفقون في طبقة واحدة" }, objectives: ["Explain why namesakes of one generation and region are the hard case", "Use entries added for distinction to separate two namesakes", "State what the scholars say when one namesake is reliable and the other is not"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Identity studio: separating namesakes", ar: "مختبر تعيين الرواة: التفريق بين المتفقين" }, objectives: ["Separate a set of namesakes in the identity lab", "Attach to each decision the evidence used", "Flag decisions you class as probable only"] }
+  - n: 5
+    title: { en: "Same script, different pronunciation", ar: "المؤتلف والمختلف والمشتبه" }
+    summary: { en: "Arabic script without dots and vowels writes many different names alike. A scholar who reads the wrong one has misidentified the man. You learn how the tradition fixed pronunciation by spelling names out in words, read entries from Ibn Makula's al-Ikmal and from al-Dhahabi's handbook with Ibn Hajar's revision, and study the compound kind in which two full names coincide in one part and differ in the pointing of another." }
+    outcomes: [HSP510.O2, HSP510.O3, HSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Give the correct pointing and vowelling of twenty names from the reference works, with the source for each; recall the classical rules for four famous pairs; point every name in an unvowelled chain and cite the entry that fixes each." }
+    primary_source: { en: "Ibn Makula, al-Ikmal, and al-Dhahabi, al-Mushtabih with Ibn Hajar's Tabsir al-muntabih, the entries for one pair of look-alike names: read in Arabic, recording how each fixes the pronunciation and lists the bearers." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Why unpointed script makes pairs", ar: "لماذا يُنشئ الرسم المهمل أزواجًا من الأسماء" }, objectives: ["Define the pair alike in script and different in pronunciation", "Explain how scholars fix a reading by spelling it out in words", "Recall the rules for four classical pairs given by Ibn al-Salah"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Makula, al-Dhahabi and Ibn Hajar", ar: "ابن ماكولا والذهبي وابن حجر" }, objectives: ["Read the entries for one pair in al-Ikmal in Arabic", "Read the same pair in al-Mushtabih and in the Tabsir", "State what each later work adds or corrects"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The compound look-alike", ar: "المتشابه المركّب من النوعين" }, objectives: ["Define the kind in which names agree and fathers' names differ in pronunciation, or the reverse", "Describe al-Khatib's book on it", "Resolve two cases from the reference works"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Pointing a chain", ar: "ضبط أسماء إسناد" }, objectives: ["Check the pronunciation of each name in an unvowelled chain", "Cite the reference that fixes each", "Identify one name where the editions differ"] }
+  - n: 6
+    title: { en: "One person, several names", ar: "من ذُكر بأسماء أو كنى أو ألقاب متعددة" }
+    summary: { en: "The opposite danger: one man counted as two or three because he appears under a name here, a teknonym there and a nickname elsewhere. You survey the books of teknonyms, nicknames and attributives, and read the opening of al-Khatib's book on the errors of merging and splitting, which begins with cases from al-Bukhari's Tarikh. You study the practice of naming a teacher by an unfamiliar name, why narrators did it and how scholars judged it." }
+    outcomes: [HSP510.O1, HSP510.O2, HSP510.O6]
+    practice_minutes: 60
+    practice: { en: "Match fifteen teknonyms and nicknames to their bearers using the reference works; summarise two cases from al-Khatib's book with the evidence on each side; identify in four chains a teacher named in an unfamiliar way." }
+    primary_source: { en: "al-Khatib al-Baghdadi, Mudih awham al-jam' wa-l-tafriq, the preface and two of the opening cases: read in Arabic, setting out the error alleged and the evidence he brings." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Teknonyms, nicknames and attributives", ar: "الكنى والألقاب والأنساب" }, objectives: ["Name the main books on teknonyms, on nicknames and on attributives with their authors", "Find a narrator from his teknonym alone", "Explain why an attributive can mislead, with two of Ibn al-Salah's examples"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Khatib on the errors of merging and splitting", ar: "الخطيب وأوهام الجمع والتفريق" }, objectives: ["Read the preface in Arabic and state his aim and his respect for those he corrects", "Read two cases and state the alleged error in each", "List the kinds of evidence he uses"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Naming a teacher in an unfamiliar way", ar: "تدليس الشيوخ" }, objectives: ["Define the practice and distinguish it from concealment in the chain", "Give the motives scholars attribute to it", "Report how Ibn al-Salah and Ibn Hajar judge it according to motive"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Merge or split?", ar: "جمع أم تفريق؟" }, objectives: ["Set out the evidence for and against identity in three documented cases", "Report which scholars merged and which split", "State your reading of the evidence as probable, not as a verdict"] }
+  - n: 7
+    title: { en: "The anonymous person", ar: "المبهمات" }
+    summary: { en: "A chain says 'a man told me', or a text says 'a woman asked'. Books were written to name such people where another route names them. You learn the kinds of anonymity in chain and in text, read entries from al-Khatib's and Ibn Bashkuwal's books, and study how an identification is established and what scholars say of a chain whose link stays unnamed, including the case of a narrator who says 'a reliable man told me'." }
+    outcomes: [HSP510.O1, HSP510.O2, HSP510.O6]
+    practice_minutes: 60
+    practice: { en: "Classify ten anonymous references as in the chain or in the text and by kind; resolve four of them by finding a route that names the person, with references; state in a paragraph what Ibn al-Salah says about a chain with an unnamed link." }
+    primary_source: { en: "al-Khatib al-Baghdadi, al-Asma' al-mubhama fi al-anba' al-muhkama, three entries: read in Arabic, recording the anonymous reference, the name supplied and the route that supplies it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Kinds of anonymity in chain and text", ar: "أنواع الإبهام في السند والمتن" }, objectives: ["Distinguish anonymity in the chain from anonymity in the text", "List four forms of anonymous reference, from 'a man' to 'his uncle'", "Explain why the two kinds differ in consequence"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The books of the anonymous", ar: "كتب المبهمات" }, objectives: ["Read three entries of al-Khatib in Arabic", "Describe how Ibn Bashkuwal and later Abu Zur'a al-'Iraqi arranged their works", "Find an anonymous person by the report in which he appears"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "How a name is established, and when it is not", ar: "كيف يثبت التعيين ومتى لا يثبت" }, objectives: ["State the main way of naming an anonymous person: another route that names him", "Report the scholars' discussion of the narrator who says a reliable man told him", "Report what Ibn al-Salah and Ibn Hajar say of a chain with an unnamed link"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Finding the name by tracing the routes", ar: "استخراج الاسم بتتبّع الطرق" }, objectives: ["Trace an anonymous report through the index and the collections", "Record the route that names the person", "Note cases where routes name different persons and leave them open"] }
+  - n: 8
+    title: { en: "Time as evidence", ar: "الزمن دليلًا: الطبقات والمواليد والوفيات" }
+    summary: { en: "A man cannot transmit from someone who died before he was born. Generations and dates are the bluntest and surest test of an identification. You study the generation books and Ibn Hajar's twelve generations, the literature of birth and death dates, and the patterns that can trick a reader: elders transmitting from juniors, peers from each other, and two students of one teacher who died a century apart. In the timeline lab you test proposed identifications against the dates." }
+    outcomes: [HSP510.O1, HSP510.O4, HSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Test twelve proposed teacher and student links against death dates and generations and mark each possible, impossible or doubtful; explain two links that look impossible and are documented; convert the dates you use to the double form." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Generations", ar: "الطبقات" }, objectives: ["Describe the arrangement of the generation books of Ibn Sa'd and Khalifa b. Khayyat", "Assign ten narrators to Ibn Hajar's twelve generations", "Explain why a generation is a range and not a date"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Dates and the possibility of meeting", ar: "التواريخ وإمكان اللقاء" }, objectives: ["Find a narrator's death date in two sources and handle a disagreement between them", "Distinguish being contemporaries from meeting and from hearing", "Recall the early saying that dates were used to expose false claims of transmission"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Patterns that mislead", ar: "أنماط توقع في الوهم" }, objectives: ["Define transmission of elders from juniors and of peers from each other", "Define the pair of students whose deaths lie far apart and name al-Khatib's book on it", "Explain how each pattern can make a correct link look wrong"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Timeline studio: testing identifications by date", ar: "مختبر الخط الزمني: اختبار التعيين بالتواريخ" }, objectives: ["Place the candidates for an ambiguous name on a timeline with teacher and student", "Eliminate candidates the dates exclude", "Record the remaining candidates and the evidence still needed"] }
+  - n: 9
+    title: { en: "Place and network as evidence", ar: "المكان والشبكة دليلًا" }
+    summary: { en: "Narrators lived somewhere and travelled along known roads. An attributive names a town, a tribe, a craft or a patron, and not always in the obvious sense. You learn to use homelands and journeys, read an entry from a local history to see how it dates a visitor's stay, and treat al-Mizzi's lists of teachers and students as a network that can be searched from either end with the chain explorer." }
+    outcomes: [HSP510.O1, HSP510.O3, HSP510.O4]
+    practice_minutes: 60
+    practice: { en: "Resolve six ambiguous names using homeland and journey evidence, with references; explain five attributives that do not mean what they seem to; find all common teachers of two narrators from their entries." }
+    primary_source: { en: "al-Khatib al-Baghdadi, Tarikh Baghdad, the entry of one narrator who visited the city: read in Arabic, extracting when he came, from whom he heard and who heard from him there." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Attributives and homelands", ar: "النِّسَب والأوطان" }, objectives: ["List the things an attributive can refer to", "Explain Ibn al-Salah's examples of attributives contrary to their apparent sense", "Use al-Sam'ani's Ansab to find the bearers of an attributive"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Regional circles and journeys", ar: "حلقات الأمصار والرحلات" }, objectives: ["Name the main centres of transmission in the second and third centuries", "Explain how a narrator's known journeys limit whom he could have heard", "State what the critics say of a narrator's reports from the people of a region not his own"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "An entry in a local history", ar: "ترجمة في تاريخ بلد" }, objectives: ["Read one entry of Tarikh Baghdad in Arabic", "Extract the dates and persons of the narrator's stay", "Explain what local histories add to the general dictionaries"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Teachers and students as a network", ar: "الشيوخ والتلاميذ شبكةً" }, objectives: ["Search al-Mizzi's lists from the teacher's side and from the student's", "Find the common teachers of two narrators in the chain explorer", "Explain why absence from a list is weak evidence"] }
+  - n: 10
+    title: { en: "When the critics disagree about identity", ar: "اختلاف النقاد في الجمع والتفريق والجهالة" }
+    summary: { en: "The early critics did not always agree on whether two entries were one man. Ibn Abi Hatim recorded his father's and Abu Zur'a's corrections of al-Bukhari's Tarikh; al-Khatib returned to the same cases later. You read both on one person. You then study the unknown narrator: unknown as a person, or known as a person and unknown in his reliability, and what scholars of different periods said follows. The seminar practises reporting an unresolved identity and its consequences exactly as the scholars state them." }
+    outcomes: [HSP510.O6, HSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Set out one disputed identity with the position of each critic and his evidence; classify ten narrators as unknown in person, unknown in state or known, quoting the scholar who so describes each; write a report of an unresolved case in 200 words." }
+    primary_source: { en: "Ibn Abi Hatim, Bayan khata' al-Bukhari fi Tarikhih, two entries, with the corresponding entries of al-Bukhari's al-Tarikh al-kabir: read in Arabic, stating what is corrected and on what ground." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Bukhari's Tarikh and its early correctors", ar: "تاريخ البخاري ومن استدرك عليه" }, objectives: ["Describe how the corrections of Abu Zur'a and Abu Hatim were recorded", "Classify the corrections by kind: merging, splitting, misnaming", "Explain why later scholars did not always side with the correctors"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "One disputed person in three books", ar: "راوٍ مختلَف فيه في ثلاثة كتب" }, objectives: ["Read the entries of al-Bukhari and Ibn Abi Hatim in Arabic", "Read al-Khatib's later treatment of the same case", "Tabulate each author's position and evidence"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The unknown narrator", ar: "الراوي المجهول" }, objectives: ["Distinguish unknown in person from unknown in state as Ibn Hajar defines them", "Describe the narrators from whom only one person transmitted", "Report the differing positions of scholars on the reports of each kind"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Reporting an unresolved identity", ar: "حكاية الخلاف في تعيين راوٍ" }, objectives: ["Write a report that names the candidates and the evidence for each", "State the consequence each scholar draws, in his words", "Keep your own reading separate and marked as provisional"] }
+  - n: 11
+    title: { en: "Errors of pen and print, and digital tools", ar: "التصحيف والتحريف والأدوات الرقمية" }
+    summary: { en: "Names are where copyists err most. A dot moves, 'from' becomes 'son of' and two narrators fuse into one, or a link drops out. You learn the kinds of error and the classical works on them, practise catching errors by comparing parallel routes and indexes, and learn to document a correction instead of making it silently. The last lesson looks hard at databases: what they speed up, the errors they copy and multiply, and how to record an identification so that it can be checked." }
+    outcomes: [HSP510.O5, HSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Find and document the error in eight printed chains using parallel routes and the index; write a correction note for two of them in a fixed form; check five identifications given by a database against the reference works and record the result." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Kinds of error in names", ar: "أنواع التصحيف والتحريف في الأسماء" }, objectives: ["Distinguish errors of dots, of letter shape and of hearing", "Name two classical works on the errors of transmitters", "Explain how one wrong particle can merge two narrators or split one"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Catching an error", ar: "اكتشاف الخطأ" }, objectives: ["Compare a printed chain with its parallels in other collections", "Use al-Mizzi's index to confirm the expected route", "State the likely error and how it arose"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Editions, apparatus and the correction note", ar: "الطبعات وحواشيها وتوثيق التصويب" }, objectives: ["Read an editor's note on a disputed name", "Write a correction note that gives the reading found, the reading proposed and the evidence", "Explain why nothing is corrected silently"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Databases and identifiers, used critically", ar: "قواعد البيانات والمعرّفات واستعمالها النقدي" }, objectives: ["Name three kinds of error that databases of narrators commonly carry", "Check a database identification against two reference works", "Design a record for an identification with fields for evidence, source and confidence"] }
+  - n: 12
+    title: { en: "The identification file", ar: "ملف تعيين الرواة" }
+    summary: { en: "Everything comes together in a method. You learn an order of evidence, from an explicit statement in another route down to mere compatibility of dates, and three levels of confidence. You work a full case in the identity lab and draft the file you will submit, in which each narrator has an identification, its evidence, its confidence and the assessments of him quoted from named scholars. The review looks ahead to the analysis of variants." }
+    outcomes: [HSP510.O1, HSP510.O7, HSP510.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval of categories, works and rules; rank the evidence in six worked identifications and assign each a level of confidence; complete the file for one chain as a model for the assignment." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "An order of evidence and three levels of confidence", ar: "ترتيب الأدلة وثلاث درجات من الثقة بالتعيين" }, objectives: ["Order six kinds of evidence from strongest to weakest", "Define established, probable and unresolved", "Assign a level to four worked cases and defend it"] }
+      - { n: 2, kind: lab, minutes: 75, title: { en: "Identity studio: a full case", ar: "مختبر تعيين الرواة: حالة كاملة" }, objectives: ["Identify every narrator of two chains in the identity lab", "Attach evidence and confidence to each", "Record the assessments of each narrator from two named scholars"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "Drafting the file", ar: "صياغة الملف" }, objectives: ["Set out each identification in a fixed form", "Quote assessments with work, volume and page", "Write the note on what remains unresolved"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and from persons to routes", ar: "المراجعة ومن الرجال إلى الطرق" }, objectives: ["Recall the categories, the works and the rules without notes", "Explain how a wrong identification would distort the analysis of variants", "List the reference works and editions you will keep using"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Nuzhat al-nazar fi tawdih Nukhbat al-fikar, the closing section.", note: { en: "The short classical list of what must be known about narrators. Read in module 1." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Reading: Garnet, 2006).", note: { en: "The chapters on names give the definitions and the classical examples used throughout." } }
+  - { id: r3, kind: reference, access: library, cite: "al-Mizzi (d. 742/1341), Tahdhib al-Kamal fi asma' al-rijal, ed. Bashshar 'Awwad Ma'ruf, 35 vols (Beirut: Mu'assasat al-Risala, 1980 to 1992).", note: { en: "The central reference of the course, with full lists of teachers and students." } }
+  - { id: r4, kind: reference, access: public-domain, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Taqrib al-Tahdhib, and Tahdhib al-Tahdhib.", note: { en: "The handbook and the larger abridgement. The preface of the Taqrib is read in module 2." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Bukhari (d. 256/870), al-Tarikh al-kabir.", note: { en: "The earliest large dictionary of narrators. Entries are read in module 10." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Ibn Abi Hatim al-Razi (d. 327/938), al-Jarh wa-l-ta'dil, and Bayan khata' al-Bukhari fi Tarikhih.", note: { en: "The dictionary and the record of corrections to al-Bukhari's Tarikh. Read in module 10." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Muttafiq wa-l-muftariq.", note: { en: "The classical work on shared names. Read in module 4." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), Mudih awham al-jam' wa-l-tafriq.", note: { en: "On errors of merging and splitting persons. Read in modules 6 and 10." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), Talkhis al-mutashabih fi al-rasm.", note: { en: "On the compound look-alike names. Used in module 5." } }
+  - { id: r10, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Asma' al-mubhama fi al-anba' al-muhkama.", note: { en: "The classical work naming anonymous persons. Read in module 7." } }
+  - { id: r11, kind: reference, access: library, cite: "Ibn Makula (d. 475/1082), al-Ikmal fi raf' al-irtiyab 'an al-mu'talif wa-l-mukhtalif fi al-asma' wa-l-kuna wa-l-ansab.", note: { en: "The fullest work on names alike in script. Used in module 5." } }
+  - { id: r12, kind: reference, access: library, cite: "al-Dhahabi (d. 748/1348), al-Mushtabih fi al-rijal, with Ibn Hajar al-'Asqalani, Tabsir al-muntabih bi-tahrir al-Mushtabih.", note: { en: "The handbook of look-alike names and its revision. Used in module 5." } }
+  - { id: r13, kind: primary, access: library, cite: "Abu 'Ali al-Ghassani al-Jayyani (d. 498/1105), Taqyid al-muhmal wa-tamyiz al-mushkil.", note: { en: "On the undetermined and difficult names in the two Sahihs. Used in module 3." } }
+  - { id: r14, kind: primary, access: public-domain, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Hady al-sari, the chapters on names in al-Bukhari's Sahih.", note: { en: "The chapter on undetermined names is read in module 3." } }
+  - { id: r15, kind: reference, access: public-domain, cite: "al-Sam'ani (d. 562/1166), al-Ansab.", note: { en: "The dictionary of attributives. Used in module 9." } }
+  - { id: r16, kind: primary, access: library, cite: "al-Dhahabi (d. 748/1348), Siyar a'lam al-nubala' and Mizan al-i'tidal fi naqd al-rijal.", note: { en: "For the rule on the two Hammads and for assessments quoted in the file." } }
+  - { id: r17, kind: reference, access: public-domain, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), al-Isaba fi tamyiz al-sahaba.", note: { en: "For identifying Companions, including those of the same name." } }
+  - { id: r18, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), Tarikh Baghdad, ed. Bashshar 'Awwad Ma'ruf (Beirut: Dar al-Gharb al-Islami, 2001).", note: { en: "A local history used as evidence of place and date. One entry is read in module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Jacqueline Sublet, Le voile du nom: essai sur le nom propre arabe (Paris: Presses Universitaires de France, 1991).", note: { en: "The fullest modern study of the Arabic name. Background for module 1." } }
+  - { id: r20, kind: secondary, access: library, cite: "Annemarie Schimmel, Islamic Names (Edinburgh University Press, 1989).", note: { en: "A short English introduction to the parts of a name." } }
+  - { id: r21, kind: secondary, access: library, cite: "Wadad al-Qadi, 'Biographical Dictionaries: Inner Structure and Cultural Significance', in George N. Atiyeh (ed.), The Book in the Islamic World (Albany: State University of New York Press, 1995).", note: { en: "On how the biographical dictionaries are built and what they were for." } }
+  - { id: r22, kind: secondary, access: library, cite: "Eerik Dickinson, The Development of Early Sunnite Hadith Criticism: The Taqdima of Ibn Abi Hatim al-Razi (240/854 to 327/938) (Brill, 2001).", note: { en: "On the early critics whose disagreements are studied in module 10." } }
+terms:
+  - { term: ism, ar: الاسم, gloss: { en: "The given name of a person." } }
+  - { term: nasab, ar: النسب, gloss: { en: "Lineage: the chain of fathers after the given name." } }
+  - { term: kunya, ar: الكنية, gloss: { en: "A teknonym: a name formed with Abu or Umm." } }
+  - { term: laqab, ar: اللقب, gloss: { en: "A nickname or title by which a person is known." } }
+  - { term: nisba, ar: النسبة, gloss: { en: "An attributive naming a tribe, town, craft or patron." } }
+  - { term: muhmal, ar: المهمل, gloss: { en: "An undetermined name: given without what would tell its bearer from a namesake." } }
+  - { term: mubham, ar: المبهم, gloss: { en: "An anonymous person in a chain or a text." } }
+  - { term: muttafiq wa-muftariq, ar: المتفق والمفترق, gloss: { en: "Names identical in writing and pronunciation borne by different persons." } }
+  - { term: mu'talif wa-mukhtalif, ar: المؤتلف والمختلف, gloss: { en: "Names alike in script and different in pronunciation." } }
+  - { term: mutashabih, ar: المتشابه, gloss: { en: "The compound kind: full names agreeing in one part and differing in the pointing of another." } }
+  - { term: tamyiz, ar: التمييز, gloss: { en: "Distinguishing one narrator from another of similar name." } }
+  - { term: jam' wa-tafriq, ar: الجمع والتفريق, gloss: { en: "Merging two entries into one person, or splitting one into two." } }
+  - { term: tabaqa, ar: الطبقة, gloss: { en: "A generation of narrators close in age and in teachers." } }
+  - { term: shaykh, ar: الشيخ, gloss: { en: "In this context, the teacher from whom a narrator transmits." } }
+  - { term: al-rawi 'anhu, ar: الراوي عنه, gloss: { en: "The student who transmits from a given narrator." } }
+  - { term: mu'asara, ar: المعاصرة, gloss: { en: "Being alive at the same time as another narrator." } }
+  - { term: liqa', ar: اللقاء, gloss: { en: "Having actually met another narrator." } }
+  - { term: sama', ar: السماع, gloss: { en: "Having heard reports directly from a teacher." } }
+  - { term: tadlis al-shuyukh, ar: تدليس الشيوخ, gloss: { en: "Naming one's teacher by a name under which he is not known." } }
+  - { term: majhul al-'ayn, ar: مجهول العين, gloss: { en: "Unknown as a person: only one narrator transmits from him and no critic vouches for him." } }
+  - { term: majhul al-hal, ar: مجهول الحال, gloss: { en: "Known as a person and unknown in reliability; also called mastur." } }
+  - { term: wuhdan, ar: الوُحدان, gloss: { en: "Narrators from whom only a single person transmitted." } }
+  - { term: al-sabiq wa-l-lahiq, ar: السابق واللاحق, gloss: { en: "Two students of one teacher whose deaths lie far apart." } }
+  - { term: mudabbaj, ar: المدبَّج, gloss: { en: "Two peers who each transmit from the other." } }
+  - { term: riwayat al-akabir 'an al-asaghir, ar: رواية الأكابر عن الأصاغر, gloss: { en: "Transmission by an elder from someone junior to him." } }
+  - { term: tashif, ar: التصحيف, gloss: { en: "A misreading caused by the dots or shape of letters." } }
+  - { term: tahrif, ar: التحريف, gloss: { en: "A corruption of a word in its letters or vowels." } }
+  - { term: dabt, ar: الضبط, gloss: { en: "Fixing the exact pronunciation of a name; elsewhere, a narrator's accuracy." } }
+  - { term: saqt, ar: السقط, gloss: { en: "An omission of a word or a link in a copy." } }
+  - { term: rumuz, ar: الرموز, gloss: { en: "The sigla that mark in which collections a narrator or a link occurs." } }
+  - { term: tarjama, ar: الترجمة, gloss: { en: "A biographical entry on a narrator." } }
+  - { term: mawla, ar: المولى, gloss: { en: "A client or freedman, whose attributive follows that of his patron." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on categories, works and rules and closes with practice on names from real chains, with feedback on each answer. Every module ends with a practice set, and the lab cases are checked step by step. Nothing is timed and everything can be repeated; later attempts draw different chains." }
+  authentic:
+    title: { en: "A documented identification file for the narrators of three chains" }
+    minutes: 300
+    brief: { en: "You are given three chains from collections outside the two Sahihs, chosen so that they contain between them an undetermined name, a shared name, a name alike in script to another, a teknonym and an anonymous person. For every narrator give: the full name with its pronunciation fixed from a reference work; the category of problem, if any; the candidates considered; the evidence used, in order of strength; a level of confidence (established, probable or unresolved); and the assessments of the narrator by at least two named scholars, quoted with work, volume and page. Note any likely error in the printed chain and document it. Write 300 words on what remains unresolved. Do not grade the narrators or the reports yourself, and do not say what follows for the standing of the reports beyond quoting what a named scholar has said." }
+    rubric:
+      - { criterion: "Correctness of identification", levels: ["Several narrators are misidentified", "Clear cases are right; ambiguous ones are guessed", "All narrators are identified or correctly left unresolved", "All are handled correctly and the hardest case is argued from several independent kinds of evidence"] }
+      - { criterion: "Use of the reference works", levels: ["Relies on a database or a summary alone", "Reference works are cited but misread in places", "Entries are read correctly in Arabic and cited by volume and page", "Several works are compared and differences between them are noted"] }
+      - { criterion: "Evidence and confidence", levels: ["No evidence or level of confidence is given", "Evidence is given without ranking", "Evidence is ranked and a justified level of confidence is given for each narrator", "Levels are well calibrated and the note on unresolved cases is precise about what is missing"] }
+      - { criterion: "Attribution and restraint", levels: ["Narrators or reports are graded on the writer's own authority", "Assessments are quoted loosely or at second hand", "Every assessment is quoted from a named scholar with a reference", "Assessments are quoted exactly, disagreements among scholars are shown, and no consequence is drawn beyond what they state"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of categories, works and rules; reading of unseen entries from the Taqrib and Tahdhib al-Kamal with their sigla; and the identification of the narrators of one unseen chain with evidence and levels of confidence, using the references supplied. It is not timed and can be retaken after review, with different chains." }
+    blueprint:
+      - { outcome: HSP510.O1, weight: 25, demand: analyze }
+      - { outcome: HSP510.O2, weight: 10, demand: remember }
+      - { outcome: HSP510.O3, weight: 15, demand: apply }
+      - { outcome: HSP510.O4, weight: 15, demand: apply }
+      - { outcome: HSP510.O5, weight: 10, demand: analyze }
+      - { outcome: HSP510.O6, weight: 10, demand: understand }
+      - { outcome: HSP510.O7, weight: 10, demand: evaluate }
+      - { outcome: HSP510.O8, weight: 5, demand: create }
+labs: [narrator-identity, hadith-chain-explorer, timeline-atlas]
+scope_notes:
+  en: >-
+    This course identifies persons; it does not judge them. Every assessment of a narrator is quoted from a named
+    scholar with its source, and where the critics differ the difference is reported. The course does not grade
+    any report and draws no conclusion about the standing of a report from an identification beyond quoting what
+    scholars have said. Identifications are given with a stated level of confidence, and unresolved cases are left
+    unresolved. Corrections to printed texts are documented, never made silently.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

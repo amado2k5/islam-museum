@@ -1,0 +1,103 @@
+# The labs: workbenches where a learner does the subject. A lab is "open" when its program exists in
+# src/client/labs/<id>.ts; until then it is listed as in preparation. Every lab states its limits.
+labs:
+  - id: source-comparison
+    title: { en: Source comparison, ar: مقارنة المصادر }
+    summary: { en: "Put two or more texts side by side, mark where they agree and differ, and write down what each one can and cannot establish." }
+    limits: { en: "A comparison shows differences; it does not decide between sources. Weighing them is the work of the disciplines you are learning." }
+  - id: evidence-inspector
+    title: { en: Evidence inspector, ar: فاحص الأدلة }
+    summary: { en: "Take a claim apart: who says it, in which work, of what kind, how far from the event, and how certain the attribution is." }
+    limits: { en: "The inspector organises what is known about a claim. It does not rate the truth of the claim." }
+  - id: quran-word-explorer
+    title: { en: "Qur'an word explorer", ar: مستكشف ألفاظ القرآن }
+    summary: { en: "Look up a verse, see its words one by one, and find every verse in which a word form occurs." }
+    limits: { en: "The text is the Tanzil text, unchanged. Word matching is by written form only; it is not a morphological or exegetical authority." }
+  - id: tafsir-comparison
+    title: { en: Tafsir comparison, ar: مقارنة التفاسير }
+    summary: { en: "Read what several commentators wrote on one verse in parallel columns and label the kind of argument each one makes." }
+    limits: { en: "Reports what commentators wrote. It produces no interpretation of its own." }
+  - id: hadith-chain-explorer
+    title: { en: Hadith chain explorer, ar: مستكشف الأسانيد }
+    summary: { en: "Draw the chains of a report as a tree, find the common link and compare the wording along each branch." }
+    limits: { en: "Draws and compares documented chains. It never grades a report; gradings are quoted from named scholars." }
+  - id: narrator-identity
+    title: { en: Narrator identity, ar: تمييز الرواة }
+    summary: { en: "Work out which of several narrators with the same name is meant, from teachers, students, places and dates." }
+    limits: { en: "A training exercise on documented cases. Its conclusions are the learner's reasoning, not a scholarly verdict." }
+  - id: fiqh-comparison
+    title: { en: Fiqh comparison, ar: المقارنة الفقهية }
+    summary: { en: "Lay out the positions of the four schools on one question with the evidence each one gives, in each school's own words." }
+    limits: { en: "Describes published positions. It gives no ruling and does not rank the schools. For a real question, ask a qualified scholar." }
+  - id: argument-map
+    title: { en: Argument map, ar: خريطة الحجاج }
+    summary: { en: "Break an argument into claims, reasons and objections and draw how they support or attack one another." }
+    limits: { en: "A map shows structure. Whether the premises are true is a separate question the map does not answer." }
+  - id: inheritance-calculator
+    title: { en: Inheritance shares workbench, ar: مختبر الفرائض }
+    summary: { en: "Work through estates with exact fractions: fixed shares, the residue, exclusion, proportional reduction and return, with the rule behind every line." }
+    limits: { en: "For study only, on fictional cases, following the rules stated on the page. Never use it to divide a real estate: that needs a qualified scholar and, in most countries, a lawyer." }
+  - id: arabic-script
+    title: { en: Arabic script trainer, ar: مدرّب الخط العربي }
+    summary: { en: "See every letter in its four positions, learn which letters join and which do not, build words letter by letter and practise naming the shapes." }
+    limits: { en: "Teaches recognition and reading. It cannot hear you: pronunciation and recitation need a teacher." }
+  - id: arabic-parsing
+    title: { en: Arabic parsing bench, ar: مختبر الإعراب }
+    summary: { en: "Take a sentence apart word by word: kind of word, case or mood, sign, and role in the sentence." }
+    limits: { en: "Checks your parsing against a worked model for set sentences. Real texts often admit more than one analysis." }
+  - id: translation-workshop
+    title: { en: Translation workshop, ar: ورشة الترجمة }
+    summary: { en: "Translate a passage, record each choice you made and the alternatives you rejected, and compare with published versions." }
+    limits: { en: "There is rarely one right translation. The workshop compares; it does not certify." }
+  - id: rhetoric-annotation
+    title: { en: Rhetoric annotation, ar: التحليل البلاغي }
+    summary: { en: "Mark figures of speech and sentence structures in a passage and say what each contributes to the meaning." }
+    limits: { en: "An annotation is an argument about a text, to be defended, not a fact about it." }
+  - id: timeline-atlas
+    title: { en: Timeline and calendar, ar: الخط الزمني والتقويم }
+    summary: { en: "Convert between Hijri and Common Era dates, place people and events on one line and see who could have met whom." }
+    limits: { en: "Conversions use the arithmetical (tabular) calendar and can differ by a day or two from sighted months. Many early dates are themselves disputed." }
+  - id: intellectual-lineage
+    title: { en: Intellectual lineage, ar: سلاسل التلقي }
+    summary: { en: "Trace teachers and students across generations and see how a book or an idea travelled." }
+    limits: { en: "Shows only links recorded in the sources used. A missing link means not recorded here, not that it did not exist." }
+  - id: geometric-design
+    title: { en: Geometric design studio, ar: مرسم الزخرفة الهندسية }
+    summary: { en: "Build classic patterns with compass-and-straightedge steps and see how one grid produces many designs." }
+    limits: { en: "Reconstructions follow modern analyses of historical patterns. How craftsmen actually worked is debated." }
+  - id: science-lab
+    title: { en: History of science lab, ar: مختبر تاريخ العلوم }
+    summary: { en: "Repeat documented procedures with your own numbers: completing the square, the size of the Earth from one mountain, and the direction of the qibla." }
+    limits: { en: "Each simulation follows a documented method and says where it simplifies. Historical reconstruction is kept apart from modern science." }
+  - id: artifact-inspection
+    title: { en: Object study, ar: دراسة القطع الأثرية }
+    summary: { en: "Describe an object the way a curator does: material, technique, inscription, date, place and what is uncertain." }
+    limits: { en: "Based on published records of objects. Attributions and dates are those of the holding institution and can change." }
+  - id: manuscript-workspace
+    title: { en: Manuscript workspace, ar: مختبر المخطوطات }
+    summary: { en: "Transcribe a page line by line, mark what you cannot read, and record the manuscript's description." }
+    limits: { en: "A transcription is a reading with marked doubts, never a silent correction. Image rights belong to the holding library." }
+  - id: research-graph
+    title: { en: Research graph, ar: شبكة البحث }
+    summary: { en: "Collect people, works, places and claims as a small graph with a source on every link." }
+    limits: { en: "A graph holds what you recorded and no more. Absence from it proves nothing." }
+  - id: logic-lab
+    title: { en: Logic lab, ar: مختبر المنطق }
+    summary: { en: "Test any syllogism in the four figures against every possible case, see it on a three-circle diagram, read the rule it breaks, and build truth tables." }
+    limits: { en: "Checks form only. A valid argument can still have false premises." }
+  - id: historical-economics
+    title: { en: Historical economics desk, ar: مكتب الاقتصاد التاريخي }
+    summary: { en: "Work with prices, weights, coins and endowment accounts from documented historical cases." }
+    limits: { en: "Historical study only. Nothing here is financial, investment or zakat advice." }
+  - id: ethical-case-studio
+    title: { en: Ethical case studio, ar: مرسم الحالات الأخلاقية }
+    summary: { en: "Analyse a fictional case: the facts, the values in tension, the positions scholars have published and what remains open." }
+    limits: { en: "Cases are fictional and for study. The studio gives no ruling, counsel or professional advice." }
+  - id: teaching-studio
+    title: { en: Teaching studio, ar: مرسم التدريس }
+    summary: { en: "Design a lesson with objectives, activities and an assessment, and check each part against the others." }
+    limits: { en: "Checks the design's coherence, not its effect on learners, which only teaching and evidence can show." }
+  - id: review-studio
+    title: { en: Review studio, ar: مرسم المراجعة }
+    summary: { en: "Review a piece of scholarly writing against a checklist: question, method, sources, argument, limits." }
+    limits: { en: "A structured practice in criticism. It is not peer review in the formal sense." }

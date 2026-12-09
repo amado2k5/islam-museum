@@ -1,0 +1,282 @@
+id: FSP510
+kind: elective
+track: fiqh-usul
+elective_index: 2
+title:
+  en: "Comparative legal methods"
+  ar: "مناهج الاستدلال الفقهي المقارنة"
+short:
+  en: "How each school reasons from the sources, read in its own books of legal theory, and how differences of method produce differences of law."
+  ar: "كيف يستدل كل مذهب من الأدلة كما في كتب أصوله، وكيف يُثمر اختلاف المناهج اختلافًا في الفروع."
+domain: fiqh
+domains: [fiqh, usul]
+year: 5
+semester: 9
+hours: 80
+requires: [USL302, FSP410]
+concurrent: []
+description:
+  en: >-
+    FIQ202 showed that the schools differ and USL302 listed the causes. This course goes to the workshop where the
+    differences are made. It compares the methods of the schools, not their rulings, and it reads each method in
+    the school's own books of legal theory: al-Sarakhsi and al-Bazdawi for the Hanafis, al-Baji and al-Qarafi for
+    the Malikis, al-Shafi'i's Risala and al-Ghazali's Mustasfa for the Shafi'is, Abu Ya'la, Ibn Qudama and Ibn
+    al-Qayyim for the Hanbalis. After a module on each school you take the great contested questions one at a
+    time: when a report from a single transmitter is acted on, whether a general expression is definitive, what a
+    text implies beyond its words, the reach of analogy and its rivals, and the standing of a Companion's opinion,
+    custom and the blocking of means. For each you see a documented disagreement in the law that the jurists
+    themselves trace to the principle. You read the classical books written to make exactly these connections, ask
+    with modern scholars how far principles produced rulings and how far they justified them afterwards, and meet
+    the Zahiri, Twelver, Zaydi and Ibadi theories in their own terms. No school is ranked and no ruling is given.
+why:
+  en: >-
+    FSP410 taught the learner to read one school from inside. This course sets the schools' methods side by side,
+    which the study of maxims and purposes in FSP511 presupposes and which the track's culminating comparison of
+    documented reasoning in FSP512 requires at every step.
+outcomes:
+  - { id: FSP510.O1, level: understand, text: { en: "Explain the legal theory of each of the four Sunni schools from its own books, in terms its jurists would accept." } }
+  - { id: FSP510.O2, level: remember, text: { en: "Recall the principal works of legal theory of each school and of the two styles of writing, with authors and death dates." } }
+  - { id: FSP510.O3, level: apply, text: { en: "Read passages of classical works of legal theory in Arabic and state the position, the argument and the opponent addressed." } }
+  - { id: FSP510.O4, level: analyze, text: { en: "Analyse a documented disagreement in the law to identify the principle of method on which each side says it rests." } }
+  - { id: FSP510.O5, level: analyze, text: { en: "Compare how the schools treat the solitary report, the general expression, implication, analogy and the subsidiary sources, marking real from verbal differences." } }
+  - { id: FSP510.O6, level: evaluate, text: { en: "Assess a claim that a ruling follows from a principle, distinguishing derivation from later justification with the help of published scholarship." } }
+  - { id: FSP510.O7, level: understand, text: { en: "Describe accurately the legal theories of the Zahiri, Twelver, Zaydi and Ibadi traditions from their own sources." } }
+  - { id: FSP510.O8, level: create, text: { en: "Produce a comparative dossier on the methods behind one documented disagreement that attributes every step and ranks no school." } }
+modules:
+  - n: 1
+    title: { en: "Comparing methods, not rulings", ar: "مقارنة المناهج لا مقارنة الأحكام" }
+    summary: { en: "The course begins by fixing what is compared and how. You distinguish a difference of ruling from a difference of method, recall the causes of disagreement from USL302, and learn the two classical styles of writing legal theory, which Ibn Khaldun describes: one that starts from principles and argues them, and one that draws principles out of the school's cases. You read Ibn Rushd's statement of his own method in Bidayat al-mujtahid, then choose the disagreement your dossier will follow through the course." }
+    outcomes: [FSP510.O2, FSP510.O4]
+    practice_minutes: 60
+    practice: { en: "Sort fifteen statements into differences of ruling and differences of method; place twelve works of legal theory in the style to which each belongs; pick a disagreement from the course list and write down what you already know of each school's position and what you do not." }
+    primary_source: { en: "Ibn Rushd, Bidayat al-mujtahid, the author's introduction: read in Arabic, listing the causes of disagreement he names and his stated aim for the book." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "A difference of ruling and a difference of method", ar: "اختلاف الحكم واختلاف المنهج" }, objectives: ["Distinguish a disagreement about a ruling from a disagreement about how rulings are reached", "Recall the causes of disagreement studied in USL302", "Explain why two schools may agree on a ruling for different reasons"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Two styles of writing legal theory", ar: "طريقتا المتكلمين والفقهاء في أصول الفقه" }, objectives: ["Describe the style that argues principles first and the style that draws them from cases", "Name four works in each style and three that combine them", "Summarise Ibn Khaldun's account of the two styles"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn Rushd on why jurists differ", ar: "ابن رشد وأسباب اختلاف الفقهاء" }, objectives: ["Read the introduction of Bidayat al-mujtahid in Arabic", "List the causes of disagreement he names", "Explain how the book's plan follows from its aim"] }
+      - { n: 4, kind: project, minutes: 75, title: { en: "Choosing a disagreement to follow", ar: "اختيار مسألة خلافية للتتبّع" }, objectives: ["Choose one documented disagreement from the course list", "Record each school's position from Bidayat al-mujtahid as a first sketch", "List the principles of method you expect to be involved"] }
+  - n: 2
+    title: { en: "Hanafi legal theory in its own books", ar: "أصول الحنفية في كتبهم" }
+    summary: { en: "Hanafi theory was drawn out of the cases transmitted from the school's founders. You survey the line from al-Karkhi and al-Jassas through al-Dabusi to al-Bazdawi and al-Sarakhsi, and the positions that mark the school: the general expression is definitive in what it covers, an addition to the text counts as abrogation, the obligatory and the required are distinct grades, and juristic preference is a valid form of reasoning. You read al-Sarakhsi on one of these and a principle from al-Dabusi's book of disagreements." }
+    outcomes: [FSP510.O1, FSP510.O2, FSP510.O3]
+    practice_minutes: 60
+    practice: { en: "Summarise the passage of al-Sarakhsi in 200 words with its argument and opponent; list six characteristic Hanafi principles with a reference for each; state from al-Dabusi one principle and two cases he builds on it." }
+    primary_source: { en: "al-Sarakhsi, Usul, the section on the general expression, and al-Dabusi, Ta'sis al-nazar, one principle with its cases: read in Arabic, stating the principle, the argument and the opposing view." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From cases to principles: the Hanafi theorists", ar: "من الفروع إلى الأصول: أصوليو الحنفية" }, objectives: ["Name the main Hanafi theorists from al-Karkhi to al-Nasafi with death dates", "Explain how their principles were drawn from the founders' cases", "Describe the plan of al-Bazdawi's and al-Sarakhsi's books"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The positions that mark the school", ar: "الأصول التي يتميّز بها المذهب" }, objectives: ["State the Hanafi position on the general expression and on addition to the text", "Explain the distinction between the obligatory and the required and its ground", "List the Hanafi conditions for acting on a solitary report"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Sarakhsi on the general expression", ar: "السرخسي في دلالة العام" }, objectives: ["Read the section in Arabic", "State his position and his main argument", "Identify the opponent he addresses and the reply he gives"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "al-Dabusi's book of founding principles", ar: "تأسيس النظر للدبوسي" }, objectives: ["Describe the plan of the book, which sorts disagreements by the parties to them", "Read one principle with its cases in Arabic", "State how he links each case to the principle"] }
+  - n: 3
+    title: { en: "Maliki legal theory in its own books", ar: "أصول المالكية في كتبهم" }
+    summary: { en: "Maliki theorists list more sources than any other school, and the practice of the people of Madina stands at the centre. You survey the line from Ibn al-Qassar and al-Baji to al-Qarafi, study the kinds of Madinan practice as Maliki authors classify them and the letter of Malik to al-Layth b. Sa'd with al-Layth's reply, and meet the school's characteristic use of unattested interests, the blocking of means and regard for the disagreement of others. You read al-Qarafi on the school's sources." }
+    outcomes: [FSP510.O1, FSP510.O2, FSP510.O3]
+    practice_minutes: 60
+    practice: { en: "List the sources of the Maliki school as al-Qarafi gives them; classify five examples of Madinan practice by the Maliki authors' own division; summarise the exchange of Malik and al-Layth with the argument of each in his own terms." }
+    primary_source: { en: "al-Qarafi, Sharh Tanqih al-fusul, the chapter on the sources the jurists use, and the letter of Malik to al-Layth b. Sa'd: read in Arabic, listing the sources and Malik's argument for the practice of Madina." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Maliki theorists and their lists of sources", ar: "أصوليو المالكية وتعداد أدلة المذهب" }, objectives: ["Name the main Maliki theorists from Ibn al-Qassar to al-Qarafi with death dates", "List the sources al-Qarafi enumerates", "Mark which of them the other schools also accept and under what name"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The practice of the people of Madina", ar: "عمل أهل المدينة" }, objectives: ["State the division of Madinan practice into transmitted practice and practice resting on reasoning", "Explain why Maliki authors give the first kind the force of a widely transmitted report", "Summarise the account of Abd-Allah's study in two paragraphs"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Malik's letter to al-Layth and al-Layth's reply", ar: "رسالة مالك إلى الليث وجواب الليث" }, objectives: ["Read Malik's letter in Arabic and state his argument", "Read the main points of al-Layth's reply", "State the disagreement between them in terms both would accept"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "al-Qarafi on the sources", ar: "القرافي في أدلة المجتهدين" }, objectives: ["Read the chapter in Arabic", "Summarise his account of unattested interests and the blocking of means", "Record his remark that other schools use these in practice under other names"] }
+  - n: 4
+    title: { en: "Shafi'i legal theory in its own books", ar: "أصول الشافعية في كتبهم" }
+    summary: { en: "al-Shafi'i's Risala is the earliest surviving book on the subject, and the later tradition that passes through al-Juwayni, al-Ghazali, al-Razi and al-Amidi set the form of the discipline. You study the positions that mark the school: the authority of a sound solitary report against local practice and against analogy, the qualified rejection of the report with a gap after the Successor, the rejection of juristic preference, and the acceptance of the counter-implication. You read the Risala on the solitary report and al-Ghazali's plan of the whole science." }
+    outcomes: [FSP510.O1, FSP510.O2, FSP510.O3]
+    practice_minutes: 60
+    practice: { en: "Summarise al-Shafi'i's argument for the solitary report with three of his proofs; draw al-Ghazali's four-part plan of legal theory and place ten topics in it; list six characteristic Shafi'i positions with a reference for each." }
+    primary_source: { en: "al-Shafi'i, al-Risala, the chapter on the report of a single transmitter: read in Arabic, listing his conditions for accepting it and the proofs he gives." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From the Risala to the later handbooks", ar: "من الرسالة إلى كتب المتأخرين" }, objectives: ["Describe the aim and form of the Risala", "Name the main theorists of the later tradition with death dates and works", "Explain how the teaching handbooks of al-Baydawi and al-Subki relate to them"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Shafi'i on the solitary report", ar: "الشافعي في خبر الواحد" }, objectives: ["Read the chapter in Arabic", "List the conditions he sets for the transmitter", "Summarise three of his proofs"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The positions that mark the school", ar: "الأصول التي يتميّز بها المذهب" }, objectives: ["State al-Shafi'i's position on the report with a gap after the Successor and its supports", "State his objection to juristic preference in his own words", "Explain the old and new doctrine on the opinion of a Companion"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "al-Ghazali's plan of the science", ar: "خطة الغزالي لعلم الأصول" }, objectives: ["Read the passage of al-Mustasfa that sets out the four poles in Arabic", "Place ten topics of legal theory in the plan", "Explain what the plan shows about how he conceives the discipline"] }
+  - n: 5
+    title: { en: "Hanbali legal theory in its own books", ar: "أصول الحنابلة في كتبهم" }
+    summary: { en: "Hanbali theory is known from two kinds of source: the handbooks that begin with Abu Ya'la and reach their standard form in Ibn Qudama's Rawda and its abridgement by al-Tufi, and the accounts of Ahmad's own practice, above all Ibn al-Qayyim's list of the five foundations of his fatwas. You study the weight the school gives to the opinions of the Companions, its preference for a weak report over analogy in Ahmad's sense of weak, and its affirmation of the blocking of means." }
+    outcomes: [FSP510.O1, FSP510.O2, FSP510.O3]
+    practice_minutes: 60
+    practice: { en: "List the five foundations Ibn al-Qayyim attributes to Ahmad with his explanation of each; explain what later scholars say Ahmad meant by a weak report; compare the plan of Ibn Qudama's Rawda with al-Ghazali's Mustasfa in a table." }
+    primary_source: { en: "Ibn al-Qayyim, I'lam al-muwaqqi'in, the section on the foundations of Ahmad's fatwas: read in Arabic, listing the five foundations and the evidence he cites from Ahmad's answers." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Hanbali theorists", ar: "أصوليو الحنابلة" }, objectives: ["Name the main Hanbali theorists from Abu Ya'la to Ibn al-Najjar with death dates", "Describe the dependence of Ibn Qudama's Rawda on al-Ghazali's Mustasfa and where it departs", "Explain how the school's theory was drawn from Ahmad's reported answers"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn al-Qayyim on the five foundations", ar: "ابن القيم وأصول فتاوى أحمد الخمسة" }, objectives: ["Read the section in Arabic", "List the five foundations in order", "Report what he says Ahmad meant by a weak report"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn Qudama on the opinion of a Companion", ar: "ابن قدامة في قول الصحابي" }, objectives: ["Read the section of Rawdat al-nazir in Arabic", "State the two transmissions from Ahmad he reports", "Summarise the argument he gives for the one he supports"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Four theories on one page", ar: "أربعة مذاهب أصولية في صفحة واحدة" }, objectives: ["Set out the four schools' positions on eight questions of method in a table with references", "Use each school's own terms in its column", "Mark the cells you cannot yet fill from a primary source"] }
+  - n: 6
+    title: { en: "The solitary report across the schools", ar: "خبر الواحد عند المذاهب" }
+    summary: { en: "All four schools act on a sound report from a single transmitter, and all four set limits. The Hanafis look hard at such a report on a matter that everyone would need to know, or one that conflicts with established principles; the Malikis weigh it against the transmitted practice of Madina; al-Shafi'i gives it precedence over both; Ahmad prefers even a weaker report to analogy. You read the Hanafi and Maliki statements and follow the documented disagreement over the option of the contracting session." }
+    outcomes: [FSP510.O3, FSP510.O4, FSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Tabulate each school's conditions for acting on a solitary report with a reference; for the option of the contracting session, state each school's position and the principle it cites, from Bidayat al-mujtahid and one school text; do the same for one further case from the course list." }
+    primary_source: { en: "al-Sarakhsi, Usul, the section on the solitary report in a matter of general need, and Ibn Rushd, Bidayat al-mujtahid, the discussion of the option of the contracting session: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Shared ground and four sets of limits", ar: "قدر مشترك وأربعة ضوابط" }, objectives: ["State what all four schools hold in common about the solitary report", "List each school's characteristic limit or preference", "Explain the grade of the well-known report in Hanafi theory"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The Hanafi tests: general need and conflict with principles", ar: "ضوابط الحنفية: عموم البلوى ومخالفة الأصول" }, objectives: ["Read al-Sarakhsi's section in Arabic", "State the reasoning behind the test of general need", "Report the disagreement among Hanafi theorists over the report of a transmitter not known as a jurist"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Report against practice, and the report with a gap", ar: "الخبر والعمل، والحديث المرسل" }, objectives: ["Explain how Maliki authors weigh a solitary report against transmitted Madinan practice", "State the four schools' positions on the report with a gap after the Successor", "Give al-Shafi'i's reply to the argument from practice"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Case: the option of the contracting session", ar: "مسألة: خيار المجلس" }, objectives: ["State each school's position with a reference to a school text", "Identify the principle of method each side cites", "Record Malik's own remark on the report as it stands in the Muwatta'"] }
+  - n: 7
+    title: { en: "Language I: the general, the specific and the unrestricted", ar: "دلالات الألفاظ: العام والخاص والمطلق والمقيد" }
+    summary: { en: "Much disagreement begins with how far a word reaches. The Hanafis hold that a general expression covers its members definitively, so a solitary report cannot narrow a verse that has not already been narrowed; the majority hold that its coverage is probable, so it can. From the Hanafi view follows the rule that an addition to a text is an abrogation. You read the arguments, study when an unrestricted text is read in the light of a restricted one, and follow the case of reciting the Opening in prayer." }
+    outcomes: [FSP510.O3, FSP510.O4, FSP510.O5]
+    practice_minutes: 60
+    practice: { en: "State the two positions on the coverage of the general expression with one argument for each; list four rulings the Hanafi theorists connect with the rule on addition to the text; for the recitation of the Opening, set out each school's position and stated principle." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Is the general expression definitive?", ar: "هل دلالة العام قطعية؟" }, objectives: ["State the Hanafi position and the majority position", "Explain what follows for narrowing a verse by a solitary report", "Give one argument each side uses"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Addition to the text", ar: "الزيادة على النص" }, objectives: ["Read the section of al-Sarakhsi or al-Bazdawi in Arabic", "State why the Hanafis count an addition as abrogation and the majority do not", "List three rulings the theorists connect with this principle"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The unrestricted and the restricted", ar: "حمل المطلق على المقيد" }, objectives: ["Define the unrestricted and the restricted expression", "State the cases on which the schools agree and the case on which they differ", "Explain the standard example of the expiations in Qur'an 4:92 and 58:3"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Case: reciting the Opening in prayer", ar: "مسألة: قراءة الفاتحة في الصلاة" }, objectives: ["State each school's position with a reference to a school text", "Show how the Hanafi position applies the rule on addition and the distinction of obligatory and required", "State the majority's reasoning in its own terms"] }
+  - n: 8
+    title: { en: "Language II: what a text implies", ar: "دلالات الألفاظ: المنطوق والمفهوم" }
+    summary: { en: "A text says more than its words. The Hanafis sort what it conveys into four kinds, from the plain statement to what the statement requires in order to make sense; the other schools divide the spoken from the understood, and the understood into what agrees with the statement and what is contrary to it. The counter-implication is the point of real dispute. You learn both schemes, read the arguments for and against the counter-implication in al-Ghazali, and map one scheme onto the other." }
+    outcomes: [FSP510.O3, FSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Classify fifteen examples under the Hanafi four kinds and again under the spoken and the understood; list the kinds of counter-implication with an example each; state the arguments for and against it that al-Ghazali reports, and his conclusion." }
+    primary_source: { en: "al-Ghazali, al-Mustasfa, the discussion of the counter-implication: read in Arabic, listing the arguments of those who affirm it, the arguments of those who deny it and his own conclusion." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Hanafi four kinds of indication", ar: "الدلالات الأربع عند الحنفية" }, objectives: ["Define the four kinds from the plain statement to the required sense", "Give the standard example of each", "State the order of strength among them"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The spoken and the understood", ar: "المنطوق والمفهوم عند الجمهور" }, objectives: ["Define the spoken and the understood", "Distinguish the understood that agrees from the understood that is contrary", "List the kinds of counter-implication: of attribute, condition, limit and number"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "For and against the counter-implication", ar: "حجّية مفهوم المخالفة والاعتراض عليها" }, objectives: ["Read al-Ghazali's discussion in Arabic", "List the arguments on each side", "State his own conclusion and note that it differs from that of many in his school"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Mapping one scheme onto the other", ar: "المقابلة بين التقسيمين" }, objectives: ["Show which Hanafi kinds correspond to which of the majority's", "Identify what has no counterpart", "Apply both schemes to the report on the alms of pasturing livestock"] }
+  - n: 9
+    title: { en: "Analogy and its rivals", ar: "القياس وما يزاحمه: الاستحسان والمصلحة المرسلة" }
+    summary: { en: "The four schools accept analogy and differ on its reach, for instance on whether it runs in fixed penalties and expiations. Around it stand two contested forms of reasoning. Juristic preference is affirmed by the Hanafis and attacked by al-Shafi'i; the Hanafi theorists reply by defining it as a stronger analogy or an exception resting on evidence. The unattested interest is associated with the Malikis and hedged with conditions by al-Ghazali. You read both sides and ask where the dispute is real and where it is one of names." }
+    outcomes: [FSP510.O3, FSP510.O5, FSP510.O6]
+    practice_minutes: 60
+    practice: { en: "State al-Shafi'i's objection to juristic preference and al-Sarakhsi's definition of it, and say whether the objection reaches the definition; list al-Ghazali's conditions for acting on an unattested interest; classify six examples of juristic preference by the Hanafi kinds." }
+    primary_source: { en: "al-Sarakhsi, Usul, the chapter on juristic preference, and al-Ghazali, al-Mustasfa, the section on juristic preference and on unattested interests: read in Arabic, stating each definition and argument." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The reach of analogy", ar: "مجال القياس" }, objectives: ["Recall the pillars of analogy from USL301", "State the disagreement over analogy in fixed penalties and expiations", "Explain how the Hanafi distinction of analogy and the indication of the text bears on it"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Juristic preference affirmed and attacked", ar: "الاستحسان بين مثبتيه ومنكريه" }, objectives: ["Read al-Sarakhsi's chapter in Arabic and state his definition and kinds", "State al-Shafi'i's objection in his own words", "Report al-Ghazali's analysis of what is and is not in dispute"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The unattested interest", ar: "المصلحة المرسلة" }, objectives: ["Read al-Ghazali's section in Arabic", "List his three conditions and his example", "Report al-Qarafi's claim that all the schools act on such interests in practice"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Real disagreement or a dispute about names?", ar: "خلاف حقيقي أم لفظي؟" }, objectives: ["State the test for a merely verbal disagreement", "Apply it to juristic preference with the texts read", "Identify what remains in dispute after the names are set aside"] }
+  - n: 10
+    title: { en: "The subsidiary sources", ar: "الأدلة المختلف فيها: قول الصحابي والعرف والاستصحاب وسدّ الذرائع" }
+    summary: { en: "Four further sources on which the schools divide. The opinion of a Companion is binding for some and not for others, with distinctions that matter. Custom is recognised by all and theorised differently. The presumption of continuity is a last resort whose kinds are not equally accepted. The blocking of means is affirmed by the Malikis and Hanbalis and resisted, as a general principle, by al-Shafi'i, who judges contracts by their form. You follow the last through the documented disagreement over the sale with deferred price and immediate repurchase." }
+    outcomes: [FSP510.O4, FSP510.O5]
+    practice_minutes: 60
+    practice: { en: "Tabulate the four schools' positions on each of the four sources with a reference; state the kinds of presumption of continuity and which are agreed; for the sale with immediate repurchase, set out each school's position and stated principle from Bidayat al-mujtahid and one school text." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The opinion of a Companion", ar: "قول الصحابي" }, objectives: ["Distinguish an opinion that spread without dissent from one that did not", "State each school's position on the second kind", "Explain why the question matters most where no text is found"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Custom", ar: "العرف والعادة" }, objectives: ["State the conditions for recognising a custom", "Distinguish custom that explains words from custom that grounds a rule", "Report Ibn 'Abidin's thesis that rulings built on custom change with it"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The presumption of continuity and earlier revealed laws", ar: "الاستصحاب وشرع من قبلنا" }, objectives: ["List the kinds of presumption of continuity", "State the Hanafi view that it defends a right and does not establish one", "State the positions on the laws of earlier communities"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Case: blocking the means and the sale with immediate repurchase", ar: "مسألة: سدّ الذرائع وبيع العِينة" }, objectives: ["State each school's position with a reference", "Identify the principle each side cites: the blocking of means or the form of the contract", "Record the reports each side relies on, as Ibn Rushd gives them"] }
+  - n: 11
+    title: { en: "Building rulings on principles", ar: "تخريج الفروع على الأصول" }
+    summary: { en: "A classical genre exists to do what this course does: al-Zanjani links Shafi'i and Hanafi differences in law to their differences of principle, al-Tilimsani does the same from a Maliki standpoint, and al-Isnawi and Ibn al-Lahham for their schools. You read entries from the first two. Then comes the critical question that modern scholars press: did the principles produce the rulings, or were they framed later to explain rulings already held? You weigh the answers of Hallaq, Zysow and Jackson against what you have read." }
+    outcomes: [FSP510.O3, FSP510.O4, FSP510.O6]
+    practice_minutes: 60
+    practice: { en: "Summarise two entries of al-Zanjani and one of al-Tilimsani as principle, positions and cases; find one case where a school's ruling does not match what its stated principle would predict and report how its jurists explain it; write 300 words on derivation and justification." }
+    primary_source: { en: "al-Zanjani, Takhrij al-furu' 'ala al-usul, two entries, and al-Tilimsani, Miftah al-wusul, one entry: read in Arabic, stating the principle, each school's position on it and the cases built on it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The genre and its four main books", ar: "فن تخريج الفروع على الأصول وكتبه" }, objectives: ["Name the four main books with authors, schools and death dates", "Describe how each is arranged", "State what the authors say the genre is for"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Entries of al-Zanjani", ar: "مسائل من كتاب الزنجاني" }, objectives: ["Read two entries in Arabic", "State the principle and each school's position on it", "List the cases he builds on each side"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "An entry of al-Tilimsani", ar: "مسألة من مفتاح الوصول" }, objectives: ["Read one entry in Arabic", "Describe how his book follows the order of an argument from a text", "Compare his treatment with al-Zanjani's on a shared principle"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Derivation or later justification?", ar: "استنباط سابق أم تعليل لاحق؟" }, objectives: ["State Jackson's argument that legal theory often justifies rulings after the fact", "State what Hallaq and Zysow say of the relation of theory to law", "Assess one traced disagreement in the light of both views"] }
+  - n: 12
+    title: { en: "Other traditions, and synthesis", ar: "مذاهب أخرى ثم خلاصة جامعة" }
+    summary: { en: "The four schools are not the whole field. You read Ibn Hazm's statement of the Zahiri position, which denies analogy and the search for rationales and keeps to the texts and what they entail. You study Twelver legal theory, with reason among its sources, its rejection of analogy and its procedural principles for cases of doubt, and take a first view of Zaydi and Ibadi theory. Each is described from its own books. The course closes with a synthesis and the completion of the dossier." }
+    outcomes: [FSP510.O5, FSP510.O7, FSP510.O8]
+    practice_minutes: 60
+    practice: { en: "State the sources of law in Zahiri, Twelver, Zaydi and Ibadi theory from the works read, with one distinctive principle of each; complete the comparison table of module 5 with references; check every attribution in your dossier against its source." }
+    primary_source: { en: "Ibn Hazm, al-Ihkam fi usul al-ahkam, the opening of the chapter refuting analogy: read in Arabic, stating his sources of law, his objection to analogy and what he puts in its place." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Ibn Hazm and the Zahiri position", ar: "ابن حزم ومذهب أهل الظاهر" }, objectives: ["Read the passage in Arabic", "State the Zahiri sources of law and what Ibn Hazm means by the indication", "Summarise his objection to analogy in terms he would accept"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Twelver legal theory", ar: "أصول الفقه عند الإمامية" }, objectives: ["State the four sources in Twelver theory and the place of the imams' reports", "Describe the difference between the Akhbari and Usuli approaches as Gleave presents it", "List the four procedural principles for cases of doubt"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Zaydi and Ibadi legal theory: a first view", ar: "أصول الزيدية والإباضية: نظرة أولى" }, objectives: ["Name one work of legal theory from each tradition with its author", "State one principle on which each agrees with the Sunni schools and one on which it differs", "Explain why this course can give only a first view"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Synthesis and review", ar: "خلاصة ومراجعة" }, objectives: ["Recall the works and characteristic positions of each school without notes", "State for five disagreements the principle each side cites", "Explain how this comparison prepares for the study of maxims and purposes"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet, 1994 to 1996).", note: { en: "The source of the documented disagreements followed through the course." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Shafi'i (d. 204/820), al-Risala, ed. Ahmad Muhammad Shakir (Cairo, 1940). English: The Epistle on Legal Theory, ed. and trans. Joseph E. Lowry (New York University Press, 2013).", note: { en: "The chapter on the solitary report is read in module 4." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Sarakhsi (d. c. 483/1090), Usul al-Sarakhsi, ed. Abu al-Wafa' al-Afghani.", note: { en: "The main Hanafi text of the course. Read in modules 2, 6, 7 and 9." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Bazdawi (d. 482/1089), Usul al-Bazdawi, with 'Abd al-'Aziz al-Bukhari (d. 730/1330), Kashf al-asrar.", note: { en: "The other standard Hanafi text with its great commentary. Reference for modules 2, 7 and 8." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Abu Zayd al-Dabusi (d. 430/1039), Ta'sis al-nazar.", note: { en: "An early book that sorts disagreements by principle. Read in module 2." } }
+  - { id: r6, kind: primary, access: library, cite: "Abu al-Walid al-Baji (d. 474/1081), Ihkam al-fusul fi ahkam al-usul.", note: { en: "The main early Maliki work of legal theory. Reference for module 3." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Qarafi (d. 684/1285), Sharh Tanqih al-fusul.", note: { en: "The chapter on the sources is read in module 3." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "al-Ghazali (d. 505/1111), al-Mustasfa min 'ilm al-usul.", note: { en: "Read in modules 4, 8 and 9 for its plan and its arguments." } }
+  - { id: r9, kind: primary, access: library, cite: "Abu Ya'la Ibn al-Farra' (d. 458/1066), al-'Udda fi usul al-fiqh.", note: { en: "The founding Hanbali handbook. Reference for module 5." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Ibn Qudama (d. 620/1223), Rawdat al-nazir wa-junnat al-munazir.", note: { en: "The standard Hanbali handbook. The section on a Companion's opinion is read in module 5." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "Ibn Qayyim al-Jawziyya (d. 751/1350), I'lam al-muwaqqi'in 'an Rabb al-'alamin.", note: { en: "For the five foundations of Ahmad's fatwas, read in module 5, and for al-Layth's reply to Malik." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "Ibn Hazm (d. 456/1064), al-Ihkam fi usul al-ahkam.", note: { en: "The fullest statement of Zahiri legal theory. Read in module 12." } }
+  - { id: r13, kind: primary, access: library, cite: "Shihab al-Din al-Zanjani (d. 656/1258), Takhrij al-furu' 'ala al-usul, ed. Muhammad Adib Salih.", note: { en: "Links Shafi'i and Hanafi differences of law to principles. Read in module 11." } }
+  - { id: r14, kind: primary, access: library, cite: "al-Sharif al-Tilimsani (d. 771/1370), Miftah al-wusul ila bina' al-furu' 'ala al-usul.", note: { en: "The Maliki counterpart, arranged by the order of an argument. Read in module 11." } }
+  - { id: r15, kind: primary, access: library, cite: "Jamal al-Din al-Isnawi (d. 772/1370), al-Tamhid fi takhrij al-furu' 'ala al-usul.", note: { en: "The Shafi'i book of the same genre. Reference for module 11." } }
+  - { id: r16, kind: primary, access: purchase, cite: "Muhammad Baqir al-Sadr (d. 1400/1980), Lessons in Islamic Jurisprudence, trans. Roy Parviz Mottahedeh (Oneworld, 2003).", note: { en: "A Twelver primer of legal theory in English with a long introduction. Used in module 12." } }
+  - { id: r17, kind: secondary, access: library, cite: "Mustafa Sa'id al-Khinn, Athar al-ikhtilaf fi al-qawa'id al-usuliyya fi ikhtilaf al-fuqaha' (Beirut: Mu'assasat al-Risala).", note: { en: "A modern Arabic study that traces differences of law to principles, question by question." } }
+  - { id: r18, kind: secondary, access: library, cite: "Wael B. Hallaq, A History of Islamic Legal Theories: An Introduction to Sunni Usul al-Fiqh (Cambridge University Press, 1997).", note: { en: "The standard English history of the discipline." } }
+  - { id: r19, kind: secondary, access: library, cite: "Aron Zysow, The Economy of Certainty: An Introduction to the Typology of Islamic Legal Theory (Atlanta: Lockwood Press, 2013).", note: { en: "The best analysis of Hanafi theory beside the others. Read for modules 2, 7 and 11." } }
+  - { id: r20, kind: secondary, access: library, cite: "Umar F. Abd-Allah Wymann-Landgraf, Malik and Medina: Islamic Legal Reasoning in the Formative Period (Brill, 2013).", note: { en: "The main study of Madinan practice. Read for module 3." } }
+  - { id: r21, kind: secondary, access: library, cite: "Sherman A. Jackson, 'Fiction and Formalism: Toward a Functional Analysis of Usul al-Fiqh', in Bernard G. Weiss (ed.), Studies in Islamic Legal Theory (Brill, 2002).", note: { en: "Argues that theory often justifies rulings after the fact. Read for module 11." } }
+  - { id: r22, kind: secondary, access: library, cite: "Robert Gleave, Inevitable Doubt: Two Theories of Shi'i Jurisprudence (Brill, 2000).", note: { en: "On the Akhbari and Usuli approaches in Twelver theory. Read for module 12." } }
+terms:
+  - { term: khilaf, ar: الخلاف, gloss: { en: "Disagreement among jurists, and the discipline that studies it." } }
+  - { term: takhrij al-furu' 'ala al-usul, ar: تخريج الفروع على الأصول, gloss: { en: "Tracing rulings on cases to the principles of method they rest on." } }
+  - { term: tariqat al-mutakallimin, ar: طريقة المتكلمين, gloss: { en: "The style of legal theory that argues principles first." } }
+  - { term: tariqat al-fuqaha', ar: طريقة الفقهاء, gloss: { en: "The style that draws principles from the school's cases; also called the Hanafi way." } }
+  - { term: khabar al-wahid, ar: خبر الواحد, gloss: { en: "A report whose transmission falls short of mass transmission." } }
+  - { term: mashhur, ar: المشهور, gloss: { en: "In Hanafi theory, a report that began solitary and became widespread in the next generations." } }
+  - { term: mursal, ar: المرسل, gloss: { en: "A report with a gap after the Successor." } }
+  - { term: "'umum al-balwa", ar: عموم البلوى, gloss: { en: "A matter of such general need that knowledge of it would be widespread." } }
+  - { term: "'amal ahl al-Madina", ar: عمل أهل المدينة, gloss: { en: "The practice of the people of Madina, a source in Maliki theory." } }
+  - { term: "'amm", ar: العام, gloss: { en: "A general expression covering all it applies to." } }
+  - { term: khass, ar: الخاص, gloss: { en: "A specific expression, coined for a single meaning or a limited number." } }
+  - { term: takhsis, ar: التخصيص, gloss: { en: "Narrowing a general expression to some of its members." } }
+  - { term: qat'i, ar: القطعي, gloss: { en: "Definitive in transmission or in meaning." } }
+  - { term: zanni, ar: الظني, gloss: { en: "Probable in transmission or in meaning." } }
+  - { term: al-ziyada 'ala al-nass, ar: الزيادة على النص, gloss: { en: "An addition to what a text requires, which Hanafi theory counts as abrogation." } }
+  - { term: mutlaq, ar: المطلق, gloss: { en: "An unrestricted expression, naming a kind without any qualifying attribute." } }
+  - { term: muqayyad, ar: المقيَّد, gloss: { en: "An expression restricted by an attribute or condition." } }
+  - { term: "'ibarat al-nass", ar: عبارة النص, gloss: { en: "In Hanafi theory, what a text states as its purpose." } }
+  - { term: isharat al-nass, ar: إشارة النص, gloss: { en: "What a text entails without being its purpose." } }
+  - { term: dalalat al-nass, ar: دلالة النص, gloss: { en: "What a text conveys by its evident sense to a like or stronger case." } }
+  - { term: iqtida' al-nass, ar: اقتضاء النص, gloss: { en: "What must be supplied for a text to be true or valid." } }
+  - { term: mantuq, ar: المنطوق, gloss: { en: "What a text conveys in what is spoken." } }
+  - { term: mafhum al-muwafaqa, ar: مفهوم الموافقة, gloss: { en: "An implied sense that agrees with the spoken ruling." } }
+  - { term: mafhum al-mukhalafa, ar: مفهوم المخالفة, gloss: { en: "The counter-implication: the opposite ruling for what the text does not mention." } }
+  - { term: qiyas, ar: القياس, gloss: { en: "Analogy: extending a ruling to a new case that shares its ground." } }
+  - { term: "'illa", ar: العلة, gloss: { en: "The ground of a ruling on which an analogy turns." } }
+  - { term: istihsan, ar: الاستحسان, gloss: { en: "Juristic preference: departing from an analogy for a stronger consideration." } }
+  - { term: maslaha mursala, ar: المصلحة المرسلة, gloss: { en: "An interest that no particular text affirms or cancels." } }
+  - { term: sadd al-dhara'i', ar: سدّ الذرائع, gloss: { en: "Blocking the lawful means that lead to an unlawful end." } }
+  - { term: istishab, ar: الاستصحاب, gloss: { en: "Presuming that a known state continues until evidence shows a change." } }
+  - { term: qawl al-sahabi, ar: قول الصحابي, gloss: { en: "The legal opinion of a Companion." } }
+  - { term: "'urf", ar: العرف, gloss: { en: "Custom recognised by the law on stated conditions." } }
+  - { term: shar' man qablana, ar: شرع من قبلنا, gloss: { en: "The laws of earlier communities as a possible source." } }
+  - { term: mura'at al-khilaf, ar: مراعاة الخلاف, gloss: { en: "In Maliki theory, giving some effect to the view of those who disagree." } }
+  - { term: al-usul al-'amaliyya, ar: الأصول العملية, gloss: { en: "In Twelver theory, the procedural principles applied when a ruling remains in doubt." } }
+  - { term: khilaf lafzi, ar: الخلاف اللفظي, gloss: { en: "A disagreement in wording only, with no difference in result." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on works, terms and positions and closes with practice on passages or cases, with model answers for self-correction. Every module ends with a practice set. The comparison table begun in module 5 and the dossier begun in module 1 grow through the course. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A comparative dossier on the methods behind one documented disagreement" }
+    minutes: 300
+    brief: { en: "Take the disagreement you chose in module 1 from the course list, all of which are discussed in Bidayat al-mujtahid. For each of the four schools, state its position from one of its own law books and quote the evidence that book gives. Then identify the principle of method on which each school says its position rests, and quote that principle from one of the school's own works of legal theory. Show where a classical author such as Ibn Rushd, al-Zanjani or al-Tilimsani traces the disagreement to these principles. Map the argument of each side. Say whether the principle fully accounts for the school's position or whether its jurists add further considerations, and note what one modern study says. Write 2,000 to 2,500 words with a table. Every step must be attributed. Do not rank the schools, do not say which position is correct, and do not apply the question to any person's case." }
+    rubric:
+      - { criterion: "Accuracy of positions", levels: ["Positions are taken from secondary summaries or misstated", "Positions are right in outline but lack school sources", "Each school's position is stated from its own law book with a reference", "Positions are stated with their internal qualifications and the relied-upon view is identified from a named authority"] }
+      - { criterion: "Link from ruling to principle", levels: ["No principle of method is identified", "Principles are named without sources", "Each principle is quoted from the school's own work of legal theory and tied to the position", "The link is tested: the dossier shows where the principle explains the position and where further considerations enter"] }
+      - { criterion: "Use of Arabic primary texts", levels: ["No primary text is used", "Primary texts are cited but misread in places", "Passages are read correctly and quoted with references", "Several works are compared and differences among a school's own theorists are noted"] }
+      - { criterion: "Fairness and restraint", levels: ["Ranks the schools or declares a position correct", "Mostly neutral, with some loaded wording", "Each school is stated in its own terms and nothing is ranked", "Each side's strongest reply to the other is reported, and the limits of the dossier are stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of the works and characteristic positions of each school; reading of an unseen passage of legal theory in Arabic with its position, argument and opponent; and analysis of a short documented disagreement for the principle each side cites, with a judgment on whether the stated link is sufficient. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: FSP510.O1, weight: 15, demand: understand }
+      - { outcome: FSP510.O2, weight: 10, demand: remember }
+      - { outcome: FSP510.O3, weight: 20, demand: apply }
+      - { outcome: FSP510.O4, weight: 20, demand: analyze }
+      - { outcome: FSP510.O5, weight: 15, demand: analyze }
+      - { outcome: FSP510.O6, weight: 10, demand: evaluate }
+      - { outcome: FSP510.O7, weight: 5, demand: understand }
+      - { outcome: FSP510.O8, weight: 5, demand: create }
+labs: [fiqh-comparison, argument-map]
+scope_notes:
+  en: >-
+    This course studies how jurists reasoned; it gives no ruling for any person's case and ranks no school. It
+    compares methods and reports each in terms its own jurists would accept. Where a disagreement is followed
+    through a case, the positions are documented from the schools' books and none is preferred. The Zahiri,
+    Twelver, Zaydi and Ibadi theories are described from their own sources and at an introductory level only. The
+    course does not train anyone to derive rulings, and nothing in it is a fatwa.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

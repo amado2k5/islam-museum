@@ -1,0 +1,277 @@
+id: RES401
+kind: core
+title:
+  en: "Research methods I: historiography and qualitative evidence"
+  ar: "مناهج البحث ١: الكتابة التاريخية والأدلة الكيفية"
+short:
+  en: How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.
+  ar: كيف يحوّل مؤرخو المجتمعات المسلمة المصادر إلى أدلة، وكيف تصمّم دراسة يستطيع قارئ آخر أن يتحقق منها.
+domain: research
+domains: [research, history]
+year: 4
+semester: 7
+hours: 80
+requires: [HIS301, SKL101]
+concurrent: []
+description:
+  en: >-
+    This course teaches you to work as a historian works. It starts with a case and not a definition: the founding
+    of Baghdad as three writers tell it, and the question of what you can responsibly say happened. From there you
+    sort the kinds of evidence a historian of Muslim societies meets (narrative, documentary, material) and learn
+    what each can and cannot establish. You read the Arabic historians on their own craft: al-Tabari on
+    transmitting reports, the biographical dictionaries as stores of data, Ibn Khaldun on why historians err and
+    al-Sakhawi in defence of the discipline. You then learn source criticism step by step, read documents, find and
+    assess editions with the standard bibliographic tools, and turn reading notes into evidence tables. The last
+    third of the course is design: how to frame a question that sources can answer, how to argue without
+    overclaiming, and how to write a protocol that records every decision, so that another reader can repeat your
+    search and check your conclusions. You finish by writing a research protocol and auditing your own source list.
+why:
+  en: >-
+    RES402 adds counting and computation to the methods learned here, and HER401 applies them to manuscripts.
+    CMP401 is studied alongside this course and uses its source criticism on the classical comparative literature.
+    The capstone proposal in CAP501 is a larger version of the protocol you write here, and SKL501 returns to the
+    critique of arguments. The history and civilization track and the manuscripts track both name this course in
+    their foundation.
+outcomes:
+  - { id: RES401.O1, level: create, text: { en: "Design a reproducible, evidence-based historical study: an answerable question, a source inventory, a stated method, a decision log and stated limits." } }
+  - { id: RES401.O2, level: understand, text: { en: "Describe the main genres of Arabic historical writing (report collections, annals, conquest literature, biographical dictionaries, local histories) and what each was written to do." } }
+  - { id: RES401.O3, level: analyze, text: { en: "Classify a source as narrative, documentary or material evidence and state what that kind of evidence can and cannot establish." } }
+  - { id: RES401.O4, level: apply, text: { en: "Apply external and internal criticism to a source: establish its date, authorship, transmission, dependence on earlier sources and purpose." } }
+  - { id: RES401.O5, level: analyze, text: { en: "Compare parallel accounts of one event, tabulate where they agree and differ, and explain the differences without forcing a resolution." } }
+  - { id: RES401.O6, level: apply, text: { en: "Locate editions, translations and studies of a text with the standard bibliographic tools, and record the search so that it can be repeated." } }
+  - { id: RES401.O7, level: evaluate, text: { en: "Evaluate a historical argument: identify its inferences, test it for anachronism, argument from silence and overgeneralisation, and judge whether its language of certainty matches its evidence." } }
+  - { id: RES401.O8, level: evaluate, text: { en: "Audit a source list for provenance, edition quality, access, coverage and bias, and state what the audit changes in the study." } }
+modules:
+  - n: 1
+    title: { en: "One event, three accounts: the founding of Baghdad", ar: "حدث واحد وثلاث روايات: تأسيس بغداد" }
+    summary: { en: "The course opens with a case. You read how al-Tabari, al-Ya'qubi and al-Khatib al-Baghdadi describe the founding of the Round City by al-Mansur in 145/762, tabulate what each says, and meet the problems that every later module addresses: who wrote, when, from what, and for what purpose. HIS201 told this story; here you ask how it is known." }
+    outcomes: [RES401.O3, RES401.O5]
+    practice_minutes: 80
+    practice: { en: "Complete a comparison table for a second, shorter case supplied by the course (three accounts of one event already met in HIS201); sort fifteen sentences into claims about an event and claims about a source; write five questions you would put to each account before using it." }
+    primary_source: { en: "Passages on the founding of Baghdad from al-Tabari's Ta'rikh (years 145 and 146), al-Ya'qubi's Kitab al-Buldan and the topographical introduction of al-Khatib al-Baghdadi's Ta'rikh Baghdad: read in Arabic with support and set in a three-column comparison table." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What do we know, and how? The case set out", ar: "ماذا نعلم وكيف نعلمه؟ عرض القضية" }, objectives: ["State five claims commonly made about the founding of Baghdad and name the source each rests on", "Distinguish an event from an account of an event", "List the questions a historian asks of an account before using it"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading al-Tabari on the years 145 and 146", ar: "قراءة الطبري في حوادث سنتي ١٤٥ و١٤٦" }, objectives: ["Separate al-Tabari's reports by their chains and name his informants as he gives them", "Summarise each report in one sentence", "Note where al-Tabari sets two reports of one matter side by side without choosing"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reading al-Ya'qubi and al-Khatib al-Baghdadi on the city", ar: "قراءة اليعقوبي والخطيب البغدادي في وصف المدينة" }, objectives: ["Say what kind of work each passage comes from (a geography, a local history)", "List details found in one author and absent from the others", "Calculate the distance in years between each author and the event"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Source comparison studio: the three-column table", ar: "مختبر المقارنة: الجدول ذو الأعمدة الثلاثة" }, objectives: ["Build a comparison table of at least ten points across the three accounts", "Mark each point as agreed, divergent or attested once", "Write a paragraph that says what can be stated with confidence and what cannot"] }
+  - n: 2
+    title: { en: "Kinds of evidence: narrative, documentary, material", ar: "أنواع الأدلة: المرويات والوثائق والآثار المادية" }
+    summary: { en: "A typology you will use for the rest of the programme. Narrative sources tell a story to a reader. Documents were made to do something: a tax receipt, a deed, a letter. Objects and buildings were not made to inform a historian at all. You learn the strengths and blind spots of each kind, why narratives far outnumber documents for the first Islamic centuries, and how historians combine the three." }
+    outcomes: [RES401.O3]
+    practice_minutes: 80
+    practice: { en: "Classify twenty described items by kind of evidence with a one-line reason each; for six of them write one claim the item supports and one it cannot support; explain in a paragraph why a copy of a letter inside a chronicle is not the same evidence as the letter itself." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Narrative sources: texts written to be read", ar: "المصادر السردية: نصوص كُتبت لتُقرأ" }, objectives: ["Define a narrative source and name five genres of it in Arabic historical writing", "Explain why a narrative source reflects its author's time as well as its subject's", "Give one question a narrative source answers well and one it answers badly"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Documents: texts written to act", ar: "الوثائق: نصوص كُتبت لتُنفَّذ" }, objectives: ["Define a documentary source and distinguish an original from a copy preserved inside a narrative work", "Name four bodies of documents for Islamic history (Arabic papyri, the Cairo Geniza, endowment deeds, court registers)", "Explain why a document is strong evidence for what it was not trying to prove"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Material evidence: coins, inscriptions, buildings, objects", ar: "الأدلة المادية: النقود والنقوش والمباني والتحف" }, objectives: ["State what a dated coin or inscription establishes and what it does not", "Describe how archaeology and narrative sources check each other", "Explain what is lost when an object has no recorded findspot"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Evidence inspector: twelve items to classify", ar: "مختبر فحص الأدلة: اثنا عشر عنصرًا للتصنيف" }, objectives: ["Classify twelve items by kind of evidence with a reason for each", "State for each item one claim it supports and one it cannot support", "Identify two items whose classification is debatable and say why"] }
+  - n: 3
+    title: { en: "The Arabic historical tradition I: reports, chains and annals", ar: "التراث التاريخي العربي ١: الأخبار والأسانيد والحوليات" }
+    summary: { en: "How the early Muslim historians worked. Their unit was the khabar, a self-contained report with a chain. Compilers such as al-Tabari arranged reports under years and often set conflicting versions side by side. You read al-Tabari's own statement of method, learn the genres that grew from the collecting of reports, and see what the form allows a historian to do and what it hides. HAD201 studies chains in hadith; here the chain is read as a historian's tool, and nothing is graded." }
+    outcomes: [RES401.O2, RES401.O4]
+    practice_minutes: 80
+    practice: { en: "Mark compiler, transmitters and earliest authority in six reports; match eight early collectors and compilers to their death dates and genres; restate al-Tabari's preface as a numbered list of commitments and test two of them against a passage." }
+    primary_source: { en: "The preface of al-Tabari's Ta'rikh al-rusul wa-l-muluk, where he says that he relies on transmitted reports and attributes each to its transmitters: read in Arabic, translated, and restated as a list of methodological commitments." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The khabar and the collectors of reports", ar: "الخبر والأخباريون" }, objectives: ["Define khabar and akhbari and describe the form of a report", "Name four early collectors of reports with their death dates (Abu Mikhnaf, Sayf b. 'Umar, al-Waqidi, al-Mada'ini)", "Explain how a compiler's selection shapes a story even when he adds no words of his own"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Tabari's preface: a historian states his method", ar: "خطبة تاريخ الطبري: مؤرخ يبيّن منهجه" }, objectives: ["Translate the passage on reliance on transmitted reports", "List what al-Tabari takes responsibility for and what he disclaims", "Compare his statement with his practice in the Baghdad passages of module 1"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Annals, conquests and universal history", ar: "الحوليات والفتوح والتاريخ العام" }, objectives: ["Describe arrangement by year and name two annalistic works", "Describe the conquest genre through al-Baladhuri's Futuh al-buldan", "Explain what arrangement by year gains and what it loses"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "From chain to source: who stands behind the report?", ar: "من الإسناد إلى المصدر: من وراء الخبر؟" }, objectives: ["Trace one report's chain back to its earliest named authority", "Distinguish the compiler, the transmitter and the eyewitness", "State what a chain does and does not tell a historian about a report"] }
+  - n: 4
+    title: { en: "The Arabic historical tradition II: lives, generations and places", ar: "التراث التاريخي العربي ٢: التراجم والطبقات وتواريخ المدن" }
+    summary: { en: "The biographical dictionary is the most distinctive genre of Arabic historical writing and the richest in data. You learn how works arranged by generation, alphabet or death year are built, read entries in Ibn Khallikan and al-Dhahabi, and learn to use local histories such as the Ta'rikh Baghdad. You practise extracting structured facts from an entry, which RES402 will later count. HAD202 used these works for narrators; here they are sources for social history." }
+    outcomes: [RES401.O2, RES401.O3, RES401.O6]
+    practice_minutes: 80
+    practice: { en: "Extract name, dates, places, teachers and works from five further entries into a table with a page reference for every cell; find the same person in two dictionaries and list the disagreements; say for three research questions which kind of biographical work you would open first." }
+    primary_source: { en: "Three entries from Ibn Khallikan's Wafayat al-a'yan and the matching entries in al-Dhahabi's Siyar a'lam al-nubala': read in Arabic, with the name, dates, teachers, places and works of each subject extracted into a table." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How a biographical dictionary is built", ar: "كيف يُبنى كتاب التراجم" }, objectives: ["Explain arrangement by generation, by alphabet and by year of death", "Name five major biographical works with their authors and death dates", "State who is included in such a work and who is left out"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading an entry: Ibn Khallikan and al-Dhahabi", ar: "قراءة ترجمة: ابن خلكان والذهبي" }, objectives: ["Identify the fixed parts of an entry (name, lineage, teachers, travels, works, death)", "Compare two entries on one person and list what each adds", "Recognise evaluative vocabulary and report it as the author's judgment"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Local histories and topographies", ar: "تواريخ المدن وكتب الخطط" }, objectives: ["Describe the plan of a city history such as the Ta'rikh Baghdad or Ibn 'Asakir's Ta'rikh Dimashq", "Explain the khitat genre through al-Maqrizi", "Give two research questions a local history can answer"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "From entry to evidence table", ar: "من الترجمة إلى جدول الأدلة" }, objectives: ["Extract ten data points from an entry into a table with a source reference for each", "Mark uncertain or conflicting data instead of choosing silently", "Explain what cannot be counted from such entries"] }
+  - n: 5
+    title: { en: "Historians on history: Ibn Khaldun, al-Sakhawi and the modern craft", ar: "المؤرخون يتأملون التاريخ: ابن خلدون والسخاوي وصنعة المؤرخ الحديثة" }
+    summary: { en: "Now the theory, after the practice. Ibn Khaldun opens the Muqaddima with the reasons historians err and proposes to test reports against what is possible in human society. A century later al-Sakhawi defends history as a discipline against its detractors and catalogues its genres. You read both, compare their criticism with the chain-based criticism of the hadith scholars, and set them beside two modern statements of the historian's craft." }
+    outcomes: [RES401.O2, RES401.O7]
+    practice_minutes: 80
+    practice: { en: "Match each cause of error named by Ibn Khaldun to a fresh example; apply his plausibility test to three reported numbers and say what the test cannot decide; write a fair half-page comparison of criticism by transmitters and criticism by plausibility." }
+    primary_source: { en: "The opening of Ibn Khaldun's Muqaddima on the causes of error in historical reports, and selected pages of al-Sakhawi's al-I'lan bi-l-tawbikh: read in Arabic with support and summarised as numbered claims." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn Khaldun on why historians err", ar: "ابن خلدون وأسباب غلط المؤرخين" }, objectives: ["List the causes of error that Ibn Khaldun names", "Explain his test of a report by the nature of human social organisation", "Apply his test to one example he gives, such as inflated army numbers"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Sakhawi's defence of history", ar: "السخاوي ودفاعه عن علم التاريخ" }, objectives: ["Summarise al-Sakhawi's case for the usefulness of history", "List five genres of historical writing that he catalogues", "Explain why the discipline needed a defence in his setting"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Two critical methods: the transmitter and the plausible", ar: "منهجان في النقد: نقد الرواة ونقد الإمكان" }, objectives: ["Compare criticism by transmitters with criticism by plausibility", "State what each method can detect and what it misses", "Describe how modern historians have drawn on both"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The historian's craft, then and now", ar: "صنعة المؤرخ قديمًا وحديثًا" }, objectives: ["Summarise Marc Bloch's account of historical criticism in five sentences", "Compare E. H. Carr's view of facts and interpretation with Ibn Khaldun's", "State your own working rule for when a report may be used as evidence"] }
+  - n: 6
+    title: { en: "Source criticism step by step", ar: "نقد المصادر خطوة خطوة" }
+    summary: { en: "The working core of the course. External criticism asks whether a text is what it claims to be: its date, author, transmission and state of preservation. Internal criticism asks what the text means, what its author could know and what he wanted. You learn to detect dependence between sources, recurring narrative motifs and later reshaping, and you meet the main modern approaches to the early Islamic tradition, from the descriptive to the sceptical, each reported with its proponents and its critics." }
+    outcomes: [RES401.O4, RES401.O5, RES401.O7]
+    practice_minutes: 80
+    practice: { en: "Fill in a criticism sheet (date, author, transmission, position to know, purpose, dependence) for three unseen passages; decide for four pairs of accounts whether they are independent, with the wording that decides it; attribute six short statements to the modern approach each represents." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "External criticism: date, author, transmission", ar: "النقد الخارجي: التاريخ والمؤلف وطريق الوصول" }, objectives: ["Establish the earliest and latest possible date of a text from internal and external signs", "Distinguish an author's work from a later recension of it, as with Ibn Ishaq in Ibn Hisham", "List the signs of a misattributed work"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Internal criticism: knowledge, purpose, audience", ar: "النقد الداخلي: العلم والغرض والمخاطَب" }, objectives: ["Assess whether an author was in a position to know what he reports", "Identify the purpose and the intended audience of a passage", "Distinguish bias that distorts from perspective that only selects"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Dependence, motifs and reshaping", ar: "التبعية بين المصادر والقوالب السردية وإعادة الصياغة" }, objectives: ["Decide from wording whether two accounts are independent or share a source", "Define a topos and recognise three recurring ones described by Albrecht Noth", "Explain why agreement among dependent sources adds no confirmation"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Modern approaches to the early tradition, fairly reported", ar: "المناهج الحديثة في دراسة المصادر المبكرة: عرض منصف" }, objectives: ["Describe the four approaches distinguished by Fred Donner (descriptive, source-critical, tradition-critical, sceptical)", "Attribute one representative study to each approach", "State the strongest objection to each approach as its critics put it"] }
+  - n: 7
+    title: { en: "Documents and objects in practice", ar: "الوثائق والآثار في التطبيق" }
+    summary: { en: "A hands-on module with documentary evidence. You read an Arabic papyrus receipt, a merchant letter from the Cairo Geniza in translation, the operative clauses of an endowment deed and the legend of a dated coin. For each you learn the formulary, what the document was for, and how historians have used such material to test narrative sources. ECO401 and HER401 return to deeds and manuscripts in depth; this module teaches the historian's first reading." }
+    outcomes: [RES401.O3, RES401.O4]
+    practice_minutes: 80
+    practice: { en: "Label the parts of four further documents; for each state date, parties, purpose and one thing it shows without intending to; set two narrative claims beside documentary items and write the result of each test in one calibrated sentence." }
+    primary_source: { en: "A set of documentary pieces reproduced on the site: a published Arabic papyrus receipt, a merchant letter from the Cairo Geniza in translation, the operative clauses of an endowment deed and the legend of a dated dinar. Each is described by formulary, date, parties and purpose." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Papyri and the early administration", ar: "البرديات والإدارة في القرون الأولى" }, objectives: ["Describe what Arabic papyri from Egypt record and from which period they begin", "Identify the parts of a receipt or order (invocation, parties, matter, date, witness or seal)", "Give one finding about the early state that rests on papyri"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Letters, deeds and court registers", ar: "الرسائل والحجج وسجلات المحاكم" }, objectives: ["Describe the Cairo Geniza and what S. D. Goitein built from it", "Identify founder, property, beneficiaries and conditions in an endowment deed", "Explain what a court register records and for which periods registers survive in number"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Coins and inscriptions as dated statements", ar: "النقود والنقوش بوصفها شهادات مؤرَّخة" }, objectives: ["Read the date, mint and ruler from a described coin legend", "Explain what the coinage reform of 'Abd al-Malik shows and how it shows it", "State the risks of arguing from the absence of inscriptions"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Testing a narrative against a document", ar: "اختبار الرواية بالوثيقة" }, objectives: ["Set a narrative claim beside a documentary item on the same matter", "Decide whether the document confirms, qualifies or contradicts the narrative", "Write the result in calibrated language"] }
+  - n: 8
+    title: { en: "Finding, choosing and recording sources", ar: "البحث عن المصادر واختيارها وتوثيقها" }
+    summary: { en: "A study is only as good as its source base. You learn the reference tools of the field (the Encyclopaedia of Islam, Index Islamicus, Brockelmann and Sezgin, Ibn al-Nadim and Hajji Khalifa), how to tell a critical edition from a commercial reprint, how to assess a translation, and how to keep a search log and a source inventory. SKL101 taught citation; this module teaches the search that another reader can repeat." }
+    outcomes: [RES401.O6, RES401.O8]
+    practice_minutes: 80
+    practice: { en: "Starting from three authors' names and death dates, find their works, the editions of one work each and two studies, logging every step; compare two editions of one page; draft an inventory of eight sources with type, date, edition, access and intended use." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The reference shelf of Islamic history", ar: "رفّ المراجع في التاريخ الإسلامي" }, objectives: ["Say what each of six standard reference tools is for", "Find an author's works and their editions starting from his name and death date", "Explain why classical bibliographies such as the Fihrist are themselves sources"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Editions and translations: telling good from bad", ar: "الطبعات والترجمات: تمييز الجيد من الرديء" }, objectives: ["List the marks of a critical edition (manuscripts named, apparatus, indices)", "Compare two editions of one passage and describe the differences", "Assess a translation against the Arabic on a short passage"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The search log", ar: "سجل البحث" }, objectives: ["Record a search with date, tool, terms, results and decisions", "State inclusion and exclusion criteria before searching", "Rerun your own search from the log alone and explain any difference in the results"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The source inventory", ar: "ثبت المصادر" }, objectives: ["Build an inventory table with type, date, edition, access and language for each source", "Record for each source what it will be used to establish", "Identify gaps in coverage by period, region and kind of evidence"] }
+  - n: 9
+    title: { en: "From reading to evidence: qualitative analysis", ar: "من القراءة إلى الدليل: التحليل الكيفي" }
+    summary: { en: "How to read many pages without losing track of what supports what. You learn to take notes that keep quotation, paraphrase and your own comment apart, to code passages with a small set of defined categories, to build chronologies and evidence tables, and to practise prosopography on a small group. The aim is a chain from each claim back to a page that another reader can follow." }
+    outcomes: [RES401.O1, RES401.O4, RES401.O5]
+    practice_minutes: 80
+    practice: { en: "Turn a supplied set of twenty raw notes into an evidence table; code thirty short passages with a given codebook and report the doubtful cases; build a chronology from three sources that disagree on two dates and show the disagreement in the table." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Notes that keep evidence and comment apart", ar: "تدوين يفصل الدليل عن التعليق" }, objectives: ["Take a note that separates quotation, paraphrase and comment and carries a full reference", "Explain why a page reference must name the edition", "Convert ten notes into rows of an evidence table"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Coding passages", ar: "ترميز النصوص" }, objectives: ["Define a code with a name, a definition and an example", "Code twenty passages with five codes and report the doubtful cases", "Revise a codebook after a first pass and record the change"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Chronology and small-group prosopography", ar: "التسلسل الزمني ودراسة الجماعات الصغيرة" }, objectives: ["Build a dated chronology from three sources and mark the conflicts", "Compile a table of ten persons with shared attributes from biographical entries", "State what pattern the table suggests and how strong or weak the suggestion is"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Research graph: linking claims to sources", ar: "مخطط البحث: ربط الدعاوى بمصادرها" }, objectives: ["Link each claim of a short argument to the notes that support it", "Find the claims that rest on one source or on none", "Rewrite unsupported claims or mark them as conjecture"] }
+  - n: 10
+    title: { en: "Arguing from evidence", ar: "الاستدلال بالأدلة" }
+    summary: { en: "History is argued, not only reported. You study the inferences historians make (to the best explanation, from parallel cases, from silence, about causes) and the ways they go wrong: anachronism, presentism, teleology, generalising from a source base written by and for an elite. You learn a graded vocabulary of certainty and practise matching it to evidence. LOG201 gave the logic; this is its use on historical claims." }
+    outcomes: [RES401.O7]
+    practice_minutes: 80
+    practice: { en: "Name the inference in each of ten short arguments; find the anachronism in six sentences and rewrite them; grade the certainty language of a sample paragraph claim by claim and revise it so that each claim matches its evidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Kinds of historical inference", ar: "أنواع الاستدلال التاريخي" }, objectives: ["Identify inference to the best explanation, analogy and generalisation in a passage of modern scholarship", "State the conditions under which an argument from silence has force", "Distinguish a cause from a condition and from a pretext"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Anachronism and its relatives", ar: "المفارقة الزمنية وأخواتها" }, objectives: ["Define anachronism, presentism and teleology with an example of each from writing on Islamic history", "Detect a modern category imposed on a premodern source", "Rewrite an anachronistic sentence so that it is accurate"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The vocabulary of certainty", ar: "ألفاظ اليقين والظن في الكتابة التاريخية" }, objectives: ["Rank ten hedging expressions from certain to speculative", "Match each claim of a sample paragraph to the strength of its evidence", "Revise a paragraph whose certainty outruns its sources"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Argument map: taking a published argument apart", ar: "خريطة الحجة: تفكيك استدلال منشور" }, objectives: ["Map the claims, evidence and inferences of a four-page scholarly argument", "Mark the weakest inference and say what evidence would strengthen it", "Write a fair one-paragraph evaluation of the argument"] }
+  - n: 11
+    title: { en: "Designing a reproducible study", ar: "تصميم دراسة يمكن التحقق منها وإعادتها" }
+    summary: { en: "Everything so far becomes a design. You learn to narrow a topic to a question the sources can answer, to choose a method that fits it, and to write a protocol: question, scope, sources, procedure, decision log, limits. You consider how a researcher's own position shapes a study and what fairness to the people studied requires. Research with living participants is outside this programme without ethics approval; RES501 treats ethics and licences in full." }
+    outcomes: [RES401.O1, RES401.O6, RES401.O8]
+    practice_minutes: 80
+    practice: { en: "Narrow three broad topics to answerable questions and test each against a ten-minute preliminary search; write the procedure section for one of them in numbered steps; then follow your own procedure a few days later from the text alone and log every place where it was unclear." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From topic to answerable question", ar: "من الموضوع إلى السؤال القابل للإجابة" }, objectives: ["Narrow a broad topic to a question bounded in time, place and source base", "Test a question for feasibility against a preliminary inventory", "Write the question with its key terms defined"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Method and protocol", ar: "المنهج وخطة البحث" }, objectives: ["List the sections of a research protocol and what each must contain", "Choose a method (comparison of accounts, prosopography, close reading of a document) and justify the choice", "Write a procedure that another reader could follow"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reproducibility in the humanities", ar: "قابلية الإعادة في العلوم الإنسانية" }, objectives: ["Explain what can and what cannot be reproduced in a historical study", "Keep a decision log with date, decision and reason", "State limits and unanswered questions without apology and without inflation"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Position, fairness and the limits of the study", ar: "موقع الباحث والإنصاف وحدود الدراسة" }, objectives: ["State how a researcher's commitments can shape selection and wording", "Describe a tradition or group in terms its members would accept", "Explain why this programme allows no research with human participants without ethics approval"] }
+  - n: 12
+    title: { en: "Protocol, audit and review", ar: "خطة البحث وتدقيق المصادر والمراجعة" }
+    summary: { en: "The synthesis. You draft your research protocol, audit your source list against a checklist (provenance, edition, access, coverage, bias), referee a sample protocol as a reviewer would, and revise your own. A cumulative review then returns to every module: kinds of evidence, the Arabic genres, criticism, search, analysis, argument and design." }
+    outcomes: [RES401.O1, RES401.O7, RES401.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: classify, criticise and compare unseen passages, repair a flawed search log, and find the three weakest points in a sample protocol with a proposed fix for each." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Drafting the protocol", ar: "صياغة خطة البحث" }, objectives: ["Draft every section of the protocol for your chosen question", "Check that each step of the procedure names its sources and its output", "Mark the decisions still open and enter them in the decision log"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "The source audit", ar: "تدقيق المصادر" }, objectives: ["Audit each source for kind, date, distance from events, edition and access", "Describe the expected bias and the gaps of the inventory as a whole", "State what the audit changes in the question or the method"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: refereeing a sample protocol", ar: "مختبر المراجعة: تحكيم خطة بحث نموذجية" }, objectives: ["Assess a sample protocol against the course rubric", "Write three specific, usable recommendations to its author", "Apply the same review to your own draft and revise it"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the key distinctions of every module without notes", "Explain how each module's skill appears in a research protocol", "Name the later courses that build on this one and what each adds"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Tabari (d. 310/923), Ta'rikh al-rusul wa-l-muluk: the preface and the reports of the years 145 and 146. English: The History of al-Tabari, 40 vols (State University of New York Press, 1985 to 2007).", note: { en: "Read in modules 1 and 3. The English translation is in copyright; the lessons give the Arabic with a translation of our own." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Ya'qubi (d. after 292/905), Kitab al-Buldan: the description of Baghdad.", note: { en: "The second account of the founding of the city, read in module 1." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Khatib al-Baghdadi (d. 463/1071), Ta'rikh Baghdad: the topographical introduction. English study and translation: Jacob Lassner, The Topography of Baghdad in the Early Middle Ages (Wayne State University Press, 1970).", note: { en: "The third account in module 1, and the model of a local history in module 4." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima: the opening on the merit of history and the causes of error. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "Read in module 5. The lessons give the Arabic passage with a translation of our own." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Sakhawi (d. 902/1497), al-I'lan bi-l-tawbikh li-man dhamma ahl al-ta'rikh.", note: { en: "A defence and catalogue of historical writing, read in selections in module 5. An English translation is included in Rosenthal's A History of Muslim Historiography." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Ibn Khallikan (d. 681/1282), Wafayat al-a'yan wa-anba' abna' al-zaman. English: Ibn Khallikan's Biographical Dictionary, trans. Mac Guckin de Slane, 4 vols (Paris, 1842 to 1871).", note: { en: "Entries read in Arabic in module 4. The old translation is in the public domain and useful for checking your reading." } }
+  - { id: r7, kind: primary, access: onsite, cite: "al-Dhahabi (d. 748/1348), Siyar a'lam al-nubala'.", note: { en: "Entries set beside those of Ibn Khallikan in module 4." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "al-Baladhuri (d. 279/892), Futuh al-buldan. English: The Origins of the Islamic State, trans. Philip K. Hitti and Francis C. Murgotten, 2 vols (New York: Columbia University, 1916 and 1924).", note: { en: "The example of conquest literature in module 3." } }
+  - { id: r9, kind: secondary, access: purchase, cite: "Chase F. Robinson, Islamic Historiography (Cambridge University Press, 2003).", note: { en: "The best single introduction to the genres and working methods of the Arabic historians. Companion to modules 3 to 5." } }
+  - { id: r10, kind: secondary, access: library, cite: "R. Stephen Humphreys, Islamic History: A Framework for Inquiry, revised edition (Princeton University Press, 1991).", note: { en: "A guide to sources and research problems, organised by question. Companion to modules 2, 7 and 8." } }
+  - { id: r11, kind: secondary, access: library, cite: "Franz Rosenthal, A History of Muslim Historiography, second revised edition (Leiden: Brill, 1968).", note: { en: "A survey of the genres with translations of al-Sakhawi and other classical texts on history." } }
+  - { id: r12, kind: secondary, access: library, cite: "Tarif Khalidi, Arabic Historical Thought in the Classical Period (Cambridge University Press, 1994).", note: { en: "On how conceptions of history changed from the hadith scholars to Ibn Khaldun. Further reading for module 5." } }
+  - { id: r13, kind: secondary, access: library, cite: "Fred M. Donner, Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing (Darwin Press, 1998).", note: { en: "The source of the four approaches discussed in module 6." } }
+  - { id: r14, kind: secondary, access: library, cite: "Albrecht Noth, with Lawrence I. Conrad, The Early Arabic Historical Tradition: A Source-Critical Study, trans. Michael Bonner (Darwin Press, 1994).", note: { en: "The standard study of recurring themes and motifs in the conquest narratives, used in module 6." } }
+  - { id: r15, kind: secondary, access: library, cite: "Marc Bloch, The Historian's Craft, trans. Peter Putnam (New York: Knopf, 1953).", note: { en: "A short classic on evidence and criticism, discussed in module 5." } }
+  - { id: r16, kind: secondary, access: library, cite: "E. H. Carr, What Is History? (London: Macmillan, 1961).", note: { en: "On facts, selection and interpretation. Discussed in module 5 beside Bloch." } }
+  - { id: r17, kind: secondary, access: library, cite: "S. D. Goitein, A Mediterranean Society: The Jewish Communities of the Arab World as Portrayed in the Documents of the Cairo Geniza, 6 vols (University of California Press, 1967 to 1993).", note: { en: "The great example of history written from documents. Consult the introduction to volume 1 for module 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Petra M. Sijpesteijn, Shaping a Muslim State: The World of a Mid-Eighth-Century Egyptian Official (Oxford University Press, 2013).", note: { en: "A study built on papyri, showing what documents add to the narrative sources. Further reading for module 7." } }
+  - { id: r19, kind: secondary, access: purchase, cite: "Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research (University of Chicago Press, 1995, and later editions).", note: { en: "On moving from a topic to a question to an argument. Companion to modules 10 and 11." } }
+  - { id: r20, kind: reference, access: library, cite: "The Encyclopaedia of Islam, second edition (Leiden: Brill, 1954 to 2005), and Encyclopaedia of Islam, THREE (Leiden: Brill, 2007 onward).", note: { en: "The first place to look up a person, place or term. Its use is practised in module 8." } }
+  - { id: r21, kind: reference, access: library, cite: "Carl Brockelmann, Geschichte der arabischen Litteratur, 2 vols and 3 supplementary vols (Leiden: Brill, 1937 to 1949); Fuat Sezgin, Geschichte des arabischen Schrifttums (Leiden: Brill, 1967 onward).", note: { en: "The two standard bio-bibliographies of Arabic literature. The lessons teach how to look up an author in them without reading German." } }
+  - { id: r22, kind: reference, access: library, cite: "Ibn al-Nadim (d. c. 380/990), al-Fihrist. English: The Fihrist of al-Nadim, trans. Bayard Dodge, 2 vols (Columbia University Press, 1970).", note: { en: "A tenth-century catalogue of books, used in module 8 as a bibliographic tool that is itself a source." } }
+terms:
+  - { term: "ta'rikh", ar: "التاريخ", gloss: { en: "History; also dating, the fixing of an event in time." } }
+  - { term: "khabar", ar: "الخبر", gloss: { en: "A self-contained report of an event, usually with a chain; plural akhbar." } }
+  - { term: "akhbari", ar: "الأخباري", gloss: { en: "A collector and transmitter of historical reports." } }
+  - { term: "isnad", ar: "الإسناد", gloss: { en: "The chain of transmitters through whom a report reached the compiler." } }
+  - { term: "riwaya", ar: "الرواية", gloss: { en: "Transmission; also one transmitter's version of a report or a book." } }
+  - { term: "hawliyyat", ar: "الحوليات", gloss: { en: "Annals: history arranged year by year." } }
+  - { term: "maghazi", ar: "المغازي", gloss: { en: "The literature on the Prophet's campaigns." } }
+  - { term: "futuh", ar: "الفتوح", gloss: { en: "The literature on the early conquests, region by region." } }
+  - { term: "tabaqat", ar: "الطبقات", gloss: { en: "Generations or classes; a biographical work arranged by them." } }
+  - { term: "tarajim", ar: "التراجم", gloss: { en: "Biographical entries; the genre of the biographical dictionary." } }
+  - { term: "khitat", ar: "الخطط", gloss: { en: "The topography of a city and its quarters, and the genre that describes it." } }
+  - { term: "wathiqa", ar: "الوثيقة", gloss: { en: "A document: a text drawn up to record or effect a legal or administrative act." } }
+  - { term: "sijill", ar: "السجل", gloss: { en: "A register, especially the register of a judge's court." } }
+  - { term: "waqfiyya", ar: "الوقفية", gloss: { en: "The deed that founds an endowment and sets its conditions." } }
+  - { term: "bardi", ar: "البردي", gloss: { en: "Papyrus, the writing material of most surviving early documents from Egypt." } }
+  - { term: "naqsh", ar: "النقش", gloss: { en: "An inscription on stone, metal or another hard surface." } }
+  - { term: "sikka", ar: "السكة", gloss: { en: "Coinage; the die, and the right to strike coins in a ruler's name." } }
+  - { term: "tahqiq", ar: "التحقيق", gloss: { en: "The critical editing of a text from its manuscripts." } }
+  - { term: "historiography", gloss: { en: "The writing of history, and the study of how history has been written." } }
+  - { term: "narrative source", gloss: { en: "A text composed to tell readers about the past." } }
+  - { term: "documentary source", gloss: { en: "A text produced in the course of an act (legal, fiscal, personal), not composed for later readers." } }
+  - { term: "external criticism", gloss: { en: "The testing of a source's date, authorship, transmission and integrity." } }
+  - { term: "internal criticism", gloss: { en: "The testing of what a source says: its meaning, its knowledge and its purpose." } }
+  - { term: "recension", gloss: { en: "A version of a work as reshaped by a later transmitter or editor." } }
+  - { term: "topos", gloss: { en: "A stock narrative motif that recurs across accounts and may not reflect the particular event." } }
+  - { term: "argument from silence", gloss: { en: "An inference from the fact that a source does not mention something." } }
+  - { term: "anachronism", gloss: { en: "Placing an idea, word or institution in a time to which it does not belong." } }
+  - { term: "prosopography", gloss: { en: "The study of a group through the collected data of its members' lives." } }
+  - { term: "provenance", gloss: { en: "The origin and history of ownership of a document, object or copy." } }
+  - { term: "protocol", gloss: { en: "A written plan of a study, fixed before the work: question, sources, procedure and limits." } }
+  - { term: "search log", gloss: { en: "A dated record of where and how sources were sought and what was found." } }
+  - { term: "decision log", gloss: { en: "A dated record of each choice made in a study and the reason for it." } }
+  - { term: "source audit", gloss: { en: "A systematic check of a source list for provenance, quality, coverage and bias." } }
+  - { term: "triangulation", gloss: { en: "Testing a claim against independent sources of different kinds." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier material and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set on unseen passages or items. None of it is timed and all of it can be repeated; later attempts draw different passages." }
+  authentic:
+    title: { en: "A research protocol and source audit" }
+    minutes: 360
+    brief: { en: "Choose a bounded historical question about a Muslim society before 1500 that can be approached from sources available to you in print, in a reliable digital form or on the site. Write a protocol of 1,500 to 2,000 words with these sections: the question and its key terms; the scope in time, place and source base; a source inventory of at least twelve items, at least six of them primary and of at least two kinds of evidence; your search log; the method and the procedure in numbered steps; a decision log; the expected limits. Then audit the inventory in a table: for each source give its kind, its date and distance from the events, the edition used and its quality, how you reach it, and the bias or gap you expect. End with a paragraph on what the audit changed in your design. You are not asked to carry out the study. The protocol is assessed on whether another reader could follow it and check it." }
+    rubric:
+      - { criterion: "Question and scope", levels: ["A topic, not a question; no bounds", "A question, but too broad for the sources named", "A bounded question that the inventory can answer", "A bounded question with defined terms and a reasoned account of what is left out"] }
+      - { criterion: "Source inventory and audit", levels: ["A list of titles without kinds, dates or editions", "Sources described, but the audit is thin or uncritical", "Every source audited for kind, date, edition, access and bias", "A full audit that also assesses the inventory as a whole and changes the design"] }
+      - { criterion: "Method and reproducibility", levels: ["No procedure another reader could follow", "A procedure with gaps; search or decisions unrecorded", "A stepwise procedure with a search log and a decision log", "A procedure a reader could repeat unaided, with criteria fixed in advance"] }
+      - { criterion: "Calibration and limits", levels: ["Conclusions assumed in advance; no limits stated", "Limits mentioned in general terms", "Specific limits stated for sources and method", "Limits stated and tied to what the study can and cannot conclude"] }
+      - { criterion: "Fairness and attribution", levels: ["Loaded labels; modern views presented as fact", "Mostly neutral; some views unattributed", "Neutral labels and every scholarly view attributed", "Each position stated as its holders would state it, with the reference"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: classification and criticism of unseen sources; a comparison table and commentary on parallel accounts; and the evaluation of a short published argument together with the repair of a flawed protocol. It is not timed. It can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: RES401.O1, weight: 15, demand: create }
+      - { outcome: RES401.O2, weight: 10, demand: understand }
+      - { outcome: RES401.O3, weight: 15, demand: analyze }
+      - { outcome: RES401.O4, weight: 15, demand: apply }
+      - { outcome: RES401.O5, weight: 15, demand: analyze }
+      - { outcome: RES401.O6, weight: 10, demand: apply }
+      - { outcome: RES401.O7, weight: 10, demand: evaluate }
+      - { outcome: RES401.O8, weight: 10, demand: evaluate }
+labs: [source-comparison, evidence-inspector, research-graph, argument-map, review-studio]
+scope_notes:
+  en: >-
+    This course teaches how historical claims are built and checked. It does not retell the narrative of Islamic
+    history, which HIS201 to HIS301 cover. It does no counting or computation (RES402) and no manuscript
+    description (HER401). It includes no research with living people: interviews, surveys and fieldwork need ethics
+    approval and trained oversight that this programme cannot give. Modern approaches to the early sources,
+    including sceptical ones, are reported with their proponents and their critics, and none is adopted as the
+    course's own. The course grades no hadith and rules on no matter of religion; where a historical report touches
+    belief or law, it is treated here as a historical source only.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

@@ -1,0 +1,281 @@
+id: FIQ301
+kind: core
+title:
+  en: "Fiqh IV: transactions, property and contracts"
+  ar: "الفقه ٤: المعاملات والملكية والعقود"
+short:
+  en: Property, sale, riba, hire, partnership, security and endowment in the four schools, from their primers, with plainly fictional contracts. Study, not advice.
+  ar: المال والبيع والربا والإجارة والشركة والتوثيقات والوقف في المذاهب الأربعة من متونها، مع عقود متخيَّلة صريحة. دراسة لا استشارة.
+domain: fiqh
+domains: [fiqh, economics]
+year: 3
+semester: 5
+hours: 80
+requires: [FIQ202]
+concurrent: []
+description:
+  en: >-
+    The fiqh courses so far have dealt with worship. This one moves to the law of dealings between people. You
+    read the chapters on transactions in the four primers you already know, in Arabic, and widen them with Ibn
+    Rushd's Bidayat al-mujtahid. The order runs from the concrete to the general: what counts as property and
+    ownership; what makes a contract and what spoils it; sale and its conditions, the options, and the sales
+    prohibited for uncertainty; riba, its texts and the effective cause each school identifies; forward sale,
+    manufacture to order and cost-plus sale; hire and services; the partnerships; pledge, guarantee, transfer of
+    debt, agency and loan; gift and endowment. A late module follows these concepts into the modern period: the
+    Ottoman Majalla, and the published standards and resolutions of contemporary bodies, read as documents. Every
+    case in the course is plainly fictional, set among invented people in invented towns. You describe what each
+    school holds and why, in its own words. You do not say what anyone should sign, buy or invest in.
+why:
+  en: >-
+    FIQ302 requires this course and uses its concepts of contract, capacity and gift when it studies marriage and
+    estates. ECO401 requires it for the study of the waqf and of Islamic finance. USL301, taken in the same
+    semester, supplies the theory behind the reasoning met here, and USL302 draws many of its maxims from this
+    material. The fiqh and usul track (FSP410, FSP512) reads these chapters in full within one school.
+outcomes:
+  - { id: FIQ301.O1, level: understand, text: { en: "Describe the legal concepts of property and contract in the four Sunni schools, and their contemporary restatements, attributing each position to its school or issuing body and citing a text." } }
+  - { id: FIQ301.O2, level: remember, text: { en: "Define the principal terms of the law of transactions (mal, milk, 'aqd, bay', khiyar, gharar, riba, salam, ijara, sharika, mudaraba, rahn, kafala, hawala, wakala, waqf) as a named primer defines them." } }
+  - { id: FIQ301.O3, level: understand, text: { en: "Explain the pillars and conditions of a valid contract and the grades of validity as each school states them." } }
+  - { id: FIQ301.O4, level: apply, text: { en: "Classify the terms of a plainly fictional contract by the nominate contract and the rule each falls under in a named school." } }
+  - { id: FIQ301.O5, level: analyze, text: { en: "Compare the four schools on a disputed question of transactions, such as the option of the session, the cause of riba or stipulations in a contract, stating each school's evidence as the school gives it." } }
+  - { id: FIQ301.O6, level: apply, text: { en: "Work out profit, loss and liability in fictional partnership, hire and pledge cases under the rules of a named school, showing each step." } }
+  - { id: FIQ301.O7, level: analyze, text: { en: "Distinguish a classical doctrine from its modern codified or standardised form and identify what changed." } }
+  - { id: FIQ301.O8, level: evaluate, text: { en: "Judge whether a statement about a transaction is a description of school doctrine, a published standard or personal advice, and rewrite advice as attributed description." } }
+  - { id: FIQ301.O9, level: create, text: { en: "Write an analysis of a fictional contract that identifies each term, the rule each school applies to it and the points where the schools differ, without advising anyone." } }
+modules:
+  - n: 1
+    title: { en: "Property, ownership and the map of transactions", ar: "المال والملك وخريطة المعاملات" }
+    summary: { en: "The course opens with the tables of contents of the four primers, where worship ends and dealings begin. You learn what the jurists count as property, how the Hanafi definition differs from the majority's, how things are classified, and how ownership arises and differs from possession. A fictional merchant's inventory gives you material to sort." }
+    outcomes: [FIQ301.O1, FIQ301.O2]
+    practice_minutes: 70
+    practice: { en: "Classify twenty things by kind of property under the Hanafi and the majority definitions; match ten situations to the cause of ownership; mark in a fictional inventory who owns and who holds each item." }
+    primary_source: { en: "The chapter headings on transactions in Mukhtasar al-Quduri, the Risala of Ibn Abi Zayd, Matn Abi Shuja' and 'Umdat al-fiqh, in Arabic: you list them in order and note what each primer includes that another omits." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From worship to dealings: the map in the four primers", ar: "من العبادات إلى المعاملات: خريطة المتون الأربعة" }, objectives: ["List the chapters on transactions in each of the four primers in their order", "Explain the presumption of permissibility in dealings as the jurists state it, and who qualifies it", "Read the chapter headings of one primer in Arabic"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "What counts as property", ar: "ما المال" }, objectives: ["State the Hanafi definition of mal and the majority's, and the difference over usufruct", "Classify ten things as fungible or non-fungible and as movable or immovable", "Explain what the law does not recognise as valuable property and why that matters for a contract"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ownership and how it arises", ar: "الملك وأسبابه" }, objectives: ["Define milk and distinguish full from partial ownership", "List the causes of ownership: taking what is unowned, contract, succession and growth", "Distinguish ownership from possession and from a right of use"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: a fictional inventory", ar: "ورشة: جرد متخيَّل" }, objectives: ["Classify the items of a fictional merchant's inventory by kind of property", "State for each item who owns it and who holds it", "Flag the items over which the schools would differ and say why"] }
+  - n: 2
+    title: { en: "The contract", ar: "العقد" }
+    summary: { en: "Every transaction that follows is a contract, so the general rules come next: offer and acceptance in one session, parties with capacity, and the grades between valid and void, where the Hanafis add a middle category the other schools do not. The module ends with stipulations, on which the four schools range from narrow to wide." }
+    outcomes: [FIQ301.O2, FIQ301.O3, FIQ301.O5]
+    practice_minutes: 70
+    practice: { en: "Identify offer, acceptance and session in eight fictional exchanges; classify ten fictional contracts as valid, defective, void or suspended under the Hanafi and the Shafi'i schemes; sort ten stipulations by how each school treats them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Offer, acceptance and the session", ar: "الإيجاب والقبول ومجلس العقد" }, objectives: ["Define the contract and its pillars in the Hanafi and the majority accounts", "State the conditions of offer and acceptance and the meaning of the contract session", "Report the positions on sale by conduct without words"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Parties and capacity", ar: "العاقدان والأهلية" }, objectives: ["Apply legal capacity, known from the earlier fiqh courses, to contracting", "State each school's position on the contract of a discerning minor", "Explain coercion and its effect on a contract in each school"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Valid, defective, void, suspended", ar: "الصحيح والفاسد والباطل والموقوف" }, objectives: ["Define the valid and the void contract and the Hanafi defective contract", "Explain the suspended contract of an unauthorised agent and which schools accept it", "Classify eight fictional contracts by grade in the Hanafi and the Shafi'i schemes"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Stipulations in contracts", ar: "الشروط في العقود" }, objectives: ["Distinguish a stipulation the contract itself requires, one that suits it, and one foreign to it", "Compare the four schools on stipulations, from the narrower Hanafi and Shafi'i rules to the wider Hanbali rule", "State the reports each side cites, as Ibn Rushd presents them"] }
+  - n: 3
+    title: { en: "Sale I: pillars, conditions and prohibited sales", ar: "البيع ١: أركانه وشروطه والبيوع المنهي عنها" }
+    summary: { en: "Sale is the model contract and the longest chapter in every primer. You read its opening in two primers in Arabic, learn the conditions of the thing sold and of the price, and study uncertainty: the reports that prohibit certain sales, and the jurists' line between slight uncertainty that is tolerated and excessive uncertainty that voids a sale." }
+    outcomes: [FIQ301.O2, FIQ301.O3, FIQ301.O4]
+    practice_minutes: 70
+    practice: { en: "Test twelve fictional sales against the conditions of the thing sold and the price in a named school; name the prohibited practice in ten short scenes; grade eight cases of uncertainty as slight or excessive as a named jurist would." }
+    primary_source: { en: "The opening of the book of sale in Matn Abi Shuja' and in Mukhtasar al-Quduri, in Arabic with a glossary: you list the conditions each states and three places where they differ." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Reading the chapter of sale in two primers", ar: "قراءة كتاب البيوع في متنين" }, objectives: ["Read the opening of the chapter of sale in Matn Abi Shuja' and in Mukhtasar al-Quduri in Arabic", "List the conditions of the thing sold that each states", "Note three places where the two primers differ"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The thing sold and the price", ar: "المبيع والثمن" }, objectives: ["State the conditions of the thing sold: existing, owned, deliverable, known and lawful to use", "Explain what makes the price known", "Apply the conditions to six fictional sales"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Uncertainty", ar: "الغرر" }, objectives: ["Define gharar and distinguish slight from excessive uncertainty as the jurists do", "List sales prohibited for uncertainty in the reports, such as the sale of what one does not have", "Explain why the schools differ over where the line falls"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Other prohibited practices", ar: "بيوع وممارسات منهي عنها" }, objectives: ["Define sham bidding, selling over another's sale, meeting the caravans and two sales in one", "State the legal effect of each prohibition in the Hanafi and the majority views", "Link the difference to the rule on prohibition studied in USL301"] }
+  - n: 4
+    title: { en: "Sale II: options, delivery and risk", ar: "البيع ٢: الخيارات والقبض والضمان" }
+    summary: { en: "A concluded sale may still be undone by an option. The option of the session is the classic disagreement of this chapter: two schools affirm it from a report, two read the report differently. You then study the options of stipulation, defect and inspection, what taking possession means, and who bears a loss at each moment." }
+    outcomes: [FIQ301.O4, FIQ301.O5]
+    practice_minutes: 70
+    practice: { en: "Decide which option applies in ten fictional sales and its duration in two named schools; say who bears the loss in eight scenes before and after delivery; set out the two readings of the report on the session in numbered steps." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The option of the session", ar: "خيار المجلس" }, objectives: ["State the report that the two parties have the option until they separate", "Compare the Shafi'i and Hanbali reading with the Hanafi and Maliki reading", "Set out each side's reasoning in steps as Ibn Rushd reports it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Options of stipulation, defect and inspection", ar: "خيار الشرط والعيب والرؤية" }, objectives: ["Define each option and state its duration in each school", "State what counts as a defect and the buyer's remedies", "Apply the options to five fictional sales"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Taking possession, and who bears the loss", ar: "القبض والضمان" }, objectives: ["Explain what taking possession consists of for different kinds of goods", "State who bears a loss before and after possession in each school", "Report the positions on reselling goods before taking possession of them"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: a fictional sale that goes wrong", ar: "ورشة: بيع متخيَّل يتعثر" }, objectives: ["Analyse a fictional sale with a defect found after delivery under two named schools", "Identify the option available and the remedy", "State which facts, if changed, would change the analysis"] }
+  - n: 5
+    title: { en: "Riba", ar: "الربا" }
+    summary: { en: "The prohibition that shapes the whole law of exchange. You locate the verses by number, read the report of the six commodities in Arabic, and learn the two kinds of riba. USL301 studies the effective cause in theory; here you see four schools identify four different causes from one report, with different results. The modern debate on bank interest is reported as a debate between published positions." }
+    outcomes: [FIQ301.O1, FIQ301.O2, FIQ301.O5]
+    practice_minutes: 70
+    practice: { en: "Test fifteen fictional exchanges for riba under each school's stated cause and record where the results differ; check eight currency exchanges against the conditions of sarf; attribute six statements on bank interest to the body or scholar that published them." }
+    primary_source: { en: "The report of the six commodities as transmitted in the Sahih of Muslim, in Arabic with a facing translation: you mark the six items, the two conditions stated, and the phrase on which the extension to other goods depends." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The texts", ar: "نصوص الربا" }, objectives: ["Locate the verses on riba by number: Qur'an 2:275 to 2:279, 3:130, 4:161 and 30:39", "Read the report of the six commodities in Arabic as Muslim transmits it", "Distinguish riba of delay from riba of excess"] }
+      - { n: 2, kind: lesson, minutes: 80, title: { en: "The effective cause in each school", ar: "علة الربا في كل مذهب" }, objectives: ["State the Hanafi cause: measure or weight together with sameness of kind", "State the Shafi'i cause, the Maliki cause and the narrations from Ahmad, each from a text of the school", "State the Zahiri restriction of the rule to the six commodities"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Currency exchange and the loan", ar: "الصرف والقرض" }, objectives: ["State the conditions of sarf: hand to hand, and equality within one kind", "Explain the jurists' rule that a loan stipulated to bring the lender a benefit is riba", "Apply the rules to six fictional exchanges"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The modern debate on bank interest, reported as a debate", ar: "الجدل المعاصر في الفائدة المصرفية" }, objectives: ["Report the position of the international fiqh councils that bank interest is riba, citing a published resolution", "Report the minority positions and who published them", "State why this course describes the debate and advises no one"] }
+  - n: 6
+    title: { en: "Special sales", ar: "بيوع خاصة" }
+    summary: { en: "Some sales depart from the general conditions and are allowed by text or by need: the forward sale, manufacture to order, and sales that rest on the seller's stated cost. Others keep the form of a sale and are suspected as devices to reach a loan with increase. You learn each contract's conditions by school and how the classical contract differs from the modern arrangement that carries its name." }
+    outcomes: [FIQ301.O2, FIQ301.O4, FIQ301.O7]
+    practice_minutes: 70
+    practice: { en: "Check six fictional forward sales against the conditions of a named school; name the contract in ten short scenes; compare three classical definitions with the modern arrangement of the same name and list what differs." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Forward sale", ar: "السَّلَم" }, objectives: ["Define salam and explain why it is treated as an exception to the sale of what does not yet exist", "List its conditions in each school: price paid, goods described, term known", "Apply the conditions to a fictional forward sale of grain"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Manufacture to order", ar: "الاستصناع" }, objectives: ["Define istisna' and explain its Hanafi basis in juristic preference", "State how the other schools treat the same transaction", "Compare the classical Hanafi rule with the rule adopted in the Majalla"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Cost-plus and the sales of trust", ar: "المرابحة وبيوع الأمانة" }, objectives: ["Define murabaha, sale at cost and sale at a stated loss as sales that rest on the seller's declared cost", "State the seller's duty of disclosure and the buyer's remedy for a false declaration", "Distinguish the classical sale from the modern banking arrangement of the same name"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Sales suspected as devices", ar: "بيع العِينة والتورّق" }, objectives: ["Define 'ina and tawarruq", "Compare the Maliki and Hanbali position on 'ina with the Shafi'i position, and link the difference to blocking the means", "Report the differing published positions on organised tawarruq"] }
+  - n: 7
+    title: { en: "Hire, services and things held in trust", ar: "الإجارة والخدمات والأمانات" }
+    summary: { en: "Hire is the sale of a usufruct, and it covers both the rent of things and the work of people. The module sets out its conditions, the liability of the craftsman who holds a customer's goods, and the reward offered for a result. It ends with the loan for use and the deposit, which teach the distinction between a hand of trust and a hand of liability." }
+    outcomes: [FIQ301.O2, FIQ301.O4, FIQ301.O6]
+    practice_minutes: 70
+    practice: { en: "Check eight fictional hire contracts for a known usufruct, wage and term; decide liability in ten scenes involving a fictional tailor, carrier, borrower and depositary under two named schools, showing the rule applied." }
+    primary_source: { en: "The chapter of hire in Mukhtasar al-Quduri or in 'Umdat al-fiqh, in Arabic with a glossary: you list its conditions and its grounds of termination." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Hire of things and of work", ar: "إجارة الأعيان وإجارة الأعمال" }, objectives: ["Define ijara as a sale of usufruct", "State its conditions: a known usufruct, a known wage, and a known term or task", "Read the chapter of hire in one primer in Arabic"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The private worker and the common craftsman", ar: "الأجير الخاص والأجير المشترك" }, objectives: ["Distinguish the worker hired for a time from the craftsman who serves the public", "State each school's rule on the craftsman's liability for goods in his hands", "Apply the rules to a fictional tailor and a fictional carrier"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reward for a result", ar: "الجعالة" }, objectives: ["Define ju'ala and distinguish it from hire", "State which schools accept it and on what evidence, including Qur'an 12:72", "Apply it to a fictional reward for a strayed animal"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Loan for use and deposit: trust and liability", ar: "العارية والوديعة: يد الأمانة ويد الضمان" }, objectives: ["Define the loan for use and the deposit", "Distinguish the hand of trust from the hand of liability", "Compare the schools on whether a borrower for use is liable without fault"] }
+  - n: 8
+    title: { en: "Partnerships", ar: "الشركات" }
+    summary: { en: "Several people may pool capital, work or credit. The schools differ on which forms are valid: the Shafi'is accept the narrowest range and the Hanafis and Hanbalis the widest. You learn the rules of profit, loss and authority, the profit-sharing contract with a working partner, and the contracts for cultivating land. Figures are worked on fictional ventures." }
+    outcomes: [FIQ301.O2, FIQ301.O5, FIQ301.O6]
+    practice_minutes: 70
+    practice: { en: "Name the kind of partnership in ten fictional ventures and say which schools accept it; work out profit and loss in six cases under two named schools, showing each step; find the voiding term in five profit-sharing contracts." }
+    primary_source: { en: "The chapters of partnership and of mudaraba in Mukhtasar al-Quduri, set beside the chapter of qirad in the Risala of Ibn Abi Zayd, in Arabic: you tabulate kinds, conditions and the rule of loss." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Kinds of partnership", ar: "أنواع الشركة" }, objectives: ["Define the partnerships of capital, of work and of credit", "State which school accepts which kind", "Read the chapter of partnership in one primer in Arabic"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Profit, loss and authority", ar: "الربح والخسارة والتصرف" }, objectives: ["State the agreed rule that loss follows capital, and the two rules on profit: by agreement, or by capital", "Explain each partner's authority as agent of the others", "Work out profit and loss in three fictional partnerships"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Profit-sharing with a working partner", ar: "المضاربة أو القراض" }, objectives: ["Define mudaraba, called qirad by the Malikis and the Shafi'is", "State its conditions and who bears a loss", "Explain why a fixed sum for either party voids it in all four schools"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Sharecropping and tending trees", ar: "المزارعة والمساقاة" }, objectives: ["Define muzara'a and musaqat", "Compare the positions of Abu Hanifa, his two companions and the other schools", "Relate the disagreement to the reports on the land of Khaybar"] }
+  - n: 9
+    title: { en: "Security, representation and debt", ar: "التوثيقات والنيابة والديون" }
+    summary: { en: "A creditor may want security, and a merchant cannot be everywhere. This module covers the pledge, the guarantee and the transfer of a debt, then agency, by which one person acts for another, then the loan, insolvency and the interdiction of those whose dealings the law restricts. The cases follow a chain of fictional merchants." }
+    outcomes: [FIQ301.O2, FIQ301.O4, FIQ301.O6]
+    practice_minutes: 70
+    practice: { en: "Follow a chain of three fictional merchants through a pledge, a guarantee and a transfer of debt and say who owes whom at each step in a named school; decide in eight scenes whether an agent exceeded his authority and with what effect." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Pledge", ar: "الرهن" }, objectives: ["Define rahn and cite its verse by number, Qur'an 2:283", "State the positions on possession as a condition and on who may use the pledged thing", "Work out a fictional pledge when the debt falls due and the pledge is worth less"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Guarantee and transfer of debt", ar: "الكفالة والحوالة" }, objectives: ["Define the guarantee and the transfer of debt", "State whether the original debtor is released in each", "Apply both to a fictional chain of three merchants"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Agency", ar: "الوكالة" }, objectives: ["Define wakala and say what may be delegated", "State the limits of an agent's authority and the effect of exceeding them", "Distinguish general from specific agency"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Loan, insolvency and interdiction", ar: "القرض والتفليس والحَجْر" }, objectives: ["Define qard and its rule of repayment in kind", "Describe the declaration of insolvency and the creditor's right to his own goods", "List the grounds of interdiction and the disagreement over the spendthrift"] }
+  - n: 10
+    title: { en: "Gift and endowment", ar: "الهبة والوقف" }
+    summary: { en: "Not every transfer is an exchange. The gift raises the questions of possession and of revocation. The endowment sets property aside in perpetuity: you learn its definition, the disagreement between Abu Hanifa and his two companions over whether it binds, where ownership rests, and the weight given to the founder's stipulation. Bequests are left to FIQ302, and the waqf as an economic institution to ECO401." }
+    outcomes: [FIQ301.O1, FIQ301.O2, FIQ301.O5]
+    practice_minutes: 70
+    practice: { en: "Decide in eight fictional gifts whether the gift is complete and whether it can be revoked in two named schools; label the parts of two fictional deeds of endowment; tabulate the four schools on bindingness, ownership and exchange of endowed property." }
+    primary_source: { en: "A fictional deed of endowment for a school in an invented town, written in the classical form, in Arabic with a glossary: you identify founder, property, beneficiaries, administrator and stipulations." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Gift", ar: "الهبة" }, objectives: ["Define hiba and state the positions on possession as a condition", "State the positions on revoking a gift", "Report the positions on equal treatment of children in gifts, with the report cited"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Endowment: definition and bindingness", ar: "الوقف: تعريفه ولزومه" }, objectives: ["Define waqf and cite the report of 'Umar's land at Khaybar", "Compare Abu Hanifa's view with that of his two companions and the other schools on whether it binds", "State where ownership of the endowed thing rests in each school"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The founder's stipulation and the administrator", ar: "شرط الواقف وناظر الوقف" }, objectives: ["Explain the principle that the founder's stipulation is followed like a text of the Lawgiver, and its limits", "Describe the duties of the administrator", "Report the positions on exchanging endowed property"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Reading a fictional deed of endowment", ar: "قراءة وقفية متخيَّلة" }, objectives: ["Read a fictional deed written in the classical form, in Arabic", "Identify founder, property, beneficiaries, administrator and stipulations", "State which clauses the schools would treat differently"] }
+  - n: 11
+    title: { en: "From the primers to the code and the standard", ar: "من المتون إلى المجلة والمعايير" }
+    summary: { en: "The concepts you have learned did not stay in the primers. In the nineteenth century the Ottoman state turned Hanafi doctrine on transactions into numbered articles. In the twentieth, civil codes drew on fiqh in part, and international bodies began to publish standards and resolutions. You read samples of each as documents and ask who issued them, with what authority, and what changed. ECO401 takes the subject further." }
+    outcomes: [FIQ301.O1, FIQ301.O7, FIQ301.O8]
+    practice_minutes: 70
+    practice: { en: "Compare the classical rule on two contracts with their articles in the Majalla; describe one published standard by issuer, date, subject and reasoning; sort twelve statements into school doctrine, published standard and personal advice, and rewrite the advice as description." }
+    primary_source: { en: "The opening maxims and selected articles on sale and on manufacture to order from the Majallat al-ahkam al-'adliyya, in Arabic with the English of the 1901 translation: you match each article to the classical rule behind it." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "The Majalla", ar: "مجلة الأحكام العدلية" }, objectives: ["Describe the Ottoman Majalla: its dates, its Hanafi basis and its form as numbered articles", "Read five of its opening maxims and five articles on sale in Arabic", "Explain what changes when school doctrine becomes a state code"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Twentieth-century civil codes", ar: "القوانين المدنية في القرن العشرين" }, objectives: ["Describe in outline the Egyptian Civil Code of 1948 and the part played by 'Abd al-Razzaq al-Sanhuri", "Distinguish a code that draws on fiqh from a code of fiqh", "State that this course does not teach the law in force in any present state"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Published standards and resolutions", ar: "المعايير والقرارات المنشورة" }, objectives: ["Describe the International Islamic Fiqh Academy and the Accounting and Auditing Organization for Islamic Financial Institutions as issuing bodies", "Read one published standard or resolution as a document: who issued it, when, on what, and with what reasoning", "Distinguish a collective resolution from a school's doctrine and from a fatwa given to a person"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: classical doctrine and modern restatement", ar: "ورشة: المذهب القديم وصياغته الحديثة" }, objectives: ["Compare the classical rule on one contract with its article in the Majalla and with one published standard", "List what was kept, dropped and added", "Sort eight statements into doctrine, standard and advice, and rewrite the advice as description"] }
+  - n: 12
+    title: { en: "Analysing a fictional contract, and review", ar: "تحليل عقد متخيَّل والمراجعة" }
+    summary: { en: "The last module gives you a method for reading a contract: find the parties, the subject, the consideration, the term and each stipulation, name the nominate contracts involved, and put the same questions to each school. You work through one fictional contract together, learn what separates a case study from advice, and review the whole course." }
+    outcomes: [FIQ301.O4, FIQ301.O8, FIQ301.O9]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of the terms and conditions of every contract studied; a second fictional contract to analyse clause by clause under two named schools; ten statements to grade as description or advice." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "A method for reading a contract", ar: "طريقة لقراءة العقد" }, objectives: ["Identify the parties, the subject, the consideration, the term and each stipulation", "Name the nominate contract or contracts involved", "List the questions to put to each school"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Worked analysis: a fictional workshop lease with a partnership clause", ar: "تحليل تطبيقي: إجارة مشغل متخيَّل فيها شرط شركة" }, objectives: ["Divide a fictional contract into its clauses and classify each", "State what two named schools hold on each clause, with a citation", "Work out the fictional figures under one named school, showing each step"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Description is not advice", ar: "الوصف ليس استشارة" }, objectives: ["State the difference between studying a contract and advising on one", "List what a qualified adviser would need to know that a case study leaves out", "Write the scope statement that must accompany your analysis"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Recall the definition and conditions of each contract without notes", "Name the contract and the disputed point in twelve short fictional scenes", "State for six disagreements the evidence each school gives"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Quduri (d. 428/1037), Mukhtasar al-Quduri, the chapters on sales, hire, partnership, pledge, agency and endowment.", note: { en: "The Hanafi primer of the fiqh courses. Its chapters on transactions are read in Arabic in modules 3, 7 and 8." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Abi Zayd al-Qayrawani (d. 386/996), al-Risala, the chapters on sales and related contracts.", note: { en: "The Maliki primer of the fiqh courses. Read beside the others so that the Maliki positions come from a Maliki text." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Abu Shuja' al-Isfahani (d. after 500/1107), Matn al-Ghaya wa-l-taqrib, the book of sales and other dealings.", note: { en: "The Shafi'i primer of the fiqh courses. Its book of sales is read in Arabic in module 3." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Ibn Qudama (d. 620/1223), 'Umdat al-fiqh, the book of sale and the chapters that follow it.", note: { en: "The Hanbali primer of the fiqh courses. Read beside the others throughout." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid, the books on sales, hire, partnership, pledge and gifts. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, vol. 2 (Reading: Garnet, 1996).", note: { en: "Known from FIQ202. The source for each school's evidence on the disputed questions of modules 2 to 10." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-Marghinani (d. 593/1197), al-Hidaya sharh Bidayat al-mubtadi.", note: { en: "The classic Hanafi manual with reasons. Consult it when al-Quduri states a rule without its ground." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Ibn Juzayy (d. 741/1340), al-Qawanin al-fiqhiyya.", note: { en: "A compact Maliki work that also records the other schools. Useful for a Maliki statement of each contract." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "al-Nawawi (d. 676/1277), Minhaj al-talibin.", note: { en: "The standard Shafi'i manual. Consult it when Abu Shuja' is too brief." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "Ibn Qudama (d. 620/1223), al-Mughni.", note: { en: "A large Hanbali work that sets out the positions and evidence of all the schools. A reference for any disputed point." } }
+  - { id: r10, kind: primary, access: onsite, cite: "Muslim ibn al-Hajjaj (d. 261/875), Sahih, the report of the six commodities narrated from 'Ubada ibn al-Samit.", note: { en: "The central report on riba in exchange, read in Arabic in module 5." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "Majallat al-ahkam al-'adliyya (Istanbul, 1869 to 1876). English: The Mejelle, trans. C. R. Tyser, D. G. Demetriades and Ismail Haqqi Effendi (Nicosia, 1901).", note: { en: "The Ottoman code of transactions on a Hanafi basis. Articles are read in module 11." } }
+  - { id: r12, kind: reference, access: library, cite: "Accounting and Auditing Organization for Islamic Financial Institutions, Shari'ah Standards (Manama: AAOIFI).", note: { en: "Published standards on modern contracts. Read as documents in module 11: what they say and who issued them, not as guidance for any person." } }
+  - { id: r13, kind: reference, access: library, cite: "International Islamic Fiqh Academy of the Organisation of Islamic Cooperation (Jeddah), published resolutions and recommendations.", note: { en: "Collective resolutions on contemporary questions. A sample is read as a document in modules 5 and 11." } }
+  - { id: r14, kind: reference, access: library, cite: "al-Mawsu'a al-fiqhiyya, 45 vols (Kuwait: Wizarat al-Awqaf wa-l-Shu'un al-Islamiyya).", note: { en: "An encyclopaedia of fiqh arranged alphabetically, giving the four schools on each term. Use it to check a position." } }
+  - { id: r15, kind: secondary, access: library, cite: "Wahba al-Zuhayli (d. 2015), al-Fiqh al-islami wa-adillatuhu (Damascus: Dar al-Fikr). Partial English: Financial Transactions in Islamic Jurisprudence, trans. Mahmoud A. El-Gamal, 2 vols (Damascus: Dar al-Fikr, 2003).", note: { en: "A modern comparative textbook that sets the four schools side by side with their evidence. A second explanation for every module." } }
+  - { id: r16, kind: secondary, access: library, cite: "Frank E. Vogel and Samuel L. Hayes III, Islamic Law and Finance: Religion, Risk, and Return (Kluwer Law International, 1998).", note: { en: "The first part is a clear account of the classical law of contract and its principles. Further reading for modules 2 to 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Mahmoud A. El-Gamal, Islamic Finance: Law, Economics, and Practice (Cambridge University Press, 2006).", note: { en: "A critical study of how classical contracts are used in modern finance. Further reading for modules 6 and 11; one view among several." } }
+  - { id: r18, kind: secondary, access: library, cite: "Abraham L. Udovitch, Partnership and Profit in Medieval Islam (Princeton University Press, 1970).", note: { en: "A study of partnership and profit-sharing in the early Hanafi and Maliki texts. Further reading for module 8." } }
+  - { id: r19, kind: secondary, access: library, cite: "Nabil A. Saleh, Unlawful Gain and Legitimate Profit in Islamic Law: Riba, Gharar and Islamic Banking (Cambridge University Press, 1986).", note: { en: "A comparative account of riba and uncertainty across the schools. Further reading for modules 3 and 5." } }
+  - { id: r20, kind: secondary, access: library, cite: "Wael B. Hallaq, Shari'a: Theory, Practice, Transformations (Cambridge University Press, 2009).", note: { en: "Its chapters on contracts and on the modern period give context for modules 2 and 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "Joseph Schacht, An Introduction to Islamic Law (Oxford: Clarendon Press, 1964).", note: { en: "The systematic part summarises Hanafi property and obligations in Western legal vocabulary. Useful for terms; its historical theses are debated." } }
+terms:
+  - { term: "mu'amalat", ar: المعاملات, gloss: { en: "Dealings between people; the part of fiqh that covers property and contracts." } }
+  - { term: mal, ar: المال, gloss: { en: "Property: what has value and may lawfully be used. The Hanafis exclude bare usufruct." } }
+  - { term: milk, ar: الملك, gloss: { en: "Ownership: a legal tie that gives its holder the right to use and dispose." } }
+  - { term: "'aqd", ar: العقد, gloss: { en: "A contract: the tying of an offer to an acceptance with legal effect." } }
+  - { term: ijab wa-qabul, ar: الإيجاب والقبول, gloss: { en: "Offer and acceptance, the form by which a contract is made." } }
+  - { term: "majlis al-'aqd", ar: مجلس العقد, gloss: { en: "The contract session: the meeting in which offer and acceptance are joined." } }
+  - { term: "bay'", ar: البيع, gloss: { en: "Sale: the exchange of property for property by mutual consent." } }
+  - { term: thaman, ar: الثمن, gloss: { en: "The price agreed in a sale." } }
+  - { term: qabd, ar: القبض, gloss: { en: "Taking possession of the thing contracted for." } }
+  - { term: khiyar, ar: الخيار, gloss: { en: "An option: a party's right to confirm or cancel a concluded contract." } }
+  - { term: gharar, ar: الغرر, gloss: { en: "Uncertainty about the existence, quantity or delivery of what is contracted for." } }
+  - { term: fasid, ar: الفاسد, gloss: { en: "Defective: for the Hanafis, a contract sound in its basis and flawed in an attribute." } }
+  - { term: riba, ar: الربا, gloss: { en: "Prohibited increase or delay in an exchange of certain goods, or increase stipulated on a loan." } }
+  - { term: riba al-fadl, ar: ربا الفضل, gloss: { en: "Riba of excess: inequality in a hand-to-hand exchange of one kind of ribawi goods." } }
+  - { term: "riba al-nasi'a", ar: ربا النسيئة, gloss: { en: "Riba of delay: deferment in an exchange of ribawi goods, or increase for time." } }
+  - { term: sarf, ar: الصرف, gloss: { en: "The exchange of currency for currency." } }
+  - { term: salam, ar: السَّلَم, gloss: { en: "Forward sale: price paid now for described goods delivered at a known later date." } }
+  - { term: "istisna'", ar: الاستصناع, gloss: { en: "A contract to have something made to specification." } }
+  - { term: murabaha, ar: المرابحة, gloss: { en: "Sale at the seller's declared cost plus a stated profit." } }
+  - { term: "'ina", ar: العِينة, gloss: { en: "Selling on credit and buying back at once for less in cash; disputed among the schools." } }
+  - { term: ijara, ar: الإجارة, gloss: { en: "Hire: the sale of a known usufruct for a known return." } }
+  - { term: "ju'ala", ar: الجعالة, gloss: { en: "A reward promised for achieving a result." } }
+  - { term: "'ariya", ar: العارية, gloss: { en: "A loan of a thing for use, to be returned itself." } }
+  - { term: "wadi'a", ar: الوديعة, gloss: { en: "A deposit left with another for safekeeping." } }
+  - { term: daman, ar: الضمان, gloss: { en: "Liability for loss or damage; also a guarantee of another's debt." } }
+  - { term: sharika, ar: الشركة, gloss: { en: "Partnership in capital, work or credit." } }
+  - { term: mudaraba, ar: المضاربة, gloss: { en: "Profit-sharing: one party supplies capital and the other works; called qirad by Malikis and Shafi'is." } }
+  - { term: "muzara'a", ar: المزارعة, gloss: { en: "A contract to cultivate land for a share of the crop." } }
+  - { term: rahn, ar: الرهن, gloss: { en: "A pledge: property held as security for a debt." } }
+  - { term: kafala, ar: الكفالة, gloss: { en: "A guarantee: joining one's liability to another's for a debt or an appearance." } }
+  - { term: hawala, ar: الحوالة, gloss: { en: "Transfer of a debt from one debtor to another." } }
+  - { term: wakala, ar: الوكالة, gloss: { en: "Agency: appointing another to act in one's place." } }
+  - { term: qard, ar: القرض, gloss: { en: "A loan of fungible property to be repaid with its like." } }
+  - { term: hajr, ar: الحَجْر, gloss: { en: "Interdiction: legal restriction of a person's power to dispose of property." } }
+  - { term: hiba, ar: الهبة, gloss: { en: "A gift: transfer of ownership without return." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "An endowment: property set aside so that its benefit goes to a named purpose." } }
+  - { term: nazir, ar: الناظر, gloss: { en: "The administrator of an endowment." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier contracts and closes with fictional cases that give feedback on each answer and cite the school text behind it. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated; later attempts draw different cases." }
+  authentic:
+    title: { en: "Analysis of a fictional contract. Not advice." }
+    minutes: 300
+    brief: { en: "The site supplies a two-page contract between invented parties in the invented town of Wadi al-Tin: a weaver sells cloth to a merchant for a deferred price, with a pledge, a guarantor, an option of five days, a clause on defects and a side agreement to share the profit of resale. Every name, place and figure is fictional. Hand in five things. First, a list of the clauses, each with the nominate contract and the rule it falls under. Second, for each clause, what two schools of your choice hold, cited to the school's primer and to Ibn Rushd. Third, three clauses on which the four schools differ, with the reasons each school gives. Fourth, the fictional figures worked out under one named school, step by step: the profit share and the shortfall on the pledge. Fifth, a scope statement of 150 words saying that this is a study of a fictional document, what a real case would need that it lacks, and that it advises no one. Write 1,200 to 1,500 words." }
+    rubric:
+      - { criterion: "Identification of contracts and terms", levels: ["Clauses are misclassified or left unnamed", "The main contract is named; side contracts are missed", "Every clause is classified under the correct nominate contract", "Every clause is classified, and clauses that combine two contracts are recognised and discussed"] }
+      - { criterion: "Accuracy of school positions", levels: ["Positions are wrong or given to the wrong school", "Mostly accurate; some positions are generalised across schools", "Accurate for both chosen schools, from the schools' own texts", "Accurate, with differences inside a school noted where the sources report them"] }
+      - { criterion: "Comparison and reasons", levels: ["Differences are not identified", "Differences are listed without reasons", "Three differences are set out with each school's stated evidence", "As before, and the point of method behind each difference is named"] }
+      - { criterion: "Worked figures", levels: ["Figures are wrong or unexplained", "The result is right; steps or the school assumed are missing", "Correct, with each step shown and the school named", "Correct, with a second school's result shown where it differs"] }
+      - { criterion: "Attribution and scope", levels: ["Unattributed claims, or advice is given", "Attribution is partial; the scope statement is generic", "Every position is cited; the scope statement is clear and no advice is given", "As before, and the scope statement names the specific facts a real case would require"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: definitions and conditions of the contracts; short fictional cases to classify and work out under a named school; and one comparison of the schools on a disputed question with their evidence, with a set of statements to sort into doctrine, standard and advice. It is not timed and can be retaken with different cases." }
+    blueprint:
+      - { outcome: FIQ301.O1, weight: 15, demand: understand }
+      - { outcome: FIQ301.O2, weight: 10, demand: remember }
+      - { outcome: FIQ301.O3, weight: 10, demand: understand }
+      - { outcome: FIQ301.O4, weight: 15, demand: apply }
+      - { outcome: FIQ301.O5, weight: 15, demand: analyze }
+      - { outcome: FIQ301.O6, weight: 10, demand: apply }
+      - { outcome: FIQ301.O7, weight: 10, demand: analyze }
+      - { outcome: FIQ301.O8, weight: 10, demand: evaluate }
+      - { outcome: FIQ301.O9, weight: 5, demand: create }
+labs: [fiqh-comparison, historical-economics, argument-map]
+scope_notes:
+  en: >-
+    This course studies the law of transactions as the four Sunni schools set it out and as modern bodies have
+    restated it. It gives no legal, financial or investment advice, issues no fatwa and does not say whether any
+    real contract, product or institution is permissible. It does not rank the schools. Every case, contract,
+    name, place and figure is plainly fictional. It does not teach the law in force in any state. Bequests and
+    inheritance belong to FIQ302; the waqf as an institution and Islamic finance as a field of study belong to
+    ECO401; the theory of the effective cause belongs to USL301.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]
