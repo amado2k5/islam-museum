@@ -89,8 +89,9 @@ ${bare ? "" : `<footer class="foot">
 export function courseCard(site, lang, c, { compact = false } = {}) {
   const T = site.T(lang);
   const ready = c.lessons.filter((l) => l.written).length;
-  const sub = c.hasSpec ? `${c.hours} ${T("unit.h")} · ${c.lessons.length} ${T("unit.lessons")}` : T("prog.notYet");
-  return `<a class="cc st-${c.strand} k-${c.kind}${c.hasSpec ? "" : " cc-empty"}" href="${u(lang, "courses", c.code)}" data-course="${c.code}" data-year="${c.year}" data-strand="${c.strand}" data-kind="${c.kind}"><span class="cc-top"><b class="cc-code">${c.code}</b><span class="cc-state" data-state="course:${c.code}"></span></span><span class="cc-title">${esc(tx(c.title, lang))}</span>${compact ? "" : `<span class="cc-short">${esc(tx(c.short, lang))}</span>`}<span class="cc-meta">${esc(sub)}${c.hasSpec && ready < c.lessons.length ? ` · <span class="cc-ready">${ready}/${c.lessons.length}</span>` : ""}</span><span class="bar"><i data-bar="course:${c.code}"></i></span></a>`;
+  // Say what the count is: drafted lessons (passed the structural checker), never "ready" ones.
+  const sub = c.hasSpec ? `${c.hours} ${T("unit.h")} · ${ready ? T("course.lessonsReady", { n: ready, m: c.lessons.length }) : `${c.lessons.length} ${T("unit.lessons")}`}` : T("prog.notYet");
+  return `<a class="cc st-${c.strand} k-${c.kind}${c.hasSpec ? "" : " cc-empty"}" href="${u(lang, "courses", c.code)}" data-course="${c.code}" data-year="${c.year}" data-strand="${c.strand}" data-kind="${c.kind}"><span class="cc-top"><b class="cc-code">${c.code}</b><span class="cc-state" data-state="course:${c.code}"></span></span><span class="cc-title">${esc(tx(c.title, lang))}</span>${compact ? "" : `<span class="cc-short">${esc(tx(c.short, lang))}</span>`}<span class="cc-meta">${esc(sub)}</span><span class="bar"><i data-bar="course:${c.code}"></i></span></a>`;
 }
 const chip = (site, lang, code) => { const c = site.cur.courses.get(code); return c ? `<a class="chip st-${c.strand}" href="${u(lang, "courses", code)}" data-chip="${code}" title="${esc(tx(c.title, lang))}"><b>${code}</b> <span>${esc(tx(c.title, lang))}</span></a>` : `<span class="chip">${esc(code)}</span>`; };
 export { chip };
