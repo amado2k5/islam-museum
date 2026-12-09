@@ -7457,6 +7457,10 @@ explore:
       title: Rakamlarla İslam Gezgini
       desc: 'İslam''ın her “kaç?” sorusu: Kur''an''ın sure, ayet ve kelime sayıları, vahyin yılları ve seferler, Mekke, Medine ve camilerin ölçüleri, hilafetlerin hazineleri ve şehirleri, bugünün ümmeti ve kimsenin beklemediği şaşırtıcı sayılar — her biri kaynağıyla kendi levhasında.'
       menu: Mushafın, Peygamber'in hayatının, mekânların, ümmetin, medeniyetin ve harikaların sayılarına göz atın
+    muqattaat:
+      title: Ayrık harfler
+      desc: 'Yirmi dokuz surenin başındaki on dört ayrık harf açılışı ve bunları anlama girişimlerinin müze kataloğu — nakledilen, retorik, batıni, modern, akademik ve sayısal — her biri sahibine atfedilir; müze hüküm vermez.'
+      menu: Mukattaat gezgini
     aayad:
       title: İslami Bayramlar ve Vesileler Tarayıcısı
       desc: Ramazan ve iki bayram, hac ve menasiki, Kâbe merasimleri, doğum, ölüm
@@ -13119,3 +13123,36 @@ dive:
   lede: "Su yüzeyinin altında bir İslam tarihi dünyasını keşfedin."
   go: "Dalışa başlayın"
   note: "Ön izleme: bazı bölümler henüz tamamlanmadı. dive.islam.museum adresinde açılır; Chrome veya Edge gibi WebGPU destekleyen güncel bir masaüstü tarayıcı gerektirir."
+muqattaat:
+  badge: Mukattaat gezgini
+  title: Ayrık harfler
+  lede: Yirmi dokuz surenin başındaki on dört ayrık harf açılışı ve bunları anlama girişimlerinin müze
+    kataloğu — nakledilen, retorik, batıni, modern, akademik ve sayısal — her biri sahibine atfedilir;
+    müze hüküm vermez.
+  status: '{c} combinations · {s} surahs'
+  combinations_title: The fourteen combinations
+  surah_count: '{n} surah(s)'
+  method_title: Method
+  method: Occurrences are checked against the frozen Tanzil passage records. The verse text is never retyped
+    here; references link to the fixed passage records.
+  neutral: Interpretations are attributed to their authors and schools. Contested academic, esoteric and
+    numerical claims are labelled as such; the museum gives no verdict.
+  api: The machine-readable catalogue is available at
+  combination_label: Disjoined opening
+  occurrences_title: Occurrences
+  occurrences_note: 'Reference passages in the frozen mushaf data:'
+  interpretations_title: Interpretation attempts
+  interpretations_note: A chronological catalogue of major positions. Combination-specific reports are
+    added as their primary passages are verified.
+  sources_label: 'Sources:'
+  record_title: Graph record
+  record_link: Open the canonical museum record
+  translation_note: Arabic and English prose are landed first; the remaining museum languages are recorded
+    translation debt under the founder's December 2026 relaxation.
+  frames:
+    early: Early reports
+    classical: Classical tafsir and Qur'anic sciences
+    sufi: Sufi and letter-science traditions
+    modern-muslim: Modern Muslim writers
+    academic: Academic and textual-historical theories
+    numerical: Numerical claims
