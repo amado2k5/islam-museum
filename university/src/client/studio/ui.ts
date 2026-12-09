@@ -127,8 +127,56 @@ function initS0(): void {
 }
 
 // ---------------------------------------------------------------- S1
+/**
+ * An ordering activity, by buttons only (never drag-only): each row has Move up and Move down, the list is announced
+ * after each move, and Check compares the order with the key in the page (practice, not assessment).
+ */
+function orderQ(o: Any, itemId: string, activity: string, onDone?: (ok: boolean) => void): HTMLElement {
+  const wrap = h("div", { class: "ls-order" });
+  const cur: string[] = (o.items as Any[]).map((x) => x.id);
+  const text = (id: string): string => o.items.find((x: Any) => x.id === id).text;
+  const list = h("ol", { class: "ls-order-list" });
+  const live = h("p", { class: "sr-only", "aria-live": "polite" });
+  const area = h("div", { class: "ls-fbarea" });
+  let locked = false;
+  const paint = (focusId?: string, dir?: string): void => {
+    list.replaceChildren(...cur.map((id, i) => {
+      const up = btn(t("studio.moveUp"), "btn ls-mv", { "aria-label": `${t("studio.moveUp")}: ${text(id)}` }) as HTMLButtonElement;
+      const down = btn(t("studio.moveDown"), "btn ls-mv", { "aria-label": `${t("studio.moveDown")}: ${text(id)}` }) as HTMLButtonElement;
+      up.disabled = locked || i === 0; down.disabled = locked || i === cur.length - 1;
+      up.addEventListener("click", () => { [cur[i - 1], cur[i]] = [cur[i], cur[i - 1]]; paint(id, "up"); });
+      down.addEventListener("click", () => { [cur[i + 1], cur[i]] = [cur[i], cur[i + 1]]; paint(id, "down"); });
+      return h("li", { "data-id": id }, h("span", { class: "ls-order-text" }, text(id)), h("span", { class: "ls-toolrow" }, up, down));
+    }));
+    if (focusId) {
+      const row = $(`li[data-id="${focusId}"]`, list);
+      const b = row ? $$<HTMLButtonElement>("button", row).find((x) => !x.disabled && x.textContent === t(dir === "up" ? "studio.moveUp" : "studio.moveDown")) ?? $$<HTMLButtonElement>("button", row).find((x) => !x.disabled) : null;
+      b?.focus();
+      live.textContent = t("studio.orderNow", { x: cur.map((id, i) => `${i + 1}. ${text(id)}`).join("; ") });
+    }
+  };
+  const check = btn(t("studio.check"));
+  check.addEventListener("click", () => {
+    const ok = cur.join() === (o.answer as string[]).join();
+    attempt({ attempt_type: "practice", activity, item_id: itemId, response: cur.join(","), score: ok ? 1 : 0, max: 1, scored_by: "automatic" });
+    locked = true; paint(); check.hidden = true;
+    const again = btn(t("studio.tryAgain")); again.addEventListener("click", () => { locked = false; check.hidden = false; area.replaceChildren(); paint(); });
+    area.replaceChildren(feedback(ok, o.explain, ok ? null : (o.answer as string[]).map((id, i) => `${i + 1}. ${text(id)}`).join("; ")), ok ? "" : again);
+    onDone?.(ok);
+  });
+  paint();
+  wrap.append(list, live, h("p", { class: "ls-toolrow" }, check), area);
+  return wrap;
+}
+
 function initS1(): void {
   const s = $("[data-step=S1]")!;
+  if (D.s1.kind === "explore") {
+    const act = $("[data-order]", s);
+    if (act && D.s1.order) { $(".ls-order-static", act)?.remove(); act.append(orderQ(D.s1.order, "S1-order", "S1")); }
+    s.append(stepNav("S1"));
+    return;
+  }
   const lay = $("[data-layers]", s)!;
   const root: string[] = D.s1.root || ["s", "l", "m"];
   const words = D.s1.words as { id: string; ar: string; tr: string; pattern: string; kind: string; gloss: string }[];
@@ -217,7 +265,7 @@ function initS2(): void {
   const part1 = h("div", { class: "ls-part", hidden: true });
   part1.append(h("h3", { ui: true }, t("studio.s2pick")));
   const fs = h("fieldset", { class: "ls-q" }, h("legend", { ui: true }, t("studio.s2pickLegend")));
-  for (const id of S2.entries) { const en = src.entries.find((x: Any) => x.id === id); fs.append(h("label", { class: "ls-opt" }, h("input", { type: "checkbox", value: id }), h("span", {}, ar(en.ar), " ", tr(en.form), ` (${en.label}), ${en.count}: `, h("small", {}, en.locator)))); }
+  for (const id of S2.entries) { const en = src.entries.find((x: Any) => x.id === id); fs.append(h("label", { class: "ls-opt" }, h("input", { type: "checkbox", value: id }), h("span", {}, en.ar ? ar(en.ar) : "", en.ar ? " " : "", en.form ? tr(en.form) : "", en.form ? " " : "", `(${en.label})`, en.count !== undefined && en.count !== null ? `, ${en.count}` : "", ": ", h("small", {}, en.locator)))); }
   const a1 = h("div", { class: "ls-fbarea" }); const c1 = btn(t("studio.check"));
   const part2 = h("div", { class: "ls-part", hidden: true });
   c1.addEventListener("click", () => {
@@ -297,6 +345,11 @@ function practiceCard(p: Any, i: number): HTMLElement {
       after(p, area, good === sels.length, p.explain, good === sels.length ? null : h("span", {}, U(t("studio.scoreLine", { n: good, of: sels.length })), " ", sels.filter((x) => x.s.value !== x.pr.right).map((x) => `${x.pr.left}: ${x.pr.right}`).join("; ")), reset);
     });
     card.append(fs, h("p", { class: "ls-toolrow" }, go, skip), area);
+  } else if (p.kind === "order") {
+    const holder = h("div");
+    const mount = (): void => { holder.replaceChildren(h("p", {}, p.prompt), orderQ(p, p.id, "S4", (ok) => after(p, area, ok, p.explain, null, mount))); };
+    mount();
+    card.append(holder, h("p", { class: "ls-toolrow" }, skip), area);
   } else if (p.kind === "choice") {
     const holder = h("div");
     const mount = (): void => holder.replaceChildren(choiceQ(`p-${p.id}-${Date.now()}`, p.prompt, p.options, p.id + Date.now(), (sel, a) => {
