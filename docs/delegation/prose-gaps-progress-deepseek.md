@@ -350,3 +350,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-85` (4 event pages).** Khurasan, Ifriqiya and Azerbaijan.
 - **9 Dec 2026, packet `deepseek-work-86` (4 event pages).** Two more anachronistic source lists corrected to Wikidata.
 - **9 Dec 2026, packet `deepseek-work-87` (4 event pages).** Ghazna, the Yamama, Georgia and the Sudan.
+- **9 Dec 2026, packet `deepseek-work-88` (4 event pages).** One more anachronistic source list corrected to Wikidata.
