@@ -338,3 +338,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-73` (4 event pages).** Slavonia, Aragon, Iraq and Syria.
 - **9 Dec 2026, packet `deepseek-work-74` (4 event pages).** The final train of this 120-round budget.
 - **9 Dec 2026, packet `deepseek-work-75` (4 event pages).** Resumed at the 140-round budget; the Caucasus, Georgia, Azerbaijan and Palestine.
+- **9 Dec 2026, packet `deepseek-work-76` (4 event pages).** India, the Morea, Transoxiana and Armenia.
