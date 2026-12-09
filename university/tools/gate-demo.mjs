@@ -19,7 +19,7 @@ import { fileURLToPath } from "node:url";
 import { stringify } from "yaml";
 import { approvalProblems, envelope, fileHash, isDay, parseTrust, sourcesHash } from "./lib/approvals.mjs";
 import { COMMIT, NOW, TRUST_SHA, FIXTURE_LABEL, fixtureKey, makeArtifact, makeAuthority, makeIntent, recomputeEveryHash, rewriteDeployManifest } from "./lib/release-fixtures.mjs";
-import { INITIAL_STATE, verifyCandidate, verifyPointer } from "../verifier/verify.mjs";
+import { INITIAL_STATE, pointerFor, verifyCandidate, verifyPointer } from "../verifier/verify.mjs";
 import { verifierDigest } from "../verifier/pinned.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -113,11 +113,11 @@ const prev = art({ target: "preview" });
 const prevResult = verify(prev, makeIntent(prev, [S[0]], { target: "preview" })).result;
 const goodResult = verify(good, goodIntent).result;
 check("V05", "H3, R5-05", "a release pointer that keeps a preview as the release before", "pointer {current: release, previous: preview}", "refused", () => {
-  const p = verifyPointer({ current: goodResult.release_id, previous: prevResult.release_id, target: "release", commit: COMMIT }, { current: goodResult, previous: prevResult });
+  const p = verifyPointer(pointerFor(goodResult, prevResult, NOW), { current: goodResult, previous: prevResult, environment: "uat" });
   return { refused: p.length > 0, detail: p };
 });
 check("V06", "H2, R5-04", "a rollback to a release with no current intent", "pointer back to an artifact whose intent was never presented", "refused", () => {
-  const p = verifyPointer({ current: prevResult.release_id, previous: goodResult.release_id, target: "preview", commit: COMMIT }, { current: null, previous: goodResult });
+  const p = verifyPointer(pointerFor(prevResult, goodResult, NOW), { current: null, previous: goodResult, environment: "uat" });
   return { refused: p.length > 0, detail: p };
 });
 check("V07", "R5-16", "a symbolic link to a file outside the artifact", "assets/outside.txt -> scratch/outside.txt", "refused", () => {

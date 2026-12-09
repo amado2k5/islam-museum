@@ -296,11 +296,43 @@ export function lessonProblems(ref, root = UNI) {
 }
 
 /**
+ * R6-13 (sixth review): a cleared status is not enough. Each use the programme makes of a source must be allowed by
+ * name: hosting it locally (and offline), and adapting it (rewriting, translating, excerpting). Anything else —
+ * not_allowed, conditional, pending or not_determined — blocks closure: an ambiguous scope is a denial until a person
+ * resolves it. Share-alike must be known.
+ */
+export function usePermission(r) {
+  const out = [];
+  for (const use of ["local_hosting", "adaptation"]) {
+    const v = r.requirements?.[use];
+    if (v !== "allowed") out.push(`rights ${r.id}: ${use.replace("_", " ")} is ${v ?? "not stated"}, and the programme needs it allowed`);
+  }
+  if (r.requirements?.share_alike === "pending") out.push(`rights ${r.id}: whether share-alike applies is pending`);
+  return out;
+}
+
+/** Item ids of every studio item bank (university/studio/<slug>/bank.yaml), read once. */
+let bankIds = null;
+export function bankItemExists(id) {
+  if (!bankIds) {
+    bankIds = new Set();
+    const dir = path.join(UNI, "studio");
+    for (const slug of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
+      const f = path.join(dir, slug, "bank.yaml");
+      if (!fs.existsSync(f)) continue;
+      const b = parse(fs.readFileSync(f, "utf8"));
+      for (const it of Array.isArray(b?.items) ? b.items : []) if (typeof it?.id === "string") bankIds.add(it.id);
+    }
+  }
+  return bankIds.has(id);
+}
+
+/**
  * Decide eligibility. Options: objectsDir (the byte store), root (where lesson paths resolve), quranExists
  * (sura, aya) → boolean, trust (a parsed trust root, or null: nobody enrolled), today (YYYY-MM-DD).
  * Returns { ok, errors, technical: {closed, blockers}, human: {approved, blockers}, flags, eligible, blockers }.
  */
-export function evaluatePacket(packet, { objectsDir = OBJECTS, root = UNI, quranExists = frozenQuran, trust = null, today = new Date().toISOString().slice(0, 10), courseOutcomes = null } = {}) {
+export function evaluatePacket(packet, { objectsDir = OBJECTS, root = UNI, quranExists = frozenQuran, trust = null, today = new Date().toISOString().slice(0, 10), courseOutcomes = null, itemExists = bankItemExists } = {}) {
   const checked = checkPacket(packet, { courseOutcomes });
   if (!checked.ok) return { ok: false, errors: checked.errors, technical: { closed: false, blockers: ["the packet is not valid"] }, human: { approved: false, blockers: ["the packet is not valid"] }, flags: [], eligible: false, blockers: ["the packet is not valid"] };
   const g = checked.graph, p = packet, get = (id) => g.byId.get(id), flags = [];
@@ -322,7 +354,7 @@ export function evaluatePacket(packet, { objectsDir = OBJECTS, root = UNI, quran
     if ((type === "edition" || type === "translation" || type === "asset") && !own.length) out.push(`${id}: no rights record covers it (unknown rights)`);
     for (const r of p.rights.filter((r) => chain.has(r.applies_to.id))) {
       if (r.status !== "cleared") out.push(`${id}: rights ${r.id} is ${r.status}${r.applies_to.id === id ? "" : ` (on ${r.applies_to.id}, which it derives from)`}`);
-      else out.push(...technical(r.id));
+      else out.push(...usePermission(r), ...technical(r.id));
     }
     return out;
   };
@@ -399,6 +431,8 @@ export function evaluatePacket(packet, { objectsDir = OBJECTS, root = UNI, quran
         for (const r of rec.required.rights_ids) { const rr = get(r).rec; if (rr.status !== "cleared") out.push(`${id}: required rights ${r} is ${rr.status}`); out.push(...technical(r)); }
         for (const a of rec.required.asset_ids) out.push(...technical(a));
         if (rec.assessment.state !== "linked") out.push(`${id}: no assessment linked (${rec.assessment.missing_reason})`);
+        // R6-14: a linked item must exist in a real item bank; a name alone closes nothing.
+        else for (const it of [...rec.assessment.item_ids, ...rec.assessment.rubric_ids]) if (!itemExists(it)) out.push(`${id}: assessment item ${it} is not in any item bank`);
         break;
       }
       default: break;

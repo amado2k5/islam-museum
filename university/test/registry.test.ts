@@ -85,7 +85,7 @@ function fixture() {
   return { s, packet, work, edition, locator, rights, evidence, claim, activity };
 }
 
-const evaluate = (p: Any, dir: string, extra: Any = {}) => evaluatePacket(p, { objectsDir: dir, today: TODAY, ...extra });
+const evaluate = (p: Any, dir: string, extra: Any = {}) => evaluatePacket(p, { objectsDir: dir, today: TODAY, itemExists: (id: string) => id === "test-item-1", ...extra });
 const all = (r: Any) => [...r.blockers, ...(r.errors || [])].join("\n");
 
 // Throwaway reviewer keys and a trust root (schema 2 of tools/lib/approvals.mjs), for the signature cases only.
@@ -94,7 +94,7 @@ const key = (id: string): Key => { const k = crypto.generateKeyPairSync("ed25519
 const SUBJ = key("test-subject"), PED = key("test-pedagogy"), RIGHTS = key("test-rights");
 const enrol = (k: Key, roles: string[]) => ({ id: k.id, person: `p-${k.id}`, name: `Test ${k.id}`, roles, courses: ["*"], public_key: k.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" });
 const TRUST = (() => {
-  const { trust, errors } = parseTrust(Buffer.from(stringify({ schema: 2, policy: 1, reviewers: [enrol(SUBJ, ["subject"]), enrol(PED, ["pedagogy"]), enrol(RIGHTS, ["rights"])], revoked: [], two_subject_reviews: [] })));
+  const { trust, errors } = parseTrust(Buffer.from(stringify({ schema: 3, epoch: 1, policy: 1, reviewers: [enrol(SUBJ, ["subject"]), enrol(PED, ["pedagogy"]), enrol(RIGHTS, ["rights"])], revoked: [], two_subject_reviews: [] })));
   if (errors.length) throw new Error(errors.join("; "));
   return trust;
 })();
@@ -317,6 +317,28 @@ describe("B3.3 acceptance cases", () => {
     expect(r.human.approved).toBe(false);
     expect(r.human.blockers.join("\n")).toMatch(/no human subject review/);
     expect(r.eligible).toBe(false);
+  });
+});
+
+describe("sixth review: closure needs each use allowed and a real item (R6-13, R6-14)", () => {
+  it("R6-13: a cleared rights record whose local hosting is pending does not close", () => {
+    const { s, packet } = fixture();
+    packet.rights[0].requirements.local_hosting = "pending";
+    const r = evaluate(packet, s.dir);
+    expect(r.technical.closed).toBe(false);
+    expect(r.technical.blockers.join("\n")).toMatch(/local hosting is pending/);
+    for (const v of ["conditional", "not_allowed", "not_determined"]) {
+      const g = fixture(); g.packet.rights[0].requirements.adaptation = v;
+      expect(evaluate(g.packet, g.s.dir).technical.blockers.join("\n")).toMatch(new RegExp(`adaptation is ${v}`));
+    }
+  });
+
+  it("R6-14: an assessment item that is in no item bank does not close", () => {
+    const { s, packet } = fixture();
+    packet.activities[0].assessment.item_ids = ["nonexistent-item"];
+    const r = evaluate(packet, s.dir);
+    expect(r.technical.closed).toBe(false);
+    expect(r.technical.blockers.join("\n")).toMatch(/nonexistent-item is not in any item bank/);
   });
 });
 

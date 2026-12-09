@@ -42,7 +42,10 @@ const MAX_FILES = 100_000, MAX_BYTES = 1024 * 1024 * 1024, MAX_WINDOW_MS = 7 * 2
 
 export const sha256 = (b) => crypto.createHash("sha256").update(b).digest("hex");
 const isObj = (v) => !!v && typeof v === "object" && !Array.isArray(v);
-const isWhole = (v, min = 1) => Number.isInteger(v) && v >= min;
+// R6-05: an epoch or a threshold is a safe integer with an operational ceiling, so it can always be raised by one and
+// compared exactly (9007199254740992 is refused: JavaScript cannot tell it from the next number).
+export const MAX_WHOLE = 2 ** 31 - 1;
+const isWhole = (v, min = 1) => Number.isSafeInteger(v) && v >= min && v <= MAX_WHOLE;
 const isTime = (s) => typeof s === "string" && ISO.test(s) && !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().replace(".000Z", "Z") === s;
 /** JSON with every object's keys sorted: the one spelling that is signed. */
 export const canonicalJson = (v) => JSON.stringify(sortKeys(v));
@@ -83,7 +86,10 @@ function repeatsKey(text) {
 // The artifact: read once, from plain files only.
 
 const canon = (p) => (process.platform === "win32" ? p.toLowerCase() : p);
-const badName = (n) => /[\\:*?"<>|\u0000-\u001f]/.test(n) || n === "." || n === ".." || /[. ]$/.test(n) || n !== n.normalize("NFC");
+// R6-07: also a Windows device name (CON.txt), and an extension with capitals (draft.HTML), which one host serves as a
+// page and a check by suffix would not see as one.
+const DEVICE = /^(con|prn|aux|nul|com[0-9]|lpt[0-9])(\.|$)/i;
+const badName = (n) => /[\\:*?"<>|\u0000-\u001f]/.test(n) || n === "." || n === ".." || /[. ]$/.test(n) || n !== n.normalize("NFC") || DEVICE.test(n) || /\.[^.]*[A-Z][^.]*$/.test(n);
 
 /**
  * Every file of an artifact folder, as bytes, by path. Refused before anything is read: a link or junction anywhere
@@ -254,7 +260,19 @@ function epochProblem(what, epoch, digest, seenEpoch, seenDigest) {
 // ---------------------------------------------------------------------------------------------------------------------
 // The artifact's content, checked against the intent.
 
-const htmlTarget = (html) => (html.match(/<html\b[^>]*\bdata-target="([a-z]+)"/i) ?? [])[1] ?? null;
+// R6-08: markup is read with comments removed, so a commented-out tag is not evidence; the robots tag must be in the
+// head, and every robots tag there must say noindex (contradictory tags are refused).
+const uncommented = (html) => html.replace(/<!--[\s\S]*?(?:-->|$)/g, "");
+const htmlTarget = (html) => (uncommented(html).match(/<html\b[^>]*\bdata-target="([a-z]+)"/i) ?? [])[1] ?? null;
+export function noindexProblem(html) {
+  const head = (uncommented(html).match(/<head\b[^>]*>([\s\S]*?)<\/head>/i) ?? [])[1];
+  if (head === undefined) return "has no head";
+  const robots = head.match(/<meta\b[^>]*\bname\s*=\s*["']?robots["']?[^>]*>/gi) ?? [];
+  if (!robots.length) return "has no robots tag in its head";
+  if (robots.some((t) => !/\bcontent\s*=\s*["'][^"']*\bnoindex\b[^"']*["']/i.test(t))) return "has a robots tag that does not say noindex";
+  return null;
+}
+const isHtml = (f) => /\.html?$/i.test(f);
 
 function contentProblems(files, intent) {
   const p = [];
@@ -283,10 +301,10 @@ function contentProblems(files, intent) {
   }
   for (const path_ of listed.keys()) if (!files.has(path_)) p.push(`${path_} is in ${DEPLOY_MANIFEST} and not in the artifact`);
   for (const path_ of files.keys()) {
-    if (path_ === "_headers" || path_ === "_redirects") p.push(`${path_}: the host decides headers and redirects`);
-    if (path_.endsWith(".map")) p.push(`${path_} is a source map`);
+    if (/^_(headers|redirects)$/i.test(path_)) p.push(`${path_}: the host decides headers and redirects`);
+    if (/\.map$/i.test(path_)) p.push(`${path_} is a source map`);
   }
-  const html = [...files.keys()].filter((f) => f.endsWith(".html"));
+  const html = [...files.keys()].filter(isHtml);
   if (!files.has("index.html") || !files.has("404.html")) p.push("the artifact has no index.html or no 404.html");
 
   if (intent.target === "preview") {
@@ -295,7 +313,8 @@ function contentProblems(files, intent) {
     for (const f of html) {
       const text = files.get(f).toString("utf8");
       if (htmlTarget(text) !== "preview") p.push(`${f} does not say it is a preview (data-target)`);
-      if (f !== "404.html" && !/<meta name="robots" content="noindex/.test(text)) p.push(`${f} is a preview page without its noindex tag`);
+      const n = f !== "404.html" && noindexProblem(text);
+      if (n) p.push(`${f} is a preview page that ${n}`);
     }
     return p;
   }
@@ -392,21 +411,56 @@ export function verifyCandidate({ dir, intent, authority, authorityPin, state, e
  * verified now, under a current intent, and be of the same kind: a release never falls back to a preview's files
  * (H3, R5-05), and going back is a new authorisation, not storage maintenance (H2, R5-04).
  */
-export function verifyPointer(pointer, { current, previous = null }) {
+/**
+ * R6-01: storage identity. A release id is made from the commit and its date, so two different artifacts packed from
+ * one commit share it. The id may be stored once: `stored` is the artifact digest already held under the candidate's
+ * id (null if none); the same digest again is idempotent, other bytes are refused. The protected publisher must apply
+ * this with a create-only write (R6-10); this function is the rule, not the atomic store.
+ */
+export function identityProblem(stored, candidate) {
+  if (stored === null || stored === undefined) return null;
+  if (stored === candidate.artifact_sha256) return null;
+  return `release ${candidate.release_id} already holds other bytes (${String(stored).slice(0, 12)}…): one id names one artifact`;
+}
+
+// R6-01, R6-02, R6-06 (sixth review): the pointer is a closed record. It names the full digest of each release it
+// points at, so two different artifacts that share a release id (same commit, same date) cannot stand in for each
+// other; it names the environment the caller expects, and a candidate verified for another environment is refused;
+// it is never its own predecessor, and its time is a real UTC time. The host reads the same fields (format, version,
+// current, previous, target, commit, updatedAt) and ignores the rest. Still missing: the pointer is not signed, and
+// nothing stores a generation number with a compare-and-swap (R6-10, F21).
+export const POINTER_FORMAT = "im.university.channel";
+const POINTER_KEYS = ["format", "version", "environment", "current", "current_artifact_sha256", "previous", "previous_artifact_sha256", "target", "commit", "updatedAt"];
+/** The pointer for a verified current release (and the verified release kept before it), set at `updatedAt`. */
+export function pointerFor(current, previous, updatedAt) {
+  return { format: POINTER_FORMAT, version: 1, environment: current.environment, current: current.release_id, current_artifact_sha256: current.artifact_sha256, previous: previous?.release_id ?? null, previous_artifact_sha256: previous?.artifact_sha256 ?? null, target: current.target, commit: current.commit, updatedAt };
+}
+export function verifyPointer(pointer, { current, previous = null, environment }) {
   const p = [];
   if (!isObj(pointer)) return ["the pointer must be an object"];
+  if (!ENVIRONMENTS.includes(environment)) return [`the caller must name the environment (${ENVIRONMENTS.join(", ")}) the pointer is for`];
   if (!current?.ok) return ["the release the pointer names has not been verified"];
+  closed(pointer, POINTER_KEYS, "pointer", p);
+  for (const k of POINTER_KEYS) if (!(k in pointer)) p.push(`pointer: ${k} is missing`);
+  if (pointer.format !== POINTER_FORMAT || pointer.version !== 1) p.push(`pointer: format must be ${POINTER_FORMAT} version 1`);
+  if (pointer.environment !== environment) p.push(`the pointer is for ${pointer.environment}, not ${environment}`);
+  if (current.environment !== environment) p.push(`the current release was verified for ${current.environment}, not ${environment}`);
+  if (!isTime(pointer.updatedAt)) p.push("pointer: updatedAt must be a UTC time, YYYY-MM-DDTHH:MM:SSZ");
   if (pointer.current !== current.release_id) p.push(`the pointer names ${pointer.current}; the verified candidate is ${current.release_id}`);
+  if (pointer.current_artifact_sha256 !== current.artifact_sha256) p.push("the pointer names other bytes than the verified candidate (its artifact digest differs)");
   if (pointer.target !== current.target) p.push(`the pointer says ${pointer.target}; the verified candidate is a ${current.target}`);
   if (pointer.commit !== current.commit) p.push("the pointer's commit is not the verified candidate's");
   if (pointer.previous !== null && pointer.previous !== undefined) {
+    if (pointer.previous === pointer.current) p.push("a release cannot be its own predecessor");
     if (!previous?.ok) p.push(`the pointer keeps ${pointer.previous} as the release before, which has not been verified under a current intent`);
     else {
       if (previous.release_id !== pointer.previous) p.push(`the pointer keeps ${pointer.previous}; the verified release before is ${previous.release_id}`);
+      if (pointer.previous_artifact_sha256 !== previous.artifact_sha256) p.push("the pointer names other bytes for the release before than the verified one");
+      if (previous.artifact_sha256 === current.artifact_sha256) p.push("the release before is the same artifact as the current one");
       if (previous.target !== current.target) p.push(`a ${current.target} cannot keep a ${previous.target} as the release before: the host would answer from its files`);
-      if (previous.environment !== current.environment) p.push("the release before was verified for another environment");
+      if (previous.environment !== environment) p.push("the release before was verified for another environment");
     }
-  }
+  } else if (pointer.previous_artifact_sha256 !== null) p.push("pointer: previous_artifact_sha256 must be null when no release is kept before");
   return p;
 }
 

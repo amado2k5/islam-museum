@@ -366,3 +366,10 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-101` (4 event pages).** Palestine, the Hijaz, Iraq and the Balkans.
 - **9 Dec 2026, packet `deepseek-work-102` (4 event pages).** Anatolia, northern Syria, Egypt and Palestine.
 - **9 Dec 2026, packet `deepseek-work-103` (4 event pages).** The Maghreb, Egypt and central Greece.
+- **9 Dec 2026, packet `deepseek-work-104` (4 event pages).** Anatolia, the Sudan, Algeria and Tripolitania.
+- **9 Dec 2026, packet `deepseek-work-105` (4 event pages).** The Rif, the Hijaz, Anatolia and northern Syria.
+- **9 Dec 2026, packet `deepseek-work-106` (4 event pages).** Anatolia, Cilicia, the Punjab and Ethiopia.
+- **9 Dec 2026, packet `deepseek-work-107` (4 event pages).** Western Anatolia, the Punjab and the Aegean.
+- **9 Dec 2026, packet `deepseek-work-108` (4 event pages).** Castile twice, the Caucasus and the Ionian Sea.
+- **9 Dec 2026, packet `deepseek-work-109` (4 event pages).** Northern Syria, the Horn, the Maghreb and the Caspian.
+- **9 Dec 2026, packet `deepseek-work-110` (4 event pages).** The Caucasus three times and Khurasan.

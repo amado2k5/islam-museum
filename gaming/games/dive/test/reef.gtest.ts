@@ -110,4 +110,37 @@ describe("the scatter", () => {
     expect(where(1)).toEqual([0.4, 0.6, 0.8]);
     expect(scatter.drawn).toEqual([2, 3, 35]);
   });
+
+  it("does not have its buffers sent to the graphics chip on every render: only when dealt again, and only the part in use", () => {
+    // The renderer sends a buffer marked DynamicDrawUsage again on every render, changed or not. The scatter holds
+    // every rock and colony within reach; sent every frame, that was most of the page's work in a frame.
+    const shape = () => new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute([0, 0, 0, 1, 0, 0, 0, 1, 0], 3));
+    const scatter = new Scatter([{ name: "thicket", lods: [shape(), shape()], material: new THREE.MeshBasicMaterial(), capacity: [4, 2000], near: [10, 1e3] }], 500, 1);
+    const buffers = (level: number): THREE.BufferAttribute[] => {
+      const mesh = scatter.group.children[level] as THREE.InstancedMesh;
+      return [mesh.instanceMatrix, mesh.instanceColor!, mesh.geometry.getAttribute("aux") as THREE.BufferAttribute, mesh.geometry.getAttribute("tone") as THREE.BufferAttribute];
+    };
+    for (const level of [0, 1]) for (const a of buffers(level)) expect(a.usage).toBe(THREE.StaticDrawUsage);
+    const q = new THREE.Quaternion();
+    const items: Item[] = [];
+    for (let i = 0; i < 30; i++) items.push({ kind: 0, matrix: placing(i * 0.2, 0, 0, q, 1, 1, 1), x: i * 0.2, y: 0, z: 0, size: 1 });
+    scatter.add("0,0", items);
+    const before = buffers(1).map((a) => a.version);
+    scatter.update(0, 0, 0, true);
+    expect(scatter.drawn).toEqual([4, 26]);
+    // dealt: each buffer is marked once, for the twenty-six in use of the two thousand there is room for
+    buffers(1).forEach((a, i) => {
+      expect(a.version).toBe(before[i]! + 1);
+      expect(a.updateRanges).toEqual([{ start: 0, count: 26 * a.itemSize }]);
+    });
+    // standing still: nothing is dealt, and nothing is marked
+    const after = buffers(1).map((a) => a.version);
+    expect(scatter.update(0, 0, 0)).toBe(false);
+    expect(buffers(1).map((a) => a.version)).toEqual(after);
+    // a fineness that holds nothing is not sent at all
+    scatter.remove("0,0");
+    scatter.update(0, 0, 0, true);
+    expect(scatter.drawn).toEqual([0, 0]);
+    expect(buffers(1).map((a) => a.version)).toEqual(after);
+  });
 });

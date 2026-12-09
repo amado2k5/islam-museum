@@ -1,0 +1,412 @@
+# Item bank for ISL101-01-01, "Same root, different meaning" (B2.3 of the fifth independent review, 9 December 2026).
+#
+# Status: DRAFT. These are the reviewer's proposed items, transcribed, plus form D written by the builder to the
+# reviewer's brief. Forms A and B are parallel drafts and are NOT psychometrically validated. A language specialist
+# must confirm spelling, morphology, distractors and pedagogical equivalence, and a subject specialist must confirm
+# transfer relevance, before any real learner sees them. No real learner data is collected (F7 is not decided).
+#
+# Every card below is fictional and labelled so. No item quotes a copyrighted text or a sacred text. The Arabic
+# words are ordinary vocabulary, not citations to the Qur'an.
+#
+# The build splits this file: the page gets prompts and options (each option with a stable id, shown in a shuffled
+# order); the answer key, the explanations and the model answers go to a separate file the page fetches only after
+# the learner commits. Answers are compared by option id, never by position.
+bank_version: isl101-01-01-bank-0.1.0
+lesson_id: ISL101-01-01
+validated: false
+review: { status: draft, language_specialist: pending, subject_specialist: pending }
+
+rubrics:
+  r8-source:
+    version: r8-source-0.1.0
+    max: 8
+    note: "Each dimension 0 to 2: 2 = complete and accurate; 1 = partly correct with no contradictory assertion; 0 = absent or incorrect. Not graded on English style."
+    dims:
+      - { id: locator, label: "Precise source and locator", levels: ["No source or locator named.", "Source named but the locator or version is missing or loose.", "Source, version and exact locator named."] }
+      - { id: inference, label: "Valid inference", levels: ["The claim goes beyond the record or contradicts it.", "Mostly within the record, with one loose word.", "Says only what the record supports, with its time and scope."] }
+      - { id: attribution, label: "Attribution", levels: ["The claim is stated as plain fact with no source.", "Partly attributed.", "Clearly says whose record says what."] }
+      - { id: limitation, label: "Limitation and next evidence", levels: ["No limit and no next step.", "A limit or a next step, but vague.", "Names what the record does not establish and a concrete next source or check."] }
+
+# Fictional cards used by the items. Every one is invented for practice.
+cards:
+  garden-cat:  { fictional: true, title: "Garden Catalogue", version: "edition 2", locator: "p. 14", text: "Three beds had labels on survey day." }
+  garden-notes: { fictional: true, title: "Garden Notes", version: "survey day", locator: "entry 6", text: "Labels may have been moved." }
+  map-inv:     { fictional: true, title: "Map Inventory", version: "version 3", locator: "entry 8", text: "Two maps had dated covers when inspected." }
+  map-notes:   { fictional: true, title: "Map Notes", version: "inspection day", locator: "entry 4", text: "Covers may have been replaced." }
+  lamp-reg:    { fictional: true, title: "Lamp Register", version: "v2", locator: "item 12", text: "One lamp had a repaired handle on inspection day." }
+  repair-note: { fictional: true, title: "Repair Note", version: "v1", locator: "item 4", text: "The handle might have been replaced." }
+  textile-inv: { fictional: true, title: "Textile Inventory", version: "version 1", locator: "entry 3", text: "One textile had a sewn label when it was counted." }
+  textile-notes: { fictional: true, title: "Textile Notes", version: "count day", locator: "entry 9", text: "The label may have been added by a later owner." }
+  trans-p:     { fictional: true, title: "Simulated transmission card P", version: "practice set 1", locator: "card 1", text: "P says that Q told P a particular message." }
+  bio-qr:      { fictional: true, title: "Simulated biographical note", version: "practice set 1", locator: "note 2", text: "Q and R lived in the same region at the same time." }
+  trans-x:     { fictional: true, title: "Simulated transmission card X", version: "practice set 2", locator: "card 1", text: "X says that Y passed on a particular message." }
+  bio-yz:      { fictional: true, title: "Simulated biographical note", version: "practice set 2", locator: "note 5", text: "The lifetimes of Y and Z overlapped by thirty years." }
+
+forms:
+  A: { purpose: pre_post, minutes: 25, note: "Counterbalance A and B as pre and post. No feedback on whichever is taken first until the other is submitted.", items: [A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, WA1, WA2] }
+  B: { purpose: pre_post, minutes: 25, note: "Parallel to A, not psychometrically equivalent.", items: [B1, B2, B3, B4, B5, B6, B7, B8, B9, B10, B11, B12, WB1, WB2] }
+  C: { purpose: lesson_check, minutes: 10, note: "The S5 mini-form, kept apart from A and B so learners do not meet their pre/post items.", items: [C1, C2, C3, C4, CW1] }
+  D: { purpose: delayed, minutes: 15, note: "Delayed form, 7 to 14 days later. Report objective domains and the written score separately; do not compare raw totals with A or B.", items: [D1, D2, D3, D4, D5, D6, DW1] }
+
+items:
+  # ---------------- Form A
+  - id: A1
+    outcome: O1
+    prompt: "Given kataba, kitab and jalasa, which pair shares a root?"
+    options:
+      - { id: kataba-kitab, text: "kataba + kitab", correct: true }
+      - { id: kataba-jalasa, text: "kataba + jalasa", why: "jalasa is built on j-l-s, not k-t-b." }
+      - { id: kitab-jalasa, text: "kitab + jalasa", why: "kitab is k-t-b; jalasa is j-l-s." }
+      - { id: all-three, text: "all three", why: "jalasa has a different root." }
+    explain: "kataba and kitab are both built on k-t-b; jalasa is built on j-l-s."
+  - id: A2
+    outcome: O1
+    prompt: "Given the Arabic root k-t-b, which is the correctly ordered root skeleton?"
+    options:
+      - { id: b-t-k, text: "b-t-k", why: "The order is reversed." }
+      - { id: t-k-b, text: "t-k-b", why: "The first two letters are swapped." }
+      - { id: k-t-b, text: "k-t-b", correct: true }
+      - { id: k-b-t, text: "k-b-t", why: "The last two letters are swapped." }
+    explain: "A root is read in order: k, then t, then b. This item tests recognising order, not meaning."
+  - id: A3
+    outcome: O2
+    prompt: "A practice dictionary lists kitab as 'book' and katib as 'writer'. Both share a root. Which inference is justified?"
+    options:
+      - { id: always-book, text: "They always mean book.", why: "The dictionary gives them different meanings." }
+      - { id: one-incorrect, text: "One of the entries is incorrect.", why: "Different meanings for one root are normal, not an error." }
+      - { id: related-different, text: "Related root, different forms and meanings.", correct: true }
+      - { id: every-k, text: "Every word with k has the same meaning.", why: "A single letter does not carry a fixed meaning." }
+    explain: "A shared root alone does not make two words synonyms; the form changes the meaning."
+  - id: A4
+    outcome: O3
+    cards: [garden-cat]
+    prompt: "The Garden Catalogue (fictional), edition 2, p. 14, says: 'Three beds had labels on survey day.' Which claim fits the record?"
+    options:
+      - { id: all-gardens-three, text: "All gardens had three beds.", why: "The record speaks of one survey, not all gardens." }
+      - { id: labels-always, text: "Labels were always present.", why: "The record speaks of survey day only." }
+      - { id: survey-records-three, text: "This survey records three labelled beds.", correct: true }
+      - { id: same-person, text: "The labels were written by the same person.", why: "The record says nothing about who wrote them." }
+    explain: "The record limits the claim in scope (this survey) and in time (survey day)."
+  - id: A5
+    outcome: O3
+    prompt: "You have a quotation attributed to a book title, with no edition and no location. What is the best next step?"
+    options:
+      - { id: copy, text: "Copy it into the lesson.", why: "An unlocated quotation cannot be checked." }
+      - { id: infer-page, text: "Infer a page number.", why: "An inferred page number is an invented citation." }
+      - { id: find-edition, text: "Find the exact edition and passage, and record the rights.", correct: true }
+      - { id: cover, text: "Choose a prettier cover.", why: "The cover does not identify the text." }
+    explain: "A citation must let another reader find the same words in the same edition."
+  - id: A6
+    outcome: O4
+    prompt: "An archive card says 'A room was listed in 1910.' A student says 'It must have been a classroom.' What is the student's statement?"
+    options:
+      - { id: quote, text: "A quotation.", why: "The card does not contain those words." }
+      - { id: verified, text: "A verified fact from the card.", why: "The card gives a listing date, not a use." }
+      - { id: inference, text: "An inference needing further evidence.", correct: true }
+      - { id: translation, text: "A translation.", why: "Nothing was translated." }
+    explain: "The student added an interpretation the card does not support."
+  - id: A7
+    outcome: calendar
+    prompt: "A fictional tabular calendar year overlaps parts of two civil years. Only the year is given. What can be claimed?"
+    options:
+      - { id: exact-day, text: "The exact day.", why: "A year alone gives no day." }
+      - { id: exact-month, text: "The exact month.", why: "A year alone gives no month." }
+      - { id: interval, text: "A possible civil-year interval under a named model.", correct: true }
+      - { id: no-relation, text: "No calendrical relationship at all.", why: "A model does relate the two calendars, within limits." }
+    explain: "A year-only date converts to an interval, and only under a stated model."
+  - id: A8
+    outcome: calendar
+    prompt: "One dataset says its dates are Julian. Another lists proleptic Gregorian dates. What do you do first?"
+    options:
+      - { id: equivalent, text: "Treat the labels as equivalent.", why: "Julian and Gregorian dates differ by days." }
+      - { id: conventions, text: "Identify the conventions and convert using a tested model.", correct: true }
+      - { id: fixed-month, text: "Add a fixed month arbitrarily.", why: "An arbitrary shift is not a conversion." }
+      - { id: delete, text: "Delete the dates.", why: "The dates are evidence; they need converting, not deleting." }
+    explain: "Name each convention and use a tested model before comparing dates."
+  - id: A9
+    outcome: evidence
+    prompt: "Simulated card: P says Q told P a message. A biography says Q lived during R's lifetime. Does the biography prove Q received this report from R?"
+    options:
+      - { id: yes, text: "Yes.", why: "Living at the same time makes a meeting possible, not proven." }
+      - { id: if-famous, text: "Only if R is famous.", why: "Fame does not establish a particular transmission." }
+      - { id: no-overlap, text: "No: temporal overlap alone does not establish that transmission.", correct: true }
+      - { id: impossible, text: "No relation is possible.", why: "The overlap is real context; it is just not proof." }
+    explain: "This is a point of method about simulated cards, not a grading of any real report."
+  - id: A10
+    outcome: evidence
+    prompt: "Two versions of a simulated report have the same opening but different endings. What is the best record?"
+    options:
+      - { id: merge, text: "Merge them as a single quotation.", why: "Merging invents a text neither version has." }
+      - { id: omit, text: "Omit the variation.", why: "Hiding a variant loses evidence." }
+      - { id: keep-separate, text: "Keep the versions and their locators separate.", correct: true }
+      - { id: longest, text: "Choose the longest as certainly the earliest.", why: "Length does not establish age." }
+    explain: "Variants are kept apart, each with its own locator."
+  - id: A11
+    outcome: research
+    prompt: "Two websites repeat a claim taken from the same dataset. Is that independent confirmation?"
+    options:
+      - { id: definitely, text: "Definitely yes.", why: "Both depend on one dataset." }
+      - { id: not-independent, text: "No: a shared source can show consistency but not independence.", correct: true }
+      - { id: proves-wrong, text: "It proves the claim wrong.", why: "Dependence says nothing about truth either way." }
+      - { id: irrelevant, text: "The source is irrelevant.", why: "The source decides whether the witnesses are independent." }
+    explain: "Repetition from one source is one witness, not two."
+  - id: A12
+    outcome: research
+    prompt: "An identified scan is readable, but no licence for its modern notes is established. Can the required materials automatically be mirrored?"
+    options:
+      - { id: free-read, text: "Yes, because it is free to read.", why: "Free to read is not permission to copy." }
+      - { id: pdf, text: "Yes, if it is a PDF.", why: "The format does not decide the rights." }
+      - { id: verify-rights, text: "No: verify the relevant rights separately.", correct: true }
+      - { id: long, text: "Only if the text is long.", why: "Length does not decide the rights." }
+    explain: "Access and the right to reuse are separate questions."
+  - id: WA1
+    outcome: O3
+    kind: written
+    rubric: r8-source
+    cards: [garden-cat, garden-notes]
+    prompt: "Write one attributed claim supported by the first record, explain what it does not establish, and say how the second record changes the scope or what you would seek next."
+    model: "Garden Catalogue ed. 2 p. 14 records three labelled beds that day; that does not show when the labels were installed. Garden Notes entry 6 suggests labels may have moved, so dated independent photographs or an earlier inventory could clarify."
+  - id: WA2
+    outcome: evidence
+    kind: written
+    rubric: r8-source
+    cards: [trans-p, bio-qr]
+    prompt: "A student claims the biography proves the particular message passed from R to Q. Distinguish the two pieces of evidence, correct the claim, explain the missing evidence and name one next source or check."
+    model: "Card P (practice set 1, card 1) reports that Q told P the message; the biographical note (note 2) places Q and R in one region at one time. The note makes a meeting possible; it does not show that R passed this message to Q, and it does not show the chain is false either. The student's claim should be: 'the note shows Q and R could have met.' A next check is an original transmission witness, with its locator, that names R as Q's source."
+
+  # ---------------- Form B
+  - id: B1
+    outcome: O1
+    prompt: "Given darasa, dars and kharaja, which pair shares a root?"
+    options:
+      - { id: darasa-kharaja, text: "darasa + kharaja", why: "kharaja is built on kh-r-j." }
+      - { id: all-three, text: "all three", why: "kharaja has a different root." }
+      - { id: darasa-dars, text: "darasa + dars", correct: true }
+      - { id: dars-kharaja, text: "dars + kharaja", why: "dars is d-r-s; kharaja is kh-r-j." }
+    explain: "darasa and dars are both built on d-r-s; kharaja is built on kh-r-j."
+  - id: B2
+    outcome: O1
+    prompt: "Given the Arabic root d-r-s, which is the correctly ordered root skeleton?"
+    options:
+      - { id: d-s-r, text: "d-s-r", why: "The last two letters are swapped." }
+      - { id: d-r-s, text: "d-r-s", correct: true }
+      - { id: r-s-d, text: "r-s-d", why: "The letters are rotated." }
+      - { id: s-d-r, text: "s-d-r", why: "The letters are rotated." }
+    explain: "A root is read in order: d, then r, then s."
+  - id: B3
+    outcome: O2
+    prompt: "A practice dictionary lists dars as 'lesson' and darasa as 'studied'. Which inference is justified?"
+    options:
+      - { id: identical, text: "All identical.", why: "The dictionary gives different meanings." }
+      - { id: related-differ, text: "Related root; meaning can differ.", correct: true }
+      - { id: no-relation, text: "No relation.", why: "They share d-r-s." }
+      - { id: length, text: "Choose by spelling length.", why: "Length says nothing about meaning." }
+    explain: "A shared root alone does not make two words synonyms."
+  - id: B4
+    outcome: O3
+    cards: [map-inv]
+    prompt: "The Map Inventory (fictional), version 3, entry 8, says: 'Two maps had dated covers when inspected.' Which claim fits the record?"
+    options:
+      - { id: all-dated, text: "All maps were dated.", why: "The record speaks of two maps." }
+      - { id: added-that-year, text: "The covers were added that year.", why: "The record does not say when covers were added." }
+      - { id: inventory-records-two, text: "The inventory records two maps with dated covers at inspection.", correct: true }
+      - { id: same-maker, text: "Every map had the same maker.", why: "The record says nothing about makers." }
+    explain: "The claim keeps the record's scope (two maps) and time (inspection)."
+  - id: B5
+    outcome: O3
+    prompt: "You have a translated line from an unspecified online copy. What is the best next step?"
+    options:
+      - { id: english, text: "Assume the author wrote in English.", why: "A translation implies an original in another language." }
+      - { id: identify-version, text: "Identify the version, the original locator and the translation's provenance.", correct: true }
+      - { id: search-engine, text: "Cite the search engine.", why: "A search engine is not a source." }
+      - { id: likes, text: "Count the likes.", why: "Popularity is not provenance." }
+    explain: "A translated line needs its original, its locator and its translator."
+  - id: B6
+    outcome: O4
+    prompt: "A card says 'A vessel was catalogued in 1905.' A student says 'It must have been used in a ceremony.' What is the student's statement?"
+    options:
+      - { id: original, text: "Original wording.", why: "The card does not contain those words." }
+      - { id: inference, text: "An inference needing evidence.", correct: true }
+      - { id: manufacture, text: "A verified date of manufacture.", why: "1905 is the cataloguing date, not the making." }
+      - { id: translation, text: "A translation.", why: "Nothing was translated." }
+    explain: "A cataloguing date says nothing about purpose."
+  - id: B7
+    outcome: calendar
+    prompt: "A fictional record gives only a lunar year; a conversion table yields parts of two solar years. What can be claimed?"
+    options:
+      - { id: first-always, text: "Always the first solar year.", why: "Either year is possible." }
+      - { id: second-always, text: "Always the second solar year.", why: "Either year is possible." }
+      - { id: interval, text: "An interval under a specified model.", correct: true }
+      - { id: subtract-epoch, text: "The exact day, found by subtracting the epoch.", why: "A year alone gives no day." }
+    explain: "A year-only date converts to an interval under a stated model."
+  - id: B8
+    outcome: calendar
+    prompt: "A historical source labels a civil date 'old style'; a database uses modern Gregorian dates. What do you do first?"
+    options:
+      - { id: later-year, text: "Choose the later year.", why: "That is a guess, not a conversion." }
+      - { id: same-day, text: "Assume it is the same day.", why: "Old style and new style differ by days." }
+      - { id: conventions, text: "Determine the conventions and model before comparing.", correct: true }
+      - { id: century, text: "Round to the century.", why: "Rounding throws away evidence." }
+    explain: "Conventions and model come before comparison."
+  - id: B9
+    outcome: evidence
+    prompt: "Simulated card: X reports from Y; Y and Z lived in the same city. Does the city establish that Y heard this report from Z?"
+    options:
+      - { id: always, text: "Always.", why: "Sharing a city makes a meeting possible, not proven." }
+      - { id: context-not-proof, text: "No: it supplies contextual evidence, not proof of a particular hearing.", correct: true }
+      - { id: never-met, text: "It shows they never met.", why: "Nothing here shows that." }
+      - { id: authenticity, text: "It proves authenticity.", why: "Context is not authentication." }
+    explain: "A point of method about simulated cards, not a grading of any real report."
+  - id: B10
+    outcome: evidence
+    prompt: "Two simulated source editions give a passage in a different word order. What is the best action?"
+    options:
+      - { id: combine, text: "Combine both and call it an exact quotation.", why: "The combination is in neither edition." }
+      - { id: show-each, text: "Show each version with its locator and explain the difference.", correct: true }
+      - { id: hide, text: "Hide one.", why: "Hiding a variant loses evidence." }
+      - { id: typo, text: "Assume a typo without checking.", why: "That decision needs a check." }
+    explain: "Each version keeps its own locator."
+  - id: B11
+    outcome: research
+    prompt: "Two books reproduce the same identified earlier witness. Can repetition alone count as two independent witnesses?"
+    options:
+      - { id: yes, text: "Yes.", why: "Both depend on one witness." }
+      - { id: no-evidence, text: "No evidence is possible.", why: "The earlier witness is evidence." }
+      - { id: trace, text: "Not necessarily: trace the dependence.", correct: true }
+      - { id: newer, text: "Pick the newer book.", why: "Newer is not more independent." }
+    explain: "Repetition of one witness is still one witness."
+  - id: B12
+    outcome: research
+    prompt: "An old original is in the public domain; its modern translation states no permission to reuse. Can it automatically be hosted?"
+    options:
+      - { id: old, text: "Yes, because the original is old.", why: "The translation has rights of its own." }
+      - { id: educational, text: "Always, if it is educational.", why: "Purpose does not clear rights by itself." }
+      - { id: not-auto, text: "Not automatically: the translation's rights are separate.", correct: true }
+      - { id: anonymous, text: "Only if it is anonymous.", why: "Anonymity does not clear rights." }
+    explain: "Rights to an original and to a translation are separate."
+  - id: WB1
+    outcome: O3
+    kind: written
+    rubric: r8-source
+    cards: [map-inv, map-notes]
+    prompt: "Write one attributed claim supported by the first record, explain what it does not establish, and say how the second record changes the scope or what you would seek next."
+    model: "Map Inventory version 3 entry 8 records two maps with dated covers at inspection; it does not show when the covers were made or dated. Map Notes entry 4 says covers may have been replaced, so a dated earlier inventory or a binder's record could clarify."
+  - id: WB2
+    outcome: evidence
+    kind: written
+    rubric: r8-source
+    cards: [trans-x, bio-yz]
+    prompt: "A student claims the overlapping lifetimes prove the particular message passed from Z to Y. Distinguish the two pieces of evidence, correct the claim, explain the missing evidence and name one next source or check."
+    model: "Card X (practice set 2, card 1) reports that Y passed on the message; the note (note 5) says Y's and Z's lifetimes overlapped. Overlap makes contact possible; it does not show Z gave Y this message, nor that the chain is false. The corrected claim: 'Y and Z could have been in contact.' A next check is an original witness, with its locator, naming Z as Y's source."
+
+  # ---------------- Form C (S5 of the lesson)
+  - id: C1
+    outcome: O1
+    prompt: "Given fataha, fath and jalasa, which pair shares a root?"
+    options:
+      - { id: fataha-fath, text: "fataha + fath", correct: true }
+      - { id: fataha-jalasa, text: "fataha + jalasa", why: "jalasa is built on j-l-s." }
+      - { id: fath-jalasa, text: "fath + jalasa", why: "fath is f-t-h; jalasa is j-l-s." }
+      - { id: all-three, text: "all three", why: "jalasa has a different root." }
+    explain: "fataha and fath are both built on f-t-h; jalasa is built on j-l-s. (Transliteration to be confirmed by a specialist.)"
+  - id: C2
+    outcome: O2
+    prompt: "A practice card glosses fataha as 'opened' and fath as 'opening'. Which statement is justified?"
+    options:
+      - { id: no-guarantee, text: "A shared root does not guarantee an interchangeable translation.", correct: true }
+      - { id: identical, text: "They have identical meanings.", why: "The card gives a verb and a noun with different glosses." }
+      - { id: unrelated, text: "They are unrelated.", why: "They share f-t-h." }
+      - { id: same-english, text: "They must take identical English words.", why: "Form and context decide the translation." }
+    explain: "Related by root, different in form; each needs its own translation in context."
+  - id: C3
+    outcome: O3
+    cards: [lamp-reg]
+    prompt: "The Lamp Register (fictional), v2, item 12, says: 'One lamp had a repaired handle on inspection day.' Which claim fits the record?"
+    options:
+      - { id: register-records, text: "The register records one lamp with a repaired handle on inspection day.", correct: true }
+      - { id: repair-date, text: "The handle was repaired on inspection day.", why: "The record gives the state on that day, not the date of repair." }
+      - { id: repairer, text: "The keeper repaired the handle.", why: "The record does not say who repaired it." }
+      - { id: all-lamps, text: "All the lamps had repaired handles.", why: "The record speaks of one lamp." }
+    explain: "Say what the register records, and no more: not when, and not by whom."
+  - id: C4
+    outcome: O4
+    cards: [repair-note]
+    prompt: "The Repair Note (fictional), v1, item 4, says the handle 'might have been replaced'. What kind of statement is that?"
+    options:
+      - { id: fact-replaced, text: "An established fact that the handle was replaced.", why: "'Might' marks uncertainty." }
+      - { id: uncertain, text: "An interpretation stated with uncertainty.", correct: true }
+      - { id: quotation-original, text: "A quotation from the original maker.", why: "Nothing says who wrote it beyond the note." }
+      - { id: date, text: "A date of replacement.", why: "No date is given." }
+    explain: "A hedged note reports a possibility; record it as uncertain."
+  - id: CW1
+    outcome: O3
+    kind: written
+    rubric: r8-source
+    cards: [lamp-reg, repair-note]
+    prompt: "Write one attributed claim about the Lamp Register, give one limit of what it shows, and name the next evidence you would seek."
+    model: "Lamp Register v2 item 12 records one lamp with a repaired handle on inspection day. It does not say when or by whom the handle was repaired; Repair Note v1 item 4 only says it might have been replaced. A dated repair record or an earlier register entry could settle when the repair happened."
+
+  # ---------------- Form D (delayed). Written by the builder to the reviewer's brief; specialist to confirm.
+  - id: D1
+    outcome: O1
+    prompt: "Given qara'a, qira'a and kharaja, which pair shares a root?"
+    options:
+      - { id: qaraa-qiraa, text: "qara'a + qira'a", correct: true }
+      - { id: qaraa-kharaja, text: "qara'a + kharaja", why: "kharaja is built on kh-r-j." }
+      - { id: qiraa-kharaja, text: "qira'a + kharaja", why: "qira'a is q-r-'; kharaja is kh-r-j." }
+      - { id: all-three, text: "all three", why: "kharaja has a different root." }
+    explain: "qara'a ('he read') and qira'a ('reading') share q-r-' (the last letter is a hamza; spelling to be confirmed by a specialist)."
+  - id: D2
+    outcome: O2
+    prompt: "A practice card glosses qara'a as 'read (he read)' and qira'a as 'reading'. Which statement is justified?"
+    options:
+      - { id: same-word, text: "They are the same word.", why: "One is a verb, the other a noun." }
+      - { id: related-forms, text: "Related by root; different forms need different translations in context.", correct: true }
+      - { id: unrelated, text: "They are unrelated.", why: "They share q-r-'." }
+      - { id: any-english, text: "Any English word with 'read' fits both.", why: "Form and context decide the translation." }
+    explain: "A shared root does not make two forms interchangeable."
+  - id: D3
+    outcome: O3
+    cards: [textile-inv]
+    prompt: "The Textile Inventory (fictional), version 1, entry 3, says: 'One textile had a sewn label when it was counted.' Which claim fits the record?"
+    options:
+      - { id: inventory-records, text: "The inventory records one textile with a sewn label at the count.", correct: true }
+      - { id: maker-label, text: "The maker sewed the label.", why: "The record does not say who sewed it." }
+      - { id: all-labelled, text: "Every textile in the collection was labelled.", why: "The record speaks of one textile." }
+      - { id: label-date, text: "The label was sewn on the day of the count.", why: "The record gives the state at the count, not when it was sewn." }
+    explain: "Keep the record's scope and time."
+  - id: D4
+    outcome: O4
+    cards: [textile-notes]
+    prompt: "Textile Notes (fictional), entry 9, says the label 'may have been added by a later owner'. A student writes 'A later owner added the label.' What has the student done?"
+    options:
+      - { id: quoted, text: "Quoted the note exactly.", why: "The note says 'may have'." }
+      - { id: dropped-hedge, text: "Turned a possibility into a fact.", correct: true }
+      - { id: translated, text: "Translated the note.", why: "Nothing was translated." }
+      - { id: verified, text: "Verified the label's history.", why: "No new evidence was added." }
+    explain: "Dropping 'may have' changes an interpretation into an unsupported fact."
+  - id: D5
+    outcome: calendar
+    prompt: "A fictional register dates an entry by lunar year only. Your conversion table, under a named tabular model, spans two solar years. What do you record?"
+    options:
+      - { id: start-year, text: "The solar year in which the lunar year begins.", why: "The entry could fall in either solar year." }
+      - { id: interval-model, text: "The two-year interval, naming the model used.", correct: true }
+      - { id: middle-day, text: "The middle day of the lunar year.", why: "That invents precision the record lacks." }
+      - { id: nothing, text: "Nothing, because the calendars cannot be related.", why: "A named model does relate them, as an interval." }
+    explain: "Record the interval and the model; never more precision than the source gives."
+  - id: D6
+    outcome: research
+    prompt: "Three articles repeat a figure; each cites the same earlier survey. How many independent witnesses to the figure do you have?"
+    options:
+      - { id: three, text: "Three.", why: "All three depend on the survey." }
+      - { id: four, text: "Four, counting the survey.", why: "The articles add no independent observation." }
+      - { id: one, text: "One, the survey, unless an article reports its own observation.", correct: true }
+      - { id: none, text: "None.", why: "The survey itself is a witness." }
+    explain: "Trace dependence before counting witnesses."
+  - id: DW1
+    outcome: O3
+    kind: written
+    rubric: r8-source
+    cards: [textile-inv, textile-notes]
+    prompt: "Write one attributed claim supported by the Textile Inventory, explain what it does not establish, and say how Textile Notes changes the scope or what you would seek next."
+    model: "Textile Inventory version 1 entry 3 records one textile with a sewn label at the count; it does not show who sewed the label or when. Textile Notes entry 9 says a later owner may have added it, so an earlier inventory or an owner's record that describes the textile could clarify when the label appeared."
