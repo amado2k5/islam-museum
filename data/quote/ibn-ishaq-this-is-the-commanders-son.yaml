@@ -1,0 +1,66 @@
+id: quote/ibn-ishaq-this-is-the-commanders-son
+class: quote
+label:
+  ar: "نعم، هذا ابن أمير المؤمنين"
+  en: "Yes, this is the son of the Commander of the Faithful."
+  ur: "ہاں، یہ امیر المومنین کا بیٹا ہے۔"
+  fr: "Oui, c'est le fils du commandeur des croyants."
+  es: "Sí, este es el hijo del Comandante de los Creyentes."
+  tr: "Evet, bu, emîrü'l-mü'minînin oğludur."
+  id: "Ya, ini putra Amirul Mukminin."
+summary:
+  ar: "سأله الخليفة العباسي أيعرف الغلام الذي بين يديه فأجاب بهذا، ثم أمره أن يصنف له كتابا منذ خلق آدم إلى يومه، وهو أصل تاريخه المشهور."
+  en: "The Abbasid caliph asked if he recognized the boy before him and he answered thus; the caliph then commissioned a book from Adam to his own day, the seed of his famous history."
+  ur: "عباسی خلیفہ نے پوچھا کہ کیا وہ سامنے کھڑے لڑکے کو پہچانتے ہیں تو انہوں نے یہ جواب دیا؛ پھر خلیفہ نے حکم دیا کہ آدم سے اپنے زمانے تک ایک کتاب تصنیف کریں، جو ان کی مشہور تاریخ کی بنیاد بنا۔"
+  fr: "Le calife abbasside lui demanda s'il reconnaissait l'enfant devant lui et il répondit ainsi ; le calife commanda alors un livre allant d'Adam à son époque, germe de sa célèbre histoire."
+  es: "El califa abasí le preguntó si reconocía al muchacho que tenía delante y así respondió; el califa le encargó entonces un libro desde Adán hasta su tiempo, germen de su célebre historia."
+  tr: "Abbasi halifesi önündeki çocuğu tanıyıp tanımadığını sordu, o da böyle cevap verdi; halife ona Âdem'den kendi gününe kadar bir kitap telif etmesini emretti; bu, ünlü tarihinin çekirdeğidir."
+  id: "Khalifah Abbasiyah bertanya apakah ia mengenali anak di hadapannya dan ia menjawab demikian; khalifah lalu memerintahkan kitab dari Adam hingga zamannya, cikal bakal sejarahnya yang termasyhur."
+text:
+  original:
+    lang: ar
+    text: "نعم، هذا ابن أمير المؤمنين"
+  translations:
+    en:
+      text: "Yes, this is the son of the Commander of the Faithful."
+      license: AI-GENERATED
+    ur:
+      text: "ہاں، یہ امیر المومنین کا بیٹا ہے۔"
+      license: AI-GENERATED
+    fr:
+      text: "Oui, c'est le fils du commandeur des croyants."
+      license: AI-GENERATED
+    es:
+      text: "Sí, este es el hijo del Comandante de los Creyentes."
+      license: AI-GENERATED
+    tr:
+      text: "Evet, bu, emîrü'l-mü'minînin oğludur."
+      license: AI-GENERATED
+    id:
+      text: "Ya, ini putra Amirul Mukminin."
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-ishaq
+  standing: traditional
+  confidence: medium
+  rank: 10
+  sources:
+  - source/tarikh-baghdad-khatib-gharb
+delivery:
+  mode: spoken
+attestations:
+- source: source/tarikh-baghdad-khatib-gharb
+  work: work/tarikh-baghdad-khatib
+  locator: "Tarikh Baghdad, vol. 2 printed p. 16 (OpenITI PageV02P016)"
+  form: verbatim
+  excerpt: "فقال له: أتعرف هذا يابن إسحاق؟ قال: نعم، هذا ابن أمير المؤمنين"
+sources:
+- source/tarikh-baghdad-khatib-gharb
+provenance:
+  layer: own-research
+  source: "source/tarikh-baghdad-khatib-gharb — Tarikh Baghdad, vol. 2 printed p. 16 (OpenITI PageV02P016), Tarikh Baghdad of al-Khatib al-Baghdadi, OpenITI text (Shamela 736) checked against the local harvest"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-ishaq-2026-12-08
+status:
+  review: draft
