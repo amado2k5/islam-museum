@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Hodow (1694, the Polish stand against the Tatar-Ottoman raid), Nigoiti (1854, the Caucasus front of the Crimean War), Dujaila (1916, the Ottoman repulse of the Kut relief) and Achir (1016, the Zirid defeat of the Zenata coalition).
 - Four event pages: Trembowla (1675, the Polish repulse of the Ottomans), Shamkir (1826, the Russian victory over the Qajar army), Teleti (1522, the Safavid victory over Kartli) and Gallabat (1889, the Ethiopian assault on the Mahdists).
 - Four event pages: Nablus (1918, the city's fall in the Megiddo campaign), Garisi (1556, the Georgian victory over an Ottoman force), Kerh (1516, Selim I's war with the Safavids) and Oujda (1359, of the Marinid-Zayyanid wars).
 - Four event pages: the siege of Merv (1221, Tolui's destruction of the city), Amroha (1305, the Delhi Sultanate over the Mongols), the capture of Aleppo (1516, after Marj Dabiq) and Balkh (900, the Samanids over the Saffarids). Amroha cites Wikidata because the record's listed Ibn al-Athir predates it.
