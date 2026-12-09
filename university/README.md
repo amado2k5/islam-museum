@@ -27,6 +27,7 @@ npm run build          # preview: dist/ with drafts labelled and not indexed
 npm run build:release  # only reviewed content; exits 2 while nothing is approved
 npm run serve          # http://127.0.0.1:4321/
 npm run coverage       # writes docs/coverage.md and docs/coverage.json
+npm run registry       # evidence registry: every packet's schema, graph and what blocks eligibility (registry/README.md)
 node tools/check-course.mjs ISL101
 node tools/check-lesson.mjs ISL101 01-01
 node tools/passage.mjs quran 2:131      # look up text before citing it
@@ -55,6 +56,7 @@ src/
   styles/app.css
   i18n/<lang>.yaml   interface text in seven languages
   content/           long-form pages
+registry/            evidence packets per lesson: works, editions, locators, rights, claims, reviews (registry/README.md)
 tools/               checkers, the static generator, the local server
 hosting/             the holding page now on the host, and how the host is set up
 test/
