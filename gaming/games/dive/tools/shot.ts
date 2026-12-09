@@ -107,6 +107,15 @@ for (const part of opt("pose", "").split(";").filter(Boolean)) {
   if (!name || [x, y, z, yaw, pitch].some((n) => n === undefined || Number.isNaN(n))) throw new Error(`--pose wants name=x,y,z,yaw,pitch, got ${part}`);
   VIEWS[name] = { x: x!, y: y!, z: z!, yaw: yaw!, pitch: pitch! };
 }
+// --swim "name=forward,sideways,up,seconds[,fast];..." has the diver kick from that viewpoint for so long before the
+// picture is taken: where the diver came to is written beside the view as `swam` (a check that the world is solid)
+const swims: Record<string, { f: number; s: number; u: number; seconds: number; fast: boolean }> = {};
+for (const part of opt("swim", "").split(";").filter(Boolean)) {
+  const [name, numbers] = part.split("=");
+  const [f, s, u, seconds, fast] = (numbers ?? "").split(",");
+  if (!name || [f, s, u, seconds].some((n) => n === undefined || Number.isNaN(Number(n)))) throw new Error(`--swim wants name=forward,sideways,up,seconds[,fast], got ${part}`);
+  swims[name] = { f: Number(f), s: Number(s), u: Number(u), seconds: Number(seconds), fast: fast === "fast" };
+}
 const only = opt("only", "").split(",").filter(Boolean);
 const names = only.length ? only : Object.keys(VIEWS);
 // --seq 8:250 after each still lets the sea run and takes that many more pictures, that many milliseconds apart:
@@ -158,9 +167,12 @@ for (const name of names) {
     d.freeze(time as number);
     return d.setPose(p);
   }, [{ x: v.x, y: v.y, z: v.z, yaw: v.yaw * deg, pitch: v.pitch * deg, ...(v.above !== undefined ? { above: v.above } : {}) }, v.t ?? t] as const);
+  const swim = swims[name];
+  const swam = swim ? await page.evaluate((k) => (window as unknown as { __DV__: { swim(kick: unknown, seconds: number): unknown } }).__DV__.swim({ f: k.f, s: k.s, u: k.u, fast: k.fast }, k.seconds), swim) : undefined;
   await page.waitForTimeout(900);
   await page.locator("#sea").screenshot({ path: resolve(out, `${name}.png`) });
   report[name] = await page.evaluate(() => (window as unknown as { __DV__: Hook }).__DV__.info());
+  if (swam) (report[name] as Record<string, unknown>).swam = swam;
   if (seqCount || measure) {
     await page.evaluate(() => (window as unknown as { __DV__: Hook }).__DV__.freeze(null));
     for (let i = 1; i <= (seqCount ?? 0); i++) {

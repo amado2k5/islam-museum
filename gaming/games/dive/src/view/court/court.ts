@@ -16,6 +16,7 @@ import * as THREE from "three/webgpu";
 import { abs, attribute, cameraViewMatrix, cross, dot, float, length, max, min, mix, mx_fractal_noise_float, mx_noise_float, normalWorld, normalize, positionWorld, sin, smoothstep, step, texture, vec2, vec3 } from "three/tsl";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import type { Terrain } from "../../data/terrain";
+import type { Solid } from "../../ui/diver";
 import { bumped } from "../floor";
 import type { Medium } from "../optics";
 import type { Media, Pair } from "../media";
@@ -562,11 +563,46 @@ function starPlan(radius: number): THREE.Vector2[] {
 
 // ---------------------------------------------------------------------------------------------------------------
 
-export interface CourtSolid {
-  x: number;
-  y: number;
-  z: number;
-  r: number;
+/**
+ * A wall's outline (in elevation) as upright blocks, for whoever must not pass through it: rows of `cell` metres,
+ * and in each row the stretches of masonry, each as [from, to, low, high]. An arch or a doorway cut into the
+ * outline is open in the blocks too; a broken top is broken.
+ */
+export function blocksOf(outline: readonly (readonly [number, number])[], cell = 0.3): [number, number, number, number][] {
+  let x0 = 1e9;
+  let x1 = -1e9;
+  let y0 = 1e9;
+  let y1 = -1e9;
+  for (const [x, y] of outline) {
+    x0 = Math.min(x0, x);
+    x1 = Math.max(x1, x);
+    y0 = Math.min(y0, y);
+    y1 = Math.max(y1, y);
+  }
+  const inside = (x: number, y: number): boolean => {
+    let odd = false;
+    for (let i = 0, j = outline.length - 1; i < outline.length; j = i++) {
+      const [ax, ay] = outline[i]!;
+      const [bx, by] = outline[j]!;
+      if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) odd = !odd;
+    }
+    return odd;
+  };
+  const out: [number, number, number, number][] = [];
+  const cols = Math.ceil((x1 - x0) / cell);
+  for (let low = y0; low < y1 - 1e-6; low += cell) {
+    const y = low + cell / 2;
+    let from = -1;
+    for (let i = 0; i <= cols; i++) {
+      const solid = i < cols && inside(x0 + (i + 0.5) * cell, y);
+      if (solid && from < 0) from = i;
+      if (!solid && from >= 0) {
+        out.push([x0 + from * cell, Math.min(x1, x0 + i * cell), low, Math.min(y1, low + cell)]);
+        from = -1;
+      }
+    }
+  }
+  return out;
 }
 
 export class Court {
@@ -576,6 +612,8 @@ export class Court {
   triangles = 0;
   /** the instrument that stands in the court, when the court has one */
   astrolabe?: Astrolabe;
+  /** the standing masonry, as the court was built (before it is turned half round into the world) */
+  private readonly hard: Solid[] = [];
 
   private constructor(readonly x: number, readonly z: number, floor: number) {
     this.floor = floor;
@@ -640,6 +678,13 @@ export class Court {
     // three small windows high in the carved plaster, where the light of the rooms behind once came through
     const windows = [-3.5, 3.5, 6.0].map((wx): [number, number][] => [[wx - 0.3, 2.25], [wx + 0.3, 2.25], ...archLine(wx - 0.3, wx + 0.3, 2.9, 0.12, 5).reverse()]);
     add(slab(wall, WALL_Z, WALL_T, windows), wallMaterial(looks, y0, DADO, PANEL, undefined, [0, 1]), "far-wall");
+    const hard = court.hard;
+    const upright = (x0: number, x1: number, low: number, top: number, z0: number, z1: number): void => {
+      hard.push({ x: (x0 + x1) / 2, y: (low + top) / 2, z: (z0 + z1) / 2, rx: (x1 - x0) / 2, ry: (top - low) / 2, rz: (z1 - z0) / 2, box: true });
+    };
+    for (const [a, b2, low, top] of blocksOf(wall)) upright(a, b2, low, top, WALL_Z, WALL_Z + WALL_T);
+    // (the cornice oversails the wall's inner face by degrees: half its reach is kept solid)
+    upright(-5.0, HALF_W, WALL_H - 0.6, WALL_H, WALL_Z - 0.32, WALL_Z);
     const cornice = corniceMaterial(looks, y0);
     add(muqarnas(HALF_W + 5.0, 3, 0.21, 0.88 / 3, 0.2).translate(-5.0, WALL_H - 0.88, WALL_Z), cornice, "far-cornice");
 
@@ -649,6 +694,7 @@ export class Court {
       const outline: [number, number][] = [[north, -0.1], [WALL_Z, -0.1], ...ragged(WALL_Z, north, side < 0 ? 1.75 : 2.3, seed + 9 + side)];
       const g = slab(outline, 0, 0.5).rotateY(-Math.PI / 2).translate(side > 0 ? HALF_W + 0.5 : -HALF_W, 0, 0);
       add(g, wallMaterial(looks, y0, DADO, undefined, undefined, [side, 0]), side < 0 ? "west-wall" : "east-wall");
+      for (const [a, b2, low, top] of blocksOf(outline)) upright(side > 0 ? HALF_W : -HALF_W - 0.5, side > 0 ? HALF_W + 0.5 : -HALF_W, low, top, a, b2);
     }
 
     // ---- the portico: columns, and over them the arcade under its pierced plaster. The east bay is down.
@@ -667,6 +713,14 @@ export class Court {
     // east of the last column the springing of the fallen arch still juts out; above it the wall is broken back
     arcade.push([east, IMPOST_Y], [east + 0.45, IMPOST_Y + 0.3], ...stair(east + 0.45, IMPOST_Y + 0.3, east - 0.7, ARCADE_TOP, seed + 21), [west, ARCADE_TOP]);
     add(slab(arcade, PORTICO_Z - PORTICO_T / 2, PORTICO_T), wallMaterial(looks, y0, 0, [3.05, PIERCED[1]], PIERCED), "arcade");
+    for (const [a, b2, low, top] of blocksOf(arcade)) upright(a, b2, low, top, PORTICO_Z - PORTICO_T / 2, PORTICO_Z + PORTICO_T / 2);
+    // the columns: the shaft, and the capital that carries the springing
+    for (const cx of COLUMNS) {
+      upright(cx - 0.12, cx + 0.12, 0, 2.2, PORTICO_Z - 0.12, PORTICO_Z + 0.12);
+      upright(cx - 0.2, cx + 0.2, 2.2, IMPOST_Y, PORTICO_Z - 0.2, PORTICO_Z + 0.2);
+    }
+    // the bowl of the basin on its stem
+    hard.push({ x: 0, y: 0.3, z: 0, rx: 0.14, ry: 0.34, rz: 0.14 }, { x: 0, y: 0.72, z: 0, rx: 0.6, ry: 0.15, rz: 0.6 });
     add(muqarnas(east - 0.7 - west, 2, 0.19, 0.27, 0.17).translate(west, ARCADE_TOP - 0.54, PORTICO_Z - PORTICO_T / 2), cornice, "arcade-cornice");
 
     // ---- what fell: blocks of the east bay on the paving and over the platform's edge
@@ -708,6 +762,8 @@ export class Court {
     astrolabe.group.position.set(0, 0.83 + 0.5 - 0.03, 0);
     stand.add(astrolabe.group);
     court.group.add(stand);
+    // the stand, and the instrument on it: a thin disc, so that a diver can come to an arm's length of its face
+    hard.push({ x: ASTROLABE[0], y: 0.42, z: ASTROLABE[1], rx: 0.33, ry: 0.42, rz: 0.33 }, { x: ASTROLABE[0], y: 1.3, z: ASTROLABE[1], rx: 0.5, ry: 0.5, rz: 0.06, yaw: stand.rotation.y });
     court.astrolabe = astrolabe;
     court.triangles += astrolabe.triangles;
     return court;
@@ -734,17 +790,23 @@ export class Court {
     this.astrolabe?.update(time, eye);
   }
 
-  /** Where a diver cannot pass: balls that hold the standing masonry, in the world. */
-  solids(): CourtSolid[] {
-    const out: CourtSolid[] = [];
-    const y = this.floor;
-    for (const cx of COLUMNS) for (let h = 0.2; h < 3; h += 0.5) out.push({ x: this.x - cx, y: y + h, z: this.z - PORTICO_Z, r: 0.26 });
-    for (let x = -HALF_W; x <= HALF_W; x += 0.6) {
-      if (Math.abs(x) < 1.0) continue;
-      for (let h = 0.3; h < WALL_H; h += 0.6) out.push({ x: this.x - x, y: y + h, z: this.z - WALL_Z - WALL_T / 2, r: 0.5 });
+  /** Where a diver cannot pass: the standing masonry, in the world. */
+  solids(): Solid[] {
+    // (the court is turned half round: what was built at x stands at −x; a block or a disc turned half round is itself)
+    return this.hard.map((h) => ({ ...h, x: this.x - h.x, y: this.floor + h.y, z: this.z - h.z }));
+  }
+
+  /** The height of what the court gives a diver to swim over (its paving, its steps), or nothing outside it. */
+  floorAt(x: number, z: number): number | null {
+    const lx = this.x - x;
+    const lz = this.z - z;
+    if (Math.abs(lx) <= HALF_W + 0.5 && Math.abs(lz) <= HALF_D + 0.5) return this.floor;
+    // the four steps down toward the north
+    for (let k = 0; k < 4; k++) {
+      const far = -HALF_D - 0.71 - k * 0.42;
+      if (Math.abs(lx) <= 3.5 + k * 0.45 && lz <= far + 0.21 && lz > far - 0.21) return this.floor - 0.06 - k * 0.2;
     }
-    out.push({ x: this.x - ASTROLABE[0], y: y + 0.45, z: this.z - ASTROLABE[1], r: 0.45 }, { x: this.x - ASTROLABE[0], y: y + 1.3, z: this.z - ASTROLABE[1], r: 0.5 });
-    return out;
+    return null;
   }
 
   /**

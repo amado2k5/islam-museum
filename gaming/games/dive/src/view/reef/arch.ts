@@ -10,6 +10,7 @@
 // Where it stands is found, not told: the lowest line of the groove nearest the place asked for.
 import * as THREE from "three/webgpu";
 import type { Terrain } from "../../data/terrain";
+import type { Solid } from "../../ui/diver";
 import type { Pair } from "../media";
 import { fbm3 } from "./forms";
 import { builtRockMaterial, seeded } from "./rocks";
@@ -42,6 +43,7 @@ export class Arch {
   /** the underside of the higher span */
   ceiling = 0;
   private readonly feet: Footing[] = [];
+  private readonly hard: Solid[] = [];
 
   /** `near` is a place on the fore-reef: the passage is built over the groove nearest to it. */
   static create(terrain: Terrain, stone: Pair, seed: number, near: { x: number; z: number }): Arch {
@@ -84,6 +86,7 @@ export class Arch {
       mesh.castShadow = mesh.receiveShadow = true;
       arch.group.add(mesh);
       arch.triangles += made.geometry.index!.count / 3;
+      arch.hard.push(...made.balls);
       arch.ceiling = Math.max(arch.ceiling === 0 ? -1e9 : arch.ceiling, made.under);
       // what may grow on it: the open top carries corals as a reef head does; the underside carries small things
       const p = made.geometry.getAttribute("position");
@@ -110,6 +113,11 @@ export class Arch {
     return this.feet;
   }
 
+  /** Where a diver cannot pass: the rock of the spans. */
+  solids(): readonly Solid[] {
+    return this.hard;
+  }
+
   /** True where a rock of the reef would stand in the passage or under a span. */
   inWay(x: number, z: number, r: number): boolean {
     const rx = x - this.at.x;
@@ -126,7 +134,7 @@ export class Arch {
 }
 
 /** One span: a rib of rock across the groove at (cx, cz), `long` metres of it along the groove. */
-function span(terrain: Terrain, seed: number, cx: number, cz: number, dx: number, dz: number, long: number, rise: number, lean: number): { geometry: THREE.BufferGeometry; under: number } {
+function span(terrain: Terrain, seed: number, cx: number, cz: number, dx: number, dz: number, long: number, rise: number, lean: number): { geometry: THREE.BufferGeometry; under: number; balls: Solid[] } {
   // across the groove, to the diver's left going down it
   const px = dz;
   const pz = -dx;
@@ -215,7 +223,17 @@ function span(terrain: Terrain, seed: number, cx: number, cz: number, dx: number
   weld(geometry, NU, NV);
   geometry.computeBoundingSphere();
   geometry.computeBoundingBox();
-  return { geometry, under };
+  // What a diver cannot swim through: balls strung through the rock as it was finally shaped. Each lies midway
+  // between a place on the span's outer side and the place under it on its inner side, and fills the rock between.
+  const balls: Solid[] = [];
+  for (let j = 2; j <= NV - 2; j += 3)
+    for (let i = 4; i < NU / 2; i += 5) {
+      const a = j * (NU + 1) + i;
+      const b = j * (NU + 1) + (NU - i);
+      const r = Math.hypot(p.getX(a) - p.getX(b), p.getY(a) - p.getY(b), p.getZ(a) - p.getZ(b)) / 2;
+      if (r > 0.1) balls.push({ x: (p.getX(a) + p.getX(b)) / 2, y: (p.getY(a) + p.getY(b)) / 2, z: (p.getZ(a) + p.getZ(b)) / 2, rx: r, ry: r, rz: r });
+    }
+  return { geometry, under, balls };
 }
 
 /** The seam where the ring closes carries the same normal on both of its copies, so no line of light shows on it. */

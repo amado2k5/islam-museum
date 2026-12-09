@@ -5,12 +5,18 @@
 // the reef is its ground alone, which is the fallback and is reported as such.
 import * as THREE from "three/webgpu";
 import type { Terrain } from "../../data/terrain";
+import type { Solid } from "../../ui/diver";
 import type { Media } from "../media";
 import type { Medium } from "../optics";
 import { Arch } from "./arch";
 import { type CoralContext, coralSet, coralsOfCell, samplesOf } from "./corals";
 import { ROCK_CELL, type RockContext, type RockPlacing, rockMaterial, rockSet, rocksOfCell } from "./rocks";
 import { Scatter } from "./scatter";
+
+const POSITION = new THREE.Vector3();
+const SCALE = new THREE.Vector3();
+const TURN = new THREE.Quaternion();
+const EULER = new THREE.Euler();
 
 export interface Clearing {
   x: number;
@@ -42,6 +48,9 @@ export class Reef {
   private ctx?: RockContext;
   private coralCtx?: CoralContext;
   private readonly placed = new Map<string, RockPlacing[]>();
+  private readonly hard = new WeakMap<RockPlacing, Solid | null>();
+  /** the models that lie on the ground and are swum over, not round */
+  private readonly loose = new Set<number>();
   private at = new THREE.Vector2(1e9, 1e9);
   private species: string[] = [];
   arch?: Arch;
@@ -67,6 +76,7 @@ export class Reef {
     }
     const keepClear = (x: number, z: number, r: number) => options.clearings.some((c) => Math.hypot(c.x - x, c.z - z) < c.r + r) || (arch?.inWay(x, z, r) ?? false);
     reef.ctx = { terrain, seed, set, keepClear, bommies: options.bommies };
+    for (const i of [...set.by.stones, ...set.by.apron]) reef.loose.add(i);
     reef.rocks = new Scatter(
       models.map((m) => ({ name: `rock:${m.id}`, lods: m.lods, material: rockMaterial(m, stone), capacity: [8, 40, 240], near: [2.1, 7.5, 42], shadow: [true, true, true] })),
       options.rockReach,
@@ -91,6 +101,34 @@ export class Reef {
   /** True when the reef has its rock: the intended picture and not the fallback. */
   get built(): boolean {
     return !!this.rocks;
+  }
+
+  /**
+   * What a diver cannot swim through near a place: each standing rock as the rounded body that fills its scan,
+   * turned as the rock is turned, and the spans of the passage. (Loose stones and the aprons of rubble are ground.)
+   */
+  solids(x: number, y: number, z: number, r: number, out: Solid[]): void {
+    const set = this.ctx?.set;
+    if (set) {
+      for (const cell of this.placed.values())
+        for (const p of cell) {
+          if (Math.hypot(p.item.x - x, p.item.z - z) > r + p.wide * 0.75) continue;
+          let solid = this.hard.get(p);
+          if (solid === undefined) {
+            solid = null;
+            if (!this.loose.has(p.model)) {
+              const shape = set.shapes[p.model]!;
+              p.matrix.decompose(POSITION, TURN, SCALE);
+              const tall = shape.size.y * SCALE.y;
+              const yaw = EULER.setFromQuaternion(TURN, "YXZ").y;
+              if (tall > 0.5) solid = { x: p.item.x, y: p.top - tall / 2, z: p.item.z, rx: (shape.size.x * SCALE.x) / 2, ry: tall / 2, rz: (shape.size.z * SCALE.z) / 2, yaw };
+            }
+            this.hard.set(p, solid);
+          }
+          if (solid) out.push(solid);
+        }
+    }
+    if (this.arch) for (const s of this.arch.solids()) if (Math.abs(s.x - x) < r + s.rx && Math.abs(s.y - y) < r + s.ry && Math.abs(s.z - z) < r + s.rz) out.push(s);
   }
 
   /** Every rock standing within a distance of a point, for whoever must not swim through them or lives on them. */

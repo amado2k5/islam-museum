@@ -11,6 +11,7 @@ import ur from "../i18n/ur.json";
 import { Store } from "./data/store";
 import { Terrain } from "./data/terrain";
 import { ECOS, LANGS, type Chunk, type Lang, type WorldIndex, type WorldManifest } from "./data/types";
+import { Diver, type Kick, type Solid, type Waters } from "./ui/diver";
 import { Plaques, type Strings } from "./ui/plaques";
 import { Sound } from "./ui/sound";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
@@ -30,6 +31,8 @@ interface Hook {
   setPose(p: Partial<Pose> & { above?: number }): Promise<void> | void;
   freeze(t: number | null): void;
   frame(): void;
+  /** for checks: kick for so many seconds, in steps of a sixtieth, and say where the diver came to */
+  swim?(kick: Partial<Kick>, seconds: number): { x: number; y: number; z: number; speed: number; floor: number };
   info(): unknown;
 }
 declare global {
@@ -173,6 +176,8 @@ async function start(): Promise<void> {
     }
   });
   addEventListener("keyup", (e: KeyboardEvent) => keys.delete(e.code));
+  // (a key held when the window loses the keyboard is never seen to rise)
+  addEventListener("blur", () => keys.clear());
   let drag: { x: number; y: number } | null = null;
   canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY }; canvas.setPointerCapture(e.pointerId); });
   canvas.addEventListener("pointerup", () => (drag = null));
@@ -183,16 +188,29 @@ async function start(): Promise<void> {
     drag = { x: e.clientX, y: e.clientY };
   });
   addEventListener("resize", () => stage.resize());
+  // The diver is a body in the water (ui/diver.ts): it gathers speed and glides, and the seabed, the rock of the
+  // reef, the masonry of the court and the spans of the passage are solid to it.
+  const diver = new Diver();
+  const masonry = court?.solids() ?? [];
+  const close: Solid[] = [];
+  const waters: Waters = {
+    floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9),
+    solids: () => close,
+  };
+  const move = (kick: Kick, dt: number) => {
+    if (kick.f === 0 && kick.s === 0 && kick.u === 0 && diver.speed === 0) return;
+    // what stands within reach of this step (a diver under tow covers well under a metre in one)
+    close.length = 0;
+    const reach = 2.5;
+    for (const m of masonry) if (Math.abs(m.x - pose.x) < reach + m.rx + m.rz && Math.abs(m.y - pose.y) < reach + m.ry && Math.abs(m.z - pose.z) < reach + m.rx + m.rz) close.push(m);
+    reef.solids(pose.x, pose.y, pose.z, reach, close);
+    diver.step(pose, kick, dt, waters);
+  };
   const step = (dt: number) => {
     const f = (keys.has("KeyW") || keys.has("ArrowUp") ? 1 : 0) - (keys.has("KeyS") || keys.has("ArrowDown") ? 1 : 0);
     const s = (keys.has("KeyD") || keys.has("ArrowRight") ? 1 : 0) - (keys.has("KeyA") || keys.has("ArrowLeft") ? 1 : 0);
     const u = (keys.has("Space") || keys.has("KeyE") ? 1 : 0) - (keys.has("KeyC") || keys.has("KeyQ") ? 1 : 0);
-    const v = (keys.has("ShiftLeft") ? 22 : 7) * dt;
-    const cp = Math.cos(pose.pitch);
-    pose.x += (Math.sin(pose.yaw) * cp * f + Math.cos(pose.yaw) * s) * v;
-    pose.z += (-Math.cos(pose.yaw) * cp * f + Math.sin(pose.yaw) * s) * v;
-    pose.y += (Math.sin(pose.pitch) * f + u) * v;
-    pose.y = Math.max(stage.floorAt(pose.x, pose.z) + 1.2, Math.min(3, pose.y));
+    move({ f, s, u, fast: keys.has("ShiftLeft") || keys.has("ShiftRight") }, dt);
   };
   const frame = (now: number) => {
     const dt = Math.min(0.1, (now - last) / 1000);
@@ -221,6 +239,7 @@ async function start(): Promise<void> {
     stage,
     setPose: (p) => {
       Object.assign(pose, p);
+      diver.rest();
       // `above`: metres over the sea surface as it stands at this moment, instead of a height on the map
       const above = (p as { above?: number }).above;
       if (above !== undefined) { stage.time = frozen ?? stage.time; pose.y = stage.surfaceAt(pose.x, pose.z).y + above; }
@@ -235,6 +254,12 @@ async function start(): Promise<void> {
       last = performance.now();
     },
     frame: () => frame(performance.now()),
+    swim: (kick, seconds) => {
+      for (let t = 0; t < seconds - 1e-9; t += 1 / 60) move({ f: 0, s: 0, u: 0, fast: false, ...kick }, 1 / 60);
+      stage.setPose(pose);
+      place();
+      return { x: pose.x, y: pose.y, z: pose.z, speed: diver.speed, floor: waters.floor(pose.x, pose.z) };
+    },
     info: () => ({ ...stage.info(), lang, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   stage.renderer.setAnimationLoop((now: number) => {
