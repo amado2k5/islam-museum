@@ -2,7 +2,7 @@
 
 Written on 9 December 2026 by the agent that builds DIVE (Claude Code, model `claude-fable-5-2`), for the founder's requirement of that day as the second outside review wrote it down (finding E02a, `review-2026-12-09-chatgpt.md`): keep a flagship level, adapt the picture to each visitor's hardware, and do not hold a capable machine to the limits of a weak one.
 
-**Where it stands.** The levels, Auto, the card of settings and the local diagnostics are built and tested. Every number in this record was measured on one machine, a MacBook Pro with an M4 Max, while other work ran on it (the load is written beside each number). **No other device has run DIVE**: not a Windows or Linux machine, not an integrated graphics chip, not a phone or tablet, not a browser other than Chrome. What Auto does on those is what its rules say and what its tests check with a simulated screen; it has not been seen there. Nothing is live, and nothing in this record is the founder's approval.
+**Where it stands.** The levels, Auto, the card of settings and the local diagnostics are built and tested. Every number in this record was measured on one machine, a MacBook Pro with an M4 Max, while other work ran on it (the load is written beside each number). Later the same day the builder found where most of a frame's time on the page's thread was going and put it right; sections 6 and 7 are of the code before that, and section 9 has what changed. **No other device has run DIVE**: not a Windows or Linux machine, not an integrated graphics chip, not a phone or tablet, not a browser other than Chrome. What Auto does on those is what its rules say and what its tests check with a simulated screen; it has not been seen there. Nothing is live, and nothing in this record is the founder's approval.
 
 ## 1. One sea, five levels
 
@@ -104,6 +104,8 @@ If the page is started twice in a row and never reaches a steady picture (the ta
 The page's test hook gives the same to the tools: `__DV__.graphics()` (level, reason, levers, the governor's state and every move it made), `__DV__.census()` (what stands in the sea to be drawn, counted by what it is), `__DV__.pace()` (frame times and what each long frame was spent on).
 
 ## 6. What was measured, on one machine
+
+*The frame times in this section are of the code as Package A was merged. A change made later the same day shortened the page's own work in every frame; section 9 has the frame times after it. What each level fetches, draws and plants is as written here.*
 
 Everything here was measured on 9 December 2026 on one machine: a MacBook Pro with an Apple M4 Max (16 threads, 128 GB of memory, of which the browser tells a page "32"), with a screen that shows 120 frames a second, in Chrome, WebGPU over Metal. The machine was never quiet. Other sessions' work ran on it throughout, and each report carries the machine's load averages at its start and end (for the run of the five levels, 4.4, 5.3, 6.6 before and 4.1, 4.9, 5.8 after, the quietest it was all day); a figure taken beside other work is a figure of that work too, so read differences of a few frames a second as nothing. The page was served by the development server (code not bundled, files from the same machine), so the seconds to the first picture are not a release's and not a visitor's. **No other machine, no other browser and no hand-held device has run any of this.**
 
@@ -227,10 +229,73 @@ DIVE is written for WebGPU. In a browser that has none, or only a software stand
 
 In the order the builder would take them:
 
-1. **A coarser far coral.** In every view measured, coral at its coarsest shape is the largest single weight in the sea (section 6), and no lever of the governor lightens it enough to matter on the one machine measured. The pack has four shapes of each coral; a fifth, coarser, for what is far, would be made by the pack's own script and uploaded with it. It is a change to the media pack, so it goes with the founder's upload and not before it.
+1. **A coarser far coral.** In every view measured, coral at its coarsest shape is the largest single weight in the sea (section 6), and since the change of section 9 it is shown, not inferred, that the graphics chip and the count of triangles are what hold High, Ultra and Extreme on the one machine measured. The pack has four shapes of each coral; a fifth, coarser, for what is far, would be made by the pack's own script and uploaded with it. It is a change to the media pack, so it goes with the founder's upload and not before it.
 2. **The coral's photographs at 1,024 pixels**, so that Balanced and Low need not fetch them at 2,048. The same pack change.
-3. **A signal the screen does not round.** A page sees only whole ticks of the screen, so a frame's cost is known to the governor only as two ticks, or three. Where the browser gives the graphics chip's own timing it should be read as well, so that Auto can tell a sea that is just too heavy from one far too heavy, and can give a rung back without a trial.
+3. **The graphics chip's own time, and a signal the screen does not round.** Section 9 accounts for the page's thread; what the chip takes for a frame is still known only by what is left over. A page sees only whole ticks of the screen, so a frame's cost is known to the governor only as two ticks, or three. Where the browser gives the graphics chip's own timing it should be read as well, so that Auto can tell a sea that is just too heavy from one far too heavy, and can give a rung back without a trial.
 4. **Other machines.** Everything in section 6 is one MacBook Pro. A Windows machine with a separate graphics card, one with a graphics chip in its processor, an older laptop, a tablet and a phone are owed, with the same tool and the same route. The builder has none of them; they are the founder's to arrange.
 5. **A browser without WebGPU**, opened for real.
 6. **What Extreme does not have** (section 1): ambient occlusion, and whatever finer media the founder allows.
 7. **A person at the controls.** The card of settings was worked by a script and photographed. Nobody has yet been watched using it.
+
+## 9. Where the frame's time went, found and put right (later on 9 December 2026)
+
+Section 6 left one thing unanswered: the draw took 11 to 12 ms of the page's thread in every frame, at High and at Balanced alike, and it was not known why. It was found later the same day, after the third review's pack had been made and Package A merged. **Sections 6 and 7, the pack and the frame times in them are of the code before this change.** What each level fetches, draws and plants is not changed by it, and neither is the picture.
+
+**How it was found.** `gaming/games/dive/tools/profile.ts` runs Chrome's own sampling profiler on the page's thread while the page stands in one place with the sea moving, and says how much of the time the thread was idle and where the rest went, by file and by function. Standing before the court at High, the thread was never idle: 16.3 ms of work in every frame, and 9.5 ms of it inside one call of the browser's own, `writeBuffer`, which sends a buffer of numbers to the graphics chip.
+
+**What it was.** The scatter holds every rock and colony within reach. For each fineness of each kind it keeps where each one stands, its tint and two more values, in buffers with room for some thousands. They were marked as changing often (`DynamicDrawUsage`). The renderer DIVE is built on (three.js 0.187, through WebGPU) takes that mark to mean that the whole buffer is sent again on every render, changed or not; its own source says of such buffers that they "must be uploaded once per render". These change only when the finenesses are dealt again: each metre and a half that the diver swims for the colonies, each two and a half for the rock. So the page sent the whole reef's placing to the graphics chip several times in every frame, for nothing. The records' own things on the seabed carried the same mark.
+
+**What was changed.** The mark is taken off (`src/view/reef/scatter.ts`, `src/view/things.ts`). A buffer is now sent when it has been dealt again, and only the part of it in use. A test holds both (`test/reef.gtest.ts`). The animals' buffer keeps the mark, rightly: it does change in every frame.
+
+**The picture is the same.** Fifteen of the pictures of section 6 (the five views at Extreme, High and Low) were taken again from the same places at the same moment of the page's clock and laid over the first: twelve are the same to the pixel, and in each of the other three between 10 and 31 pixels of the 2,073,600 differ, by ten parts in 255 at the most. The sum over what stands near one place is the same (`791b9a0f`, 272 rocks, 20,926 colonies, at all five levels).
+
+**What it did**, on the one machine, which was busier than for section 6 (its load between 10 and 20 on sixteen threads, another session's builds; each report carries it). The reports are in `docs/gaming/evidence/dive/levels/after-buffers/`.
+
+The page's thread, standing before the court for ten seconds under the profiler (`profile-before.json`, `profile-after.json`):
+
+| | High, before | High, after | Balanced, before | Balanced, after | Extreme, after | Low, after |
+|---|---|---|---|---|---|---|
+| The thread's work in a frame, ms | 16.3 | 6.4 | 13.8 | 5.0 | 7.4 | 2.8 |
+| of it, sending buffers to the graphics chip, ms | 9.5 | 0.2 | 8.2 | 0.2 | 0.2 | 0.2 |
+| The share of the time the thread was idle | 0% | 60% | 0% | 51% | 67% | 67% |
+
+Along the written routes, with nothing governed and no film (`pacing/`; "before" is section 7a of `review-2026-12-09-chatgpt.md`):
+
+| Run | Load before | Frames a second | Median, ms | 95th | 99th | Worst | Over 33 ms | Over 50 ms |
+|---|---|---|---|---|---|---|---|---|
+| Review route at High, before (two runs) | 7.7, 10.4, 11.4; 9.4, 7.3, 7.6 | 67.8; 73.0 | 16.6; 16.6 | 18.7; 17.0 | 25.1; 22.2 | 34.3; 30.0 | 4; 0 | 0; 0 |
+| Review route at High, after | 10.4, 14.0, 15.7 | 81.9 | 9.1 | 17.5 | 23.3 | 33.4 | 1 | 0 |
+| Review route at Balanced, before | 7.2, 7.9, 9.5 | 78.8 | 15.8 | 16.9 | 17.6 | 41.6 | 1 | 0 |
+| Review route at Balanced, after | 11.6, 11.8, 14.1 | 112.5 | 8.3 | 16.6 | 16.8 | 33.3 | 0 | 0 |
+| Stress route at High, before | 14.5, 9.8, 10.5 | 64.2 | 16.6 | 25.0 | 25.1 | 34.3 | 5 | 0 |
+| Stress route at High, after | 17.8, 12.9, 13.6 | 83.6 | 8.9 | 17.0 | 17.7 | 41.7 | 2 | 0 |
+
+In the page's own account the draw now takes 3.2 ms of the thread in a frame along the review route at High (worst 6.1), where it took 12.0 (worst 24.9).
+
+The five levels standing before the court, in a window of 1920 by 1080 at one device pixel (`levels.json`; load 20.4, 14.5, 13.0 before and 13.0, 13.2, 12.8 after; "before" is the table of 6a, taken with the load at 4.4, 5.3, 6.6):
+
+| | Extreme | Ultra | High | Balanced | Low |
+|---|---|---|---|---|---|
+| Frames a second, before | 40.7 | 70.1 | 72.2 | 80.1 | 98.1 |
+| Frames a second, after | 47.2 | 65.7 | 68.0 | 106.2 | 120.0 |
+| median; 95th; 99th percentile; worst frame, ms, after | 21.9; 25.7; 27.5; 33.9 | 16.6; 20.4; 25.0; 27.0 | 16.6; 17.4; 24.2; 25.5 | 8.3; 16.7; 16.9; 17.7 | 8.3; 9.2; 9.3; 9.4 |
+
+At two device pixels to a CSS pixel (1440 by 900; `levels-at-two-device-pixels.json`; load 9.7, 11.1, 12.7): Extreme 32.6 frames a second, Ultra 39.9, High 53.6, Balanced 98.5, Low 120.0, where 6b had 34.6, 44.7, 59.6, 80.6 and 98.0.
+
+Because the machine's load was not the same from one table to the next, High and Balanced were also taken three times back to back in six minutes, the code with the change, the code without it, and the code with it again (`back-to-back.json`): at High 63.8, 71.1 and 65.8 frames a second; at Balanced 93.9, 78.5 and 104.5.
+
+**What it means.**
+
+- **At Balanced and at Low the page was being held back by its own thread, and no longer is.** Low now draws a frame for every tick of this screen (120 a second, 99th percentile 9.3 ms).
+- **At High, Ultra and Extreme, standing before the court, the frames did not shorten**, and the back-to-back runs show no gain at High (64 and 66 with the change, 71 without, which on this loaded machine is no difference to rely on, in either direction). The thread there is now idle six tenths of the time, so what holds those levels is the graphics chip and what it is given to draw. That was an inference in section 6 and is now shown: **the count of triangles, most of it far coral, is the limit at the three upper levels**, and the coarser far shape of section 8 is the next thing that would shorten their frames.
+- **Along the route, where most views hold less than the court's, High is faster too**: 81.9 frames a second against 67.8 and 73.0, with the median frame at one tick of the screen instead of two.
+- **Auto's levers now do something** (below). In section 6d they changed nothing, because the frame was held by work that no lever touched.
+- **On a slower processor this should matter more than it does here.** Ten milliseconds of a fast processor's frame is several times that on a modest one. That is an expectation and not a measurement: no other machine has run DIVE.
+- **What is left on the page's thread at High** is about 6.4 ms a frame: the renderer's own bookkeeping (2.2 ms), the animals (about 2 ms: their steering, their moving and the looking-up of the ground under them), and small things. The dealing of finenesses is still done whole in one frame when it comes (about 5 ms, up to 12).
+- **The chip's own time is still not read.** The profile is of the page's thread. How long the graphics chip takes for a frame is known only by what is left over.
+
+**Auto, traced again** (`levels-with-auto.json`, `auto`; ninety seconds each, standing before the court; the five levels' frames in that report were taken with the load at 25 and are not the table above):
+
+- **From Extreme, held to sixty frames a second**: the governor went down six rungs between the 19th second and the 34th, the second's mean frame fell from about 27 ms to 16.7 ms, and it stayed there for the rest of the ninety seconds at rung 6 (six tenths of the pixels each way, six tenths of the reach of the fine shapes, eight tenths of the reef's reach). The page had no advice to give. So Auto now holds sixty at Extreme on this machine, by drawing a coarser picture; whether Extreme drawn at six tenths of its pixels is better to look at than Ultra drawn whole is a judgement nobody has made.
+- **At High, asked for as many frames as this screen shows**: down to the foot of the ladder by the 25th second (half the pixels each way), the mean frame from about 17 ms to between 8.3 and 8.6, where it stayed. One rung was tried back at the 71st second, was slow, and was taken away again.
+- In section 6d the same two cases ended with the ladder gone down for nothing and given back. The proof at the foot of the ladder was not reached in either trace this time, because the ladder worked.

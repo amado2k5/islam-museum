@@ -93,16 +93,16 @@ export class Scatter {
         mesh.castShadow = k.shadow?.[level] ?? level < 2;
         mesh.receiveShadow = true;
         mesh.name = `${k.name}#${level}`;
-        mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+        // None of these buffers is marked as changing often (DynamicDrawUsage), and that is deliberate: the renderer
+        // sends such a buffer to the graphics chip again on every render, whether or not it changed, and these hold
+        // every rock and colony within reach. They change only when the finenesses are dealt again (`deal`), which
+        // marks them then. Sending them every frame was most of the page's work in a frame (tools/profile.ts).
         mesh.setColorAt(0, new THREE.Color(1, 1, 1));
-        mesh.instanceColor!.setUsage(THREE.DynamicDrawUsage);
         const aux = new THREE.InstancedBufferAttribute(new Float32Array(capacity * 4), 4);
-        aux.setUsage(THREE.DynamicDrawUsage);
         // each fineness needs the attribute on its own geometry: a geometry shared between two meshes would share it
         const own = geometry.clone();
         own.setAttribute("aux", aux);
         const tone = new THREE.InstancedBufferAttribute(new Float32Array(capacity * 3).fill(1), 3);
-        tone.setUsage(THREE.DynamicDrawUsage);
         own.setAttribute("tone", tone);
         mesh.geometry = own;
         this.group.add(mesh);
@@ -238,10 +238,13 @@ export class Scatter {
     for (const row of this.slots)
       row.forEach((s, level) => {
         s.mesh.count = s.count;
-        s.mesh.instanceMatrix.needsUpdate = true;
-        s.mesh.instanceColor!.needsUpdate = true;
-        s.aux.needsUpdate = true;
-        s.tone.needsUpdate = true;
+        // only what is in use is sent, and nothing at all for a fineness that holds nothing
+        if (s.count > 0)
+          for (const a of [s.mesh.instanceMatrix, s.mesh.instanceColor!, s.aux, s.tone]) {
+            a.clearUpdateRanges();
+            a.addUpdateRange(0, s.count * a.itemSize);
+            a.needsUpdate = true;
+          }
         this.drawn[level] = (this.drawn[level] ?? 0) + s.count;
       });
     return true;
