@@ -287,3 +287,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-23` (4 work pages).** Two Mutanabbi odes, a Hassan piece and a Mufaddaliyya.
 - **8 Dec 2026, packet `deepseek-work-24` (4 work pages).** Four of the seven Mu'allaqat.
 - **8 Dec 2026, packet `deepseek-work-25` (4 work pages).** The remaining Mu'allaqat and a Hassan elegy.
+- **8 Dec 2026, packet `deepseek-work-26` (4 work pages).** Four Mutanabbi odes.
