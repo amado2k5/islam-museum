@@ -1,0 +1,409 @@
+# Item bank for ISL101-09-01, "The Hijri calendar and the double date".
+#
+# Status: DRAFT, written by the builder on the pattern of studio/isl101-01-01/bank.yaml. Forms A and B are parallel
+# drafts (the same blueprint, item by item) and are NOT psychometrically validated. A subject specialist must confirm
+# the content, the distractors and the equivalence of the forms before any real learner sees them. No real learner
+# data is collected (F7 is not decided).
+#
+# Every card below is fictional and labelled so. The "practice conversion table" cards are fictional in their layout,
+# but their values were computed with the arithmetical (tabular) calendar, epoch 16 July 622 (Julian): CE days before
+# 15 October 1582 are Julian, later days Gregorian, as in the drafted lesson. Every rule estimate below uses
+# CE ≈ AH × 0.97 + 622 (decimals dropped) or AH ≈ (CE − 622) ÷ 0.97 (rounded), and was checked against the table.
+#
+# Option ids are neutral (o1 to o4) so that no id reveals the key; the page shows options in a shuffled order and
+# compares answers by id, never by position.
+bank_version: isl101-09-01-bank-0.1.0
+lesson_id: ISL101-09-01
+validated: false
+review: { status: draft, language_specialist: pending, subject_specialist: pending }
+
+rubrics:
+  r8-date:
+    version: r8-date-0.1.0
+    max: 8
+    note: "Each dimension 0 to 2: 2 = complete and accurate; 1 = partly correct with no contradictory assertion; 0 = absent or incorrect. Not graded on English style."
+    dims:
+      - { id: locator, label: "Record and locator", levels: ["No record named.", "Record named, but its locator or version is missing.", "Record, its version or catalogue, and the exact locator named."] }
+      - { id: conversion, label: "Conversion shown", levels: ["No conversion, or wrong arithmetic.", "A conversion with a slip, or with the method or calendar not named.", "Correct arithmetic, with the method (rule or table) and the calendar named."] }
+      - { id: precision, label: "Honest precision", levels: ["Claims more than the record allows, such as one CE year from a year alone.", "Mostly within the evidence, with one loose claim.", "Gives exactly the precision the record allows, as a double date with its range."] }
+      - { id: limitation, label: "Limit and next evidence", levels: ["No limit and no next step.", "A limit or a next step, but vague.", "Names what the record does not establish and a concrete next record or check."] }
+
+# Fictional cards used by the items. Every one is invented for practice.
+cards:
+  hill-col:    { fictional: true, title: "Hilltop Library Colophons", version: "catalogue 2", locator: "no. 31", text: "Colophon: finished in the year 643. No month is given." }
+  hill-note:   { fictional: true, title: "Hilltop Library Colophons, flyleaf", version: "catalogue 2", locator: "no. 31, flyleaf", text: "A later hand has written '1246'." }
+  table-643:   { fictional: true, title: "Practice conversion table", version: "arithmetical calendar, Julian days", locator: "row 643", text: "AH 643: first day 29 May 1245; last day 18 May 1246." }
+  reed-col:    { fictional: true, title: "Reedbank Colophons", version: "catalogue 1", locator: "no. 9", text: "Colophon: finished in the year 711. No month is given." }
+  reed-note:   { fictional: true, title: "Reedbank Colophons, flyleaf", version: "catalogue 1", locator: "no. 9, flyleaf", text: "A later hand has written '1311'." }
+  table-711:   { fictional: true, title: "Practice conversion table", version: "arithmetical calendar, Julian days", locator: "row 711", text: "AH 711: first day 20 May 1311; last day 8 May 1312." }
+  harbour-reg: { fictional: true, title: "Harbour Customs Register", version: "release 2", locator: "entry 40", text: "Paid in Muharram of the year 361." }
+  table-361:   { fictional: true, title: "Practice conversion table", version: "arithmetical calendar, Julian days", locator: "row 361", text: "AH 361: first day 24 October 971; last day 11 October 972. Muharram 361: 24 October to 22 November 971." }
+  mill-reg:    { fictional: true, title: "Mill Accounts Register", version: "release 1", locator: "entry 18", text: "Paid in Muharram of the year 463." }
+  table-463:   { fictional: true, title: "Practice conversion table", version: "arithmetical calendar, Julian days", locator: "row 463", text: "AH 463: first day 9 October 1070; last day 28 September 1071. Muharram 463: 9 October to 7 November 1070." }
+  garden-col:  { fictional: true, title: "Garden Gate Colophons", version: "catalogue 3", locator: "no. 4", text: "Colophon: finished in the year 926. No month is given." }
+  table-926:   { fictional: true, title: "Practice conversion table", version: "arithmetical calendar, Julian days", locator: "row 926", text: "AH 926: first day 23 December 1519; last day 11 December 1520. Safar 926 begins on 22 January 1520." }
+  well-col:    { fictional: true, title: "Wellspring Colophons", version: "catalogue 1", locator: "no. 12", text: "Colophon: finished in the year 360. No month is given." }
+  table-360:   { fictional: true, title: "Practice conversion table", version: "arithmetical calendar, Julian days", locator: "row 360", text: "AH 360: first day 4 November 970; last day 23 October 971." }
+
+forms:
+  A: { purpose: pre_post, minutes: 25, note: "Counterbalance A and B as pre and post. No feedback on whichever is taken first until the other is submitted.", items: [A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, WA1, WA2] }
+  B: { purpose: pre_post, minutes: 25, note: "Parallel to A item by item, not psychometrically equivalent.", items: [B1, B2, B3, B4, B5, B6, B7, B8, B9, B10, B11, B12, WB1, WB2] }
+  C: { purpose: lesson_check, minutes: 10, note: "The S5 mini-form, kept apart from A and B so learners do not meet their pre/post items.", items: [C1, C2, C3, C4, CW1] }
+  D: { purpose: delayed, minutes: 15, note: "Delayed form, 7 to 14 days later. Report objective domains and the written score separately; do not compare raw totals with A or B.", items: [D1, D2, D3, D4, D5, D6, DW1] }
+
+items:
+  # ---------------- Form A
+  - id: A1
+    outcome: calendar
+    prompt: "A calendar has twelve months that alternate between 30 and 29 days, and never adds a month. About how long is its year, compared with the solar year?"
+    options:
+      - { id: o1, text: "About 365 days, the same as the solar year.", why: "Twelve months of 29 or 30 days come to far fewer than 365 days." }
+      - { id: o2, text: "About 354 days, about eleven days shorter.", correct: true }
+      - { id: o3, text: "About 384 days, because a thirteenth month keeps it with the seasons.", why: "That describes a lunisolar calendar; this one never adds a month." }
+      - { id: o4, text: "About 330 days, about a month shorter.", why: "Twelve months averaging twenty-nine and a half days give about 354, not 330." }
+    explain: "Twelve months of about twenty-nine and a half days give about 354 days, eleven short of the solar year. This is the Hijri year."
+  - id: A2
+    outcome: calendar
+    prompt: "In one year Ramadan begins in early January. Roughly when will it begin about ten years later?"
+    options:
+      - { id: o1, text: "In early January again.", why: "The Hijri year is about eleven days shorter, so the month moves every year." }
+      - { id: o2, text: "In early January, one day later.", why: "The shift is about eleven days a year, and earlier, not later." }
+      - { id: o3, text: "In late April.", why: "That moves the month later in the year; the Hijri months move earlier." }
+      - { id: o4, text: "Around the middle of September.", correct: true }
+    explain: "Each Hijri year begins about eleven days earlier than the last. Ten years move the month about 110 days earlier, from early January back to around mid-September."
+  - id: A3
+    outcome: calendar
+    prompt: "A student writes: 'The first day of the Hijri year 1 is the day of the arrival in Madina.' Which correction is accurate?"
+    options:
+      - { id: o1, text: "Year 1 begins on 1 Muharram of the year of the Hijra, about two months before the arrival.", correct: true }
+      - { id: o2, text: "Year 1 begins on the day 'Umar instituted the era.", why: "The era was instituted in about the year 17 and counts back to the year of the Hijra." }
+      - { id: o3, text: "Year 1 begins on 1 Rabi' al-awwal, the month of the Hijra.", why: "The Hijra fell in Rabi' al-awwal, but the numbered year kept Muharram as its first month." }
+      - { id: o4, text: "Year 1 begins on 1 January 622.", why: "1 January belongs to another calendar; the Hijri year begins with Muharram." }
+    explain: "The era is named after the Hijra, but year 1 begins on 1 Muharram of that year: in the arithmetical calendar, 16 July 622 (Julian)."
+  - id: A4
+    outcome: calendar
+    prompt: "A catalogue that follows this course's convention reads 'copied 783/1381'. Which statement is most careful?"
+    options:
+      - { id: o1, text: "The scribe wrote 1381, and 783 is a modern conversion.", why: "The Hijri year comes first and is usually the date the source gives." }
+      - { id: o2, text: "The copying took 783 days in the year 1381.", why: "The two numbers are one year in two calendars." }
+      - { id: o3, text: "783 is most likely the Hijri year the record gives, and 1381 a modern conversion of it.", correct: true }
+      - { id: o4, text: "The catalogue describes two copies, one from 783 and one from 1381.", why: "A double date names one year in two calendars." }
+    explain: "In a double date the Hijri year comes first and is usually the evidence; the CE year beside it is a conversion."
+  - id: A5
+    outcome: calendar
+    prompt: "A record gives the Hijri year 132. Use the rule CE ≈ AH × 0.97 + 622 to estimate the CE year."
+    options:
+      - { id: o1, text: "About 754", why: "132 + 622 = 754 leaves out the step of taking 3 per cent off the Hijri year." }
+      - { id: o2, text: "About 731", why: "That takes 3 per cent off after adding 622; the 3 per cent comes off the Hijri year only." }
+      - { id: o3, text: "About 128", why: "That forgets to add 622." }
+      - { id: o4, text: "About 750", correct: true }
+    explain: "132 × 0.97 = 128.04; add 622: 750.04; about 750. By table 132 ran from August 749 to August 750 (Julian), so the estimate is within the year's range."
+  - id: A6
+    outcome: calendar
+    prompt: "An event is known to have happened in 1492 CE. Use the rule AH ≈ (CE − 622) ÷ 0.97 to estimate the Hijri year."
+    options:
+      - { id: o1, text: "About 870", why: "That only takes away 622 and leaves out the division by 0.97." }
+      - { id: o2, text: "About 897", correct: true }
+      - { id: o3, text: "About 844", why: "That multiplies by 0.97 instead of dividing; from CE to Hijri the number must grow, because Hijri years are shorter." }
+      - { id: o4, text: "About 2114", why: "That adds 622 instead of taking it away." }
+    explain: "1492 − 622 = 870; 870 ÷ 0.97 = 896.9; about 897, give or take one."
+  - id: A7
+    outcome: calendar
+    prompt: "A colophon says only 'finished in the year 571'. A table gives 571 as 22 July 1175 to 9 July 1176 (Julian). How do you write the double date?"
+    options:
+      - { id: o1, text: "571/1175", why: "The copy could have been finished in the part of 571 that lies in 1176." }
+      - { id: o2, text: "571/1176", why: "The copy could have been finished in the part of 571 that lies in 1175." }
+      - { id: o3, text: "571/1175-76", correct: true }
+      - { id: o4, text: "571/1175-77", why: "The year 571 ends in July 1176 and does not reach 1177." }
+    explain: "A year alone converts to the range of that Hijri year. 571 straddles 1175 and 1176, so write both."
+  - id: A8
+    outcome: calendar
+    prompt: "A record gives only 'the year 790'. A table gives 790 as 11 January to 30 December 1388 (Julian). How do you write the double date?"
+    options:
+      - { id: o1, text: "790/1388", correct: true }
+      - { id: o2, text: "790/1387-88", why: "The year 790 begins in January 1388, not in 1387." }
+      - { id: o3, text: "790/1388-89", why: "The year 790 ends on 30 December 1388, before 1389 begins." }
+      - { id: o4, text: "No CE year can be given without a month.", why: "Here every day of the Hijri year falls in one CE year." }
+    explain: "A few Hijri years lie wholly inside one CE year. Check the range; if it lies in one CE year, write that year."
+  - id: A9
+    outcome: calendar
+    prompt: "One book prints 'd. 40/660' and another 'd. 40/661' for the same person. Neither gives the month. What is the most likely explanation?"
+    options:
+      - { id: o1, text: "They follow different reports about the year of death.", why: "The Hijri year, 40, is the same in both." }
+      - { id: o2, text: "One of them uses the solar Hijri calendar.", why: "A solar Hijri year number would not sit beside these CE years." }
+      - { id: o3, text: "One of them has misprinted the Hijri year.", why: "The Hijri years agree; only the conversion differs." }
+      - { id: o4, text: "They agree on the year 40, which straddled 660 and 661, and convert it differently.", correct: true }
+    explain: "By table 40 ran from May 660 to May 661 (Julian). With no month known, either CE year is possible; some books print the CE year in which the Hijri year began."
+  - id: A10
+    outcome: calendar
+    prompt: "A table converts 1 Shawwal of a recent year to a Tuesday, but a diary from one town records the festival on the Wednesday. Which explanation fits what you have learned?"
+    options:
+      - { id: o1, text: "The diary must be wrong, because tables are exact.", why: "A table is a calculation; it is not a record of what people observed." }
+      - { id: o2, text: "The table uses the arithmetical calendar, while the town may have begun the month by sighting or another method; the two can differ by a day or so.", correct: true }
+      - { id: o3, text: "The table must be wrong, because only sighting counts.", why: "The lesson describes the methods; it does not rule between them." }
+      - { id: o4, text: "Shawwal always has 31 days.", why: "A Hijri month has 29 or 30 days." }
+    explain: "Tables follow a fixed arithmetical scheme. Communities begin months by local sighting, by a sighting elsewhere or by calculation, so the observed day can differ from the table by a day or two."
+  - id: A11
+    outcome: calendar
+    prompt: "One tool gives the first day of the Hijri year 700 as 16 September 1300; another gives the same day as 24 September 1300. What most likely explains the difference?"
+    options:
+      - { id: o1, text: "One gives the day in the Julian calendar and the other in the proleptic Gregorian.", correct: true }
+      - { id: o2, text: "One follows the day the crescent was seen, which came later.", why: "Sighting can move a date by a day or two, not by eight days." }
+      - { id: o3, text: "One uses the solar Hijri calendar.", why: "A solar Hijri year would not begin in September 1300 for the lunar year 700." }
+      - { id: o4, text: "One of the tools has a typing error.", why: "Both can be right: they name the same day in two calendars." }
+    explain: "By 1300 the proleptic Gregorian runs eight days ahead of the Julian. Name the calendar whenever you give a day."
+  - id: A12
+    outcome: calendar
+    prompt: "A modern Persian document is dated 1404. A student uses the 97-to-100 rule and gets 1983 CE. What is the likely problem?"
+    options:
+      - { id: o1, text: "The student forgot to drop the decimals.", why: "Dropping decimals would not move the answer by decades." }
+      - { id: o2, text: "The rule should add 621, not 622.", why: "One year would not explain the gap." }
+      - { id: o3, text: "The date is probably in the solar Hijri calendar, which has solar years and lower year numbers, so the lunar rule does not apply.", correct: true }
+      - { id: o4, text: "Nothing: 1983 is right.", why: "A modern Persian date is usually in the solar Hijri calendar, which the lunar rule does not convert." }
+    explain: "Iran uses a calendar that also counts from the Hijra but has solar years; its year numbers are lower (the lunar year 1448 overlaps the solar year 1405). Check which calendar a date is in before converting."
+  - id: WA1
+    outcome: calendar
+    kind: written
+    rubric: r8-date
+    cards: [hill-col, hill-note, table-643]
+    prompt: "Using the three cards, write the double date the colophon allows, show how you checked it (the rule, then the table), and say what the flyleaf note does and does not add."
+    model: "Hilltop Library Colophons, catalogue 2, no. 31, gives only the year 643. The rule gives 643 × 0.97 + 622 = 1245.71, about 1245, and the practice table (arithmetical calendar, Julian) puts 643 from 29 May 1245 to 18 May 1246. So the colophon allows 643/1245-46. The flyleaf note '1246' is a later conversion by an unknown hand, not evidence of the month; a month given in another record of the copy would be needed to choose one CE year."
+  - id: WA2
+    outcome: evidence
+    kind: written
+    rubric: r8-date
+    cards: [harbour-reg, table-361]
+    prompt: "A student writes: 'The payment in entry 40 was made in 972, because 361 × 0.97 + 622 = 972.' Say what the register states, correct the claim using the table, and explain what the rule can and cannot do."
+    model: "Harbour Customs Register, release 2, entry 40, says the payment was made in Muharram 361. The rule does give about 972 (972.17), but it only estimates a CE year that the Hijri year overlaps, and it cannot place a month. The practice table (arithmetical calendar, Julian) puts Muharram 361 from 24 October to 22 November 971, so the payment fell in 971: 361/971. The table's days are a calculation and could differ by a day or two from the days observed, which does not change the year here."
+
+  # ---------------- Form B
+  - id: B1
+    outcome: calendar
+    prompt: "A month runs from one new crescent to the next, about twenty-nine and a half days. How many days can a Hijri month have?"
+    options:
+      - { id: o1, text: "28 to 31, like the months of the CE calendar.", why: "A lunar month is never 28 or 31 days." }
+      - { id: o2, text: "Always 30.", why: "Twelve months of 30 would make 360 days; the months have 29 or 30." }
+      - { id: o3, text: "29 or 30.", correct: true }
+      - { id: o4, text: "30 or 31.", why: "About twenty-nine and a half days rounds to 29 or 30, not 31." }
+    explain: "A month of about twenty-nine and a half days is counted as 29 or 30 days; twelve of them make about 354."
+  - id: B2
+    outcome: calendar
+    prompt: "A Hijri festival falls in midsummer this year. About how many years will pass before it falls in midsummer again?"
+    options:
+      - { id: o1, text: "About 33", correct: true }
+      - { id: o2, text: "One", why: "The Hijri year is about eleven days shorter, so the festival moves every year." }
+      - { id: o3, text: "About 19", why: "Nineteen years is the cycle in which the Hebrew calendar adds months; the Hijri calendar adds none." }
+      - { id: o4, text: "About 100", why: "Eleven days a year carry a month round the seasons much sooner." }
+    explain: "Moving about eleven days earlier each year, a month comes round to the same season in about thirty-three years."
+  - id: B3
+    outcome: calendar
+    prompt: "In the arithmetical calendar, 1 Muharram of year 1 is 16 July 622 (Julian). The Hijra took place in Rabi' al-awwal of that year. Which statement is true?"
+    options:
+      - { id: o1, text: "The Hijra and 1 Muharram of year 1 are the same day.", why: "Muharram is the first month and Rabi' al-awwal the third." }
+      - { id: o2, text: "Year 1 began about two months after the Hijra.", why: "The order is the other way round." }
+      - { id: o3, text: "Year 1 began in 621.", why: "By the arithmetical calendar it began in July 622." }
+      - { id: o4, text: "The Hijra came about two months after the start of year 1.", correct: true }
+    explain: "The year was named for the Hijra but kept Muharram as its first month, so year 1 began about two months before the emigration."
+  - id: B4
+    outcome: calendar
+    prompt: "What does the entry 'b. 241/855' tell you?"
+    options:
+      - { id: o1, text: "Died in 241 AH and born in 855 CE.", why: "b. means born, and both numbers name the same year." }
+      - { id: o2, text: "Born in the Hijri year 241, given in the Common Era as 855.", correct: true }
+      - { id: o3, text: "Reigned from 241 to 855.", why: "A reign is marked r., and the two numbers are one year in two calendars." }
+      - { id: o4, text: "Born in the year 855 of the Hijra.", why: "The Hijri year comes first." }
+    explain: "b. means born; the Hijri year comes first and the CE year after the stroke."
+  - id: B5
+    outcome: calendar
+    prompt: "A record gives the Hijri year 1342. Use the rule CE ≈ AH × 0.97 + 622 to estimate the CE year."
+    options:
+      - { id: o1, text: "About 1923", correct: true }
+      - { id: o2, text: "About 1964", why: "1342 + 622 = 1964 leaves out the step of taking 3 per cent off the Hijri year." }
+      - { id: o3, text: "About 1905", why: "That takes 3 per cent off after adding 622; the 3 per cent comes off the Hijri year only." }
+      - { id: o4, text: "About 1301", why: "That forgets to add 622." }
+    explain: "1342 × 0.97 = 1301.74; add 622: 1923.74; about 1923. By table 1342 ran from August 1923 to August 1924 (Gregorian), so the estimate is within the year's range."
+  - id: B6
+    outcome: calendar
+    prompt: "An event is known to have happened in 1798 CE. Use the rule AH ≈ (CE − 622) ÷ 0.97 to estimate the Hijri year."
+    options:
+      - { id: o1, text: "About 1141", why: "That multiplies by 0.97 instead of dividing; from CE to Hijri the number must grow, because Hijri years are shorter." }
+      - { id: o2, text: "About 2420", why: "That adds 622 instead of taking it away." }
+      - { id: o3, text: "About 1176", why: "That only takes away 622 and leaves out the division by 0.97." }
+      - { id: o4, text: "About 1212", correct: true }
+    explain: "1798 − 622 = 1176; 1176 ÷ 0.97 = 1212.4; about 1212, give or take one. By table 1798 overlaps the end of 1212 and the start of 1213."
+  - id: B7
+    outcome: calendar
+    prompt: "A letter says only 'written in the year 1041'. A table gives 1041 as 30 July 1631 to 18 July 1632 (Gregorian). How do you write the double date?"
+    options:
+      - { id: o1, text: "1041/1631", why: "The letter could have been written in the part of 1041 that lies in 1632." }
+      - { id: o2, text: "1041/1631-32", correct: true }
+      - { id: o3, text: "1041/1632", why: "The letter could have been written in the part of 1041 that lies in 1631." }
+      - { id: o4, text: "1041/1630-31", why: "The year 1041 begins in July 1631, not in 1630." }
+    explain: "A year alone converts to the range of that Hijri year. 1041 straddles 1631 and 1632, so write both."
+  - id: B8
+    outcome: calendar
+    prompt: "A record gives only 'the year 555'. A table gives 555 as 12 January to 30 December 1160 (Julian). How do you write the double date?"
+    options:
+      - { id: o1, text: "555/1159-60", why: "The year 555 begins in January 1160, not in 1159." }
+      - { id: o2, text: "555/1160-61", why: "The year 555 ends on 30 December 1160, before 1161 begins." }
+      - { id: o3, text: "No CE year can be given without a month.", why: "Here every day of the Hijri year falls in one CE year." }
+      - { id: o4, text: "555/1160", correct: true }
+    explain: "A few Hijri years lie wholly inside one CE year. Check the range; if it lies in one CE year, write that year."
+  - id: B9
+    outcome: calendar
+    prompt: "One reference gives 'd. 1135/1722' and another 'd. 1135/1723' for the same person. Neither gives the month. What is the most likely explanation?"
+    options:
+      - { id: o1, text: "They agree on the year 1135, which straddled 1722 and 1723, and convert it differently.", correct: true }
+      - { id: o2, text: "They follow different reports about the year of death.", why: "The Hijri year, 1135, is the same in both." }
+      - { id: o3, text: "One of them uses the solar Hijri calendar.", why: "A solar Hijri year number would not sit beside these CE years." }
+      - { id: o4, text: "The Hijri calendar was reformed between the two.", why: "No such reform exists; the difference comes from the straddle." }
+    explain: "By table 1135 ran from October 1722 to September 1723 (Gregorian). With no month known, either CE year is possible; some references print the CE year in which the Hijri year began."
+  - id: B10
+    outcome: calendar
+    prompt: "Two cities begin Ramadan on different days in the same year. Which description is accurate and neutral?"
+    options:
+      - { id: o1, text: "One city is right and the other is wrong.", why: "The lesson describes the methods; it does not rule between them." }
+      - { id: o2, text: "One city has added a day to its calendar for that year.", why: "The difference comes from how the month's start is fixed, not from an added day." }
+      - { id: o3, text: "Communities differ in method: some require a local sighting, some accept a sighting from elsewhere, some use calculation; place and weather also matter.", correct: true }
+      - { id: o4, text: "Ramadan has no fixed place in the year.", why: "Ramadan is always the ninth month; only its first day can differ." }
+    explain: "A month's start depends on the method a community uses and, for sighting, on place and weather. Describing the methods is not ruling between them."
+  - id: B11
+    outcome: calendar
+    prompt: "This course gives CE days before 15 October 1582 in the Julian calendar. A database gives them in the proleptic Gregorian. Before you compare two dates from the year 1450, what do you do?"
+    options:
+      - { id: o1, text: "Treat them as the same; only the name differs.", why: "The two calendars name the same day differently." }
+      - { id: o2, text: "Note which calendar each uses and convert one to the other: in 1450 the gap is nine days.", correct: true }
+      - { id: o3, text: "Add one year to the database's dates.", why: "The calendars differ by days, not years." }
+      - { id: o4, text: "Subtract eleven days, the difference between the lunar and solar years.", why: "That is a different fact about a different pair of calendars." }
+    explain: "Between 622 and 1582 the gap grows from three days to ten. In 1450 it is nine. Name the calendar before comparing days."
+  - id: B12
+    outcome: calendar
+    prompt: "A document from modern Iran is dated 1405 and a document from modern Egypt is dated 1448. Which statement is most careful?"
+    options:
+      - { id: o1, text: "The Iranian document is about 43 years older.", why: "That assumes both are in the same calendar." }
+      - { id: o2, text: "One of the two dates is a misprint.", why: "Two calendars can explain the difference." }
+      - { id: o3, text: "Both are in the same calendar, so 1405 came first.", why: "A modern Persian date is usually in the solar Hijri calendar." }
+      - { id: o4, text: "They may be in different calendars, the solar and the lunar Hijri, and could even fall in the same period; check which calendar each uses.", correct: true }
+    explain: "The solar Hijri calendar also counts from the Hijra but has lower year numbers: the lunar year 1448 overlaps the solar year 1405."
+  - id: WB1
+    outcome: calendar
+    kind: written
+    rubric: r8-date
+    cards: [reed-col, reed-note, table-711]
+    prompt: "Using the three cards, write the double date the colophon allows, show how you checked it (the rule, then the table), and say what the flyleaf note does and does not add."
+    model: "Reedbank Colophons, catalogue 1, no. 9, gives only the year 711. The rule gives 711 × 0.97 + 622 = 1311.67, about 1311, and the practice table (arithmetical calendar, Julian) puts 711 from 20 May 1311 to 8 May 1312. So the colophon allows 711/1311-12. The flyleaf note '1311' is a later conversion by an unknown hand, not evidence of the month; a month given in another record of the copy would be needed to choose one CE year."
+  - id: WB2
+    outcome: evidence
+    kind: written
+    rubric: r8-date
+    cards: [mill-reg, table-463]
+    prompt: "A student writes: 'The payment in entry 18 was made in 1071, because 463 × 0.97 + 622 = 1071.' Say what the register states, correct the claim using the table, and explain what the rule can and cannot do."
+    model: "Mill Accounts Register, release 1, entry 18, says the payment was made in Muharram 463. The rule does give about 1071 (1071.11), but it only estimates a CE year that the Hijri year overlaps, and it cannot place a month. The practice table (arithmetical calendar, Julian) puts Muharram 463 from 9 October to 7 November 1070, so the payment fell in 1070: 463/1070. The table's days are a calculation and could differ by a day or two from the days observed, which does not change the year here."
+
+  # ---------------- Form C (S5 of the lesson)
+  - id: C1
+    outcome: calendar
+    prompt: "A record gives the Hijri year 1255. Use the rule CE ≈ AH × 0.97 + 622 to estimate the CE year."
+    options:
+      - { id: o1, text: "About 1877", why: "1255 + 622 = 1877 leaves out the step of taking 3 per cent off the Hijri year." }
+      - { id: o2, text: "About 1839", correct: true }
+      - { id: o3, text: "About 1217", why: "That forgets to add 622." }
+      - { id: o4, text: "About 633", why: "That subtracts 622 instead of adding it." }
+    explain: "1255 × 0.97 = 1217.35; add 622: 1839.35; about 1839. By table 1255 ran from March 1839 to March 1840 (Gregorian)."
+  - id: C2
+    outcome: calendar
+    prompt: "A colophon says 'finished in Ramadan 1255'. A table gives Ramadan 1255 as 8 November to 7 December 1839 (Gregorian). How should the double date be written?"
+    options:
+      - { id: o1, text: "1255/1839-40", why: "The month is known, and all of it, even allowing a day or two, falls in 1839." }
+      - { id: o2, text: "1255/1840", why: "Ramadan 1255 ends in December 1839." }
+      - { id: o3, text: "1255/1838", why: "The year 1255 begins in March 1839." }
+      - { id: o4, text: "1255/1839", correct: true }
+    explain: "With the month known and far from 1 January, every plausible date falls in one CE year, so write that one year."
+  - id: C3
+    outcome: calendar
+    prompt: "A student converts every Hijri year by adding 621. Which evidence shows that this fails?"
+    options:
+      - { id: o1, text: "The year 1 began in 622, which is 1 + 621.", why: "That fits the method at the very start and tests nothing later." }
+      - { id: o2, text: "The Hijri months have 29 or 30 days.", why: "True, but it does not test the method directly." }
+      - { id: o3, text: "The year 1400 began in 1979 CE, not in 2021.", correct: true }
+      - { id: o4, text: "The Hijra took place in 622.", why: "That is the starting point, not a test of later years." }
+    explain: "A known pair tests a method. 1400 + 621 = 2021, but 1400 began in 1979: the gap has shrunk from 621 to 579, because Hijri years are shorter."
+  - id: C4
+    outcome: calendar
+    prompt: "A biography says that someone died 'on the night of the 14th'. When was that, as the Hijri calendar counts days?"
+    options:
+      - { id: o1, text: "The evening with which the 14th began, because the day begins at sunset.", correct: true }
+      - { id: o2, text: "The night after the daylight of the 14th.", why: "In the Hijri reckoning that night already belongs to the 15th." }
+      - { id: o3, text: "Midnight between the 14th and the 15th.", why: "The Hijri day begins at sunset, not at midnight." }
+      - { id: o4, text: "The morning of the 14th, at sunrise.", why: "The day begins at sunset, the evening before." }
+    explain: "The day begins at sunset, so 'the night of the 14th' is the evening that opens the 14th."
+  - id: CW1
+    outcome: calendar
+    kind: written
+    rubric: r8-date
+    cards: [garden-col, table-926]
+    prompt: "Write the double date that the colophon allows, show your check with the rule and the table, and say what further evidence would let you give one CE year."
+    model: "Garden Gate Colophons, catalogue 3, no. 4, gives only the year 926. The rule gives 926 × 0.97 + 622 = 1520.22, about 1520, and the practice table (arithmetical calendar, Julian) puts 926 from 23 December 1519 to 11 December 1520. Almost all of the year lies in 1520, but its first days fall in 1519, so from the year alone the honest form is 926/1519-20. A month would settle it: from Safar on, every month of 926 falls in 1520."
+
+  # ---------------- Form D (delayed)
+  - id: D1
+    outcome: calendar
+    prompt: "Someone fasts Ramadan in midsummer at the age of 20. At about what age will Ramadan fall in midsummer again?"
+    options:
+      - { id: o1, text: "About 21", why: "The Hijri year is about eleven days shorter, so Ramadan moves every year." }
+      - { id: o2, text: "About 50", why: "Thirty years is the cycle of the arithmetical calendar's added days, not the cycle of the seasons." }
+      - { id: o3, text: "About 53", correct: true }
+      - { id: o4, text: "About 39", why: "Nineteen years is the Hebrew calendar's cycle of added months; the Hijri calendar adds none." }
+    explain: "A Hijri month comes round to the same season in about thirty-three years: 20 + 33 = 53."
+  - id: D2
+    outcome: calendar
+    prompt: "An event is known to have happened in 1919 CE. Use the rule AH ≈ (CE − 622) ÷ 0.97 to estimate the Hijri year."
+    options:
+      - { id: o1, text: "About 1337", correct: true }
+      - { id: o2, text: "About 1297", why: "That only takes away 622 and leaves out the division by 0.97." }
+      - { id: o3, text: "About 1258", why: "That multiplies by 0.97 instead of dividing." }
+      - { id: o4, text: "About 2541", why: "That adds 622 instead of taking it away." }
+    explain: "1919 − 622 = 1297; 1297 ÷ 0.97 = 1337.1; about 1337, give or take one. By table 1919 overlaps the end of 1337 and the start of 1338."
+  - id: D3
+    outcome: calendar
+    prompt: "A record gives only 'the year 1371'. A table gives 1371 as 2 October 1951 to 20 September 1952 (Gregorian). How do you write the double date?"
+    options:
+      - { id: o1, text: "1371/1951", why: "The record could fall in the part of 1371 that lies in 1952." }
+      - { id: o2, text: "1371/1952", why: "The record could fall in the part of 1371 that lies in 1951." }
+      - { id: o3, text: "1371/1950-51", why: "The year 1371 begins in October 1951." }
+      - { id: o4, text: "1371/1951-52", correct: true }
+    explain: "1371 straddles 1951 and 1952, so a year alone gives both."
+  - id: D4
+    outcome: calendar
+    prompt: "A letter is dated 20 Muharram 523. A table gives 1 Muharram 523 as 25 December 1128 (Julian). Which double date fits?"
+    options:
+      - { id: o1, text: "523/1128", why: "1 Muharram fell in 1128, but the 20th fell in January 1129." }
+      - { id: o2, text: "523/1129", correct: true }
+      - { id: o3, text: "523/1128-29", why: "The full date fixes the day to within a day or two, and that whole range lies in January 1129." }
+      - { id: o4, text: "523/1130", why: "The year 523 began in December 1128 and does not reach 1130 in Muharram." }
+    explain: "Count on from 25 December: the 20th of the month is nineteen days later, 13 January 1129 by table. Even a day or two either way stays in 1129."
+  - id: D5
+    outcome: calendar
+    prompt: "What does 'the seventh/thirteenth century' mean?"
+    options:
+      - { id: o1, text: "The years 700 to 1300 of the Hijra.", why: "The two numbers name one century in two calendars." }
+      - { id: o2, text: "The seventh century CE, which is the thirteenth century AH.", why: "The Hijri century comes first." }
+      - { id: o3, text: "The Hijri years 601 to 700, which fall mostly in the thirteenth century CE.", correct: true }
+      - { id: o4, text: "The years 601 to 700 of the Common Era.", why: "The first number is the Hijri century." }
+    explain: "A century in the double form works like a year: the Hijri century first, the CE century in which it mostly falls second. By table 601 began in 1204 and 700 ended in 1301."
+  - id: D6
+    outcome: evidence
+    prompt: "A modern encyclopedia gives 'd. 1451' for a scholar; the medieval biographical source it relies on gives 'd. 855'. Which is the evidence and which the conversion?"
+    options:
+      - { id: o1, text: "1451 is the evidence; 855 was worked out from it.", why: "The medieval source gives the Hijri year; the CE year is the modern addition." }
+      - { id: o2, text: "Both are independent evidence for the date.", why: "The encyclopedia depends on the medieval source; its CE year is a conversion." }
+      - { id: o3, text: "Neither: only the encyclopedia counts as a source.", why: "The medieval source is the record the encyclopedia relies on." }
+      - { id: o4, text: "855 is the date the source gives; 1451 is a modern conversion of it.", correct: true }
+    explain: "Keep the date as the source gives it and treat the CE year as a calculation. By table 855 ran from February 1451 to January 1452 (Julian), so 1451 is a possible conversion, not a second witness."
+  - id: DW1
+    outcome: calendar
+    kind: written
+    rubric: r8-date
+    cards: [well-col, table-360]
+    prompt: "Write the double date that the Wellspring colophon allows, show how you checked it, and say what the record does not establish and what would settle it."
+    model: "Wellspring Colophons, catalogue 1, no. 12, gives only the year 360. The rule gives 360 × 0.97 + 622 = 971.2, about 971, and the practice table (arithmetical calendar, Julian) puts 360 from 4 November 970 to 23 October 971. So the colophon allows 360/970-71; it does not establish in which of the two CE years the copy was finished. A month or a day, from the colophon or another record of the copy, would settle it."

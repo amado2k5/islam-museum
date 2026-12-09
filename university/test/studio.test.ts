@@ -4,13 +4,15 @@
 import { describe, expect, it } from "vitest";
 import * as E from "../src/client/studio/engine";
 // @ts-expect-error: a plain module of the build tools, without types
-import { loadStudio, checkStudio, checkBank, publicForm, formKey, pageData, studioPage, sourcesPage, canonical } from "../tools/lib/studio.mjs";
+import { loadStudio, checkStudio, checkBank, publicForm, formKey, pageData, studioPage, sourcesPage, canonical, listStudios, loadPilot, checkPilot } from "../tools/lib/studio.mjs";
 
 const st = loadStudio("isl101-01-01");
 const NOW = "2026-12-09T10:00:00.000Z";
 const meta = { ...st.meta } as E.LessonMeta & { bank_version: string; source_packet_hash: string };
 const clone = <X>(x: X): X => structuredClone(x);
 type Item = { id: string; kind?: string; options?: { id: string; correct?: boolean; why?: string }[]; explain?: string; model?: string };
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type Any = any;
 
 describe("the studio packet and its item bank", () => {
   it("passes every check", () => expect(checkStudio(st)).toEqual([]));
@@ -293,5 +295,31 @@ describe("page data", () => {
     expect(d.meta.source_packet_hash.slice(0, 12)).toBe(d.meta.source_packet_version);
     expect(d.lang).toBe("ur"); expect(d.meta.locale_content).toBe("en");
     expect(canonical({ b: 1, a: [2, { d: 1, c: 2 }] })).toBe('{"a":[2,{"c":2,"d":1}],"b":1}');
+  });
+});
+
+describe("the studio beyond lesson 1.1 (sixth review B2)", () => {
+  const explore = (order: unknown) => { const x = clone(st); const s1 = x.lesson.steps.find((s: Any) => s.id === "S1"); Object.assign(s1, { kind: "explore", terms: [{ term: "T", text: "A term (test fixture)." }], order }); return x; };
+  const good = { prompt: "Put these in order.", items: [{ id: "b", text: "second" }, { id: "a", text: "first" }, { id: "c", text: "third" }], answer: ["a", "b", "c"], explain: "First, second, third." };
+  it("accepts an explorer step with a well-formed ordering activity", () => { expect(checkStudio(explore(good))).toEqual([]); });
+  it("refuses an ordering activity that is already solved, misses an item or repeats one", () => {
+    expect(checkStudio(explore({ ...good, answer: ["b", "a", "c"] })).join("; ")).toMatch(/already solved/);
+    expect(checkStudio(explore({ ...good, answer: ["a", "b"] })).join("; ")).toMatch(/order of exactly its items/);
+    expect(checkStudio(explore({ ...good, answer: ["a", "a", "c"] })).join("; ")).toMatch(/order of exactly its items/);
+  });
+  it("lets a bank declare its own outcomes", () => {
+    const b = clone(st.bank); b.outcomes = ["X1"];
+    expect(checkBank(b).join("; ")).toMatch(/outcome/);
+    b.items.forEach((i: Any) => { i.outcome = "X1"; });
+    expect(checkBank(b).filter((e: string) => /outcome/.test(e))).toEqual([]);
+  });
+  it("the pilot route names only lessons that exist, puts prerequisites first and adds up to its minutes", () => {
+    const pilot = loadPilot();
+    expect(pilot?.minutes).toBe(280);
+    const studios = listStudios().map((slug: string) => loadStudio(slug));
+    if (studios.length === pilot.lessons.length) expect(checkPilot(pilot, studios)).toEqual([]);
+    const bad = { ...pilot, lessons: [{ slug: "isl101-05-04", goal: "g", after: ["isl101-01-01"] }, ...pilot.lessons.filter((l: Any) => l.slug !== "isl101-05-04")] };
+    if (studios.length === pilot.lessons.length) expect(checkPilot(bad, studios).join("; ")).toMatch(/does not come before it/);
+    expect(checkPilot({ minutes: 70, lessons: [{ slug: "nope", goal: "g", after: [] }] }, studios).join("; ")).toMatch(/no studio packet/);
   });
 });
