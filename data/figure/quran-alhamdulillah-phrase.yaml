@@ -1,0 +1,81 @@
+id: figure/quran-alhamdulillah-phrase
+class: figure
+label:
+  ar: «الحمد لله» في المصحف
+  en: The exact phrase “al-hamdu lillah” in the mushaf
+  ur: مصحف میں «الحمد لله»
+  fr: La formulation exacte « al-hamdu lillah » dans le mushaf
+  es: La formulación exacta «al-hamdu lillah» en el mushaf
+  tr: Muşaftaki tam “al-hamdu lillah” ifadesi
+  id: Formulasi persis “al-hamdu lillah” dalam mushaf
+summary:
+  ar: ٢١ مرة يرد فيها التركيب المحدد «الحمد لله» في المصحف — تعداد المتحف على النص المجمد من تنزيل الإملائي، بعدّ
+    الكلمات المتتابعة كما كُتبت تمامًا، لا بكل تركيب قريب أو مكافئ.
+  en: 21 times the exact phrase “al-hamdu lillah” occurs in the mushaf — the museum’s enumeration over the frozen
+    Tanzil simple-clean text, counting the consecutive words exactly as written, not every nearby or equivalent
+    construction.
+  ur: مصحف میں «الحمد لله» کا مقررہ ترکیب ٢١ بار آیا ہے — تنزیل کے منجمد سادہ متن پر عجائب گھر کی شمار، مسلسل کلمات
+    کو بالکل جوں کا توں گن کر، نہ کہ ہر قریب یا ہم معنی ترکیب کو۔
+  fr: 21 fois, la formulation exacte « al-hamdu lillah » apparaît dans le mushaf — dénombrement du musée sur le
+    texte Tanzil simple-clean gelé, comptant les mots consécutifs exactement comme écrits, non toute construction
+    voisine ou équivalente.
+  es: 21 veces aparece la formulación exacta «al-hamdu lillah» en el mushaf — enumeración del museo sobre el texto
+    Tanzil simple-clean congelado, contando las palabras consecutivas exactamente como están escritas, no toda construcción
+    cercana o equivalente.
+  tr: Tam “al-hamdu lillah” ifadesi mushafta 21 kez geçer — dondurulmuş Tanzil simple-clean metni üzerinde müzenin
+    sayımı; art arda gelen kelimeler yazıldığı gibi sayıldı, yakın veya eşdeğer her yapı değil.
+  id: Formulasi persis “al-hamdu lillah” muncul 21 kali dalam mushaf — enumerasi museum atas teks Tanzil simple-clean
+    yang dibekukan, menghitung kata-kata yang berurutan persis seperti tertulis, bukan setiap susunan yang dekat
+    atau setara.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد التركيب المحدد «الحمد لله»
+    en: occurrences of the exact phrase “al-hamdu lillah”
+    ur: ترکیب «الحمد لله» کے مقررہ مواقع
+    fr: occurrences de la formulation exacte « al-hamdu lillah »
+    es: apariciones de la formulación exacta «al-hamdu lillah»
+    tr: tam “al-hamdu lillah” ifadesinin geçtiği yerler
+    id: kemunculan formulasi persis “al-hamdu lillah”
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch16-2026-12-09
+  source: numbers lane batch 16 (docs/plan/98-numbers-browser.md); exact consecutive-phrase counts reproduced programmatically
+    against the frozen Tanzil simple-clean text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 21
+variants:
+- value: 23
+  note:
+    ar: مع إضافة ٢ موضعًا يحمل أول كلماته حرف وصل متصلًا؛ أما العدد الأساسي فهو التتابع المكتوب تمامًا
+    en: including 2 occurrences whose first word carries an attached particle; the primary count is the sequence
+      exactly as written
+    ur: ٢ ایسے مواقع سمیت جن کے پہلے لفظ کے ساتھ ملحق حرف ہے؛ بنیادی گنتی تحریر کے مطابق مسلسل ترکیب کی ہے
+    fr: en y ajoutant 2 occurrences dont le premier mot porte une particule attachée ; le décompte principal est
+      la suite exactement écrite
+    es: incluyendo 2 apariciones cuyo primer término lleva una partícula unida; el recuento principal es la secuencia
+      exactamente escrita
+    tr: ilk kelimesinde bitişik bir edat taşıyan 2 kullanım dahil; ana sayım yazıldığı gibi art arda gelen dizidir
+    id: termasuk 2 kemunculan yang kata pertamanya memikul partikel terikat; bilangan utama ialah urutan persis
+      seperti tertulis
+  sources:
+  - source/tanzil-quran
