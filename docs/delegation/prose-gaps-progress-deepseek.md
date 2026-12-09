@@ -353,3 +353,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-88` (4 event pages).** One more anachronistic source list corrected to Wikidata.
 - **9 Dec 2026, packet `deepseek-work-89` (4 event pages).** Palestine, Georgia, the Safavid frontier and Morocco.
 - **9 Dec 2026, packet `deepseek-work-90` (4 event pages).** Podolia, the Caucasus, Georgia and the Sudan border.
+- **9 Dec 2026, packet `deepseek-work-91` (4 event pages).** Podolia, the Caucasus, Mesopotamia and the Maghreb.
