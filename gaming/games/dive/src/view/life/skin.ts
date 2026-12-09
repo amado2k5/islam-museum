@@ -27,8 +27,9 @@ export interface Painter {
   iris: Rgb | ((variant: number) => Rgb);
   /** how opaque each fin's membrane is out toward its margin (dorsal, anal, caudal, pectoral, pelvic) */
   membrane?: readonly [number, number, number, number, number];
-  /** the colour of the lips */
+  /** the colour of the lips, and how thick they are painted (SL) */
   lips?: Rgb;
+  lipWidth?: number;
 }
 
 export const mixc = (a: Rgb, b: Rgb, t: number): [number, number, number] => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
@@ -67,15 +68,46 @@ export function finMask(u: number, v: number, spines: number, spineEnd: number, 
 
 const DEFAULT_MEMBRANE = [0.8, 0.8, 0.85, 0.55, 0.7] as const;
 
+/**
+ * Where (t, y) falls among the scales: rows that run a little obliquely (up and back, as a fish's scale rows do),
+ * each row shifted by half a scale and by a jitter of its own, and gently waved, so the scales never form a grid.
+ * The shader repeats this rule exactly (shader.ts), so the painted scales and their relief lie on each other.
+ */
+export const SCALE_TILT = 0.3;
+export const hash1 = (x: number): number => {
+  const v = Math.sin(x * 12.9898) * 43758.5453;
+  return v - Math.floor(v);
+};
+export function scaleCell(t: number, y: number, sz: number): { sx: number; sy: number; row: number } {
+  const sy = (y - SCALE_TILT * t * sz * 2) / (sz * 0.72);
+  const row = Math.floor(sy);
+  const sx = t / sz + (row / 2 - Math.floor(row / 2)) + hash1(row) * 0.3 + 0.12 * Math.sin(sy * 0.9 + t * 7);
+  return { sx, sy, row };
+}
+
+/**
+ * A painted picture as a texture, straight from its bytes. (Not through a canvas: a canvas keeps its pixels
+ * premultiplied by their alpha, and a skin whose alpha carries something else, how silvery it is or how thick a fin's
+ * membrane is, would lose most of its colour where that alpha is low.)
+ */
+export function pictureTexture(d: Uint8Array, n: number, anisotropy = 4): THREE.DataTexture {
+  const tex = new THREE.DataTexture(d, n, n, THREE.RGBAFormat, THREE.UnsignedByteType);
+  tex.flipY = false;
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = anisotropy;
+  tex.generateMipmaps = true;
+  tex.minFilter = THREE.LinearMipmapLinearFilter;
+  tex.magFilter = THREE.LinearFilter;
+  tex.wrapS = THREE.ClampToEdgeWrapping;
+  tex.wrapT = THREE.ClampToEdgeWrapping;
+  tex.needsUpdate = true;
+  return tex;
+}
+
 /** Paint the atlas of a species. */
 export function paintSkin(shape: FishShape, p: Painter, variants: number, seed: number): THREE.Texture {
   const o = outline(shape);
-  const canvas = document.createElement("canvas");
-  canvas.width = ATLAS;
-  canvas.height = ATLAS;
-  const ctx = canvas.getContext("2d")!;
-  const img = ctx.createImageData(ATLAS, ATLAS);
-  const d = img.data;
+  const d = new Uint8Array(ATLAS * ATLAS * 4);
   const n1 = noise2(seed + 11);
   const n2 = noise2(seed + 29);
   const band = BODY_PX / variants;
@@ -91,10 +123,7 @@ export function paintSkin(shape: FishShape, p: Painter, variants: number, seed: 
         let g = g0;
         let b = b0;
         // scales: offset rows of rounded scales, each a shade of its own, the edge behind it a little darker
-        const sz = p.scale;
-        const sy = y / (sz * 0.72);
-        const rowI = Math.floor(sy);
-        const sx = t / sz + (rowI & 1 ? 0.5 : 0);
+        const { sx, sy, row: rowI } = scaleCell(t, y, p.scale);
         const cx = sx - Math.floor(sx);
         const cy = sy - rowI - 0.5;
         const rim = smooth(0.32, 0.5, Math.hypot(cx - 0.42, cy * 1.1));
@@ -117,12 +146,19 @@ export function paintSkin(shape: FishShape, p: Painter, variants: number, seed: 
         }
         // the lips
         const lip = segDist(t, y, 0, shape.mouthY, 0.045, shape.mouthY - 0.012);
-        if (lip < 0.006) {
-          const l = 1 - smooth(0.003, 0.006, lip);
+        const lw = p.lipWidth ?? 0.006;
+        if (lip < lw) {
+          const l = 1 - smooth(lw * 0.5, lw, lip);
           const lc = p.lips ?? shade([r, g, b], 0.5);
           r += (lc[0] - r) * l;
           g += (lc[1] - g) * l;
           b += (lc[2] - b) * l;
+        }
+        if (p.lipWidth && lip < 0.003) {
+          const m = 1 - smooth(0.0012, 0.003, Math.abs(y - (shape.mouthY - (t / 0.045) * 0.012)));
+          r *= 1 - 0.75 * m * (t < 0.05 ? 1 : 0);
+          g *= 1 - 0.75 * m * (t < 0.05 ? 1 : 0);
+          b *= 1 - 0.75 * m * (t < 0.05 ? 1 : 0);
         }
         // the eye
         const de = Math.hypot(t - te, y - ye) / re;
@@ -173,15 +209,5 @@ export function paintSkin(shape: FishShape, p: Painter, variants: number, seed: 
           d[i + 3] = Math.max(0, Math.min(255, a * 255));
         }
       }
-  ctx.putImageData(img, 0, 0);
-  const tex = new THREE.CanvasTexture(canvas);
-  tex.flipY = false;
-  tex.colorSpace = THREE.SRGBColorSpace;
-  tex.anisotropy = 4;
-  tex.generateMipmaps = true;
-  tex.minFilter = THREE.LinearMipmapLinearFilter;
-  tex.magFilter = THREE.LinearFilter;
-  tex.wrapS = THREE.ClampToEdgeWrapping;
-  tex.wrapT = THREE.ClampToEdgeWrapping;
-  return tex;
+  return pictureTexture(d, ATLAS, 4);
 }

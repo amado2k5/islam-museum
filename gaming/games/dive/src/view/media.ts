@@ -138,8 +138,9 @@ export class Media {
   model(kind: "rock" | "coral", id: string): Model | undefined {
     return this.models.get(`${kind}/${id}`);
   }
+  /** The models that came, in the order of their names (never in the order they happened to arrive: the world is grown from this list, and must be the same world every time). */
   loaded(kind: "rock" | "coral"): Model[] {
-    return [...this.models.entries()].filter(([k]) => k.startsWith(`${kind}/`)).map(([, m]) => m);
+    return [...this.models.entries()].filter(([k]) => k.startsWith(`${kind}/`)).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)).map(([, m]) => m);
   }
 
   describe(): Record<string, unknown> {

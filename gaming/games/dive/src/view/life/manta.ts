@@ -13,7 +13,7 @@ import { Fn, attribute, cos, float, max, mix, normalLocal, normalGeometry, norma
 import type { V4 } from "../tsl";
 import { Builder } from "./fish";
 import { inst, rotateQ } from "./shader";
-import { mixc } from "./skin";
+import { mixc, pictureTexture } from "./skin";
 import { clamp, fbm, noise2, smooth } from "./util";
 
 const BODY = 0, LOBE = 1, TAIL = 2;
@@ -133,12 +133,7 @@ export function mantaGeometry(level: 0 | 1 | 2): THREE.BufferGeometry {
 
 export function mantaSkin(seed: number): THREE.Texture {
   const N = 1024;
-  const canvas = document.createElement("canvas");
-  canvas.width = N;
-  canvas.height = N;
-  const ctx = canvas.getContext("2d")!;
-  const img = ctx.createImageData(N, N);
-  const d = img.data;
+  const d = new Uint8Array(N * N * 4);
   const mott = fbm(seed + 17);
   const spots = noise2(seed + 23);
   for (let py = 0; py < N; py++)
@@ -156,8 +151,10 @@ export function mantaSkin(seed: number): THREE.Texture {
         const along = (ax - 0.06) / 0.28;
         const frontEdge = 0.17 - 0.05 * clamp(along, 0, 1) - 0.18 * Math.max(0, ax - 0.06);
         const backEdge = 0.02 - 0.18 * clamp(along, 0, 1);
-        const inPatch = smooth(0.06, 0.09, ax) * smooth(-0.004, 0.02, frontEdge - z) * smooth(-0.03, 0.02, z - backEdge) * (1 - smooth(0.26, 0.34, ax));
-        c = mixc(c, mixc([0.78, 0.8, 0.82], [0.62, 0.65, 0.68], m), inPatch * 0.95);
+        // (grey-white rather than white, their edges soft and broken by the mottling, fading toward the wing)
+        const inPatch = smooth(0.06, 0.11, ax) * smooth(-0.01, 0.04, frontEdge - z) * smooth(-0.05, 0.03, z - backEdge) * (1 - smooth(0.2, 0.34, ax));
+        const broken = smooth(0.25, 0.6, mott(x * 40 + 7, z * 40, 2));
+        c = mixc(c, mixc([0.5, 0.52, 0.55], [0.36, 0.38, 0.41], m), inPatch * (0.55 + 0.25 * broken));
         // a paler wash at the trailing edge of the wing, as the black thins
         c = mixc(c, [0.2, 0.22, 0.24], smooth(0.25, 0.45, ax) * 0.25);
         // the mouth's dark rim and the white inside, at the very front
@@ -187,12 +184,7 @@ export function mantaSkin(seed: number): THREE.Texture {
       d[i + 2] = c[2] * 255;
       d[i + 3] = 255;
     }
-  ctx.putImageData(img, 0, 0);
-  const tex = new THREE.CanvasTexture(canvas);
-  tex.flipY = false;
-  tex.colorSpace = THREE.SRGBColorSpace;
-  tex.anisotropy = 8;
-  return tex;
+  return pictureTexture(d, N, 8);
 }
 
 export function mantaMaterial(tex: THREE.Texture): THREE.MeshStandardNodeMaterial {

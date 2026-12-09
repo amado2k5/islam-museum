@@ -10,7 +10,8 @@ import * as THREE from "three/webgpu";
 import { Fn, abs, attribute, cos, cross, dFdx, dFdy, dot, float, floor, fract, fwidth, length, max, mix, normalLocal, normalView, normalize, positionGeometry, positionView, normalGeometry, sign, sin, smoothstep, step, texture, uniform, varying, vec2, vec3, vec4, positionWorld, reflect, normalWorld } from "three/tsl";
 import { type Medium, openWater } from "../optics";
 import type { F, V3, V4 } from "../tsl";
-import { ATLAS, BODY_PX, FIN_PX, NOSE_Z } from "./fish";
+import { ATLAS, BODY_PX, FIN_PX, NOSE_Z, outline } from "./fish";
+import { SCALE_TILT } from "./skin";
 import type { FishSpecies } from "./species";
 
 /** Turn a vector by a unit quaternion. */
@@ -104,8 +105,13 @@ export function fishMaterial(sp: FishSpecies, atlas: THREE.Texture, m: Medium): 
   const eyeD = length(vec2(vBody.x.sub(eye.t), vBody.y.sub(eye.y))).div(eye.r);
   const inEye = body.mul(float(1).sub(smoothstep(0.85, 1.0, eyeD)));
   const colour = tex.rgb.mul(vLook.y);
-  mat.colorNode = vec4(colour, mix(tex.a, float(1), body));
-  mat.opacityNode = mix(tex.a, float(1), body);
+  // A fin's membrane: where the painting thins it, it is not drawn as a partial coverage (four samples a pixel make a
+  // visible checker of it) but as a whole surface that is darker in itself and lets the water's light through (below).
+  // Only the cut margins (the notches between spines, the ragged edge) are cut, with a soft edge.
+  const thin = float(1).sub(tex.a).mul(float(1).sub(body));
+  const cover = mix(smoothstep(0.18, 0.42, tex.a), float(1), body);
+  mat.colorNode = vec4(colour.mul(float(1).sub(thin.mul(0.55))), cover);
+  mat.opacityNode = cover;
   // the fins' membranes are partly see-through: their alpha becomes the share of the pixel's samples they cover
   // (the picture is drawn with four samples and its alpha is set to one at the end), their cut margins none
   mat.alphaToCoverage = true;
@@ -114,15 +120,26 @@ export function fishMaterial(sp: FishSpecies, atlas: THREE.Texture, m: Medium): 
   // scales: rows of overlapping scales, each a low dome that rises toward its free edge behind; drawn as a relief in
   // metres and faded where a scale is smaller than a few pixels
   const sz = sp.paint.scale;
-  const sy = vBody.y.div(sz * 0.72);
+  const sy = vBody.y.sub(vBody.x.mul(SCALE_TILT * sz * 2)).div(sz * 0.72);
   const ri = floor(sy);
-  const sx = vBody.x.div(sz).add(fract(ri.mul(0.5)));
+  const sx = vBody.x.div(sz).add(fract(ri.mul(0.5))).add(fract(sin(ri.mul(12.9898)).mul(43758.5453)).mul(0.3)).add(sin(sy.mul(0.9).add(vBody.x.mul(7))).mul(0.12));
   const cx = fract(sx).sub(0.42);
   const cy = fract(sy).sub(0.5).mul(1.1);
   const dome = float(1).sub(smoothstep(0.32, 0.5, length(vec2(cx, cy)))).mul(cx.add(0.6));
   const fade = float(1).sub(smoothstep(0.12, 0.35, fwidth(sx)));
-  const h = dome.mul(sz * 0.05 * sp.relief).mul(vBody.z).mul(fade).mul(body).mul(float(1).sub(inEye));
+  // the gill cover: a thin plate whose free edge stands a little proud of the flank behind it
+  const o = outline(sp.shape);
+  const yr = vBody.y.div(o.H);
+  const dg = vBody.x.sub(float(sp.shape.gill).add(yr.mul(yr).mul(0.025)).sub(yr.mul(0.012)));
+  const operculum = smoothstep(-0.07, -0.003, dg).mul(float(1).sub(smoothstep(-0.003, 0.002, dg))).mul(0.006);
+  // the eye bulges as a lens in its socket
+  const lens = float(1).sub(smoothstep(0.0, 1.0, eyeD)).mul(eye.r * 0.35).mul(inEye);
+  const h = dome.mul(sz * 0.05 * sp.relief).mul(fade).mul(float(1).sub(inEye)).add(operculum).add(lens).mul(vBody.z).mul(body);
   mat.normalNode = bumped(h, normalView);
+  // the body shades itself: the belly and the underside of the head see little of the light that comes down through
+  // the water, and less of the light scattered from all round than the back does (indirect light only)
+  const nWo = normalize(normalWorld);
+  mat.aoNode = mix(float(1), mix(float(0.38), float(1), smoothstep(-0.85, 0.7, nWo.y)), body);
   // silvery skin mirrors the water about it: the open water in the reflected direction, by its silver share
   const silver = tex.a.mul(body);
   const view = normalize(positionWorld.sub(m.eye));
@@ -130,6 +147,13 @@ export function fishMaterial(sp: FishSpecies, atlas: THREE.Texture, m: Medium): 
   const r = reflect(view, nW);
   const depth = max(positionWorld.y.negate(), 0);
   const fres = float(1).sub(max(dot(view.negate(), nW), 0)).pow(2).mul(0.6).add(0.4);
-  mat.emissiveNode = openWater(m, depth, r).mul(silver).mul(fres).mul(0.9);
+  const mirror = openWater(m, depth, r).mul(silver).mul(fres).mul(0.9);
+  // the eye: a wet lens holds a small bright image of the window of light overhead
+  const hl = length(vec2(vBody.x.sub(eye.t - eye.r * 0.28), vBody.y.sub(eye.y + eye.r * 0.32))).div(eye.r);
+  const glint = float(1).sub(smoothstep(0.1, 0.22, hl)).mul(inEye);
+  const sky = openWater(m, depth, vec3(0, 1, 0));
+  // a fin's membrane lets the water's light through it, coloured by the membrane
+  const through = openWater(m, depth, view).mul(tex.rgb.mul(0.7).add(0.3)).mul(thin.mul(0.9).add(float(1).sub(body).mul(0.15)));
+  mat.emissiveNode = mirror.add(sky.mul(glint).mul(2.2)).add(through);
   return mat;
 }

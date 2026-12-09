@@ -13,7 +13,7 @@
 // Everything is built here by rule, from measurements in metres; the stone is the pack's photographs where the
 // pack is present and plain colour where it is not.
 import * as THREE from "three/webgpu";
-import { abs, attribute, cameraViewMatrix, cross, dot, float, length, max, min, mix, mx_fractal_noise_float, mx_noise_float, normalWorld, normalize, positionWorld, sin, smoothstep, step, texture, vec2, vec3 } from "three/tsl";
+import { abs, attribute, cameraPosition, cameraViewMatrix, cross, dot, float, length, max, min, mix, mx_fractal_noise_float, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalize, normalWorld, positionWorld, sin, smoothstep, step, texture, vec2, vec3 } from "three/tsl";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
@@ -256,10 +256,37 @@ function marbleMaterial(y0: number): THREE.MeshStandardNodeMaterial {
   const stain = smoothstep(-0.1, 0.5, mx_fractal_noise_float(p.mul(0.9).add(vec3(4.4, 1.1, 7.7)), 3, 2, 0.5));
   // (what faces up takes the whole sun: it is held a little darker, as a film of silt would hold it)
   const open = float(1).sub(smoothstep(0.5, 0.95, n.y).mul(0.3));
-  const clean = mix(mix(vec3(0.4, 0.385, 0.35).mul(cloud), vec3(0.37, 0.32, 0.24), stain.mul(0.32)), vec3(0.25, 0.27, 0.29), vein.mul(0.45)).mul(open);
-  const white = mix(clean, vec3(0.17, 0.19, 0.13), hollow.mul(0.85));
-  const aged = sea(white, mix(float(0.62), float(0.92), hollow), p, n.y, y, 0.85);
+  const vein2 = float(1).sub(smoothstep(0.0, 0.035, abs(sin(p.x.mul(8.3).sub(p.y.mul(4.1)).add(p.z.mul(9.7)).add(warp.mul(9)))))).mul(0.5);
+  const clean = mix(mix(vec3(0.4, 0.385, 0.35).mul(cloud), vec3(0.37, 0.32, 0.24), stain.mul(0.4)), vec3(0.25, 0.27, 0.29), max(vein, vein2).mul(0.6)).mul(open);
+  let white: V3 = mix(clean, vec3(0.17, 0.19, 0.13), hollow.mul(0.85));
+  // ---- What the years under the sea have done to the upright faces too. A diver at arm's length of a shaft sees
+  // no polished stone: the skin is etched and granular, pitted in colonies by the sponges and worms that bore
+  // into lime, filmed with algae that lies thicker in runs down the stone, and crusted here and there with the
+  // pale pink of coralline algae. (The small things are drawn only as near as a pixel can hold them.)
+  const near = smoothstep(8, 2.2, p.sub(cameraPosition).length());
+  const grain = mx_noise_float(p.mul(46)).mul(0.6).add(mx_noise_float(p.mul(120)).mul(0.4)).mul(near);
+  const colony = smoothstep(0.0, 0.42, mx_fractal_noise_float(p.mul(1.9).add(vec3(7.3, 2.2, 5.1)), 3, 2, 0.5));
+  const pit = smoothstep(0.21, 0.09, mx_worley_noise_float(p.mul(64).add(mx_noise_vec3(p.mul(9)).mul(0.6)))).mul(colony).mul(near);
+  const run = mx_noise_float(vec3(p.x.mul(11), p.y.mul(0.8), p.z.mul(11))).mul(0.5).add(0.5);
+  const spread = mx_fractal_noise_float(p.mul(1.15).add(vec3(1.9, 6.4, 3.3)), 4, 2, 0.55).mul(0.5).add(0.5);
+  const film = smoothstep(0.45, 0.6, spread.add(run.sub(0.5).mul(0.3)).add(grain.mul(0.05)));
+  // (coralline crust: ragged-edged patches, mottled, never round; it keeps to the shade more than to the sun)
+  const ragged = mx_fractal_noise_float(p.mul(2.6).add(vec3(5.9, 0.4, 8.1)), 5, 2.1, 0.62).add(mx_noise_float(p.mul(37)).mul(0.07));
+  const crust = smoothstep(0.34, 0.42, ragged).mul(float(1).sub(smoothstep(0.3, 0.9, n.y)));
+  // (no two stones of a court weather alike: the tone wanders from block to block of the sea's own making)
+  const tone = mx_fractal_noise_float(p.mul(0.55).add(vec3(3.3, 9.1, 0.7)), 3, 2, 0.5).mul(0.16).add(0.95);
+  const streak = smoothstep(0.56, 0.9, run).mul(smoothstep(0.2, 0.75, spread)).mul(0.26);
+  white = white.mul(grain.mul(0.075).add(1)).mul(tone).mul(float(1).sub(streak)) as unknown as V3;
+  white = mix(white, mix(vec3(0.17, 0.165, 0.09), vec3(0.115, 0.135, 0.08), run), film.mul(0.68));
+  const mottle = mx_noise_float(p.mul(31)).mul(0.5).add(0.5);
+  // (its growing edge is paler than its body)
+  const margin = smoothstep(0.34, 0.42, ragged).mul(float(1).sub(smoothstep(0.42, 0.5, ragged)));
+  white = mix(white, mix(mix(vec3(0.27, 0.165, 0.185), vec3(0.34, 0.24, 0.25), mottle), vec3(0.42, 0.37, 0.36), margin.mul(0.7)), crust.mul(0.8));
+  white = mix(white, vec3(0.1, 0.1, 0.085), pit.mul(float(1).sub(crust)).mul(0.82));
+  const relief = grain.mul(0.0007).sub(pit.mul(0.0035)).add(crust.mul(near).mul(0.0026)).sub(film.mul(near).mul(0.0006));
+  const aged = sea(white, mix(float(0.62), float(0.92), hollow).add(film.mul(0.2)).add(crust.mul(0.1)).min(0.95), p, n.y, y, 0.85);
   material.colorNode = aged.colour;
+  material.normalNode = cameraViewMatrix.transformDirection(bumped(n, p, relief as unknown as F));
   material.roughnessNode = aged.rough;
   material.metalnessNode = float(0);
   return material;

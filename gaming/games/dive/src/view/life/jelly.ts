@@ -9,7 +9,7 @@ import { Fn, abs, attribute, dot, float, fract, length, max, mix, normalLocal, n
 import type { F, V3, V4 } from "../tsl";
 import { Builder } from "./fish";
 import { inst, rotateQ } from "./shader";
-import { mixc } from "./skin";
+import { mixc, pictureTexture } from "./skin";
 import { clamp, noise2, smooth } from "./util";
 
 const BELL = 0, FRINGE = 1, ARM = 2;
@@ -47,15 +47,15 @@ export function jellyGeometry(level: 0 | 1 | 2): THREE.BufferGeometry {
     }
   b.normals(first);
   // ---- the fringe of tentacles: fine ribbons from the margin
-  const count = [120, 40, 0][level]!;
+  const count = [240, 96, 0][level]!;
   if (count) {
     first = b.idx.length;
     for (let k = 0; k < count; k++) {
       const a = ((k + 0.5) / count) * Math.PI * 2;
       const cx = Math.cos(a), cz = Math.sin(a);
       const root = [cx * 0.99, -0.02, cz * 0.99];
-      const len = 0.08 + 0.09 * ((k * 7919) % 13) / 13;
-      const w = 0.0035;
+      const len = 0.1 + 0.1 * ((k * 7919) % 13) / 13;
+      const w = 0.007;
       const seg = level === 0 ? 4 : 2;
       const start = b.count;
       for (let i = 0; i <= seg; i++) {
@@ -111,12 +111,7 @@ export function jellyGeometry(level: 0 | 1 | 2): THREE.BufferGeometry {
 
 export function jellySkin(seed: number): THREE.Texture {
   const N = 512;
-  const canvas = document.createElement("canvas");
-  canvas.width = N;
-  canvas.height = N;
-  const ctx = canvas.getContext("2d")!;
-  const img = ctx.createImageData(N, N);
-  const d = img.data;
+  const d = new Uint8Array(N * N * 4);
   const n = noise2(seed + 41);
   for (let py = 0; py < N; py++)
     for (let px = 0; px < N; px++) {
@@ -153,11 +148,7 @@ export function jellySkin(seed: number): THREE.Texture {
       d[i + 2] = c[2] * 255;
       d[i + 3] = clamp(alpha, 0, 1) * 255;
     }
-  ctx.putImageData(img, 0, 0);
-  const tex = new THREE.CanvasTexture(canvas);
-  tex.flipY = false;
-  tex.colorSpace = THREE.SRGBColorSpace;
-  return tex;
+  return pictureTexture(d, N, 4);
 }
 
 /** The contraction of the bell at a phase: quick to close, slow to open. */
@@ -202,7 +193,7 @@ export function jellyMaterial(tex: THREE.Texture): THREE.MeshStandardNodeMateria
   const view = normalize(cameraPosition.sub(positionWorld));
   const edge = float(1).sub(abs(dot(normalize(normalWorld), view))).pow(2);
   const isFringeF = step(0.5, attribute("fin", "vec4").x).mul(step(attribute("fin", "vec4").x, 1.5));
-  const alpha = mix(mix(float(0.3), float(0.22), isFringeF), t.a.add(edge.mul(0.35)), isBellF);
+  const alpha = mix(mix(float(0.3), float(0.55), isFringeF), t.a.add(edge.mul(0.35)), isBellF);
   mat.colorNode = vec4(mix(vec3(0.85, 0.82, 0.9), t.rgb, isBellF), alpha.min(0.85));
   mat.emissiveNode = t.rgb.mul(0.06);
   mat.roughnessNode = float(0.2);

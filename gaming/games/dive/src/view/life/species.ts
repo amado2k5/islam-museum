@@ -5,8 +5,8 @@
 // and ends, how many spines and soft rays it has, the shape of the tail. Colours are those of the living fish in
 // daylight at a few metres (the water then takes its share).
 import { type FishShape, type Outline } from "./fish";
-import { type Painter, type Rgb, finMask, mixc, rayLine, segDist, shade } from "./skin";
-import { noise2, smooth } from "./util";
+import { type Painter, type Rgb, finMask, hash1, mixc, rayLine, scaleCell as scaleCellOf, segDist, shade } from "./skin";
+import { fbm, noise2, smooth } from "./util";
 
 /** How a species swims: the shader's body wave and fin beat, the simulation's speeds. */
 export interface Swim {
@@ -47,6 +47,7 @@ export interface FishSpecies {
 }
 
 const rag = noise2(77);
+const barWobble = noise2(57);
 const ragged = (x: number) => rag(x, 0.5);
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -147,14 +148,14 @@ const CHROMIS_PAINT: Painter = {
   iris: [0.55, 0.75, 0.7],
   body(t, y, _v, o) {
     const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
-    let c = mixc([0.72, 0.9, 0.82], [0.36, 0.8, 0.62], smooth(-0.8, 0.2, rel));
-    c = mixc(c, [0.3, 0.66, 0.78], smooth(0.2, 0.95, rel) * 0.55);
-    // a blue sheen along the flank, strongest behind the head
-    c = mixc(c, [0.35, 0.68, 1], Math.exp(-(((rel - 0.1) / 0.35) ** 2)) * smooth(0.15, 0.4, t) * 0.35);
-    return [c[0], c[1], c[2], 0.55 + 0.3 * smooth(0.2, -0.6, rel)];
+    // apple green, a little bluer over the back, pale on the belly; the iridescence is a sheen, not a mirror
+    let c = mixc([0.7, 0.9, 0.7], [0.36, 0.8, 0.5], smooth(-0.8, 0.1, rel));
+    c = mixc(c, [0.26, 0.64, 0.58], smooth(0.25, 0.95, rel) * 0.6);
+    c = mixc(c, [0.42, 0.78, 0.78], Math.exp(-(((rel - 0.15) / 0.3) ** 2)) * smooth(0.15, 0.4, t) * 0.25);
+    return [c[0], c[1], c[2], 0.22 + 0.18 * smooth(0.2, -0.6, rel)];
   },
   fin(tile, u, v) {
-    let c: [number, number, number] = mixc([0.5, 0.82, 0.8], [0.7, 0.9, 0.95], v);
+    let c: [number, number, number] = mixc([0.45, 0.8, 0.62], [0.68, 0.88, 0.8], v);
     let mask = 1;
     if (tile === 0) mask = finMask(u, v, 12, 0.55, ragged);
     if (tile === 1) mask = finMask(u, v, 2, 0.15, ragged);
@@ -293,11 +294,15 @@ const BUTTERFLY_PAINT: Painter = {
     const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
     let c = mixc([1, 0.88, 0.35], [1, 0.8, 0.08], smooth(-0.9, 0.3, rel));
     // thin orange-red lines, upright, bowed a little backward at the middle
-    const tl = t + 0.025 * (1 - (y / o.H) ** 2);
+    // (they are not ruled: each wanders a little, some are fainter or finer, and they fade out toward the belly)
+    const tl = t + 0.025 * (1 - (y / o.H) ** 2) + (barWobble(t * 9, y * 14) - 0.5) * 0.012;
     const k = (tl - 0.3) / 0.058;
     if (k > -0.4 && t < 0.97) {
-      const f = Math.abs(k - Math.round(k));
-      c = mixc(c, [0.95, 0.42, 0.08], (1 - smooth(0.06, 0.13, f)) * 0.85 * smooth(0.24, 0.32, tl));
+      const line = Math.round(k);
+      const f = Math.abs(k - line);
+      const width = 0.05 + 0.05 * hash1(line + 3.1);
+      const strength = (0.55 + 0.4 * hash1(line + 7.7)) * (1 - smooth(-0.2, -0.85, y / o.H) * 0.7);
+      c = mixc(c, [0.92, 0.45, 0.1], (1 - smooth(width, width + 0.06, f)) * strength * smooth(0.24, 0.32, tl));
     }
     // the blue-grey cheek patch: from the eye down across the gill cover to the throat
     const inPatch = t > 0.12 && t < 0.28 && y < 0.15 && y > -0.2;
@@ -345,7 +350,7 @@ const SOHAL_SHAPE: FishShape = {
   eye: { t: 0.17, y: 0.1, r: 0.036 },
   dorsal: { t0: 0.22, t1: 0.92, h: [[0, 0.05], [0.1, 0.09], [0.5, 0.1], [0.85, 0.11], [1, 0.03]], rake: 0.25, spines: 9, spineEnd: 0.35, rays: 30 },
   anal: { t0: 0.42, t1: 0.9, h: [[0, 0.05], [0.15, 0.1], [0.8, 0.11], [1, 0.03]], rake: 0.3, spines: 3, spineEnd: 0.12, rays: 28 },
-  caudal: { shape: "lunate", mid: 0.1, lobe: 0.5, spread: 0.85, rays: 16 },
+  caudal: { shape: "lunate", mid: 0.12, lobe: 0.32, spread: 0.72, rays: 16 },
   pectoral: { t: 0.28, y: -0.04, base: 0.085, len: 0.25, shape: "pointed", rest: 0.3, tilt: 0.45, fan: 0.9, rays: 16 },
   pelvic: { t: 0.3, y: 0, base: 0.03, len: 0.15, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
   gill: 0.26,
@@ -356,12 +361,12 @@ const SOHAL_PAINT: Painter = {
   iris: [0.2, 0.25, 0.35],
   body(t, y, _v, o) {
     const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
-    let c = mixc([0.9, 0.92, 0.94], [0.62, 0.66, 0.74], smooth(-0.6, 0.6, rel));
+    let c = mixc([0.84, 0.86, 0.88], [0.56, 0.6, 0.68], smooth(-0.6, 0.6, rel));
     // close dark stripes along the body, following its outline
     const ky = rel * 11;
     const f = Math.abs(ky - Math.round(ky));
-    const stripe = (1 - smooth(0.13, 0.24, f)) * smooth(-0.55, -0.2, rel) * smooth(0.12, 0.2, t) * (1 - smooth(0.88, 0.95, t));
-    c = mixc(c, [0.1, 0.12, 0.2], stripe * 0.9);
+    const stripe = (1 - smooth(0.1, 0.2, f)) * smooth(-0.55, -0.2, rel) * smooth(0.12, 0.2, t) * (1 - smooth(0.88, 0.95, t));
+    c = mixc(c, [0.16, 0.18, 0.26], stripe * 0.75);
     // the orange round the caudal spine, ringed dark
     const sp = Math.hypot((t - 0.905) / 0.045, (y - 0.012) / 0.016);
     c = mixc(c, [0.08, 0.08, 0.12], 1 - smooth(1, 1.3, sp));
@@ -369,7 +374,7 @@ const SOHAL_PAINT: Painter = {
     // orange under the pectoral base, and the dark of the head
     c = mixc(c, [1, 0.6, 0.15], 1 - smooth(0.012, 0.03, Math.hypot(t - 0.3, (y + 0.085) * 0.8)));
     c = mixc(c, [0.25, 0.28, 0.36], (1 - smooth(0.12, 0.22, t)) * smooth(-0.6, 0.2, rel) * 0.5);
-    return [c[0], c[1], c[2], 0.08];
+    return [c[0], c[1], c[2], 0.03];
   },
   fin(tile, u, v) {
     let c: [number, number, number] = [0.08, 0.09, 0.14];
@@ -412,14 +417,15 @@ const PARROT_PAINT: Painter = {
   lips: [0.35, 0.7, 0.65],
   body(t, y, _v, o) {
     const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
-    let c = mixc([0.35, 0.7, 0.6], [0.1, 0.52, 0.45], smooth(-0.6, 0.6, rel));
+    let c = mixc([0.4, 0.74, 0.58], [0.12, 0.5, 0.42], smooth(-0.6, 0.6, rel));
     // the salmon edge of every scale (the scales are large: about two dozen along the side)
-    const sz = 0.072;
-    const sy = y / (sz * 0.72);
-    const ri = Math.floor(sy);
-    const sx = t / sz + (ri & 1 ? 0.5 : 0);
-    const edge = smooth(0.34, 0.47, Math.hypot(sx - Math.floor(sx) - 0.42, (sy - ri - 0.5) * 1.1));
-    if (t > 0.25) c = mixc(c, [0.92, 0.55, 0.42], edge * 0.7 * smooth(0.25, 0.32, t));
+    const { sx, sy, row: ri } = scaleCellOf(t, y, 0.072);
+    // the edge is a crescent along the free (rear) margin of each scale, not a ring
+    const fx = sx - Math.floor(sx) - 0.42;
+    const fy = (sy - ri - 0.5) * 1.1;
+    const dd = Math.hypot(fx, fy);
+    const edge = smooth(0.34, 0.42, dd) * (1 - smooth(0.5, 0.6, dd)) * smooth(-0.05, 0.2, fx);
+    if (t > 0.25) c = mixc(c, [0.93, 0.56, 0.5], edge * 0.65 * smooth(0.25, 0.32, t));
     // the head: orange cheek with green bands from the mouth back toward the eye
     if (t < 0.3) {
       const head = 1 - smooth(0.22, 0.3, t);
@@ -428,15 +434,23 @@ const PARROT_PAINT: Painter = {
       const band2 = 1 - smooth(0.006, 0.012, segDist(t, y, 0.035, -0.03, 0.16, -0.06));
       c = mixc(c, [0.2, 0.65, 0.55], Math.max(band1, band2) * 0.9);
     }
-    // the beak plates
-    c = mixc(c, [0.55, 0.85, 0.8], (1 - smooth(0.025, 0.045, t)) * 0.9);
+    // the beak: two fused plates of teeth, pale blue-green, parted by the dark line of the mouth, each plate finely
+    // scalloped where its teeth sit; the lips behind it turquoise
+    const beak = 1 - smooth(0.03, 0.042, t + Math.abs(y - o.c(t)) * 0.25);
+    c = mixc(c, [0.62, 0.86, 0.82], beak * 0.95);
+    const gape = Math.abs(y - (-0.012 + t * 0.05));
+    c = mixc(c, [0.05, 0.12, 0.12], beak * (1 - smooth(0.0025, 0.005, gape)));
+    const teeth = Math.abs(Math.sin(t * 380)) * (1 - smooth(0.004, 0.012, gape));
+    c = mixc(c, [0.4, 0.62, 0.6], beak * teeth * 0.5);
+    c = mixc(c, [0.12, 0.62, 0.62], (smooth(0.03, 0.04, t) - smooth(0.05, 0.065, t)) * (1 - smooth(0.02, 0.05, Math.abs(y - o.c(t)))) * 0.8);
     return [c[0], c[1], c[2], 0.04];
   },
   fin(tile, u, v) {
     let c: [number, number, number];
     let mask = 1;
     if (tile === 0 || tile === 1) {
-      c = mixc([0.92, 0.55, 0.42], [0.2, 0.62, 0.65], smooth(0.6, 0.85, v));
+      c = mixc([0.95, 0.5, 0.52], [0.12, 0.7, 0.72], smooth(0.62, 0.8, v));
+      c = mixc(c, [0.12, 0.7, 0.72], 1 - smooth(0.04, 0.12, v));
       mask = tile === 0 ? finMask(u, v, 9, 0.45, ragged, 0.15) : finMask(u, v, 3, 0.2, ragged, 0.15);
     } else if (tile === 2) {
       c = mixc([0.15, 0.55, 0.5], [0.92, 0.55, 0.4], (1 - smooth(0.05, 0.12, 0.5 - Math.abs(u - 0.5))) * smooth(0.2, 0.5, v));
@@ -453,66 +467,70 @@ const PARROT_PAINT: Painter = {
 // grown into a hump, thick lips, the head scribbled with fine wavy lines and two dark lines running back from the
 // eye, every scale of the body marked with a dark upright bar. It rows with its pectorals and cruises slowly.
 const NAPOLEON_SHAPE: FishShape = {
-  top: [[0, 0.06], [0.03, 0.1], [0.08, 0.168], [0.14, 0.225], [0.2, 0.248], [0.32, 0.24], [0.5, 0.218], [0.7, 0.168], [0.86, 0.11], [1, 0.095]],
-  bottom: [[0, 0.05], [0.06, 0.11], [0.16, 0.168], [0.35, 0.198], [0.55, 0.188], [0.72, 0.148], [0.88, 0.1], [1, 0.09]],
-  width: [[0, 0.045], [0.1, 0.082], [0.3, 0.12], [0.55, 0.112], [0.8, 0.07], [1, 0.035]],
-  mouthY: -0.005,
-  nose: 0.065,
-  section: 0.95,
-  eye: { t: 0.125, y: 0.098, r: 0.024 },
+  // the forehead rises steeply from the lips into the hump, highest above and behind the eye, then the back runs
+  // long and level to a deep tail stalk; the belly is full
+  top: [[0, 0.045], [0.03, 0.09], [0.06, 0.16], [0.1, 0.245], [0.145, 0.3], [0.19, 0.318], [0.25, 0.305], [0.36, 0.272], [0.55, 0.232], [0.74, 0.17], [0.88, 0.112], [1, 0.096]],
+  bottom: [[0, 0.03], [0.04, 0.075], [0.1, 0.14], [0.2, 0.19], [0.34, 0.218], [0.52, 0.212], [0.7, 0.162], [0.86, 0.108], [1, 0.09]],
+  width: [[0, 0.05], [0.08, 0.085], [0.22, 0.118], [0.45, 0.118], [0.7, 0.085], [0.88, 0.055], [1, 0.035]],
+  mouthY: -0.004,
+  nose: 0.05,
+  section: 0.9,
+  eye: { t: 0.135, y: 0.112, r: 0.021 },
   dorsal: { t0: 0.3, t1: 0.88, h: [[0, 0.05], [0.1, 0.075], [0.55, 0.075], [0.8, 0.13], [0.93, 0.12], [1, 0.03]], rake: 0.3, spines: 9, spineEnd: 0.5, rays: 10 },
   anal: { t0: 0.66, t1: 0.89, h: [[0, 0.05], [0.3, 0.12], [0.8, 0.13], [1, 0.03]], rake: 0.35, spines: 3, spineEnd: 0.2, rays: 8 },
-  caudal: { shape: "rounded", mid: 0.3, lobe: 0.3, spread: 0.75, rays: 14 },
-  pectoral: { t: 0.3, y: -0.02, base: 0.1, len: 0.22, shape: "rounded", rest: 0.55, tilt: 0.3, fan: 0.9, rays: 12 },
-  pelvic: { t: 0.33, y: 0, base: 0.035, len: 0.14, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
+  caudal: { shape: "rounded", mid: 0.26, lobe: 0.24, spread: 0.7, rays: 14 },
+  pectoral: { t: 0.3, y: -0.03, base: 0.11, len: 0.21, shape: "rounded", rest: 0.55, tilt: 0.3, fan: 0.95, rays: 13 },
+  pelvic: { t: 0.33, y: 0, base: 0.035, len: 0.13, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
   gill: 0.27,
+  lips: { t: 0.085, out: 0.034, thick: 0.03 },
 };
 const wavy = noise2(91);
+const maze = fbm(93);
 const NAPOLEON_PAINT: Painter = {
   scale: 0.048,
   scaleShow: 0.9,
-  iris: [0.85, 0.6, 0.25],
-  lips: [0.55, 0.62, 0.35],
+  iris: [0.9, 0.62, 0.22],
+  lips: [0.72, 0.7, 0.48],
+  lipWidth: 0.02,
   body(t, y, _v, o) {
     const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
-    let c = mixc([0.52, 0.66, 0.6], [0.2, 0.42, 0.38], smooth(-0.7, 0.7, rel));
-    // each scale marked with a dark upright bar on a paler ground
-    const sz = 0.048;
-    const sy = y / (sz * 0.72);
-    const ri = Math.floor(sy);
-    const sx = t / sz + (ri & 1 ? 0.5 : 0);
+    // olive-green over the back, blue-green on the flank, paler below
+    let c = mixc([0.68, 0.78, 0.62], [0.42, 0.6, 0.48], smooth(-0.7, 0.75, rel));
+    c = mixc(c, [0.36, 0.56, 0.54], smooth(-0.2, 0.3, rel) * (1 - smooth(0.4, 0.9, rel)) * 0.35);
+    // each scale of the body marked with a dark upright bar, the bars lining up into faint vertical rows
+    const { sx, sy, row } = scaleCellOf(t, y, 0.048);
     const fx = sx - Math.floor(sx);
-    const fy = sy - ri - 0.5;
-    const bar = (1 - smooth(0.06, 0.12, Math.abs(fx - 0.55))) * (1 - smooth(0.25, 0.4, Math.abs(fy)));
-    if (t > 0.26) c = mixc(c, [0.1, 0.22, 0.2], bar * 0.65 * smooth(0.26, 0.34, t));
-    // the head: fine wavy orange-yellow lines on blue-green, and two dark lines back from the eye
-    if (t < 0.32) {
-      const head = 1 - smooth(0.24, 0.32, t);
-      c = mixc(c, [0.3, 0.55, 0.6], head * 0.6);
-      const w = wavy(t * 40, y * 40) * 2 + y * 60;
-      const line = 1 - smooth(0.05, 0.14, Math.abs(w - Math.round(w)));
-      c = mixc(c, [0.85, 0.72, 0.35], line * head * 0.55);
-      const l1 = 1 - smooth(0.004, 0.008, segDist(t, y, 0.14, 0.1, 0.26, 0.12));
-      const l2 = 1 - smooth(0.004, 0.008, segDist(t, y, 0.14, 0.085, 0.25, 0.06));
-      c = mixc(c, [0.08, 0.1, 0.1], Math.max(l1, l2) * 0.85);
+    const fy = sy - row - 0.5;
+    const bar = (1 - smooth(0.04, 0.09, Math.abs(fx - 0.6))) * (1 - smooth(0.3, 0.46, Math.abs(fy)));
+    if (t > 0.26) c = mixc(c, [0.12, 0.24, 0.2], bar * 0.6 * smooth(0.26, 0.34, t));
+    // the head: a maze of fine wavy orange-yellow lines on green-blue, and two dark lines back from the eye
+    const head = 1 - smooth(0.25, 0.33, t);
+    if (head > 0) {
+      c = mixc(c, [0.25, 0.5, 0.52], head * 0.55);
+      const w = maze(t * 22, y * 22, 4) * 7;
+      const line = 1 - smooth(0.07, 0.17, Math.abs(w - Math.round(w)));
+      c = mixc(c, [0.9, 0.66, 0.3], line * head * 0.75);
+      const l1 = 1 - smooth(0.003, 0.007, segDist(t, y, 0.15, 0.115, 0.27, 0.13));
+      const l2 = 1 - smooth(0.003, 0.007, segDist(t, y, 0.15, 0.1, 0.26, 0.072));
+      c = mixc(c, [0.06, 0.08, 0.08], Math.max(l1, l2) * 0.85);
     }
     return [c[0], c[1], c[2], 0.04];
   },
   fin(tile, u, v) {
-    let c: [number, number, number] = mixc([0.25, 0.42, 0.38], [0.4, 0.55, 0.5], v);
+    let c: [number, number, number] = mixc([0.22, 0.4, 0.33], [0.38, 0.54, 0.46], v);
     let mask = 1;
     if (tile === 0 || tile === 1) {
       mask = tile === 0 ? finMask(u, v, 9, 0.5, ragged, 0.15) : finMask(u, v, 3, 0.2, ragged, 0.15);
-      const w = wavy(u * 30, v * 6) * 2 + v * 8;
-      c = mixc(c, [0.12, 0.2, 0.18], (1 - smooth(0.1, 0.2, Math.abs(w - Math.round(w)))) * 0.5);
+      const w = maze(u * 14, v * 4, 3) * 6;
+      c = mixc(c, [0.85, 0.62, 0.3], (1 - smooth(0.08, 0.18, Math.abs(w - Math.round(w)))) * 0.55);
     }
     if (tile === 2) {
-      const w = wavy(u * 20, v * 5) * 2 + v * 7;
-      c = mixc(c, [0.12, 0.2, 0.18], (1 - smooth(0.1, 0.2, Math.abs(w - Math.round(w)))) * 0.4);
+      const w = maze(u * 10, v * 4 + 9, 3) * 6;
+      c = mixc(c, [0.85, 0.62, 0.3], (1 - smooth(0.08, 0.18, Math.abs(w - Math.round(w)))) * 0.45);
       c = mixc(c, [0.75, 0.72, 0.45], smooth(0.85, 0.95, v) * 0.6);
     }
-    if (tile === 3) c = mixc([0.35, 0.5, 0.45], [0.7, 0.7, 0.4], smooth(0.6, 1, v) * 0.6);
-    c = shade(c, 1 - 0.12 * rayLine(u, tile === 2 ? 14 : 12));
+    if (tile === 3) c = mixc([0.32, 0.48, 0.4], [0.72, 0.68, 0.38], smooth(0.6, 1, v) * 0.6);
+    c = shade(c, 1 - 0.2 * rayLine(u, tile === 2 ? 14 : 12));
     return [c[0], c[1], c[2], mask];
   },
 };
@@ -526,7 +544,7 @@ export const FISH: Record<string, FishSpecies> = {
   fusilier: { key: "fusilier", name: "Suez fusilier (Caesio suevica)", length: 0.27, shape: FUSILIER_SHAPE, paint: FUSILIER_PAINT, variants: 1, swim: { ...CARANGIFORM, beat0: 2.4, beatPerSpeed: 1.25 }, cruise: 0.55, burst: 2.4, shy: 3, turn: 2.6, rough: 0.36, relief: 0.4, shadow: false },
   sergeant: { key: "sergeant", name: "Indo-Pacific sergeant (Abudefduf vaigiensis)", length: 0.15, shape: SERGEANT_SHAPE, paint: SERGEANT_PAINT, variants: 1, swim: { ...CARANGIFORM, env: [0.015, -0.05, 0.13], pec: 0.4, pecBeat0: 3 }, cruise: 0.3, burst: 1.3, shy: 2, turn: 3.5, rough: 0.4, relief: 0.5, shadow: false },
   butterfly: { key: "butterfly", name: "bluecheek butterflyfish (Chaetodon semilarvatus)", length: 0.17, shape: BUTTERFLY_SHAPE, paint: BUTTERFLY_PAINT, variants: 1, swim: { env: [0.006, -0.01, 0.06], wave: 1.2, beat0: 1.6, beatPerSpeed: 1.2, pec: 0.65, pecBeat0: 3.2, pecPerSpeed: 1.2, bodyShare: 0.4 }, cruise: 0.22, burst: 1, shy: 2.2, turn: 3.2, rough: 0.42, relief: 0.4, shadow: false },
-  sohal: { key: "sohal", name: "sohal surgeonfish (Acanthurus sohal)", length: 0.3, shape: SOHAL_SHAPE, paint: SOHAL_PAINT, variants: 1, swim: { env: [0.006, -0.012, 0.07], wave: 1.2, beat0: 1.4, beatPerSpeed: 1.1, pec: 0.75, pecBeat0: 2.4, pecPerSpeed: 1, bodyShare: 0.5 }, cruise: 0.45, burst: 1.8, shy: 2.5, turn: 3, rough: 0.4, relief: 0.2, shadow: false },
-  parrot: { key: "parrot", name: "rusty parrotfish (Scarus ferrugineus), terminal male", length: 0.36, shape: PARROT_SHAPE, paint: PARROT_PAINT, variants: 1, swim: { env: [0.006, -0.012, 0.075], wave: 1.2, beat0: 1.2, beatPerSpeed: 1.0, pec: 0.85, pecBeat0: 1.8, pecPerSpeed: 1.2, bodyShare: 0.35 }, cruise: 0.4, burst: 1.6, shy: 2.6, turn: 2.4, rough: 0.4, relief: 1, shadow: true },
+  sohal: { key: "sohal", name: "sohal surgeonfish (Acanthurus sohal)", length: 0.3, shape: SOHAL_SHAPE, paint: SOHAL_PAINT, variants: 1, swim: { env: [0.006, -0.012, 0.07], wave: 1.2, beat0: 1.4, beatPerSpeed: 1.1, pec: 0.75, pecBeat0: 2.4, pecPerSpeed: 1, bodyShare: 0.5 }, cruise: 0.45, burst: 1.8, shy: 2.5, turn: 3, rough: 0.4, relief: 0.35, shadow: false },
+  parrot: { key: "parrot", name: "rusty parrotfish (Scarus ferrugineus), terminal male", length: 0.36, shape: PARROT_SHAPE, paint: PARROT_PAINT, variants: 1, swim: { env: [0.006, -0.012, 0.075], wave: 1.2, beat0: 1.2, beatPerSpeed: 1.0, pec: 0.85, pecBeat0: 1.8, pecPerSpeed: 1.2, bodyShare: 0.35 }, cruise: 0.4, burst: 1.6, shy: 2.6, turn: 2.4, rough: 0.4, relief: 0.45, shadow: true },
   napoleon: { key: "napoleon", name: "humphead wrasse (Cheilinus undulatus)", length: 1.2, shape: NAPOLEON_SHAPE, paint: NAPOLEON_PAINT, variants: 1, swim: { env: [0.005, -0.01, 0.07], wave: 1.25, beat0: 0.55, beatPerSpeed: 0.9, pec: 0.8, pecBeat0: 0.9, pecPerSpeed: 1.1, bodyShare: 0.35 }, cruise: 0.45, burst: 1.6, shy: 3.5, turn: 0.9, rough: 0.45, relief: 1, shadow: true },
 };

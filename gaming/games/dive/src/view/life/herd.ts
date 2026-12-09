@@ -45,7 +45,9 @@ export class Herd {
       mesh.castShadow = lv.shadow;
       mesh.receiveShadow = true;
       mesh.name = `${name}#${i}`;
-      mesh.visible = false;
+      // always in the scene, even with nothing to draw, so its pipelines are built when the page starts and not the
+      // first time an animal of this kind comes near (a pause of a tenth of a second or more, mid-swim)
+      mesh.visible = true;
       this.group.add(mesh);
       const index = lv.geometry.getIndex();
       this.slots.push({ mesh, geometry: g, buffer, count: 0, capacity: lv.capacity, triangles: (index ? index.count : lv.geometry.getAttribute("position").count) / 3 });
@@ -76,7 +78,6 @@ export class Herd {
   end(): void {
     for (const s of this.slots) {
       s.geometry.instanceCount = s.count;
-      s.mesh.visible = s.count > 0;
       if (!s.count) continue;
       s.buffer.clearUpdateRanges();
       s.buffer.addUpdateRange(0, s.count * 16);

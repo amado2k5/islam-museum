@@ -20,6 +20,9 @@ import type { Eye, Home, LifeContext, LifeLayer } from "./types";
 import { mixKey, seeded, surge } from "./util";
 import { Wanderers } from "./wanderers";
 
+/** The humphead wrasse is not yet fit to be seen close (see where it is placed). */
+const HUMPHEAD_READY: boolean = false;
+
 /** How many of each species may be alive at once, by tier. */
 const CAPS: Record<string, Record<string, number>> = {
   ultra: { anthias: 1300, chromis: 320, fusilier: 520, sergeant: 160, butterfly: 40, sohal: 24, parrot: 36, napoleon: 4 },
@@ -41,7 +44,20 @@ const LEVELS: Record<string, [number, number, number]> = {
 /** Communities are made inside this distance and let go beyond the second. */
 const MAKE = 72;
 const DROP = 100;
+/** Communities nearer than this are made at once when wanted; the others within this many milliseconds a frame. */
+const NOW = 45;
+const BUDGET_MS = 1.5;
+/** A move longer than this between two frames is a jump; after one, only what is nearer than the second is made at once. */
+const JUMP = 20;
+const NOW_AFTER_JUMP = 10;
 const DEG = Math.PI / 180;
+
+/** A community that should be made: its key, how far it is, and how. */
+interface Wish {
+  key: number;
+  d: number;
+  make: () => Community | undefined;
+}
 
 interface Community {
   key: number;
@@ -65,6 +81,15 @@ export class Life implements LifeLayer {
   private readonly herds = new Map<string, Herd>();
   private readonly pools = new Map<string, Pool>();
   private readonly communities = new Map<number, Community>();
+  /** communities still to be made, nearest first; and lattice places found to hold nothing */
+  private queue: Wish[] = [];
+  private readonly barren = new Set<number>();
+  /** what making communities has cost: how many, in all, and the most in one running frame */
+  private made = 0;
+  private makeMs = 0;
+  private makePeak = 0;
+  private makeOne = 0;
+  private nearLast = 0;
   private readonly wanderers: Wanderers;
   private lastX = 1e9;
   private lastZ = 1e9;
@@ -164,16 +189,13 @@ export class Life implements LifeLayer {
     return out;
   }
 
-  private populate(eye: Eye, time: number): void {
+  /**
+   * What should be living about the eye: each community not yet made, with how far it is and how to make it. Cheap:
+   * nothing is made here.
+   */
+  private wanted(eye: Eye): Wish[] {
     const { ctx } = this;
-    const made: Community[] = [];
-    // ---- first let go of what is far, so its animals can be used again
-    for (const [key, c] of this.communities) {
-      if (Math.hypot(c.x - eye.x, c.z - eye.z) > DROP + c.reach) {
-        this.release(c);
-        this.communities.delete(key);
-      }
-    }
+    const out: Wish[] = [];
     // ---- the heads: the largest of any that stand together is the home
     const homes = ctx.homes(eye.x, eye.z, DROP).sort((a, b) => b.r - a.r || a.x - b.x || a.z - b.z);
     const kept: Home[] = [];
@@ -181,14 +203,11 @@ export class Life implements LifeLayer {
       if (kept.some((k) => Math.hypot(k.x - h.x, k.z - h.z) < Math.max(k.r, h.r) * 0.9 + 1.5)) continue;
       kept.push(h);
     }
-    // nearest first, so that if a species runs short it is the far heads that go without
-    kept.sort((a, b) => Math.hypot(a.x - eye.x, a.z - eye.z) - Math.hypot(b.x - eye.x, b.z - eye.z));
     for (const h of kept) {
       const key = mixKey(Math.round(h.x * 4), Math.round(h.z * 4), ctx.seed);
-      if (this.communities.has(key) || Math.hypot(h.x - eye.x, h.z - eye.z) > MAKE) continue;
-      const c: Community = { key, x: h.x, z: h.z, reach: h.r + 6, groups: this.residents(h, key) };
-      this.communities.set(key, c);
-      made.push(c);
+      const d = Math.hypot(h.x - eye.x, h.z - eye.z);
+      if (this.communities.has(key) || d > MAKE) continue;
+      out.push({ key, d, make: () => ({ key, x: h.x, z: h.z, reach: h.r + 6, groups: this.residents(h, key) }) });
     }
     // ---- the open water, from a lattice of its own
     const lattice = (cell: number, salt: number, fn: (x: number, z: number, rnd: () => number, key: number) => Group[] | undefined, reach: number) => {
@@ -199,15 +218,23 @@ export class Life implements LifeLayer {
         for (let j = cj - span; j <= cj + span; j++) {
           const key = mixKey(i, j, ctx.seed ^ salt);
           if (this.communities.has(key)) continue;
-          const rnd = seeded(key);
-          const x = (i + 0.15 + 0.7 * rnd()) * cell;
-          const z = (j + 0.15 + 0.7 * rnd()) * cell;
-          if (Math.hypot(x - eye.x, z - eye.z) > MAKE + reach) continue;
-          const groups = fn(x, z, rnd, key);
-          if (!groups) continue;
-          const c: Community = { key, x, z, reach, groups };
-          this.communities.set(key, c);
-          made.push(c);
+          const at = seeded(key);
+          const x = (i + 0.15 + 0.7 * at()) * cell;
+          const z = (j + 0.15 + 0.7 * at()) * cell;
+          const d = Math.hypot(x - eye.x, z - eye.z);
+          if (d > MAKE + reach) continue;
+          out.push({
+            key,
+            d: Math.max(0, d - reach),
+            make: () => {
+              // the same draws as above, then the community's own
+              const rnd = seeded(key);
+              rnd();
+              rnd();
+              const groups = fn(x, z, rnd, key);
+              return groups ? { key, x, z, reach, groups } : undefined;
+            },
+          });
         }
     };
     // fusiliers: streaming schools over the fore-reef and along the wall
@@ -231,20 +258,60 @@ export class Life implements LifeLayer {
     }, 12);
     // the humphead wrasse: a few over the whole reef, each with a wide round
     lattice(110, 0x3c3c, (x, z, rnd, key) => {
+      // (held back from the sea: seen at a metre its body is still a box with scales in rows, and a great fish
+      // that swims up to the diver must stand that look. Its shape and paint stay in species.ts to be finished.)
+      if (!HUMPHEAD_READY) return undefined;
       if (!inReef(x, z, 270, 545) || rnd() > 0.6) return undefined;
       const g = this.makeGroup("cruise", "napoleon", key, x, this.floorAt(x, z), z, 22, 1);
       return g ? [g] : undefined;
     }, 26);
-    // the new communities are run for a while first, so they are found in their places and in motion
-    const eyeFar: Eye = { ...eye };
-    for (const c of made) {
-      const steps = 75;
-      const dt = 1 / 12;
-      for (let s = 0; s < steps; s++) {
-        const t = time - (steps - s) * dt;
-        surge(t, this.sg);
-        for (const g of c.groups) behave(g, dt, t, eyeFar, this.sg.x, this.sg.z, this.floorAt);
+    // nearest first, so that if a species runs short it is the far ones that go without
+    return out.sort((a, b) => a.d - b.d || a.key - b.key);
+  }
+
+  /** Make one community and run its rules for a while first, so it is found in its place and in motion. */
+  private make(w: Wish, eye: Eye, time: number): void {
+    if (this.communities.has(w.key)) return;
+    const t0 = performance.now();
+    const c = w.make();
+    if (!c) {
+      this.barren.add(w.key);
+      return;
+    }
+    this.communities.set(c.key, c);
+    // (a big school is run for less time: its rules cost the square of its numbers, and a school settles fast)
+    const most = Math.max(0, ...c.groups.map((g) => g.members.length));
+    const steps = most > 60 ? 30 : 75;
+    const dt = 1 / 12;
+    for (let s = 0; s < steps; s++) {
+      const t = time - (steps - s) * dt;
+      surge(t, this.sg);
+      for (const g of c.groups) behave(g, dt, t, eye, this.sg.x, this.sg.z, this.floorAt);
+    }
+    this.made++;
+    const spent = performance.now() - t0;
+    this.makeMs += spent;
+    if (spent > this.makeOne) this.makeOne = spent;
+  }
+
+  /**
+   * Let go of what is far; list what should be made. What is near (inside NOW metres) is made at once, so nothing
+   * appears in plain view; the rest waits in a queue and is made a few at a time, nearest first, within a budget of
+   * milliseconds per frame (see update). A still picture (dt = 0) is made whole at once.
+   */
+  private populate(eye: Eye, time: number, whole: boolean, now: number): void {
+    for (const [key, c] of this.communities) {
+      if (Math.hypot(c.x - eye.x, c.z - eye.z) > DROP + c.reach) {
+        this.release(c);
+        this.communities.delete(key);
       }
+    }
+    const wishes = this.wanted(eye).filter((w) => !this.barren.has(w.key));
+    this.queue = [];
+    this.nearLast = wishes.filter((w) => w.d < now).length;
+    for (const w of wishes) {
+      if (whole || w.d < now) this.make(w, eye, time);
+      else this.queue.push(w);
     }
   }
 
@@ -252,11 +319,25 @@ export class Life implements LifeLayer {
 
   update(dt: number, time: number, eye: Eye): void {
     const t0 = performance.now();
-    if (Math.hypot(eye.x - this.lastX, eye.z - this.lastZ) > 4) {
+    const moved = Math.hypot(eye.x - this.lastX, eye.z - this.lastZ);
+    if (moved > 4) {
       this.lastX = eye.x;
       this.lastZ = eye.z;
-      this.populate(eye, time);
+      // a jump (the camera put somewhere else, not swum there) is a cut: only what is right beside the eye is made at
+      // once, the rest over the next frames, nearest first
+      this.populate(eye, time, dt === 0 || this.frames === 0, moved > JUMP ? NOW_AFTER_JUMP : NOW);
+    } else if (dt === 0 && this.queue.length) {
+      // a still picture is taken whole
+      for (const w of this.queue) this.make(w, eye, time);
+      this.queue = [];
     }
+    // the rest of what is wanted, a little at a time: nearest first, until this frame's budget is spent
+    while (this.queue.length && performance.now() - t0 < BUDGET_MS) {
+      const w = this.queue.shift()!;
+      // (the eye may have moved on since it was listed)
+      if (w.d < MAKE + 40) this.make(w, eye, time);
+    }
+    if (dt > 0 && this.frames > 30) this.makePeak = Math.max(this.makePeak, performance.now() - t0);
     if (dt > 0) {
       // a long frame is taken in steps, so the rules stay steady
       const n = Math.min(4, Math.ceil(dt / (1 / 30)));
@@ -312,12 +393,15 @@ export class Life implements LifeLayer {
       draws += st.draws;
       // a few of them, to aim a camera at
       const at: number[][] = [];
-      for (let i = 0; i < pool.cap && at.length < 4; i++) if (pool.alive[i]) at.push([+pool.px[i]!.toFixed(2), +pool.py[i]!.toFixed(2), +pool.pz[i]!.toFixed(2), +(Math.atan2(pool.hx[i]!, -pool.hz[i]!) / DEG).toFixed(0)]);
+      const order: number[] = [];
+      for (let i = 0; i < pool.cap; i++) if (pool.alive[i]) order.push(i);
+      order.sort((a, b) => Math.hypot(pool.px[a]! - this.lastX, pool.pz[a]! - this.lastZ) - Math.hypot(pool.px[b]! - this.lastX, pool.pz[b]! - this.lastZ));
+      for (const i of order.slice(0, 24)) at.push([+pool.px[i]!.toFixed(2), +pool.py[i]!.toFixed(2), +pool.pz[i]!.toFixed(2), +(Math.atan2(pool.hx[i]!, -pool.hz[i]!) / DEG).toFixed(0), +(pool.py[i]! - this.floorAt(pool.px[i]!, pool.pz[i]!)).toFixed(1)]);
       species[key] = { alive: pool.used, drawn: st.drawn, triangles: st.triangles, finest: herd.finest(), at };
     }
     const w = this.wanderers.info();
     const places = [...this.communities.values()].sort((a, b) => Math.hypot(a.x - this.lastX, a.z - this.lastZ) - Math.hypot(b.x - this.lastX, b.z - this.lastZ)).slice(0, 14).map((c) => `${c.x.toFixed(0)},${c.z.toFixed(0)}:${c.groups.map((g) => `${g.pool.species.key}${g.members.length}@${g.y.toFixed(1)}r${g.r.toFixed(1)}`).join("+")}`);
-    return { animals: animals + (w.animals as number), triangles: triangles + (w.triangles as number), draws: draws + (w.draws as number), communities: this.communities.size, places, updateMs: +this.cost.toFixed(3), updatePeakMs: +this.costPeak.toFixed(3), species, wanderers: w };
+    return { animals: animals + (w.animals as number), triangles: triangles + (w.triangles as number), draws: draws + (w.draws as number), communities: this.communities.size, queued: this.queue.length, made: this.made, makeMsEach: +(this.makeMs / Math.max(1, this.made)).toFixed(3), makePeakMs: +this.makePeak.toFixed(2), makeOneMaxMs: +this.makeOne.toFixed(2), nearAtLastMove: this.nearLast, places, updateMs: +this.cost.toFixed(3), updatePeakMs: +this.costPeak.toFixed(3), species, wanderers: w };
   }
 }
 export type { FishSpecies };

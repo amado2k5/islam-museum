@@ -83,6 +83,8 @@ export interface FishShape {
   filament?: { u: number; len: number };
   /** the gill cover's edge, t at mid-height, for the painter */
   gill: number;
+  /** fleshy lips (the humphead wrasse's): how far back they run, how far they stand out, their thickness, SL */
+  lips?: { t: number; out: number; thick: number };
 }
 
 /** The outline functions of a shape, for the geometry, the painter and the shader's eye. */
@@ -95,6 +97,8 @@ export interface Outline {
   /** the greatest half-height, for the side-view mapping of the painting */
   H: number;
   section: number;
+  /** the lips' swelling at (t, y), SL outward */
+  lip(t: number, y: number): number;
 }
 export function outline(s: FishShape): Outline {
   const top = curve(s.top);
@@ -110,7 +114,9 @@ export function outline(s: FishShape): Outline {
     const t = i / 200;
     H = Math.max(H, c(t) + up(t), down(t) - c(t));
   }
-  return { c, up, down, w, H: H * 1.04, section: s.section };
+  const L = s.lips;
+  const lip = (t: number, y: number): number => (L ? L.out * Math.exp(-(((y - s.mouthY) / L.thick) ** 2)) * (1 - smooth(L.t * 0.4, L.t, t)) : 0);
+  return { c, up, down, w, H: H * 1.04, section: s.section, lip };
 }
 const spow = (v: number, e: number) => Math.sign(v) * Math.abs(v) ** e;
 
@@ -121,7 +127,9 @@ export function bodyPoint(o: Outline, t: number, a: number): [number, number, nu
   const c = o.c(t);
   const y = c + (s > 0 ? o.up(t) : o.down(t)) * spow(s, o.section);
   const x = o.w(t) * spow(co, o.section);
-  return [x, y, NOSE_Z - t];
+  // thick lips swell outward round the mouth, and forward at the snout
+  const l = o.lip(t, y);
+  return [x + Math.sign(co) * l * Math.abs(co) ** 0.5, y, NOSE_Z - t + l * 0.6 * (1 - smooth(0, 0.04, t))];
 }
 /** How far out the flank stands at (t, y), for whatever sits on it (an eye, a fin base). */
 export function flankX(o: Outline, t: number, y: number): number {

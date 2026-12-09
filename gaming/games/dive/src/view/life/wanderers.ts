@@ -66,7 +66,7 @@ export class Wanderers {
       { geometry: turtleGeometry(0), capacity: capT, shadow: shadows },
       { geometry: turtleGeometry(1), capacity: capT, shadow: shadows },
       { geometry: turtleGeometry(2), capacity: capT, shadow: false },
-    ], turtleMaterial(turtleSkin(seed + 101)));
+    ], turtleMaterial(turtleSkin(seed + 101), ctx.medium));
     this.herdM = new Herd("manta", [
       { geometry: mantaGeometry(0), capacity: capM, shadow: shadows },
       { geometry: mantaGeometry(1), capacity: capM, shadow: shadows },
