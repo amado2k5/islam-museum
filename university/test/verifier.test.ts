@@ -5,6 +5,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { afterAll, describe, expect, it } from "vitest";
 // @ts-expect-error: plain modules without types
 import { BASE, L, add, decodePoint, encodePoint, isIdentity, multiply, publicFromSeed, strictPointProblem, strictSignatureProblem } from "../verifier/ed25519.mjs";
@@ -14,8 +15,6 @@ import { INITIAL_STATE, artifactDigest, readArtifact, verifyCandidate, verifyPoi
 import { loadPinnedVerifier, verifierDigest } from "../verifier/pinned.mjs";
 // @ts-expect-error: plain modules without types
 import { NOW, fixtureKey, makeArtifact, makeAuthority, makeIntent, recomputeEveryHash } from "../tools/lib/release-fixtures.mjs";
-// @ts-expect-error: plain modules without types
-import { pack } from "../../workers/university/tools/pack.mjs";
 
 const UNI = path.resolve(__dirname, "..");
 const TMP = fs.realpathSync.native(os.tmpdir());
@@ -62,7 +61,11 @@ describe("strict Ed25519 points (R5-02, mixed order)", () => {
 });
 
 describe("the release verifier", () => {
-  it("accepts the real packer's output for a synthetic release, and the state moves forward only", () => {
+  // The host's packer lives in workers/university; a workflow that checks out university/ alone skips this cross-check.
+  const PACKER = path.resolve(__dirname, "..", "..", "workers", "university", "tools", "pack.mjs");
+  it("accepts the real packer's output for a synthetic release, and the state moves forward only", async ({ skip }) => {
+    if (!fs.existsSync(PACKER)) { skip(); return; }
+    const { pack } = await import(pathToFileURL(PACKER).href);
     const built = makeArtifact(path.join(tmp("oie-v-built-"), "site"));
     fs.rmSync(path.join(built, "deploy-manifest.json"));
     const out = path.join(tmp("oie-v-pack-"), "r");
