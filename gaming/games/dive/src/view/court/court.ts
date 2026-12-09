@@ -287,9 +287,10 @@ function corniceMaterial(k: Looks, y0: number): THREE.MeshStandardNodeMaterial {
   // each hollow kept some of its paint, blue or red or the ochre that carried the gilding, and silt lies in it;
   // the ribs between are rubbed back to the plaster
   const hollow = attribute("cavity", "float") as unknown as F;
-  const which = mx_noise_float(vec3(p.x.mul(3.1), p.y.mul(4.2), 3.3));
+  const which = mx_noise_float(vec3(p.x.mul(1.4), p.y.mul(2.1), 3.3));
   const paint = mix(mix(vec3(0.1, 0.19, 0.42), vec3(0.46, 0.12, 0.07), step(-0.1, which)), vec3(0.55, 0.38, 0.1), step(0.22, which));
-  const held = smoothstep(0.25, 0.8, hollow).mul(mx_noise_float(p.mul(2.2)).mul(0.3).add(0.62));
+  // (traces: most of the paint is gone, and what is left lies deep in the hollows in patches, not cell by cell)
+  const held = smoothstep(0.45, 0.92, hollow).mul(smoothstep(-0.25, 0.35, mx_noise_float(p.mul(1.3).add(vec3(2.4, 7.7, 1.9))))).mul(0.62);
   const depth = float(1).sub(hollow.mul(0.45));
   const aged = sea(mix(s.colour, paint, held).mul(depth), s.rough, p, n.y, p.y.sub(y0) as unknown as F, 0.8);
   material.colorNode = aged.colour;
@@ -465,40 +466,77 @@ function ragged(x0: number, x1: number, level: number, seed: number): [number, n
 }
 
 /**
- * A cornice of muqarnas along x from 0 to `length`, hanging from y = 0 down... built upward: `tiers` rows of small
- * niches, each row standing farther out than the one below and half a niche aside, so that every niche springs
- * from between two beneath it. It faces north (toward -z) from the wall face at z = 0.
+ * A cornice of muqarnas along x from 0 to `length`, built upward from y = 0: `tiers` rows of niches, each row
+ * standing farther out than the one below and half a pair aside, so that every rib springs from over a niche.
+ * It faces north (toward -z) from the wall face at z = 0.
+ *
+ * What makes muqarnas read as muqarnas and not as a honeycomb is its rhythm and its points: the niches are taller
+ * than they are wide and pointed at the head, a wide one and a narrow one by turns; the ribs between them come
+ * down to a foot that hangs clear of the row beneath; and from the feet of the lowest ribs hang small drops.
+ * `cell` is the mean width of a niche, `rise` the height of a row, `out` how far each row oversails the last.
  */
 function muqarnas(length: number, tiers: number, cell: number, rise: number, out: number): THREE.BufferGeometry {
   const pos: number[] = [];
   const idx: number[] = [];
   const hollow: number[] = [];
-  const NU = 14;
-  const NV = 10;
+  const NU = 16;
+  const NV = 14;
+  const pair = cell * 2;
+  const wide = cell * 1.24;
+  const drops: THREE.BufferGeometry[] = [];
+  const clamp = (x: number): number => Math.max(0, Math.min(length, x));
   for (let t = 0; t < tiers; t++) {
-    const shift = t % 2 === 0 ? 0 : 0.5;
-    const count = Math.ceil(length / cell) + 1;
-    for (let i = -1; i < count; i++) {
-      const x0 = (i + shift) * cell;
-      const base = pos.length / 3;
-      for (let b = 0; b <= NV; b++)
+    const shift = t % 2 === 0 ? 0 : cell;
+    const back = t * out;
+    const pairs = Math.ceil(length / pair) + 2;
+    for (let i = -1; i < pairs; i++) {
+      for (let k = 0; k < 2; k++) {
+        const x0 = i * pair - shift + (k === 0 ? 0 : wide);
+        const w = k === 0 ? wide : pair - wide;
+        if (x0 + w <= 0 || x0 >= length) continue;
+        // the narrow niche is the shallower and its head the lower: the eye reads it as the rib's own face
+        const deep = k === 0 ? 0.92 : 0.6;
+        const crown = k === 0 ? 1 : 0.84;
+        const base = pos.length / 3;
+        for (let b = 0; b <= NV; b++)
+          for (let a = 0; a <= NU; a++) {
+            const u = a / NU;
+            const v = b / NV;
+            const side = Math.abs(2 * u - 1);
+            // the head of the niche: a pointed arch, steep at the sides and meeting in a point over the middle
+            const head = crown * Math.pow(1 - side, 0.5);
+            const across = Math.pow(Math.max(0, 1 - side ** 2.2), 0.7);
+            const recess = v < head ? across * Math.pow(Math.max(0, 1 - Math.pow(v / Math.max(head, 1e-4), 1.9)), 0.62) : 0;
+            pos.push(clamp(x0 + u * w), t * rise + v * rise, -(back + out * (1 - deep * recess)));
+            hollow.push(recess * (k === 0 ? 1 : 0.7));
+          }
+        for (let b = 0; b < NV; b++)
+          for (let a = 0; a < NU; a++) {
+            const q = base + b * (NU + 1) + a;
+            // (wound to face out from the wall, toward -z)
+            idx.push(q, q + NU + 1, q + 1, q + 1, q + NU + 1, q + NU + 2);
+          }
+        // the underside of the row, from the front of the row beneath out to the feet of the ribs: without it a
+        // diver looking up sees through the cornice
+        const under = pos.length / 3;
         for (let a = 0; a <= NU; a++) {
-          const u = a / NU;
-          const s = b / NV;
-          const x = Math.max(0, Math.min(length, x0 + u * cell));
-          // A niche: hollow in its middle at the foot, its hood curving forward to the front of its row at a pointed
-          // crown; its two edges are the ribs it shares with its neighbours, and they stand at the front all the way up.
-          const across = Math.pow(Math.max(0, 1 - Math.abs(2 * u - 1) ** 1.5), 0.6);
-          const recess = across * Math.pow(Math.max(0, 1 - Math.pow(s * (1 + 0.25 * (1 - across)), 1.7)), 0.6);
-          pos.push(x, t * rise + s * rise, -(t * out + out * (1 - 0.9 * recess)));
-          hollow.push(recess);
+          const front = base + a;
+          pos.push(pos[front * 3]!, t * rise, -back, pos[front * 3]!, t * rise, pos[front * 3 + 2]!);
+          hollow.push(0.35, 0.1);
         }
-      for (let b = 0; b < NV; b++)
         for (let a = 0; a < NU; a++) {
-          const k = base + b * (NU + 1) + a;
-          // (wound to face out from the wall, toward -z)
-          idx.push(k, k + NU + 1, k + 1, k + 1, k + NU + 1, k + NU + 2);
+          const q = under + a * 2;
+          idx.push(q, q + 1, q + 2, q + 2, q + 1, q + 3);
         }
+        // a drop hangs from the foot of every rib of the lowest row, and from every other one above it
+        const at = x0;
+        if (at > 0.02 && at < length - 0.02 && (t === 0 || k === 0)) {
+          const h = rise * (t === 0 ? 0.46 : 0.3);
+          const drop = new THREE.ConeGeometry(Math.min(w, pair - w) * 0.3, h, 4, 1).rotateY(Math.PI / 4).rotateX(Math.PI);
+          drop.scale(1, 1, (out * 0.62) / (Math.min(w, pair - w) * 0.42));
+          drops.push(drop.translate(at, t * rise - h / 2, -(back + out * 0.66)));
+        }
+      }
     }
   }
   const g = new THREE.BufferGeometry();
@@ -507,7 +545,7 @@ function muqarnas(length: number, tiers: number, cell: number, rise: number, out
   g.setIndex(idx);
   g.computeVertexNormals();
   // the plain moulding that the rows carry, and the foot they spring from
-  return join([g, box(length, 0.12, tiers * out + 0.07, length / 2, tiers * rise, -(tiers * out + 0.07) / 2), box(length, 0.05, 0.05, length / 2, -0.05, -0.025)]);
+  return join([g, ...drops, box(length, 0.12, tiers * out + 0.07, length / 2, tiers * rise, -(tiers * out + 0.07) / 2), box(length, 0.05, 0.05, length / 2, -0.05, -0.025)]);
 }
 
 /** An eight-pointed star in plan (two squares crossed), for the basin. */
@@ -603,7 +641,7 @@ export class Court {
     const windows = [-3.5, 3.5, 6.0].map((wx): [number, number][] => [[wx - 0.3, 2.25], [wx + 0.3, 2.25], ...archLine(wx - 0.3, wx + 0.3, 2.9, 0.12, 5).reverse()]);
     add(slab(wall, WALL_Z, WALL_T, windows), wallMaterial(looks, y0, DADO, PANEL, undefined, [0, 1]), "far-wall");
     const cornice = corniceMaterial(looks, y0);
-    add(muqarnas(HALF_W + 5.0, 4, 0.36, 0.22, 0.17).translate(-5.0, WALL_H - 0.88, WALL_Z), cornice, "far-cornice");
+    add(muqarnas(HALF_W + 5.0, 3, 0.21, 0.88 / 3, 0.2).translate(-5.0, WALL_H - 0.88, WALL_Z), cornice, "far-cornice");
 
     // ---- the low side walls, tile to the crest and broken above it
     for (const side of [-1, 1]) {
@@ -629,7 +667,7 @@ export class Court {
     // east of the last column the springing of the fallen arch still juts out; above it the wall is broken back
     arcade.push([east, IMPOST_Y], [east + 0.45, IMPOST_Y + 0.3], ...stair(east + 0.45, IMPOST_Y + 0.3, east - 0.7, ARCADE_TOP, seed + 21), [west, ARCADE_TOP]);
     add(slab(arcade, PORTICO_Z - PORTICO_T / 2, PORTICO_T), wallMaterial(looks, y0, 0, [3.05, PIERCED[1]], PIERCED), "arcade");
-    add(muqarnas(east - 0.7 - west, 3, 0.32, 0.18, 0.14).translate(west, ARCADE_TOP - 0.54, PORTICO_Z - PORTICO_T / 2), cornice, "arcade-cornice");
+    add(muqarnas(east - 0.7 - west, 2, 0.19, 0.27, 0.17).translate(west, ARCADE_TOP - 0.54, PORTICO_Z - PORTICO_T / 2), cornice, "arcade-cornice");
 
     // ---- what fell: blocks of the east bay on the paving and over the platform's edge
     const rubble: THREE.BufferGeometry[] = [];

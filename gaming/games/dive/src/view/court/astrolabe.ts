@@ -411,20 +411,28 @@ function brass(m: Medium, face?: Pattern, back?: Pattern, worn = 0.5): THREE.Mes
   const tone = mx_fractal_noise_float(pw.mul(5.5), 3, 2, 0.5);
   colour = colour.mul(mix(vec3(1.08, 0.94, 0.8), vec3(0.96, 1.02, 1.08), tone.mul(0.5).add(0.5))) as unknown as V3;
   const fine = mx_noise_float(pw.mul(70)).mul(0.5).add(0.5);
+  // Brass that has lain in the sea is not bright all over. Most of it has gone to a brown-black tarnish that
+  // hardly shines; the bright metal is left where it stands proud and is rubbed, along the rims and the raised
+  // lines. That, and not one gold colour, is what makes it read as old metal.
+  const film = smoothstep(-0.28, 0.3, mx_fractal_noise_float(pw.mul(2.6).add(vec3(4.2, 1.1, 7.7)), 3, 2, 0.55).add(fine.sub(0.5).mul(0.3)));
+  const tarnish = film.mul(float(1).sub(smoothstep(0.72, 0.98, proud).mul(0.35))).mul(0.55 + worn * 0.4).clamp(0, 1);
+  colour = mix(colour, mix(vec3(0.2, 0.125, 0.05), vec3(0.3, 0.2, 0.08), fine), tarnish.mul(0.86)) as unknown as V3;
   // (verdigris comes in small blooms with hard edges, thickest where water lies still, not in soft clouds)
   const bloom = mx_fractal_noise_float(pw.mul(17).add(vec3(3.3, 9.1, 5.7)), 4, 2.1, 0.6);
-  const patch = smoothstep(0.42, 0.54, bloom.add(mx_noise_float(pw.mul(3.1)).mul(0.22)));
+  const patch = smoothstep(0.46, 0.56, bloom.add(mx_noise_float(pw.mul(3.1)).mul(0.22)));
   const cut = float(1).sub(proud);
   const green = cut.mul(0.95).add(patch.mul(worn).mul(fine.mul(0.35).add(0.65))).clamp(0, 1);
   // (in the cuts it is dark and old; out on the face it is the pale bloom)
-  const verdigris = mix(mix(vec3(0.09, 0.26, 0.21), vec3(0.17, 0.37, 0.3), fine), mix(vec3(0.06, 0.18, 0.145), vec3(0.11, 0.27, 0.21), fine), patch.mul(float(1).sub(cut)));
+  // (a bloom on the face is matt, so the sun lights it fully while the metal beside it only mirrors the dim sea:
+  // at the colour it has in the hand it shows as a pale chip of paint. It is given at about half that.)
+  const verdigris = mix(mix(vec3(0.07, 0.22, 0.18), vec3(0.12, 0.3, 0.25), fine), mix(vec3(0.022, 0.085, 0.07), vec3(0.04, 0.125, 0.1), fine), patch.mul(float(1).sub(cut)));
   // (a chalk of lime on what faces up, as on everything that lies long under the sea)
   const lime = smoothstep(0.55, 0.95, (normalWorld as unknown as V3).y).mul(smoothstep(0.3, 0.7, mx_noise_float(pw.mul(19)))).mul(0.6);
   let c: V3 = mix(colour, verdigris, green);
   c = mix(c, vec3(0.36, 0.35, 0.3), lime);
   material.colorNode = c;
-  material.metalnessNode = float(0.92).mul(float(1).sub(green)).mul(float(1).sub(lime));
-  material.roughnessNode = mix(mix(rough, float(0.92), green), float(0.95), lime);
+  material.metalnessNode = float(0.82).sub(tarnish.mul(0.46)).mul(float(1).sub(green)).mul(float(1).sub(lime));
+  material.roughnessNode = mix(mix(rough.add(tarnish.mul(0.26)).min(0.95), float(0.92), green), float(0.95), lime);
   material.normalNode = transformNormalToView(normal);
   material.envNode = surroundings(m);
   return material;
