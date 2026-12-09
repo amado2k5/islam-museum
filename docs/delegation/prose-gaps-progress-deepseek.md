@@ -309,3 +309,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-44` (4 event pages).** Ottoman-Safavid, Mamluk-Portuguese and two battles.
 - **8 Dec 2026, packet `deepseek-work-45` (4 event pages).** Ottoman wars from the sixteenth to the twentieth century.
 - **9 Dec 2026, packet `deepseek-work-46` (4 event pages).** Ottoman risings and campaigns.
+- **9 Dec 2026, packet `deepseek-work-47` (4 event pages).** Battles from the twelfth to the twentieth century.
