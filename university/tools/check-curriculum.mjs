@@ -9,6 +9,7 @@ import { parse } from "yaml";
 import { UNI } from "./lib/lesson.mjs";
 import { loadCurriculum, coverage } from "./lib/curriculum.mjs";
 import { checkCourse, loadSpine } from "./check-course.mjs";
+import { checkNames, NAME_LANGS } from "./lib/names.mjs";
 
 const strict = process.argv.includes("--strict");
 const cur = loadCurriculum();
@@ -62,11 +63,17 @@ let lessonBad = 0;
 for (const c of cur.courses.values()) for (const l of c.lessons) if (l.file && !l.written) { lessonBad++; for (const e of l.problems.slice(0, 4)) err(`${c.code}/${l.id}: ${e}`); }
 if (strict && missing.length) err(`${missing.length} units have no specification: ${missing.join(" ")}`);
 
+// 6. Names in the other interface languages: only known keys, nothing forbidden, and a count of what is there.
+const named = checkNames(cur, cur.names);
+for (const b of cur.namesBroken) err(`names: ${b}`);
+for (const e of named.errors.slice(0, 40)) err(e);
+
 const cov = coverage(cur);
 const hours = slots.reduce((a, s) => a + (s.kind === "elective" ? 80 : cur.courses.get(s.code)?.hours || 80), 0);
 if (hours !== 4800) err(`the sixty places add up to ${hours} hours, not 4,800`);
 console.log(`places: ${slots.length} in 10 semesters, ${hours} hours; specializations: ${cur.tracks.length}`);
 console.log(`units: ${cov.courses}; specified: ${cov.specified} (${specOk} pass, ${specBad} fail); missing: ${missing.length ? missing.join(" ") : "none"}`);
+console.log(`names in other languages (${named.total} each): ${NAME_LANGS.map((l) => `${l} ${named.counts[l].have}`).join(", ")}`);
 console.log(`lessons: ${cov.lessons} planned in the specifications on disk; ${cov.written} written and passing; ${lessonBad} failing; ${cov.words.toLocaleString("en")} words`);
 console.log(`labs: ${labs.size} named; open: ${[...openLabs].join(", ") || "none"}; most wanted and not yet open: ${[...wanted].filter(([l]) => !openLabs.has(l)).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([l, n]) => `${l} (${n})`).join(", ") || "none"}`);
 for (const n of notes) console.log("note: " + n);

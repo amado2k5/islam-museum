@@ -33,7 +33,7 @@ if (target === "release") {
   }
 }
 const cov = coverage(cur);
-const labsDoc = parse(fs.readFileSync(path.join(UNI, "curriculum", "labs.yaml"), "utf8")).labs;
+const labsDoc = cur.labs;
 const labs = labsDoc.map((l) => ({ ...l, status: fs.existsSync(path.join(UNI, "src", "client", "labs", l.id + ".ts")) ? "open" : "soon" }));
 const stamp = Date.now().toString(36);
 const site = { cur, target, T, dict, cov, labs, stamp, builtAt: new Date().toISOString().slice(0, 10) };
@@ -72,7 +72,7 @@ for (const c of cur.courses.values()) for (const l of c.lessons) if (l.written) 
 // ---- data for the scripts
 const catalog = {
   v: stamp,
-  courses: Object.fromEntries([...cur.courses.values()].map((c) => [c.code, { k: c.kind, y: c.year, s: c.semester, st: c.strand, h: c.hours, t: { en: c.title.en, ar: c.title.ar }, r: c.requires, cc: c.concurrent || [], tr: c.track || null, ei: c.elective_index || null, sp: c.hasSpec ? 1 : 0, l: c.lessons.map((l) => [l.id, l.minutes, l.written ? 1 : 0]) }])),
+  courses: Object.fromEntries([...cur.courses.values()].map((c) => [c.code, { k: c.kind, y: c.year, s: c.semester, st: c.strand, h: c.hours, t: c.title, r: c.requires, cc: c.concurrent || [], tr: c.track || null, ei: c.elective_index || null, sp: c.hasSpec ? 1 : 0, l: c.lessons.map((l) => [l.id, l.minutes, l.written ? 1 : 0]) }])),
   slots: cur.slots.map((s) => ({ c: s.code, s: s.semester, y: s.year, k: s.kind, st: s.strand, ei: s.elective_index || null })),
   tracks: cur.tracks.map((t) => ({ id: t.id, p: t.prefix, t: t.title, c: t.courses, f: t.foundation || [] })),
   strands: cur.programme.strands.map((s) => ({ id: s.id, t: s.title })),

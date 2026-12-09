@@ -1,15 +1,17 @@
 // What the learner's record means: percentages, mastery states, due cards. All derived, nothing stored twice.
 import { state, today, addDays, save, type CardRec } from "./store";
 
-export interface Course { k: string; y: number; s: number; st: string; h: number; t: { en: string; ar?: string }; r: string[]; cc: string[]; tr: string | null; ei: number | null; sp: number; l: [string, number, number][] }
-export interface Catalog { v: string; courses: Record<string, Course>; slots: { c: string; s: number; y: number; k: string; st: string; ei: number | null }[]; tracks: { id: string; p: string; t: { en: string; ar?: string }; c: string[]; f: string[] }[]; strands: { id: string; t: { en: string; ar?: string } }[] }
+/** A name in the interface languages; English is always there. */
+export type Names = { en: string } & Record<string, string | undefined>;
+export interface Course { k: string; y: number; s: number; st: string; h: number; t: Names; r: string[]; cc: string[]; tr: string | null; ei: number | null; sp: number; l: [string, number, number][] }
+export interface Catalog { v: string; courses: Record<string, Course>; slots: { c: string; s: number; y: number; k: string; st: string; ei: number | null }[]; tracks: { id: string; p: string; t: Names; c: string[]; f: string[] }[]; strands: { id: string; t: Names }[] }
 export type Mastery = "not_started" | "learning" | "practiced" | "demonstrated" | "retained" | "needs_review";
 
 export let cat: Catalog = { v: "", courses: {}, slots: [], tracks: [], strands: [] };
 let T: Record<string, string> = {};
 export const lang = document.documentElement.lang || "en";
 export const t = (key: string, vars?: Record<string, string | number>): string => { const s = T[key] ?? key; return vars ? s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m)) : s; };
-export const title = (o: { en: string; ar?: string } | undefined): string => (o ? (lang === "ar" && o.ar ? o.ar : o.en) : "");
+export const title = (o: Names | undefined): string => (o ? o[lang] || o.en : "");
 export const $ = <E extends Element = HTMLElement>(sel: string, root: ParentNode = document): E | null => root.querySelector<E>(sel);
 export const $$ = <E extends Element = HTMLElement>(sel: string, root: ParentNode = document): E[] => [...root.querySelectorAll<E>(sel)];
 export const esc = (s: string): string => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
