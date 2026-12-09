@@ -12,10 +12,14 @@ export const HOST_LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
  * host and their UAT twins alike. It holds a language code and nothing else. */
 export const LANG_COOKIE = "im-lang";
 
-/** The museum host that belongs to the host this game was served from: the UAT games belong to the UAT museum;
- * the production games, a local preview and anything else belong to the museum itself. */
+/** The UAT hosts that are served beside the UAT museum: the games', and DIVE's own (dive.islam.museum has a UAT twin
+ * of its own; DIVE is not one of the games and shares only this package with them). */
+const UAT_HOSTS: readonly string[] = ["uat-games.islam.museum", "uat-dive.islam.museum"];
+
+/** The museum host that belongs to the host this game was served from: the UAT games (and the UAT copy of DIVE)
+ * belong to the UAT museum; the production hosts, a local preview and anything else belong to the museum itself. */
 export function museumBase(hostname: string = location.hostname): string {
-  return hostname === "uat-games.islam.museum" ? "https://uat.islam.museum" : "https://islam.museum";
+  return UAT_HOSTS.includes(hostname) ? "https://uat.islam.museum" : "https://islam.museum";
 }
 
 /** The language a visitor last chose, as the shared cookie holds it, or null when they never chose one. */

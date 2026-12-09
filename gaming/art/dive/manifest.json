@@ -1,0 +1,2991 @@
+{
+ "format": "im.dive.media",
+ "version": 1,
+ "licence": "CC0 (every asset; evidence in sources.json)",
+ "total_bytes": 168149243,
+ "counts": {
+  "texture": 20,
+  "rock": 14,
+  "coral": 27
+ },
+ "assets": [
+  {
+   "id": "sand_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Sand 01 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/sand_01_c.webp",
+     "bytes": 764002,
+     "sha256": "cbf42e7ef975a595e878b14f1a88478db2882b8ccece60ff484421ff68a480ad"
+    },
+    {
+     "path": "tex/sand_01_c.1k.webp",
+     "bytes": 234686,
+     "sha256": "cbebe1386c01ef04f2ea6d8c42efaa3d2a9326f2e0d6025250a44673e4822ee9"
+    },
+    {
+     "path": "tex/sand_01_n.webp",
+     "bytes": 1028028,
+     "sha256": "a4b704e9d2521b16d24d3f5f843af24df8a1fa962ce733fafa7d1d16e10d071c"
+    },
+    {
+     "path": "tex/sand_01_n.1k.webp",
+     "bytes": 346812,
+     "sha256": "e8bee04c832d329da4292cfc1f5b70479daa9e1b98cd1f791eed8bf9a131f8fa"
+    }
+   ]
+  },
+  {
+   "id": "coast_sand_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coast Sand 01 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/coast_sand_01_c.webp",
+     "bytes": 1133438,
+     "sha256": "efc055ea05601ba67be8e78d6f797b03e739904e40895bbfcbce5ebd9cbc677f"
+    },
+    {
+     "path": "tex/coast_sand_01_c.1k.webp",
+     "bytes": 320690,
+     "sha256": "aa3c79230e40a52845235bc7fb931987863bda647b6eab475a5a48960f96243c"
+    },
+    {
+     "path": "tex/coast_sand_01_n.webp",
+     "bytes": 1889750,
+     "sha256": "112cf2339ddcfa89e02104476af684ae54dbdfe1b9e378c204f1ac545a6b77df"
+    },
+    {
+     "path": "tex/coast_sand_01_n.1k.webp",
+     "bytes": 485478,
+     "sha256": "c69017f12cebe1de2c0b95a320d5bbb0a022cff63309b02a832206f769b65dc0"
+    }
+   ]
+  },
+  {
+   "id": "aerial_beach_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Aerial Beach 01 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/aerial_beach_01_c.webp",
+     "bytes": 526250,
+     "sha256": "8b0f70c0f9b1d5e02c800ffe01dfc0ab595a2b4f978f3da429ea550ebb8da6c4"
+    },
+    {
+     "path": "tex/aerial_beach_01_c.1k.webp",
+     "bytes": 111070,
+     "sha256": "f534d6fb7327ee5a4cdc4d4c2b62e46f8e356abd7e19200d5dbaf7e786d1f4f7"
+    },
+    {
+     "path": "tex/aerial_beach_01_n.webp",
+     "bytes": 857830,
+     "sha256": "4dcc4d594b101cd55b7f6eecde3cbb179cd8df5cc22cf1906c84ef6b8bedcc01"
+    },
+    {
+     "path": "tex/aerial_beach_01_n.1k.webp",
+     "bytes": 335978,
+     "sha256": "5f81213dcde8e3e2fdb7e75ef675ca0cb9a4733601d87749e55fcf0adb604326"
+    }
+   ]
+  },
+  {
+   "id": "coral_gravel",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coral Gravel by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/coral_gravel_c.webp",
+     "bytes": 1347782,
+     "sha256": "ddaddfca33f10170b637313eb8cf5b119a3d56f5b3326152aaf201030c4dd4d0"
+    },
+    {
+     "path": "tex/coral_gravel_c.1k.webp",
+     "bytes": 394608,
+     "sha256": "acbd2beab3c2911aeecb6f7b2a31bed7ec0b498dcf658525f0e22fdaff4d0416"
+    },
+    {
+     "path": "tex/coral_gravel_n.webp",
+     "bytes": 2311772,
+     "sha256": "15ad3cbae585a12737d1a05c20e47bd135c7e84f4f6b491a07d47c4d1b3826e7"
+    },
+    {
+     "path": "tex/coral_gravel_n.1k.webp",
+     "bytes": 595812,
+     "sha256": "43ac7c0b30d1f5e9aa98685fd1312c88c1a29b0ae292d1e9c5ed005ce94c06eb"
+    }
+   ]
+  },
+  {
+   "id": "coral_ground_02",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coral Ground 02 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/coral_ground_02_c.webp",
+     "bytes": 1024298,
+     "sha256": "25becfabd8a35feb96be4731631c06cf02a805d6c6be2c2b0ab6f42f909c60f7"
+    },
+    {
+     "path": "tex/coral_ground_02_c.1k.webp",
+     "bytes": 349956,
+     "sha256": "178d539fc48e90b522ce3ab9ba13db3c7be31e6dcedf36d891570d56f428f5f8"
+    },
+    {
+     "path": "tex/coral_ground_02_n.webp",
+     "bytes": 2113416,
+     "sha256": "70fd0c8ddec867a1bba9b698070061b702ddfe812f47f749b5755521c1703824"
+    },
+    {
+     "path": "tex/coral_ground_02_n.1k.webp",
+     "bytes": 649940,
+     "sha256": "93b2cae15e65d1883c5889beb0eb216fe1b87987c15af4b81a6631a0bafc0d61"
+    }
+   ]
+  },
+  {
+   "id": "shell_floor_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Shell Floor 01 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/shell_floor_01_c.webp",
+     "bytes": 1384970,
+     "sha256": "40b4bf0a8722471984bf03a4162f435ab74c6c5c28610c80c129cdd690564ed2"
+    },
+    {
+     "path": "tex/shell_floor_01_c.1k.webp",
+     "bytes": 425790,
+     "sha256": "f8b4e68e74acfc7654d695e63f415bc0922c4a872efb20b8f3e1cf8479a1e883"
+    },
+    {
+     "path": "tex/shell_floor_01_n.webp",
+     "bytes": 2291644,
+     "sha256": "2aadcb4734aeacb27a65d25fc2584ed31a55cbffc6bfbb2d5710f8beeb87e330"
+    },
+    {
+     "path": "tex/shell_floor_01_n.1k.webp",
+     "bytes": 662808,
+     "sha256": "69a2fd746920a0103ccd441112bb249b0351fe5bb6500a0a19c44224e3ba5e88"
+    }
+   ]
+  },
+  {
+   "id": "coral_mud_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coral Mud 01 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/coral_mud_01_c.webp",
+     "bytes": 1452812,
+     "sha256": "23196c32e3e426137b6722aad622ab50b5eecfca42d33a6aabcf2ea743afea45"
+    },
+    {
+     "path": "tex/coral_mud_01_c.1k.webp",
+     "bytes": 404686,
+     "sha256": "b472fecc24ebc1cdb5782e022a4bb25b10094b0369c28ab51b77ee3c2d7b3a99"
+    },
+    {
+     "path": "tex/coral_mud_01_n.webp",
+     "bytes": 1492114,
+     "sha256": "08cf234936a5c20f2d28166adb0b9bf4fb5359680c9f60d74d1d8205b4a26159"
+    },
+    {
+     "path": "tex/coral_mud_01_n.1k.webp",
+     "bytes": 528280,
+     "sha256": "947e84de356cea652c7af201daee4cff7e1e366306426bc28208b2740e741978"
+    }
+   ]
+  },
+  {
+   "id": "seaside_rock",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Seaside Rock by Dimitrios Savva, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/seaside_rock_c.webp",
+     "bytes": 1175340,
+     "sha256": "7d9fb81435c7c250c2e85c4d55d412194dfb2ff10bb4d11d88cc597e202fa592"
+    },
+    {
+     "path": "tex/seaside_rock_c.1k.webp",
+     "bytes": 294384,
+     "sha256": "a263fa84324e707ff2c9a95a8693094826a1d9942a9a87d54eee593668452bf5"
+    },
+    {
+     "path": "tex/seaside_rock_n.webp",
+     "bytes": 1764678,
+     "sha256": "8d67f57931b901d40b630d66d1e1ec004ae80c6f07fe7c98f4fa7b9e625cfe83"
+    },
+    {
+     "path": "tex/seaside_rock_n.1k.webp",
+     "bytes": 499626,
+     "sha256": "c85475178ddcf13c47011e06d7de28ba85f16725297b6a2cdb27ba5405bbba29"
+    }
+   ]
+  },
+  {
+   "id": "rock_pitted_mossy",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Rock Pitted Mossy by Dimitrios Savva, Rico Cilliers, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/rock_pitted_mossy_c.webp",
+     "bytes": 1318186,
+     "sha256": "51c949bfa082370270a12fdd1b501bc79b2a4482a88eba079e715b291b34c8c9"
+    },
+    {
+     "path": "tex/rock_pitted_mossy_c.1k.webp",
+     "bytes": 350332,
+     "sha256": "be39884765cf4d1e743c403df316b57cc49b3e6039f49f73bafdb42fb0dc894e"
+    },
+    {
+     "path": "tex/rock_pitted_mossy_n.webp",
+     "bytes": 1796200,
+     "sha256": "174430f5171d675373972e67e39d40f88dcd4b827f23c2dbf5036de4f62528ae"
+    },
+    {
+     "path": "tex/rock_pitted_mossy_n.1k.webp",
+     "bytes": 465290,
+     "sha256": "a3dc879d0cfe9b920e27d7ae3958103826d4e16be29242eb004c585f655f49bd"
+    }
+   ]
+  },
+  {
+   "id": "cliff_side",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Cliff Side by Dario Barresi, James Ray Cock, Jenelle van Heerden, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/cliff_side_c.webp",
+     "bytes": 837812,
+     "sha256": "aace2b81491415859e7cf718bdc43f89a5e28cc6e7cdb6f4fdcb28e441279832"
+    },
+    {
+     "path": "tex/cliff_side_c.1k.webp",
+     "bytes": 223578,
+     "sha256": "9ae10f4cc4cef7d16f06e447553ab336a69357515ab5468a2eed0c6c1f047f1e"
+    },
+    {
+     "path": "tex/cliff_side_n.webp",
+     "bytes": 1149644,
+     "sha256": "133576ed63510310e4d98bd07843f6e6a0f8d44a54e63cc0c2fb54e7260bf91f"
+    },
+    {
+     "path": "tex/cliff_side_n.1k.webp",
+     "bytes": 364908,
+     "sha256": "ae6a67e60cc653dd966361494f34f1ad297ea8eff9ab535a491025b401c58122"
+    }
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Rock Face 03 by Dario Barresi, Rico Cilliers, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/rock_face_03_c.webp",
+     "bytes": 1102492,
+     "sha256": "5e7494c6b33cbcf5e070c418e1737863b112143f02683989221bd1e9673c870e"
+    },
+    {
+     "path": "tex/rock_face_03_c.1k.webp",
+     "bytes": 272324,
+     "sha256": "595fc4e687fcfac67218fe1cb18d13acc5110d678fbad60269ebbb4da80edea0"
+    },
+    {
+     "path": "tex/rock_face_03_n.webp",
+     "bytes": 1706616,
+     "sha256": "71587ca612375f89cf6128feecc4366c5584dafd38e38f51aa06f26e648dc77d"
+    },
+    {
+     "path": "tex/rock_face_03_n.1k.webp",
+     "bytes": 488222,
+     "sha256": "0dee420969714802e9c7fd0c4d804d178cf00fa7e6c83ce1e22acd1aba44e891"
+    }
+   ]
+  },
+  {
+   "id": "coral_stone_wall",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coral Stone Wall by Dimitrios Savva, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/coral_stone_wall_c.webp",
+     "bytes": 777284,
+     "sha256": "edc4f8bdc81a074f3fdb2118c40f091aed69dd337b664502a8253976222c284d"
+    },
+    {
+     "path": "tex/coral_stone_wall_c.1k.webp",
+     "bytes": 213284,
+     "sha256": "aae44ad468f7a3685d7d02e75c4f441226a9d5aea6af7454723bf65d51962cac"
+    },
+    {
+     "path": "tex/coral_stone_wall_n.webp",
+     "bytes": 1971670,
+     "sha256": "00bd54dd3c10dbde07dcdcfd8cee99edaa6121e615faa78fd0c0148bad7fdd4d"
+    },
+    {
+     "path": "tex/coral_stone_wall_n.1k.webp",
+     "bytes": 500688,
+     "sha256": "51fc5e03c9ea9f23bb91acdad0807b7af54cd4aeae2ee1cc792d84903a9be86f"
+    }
+   ]
+  },
+  {
+   "id": "coral_fort_wall_02",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coral Fort Wall 02 by Dimitrios Savva, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/coral_fort_wall_02_c.webp",
+     "bytes": 1436682,
+     "sha256": "afbf2f2256ffcae2cbdb091151752518d91a2ffa7c325281734e435d7dd4db3d"
+    },
+    {
+     "path": "tex/coral_fort_wall_02_c.1k.webp",
+     "bytes": 357052,
+     "sha256": "ad38f20ceab3b90e9aa90505e84a11aa999753f158f9f31e2d1ad1796cc5abc4"
+    },
+    {
+     "path": "tex/coral_fort_wall_02_n.webp",
+     "bytes": 2051024,
+     "sha256": "e2b41e202cfe5b6eb778c563d9d98cfbcb09b92b7903a5151ad7a10d69ffefd4"
+    },
+    {
+     "path": "tex/coral_fort_wall_02_n.1k.webp",
+     "bytes": 552374,
+     "sha256": "d5838e53f2822a247c64fdf7997f0228eaf933f630f8cf7e023480380a285638"
+    }
+   ]
+  },
+  {
+   "id": "seaworn_sandstone_brick",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Seaworn Sandstone Brick by Dimitrios Savva, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/seaworn_sandstone_brick_c.webp",
+     "bytes": 312084,
+     "sha256": "e6cf40843bd98fc234188388c38f4cf41edf83a8289590fce21e70e86e3ca8ab"
+    },
+    {
+     "path": "tex/seaworn_sandstone_brick_c.1k.webp",
+     "bytes": 82580,
+     "sha256": "591761ad8e8e77d6dc2854b01c8907f870e91b4f44b7c3f5ba035bedd41b19a1"
+    },
+    {
+     "path": "tex/seaworn_sandstone_brick_n.webp",
+     "bytes": 1478836,
+     "sha256": "c09bb39333ed247c673168bd0e35c1ec47191e1a38553472344c8354581e179d"
+    },
+    {
+     "path": "tex/seaworn_sandstone_brick_n.1k.webp",
+     "bytes": 378758,
+     "sha256": "c22745c4b7940e0c5e4915f43b4c1d9bb411703c95c8a94656a9ebdfc4851e66"
+    }
+   ]
+  },
+  {
+   "id": "sandstone_blocks_05",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Sandstone Blocks 05 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/sandstone_blocks_05_c.webp",
+     "bytes": 1063832,
+     "sha256": "77d7303f1d37ba815570c30daa8696a491098d44ef30a5a387d909f394374b8e"
+    },
+    {
+     "path": "tex/sandstone_blocks_05_c.1k.webp",
+     "bytes": 315138,
+     "sha256": "463fd89bbd775dd91cf688d690b1b2dbb252b384314681aea06972da934471cf"
+    },
+    {
+     "path": "tex/sandstone_blocks_05_n.webp",
+     "bytes": 1890424,
+     "sha256": "d16eb16e2c1e52b540d9c8cbf91013998a95d621fb6bd175928741cae3e93ff1"
+    },
+    {
+     "path": "tex/sandstone_blocks_05_n.1k.webp",
+     "bytes": 538516,
+     "sha256": "6ec3b0321be51cf43a270715b8ca200f48352852b47c83a0ecfcda8fe359dafc"
+    }
+   ]
+  },
+  {
+   "id": "marble_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Marble 01 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/marble_01_c.webp",
+     "bytes": 328016,
+     "sha256": "d953245555901cff183fb1054224c01f5ba9f603773da13c2ec962f41fd005b6"
+    },
+    {
+     "path": "tex/marble_01_c.1k.webp",
+     "bytes": 67274,
+     "sha256": "18d1233b55e8c01586c3acb797754849e27bc79133e8aa72099be78cfbaf8513"
+    },
+    {
+     "path": "tex/marble_01_n.webp",
+     "bytes": 73336,
+     "sha256": "c89b05b1e8bf1e36b16e80ccf7a55430c96abb655d08e70ab4dd342806f591f4"
+    },
+    {
+     "path": "tex/marble_01_n.1k.webp",
+     "bytes": 19688,
+     "sha256": "da62ef79580bab3a174cfc73c83ffdc1b13f1446e110214818d6c724c0192f46"
+    }
+   ]
+  },
+  {
+   "id": "white_plaster_02",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "White Plaster 02 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/white_plaster_02_c.webp",
+     "bytes": 1393052,
+     "sha256": "dfc2d15167e8d2d61a90b15936d4c1c13fc9d55ab4842660b87a0f7fdb6aabc0"
+    },
+    {
+     "path": "tex/white_plaster_02_c.1k.webp",
+     "bytes": 324690,
+     "sha256": "08f9991dfec1fc195b8a01f340a82ec6fe31ac0ec4341447924d5bd9dd60157d"
+    },
+    {
+     "path": "tex/white_plaster_02_n.webp",
+     "bytes": 1659958,
+     "sha256": "03925047e5aa16a30aff8dbbbc80f909ebc34dfc89a20493974e1c6f22a2533b"
+    },
+    {
+     "path": "tex/white_plaster_02_n.1k.webp",
+     "bytes": 379066,
+     "sha256": "7285bdadeeb3e95222365ec80f1caffcd7864c4fe718d2fd08bbedb1fee86010"
+    }
+   ]
+  },
+  {
+   "id": "plaster_grey_04",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Plaster Grey 04 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/plaster_grey_04_c.webp",
+     "bytes": 712832,
+     "sha256": "699cffcd8eb3ceab0184ca609cf6384801d2856f60985a60a2dc5c3ccc34dfed"
+    },
+    {
+     "path": "tex/plaster_grey_04_c.1k.webp",
+     "bytes": 197560,
+     "sha256": "eaa8217791c413dc18e9b680b4fa6f8e70674c24f18f86c929daa0c792769f6d"
+    },
+    {
+     "path": "tex/plaster_grey_04_n.webp",
+     "bytes": 1750974,
+     "sha256": "6da788e89ce8837639ca4940595597b03bbe8992e5e7ecc3513be02ca4ba6bce"
+    },
+    {
+     "path": "tex/plaster_grey_04_n.1k.webp",
+     "bytes": 521790,
+     "sha256": "50e348aa160f28ef72e23ee67099805d35cde5165f9c8b818dfa426bc790dc31"
+    }
+   ]
+  },
+  {
+   "id": "weathered_brown_planks",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Weathered Brown Planks by Dimitrios Savva, Rico Cilliers, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/weathered_brown_planks_c.webp",
+     "bytes": 753584,
+     "sha256": "4882111d2f35cb48698aae08e4a1b86c7e3873743130ae16c1269d3103ed4798"
+    },
+    {
+     "path": "tex/weathered_brown_planks_c.1k.webp",
+     "bytes": 201412,
+     "sha256": "d44dd42b44d849fb5a99ad89f5c9431e321e4dfda44b164d6123e11453b002f0"
+    },
+    {
+     "path": "tex/weathered_brown_planks_n.webp",
+     "bytes": 1375510,
+     "sha256": "3d342d368237187afa6c69960a0a1ade3b09b4d9be0866779ed24c3e27eaf847"
+    },
+    {
+     "path": "tex/weathered_brown_planks_n.1k.webp",
+     "bytes": 331814,
+     "sha256": "116bcb982880645d516a03e107ee8fbde7cc4e5ce91208ae179a53d59df272ff"
+    }
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "kind": "texture",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Green Metal Rust by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "tex/green_metal_rust_c.webp",
+     "bytes": 151344,
+     "sha256": "e34c30e1e8bf948e2004ac975d595668a2f3e9e993dbe7a26983dfeea568b7d8"
+    },
+    {
+     "path": "tex/green_metal_rust_c.1k.webp",
+     "bytes": 38370,
+     "sha256": "0ddfe5b30b46c7048471258aecc5194921dd9fb41fd2e80dc6a09e4a3c61e98d"
+    },
+    {
+     "path": "tex/green_metal_rust_n.webp",
+     "bytes": 118244,
+     "sha256": "9bd34c231eb12a745a16e87e7b6e2f52eeab5b1809b8078336639fe8b6f2cf2b"
+    },
+    {
+     "path": "tex/green_metal_rust_n.1k.webp",
+     "bytes": 32524,
+     "sha256": "a943580f6fc21ce30496a69acb3f04e5edfe85b1cc07beebb4309a7897ad5274"
+    }
+   ]
+  },
+  {
+   "id": "boulder_01",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Boulder 01 by Rico Cilliers, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/boulder_01.lod0.glb",
+     "bytes": 992984,
+     "sha256": "9e23c4752c4f3a6cb9780298d51b8df355c22dfcb9514581fecc7c00a6cae05c"
+    },
+    {
+     "path": "models/rock/boulder_01.lod1.glb",
+     "bytes": 230640,
+     "sha256": "a86742651de8a19069c7c76beeb15e4a32836664fa35111e14106d3b3800d9bf"
+    },
+    {
+     "path": "models/rock/boulder_01.lod2.glb",
+     "bytes": 48012,
+     "sha256": "056aa8b884c9310ef94bd49e6e19168995ffe5ca14d7bd2752fae49d5e98c1d0"
+    },
+    {
+     "path": "models/rock/boulder_01_c.webp",
+     "bytes": 895092,
+     "sha256": "a167c1272912dc4fc934952f42c290ed505af528fd1c1b57fefdcee74271871a"
+    },
+    {
+     "path": "models/rock/boulder_01_c.1k.webp",
+     "bytes": 275534,
+     "sha256": "d50438def515ade1f694a20d16d67a42cafe0faeb2b30a58b2b43a57f8a86435"
+    },
+    {
+     "path": "models/rock/boulder_01_n.webp",
+     "bytes": 1865000,
+     "sha256": "bf2c6f9808fb88764828138766e37a47e13136dbaf6a98dea2b7e6e2aaf6f351"
+    },
+    {
+     "path": "models/rock/boulder_01_n.1k.webp",
+     "bytes": 498336,
+     "sha256": "6a82a998b3ee069e53a35aa57ba2b5658a296757b5dbf164c831ffbf09af37f6"
+    }
+   ],
+   "triangles": [
+    40000,
+    8000,
+    1200
+   ],
+   "bbox_m": [
+    1.2721,
+    1.0038,
+    1.8303
+   ],
+   "height_m": 1.0038,
+   "missing_maps": []
+  },
+  {
+   "id": "namaqualand_boulder_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Namaqualand Boulder 02 by Greg Zaal, Rico Cilliers, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/namaqualand_boulder_02.lod0.glb",
+     "bytes": 981740,
+     "sha256": "02a36caeb181528f2b27206dde5a7bda7dfaf68394999ac680d27501f2ad2a02"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_02.lod1.glb",
+     "bytes": 224120,
+     "sha256": "c51cd90b2c46d0748d8e9489699fe3f151c0323d465780eb610a60a494679a90"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_02.lod2.glb",
+     "bytes": 45044,
+     "sha256": "0ba3ce9b7a2f58da1663dbf02284c7bdc9a9ab6e26b85fa809d3317f4e3ff103"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_02_c.webp",
+     "bytes": 933470,
+     "sha256": "46b505306f605e2a90c0765869e0f6f2abfbf958f7e8f1f2bc917d388963ed49"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_02_c.1k.webp",
+     "bytes": 264096,
+     "sha256": "c7809dea820f1c4195997a54703fb1c1626510ed385eb421ca73f29b96773822"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_02_n.webp",
+     "bytes": 1459862,
+     "sha256": "c227ad71f3aa2b52eb0c75b01cb61709b2edd141a24407daa74e6e5900b86049"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_02_n.1k.webp",
+     "bytes": 406852,
+     "sha256": "a238ab94864396c1d7e16c74f53bacccae27c589d5831171aad3dd0d2ff869f6"
+    }
+   ],
+   "triangles": [
+    39999,
+    8000,
+    1200
+   ],
+   "bbox_m": [
+    2.5321,
+    0.8826,
+    1.2343
+   ],
+   "height_m": 0.8826,
+   "missing_maps": []
+  },
+  {
+   "id": "namaqualand_boulder_03",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Namaqualand Boulder 03 by Dario Barresi, Jenelle van Heerden, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/namaqualand_boulder_03.lod0.glb",
+     "bytes": 901352,
+     "sha256": "779c946bd38965ba68336647eb31ae7a2a6a614e922d8809ce8bc86da44d7821"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_03.lod1.glb",
+     "bytes": 187488,
+     "sha256": "b40a3ff13f10d901bccd59de27fae82f98f79e8d069dc50c2cdb72131ea69555"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_03.lod2.glb",
+     "bytes": 31696,
+     "sha256": "c527bbd74be53791fd5c5d7d3692309dd21062df387a54e472daa7f82b09dde3"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_03_c.webp",
+     "bytes": 917682,
+     "sha256": "9802f8a473f8b0857650779b22763f9471567cbfccf62c49ef2c0f068e3151f7"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_03_c.1k.webp",
+     "bytes": 248818,
+     "sha256": "8aff7d9d01c6c10a280b210952f08a8ced54ae63a65d87a1a54e9802811e324b"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_03_n.webp",
+     "bytes": 919634,
+     "sha256": "310eacc102698ddef49aca2394842b0c21b7a314a9a269254fc5f8962b23235e"
+    },
+    {
+     "path": "models/rock/namaqualand_boulder_03_n.1k.webp",
+     "bytes": 323300,
+     "sha256": "e1fe6f93b420000fe6bc1006eb7e79b8232a33f3cdad34cf6b3cf2a9b6283088"
+    }
+   ],
+   "triangles": [
+    40000,
+    8000,
+    1200
+   ],
+   "bbox_m": [
+    2.4071,
+    1.4732,
+    3.0654
+   ],
+   "height_m": 1.4732,
+   "missing_maps": []
+  },
+  {
+   "id": "coast_rocks_05",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coast Rocks 05 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/coast_rocks_05.lod0.glb",
+     "bytes": 1015076,
+     "sha256": "12ecfbb1008ec56b1c4981f582c301cb29640a52fb4aa968e1dad5d2ebaaa07e"
+    },
+    {
+     "path": "models/rock/coast_rocks_05.lod1.glb",
+     "bytes": 237624,
+     "sha256": "751808887a2d2ed757ffb6d12b9b6f104406d7dd2aa21d8afcb771866caef3df"
+    },
+    {
+     "path": "models/rock/coast_rocks_05.lod2.glb",
+     "bytes": 47540,
+     "sha256": "0fd37c2dca8e1e8101a3fdbcac2e0f655cc49e8d3cc7560aff86abd76a0f477c"
+    },
+    {
+     "path": "models/rock/coast_rocks_05_c.webp",
+     "bytes": 784106,
+     "sha256": "9c62989558f3ece23617653651cd812932665fbaf7ca797dae46cf183daf84ec"
+    },
+    {
+     "path": "models/rock/coast_rocks_05_c.1k.webp",
+     "bytes": 244452,
+     "sha256": "206e809533dc6b4413572c137f6cd4d42d4452f1cf00a99bdb695da4248f148b"
+    },
+    {
+     "path": "models/rock/coast_rocks_05_n.webp",
+     "bytes": 1963514,
+     "sha256": "dedf0744fbef916ad23c63a2ec985a76535645f5ff04959137770697fa69d2d7"
+    },
+    {
+     "path": "models/rock/coast_rocks_05_n.1k.webp",
+     "bytes": 598608,
+     "sha256": "b6ee37b139e27683217a7296ed9321f56d16cb9917b44679968434c03c946257"
+    }
+   ],
+   "triangles": [
+    39999,
+    7999,
+    1200
+   ],
+   "bbox_m": [
+    4.0387,
+    1.3307,
+    3.7476
+   ],
+   "height_m": 1.3307,
+   "missing_maps": []
+  },
+  {
+   "id": "coast_rocks_03",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coast Rocks 03 by Rico Cilliers, Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/coast_rocks_03.lod0.glb",
+     "bytes": 951108,
+     "sha256": "47a629e660aef7da66ba5b97b6228fa9444f7e8459a0aca1ab0166bec2b98070"
+    },
+    {
+     "path": "models/rock/coast_rocks_03.lod1.glb",
+     "bytes": 211372,
+     "sha256": "f33df0593e21d1785b20efc0d1dbad703e68eec24a60c58e9784de79e1f3720a"
+    },
+    {
+     "path": "models/rock/coast_rocks_03.lod2.glb",
+     "bytes": 40836,
+     "sha256": "f774800e151b57a9ffee3003dcad815e919ba1ad3597ed07b215156251b784f2"
+    },
+    {
+     "path": "models/rock/coast_rocks_03_c.webp",
+     "bytes": 332652,
+     "sha256": "66bfaef34b9e9149586d4df796d35a99b5f84b061c5380807ca508dc4c9b2e64"
+    },
+    {
+     "path": "models/rock/coast_rocks_03_c.1k.webp",
+     "bytes": 115294,
+     "sha256": "0eea507a70254e46d7d681b36c6fd902e7ba01411bb1aca75c988445f77a5370"
+    },
+    {
+     "path": "models/rock/coast_rocks_03_n.webp",
+     "bytes": 1974332,
+     "sha256": "079f366bce5f87d7e514f59979ccb65eb07efc4692b58ae4724944e3ba978a74"
+    },
+    {
+     "path": "models/rock/coast_rocks_03_n.1k.webp",
+     "bytes": 507202,
+     "sha256": "429d878020a6e340fd10094b8fd92a022d2dc9f1d3aa8bd971ba8ce629db8bb4"
+    }
+   ],
+   "triangles": [
+    40000,
+    8000,
+    1199
+   ],
+   "bbox_m": [
+    21.121,
+    3.1977,
+    28.2704
+   ],
+   "height_m": 3.1977,
+   "missing_maps": []
+  },
+  {
+   "id": "coast_land_rocks_03",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coast Land Rocks 03 by Rico Cilliers, Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/coast_land_rocks_03.lod0.glb",
+     "bytes": 987736,
+     "sha256": "cfd937cb6049ffb531ffa2198ec5b47f64c4b15b4f911272ff5c80b1433f9961"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_03.lod1.glb",
+     "bytes": 227268,
+     "sha256": "f42aef14e1dd5b55cef085d002e6525e05382c18ae178f48c1d11d00dccbb88e"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_03.lod2.glb",
+     "bytes": 46660,
+     "sha256": "de203fb68552690fb2758553be36fd99f2df7af9f57f9333e7a815ef0c913d25"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_03_c.webp",
+     "bytes": 574044,
+     "sha256": "a7641da916dc8616259417d59ae7afec65671be13b0edecf0487e554c48cffff"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_03_c.1k.webp",
+     "bytes": 195870,
+     "sha256": "4e81b04da910d3ee603401c8d0481c1199abfa27c0f8a86f4043f0f472e872e9"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_03_n.webp",
+     "bytes": 1750624,
+     "sha256": "db872f8b5a162af6e9f20bec978e6dcc23d001bbb75763bf6e460f297d681e62"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_03_n.1k.webp",
+     "bytes": 446692,
+     "sha256": "338beb6c9ba973edcf1dc1bcafbc9245b20b6ab71167e4a80789e80d9ffcc5b6"
+    }
+   ],
+   "triangles": [
+    40000,
+    7999,
+    1200
+   ],
+   "bbox_m": [
+    8.9752,
+    1.5277,
+    5.6304
+   ],
+   "height_m": 1.5277,
+   "missing_maps": []
+  },
+  {
+   "id": "coast_land_rocks_04",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coast Land Rocks 04 by Rico Cilliers, Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/coast_land_rocks_04.lod0.glb",
+     "bytes": 947096,
+     "sha256": "2288f3a31f87d41fbd764df8a4058a2aa26e14fd74c1bd9eadf6e2ccca555fef"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_04.lod1.glb",
+     "bytes": 208972,
+     "sha256": "35acd6bc03bea39b8a371320a697054cff8f8df5ba39abd08ced0675ed8d2f66"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_04.lod2.glb",
+     "bytes": 40356,
+     "sha256": "01fc6cba8e43601574c6f6bb4a8c559d670014fbc0f75c576a3ec91181f8651e"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_04_c.webp",
+     "bytes": 765640,
+     "sha256": "1f341b2dc5e96bc0402d4807b78367d132997365164782f1adc6dee70de8d318"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_04_c.1k.webp",
+     "bytes": 251500,
+     "sha256": "5915dcb953858640c82988cb463fa747adb0444f9fd3da070ba49090136a6187"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_04_n.webp",
+     "bytes": 1582102,
+     "sha256": "152be1c1d0938a0eaa327e92ed0c8f372d442f87f93a2816ee34c63502abe408"
+    },
+    {
+     "path": "models/rock/coast_land_rocks_04_n.1k.webp",
+     "bytes": 448998,
+     "sha256": "c4284d952b71af341d52cd64dacb7f79b4c0ac14ba640c7c8954cb0df23bd9ad"
+    }
+   ],
+   "triangles": [
+    40000,
+    8000,
+    1200
+   ],
+   "bbox_m": [
+    9.9631,
+    0.846,
+    11.5014
+   ],
+   "height_m": 0.846,
+   "missing_maps": []
+  },
+  {
+   "id": "coastal_cliff_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coastal Cliff 02 by Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/coastal_cliff_02.lod0.glb",
+     "bytes": 971268,
+     "sha256": "f9f8b0e8d9be13f9f180c0e98f9f1169f752b063267518a942cf1e9980cc580a"
+    },
+    {
+     "path": "models/rock/coastal_cliff_02.lod1.glb",
+     "bytes": 218104,
+     "sha256": "b1838f36bbe0f25697ed12fbe2459746670d8abb2e4a697d2ace43a054771428"
+    },
+    {
+     "path": "models/rock/coastal_cliff_02.lod2.glb",
+     "bytes": 42732,
+     "sha256": "1ee2d6d9ec10d1fa00ac2c9a5799472ba40e7886222afd581a1a1a259485c55b"
+    },
+    {
+     "path": "models/rock/coastal_cliff_02_c.webp",
+     "bytes": 563108,
+     "sha256": "0756abdeb2d6837ae2b44d3de483942cd36d5cd8cfe62fcb270bb39c5286e77f"
+    },
+    {
+     "path": "models/rock/coastal_cliff_02_c.1k.webp",
+     "bytes": 187330,
+     "sha256": "8c482c080fc24174a742669aa1af8f635973a9b9b5f051899b902b93b720df2f"
+    },
+    {
+     "path": "models/rock/coastal_cliff_02_n.webp",
+     "bytes": 1693242,
+     "sha256": "c0630d9b567799a1ad9d211e310c22470a09947f26212876b8e91e95b95d7789"
+    },
+    {
+     "path": "models/rock/coastal_cliff_02_n.1k.webp",
+     "bytes": 367176,
+     "sha256": "8fe62324f55c12ca45c0ddcc12fddec7163e8c0ab9b9fa3bd9a9885502b10b04"
+    }
+   ],
+   "triangles": [
+    40000,
+    7999,
+    1199
+   ],
+   "bbox_m": [
+    40.9276,
+    10.0532,
+    8.6477
+   ],
+   "height_m": 10.0532,
+   "missing_maps": []
+  },
+  {
+   "id": "coastal_cliff_04",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Coastal Cliff 04 by Rico Cilliers, Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/coastal_cliff_04.lod0.glb",
+     "bytes": 1003800,
+     "sha256": "59509bc5fdd001f8842ae61ab6118d6f98fdf4f5d9fa853dff6bdcf3ce1a1bdf"
+    },
+    {
+     "path": "models/rock/coastal_cliff_04.lod1.glb",
+     "bytes": 232908,
+     "sha256": "6e077ab069fb3ea6a0a1f3e13377bc086e31682ff2da06ea75f9ccbbabe958a9"
+    },
+    {
+     "path": "models/rock/coastal_cliff_04.lod2.glb",
+     "bytes": 49604,
+     "sha256": "a1c023d9a7067c1336d3fc736cf4fc351f13416fee8e930f79d69f7ea7b58ac2"
+    },
+    {
+     "path": "models/rock/coastal_cliff_04_c.webp",
+     "bytes": 555444,
+     "sha256": "4f39a3594f24e0dd621dbcfe2e8b11cbc23f1dbbc2cf43247be394a7e970e38d"
+    },
+    {
+     "path": "models/rock/coastal_cliff_04_c.1k.webp",
+     "bytes": 179956,
+     "sha256": "f2ec74a84f43242a2b384e2d43ef9e26c2c9ba202fb0e021738dba1288ef22cd"
+    },
+    {
+     "path": "models/rock/coastal_cliff_04_n.webp",
+     "bytes": 1908932,
+     "sha256": "8659dbdbaab2fe877274d97e2a653af151e1d3bf9fc80c76c9362b7e5af454d8"
+    },
+    {
+     "path": "models/rock/coastal_cliff_04_n.1k.webp",
+     "bytes": 516644,
+     "sha256": "e263b70e420a77cfa9510203e3cf658e740a6217b73a8781f7931d4d549a33fb"
+    }
+   ],
+   "triangles": [
+    40000,
+    8000,
+    1199
+   ],
+   "bbox_m": [
+    86.772,
+    10.9997,
+    24.2474
+   ],
+   "height_m": 10.9997,
+   "missing_maps": []
+  },
+  {
+   "id": "rock_moss_set_01",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Rock Moss Set 01 by Kless Gyzen, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/rock_moss_set_01.lod0.glb",
+     "bytes": 950100,
+     "sha256": "1dc965fe2856d1f4e689ce75de933aaca36000a89cd30514beec4c6667d87c1f"
+    },
+    {
+     "path": "models/rock/rock_moss_set_01.lod1.glb",
+     "bytes": 212108,
+     "sha256": "f3a16bfc9c80ded1a776cc864413205390522b75dbaef7ab95395edfc6ced4a2"
+    },
+    {
+     "path": "models/rock/rock_moss_set_01.lod2.glb",
+     "bytes": 43660,
+     "sha256": "d1c5aaa110e025d721f2776e9ae9050b9bbda53aef49310f31e5450195b8405a"
+    },
+    {
+     "path": "models/rock/rock_moss_set_01_c.webp",
+     "bytes": 487866,
+     "sha256": "4a1c8d4bac4b1692a69baa96cfad8dfdad96bd69cc8b19bc99f72c04b77aa24a"
+    },
+    {
+     "path": "models/rock/rock_moss_set_01_c.1k.webp",
+     "bytes": 130122,
+     "sha256": "ec1ead14159e9b60ce824e7d8edc5cec93d0dfd890b07981db488ccd6abcd268"
+    },
+    {
+     "path": "models/rock/rock_moss_set_01_n.webp",
+     "bytes": 968482,
+     "sha256": "5a72c981b138810d15dd5f973b4cc023ceb637ec6b94ec3a6ccfe00069be7abd"
+    },
+    {
+     "path": "models/rock/rock_moss_set_01_n.1k.webp",
+     "bytes": 267270,
+     "sha256": "619856fc495b37570b100ea70c6c5387776cb3c083247f4082e65891d1c8758e"
+    }
+   ],
+   "triangles": [
+    39999,
+    7999,
+    1199
+   ],
+   "bbox_m": [
+    8.0046,
+    1.7683,
+    6.9488
+   ],
+   "height_m": 1.7683,
+   "missing_maps": [
+    "no ambient occlusion map: colour used as is"
+   ]
+  },
+  {
+   "id": "rock_moss_set_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Rock Moss Set 02 by Kless Gyzen, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/rock_moss_set_02.lod0.glb",
+     "bytes": 925500,
+     "sha256": "d9181a07118b6b9865b6b1de31afa664f646271b7a85e041bcd7cfcee4c94280"
+    },
+    {
+     "path": "models/rock/rock_moss_set_02.lod1.glb",
+     "bytes": 199976,
+     "sha256": "b76b2da5b75898d59263929938ca667173fd77ab0947e7c0ed2004b7478af7a8"
+    },
+    {
+     "path": "models/rock/rock_moss_set_02.lod2.glb",
+     "bytes": 36764,
+     "sha256": "24cbf8345fa98b6a816764004590125f87fc9eb332301bb126de3a7d19a35dff"
+    },
+    {
+     "path": "models/rock/rock_moss_set_02_c.webp",
+     "bytes": 589122,
+     "sha256": "2c1dab6e04bc208fd709e4fb90f31f4387733e022f027d5fa5f90f50a83583b7"
+    },
+    {
+     "path": "models/rock/rock_moss_set_02_c.1k.webp",
+     "bytes": 156362,
+     "sha256": "2e1fb9c444ba63cd94cf452ba6aa5c61d3d07566409784b5aebabc42d5f2e2fa"
+    },
+    {
+     "path": "models/rock/rock_moss_set_02_n.webp",
+     "bytes": 1058542,
+     "sha256": "b92b68f272b0b02261905cf6ea2e6e871f1dd57fa765c024fadd2f01f869b001"
+    },
+    {
+     "path": "models/rock/rock_moss_set_02_n.1k.webp",
+     "bytes": 317046,
+     "sha256": "22394c53db1844f2a1dd6c6df2e7ba437e0d6058252eafd7fee44ad291d9fe65"
+    }
+   ],
+   "triangles": [
+    39999,
+    7999,
+    1199
+   ],
+   "bbox_m": [
+    8.2782,
+    1.3684,
+    3.4104
+   ],
+   "height_m": 1.3684,
+   "missing_maps": [
+    "no ambient occlusion map: colour used as is"
+   ]
+  },
+  {
+   "id": "sand_rocks_small_01",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Sand Rocks Small 01 by Rico Cilliers, Rob Tuytel, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/sand_rocks_small_01.lod0.glb",
+     "bytes": 1033616,
+     "sha256": "2dff7e00b9cda0375f235933c96b87c68fc3fbc793d0d90fbb966532cebe1c6e"
+    },
+    {
+     "path": "models/rock/sand_rocks_small_01.lod1.glb",
+     "bytes": 244424,
+     "sha256": "4e5923e87a899d303146687d61822c2a7ad69242a17c05eec023399093d545da"
+    },
+    {
+     "path": "models/rock/sand_rocks_small_01.lod2.glb",
+     "bytes": 52484,
+     "sha256": "72a43e569c0e275e1a27bd79e60f851ca623e8fd553da6fb9e810b79267f0b7b"
+    },
+    {
+     "path": "models/rock/sand_rocks_small_01_c.webp",
+     "bytes": 514534,
+     "sha256": "a042d76bf23b14066970cbc9f082b0fbc8755abc2be5236968545c1f1b787cb3"
+    },
+    {
+     "path": "models/rock/sand_rocks_small_01_c.1k.webp",
+     "bytes": 170526,
+     "sha256": "7dd614c2b7dcdb745a533dac928aa7eb8b74ffd9724765476cc5a0b9379d7dc1"
+    },
+    {
+     "path": "models/rock/sand_rocks_small_01_n.webp",
+     "bytes": 1745786,
+     "sha256": "affb0bdb0fce43d021cd3faa301125260c85bfc86cac649716e17345d85be18d"
+    },
+    {
+     "path": "models/rock/sand_rocks_small_01_n.1k.webp",
+     "bytes": 419430,
+     "sha256": "8767753b909796595892c4841a25925de265fce185ede7a607afabba4211553c"
+    }
+   ],
+   "triangles": [
+    39999,
+    7999,
+    1200
+   ],
+   "bbox_m": [
+    4.6266,
+    0.5349,
+    3.8831
+   ],
+   "height_m": 0.5349,
+   "missing_maps": []
+  },
+  {
+   "id": "rock_09",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Rock 09 by Jenelle van Heerden, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/rock_09.lod0.glb",
+     "bytes": 287616,
+     "sha256": "155aaaa2c4b9789d12dcbcc7bf5fbc847354f58060600b67b0f356744afb5a1f"
+    },
+    {
+     "path": "models/rock/rock_09.lod1.glb",
+     "bytes": 188856,
+     "sha256": "2f4a0aca1f56c5f051afd9c3c0b4e3d3eaaaf8833b80e51f4ba6e6664129b412"
+    },
+    {
+     "path": "models/rock/rock_09.lod2.glb",
+     "bytes": 32588,
+     "sha256": "2a1b4d6cb9dcc77f1ee2acd92771ffc37e85704f930aba2ec93814a62ec0e3c7"
+    },
+    {
+     "path": "models/rock/rock_09_c.webp",
+     "bytes": 369380,
+     "sha256": "ed05b38a1db6bc633d019948bc3b92fe4dd1bd862a30b1b0eb2753669be6abe3"
+    },
+    {
+     "path": "models/rock/rock_09_c.1k.webp",
+     "bytes": 111160,
+     "sha256": "dcf6b09ef7667adc1c040ea1ccfc25512838f302e25164bd0a8ffcf5fddc0268"
+    },
+    {
+     "path": "models/rock/rock_09_n.webp",
+     "bytes": 793758,
+     "sha256": "72d283ebd96335d28b21f07cbcc18fd9a586ae9be57e0ecb33dcb83a2bb7657d"
+    },
+    {
+     "path": "models/rock/rock_09_n.1k.webp",
+     "bytes": 262166,
+     "sha256": "a84e6a59b634eec705f2645f7f44078a223307e08fe784cfb533b55bd87599b7"
+    }
+   ],
+   "triangles": [
+    12416,
+    8000,
+    1200
+   ],
+   "bbox_m": [
+    0.074,
+    0.0329,
+    0.1446
+   ],
+   "height_m": 0.0329,
+   "missing_maps": []
+  },
+  {
+   "id": "namaqualand_cliff_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "licence": "CC0",
+   "credit": "Namaqualand Cliff 02 by Dario Barresi, Rico Cilliers, Poly Haven (polyhaven.com), CC0",
+   "files": [
+    {
+     "path": "models/rock/namaqualand_cliff_02.lod0.glb",
+     "bytes": 1023624,
+     "sha256": "5cb1fc06c02b3ad3a49d21349ed52f3e0595ad1b43efe361f2d8fcb75fdfa81a"
+    },
+    {
+     "path": "models/rock/namaqualand_cliff_02.lod1.glb",
+     "bytes": 240504,
+     "sha256": "cce637e318ae30c6aabb7398eb54488f73885e1cd26aa4beec3062e129199914"
+    },
+    {
+     "path": "models/rock/namaqualand_cliff_02.lod2.glb",
+     "bytes": 51032,
+     "sha256": "d76b5907b7224ac7e5c1934b351d3c1a48a50798bb0092d4a429afa7f1aeca31"
+    },
+    {
+     "path": "models/rock/namaqualand_cliff_02_c.webp",
+     "bytes": 495560,
+     "sha256": "0c4e5a5f0dc0294254aa2136c32e3dad65affcb8f6c76cd0f75d0c522a838c0b"
+    },
+    {
+     "path": "models/rock/namaqualand_cliff_02_c.1k.webp",
+     "bytes": 170176,
+     "sha256": "338400acfaa73e99d429c650e569d7f4fc49b8527de74bf43952255143f8e09a"
+    },
+    {
+     "path": "models/rock/namaqualand_cliff_02_n.webp",
+     "bytes": 1558468,
+     "sha256": "fead108ead6a9bb4afb2b4ad54a0390967fc213caf6b0f8db3754bc5e28960b3"
+    },
+    {
+     "path": "models/rock/namaqualand_cliff_02_n.1k.webp",
+     "bytes": 425748,
+     "sha256": "fc0c6e73d3b874bd000373c04c267470c6f68f9c046f7265f612957ae55c9348"
+    }
+   ],
+   "triangles": [
+    40000,
+    7999,
+    1200
+   ],
+   "bbox_m": [
+    20.2275,
+    7.1838,
+    6.5934
+   ],
+   "height_m": 7.1838,
+   "missing_maps": []
+  },
+  {
+   "id": "acropora-cervicornis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Acropora cervicornis, USNM 15478, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/acropora-cervicornis.lod0.glb",
+     "bytes": 1012864,
+     "sha256": "bad75b840c1f03d217c3bf4faed6fabccd724e11c4ecc6aecf6b3065669e1980"
+    },
+    {
+     "path": "models/coral/acropora-cervicornis.lod1.glb",
+     "bytes": 284952,
+     "sha256": "8bdd9fa46dab4e78299ac4f3820ecb0f9fd648e42c90dd256d17a2b03caa8ac1"
+    },
+    {
+     "path": "models/coral/acropora-cervicornis.lod2.glb",
+     "bytes": 75012,
+     "sha256": "77aa40788fc3cb49a0ccadfadf3248d66ee801c823b25299a610cf101c291ae8"
+    },
+    {
+     "path": "models/coral/acropora-cervicornis.lod3.glb",
+     "bytes": 17348,
+     "sha256": "c8ade52a94928b4192571ee02b2429f7bf45e3d78ece1771882c00252a4e6c3b"
+    },
+    {
+     "path": "models/coral/acropora-cervicornis_c.webp",
+     "bytes": 186238,
+     "sha256": "a15ce2191a5f4dca25aaa63b092e4989fa732127ced3fc74c5148d8fb79404dd"
+    },
+    {
+     "path": "models/coral/acropora-cervicornis_n.webp",
+     "bytes": 363510,
+     "sha256": "ce71912c0770866b327852e88b726581e8451f4c141c143d6107024112d62e98"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.2159,
+    0.1549,
+    0.1143
+   ],
+   "missing_maps": [],
+   "scientific_name": "Acropora cervicornis",
+   "growth_form": "branching",
+   "up": [
+    180,
+    0,
+    0
+   ],
+   "real_height_m": 0.1549
+  },
+  {
+   "id": "acropora-tutuilensis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Acropora tutuilensis, USNM 68208, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/acropora-tutuilensis.lod0.glb",
+     "bytes": 1017792,
+     "sha256": "2acb640097bed072e03ceeaff7b6ee13a6c4282c52c405e4480ad781e653fa9c"
+    },
+    {
+     "path": "models/coral/acropora-tutuilensis.lod1.glb",
+     "bytes": 287900,
+     "sha256": "37a070e6aa3413e18ca27c9b2141efd2351b1e11e4d87784a3180a77202db894"
+    },
+    {
+     "path": "models/coral/acropora-tutuilensis.lod2.glb",
+     "bytes": 69124,
+     "sha256": "3b8c1b0df47b8a190ce27d281702e92d4ed95753f6cb466212b1b628de7b6694"
+    },
+    {
+     "path": "models/coral/acropora-tutuilensis.lod3.glb",
+     "bytes": 33248,
+     "sha256": "0a0a4a02c600d2293a7ef9955027946d109e72122588dbacbf292d37df060974"
+    },
+    {
+     "path": "models/coral/acropora-tutuilensis_c.webp",
+     "bytes": 197778,
+     "sha256": "da9eaaaae23ece60071053b0df2850b7c2a75a60d2487aa5e9fb25a722f21194"
+    },
+    {
+     "path": "models/coral/acropora-tutuilensis_n.webp",
+     "bytes": 365708,
+     "sha256": "5a91010663c8dfd97a7cf2f76b5b166010b6aaad49f77ce0bc3b428eeb6389bf"
+    }
+   ],
+   "triangles": [
+    29999,
+    6000,
+    1000,
+    498
+   ],
+   "bbox_m": [
+    0.1373,
+    0.0372,
+    0.1344
+   ],
+   "missing_maps": [],
+   "scientific_name": "Acropora tutuilensis",
+   "growth_form": "branching",
+   "up": [
+    -57.6,
+    -14.7,
+    -26.5
+   ],
+   "real_height_m": 0.0372
+  },
+  {
+   "id": "acropora-pagoensis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Acropora pagoensis, USNM 68214, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/acropora-pagoensis.lod0.glb",
+     "bytes": 942880,
+     "sha256": "e7730eecc284536a371427f10e3049928e5e0974f9456914d42c4c1a8011aa52"
+    },
+    {
+     "path": "models/coral/acropora-pagoensis.lod1.glb",
+     "bytes": 254904,
+     "sha256": "de1479d934fe6f9ff72e5ab1efabfb9c3a99eb6e2bf1257eb3e3bd1f1e1bf05a"
+    },
+    {
+     "path": "models/coral/acropora-pagoensis.lod2.glb",
+     "bytes": 65060,
+     "sha256": "621df8fb5c0b74ee59647bf893ea71d5509846f12ccb4a0ef6d8afe4df9ace26"
+    },
+    {
+     "path": "models/coral/acropora-pagoensis.lod3.glb",
+     "bytes": 15136,
+     "sha256": "85060afa34612485b6e22e4bae211a69660055e16a5fd2a7bef2efa0f9f0c583"
+    },
+    {
+     "path": "models/coral/acropora-pagoensis_c.webp",
+     "bytes": 173710,
+     "sha256": "4ca71cf029e5b2b4ec4e7d17775055f1b73781399892e811f626057fcc8a9c39"
+    },
+    {
+     "path": "models/coral/acropora-pagoensis_n.webp",
+     "bytes": 294048,
+     "sha256": "fa98335fd84a3a18337f14ec4397ae3818f48059edd3ffa46008eed36bdf545e"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.091,
+    0.1217,
+    0.0722
+   ],
+   "missing_maps": [],
+   "scientific_name": "Acropora pagoensis",
+   "growth_form": "branching",
+   "up": [
+    0,
+    -90,
+    0
+   ],
+   "real_height_m": 0.1217
+  },
+  {
+   "id": "seriatopora-hystrix",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Seriatopora hystrix, USNM 346, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/seriatopora-hystrix.lod0.glb",
+     "bytes": 969568,
+     "sha256": "7ea8e785ab7b6c7477e88fa122a7ff5a38fdc40a512e0f86638f02bcf89e21b7"
+    },
+    {
+     "path": "models/coral/seriatopora-hystrix.lod1.glb",
+     "bytes": 280308,
+     "sha256": "02bc099dc8c42f8da7fbabaec5826fa0b666d81cd3d639ab37f599f87e91a0d2"
+    },
+    {
+     "path": "models/coral/seriatopora-hystrix.lod2.glb",
+     "bytes": 127360,
+     "sha256": "df03f60bfc8ea5c79051331a74577a5f3df055245f340b20fef20d6d06d5a929"
+    },
+    {
+     "path": "models/coral/seriatopora-hystrix.lod3.glb",
+     "bytes": 5052,
+     "sha256": "7614c7a80640df1a55bb9aa8c4552a9858d5d4c64489f7bbc691de1f92f2c9ea"
+    },
+    {
+     "path": "models/coral/seriatopora-hystrix_c.webp",
+     "bytes": 173474,
+     "sha256": "1daa1ce22e26a145982f1c342fee433a37102b1974cc8644628251797d273329"
+    },
+    {
+     "path": "models/coral/seriatopora-hystrix_n.webp",
+     "bytes": 310310,
+     "sha256": "cda9eda006a8fca25ae2e46f32cc6ffd548b470663cb0922016e06604bbd3c96"
+    }
+   ],
+   "triangles": [
+    29999,
+    6000,
+    2152,
+    180
+   ],
+   "bbox_m": [
+    0.1248,
+    0.1493,
+    0.1811
+   ],
+   "missing_maps": [],
+   "scientific_name": "Seriatopora hystrix",
+   "growth_form": "branching",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1493
+  },
+  {
+   "id": "pocillopora-danae",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Pocillopora danae, USNM 696, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/pocillopora-danae.lod0.glb",
+     "bytes": 990268,
+     "sha256": "6e4d94138201c69af39cbc639976f18e3b142aea41ce83cecb9a3993dc854571"
+    },
+    {
+     "path": "models/coral/pocillopora-danae.lod1.glb",
+     "bytes": 273044,
+     "sha256": "0d0238eebf5903cc395eac3607b9c92101a87eccfd57982a1e80646ab8ac14a3"
+    },
+    {
+     "path": "models/coral/pocillopora-danae.lod2.glb",
+     "bytes": 67712,
+     "sha256": "7e75be5fb40a537873b30d6b44ca0854d27d4a2ac7a4f3f0ec52d930d24749c8"
+    },
+    {
+     "path": "models/coral/pocillopora-danae.lod3.glb",
+     "bytes": 14724,
+     "sha256": "db25580ad5087d58c144f12c3e6e7ae928ec27068e7e6b6019485f4bff2c2188"
+    },
+    {
+     "path": "models/coral/pocillopora-danae_c.webp",
+     "bytes": 174700,
+     "sha256": "de2fb85879c8cb9bbc9552162e7a450bb915c02848e348a25711b9cb627ade9a"
+    },
+    {
+     "path": "models/coral/pocillopora-danae_n.webp",
+     "bytes": 365516,
+     "sha256": "9425f72f9f84711ccc8bd178948ed4a02ea34e4d817649a54004f3c3ac70bf98"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    218
+   ],
+   "bbox_m": [
+    0.1382,
+    0.1273,
+    0.129
+   ],
+   "missing_maps": [],
+   "scientific_name": "Pocillopora danae",
+   "growth_form": "branching",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1273
+  },
+  {
+   "id": "pocillopora-nobilis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Pocillopora nobilis, USNM 658, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/pocillopora-nobilis.lod0.glb",
+     "bytes": 939292,
+     "sha256": "abaa772337c1a5b9e080d9f069f06ce82a7f831f9fe0fc13756c7f875b2a2fef"
+    },
+    {
+     "path": "models/coral/pocillopora-nobilis.lod1.glb",
+     "bytes": 258740,
+     "sha256": "52bb9b15e83a1581972a75571578628679a48a474e138b51c38b81d50040c112"
+    },
+    {
+     "path": "models/coral/pocillopora-nobilis.lod2.glb",
+     "bytes": 65500,
+     "sha256": "7a4206428fadae003bc8833bad5f295548423dbca8b75483369548d2ae25b4dc"
+    },
+    {
+     "path": "models/coral/pocillopora-nobilis.lod3.glb",
+     "bytes": 16788,
+     "sha256": "ad7800504f2711fa5d8880819889b4ae24c047c43ad290c8ac63169cf56732b2"
+    },
+    {
+     "path": "models/coral/pocillopora-nobilis_c.webp",
+     "bytes": 208048,
+     "sha256": "23a7cb357ad946b48b73eabe65453d8e011df920a89435f73f72d6044bcac420"
+    },
+    {
+     "path": "models/coral/pocillopora-nobilis_n.webp",
+     "bytes": 467934,
+     "sha256": "b50535de423580c00592dfd724705cec631cff4cb45c37bb5ed12081df1b71bb"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    248
+   ],
+   "bbox_m": [
+    0.1411,
+    0.1224,
+    0.1457
+   ],
+   "missing_maps": [],
+   "scientific_name": "Pocillopora nobilis",
+   "growth_form": "massive",
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "real_height_m": 0.1224
+  },
+  {
+   "id": "madracis-auretenra",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Madracis auretenra, USNM 1098754, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/madracis-auretenra.lod0.glb",
+     "bytes": 842784,
+     "sha256": "10677cb21e60e7eccfed535134b1d323bdd998cf0d5cc4bd13907806d9f59815"
+    },
+    {
+     "path": "models/coral/madracis-auretenra.lod1.glb",
+     "bytes": 214424,
+     "sha256": "0d1c4fd1bd2f8700283f365c5a86ce3016f6d14fb63ee254a8b16e3622ecb786"
+    },
+    {
+     "path": "models/coral/madracis-auretenra.lod2.glb",
+     "bytes": 54244,
+     "sha256": "45d4b0a7a9e1425fbfe4a7407044549c99178409356150a1ad63b39e2884fef5"
+    },
+    {
+     "path": "models/coral/madracis-auretenra.lod3.glb",
+     "bytes": 14756,
+     "sha256": "c397242ac9b45be71adf81d24b2cb989e7c7094bb38c1cbac41ef48f4b818058"
+    },
+    {
+     "path": "models/coral/madracis-auretenra_c.webp",
+     "bytes": 186926,
+     "sha256": "f9dd377af24408c729589f17532e6a0f4860ce61930c23768b26898a695b63a2"
+    },
+    {
+     "path": "models/coral/madracis-auretenra_n.webp",
+     "bytes": 161986,
+     "sha256": "a4ead30233a91c4e85c19ede159301be361d718a14eab19b6e571cda8d1e4f9c"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.0524,
+    0.124,
+    0.0825
+   ],
+   "missing_maps": [],
+   "scientific_name": "Madracis auretenra",
+   "growth_form": "branching",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.124
+  },
+  {
+   "id": "millepora-alcicornis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Millepora alcicornis, USNM 1494038, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/millepora-alcicornis.lod0.glb",
+     "bytes": 1260972,
+     "sha256": "91ef4f360db9262267c48d0718bd2b2fb589805a14af5b0a1710f6107e3db5cb"
+    },
+    {
+     "path": "models/coral/millepora-alcicornis.lod1.glb",
+     "bytes": 375192,
+     "sha256": "7cc07276c255dab2b3e0002bcc119ded03626eb849378586518f1d2e5a2260b6"
+    },
+    {
+     "path": "models/coral/millepora-alcicornis.lod2.glb",
+     "bytes": 23164,
+     "sha256": "2bba7a6bb022f1b715718c2f6cc22aac3c458f7e7c7ee1c45c35550a2adfae5e"
+    },
+    {
+     "path": "models/coral/millepora-alcicornis.lod3.glb",
+     "bytes": 5048,
+     "sha256": "d5c2a5b5b2d576df4806638e749534c8c889d57baed7198210288c9927356cae"
+    },
+    {
+     "path": "models/coral/millepora-alcicornis_c.webp",
+     "bytes": 240976,
+     "sha256": "a3291d5173ff25c0863f462290486918a174b4c65e0b673c9bc012cfbe013bc7"
+    },
+    {
+     "path": "models/coral/millepora-alcicornis_n.webp",
+     "bytes": 368786,
+     "sha256": "44d727c20d85fc999df1c7c63e6e3d1e2f94dff3fdbf3c485af750cf40d608cc"
+    }
+   ],
+   "triangles": [
+    30000,
+    6565,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.2817,
+    0.317,
+    0.5574
+   ],
+   "missing_maps": [],
+   "scientific_name": "Millepora alcicornis",
+   "growth_form": "plate",
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "real_height_m": 0.317
+  },
+  {
+   "id": "porites-andrewsi",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Porites andrewsi, USNM 93924, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/porites-andrewsi.lod0.glb",
+     "bytes": 807648,
+     "sha256": "14ef683eac2e10a66b7dd1301984cd882857416c98bc327053a95195e8dc8bed"
+    },
+    {
+     "path": "models/coral/porites-andrewsi.lod1.glb",
+     "bytes": 198644,
+     "sha256": "331c9c8569ab1c6d4da30ca4b36782de9fda59a8d3e53aa26ba6aa04bb2d1332"
+    },
+    {
+     "path": "models/coral/porites-andrewsi.lod2.glb",
+     "bytes": 48544,
+     "sha256": "587dcae75b0bdf374a9ce3dd16fffe147f21620f029ef955a2400331844a1a80"
+    },
+    {
+     "path": "models/coral/porites-andrewsi.lod3.glb",
+     "bytes": 14104,
+     "sha256": "4da4b83c956eca69ebaf467f346bad0618fea68606085067fe06613e05e52cb9"
+    },
+    {
+     "path": "models/coral/porites-andrewsi_c.webp",
+     "bytes": 135372,
+     "sha256": "baf85ced74c54b7fe5c27013eb65ba9eb888f9c0c902889ad549146c302c49a5"
+    },
+    {
+     "path": "models/coral/porites-andrewsi_n.webp",
+     "bytes": 233362,
+     "sha256": "1cb75f034c6a3cefc19de8d7c8df5b2ad0742bb297244d955406321062030399"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.1091,
+    0.1197,
+    0.0794
+   ],
+   "missing_maps": [],
+   "scientific_name": "Porites andrewsi",
+   "growth_form": "branching",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1197
+  },
+  {
+   "id": "porites-evermanni",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Porites evermanni, USNM 21627, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/porites-evermanni.lod0.glb",
+     "bytes": 742016,
+     "sha256": "37acb6b36ec9a1eac07b2e971bc5efd5c739ba4c87be683b27be590e01f492f2"
+    },
+    {
+     "path": "models/coral/porites-evermanni.lod1.glb",
+     "bytes": 170548,
+     "sha256": "833cd9902ecfc3bb151b38678bac79e83fb502a68e3f281f7f3803a0b349570e"
+    },
+    {
+     "path": "models/coral/porites-evermanni.lod2.glb",
+     "bytes": 37404,
+     "sha256": "3e12babb7996591cc3a34244f1c6f758601bb04e69aa4d3d0fd4d09507562cde"
+    },
+    {
+     "path": "models/coral/porites-evermanni.lod3.glb",
+     "bytes": 10364,
+     "sha256": "b926611f4e3d25c7f6cc372ad4a17edb4dc0c44fbe319d1f5a3820f0241913c0"
+    },
+    {
+     "path": "models/coral/porites-evermanni_c.webp",
+     "bytes": 159140,
+     "sha256": "4d29e4e9a967dbf067834570791ba2e5985a994770fff0a9ade0faeb77d45b87"
+    },
+    {
+     "path": "models/coral/porites-evermanni_n.webp",
+     "bytes": 187884,
+     "sha256": "2624123aab7b13980e27f56e4b1baebec6036dc3b962a30d3e9e223ac85c61c5"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.1676,
+    0.1047,
+    0.1846
+   ],
+   "missing_maps": [],
+   "scientific_name": "Porites evermanni",
+   "growth_form": "columnar",
+   "up": [
+    -60.1,
+    -1.9,
+    1.1
+   ],
+   "real_height_m": 0.1047
+  },
+  {
+   "id": "diploria-labyrinthiformis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Diploria labyrinthiformis, USNM 74947, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/diploria-labyrinthiformis.lod0.glb",
+     "bytes": 949332,
+     "sha256": "c68b448f4362b234410ff588423e281021c8bfb42053ec24b6fe1713839d4584"
+    },
+    {
+     "path": "models/coral/diploria-labyrinthiformis.lod1.glb",
+     "bytes": 260392,
+     "sha256": "a3a8910f860fd4d98a43289de6d3e88e8204fd758e03ae1adf0cea0e13dd4b79"
+    },
+    {
+     "path": "models/coral/diploria-labyrinthiformis.lod2.glb",
+     "bytes": 66452,
+     "sha256": "fb467be74b00d5ee6db7684e01fdcbc25332f226a50a0721b1f002b587a8cdbe"
+    },
+    {
+     "path": "models/coral/diploria-labyrinthiformis.lod3.glb",
+     "bytes": 30896,
+     "sha256": "bba1fc8bf5801406937c5764cc87638459f81f5be1b162a7348809f9fc4d0d75"
+    },
+    {
+     "path": "models/coral/diploria-labyrinthiformis_c.webp",
+     "bytes": 233576,
+     "sha256": "19e3ead453181ed3e4f748a51030d744d22664bdc2c1671896dac7371ef4e89f"
+    },
+    {
+     "path": "models/coral/diploria-labyrinthiformis_n.webp",
+     "bytes": 435840,
+     "sha256": "c43fd0f9cc3e22f75b06428632bdbf093cc62900529bc78f637806aba2d58b1b"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    526
+   ],
+   "bbox_m": [
+    0.1001,
+    0.1004,
+    0.1078
+   ],
+   "missing_maps": [],
+   "scientific_name": "Diploria labyrinthiformis",
+   "growth_form": "brain",
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "real_height_m": 0.1004
+  },
+  {
+   "id": "meandrina-meandrites",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Meandrina meandrites, USNM 1174917, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/meandrina-meandrites.lod0.glb",
+     "bytes": 1037188,
+     "sha256": "3b46f652fb80916e30f57ca222270b35f6cfb88460acfb3a7d1dc13bd75e21e0"
+    },
+    {
+     "path": "models/coral/meandrina-meandrites.lod1.glb",
+     "bytes": 295708,
+     "sha256": "46a761645a41b984d13199833e1b7a6220bf505e1b50e89327796f15e175cd27"
+    },
+    {
+     "path": "models/coral/meandrina-meandrites.lod2.glb",
+     "bytes": 67332,
+     "sha256": "d11bd84e12f03f6ebdb44f2377d6e07bdb4140a7edb12e641cdc5059082667d5"
+    },
+    {
+     "path": "models/coral/meandrina-meandrites.lod3.glb",
+     "bytes": 5052,
+     "sha256": "12a527c7d5a7e1a2f443bc87f4a9e3e699e264ae16db7146cb697efb04ed774d"
+    },
+    {
+     "path": "models/coral/meandrina-meandrites_c.webp",
+     "bytes": 310224,
+     "sha256": "096b9f8584885dcb7dde397c287d9f14d7ceae8c7b4c0ead3c3a23a24c6346e8"
+    },
+    {
+     "path": "models/coral/meandrina-meandrites_n.webp",
+     "bytes": 511198,
+     "sha256": "4e88d73a9bf40e678d81e14458fb6c5ef149ad72e8af16193d3717a33e5170b9"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.4032,
+    0.3417,
+    0.2565
+   ],
+   "missing_maps": [],
+   "scientific_name": "Meandrina meandrites",
+   "growth_form": "brain",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.3417
+  },
+  {
+   "id": "lobophyllia-wellsi",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Lobophyllia wellsi, USNM 100258, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/lobophyllia-wellsi.lod0.glb",
+     "bytes": 856224,
+     "sha256": "034a642fd3464756a20fb26801701e4db910426db6218c3f47e195a057272256"
+    },
+    {
+     "path": "models/coral/lobophyllia-wellsi.lod1.glb",
+     "bytes": 215768,
+     "sha256": "d38211715c1313d87cce6b3396b08bdd0cc0c6d7e50a0d66425913f5a893c3ee"
+    },
+    {
+     "path": "models/coral/lobophyllia-wellsi.lod2.glb",
+     "bytes": 54464,
+     "sha256": "63656aef456741c0097f9ef2c793b0eb0aadb1b820097ae163b80342883fc3cb"
+    },
+    {
+     "path": "models/coral/lobophyllia-wellsi.lod3.glb",
+     "bytes": 12892,
+     "sha256": "57ef7969d999b4593ef442652ed77622b094e05045d1d0430f1206cdaef118f7"
+    },
+    {
+     "path": "models/coral/lobophyllia-wellsi_c.webp",
+     "bytes": 188594,
+     "sha256": "f7ba9b49895f3fadedd27bc43e9cd5b93f4248d4a209ed569c364ba834cb5f38"
+    },
+    {
+     "path": "models/coral/lobophyllia-wellsi_n.webp",
+     "bytes": 325946,
+     "sha256": "2d5ba884073f019279c6ab9a64055e2687703f9f669162f2a8c519500363c532"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.1862,
+    0.2038,
+    0.1593
+   ],
+   "missing_maps": [],
+   "scientific_name": "Lobophyllia wellsi",
+   "growth_form": "foliose",
+   "up": [
+    180,
+    0,
+    0
+   ],
+   "real_height_m": 0.2038
+  },
+  {
+   "id": "favia-matthaii",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Favia matthaii, USNM 38381, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/favia-matthaii.lod0.glb",
+     "bytes": 956284,
+     "sha256": "c3edd7af4763cdb704202102914db2e5771a4687bc7fef1cfde2f5685294c8d6"
+    },
+    {
+     "path": "models/coral/favia-matthaii.lod1.glb",
+     "bytes": 260784,
+     "sha256": "39d6da95cd4fd12d8b2a0b5d371331d3fea72dc4ae0f65f94cba312069c8d749"
+    },
+    {
+     "path": "models/coral/favia-matthaii.lod2.glb",
+     "bytes": 64892,
+     "sha256": "138cbc27e20a35e02a3652db9c0da30e966089aadaa0871719f27dc14603e27b"
+    },
+    {
+     "path": "models/coral/favia-matthaii.lod3.glb",
+     "bytes": 17624,
+     "sha256": "cb24d88423e3b0c4b2e2048eeaadc8eea07dc4c143b37ae1dfadeeed60286487"
+    },
+    {
+     "path": "models/coral/favia-matthaii_c.webp",
+     "bytes": 215408,
+     "sha256": "3bfc71565e1fb45b76b8b781f80571cccd06df79221fbc67927f8440bd6b7560"
+    },
+    {
+     "path": "models/coral/favia-matthaii_n.webp",
+     "bytes": 364582,
+     "sha256": "ac921b9078e52943536a4206feddd1203972539984df2c9188e5c6fad3085387"
+    }
+   ],
+   "triangles": [
+    29999,
+    5999,
+    999,
+    259
+   ],
+   "bbox_m": [
+    0.0841,
+    0.0399,
+    0.088
+   ],
+   "missing_maps": [],
+   "scientific_name": "Favia matthaii",
+   "growth_form": "massive",
+   "up": [
+    -48,
+    0,
+    0
+   ],
+   "real_height_m": 0.0399
+  },
+  {
+   "id": "goniastrea-favulus",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Goniastrea favulus, USNM 91201, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/goniastrea-favulus.lod0.glb",
+     "bytes": 1017184,
+     "sha256": "a5aec49da530b5892480b04e3d7d624717de544de7d2d411522b03141156388c"
+    },
+    {
+     "path": "models/coral/goniastrea-favulus.lod1.glb",
+     "bytes": 300500,
+     "sha256": "0d1a8596f66ced010548de6561fe0b484b7b289ec8ac81a59012d2fe04bc9f90"
+    },
+    {
+     "path": "models/coral/goniastrea-favulus.lod2.glb",
+     "bytes": 113356,
+     "sha256": "7b7162a174525824e81a3f02f816101565cbc2c7ba6221007650fc008b06d261"
+    },
+    {
+     "path": "models/coral/goniastrea-favulus.lod3.glb",
+     "bytes": 5052,
+     "sha256": "823edba8bb6038315495092d47c18a6aafc8eea4bea767904ab40fc519669c66"
+    },
+    {
+     "path": "models/coral/goniastrea-favulus_c.webp",
+     "bytes": 243112,
+     "sha256": "a40b4c8bf2623600ee1c115a6626f432191462fdb422e56b887f9640ea3eb6d6"
+    },
+    {
+     "path": "models/coral/goniastrea-favulus_n.webp",
+     "bytes": 447174,
+     "sha256": "de89671f412a98c0f5caa161005c4ceb217f324343d668e8c252408efb9ebde4"
+    }
+   ],
+   "triangles": [
+    29999,
+    5999,
+    2019,
+    180
+   ],
+   "bbox_m": [
+    0.0795,
+    0.0364,
+    0.0681
+   ],
+   "missing_maps": [],
+   "scientific_name": "Goniastrea favulus",
+   "growth_form": "massive",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.0364
+  },
+  {
+   "id": "astreopora-tabulata",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Astreopora tabulata, USNM 44698, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/astreopora-tabulata.lod0.glb",
+     "bytes": 838948,
+     "sha256": "d6a90b1a6174a2ac94533473ae96677a8c366015cc56ff8f905957f8fcdea91f"
+    },
+    {
+     "path": "models/coral/astreopora-tabulata.lod1.glb",
+     "bytes": 213532,
+     "sha256": "d1898322d555bae9f4ad9795d4c5b20440ab289c941d7d68110c13645cab2cb5"
+    },
+    {
+     "path": "models/coral/astreopora-tabulata.lod2.glb",
+     "bytes": 50372,
+     "sha256": "59cbb08fb06599b08226d9f28c1b1d76f2fbd1316087d3cede7dfd1bc3111be3"
+    },
+    {
+     "path": "models/coral/astreopora-tabulata.lod3.glb",
+     "bytes": 14440,
+     "sha256": "e98ffd9c9dcfcb41cb8e56368ae51eb74c5ec0ba47f5adaa9c7a8ffaecf2d5be"
+    },
+    {
+     "path": "models/coral/astreopora-tabulata_c.webp",
+     "bytes": 189060,
+     "sha256": "dc5019018141fedadf97b195a22210ba4a397fa94cb563094de647efe1619a39"
+    },
+    {
+     "path": "models/coral/astreopora-tabulata_n.webp",
+     "bytes": 263744,
+     "sha256": "4611003457a90a2cbbf259d623174b3aaedcf2b94d004d40556f685ef16723c5"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.0742,
+    0.0668,
+    0.0552
+   ],
+   "missing_maps": [],
+   "scientific_name": "Astreopora tabulata",
+   "growth_form": "massive",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.0668
+  },
+  {
+   "id": "agaricia-lamarcki",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Agaricia lamarcki, USNM 47581, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/agaricia-lamarcki.lod0.glb",
+     "bytes": 740736,
+     "sha256": "2d72d0994b953fbac01459133f06fc52ec148f02448bdd056876ec413d3d7aee"
+    },
+    {
+     "path": "models/coral/agaricia-lamarcki.lod1.glb",
+     "bytes": 168660,
+     "sha256": "13cfa1bc5488e8b4c8caa7dbc0e2fde85efca0ca85965269374acf410ca42b1b"
+    },
+    {
+     "path": "models/coral/agaricia-lamarcki.lod2.glb",
+     "bytes": 36604,
+     "sha256": "3dcc0dcb8e7a06d43a130fa2768669c23014f2fac5171fd17f4307c703d2f61e"
+    },
+    {
+     "path": "models/coral/agaricia-lamarcki.lod3.glb",
+     "bytes": 10240,
+     "sha256": "7c9a7a39223bd02eb9709d60c14571daabc3c235ab5700edfd0263148c3855db"
+    },
+    {
+     "path": "models/coral/agaricia-lamarcki_c.webp",
+     "bytes": 148820,
+     "sha256": "6f516e27dd49740e6a99c0bcfb976a725d61381d5fe72dedc82c764faf08c34d"
+    },
+    {
+     "path": "models/coral/agaricia-lamarcki_n.webp",
+     "bytes": 206198,
+     "sha256": "3fe25820c65c867150722ada59ab8dce9fc873e23da219953f607a00e27ffd9f"
+    }
+   ],
+   "triangles": [
+    30000,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.1444,
+    0.0559,
+    0.1449
+   ],
+   "missing_maps": [],
+   "scientific_name": "Agaricia lamarcki",
+   "growth_form": "foliose",
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "real_height_m": 0.0559
+  },
+  {
+   "id": "pavona-cactus",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Pavona cactus, USNM 74851, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/pavona-cactus.lod0.glb",
+     "bytes": 922904,
+     "sha256": "6be397bf6310b11d1f237afb5f82230e6ae1431aad40ecdd7c54905eb095df13"
+    },
+    {
+     "path": "models/coral/pavona-cactus.lod1.glb",
+     "bytes": 244308,
+     "sha256": "5b988b9610548414b04fa4d00d79b76dea33b256a07a644504cb423744c9eaf9"
+    },
+    {
+     "path": "models/coral/pavona-cactus.lod2.glb",
+     "bytes": 58972,
+     "sha256": "2c865ba2fa76ec9d99fa5b0b1a208276d7f01b7fa9454ff219859e6ee7097f4b"
+    },
+    {
+     "path": "models/coral/pavona-cactus.lod3.glb",
+     "bytes": 5044,
+     "sha256": "0607546de1a939cd7ed264e7c37cc22444e1d8b173bc38c3e9a3d41fcddc0259"
+    },
+    {
+     "path": "models/coral/pavona-cactus_c.webp",
+     "bytes": 172092,
+     "sha256": "185e86967cc5e9d3d9ba6526aa2dc555d222d3d0d6528cfb4376fc58dd783e7f"
+    },
+    {
+     "path": "models/coral/pavona-cactus_n.webp",
+     "bytes": 307388,
+     "sha256": "02b5f6542e2417519bf726679fcd9cf2a0e3c831938186ee6c8655bf48b97fb3"
+    }
+   ],
+   "triangles": [
+    29999,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.1536,
+    0.1244,
+    0.0916
+   ],
+   "missing_maps": [],
+   "scientific_name": "Pavona cactus",
+   "growth_form": "foliose",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1244
+  },
+  {
+   "id": "echinopora-reflexa",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Echinopora reflexa, USNM 164, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/echinopora-reflexa.lod0.glb",
+     "bytes": 845192,
+     "sha256": "760b06c44696d3a1c6d14def2f7a7baa59bca06827e10a24a985dc28b2ac8e03"
+    },
+    {
+     "path": "models/coral/echinopora-reflexa.lod1.glb",
+     "bytes": 215576,
+     "sha256": "3b54ea7c2c6b7963a11dc0a28b40ad938c1bb3f0f7b68561847fd79c1842364b"
+    },
+    {
+     "path": "models/coral/echinopora-reflexa.lod2.glb",
+     "bytes": 55552,
+     "sha256": "ab24640140a43a2f1b0a36b23281964c3d8ed6b3ded7886ea794beaa3c94e21c"
+    },
+    {
+     "path": "models/coral/echinopora-reflexa.lod3.glb",
+     "bytes": 27424,
+     "sha256": "86d238205f7404d533f8cf80064cdacc9600bc0eadefa954ebf2aedf81d95420"
+    },
+    {
+     "path": "models/coral/echinopora-reflexa_c.webp",
+     "bytes": 157188,
+     "sha256": "397f14fc789f3bd128aa47181b30c76a990fb4fd871f44f0649f7f7adf069733"
+    },
+    {
+     "path": "models/coral/echinopora-reflexa_n.webp",
+     "bytes": 284076,
+     "sha256": "f0fee8f563052077e91820077fda3796044d2bedf5c38eb89da78d60010fff5f"
+    }
+   ],
+   "triangles": [
+    29999,
+    6000,
+    999,
+    387
+   ],
+   "bbox_m": [
+    0.1999,
+    0.1811,
+    0.1046
+   ],
+   "missing_maps": [],
+   "scientific_name": "Echinopora reflexa",
+   "growth_form": "foliose",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1811
+  },
+  {
+   "id": "merulina-rigida",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Merulina rigida, USNM 148, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/merulina-rigida.lod0.glb",
+     "bytes": 1114372,
+     "sha256": "a69d5c200ed78213a043e051eb3f27a50fd630f2a06435dd6eb4014d8b561c58"
+    },
+    {
+     "path": "models/coral/merulina-rigida.lod1.glb",
+     "bytes": 331924,
+     "sha256": "81231b2a01c33c89aeea99d5cb78c2f0ebad6a0ad0dfb172adfc71bc2c3d74a7"
+    },
+    {
+     "path": "models/coral/merulina-rigida.lod2.glb",
+     "bytes": 23256,
+     "sha256": "86ffae00b7a04cb46cedc001aecba33ebf50e54c8e7296686f35399fa9268a70"
+    },
+    {
+     "path": "models/coral/merulina-rigida.lod3.glb",
+     "bytes": 5048,
+     "sha256": "a2bb50569494fea7964c3332c71773b70f3df82618a78d6d8dd6d1f4f539593b"
+    },
+    {
+     "path": "models/coral/merulina-rigida_c.webp",
+     "bytes": 204768,
+     "sha256": "9ab751e60f5a70948fafb6b91f882f4dd72d7341a261c2c56f9786349ba9516a"
+    },
+    {
+     "path": "models/coral/merulina-rigida_n.webp",
+     "bytes": 392548,
+     "sha256": "056c8a211b1118069234b3cd4ff1d87dd30d50c1f3e91e113abfbc109129b154"
+    }
+   ],
+   "triangles": [
+    29999,
+    6000,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.2849,
+    0.1728,
+    0.1733
+   ],
+   "missing_maps": [],
+   "scientific_name": "Merulina rigida",
+   "growth_form": "branching",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1728
+  },
+  {
+   "id": "pachyseris-torresiana",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Pachyseris torresiana, USNM 68298, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/pachyseris-torresiana.lod0.glb",
+     "bytes": 801568,
+     "sha256": "beffecdfe6301eeb2131c36a794b09af103e5b883fa12eedb51d910e2a2039e1"
+    },
+    {
+     "path": "models/coral/pachyseris-torresiana.lod1.glb",
+     "bytes": 194648,
+     "sha256": "a3da9508c65441b5d18f7a1531fe04bcc810d95828d8a6012eba79d550c4a62b"
+    },
+    {
+     "path": "models/coral/pachyseris-torresiana.lod2.glb",
+     "bytes": 47460,
+     "sha256": "3915d565d8b3c3b8e55512f940764b7fba12578833c4de704c1051e19a7cb2b4"
+    },
+    {
+     "path": "models/coral/pachyseris-torresiana.lod3.glb",
+     "bytes": 13472,
+     "sha256": "a8748d76e99a7069ca8b051ef8c62a3ee85266b5c831da1cb637f3bb9ade18aa"
+    },
+    {
+     "path": "models/coral/pachyseris-torresiana_c.webp",
+     "bytes": 163926,
+     "sha256": "e281503712ebc561738f781ef9bc505c67a4b7a2d866b971d851c74347145685"
+    },
+    {
+     "path": "models/coral/pachyseris-torresiana_n.webp",
+     "bytes": 277674,
+     "sha256": "acfbccfe8ec6621805897f78f32a5c2c1763c1ff7e5377f5204988d3cbfea54e"
+    }
+   ],
+   "triangles": [
+    29999,
+    5999,
+    999,
+    179
+   ],
+   "bbox_m": [
+    0.188,
+    0.1324,
+    0.1509
+   ],
+   "missing_maps": [],
+   "scientific_name": "Pachyseris torresiana",
+   "growth_form": "plate",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1324
+  },
+  {
+   "id": "montipora-danae",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Montipora danae, USNM 307, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/montipora-danae.lod0.glb",
+     "bytes": 851828,
+     "sha256": "48f1017a5f8db082cc2ef375f0aeeeb5ead2c41f57f986fee473ca351b43fcea"
+    },
+    {
+     "path": "models/coral/montipora-danae.lod1.glb",
+     "bytes": 220816,
+     "sha256": "7238c37143572725868e81d23bec76d3719a0a080ba2278f878eba66d40d0201"
+    },
+    {
+     "path": "models/coral/montipora-danae.lod2.glb",
+     "bytes": 57340,
+     "sha256": "81df74e86da2233d05ff5798a79af7008a6986e271cfc97718255ed9aa43b408"
+    },
+    {
+     "path": "models/coral/montipora-danae.lod3.glb",
+     "bytes": 21780,
+     "sha256": "bbd640f4b8803d4fc0616b2a97c9e35081dc4740ae6969cfd4be740ef5c2caaa"
+    },
+    {
+     "path": "models/coral/montipora-danae_c.webp",
+     "bytes": 162286,
+     "sha256": "7a037044cbabbd08c86ef4ea5c1c62ac86f6c40c1e3e6c6a417d68b6c2819f69"
+    },
+    {
+     "path": "models/coral/montipora-danae_n.webp",
+     "bytes": 223692,
+     "sha256": "480943081c03ff90921a0f9e82e55d20f32acbda2f14e78a1358e364029a0393"
+    }
+   ],
+   "triangles": [
+    29999,
+    6000,
+    1000,
+    301
+   ],
+   "bbox_m": [
+    0.1428,
+    0.0831,
+    0.0752
+   ],
+   "missing_maps": [],
+   "scientific_name": "Montipora danae",
+   "growth_form": "encrusting",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.0831
+  },
+  {
+   "id": "fungia-crassa",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Fungia crassa, USNM 139, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/fungia-crassa.lod0.glb",
+     "bytes": 1156104,
+     "sha256": "e5e0e6d0e6c68e69255498326cbd705a3486c9e12db4782b087c6a7b974ed9c4"
+    },
+    {
+     "path": "models/coral/fungia-crassa.lod1.glb",
+     "bytes": 333156,
+     "sha256": "8be62a1065d6ced1b47b2f57ee2b9ccfeaea4a74233dfde19e255783fbd14e2f"
+    },
+    {
+     "path": "models/coral/fungia-crassa.lod2.glb",
+     "bytes": 126708,
+     "sha256": "52edf3cdf069fe64ab468efb44d8129d046253cba4944d56e25322b582ab2299"
+    },
+    {
+     "path": "models/coral/fungia-crassa.lod3.glb",
+     "bytes": 5072,
+     "sha256": "6e17c31df8de5ea6d3e78bf058e0b8abc7dc97a155f1e8fc568b1e9f8d1c8e3a"
+    },
+    {
+     "path": "models/coral/fungia-crassa_c.webp",
+     "bytes": 263742,
+     "sha256": "503bf607398ccd8cdf0f20b6a300684eda8bc1a365144cfca27e4f7afccdb8ed"
+    },
+    {
+     "path": "models/coral/fungia-crassa_n.webp",
+     "bytes": 500280,
+     "sha256": "c059ec02e38cf9b7f7712fc100477f25678579052dd47c3e79a411d73291985f"
+    }
+   ],
+   "triangles": [
+    29999,
+    5999,
+    2173,
+    180
+   ],
+   "bbox_m": [
+    0.2189,
+    0.091,
+    0.1666
+   ],
+   "missing_maps": [],
+   "scientific_name": "Fungia crassa",
+   "growth_form": "mushroom",
+   "up": [
+    -37.5,
+    3.6,
+    -1.2
+   ],
+   "real_height_m": 0.091
+  },
+  {
+   "id": "fungia-papillosa",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Fungia papillosa, USNM 372, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/fungia-papillosa.lod0.glb",
+     "bytes": 1239696,
+     "sha256": "f99f7cbea2cca1ce662157358c9b65808a594e3e9f2500d7489f55fb7e8b5418"
+    },
+    {
+     "path": "models/coral/fungia-papillosa.lod1.glb",
+     "bytes": 375708,
+     "sha256": "6649946f2144263546d329e6be1fc69d71ef111843e4b4b4cb2b1654dd291b0e"
+    },
+    {
+     "path": "models/coral/fungia-papillosa.lod2.glb",
+     "bytes": 23128,
+     "sha256": "adbef6ca599ed82f63e83731ecb2231372b81ed581f500721eb709cd0d6b20a0"
+    },
+    {
+     "path": "models/coral/fungia-papillosa.lod3.glb",
+     "bytes": 5076,
+     "sha256": "4324e33be19ebed9e89413cdc84955d3814bdefdbab65d56d796b9f9df346520"
+    },
+    {
+     "path": "models/coral/fungia-papillosa_c.webp",
+     "bytes": 276672,
+     "sha256": "770adbf75633385b0df27072bd32ecc16a5d946edf8de8a1740e1ae3b8b3b1f2"
+    },
+    {
+     "path": "models/coral/fungia-papillosa_n.webp",
+     "bytes": 474660,
+     "sha256": "76fb0d77aa5999126326ca41f3eb7d4f125966712c7b84a9964c8c768bdbb130"
+    }
+   ],
+   "triangles": [
+    30000,
+    6418,
+    1000,
+    180
+   ],
+   "bbox_m": [
+    0.1356,
+    0.0477,
+    0.1288
+   ],
+   "missing_maps": [],
+   "scientific_name": "Fungia papillosa",
+   "growth_form": "mushroom",
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "real_height_m": 0.0477
+  },
+  {
+   "id": "goniopora-columna",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Goniopora columna, USNM 5781, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/goniopora-columna.lod0.glb",
+     "bytes": 825144,
+     "sha256": "c88f661708cd62e7e2e6b8fe676e12c966e0836c2e41ee41eb73d096797bf022"
+    },
+    {
+     "path": "models/coral/goniopora-columna.lod1.glb",
+     "bytes": 210780,
+     "sha256": "7af7f2ce71d89edf054fd97051e9925fe814e35e98b22f05b7eb4c2d020b4123"
+    },
+    {
+     "path": "models/coral/goniopora-columna.lod2.glb",
+     "bytes": 50976,
+     "sha256": "0a4efe84764614f33fbf6d657bd18c03dad0854ec688a308e2aebac17cd7a529"
+    },
+    {
+     "path": "models/coral/goniopora-columna.lod3.glb",
+     "bytes": 14296,
+     "sha256": "445f17679682eb49c6f39b1d9396f7d915bff41802fc480d0047ade1da00f65a"
+    },
+    {
+     "path": "models/coral/goniopora-columna_c.webp",
+     "bytes": 175416,
+     "sha256": "41f52c367e02696e7422b350fd2c259334e11d7c8ed349e05790340fcfeaa8f5"
+    },
+    {
+     "path": "models/coral/goniopora-columna_n.webp",
+     "bytes": 287218,
+     "sha256": "8fab8851d914d1ae62cb96669246897277c059ded38a5d60164b8fd649d2a128"
+    }
+   ],
+   "triangles": [
+    29999,
+    6000,
+    999,
+    179
+   ],
+   "bbox_m": [
+    0.1049,
+    0.1128,
+    0.0711
+   ],
+   "missing_maps": [],
+   "scientific_name": "Goniopora columna",
+   "growth_form": "columnar",
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "real_height_m": 0.1128
+  },
+  {
+   "id": "tubipora-musica",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Tubipora musica, USNM 558, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/tubipora-musica.lod0.glb",
+     "bytes": 1069064,
+     "sha256": "6eb918f659e595abe997aee4bbd77e7ce3b6eb9173cd7eaae8ddd5489d860273"
+    },
+    {
+     "path": "models/coral/tubipora-musica.lod1.glb",
+     "bytes": 298572,
+     "sha256": "305c6aef7c156922a34c5fc07bccb67b3aea4158eb7facbf5987e92b33799f76"
+    },
+    {
+     "path": "models/coral/tubipora-musica.lod2.glb",
+     "bytes": 70392,
+     "sha256": "f7949699ce0437471a1eede7eb66c9f3bbe1788f92a127579092ea6fe74ddb1b"
+    },
+    {
+     "path": "models/coral/tubipora-musica.lod3.glb",
+     "bytes": 31704,
+     "sha256": "89c8ef007f390b7b5f43dbae2a73694463fbbb20c56a3b88da225a4992586f01"
+    },
+    {
+     "path": "models/coral/tubipora-musica_c.webp",
+     "bytes": 166084,
+     "sha256": "d7265672481e873ce871ad4a8eaa92362f2a1c08a62d13f45b2aa77e9a06fe63"
+    },
+    {
+     "path": "models/coral/tubipora-musica_n.webp",
+     "bytes": 372848,
+     "sha256": "cccd34485487d3dbabefb6880fa4ee3af415813b6d7426e9bef7389d44182070"
+    }
+   ],
+   "triangles": [
+    30000,
+    5999,
+    999,
+    466
+   ],
+   "bbox_m": [
+    0.2218,
+    0.1337,
+    0.2541
+   ],
+   "missing_maps": [],
+   "scientific_name": "Tubipora musica",
+   "growth_form": "pipe",
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "real_height_m": 0.1337
+  },
+  {
+   "id": "mussa-costata",
+   "kind": "coral",
+   "source": "smithsonian",
+   "licence": "CC0",
+   "credit": "Mussa costata, USNM 43, Smithsonian National Museum of Natural History, Invertebrate Zoology, 3D scan (3d.si.edu), CC0",
+   "files": [
+    {
+     "path": "models/coral/mussa-costata.lod0.glb",
+     "bytes": 969808,
+     "sha256": "6a5c84960fa8d1739bd65550bee49907bbc70eb1b1097292a60e55d490bb117c"
+    },
+    {
+     "path": "models/coral/mussa-costata.lod1.glb",
+     "bytes": 263884,
+     "sha256": "098b29317c4174267008db0cdc80a35e4c6bd7285f725cc2e4bca3723e2eecde"
+    },
+    {
+     "path": "models/coral/mussa-costata.lod2.glb",
+     "bytes": 62420,
+     "sha256": "74816652d761134ed52f83ff31cc3a6116afefea9d0cff03654b294e43455891"
+    },
+    {
+     "path": "models/coral/mussa-costata.lod3.glb",
+     "bytes": 13844,
+     "sha256": "409f23210a8e85223876b922a04f28f48154a4b101615772c07b85b87a86846a"
+    },
+    {
+     "path": "models/coral/mussa-costata_c.webp",
+     "bytes": 177496,
+     "sha256": "184e76c2dc69df01c3c574ae3b4e7a926c23556e7a22b2c98adff0c7ec28a111"
+    },
+    {
+     "path": "models/coral/mussa-costata_n.webp",
+     "bytes": 304030,
+     "sha256": "aa5410adb7b4b52e4bc25116ad5e34be2434db7d171c24c9c2a5a05e124eea28"
+    }
+   ],
+   "triangles": [
+    29999,
+    5999,
+    999,
+    179
+   ],
+   "bbox_m": [
+    0.1191,
+    0.104,
+    0.0781
+   ],
+   "missing_maps": [],
+   "scientific_name": "Mussa costata",
+   "growth_form": "foliose",
+   "up": [
+    180,
+    0,
+    0
+   ],
+   "real_height_m": 0.104
+  }
+ ],
+ "other_files": [
+  {
+   "path": "models/_info.json",
+   "bytes": 10005,
+   "sha256": "2c9f8df5c1393a509cfc8a0755d361e6680ec1fb350d2f64d1d2350177216e41"
+  },
+  {
+   "path": "front/banner-1600.webp",
+   "bytes": 62026,
+   "sha256": "b93cec576e70d95a1d0ed1432c3084cac2887a38b61b2a35146cd79a29b26ab4"
+  },
+  {
+   "path": "front/banner-2560.webp",
+   "bytes": 126664,
+   "sha256": "17cb2b8f022d2ebf673d7f646d81284d9831144857e6674f333ab09ad0629539"
+  }
+ ]
+}

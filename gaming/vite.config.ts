@@ -12,6 +12,7 @@ export default defineConfig({
       "@im/kernel": r("./packages/kernel/src"),
       "@im/worldkit": r("./packages/worldkit/src"),
       "@im/atlas": r("./games/atlas/src"),
+      "@im/dive": r("./games/dive/src"),
       "@im/audio": r("./packages/audio/src"),
       "@im/golden-age": r("./games/golden-age/src"),
       "@im/granada": r("./games/granada/src"),

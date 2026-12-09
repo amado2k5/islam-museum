@@ -69,6 +69,8 @@ bucket_name = "islam-museum-uat"
 # page likewise names the production games host; in UAT the Worker rewrites it in HTML bodies and
 # in the Content-Security-Policy (src/route.js, rewriteBodyHosts), so UAT's games page plays the
 # UAT games and loads their emblems and title fonts from the UAT games host.
-HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum"
+# The landing page's "Dive in" banner names DIVE's production host (dive.islam.museum) for its picture and its link;
+# in UAT both become uat-dive.islam.museum, in the page and in the Content-Security-Policy.
+HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum,dive.islam.museum=uat-dive.islam.museum"
 # Never index UAT: /robots.txt answers "Disallow: /" and every response carries X-Robots-Tag: noindex.
 ROBOTS = "disallow"

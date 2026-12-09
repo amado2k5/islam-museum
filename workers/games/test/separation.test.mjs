@@ -21,6 +21,8 @@ test("no games workflow builds, publishes or deploys anything of the website", (
     for (const forbidden of ["workers/site", "dist-assets", "pages deploy", "r2-sync/batch", "publish.mjs --dist", "npm run build\n", "npm run validate", "site/", "PAGES_PROJECT", "R2_SYNC_TOKEN"]) assert.ok(!text.includes(forbidden), `${name} mentions ${forbidden}`);
     // The website's own workflows are never called or looked up: only the games' (games-*.yml).
     assert.ok(!/(?<!games-)(deploy-env|deploy-uat|deploy|build|validate)\.yml/.test(text), `${name} names one of the website's workflows`);
+    // Nor anything of DIVE, which has its own Worker, artifact, folder in the bucket and workflows (dive-*.yml).
+    for (const forbidden of ["workers/dive", "dive-release", "dive-build", "dive-deploy", "dive-media", "dive/r/", "dive/channel", "dive/media", "dive:build", "dive:compile", "islam-museum-dive", "dive.islam.museum"]) assert.ok(!text.includes(forbidden), `${name} mentions ${forbidden}`);
     // The only uploads are the build's artifact and the publisher's, which is confined to games/ (publish.test.mjs).
     assert.ok(!/aws s3|wrangler r2|s3api/.test(text), `${name} talks to the bucket directly instead of through the publisher`);
   }
@@ -29,7 +31,9 @@ test("no games workflow builds, publishes or deploys anything of the website", (
 test("the build runs only for the games' own files, and the deploys only when a person starts them", () => {
   const build = read("games-build.yml");
   const paths = [...build.matchAll(/^\s+- "([^"]+)"$/gm)].map((m) => m[1]);
-  assert.deepEqual([...new Set(paths)].sort(), [".github/workflows/games-*.yml", "gaming/**", "workers/games/**"]);
+  // DIVE shares the workspace and is not one of the games (founder, 8 December 2026): its two folders are left out,
+  // so a change to DIVE alone starts DIVE's build (dive-build.yml) and not this one.
+  assert.deepEqual([...new Set(paths)].sort(), ["!gaming/art/dive/**", "!gaming/games/dive/**", ".github/workflows/games-*.yml", "gaming/**", "workers/games/**"]);
   assert.ok(!/secrets\./.test(code(build)), "the build needs no secret");
   for (const name of ["games-deploy-uat.yml", "games-deploy.yml", "games-media.yml"]) {
     const text = code(read(name));
