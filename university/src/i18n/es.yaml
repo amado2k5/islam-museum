@@ -1,0 +1,385 @@
+# Textos de la interfaz, español. Las mismas claves que en.yaml; si falta una clave, se usa el inglés.
+# Las claves bajo "js" también se envían a los scripts de la página.
+site:
+  name: Educación islámica abierta
+  by: islam.museum
+  tagline: "Cinco años de estudios islámicos. Gratuitos, abiertos, a tu ritmo."
+  desc: "Un programa gratuito de estudios islámicos para seguir a tu ritmo: 60 cursos en orden, todas las lecciones en este sitio, sin cuenta y sin pagos. No otorga ningún título ni créditos académicos."
+  skip: Saltar al contenido
+  draft: "Versión preliminar. Estos cursos son borradores escritos con ayuda de IA y aún no han sido revisados por eruditos cualificados. El programa no otorga ningún título, crédito ni licencia."
+  draftMore: Qué significa esto
+  nodegree: "Este es un programa de educación abierta. No otorga ningún título, crédito académico, iyaza ni licencia."
+  museum: Volver al museo
+nav:
+  home: Inicio
+  programme: Programa
+  explore: Explorador
+  pathways: Itinerarios
+  courses: Cursos
+  labs: Laboratorios
+  review: Repaso
+  progress: Mi progreso
+  glossary: Glosario
+  search: Buscar
+  about: Acerca de
+  language: Idioma
+  theme: Tema
+  menu: Menú
+  full: Pantalla completa
+theme:
+  light: Claro
+  dark: Oscuro
+  sepia: Sepia
+unit:
+  h: h
+  hours: horas
+  min: min
+  courses: cursos
+  course: curso
+  lessons: lecciones
+  lesson: lección
+  modules: módulos
+  weeks: semanas
+  years: años
+  year: Año
+  semester: Semestre
+  module: Módulo
+  words: palabras
+kind:
+  core: Curso del tronco común
+  capstone: Proyecto final
+  elective: Optativa de especialización
+  bridge: Unidad preparatoria
+  primary: Primaria
+  secondary: Secundaria
+  reference: Referencia
+  lesson: Lección
+  reading: Lectura
+  workshop: Taller
+  lab: Laboratorio
+  seminar: Seminario
+  review: Repaso
+  project: Proyecto
+access:
+  onsite: En este sitio
+  open: Acceso abierto
+  public-domain: Dominio público
+  library: En biblioteca
+  purchase: De pago
+level:
+  remember: Recordar
+  understand: Comprender
+  apply: Aplicar
+  analyze: Analizar
+  evaluate: Evaluar
+  create: Crear
+home:
+  h1: "Cinco años de estudios islámicos. Abiertos a todo el mundo."
+  lede: "Sesenta cursos en orden, del alfabeto a la investigación original. Cada lección está en este sitio, con sus fuentes, su práctica y su repaso. Gratis. Sin cuenta. A tu ritmo."
+  start: Empezar por la primera lección
+  resume: Continuar donde lo dejaste
+  map: Abrir el explorador
+  choose: Elegir un itinerario
+  statCourses: cursos en el programa
+  statHours: horas de estudio
+  statLessons: "lecciones previstas"
+  statTracks: especializaciones
+  statDomains: campos del saber
+  statFree: pagos, cuentas o anuncios
+  covTitle: "Escrito hasta ahora"
+  covLessons: "Lecciones escritas: {n} de {m}"
+  covSpecs: "Cursos con especificación completa: {n} de {m}"
+  covNote: "Las lecciones se escriben en orden, empezando por el primer año. Todo lo que se muestra es un borrador hasta su revisión."
+  yoursTitle: Tu estudio
+  yoursEmpty: "Aún no has empezado. Tu progreso se guarda solo en este dispositivo; no se envía nada a ningún sitio."
+  yoursDue: tarjetas para repasar hoy
+  yoursDone: lecciones completadas
+  yoursStreak: días seguidos
+  yearsTitle: Los cinco años
+  yearsLede: "Cada año termina con algo que sabes hacer y que antes no sabías."
+  canDo: "Al terminar, puedes"
+  waysTitle: Cuatro maneras de estudiar
+  way1: El programa completo
+  way1d: "Los sesenta cursos en orden, diez semestres, una especialización y un proyecto final."
+  way2: Una especialización
+  way2d: "Elige uno de diez campos. El mapa muestra los cursos que llevan a él y los cuatro que lo completan."
+  way3: Una sola materia
+  way3d: "Sigue una sola línea, como el árabe o el hadiz, desde su primer curso hasta el último."
+  way4: A la carta
+  way4d: "Abre cualquier curso o cualquier lección. Cada uno indica qué da por sabido, y tú decides."
+  howTitle: Cómo funciona una lección
+  how1: Una pregunta
+  how1d: "Cada lección empieza con un problema real que merece resolverse."
+  how2: Recuerdo
+  how2d: "Traes a la memoria lo que aprendiste antes, porque ese esfuerzo de recordar es lo que hace que perdure."
+  how3: Enseñanza
+  how3d: "Explicación completa en la página, una idea cada vez, con un ejemplo para cada una."
+  how4: La fuente
+  how4d: "Lees el propio texto primario, en árabe y en inglés, y aprendes qué establece y qué no."
+  how5: Práctica
+  how5d: "Ejercicios con comentarios que explican, y al final algo que escribes por tu cuenta."
+  how6: Repaso
+  how6d: "Las tarjetas vuelven a intervalos cada vez mayores hasta que el conocimiento sea tuyo."
+  strandsTitle: Diez líneas de estudio
+  strandsLede: "El programa entrelaza diez líneas de estudio. El ancho de cada barra es su parte de las 4800 horas."
+  honestTitle: "Qué es esto y qué no es"
+  honest1: "Un plan de estudios completo que puedes seguir por tu cuenta, en orden o como prefieras."
+  honest2: "Centrado en la tradición suní mayoritaria, y exacto y justo con todas las demás tradiciones."
+  honest3: "Escrito en forma de borradores con ayuda de IA y señalado como tal hasta que lo revisen eruditos cualificados."
+  honest4: "No es una universidad, ni un título, ni un servicio de fetuas, ni sustituye a un maestro."
+prog:
+  title: El programa
+  lede: "Sesenta cursos de ochenta horas, diez semestres, cinco años de estudio a tiempo parcial a razón de unas veinte horas por semana, o el tiempo que necesites."
+  rules: Cómo está construido el programa
+  rule1: "Seis cursos por semestre, sesenta en total, 4800 horas."
+  rule2: "El árabe recorre los siete primeros semestres y todo lo demás se apoya en él."
+  rule3: "Cada curso indica sus requisitos previos. Nada está bloqueado: el mapa te informa y tú decides."
+  rule4: "En los años cuarto y quinto haces cuatro cursos de una misma especialización y terminas con un proyecto final en dos partes."
+  bridge: Antes de empezar
+  bridgeLede: "Seis unidades breves y opcionales para quien quiera hacerlas primero. Quedan fuera de las 4800 horas."
+  grid: Horas por línea y año
+  milestone: Hito
+  slotElective: Optativa de especialización
+  slotPick: Elige una especialización para ocupar este lugar
+  notYet: Descripción en preparación
+explore:
+  title: El explorador
+  lede: "Todos los cursos, con lo que cada uno necesita antes y lo que abre. Selecciona un curso para seguir su línea."
+  needs: Requisitos previos
+  opens: Abre el camino a
+  with: Se cursa junto con
+  none: Ninguno. Puedes empezar aquí.
+  noneOpen: Este es el final de una línea.
+  towards: Cuenta para
+  foundation: base de
+  open: Abrir el curso
+  track: Resaltar una especialización
+  trackNone: Ninguna especialización
+  strand: Líneas
+  fit: Ajustar a la pantalla
+  actual: Tamaño real
+  legendReq: requisito previo
+  legendCon: se cursan juntos
+  legendDone: completado
+  hint: "Selecciona un curso. Sus requisitos previos se iluminan detrás y todo lo que abre se ilumina delante."
+  all: Todos los cursos en forma de lista
+  upstream: cursos anteriores
+  downstream: cursos posteriores
+path:
+  title: Itinerarios
+  lede: "Hay más de un camino. Sigue el programa completo, apunta a una especialización, estudia una materia de principio a fin o crea tu propio plan."
+  whole: El programa completo
+  wholeLede: "Cinco hitos, uno tras otro."
+  spec: Diez especializaciones
+  specLede: "Cada especialización consta de cuatro cursos en los años cuarto y quinto, que se apoyan en una base de cursos del tronco común. Elige una y el explorador mostrará su línea."
+  becomes: Lo que llegas a ser capaz de hacer
+  foundation: Base en el tronco común
+  four: Los cuatro cursos
+  culminating: Trabajo final
+  boundary: Límite
+  follow: Seguir este itinerario
+  following: Sigues este itinerario
+  unfollow: Dejar de seguir
+  strands: Una materia de principio a fin
+  strandsLede: "Cada línea puede estudiarse por separado. Se indican los cursos ajenos a la línea en los que se apoya, para que sepas qué te estás saltando."
+  relies: Se apoya en
+  alacarte: A la carta
+  alacarteLede: "Añade los cursos que quieras a un plan propio. El plan comprueba qué da por sabido cada uno y los pone en un orden viable."
+  add: Añadir a mi plan
+  remove: Quitar de mi plan
+  inplan: En mi plan
+  myplan: Mi plan
+  planEmpty: "Tu plan está vacío. Añade cursos desde cualquier página o sigue una especialización."
+  planMissing: "Tu plan omite cursos de los que dependen los que has elegido:"
+  planAddMissing: Añadirlos
+  planner: "¿Cuánto tiempo llevará?"
+  pace: Horas por semana
+  paceResult: "Con {h} horas por semana, el programa completo lleva unos {y} años y un curso unas {w} semanas."
+  planResult: "Tu plan de {n} cursos suma {h} horas, unas {w} semanas a este ritmo."
+  compare: En comparación con otros programas
+  compareLede: "Otros programas abiertos y en línea ofrecen certificados, diplomas o títulos en itinerarios fijos. Este ofrece una secuencia completa y libre elección, con registros que llevas por tu cuenta. No otorga nada."
+course:
+  overview: Visión general
+  why: Para qué te prepara
+  outcomes: Lo que sabrás hacer
+  modules: Módulos y lecciones
+  readings: Fuentes y lecturas
+  terms: Términos clave
+  assessment: Evaluación
+  formative: Sobre la marcha
+  authentic: La tarea
+  final: Evaluación final
+  rubric: Cómo se evalúa la tarea
+  blueprint: Qué abarca la evaluación final
+  weight: Peso
+  demand: Nivel de exigencia
+  outcome: Resultado de aprendizaje
+  scope: Alcance y límites
+  status: Estado
+  statusDraft: "Borrador escrito con ayuda de IA ({by}). Pendiente de revisión por eruditos cualificados: {needs}."
+  path: Dónde se sitúa este curso
+  start: Empezar el curso
+  continue: Continuar
+  practice: Serie de ejercicios
+  source: Fuente primaria
+  written: Disponible
+  pending: En preparación
+  lessonsReady: "{n} de {m} lecciones listas"
+  labs: Laboratorios utilizados
+  english: en inglés
+  workload: Carga de trabajo
+  wLessons: Lecciones
+  wPractice: Práctica
+  wAssign: Tarea
+  wFinal: Evaluación final
+  yourProgress: Tu progreso
+  mastery: Dominio
+  filterAll: Todos
+  filterYear: Año
+  filterStrand: Línea
+  filterKind: Tipo
+  find: Buscar un curso
+  catalogue: Todos los cursos
+  catalogueLede: "Todos los cursos del programa. Abre cualquiera; cada uno indica qué da por sabido."
+lesson:
+  outline: Índice
+  course: Índice del curso
+  tools: Herramientas
+  sources: Fuentes
+  notes: Notas
+  notesHint: "Tus notas de esta lección. Se guardan solo en este dispositivo."
+  glossary: Términos
+  objectives: Al final de esta lección podrás
+  prev: Anterior
+  next: Siguiente
+  done: Marcar como completada
+  undone: Completada
+  doneHint: "Responde los ejercicios y luego marca la lección como completada. Sus tarjetas pasan a tu repaso."
+  focus: Modo concentración
+  size: Tamaño del texto
+  progress: "{n} de {m} ejercicios hechos"
+  english: "Esta lección está en inglés. Las traducciones llegarán más adelante."
+  draft: "Borrador escrito con ayuda de IA, aún no revisado por un erudito cualificado."
+  time: "{n} min"
+  pendingTitle: Esta lección se está escribiendo
+  pendingBody: "Sus objetivos están abajo. La lección completa aparecerá aquí cuando haya superado sus comprobaciones."
+sec:
+  why: Por qué importa
+  before: Antes de empezar
+  learn: Aprender
+  source: Leer la fuente
+  example: Ejemplo resuelto
+  turn: Tu turno
+  mistakes: Errores frecuentes
+  summary: Resumen
+  cards: Tarjetas de repaso
+  further: Para profundizar
+  sources: Fuentes de esta lección
+p:
+  quran: Corán
+  primary: Texto primario
+  quranCredit: "Árabe: texto uthmaní de Tanzil, sin cambios. Inglés: Marmaduke Pickthall, 1930."
+  translation: Inglés
+  course: traducción propia del curso
+  paraphrase: Paráfrasis elaborada por el curso
+  museum: Árabe tomado del registro del museo
+ex:
+  show: Mostrar la respuesta
+  write: "Escribe al menos {n} palabras y luego compara con los puntos de abajo."
+progress:
+  title: Mi progreso
+  lede: "Todo lo que hay aquí se guarda en este dispositivo y en ningún otro lugar. Exporta una copia para conservarla a salvo o para trasladarla."
+  overall: Programa completo
+  byYear: Por año
+  byStrand: Por línea
+  byTrack: Hacia cada especialización
+  hours: Horas estudiadas
+  streak: Días seguidos
+  due: Tarjetas por repasar
+  states: En qué punto están tus lecciones
+  recent: Lecciones recientes
+  export: Exportar mis datos
+  import: Importar una copia
+  reset: Borrar todo en este dispositivo
+  record: Registros de finalización
+  recordLede: "Un registro enumera lo que completaste y cuándo. Lo elaboras por tu cuenta; no es un certificado y no demuestra nada ante nadie."
+  empty: "Todavía nada. Abre una lección y aparecerá aquí."
+review:
+  title: Repaso
+  lede: "Las tarjetas de las lecciones que completaste vuelven aquí a intervalos cada vez mayores: un día, tres días, una semana, dos semanas, un mes, tres meses."
+  none: "No hay nada pendiente. Completa una lección y sus tarjetas aparecerán mañana."
+  show: Mostrar la respuesta
+  again: Otra vez
+  hard: Difícil
+  good: Bien
+  easy: Fácil
+  left: "Pendientes hoy: {n}"
+  done: "Listo por hoy. Tarjetas repasadas: {n}."
+labs:
+  title: Laboratorios
+  lede: "Bancos de trabajo para practicar la materia y no solo leer sobre ella. Cada laboratorio indica para qué pueden usarse sus resultados y para qué no."
+  open: Abrir el laboratorio
+  soon: En preparación
+  used: Se usa en
+gloss:
+  title: Glosario
+  lede: "Todos los términos clave de todos los cursos, con el curso que los enseña."
+  filter: Filtrar los términos
+search:
+  title: Buscar
+  placeholder: "Buscar cursos, lecciones y términos"
+  none: No se encontró nada.
+  hint: "Busca en inglés o en árabe. En árabe no se tienen en cuenta las vocales."
+about:
+  title: Acerca de este programa
+foot:
+  rights: "Textos de los cursos: CC BY-SA 4.0. Texto del Corán: Proyecto Tanzil, sin cambios. Código: MIT."
+  privacy: "Sin cuenta, sin rastreo. Tu progreso se queda en tu dispositivo."
+  status: Cobertura y estado
+state:
+  not_started: Sin empezar
+  learning: Aprendiendo
+  practiced: Practicado
+  demonstrated: Demostrado
+  retained: Retenido
+  needs_review: Por repasar
+js:
+  check: Comprobar
+  retry: Intentar de nuevo
+  correct: Correcto.
+  notQuite: No del todo.
+  partly: En parte correcto.
+  answer: La respuesta
+  yourAnswer: Tu respuesta
+  choose: Elegir
+  drag: "Usa las flechas para poner estos elementos en orden."
+  up: Subir
+  down: Bajar
+  typeHere: escribe aquí
+  words: palabras
+  compare: Comparar con una respuesta modelo
+  selfCheck: "Marca lo que hace tu respuesta:"
+  save: Guardar
+  saved: Guardado
+  model: Respuesta modelo
+  steps: Solución paso a paso
+  exDone: "{n} de {m} ejercicios hechos"
+  lessonDone: "Lección completada. Sus tarjetas volverán para el repaso."
+  addedCards: "Tarjetas añadidas a tu repaso: {n}."
+  noResults: No se encontró nada.
+  confirmReset: "¿Borrar todo el progreso, las notas y los planes guardados en este dispositivo? Esta acción no se puede deshacer."
+  imported: Datos importados.
+  importBad: Ese archivo no es una copia de tus datos.
+  dueNow: pendientes ahora
+  pct: "{n} %"
+  resumeAt: "Continuar: {t}"
+  startAt: "Empezar: {t}"
+  planCount: "{n} cursos, {h} horas"
+  offlineReady: Este curso está guardado para usarlo sin conexión.
+  saveOffline: Guardar para usar sin conexión
+  saving: Guardando
+  select: Seleccionar
+  selected: Seleccionado
+  matchHint: "Selecciona un elemento de la izquierda y luego su pareja de la derecha."
+  labelHint: "Elige una etiqueta para cada parte."
+  classifyHint: "Elige dónde va cada elemento."

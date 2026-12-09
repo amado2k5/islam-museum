@@ -44,3 +44,44 @@ describe("syllogisms", () => {
   it("every invalid form breaks a stated rule, and no valid form does", () => { for (const f of [1, 2, 3, 4]) for (const a of Q) for (const b of Q) for (const c of Q) { const v = syl(f, a, b, c); expect(v.broken.length === 0, `${f} ${a}${b}${c}`).toBe(v.valid); } });
   it("truth tables", () => { const t = parse("(p -> q) & p -> q"); for (const p of [true, false]) for (const q of [true, false]) expect(ev(t, { p, q })).toBe(true); expect(ev(parse("(p -> q) & q -> p"), { p: false, q: true })).toBe(false); });
 });
+
+// ---- workspace labs
+import { shared, tokens } from "../src/client/labs/source-comparison";
+import { stance } from "../src/client/labs/argument-map";
+import { profile, SECTIONS } from "../src/client/labs/review-studio";
+
+describe("source comparison: shared wording", () => {
+  it("finds the words two texts share in the same order", () => {
+    const a = tokens("The fire began in the perfumers' row on a Thursday night."), b = tokens("In that year the fire began on Thursday, in the row of the perfumers.");
+    const r = shared(a, b);
+    expect(r.n).toBeGreaterThanOrEqual(5);
+    expect(r.a.filter(Boolean).length).toBe(r.n);
+    expect(r.b.filter(Boolean).length).toBe(r.n);
+  });
+  it("ignores case, punctuation and Arabic vowel marks", () => {
+    expect(shared(tokens("Knowledge, then action."), tokens("knowledge then ACTION")).n).toBe(3);
+    expect(shared(tokens("عِلْمٌ نافع"), tokens("علم نافع")).n).toBe(2);
+  });
+  it("shares nothing between unrelated texts and survives an empty one", () => {
+    expect(shared(tokens("one two three"), tokens("four five six")).n).toBe(0);
+    expect(shared([], tokens("four five six")).n).toBe(0);
+  });
+});
+
+describe("argument map: which side a point is on", () => {
+  const n = (id: string, parent: string, rel: "" | "for" | "against") => ({ id, parent, rel, text: "", by: "", status: "open" });
+  const nodes = [n("c", "", ""), n("r", "c", "for"), n("o", "c", "against"), n("reply", "o", "against"), n("sup", "o", "for"), n("deep", "reply", "against")];
+  it("a reason is for the claim and an objection against it", () => { expect(stance(nodes, nodes[1])).toBe(1); expect(stance(nodes, nodes[2])).toBe(-1); });
+  it("a reply to an objection is back on the side of the claim", () => { expect(stance(nodes, nodes[3])).toBe(1); });
+  it("support for an objection is against the claim, and an attack on a reply too", () => { expect(stance(nodes, nodes[4])).toBe(-1); expect(stance(nodes, nodes[5])).toBe(-1); });
+});
+
+describe("review studio: the profile of a review", () => {
+  it("has five sections of four points", () => { expect(SECTIONS.length).toBe(5); for (const s of SECTIONS) expect(s.q.length).toBe(4); });
+  it("counts yes as met, partly as half, and leaves out what cannot be judged", () => {
+    const p = profile({ "question:0": 1, "question:1": 2, "question:2": 3, "question:3": 4, "method:0": 4 });
+    expect(p.done).toBe(5); expect(p.total).toBe(20);
+    expect(p.sec[0].pct).toBe(50); expect(p.sec[0].judged).toBe(4);
+    expect(p.sec[1].pct).toBeNull(); expect(p.sec[2].pct).toBeNull();
+  });
+});

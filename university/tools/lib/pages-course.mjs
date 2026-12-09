@@ -1,6 +1,6 @@
 // The explorer (the dependency map), the course page and the lesson studio.
 import { esc, json, inline, md, renderLesson } from "./render.mjs";
-import { shell, tx, u, ring, chip, ICON, dirOf, courseCard } from "./pages.mjs";
+import { shell, tx, u, ring, chip, ICON, dirOf, courseCard, colon } from "./pages.mjs";
 
 const bi = (o, lang) => (typeof o === "string" ? o : (o && (o[lang] || o.en)) || "");
 
@@ -152,7 +152,7 @@ export function coursePage(site, lang, c) {
   <div class="course-main">
     <section id="overview" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.overview"))}</h2><p>${esc(bi(s.description, lang))}</p><h3>${esc(T("course.why"))}</h3><p>${esc(bi(s.why, lang))}</p><h3>${esc(T("course.outcomes"))}</h3><ol class="outcomes">${outcomes}</ol></section>
     <section id="modules" class="block"><h2>${esc(T("course.modules"))}</h2><div class="mods"${lang === "en" || lang === "ar" ? "" : ' lang="en" dir="ltr"'}>${modules}</div></section>
-    <section id="assessment" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.assessment"))}</h2><h3>${esc(T("course.formative"))}</h3><p>${esc(bi(a.formative, lang))}</p><h3>${esc(T("course.authentic"))}: ${esc(bi(a.authentic?.title, lang))} <small>${Math.round((a.authentic?.minutes || 0) / 60)} ${esc(T("unit.h"))}</small></h3><p>${esc(bi(a.authentic?.brief, lang))}</p><h4>${esc(T("course.rubric"))}</h4>${rubric}<h3>${esc(T("course.final"))} <small>${a.final?.minutes || 0} ${esc(T("unit.min"))}</small></h3><p>${esc(bi(a.final?.description, lang))}</p><h4>${esc(T("course.blueprint"))}</h4>${blueprint}</section>
+    <section id="assessment" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.assessment"))}</h2><h3>${esc(T("course.formative"))}</h3><p>${esc(bi(a.formative, lang))}</p><h3>${esc(T("course.authentic"))}${colon(lang)} ${esc(bi(a.authentic?.title, lang))} <small>${Math.round((a.authentic?.minutes || 0) / 60)} ${esc(T("unit.h"))}</small></h3><p>${esc(bi(a.authentic?.brief, lang))}</p><h4>${esc(T("course.rubric"))}</h4>${rubric}<h3>${esc(T("course.final"))} <small>${a.final?.minutes || 0} ${esc(T("unit.min"))}</small></h3><p>${esc(bi(a.final?.description, lang))}</p><h4>${esc(T("course.blueprint"))}</h4>${blueprint}</section>
     <section id="readings" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.readings"))}</h2>${readings}</section>
     <section id="terms" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.terms"))}</h2><dl class="terms">${terms}</dl></section>
   </div>

@@ -6,6 +6,8 @@ export const LANGS = [
   { code: "fr", name: "Français", dir: "ltr" }, { code: "es", name: "Español", dir: "ltr" }, { code: "tr", name: "Türkçe", dir: "ltr" }, { code: "id", name: "Bahasa Indonesia", dir: "ltr" },
 ];
 export const dirOf = (lang) => LANGS.find((l) => l.code === lang)?.dir || "ltr";
+// French sets a narrow space before a colon; the other six languages do not.
+export const colon = (lang) => (lang === "fr" ? " :" : ":");
 export const tx = (o, lang) => (typeof o === "string" ? o : (o && (o[lang] || o.en)) || "");
 export const u = (lang, ...parts) => `/${lang}/${parts.length ? parts.join("/") + "/" : ""}`;
 export const HOST = "https://university.islam.museum";
@@ -127,6 +129,7 @@ export function homePage(site, lang) {
   <div class="hero-viz"><a href="${u(lang, "explore")}" aria-label="${esc(T("home.map"))}">${weave}</a></div>
 </section>
 <ul class="stats">${stat(60, T("home.statCourses"))}${stat(fmt(4800), T("home.statHours"))}${stat(fmt(site.cov.lessons), T("home.statLessons"))}${stat(10, T("home.statTracks"))}${stat(20, T("home.statDomains"))}${stat(0, T("home.statFree"))}</ul>
+<a class="cov-strip" href="${u(lang, "about")}#status"><b>${esc(T("home.covTitle"))}</b><span class="bar"><i style="width:${Math.max(0.6, (site.cov.written / Math.max(1, site.cov.lessons)) * 100).toFixed(1)}%"></i></span><span>${esc(T("home.covLessons", { n: fmt(site.cov.written), m: fmt(site.cov.lessons) }))}</span><span>${esc(T("home.covSpecs", { n: site.cov.specified, m: site.cov.courses }))}</span><small>${esc(T("home.covNote"))}</small></a>
 <section class="band yours" data-yours>
   <div class="yours-ring">${ring("programme", "ring-xl")}</div>
   <div class="yours-text"><h2>${esc(T("home.yoursTitle"))}</h2><p data-yours-line>${esc(T("home.yoursEmpty"))}</p><ul class="yours-nums"><li><b data-num="done">0</b> ${esc(T("home.yoursDone"))}</li><li><b data-num="due">0</b> ${esc(T("home.yoursDue"))}</li><li><b data-num="streak">0</b> ${esc(T("home.yoursStreak"))}</li></ul></div>
@@ -151,7 +154,7 @@ export function programmePage(site, lang) {
   };
   const years = P.years.map((y) => {
     const sems = P.semesters.filter((s) => s.year === y.n).map((s) => `<section class="sem"><h4><span>${esc(T("unit.semester"))} ${s.n}</span> ${esc(tx(s.title, lang))} ${ring("semester:" + s.n, "ring-s")}</h4><div class="cc-grid">${cur.slots.filter((x) => x.semester === s.n).map(slotCard).join("")}</div></section>`).join("");
-    return `<section class="year" id="y${y.n}"><header class="year-h"><div><span class="year-n">${esc(T("unit.year"))} ${y.n}</span><h3>${esc(tx(y.title, lang))}</h3><p><b>${esc(T("home.canDo"))}</b> ${esc(tx(y.can_do, lang))}</p><p class="milestone"><b>${esc(T("prog.milestone"))}:</b> ${esc(tx(y.milestone, lang))}</p></div>${ring("year:" + y.n, "ring-l")}</header><div class="sems">${sems}</div></section>`;
+    return `<section class="year" id="y${y.n}"><header class="year-h"><div><span class="year-n">${esc(T("unit.year"))} ${y.n}</span><h3>${esc(tx(y.title, lang))}</h3><p><b>${esc(T("home.canDo"))}</b> ${esc(tx(y.can_do, lang))}</p><p class="milestone"><b>${esc(T("prog.milestone"))}${colon(lang)}</b> ${esc(tx(y.milestone, lang))}</p></div>${ring("year:" + y.n, "ring-l")}</header><div class="sems">${sems}</div></section>`;
   }).join("");
   const max = 480;
   const grid = `<div class="table-wrap"><table class="heat"><thead><tr><th></th>${P.years.map((y) => `<th>${esc(T("unit.year"))} ${y.n}</th>`).join("")}<th>${esc(T("unit.hours"))}</th></tr></thead><tbody>${P.strands.map((s) => { const o = sh.get(s.id); return `<tr class="st-${s.id}"><th scope="row"><i class="sw"></i>${esc(tx(s.title, lang))}</th>${o.years.map((h) => `<td><span class="heat-c" style="--a:${(h / max).toFixed(2)}">${h || ""}</span></td>`).join("")}<td><b>${o.total}</b></td></tr>`; }).join("")}</tbody></table></div>`;
@@ -185,7 +188,7 @@ export function pathwaysPage(site, lang) {
     const inLine = new Set(line);
     const outside = new Set();
     for (const c of line) for (const a of cur.courses.get(c).ancestors) if (!inLine.has(a)) outside.add(a);
-    return `<article class="strand st-${s.id}" id="strand-${s.id}"><header><h3><i class="sw"></i>${esc(tx(s.title, lang))}</h3><span class="strand-m">${line.length} ${esc(T("unit.courses"))} · ${line.length * 80} ${esc(T("unit.h"))}</span>${ring("strand:" + s.id)}</header><p class="chips chips-line">${line.map((c) => chip(site, lang, c)).join(`<span class="then">${ICON.arrow}</span>`)}</p>${outside.size ? `<p class="relies"><b>${esc(T("path.relies"))}:</b> ${[...outside].sort().map((c) => `<a href="${u(lang, "courses", c)}">${c}</a>`).join(", ")}</p>` : ""}<p><button class="btn btn-s" type="button" data-plan-add="${line.join(",")}">${esc(T("path.add"))}</button></p></article>`;
+    return `<article class="strand st-${s.id}" id="strand-${s.id}"><header><h3><i class="sw"></i>${esc(tx(s.title, lang))}</h3><span class="strand-m">${line.length} ${esc(T("unit.courses"))} · ${line.length * 80} ${esc(T("unit.h"))}</span>${ring("strand:" + s.id)}</header><p class="chips chips-line">${line.map((c) => chip(site, lang, c)).join(`<span class="then">${ICON.arrow}</span>`)}</p>${outside.size ? `<p class="relies"><b>${esc(T("path.relies"))}${colon(lang)}</b> ${[...outside].sort().map((c) => `<a href="${u(lang, "courses", c)}">${c}</a>`).join(", ")}</p>` : ""}<p><button class="btn btn-s" type="button" data-plan-add="${line.join(",")}">${esc(T("path.add"))}</button></p></article>`;
   }).join("");
   const whole = P.years.map((y) => `<li><span class="year-n">${esc(T("unit.year"))} ${y.n}</span><h4>${esc(tx(y.title, lang))}</h4><p>${esc(tx(y.milestone, lang))}</p>${ring("year:" + y.n)}</li>`).join("");
   const body = `
@@ -195,7 +198,7 @@ export function pathwaysPage(site, lang) {
 <section class="block" id="spec"><header class="block-h"><h2>${esc(T("path.spec"))}</h2><p>${esc(T("path.specLede"))}</p></header><div class="tracks">${tracks}</div></section>
 <section class="block" id="strands"><header class="block-h"><h2>${esc(T("path.strands"))}</h2><p>${esc(T("path.strandsLede"))}</p></header><div class="strands">${strands}</div></section>
 <section class="block" id="alacarte"><header class="block-h"><h2>${esc(T("path.alacarte"))}</h2><p>${esc(T("path.alacarteLede"))}</p></header><div class="plan" data-plan><h3>${esc(T("path.myplan"))} <span class="plan-count" data-plan-count></span></h3><p class="plan-empty" data-plan-empty>${esc(T("path.planEmpty"))}</p><ol class="plan-list" data-plan-list></ol><p class="plan-missing" data-plan-missing hidden></p></div><p><a class="btn" href="${u(lang, "courses")}">${esc(T("course.catalogue"))} ${ICON.arrow}</a></p></section>
-<section class="block" id="planner"><header class="block-h"><h2>${esc(T("path.planner"))}</h2></header><div class="planner" data-planner><label for="pace">${esc(T("path.pace"))}: <output data-pace-out>10</output></label><input id="pace" type="range" min="2" max="40" step="1" value="10" data-pace><p class="planner-out" data-pace-result data-tpl="${esc(T("path.paceResult"))}"></p><p class="planner-out" data-plan-result data-tpl="${esc(T("path.planResult"))}" hidden></p><div class="planner-bars" data-pace-bars></div></div></section>
+<section class="block" id="planner"><header class="block-h"><h2>${esc(T("path.planner"))}</h2></header><div class="planner" data-planner><label for="pace">${esc(T("path.pace"))}${colon(lang)} <output data-pace-out>10</output></label><input id="pace" type="range" min="2" max="40" step="1" value="10" data-pace><p class="planner-out" data-pace-result data-tpl="${esc(T("path.paceResult"))}"></p><p class="planner-out" data-plan-result data-tpl="${esc(T("path.planResult"))}" hidden></p><div class="planner-bars" data-pace-bars></div></div></section>
 <section class="block"><header class="block-h"><h2>${esc(T("path.compare"))}</h2><p>${esc(T("path.compareLede"))}</p></header></section>`;
   return shell(site, lang, { page: "pathways", title: T("path.title"), desc: T("path.lede"), body, rest: "pathways/" });
 }
@@ -259,7 +262,7 @@ export function labsPage(site, lang) {
   const T = site.T(lang);
   const used = new Map();
   for (const c of site.cur.courses.values()) for (const l of c.spec?.labs || []) { if (!used.has(l)) used.set(l, []); used.get(l).push(c.code); }
-  const cards = site.labs.map((l) => `<article class="lab-card${l.status === "open" ? "" : " lab-soon"}"><h3>${l.status === "open" ? `<a href="${u(lang, "labs", l.id)}">${esc(tx(l.title, lang))}</a>` : esc(tx(l.title, lang))}</h3><p>${esc(tx(l.summary, lang))}</p>${used.has(l.id) ? `<p class="lab-used"><b>${esc(T("labs.used"))}:</b> ${used.get(l.id).slice(0, 14).map((c) => `<a href="${u(lang, "courses", c)}">${c}</a>`).join(" ")}</p>` : ""}<p>${l.status === "open" ? `<a class="btn btn-primary" href="${u(lang, "labs", l.id)}">${esc(T("labs.open"))} ${ICON.arrow}</a>` : `<span class="tag">${esc(T("labs.soon"))}</span>`}</p></article>`).join("");
+  const cards = site.labs.map((l) => `<article class="lab-card${l.status === "open" ? "" : " lab-soon"}"><h3>${l.status === "open" ? `<a href="${u(lang, "labs", l.id)}">${esc(tx(l.title, lang))}</a>` : esc(tx(l.title, lang))}</h3><p>${esc(tx(l.summary, lang))}</p>${used.has(l.id) ? `<p class="lab-used"><b>${esc(T("labs.used"))}${colon(lang)}</b> ${used.get(l.id).slice(0, 14).map((c) => `<a href="${u(lang, "courses", c)}">${c}</a>`).join(" ")}</p>` : ""}<p>${l.status === "open" ? `<a class="btn btn-primary" href="${u(lang, "labs", l.id)}">${esc(T("labs.open"))} ${ICON.arrow}</a>` : `<span class="tag">${esc(T("labs.soon"))}</span>`}</p></article>`).join("");
   const body = `<header class="page-h"><div><h1>${esc(T("labs.title"))}</h1><p class="lede">${esc(T("labs.lede"))}</p></div></header><div class="lab-grid">${cards}</div>`;
   return shell(site, lang, { page: "labs", title: T("labs.title"), desc: T("labs.lede"), body, rest: "labs/" });
 }
