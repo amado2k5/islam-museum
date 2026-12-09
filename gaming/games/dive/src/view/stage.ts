@@ -497,8 +497,9 @@ export class Stage {
     // metal or glaze answer.
     const depth = -this.camera.position.y;
     const lost = Math.min(1, Math.max(0, (depth - 13) / 11));
-    const under = Math.min(1, Math.max(0, (depth - 1.5) / 3));
-    const need = Math.max(dark * dark * (3 - 2 * dark) * LAMP.night, lost * lost * (3 - 2 * lost) * LAMP.deep, under * LAMP.fill);
+    // (by day in the shallows the lamp is off: a fill for what is in shade was tried, and at arm's length it showed
+    // as a glint on glazed tile in full sun)
+    const need = Math.max(dark * dark * (3 - 2 * dark) * LAMP.night, lost * lost * (3 - 2 * lost) * LAMP.deep);
     const level = this.lampOn && this.held === null ? need : 0;
     this.lampLevel.value = level;
     // (the strength is how the eye sees it: the exposure is taken out of the light itself)

@@ -58,14 +58,14 @@ describe("the diver's lamp", () => {
     expect((near * lampEye(near)) / (far * lampEye(far))).toBeLessThan(2);
   });
 
-  it("is strongest in the dark, less in the deep by day, and by day in the shallows only a fill for what is in shade", () => {
+  it("is strongest in the dark and less in the deep by day; by day in the shallows it is off", () => {
     expect(LAMP.night).toBeGreaterThan(LAMP.deep);
-    expect(LAMP.deep).toBeGreaterThan(LAMP.fill * 20);
-    // the fill hardly closes the eye: by day a view keeps the brightness the depth gives it (from two metres off to
-    // a part in a thousand, at arm's length to a fiftieth, and with the glass against a wall to a tenth)
-    expect(lampEye(LAMP.fill * lampFalloff(2))).toBeGreaterThan(0.998);
-    expect(lampEye(LAMP.fill * lampFalloff(0.7))).toBeGreaterThan(0.98);
-    expect(lampEye(LAMP.fill * lampFalloff(0))).toBeGreaterThan(0.9);
+    expect(LAMP.deep).toBeGreaterThan(0);
+    // (a fill for what is in shade was tried with task 7 and taken out with task 8: at arm's length it showed as a
+    // glint on glazed tile in full sun; nothing of it is left in the law)
+    expect(Object.keys(LAMP)).not.toContain("fill");
+    // and with no lamp the eye is open
+    expect(lampEye(0)).toBe(1);
   });
 });
 
