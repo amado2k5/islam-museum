@@ -360,3 +360,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-95` (4 event pages).** The final train of the 140-round budget.
 - **9 Dec 2026, packet `deepseek-work-96` (4 event pages).** Resumed at the 160-round budget.
 - **9 Dec 2026, packet `deepseek-work-97` (4 event pages).** Four more thin cards from their own sides and dates.
+- **9 Dec 2026, packet `deepseek-work-98` (4 event pages).** The Levant, Anatolia, Iraq and Libya.
