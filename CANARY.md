@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: the Bintan raid (1521, Malacca and Portugal), the Mamluk-Aq Qoyunlu war (1450-1500), the Almoravid-Ghanaian war (1054-1077) and the attack on Modon (1539, the Hospitallers and the Ottomans).
 - Four event pages from the records' own sides and dates: Akkum (1108, the Burids and the County of Tripoli), Acroenus (1146, Byzantium and the Rum Seljuks), al-Mubarakah (1123, the Abbasids and the Mazyadid emirate) and al-Asabaa (1913, the Libyans and the Kingdom of Italy).
 - Four event pages from the records' own sides and dates: Alamin (1131, the Almoravids and Castile), Alcacer do Sal (1161, the Almohads and Portugal), al-Qarn (1160, Nur al-Din's Zengid army and the Crusaders) and al-Musalla (695, the Banu Hilal and the Zirids).
 - Four event pages from the records' own sides and dates: Santa Maria (1285, Aragon and France), Sulaymaniyah (1678, the Safavids and Ottomans), the Diyala river (1822, the Ottomans and Qajars) and Kushkunkiran (1633, the Safavids and Ottomans).
