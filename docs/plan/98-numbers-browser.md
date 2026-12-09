@@ -1,0 +1,361 @@
+# 98. Islam in Numbers Browser — متصفح الإسلام في أرقام
+
+_Requested by the founder on 8 December 2026; plan approved in chat the same day, with the
+founder's two decisions: the numbers live in a **new `figure` class**, and the deep research
+phase (browser research with Gemini and ChatGPT on the founder's Mac) runs **in parallel and
+continuously** from the start. Lane: `numbers`._
+
+## 1. What it is
+
+A front door over the one graph at `/[lang]/numbers/` — «الإسلام في أرقام» / *Islam in
+Numbers* — the one explorer that does not list entities but **figures**. Every card is one
+number, set large, with what it counts, the era and place it belongs to, the source the number
+is read from named beside it, and a link into the graph. Everything a visitor can ask "how
+many, how much, how long, how tall, how often" about Islam lives here:
+
+- the counts **of the Qur'an itself**: surahs, ayat, words, letters, unique words, the
+  muqatta'at, the prostrations, the prophets named, the stories told, the oaths sworn, the
+  days of creation, the women named, the months, the nights;
+- the numbers **around the Qur'an through time**: the scribes of the revelation, the
+  memorizers of the first century, the copies of the compilation, the manuscripts that
+  survive, the print runs of the modern presses, the count of translations;
+- the numbers **of the digital age**: documented print capacity of the King Fahd Complex,
+  the great reciters of the last hundred years, view counts of the most-watched recitations —
+  always as-at a stated date, never as a floating claim;
+- the Prophet's life in numbers: the years of the revelation, the expeditions, the letters
+  to the kings, the crowds at the conquest and the Farewell Pilgrimage — every figure with
+  its narration variants shown, never ranked;
+- Mecca, Medina and Jerusalem in numbers: dimensions, capacities, gates, minarets, the
+  expansions and their costs;
+- the umma in numbers: mosques in the world, populations, schools of learning, the books
+  written about Islam;
+- civilization in numbers: the treasuries of the khulafa, the armies, the cities, the
+  scholars, the inventions;
+- and the corner the founder asked for by name: **the strange, the exquisite, the numbers
+  nobody expects** — how many angels are named, how many times Gabriel came, how many days a
+  story spans, how many women judges and presidents in Muslim history, the lengths and
+  heights and weights the sources state.
+
+## 2. Why it is shaped this way
+
+- **A number never stands without its source.** The publication standard applies in full:
+  one source is enough for a figure to enter; a figure without a source does not exist.
+  Never an invented or "rounded by the agent" number.
+- **Describe, never prescribe — applied to numbers.** Where the sources count differently
+  (the ayat count readings, the crowd at the conquest, the number of expeditions), the
+  variants are all shown on the card, each cited and labelled, with no verdict — the
+  `perspectives` discipline of the charter, in numeric form. Sectarian or contested counts
+  are labelled before they are stated.
+- **Volatile numbers are dated.** A YouTube view count or a print-run cumulative total is
+  true only as-at a date; the record carries that date in EDTF and the card renders
+  "as of <date>". Volatile figures are never stated as timeless facts.
+- **Exact, enumerated, estimated.** Every record declares its nature: an exact count the
+  text states, an enumeration made from a defined corpus (and which corpus), or an estimate
+  by a named source. The visitor always knows which of the three they are reading.
+- **The golden set is untouched.** Nothing existing changes shape; the class is additive.
+  Counts of things already in the graph (`mosques`, `companions`, `battles`…) are computed
+  at build time as *live graph counts* where meaningful — the explorer then doubles as a
+  mirror of the museum's own coverage, which is stated as coverage, never as the world total.
+- **Static, no runtime.** Everything is folded at build time; the page is complete HTML
+  without JavaScript; the filter is progressive enhancement. Nothing calls a model or a
+  server per visitor.
+
+## 3. Data: the `figure` class
+
+New class `figure`, records at `data/figure/<slug>.yaml`, schema `schema/figure.schema.json`,
+registered wherever classes are registered (validator, build-graph, coverage, class enums,
+the R2 publishing lists — see §6). Fields:
+
+- `label`, `summary` — in all seven languages for new records per the language rule
+  (the lane's packets state it when the founder's 2 December relaxation applies);
+- `value` — the number, or `value_min` + `value_max` for a stated range;
+- `unit` — a language block (verses, words, people, copies, dinars, mosques, metres…);
+- `nature` — `exact` | `enumeration` | `estimate` (required);
+- `counted` — what is counted: a language block, plus graph references `about: [class/slug]`
+  so the figure links into the museum and the entity pages can one day show their figures;
+- `scope` — optional time and place scope: EDTF `date` + Hijri string + calendar + precision
+  per the date rules, and `places: [place/…]` references;
+- `as_of` — EDTF date for volatile figures (required when the figure is volatile);
+- `variants` — zero or more of `{value | value_min/value_max, unit, note (language block),
+  sources: [source/…]}` for the counts where the sources differ;
+- `tags` — `numbers-browser` plus one `numbers-<section>` tag;
+- `sources`, `provenance` — as every record; `status.review: published` with provenance per
+  the 15 November ruling.
+
+Sections (the `<section>` of the tag, initial set — a lane can add one by the lanes rule):
+
+| id | Arabic | what it gathers |
+|---|---|---|
+| `quran-text` | أرقام المصحف | counts of the text itself: surahs, ayat, words, letters, unique words, muqatta'at, prostrations, named prophets, stories, oaths, time-spans in the text |
+| `quran-through-time` | القرآن عبر الزمن | scribes, memorizers, compilation copies, manuscripts, print runs, translation counts, the publishing houses |
+| `quran-today` | القرآن اليوم | the digital and broadcast age: reciters, recordings, view counts as-at-date, apps, radio and TV hours |
+| `prophet` | في عدد النبوة | the Prophet's life in numbers: revelation years, expeditions, letters, crowds, family — variants shown |
+| `places` | الأمكنة في أرقام | Mecca, Medina, Jerusalem and the sacred and historic places: dimensions, capacities, expansions, costs |
+| `umma` | الأمة في أرقام | the community today: mosques, populations, schools, conversions, the umma's distribution |
+| `civilization` | الحضارة في أرقام | treasuries, armies, cities, scholars, books, inventions, the measures of the caliphates |
+| `wonders` | عجائب الأرقام | the strange and the unexpected — the founder's corner: angels named, Gabriel's comings, the counts nobody asks for |
+| `curated` | منتقاة | tagged figures outside the named sections |
+
+## 4. Architecture
+
+- `scripts/figures.ts` — the build-time fold: reads every `figure` record, validates the
+  number/unit/nature coherence (a volatile figure without `as_of` fails validation; a
+  variants block without sources fails), groups by section, computes the live graph counts
+  for the coverage band, emits the API export.
+- `site/src/lib/numbers.ts` — `numberItems()`: the one array the page, the whole-list filter
+  index (`site/src/lib/browser-registry.ts`) and `/api/v1/numbers.json` all draw from.
+- `site/src/components/sig/NumberPlate.astro` — the signature visual identity: figures set
+  in large tabular numerals on carved-plate cards, each plate carrying the number, the
+  counted thing, the era chip, the nature chip (exact/enumerated/estimated), the variants
+  line where present, and the source line. No figurative imagery; ornament is geometric.
+- `site/src/components/sig/NumbersTour.astro` — the landing's signature view: a band of the
+  most striking figures of each section — "the counters" — sized so the numbers themselves
+  are the design, with an abjad-numeral (حساب الجمّل) geometric ornament as the explorer's
+  mark. Rendered statically; no animation required for meaning.
+- `site/src/pages/[lang]/numbers/[...page].astro` — the route on the shared paged machinery
+  (`site/src/lib/paged.ts`): the landing plus section pages, complete without JavaScript,
+  `FullFilter` for the progressive-enhancement filter. Explore menu entry in
+  `site/src/lib/nav.ts`; strings in `i18n/{ar,en,ur,fr,es,tr,id}.yaml` in the same commit.
+- `/api/v1/numbers.json` — feature export, documented in `site/public/openapi/v1.json` and
+  `llms.txt`.
+- Home-page emblem: a card in the explorers grid with the abjad/abacus geometric emblem
+  (SVG, no depiction), linking to `/[lang]/numbers/`, its strings in all seven languages.
+
+## 5. The unique identity
+
+Every explorer has its own face; this one's face is **the numeral itself**. Where Hisab is a
+ledger and Dreams is a night journey, Numbers is a hall of counting: huge quiet numerals,
+abjad values, counting beads and geometric star-grid ornament, sections divided by
+"counting bands". Arabic-Indic digits (٠١٢٣…) and Western digits are both rendered correctly
+per locale through the existing `num()` formatter. Nothing moves unless the visitor asks it
+to; the design's richness is typographic, not scripted.
+
+## 6. Files it touches (the full list, per the change gates)
+
+New: `schema/figure.schema.json`, `data/figure/*.yaml`, `scripts/figures.ts`,
+`site/src/lib/numbers.ts`, `site/src/components/sig/NumberPlate.astro`,
+`site/src/components/sig/NumbersTour.astro`, `site/src/pages/[lang]/numbers/[...page].astro`,
+`docs/agents/lanes/numbers.md`, the lane ledger.
+
+Edited: class registration and validation machinery (`scripts/build-graph.ts`,
+`scripts/validate*` or the class registry wherever classes are enumerated), coverage script,
+`scripts/export-api.ts`, `site/public/openapi/v1.json`, `llms.txt` generation,
+`site/src/lib/nav.ts`, `site/src/lib/browser-registry.ts`, the home-page explorers grid
+(`site/src/components/Landing.astro` or wherever explorer cards live), all seven
+`i18n/<lang>.yaml` files, the hosting-split lists (`workers/site/src/route.js`
+`R2_DATA_DIRS`, `workers/r2-sync/batch/publish.mjs`, `run_worker_first` in
+`workers/site/wrangler.production.toml`, the exclude list of the assets-only step in
+`deploy-env.yml`) for the new `data/figure/` folder, `docs/status.md` and this plan's status
+section.
+
+Risk rating: **`non-impacting`** — additive content and one additive explorer; no licence,
+privacy, governance or architecture change; submission counts are as-of-17-October and
+stated to grow. The `data/figure` addition to the publishing lists is mechanical hosting
+plumbing of the kind every new data folder requires, not an architecture change.
+
+## 7. Phases
+
+- **Phase 0 — this plan** (done when this file and the lane row land): the plan doc and the
+  lane registry entry, founder review.
+- **Phase 1 — the skeleton and the pilot**: schema, fold, page, emblem, i18n, API, and one
+  sourced figure per section (9–12 records) proving the shape end to end in production.
+- **Phase 2 — the core**: the firmly sourced canon, ~80–120 figures in batches of at most
+  25 per commit: the Qur'an's structural counts (per the published counts of the mushaf
+  scholarship, variants cited), the compilation history, the Prophet's life numbers, the
+  Haramain dimensions, the King Fahd Complex published print figures, the great reciters.
+- **Phase 3 — the continuous research lane** (runs in parallel from the start, per the
+  founder's decision): browser research on the founder's Mac — Gemini, ChatGPT and the open
+  web — compiling the long tail the founder enumerated: the top-1000 questions of number
+  about Islam, the normal and the mysterious, the well-known and the never-asked. Every
+  candidate number is only a lead until it carries a defined source; batches land as packets
+  per the packet pipeline, at most 25 records each, each with its ledger entry. Volatile
+  numbers carry `as_of`; contested numbers carry variants; a number that cannot be sourced
+  is recorded in the lane's leads file, never padded.
+
+## 8. Acceptance
+
+Phase 1 is done when: `npm run validate` reports 0 errors, `npm test` passes,
+`npm run build` passes, coverage is regenerated, the page renders in all seven languages
+without JavaScript, every pilot figure shows its source on the card, the API export is
+documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars of
+`docs/site/README.md` apply in full.
+
+## Status
+
+- 8 December 2026 — requested by the founder in chat; plan approved with the decisions:
+  new `figure` class; research in parallel and continuously. Phase 0 written.
+- 8 December 2026 — Gate-chain note: a YAML octal trap (PyYAML emits zero-padded Hijri years
+  like 0008 unquoted because they are not valid octal, yet the JS parser reads them as numbers,
+  crashing the validator's Hijri sanity check) was fixed across all figure records; every Hijri
+  value is a quoted string. Batch 4 (three records of the qurra' and the compilation history —
+  the four collectors of Bukhari 5003, the seventy of Bi'r Ma'unah, the seventy of al-Yamama,
+  verified verbatim against sunnah.com) is staged in `/tmp/numbers-batch4-staging/` and lands
+  after the chain completes, since data/ must not change mid-build. The full gate chain —
+  validate, then build, then the full test suite, then coverage regeneration — runs unattended
+  in shell `gatechain2` with PASS markers in `/tmp/gate-*.log`; coverage commits after it passes.
+
+- 8 December 2026 — Continuous research programme begun (founder's instruction, same day):
+  research round 1 on the founder's Mac browser with Gemini produced ~60 sourced leads across
+  all nine sections (compiled in `docs/delegation/numbers-leads.md`); ChatGPT not queried that
+  round because its composer held another lane's unsent draft — the founder's tab-protection
+  rule binds and the round is deferred. Three batches landed from the leads (commits in the lane
+  history): batch 1 — seventeen Qur'an-internal counts each verified programmatically against
+  the frozen Tanzil text before writing (the prophets' names: Musa 136, Ibrahim 69, Yusuf 27,
+  Adam 25, Isa 25, Maryam 34; the 29 muqatta'at suras; the 11-letter longest word; al-Baqara 286
+  and al-Kawthar 3; the six animal-named suras; the stated time-spans of the wonders band);
+  batch 2 — eleven records of the Prophet's decade from Zad al-Ma'ad and the sira (27 ghazawat
+  with the 25/29 variants, the nine combats, the ~60 saraya, Badr 314, Uhud 700, the martyrs'
+  65/70, the 10,000 of the conquest, Hunayn's 12,000, Tabuk's 30,000 flagged as chroniclers'
+  exaggeration, seven children, eleven wives); batch 3 — al-Bukhari's 2,602 with the repetition
+  variants and his 600,000 sifted corpus, the 2012 Hajj peak of 3,161,573 on the official count,
+  the mushaf's fifteen lines. Verification discipline proven in both directions: Nuh's count
+  failed verification against the frozen text (33, not the popular 40+) and the 2020 COVID Hajj
+  figure was dropped for irreconcilable sources — both stay leads, never padded. 46 figure
+  records total. The full gate chain (validate → build → test → coverage) running at this
+  entry's writing.
+
+- 8 December 2026 — Phase 1 skeleton and pilot landed locally (commits `3898c6bdd11`,
+  `54abbe7f17d`, `b8eaa7e7cd4`, `9754176ba4f`; not pushed): the `figure` class — schema,
+  validation (`scripts/figures.ts` coherence rules: exactly one of value / value_min+max;
+  a range needs both bounds; variants carry sources), registration across the build fold,
+  browse and export machinery; the `/[lang]/numbers/` explorer (counters' band, counting
+  bands, carved-plate cards, no-JS complete, filter as progressive enhancement);
+  `/api/v1/numbers.json` documented in the OpenAPI description and llms.txt; nav and i18n
+  in all seven languages in the same commit; a pilot of 14 sourced figures across all nine
+  sections with 4 new source records (Farrin 2019 for the verse-count variants, Pew 2017,
+  Arab News/KFQPC 2013, Wasserstein 2012). `npm run validate`: 0 errors. The hosting-split
+  lists needed no change — verified: `R2_DATA_DIRS` covers dist output directories only, and
+  entity data ships inside the compiled graph/API (the `api` prefix and language trees are
+  already R2-served), so `data/figure/` has no static output of its own. Leads file:
+  `docs/delegation/numbers-leads.md`. Open items: the home-page emblem touches
+  `site/src/components/Landing.astro`, which carries another lane's uncommitted work —
+  founder decision needed on sequencing; `npm run build` verification of the full site
+  outstanding at this entry's writing; coverage regeneration and the continuous
+  browser-research rounds (Gemini, ChatGPT, web) are the immediate next steps.
+
+- 8 December 2026 (continued) — Research batches 1–5 landed locally (commits `6861da20f85`,
+  `81f17f77aa7`, `eea5dd40300`, `58865262615`; batch 4 — the four Ansar collectors and the
+  seventy martyrs of Bi'r Ma'unah and Yamama — remains staged in `/tmp/numbers-batch4-staging/`
+  and lands after the build, per instruction). Batch 5: the angels the Qur'an names (two
+  strictly — Gabriel three times, Michael once — verified against the frozen uthmani text with
+  naive substring matching only after orthographic normalisation: مِيكَىٰلَ in 2:98, هَـٰرُوتَ
+  وَمَـٰرُوتَ in 2:102 defeat naive matching), Gabriel's three occurrences, the codices Uthman
+  sent (five on the famous count with the transmission's own variants: al-Dani's four,
+  al-Sijistani's seven, Ibn al-Jazari's eight — the museum's own concept/masahif-al-amsar
+  documents the dispute), and the fourteen prostration verses with the Shafi'i–Hanbali fifteen.
+  Figure count: 50 records. Gate state: a stale `date.hijri.match` crash log turned out to be
+  from the interrupted earlier chain — a YAML-parse scan of all 94,726 YAML files found no
+  numeric Hijri values. One real validation error was found and fixed (hajj-pilgrims-2012 scope
+  date status `documented` → `historical`, the schema's value); one error in the scan output
+  belonged to another lane's untracked in-progress quote file, already fixed by its owner.
+  A fresh standalone validate is running; the sequential validate → build → test → coverage
+  chain starts only after it reports 0 errors. The browser workspace is still inaccessible
+  ("workspace is not on screen"); the Gemini tab closure and the deferred ChatGPT round
+  (composer occupied by another lane's unsent draft) remain pending.
+
+- 8 December 2026 (validation outcome) — the fresh standalone validate finished: 94,648
+  entities, **2 errors, both in another lane's untracked in-progress quote files**
+  (`data/quote/khadija-allah-al-salam.yaml`, `data/quote/khadija-double-business-share.yaml` —
+  typed honorifics, being actively written by the quotes lane right now; a second file appeared
+  between two validate runs). **Zero errors in any figure, source or numbers-lane file.** The
+  chain was NOT started because the monolithic `npm run validate` (no path filtering) cannot
+  exit 0 while the quotes lane's untracked work-in-progress violates the honorifics rule —
+  a cross-lane blocker this lane must not fix, revert or stash. Options for the founder/orchestrator:
+  (a) wait for the quotes lane to finish and clean up, then start the chain; (b) accept a
+  validate run whose only errors are untracked other-lane files as the gate for the chain;
+  (c) add path filtering to validate. Batch 4 remains staged, batch 5 committed; 50 figure
+  records in the tree.
+
+- 8 December 2026 (chain launched) — the quotes lane finished fixing its files and the third
+  standalone validate reported **0 errors** (94,648 entities; exit=0, `/tmp/val-standalone3.log`).
+  The full sequential gate chain was then launched in background shell `gatechain` exactly as
+  instructed — `npm run validate && npm run build && npm test && npm run coverage` — with logs
+  at `/tmp/gate-validate.log`, `/tmp/gate-build.log`, `/tmp/gate-test.log`, `/tmp/gate-coverage.log`
+  and PASS markers in `/tmp/gate-chain-status.txt`. Build is expected to take over an hour.
+  Nothing under `data/` may be edited while the chain runs. When the chain completes: commit the
+  regenerated coverage, land batch 4 from `/tmp/numbers-batch4-staging/` (quoting already verified:
+  hijri years are quoted strings), revalidate, commit. The browser workspace remains inaccessible
+  ("workspace is not on screen") — Gemini tab closure and the ChatGPT round still pending on it.
+
+- 8 December 2026 (research continues during the chain) — while the gate chain runs, four
+  further batches were verified and staged in `/tmp` (never touching `data/` mid-build):
+  batch 6 — the mushaf counted upon itself, all programmatically reproducible over the frozen
+  Tanzil text: 82,378 words and 330,923 letters (imla'i, without opening basmalas), with the
+  classical counting transmissions of al-Dani's *al-Bayan* as variants (Ata' ibn Yasar's 77,439
+  words; five chained letter-counts from 321,250 to 323,671) — the museum's letter count lands
+  within two hundred of the Kuwaiti ministry's printed 330,733; the longest verse (al-Baqara 282,
+  551 letters, 145 words) and the shortest (nine two-letter verses: Ta-Ha, Ya-Sin and the seven
+  Ha-Mim openings) verified by enumeration; 14,877 distinct word-forms. Batch 7 — the wonders
+  corner: the name Allah 2,704 times with the clitic-inclusive methodology (standalone 2,153;
+  the popular 2,699 explicitly noted as methodologically irreproducible), 114 basmalas, the
+  command 'say' 333 times, the address 'O you who believe' 89 times. Batch 8 — places: the
+  Kaaba's height 12.95 m since Ibn al-Zubayr's rebuild with the historical variants (4.32
+  Abraham's, 8.64 Quraysh's) and the longest wall 12.04 m, sourced to the official measurements
+  via Saudipedia. Batch 9 — quran-today: KFQPC's 18m/year capacity as of 2018 with the 20m
+  variant as of 2023, translations in 78 languages, cumulative 361m copies as of 2018. Batch 10 —
+  seerah: the nine documented letters to the kings with Ibn Sa'd's six-envoys-of-one-day variant
+  and Ibn Hisham's own 'I forgot' as testimony to the transmission. New source records staged:
+  al-Bayan of al-Dani, the Sira of Ibn Hisham, two Saudipedia pages. All 21 staged files
+  YAML-validated; they land after the chain completes. Also discovered this morning: the first
+  chain attempt died silently when its background shell was killed at a session boundary — the
+  chain now runs detached under `nohup` (`/tmp/gate-chain-runner.sh`) and survives sessions.
+
+- 8 December 2026 (chain outcome: blocked cross-lane, diagnosis) — the detached chain ran
+  validate PASS (08:24, 0 errors), the full astro build (78 minutes of page generation, all
+  seven languages pagefind-indexed, check:site passed) and then **failed at check:weight
+  (10:54)**: `/ar/event/hijra/` HTML 200.0+ KB against its 200 KB leveled-reading budget and
+  `/ar/modern/` 170.3 KB against its 170 KB browser-home budget — margins of well under
+  400 bytes each. Diagnosis, with measurements: check-weight counts raw index.html plus the
+  /shell/*.js scripts (CSS is not counted). The failing pages belong to the education and
+  modern browsers, not this lane; `/ar/modern/` was calibrated at 135 KB on 6 November and
+  the hijra page at 169.2 KB on 12 November (when the founder raised its budget 160→200) —
+  i.e. the shared chrome has grown ~30 KB in a month across all lanes. This lane's total
+  contribution to every page is the numbers mega-menu item, measured at 234 bytes in the
+  built HTML — and every nav item carries the same description-span markup, so it cannot be
+  slimmed selectively. **Proof the failure is not this lane's: removing the item entirely
+  (234 B) would still leave /ar/modern/ ≈ 73 bytes over budget.** The precedents in
+  check-weight.ts itself: 25 October — shared chrome was slimmed so the original ceiling
+  held; 12 November — the founder raised three budgets by decision after chrome growth.
+  Neither remedy is within this lane's authority (never lower/raise a rule; never touch other
+  lanes' areas): the chain is therefore parked, the lane awaits a founder decision or a
+  chrome-slimming pass by the site lane. Everything needed to resume is in
+  `/tmp/numbers-lane-handoff.txt`; batches 4, 6, 7, 8, 9, 10 (17 figure records, 4 source
+  records) are staged YAML-valid in /tmp and land once the chain is green. NOTE: the first
+  chain attempt also revealed that background shells die at session boundaries — any rerun
+  must use `/tmp/gate-chain-runner.sh` under nohup.
+
+- 8 December 2026 (batch 13 landed; lane clean; weight blocker re-confirmed) — the continuing
+  worker re-established state: all staged batches (4, 6–12) had already landed; 98 figure
+  records were in the tree. Batch 13 — begun by the previous worker as `/tmp/numbers-batch13-staging/gen13.py`
+  and finished this session — landed as two commits (`02490dab3f5` eleven source records,
+  `feda824b74a` twenty-four figure records): the measured present of the Haramain (Grand
+  Mosque's thirteen 89-m minarets, ~3M capacity, 107k/h Mataf rate, ~1.5M m² and first-
+  expansion results; the Prophet's Mosque's 250 canopies, 27 domes, ten minarets, ~400,500 m²;
+  the 144,000 m² Aqsa compound per the Jerusalem Waqf's own page; the Dome of the Rock's
+  20.44 m inner dome with Creswell's 20.20 m as variant), the umma's dated mosque counts
+  (US 2,769 per ISPU 2020; Türkiye 89,817 per Diyanet end-2021), the Birmingham fragment's
+  two folios (568–645 CE per the Cadbury FAQ), eight named-word enumerations each reproduced
+  programmatically over the frozen Tanzil simple-clean text with clitic-inclusive counting
+  (al-Qur'an 50, al-Rahman 160, al-qiyama 70, Ramadan 1, al-shams 30, al-qamar 25, al-layl 73,
+  al-nahar 53 — standalone forms as variants), the five "seven heavens" phrases, and al-Sufi's
+  1,018 stars (Ptolemy's 1,022 as variant). Independent verification this session: all eight
+  word counts re-derived exactly (the layl total needed the two-clitic rule for وبالليل at
+  37:138); ISPU, the Hashemite Fund and Museum With No Frontiers pages fetched and confirmed.
+  Three repair commits followed (`9cfa2805582`, `2123edad9da`): the YAML octal trap again —
+  unquoted `edtf: 0691/0964` crashed the pipeline test's full-repo validate — plus
+  `scope.date.status: documented` outside the schema enum (now `historical`, the batch-3 fix)
+  and Arabic-script parentheses in five Urdu summaries missing the U+2066/U+2069 isolates.
+  Lesson recorded: gen-script YAML needs a post-generation pass for quoted date strings,
+  enum values and parenthesis isolates before landing. Standalone `npm run validate` after
+  the repairs: 94,970 entities, **3 errors, all in another lane's untracked in-progress
+  source files** (`data/source/bidaya-nihaya-dar-al-ghad-1991.yaml`,
+  `data/source/sira-nabwiyya-ibn-kathir-abd-al-wahid.yaml` — provenance.layer and a
+  parenthesis isolate; left for their owner) — **zero errors in any numbers-lane file**.
+  `npm test`: 34,153 passed, 1 failed — the repository-content validate test, failing only
+  on those same two other-lane untracked files (my own three error classes were fixed and
+  re-verified by the standalone validate). `npm run graph` + `npm run coverage` regenerated
+  (`6de3024ace1`: 94,983 entities, 122 figures). `npm run check:weight` re-run on the
+  existing dist: the same two cross-lane breaches stand — `/ar/event/hijra/` 200.0/200.0 KB
+  and `/ar/modern/` 170.3/170.0 KB — the lane's 234-byte nav item cannot be the cause;
+  the founder decision or a chrome-slimming pass is still the blocker. Figure count: 122
+  records. The home-page emblem remains blocked on `Landing.astro`'s other-lane work.

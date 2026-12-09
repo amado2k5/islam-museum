@@ -1,0 +1,54 @@
+id: figure/quran-makkah-named
+class: figure
+label:
+  ar: ذكر اسم «مكة» في المصحف
+  en: The name “Makka” in the mushaf
+  ur: مصحف میں نام «مکہ»
+  fr: Le nom « Makka » dans le mushaf
+  es: El nombre «Makka» en el mushaf
+  tr: Mushafta “Mekke” adı
+  id: Nama “Makkah” dalam mushaf
+summary:
+  ar: 'مرة واحدة في المصحف كله يرد اسم «مكة» — في سورة الفتح: «وهو الذي كف أيديهم عنكم وأيديكم عنهم ببطن مكة من بعد أن أظفركم عليهم» — تعدادًا على النص المجمّد من تنزيل.'
+  en: 'Once in the whole mushaf the name “Makka” occurs — in Surat al-Fath: “And it is He who withheld their hands from you and your hands from them in the valley of Makka, after He had given you victory over them” — an enumeration over the frozen Tanzil text.'
+  ur: 'پورے مصحف میں صرف ایک بار نام «مکہ» آیا ہے — سورہ فتح میں: «اور وہی ہے جس نے ان کے ہاتھ تم سے اور تمہارے ہاتھ ان سے بطنِ مکہ میں روک دیے، اس کے بعد کہ اس نے تمہیں ان پر غلبہ دیا تھا» — تنزیل کے منجمد متن پر شمار۔'
+  fr: 'Une seule fois dans tout le mushaf le nom « Makka » apparaît — dans la sourate al-Fath : « Et c''est Lui qui a retenu leurs mains de vous et vos mains d''eux au creux de Makka, après vous avoir donné la victoire sur eux » — un dénombrement sur le texte Tanzil gelé.'
+  es: 'Una sola vez en todo el mushaf aparece el nombre «Makka» — en la sura al-Fath: «Y Él es quien retuvo sus manos de vosotros y vuestras manos de ellos en el valle de Makka, después de daros la victoria sobre ellos» — una enumeración sobre el texto Tanzil congelado.'
+  tr: 'Bütün mushafta “Mekke” adı yalnız bir kez geçer — Fetih suresinde: “Sizi onlara galip kıldıktan sonra Mekke''nin ortasında onların ellerini sizden, sizin ellerinizi de onlardan O çekti” — dondurulmuş Tanzil metni üzerinde döküm.'
+  id: 'Hanya sekali dalam seluruh mushaf nama “Makkah” muncul — dalam surah al-Fath: “Dan Dialah yang menahan tangan mereka daripada kamu dan tangan kamu daripada mereka di lembah Makkah, setelah Dia memberi kemenangan kamu atas mereka” — enumerasi atas teks Tanzil beku.'
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: exact
+counted:
+  label:
+    ar: موارد اسم مكة
+    en: the occurrences of the name Makka
+    ur: نام مکہ کے مواقع
+    fr: les occurrences du nom Makka
+    es: las apariciones del nombre Makka
+    tr: Mekke adının geçtiği yerler
+    id: kemunculan nama Makkah
+  about:
+  - concept/mushaf
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 1

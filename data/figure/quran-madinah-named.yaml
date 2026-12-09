@@ -1,0 +1,53 @@
+id: figure/quran-madinah-named
+class: figure
+label:
+  ar: كلمة «المدينة» في المصحف
+  en: The word “al-madina” (the city) in the mushaf
+  ur: مصحف میں لفظ «مدینہ»
+  fr: Le mot « al-madina » (la ville) dans le mushaf
+  es: La palabra «al-madina» (la ciudad) en el mushaf
+  tr: Mushafta “medîne” kelimesi
+  id: Kata “al-madinah” dalam mushaf
+summary:
+  ar: 'أربع عشرة مرة ترد في المصحف كلمة «المدينة» — في أربع منها يعني بها مدينة النبي ⁦(التوبة ١٠١ و١٢٠، والأحزاب ٦٠، والمنافقون ٨)⁩، وفي سائرها مدن أخرى: مدينة فرعون ومدينة أهل الكهف ومدينة قوم لوط ومدينة يس.'
+  en: 'Fourteen times the word “al-madina” occurs in the mushaf — in four of them it means the Prophet''s city (al-Tawba 101 and 120, al-Ahzab 60, al-Munafiqun 8), and in the rest other cities: Pharaoh''s city, the cave people''s city, Lot''s people''s city, and the city of Ya-Sin.'
+  ur: 'لفظ «مدینہ» مصحف میں چودہ بار آیا ہے — ان میں سے چار مقامات پر اس سے نبی کا شہر مراد ہے ⁦(توبہ 101 اور 120، احزاب 60، منافقون 8)⁩، اور باقی مقامات پر دوسرے شہر: فرعون کا شہر، اصحابِ کہف کا شہر، قومِ لوط کا شہر اور سورہ یٰسین کا شہر۔'
+  fr: 'Quatorze fois le mot « al-madina » apparaît dans le mushaf — dans quatre il désigne la ville du Prophète (al-Tawba 101 et 120, al-Ahzab 60, al-Munafiqun 8), et dans les autres d''autres villes : la ville de Pharaon, celle des gens de la caverne, celle du peuple de Loth et celle de Ya-Sin.'
+  es: 'Catorce veces aparece la palabra «al-madina» en el mushaf — en cuatro designa la ciudad del Profeta (al-Tawba 101 y 120, al-Ahzab 60, al-Munafiqun 8), y en las demás otras ciudades: la del Faraón, la de los compañeros de la caverna, la del pueblo de Lot y la de Ya-Sin.'
+  tr: '“Medîne” kelimesi mushafta on dört kez geçer — bunların dördünde Peygamber''in şehri kastedilir (Tevbe 101 ve 120, Ahzâb 60, Münâfikûn 8), diğerlerinde başka şehirler: Firavun''un şehri, mağara ehlinin şehri, Lût kavminin şehri ve Yâsîn''deki şehir.'
+  id: 'Kata “al-madinah” muncul empat belas kali dalam mushaf — dalam empat daripadanya yang dimaksud adalah kota Nabi (at-Taubah 101 dan 120, al-Ahzab 60, al-Munafiqun 8), dan selebihnya kota-kota lain: kota Firaun, kota ahli gua, kota kaum Lut dan kota dalam Ya-Sin.'
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة المدينة
+    en: the occurrences of the word al-madina
+    ur: لفظ مدینہ کے مواقع
+    fr: les occurrences du mot al-madina
+    es: las apariciones de la palabra al-madina
+    tr: medîne kelimesinin geçtiği yerler
+    id: kemunculan kata al-madinah
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 14

@@ -1,0 +1,54 @@
+id: figure/quran-dunya-named
+class: figure
+label:
+  ar: كلمة «الدنيا» في المصحف
+  en: The word “al-dunya” in the mushaf
+  ur: مصحف میں لفظ «دنیا»
+  fr: Le mot « al-dunya » dans le mushaf
+  es: La palabra «al-dunya» en el mushaf
+  tr: Mushafta “dünya” kelimesi
+  id: Kata “al-dunya” dalam mushaf
+summary:
+  ar: مئة وخمس عشرة مرة ترد في المصحف كلمة «الدنيا» — تعداد المتحف على النص المجمّد من تنزيل ⁦(الإملائي)⁩ باحتساب الكلمة مفردة ومتصلة بأدوات الوصل، وهو العدد المشهور الذي ثبت عند العدّ بعينه.
+  en: The word “al-dunya” occurs in the mushaf one hundred and fifteen times — the museum's enumeration over the frozen Tanzil text (imla'i), counting the word standalone and with attached particles; the widely quoted number, confirmed by the count itself.
+  ur: لفظ «دنیا» مصحف میں ایک سو پندرہ بار آیا ہے — تنزیل کے منجمد متن ⁦(املائی)⁩ پر عجائب گھر کی شمار، لفظ کو تنہا اور وصل کے حروف کے ساتھ گنا گیا؛ وہی مشہور عدد جو شمار سے ثابت ہوا۔
+  fr: Le mot « al-dunya » apparaît cent quinze fois dans le mushaf — dénombrement du musée sur le texte Tanzil gelé (imla'iyya), comptant le mot seul et avec ses particules attachées ; le nombre largement cité, confirmé par le compte lui-même.
+  es: La palabra «al-dunya» aparece ciento quince veces en el mushaf — la enumeración del museo sobre el texto Tanzil congelado (imla'iyya), contando la palabra sola y con sus partículas unidas; el número ampliamente citado, confirmado por el recuento mismo.
+  tr: “Dünya” kelimesi mushafta yüz on beş kez geçer — dondurulmuş Tanzil metni (imla) üzerinde müzenin dökümü; kelime tek başına ve bağlı edatlarıyla sayılmıştır; yaygın bilinen sayı, bizzat sayımla doğrulanmıştır.
+  id: Kata “al-dunya” muncul seratus lima belas kali dalam mushaf — enumerasi muzium atas teks Tanzil beku (imla'i), mengira kata itu berdiri sendiri dan dengan partikel terikat; angka masyhur itu, disahkan oleh pengiraan itu sendiri.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الدنيا
+    en: the occurrences of the word al-dunya
+    ur: لفظ دنیا کے مواقع
+    fr: les occurrences du mot al-dunya
+    es: las apariciones de la palabra al-dunya
+    tr: dünya kelimesinin geçtiği yerler
+    id: kemunculan kata al-dunya
+  about:
+  - concept/mushaf
+  - concept/dunya
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 115

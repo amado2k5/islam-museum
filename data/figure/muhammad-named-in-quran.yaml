@@ -1,0 +1,62 @@
+id: figure/muhammad-named-in-quran
+class: figure
+label:
+  ar: ذكر اسم محمد في القرآن
+  en: The name Muhammad in the Qur'an
+  ur: قرآن میں محمد کا نام
+  fr: Le nom de Muhammad dans le Coran
+  es: El nombre de Muhammad en el Corán
+  tr: Kur'an'da Muhammed adı
+  id: Nama Muhammad dalam Al-Qur'an
+summary:
+  ar: ورد اسم «محمد» في القرآن أربع مرات ⁦(آل عمران 144، الأحزاب 40، محمد 2، الفتح 29)⁩ واسم «أحمد» مرة واحدة ⁦(الصف 6)⁩ — تعداد على
+    مدوَّنة المصحف.
+  en: The name “Muhammad” occurs in the Qur'an four times (Al Imran 144, al-Ahzab 40, Muhammad 2, al-Fath 29) and the name “Ahmad” once
+    (al-Saff 6) — an enumeration over the mushaf.
+  ur: «محمد» کا نام قرآن میں چار بار آیا ⁦(آل عمران 144، الاحزاب 40، محمد 2، الفتح 29)⁩ اور «احمد» ایک بار ⁦(الصف 6)⁩ — مصحف پر کی گئی
+    شمار۔
+  fr: Le nom « Muhammad » apparaît dans le Coran quatre fois (Âl Imran 144, al-Ahzab 40, Muhammad 2, al-Fath 29) et le nom « Ahmad »
+    une fois (as-Saff 6) — un dénombrement sur le mushaf.
+  es: El nombre «Muhammad» aparece en el Corán cuatro veces (Âl Imran 144, al-Ahzab 40, Muhammad 2, al-Fath 29) y el nombre «Ahmad»
+    una vez (as-Saff 6) — una enumeración sobre el mushaf.
+  tr: '''Muhammed'' adı Kur''an''da dört kez geçer (Âl-i İmran 144, Ahzab 40, Muhammed 2, Fetih 29), ''Ahmed'' adı ise bir kez (Saff
+    6) — mushaf üzerinden yapılan döküm.'
+  id: Nama “Muhammad” muncul dalam Al-Qur'an empat kali (Ali Imran 144, al-Ahzab 40, Muhammad 2, al-Fath 29) dan nama “Ahmad” satu kali
+    (ash-Shaff 6) — enumerasi atas mushaf.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: مواضع اسم محمد في المصحف
+    en: the occurrences of the name Muhammad in the mushaf
+    ur: مصحف میں محمد کے نام کے مقامات
+    fr: les occurrences du nom Muhammad dans le mushaf
+    es: las ocurrencias del nombre Muhammad en el mushaf
+    tr: mushafta Muhammed adının geçtiği yerler
+    id: kemunculan nama Muhammad dalam mushaf
+  about:
+  - person/muhammad
+  - passage/quran-3-144
+  - passage/quran-61-6
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 4

@@ -1,0 +1,65 @@
+id: figure/quran-nar-named
+class: figure
+label:
+  ar: كلمة «النار» في المصحف
+  en: The word “al-nar” (the Fire) in the mushaf
+  ur: مصحف میں لفظ «نار»
+  fr: Le mot « al-nar » (le Feu) dans le mushaf
+  es: La palabra «al-nar» (el Fuego) en el mushaf
+  tr: Mushafta “nâr” (Ateş) kelimesi
+  id: Kata “al-nar” (Api) dalam mushaf
+summary:
+  ar: مئة وخمس مرات ترد في المصحف كلمة «النار» بالألف واللام باحتسابها مفردة ومتصلة بأدوات الوصل — ومن عدّها مفردة بلغ مئة واثنتين.
+  en: One hundred and five times the definite word “al-nar” occurs in the mushaf, counted standalone and with attached particles — the standalone form alone gives one hundred and two.
+  ur: لفظ «نار» مع ال و لام مصحف میں ایک سو پانچ بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ شمار کی گئی — صرف تنہا صورت سے ایک سو دو بنتا ہے۔
+  fr: Le mot défini « al-nar » apparaît cent cinq fois dans le mushaf, compté seul et avec particules attachées — la forme isolée donne cent deux.
+  es: La palabra definida «al-nar» aparece ciento cinco veces en el mushaf, contada sola y con partículas unidas — la forma aislada da ciento dos.
+  tr: Belirli “nâr” kelimesi mushafta yüz beş kez geçer; tek başına ve bağlı edatlarıyla sayılmıştır — yalnız yalın biçim yüz iki eder.
+  id: Kata tertentu “al-nar” muncul seratus lima kali dalam mushaf, dihitung berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya seratus dua.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة النار المعرفة
+    en: the occurrences of the definite word al-nar
+    ur: معرفہ لفظ نار کے مواقع
+    fr: les occurrences du mot défini al-nar
+    es: las apariciones de la palabra definida al-nar
+    tr: belirli nâr kelimesinin geçtiği yerler
+    id: kemunculan kata tertentu al-nar
+  about:
+  - concept/mushaf
+  - concept/jahannam
+tags:
+- numbers-browser
+- numbers-quran-text
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 105
+variants:
+- value: 102
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

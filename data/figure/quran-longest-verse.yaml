@@ -1,0 +1,75 @@
+id: figure/quran-longest-verse
+class: figure
+label:
+  ar: أطول آية في المصحف
+  en: The longest verse of the mushaf
+  ur: مصحف کی طویل ترین آیت
+  fr: Le plus long verset du mushaf
+  es: El versículo más largo del mushaf
+  tr: Mushafın en uzun ayeti
+  id: Ayat terpanjang mushaf
+summary:
+  ar: 'آية الدَّين ⁦(البقرة ٢٨٢)⁩ أطول آيات المصحف: خمسمئة وواحد وخمسون حرفًا إملائيًا بلا حركات في مئة وخمس وأربعين كلمة — تعداد المتحف
+    على النص المجمّد من تنزيل. وهي في حُكم المديونية والإشهاد، يقول أهل التفسير إنها نزلت آخر ما نزل.'
+  en: 'The verse of debt (al-Baqara 282) is the mushaf''s longest verse: five hundred and fifty-one imla''i letters without diacritics
+    in one hundred and forty-five words — the museum''s enumeration over the frozen Tanzil text. It rules on lending and witnessing,
+    and the exegetes say it was among the last verses sent down.'
+  ur: 'آیتِ دین ⁦(بقرہ 282)⁩ مصحف کی طویل ترین آیت ہے: املائی رسم میں بغیر اعراب کے پانچ سو اکیاون حروف اور ایک سو پینتالیس کلمات —
+    تنزیل کے منجمد متن پر عجائب گھر کی شمار۔ یہ قرض اور گواہی کے حکم میں ہے اور مفسرین کے نزدیک آخری نازل شدہ آیات میں سے ہے۔'
+  fr: 'Le verset de la dette (al-Baqara 282) est le plus long du mushaf : cinq cent cinquante et une lettres imla''iyya sans signes
+    diacritiques en cent quarante-cinq mots — dénombrement du musée sur le texte Tanzil gelé. Il statue sur le prêt et le témoignage,
+    et les exégètes le disent descendu parmi les derniers versets.'
+  es: 'El versículo de la deuda (al-Baqara 282) es el más largo del mushaf: quinientas cincuenta y una letras imla''iyya sin diacríticos
+    en ciento cuarenta y cinco palabras — enumeración del museo sobre el texto Tanzil congelado. Legisla sobre el préstamo y el testimonio,
+    y los exegetas lo cuentan entre los últimos versículos revelados.'
+  tr: 'Borç ayeti (Bakara 282) mushafın en uzun ayetidir: harekesiz imla yazımında beş yüz elli bir harf ve yüz kırk beş kelime — dondurulmuş
+    Tanzil metni üzerinde müzenin dökümü. Borçlanma ve şahitlik hükmünü getirir ve müfessirler onu son inen ayetler arasında sayar.'
+  id: 'Ayat hutang (al-Baqarah 282) ialah ayat terpanjang mushaf: lima ratus lima puluh satu huruf imla''i tanpa baris dalam seratus
+    empat puluh lima patah perkataan — enumerasi muzium ke atas teks Tanzil beku. Ia membawa hukum pinjaman dan persaksian, dan para
+    mufassir menyebutnya antara ayat yang terakhir diturunkan.'
+unit:
+  ar: حرفًا
+  en: letters
+  ur: حروف
+  fr: lettres
+  es: letras
+  tr: harf
+  id: huruf
+nature: enumeration
+counted:
+  label:
+    ar: حروف أطول آية
+    en: the letters of the longest verse
+    ur: طویل ترین آیت کے حروف
+    fr: les lettres du plus long verset
+    es: las letras del versículo más largo
+    tr: en uzun ayetin harfleri
+    id: huruf ayat terpanjang
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch6-2026-12-08
+  source: numbers lane batch 6 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 551
+variants:
+- value: 556
+  note:
+    ar: بالعدّ على الرسم العثماني
+    en: counted on the uthmani script
+    ur: عثمانی رسم پر شمار
+    fr: comptées sur la graphie uthmanique
+    es: contadas en la grafía utmánica
+    tr: osmani resmi üzerinden sayımla
+    id: dikira atas tulisan uthmani
+  sources: *id001

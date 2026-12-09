@@ -1,0 +1,72 @@
+id: figure/prophet-saraya
+class: figure
+label:
+  ar: سرايا النبي وبعوثه
+  en: The raiding parties and detachments the Prophet sent
+  ur: نبی کی سرائیاں اور بعوث
+  fr: Les détachements envoyés par le Prophète
+  es: Las partidas enviadas por el Profeta
+  tr: Peygamberin gönderdiği seriyyeler
+  id: Pasukan kecil yang diutus Nabi
+summary:
+  ar: أما السرايا والبعوث التي أرسلها ولم يغز فيها بنفسه فقريب من ستين كما نص ابن القيم في زاد المعاد — عدّها شرف الدين الدمياطي ستًا
+    وخمسين.
+  en: The raiding parties and detachments he sent without going himself number near sixty, as Ibn al-Qayyim states in Zad al-Ma'ad —
+    Sharaf al-Din al-Dimyati counted fifty-six.
+  ur: وہ سرائیاں اور بعوث جو انہوں نے بھیجے اور خود شامل نہ ہوئے تقریباً ساٹھ ہیں جیسا کہ ابن قیم نے زاد المعاد میں نص کیا — شرف الدین
+    دمیاطی نے چھپن گنے۔
+  fr: Les détachements qu'il envoya sans s'y rendre lui-même sont proches de soixante, comme le stipule Ibn al-Qayyim dans Zad al-Ma'ad
+    — Sharaf al-Din al-Dimyati en compta cinquante-six.
+  es: Las partidas que envió sin acudir en persona suman cerca de sesenta, como establece Ibn al-Qayyim en Zad al-Ma'ad — Sharaf al-Din
+    al-Dimyati contó cincuenta y seis.
+  tr: Kendisinin gitmediği, gönderdiği seriyye ve askeri birlikler İbn Kayyim'in Zadü'l-Mead'de belirttiğine göre altmışa yakındır —
+    Şerefeddin ed-Dimyati elli altı saymıştır.
+  id: Pasukan kecil yang diutusnya tanpa baginda sertai berjumlah hampir enam puluh, sebagaimana dinyatakan Ibn Qayyim dalam Zad al-Ma'ad
+    — Sharafuddin al-Dimyati menghitung lima puluh enam.
+unit:
+  ar: سرية
+  en: parties
+  ur: سرائیاں
+  fr: détachements
+  es: partidas
+  tr: seriyye
+  id: pasukan
+nature: estimate
+counted:
+  label:
+    ar: السرايا المُرسلة التي لم يغز فيها
+    en: the dispatched parties he did not join
+    ur: بھیجی ہوئی سرائیاں جن میں وہ شامل نہ تھے
+    fr: les détachements envoyés qu'il ne rejoignit pas
+    es: las partidas enviadas a las que no acudió
+    tr: katılmadığı gönderilmiş seriyyeler
+    id: pasukan yang diutus tanpa disertainya
+  about:
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/zad-al-maad-ibn-al-qayyim
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 60
+variants:
+- value: 56
+  note:
+    ar: تعداد شرف الدين الدمياطي
+    en: the enumeration of Sharaf al-Din al-Dimyati
+    ur: شرف الدین دمیاطی کی شمار
+    fr: le dénombrement de Sharaf al-Din al-Dimyati
+    es: la enumeración de Sharaf al-Din al-Dimyati
+    tr: Şerefeddin ed-Dimyati'nin dökümü
+    id: enumerasi Sharafuddin al-Dimyati
+  sources:
+  - source/zad-al-maad-ibn-al-qayyim

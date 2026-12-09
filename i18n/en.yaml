@@ -329,6 +329,7 @@ class:
   award: Award
   course: Course
   sport: Sport
+  figure: Figure
 modernSections:
   web: Websites, apps, games and devices
   music: Music and nasheed
@@ -1873,6 +1874,10 @@ explore:
   related_card: Related
   font: Font
   pages:
+    numbers:
+      title: Islam in Numbers Browser
+      desc: 'Every “how many?” of Islam: the counts of the Qur''an''s surahs, verses and words, the years of the revelation and the expeditions, the measures of Mecca, Medina and the mosques, the treasuries and cities of the caliphates, the umma today, and the strange numbers nobody expects — each on its own plate with the source it is read from.'
+      menu: Browse the counts of the mushaf, the Prophet's life, the places, the umma, the civilization and the wonders
     aayad:
       title: Islamic Festivals and Occasions Browser
       desc: Ramadan and the two Eids, Hajj and its rites, the ceremonies of the Kaaba
@@ -13259,3 +13264,54 @@ quote:
     translation: translation
     paraphrase: paraphrase
     report: report
+
+numbers:
+  title: Islam in Numbers
+  badge: The counts of the faith, each with its source
+  lede: 'Every “how many?” a visitor can ask about Islam — how many surahs, how many verses, how many years, how many times — on one plate for each number: the counts of the mushaf, the years of the revelation, the measures of the sacred places, the umma today, and the numbers nobody expects. No number stands without the source it is read from, named beside it.'
+  status: This build holds {n} figures in {s} sections; every figure names the source it is read from.
+  tour_title: The counters — one figure of each section
+  sections_title: Sections
+  sections:
+    quran-text:
+      title: Numbers of the mushaf
+      desc: 'Counts of the text itself: surahs, verses, words, letters, the prostrations, the named prophets, the time-spans in the text.'
+    quran-through-time:
+      title: The Qur'an through time
+      desc: Scribes, memorizers, the copies of the compilation, manuscripts, print runs, translation counts, the publishing houses.
+    quran-today:
+      title: The Qur'an today
+      desc: 'The digital and broadcast age: reciters, recordings, print capacity — always as-at a stated date.'
+    prophet:
+      title: The Prophet's life in numbers
+      desc: The years of the revelation, the expeditions, the letters to the kings, the crowds — variants shown where the narrations differ.
+    places:
+      title: Places in numbers
+      desc: 'Mecca, Medina, Jerusalem and the sacred and historic places: dimensions, capacities, expansions, costs.'
+    umma:
+      title: The umma in numbers
+      desc: 'The community today: populations, mosques, schools — stated as-at their date, never as floating claims.'
+    civilization:
+      title: Civilization in numbers
+      desc: 'Treasuries, armies, cities, scholars, books: the measures of the caliphates.'
+    wonders:
+      title: Wonders of numbers
+      desc: 'The strange and the unexpected: the counts nobody asks for.'
+    curated:
+      title: Curated
+      desc: Figures outside the named sections.
+  nature:
+    exact: exact count
+    enumeration: enumeration
+    estimate: estimate
+  as_of: as of
+  variants_label: 'The counts differ:'
+  source_label: 'Source:'
+  filter_label: Filter the figures
+  empty: No figures in this section yet.
+  about_title: About this page
+  rule_title: A number never stands without its source
+  rule: 'Every figure here is read from a named source, written beside it. Where the sources count differently the variants are all shown, each cited, with no verdict. A figure that changes with time — a print run, a view count — carries the date it was true as-at; it is never stated as timeless. Every record declares its nature: an exact count the text states, an enumeration made from a defined corpus, or an estimate by a named source.'
+  method_title: The page's method
+  method_note: 'Every figure is an ordinary museum record of the figure class, checked at build time: a volatile figure without an as-of date fails validation, a variant without sources fails, and a figure with no source does not enter at all. The same rows feed this page, the filter index and the API export.'
+  api: The whole set is available at

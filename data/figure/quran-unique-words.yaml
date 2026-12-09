@@ -1,0 +1,66 @@
+id: figure/quran-unique-words
+class: figure
+label:
+  ar: مفردات المصحف
+  en: The distinct words of the mushaf
+  ur: مصحف کے منفرد کلمات
+  fr: Les mots distincts du mushaf
+  es: Las palabras distintas del mushaf
+  tr: Mushafın farklı kelimeleri
+  id: Perkataan berbeza mushaf
+summary:
+  ar: 'أربعة عشر ألفًا وثمانمئة وسبع وسبعون صورة كلمية مختلفة — تعداد المتحف على النص المجمّد من تنزيل ⁦الإملائي⁩ باعتبار كل صورة متهجّاة
+    وحدها: فـ«كتب» و«كتاب» و«الكتاب» ثلاث صور، والعدّ لا يجمع الجذوع. وهذا التعداد آلة المتحف ومنهجه، لا عددًا توارثته الكتب.'
+  en: 'Fourteen thousand eight hundred and seventy-seven distinct word-forms — the museum''s enumeration over the frozen Tanzil text
+    (imla''i), counting every spelling as its own form: so ''kataba'', ''kitab'' and ''al-kitab'' are three forms, and the count does
+    not gather roots. This is the museum''s own machine count and method, not a number handed down in the books.'
+  ur: 'چودہ ہزار آٹھ سو ستتر منفرد کلماتی صورتیں — تنزیل کے منجمد متن ⁦(املائی)⁩ پر عجائب گھر کی شمار، ہر املا کو الگ صورت مانا گیا:
+    ’کَتَبَ‘، ’کتاب‘ اور ’الکتاب‘ تین صورتیں ہیں، جڑیں جمع نہیں کی گئیں۔ یہ عجائب گھر کی اپنی مشینی گنتی اور منہج ہے، کتب میں منتقل
+    کوئی عدد نہیں۔'
+  fr: 'Quatorze mille huit cent soixante-dix-sept formes de mots distinctes — le dénombrement du musée sur le texte Tanzil gelé (imla''iyya),
+    chaque orthographe comptant pour une forme : ''kataba'', ''kitab'' et ''al-kitab'' font trois formes, sans regroupement par racine.
+    C''est le compte-machine du musée et sa méthode, non un nombre transmis par les livres.'
+  es: 'Catorce mil ochocientas setenta y siete formas de palabra distintas — enumeración del museo sobre el texto Tanzil congelado (imla''iyya),
+    contando cada grafía como su propia forma: ''kataba'', ''kitab'' y ''al-kitab'' son tres formas, sin agrupar raíces. Es el recuento
+    mecánico propio del museo y su método, no un número heredado de los libros.'
+  tr: 'On dört bin sekiz yüz yetmiş yedi farklı kelime biçimi — dondurulmuş Tanzil metni (imla) üzerinde müzenin dökümü; her yazım kendi
+    biçimi sayıldı: ''kataba'', ''kitab'' ve ''al-kitab'' üç ayrı biçimdir, kökler birleştirilmedi. Bu müzenin kendi makine sayımı ve
+    yöntemidir, kitaplarda devredilmiş bir sayı değildir.'
+  id: 'Empat belas ribu lapan ratus tujuh puluh tujuh bentuk kata berbeza — enumerasi muzium ke atas teks Tanzil beku (imla''i), setiap
+    ejaan dihitung sebagai bentuk tersendiri: ''kataba'', ''kitab'' dan ''al-kitab'' adalah tiga bentuk, tanpa menghimpunkan kata akar.
+    Ini kiraan mesin muzium sendiri dan kaedahnya, bukan angka yang diwarisi daripada kitab.'
+unit:
+  ar: صورة كلمية
+  en: word-forms
+  ur: کلماتی صورتیں
+  fr: formes de mots
+  es: formas de palabra
+  tr: kelime biçimi
+  id: bentuk kata
+nature: enumeration
+counted:
+  label:
+    ar: الصور الكلمية المختلفة في المصحف
+    en: the distinct word-forms of the mushaf
+    ur: مصحف کی منفرد کلماتی صورتیں
+    fr: les formes de mots distinctes du mushaf
+    es: las formas de palabra distintas del mushaf
+    tr: mushafın farklı kelime biçimleri
+    id: bentuk kata berbeza mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch6-2026-12-08
+  source: numbers lane batch 6 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 14877

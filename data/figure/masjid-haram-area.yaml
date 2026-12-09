@@ -1,0 +1,56 @@
+id: figure/masjid-haram-area
+class: figure
+label:
+  ar: مساحة المسجد الحرام
+  en: The area of the Grand Mosque
+  ur: مسجد الحرام کا رقبہ
+  fr: La superficie de la Grande Mosquée
+  es: La superficie de la Gran Mezquita
+  tr: Mescid-i Haram'ın alanı
+  id: Luas Masjidil Haram
+summary:
+  ar: نحو مليون وخمسمئة ألف متر مربع المساحة الإجمالية للمسجد الحرام — أكبر مساجد الأرض مساحة — على صفحة المسجد الحرام في الموسوعة السعودية، والمساحة تنمو مع استمرار أعمال التوسعة الثالثة فالعدد حينيّ.
+  en: About one and a half million square metres is the total area of the Grand Mosque — the largest mosque on earth by area — on the Saudipedia page; the area keeps growing as the Third Expansion works continue, so the number is of this date.
+  ur: تقریباً پندرہ لاکھ مربع میٹر مسجد الحرام کا کل رقبہ ہے — زمین پر رقبے میں سب سے بڑی مسجد — سعودی دائرۃ المعارف کے صفحے پر؛ تیسری توسیع کے کام جاری ہیں اس لیے یہ عدد اسی تاریخ کا ہے۔
+  fr: 'Environ un million cinq cent mille mètres carrés : la superficie totale de la Grande Mosquée — la plus vaste de la terre — sur la page Saudipedia ; la superficie croît avec les travaux de la Troisième Extension, le nombre est donc à cette date.'
+  es: Cerca de millón y medio de metros cuadrados es la superficie total de la Gran Mezquita — la mayor de la tierra — en la página de Saudipedia ; la superficie sigue creciendo con la Tercera Expansión, por lo que la cifra es de esta fecha.
+  tr: Yaklaşık bir buçuk milyon metrekare, yeryüzünün en geniş camii olan Mescid-i Haram'ın toplam alanıdır — Saudipedia sayfasına göre; Üçüncü Genişletme çalışmaları sürdüğünden sayı bu tarih içindir.
+  id: Kira-kira satu setengah juta meter persegi adalah jumlah keluasan Masjidil Haram — masjid terluas di bumi — pada halaman Saudipedia ; keluasan terus bertambah dengan kerja Perluasan Ketiga, jadi angka ini setakat tarikh ini.
+unit:
+  ar: متر مربع
+  en: square metres
+  ur: مربع میٹر
+  fr: mètres carrés
+  es: metros cuadrados
+  tr: metrekare
+  id: meter persegi
+nature: estimate
+volatile: true
+as_of: '2023-02-14'
+counted:
+  label:
+    ar: مساحة المسجد الحرام الإجمالية
+    en: the Grand Mosque's total area
+    ur: مسجد الحرام کا کل رقبہ
+    fr: la superficie totale de la Grande Mosquée
+    es: la superficie total de la Gran Mezquita
+    tr: Mescid-i Haram'ın toplam alanı
+    id: jumlah keluasan Masjidil Haram
+  about:
+  - building/masjid-al-haram
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-grand-mosque
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 1500000

@@ -1,0 +1,64 @@
+id: figure/layl-named
+class: figure
+label:
+  ar: «الليل» في المصحف
+  en: The word “al-layl (the night)” in the mushaf
+  ur: مصحف میں «لیل»
+  fr: Le mot « al-layl (la nuit) » dans le mushaf
+  es: La palabra «al-layl (la noche)» en el mushaf
+  tr: Mushafta “leyl (gece)”
+  id: Kata “al-lail (malam)” dalam mushaf
+summary:
+  ar: ثلاث وسبعون مرة ترد كلمة «الليل» في المصحف مفردة ومتصلة بأدوات الوصل — ومفردها تسع وخمسون — تعدادًا على النص المجمد من تنزيل.
+  en: Seventy-three times the word “al-layl” (the night) occurs in the mushaf, standalone and with attached particles — the standalone form fifty-nine — enumerated over the frozen Tanzil text.
+  ur: «لیل» کا لفظ مصحف میں تہتر بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ — تنہا صورت انسٹھ — تنزیل کے منجمد متن پر شمار۔
+  fr: Soixante-treize fois le mot « al-layl » (la nuit) apparaît dans le mushaf, seul et avec particules attachées — la forme isolée cinquante-neuf — dénombrement sur le texte gelé.
+  es: Setenta y tres veces aparece la palabra «al-layl» (la noche) en el mushaf, sola y con partículas unidas — la forma aislada cincuenta y nueve — enumeración sobre el texto congelado.
+  tr: “Leyl” kelimesi mushafta yetmiş üç kez geçer, yalın ve bağlı edatlarıyla — yalın biçim elli dokuz — dondurulmuş metin üzerinde sayım.
+  id: Tujuh puluh tiga kali kata “al-lail” (malam) muncul dalam mushaf, berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya lima puluh sembilan — bilangan atas teks beku.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الليل
+    en: the occurrences of the word al-layl
+    ur: لفظ لیل کے مواقع
+    fr: les occurrences du mot al-layl
+    es: las apariciones de la palabra al-layl
+    tr: leyl kelimesinin geçtiği yerler
+    id: kemunculan kata al-lail
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 73
+variants:
+- value: 59
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

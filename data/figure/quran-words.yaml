@@ -1,0 +1,105 @@
+id: figure/quran-words
+class: figure
+label:
+  ar: كلمات المصحف
+  en: The words of the mushaf
+  ur: مصحف کے کلمات
+  fr: Les mots du mushaf
+  es: Las palabras del mushaf
+  tr: Mushafın kelimeleri
+  id: Kata-kata mushaf
+summary:
+  ar: 'اثنان وثمانون ألفًا وثلاثمئة وثمان وسبعون كلمة — تعداد المتحف على النص المجمّد من تنزيل ⁦(الإملائي، بلا البسملات الافتتاحية)⁩
+    باعتبار الكلمة ما انفصل ببياض. والعدّ قديم عند السلف: عدّ عطاء بن يسار ٧٧٬٤٣٩ كلمة كما في البيان للداني، وفي مطبوعات وزارة الأوقاف
+    الكويتية ٧٧٬٨٤٥ — فاختلاف العدد اختلاف منهج في عدّ البسملة والمقطّعات والكلمات المركبة لا في المتن.'
+  en: 'Eighty-two thousand three hundred and seventy-eight words — the museum''s own enumeration over the frozen Tanzil text (the imla''i
+    script, excluding the opening basmalas), a word being whatever stands separate by whitespace. The counting is ancient among the
+    salaf: Ata'' ibn Yasar counted 77,439 words as transmitted in al-Dani''s al-Bayan, and Kuwaiti Awqaf printings give 77,845 — the
+    difference between the counts being one of method (the basmalas, the disconnected letters, compounded words), not of the text.'
+  ur: 'بیاسی ہزار تین سو اٹھتر کلمات — تنزیل کے منجمد متن ⁦(املائی رسم الخط، افتتاحی بسملوں کے بغیر)⁩ پر عجائب گھر کی اپنی شمار، کلمہ
+    وہ ہے جو خالی جگہ سے جدا ہو۔ گنتی سلف میں قدیم ہے: عطاء بن یسار نے 77,439 کلمات گنے جیسا کہ دانی کے البیان میں منقول ہے، اور کویتی
+    اوقاف کی اشاعتوں میں 77,845 ہیں — اعداد کا اختلاف منہج کا ہے، متن کا نہیں۔'
+  fr: 'Quatre-vingt-deux mille trois cent soixante-dix-huit mots — le dénombrement propre du musée sur le texte Tanzil gelé (graphie
+    imla''iyya, sans les basmalas d''ouverture), un mot étant ce qui se tient séparé par un blanc. Le comptage est ancien chez les salaf
+    : Ata'' ibn Yasar compta 77 439 mots selon la transmission du Bayan d''al-Dani, et les imprimés des Awqaf koweïtiens donnent 77
+    845 — la différence entre les comptes tenant à la méthode (les basmalas, les lettres isolées, les mots composés), non au texte.'
+  es: 'Ochenta y dos mil trescientas setenta y ocho palabras — enumeración propia del museo sobre el texto Tanzil congelado (grafía
+    imla''iyya, sin las basmalas iniciales), siendo palabra lo que se separa por un espacio. El recuento es antiguo entre los salaf:
+    Ata'' ibn Yasar contó 77.439 palabras según la transmisión del Bayan de al-Dani, y las publicaciones de los Awqaf kuwaitíes dan
+    77.845 — la diferencia entre los recuentos es de método (las basmalas, las letras aisladas, las palabras compuestas), no del texto.'
+  tr: 'Seksen iki bin üç yüz yetmiş sekiz kelime — dondurulmuş Tanzil metni (imla yazımı, açılış besmeleleri hariç) üzerinde müzenin
+    kendi dökümü; kelime, boşlukla ayrılan her birimdir. Sayım selef arasında eskidir: Ata bin Yesar, ed-Dani''nin el-Beyan''ında nakledildiği
+    üzere 77.439 kelime saymıştır, Kuveyt Evkaf yayınları ise 77.845 verir — sayılar arasındaki fark metinden değil yöntemden (besmeleler,
+    mukatta harfler, birleşik kelimeler) kaynaklanır.'
+  id: 'Lapan puluh dua ribu tiga ratus tujuh puluh lapan patah perkataan — enumerasi muzium sendiri ke atas teks Tanzil beku (tulisan
+    imla''i, tanpa basmalah pembuka), satu perkataan ialah apa yang terpisah oleh jarak. Pengiraan ini sudah lama dalam kalangan salaf:
+    Ata'' ibn Yasar mengira 77,439 perkataan seperti diriwayatkan dalam al-Bayan al-Dani, manakala terbitan Awqaf Kuwait memberikan
+    77,845 — perbezaan antara kiraan ialah perbezaan kaedah (basmalah, huruf muqatta''at, kata majmuk), bukan teks.'
+unit:
+  ar: كلمة
+  en: words
+  ur: کلمات
+  fr: mots
+  es: palabras
+  tr: kelime
+  id: perkataan
+nature: enumeration
+counted:
+  label:
+    ar: كلمات المصحف كلها
+    en: all the words of the mushaf
+    ur: مصحف کے تمام کلمات
+    fr: tous les mots du mushaf
+    es: todas las palabras del mushaf
+    tr: mushafın tüm kelimeleri
+    id: semua perkataan mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch6-2026-12-08
+  source: numbers lane batch 6 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 82378
+variants:
+- value: 82826
+  note:
+    ar: باحتساب البسملات الافتتاحية للسور
+    en: counting the sura-opening basmalas
+    ur: افتتاحی بسملے شامل کر کے
+    fr: en comptant les basmalas d'ouverture des sourates
+    es: contando las basmalas iniciales de las suras
+    tr: sure başlarındaki besmeleler dahil
+    id: dengan mengira basmalah pembuka surah
+  sources: *id001
+- value: 77439
+  note:
+    ar: عدّ عطاء بن يسار كما رواه الفضل بن شاذان في البيان
+    en: the count of Ata' ibn Yasar as al-Fadl ibn Shadhan transmits it in al-Bayan
+    ur: عطاء بن یسار کی گنتی جیسا کہ فضل بن شاذان البیان میں روایت کرتے ہیں
+    fr: le compte d'Ata' ibn Yasar transmis par al-Fadl ibn Shadhan dans al-Bayan
+    es: el recuento de Ata' ibn Yasar transmitido por al-Fadl ibn Shadhan en al-Bayan
+    tr: Fadl bin Şazan'ın el-Beyan'da naklettiği Ata bin Yesar sayımı
+    id: kiraan Ata' ibn Yasar seperti diriwayatkan al-Fadl ibn Shadhan dalam al-Bayan
+  sources:
+  - source/bayan-add-ayy-dani
+- value: 77845
+  note:
+    ar: في مطبوعات وزارة الأوقاف الكويتية
+    en: in the printings of the Kuwaiti Ministry of Awqaf
+    ur: کویتی وزارت اوقاف کی اشاعتوں میں
+    fr: dans les imprimés du ministère koweïtien des Awqaf
+    es: en las publicaciones del Ministerio kuwaití de Awqaf
+    tr: Kuveyt Evkaf Bakanlığı yayınlarında
+    id: dalam terbitan Kementerian Wakaf Kuwait
+  sources:
+  - source/awqaf-gov-kw

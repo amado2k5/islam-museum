@@ -1,0 +1,70 @@
+id: figure/hunayn-muslim-army
+class: figure
+label:
+  ar: جيش حنين
+  en: The army of Hunayn
+  ur: حنین کی فوج
+  fr: L'armée de Hunayn
+  es: El ejército de Hunayn
+  tr: Huneyn ordusu
+  id: Tentera Hunain
+summary:
+  ar: خرج النبي إلى حنين في اثني عشر ألفًا كما في السيرة — عشرة آلاف أهل الفتح وألفان من أهل مكة، فقالوا لن نُغلب اليوم من قلة، فكانت
+    الغترة التي نزل فيها قوله تعالى ويوم حنين إذ أعجبتكم كثرتكم.
+  en: 'The Prophet went out to Hunayn with twelve thousand, as the sira records — the ten thousand of the conquest and two thousand
+    of the people of Mecca; and they said: we shall not be overcome today for fewness — the conceit at which the verse of Hunayn came
+    down.'
+  ur: نبی حنین کے لیے بارہ ہزار کے ساتھ نکلے جیسا کہ سیرت میں ہے — فتح والے دس ہزار اور مکہ والوں میں سے دو ہزار؛ انہوں نے کہا آج ہم
+    کمیت سے نہیں ہریں گے — اسی غرور پر حنین والی آیت نازل ہوئی۔
+  fr: 'Le Prophète partit pour Hunayn avec douze mille hommes, comme le rapporte la sira — les dix mille de la conquête et deux mille
+    gens de La Mecque ; ils dirent : nous ne serons pas vaincus aujourd''hui par petitesse — orgueil contre lequel descendit le verset
+    de Hunayn.'
+  es: 'El Profeta salió hacia Hunayn con doce mil hombres, como recoge la sira — los diez mil de la conquista y dos mil de la gente
+    de La Meca; dijeron: no seremos vencidos hoy por ser pocos — la vanagloria contra la que descendió el versículo de Hunayn.'
+  tr: Peygamber, siyerin kaydına göre Huneyn'e on iki bin kişiyle çıktı — fethin on bini ve Mekkelilerden iki bin; bugün azlıktan yenilmeyiz
+    dediler — Huneyn ayeti işte bu gurur üzerine indi.
+  id: 'Nabi keluar menuju Hunain dengan dua belas ribu orang, sebagaimana dicatatkan sirah — sepuluh ribu tentera pembukaan dan dua
+    ribu penduduk Makkah; mereka berkata: kami tidak akan dikalahkan hari ini kerana sedikit — keangkuhan yang menyebabkan turunnya
+    ayat Hunain.'
+unit:
+  ar: رجلًا
+  en: men
+  ur: آدمی
+  fr: hommes
+  es: hombres
+  tr: adam
+  id: lelaki
+nature: enumeration
+counted:
+  label:
+    ar: الجيش الذي خرج به النبي إلى حنين
+    en: the army with which the Prophet went out to Hunayn
+    ur: وہ فوج جس کے ساتھ نبی حنین نکلے
+    fr: l'armée avec laquelle le Prophète partit pour Hunayn
+    es: el ejército con el que el Profeta salió hacia Hunayn
+    tr: Peygamberin Huneyn'e çıktığı ordu
+    id: tentera yang membawa Nabi ke Hunain
+  about:
+  - event/battle-of-hunayn
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 12000
+scope:
+  date:
+    edtf: '0630'
+    hijri: '0008'
+    calendar: julian
+    precision: year
+    status: tradition
