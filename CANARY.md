@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Phaleron (1827, the Greek defeat at the Acropolis siege), Hareira and Sheria (1917, the British breach of the Gaza-Beersheba line), Banja Luka (1737, the Ottoman victory in Bosnia) and Portopi (1229, James I taking Mallorca).
 - Four event pages: Kano (1903, the British capture of the emirate in the Sokoto Caliphate), Nebi Samwil (1917, the fight for the ridge above Jerusalem), Krithia (1915, the Ottoman repulse at Gallipoli) and Velestino (1897, the Ottoman victory in Thessaly).
 - Four event pages: Torvioll (1444, Skanderbeg's first victory in Albania), Fraga (1134, the Almoravid victory after which Alfonso the Battler died), Abarran (1921, Abd el-Krim in the Rif War) and the Second Battle of Amman (1918).
 - Four event pages: Domokos (1897, the Ottoman victory in the Thirty Days' War), the battles of Ramadi (1917, the British capture on the Euphrates), Tell Asur (1918, north of Jerusalem) and Tel el Khuweilfe (1917, the Ottoman defence before Beersheba).
