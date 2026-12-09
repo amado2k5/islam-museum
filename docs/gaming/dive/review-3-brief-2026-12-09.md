@@ -11,6 +11,8 @@ The founder asked, on 9 December 2026, for a third package to take to the outsid
 
 Pictures and films are media and are not kept in git. The pack was made on the build machine on 9 December 2026 and lies in the founder's Downloads folder as `dive-third-review-2026-12-09/`, with one archive of it beside it. Everything in it was taken from the running page on this one machine, from the working tree that became the pull request carrying Package A; the pack's own read-me names that commit and the hash of the media manifest (`gaming/art/dive/manifest.json`). Two small changes were made after the route reports, the pictures at two device pixels and the report from before the work were taken, and neither touches what those show: the governor's proof at the foot of its ladder (the levels, Auto and the card were measured again after it, and that is the report given), and the sentence shown when DIVE cannot start.
 
+**After the pack was made**, on the same day, the builder found where most of a frame's time on the page's thread was going and put it right (`graphics-levels.md`, section 9). The pack's pictures, clips and reports are of the code before that; the pictures are unchanged by it, the frame times are not. A note saying so, with the new figures, was added to the pack as `ADDENDUM-after-the-pack.md`, and the prompt of section 3 is as it was given.
+
 | Folder | What | Where it comes from |
 |---|---|---|
 | `00-READ-THIS-FIRST.md` | the prompt of section 3 | this file |

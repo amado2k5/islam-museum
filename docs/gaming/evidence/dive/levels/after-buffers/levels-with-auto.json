@@ -1,0 +1,4218 @@
+{
+ "taken": "2026-12-09T20:20:31.997Z",
+ "machine": {
+  "cpu": "Apple M4 Max",
+  "threads": 16,
+  "memoryGB": 128,
+  "loadBefore": [
+   25,
+   15.4,
+   15.5
+  ],
+  "loadAfter": [
+   8.6,
+   13.9,
+   15.7
+  ]
+ },
+ "window": {
+  "css": [
+   1920,
+   1080
+  ],
+  "devicePixelsPerCssPixel": 1
+ },
+ "note": "Served by the development server (unbundled code): the bytes of 'the page and its code' are not a release's. The photographs and scans are the files a release serves.",
+ "levels": {
+  "extreme": {
+   "secondsToTheFirstPicture": 28.7,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 51622713,
+     "drawCalls": 411,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 45143130,
+     "drawCalls": 390,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 40628348,
+     "drawCalls": 327,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 45592760,
+     "drawCalls": 359,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 41732349,
+     "drawCalls": 330,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 42.2,
+    "medianMs": 25,
+    "p95Ms": 25.8,
+    "p99Ms": 26.9,
+    "worstMs": 33.5,
+    "over33Ms": 1,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 633,
+      "totalMs": 3,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 633,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 633,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 633,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 633,
+      "totalMs": 2295,
+      "worstMs": 7.4
+     },
+     "draw": {
+      "count": 633,
+      "totalMs": 2560,
+      "worstMs": 7.2
+     },
+     "draw: seabed made": {
+      "count": 633,
+      "totalMs": 16,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 633,
+      "totalMs": 163,
+      "worstMs": 0.5
+     },
+     "draw: the picture": {
+      "count": 633,
+      "totalMs": 2358,
+      "worstMs": 6.7
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 667936,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 460800,
+     "shadowed": 0,
+     "draws": 64
+    },
+    "motes": {
+     "triangles": 40000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 540466,
+     "shadowed": 540466,
+     "draws": 87
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 879986,
+     "shadowed": 879986,
+     "draws": 5
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 2751768,
+     "shadowed": 2751768,
+     "draws": 9
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 2000207,
+     "shadowed": 2000207,
+     "draws": 9
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 192323,
+     "shadowed": 192323,
+     "draws": 16
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 2129025,
+     "shadowed": 0,
+     "draws": 28
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 19258932,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 1": {
+     "triangles": 432,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 298608,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 1894,
+   "reef": {
+    "rocks": 3638,
+    "crust": {
+     "fine": 36,
+     "coarse": 126,
+     "fineShown": 19,
+     "coarseShown": 87,
+     "triangles": 643432,
+     "made": 267,
+     "slowestMs": 66,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 9593,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "ultra": {
+   "secondsToTheFirstPicture": 22.2,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 26249877,
+     "drawCalls": 358,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 23059593,
+     "drawCalls": 325,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 20469818,
+     "drawCalls": 264,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 22605055,
+     "drawCalls": 307,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 20840539,
+     "drawCalls": 273,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 50.4,
+    "medianMs": 17.2,
+    "p95Ms": 25.7,
+    "p99Ms": 27.7,
+    "worstMs": 28.7,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 757,
+      "totalMs": 5,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 757,
+      "totalMs": 6,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 757,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 757,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 757,
+      "totalMs": 3389,
+      "worstMs": 5.3
+     },
+     "draw": {
+      "count": 757,
+      "totalMs": 3423,
+      "worstMs": 5.6
+     },
+     "draw: seabed made": {
+      "count": 757,
+      "totalMs": 12,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 757,
+      "totalMs": 218,
+      "worstMs": 0.9
+     },
+     "draw: the picture": {
+      "count": 757,
+      "totalMs": 3163,
+      "worstMs": 5.2
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 477636,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 420200,
+     "shadowed": 0,
+     "draws": 36
+    },
+    "motes": {
+     "triangles": 28000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 404040,
+     "shadowed": 404040,
+     "draws": 57
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1137453,
+     "shadowed": 1137453,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 490612,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 9511247,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 164688,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 933,
+   "reef": {
+    "rocks": 3053,
+    "crust": {
+     "fine": 32,
+     "coarse": 87,
+     "fineShown": 19,
+     "coarseShown": 57,
+     "triangles": 507006,
+     "made": 159,
+     "slowestMs": 75,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 6277,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "high": {
+   "secondsToTheFirstPicture": 21.7,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 25235075,
+     "drawCalls": 353,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 22050409,
+     "drawCalls": 316,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 19463422,
+     "drawCalls": 261,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 21581703,
+     "drawCalls": 302,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 19833335,
+     "drawCalls": 272,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 50.5,
+    "medianMs": 16.8,
+    "p95Ms": 25.2,
+    "p99Ms": 25.8,
+    "worstMs": 27.2,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 758,
+      "totalMs": 5,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 758,
+      "totalMs": 7,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 758,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 758,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 758,
+      "totalMs": 2488,
+      "worstMs": 4.1
+     },
+     "draw": {
+      "count": 758,
+      "totalMs": 3009,
+      "worstMs": 4.9
+     },
+     "draw: seabed made": {
+      "count": 758,
+      "totalMs": 13,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 758,
+      "totalMs": 195,
+      "worstMs": 0.4
+     },
+     "draw: the picture": {
+      "count": 758,
+      "totalMs": 2775,
+      "worstMs": 4.6
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 325088,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 420200,
+     "shadowed": 0,
+     "draws": 36
+    },
+    "motes": {
+     "triangles": 18000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 404040,
+     "shadowed": 404040,
+     "draws": 57
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1137453,
+     "shadowed": 1137453,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 490612,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 9511247,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 164688,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 917,
+   "reef": {
+    "rocks": 3053,
+    "crust": {
+     "fine": 32,
+     "coarse": 87,
+     "fineShown": 19,
+     "coarseShown": 57,
+     "triangles": 507006,
+     "made": 159,
+     "slowestMs": 80,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 6550,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "balanced": {
+   "secondsToTheFirstPicture": 14.8,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 67.8
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 67.8,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 54,
+      "MB": 13.7
+     },
+     "photographs at 1,024": {
+      "files": 30,
+      "MB": 9.6
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 17915062,
+     "drawCalls": 342,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 15652225,
+     "drawCalls": 307,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 13878402,
+     "drawCalls": 252,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 15387096,
+     "drawCalls": 297,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 14272732,
+     "drawCalls": 263,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 77.8,
+    "medianMs": 16.1,
+    "p95Ms": 17,
+    "p99Ms": 17.5,
+    "worstMs": 17.7,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 1167,
+      "totalMs": 8,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 1167,
+      "totalMs": 9,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 1167,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 1167,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 1167,
+      "totalMs": 2083,
+      "worstMs": 2.1
+     },
+     "draw": {
+      "count": 1167,
+      "totalMs": 5085,
+      "worstMs": 5.3
+     },
+     "draw: seabed made": {
+      "count": 1167,
+      "totalMs": 11,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 1167,
+      "totalMs": 294,
+      "worstMs": 0.4
+     },
+     "draw: the picture": {
+      "count": 1167,
+      "totalMs": 4738,
+      "worstMs": 5
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 169056,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 391200,
+     "shadowed": 0,
+     "draws": 16
+    },
+    "motes": {
+     "triangles": 10000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 382108,
+     "shadowed": 382108,
+     "draws": 55
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1132655,
+     "shadowed": 1132655,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 469796,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 4729775,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 47856,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 860,
+   "reef": {
+    "rocks": 2962,
+    "crust": {
+     "fine": 32,
+     "coarse": 77,
+     "fineShown": 19,
+     "coarseShown": 55,
+     "triangles": 485074,
+     "made": 143,
+     "slowestMs": 74,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5713,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "low": {
+   "secondsToTheFirstPicture": 13.2,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.4
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.2
+    },
+    "photographs and scans": {
+     "files": 159,
+     "MB": 27.8
+    }
+   },
+   "photographsAndScans": {
+    "files": 159,
+    "MB": 27.8,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 54,
+      "MB": 13.7
+     },
+     "photographs at 1,024": {
+      "files": 30,
+      "MB": 9.6
+     },
+     "shapes, finest (lod0)": {
+      "files": 0,
+      "MB": 0
+     },
+     "shapes, lod1": {
+      "files": 10,
+      "MB": 2.1
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 10761950,
+     "drawCalls": 158,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 10341586,
+     "drawCalls": 149,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 9295476,
+     "drawCalls": 126,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 10374687,
+     "drawCalls": 124,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 9588834,
+     "drawCalls": 132,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 97.3,
+    "medianMs": 8.4,
+    "p95Ms": 16.8,
+    "p99Ms": 17.3,
+    "worstMs": 17.6,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 1460,
+      "totalMs": 9,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 1460,
+      "totalMs": 13,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 1460,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 1460,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 1460,
+      "totalMs": 1269,
+      "worstMs": 1.8
+     },
+     "draw": {
+      "count": 1460,
+      "totalMs": 3471,
+      "worstMs": 5.4
+     },
+     "draw: seabed made": {
+      "count": 1460,
+      "totalMs": 17,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 1460,
+      "totalMs": 335,
+      "worstMs": 0.5
+     },
+     "draw: the picture": {
+      "count": 1460,
+      "totalMs": 3079,
+      "worstMs": 5
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 70776,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 391200,
+     "shadowed": 0,
+     "draws": 16
+    },
+    "motes": {
+     "triangles": 4000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 382108,
+     "shadowed": 382108,
+     "draws": 55
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 1263892,
+     "shadowed": 1263892,
+     "draws": 6
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 955110,
+     "shadowed": 955110,
+     "draws": 9
+    },
+    "reef: coral, fineness 0": {
+     "triangles": 458716,
+     "shadowed": 0,
+     "draws": 20
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 4729775,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 16080,
+     "shadowed": 0,
+     "draws": 3
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 47856,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 0,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 582,
+   "reef": {
+    "rocks": 2309,
+    "crust": {
+     "fine": 32,
+     "coarse": 77,
+     "fineShown": 19,
+     "coarseShown": 55,
+     "triangles": 485074,
+     "made": 143,
+     "slowestMs": 69,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5543,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  }
+ },
+ "auto": {
+  "auto-from-extreme": {
+   "says": "Auto on a device remembered as having held Ultra: started at Extreme, held to sixty frames a second",
+   "startedAt": "extreme",
+   "why": "held",
+   "moves": [
+    {
+     "t": 19,
+     "from": 0,
+     "to": 1,
+     "why": "slow",
+     "mean": 27.5,
+     "target": 16.7
+    },
+    {
+     "t": 22.1,
+     "from": 1,
+     "to": 2,
+     "why": "slow",
+     "mean": 29.6,
+     "target": 16.7
+    },
+    {
+     "t": 25.1,
+     "from": 2,
+     "to": 3,
+     "why": "slow",
+     "mean": 27.2,
+     "target": 16.7
+    },
+    {
+     "t": 28.1,
+     "from": 3,
+     "to": 4,
+     "why": "slow",
+     "mean": 25.2,
+     "target": 16.7
+    },
+    {
+     "t": 31.2,
+     "from": 4,
+     "to": 5,
+     "why": "slow",
+     "mean": 22.7,
+     "target": 16.7
+    },
+    {
+     "t": 34.2,
+     "from": 5,
+     "to": 6,
+     "why": "slow",
+     "mean": 19.5,
+     "target": 16.7
+    }
+   ],
+   "advice": null,
+   "atTheEnd": {
+    "levers": {
+     "scale": 0.6,
+     "detail": 0.6,
+     "density": 0.8
+    },
+    "pixelRatio": 0.6,
+    "triangles": 0
+   },
+   "noticeShown": false,
+   "noticeText": null,
+   "secondBySecond": [
+    {
+     "s": 1,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 25.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 2,
+     "level": "extreme",
+     "rung": 1,
+     "meanMs": 27.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 3,
+     "level": "extreme",
+     "rung": 1,
+     "meanMs": 26.1,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 4,
+     "level": "extreme",
+     "rung": 1,
+     "meanMs": 31.4,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 5,
+     "level": "extreme",
+     "rung": 2,
+     "meanMs": 29.6,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 6,
+     "level": "extreme",
+     "rung": 2,
+     "meanMs": 27.9,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 7,
+     "level": "extreme",
+     "rung": 2,
+     "meanMs": 27.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 8,
+     "level": "extreme",
+     "rung": 3,
+     "meanMs": 27.2,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.85,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 9,
+     "level": "extreme",
+     "rung": 3,
+     "meanMs": 25.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.85,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 10,
+     "level": "extreme",
+     "rung": 3,
+     "meanMs": 25.4,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.85,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 11,
+     "level": "extreme",
+     "rung": 4,
+     "meanMs": 25.2,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 12,
+     "level": "extreme",
+     "rung": 4,
+     "meanMs": 24.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 13,
+     "level": "extreme",
+     "rung": 4,
+     "meanMs": 24.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 14,
+     "level": "extreme",
+     "rung": 5,
+     "meanMs": 22.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 15,
+     "level": "extreme",
+     "rung": 5,
+     "meanMs": 19.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 16,
+     "level": "extreme",
+     "rung": 5,
+     "meanMs": 19.4,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 17,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 19.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 18,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.1,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 19,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 20,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 21,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 22,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.9,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 23,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 24,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 25,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 26,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 18.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 27,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 28,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 29,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 30,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 31,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 32,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 33,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.9,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 34,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 35,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.9,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 36,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 37,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 38,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 39,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 40,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 41,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 42,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 43,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 44,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 45,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 46,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 47,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 48,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 49,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 50,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 51,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 52,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 53,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 54,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 55,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 56,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 57,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 58,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 59,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 60,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 61,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 62,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 63,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 64,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 65,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 66,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 67,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 68,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 69,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 70,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 71,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 72,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 73,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 74,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 75,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 76,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 77,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 78,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 79,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 80,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 81,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 82,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 83,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 84,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 85,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 86,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 87,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 88,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 89,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 90,
+     "level": "extreme",
+     "rung": 6,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    }
+   ]
+  },
+  "auto-held-to-the-screen": {
+   "says": "Auto on a first visit (started at High), asked to hold as many frames as the screen shows",
+   "startedAt": "high",
+   "why": "capable",
+   "moves": [
+    {
+     "t": 16.1,
+     "from": 0,
+     "to": 2,
+     "why": "slow",
+     "mean": 17.6,
+     "target": 7.5
+    },
+    {
+     "t": 19.1,
+     "from": 2,
+     "to": 4,
+     "why": "slow",
+     "mean": 16.5,
+     "target": 7.5
+    },
+    {
+     "t": 22.1,
+     "from": 4,
+     "to": 6,
+     "why": "slow",
+     "mean": 15.1,
+     "target": 7.5
+    },
+    {
+     "t": 25.1,
+     "from": 6,
+     "to": 7,
+     "why": "slow",
+     "mean": 10.3,
+     "target": 7.5
+    },
+    {
+     "t": 71.2,
+     "from": 7,
+     "to": 6,
+     "why": "trial",
+     "mean": 8.3,
+     "target": 7.4
+    },
+    {
+     "t": 73.3,
+     "from": 6,
+     "to": 7,
+     "why": "trial failed",
+     "mean": 10,
+     "target": 7.4
+    }
+   ],
+   "advice": null,
+   "atTheEnd": {
+    "levers": {
+     "scale": 0.5,
+     "detail": 0.55,
+     "density": 0.7
+    },
+    "pixelRatio": 0.5,
+    "triangles": 13193773
+   },
+   "noticeShown": false,
+   "noticeText": null,
+   "secondBySecond": [
+    {
+     "s": 1,
+     "level": "high",
+     "rung": 0,
+     "meanMs": 15.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 2,
+     "level": "high",
+     "rung": 2,
+     "meanMs": 17.6,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 3,
+     "level": "high",
+     "rung": 2,
+     "meanMs": 17.1,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 4,
+     "level": "high",
+     "rung": 2,
+     "meanMs": 17,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 5,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 16.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 6,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 15.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 7,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 15,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 8,
+     "level": "high",
+     "rung": 6,
+     "meanMs": 15.1,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 9,
+     "level": "high",
+     "rung": 6,
+     "meanMs": 11.1,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 10,
+     "level": "high",
+     "rung": 6,
+     "meanMs": 10.6,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 11,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 10.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 12,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 13,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 14,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 15,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 16,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 17,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.7,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 18,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.7,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 19,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.6,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 20,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.7,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 21,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.6,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 22,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 23,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.6,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 24,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 25,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.6,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 26,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 27,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 28,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.6,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 29,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.6,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 30,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 31,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 32,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 33,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.9,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 34,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 35,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 36,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 37,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 38,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.7,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 39,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 40,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 41,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 42,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.7,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 43,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 44,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 45,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 46,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 47,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 48,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 49,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 50,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 51,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 52,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 53,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 54,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 55,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 56,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 57,
+     "level": "high",
+     "rung": 6,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": true,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 58,
+     "level": "high",
+     "rung": 6,
+     "meanMs": 9.6,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": true,
+     "levers": {
+      "scale": 0.6,
+      "detail": 0.6,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 59,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 10,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 60,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.4,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 61,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 62,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 63,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 64,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 65,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 66,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 67,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 68,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 69,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 70,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 71,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 72,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 73,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 74,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 75,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 76,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.3,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 77,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 78,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.8,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 79,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 80,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.9,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 81,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.6,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 82,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 83,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 84,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.8,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 85,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.7,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 86,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 87,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 88,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 89,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    },
+    {
+     "s": 90,
+     "level": "high",
+     "rung": 7,
+     "meanMs": 8.5,
+     "heldToMs": 7.4,
+     "screenMs": 7.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.5,
+      "detail": 0.55,
+      "density": 0.7
+     },
+     "advice": null
+    }
+   ]
+  }
+ },
+ "oneReefAtEveryLevel": {
+  "same": true,
+  "levels": {
+   "extreme": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "ultra": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "high": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "balanced": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "low": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   }
+  }
+ }
+}

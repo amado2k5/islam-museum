@@ -175,6 +175,25 @@ One machine: a MacBook Pro with an Apple M4 Max (16 threads, 128 GB) and a scree
 16. **The reference boards** for the reef, the animals and the court, which the reviewer put in Package A, are not made.
 17. **The clips at each level are films**, and recording a film costs frames (the recorder's own report beside each clip shows it). They show the look of a level in motion; they do not show its smoothness.
 
+### 7g. After the pack: where the draw's time went (later on 9 December 2026)
+
+The pack and sections 7a to 7f are of the code as Package A was merged. Later the same day the builder took the page's thread apart with Chrome's profiler (`tools/profile.ts`) and found the 11 to 12 ms of "draw" in every frame: the page was sending the whole reef's placing to the graphics chip on every render, because the buffers that hold it carried a mark that the renderer takes to mean "send again every time". They change only when the diver has moved. The mark was taken off; the picture is the same to the pixel in twelve of fifteen pictures compared and in the other three between 10 and 31 pixels of about two million differ, by ten parts in 255 at most. `graphics-levels.md`, section 9, has all of it with the measurements; the reports are in `docs/gaming/evidence/dive/levels/after-buffers/`. In short, on the one machine, which was busier than for 7a:
+
+- The page's work in a frame at High fell from 16.3 ms to 6.4 ms, and its thread, which was never idle, is now idle six tenths of the time.
+- The review route at High: 81.9 frames a second (67.8 and 73.0 before), the median frame 9.1 ms (16.6 before). At Balanced: 112.5 (78.8 before). The stress route at High: 83.6 (64.2 before). No frame of 50 ms or more in any of them.
+- Standing before the court, Low now draws every tick of the screen (120 a second) and Balanced 106; High, Ultra and Extreme did not gain, because there the graphics chip is the limit.
+
+It changes these items of 7f:
+
+- **Item 5** (where the time goes): answered for the page's thread. The graphics chip's own time is still not read.
+- **Item 7** (Auto's levers did little): no longer so on this machine. Traced again, Auto from Extreme went down six rungs and held sixty frames a second for the rest of the ninety seconds; at High asked for the screen's 120 it reached about 8.4 ms a frame. Before, it had gone down the whole ladder for nothing.
+- **Item 2** (Extreme does not hold sixty): still true of Extreme drawn whole (47 frames a second standing before the court). Under Auto it now holds sixty by drawing six tenths of the pixels each way. Whether that is better to look at than Ultra drawn whole has not been judged.
+- **Item 4** (the far coral): it is now shown, and not only inferred, that the count of triangles holds the three upper levels.
+- **Item 9** (Low): it draws every tick of this screen now. The rest of the item stands.
+- **Item 11** (the dealing of finenesses in one frame): stands, and is now a larger share of what is left.
+
+A note of this was put into the pack after it was made (`ADDENDUM-after-the-pack.md`).
+
 ## 8. For the founder
 
 Nothing was deployed, uploaded, downloaded or bought for this work by an agent. The founder released DIVE to its own address himself and, on 9 December 2026, asked that the landing page's banner show with the website's next build and deploy: it was switched on that day in a pull request of its own (`DIVE_IS_LIVE = true`; `release-and-deploy.md` section 6 has what DIVE's address answered on that day, and that its media pack was not there). These are his to say:
