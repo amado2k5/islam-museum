@@ -52,14 +52,21 @@ From now on each asset is shown alone in four conditions before it is placed, an
 | The diver's lamp alone | surface detail and shine |
 | Very close | craft, anatomy, fine shape |
 
-This is to be a mode of the page itself (the same code and materials as the sea, so nothing is judged that the visitor will not see) and a set of the picture tool. It is built with the first asset that needs it, the green turtle (task 5), and the materials test of D12 is its second use. It is not built yet.
+This is a mode of the page itself (the same code and materials as the sea, so nothing is judged that the visitor will not see) and a tool that photographs it. It was built on the night of 8 December 2026 for the coral library (task 2), which needed it first:
+
+- `?room=1` opens the room in place of the sea (`gaming/games/dive/src/room.ts`): level sand five metres down. The stage, the materials and the code that sets a colony on its footing are the sea's own.
+- Three colonies of one kind stand in it: the greatest of the kind, a middling one and the least, each in another colour and shape of the kind.
+- The stage has three lights (`Stage.light`). The sea as it is. A studio: nothing is absorbed or scattered, the waves gather no light, the surface and the far water are hidden behind an even grey, the sun is white, and the eye is held where it would be in air. Night: the sun and the sky are put out, so the eye opens and the lamp comes on by the same rule as in the deep.
+- `gaming/games/dive/tools/room.ts` photographs every kind in six pictures: the four above, and two the room adds, very close in plain light, and from above in the shallows (which is how a diver sees most of what grows on a reef).
+
+What the room does not do yet: it shows the coral library only. The animals (task 5), the court's pieces and the materials test of D12 (task 7) are to stand in it before they are judged, and do not yet. Its studio has one sun and an even fill, with no second light to rake a surface.
 
 ## 5. The order of work
 
 The reviewer's ten tasks, in its order, which is the order of expected gain. Where each stands on 8 December 2026:
 
 1. **The reef's ground rebuilt.** Done in its first form on 8 December 2026, and not yet seen by an outside reviewer; what was made, what the pictures show and what is still wrong are in section 5a.
-2. **A coral library that holds at arm's length.** Not begun. The rebuilt kinds wait for the reviewer; living tissue on the scans is owed.
+2. **A coral library that holds at arm's length.** Begun on the night of 8 December 2026: every kind was photographed alone in the test room, five of the eight kinds grown by rule were taken out, and the faults of the rest are listed. Not yet seen by an outside reviewer; what was done and what is still wrong are in section 5b.
 3. **The arrival recomposed.** Not begun.
 4. **Nasrid pieces from documents.** Not begun (the rework of 8 December is not from documents).
 5. **The animals replaced.** Not begun.
@@ -84,20 +91,56 @@ This list replaces section 9 of `visual-comparison-2026-12-08.md` as the order o
 - *The passage* moved to a groove of the new plan (near x 0.4, z 444) and is found on the ground as before. The gap the reviewer saw in its far span is closed (D07).
 - *A map of the ground* (`tools/relief.ts`): the fore-reef from above as a shaded relief with sand and rock told apart, and sections across it, so the plan is judged as a plan before anything is drawn in the sea.
 
-**What the pictures show** (`docs/gaming/evidence/dive/geology/`, with the run's own report, and pairs 14 to 17; all from the running page on 8 December 2026, high tier, 1600 by 900, no errors reported; 17.2 to 22.1 million triangles a view, of which the new rock is 0.32 to 0.67 million). In the pairs the left picture is the ground as it was and the right as it is; the passage moved with its groove, so pairs 15 and 16 show the same kind of place and not the same spot. In the same run a diver was swum 20 m through the passage at the height of the eye: at no step was the mask inside a span, a rock or a coral, and the new rock never lifted the diver, which it does to anything that meets its top (`passage-swim` in the report). From across a groove and from above, the grooves no longer read as a row of trenches: they wind, the floor is a ribbon of sand of changing width, and the walls are rough rock with colonies on them. From inside a groove at two to three metres, a wall has lumps, hollows and overhung shelves with shadow under them. The rim is knobbed rock, not a crease in a sheet.
+**What the pictures show** (`docs/gaming/evidence/dive/geology/`, with the run's own report, and pairs 14 to 17; all from the running page, high tier, 1600 by 900, no errors reported; retaken on the night of 8 December 2026 after five coral kinds were taken out of the reef, section 5b; 16.9 to 21.5 million triangles a view, of which the new rock is 0.32 to 0.67 million). In the pairs the left picture is the ground as it was and the right as it is; the passage moved with its groove, so pairs 15 and 16 show the same kind of place and not the same spot. In the same run a diver was swum 20 m through the passage at the height of the eye: at no step was the mask inside a span, a rock or a coral, and the new rock never lifted the diver, which it does to anything that meets its top (`passage-swim` in the report). From across a groove and from above, the grooves no longer read as a row of trenches: they wind, the floor is a ribbon of sand of changing width, and the walls are rough rock with colonies on them. From inside a groove at two to three metres, a wall has lumps, hollows and overhung shelves with shadow under them. The rim is knobbed rock, not a crease in a sheet.
 
 **What is still wrong, by this record's own eye.**
 
 - At arm's length the photograph on the new rock is soft, and under a shelf it is drawn out in places. The shape is now real down to a quarter of a metre; pebbles and cracks are smaller than that and are still only a picture. This is the material work of task 7 and it is not done.
 - The backs of the spurs are still a height at each point. They rise and dip more than they did and carry the scanned rocks and colonies they carried before, and the reviewer's "relatively flat upper surfaces" is answered only in part.
 - Where the finer and the coarser rock meet (22 m from the diver) the two surfaces are not stitched. No gap was seen in the pictures; none is ruled out.
-- The rock is made on the page's main thread, one square at a time: the slowest square took 48 to 62 ms in this run, on a machine under other load (8.5). The pause this gives a swimming diver has not been measured, and neither has the frame rate.
+- The rock is made on the page's main thread, one square at a time: the slowest square took 48 to 64 ms in this run, on a machine under other load (7.4). The pause this gives a swimming diver has not been measured, and neither has the frame rate.
 - A colony that grew on a scanned rock and now lies inside the new rock is hidden, not moved.
 - A rim is better than it was and not yet right: where a shelf follows a straight rim for some metres it still reads as a ridge laid along the edge. And from across a groove a wall can show one dark band of shadow under its shelves for its whole length.
 - The edge of the sand against the foot of a wall is still too clean a line from above.
 - What grows on the walls is the same library as before, and the walls show its faults closer: a tube sponge that reads as a made thing, a plate whose underside is a drawn-out picture. That is task 2.
 - The drop of the reef below the fore-reef has the same new rock (it is steep) and was not photographed in this round.
 - No one outside has seen any of it. It is this record's own judgement until task 10.
+
+### 5b. Task 2 as it stands: every coral kind judged alone
+
+Made and judged on the night of 8 December 2026 by the session that builds DIVE. No outside reviewer has seen it.
+
+**What was done.** All 34 kinds the reef grew (26 scans and 8 shapes grown by rule) were photographed alone in the test room (section 4), at 1600 by 900 on the high tier, and judged by eye in plain light at arm's length and nearer. The pictures of the 29 kinds that remain, six a kind on one sheet each, are in `docs/gaming/evidence/dive/room/` with the run's report (174 pictures, no page error, 1.0 to 1.5 million triangles a picture). Those of the five taken out are in `room/taken-out/`, as they stood when they were judged.
+
+**What the room found at once.** The table coral had never stood on its stalk. Its shape hangs below its own middle, and it was set a third of its size into its footing: in the room the greatest table lay wholly under the sand. In the sea it can only have shown where the ground fell away beside it. Nobody had seen this while it stood among other things.
+
+**The verdicts on what was grown by rule.**
+
+| Kind | Verdict | What the pictures show |
+|---|---|---|
+| Dome and brain (`massive`) | Taken out | A melted mound with a marbled pattern painted on it, and no valleys with depth. The reef has scans of the real thing (*Diploria*, *Meandrina*, *Goniastrea*, *Favia*, *Porites*, *Astreopora*). |
+| Table (`table`) | Taken out | Set upright it is a parasol: a sheet-thin plate on a thin stalk. From above it is a shaggy mat of like bristles, and by the lamp a rim of spikes. The pack has no scan of a table *Acropora*; one is owed. |
+| Plate (`plate`) | Taken out | Cut paper: sheet-thin leaves with a bright line for an edge and a striped picture beneath. The reef has scans of leafy and plating species (*Agaricia*, *Pachyseris*, *Montipora*, *Echinopora*, *Pavona*). |
+| Soft coral (`soft`) | Taken out | Bunches of berries on a trunk with flat faces. The pack has no scan of one. |
+| Tube sponge (`tubes`) | Taken out | A moulded bundle with pores printed in even dots. The pack has no scan of one. |
+| Sea fan (`fan`) | Kept, with faults | It reads as a gorgonian in all six pictures. Its branch ends close into small triangles, one low sprig hangs to the sand, and it branches as a tree more than as a net. |
+| Sea whips (`whips`) | Kept | It reads as what it is in all six pictures. |
+| Barrel sponge (`barrel`) | Kept, with faults | It reads as a barrel sponge from three metres. At arm's length its skin is smooth clay with pin holes, and the greatest of its kind shows no mouth from a diver's eye height. |
+
+The code that made the five is deleted, not switched off (about 500 lines of shapes and materials). This goes a step beyond the D02 row above, which says the rebuilt kinds go to the next review as they are: three of the five (table, plate, soft coral) were rebuilt kinds. They were taken out because they fail by the builder's own eye, and what is known to fail should not stand in the sea. Their pictures go to the next review as they were, and the reviewer may overrule.
+
+**The scans.** As shapes all 26 hold at arm's length and nearer in plain light: they are real colonies. What the room shows wrong with them:
+
+- **They stand as specimens, not as they grew.** Five stand on a broken end or lean on a cut base: *Acropora tutuilensis* (a piece of a plate on its stalk, top-heavy), *Porites evermanni* (leaning, its cut base showing), *Favia matthaii* (a wedge on its point), *Fungia crassa* (a mushroom coral, which lies free on the bottom, set on its edge) and *Madracis auretenra* (one twig of a thicket). Which way is up is set for each scan in the media pack (`gaming/art/dive/sources.json`), so the correction is a rebuild of those five in the pack. Not done.
+- *Agaricia lamarcki* is a broken leaf lying on the sand and *Acropora pagoensis* a single upright branch: true to the specimens, poor as colonies.
+- *Tubipora musica* reads as a dark boulder with a few holes.
+- **The skin is paint.** Each is its scanned skeleton under one wash of colour, with no polyps and no tissue. Owed, as before.
+
+**What the lamp's picture shows of the light** (for task 7, not acted on): at arm's length the lamp bleaches a pale or vivid colony to white, because its strength is set for the dark several metres off.
+
+**The sea without the five.** The reef was photographed again from the viewpoints of section 5a, and those pictures and pairs 14 to 17 were replaced with the new ones, so the evidence shows the reef as it now is. It still reads as a reef of many kinds, and the made things are gone from the walls. The crest is barer than a living crest: the tables were its largest colonies, nothing has been planted in their stead, and more of the rock's pavement shows between the scans.
+
+**Still owed on task 2.** The five scans set upright; a table *Acropora* from a licence-verified source (and *Heliopora coerulea*, owed from before); living tissue on the scans; the fan's branch ends and the barrel's skin; and a reef that still reads where the pack is missing, which today would have fans, whips, barrels and bare rock.
 
 ## 6. The astrolabe: a proposal that differs from the reviewer's
 

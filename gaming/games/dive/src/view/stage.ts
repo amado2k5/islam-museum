@@ -72,6 +72,18 @@ export interface Pose {
   roll?: number;
 }
 
+/**
+ * The light a thing is seen in. "sea" is the sea as it is. The other two are the test room's, where an asset is
+ * judged alone before it is placed (docs/gaming/dive/review-2026-12-08-chatgpt.md, section 4): "studio" is plain
+ * light with no water, "night" is the diver's lamp alone.
+ */
+export type Light = "sea" | "studio" | "night";
+/** the sun's bearing and height, degrees */
+const SUN = [138, 54] as const;
+const STUDIO_GREY = new THREE.Color(0.16, 0.16, 0.16);
+/** how far the eye is opened in the studio: as for a sunlit thing in air */
+const STUDIO_EXPOSURE = 0.82;
+
 const FOV = 62;
 const NEAR = 0.12;
 const FAR = 9000;
@@ -116,6 +128,10 @@ export class Stage {
   private exposureNow = 1;
   /** the diver may put the lamp out */
   lampOn = true;
+  /** the water, the sky and the waves' light as the sea has them, kept while the test room has changed them */
+  private day?: { kd: THREE.Vector3; c: THREE.Vector3; scatter: THREE.Vector3; zenith: THREE.Vector3; horizon: THREE.Vector3; shimmer: number };
+  /** in the studio the eye is not left to set itself: it is held open this far, with no white balance and no lamp */
+  private held: number | null = null;
   private readonly crest: number;
   private width = 1;
   private height = 1;
@@ -126,7 +142,7 @@ export class Stage {
     const m = this.medium;
     this.sea = makeSea(options.seed, options.comfort ? 0.55 : 1);
     this.crest = crestLimit(this.sea);
-    m.setSun(138, 54);
+    m.setSun(SUN[0], SUN[1]);
     m.near.value = NEAR;
     m.shimmer.value = options.comfort ? 0.25 : 1;
 
@@ -325,6 +341,49 @@ export class Stage {
     this.shaftTexel.value.set(1 / Math.max(1, Math.floor(w * ratio * 0.5)), 1 / Math.max(1, Math.floor(h * ratio * 0.5)));
   }
 
+  /**
+   * Change the light (see `Light`). The studio takes the water away (nothing is absorbed, nothing scattered, the
+   * waves gather no light), hides the surface and the far water behind an even grey, makes the sun white and the
+   * sky a grey fill, and holds the eye where it would be in air. The night puts out the sun and the sky; the eye
+   * then opens and the lamp comes on by the same rule as in the deep. Every material is the one the sea uses.
+   */
+  light(kind: Light): void {
+    const m = this.medium;
+    const d = (this.day ??= { kd: m.kd.value.clone(), c: m.c.value.clone(), scatter: m.scatter.value.clone(), zenith: m.skyZenith.value.clone(), horizon: m.skyHorizon.value.clone(), shimmer: m.shimmer.value });
+    m.kd.value.copy(d.kd);
+    m.c.value.copy(d.c);
+    m.scatter.value.copy(d.scatter);
+    m.skyZenith.value.copy(d.zenith);
+    m.skyHorizon.value.copy(d.horizon);
+    m.shimmer.value = d.shimmer;
+    m.setSun(SUN[0], SUN[1]);
+    this.surface.mesh.visible = true;
+    this.backdrop.mesh.visible = true;
+    if (this.motes) this.motes.mesh.visible = true;
+    this.scene.background = null;
+    this.held = null;
+    if (kind === "studio") {
+      m.kd.value.set(0, 0, 0);
+      m.c.value.set(1e-5, 1e-5, 1e-5);
+      m.scatter.value.set(0, 0, 0);
+      m.shimmer.value = 0;
+      m.skyZenith.value.set(0.2, 0.2, 0.2);
+      m.skyHorizon.value.set(0.2, 0.2, 0.2);
+      m.setSun(SUN[0], SUN[1], [1, 1, 1]);
+      this.surface.mesh.visible = false;
+      this.backdrop.mesh.visible = false;
+      if (this.motes) this.motes.mesh.visible = false;
+      this.scene.background = STUDIO_GREY;
+      this.held = STUDIO_EXPOSURE;
+    } else if (kind === "night") {
+      m.sunColor.value.set(0, 0, 0);
+      m.e0.value.set(0, 0, 0);
+      m.skyZenith.value.set(0, 0, 0);
+      m.skyHorizon.value.set(0, 0, 0);
+    }
+    this.settle();
+  }
+
   setPose(p: Pose): void {
     this.camera.position.set(p.x, p.y, p.z);
     this.camera.rotation.set(p.pitch, -p.yaw, p.roll ?? 0, "YXZ");
@@ -352,7 +411,7 @@ export class Stage {
     const depth = -this.camera.position.y;
     const lost = Math.min(1, Math.max(0, (depth - 13) / 11));
     const need = Math.max(dark * dark * (3 - 2 * dark) * 21, lost * lost * (3 - 2 * lost) * 11);
-    this.lamp.intensity = this.lampOn ? need / e : 0;
+    this.lamp.intensity = this.lampOn && this.held === null ? need / e : 0;
     // The eye's white balance has already raised the red and lowered the blue against the water's colour; a lamp
     // that is white would then show everything it lights as salmon. So the lamp's own colour leans the other way
     // by most of that gain: what it lights is seen nearly as it is, a little warm, as a lamp's light is.
@@ -426,8 +485,8 @@ export class Stage {
     this.lineOn.value = Math.abs(depth) < 0.6 ? 1 : 0;
     this.shaftsOn.value = depth > -0.5 && depth < 95 ? 1 : 0;
     const floorDepth = here.y - this.terrain.height(cam.position.x, cam.position.z);
-    const target = this.exposureAt(depth, floorDepth);
-    const bal = this.balanceAt(depth, floorDepth);
+    const target = this.held ?? this.exposureAt(depth, floorDepth);
+    const bal = this.held === null ? this.balanceAt(depth, floorDepth) : ([1, 1, 1] as const);
     // eased like the exposure, so the colour of the sea does not jump as the floor falls away under the diver
     const ease = this.settled ? Math.min(1, dt * 1.6) : 1;
     this.balance.value.set(this.balance.value.x + (bal[0] - this.balance.value.x) * ease, 1, this.balance.value.z + (bal[2] - this.balance.value.z) * ease);
@@ -474,7 +533,7 @@ export class Stage {
   settle(): void {
     const here = this.surfaceAt(this.camera.position.x, this.camera.position.z);
     this.settled = false;
-    this.exposureNow = this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z));
+    this.exposureNow = this.held ?? this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z));
     this.band.value = 0.1 * Math.min(1, Math.max(0, (here.y - this.camera.position.y - 40) / 60));
     this.adapt();
   }

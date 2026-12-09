@@ -34,15 +34,16 @@ All commands from `gaming/`.
 |---|---|
 | Compile the world from the museum's graph (output git-ignored, `games/dive/data/generated/`) | `npm run dive:compile -- --cache <a cache folder>` |
 | Types | `npx tsc -p tsconfig.json --noEmit` |
-| DIVE's tests (91 on 8 December 2026: data, life, court, reef, crust, diver) | `npx vitest run games/dive` |
+| DIVE's tests (112 on 8 December 2026: data, life, court, reef, crust, diver, room) | `npx vitest run games/dive` |
 | The whole games suite | `npm test` |
 | The strings in seven languages | `npm run strings` |
 | The release: build, check, serve on the local host, open in Chrome | `npm run dive:build`, `npm run dive:check`, `npm run dive:serve`, `npm run dive:smoke` (`release-and-deploy.md`) |
 | The host Worker's and the publisher's tests (from the repository's root) | `node --test workers/dive/test/*.test.mjs` |
 | Pictures of the running page | `npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high\|ultra\|balanced\|mobile] [--w px] [--h px] [--pose "name=x,y,z,yawDeg,pitchDeg;..."] [--seq N:ms] [--fps] [--hud] [--query "..."]` |
+| Pictures of the test room: every coral kind alone, six pictures a kind (plain light with no water, the shallows, the lamp alone, very close, very close in plain light, from above) | `npx tsx --tsconfig tsconfig.json games/dive/tools/room.ts <out dir> [--only coral:fan,coral:pavona-cactus] [--q tier] [--w px] [--h px]` |
 | A recording and measurement of the page's own sound | `npx tsx --tsconfig tsconfig.json games/dive/tools/hear.ts <out dir> [--seconds 14]` |
 
-The page reads these from its address: `q=<tier>`, `t=<seconds>` (frozen time), `lang=<code>`, `comfort`, and `media=off`, `court=off`, `hoard=off`, `arch=off`, `crust=off` (the reef's walls as the painted slope they were, for telling what the built rock adds), `life=off`, `motes=off`, `hud=off` to leave one thing out.
+The page reads these from its address: `q=<tier>`, `t=<seconds>` (frozen time), `lang=<code>`, `comfort`, `room=1` (the test room in place of the sea: one asset alone, judged before it is placed; `room=coral:fan&picture=studio` shows a kind at once; `review-2026-12-08-chatgpt.md` section 4), and `media=off`, `court=off`, `hoard=off`, `arch=off`, `crust=off` (the reef's walls as the painted slope they were, for telling what the built rock adds), `life=off`, `motes=off`, `hud=off` to leave one thing out.
 
 The camera's yaw: looking along (sin ψ, 0, −cos ψ); 0 is north (−Z), 180° is south (+Z). The tool takes degrees.
 
@@ -66,7 +67,7 @@ What the directive asked of the slice, and where each stands (8 December 2026, t
 |---|---|
 | Surface from below, sunlight in the water | Built: a spectral sea, Snell's window with an edge as wide as the ripples a pixel cannot show, shafts read from the same focused light as the floor's caustics |
 | Geology | Built: lagoon, patch reefs, crest, spur and groove, wall; scanned rock; a swim-through. No cavern, no overhanging ledge on the wall |
-| Coral ecosystem | Built: 26 scanned coral skeletons (Smithsonian Open Access, CC0) in use, with grown tables, fans, whips, soft corals and sponges, placed by depth and exposure; the grown kinds were rebuilt on the evening of 8 December 2026 and the nearest colonies now take the finest shapes (`visual-comparison-2026-12-08.md` section 10). Weak: the table coral's turf is a carpet of like pegs at arm's length; a fan's fine net is a flat picture; the leaf-like scans show flat faces at two to three metres; repetition of single specimens in clusters |
+| Coral ecosystem | Built: 26 scanned coral skeletons (Smithsonian Open Access, CC0) in use, with a sea fan, sea whips and a barrel sponge grown by rule, placed by depth and exposure. Every kind was photographed alone in the test room on the night of 8 December 2026, and five grown kinds that read as made things (dome, table, plate, soft coral, tube sponge) were taken out (`review-2026-12-08-chatgpt.md` section 5b). Weak: five scans stand as museum specimens and not as they grew; the scans' skin is one wash of colour with no living tissue; the reef has no table coral and its crest is barer for it; a fan's branch ends close into triangles; the barrel's skin is clay at arm's length; repetition of single specimens in clusters |
 | Marine life | Two passes: reef fish in communities (sea goldies, chromis, sergeants, butterflyfish, parrotfish, surgeonfish, fusilier schools), a turtle, a manta, jellies; no pause when the diver arrives somewhere. Weak at a metre: the turtle is a thin shell with flat flippers and hardly a neck; the fish are rightly marked but flat-lit like an illustration; a school is one pose and one blue. The humphead wrasse is held back from the sea (`HUMPHEAD_READY` in `life.ts`) until its body is right |
 | Motion | Sway of soft growth and grass, schools, drifting specks, the surface and its light |
 | Materials | Photographed ground and stone (Poly Haven, CC0), scanned rock and coral; sponge crust with relief. The stone is laid on a rock by the true face of its surface (it ran in streaks down coarse faces when the scan's carved normal chose), with a closer reading within arm's reach. Weak: the scans' coarse faces show at arm's length; colour on a rock does not follow its form |
@@ -88,13 +89,14 @@ Not built at all yet: the four diver characters, click-to-swim, labels, the insp
 - `src/view/stage.ts`: renderer, lights, exposure and white balance, the diver's lamp, the composed picture (shafts, bloom, waterline).
 - `src/view/{optics,sea,waves,surface}.ts`: the water's optics, the wave cascade, caustics, the surface and backdrop.
 - `src/view/{floor,surfaces,media,motes}.ts`: the photographed ground, shared material rules, the media pack loader, what hangs in the water.
+- `src/room.ts`: the test room, a mode of the page in which one asset stands alone on level sand and is seen in the lights it is judged in (`Stage.light`: the sea, a studio with no water, night with the lamp alone).
 - `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`, `thicket.ts` (the bodies of the coral colonies, for the diver), `crust.ts` (the rock of the reef's walls and rims as a solid over the ground: shelves that overhang, the corals' footing on a wall, what stops a diver there). The plan of the fore-reef (spurs as lobes, grooves between them) is in `src/data/terrain.ts` (`spurAt`, `grooveAt`); `tools/relief.ts` draws it as a map and in section.
 - `src/view/court/`: `court.ts`, `patterns.ts`, `astrolabe.ts`, `hoard.ts`.
 - `src/view/life/`: fish, schools, turtle, manta, jellies and their behaviour.
 - `src/ui/`: `diver.ts` (how the diver moves and what is solid to them), `plaques.ts` (the cards), `sound.ts`, `dive.css`.
 - `i18n/`: seven tables. They are drafted by an AI agent and say so in `_meta`.
 - `test/`: `data`, `life`, `court`, `reef`, `diver`.
-- `tools/`: `compile.ts`, `shot.ts` (pictures, sequences, frame rates, `--swim` to have the diver kick from a viewpoint, `--beside` to go to an animal), `hear.ts`; the release: `build.ts`, `check-release.mjs`, `local-host.ts`, `release-smoke.ts`.
+- `tools/`: `compile.ts`, `shot.ts` (pictures, sequences, frame rates, `--swim` to have the diver kick from a viewpoint, `--beside` to go to an animal), `room.ts` (pictures of the test room), `hear.ts`; the release: `build.ts`, `check-release.mjs`, `local-host.ts`, `release-smoke.ts`.
 
 Outside that folder: the host Worker and the publisher (`workers/dive/`), the five workflows (`.github/workflows/dive-*.yml`), the media pack's scripts and manifest (`gaming/art/dive/`), and the landing page's banner (`site/src/components/DiveFront.astro`, `dive-front.css`, the `dive:` block of the seven `i18n/*.yaml`).
 

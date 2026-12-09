@@ -24,6 +24,7 @@ import { Court } from "./view/court/court";
 import { Hoard } from "./view/court/hoard";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
+import { startRoom } from "./room";
 
 interface Hook {
   ready: boolean;
@@ -352,7 +353,13 @@ async function start(): Promise<void> {
   });
 }
 
-start().catch((e: unknown) => {
+// `?room=…` opens the test room instead of the sea: one asset alone, in the lights it is judged in (src/room.ts)
+const begin = (): Promise<void> => {
+  if (!query.has("room")) return start();
+  document.getElementById("hud")!.hidden = true;
+  return startRoom({ canvas, data: DATA, query, shown: () => { boot.classList.add("leaving"); setTimeout(() => (boot.hidden = true), 950); } });
+};
+begin().catch((e: unknown) => {
   const message = e instanceof Error ? `${e.message}\n${e.stack ?? ""}` : String(e);
   window.__DV__ = { ready: false, error: message, setPose: () => {}, freeze: () => {}, frame: () => {}, info: () => ({ error: message }) };
   bootText.textContent = message;

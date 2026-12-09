@@ -20,7 +20,7 @@ import type { Model } from "../media";
 import type { Medium } from "../optics";
 import { luma } from "../surfaces";
 import type { F, V3, V4 } from "../tsl";
-import { TURF_LEAN, barrel, fan, fanPicture, grassTuft, massive, noise3, plates, softTree, table, tubes, whips } from "./forms";
+import { barrel, fan, fanPicture, grassTuft, noise3, whips } from "./forms";
 import { type RockPlacing, type RockSet, mixKey, seeded } from "./rocks";
 import { type Item, type Kind, placing } from "./scatter";
 import { colonyBody } from "./thicket";
@@ -85,126 +85,6 @@ export function scanMaterial(model: Model, look: ScanLook): THREE.MeshStandardNo
 }
 
 /**
- * The great domes. Two kinds in one material (the colony's variant says which): a brain coral, whose valleys
- * wander between ridges in a labyrinth, the valleys greener than the ridges; and a lobed boulder coral, smooth
- * from afar and from close a skin of pinhead polyps.
- */
-export function massiveMaterial(): THREE.MeshStandardNodeMaterial {
-  const material = new THREE.MeshStandardNodeMaterial();
-  const p = own();
-  const d = away();
-  const fine = smoothstep(16, 4, d);
-  const field = mx_noise_float(p.add(mx_noise_vec3(p.mul(7)).mul(0.09)).mul(15));
-  const ridge = sin(field.mul(12)).mul(0.5).add(0.5);
-  const valley = mix(tone, vec3(0.1, 0.36, 0.14), 0.6).mul(0.7);
-  const brain = mix(mix(valley, tone, 0.5), mix(valley, tone.mul(1.15), smoothstep(0.2, 0.8, ridge)), fine);
-  const pin = smoothstep(0.5, 0.2, mx_worley_noise_float(p.div(0.0042)));
-  const blotch = mx_fractal_noise_float(p.mul(2.6), 3, 2, 0.5);
-  // a boulder coral is seldom one colour: paler where it grows, a second tint in patches
-  const boulder = tone.mul(blotch.mul(0.36).add(0.96)).mul(mix(float(1), float(0.8), pin.mul(close())));
-  const which = step(0.5, aux.z);
-  // dark in the creases between lobes and under the skirt, pale on the crowns
-  const crown = uv().x;
-  const lit = smoothstep(0.0, 0.75, crown).mul(0.8).add(0.34).mul(smoothstep(0.02, 0.36, uv().y).mul(0.6).add(0.4));
-  // the crowns of the lobes are where it grows, and are paler
-  const growing = mix(vec3(1, 1, 1), vec3(1.25, 1.2, 1.05), smoothstep(0.6, 1.0, crown).mul(which));
-  material.colorNode = mix(brain, boulder, which).mul(lit).mul(growing);
-  material.normalNode = transformNormalToView(bumped(normalWorld, positionWorld, mix(ridge.mul(0.0055).mul(fine), pin.mul(-0.0009).mul(close()), which)));
-  material.roughnessNode = float(0.82);
-  material.metalnessNode = float(0);
-  return material;
-}
-
-/** How far one branchlet of a table stands from the next, metres; and its radius at the foot, in that measure. */
-const TURF_PITCH = 0.0095;
-const TURF_WIDE = 0.4;
-
-/**
- * The tables. Above, a turf of branchlets: the shape lays thin sheets over the plate (forms.ts, table) and here
- * each sheet is cut down to the branchlets' cross-sections at its height (round, narrowing to a blunt end, some
- * taller than others, leaning outward), dark at the foot and pale at the tip, so that from any side they stand as
- * pegs of their true size. Far off, where a peg is smaller than a dot of the screen, the sheets are let go and the
- * plate itself carries the turf as pale points on shadow. Round the rim a fringe of real tips, pale, where the
- * table grows; below, the branches the plate is made of seen bare, as ribs, and the stalk.
- */
-export function tableMaterial(): THREE.MeshStandardNodeMaterial {
-  const material = new THREE.MeshStandardNodeMaterial();
-  const part = uv().y;
-  const u = uv().x;
-  const g = positionGeometry as unknown as V3;
-  const pale = mix(tone, vec3(0.62, 0.58, 0.66), 0.42);
-  const tip = float(1).sub(smoothstep(0.02, 0.1, abs(part.sub(0.5))));
-  const under = smoothstep(0.7, 0.8, part);
-  const sheet = step(0.05, part).mul(step(part, 0.34));
-  const h = part.sub(0.1).div(0.2).clamp(0, 1).mul(sheet);
-  // the branches of the plate: streaks that run from the middle to the rim (a noise read round the circle, slowly
-  // along the radius, so there is no seam where the angle would turn over)
-  const from = vec2(g.x, g.z).length().add(1e-4);
-  const round = vec2(g.x, g.z).div(from);
-  const ray = mx_noise_float(vec3(round.x.mul(13), round.y.mul(13), from.mul(1.6)));
-  const rib = smoothstep(-0.15, 0.3, mx_noise_float(vec3(round.x.mul(24), round.y.mul(24), from.mul(2.4))));
-  // the branchlets: each stands where it stands on the plate, whatever sheet it is seen in
-  const foot = vec2(own().x, own().z).div(h.mul(TURF_LEAN).add(1));
-  // (how far this point is from the middle of the nearest branchlet, in pitches; and a number of that branchlet's own)
-  const off = mx_worley_noise_float_2d(foot.div(TURF_PITCH));
-  const its = mx_worley_noise_float_2d(foot.div(TURF_PITCH), 1, 1);
-  const near = smoothstep(8, 4, away());
-  // some stand taller than others; each keeps its width most of the way up and ends blunt
-  const tall = its.mul(0.5).add(0.55).mul(near.max(0.001));
-  const up = h.div(tall);
-  const wide = float(TURF_WIDE).mul(float(1).sub(up.mul(up).mul(up)).max(0).sqrt());
-  const peg = step(off, wide);
-  const dome = float(1).sub(off.div(TURF_WIDE).pow(2)).max(0).sqrt();
-  const standing = mix(tone.mul(0.34), pale, smoothstep(0.1, 1.0, up)).mul(ray.mul(0.22).add(0.94)).mul(its.mul(0.24).add(0.88));
-  // the plate under the turf: shadow, and where the turf is not drawn the branchlets' ends as pale points
-  const spot = smoothstep(TURF_WIDE, TURF_WIDE * 0.7, off);
-  const floor = mix(tone.mul(0.22), mix(mix(tone, pale, 0.6), tone.mul(0.3), near), spot).mul(ray.mul(0.3).add(0.92));
-  const top = mix(mix(floor, pale.mul(0.8), smoothstep(0.93, 1.0, u).mul(0.6)), standing, sheet);
-  const growing = mix(tone.mul(0.55), pale, smoothstep(0.2, 1.0, u));
-  // the underside gets little light and keeps little colour: pale ribs with shadow between them
-  const below = mix(tone.mul(0.4), mix(tone, vec3(0.6, 0.56, 0.5), 0.35).mul(0.8), rib.mul(smoothstep(0.2, 0.5, u)));
-  material.colorNode = mix(mix(top, growing, tip), below, under);
-  material.opacityNode = mix(float(1), peg, sheet);
-  material.alphaTest = 0.5;
-  const fine = smoothstep(9, 2, away());
-  const relief = mix(dome.mul(TURF_PITCH * 0.36).mul(float(1).sub(tip)), rib.mul(0.006), under);
-  material.normalNode = transformNormalToView(bumped(normalWorld, positionWorld, relief.mul(fine)));
-  material.roughnessNode = float(0.66);
-  material.metalnessNode = float(0);
-  material.side = THREE.DoubleSide;
-  return material;
-}
-
-/**
- * The plates: a skin of small warts, mottled, in slow bands of growth from the foot to a pale rim; underneath
- * paler and plain, with the fine lines of its growth. Seen from both sides.
- */
-export function plateMaterial(): THREE.MeshStandardNodeMaterial {
-  const material = new THREE.MeshStandardNodeMaterial();
-  const u = uv().x;
-  const under = step(1.5, uv().y);
-  const p = own();
-  const fine = smoothstep(8, 2, away());
-  const near = close();
-  const mottle = mx_fractal_noise_float(p.mul(3.1), 3, 2, 0.5);
-  // the bands of growth: broad, uneven, faint (a plate is not striped)
-  const band = sin(u.mul(21).add(mx_noise_float(p.mul(4)).mul(4.5))).mul(0.5).add(0.5);
-  const wart = smoothstep(0.46, 0.1, mx_worley_noise_float(p.div(0.0075)));
-  const pale = mix(tone, vec3(0.7, 0.66, 0.56), 0.62);
-  // darker toward the foot, where the plate above shades it
-  const skin = tone.mul(mottle.mul(0.32).add(0.9)).mul(band.mul(0.14).add(0.9)).mul(u.mul(0.5).add(0.56));
-  const top = mix(mix(skin, mix(skin, pale, 0.3), wart.mul(near).mul(0.6)), pale, smoothstep(0.87, 0.99, u).mul(0.85));
-  const lines = sin(u.mul(60).add(mx_noise_float(p.mul(9)).mul(3))).mul(0.5).add(0.5);
-  const below = mix(tone, vec3(0.62, 0.58, 0.5), 0.3).mul(0.72).mul(mix(float(1), lines.mul(0.1).add(0.93), near));
-  material.colorNode = mix(top, below, under);
-  material.normalNode = transformNormalToView(bumped(normalWorld, positionWorld, mix(wart.mul(0.0014).mul(near).add(band.mul(0.0012).mul(fine)), lines.mul(0.0007).mul(fine), under)));
-  material.roughnessNode = float(0.64);
-  material.metalnessNode = float(0);
-  material.side = THREE.DoubleSide;
-  return material;
-}
-
-/**
  * A sea fan: its fine net is the picture and the rest is water; its trunk and ribs are solid (their uv.x is over
  * 2, see forms.ts). The picture gives light and shade across each twig and, brightest, the polyps. It leans with
  * the surge. Far off, where a net this fine would thin away to nothing, more of it is kept.
@@ -238,29 +118,6 @@ export function whipMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
   material.roughnessNode = float(0.66);
   material.metalnessNode = float(0);
   material.positionNode = positionLocal.add(sway(m, (positionGeometry as unknown as V3).y.clamp(0, 1), 0.2));
-  return material;
-}
-
-/**
- * A soft coral: a pale, glassy trunk streaked with its needles, and heads of polyps in the colony's colour, each
- * polyp a dome (the shape says how far up its dome a point is): dark in the creases between polyps, pale on them.
- */
-export function softMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
-  const material = new THREE.MeshStandardNodeMaterial();
-  const head = smoothstep(0.4, 0.6, uv().y);
-  const needles = sin(uv().x.mul(140)).mul(0.5).add(0.5).mul(smoothstep(0.3, 0.9, mx_noise_float(own().mul(60))));
-  // the trunk is fluted along its length: eight shallow grooves, darker in the grooves
-  const flute = sin(uv().x.mul(6.2832 * 8)).mul(0.5).add(0.5);
-  const trunk = mix(vec3(0.6, 0.54, 0.5), tone, 0.3).mul(flute.mul(0.3).add(0.74)).mul(mix(float(1), float(0.72), needles.mul(close())));
-  const dome = uv().x;
-  // from close each polyp has its ring of arms: a finer grain on the dome
-  const arms = smoothstep(0.45, 0.1, mx_worley_noise_float(own().div(0.0034)));
-  const polyps = mix(tone.mul(0.36), mix(tone, vec3(1, 0.95, 0.92), 0.2).mul(1.1), smoothstep(0.05, 0.85, dome)).mul(mix(float(1), arms.mul(0.3).add(0.82), close()));
-  material.colorNode = mix(trunk, polyps, head);
-  material.normalNode = transformNormalToView(bumped(normalWorld, positionWorld, mix(flute.mul(0.004).mul(smoothstep(7, 2, away())), arms.mul(0.0008).mul(close()), head)));
-  material.roughnessNode = mix(float(0.5), float(0.62), head);
-  material.metalnessNode = float(0);
-  material.positionNode = positionLocal.add(sway(m, (positionGeometry as unknown as V3).y.clamp(0, 1), 0.085));
   return material;
 }
 
@@ -481,41 +338,22 @@ export function coralSet(scans: readonly Model[], m: Medium, seed: number): Cora
     kinds.push({ name: `coral:${model.id}`, lods: model.lods, material: scanMaterial(model, s.look), capacity: four ? [6, 60, 420, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 1e3] : [2.3, 8, 70], shadow: [true, true, false, false] });
     species.push({ ...s.species, palette: s.species.palette.map((c) => tissue(c)), name: model.info.scientific_name ?? model.id, kind: kinds.length - 1, unit: model.info.height_m });
   }
-  // A shape grown by rule stands in for a kind of coral only while the pack has no specimen of that kind: where
-  // the scanned domes, brains and leaves are present, the grown dome and the grown plate are nearly gone.
-  const have = (...ids: string[]): boolean => ids.some((id) => scans.some((m) => m.id === id && SCANS[id]));
-  const yield_: Record<string, number> = {
-    massive: have("diploria-labyrinthiformis", "meandrina-meandrites", "porites-evermanni") ? 0.06 : 1,
-    plate: have("agaricia-lamarcki", "pachyseris-torresiana") ? 0.12 : 1,
-  };
+  // What is grown by rule is only what has stood alone in the test room (src/room.ts) and held: the sea fan, the
+  // sea whips and the barrel sponge. The grown dome, table, plate, soft coral and tube sponge did not (they read as
+  // made things in plain light at arm's length) and were taken out on 8 December 2026: the domes, brains and
+  // leaves of the reef are the scans of their species, and a table, a soft coral and a tube sponge wait for scans.
   const grown = (name: string, lods: THREE.BufferGeometry[], material: THREE.Material, capacity: number[], near: number[], colour: (c: RGB) => RGB, sp: Omit<Species, "kind" | "name" | "unit">): void => {
     kinds.push({ name: `coral:${name}`, lods, material, capacity, near, shadow: [true, true, false, false] });
-    const share = yield_[name] ?? 1;
-    species.push({ ...sp, zone: [sp.zone[0] * share, sp.zone[1] * share, sp.zone[2] * share], palette: sp.palette.map(colour), name, kind: kinds.length - 1, unit: 1 });
+    species.push({ ...sp, palette: sp.palette.map(colour), name, kind: kinds.length - 1, unit: 1 });
   };
-  grown("massive", [massive(48, seed + 1), massive(14, seed + 1), massive(5, seed + 1), massive(2, seed + 1)], massiveMaterial(), [10, 60, 400, 5000], [3.5, 12, 30, 1e3], (c) => tissue(c, 1.25, 0.55), {
-    size: [0.2, 0.85], along: 0.8, sink: 0.26, bulk: 1.9, foot: 1.75, palette: [[0.46, 0.36, 0.17], [0.4, 0.3, 0.2], [0.4, 0.35, 0.42], [0.33, 0.36, 0.2], [0.5, 0.4, 0.24]], habit: "any", zone: [0.22, 0.5, 0.4], variants: 2,
-  });
-  grown("table", [table(28, 72, 14, 420, seed + 2), table(10, 40, 0, 90, seed + 2), table(6, 18, 0, 0, seed + 2)], tableMaterial(), [6, 40, 4000], [3, 10, 1e3], (c) => tissue(c), {
-    size: [0.45, 1.3], along: 0.12, sink: 0.3, bulk: 2, foot: 0.5, palette: [[0.46, 0.36, 0.24], [0.26, 0.4, 0.25], [0.34, 0.36, 0.5], [0.5, 0.4, 0.3]], habit: "top", zone: [1, 0.6, 0.05],
-  });
-  grown("plate", [plates(9, 16, 36, seed + 3), plates(9, 5, 12, seed + 3), plates(6, 2, 6, seed + 3)], plateMaterial(), [8, 50, 4000], [3, 10, 1e3], (c) => tissue(c), {
-    size: [0.3, 0.75], along: 0.55, sink: 0.05, bulk: 1.6, foot: 1.2, palette: [[0.38, 0.28, 0.18], [0.28, 0.36, 0.26], [0.36, 0.27, 0.42], [0.46, 0.38, 0.2]], habit: "any", zone: [0, 0.1, 0.9],
-  });
   grown("fan", [fan(14, seed + 4, 0.0045, 6), fan(6, seed + 4, 0.011, 4), fan(2, seed + 4, 1, 0)], fanMaterial(m, fanPicture(seed + 4)), [12, 60, 2500], [4, 14, 1e3], vivid, {
     size: [0.45, 1.5], along: 0.3, sink: 0.03, bulk: 1, foot: 0.25, palette: [[0.62, 0.11, 0.08], [0.74, 0.33, 0.07], [0.4, 0.17, 0.48], [0.7, 0.55, 0.1]], habit: "flank", zone: [0.04, 0.6, 1], across: true,
   });
   grown("whips", [whips(12, 96, 8, seed + 5), whips(12, 10, 4, seed + 5), whips(7, 3, 3, seed + 5)], whipMaterial(m), [10, 50, 2500], [3, 10, 1e3], vivid, {
     size: [0.5, 1.2], along: 0.4, sink: 0.03, bulk: 1, foot: 0.3, palette: [[0.4, 0.2, 0.42], [0.46, 0.3, 0.18], [0.6, 0.24, 0.12]], habit: "any", zone: [0.03, 0.5, 1],
   });
-  grown("soft", [softTree(7, 2, 8, 10, seed + 6), softTree(7, 1, 4, 5, seed + 6), softTree(5, 0, 2, 3, seed + 6)], softMaterial(m), [10, 60, 2500], [3, 10, 1e3], (c) => tissue(c, 1.1, 0.7), {
-    size: [0.22, 0.6], along: 0.55, sink: 0.04, bulk: 1, foot: 0.6, palette: [[0.74, 0.25, 0.38], [0.8, 0.36, 0.14], [0.46, 0.2, 0.55], [0.82, 0.62, 0.66]], habit: "flank", zone: [0.05, 0.5, 1],
-  });
   grown("barrel", [barrel(96, seed + 7), barrel(28, seed + 7), barrel(9, seed + 7)], spongeMaterial(), [6, 30, 1500], [3, 10, 1e3], (c) => tissue(c, 1.2, 0.7), {
     size: [0.35, 1.15], along: 0.25, sink: 0.06, bulk: 1, foot: 0.9, palette: [[0.36, 0.19, 0.14], [0.4, 0.25, 0.2], [0.3, 0.2, 0.22]], habit: "any", zone: [0.01, 0.12, 0.22],
-  });
-  grown("tubes", [tubes(5, 22, seed + 8), tubes(5, 10, seed + 8), tubes(3, 5, seed + 8)], spongeMaterial(), [8, 40, 2500], [3, 10, 1e3], (c) => tissue(c, 1.15, 0.62), {
-    size: [0.28, 0.85], along: 0.45, sink: 0.05, bulk: 1, foot: 0.55, palette: [[0.7, 0.58, 0.12], [0.38, 0.22, 0.52], [0.16, 0.36, 0.62], [0.62, 0.26, 0.12]], habit: "any", zone: [0.02, 0.4, 0.9],
   });
   kinds.push({ name: "grass", lods: [grassTuft(26, 6, seed + 9), grassTuft(18, 3, seed + 9), grassTuft(12, 1, seed + 9)], material: grassMaterial(m), capacity: [200, 3000, 60000], near: [5, 22, 1e3], shadow: [false, false, false] });
   return { kinds, species, grass: kinds.length - 1 };
@@ -634,6 +472,22 @@ function colony(sp: Species, s: Spot, size: number, colour: RGB, rnd: () => numb
   const wide = 0.88 + 0.26 * rnd();
   const tall = 0.9 + 0.24 * rnd();
   return { kind: sp.kind, matrix: placing(x, y, z, q, scale * wide, scale * tall, scale * wide), x: s.x, y: s.y, z: s.z, size: size * sp.bulk, body: colonyBody(x, y, z, up.x, up.y, up.z, size * tall, sp.foot, size * sp.bulk), tone: [colour[0] * j, colour[1] * j * (0.97 + 0.06 * rnd()), colour[2] * j * (0.95 + 0.1 * rnd())], aux: [rnd(), scale, variant, rnd() * 6.283] };
+}
+
+/**
+ * One colony of a kind, upright on a level place: for the test room, where a kind is judged alone before it is
+ * trusted in the sea. It is made by the same hand as every colony of the reef (`colony`), at the share of its
+ * growth and in the colour of its palette that are asked for. A kind is named as the reef names it
+ * (`coral:fan`, `coral:pavona-cactus`).
+ */
+export function specimen(set: CoralSet, name: string, at: { x: number; y: number; z: number }, ask: { grown: number; colour: number; variant: number }, seed: number): Item | undefined {
+  const sp = set.species.find((s) => set.kinds[s.kind]!.name === name);
+  if (!sp) return undefined;
+  const rnd = seeded(mixKey(ask.colour + 1, ask.variant * 97 + 3, seed + 911));
+  const size = sp.size[0] + (sp.size[1] - sp.size[0]) * Math.max(0, Math.min(1, ask.grown));
+  const colour = sp.palette[ask.colour % sp.palette.length]!;
+  const variant = sp.variants ? (ask.variant % sp.variants) / sp.variants + 0.01 : (ask.variant * 0.37 + 0.11) % 1;
+  return colony(sp, { x: at.x, y: at.y, z: at.z, nx: 0, ny: 1, nz: 0, cover: 1, taken: false }, size, colour, rnd, variant);
 }
 
 /**

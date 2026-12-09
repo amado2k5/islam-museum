@@ -1,0 +1,109 @@
+// The test room (src/room.ts): one asset alone, in the conditions it is judged in before it is trusted in the sea.
+// What is tested here is what can be tested without a picture: the room's ground, where the colonies stand, where
+// the camera stands, and that each of the review's conditions has its light. Whether a kind passes is judged by eye.
+import { describe, expect, it } from "vitest";
+import type { Terrain } from "../src/data/terrain";
+import { DOWN, LIGHT_OF, Level, PICTURES, ROOM, THREE_AGES, VIEW_OF, standings, viewsOf } from "../src/room";
+
+describe("the test room's ground", () => {
+  // (asked as the stage asks any ground)
+  const ground: Terrain = new Level(ROOM.floor);
+  it("is level sand at one depth, everywhere", () => {
+    for (const [x, z] of [[0, 0], [3, 362], [-250, 480], [1e4, -1e4]] as const) {
+      expect(ground.height(x, z)).toBe(ROOM.floor);
+      expect(ground.rock(x, z)).toBe(0);
+      expect(ground.normal(x, z)).toEqual([0, 1, 0]);
+    }
+  });
+  it("is in the shallows, where a diver has daylight and the waves' light", () => {
+    expect(ROOM.floor).toBeLessThan(-2);
+    expect(ROOM.floor).toBeGreaterThan(-10);
+  });
+});
+
+describe("the colonies the room shows", () => {
+  it("are three of one kind: the greatest, a middling one and the least, each in another colour and shape", () => {
+    expect(THREE_AGES.map((a) => a.grown)).toEqual([1, 0.45, 0]);
+    expect(new Set(THREE_AGES.map((a) => a.colour)).size).toBe(3);
+    expect(new Set(THREE_AGES.map((a) => a.variant)).size).toBe(3);
+  });
+  it("stand clear of one another, the oldest in the middle", () => {
+    for (const wide of [[2.6, 1.7, 0.9], [0.3, 0.2, 0.1], [1, 1, 1], [0.05, 3, 0.4]] as const) {
+      const [old, mid, young] = standings(wide);
+      expect(old.dx).toBe(0);
+      expect(mid.dx).toBeLessThan(0);
+      expect(young.dx).toBeGreaterThan(0);
+      // the water between two neighbours: a hand's breadth and more
+      expect(old.dx - old.wide / 2 - (mid.dx + mid.wide / 2)).toBeGreaterThanOrEqual(0.25 - 1e-9);
+      expect(young.dx - young.wide / 2 - (old.dx + old.wide / 2)).toBeGreaterThanOrEqual(0.25 - 1e-9);
+      expect([old.wide, mid.wide, young.wide]).toEqual([...wide]);
+    }
+  });
+});
+
+describe("where the camera stands", () => {
+  const aspect = 16 / 9;
+  const half = Math.atan(Math.tan((31 * Math.PI) / 180) * aspect);
+  for (const [wide, tall] of [[[2.6, 1.7, 0.9], 0.5], [[0.3, 0.2, 0.1], 0.25], [[0.7, 0.45, 0.2], 1.6], [[1.2, 0.8, 0.4], 0.05]] as const) {
+    const stand = standings(wide);
+    const views = viewsOf(stand, tall, aspect);
+    it(`is south of the colonies looking north, over the sand (widths ${wide.join(", ")}; ${tall} m tall)`, () => {
+      for (const v of Object.values(views)) {
+        expect(v.z).toBeGreaterThan(ROOM.z);
+        expect(v.yaw).toBe(0);
+        expect(v.y).toBeGreaterThan(ROOM.floor + 0.15);
+        // (it looks at the colony, a little down or level: never at the sky)
+        expect(v.pitch).toBeLessThanOrEqual(0.05);
+        expect(v.pitch).toBeGreaterThan(-1.2);
+      }
+    });
+    it(`looks down on the oldest from over it, from an arm's length or as far as takes it in (widths ${wide.join(", ")}; ${tall} m tall)`, () => {
+      const v = views.above;
+      expect(v.pitch).toBeCloseTo(-DOWN, 9);
+      expect(v.x).toBeCloseTo(ROOM.x + stand[0].dx, 9);
+      // the eye is above the top of the colony, and no nearer the point it looks at than an arm's length
+      expect(v.y).toBeGreaterThan(ROOM.floor + tall);
+      const aim = ROOM.floor + tall * 0.6;
+      const away = Math.hypot(v.y - aim, v.z - ROOM.z);
+      expect(away).toBeGreaterThanOrEqual(0.7 - 1e-9);
+      // (and the line of sight meets the middle of the colony)
+      expect(Math.atan2(aim - v.y, v.z - ROOM.z)).toBeCloseTo(-DOWN, 9);
+      // far enough that the colony's breadth is within the picture
+      expect(Math.atan2(stand[0].wide / 2, away)).toBeLessThan(half);
+    });
+    it(`takes in all three in the whole view, and the top of the tallest (widths ${wide.join(", ")}; ${tall} m tall)`, () => {
+      const v = views.whole;
+      const back = v.z - ROOM.z;
+      for (const s of stand)
+        for (const edge of [s.dx - s.wide / 2, s.dx + s.wide / 2]) {
+          // the edge nearest the camera is the one that subtends most: half the colony's width nearer than its middle
+          const near = Math.max(0.05, back - s.wide / 2);
+          expect(Math.abs(Math.atan2(ROOM.x + edge - v.x, near))).toBeLessThan(half);
+        }
+      const up = Math.atan2(ROOM.floor + tall - v.y, back) - v.pitch;
+      expect(up).toBeLessThan((31 * Math.PI) / 180);
+    });
+    it(`comes to an arm's length of the oldest, and then as near as an eye can focus (widths ${wide.join(", ")})`, () => {
+      const front = ROOM.z + stand[0].wide / 2;
+      expect(views.arm.z - front).toBeCloseTo(0.7, 6);
+      expect(views.close.z - front).toBeCloseTo(0.3, 6);
+      // (the view of all three has no fixed distance: three small colonies are framed from nearer than an arm's length)
+      expect(views.whole.z - ROOM.z).toBeGreaterThanOrEqual(0.6);
+    });
+  }
+});
+
+describe("the conditions an asset is judged in", () => {
+  it("are the four of the review record and two more, each with a light and a view of its own", () => {
+    expect([...PICTURES]).toEqual(["studio", "shallow", "lamp", "close", "close-studio", "above"]);
+    // plain light with no water; the light of the shallows; the lamp alone; very close (in the sea, and in plain
+    // light); and from above in the shallows
+    expect(LIGHT_OF).toEqual({ studio: "studio", shallow: "sea", lamp: "night", close: "sea", "close-studio": "studio", above: "sea" });
+    expect(VIEW_OF.above).toBe("above");
+    expect(VIEW_OF.studio).toBe("whole");
+    expect(VIEW_OF.shallow).toBe("whole");
+    expect(VIEW_OF.lamp).toBe("arm");
+    expect(VIEW_OF.close).toBe("close");
+    expect(VIEW_OF["close-studio"]).toBe("close");
+  });
+});

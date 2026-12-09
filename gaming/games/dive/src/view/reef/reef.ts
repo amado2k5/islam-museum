@@ -159,7 +159,7 @@ export class Reef {
   }
 
   /**
-   * The colonies of one kind now standing ("coral:table", "coral:fan", a specimen's "coral:<id>"), nearest first,
+   * The colonies of one kind now standing ("coral:fan", "coral:whips", a specimen's "coral:<id>"), nearest first,
    * each with its foot and its size as the eye judges it. So that a picture of a kind of coral is taken by going to
    * a colony of it, and the same colony can be found again after its shape has been changed.
    */
