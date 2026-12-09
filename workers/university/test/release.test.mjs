@@ -135,6 +135,16 @@ test("R5-16: the packer refuses a link or a hard link, so no bytes from outside 
   } finally {
     rmSync(hard, { recursive: true, force: true });
   }
+  // R6-11: a link or junction to a whole build folder is refused as the pack root.
+  const real = site("preview");
+  const alias = join(mkdtempSync(join(tmpdir(), "oie-alias-")), "via");
+  symlinkSync(real, alias, "junction");
+  try {
+    assert.throws(() => pack(alias, join(mkdtempSync(join(tmpdir(), "oie-pack-")), "r"), { target: "preview", ...META }), /is a link or not a folder|reached through a link/);
+  } finally {
+    rmSync(alias, { force: true, recursive: false });
+    rmSync(real, { recursive: true, force: true });
+  }
   const soft = site("preview");
   try {
     try {

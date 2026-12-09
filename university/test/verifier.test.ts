@@ -10,7 +10,7 @@ import { afterAll, describe, expect, it } from "vitest";
 // @ts-expect-error: plain modules without types
 import { BASE, L, add, decodePoint, encodePoint, isIdentity, multiply, publicFromSeed, strictPointProblem, strictSignatureProblem } from "../verifier/ed25519.mjs";
 // @ts-expect-error: plain modules without types
-import { INITIAL_STATE, artifactDigest, readArtifact, verifyCandidate, verifyPointer } from "../verifier/verify.mjs";
+import { INITIAL_STATE, artifactDigest, identityProblem, noindexProblem, pointerFor, readArtifact, verifyCandidate, verifyPointer } from "../verifier/verify.mjs";
 // @ts-expect-error: plain modules without types
 import { loadPinnedVerifier, verifierDigest } from "../verifier/pinned.mjs";
 // @ts-expect-error: plain modules without types
@@ -23,6 +23,7 @@ const tmp = (p: string) => { const d = fs.mkdtempSync(path.join(TMP, p)); temps.
 afterAll(() => { for (const d of temps) fs.rmSync(d, { recursive: true, force: true }); });
 const S0 = fixtureKey("authority-0");
 const AUTH = makeAuthority([S0]);
+const COMMIT_B = "fedcba9876543210fedcba9876543210fedcba98";
 const verify = (dir: string, intent: unknown, over: Record<string, unknown> = {}) => verifyCandidate({ dir, intent, authority: AUTH.bytes, authorityPin: AUTH.pin, state: INITIAL_STATE, environment: "uat", now: NOW, ...over });
 const PKCS8 = Buffer.from("302e020100300506032b657004220420", "hex");
 const SPKI = Buffer.from("302a300506032b6570032100", "hex");
@@ -118,13 +119,73 @@ describe("the release verifier", () => {
 
   it("a pointer may keep only a verified release of the same kind as the one before (H2, H3)", () => {
     const rel = makeArtifact(path.join(tmp("oie-v-"), "a"));
-    const rel2 = makeArtifact(path.join(tmp("oie-v-"), "b"), { extra: { "en/new.html": "<!doctype html><html data-target=\"release\"><body>FIXTURE 2</body></html>" } });
+    const rel2 = makeArtifact(path.join(tmp("oie-v-"), "b"), { commit: COMMIT_B, extra: { "en/new.html": "<!doctype html><html data-target=\"release\"><body>FIXTURE 2</body></html>" } });
     const pre = makeArtifact(path.join(tmp("oie-v-"), "c"), { target: "preview" });
     const a = verify(rel, makeIntent(rel, [S0])), b = verify(rel2, makeIntent(rel2, [S0])), p = verify(pre, makeIntent(pre, [S0], { target: "preview" }));
     expect([a.ok, b.ok, p.ok]).toEqual([true, true, true]);
-    expect(verifyPointer({ current: b.release_id, previous: a.release_id, target: "release", commit: b.commit }, { current: b, previous: a })).toEqual([]);
-    expect(verifyPointer({ current: a.release_id, previous: p.release_id, target: "release", commit: a.commit }, { current: a, previous: p }).join("\n")).toMatch(/cannot keep a preview/);
-    expect(verifyPointer({ current: a.release_id, previous: null, target: "preview", commit: a.commit }, { current: a })).toContain("the pointer says preview; the verified candidate is a release");
+    const at = "2026-12-09T13:00:00Z";
+    expect(verifyPointer(pointerFor(b, a, at), { current: b, previous: a, environment: "uat" })).toEqual([]);
+    expect(verifyPointer(pointerFor(a, p, at), { current: a, previous: p, environment: "uat" }).join("\n")).toMatch(/cannot keep a preview/);
+    expect(verifyPointer({ ...pointerFor(a, null, at), target: "preview" }, { current: a, environment: "uat" })).toContain("the pointer says preview; the verified candidate is a release");
+  });
+});
+
+describe("sixth review: the verifier's contracts (R6-01, 02, 05, 06, 07, 08)", () => {
+  const at = "2026-12-09T13:00:00Z";
+  const pair = () => {
+    // Two different artifacts packed from the same commit on the same day: the same release id, different bytes.
+    const x = makeArtifact(path.join(tmp("oie-v6-"), "x"));
+    const y = makeArtifact(path.join(tmp("oie-v6-"), "y"), { extra: { "en/other.html": "<!doctype html><html data-target=\"release\"><body>OTHER FIXTURE</body></html>" } });
+    return [verify(x, makeIntent(x, [S0])), verify(y, makeIntent(y, [S0]))];
+  };
+
+  it("R6-01: two signed artifacts that share a release id are told apart by the pointer and by storage", () => {
+    const [x, y] = pair();
+    expect([x.ok, y.ok, x.release_id === y.release_id, x.artifact_sha256 === y.artifact_sha256]).toEqual([true, true, true, false]);
+    expect(verifyPointer(pointerFor(x, null, at), { current: y, environment: "uat" }).join("\n")).toMatch(/other bytes than the verified candidate/);
+    expect(verifyPointer(pointerFor(y, x, at), { current: y, previous: x, environment: "uat" }).join("\n")).toMatch(/its own predecessor/);
+    expect(identityProblem(x.artifact_sha256, y)).toMatch(/already holds other bytes/);
+    expect(identityProblem(y.artifact_sha256, y)).toBeNull();
+    expect(identityProblem(null, y)).toBeNull();
+  });
+
+  it("R6-02: the review's malformed self-pointer is refused on every count", () => {
+    const [x] = pair();
+    const bad = verifyPointer({ current: x.release_id, previous: x.release_id, target: x.target, commit: x.commit, updatedAt: "nonsense", format: "garbage", extra: true }, { current: x, previous: x, environment: "uat" }).join("\n");
+    for (const m of [/unknown field extra/, /format must be/, /updatedAt must be a UTC time/, /its own predecessor/, /environment is missing/]) expect(bad).toMatch(m);
+  });
+
+  it("R6-06: a pointer needs the caller's environment, and a candidate verified for UAT cannot become production's", () => {
+    const [x] = pair();
+    expect(verifyPointer(pointerFor(x, null, at), { current: x } as never)).toEqual([expect.stringMatching(/must name the environment/)]);
+    const p = verifyPointer({ ...pointerFor(x, null, at), environment: "production" }, { current: x, environment: "production" }).join("\n");
+    expect(p).toMatch(/verified for uat, not production/);
+  });
+
+  it("R6-05: an epoch past the safe integer range is refused, in the state and in the intent", () => {
+    const d = makeArtifact(path.join(tmp("oie-v6-"), "e"), { trustEpoch: 2 ** 53 });
+    const r = verify(d, makeIntent(d, [S0], { trust_epoch: 2 ** 53 }));
+    expect(r.ok).toBe(false);
+    expect(r.problems.join("\n")).toMatch(/trust epoch/);
+    const s = verify(d, makeIntent(d, [S0]), { state: { ...INITIAL_STATE, trust_epoch: 2 ** 53, trust_sha256: "7".repeat(64) } });
+    expect(s.problems.join("\n")).toMatch(/trust_epoch must be a whole number/);
+  });
+
+  it("R6-07: a Windows device name and a capitalised extension are refused before anything is read", () => {
+    // Windows itself cannot make a file named CON.txt (it is the console), so those names are tested on Linux (CI).
+    for (const name of process.platform === "win32" ? ["draft.HTML", "page.Html"] : ["CON.txt", "draft.HTML", "nul", "LPT1.js"]) {
+      const d = makeArtifact(path.join(tmp("oie-v6-"), "n"), { extra: { [name]: "<!doctype html><html data-target=\"preview\"><body>PREVIEW FIXTURE</body></html>" } });
+      expect(readArtifact(d).problems.join("\n")).toMatch(/reserved character|trailing dot/);
+    }
+  });
+
+  it("R6-08: a commented-out robots tag, a tag outside the head, or a contradictory tag is not noindex", () => {
+    const head = (h: string) => `<!doctype html><html data-target="preview"><head>${h}</head><body>FIXTURE</body></html>`;
+    expect(noindexProblem(head('<meta name="robots" content="noindex">'))).toBeNull();
+    expect(noindexProblem(head('<!-- <meta name="robots" content="noindex -->'))).toMatch(/no robots tag/);
+    expect(noindexProblem(head('<meta name="robots" content="noindex"><meta name="robots" content="index">'))).toMatch(/does not say noindex/);
+    expect(noindexProblem('<!doctype html><html><head></head><body><meta name="robots" content="noindex"></body></html>')).toMatch(/no robots tag/);
+    expect(noindexProblem('<!doctype html><html><body>no head</body></html>')).toMatch(/no head/);
   });
 
   it("the artifact digest depends on every path and byte, and on nothing else", () => {

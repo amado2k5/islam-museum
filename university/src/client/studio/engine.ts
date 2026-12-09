@@ -171,7 +171,7 @@ export function reduce(rec: LessonRecord, ev: Event, now: string): LessonRecord 
     case "version": {
       // A new lesson version never rewrites what was recorded: old attempts keep their own version, the learner is
       // asked to update, and the record is marked as needing revision if anything was already submitted.
-      if (ev.meta.lesson_version === r.lesson_version && ev.meta.source_packet_version === r.source_packet_version) return r;
+      if (ev.meta.lesson_version === r.lesson_version && ev.meta.source_packet_version === r.source_packet_version && ev.meta.activity_version === r.activity_version) return r;
       r.superseded.push(`${r.lesson_version}+${r.source_packet_version}`);
       const had = r.assessment.status === "submitted" || r.notes.length > 0;
       r.lesson_version = ev.meta.lesson_version; r.source_packet_version = ev.meta.source_packet_version; r.activity_version = ev.meta.activity_version;
@@ -183,7 +183,7 @@ export function reduce(rec: LessonRecord, ev: Event, now: string): LessonRecord 
 }
 
 /** True when the stored record was made under a different lesson or source version than the page now carries. */
-export const isStale = (rec: LessonRecord, meta: LessonMeta): boolean => rec.lesson_version !== meta.lesson_version || rec.source_packet_version !== meta.source_packet_version;
+export const isStale = (rec: LessonRecord, meta: LessonMeta): boolean => rec.lesson_version !== meta.lesson_version || rec.source_packet_version !== meta.source_packet_version || rec.activity_version !== meta.activity_version;
 
 // ---------------------------------------------------------------- display order and scoring
 /** A small seeded generator, so that a reload shows the options in the same shuffled order. */
@@ -298,6 +298,8 @@ const strOrNull = (x: unknown, max = 4000): boolean => x === null || str(x, max)
 const numOrNull = (x: unknown): boolean => x === null || (typeof x === "number" && Number.isFinite(x));
 const ID = /^[A-Za-z0-9][A-Za-z0-9._+'-]{0,80}$/;
 const DATE = /^\d{4}-\d{2}-\d{2}(T[\d:.]+Z)?$/;
+/** A date or UTC time that exists on the calendar (2026-02-31 is refused). */
+const realDate = (x: string): boolean => DATE.test(x) && !Number.isNaN(Date.parse(x)) && new Date(x).toISOString().slice(0, 10) === x.slice(0, 10);
 const BAD_KEYS = new Set(["__proto__", "constructor", "prototype"]);
 
 function checkKeys(x: unknown, path: string, errs: string[]): void {
@@ -315,14 +317,41 @@ function checkAttempt(a: unknown, i: number, errs: string[]): void {
   for (const k of ["bank_version", "form", "outcome", "selected_answer_id", "rubric_version", "source_packet_hash"]) if (!strOrNull(a[k], 120)) errs.push(`${p}.${k}: invalid`);
   if (!strOrNull(a.response, 8000)) errs.push(`${p}.response: invalid`);
   for (const k of ["score", "max", "duration_optional"]) if (!numOrNull(a[k])) errs.push(`${p}.${k}: invalid`);
+  // R6-26: a score is a whole number from 0 to its maximum, and both are given together or not at all.
+  const sc = a.score as number | null, mx = a.max as number | null;
+  if ((sc === null) !== (mx === null) || (sc !== null && (!Number.isInteger(sc) || !Number.isInteger(mx) || sc < 0 || (mx as number) < 1 || (mx as number) > 100 || sc > (mx as number)))) errs.push(`${p}.score: not a whole number from 0 to its maximum`);
   if (a.scored_by !== null && !SCORED_BY.includes(a.scored_by as ScoredBy)) errs.push(`${p}.scored_by: invalid`);
   if (a.rubric_levels !== null && !(Array.isArray(a.rubric_levels) && a.rubric_levels.every((l) => l === 0 || l === 1 || l === 2))) errs.push(`${p}.rubric_levels: invalid`);
   if (!Array.isArray(a.assistance) || !a.assistance.every((x) => str(x, 60))) errs.push(`${p}.assistance: invalid`);
-  if (!str(a.committed_at, 40) || !DATE.test(a.committed_at)) errs.push(`${p}.committed_at: invalid`);
+  if (!str(a.committed_at, 40) || !realDate(a.committed_at)) errs.push(`${p}.committed_at: invalid`);
   if (a.scored_by === "human") errs.push(`${p}: a human score cannot be imported from a learner file`);
 }
 
-function checkRecord(k: string, r: unknown, errs: string[]): void {
+/**
+ * R6-22: a draft names only items and answer ids of the form the page carries (`options`: item id → its answer ids,
+ * from the public form), and each item's order is a permutation of exactly those ids. Without `options` only the
+ * shape is checked.
+ */
+function checkDraft(d: unknown, p: string, errs: string[], options?: Record<string, string[]>): void {
+  if (d === null || d === undefined) return;
+  if (!isObj(d) || !isObj(d.order) || !isObj(d.answers) || !isObj(d.written) || !str(d.started_at, 40)) { errs.push(`${p}: invalid`); return; }
+  for (const [item, sel] of Object.entries(d.answers)) {
+    if (sel !== null && !str(sel, 80)) { errs.push(`${p}.answers.${item}: invalid`); continue; }
+    if (options && !(item in options)) errs.push(`${p}.answers.${item}: not an item of this form`);
+    else if (options && sel !== null && !options[item].includes(sel as string)) errs.push(`${p}.answers.${item}: ${String(sel).slice(0, 40)} is not one of its answers`);
+  }
+  for (const [item, ord] of Object.entries(d.order)) {
+    if (!Array.isArray(ord) || !ord.every((x) => str(x, 80))) { errs.push(`${p}.order.${item}: invalid`); continue; }
+    if (options) {
+      const want = options[item];
+      if (!want) errs.push(`${p}.order.${item}: not an item of this form`);
+      else if (ord.length !== want.length || new Set(ord).size !== ord.length || !ord.every((x) => want.includes(x as string))) errs.push(`${p}.order.${item}: not an order of its answers`);
+    }
+  }
+  for (const [item, w] of Object.entries(d.written)) if (!str(w, 8000)) errs.push(`${p}.written.${item}: invalid`);
+}
+
+function checkRecord(k: string, r: unknown, errs: string[], options?: Record<string, string[]>): void {
   const p = `records.${k}`;
   if (!isObj(r)) { errs.push(`${p}: not an object`); return; }
   if (r.lesson_id !== k) errs.push(`${p}.lesson_id: does not match its key`);
@@ -330,6 +359,8 @@ function checkRecord(k: string, r: unknown, errs: string[]): void {
   if (!PROGRESS.includes(r.progress as Progress)) errs.push(`${p}.progress: invalid`);
   if (r.progress === "human_scored") errs.push(`${p}.progress: a human score cannot be imported from a learner file`);
   if (r.resume_to !== null && !PROGRESS.includes(r.resume_to as Progress)) errs.push(`${p}.resume_to: invalid`);
+  // R6-21: no imported state may lead to a human score, directly or on resuming.
+  if (r.resume_to === "human_scored") errs.push(`${p}.resume_to: a human score cannot be imported from a learner file`);
   if (!STEPS.includes(r.current_activity as Step)) errs.push(`${p}.current_activity: invalid`);
   if (!Array.isArray(r.visited) || !r.visited.every((s) => STEPS.includes(s))) errs.push(`${p}.visited: invalid`);
   for (const f of ["attempt_ids", "practice_done", "superseded"]) if (!Array.isArray(r[f]) || !(r[f] as unknown[]).every((x) => str(x, 120))) errs.push(`${p}.${f}: invalid`);
@@ -337,13 +368,14 @@ function checkRecord(k: string, r: unknown, errs: string[]): void {
   const fl = r.flags; if (!isObj(fl) || typeof fl.script_aid !== "boolean" || typeof fl.text_mode !== "boolean" || !Array.isArray(fl.assistance)) errs.push(`${p}.flags: invalid`);
   const en = r.entry; if (!isObj(en) || !strOrNull(en.choice, 40) || !str(en.reason, 2000)) errs.push(`${p}.entry: invalid`);
   const as = r.assessment; if (!isObj(as) || !str(as.form, 4) || !["none", "draft", "submitted"].includes(as.status as string) || typeof as.self_rated !== "boolean" || !strOrNull(as.submitted_at, 40)) errs.push(`${p}.assessment: invalid`);
+  else checkDraft(as.draft, `${p}.assessment.draft`, errs, options);
   if (!Array.isArray(r.notes)) errs.push(`${p}.notes: invalid`);
   else r.notes.forEach((n, i) => { if (!isObj(n) || !str(n.id, 80) || !str(n.claim, 2000) || !str(n.source_id, 80) || !str(n.locator, 400) || !RELATIONS.includes(n.relation as Relation) || !str(n.limitation, 2000) || !str(n.version, 80) || typeof n.asked_what_not_proved !== "boolean" || !str(n.created_at, 40)) errs.push(`${p}.notes[${i}]: invalid`); });
   if (r.revisit !== null && !(isObj(r.revisit) && str(r.revisit.day1, 10) && str(r.revisit.day7, 10))) errs.push(`${p}.revisit: invalid`);
 }
 
 /** Validate an exported file. Returns the store, or the list of reasons it was refused. Nothing is coerced. */
-export function parseImport(text: string, knownLessons: string[]): { ok: true; store: Store } | { ok: false; errors: string[] } {
+export function parseImport(text: string, knownLessons: string[], options?: Record<string, string[]>): { ok: true; store: Store } | { ok: false; errors: string[] } {
   if (text.length > MAX_IMPORT_BYTES) return { ok: false, errors: [`the file is larger than ${MAX_IMPORT_BYTES} bytes`] };
   let d: unknown;
   try { d = JSON.parse(text); } catch { return { ok: false, errors: ["the file is not valid JSON"] }; }
@@ -354,7 +386,7 @@ export function parseImport(text: string, knownLessons: string[]): { ok: true; s
   checkKeys(d, "file", errs);
   const s = d.store;
   if (!isObj(s) || s.v !== SCHEMA || !isObj(s.records) || !Array.isArray(s.attempts)) return { ok: false, errors: [...errs, "the record has no store"] };
-  for (const [k, r] of Object.entries(s.records)) { if (!knownLessons.includes(k)) errs.push(`records.${k}: not a lesson this site has`); else checkRecord(k, r, errs); }
+  for (const [k, r] of Object.entries(s.records)) { if (!knownLessons.includes(k)) errs.push(`records.${k}: not a lesson this site has`); else checkRecord(k, r, errs, options); }
   if (s.attempts.length > 5000) errs.push("too many attempts");
   s.attempts.forEach((a, i) => checkAttempt(a, i, errs));
   const ids = new Set<string>();
@@ -421,12 +453,29 @@ export async function sha256Hex(buf: ArrayBuffer | Uint8Array): Promise<string> 
 }
 
 /** Check a manifest's shape before anything is fetched. */
-export function checkManifest(m: unknown): string[] {
+export const MAX_PACK_FILE = 20 * 1024 * 1024, MAX_PACK_TOTAL = 200 * 1024 * 1024, MAX_PACK_FILES = 2000;
+const PACK_KEYS = ["pack", "version", "target", "locale_ui", "locale_content", "lesson_id", "source_packets", "licences", "bytes", "files"];
+/**
+ * The offline manifest (R6-23): a closed record, a target that is preview or release, the lesson, interface locale and
+ * target the page expects (when given), same-origin paths that each appear once (never protocol-relative), and sizes
+ * within bounds, file by file and in total.
+ */
+export function checkManifest(m: unknown, expect: { target?: string; locale_ui?: string; lesson_id?: string } = {}): string[] {
   const e: string[] = [];
   if (!isObj(m)) return ["manifest is not an object"];
+  for (const k of Object.keys(m)) if (!PACK_KEYS.includes(k)) e.push(`manifest: unknown field ${k}`);
   for (const k of ["pack", "version", "target", "locale_ui", "locale_content", "lesson_id"]) if (!str(m[k], 120)) e.push(`manifest.${k}: invalid`);
-  if (!Array.isArray(m.files) || !m.files.length) e.push("manifest.files: empty");
-  else for (const f of m.files as unknown[]) if (!isObj(f) || !str(f.path, 300) || !/^\/[A-Za-z0-9._~/-]*$/.test(f.path as string) || (f.path as string).includes("..") || !/^[0-9a-f]{64}$/.test(f.sha256 as string) || !Number.isInteger(f.bytes)) e.push(`manifest file invalid: ${JSON.stringify(f).slice(0, 80)}`);
+  if (m.target !== "preview" && m.target !== "release") e.push("manifest.target: must be preview or release");
+  for (const k of ["target", "locale_ui", "lesson_id"] as const) if (expect[k] !== undefined && m[k] !== expect[k]) e.push(`manifest.${k}: ${String(m[k])}, the page expects ${expect[k]}`);
+  if (!Array.isArray(m.files) || !m.files.length) { e.push("manifest.files: empty"); return e; }
+  if (m.files.length > MAX_PACK_FILES) e.push("manifest.files: too many files");
+  const seen = new Set<string>(); let total = 0;
+  for (const f of m.files as unknown[]) {
+    if (!isObj(f) || !str(f.path, 300) || !/^\/[A-Za-z0-9._~/-]*$/.test(f.path as string) || (f.path as string).startsWith("//") || (f.path as string).includes("..") || !/^[0-9a-f]{64}$/.test(f.sha256 as string) || !Number.isInteger(f.bytes) || (f.bytes as number) < 0 || (f.bytes as number) > MAX_PACK_FILE) { e.push(`manifest file invalid: ${JSON.stringify(f).slice(0, 80)}`); continue; }
+    if (seen.has(f.path as string)) e.push(`manifest lists ${f.path} twice`);
+    seen.add(f.path as string); total += f.bytes as number;
+  }
+  if (total > MAX_PACK_TOTAL) e.push("manifest: the pack is larger than the page accepts");
   return e;
 }
 

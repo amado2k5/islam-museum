@@ -84,6 +84,15 @@ function feedback(ok: boolean, text: string, extra?: string | Node | null): HTML
   return box;
 }
 /** A single-answer question. `onCommit` runs only after the learner commits an answer. */
+/** Each choice item of the form this page carries, with its answer ids: what an imported draft may name (R6-22). */
+const formOptions = (): Record<string, string[]> => Object.fromEntries(((D.form?.items ?? []) as Any[]).filter((it) => it.kind === "choice").map((it) => [it.id, (it.options ?? []).map((o: Any) => o.id)]));
+/** What the offline manifest must say for this page (R6-23). */
+const packExpect = () => ({ target: D.target, locale_ui: D.lang, lesson_id: D.meta.lesson_id });
+/** A manifest from the cache is checked like a fetched one: a stale or foreign copy is not used (R6-28, in part). */
+async function cachedManifest(): Promise<Any | null> {
+  try { const c = await caches.match(D.packUrl); if (!c) return null; const m = await c.json(); return E.checkManifest(m, packExpect()).length ? null : m; } catch { return null; }
+}
+
 function choiceQ(name: string, prompt: string, options: { id: string; text: string }[], seed: string, onCommit: (sel: string, area: HTMLElement) => void): HTMLElement {
   const order = E.seededOrder(options.map((o) => o.id), seed);
   const fs = h("fieldset", { class: "ls-q" }, h("legend", {}, prompt));
@@ -514,7 +523,7 @@ function initTools(): void {
   $("[data-export-text]", tools)!.addEventListener("click", () => download(`open-islamic-education-studio-${day}.txt`, E.exportText(store, (k) => t("studio.label." + k)), "text/plain"));
   const imp = $<HTMLInputElement>("[data-import]", tools)!;
   const importText = (text: string): void => {
-    const res = E.parseImport(text, [D.meta.lesson_id]);
+    const res = E.parseImport(text, [D.meta.lesson_id], formOptions());
     if (!res.ok) { const p = say(t("studio.msg.importBad"), "error", "import"); p.append(h("ul", {}, ...res.errors.slice(0, 8).map((x) => h("li", {}, x)))); return; }
     store = E.mergeStores(store, res.store); rec = store.records[D.meta.lesson_id] || rec; persist(); say(t("studio.msg.imported"), "ok", "import"); setTimeout(() => location.reload(), 600);
   };
@@ -537,8 +546,8 @@ async function initPack(tools: HTMLElement): Promise<void> {
   const offline = test === "offline" || !navigator.onLine;
   let manifest: E.PackManifest | null = null;
   const fetchManifest = async (): Promise<E.PackManifest | null> => {
-    if (offline) { const c = await caches.match(D.packUrl); return c ? c.json() : null; }
-    try { const r = await fetch(D.packUrl, { cache: "no-store" }); if (!r.ok) return null; const m = await r.json(); return E.checkManifest(m).length ? null : m; } catch { const c = await caches.match(D.packUrl); return c ? c.json() : null; }
+    if (offline) { return cachedManifest(); }
+    try { const r = await fetch(D.packUrl, { cache: "no-store" }); if (!r.ok) return null; const m = await r.json(); return E.checkManifest(m, packExpect()).length ? null : m; } catch { return cachedManifest(); }
   };
   const paint = (): void => {
     const s = E.packState(saved(), manifest?.version || saved()?.version || "");
