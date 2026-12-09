@@ -24,11 +24,12 @@ import DiveFront from "./DiveFront.astro";
 import UniversityFront from "./UniversityFront.astro";
 import { festRegistry, festPath } from "../../../scripts/festivities";
 const { lang, path } = Astro.props as { lang: Lang; path: string };
-// The "Dive in" banner (DiveFront) is switched on only once DIVE's own host answers. DIVE is deployed apart from the
-// website, by its own workflows, and the landing page must not offer a door to an address that is not there yet:
-// set this to true in the change that follows DIVE's first production release
-// (docs/gaming/dive/release-and-deploy.md, section 4). Until then the seven landing pages are unchanged.
-const DIVE_IS_LIVE = false;
+// The "Dive in" banner (DiveFront) is shown only once DIVE's own host answers. DIVE is deployed apart from the
+// website, by its own workflows, and the landing page must not offer a door to an address that is not there
+// (docs/gaming/dive/release-and-deploy.md, sections 4 and 6). Switched on on 9 December 2026 by the founder's word,
+// after DIVE's first production release: https://dive.islam.museum answered that day. To take the banner off the
+// seven landing pages again, set this to false.
+const DIVE_IS_LIVE = true;
 // The "Learn as a university student" banner (UniversityFront), right below the arcade of doors. The open-learning
 // programme is built and deployed apart from the website and has a host of its own, university.islam.museum, which
 // serves a holding page until the programme's first release. The landing page must not send a visitor to a holding
