@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Antioch on the Meander (1211, Kaykhusraw's Rum Seljuks and Nicaea), Ancyra (825, the Abbasid army and the Ankara garrison), Anandpur (1700, Mustafa II's forces and the Anandpur garrison) and Andros (1825, Mahmud II's forces and the Andros garrison).
 - Four event pages from the records' own sides and dates: Anusan (795, the Abbasid and Byzantine armies), Andrassos (960, Byzantium and the Hamdanids), Amritsar (1757, Ahmad Shah Durrani's Afghans and the Sikhs) and Antukyah (1531, the Adal Sultanate and the Ethiopian Empire).
 - Four event pages from the records' own sides and dates: Annual (1921, the Rif tribes under Abd el-Krim and the Spanish army), Aqaba (1917, the Arab Revolt army and the Ottoman garrison), Anzen (838, al-Mu'tasim's Abbasids and Theophilos' Byzantines) and Apamea (998, the Fatimids and the Byzantines).
 - Four event pages from the records' own sides and dates: Akcay (1398, the Karamanid emirate and the Ottomans), Aba (1881, Muhammad Ahmad al-Mahdi and the Egyptian Khedivate), Agueddin (1847, Abd al-Qadir's emirate and the Sharifian Sultanate) and Ain Zara (1911, the Ottoman Libyan forces and the Italian army).
