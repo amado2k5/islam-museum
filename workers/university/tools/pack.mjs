@@ -9,7 +9,7 @@
 // It needs plain Node and git. It writes only to <out dir>, which must not exist yet. It changes nothing in the build.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, writeFileSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { MANIFEST } from "../src/route.js";
@@ -58,6 +58,11 @@ export function releaseIdOf(manifest) {
 
 export function pack(builtDir, outDir, { target, commit, commitDate, dirty }) {
   if (target !== "release" && target !== "preview") throw new Error(`--target must be release or preview, not "${target}"`);
+  // R6-11 (sixth review): the folder packed must itself be a plain folder reached by its own path, not a link or a
+  // junction to one, and no folder above it may be a link either: the files packed are the files named.
+  const root = resolve(builtDir);
+  if (existsSync(root) && (lstatSync(root).isSymbolicLink() || !lstatSync(root).isDirectory())) throw new Error(`${builtDir} is a link or not a folder: a release is packed from a plain folder`);
+  if (existsSync(root) && realpathSync.native(root).toLowerCase() !== root.toLowerCase()) throw new Error(`${builtDir} is reached through a link or junction (it is really ${realpathSync.native(root)})`);
   if (!existsSync(join(builtDir, "index.html"))) throw new Error(`${builtDir} has no index.html: build the site first`);
   if (existsSync(outDir)) throw new Error(`${outDir} already exists: a release is packed into a new folder`);
   const built = JSON.parse(readFileSync(join(builtDir, "release.json"), "utf8"));
