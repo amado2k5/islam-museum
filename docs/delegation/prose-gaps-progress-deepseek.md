@@ -314,3 +314,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-49` (4 event pages).** Colonial and Ottoman campaigns.
 - **9 Dec 2026, packet `deepseek-work-50` (4 event pages).** Early conquests and two later battles.
 - **9 Dec 2026, packet `deepseek-work-51` (4 event pages).** Two modern campaigns and two medieval battles.
+- **9 Dec 2026, packet `deepseek-work-52` (4 event pages).** Early conquest, crusade and two later wars.
