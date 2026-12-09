@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
 import { UNI, parseLesson, checkLesson, lessonFiles } from "./lesson.mjs";
+import { loadNames, applyNames } from "./names.mjs";
 
 const CUR = path.join(UNI, "curriculum");
 const readYaml = (f) => parse(fs.readFileSync(f, "utf8"));
@@ -69,11 +70,17 @@ export function loadCurriculum({ withLessons = true } = {}) {
     c.unlocks = unlocks.get(c.code) || [];
     c.ancestors = closure(c.code, (k) => courses.get(k)?.requires || []);
     c.descendants = closure(c.code, (k) => unlocks.get(k) || []);
-    c.foundationOf = tracks.filter((t) => (t.foundation || []).includes(c.code)).map((t) => t.id);
+    c.foundationOf = tracks.filter((t) => [...(t.foundation || []), ...(t.alongside || [])].includes(c.code)).map((t) => t.id);
     c.usefulFor = tracks.filter((t) => (t.also_useful || []).includes(c.code)).map((t) => t.id);
   }
   const slots = programme.slots.map((s) => ({ ...s, year: semYear.get(s.semester) }));
-  return { programme, tracks, trackSlots: tracksDoc.slots, fiqhStrands: tracksDoc.fiqh_strands, domains, courses, slots, semYear, strandOf };
+  const labs = readYaml(path.join(CUR, "labs.yaml")).labs;
+  const cur = { programme, tracks, trackSlots: tracksDoc.slots, fiqhStrands: tracksDoc.fiqh_strands, domains, labs, courses, slots, semYear, strandOf };
+  // Names in the other interface languages are laid over the curriculum; a missing one falls back to English.
+  const { names, broken } = loadNames(UNI);
+  applyNames(cur, names);
+  cur.names = names; cur.namesBroken = broken;
+  return cur;
 }
 
 /** Honest numbers: what is specified, what is written, what is still missing. */

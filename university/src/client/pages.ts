@@ -76,16 +76,17 @@ const fold = (s: string): string => s.toLowerCase().normalize("NFKD").replace(/[
 export async function initSearch(): Promise<void> {
   const box = $("[data-search]"); if (!box) return;
   const q = $<HTMLInputElement>("[data-q]", box)!, out = $("[data-results]", box)!;
-  let idx: { k: string; u: string; c: string; h: string; a: string; x: string; w?: number; f?: string }[] = [];
+  let idx: { k: string; u: string; c: string; h: string; a: string; x: string; w?: number; f?: string; n?: string }[] = [];
   try { idx = await (await fetch("/assets/data/search.json")).json(); } catch { /* no index */ }
-  for (const e of idx) e.f = fold(`${e.c} ${e.h} ${e.a} ${e.x}`);
+  // A course is also found, and shown, by its name in the page's language.
+  for (const e of idx) { const n = e.k === "c" ? title(cat.courses[e.c]?.t) : ""; e.n = n && n !== e.h && n !== e.a ? n : ""; e.f = fold(`${e.c} ${e.h} ${e.a} ${e.x} ${e.n}`); }
   const kind: Record<string, string> = { c: t("unit.course"), m: t("unit.module"), l: t("unit.lesson"), t: t("nav.glossary") };
   const rank: Record<string, number> = { c: 0, l: 1, m: 2, t: 3 };
   const run = (): void => {
     const words = fold(q.value).split(/\s+/).filter(Boolean);
     if (!words.length) { out.innerHTML = ""; return; }
     const hits = idx.filter((e) => words.every((w) => e.f!.includes(w))).sort((a, b) => (fold(b.h).startsWith(words[0]) ? 1 : 0) - (fold(a.h).startsWith(words[0]) ? 1 : 0) || rank[a.k] - rank[b.k]).slice(0, 60);
-    out.innerHTML = hits.length ? hits.map((e) => `<li><a href="/${e.k === "l" && e.w ? "en" : lang}/${e.u}"><span class="r-k">${esc(kind[e.k])}<br>${e.c}</span><span><b>${esc(e.h)}</b>${e.a ? ` <span class="ar" lang="ar" dir="rtl">${esc(e.a)}</span>` : ""}<small>${esc(e.x)}</small></span></a></li>`).join("") : `<li class="muted">${esc(t("js.noResults"))}</li>`;
+    out.innerHTML = hits.length ? hits.map((e) => `<li><a href="/${e.k === "l" && e.w ? "en" : lang}/${e.u}"><span class="r-k">${esc(kind[e.k])}<br>${e.c}</span><span><b>${esc(e.n || e.h)}</b>${e.a ? ` <span class="ar" lang="ar" dir="rtl">${esc(e.a)}</span>` : ""}<small>${esc(e.x)}</small></span></a></li>`).join("") : `<li class="muted">${esc(t("js.noResults"))}</li>`;
     history.replaceState(null, "", "?q=" + encodeURIComponent(q.value));
   };
   q.addEventListener("input", run);

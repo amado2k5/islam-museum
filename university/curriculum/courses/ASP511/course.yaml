@@ -1,0 +1,286 @@
+id: ASP511
+kind: elective
+track: arabic-literature
+elective_index: 3
+title:
+  en: "Literature and poetry"
+  ar: "الأدب والشعر"
+short:
+  en: "The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries."
+  ar: "المعلّقات وشعراء العصر العباسي والمقامات ونثر الأدب، تُقرأ بالعربية مع شروحها القديمة."
+domain: arabic
+domains: [arabic, history]
+year: 5
+semester: 9
+hours: 80
+requires: [ARB401, ASP410]
+concurrent: []
+description:
+  en: >-
+    This course reads works that every educated reader of Arabic was once expected to know, in Arabic, with the
+    classical commentaries. The first half is poetry. You learn the form of the ode, enough metre to scan a line,
+    and how early verse was transmitted, including the old and the modern debate over its authenticity. You read
+    the ode of Imru' al-Qays in full with al-Zawzani and substantial parts of four other suspended odes. You follow
+    poetry into the Umayyad period with the ode of Ka'b b. Zuhayr, the flytings and the love poets, then to the
+    Abbasid moderns: Abu Tammam and the quarrel he caused, al-Mutanabbi and al-Ma'arri. A module covers al-Andalus
+    and the poetry of devotion. The second half is prose: early oratory and epistles, Ibn al-Muqaffa', al-Jahiz
+    and the anthologists of adab, the maqamas of al-Hamadhani and al-Hariri, and later memoir. A module on the
+    classical critics asks how the canon was made. Throughout you practise the slow, annotated reading that the
+    commentators model, and you compare their readings with those of modern scholars.
+why:
+  en: >-
+    Classical Arabic prose in every discipline quotes this poetry, alludes to these stories and borrows this
+    diction, and the commentaries on scripture cite the old poets as evidence of usage. The translation seminar
+    of ASP512 draws its hardest passages from the genres read here.
+outcomes:
+  - { id: ASP511.O1, level: remember, text: { en: "Recall the major poets, prose writers and critics from the pre-Islamic period to the later centuries, with dates, and the principal collections and commentaries." } }
+  - { id: ASP511.O2, level: understand, text: { en: "Explain the forms, themes and conventions of the classical ode and of the main prose genres, and how they changed over time." } }
+  - { id: ASP511.O3, level: apply, text: { en: "Read classical poetry in Arabic with a commentary, scanning the metre, resolving rare vocabulary and paraphrasing each line." } }
+  - { id: ASP511.O4, level: apply, text: { en: "Read classical literary prose in Arabic, including rhymed prose, and explain its vocabulary, allusions and structure." } }
+  - { id: ASP511.O5, level: analyze, text: { en: "Analyse the structure, imagery and rhetoric of a poem and show how its parts form a whole." } }
+  - { id: ASP511.O6, level: analyze, text: { en: "Compare how classical commentators, modern scholars and translators read the same passage." } }
+  - { id: ASP511.O7, level: evaluate, text: { en: "Evaluate a critical judgment, classical or modern, about a poet or a text against the evidence of the text itself." } }
+  - { id: ASP511.O8, level: create, text: { en: "Produce an annotated reading of a poem and a prose piece with commentary on language, form and meaning." } }
+modules:
+  - n: 1
+    title: { en: "Reading classical poetry: form, metre and transmission", ar: "قراءة الشعر القديم: البناء والوزن والرواية" }
+    summary: { en: "Before reading the poems you learn how they are built and how they reached us. The ode is a sequence of self-contained lines on one metre and one rhyme, moving through a conventional order that Ibn Qutayba described. You learn to scan the commonest metres and to use scansion as a check on vowelling. You study the transmitters, the early collections and the commentaries, and the question, raised by Ibn Sallam and again in the twentieth century, of how much early verse is authentic." }
+    outcomes: [ASP511.O1, ASP511.O2, ASP511.O3]
+    practice_minutes: 60
+    practice: { en: "Scan twenty lines in the four commonest metres and mark the rhyme letter of each; list five early collections with compilers and dates; set out the arguments of the authenticity debate in a table of claim, evidence and reply." }
+    primary_source: { en: "Ibn Qutayba, al-Shi'r wa-l-shu'ara', the passage of the introduction that describes the order of the ode: read in Arabic and outlined." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The ode and its parts", ar: "القصيدة وأقسامها" }, objectives: ["Describe the line, the hemistich, the single rhyme and the opening line", "State Ibn Qutayba's account of the order of the ode", "Name the main themes of classical verse with an example of each"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Metre and rhyme", ar: "العروض والقافية" }, objectives: ["Name the sixteen metres and scan lines in the four commonest", "Identify the rhyme letter and its vowel in ten lines", "Use scansion to choose between two vowellings of a word"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Transmitters, collections and commentaries", ar: "الرواة والمجاميع والشروح" }, objectives: ["Describe how early poetry was transmitted and collected", "Name five early collections with their compilers", "Explain what a classical commentary on a poem does line by line"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "The question of authenticity", ar: "قضية الانتحال" }, objectives: ["Report Ibn Sallam's remarks on forged verse", "State the arguments of Margoliouth and Taha Husayn and the reply of Nasir al-Din al-Asad", "Explain how the idea of oral composition changed the question"] }
+  - n: 2
+    title: { en: "The suspended odes I: Imru' al-Qays and his commentators", ar: "المعلّقات: امرؤ القيس وشُرّاحه" }
+    summary: { en: "The most famous poem in Arabic is read whole. You learn what is reported about the name and number of the suspended odes, then read the ode of Imru' al-Qays line by line with al-Zawzani's commentary: the halt at the abandoned camp, the memories of love, the long night, the horse and the hunt, and the storm that closes the poem. You compare al-Zawzani with al-Tibrizi and set two published English translations beside the Arabic." }
+    outcomes: [ASP511.O3, ASP511.O5, ASP511.O6]
+    practice_minutes: 60
+    practice: { en: "Paraphrase the whole ode in plain Arabic or English, line by line, from al-Zawzani; scan five lines; analyse three similes of the horse into their terms; write 200 words on how the storm scene relates to the opening." }
+    primary_source: { en: "The ode of Imru' al-Qays with al-Zawzani, Sharh al-Mu'allaqat al-sab': read in full in Arabic, with al-Tibrizi's commentary consulted on five lines." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The suspended odes: name, number and poets", ar: "المعلّقات: الاسم والعدد والشعراء" }, objectives: ["Name the seven poets and the three sometimes added", "Report the story of the hanging on the Ka'ba and the doubts about it", "Describe the commentaries of Ibn al-Anbari, al-Zawzani and al-Tibrizi"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The ode of Imru' al-Qays: the camp and the beloved", ar: "معلّقة امرئ القيس: الأطلال والنسيب" }, objectives: ["Read the first half of the ode in Arabic with al-Zawzani", "Paraphrase each line in plain words", "Resolve the rare words from the commentary"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The night, the horse, the hunt and the storm", ar: "الليل والفرس والصيد والسيل" }, objectives: ["Read the second half of the ode in Arabic with al-Zawzani", "Identify the similes of the horse and analyse three", "Describe the closing storm scene and its place in the poem"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Translation workshop: two commentators, two translations", ar: "ورشة الترجمة: شارحان وترجمتان" }, objectives: ["Compare al-Zawzani and al-Tibrizi on five lines", "Compare two published English translations of the same lines", "State what each translator keeps and what each gives up"] }
+  - n: 3
+    title: { en: "The suspended odes II: Tarafa, Zuhayr, Labid, 'Antara", ar: "المعلّقات: طرفة وزهير ولبيد وعنترة" }
+    summary: { en: "Four more odes show the range of the early poets. Tarafa gives the longest description of a camel in the language and a young man's defiant creed. Zuhayr praises two chiefs who paid the blood-money to end a war and closes with maxims. Labid moves from the vanished camp through two animal scenes to the praise of his tribe. 'Antara frames his battles with an address to the woman he loves. You read substantial parts of each with a commentary." }
+    outcomes: [ASP511.O3, ASP511.O5, ASP511.O6]
+    practice_minutes: 60
+    practice: { en: "Paraphrase forty selected lines from the four odes; outline the structure of Labid's ode in sections with line numbers; compare the self-praise of Tarafa and 'Antara in 200 words with lines cited." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Tarafa: the camel and the creed of youth", ar: "طرفة: وصف الناقة ومذهب الفتى" }, objectives: ["Read selected lines in Arabic with a commentary", "Describe the long camel description and its vocabulary", "State the view of life the speaker sets out"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Zuhayr: peace and wisdom", ar: "زهير: الصلح والحكمة" }, objectives: ["Read the praise of the peacemakers and the closing maxims in Arabic", "Explain the occasion of the ode", "Paraphrase six of the wisdom lines"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Labid: the abandoned camp and the tribe", ar: "لبيد: الديار والقبيلة" }, objectives: ["Read the opening and the two animal scenes in Arabic", "Trace the movement from loss to the praise of the tribe", "Summarise Stetkevych's reading of the ode's structure"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "'Antara: love and battle", ar: "عنترة: الحب والحرب" }, objectives: ["Read selected lines in Arabic with a commentary", "Show how the address to the beloved frames the battle scenes", "Compare the self-praise of 'Antara with that of Tarafa"] }
+  - n: 4
+    title: { en: "From the desert to the Umayyad court", ar: "من البادية إلى بلاط بني أمية" }
+    summary: { en: "Not all early verse is the tribal ode. The outlaw poets speak alone, and the elegy has its own conventions. With Islam, Ka'b b. Zuhayr's ode of apology and praise became one of the most commented poems in the language; you read part of it with the commentary of the grammarian Ibn Hisham. Under the Umayyads Jarir and al-Farazdaq traded flytings for decades, and love poetry became a genre of its own in two manners." }
+    outcomes: [ASP511.O2, ASP511.O3, ASP511.O5]
+    practice_minutes: 60
+    practice: { en: "Paraphrase twenty lines of Ka'b's ode and list five points of grammar Ibn Hisham raises; identify boast and taunt in a pair of flyting extracts; compare a short love poem of each manner in 200 words." }
+    primary_source: { en: "The ode of Ka'b b. Zuhayr with Ibn Hisham al-Ansari's commentary: twenty lines read in Arabic, noting what the commentator explains and how." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Outlaw poets and the elegy", ar: "الصعاليك والرثاء" }, objectives: ["Read the opening of the ode attributed to al-Shanfara and note the doubt about its attribution", "Describe the conventions of the elegy in the verse of al-Khansa'", "Contrast the outlaw's voice with that of the tribal ode"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ka'b b. Zuhayr's ode with Ibn Hisham's commentary", ar: "بانت سعاد بشرح ابن هشام" }, objectives: ["Read twenty lines in Arabic with Ibn Hisham's commentary", "Report the occasion of the ode as the sources give it", "Show how a grammarian's commentary differs from a literary one"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The flytings of Jarir and al-Farazdaq", ar: "نقائض جرير والفرزدق" }, objectives: ["Define the flyting and its rule of shared metre and rhyme", "Describe the setting of the contests in Basra", "Identify the boasts and the taunts in one pair of extracts"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Love poetry: the Hijazi and the 'Udhri manner", ar: "الغزل: الحجازي والعذري" }, objectives: ["Distinguish the manner of 'Umar b. Abi Rabi'a from that of Jamil", "Read a short piece of each in Arabic", "Explain how the love prelude became an independent poem"] }
+  - n: 5
+    title: { en: "The Abbasid moderns and the quarrel over Abu Tammam", ar: "المحدَثون في العصر العباسي والخصومة حول أبي تمام" }
+    summary: { en: "In the cities of Iraq poets called the moderns changed the themes and thickened the figures of verse. Abu Tammam pushed the new style furthest, and critics split into his partisans and those of his plainer pupil al-Buhturi. You read his ode on the conquest of Amorium, then al-Amidi's book weighing the two poets, the first sustained work of comparative criticism in Arabic. Abu Tammam's own anthology, the Hamasa, with al-Marzuqi's introduction on the pillar of poetry, shows what the old manner was held to be." }
+    outcomes: [ASP511.O3, ASP511.O5, ASP511.O7]
+    practice_minutes: 60
+    practice: { en: "Paraphrase the Amorium ode and outline its sections; list the arguments of each party as al-Amidi reports them; list al-Marzuqi's seven elements and test three lines of Abu Tammam against them." }
+    primary_source: { en: "Abu Tammam's ode on the conquest of Amorium with al-Tibrizi's commentary, and the opening of al-Amidi, al-Muwazana: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The modern poets", ar: "الشعراء المحدَثون" }, objectives: ["Describe what changed in theme and style with Bashshar and Abu Nuwas", "Explain the new style and its favoured figures", "State how the critics of the time divided over it"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Abu Tammam's ode on Amorium", ar: "بائية أبي تمام في فتح عمورية" }, objectives: ["Read the ode in Arabic with al-Tibrizi's commentary", "Trace its movement from the opening maxim to the praise of the caliph", "Identify the conceits his critics found strained and his admirers found brilliant"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Amidi's Weighing of the two poets", ar: "الموازنة للآمدي" }, objectives: ["Read the opening of the Muwazana in Arabic", "State the arguments of each poet's partisans as al-Amidi reports them", "Evaluate whether his method is as even-handed as he claims"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "The Hamasa and the pillar of poetry", ar: "الحماسة وعمود الشعر" }, objectives: ["Describe Abu Tammam's anthology and its chapters", "List the seven elements of the pillar of poetry in al-Marzuqi's introduction", "Read three short pieces from the chapter of valour"] }
+  - n: 6
+    title: { en: "al-Mutanabbi and al-Ma'arri", ar: "المتنبي والمعرّي" }
+    summary: { en: "No poet has been more quoted, commented or fought over than al-Mutanabbi. You outline his career, read one of his odes to Sayf al-Dawla with al-Wahidi's commentary, and study the book in which al-Qadi al-Jurjani tried to mediate between the poet and his detractors. al-Ma'arri, who admired him, wrote verse under severe self-imposed constraints and a prose epistle that tours the afterlife of the poets. The old debate over al-Ma'arri's beliefs is reported and not decided here." }
+    outcomes: [ASP511.O3, ASP511.O5, ASP511.O7]
+    practice_minutes: 60
+    practice: { en: "Paraphrase the ode on the battle of al-Hadath from al-Wahidi and mark the lines that became proverbs; set out one charge of borrowing against al-Mutanabbi with both lines and judge it; read ten lines of al-Ma'arri and identify the constraint in the rhyme." }
+    primary_source: { en: "al-Mutanabbi's ode on the battle of al-Hadath with al-Wahidi's commentary: read in Arabic, with each line paraphrased and its syntax resolved." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Mutanabbi: life, patrons and reputation", ar: "المتنبي: حياته وممدوحوه ومنزلته" }, objectives: ["Outline his career at the courts of Aleppo, Egypt and Shiraz", "Name the main commentaries on his poems", "Explain why critics wrote books for and against him"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "An ode to Sayf al-Dawla", ar: "قصيدة في سيف الدولة" }, objectives: ["Read the ode in Arabic with al-Wahidi's commentary", "Paraphrase each line and resolve its syntax", "Identify the lines that became proverbs and explain why"] }
+      - { n: 3, kind: seminar, minutes: 75, title: { en: "The mediation of al-Qadi al-Jurjani", ar: "الوساطة بين المتنبي وخصومه" }, objectives: ["State the charges brought against al-Mutanabbi, including borrowing", "State al-Qadi al-Jurjani's method of mediation", "Evaluate one charge against the lines themselves"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "al-Ma'arri: the poet and the writer of epistles", ar: "المعرّي: الشاعر والناثر" }, objectives: ["Describe his two collections of verse and the constraint he set himself in the second", "Describe the Epistle of Forgiveness and its frame", "Report the old debate over his beliefs without deciding it"] }
+  - n: 7
+    title: { en: "al-Andalus, the later centuries and the poetry of devotion", ar: "الأندلس والعصور المتأخرة وشعر المديح" }
+    summary: { en: "Arabic poetry did not end with the Abbasids. In al-Andalus Ibn Zaydun wrote the best-known poem of separation in the language, and a new strophic form, the muwashshah, broke the single rhyme. In Egypt al-Busiri's Mantle Ode in praise of the Prophet became the most recited and most commented poem of the later centuries, and Ibn al-Farid gave Sufi experience the language of love and wine. You read from each and note where scholars have disagreed about them." }
+    outcomes: [ASP511.O2, ASP511.O3, ASP511.O6]
+    practice_minutes: 60
+    practice: { en: "Paraphrase Ibn Zaydun's ode and list its antitheses; draw the rhyme scheme of one muwashshah; outline the ten parts of the Mantle Ode with the opening line number of each; summarise in 150 words how commentators read the symbols of Ibn al-Farid." }
+    primary_source: { en: "Ibn Zaydun's ode in nun and the opening sections of al-Busiri's Mantle Ode: read in Arabic, with rare words resolved from a commentary." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Ibn Zaydun's ode in nun", ar: "نونية ابن زيدون" }, objectives: ["Read the ode in Arabic", "Describe its occasion as the sources give it", "Analyse its antitheses of past union and present separation"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Strophic song: the muwashshah", ar: "الموشّح" }, objectives: ["Describe the form of the muwashshah and its closing verse", "Explain how it departs from the single rhyme", "Read one short example in Arabic"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Busiri's Mantle Ode", ar: "بردة البوصيري" }, objectives: ["Read the opening sections in Arabic", "Outline the ten parts of the poem", "Summarise Stetkevych's account of the praise ode and note that scholars have disputed some of its lines"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Sufi verse: Ibn al-Farid", ar: "الشعر الصوفي: ابن الفارض" }, objectives: ["Describe his two famous odes and their symbols", "Explain how his commentators read the language of love and wine", "Report that his verse was both revered and disputed among scholars"] }
+  - n: 8
+    title: { en: "Early prose: oratory, proverb and epistle", ar: "النثر الأول: الخطابة والأمثال والرسائل" }
+    summary: { en: "Artistic prose begins with the spoken word: speeches in short balanced clauses, and proverbs that carry a story. With the Umayyad chancery it becomes a written craft. 'Abd al-Hamid's epistle to the secretaries sets out what a man of the pen must know. Ibn al-Muqaffa' gave Arabic a clear and supple narrative prose in his version of Kalila wa-Dimna, a book that travelled from Sanskrit through Middle Persian. You read all three kinds and analyse the plain style." }
+    outcomes: [ASP511.O2, ASP511.O4]
+    practice_minutes: 60
+    practice: { en: "Read one speech and mark its balanced clauses; explain ten proverbs with their stories from al-Maydani; list what 'Abd al-Hamid asks of a secretary; compare the sentence structure of a page of Ibn al-Muqaffa' with a page of rhymed prose." }
+    primary_source: { en: "'Abd al-Hamid al-Katib, the epistle to the secretaries, and one chapter of Ibn al-Muqaffa', Kalila wa-Dimna: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Oratory and proverbs", ar: "الخطب والأمثال" }, objectives: ["Describe the features of early oratory: short clauses, balance and rhyme", "Read one speech from al-Bayan wa-l-tabyin in Arabic", "Explain five proverbs with their stories from al-Maydani"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "'Abd al-Hamid's epistle to the secretaries", ar: "رسالة عبد الحميد إلى الكتّاب" }, objectives: ["Read the epistle in Arabic", "List the qualities and learning he asks of a secretary", "Describe the balanced style he is credited with founding"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn al-Muqaffa': Kalila wa-Dimna", ar: "ابن المقفّع: كليلة ودمنة" }, objectives: ["Read one chapter in Arabic", "Describe the frame story and how tales are set within tales", "Describe the book's journey from Sanskrit through Middle Persian into Arabic"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "The plain style analysed", ar: "تحليل الأسلوب المرسل" }, objectives: ["Mark the sentence structure of a page of Ibn al-Muqaffa'", "Compare it with a page of rhymed prose", "State three features that make his prose easy and exact"] }
+  - n: 9
+    title: { en: "Adab: al-Jahiz, Ibn Qutayba and the great anthologies", ar: "الأدب: الجاحظ وابن قتيبة والمجاميع الكبرى" }
+    summary: { en: "Adab came to mean the literary culture a cultivated person should command: verse, anecdote, saying and argument, gathered by topic. Ibn Khaldun names four books as its pillars. You read al-Jahiz's Misers, where the stingy defend themselves with wit, and Ibn Qutayba's introduction to his Springs of Reports, written for the secretary who needs something to say on every occasion. You meet al-Tanukhi's stories of relief after hardship and al-Tawhidi's nights of conversation." }
+    outcomes: [ASP511.O1, ASP511.O4]
+    practice_minutes: 60
+    practice: { en: "Read two further anecdotes from the Misers and annotate their vocabulary; list the ten books of the Springs of Reports; name Ibn Khaldun's four pillars with authors and dates; retell one story of relief in your own words with its chain of narrators noted." }
+    primary_source: { en: "al-Jahiz, Kitab al-Bukhala', two anecdotes, and Ibn Qutayba, 'Uyun al-akhbar, the author's introduction: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "What adab is", ar: "ما الأدب" }, objectives: ["Trace the senses of the word from good conduct to literary culture", "Name the four books Ibn Khaldun calls the pillars of the art", "Describe how an anthology orders verse, anecdote and saying by topic"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Jahiz's Misers", ar: "بخلاء الجاحظ" }, objectives: ["Read two anecdotes in Arabic", "Describe how he lets characters argue their own case", "Identify three features of his digressive style"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn Qutayba's Springs of Reports", ar: "عيون الأخبار لابن قتيبة" }, objectives: ["Read his introduction in Arabic", "State for whom and why he says he compiled the book", "List its ten books by topic"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Anecdote and conversation: al-Tanukhi and al-Tawhidi", ar: "الخبر والمجلس: التنوخي والتوحيدي" }, objectives: ["Describe al-Tanukhi's collection of stories of relief after hardship", "Describe al-Tawhidi's nights of conversation", "Explain how a report with a chain of narrators became a literary form"] }
+  - n: 10
+    title: { en: "The maqama", ar: "المقامة" }
+    summary: { en: "At the end of the fourth century al-Hamadhani invented a short fiction in rhymed prose: a narrator arrives in a town, meets an eloquent stranger who wins money by his tongue, and recognises him as the same rogue as before. A century later al-Hariri wrote fifty such pieces of such verbal brilliance that his book was studied for centuries beside the classics, with al-Sharishi's commentary the fullest. You read both authors and ask why the form was so admired." }
+    outcomes: [ASP511.O4, ASP511.O6]
+    practice_minutes: 60
+    practice: { en: "Outline the plot of three maqamas in five sentences each; mark the rhymed clauses and embedded verse on one page; list the kinds of note al-Sharishi gives on twenty lines; compare two published English versions of one passage." }
+    primary_source: { en: "al-Hamadhani, the maqamas of Baghdad and of the Madira, and one maqama of al-Hariri with al-Sharishi's commentary: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Hamadhani and the invention of the form", ar: "بديع الزمان الهمذاني ونشأة المقامة" }, objectives: ["Describe the form: a narrator, a wandering hero, a scene and a recognition", "Name the narrator and the hero of al-Hamadhani", "Summarise Hameen-Anttila on the origins of the genre"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Two maqamas of al-Hamadhani", ar: "مقامتان للهمذاني" }, objectives: ["Read the two maqamas in Arabic with a commentary", "Outline each plot in five sentences", "Mark the rhymed clauses and the embedded verse"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Hariri with al-Sharishi", ar: "مقامات الحريري بشرح الشريشي" }, objectives: ["Read one maqama of al-Hariri in Arabic with al-Sharishi's commentary", "Name his narrator and his hero", "List the kinds of help the commentary gives: words, proverbs, allusions and grammar"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Why was al-Hariri so admired?", ar: "لماذا عُظِّم الحريري؟" }, objectives: ["Describe the place of his book in later education", "Compare two published English versions of one passage", "Evaluate the modern charge that the form is mere display"] }
+  - n: 11
+    title: { en: "Classical criticism and the making of the canon", ar: "النقد القديم وصناعة المختارات" }
+    summary: { en: "Who decided which poets were great? Ibn Sallam ranked the poets in classes and insisted that judging verse is a craft with its own experts. Ibn Qutayba refused to prefer a poet for being ancient. The Book of Songs wrapped the poems in reports about the poets' lives that readers have used ever since, with caution. You read the two critics' introductions and evaluate one classical ranking against the poems you have read in this course." }
+    outcomes: [ASP511.O1, ASP511.O7]
+    practice_minutes: 60
+    practice: { en: "Summarise the introductions of Ibn Sallam and Ibn Qutayba in 200 words each; list the poets of Ibn Sallam's first class; write 300 words evaluating one classical ranking against poems read in this course, with lines cited." }
+    primary_source: { en: "Ibn Sallam al-Jumahi, Tabaqat fuhul al-shu'ara', the introduction, and Ibn Qutayba, al-Shi'r wa-l-shu'ara', the introduction: read in Arabic." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Ibn Sallam's classes of poets", ar: "طبقات فحول الشعراء لابن سلّام" }, objectives: ["Read his introduction in Arabic", "State his view that judging poetry is a craft known to its experts", "Describe how he ranks the poets in classes"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Qutayba's introduction", ar: "مقدمة الشعر والشعراء" }, objectives: ["Read the introduction in Arabic", "State his refusal to prefer a poet for being ancient", "State his four classes of verse by wording and meaning"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The Book of Songs and the lives of the poets", ar: "كتاب الأغاني وأخبار الشعراء" }, objectives: ["Describe the plan of the Book of Songs", "Explain how reports about a poet frame the reading of his verse", "State two cautions scholars give about using these reports as history"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Who made the canon?", ar: "من صنع المختارات؟" }, objectives: ["Describe how anthologies, commentaries and schooling fixed a list of great poems", "Summarise Ibn Rashiq on the merits of poetry", "Evaluate one classical ranking against the poems read in this course"] }
+  - n: 12
+    title: { en: "Later prose, and an annotated reading", ar: "نثر العصور المتأخرة وقراءة مشروحة" }
+    summary: { en: "Two works show prose in a personal voice. Ibn Hazm of Cordoba wrote on love with analysis, anecdote and his own verse; Usama b. Munqidh set down a long life in a plain style close to speech. You read from both, then do for yourself what the commentators did: establish a poem and a prose piece from named editions and annotate them for words, grammar, metre, allusion, structure and meaning. The review gathers the course." }
+    outcomes: [ASP511.O4, ASP511.O8]
+    practice_minutes: 60
+    practice: { en: "Annotate one further page of Ibn Hazm or Usama; complete the notes on your chosen poem and prose piece and check every quotation against its edition; retrieve from memory the poets, writers and critics of the course with their dates." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Ibn Hazm's Ring of the Dove", ar: "طوق الحمامة لابن حزم" }, objectives: ["Read one chapter in Arabic", "Describe how he joins analysis, anecdote and his own verse", "Identify what is personal in his voice"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Usama b. Munqidh's memoir", ar: "كتاب الاعتبار لأسامة بن منقذ" }, objectives: ["Read two episodes in Arabic", "Describe the plain, near-spoken style of the memoir", "Explain the title's idea of learning from examples"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "An annotated reading of a poem and a prose piece", ar: "قراءة مشروحة لقصيدة وقطعة نثرية" }, objectives: ["Establish and vowel the two texts from named editions", "Write notes on words, grammar, metre and allusion", "Draft the commentary on structure and meaning"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and translation next", ar: "المراجعة ثم الترجمة" }, objectives: ["Recall the poets, prose writers and critics with their dates without notes", "Retrieve the conventions of the ode and of the maqama from memory", "Explain how annotated reading prepares the translation portfolio of ASP512"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Zawzani (d. 486/1093), Sharh al-Mu'allaqat al-sab'.", note: { en: "The standard school commentary on the seven odes. Read in modules 2 and 3." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Khatib al-Tibrizi (d. 502/1109), Sharh al-qasa'id al-'ashr; and Abu Bakr Ibn al-Anbari (d. 328/940), Sharh al-qasa'id al-sab' al-tiwal al-jahiliyyat, ed. 'Abd al-Salam Muhammad Harun (Cairo: Dar al-Ma'arif, 1963).", note: { en: "Two fuller commentaries on the odes, for comparison with al-Zawzani." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Mufaddal al-Dabbi (d. c. 168/784), al-Mufaddaliyyat, ed. Ahmad Muhammad Shakir and 'Abd al-Salam Muhammad Harun (Cairo: Dar al-Ma'arif).", note: { en: "The earliest anthology of odes, used in modules 1 and 4." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "Ibn Hisham al-Ansari (d. 761/1360), Sharh qasidat Banat Su'ad.", note: { en: "A grammarian's commentary on the ode of Ka'b b. Zuhayr. Read in module 4." } }
+  - { id: r5, kind: primary, access: library, cite: "Abu Tammam (d. 231/845), Diwan, with the commentary of al-Tibrizi, ed. Muhammad 'Abduh 'Azzam (Cairo: Dar al-Ma'arif); and his anthology al-Hamasa with al-Marzuqi (d. 421/1030), Sharh Diwan al-Hamasa, ed. Ahmad Amin and 'Abd al-Salam Harun (Cairo, 1951 to 1953).", note: { en: "The poet's own verse and his anthology with its famous introduction. Read in module 5." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Amidi (d. 370/981), al-Muwazana bayna shi'r Abi Tammam wa-l-Buhturi, ed. al-Sayyid Ahmad Saqr (Cairo: Dar al-Ma'arif).", note: { en: "The weighing of the two poets. Read in module 5." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Mutanabbi (d. 354/965), Diwan, with the commentary of al-Wahidi (d. 468/1076), ed. Friedrich Dieterici (Berlin, 1861); and al-Qadi 'Ali b. 'Abd al-'Aziz al-Jurjani (d. 392/1002), al-Wasata bayna al-Mutanabbi wa-khusumihi.", note: { en: "The poet with his best-known commentator and his mediator. Read in module 6." } }
+  - { id: r8, kind: primary, access: library, cite: "Abu al-'Ala' al-Ma'arri (d. 449/1057), Saqt al-zand, and Risalat al-ghufran. English of the latter: The Epistle of Forgiveness, ed. and trans. Geert Jan van Gelder and Gregor Schoeler, 2 vols (New York University Press, 2013 to 2014).", note: { en: "His early verse and his prose epistle. Studied in module 6." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "Ibn Zaydun (d. 463/1071), Diwan; and al-Busiri (d. c. 696/1296), Qasidat al-Burda.", note: { en: "The ode in nun and the Mantle Ode. Read in module 7." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "'Abd al-Hamid al-Katib (d. 132/750), Risala ila al-kuttab; and Ibn al-Muqaffa' (d. c. 139/756), Kalila wa-Dimna.", note: { en: "The founding texts of written prose. Read in module 8." } }
+  - { id: r11, kind: primary, access: library, cite: "al-Jahiz (d. 255/869), Kitab al-Bukhala', ed. Taha al-Hajiri (Cairo: Dar al-Ma'arif). English: The Book of Misers, trans. R. B. Serjeant (Reading: Garnet, 1997).", note: { en: "Anecdotes of the stingy and their defences. Read in module 9." } }
+  - { id: r12, kind: primary, access: library, cite: "Ibn Qutayba (d. 276/889), al-Shi'r wa-l-shu'ara', ed. Ahmad Muhammad Shakir; and 'Uyun al-akhbar.", note: { en: "His book on poets and his anthology of adab. Read in modules 1, 9 and 11." } }
+  - { id: r13, kind: primary, access: public-domain, cite: "Badi' al-Zaman al-Hamadhani (d. 398/1008), Maqamat, with the commentary of Muhammad 'Abduh (Beirut, 1889). English: The Maqamat of Badi' al-Zaman al-Hamadhani, trans. W. J. Prendergast (Madras, 1915).", note: { en: "The first maqamas. Two are read in module 10." } }
+  - { id: r14, kind: primary, access: public-domain, cite: "al-Hariri (d. 516/1122), Maqamat, with al-Sharishi (d. 619/1222), Sharh Maqamat al-Hariri. English: The Assemblies of al-Hariri, trans. Thomas Chenery and F. Steingass, 2 vols (London, 1867 and 1898).", note: { en: "The classic of the genre with its fullest commentary. Read in module 10." } }
+  - { id: r15, kind: primary, access: library, cite: "Ibn Sallam al-Jumahi (d. 231/846), Tabaqat fuhul al-shu'ara', ed. Mahmud Muhammad Shakir (Cairo).", note: { en: "The earliest surviving work of poetic criticism. Read in modules 1 and 11." } }
+  - { id: r16, kind: primary, access: library, cite: "Ibn Hazm (d. 456/1064), Tawq al-hamama; and Usama b. Munqidh (d. 584/1188), Kitab al-I'tibar. English of the latter: An Arab-Syrian Gentleman and Warrior in the Period of the Crusades, trans. Philip K. Hitti (Columbia University Press, 1929).", note: { en: "Two works of personal prose. Read in module 12." } }
+  - { id: r17, kind: reference, access: purchase, cite: "Geert Jan van Gelder (ed. and trans.), Classical Arabic Literature: A Library of Arabic Literature Anthology (New York University Press, 2013).", note: { en: "A wide anthology in reliable English, as an aid to the Arabic." } }
+  - { id: r18, kind: secondary, access: library, cite: "A. J. Arberry, The Seven Odes: The First Chapter in Arabic Literature (London: Allen and Unwin, 1957).", note: { en: "Translations of the odes with a history of their reception in Europe." } }
+  - { id: r19, kind: secondary, access: library, cite: "Suzanne Pinckney Stetkevych, The Mute Immortals Speak: Pre-Islamic Poetry and the Poetics of Ritual (Cornell University Press, 1993); and The Mantle Odes: Arabic Praise Poems to the Prophet Muhammad (Indiana University Press, 2010).", note: { en: "Structural readings of the early ode and of the praise odes. Read for modules 3 and 7." } }
+  - { id: r20, kind: secondary, access: library, cite: "Roger Allen, The Arabic Literary Heritage: The Development of its Genres and Criticism (Cambridge University Press, 1998).", note: { en: "A survey by genre, for orientation throughout the course." } }
+  - { id: r21, kind: secondary, access: library, cite: "Jaakko Hameen-Anttila, Maqama: A History of a Genre (Wiesbaden: Harrassowitz, 2002).", note: { en: "The standard history of the maqama. Read for module 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Taha Husayn, Fi al-shi'r al-jahili (Cairo, 1926); and Nasir al-Din al-Asad, Masadir al-shi'r al-jahili wa-qimatuha al-tarikhiyya (Cairo: Dar al-Ma'arif, 1956).", note: { en: "The challenge to the authenticity of early verse and the fullest reply. Read for module 1." } }
+terms:
+  - { term: shi'r, ar: الشعر, gloss: { en: "Poetry: metrical, rhymed speech." } }
+  - { term: qasida, ar: القصيدة, gloss: { en: "An ode on one metre and one rhyme." } }
+  - { term: bayt, ar: البيت, gloss: { en: "A line of verse in two halves." } }
+  - { term: misra', ar: المصراع, gloss: { en: "A hemistich, one half of a line." } }
+  - { term: matla', ar: المطلع, gloss: { en: "The opening line of an ode." } }
+  - { term: qafiya, ar: القافية, gloss: { en: "The rhyme at the end of each line." } }
+  - { term: rawiyy, ar: الرَّوِيّ, gloss: { en: "The rhyme letter on which the ode is built." } }
+  - { term: bahr, ar: البحر, gloss: { en: "A metre, one of sixteen in the classical system." } }
+  - { term: "'arud", ar: العروض, gloss: { en: "The science of metre, founded by al-Khalil." } }
+  - { term: taf'ila, ar: التفعيلة, gloss: { en: "A metrical foot, the unit of scansion." } }
+  - { term: nasib, ar: النسيب, gloss: { en: "The amatory prelude of an ode." } }
+  - { term: atlal, ar: الأطلال, gloss: { en: "The traces of an abandoned camp, where the ode opens." } }
+  - { term: rahil, ar: الرحيل, gloss: { en: "The journey section of an ode, with its mount described." } }
+  - { term: madih, ar: المديح, gloss: { en: "Praise poetry addressed to a patron or tribe." } }
+  - { term: fakhr, ar: الفخر, gloss: { en: "Boasting of oneself or one's tribe." } }
+  - { term: hija', ar: الهجاء, gloss: { en: "Satire and invective in verse." } }
+  - { term: ritha', ar: الرثاء, gloss: { en: "Elegy for the dead." } }
+  - { term: ghazal, ar: الغزل, gloss: { en: "Love poetry as an independent genre." } }
+  - { term: wasf, ar: الوصف, gloss: { en: "Description, of an animal, a scene or an object." } }
+  - { term: mu'allaqat, ar: المعلّقات, gloss: { en: "The suspended odes, seven or ten famous early poems." } }
+  - { term: rawiya, ar: الراوية, gloss: { en: "A transmitter who memorised and recited a poet's verse." } }
+  - { term: diwan, ar: الديوان, gloss: { en: "The collected poems of a poet." } }
+  - { term: intihal, ar: الانتحال, gloss: { en: "False attribution of verse to an earlier poet." } }
+  - { term: sa'alik, ar: الصعاليك, gloss: { en: "The outlaw poets who lived outside the tribe." } }
+  - { term: naqa'id, ar: النقائض, gloss: { en: "Flytings: paired poems of boast and insult on one metre and rhyme." } }
+  - { term: muhdath, ar: المحدَث, gloss: { en: "A modern poet of the Abbasid period, as opposed to the ancients." } }
+  - { term: badi', ar: البديع, gloss: { en: "The new, figure-rich style of the Abbasid moderns." } }
+  - { term: "'amud al-shi'r", ar: عمود الشعر, gloss: { en: "The pillar of poetry: the norms of the old manner." } }
+  - { term: muwashshah, ar: الموشّح, gloss: { en: "A strophic poem with changing rhymes, from al-Andalus." } }
+  - { term: madih nabawi, ar: المديح النبوي, gloss: { en: "Poetry in praise of the Prophet." } }
+  - { term: adab, ar: الأدب, gloss: { en: "Literary culture; also good conduct and training." } }
+  - { term: khutba, ar: الخطبة, gloss: { en: "A speech or oration." } }
+  - { term: mathal, ar: المَثَل, gloss: { en: "A proverb, often with a story behind it." } }
+  - { term: risala, ar: الرسالة, gloss: { en: "An epistle, official or literary." } }
+  - { term: katib, ar: الكاتب, gloss: { en: "A secretary of the chancery, master of prose style." } }
+  - { term: maqama, ar: المقامة, gloss: { en: "A short fiction in rhymed prose with a narrator and a roguish hero." } }
+  - { term: saj', ar: السجع, gloss: { en: "Rhymed prose, with clauses ending on the same letter." } }
+  - { term: khabar, ar: الخبر, gloss: { en: "A report or anecdote, often with its chain of narrators." } }
+  - { term: gharib, ar: الغريب, gloss: { en: "Rare vocabulary that needs explanation." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary that explains a text line by line." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on poets, works and terms and closes with practice in paraphrase, scansion or annotation, with model answers for self-correction. Every module ends with a practice set. A notebook of memorised lines and their explanations grows through the course. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "An annotated reading of a poem and a prose piece" }
+    minutes: 300
+    brief: { en: "Choose from the course list one poem or section of twenty-five to thirty-five lines and one prose piece of about four hundred words, each from a named edition. Present each text fully vowelled. For the poem: name the metre and scan three lines, identify the rhyme, annotate rare words from a classical commentary and a dictionary, note points of grammar with references, paraphrase each line, and write 600 words on its structure, imagery and rhetoric, comparing a classical commentator with one modern scholar on at least one passage. For the prose: annotate vocabulary, allusions, proverbs and embedded verse, mark any rhymed clauses, and write 400 words on its form and voice. Add your own English translation of ten lines of the poem and one paragraph of the prose, with a note on two choices you made. Give the edition and page for every quotation." }
+    rubric:
+      - { criterion: "Accuracy of reading", levels: ["Vowelling and paraphrase show the text is not understood", "The general sense is right; hard lines are guessed", "Vowelling, scansion and paraphrase are accurate throughout", "Difficult lines are resolved with reasons, and a place where the commentators differ is noted"] }
+      - { criterion: "Annotation from the sources", levels: ["Notes are few or unsourced", "Notes rely on a translation alone", "Words, grammar and allusions are annotated from a commentary and a dictionary", "Notes are selective and exact, each with its source, and correct an error in a published version where one is found"] }
+      - { criterion: "Analysis of form and meaning", levels: ["The texts are summarised only", "Features are listed without showing their work", "Structure, imagery and rhetoric are analysed and related to the whole", "The analysis sets a classical and a modern reading against each other and judges between them from the text"] }
+      - { criterion: "Translation and presentation", levels: ["The translation misrepresents the text", "The translation is accurate in sense but ignores form", "The translation is accurate and readable, with choices explained", "The translation conveys something of the form, and every quotation carries its edition and page"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of poets, writers, critics, works and terms; reading of unseen lines of classical verse and a passage of literary prose, with scansion, paraphrase and annotation; and a short evaluative essay on one critical judgment, classical or modern, tested against a text read in the course. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: ASP511.O1, weight: 10, demand: remember }
+      - { outcome: ASP511.O2, weight: 10, demand: understand }
+      - { outcome: ASP511.O3, weight: 20, demand: apply }
+      - { outcome: ASP511.O4, weight: 20, demand: apply }
+      - { outcome: ASP511.O5, weight: 15, demand: analyze }
+      - { outcome: ASP511.O6, weight: 10, demand: analyze }
+      - { outcome: ASP511.O7, weight: 10, demand: evaluate }
+      - { outcome: ASP511.O8, weight: 5, demand: create }
+labs: [translation-workshop, rhetoric-annotation]
+scope_notes:
+  en: >-
+    This course is a selection, not a full history of Arabic literature, and it does not teach the composition of
+    verse. Its work feeds the track's reading and translation portfolio; it is not a certificate of proficiency.
+    Early and court poetry includes boasting, satire, wine and love; these are studied as literature and as
+    evidence of the language, not as models of conduct. Religious questions raised by some authors, such as the
+    debate over al-Ma'arri's beliefs or over lines of devotional and Sufi verse, are reported with the positions of
+    scholars and left to the theology courses. No legal ruling on poetry or song is given.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

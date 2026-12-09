@@ -25,9 +25,9 @@ description:
     of Muslims, and a concept map of the disciplines that you draw and defend yourself.
 why:
   en: >-
-    Every later course assumes this map. Hadith I, Fiqh I and the Qur'an courses name it as a prerequisite because
-    they start where it stops: with a reader who can tell a verse from a report from an opinion, and who knows
-    where each discipline sits.
+    Several later courses start where this one stops: with a reader who can tell a verse from a report from an
+    opinion, and who knows where each discipline sits. The courses that name it as a prerequisite rely on that,
+    and the explorer shows which they are; the Qur'an reading course runs alongside it rather than after it.
 outcomes:
   - { id: ISL101.O1, level: understand, text: { en: "Define and distinguish the core terms of the field (islam, iman, ihsan, din, sharia, fiqh, sunna, hadith, umma and their neighbours) and use each one accurately in a sentence of your own." } }
   - { id: ISL101.O2, level: analyze, text: { en: "Identify the source type of a given passage (Qur'an, hadith, commentary, legal opinion, historical report, modern analysis) and state what that type does and does not establish." } }
@@ -76,7 +76,7 @@ modules:
     title: { en: "Kinds of sources, kinds of claims", ar: "أنواع المصادر وأنواع الدعاوى" }
     summary: { en: "The central skill of the course. Six kinds of text meet a student constantly: scripture, report, commentary, legal opinion, historical narrative and modern analysis. You learn the marks of each, what each can and cannot establish, and how to say exactly what a sentence in front of you is." }
     outcomes: [ISL101.O2, ISL101.O7]
-    practice_minutes: 90
+    practice_minutes: 80
     practice: { en: "A source-sorting set of twenty short passages to classify by type with a one-line reason each, then a transfer set in which one topic is shown through four different kinds of text." }
     primary_source: { en: "One verse, one report, one passage of commentary and one legal opinion on a single subject, set side by side with their references, to be labelled and described." }
     lessons:
@@ -185,7 +185,7 @@ readings:
   - { id: r9, kind: secondary, access: library, cite: "Marshall G. S. Hodgson, The Venture of Islam: Conscience and History in a World Civilization, 3 vols (University of Chicago Press, 1974).", note: { en: "The source of the terms Islamicate and of much of the periodisation discussed in module 9. A demanding read; consult the introductions." } }
   - { id: r10, kind: secondary, access: library, cite: "Tim Winter (ed.), The Cambridge Companion to Classical Islamic Theology (Cambridge University Press, 2008).", note: { en: "Chapters by specialists on the theological schools and topics. Further reading for module 7." } }
   - { id: r11, kind: secondary, access: library, cite: "George Makdisi, The Rise of Colleges: Institutions of Learning in Islam and the West (Edinburgh University Press, 1981).", note: { en: "The standard study of the madrasa, the endowment and the licence. Further reading for module 10." } }
-  - { id: r12, kind: reference, access: public-domain, cite: "The Encyclopaedia of Islam, first edition, ed. M. Th. Houtsma and others, 4 vols and supplement (Leiden: Brill, 1913 to 1936).", note: { en: "Old and in places superseded, but in the public domain. Use it for names and dates and check its judgments against later work." } }
+  - { id: r12, kind: reference, access: library, cite: "The Encyclopaedia of Islam, first edition, ed. M. Th. Houtsma and others, 4 vols and supplement (Leiden: Brill, 1913 to 1936).", note: { en: "Old and in places superseded: historical scholarship, not a current authority. Its copyright status differs by article, author and country, so do not assume it is free to reuse; read it where your library or a lawful scan offers it. Use it for names and dates and check its judgments against later work." } }
 terms:
   - { term: islam, ar: الإسلام, gloss: { en: "Submission to God; the name of the religion; in the hadith of Jibril, the outward practices." } }
   - { term: iman, ar: الإيمان, gloss: { en: "Faith; in the hadith of Jibril, the six articles of belief." } }
@@ -199,21 +199,21 @@ terms:
   - { term: hadith, ar: الحديث, gloss: { en: "A report that transmits a saying, act or approval, made of a chain and a text." } }
   - { term: isnad, ar: الإسناد, gloss: { en: "The chain of narrators through whom a report reached its compiler." } }
   - { term: matn, ar: المتن, gloss: { en: "The text of a report, the thing reported; also the base text of a primer." } }
-  - { term: sharia, ar: الشريعة, gloss: { en: "The revealed law and way as God intends it." } }
+  - { term: sharia, ar: الشريعة, gloss: { en: "In the usage of theologians and jurists, the revealed law and way as God intends it; a working definition, used differently in other contexts." } }
   - { term: fiqh, ar: الفقه, gloss: { en: "The human understanding of the sharia; jurisprudence." } }
   - { term: usul al-fiqh, ar: أصول الفقه, gloss: { en: "The theory of the sources of law and of how rulings are derived from them." } }
   - { term: madhhab, ar: المذهب, gloss: { en: "A school of law: a method, its founder's doctrine and the tradition built on it." } }
   - { term: fatwa, ar: الفتوى, gloss: { en: "A qualified jurist's non-binding answer to a particular question." } }
-  - { term: ijma', ar: الإجماع, gloss: { en: "Consensus of the qualified scholars of a generation on a ruling." } }
+  - { term: ijma', ar: الإجماع, gloss: { en: "In the usual definition of the legal theorists, the agreement of the qualified scholars of one generation on a ruling; who counts and how it is known are themselves debated." } }
   - { term: qiyas, ar: القياس, gloss: { en: "Analogy: extending a ruling to a new case that shares its effective cause." } }
   - { term: tafsir, ar: التفسير, gloss: { en: "Commentary on the Qur'an; the discipline of explaining its meanings." } }
   - { term: aqida, ar: العقيدة, gloss: { en: "Creed: what is to be believed, stated in order." } }
   - { term: kalam, ar: علم الكلام, gloss: { en: "Rational theology: the defence and exposition of creed by argument." } }
   - { term: tasawwuf, ar: التصوف, gloss: { en: "Sufism: the discipline and tradition of spiritual training." } }
   - { term: adab, ar: الأدب, gloss: { en: "Right conduct and refinement; also literature." } }
-  - { term: ijaza, ar: الإجازة, gloss: { en: "A licence from a teacher to transmit a text or teach a subject." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "A teacher's permission to transmit a text, or in some periods to teach a subject; its forms and weight varied by time and field." } }
   - { term: madrasa, ar: المدرسة, gloss: { en: "A college, usually endowed, for the teaching of law and the related sciences." } }
-  - { term: waqf, ar: الوقف, gloss: { en: "An endowment: property set aside in perpetuity for a charitable purpose." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "An endowment: property whose use or income is dedicated to a purpose, usually charitable; the schools differ on whether it must be perpetual and on what may be endowed." } }
   - { term: umma, ar: الأمة, gloss: { en: "The community of Muslims as a whole." } }
   - { term: hijra, ar: الهجرة, gloss: { en: "The emigration from Makka to Madina in 622, from which the calendar is counted." } }
 assessment:

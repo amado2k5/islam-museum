@@ -1,0 +1,286 @@
+id: ASP410
+kind: elective
+track: arabic-literature
+elective_index: 1
+title:
+  en: "Advanced grammar"
+  ar: "النحو المتقدم"
+short:
+  en: "The hard chapters of the Alfiyya with its commentaries, and Ibn Hisham's Mughni al-labib, for a reader who must justify every parsing."
+  ar: "عويص أبواب الألفية بشروحها، ومغني اللبيب لابن هشام، لقارئ يعلّل كل إعراب."
+domain: arabic
+domains: [arabic]
+year: 4
+semester: 8
+hours: 80
+requires: [ARB401]
+concurrent: []
+description:
+  en: >-
+    ARB401 kept the Alfiyya and Ibn 'Aqil at hand as a reference while reading primary sources. This course makes
+    the grammatical tradition itself the object of study. You work through the difficult chapters of Ibn Malik's
+    Alfiyya with three commentaries side by side: Ibn 'Aqil for the plain sense, Ibn Hisham's Awdah al-masalik for
+    order and precision, and al-Ushmuni with al-Sabban's gloss for the debates. You learn how grammarians argue:
+    what counts as evidence, how analogy works, and how the Basran and Kufan schools differ, from Ibn al-Anbari's
+    Insaf and al-Suyuti's Iqtirah. A module on morphology covers the closing chapters of the poem. The last third
+    of the course reads Ibn Hisham's Mughni al-labib: its treatment of the particles, of sentences and their place
+    in the parsing, of the attachment of adverbs and prepositional phrases, and of the errors parsers fall into
+    when they follow form and forget meaning. Throughout you parse real classical prose and verse and learn to
+    handle the evidence verses the commentaries quote. By the end you can give a full, justified parsing of an
+    unseen passage and name the disagreement behind a disputed analysis.
+why:
+  en: >-
+    The rhetoric of ASP510 analyses word order, ellipsis and the joining of sentences, and the literature of ASP511
+    is full of constructions the introductory grammars never reach. Both, and the translation seminar after them,
+    need a reader who can parse with confidence and give the reason for every decision.
+outcomes:
+  - { id: ASP410.O1, level: remember, text: { en: "Recall the principal grammarians and their works with death dates, and the plan of the Alfiyya and of Mughni al-labib." } }
+  - { id: ASP410.O2, level: understand, text: { en: "Explain the kinds of evidence the grammarians accept and the main differences of method between the Basran and Kufan schools." } }
+  - { id: ASP410.O3, level: apply, text: { en: "Parse sentences containing advanced constructions, such as conflict in government, occupation, suspension and the governing nominals, giving a rule for each decision." } }
+  - { id: ASP410.O4, level: apply, text: { en: "Read a passage of a grammatical commentary in Arabic and state the rule, its conditions, its evidence and any objection raised." } }
+  - { id: ASP410.O5, level: apply, text: { en: "Analyse the form of a word on the morphological scale and explain its diminutive, relative adjective, weakening or assimilation." } }
+  - { id: ASP410.O6, level: analyze, text: { en: "Analyse the function of a particle in context using Ibn Hisham's categories and determine whether a sentence has a place in the parsing." } }
+  - { id: ASP410.O7, level: analyze, text: { en: "Analyse a poetic evidence verse: its point of evidence, its parsing and what the grammarians dispute in it." } }
+  - { id: ASP410.O8, level: evaluate, text: { en: "Evaluate competing parsings of a disputed construction by the criteria the grammarians themselves use, attributing each to its holders." } }
+  - { id: ASP410.O9, level: create, text: { en: "Produce a fully justified parsing and grammatical commentary of an unseen passage of classical Arabic." } }
+modules:
+  - n: 1
+    title: { en: "The grammatical tradition, its schools and its evidence", ar: "التراث النحوي ومدارسه وأدلته" }
+    summary: { en: "Grammar is an argued science with a history. You survey the tradition from Sibawayh's Book through the Basran and Kufan schools to Ibn Malik, Ibn Hisham and the glossators, and learn its genres of base text, commentary and gloss. You study the grammarians' evidence as al-Suyuti sets it out: transmitted usage, analogy, consensus and the presumption of continuity. You read one question from Ibn al-Anbari's book on the disagreements of the two schools, and begin the craft of working with evidence verses." }
+    outcomes: [ASP410.O1, ASP410.O2, ASP410.O7]
+    practice_minutes: 60
+    practice: { en: "Draw a timeline of twelve grammarians with one work each; summarise one question of the Insaf as positions, evidence and verdict; find the point of evidence in five verses quoted by Ibn 'Aqil and parse each verse fully." }
+    primary_source: { en: "Abu al-Barakat Ibn al-Anbari, al-Insaf fi masa'il al-khilaf, one question: read in Arabic, setting out the Kufan position, the Basran position, the evidence of each and the author's reply." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From Sibawayh to the commentators", ar: "من سيبويه إلى الشُّرّاح" }, objectives: ["Name ten grammarians with their death dates and chief works", "Distinguish a base text, a commentary and a gloss", "Place the Alfiyya and Mughni al-labib in the tradition"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The grammarians' evidence", ar: "أدلة النحو" }, objectives: ["Define transmitted usage, analogy, consensus and presumption of continuity as al-Suyuti presents them", "State whose speech the grammarians accept as evidence and up to what period", "Explain the debate over citing hadith as grammatical evidence, naming Ibn Malik and his critics"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "A question from the Insaf", ar: "مسألة من كتاب الإنصاف" }, objectives: ["Read one question in Arabic", "State the Basran and Kufan positions and the evidence of each", "State the author's verdict and his reply to the other side"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Working with evidence verses", ar: "التعامل مع الشواهد الشعرية" }, objectives: ["Identify the point of evidence in five verses quoted by Ibn 'Aqil", "Parse each of the five verses fully", "Look up one verse in Khizanat al-adab and report what is disputed about it"] }
+  - n: 2
+    title: { en: "Reading the Alfiyya with its commentaries", ar: "قراءة الألفية بشروحها" }
+    summary: { en: "The Alfiyya packs a rule and its conditions into a line of verse, and each commentary unpacks it differently. You study the poem's plan and its source in the author's longer poem, then read one passage, on beginning a sentence with an indefinite noun, in three commentaries at once. Ibn Malik's lines give a handful of cases; Ibn 'Aqil lists two dozen; Ibn Hisham reduces them to a principle. You learn how a gloss such as al-Sabban's works, and you parse the lines themselves." }
+    outcomes: [ASP410.O1, ASP410.O4, ASP410.O7]
+    practice_minutes: 60
+    practice: { en: "Tabulate what Ibn 'Aqil, Ibn Hisham and al-Ushmuni each add to the lines on beginning with an indefinite; parse three lines of the Alfiyya and restate each as a prose rule; follow one objection and its reply through al-Ushmuni and al-Sabban." }
+    primary_source: { en: "Ibn Malik, al-Alfiyya, the lines on beginning with an indefinite, with Sharh Ibn 'Aqil, Awdah al-masalik and Sharh al-Ushmuni: read in Arabic and compared line by line." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Alfiyya: plan, language and sources", ar: "الألفية: خطتها ولغتها ومصادرها" }, objectives: ["Describe the plan of the Alfiyya from speech and its parts to assimilation", "Explain how the verse compresses a rule and its conditions", "Name its source in the author's longer poem and three of its commentaries"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "One passage, three commentaries", ar: "موضع واحد وثلاثة شروح" }, objectives: ["Read the lines on beginning with an indefinite in Arabic with the three commentaries", "List what each commentator adds to the lines", "State the general principle behind the listed cases"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "How a gloss works: al-Sabban on al-Ushmuni", ar: "كيف تعمل الحاشية: الصبّان على الأشموني" }, objectives: ["Identify the kinds of note a gloss makes: explanation, objection and reply", "Follow one objection and reply through commentary and gloss", "Explain the formulas the glossators use to introduce and answer an objection"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Parsing the lines themselves", ar: "إعراب أبيات الألفية" }, objectives: ["Parse three lines of the Alfiyya fully", "Restore the ellipses and inversions the metre forces", "Restate each line as a prose rule with its conditions"] }
+  - n: 3
+    title: { en: "Governors in competition: conflict, occupation, suspension", ar: "التنازع والاشتغال والتعليق والإلغاء" }
+    summary: { en: "Three chapters test whether a reader really understands government. In conflict, two verbs seek one noun, and the schools differ over which governs it. In occupation, a verb is kept from a preceding noun by a pronoun, and the noun takes one of five rulings. With verbs of the heart, government may be suspended in form while kept in place, or cancelled altogether. You learn each chapter from the Alfiyya with its commentaries and parse examples from prose and verse on each view." }
+    outcomes: [ASP410.O3, ASP410.O8]
+    practice_minutes: 60
+    practice: { en: "Parse eight sentences of conflict on the Basran and then on the Kufan choice; assign the ruling to twelve examples of occupation with the reason; decide for ten sentences with verbs of the heart whether government is kept, suspended or cancelled." }
+    primary_source: { en: "Ibn Malik, al-Alfiyya, the chapter on conflict in government, with Sharh Ibn 'Aqil and Awdah al-masalik: read in Arabic, stating each school's choice and its reason." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Conflict in government", ar: "التنازع في العمل" }, objectives: ["Define conflict in government and its conditions", "State the Basran and Kufan choices of governor with the reason of each", "Parse six sentences on each view, supplying the pronoun where it is required"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Occupation of the governor", ar: "اشتغال العامل عن المعمول" }, objectives: ["Define occupation and name its three elements", "State the five rulings on the preceding noun with the condition of each", "Parse eight examples and give the ruling that applies"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Suspension and cancellation", ar: "التعليق والإلغاء" }, objectives: ["Distinguish suspension from cancellation with verbs of the heart", "List the particles that suspend the verb", "Explain why suspension keeps the place while cancellation removes the government"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Parsing studio: competing governors", ar: "مختبر الإعراب: تزاحم العوامل" }, objectives: ["Parse ten sentences from classical prose and verse that involve these three chapters", "Record the rule behind each decision", "Give the alternative parsing where the schools differ"] }
+  - n: 4
+    title: { en: "The cancellers of the nominal sentence in depth", ar: "النواسخ: مسائل دقيقة" }
+    summary: { en: "The words that enter on subject and predicate were learned early; their fine points were not. You study kana as complete, incomplete and redundant, and the places where it is deleted; the particles that govern like laysa and the conditions on which the Hijazi usage depends; the verbs of approximation; the places where the hamza of inna must be broken or opened; the lightened particles; and la that negates the genus, with the five parsings of a famous formula." }
+    outcomes: [ASP410.O3, ASP410.O4]
+    practice_minutes: 60
+    practice: { en: "Classify kana in fifteen examples as complete, incomplete or redundant; decide the vowel of the hamza of inna in twenty sentences with the reason; parse the formula of la hawla in its five permitted forms and name the weakest." }
+    primary_source: { en: "Ibn Hisham, Awdah al-masalik, the section on breaking and opening the hamza of inna: read in Arabic, listing the places of each and the cases where both are allowed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "kana and its sisters: the fine points", ar: "كان وأخواتها: دقائق" }, objectives: ["Distinguish complete, incomplete and redundant kana", "State the cases in which kana is deleted with or without its noun", "State the conditions for dropping the nun of its jussive"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The particles likened to laysa and the verbs of approximation", ar: "المشبّهات بليس وأفعال المقاربة" }, objectives: ["State the conditions for ma to govern in the Hijazi usage and the Tamimi alternative", "State the rulings of la, lata and in when they govern like laysa", "Classify the verbs of approximation, hope and beginning and the form of their predicate"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Breaking and opening the hamza of inna", ar: "كسر همزة إنّ وفتحها" }, objectives: ["Read the section of Awdah al-masalik in Arabic", "List the places where each vowel is required and where both are allowed", "Apply the test of replacing the clause with a verbal noun"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "The lightened particles and la of generic negation", ar: "المخفّفات ولا النافية للجنس" }, objectives: ["State what changes when inna, anna and ka'anna are lightened", "State the conditions for la to govern as negator of the genus", "Parse the five permitted forms of the formula of la hawla"] }
+  - n: 5
+    title: { en: "The accusatives: fine points of the objects, the state, specification and exception", ar: "المنصوبات: دقائق المفاعيل والحال والتمييز والاستثناء" }
+    summary: { en: "The accusatives fill half of any page of Arabic, and the commentaries treat them with great care. You study what may stand in for the verbal noun as absolute object, the conditions of the object of reason, and the object of accompaniment; the full system of exception; the state, with its possessor, its kinds and the link of a circumstantial sentence; and specification, with the counted noun after numbers and the two kinds of kam." }
+    outcomes: [ASP410.O3]
+    practice_minutes: 60
+    practice: { en: "Parse twenty sentences drawn from classical prose with every accusative named and justified; give the ruling of the excepted noun in twelve examples; decide for ten circumstantial sentences whether the waw is required, permitted or barred." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The absolute object, the object of reason and the object of accompaniment", ar: "المفعول المطلق والمفعول له والمفعول معه" }, objectives: ["List what stands in place of the verbal noun as absolute object", "State the conditions for the object of reason to take the accusative", "State when the accusative of accompaniment is required, preferred or excluded"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Exception", ar: "الاستثناء" }, objectives: ["State the rulings of the excepted noun after illa in complete affirmative, complete negative and incomplete speech", "Distinguish connected from disconnected exception", "State the rulings of ghayr, siwa, khala, 'ada and hasha"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The circumstantial accusative", ar: "الحال" }, objectives: ["State the conditions under which the possessor of the state may be indefinite", "Distinguish a transient state from a fixed one and a founding state from an emphasising one", "State the rules for linking a circumstantial sentence by waw, by pronoun or by both"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Specification, the counted noun and kam", ar: "التمييز وتمييز العدد وكم" }, objectives: ["Distinguish specification of a single term from specification of a relation", "State the case and number of the counted noun for each range of numbers", "Distinguish interrogative kam from exclamatory kam in ten examples"] }
+  - n: 6
+    title: { en: "Nominals that govern; wonder, praise and blame, comparison", ar: "الأسماء العاملة والتعجب والمدح والذم والتفضيل" }
+    summary: { en: "Arabic lets nouns do the work of verbs under conditions. You study the verbal noun, the active participle and its intensive forms, the passive participle and the assimilated adjective as governors, with the conditions each must meet. You then study the fixed constructions of wonder and of praise and blame, whose parsing the schools dispute, and the elative with its three states, ending with the question of kohl, the one place where it governs an overt noun in the nominative." }
+    outcomes: [ASP410.O3, ASP410.O4]
+    practice_minutes: 60
+    practice: { en: "Decide for twenty participles and verbal nouns from classical texts whether they govern and why; parse four sentences of wonder and four of praise and blame on the views reported; parse the model sentence of the question of kohl and explain it in 150 words." }
+    primary_source: { en: "Ibn Malik, al-Alfiyya, the chapter on the elative, with Sharh Ibn 'Aqil: read in Arabic, with attention to the closing lines on the question of kohl." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The verbal noun and the active participle as governors", ar: "إعمال المصدر واسم الفاعل" }, objectives: ["State the conditions for the verbal noun to govern", "State the conditions for the active participle to govern with and without the article", "List the intensive forms that govern like it"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The passive participle and the assimilated adjective", ar: "اسم المفعول والصفة المشبّهة" }, objectives: ["State how the passive participle governs", "Distinguish the assimilated adjective from the active participle in five respects", "Parse the permitted forms of an assimilated adjective with its governed noun"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Wonder, praise and blame", ar: "التعجب وأفعال المدح والذم" }, objectives: ["Parse the two forms of wonder on the views reported", "State the conditions of a verb from which wonder is formed directly", "Parse ni'ma, bi'sa and habbadha with their agents and the specified noun"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "The elative and the question of kohl", ar: "أفعل التفضيل ومسألة الكحل" }, objectives: ["Read the chapter in Ibn 'Aqil in Arabic", "State the three states of the elative and the agreement each requires", "Explain why the elative governs an overt noun in the question of kohl"] }
+  - n: 7
+    title: { en: "Annexation, the followers, the vocative and number", ar: "الإضافة والتوابع والنداء والعدد" }
+    summary: { en: "Four areas where small rules decide meaning. In annexation you distinguish the real from the merely verbal, learn what the first term acquires from the second, and study the dispute over separating the two. Among the followers you learn the tests that tell an explicative apposition from a substitute. The vocative brings lament, the call for help and curtailment, and the accusatives of specification, warning and urging. Number and the nouns barred from full declension complete the module." }
+    outcomes: [ASP410.O3, ASP410.O8]
+    practice_minutes: 60
+    practice: { en: "Classify twenty annexations as real or verbal with the effect of each; apply the tests for apposition and substitute to ten examples; write out fifteen numbers with their counted nouns fully vowelled; state the two schools' positions on separating the terms of an annexation with one evidence verse each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Annexation", ar: "الإضافة" }, objectives: ["Distinguish real annexation from verbal annexation by form and effect", "List what the first term may acquire from the second", "State the schools' positions on separating the two terms, with their evidence"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The followers", ar: "التوابع" }, objectives: ["State the rules of agreement for true and causal adjectives", "Distinguish the explicative apposition from the substitute by the tests the grammarians give", "State the rule for conjoining a noun to a pronoun in each case"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The vocative and its branches", ar: "النداء وتوابعه" }, objectives: ["State the case of each kind of vocative", "Explain lament, the call for help and curtailment", "Parse specification, warning and urging as accusatives of a hidden verb"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Number and the nouns barred from full declension", ar: "العدد وما لا ينصرف" }, objectives: ["State the gender agreement of each range of numbers with its counted noun", "List the causes that bar full declension, alone or in pairs", "Classify twenty nouns as fully declined or not, with the cause"] }
+  - n: 8
+    title: { en: "Morphology in the Alfiyya", ar: "الصرف في الألفية" }
+    summary: { en: "The last chapters of the Alfiyya are on the forms of words, and a reader who skips them cannot use a dictionary well. You study the morphological scale and the letters of augmentation, the diminutive and the relative adjective, the rules of weakening and substitution that turn an underlying form into the word on the page, and assimilation, pause and inclination. al-Hamalawi's short handbook serves as a clear modern guide beside the commentaries." }
+    outcomes: [ASP410.O5]
+    practice_minutes: 60
+    practice: { en: "Weigh forty words from a classical text on the scale; form the diminutive and the relative adjective of twenty nouns; trace ten weak words from underlying to surface form step by step, naming the rule at each step." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The morphological scale and augmentation", ar: "الميزان الصرفي والزيادة" }, objectives: ["Weigh thirty words on the morphological scale", "List the letters of augmentation and the evidence that a letter is added", "State the patterns of the bare and augmented triliteral and quadriliteral verb"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The diminutive and the relative adjective", ar: "التصغير والنسب" }, objectives: ["Form the diminutive of triliteral, quadriliteral and longer nouns", "State what the relative adjective changes at the end of a word", "Form both from twenty nouns, including irregular ones the commentators list"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Weakening and substitution", ar: "الإعلال والإبدال" }, objectives: ["State the main rules for changing waw and ya' into alif, into hamza and into each other", "Explain weakening by transfer and by deletion", "Trace ten words from their underlying form to their surface form"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Assimilation, pause and inclination", ar: "الإدغام والوقف والإمالة" }, objectives: ["State when assimilation of two like letters is required, permitted or barred", "State the main ways of pausing on a word", "Analyse fifteen forms from a text with Shadha al-'arf at hand"] }
+  - n: 9
+    title: { en: "Mughni al-labib I: the plan and the single particles", ar: "مغني اللبيب: خطته والمفردات" }
+    summary: { en: "Ibn Hisham wrote the Mughni for readers who already knew the chapters of grammar and needed to parse real texts without error. You study his introduction and the plan of the book in eight parts, then begin the first and longest part, on the particles and the words that behave like them, arranged by the alphabet. You read the entry on the hamza, study the four kinds each of light in and light an, and classify the many kinds of ma and la." }
+    outcomes: [ASP410.O1, ASP410.O4, ASP410.O6]
+    practice_minutes: 60
+    practice: { en: "Draw the plan of the Mughni in eight parts with a line on each; classify thirty occurrences of in, an, ma and la from classical prose and from verses cited by reference; summarise the entry on the hamza in a table of meanings with one example each." }
+    primary_source: { en: "Ibn Hisham, Mughni al-labib, the author's introduction and the entry on the hamza: read in Arabic, listing his reasons for writing and the meanings he assigns the particle." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Ibn Hisham and the plan of the Mughni", ar: "ابن هشام وخطة المغني" }, objectives: ["Describe Ibn Hisham's career and his chief works", "List the eight parts of the Mughni and the purpose of each", "State the faults he finds in earlier books of parsing"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The first entry: the hamza and its meanings", ar: "أول المفردات: الهمزة ومعانيها" }, objectives: ["Read the entry on the hamza in Arabic", "List the features that set the hamza apart among the interrogatives", "State the meanings the interrogative hamza takes beyond a real question, with a reference for each"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Light in and light an", ar: "إنْ وأنْ الخفيفتان" }, objectives: ["List the four kinds of light in and the mark of each", "List the four kinds of light an and the mark of each", "Classify twenty occurrences from classical texts"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "The kinds of ma and la", ar: "أنواع ما ولا" }, objectives: ["List the nominal kinds and the particle kinds of ma", "List the kinds of la and what each governs", "Classify twenty occurrences and give the effect of each on the parsing"] }
+  - n: 10
+    title: { en: "Mughni al-labib II: prepositions, other particles and implication", ar: "مغني اللبيب: حروف الجر وسائر الأدوات والتضمين" }
+    summary: { en: "The first part of the Mughni continues. You study the lam in its governing and non-governing kinds, and the meanings of the chief prepositions, with the old dispute over whether one preposition can stand in for another or whether the verb has taken on the sense of a different verb. You read the entry on idha of surprise, where Ibn Hisham retells the debate between Sibawayh and al-Kisa'i known as the hornet question, and study law, lawla, lamma and the conjunctions." }
+    outcomes: [ASP410.O4, ASP410.O6, ASP410.O8]
+    practice_minutes: 60
+    practice: { en: "Classify twenty occurrences of the lam; explain ten prepositions used outside their primary sense first by substitution and then by implication; retell the hornet question with both parsings and Ibn Hisham's explanation in 200 words." }
+    primary_source: { en: "Ibn Hisham, Mughni al-labib, the entry on idha of surprise with the account of the hornet question: read in Arabic, stating the parsing each side gave." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The lam", ar: "اللام" }, objectives: ["Distinguish the lams that govern the genitive and the jussive from those that do not govern", "List ten meanings Ibn Hisham gives the preposition lam", "Distinguish the lam of inception from the lam that answers an oath"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The prepositions and the question of substitution", ar: "حروف الجر ومسألة التناوب" }, objectives: ["List the main meanings of ba', min, 'an, 'ala and fi", "State the Kufan view that prepositions stand in for one another", "State the Basran recourse to implication of one verb in another"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "idha of surprise and the hornet question", ar: "إذا الفجائية والمسألة الزنبورية" }, objectives: ["Read the entry in Arabic", "Retell the debate of Sibawayh and al-Kisa'i as Ibn Hisham reports it", "State the parsing each side gave and how Ibn Hisham explains the disputed form"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "law, lawla, lamma and the conjunctions", ar: "لو ولولا ولمّا وحروف العطف" }, objectives: ["State the kinds of law and Ibn Hisham's criticism of its common definition", "Distinguish the kinds of lamma and of lawla", "State the meanings of waw, fa', thumma, aw, am and bal"] }
+  - n: 11
+    title: { en: "Mughni al-labib III: sentences and what resembles them", ar: "مغني اللبيب: الجمل وأشباه الجمل" }
+    summary: { en: "The second and third parts of the Mughni are its most original. Ibn Hisham defines the sentence, divides it into kinds, and then lists the seven sentences that have no place in the parsing and the seven that have one. He refines the parsers' saying that sentences after indefinites are adjectives and after definites are states. He then treats the adverb and the prepositional phrase, which must attach to a verb or what resembles it. Every later manual of parsing rests on these pages." }
+    outcomes: [ASP410.O4, ASP410.O6]
+    practice_minutes: 60
+    practice: { en: "Mark every sentence in a passage of twenty lines as having or lacking a place in the parsing, with its kind; identify the attachment of every adverb and prepositional phrase in the same passage; explain Ibn Hisham's qualification of the saying about sentences after definites and indefinites." }
+    primary_source: { en: "Ibn Hisham, Mughni al-labib, the second part: the sentences that have no place in the parsing and those that have one, read in Arabic with an example of each kind recorded." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The sentence and its kinds", ar: "الجملة وأقسامها" }, objectives: ["Distinguish a sentence from complete speech as Ibn Hisham does", "Classify sentences as nominal, verbal or adverbial", "Distinguish a major sentence from a minor one in a complex example"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The seven sentences with no place in the parsing", ar: "الجمل السبع التي لا محل لها من الإعراب" }, objectives: ["Read the section in Arabic", "List the seven kinds with an example of each", "Distinguish a parenthetical sentence from a circumstantial one by his tests"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The seven sentences with a place in the parsing", ar: "الجمل السبع التي لها محل من الإعراب" }, objectives: ["Read the section in Arabic", "List the seven kinds with the case of each", "Apply the rule on sentences after definite and indefinite nouns with his qualification"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Parsing studio: attachment of adverbs and prepositional phrases", ar: "مختبر الإعراب: تعلّق الظرف والجار والمجرور" }, objectives: ["State the rule that every adverb and prepositional phrase needs an attachment, with its exceptions", "Identify the attachment in twenty examples", "State when the attached term is deleted and how it is estimated"] }
+  - n: 12
+    title: { en: "Mughni al-labib IV: the parser's errors, general rules and synthesis", ar: "مغني اللبيب: أوهام المعربين والقواعد الكلية وخلاصة جامعة" }
+    summary: { en: "The later parts of the Mughni teach judgment. The fifth lists the ways a parser goes wrong, and the first of them is to follow what the craft seems to require while neglecting the meaning. The eighth gives general rules under which countless particular cases fall, such as giving a thing the ruling of what resembles it or stands beside it. You read these, then give a full parsing of an unseen passage, and review the course." }
+    outcomes: [ASP410.O6, ASP410.O8, ASP410.O9]
+    practice_minutes: 60
+    practice: { en: "Summarise five of the ten ways of error with one of Ibn Hisham's examples each; state four general rules with an example of each; retrieve from memory the plan of the Alfiyya and of the Mughni and the rulings of ten chapters." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "How the parser goes wrong", ar: "الجهات التي يدخل منها الاعتراض على المعرب" }, objectives: ["Read the first of the ten ways of error in Arabic", "State his rule that the parser must first understand the meaning", "Explain three of his examples of parsing that follows form and spoils sense"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The general rules of the eighth part", ar: "القواعد الكلية في الباب الثامن" }, objectives: ["State four of the general rules of the eighth part", "Explain giving a thing the ruling of what resembles it or neighbours it, with an example of each", "Explain implication and predominance as general rules"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "A full parsing of an unseen passage", ar: "إعراب تام لنص غير مدروس" }, objectives: ["Parse every word and sentence of a passage of about eighty words", "Give the rule and a reference for each difficult decision", "Report one disputed construction with both parsings attributed"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and rhetoric next", ar: "المراجعة ثم البلاغة" }, objectives: ["Recall the plan of the Alfiyya and of the Mughni without notes", "Retrieve the rulings of ten chapters from memory", "Explain how the chapters on sentences and particles prepare the rhetoric of ASP510"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Ibn Malik (d. 672/1274), al-Alfiyya, also called al-Khulasa.", note: { en: "The base text of the first eight modules." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn 'Aqil (d. 769/1367), Sharh Ibn 'Aqil 'ala Alfiyyat Ibn Malik, ed. Muhammad Muhyi al-Din 'Abd al-Hamid.", note: { en: "The plainest commentary, with the editor's parsing of the evidence verses." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Ibn Hisham al-Ansari (d. 761/1360), Awdah al-masalik ila Alfiyyat Ibn Malik.", note: { en: "A reordering of the Alfiyya's matter in exact prose. Read in modules 2 to 7." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Ushmuni (d. c. 900/1495), Manhaj al-salik ila Alfiyyat Ibn Malik, with the gloss of Muhammad b. 'Ali al-Sabban (d. 1206/1792), Hashiyat al-Sabban.", note: { en: "The fullest commentary with its standard gloss, for the debates." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Hisham al-Ansari (d. 761/1360), Mughni al-labib 'an kutub al-a'arib, ed. Mazin al-Mubarak and Muhammad 'Ali Hamd Allah (Damascus: Dar al-Fikr, 1964).", note: { en: "The main text of modules 9 to 12." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Ibn Hisham al-Ansari (d. 761/1360), Sharh Shudhur al-dhahab, and Sharh Qatr al-nada wa-ball al-sada.", note: { en: "His two shorter manuals, useful for a first statement of any chapter." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Abu al-Barakat Ibn al-Anbari (d. 577/1181), al-Insaf fi masa'il al-khilaf bayna al-nahwiyyin al-Basriyyin wa-l-Kufiyyin.", note: { en: "The disagreements of the two schools, question by question. Read in module 1." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Jalal al-Din al-Suyuti (d. 911/1505), al-Iqtirah fi 'ilm usul al-nahw, and Ham' al-hawami' fi sharh Jam' al-jawami'.", note: { en: "On the grammarians' evidence, and a store of reported opinions." } }
+  - { id: r9, kind: primary, access: library, cite: "Sibawayh (d. c. 180/796), al-Kitab, ed. 'Abd al-Salam Muhammad Harun, 5 vols (Cairo, 1966 to 1977).", note: { en: "The founding book of the tradition, consulted for selected chapters." } }
+  - { id: r10, kind: primary, access: library, cite: "Ibn Jinni (d. 392/1002), al-Khasa'is, ed. Muhammad 'Ali al-Najjar, 3 vols (Cairo: Dar al-Kutub al-Misriyya, 1952 to 1956).", note: { en: "On the principles and reasoning of the grammarians. Used in module 1." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "al-Zamakhshari (d. 538/1144), al-Mufassal fi san'at al-i'rab, with Ibn Ya'ish (d. 643/1245), Sharh al-Mufassal.", note: { en: "The other great teaching text with its large commentary, for comparison." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "Ibn al-Hajib (d. 646/1249), al-Kafiya, with Radi al-Din al-Astarabadhi (d. c. 686/1287), Sharh al-Kafiya.", note: { en: "A commentary prized for its reasoning, consulted on disputed chapters." } }
+  - { id: r13, kind: reference, access: library, cite: "'Abd al-Qadir al-Baghdadi (d. 1093/1682), Khizanat al-adab wa-lubb lubab lisan al-'Arab, ed. 'Abd al-Salam Muhammad Harun.", note: { en: "The great commentary on evidence verses, used from module 1 onward." } }
+  - { id: r14, kind: reference, access: public-domain, cite: "Ahmad al-Hamalawi (d. 1351/1932), Shadha al-'arf fi fann al-sarf.", note: { en: "A clear short handbook of morphology. Used in module 8." } }
+  - { id: r15, kind: reference, access: library, cite: "'Abbas Hasan, al-Nahw al-wafi, 4 vols (Cairo: Dar al-Ma'arif).", note: { en: "A full modern reference grammar that follows the order of the Alfiyya." } }
+  - { id: r16, kind: reference, access: public-domain, cite: "W. Wright, A Grammar of the Arabic Language, 3rd ed., 2 vols (Cambridge University Press, 1896 to 1898).", note: { en: "The standard English reference grammar, for comparison of terms." } }
+  - { id: r17, kind: secondary, access: library, cite: "M. G. Carter, Sibawayhi (London: I.B. Tauris, 2004).", note: { en: "A short introduction to Sibawayh and his method. Read for module 1." } }
+  - { id: r18, kind: secondary, access: library, cite: "Kees Versteegh, Landmarks in Linguistic Thought III: The Arabic Linguistic Tradition (Routledge, 1997).", note: { en: "Chapters on key texts and debates of the tradition. Read for module 1." } }
+  - { id: r19, kind: secondary, access: library, cite: "Jonathan Owens, The Foundations of Grammar: An Introduction to Medieval Arabic Grammatical Theory (John Benjamins, 1988).", note: { en: "On government and the theory behind the chapters of module 3." } }
+  - { id: r20, kind: secondary, access: library, cite: "Ramzi Baalbaki, The Legacy of the Kitab: Sibawayhi's Analytical Methods within the Context of the Arabic Grammatical Theory (Brill, 2008).", note: { en: "On how later grammarians used and changed Sibawayh's methods." } }
+  - { id: r21, kind: secondary, access: library, cite: "Adrian Gully, Grammar and Semantics in Medieval Arabic: A Study of Ibn-Hisham's 'Mughni l-Labib' (Curzon, 1995).", note: { en: "The main English study of the Mughni. Read for modules 9 to 12." } }
+terms:
+  - { term: nahw, ar: النحو, gloss: { en: "Grammar, chiefly syntax and the endings of words." } }
+  - { term: sarf, ar: الصرف, gloss: { en: "Morphology: the forms of words and their changes." } }
+  - { term: i'rab, ar: الإعراب, gloss: { en: "Inflection of word endings; also the act of parsing." } }
+  - { term: "'amil", ar: العامل, gloss: { en: "A governor: what causes the ending of another word." } }
+  - { term: ma'mul, ar: المعمول, gloss: { en: "The governed word, whose ending the governor determines." } }
+  - { term: sama', ar: السماع, gloss: { en: "Transmitted usage from those whose Arabic is accepted as evidence." } }
+  - { term: qiyas, ar: القياس, gloss: { en: "Analogy: extending a ruling from attested usage to a like case." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "An evidence verse or passage cited for a rule." } }
+  - { term: istishab al-hal, ar: استصحاب الحال, gloss: { en: "Presuming a word keeps its original ruling unless evidence shows otherwise." } }
+  - { term: tanazu', ar: التنازع, gloss: { en: "Conflict of two governors over a single governed word." } }
+  - { term: ishtighal, ar: الاشتغال, gloss: { en: "Occupation of a verb with a pronoun in place of a preceding noun." } }
+  - { term: ta'liq, ar: التعليق, gloss: { en: "Suspension of a verb's government in form while it remains in place." } }
+  - { term: ilgha', ar: الإلغاء, gloss: { en: "Cancellation of a verb's government in form and in place." } }
+  - { term: nawasikh, ar: النواسخ, gloss: { en: "Words that enter on subject and predicate and change their ruling." } }
+  - { term: hal, ar: الحال, gloss: { en: "The circumstantial accusative, describing a state at the time of the act." } }
+  - { term: tamyiz, ar: التمييز, gloss: { en: "Specification: an accusative that removes vagueness from a term or relation." } }
+  - { term: istithna', ar: الاستثناء, gloss: { en: "Exception, by illa or one of its sisters." } }
+  - { term: maf'ul mutlaq, ar: المفعول المطلق, gloss: { en: "The absolute object: a verbal noun that emphasises or specifies its verb." } }
+  - { term: maf'ul ma'ahu, ar: المفعول معه, gloss: { en: "The object of accompaniment, after waw meaning with." } }
+  - { term: idafa, ar: الإضافة, gloss: { en: "Annexation of one noun to another in the genitive." } }
+  - { term: tabi', ar: التابع, gloss: { en: "A follower: a word that takes its case from the word before it." } }
+  - { term: badal, ar: البدل, gloss: { en: "The substitute, which is itself the aim of the statement." } }
+  - { term: "'atf al-bayan", ar: عطف البيان, gloss: { en: "Explicative apposition, a noun that clarifies the one before it." } }
+  - { term: nida', ar: النداء, gloss: { en: "The vocative, calling by ya or another particle." } }
+  - { term: tarkhim, ar: الترخيم, gloss: { en: "Curtailment of the end of a noun in the vocative." } }
+  - { term: ta'ajjub, ar: التعجب, gloss: { en: "The construction of wonder, in its two set forms." } }
+  - { term: ism al-tafdil, ar: اسم التفضيل, gloss: { en: "The elative, expressing more or most." } }
+  - { term: sifa mushabbaha, ar: الصفة المشبّهة, gloss: { en: "The assimilated adjective, denoting a lasting quality." } }
+  - { term: mamnu' min al-sarf, ar: الممنوع من الصرف, gloss: { en: "A noun barred from full declension, a diptote." } }
+  - { term: mizan sarfi, ar: الميزان الصرفي, gloss: { en: "The morphological scale on which words are weighed." } }
+  - { term: tasghir, ar: التصغير, gloss: { en: "The diminutive form of a noun." } }
+  - { term: nasab, ar: النسب, gloss: { en: "The relative adjective formed with a doubled ya'." } }
+  - { term: i'lal, ar: الإعلال, gloss: { en: "Change of a weak letter by conversion, transfer or deletion." } }
+  - { term: idgham, ar: الإدغام, gloss: { en: "Assimilation of one letter into the next." } }
+  - { term: tadmin, ar: التضمين, gloss: { en: "Implication: giving a word the sense and ruling of another." } }
+  - { term: ta'alluq, ar: التعلّق, gloss: { en: "Attachment of an adverb or prepositional phrase to a verb or the like." } }
+  - { term: shibh al-jumla, ar: شبه الجملة, gloss: { en: "The adverb and the prepositional phrase, which resemble a sentence." } }
+  - { term: mahall min al-i'rab, ar: المحل من الإعراب, gloss: { en: "A place in the parsing: the case a sentence would take if a single word stood there." } }
+  - { term: jumla mu'tarida, ar: الجملة المعترضة, gloss: { en: "A parenthetical sentence, with no place in the parsing." } }
+  - { term: taqdir, ar: التقدير, gloss: { en: "Estimation of a word that is understood but not spoken." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on rules and terms and closes with parsing practice, with full model parsings for self-correction. Every module ends with a practice set. A running notebook of evidence verses, each with its point of evidence and parsing, grows through the course. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A justified parsing and grammatical commentary of an unseen passage" }
+    minutes: 300
+    brief: { en: "Choose one passage from the course bank of unseen texts: about one hundred and twenty words of classical Arabic, part prose and part verse, printed without vowels. Vowel it fully. Parse every word, and state for every sentence whether it has a place in the parsing and which. Name the kind of each particle studied in the course in Ibn Hisham's terms, and give the attachment of every adverb and prepositional phrase. Analyse the form of six marked words on the morphological scale. Then choose three difficult constructions and write a commentary on each: the rule and its conditions, a reference to the relevant lines of the Alfiyya with a commentary or to the Mughni, and, where the grammarians differ, each parsing attributed to its holders with their reasons and your reasoned preference by their own criteria. Close with a short note on what your parsing shows about the meaning of the passage." }
+    rubric:
+      - { criterion: "Accuracy of vowelling and parsing", levels: ["Many errors in endings and functions", "Common constructions are right; advanced ones are missed", "Every word is correctly vowelled and parsed, with few slips", "The parsing is complete and exact, including sentences, attachments and estimated words"] }
+      - { criterion: "Justification from the sources", levels: ["Decisions are given without rules", "Rules are stated loosely without reference", "Each difficult decision has its rule, conditions and a reference", "References are precise, and the commentary shows how the commentators state the rule differently"] }
+      - { criterion: "Handling of disagreement", levels: ["Disagreement is ignored", "A second view is mentioned without attribution", "Each view is attributed with its reasons and a preference is argued", "The preference is argued by the grammarians' own criteria and the cost of each view is shown"] }
+      - { criterion: "Grammar in the service of meaning", levels: ["Parsing and meaning are unconnected", "Meaning is mentioned in general terms", "The closing note shows how the parsing fixes the meaning", "A case is shown where a formally possible parsing is rejected because the meaning excludes it"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of grammarians, works, plans and rulings; parsing of unseen sentences and analysis of word forms, particles and sentences with and without a place in the parsing; and a short commentary on one evidence verse and one disputed construction with both views attributed. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: ASP410.O1, weight: 10, demand: remember }
+      - { outcome: ASP410.O2, weight: 10, demand: understand }
+      - { outcome: ASP410.O3, weight: 20, demand: apply }
+      - { outcome: ASP410.O4, weight: 10, demand: apply }
+      - { outcome: ASP410.O5, weight: 10, demand: apply }
+      - { outcome: ASP410.O6, weight: 15, demand: analyze }
+      - { outcome: ASP410.O7, weight: 10, demand: analyze }
+      - { outcome: ASP410.O8, weight: 10, demand: evaluate }
+      - { outcome: ASP410.O9, weight: 5, demand: create }
+labs: [arabic-parsing]
+scope_notes:
+  en: >-
+    This course trains the reading and parsing of classical texts. Its work feeds the track's reading and
+    translation portfolio; it is not a certificate of proficiency, and it does not teach speaking, composition or
+    modern usage. The grammarians' examples from the Qur'an are cited by reference only, and the course does not
+    interpret verses or judge between canonical readings. Rhetoric is left to ASP510 and metre to ASP511. The
+    Basran and Kufan positions are reported with their evidence; the preferences of Ibn Malik and Ibn Hisham are
+    reported as theirs.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

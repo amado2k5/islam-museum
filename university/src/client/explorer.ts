@@ -39,7 +39,7 @@ export function initExplorer(): void {
     const c = code ? cat.courses[code] : null;
     const chip = (k: string): string => { const sl = cat.slots.find((x) => x.c === k); const cc = sl?.k === "elective" ? slotCourse(k) : k; const co = cc ? cat.courses[cc] : null; return `<button type="button" class="chip st-${sl?.st || "scholarship"}" data-go="${k}"><b>${cc || k}</b> <span>${esc(co ? title(co.t) : t("kind.elective"))}</span></button>`; };
     const direct = req.get(slot) || [], next = opens.get(slot) || [];
-    const tracks = code ? cat.tracks.filter((x) => x.f.includes(code) || x.c.includes(code)) : [];
+    const tracks = code ? cat.tracks.filter((x) => x.f.includes(code) || x.a.includes(code) || x.c.includes(code)) : [];
     const st = code ? courseState(code) : "not_started";
     const p = code ? Math.round(pct("course:" + code) * 100) : 0;
     panel.innerHTML = `<p class="code st-${s?.st}">${code || slot}</p><h2>${esc(c ? title(c.t) : t("kind.elective"))}</h2>
@@ -72,7 +72,7 @@ ${tracks.length ? `<h3>${t("explore.towards")}</h3><p class="chips chips-col">${
   const sel = $<HTMLSelectElement>("[data-xp-track]", xp)!;
   function showTrack(id: string): void {
     const tr = cat.tracks.find((x) => x.id === id);
-    for (const n of $$(".nd", xp)) { n.classList.toggle("tr-f", !!tr && tr.f.includes(n.dataset.code || "")); n.classList.toggle("tr-c", !!tr && !!n.dataset.slot); }
+    for (const n of $$(".nd", xp)) { n.classList.toggle("tr-f", !!tr && tr.f.includes(n.dataset.code || "")); n.classList.toggle("tr-a", !!tr && tr.a.includes(n.dataset.code || "")); n.classList.toggle("tr-c", !!tr && !!n.dataset.slot); }
     xp.classList.toggle("trk", !!tr);
     paint(xp);
     if (selected) select(selected);
