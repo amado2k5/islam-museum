@@ -31,6 +31,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four Mutanabbi ode pages: the kamil ode praising the qadi Abu al-Fadl al-Antaki, the kamil ode of his youth on Abu al-Muntasir Shuja' al-Rida al-Azdi, the khafif ode on the secretary Harun al-Awraji and the khafif ode improvised at a drinking session with fruit and narcissus.
 - The last three Mu'allaqat pages — Labid (kamil, mim), Amr ibn Kulthum (wafir, nun) and al-Harith ibn Hilliza (khafif, hamza) — completing the seven, plus Hassan's tawil elegy for Hamza ibn Abd al-Muttalib.
 - Four Mu'allaqa pages: Imru' al-Qays (tawil, lam), Tarafa (tawil, dal), Antara (kamil, mim) and Zuhayr (tawil, mim), each with its metre, rhyme and opening line.
 - Four poem pages: the Mutanabbi basit ode with 'The horses, the night and the desert know me' (after an exchange with pretender-poets), his tawil ode for the Feast of Sacrifice 342 recited on horseback at Aleppo, Hassan's verses to al-Walid ibn al-Mughira and the ninth Mufaddaliyya ('Zunayba severed the tie').
