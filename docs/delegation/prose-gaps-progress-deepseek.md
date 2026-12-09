@@ -291,3 +291,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-27` (4 work pages).** Three Mufaddaliyyat and a Hassan satire.
 - **8 Dec 2026, packet `deepseek-work-28` (4 work pages).** A Hassan piece and three al-Muti'i titles.
 - **8 Dec 2026, packet `deepseek-work-29` (4 work pages).** Four Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-30` (4 work pages).** A garden history, al-Suyuti's Lubab and two Hassan pieces.
