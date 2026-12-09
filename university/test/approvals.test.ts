@@ -513,3 +513,40 @@ describe("fourth review: keys, persons, schema, single read, paths and outputs",
     expect(fs.existsSync(out)).toBe(false);
   }, 180_000);
 });
+
+describe("fifth review: typed revocations and points on the curve", () => {
+  it("R5-01: a revocation digest given as a list (or any non-string) is refused, never silently ignored", () => {
+    const f = lessonCopy();
+    const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles);
+    const d = signatureDigest((rec.signatures as Record<string, string>[])[0]);
+    const base = trustDoc([enrol(A, ["subject"]), enrol(B, ["pedagogy"]), enrol(C, ["rights"])]);
+    for (const bad of [[d], { d }, 7, null, true]) {
+      const { trust, errors } = loadTrust(writeTrust({ ...base, revoked: [{ signature_sha256: bad, reason: "fixture" }] }));
+      expect(errors.join("\n"), JSON.stringify(bad)).toContain("each revocation is { signature_sha256: <64 hex>, reason: <non-empty text> }");
+      expect(trust.revoked.size).toBe(0);
+    }
+    expect(loadTrust(writeTrust({ ...base, revoked: [{ signature_sha256: d, reason: "a" }, { signature_sha256: d, reason: "b" }] })).errors).toContain("trust root: a signature is revoked twice");
+    expect(loadTrust(writeTrust({ ...base, two_subject_reviews: ["ISL101", "ISL101"] })).errors).toContain("trust root: two_subject_reviews names a unit twice");
+    // The string form still works: the signature is refused.
+    const t = trustOf(writeTrust({ ...base, revoked: [{ signature_sha256: d, reason: "fixture" }] }));
+    expect(approvalProblems(rec, { ...lessonFiles(f), trust: t })).toContain("signature 1: this signature has been revoked");
+  });
+
+  it("R5-02: a canonical encoding that names no point of the curve (y = 2) is refused at enrolment", () => {
+    const y2 = Buffer.alloc(32); y2[0] = 2;
+    const { trust, errors } = loadTrust(writeTrust(trustDoc([{ ...enrol(A, ["subject"]), public_key: spki(y2) }])));
+    expect(errors.join(" ")).toContain("reviewer rev-a: public_key is not a point of the curve (no x exists for its y)");
+    expect(trust.reviewers.size).toBe(0);
+    // A real key of each enrolled fixture still passes.
+    expect(loadTrust(trustFile()).errors).toEqual([]);
+  });
+
+  it("R5-02: a signature whose R names no point of the curve is refused before verification", () => {
+    const f = lessonCopy(), t = trustOf(trustFile());
+    const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles);
+    const sigs = rec.signatures as Record<string, string>[];
+    const b = Buffer.from(sigs[0].signature, "base64"); b.fill(0, 0, 32); b[0] = 2;
+    const alt = { ...rec, signatures: [{ ...sigs[0], signature: b.toString("base64") }, sigs[1], sigs[2]] };
+    expect(approvalProblems(alt, { ...lessonFiles(f), trust: t })).toContain("signature 1: the signature is not strictly encoded: its R is not a point of the curve (no x exists for its y)");
+  });
+});
