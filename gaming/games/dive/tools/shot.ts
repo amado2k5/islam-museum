@@ -121,6 +121,10 @@ for (const part of opt("swim", "").split(";").filter(Boolean)) {
 // of that kind (the nth nearest, from 0), so many metres off, in open water, looking at it. Animals move, and where
 // they are depends on what was visited before: a picture of one is taken by going to it, not to where it once was.
 // What was found is written beside the view as `beside` (null: no such animal near, or no open water beside it).
+// A kind that begins `coral:` is a kind of coral colony instead (`coral:table`, `coral:fan`, `coral:plate`,
+// `coral:whips`, `coral:soft`, `coral:tubes`, or a scan by its name, `coral:pavona-cactus`): the camera goes to the
+// nth nearest colony of that kind that is at least 0.45 m tall and stands so many of the colony's own heights off
+// (not metres: a colony is judged by its size), looking down at it from open water.
 const besides: Record<string, { kind: string; metres: number; nth: number }> = {};
 for (const part of opt("beside", "").split(";").filter(Boolean)) {
   const [name, rest] = part.split("=");

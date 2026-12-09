@@ -5,6 +5,7 @@ import * as THREE from "three/webgpu";
 import { describe, expect, it } from "vitest";
 import { REEF, Terrain } from "../src/data/terrain";
 import { Arch } from "../src/view/reef/arch";
+import { type Item, Scatter, placing } from "../src/view/reef/scatter";
 
 const SEED = 20261208;
 const NEAR = { x: -7.5, z: 464 };
@@ -70,5 +71,26 @@ describe("the way under the reef", () => {
   it("is the same passage every time", () => {
     const again = build().arch;
     expect(again.info()).toEqual(arch.info());
+  });
+});
+
+describe("the scatter", () => {
+  it("gives its finest shapes to what the diver is nearest, when a square holds more colonies than fine shapes", () => {
+    const shape = () => new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute([0, 0, 0, 1, 0, 0, 0, 1, 0], 3));
+    const scatter = new Scatter([{ name: "thicket", lods: [shape(), shape(), shape()], material: new THREE.MeshBasicMaterial(), capacity: [2, 3, 100], near: [10, 20, 1e3] }], 500, 1);
+    const q = new THREE.Quaternion();
+    // forty colonies of one thicket in one square, the farthest first in its list
+    const items: Item[] = [];
+    for (let i = 39; i >= 0; i--) items.push({ kind: 0, matrix: placing(i * 0.2, 0, 0, q, 1, 1, 1), x: i * 0.2, y: 0, z: 0, size: 1 });
+    scatter.add("0,0", items);
+    scatter.update(0, 0, 0, true);
+    const where = (level: number): number[] => {
+      const mesh = scatter.group.children[level] as THREE.InstancedMesh;
+      return Array.from({ length: mesh.count }, (_, i) => Math.round(mesh.instanceMatrix.array[i * 16 + 12]! * 10) / 10).sort((a, b) => a - b);
+    };
+    // every one of them is near enough to ask for the finest shape; there are two of those and three of the next
+    expect(where(0)).toEqual([0, 0.2]);
+    expect(where(1)).toEqual([0.4, 0.6, 0.8]);
+    expect(scatter.drawn).toEqual([2, 3, 35]);
   });
 });

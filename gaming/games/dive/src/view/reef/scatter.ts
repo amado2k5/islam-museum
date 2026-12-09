@@ -148,23 +148,13 @@ export class Scatter {
       if (d < this.reach) order.push({ cell, d });
     }
     order.sort((a, b) => a.d - b.d);
-    for (const { cell } of order)
-      for (const item of cell.items) {
-      const dx = item.x - x;
-      const dy = item.y - y;
-      const dz = item.z - z;
-      const d2 = dx * dx + dy * dy + dz * dz;
-      if (d2 > reach2) continue;
-      const kind = this.kinds[item.kind]!;
+    // Put one item into a fineness, or the next coarser one that has room.
+    const put = (item: Item, from: number): void => {
       const row = this.slots[item.kind]!;
-      const ratio = Math.sqrt(d2) / Math.max(item.size, 0.05);
-      let level = 0;
-      while (level < kind.near.length && ratio > kind.near[level]!) level++;
-      if (level >= kind.near.length) continue;
-      level = Math.min(level, row.length - 1);
+      let level = Math.min(from, row.length - 1);
       // a full fineness passes the item to the next coarser one
       while (level < row.length && row[level]!.count >= row[level]!.mesh.instanceMatrix.count) level++;
-      if (level >= row.length) continue;
+      if (level >= row.length) return;
       const slot = row[level]!;
       const i = slot.count++;
       slot.mesh.instanceMatrix.array.set(item.matrix, i * 16);
@@ -184,7 +174,39 @@ export class Scatter {
       tones[i * 3] = t ? t[0] : 1;
       tones[i * 3 + 1] = t ? t[1] : 1;
       tones[i * 3 + 2] = t ? t[2] : 1;
-    }
+    };
+    // The fineness an item's distance and size call for (−1: not drawn), and how near it is for its size.
+    let ratio = 0;
+    const levelOf = (item: Item): number => {
+      const dx = item.x - x;
+      const dy = item.y - y;
+      const dz = item.z - z;
+      const d2 = dx * dx + dy * dy + dz * dz;
+      if (d2 > reach2) return -1;
+      const kind = this.kinds[item.kind]!;
+      ratio = Math.sqrt(d2) / Math.max(item.size, 0.05);
+      let level = 0;
+      while (level < kind.near.length && ratio > kind.near[level]!) level++;
+      return level >= kind.near.length ? -1 : level;
+    };
+    // The two finest shapes are few and are for what the diver is closest to. A square is many metres across and
+    // its items lie in the order they grew in, so in a thicket the first few of the square would take the fine
+    // shapes and a colony at arm's length be left a coarse one. So those that call for a fine shape are dealt
+    // first, the nearest (for its size) before all others; whatever a full fineness passes down still finds room
+    // in the coarser ones, which are dealt after.
+    const close: { item: Item; level: number; ratio: number }[] = [];
+    for (const { cell } of order)
+      for (const item of cell.items) {
+        const level = levelOf(item);
+        if (level === 0 || level === 1) close.push({ item, level, ratio });
+      }
+    close.sort((a, b) => a.ratio - b.ratio);
+    for (const c of close) put(c.item, c.level);
+    for (const { cell } of order)
+      for (const item of cell.items) {
+        const level = levelOf(item);
+        if (level >= 2) put(item, level);
+      }
     this.drawn = [];
     for (const row of this.slots)
       row.forEach((s, level) => {

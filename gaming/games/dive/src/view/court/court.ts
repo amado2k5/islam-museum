@@ -26,6 +26,7 @@ import { reefGrowth, triplanar } from "../surfaces";
 import type { F, V2, V3 } from "../tsl";
 import { Astrolabe } from "./astrolabe";
 import { GLAZE, type Pattern, merlons, sebka, tilework } from "./patterns";
+import { CAPITAL, type Carving, capitalCarving, carvingPlace } from "./capital";
 
 // ---------------------------------------------------------------------------------------------------------------
 // The measurements (metres; x east, z south, y up from the paving)
@@ -242,8 +243,12 @@ function pavingMaterial(k: Looks, cx: number, cz: number): THREE.MeshStandardNod
   return material;
 }
 
-/** White marble of the columns and the basin: nearly clean, veined, greened at the foot and on its ledges. */
-function marbleMaterial(y0: number): THREE.MeshStandardNodeMaterial {
+/**
+ * White marble of the columns and the basin: nearly clean, veined, greened at the foot and on its ledges. Where a
+ * shape carries a carving (a capital: its `carve` attribute says where each point falls in the carving's picture,
+ * or −1 where there is none), the picture gives the edges of the cut that the shape's mesh cannot hold.
+ */
+function marbleMaterial(y0: number, carving?: THREE.Texture): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const p = positionWorld as unknown as V3;
   const n = normalWorld as unknown as V3;
@@ -252,7 +257,11 @@ function marbleMaterial(y0: number): THREE.MeshStandardNodeMaterial {
   const vein = float(1).sub(smoothstep(0.0, 0.05, abs(sin(p.x.mul(3.1).add(p.y.mul(7.3)).add(p.z.mul(2.2)).add(warp.mul(5.5))))));
   const cloud = mx_noise_float(p.mul(2.4)).mul(0.06).add(0.97);
   // (the hollows of the carving hold silt and a film of green; the proud parts are rubbed clean)
-  const hollow = attribute("cavity", "float") as unknown as F;
+  const cut = attribute("cavity", "float") as unknown as F;
+  const place = attribute("carve", "vec2") as unknown as V2;
+  const carved = carving ? step(0, place.x) : float(0);
+  const face = carving ? (texture(carving, place).r as unknown as F) : float(1);
+  const hollow = (carving ? max(cut, carved.mul(float(1).sub(face))) : cut) as unknown as F;
   // (a skin of lime and a warm stain here and there: marble long under the sea has no polish left)
   const stain = smoothstep(-0.1, 0.5, mx_fractal_noise_float(p.mul(0.9).add(vec3(4.4, 1.1, 7.7)), 3, 2, 0.5));
   // (what faces up takes the whole sun: it is held a little darker, as a film of silt would hold it)
@@ -285,7 +294,7 @@ function marbleMaterial(y0: number): THREE.MeshStandardNodeMaterial {
   // (dull and dusty: a grey rose that sits in the stone's own tone, never a bright patch on it)
   white = mix(white, mix(vec3(0.2, 0.135, 0.145), vec3(0.27, 0.2, 0.2), mottle).mul(tone), crust.mul(0.66));
   white = mix(white, vec3(0.1, 0.1, 0.085), pit.mul(float(1).sub(crust)).mul(0.82));
-  const relief = grain.mul(0.0007).sub(pit.mul(0.0035)).add(crust.mul(near).mul(0.0026)).sub(film.mul(near).mul(0.0006));
+  const relief = grain.mul(0.0007).sub(pit.mul(0.0035)).add(crust.mul(near).mul(0.0026)).sub(film.mul(near).mul(0.0006)).add(carved.mul(face).mul(0.0045).mul(smoothstep(14, 5, p.sub(cameraPosition).length())));
   const aged = sea(white, mix(float(0.62), float(0.92), hollow).add(film.mul(0.2)).add(crust.mul(0.1)).min(0.95), p, n.y, y, 0.85);
   material.colorNode = aged.colour;
   material.normalNode = cameraViewMatrix.transformDirection(bumped(n, p, relief as unknown as F));
@@ -337,8 +346,10 @@ function corniceMaterial(k: Looks, y0: number): THREE.MeshStandardNodeMaterial {
 
 const bare = (g: THREE.BufferGeometry): THREE.BufferGeometry => {
   const out = g.index ? g.toNonIndexed() : g;
-  for (const name of Object.keys(out.attributes)) if (name !== "position" && name !== "normal" && name !== "cavity") out.deleteAttribute(name);
+  for (const name of Object.keys(out.attributes)) if (name !== "position" && name !== "normal" && name !== "cavity" && name !== "carve") out.deleteAttribute(name);
   if (!out.getAttribute("cavity")) out.setAttribute("cavity", new THREE.Float32BufferAttribute(new Float32Array(out.getAttribute("position").count), 1));
+  // (where a point falls in the picture of a carving; −1 for what carries none)
+  if (!out.getAttribute("carve")) out.setAttribute("carve", new THREE.Float32BufferAttribute(new Float32Array(out.getAttribute("position").count * 2).fill(-1), 2));
   return out;
 };
 const join = (parts: THREE.BufferGeometry[]): THREE.BufferGeometry => mergeGeometries(parts.map(bare), false)!;
@@ -346,16 +357,22 @@ function box(w: number, h: number, d: number, x: number, y: number, z: number): 
   return new THREE.BoxGeometry(w, h, d).translate(x, y + h / 2, z);
 }
 
-/** A solid turned on an axis whose section may be round, square or anything between, and carved. */
-function turned(rings: number, around: number, y: (t: number) => number, r: (t: number) => number, square: (t: number) => number, carve: (a: number, t: number) => number, silt?: (t: number) => number): THREE.BufferGeometry {
+/**
+ * A solid turned on an axis whose section may be round, square or anything between, and carved. `place`, if given,
+ * says where each point falls in the picture its carving was cut from (kept as the attribute `carve`); `turn`, if
+ * given, sets the angle of each point of a ring (from its share of the way round, and the ring's height), for a
+ * shape whose points are better not spaced evenly by angle.
+ */
+function turned(rings: number, around: number, y: (t: number) => number, r: (t: number) => number, square: (t: number) => number, carve: (a: number, t: number) => number, silt?: (t: number) => number, place?: (a: number, t: number) => [number, number], turn?: (s: number, t: number) => number): THREE.BufferGeometry {
   const pos: number[] = [];
   const idx: number[] = [];
   const cut: number[] = [];
+  const where: number[] = [];
   let deepest = 1e-6;
   for (let j = 0; j <= rings; j++) {
     const t = j / rings;
     for (let i = 0; i <= around; i++) {
-      const a = (i / around) * Math.PI * 2;
+      const a = turn ? turn(i / around, t) : (i / around) * Math.PI * 2;
       const c = Math.cos(a);
       const s = Math.sin(a);
       const sq = 1 / Math.max(Math.abs(c), Math.abs(s));
@@ -364,6 +381,7 @@ function turned(rings: number, around: number, y: (t: number) => number, r: (t: 
       const rr = r(t) * (1 + (sq - 1) * q) + carved;
       pos.push(c * rr, y(t), s * rr);
       cut.push(carved);
+      if (place) where.push(...place(a, t));
       deepest = Math.max(deepest, Math.abs(carved));
     }
   }
@@ -377,6 +395,7 @@ function turned(rings: number, around: number, y: (t: number) => number, r: (t: 
   g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
   // how far each point is cut below the plain surface, 0 to 1: the hollows of the carving
   g.setAttribute("cavity", new THREE.Float32BufferAttribute(cut.map((v, i) => Math.max(silt ? silt(Math.floor(i / (around + 1)) / rings) : 0, Math.max(0, Math.min(1, (-v / deepest) * 1.6)))), 1));
+  if (place) g.setAttribute("carve", new THREE.Float32BufferAttribute(where, 2));
   g.setIndex(idx);
   g.computeVertexNormals();
   return g;
@@ -387,41 +406,64 @@ const ramp = (t: number, a: number, b: number): number => Math.max(0, Math.min(1
 const ease = (t: number): number => t * t * (3 - 2 * t);
 
 /**
- * A Nasrid column, 2.95 m to the top of its impost: a square plinth, a low base, a slender shaft, the rings at its
- * neck, a capital that is a cylinder of upright leaves below and a carved cube above, and the impost block.
+ * A column of the Nasrid kind, 2.95 m to the top of its impost: a square plinth, a low base, a slender shaft, the
+ * rings at its neck, and the capital (capital.ts): a collar of upright leaves no wider than the shaft, a ring, a
+ * block that swells from the ring and is square by a third of its height, each face a framed panel of leafwork
+ * cut in two planes, and a moulded abacus; then the impost block.
  */
-function column(): THREE.BufferGeometry {
-  const parts: THREE.BufferGeometry[] = [box(0.36, 0.09, 0.36, 0, 0, 0)];
+function column(carving?: Carving): THREE.BufferGeometry {
+  const parts: THREE.BufferGeometry[] = [box(0.4, 0.09, 0.4, 0, 0, 0)];
   // base and shaft and rings, one turning
   parts.push(
     turned(150, 40, (t) => 0.09 + t * 2.03, (t) => {
       const yy = t * 2.03;
-      if (yy < 0.16) return 0.155 - 0.05 * ease(ramp(yy, 0.02, 0.16)) + 0.018 * Math.sin(ramp(yy, 0, 0.16) * Math.PI * 3);
-      let rr = lerp(0.094, 0.084, ramp(yy, 0.16, 1.8));
+      if (yy < 0.16) return 0.172 - 0.056 * ease(ramp(yy, 0.02, 0.16)) + 0.018 * Math.sin(ramp(yy, 0, 0.16) * Math.PI * 3);
+      let rr = lerp(0.107, 0.098, ramp(yy, 0.16, 1.8));
       // the rings of the neck: four, close together, each a small round moulding
       for (const at of [1.78, 1.84, 1.9, 1.96]) rr += 0.013 * Math.exp(-(((yy - at) / 0.013) ** 2));
       return rr;
     }, () => 0, () => 0),
   );
-  // the capital: leaves below, a carved cube above, a moulded edge at the top
+  const C = CAPITAL;
+  const AROUND = 288;
+  const RINGS = 168;
+  // how square the section is at a height: round at the ring, square by a third of the way up the block
+  const squared = (t: number): number => ease(ramp(t, C.block, C.block + 0.17));
   parts.push(
-    turned(200, 96, (t) => 2.12 + t * 0.58, (t) => {
-      if (t < 0.4) return lerp(0.09, 0.118, ease(t / 0.4));
-      return lerp(0.118, 0.19, Math.pow(ramp(t, 0.4, 0.92), 0.75)) + (t > 0.92 ? 0.012 : 0);
-    }, (t) => ease(ramp(t, 0.36, 0.62)), (a, t) => {
-      if (t < 0.4) {
-        // a ring of upright leaves, each folded along its middle and curling out at its tip
-        const leaf = Math.abs(Math.sin(a * 6));
-        return (0.022 * Math.pow(leaf, 0.6) - 0.008) * Math.sin(Math.PI * Math.min(1, t / 0.4)) + 0.02 * Math.pow(leaf, 3) * ramp(t, 0.28, 0.4);
+    turned(RINGS, AROUND, (t) => 2.12 + t * 0.58, (t) => {
+      // the collar: hardly wider than the shaft, the tips of its leaves turned out under the ring
+      if (t < C.collar) return 0.103 + 0.006 * ease(t / C.collar) + 0.016 * ease(ramp(t, C.collar - 0.07, C.collar));
+      // the ring: a round moulding
+      if (t < C.block) return 0.11 + 0.017 * Math.sin(Math.PI * ramp(t, C.collar, C.block));
+      if (t < C.abacus) {
+        // the block: it swells out of the ring like a bell and then stands straight
+        const q = ramp(t, C.block, C.abacus);
+        return lerp(0.118, 0.2, 1 - Math.pow(1 - ramp(q, 0, 0.45), 2.2)) + 0.004 * q;
       }
-      if (t > 0.92) return 0;
-      // scrolls and split leaves in low relief on each face of the cube
-      const v = ramp(t, 0.4, 0.92);
-      const f = Math.sin(a * 4 + 3.2 * Math.sin(v * Math.PI * 2.5)) * Math.sin(v * Math.PI * 3.5 + Math.cos(a * 8));
-      return 0.015 * Math.tanh(f * 3.2) * Math.pow(Math.sin(v * Math.PI), 0.5);
+      // the abacus: a fillet, a hollow moulding, a fillet
+      const q = ramp(t, C.abacus, 1);
+      return q < 0.18 ? 0.198 : q < 0.75 ? 0.198 + 0.024 * (1 - Math.cos(((q - 0.18) / 0.57) * (Math.PI / 2))) : 0.222;
+    }, squared, (a, t) => {
+      const deep = t < C.collar ? 0.009 : t > C.block && t < C.abacus ? 0.012 : 0;
+      if (!deep || !carving) return 0;
+      // The shape takes the cut softly, read over a facet and a half each way: a mesh cannot hold an edge finer
+      // than its own facets, and a cut it half holds comes out as a saw. The edge itself is the marble's to draw.
+      const [u, v] = carvingPlace(a, t);
+      const du = 0.75 / AROUND;
+      const dv = 0.75 / RINGS;
+      let face = 0;
+      for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) face += carving.at(u + i * du, v + j * dv) * (i === 0 ? 2 : 1) * (j === 0 ? 2 : 1);
+      return -deep * (1 - face / 16);
+    }, undefined, carvingPlace, (s, t) => {
+      // round the collar the points are even by angle; along each flat face of the block they are even by length
+      // (even by angle, they would lie twice as far apart toward a corner as at the middle of a face)
+      const even = -Math.PI / 4 + s * Math.PI * 2;
+      const k = Math.min(3, Math.floor(s * 4));
+      const flat = (k * Math.PI) / 2 + Math.atan((s * 4 - k) * 2 - 1);
+      return lerp(even, flat, squared(t));
     }),
   );
-  parts.push(box(0.4, 0.04, 0.4, 0, 2.7, 0), box(0.35, 0.17, 0.35, 0, 2.74, 0), box(0.39, 0.04, 0.39, 0, 2.91, 0));
+  parts.push(box(0.46, 0.04, 0.46, 0, 2.7, 0), box(0.39, 0.17, 0.39, 0, 2.74, 0), box(0.44, 0.04, 0.44, 0, 2.91, 0));
   return join(parts);
 }
 
@@ -522,76 +564,93 @@ function ragged(x0: number, x1: number, level: number, seed: number): [number, n
 }
 
 /**
- * A cornice of muqarnas along x from 0 to `length`, built upward from y = 0: `tiers` rows of niches, each row
- * standing farther out than the one below and half a pair aside, so that every rib springs from over a niche.
- * It faces north (toward -z) from the wall face at z = 0.
+ * A cornice of muqarnas along x from 0 to `length`, built upward from y = 0 and facing north (toward -z) from the
+ * wall face at z = 0: `tiers` rows of cells, each row standing farther out than the one below and half a cell
+ * aside. `cell` is the width of a cell, `rise` the height of a row, `out` how far each row oversails the last.
  *
- * What makes muqarnas read as muqarnas and not as a honeycomb is its rhythm and its points: the niches are taller
- * than they are wide and pointed at the head, a wide one and a narrow one by turns; the ribs between them come
- * down to a foot that hangs clear of the row beneath; and from the feet of the lowest ribs hang small drops.
- * `cell` is the mean width of a niche, `rise` the height of a row, `out` how far each row oversails the last.
+ * What makes muqarnas is that it has no wall face and no shelf: it is all corbel. Seen from above, the line along
+ * the top of a row is not straight but folded, a prow standing out at every rib and a notch drawn back over the
+ * middle of every cell; the next row springs from that very line, its cells standing on the prows and its ribs
+ * hanging over the notches. So each cell is a little vault that carries the wall from one folded line out to the
+ * next, each rib comes down to a pointed foot that hangs in the open, and between the heads of two cells the face
+ * is folded along the rib into two flat facets. The cells are of two kinds by turns, a tall hooded niche whose
+ * pointed head reaches the top of its row and a lower, shallower one with the folded face standing over it; the
+ * rows differ in the form of their heads; and from the feet hang turned drops, large under the lowest row and
+ * small above.
  */
 function muqarnas(length: number, tiers: number, cell: number, rise: number, out: number): THREE.BufferGeometry {
   const pos: number[] = [];
   const idx: number[] = [];
   const hollow: number[] = [];
-  const NU = 16;
-  const NV = 14;
-  const pair = cell * 2;
-  const wide = cell * 1.24;
+  const NU = 12;
+  const NV = 10;
+  const NOTCH = 0.4;
+  const half = cell / 2;
   const drops: THREE.BufferGeometry[] = [];
   const clamp = (x: number): number => Math.max(0, Math.min(length, x));
+  const shiftOf = (t: number): number => (t % 2 === 0 ? 0 : half);
+  /** how far the line along the top of row `t` stands from the wall at `x` (row -1 is the wall's own face) */
+  const line = (t: number, x: number): number => {
+    if (t < 0) return 0;
+    const from = x + shiftOf(t);
+    const side = Math.abs(from - Math.floor(from / cell) * cell - half) / half;
+    return (t + 1) * out - NOTCH * out * (1 - side);
+  };
+  /** a sheet of the surface: `at` gives a point (x, height, distance out from the wall, how hollow) */
+  const sheet = (nu: number, nv: number, at: (a: number, b: number) => [number, number, number, number]): void => {
+    const base = pos.length / 3;
+    for (let b = 0; b <= nv; b++)
+      for (let a = 0; a <= nu; a++) {
+        const [x, y, z, h] = at(a / nu, b / nv);
+        pos.push(clamp(x), y, -z);
+        hollow.push(h);
+      }
+    for (let b = 0; b < nv; b++)
+      for (let a = 0; a < nu; a++) {
+        const q = base + b * (nu + 1) + a;
+        // (wound to face out from the wall, toward -z)
+        idx.push(q, q + nu + 1, q + 1, q + 1, q + nu + 1, q + nu + 2);
+      }
+  };
+  // a drop: a small turned pendant, eight-sided
+  const drop = (r: number, h: number): THREE.BufferGeometry =>
+    new THREE.LatheGeometry([[0.0005, -h], [r * 0.5, -h * 0.84], [r, -h * 0.55], [r * 0.86, -h * 0.3], [r * 0.4, -h * 0.12], [r * 0.56, 0]].map(([x, y]) => new THREE.Vector2(x, y)), 8);
   for (let t = 0; t < tiers; t++) {
-    const shift = t % 2 === 0 ? 0 : cell;
-    const back = t * out;
-    const pairs = Math.ceil(length / pair) + 2;
-    for (let i = -1; i < pairs; i++) {
-      for (let k = 0; k < 2; k++) {
-        const x0 = i * pair - shift + (k === 0 ? 0 : wide);
-        const w = k === 0 ? wide : pair - wide;
-        if (x0 + w <= 0 || x0 >= length) continue;
-        // the narrow niche is the shallower and its head the lower: the eye reads it as the rib's own face
-        const deep = k === 0 ? 0.92 : 0.6;
-        const crown = k === 0 ? 1 : 0.84;
-        const base = pos.length / 3;
-        for (let b = 0; b <= NV; b++)
-          for (let a = 0; a <= NU; a++) {
-            const u = a / NU;
-            const v = b / NV;
-            const side = Math.abs(2 * u - 1);
-            // the head of the niche: a pointed arch, steep at the sides and meeting in a point over the middle
-            const head = crown * Math.pow(1 - side, 0.5);
-            const across = Math.pow(Math.max(0, 1 - side ** 2.2), 0.7);
-            const recess = v < head ? across * Math.pow(Math.max(0, 1 - Math.pow(v / Math.max(head, 1e-4), 1.9)), 0.62) : 0;
-            pos.push(clamp(x0 + u * w), t * rise + v * rise, -(back + out * (1 - deep * recess)));
-            hollow.push(recess * (k === 0 ? 1 : 0.7));
-          }
-        for (let b = 0; b < NV; b++)
-          for (let a = 0; a < NU; a++) {
-            const q = base + b * (NU + 1) + a;
-            // (wound to face out from the wall, toward -z)
-            idx.push(q, q + NU + 1, q + 1, q + 1, q + NU + 1, q + NU + 2);
-          }
-        // the underside of the row, from the front of the row beneath out to the feet of the ribs: without it a
-        // diver looking up sees through the cornice
-        const under = pos.length / 3;
-        for (let a = 0; a <= NU; a++) {
-          const front = base + a;
-          pos.push(pos[front * 3]!, t * rise, -back, pos[front * 3]!, t * rise, pos[front * 3 + 2]!);
-          hollow.push(0.35, 0.1);
-        }
-        for (let a = 0; a < NU; a++) {
-          const q = under + a * 2;
-          idx.push(q, q + 1, q + 2, q + 2, q + 1, q + 3);
-        }
-        // a drop hangs from the foot of every rib of the lowest row, and from every other one above it
-        const at = x0;
-        if (at > 0.02 && at < length - 0.02 && (t === 0 || k === 0)) {
-          const h = rise * (t === 0 ? 0.46 : 0.3);
-          const drop = new THREE.ConeGeometry(Math.min(w, pair - w) * 0.3, h, 4, 1).rotateY(Math.PI / 4).rotateX(Math.PI);
-          drop.scale(1, 1, (out * 0.62) / (Math.min(w, pair - w) * 0.42));
-          drops.push(drop.translate(at, t * rise - h / 2, -(back + out * 0.66)));
-        }
+    const shift = shiftOf(t);
+    const count = Math.ceil(length / cell) + 2;
+    for (let i = -1; i < count; i++) {
+      const x0 = i * cell - shift;
+      if (x0 + cell <= 0 || x0 >= length) continue;
+      const xc = x0 + half;
+      // the kinds by turns on the even rows; the odd rows are all tall niches, of a narrower head
+      const tall = t % 2 === 1 || (i + (t >> 1)) % 2 === 0;
+      const head = (side: number): number => Math.max(1e-4, tall ? Math.pow(1 - side, t % 2 === 1 ? 0.58 : 0.4) : 0.68 * Math.pow(1 - side, 0.5));
+      // the vault: from the folded line beneath to its own head
+      sheet(NU, NV, (a, q) => {
+        const u = 2 * a - 1;
+        const side = Math.abs(u);
+        const x = xc + u * half;
+        const low = line(t - 1, x);
+        const top = line(t, x);
+        // (a niche rises from the line beneath and leans out as it climbs, until it is a hood under its head;
+        // the lower kind leans more evenly and is hooded less)
+        const g = 1 - Math.pow(Math.max(0, 1 - Math.pow(q, tall ? 1.9 : 1.5)), tall ? 0.62 : 0.8);
+        return [x, (t + q * head(side)) * rise, low + (top - low) * g, (tall ? 1 : 0.7) * (1 - 0.5 * q) * Math.pow(Math.max(0, 1 - side ** 2.2), 0.7)];
+      });
+      // the two facets over its head, one to each side, folded along the ribs
+      for (const from of [-1, 0])
+        sheet(NU / 2, 2, (a, r) => {
+          const u = from + a;
+          const side = Math.abs(u);
+          const x = xc + u * half;
+          const h = head(side);
+          return [x, (t + h + r * (1 - h)) * rise, line(t, x), 0.04];
+        });
+      // a drop from the foot of the rib at the cell's west side
+      if (x0 > 0.02 && x0 < length - 0.02) {
+        const low = t === 0;
+        const d = drop(cell * (low ? 0.15 : 0.1), rise * (low ? 0.4 : 0.2));
+        drops.push(d.translate(x0, t * rise + 0.004, -(line(t, x0) - out * (low ? 0.3 : 0.24))));
       }
     }
   }
@@ -600,8 +659,9 @@ function muqarnas(length: number, tiers: number, cell: number, rise: number, out
   g.setAttribute("cavity", new THREE.Float32BufferAttribute(hollow, 1));
   g.setIndex(idx);
   g.computeVertexNormals();
-  // the plain moulding that the rows carry, and the foot they spring from
-  return join([g, ...drops, box(length, 0.12, tiers * out + 0.07, length / 2, tiers * rise, -(tiers * out + 0.07) / 2), box(length, 0.05, 0.05, length / 2, -0.05, -0.025)]);
+  // the mouldings that the rows carry (a fillet and the coping over it), and the bead they spring from
+  const reach = tiers * out;
+  return join([g, ...drops, box(length, 0.035, reach + 0.03, length / 2, tiers * rise, -(reach + 0.03) / 2), box(length, 0.085, reach + 0.08, length / 2, tiers * rise + 0.035, -(reach + 0.08) / 2), box(length, 0.05, 0.05, length / 2, -0.05, -0.025)]);
 }
 
 /** An eight-pointed star in plan (two squares crossed), for the basin. */
@@ -704,6 +764,8 @@ export class Court {
     const rnd = seeded(seed + 77);
     const blocks = blockMaterial(looks, y0);
     const marble = marbleMaterial(y0);
+    // the capitals' carving: drawn once, cut into the shape and read by the columns' marble
+    const carving = capitalCarving();
 
     // ---- the platform, its steps toward the north, and the paving
     const platform: THREE.BufferGeometry[] = [box(HALF_W * 2 + 1.0, 3.0, HALF_D * 2 + 1.0, 0, -3.06, 0)];
@@ -753,11 +815,11 @@ export class Court {
     }
 
     // ---- the portico: columns, and over them the arcade under its pierced plaster. The east bay is down.
-    const col = column();
+    const col = column(carving);
     const standing = COLUMNS.map((cx) => col.clone().translate(cx, 0, PORTICO_Z));
     // the fallen one: lying where the east bay stood, its foot toward the platform's edge
     const fallen = col.clone().rotateZ(-Math.PI / 2 + 0.05).rotateY(0.5).translate(5.4, 0.12, PORTICO_Z + 1.5);
-    add(join([...standing, fallen]), marble, "columns");
+    add(join([...standing, fallen]), marbleMaterial(y0, carving.texture), "columns");
     const west = COLUMNS[0] - 0.2;
     const east = COLUMNS[COLUMNS.length - 1]! + 0.2;
     const arcade: [number, number][] = [[west, IMPOST_Y]];

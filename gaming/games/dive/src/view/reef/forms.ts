@@ -128,145 +128,321 @@ export function massive(detail: number, seed: number): THREE.BufferGeometry {
   return g;
 }
 
+const ramp = (a: number, b: number, x: number): number => fade(Math.max(0, Math.min(1, (x - a) / (b - a))));
+const Y_AXIS = new THREE.Vector3(0, 1, 0);
+
 /**
- * A table coral: a plate spread from a stalk, its rim thin and uneven, its top a turf of small upright branches.
- * Radius one metre, the top near y = 0, the stalk going down to −0.45.
- * uv.y says which part: 0 the top, 1 the underside and stalk, 0.5 a branchlet (whose uv.x runs from foot to tip);
- * on the top and the underside uv.x runs from the middle (0) to the rim (1).
+ * A short blunt finger, one unit tall and one unit in radius at its foot, standing on y = 0 with a rounded end:
+ * a branchlet of a table. uv.x runs from its foot (0) to its tip (1); uv.y is whatever the shape it stands on asks.
  */
-export function table(rings: number, spokes: number, nubs: number, seed: number): THREE.BufferGeometry {
+function finger(sides: number, part: number): THREE.BufferGeometry {
+  const profile: [number, number][] = sides >= 5 ? [[1, 0], [0.86, 0.55], [0.6, 0.88], [0, 1]] : [[1, 0], [0.68, 0.8], [0, 1]];
+  const n = profile.length - 1;
+  return grid(sides, n, (u, v) => {
+    const [r, y] = profile[Math.round(v * n)]!;
+    const a = u * 2 * Math.PI;
+    return [Math.cos(a) * r, y, Math.sin(a) * r];
+  }, (_u, v) => [profile[Math.round(v * n)]![1], part], true);
+}
+
+/** How tall the turf of a table stands above its plate, in the shape's own measure (a table one metre in radius). */
+const TURF = 0.017;
+/** How much farther out the top of the turf stands than its foot: the branchlets lean outward, most at the rim. */
+export const TURF_LEAN = 0.014;
+
+/**
+ * A table coral: a plate spread from a stalk, thin and uneven at the rim, its top a turf of short blunt branchlets.
+ * The branchlets of a real table stand a finger's width apart, tens of thousands of them: far too many to build
+ * one by one, and a few thousand big ones look like a bed of nails. So the turf is drawn in `layers` thin sheets
+ * laid one over another above the plate, and the material cuts each sheet down to the branchlets' own
+ * cross-sections at that height (corals.ts, tableMaterial): from any side they stand as solid pegs, at their true
+ * size and number. Round the rim, `fringe` real tips reach out past the edge, so that the edge is a fringe of
+ * growing ends and not a line. Radius one metre, the top near y = 0, the stalk going down to −0.45.
+ * uv.y says which part: 0 the plate's top, 1 the underside and stalk, 0.5 a tip of the fringe (whose uv.x runs
+ * from foot to end), and from 0.1 to 0.3 a sheet of the turf (0.1 at the plate, 0.3 at the branchlets' ends); on
+ * all but the fringe uv.x runs from the middle (0) to the rim (1).
+ */
+export function table(rings: number, spokes: number, layers: number, fringe: number, seed: number): THREE.BufferGeometry {
   const rnd = seeded(seed * 7919 + 13);
   const ph = [rnd() * 6.283, rnd() * 6.283, rnd() * 6.283, rnd() * 6.283];
   // (the fine scallops of the rim only where there are spokes enough to draw them: on a coarse shape they would
   // come out as the points of a star)
   const fineRim = spokes >= 40 ? 1 : 0;
-  const outline = (a: number) => 1 + 0.11 * Math.sin(3 * a + ph[0]!) + 0.06 * Math.sin(5 * a + ph[1]!) + fineRim * (0.045 * Math.sin(9 * a + ph[2]!) + 0.03 * Math.sin(17 * a + ph[3]!));
+  const outline = (a: number) => 1 + 0.11 * Math.sin(3 * a + ph[0]!) + 0.06 * Math.sin(5 * a + ph[1]!) + fineRim * (0.04 * Math.sin(9 * a + ph[2]!) + 0.025 * Math.sin(17 * a + ph[3]!));
   const topY = (u: number, a: number) => 0.05 * u * u * Math.sin(2 * a + ph[1]!) + 0.035 * u * Math.sin(4 * a + ph[2]!) - 0.03 * u * u;
-  const top = grid(spokes, rings, (s, u) => {
-    const a = s * 2 * Math.PI;
-    const r = u * outline(a);
-    return [Math.cos(a) * r, topY(u, a), Math.sin(a) * r];
-  }, (_s, u) => [u, 0], true);
-  // the underside: thick at the middle, a knife's edge at the rim, drawn down into a stalk
+  const sheet = (h: number, part: number, nu: number, nv: number): THREE.BufferGeometry =>
+    grid(nu, nv, (s, u) => {
+      const a = s * 2 * Math.PI;
+      const r = u * outline(a) * (1 + TURF_LEAN * h);
+      return [Math.cos(a) * r, topY(u, a) + TURF * h, Math.sin(a) * r];
+    }, (_s, u) => [u, part], true);
+  const top = sheet(0, 0, spokes, rings);
+  // the underside: thick at the middle, a finger's width at the rim, drawn down into a stalk
   const under = grid(spokes, rings, (s, u) => {
     const a = -s * 2 * Math.PI;
     const r = u * outline(a);
-    const thick = 0.03 + 0.17 * Math.pow(1 - u, 1.4) + 0.3 * Math.pow(Math.max(0, 1 - u / 0.34), 2);
+    const thick = 0.009 + 0.17 * Math.pow(1 - u, 1.4) + 0.3 * Math.pow(Math.max(0, 1 - u / 0.34), 2);
     const pinch = u < 0.3 ? 0.55 + 0.45 * (u / 0.3) : 1;
     return [Math.cos(a) * r * pinch, topY(u, a) - thick, Math.sin(a) * r * pinch];
   }, (_s, u) => [u, 1], true);
   const parts = [top, under];
-  if (nubs > 0) {
-    const cone = new THREE.ConeGeometry(1, 1, 5, 1, true);
-    cone.translate(0, 0.5, 0);
-    const cuv = cone.getAttribute("uv") as THREE.BufferAttribute;
-    const cp = cone.getAttribute("position") as THREE.BufferAttribute;
-    for (let i = 0; i < cuv.count; i++) cuv.setXY(i, cp.getY(i), 0.5);
+  for (let k = 1; k <= layers; k++) parts.push(sheet(k / layers, 0.1 + (0.2 * k) / layers, Math.max(12, Math.round(spokes * 0.75)), Math.max(4, Math.round(rings * 0.55))));
+  if (fringe > 0) {
+    const tip = finger(5, 0.5);
     const m = new THREE.Matrix4();
     const q = new THREE.Quaternion();
-    const e = new THREE.Euler();
-    for (let k = 0; k < nubs; k++) {
-      const a = rnd() * 2 * Math.PI;
-      const u = Math.sqrt(rnd()) * 0.97;
+    const d = new THREE.Vector3();
+    for (let k = 0; k < fringe; k++) {
+      const a = ((k + rnd() * 0.8) / fringe) * 2 * Math.PI;
+      const u = 0.95 + 0.045 * rnd();
       const r = u * outline(a);
-      const h = 0.04 + 0.05 * rnd();
-      const w = 0.012 + 0.009 * rnd();
-      e.set((rnd() - 0.5) * 0.7 + Math.sin(a) * u * 0.3, rnd() * 6.283, (rnd() - 0.5) * 0.7 - Math.cos(a) * u * 0.3);
-      m.compose(new THREE.Vector3(Math.cos(a) * r, topY(u, a) - 0.004, Math.sin(a) * r), q.setFromEuler(e), new THREE.Vector3(w, h, w));
-      parts.push(cone.clone().applyMatrix4(m));
+      // lying nearly flat, pointing out and a little up, each a little its own way
+      const tilt = 1.05 + 0.4 * rnd();
+      const ja = a + (rnd() - 0.5) * 0.7;
+      d.set(Math.cos(ja) * Math.sin(tilt), Math.cos(tilt), Math.sin(ja) * Math.sin(tilt)).normalize();
+      const w = 0.004 + 0.0022 * rnd();
+      m.compose(new THREE.Vector3(Math.cos(a) * r, topY(u, a) + TURF * 0.2, Math.sin(a) * r), q.setFromUnitVectors(Y_AXIS, d), new THREE.Vector3(w, 0.028 + 0.03 * rnd(), w));
+      parts.push(tip.clone().applyMatrix4(m));
     }
   }
   return finish(parts);
 }
 
 /**
- * A plating coral: thin plates curling up and outward from one foot, tier over tier, their rims ruffled.
- * About one metre across. uv.x runs from the foot of a plate (0) to its rim (1); uv.y across it.
+ * A plating coral: shelves that grow out and a little up from one foot, tier over tier in a whorl, the lower ones
+ * the widest. Each is a rounded lobe with a body of its own (a thumb thick at the foot, a few millimetres at the
+ * rim, the rim a rounded lip) and a ruffled edge. About one metre across.
+ * uv.x runs from the foot of a plate (0) to its rim (1); uv.y across it, with 2 added on the underside.
  */
 export function plates(count: number, nu: number, nv: number, seed: number): THREE.BufferGeometry {
   const rnd = seeded(seed * 104729 + 5);
   const parts: THREE.BufferGeometry[] = [];
+  const rows = 2 * nu + 2;
   for (let k = 0; k < count; k++) {
     const tier = k / Math.max(1, count - 1);
-    const facing = k * 2.4 + rnd() * 0.8;
-    const span = 1.5 + rnd() * 1.1;
-    const reach = (0.5 + 0.45 * rnd()) * (1 - 0.35 * tier);
-    const tilt = 0.12 + 0.3 * tier + 0.12 * rnd();
-    const lift = 0.03 + 0.3 * tier;
+    const facing = k * 2.4 + rnd() * 0.6;
+    const span = 2.1 + rnd() * 0.9;
+    const reach = (0.5 + 0.38 * rnd()) * (1 - 0.5 * tier);
+    const tilt = 0.08 + 0.62 * tier + 0.1 * rnd();
+    const lift = 0.02 + 0.27 * tier;
     const p1 = rnd() * 6.283;
     const p2 = rnd() * 6.283;
+    const p3 = rnd() * 6.283;
+    const topAt = (u: number, w: number): [number, number, number] => {
+      // a fan, narrow where it leaves the foot, its outline a rounded lobe with smaller lobes on it
+      const a = facing + ((w * span) / 2) * (0.3 + 0.7 * u);
+      const edge = 1 - 0.52 * Math.abs(w) ** 3;
+      const lobes = 1 + u * (0.075 * Math.sin(w * 5 + p1) + 0.04 * Math.sin(w * 11 + p2));
+      const r = reach * (0.05 + 0.95 * u) * edge * lobes;
+      // rising with its tier, cupped toward the rim, and the rim ruffled
+      const y = lift + Math.sin(tilt) * r * 0.8 + 0.1 * reach * u * u + u * u * (0.04 * Math.sin(w * 7 + p1) + 0.022 * u * Math.sin(w * 15 + p3)) - 0.05 * (1 - u);
+      return [Math.cos(a) * r, y, Math.sin(a) * r];
+    };
+    const thick = (u: number, w: number): number => (0.006 + 0.034 * (1 - u) ** 1.5) * (1 - Math.abs(w) ** 6);
     parts.push(
-      grid(nu, nv, (u, v) => {
+      grid(nv, rows, (v, s) => {
+        const j = Math.round(s * rows);
         const w = v * 2 - 1;
-        const a = facing + (w * span) / 2;
-        const r = reach * (0.1 + 0.9 * u) * (1 - 0.22 * w * w * u);
-        const y = lift + Math.tan(tilt) * r * 0.55 * u + 0.05 * u * u * Math.sin(w * 6 + p1) + 0.028 * u * u * Math.sin(w * 13 + p2) - 0.05 * (1 - u);
-        return [Math.cos(a) * r, y, Math.sin(a) * r];
-      }, (u, v) => [u, v]),
+        if (j <= nu) return topAt(j / nu, w);
+        if (j === nu + 1) {
+          // the lip: the rim carried a little outward, half-way down its own thickness
+          const [x, y, z] = topAt(1, w);
+          const push = 1 + 0.005 / reach;
+          return [x * push, y - thick(1, w) * 0.5, z * push];
+        }
+        const u = 1 - (j - nu - 2) / nu;
+        const [x, y, z] = topAt(u, w);
+        return [x, y - thick(u, w), z];
+      }, (v, s) => {
+        const j = Math.round(s * rows);
+        return j <= nu ? [j / nu, v] : j === nu + 1 ? [1, v] : [1 - (j - nu - 2) / nu, v + 2];
+      }),
     );
   }
+  // the foot they all grow from
+  const footRows = 4;
+  const foot: [number, number][] = [[0.17, -0.07], [0.15, 0.02], [0.11, 0.12], [0.07, 0.24], [0.0, 0.32]];
+  parts.push(
+    grid(Math.max(6, Math.round(nv / 3)), footRows, (u, v) => {
+      const [r0, y] = foot[Math.round(v * footRows)]!;
+      const a = u * 2 * Math.PI;
+      const r = r0 * (0.85 + 0.3 * noise3(Math.cos(a) * 1.3, y * 5, Math.sin(a) * 1.3, seed + 3));
+      return [Math.cos(a) * r, y, Math.sin(a) * r];
+    }, () => [0.12, 0.5], true),
+  );
   return finish(parts);
 }
 
-/** A flat sheet for a sea fan, standing in the x-y plane, one metre tall, gently cupped. uv covers the picture. */
-export function fanSheet(n: number): THREE.BufferGeometry {
-  const g = grid(n, n, (u, v) => {
-    const x = (u - 0.5) * 1.05;
-    return [x, v, 0.1 * v * Math.sin(u * Math.PI) - 0.05 * v + 0.04 * Math.sin(v * 4.2) * (u - 0.5)];
-  }, (u, v) => [u, v]);
-  g.computeVertexNormals();
-  g.computeBoundingBox();
-  g.computeBoundingSphere();
-  return g;
+/** One stretch of a sea fan's branch, in the square its picture is drawn in (x across, y up, both 0 to 1). */
+interface Twig {
+  ax: number;
+  ay: number;
+  bx: number;
+  by: number;
+  /** its width at either end, in the same measure */
+  wa: number;
+  wb: number;
+  /** which branch it is a stretch of (−1: a bridge between two branches) */
+  branch: number;
 }
-
 /**
- * The picture of a sea fan: a net of branches in one plane, each forking and forking again, drawn in white on
- * nothing. Red carries the branch (and, brighter, the polyps that stand along it); alpha is where the fan is.
+ * How a sea fan grows: in one plane, each branch forking and forking again and tapering as it goes, and where two
+ * twigs come near they join, so that the whole is a net and not a tree. The same fan from the same seed, wherever
+ * it is asked for: its picture and its solid branches are both made from this.
  */
-export function fanPicture(seed: number, size = 1024): THREE.CanvasTexture {
-  const canvas = document.createElement("canvas");
-  canvas.width = canvas.height = size;
-  const c = canvas.getContext("2d")!;
-  c.clearRect(0, 0, size, size);
-  c.lineCap = "round";
+function fanTree(seed: number): Twig[] {
   const rnd = seeded(seed * 15485863 + 3);
-  const dots: [number, number, number][] = [];
+  const out: Twig[] = [];
+  const ends: { x: number; y: number; branch: number; w: number }[] = [];
+  let branches = 0;
   const grow = (x: number, y: number, angle: number, length: number, width: number, depth: number): void => {
+    const id = branches++;
     const steps = 4;
     let px = x;
     let py = y;
     let a = angle;
     for (let s = 0; s < steps; s++) {
-      a += (rnd() - 0.5) * 0.22;
+      a += (rnd() - 0.5) * 0.24;
       const nx = px + Math.sin(a) * (length / steps);
-      const ny = py - Math.cos(a) * (length / steps);
-      c.strokeStyle = "rgb(150,150,150)";
-      c.lineWidth = Math.max(1.1, width * (1 - (0.25 * s) / steps));
-      c.beginPath();
-      c.moveTo(px, py);
-      c.lineTo(nx, ny);
-      c.stroke();
-      if (width < 5) dots.push([nx, ny, Math.max(1.2, width * 0.75)]);
+      const ny = py + Math.cos(a) * (length / steps);
+      out.push({ ax: px, ay: py, bx: nx, by: ny, wa: width * (1 - (0.25 * s) / steps), wb: width * (1 - (0.25 * (s + 1)) / steps), branch: id });
+      if (depth >= 5) ends.push({ x: nx, y: ny, branch: id, w: width });
       px = nx;
       py = ny;
     }
-    if (depth >= 9 || width < 1.15 || py < size * 0.03 || px < size * 0.03 || px > size * 0.97) return;
-    const kids = depth < 2 ? 3 : rnd() < 0.72 ? 2 : 3;
+    if (depth >= 8 || width < 0.0026 || py > 0.965 || px < 0.035 || px > 0.965) return;
+    const kids = depth < 2 ? 3 : rnd() < 0.8 ? 2 : 3;
     const spread = 0.34 + 0.3 * rnd();
     for (let k = 0; k < kids; k++) {
       const t = k / (kids - 1) - 0.5;
       grow(px, py, a + t * spread * 2 + (rnd() - 0.5) * 0.16, length * (0.7 + 0.16 * rnd()), width * (0.7 + 0.08 * rnd()), depth + 1);
     }
   };
-  grow(size * 0.5, size * 0.995, 0, size * 0.2, size * 0.02, 0);
-  // the polyps: pale points along the fine branches
-  c.fillStyle = "rgb(255,255,255)";
-  for (const [x, y, r] of dots) {
-    if (rnd() < 0.5) continue;
+  grow(0.5, 0.004, 0, 0.2, 0.03, 0);
+  // the bridges: each fine twig's joint reaches for the nearest joint of another branch, if one is close by
+  const cell = 0.024;
+  const buckets = new Map<number, number[]>();
+  const key = (x: number, y: number) => Math.floor(x / cell) * 4096 + Math.floor(y / cell);
+  ends.forEach((e, i) => {
+    const k = key(e.x, e.y);
+    const list = buckets.get(k);
+    if (list) list.push(i);
+    else buckets.set(k, [i]);
+  });
+  const joined = new Set<number>();
+  ends.forEach((e, i) => {
+    if (joined.has(i)) return;
+    let best = -1;
+    let bestD = 0.023;
+    for (let dx = -1; dx <= 1; dx++)
+      for (let dy = -1; dy <= 1; dy++)
+        for (const j of buckets.get(key(e.x + dx * cell, e.y + dy * cell)) ?? []) {
+          const o = ends[j]!;
+          if (o.branch === e.branch || joined.has(j)) continue;
+          const dist = Math.hypot(o.x - e.x, o.y - e.y);
+          if (dist > 0.007 && dist < bestD) {
+            bestD = dist;
+            best = j;
+          }
+        }
+    if (best < 0) return;
+    joined.add(i);
+    joined.add(best);
+    const o = ends[best]!;
+    const w = Math.min(e.w, o.w) * 0.7;
+    out.push({ ax: e.x, ay: e.y, bx: o.x, by: o.y, wa: w, wb: w, branch: -1 });
+  });
+  return out;
+}
+
+/** Where a point of the fan's picture stands: a sheet in the x-y plane, one metre tall, gently cupped. */
+const fanAt = (u: number, v: number): [number, number, number] => [(u - 0.5) * 1.05, v, 0.1 * v * Math.sin(u * Math.PI) - 0.05 * v + 0.04 * Math.sin(v * 4.2) * (u - 0.5)];
+
+/**
+ * A sea fan. Its fine net is a picture on a sheet (fanPicture); its trunk and every branch at least `thick` wide
+ * are solid, round and tapering, so that from beside it the fan has a body and from close its ribs stand out of
+ * the net. One metre tall. uv covers the picture; on the solid branches 2 is added to uv.x (and the rest of the
+ * uv is the place in the picture of the branch's own middle line).
+ */
+export function fan(n: number, seed: number, thick: number, radial: number): THREE.BufferGeometry {
+  const parts: THREE.BufferGeometry[] = [grid(n, n, fanAt, (u, v) => [u, v])];
+  if (radial >= 3) {
+    const twigs = fanTree(seed).filter((t) => t.branch >= 0);
+    for (let i = 0; i < twigs.length; ) {
+      let j = i;
+      while (j < twigs.length && twigs[j]!.branch === twigs[i]!.branch) j++;
+      const run = twigs.slice(i, j);
+      i = j;
+      if (run[0]!.wa < thick) continue;
+      const pts: [number, number, number][] = [[run[0]!.ax, run[0]!.ay, run[0]!.wa], ...run.map((t): [number, number, number] => [t.bx, t.by, t.wb])];
+      const segs = pts.length - 1;
+      const at = (t: number) => pts[Math.min(segs, Math.round(t * segs))]!;
+      const g = tube((t) => fanAt(at(t)[0], at(t)[1]), (t) => at(t)[2] * 0.56, segs, radial);
+      const uvs = g.getAttribute("uv") as THREE.BufferAttribute;
+      for (let row = 0; row <= segs; row++) for (let c = 0; c <= radial; c++) uvs.setXY(row * (radial + 1) + c, 2 + pts[row]![0], pts[row]![1]);
+      parts.push(g);
+    }
+    // the holdfast: the fan's foot spread on the rock
+    const foot: [number, number][] = [[0.062, -0.035], [0.04, -0.012], [0.022, 0.012], [0.015, 0.04]];
+    parts.push(
+      grid(Math.max(5, radial + 2), 3, (u, v) => {
+        const [r0, y] = foot[Math.round(v * 3)]!;
+        const a = u * 2 * Math.PI;
+        const r = r0 * (0.8 + 0.4 * noise3(Math.cos(a) * 1.7, y * 9, Math.sin(a) * 1.7, seed + 11));
+        const [x, , z] = fanAt(0.5, Math.max(0, y));
+        return [x + Math.cos(a) * r, y, z + Math.sin(a) * r * 0.8];
+      }, () => [2.5, 0.006], true),
+    );
+  }
+  return finish(parts);
+}
+
+/**
+ * The picture of a sea fan's net: every branch of the fan drawn in its true width, darker at its edges than along
+ * its middle (it is round), and the fine twigs fringed on both sides with polyps. Red carries the light and shade
+ * (and, brightest, the polyps); alpha is where the fan is.
+ */
+export function fanPicture(seed: number, size = 2048): THREE.CanvasTexture {
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = size;
+  const c = canvas.getContext("2d")!;
+  c.clearRect(0, 0, size, size);
+  c.lineCap = "round";
+  const rnd = seeded(seed * 32452867 + 7);
+  const twigs = fanTree(seed);
+  const X = (x: number) => x * size;
+  const Y = (y: number) => (1 - y) * size;
+  const least = 0.0024;
+  const stroke = (t: Twig, share: number, shade: number): void => {
+    c.strokeStyle = `rgb(${shade},${shade},${shade})`;
+    c.lineWidth = Math.max(1.4, Math.max(least, (t.wa + t.wb) / 2) * share * size);
     c.beginPath();
-    c.arc(x + (rnd() - 0.5) * r * 2, y + (rnd() - 0.5) * r * 2, r * 0.6, 0, 6.283);
-    c.fill();
+    c.moveTo(X(t.ax), Y(t.ay));
+    c.lineTo(X(t.bx), Y(t.by));
+    c.stroke();
+  };
+  // the fine ones first, so that a rib lies over the twigs that leave it
+  const order = [...twigs].sort((a, b) => a.wa - b.wa);
+  for (const t of order) stroke(t, 1, 104);
+  for (const t of order) stroke(t, 0.52, 172);
+  // the polyps: pale points standing off both sides of the fine twigs
+  c.fillStyle = "rgb(255,255,255)";
+  for (const t of twigs) {
+    const w = Math.max(least, (t.wa + t.wb) / 2);
+    if (w > 0.0075) continue;
+    const len = Math.hypot(t.bx - t.ax, t.by - t.ay);
+    if (len < 1e-5) continue;
+    const nx = -(t.by - t.ay) / len;
+    const ny = (t.bx - t.ax) / len;
+    const count = Math.max(1, Math.round(len / 0.0042));
+    for (let i = 0; i < count; i++) {
+      if (rnd() < 0.3) continue;
+      const along = (i + 0.2 + 0.6 * rnd()) / count;
+      const side = (i % 2 ? 1 : -1) * (w / 2 + 0.0009 + 0.0008 * rnd());
+      c.beginPath();
+      c.arc(X(t.ax + (t.bx - t.ax) * along + nx * side), Y(t.ay + (t.by - t.ay) * along + ny * side), size * (0.0009 + 0.0004 * rnd()), 0, 6.283);
+      c.fill();
+    }
   }
   const t = new THREE.CanvasTexture(canvas);
   t.colorSpace = THREE.NoColorSpace;
@@ -277,8 +453,8 @@ export function fanPicture(seed: number, size = 1024): THREE.CanvasTexture {
   return t;
 }
 
-/** A tube along a bending path: rings of `radial` points. `r(t)` is its radius; uv is (round, along). */
-function tube(path: (t: number) => [number, number, number], r: (t: number) => number, segs: number, radial: number, uvY: (t: number) => number = (t) => t): THREE.BufferGeometry {
+/** A tube along a bending path: rings of `radial` points. `r(t, u)` is its radius (u the way round); uv is (round, along). */
+function tube(path: (t: number) => [number, number, number], r: (t: number, u: number) => number, segs: number, radial: number, uvY: (t: number) => number = (t) => t): THREE.BufferGeometry {
   const pts: THREE.Vector3[] = [];
   for (let i = 0; i <= segs; i++) pts.push(new THREE.Vector3(...path(i / segs)));
   const up = new THREE.Vector3(0.31, 0.2, 0.93).normalize();
@@ -291,65 +467,151 @@ function tube(path: (t: number) => [number, number, number], r: (t: number) => n
     a.crossVectors(tan, up).normalize();
     b.crossVectors(tan, a);
     const ang = u * 2 * Math.PI;
-    const rad = r(t);
+    const rad = r(t, u);
     const p = pts[i]!;
     return [p.x + (a.x * Math.cos(ang) + b.x * Math.sin(ang)) * rad, p.y + (a.y * Math.cos(ang) + b.y * Math.sin(ang)) * rad, p.z + (a.z * Math.cos(ang) + b.z * Math.sin(ang)) * rad];
   }, (u, t) => [u, uvY(t)], true);
 }
 
 /**
- * Sea whips: a handful of slender rods from one foot, the tallest one metre. uv.y runs from foot (0) to tip (1).
+ * Sea whips: a sheaf of slender rods from one foot, the tallest one metre, each a little crooked, blunt at its end
+ * and (in the close shape) knotted all along with the cups its polyps sit in. uv.y runs from foot (0) to tip (1).
  */
 export function whips(count: number, segs: number, radial: number, seed: number): THREE.BufferGeometry {
   const rnd = seeded(seed * 49979687 + 11);
   const parts: THREE.BufferGeometry[] = [];
+  const knotted = segs >= 48;
   for (let k = 0; k < count; k++) {
     const a = rnd() * 6.283;
-    const lean = 0.08 + 0.3 * rnd();
-    const h = 0.5 + 0.5 * rnd();
+    const lean = 0.06 + 0.3 * rnd();
+    const h = k === 0 ? 1 : 0.42 + 0.58 * rnd();
     const bend = (rnd() - 0.5) * 0.5;
-    const fx = Math.cos(a) * 0.06 * rnd();
-    const fz = Math.sin(a) * 0.06 * rnd();
-    const thick = 0.011 + 0.006 * rnd();
-    parts.push(tube((t) => [fx + Math.cos(a) * lean * h * t * t + Math.cos(a + 1.57) * bend * 0.2 * Math.sin(t * 3.1), h * t - 0.03, fz + Math.sin(a) * lean * h * t * t + Math.sin(a + 1.57) * bend * 0.2 * Math.sin(t * 3.1)], (t) => thick * (1 - 0.45 * t) * (t > 0.97 ? 0.4 : 1), segs, radial));
+    const wave = rnd() * 6.283;
+    const fx = Math.cos(a) * 0.07 * rnd();
+    const fz = Math.sin(a) * 0.07 * rnd();
+    const thick = 0.0085 + 0.004 * rnd();
+    parts.push(
+      tube(
+        (t) => {
+          const out = lean * h * t * t;
+          const side = bend * 0.2 * Math.sin(t * 3.1) + 0.012 * Math.sin(t * 9 * h + wave);
+          return [fx + Math.cos(a) * out + Math.cos(a + 1.57) * side, h * t - 0.03, fz + Math.sin(a) * out + Math.sin(a + 1.57) * side];
+        },
+        (t, u) => {
+          const taper = (1 - 0.38 * t) * (t > 0.992 ? 0.5 : 1);
+          if (!knotted) return thick * taper;
+          const b = u * 2 * Math.PI;
+          const knot = noise3(Math.cos(b) * 1.4 + k * 7.3, t * h * 120, Math.sin(b) * 1.4, seed + 5) - 0.5;
+          return thick * taper * (1 + 0.34 * knot);
+        },
+        segs,
+        radial,
+      ),
+    );
   }
   return finish(parts);
 }
 
 /**
- * A soft coral: a pale, half-clear trunk that forks into arms, each arm ending in bunches of polyps. One metre
- * tall. uv.y is 0 on trunk and arms and 1 on the bunches; uv.x runs along each.
+ * A bunch of polyps: a ball of small domes pressed together, each dome one polyp, as a head of cauliflower is made.
+ * Radius one. uv.x is how far up its dome a point is (0 in the crease between two, 1 on the crown); uv.y is 1.
+ */
+function bunchOf(detail: number, domes: number, seed: number): THREE.BufferGeometry {
+  const ico = new THREE.IcosahedronGeometry(1, detail);
+  ico.deleteAttribute("normal");
+  ico.deleteAttribute("uv");
+  const g = mergeVertices(ico, 1e-5);
+  const p = g.getAttribute("position") as THREE.BufferAttribute;
+  const uv = new Float32Array(p.count * 2);
+  const rnd = seeded(seed * 2654435 + 41);
+  const centres: [number, number, number][] = [];
+  for (let i = 0; i < domes; i++) {
+    // spread evenly on the ball, then each nudged
+    const y = 1 - (2 * (i + 0.5)) / domes;
+    const r = Math.sqrt(1 - y * y);
+    const a = i * 2.399963 + (rnd() - 0.5) * 0.5;
+    const v = new THREE.Vector3(Math.cos(a) * r, y + (rnd() - 0.5) * 0.25, Math.sin(a) * r).normalize();
+    centres.push([v.x, v.y, v.z]);
+  }
+  // the angle a dome spans, from the share of the ball that is its own
+  const reach = Math.acos(1 - 2 / Math.max(2, domes)) * 1.12;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i);
+    const y = p.getY(i);
+    const z = p.getZ(i);
+    let near = -1;
+    for (const c of centres) near = Math.max(near, x * c[0] + y * c[1] + z * c[2]);
+    const off = Math.acos(Math.min(1, near)) / reach;
+    const dome = domes > 0 ? Math.sqrt(Math.max(0, 1 - off * off)) : 0.6;
+    const r = 0.82 + 0.24 * dome;
+    p.setXYZ(i, x * r, y * r, z * r);
+    uv[i * 2] = dome;
+    uv[i * 2 + 1] = 1;
+  }
+  g.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
+  return g;
+}
+
+/**
+ * A soft coral of the cauliflower kind: a pale, fluted trunk, half clear, that forks into arms and the arms into
+ * twigs, each twig and each arm ending in a head of polyps, with smaller heads along the arms. One metre tall.
+ * uv.y is 0 on trunk, arms and twigs (uv.x running round them) and 1 on the heads (uv.x as in bunchOf).
  */
 export function softTree(arms: number, bunchDetail: number, segs: number, radial: number, seed: number): THREE.BufferGeometry {
   const rnd = seeded(seed * 86028121 + 17);
   const parts: THREE.BufferGeometry[] = [];
-  parts.push(tube((t) => [0.04 * Math.sin(t * 2.2), 0.5 * t - 0.04, 0.03 * Math.sin(t * 1.7 + 1)], (t) => 0.085 - 0.03 * t, segs, radial, () => 0));
-  const bunch = new THREE.IcosahedronGeometry(1, bunchDetail);
-  const buv = bunch.getAttribute("uv") as THREE.BufferAttribute;
-  for (let i = 0; i < buv.count; i++) buv.setY(i, 1);
+  parts.push(tube((t) => [0.04 * Math.sin(t * 2.2), 0.5 * t - 0.04, 0.03 * Math.sin(t * 1.7 + 1)], (t) => 0.088 - 0.036 * t, segs, radial, () => 0));
+  const fine = bunchDetail >= 2;
+  // (a few heads of their own make, so that no two side by side are the same head turned)
+  const heads = [0, 1, 2].map((i) => bunchOf(bunchDetail, fine ? 13 + i * 3 : bunchDetail === 1 ? 7 : 0, seed + i * 13));
   const m = new THREE.Matrix4();
   const q = new THREE.Quaternion();
-  const put = (x: number, y: number, z: number, r: number) => {
-    m.compose(new THREE.Vector3(x, y, z), q.setFromEuler(new THREE.Euler(rnd() * 6.283, rnd() * 6.283, 0)), new THREE.Vector3(r * (0.85 + 0.3 * rnd()), r * (0.85 + 0.3 * rnd()), r * (0.85 + 0.3 * rnd())));
-    parts.push(bunch.clone().applyMatrix4(m));
+  const one = (x: number, y: number, z: number, r: number): void => {
+    m.compose(new THREE.Vector3(x, y, z), q.setFromEuler(new THREE.Euler(rnd() * 6.283, rnd() * 6.283, 0)), new THREE.Vector3(r * (0.85 + 0.3 * rnd()), r * (0.8 + 0.3 * rnd()), r * (0.85 + 0.3 * rnd())));
+    parts.push(heads[Math.floor(rnd() * heads.length)]!.clone().applyMatrix4(m));
+  };
+  // A head is not one ball: it is a crowd of small ones (in the close shape; from farther off one stands for all).
+  const put = (x: number, y: number, z: number, r: number): void => {
+    if (!fine) return one(x, y, z, r);
+    one(x, y, z, r * 0.7);
+    const crowd = 3 + Math.floor(rnd() * 2);
+    for (let i = 0; i < crowd; i++) {
+      const b = rnd() * 6.283;
+      const e = (rnd() - 0.3) * 1.5;
+      const d = r * 0.72;
+      one(x + Math.cos(b) * Math.cos(e) * d, y + Math.sin(e) * d * 0.8, z + Math.sin(b) * Math.cos(e) * d, r * (0.4 + 0.2 * rnd()));
+    }
   };
   for (let k = 0; k < arms; k++) {
     const a = (k / arms) * 6.283 + rnd() * 0.7;
     const from = 0.2 + 0.28 * (k / arms) + 0.06 * rnd();
-    const len = 0.28 + 0.22 * rnd();
+    const len = 0.26 + 0.22 * rnd();
     const rise = 0.55 + 0.4 * rnd();
     const at = (t: number): [number, number, number] => [Math.cos(a) * len * t * (1 - 0.2 * t) + 0.04 * Math.sin(from * 2.2), from + len * rise * (0.6 * t + 0.4 * t * t), Math.sin(a) * len * t * (1 - 0.2 * t)];
-    parts.push(tube(at, (t) => 0.04 - 0.018 * t, Math.max(3, segs - 2), radial, () => 0));
-    const tips = 4 + Math.floor(rnd() * 3);
-    for (let i = 0; i < tips; i++) {
-      const t = 0.55 + 0.45 * (i / (tips - 1));
-      const [x, y, z] = at(t);
-      const off = 0.05 + 0.05 * rnd();
-      const b = rnd() * 6.283;
-      put(x + Math.cos(b) * off, y + 0.03 + 0.05 * rnd(), z + Math.sin(b) * off, 0.05 + 0.03 * rnd());
+    parts.push(tube(at, (t) => 0.04 - 0.02 * t, Math.max(3, segs - 2), radial, () => 0));
+    // twigs off the arm, each ending in a head
+    const twigs = fine ? 3 : 2;
+    for (let i = 0; i < twigs; i++) {
+      const t0 = 0.38 + (0.5 * (i + rnd() * 0.6)) / twigs;
+      const [x, y, z] = at(t0);
+      const b = a + (i % 2 ? 1 : -1) * (0.9 + 0.7 * rnd());
+      const reach = 0.07 + 0.06 * rnd();
+      const up = 0.04 + 0.06 * rnd();
+      const end: [number, number, number] = [x + Math.cos(b) * reach, y + up, z + Math.sin(b) * reach];
+      if (fine) parts.push(tube((t) => [x + (end[0] - x) * t, y + (end[1] - y) * (0.4 * t + 0.6 * t * t), z + (end[2] - z) * t], (t) => 0.017 - 0.006 * t, 3, Math.max(4, radial - 4), () => 0));
+      put(end[0], end[1] + 0.015, end[2], 0.042 + 0.022 * rnd());
     }
+    // smaller heads standing along the outer arm, and one at its end
+    const along = fine ? 2 : 1;
+    for (let i = 0; i < along; i++) {
+      const [x, y, z] = at(0.55 + (0.4 * (i + rnd())) / along);
+      const b = rnd() * 6.283;
+      put(x + Math.cos(b) * 0.035, y + 0.025 + 0.02 * rnd(), z + Math.sin(b) * 0.035, 0.028 + 0.014 * rnd());
+    }
+    const [ex, ey, ez] = at(1);
+    put(ex, ey + 0.02, ez, 0.05 + 0.025 * rnd());
   }
-  put(0.04 * Math.sin(2.2), 0.5, 0.03 * Math.sin(2.7), 0.075);
+  put(0.04 * Math.sin(2.2), 0.5, 0.03 * Math.sin(2.7), 0.07);
   return finish(parts);
 }
 
@@ -401,22 +663,63 @@ export function barrel(radial: number, seed: number): THREE.BufferGeometry {
 }
 
 /**
- * Tube sponges: a cluster of open pipes from one foot, the tallest one metre.
+ * Tube sponges: a cluster of open pipes on one foot, the tallest one metre. None is a pipe from a shop: each is a
+ * little oval, swells and narrows as it climbs, and ends in a thick, uneven mouth.
  * uv.y under 0.6 is the outside, over it the lip and the dark inside.
  */
 export function tubes(count: number, radial: number, seed: number): THREE.BufferGeometry {
   const rnd = seeded(seed * 67867967 + 23);
   const parts: THREE.BufferGeometry[] = [];
+  const rows = radial >= 16 ? 4 : radial >= 8 ? 2 : 1;
   for (let k = 0; k < count; k++) {
     const a = rnd() * 6.283;
     const off = k === 0 ? 0 : 0.1 + 0.12 * rnd();
-    const h = k === 0 ? 1 : 0.4 + 0.5 * rnd();
+    const h = k === 0 ? 1 : 0.32 + 0.56 * rnd();
     const w = 0.07 + 0.04 * rnd();
     const lean = 0.12 + 0.22 * rnd();
-    const profile: [number, number][] = [[w * 0.8, -0.04], [w * 0.92, h * 0.15], [w, h * 0.45], [w * 1.04, h * 0.8], [w * 1.1, h * 0.96], [w * 1.02, h], [w * 0.84, h * 0.99], [w * 0.76, h * 0.9], [w * 0.68, h * 0.55], [w * 0.5, h * 0.3], [0, h * 0.26]];
-    const g = lathe(profile, radial, (b, i, y) => (i <= 5 ? 1 + 0.07 * (noise3(Math.cos(b) * 2.3 + k, y * 7, Math.sin(b) * 2.3, seed) - 0.5) : 1), (y) => [Math.cos(a) * (off + lean * y * y), Math.sin(a) * (off + lean * y * y)], (i) => (i <= 5 ? (0.55 * i) / 5 : 0.62 + (0.38 * (i - 5)) / 5));
-    parts.push(g);
+    const lobes = 2 + Math.floor(rnd() * 2);
+    const lph = rnd() * 6.283;
+    const mph = rnd() * 6.283;
+    const base: [number, number][] = [[w * 0.86, -0.05], [w * 0.92, h * 0.15], [w, h * 0.45], [w * 1.04, h * 0.8], [w * 1.1, h * 0.96], [w * 1.0, h], [w * 0.8, h * 0.985], [w * 0.72, h * 0.9], [w * 0.64, h * 0.55], [w * 0.48, h * 0.3], [0, h * 0.26]];
+    const profile: [number, number][] = [];
+    for (let i = 0; i < base.length - 1; i++)
+      for (let r = 0; r < rows; r++) {
+        const t = r / rows;
+        profile.push([base[i]![0] + (base[i + 1]![0] - base[i]![0]) * t, base[i]![1] + (base[i + 1]![1] - base[i]![1]) * t]);
+      }
+    profile.push(base[base.length - 1]!);
+    const outside = 5 * rows;
+    const n = profile.length - 1;
+    parts.push(
+      grid(radial, n, (u, v) => {
+        const i = Math.round(v * n);
+        const [r0, y0] = profile[i]!;
+        const b = u * 2 * Math.PI;
+        const up = Math.max(0, y0 / h);
+        const skin = i <= outside ? 1 : 0.35;
+        const swell = 1 + 0.09 * Math.sin(up * 5.5 + k * 2.1) + 0.2 * skin * (noise3(Math.cos(b) * 1.6 + k * 3.7, y0 * 6, Math.sin(b) * 1.6, seed) - 0.5);
+        const oval = 1 + 0.11 * Math.cos(lobes * b + lph) * (0.35 + 0.65 * up);
+        const r = r0 * swell * oval;
+        // the mouth is not cut level
+        const y = y0 + ramp(0.7, 1, up) * h * (0.035 * Math.sin(2 * b + mph) + 0.02 * Math.sin(5 * b + lph));
+        const out = off + lean * y0 * y0;
+        return [Math.cos(b) * r + Math.cos(a) * out, y, Math.sin(b) * r + Math.sin(a) * out];
+      }, (u, v) => {
+        const i = Math.round(v * n);
+        return [u, i <= outside ? (0.55 * i) / outside : 0.62 + (0.38 * (i - outside)) / (n - outside)];
+      }, true),
+    );
   }
+  // the crust they stand on
+  const crust: [number, number][] = [[0.3, -0.06], [0.26, 0.0], [0.17, 0.045], [0.0, 0.06]];
+  parts.push(
+    grid(Math.max(6, radial), 3, (u, v) => {
+      const [r0, y] = crust[Math.round(v * 3)]!;
+      const b = u * 2 * Math.PI;
+      const r = r0 * (0.7 + 0.6 * noise3(Math.cos(b) * 1.2, 0.5, Math.sin(b) * 1.2, seed + 17));
+      return [Math.cos(b) * r, y, Math.sin(b) * r];
+    }, (u, v) => [u, 0.3 * v], true),
+  );
   return finish(parts);
 }
 

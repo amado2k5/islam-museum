@@ -277,9 +277,38 @@ async function start(): Promise<void> {
     // is open water, looking at it. (Animals move, and where they are depends on what was visited before: a
     // picture of one is taken by going to the animal, not to where it once was.)
     beside: async (kind, distance, nth = 0) => {
+      const rad = Math.PI / 180;
+      if (kind.startsWith("coral:")) {
+        // A colony of the reef: the nth nearest of its kind that is big enough to be worth a picture. It does not
+        // move, so the same colony is found again after its shape has been changed. The camera stands off it by
+        // so many times its own size (`distance`), a little above its crown, wherever there is open water.
+        for (const c of reef.colonies(kind, pose.x, pose.y, pose.z, 0.45).slice(nth, nth + 8)) {
+          const off = Math.max(0.35, distance * c.size);
+          // (a third of the way up it: its size is what the eye judges it by, and a colony is seldom taller than that)
+          const aim = c.y + c.size * 0.3;
+          const about: Solid[] = [];
+          reef.solids(c.x, aim, c.z, off + 1.5, about);
+          // (the colony's own body is in the way of nothing: it is what is looked at)
+          const others = about.filter((s) => Math.hypot(s.x - c.x, s.z - c.z) > c.size * 0.6);
+          for (const lift of [22, 38, 8, 55])
+            for (let turn = 0; turn < 360; turn += 30) {
+              const way = turn * rad;
+              const level = off * Math.cos(lift * rad);
+              const x = c.x + Math.sin(way) * level;
+              const y = aim + off * Math.sin(lift * rad);
+              const z = c.z - Math.cos(way) * level;
+              if (y > -0.4 || y < waters.floor(x, z) + 0.25) continue;
+              if (others.some((s) => touches(s, x, y, z, 0.25) || touches(s, (x + c.x) / 2, (y + aim) / 2, (z + c.z) / 2, 0.05))) continue;
+              const yaw = Math.atan2(c.x - x, z - c.z);
+              const pitch = Math.atan2(aim - y, level);
+              await window.__DV__!.setPose({ x, y, z, yaw, pitch });
+              return { animal: [+c.x.toFixed(2), +c.y.toFixed(2), +c.z.toFixed(2), +c.size.toFixed(2)], pose: [+x.toFixed(2), +y.toFixed(2), +z.toFixed(2), +(yaw / rad).toFixed(1), +(pitch / rad).toFixed(1)] };
+            }
+        }
+        return null;
+      }
       const told = (life?.info() ?? {}) as { species?: Record<string, { at?: number[][] }>; wanderers?: Record<string, unknown> };
       const list = told.species?.[kind]?.at ?? (told.wanderers?.[kind] as { at?: number[][] } | undefined)?.at ?? [];
-      const rad = Math.PI / 180;
       // (the one asked for, or failing open water beside it the next few of its kind)
       for (const a of list.slice(nth, nth + 6)) {
         const [ax, ay, az] = a as [number, number, number];

@@ -11,7 +11,7 @@ import type { Medium } from "../optics";
 import { Arch } from "./arch";
 import { type CoralContext, coralSet, coralsOfCell, samplesOf } from "./corals";
 import { ROCK_CELL, type RockContext, type RockPlacing, rockMaterial, rockSet, rocksOfCell } from "./rocks";
-import { Scatter } from "./scatter";
+import { type Item, Scatter } from "./scatter";
 import { Thicket } from "./thicket";
 
 const POSITION = new THREE.Vector3();
@@ -52,6 +52,9 @@ export class Reef {
   private readonly hard = new WeakMap<RockPlacing, Solid | null>();
   /** the bodies of the coral colonies, by the square they grew in */
   private readonly thicket = new Thicket();
+  /** every colony, by the square it grew in, and the names of the kinds (for whoever photographs one) */
+  private readonly grown = new Map<string, Item[]>();
+  private kindNames: string[] = [];
   /** the models that lie on the ground and are swum over, not round */
   private readonly loose = new Set<number>();
   private at = new THREE.Vector2(1e9, 1e9);
@@ -91,6 +94,7 @@ export class Reef {
       reef.species = corals.species.map((s) => s.name);
       reef.coralCtx = { terrain, seed, rocks: set, samples: models.map((m, i) => samplesOf(m.lods[1] ?? m.lods[0]!, 2600, seed + i * 101)), set: corals, keepClear, footings: arch?.footings() };
       reef.corals = new Scatter(corals.kinds, options.lifeReach, 1.5);
+      reef.kindNames = corals.kinds.map((k) => k.name);
       reef.group.add(reef.corals.group);
     }
     return reef;
@@ -143,6 +147,23 @@ export class Reef {
     return out;
   }
 
+  /**
+   * The colonies of one kind now standing ("coral:table", "coral:fan", a specimen's "coral:<id>"), nearest first,
+   * each with its foot and its size as the eye judges it. So that a picture of a kind of coral is taken by going to
+   * a colony of it, and the same colony can be found again after its shape has been changed.
+   */
+  colonies(kind: string, x: number, y: number, z: number, least = 0): { x: number; y: number; z: number; size: number }[] {
+    const k = this.kindNames.indexOf(kind);
+    if (k < 0) return [];
+    const out: { x: number; y: number; z: number; size: number }[] = [];
+    for (const cell of this.grown.values())
+      for (const item of cell) {
+        if (item.kind !== k || item.size < least) continue;
+        out.push({ x: item.x, y: item.y, z: item.z, size: item.size });
+      }
+    return out.sort((a, b) => Math.hypot(a.x - x, a.y - y, a.z - z) - Math.hypot(b.x - x, b.y - y, b.z - z));
+  }
+
   update(x: number, y: number, z: number): void {
     const { rocks, ctx, corals, coralCtx } = this;
     if (!rocks || !ctx) return;
@@ -173,6 +194,7 @@ export class Reef {
             if (!corals.has(key)) {
               const grown = coralsOfCell(coralCtx, i, j, ROCK_CELL, this.placed.get(key) ?? []);
               corals.add(key, grown);
+              this.grown.set(key, grown);
               const bodies: Solid[] = [];
               for (const g of grown) if (g.body) bodies.push(g.body);
               this.thicket.add(key, bodies);
@@ -188,6 +210,7 @@ export class Reef {
         for (const key of [...corals.keys()])
           if (!alive.has(key)) {
             corals.remove(key);
+            this.grown.delete(key);
             this.thicket.remove(key);
           }
     }
