@@ -20,6 +20,7 @@ import type { Solid } from "../../ui/diver";
 import { bumped } from "../floor";
 import type { Medium } from "../optics";
 import type { Media, Pair } from "../media";
+import { fbm3 } from "../reef/forms";
 import { seeded } from "../reef/rocks";
 import { reefGrowth, triplanar } from "../surfaces";
 import type { F, V2, V3 } from "../tsl";
@@ -272,16 +273,17 @@ function marbleMaterial(y0: number): THREE.MeshStandardNodeMaterial {
   const film = smoothstep(0.45, 0.6, spread.add(run.sub(0.5).mul(0.3)).add(grain.mul(0.05)));
   // (coralline crust: ragged-edged patches, mottled, never round; it keeps to the shade more than to the sun)
   const ragged = mx_fractal_noise_float(p.mul(2.6).add(vec3(5.9, 0.4, 8.1)), 5, 2.1, 0.62).add(mx_noise_float(p.mul(37)).mul(0.07));
-  const crust = smoothstep(0.34, 0.42, ragged).mul(float(1).sub(smoothstep(0.3, 0.9, n.y)));
+  // (broken up by a finer grain, so that it ends in a ragged fringe of small islands and not in a drawn line)
+  const fringe = mx_noise_float(p.mul(58)).mul(0.5).add(mx_noise_float(p.mul(140)).mul(0.3));
+  const crust = smoothstep(0.34, 0.5, ragged.add(fringe.mul(0.09))).mul(float(1).sub(smoothstep(0.3, 0.9, n.y)));
   // (no two stones of a court weather alike: the tone wanders from block to block of the sea's own making)
   const tone = mx_fractal_noise_float(p.mul(0.55).add(vec3(3.3, 9.1, 0.7)), 3, 2, 0.5).mul(0.16).add(0.95);
   const streak = smoothstep(0.56, 0.9, run).mul(smoothstep(0.2, 0.75, spread)).mul(0.26);
   white = white.mul(grain.mul(0.075).add(1)).mul(tone).mul(float(1).sub(streak)) as unknown as V3;
   white = mix(white, mix(vec3(0.17, 0.165, 0.09), vec3(0.115, 0.135, 0.08), run), film.mul(0.68));
   const mottle = mx_noise_float(p.mul(31)).mul(0.5).add(0.5);
-  // (its growing edge is paler than its body)
-  const margin = smoothstep(0.34, 0.42, ragged).mul(float(1).sub(smoothstep(0.42, 0.5, ragged)));
-  white = mix(white, mix(mix(vec3(0.27, 0.165, 0.185), vec3(0.34, 0.24, 0.25), mottle), vec3(0.42, 0.37, 0.36), margin.mul(0.7)), crust.mul(0.8));
+  // (dull and dusty: a grey rose that sits in the stone's own tone, never a bright patch on it)
+  white = mix(white, mix(vec3(0.2, 0.135, 0.145), vec3(0.27, 0.2, 0.2), mottle).mul(tone), crust.mul(0.66));
   white = mix(white, vec3(0.1, 0.1, 0.085), pit.mul(float(1).sub(crust)).mul(0.82));
   const relief = grain.mul(0.0007).sub(pit.mul(0.0035)).add(crust.mul(near).mul(0.0026)).sub(film.mul(near).mul(0.0006));
   const aged = sea(white, mix(float(0.62), float(0.92), hollow).add(film.mul(0.2)).add(crust.mul(0.1)).min(0.95), p, n.y, y, 0.85);
@@ -318,8 +320,10 @@ function corniceMaterial(k: Looks, y0: number): THREE.MeshStandardNodeMaterial {
   const which = mx_noise_float(vec3(p.x.mul(1.4), p.y.mul(2.1), 3.3));
   const paint = mix(mix(vec3(0.1, 0.19, 0.42), vec3(0.46, 0.12, 0.07), step(-0.1, which)), vec3(0.55, 0.38, 0.1), step(0.22, which));
   // (traces: most of the paint is gone, and what is left lies deep in the hollows in patches, not cell by cell)
-  const held = smoothstep(0.45, 0.92, hollow).mul(smoothstep(-0.25, 0.35, mx_noise_float(p.mul(1.3).add(vec3(2.4, 7.7, 1.9))))).mul(0.62);
-  const depth = float(1).sub(hollow.mul(0.45));
+  const held = smoothstep(0.55, 0.95, hollow).mul(smoothstep(-0.25, 0.35, mx_noise_float(p.mul(1.3).add(vec3(2.4, 7.7, 1.9))))).mul(0.42);
+  // (a niche is a hollow: little of the sea's light reaches its back, and it is by that shade that a row of
+  // niches is read as cut into the wall and not as swelling out of it)
+  const depth = float(1).sub(smoothstep(0.08, 0.95, hollow).mul(0.74));
   const aged = sea(mix(s.colour, paint, held).mul(depth), s.rough, p, n.y, p.y.sub(y0) as unknown as F, 0.8);
   material.colorNode = aged.colour;
   material.roughnessNode = aged.rough;
@@ -434,6 +438,30 @@ function archLine(x0: number, x1: number, spring: number, stilt: number, lobes: 
   }
   out.push([x1, spring]);
   return out;
+}
+
+/**
+ * A block of masonry that has fallen: dressed once, now with its arrises knocked off, a corner or two gone and its
+ * faces roughened. (Every copy of a point on an edge is moved alike, so the block stays closed.)
+ */
+function chipped(w: number, h: number, d: number, key: number): THREE.BufferGeometry {
+  const g = new THREE.BoxGeometry(w, h, d, 7, 4, 5);
+  const p = g.getAttribute("position") as THREE.BufferAttribute;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i);
+    const y = p.getY(i);
+    const z = p.getZ(i);
+    const e = [Math.abs(x) / (w / 2), Math.abs(y) / (h / 2), Math.abs(z) / (d / 2)].sort((a, b) => b - a);
+    // on an arris two of the three are at their full; at a corner all three
+    const edge = Math.max(0, e[1]! - 0.5) / 0.5;
+    const corner = Math.max(0, e[2]! - 0.5) / 0.5;
+    const knocked = Math.max(0, fbm3(x * 5.5 + key, y * 5.5, z * 5.5, key, 2) - 0.42) * 2.4;
+    const rough = fbm3(x * 14, y * 14 + key, z * 14, key + 5, 3) - 0.5;
+    const pull = 1 - edge * edge * (0.04 + 0.2 * knocked) - corner * corner * (0.06 + 0.34 * knocked) + rough * 0.035;
+    p.setXYZ(i, x * pull, y * pull, z * pull);
+  }
+  g.computeVertexNormals();
+  return g;
 }
 
 /** A wall cut from its outline in elevation and given its thickness. The outline is in x and y; the wall faces north at z. */
@@ -754,7 +782,7 @@ export class Court {
     const rubble: THREE.BufferGeometry[] = [];
     for (let i = 0; i < 38; i++) {
       const w = 0.22 + 0.5 * rnd();
-      const g = new THREE.BoxGeometry(w, 0.16 + 0.26 * rnd(), 0.2 + 0.3 * rnd());
+      const g = chipped(w, 0.16 + 0.26 * rnd(), 0.2 + 0.3 * rnd(), seed + 300 + i * 7);
       g.rotateX((rnd() - 0.5) * 0.7).rotateY(rnd() * 6.28).rotateZ((rnd() - 0.5) * 0.5);
       const far = rnd();
       const x = 5.2 + (rnd() - 0.3) * 4.4;

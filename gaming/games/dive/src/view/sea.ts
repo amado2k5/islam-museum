@@ -215,7 +215,9 @@ export function causticLight(m: Medium, caustic: THREE.Texture, size: number, wo
 export function causticColour(m: Medium, caustic: THREE.Texture, size: number, world: V3, depth: F, blur: F | number = 0): V3 {
   const at = causticEntry(m, world, depth);
   const lod = causticLod(size, depth, blur);
-  const fringe = vec2(0.00042, 0.00027).mul(depth.mul(0.05).add(0.6).clamp(0.6, 2));
+  // (kept slight: at these depths the sun's own width blurs the lines more than the colours part, and a fringe
+  // that can be seen as a rainbow on the sand or down a groove wall is more than the sea shows)
+  const fringe = vec2(0.00015, 0.0001).mul(depth.mul(0.05).add(0.6).clamp(0.6, 2));
   const g = texture(caustic, at).level(lod).x;
   const r = texture(caustic, at.sub(fringe)).level(lod).x;
   const b = texture(caustic, at.add(fringe)).level(lod).x;

@@ -425,7 +425,9 @@ function brass(m: Medium, face?: Pattern, back?: Pattern, worn = 0.5): THREE.Mes
   // (in the cuts it is dark and old; out on the face it is the pale bloom)
   // (a bloom on the face is matt, so the sun lights it fully while the metal beside it only mirrors the dim sea:
   // at the colour it has in the hand it shows as a pale chip of paint. It is given at about half that.)
-  const verdigris = mix(mix(vec3(0.07, 0.22, 0.18), vec3(0.12, 0.3, 0.25), fine), mix(vec3(0.022, 0.085, 0.07), vec3(0.04, 0.125, 0.1), fine), patch.mul(float(1).sub(cut)));
+  // (and the cuts themselves are darker than the metal they are cut in: a line of old green-black, not a line of
+  // light. Pale lines on a bright ground read as ink on glass.)
+  const verdigris = mix(mix(vec3(0.02, 0.055, 0.045), vec3(0.04, 0.09, 0.07), fine), mix(vec3(0.022, 0.085, 0.07), vec3(0.04, 0.125, 0.1), fine), patch.mul(float(1).sub(cut)));
   // (a chalk of lime on what faces up, as on everything that lies long under the sea)
   const lime = smoothstep(0.55, 0.95, (normalWorld as unknown as V3).y).mul(smoothstep(0.3, 0.7, mx_noise_float(pw.mul(19)))).mul(0.6);
   let c: V3 = mix(colour, verdigris, green);

@@ -215,9 +215,21 @@ export function spongeMaterial(): THREE.MeshStandardNodeMaterial {
 export function grassMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const h = uv().y;
-  const grown = smoothstep(0.55, 1.0, h).mul(mx_noise_float(own().mul(30)).mul(0.5).add(0.5));
-  material.colorNode = mix(mix(vec3(0.07, 0.2, 0.05), vec3(0.3, 0.46, 0.12), h), vec3(0.42, 0.36, 0.2), grown.mul(0.6)).mul(tone);
-  material.roughnessNode = float(0.5);
+  const across = uv().x;
+  const grown = smoothstep(0.45, 1.0, h).mul(mx_noise_float(own().mul(30)).mul(0.5).add(0.5));
+  // A blade of turtle grass is a strap with veins running its length and a darker midrib; it is a deep green,
+  // never a bright one; toward the tip it is dusted with the pale lime of what lives on it and ends brown.
+  const near = smoothstep(5, 1.2, positionWorld.sub(cameraPosition).length());
+  const veins = sin(across.mul(Math.PI * 14)).mul(0.5).add(0.5).mul(near);
+  const midrib = float(1).sub(smoothstep(0.0, 0.14, across.sub(0.5).abs())).mul(near);
+  let blade: V3 = mix(vec3(0.045, 0.12, 0.035), vec3(0.17, 0.3, 0.085), h);
+  blade = blade.mul(float(1).sub(veins.mul(0.14)).sub(midrib.mul(0.2))) as unknown as V3;
+  const dust = smoothstep(0.1, 0.55, mx_noise_float(own().mul(170)).add(mx_noise_float(own().mul(45)).mul(0.6))).mul(grown);
+  blade = mix(blade, vec3(0.36, 0.33, 0.2), grown.mul(0.5));
+  blade = mix(blade, vec3(0.5, 0.5, 0.42), dust.mul(0.5));
+  blade = mix(blade, vec3(0.2, 0.15, 0.08), smoothstep(0.9, 1.0, h).mul(0.8));
+  material.colorNode = blade.mul(tone);
+  material.roughnessNode = float(0.62);
   material.metalnessNode = float(0);
   material.side = THREE.DoubleSide;
   material.positionNode = positionLocal.add(sway(m, (positionGeometry as unknown as V3).y.clamp(0, 1), 0.34));
