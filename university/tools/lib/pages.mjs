@@ -35,8 +35,8 @@ export function shell(site, lang, { page, title, desc, body, rest = "", altRest 
   const nav = [["programme", "programme"], ["explore", "explore"], ["pathways", "pathways"], ["courses", "courses"], ["labs", "labs"], ["review", "review"], ["progress", "progress"]];
   const alts = (langsFor || LANGS.map((l) => l.code)).map((l) => `<link rel="alternate" hreflang="${l}" href="${HOST}/${l}/${rest}">`).join("");
   const jsT = {};
-  for (const [k, v] of Object.entries(site.dict[lang])) if (/^(js|state|unit|nav|kind|review|path|explore|course|lesson|progress|search)\./.test(k)) jsT[k] = v;
-  for (const [k, v] of Object.entries(site.dict.en)) if (/^(js|state|unit|nav|kind|review|path|explore|course|lesson|progress|search)\./.test(k) && !(k in jsT)) jsT[k] = v;
+  for (const [k, v] of Object.entries(site.dict[lang])) if (/^(js|state|unit|nav|kind|review|path|explore|course|lesson|progress|search|studio)\./.test(k)) jsT[k] = v;
+  for (const [k, v] of Object.entries(site.dict.en)) if (/^(js|state|unit|nav|kind|review|path|explore|course|lesson|progress|search|studio)\./.test(k) && !(k in jsT)) jsT[k] = v;
   return `<!doctype html>
 <html lang="${lang}" dir="${dir}" data-page="${page}" data-target="${site.target}">
 <head>

@@ -22,6 +22,7 @@ import { loadCurriculum, coverage } from "./lib/curriculum.mjs";
 import { applyApprovals } from "./lib/approvals.mjs";
 import * as P from "./lib/pages.mjs";
 import * as C from "./lib/pages-course.mjs";
+import * as S from "./lib/studio.mjs";
 
 const arg = (name, def) => { const i = process.argv.indexOf("--" + name); return i > 0 ? process.argv[i + 1] : def; };
 const target = arg("target", "preview");
@@ -159,6 +160,17 @@ for (const { code: lang } of P.LANGS) {
 let lessons = 0;
 for (const c of cur.courses.values()) for (const l of c.lessons) if (l.written) { page(`en/courses/${c.code}/${l.id}`, C.lessonPage(site, "en", c, l)); lessons++; }
 
+// ---- the lesson studio (B2 of the fifth review). Preview only: nothing in it is reviewed, so a release has none.
+// Each studio page carries its teaching, practice and the public half of its check; the check's key is a file of
+// its own that the page fetches only after the learner commits. Forms A, B and D stay in the bank, unpublished.
+const studios = target === "preview" ? S.listStudios().map((slug) => S.loadStudio(slug)) : [];
+for (const st of studios) {
+  const errs = S.checkStudio(st);
+  if (errs.length) fail(1, `studio ${st.slug} fails its checks:\n  ` + errs.join("\n  "));
+  for (const { code: lang } of P.LANGS) { page(`${lang}/studio/${st.slug}`, S.studioPage(site, lang, st)); page(`${lang}/studio/${st.slug}/sources`, S.sourcesPage(site, lang, st)); }
+  write(`assets/studio/${st.slug}/key-${st.meta.form.toLowerCase()}.json`, JSON.stringify(S.formKey(st.bank, st.meta.form)));
+}
+
 // ---- data for the scripts
 const catalog = {
   v: stamp,
@@ -196,6 +208,16 @@ write("assets/icon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4
 write("manifest.webmanifest", JSON.stringify({ name: "Open Islamic Education", short_name: "Open Islamic Education", start_url: "/", display: "standalone", background_color: "#fbf8f1", theme_color: "#0f4c41", icons: [{ src: "/assets/icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }] }));
 write("robots.txt", target === "release" ? `User-agent: *\nAllow: /\nSitemap: ${P.HOST}/sitemap.txt\n` : "User-agent: *\nDisallow: /\n");
 write("_headers", `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: interest-cohort=()\n${target === "release" ? "" : "  X-Robots-Tag: noindex, nofollow\n"}/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/chunks/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/*\n  Cache-Control: public, max-age=3600\n/sw.js\n  Cache-Control: no-cache\n`);
+// Offline packs for the studio, one per interface language: the exact files and their digests, written last so the
+// digests are of the bytes served. A pack is downloaded only when the learner asks, and checked file by file.
+for (const st of studios) {
+  const chunks = fs.readdirSync(path.join(OUT, "assets", "chunks")).map((f) => "/assets/chunks/" + f);
+  const fonts = ["inter-latin-400-normal", "inter-latin-600-normal", "inter-latin-700-normal", "inter-latin-ext-400-normal", "inter-latin-ext-600-normal", "source-serif-4-latin-400-normal", "source-serif-4-latin-400-italic", "source-serif-4-latin-600-normal", "noto-naskh-arabic-arabic-400-normal", "noto-naskh-arabic-arabic-700-normal"].map((f) => `/assets/fonts/${f}.woff2`);
+  for (const { code: lang } of P.LANGS) {
+    const files = [`/${lang}/studio/${st.slug}/`, `/${lang}/studio/${st.slug}/sources/`, "/assets/app.css", "/assets/app.js", ...chunks, `/assets/studio/${st.slug}/key-${st.meta.form.toLowerCase()}.json`, "/assets/data/catalog.json", "/assets/icon.svg", "/manifest.webmanifest", ...fonts];
+    write(`assets/studio/${st.slug}/pack-${lang}.json`, JSON.stringify(S.packManifest(OUT, st, lang, files, target), null, 1));
+  }
+}
 const manifest = { built: new Date().toISOString(), target, stamp, pages, lessons, courses: cov.courses, specified: cov.specified, lessonsPlanned: cov.lessons, lessonsWritten: cov.written, words: cov.words };
 if (target === "preview") { manifest.notice = "PREVIEW BUILD: drafts, not for release or deployment"; write("PREVIEW-NOT-FOR-RELEASE.txt", "This folder is a preview build of unreviewed drafts. It must never be deployed.\n"); }
 write("release.json", JSON.stringify(manifest, null, 2));
