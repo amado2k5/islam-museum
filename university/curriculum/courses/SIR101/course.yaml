@@ -1,0 +1,275 @@
+id: SIR101
+kind: core
+title:
+  en: "Seerah I: sources, Arabia and the Makkan period"
+  ar: "السيرة النبوية ١: المصادر وجزيرة العرب والعهد المكي"
+short:
+  en: The life of the Prophet to the eve of the Hijra, built from its sources, with every date and event tied to the report it rests on.
+  ar: سيرة النبي إلى قبيل الهجرة مبنية من مصادرها، مع ربط كل تاريخ وحادثة بالخبر الذي تستند إليه.
+domain: sira
+domains: [sira, history]
+year: 1
+semester: 1
+hours: 80
+requires: []
+concurrent: [ISL101]
+description:
+  en: >-
+    This course studies the first part of the Prophetic biography and teaches you to ask of every statement in
+    it: how do we know? It begins with the sources. You learn what the sira is made of (verses of the Qur'an,
+    hadith with chains, narrative reports, poems, lists and documents), who the early compilers were, and how
+    the books of Ibn Ishaq, al-Waqidi, Ibn Sa'd and al-Tabari reached us. You practise reading a report,
+    comparing two tellings of one event, and fixing a date with an honest margin. Then you study the setting:
+    the land and peoples of Arabia, the empires around it, its religions and its poetry, and the town of Makka
+    with its sanctuary, its clans and its trade. The second half follows the life itself from birth to the eve
+    of the Hijra: the early years, the first revelation, the first believers, opposition and endurance, the
+    emigration to Abyssinia, the boycott, the journey to Ta'if, the Night Journey and the pledges of 'Aqaba.
+    You finish by building an annotated timeline in which every entry names its sources, their type and how
+    firmly they support it. You do not need to read Arabic.
+why:
+  en: >-
+    Seerah II (SIR102) continues from the Hijra and assumes the sources, the method and the Makkan chronology
+    learned here. Islamic history (HIS201) starts from the community this biography describes. The habit of
+    tying an event to a report and a report to a type is also the ground on which Hadith I and the research
+    methods courses build.
+outcomes:
+  - { id: SIR101.O1, level: analyze, text: { en: "Construct an evidence-backed chronology of the period from pre-Islamic Arabia to the eve of the Hijra, and distinguish the type of report on which each entry rests." } }
+  - { id: SIR101.O2, level: remember, text: { en: "Name the principal early sources of the sira and their compilers with death dates, and state how each work has reached us." } }
+  - { id: SIR101.O3, level: understand, text: { en: "Describe the land, peoples, religions and politics of Arabia and its neighbours on the eve of Islam, and say what kind of evidence supports each part of the description." } }
+  - { id: SIR101.O4, level: understand, text: { en: "Narrate the main events of the Makkan period in order, attributing each to the sources that report it." } }
+  - { id: SIR101.O5, level: apply, text: { en: "Read a sira report in translation: mark its chain, narrative, verses and poetry, classify it by type and give a correct reference." } }
+  - { id: SIR101.O6, level: analyze, text: { en: "Compare two accounts of one event, record where they agree and differ in date, persons and detail, and offer possible reasons without going beyond the evidence." } }
+  - { id: SIR101.O7, level: apply, text: { en: "Date an event before the Hijra by relative chronology, convert between counting systems, and state the margin of uncertainty." } }
+  - { id: SIR101.O8, level: evaluate, text: { en: "Assess how firmly a given claim about the period is supported and state the confidence it deserves, reporting the assessments of named scholars and not grading the reports yourself." } }
+  - { id: SIR101.O9, level: understand, text: { en: "Describe fairly the main approaches of modern scholarship to the sources of the sira, traditional and academic, confident and sceptical." } }
+modules:
+  - n: 1
+    title: { en: "What the sira is and what it is made of", ar: "ما السيرة ومم تتألف" }
+    summary: { en: "The biography of the Prophet is not one book but a body of reports of different kinds, gathered and arranged by later compilers. You learn the words sira and maghazi, how these books differ from the hadith collections, and eight kinds of evidence that a biography draws on. You see how the Qur'an alludes to events without narrating them, and you begin to sort reports by type, the skill on which the whole course rests." }
+    outcomes: [SIR101.O1, SIR101.O5]
+    practice_minutes: 80
+    practice: { en: "A sorting set of twenty-four short extracts to classify by type with a one-line reason each; matching six verses, cited by reference, to the events the commentators link them with; a short explanation of what each type can establish." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sira, maghazi and the hadith collections", ar: "السيرة والمغازي وكتب الحديث" }, objectives: ["Define sira and maghazi and explain how the two words came to overlap", "Distinguish a biography arranged by time from a hadith collection arranged by subject", "Name two other genres that carry biographical material: the proofs of prophethood and the descriptions of the Prophet"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Eight kinds of evidence", ar: "ثمانية أنواع من الأدلة" }, objectives: ["List eight kinds of evidence: verse, hadith with a chain, narrative report, poem, list, document, later synthesis and evidence from outside the tradition", "Give one mark by which each kind is recognised", "State what each kind can and cannot establish"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Qur'an as a source for the life", ar: "القرآن مصدرًا للسيرة" }, objectives: ["Explain why the Qur'an alludes to events and seldom narrates them", "Cite by reference four passages that the commentators link to events of the Makkan period", "Distinguish what a verse says from the link that a commentator or biographer makes"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Sorting reports by type", ar: "تصنيف الأخبار بحسب أنواعها" }, objectives: ["Classify twelve short extracts by type", "Give a reason for each classification from marks in the extract", "Record for each extract what further information you would need to rely on it"] }
+  - n: 2
+    title: { en: "The early compilers and how their books reached us", ar: "المصنفون الأوائل وكيف وصلت إلينا كتبهم" }
+    summary: { en: "A century and more separates the events from the books that narrate them. You meet the collectors who bridged it, from 'Urwa b. al-Zubayr and al-Zuhri to Ibn Ishaq, whose work survives in the edited version of Ibn Hisham, and then al-Waqidi, Ibn Sa'd, al-Baladhuri and al-Tabari. You learn what each compiled, through whom it was transmitted, and how the hadith critics assessed these authors, which you report and do not decide." }
+    outcomes: [SIR101.O2, SIR101.O8]
+    practice_minutes: 80
+    practice: { en: "A timeline of ten collectors and compilers from their death dates; a diagram of how Ibn Ishaq's work passed to Ibn Hisham and to al-Tabari; six attributed sentences reporting a critic's assessment of a biographer." }
+    primary_source: { en: "The opening pages of Ibn Hisham's recension of the sira of Ibn Ishaq, in translation: you list what Ibn Hisham says he has left out of his source and why." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From 'Urwa to al-Zuhri: the first collectors", ar: "من عروة إلى الزهري: أوائل الجامعين" }, objectives: ["Name 'Urwa b. al-Zubayr, al-Zuhri and Musa b. 'Uqba with their death dates", "Describe how reports were gathered and taught in Madina in the first century", "Explain why the work of these collectors survives only inside later books"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn Ishaq and the recension of Ibn Hisham", ar: "ابن إسحاق وتهذيب ابن هشام" }, objectives: ["State when and where Ibn Ishaq worked and for whom he compiled his book", "List what Ibn Hisham says he omitted", "Name another line of transmission of Ibn Ishaq's material besides Ibn Hisham"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Al-Waqidi, Ibn Sa'd, al-Baladhuri and al-Tabari", ar: "الواقدي وابن سعد والبلاذري والطبري" }, objectives: ["Describe what each of the four compiled and how each book is arranged", "Explain the relation between al-Waqidi and Ibn Sa'd", "Explain why al-Tabari often gives several reports of one event side by side"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "How the hadith critics assessed the biographers", ar: "كيف قوّم المحدثون رجال السيرة" }, objectives: ["Report two early assessments of Ibn Ishaq and two of al-Waqidi, each with the critic named", "Explain the distinction critics drew between the standard for legal reports and the standard for historical narrative", "Write an attributed sentence that reports an assessment without adopting it"] }
+  - n: 3
+    title: { en: "Reading a report and fixing a date", ar: "قراءة الخبر وتحديد التاريخ" }
+    summary: { en: "Method before narrative. You take a sira report apart into chain, story, verse and poem. You set two tellings of one event side by side and record exactly where they part. You learn how events before the Hijra are dated, by the Year of the Elephant, by the years of the mission and by the age of the Prophet, and why every such date carries a margin. The module ends with a first frame of anchor events." }
+    outcomes: [SIR101.O5, SIR101.O6, SIR101.O7]
+    practice_minutes: 80
+    practice: { en: "Marking the parts of five reports; a comparison table for two accounts of one event; ten dating problems that convert between years of the mission, years before the Hijra and Common Era dates, each with a stated margin." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The anatomy of a sira report", ar: "تشريح الخبر السيري" }, objectives: ["Mark the chain, the narrative, the quoted verses and the poetry in a report", "Recognise a combined chain in which a compiler merges several informants into one story", "Give a reference to a report by work, section and page of a named edition or translation"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "One event, two tellings", ar: "حادثة واحدة وروايتان" }, objectives: ["Align two accounts of the rebuilding of the Ka'ba from Ibn Hisham and Ibn Sa'd", "Record where they agree and where they differ in persons, order and detail", "Offer two possible reasons for a difference and say what evidence would decide between them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Dating before the Hijra", ar: "التأريخ قبل الهجرة" }, objectives: ["Explain the three reference points used for Makkan events: the Year of the Elephant, the start of the mission and the Hijra", "Explain why the pre-Islamic practice of intercalation makes exact conversion uncertain", "Give a date as a range and say what the range depends on"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Timeline and atlas: a first frame", ar: "الخط الزمني والأطلس: الإطار الأول" }, objectives: ["Place twelve anchor events on a timeline with a range for each", "Locate Makka, Yathrib, Ta'if and the trade routes on a map", "Mark which anchors rest on a firm report and which on a calculation"] }
+  - n: 4
+    title: { en: "Arabia before Islam: land, peoples and neighbours", ar: "جزيرة العرب قبل الإسلام: الأرض والشعوب والجوار" }
+    summary: { en: "The biography opens in a particular place. You study the regions of the peninsula, the tribe and the lineage as the frame of social life, and the two empires whose long war was fought partly through Arab client kingdoms. You look south to Himyar, Najran and the Aksumite presence in Yemen. Throughout you note what kind of evidence each statement rests on: inscriptions, outside writers, poetry or the later Arabic tradition." }
+    outcomes: [SIR101.O3, SIR101.O1]
+    practice_minutes: 80
+    practice: { en: "A blank map to label with eight regions, four kingdoms and three routes; a table that assigns fifteen statements about pre-Islamic Arabia to the kind of evidence behind each; a short account of the two empires and their clients." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The land and its regions", ar: "الأرض وأقاليمها" }, objectives: ["Label the Hijaz, Najd, Yemen, Oman, Bahrayn and the northern steppe on a map", "Explain how water and terrain shaped settlement and movement", "Locate the main routes that linked Yemen, the Hijaz and Syria"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Tribe, lineage and ways of life", ar: "القبيلة والنسب وأنماط العيش" }, objectives: ["Define tribe, clan and lineage as the Arabic genealogists use the terms", "Distinguish nomadic, oasis and town life and explain how they depended on one another", "Explain the traditional division of the Arabs into northern and southern lines and why historians treat it with care"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The two empires and their Arab clients", ar: "الإمبراطوريتان وحلفاؤهما من العرب" }, objectives: ["Describe the Byzantine and the Sasanian empires at about the year 600", "Name the Ghassanids and the Lakhmids and the empire each served", "Relate the war of 602 to 628 to the opening of sura 30, cited by reference, as the commentators do"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "South Arabia, Aksum and the Red Sea", ar: "اليمن وأكسوم والبحر الأحمر" }, objectives: ["Outline the history of Himyar in the sixth century, including Najran and the Aksumite conquest", "Identify Abraha and state what his inscriptions add to the Arabic accounts", "Distinguish what is known from inscriptions from what is known only from later narrative"] }
+  - n: 5
+    title: { en: "Arabia before Islam: religion and culture", ar: "جزيرة العرب قبل الإسلام: الدين والثقافة" }
+    summary: { en: "You study what the sources say of belief and culture before Islam: the idols and shrines described by Ibn al-Kalbi, the pilgrimage and the sacred months, the Jewish and Christian communities of the peninsula, and the seekers of a pure monotheism whom the tradition calls hanifs. You read how poetry carried memory and honour. You end with the word jahiliyya: what it means in the Qur'an and how historians use it as the name of a period." }
+    outcomes: [SIR101.O3, SIR101.O5]
+    practice_minutes: 80
+    practice: { en: "Matching six idols to their tribes and sites from Ibn al-Kalbi; locating the main Jewish and Christian communities on a map; reading a translated passage of pre-Islamic verse and listing the values it praises." }
+    primary_source: { en: "Passages from Ibn al-Kalbi's Kitab al-Asnam in translation: you tabulate each idol with its site, its tribe and the source Ibn al-Kalbi names, and note where he gives none." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Idols, shrines and pilgrimage", ar: "الأصنام والبيوت المعظمة والحج" }, objectives: ["Name four idols with their sites and tribes as Ibn al-Kalbi reports them", "Describe the pilgrimage and the sacred months before Islam as the sources present them", "State the limits of a book written two centuries after what it describes"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Jews, Christians and the hanifs", ar: "اليهود والنصارى والحنفاء" }, objectives: ["Locate the main Jewish and Christian communities of Arabia", "Describe what the sira reports of the hanifs and name two of them", "Explain how the tradition links the hanifs to the religion of Ibrahim"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Poetry, honour and the markets", ar: "الشعر والمروءة والأسواق" }, objectives: ["Explain the role of the poet in tribal society", "List the virtues gathered under the word muruwwa", "Describe the seasonal market of 'Ukaz and what took place there"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The word jahiliyya and its uses", ar: "لفظ الجاهلية واستعمالاته" }, objectives: ["Give the lexical meaning of jahiliyya and cite by reference the verses in which it occurs", "Explain its later use as the name of a period", "Explain why historians use it as a period label and not as a verdict on persons or societies"] }
+  - n: 6
+    title: { en: "Makka and Quraysh", ar: "مكة وقريش" }
+    summary: { en: "The setting narrows to one town. You learn how the tradition explains the rise of Quraysh under Qusayy, the offices attached to the sanctuary, the clans and the place of the house of Hashim among them. You study the town's trade and the modern debate about its scale, the expedition of the Year of the Elephant, and the alliances and grants of protection through which a town without a ruler kept order." }
+    outcomes: [SIR101.O3, SIR101.O4, SIR101.O6]
+    practice_minutes: 80
+    practice: { en: "A family tree from Qusayy to the generation of the Prophet to complete; matching the offices of the sanctuary to the clans that held them; a two-sided summary of the debate over Makkan trade with each side attributed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Qusayy and the offices of the sanctuary", ar: "قصي ووظائف البيت" }, objectives: ["Summarise the traditional account of how Quraysh came to hold Makka", "Name the offices of the sanctuary: custody of the keys, giving water and food to pilgrims, the council and the banner", "Explain what the sanctuary meant for the town's safety and standing"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The clans of Quraysh and the house of Hashim", ar: "بطون قريش وبنو هاشم" }, objectives: ["Draw the descent from Qusayy to Hashim, 'Abd al-Muttalib and his sons", "Name six clans of Quraysh and one leading figure of each", "Explain why clan membership decided who protected whom"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Trade, the sanctuary and the Year of the Elephant", ar: "التجارة والحرم وعام الفيل" }, objectives: ["Describe the caravan trade as the sources present it, citing sura 106 by reference", "Summarise the account of the expedition of Abraha and cite sura 105 by reference", "Report the two sides of the modern debate over the scale of Makkan trade, each with a named scholar"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Alliances and protection: how order was kept", ar: "الأحلاف والجوار: كيف حُفظ النظام" }, objectives: ["Define hilf and jiwar and give an example of each", "Summarise the report of the Alliance of the Virtuous and the Prophet's later remark about it, with its source", "Explain how blood-money and protection limited violence between clans"] }
+  - n: 7
+    title: { en: "From birth to the eve of revelation", ar: "من المولد إلى قبيل البعثة" }
+    summary: { en: "About forty years pass before the first revelation, and the sources for them are thin. You study what is reported of the birth and its date, the orphanhood and the guardianship of 'Abd al-Muttalib and Abu Talib, the journeys to Syria and the report of the monk Bahira, the marriage to Khadija, the rebuilding of the Ka'ba and the retreats at Hira'. For each you ask which reports are early, which are embellished and how scholars have weighed them." }
+    outcomes: [SIR101.O4, SIR101.O7, SIR101.O8]
+    practice_minutes: 80
+    practice: { en: "An ordered list of ten events before the revelation with a source for each; a dating exercise on the year of birth; attributed summaries of how three scholars weigh the report of Bahira." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Birth, lineage and the question of the date", ar: "المولد والنسب ومسألة التاريخ" }, objectives: ["State the lineage of the Prophet to Hashim on both sides", "Report the dates the sources give for the birth and how the usual date of about 570 is reached", "Explain why the day and the year are both uncertain"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Orphanhood and guardians", ar: "اليتم والكفالة" }, objectives: ["Order the deaths of 'Abd Allah, Amina and 'Abd al-Muttalib and the Prophet's age at each as reported", "Describe the fosterage among the Banu Sa'd as the sources tell it", "Relate sura 93, cited by reference, to these years as the commentators do"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Youth and trade: the Syrian journeys and the report of Bahira", ar: "الشباب والتجارة: رحلتا الشام وخبر بحيرا" }, objectives: ["Summarise the report of the meeting with Bahira and name the sources that carry it", "Report how two named scholars, one classical and one modern, assess the report", "Describe the trading journey made for Khadija as the sources tell it"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Khadija, the Ka'ba and the retreat at Hira'", ar: "خديجة وبناء الكعبة والتحنث في حراء" }, objectives: ["Summarise the reports of the marriage to Khadija and of the children born of it", "Narrate the dispute over the Black Stone and how it was settled", "Describe the practice of retreat at Hira' and the word the sources use for it"] }
+  - n: 8
+    title: { en: "The first revelation and the early call", ar: "بدء الوحي والدعوة الأولى" }
+    summary: { en: "You read the best-known account of the first revelation, the report of 'A'isha in al-Bukhari, as a text: its chain, its stages, its direct speech. You then study the first believers and what the sources say of who came first, the years of private preaching and the turn to public preaching, and what the early suras show of the message as its first hearers received it." }
+    outcomes: [SIR101.O4, SIR101.O5, SIR101.O6]
+    practice_minutes: 80
+    practice: { en: "A marked-up copy of the report of the first revelation with chain, stages and speakers labelled; a table of the earliest believers by clan and standing; summaries of the themes of five early suras from a named translation." }
+    primary_source: { en: "The report of 'A'isha on the beginning of revelation, from the opening book of the Sahih of al-Bukhari, in Arabic with a facing translation: you mark the chain and the stages of the narrative and compare it with the telling in Ibn Hisham." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The report of 'A'isha on the beginning of revelation", ar: "حديث عائشة في بدء الوحي" }, objectives: ["Identify the chain of the report and the Companion who narrates it", "Divide the narrative into its stages, from the true dreams to the visit to Waraqa", "Compare the report with the account in Ibn Hisham and list two differences"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The first believers", ar: "السابقون الأولون" }, objectives: ["Name the first believers as the sources list them", "Report the differing statements on who believed first and how later scholars reconciled them", "Describe the early believers by clan, age and social standing"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "From the private call to the public call", ar: "من الدعوة السرية إلى الجهر بالدعوة" }, objectives: ["State how long the sources say the private call lasted", "Narrate the public call at Safa and name the collections that report it", "Explain the role of the house of al-Arqam in the reports"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "What was preached: the early suras as evidence", ar: "مضمون الدعوة: السور الأولى شاهدًا" }, objectives: ["List four themes of the suras that the tradition counts among the earliest", "Cite by reference one passage for each theme", "Explain the limits of using the traditional order of revelation as historical evidence"] }
+  - n: 9
+    title: { en: "Opposition, endurance and Abyssinia", ar: "المعارضة والصبر والهجرة إلى الحبشة" }
+    summary: { en: "The leaders of Quraysh opposed the new preaching, and the sources tell of argument, offers, ridicule and violence against those who had no clan to shield them. You study the motives the sources suggest, the system of protection that kept some believers safe, and the two emigrations to the Christian kingdom of Aksum. A seminar takes one contested report, the story of the cranes, and follows how classical and modern scholars have judged it." }
+    outcomes: [SIR101.O4, SIR101.O6, SIR101.O8, SIR101.O9]
+    practice_minutes: 80
+    practice: { en: "A table of named believers, what they suffered and who protected them, with sources; an outline of the speech of Ja'far before the Negus as Umm Salama reports it; an attributed summary of three positions on the story of the cranes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why Quraysh opposed: reading motives from sources", ar: "لماذا عارضت قريش: استنباط الدوافع من المصادر" }, objectives: ["List the motives that the reports ascribe to the opponents: ancestral custom, standing, the sanctuary and its trade", "Summarise the reports of the offers made through Abu Talib", "Distinguish a motive stated in a source from a motive inferred by a historian"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Persecution and protection", ar: "الأذى والحماية" }, objectives: ["Name four believers whose suffering is reported and give the sources", "Explain why believers with strong clans were treated differently from slaves and clients", "Narrate the conversions of Hamza and 'Umar as the sources tell them and note where the accounts differ"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The emigrations to Abyssinia", ar: "الهجرتان إلى الحبشة" }, objectives: ["Date the two emigrations within the years of the mission", "Summarise the report of Umm Salama on the audience before the Negus", "Explain why the Christian kingdom of Aksum was chosen, as the sources give the reason"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "A contested report: the story of the cranes", ar: "خبر مختلف فيه: قصة الغرانيق" }, objectives: ["State which early sources carry the story and which do not", "Report the judgments of three named classical scholars on it", "Describe how modern scholars have used the story, and write a paragraph that presents the dispute without deciding it"] }
+  - n: 10
+    title: { en: "Boycott, loss, Ta'if and the Night Journey", ar: "الحصار وعام الحزن والطائف والإسراء" }
+    summary: { en: "The hardest years of the Makkan period. You study the boycott of the Banu Hashim, the deaths of Khadija and Abu Talib within a short time, the loss of protection that followed, and the journey to Ta'if. You then read what the Qur'an and the reports say of the Night Journey and the Ascension, and how the sources differ on its date and its details." }
+    outcomes: [SIR101.O4, SIR101.O6, SIR101.O7]
+    practice_minutes: 80
+    practice: { en: "A dated sequence of the events from the boycott to the Night Journey with a range for each; a comparison of two reports of the journey to Ta'if; a table of the dates that the sources give for the Night Journey." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The boycott of the Banu Hashim", ar: "حصار بني هاشم في الشعب" }, objectives: ["Summarise the terms of the boycott as the sources report them", "State how long it is said to have lasted and how it ended", "Explain why members of the clan who were not believers shared it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The deaths of Khadija and Abu Talib", ar: "وفاة خديجة وأبي طالب" }, objectives: ["Place the two deaths in the years of the mission as the sources date them", "Explain what the death of Abu Talib changed in the Prophet's position in Makka", "Report accurately how Sunni and Shi'i scholars differ on the faith of Abu Talib"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The journey to Ta'if", ar: "الخروج إلى الطائف" }, objectives: ["Narrate the journey to Ta'if and its outcome from Ibn Hisham", "Explain how the Prophet re-entered Makka under the protection of al-Mut'im b. 'Adi", "Describe the meetings with visiting tribes at the pilgrimage season"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The Night Journey and the Ascension in the sources", ar: "الإسراء والمعراج في المصادر" }, objectives: ["Cite by reference the verses that the commentators relate to the Night Journey and the Ascension", "Summarise one report of the journey from a named collection", "List the differing dates that the sources give and report how scholars discussed the nature of the journey"] }
+  - n: 11
+    title: { en: "Toward Yathrib", ar: "الطريق إلى يثرب" }
+    summary: { en: "The way out of Makka opened from the north. You study the oasis of Yathrib, its two Arab tribes worn down by feud and its Jewish clans, then the meetings at the pilgrimage that led to the two pledges of 'Aqaba, the sending of a teacher, and the emigration of the Companions in small groups. The course stops on the eve of the Prophet's own departure. Seerah II begins with the journey." }
+    outcomes: [SIR101.O3, SIR101.O4, SIR101.O7]
+    practice_minutes: 80
+    practice: { en: "A map of the oasis of Yathrib with its tribes placed; a comparison of the terms of the two pledges; a dated sequence from the first meeting with men of Yathrib to the eve of the Hijra." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Yathrib before the Hijra", ar: "يثرب قبل الهجرة" }, objectives: ["Name the Aws, the Khazraj and the three main Jewish clans and place them in the oasis", "Summarise the feud that ended in the battle of Bu'ath", "Explain why the people of Yathrib had reasons of their own to seek an arbiter"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The two pledges of 'Aqaba", ar: "بيعتا العقبة" }, objectives: ["Narrate the first meeting and the two pledges in order", "Compare the terms of the first and the second pledge as Ibn Hisham reports them", "State the numbers the sources give for those present"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Companions emigrate", ar: "هجرة الصحابة" }, objectives: ["Describe the mission of Mus'ab b. 'Umayr in Yathrib", "Name four early emigrants and what the sources say each left behind", "Explain why the emigration proceeded in small groups"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The eve of the Hijra", ar: "قبيل الهجرة" }, objectives: ["Summarise the report of the council of Quraysh and what it decided", "Cite by reference the verse that the commentators relate to that council", "State where this course ends and where SIR102 takes up the narrative"] }
+  - n: 12
+    title: { en: "Chronology, scholarship and review", ar: "التسلسل الزمني ومناهج الدارسين والمراجعة" }
+    summary: { en: "The course closes by gathering its method. You survey how the sira has been studied in modern times, by Muslim biographers who sift the reports with the tools of hadith criticism, and by academic historians who range from confidence in an early core to deep scepticism. You then build your annotated timeline, learn to state how firmly each entry is supported, and review the whole course." }
+    outcomes: [SIR101.O1, SIR101.O7, SIR101.O8, SIR101.O9, SIR101.O2]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: compilers, report types, the map of Arabia and the order of Makkan events; a checklist review of ten draft timeline entries for source, type, date range and stated confidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Modern study of the sira: approaches described fairly", ar: "الدراسات الحديثة للسيرة: عرض منصف للمناهج" }, objectives: ["Describe the approach of a modern Muslim biography that sifts the reports by hadith standards", "Describe the approach of historians who reconstruct an early core by comparing chains and texts", "Describe the sceptical approach and one reply to it, attributing each to named scholars"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Building the annotated timeline", ar: "بناء الخط الزمني المشروح" }, objectives: ["Write a timeline entry with date range, event, sources and report type", "Record where sources disagree in an entry", "Order twenty entries and check each against its sources"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Stating confidence", ar: "بيان درجة الثقة" }, objectives: ["Assign each entry one of three levels of support and give the reason", "Report a scholar's assessment of a report with its source instead of grading the report yourself", "Revise an overconfident sentence into one that states its basis"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the compilers, their dates and their works without notes", "Narrate the Makkan period in order in ten sentences with a source for each", "State what SIR102 will add and which questions of method carry over"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn Ishaq (d. 150/767), in the recension of Ibn Hisham (d. 218/833), al-Sira al-nabawiyya. English: A. Guillaume, The Life of Muhammad: A Translation of Ishaq's Sirat Rasul Allah (Oxford University Press, 1955).", note: { en: "The principal narrative source of the course. The translation is in copyright; the lessons summarise it and quote short passages in a translation of our own." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn Sa'd (d. 230/845), Kitab al-Tabaqat al-kabir, volume 1.", note: { en: "The second main source for the Makkan period, used for comparison with Ibn Hisham from module 3 onward." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Tabari (d. 310/923), Ta'rikh al-rusul wa-l-muluk. English: The History of al-Tabari, vol. 6: Muhammad at Mecca, trans. W. Montgomery Watt and M. V. McDonald (State University of New York Press, 1988).", note: { en: "Preserves reports from Ibn Ishaq and others that Ibn Hisham left out, including the story discussed in module 9." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Waqidi (d. 207/823), Kitab al-Maghazi, ed. Marsden Jones, 3 vols (London: Oxford University Press, 1966).", note: { en: "Described in module 2 as one of the early compilations. It covers the Madinan period and is read in SIR102." } }
+  - { id: r5, kind: primary, access: library, cite: "Ma'mar b. Rashid (d. 153/770), The Expeditions: An Early Biography of Muhammad, ed. and trans. Sean W. Anthony (New York University Press, 2014).", note: { en: "An early collection, mostly from al-Zuhri, in Arabic with a facing translation. Used in module 2 to show what a work before Ibn Hisham looks like." } }
+  - { id: r6, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, Kitab Bad' al-wahy (the Book of the Beginning of Revelation).", note: { en: "The report of 'A'isha on the first revelation, read in full in module 8." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn al-Kalbi (d. 204/819), Kitab al-Asnam. English: The Book of Idols, trans. Nabih Amin Faris (Princeton University Press, 1952).", note: { en: "The chief Arabic source on pre-Islamic cults, read in selections in module 5." } }
+  - { id: r8, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site wherever a lesson cites a verse. The Arabic is displayed unaltered and is never retyped." } }
+  - { id: r9, kind: primary, access: library, cite: "Ibn Kathir (d. 774/1373), al-Sira al-nabawiyya. English: The Life of the Prophet Muhammad, trans. Trevor Le Gassick, 4 vols (Reading: Garnet, 1998 to 2000).", note: { en: "A later synthesis by a hadith scholar who weighs the reports as he goes. Used to show how classical critics assessed the early material." } }
+  - { id: r10, kind: secondary, access: purchase, cite: "Martin Lings, Muhammad: His Life Based on the Earliest Sources (London: George Allen and Unwin and the Islamic Texts Society, 1983).", note: { en: "A continuous narrative retold from Ibn Ishaq, Ibn Sa'd and al-Waqidi. Read it for the story; the lessons supply the criticism." } }
+  - { id: r11, kind: secondary, access: purchase, cite: "Safi al-Rahman al-Mubarakfuri, al-Rahiq al-makhtum. English: The Sealed Nectar (Riyadh: Darussalam).", note: { en: "A widely read modern Muslim biography that selects its reports by hadith standards. An example of the first approach described in module 12." } }
+  - { id: r12, kind: secondary, access: library, cite: "W. Montgomery Watt, Muhammad at Mecca (Oxford: Clarendon Press, 1953).", note: { en: "A classic academic study that stresses social and economic setting. Its thesis on Makkan trade is discussed in module 6." } }
+  - { id: r13, kind: secondary, access: library, cite: "Patricia Crone, Meccan Trade and the Rise of Islam (Princeton University Press, 1987).", note: { en: "The sceptical reply to Watt on trade, itself much debated. Read with Watt for the two-sided summary of module 6." } }
+  - { id: r14, kind: secondary, access: library, cite: "Robert G. Hoyland, Arabia and the Arabs: From the Bronze Age to the Coming of Islam (London: Routledge, 2001).", note: { en: "The standard survey of pre-Islamic Arabia from inscriptions and outside sources. Further reading for modules 4 and 5." } }
+  - { id: r15, kind: secondary, access: library, cite: "Josef Horovitz, The Earliest Biographies of the Prophet and Their Authors, ed. Lawrence I. Conrad (Princeton: Darwin Press, 2002).", note: { en: "Short lives of the early collectors and compilers. Further reading for module 2." } }
+  - { id: r16, kind: secondary, access: library, cite: "Gregor Schoeler, The Biography of Muhammad: Nature and Authenticity, trans. Uwe Vagelpohl, ed. James E. Montgomery (London: Routledge, 2011).", note: { en: "Shows by close comparison of transmissions how far back two famous reports can be traced. The method is described in module 12." } }
+  - { id: r17, kind: secondary, access: library, cite: "Harald Motzki (ed.), The Biography of Muhammad: The Issue of the Sources (Leiden: Brill, 2000).", note: { en: "Essays by specialists on how the sources can and cannot be used. Demanding; for readers who want to go further after module 12." } }
+  - { id: r18, kind: secondary, access: library, cite: "Fred M. Donner, Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing (Princeton: Darwin Press, 1998).", note: { en: "Sets out the range of modern approaches to the early sources and argues for a middle course. Background for module 12." } }
+  - { id: r19, kind: secondary, access: library, cite: "Shahab Ahmed, Before Orthodoxy: The Satanic Verses in Early Islam (Harvard University Press, 2017).", note: { en: "A detailed study of the transmissions of the story treated in the seminar of module 9 and of its early reception." } }
+  - { id: r20, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Muhammad: A Very Short Introduction (Oxford University Press, 2011).", note: { en: "A brief account of the life and of the debate over its sources. A good first book beside the lessons." } }
+  - { id: r21, kind: reference, access: library, cite: "Hugh Kennedy (ed.), An Historical Atlas of Islam, 2nd ed. (Leiden: Brill, 2002).", note: { en: "Maps of Arabia and its neighbours on the eve of Islam. Used beside the site's atlas in modules 3, 4 and 11." } }
+terms:
+  - { term: sira, ar: السيرة, gloss: { en: "The biography of the Prophet; literally a way of going." } }
+  - { term: maghazi, ar: المغازي, gloss: { en: "The expeditions; an early name for biographical writing as a whole." } }
+  - { term: khabar, ar: الخبر, gloss: { en: "A report of an event; the unit of historical narrative." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "The chain of transmitters through whom a report reached its compiler." } }
+  - { term: riwaya, ar: الرواية, gloss: { en: "A transmission; one line by which a book or report was passed on." } }
+  - { term: tahdhib, ar: التهذيب, gloss: { en: "An edited and abridged version of an earlier work, such as Ibn Hisham's of Ibn Ishaq." } }
+  - { term: tabaqat, ar: الطبقات, gloss: { en: "Generations; a book of biographies arranged by generation." } }
+  - { term: ta'rikh, ar: التاريخ, gloss: { en: "Dating, and history written in order of years." } }
+  - { term: dala'il al-nubuwwa, ar: دلائل النبوة, gloss: { en: "Proofs of prophethood: a genre collecting signs and miracles." } }
+  - { term: shama'il, ar: الشمائل, gloss: { en: "The genre that describes the Prophet's appearance and character." } }
+  - { term: jahiliyya, ar: الجاهلية, gloss: { en: "The age of ignorance; the period before Islam in Arabia." } }
+  - { term: hanif, ar: الحنيف, gloss: { en: "One who turned from idols toward the worship of one God." } }
+  - { term: sanam, ar: الصنم, gloss: { en: "An idol; a carved image that was worshipped." } }
+  - { term: qabila, ar: القبيلة, gloss: { en: "A tribe: a group claiming descent from one ancestor." } }
+  - { term: nasab, ar: النسب, gloss: { en: "Lineage; the genealogy that fixed a person's place." } }
+  - { term: muruwwa, ar: المروءة, gloss: { en: "Manly virtue: the code of generosity, courage and loyalty." } }
+  - { term: hilf, ar: الحلف, gloss: { en: "A sworn alliance between clans or tribes." } }
+  - { term: jiwar, ar: الجوار, gloss: { en: "Protection granted by a person of standing to an outsider." } }
+  - { term: Quraysh, ar: قريش, gloss: { en: "The tribe that held Makka and its sanctuary." } }
+  - { term: Banu Hashim, ar: بنو هاشم, gloss: { en: "The clan of Quraysh to which the Prophet belonged." } }
+  - { term: Ka'ba, ar: الكعبة, gloss: { en: "The cube-shaped house at the centre of the sanctuary of Makka." } }
+  - { term: haram, ar: الحرم, gloss: { en: "The sacred precinct in which fighting was forbidden." } }
+  - { term: "'am al-fil", ar: عام الفيل, gloss: { en: "The Year of the Elephant, the traditional year of the Prophet's birth." } }
+  - { term: nasi', ar: النسيء, gloss: { en: "The pre-Islamic practice of postponing or inserting a month." } }
+  - { term: wahy, ar: الوحي, gloss: { en: "Revelation: God's communication to a prophet." } }
+  - { term: bi'tha, ar: البعثة, gloss: { en: "The sending of the Prophet; the start of his mission." } }
+  - { term: da'wa, ar: الدعوة, gloss: { en: "The call to faith; preaching." } }
+  - { term: sahabi, ar: الصحابي, gloss: { en: "A Companion: one who met the Prophet as a believer." } }
+  - { term: al-sabiqun al-awwalun, ar: السابقون الأولون, gloss: { en: "The first and foremost: the earliest believers." } }
+  - { term: hijra, ar: الهجرة, gloss: { en: "Emigration; first to Abyssinia, then to Yathrib." } }
+  - { term: al-Najashi, ar: النجاشي, gloss: { en: "The Negus, title of the king of Aksum in the Arabic sources." } }
+  - { term: shi'b, ar: الشِّعب, gloss: { en: "A ravine; the quarter where the Banu Hashim were confined." } }
+  - { term: isra', ar: الإسراء, gloss: { en: "The Night Journey from Makka to Jerusalem." } }
+  - { term: mi'raj, ar: المعراج, gloss: { en: "The Ascension through the heavens." } }
+  - { term: bay'a, ar: البيعة, gloss: { en: "A pledge of allegiance given by the hand." } }
+  - { term: Yathrib, ar: يثرب, gloss: { en: "The oasis later called Madina, the city of the Prophet." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on people, places, dates and report types met earlier, and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different extracts." }
+  authentic:
+    title: { en: "An annotated historical timeline, from pre-Islamic Arabia to the eve of the Hijra" }
+    minutes: 330
+    brief: { en: "Build a timeline of twenty to twenty-five entries that runs from the sixth-century setting to the eve of the Hijra. At least four entries must concern Arabia and its neighbours before the birth of the Prophet. Each entry gives: the event; a date or a range, with the reference point used and the reason for the margin; at least one early source cited by work and section; the type of each report (verse, hadith with a chain, narrative report, poem, list, document, inscription or later synthesis); any disagreement between sources; and one of three levels of support with a reason. Where scholars have assessed a report, you report the assessment with the scholar named. You do not grade a report yourself. Add a note of 500 to 700 words on your method: how you chose the entries, where the chronology is weakest and what would improve it." }
+    rubric:
+      - { criterion: "Chronology", levels: ["Events are out of order or dates are given without basis", "The order is right; dates are single figures with no margin", "The order is right and each date has a range and a reference point", "As before, and the dependence of one date on another is made explicit"] }
+      - { criterion: "Sources and report types", levels: ["Entries have no sources or cite only modern retellings", "Sources are named loosely; types are missing or often wrong", "Every entry cites an early source correctly and classifies its reports", "As before, and the entries use more than one source where the sources differ"] }
+      - { criterion: "Handling of disagreement and confidence", levels: ["Disagreements are ignored and everything is stated as fact", "Some disagreements are noted; confidence is not stated", "Disagreements are recorded and each entry states its level of support with a reason", "Scholars' assessments are reported with attribution and the learner's own grading is absent"] }
+      - { criterion: "Note on method", levels: ["No note, or a summary of the story", "A note that describes what was done without reflection", "A note that explains choices and identifies the weakest points", "A note that also relates the weak points to the nature of the sources"] }
+  final:
+    minutes: 150
+    description: { en: "A cumulative assessment in three parts: recall of compilers, places and the order of events; classification, referencing and dating tasks on unseen extracts; and a written comparison of two accounts of one event with a stated level of confidence. It is not timed. It can be retaken after review, with different extracts." }
+    blueprint:
+      - { outcome: SIR101.O1, weight: 20, demand: analyze }
+      - { outcome: SIR101.O2, weight: 10, demand: remember }
+      - { outcome: SIR101.O3, weight: 10, demand: understand }
+      - { outcome: SIR101.O4, weight: 15, demand: understand }
+      - { outcome: SIR101.O5, weight: 10, demand: apply }
+      - { outcome: SIR101.O6, weight: 15, demand: analyze }
+      - { outcome: SIR101.O7, weight: 5, demand: apply }
+      - { outcome: SIR101.O8, weight: 10, demand: evaluate }
+      - { outcome: SIR101.O9, weight: 5, demand: understand }
+labs: [timeline-atlas, source-comparison, evidence-inspector]
+scope_notes:
+  en: >-
+    This course studies the biography as history built from sources. It reports how named scholars have assessed
+    a report and does not grade any report on its own authority. It derives no ruling and no lesson for conduct
+    from the events; that is the work of jurists and of other courses. Where Muslim traditions or modern scholars
+    disagree, it sets out the positions with attribution and does not decide between them. It does not assess the
+    learner's belief or devotion. The narrative stops on the eve of the Hijra; the Madinan period is SIR102.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

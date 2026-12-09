@@ -1,0 +1,385 @@
+# Teks antarmuka, bahasa Indonesia. Kuncinya sama dengan en.yaml; kunci yang tidak ada kembali ke bahasa Inggris.
+# Kunci di bawah "js" juga dikirim ke skrip halaman.
+site:
+  name: Pendidikan Islam Terbuka
+  by: islam.museum
+  tagline: "Lima tahun studi Islam. Gratis, terbuka, sesuai kecepatan Anda sendiri."
+  desc: "Program belajar studi Islam yang gratis dan mengikuti kecepatan Anda sendiri: 60 kursus berurutan, setiap pelajaran tersedia di situs ini, tanpa akun dan tanpa biaya. Program ini tidak memberikan gelar atau kredit akademik."
+  skip: Langsung ke konten
+  draft: "Pratinjau. Kursus-kursus ini masih berupa draf yang ditulis dengan AI dan belum ditelaah oleh ulama yang berkompeten. Program ini tidak memberikan gelar, kredit, atau lisensi."
+  draftMore: Apa artinya
+  nodegree: "Ini adalah program pembelajaran terbuka. Program ini tidak memberikan gelar, kredit akademik, ijazah, atau lisensi."
+  museum: Kembali ke museum
+nav:
+  home: Beranda
+  programme: Program
+  explore: Penjelajah
+  pathways: Jalur
+  courses: Kursus
+  labs: Lab
+  review: Ulangan
+  progress: Kemajuan saya
+  glossary: Glosarium
+  search: Pencarian
+  about: Tentang
+  language: Bahasa
+  theme: Tema
+  menu: Menu
+  full: Layar penuh
+theme:
+  light: Terang
+  dark: Gelap
+  sepia: Sepia
+unit:
+  h: jam
+  hours: jam
+  min: mnt
+  courses: kursus
+  course: kursus
+  lessons: pelajaran
+  lesson: pelajaran
+  modules: modul
+  weeks: minggu
+  years: tahun
+  year: Tahun
+  semester: Semester
+  module: Modul
+  words: kata
+kind:
+  core: Kursus inti
+  capstone: Proyek akhir
+  elective: Pilihan spesialisasi
+  bridge: Unit persiapan
+  primary: Primer
+  secondary: Sekunder
+  reference: Rujukan
+  lesson: Pelajaran
+  reading: Bacaan
+  workshop: Lokakarya
+  lab: Lab
+  seminar: Seminar
+  review: Ulangan
+  project: Proyek
+access:
+  onsite: Di situs ini
+  open: Akses terbuka
+  public-domain: Domain publik
+  library: Perpustakaan
+  purchase: Perlu dibeli
+level:
+  remember: Mengingat
+  understand: Memahami
+  apply: Menerapkan
+  analyze: Menganalisis
+  evaluate: Mengevaluasi
+  create: Mencipta
+home:
+  h1: "Lima tahun studi Islam. Terbuka untuk semua."
+  lede: "Enam puluh kursus berurutan, dari mengenal huruf hingga penelitian orisinal. Setiap pelajaran ada di situs ini, lengkap dengan sumber, latihan, dan ulangannya. Gratis. Tanpa akun. Sesuai kecepatan Anda sendiri."
+  start: Mulai dari pelajaran pertama
+  resume: Lanjutkan dari tempat terakhir
+  map: Buka penjelajah
+  choose: Pilih jalur
+  statCourses: kursus dalam program
+  statHours: jam belajar
+  statLessons: "pelajaran direncanakan"
+  statTracks: spesialisasi
+  statDomains: bidang ilmu
+  statFree: "biaya, akun, atau iklan"
+  covTitle: "Yang sudah ditulis"
+  covLessons: "Pelajaran yang sudah ditulis: {n} dari {m}"
+  covSpecs: "Kursus dengan spesifikasi lengkap: {n} dari {m}"
+  covNote: "Pelajaran ditulis berurutan, mulai dari tahun pertama. Semua yang ditampilkan adalah draf sampai ditelaah."
+  yoursTitle: Studi Anda
+  yoursEmpty: "Anda belum memulai. Kemajuan Anda hanya disimpan di perangkat ini; tidak ada yang dikirim ke mana pun."
+  yoursDue: kartu untuk diulang hari ini
+  yoursDone: pelajaran selesai
+  yoursStreak: hari berturut-turut
+  yearsTitle: Lima tahun
+  yearsLede: "Setiap tahun berakhir dengan satu kemampuan yang sebelumnya belum Anda miliki."
+  canDo: "Di akhir tahun Anda mampu:"
+  waysTitle: Empat cara belajar
+  way1: Seluruh program
+  way1d: "Keenam puluh kursus secara berurutan, sepuluh semester, satu spesialisasi, dan satu proyek akhir."
+  way2: Satu spesialisasi
+  way2d: "Pilih satu dari sepuluh bidang. Peta menunjukkan kursus-kursus yang mengantar ke sana dan empat kursus yang melengkapinya."
+  way3: Satu rumpun
+  way3d: "Ikuti satu rumpun saja, misalnya bahasa Arab atau hadis, dari kursus pertama hingga terakhir."
+  way4: Pilihan bebas
+  way4d: "Buka kursus atau pelajaran mana pun. Masing-masing menyebutkan apa yang dianggap sudah Anda kuasai, dan Anda yang memutuskan."
+  howTitle: Cara kerja sebuah pelajaran
+  how1: Sebuah pertanyaan
+  how1d: "Setiap pelajaran dibuka dengan masalah nyata yang layak dipecahkan."
+  how2: Mengingat kembali
+  how2d: "Anda memanggil kembali apa yang sudah dipelajari, karena itulah yang membuat ilmu menetap."
+  how3: Pengajaran
+  how3d: "Penjelasan lengkap di halaman, satu gagasan setiap kali, masing-masing dengan contoh."
+  how4: Sumber
+  how4d: "Anda membaca teks primernya langsung, dalam bahasa Arab dan Inggris, serta mempelajari apa yang ditetapkannya dan apa yang tidak."
+  how5: Latihan
+  how5d: "Latihan dengan umpan balik yang menjelaskan, diakhiri dengan tulisan Anda sendiri."
+  how6: Ulangan
+  how6d: "Kartu muncul kembali dengan jarak waktu yang makin panjang sampai ilmunya menjadi milik Anda."
+  strandsTitle: Sepuluh rumpun kajian
+  strandsLede: "Program ini dijalin dari sepuluh rumpun. Lebar setiap batang menunjukkan porsinya dari 4.800 jam."
+  honestTitle: "Apa ini, dan apa yang bukan"
+  honest1: "Program belajar lengkap yang dapat Anda ikuti sendiri, secara berurutan atau sesuai pilihan Anda."
+  honest2: "Berpusat pada Sunni arus utama, serta akurat dan adil terhadap setiap tradisi lain."
+  honest3: "Ditulis sebagai draf dengan AI dan diberi label demikian sampai ditelaah oleh ulama yang berkompeten."
+  honest4: "Bukan universitas, bukan gelar, bukan layanan fatwa, dan bukan pengganti guru."
+prog:
+  title: Program
+  lede: "Enam puluh kursus yang masing-masing delapan puluh jam, sepuluh semester, lima tahun belajar paruh waktu dengan sekitar dua puluh jam per minggu, atau selama yang Anda perlukan."
+  rules: Cara program ini disusun
+  rule1: "Enam kursus setiap semester, enam puluh seluruhnya, 4.800 jam."
+  rule2: "Bahasa Arab berjalan sepanjang tujuh semester pertama dan semua yang lain bertumpu padanya."
+  rule3: "Setiap kursus menyebutkan kursus yang perlu diambil lebih dulu. Tidak ada yang dikunci: peta memberi tahu Anda, dan Anda yang memutuskan."
+  rule4: "Pada tahun keempat dan kelima Anda mengambil empat kursus dalam satu spesialisasi, lalu menutupnya dengan proyek akhir dua bagian."
+  bridge: Sebelum Anda mulai
+  bridgeLede: "Enam unit singkat yang bersifat opsional bagi siapa saja yang ingin mengambilnya lebih dulu. Unit-unit ini di luar hitungan 4.800 jam."
+  grid: Jam menurut rumpun dan tahun
+  milestone: Tonggak capaian
+  slotElective: Pilihan spesialisasi
+  slotPick: Pilih spesialisasi untuk mengisi tempat ini
+  notYet: Spesifikasi sedang disiapkan
+explore:
+  title: Penjelajah
+  lede: "Setiap kursus, apa yang diperlukannya lebih dulu, dan apa yang dibukanya. Pilih sebuah kursus untuk menelusuri alurnya."
+  needs: Perlu lebih dulu
+  opens: Membuka jalan ke
+  with: Diambil bersamaan
+  none: "Tidak ada. Anda bisa mulai dari sini."
+  noneOpen: Ini ujung sebuah alur.
+  towards: Diperhitungkan untuk
+  foundation: fondasi bagi
+  open: Buka kursus
+  track: Sorot satu spesialisasi
+  trackNone: Tanpa spesialisasi
+  strand: Rumpun
+  fit: Paskan ke layar
+  actual: Ukuran sebenarnya
+  legendReq: prasyarat
+  legendCon: diambil bersamaan
+  legendDone: selesai
+  hint: "Pilih sebuah kursus. Prasyaratnya menyala di belakangnya dan semua yang dibukanya menyala di depannya."
+  all: Semua kursus dalam bentuk daftar
+  upstream: kursus sebelumnya
+  downstream: kursus sesudahnya
+path:
+  title: Jalur
+  lede: "Ada lebih dari satu cara menempuh program ini. Ikuti seluruh program, bidik satu spesialisasi, tekuni satu rumpun dari awal sampai akhir, atau susun rencana Anda sendiri."
+  whole: Seluruh program
+  wholeLede: "Lima tonggak capaian, satu demi satu."
+  spec: Sepuluh spesialisasi
+  specLede: "Setiap spesialisasi terdiri atas empat kursus pada tahun keempat dan kelima, yang berdiri di atas fondasi kursus inti. Pilih satu, dan penjelajah akan menampilkan alurnya."
+  becomes: Kemampuan yang Anda peroleh
+  foundation: Fondasi dari kursus inti
+  four: Empat kursusnya
+  culminating: Karya puncak
+  boundary: Batasan
+  follow: Ikuti jalur ini
+  following: Anda mengikuti jalur ini
+  unfollow: Berhenti mengikuti
+  strands: Satu rumpun dari awal sampai akhir
+  strandsLede: "Setiap rumpun dapat dipelajari tersendiri. Kursus di luar rumpun yang menjadi sandarannya dicantumkan, agar Anda tahu apa yang Anda lewati."
+  relies: Bersandar pada
+  alacarte: Pilihan bebas
+  alacarteLede: "Tambahkan kursus apa saja ke rencana Anda sendiri. Rencana itu memeriksa apa yang diandaikan tiap kursus dan menyusunnya dalam urutan yang bisa dijalani."
+  add: Tambahkan ke rencana saya
+  remove: Hapus dari rencana saya
+  inplan: Ada di rencana saya
+  myplan: Rencana saya
+  planEmpty: "Rencana Anda masih kosong. Tambahkan kursus dari halaman mana pun, atau ikuti satu spesialisasi."
+  planMissing: "Rencana Anda belum memuat kursus yang menjadi sandaran kursus-kursus ini:"
+  planAddMissing: Tambahkan semuanya
+  planner: Berapa lama waktu yang diperlukan?
+  pace: Jam per minggu
+  paceResult: "Dengan {h} jam per minggu: seluruh program memerlukan sekitar {y} tahun; satu kursus memerlukan sekitar {w} minggu."
+  planResult: "Rencana Anda yang berisi {n} kursus berjumlah {h} jam: sekitar {w} minggu dengan kecepatan ini."
+  compare: Perbandingan dengan program lain
+  compareLede: "Program terbuka dan daring lainnya menawarkan sertifikat, diploma, atau gelar dalam jalur yang sudah ditetapkan. Program ini menawarkan urutan yang lengkap dan pilihan yang bebas, dengan catatan yang Anda simpan sendiri. Program ini tidak menganugerahkan apa pun."
+course:
+  overview: Ikhtisar
+  why: Apa yang dipersiapkannya
+  outcomes: Apa yang akan mampu Anda lakukan
+  modules: Modul dan pelajaran
+  readings: Sumber dan bacaan
+  terms: Istilah kunci
+  assessment: Penilaian
+  formative: Sepanjang kursus
+  authentic: Tugas
+  final: Penilaian akhir
+  rubric: Cara tugas dinilai
+  blueprint: Cakupan penilaian akhir
+  weight: Bobot
+  demand: Tingkat kognitif
+  outcome: Capaian
+  scope: Cakupan dan batasan
+  status: Status
+  statusDraft: "Draf yang ditulis dengan AI ({by}). Menunggu telaah oleh ulama yang berkompeten: {needs}."
+  path: Letak kursus ini
+  start: Mulai kursus
+  continue: Lanjutkan
+  practice: Kumpulan latihan
+  source: Sumber primer
+  written: Siap
+  pending: Sedang disiapkan
+  lessonsReady: "{n} dari {m} pelajaran siap"
+  labs: Lab yang digunakan
+  english: dalam bahasa Inggris
+  workload: Beban belajar
+  wLessons: Pelajaran
+  wPractice: Latihan
+  wAssign: Tugas
+  wFinal: Penilaian akhir
+  yourProgress: Kemajuan Anda
+  mastery: Penguasaan
+  filterAll: Semua
+  filterYear: Tahun
+  filterStrand: Rumpun
+  filterKind: Jenis
+  find: Cari kursus
+  catalogue: Semua kursus
+  catalogueLede: "Setiap kursus dalam program ini. Buka yang mana saja; masing-masing menyebutkan apa yang diandaikannya."
+lesson:
+  outline: Kerangka
+  course: Kerangka kursus
+  tools: Alat
+  sources: Sumber
+  notes: Catatan
+  notesHint: "Catatan Anda untuk pelajaran ini. Hanya disimpan di perangkat ini."
+  glossary: Istilah
+  objectives: Di akhir pelajaran ini Anda mampu
+  prev: Sebelumnya
+  next: Berikutnya
+  done: Tandai selesai
+  undone: Selesai
+  doneHint: "Jawab latihannya, lalu tandai pelajaran ini selesai. Kartu-kartunya akan masuk ke ulangan Anda."
+  focus: Fokus
+  size: Ukuran teks
+  progress: "{n} dari {m} latihan selesai"
+  english: "Pelajaran ini berbahasa Inggris. Terjemahannya akan menyusul."
+  draft: "Draf yang ditulis dengan AI, belum ditelaah oleh ulama yang berkompeten."
+  time: "{n} mnt"
+  pendingTitle: Pelajaran ini sedang ditulis
+  pendingBody: "Tujuannya tercantum di bawah. Pelajaran lengkapnya akan tampil di sini setelah lolos pemeriksaan."
+sec:
+  why: Mengapa ini penting
+  before: Sebelum Anda mulai
+  learn: Pelajari
+  source: Baca sumbernya
+  example: Contoh dan pembahasan
+  turn: Giliran Anda
+  mistakes: Kesalahan umum
+  summary: Ringkasan
+  cards: Kartu ulangan
+  further: Pendalaman
+  sources: Sumber untuk pelajaran ini
+p:
+  quran: "Al-Qur'an"
+  primary: Teks primer
+  quranCredit: "Arab: teks Rasm Utsmani dari Tanzil, tanpa perubahan. Inggris: Marmaduke Pickthall, 1930."
+  translation: Bahasa Inggris
+  course: terjemahan kursus
+  paraphrase: Parafrasa oleh kursus
+  museum: Teks Arab dari catatan museum
+ex:
+  show: Tampilkan jawaban
+  write: "Tulis sedikitnya {n} kata, lalu bandingkan dengan butir-butir di bawah."
+progress:
+  title: Kemajuan saya
+  lede: "Semua yang ada di sini hanya disimpan di perangkat ini, tidak di tempat lain. Ekspor salinannya agar aman atau untuk memindahkannya."
+  overall: Seluruh program
+  byYear: Per tahun
+  byStrand: Per rumpun
+  byTrack: Menuju tiap spesialisasi
+  hours: Jam belajar
+  streak: Hari berturut-turut
+  due: Kartu jatuh tempo
+  states: Keadaan pelajaran Anda
+  recent: Pelajaran terbaru
+  export: Ekspor data saya
+  import: Impor salinan
+  reset: Hapus semua yang ada di perangkat ini
+  record: Catatan penyelesaian
+  recordLede: "Catatan mencantumkan apa yang Anda selesaikan dan kapan. Anda sendiri yang membuatnya; ini bukan sertifikat dan tidak membuktikan apa pun kepada orang lain."
+  empty: "Belum ada apa-apa. Buka sebuah pelajaran, dan pelajaran itu akan muncul di sini."
+review:
+  title: Ulangan
+  lede: "Kartu dari pelajaran yang sudah Anda selesaikan muncul kembali di sini dengan jarak waktu yang makin panjang: satu hari, tiga hari, seminggu, dua minggu, sebulan, tiga bulan."
+  none: "Belum ada yang jatuh tempo. Selesaikan satu pelajaran, dan kartunya akan muncul besok."
+  show: Tampilkan jawaban
+  again: Ulangi
+  hard: Sulit
+  good: Baik
+  easy: Mudah
+  left: "Tersisa {n} kartu hari ini"
+  done: "Selesai untuk hari ini. {n} kartu sudah diulang."
+labs:
+  title: Lab
+  lede: "Meja kerja untuk mempraktikkan suatu ilmu, bukan hanya membaca tentangnya. Setiap lab menyebutkan untuk apa hasilnya boleh dan tidak boleh digunakan."
+  open: Buka lab
+  soon: Sedang disiapkan
+  used: Digunakan di
+gloss:
+  title: Glosarium
+  lede: "Setiap istilah kunci dari setiap kursus, beserta kursus yang mengajarkannya."
+  filter: Saring istilah
+search:
+  title: Pencarian
+  placeholder: "Cari kursus, pelajaran, dan istilah"
+  none: Tidak ada hasil.
+  hint: "Cari dalam bahasa Inggris atau Arab. Teks Arab dicocokkan tanpa harakatnya."
+about:
+  title: Tentang program ini
+foot:
+  rights: "Teks kursus: CC BY-SA 4.0. Teks Al-Qur'an: Proyek Tanzil, tanpa perubahan. Kode: MIT."
+  privacy: "Tanpa akun, tanpa pelacakan. Kemajuan Anda tetap berada di perangkat Anda."
+  status: Cakupan dan status
+state:
+  not_started: Belum dimulai
+  learning: Sedang dipelajari
+  practiced: Sudah dilatih
+  demonstrated: Terbukti
+  retained: Melekat
+  needs_review: Perlu diulang
+js:
+  check: Periksa
+  retry: Coba lagi
+  correct: Benar.
+  notQuite: Belum tepat.
+  partly: Sebagian benar.
+  answer: Jawaban
+  yourAnswer: Jawaban Anda
+  choose: Pilih
+  drag: "Gunakan tanda panah untuk mengurutkan butir-butir ini."
+  up: Naikkan
+  down: Turunkan
+  typeHere: ketik di sini
+  words: kata
+  compare: Bandingkan dengan contoh jawaban
+  selfCheck: "Centang hal-hal yang sudah dipenuhi jawaban Anda:"
+  save: Simpan
+  saved: Tersimpan
+  model: Contoh jawaban
+  steps: Langkah penyelesaian
+  exDone: "{n} dari {m} latihan selesai"
+  lessonDone: "Pelajaran selesai. Kartu-kartunya akan muncul kembali untuk diulang."
+  addedCards: "{n} kartu ditambahkan ke ulangan Anda."
+  noResults: Tidak ada hasil.
+  confirmReset: "Hapus semua kemajuan, catatan, dan rencana yang tersimpan di perangkat ini? Tindakan ini tidak dapat dibatalkan."
+  imported: Berhasil diimpor.
+  importBad: Berkas itu bukan salinan data Anda.
+  dueNow: jatuh tempo sekarang
+  pct: "{n}%"
+  resumeAt: "Lanjutkan: {t}"
+  startAt: "Mulai: {t}"
+  planCount: "{n} kursus, {h} jam"
+  offlineReady: Kursus ini tersimpan untuk digunakan secara luring.
+  saveOffline: Simpan untuk penggunaan luring
+  saving: Menyimpan
+  select: Pilih
+  selected: Terpilih
+  matchHint: "Pilih satu butir di kiri, lalu pasangannya di kanan."
+  labelHint: "Pilih label untuk setiap bagian."
+  classifyHint: "Pilih tempat yang tepat untuk setiap butir."

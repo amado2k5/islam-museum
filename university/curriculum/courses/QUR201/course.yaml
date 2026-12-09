@@ -1,0 +1,272 @@
+id: QUR201
+kind: core
+title:
+  en: "Qur'anic sciences I: revelation, compilation and context"
+  ar: "علوم القرآن ١: نزول الوحي وجمع المصحف وسياق النزول"
+short:
+  en: How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.
+  ar: كيف نزل القرآن وكُتب وجُمع ونُسخت مصاحفه، والأنواع التي وضعها العلماء لفهمه في سياقه، مدروسةً من الروايات نفسها.
+domain: quran
+domains: [quran, hadith, history]
+year: 2
+semester: 3
+hours: 80
+requires: [QUR102]
+concurrent: []
+description:
+  en: >-
+    QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the
+    questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the
+    revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to
+    the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain
+    occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7?
+    You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and
+    al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports in al-Bukhari, Ibn Abi Dawud and
+    al-Wahidi for yourself. Throughout you keep one worksheet habit: what does the report say, who transmits it,
+    in which book, in what words, and what did later scholars do when two reports disagree. You also meet the
+    early manuscripts and the modern academic debate, reported fairly.
+why:
+  en: >-
+    QUR202 builds the methods of commentary and the readings on this ground, and the tafsir seminars (QUR301,
+    QUR401) assume that you can tell an occasion of revelation from an interpretation and a claim of abrogation
+    from a qualification. USL301 returns to abrogation as legal theory, and the Qur'an and tafsir track starts here.
+outcomes:
+  - { id: QUR201.O1, level: analyze, text: { en: "Assign a question about the Qur'an to its category among the sciences of the Qur'an (revelation, collection, Makkan and Madinan, occasions, abrogation, the clear and the ambiguous, and the others), and identify where the sources disagree and what kind of disagreement it is." } }
+  - { id: QUR201.O2, level: remember, text: { en: "Name the principal works of the discipline with their authors and death dates, and describe how al-Itqan is arranged by types." } }
+  - { id: QUR201.O3, level: understand, text: { en: "Explain the reports on how revelation came, how the Qur'an descended, and what was revealed first and last, attributing each report to the book that transmits it." } }
+  - { id: QUR201.O4, level: understand, text: { en: "Give an attributed account of the writing of the Qur'an in the Prophet's lifetime, the collection under Abu Bakr and the copying under 'Uthman, and state how the two collections differ in purpose and method." } }
+  - { id: QUR201.O5, level: apply, text: { en: "Classify suras and passages as Makkan or Madinan by transmission and by the marks the manuals list, stating which definition is being used." } }
+  - { id: QUR201.O6, level: analyze, text: { en: "Distinguish an explicit report of an occasion of revelation from an interpretive one, and apply the rules al-Suyuti gives when several reports attach to one verse." } }
+  - { id: QUR201.O7, level: analyze, text: { en: "Explain the early wide sense and the later technical sense of abrogation, and trace one claimed case through the lists of three named authors." } }
+  - { id: QUR201.O8, level: understand, text: { en: "Explain the terms muhkam and mutashabih, the two ways of pausing in Qur'an 3:7, and the definitions that follow from each." } }
+  - { id: QUR201.O9, level: evaluate, text: { en: "Assess what a given source (a report in a collection, a statement in a manual, a manuscript, a modern study) can and cannot establish about the history of the text, reporting the gradings of named scholars without issuing one." } }
+modules:
+  - n: 1
+    title: { en: "The discipline and its books", ar: "علوم القرآن: نشأتها وكتبها" }
+    summary: { en: "The sciences of the Qur'an are the questions asked about the text before and beside its interpretation. They began as separate treatises on abrogation, on occasions, on rare words, and were gathered into comprehensive manuals: al-Burhan of al-Zarkashi with forty-seven types and al-Itqan of al-Suyuti with eighty. You learn to move around the Itqan by its types, to say which type a question belongs to, and to fill the worksheet that the whole course uses." }
+    outcomes: [QUR201.O1, QUR201.O2]
+    practice_minutes: 80
+    practice: { en: "Sort twenty-four questions about the Qur'an into the types of the Itqan; match ten works to their authors, death dates and subjects; fill a first worksheet row for three short reports, recording speaker, book and wording." }
+    primary_source: { en: "The preface of al-Itqan and its list of eighty types, in Arabic with a facing translation: you group the types into six families and mark those this course treats." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What the sciences of the Qur'an are", ar: "ما علوم القرآن" }, objectives: ["Define the sciences of the Qur'an and distinguish them from commentary and from the principles of commentary", "Give five questions the discipline answers and one it leaves to another discipline", "Explain why a commentator needs these sciences before commenting"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "From single treatises to the Burhan and the Itqan", ar: "من الرسائل المفردة إلى البرهان والإتقان" }, objectives: ["Name four early treatises on single topics with their authors and death dates", "Describe what al-Zarkashi and al-Suyuti each added to the genre", "Name one modern manual and say how it depends on the classical ones"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reading al-Suyuti's preface and his list of types", ar: "قراءة مقدمة الإتقان وفهرس أنواعه" }, objectives: ["Summarise what al-Suyuti says of the works before his own", "Group the eighty types into families of your own and defend the grouping", "Locate the type that treats a given question"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The worksheet: report, transmitter, book, wording", ar: "ورقة العمل: الخبر وراويه ومصدره ولفظه" }, objectives: ["Record for a report who is speaking, about what, in which book and in what words", "Distinguish a report from a Companion, a statement of a later scholar and a modern inference", "Mark what a row of the worksheet leaves unknown"] }
+  - n: 2
+    title: { en: "Revelation: the word and the reports", ar: "الوحي: معناه وكيفيته وأخباره" }
+    summary: { en: "The Qur'an uses the word wahy in several senses, and Qur'an 42:51 names the ways God speaks to a human being. The collections of hadith then describe how revelation came to the Prophet. You read the opening reports of the Sahih of al-Bukhari, study the reports that the Qur'an descended at once to the lowest heaven and then in portions over the years, and compare the differing reports about which verses came first and which came last." }
+    outcomes: [QUR201.O3, QUR201.O1]
+    practice_minutes: 80
+    practice: { en: "Label the senses of wahy in eight cited verses; reconstruct the sequence of the report of 'A'isha from shuffled segments; complete worksheet rows for five reports on the first and the last revelation and state how the manuals reconcile them." }
+    primary_source: { en: "The report of 'A'isha on the beginning of revelation in the Sahih of al-Bukhari, the Book of the Beginning of Revelation, in Arabic with a facing translation: you mark the chain, the stages of the account and the verses it cites by number." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The senses of wahy and the modes of revelation", ar: "معاني الوحي وكيفياته" }, objectives: ["Explain the lexical meaning of wahy and four of its uses in the Qur'an by verse number", "List the modes of revelation named in Qur'an 42:51 and in the reports", "Distinguish wahy, ilham and tanzil"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The beginning of revelation: reading the report of 'A'isha", ar: "بدء الوحي: قراءة حديث عائشة" }, objectives: ["Retell the report in order from the true dreams to the pause in revelation", "Identify who narrates it and where al-Bukhari places it", "State what the report says and what later tellings add to it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The descent: all at once and in portions", ar: "نزول القرآن جملةً ومنجَّمًا" }, objectives: ["State the report attributed to Ibn 'Abbas on the descent to the lowest heaven and name two books that transmit it", "Summarise the three views al-Suyuti records on the descent", "Give three reasons the manuals offer for revelation in portions, citing Qur'an 17:106 and 25:32 by number"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "First revealed and last revealed: comparing reports", ar: "أول ما نزل وآخر ما نزل: مقارنة الروايات" }, objectives: ["Set out the reports that name Qur'an 96:1-5 and sura 74 as first revealed and the reconciliation the manuals give", "List four passages reported as last revealed with the Companion each report goes back to", "Explain why absolute first and first on a subject are different claims"] }
+  - n: 3
+    title: { en: "Memory and writing in the Prophet's lifetime", ar: "حفظ القرآن وكتابته في العهد النبوي" }
+    summary: { en: "Before there was one bound copy there were memorisers and written pieces. You study the reports that name the Companions known for the Qur'an, the scribes who wrote at the Prophet's dictation and the materials they wrote on, the yearly review with Jibril and the final review. The module ends with a first reading of the report that the Qur'an was revealed in seven ahruf, enough to follow the story of the collection; QUR202 takes up the readings themselves." }
+    outcomes: [QUR201.O3, QUR201.O4]
+    practice_minutes: 80
+    practice: { en: "Match eight Companions to what the reports say of their part in memorising or writing; label five writing materials named in the reports; summarise the report of the seven ahruf in sixty words without interpreting it; add four rows to the worksheet." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The memorisers among the Companions", ar: "حفّاظ القرآن من الصحابة" }, objectives: ["Name the four Companions from whom a report in al-Bukhari says to take the Qur'an", "Explain how scholars reconcile reports that count only four collectors with the many known memorisers", "Describe how the Qur'an was taught orally in Madina"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The scribes of revelation and their materials", ar: "كتّاب الوحي وأدوات الكتابة" }, objectives: ["Name five scribes of revelation mentioned in the sources", "Identify the materials named in the report of Zayd ibn Thabit", "State the report in Muslim about writing nothing but the Qur'an and how scholars explain it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The yearly review and the final review", ar: "المعارضة السنوية والعرضة الأخيرة" }, objectives: ["State what the reports in al-Bukhari say about the review with Jibril each Ramadan", "Explain what the final review means in the manuals and why it matters for the collection", "Explain why the Qur'an was not bound in one volume during the Prophet's life, as the manuals explain it"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "The seven ahruf: a first reading of the report", ar: "الأحرف السبعة: قراءة أولى في الحديث" }, objectives: ["Retell the report of 'Umar and Hisham ibn Hakim and say where it is transmitted", "State what the report establishes without choosing among its interpretations", "Explain why ahruf and the seven readings are not the same thing"] }
+  - n: 4
+    title: { en: "The collection under Abu Bakr", ar: "جمع القرآن في عهد أبي بكر" }
+    summary: { en: "After the battle of Yamama many memorisers were dead, and 'Umar urged Abu Bakr to gather the Qur'an. The task was given to Zayd ibn Thabit, whose own account al-Bukhari transmits. You read that account closely: the hesitation, the reasons, the method of gathering from written pieces and from memory, the sheets and who kept them. Then you set beside it the fuller and more varied reports in the Kitab al-Masahif of Ibn Abi Dawud and note what each adds." }
+    outcomes: [QUR201.O4, QUR201.O9]
+    practice_minutes: 80
+    practice: { en: "Order the steps of Zayd's account; answer twelve questions that can be settled from the wording of the report alone and mark four that cannot; complete worksheet rows for three parallel reports from Ibn Abi Dawud and record how each differs from al-Bukhari's." }
+    primary_source: { en: "The report of Zayd ibn Thabit on the collection of the Qur'an in the Sahih of al-Bukhari, the Book of the Virtues of the Qur'an, in Arabic with a facing translation: you mark each speaker and each reason given." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Reading the report of Zayd ibn Thabit", ar: "قراءة حديث زيد بن ثابت في جمع القرآن" }, objectives: ["Identify the three speakers in the report and what each argues", "List the materials and the sources Zayd says he gathered from", "State where the sheets were kept after the work was done"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Why, who and how", ar: "سبب الجمع ومن قام به ومنهجه" }, objectives: ["Explain the reason for the collection as the report gives it", "List the qualities of Zayd that the reports and the manuals mention", "Explain what the manuals mean by requiring two witnesses for each piece"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The last verses of sura 9, and what found only with one man means", ar: "خاتمة سورة التوبة ومعنى انفراد أحد الصحابة بها" }, objectives: ["State what Zayd says about the end of sura 9", "Explain the reading of the manuals that the verses were known by heart and found written with one man only", "Distinguish this report from the similar one about a verse of sura 33 in the later copying"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Parallel reports in the Kitab al-Masahif", ar: "الروايات الموازية في كتاب المصاحف" }, objectives: ["Compare three reports in Ibn Abi Dawud with the report in al-Bukhari point by point", "Record for each the grading given by a named scholar where the dossier supplies one", "State what the parallel reports add and what remains uncertain"] }
+  - n: 5
+    title: { en: "The 'Uthmanic codex", ar: "المصحف العثماني" }
+    summary: { en: "About fifteen years later, differences in recitation among soldiers on the northern frontier alarmed Hudhayfa ibn al-Yaman, and the caliph 'Uthman had copies made from the sheets kept by Hafsa and sent to the cities. You read the report of Anas, study the committee and its instruction, the number and destinations of the copies as the sources variously give them, the order concerning other written materials, and the reports about codices attributed to individual Companions and how classical scholars discussed them." }
+    outcomes: [QUR201.O4, QUR201.O1, QUR201.O9]
+    practice_minutes: 80
+    practice: { en: "Build a two-column table of the two collections (date, cause, agent, method, result); compare four statements on the number of copies and attribute each; write eighty words on what the report of Anas does and does not say about the other codices." }
+    primary_source: { en: "The report of Anas ibn Malik on Hudhayfa and 'Uthman in the Sahih of al-Bukhari, the Book of the Virtues of the Qur'an, in Arabic with a facing translation: you extract the cause, the committee, the instruction and the outcome." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Reading the report of Anas on Hudhayfa and 'Uthman", ar: "قراءة حديث أنس في نسخ المصاحف" }, objectives: ["State the event that prompted Hudhayfa and where it took place", "Name the four members of the committee", "Quote the instruction about the dialect of Quraysh in translation and explain it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The copies and the cities", ar: "المصاحف والأمصار" }, objectives: ["List the cities the sources name as receiving a copy and note where the sources differ on the number", "Explain why a reciter is said to have been sent with each copy", "State the report in Ibn Abi Dawud of 'Ali's approval of what 'Uthman did"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The codices attributed to Companions", ar: "المصاحف المنسوبة إلى الصحابة" }, objectives: ["Describe what the reports say of the codices of Ibn Mas'ud and Ubayy ibn Ka'b", "Summarise how two named classical scholars discuss these reports", "Distinguish a reported reading, a reported order of suras and an explanatory gloss"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "How the two collections differ", ar: "الفرق بين الجمعين" }, objectives: ["State the difference in purpose between Abu Bakr's collection and 'Uthman's copying as the Itqan reports it", "Explain the term al-mushaf al-imam", "Correct three common misstatements about what 'Uthman did"] }
+  - n: 6
+    title: { en: "The written text after 'Uthman: script, order and manuscripts", ar: "المصحف بعد عثمان: الرسم والترتيب والمخطوطات" }
+    summary: { en: "The copies of 'Uthman were written without dots for vowels and with few marks to tell similar letters apart. You follow the addition of vowel dots, letter dots and the later vowel signs, the rise of a discipline that records the spelling of the first copies, and the discussion of whether the order of the suras was fixed by the Prophet or by the Companions. Then you look at the oldest surviving leaves and at the modern academic debate on the history of the text, and ask of each kind of evidence what it can show." }
+    outcomes: [QUR201.O4, QUR201.O9, QUR201.O2]
+    practice_minutes: 80
+    practice: { en: "Put the stages of dotting and vowelling in order with the person each is attributed to; attribute three views on the order of the suras; describe one early manuscript from its catalogue data; classify eight claims as supported by report, by manuscript, by both or by neither." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Rasm, dots and vowels", ar: "الرسم والنقط والشكل" }, objectives: ["Explain what the 'Uthmanic rasm is and why a discipline grew to record it", "Attribute the vowel dots, the letter dots and the vowel signs to the figures the sources name", "State the two positions on whether later copies must follow the first spelling"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The order of verses and of suras", ar: "ترتيب الآيات والسور" }, objectives: ["State the reported agreement that the order of verses within a sura was fixed by the Prophet", "Set out the three views on the order of the suras with one authority for each", "Summarise the report in which Ibn 'Abbas asks 'Uthman about suras 8 and 9"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Early manuscripts as evidence", ar: "المخطوطات القرآنية المبكرة" }, objectives: ["Describe the Hijazi script and two early manuscripts studied by scholars", "Explain what radiocarbon dating measures and why it gives a range for the parchment and not a date for the writing", "State what the lower text of the Sanaa palimpsest shows according to its editors"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The modern academic debate, reported fairly", ar: "النقاش الأكاديمي الحديث بإنصاف" }, objectives: ["Summarise the sceptical theses of the 1970s and the replies based on dating the reports and on manuscripts", "Attribute each position to a named scholar and work", "Separate what is evidence from what is inference in one published argument"] }
+  - n: 7
+    title: { en: "Makkan and Madinan", ar: "المكي والمدني" }
+    summary: { en: "QUR101 used Makkan and Madinan as labels on the page. Here you learn what stands behind them: three definitions, by time, by place and by audience; the two ways a sura's class is known, by transmission from those who witnessed it and by reasoning from marks of content and style; the suras scholars disagree about; and the verses said to be exceptions inside a sura of the other class. You place suras against the chronology you learned in SIR101 and SIR102." }
+    outcomes: [QUR201.O5, QUR201.O1]
+    practice_minutes: 80
+    practice: { en: "Classify twenty passages by the marks and state the mark used; apply the three definitions to four hard cases and show where they give different answers; attribute the positions on five disputed suras; place twelve suras on a timeline of the Prophetic biography." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three definitions", ar: "ثلاثة تعريفات للمكي والمدني" }, objectives: ["State the definitions by time, by place and by audience", "Explain why the manuals prefer the definition by time", "Classify a verse revealed at Makka after the Hijra under each definition"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How it is known: transmission and marks", ar: "طريق معرفته: السماع والضوابط" }, objectives: ["Explain why the first source is the report of a Companion or a Successor", "List six marks the manuals give for Makkan and for Madinan suras", "State the exceptions the manuals attach to two of those marks"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Disputed suras, excepted verses and orders of revelation", ar: "السور المختلف فيها والآيات المستثناة وترتيب النزول" }, objectives: ["Name five suras whose class is disputed and attribute the positions", "Explain what it means for a verse to be excepted and what evidence the manuals ask for", "Describe one transmitted list of the order of revelation and its limits"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Suras on the timeline of the sira", ar: "السور على الخط الزمني للسيرة" }, objectives: ["Place twelve suras in the Makkan or the Madinan period with the evidence for each", "Relate the themes of three suras to the stage of the biography they are assigned to", "State how certain each placement is"] }
+  - n: 8
+    title: { en: "Occasions of revelation", ar: "أسباب النزول" }
+    summary: { en: "Some verses are reported to have come down after an event or a question. Al-Wahidi (d. 468/1076) opens his book by saying that such knowledge comes only from those who witnessed the revelation. You learn what counts as an occasion, how the wording of a report shows whether it states an occasion or offers an interpretation, what al-Suyuti does when several reports attach to one verse, and the maxim that the generality of the wording is what counts. The grading of these reports is reported from the scholars; its criteria belong to HAD201." }
+    outcomes: [QUR201.O6, QUR201.O1, QUR201.O9]
+    practice_minutes: 80
+    practice: { en: "Classify fifteen report wordings as explicit or interpretive; apply al-Suyuti's rules to four verses with more than one reported occasion; decide for six verses whether the ruling is limited to the occasion according to the maxim and say who dissents." }
+    primary_source: { en: "The preface of Asbab nuzul al-Qur'an by al-Wahidi and his entries on three verses, in Arabic with a facing translation: you record each report's source and wording on the worksheet." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What an occasion is, and how it is known", ar: "معنى سبب النزول وطريق معرفته" }, objectives: ["Define an occasion of revelation and distinguish it from the historical setting of a story told in a verse", "State al-Wahidi's rule that occasions are known by transmission only", "Give two benefits of knowing the occasion that the manuals list"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The wording of the reports", ar: "صيغ روايات أسباب النزول" }, objectives: ["Recognise the wordings that state an occasion explicitly", "Explain why the wording this verse came down about such a matter may be interpretation, as al-Zarkashi and Ibn Taymiyya observe", "Classify ten report wordings"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Several reports for one verse", ar: "تعدد الروايات في سبب نزول الآية الواحدة" }, objectives: ["State the steps al-Suyuti gives: prefer the explicit, prefer the sounder as graded by the scholars, combine, or allow repeated revelation", "Apply the steps to the reports on Qur'an 2:115", "Record a reported grading with its source and without adding your own"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "General wording, particular occasion", ar: "عموم اللفظ وخصوص السبب" }, objectives: ["State the maxim and the minority view against it", "Apply it to the verses reported about zihar and li'an, cited by number", "Explain why the person of the occasion is certainly included in the ruling"] }
+  - n: 9
+    title: { en: "Abrogation", ar: "النسخ في القرآن" }
+    summary: { en: "Early authorities used the word naskh for any change to the apparent sense of a verse, including qualification and exception. Later theorists kept it for the lifting of a legal ruling by a later proof. That shift explains why one author counts hundreds of abrogated verses, al-Suyuti about twenty and Shah Wali Allah five. You learn the kinds the manuals list, the conditions, and how to follow one claimed case through several authors. This course takes the side of the Qur'anic sciences: the theory of abrogation in legal evidence belongs to USL301, and abrogation among hadith to HAD201." }
+    outcomes: [QUR201.O7, QUR201.O1]
+    practice_minutes: 80
+    practice: { en: "Sort twelve early statements that use the word naskh into abrogation proper, specification and qualification; tabulate five claimed cases across the lists of three authors; write one hundred words explaining why the counts differ without saying which count is right." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The word and its two uses", ar: "معنى النسخ عند المتقدمين والمتأخرين" }, objectives: ["Give the lexical senses of naskh and the later technical definition", "Explain the wide use of the word among early authorities with two examples", "State what kinds of statement the manuals say cannot be abrogated"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The kinds and the conditions", ar: "أقسام النسخ وشروطه" }, objectives: ["List the three kinds the manuals name by what is lifted: ruling, recitation or both", "State how abrogation is known: by text, by a Companion's statement of sequence or by dated order", "Summarise al-Shafi'i's position on the Qur'an and the Sunna abrogating each other and the position opposed to it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How many verses? From hundreds to five", ar: "عدد الآيات المنسوخة: من المئات إلى خمس" }, objectives: ["Attribute a count to each of four authors from al-Nahhas to Shah Wali Allah", "Explain how a narrower definition lowers the count", "Describe the view attributed to Abu Muslim al-Isfahani and how the manuals answer it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "One claimed case through the sources", ar: "تتبع دعوى نسخ واحدة في المصادر" }, objectives: ["Follow the case of Qur'an 2:180 through three authors and record each one's judgment", "Identify whether each author treats it as abrogation or as specification", "State the question that separates them"] }
+  - n: 10
+    title: { en: "The clear and the ambiguous", ar: "المحكم والمتشابه" }
+    summary: { en: "Qur'an 3:7 says that some verses are clear and are the mother of the Book, and others are ambiguous. You study the senses of the two words, the two ways of pausing in the verse and the different accounts of the ambiguous that follow from them, the opinions on the letters that open some suras, and the separate use of the word for passages that resemble each other in wording. The verses on the divine attributes are met here only as a class in the manuals; what the theological traditions say about them is the subject of THE201." }
+    outcomes: [QUR201.O8, QUR201.O1]
+    practice_minutes: 80
+    practice: { en: "Explain in your own words three senses in which the Qur'an calls itself clear, ambiguous or both, citing the verses by number; attribute six opinions on the opening letters; compare five definitions of the ambiguous and sort ten cited verses under each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The verse and its terms", ar: "آية آل عمران ومصطلحاتها" }, objectives: ["State what Qur'an 3:7 says of the two kinds of verse and of the two kinds of reader", "Reconcile Qur'an 11:1, 39:23 and 3:7 as the manuals do", "Give the lexical senses of ihkam and tashabuh"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Where to pause in Qur'an 3:7", ar: "موضع الوقف في آية آل عمران" }, objectives: ["State the two ways of pausing and what each makes the verse say", "Name an early authority cited in the Itqan for each", "Explain how each reading leads to a different definition of the ambiguous"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Kinds of the ambiguous, and the opening letters", ar: "أنواع المتشابه وفواتح السور" }, objectives: ["Describe the threefold division of the ambiguous given by al-Raghib al-Isfahani", "Attribute four opinions on the opening letters of the suras", "Distinguish ambiguity of meaning from resemblance of wording between passages"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "One pair of terms, five definitions", ar: "مصطلحان وخمسة تعريفات" }, objectives: ["Compare five attributed definitions of the clear and the ambiguous", "Show how a cited verse changes class from one definition to another", "State which questions this course leaves to THE201 and why"] }
+  - n: 11
+    title: { en: "The wider map: the other types in outline", ar: "بقية أنواع علوم القرآن: نظرة إجمالية" }
+    summary: { en: "The Itqan has eighty types and this course has treated the historical ones in depth. This module gives the rest in outline so that you know where each belongs: the general and the specific and their neighbours, which legal theory will take up in USL301; the inimitability of the Qur'an, whose rhetoric ARB301 studies; the rare words, the words with several senses, the oaths and the parables; and the study of how verses and suras connect. For each you learn the question, one classic work and where the programme returns to it." }
+    outcomes: [QUR201.O1, QUR201.O2]
+    practice_minutes: 80
+    practice: { en: "Match twenty type names in Arabic to their questions; attribute four accounts of inimitability to their authors; sort twelve short questions into this course, QUR202, USL301 or ARB301; write a one-page map of the eighty types with the ones you have studied marked." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "General and specific, absolute and qualified", ar: "العام والخاص والمطلق والمقيد" }, objectives: ["Define the four terms with one cited verse for each", "Explain why specification is not abrogation", "State what USL301 will add to these definitions"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Inimitability", ar: "إعجاز القرآن" }, objectives: ["Cite by number the verses of the challenge and put them in the order the manuals give", "Attribute the accounts of inimitability by composition, by turning away and by knowledge of the unseen to those who held them", "Name two classical works on the subject with their authors"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Rare words, several senses, foreign words", ar: "الغريب والوجوه والنظائر والمعرَّب" }, objectives: ["Define gharib and name one classical work on it", "Explain wujuh and naza'ir with one example described by verse number", "Set out the three positions on whether the Qur'an contains words of non-Arabic origin"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Connection between verses, and the reports on the virtues of suras", ar: "المناسبات وفضائل السور" }, objectives: ["Define the study of connection and name its best-known author", "State the reservation about it that al-Zarkashi reports from an earlier scholar", "Explain why the manuals warn about reports on the virtues of individual suras and tell you to check who graded them"] }
+  - n: 12
+    title: { en: "Source criticism: the worksheet, and review", ar: "نقد المصادر: ورقة العمل والمراجعة" }
+    summary: { en: "The last module turns the habit of the course into a method you can use alone. You classify a question, gather the sources, describe each one exactly, name the kind of disagreement, report what the scholars did with it and state what remains open. You work one full worksheet with guidance and then review the whole course: the categories, the reports, the books and the limits of what each kind of source can show." }
+    outcomes: [QUR201.O1, QUR201.O9, QUR201.O2]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules; then a complete practice worksheet on a question not used in the lessons, checked against a worked key that shows the reasoning for every row." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Which science does this question belong to?", ar: "إلى أي نوع ينتمي هذا السؤال" }, objectives: ["Classify twelve mixed questions by type", "Recognise a question that mixes two types and separate them", "Name the first book you would open for each"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Disagreeing sources: describing without deciding", ar: "اختلاف المصادر: الوصف دون الترجيح" }, objectives: ["Distinguish disagreement of variety, real contradiction and difference of terminology", "Name the three things scholars do with conflicting reports: combine, prefer, suspend", "Write a conclusion that separates the established, the probable and the open"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A complete worksheet, worked together", ar: "ورقة عمل كاملة بإرشاد" }, objectives: ["Fill every row of a worksheet for a dossier of six sources", "Report the gradings of named scholars with references", "Write the concluding paragraph and check it against the rubric"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the main report for each stage of the history of the text and where it is transmitted", "Define the paired terms of the course without notes", "State what QUR202 will build on each module"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site wherever a lesson cites a verse by number. The Arabic is displayed unaltered and never retyped." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Suyuti (d. 911/1505), al-Itqan fi 'ulum al-Qur'an.", note: { en: "The backbone of the course. The preface and selections from the types on revelation, collection, Makkan and Madinan, occasions, abrogation and the clear and ambiguous are read with a facing translation." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Zarkashi (d. 794/1392), al-Burhan fi 'ulum al-Qur'an.", note: { en: "The manual on which al-Suyuti built. Selected passages are set beside the Itqan to show what each author adds." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih: Kitab Bad' al-wahy and Kitab Fada'il al-Qur'an.", note: { en: "The reports on the beginning of revelation, the collection under Abu Bakr, the copying under 'Uthman and the seven ahruf, read in modules 2 to 5." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Abi Dawud al-Sijistani (d. 316/929), Kitab al-Masahif.", note: { en: "The fullest early gathering of reports on the codices. Selected reports are compared with those of al-Bukhari in modules 4 and 5." } }
+  - { id: r6, kind: primary, access: onsite, cite: "al-Wahidi (d. 468/1076), Asbab nuzul al-Qur'an.", note: { en: "The classic collection of occasions of revelation. Its preface and three entries are read in module 8." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Suyuti (d. 911/1505), Lubab al-nuqul fi asbab al-nuzul.", note: { en: "Al-Suyuti's own collection of occasions, with his remarks on the reports. Used beside al-Wahidi in module 8." } }
+  - { id: r8, kind: primary, access: library, cite: "Abu 'Ubayd al-Qasim ibn Sallam (d. 224/838), Fada'il al-Qur'an.", note: { en: "One of the earliest works to gather reports on the Qur'an, its collection and its readings. Consulted in modules 3 and 5." } }
+  - { id: r9, kind: primary, access: library, cite: "Abu Ja'far al-Nahhas (d. 338/950), al-Nasikh wa-l-mansukh.", note: { en: "An early and influential list of abrogating and abrogated verses, used in module 9 to show the wide early count." } }
+  - { id: r10, kind: primary, access: library, cite: "Abu 'Amr al-Dani (d. 444/1053), al-Muqni' fi ma'rifat marsum masahif ahl al-amsar.", note: { en: "The standard classical record of the spelling of the first copies. Described in module 6." } }
+  - { id: r11, kind: secondary, access: public-domain, cite: "Muhammad 'Abd al-'Azim al-Zarqani (d. 1367/1948), Manahil al-'irfan fi 'ulum al-Qur'an.", note: { en: "The modern Azhar manual that reorganised the classical material for teaching. Further reading in Arabic for every module." } }
+  - { id: r12, kind: secondary, access: purchase, cite: "Ahmad von Denffer, 'Ulum al-Qur'an: An Introduction to the Sciences of the Qur'an (The Islamic Foundation, 1983).", note: { en: "A short introduction in English that follows the classical order of topics. Useful as a first overview." } }
+  - { id: r13, kind: secondary, access: purchase, cite: "Muhammad Mustafa al-A'zami, The History of the Qur'anic Text from Revelation to Compilation: A Comparative Study with the Old and New Testaments (UK Islamic Academy, 2003).", note: { en: "A detailed account of the writing and collection by a Muslim hadith scholar, written in reply to sceptical scholarship. Further reading for modules 3 to 6." } }
+  - { id: r14, kind: secondary, access: library, cite: "Harald Motzki, 'The Collection of the Qur'an: A Reconsideration of Western Views in Light of Recent Methodological Developments', Der Islam 78 (2001).", note: { en: "Dates the reports on the two collections by their chains and texts. A key article for module 6." } }
+  - { id: r15, kind: secondary, access: library, cite: "Behnam Sadeghi and Mohsen Goudarzi, 'San'a' 1 and the Origins of the Qur'an', Der Islam 87 (2012).", note: { en: "The edition and study of the lower text of the Sanaa palimpsest. Summarised in module 6." } }
+  - { id: r16, kind: secondary, access: library, cite: "François Déroche, Qur'ans of the Umayyads: A First Overview (Brill, 2014).", note: { en: "A survey of the earliest dated groups of manuscripts by the leading specialist. Further reading for module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Theodor Nöldeke, Friedrich Schwally, Gotthelf Bergsträsser and Otto Pretzl, The History of the Qur'an, ed. and trans. Wolfgang H. Behn (Brill, 2013).", note: { en: "The founding work of Western study of the text, first published in German in 1860 and revised to 1938. Read for its scheme of periods and checked against later work." } }
+  - { id: r18, kind: secondary, access: library, cite: "Mustafa Shah and M. A. S. Abdel Haleem (eds.), The Oxford Handbook of Qur'anic Studies (Oxford University Press, 2020).", note: { en: "Recent survey chapters by specialists on the collection, the manuscripts and the Qur'anic sciences. Further reading throughout." } }
+  - { id: r19, kind: reference, access: library, cite: "Jane Dammen McAuliffe (ed.), Encyclopaedia of the Qur'an, 5 vols and index (Brill, 2001 to 2006).", note: { en: "The standard academic reference. Consult the entries on the collection, the codices, abrogation and the occasions of revelation." } }
+terms:
+  - { term: "'ulum al-Qur'an", ar: علوم القرآن, gloss: { en: "The sciences of the Qur'an: the studies that concern the text, its history and the conditions of reading it." } }
+  - { term: naw', ar: النوع, gloss: { en: "A type: one of the numbered topics into which the manuals divide the discipline." } }
+  - { term: wahy, ar: الوحي, gloss: { en: "Revelation; lexically a swift and hidden communication." } }
+  - { term: nuzul, ar: النزول, gloss: { en: "The coming down of the revelation." } }
+  - { term: munajjam, ar: المنجَّم, gloss: { en: "In portions: revealed part by part over the years of the mission." } }
+  - { term: katib al-wahy, ar: كاتب الوحي, gloss: { en: "A scribe of revelation: a Companion who wrote at the Prophet's dictation." } }
+  - { term: al-'arda al-akhira, ar: العرضة الأخيرة, gloss: { en: "The final review of the Qur'an with Jibril in the Prophet's last Ramadan." } }
+  - { term: jam' al-Qur'an, ar: جمع القرآن, gloss: { en: "The gathering of the Qur'an, by memory and in writing; the collection." } }
+  - { term: suhuf, ar: الصحف, gloss: { en: "The sheets on which the collection under Abu Bakr was written." } }
+  - { term: mushaf, ar: المصحف, gloss: { en: "The written copy of the Qur'an between two covers." } }
+  - { term: al-mushaf al-imam, ar: المصحف الإمام, gloss: { en: "The master copy: a name for the codex of 'Uthman to which the others were referred." } }
+  - { term: rasm, ar: الرسم, gloss: { en: "The consonantal spelling of the 'Uthmanic copies; the discipline that records it." } }
+  - { term: naqt, ar: النقط, gloss: { en: "Dotting: the dots that mark vowels in the earliest system and those that tell letters apart." } }
+  - { term: shakl, ar: الشكل, gloss: { en: "Vowelling: the signs for the short vowels and related marks." } }
+  - { term: ahruf, ar: الأحرف, gloss: { en: "The seven ways in which a report says the Qur'an was revealed; their meaning is disputed." } }
+  - { term: tawqifi, ar: التوقيفي, gloss: { en: "Fixed by instruction from the Prophet and not by anyone's reasoning." } }
+  - { term: ijtihadi, ar: الاجتهادي, gloss: { en: "Settled by the reasoned judgment of the Companions or of scholars." } }
+  - { term: makki, ar: المكي, gloss: { en: "Makkan: in the best-known definition, revealed before the Hijra." } }
+  - { term: madani, ar: المدني, gloss: { en: "Madinan: in the best-known definition, revealed after the Hijra, wherever it came down." } }
+  - { term: dabit, ar: الضابط, gloss: { en: "A mark or rule of thumb by which a class is recognised." } }
+  - { term: sabab al-nuzul, ar: سبب النزول, gloss: { en: "An occasion of revelation: an event or question after which a verse came down." } }
+  - { term: "'umum al-lafz", ar: عموم اللفظ, gloss: { en: "The generality of the wording, which the maxim says outweighs the particular occasion." } }
+  - { term: naskh, ar: النسخ, gloss: { en: "Abrogation: in the later sense, the lifting of a legal ruling by a later legal proof." } }
+  - { term: nasikh, ar: الناسخ, gloss: { en: "The abrogating text, which comes later." } }
+  - { term: mansukh, ar: المنسوخ, gloss: { en: "The abrogated text, whose ruling is lifted." } }
+  - { term: takhsis, ar: التخصيص, gloss: { en: "Specification: limiting a general wording to some of what it covers." } }
+  - { term: muhkam, ar: المحكم, gloss: { en: "Clear, firm: a verse whose meaning is plain and settled." } }
+  - { term: mutashabih, ar: المتشابه, gloss: { en: "Ambiguous: a verse whose meaning is not plain; also passages that resemble one another." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpretation; in Qur'an 3:7, the final meaning or outcome of a verse." } }
+  - { term: al-huruf al-muqatta'a, ar: الحروف المقطعة, gloss: { en: "The separate letters that open twenty-nine suras." } }
+  - { term: i'jaz, ar: الإعجاز, gloss: { en: "Inimitability: that the Qur'an cannot be matched." } }
+  - { term: gharib al-Qur'an, ar: غريب القرآن, gloss: { en: "The rare or difficult words of the Qur'an and the works that explain them." } }
+  - { term: munasaba, ar: المناسبة, gloss: { en: "Connection: the relation of a verse or sura to what stands beside it." } }
+  - { term: mu'arrab, ar: المعرَّب, gloss: { en: "A word of foreign origin taken into Arabic." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier reports and terms and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set and adds rows to your running worksheet. None of it is timed and all of it can be repeated; later attempts draw different reports and questions." }
+  authentic:
+    title: { en: "A source criticism worksheet on one question in the history of the text" }
+    minutes: 300
+    brief: { en: "Choose one of four questions, each supplied with a dossier of six to eight sources shown on the site: which verses were revealed first; the occasion of revelation of Qur'an 2:115; whether Qur'an 2:180 is abrogated; how many copies 'Uthman sent and to which cities. First classify the question: which science of the Qur'an it belongs to. Then fill one worksheet row for every source: what it says, who is speaking, in which work, the kind of source, the exact wording that matters, the author's date, and any grading a named scholar gives it. Then name the kind of disagreement among the sources and report how al-Zarkashi or al-Suyuti handles it. End with 500 to 700 words that separate what is established, what is probable and what stays open. You do not grade any report yourself and you do not decide between the scholars." }
+    rubric:
+      - { criterion: "Classification of the question", levels: ["The category is wrong or missing", "The category is right but neighbouring categories are confused", "The category is right and distinguished from its neighbours", "Right, distinguished, and the mixed parts of the question are separated"] }
+      - { criterion: "Description of each source", levels: ["Sources are paraphrased loosely with no speaker or book", "Speaker and book are given for most; wording is ignored", "Every row gives speaker, book, kind and the wording that matters", "Every row is exact, and what each source does not say is noted"] }
+      - { criterion: "Account of the disagreement", levels: ["The disagreement is not identified", "It is identified but its kind is not named", "Its kind is named and the classical handling is reported with a reference", "Its kind is named, two handlings are compared and their grounds explained"] }
+      - { criterion: "Attribution and restraint", levels: ["The learner grades reports or decides the question personally", "Mostly attributed; some personal verdicts slip in", "Every judgment is attributed to a named scholar and work", "Fully attributed, with the limits of each kind of evidence stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall and distinction of the terms, works and reports of the course; classification of unseen questions and report wordings; and one short worksheet on an unseen dossier with a written conclusion. It is not timed and can be retaken after review, with a different dossier." }
+    blueprint:
+      - { outcome: QUR201.O1, weight: 20, demand: analyze }
+      - { outcome: QUR201.O2, weight: 6, demand: remember }
+      - { outcome: QUR201.O3, weight: 10, demand: understand }
+      - { outcome: QUR201.O4, weight: 14, demand: understand }
+      - { outcome: QUR201.O5, weight: 10, demand: apply }
+      - { outcome: QUR201.O6, weight: 12, demand: analyze }
+      - { outcome: QUR201.O7, weight: 10, demand: analyze }
+      - { outcome: QUR201.O8, weight: 8, demand: understand }
+      - { outcome: QUR201.O9, weight: 10, demand: evaluate }
+labs: [source-comparison, evidence-inspector, timeline-atlas, manuscript-workspace]
+scope_notes:
+  en: >-
+    This course describes what the sources report and how scholars have read them. It does not interpret verses,
+    derive rulings from them or decide which claims of abrogation are correct. The learner reports the gradings
+    that named scholars give to reports and never grades a report. The readings and the methods of commentary
+    belong to QUR202, the theory of abrogation in law to USL301, and the theological positions on the ambiguous
+    verses to THE201. Modern academic views are reported with attribution and are not adopted or dismissed. No
+    verse is typed in Arabic; verses are cited by number.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

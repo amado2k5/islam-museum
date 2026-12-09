@@ -1,0 +1,274 @@
+id: ARB401
+kind: core
+title:
+  en: "Arabic VII: advanced primary-source reading"
+  ar: "العربية ٧: القراءة المتقدمة في المصادر الأصلية"
+short:
+  en: "Reading complex classical prose on your own: commentary and gloss, the technical language of the disciplines, and the page you have never seen."
+  ar: "قراءة النثر التراثي المعقّد باستقلال: الشروح والحواشي، ولغة العلوم الاصطلاحية، والنص الذي لم تقرأه من قبل."
+domain: arabic
+domains: [arabic]
+year: 4
+semester: 7
+hours: 80
+requires: [ARB302]
+concurrent: []
+description:
+  en: >-
+    Six courses of Arabic have brought you to the point where you can translate a difficult passage with help. This
+    course removes the help. It begins with the physical page of a classical book: base text, commentary and gloss,
+    and the conventions that tell you who is speaking. You learn to use the Alfiyya of Ibn Malik with the
+    commentary of Ibn 'Aqil as a reference grammar: to find the rule you need and read the line and its
+    explanation. You then train the two skills that unvowelled scholarly prose demands: resolving ambiguous word
+    forms, and holding a long sentence together until its predicate arrives. The middle of the course takes the
+    technical prose of the disciplines one at a time (grammar and rhetoric, law and legal theory, hadith commentary
+    and tafsir, kalam and logic, biography and history), each with its formulas and its characteristic
+    difficulties. The last modules give you a routine for a passage you have never seen, with dictionaries and
+    grammar open, and ask you to write a commentary that states your parsing, your references and the alternatives
+    you rejected.
+why:
+  en: >-
+    SYN501 reads one classical text with all the instruments together and requires this course. QUR401 and HAD401,
+    taken in the same semester, read commentaries whose layout and idiom are taught here, and HER401 moves from the
+    printed page to the manuscript. The Arabic language and literature track builds on it directly: ASP410 studies
+    the Alfiyya tradition and Mughni al-labib in depth.
+outcomes:
+  - { id: ARB401.O1, level: analyze, text: { en: "Parse and interpret an unseen passage of complex classical prose independently, citing a reference grammar and dictionaries for every difficult point." } }
+  - { id: ARB401.O2, level: understand, text: { en: "Describe the layout and conventions of base text, commentary and gloss, and identify who is speaking at any point of a commented page." } }
+  - { id: ARB401.O3, level: apply, text: { en: "Use the Alfiyya of Ibn Malik with the commentary of Ibn 'Aqil as a reference grammar: locate the relevant chapter and line and apply the rule to a sentence." } }
+  - { id: ARB401.O4, level: apply, text: { en: "Resolve ambiguous unvowelled forms and particles from syntax and context, and vowel a passage fully with a reason for each doubtful choice." } }
+  - { id: ARB401.O5, level: analyze, text: { en: "Analyse a long sentence into its clauses, locating the predicate, the parenthetical clauses, the elided elements and the referents of the pronouns." } }
+  - { id: ARB401.O6, level: understand, text: { en: "Explain the technical vocabulary and stock formulas of at least five disciplines as they appear in commentary prose." } }
+  - { id: ARB401.O7, level: evaluate, text: { en: "Weigh alternative parsings or readings of a passage and justify the one preferred, stating what remains uncertain." } }
+  - { id: ARB401.O8, level: create, text: { en: "Write a commentary on an unseen passage: a vowelled text, a translation, grammatical and lexical notes with references, and stated alternatives." } }
+modules:
+  - n: 1
+    title: { en: "The commented page: base text, commentary, gloss", ar: "الصفحة المشروحة: المتن والشرح والحاشية" }
+    summary: { en: "You begin with a page, not a rule. A classical textbook usually reaches its reader as a short base text wrapped in a commentary, which is itself wrapped in glosses. You learn the two ways a commentary handles its base text (woven into it, or quoted phrase by phrase), the signs that mark a change of voice in printed and lithographed books, and the common abbreviations. By the end you can say of any line on such a page who wrote it." }
+    outcomes: [ARB401.O2]
+    practice_minutes: 80
+    practice: { en: "Mark the layers on four further pages from different disciplines; expand twenty abbreviations in context; for ten sentences say whether the base author, the commentator or the glossator is speaking and name the sign that shows it." }
+    primary_source: { en: "A page of al-Mahalli's commentary on al-Nawawi's Minhaj al-talibin with the glosses of Qalyubi and 'Amira, and a page of Ibn 'Aqil on the Alfiyya: the learner marks base text, commentary and gloss in three colours and expands every abbreviation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Matn, sharh, hashiya: three layers of one book", ar: "المتن والشرح والحاشية: ثلاث طبقات في كتاب واحد" }, objectives: ["Define matn, sharh, hashiya and taqrir and say what each layer is for", "Explain why base texts were written short and commentaries long", "Name three well-known base texts with one commentary and one gloss on each"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Woven commentary and phrase-by-phrase commentary", ar: "الشرح الممزوج والشرح بالقول" }, objectives: ["Distinguish a commentary woven into its base text from one that quotes it with qawluhu", "Separate base text from commentary in a woven passage by its brackets or overlining", "Find in the base text the exact words that a quoted phrase stands for"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Abbreviations and signs of the printed and lithographed page", ar: "رموز الصفحة المطبوعة والحجرية واختصاراتها" }, objectives: ["Expand ten common abbreviations, among them the signs for end of quotation, and so on, the author and the commentator", "Read the marginal and interlinear arrangement of a lithographed page", "Find where a quotation ends when no mark is given"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Whose voice? Marking a page in three colours", ar: "من المتكلم؟ تلوين الصفحة بثلاثة ألوان" }, objectives: ["Mark base text, commentary and gloss on two unseen pages", "Identify the referent of each qawluhu and each qala on the page", "Summarise in one sentence what each layer adds"] }
+  - n: 2
+    title: { en: "The reference grammar: the Alfiyya with Ibn 'Aqil", ar: "النحو مرجعًا: ألفية ابن مالك بشرح ابن عقيل" }
+    summary: { en: "Earlier courses taught grammar in order. From now on grammar is something you consult. The Alfiyya of Ibn Malik compresses Arabic grammar into about a thousand lines of verse, and Ibn 'Aqil's commentary unpacks each line with examples and attested verses. You learn the order of its chapters, how to move from a problem in a sentence to the right chapter, and how to read a line with its commentary. ASP410 studies the Alfiyya tradition in depth; here it is your reference shelf." }
+    outcomes: [ARB401.O3]
+    practice_minutes: 80
+    practice: { en: "Twelve look-up tasks: for each sentence name the problem, find the chapter and line in the Alfiyya, read Ibn 'Aqil on it and write a two-line note that cites the reference. Paraphrase six lines of the Alfiyya in plain prose." }
+    primary_source: { en: "Lines from the chapters on the subject and predicate and on kana and its sisters in the Alfiyya, with Ibn 'Aqil's commentary: read in Arabic, each line paraphrased in prose and matched to an example sentence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The plan of the Alfiyya", ar: "خطة الألفية وترتيب أبوابها" }, objectives: ["List the main chapters of the Alfiyya in order, from speech and its parts to morphology", "Match ten grammatical problems to the chapter that treats each", "Explain why a versified text needs a commentary to be usable"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading a line with its commentary", ar: "قراءة البيت مع شرحه" }, objectives: ["Paraphrase a line of the Alfiyya in plain prose with Ibn 'Aqil's help", "Identify the rule, the example and the attested verse in the commentary", "State the rule in your own words and apply it to a new sentence"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "From a problem to a chapter", ar: "من الإشكال إلى الباب" }, objectives: ["Diagnose the grammatical problem in a sentence precisely enough to look it up", "Find the relevant lines and commentary from the list of chapters", "Cite the grammar by chapter and line in a note"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "How the grammarians report their disagreements", ar: "كيف يحكي النحاة خلافهم" }, objectives: ["Recognise the formulas that report Basran and Kufan views", "Explain what wajh, madhhab and shadhdh mean in a grammatical discussion", "Report a disagreement with attribution and without settling it"] }
+  - n: 3
+    title: { en: "Reading without vowels", ar: "القراءة بلا شكل" }
+    summary: { en: "Unvowelled script leaves the reader to supply the short vowels, and the same letters often spell several words. This module gives you a method. You learn the most frequent ambiguities (active and passive, verb and noun, Forms I, II and IV, particles that are spelled alike), the syntactic tests that settle most of them, and the habit of vowelling fully and recording why. The texts are real scholarly prose with the vowels removed." }
+    outcomes: [ARB401.O4, ARB401.O7]
+    practice_minutes: 80
+    practice: { en: "Vowel three unseen passages of ten lines each in full, with a reason for every doubtful word; forty quick items on ambiguous forms in context; a list of your own recurring errors with the test that would have caught each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Where ambiguity lives: verbs", ar: "مواضع اللبس: الأفعال" }, objectives: ["Distinguish active from passive in unvowelled perfect and imperfect verbs from their syntax", "Distinguish Forms I, II and IV where the script is identical", "Vowel twenty ambiguous verb forms in context with a reason for each"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Where ambiguity lives: particles and nouns", ar: "مواضع اللبس: الحروف والأسماء" }, objectives: ["Distinguish an, anna, in and inna by what follows them", "Identify the kinds of ma and of lam in context", "Separate pairs spelled alike, such as man and min, by their syntax"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The vowelling routine", ar: "طريقة الضبط بالشكل" }, objectives: ["Vowel a passage of ten lines fully, including case endings", "Record a reason for each doubtful choice and the alternative rejected", "Check doubtful words in a dictionary by root and pattern"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "An unvowelled page of commentary", ar: "صفحة غير مشكولة من أحد الشروح" }, objectives: ["Read an unvowelled page aloud at a steady pace, pausing at clause boundaries", "Correct your own first reading after parsing", "List the five ambiguities that cost you most time and the test that resolved each"] }
+  - n: 4
+    title: { en: "The long sentence", ar: "الجملة الطويلة" }
+    summary: { en: "Scholarly prose builds sentences that run for half a page: a subject, a chain of relative clauses, a parenthesis, a condition, and at last the predicate. You learn to find the skeleton first, to bracket parenthetical clauses, to restore what has been elided, and to track pronouns to their referents. You consult the Alfiyya on the constructions that cause most trouble: the pronoun of the matter, two verbs competing for one noun, and conditional and exceptive sentences." }
+    outcomes: [ARB401.O3, ARB401.O5]
+    practice_minutes: 80
+    practice: { en: "Reduce ten long sentences to their skeletons; supply the elided element in twelve sentences and say how you know; trace every pronoun in two paragraphs; parse eight conditional and exceptive sentences with a reference to the Alfiyya for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Finding the skeleton", ar: "استخراج هيكل الجملة" }, objectives: ["Locate the subject and predicate of a sentence of more than sixty words", "Bracket its relative, circumstantial and parenthetical clauses", "Rewrite the sentence as its bare skeleton"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Ellipsis and the supplied word", ar: "الحذف والتقدير" }, objectives: ["Recognise the elision of a predicate, an object and the answer of a condition", "Supply the elided element as the commentators do, with ay and taqdiruhu", "Explain when a supplied word changes the meaning"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Pronouns and their referents", ar: "الضمائر ومراجعها" }, objectives: ["Trace each pronoun in a paragraph to its referent", "Identify the pronoun of the matter and the separating pronoun", "Resolve an ambiguous reference and cite a commentator's choice"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Conditions, exceptions and the amma sentence", ar: "الشرط والاستثناء وجملة أمّا" }, objectives: ["Parse sentences built on law, lawla, in and amma with their answers", "Parse exceptive sentences with illa, ghayr and siwa and state the case of the excepted noun", "Cite the lines of the Alfiyya that govern each construction"] }
+  - n: 5
+    title: { en: "The idiom of commentary: objection and reply", ar: "لغة الشروح: الاعتراض والجواب" }
+    summary: { en: "Commentaries argue in a fixed idiom inherited from the art of disputation. An unnamed objector speaks, the author answers, a weaker view is reported with a distancing verb, and a doubt is flagged with a single word. If you cannot hear these signals you cannot tell an author's view from the view he is rejecting. You learn the formulas and practise outlining a dense passage as a sequence of claims, objections and replies. LOG201 taught the logic; this is its prose." }
+    outcomes: [ARB401.O2, ARB401.O5, ARB401.O6]
+    practice_minutes: 80
+    practice: { en: "Label the moves in three unseen passages; sort thirty formulas into objection, reply, preference, reservation and report; write the author's final position on each passage in one sentence, with the confidence he himself signals." }
+    primary_source: { en: "A passage of al-Taftazani's Sharh al-'Aqa'id al-Nasafiyya that contains at least two objections and replies: read in Arabic and rewritten as an outline that labels each move (claim, evidence, objection, reply, qualification)." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "If it is said, we say: the frame of a disputation", ar: "فإن قيل قلنا: بنية المناظرة في الشروح" }, objectives: ["Identify the formulas of objection and reply (fa-in qila, qulna, la yuqal, li-anna naqul, ujiba)", "Mark where an objection ends and the reply begins", "Explain what the passive qila signals about a reported view"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Words that weigh: preference, doubt and caution", ar: "ألفاظ الترجيح والتوقف والاحتياط" }, objectives: ["Explain terms of preference such as al-asahh, al-azhar, al-mu'tamad and al-rajih as an author's judgments", "Explain signals of reservation such as fihi nazar, ta'ammal and fa-l-yuharrar", "Report an author's view with the degree of confidence he himself signals"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Outlining a dense passage", ar: "تلخيص النص المكثّف في مخطط" }, objectives: ["Rewrite a passage as a numbered outline of moves", "Attribute each move to the author, an opponent or an earlier authority", "State the author's final position in one sentence"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "al-Taftazani argues: a page of the Sharh al-'Aqa'id", ar: "التفتازاني محاورًا: صفحة من شرح العقائد" }, objectives: ["Read the page aloud with correct pauses", "Translate the objections and replies accurately", "Mark the technical terms to be taken up in module 9"] }
+  - n: 6
+    title: { en: "Technical prose I: grammarians and rhetoricians", ar: "النثر الاصطلاحي ١: لغة النحاة والبلاغيين" }
+    summary: { en: "The first discipline whose prose you read as prose is the one you know best. Grammatical and rhetorical works explain language in a language of their own: governors and governed, underlying forms, the standing examples of Zayd and 'Amr, the attested verse. Reading Ibn 'Aqil and Ibn Hisham as authors, and a page of the Talkhis with its commentary, you fix the vocabulary that every other discipline borrows when it argues about what a text means." }
+    outcomes: [ARB401.O3, ARB401.O6]
+    practice_minutes: 80
+    practice: { en: "Write a full i'rab of three verses in the classical idiom; gloss twenty terms of grammar and rhetoric from the passages read; translate an unseen half page of a grammatical commentary and list the points on which it reports a disagreement." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The grammarians' language about language", ar: "لغة النحاة في وصف اللغة" }, objectives: ["Explain 'amil, ma'mul, taqdir, asl and far' as used in a grammatical argument", "Read a full i'rab of a sentence as a classical grammarian writes it", "Write an i'rab of a verse in the same idiom"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn Hisham explains: a page of his commentary on Qatr al-nada", ar: "ابن هشام شارحًا: صفحة من شرح قطر الندى" }, objectives: ["Read a page of Ibn Hisham's own commentary on his Qatr al-nada", "Identify definition, division, example and exception in his exposition", "Compare his treatment of one rule with Ibn 'Aqil's"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The attested verse", ar: "الشاهد الشعري" }, objectives: ["Explain what a shahid is and how it differs from an illustrative example", "Parse a shahid cited by Ibn 'Aqil and state the point it attests", "Read the stock phrases that introduce and discuss a verse"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Rhetoric in prose: a page of the Talkhis tradition", ar: "البلاغة نثرًا: صفحة من شروح التلخيص" }, objectives: ["Read a page of al-Qazwini's Talkhis al-miftah with al-Taftazani's short commentary", "Explain five terms of ma'ani and bayan as they appear in the passage", "Explain how commentators in other disciplines borrow this vocabulary"] }
+  - n: 7
+    title: { en: "Technical prose II: law and legal theory", ar: "النثر الاصطلاحي ٢: لغة الفقهاء والأصوليين" }
+    summary: { en: "Legal prose is compressed, formulaic and full of words that mean something narrower than they do in ordinary Arabic. You read a page of a commented legal primer and a page of legal theory, learn the formulas for conditions, exceptions and differences of opinion inside a school, and practise unpacking one dense sentence into the propositions it contains. The purpose is reading. The rulings belong to the fiqh and usul courses, and nothing here is a ruling for anyone." }
+    outcomes: [ARB401.O2, ARB401.O6]
+    practice_minutes: 80
+    practice: { en: "Unpack eight sentences of legal base texts into numbered propositions; translate an unseen half page of commented fiqh with consistent technical renderings; build glossary entries for fifteen words that have both an ordinary and a technical sense, each with a reference." }
+    primary_source: { en: "A passage of al-Mahalli's commentary on al-Nawawi's Minhaj al-talibin and a passage of al-Ghazali's al-Mustasfa: read in Arabic, each sentence unpacked into its separate propositions, with technical terms glossed from a dictionary of technical terms." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How a legal primer compresses", ar: "كيف يختصر المتن الفقهي" }, objectives: ["Unpack a sentence of a legal base text into its separate rulings, conditions and exceptions", "Recognise signals such as fi al-asahh, fi qawl and wa-qila as the author's report of the ranking of views in his school", "Explain why one word can be ordinary in one sentence and technical in the next"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A page of al-Mahalli on the Minhaj", ar: "صفحة من شرح المحلي على المنهاج" }, objectives: ["Separate al-Nawawi's base text from al-Mahalli's commentary in a woven passage", "Translate the page with every technical term rendered consistently", "List the points where the gloss of Qalyubi adds or corrects"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A page of legal theory: al-Ghazali's Mustasfa", ar: "صفحة من أصول الفقه: المستصفى للغزالي" }, objectives: ["Read a page of al-Mustasfa on a question of language", "Identify definition, objection and reply in the passage", "Gloss ten terms of legal theory from the page using al-Jurjani's Ta'rifat"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Technical or ordinary? Words with two lives", ar: "اصطلاحي أم لغوي؟ ألفاظ لها حياتان" }, objectives: ["Decide for fifteen words in context whether the sense is lexical or technical", "Look up a technical sense in al-Ta'rifat or in Kashshaf istilahat al-funun", "Record both senses in a glossary entry with a reference"] }
+  - n: 8
+    title: { en: "Technical prose III: hadith commentary and tafsir", ar: "النثر الاصطلاحي ٣: لغة شروح الحديث والتفسير" }
+    summary: { en: "Commentaries on hadith and on the Qur'an do several jobs at once: they fix the reading of a word, parse it, report variants, cite earlier authorities and draw conclusions. You learn the formulas of each job, the shorthand of chain discussion, and the way a commentator on the Qur'an signals grammar, readings and reported opinions. QUR401 and HAD401 study what these commentators argue; this module trains you to read their sentences. No verse is typed: verses are cited by number and shown from the site's copy." }
+    outcomes: [ARB401.O2, ARB401.O6]
+    practice_minutes: 80
+    practice: { en: "Label by function the sentences of two unseen pages, one of hadith commentary and one of tafsir; vowel ten words from the commentator's own spelling-out of their vowels; draw the chain of citation for three opinions quoted at second or third hand." }
+    primary_source: { en: "A page of Ibn Hajar's Fath al-bari on one hadith, and al-Baydawi's commentary on one verse with the gloss of Shaykh Zadah: read in Arabic, with each sentence labelled by function (fixing the reading, parsing, variant, cited authority, inference)." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The jobs of a commentary sentence", ar: "وظائف الجملة في الشرح" }, objectives: ["Label the sentences of a hadith commentary by function", "Read the formulas that spell out a word's vowels (bi-fath, bi-damm, bi-kasr, bi-l-tashdid)", "Recognise how variants between transmissions of a book are reported"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A page of Fath al-bari", ar: "صفحة من فتح الباري" }, objectives: ["Read a page of Ibn Hajar aloud with correct pauses", "Expand his short references to earlier commentators and collections", "Translate his discussion of one disputed word"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A verse in al-Baydawi with its gloss", ar: "آية في تفسير البيضاوي مع حاشيته" }, objectives: ["Identify the grammatical, lexical and theological remarks in al-Baydawi's commentary on one verse", "Read the gloss on one phrase and say what difficulty it addresses", "Explain the formulas that report a variant reading"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Citations inside citations", ar: "النقل داخل النقل" }, objectives: ["Find where each quoted authority begins and ends on a page", "Distinguish direct quotation from paraphrase by the introducing verb", "Draw the chain of citation for one opinion on the page"] }
+  - n: 9
+    title: { en: "Technical prose IV: kalam and logic", ar: "النثر الاصطلاحي ٤: لغة المتكلمين والمناطقة" }
+    summary: { en: "The hardest prose in the classical library is that of the later theologians, where every sentence presupposes the logic primer and the vocabulary of substance, accident, necessity and possibility. You return to al-Taftazani and read a page of al-Jurjani, building a working glossary and learning to restate an Arabic argument as premises and a conclusion. THE401, taken alongside, evaluates these arguments; here the task is to read them accurately." }
+    outcomes: [ARB401.O5, ARB401.O6]
+    practice_minutes: 80
+    practice: { en: "Gloss thirty terms from the passages read, each with its entry in al-Ta'rifat; restate four Arabic arguments as numbered premises and conclusion and check each against the text; translate an unseen paragraph of later kalam and list what you could not resolve." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The vocabulary of being and knowing", ar: "ألفاظ الوجود والمعرفة" }, objectives: ["Gloss twenty terms of kalam and logic from al-Jurjani's Ta'rifat", "Distinguish the logical from the ordinary sense of the necessary, the possible and the impossible", "Read definitions built from genus and difference"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A page of al-Taftazani, read for its argument", ar: "صفحة من التفتازاني: قراءة في بنية الدليل" }, objectives: ["Restate one argument from the Sharh al-'Aqa'id as numbered premises and a conclusion", "Identify a premise the text leaves unstated", "Translate the page with consistent renderings of the technical terms"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A page of al-Jurjani's Sharh al-Mawaqif", ar: "صفحة من شرح المواقف للجرجاني" }, objectives: ["Separate base text from commentary on a woven page", "Parse the longest sentence on the page", "List the terms you could not resolve and the tools you tried"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "From Arabic sentence to argument form", ar: "من الجملة العربية إلى صورة القياس" }, objectives: ["Recognise the Arabic wording of conditional and disjunctive syllogisms", "Mark the terms of consequence (lazim, malzum, muqaddam, tali)", "Check a restated argument against the Arabic for anything added or lost"] }
+  - n: 10
+    title: { en: "Narrative, biography and ornate prose", ar: "السرد والتراجم والنثر الفني" }
+    summary: { en: "Not all difficulty is technical. The prefaces of scholarly books are written in rhymed, balanced prose full of allusion. Biographical dictionaries write in a clipped shorthand. Historians such as Ibn Khaldun build long periodic sentences. You learn to read a preface for the information inside its ornament, to expand the shorthand of a biographical entry, and to keep your footing in Ibn Khaldun. RES401 uses these works as evidence; this module teaches their language." }
+    outcomes: [ARB401.O5, ARB401.O6]
+    practice_minutes: 80
+    practice: { en: "Extract author, title, occasion and plan from three unseen prefaces; translate two biographical entries in full sentences without adding facts; parse an unseen paragraph of the Muqaddima and compare one sentence with a published translation." }
+    primary_source: { en: "The preface of a commentary read earlier in the course, an entry from Ibn Khallikan's Wafayat al-a'yan and a paragraph of Ibn Khaldun's Muqaddima: read in Arabic, with rhyme and parallelism marked in the preface and the shorthand of the entry expanded." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The preface: rhymed prose and the skilful opening", ar: "خطبة الكتاب: السجع وبراعة الاستهلال" }, objectives: ["Mark the rhyme and the parallel members in a preface written in saj'", "Find the author's name, the title, the occasion and the plan of the book inside the ornament", "Explain how the opening praise alludes to the subject of the book"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Biographical shorthand: Ibn Khallikan and al-Dhahabi", ar: "اختصارات كتب التراجم: ابن خلكان والذهبي" }, objectives: ["Expand the clipped formulas of an entry (sami'a min, rawa 'anhu, rahala ila, tuwuffiya sanata)", "Read names correctly with their kunya, nisba and laqab", "Translate an entry in full sentences without adding facts"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The long period: a paragraph of Ibn Khaldun", ar: "الجملة الممتدة: فقرة من مقدمة ابن خلدون" }, objectives: ["Parse a paragraph of the Muqaddima sentence by sentence", "Identify his recurring abstract terms and render them consistently", "Compare your translation of one sentence with a published one and explain the differences"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Verse inside prose", ar: "الشعر في ثنايا النثر" }, objectives: ["Recognise a line of verse quoted inside a prose passage", "Parse a quoted verse with the help of a dictionary", "Explain why the author quotes it at that point"] }
+  - n: 11
+    title: { en: "The unseen passage: a method", ar: "النص غير المسبوق: طريقة العمل" }
+    summary: { en: "A routine for a page you have never seen, with books open and no teacher. Survey the page and decide its genre; segment it; vowel and parse; look up what you must, in the right dictionary; consult the grammar where the syntax is in doubt; translate; then write notes that give references and state the alternatives. You learn how each major dictionary is arranged, and you learn to stop and mark a crux instead of guessing." }
+    outcomes: [ARB401.O1, ARB401.O7, ARB401.O8]
+    practice_minutes: 80
+    practice: { en: "Two unseen passages of fifteen lines from different disciplines, each taken through the full routine with a working sheet of look-ups; ten dictionary tasks across Lisan al-'Arab, al-Qamus al-muhit and Lane; one commentary revised after comparison with a model." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Dictionaries and how each is arranged", ar: "المعاجم وطرائق ترتيبها" }, objectives: ["Look up a word in Lisan al-'Arab and in al-Qamus al-muhit, knowing how each orders its roots", "Use Lane's Lexicon and state its limits", "Choose between a general and a technical dictionary for a given word"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The routine in seven steps", ar: "الطريقة في سبع خطوات" }, objectives: ["Apply the seven-step routine to a passage of fifteen lines", "Keep a working sheet that records each look-up and its result", "Decide when to stop and mark a crux"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing the commentary", ar: "كتابة التعليق" }, objectives: ["Write grammatical and lexical notes that cite grammar and dictionary by chapter, line, root or entry", "State at least two alternatives considered and the reason for the choice", "Separate what the text says from what you infer"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A full unseen passage, start to finish", ar: "نص كامل غير مسبوق من البداية إلى النهاية" }, objectives: ["Complete the routine on an unseen passage from a genre of your choice", "Compare your result with a model commentary and classify your errors", "Write down the three habits you most need to correct"] }
+  - n: 12
+    title: { en: "Unseen practice and cumulative review", ar: "تمرين على النصوص غير المسبوقة ومراجعة شاملة" }
+    summary: { en: "Two further unseen passages from different disciplines, a revision of your work against the rubric of the assignment, and a cumulative review of the whole course: the commented page, the reference grammar, vowelling, long sentences, the idiom of objection and reply, and the technical vocabularies. You leave with a personal glossary and a list of the reference works you can now use unaided." }
+    outcomes: [ARB401.O1, ARB401.O4, ARB401.O7, ARB401.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: layers of a page, look-ups in the Alfiyya, vowelling, skeletons of long sentences, formulas of objection and reply, and technical terms of five disciplines, followed by the tidying of your personal glossary." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Unseen passage: law or legal theory", ar: "نص غير مسبوق: في الفقه أو أصوله" }, objectives: ["Vowel, translate and annotate an unseen legal passage with references", "Unpack its densest sentence into separate propositions", "State two points where another reading is possible"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Unseen passage: theology, tafsir or hadith commentary", ar: "نص غير مسبوق: في الكلام أو التفسير أو شرح الحديث" }, objectives: ["Vowel, translate and annotate an unseen passage with references", "Outline its objections and replies and attribute each voice", "Gloss its technical terms from a technical dictionary"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Translation workshop: revising against the rubric", ar: "ورشة الترجمة: المراجعة على ضوء معايير التقويم" }, objectives: ["Assess one of your commentaries against each criterion of the rubric", "Rewrite the three weakest notes with proper references", "Replace any guess with a marked crux and a stated alternative"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review and your reference shelf", ar: "المراجعة الشاملة ورفّ مراجعك" }, objectives: ["Recall the conventions, formulas and tests of every module without notes", "List the reference works you can use unaided and what each is for", "Name the later courses that depend on this one and what each will ask of your reading"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Malik (d. 672/1274), al-Khulasa fi al-nahw, known as the Alfiyya.", note: { en: "The versified grammar used as the reference grammar of the course from module 2 onward." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Ibn 'Aqil (d. 769/1367), Sharh Ibn 'Aqil 'ala Alfiyyat Ibn Malik.", note: { en: "The commentary through which the Alfiyya is consulted. Read as a reference in every module and as prose in module 6." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), Minhaj al-talibin, with the commentary of Jalal al-Din al-Mahalli (d. 864/1459), Kanz al-raghibin, and the glosses of Qalyubi (d. 1069/1659) and 'Amira (d. 957/1550).", note: { en: "The model of a three-layer page in module 1 and the legal reading of module 7. Read for its language only." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Taftazani (d. 792/1390), Sharh al-'Aqa'id al-Nasafiyya. English: A Commentary on the Creed of Islam, trans. Earl Edgar Elder (Columbia University Press, 1950).", note: { en: "Read in modules 5 and 9 for the idiom of objection and reply. THE201 and THE401 study its doctrine." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Fath al-bari bi-sharh Sahih al-Bukhari.", note: { en: "One page read in module 8 for the language of hadith commentary. HAD401 studies the work itself." } }
+  - { id: r6, kind: primary, access: onsite, cite: "al-Baydawi (d. c. 685/1286), Anwar al-tanzil wa-asrar al-ta'wil, with the gloss of Shaykh Zadah (d. 951/1544).", note: { en: "One verse with its gloss, read in module 8 for the language of tafsir. The verse is shown from the site's copy." } }
+  - { id: r7, kind: primary, access: onsite, cite: "al-Ghazali (d. 505/1111), al-Mustasfa min 'ilm al-usul.", note: { en: "One page of legal theory read in module 7." } }
+  - { id: r8, kind: primary, access: onsite, cite: "al-Sharif al-Jurjani (d. 816/1413), Sharh al-Mawaqif, on al-Mawaqif fi 'ilm al-kalam of 'Adud al-Din al-Iji (d. 756/1355).", note: { en: "One page of later kalam read in module 9." } }
+  - { id: r9, kind: primary, access: onsite, cite: "Ibn Hisham al-Ansari (d. 761/1360), Sharh Qatr al-nada wa-ball al-sada.", note: { en: "Known from ARB202 as a reference; read in module 6 as a piece of expository prose." } }
+  - { id: r10, kind: primary, access: onsite, cite: "al-Khatib al-Qazwini (d. 739/1338), Talkhis al-miftah, with al-Taftazani's Mukhtasar al-ma'ani.", note: { en: "Met in ARB301; one page with its commentary is read in module 6." } }
+  - { id: r11, kind: primary, access: onsite, cite: "Ibn Khallikan (d. 681/1282), Wafayat al-a'yan wa-anba' abna' al-zaman.", note: { en: "A biographical entry read in module 10 for its shorthand." } }
+  - { id: r12, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "A paragraph parsed in module 10; the published translation is used only for comparison after your own attempt." } }
+  - { id: r13, kind: reference, access: public-domain, cite: "Edward William Lane, An Arabic-English Lexicon, 8 parts (London: Williams and Norgate, 1863 to 1893).", note: { en: "The fullest Arabic-English dictionary of the classical language, drawn from the Arabic lexicons. Incomplete for the later letters of the alphabet." } }
+  - { id: r14, kind: reference, access: public-domain, cite: "Ibn Manzur (d. 711/1311), Lisan al-'Arab.", note: { en: "The largest classical dictionary, arranged by the last letter of the root. Its use is taught in module 11." } }
+  - { id: r15, kind: reference, access: public-domain, cite: "al-Firuzabadi (d. 817/1415), al-Qamus al-muhit.", note: { en: "A compact classical dictionary, quick to consult once its arrangement is learned." } }
+  - { id: r16, kind: reference, access: public-domain, cite: "al-Sharif al-Jurjani (d. 816/1413), al-Ta'rifat.", note: { en: "A short dictionary of technical terms across the disciplines, used from module 7 onward." } }
+  - { id: r17, kind: reference, access: library, cite: "al-Tahanawi (d. after 1158/1745), Kashshaf istilahat al-funun.", note: { en: "A large dictionary of the technical terms of the sciences, for terms that al-Ta'rifat treats too briefly." } }
+  - { id: r18, kind: reference, access: public-domain, cite: "W. Wright, A Grammar of the Arabic Language, third edition, revised by W. Robertson Smith and M. J. de Goeje, 2 vols (Cambridge University Press, 1896 to 1898).", note: { en: "The standard reference grammar in English, useful beside the Alfiyya for a second explanation." } }
+  - { id: r19, kind: reference, access: purchase, cite: "Wolfdietrich Fischer, A Grammar of Classical Arabic, third revised edition, trans. Jonathan Rodgers (Yale University Press, 2002).", note: { en: "A concise modern reference grammar of the classical language." } }
+  - { id: r20, kind: reference, access: purchase, cite: "Hans Wehr, A Dictionary of Modern Written Arabic, ed. J Milton Cowan, fourth edition (Wiesbaden: Harrassowitz, 1979).", note: { en: "A dictionary of the modern language; fast for common words, but not a guide to classical technical senses." } }
+  - { id: r21, kind: secondary, access: library, cite: "Asad Q. Ahmed and Margaret Larkin (eds), The Hashiya and Islamic Intellectual History, special issue of Oriens 41, nos 3 and 4 (2013).", note: { en: "Studies of the gloss as a form of scholarship. Further reading for module 1." } }
+terms:
+  - { term: "matn", ar: "المتن", gloss: { en: "A base text, usually short and dense, written to be memorised and commented on." } }
+  - { term: "sharh", ar: "الشرح", gloss: { en: "A commentary that explains a base text." } }
+  - { term: "hashiya", ar: "الحاشية", gloss: { en: "A gloss on a commentary; literally the margin." } }
+  - { term: "taqrir", ar: "التقرير", gloss: { en: "A further layer of notes on a gloss, often from a teacher's lessons." } }
+  - { term: "sharh mamzuj", ar: "الشرح الممزوج", gloss: { en: "A commentary woven into the words of its base text so that both read as one sentence." } }
+  - { term: "qawluhu", ar: "قوله", gloss: { en: "His saying: the formula that introduces a phrase quoted for comment." } }
+  - { term: "i'rab", ar: "الإعراب", gloss: { en: "Case and mood inflection; also the full parsing of a sentence." } }
+  - { term: "'amil", ar: "العامل", gloss: { en: "The governor: the word that causes another word's case or mood." } }
+  - { term: "ma'mul", ar: "المعمول", gloss: { en: "The governed word, whose ending the governor determines." } }
+  - { term: "taqdir", ar: "التقدير", gloss: { en: "The supplying of a word or form that is understood but not written." } }
+  - { term: "hadhf", ar: "الحذف", gloss: { en: "Ellipsis: the omission of a word that the context makes known." } }
+  - { term: "damir al-sha'n", ar: "ضمير الشأن", gloss: { en: "The pronoun of the matter: a pronoun that anticipates a whole following clause." } }
+  - { term: "damir al-fasl", ar: "ضمير الفصل", gloss: { en: "The separating pronoun set between subject and predicate." } }
+  - { term: "jumla mu'tarida", ar: "الجملة المعترضة", gloss: { en: "A parenthetical clause inserted between two parts of a sentence that belong together." } }
+  - { term: "tanazu'", ar: "التنازع", gloss: { en: "The competition of two governors for one governed noun." } }
+  - { term: "shahid", ar: "الشاهد", gloss: { en: "An attested verse or passage cited as proof of a usage." } }
+  - { term: "wajh", ar: "الوجه", gloss: { en: "A possible parsing or reading; one of several grammatical options." } }
+  - { term: "dabt", ar: "الضبط", gloss: { en: "The exact fixing of a word's vowels and letters, in marks or in words." } }
+  - { term: "tashif", ar: "التصحيف", gloss: { en: "A misreading or miscopying caused by letters of similar shape." } }
+  - { term: "istilah", ar: "الاصطلاح", gloss: { en: "The technical usage of a discipline; a term of art." } }
+  - { term: "mushtarak", ar: "المشترك", gloss: { en: "A word that has more than one established meaning." } }
+  - { term: "i'tirad", ar: "الاعتراض", gloss: { en: "An objection raised against a statement or an argument." } }
+  - { term: "jawab", ar: "الجواب", gloss: { en: "The reply to an objection; also the answer clause of a condition." } }
+  - { term: "tarjih", ar: "الترجيح", gloss: { en: "The stated preference for one view or reading over another." } }
+  - { term: "fihi nazar", ar: "فيه نظر", gloss: { en: "It is open to question: a commentator's signal of reservation." } }
+  - { term: "saj'", ar: "السجع", gloss: { en: "Rhymed and balanced prose, usual in the prefaces of books." } }
+  - { term: "khutbat al-kitab", ar: "خطبة الكتاب", gloss: { en: "The preface of a book: praise, blessing, occasion and plan." } }
+  - { term: "bara'at al-istihlal", ar: "براعة الاستهلال", gloss: { en: "The skilful opening: an opening that hints at the subject to come." } }
+  - { term: "kunya", ar: "الكنية", gloss: { en: "The part of a name formed with Abu or Umm." } }
+  - { term: "nisba", ar: "النسبة", gloss: { en: "The part of a name that marks origin, tribe, school or trade." } }
+  - { term: "laqab", ar: "اللقب", gloss: { en: "An honorific or descriptive title forming part of a name." } }
+  - { term: "crux", gloss: { en: "A point in a text that the reader cannot resolve and marks instead of guessing." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice on real passages that gives feedback on each answer. Every module ends with a mixed practice set on unseen text. None of it is timed and all of it can be repeated; later attempts draw different passages." }
+  authentic:
+    title: { en: "An unseen passage with commentary" }
+    minutes: 300
+    brief: { en: "You receive an unvowelled passage of about 250 words of classical scholarly prose that you have not seen, taken from a commentary in one of the disciplines of modules 6 to 10; you choose the discipline. Dictionaries, the Alfiyya with Ibn 'Aqil and your own glossary are open; published translations of the passage are not. Produce four things. First, the passage fully vowelled. Second, a translation into clear English. Third, a commentary of at least fifteen notes: each parses a difficult point or explains a term, and each cites its authority (chapter and line of the Alfiyya, root and entry of a dictionary, entry of a technical dictionary). Fourth, a statement of at least three places where another parsing or reading is possible, which you preferred and why, and what remains uncertain. The work is assessed on accuracy, on references and on honesty about doubt, not on speed." }
+    rubric:
+      - { criterion: "Vowelling and parsing", levels: ["Many errors that change the meaning", "Mostly correct; several errors in case endings or verb forms", "Correct throughout, with few minor slips", "Correct, and every doubtful form carries a stated reason"] }
+      - { criterion: "Translation", levels: ["Misses the sense of the argument", "Conveys the gist; long sentences mishandled", "Accurate and clear, with voices and moves kept apart", "Accurate, clear and consistent in every technical rendering"] }
+      - { criterion: "References", levels: ["Notes cite nothing", "Some notes cite a source, loosely", "Every note cites grammar or dictionary precisely", "Precise citations, with the commentary quoted where it decides the point"] }
+      - { criterion: "Alternatives and uncertainty", levels: ["Guesses presented as certain", "Doubt mentioned without alternatives", "Three or more alternatives stated with reasons for the choice", "Alternatives weighed, and what stays uncertain is marked as a crux"] }
+      - { criterion: "Technical terms and voices", levels: ["Technical terms read in their ordinary sense; voices confused", "Most terms recognised; some voices misattributed", "Terms glossed correctly and every voice attributed", "Terms glossed with references, and the author's own degree of confidence reported"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: the layers and voices of a commented page; vowelling and analysis of long sentences with look-ups in the reference grammar; and a short unseen passage with translation and notes. Books are open. It is not timed and can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: ARB401.O1, weight: 20, demand: analyze }
+      - { outcome: ARB401.O2, weight: 10, demand: understand }
+      - { outcome: ARB401.O3, weight: 10, demand: apply }
+      - { outcome: ARB401.O4, weight: 15, demand: apply }
+      - { outcome: ARB401.O5, weight: 15, demand: analyze }
+      - { outcome: ARB401.O6, weight: 10, demand: understand }
+      - { outcome: ARB401.O7, weight: 10, demand: evaluate }
+      - { outcome: ARB401.O8, weight: 10, demand: create }
+labs: [arabic-parsing, translation-workshop]
+scope_notes:
+  en: >-
+    This course trains reading. It does not teach the content of the disciplines whose prose it reads: the legal,
+    theological and exegetical passages are chosen for their language, and no ruling, creedal judgment or
+    interpretation is drawn from them. It does not teach the Alfiyya line by line (ASP410 does), nor manuscripts
+    and scripts (HER401), nor the appreciation of poetry (ASP511). It does not certify proficiency in Arabic. The
+    Qur'an is never typed: verses that appear in commentary passages are cited by number and shown from the site's
+    copy.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

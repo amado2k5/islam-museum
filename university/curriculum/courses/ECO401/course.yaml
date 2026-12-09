@@ -1,0 +1,288 @@
+id: ECO401
+kind: core
+title:
+  en: "Economic thought, waqf and Islamic finance studies"
+  ar: "الفكر الاقتصادي والوقف ودراسات التمويل الإسلامي"
+short:
+  en: "A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice."
+  ar: "تاريخ الفكر والمؤسسات الاقتصادية في المجتمعات المسلمة من كتب الخراج إلى المصارف الإسلامية الحديثة: وصف من المصادر ومقارنة بالأدلة، بلا توصية باستثمار."
+domain: economics
+domains: [economics, history, fiqh]
+year: 4
+semester: 8
+hours: 80
+requires: [FIQ301, SOC301]
+concurrent: []
+description:
+  en: >-
+    This is a course in history and description. It asks how Muslim societies thought about wealth and organised
+    economic life, and how we know. You begin with one institution seen up close, a sixteenth-century endowed soup
+    kitchen in Jerusalem, and learn the questions to put to any institution: who founded it, with what assets, for
+    whom, under what rules, and what the records say actually happened. You then read the classical writers in
+    order of subject: Abu Yusuf and Abu 'Ubayd on public revenue, al-Shaybani and al-Ghazali on earning, the
+    merchants of the Cairo Geniza at work, al-Maqrizi on money and famine, the manuals of the market inspector, and
+    Ibn Khaldun on taxation, labour and prices. Two modules study the waqf, in law and in social history, and the
+    modern debate over what it did to economic development. The last part treats modern Islamic economics and
+    Islamic finance as subjects of study: where they came from, what their institutions do, and what their
+    advocates and critics claim on what evidence. Throughout you keep three things apart: what jurists prescribed,
+    what documents show was done, and what modern scholars argue. Nothing here is advice about any product or
+    investment.
+why:
+  en: >-
+    The society, ethics and community track counts this course among its foundations and continues it in ESP511 on
+    economics and institutions. The fiqh and usul track lists it as useful preparation, since it shows the
+    contracts of FIQ301 at work in history. HIS501 and the history track's study of documents draw on its account
+    of the endowment.
+outcomes:
+  - { id: ECO401.O1, level: analyze, text: { en: "Describe economic institutions of Muslim societies from their sources and compare the evidence for competing claims about them, without giving investment or financial advice." } }
+  - { id: ECO401.O2, level: remember, text: { en: "Identify the principal authors, works, offices and institutions of economic thought and practice studied, with their dates and regions." } }
+  - { id: ECO401.O3, level: understand, text: { en: "Explain what classical writers said on public revenue, earning, money, prices and the market, in their own terms and settings." } }
+  - { id: ECO401.O4, level: apply, text: { en: "Read a document of economic life, such as the clauses of an endowment deed, a passage of a market manual or a merchant's letter, and extract what it shows about practice." } }
+  - { id: ECO401.O5, level: analyze, text: { en: "Distinguish prescriptive texts from documentary evidence of practice and from modern interpretation, and relate the three on a given question." } }
+  - { id: ECO401.O6, level: understand, text: { en: "Describe the rise of modern Islamic economics and Islamic finance as historical movements, with their institutions, their common contract forms and the main criticisms." } }
+  - { id: ECO401.O7, level: evaluate, text: { en: "Evaluate a scholarly or popular claim about Islamic economic history or finance for its evidence, for anachronism and for the line between description and advice." } }
+  - { id: ECO401.O8, level: create, text: { en: "Write a historical analysis of one institution, built on primary sources and on the scholarly debate about it." } }
+modules:
+  - n: 1
+    title: { en: "One institution up close: a soup kitchen in Jerusalem", ar: "مؤسسة عن قرب: عمارة خاصكي سلطان في القدس" }
+    summary: { en: "In the 1550s Hurrem Sultan, wife of the Ottoman sultan Suleyman, endowed a large public kitchen in Jerusalem, supported by the revenues of villages and other properties. Amy Singer's study follows it from the founding deed, which lays down who is to be fed, with what and by whom, to the later reports that show shortages, disputes and repairs. Through this one case you learn what an endowment is as a working institution and build the template of questions that you will put to every institution in the course." }
+    outcomes: [ECO401.O1, ECO401.O4, ECO401.O5]
+    practice_minutes: 80
+    practice: { en: "Fill in the institution template for the Jerusalem kitchen from the extracts supplied; mark each entry as stated in the deed, shown by a later record or argued by a modern scholar; list five questions the sources cannot answer; sort ten statements about the kitchen into prescription, practice and interpretation." }
+    primary_source: { en: "Extracts in translation from the founding deed of the Haseki Sultan kitchen in Jerusalem and from a later report on its running, as presented by Amy Singer: read side by side, the stipulations listed and each compared with what the report says was done." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "A founder, a kitchen and its villages", ar: "الواقفة والعمارة وقراها" }, objectives: ["Describe who founded the kitchen, when, where and with what endowed properties", "Explain how the revenues of land far from Jerusalem paid for bread and soup in the city", "Place the foundation in the setting of Ottoman rule and of earlier endowments in Jerusalem"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "What the deed lays down", ar: "ما نصّت عليه الوقفية" }, objectives: ["List the stipulations of the deed on beneficiaries, food, staff and management", "Identify who was entitled to eat and in what order", "Explain what a deed can and cannot tell a historian"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "What the reports show", ar: "ما تكشفه التقارير والدفاتر" }, objectives: ["Summarise what later reports and accounts record about supplies, staff and complaints", "Compare three stipulations with the recorded practice", "State how Singer explains the gap between the two"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A template for analysing an institution", ar: "قالب لتحليل المؤسسة" }, objectives: ["Set out the template: founder, assets, purpose, beneficiaries, governance, flows of income and spending, evidence, open questions", "Fill it in for the Jerusalem kitchen with a source for each entry", "Mark each entry as prescription, recorded practice or modern interpretation"] }
+  - n: 2
+    title: { en: "Public wealth in the early state: the books on taxation and revenue", ar: "المال العام في صدر الدولة: كتب الخراج والأموال" }
+    summary: { en: "The oldest Arabic writing on economic matters is about the treasury. Abu Yusuf, chief judge under Harun al-Rashid, wrote his book on the land tax as counsel to the caliph: how to assess land fairly, why a share of the crop is better than a fixed charge, and why tax farming ruins the countryside. Abu 'Ubayd gathered the reports on every kind of public revenue and its lawful use. You learn the vocabulary of the treasury and then ask what papyri from Egypt show about how taxes were in fact collected." }
+    outcomes: [ECO401.O2, ECO401.O3, ECO401.O5]
+    practice_minutes: 80
+    practice: { en: "Define ten terms of public finance and say who paid each revenue and on what; summarise three of Abu Yusuf's recommendations with his reasons; compare what a tax receipt on papyrus records with what the legal texts prescribe, and list what each kind of source leaves out." }
+    primary_source: { en: "Abu Yusuf, Kitab al-Kharaj, the opening address to the caliph and the passage that recommends taking a share of the crop instead of a fixed charge: read in Arabic with support beside Ben Shemesh's translation, and the argument set out step by step." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The treasury and its revenues", ar: "بيت المال وموارده" }, objectives: ["Define zakat, the tithe, the land tax, the poll tax and the revenues classed as fay'", "State on whom and on what each was levied and to what uses the jurists assigned it", "Explain what the bayt al-mal was as an institution"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Abu Yusuf counsels the caliph", ar: "أبو يوسف يخاطب الخليفة" }, objectives: ["Summarise the opening address and the duties it lays on the ruler", "Explain Abu Yusuf's preference for a proportional share of the harvest over a fixed charge on the land", "State his objections to tax farming"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Abu 'Ubayd and the Book of Revenue", ar: "أبو عبيد وكتاب الأموال" }, objectives: ["Describe the plan of Abu 'Ubayd's book and its method of collecting reports with chains", "Compare its aim with that of Abu Yusuf's book", "Name two further early works on the land tax, by Yahya b. Adam and Qudama b. Ja'far"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Prescription and practice: what the papyri add", ar: "النص والواقع: ماذا تضيف البرديات" }, objectives: ["Recall from RES401 how a tax receipt on papyrus is read", "Give two points on which documents confirm, complicate or contradict the legal texts", "State what kind of question each kind of source can answer"] }
+  - n: 3
+    title: { en: "Earning, trade and the price", ar: "الكسب والتجارة والسعر" }
+    summary: { en: "Is earning a living a religious good, or a distraction from one? al-Shaybani wrote to defend it against the ascetics, and al-Ghazali gave a book of the Ihya' to the conduct of trade. A merchant's handbook by al-Dimashqi describes goods, prices and the kinds of trader from the inside. You then study a question on which report and reasoning met: when prices rose in Medina the Prophet is reported to have declined to fix them, and the jurists debated what follows for rulers, for hoarders and for the idea of a fair price." }
+    outcomes: [ECO401.O3, ECO401.O5]
+    practice_minutes: 80
+    practice: { en: "Set out al-Shaybani's argument and the ascetic position it answers; list al-Ghazali's duties of the trader; classify al-Dimashqi's three kinds of merchant with a modern example of each function; tabulate the juristic positions on price-setting with a named authority and reason for each." }
+    primary_source: { en: "al-Ghazali, Ihya' 'ulum al-din, the Book of the Manners of Earning and Livelihood, the chapter on justice and the avoidance of wrong in dealings: read in Arabic with support, and the duties of the trader listed with the reason he gives for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Is earning a virtue? al-Shaybani's Book of Earning", ar: "هل الكسب فضيلة؟ الشيباني وكتاب الكسب" }, objectives: ["State al-Shaybani's thesis that earning a living is an obligation", "Describe the ascetic position he argues against", "Explain how he ranks the ways of earning: trade, farming, craft and hire"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Ghazali on the conduct of trade", ar: "الغزالي وآداب الكسب والمعاش" }, objectives: ["Summarise the plan of al-Ghazali's book: the merit of earning, valid contracts, justice in dealing, generosity beyond justice, and the trader's care for his religion", "List the forms of wrong in dealing that he warns against, including hoarding and passing bad coin", "Distinguish what he presents as law from what he presents as counsel of excellence"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "A merchant's handbook: al-Dimashqi", ar: "دليل التاجر: الدمشقي ومحاسن التجارة" }, objectives: ["Describe al-Dimashqi's three kinds of merchant: the one who stores, the one who travels and the one who ships through agents", "Summarise his advice on judging goods and on prices", "Explain what a practical handbook shows that a legal text does not"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Price-setting and hoarding", ar: "التسعير والاحتكار" }, objectives: ["Summarise the report in the Sunan collections in which the Prophet declines to fix prices", "State the majority position against price-setting and the conditions under which Ibn Taymiyya and others allow it", "Define hoarding as the jurists do and explain the notion of the price of the like"] }
+  - n: 4
+    title: { en: "Instruments of trade in practice: partnership, commenda and credit", ar: "أدوات التجارة في الواقع: الشركة والمضاربة والائتمان" }
+    summary: { en: "FIQ301 taught the rules of partnership and of the commenda, in which one party supplies capital and the other labour. Here you see them at work. The letters and accounts of the merchants of the Cairo Geniza, studied by S. D. Goitein, show partnerships formed and dissolved, goods sent across the Mediterranean on trust, and payments made by written orders. Abraham Udovitch argued that Hanafi law in particular was shaped to fit what merchants did. You weigh that thesis and learn what documents of practice can prove." }
+    outcomes: [ECO401.O4, ECO401.O5, ECO401.O7]
+    practice_minutes: 80
+    practice: { en: "From three translated Geniza letters extract the parties, the goods, the form of association and the terms of payment; match each arrangement to the legal category of FIQ301 or say why it does not fit; summarise Udovitch's thesis and one caution about it in 200 words." }
+    primary_source: { en: "A merchant's letter and an account from the Cairo Geniza in S. D. Goitein's translation: read for the parties, the goods, the form of partnership and the instruments of payment, and compared with the rules of the commenda learned in FIQ301." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The commenda and long-distance trade", ar: "المضاربة والتجارة البعيدة" }, objectives: ["Recall the rules of the commenda and of partnership from FIQ301", "Explain why the commenda suited trade over long distances and long delays", "Name the Arabic terms mudaraba and qirad and the schools that use each"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Geniza merchants: letters and accounts", ar: "تجار الجنيزة: رسائل وحسابات" }, objectives: ["Describe what the Cairo Geniza is and why it preserved business papers", "Extract from a letter the parties, goods, routes and terms", "Explain why evidence from a Jewish merchant community bears on the economic life of the wider society"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Credit and transfer: suftaja, hawala, sakk", ar: "الائتمان والتحويل: السفتجة والحوالة والصك" }, objectives: ["Define the suftaja, the hawala and the sakk and what each was used for", "Describe the work of the money-changer and of the government banker in the Abbasid period", "Explain what these instruments did and did not have in common with later European bills"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Did the law follow the merchants?", ar: "هل تبع الفقه عمل التجار؟" }, objectives: ["Summarise Udovitch's thesis on Hanafi partnership law and commercial practice", "Give one piece of evidence for the thesis and one caution about it", "State what would count as evidence that a rule was applied in practice"] }
+  - n: 5
+    title: { en: "Money and prices", ar: "النقود والأسعار" }
+    summary: { en: "Gold dinars, silver dirhams and copper coins carried the economy, and their history is written on the coins themselves. You study the reform of the caliph 'Abd al-Malik, the standards of weight and fineness, and what debasement did. You then read al-Maqrizi, historian and sometime market inspector of Cairo, who in 808/1405 blamed Egypt's distress on misrule and on the flood of copper money. You learn how modern historians reconstruct prices and wages from scattered figures, and how fragile such series are." }
+    outcomes: [ECO401.O2, ECO401.O3, ECO401.O7]
+    practice_minutes: 80
+    practice: { en: "Read the legends and dates of four coins from images and state what each shows; summarise al-Maqrizi's three causes and his remedy; from a supplied table of wheat prices compute simple changes, then list four reasons the figures may mislead; evaluate one modern claim that cites al-Maqrizi." }
+    primary_source: { en: "al-Maqrizi, Ighathat al-umma bi-kashf al-ghumma, the section on the causes of the crisis and the section on currency: read in Arabic with support beside Adel Allouche's translation, the causes listed and the evidence he offers for each assessed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Dinar, dirham and copper", ar: "الدينار والدرهم والفلوس" }, objectives: ["Describe the reform of 'Abd al-Malik and date the first purely epigraphic gold and silver coins", "Explain weight standard, fineness and debasement", "Explain the place of copper coins and why their value was disputed among jurists"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Maqrizi explains a crisis", ar: "المقريزي يفسّر الغلاء" }, objectives: ["Summarise the three causes al-Maqrizi gives for the distress of his time", "State his remedy: a return to gold and silver as the measure of prices", "Assess what his position as an official and a critic of the regime adds to and takes from his testimony"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How historians reconstruct prices and wages", ar: "كيف يعيد المؤرخون بناء الأسعار والأجور" }, objectives: ["Describe the kinds of source that record prices: chronicles, documents, endowment accounts", "Explain why chronicles record prices mostly in years of crisis and what bias that creates", "Apply the cautions of RES402 on small numbers and selection to a price series"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Historical economics lab: a price series and its limits", ar: "مختبر الاقتصاد التاريخي: سلسلة أسعار وحدود دلالتها" }, objectives: ["Plot a short series of recorded grain prices with their sources", "Convert between units and coinages using stated assumptions and show how the result changes with them", "State what the series supports and what it cannot support"] }
+  - n: 6
+    title: { en: "The market and its inspector", ar: "السوق والمحتسب" }
+    summary: { en: "The marketplace had an official of its own. al-Mawardi sets out the office of the muhtasib in the theory of government; al-Shayzari wrote a working manual that goes trade by trade, from bakers to physicians, listing the frauds to look for; Ibn Taymiyya's treatise ties the office to the duty of rulers and to fair prices. Kristen Stilt's study of Mamluk Cairo then shows named inspectors acting, with discretion and under pressure. ETH401 used these texts for the limits on inspection; here they are sources for how a market was governed." }
+    outcomes: [ECO401.O3, ECO401.O4, ECO401.O5]
+    practice_minutes: 80
+    practice: { en: "List the inspector's powers and limits from al-Mawardi; extract from two chapters of al-Shayzari the goods, the frauds and the tests; set one rule of the manual beside one case from Mamluk Cairo and say what the case adds; define eight terms of the market." }
+    primary_source: { en: "al-Shayzari, Nihayat al-rutba fi talab al-hisba, the chapter on the conditions of the office and one chapter on a trade: read in Arabic with support beside R. P. Buckley's translation, with the goods, measures and frauds listed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The office of hisba in al-Mawardi", ar: "ولاية الحسبة عند الماوردي" }, objectives: ["State how al-Mawardi distinguishes the inspector from the judge and from the volunteer", "List the matters within the inspector's reach in markets, streets and worship", "Recall from ETH401 the limits he sets on inspection"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A manual at work: al-Shayzari", ar: "كتاب في يد المحتسب: الشيزري" }, objectives: ["Describe the plan of the manual, trade by trade", "Extract from one chapter the standards, the frauds and the means of detecting them", "Explain what the manual shows about weights, measures and quality in a twelfth-century market"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ibn Taymiyya on public duties and the fair price", ar: "ابن تيمية والحسبة وثمن المثل" }, objectives: ["Summarise the argument of Ibn Taymiyya's treatise on hisba", "Explain his notions of the price of the like and the wage of the like", "State when he holds that the authorities may compel sale at a fair price"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The inspector in practice: Mamluk Cairo", ar: "المحتسب في الواقع: القاهرة المملوكية" }, objectives: ["Summarise two cases from Stilt's study of inspectors in Mamluk Egypt", "Explain how chronicles are used as evidence for the inspector's actions and what they overlook", "Compare the manual's inspector with the recorded one"] }
+  - n: 7
+    title: { en: "Ibn Khaldun on economic life, and the question of the great gap", ar: "ابن خلدون والحياة الاقتصادية ودعوى الفجوة الكبرى" }
+    summary: { en: "SOC301 read Ibn Khaldun as a theorist of society. Here you read his chapters on economic life: how tax revenue rises when rates are low and falls when a dynasty in decline raises them, why a ruler who trades ruins his subjects, how cooperation and the division of labour create wealth, and why prices differ between cities. You then meet Joseph Schumpeter's claim that economic thought leapt from the Greeks to Aquinas, the reply that this gap is filled by writers in Arabic, and the opposite error of making Ibn Khaldun a modern economist before his time." }
+    outcomes: [ECO401.O3, ECO401.O7]
+    practice_minutes: 80
+    practice: { en: "Set out Ibn Khaldun's argument on taxation as a numbered chain of causes; summarise his account of labour and profit; evaluate four forerunner claims about him against his own text, marking each as supported, stretched or anachronistic, with the passage that decides it." }
+    primary_source: { en: "Ibn Khaldun, al-Muqaddima, the sections on taxation and the reason for low and high tax revenues and on the harm of commercial activity by the ruler: read in Arabic with support beside Franz Rosenthal's translation, and the argument set out as a chain of causes." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Taxation and the life of a dynasty", ar: "الجباية وعمر الدولة" }, objectives: ["Summarise Ibn Khaldun's account of why revenue is high at the start of a dynasty and low at its end", "Explain his objection to trading by the ruler", "Relate the argument to his theory of the dynasty's stages from SOC301"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Labour, profit and prices", ar: "العمل والكسب والأسعار" }, objectives: ["Explain Ibn Khaldun's statement that profit is the value realised from human labour", "Summarise his account of cooperation, the crafts and the size of cities", "State his explanation of why prices of necessities and luxuries differ between large and small cities"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Schumpeter's great gap and the reply", ar: "دعوى الفجوة الكبرى عند شومبيتر والرد عليها" }, objectives: ["State Schumpeter's claim of a gap in economic analysis between the Greeks and the scholastics", "Summarise the reply made in the volume edited by S. M. Ghazanfar", "Explain what kind of evidence would show transmission of an idea and not mere resemblance"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Forerunner claims and anachronism", ar: "دعاوى السبق وإسقاط الحاضر على الماضي" }, objectives: ["Define anachronism and explain why calling a medieval writer the first economist distorts him", "Test a forerunner claim against the text it cites", "Rewrite an inflated claim as an accurate one"] }
+  - n: 8
+    title: { en: "Waqf I: law and forms", ar: "الوقف ١: أحكامه وصوره" }
+    summary: { en: "FIQ301 gave you the definition of the endowment and the schools' disagreements about it. This module turns to how one was built and kept going. You learn the charitable and the family endowment, the actors (founder, beneficiaries, administrator, judge), the weight of the founder's stipulations and their limits, and the devices by which a decayed endowment was revived: exchange, long lease and borrowing for repairs. You end with the Ottoman controversy over endowing cash, where Hanafi jurists disagreed sharply over custom, need and the lending of money at a return." }
+    outcomes: [ECO401.O2, ECO401.O4, ECO401.O5]
+    practice_minutes: 80
+    practice: { en: "From the clauses of two translated deeds identify founder, assets, beneficiaries in order, administrator and conditions; classify each as charitable, family or mixed; explain exchange and the long lease with the risk each carried; set out both sides of the cash endowment controversy with named jurists and their reasons." }
+    primary_source: { en: "al-Khassaf, Ahkam al-awqaf, a short series of his questions and answers on the founder's conditions, read in Arabic with support; with the operative clauses of one endowment deed in translation, analysed clause by clause." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Kinds of endowment and the people in them", ar: "أنواع الوقف وأطرافه" }, objectives: ["Recall from FIQ301 the definition of the endowment and the disagreement over whether it binds", "Distinguish the charitable endowment from the family endowment and describe mixed forms", "Describe the roles of founder, beneficiaries, administrator and supervising judge"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The founder's stipulation: clauses of a deed", ar: "شرط الواقف: قراءة بنود من وقفية" }, objectives: ["Identify in a deed the assets, the beneficiaries in their order, the administrator and the conditions", "Explain the maxim that gives the founder's stipulation the force of a legal text, and the limits jurists place on it", "Read a short passage of al-Khassaf on a disputed condition"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Keeping an endowment alive: exchange, long lease, repair", ar: "إبقاء الوقف حيًّا: الاستبدال والحكر والعمارة" }, objectives: ["Define exchange of endowed property and state the conditions the schools attach to it", "Describe the long lease and the double rent and why they arose", "Explain how each device could rescue an endowment or be used to strip it"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The cash endowment: an Ottoman controversy", ar: "وقف النقود: خلاف عثماني" }, objectives: ["Describe how a cash endowment worked and what it financed", "State the positions of Ebussuud in favour and of Birgivi against, with their reasons, following Jon Mandaville's study", "Locate the disagreement: custom and need against the rule on perpetuity and on lending at a return"] }
+  - n: 9
+    title: { en: "Waqf II: social and economic history", ar: "الوقف ٢: تاريخه الاجتماعي والاقتصادي" }
+    summary: { en: "Endowments paid for mosques, colleges, hospitals, fountains, bridges, soup kitchens and the upkeep of families. You survey what they financed and who founded them, women among them, and then examine the large claims made about their scale and learn to ask what each estimate rests on. Timur Kuran argues that the endowment's rigidity, with other features of the law, held back the growth of large enterprises; others reply that endowments were more flexible than the rules suggest. Finally you follow the modern states that took endowments under ministries or abolished the family form." }
+    outcomes: [ECO401.O1, ECO401.O5, ECO401.O7]
+    practice_minutes: 80
+    practice: { en: "List ten kinds of service endowments paid for, with one documented example of each; trace two often-quoted estimates of the extent of endowed land to their sources and judge their basis; summarise Kuran's thesis and two replies in a three-column table; place six modern reforms on a timeline." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What endowments paid for, and who founded them", ar: "ما الذي موّلته الأوقاف ومن وقفها" }, objectives: ["List the main kinds of institution and service that endowments supported", "Describe the part of women as founders and administrators, with examples from Singer's work", "Explain how a family endowment served its founder's heirs and a wider public at once"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How large? Estimates and their evidence", ar: "كم كان حجمها؟ التقديرات وأدلتها" }, objectives: ["Explain why claims about the share of land held as endowment are estimates and vary by place and period", "Trace one quoted figure to the source it rests on", "State what records would be needed to measure the scale of endowments in one city"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Kuran's thesis and its critics", ar: "أطروحة تيمور كوران ونقّادها" }, objectives: ["Summarise Timur Kuran's argument about the endowment, inheritance and the absence of the corporation", "Summarise the reply that endowments adapted in practice, as in the work of Murat Çizakça", "Identify what evidence each side uses and what would decide between them"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Modern states and the endowments", ar: "الدولة الحديثة والأوقاف" }, objectives: ["Describe the centralising of endowments under ministries in the Ottoman Empire and its successor states", "Describe the abolition of the family endowment in Syria in 1949 and in Egypt in 1952, and the Indian act of 1913 that restored its validity after a colonial court had denied it", "Describe in outline the contemporary revival of interest in endowments"] }
+  - n: 10
+    title: { en: "Modern Islamic economics as a movement of ideas", ar: "الاقتصاد الإسلامي الحديث: حركة فكرية" }
+    summary: { en: "The phrase Islamic economics is modern. It arose in the last decades of colonial rule among writers who sought an order that was neither capitalist nor socialist, and it became an academic field with the Mecca conference of 1976. You read the plan of Muhammad Baqir al-Sadr's Iqtisaduna, the work of a Twelver Shi'i jurist read well beyond his own community, and the programmes of Muhammad Nejatullah Siddiqi and M. Umer Chapra. You then study the critics, who ask whether the field has produced a distinct economics or a moral commentary on an existing one." }
+    outcomes: [ECO401.O2, ECO401.O6, ECO401.O7]
+    practice_minutes: 80
+    practice: { en: "Place ten events and publications of the movement on a timeline; summarise al-Sadr's distinction between an economic doctrine and economic science; state the central claims of Siddiqi and Chapra in a sentence each; set two of the critics' objections beside the replies made to them." }
+    primary_source: { en: "Muhammad Baqir al-Sadr, Iqtisaduna, the introduction and the section distinguishing economic doctrine from economic science: read in Arabic with support, his plan outlined and the distinction explained with his own examples." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Origins: from late colonial debates to Mecca in 1976", ar: "النشأة: من أواخر عهد الاستعمار إلى مؤتمر مكة سنة ١٩٧٦" }, objectives: ["Describe, following Charles Tripp's history, the setting in which Muslim writers began to speak of an Islamic economic order", "Date the first international conference on Islamic economics and name the institutions that followed", "Explain why the debate centred on interest, property and social justice"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Sadr's Iqtisaduna", ar: "محمد باقر الصدر وكتاب اقتصادنا" }, objectives: ["Outline the plan of the book: the critiques of Marxism and of capitalism, then the Islamic doctrine", "Explain al-Sadr's distinction between economic doctrine and economic science", "Identify the author as a Twelver Shi'i jurist and describe the book's reception among Sunni readers"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The academic field: Siddiqi and Chapra", ar: "الحقل الأكاديمي: صديقي وشابرا" }, objectives: ["Summarise Siddiqi's proposal for banking on the basis of profit-sharing", "Summarise Chapra's argument that economic policy should serve the purposes of the law", "Describe the journals, institutes and university departments through which the field grew"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The critics: is it an economics?", ar: "النقّاد: هل هو علم اقتصاد؟" }, objectives: ["Summarise Timur Kuran's criticism of the field's claims and methods", "Summarise the internal criticism that practice has drifted from the founding ideals, as Mahmoud El-Gamal and Siddiqi himself have stated it", "Distinguish criticism of the ideas from criticism of the industry"] }
+  - n: 11
+    title: { en: "Modern Islamic finance as a subject of study", ar: "التمويل الإسلامي الحديث موضوعًا للدراسة" }
+    summary: { en: "Since the 1960s and 1970s banks and funds have been founded to operate without interest. You study them as a historian and an observer: the timeline from the savings experiment at Mit Ghamr in 1963 to the Islamic Development Bank and Dubai Islamic Bank in 1975 and the standard-setting bodies that followed; the contract forms that dominate their balance sheets; their governance by boards of scholars; and the debate over form and substance. You compare the evidence offered by advocates and critics. ETH401 mapped the juristic debates; nothing here recommends any institution or product." }
+    outcomes: [ECO401.O1, ECO401.O6, ECO401.O7]
+    practice_minutes: 80
+    practice: { en: "Place twelve institutions and events on a timeline; from a simplified, fictional bank balance sheet identify the contract behind each line; summarise one advocate's and one critic's argument with the evidence each uses; rewrite four promotional sentences about Islamic finance as neutral descriptions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "A timeline: from Mit Ghamr to the standard-setters", ar: "خط زمني: من ميت غمر إلى هيئات المعايير" }, objectives: ["Date the Mit Ghamr savings bank, the Islamic Development Bank and Dubai Islamic Bank", "Describe the founding and role of the accounting and auditing organisation in Bahrain and of the Islamic Financial Services Board in Kuala Lumpur", "Describe the attempts in some countries to convert a whole banking system"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "What the institutions do: the dominant contracts", ar: "ماذا تفعل المؤسسات فعلًا: الصيغ الغالبة" }, objectives: ["Describe, from FIQ301, cost-plus sale, lease, profit-sharing and the investment certificate known as sukuk", "Explain why studies find sale-based and lease-based finance far more common than profit-sharing", "Read a simplified balance sheet and name the contract behind each line"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Governance: boards of scholars and standards", ar: "الحوكمة: الهيئات الشرعية والمعايير" }, objectives: ["Describe what a board of scholars does in a financial institution", "Explain why boards in different countries reach different conclusions and how published standards try to reduce this", "Summarise the 2008 statement on sukuk by the board of the Bahrain standards body as a case of the industry correcting itself"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Form and substance: reading the critics and the evidence", ar: "الشكل والمضمون: قراءة النقد والدليل" }, objectives: ["Summarise El-Gamal's argument that much of the industry reproduces conventional products in approved forms", "Summarise what one comparative empirical study, by Beck, Demirgüç-Kunt and Merrouche, finds and does not find", "State why describing these findings is not advice to use or avoid any product"] }
+  - n: 12
+    title: { en: "The historical institution analysis and cumulative review", ar: "تحليل مؤسسة تاريخية والمراجعة الشاملة" }
+    summary: { en: "You choose one institution, historical or modern, and write its analysis with the template of module 1: what it was for, how it was funded and governed, what the sources show it did, and what scholars dispute about it. A review session checks every claim against its evidence and removes anything that reads as advice. A cumulative review then returns to every module, from the treasury to the bank." }
+    outcomes: [ECO401.O1, ECO401.O7, ECO401.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: identify authors, works and institutions; explain a passage of a classical writer; read the clauses of an unseen deed; separate prescription, practice and interpretation in a sample text; and evaluate one claim for evidence and anachronism." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Choosing the institution and gathering its sources", ar: "اختيار المؤسسة وجمع مصادرها" }, objectives: ["Choose an institution for which at least one primary source and two scholarly studies are available to you", "Fill in the template with a source for each entry", "List what the sources cannot tell you"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Writing the analysis", ar: "كتابة التحليل" }, objectives: ["Describe the institution's purpose, assets, governance and flows from the sources", "Set prescription beside recorded practice at two points or more", "Present one scholarly disagreement about the institution with the evidence on each side"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: claims against evidence", ar: "مختبر المراجعة: الدعاوى وأدلتها" }, objectives: ["Check every factual claim against its source and mark the unsupported ones", "Remove or rewrite any sentence that recommends or warns against a product or investment", "Test each generalisation for anachronism and revise"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the authors, works and institutions of each module without notes", "Explain the difference between prescription, practice and interpretation with an example from each part of the course", "Name the later courses that build on this one and what each adds"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Abu Yusuf (d. 182/798), Kitab al-Kharaj. English: A. Ben Shemesh, Taxation in Islam, vol. 3 (Leiden: Brill, 1969).", note: { en: "The chief judge's counsel to the caliph on revenue and justice. Read in module 2; the Arabic is given on the site." } }
+  - { id: r2, kind: primary, access: library, cite: "Abu 'Ubayd al-Qasim b. Sallam (d. 224/838), Kitab al-Amwal. English: The Book of Revenue, trans. Imran Ahsan Khan Nyazee (Reading: Garnet, 2002).", note: { en: "The fullest early collection of reports on public revenue. Used in module 2." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Muhammad b. al-Hasan al-Shaybani (d. 189/805), Kitab al-Kasb; al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, Kitab adab al-kasb wa-l-ma'ash.", note: { en: "Two classical treatments of earning and trade, read in module 3." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Mawardi (d. 450/1058), al-Ahkam al-sultaniyya. English: The Ordinances of Government, trans. Wafaa H. Wahba (Reading: Garnet, 1996).", note: { en: "The chapters on revenue and on the office of hisba are used in modules 2 and 6." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Shayzari (d. c. 589/1193), Nihayat al-rutba fi talab al-hisba. English: The Book of the Islamic Market Inspector, trans. R. P. Buckley (Oxford University Press, 1999).", note: { en: "A working manual for the market inspector, trade by trade. Read in module 6." } }
+  - { id: r6, kind: primary, access: library, cite: "Ibn Taymiyya (d. 728/1328), al-Hisba fi al-Islam. English: Public Duties in Islam: The Institution of the Hisba, trans. Muhtar Holland (Leicester: Islamic Foundation, 1982).", note: { en: "On the duties of authority in the market and on the fair price. Used in modules 3 and 6." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah: An Introduction to History, trans. Franz Rosenthal, 3 vols (Princeton University Press, 1958; second edition 1967).", note: { en: "The sections on taxation, labour, profit and prices are read in module 7. Known from HIS301 and SOC301." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Maqrizi (d. 845/1442), Ighathat al-umma bi-kashf al-ghumma. English: Adel Allouche, Mamluk Economics: A Study and Translation of al-Maqrizi's Ighathah (University of Utah Press, 1994).", note: { en: "A contemporary's diagnosis of famine and monetary disorder in Egypt. Read in module 5." } }
+  - { id: r9, kind: primary, access: onsite, cite: "al-Khassaf (d. 261/874), Ahkam al-awqaf.", note: { en: "The foundational Hanafi work on the law of endowments, in question and answer. Extracts are read in module 8." } }
+  - { id: r10, kind: primary, access: library, cite: "Muhammad Baqir al-Sadr (d. 1980), Iqtisaduna (first published 1961); Muhammad Nejatullah Siddiqi, Banking without Interest (Leicester: Islamic Foundation, 1983); M. Umer Chapra, Islam and the Economic Challenge (Leicester: Islamic Foundation, 1992).", note: { en: "Three founding texts of modern Islamic economics, read in module 10 as primary sources for the movement. al-Sadr was a Twelver Shi'i jurist; the other two authors are Sunni economists." } }
+  - { id: r11, kind: secondary, access: library, cite: "Amy Singer, Constructing Ottoman Beneficence: An Imperial Soup Kitchen in Jerusalem (State University of New York Press, 2002); Amy Singer, Charity in Islamic Societies (Cambridge University Press, 2008).", note: { en: "The case study of module 1 and a general history of charity and endowment used in modules 8 and 9." } }
+  - { id: r12, kind: secondary, access: library, cite: "Abraham L. Udovitch, Partnership and Profit in Medieval Islam (Princeton University Press, 1970); S. D. Goitein, A Mediterranean Society, vol. 1: Economic Foundations (University of California Press, 1967).", note: { en: "The legal and the documentary study of medieval commerce, read together in module 4." } }
+  - { id: r13, kind: secondary, access: library, cite: "Jon E. Mandaville, 'Usurious Piety: The Cash Waqf Controversy in the Ottoman Empire', International Journal of Middle East Studies 10 (1979).", note: { en: "The standard article on the cash endowment debate of module 8." } }
+  - { id: r14, kind: secondary, access: library, cite: "Murat Çizakça, A History of Philanthropic Foundations: The Islamic World from the Seventh Century to the Present (Istanbul: Boğaziçi University Press, 2000).", note: { en: "A history of the endowment that stresses its adaptability and its modern revival. Modules 8 and 9." } }
+  - { id: r15, kind: secondary, access: library, cite: "Timur Kuran, The Long Divergence: How Islamic Law Held Back the Middle East (Princeton University Press, 2011).", note: { en: "The thesis debated in module 9. Read it as an argument with evidence to be weighed, beside its critics." } }
+  - { id: r16, kind: secondary, access: library, cite: "Kristen Stilt, Islamic Law in Action: Authority, Discretion, and Everyday Experiences in Mamluk Egypt (Oxford University Press, 2011).", note: { en: "A study of market inspectors at work from the chronicles. Module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "S. M. Ghazanfar (ed.), Medieval Islamic Economic Thought: Filling the 'Great Gap' in European Economics (London: RoutledgeCurzon, 2003).", note: { en: "Essays arguing against Schumpeter's gap. Used in module 7, with attention to where the case is strong and where it overreaches." } }
+  - { id: r18, kind: secondary, access: library, cite: "Charles Tripp, Islam and the Moral Economy: The Challenge of Capitalism (Cambridge University Press, 2006).", note: { en: "An intellectual history of modern Muslim responses to capitalism. The companion to module 10." } }
+  - { id: r19, kind: secondary, access: library, cite: "Mahmoud A. El-Gamal, Islamic Finance: Law, Economics, and Practice (Cambridge University Press, 2006).", note: { en: "An economist's analysis and criticism of the industry's contracts. Modules 10 and 11; also used in ETH401." } }
+  - { id: r20, kind: secondary, access: library, cite: "Ibrahim Warde, Islamic Finance in the Global Economy (Edinburgh University Press, 2000; second edition 2010); Frank E. Vogel and Samuel L. Hayes III, Islamic Law and Finance: Religion, Risk, and Return (The Hague: Kluwer Law International, 1998).", note: { en: "A political economist's history of the industry and a lawyer's and a financier's account of its instruments. Module 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "Thorsten Beck, Aslı Demirgüç-Kunt and Ouarda Merrouche, 'Islamic vs. Conventional Banking: Business Model, Efficiency and Stability', Journal of Banking and Finance 37 (2013).", note: { en: "An example of comparative empirical study, read in module 11 for what it measures and what it leaves open." } }
+  - { id: r22, kind: reference, access: library, cite: "Accounting and Auditing Organization for Islamic Financial Institutions, Shari'ah Standards (Manama: AAOIFI, successive editions).", note: { en: "The published standards of the Bahrain body, consulted in module 11 as documents. FIQ301 introduced them." } }
+terms:
+  - { term: "bayt al-mal", ar: "بيت المال", gloss: { en: "The public treasury and the body of rules for its income and spending." } }
+  - { term: "kharaj", ar: "الخراج", gloss: { en: "The tax on land, taken as a fixed charge or as a share of the crop." } }
+  - { term: "'ushr", ar: "العُشر", gloss: { en: "The tithe on the produce of certain lands." } }
+  - { term: "jizya", ar: "الجزية", gloss: { en: "The poll tax levied on protected non-Muslim subjects in classical law." } }
+  - { term: "fay'", ar: "الفيء", gloss: { en: "Public revenue acquired without fighting, at the disposal of the treasury." } }
+  - { term: "muqasama", ar: "المقاسمة", gloss: { en: "Assessment of the land tax as a proportion of the actual harvest." } }
+  - { term: "kasb", ar: "الكسب", gloss: { en: "Earning a living by lawful work." } }
+  - { term: "suq", ar: "السوق", gloss: { en: "The market, as a place and as an institution." } }
+  - { term: "hisba", ar: "الحسبة", gloss: { en: "The office that supervised markets and public conduct." } }
+  - { term: "muhtasib", ar: "المحتسب", gloss: { en: "The holder of that office; the market inspector." } }
+  - { term: "tas'ir", ar: "التسعير", gloss: { en: "The fixing of prices by authority." } }
+  - { term: "ihtikar", ar: "الاحتكار", gloss: { en: "Hoarding goods, especially food, to sell when prices rise." } }
+  - { term: "thaman al-mithl", ar: "ثمن المثل", gloss: { en: "The price of the like: the price that comparable goods fetch in normal conditions." } }
+  - { term: "dinar", ar: "الدينار", gloss: { en: "The gold coin of the classical Islamic world." } }
+  - { term: "dirham", ar: "الدرهم", gloss: { en: "The silver coin of the classical Islamic world." } }
+  - { term: "fulus", ar: "الفلوس", gloss: { en: "Copper coins used for small payments; singular fals." } }
+  - { term: "sarraf", ar: "الصرّاف", gloss: { en: "A money-changer, who also assayed coin and extended credit." } }
+  - { term: "suftaja", ar: "السفتجة", gloss: { en: "A written order by which money paid in one place is repaid in another." } }
+  - { term: "hawala", ar: "الحوالة", gloss: { en: "The transfer of a debt from one debtor to another." } }
+  - { term: "sakk", ar: "الصك", gloss: { en: "A written order to pay or a document of debt; plural sukuk." } }
+  - { term: "mudaraba", ar: "المضاربة", gloss: { en: "The commenda: one party gives capital, the other trades with it, and profit is shared; also called qirad." } }
+  - { term: "sharika", ar: "الشركة", gloss: { en: "Partnership in capital, in work or in credit." } }
+  - { term: "waqf", ar: "الوقف", gloss: { en: "An endowment: property set aside in perpetuity with its yield assigned to named purposes." } }
+  - { term: "waqif", ar: "الواقف", gloss: { en: "The founder of an endowment." } }
+  - { term: "waqfiyya", ar: "الوقفية", gloss: { en: "The deed that records an endowment and its conditions." } }
+  - { term: "mutawalli", ar: "المتولي", gloss: { en: "The administrator of an endowment; also called nazir." } }
+  - { term: "waqf khayri", ar: "الوقف الخيري", gloss: { en: "An endowment for a charitable or public purpose." } }
+  - { term: "waqf ahli", ar: "الوقف الأهلي", gloss: { en: "An endowment for the founder's family and descendants, with a final charitable purpose." } }
+  - { term: "istibdal", ar: "الاستبدال", gloss: { en: "The exchange of an endowed property for another." } }
+  - { term: "hikr", ar: "الحكر", gloss: { en: "A long lease of endowed land that gives the tenant lasting rights." } }
+  - { term: "waqf al-nuqud", ar: "وقف النقود", gloss: { en: "The cash endowment, whose capital was lent or invested and its return spent on the purpose." } }
+  - { term: "'imaret", ar: "العمارة", gloss: { en: "In Ottoman usage, a public kitchen supported by an endowment." } }
+  - { term: "'umran", ar: "العمران", gloss: { en: "Ibn Khaldun's term for human social life and its prosperity." } }
+  - { term: "iqtisad", ar: "الاقتصاد", gloss: { en: "Classically moderation in spending; in modern Arabic, economics." } }
+  - { term: "riba", ar: "الربا", gloss: { en: "Prohibited increase in a loan or in certain exchanges." } }
+  - { term: "murabaha", ar: "المرابحة", gloss: { en: "Sale at cost plus a disclosed mark-up; in modern banking, with deferred payment." } }
+  - { term: "ijara", ar: "الإجارة", gloss: { en: "Hire or lease of a thing or of labour." } }
+  - { term: "Shari'a board", ar: "الهيئة الشرعية", gloss: { en: "The committee of scholars that reviews the contracts of a financial institution." } }
+  - { term: "anachronism", gloss: { en: "Reading a later idea or institution back into an earlier period." } }
+  - { term: "prescriptive and descriptive sources", gloss: { en: "Texts that say what should be done, and records that show what was done." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback: terms to define, an argument to set out, a deed or letter to read, statements to sort into prescription, practice and interpretation, a claim to test against its evidence. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated." }
+  authentic:
+    title: { en: "A historical institution analysis" }
+    minutes: 300
+    brief: { en: "Choose one institution: a particular endowment, a hospital, college or kitchen supported by one, the office of market inspector in one city and period, a treasury, a form of partnership in one documented community, or one modern Islamic bank or fund studied through its published history. Write 2,000 to 2,500 words using the template of module 1. Describe the institution's purpose, its assets or revenues, its governance and the flows of income and spending, with a source for each statement. At two points or more set what was prescribed beside what the records show was done. Present one disagreement among scholars about the institution and weigh the evidence on each side. Use at least one primary source, in Arabic or in a published translation, and at least two scholarly studies. Close with a list of what the sources cannot tell you. The analysis is historical and descriptive: it must contain no recommendation for or against any product, institution or investment, and if the institution still exists, it must not judge its present soundness." }
+    rubric:
+      - { criterion: "Description from sources", levels: ["Generalities without sources", "Institution described; sources thin or statements unattributed", "Purpose, assets, governance and flows described with a source for each statement", "A precise, well-sourced description that distinguishes periods and notes change over time"] }
+      - { criterion: "Prescription, practice and interpretation", levels: ["The three run together", "Distinguished in places", "Kept apart throughout, with prescription set beside practice at two points or more", "The relation between rule and practice explained, with the limits of each kind of source stated"] }
+      - { criterion: "Comparison of evidence in a scholarly debate", levels: ["No debate presented, or one side only", "Two views reported without their evidence", "Two views presented with the evidence each uses and a reasoned weighing", "The weighing identifies what further evidence would decide the question"] }
+      - { criterion: "Historical care", levels: ["Anachronistic or promotional claims", "Mostly careful; some inflated or untested generalisations", "Claims calibrated to the evidence; no anachronism", "As before, with an explicit list of what the sources cannot show"] }
+      - { criterion: "No advice", levels: ["Recommends or warns against a product or institution", "Descriptive, with evaluative lapses about present use", "Descriptive throughout", "Descriptive throughout, with the boundary stated where a reader might expect advice"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of authors, works, offices and institutions and explanation of a passage from a classical writer; the reading of unseen clauses from an endowment deed or a market manual, with prescription separated from practice; and the evaluation of one claim about Islamic economic history or modern finance for its evidence and for anachronism. It is not timed and can be retaken after review with different material." }
+    blueprint:
+      - { outcome: ECO401.O1, weight: 20, demand: analyze }
+      - { outcome: ECO401.O2, weight: 10, demand: remember }
+      - { outcome: ECO401.O3, weight: 15, demand: understand }
+      - { outcome: ECO401.O4, weight: 15, demand: apply }
+      - { outcome: ECO401.O5, weight: 15, demand: analyze }
+      - { outcome: ECO401.O6, weight: 10, demand: understand }
+      - { outcome: ECO401.O7, weight: 10, demand: evaluate }
+      - { outcome: ECO401.O8, weight: 5, demand: create }
+labs: [historical-economics, evidence-inspector, source-comparison, timeline-atlas, review-studio]
+scope_notes:
+  en: >-
+    This course is historical and descriptive. It gives no investment, financial, tax or legal advice, recommends
+    no bank, fund or product, and does not judge whether any existing institution is sound or compliant. It does
+    not teach the rules of contracts, which belong to FIQ301, and gives no ruling on any transaction; the juristic
+    debates on interest, insurance and home finance are mapped in ETH401. It does not teach economics as a
+    discipline, nor accounting or finance as professional skills. Reading endowment deeds as documents in full is
+    the work of CSP511, and economic institutions are studied further in ESP511. Claims that medieval writers
+    anticipated modern theories are tested here, not assumed.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

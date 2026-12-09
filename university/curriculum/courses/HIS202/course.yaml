@@ -1,0 +1,279 @@
+id: HIS202
+kind: core
+title:
+  en: "Islamic history II: medieval societies and exchanges"
+  ar: "التاريخ الإسلامي ٢: المجتمعات في العصر الوسيط وشبكات التبادل"
+short:
+  en: The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.
+  ar: من القرن الخامس إلى القرن التاسع للهجرة، من إشبيلية إلى سمطرة ومن كلوة إلى سمرقند، وطرق التجارة والعلم التي ربطت الأقاليم.
+domain: history
+domains: [history]
+year: 2
+semester: 4
+hours: 80
+requires: [HIS201]
+concurrent: []
+description:
+  en: >-
+    HIS201 ended about 390/1000 with one caliphate become several states. In the five centuries that follow
+    there is no single centre to narrate from, so this course teaches two things together: the histories of the
+    regions and the connections between them. You study the Seljuks and the institutions they fostered, the
+    Crusades as Muslim writers saw them, the Maghrib and al-Andalus under the Almoravids and Almohads, the Mongol
+    conquests and the conversion of the Mongol states, the Mamluk sultanate, the sultanate of Delhi, Ghana and
+    Mali, and the ports of the Indian Ocean from Kilwa to Sumatra. Two modules then follow the networks
+    themselves: scholars travelling for knowledge, colleges, endowments and the pilgrimage; and merchants, routes,
+    goods, contracts and coin. Throughout you read the sources of the period in translation, among them
+    chronicles, travel accounts, merchants' letters and geographers' reports, and you ask of each what it can and
+    cannot show. You finish by writing the history of one network with every link tied to evidence.
+why:
+  en: >-
+    HIS301 traces the movement of ideas and assumes this map of states, cities and routes. SCI301, ART301 and
+    SOC301 all name this course as a prerequisite, and the scholars read in every other strand of the programme,
+    from al-Ghazali to Ibn Hajar, lived in the world it describes.
+outcomes:
+  - { id: HIS202.O1, level: analyze, text: { en: "Analyse how regional histories from the Maghrib to the Indian Ocean were connected between the eleventh and the fifteenth century, by tracing a network of trade or of learning through named places, persons and sources." } }
+  - { id: HIS202.O2, level: remember, text: { en: "Recall the principal dynasties, events, cities and dates of the period, giving dates in both the Hijri and the Common Era calendars." } }
+  - { id: HIS202.O3, level: understand, text: { en: "Explain the political history of the central lands in outline: the Seljuks, the Crusades and the response to them, the Mongol conquests and the Mamluk sultanate." } }
+  - { id: HIS202.O4, level: understand, text: { en: "Describe in outline the histories of the Maghrib and al-Andalus, West Africa, South Asia and the Indian Ocean rim in this period." } }
+  - { id: HIS202.O5, level: understand, text: { en: "Explain the institutions that carried learning and exchange: the college, the endowment, the Sufi lodge, the licence to transmit, the pilgrimage caravan, the merchants' inn and the commercial partnership." } }
+  - { id: HIS202.O6, level: apply, text: { en: "Read a primary source of the period in translation for what it can and cannot show, and place it on a map and a timeline." } }
+  - { id: HIS202.O7, level: analyze, text: { en: "Compare two accounts of one event and explain their differences from each author's position, purpose and distance from the event." } }
+  - { id: HIS202.O8, level: evaluate, text: { en: "Judge whether a general claim about the period is supported by the evidence cited for it, and state what that evidence does not show." } }
+  - { id: HIS202.O9, level: create, text: { en: "Write a narrative of one network in which every link is tied to a cited source and the limits of the evidence are stated." } }
+modules:
+  - n: 1
+    title: { en: "The world about 390/1000, and how we know it", ar: "العالم الإسلامي نحو سنة ٣٩٠ للهجرة ومصادر تاريخه" }
+    summary: { en: "At the opening of the period an Abbasid caliph reigns in Baghdad under Buyid control, a Fatimid caliph rules from Cairo, the caliphate of Cordoba is about to collapse, and Turkish dynasties are rising in the east. No single chronicle covers all of this. You learn the kinds of source the course will use: chronicles, biographical dictionaries, geographies, travel accounts, letters and documents, coins and buildings. You learn what each kind is good for, and you set up the map and timeline on which everything later will be placed." }
+    outcomes: [HIS202.O6, HIS202.O2, HIS202.O1]
+    practice_minutes: 80
+    practice: { en: "Label a map of the year 390/1000 with ten states and fifteen cities; sort twenty described sources into kinds and say what each kind can and cannot show; convert twelve dates between the two calendars; list the trade goods al-Muqaddasi assigns to five regions and draw the links they imply." }
+    primary_source: { en: "Passages from Ahsan al-taqasim of al-Muqaddasi on the products and trade of several regions, written a few years before the period opens, in translation with key terms in Arabic: you list each region's goods and mark on a map where they were carried." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The map about 390/1000", ar: "الخريطة نحو سنة ٣٩٠ للهجرة" }, objectives: ["Name the three caliphates of the time and their capitals", "Place the Buyids, Ghaznavids and Qarakhanids on a map", "Recall from HIS201 how one caliphate had become several states"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kinds of source for these centuries", ar: "أنواع المصادر لهذه القرون" }, objectives: ["List seven kinds of source and one example of each", "State one strength and one limit of a court chronicle, a travel account and a merchant's letter", "Explain why documents survive so unevenly from region to region"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reading a travel account with care", ar: "قراءة كتب الرحلات بتبصّر" }, objectives: ["Describe how the travels of Ibn Battuta were dictated and written up by Ibn Juzayy", "List three checks to apply to a traveller's report: eyewitness or hearsay, purpose, and borrowing from earlier books", "Apply the checks to a supplied passage"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "A base map and timeline for five centuries", ar: "خريطة أساس وخط زمني لخمسة قرون" }, objectives: ["Set up a map with the main cities and routes of the period", "Set up a timeline with parallel bands for six regions", "Enter the first ten events with dates in both calendars"] }
+  - n: 2
+    title: { en: "The Seljuks and the Sunni institutions", ar: "السلاجقة والمؤسسات السنية" }
+    summary: { en: "In the eleventh century Turkish peoples from the steppe took power across the eastern lands. The Seljuks defeated the Ghaznavids in 431/1040, entered Baghdad in 447/1055 and defeated a Byzantine army at Manzikert in 463/1071. A sultan now ruled beside the caliph. Their vizier Nizam al-Mulk (d. 485/1092) founded colleges that bear his name and wrote a book of government. You study the new order, the Fatimid and Nizari Isma'ili states that opposed it, and the debate over what historians call the Sunni revival." }
+    outcomes: [HIS202.O3, HIS202.O5, HIS202.O2]
+    practice_minutes: 80
+    practice: { en: "Order twelve events from 421/1030 to 485/1092; explain the relation of sultan and caliph in one hundred words; describe the land grant and the college as institutions; summarise a chapter of Nizam al-Mulk and say whose interests it reflects; set out both sides of the debate on the Sunni revival." }
+    primary_source: { en: "Two chapters of the Siyasatnama of Nizam al-Mulk on holders of land grants and on judges, in English translation: you list what the vizier advises, what problems his advice implies, and what a book of advice cannot tell us about practice." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ghaznavids and Seljuks: the Turks in power", ar: "الغزنويون والسلاجقة: الأتراك في الحكم" }, objectives: ["Describe the rule of Mahmud of Ghazna and his campaigns in outline", "Give the dates and significance of Dandanqan, the entry into Baghdad and Manzikert", "Explain how the titles of sultan and caliph divided authority"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Nizam al-Mulk, the land grant and the college", ar: "نظام الملك والإقطاع والمدرسة" }, objectives: ["Describe the career of Nizam al-Mulk and the manner of his death", "Define the land grant and explain what it paid for", "Describe the Nizamiyya of Baghdad, opened in 459/1067, and how an endowment sustained it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Fatimids and the Nizaris, accurately described", ar: "الفاطميون والنزارية بوصف دقيق" }, objectives: ["Describe the Fatimid state and its mission in the eleventh century", "Explain the split of 487/1094 and the Nizari state centred on Alamut", "Distinguish what the sources of their opponents say about the Nizaris from what modern studies of Isma'ili texts show"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "A Sunni revival? The thesis and its critics", ar: "إحياء سني؟ الفرضية ونقدها" }, objectives: ["State the thesis that Seljuk rule brought a planned Sunni revival", "Report the objection that colleges were private endowments and not a state programme, with its author", "State what evidence would support each view"] }
+  - n: 3
+    title: { en: "The Crusades in Muslim sources", ar: "الحروب الصليبية في المصادر الإسلامية" }
+    summary: { en: "In 492/1099 an army from western Europe took Jerusalem, and for nearly two centuries Frankish states held parts of the Syrian coast. Muslim writers recorded the shock, the slow response under Zangi, Nur al-Din and Salah al-Din, the recovery of Jerusalem in 583/1187 and the end at Acre in 690/1291. They also recorded ordinary dealings with the Franks in trade, travel and diplomacy. You read Usama ibn Munqidh and Ibn Jubayr, and you compare two accounts of one event." }
+    outcomes: [HIS202.O3, HIS202.O7, HIS202.O6]
+    practice_minutes: 80
+    practice: { en: "Order twelve events from 492/1099 to 690/1291; map the Frankish states and their Muslim neighbours in 540/1145; extract from Usama and Ibn Jubayr five observations of daily contact and say what each shows; compare two accounts of the surrender of Jerusalem in 583/1187 in a table." }
+    primary_source: { en: "Selections from the Kitab al-I'tibar of Usama ibn Munqidh and from the Rihla of Ibn Jubayr on dealings between Muslims and Franks in Syria, in English translation: you separate what each author saw from what he was told, and note his purpose in telling it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "492/1099: the First Crusade and a divided Syria", ar: "سنة ٤٩٢ للهجرة: الحملة الأولى والشام المنقسم" }, objectives: ["Describe the political division of Syria on the eve of the First Crusade", "State what Muslim chroniclers record of the fall of Jerusalem", "Name the four Frankish states and place them on a map"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Zangi, Nur al-Din, Salah al-Din and after", ar: "زنكي ونور الدين وصلاح الدين ومن بعدهم" }, objectives: ["Give the dates of the fall of Edessa, the battle of Hattin and the fall of Acre", "Describe how Nur al-Din and Salah al-Din joined Syria and Egypt", "Describe the Ayyubid states after 589/1193 in outline"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Living side by side: Usama and Ibn Jubayr", ar: "التعايش والتعامل: أسامة بن منقذ وابن جبير" }, objectives: ["Summarise three episodes Usama tells about the Franks and the point he draws from each", "Report what Ibn Jubayr observes of caravans and of villagers under Frankish rule", "Explain why anecdotes are evidence of attitudes more than of typical events"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "One event, two accounts", ar: "حدث واحد وروايتان" }, objectives: ["Tabulate what two accounts of the surrender of Jerusalem in 583/1187 report", "Explain the differences from each author's position and audience", "State what both accounts agree on"] }
+  - n: 4
+    title: { en: "The Maghrib and al-Andalus", ar: "المغرب والأندلس: من ملوك الطوائف إلى بني نصر" }
+    summary: { en: "When the caliphate of Cordoba was abolished in 422/1031, al-Andalus broke into small kingdoms that were wealthy, cultured and weak before the Christian north. Two movements from the Maghrib crossed the strait in turn: the Almoravids from the Saharan Sanhaja and the Almohads from the Atlas, each joining Morocco and al-Andalus in one state. After the Almohads came the Marinids, Zayyanids and Hafsids in the Maghrib and the Nasrids in Granada until 897/1492. You follow the two shores as one connected history." }
+    outcomes: [HIS202.O4, HIS202.O2, HIS202.O1]
+    practice_minutes: 80
+    practice: { en: "Order twelve events from 422/1031 to 897/1492; map the Almoravid and Almohad states at their greatest extent; compare the origins and the teaching of the two movements in a table; trace the moves of three people between al-Andalus, the Maghrib and the East and say what carried each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Taifa kingdoms", ar: "ملوك الطوائف" }, objectives: ["Explain how the Taifa kingdoms arose after 422/1031", "Describe their courts and their payments of tribute to Christian kings", "Give the date and significance of the fall of Toledo"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Almoravids and Almohads", ar: "المرابطون والموحدون" }, objectives: ["Describe the origin of the Almoravids and their intervention in al-Andalus in 479/1086", "Describe the teaching of Ibn Tumart and the state founded by 'Abd al-Mu'min", "Give the date and consequence of the battle of 609/1212"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Marinids, Zayyanids, Hafsids and Nasrids", ar: "المرينيون والزيانيون والحفصيون وبنو نصر" }, objectives: ["Name the four successor dynasties with their capitals", "Give the dates of the loss of Cordoba and Seville and of the end of Granada", "Describe the Marinid colleges of Fez as part of a wider pattern"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Across the strait and across the desert", ar: "عبر المضيق وعبر الصحراء" }, objectives: ["Trace the career of Ibn Khaldun between Tunis, Fez, Granada and Cairo", "Explain the role of Sijilmasa in the gold trade", "Describe the movement of Andalusi scholars and craftsmen to the Maghrib and the East"] }
+  - n: 5
+    title: { en: "The Mongols", ar: "المغول: من الغزو إلى اعتناق الإسلام" }
+    summary: { en: "Between 616/1219 and 658/1260 Mongol armies destroyed the Khwarazmian state, sacked the great cities of Khurasan, ended the Abbasid caliphate of Baghdad in 656/1258 and were stopped in Palestine at 'Ayn Jalut. Within two generations the Mongol rulers of Iran, the Golden Horde and Central Asia had become Muslim, and their courts sponsored historians, astronomers and builders. You study the conquest from sources on both sides, the Mongol states, and the long argument over what the conquests destroyed and what they connected." }
+    outcomes: [HIS202.O3, HIS202.O7, HIS202.O8, HIS202.O2]
+    practice_minutes: 80
+    practice: { en: "Order twelve events from 616/1219 to 807/1405; map the four Mongol states about 700/1300; compare Ibn al-Athir and Juvayni on the invasion of Khurasan in a table and explain the difference of tone; assess three general claims about the Mongol impact against supplied evidence." }
+    primary_source: { en: "The passage of al-Kamil of Ibn al-Athir under the year 617 on the coming of the Mongols, set beside a passage of Juvayni, who served them, on the same campaign, both in English translation: you compare what each reports, how each explains it, and for whom each writes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The invasion of Khwarazm and Khurasan", ar: "اجتياح خوارزم وخراسان" }, objectives: ["Describe the Khwarazmian state and the incident that brought the Mongol attack", "Name four cities taken between 616/1219 and 618/1221", "Summarise how Ibn al-Athir introduces the event and why he says he hesitated to write of it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Baghdad 656/1258 and 'Ayn Jalut 658/1260", ar: "بغداد ٦٥٦ وعين جالوت ٦٥٨" }, objectives: ["Describe the campaign of Hulegu against Alamut and Baghdad", "State what the sources report of the fall of Baghdad and where their figures differ", "Explain the significance of 'Ayn Jalut for Egypt and Syria"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Mongol states and their conversion", ar: "دول المغول واعتناقها الإسلام" }, objectives: ["Name the four Mongol states and their regions", "Give the date of the conversion of Ghazan and describe the work of Rashid al-Din", "Describe the conversion of the rulers of the Golden Horde in outline"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Catastrophe and connection: the plague, Timur and the debate", ar: "الكارثة والاتصال: الطاعون وتيمور والنقاش التاريخي" }, objectives: ["Describe the spread of the Black Death through the Islamic lands in 748 to 750/1347 to 1349", "Outline the campaigns of Timur and the rise of the Ottomans to 857/1453", "Weigh the claim that the Mongol conquests caused a lasting decline against the claim that they opened a connected Eurasia"] }
+  - n: 6
+    title: { en: "The Mamluk sultanate", ar: "دولة المماليك" }
+    summary: { en: "From 648/1250 Egypt and Syria were ruled by men who had been bought as boys on the steppe or in the Caucasus, trained as soldiers, freed and promoted. The Mamluks stopped the Mongols, ended the Frankish states, installed an Abbasid caliph in Cairo and made that city the chief centre of Arabic learning. Their wealth rested on the land and on the spice trade passing through the Red Sea. You study the system, Cairo's colleges and endowments, the economy and its crises, and read al-Maqrizi on his own city." }
+    outcomes: [HIS202.O3, HIS202.O5, HIS202.O6]
+    practice_minutes: 80
+    practice: { en: "Explain the mamluk system in one hundred words; order ten events from 648/1250 to 923/1517; list eight scholars who worked in Mamluk Cairo or Damascus with their fields; read an abstract of an endowment deed and list who benefits and how it is funded; summarise al-Maqrizi's description of one market." }
+    primary_source: { en: "A passage of the Khitat of al-Maqrizi describing a market and a college of Cairo and what had become of them in his day, in translation with key terms in Arabic: you list what he describes, his sources of information and his explanation of decline." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Soldiers who became sultans", ar: "جند صاروا سلاطين" }, objectives: ["Describe how a mamluk was acquired, trained and freed", "Describe the transition from Ayyubid to Mamluk rule in 648/1250", "Describe the reign of Baybars and the installing of an Abbasid caliph in Cairo in 659/1261"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Cairo as a city of learning", ar: "القاهرة مدينةً للعلم" }, objectives: ["Explain how sultans and emirs founded colleges and lodges by endowment", "Name six scholars of the Mamluk period with their fields", "Describe the appointment of four chief judges in 663/1265, which FIQ202 also treats"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Land, spices and crisis", ar: "الأرض والتوابل والأزمات" }, objectives: ["Describe the Karimi merchants and the route from Aden to Alexandria", "Describe the effects of the Black Death on Egypt as historians reconstruct them", "Summarise al-Maqrizi's account of famine and coinage and note his own position as a former market inspector"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Al-Maqrizi on his city", ar: "المقريزي يصف مدينته" }, objectives: ["Describe what kind of book the Khitat is", "Extract from a passage the facts about one market and one college", "Distinguish what he saw from what he copied from earlier writers"] }
+  - n: 7
+    title: { en: "The sultanate of Delhi and the eastern lands", ar: "سلطنة دهلي وبلاد المشرق" }
+    summary: { en: "At the end of the sixth century of the Hijra, armies from Ghur in Afghanistan took the plain of the Ganges, and in 602/1206 a sultanate was established at Delhi that lasted three centuries. Its rulers held off the Mongols, received scholars fleeing from them, and governed a population that was mostly not Muslim. Persian was its language of letters, and Sufi lodges, above all of the Chishti order, became centres of religious life. You study the dynasties, the society and the sources, and Ibn Battuta's years as a judge in Delhi." }
+    outcomes: [HIS202.O4, HIS202.O5, HIS202.O2]
+    practice_minutes: 80
+    practice: { en: "Order ten events from 588/1192 to 801/1398; name the dynasties of Delhi in sequence with one ruler of each; describe a Chishti lodge and its relation to the court; extract from Ibn Battuta's account of Delhi five observations and classify each as eyewitness or hearsay; summarise two explanations historians give for conversion in Bengal." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From Ghazna and Ghur to Delhi", ar: "من غزنة والغور إلى دهلي" }, objectives: ["Describe the Ghurid conquests and the battle of 588/1192", "Describe the establishment of the sultanate in 602/1206 and the reign of Iltutmish", "Describe the reign of Raziyya and what the chronicler Juzjani says of her"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Khaljis and Tughluqs", ar: "الخلجيون والتغلقيون" }, objectives: ["Describe the defence against the Mongols and the market regulations of 'Ala' al-Din Khalji", "Describe the reign of Muhammad ibn Tughluq as Ibn Battuta and Barani present it", "Describe the sack of Delhi in 801/1398 and the rise of regional sultanates"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Lodges, poets and the Persian language", ar: "الخانقاهات والشعراء واللغة الفارسية" }, objectives: ["Name three Chishti masters with their death dates and cities", "Explain why Persian became the language of court and letters", "Describe the work of Amir Khusraw in outline"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Migration, conversion and the historians", ar: "الهجرة واعتناق الإسلام وآراء المؤرخين" }, objectives: ["Describe the flight of scholars and craftsmen from the Mongols to Delhi and Anatolia", "Report two explanations historians have offered for conversion in South Asia and the evidence for each", "Explain why court chronicles say little about most of the population"] }
+  - n: 8
+    title: { en: "West Africa: Ghana, Mali and the Saharan routes", ar: "غرب إفريقيا: غانة ومالي وطرق الصحراء" }
+    summary: { en: "Gold from the upper Niger and Senegal crossed the Sahara by camel in exchange for salt, cloth and copper, and the states that controlled its passage grew rich. Al-Bakri described Ghana in the eleventh century from the reports of travellers. Mali rose in the thirteenth; the pilgrimage of its king Mansa Musa through Cairo in 724/1324 was still talked of there years later, and Ibn Battuta visited the court of a successor. You study the trade, the states and the cities, and how historians combine Arabic texts, oral tradition and archaeology." }
+    outcomes: [HIS202.O4, HIS202.O6, HIS202.O7, HIS202.O8]
+    practice_minutes: 80
+    practice: { en: "Map the Saharan routes with eight towns and the goods carried each way; summarise al-Bakri on Ghana and say how he knew; compare al-'Umari and Ibn Battuta on Mali in a table; assess two popular claims about Mansa Musa against what the sources state." }
+    primary_source: { en: "The report of al-'Umari on the visit of Mansa Musa to Cairo, gathered from people who met him, in the English translation of the Corpus of Early Arabic Sources for West African History: you list each informant, what he reports and how far from the event he stood." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Gold, salt and the routes", ar: "الذهب والملح والطرق" }, objectives: ["Name the gold fields, the salt mines and four towns of the desert edge", "Describe how a caravan crossed the Sahara and what it carried each way", "Explain why Saharan gold mattered to the coinage of the Maghrib and Egypt"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Ghana in al-Bakri", ar: "غانة في كتاب البكري" }, objectives: ["Summarise al-Bakri's description of the king's town and the Muslim town", "Explain that al-Bakri wrote in al-Andalus from others' reports", "Report the debate over whether the Almoravids conquered Ghana"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Mali: Mansa Musa and Ibn Battuta's visit", ar: "مالي: منسا موسى وزيارة ابن بطوطة" }, objectives: ["Describe the pilgrimage of 724/1324 as al-'Umari's informants report it", "Summarise what Ibn Battuta praises and what he criticises at the court of Mali", "Describe the growth of Timbuktu as a town of trade and learning"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Arabic texts, oral tradition and archaeology", ar: "النصوص العربية والرواية الشفوية وعلم الآثار" }, objectives: ["Describe the Sunjata tradition as a source and its limits for dating", "Explain why the chronicles of Timbuktu are later sources for this period", "Give one example where archaeology has corrected or filled out a text"] }
+  - n: 9
+    title: { en: "The Indian Ocean and the East African coast", ar: "المحيط الهندي وساحل شرق إفريقيا" }
+    summary: { en: "The monsoon winds reverse with the seasons, and for centuries they carried ships between Arabia, East Africa, India and the lands beyond on a yearly rhythm. No empire ruled this sea. Port cities such as Aden, Hormuz, Calicut, Kilwa and Malacca lived by it, and Muslim merchants and scholars settled along its shores. By the end of the period there were Muslim rulers in Sumatra and Malacca and old Muslim communities in the ports of China. You study the system, the Swahili towns and the spread of Islam by sea." }
+    outcomes: [HIS202.O4, HIS202.O1, HIS202.O6]
+    practice_minutes: 80
+    practice: { en: "Draw the monsoon routes with sailing seasons and twelve ports; describe Kilwa from Ibn Battuta and from its standing remains; list the goods of five ports and the links between them; read two merchants' letters from the India trade and extract routes, goods, prices and risks." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The monsoon and its ports", ar: "الرياح الموسمية وموانئها" }, objectives: ["Explain how the monsoon set the calendar of sailing", "Name the chief ports of the Red Sea, the Gulf, western India and the straits of Malacca", "Explain why goods changed ships at intermediate ports"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Swahili coast: Kilwa and its neighbours", ar: "الساحل السواحلي: كلوة وجاراتها" }, objectives: ["Name five towns of the coast and place them on a map", "Summarise Ibn Battuta's account of Mogadishu and Kilwa", "Describe what buildings and coins add to the written record"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Islam along the sea routes: Malabar, the Maldives, Sumatra and China", ar: "الإسلام على طرق البحر: مليبار وجزر المالديف وسمطرة والصين" }, objectives: ["Describe the Muslim merchant communities of Malabar and Ibn Battuta's service as a judge in the Maldives", "Give the evidence for a Muslim ruler in northern Sumatra by 696/1297", "Describe the Muslim communities of the Chinese ports and the voyages of Zheng He in outline"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Reading a merchant's letter", ar: "قراءة رسالة تاجر" }, objectives: ["Extract routes, goods, quantities and prices from a letter of the India trade", "Identify the partners and the kind of agreement between them", "State what a single letter cannot tell us about the trade as a whole"] }
+  - n: 10
+    title: { en: "Networks of learning", ar: "شبكات العلم: الرحلة والإجازة والمدرسة والحج" }
+    summary: { en: "A scholar of this period expected to travel. He collected licences from teachers in many cities, was lodged and paid by endowed colleges, and might hold a judgeship far from home, as Ibn Battuta did in Delhi and the Maldives. Sufi orders linked lodges across continents, and the yearly pilgrimage brought scholars from every region to Makka. You study these institutions as a system and chart one scholar's journeys. What was taught and argued in the colleges is the subject of HIS301." }
+    outcomes: [HIS202.O5, HIS202.O1, HIS202.O6]
+    practice_minutes: 80
+    practice: { en: "Define six institutions of learning and say how each was funded; map the spread of the college from Khurasan to the Maghrib with dates; chart the journeys of Ibn Khaldun from his autobiography with the post he held in each city; extract a network of teachers from one entry of a biographical dictionary." }
+    primary_source: { en: "Passages of the autobiography of Ibn Khaldun on his studies in Tunis, his posts in Fez and Granada, his move to Cairo and his meeting with Timur outside Damascus in 803/1401, in translation: you chart each move and what made it possible." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Travel for knowledge and the licence to transmit", ar: "الرحلة في طلب العلم والإجازة" }, objectives: ["Explain why scholars travelled to hear texts from their transmitters", "Define the licence to transmit and what it recorded", "Explain how biographical dictionaries record teachers and students, as HAD202 also teaches"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "College, endowment and lodge", ar: "المدرسة والوقف والخانقاه" }, objectives: ["Describe how an endowment paid teachers and students", "Trace the spread of the college from Khurasan to Iraq, Syria, Egypt, Anatolia and the Maghrib", "Describe four Sufi orders of the period and the regions each linked"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The pilgrimage as a meeting of regions", ar: "الحج ملتقى الأقاليم" }, objectives: ["Name the main caravan routes to Makka and where each assembled", "Explain who the sojourners in Makka were and why scholars sought them out", "Give two examples of ideas or books carried home from the pilgrimage"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "One scholar's journeys charted", ar: "رحلات عالم واحد في مخطط" }, objectives: ["Chart the cities, teachers and posts of one scholar from a primary source", "Mark which institution supported him at each stage", "State what the chart shows about how the regions were connected"] }
+  - n: 11
+    title: { en: "Networks of trade", ar: "شبكات التجارة: الطرق والسلع والعقود والنقود" }
+    summary: { en: "Pepper from Malabar, gold from the Niger, silk from China, paper, sugar, textiles, horses and enslaved people moved along routes that met in the cities of the Islamic lands. Merchants pooled capital in partnerships, sent credit by letter, stored goods in inns and paid dues to market inspectors and customs officers. You study the routes, the instruments as merchants used them, and the communities of traders, and you test the claim that these routes formed a single system. The law of these contracts is studied in FIQ301." }
+    outcomes: [HIS202.O1, HIS202.O5, HIS202.O8]
+    practice_minutes: 80
+    practice: { en: "Trace three commodities from source to market with every change of carrier; explain the partnership and the letter of credit as merchants used them from two documents; work a small exercise on prices and customs dues from supplied historical figures; assess the claim of a single world system against two critics." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Routes and goods", ar: "الطرق والسلع" }, objectives: ["Name the three great route systems and the goods typical of each", "Trace one commodity from source to final market", "Acknowledge the trade in enslaved people and name the routes by which it ran"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Partnerships, credit, inns and inspectors", ar: "الشركات والائتمان والفنادق والحسبة" }, objectives: ["Describe the investment partnership as merchants' letters show it in use", "Describe the letter of credit and why it reduced risk", "Describe the merchants' inn and the office of the market inspector"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Communities of merchants", ar: "جماعات التجار" }, objectives: ["Describe the traders of the Cairo Geniza and what their letters preserve", "Describe the Karimi merchants and the Italian traders at Alexandria", "Explain how trust was maintained over long distances"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "One system? A thesis and its critics", ar: "نظام واحد؟ فرضية ونقدها" }, objectives: ["State the thesis of a linked world system in the century before 751/1350", "Report two criticisms of it", "Use a short table of historical prices or dues to test one claim about the trade"] }
+  - n: 12
+    title: { en: "Writing a network narrative: integration and review", ar: "كتابة سردية موثّقة لشبكة: تطبيق جامع ومراجعة" }
+    summary: { en: "A network narrative tells how one thing moved: a commodity, a book, an institution or a person. It names the places it passed through, shows the evidence for each link and says where the evidence runs out. This is the assignment. The module teaches its design, works one narrative with guidance, trains you to audit your own claims, and reviews the dynasties, dates, institutions and sources of the whole course." }
+    outcomes: [HIS202.O9, HIS202.O1, HIS202.O8, HIS202.O2]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: dynasties and dates by region, institutions, sources by kind; then a complete practice narrative of six hundred words on a network not offered for the assignment, with an evidence table, checked against a worked example." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a network narrative is", ar: "ما السردية الشبكية" }, objectives: ["Define the places and the links of a network and the evidence for a link", "Choose a network small enough to document", "Plan an evidence table before writing"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A guided narrative", ar: "سردية بإرشاد" }, objectives: ["Build an evidence table for a network of six places from supplied sources", "Draft a narrative in which each link cites its source", "Give every date in both calendars"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Auditing claims against evidence", ar: "مراجعة الدعاوى على الأدلة" }, objectives: ["Mark each sentence of a draft as evidenced, inferred or unsupported", "Rewrite or remove the unsupported sentences", "Add a paragraph on what the evidence cannot show and where historians differ"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the main dynasties and ten key dates of each region without notes", "Name the kind and the limits of eight primary sources used in the course", "State what HIS301 will build on this map"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn Battuta (d. 770/1368 or 779/1377), Tuhfat al-nuzzar fi ghara'ib al-amsar. English: The Travels of Ibn Battuta, A.D. 1325 to 1354, trans. H. A. R. Gibb, completed by C. F. Beckingham, 4 vols and index (Hakluyt Society, 1958 to 2000).", note: { en: "The widest single view of the fourteenth-century Islamic world. Read in selections in modules 1, 7, 8, 9 and 10." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn Jubayr (d. 614/1217), Rihla. English: The Travels of Ibn Jubayr, trans. R. J. C. Broadhurst (London: Jonathan Cape, 1952).", note: { en: "A pilgrim's journey from Granada to Makka and back through Syria and Sicily. Read in module 3." } }
+  - { id: r3, kind: primary, access: purchase, cite: "Usama ibn Munqidh (d. 584/1188), Kitab al-I'tibar. English: The Book of Contemplation: Islam and the Crusades, trans. Paul M. Cobb (Penguin, 2008).", note: { en: "The memoirs of a Syrian emir who fought and dealt with the Franks. Read in module 3." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn al-Athir (d. 630/1233), al-Kamil fi al-tarikh. English selections: The Chronicle of Ibn al-Athir for the Crusading Period, trans. D. S. Richards, 3 parts (Ashgate, 2006 to 2008).", note: { en: "The great universal chronicle. Used in modules 3 and 5." } }
+  - { id: r5, kind: primary, access: library, cite: "Baha' al-Din Ibn Shaddad (d. 632/1234), al-Nawadir al-sultaniyya. English: The Rare and Excellent History of Saladin, trans. D. S. Richards (Ashgate).", note: { en: "A biography by a judge in the sultan's service. One of the two accounts compared in module 3." } }
+  - { id: r6, kind: primary, access: library, cite: "Nizam al-Mulk (d. 485/1092), Siyasatnama. English: The Book of Government or Rules for Kings, trans. Hubert Darke (Routledge and Kegan Paul, 1960).", note: { en: "A vizier's book of advice to the Seljuk sultan. Two chapters are read in module 2." } }
+  - { id: r7, kind: primary, access: library, cite: "'Ata-Malik Juvayni (d. 681/1283), Tarikh-i Jahangusha. English: The History of the World-Conqueror, trans. John Andrew Boyle, 2 vols (Manchester University Press, 1958).", note: { en: "The Mongol conquests told by a Persian official in Mongol service. Compared with Ibn al-Athir in module 5." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Muqaddasi (d. c. 380/990), Ahsan al-taqasim fi ma'rifat al-aqalim. English: The Best Divisions for Knowledge of the Regions, trans. Basil Collins (Garnet, 1994).", note: { en: "A geographer's survey of the regions and their trade just before the period opens. Read in module 1." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Maqrizi (d. 845/1442), al-Mawa'iz wa-l-i'tibar bi-dhikr al-khitat wa-l-athar.", note: { en: "The topography of Cairo, quarter by quarter and building by building. A passage is read in module 6." } }
+  - { id: r10, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Ta'rif bi-Ibn Khaldun wa-rihlatihi gharban wa-sharqan.", note: { en: "His autobiography, from Tunis to Cairo and the meeting with Timur. Charted in module 10." } }
+  - { id: r11, kind: primary, access: library, cite: "N. Levtzion and J. F. P. Hopkins (eds), Corpus of Early Arabic Sources for West African History, trans. J. F. P. Hopkins (Cambridge University Press, 1981).", note: { en: "Al-Bakri, al-'Umari, Ibn Battuta, Ibn Khaldun and others on West Africa in one volume of translations. The source book for module 8." } }
+  - { id: r12, kind: primary, access: library, cite: "S. D. Goitein, Letters of Medieval Jewish Traders, translated from the Arabic with introductions and notes (Princeton University Press, 1973).", note: { en: "Merchants' letters from the Cairo Geniza on the Mediterranean and India trades. Read in modules 9 and 11." } }
+  - { id: r13, kind: secondary, access: library, cite: "Carole Hillenbrand, The Crusades: Islamic Perspectives (Edinburgh University Press, 1999).", note: { en: "The standard study of how Muslims experienced and wrote about the Crusades. Further reading for module 3." } }
+  - { id: r14, kind: secondary, access: library, cite: "A. C. S. Peacock, The Great Seljuk Empire (Edinburgh University Press, 2015).", note: { en: "A recent history of the Seljuk state and its institutions. Further reading for module 2." } }
+  - { id: r15, kind: secondary, access: library, cite: "Peter Jackson, The Mongols and the Islamic World: From Conquest to Conversion (Yale University Press, 2017).", note: { en: "A full account of the conquests, the Mongol states and their conversion, with the debates on impact. Further reading for module 5." } }
+  - { id: r16, kind: secondary, access: library, cite: "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999).", note: { en: "The standard political history of the sultanate. Further reading for module 7." } }
+  - { id: r17, kind: secondary, access: library, cite: "Jonathan Berkey, The Transmission of Knowledge in Medieval Cairo: A Social History of Islamic Education (Princeton University Press, 1992).", note: { en: "How colleges, endowments and personal teaching worked in Mamluk Cairo. Further reading for modules 6 and 10." } }
+  - { id: r18, kind: secondary, access: library, cite: "Michael A. Gomez, African Dominion: A New History of Empire in Early and Medieval West Africa (Princeton University Press, 2018).", note: { en: "A history of Ghana, Mali and Songhay that weighs the Arabic and the oral sources. Further reading for module 8." } }
+  - { id: r19, kind: secondary, access: library, cite: "K. N. Chaudhuri, Trade and Civilisation in the Indian Ocean: An Economic History from the Rise of Islam to 1750 (Cambridge University Press, 1985).", note: { en: "The monsoon system, its ports and its goods over the long term. Further reading for modules 9 and 11." } }
+  - { id: r20, kind: secondary, access: library, cite: "Janet L. Abu-Lughod, Before European Hegemony: The World System A.D. 1250 to 1350 (Oxford University Press, 1989).", note: { en: "The thesis of a linked system of regions, debated in module 11." } }
+  - { id: r21, kind: secondary, access: purchase, cite: "Ross E. Dunn, The Adventures of Ibn Battuta: A Muslim Traveler of the Fourteenth Century (University of California Press, 1986).", note: { en: "A readable companion that sets each stage of the journey in its historical setting." } }
+  - { id: r22, kind: reference, access: library, cite: "The New Cambridge History of Islam, vol. 2, The Western Islamic World, Eleventh to Eighteenth Centuries, ed. Maribel Fierro, and vol. 3, The Eastern Islamic World, Eleventh to Eighteenth Centuries, ed. David O. Morgan and Anthony Reid (Cambridge University Press, 2010).", note: { en: "Chapters by specialists on every region and dynasty treated here. Consult by chapter." } }
+terms:
+  - { term: sultan, ar: السلطان, gloss: { en: "The holder of effective power, ruling beside or in the name of a caliph." } }
+  - { term: wazir, ar: الوزير, gloss: { en: "The chief minister who ran the administration for a ruler." } }
+  - { term: atabeg, ar: الأتابك, gloss: { en: "A guardian of a Seljuk prince who often ruled in his own right." } }
+  - { term: iqta', ar: الإقطاع, gloss: { en: "A grant of the revenue of land to an officer in return for service." } }
+  - { term: mamluk, ar: المملوك, gloss: { en: "A soldier acquired as a slave, trained and then freed; the ruling class of Egypt and Syria from 648/1250." } }
+  - { term: da'wa, ar: الدعوة, gloss: { en: "A mission that calls people to a cause, such as the Fatimid Isma'ili mission." } }
+  - { term: Ifranj, ar: الإفرنج, gloss: { en: "The Franks: the name Muslim writers gave the western Europeans of the Crusades." } }
+  - { term: muluk al-tawa'if, ar: ملوك الطوائف, gloss: { en: "The party kings who ruled the small states of al-Andalus after 422/1031." } }
+  - { term: al-Murabitun, ar: المرابطون, gloss: { en: "The Almoravids, a movement of the Saharan Sanhaja that ruled the Maghrib and al-Andalus." } }
+  - { term: al-Muwahhidun, ar: الموحدون, gloss: { en: "The Almohads, the movement founded on the teaching of Ibn Tumart." } }
+  - { term: Ilkhan, ar: الإيلخان, gloss: { en: "The title of the Mongol rulers of Iran and Iraq." } }
+  - { term: mansa, ar: منسا, gloss: { en: "The title of the king of Mali." } }
+  - { term: madrasa, ar: المدرسة, gloss: { en: "A college, usually endowed, for the teaching of law and related sciences." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "An endowment whose income is dedicated in perpetuity to a stated purpose." } }
+  - { term: khanqah, ar: الخانقاه, gloss: { en: "A lodge for Sufis, often endowed by a ruler or emir." } }
+  - { term: zawiya, ar: الزاوية, gloss: { en: "A Sufi lodge centred on a master, especially in the Maghrib." } }
+  - { term: ribat, ar: الرباط, gloss: { en: "A frontier post, and later a hospice or lodge for the devout." } }
+  - { term: tariqa, ar: الطريقة, gloss: { en: "A Sufi order with a chain of masters and a shared practice." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "A licence from a teacher to transmit a text or to teach." } }
+  - { term: rihla, ar: الرحلة, gloss: { en: "A journey, especially for knowledge, and the book that records one." } }
+  - { term: mujawir, ar: المجاور, gloss: { en: "A scholar or devotee who settles for a time beside the sanctuary at Makka or Madina." } }
+  - { term: mahmal, ar: المحمل, gloss: { en: "The ceremonial litter sent with the official pilgrimage caravan." } }
+  - { term: qafila, ar: القافلة, gloss: { en: "A caravan travelling together for safety." } }
+  - { term: mawsim, ar: الموسم, gloss: { en: "A season, and the seasonal wind that gives the monsoon its name." } }
+  - { term: funduq, ar: الفندق, gloss: { en: "A merchants' inn and warehouse in a town." } }
+  - { term: khan, ar: الخان, gloss: { en: "A caravanserai on a road or a commercial building in a city." } }
+  - { term: suq, ar: السوق, gloss: { en: "A market, usually arranged by trade." } }
+  - { term: muhtasib, ar: المحتسب, gloss: { en: "The inspector of markets and public conduct." } }
+  - { term: qirad, ar: القراض, gloss: { en: "An investment partnership in which one party supplies capital and the other trades with it." } }
+  - { term: suftaja, ar: السفتجة, gloss: { en: "A letter of credit payable in another city." } }
+  - { term: Karimi, ar: الكارمية, gloss: { en: "The great merchants of the spice trade between the Indian Ocean and Egypt." } }
+  - { term: dinar, ar: الدينار, gloss: { en: "The standard gold coin." } }
+  - { term: dirham, ar: الدرهم, gloss: { en: "The standard silver coin." } }
+  - { term: tibr, ar: التبر, gloss: { en: "Unworked gold or gold dust, as carried across the Sahara." } }
+  - { term: Geniza, ar: الجنيزة, gloss: { en: "The store-room of a Cairo synagogue whose discarded papers preserve merchants' letters and documents." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier dates, dynasties and institutions and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set that includes reading a source extract and adding to the map and timeline. None of it is timed and all of it can be repeated; later attempts draw different extracts." }
+  authentic:
+    title: { en: "An evidence-backed narrative of one network of trade or learning" }
+    minutes: 300
+    brief: { en: "Choose one network from the list on the site or propose one of the same size: for example gold from Mali to Cairo, pepper from Malabar to Alexandria, the spread of the college from Khurasan to Fez, the pilgrimage road from the Niger to Makka, or the career of one travelling scholar. Produce four things. First, a map with at least six named places and the links between them. Second, an evidence table: for every link, a primary source in translation that attests it, with author, date and kind of source, and one modern study. Use at least five primary sources of at least three kinds. Third, a narrative of 1,200 to 1,500 words that tells how people, goods or texts moved along the network, with every date in both calendars and every claim tied to a row of the table. Fourth, a closing paragraph on what the evidence cannot show and where historians disagree." }
+    rubric:
+      - { criterion: "Evidence for each link", levels: ["Links are asserted without sources", "Some links are sourced; others rest on general statements", "Every link is tied to a cited primary source", "Every link is tied to a source of an appropriate kind, with the source's distance from the event noted"] }
+      - { criterion: "Use and criticism of sources", levels: ["Sources are quoted as plain fact", "Sources are identified by author and date", "Each source is used with attention to its kind, purpose and limits", "Sources of different kinds are set against each other and their disagreements explained"] }
+      - { criterion: "Connection of regions", levels: ["The places are described one by one without connection", "Connections are stated in general terms", "The narrative shows how specific people, goods or texts moved between named places", "It also shows what institutions made the movement possible and how the regions affected each other"] }
+      - { criterion: "Accuracy and limits", levels: ["Dates or places are often wrong", "Mostly accurate; dates in one calendar only or limits not stated", "Accurate, with both calendars and a statement of limits", "Accurate, with limits and historians' disagreements stated precisely and no claim beyond the evidence"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: recall of dynasties, events and dates by region with map work; short explanations of institutions; an unseen source extract to identify by kind, date and limits; and a comparison of two short accounts of one event, with a judgment on one general claim about the period. It is not timed and can be retaken with different extracts." }
+    blueprint:
+      - { outcome: HIS202.O1, weight: 18, demand: analyze }
+      - { outcome: HIS202.O2, weight: 10, demand: remember }
+      - { outcome: HIS202.O3, weight: 12, demand: understand }
+      - { outcome: HIS202.O4, weight: 12, demand: understand }
+      - { outcome: HIS202.O5, weight: 10, demand: understand }
+      - { outcome: HIS202.O6, weight: 10, demand: apply }
+      - { outcome: HIS202.O7, weight: 8, demand: analyze }
+      - { outcome: HIS202.O8, weight: 8, demand: evaluate }
+      - { outcome: HIS202.O9, weight: 12, demand: create }
+labs: [timeline-atlas, source-comparison, research-graph, historical-economics]
+scope_notes:
+  en: >-
+    This is a survey in outline: each region receives one module and none is treated exhaustively. The course
+    presents wars and conquests as history, from the sources of more than one side, and draws no lessons for the
+    present from them. It does not judge the religious standing of any dynasty or group; Isma'ili, Sunni and
+    other states are described accurately and in their own terms. The slave trade and military slavery are
+    described as historical facts and not defended. Contracts and endowments appear as practices in documents;
+    their law belongs to FIQ301 and ECO401. Intellectual history belongs to HIS301, science and art to SCI301
+    and ART301, and the Ottoman, Safavid and Mughal empires to HIS501.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

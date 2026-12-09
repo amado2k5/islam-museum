@@ -1,0 +1,287 @@
+id: CMP401
+kind: core
+title:
+  en: "Comparative religion and interfaith literacy"
+  ar: "مقارنة الأديان وثقافة الحوار بين أتباعها"
+short:
+  en: "Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources."
+  ar: "وصف الأديان الأخرى بما يقرّه أتباعها، وقراءة كتب الملل والنحل الإسلامية القديمة بوصفها مصادر تاريخية."
+domain: comparative-religion
+domains: [comparative-religion, theology, history]
+year: 4
+semester: 7
+hours: 80
+requires: [THE201]
+concurrent: [RES401]
+description:
+  en: >-
+    This course has two tasks and keeps them apart. The first is literacy: to describe Judaism, Christianity,
+    Zoroastrianism, the Hindu traditions, Buddhism and others accurately, from their own scriptures and in terms
+    their adherents would recognise. The second is historical: to read what Muslim scholars wrote about other
+    religions, above all al-Biruni, al-Shahrastani and Ibn Hazm, as sources that show what was known, how it was
+    learned and what purposes the writing served. You begin with al-Biruni's statement of method in his book on
+    India, which sets the standard for the whole course. You then study each tradition through a primary text and
+    a reliable modern introduction, with attention to its internal diversity and to the communities that lived in
+    Muslim societies. The later modules read the Muslim comparative literature closely, distinguish description
+    from refutation within it, and test its accounts against what the traditions say of themselves. The course ends
+    with the modern study of religion, documents of interfaith encounter, and a comparative essay built on texts.
+    It teaches you to describe and to compare. It does not adjudicate between religions, and it is not a course in
+    debate.
+why:
+  en: >-
+    RES401, taken alongside, supplies the source criticism that this course applies to the classical comparative
+    literature. SEM501 and HIS501 assume an accurate vocabulary for other traditions. The theology and intellectual
+    history track lists this course as useful preparation, and the society, ethics and community track draws on it
+    for research in plural societies.
+outcomes:
+  - { id: CMP401.O1, level: analyze, text: { en: "Describe other religious traditions accurately, in terms their own adherents would recognise, and compare the approaches by which religions are described: from within, by classical Muslim authors and by the modern study of religion." } }
+  - { id: CMP401.O2, level: remember, text: { en: "Identify the principal scriptures, figures, festivals and branches of the traditions studied, with approximate dates and the names the communities use for themselves." } }
+  - { id: CMP401.O3, level: apply, text: { en: "Read a short passage of another tradition's scripture or creed in translation and explain it through that tradition's own commentary or teaching." } }
+  - { id: CMP401.O4, level: analyze, text: { en: "Analyse a passage of al-Biruni, al-Shahrastani or Ibn Hazm as a historical source: what the author knew, from where, for what purpose, and how an adherent would respond." } }
+  - { id: CMP401.O5, level: analyze, text: { en: "Distinguish description, classification and refutation within the Muslim comparative literature, and identify the genre and aim of a given passage." } }
+  - { id: CMP401.O6, level: understand, text: { en: "Explain the categories classical Muslim scholars used for other communities and how those categories were applied in history, without deriving a ruling." } }
+  - { id: CMP401.O7, level: evaluate, text: { en: "Evaluate a description of a religious tradition for accuracy, fairness and category errors, and correct it." } }
+  - { id: CMP401.O8, level: create, text: { en: "Write a comparative textual essay on one theme in two traditions, built on primary texts, with each tradition described in its own terms." } }
+modules:
+  - n: 1
+    title: { en: "A standard of fairness: al-Biruni's method", ar: "معيار الإنصاف: منهج البيروني" }
+    summary: { en: "The course begins with a page. In the preface to his book on India, al-Biruni says he will report the doctrines of the Hindus as they are, in their own words and without polemic, and he names the obstacles to understanding another religion: language, distance, self-regard on both sides and reliance on hearsay. You read the passage, turn it into a checklist for describing any tradition, and meet the distinction between describing a religion, classifying it and arguing with it that organises the rest of the course." }
+    outcomes: [CMP401.O1, CMP401.O5, CMP401.O7]
+    practice_minutes: 80
+    practice: { en: "Classify fifteen short passages from Muslim writing on other religions as description, classification or refutation, with the sign that shows it; find the category error in six sentences and correct each; apply al-Biruni's checklist to a sample encyclopaedia paragraph and list what fails." }
+    primary_source: { en: "al-Biruni, Tahqiq ma li-l-Hind, the preface and the first chapter on the obstacles to knowing the Hindus: read in Arabic with support beside Sachau's public-domain translation, and turned into a checklist of rules for fair description." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "al-Biruni's preface: reporting, not refuting", ar: "مقدمة البيروني: حكاية لا ردّ" }, objectives: ["Summarise al-Biruni's stated aim and what he says he will not do", "List the obstacles to understanding that he names", "Translate his sentence on reporting a doctrine as its holders state it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Describing, classifying, refuting: three different acts", ar: "الوصف والتصنيف والردّ: ثلاثة أفعال مختلفة" }, objectives: ["Distinguish description, classification and refutation with an example of each from Muslim writing on religions", "Explain why a refutation is weak evidence for what the refuted party believes", "State the test of description used in this course: would an informed adherent recognise it?"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Words for religion: din, milla, nihla and the modern category", ar: "ألفاظ الدين: الدين والملة والنحلة والمفهوم الحديث" }, objectives: ["Define din, milla, nihla and madhhab as classical authors use them", "Explain, with Wilfred Cantwell Smith's argument, why the modern word religion fits some traditions better than others", "Give two examples of a category error in describing a tradition"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Insider and outsider: a first fair description", ar: "نظرة الداخل ونظرة الخارج: وصف منصف أول" }, objectives: ["Distinguish an insider's from an outsider's account and say what each can see", "Draft a 150-word description of the tradition you know least, from a reliable introduction", "Check the draft against al-Biruni's checklist and mark what you could not verify"] }
+  - n: 2
+    title: { en: "Judaism I: scripture, covenant and commandment", ar: "اليهودية ١: الكتاب والعهد والوصايا" }
+    summary: { en: "Judaism in its own terms begins with a people, a covenant and a way of life commanded by God. You learn the shape of the Hebrew Bible as Jews order and name it (Torah, Prophets, Writings), read the Shema and the Ten Commandments with Jewish commentary, and learn what Torah means beyond the five books. You note where the Jewish canon and its order differ from the Christian Old Testament, and why the difference matters for comparison." }
+    outcomes: [CMP401.O1, CMP401.O2, CMP401.O3]
+    practice_minutes: 80
+    practice: { en: "Sort twenty-four biblical books into the three divisions of the Tanakh; locate eight passages from their references; explain the Shema in 150 words as a Jewish teacher would; place eight events from Abraham to 70 CE on a timeline." }
+    primary_source: { en: "Deuteronomy 6:4 to 6:9 (the Shema) and Exodus 20:1 to 20:17 in the Jewish Publication Society translation of 1917, with a short passage of classical Jewish commentary: read in English, the Hebrew key terms explained, and summarised as Jews understand them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Tanakh: the shape of the Hebrew Bible", ar: "التناخ: بنية الكتاب المقدس العبري" }, objectives: ["Name the three divisions of the Tanakh and the five books of the Torah", "Explain how the Jewish order of books differs from the Christian Old Testament", "Cite a biblical passage by book, chapter and verse"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Shema and the Ten Commandments", ar: "صلاة اسمع يا إسرائيل والوصايا العشر" }, objectives: ["Read the Shema and explain its place in Jewish daily prayer", "List the Ten Commandments in the Jewish enumeration and note how other enumerations differ", "Explain one commandment with a classical Jewish comment on it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Covenant, people and commandment", ar: "العهد والشعب والوصية" }, objectives: ["Explain covenant, election and commandment as Jewish sources use the terms", "Describe the covenants with Abraham, at Sinai and with David in outline", "State how Jews understand the relation of peoplehood and religion"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "From Temple to exile: the history that shaped the texts", ar: "من الهيكل إلى الشتات: التاريخ الذي شكّل النصوص" }, objectives: ["Place the First and Second Temples, the Babylonian exile and the destruction of 70 CE on a timeline", "Describe the groups of the late Second Temple period in outline", "Explain why the end of the Temple changed Jewish practice"] }
+  - n: 3
+    title: { en: "Judaism II: the rabbis, law and Jewish life", ar: "اليهودية ٢: الأحبار والشريعة والحياة اليهودية" }
+    summary: { en: "Judaism as lived for two thousand years is rabbinic Judaism: a written Torah read through an oral Torah, set down in the Mishnah and the Talmud and developed in law and interpretation. You read a chapter of the Mishnah, learn the week and the year of Jewish practice, meet the thinkers who wrote in Arabic within Muslim societies, Saadia Gaon and Maimonides, and learn the modern movements. Parallels with Islamic law and theology are noted with care, and without claims of borrowing that the evidence does not support." }
+    outcomes: [CMP401.O1, CMP401.O2, CMP401.O3]
+    practice_minutes: 80
+    practice: { en: "Match twelve terms of rabbinic Judaism to definitions; explain two further sayings of Avot with a traditional commentary; describe the Sabbath in 150 words as an observant Jew would; list three likenesses and three differences between a rabbinic chain of tradition and an isnad." }
+    primary_source: { en: "Mishnah, tractate Avot, chapter 1, in translation: read in English, the chain of transmission in its opening lines set out as a diagram, and three sayings explained with a traditional commentary." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Oral Torah: Mishnah, Talmud, midrash", ar: "التوراة الشفوية: المشنا والتلمود والمدراش" }, objectives: ["Define Mishnah, Gemara, Talmud and midrash and date each approximately", "Describe the six orders of the Mishnah", "Explain what halakha and aggadah are"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Avot, chapter 1: a chain of tradition", ar: "فصول الآباء، الفصل الأول: سلسلة النقل" }, objectives: ["Draw the chain of transmission in the opening of Avot", "Explain three sayings from the chapter", "Compare the form of this chain with an isnad, noting likeness and difference without asserting influence"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Sabbath, festivals, food and prayer", ar: "السبت والأعياد والطعام والصلاة" }, objectives: ["Describe Sabbath observance and the yearly cycle of festivals", "Explain the dietary laws in outline", "Describe the synagogue service and the role of the rabbi"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Jewish thought in Arabic, and the modern movements", ar: "الفكر اليهودي بالعربية والحركات الحديثة" }, objectives: ["Describe the work of Saadia Gaon and Maimonides and the Arabic setting in which they wrote", "Name Maimonides' thirteen principles and note that their status was debated among Jews", "Distinguish Orthodox, Conservative and Reform Judaism in each movement's own terms"] }
+  - n: 4
+    title: { en: "Christianity I: gospel, creed and sacrament", ar: "المسيحية ١: الإنجيل وقانون الإيمان والأسرار" }
+    summary: { en: "Christianity in its own terms is the confession that Jesus is the Christ, the Son of God, crucified and risen. You learn the shape of the New Testament, read a Gospel passage and the Nicene Creed, and study the doctrines of the Trinity and the Incarnation as Christians define them, which is not how polemic on either side has usually stated them. You learn the sacraments and the main lines of Christian worship. What the Qur'an and Muslim scholars say about Jesus is noted by reference, as a separate voice." }
+    outcomes: [CMP401.O1, CMP401.O2, CMP401.O3]
+    practice_minutes: 80
+    practice: { en: "Explain six clauses of the creed in a sentence each as a catechism would; correct eight common misstatements of the Trinity and the Incarnation; sort the books of the New Testament by kind; describe the Eucharist in 150 words in terms a Catholic, an Orthodox and a Protestant Christian would each accept." }
+    primary_source: { en: "The Niceno-Constantinopolitan Creed of 381 and the prologue of the Gospel of John (1:1 to 1:18) in a public-domain English version: read closely, each clause of the creed explained as the churches explain it, and the technical terms listed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The New Testament: Gospels, letters and the rest", ar: "العهد الجديد: الأناجيل والرسائل وسائر الأسفار" }, objectives: ["Name the parts of the New Testament and date them approximately", "Explain what Christians mean by gospel and why there are four Gospels", "Cite a New Testament passage correctly"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Nicene Creed, clause by clause", ar: "قانون الإيمان النيقاوي بندًا بندًا" }, objectives: ["Read the creed and explain each of its three articles", "Explain the terms begotten, of one substance and incarnate as the creed uses them", "State what the creed was written to exclude"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Trinity and Incarnation as Christians define them", ar: "التثليث والتجسد كما يعرّفهما المسيحيون" }, objectives: ["State the doctrine of the Trinity, one substance in three persons, in the words of Christian teaching", "State the definition of Chalcedon on the two natures of Christ and name the churches that did not accept it", "Identify three common misstatements of these doctrines and correct them"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Worship, sacraments and the Christian year", ar: "العبادة والأسرار والسنة الكنسية" }, objectives: ["Describe baptism and the Eucharist and how the churches differ on them", "Describe the Christian year from Advent to Pentecost", "Explain the roles of bishop, priest and pastor in outline"] }
+  - n: 5
+    title: { en: "Christianity II: the churches, and Christians in the Islamic world", ar: "المسيحية ٢: الكنائس والمسيحيون في العالم الإسلامي" }
+    summary: { en: "There is no single Christianity. You learn the family tree: the Church of the East, the Oriental Orthodox churches (Coptic, Syriac, Armenian, Ethiopian), the Eastern Orthodox, the Catholic Church and the Protestant churches, each with its own account of the divisions. You then study the Christians whom Muslims actually met: the three communities of the early Islamic Near East, the rise of Christian theology in Arabic, and the recorded dialogue of the patriarch Timothy I with the caliph al-Mahdi." }
+    outcomes: [CMP401.O1, CMP401.O2, CMP401.O4]
+    practice_minutes: 80
+    practice: { en: "Place twelve churches on the family tree under the names they use for themselves; replace six outdated labels with accepted ones; fill in a source-criticism sheet for the dialogue of Timothy I; state three points of difference between Catholic, Orthodox and Protestant Christians in neutral words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The family tree of the churches", ar: "شجرة الكنائس" }, objectives: ["Place the divisions of 431, 451, 1054 and the sixteenth century on a timeline", "Name the main churches of each family by the names they use for themselves", "Replace three outdated or pejorative labels with the accepted names"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Three communities under the caliphs", ar: "ثلاث طوائف في ظل الخلافة" }, objectives: ["Describe the Melkite, Syriac Orthodox and Church of the East communities of the early Islamic period", "Explain why classical Muslim authors speak of three Christian groups and what names they use", "Describe in one paragraph the part Christian scholars took in the translation movement, referring to HIS301"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Christian theology in Arabic: Timothy I and al-Mahdi", ar: "اللاهوت المسيحي بالعربية: طيموثاوس الأول والمهدي" }, objectives: ["Summarise the setting and the topics of the dialogue", "State how Timothy answers two of the caliph's questions", "Assess the text as a source: who wrote it, for whom and in what language"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Catholic, Orthodox and Protestant today", ar: "الكاثوليك والأرثوذكس والبروتستانت اليوم" }, objectives: ["State the main points on which Catholic, Orthodox and Protestant Christians differ: authority, sacraments, justification", "Describe in outline the distribution of Christians in the world today", "Describe one Arabic-speaking church in its own terms"] }
+  - n: 6
+    title: { en: "Iran and late antiquity: Zoroastrians, Manichaeans and the Sabians", ar: "إيران والعصور القديمة المتأخرة: الزرادشتية والمانوية والصابئة" }
+    summary: { en: "The religions of the Sasanian world shaped the setting in which Islam spread eastward. You study Zoroastrianism in its own terms (Ahura Mazda, the Avesta, the choice between truth and the lie, fire and purity), Manichaeism as a missionary religion with a canon of its own, and the question of who the Sabians were. You then learn the categories Muslim scholars used for these communities, where the Qur'an names them (Qur'an 2:62, 5:69 and 22:17), and how the standing of each was discussed in history. The categories are described; no ruling is drawn." }
+    outcomes: [CMP401.O1, CMP401.O2, CMP401.O6]
+    practice_minutes: 80
+    practice: { en: "Describe Zoroastrian belief in 150 words without the word dualism and then say what the word adds or distorts; tabulate the identifications proposed for the Sabians with their proponents; sort ten statements into historical description of a legal category and ruling, and rewrite the rulings as descriptions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Zoroastrianism in its own terms", ar: "الزرادشتية كما يصفها أهلها" }, objectives: ["Describe Ahura Mazda, the opposing spirit and the choice between truth and the lie", "Name the parts of the Avesta and the place of the Gathas", "Describe the fire temple, the purity practices and the Zoroastrian communities of Iran and India today"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Mani and the Manichaeans", ar: "ماني والمانوية" }, objectives: ["Describe Mani's life in outline and his claim to complete earlier revelations", "Explain the Manichaean account of light and darkness", "Explain why Christian and Muslim authorities both wrote against the Manichaeans and what the word zindiq came to mean"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Who were the Sabians?", ar: "من هم الصابئة؟" }, objectives: ["State the main identifications proposed for the Sabians named in the Qur'an, with their proponents", "Describe the Mandaeans and the Sabians of Harran as distinct groups", "Explain why the question remains open"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "People of the book and others: categories in history", ar: "أهل الكتاب وغيرهم: التصنيفات في التاريخ" }, objectives: ["Define ahl al-kitab, majus and ahl al-dhimma as classical sources use them", "Describe, as a matter of historical record, how protected status was extended to Zoroastrians and discussed for Hindus in India", "Distinguish the description of these historical categories from a ruling for the present"] }
+  - n: 7
+    title: { en: "The Hindu traditions and al-Biruni's India", ar: "التقاليد الهندوسية وكتاب الهند للبيروني" }
+    summary: { en: "Hinduism is a family of traditions more than a single creed. You learn the Vedas and the Upanishads, the ideas of dharma, karma, rebirth and liberation, the great devotional movements and the schools of philosophy, and you read from the Bhagavad Gita. You then return to al-Biruni: what he studied and with whom, which Sanskrit works he used and translated, what he understood well, and where the scholars he met gave him a learned but partial view. He is read as a source and tested against the traditions' own texts." }
+    outcomes: [CMP401.O1, CMP401.O3, CMP401.O4]
+    practice_minutes: 80
+    practice: { en: "Define ten Sanskrit terms in a sentence each; explain two further verses of the Gita with a traditional reading; fill in a source-criticism sheet for a second chapter of al-Biruni's India; list what a village Hindu of his time might have said that his book does not record." }
+    primary_source: { en: "Bhagavad Gita, chapter 2, selected verses in a public-domain translation, and al-Biruni's Tahqiq ma li-l-Hind, the chapter on the Hindus' belief in God: read side by side, with a list of what al-Biruni reports accurately, what he selects and what he leaves out." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Veda, Upanishad and the goals of life", ar: "الفيدا والأوبانيشاد وغايات الحياة" }, objectives: ["Name the four Vedas and explain what the Upanishads are", "Define dharma, karma, samsara and moksha", "Explain why no single creed or founder defines the Hindu traditions"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Bhagavad Gita, chapter 2", ar: "البهاغافاد غيتا، الفصل الثاني" }, objectives: ["Summarise the setting of the Gita within the Mahabharata", "Explain the teaching on the self and on acting without attachment in the verses read", "Name the three paths (action, knowledge, devotion) that the Gita is read as teaching"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Devotion, philosophy and practice", ar: "التعبد والفلسفة والممارسة" }, objectives: ["Describe the Vaishnava, Shaiva and Shakta traditions in outline", "Name the six classical schools of philosophy and describe Advaita Vedanta in two sentences", "Describe temple worship, festivals and the place of images as Hindu teachers explain them"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "al-Biruni on what the Hindus believe about God", ar: "البيروني في اعتقاد الهنود في الله" }, objectives: ["Summarise al-Biruni's chapter and the Sanskrit sources he cites", "Explain his distinction between the belief of the learned and that of the common people", "Assess what kind of Hinduism his informants represented and what he could not see"] }
+  - n: 8
+    title: { en: "Buddhism, Jainism and Sikhism", ar: "البوذية والجاينية والسيخية" }
+    summary: { en: "Three further traditions of South Asian origin, each defined against its setting. You learn the life of the Buddha in outline, the Four Noble Truths and the main schools of Buddhism, and read from the Dhammapada. You learn the Jain commitment to non-violence, and the Sikh scripture and community, which arose in a world shaped by both Hindu and Muslim devotion. You then see how little, and how unevenly, the classical Muslim authors knew of Buddhism, through al-Shahrastani's short account." }
+    outcomes: [CMP401.O1, CMP401.O2, CMP401.O4]
+    practice_minutes: 80
+    practice: { en: "State the Four Noble Truths and the Eightfold Path from memory; match twelve terms to the tradition they belong to; describe Sikh belief in 150 words as a Sikh teacher would; compare al-Shahrastani's account of the Buddhists with a modern introduction in a two-column table." }
+    primary_source: { en: "The Dhammapada, chapter 1, in the public-domain translation of the Sacred Books of the East, with al-Shahrastani's account of the Buddhists in al-Milal wa-l-nihal: read side by side and compared for accuracy and emphasis." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Buddha and the Four Noble Truths", ar: "بوذا والحقائق النبيلة الأربع" }, objectives: ["Outline the life of the Buddha as Buddhist tradition tells it", "State the Four Noble Truths and the Eightfold Path", "Explain not-self and nirvana as Buddhist teachers explain them"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Dhammapada and the schools of Buddhism", ar: "الدامابادا ومدارس البوذية" }, objectives: ["Read chapter 1 of the Dhammapada and explain two of its verses", "Distinguish Theravada, Mahayana and Vajrayana by region and emphasis", "Explain why calling Buddhism a religion without God is too simple"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Jains and Sikhs", ar: "الجاينيون والسيخ" }, objectives: ["Describe the Jain teaching of non-violence and the two main Jain communities", "Describe Guru Nanak, the ten Gurus and the Guru Granth Sahib", "Explain the Sikh understanding of the one God and of the community, in Sikh terms"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "What Muslim authors knew of Buddhism", ar: "ما عرفه المؤلفون المسلمون عن البوذية" }, objectives: ["Summarise al-Shahrastani's account of the Buddhists", "Identify the routes by which information about Buddhism reached Muslim authors", "List three things his account gets right and three it lacks"] }
+  - n: 9
+    title: { en: "The Muslim comparative literature I: classifying the religions", ar: "كتب الملل والنحل ١: تصنيف الأديان والفرق" }
+    summary: { en: "Muslim scholars wrote a large literature on sects and religions. You learn its genres and its history, from the reports of doctrines collected by al-Ash'ari to the chapter on religions in Ibn al-Nadim's catalogue, and then read its best-known work, al-Shahrastani's al-Milal wa-l-nihal: how he divides humanity into followers of revealed religions and followers of their own opinions, how he reports each group, and how fair later readers have judged him to be. THE201 used this literature for Muslim sects; here it is read for the other religions." }
+    outcomes: [CMP401.O4, CMP401.O5, CMP401.O6]
+    practice_minutes: 80
+    practice: { en: "Draw al-Shahrastani's classification from memory; check ten of his statements about Christians or Jews against the traditions' own teaching and mark each accurate, partial or mistaken; assign eight extracts to their genre; rank four authors by closeness to their sources with reasons." }
+    primary_source: { en: "al-Shahrastani, al-Milal wa-l-nihal, the introductions on method and classification and the section on the Christians: read in Arabic with support, the classification drawn as a tree and the account of the Christians checked against module 5." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The genres: maqalat, firaq, milal", ar: "الأنواع: المقالات والفِرَق والملل" }, objectives: ["Distinguish the genres of maqalat, firaq and milal wa-nihal", "Name five works of the literature with their authors and death dates", "Explain how the hadith on the division of the community into sects shaped some of these works and not others"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Shahrastani's method and his map of humanity", ar: "منهج الشهرستاني وخريطته لمذاهب البشر" }, objectives: ["Summarise al-Shahrastani's stated commitment to report each group from its own books", "Draw his classification of religions and opinions as a tree", "State what the classification assumes"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "al-Shahrastani on the Christians", ar: "الشهرستاني في النصارى" }, objectives: ["Summarise his account of Christian doctrine and of the three groups he names", "Check each of his statements against the churches' own teaching from module 5", "Describe his vocabulary and what it shows about his sources"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Ibn al-Nadim, al-Mas'udi and the collectors of information", ar: "ابن النديم والمسعودي وجامعو الأخبار" }, objectives: ["Describe the ninth chapter of Ibn al-Nadim's Fihrist and its value for the study of Manichaeism", "Describe how travellers and geographers such as al-Mas'udi reported on religions", "Rank four authors by closeness to their sources, with reasons"] }
+  - n: 10
+    title: { en: "The Muslim comparative literature II: argument and refutation", ar: "كتب الملل والنحل ٢: الجدل والردود" }
+    summary: { en: "Much of the literature argues. Ibn Hazm of Cordoba read the Bible closely in order to show contradictions in it, and his al-Fisal is the most detailed premodern Muslim critique of the biblical text. Earlier and later writers, some of them converts, wrote refutations of Christian and Jewish doctrine, and Christians and Jews replied. You read these works as historical sources: what each author had read, what he was answering, what would persuade his own readers, and how the other side responded. You study the arguments; the course does not conduct them." }
+    outcomes: [CMP401.O4, CMP401.O5, CMP401.O7]
+    practice_minutes: 80
+    practice: { en: "Check three further citations of Ibn Hazm against the biblical text and record what you find; fill in a source-criticism sheet for two refutations; write a neutral 250-word summary of one exchange between a Muslim author and a Christian or Jewish respondent that both would accept as fair." }
+    primary_source: { en: "Ibn Hazm, al-Fisal fi al-milal wa-l-ahwa' wa-l-nihal, a passage from the section on the Torah and the Gospels: read in Arabic with support, each claim checked against the biblical passage he cites, and the Jewish or Christian reading of that passage set beside it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn Hazm and the biblical text", ar: "ابن حزم ونص الكتاب المقدس" }, objectives: ["Describe Ibn Hazm's setting in al-Andalus and his knowledge of Jewish and Christian sources", "Explain the concept of tahrif and the range of Muslim positions on what it means", "State what Camilla Adang and Hava Lazarus-Yafeh conclude about his sources"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A passage of al-Fisal checked against its source", ar: "فقرة من الفصل تُعرض على مصدرها" }, objectives: ["Summarise Ibn Hazm's argument in one passage", "Compare his citation with the biblical text in a standard translation", "State how Jewish or Christian commentators read the same passage"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Refutations and replies: a literature in dialogue", ar: "الردود والأجوبة: أدب متحاور" }, objectives: ["Name four Muslim refutations of Christian or Jewish doctrine with their authors and dates, among them works of 'Ali b. Rabban al-Tabari, al-Jahiz and Ibn Taymiyya", "Describe the occasion of Ibn Taymiyya's al-Jawab al-sahih as a reply to a Christian treatise", "Describe one work from the other side, such as Ibn Kammuna's examination of the three faiths"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Reading polemic as a historian", ar: "قراءة الجدل بعين المؤرخ" }, objectives: ["Apply the source criticism of RES401 to a polemical passage: author, audience, sources, aim", "Separate what the passage tells us about its target from what it tells us about its author", "Write a neutral summary of an exchange that both sides would accept as fair"] }
+  - n: 11
+    title: { en: "The modern study of religion and interfaith encounter", ar: "الدراسة الحديثة للأديان واللقاء بين أتباعها" }
+    summary: { en: "The modern university studies religions with methods that try to describe before they judge, and modern religious communities have produced formal documents about one another. You learn the main approaches of the academic study of religion and their limits, read two documents of encounter, Nostra Aetate of 1965 and A Common Word of 2007, as primary texts, survey modern Muslim writing on other religions, and learn the practical ethics of conversation across traditions: accurate description, honest difference and no pretence of agreement." }
+    outcomes: [CMP401.O1, CMP401.O5, CMP401.O7]
+    practice_minutes: 80
+    practice: { en: "Organise a description of one tradition under Ninian Smart's dimensions; analyse each of the two documents for author, audience, affirmations and silences; rewrite five loaded questions as honest ones; evaluate a sample interfaith statement for accuracy and for false harmony." }
+    primary_source: { en: "Nostra Aetate (1965), section 3, and the summary of A Common Word Between Us and You (2007): read in English as documents, each analysed for author, audience, what it affirms, what it leaves unsaid and how it was received." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Approaches to the study of religion", ar: "مناهج دراسة الأديان" }, objectives: ["Describe the historical, phenomenological and social-scientific approaches in two sentences each", "Use Ninian Smart's dimensions to organise a description of a tradition", "State one criticism of the comparative method and one defence of it"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Two documents of encounter", ar: "وثيقتان من وثائق اللقاء" }, objectives: ["Summarise what Nostra Aetate says about Muslims and what it does not address", "Summarise the argument of A Common Word and the scriptural texts it cites, by reference", "Describe one response to each document"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Modern Muslim writing on other religions", ar: "الكتابات الإسلامية الحديثة عن الأديان الأخرى" }, objectives: ["Describe the debate literature of the nineteenth century through Rahmat Allah al-Kayranawi's Izhar al-haqq", "Describe the academic approach of Isma'il al-Faruqi and the lectures of Muhammad Abu Zahra", "Compare the aims of these three kinds of writing"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Literacy in conversation: describing, asking, differing", ar: "ثقافة الحوار: الوصف والسؤال والاختلاف" }, objectives: ["Describe a belief of another tradition in words its adherents would accept", "Ask a question about another tradition without embedding a criticism in it", "State a real difference plainly and without disparagement"] }
+  - n: 12
+    title: { en: "The comparative textual essay and cumulative review", ar: "المقالة النصية المقارنة والمراجعة الشاملة" }
+    summary: { en: "You choose one theme and two traditions, select a primary text from each, and write the comparison. Workshops take you through choosing texts that can bear comparison, explaining each through its own tradition, and testing your description against the adherent's standard. A cumulative review then returns to every module: the traditions studied, the Muslim comparative literature and the modern approaches." }
+    outcomes: [CMP401.O1, CMP401.O7, CMP401.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: identify scriptures, figures and branches; explain an unseen passage through its own tradition; analyse an unseen extract of the Muslim comparative literature as a source; and correct a flawed description of a tradition." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Choosing a theme and two texts", ar: "اختيار الموضوع والنصين" }, objectives: ["Choose a theme on which both traditions have a primary text of manageable length", "Establish each text's source, date and standing in its tradition", "State why the two texts can be compared and what cannot be compared"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Explaining each text through its own tradition", ar: "شرح كل نص من داخل تقليده" }, objectives: ["Explain each text using that tradition's commentary or teaching", "Remove categories imported from the other tradition", "Record a reference for every statement about either tradition"] }
+      - { n: 3, kind: lab, minutes: 80, title: { en: "Source comparison and review studio: the adherent's test", ar: "مختبر المقارنة والمراجعة: اختبار إقرار الأتباع" }, objectives: ["Set the two texts side by side and sort likenesses into shared, different and only apparent", "Test each description: would an informed adherent recognise it?", "List what you could not verify and revise the weakest section"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the scriptures, branches and key terms of each tradition studied without notes", "Explain the difference between description, classification and refutation with examples from the course", "Name the later courses that rely on this one and what each asks of it"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Biruni (d. c. 440/1048), Tahqiq ma li-l-Hind min maqula maqbula fi al-'aql aw mardhula. English: Alberuni's India, trans. Edward C. Sachau, 2 vols (London: Trübner, 1888).", note: { en: "The opening text of the course and the source for module 7. The translation is in the public domain." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "al-Biruni (d. c. 440/1048), al-Athar al-baqiya 'an al-qurun al-khaliya. English: The Chronology of Ancient Nations, trans. C. Edward Sachau (London: W. H. Allen, 1879).", note: { en: "His earlier work on calendars and eras, with chapters on the festivals of Jews, Christians, Zoroastrians and others. Consulted in modules 2 to 6 as an example of careful reporting." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "al-Shahrastani (d. 548/1153), al-Milal wa-l-nihal, ed. William Cureton, 2 vols (London, 1842 to 1846). Partial English: Muslim Sects and Divisions, trans. A. K. Kazi and J. G. Flynn (London: Kegan Paul International, 1984).", note: { en: "Read in modules 8 and 9. The English translation covers the Muslim sects only; the sections on other religions are given on the site in Arabic with a translation of our own." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Ibn Hazm (d. 456/1064), al-Fisal fi al-milal wa-l-ahwa' wa-l-nihal.", note: { en: "A passage on the Torah and the Gospels is read in module 10 as a historical source and checked against the biblical text." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Taymiyya (d. 728/1328), al-Jawab al-sahih li-man baddala din al-Masih. Partial English: Thomas F. Michel, A Muslim Theologian's Response to Christianity (Delmar, NY: Caravan Books, 1984).", note: { en: "A reply to a Christian treatise, studied in module 10 for its occasion, sources and method." } }
+  - { id: r6, kind: primary, access: library, cite: "Ibn al-Nadim (d. c. 380/990), al-Fihrist. English: The Fihrist of al-Nadim, trans. Bayard Dodge, 2 vols (Columbia University Press, 1970).", note: { en: "The ninth chapter, on sects and religions, is used in modules 6 and 9." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "The Holy Scriptures according to the Masoretic Text: A New Translation (Philadelphia: Jewish Publication Society of America, 1917).", note: { en: "A Jewish translation of the Hebrew Bible in the public domain. Used for all passages in modules 2, 3 and 10." } }
+  - { id: r8, kind: primary, access: library, cite: "The Mishnah, trans. Herbert Danby (Oxford University Press, 1933).", note: { en: "The standard older English translation. Tractate Avot, chapter 1, is read in module 3." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "The New Testament in the American Standard Version (1901), and the Niceno-Constantinopolitan Creed (381).", note: { en: "A public-domain translation used for the passages of module 4 and for checking citations in modules 9 and 10; the creed is read clause by clause in module 4." } }
+  - { id: r10, kind: primary, access: library, cite: "Timothy I (d. 823), dialogue with the caliph al-Mahdi. English: A. Mingana, 'The Apology of Timothy the Patriarch before the Caliph Mahdi', Woodbrooke Studies 2 (Cambridge: Heffer, 1928).", note: { en: "An early record of Christian and Muslim theological conversation, read in module 5." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "The Sacred Books of the East, ed. F. Max Müller, 50 vols (Oxford: Clarendon Press, 1879 to 1910): vol. 8, The Bhagavadgita, trans. K. T. Telang; vol. 10, The Dhammapada, trans. F. Max Müller.", note: { en: "Public-domain translations used in modules 7 and 8. Their English is dated; the lessons explain the key terms from modern scholarship." } }
+  - { id: r12, kind: primary, access: onsite, cite: "Second Vatican Council, Nostra Aetate: Declaration on the Relation of the Church to Non-Christian Religions (1965); A Common Word Between Us and You, open letter of Muslim scholars (2007).", note: { en: "Two modern documents of encounter read in module 11. Both are freely available from their publishers; the lessons quote the passages studied." } }
+  - { id: r13, kind: secondary, access: library, cite: "Jacques Waardenburg (ed.), Muslim Perceptions of Other Religions: A Historical Survey (Oxford University Press, 1999).", note: { en: "The standard survey of Muslim writing on other religions by period and by religion. Companion to modules 9 and 10." } }
+  - { id: r14, kind: secondary, access: library, cite: "Camilla Adang, Muslim Writers on Judaism and the Hebrew Bible: From Ibn Rabban to Ibn Hazm (Leiden: Brill, 1996).", note: { en: "On what Muslim authors knew of Judaism and the Bible and how they knew it. Used in module 10." } }
+  - { id: r15, kind: secondary, access: library, cite: "Hava Lazarus-Yafeh, Intertwined Worlds: Medieval Islam and Bible Criticism (Princeton University Press, 1992).", note: { en: "On Muslim arguments about the biblical text and their sources. Used in module 10." } }
+  - { id: r16, kind: secondary, access: library, cite: "Sidney H. Griffith, The Church in the Shadow of the Mosque: Christians and Muslims in the World of Islam (Princeton University Press, 2008).", note: { en: "On the Christian communities of the early Islamic world and Christian theology in Arabic. Companion to module 5." } }
+  - { id: r17, kind: secondary, access: library, cite: "Bruce B. Lawrence, Shahrastani on the Indian Religions (The Hague: Mouton, 1976).", note: { en: "A translation and study of al-Shahrastani's section on India. Used in modules 7 and 8." } }
+  - { id: r18, kind: secondary, access: library, cite: "Ninian Smart, The World's Religions (Cambridge University Press, 1989; second edition 1998).", note: { en: "A one-volume survey organised by the dimensions of religion used in module 11. A general companion to modules 2 to 8." } }
+  - { id: r19, kind: secondary, access: library, cite: "Wilfred Cantwell Smith, The Meaning and End of Religion (New York: Macmillan, 1963).", note: { en: "The classic argument that the concept of a religion is modern and can mislead. Discussed in module 1." } }
+  - { id: r20, kind: secondary, access: purchase, cite: "Nicholas de Lange, An Introduction to Judaism (Cambridge University Press, 2000); Alister E. McGrath, Christian Theology: An Introduction (Oxford: Blackwell, 1994, and later editions).", note: { en: "Reliable introductions by scholars of each tradition, for modules 2 to 5." } }
+  - { id: r21, kind: secondary, access: purchase, cite: "Mary Boyce, Zoroastrians: Their Religious Beliefs and Practices (London: Routledge and Kegan Paul, 1979); Gavin Flood, An Introduction to Hinduism (Cambridge University Press, 1996); Rupert Gethin, The Foundations of Buddhism (Oxford University Press, 1998).", note: { en: "Reliable introductions for modules 6, 7 and 8." } }
+  - { id: r22, kind: reference, access: library, cite: "David Thomas and others (eds), Christian-Muslim Relations: A Bibliographical History (Leiden: Brill, 2009 onward).", note: { en: "An entry for every known work by Christians and Muslims about one another, with manuscripts, editions and studies. The first place to look up any text of modules 5 and 10." } }
+terms:
+  - { term: "din", ar: "الدين", gloss: { en: "Religion as a way of life owed to God; the usual Qur'anic and classical word." } }
+  - { term: "milla", ar: "الملة", gloss: { en: "A religious community and its way, especially one traced to a prophet." } }
+  - { term: "nihla", ar: "النحلة", gloss: { en: "A doctrine or sect that people adopt; in al-Shahrastani, a creed held by opinion." } }
+  - { term: "maqalat", ar: "المقالات", gloss: { en: "Doctrines; the genre that records the positions held by groups." } }
+  - { term: "firaq", ar: "الفِرَق", gloss: { en: "Sects; the genre that enumerates the divisions of a community." } }
+  - { term: "ahl al-kitab", ar: "أهل الكتاب", gloss: { en: "People of the book: in classical usage, chiefly Jews and Christians." } }
+  - { term: "ahl al-dhimma", ar: "أهل الذمة", gloss: { en: "Protected non-Muslim communities under Muslim rule, as a historical legal category." } }
+  - { term: "majus", ar: "المجوس", gloss: { en: "The classical Arabic name for Zoroastrians." } }
+  - { term: "sabi'a", ar: "الصابئة", gloss: { en: "The Sabians, a group named in the Qur'an whose identity the scholars have disputed." } }
+  - { term: "tahrif", ar: "التحريف", gloss: { en: "Alteration of scripture, understood by Muslim authors as change of meaning, of text, or of both." } }
+  - { term: "radd", ar: "الردّ", gloss: { en: "A refutation; a work written to answer another party's doctrine." } }
+  - { term: "munazara", ar: "المناظرة", gloss: { en: "A formal disputation between two parties." } }
+  - { term: "zindiq", ar: "الزنديق", gloss: { en: "At first a Manichaean; later a term of accusation for hidden unbelief." } }
+  - { term: "Torah", ar: "التوراة", gloss: { en: "The five books of Moses; in Jewish usage also the whole of revealed teaching, written and oral." } }
+  - { term: "Tanakh", gloss: { en: "The Hebrew Bible, named from its three divisions: Torah, Prophets, Writings." } }
+  - { term: "mitzvah", gloss: { en: "A commandment of the Torah; plural mitzvot." } }
+  - { term: "halakha", gloss: { en: "Jewish law: the way one is to walk." } }
+  - { term: "Mishnah", gloss: { en: "The first written compilation of the oral Torah, edited about 200 CE." } }
+  - { term: "Talmud", gloss: { en: "The Mishnah with its rabbinic discussion, in a Babylonian and a Jerusalem version." } }
+  - { term: "covenant", gloss: { en: "A binding relationship established by God with a person or people." } }
+  - { term: "gospel", ar: "الإنجيل", gloss: { en: "The good news about Jesus Christ; also each of the four books that tell it." } }
+  - { term: "Trinity", ar: "التثليث", gloss: { en: "The Christian doctrine of one God in three persons: Father, Son and Holy Spirit." } }
+  - { term: "Incarnation", ar: "التجسد", gloss: { en: "The Christian doctrine that the Word of God became human in Jesus Christ." } }
+  - { term: "sacrament", gloss: { en: "A rite that Christians hold to convey grace, such as baptism and the Eucharist." } }
+  - { term: "Miaphysite", gloss: { en: "The Christology of the Oriental Orthodox churches: one united nature of the incarnate Word." } }
+  - { term: "Avesta", gloss: { en: "The scripture of the Zoroastrians; its oldest part is the Gathas." } }
+  - { term: "Veda", gloss: { en: "The oldest scriptures of the Hindu traditions, regarded as revealed." } }
+  - { term: "dharma", gloss: { en: "Order, duty and right conduct; in Buddhism, the teaching of the Buddha." } }
+  - { term: "karma", gloss: { en: "Action and its consequences across lives." } }
+  - { term: "moksha", gloss: { en: "Liberation from the cycle of rebirth in the Hindu traditions." } }
+  - { term: "nirvana", gloss: { en: "The extinguishing of craving and the end of suffering in Buddhism." } }
+  - { term: "Guru Granth Sahib", gloss: { en: "The scripture of the Sikhs, revered as the living Guru." } }
+  - { term: "insider and outsider accounts", gloss: { en: "A description from within a tradition, and one from outside it; each sees what the other may miss." } }
+  - { term: "phenomenology of religion", gloss: { en: "An approach that describes religious life as it appears to those who live it, setting judgment aside." } }
+  - { term: "polemic", gloss: { en: "Writing that attacks another party's position." } }
+  - { term: "apologetic", gloss: { en: "Writing that defends one's own position against attack." } }
+  - { term: "heresiography", gloss: { en: "The modern name for the literature that catalogues sects and doctrines." } }
+  - { term: "category error", gloss: { en: "Describing one tradition with a concept that belongs to another and does not fit it." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback on each answer: terms and branches to identify, passages to explain through their own tradition, descriptions to correct, extracts of the Muslim comparative literature to analyse. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated." }
+  authentic:
+    title: { en: "A comparative textual essay" }
+    minutes: 300
+    brief: { en: "Choose one theme (for example prayer, fasting, law and its interpretation, creation, prophecy, pilgrimage, charity or the authority of the scholar) and two traditions, one of which may be Islam. For each tradition choose one primary text of at most two pages: a passage of scripture, a creed, a legal or a liturgical text. Write 2,000 to 2,500 words. First, present each text in its own setting, explained through that tradition's own commentary or teaching and not through the other's categories. Second, compare: what is shared, what differs, and what only looks alike. Third, if a classical Muslim author described the other tradition on this theme, report what he said and assess it as a historical source against the tradition's own text. Attribute every statement. Do not argue for the truth of either tradition and do not rank them. Append a note listing what you could not verify. An informed adherent of each tradition should be able to read your account of it and say: yes, that is what we hold." }
+    rubric:
+      - { criterion: "Accuracy of description", levels: ["Errors of fact or pejorative labels", "Broadly right, with vagueness or one tradition seen through the other's categories", "Accurate, with correct names and terms for both traditions", "Accurate and nuanced, including internal diversity, in words adherents would accept"] }
+      - { criterion: "Use of primary texts", levels: ["No primary text, or texts only mentioned", "Texts quoted but explained without the tradition's own reading", "Each text presented in its setting and explained through its own tradition", "Texts read closely, with commentary cited and the limits of a translation noted"] }
+      - { criterion: "Comparison", levels: ["Lists features side by side", "Notes likenesses and differences without analysis", "Sorts likenesses into shared, different and only apparent, with reasons", "A precise comparison that explains why the traditions differ where they do"] }
+      - { criterion: "The classical Muslim source", levels: ["Repeated as fact or ignored", "Reported, without assessment", "Reported and assessed for sources, aim and accuracy", "Assessed precisely, separating what it shows about its subject from what it shows about its author"] }
+      - { criterion: "Fairness and attribution", levels: ["Argues for one tradition; claims unattributed", "Mostly neutral; some unattributed claims", "Neutral throughout, every statement attributed", "Neutral, fully attributed, with an honest note of what could not be verified"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of scriptures, figures, branches and terms across the traditions; explanation of an unseen passage through its own tradition together with the correction of a flawed description; and the analysis of an unseen extract from the Muslim comparative literature as a historical source. It is not timed and can be retaken after review, with different material." }
+    blueprint:
+      - { outcome: CMP401.O1, weight: 20, demand: analyze }
+      - { outcome: CMP401.O2, weight: 10, demand: remember }
+      - { outcome: CMP401.O3, weight: 15, demand: apply }
+      - { outcome: CMP401.O4, weight: 15, demand: analyze }
+      - { outcome: CMP401.O5, weight: 10, demand: analyze }
+      - { outcome: CMP401.O6, weight: 10, demand: understand }
+      - { outcome: CMP401.O7, weight: 10, demand: evaluate }
+      - { outcome: CMP401.O8, weight: 10, demand: create }
+labs: [source-comparison, evidence-inspector, timeline-atlas, review-studio]
+scope_notes:
+  en: >-
+    This course describes and compares. It does not adjudicate between religions, it argues neither for nor against
+    the truth of any, and it trains no one in debate or mission. It describes each tradition in terms its adherents
+    would recognise, and it reads the classical Muslim comparative and polemical literature as historical sources,
+    without repeating its refutations in the course's own voice. What Islamic creed holds about other religions is
+    the subject of THE101 and THE201 and is referred to here, not taught again. The legal standing of other
+    communities is described as history; no ruling is drawn for any present case. Coverage is selective: the
+    traditions of China, Japan, Africa and the Americas, and new religious movements, are outside its scope. The
+    Qur'an is cited by number and never typed.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

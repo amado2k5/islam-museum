@@ -1,0 +1,267 @@
+id: SKL501
+kind: core
+title:
+  en: Advanced communication and scholarly criticism
+  ar: التواصل العلمي المتقدم والنقد العلمي
+short:
+  en: Review a piece of research fairly, revise your own under review, and say the same thing well to three different audiences.
+  ar: راجِع بحثًا بإنصاف، ونقِّح بحثك في ضوء المراجعة، وقل الشيء نفسه بإتقان لثلاثة جماهير مختلفة.
+domain: research
+domains: [research, education]
+year: 5
+semester: 10
+hours: 80
+requires: [RES401, SEM501]
+concurrent: []
+description:
+  en: >-
+    Scholarship advances by criticism: someone reads your work closely, says where it fails, and you make it
+    better. This course teaches both sides of that exchange and ends in a full simulation of it. You begin with
+    what criticism is for, in modern peer review and in the classical etiquette of inquiry and disputation, read
+    in a short primer. You learn to read as a reviewer: first the argument, mapped into claims, reasons and
+    assumptions; then the sources, audited citation by citation. You study a model exchange from the tradition,
+    al-Daraqutni's criticisms of the two Sahihs and Ibn Hajar's reply, for its manner. You learn the criteria by
+    which a paper is judged and the biases of those who judge, and you write a review report and a book review.
+    Then the roles reverse: you receive a review of your own paper, answer it point by point and revise. Two
+    modules on clear prose and on writing for different audiences prepare the last task: your revised paper
+    recast as a specialist abstract, a text for general readers and a short talk.
+why:
+  en: >-
+    SEM501 taught you to state other people's positions fairly; this course asks you to judge work, including
+    your own, and to improve it. It runs beside Capstone II and serves it directly: the review, the response and
+    the revision practised here are the ones your capstone draft needs, and the three versions for three
+    audiences prepare its abstract and its defence.
+outcomes:
+  - { id: SKL501.O1, level: evaluate, text: { en: "Critique a research paper in a structured review, revise one's own argument in response to criticism, and communicate the same findings to specialist and general audiences." } }
+  - { id: SKL501.O2, level: understand, text: { en: "Explain the purposes and the ethics of scholarly criticism in modern peer review and in the classical etiquette of inquiry and disputation, naming the sources of each." } }
+  - { id: SKL501.O3, level: analyze, text: { en: "Analyse the argument of a paper into its claim, reasons, evidence, warrants and unstated assumptions." } }
+  - { id: SKL501.O4, level: evaluate, text: { en: "Audit a paper's use of sources by checking citations, quotations and translations against the originals, and judge whether the evidence bears the weight placed on it." } }
+  - { id: SKL501.O5, level: create, text: { en: "Write a review report that summarises fairly, separates major from minor points and gives the author recommendations that can be acted on, in a courteous tone." } }
+  - { id: SKL501.O6, level: apply, text: { en: "Respond to a review point by point and revise the paper accordingly, documenting each change." } }
+  - { id: SKL501.O7, level: apply, text: { en: "Write and edit clear English prose and present Arabic terms, names and sources in it consistently." } }
+  - { id: SKL501.O8, level: create, text: { en: "Recast one piece of research for three audiences: a specialist abstract, a text for general readers and a short talk." } }
+modules:
+  - n: 1
+    title: { en: "Criticism as a scholarly duty", ar: "النقد واجبًا علميًا" }
+    summary: { en: "Why scholars owe one another criticism and what keeps it honest. You study the forms of modern peer review with their strengths and documented failures, then read a short classical primer on the etiquette of inquiry and disputation, with its roles of claimant and questioner, its permitted moves and its rules of conduct. The seminar compares what the two traditions ask of a critic." }
+    outcomes: [SKL501.O2]
+    practice_minutes: 80
+    practice: { en: "Match ten review situations to the form of peer review each describes; identify the move (request for proof, rebuttal or counter-proof) in eight short exchanges; list the rules of conduct in the primer and pair each with a modern reviewer guideline." }
+    primary_source: { en: "Tashkopruzade's short treatise on the etiquette of inquiry and disputation, read in Arabic with support: the learner identifies the roles, the three moves open to the questioner and the rules of conduct with which the treatise closes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What criticism is for", ar: "ما غاية النقد" }, objectives: ["Explain how criticism improves a single work and a whole field", "Distinguish criticism of a work from an attack on its author", "Give an example from an earlier course of a scholar correcting another to the benefit of both"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Peer review: forms, strengths and failures", ar: "التحكيم العلمي: صوره ومحاسنه وعيوبه" }, objectives: ["Describe single-anonymous, double-anonymous and open review", "State what peer review can detect and what it usually cannot", "Give two documented kinds of failure of peer review"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The etiquette of inquiry and disputation: a classical primer", ar: "آداب البحث والمناظرة: قراءة في متن" }, objectives: ["Read the primer in Arabic and outline it", "Define the claimant and the questioner and the three moves open to the questioner", "List the rules of conduct the primer lays on both parties"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Courtesy and candour: what two traditions ask of a critic", ar: "الأدب والصراحة: ما يطلبه التقليدان من الناقد" }, objectives: ["Compare the classical rules of conduct with a modern code for reviewers", "Summarise al-Ghazali's warning about the harms of disputation and his conditions for it", "Write a personal code of six rules for your own reviewing"] }
+  - n: 2
+    title: { en: "Reading as a reviewer I: the argument", ar: "قراءة المحكِّم 1: الحجة" }
+    summary: { en: "A reviewer reads differently from a student: not to learn what a paper says but to test whether it has shown it. You learn to find the claim, the reasons, the evidence and the warrant that connects them, to bring unstated assumptions to the surface, and to map the whole. You end by writing the fair summary with which every good review begins." }
+    outcomes: [SKL501.O3]
+    practice_minutes: 80
+    practice: { en: "Mark claim, reasons, evidence and warrant in six short arguments; state the unstated assumption in each of eight inferences; map the argument of a sample paper and write a 150-word summary its author would accept." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Claim, reason, evidence, warrant", ar: "الدعوى والعلة والدليل ووجه الدلالة" }, objectives: ["Identify the main claim of a paper and its supporting claims", "Distinguish a reason from the evidence offered for it", "State the warrant that links a piece of evidence to a claim"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Finding the unstated assumption", ar: "استخراج المقدمة المضمرة" }, objectives: ["Supply the missing premise of an inference", "Decide whether the missing premise is safe, doubtful or false", "Phrase a question to the author that exposes the assumption without hostility"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Mapping the argument of a paper", ar: "مختبر: رسم خريطة الحجة في بحث" }, objectives: ["Draw an argument map of a sample paper of 3,000 words", "Mark the steps that carry the most weight", "Identify the step most open to objection"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The fair summary", ar: "ورشة: التلخيص المنصف" }, objectives: ["Summarise a paper in 150 words that its author would accept", "State the paper's contribution as the author sees it", "Keep evaluation out of the summary"] }
+  - n: 3
+    title: { en: "Reading as a reviewer II: the sources", ar: "قراءة المحكِّم 2: المصادر" }
+    summary: { en: "An argument can be valid and still rest on sources that do not say what the author says they say. You learn the reviewer's audit: follow the citations, compare quotations and translations with the originals, and ask whether a few examples have been made to stand for a whole literature. In Islamic studies this is where reviewing most often finds its faults, and where it most needs Arabic." }
+    outcomes: [SKL501.O4]
+    practice_minutes: 80
+    practice: { en: "Check twenty citations of a sample paper against supplied source pages and classify each as accurate, loose, misleading or unfindable; compare six translated quotations with their Arabic and note every shift of meaning; say for four claims whether the evidence cited could support them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Citation checking: does the source say that?", ar: "تدقيق الإحالات: هل يقول المصدر ذلك؟" }, objectives: ["Follow a citation to its source and judge whether it supports the sentence it is attached to", "Classify a faulty citation: wrong place, wrong sense, second-hand or unfindable", "Decide how many citations to sample and which ones"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Quotations and translations under audit", ar: "تدقيق الاقتباسات والترجمات" }, objectives: ["Compare a quotation with its source word for word", "Compare a translation with its Arabic and name each shift of meaning", "Detect a quotation cut so that its sense changes"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Does the evidence bear the weight?", ar: "هل يحتمل الدليل ما حُمِّل؟" }, objectives: ["Judge whether the examples given can represent the whole they are said to represent", "Notice the sources an author should have used and did not", "Distinguish what a source establishes from what the author infers from it"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Source audit of a sample paper", ar: "مختبر: تدقيق مصادر بحث نموذجي" }, objectives: ["Audit a sample of fifteen citations and quotations in a paper", "Record each finding with the source page", "Write the paragraph of a review that reports the audit"] }
+  - n: 4
+    title: { en: "Models of criticism in the tradition", ar: "نماذج من النقد في التراث" }
+    summary: { en: "The tradition criticised even its most honoured books, and replied to its critics with care. You read entries from al-Daraqutni's list of objections to reports in the two Sahihs and Ibn Hajar's answers to them five centuries later. HAD401 treats the substance; here you study the manner: precision in stating a fault, and a reply that concedes, distinguishes or rejects with reasons. You grade nothing yourself." }
+    outcomes: [SKL501.O2, SKL501.O4]
+    practice_minutes: 80
+    practice: { en: "State two of al-Daraqutni's objections in one precise sentence each; classify Ibn Hajar's replies to five objections as concession, distinction or rejection; match six classical works to the genre of criticism each belongs to." }
+    primary_source: { en: "Two entries from al-Daraqutni's al-Tatabbu' and Ibn Hajar's replies to them in Hady al-sari, read in Arabic with support: the learner states each objection precisely and classifies each reply as concession, distinction or rejection, without grading the reports." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "A critic of the two Sahihs: al-Daraqutni", ar: "ناقد للصحيحين: الدارقطني" }, objectives: ["Describe what al-Daraqutni set out to do in al-Tatabbu'", "Read two of his entries in Arabic and state each objection precisely", "Report how Ibn Hajar and modern studies characterise the kind of fault he notes"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A reply that takes the critic seriously: Ibn Hajar", ar: "جواب يأخذ النقد مأخذ الجد: ابن حجر" }, objectives: ["Read in Arabic Ibn Hajar's general answer and his replies to the same two entries", "Identify where he concedes, where he distinguishes and where he rejects", "Describe the tone in which he treats the critic"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Refutation, supplement and gloss: the genres of criticism", ar: "الرد والاستدراك والحاشية: أنواع الكتابة النقدية" }, objectives: ["Define the refutation, the supplementary correction and the gloss as genres", "Give one named example of each with author and death date", "Compare each genre with a modern form: the rejoinder, the corrigendum and the commentary"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What made this exchange good criticism?", ar: "ما الذي جعل هذه المحاورة نقدًا جيدًا؟" }, objectives: ["List the features that made the exchange useful to later readers", "Identify what a modern reviewer can imitate in it", "State why studying the manner of the exchange does not license you to grade reports"] }
+  - n: 5
+    title: { en: "Judging a paper: criteria, fallacies and bias", ar: "الحكم على البحث: المعايير والمغالطات والتحيز" }
+    summary: { en: "A judgment needs stated criteria, or it is only a reaction. You learn five that journals commonly use, review the fallacies and unfair moves from LOG201 as they appear in papers and in reviews, and examine the reviewer: the pull of one's own school, one's teachers, a famous name or a familiar conclusion. You practise scoring a paper and defending each score." }
+    outcomes: [SKL501.O3, SKL501.O1]
+    practice_minutes: 80
+    practice: { en: "Score two sample papers on five criteria with a sentence of justification for each score; identify the fallacy or unfair move in ten sentences taken from sample reviews; rewrite four biased review comments as fair ones." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Five criteria", ar: "خمسة معايير" }, objectives: ["State the criteria of originality, soundness of argument, quality of evidence, clarity and significance", "Apply each criterion to a sample paper", "Explain why a paper may be publishable although you disagree with its conclusion"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Fallacies and unfair moves, in papers and in reviews", ar: "المغالطات والأساليب غير المنصفة في البحوث والمراجعات" }, objectives: ["Recognise attack on the person, the straw man and the guessing of motives", "Recognise the reviewer's own unfair moves: demanding a different paper, vague dismissal, moving the standard", "Replace an unfair comment with a fair one"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Knowing your own bias", ar: "معرفة المحكِّم بتحيزه" }, objectives: ["Describe confirmation bias and bias toward status, school and language", "Identify a conclusion you would be inclined to accept too easily and one you would resist", "State when a reviewer should declare an interest or decline"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Scoring a paper against criteria", ar: "ورشة: تقدير بحث وفق المعايير" }, objectives: ["Score a sample paper on each criterion", "Justify each score with a reference to the text", "Compare your scores with a model and explain the differences"] }
+  - n: 6
+    title: { en: "Writing the review report", ar: "كتابة تقرير التحكيم" }
+    summary: { en: "A review is written for two readers: an editor who must decide and an author who must revise. You learn its parts, how to sort your observations into the few that matter and the many that do not, and how to be firm about the work and courteous to the person. You learn the reviewer's duties of confidentiality and of declaring conflicts, then draft a full report." }
+    outcomes: [SKL501.O5, SKL501.O2]
+    practice_minutes: 80
+    practice: { en: "Sort twenty observations on a sample paper into major, minor and not worth saying; rewrite six harsh or vague comments so that the author can act on them; mark the breaches of a reviewer's duties in three short fictional cases." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The parts of a report", ar: "أجزاء التقرير" }, objectives: ["List the parts of a review: summary, assessment, major points, minor points and recommendation", "Explain what the editor needs from each part and what the author needs", "Outline a report from your notes on a sample paper"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Major and minor: sorting your observations", ar: "الجوهري والثانوي: ترتيب الملاحظات" }, objectives: ["Distinguish a point on which the conclusion depends from one that does not", "Limit the major points to those the author must answer", "Number the points so that a response can follow them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Tone and the reviewer's duties", ar: "النبرة وواجبات المحكِّم" }, objectives: ["Phrase a serious objection firmly and without contempt", "State the duties of confidentiality, promptness and declaring conflicts of interest", "Explain why a reviewer does not use an unpublished paper's ideas"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Drafting a review", ar: "ورشة: صياغة تقرير تحكيم" }, objectives: ["Draft a review of 800 words on a sample paper", "Include the findings of your source audit", "Check the draft against a list of the faults of bad reviews"] }
+  - n: 7
+    title: { en: "The book review and public criticism", ar: "مراجعة الكتب والنقد العلني" }
+    summary: { en: "Most criticism a scholar publishes is a book review. You learn what a review owes its readers and the book's author, compare three sample reviews of differing quality, and review a book you have studied in this programme. The last lesson turns to criticism in public and online: naming people, correcting errors, and the difference between an argument and a campaign." }
+    outcomes: [SKL501.O5, SKL501.O2, SKL501.O7]
+    practice_minutes: 80
+    practice: { en: "Rank three sample reviews and justify the ranking against stated criteria; write the opening and the closing paragraph of a review of a set book; rewrite an intemperate online comment as a short, signed, reasoned criticism." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a book review does", ar: "ما وظيفة مراجعة الكتاب" }, objectives: ["State what a review must tell its reader: what the book argues, how well, and for whom it is useful", "Distinguish a review from a summary and from a notice", "Plan a review of 900 words"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Three sample reviews compared", ar: "مقارنة ثلاث مراجعات نموذجية" }, objectives: ["Identify in each sample the summary, the assessment and the evidence for the assessment", "Mark where a reviewer is unfair or merely descriptive", "Rank the three and justify the ranking"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Reviewing a book you studied in this programme", ar: "ورشة: مراجعة كتاب درسته في البرنامج" }, objectives: ["Choose a modern study from an earlier course and state its argument fairly", "Assess it on two criteria with evidence from its pages", "Write the review in 900 words"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Criticism in public: names, corrections and the internet", ar: "النقد أمام الجمهور: الأسماء والتصويب والشبكة" }, objectives: ["State what you owe a person you criticise by name", "Correct your own published error promptly and visibly", "Distinguish reasoned public criticism from a campaign against a person"] }
+  - n: 8
+    title: { en: "Receiving criticism", ar: "تلقّي النقد" }
+    summary: { en: "Now your own paper is under review. You learn to read a review of your work once for feeling and then again for content, to answer it point by point in a response letter, and to tell the cases where the reviewer is wrong from those where you are. A reviewer's misunderstanding is usually evidence that the paper was unclear, and that too is something to fix." }
+    outcomes: [SKL501.O6]
+    practice_minutes: 80
+    practice: { en: "Sort the points of a sample review into accept, accept in part and decline with reasons; write replies to five reviewer comments of different kinds; find the faults in a defensive sample response letter and repair them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Reading a review of your own work", ar: "قراءة مراجعة لعملك" }, objectives: ["Restate each point of a review in neutral words", "Separate what the reviewer asks for from how it is said", "Sort the points into accept, accept in part and decline"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The response letter, point by point", ar: "خطاب الرد: نقطة نقطة" }, objectives: ["Quote or number each point and answer it directly", "State the change made and where it can be found", "Thank the reviewer without flattery"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "When the reviewer is wrong, and when you are", ar: "حين يخطئ المحكِّم وحين تخطئ أنت" }, objectives: ["Decline a request with evidence and courtesy", "Treat a reviewer's misreading as a sign that the text must be made clearer", "Withdraw a claim you cannot support and say so plainly"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Drafting a response", ar: "ورشة: صياغة الرد" }, objectives: ["Draft a response letter to a review of your own paper", "List the changes the response commits you to", "Check the letter for defensive or dismissive wording"] }
+  - n: 9
+    title: { en: "Revising the argument", ar: "تنقيح الحجة" }
+    summary: { en: "Revision in response to criticism is mostly revision of the argument, not of the wording. You learn the honest options for a claim under pressure: narrow it, qualify it or give it up. You add the evidence that was missing and meet the counter-argument in the text itself, rebuild the structure with a reverse outline where needed, and spend a long session revising your own paper." }
+    outcomes: [SKL501.O6, SKL501.O3]
+    practice_minutes: 80
+    practice: { en: "Narrow or qualify five overstated claims so that the evidence given supports them; add a counter-argument and a reply to two sample paragraphs; make a reverse outline of a sample paper and propose a better order." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Narrowing, qualifying, withdrawing", ar: "التضييق والتقييد والرجوع عن الدعوى" }, objectives: ["Narrow a claim to what the evidence covers", "Qualify a claim honestly without emptying it", "Explain how the tradition regarded a scholar's retraction of an earlier view"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The missing evidence and the counter-argument", ar: "الدليل الناقص والاعتراض المقابل" }, objectives: ["Add evidence where a reviewer found a gap, or mark the gap as a limit", "State the strongest counter-argument in the text and answer it", "Keep the answer proportionate to the objection"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Restructuring with a reverse outline", ar: "ورشة: إعادة البناء بالمخطط العكسي" }, objectives: ["Write one sentence for what each paragraph of your paper does", "Find paragraphs that repeat, wander or come in the wrong place", "Reorder the paper and rewrite its joints"] }
+      - { n: 4, kind: project, minutes: 70, title: { en: "Revision session on your paper", ar: "مشروع: جلسة تنقيح لبحثك" }, objectives: ["Carry out the changes your response letter promised", "Record each change in a change log with the point it answers", "Mark what you could not fix and why"] }
+  - n: 10
+    title: { en: "Clear prose", ar: "وضوح العبارة" }
+    summary: { en: "Readers judge an argument partly by how hard they must work to follow it. You learn the principles of the clear sentence and the coherent paragraph, and the particular problems of English prose about Arabic sources: technical terms, transliteration, names, dates and translated quotations. The workshop edits two pages of your own paper, sentence by sentence." }
+    outcomes: [SKL501.O7]
+    practice_minutes: 80
+    practice: { en: "Revise fifteen tangled sentences; repair the cohesion of three paragraphs; correct a sample page for inconsistent transliteration, unglossed terms and unattributed translations." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sentences: actors, actions and length", ar: "الجملة: الفاعل والفعل والطول" }, objectives: ["Put the actor in the subject and the action in the verb", "Break a sentence that carries more than one main idea", "Cut words that add nothing"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Paragraphs, cohesion and signposts", ar: "الفقرة والترابط وعلامات الطريق" }, objectives: ["Begin sentences with what the reader already knows and end with what is new", "Open a paragraph with a sentence that states its point", "Use signposts sparingly and accurately"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Arabic terms and sources in English prose", ar: "المصطلحات والمصادر العربية في النثر الإنجليزي" }, objectives: ["Gloss a technical term at first use and then use it in one sense", "Apply one transliteration scheme and give names with death dates", "Present a translated quotation with its source and the translator named"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Editing two pages", ar: "ورشة: تحرير صفحتين" }, objectives: ["Edit two pages of your paper sentence by sentence", "Read the result aloud and mark where you stumble", "Record the three faults you commit most often"] }
+  - n: 11
+    title: { en: "Different audiences", ar: "اختلاف الجمهور" }
+    summary: { en: "The same finding must be said differently to a specialist, to a general reader and to a room of listeners, and it must stay true each time. You learn to analyse an audience, then write three versions of your paper's findings: a specialist abstract, a text for general readers that drops the jargon and keeps the accuracy, and a short talk with its visual material and its answers to questions." }
+    outcomes: [SKL501.O8, SKL501.O7]
+    practice_minutes: 80
+    practice: { en: "Describe three audiences for a sample finding and what each already knows; rewrite a specialist paragraph for general readers and check it for lost accuracy; cut a sample talk outline from twelve points to five." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Audience analysis", ar: "تحليل الجمهور" }, objectives: ["Describe an audience by what it knows, what it wants and what it may misunderstand", "Decide what to keep, explain and leave out for each audience", "State the one thing each audience should remember"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The specialist abstract", ar: "ورشة: الملخص للمتخصصين" }, objectives: ["Write an abstract of 200 words with question, sources, method, finding and limit", "Choose keywords a specialist would search for", "Write the Arabic counterpart of the abstract"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing for general readers", ar: "ورشة: الكتابة للقارئ العام" }, objectives: ["Write 600 words on your findings for an educated reader outside the field", "Replace or explain every technical term", "Check each simplification against the paper so that nothing false is said"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The short talk", ar: "ورشة: الحديث القصير" }, objectives: ["Plan a seven-minute talk with one main point and three supports", "Prepare visual material that can be read at a glance and described aloud", "Prepare answers to three likely questions, including one hostile question"] }
+  - n: 12
+    title: { en: "The peer-review simulation", ar: "محاكاة التحكيم العلمي" }
+    summary: { en: "The whole cycle, once, with your own work. In round one you review a supplied paper. In round two your paper is reviewed, by a reader where you have one and in every case by yourself with the reviewer's form after an interval, and you write the response. In round three you submit the revised paper with its change log and its three versions for three audiences." }
+    outcomes: [SKL501.O1, SKL501.O5, SKL501.O6, SKL501.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval of the terms, criteria and duties of the course; a check of each part of the simulation file against its contents list; a final read of the revised paper against the reviews to confirm that every point was answered." }
+    lessons:
+      - { n: 1, kind: project, minutes: 70, title: { en: "Round one: you review", ar: "مشروع: الجولة الأولى: أنت المحكِّم" }, objectives: ["Map the argument and audit the sources of the supplied paper", "Write the review report with a recommendation", "Check the report against your own code for reviewing"] }
+      - { n: 2, kind: project, minutes: 70, title: { en: "Round two: you are reviewed and respond", ar: "مشروع: الجولة الثانية: يُحكَّم بحثك وتردّ" }, objectives: ["Obtain a reader's review where you can, and review your own paper with the reviewer's form after an interval", "Sort the points and decide the action on each", "Write the response letter"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Round three: the revised paper in three versions", ar: "مشروع: الجولة الثالثة: البحث المنقَّح في ثلاث صيغ" }, objectives: ["Complete the revision and the change log", "Finalise the abstract, the text for general readers and the talk", "Assemble the simulation file in order"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review of the course", ar: "مراجعة المقرر" }, objectives: ["Recall the parts of a review, the criteria and the reviewer's duties without notes", "State what you learned about your own writing from being reviewed", "Name two habits you will carry into the capstone defence"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Tashkopruzade (Ahmad ibn Mustafa, d. 968/1561), Risalat al-adab fi 'ilm adab al-bahth wa-l-munazara.", note: { en: "A short primer on the roles, moves and manners of disputation. Read in Arabic in module 1." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, Book 1: Kitab al-'ilm, the chapter on the harms of disputation and the conditions under which it is permitted.", note: { en: "A warning about what debate does to the debater. Summarised in module 1." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Faqih wa-l-mutafaqqih, the chapters on the etiquette of debate.", note: { en: "A hadith scholar's rules for arguing about law. Further reading for module 1." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Daraqutni (d. 385/995), al-Ilzamat wa-l-tatabbu'.", note: { en: "Objections to reports in the two Sahihs. Two entries are read in module 4 as a model of precise criticism." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Hady al-sari, the introduction to Fath al-bari, the chapter on the criticised reports.", note: { en: "The replies to al-Daraqutni, read in module 4 as a model of answering a critic." } }
+  - { id: r6, kind: secondary, access: library, cite: "Jonathan A. C. Brown, The Canonization of al-Bukhari and Muslim: The Formation and Function of the Sunni Hadith Canon (Brill, 2007).", note: { en: "Places the criticism of the two Sahihs in its history. Background for module 4." } }
+  - { id: r7, kind: secondary, access: library, cite: "Larry Benjamin Miller, Islamic Disputation Theory: The Uses and Rules of Argument in Medieval Islam (Springer, 2020).", note: { en: "The history of the discipline to which the primer of module 1 belongs." } }
+  - { id: r8, kind: secondary, access: library, cite: "Walter Edward Young, The Dialectical Forge: Juridical Disputation and the Evolution of Islamic Law (Springer, 2017).", note: { en: "How disputation shaped legal doctrine. Further reading for modules 1 and 4." } }
+  - { id: r9, kind: reference, access: open, cite: "Committee on Publication Ethics (COPE), Ethical Guidelines for Peer Reviewers (2013; version 2, 2017).", note: { en: "The modern code compared with the classical rules in module 1 and applied in module 6." } }
+  - { id: r10, kind: secondary, access: library, cite: "Stephen Toulmin, The Uses of Argument (Cambridge University Press, 1958).", note: { en: "The source of the vocabulary of claim, data and warrant used in module 2." } }
+  - { id: r11, kind: secondary, access: purchase, cite: "Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research (University of Chicago Press, 1995; 4th ed. 2016).", note: { en: "On claims, reasons, evidence and acknowledging objections. The companion to modules 2 and 9." } }
+  - { id: r12, kind: secondary, access: purchase, cite: "Anthony Weston, A Rulebook for Arguments (Hackett, 1987; 5th ed. 2017).", note: { en: "A short handbook of argument and fallacy. Review for module 5." } }
+  - { id: r13, kind: secondary, access: purchase, cite: "Wendy Laura Belcher, Writing Your Journal Article in Twelve Weeks: A Guide to Academic Publishing Success (SAGE, 2009; 2nd ed. University of Chicago Press, 2019).", note: { en: "On reading reviews and writing a response. Further reading for modules 8 and 9." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "Joseph M. Williams, Style: Toward Clarity and Grace (University of Chicago Press, 1990).", note: { en: "The principles of sentence and paragraph taught in module 10." } }
+  - { id: r15, kind: secondary, access: library, cite: "George Orwell, 'Politics and the English Language', Horizon 13 (April 1946).", note: { en: "A short essay on stale and dishonest prose. Read for module 10; in the public domain in many countries." } }
+  - { id: r16, kind: secondary, access: purchase, cite: "Helen Sword, Stylish Academic Writing (Harvard University Press, 2012).", note: { en: "What readable academic prose looks like across fields. Further reading for modules 10 and 11." } }
+  - { id: r17, kind: secondary, access: purchase, cite: "Gerald Graff and Cathy Birkenstein, They Say / I Say: The Moves That Matter in Academic Writing (W. W. Norton, 2006).", note: { en: "Templates for summarising others and answering objections. Further reading for modules 2 and 9." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "Jean-luc Doumont, Trees, Maps, and Theorems: Effective Communication for Rational Minds (Principiae, 2009).", note: { en: "On structuring documents, talks and slides. Further reading for module 11." } }
+terms:
+  - { term: naqd, ar: النقد, gloss: { en: "Criticism: testing a work to separate what is sound from what is not." } }
+  - { term: insaf, ar: الإنصاف, gloss: { en: "Fairness: giving an opponent's case its due." } }
+  - { term: adab al-bahth wa-l-munazara, ar: آداب البحث والمناظرة, gloss: { en: "The etiquette of inquiry and disputation: the classical discipline of ordered debate." } }
+  - { term: munazara, ar: المناظرة, gloss: { en: "A disputation conducted by rules in order to reach the truth." } }
+  - { term: mu'allil, ar: المعلِّل, gloss: { en: "The claimant in a disputation, who maintains a thesis and gives its proof." } }
+  - { term: sa'il, ar: السائل, gloss: { en: "The questioner in a disputation, who tests the claimant's proof." } }
+  - { term: man', ar: المنع, gloss: { en: "Asking for the proof of a premise that has not been established." } }
+  - { term: naqd ijmali, ar: النقض الإجمالي, gloss: { en: "Rebutting a proof as a whole by showing that it leads to something false." } }
+  - { term: mu'arada, ar: المعارضة, gloss: { en: "Setting a counter-proof against the claimant's proof." } }
+  - { term: radd, ar: الرد, gloss: { en: "A refutation: a work written to answer another work." } }
+  - { term: istidrak, ar: الاستدراك, gloss: { en: "A supplementary correction of what an earlier author missed or got wrong." } }
+  - { term: ta'aqqub, ar: التعقّب, gloss: { en: "Following an author's statements with corrections, point by point." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss: comments written on a commentary or a text." } }
+  - { term: ruju', ar: الرجوع, gloss: { en: "A scholar's retraction of a view he earlier held." } }
+  - { term: peer review, ar: التحكيم العلمي, gloss: { en: "Assessment of a work by others qualified in its field before publication." } }
+  - { term: reviewer, ar: المحكِّم, gloss: { en: "A person who assesses a submitted work and reports on it." } }
+  - { term: double-anonymous review, gloss: { en: "Review in which neither author nor reviewer knows the other's name." } }
+  - { term: conflict of interest, ar: تضارب المصالح, gloss: { en: "A tie or stake that could bend a reviewer's judgment." } }
+  - { term: confidentiality, ar: السرّية, gloss: { en: "The reviewer's duty not to share or use an unpublished work." } }
+  - { term: claim, ar: الدعوى, gloss: { en: "What a paper asks its reader to accept." } }
+  - { term: warrant, ar: وجه الدلالة, gloss: { en: "The principle that connects a piece of evidence to a claim." } }
+  - { term: unstated assumption, ar: المقدمة المضمرة, gloss: { en: "A premise an argument needs but does not state." } }
+  - { term: argument map, gloss: { en: "A diagram of a paper's claims and the support each receives." } }
+  - { term: source audit, ar: تدقيق المصادر, gloss: { en: "Checking a paper's citations, quotations and translations against the originals." } }
+  - { term: major point, gloss: { en: "A criticism on which the paper's conclusion depends." } }
+  - { term: minor point, gloss: { en: "A criticism that can be fixed without changing the conclusion." } }
+  - { term: recommendation, ar: التوصية, gloss: { en: "The reviewer's advice: accept, revise or reject." } }
+  - { term: response letter, ar: خطاب الرد, gloss: { en: "An author's point-by-point answer to a review." } }
+  - { term: change log, ar: سجل التغييرات, gloss: { en: "A dated list of what was altered in a work and why." } }
+  - { term: straw man, gloss: { en: "A weakened version of a view, set up to be knocked down." } }
+  - { term: cohesion, ar: الترابط, gloss: { en: "The way each sentence is tied to the one before it." } }
+  - { term: signpost, gloss: { en: "A word or phrase that tells the reader where the argument is going." } }
+  - { term: abstract, ar: الملخص, gloss: { en: "A short summary of question, method, finding and limit for specialists." } }
+  - { term: audience analysis, ar: تحليل الجمهور, gloss: { en: "Working out what readers or listeners know, want and may misunderstand." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice on sample papers and reviews, with model answers to compare. Each workshop product (summary, audit, review, response, abstract) is checked against a list when it is made. Each module ends with a mixed practice set. Nothing is timed; everything can be repeated." }
+  authentic:
+    title: { en: "A peer-review simulation and a revised paper" }
+    minutes: 300
+    brief: { en: "Submit one file with six parts. One: your review of the supplied sample paper, 800 to 1,000 words, with a fair summary, major and minor points, a recommendation, and the results of a source audit of at least ten citations. Two: a paper of your own of 2,500 to 3,500 words, taken from an earlier course of this programme, as it stood before review. Three: the reviews it received: from a reader where you have one, and in every case your own structured review written with the reviewer's form after an interval of at least one week. Four: your response letter, answering every point. Five: the revised paper with a change log that ties each change to the point it answers. Six: the same findings for three audiences: a specialist abstract of 200 words in English and Arabic, a text of 600 words for general readers, and the outline and visual material of a seven-minute talk. Criticise works, not persons. Grade no report and issue no ruling." }
+    rubric:
+      - { criterion: "The review you wrote", levels: ["A reaction without a summary or reasons", "A summary and comments, unsorted or vague", "Fair summary, sorted points, source audit and a usable recommendation", "As before, precise, proportionate and courteous, with each point one the author can act on"] }
+      - { criterion: "Response to criticism", levels: ["Points are ignored or brushed aside", "Most points are answered, some defensively", "Every point is answered with an action or a reason", "Every point answered candidly, with misreadings treated as faults of clarity and unsupported claims withdrawn"] }
+      - { criterion: "Quality of the revision", levels: ["Surface changes only", "Some changes to the argument; the change log is incomplete", "The argument is narrowed or strengthened as the reviews required, with a full change log", "A visibly better paper: sounder claims, added evidence, objections met, limits stated"] }
+      - { criterion: "Clarity of prose", levels: ["Hard to follow; inconsistent terms and transliteration", "Readable with effort; some inconsistency", "Clear sentences and paragraphs; consistent presentation of Arabic", "Economical and exact, a pleasure to read, with nothing sacrificed to ease"] }
+      - { criterion: "Three audiences", levels: ["One text copied three times", "Three texts that differ in length only", "Each version fits its audience and stays accurate", "Each fits its audience, stays accurate, and would make that audience want the paper"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: short answers on the purposes, forms and duties of criticism in both traditions; a review of an unseen short paper with a sample audit of its citations; and a response to a supplied review of a supplied paragraph, with the paragraph revised and rewritten for general readers. It is not timed and can be retaken with different material." }
+    blueprint:
+      - { outcome: SKL501.O1, weight: 15, demand: evaluate }
+      - { outcome: SKL501.O2, weight: 10, demand: understand }
+      - { outcome: SKL501.O3, weight: 15, demand: analyze }
+      - { outcome: SKL501.O4, weight: 15, demand: evaluate }
+      - { outcome: SKL501.O5, weight: 15, demand: create }
+      - { outcome: SKL501.O6, weight: 10, demand: apply }
+      - { outcome: SKL501.O7, weight: 10, demand: apply }
+      - { outcome: SKL501.O8, weight: 10, demand: create }
+labs: [review-studio, argument-map, source-comparison]
+scope_notes:
+  en: >-
+    This course is a simulation: no paper is submitted to a journal and no real author's unpublished work is
+    reviewed. It studies classical criticism of hadith for its manner only; the learner grades no report. It
+    criticises works and never persons, ranks no school, and issues no ruling. It does not train or certify
+    journal reviewers or editors. Completing it is a record of study, not a degree, a credit, an ijaza or a
+    professional qualification.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

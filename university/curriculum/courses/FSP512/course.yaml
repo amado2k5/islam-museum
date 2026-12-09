@@ -1,0 +1,277 @@
+id: FSP512
+kind: elective
+track: fiqh-usul
+elective_index: 4
+title:
+  en: "Contemporary published case analysis"
+  ar: "تحليل القرارات والفتاوى المعاصرة المنشورة"
+short:
+  en: "Published resolutions and fatwas read as texts: how they are built, how they reason, and where two of them part. No ruling is given."
+  ar: "القرارات والفتاوى المنشورة تُقرأ نصوصًا: كيف تُبنى وكيف تستدل وأين يفترق بعضها عن بعض، من غير إفتاء."
+domain: fiqh
+domains: [fiqh, usul, research]
+year: 5
+semester: 10
+hours: 80
+requires: [USL302, FSP410, FSP510, FSP511]
+concurrent: []
+description:
+  en: >-
+    This course closes the fiqh track. Its material is published documents only: the resolutions of the
+    International Islamic Fiqh Academy and of the Islamic Fiqh Council of the Muslim World League, the printed
+    fatwa collections of bodies such as the Egyptian Dar al-Ifta', the standards of the accounting organisation
+    for Islamic financial institutions, and the classical fatwa collections that stand behind the genre. They are
+    studied as texts. You learn what the classical manuals say a fatwa is and how it differs from a judgment, how
+    the modern bodies are composed and how they work, and how to take a resolution apart: the question as framed,
+    the facts assumed, the legal characterisation, the evidence, the method, the ruling, its conditions and any
+    recorded dissent. You then read documents on medical, financial, devotional and technological questions with
+    the tools of the three earlier electives, and compare documents that reason differently. The course carries
+    the track's culminating work, a comparison of documented scholarly reasoning on one question. It gives no
+    ruling for anyone, answers no real question and ranks no school or body. Every practice case is plainly
+    fictional.
+why:
+  en: >-
+    The earlier electives taught the reading of a school from inside, the comparison of legal methods, and the use
+    of maxims and purposes. Modern published documents draw on all three at once. Analysing them is the fitting
+    test of the track and good preparation for the capstone, where the same discipline of attribution applies.
+outcomes:
+  - { id: FSP512.O1, level: understand, text: { en: "Explain what a fatwa is in classical theory, how it differs from a judgment, and what the manuals on the conduct of the mufti require." } }
+  - { id: FSP512.O2, level: remember, text: { en: "Recall the main classical fatwa collections and the modern bodies that publish collective opinions, with their dates and publications." } }
+  - { id: FSP512.O3, level: apply, text: { en: "Read a published resolution or fatwa in Arabic and identify its question, assumed facts, characterisation, evidence, ruling, conditions and any dissent." } }
+  - { id: FSP512.O4, level: analyze, text: { en: "Analyse the reasoning of a published document by relating each step to school positions, methods of legal theory, maxims and purposes." } }
+  - { id: FSP512.O5, level: analyze, text: { en: "Compare the documented reasoning of two or more bodies or scholars on one question and locate exactly where they part." } }
+  - { id: FSP512.O6, level: evaluate, text: { en: "Assess whether a published document's reasoning is complete and consistent by its own stated method, without saying which ruling is correct." } }
+  - { id: FSP512.O7, level: apply, text: { en: "Verify a document at its official source and record its publication data so that an analysis of it can be checked." } }
+  - { id: FSP512.O8, level: create, text: { en: "Produce a comparison of documented scholarly reasoning on one question that gives no fatwa and ranks no school." } }
+modules:
+  - n: 1
+    title: { en: "Documents, not rulings", ar: "وثائق تُدرس لا أحكام تُصدر" }
+    summary: { en: "The course begins with its limits. You study what it means to treat a resolution or a fatwa as a text with an author, a date, an audience and a method, and why analysing one is a different act from issuing one or applying one. You learn the kinds of document, how to find each at its official source and record it, and you choose the question on which your culminating comparison will be written." }
+    outcomes: [FSP512.O2, FSP512.O7]
+    practice_minutes: 60
+    practice: { en: "Classify fifteen documents by kind and issuing body; find three resolutions at their official source and record body, session, place, date and publication; write a half-page proposal naming a question and at least three published documents on it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Analysing is not issuing", ar: "التحليل غير الإفتاء" }, objectives: ["Distinguish analysing a document from issuing a ruling and from applying one to a case", "Restate the boundary of the track in your own words", "Identify in five sample sentences where a writer slips from analysis into ruling"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kinds of published document", ar: "أنواع الوثائق المنشورة" }, objectives: ["Distinguish an individual fatwa, a collective resolution, a standard, a statement and a court judgment", "State what kind of authority each claims for itself", "Classify ten sample documents"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Finding and recording a document at its source", ar: "الوصول إلى الوثيقة في مصدرها وتوثيقها" }, objectives: ["Locate a resolution in the issuing body's own publication", "Record body, session, place, date, title and publication data", "Explain why a document quoted from a news report or a summary is not used"] }
+      - { n: 4, kind: project, minutes: 70, title: { en: "Choosing a question", ar: "اختيار المسألة" }, objectives: ["State four criteria for a workable question", "Confirm that at least three published documents with stated reasoning exist on it", "Write a provisional proposal for the culminating work"] }
+  - n: 2
+    title: { en: "The fatwa in classical theory", ar: "الفتوى في النظر الفقهي الموروث" }
+    summary: { en: "Before reading modern documents you learn what the tradition says a fatwa is. al-Qarafi distinguishes it from a judge's ruling and from an act of government. Ibn al-Salah and al-Nawawi set out the ranks of muftis, the conditions of the office and the manners of answering. Ibn al-Qayyim and Ibn 'Abidin treat the change of fatwa with time, place and custom. These texts give the criteria by which the tradition itself judged an answer, and the course will use them." }
+    outcomes: [FSP512.O1, FSP512.O6]
+    practice_minutes: 60
+    practice: { en: "Tabulate al-Qarafi's differences between a fatwa and a judgment; list the ranks of muftis in Ibn al-Salah with the mark of each; state the conditions under which Ibn 'Abidin says a ruling built on custom changes, with his examples." }
+    primary_source: { en: "al-Qarafi, al-Ihkam fi tamyiz al-fatawa 'an al-ahkam, the opening questions, and Ibn al-Salah, Adab al-mufti wa-l-mustafti, the section on the ranks of muftis: read in Arabic." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "al-Qarafi: fatwa, judgment and act of government", ar: "القرافي: الفتوى والحكم وتصرّف الإمام" }, objectives: ["Read the opening questions of the book in Arabic", "State three differences between a fatwa and a judgment", "Explain why the distinction matters for reading a modern resolution"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn al-Salah and al-Nawawi on the mufti", ar: "ابن الصلاح والنووي في أدب المفتي" }, objectives: ["Read the section on the ranks of muftis in Arabic", "List the ranks from the independent to the one who transmits his school", "State the manners of answering that the manuals require"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Change of fatwa with time and custom", ar: "تغيّر الفتوى بتغيّر الزمان والعرف" }, objectives: ["Summarise Ibn al-Qayyim's chapter on the change of fatwa and its examples", "State Ibn 'Abidin's thesis on rulings built on custom", "Identify the limits both authors place on such change"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What the manuals require of an answer", ar: "ما تشترطه كتب أدب الفتوى في الجواب" }, objectives: ["List six requirements of a sound answer from the manuals", "Explain the weight the manuals give to saying that one does not know", "Summarise Caeiro's comparison of four manuals across periods"] }
+  - n: 3
+    title: { en: "From fatwa collections to law books", ar: "من كتب الفتاوى إلى كتب الفروع" }
+    summary: { en: "Fatwas were collected for a thousand years before any academy met. You survey the great collections and what makes them different in kind: records of real questions and answers, such as al-Wansharisi's Mi'yar, and digests of the authoritative opinions of a school under the name of fatwas, such as the Fatawa Hindiyya. You read a classical fatwa, study Hallaq's thesis that fatwas fed the growth of the law books, and compare the anatomy of a classical answer with a modern one." }
+    outcomes: [FSP512.O1, FSP512.O2, FSP512.O3]
+    practice_minutes: 60
+    practice: { en: "Place ten classical collections by school, region and century; set out one fatwa from the Mi'yar as question, facts, answer and evidence; list three ways the collection differs from a digest such as the Fatawa Hindiyya; summarise Hallaq's thesis in 150 words." }
+    primary_source: { en: "al-Wansharisi, al-Mi'yar al-mu'rib, one question and its answer: read in Arabic, separating the question as put, the facts it reports, the answer and the authorities the mufti cites." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The classical collections", ar: "كتب الفتاوى والنوازل" }, objectives: ["Name ten collections with school, region and century", "Distinguish a record of questions and answers from a digest of a school's opinions", "Explain how collections were arranged and used"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A fatwa from the Mi'yar", ar: "فتوى من المعيار المعرب" }, objectives: ["Read one question and answer in Arabic", "Separate the question, the facts, the answer and the evidence", "Identify the earlier Maliki authorities the mufti relies on"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How fatwas entered the law books", ar: "كيف دخلت الفتاوى كتب الفروع" }, objectives: ["State Hallaq's thesis and the evidence he gives", "Describe what Powers shows from the Maghribi collections about law in practice", "Explain what is lost when a fatwa is stripped of its case"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A classical answer and a modern one", ar: "جواب قديم وجواب حديث" }, objectives: ["Compare the parts of a classical fatwa with those of a modern resolution", "Note what each makes explicit and leaves unstated", "Record the differences in audience and authority"] }
+  - n: 4
+    title: { en: "Modern institutions of collective opinion", ar: "مؤسسات الاجتهاد الجماعي المعاصرة" }
+    summary: { en: "The twentieth century added new forms: the state mufti's office with its printed registers, and councils of scholars who vote on a text. You study the Egyptian Dar al-Ifta', the academy at al-Azhar, the International Islamic Fiqh Academy of the Organisation of Islamic Cooperation, the Islamic Fiqh Council of the Muslim World League, the Saudi bodies, the councils of South and Southeast Asia, and the standard-setting body for Islamic finance. For each you learn its composition, procedure and publications, and the questions scholars have raised about collective opinion." }
+    outcomes: [FSP512.O2, FSP512.O7]
+    practice_minutes: 60
+    practice: { en: "Build a table of eight bodies with founding date, seat, composition, procedure and publication; describe in a paragraph how a resolution of each of the two international academies is produced; list three questions scholars have raised about collective opinion, with a source for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The state mufti and the Dar al-Ifta'", ar: "مفتي الدولة ودار الإفتاء" }, objectives: ["Describe the founding and work of the Egyptian Dar al-Ifta' following Skovgaard-Petersen", "Describe its printed collection of fatwas and how it is arranged", "Explain how a state office changes the setting of a fatwa"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The two international academies", ar: "المجمعان الفقهيان الدوليان" }, objectives: ["State when and under what organisation each academy was founded", "Describe the procedure from research papers through discussion to a voted text", "Name the publication in which each prints its resolutions"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Other bodies and standard-setters", ar: "هيئات أخرى وجهات وضع المعايير" }, objectives: ["Describe the academy at al-Azhar and the Saudi council and committee with their publications", "Name the main bodies of India, Indonesia and Malaysia and what Hooker shows of the Indonesian ones", "Explain what a Shari'a standard for finance is and how it differs from a fatwa"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Collective opinion and its critics", ar: "الاجتهاد الجماعي وما قيل فيه" }, objectives: ["State the case made for collective deliberation, with its appeal to early practice", "Report three questions raised about it: membership, independence and the status of the result", "State both sides in terms their holders would accept"] }
+  - n: 5
+    title: { en: "The anatomy of a resolution", ar: "بنية القرار المجمعي" }
+    summary: { en: "A resolution is a short text with a fixed form: a preamble naming the session and the papers reviewed, the clauses of decision, often conditions, and recommendations. Much of its reasoning lies outside it, in the research papers and the recorded discussion that the academy's journal prints. You read one resolution together with that background, study how dissent, reservation and later revision are recorded, and design the record in which every document of the course will be entered." }
+    outcomes: [FSP512.O3, FSP512.O7]
+    practice_minutes: 60
+    practice: { en: "Mark the parts of three resolutions; for one, list the research papers behind it and note two arguments from the discussion that the final text does not mention; enter three documents in the fixed record with every field completed." }
+    primary_source: { en: "One resolution of the International Islamic Fiqh Academy with its research papers and discussion as printed in Majallat Majma' al-Fiqh al-Islami: read in Arabic, comparing the voted text with the debate behind it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The parts of a resolution", ar: "أجزاء القرار" }, objectives: ["Identify preamble, decision clauses, conditions and recommendations", "Distinguish a decision from a recommendation in wording and force", "Recognise the formulas by which a body defers a question"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A resolution and the debate behind it", ar: "قرار وما وراءه من بحوث ومناقشات" }, objectives: ["Read one resolution and a selection of its discussion in Arabic", "List the positions taken in the discussion", "State what the voted text keeps and what it leaves out"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Dissent, reservation and revision", ar: "المخالفة والتحفظ والمراجعة" }, objectives: ["Describe how a member's dissent or reservation is recorded", "Give one documented case of a recorded dissent and one of a body returning to a question", "Explain why a dissent belongs in the record of a document"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The record for one document", ar: "بطاقة الوثيقة الواحدة" }, objectives: ["Define the fields: body, date, question as framed, facts assumed, characterisation, evidence, method, ruling, conditions and dissent", "Enter two documents in the record", "Revise the fields in the light of what did not fit"] }
+  - n: 6
+    title: { en: "The analytical toolkit", ar: "عدّة التحليل" }
+    summary: { en: "Modern documents use a recognisable set of moves. They first form a picture of the facts, often from experts; they characterise the new matter in the categories of the law; they derive an answer from school precedent or argue from texts, maxims and purposes; and they may invoke necessity, need or widespread hardship. Some select among the schools' opinions or combine them, on which the classical jurists held differing views. You learn to name each move, with its classical discussion, and map one document's reasoning." }
+    outcomes: [FSP512.O3, FSP512.O4, FSP512.O6]
+    practice_minutes: 60
+    practice: { en: "Label every move in two short documents with its technical name; state the classical positions on combining the opinions of different schools, with references; map the reasoning of one resolution and mark the step on which the conclusion most depends." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Picturing the facts", ar: "تصوّر المسألة" }, objectives: ["Explain the saying that judging a thing depends on first conceiving it", "Identify where a document states the facts it assumes and their source", "Explain how a different picture of the facts yields a different answer without any difference of law"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Characterisation and derivation from precedent", ar: "التكييف الفقهي والتخريج" }, objectives: ["Define legal characterisation and give two examples from published documents", "Define derivation of a new case from a school's precedent", "Explain how two characterisations of one contract lead to two rulings"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Necessity, need, and selecting or combining opinions", ar: "الضرورة والحاجة والتخيّر بين المذاهب والتلفيق" }, objectives: ["State the conditions the jurists set on an appeal to necessity and to need", "Report the classical positions on following the easier opinions and on combining schools in one act", "Identify these moves in two documents"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Argument studio: mapping a resolution", ar: "مختبر الحِجاج: رسم استدلال قرار" }, objectives: ["Break one resolution's reasoning into premises of fact, of text and of method", "Link each premise to its source in the document or its background papers", "Mark the premise an objector would challenge first"] }
+  - n: 7
+    title: { en: "Medical documents", ar: "وثائق في المسائل الطبية" }
+    summary: { en: "Medicine put questions the old books had not met in this form. You read the two best-known resolutions on the definition of death, one from the International Islamic Fiqh Academy and one from the Islamic Fiqh Council in Makka, which are worded differently, and the Academy's resolution on organ transplantation beside an earlier fatwa. You study how medical facts enter the reasoning, who supplies them, and which maxims and purposes the documents invoke. The cases are documents; nothing here is medical or legal advice." }
+    outcomes: [FSP512.O3, FSP512.O4, FSP512.O5]
+    practice_minutes: 60
+    practice: { en: "Enter the two resolutions on the definition of death in the record and mark each difference of wording; list the maxims and purposes the transplantation resolution invokes with the classical source of each; state where the two bodies part and whether the difference is one of fact, characterisation or method." }
+    primary_source: { en: "The resolution of the International Islamic Fiqh Academy on resuscitation equipment, adopted at Amman in 1986, and the resolution of the Islamic Fiqh Council of the Muslim World League on the same subject, adopted at Makka in 1987: read in Arabic, side by side." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The question and the documents", ar: "المسألة ووثائقها" }, objectives: ["State the question as each body framed it", "Describe the part played by medical seminars and expert testimony", "List the documents and their dates in order"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Two resolutions on the definition of death", ar: "قراران في تعريف الوفاة" }, objectives: ["Read both resolutions in Arabic", "Record the exact wording of each on when death is established", "State what each permits and on what condition"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A resolution on transplantation and an earlier fatwa", ar: "قرار في زراعة الأعضاء وفتوى سابقة" }, objectives: ["Read the resolution and one earlier published fatwa in Arabic", "List the cases each distinguishes and the conditions attached", "Identify the maxims and purposes each invokes"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "How facts enter legal reasoning", ar: "كيف تدخل الوقائع العلمية في الاستدلال الفقهي" }, objectives: ["Summarise the analysis of Padela and his co-authors of the deliberations on brain death", "Distinguish a disagreement about medical fact from one about legal characterisation", "Explain why later medical knowledge can date a document without faulting its method"] }
+  - n: 8
+    title: { en: "Financial documents", ar: "وثائق في المعاملات المالية" }
+    summary: { en: "Finance has produced the largest body of documents and the clearest cases of bodies differing or changing their minds. You read the Academy's resolution on the sale at a stated profit to one who has ordered the purchase, then follow one arrangement, the purchase on credit for resale for cash, through three resolutions and a standard that treat it differently. You study the majority resolutions on insurance and on bank interest beside the dissents and contrary decisions that are also on record, and build a matrix." }
+    outcomes: [FSP512.O3, FSP512.O4, FSP512.O5]
+    practice_minutes: 60
+    practice: { en: "Enter the three resolutions and the standard on purchase for resale in the record; build a matrix that shows how each characterises the arrangement, what it permits and why; summarise one recorded dissent on insurance with its reasoning in its author's terms." }
+    primary_source: { en: "The resolutions of the Islamic Fiqh Council of the Muslim World League on purchase on credit for resale for cash, of 1998 and 2003, with the resolution of the International Islamic Fiqh Academy adopted at Sharjah in 2009: read in Arabic and compared." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Sale at a stated profit to the one who orders", ar: "المرابحة للآمر بالشراء" }, objectives: ["Read the Academy's resolution in Arabic", "State how it treats the promise to buy and on what conditions", "Relate the classical disagreement over a binding promise to the resolution"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "One arrangement in four documents", ar: "التورّق في أربع وثائق" }, objectives: ["Read the three resolutions in Arabic and the standard's statement of its basis", "Record how each defines the arrangement it rules on", "State what changed between the first document and the later ones"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Insurance and bank interest: majority texts and recorded dissent", ar: "التأمين والفوائد المصرفية: قرارات الأكثرية والمخالفات المسجّلة" }, objectives: ["State the majority resolutions on commercial insurance and their reasoning", "Summarise the recorded dissent of Mustafa al-Zarqa in his own terms", "Describe the differing published decisions on bank interest as El-Gamal documents them"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A comparison matrix", ar: "جدول المقارنة" }, objectives: ["Set the four documents on one arrangement in a matrix by field", "Locate the field in which they first diverge", "State whether the divergence is of fact, characterisation, evidence or method"] }
+  - n: 9
+    title: { en: "Documents on worship and the calendar", ar: "وثائق في العبادات والتقويم" }
+    summary: { en: "Old questions return in new conditions. You study the published positions on fixing the start of the lunar month by sighting, by calculation, or by sighting aided by calculation, and on the times of prayer and fasting in very high latitudes where the signs of the day fail. Several bodies have ruled on each with the same texts before them. You read the documents and ask where they differ: in the reading of a report, in the weight given to modern astronomy, or in method." }
+    outcomes: [FSP512.O3, FSP512.O4, FSP512.O5]
+    practice_minutes: 60
+    practice: { en: "Enter three documents on the start of the month and two on high latitudes in the record; list the reports and verses each cites by reference and how each reads them; state the classical precedents each document appeals to, with the source." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sighting and calculation: the classical background", ar: "الرؤية والحساب: الخلفية الموروثة" }, objectives: ["State the position of the majority of classical jurists and the minority view some later jurists recorded", "Explain the classical question of differing horizons", "Identify what modern astronomy changes in the facts and what it does not"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Three published positions on the start of the month", ar: "ثلاثة مواقف منشورة في إثبات الشهر" }, objectives: ["Read the Academy's resolution and two other published documents in Arabic", "Record the role each gives to calculation", "State the textual reading on which each rests"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Prayer and fasting in high latitudes", ar: "الصلاة والصيام في البلاد ذات خطوط العرض العالية" }, objectives: ["Read two published documents on the question in Arabic", "State the methods of estimation each allows and for which regions", "Identify the report and the analogy each relies on"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Same texts, different documents", ar: "نصوص واحدة ووثائق مختلفة" }, objectives: ["Classify the differences among the documents as of fact, of reading or of method", "Relate each difference of method to a principle studied in FSP510", "Describe the differences without preferring a document"] }
+  - n: 10
+    title: { en: "Documents on technology and new forms of contract", ar: "وثائق في التقنية والعقود المستحدثة" }
+    summary: { en: "New means of dealing raise the question of what an old term now covers. You read the Academy's resolution on concluding contracts by modern means of communication, which turns on what the contracting session is; the resolutions that treat paper money as currency in its own right and recognise rights in intellectual work; and recent documents on digital currencies, where bodies have differed or have deferred. You learn to read a deferral as a documented position with its own reasons." }
+    outcomes: [FSP512.O3, FSP512.O4, FSP512.O6]
+    practice_minutes: 60
+    practice: { en: "Set out how the resolution on modern communication characterises the contracting session and what it excepts; state the reasoning by which paper money was given the rulings of gold and silver; analyse one document that defers a question and list the reasons it gives." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Contracts by modern means of communication", ar: "إجراء العقود بآلات الاتصال الحديثة" }, objectives: ["Read the resolution in Arabic", "State how it treats parties who are present in speech and absent in place", "List the contracts it excepts and the reason given"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Paper money and rights in intellectual work", ar: "النقود الورقية والحقوق المعنوية" }, objectives: ["State the characterisation of paper money the academies adopted and the alternatives they set aside", "State the consequence for exchange and for alms", "Describe the resolution on intellectual rights and the concept of property it relies on"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Digital currencies: differing and deferring", ar: "العملات الرقمية: اختلاف وتوقّف" }, objectives: ["Describe at least two published positions and one deferral", "Identify the factual questions on which the documents say more is needed", "Explain why a deferral is recorded as a position and not as silence"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Testing completeness and consistency", ar: "اختبار تمام الاستدلال واتساقه" }, objectives: ["State five checks of a document by its own method: facts, characterisation, evidence, treatment of objections and conditions", "Apply them to one document from this module", "Report what the document shows and does not show, without stating a ruling"] }
+  - n: 11
+    title: { en: "Comparing documented reasoning", ar: "مقارنة الاستدلالات الموثّقة" }
+    summary: { en: "The method of the culminating work. You set the documents on your question in a matrix by field, find the first field in which they diverge, and trace each side's step back to the school position, principle of method, maxim or purpose it relies on, with a classical reference. You learn to write the comparison without deciding it, to keep each body's reasoning in its own terms, and to say plainly what the published record does not contain." }
+    outcomes: [FSP512.O4, FSP512.O5, FSP512.O8]
+    practice_minutes: 60
+    practice: { en: "Complete the matrix for your question; write the paragraph that locates the divergence and one page tracing each side's key step to its classical basis; mark every evaluative word in your draft and replace it with an attributed statement." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "The matrix for your question", ar: "جدول مسألتك" }, objectives: ["Enter each document on your question in the matrix by field", "Check each entry against the document's own wording", "Mark the fields in which the documents agree"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Locating the divergence", ar: "تحديد موضع الافتراق" }, objectives: ["Identify the first field in which the documents diverge", "Classify the divergence as of fact, characterisation, evidence or method", "Test whether a later difference follows from the first"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Tracing a step to its classical basis", ar: "ردّ خطوة الاستدلال إلى أصلها الموروث" }, objectives: ["Find the school position or principle a document relies on in a classical source", "Note where a document departs from the relied-upon position of the school it cites", "Record the reference with edition, volume and page"] }
+      - { n: 4, kind: project, minutes: 70, title: { en: "Writing without deciding", ar: "الكتابة من غير ترجيح" }, objectives: ["Draft the central section of the comparison", "State each body's reasoning in terms it would accept", "State what the published record does not contain"] }
+  - n: 12
+    title: { en: "Drafting, audit and defence", ar: "الصياغة والتدقيق والمناقشة" }
+    summary: { en: "The last module makes the work checkable and keeps it inside its limits. You audit your citations against the documents, test the draft for fairness and for any sentence that rules, and practise on a plainly fictional enquiry the hardest discipline of the track: explaining to someone who wants an answer why a comparison of documents is not one, and where such a person properly turns. The review looks back over the four electives." }
+    outcomes: [FSP512.O6, FSP512.O7, FSP512.O8]
+    practice_minutes: 60
+    practice: { en: "Recheck every third citation against its document and log corrections; remove or rewrite every sentence in the draft that states a ruling in your own voice; write a reply of 200 words to a plainly fictional enquirer that explains what your comparison is and is not." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Auditing the citations", ar: "تدقيق الإحالات" }, objectives: ["Recheck a stated sample of citations against the documents", "Log and correct each error", "Confirm that each document was consulted in its official publication"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Case studio: a fictional enquiry and the limits of analysis", ar: "مختبر الحالات: استفتاء متخيَّل وحدود التحليل" }, objectives: ["Explain to a fictional enquirer why a comparison of documents is not a fatwa", "State where a person with a real question properly turns", "Identify the facts of a real case that no published document can know"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Scope, limits and appendix", ar: "حدود البحث وملحقه" }, objectives: ["Write the statement of scope and limits", "Assemble the list of documents with full publication data", "Add the audit log and the matrix as appendices"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Defence and review of the track", ar: "المناقشة ومراجعة المسار" }, objectives: ["Answer in writing six questions a specialist reader might put to your comparison", "Recall the bodies, publications and analytical terms without notes", "State what the four electives together have and have not equipped you to do"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Ibn al-Salah (d. 643/1245), Adab al-mufti wa-l-mustafti.", note: { en: "The classical manual on the conduct of the mufti. Read in module 2." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "al-Nawawi (d. 676/1277), Adab al-fatwa wa-l-mufti wa-l-mustafti, from the introduction to al-Majmu' sharh al-Muhadhdhab.", note: { en: "al-Nawawi's reworking of Ibn al-Salah's manual. Reference for module 2." } }
+  - { id: r3, kind: primary, access: library, cite: "Shihab al-Din al-Qarafi (d. 684/1285), al-Ihkam fi tamyiz al-fatawa 'an al-ahkam wa-tasarrufat al-qadi wa-l-imam. English: The Criterion for Distinguishing Legal Opinions from Judicial Rulings and the Administrative Acts of Judges and Rulers, trans. Mohammad H. Fadel (Yale University Press, 2017).", note: { en: "On the difference between a fatwa, a judgment and an act of government. Read in module 2." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "Ibn Qayyim al-Jawziyya (d. 751/1350), I'lam al-muwaqqi'in 'an Rabb al-'alamin.", note: { en: "The chapter on the change of fatwa is used in module 2." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Ibn 'Abidin (d. 1252/1836), Nashr al-'arf fi bina' ba'd al-ahkam 'ala al-'urf, in Majmu'at rasa'il Ibn 'Abidin.", note: { en: "The classical treatise on rulings built on custom. Used in module 2." } }
+  - { id: r6, kind: primary, access: library, cite: "Ahmad al-Wansharisi (d. 914/1508), al-Mi'yar al-mu'rib wa-l-jami' al-mughrib 'an fatawi ahl Ifriqiya wa-l-Andalus wa-l-Maghrib, ed. Muhammad Hajji and others, 13 vols (Rabat and Beirut, 1981).", note: { en: "The great Maliki collection of real questions and answers. Read in module 3." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Fatawa al-Hindiyya, also called al-Fatawa al-'Alamgiriyya, compiled by a committee of Hanafi scholars in the eleventh/seventeenth century.", note: { en: "A digest of Hanafi opinions under the name of fatwas. Used in module 3." } }
+  - { id: r8, kind: primary, access: open, cite: "Majallat Majma' al-Fiqh al-Islami (Jeddah: International Islamic Fiqh Academy), with the Academy's collected resolutions. English: Resolutions and Recommendations of the Council of the Islamic Fiqh Academy 1985 to 2000 (Jeddah: Islamic Research and Training Institute, Islamic Development Bank, 2000).", note: { en: "The Academy's resolutions with the papers and discussions behind them. Read in modules 5 and 7 to 10." } }
+  - { id: r9, kind: primary, access: open, cite: "Qararat al-Majma' al-Fiqhi al-Islami bi-Makka al-Mukarrama (Makka: Muslim World League).", note: { en: "The collected resolutions of the Islamic Fiqh Council. Read in modules 7 to 9." } }
+  - { id: r10, kind: primary, access: open, cite: "Accounting and Auditing Organization for Islamic Financial Institutions, al-Ma'ayir al-shar'iyya; English: Shari'ah Standards (Manama: AAOIFI).", note: { en: "Standards for finance, each with a statement of its basis. Used in modules 4 and 8." } }
+  - { id: r11, kind: primary, access: library, cite: "al-Fatawa al-islamiyya min Dar al-Ifta' al-Misriyya (Cairo: al-Majlis al-A'la li-l-Shu'un al-Islamiyya, from 1980).", note: { en: "The printed collection of the Egyptian state mufti's office. Used in modules 4, 7 and 9." } }
+  - { id: r12, kind: primary, access: library, cite: "Fatawa al-Lajna al-Da'ima li-l-Buhuth al-'Ilmiyya wa-l-Ifta', compiled by Ahmad b. 'Abd al-Razzaq al-Duwaysh (Riyadh).", note: { en: "The printed fatwas of the Saudi permanent committee. Used in modules 4 and 9." } }
+  - { id: r13, kind: secondary, access: library, cite: "Muhammad Khalid Masud, Brinkley Messick and David S. Powers (eds), Islamic Legal Interpretation: Muftis and Their Fatwas (Harvard University Press, 1996).", note: { en: "The standard collection of studies of fatwas from all periods." } }
+  - { id: r14, kind: secondary, access: library, cite: "Jakob Skovgaard-Petersen, Defining Islam for the Egyptian State: Muftis and Fatwas of the Dar al-Ifta (Brill, 1997).", note: { en: "The history of the Egyptian state mufti's office. Read for module 4." } }
+  - { id: r15, kind: secondary, access: library, cite: "Wael B. Hallaq, 'From Fatwas to Furu': Growth and Change in Islamic Substantive Law', Islamic Law and Society 1 (1994).", note: { en: "On how fatwas entered the law books. Read for module 3." } }
+  - { id: r16, kind: secondary, access: library, cite: "David S. Powers, Law, Society, and Culture in the Maghrib, 1300 to 1500 (Cambridge University Press, 2002).", note: { en: "Case studies drawn from the Mi'yar. Read for module 3." } }
+  - { id: r17, kind: secondary, access: library, cite: "M. B. Hooker, Indonesian Islam: Social Change through Contemporary Fatawa (Allen and Unwin; University of Hawai'i Press, 2003).", note: { en: "On the fatwa bodies of Indonesia and their documents. Read for module 4." } }
+  - { id: r18, kind: secondary, access: library, cite: "Wael B. Hallaq, Shari'a: Theory, Practice, Transformations (Cambridge University Press, 2009).", note: { en: "For the classical institution of the mufti and its modern transformation." } }
+  - { id: r19, kind: secondary, access: library, cite: "Mahmoud A. El-Gamal, Islamic Finance: Law, Economics, and Practice (Cambridge University Press, 2006).", note: { en: "Documents and analyses the financial resolutions and their critics. Read for module 8." } }
+  - { id: r20, kind: secondary, access: library, cite: "Alexandre Caeiro, 'The Shifting Moral Universes of the Islamic Tradition of Ifta': A Diachronic Study of Four Adab al-Fatwa Manuals', The Muslim World 96 (2006).", note: { en: "Compares four manuals on the mufti across periods. Read for module 2." } }
+  - { id: r21, kind: secondary, access: library, cite: "Aasim I. Padela, Ahsan Arozullah and Ebrahim Moosa, 'Brain Death in Islamic Ethico-Legal Deliberation: Challenges for Applied Islamic Bioethics', Bioethics 27 (2013).", note: { en: "An analysis of the deliberations behind the resolutions on death. Read for module 7." } }
+  - { id: r22, kind: secondary, access: library, cite: "Muhammad Qasim Zaman, Modern Islamic Thought in a Radical Age: Religious Authority and Internal Criticism (Cambridge University Press, 2012).", note: { en: "For the modern debates on consensus and collective reasoning. Read for module 4." } }
+terms:
+  - { term: fatwa, ar: الفتوى, gloss: { en: "A scholar's non-binding answer to a question of law." } }
+  - { term: mufti, ar: المفتي, gloss: { en: "The scholar who gives a fatwa." } }
+  - { term: mustafti, ar: المستفتي, gloss: { en: "The person who asks for a fatwa." } }
+  - { term: hukm al-qadi, ar: حكم القاضي, gloss: { en: "A judge's ruling, binding on the parties to a case." } }
+  - { term: adab al-mufti, ar: أدب المفتي, gloss: { en: "The literature on the qualifications and conduct of the mufti." } }
+  - { term: nazila, ar: النازلة, gloss: { en: "A new case that calls for an answer; plural nawazil." } }
+  - { term: qarar, ar: القرار, gloss: { en: "A resolution adopted by a council of scholars." } }
+  - { term: tawsiya, ar: التوصية, gloss: { en: "A recommendation attached to a resolution, without the force of a decision." } }
+  - { term: majma' fiqhi, ar: المجمع الفقهي, gloss: { en: "A standing academy of jurists that deliberates and votes." } }
+  - { term: ijtihad jama'i, ar: الاجتهاد الجماعي, gloss: { en: "Collective reasoning by a group of scholars on one question." } }
+  - { term: mi'yar shar'i, ar: المعيار الشرعي, gloss: { en: "A Shari'a standard for a financial contract or practice." } }
+  - { term: mukhalafa, ar: المخالفة, gloss: { en: "A member's recorded dissent from a resolution." } }
+  - { term: tahaffuz, ar: التحفّظ, gloss: { en: "A member's recorded reservation on part of a resolution." } }
+  - { term: tawaqquf, ar: التوقّف, gloss: { en: "Deferring a question without ruling on it." } }
+  - { term: tasawwur al-mas'ala, ar: تصوّر المسألة, gloss: { en: "Forming an accurate picture of the facts before ruling." } }
+  - { term: takyif fiqhi, ar: التكييف الفقهي, gloss: { en: "Characterising a new matter in the categories of the law." } }
+  - { term: takhrij, ar: التخريج, gloss: { en: "Deriving the answer to a new case from a school's precedent." } }
+  - { term: tahqiq al-manat, ar: تحقيق المناط, gloss: { en: "Verifying that the ground of a rule is present in a case." } }
+  - { term: mustanad, ar: المستند, gloss: { en: "The stated basis of a ruling or a standard." } }
+  - { term: darura, ar: الضرورة, gloss: { en: "Necessity, which permits what is otherwise forbidden on strict conditions." } }
+  - { term: haja, ar: الحاجة, gloss: { en: "Need, a lesser degree than necessity." } }
+  - { term: "'umum al-balwa", ar: عموم البلوى, gloss: { en: "A hardship so widespread that it is hard to avoid." } }
+  - { term: talfiq, ar: التلفيق, gloss: { en: "Combining the opinions of different schools within one act." } }
+  - { term: tatabbu' al-rukhas, ar: تتبّع الرخص, gloss: { en: "Seeking out the easier opinion of each school." } }
+  - { term: mura'at al-khilaf, ar: مراعاة الخلاف, gloss: { en: "Giving some effect to the view of those who disagree." } }
+  - { term: "'urf", ar: العرف, gloss: { en: "Custom, on which some rulings are built." } }
+  - { term: majlis al-'aqd, ar: مجلس العقد, gloss: { en: "The contracting session within which offer and acceptance must meet." } }
+  - { term: murabaha, ar: المرابحة, gloss: { en: "A sale at cost plus a stated profit." } }
+  - { term: tawarruq, ar: التورّق, gloss: { en: "Buying on credit and reselling to a third party for cash." } }
+  - { term: ta'min, ar: التأمين, gloss: { en: "Insurance, commercial or cooperative." } }
+  - { term: ru'yat al-hilal, ar: رؤية الهلال, gloss: { en: "Sighting the new crescent to begin the lunar month." } }
+  - { term: hisab falaki, ar: الحساب الفلكي, gloss: { en: "Astronomical calculation of the lunar month." } }
+  - { term: mawt al-dimagh, ar: موت الدماغ, gloss: { en: "Brain death, as the published resolutions discuss it." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice on published documents, with model analyses for self-correction. Every module ends with a practice set. From module 5 each document read is entered in the fixed record, and from module 11 the matrix for the culminating work is checked stage by stage. Practice cases are plainly fictional. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A comparison of documented scholarly reasoning on one question" }
+    minutes: 540
+    brief: { en: "This is the culminating work of the fiqh track. Choose from the course list one question on which at least three published documents by different bodies or scholars exist, at least two of which reach different conclusions or reach one conclusion by different reasoning. Consult each document in its official publication and record it in the fixed form. Set the documents in a matrix by field: the question as framed, the facts assumed, the characterisation, the evidence, the method, the ruling, its conditions and any dissent. Locate the first field in which they diverge and classify the divergence. Trace each side's key step to the school position, principle of method, maxim or purpose it relies on, with a reference to a classical source read in Arabic. Report any published criticism of each document. Write 3,500 to 4,500 words with a statement of scope and limits, the matrix and an audit log. Give no fatwa. Do not say which document is right, do not rank schools or bodies, and do not apply anything to a real person's case." }
+    rubric:
+      - { criterion: "Documentation", levels: ["Documents are quoted from summaries or reports", "Documents are identified but publication data are incomplete", "Each document is consulted in its official publication and fully recorded", "Background papers and recorded dissents are also used, and the audit log shows the citations were rechecked"] }
+      - { criterion: "Analysis of each document", levels: ["Conclusions are listed without reasoning", "Reasoning is summarised without its parts", "Each document is taken apart by field and its moves are named correctly", "The analysis also shows what each document assumes without stating and tests it by its own method"] }
+      - { criterion: "Comparison and location of divergence", levels: ["Documents are described one after another", "Differences are noted but not located", "The first point of divergence is located and classified", "The comparison shows how later differences follow from the first and what the documents share"] }
+      - { criterion: "Link to the classical sources", levels: ["No classical source is used", "Classical sources are named at second hand", "Each key step is traced to a classical source read in Arabic with a reference", "The tracing notes where a document departs from the relied-upon position of the school it cites"] }
+      - { criterion: "Restraint and fairness", levels: ["Gives a ruling or declares a document right", "Mostly neutral, with some verdicts of the writer's own", "No ruling, no ranking, every judgment attributed", "Each body is represented in terms it would accept and the statement of scope makes the limits of the work plain"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall and explanation of the classical theory of the fatwa, the collections and the modern bodies; analysis by field of one unseen published resolution in Arabic; and comparison of two short unseen documents on one question, locating and classifying their divergence without stating a ruling. It is not timed and can be retaken after review, with different documents." }
+    blueprint:
+      - { outcome: FSP512.O1, weight: 10, demand: understand }
+      - { outcome: FSP512.O2, weight: 10, demand: remember }
+      - { outcome: FSP512.O3, weight: 20, demand: apply }
+      - { outcome: FSP512.O4, weight: 20, demand: analyze }
+      - { outcome: FSP512.O5, weight: 15, demand: analyze }
+      - { outcome: FSP512.O6, weight: 15, demand: evaluate }
+      - { outcome: FSP512.O7, weight: 5, demand: apply }
+      - { outcome: FSP512.O8, weight: 5, demand: create }
+labs: [fiqh-comparison, argument-map, source-comparison, ethical-case-studio]
+scope_notes:
+  en: >-
+    This course studies how jurists reasoned in published documents; it gives no ruling for any person's case and
+    ranks no school and no body. Only published documents are analysed, each consulted in its official
+    publication, and each is treated as a text to study and not as guidance to follow or reject. The course does
+    not say which resolution is correct, does not answer real questions, and offers no medical, financial or legal
+    advice. Every practice case is plainly fictional. Documents on political conflict are outside its list of
+    questions. A learner with a real question is directed to qualified scholars.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

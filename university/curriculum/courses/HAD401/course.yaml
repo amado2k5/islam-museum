@@ -1,0 +1,279 @@
+id: HAD401
+kind: core
+title:
+  en: "Advanced hadith research seminar"
+  ar: "حلقة بحث متقدمة في الحديث"
+short:
+  en: "Editions and manuscripts of the collections, hidden defects, the great commentaries and modern scholarship on hadith, reported fairly and never graded."
+  ar: "طبعات كتب الحديث ومخطوطاتها، وعلم العلل، والشروح الكبرى، والدراسات الحديثة في الحديث، بعرض منصف ومن غير حكم مستقل على الأحاديث."
+domain: hadith
+domains: [hadith]
+year: 4
+semester: 7
+hours: 80
+requires: [HAD301, ARB301]
+concurrent: []
+description:
+  en: >-
+    HAD301 taught you to trace a report through the sources and to tabulate its variants. This seminar asks what
+    stands behind each of those sources, and how scholars, classical and modern, have evaluated what you found. You
+    begin with the printed page: a hadith in a modern book is an editor's decision about a transmitted text, and
+    you learn the transmissions, recensions and editions of the major collections. You then read the commentary
+    tradition, above all Ibn Hajar's Fath al-bari and al-Nawawi on Muslim, as the place where chains, variants and
+    meaning were weighed together. Two modules study hidden defects as a field: its literature and its documented
+    cases, including al-Daraqutni's criticisms of reports in the two Sahihs and the replies to him. You then meet
+    modern scholarship: the Western academic debate from Goldziher and Schacht to Motzki and their critics, and
+    modern Muslim scholarship with its own debates. Every position is attributed to those who hold it. You compare
+    documented assessments and never issue a grading of your own. You finish with a reproducible dossier on one
+    report.
+why:
+  en: >-
+    SYN501 requires this course. The hadith and transmission track begins here: HSP410 studies the compilers'
+    methods, HSP510 narrator disambiguation, HSP511 variant analysis, and HSP512 historical hadith research with
+    the track's comparison of documented assessments. RES401, taken in the same semester, supplies the source
+    criticism used in the modules on modern scholarship, and HER401 follows with manuscripts.
+outcomes:
+  - { id: HAD401.O1, level: analyze, text: { en: "Investigate one report across its editions, variant chains and attributed evaluations, and present the findings so that another reader can reproduce them." } }
+  - { id: HAD401.O2, level: understand, text: { en: "Describe how the major collections were transmitted, which recensions and editions exist, and what an editor's apparatus records." } }
+  - { id: HAD401.O3, level: apply, text: { en: "Read a passage of Fath al-bari and of al-Nawawi's commentary on Muslim in Arabic and extract its treatment of chain, variants and meaning." } }
+  - { id: HAD401.O4, level: understand, text: { en: "Explain what a hidden defect is, and name the kinds the critics describe and the principal works of the field." } }
+  - { id: HAD401.O5, level: analyze, text: { en: "Analyse a documented case of a disputed report: set out the critic's objection, the evidence of the chains and the replies, without adding a grading." } }
+  - { id: HAD401.O6, level: understand, text: { en: "State accurately the main positions in Western academic scholarship on hadith and the responses to them, each with its proponents and its evidence." } }
+  - { id: HAD401.O7, level: evaluate, text: { en: "Evaluate an argument about the dating or reliability of a body of reports by examining its assumptions, evidence and inferences, and represent the opposing view fairly." } }
+  - { id: HAD401.O8, level: create, text: { en: "Compile a reproducible dossier on one report: sources, editions, chain diagram, variant table, attributed assessments and a log of every search." } }
+modules:
+  - n: 1
+    title: { en: "From transmission to edition: a hadith in print", ar: "من الرواية إلى الطبعة: الحديث في الكتاب المطبوع" }
+    summary: { en: "You start with something concrete: one hadith as it appears in two printed editions of the Sahih of al-Bukhari, with different numbers and small differences of wording. To explain the differences you learn how the book passed from al-Bukhari through al-Firabri to later transmitters, how al-Yunini collated the transmissions in the seventh century of the Hijra, and how the Sultaniyya edition printed his text at Bulaq. You learn to read the marginal signs that record variants between transmissions, and the numbering systems in use." }
+    outcomes: [HAD401.O2]
+    practice_minutes: 80
+    practice: { en: "Compare three further reports across two editions and classify every difference; expand the marginal signs on a Sultaniyya page; convert ten references between numbering systems; write the paragraph an edition's introduction ought to contain about its sources." }
+    primary_source: { en: "One hadith of the Sahih of al-Bukhari in the Sultaniyya edition with its marginal signs, set beside a modern numbered edition: the learner records every difference of wording, sign and number, and explains each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "One hadith, two editions", ar: "حديث واحد في طبعتين" }, objectives: ["Compare one hadith in two printed editions and list every difference", "Distinguish differences of wording from differences of numbering and layout", "State what an edition's introduction should tell a reader about its sources"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "From al-Bukhari to al-Yunini: the transmissions of the Sahih", ar: "من البخاري إلى اليونيني: روايات الصحيح" }, objectives: ["Name al-Firabri and three later transmitters of the Sahih", "Explain what al-Yunini's collation did and what his signs record", "Explain why Ibn Hajar based his commentary on one transmission and noted the others"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Printing the collections: Bulaq, India and after", ar: "طباعة كتب الحديث: بولاق والهند وما بعدهما" }, objectives: ["Describe the Sultaniyya edition of 1311 to 1313 AH and its basis", "Describe in outline the nineteenth-century Indian lithographed and printed editions of the collections", "Explain the numbering of Muhammad Fu'ad 'Abd al-Baqi and its relation to Wensinck's Concordance"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Reading an apparatus and a concordance", ar: "قراءة حواشي التحقيق والمعجم المفهرس" }, objectives: ["Read the marginal signs of the Sultaniyya page for one hadith", "Read the critical apparatus of a modern edition for the same hadith", "Convert a reference between two numbering systems and record both"] }
+  - n: 2
+    title: { en: "Recensions, manuscripts and audition records", ar: "الروايات والنسخ الخطية والسماعات" }
+    summary: { en: "Not every collection reached us in one form. The Muwatta of Malik survives in several recensions that differ in content and order. The Musnad of Ahmad was transmitted, with additions, by his son 'Abd Allah. The early Musannaf works of 'Abd al-Razzaq and Ibn Abi Shayba reached print from few manuscripts. You learn how a collection was transmitted as a book, what the audition records on a manuscript prove, and how other Muslim traditions formed corpora of their own. HAD202 described the collections; this module studies their transmission as books." }
+    outcomes: [HAD401.O2]
+    practice_minutes: 80
+    practice: { en: "Locate one report in two recensions of the Muwatta and describe the difference; label reader, auditors, place and date in three described audition records; match ten collections to tradition, compiler and death date; explain in a paragraph the risk of an edition that rests on one manuscript." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Muwatta and its recensions", ar: "الموطأ ورواياته" }, objectives: ["Name the recension of Yahya b. Yahya al-Laythi and that of al-Shaybani and describe how they differ", "Explain why a report may stand in one recension and not in another", "Cite the Muwatta with the recension named"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Books that grew: the Musnad and the Musannaf works", ar: "كتب نمت في الرواية: المسند والمصنفات" }, objectives: ["Describe the roles of 'Abd Allah b. Ahmad and al-Qati'i in the transmission of the Musnad", "Describe the Musannaf of 'Abd al-Razzaq and its importance for the study of early transmission", "Explain what is at stake when a printed edition rests on a single manuscript"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Audition records and the life of a manuscript", ar: "طباق السماع وحياة النسخة" }, objectives: ["Read a described audition record: reader, auditors, place and date", "Explain what such a record proves about a copy and what it does not", "Summarise recent findings on the transmission of hadith books after the age of the compilers"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Other corpora: Twelver, Zaydi and Ibadi collections", ar: "مدوّنات أخرى: كتب الحديث عند الإمامية والزيدية والإباضية" }, objectives: ["Name the four books of Twelver Shi'i hadith with their compilers and death dates", "Name one Zaydi and one Ibadi collection as their own traditions describe them", "State two differences of principle between Sunni and Twelver approaches to chains, in each side's own terms"] }
+  - n: 3
+    title: { en: "The commentary tradition I: Fath al-bari", ar: "الشروح ١: فتح الباري" }
+    summary: { en: "Ibn Hajar's Fath al-bari is the place where the whole apparatus of hadith scholarship is brought to bear on one book. Its introduction, Hady al-sari, explains and defends the Sahih point by point. The commentary gathers the paths of each report, notes differences between transmissions of the book, weighs variant wordings, reports the jurists and reconciles apparent conflicts. You learn its structure and read one chapter closely, extracting what it does under each heading. ARB401 trains the prose; here you read for method." }
+    outcomes: [HAD401.O3]
+    practice_minutes: 80
+    practice: { en: "Analyse two further chapters of Fath al-bari under the five headings; trace six of Ibn Hajar's cross-references to their sources and record edition, volume and page; list the authorities he cites in one chapter with what each contributes." }
+    primary_source: { en: "Ibn Hajar, Fath al-bari, the commentary on the first hadith of the Sahih, on actions and intentions, with the relevant part of Hady al-sari: read in Arabic and analysed under the headings chain, paths, variant wordings, meaning and reconciliation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Hady al-sari: an introduction that is also a defence", ar: "هدي الساري: مقدمة هي دفاع أيضًا" }, objectives: ["Outline the sections of Hady al-sari and what each explains or defends", "Explain what al-Bukhari's chapter headings are and why commentators study them", "Locate the sections that answer criticisms of reports and of narrators"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The first hadith in Fath al-bari", ar: "الحديث الأول في فتح الباري" }, objectives: ["Extract Ibn Hajar's account of the chain and of its single line through its first generations", "List the variant wordings he records and the transmissions they come from", "Summarise his discussion of why al-Bukhari opened the book with this report"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How Ibn Hajar gathers the paths", ar: "كيف يجمع ابن حجر طرق الحديث" }, objectives: ["Explain how Ibn Hajar uses other collections to complete the wording of a report", "Recognise his terms for corroborating paths", "Trace one cross-reference from the commentary to its source"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A commentary analysed under five headings", ar: "تحليل الشرح في خمسة محاور" }, objectives: ["Analyse a second chapter of Fath al-bari under chain, paths, variants, meaning and reconciliation", "Record each cited authority with a reference", "State what the commentary establishes and what it leaves open"] }
+  - n: 4
+    title: { en: "The commentary tradition II: al-Nawawi on Muslim and the wider tradition", ar: "الشروح ٢: شرح النووي على مسلم وسائر الشروح" }
+    summary: { en: "al-Nawawi's commentary on Muslim is shorter and more juristic than Fath al-bari, with an introduction that is a compact manual of hadith science. You compare the two commentators on a report both treat, then widen the view: al-Khattabi's early commentaries, the work of al-Qadi 'Iyad on Muslim that al-Nawawi used, Ibn Rajab on the Forty, and the genre that reconciles conflicting reports, from al-Shafi'i and Ibn Qutayba to al-Tahawi. You learn to read a reconciliation as a documented argument." }
+    outcomes: [HAD401.O3, HAD401.O5]
+    practice_minutes: 80
+    practice: { en: "Compare al-Nawawi and Ibn Hajar on two further reports in a table of what each includes; place ten commentaries on a timeline with region; analyse two reconciliations from Ibn Qutayba or al-Tahawi as claim, objection and resolution, naming the step used." }
+    primary_source: { en: "al-Nawawi, al-Minhaj sharh Sahih Muslim, selected sections of the introduction and the commentary on one hadith also treated in Fath al-bari, with a chapter of Ibn Qutayba's Ta'wil mukhtalif al-hadith: read in Arabic and compared in a table." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "al-Nawawi's introduction", ar: "مقدمة النووي لشرح مسلم" }, objectives: ["Summarise al-Nawawi's account of Muslim's method and conditions", "State his position on the epistemic standing of the reports of the two Sahihs and the view of Ibn al-Salah that he discusses", "List the technical terms he defines there"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Two commentators on one report", ar: "شارحان لحديث واحد" }, objectives: ["Compare al-Nawawi and Ibn Hajar on a hadith found in both Sahihs", "List what each includes that the other omits", "Describe each commentator's priorities from the comparison"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The wider commentary tradition", ar: "تراث الشروح في امتداده" }, objectives: ["Place al-Khattabi, al-Qadi 'Iyad and Ibn Rajab in time and region with their commentaries", "Describe how later commentaries build on earlier ones", "Summarise Joel Blecher's account of commentary as a continuing social practice"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Reconciling conflicting reports", ar: "مختلف الحديث والجمع بين الأخبار" }, objectives: ["Name three works on conflicting or difficult reports with their authors and death dates", "State the steps the scholars describe (reconciliation, abrogation, preference, suspension), noting that the Hanafi theorists order them differently", "Analyse one reconciliation in Ibn Qutayba as an argument"] }
+  - n: 5
+    title: { en: "Hidden defects I: the field and its literature", ar: "علم العلل ١: الميدان ومصنفاته" }
+    summary: { en: "A report can look sound and still carry a hidden defect that only a critic steeped in the transmissions can see: a chain raised to the Prophet that others stop at a Companion, a connected chain that stronger transmitters leave broken, an addition by one student. HAD201 defined the term; this module studies the field. You learn who its masters were, how their works are arranged, how a critic reasons from the gathering of paths, and how to read an entry in a book of defects. You read the critics' judgments and make none." }
+    outcomes: [HAD401.O4, HAD401.O5]
+    practice_minutes: 80
+    practice: { en: "Analyse six further entries from books of defects into question, transmitters who differ, kind of defect alleged and the critic's wording; match seven critics to death dates and works; classify ten described cases by the kind of defect the critics name." }
+    primary_source: { en: "Three entries from Ibn Abi Hatim's 'Ilal al-hadith and one from al-Daraqutni's al-'Ilal, with a passage of Ibn Rajab's Sharh 'Ilal al-Tirmidhi: read in Arabic, each entry analysed into the question, the paths compared and the critic's stated judgment." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a hidden defect is", ar: "ما العلة الخفية" }, objectives: ["Define 'illa and mu'allal as Ibn al-Salah does", "List the kinds of defect the critics name (raising and stopping, connecting and breaking, insertion, isolated addition, confusion)", "Explain why the critics say this knowledge comes from gathering the paths"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The masters and their books", ar: "أئمة العلل وكتبهم" }, objectives: ["Name six critics of the third and fourth centuries of the Hijra with their death dates and works", "Describe the arrangement of Ibn Abi Hatim's 'Ilal and of al-Daraqutni's", "Explain the place of al-Tirmidhi's short treatise on defects and of Ibn Rajab's commentary on it"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reading an entry in a book of defects", ar: "قراءة مسألة في كتاب من كتب العلل" }, objectives: ["Read three entries of Ibn Abi Hatim and identify the question put to his father or to Abu Zur'a", "State which transmitters differ and how", "Report the critic's judgment in his own terms"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Ibn Rajab on how the critics reasoned", ar: "ابن رجب وطريقة النقاد في التعليل" }, objectives: ["Summarise Ibn Rajab's account of ranking the students of a teacher", "Explain his remarks on the critics' familiarity with what each transmitter does and does not narrate", "State what, according to Ibn Rajab, cannot be reduced to a rule"] }
+  - n: 6
+    title: { en: "Hidden defects II: documented cases and the two Sahihs", ar: "علم العلل ٢: حالات موثّقة ونقد أحاديث في الصحيحين" }
+    summary: { en: "The hardest test of the field is its application to the most trusted books. al-Daraqutni listed about two hundred reports in the two Sahihs whose chains he criticised. Ibn Hajar answered him case by case for al-Bukhari in Hady al-sari, and al-Nawawi and others discussed the cases in Muslim. You work through documented cases, setting the objection, the chains and the replies side by side, and you study the debated questions of principle: the addition of a reliable transmitter, and the conflict of a connected with a broken chain." }
+    outcomes: [HAD401.O4, HAD401.O5]
+    practice_minutes: 80
+    practice: { en: "Set out two further documented cases in three columns (objection, chains, reply), with a chain sketch for each; attribute eight statements on the reliable transmitter's addition to those who hold them; write a neutral 300-word account of one case that grades nothing." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "al-Daraqutni's Ilzamat and Tatabbu'", ar: "الإلزامات والتتبع للدارقطني" }, objectives: ["Describe the two parts of al-Daraqutni's work and what each claims", "State the scope of his criticisms: in most cases the chain, with the text established by other paths", "Summarise Jonathan Brown's account of how the two Sahihs were criticised and defended"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A case from al-Bukhari with Ibn Hajar's reply", ar: "مثال من صحيح البخاري وجواب ابن حجر" }, objectives: ["Set out al-Daraqutni's objection to one report", "Set out Ibn Hajar's reply in Hady al-sari", "Draw the chains and mark the point in dispute"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A case from Muslim with al-Nawawi's discussion", ar: "مثال من صحيح مسلم وكلام النووي عليه" }, objectives: ["Set out the objection to one report in Muslim", "Set out al-Nawawi's discussion of it", "Compare the kind of reply with Ibn Hajar's"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Questions of principle: the reliable transmitter's addition", ar: "مسائل منهجية: زيادة الثقة وتعارض الوصل والإرسال" }, objectives: ["State the positions on accepting an addition by a reliable transmitter and attribute each to the critics or legal theorists who hold it", "State the positions on a conflict between a connected and a broken version", "Explain how the modern debate on the method of the early and the later scholars turns on these questions"] }
+  - n: 7
+    title: { en: "The pivot of the chains", ar: "مدار الحديث ومخرجه" }
+    summary: { en: "When all the paths of a report are drawn together they often pass through one transmitter. The classical critics called him the pivot of the report and asked who narrated from him and how they differed. Modern academic scholars call him the common link and ask what his position implies about the date of the report. This module teaches you to build the diagram from your takhrij, to read it with the critics' statements beside it, and to see why the same picture has been given different meanings. It prepares the two modules on Western scholarship." }
+    outcomes: [HAD401.O1, HAD401.O5]
+    practice_minutes: 80
+    practice: { en: "Build chain diagrams for two further reports from the sources found by takhrij, marking pivot and branches; attach the documented assessments of each key transmitter with references; write for each diagram what it shows, what a named critic says, and what the diagram alone cannot show." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Pivot, source and corroboration in the critics' terms", ar: "المدار والمخرج والمتابعات والشواهد في اصطلاح النقاد" }, objectives: ["Define madar and makhraj, mutaba'a and shahid", "Explain what tafarrud is and when the critics treat it as a problem", "Find these terms in a passage of al-Tirmidhi or al-Bazzar"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Chain explorer: building the diagram", ar: "مستكشف الأسانيد: بناء شجرة الإسناد" }, objectives: ["Build a chain diagram for one report from at least eight sources", "Mark the pivot and the branching points", "Attach to each transmitter the critics' assessments as documented, with references"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reading the diagram with the critics", ar: "قراءة الشجرة مع كلام النقاد" }, objectives: ["Compare what your diagram shows with what a classical critic says of the same report", "Identify a difference between students of the pivot and how the critics judged it", "State what the diagram alone cannot show"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "One picture, two questions", ar: "صورة واحدة وسؤالان" }, objectives: ["State the critics' question about a pivot and the modern historian's question about a common link", "Explain why the two questions need not have the same answer", "List the assumptions each reading of the diagram makes"] }
+  - n: 8
+    title: { en: "Western scholarship I: Goldziher, Schacht, Juynboll", ar: "الدراسات الغربية ١: غولدتسيهر وشاخت ويونبول" }
+    summary: { en: "Modern Western study of hadith began with the claim that the corpus reflects the debates of the first Islamic centuries more than the time of the Prophet. You read what Ignaz Goldziher argued in 1890 and on what evidence; Joseph Schacht's theses of 1950 that chains grew backwards and that the common link marks where a report originated; and G. H. A. Juynboll's development of chain analysis. Each is set out in its author's terms with its evidence and assumptions, so that the criticisms in the next module meet the real argument." }
+    outcomes: [HAD401.O6, HAD401.O7]
+    practice_minutes: 80
+    practice: { en: "Restate three arguments from the readings as premises and conclusion and check each against the author's words; label the elements of two of Juynboll's chain bundles; list for each author the assumptions about transmission on which the argument depends." }
+    primary_source: { en: "Selected pages of Goldziher's Muslim Studies, volume 2, and of Schacht's The Origins of Muhammadan Jurisprudence: read in English, each thesis restated as a claim with its evidence and assumptions listed. These modern works are treated here as sources for the history of a debate." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Goldziher: hadith as a record of later debates", ar: "غولدتسيهر: الحديث سجلًّا لخلافات لاحقة" }, objectives: ["State Goldziher's main thesis and three kinds of evidence he uses", "Distinguish what he claims about the corpus as a whole from what he shows for particular reports", "Place his work in its nineteenth-century setting"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Schacht: the growth of chains and the common link", ar: "شاخت: نمو الأسانيد والراوي المشترك" }, objectives: ["State Schacht's theses on legal reports, the backward growth of chains and the common link", "Explain his argument from silence and what it assumes", "Identify the body of material on which his study rests"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Juynboll: chain bundles and their terms", ar: "يونبول: حزم الأسانيد ومصطلحاتها" }, objectives: ["Define common link, partial common link, single strand, spider and dive as Juynboll uses them", "Explain why he discounts single strands", "Read one of his chain bundles"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Stating an argument you may not accept", ar: "عرض حجة قد لا توافق عليها" }, objectives: ["Restate each author's argument as premises and a conclusion", "List the assumptions about transmission each relies on", "Check your restatement against the author's own words"] }
+  - n: 9
+    title: { en: "Western scholarship II: responses and revisions", ar: "الدراسات الغربية ٢: الردود والمراجعات" }
+    summary: { en: "Schacht's theses were answered on several fronts. Nabia Abbott and Fuat Sezgin argued from papyri and from the literature for early and continuous written transmission. M. M. Azami criticised Schacht's method and evidence in detail. Harald Motzki tested the theses on the Musannaf of 'Abd al-Razzaq and developed the joint analysis of chains and texts, which dates many reports earlier than Schacht allowed. Gregor Schoeler studied the interplay of oral and written transmission. Other scholars remain sceptical. You map the field as it stands, with each position attributed." }
+    outcomes: [HAD401.O6, HAD401.O7]
+    practice_minutes: 80
+    practice: { en: "Attribute twelve short statements to the scholar who made them; outline the steps of the joint analysis of chain and text on a worked example from the literature; write a fair one-page evaluation of a dating argument that states the strongest objection to it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Early writing: Abbott, Sezgin, Azami", ar: "التدوين المبكر: أبوت وسزكين والأعظمي" }, objectives: ["State what Abbott argued from the papyri and what Sezgin argued about written sources", "Summarise three of Azami's criticisms of Schacht's method", "State the replies made to this line of argument"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Motzki and the joint analysis of chain and text", ar: "موتسكي وتحليل الإسناد والمتن معًا" }, objectives: ["Explain how Motzki used the Musannaf of 'Abd al-Razzaq to test Schacht's theses", "Describe the steps of the joint analysis of chains and texts", "State what the method claims to establish and its acknowledged limits"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Mapping the field", ar: "خريطة المواقف" }, objectives: ["Place eight scholars on a map of positions, from sceptical to confident, using their own statements", "State Wael Hallaq's argument that the debate over authenticity misreads what Muslim scholars claimed", "Summarise Jonathan Brown's findings on early criticism of the content of reports"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Evaluating a dating argument", ar: "تقويم استدلال في تأريخ الروايات" }, objectives: ["Evaluate one published dating argument: its evidence, assumptions and inference", "State the strongest objection from another position", "Write a fair half-page assessment that claims no more than the evidence allows"] }
+  - n: 10
+    title: { en: "Modern Muslim scholarship and its debates", ar: "الدراسات الحديثية المعاصرة عند المسلمين وقضاياها" }
+    summary: { en: "The twentieth century saw an intense revival of hadith scholarship among Muslims, and sharp debate about its method. You study the editors and verifiers whose judgments fill modern footnotes (Ahmad Shakir, al-Albani, Shu'ayb al-Arna'ut and others), the criticisms made of their methods, the debate over the approach of the early critics and that of the later scholars, the commentaries of the Indian subcontinent, and the replies to those who questioned the authority of hadith. You learn to cite a modern grading as one scholar's documented assessment." }
+    outcomes: [HAD401.O1, HAD401.O6]
+    practice_minutes: 80
+    practice: { en: "For three reports, tabulate the documented assessments of two modern scholars and one classical critic with exact references and state the point on which they differ; match ten modern works to authors and regions; rewrite five unattributed gradings as attributed ones." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The modern verifiers and their editions", ar: "المحققون المعاصرون وطبعاتهم" }, objectives: ["Name five twentieth-century hadith scholars with their death dates and principal works", "Describe how a modern edition records its editor's assessment of each report", "Cite a modern grading with scholar, work and place, as an attributed assessment"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "When modern gradings differ", ar: "حين تختلف أحكام المعاصرين" }, objectives: ["Compare the documented assessments of one report by two modern scholars and a classical critic", "Identify the point of method on which they differ", "Explain the debate over the method of the early critics and that of the later scholars as each side states it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Commentary in the Indian subcontinent", ar: "شروح الحديث في شبه القارة الهندية" }, objectives: ["Name four commentaries written in South Asia in the nineteenth and twentieth centuries with their authors", "Describe the scholarly setting in which they were written", "Compare a passage of one of them with Fath al-bari on the same report"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The authority of hadith questioned and defended", ar: "حجية السنة بين المشككين والمدافعين" }, objectives: ["Describe the positions of those who restricted or rejected the authority of hadith in the modern period, as Daniel Brown documents them", "Summarise the reply of Mustafa al-Siba'i", "Summarise the debate provoked by Muhammad al-Ghazali's book of 1989 on the jurists and the hadith scholars"] }
+  - n: 11
+    title: { en: "Tools, records and the reproducible dossier", ar: "الأدوات والتوثيق والملف القابل للإعادة" }
+    summary: { en: "Digital libraries have changed how reports are found and have added new ways to go wrong. You learn what searchable collections such as al-Maktaba al-Shamila and sunnah.com contain and omit, why every digital finding must be checked against a named printed edition, how to log a search, and how to assemble a dossier in which every statement can be traced. RES401 gave the principles of the reproducible search; here they are applied to hadith. RES402 will add counting." }
+    outcomes: [HAD401.O1, HAD401.O8]
+    practice_minutes: 80
+    practice: { en: "Verify eight digital findings against named printed editions and record every discrepancy; keep a full search log for one report; lay out a skeleton dossier with every section headed and one entry completed in each; revise three sentences that grade into sentences that report." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Digital collections and their limits", ar: "المكتبات الرقمية وحدودها" }, objectives: ["Describe what a searchable digital library of hadith texts provides", "List four kinds of error a digital text can carry (unknown edition, typing errors, lost apparatus, misattributed gradings)", "Verify a digital finding against a printed edition and record both"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The search log for a report", ar: "سجل البحث عن حديث" }, objectives: ["Log each search with date, tool, terms and results", "Record the edition, volume, page and number of every source found", "Note what was searched for and not found"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Assembling the dossier", ar: "تركيب الملف" }, objectives: ["Lay out a dossier in its sections: sources, editions, chain diagram, variant table, assessments, log", "Present each documented assessment with scholar, work, place and wording", "Write a summary that reports and compares without grading"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "What a dossier may and may not conclude", ar: "ما يجوز للملف أن يخلص إليه وما لا يجوز" }, objectives: ["Distinguish reporting agreement among the scholars from issuing a grading", "State uncertainty and disagreement in plain terms", "Explain why this programme allows no independent grading"] }
+  - n: 12
+    title: { en: "Dossier workshop and cumulative review", ar: "ورشة الملف والمراجعة الشاملة" }
+    summary: { en: "You choose a report, gather its sources, build the diagram and the variant table, collect the documented assessments and write the summary. A review session tests the dossier for reproducibility and restraint. A cumulative review then returns to every module: transmissions and editions, the commentaries, hidden defects, the pivot of the chains, Western and modern Muslim scholarship, and the tools." }
+    outcomes: [HAD401.O1, HAD401.O7, HAD401.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: explain an edition's signs, analyse an unseen page of commentary, set out a documented case of a hidden defect, attribute positions in the modern debates, and find the gaps in a sample dossier." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Choosing the report and gathering the sources", ar: "اختيار الحديث وجمع مصادره" }, objectives: ["Choose a report on which scholars record some discussion and say why it suits a dossier", "Find the report in at least eight works and cite each by a named edition", "Note the differences between the editions used"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Diagram, variant table and assessments", ar: "شجرة الإسناد وجدول الألفاظ وأحكام العلماء" }, objectives: ["Build the chain diagram and mark its pivot and branches", "Tabulate the variant wordings by source", "Collect at least four documented assessments with exact references and state where they differ"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: can another reader repeat it?", ar: "مختبر المراجعة: هل يستطيع قارئ آخر أن يعيد العمل؟" }, objectives: ["Follow your own search log from the start and fix every gap", "Remove any sentence in which you grade a report or a narrator", "Check that each position in the summary is attributed and fairly stated"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the key figures, works and terms of every module without notes", "Explain the main positions in the modern debates with their proponents", "Name the later courses that build on this seminar and what each adds"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, in the recension of al-Yunini (d. 701/1302) as printed in the Sultaniyya edition (Bulaq, 1311 to 1313 AH).", note: { en: "The edition studied in module 1 for its marginal record of the transmissions." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Fath al-bari bi-sharh Sahih al-Bukhari, with its introduction Hady al-sari.", note: { en: "The principal commentary of the course, read in modules 3 and 6 and consulted throughout." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Minhaj sharh Sahih Muslim b. al-Hajjaj.", note: { en: "The introduction and one commentary passage are read in module 4; a case from Muslim in module 6." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Ibn Abi Hatim al-Razi (d. 327/938), 'Ilal al-hadith.", note: { en: "Entries read in module 5 as the model of a book of defects arranged by legal topic." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Daraqutni (d. 385/995), al-Ilzamat wa-l-tatabbu', and al-'Ilal al-warida fi al-ahadith al-nabawiyya.", note: { en: "The criticisms of reports in the two Sahihs studied in module 6, and an entry from the larger work in module 5." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Ibn Rajab al-Hanbali (d. 795/1393), Sharh 'Ilal al-Tirmidhi.", note: { en: "The fullest classical account of how the critics reasoned about defects. Read in module 5." } }
+  - { id: r7, kind: primary, access: onsite, cite: "Ibn Qutayba (d. 276/889), Ta'wil mukhtalif al-hadith.", note: { en: "An early work reconciling reports that appear to conflict. One chapter is read in module 4." } }
+  - { id: r8, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Reading: Garnet, 2006).", note: { en: "Known from HAD201. Its chapters on the defective report and on the reliable transmitter's addition are the starting point of modules 5 and 6." } }
+  - { id: r9, kind: primary, access: library, cite: "Mustafa al-Siba'i (d. 1384/1964), al-Sunna wa-makanatuha fi al-tashri' al-islami.", note: { en: "A widely read twentieth-century defence of the authority of the Sunna, with replies to Orientalist and modernist critics. Discussed in module 10." } }
+  - { id: r10, kind: secondary, access: library, cite: "Ignaz Goldziher, Muslim Studies, vol. 2, ed. S. M. Stern, trans. C. R. Barber and S. M. Stern (London: George Allen and Unwin, 1971).", note: { en: "The English translation of the study of 1890 with which the Western debate begins. Selected pages are read in module 8." } }
+  - { id: r11, kind: secondary, access: library, cite: "Joseph Schacht, The Origins of Muhammadan Jurisprudence (Oxford: Clarendon Press, 1950).", note: { en: "The source of the theses on backward growth of chains and the common link. Selected pages are read in module 8." } }
+  - { id: r12, kind: secondary, access: library, cite: "G. H. A. Juynboll, Muslim Tradition: Studies in Chronology, Provenance and Authorship of Early Hadith (Cambridge University Press, 1983).", note: { en: "The development of chain analysis after Schacht. Used in module 8." } }
+  - { id: r13, kind: secondary, access: library, cite: "Nabia Abbott, Studies in Arabic Literary Papyri, vol. 2: Qur'anic Commentary and Tradition (University of Chicago Press, 1967).", note: { en: "The argument from papyri for early written transmission. Used in module 9." } }
+  - { id: r14, kind: secondary, access: library, cite: "M. M. Azami, Studies in Early Hadith Literature (Beirut: al-Maktab al-Islami, 1968), and On Schacht's Origins of Muhammadan Jurisprudence (1985).", note: { en: "The most detailed Muslim scholarly critique of Schacht in English. Used in module 9." } }
+  - { id: r15, kind: secondary, access: library, cite: "Harald Motzki, The Origins of Islamic Jurisprudence: Meccan Fiqh before the Classical Schools, trans. Marion H. Katz (Leiden: Brill, 2002).", note: { en: "The test of Schacht's theses on the Musannaf of 'Abd al-Razzaq. Used in module 9." } }
+  - { id: r16, kind: secondary, access: library, cite: "Harald Motzki, 'Dating Muslim Traditions: A Survey', Arabica 52 (2005).", note: { en: "A survey of the methods used to date reports, with the strengths and weaknesses of each. The best single map for modules 8 and 9." } }
+  - { id: r17, kind: secondary, access: library, cite: "Jonathan A. C. Brown, The Canonization of al-Bukhari and Muslim (Leiden: Brill, 2007), and Hadith: Muhammad's Legacy in the Medieval and Modern World (Oneworld, 2009; second edition 2017).", note: { en: "The first for module 6, on how the two Sahihs were criticised and defended; the second as a general companion, with chapters on the Western and modern Muslim debates." } }
+  - { id: r18, kind: secondary, access: library, cite: "Wael B. Hallaq, 'The Authenticity of Prophetic Hadith: A Pseudo-Problem', Studia Islamica 89 (1999).", note: { en: "An argument that the authenticity debate misreads what Muslim legal theorists claimed for most reports. Discussed in module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Daniel W. Brown, Rethinking Tradition in Modern Islamic Thought (Cambridge University Press, 1996).", note: { en: "A history of modern Muslim debates on the authority of the Sunna. Used in module 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "Joel Blecher, Said the Prophet of God: Hadith Commentary across a Millennium (University of California Press, 2018).", note: { en: "A history of hadith commentary as a practice, from al-Andalus to modern India. Companion to modules 3 and 4." } }
+  - { id: r21, kind: secondary, access: library, cite: "Garrett A. Davidson, Carrying on the Tradition: A Social and Intellectual History of Hadith Transmission across a Thousand Years (Leiden: Brill, 2020).", note: { en: "On how hadith books were transmitted after the age of the compilers. Companion to module 2." } }
+  - { id: r22, kind: reference, access: library, cite: "A. J. Wensinck and others, Concordance et indices de la tradition musulmane, 8 vols (Leiden: Brill, 1936 to 1988).", note: { en: "The word concordance to the six books, the Muwatta, the Musnad of Ahmad and the Sunan of al-Darimi. Its reference system is explained in module 1." } }
+terms:
+  - { term: "riwaya", ar: "الرواية", gloss: { en: "Transmission; here also a recension, one transmitter's version of a whole book." } }
+  - { term: "nuskha", ar: "النسخة", gloss: { en: "A manuscript copy of a work." } }
+  - { term: "sama'", ar: "السماع", gloss: { en: "Audition: hearing a text read before a teacher, and the written record of it." } }
+  - { term: "tibaq al-sama'", ar: "طباق السماع", gloss: { en: "The audition records written on a manuscript: reader, hearers, place and date." } }
+  - { term: "sharh", ar: "الشرح", gloss: { en: "A commentary on a collection of hadith." } }
+  - { term: "tarjama", ar: "الترجمة", gloss: { en: "A chapter heading, especially those of al-Bukhari, which convey his own inferences." } }
+  - { term: "mu'allaq", ar: "المعلّق", gloss: { en: "A report cited with the beginning of its chain omitted." } }
+  - { term: "'illa", ar: "العلة", gloss: { en: "A hidden defect in a report that appears sound." } }
+  - { term: "mu'allal", ar: "المعلّل", gloss: { en: "A report in which the critics have identified a hidden defect." } }
+  - { term: "tafarrud", ar: "التفرد", gloss: { en: "A transmitter's being alone in narrating a report or a detail of it." } }
+  - { term: "ziyadat al-thiqa", ar: "زيادة الثقة", gloss: { en: "An addition in chain or text made by one reliable transmitter against others." } }
+  - { term: "wasl", ar: "الوصل", gloss: { en: "Narrating a chain as fully connected." } }
+  - { term: "irsal", ar: "الإرسال", gloss: { en: "Narrating a chain with a link missing, typically the Companion." } }
+  - { term: "raf'", ar: "الرفع", gloss: { en: "Attributing a report to the Prophet." } }
+  - { term: "waqf", ar: "الوقف", gloss: { en: "Stopping a report at a Companion as his own statement." } }
+  - { term: "idraj", ar: "الإدراج", gloss: { en: "Insertion of a transmitter's words into the text of a report." } }
+  - { term: "idtirab", ar: "الاضطراب", gloss: { en: "Confusion: irreconcilable differences in how a report is narrated, with no version preferable." } }
+  - { term: "shadhdh", ar: "الشاذ", gloss: { en: "An anomalous report: a reliable transmitter contradicting those more reliable or more numerous." } }
+  - { term: "madar", ar: "المدار", gloss: { en: "The pivot: the transmitter through whom all the paths of a report pass." } }
+  - { term: "makhraj", ar: "المخرج", gloss: { en: "The source point of a report; the place or person from which its paths issue." } }
+  - { term: "mutaba'a", ar: "المتابعة", gloss: { en: "A corroborating narration through the same Companion by another path." } }
+  - { term: "shahid", ar: "الشاهد", gloss: { en: "A witness report: the same meaning narrated from a different Companion." } }
+  - { term: "i'tibar", ar: "الاعتبار", gloss: { en: "The gathering and comparison of paths to find corroboration." } }
+  - { term: "mukhtalif al-hadith", ar: "مختلف الحديث", gloss: { en: "Reports that appear to conflict, and the discipline of reconciling them." } }
+  - { term: "jam'", ar: "الجمع", gloss: { en: "Reconciliation of two reports so that both are acted on." } }
+  - { term: "tarjih", ar: "الترجيح", gloss: { en: "Preference of one report or version over another on stated grounds." } }
+  - { term: "naqd al-matn", ar: "نقد المتن", gloss: { en: "Criticism of the content of a report, as distinct from its chain." } }
+  - { term: "tashih wa-tad'if", ar: "التصحيح والتضعيف", gloss: { en: "The grading of reports as sound or weak; here always a named scholar's documented assessment." } }
+  - { term: "takhrij", ar: "التخريج", gloss: { en: "Tracing a report to the sources that record it with their chains." } }
+  - { term: "recension", gloss: { en: "A version of a book as transmitted by one student or line of transmitters." } }
+  - { term: "apparatus", gloss: { en: "The notes of an edition that record the readings of its manuscripts." } }
+  - { term: "common link", gloss: { en: "In Schacht and Juynboll, the transmitter at which the chains of a report converge." } }
+  - { term: "single strand", gloss: { en: "A chain with one transmitter at each level, which Juynboll held to be historically unverifiable." } }
+  - { term: "backward growth of chains", gloss: { en: "Schacht's thesis that chains were extended back over time toward earlier authorities." } }
+  - { term: "isnad-cum-matn analysis", gloss: { en: "A method that compares the variant texts of a report with its chains to trace its transmission." } }
+  - { term: "argument from silence", gloss: { en: "An inference that a report did not yet exist because it is not cited where it would be expected." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback on each answer: signs and references to decode, commentary to analyse, cases to set out, positions to attribute. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated with different reports." }
+  authentic:
+    title: { en: "A reproducible report dossier" }
+    minutes: 300
+    brief: { en: "Choose one report from the six books that the course did not treat as a main case and on which classical or modern scholars record some discussion. Compile a dossier in six parts. One: the report in every source you can find among at least eight works, each cited by a named edition with volume, page and number. Two: a note on the editions used and any difference between them. Three: a chain diagram that marks the pivot and the branching points. Four: a table of the variant wordings. Five: the documented assessments of the report and of its key transmitters by at least four scholars, classical and modern, each quoted or closely reported with scholar, work and place; where they differ, state the point on which they differ. Six: your search log. Close with 500 words that summarise what the scholars say and where they disagree. You do not grade the report. A reader with access to the same libraries must be able to repeat every step." }
+    rubric:
+      - { criterion: "Sources and editions", levels: ["Few sources; editions not named", "Eight sources, some cited from digital text without an edition", "Eight or more sources, each cited by named edition, volume, page and number", "Full citation throughout, with differences between editions noted and explained"] }
+      - { criterion: "Chain diagram and variant table", levels: ["Missing or inaccurate", "Present, with errors or gaps in the chains or wordings", "Accurate diagram with pivot and branches; complete variant table", "Accurate and clear, with the differences among the pivot's students brought out"] }
+      - { criterion: "Attributed assessments", levels: ["Gradings asserted without a source", "Assessments reported loosely, from secondary mention", "Four or more assessments, each with scholar, work, place and wording", "Assessments exactly documented, and the point of disagreement between them identified"] }
+      - { criterion: "Reproducibility", levels: ["No log; steps cannot be followed", "A partial log", "A complete log that another reader can follow", "A complete log including what was sought and not found, and tools verified against print"] }
+      - { criterion: "Restraint and fairness", levels: ["Issues its own grading or dismisses a position", "Avoids grading but leans on one side", "Reports and compares without grading; positions fairly stated", "Reports with exact calibration, and states what the documented assessments leave unresolved"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: editions, transmissions and the analysis of an unseen page of commentary; a documented case of a disputed report to set out with a chain sketch; and an extended answer that states and evaluates an argument from the modern debates, with the opposing view fairly put. It is not timed and can be retaken after review, with different material." }
+    blueprint:
+      - { outcome: HAD401.O1, weight: 15, demand: analyze }
+      - { outcome: HAD401.O2, weight: 10, demand: understand }
+      - { outcome: HAD401.O3, weight: 15, demand: apply }
+      - { outcome: HAD401.O4, weight: 10, demand: understand }
+      - { outcome: HAD401.O5, weight: 15, demand: analyze }
+      - { outcome: HAD401.O6, weight: 15, demand: understand }
+      - { outcome: HAD401.O7, weight: 10, demand: evaluate }
+      - { outcome: HAD401.O8, weight: 10, demand: create }
+labs: [hadith-chain-explorer, narrator-identity, source-comparison, argument-map, review-studio]
+scope_notes:
+  en: >-
+    This seminar reports and compares the assessments of the scholars. It issues no grading of any report or
+    narrator on its own authority, and the learner's dossier does not grade. It derives no ruling from any report.
+    Western academic positions, including sceptical ones, and the responses to them are set out with their
+    proponents and their evidence; the course adopts none of them as its own. Twelver, Zaydi and Ibadi corpora are
+    described in their own terms. Detailed study of the compilers' methods belongs to HSP410, narrator
+    disambiguation to HSP510 and variant analysis to HSP511. Manuscript description and transcription belong to
+    HER401, and counting and network methods to RES402.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

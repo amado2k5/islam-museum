@@ -1,0 +1,80 @@
+# ISLAM.MUSEUM Open Islamic Education
+
+A free, self-paced, non-degree programme of Islamic studies for `university.islam.museum`: sixty course places of eighty hours each (4,800 hours, ten semesters, five years part-time), ten specializations, a two-part capstone, and six optional bridge units. Every lesson, source passage, exercise and review card is on the site itself. There are no accounts, no fees and no tracking; a learner's record lives in their own browser.
+
+The public name is **Open Islamic Education**. The address says "university", but no page calls the programme a university, and it grants no degree, academic credit, ijaza or licence. See `docs/decisions.md`, decision 3.
+
+**Status.** Everything here is an AI-written draft awaiting review by qualified scholars. The preview build labels it so on every page and is not indexed. The release build publishes only what a reviewer has approved, and at present that is nothing. Honest numbers: `docs/coverage.md`.
+
+## This is a workspace of its own
+
+`university/` has its own `package.json`, tests, checks, build and CI workflow (`.github/workflows/university-ci.yml`). It shares the repository with the museum and reads exactly three things from it, all read-only:
+
+- `data/work/quran-source/` (the frozen Tanzil text: lessons name a verse by number, the build prints the text, nobody types it)
+- `data/passage/` (verified wording of hadith and other passages, by record id)
+- nothing else. The museum's site, scripts and data model do not depend on this folder, and this folder does not import the museum's code.
+
+## Commands
+
+Run from `university/`. Node 22 or later.
+
+```
+npm ci
+npm run check          # places, prerequisites, every course specification and lesson
+npm run typecheck
+npm test
+npm run build          # preview: dist/ with drafts labelled and not indexed
+npm run build:release  # only reviewed content; exits 2 while nothing is approved
+npm run serve          # http://127.0.0.1:4321/
+npm run coverage       # writes docs/coverage.md and docs/coverage.json
+node tools/check-course.mjs ISL101
+node tools/check-lesson.mjs ISL101 01-01
+node tools/passage.mjs quran 2:131      # look up text before citing it
+```
+
+## Layout
+
+```
+curriculum/
+  programme.yaml     the sixty places, ten strands, five years, bridge units
+  tracks.yaml        ten specializations: four courses each, foundations, boundaries
+  domains.yaml       the twenty subject domains
+  labs.yaml          the labs and what each one must not be used for
+  courses/<CODE>/course.yaml          specification: outcomes, modules, lessons, readings, assessment
+  courses/<CODE>/lessons/MM-LL.en.md  one lesson
+docs/
+  authoring/         the contracts authors write to (course-spec, lesson, course-table, progressions)
+  decisions.md       architecture and policy decisions, with reasons
+  founder-requirements.md   the founder's instructions, verbatim
+  research/          what other programmes offer; the rights register
+  coverage.md        generated
+src/
+  client/            the scripts: record, exercises, studio, explorer, dashboards, labs
+  styles/app.css
+  i18n/<lang>.yaml   interface text in seven languages
+  content/           long-form pages
+tools/               checkers, the static generator, the local server
+hosting/             the holding page now on the host, and how the host is set up
+test/
+```
+
+## How a page is made
+
+`tools/build.mjs` reads the curriculum and writes plain HTML to `dist/`. Every page reads without scripts: the lesson text, the passages, the answers to exercises (folded), the explorer as a table. Scripts add the learner's record, the interactive exercises, the highlighting in the explorer and the labs.
+
+Interface text is in seven languages (ar, en, ur, fr, es, tr, id). Course texts are in English first, with Arabic titles and Arabic source passages; lesson pages exist under `/en/` and the other languages link to them, marked as English.
+
+## Rules that bind every change
+
+The repository's `AGENTS.md` applies in full. In this folder that means, among other things:
+
+- Qur'an text is never typed. A lesson writes `quran: "2:131"`; the build inserts the Tanzil text and Pickthall's 1930 translation. The checker rejects any five consecutive Arabic words that match the Qur'an.
+- No honorific formulas are typed, in any script.
+- No source is invented. Every lesson lists at least two real sources and cites them where they are used.
+- No external links inside lessons: the learner should never need to leave.
+- Where the schools differ, the lesson reports each position with its attribution and does not rule.
+- Nothing is deployed by an agent. Release is the founder's step.
+
+## Writing content
+
+Read `docs/authoring/course-spec.md` and `docs/authoring/lesson.md`. The model course is `curriculum/courses/ISL101/`, and its first lesson, `lessons/01-01.en.md`, is the model lesson. Both checkers must pass before a file counts as written.

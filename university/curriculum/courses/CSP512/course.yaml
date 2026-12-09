@@ -1,0 +1,269 @@
+id: CSP512
+kind: elective
+track: history-civilization
+elective_index: 4
+title:
+  en: "Comparative global history: comparing and connecting Muslim societies"
+  ar: "التاريخ العالمي المقارن: المقارنة والوصل بين المجتمعات المسلمة"
+short:
+  en: The methods and the pitfalls of comparing regions and tracing connections between them, ending in a multi-source historical study of your own.
+  ar: مناهج المقارنة بين الأقاليم وتتبّع الصلات بينها ومزالقها، وتنتهي بدراسة تاريخية متعددة المصادر من إعدادك.
+domain: history
+domains: [history, research]
+year: 5
+semester: 10
+hours: 80
+requires: [HIS301, RES401, CSP410, CSP510, CSP511]
+concurrent: []
+description:
+  en: >-
+    This is the last course of the History and civilization track and it carries the track's culminating work: a
+    multi-source historical study. HIS501 gives the global narrative; this course teaches the method of
+    comparison and makes you use it. You first learn what a sound comparison needs (stated units, the same
+    questions put to each case, and an honest account of unequal evidence) and how the categories and periods we
+    inherit can decide an answer before the evidence is read. You study how al-Biruni, Sa'id al-Andalusi, Rashid
+    al-Din and Ibn Khaldun compared peoples themselves. Then you work through the main approaches and the large
+    theses, each tested on regional evidence: connected history, the world system, conversion compared across
+    five regions, the Ottoman, Safavid and Mughal empires, the divergence and decline debates, cities, frontiers
+    and climate, and colonial rule in four empires. The last two modules are stages of your own study, which you
+    design, write, review against published criteria and defend in writing.
+why:
+  en: >-
+    The course completes the track. It draws on the historiography of CSP410, the proof of ties taught in CSP510
+    and the documentary skills of CSP511, and it turns them into one piece of independent work. That work can
+    stand on its own or serve as the pilot for a historical capstone in CAP501 and CAP502.
+outcomes:
+  - { id: CSP512.O1, level: create, text: { en: "Design and carry out a multi-source historical study that compares or connects at least two regions, with a question, a method, a source inventory, a discussion of uncertainty and stated limitations." } }
+  - { id: CSP512.O2, level: understand, text: { en: "Explain the main approaches to history across regions (comparative, connected, world-system, civilizational and global) and name the scholars associated with each." } }
+  - { id: CSP512.O3, level: analyze, text: { en: "Analyse a published comparison for its units, its terms and its unstated assumptions, and identify where the evidence for the cases is unequal." } }
+  - { id: CSP512.O4, level: apply, text: { en: "Apply a stated set of questions and categories in the same way to two documented cases and record the results in a comparative table." } }
+  - { id: CSP512.O5, level: evaluate, text: { en: "Evaluate a large explanatory thesis against regional evidence and attributed criticism, stating what it explains and what it does not." } }
+  - { id: CSP512.O6, level: analyze, text: { en: "Distinguish a parallel, a connection, a borrowing and a common cause, and state the evidence each one requires." } }
+  - { id: CSP512.O7, level: understand, text: { en: "Explain the debates over periods and categories such as medieval, early modern, Islamic world, Islamicate and civilization, and what follows from each choice." } }
+  - { id: CSP512.O8, level: evaluate, text: { en: "Review a comparative study, your own or a published one, against explicit criteria and revise in response." } }
+modules:
+  - n: 1
+    title: { en: "Why compare, and what goes wrong", ar: "لماذا نقارن وما الذي يفسد المقارنة" }
+    summary: { en: "A comparison is an experiment a historian cannot run twice, so its design matters. You study Bloch's classic statement of the comparative method, learn to name the units and the questions before reading the evidence, and meet the usual failures: comparing a well-documented case with a poorly documented one as if they were equal, comparing an ideal with a reality, and treating a civilization as one thing with one character." }
+    outcomes: [CSP512.O2, CSP512.O3, CSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Take apart three short published comparisons into units, questions and evidence; mark where the evidence is unequal; redesign one faulty comparison so that the same questions are put to both cases." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "What a comparison is for", ar: "ما الغاية من المقارنة" }, objectives: ["State three purposes of comparison: to test an explanation, to find what is particular, and to raise new questions", "Summarise Bloch's distinction between comparing neighbouring societies and comparing distant ones", "Explain why a single case cannot show what is exceptional about itself"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Units, questions and categories", ar: "الوحدات والأسئلة والمقولات" }, objectives: ["Define the unit of a comparison and justify its boundaries in place and time", "Write a set of questions that can be put in the same form to two cases", "Explain how a category taken from one case can distort the other"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "Unequal evidence", ar: "الأدلة غير المتكافئة" }, objectives: ["Compare the kinds and quantity of source available for two regions", "Explain how unequal evidence can be mistaken for a real difference", "Write a statement of asymmetry for a planned comparison"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Three ways a comparison fails", ar: "ثلاثة وجوه لفساد المقارنة" }, objectives: ["Identify a comparison of an ideal with a reality", "Identify a comparison that treats a civilization as one uniform thing", "Redesign a faulty comparison and state what changed"] }
+  - n: 2
+    title: { en: "Categories and periods", ar: "المقولات والتحقيب" }
+    summary: { en: "The words Islamic world, civilization, medieval and early modern were made for particular purposes at particular times. You study Hodgson's proposal of the term Islamicate and his criticism of Europe-centred world history, Aydin's argument that the idea of a single Muslim world is a product of the nineteenth century, Ahmed's proposal of a Balkans-to-Bengal complex, and the debate over whether European period labels fit other regions." }
+    outcomes: [CSP512.O2, CSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Define six contested categories with the author and date of each proposal; apply two different period schemes to the same three centuries of one region and record what each scheme hides; rewrite a paragraph without the phrase the Muslim world." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Islamic, Islamicate, Muslim: Hodgson's terms", ar: "الإسلام دينًا والإسلام حضارةً: مصطلحات هودجسون" }, objectives: ["Define Islamic and Islamicate as Hodgson distinguished them", "Summarise his criticism of the map and the timeline of Europe-centred world history", "State one objection later made to his terms"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Is there a Muslim world? Aydin's argument", ar: "هل ثمة عالم إسلامي؟ أطروحة آيدن" }, objectives: ["Summarise Aydin's argument about the nineteenth-century making of the idea", "Give two pieces of evidence he uses", "Explain what the argument does and does not deny about earlier shared practices"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Medieval, early modern, and other borrowed periods", ar: "الوسيط والحديث المبكر وتحقيبات مستعارة أخرى" }, objectives: ["Explain where the labels medieval and early modern come from", "State the case for and against applying them to Muslim societies", "Describe two period schemes proposed from within the field"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Trying two schemes on one region", ar: "تجربة تحقيبين على إقليم واحد" }, objectives: ["Divide three centuries of one region by two different schemes", "Record what each scheme puts in the foreground and what it hides", "Justify a scheme for a stated question"] }
+  - n: 3
+    title: { en: "Classical comparers", ar: "المقارِنون القدامى" }
+    summary: { en: "Comparison of peoples is not a modern invention. You read al-Biruni's statement of how he will report the beliefs of India, Sa'id al-Andalusi's ranking of nations by their sciences, al-Mas'udi's surveys of peoples, Rashid al-Din's attempt at a history of all known nations, and Ibn Khaldun's comparison of nomadic and settled life. CMP401 read al-Biruni for religion; here you examine these authors' methods of comparison and their limits." }
+    outcomes: [CSP512.O2, CSP512.O3, CSP512.O6]
+    practice_minutes: 75
+    practice: { en: "Extract the rules of method from al-Biruni's preface; list the criteria by which Sa'id al-Andalusi sorts the nations and name the assumption behind them; compare how two classical authors describe one people." }
+    primary_source: { en: "The preface of al-Biruni's Tahqiq ma li-l-Hind and the opening chapters of Sa'id al-Andalusi's Tabaqat al-umam, in Arabic with facing translations: the learner extracts each author's rules and categories of comparison." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "Al-Biruni's preface: reporting others in their own words", ar: "مقدمة البيروني: حكاية أقوال الآخرين بألفاظهم" }, objectives: ["Summarise the rules of method al-Biruni sets himself", "Identify the obstacles to understanding he lists", "Explain his use of Greek parallels to explain Indian ideas"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Sa'id al-Andalusi: nations ranked by their sciences", ar: "صاعد الأندلسي: طبقات الأمم بحسب علومها" }, objectives: ["List the nations Sa'id counts as having cultivated the sciences", "State the criterion he uses and the climatic theory behind it", "Explain why the scheme is evidence for its author's world and not for the peoples ranked"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Al-Mas'udi and Rashid al-Din: histories of many nations", ar: "المسعودي ورشيد الدين: تواريخ أمم كثيرة" }, objectives: ["Describe how al-Mas'udi gathered information about distant peoples", "Describe the sources Rashid al-Din used for the histories of China, India and the Franks", "Compare the two works as attempts at a history of the known world"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Ibn Khaldun's comparison of nomad and settled", ar: "مقارنة ابن خلدون بين البداوة والحضارة" }, objectives: ["State the terms and units of Ibn Khaldun's comparison", "Identify the peoples he draws his cases from", "Judge how far the comparison can be carried beyond his cases"] }
+  - n: 4
+    title: { en: "Connected history", ar: "التاريخ الموصول" }
+    summary: { en: "Where comparison sets cases side by side, connected history follows the people, texts and ideas that moved between them. You study Subrahmanyam's programme, learn to tell a parallel from a connection, a borrowing and a common cause, and work two cases: ideas of sacred kingship shared by the Ottoman, Safavid and Mughal courts, and the Ottoman links with the Indian Ocean. CSP510 taught the proof of a tie; this module uses it." }
+    outcomes: [CSP512.O2, CSP512.O6, CSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Classify eight similarities between two courts as parallel, connection, borrowing or common cause and state the evidence each label would need; trace one documented connection through three sources; write a note on a similarity that cannot yet be explained." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Subrahmanyam's connected histories", ar: "التواريخ الموصولة عند سوبرامانيام" }, objectives: ["Summarise the programme of connected history", "Explain its criticism of comparison between fixed units", "Give one example he uses from early modern Eurasia"] }
+      - { n: 2, kind: workshop, minutes: 65, title: { en: "Parallel, connection, borrowing, common cause", ar: "التشابه والصلة والاقتباس والسبب المشترك" }, objectives: ["Define the four relations and the evidence each requires", "Classify eight similarities between two societies", "State what would have to be found to turn a parallel into a proven connection"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Sacred kingship across three courts", ar: "المُلك المقدّس في ثلاثة بلاطات" }, objectives: ["Summarise Moin's argument about millennial sovereignty in the Timurid, Safavid and Mughal settings", "Identify the kinds of source he uses", "State one objection to treating the three courts as one field"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "The Ottomans and the Indian Ocean", ar: "العثمانيون والمحيط الهندي" }, objectives: ["Summarise Casale's account of Ottoman activity in the Indian Ocean in the tenth/sixteenth century", "Describe the documented contacts with Gujarat and Aceh", "Evaluate the phrase age of exploration as applied to the Ottomans"] }
+  - n: 5
+    title: { en: "World systems and the Mongol exchange", ar: "النُّظم العالمية والتبادل في العهد المغولي" }
+    summary: { en: "Some historians explain regions by their place in a larger system of exchange. CSP510 used Abu-Lughod's thirteenth-century world system as a model to test against a network; here you study the argument itself, its debt to and difference from Wallerstein, Chaudhuri's comparison of Asian civilizations before European dominance, and Allsen's study of what moved between Iran and China under Mongol rule." }
+    outcomes: [CSP512.O2, CSP512.O5, CSP512.O6]
+    practice_minutes: 75
+    practice: { en: "Draw Abu-Lughod's eight circuits from her description and list the evidence for two of them; set her explanation of the system's decline beside one criticism; list five things Allsen shows moving between Iran and China, with the evidence for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "The idea of a world system", ar: "فكرة النظام العالمي" }, objectives: ["Define core, periphery and circuit as the literature uses them", "Explain how Abu-Lughod's system differs from Wallerstein's", "State what kind of evidence a system claim needs"] }
+      - { n: 2, kind: seminar, minutes: 65, title: { en: "Before European hegemony: the argument and its critics", ar: "قبل الهيمنة الأوروبية: الأطروحة ونقّادها" }, objectives: ["Summarise the eight circuits and their links", "State Abu-Lughod's explanation of why the system declined", "State two criticisms made of the thesis and attribute each"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Culture and conquest in Mongol Eurasia", ar: "الثقافة والفتح في أوراسيا المغولية" }, objectives: ["List the fields in which Allsen documents exchange between Iran and China", "Describe the role of named intermediaries such as Bolad and Rashid al-Din", "Explain why the Mongol courts and not the sedentary societies chose what moved"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Asia before Europe: Chaudhuri's comparison", ar: "آسيا قبل أوروبا: مقارنة تشودري" }, objectives: ["State the units and the categories of Chaudhuri's comparison", "Describe his use of the long term", "Identify one place where the categories strain against the evidence"] }
+  - n: 6
+    title: { en: "Conversion compared", ar: "اعتناق الإسلام: دراسة مقارنة" }
+    summary: { en: "How and how fast populations became Muslim differed from region to region, and so does the evidence. You study Bulliet's curve drawn from names in biographical dictionaries, Eaton's account of Bengal, Levtzion's stages for West Africa, the debate over Southeast Asia, and conversion in Anatolia and the Balkans from Ottoman registers. You then put one set of questions to two regions and record what can and cannot be compared." }
+    outcomes: [CSP512.O3, CSP512.O4, CSP512.O5]
+    practice_minutes: 75
+    practice: { en: "State the method, the source and the main objection for four accounts of conversion; fill a comparative table for two regions under six fixed questions; mark every cell where the evidence is missing or of a different kind." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Bulliet's curve and its critics", ar: "منحنى بوليت ونقّاده" }, objectives: ["Explain how Bulliet derived a curve of conversion from names in genealogies", "State the assumptions on which the method rests", "State two criticisms made of the method"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "The Bengal frontier", ar: "تخوم البنغال" }, objectives: ["Summarise the four theories of conversion Eaton rejects and why", "State his own explanation linking forest clearing, land grants and shrine builders", "Identify the documents on which the explanation rests"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "West Africa, Southeast Asia, the Balkans", ar: "غرب إفريقيا وجنوب شرق آسيا والبلقان" }, objectives: ["Describe Levtzion's stages of Islamization in West Africa", "State the competing explanations of conversion in the Malay world and attribute each", "Describe what Ottoman tax registers and petitions show about conversion in the Balkans"] }
+      - { n: 4, kind: lab, minutes: 65, title: { en: "One set of questions, two regions", ar: "أسئلة واحدة وإقليمان" }, objectives: ["Put six fixed questions about conversion to two regions", "Record the answers in a table with a source for every cell", "Mark the cells where the evidence is missing or of a different kind"] }
+  - n: 7
+    title: { en: "Three empires compared", ar: "ثلاث إمبراطوريات في الميزان" }
+    summary: { en: "The Ottomans, Safavids and Mughals are often grouped as gunpowder empires. HIS501 narrates them; here you test the grouping. You compare how each state assigned land revenue to its servants, how each claimed legitimacy and dealt with religious difference, and how far firearms explain any of it, and you look outward to Lieberman's parallels with states that were not Muslim." }
+    outcomes: [CSP512.O3, CSP512.O4, CSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Fill a comparative table of the three empires under land assignment, succession, legitimacy and religious policy, with a source for every cell; assess the gunpowder thesis against the table; list two parallels Lieberman draws with other Eurasian states." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "The gunpowder empires thesis", ar: "أطروحة إمبراطوريات البارود" }, objectives: ["State the thesis as Hodgson and McNeill put it", "Summarise the criticisms made by later historians", "State what the thesis would predict that can be checked"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Paying the state's servants: timar, tiyul, jagir", ar: "أرزاق رجال الدولة: التيمار والتيول والجاكير" }, objectives: ["Describe the Ottoman, Safavid and Mughal systems of revenue assignment", "Compare who held assignments, for how long and on what conditions", "Explain how each system changed in the eleventh/seventeenth century"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Legitimacy and religious difference", ar: "الشرعية والتعدد الديني" }, objectives: ["Compare the titles and claims of the three dynasties from their own documents", "Describe each state's dealings with its religious communities, using accurate labels", "Explain why the Sunni and Twelver Shi'i identities of the rival states hardened in the tenth/sixteenth century"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Strange parallels: looking beyond the Muslim empires", ar: "تشابهات غريبة: النظر خارج الإمبراطوريات المسلمة" }, objectives: ["Summarise Lieberman's argument about parallel consolidation across Eurasia", "Name two parallels he draws with the three empires", "Judge whether a common cause or coincidence is the better explanation in one case"] }
+  - n: 8
+    title: { en: "Divergence and decline: testing two large theses", ar: "التباعد والانحطاط: اختبار أطروحتين كبيرتين" }
+    summary: { en: "Two large claims shape much writing about the later centuries: that Islamic law held back economic organisation, and that the great empires declined after their sixteenth-century peak. You study Kuran's argument and its critics, Pomeranz's reframing of the comparison between Europe and China, and the historians who took apart the decline paradigm for the Ottoman case. Each thesis is treated as a hypothesis with evidence for and against." }
+    outcomes: [CSP512.O3, CSP512.O5, CSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Set out Kuran's thesis as claims, mechanisms and evidence and list three published criticisms; identify the unit and the date of comparison in Pomeranz; rewrite a passage of decline narrative as a description of change with dated evidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "The long divergence: Kuran's argument", ar: "التباعد الطويل: أطروحة كوران" }, objectives: ["State the mechanisms Kuran proposes: inheritance rules, the partnership and the endowment", "Identify the evidence he draws from Istanbul court registers", "State what the thesis explicitly does not claim about religion itself"] }
+      - { n: 2, kind: seminar, minutes: 65, title: { en: "Criticisms and alternatives", ar: "الانتقادات والبدائل" }, objectives: ["State three criticisms of the thesis and attribute each", "Summarise Pamuk's argument about Ottoman institutional flexibility", "Say what evidence would decide between the accounts"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Pomeranz and the design of a divergence comparison", ar: "بوميرانز وتصميم مقارنة التباعد" }, objectives: ["Explain why Pomeranz compares regions of similar size and not whole continents", "State the two factors he offers for the divergence of England", "Apply his design question to a comparison involving an Ottoman or Mughal region"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Taking apart the decline paradigm", ar: "تفكيك مقولة الانحطاط" }, objectives: ["Describe how Ottoman advice writers themselves framed decline", "Summarise the modern criticism of the decline paradigm", "Rewrite a decline narrative as dated, sourced description of change"] }
+  - n: 9
+    title: { en: "Cities, frontiers and climate", ar: "المدن والثغور والمناخ" }
+    summary: { en: "Three further fields where comparison has been tried and criticised. You study the rise and fall of the idea of the Islamic city, compare frontier societies in al-Andalus, Anatolia, Bengal and the Sahel, and examine the argument that a climatic crisis shaped the eleventh/seventeenth century across empires, with White's study of the Ottoman lands as the worked case. Each is an exercise in finding a common cause without inventing one." }
+    outcomes: [CSP512.O4, CSP512.O5, CSP512.O6]
+    practice_minutes: 75
+    practice: { en: "List the features once said to define the Islamic city and test each against two cities; compare two frontier societies under five fixed headings; assess the evidence for a climatic cause in one regional crisis and state the alternative explanations." }
+    lessons:
+      - { n: 1, kind: seminar, minutes: 65, title: { en: "The Islamic city: the life and death of a model", ar: "المدينة الإسلامية: نشأة نموذج وأفوله" }, objectives: ["Describe how the model was built from a few North African cases", "Summarise Abu-Lughod's criticism of it", "Test three supposed defining features against two cities of different regions"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Frontier societies compared", ar: "مجتمعات الثغور في المقارنة" }, objectives: ["Define a frontier as a zone and not a line", "Compare two frontier societies under settlement, law, language, conversion and warfare", "Explain why frontier societies resemble each other across great distances"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Climate and crisis in the seventeenth century", ar: "المناخ والأزمة في القرن السابع عشر" }, objectives: ["Summarise White's argument linking drought, cold and rebellion in Ottoman Anatolia", "Identify the natural and written evidence he combines", "State the objection that climate explanations neglect politics"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Common cause or coincidence?", ar: "سبب مشترك أم مصادفة؟" }, objectives: ["State what evidence a common-cause explanation needs", "Assess one proposed common cause across two regions", "Write a conclusion that keeps the alternatives open where the evidence does"] }
+  - n: 10
+    title: { en: "Empires over Muslims: colonial rule compared", ar: "إمبراطوريات تحكم المسلمين: مقارنة الحكم الاستعماري" }
+    summary: { en: "By 1900 most Muslims lived under British, French, Dutch or Russian rule, and each empire dealt differently with Islamic law, endowments, education and pilgrimage. You compare four cases under fixed headings, study how colonial scholarship produced knowledge of Muslim societies, and read Said's argument and Chakrabarty's alongside their critics. CSP511 followed codification inside states; here the comparison is between empires." }
+    outcomes: [CSP512.O3, CSP512.O4, CSP512.O5, CSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Fill a comparative table of British India, French Algeria, the Dutch East Indies and Russian Central Asia under law, endowments, education and pilgrimage; summarise Said's thesis and two criticisms; identify the colonial origin of one category still used today." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Four empires, four policies", ar: "أربع إمبراطوريات وأربع سياسات" }, objectives: ["Describe the treatment of Islamic law in British India and French Algeria", "Describe Dutch policy on pilgrimage and local custom in the East Indies", "Summarise Crews's account of how the Russian state used Muslim institutions"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "A comparative table of colonial rule", ar: "جدول مقارن للحكم الاستعماري" }, objectives: ["Fill a table of four empires under four fixed headings with a source for every cell", "Identify one pattern common to all and one case that breaks it", "State the limits of comparing whole empires"] }
+      - { n: 3, kind: seminar, minutes: 65, title: { en: "Orientalism and its critics", ar: "الاستشراق ونقّاده" }, objectives: ["State Said's thesis in three sentences", "State two criticisms of it and attribute each", "Explain how the debate bears on the use of colonial-era sources"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Provincializing the comparison", ar: "نزع المركزية عن المقارنة" }, objectives: ["Summarise Chakrabarty's argument about Europe as the silent reference of historical categories", "Identify one category in your own planned study that carries such a reference", "Propose a way to state the comparison without it"] }
+  - n: 11
+    title: { en: "Your study, stage one: question, design and sources", ar: "دراستك، المرحلة الأولى: السؤال والتصميم والمصادر" }
+    summary: { en: "The first project stage. You settle a question that compares or connects at least two regions, define the units, write the questions to be put to each, build a source inventory that names editions and translations and grades each source, and write the statement of asymmetry. A design that cannot be answered from sources you can reach is revised now, not after the writing." }
+    outcomes: [CSP512.O1, CSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Write the one-page design of your study: question, units, the questions put to each case, method and limits; complete the source inventory with at least twelve graded entries; write the statement of asymmetry." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "From an interest to an answerable question", ar: "من الاهتمام إلى سؤال قابل للإجابة" }, objectives: ["Narrow a topic to a question that two cases can answer", "State whether the study compares, connects or does both", "Test the question against the sources you can reach"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "The source inventory", ar: "جرد المصادر" }, objectives: ["List at least twelve sources with edition, translation and kind", "Grade each source for nearness, interest and corroboration", "Include at least one narrative source, one document or data set and one material or biographical source"] }
+      - { n: 3, kind: project, minutes: 65, title: { en: "Method statement and asymmetry", ar: "بيان المنهج وعدم التكافؤ" }, objectives: ["Write the questions to be put in the same form to each case", "State how unequal evidence will be handled", "State what result would count against your expected answer"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Reviewing a design against the criteria", ar: "مراجعة التصميم وفق المعايير" }, objectives: ["Check a design against the rubric of the study", "Identify the weakest link between question and sources", "Revise the design and record what changed"] }
+  - n: 12
+    title: { en: "Your study, stage two: writing, review and defence", ar: "دراستك، المرحلة الثانية: الكتابة والمراجعة والدفاع" }
+    summary: { en: "The second project stage. You learn the structure of a comparative study, how to write findings with their degree of certainty, and how to write a reproducibility statement that lets another reader follow your steps. You review your draft against the published criteria as a referee would, answer the objections in a written defence, and close the track with a cumulative review of its four courses." }
+    outcomes: [CSP512.O1, CSP512.O8, CSP512.O2]
+    practice_minutes: 75
+    practice: { en: "Write the comparative table at the centre of your study with a source for every cell; draft the uncertainty and limitations sections; write a referee's report on your own draft and a reply to it, then complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "The structure of a comparative study", ar: "بنية الدراسة المقارنة" }, objectives: ["Order the parts: question, design, cases, comparison, findings, uncertainty, limits", "Decide between treating the cases one after the other and theme by theme", "Write an introduction that states the question and the design"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "Writing uncertainty and limits", ar: "كتابة مواضع الشك وحدود الدراسة" }, objectives: ["State each finding with its degree of certainty", "Write a limitations section that names what the sources cannot show", "Write a reproducibility statement listing sources, editions and steps"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "Refereeing your own draft", ar: "تحكيم مسودتك بنفسك" }, objectives: ["Write a referee's report on a draft against explicit criteria", "Distinguish objections of evidence from objections of design", "Plan revisions in order of importance"] }
+      - { n: 4, kind: review, minutes: 65, title: { en: "Written defence and review of the track", ar: "الدفاع المكتوب ومراجعة المسار" }, objectives: ["Answer three objections to your study in writing", "Recall the methods of the four courses of the track and where each was used", "State what a capstone project would add to this study"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Biruni (d. c. 440/1048), Tahqiq ma li-l-Hind. English: Alberuni's India, trans. Edward C. Sachau, 2 vols (London: Trubner, 1888).", note: { en: "The preface on method is read in Arabic with support in module 3." } }
+  - { id: r2, kind: primary, access: library, cite: "Sa'id al-Andalusi (d. 462/1070), Tabaqat al-umam. English: Science in the Medieval World: Book of the Categories of Nations, trans. Sema'an I. Salem and Alok Kumar (University of Texas Press, 1991).", note: { en: "A classical ranking of nations by their sciences, read in module 3 as evidence for its author's categories." } }
+  - { id: r3, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "The comparison of nomadic and settled life is examined as a comparison in module 3." } }
+  - { id: r4, kind: primary, access: library, cite: "Rashid al-Din (d. 718/1318), Jami' al-tawarikh. Partial English: Jami'u't-tawarikh: Compendium of Chronicles, trans. W. M. Thackston, 3 vols (Harvard University, 1998 to 1999).", note: { en: "Discussed in module 3 as an attempt at a history of all known nations; the lessons summarise what is needed." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Mas'udi (d. 345/956), Muruj al-dhahab wa-ma'adin al-jawhar.", note: { en: "Passages on distant peoples are given in Arabic with a translation of our own in module 3." } }
+  - { id: r6, kind: secondary, access: library, cite: "Marc Bloch, 'A Contribution towards a Comparative History of European Societies' (1928), in Land and Work in Mediaeval Europe: Selected Papers, trans. J. E. Anderson (Routledge and Kegan Paul, 1967).", note: { en: "The classic statement of the comparative method. Used in module 1." } }
+  - { id: r7, kind: secondary, access: library, cite: "Marshall G. S. Hodgson, Rethinking World History: Essays on Europe, Islam, and World History, ed. Edmund Burke III (Cambridge University Press, 1993).", note: { en: "Essays on categories, maps and periods. Used in module 2." } }
+  - { id: r8, kind: secondary, access: library, cite: "Sanjay Subrahmanyam, 'Connected Histories: Notes towards a Reconfiguration of Early Modern Eurasia', Modern Asian Studies 31 (1997).", note: { en: "The programme of connected history. Used in module 4." } }
+  - { id: r9, kind: secondary, access: library, cite: "Janet L. Abu-Lughod, Before European Hegemony: The World System A.D. 1250-1350 (Oxford University Press, 1989).", note: { en: "Studied as an argument, with its critics, in module 5." } }
+  - { id: r10, kind: secondary, access: library, cite: "Thomas T. Allsen, Culture and Conquest in Mongol Eurasia (Cambridge University Press, 2001).", note: { en: "A documented study of exchange between Iran and China. Used in module 5." } }
+  - { id: r11, kind: secondary, access: library, cite: "Richard W. Bulliet, Conversion to Islam in the Medieval Period: An Essay in Quantitative History (Harvard University Press, 1979).", note: { en: "The curve of conversion and its method. Used in module 6." } }
+  - { id: r12, kind: secondary, access: library, cite: "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204-1760 (University of California Press, 1993).", note: { en: "A regional explanation of conversion built on documents. Used in modules 6 and 9." } }
+  - { id: r13, kind: secondary, access: library, cite: "Nehemia Levtzion (ed.), Conversion to Islam (Holmes and Meier, 1979).", note: { en: "Regional studies of conversion in one volume. Used for the comparative table of module 6." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "Stephen F. Dale, The Muslim Empires of the Ottomans, Safavids, and Mughals (Cambridge University Press, 2010).", note: { en: "A comparative history of the three empires. Used in module 7." } }
+  - { id: r15, kind: secondary, access: library, cite: "Victor Lieberman, Strange Parallels: Southeast Asia in Global Context, c. 800-1830, 2 vols (Cambridge University Press, 2003 and 2009).", note: { en: "An argument for parallel state consolidation across Eurasia. Used in module 7." } }
+  - { id: r16, kind: secondary, access: library, cite: "Timur Kuran, The Long Divergence: How Islamic Law Held Back the Middle East (Princeton University Press, 2011).", note: { en: "A contested thesis, set out with its critics in module 8." } }
+  - { id: r17, kind: secondary, access: library, cite: "Kenneth Pomeranz, The Great Divergence: China, Europe, and the Making of the Modern World Economy (Princeton University Press, 2000).", note: { en: "A model of how to design a divergence comparison. Used in module 8." } }
+  - { id: r18, kind: secondary, access: library, cite: "Cemil Aydin, The Idea of the Muslim World: A Global Intellectual History (Harvard University Press, 2017).", note: { en: "On the modern making of a category. Used in module 2." } }
+  - { id: r19, kind: secondary, access: library, cite: "Giancarlo Casale, The Ottoman Age of Exploration (Oxford University Press, 2010).", note: { en: "A connected history of the Ottomans and the Indian Ocean. Used in module 4." } }
+  - { id: r20, kind: secondary, access: library, cite: "A. Azfar Moin, The Millennial Sovereign: Sacred Kingship and Sainthood in Islam (Columbia University Press, 2012).", note: { en: "A study of shared ideas of kingship across courts. Used in module 4." } }
+  - { id: r21, kind: secondary, access: library, cite: "David Motadel (ed.), Islam and the European Empires (Oxford University Press, 2014).", note: { en: "Chapters on British, French, Dutch, Russian and other imperial policies. Used in module 10." } }
+  - { id: r22, kind: secondary, access: purchase, cite: "Sebastian Conrad, What Is Global History? (Princeton University Press, 2016).", note: { en: "A short guide to approaches and their critics. Background for modules 1, 4 and 5." } }
+terms:
+  - { term: "comparative history", ar: "التاريخ المقارن", gloss: { en: "History that puts the same questions to two or more cases to explain likeness and difference." } }
+  - { term: "unit of comparison", ar: "وحدة المقارنة", gloss: { en: "The bounded case (a region, a city, an institution, a period) that is being compared." } }
+  - { term: "connected history", ar: "التاريخ الموصول", gloss: { en: "History that follows the people, texts and ideas that moved between societies." } }
+  - { term: "world system", ar: "النظام العالمي", gloss: { en: "A set of regions bound by regular exchange so that change in one affects the others." } }
+  - { term: "global history", ar: "التاريخ العالمي", gloss: { en: "History written with attention to links and comparisons beyond any one state or region." } }
+  - { term: "Islamicate", gloss: { en: "Hodgson's term for the culture associated with Muslim-ruled societies, including what was not religious and was shared by non-Muslims." } }
+  - { term: "civilization", ar: "الحضارة", gloss: { en: "A large cultural unit; a category this course uses with caution and never as one uniform thing." } }
+  - { term: "'umran", ar: "العمران", gloss: { en: "Ibn Khaldun's term for human social life in its nomadic and settled forms." } }
+  - { term: "badawa", ar: "البداوة", gloss: { en: "Nomadic or rural life in Ibn Khaldun's comparison." } }
+  - { term: "hadara", ar: "الحضارة", gloss: { en: "Settled urban life in Ibn Khaldun's comparison." } }
+  - { term: "periodisation", ar: "التحقيب", gloss: { en: "The division of the past into named periods." } }
+  - { term: "Eurocentrism", ar: "المركزية الأوروبية", gloss: { en: "Treating European history as the standard by which other histories are measured." } }
+  - { term: "Orientalism", ar: "الاستشراق", gloss: { en: "European scholarship on the East; in Said's sense, a way of representing it tied to power." } }
+  - { term: "Islamization", ar: "الأسلمة", gloss: { en: "The long process by which a population and its institutions become Muslim." } }
+  - { term: "conversion curve", gloss: { en: "Bulliet's graph of the pace of conversion, derived from names in genealogies." } }
+  - { term: "thaghr", ar: "الثغر", gloss: { en: "A frontier zone facing another power." } }
+  - { term: "iqta'", ar: "الإقطاع", gloss: { en: "The assignment of the revenue of land to a soldier or official in place of salary." } }
+  - { term: "timar", gloss: { en: "The Ottoman form of revenue assignment to a cavalryman." } }
+  - { term: "tiyul", gloss: { en: "The Safavid form of revenue assignment to an office holder." } }
+  - { term: "jagir", gloss: { en: "The Mughal form of revenue assignment, tied to a numbered rank." } }
+  - { term: "gunpowder empires", gloss: { en: "A label for the Ottoman, Safavid and Mughal states that explains them by firearms; a thesis to be tested." } }
+  - { term: "decline paradigm", gloss: { en: "The older view that the great empires decayed after the sixteenth century, now widely criticised." } }
+  - { term: "great divergence", gloss: { en: "The widening gap in wealth between north-western Europe and other regions, and the debate over its causes and date." } }
+  - { term: "circle of justice", ar: "دائرة العدل", gloss: { en: "The maxim linking ruler, army, wealth, subjects and justice, used by advice writers." } }
+  - { term: "parallel", gloss: { en: "A likeness between two societies with no proven link between them." } }
+  - { term: "borrowing", gloss: { en: "A feature shown by evidence to have been taken by one society from another." } }
+  - { term: "common cause", gloss: { en: "A single factor shown to have acted on two societies and produced like effects." } }
+  - { term: "asymmetry of evidence", gloss: { en: "The condition in which the cases compared are documented unequally in kind or quantity." } }
+  - { term: "teleology", gloss: { en: "Explaining earlier events by a later outcome as if it had been their purpose." } }
+  - { term: "source inventory", gloss: { en: "The graded list of all sources of a study with their editions and translations." } }
+  - { term: "reproducibility statement", gloss: { en: "A statement of sources and steps sufficient for another reader to follow and check the work." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback on each answer. Modules 1 to 10 end with a mixed set that includes a published comparison to take apart. Modules 11 and 12 are checked against the rubric of the study at each stage. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A multi-source historical study that compares or connects two regions" }
+    minutes: 600
+    brief: { en: "Write a study of 3,500 to 4,500 words on a question that compares or connects at least two regions of the Muslim world, or one such region and a neighbour. State the question, the units and the design. Put the same questions to each case and present the results in a comparative table in which every cell has a source. Use at least twelve sources of at least three kinds, among them narrative sources read with the methods of CSP410, at least one proved tie or itinerary in the manner of CSP510 if the study claims a connection, and at least one document, data set or set of biographical notices in the manner of CSP511. Attach the source inventory with editions and translations, a statement of asymmetry, a discussion of uncertainty, a limitations section and a reproducibility statement. Attribute every modern thesis and test at least one. Then write a referee's report of 400 words on your own study and a reply. Treat no civilization as one uniform thing: every general statement must name its place, its period and its evidence." }
+    rubric:
+      - { criterion: "Question and design", levels: ["No clear question or units", "A question is stated but the units or the questions put to each case are unclear", "Question, units and a common set of questions are stated and followed", "As before, and the design states what result would count against the expected answer"] }
+      - { criterion: "Sources and evidence", levels: ["Few sources, of one kind, used uncritically", "Several sources, but editions, kinds or weight are not stated", "At least twelve graded sources of three kinds, each claim tied to one", "As before, with the asymmetry of evidence stated and handled in the argument"] }
+      - { criterion: "Comparison and connection", levels: ["Cases are described separately and never compared", "Likenesses are listed without analysis", "Parallels, connections, borrowings and common causes are distinguished with evidence", "As before, and a large thesis is tested fairly against the cases"] }
+      - { criterion: "Uncertainty, limits and reproducibility", levels: ["Findings are stated as certain and the steps cannot be followed", "Some uncertainty is admitted; the steps are partly recorded", "Uncertainty, limits and a reproducibility statement are all present", "As before, and no claim goes beyond the stated place, period and evidence"] }
+      - { criterion: "Review and reply", levels: ["No self-review", "A self-review that only praises or only lists minor points", "A referee's report that finds real weaknesses, with a reply", "The report separates evidence from design objections and the reply leads to documented revisions"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of approaches, theses and terms with their authors; analysis of an unseen published comparison for units, assumptions and unequal evidence; and one extended answer that evaluates a large thesis against two regional cases. It is not timed and can be retaken after review with different material." }
+    blueprint:
+      - { outcome: CSP512.O1, weight: 10, demand: create }
+      - { outcome: CSP512.O2, weight: 10, demand: understand }
+      - { outcome: CSP512.O3, weight: 20, demand: analyze }
+      - { outcome: CSP512.O4, weight: 15, demand: apply }
+      - { outcome: CSP512.O5, weight: 20, demand: evaluate }
+      - { outcome: CSP512.O6, weight: 10, demand: analyze }
+      - { outcome: CSP512.O7, weight: 10, demand: understand }
+      - { outcome: CSP512.O8, weight: 5, demand: evaluate }
+labs: [source-comparison, timeline-atlas, research-graph, review-studio]
+scope_notes:
+  en: >-
+    This course teaches a method and tests theses; it does not retell the global narrative of HIS501. It treats no
+    civilization as one uniform thing, and every claim must be tied to its place, its period and its evidence.
+    Large theses about divergence, decline or conversion are presented as hypotheses with their critics, each
+    attributed, and none is endorsed. The course ranks no people, region, school or religious community, and it
+    labels Sunni, Twelver Shi'i and other traditions accurately where they appear. The study uses published and
+    archival sources only: it involves no research with human participants.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]
