@@ -1,0 +1,74 @@
+id: quote/ubada-take-this-to-needier-family
+class: quote
+label:
+  ar: "اذهبوا بهذه إلى آل فلان فهم أحوج إليها منا"
+  en: "Take this to the family of so-and-so, for they need it more than we do."
+  ur: "اسے فلاں کے گھرانے کو دے دو، کیونکہ وہ اس کے ہم سے زیادہ محتاج ہیں۔"
+  fr: "Portez ceci à la famille d’untel, car elle en a plus besoin que nous."
+  es: "Llevad esto a la familia de fulano, porque la necesitan más que nosotros."
+  tr: "Bunu filan ailenin evine götürün; onlar buna bizden daha muhtaçtır."
+  id: "Bawalah ini kepada keluarga si fulan, karena mereka lebih membutuhkannya daripada kita."
+summary:
+  ar: "رد عبادة هدية أهديت إليه إلى بيت رآه أحوج من بيته، وقد كان في داره اثنا عشر أهل بيت."
+  en: "Ubada redirected a gift given to him to a household he judged needier than his own, although twelve households were with him in the house."
+  ur: "عبادہ نے ان کو دیا گیا تحفہ ایسے گھرانے کو بھیج دیا جسے وہ اپنے گھر سے زیادہ محتاج سمجھتے تھے، حالانکہ ان کے گھر میں بارہ گھرانے تھے۔"
+  fr: "Ubada réorienta vers un foyer plus nécessiteux un cadeau qui lui avait été offert, bien que douze foyers se trouvassent dans sa maison."
+  es: "Ubada redirigió un regalo que le habían hecho hacia un hogar que consideraba más necesitado que el suyo, aunque doce hogares vivían con él."
+  tr: "Ubade, kendisine verilen hediyeyi, evinde on iki hane bulunmasına rağmen kendi evinden daha muhtaç gördüğü bir aileye yönlendirdi."
+  id: "Ubadah mengalihkan hadiah yang diberikan kepadanya kepada keluarga yang ia pandang lebih membutuhkan, meskipun ada dua belas keluarga di rumahnya."
+text:
+  original:
+    lang: ar
+    text: "اذهبوا بهذه إلى آل فلان فهم أحوج إليها منا"
+  translations:
+    en:
+      text: "Take this to the family of so-and-so, for they need it more than we do."
+      license: AI-GENERATED
+    ur:
+      text: "اسے فلاں کے گھرانے کو دے دو، کیونکہ وہ اس کے ہم سے زیادہ محتاج ہیں۔"
+      license: AI-GENERATED
+    fr:
+      text: "Portez ceci à la famille d’untel, car elle en a plus besoin que nous."
+      license: AI-GENERATED
+    es:
+      text: "Llevad esto a la familia de fulano, porque la necesitan más que nosotros."
+      license: AI-GENERATED
+    tr:
+      text: "Bunu filan ailenin evine götürün; onlar buna bizden daha muhtaçtır."
+      license: AI-GENERATED
+    id:
+      text: "Bawalah ini kepada keluarga si fulan, karena mereka lebih membutuhkannya daripada kita."
+      license: AI-GENERATED
+attributions:
+- entity: person/ubada-ibn-al-samit
+  standing: traditional
+  confidence: medium
+  rank: 9
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+delivery:
+  mode: conversation
+  occasion:
+    ar: "قصة هدية وصلت إليه في الشام ثم عادت بعد أن أحالها أهل بيت على أهل بيت."
+    en: "The story of a gift that reached him in Syria and returned after being passed from household to household."
+    ur: "شام میں ایک تحفے کی کہانی جو ان تک پہنچا اور گھرانوں کے حوالے ہونے کے بعد واپس آ گیا۔"
+    fr: "L’histoire d’un cadeau qui lui parvint en Syrie et revint après avoir été transmis de foyer en foyer."
+    es: "La historia de un regalo que le llegó en Siria y volvió tras pasar de hogar en hogar."
+    tr: "Şam’da kendisine ulaşan ve evden eve gönderildikten sonra geri dönen bir hediyenin hikâyesi."
+    id: "Kisah hadiah yang sampai kepadanya di Syam lalu kembali setelah diteruskan dari satu keluarga ke keluarga lain."
+attestations:
+- source: source/tarikh-dimashq-ibn-asakir-fikr-1995
+  work: work/tarikh-dimashq
+  locator: "Tarikh Madinat Dimashq, vol. 26 printed p. 202"
+  form: verbatim
+  excerpt: "اذهبوا بهذه إلى آل فلان فهم أحوج إليها منا"
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+provenance:
+  layer: own-research
+  source: "source/tarikh-dimashq-ibn-asakir-fikr-1995 — Tarikh Madinat Dimashq, OpenITI JK000916 local text, Tarikh Madinat Dimashq, vol. 26 printed p. 202"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ubada-ibn-al-samit-2026-12-08
+status:
+  review: draft
