@@ -323,3 +323,39 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   records) are staged YAML-valid in /tmp and land once the chain is green. NOTE: the first
   chain attempt also revealed that background shells die at session boundaries — any rerun
   must use `/tmp/gate-chain-runner.sh` under nohup.
+
+- 8 December 2026 (batch 13 landed; lane clean; weight blocker re-confirmed) — the continuing
+  worker re-established state: all staged batches (4, 6–12) had already landed; 98 figure
+  records were in the tree. Batch 13 — begun by the previous worker as `/tmp/numbers-batch13-staging/gen13.py`
+  and finished this session — landed as two commits (`02490dab3f5` eleven source records,
+  `feda824b74a` twenty-four figure records): the measured present of the Haramain (Grand
+  Mosque's thirteen 89-m minarets, ~3M capacity, 107k/h Mataf rate, ~1.5M m² and first-
+  expansion results; the Prophet's Mosque's 250 canopies, 27 domes, ten minarets, ~400,500 m²;
+  the 144,000 m² Aqsa compound per the Jerusalem Waqf's own page; the Dome of the Rock's
+  20.44 m inner dome with Creswell's 20.20 m as variant), the umma's dated mosque counts
+  (US 2,769 per ISPU 2020; Türkiye 89,817 per Diyanet end-2021), the Birmingham fragment's
+  two folios (568–645 CE per the Cadbury FAQ), eight named-word enumerations each reproduced
+  programmatically over the frozen Tanzil simple-clean text with clitic-inclusive counting
+  (al-Qur'an 50, al-Rahman 160, al-qiyama 70, Ramadan 1, al-shams 30, al-qamar 25, al-layl 73,
+  al-nahar 53 — standalone forms as variants), the five "seven heavens" phrases, and al-Sufi's
+  1,018 stars (Ptolemy's 1,022 as variant). Independent verification this session: all eight
+  word counts re-derived exactly (the layl total needed the two-clitic rule for وبالليل at
+  37:138); ISPU, the Hashemite Fund and Museum With No Frontiers pages fetched and confirmed.
+  Three repair commits followed (`9cfa2805582`, `2123edad9da`): the YAML octal trap again —
+  unquoted `edtf: 0691/0964` crashed the pipeline test's full-repo validate — plus
+  `scope.date.status: documented` outside the schema enum (now `historical`, the batch-3 fix)
+  and Arabic-script parentheses in five Urdu summaries missing the U+2066/U+2069 isolates.
+  Lesson recorded: gen-script YAML needs a post-generation pass for quoted date strings,
+  enum values and parenthesis isolates before landing. Standalone `npm run validate` after
+  the repairs: 94,970 entities, **3 errors, all in another lane's untracked in-progress
+  source files** (`data/source/bidaya-nihaya-dar-al-ghad-1991.yaml`,
+  `data/source/sira-nabwiyya-ibn-kathir-abd-al-wahid.yaml` — provenance.layer and a
+  parenthesis isolate; left for their owner) — **zero errors in any numbers-lane file**.
+  `npm test`: 34,153 passed, 1 failed — the repository-content validate test, failing only
+  on those same two other-lane untracked files (my own three error classes were fixed and
+  re-verified by the standalone validate). `npm run graph` + `npm run coverage` regenerated
+  (`6de3024ace1`: 94,983 entities, 122 figures). `npm run check:weight` re-run on the
+  existing dist: the same two cross-lane breaches stand — `/ar/event/hijra/` 200.0/200.0 KB
+  and `/ar/modern/` 170.3/170.0 KB — the lane's 234-byte nav item cannot be the cause;
+  the founder decision or a chrome-slimming pass is still the blocker. Figure count: 122
+  records. The home-page emblem remains blocked on `Landing.astro`'s other-lane work.

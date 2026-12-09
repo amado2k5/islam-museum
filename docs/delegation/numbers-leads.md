@@ -206,6 +206,13 @@ From round-1 leads, verified and landed:
 - batch 3 (4 records): bukhari-hadith-count + variants, bukhari-sifted-narrations,
   hajj-pilgrims-2012, mushaf-madinah-lines — new source record `source/gastat-hajj-statistics`
 
+- batch 13 (24 records + 11 sources): Haramain measures (minarets, capacity, Mataf rate,
+  areas, expansion results), Nabawi mosque measures, Aqsa compound 144,000 m², Dome of the
+  Rock 20.44 m (Creswell 20.20 variant), US 2,769 / Türkiye 89,817 mosque counts, Birmingham
+  folios, eight frozen-text word counts (al-Qur'an 50, al-Rahman 160, al-qiyama 70, Ramadan 1,
+  al-shams 30, al-qamar 25, al-layl 73, al-nahar 53), five "seven heavens" phrases, al-Sufi's
+  1,018 stars — commits 02490dab3f5, feda824b74a (+ repairs 9cfa2805582, 2123edad9da)
+
 Dropped at verification (stay leads, never padded): Nuh's name count (frozen text gives 33
 in bare+clitic counting vs the popular 43); the 2020 COVID Hajj figure (1,000 vs 10,000
 incompatible across sources); the 2,699 Allah count (frozen-text counting gives 2,265 bare /
