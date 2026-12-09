@@ -82,6 +82,23 @@ const GAIN = 0.1;
 const PROOF = 4;
 const FOOT = 4;
 
+/** The rates screens are made with, ticks a second. */
+const RATES = [24, 30, 48, 50, 60, 72, 75, 85, 90, 100, 120, 144, 165, 170, 175, 180, 200, 240, 280, 300, 360, 480, 500];
+/** A measured interval set to the nearest rate screens are made with, where it is within 4% of one; else as measured. */
+export function snapRefresh(ms: number): number {
+  let best = ms;
+  let off = 0.04;
+  for (const hz of RATES) {
+    const tick = 1000 / hz;
+    const d = Math.abs(ms - tick) / tick;
+    if (d < off) {
+      off = d;
+      best = tick;
+    }
+  }
+  return Math.max(2, best);
+}
+
 /**
  * The screen's own interval. A page that draws slowly is only called when it has finished a frame, so its frames
  * say nothing of how fast the screen is: a sea drawn at thirty a second on a screen of sixty looks, from inside,
@@ -102,9 +119,19 @@ export class Screen {
         this.gaps.push(gap);
         if (this.gaps.length > 120) this.gaps.shift();
         if (this.gaps.length >= 20 && this.gaps.length % 5 === 0) {
-          // a tenth of the way up, so that a few short or long ones do not move it
-          const low = Math.max(4, [...this.gaps].sort((a, b) => a - b)[Math.floor(this.gaps.length * 0.1)]!);
-          this.refresh = idle ? low : Math.min(this.refresh, low);
+          const sorted = [...this.gaps].sort((a, b) => a - b);
+          if (idle) {
+            // While nothing is drawn, the middle gap, set to the nearest rate screens are made with: a tick's own
+            // jitter, early and late by turns, does not move it. (The tenth of the way up, used until 9 December
+            // 2026, read a screen of 120 a second as one of about 135, for the early ticks are the short ones.)
+            this.refresh = snapRefresh(sorted[Math.floor(sorted.length / 2)]!);
+          } else {
+            // once the sea is drawn, only a gap that is a screen's own rate shortens it: a faster screen than was
+            // heard, as when the window is moved to another screen
+            const low = sorted[Math.floor(sorted.length * 0.1)]!;
+            const rate = snapRefresh(low);
+            if (rate !== low) this.refresh = Math.min(this.refresh, rate);
+          }
         }
       }
     }

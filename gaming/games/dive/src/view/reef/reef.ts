@@ -308,7 +308,8 @@ export class Reef {
    * colonies: it is grown a little in each frame and put into the sea when it is whole). Returns true while
    * anything is still to be made.
    */
-  private work(budget: number): boolean {
+  /** `whole`: as the start makes the reef, every square whether or not its crust is made yet (else a square waits for its crust). */
+  private work(budget: number, whole = budget >= 1e8): boolean {
     const { rocks, ctx, corals, coralCtx } = this;
     if (!rocks || !ctx) return false;
     const t0 = performance.now();
@@ -335,7 +336,7 @@ export class Reef {
           const w = this.coralQueue[k]!;
           if (corals.has(w.key) || !this.alive.has(w.key)) { this.coralQueue.splice(k--, 1); continue; }
           if (!rocks.has(w.key)) continue;
-          if (budget < 1e8 && this.crust && !this.crust.ready(w.i * ROCK_CELL, w.j * ROCK_CELL, (w.i + 1) * ROCK_CELL, (w.j + 1) * ROCK_CELL)) continue;
+          if (!whole && this.crust && !this.crust.ready(w.i * ROCK_CELL, w.j * ROCK_CELL, (w.i + 1) * ROCK_CELL, (w.j + 1) * ROCK_CELL)) continue;
           next = k;
           break;
         }
@@ -396,6 +397,21 @@ export class Reef {
     this.plan(x, z);
     Object.assign(this.late, late);
     this.work(1e9);
+  }
+  /** The same as `fill`, square for square, in slices of the page's time with a pause between them: a start that
+   * made the whole reef at once held the page's thread for about six seconds at High (graphics-levels.md section 10). */
+  async fillGently(x: number, z: number, pause: () => Promise<void>, slice = 50): Promise<void> {
+    if (this.crust) await this.crust.fillGently(x, z, pause, slice);
+    if (!this.rocks) return;
+    const late = { ...this.late };
+    this.plan(x, z);
+    Object.assign(this.late, late);
+    // (a slice that ends before its time is spent has nothing left it can do now: what remains waits on what is not made)
+    for (;;) {
+      const t0 = performance.now();
+      if (!this.work(slice, true) || performance.now() - t0 < slice) break;
+      await pause();
+    }
   }
 
   /**

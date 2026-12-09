@@ -110,8 +110,10 @@ export class Life implements LifeLayer {
     this.group.add(wanderers.group);
   }
 
-  static async create(ctx: LifeContext): Promise<Life> {
-    const wanderers = await Wanderers.create(ctx);
+  /** `pause`, at the start: the page's thread is given back after each species is made (ui/boot.ts); nothing made changes. */
+  static async create(ctx: LifeContext, pause?: () => Promise<void>): Promise<Life> {
+    const wanderers = await Wanderers.create(ctx, pause);
+    await pause?.();
     const life = new Life(ctx, wanderers);
     const caps = CAPS[ctx.quality.tier] ?? CAPS.high!;
     for (const sp of Object.values(FISH)) {
@@ -129,6 +131,7 @@ export class Life implements LifeLayer {
       life.herds.set(sp.key, herd);
       life.pools.set(sp.key, new Pool(sp, cap));
       life.group.add(herd.group);
+      await pause?.();
     }
     return life;
   }

@@ -181,14 +181,14 @@ The pack and sections 7a to 7f are of the code as Package A was merged. Later th
 
 - The page's work in a frame at High fell from 16.3 ms to 6.4 ms, and its thread, which was never idle, is now idle six tenths of the time.
 - The review route at High: 81.9 frames a second (67.8 and 73.0 before), the median frame 9.1 ms (16.6 before). At Balanced: 112.5 (78.8 before). The stress route at High: 83.6 (64.2 before). No frame of 50 ms or more in any of them.
-- Standing before the court, Low now draws every tick of the screen (120 a second) and Balanced 106; High, Ultra and Extreme did not gain, because there the graphics chip is the limit.
+- Standing before the court, Low now draws every tick of the screen (120 a second) and Balanced 106; High, Ultra and Extreme did not clearly gain, most likely because there the graphics chip is the limit (suspected, not shown: corrected after the fourth outside review).
 
 It changes these items of 7f:
 
 - **Item 5** (where the time goes): answered for the page's thread. The graphics chip's own time is still not read.
 - **Item 7** (Auto's levers did little): no longer so on this machine. Traced again, Auto from Extreme went down six rungs and held sixty frames a second for the rest of the ninety seconds; at High asked for the screen's 120 it reached about 8.4 ms a frame. Before, it had gone down the whole ladder for nothing.
 - **Item 2** (Extreme does not hold sixty): still true of Extreme drawn whole (47 frames a second standing before the court). Under Auto it now holds sixty by drawing six tenths of the pixels each way. Whether that is better to look at than Ultra drawn whole has not been judged.
-- **Item 4** (the far coral): it is now shown, and not only inferred, that the count of triangles holds the three upper levels.
+- **Item 4** (the far coral): an earlier wording said it was now shown that the count of triangles holds the three upper levels. The fourth outside review rejected that, rightly: it is suspected, and section 10 of `graphics-levels.md` is the first controlled trial.
 - **Item 9** (Low): it draws every tick of this screen now. The rest of the item stands.
 - **Item 11** (the dealing of finenesses in one frame): stands, and is now a larger share of what is left.
 
