@@ -20,6 +20,15 @@ export interface Kind {
   /** which finenesses throw a shadow */
   shadow?: boolean[];
 }
+/**
+ * A kind's table for a level that fetched nothing finer than fineness `first`: the first shape it has is drawn
+ * wherever a finer one would have been, and may be drawn as often as all of them together.
+ */
+export function coarsened<T extends Pick<Kind, "capacity" | "near" | "shadow">>(k: T, first: number): T {
+  const f = Math.max(0, Math.min(first, k.near.length - 1));
+  if (!f) return k;
+  return { ...k, capacity: [k.capacity.slice(0, f + 1).reduce((a, b) => a + b, 0), ...k.capacity.slice(f + 1)], near: k.near.slice(f), shadow: k.shadow?.slice(f) };
+}
 export interface Item {
   kind: number;
   /** column-major, as THREE.Matrix4.elements */
@@ -66,11 +75,18 @@ export class Scatter {
    * `hold`: an item is kept at its finer level until it is this much farther than where it would take it, so a
    * diver hovering at a boundary does not see it flicker.
    */
-  constructor(readonly kinds: readonly Kind[], private reach: number, private readonly step = 3) {
+  /**
+   * How far the finer shapes are kept, as a multiple of each kind's own distances (the coarsest shape's distance
+   * is never shortened: a thing would vanish). Set by the level (view/quality.ts) and, while the diver swims, by the
+   * visitor or the governor (view/govern.ts); the finenesses are dealt again at the next update.
+   */
+  private fine = 1;
+  /** `room`: how many times the kinds' own numbers of each fineness there is room for (a level that keeps finer shapes farther needs more of them). */
+  constructor(readonly kinds: readonly Kind[], private reach: number, private readonly step = 3, room = 1) {
     for (const k of kinds) {
       const row: Slot[] = [];
       k.lods.forEach((geometry, level) => {
-        const capacity = k.capacity[level] ?? k.capacity[k.capacity.length - 1] ?? 64;
+        const capacity = Math.ceil((k.capacity[level] ?? k.capacity[k.capacity.length - 1] ?? 64) * Math.max(1, room));
         const mesh = new THREE.InstancedMesh(geometry, k.material, capacity);
         mesh.count = 0;
         mesh.frustumCulled = false;
@@ -96,7 +112,16 @@ export class Scatter {
     }
   }
 
+  setDetail(detail: number): void {
+    if (detail === this.fine) return;
+    this.fine = detail;
+    this.dirty = true;
+  }
+  get detail(): number {
+    return this.fine;
+  }
   setReach(reach: number): void {
+    if (reach === this.reach) return;
     this.reach = reach;
     this.dirty = true;
   }
@@ -177,6 +202,7 @@ export class Scatter {
     };
     // The fineness an item's distance and size call for (−1: not drawn), and how near it is for its size.
     let ratio = 0;
+    const fine = this.fine;
     const levelOf = (item: Item): number => {
       const dx = item.x - x;
       const dy = item.y - y;
@@ -186,7 +212,8 @@ export class Scatter {
       const kind = this.kinds[item.kind]!;
       ratio = Math.sqrt(d2) / Math.max(item.size, 0.05);
       let level = 0;
-      while (level < kind.near.length && ratio > kind.near[level]!) level++;
+      const lastOne = kind.near.length - 1;
+      while (level < kind.near.length && ratio > kind.near[level]! * (level < lastOne ? fine : 1)) level++;
       return level >= kind.near.length ? -1 : level;
     };
     // The two finest shapes are few and are for what the diver is closest to. A square is many metres across and

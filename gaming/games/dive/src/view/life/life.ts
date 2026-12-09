@@ -24,11 +24,13 @@ import { Wanderers } from "./wanderers";
 const HUMPHEAD_READY: boolean = false;
 
 /** How many of each species may be alive at once, by tier. */
+// (Extreme draws the animals Ultra does: their number is the reef's, not the picture's)
 const CAPS: Record<string, Record<string, number>> = {
+  extreme: { anthias: 1300, chromis: 320, fusilier: 520, sergeant: 160, butterfly: 40, sohal: 24, parrot: 36, napoleon: 4 },
   ultra: { anthias: 1300, chromis: 320, fusilier: 520, sergeant: 160, butterfly: 40, sohal: 24, parrot: 36, napoleon: 4 },
   high: { anthias: 1000, chromis: 260, fusilier: 420, sergeant: 130, butterfly: 32, sohal: 20, parrot: 28, napoleon: 3 },
   balanced: { anthias: 420, chromis: 160, fusilier: 240, sergeant: 80, butterfly: 20, sohal: 12, parrot: 18, napoleon: 2 },
-  mobile: { anthias: 200, chromis: 80, fusilier: 120, sergeant: 40, butterfly: 12, sohal: 8, parrot: 10, napoleon: 1 },
+  low: { anthias: 200, chromis: 80, fusilier: 120, sergeant: 40, butterfly: 12, sohal: 8, parrot: 10, napoleon: 1 },
 };
 /** Instances per level of detail: finest, middle, far. */
 const LEVELS: Record<string, [number, number, number]> = {

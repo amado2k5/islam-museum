@@ -15,7 +15,39 @@
       <div id="hud" class="hud"></div>
       <div id="panel" class="panel" hidden></div>
       <div id="live" class="visually-hidden" role="status" aria-live="polite"></div>
-      <div id="boot" class="boot"><p id="boot-text"></p></div>
+      <div id="boot" class="boot">
+        <!-- the mark of a visit being made ready: a diver's helmet under the surface, its air rising (drawn here, so it is there before any code arrives) -->
+        <svg class="boot-mark" viewBox="0 0 160 164" width="160" height="164" aria-hidden="true" focusable="false">
+          <g class="boot-waves" fill="none" stroke="#7fc4d8" stroke-width="2" stroke-linecap="round">
+            <path class="boot-wave boot-wave-1" d="M-80 12 q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" />
+            <path class="boot-wave boot-wave-2" d="M-80 23 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" opacity="0.5" />
+          </g>
+          <g class="boot-air" fill="none" stroke="#cfeef7" stroke-width="2">
+            <circle class="boot-bubble boot-bubble-1" cx="119" cy="48" r="4.6" />
+            <circle class="boot-bubble boot-bubble-2" cx="127" cy="56" r="3" />
+            <circle class="boot-bubble boot-bubble-3" cx="112" cy="54" r="2.2" />
+            <circle class="boot-bubble boot-bubble-4" cx="123" cy="44" r="3.6" />
+          </g>
+          <g class="boot-helmet" fill="none" stroke="#e9c46a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M38 132 Q80 108 122 132 L128 150 Q80 160 32 150 Z" />
+            <path d="M52 117 Q80 128 108 117" />
+            <circle cx="80" cy="82" r="40" />
+            <circle cx="80" cy="84" r="19" />
+            <circle cx="80" cy="84" r="13" stroke-width="2" opacity="0.65" />
+            <path d="M72 78 Q76 72 83 72" stroke="#eaf6fb" stroke-width="2" />
+            <ellipse cx="45" cy="84" rx="5" ry="11" />
+            <ellipse cx="115" cy="84" rx="5" ry="11" />
+            <path d="M72 43 L72 36 L88 36 L88 43" />
+            <path d="M107 53 L115 47" />
+            <g fill="#e9c46a" stroke="none">
+              <circle cx="52" cy="142" r="2.2" />
+              <circle cx="80" cy="147" r="2.2" />
+              <circle cx="108" cy="142" r="2.2" />
+            </g>
+          </g>
+        </svg>
+        <p id="boot-text" role="status"></p>
+      </div>
     </div>
     <script type="module" src="./src/main.ts"></script>
   </body>
