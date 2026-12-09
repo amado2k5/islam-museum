@@ -13646,3 +13646,12 @@ numbers:
   method_title: Metode halaman
   method_note: 'Setiap angka adalah rekaman museum biasa dari kelas figure, diperiksa saat kompilasi: angka volatil tanpa tanggal « per » gagal validasi, varian tanpa sumber gagal, dan angka tanpa sumber tidak masuk sama sekali. Baris yang sama memberi makan halaman ini, indeks saringan dan ekspor API.'
   api: Seluruh himpunan tersedia di
+
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "Pengalaman imersif baru"
+  title: "Menyelamlah."
+  lede: "Temukan dunia sejarah Islam di bawah permukaan air."
+  go: "Mulai menyelam"
+  note: "Pratinjau awal: beberapa bagian belum selesai. Dibuka di dive.islam.museum dan memerlukan peramban desktop terbaru dengan WebGPU, seperti Chrome atau Edge."

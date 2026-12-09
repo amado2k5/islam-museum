@@ -298,3 +298,21 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-34` (4 work pages).** Four Hassan pieces, including the elegy for Uthman.
 - **8 Dec 2026, packet `deepseek-work-35` (4 work pages).** Four Hassan pieces.
 - **8 Dec 2026, packet `deepseek-fix-15` (4 pages).** Label fix plus four Hassan pages.
+- **8 Dec 2026, packet `deepseek-work-36` (4 person pages).** The works vein is exhausted; the person draft-card queue is next.
+- **8 Dec 2026, packet `deepseek-work-37` (4 person pages).** Four Ottoman/Timurid cards.
+- **8 Dec 2026, packet `deepseek-work-38` (4 person pages).** Four Ottoman/Indo-Persian cards.
+- **8 Dec 2026, packet `deepseek-work-39` (4 person pages).** Turkish, Persian and Turkmen religious/literary figures.
+- **8 Dec 2026, packet `deepseek-work-40` (4 person pages).** Four Ottoman court figures.
+- **8 Dec 2026, packet `deepseek-work-41` (4 person pages).** Two Ottoman and two Mughal figures.
+- **8 Dec 2026, packet `deepseek-work-42` (4 pages).** Two princes, one Azhari logician and the Mudawwana.
+- **8 Dec 2026, packet `deepseek-work-43` (4 event pages).** The event card queue is next after persons and works.
+- **8 Dec 2026, packet `deepseek-work-44` (4 event pages).** Ottoman-Safavid, Mamluk-Portuguese and two battles.
+- **8 Dec 2026, packet `deepseek-work-45` (4 event pages).** Ottoman wars from the sixteenth to the twentieth century.
+- **9 Dec 2026, packet `deepseek-work-46` (4 event pages).** Ottoman risings and campaigns.
+- **9 Dec 2026, packet `deepseek-work-47` (4 event pages).** Battles from the twelfth to the twentieth century.
+- **9 Dec 2026, packet `deepseek-work-48` (4 event pages).** Two early-modern wars and two nineteenth/twentieth-century battles.
+- **9 Dec 2026, packet `deepseek-work-49` (4 event pages).** Colonial and Ottoman campaigns.
+- **9 Dec 2026, packet `deepseek-work-50` (4 event pages).** Early conquests and two later battles.
+- **9 Dec 2026, packet `deepseek-work-51` (4 event pages).** Two modern campaigns and two medieval battles.
+- **9 Dec 2026, packet `deepseek-work-52` (4 event pages).** Early conquest, crusade and two later wars.
+- **9 Dec 2026, packet `deepseek-work-53` (4 event pages).** The final train of this 100-round budget.

@@ -12697,3 +12697,12 @@ numbers:
   method_title: صفحے کا طریقہ
   method_note: 'ہر عدد figure صنف کا ایک عام میوزیم ریکارڈ ہے، تعمیر کے وقت جانچا جاتا ہے: بغیر «بتاریخ» کے متغیر عدد جانچ میں ناکام ہوتا ہے، بغیر ماخذ کی روایت ناکام ہوتی ہے، اور بغیر ماخذ کے عدد داخل ہی نہیں ہوتا۔ یہی سطریں اس صفحے، چھاننے کے فہرست اور اے پی آئی برآمد کو کھلاتی ہیں۔'
   api: پوری تعداد دستیاب ہے
+
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "ایک نیا محو کن تجربہ"
+  title: "غوطہ لگائیں۔"
+  lede: "سطحِ آب کے نیچے اسلامی تاریخ کی ایک دنیا دریافت کریں۔"
+  go: "غوطہ شروع کریں"
+  note: "یہ ابتدائی جھلک ہے اور اس کے کچھ حصے ابھی نامکمل ہیں۔ یہ dive.islam.museum پر کھلتا ہے اور اسے WebGPU والا نیا ڈیسک ٹاپ براؤزر درکار ہے، جیسے Chrome یا Edge۔"

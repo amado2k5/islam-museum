@@ -13791,3 +13791,12 @@ numbers:
   method_title: La méthode de la page
   method_note: 'Chaque nombre est une notice ordinaire du musée de la classe figure, vérifiée à la compilation : un nombre volatile sans date « au » échoue à la validation, une variante sans sources échoue, et un nombre sans source n''entre pas du tout. Les mêmes lignes alimentent cette page, l''index du filtre et l''export de l''API.'
   api: L'ensemble est disponible sur
+
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "Une nouvelle expérience immersive"
+  title: "Plongez."
+  lede: "Découvrez un monde d’histoire islamique sous la surface."
+  go: "Commencer la plongée"
+  note: "Aperçu préliminaire : certaines parties sont inachevées. S’ouvre sur dive.islam.museum et demande un navigateur de bureau récent avec WebGPU, comme Chrome ou Edge."

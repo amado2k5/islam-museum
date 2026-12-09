@@ -1,0 +1,110 @@
+name: Build DIVE
+
+# DIVE's own test and build suite. DIVE is an immersive experience with a host of its own (dive.islam.museum), and
+# it is not one of the games (founder's instruction, 8 December 2026): it is not in the games' registry, the games'
+# release never holds it, and neither the games' workflows nor the website's build, test or deploy it.
+#
+# It runs when something of DIVE changes: its own folder, the two shared packages it is built on, its media
+# manifest, the DIVE Worker, or one of the dive-*.yml workflows. It can also be started by hand, which is how a
+# release takes in the museum's newest records: the ocean is compiled from data/ at the commit being built, and a
+# change to the museum's records alone does not start this workflow.
+#
+# What it does: installs the gaming workspace's pinned dependencies, type-checks, runs DIVE's unit tests, checks its
+# string tables (seven languages), runs the DIVE Worker's and publisher's tests, compiles the ocean, makes the release
+# build, verifies it against its manifest and asks DIVE's host code for it on the runner. On main it keeps the
+# release as an artifact named dive-release; the deploy workflows (dive-deploy-uat.yml, dive-deploy.yml) publish that
+# very artifact and never build anything themselves. It publishes nothing and needs no secret.
+on:
+  pull_request:
+    paths:
+      - "gaming/games/dive/**"
+      - "gaming/packages/kernel/**"
+      - "gaming/packages/platform/**"
+      - "gaming/art/dive/**"
+      - "gaming/package.json"
+      - "gaming/package-lock.json"
+      - "gaming/tsconfig.json"
+      - "gaming/vitest.config.ts"
+      - "workers/dive/**"
+      - ".github/workflows/dive-*.yml"
+  push:
+    branches: [main]
+    paths:
+      - "gaming/games/dive/**"
+      - "gaming/packages/kernel/**"
+      - "gaming/packages/platform/**"
+      - "gaming/art/dive/**"
+      - "gaming/package.json"
+      - "gaming/package-lock.json"
+      - "gaming/tsconfig.json"
+      - "gaming/vitest.config.ts"
+      - "workers/dive/**"
+      - ".github/workflows/dive-*.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dive-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Test and build DIVE
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: gaming/package-lock.json
+      - name: Install the workspace's own dependencies
+        run: npm ci --prefix gaming
+      - name: Type-check
+        run: npm --prefix gaming run typecheck
+      - name: DIVE's unit tests
+        run: npm --prefix gaming test -- games/dive
+      - name: String tables (the same keys in seven languages)
+        working-directory: gaming
+        run: python3 tools/check-strings.py games/dive/i18n
+      - name: Tests of the DIVE Worker and of the publisher
+        run: node --test workers/dive/test/*.test.mjs
+      - name: Compile the ocean from the museum's records at this commit
+        run: npm --prefix gaming run dive:compile
+      - name: Release build
+        # The media pack is not in the release (media is never in git): the page looks for it beside itself on
+        # DIVE's host, at /media/, where dive-media.yml puts it.
+        run: npm --prefix gaming run dive:build
+      - name: Verify the release against its manifest
+        env:
+          # On a pull request this is the merge commit that was checked out, which is what the build read.
+          SHA: ${{ github.sha }}
+        run: node gaming/games/dive/tools/check-release.mjs gaming/dist/dive --expect-commit "$SHA"
+      - name: Ask DIVE's own host code for the release, on this runner
+        # The page, its script and style, the ocean and the not-found page, with the headers the host puts on each.
+        # (The runner has no graphics card for WebGPU, so the page is not opened in a browser here; that check,
+        # dive:smoke, is run on a developer's machine.)
+        working-directory: gaming
+        run: npx tsx --tsconfig tsconfig.json games/dive/tools/local-host.ts dist/dive --check
+      - name: Say what was built
+        run: |
+          {
+            echo "## DIVE release"
+            echo
+            echo '```'
+            node gaming/games/dive/tools/check-release.mjs gaming/dist/dive
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the release for the deploy workflows
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v7
+        with:
+          name: dive-release
+          path: gaming/dist/dive
+          if-no-files-found: error
+          # About fifty megabytes, nearly all of it the compiled ocean. Ninety days keeps a rollback target well
+          # past any release in use.
+          retention-days: 90

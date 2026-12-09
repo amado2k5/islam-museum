@@ -1,0 +1,3352 @@
+{
+ "format": "im.dive.sources",
+ "version": 1,
+ "note": "Originals of the DIVE media pack. Poly Haven assets are CC0 (licence page checked by fetch.py --record). Smithsonian NMNH Invertebrate Zoology coral scans are CC0 per the Open Access API record named in licence_evidence. The files are media and are not in git; this records where each came from and exactly which bytes.",
+ "assets": [
+  {
+   "id": "sand_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Sand 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/sand_01",
+    "files": "https://api.polyhaven.com/files/sand_01",
+    "page": "https://polyhaven.com/a/sand_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "sand_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sand_01/sand_01_diff_2k.jpg",
+     "md5": "e5b22b6d5c2bbe3b6ec0b9dfa137bea1",
+     "listed_bytes": 1984816,
+     "bytes": 1984816,
+     "sha256": "f311767ab68e132cb9de4160493a71ff17ec765c699d411facd5154d9a9a9c18"
+    },
+    {
+     "role": "nor_gl",
+     "name": "sand_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sand_01/sand_01_nor_gl_2k.jpg",
+     "md5": "b8298e9007b3983f9e10d35cd87a4b1f",
+     "listed_bytes": 2503853,
+     "bytes": 2503853,
+     "sha256": "b784b6a0526b79c81635bf423be9bc517ad36278ae5d68a4ff30f46eac56f0e3"
+    },
+    {
+     "role": "rough",
+     "name": "sand_01_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sand_01/sand_01_rough_2k.jpg",
+     "md5": "ae89a58489a0cf49e899fb6abd5f65c9",
+     "listed_bytes": 757435,
+     "bytes": 757435,
+     "sha256": "60ec73993d245be5dab83f9debb67cab4303a0af9d4cec3f28868a58f939f8db"
+    },
+    {
+     "role": "ao",
+     "name": "sand_01_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sand_01/sand_01_ao_2k.jpg",
+     "md5": "fbf955528b2b6bb839a54c4791f2d858",
+     "listed_bytes": 1021179,
+     "bytes": 1021179,
+     "sha256": "869cb6a93c2fb37fbe37236b33e386871134a5b154354396c7ba000f1be09b22"
+    }
+   ]
+  },
+  {
+   "id": "coast_sand_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Coast Sand 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coast_sand_01",
+    "files": "https://api.polyhaven.com/files/coast_sand_01",
+    "page": "https://polyhaven.com/a/coast_sand_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "coast_sand_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_01/coast_sand_01_diff_2k.jpg",
+     "md5": "bde59bb3bcdd8d4e9d6fcadc19f038fa",
+     "listed_bytes": 3552676,
+     "bytes": 3552676,
+     "sha256": "e1c37ea8b4282fda612b0584d864ca4eef2da28c2fa9f3930cad9209414eb979"
+    },
+    {
+     "role": "nor_gl",
+     "name": "coast_sand_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_01/coast_sand_01_nor_gl_2k.jpg",
+     "md5": "2a9d793676562b38b5760b9147aa40ea",
+     "listed_bytes": 4630126,
+     "bytes": 4630126,
+     "sha256": "e5b1430c751727c8ab0332adfd8960c48342936146de258aa9b7736630cdbb62"
+    },
+    {
+     "role": "rough",
+     "name": "coast_sand_01_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_01/coast_sand_01_rough_2k.jpg",
+     "md5": "66e3bcd9f7158cd8919487afb51eabf2",
+     "listed_bytes": 1389332,
+     "bytes": 1389332,
+     "sha256": "93caeb7332d1593702d97a59040ce178a27c9d705b30c55413e0d2507e09a762"
+    },
+    {
+     "role": "ao",
+     "name": "coast_sand_01_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_01/coast_sand_01_ao_2k.jpg",
+     "md5": "1d269729a18c1f8e993ae9d2c0f22190",
+     "listed_bytes": 2814916,
+     "bytes": 2814916,
+     "sha256": "23b8d335931871b04ebe5c2a77b62ecb14a169058d784ff86426d57c5e6bb9cc"
+    }
+   ]
+  },
+  {
+   "id": "aerial_beach_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Aerial Beach 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/aerial_beach_01",
+    "files": "https://api.polyhaven.com/files/aerial_beach_01",
+    "page": "https://polyhaven.com/a/aerial_beach_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "aerial_beach_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_diff_2k.jpg",
+     "md5": "b06496ad69bc0587e03e9cbcf9a80d76",
+     "listed_bytes": 457152,
+     "bytes": 457152,
+     "sha256": "1803d7e2861b304bea6d2e124dcd4c657fcb93843b84c17bb2db98ce48a87e4e"
+    },
+    {
+     "role": "nor_gl",
+     "name": "aerial_beach_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_nor_gl_2k.jpg",
+     "md5": "fdf59672f1e41cd406c2107f6cea538d",
+     "listed_bytes": 863847,
+     "bytes": 863847,
+     "sha256": "0f35185b7225fe2027897bb7e4586c7deb048817524f1ed104fdae7ce80bdc06"
+    },
+    {
+     "role": "rough",
+     "name": "aerial_beach_01_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_rough_2k.jpg",
+     "md5": "e372484429ef0b815b5387429d199c6d",
+     "listed_bytes": 505596,
+     "bytes": 505596,
+     "sha256": "318b440c109de7411f9e7443f38ae3cf873f34e90afd762c931bae3b23426da2"
+    },
+    {
+     "role": "ao",
+     "name": "aerial_beach_01_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_ao_2k.jpg",
+     "md5": "50f9ec37f48ff0c6385267c3b58d36bd",
+     "listed_bytes": 1283527,
+     "bytes": 1283527,
+     "sha256": "f8514f0932c3a1286532f3eb1f007f1f8eb819335669dc97427bc43ee42853b8"
+    }
+   ]
+  },
+  {
+   "id": "coral_gravel",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Coral Gravel",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coral_gravel",
+    "files": "https://api.polyhaven.com/files/coral_gravel",
+    "page": "https://polyhaven.com/a/coral_gravel"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "coral_gravel_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_gravel/coral_gravel_diff_2k.jpg",
+     "md5": "57885d198069446e870c6939d215407b",
+     "listed_bytes": 3228843,
+     "bytes": 3228843,
+     "sha256": "f1cef85165af97b22fe9d992bdcda08f0c24889d41aa54b918a7cb88b1bc4cf2"
+    },
+    {
+     "role": "nor_gl",
+     "name": "coral_gravel_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_gravel/coral_gravel_nor_gl_2k.jpg",
+     "md5": "538ae041c1631d5355d4bc3bb6a8c84b",
+     "listed_bytes": 5157744,
+     "bytes": 5157744,
+     "sha256": "7e1100f5dade34c07001ba82a28f13f3bbd1411d0fe1c7210a60c64900cd20d9"
+    },
+    {
+     "role": "rough",
+     "name": "coral_gravel_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_gravel/coral_gravel_rough_2k.jpg",
+     "md5": "afc985de2914393bd2906868b566b0ac",
+     "listed_bytes": 2106597,
+     "bytes": 2106597,
+     "sha256": "257ed8646a51f7b0ebd57f96bff23fab420e4992da075ccf4403082ff9a2f4f5"
+    },
+    {
+     "role": "ao",
+     "name": "coral_gravel_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_gravel/coral_gravel_ao_2k.jpg",
+     "md5": "34abae36b1bdb91ca71c114bd6adae53",
+     "listed_bytes": 2417085,
+     "bytes": 2417085,
+     "sha256": "2007b994baac70ecb3cde299dabcb959eec1179f5b2ca6e521bd6c9da0616427"
+    }
+   ]
+  },
+  {
+   "id": "coral_ground_02",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Coral Ground 02",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coral_ground_02",
+    "files": "https://api.polyhaven.com/files/coral_ground_02",
+    "page": "https://polyhaven.com/a/coral_ground_02"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "coral_ground_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_diff_2k.jpg",
+     "md5": "6a58b6b0e4d4f61312f250329374942c",
+     "listed_bytes": 2728909,
+     "bytes": 2728909,
+     "sha256": "2905e2711da7e5945bd0e92d22277102c30d58388f9dd3719611c80646e03797"
+    },
+    {
+     "role": "nor_gl",
+     "name": "coral_ground_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_nor_gl_2k.jpg",
+     "md5": "e1da040405f1020510eb4916808a4029",
+     "listed_bytes": 4453312,
+     "bytes": 4453312,
+     "sha256": "9d97d761d7bae874cbda178c8d3d8ed22c8ac88b03754c58b3519e4ec8373e34"
+    },
+    {
+     "role": "rough",
+     "name": "coral_ground_02_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_rough_2k.jpg",
+     "md5": "88a90b9508f916079ca63d9e7c9ea713",
+     "listed_bytes": 2127529,
+     "bytes": 2127529,
+     "sha256": "1d648b8051d29238c92083710d0ede686113bbe98470054c477c42cd4649dea9"
+    },
+    {
+     "role": "ao",
+     "name": "coral_ground_02_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_ao_2k.jpg",
+     "md5": "2591400775cba1b6f5d434e616931a78",
+     "listed_bytes": 2054702,
+     "bytes": 2054702,
+     "sha256": "a6a2b90f86ed84b8ff7d77149cec3b86af4b9c97d6756e0a257a04f4bacf8732"
+    }
+   ]
+  },
+  {
+   "id": "shell_floor_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Shell Floor 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/shell_floor_01",
+    "files": "https://api.polyhaven.com/files/shell_floor_01",
+    "page": "https://polyhaven.com/a/shell_floor_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "shell_floor_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/shell_floor_01/shell_floor_01_diff_2k.jpg",
+     "md5": "8335daa3e5582d8c6edf11602cdeb29c",
+     "listed_bytes": 2951451,
+     "bytes": 2951451,
+     "sha256": "a092f47a4c40c035e53c1734ee36c8084a6827d3c859cd2119af80b1bff36849"
+    },
+    {
+     "role": "nor_gl",
+     "name": "shell_floor_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/shell_floor_01/shell_floor_01_nor_gl_2k.jpg",
+     "md5": "4185362bc3f85c6cfb8b23bb485d6441",
+     "listed_bytes": 5045141,
+     "bytes": 5045141,
+     "sha256": "d4b631a0bbde2584cd4ae7457ef653ce85c89c6a1e6418dc7e4a40d6158bcea6"
+    },
+    {
+     "role": "rough",
+     "name": "shell_floor_01_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/shell_floor_01/shell_floor_01_rough_2k.jpg",
+     "md5": "96d3b990b72f11c781f46aad4f5a4c22",
+     "listed_bytes": 1449616,
+     "bytes": 1449616,
+     "sha256": "d43a9ffaea84df1bc6e0604e286cc711697ca8c8d9cc63360f90918c5ccba704"
+    },
+    {
+     "role": "ao",
+     "name": "shell_floor_01_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/shell_floor_01/shell_floor_01_ao_2k.jpg",
+     "md5": "d36419b1509044d32b9bbc2cc6cee42d",
+     "listed_bytes": 2261895,
+     "bytes": 2261895,
+     "sha256": "691c55f045f8f3842eea55118e34375af96156092ce20a64a36128602b148e27"
+    }
+   ]
+  },
+  {
+   "id": "coral_mud_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Coral Mud 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coral_mud_01",
+    "files": "https://api.polyhaven.com/files/coral_mud_01",
+    "page": "https://polyhaven.com/a/coral_mud_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "coral_mud_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_mud_01/coral_mud_01_diff_2k.jpg",
+     "md5": "5ae8e94b859a717c45677a81185d8cf8",
+     "listed_bytes": 3052106,
+     "bytes": 3052106,
+     "sha256": "1487c5b8ab1189460dd63f64a0f57fd9e7288f78e222af1d03e5087f7a0edafa"
+    },
+    {
+     "role": "nor_gl",
+     "name": "coral_mud_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_mud_01/coral_mud_01_nor_gl_2k.jpg",
+     "md5": "0251b08760c51160388a3ba1cd75ed13",
+     "listed_bytes": 3272387,
+     "bytes": 3272387,
+     "sha256": "05e4d1ce25646c55e99380b7cb45959ce14fad9790a771bc960c6d577e1df9a5"
+    },
+    {
+     "role": "rough",
+     "name": "coral_mud_01_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_mud_01/coral_mud_01_rough_2k.jpg",
+     "md5": "ef61eb99eae4bc889b35baa54b14993f",
+     "listed_bytes": 1873018,
+     "bytes": 1873018,
+     "sha256": "d4a142bdfc9cc0c299c155eb165c7c0eb07c4606b4fda7e39488cda86de79074"
+    },
+    {
+     "role": "ao",
+     "name": "coral_mud_01_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_mud_01/coral_mud_01_ao_2k.jpg",
+     "md5": "089993c16e871d16f0037a5bca653998",
+     "listed_bytes": 1395891,
+     "bytes": 1395891,
+     "sha256": "5107f6ae5b6dc5022395b6bc217274cc85b4348862b418baad7001f7f3e19408"
+    }
+   ]
+  },
+  {
+   "id": "seaside_rock",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Seaside Rock",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/seaside_rock",
+    "files": "https://api.polyhaven.com/files/seaside_rock",
+    "page": "https://polyhaven.com/a/seaside_rock"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dimitrios Savva": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "seaside_rock_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaside_rock/seaside_rock_diff_2k.jpg",
+     "md5": "f70bd6084c9b634daaea40b0cee34c20",
+     "listed_bytes": 3883057,
+     "bytes": 3883057,
+     "sha256": "a0e01ad03110a84046c0e7ee611cd6d20bf11a9001e96dfa6e92ac6b59989d83"
+    },
+    {
+     "role": "nor_gl",
+     "name": "seaside_rock_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaside_rock/seaside_rock_nor_gl_2k.jpg",
+     "md5": "28f8bd7b913f55b92d333217d02e8d1a",
+     "listed_bytes": 4527854,
+     "bytes": 4527854,
+     "sha256": "4e067c8f418bb9f2fd5b6fd4bb018ad00a99e70076cf302c1a5581787e2ab8df"
+    },
+    {
+     "role": "rough",
+     "name": "seaside_rock_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaside_rock/seaside_rock_rough_2k.jpg",
+     "md5": "08323a44503ccc4c1b922396455881cc",
+     "listed_bytes": 1681507,
+     "bytes": 1681507,
+     "sha256": "21841d3cb5cc7fe7958c7b1edf099449bb10600c5fe667728b70de13d63ab62e"
+    },
+    {
+     "role": "ao",
+     "name": "seaside_rock_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaside_rock/seaside_rock_ao_2k.jpg",
+     "md5": "010422a775bd3ca24e3f419e58d772b8",
+     "listed_bytes": 2583864,
+     "bytes": 2583864,
+     "sha256": "050fcabb595e90bd247cd451e5bc932f2a95bb02ab0709826d2ca06cf0cc94c3"
+    }
+   ]
+  },
+  {
+   "id": "rock_pitted_mossy",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Rock Pitted Mossy",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/rock_pitted_mossy",
+    "files": "https://api.polyhaven.com/files/rock_pitted_mossy",
+    "page": "https://polyhaven.com/a/rock_pitted_mossy"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dimitrios Savva": "Photography",
+     "Rico Cilliers": "Processing"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "rock_pitted_mossy_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_pitted_mossy/rock_pitted_mossy_diff_2k.jpg",
+     "md5": "e05930fbfebb59176a238e3c1fa2186f",
+     "listed_bytes": 4272323,
+     "bytes": 4272323,
+     "sha256": "938e557db1ff4d67569e4bfef0c1afbd8539beb44fa281b14294faf12cead5f9"
+    },
+    {
+     "role": "nor_gl",
+     "name": "rock_pitted_mossy_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_pitted_mossy/rock_pitted_mossy_nor_gl_2k.jpg",
+     "md5": "adbadd8113de993a8f7f55f7ae54acbe",
+     "listed_bytes": 4510263,
+     "bytes": 4510263,
+     "sha256": "bab1d93c70140f8ef54766a2da15e58fe9cd62b91b4427aee4e8b3142923aee3"
+    },
+    {
+     "role": "rough",
+     "name": "rock_pitted_mossy_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_pitted_mossy/rock_pitted_mossy_rough_2k.jpg",
+     "md5": "c45a252e5ade7f3109f70bd0c5114a77",
+     "listed_bytes": 2542167,
+     "bytes": 2542167,
+     "sha256": "2127d7db21d0456f24f49824d1e8f611b2e45e0ef784e579c443e52892fb5ebe"
+    },
+    {
+     "role": "ao",
+     "name": "rock_pitted_mossy_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_pitted_mossy/rock_pitted_mossy_ao_2k.jpg",
+     "md5": "e12bb069640305f2c0780bdc652ba0ee",
+     "listed_bytes": 2123506,
+     "bytes": 2123506,
+     "sha256": "d12f270f988b8366d1ef98a6dadf1ef3befb204c51d567a5df5b1abe922bea08"
+    }
+   ]
+  },
+  {
+   "id": "cliff_side",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Cliff Side",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/cliff_side",
+    "files": "https://api.polyhaven.com/files/cliff_side",
+    "page": "https://polyhaven.com/a/cliff_side"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "James Ray Cock": "Photography",
+     "Jenelle van Heerden": "Processing",
+     "Dario Barresi": "Photography"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "cliff_side_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_diff_2k.jpg",
+     "md5": "6d129836144e271b30071281241e237d",
+     "listed_bytes": 3387348,
+     "bytes": 3387348,
+     "sha256": "bc6f92d72eb6383ecc3a1094ed9f5b37efb36ccf83cf29699bb5990e6775afee"
+    },
+    {
+     "role": "nor_gl",
+     "name": "cliff_side_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_nor_gl_2k.jpg",
+     "md5": "8209033c3ad15185977d91c92cf5866f",
+     "listed_bytes": 3585856,
+     "bytes": 3585856,
+     "sha256": "eec5c0bb3daa1ad72f0f9c1d19caf78e84dfedcf3283b35b5a5dcf163718025f"
+    },
+    {
+     "role": "rough",
+     "name": "cliff_side_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_rough_2k.jpg",
+     "md5": "44abb195b6c4c7b6da902e97e5bbbef2",
+     "listed_bytes": 1765122,
+     "bytes": 1765122,
+     "sha256": "7fd4f6d289b1b44c812533eaea7802e640dda55070b9746025a9d33117a1bd1f"
+    },
+    {
+     "role": "ao",
+     "name": "cliff_side_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_ao_2k.jpg",
+     "md5": "2872dca209647f5723418eddbf63e059",
+     "listed_bytes": 1248581,
+     "bytes": 1248581,
+     "sha256": "1eece16c4b89c4acc5e2d3e66cf1b34403e8404f75630df227a854f735c495cd"
+    }
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Rock Face 03",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/rock_face_03",
+    "files": "https://api.polyhaven.com/files/rock_face_03",
+    "page": "https://polyhaven.com/a/rock_face_03"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dario Barresi": "Photography",
+     "Rico Cilliers": "Processing"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "rock_face_03_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+     "md5": "657add9e8a8dffaeed19bdfc58078b59",
+     "listed_bytes": 3814362,
+     "bytes": 3814362,
+     "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+    },
+    {
+     "role": "nor_gl",
+     "name": "rock_face_03_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+     "md5": "279b33e71ae6275cafa24e6597024c98",
+     "listed_bytes": 4473242,
+     "bytes": 4473242,
+     "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+    },
+    {
+     "role": "rough",
+     "name": "rock_face_03_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_rough_2k.jpg",
+     "md5": "8895a8b199487fd6cfeed2fed1fb39b4",
+     "listed_bytes": 2601552,
+     "bytes": 2601552,
+     "sha256": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+    },
+    {
+     "role": "ao",
+     "name": "rock_face_03_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_ao_2k.jpg",
+     "md5": "810c436dedec3e19b9a30e5d1db721f7",
+     "listed_bytes": 2645424,
+     "bytes": 2645424,
+     "sha256": "c4fbf883896aed4c787cdca51ebcac40673b1b87d8b7aa35b7714075e0521a94"
+    }
+   ]
+  },
+  {
+   "id": "coral_stone_wall",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Coral Stone Wall",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coral_stone_wall",
+    "files": "https://api.polyhaven.com/files/coral_stone_wall",
+    "page": "https://polyhaven.com/a/coral_stone_wall"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dimitrios Savva": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "coral_stone_wall_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_stone_wall/coral_stone_wall_diff_2k.jpg",
+     "md5": "1b1e0317c279f70e65725ca0b8331d55",
+     "listed_bytes": 3071134,
+     "bytes": 3071134,
+     "sha256": "4113675a3ea060226b0c2d50e7d4ed6ee8b38fd72c41033a6ff606a3b86aa617"
+    },
+    {
+     "role": "nor_gl",
+     "name": "coral_stone_wall_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_stone_wall/coral_stone_wall_nor_gl_2k.jpg",
+     "md5": "fac25a057bd23d32ead2297d58d886c0",
+     "listed_bytes": 4857045,
+     "bytes": 4857045,
+     "sha256": "84e2b02bae6add7fb87bf7984cfd5af0bd5e5ece5edf6018c75b218858b58e3f"
+    },
+    {
+     "role": "rough",
+     "name": "coral_stone_wall_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_stone_wall/coral_stone_wall_rough_2k.jpg",
+     "md5": "e982f69ae7578ecffc684ff66723e07b",
+     "listed_bytes": 1722763,
+     "bytes": 1722763,
+     "sha256": "3d4be2caee020ae7cccdd8e0ed9ac3fa243f16ea7a77c3749f91bb39b8b7eff2"
+    },
+    {
+     "role": "ao",
+     "name": "coral_stone_wall_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_stone_wall/coral_stone_wall_ao_2k.jpg",
+     "md5": "ff18590bbe9053ab381e8371f79fa715",
+     "listed_bytes": 2928677,
+     "bytes": 2928677,
+     "sha256": "a054a5cdd457aa42a46deed9d8555899f1806b8159772448e6218f0f119b8fbc"
+    }
+   ]
+  },
+  {
+   "id": "coral_fort_wall_02",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Coral Fort Wall 02",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coral_fort_wall_02",
+    "files": "https://api.polyhaven.com/files/coral_fort_wall_02",
+    "page": "https://polyhaven.com/a/coral_fort_wall_02"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dimitrios Savva": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "coral_fort_wall_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_fort_wall_02/coral_fort_wall_02_diff_2k.jpg",
+     "md5": "03d3be47a738f77ffa63f5bb865d5a72",
+     "listed_bytes": 4253825,
+     "bytes": 4253825,
+     "sha256": "60a92594267b52e1b959411e277495d4720647b56703d9badc6c294842cc058d"
+    },
+    {
+     "role": "nor_gl",
+     "name": "coral_fort_wall_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_fort_wall_02/coral_fort_wall_02_nor_gl_2k.jpg",
+     "md5": "140d76a89c3fe64f42bf3652d86b562a",
+     "listed_bytes": 5022514,
+     "bytes": 5022514,
+     "sha256": "72c11da0bd0a7156d4764a5eca1874bd4db76dc32d061b9c7230b9326f4a8ea8"
+    },
+    {
+     "role": "rough",
+     "name": "coral_fort_wall_02_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_fort_wall_02/coral_fort_wall_02_rough_2k.jpg",
+     "md5": "e0f4544f418fc4c0b69e8a9fc911acc8",
+     "listed_bytes": 1902873,
+     "bytes": 1902873,
+     "sha256": "615a1fa072f368790c8beaf1cc84dd9472bd6781b8083203b7927354fd19a8dd"
+    },
+    {
+     "role": "ao",
+     "name": "coral_fort_wall_02_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_fort_wall_02/coral_fort_wall_02_ao_2k.jpg",
+     "md5": "4480ee898e839fe414e319089b2e9472",
+     "listed_bytes": 2947235,
+     "bytes": 2947235,
+     "sha256": "37445bebb312b370174c5c4d2b38ace892b5aed802b1a02e2b95df2ccff8c93a"
+    }
+   ]
+  },
+  {
+   "id": "seaworn_sandstone_brick",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Seaworn Sandstone Brick",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/seaworn_sandstone_brick",
+    "files": "https://api.polyhaven.com/files/seaworn_sandstone_brick",
+    "page": "https://polyhaven.com/a/seaworn_sandstone_brick"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dimitrios Savva": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "seaworn_sandstone_brick_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaworn_sandstone_brick/seaworn_sandstone_brick_diff_2k.jpg",
+     "md5": "536402f78ecdde2e794beb7ddf639620",
+     "listed_bytes": 2106724,
+     "bytes": 2106724,
+     "sha256": "40d17218ab4fc3d3ac701318d2ce732a6131ecdf79725e0e6ef0935cdfa25826"
+    },
+    {
+     "role": "nor_gl",
+     "name": "seaworn_sandstone_brick_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaworn_sandstone_brick/seaworn_sandstone_brick_nor_gl_2k.jpg",
+     "md5": "37fae6734614bc44acffcfcbd9d31201",
+     "listed_bytes": 3885559,
+     "bytes": 3885559,
+     "sha256": "b1acf8a325fb72a8fe03a27fbcdf7d8174e684b037f9ca5b5b2977f1ea5a7b9e"
+    },
+    {
+     "role": "rough",
+     "name": "seaworn_sandstone_brick_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaworn_sandstone_brick/seaworn_sandstone_brick_rough_2k.jpg",
+     "md5": "654941a6f01a070e269e00cf19fe7717",
+     "listed_bytes": 1206054,
+     "bytes": 1206054,
+     "sha256": "ab819d14a4fb7e8ccdb5e80de9f3e126ab7257b1c1a444cc214ca9c253046f3d"
+    },
+    {
+     "role": "ao",
+     "name": "seaworn_sandstone_brick_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaworn_sandstone_brick/seaworn_sandstone_brick_ao_2k.jpg",
+     "md5": "abd09e93cf553955a83b56aea8fc3595",
+     "listed_bytes": 2696807,
+     "bytes": 2696807,
+     "sha256": "4747629dacb6b193c8b02bc5bda4cef418401936577ffbbabdf19d1abe2acb95"
+    }
+   ]
+  },
+  {
+   "id": "sandstone_blocks_05",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Sandstone Blocks 05",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/sandstone_blocks_05",
+    "files": "https://api.polyhaven.com/files/sandstone_blocks_05",
+    "page": "https://polyhaven.com/a/sandstone_blocks_05"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "sandstone_blocks_05_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_diff_2k.jpg",
+     "md5": "486e2b51beffc6c050d1e2b25fa47cbd",
+     "listed_bytes": 2302231,
+     "bytes": 2302231,
+     "sha256": "46c0be03ddf94e2eee4cc4ce3aa5526dedfcb85f41e78ea95017640164596602"
+    },
+    {
+     "role": "nor_gl",
+     "name": "sandstone_blocks_05_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_nor_gl_2k.jpg",
+     "md5": "d4d54c89dce5e682e12e38f71db3820d",
+     "listed_bytes": 4187323,
+     "bytes": 4187323,
+     "sha256": "df63ca75c87476f8ba0c6a3fab3fb841d590da2e5877a753815f20e1f091da1e"
+    },
+    {
+     "role": "rough",
+     "name": "sandstone_blocks_05_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_rough_2k.jpg",
+     "md5": "ccd4bb18858f34cb2ea988dd758a3376",
+     "listed_bytes": 803972,
+     "bytes": 803972,
+     "sha256": "b610b74693219169f970fba609376ab8a449c2e3b515d5ec3d2269fe080bcf33"
+    },
+    {
+     "role": "ao",
+     "name": "sandstone_blocks_05_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_ao_2k.jpg",
+     "md5": "e6b1d3ce596916b75fc898505761a942",
+     "listed_bytes": 1622587,
+     "bytes": 1622587,
+     "sha256": "6d58e713080249d82c4bc82839c08bb221ecf7e89e900c9571ba9d1aac26bef5"
+    }
+   ]
+  },
+  {
+   "id": "marble_01",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Marble 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/marble_01",
+    "files": "https://api.polyhaven.com/files/marble_01",
+    "page": "https://polyhaven.com/a/marble_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "marble_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_01/marble_01_diff_2k.jpg",
+     "md5": "4eeefea16242cecb3b429ac0c8f88740",
+     "listed_bytes": 1269188,
+     "bytes": 1269188,
+     "sha256": "d403786171716f86718bdd67eba923d4fb6125c0636bacef0e6a21dd5d623a48"
+    },
+    {
+     "role": "nor_gl",
+     "name": "marble_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_01/marble_01_nor_gl_2k.jpg",
+     "md5": "f25efb0b61ec7ac183b3b0f4d032ed17",
+     "listed_bytes": 409581,
+     "bytes": 409581,
+     "sha256": "d5e17ccb2913adbf28fcb781fddf0aa711259ddea6c1c918442f9a3589aa4660"
+    },
+    {
+     "role": "rough",
+     "name": "marble_01_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_01/marble_01_rough_2k.jpg",
+     "md5": "c4cf0375d84277c6020bf230823efdcc",
+     "listed_bytes": 281388,
+     "bytes": 281388,
+     "sha256": "1b970e033856c93ee7390d947da5340e101b489fc8c1463354ea9e6655ce039a"
+    },
+    {
+     "role": "ao",
+     "name": "marble_01_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_01/marble_01_ao_2k.jpg",
+     "md5": "1de878f3c292637e3a101d81bfbfca69",
+     "listed_bytes": 999921,
+     "bytes": 999921,
+     "sha256": "e0d535b591430f1ebfd8ffa38086949bb074ae470f6fec7f3dcd55f594f52d4e"
+    }
+   ]
+  },
+  {
+   "id": "white_plaster_02",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "White Plaster 02",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/white_plaster_02",
+    "files": "https://api.polyhaven.com/files/white_plaster_02",
+    "page": "https://polyhaven.com/a/white_plaster_02"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "white_plaster_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_diff_2k.jpg",
+     "md5": "35f9c96c16aa0d934da7884b232f6d07",
+     "listed_bytes": 2568315,
+     "bytes": 2568315,
+     "sha256": "0ca5245ba70777d3e41ff4566c9f8d363855461891802c55cb7dc0f6f85f084e"
+    },
+    {
+     "role": "nor_gl",
+     "name": "white_plaster_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_nor_gl_2k.jpg",
+     "md5": "a9fa643c4a200686ad89598b545b2adc",
+     "listed_bytes": 3379814,
+     "bytes": 3379814,
+     "sha256": "083579b03a8f31ec1886512e5972f3b893610bf26a2098f97910e0f46745cdc9"
+    },
+    {
+     "role": "rough",
+     "name": "white_plaster_02_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_rough_2k.jpg",
+     "md5": "47f989e9fd3e69e667244ff4b9f406f8",
+     "listed_bytes": 1604444,
+     "bytes": 1604444,
+     "sha256": "a3dc1911f6e25d88fdb0031fe0cfb602eec5496084c508774c60691bed087417"
+    },
+    {
+     "role": "ao",
+     "name": "white_plaster_02_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_ao_2k.jpg",
+     "md5": "c16d5e5f3ac0b894cbbe33f02654d11f",
+     "listed_bytes": 2141148,
+     "bytes": 2141148,
+     "sha256": "4dd72e594056fae1653118bdc86638381c65605edcbdf37e6a27c762782d55fe"
+    }
+   ]
+  },
+  {
+   "id": "plaster_grey_04",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Plaster Grey 04",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/plaster_grey_04",
+    "files": "https://api.polyhaven.com/files/plaster_grey_04",
+    "page": "https://polyhaven.com/a/plaster_grey_04"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "plaster_grey_04_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_diff_2k.jpg",
+     "md5": "0cd020dc1e3bb4511d76176a7e2487ec",
+     "listed_bytes": 1987693,
+     "bytes": 1987693,
+     "sha256": "f8fd4a4263dc257060f34021bd537d968cc04b38b332f29ddd516f1fdd5ec201"
+    },
+    {
+     "role": "nor_gl",
+     "name": "plaster_grey_04_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_nor_gl_2k.jpg",
+     "md5": "462753965205d0a23f43eb971553b1bf",
+     "listed_bytes": 3886433,
+     "bytes": 3886433,
+     "sha256": "25a501bd78e1b55d62bebe2f9fd5ff77ed796a66e092b2efbd5339e4bee15f0a"
+    },
+    {
+     "role": "rough",
+     "name": "plaster_grey_04_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_rough_2k.jpg",
+     "md5": "11caa54cca2926a8a1c87abf28dfc31a",
+     "listed_bytes": 1616488,
+     "bytes": 1616488,
+     "sha256": "8c7ecda523877e06f3f0e67cd7cefe4cf999972d9ef46d1ddc28cf3a16a8c35d"
+    },
+    {
+     "role": "ao",
+     "name": "plaster_grey_04_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_ao_2k.jpg",
+     "md5": "224ea65c5b058165f542a50f226c58e7",
+     "listed_bytes": 1750625,
+     "bytes": 1750625,
+     "sha256": "9fabc7288b5b62580828f79e4c6e73a1754b7fd45ff3a992c8d8214031bcd093"
+    }
+   ]
+  },
+  {
+   "id": "weathered_brown_planks",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Weathered Brown Planks",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/weathered_brown_planks",
+    "files": "https://api.polyhaven.com/files/weathered_brown_planks",
+    "page": "https://polyhaven.com/a/weathered_brown_planks"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dimitrios Savva": "Photography",
+     "Rico Cilliers": "Processing"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "weathered_brown_planks_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
+     "md5": "31317a56abbee4fbf7018d9f41180827",
+     "listed_bytes": 911358,
+     "bytes": 911358,
+     "sha256": "070ebc4c56a6729ca73a791f7cd3bab7670eb03bfa9ac0218864a554228bcc30"
+    },
+    {
+     "role": "nor_gl",
+     "name": "weathered_brown_planks_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_nor_gl_2k.jpg",
+     "md5": "d6720855901b27dbdd209942f327b795",
+     "listed_bytes": 1029733,
+     "bytes": 1029733,
+     "sha256": "1c4882afd62de8da66b6e0730894e1a08db1e0cdd2370bd8bce77a6935d8812b"
+    },
+    {
+     "role": "rough",
+     "name": "weathered_brown_planks_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_rough_2k.jpg",
+     "md5": "4dd58553f1d0f76bf883b71aa9fc89ea",
+     "listed_bytes": 944154,
+     "bytes": 944154,
+     "sha256": "6897855d0e2758b612fd8cf478aed01b4992d856987a8b4951e5758a48003df2"
+    },
+    {
+     "role": "ao",
+     "name": "weathered_brown_planks_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_ao_2k.jpg",
+     "md5": "afbfe9f3308edd0d532badf095ce7ca9",
+     "listed_bytes": 600648,
+     "bytes": 600648,
+     "sha256": "69d2aa676f199365dd63253b36db7e1ac78eafbb835055528856c9c3d16d3e5f"
+    }
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "kind": "texture",
+   "source": "polyhaven",
+   "title": "Green Metal Rust",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/green_metal_rust",
+    "files": "https://api.polyhaven.com/files/green_metal_rust",
+    "page": "https://polyhaven.com/a/green_metal_rust"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "diff",
+     "name": "green_metal_rust_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_diff_2k.jpg",
+     "md5": "fed1afb0e3b6f5a5710cee229fd54897",
+     "listed_bytes": 787402,
+     "bytes": 787402,
+     "sha256": "727515554ffb6410be82d3625a2837fe46612cb186ec391f77c50bd52c4d7ab2"
+    },
+    {
+     "role": "nor_gl",
+     "name": "green_metal_rust_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_nor_gl_2k.jpg",
+     "md5": "379dfb43f495a44569674717e974b920",
+     "listed_bytes": 357436,
+     "bytes": 357436,
+     "sha256": "45ec5d256c91ccf4a87dd4c4a90f6c58b460f3862287f014bfde432055ece239"
+    },
+    {
+     "role": "rough",
+     "name": "green_metal_rust_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_rough_2k.jpg",
+     "md5": "eb6e02797c6edc1d99683ccc145e3521",
+     "listed_bytes": 690649,
+     "bytes": 690649,
+     "sha256": "0a691b35df773ab86dbbc86b787f8efaa81497780820abec0832b1e7aac309a6"
+    },
+    {
+     "role": "ao",
+     "name": "green_metal_rust_ao_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_ao_2k.jpg",
+     "md5": "f3f14a7a739220d6e1185bcdcd82b773",
+     "listed_bytes": 1488796,
+     "bytes": 1488796,
+     "sha256": "3d33ff3a82c9b52080b0ee8667b019f388f2f14d7ecc3d06f4826d1a62103378"
+    }
+   ]
+  },
+  {
+   "id": "boulder_01",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Boulder 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/boulder_01",
+    "files": "https://api.polyhaven.com/files/boulder_01",
+    "page": "https://polyhaven.com/a/boulder_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rico Cilliers": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "boulder_01_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/boulder_01/boulder_01_2k.gltf",
+     "md5": "3ef4b3c88c898e12b096eeb40f1edbb9",
+     "listed_bytes": 2773,
+     "bytes": 2773,
+     "sha256": "52d118b56748a18509e4ec0075d07b254d72a0401793f22363c0bb3a682e7361"
+    },
+    {
+     "role": "include",
+     "name": "boulder_01.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/boulder_01/boulder_01.bin",
+     "md5": "27a19fa031d8b4c3a09261f19c444dc5",
+     "listed_bytes": 2938808,
+     "bytes": 2938808,
+     "sha256": "7f5b06503d62bd95bfe9c6b8a354a5cc8ff04a4d271a8cf87a3e3125db4232d7"
+    },
+    {
+     "role": "include",
+     "name": "textures/boulder_01_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boulder_01/boulder_01_arm_2k.jpg",
+     "md5": "94c796dfd73f72b11e557cb2c05ff51e",
+     "listed_bytes": 2273068,
+     "bytes": 2273068,
+     "sha256": "ab52859dde519b4822111aa60916b6d21f8a6966c67b6cec44d1cd0775b8a86a"
+    },
+    {
+     "role": "include",
+     "name": "textures/boulder_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boulder_01/boulder_01_diff_2k.jpg",
+     "md5": "63571077317c9a2d1db95894e0268a07",
+     "listed_bytes": 3672483,
+     "bytes": 3672483,
+     "sha256": "90bbaa17c1fe0254d2b0b6e5148264fa834953a72724d566f14af029eebe3ca3"
+    },
+    {
+     "role": "include",
+     "name": "textures/boulder_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boulder_01/boulder_01_nor_gl_2k.jpg",
+     "md5": "73ee1783fca7605fd454f0af3e5b85fa",
+     "listed_bytes": 4649207,
+     "bytes": 4649207,
+     "sha256": "5174b318712ac7725cbcb55d422607f9c66d7f8d035c5412ab897b5939e2db6b"
+    }
+   ]
+  },
+  {
+   "id": "namaqualand_boulder_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Namaqualand Boulder 02",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/namaqualand_boulder_02",
+    "files": "https://api.polyhaven.com/files/namaqualand_boulder_02",
+    "page": "https://polyhaven.com/a/namaqualand_boulder_02"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Greg Zaal": "Photography",
+     "Rico Cilliers": "modeling"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "namaqualand_boulder_02_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_boulder_02/namaqualand_boulder_02_2k.gltf",
+     "md5": "9193646b820fdbc76cb9c3c77f0c5c38",
+     "listed_bytes": 2818,
+     "bytes": 2818,
+     "sha256": "e181b722c8c8bd56f98ab8883b283b3cb3c437c372af3b831aec2f94c22fe0f2"
+    },
+    {
+     "role": "include",
+     "name": "namaqualand_boulder_02.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulder_02/namaqualand_boulder_02.bin",
+     "md5": "aa8f2212633a07a7e9a805e90977f4fd",
+     "listed_bytes": 2297768,
+     "bytes": 2297768,
+     "sha256": "0f6daa7ec9b1a92207c0b09b737ff1eec904aebc1c1eada778afa6e5eacd55c0"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_boulder_02_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_02/namaqualand_boulder_02_arm_2k.jpg",
+     "md5": "732a68f2aeb07223278987dfcafe83ac",
+     "listed_bytes": 2914937,
+     "bytes": 2914937,
+     "sha256": "2314bc882e140adba4ee2eae2873f11458b359208b59240a04ae85f2e5766014"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_boulder_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_02/namaqualand_boulder_02_diff_2k.jpg",
+     "md5": "0f37f02ceb397383a0d0bddfaef4441d",
+     "listed_bytes": 3867934,
+     "bytes": 3867934,
+     "sha256": "0f81c51224deb025079f10dad21530e77e42baad541eb766922fe8fc6e46a88e"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_boulder_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_02/namaqualand_boulder_02_nor_gl_2k.jpg",
+     "md5": "9591cab5cf9658a9eb23da834856a661",
+     "listed_bytes": 3919158,
+     "bytes": 3919158,
+     "sha256": "3067767374241dec6612ad60cc806cb9e30594f784d74f19a7cda4cdc2d28cc0"
+    }
+   ]
+  },
+  {
+   "id": "namaqualand_boulder_03",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Namaqualand Boulder 03",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/namaqualand_boulder_03",
+    "files": "https://api.polyhaven.com/files/namaqualand_boulder_03",
+    "page": "https://polyhaven.com/a/namaqualand_boulder_03"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Jenelle van Heerden": "modeling",
+     "Dario Barresi": "Photography"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "namaqualand_boulder_03_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_boulder_03/namaqualand_boulder_03_2k.gltf",
+     "md5": "51e9fe01b1b5420b955488ba907497c8",
+     "listed_bytes": 2823,
+     "bytes": 2823,
+     "sha256": "5d135c8e3a74edf7f53ae04d41deed19582ed6ced6d629d5d51e730319ed0dcb"
+    },
+    {
+     "role": "include",
+     "name": "namaqualand_boulder_03.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulder_03/namaqualand_boulder_03.bin",
+     "md5": "ded61ea310a66144546eac2a891b6dba",
+     "listed_bytes": 1450268,
+     "bytes": 1450268,
+     "sha256": "d24151021ed310fe3207f1b5964bff22b583e77d2617427a88b5dcbc0447a475"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_boulder_03_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_03/namaqualand_boulder_03_arm_2k.jpg",
+     "md5": "3c5421ec927e1f25d62c75ae69474402",
+     "listed_bytes": 2441884,
+     "bytes": 2441884,
+     "sha256": "24f443dd1c1da875a3653f0820d02e3140319fe199123765987d166ada3d1ddc"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_boulder_03_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_03/namaqualand_boulder_03_diff_2k.jpg",
+     "md5": "15932af831e44b675c18c3ef54398dc8",
+     "listed_bytes": 3341422,
+     "bytes": 3341422,
+     "sha256": "d7bfae01eed80a6318679f13a8be14253fa0f6338b93f6e2126946f86bea4f82"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_boulder_03_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_03/namaqualand_boulder_03_nor_gl_2k.jpg",
+     "md5": "28de2b985022f5329bc5ff47b8648e20",
+     "listed_bytes": 2919390,
+     "bytes": 2919390,
+     "sha256": "e83ccfe677a6c82aadd56d1e5138aa97823a23cde32573dd65dafb321fffeb33"
+    }
+   ]
+  },
+  {
+   "id": "coast_rocks_05",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Coast Rocks 05",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coast_rocks_05",
+    "files": "https://api.polyhaven.com/files/coast_rocks_05",
+    "page": "https://polyhaven.com/a/coast_rocks_05"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "coast_rocks_05_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/coast_rocks_05/coast_rocks_05_2k.gltf",
+     "md5": "07ab41335ee4dfe909957c5f64b327ce",
+     "listed_bytes": 2821,
+     "bytes": 2821,
+     "sha256": "731e3c8651c6afd097b91e9d0100ef23e874f34f1f2bc0a741f3c07b0f38eb29"
+    },
+    {
+     "role": "include",
+     "name": "coast_rocks_05.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coast_rocks_05/coast_rocks_05.bin",
+     "md5": "9d4e639dd13128e96335a5d9828b3f47",
+     "listed_bytes": 22102224,
+     "bytes": 22102224,
+     "sha256": "c46b19d62dd5d42d5f03bc7508e22fdc00ec88fa197b4fdf8db8e40929ea13cc"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_rocks_05_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_rocks_05/coast_rocks_05_arm_2k.jpg",
+     "md5": "fec6b0ed07a8e77730037e49b1621aa9",
+     "listed_bytes": 3063412,
+     "bytes": 3063412,
+     "sha256": "e610fb57fa8539249432ba0435e6d8bd8df22833b423b8f33737d8143ef17d25"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_rocks_05_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_rocks_05/coast_rocks_05_diff_2k.jpg",
+     "md5": "87d8b0b68fd17706ce9ba63e5f1aa838",
+     "listed_bytes": 3549600,
+     "bytes": 3549600,
+     "sha256": "3e95fdf0955df96007bddec6053ddb8809575426337ca3a10901649037f9e7c7"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_rocks_05_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_rocks_05/coast_rocks_05_nor_gl_2k.jpg",
+     "md5": "4db2c3d7c6253deb32a437e9b1f956b1",
+     "listed_bytes": 4858393,
+     "bytes": 4858393,
+     "sha256": "2392a5d3ace4365cb6b7d5fd533c5c214a5e5c0a6e4dbfc84565737888f2c5f0"
+    }
+   ]
+  },
+  {
+   "id": "coast_rocks_03",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Coast Rocks 03",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coast_rocks_03",
+    "files": "https://api.polyhaven.com/files/coast_rocks_03",
+    "page": "https://polyhaven.com/a/coast_rocks_03"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "Photography, processing",
+     "Rico Cilliers": "cleanup"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "coast_rocks_03_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/coast_rocks_03/coast_rocks_03_2k.gltf",
+     "md5": "78877cf5cb28d3e3ffdd234a0968893d",
+     "listed_bytes": 2811,
+     "bytes": 2811,
+     "sha256": "b12da85ca435c27a3aea6c87dc15eca66690e888a3f1b781a97939b111f9d89e"
+    },
+    {
+     "role": "include",
+     "name": "coast_rocks_03.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coast_rocks_03/coast_rocks_03.bin",
+     "md5": "d2a51492a0132d36c2ff8947ed0b36b7",
+     "listed_bytes": 23052416,
+     "bytes": 23052416,
+     "sha256": "3936cfa8f679c237a1d9479a471c5008a219e7803aba142f2748ce6dbec54ca5"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_rocks_03_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_rocks_03/coast_rocks_03_arm_2k.jpg",
+     "md5": "93dcb03b449fddcf43fafe00a5b1c0c2",
+     "listed_bytes": 2818453,
+     "bytes": 2818453,
+     "sha256": "1bd0c4794e9a7db859057df39c21210a6f1b6123a250fc7e7873afd622f43532"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_rocks_03_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_rocks_03/coast_rocks_03_diff_2k.jpg",
+     "md5": "70070beaf6ec79b094841ce401afee41",
+     "listed_bytes": 2215049,
+     "bytes": 2215049,
+     "sha256": "b64a6afd0abc1dea881f570a0d2843532837731b33fb63119b76ab057a864bc0"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_rocks_03_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_rocks_03/coast_rocks_03_nor_gl_2k.jpg",
+     "md5": "54fabb3f5be7137746ce7a0877139c4e",
+     "listed_bytes": 4812731,
+     "bytes": 4812731,
+     "sha256": "a9cafd4c0c515f9f08c7067723965ddc488fb0d60e8adc4fe11379062f6609d4"
+    }
+   ]
+  },
+  {
+   "id": "coast_land_rocks_03",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Coast Land Rocks 03",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coast_land_rocks_03",
+    "files": "https://api.polyhaven.com/files/coast_land_rocks_03",
+    "page": "https://polyhaven.com/a/coast_land_rocks_03"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "Photography, processing",
+     "Rico Cilliers": "cleanup"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "coast_land_rocks_03_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/coast_land_rocks_03/coast_land_rocks_03_2k.gltf",
+     "md5": "9e77774ad5373127461aed5c10ceee0a",
+     "listed_bytes": 2853,
+     "bytes": 2853,
+     "sha256": "975cde44cd21bfc660efaf3e98f7d1b450a218f685f97c3246d1060a82670dbf"
+    },
+    {
+     "role": "include",
+     "name": "coast_land_rocks_03.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coast_land_rocks_03/coast_land_rocks_03.bin",
+     "md5": "d2a834f2d0121d0f54b4a4486ceeb362",
+     "listed_bytes": 31202420,
+     "bytes": 31202420,
+     "sha256": "69692370dbf2f19ee39eea284397663ce99373c153bb477fea3cbe087f9fec38"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_land_rocks_03_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_land_rocks_03/coast_land_rocks_03_arm_2k.jpg",
+     "md5": "83c77efe7766a20f210b6fc1c8b8c636",
+     "listed_bytes": 2890440,
+     "bytes": 2890440,
+     "sha256": "56dfc261dd41f7fe73f95e2e71330a1bf6cfd70e9b0eb2d88c759476b05e4031"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_land_rocks_03_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_land_rocks_03/coast_land_rocks_03_diff_2k.jpg",
+     "md5": "6192fdc072f4a02068fb8d0ffcd645ae",
+     "listed_bytes": 3110657,
+     "bytes": 3110657,
+     "sha256": "95faed3dbcf102d09e87f0b889c948ca107a20be6bcd1ed9cc3f0729522b6383"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_land_rocks_03_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_land_rocks_03/coast_land_rocks_03_nor_gl_2k.jpg",
+     "md5": "45294df5eabf1581c967321a3c672822",
+     "listed_bytes": 4416818,
+     "bytes": 4416818,
+     "sha256": "06700c592ec7e396d11d20bfcaea3578daad67d1bf5458a3c4b82c0efd248bcd"
+    }
+   ]
+  },
+  {
+   "id": "coast_land_rocks_04",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Coast Land Rocks 04",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coast_land_rocks_04",
+    "files": "https://api.polyhaven.com/files/coast_land_rocks_04",
+    "page": "https://polyhaven.com/a/coast_land_rocks_04"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "Photography, processing",
+     "Rico Cilliers": "cleanup"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "coast_land_rocks_04_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/coast_land_rocks_04/coast_land_rocks_04_2k.gltf",
+     "md5": "43ccf4f1025d22e92fc3013605f41f41",
+     "listed_bytes": 2855,
+     "bytes": 2855,
+     "sha256": "f8a235cbcce38eecceccfcc27e325448abef20678a0967bf3a8706b369409446"
+    },
+    {
+     "role": "include",
+     "name": "coast_land_rocks_04.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coast_land_rocks_04/coast_land_rocks_04.bin",
+     "md5": "7d6500988eea31a4008e227e64e2cd37",
+     "listed_bytes": 30731664,
+     "bytes": 30731664,
+     "sha256": "a498867f5a7257e2f27299c41f391745ebe399b9cc138ca7ea880ae7f32ba34b"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_land_rocks_04_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_land_rocks_04/coast_land_rocks_04_arm_2k.jpg",
+     "md5": "83f90afb9c3c0a97afb36bdfffc020a9",
+     "listed_bytes": 3123559,
+     "bytes": 3123559,
+     "sha256": "87bef8d40f12977d7598c9bf1f35d3634357449115faea015644a47099b1bd87"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_land_rocks_04_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_land_rocks_04/coast_land_rocks_04_diff_2k.jpg",
+     "md5": "045288feb03407563462f681135cb631",
+     "listed_bytes": 3378711,
+     "bytes": 3378711,
+     "sha256": "98d321b8198a1e88dedc512a5c102cb71ffc5c59974b4c1a157eaaf2193c1012"
+    },
+    {
+     "role": "include",
+     "name": "textures/coast_land_rocks_04_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coast_land_rocks_04/coast_land_rocks_04_nor_gl_2k.jpg",
+     "md5": "fd2f0f25d0f123bb54a95281f9c61580",
+     "listed_bytes": 4165150,
+     "bytes": 4165150,
+     "sha256": "3aa1f188e6f41839e32922a503d76929f4792b701c1a3f61973a07df655214c8"
+    }
+   ]
+  },
+  {
+   "id": "coastal_cliff_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Coastal Cliff 02",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coastal_cliff_02",
+    "files": "https://api.polyhaven.com/files/coastal_cliff_02",
+    "page": "https://polyhaven.com/a/coastal_cliff_02"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "coastal_cliff_02_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/coastal_cliff_02/coastal_cliff_02_2k.gltf",
+     "md5": "eafa7dd7437be09a065850624871b942",
+     "listed_bytes": 3220,
+     "bytes": 3220,
+     "sha256": "6a2a3e01af4479a298f82cefe9af4fe44a44c2300b2fb1b3ada1053a28c35fcc"
+    },
+    {
+     "role": "include",
+     "name": "coastal_cliff_02.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coastal_cliff_02/coastal_cliff_02.bin",
+     "md5": "e6324e54479fd0f9aefe707dfa9e728b",
+     "listed_bytes": 26773008,
+     "bytes": 26773008,
+     "sha256": "6717f1e620f71d2085a06be3ecc46c457d99780e4e3c9518f7d4ce55982b8fa7"
+    },
+    {
+     "role": "include",
+     "name": "textures/coastal_cliff_02_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coastal_cliff_02/coastal_cliff_02_arm_2k.jpg",
+     "md5": "cc6ccd0cc6613a44a23fdb070c7395b5",
+     "listed_bytes": 2299007,
+     "bytes": 2299007,
+     "sha256": "0aa3a5dc63df835a60cda51839d89fb83a7f5fbe6588d32569407c43f7c25c62"
+    },
+    {
+     "role": "include",
+     "name": "textures/coastal_cliff_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coastal_cliff_02/coastal_cliff_02_diff_2k.jpg",
+     "md5": "42b243a7d28f370b4a6ac050ea16d615",
+     "listed_bytes": 2655313,
+     "bytes": 2655313,
+     "sha256": "f2d65dfc3480ee2df23f47d768aa2a285cf1cd1a1b8be5173aa333f8ece854b8"
+    },
+    {
+     "role": "include",
+     "name": "textures/coastal_cliff_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coastal_cliff_02/coastal_cliff_02_nor_gl_2k.jpg",
+     "md5": "fff741bb05b8107d829a10af63096730",
+     "listed_bytes": 4057806,
+     "bytes": 4057806,
+     "sha256": "98f4d74f4f073c2a3b57b736fd30638381cc354a3955284ba4aa094d381086d1"
+    }
+   ]
+  },
+  {
+   "id": "coastal_cliff_04",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Coastal Cliff 04",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/coastal_cliff_04",
+    "files": "https://api.polyhaven.com/files/coastal_cliff_04",
+    "page": "https://polyhaven.com/a/coastal_cliff_04"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "Photography, processing",
+     "Rico Cilliers": "cleanup"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "coastal_cliff_04_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/coastal_cliff_04/coastal_cliff_04_2k.gltf",
+     "md5": "960ebd3f50320c7c26f1960afde0bf45",
+     "listed_bytes": 2828,
+     "bytes": 2828,
+     "sha256": "b0b1298ae7399404a8be7e894ae68c120ebe55835b6ea6bba6c29bbc211b2919"
+    },
+    {
+     "role": "include",
+     "name": "coastal_cliff_04.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coastal_cliff_04/coastal_cliff_04.bin",
+     "md5": "77612519fa9eb44129ba40943612c3c3",
+     "listed_bytes": 43704136,
+     "bytes": 43704136,
+     "sha256": "f7c3a18acc848552b91b0de931ba8439d5f2a8849bd0d4ac718878aa4a90abcf"
+    },
+    {
+     "role": "include",
+     "name": "textures/coastal_cliff_04_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coastal_cliff_04/coastal_cliff_04_arm_2k.jpg",
+     "md5": "140962a3aa68656abbff59dd138933d4",
+     "listed_bytes": 2753906,
+     "bytes": 2753906,
+     "sha256": "d341cd1cbb32d3d5e06d4f17bc500fe50d330cef5546fd3559f2a8aa08714446"
+    },
+    {
+     "role": "include",
+     "name": "textures/coastal_cliff_04_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coastal_cliff_04/coastal_cliff_04_diff_2k.jpg",
+     "md5": "f2c50c71d76cf156e47c582474283ab4",
+     "listed_bytes": 2900951,
+     "bytes": 2900951,
+     "sha256": "ffb03e9b43a4c5c44b5894bb79db473acd1b9119a3243c60ccee2a3d834bec75"
+    },
+    {
+     "role": "include",
+     "name": "textures/coastal_cliff_04_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/coastal_cliff_04/coastal_cliff_04_nor_gl_2k.jpg",
+     "md5": "5e929174ddd23462180836f5c79d405f",
+     "listed_bytes": 4733530,
+     "bytes": 4733530,
+     "sha256": "66c0d6e808c9f4d5ce36608b253e54eea3bfff913f80902d64fe52ff2f5ee571"
+    }
+   ]
+  },
+  {
+   "id": "rock_moss_set_01",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Rock Moss Set 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/rock_moss_set_01",
+    "files": "https://api.polyhaven.com/files/rock_moss_set_01",
+    "page": "https://polyhaven.com/a/rock_moss_set_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Kless Gyzen": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "rock_moss_set_01_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rock_moss_set_01/rock_moss_set_01_2k.gltf",
+     "md5": "c45cebb55c848a11233126f691557ca0",
+     "listed_bytes": 9987,
+     "bytes": 9987,
+     "sha256": "794beaf2f4dc0ab155114f286049dc912a8f3287520965ca8bf6bb0d821ae3e2"
+    },
+    {
+     "role": "include",
+     "name": "rock_moss_set_01.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_01/rock_moss_set_01.bin",
+     "md5": "207a51c9f56d34732e9814bbf9cc07b1",
+     "listed_bytes": 1466380,
+     "bytes": 1466380,
+     "sha256": "de8360e6175879aaf02c171911069cf5f1852547f9ca7f10e440085dbcc3315e"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_moss_set_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_01/rock_moss_set_01_diff_2k.jpg",
+     "md5": "d3e1292c9e34bd6b4a236698a1b41290",
+     "listed_bytes": 649415,
+     "bytes": 649415,
+     "sha256": "bdee6da8baba67bd7e85e414e669cd46aab9afaf755114fb5163f0e68775c3d6"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_moss_set_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_01/rock_moss_set_01_nor_gl_2k.jpg",
+     "md5": "88be6d9cf2927a09182e2bfccc9b8b56",
+     "listed_bytes": 840957,
+     "bytes": 840957,
+     "sha256": "f11c238a203eebd5e82da3a50468040a78d25fd2e46783c4ad79b1022b144c0d"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_moss_set_01_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_01/rock_moss_set_01_rough_2k.jpg",
+     "md5": "f7b3045b503fbde038598f8586ac25ef",
+     "listed_bytes": 293827,
+     "bytes": 293827,
+     "sha256": "a05a8bd9f2563cf55b738484b894671df7b2391aa02d66451366c5ad38077cd2"
+    }
+   ]
+  },
+  {
+   "id": "rock_moss_set_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Rock Moss Set 02",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/rock_moss_set_02",
+    "files": "https://api.polyhaven.com/files/rock_moss_set_02",
+    "page": "https://polyhaven.com/a/rock_moss_set_02"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Kless Gyzen": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "rock_moss_set_02_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rock_moss_set_02/rock_moss_set_02_2k.gltf",
+     "md5": "6161594df6870389d65b7d95fa6461b0",
+     "listed_bytes": 11608,
+     "bytes": 11608,
+     "sha256": "d17cf3d4ea94bdc5007b249cdc2f42c8525cf312043a90c6762361ef5c03fd4a"
+    },
+    {
+     "role": "include",
+     "name": "rock_moss_set_02.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_02/rock_moss_set_02.bin",
+     "md5": "a63878339f14feceab7347cc28110eaa",
+     "listed_bytes": 1316572,
+     "bytes": 1316572,
+     "sha256": "2df9d8eaaca4207529b0f613d4886d3962d0b9ffc0cdfd2bc4bf35dbcd391cb5"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_moss_set_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_02/rock_moss_set_02_diff_2k.jpg",
+     "md5": "338ebc76d5472e04b93c603dccc10bdc",
+     "listed_bytes": 750955,
+     "bytes": 750955,
+     "sha256": "796cbab6ee2708f443f5a57e9081ac8747c703ab035e9cf3a438147bcde187f0"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_moss_set_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_02/rock_moss_set_02_nor_gl_2k.jpg",
+     "md5": "18014eba605072a91ac27b2ba0ebc77a",
+     "listed_bytes": 1000512,
+     "bytes": 1000512,
+     "sha256": "5d2d7095a4ad459b40d3da2c5d9083e0735484a7df6033ac696e4379fb2e86f3"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_moss_set_02_rough_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_moss_set_02/rock_moss_set_02_rough_2k.jpg",
+     "md5": "802ec244c86d10888efad97737adc938",
+     "listed_bytes": 501755,
+     "bytes": 501755,
+     "sha256": "89a178fc23de0c3df2f316a869bcd74a3c17bc646405a3ba66e4c6c51230a9e6"
+    }
+   ]
+  },
+  {
+   "id": "sand_rocks_small_01",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Sand Rocks Small 01",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/sand_rocks_small_01",
+    "files": "https://api.polyhaven.com/files/sand_rocks_small_01",
+    "page": "https://polyhaven.com/a/sand_rocks_small_01"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Rob Tuytel": "Photography, processing",
+     "Rico Cilliers": "cleanup"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "sand_rocks_small_01_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/sand_rocks_small_01/sand_rocks_small_01_2k.gltf",
+     "md5": "0274616a70df07024eafdea5c5ccbb15",
+     "listed_bytes": 2887,
+     "bytes": 2887,
+     "sha256": "a4b05d1ab4323aa0ffc4af1092093be3e957548a79cc55e9a1ebee0b556c8d12"
+    },
+    {
+     "role": "include",
+     "name": "sand_rocks_small_01.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/sand_rocks_small_01/sand_rocks_small_01.bin",
+     "md5": "327c5e2efdde87ecf9d89bbe90ed923e",
+     "listed_bytes": 21253052,
+     "bytes": 21253052,
+     "sha256": "77ea63c7cb39654b3e804f3b3a3dafdb5a39ff828192465276908dc3a963a44e"
+    },
+    {
+     "role": "include",
+     "name": "textures/sand_rocks_small_01_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/sand_rocks_small_01/sand_rocks_small_01_arm_2k.jpg",
+     "md5": "ed5e5ff4d4e45754491400b2093eb50b",
+     "listed_bytes": 2683303,
+     "bytes": 2683303,
+     "sha256": "8504aa069f4429f18b9e2c439635f9f5bb88a3ffda425f02bfcd3d7413c1a6c2"
+    },
+    {
+     "role": "include",
+     "name": "textures/sand_rocks_small_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/sand_rocks_small_01/sand_rocks_small_01_diff_2k.jpg",
+     "md5": "e66b8a2f4d6c0837be5a7c570fbc92ef",
+     "listed_bytes": 2785116,
+     "bytes": 2785116,
+     "sha256": "6bd0ad55a3f4e628cc291b7d6eb34958471fcdd5cd9fe931bef94bcec88ffd1a"
+    },
+    {
+     "role": "include",
+     "name": "textures/sand_rocks_small_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/sand_rocks_small_01/sand_rocks_small_01_nor_gl_2k.jpg",
+     "md5": "f91fef4b39ecb45884bcf9f3e25f26a5",
+     "listed_bytes": 4231854,
+     "bytes": 4231854,
+     "sha256": "8452cb2079a822256339acbc23158e1f8b0980bb76f350f64c2da62203c1574f"
+    }
+   ]
+  },
+  {
+   "id": "rock_09",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Rock 09",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/rock_09",
+    "files": "https://api.polyhaven.com/files/rock_09",
+    "page": "https://polyhaven.com/a/rock_09"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Jenelle van Heerden": "All"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "rock_09_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rock_09/rock_09_2k.gltf",
+     "md5": "8b5710ab01c1e4425b898757e5cdbcf2",
+     "listed_bytes": 2745,
+     "bytes": 2745,
+     "sha256": "f5f430215ad93e3d95755aa78c1c84a619497dfdc1ee297f8ac35df607ee03a3"
+    },
+    {
+     "role": "include",
+     "name": "rock_09.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_09/rock_09.bin",
+     "md5": "6f2f71c9ca594566c1a3b29da27293a1",
+     "listed_bytes": 286592,
+     "bytes": 286592,
+     "sha256": "780c37d6fc11ca3a01c3763535ef883908b6007271a46bd446d2289ded820751"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_09_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_09/rock_09_arm_2k.jpg",
+     "md5": "4c994d22563b80849454e86bd4dfb6e4",
+     "listed_bytes": 863180,
+     "bytes": 863180,
+     "sha256": "eaedeb8428079a27bc5e290a61375454035b5fcfb1e9c7d16ce4bc85313789da"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_09_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_09/rock_09_diff_2k.jpg",
+     "md5": "7e40809bf4257cc23795d18b349fbfe9",
+     "listed_bytes": 2102702,
+     "bytes": 2102702,
+     "sha256": "657406a77530db692061b475681f98cbf1c67be81a5c422830dbe6eb36df813a"
+    },
+    {
+     "role": "include",
+     "name": "textures/rock_09_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_09/rock_09_nor_gl_2k.jpg",
+     "md5": "3af48ac431dd3a8ea323772a51553f63",
+     "listed_bytes": 2565303,
+     "bytes": 2565303,
+     "sha256": "944b7763b6431671e07b4e7ebe082cf747e791513e27c830a3bb2dbee0246614"
+    }
+   ]
+  },
+  {
+   "id": "namaqualand_cliff_02",
+   "kind": "rock",
+   "source": "polyhaven",
+   "title": "Namaqualand Cliff 02",
+   "urls": {
+    "info": "https://api.polyhaven.com/info/namaqualand_cliff_02",
+    "files": "https://api.polyhaven.com/files/namaqualand_cliff_02",
+    "page": "https://polyhaven.com/a/namaqualand_cliff_02"
+   },
+   "licence": "CC0",
+   "licence_evidence": {
+    "licence_page": "https://polyhaven.com/license",
+    "statement": "Poly Haven: all assets are CC0",
+    "authors": {
+     "Dario Barresi": "Photography",
+     "Rico Cilliers": "modeling"
+    },
+    "checked": "2026-12-08"
+   },
+   "files": [
+    {
+     "role": "gltf",
+     "name": "namaqualand_cliff_02_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_cliff_02/namaqualand_cliff_02_2k.gltf",
+     "md5": "599ea12c5a126d7955bcd67a82407a76",
+     "listed_bytes": 2857,
+     "bytes": 2857,
+     "sha256": "42b5aa0c33e4aab50dd04f01dc0b24a57e48043ea16cefeb8a7292e243a05630"
+    },
+    {
+     "role": "include",
+     "name": "namaqualand_cliff_02.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_cliff_02/namaqualand_cliff_02.bin",
+     "md5": "2920477744cce1a827a61c0d36a1061a",
+     "listed_bytes": 5697152,
+     "bytes": 5697152,
+     "sha256": "da05a038b3a1f3b46cd8cf074d20b8d3e2b2148d30806e1feb0309e941200595"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_cliff_02_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_cliff_02/namaqualand_cliff_02_arm_2k.jpg",
+     "md5": "b145f4a74a776f8e766411304ecbd2de",
+     "listed_bytes": 2846951,
+     "bytes": 2846951,
+     "sha256": "3b4d733be37186ab6b62b8ddde90f9dc439f5b42a17293f1b65844a0f0d9e02f"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_cliff_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_cliff_02/namaqualand_cliff_02_diff_2k.jpg",
+     "md5": "45a8861aebda11935b29f1cedf6f800d",
+     "listed_bytes": 2845716,
+     "bytes": 2845716,
+     "sha256": "9618e2a42155b93189e0bac9edebcc46a6af1357f4f6ed56f79ca1714690d4f0"
+    },
+    {
+     "role": "include",
+     "name": "textures/namaqualand_cliff_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_cliff_02/namaqualand_cliff_02_nor_gl_2k.jpg",
+     "md5": "7412c300ddaff0613dade74d1b8760e7",
+     "listed_bytes": 4125317,
+     "bytes": 4125317,
+     "sha256": "634bc52174130d6992a7539d1f7bb923c4a103f117ab09966782c0e89eb571f6"
+    }
+   ]
+  },
+  {
+   "id": "acropora-cervicornis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Acropora cervicornis",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Acropora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:8e3e67d1-591a-4488-b437-dee35e796d9e"
+   },
+   "package": "3d_package:8e3e67d1-591a-4488-b437-dee35e796d9e",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Acropora+cervicornis+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643411885645-1643411892928-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3147268f9-134a-4e56-abc4-5747d0236cc8",
+    "guid": "http://n2t.net/ark:/65665/3147268f9-134a-4e56-abc4-5747d0236cc8",
+    "title": "Acropora cervicornis",
+    "usnm_number": "15478",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:8e3e67d1-591a-4488-b437-dee35e796d9e",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Acropora_cervicornis-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:8e3e67d1-591a-4488-b437-dee35e796d9e/Acropora_cervicornis-150k-1024-low.glb",
+     "bytes": 1281372,
+     "sha256": "877acdb92e1926983f82436b1bac120eeb17b1d878f2810dca8eb431c4b7e07f"
+    }
+   ],
+   "up": [
+    180,
+    0,
+    0
+   ],
+   "growth_form": "branching",
+   "up_confidence": "high"
+  },
+  {
+   "id": "acropora-tutuilensis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Acropora tutuilensis",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Acropora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:1962a3ac-1335-4985-909b-0b3a403ed0c5"
+   },
+   "package": "3d_package:1962a3ac-1335-4985-909b-0b3a403ed0c5",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Acropora+tutuilensis+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643411885645-1643411909029-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/323bd4a15-1297-4796-9e70-5214e2f5d398",
+    "guid": "http://n2t.net/ark:/65665/323bd4a15-1297-4796-9e70-5214e2f5d398",
+    "title": "Acropora tutuilensis",
+    "usnm_number": "68208",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:1962a3ac-1335-4985-909b-0b3a403ed0c5",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Acropora_tutuilensis-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:1962a3ac-1335-4985-909b-0b3a403ed0c5/Acropora_tutuilensis-150k-1024-low.glb",
+     "bytes": 1337604,
+     "sha256": "15397d665cc66f0b2ae98cf2ddbdeccaf114ad5b7262537bbda7a2076177da89"
+    }
+   ],
+   "up": [
+    -57.6,
+    -14.7,
+    -26.5
+   ],
+   "growth_form": "branching",
+   "up_confidence": "low"
+  },
+  {
+   "id": "acropora-pagoensis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Acropora pagoensis",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Acropora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:ea466b91-a5c3-4bfa-8d16-f94fcc0414b4"
+   },
+   "package": "3d_package:ea466b91-a5c3-4bfa-8d16-f94fcc0414b4",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Acropora+pagoensis+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643411885645-1643411908772-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/31a0b7124-7fd5-4df9-92d9-5859d047a6f0",
+    "guid": "http://n2t.net/ark:/65665/31a0b7124-7fd5-4df9-92d9-5859d047a6f0",
+    "title": "Acropora pagoensis",
+    "usnm_number": "68214",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:ea466b91-a5c3-4bfa-8d16-f94fcc0414b4",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Acropora_pagoensis-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:ea466b91-a5c3-4bfa-8d16-f94fcc0414b4/Acropora_pagoensis-150k-1024-low.glb",
+     "bytes": 1146784,
+     "sha256": "3016e25a2b64b3c2e51f0c70a1cfe5382d4c200fc4b09921d1d62fa9bdaed324"
+    }
+   ],
+   "up": [
+    0,
+    -90,
+    0
+   ],
+   "growth_form": "branching",
+   "up_confidence": "medium"
+  },
+  {
+   "id": "seriatopora-hystrix",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Seriatopora hystrix",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Seriatopora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:4313ff92-0816-476e-aa74-46f296f10074"
+   },
+   "package": "3d_package:4313ff92-0816-476e-aa74-46f296f10074",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Seriatopora+hystrix+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643411885645-1643411896921-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3f8a294a9-4a57-4ee9-b04b-f97cd1122201",
+    "guid": "http://n2t.net/ark:/65665/3f8a294a9-4a57-4ee9-b04b-f97cd1122201",
+    "title": "Seriatopora hystrix",
+    "usnm_number": "346",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:4313ff92-0816-476e-aa74-46f296f10074",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "p0-Part-100k-1024.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:4313ff92-0816-476e-aa74-46f296f10074/p0-Part-100k-1024.glb",
+     "bytes": 1243364,
+     "sha256": "3f1013d5493f347d1fed5cfb5e3e7d174347e64ae556545676347546d3b4d61d"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "branching",
+   "up_confidence": "medium",
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box ~180 units)",
+   "strip_mount": true
+  },
+  {
+   "id": "pocillopora-danae",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Pocillopora danae",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Pocillopora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:865b8e51-5709-47f2-93af-a51af60ffa75"
+   },
+   "package": "3d_package:865b8e51-5709-47f2-93af-a51af60ffa75",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Pocillopora+danae+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643411885645-1643411909812-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/33c91e1c0-ac7d-42cf-a98e-4a91de24dfdb",
+    "guid": "http://n2t.net/ark:/65665/33c91e1c0-ac7d-42cf-a98e-4a91de24dfdb",
+    "title": "Pocillopora danae",
+    "usnm_number": "696",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:865b8e51-5709-47f2-93af-a51af60ffa75",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Pocillopora_danae-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:865b8e51-5709-47f2-93af-a51af60ffa75/Pocillopora_danae-150k-1024-low.glb",
+     "bytes": 1287084,
+     "sha256": "d2e783e347dd754f3dcbd9ebbd328c8a9a1c91b9bf1426203cb491520020e420"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "branching",
+   "up_confidence": "medium"
+  },
+  {
+   "id": "pocillopora-nobilis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Pocillopora nobilis",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Pocillopora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:25e7d19b-bb0a-4f60-a7d2-894e234a4faa"
+   },
+   "package": "3d_package:25e7d19b-bb0a-4f60-a7d2-894e234a4faa",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643411885645-1643411907157-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3815dece5-2cff-4bbe-b94d-7354782f51db",
+    "guid": "http://n2t.net/ark:/65665/3815dece5-2cff-4bbe-b94d-7354782f51db",
+    "title": "Pocillopora nobilis",
+    "usnm_number": "658",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:25e7d19b-bb0a-4f60-a7d2-894e234a4faa",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Pocillopora_nobilis-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:25e7d19b-bb0a-4f60-a7d2-894e234a4faa/Pocillopora_nobilis-150k-1024-low.glb",
+     "bytes": 1465712,
+     "sha256": "c578f0f2dc0799639410e3792374c039fdb15cde246f4f35b70d7d5aa7caa16d"
+    }
+   ],
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "growth_form": "massive",
+   "up_confidence": "medium"
+  },
+  {
+   "id": "madracis-auretenra",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Madracis auretenra",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Madracis&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:66a50976-d9dc-4e7b-83a8-b9865f9ef50b"
+   },
+   "package": "3d_package:66a50976-d9dc-4e7b-83a8-b9865f9ef50b",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Madracis+auretenra+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643412449030-1643412484778-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/37de25916-059a-457e-ab73-d4ae4021b7a9",
+    "guid": "http://n2t.net/ark:/65665/37de25916-059a-457e-ab73-d4ae4021b7a9",
+    "title": "Madracis auretenra",
+    "usnm_number": "1098754",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:66a50976-d9dc-4e7b-83a8-b9865f9ef50b",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Madracis_auretenra-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:66a50976-d9dc-4e7b-83a8-b9865f9ef50b/Madracis_auretenra-150k-1024-low.glb",
+     "bytes": 897112,
+     "sha256": "52579391607feea3e8f438f5469d8391a33a8e7b74dc0d6d268e7edbe4dcd311"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "branching",
+   "up_confidence": "medium"
+  },
+  {
+   "id": "millepora-alcicornis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Millepora alcicornis",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Millepora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:92c491e7-d31d-403d-b091-316d45dfbc2c"
+   },
+   "package": "3d_package:92c491e7-d31d-403d-b091-316d45dfbc2c",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Millepora+alcicornis+3d&api_key=DEMO_KEY&rows=10&start=0",
+    "checked": "2026-12-08",
+    "record_id": "ld1-1643412046078-1643412105172-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/35ebe997f-2387-4c4d-9ae6-b348462b4467",
+    "guid": "http://n2t.net/ark:/65665/35ebe997f-2387-4c4d-9ae6-b348462b4467",
+    "title": "Millepora alcicornis",
+    "usnm_number": "1494038",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:92c491e7-d31d-403d-b091-316d45dfbc2c",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0",
+    "passed": true
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "usnm_1494038-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:92c491e7-d31d-403d-b091-316d45dfbc2c/usnm_1494038-150k-1024-low.glb",
+     "bytes": 1487564,
+     "sha256": "d69a8706b14a531e571da226270610a72704adf0b35dcfbadc811ec02544d295"
+    }
+   ],
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "growth_form": "plate",
+   "up_confidence": "medium",
+   "strip_mount": true
+  },
+  {
+   "id": "porites-andrewsi",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Porites andrewsi",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Porites&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:be997b55-dd01-484f-9cdf-ed70082e9685"
+   },
+   "package": "3d_package:be997b55-dd01-484f-9cdf-ed70082e9685",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429, retry-after 4704 s)",
+    "record_id": "ld1-1643411885645-1643411923618-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3f6f8839c-3959-4746-8cc1-c47f2ec154b7",
+    "guid": "http://n2t.net/ark:/65665/3f6f8839c-3959-4746-8cc1-c47f2ec154b7",
+    "title": "Porites andrewsi",
+    "usnm_number": "93924",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:be997b55-dd01-484f-9cdf-ed70082e9685",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Porites_andrewsi-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:be997b55-dd01-484f-9cdf-ed70082e9685/Porites_andrewsi-150k-1024-low.glb",
+     "bytes": 947536,
+     "sha256": "cf5987337eedef3d232a2ad012842593db34c00185b298be3f10b27efe7b9501"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "branching",
+   "up_confidence": "low"
+  },
+  {
+   "id": "porites-evermanni",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Porites evermanni",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Porites&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d"
+   },
+   "package": "3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411894035-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3db3950b3-c680-4f33-bdeb-cf6cf0a81345",
+    "guid": "http://n2t.net/ark:/65665/3db3950b3-c680-4f33-bdeb-cf6cf0a81345",
+    "title": "Porites evermanni",
+    "usnm_number": "21627",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Porites_evermanni-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d/Porites_evermanni-150k-1024-low.glb",
+     "bytes": 867564,
+     "sha256": "a22baca7198892856a4f739bd6ad8d3bc2ebc6cb81da1313da3e0d1e93470888"
+    }
+   ],
+   "up": [
+    -60.1,
+    -1.9,
+    1.1
+   ],
+   "growth_form": "columnar",
+   "up_confidence": "low"
+  },
+  {
+   "id": "diploria-labyrinthiformis",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Diploria labyrinthiformis",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Diploria&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:87738412-3acd-45d1-bff4-3ab67093470e"
+   },
+   "package": "3d_package:87738412-3acd-45d1-bff4-3ab67093470e",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411913321-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3043336fc-ef60-46be-b406-92f5e71c9f4e",
+    "guid": "http://n2t.net/ark:/65665/3043336fc-ef60-46be-b406-92f5e71c9f4e",
+    "title": "Diploria labyrinthiformis",
+    "usnm_number": "74947",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:87738412-3acd-45d1-bff4-3ab67093470e",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_74947-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:87738412-3acd-45d1-bff4-3ab67093470e/USNM_74947-150k-1024-low.glb",
+     "bytes": 1416584,
+     "sha256": "ec0d683730943b40d75673d2ee3fec16d8c9c90e7d50fd88f50c1de5c64a4785"
+    }
+   ],
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "growth_form": "brain",
+   "up_confidence": "medium"
+  },
+  {
+   "id": "meandrina-meandrites",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Meandrina meandrites",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Meandrina&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42"
+   },
+   "package": "3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411558713-1643411571031-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3d960a85a-776e-49bd-8ac0-150a1ba46e75",
+    "guid": "http://n2t.net/ark:/65665/3d960a85a-776e-49bd-8ac0-150a1ba46e75",
+    "title": "Meandrina meandrites",
+    "usnm_number": "1174917",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_1174917-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42/USNM_1174917-150k-1024-low.glb",
+     "bytes": 1613548,
+     "sha256": "a82205bbfdd1293c8fd0e88a53222028b23d3b0528a142a1c9209e5f17a71efd"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "brain",
+   "up_confidence": "medium"
+  },
+  {
+   "id": "lobophyllia-wellsi",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Lobophyllia wellsi",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Lobophyllia&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:1b636045-956c-44e3-a420-365b8394c74e"
+   },
+   "package": "3d_package:1b636045-956c-44e3-a420-365b8394c74e",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411890887-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/36ce2f1a5-c16e-4995-bba1-e7b4bf6c6328",
+    "guid": "http://n2t.net/ark:/65665/36ce2f1a5-c16e-4995-bba1-e7b4bf6c6328",
+    "title": "Lobophyllia wellsi",
+    "usnm_number": "100258",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:1b636045-956c-44e3-a420-365b8394c74e",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Lobophyllia_wellsi-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:1b636045-956c-44e3-a420-365b8394c74e/Lobophyllia_wellsi-150k-1024-low.glb",
+     "bytes": 1143836,
+     "sha256": "18e7ee6b621bafcecd2d07dbf62c8a073ebda5851e4ed4c560bc0d58896385a4"
+    }
+   ],
+   "up": [
+    180,
+    0,
+    0
+   ],
+   "growth_form": "foliose",
+   "up_confidence": "low"
+  },
+  {
+   "id": "favia-matthaii",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Favia matthaii",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Favia&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:38525e39-31cd-484f-a09d-974eeeb54047"
+   },
+   "package": "3d_package:38525e39-31cd-484f-a09d-974eeeb54047",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411897054-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3ea1387e0-6166-444e-a45b-cf5724677baf",
+    "guid": "http://n2t.net/ark:/65665/3ea1387e0-6166-444e-a45b-cf5724677baf",
+    "title": "Favia matthaii",
+    "usnm_number": "38381",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:38525e39-31cd-484f-a09d-974eeeb54047",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Favia_matthaii-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:38525e39-31cd-484f-a09d-974eeeb54047/Favia_matthaii-150k-1024-low.glb",
+     "bytes": 1283056,
+     "sha256": "04bb0e84e157600249ce9a66d8e9afa8e3cd8177956effe188247791544b81c8"
+    }
+   ],
+   "up": [
+    -48,
+    0,
+    0
+   ],
+   "growth_form": "massive",
+   "up_confidence": "low"
+  },
+  {
+   "id": "goniastrea-favulus",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Goniastrea favulus",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Goniastrea&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:009463d3-6f58-4f5b-8e60-915805a876ee"
+   },
+   "package": "3d_package:009463d3-6f58-4f5b-8e60-915805a876ee",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411922270-2",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/382be60eb-bff9-45a8-8171-cc9d89cb83aa",
+    "guid": "http://n2t.net/ark:/65665/382be60eb-bff9-45a8-8171-cc9d89cb83aa",
+    "title": "Goniastrea favulus",
+    "usnm_number": "91201",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:009463d3-6f58-4f5b-8e60-915805a876ee",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_91201-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:009463d3-6f58-4f5b-8e60-915805a876ee/USNM_91201-150k-1024-low.glb",
+     "bytes": 1494240,
+     "sha256": "96e6ef26c450c583431c49997daaf6261c8badf185715e6b333f975d29b199ed"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "massive",
+   "up_confidence": "low",
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
+  },
+  {
+   "id": "astreopora-tabulata",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Astreopora tabulata",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Astreopora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10"
+   },
+   "package": "3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411898104-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3e0f1f4a0-6942-4050-b0a8-aef7c0b62363",
+    "guid": "http://n2t.net/ark:/65665/3e0f1f4a0-6942-4050-b0a8-aef7c0b62363",
+    "title": "Astreopora tabulata",
+    "usnm_number": "44698",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Astreopora_tabulata-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10/Astreopora_tabulata-150k-1024-low.glb",
+     "bytes": 1070440,
+     "sha256": "a1f6e064ee1ab96c7960f6571699aa06d4cc5f5ccc1d48c2a85416449d6b6851"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "massive",
+   "up_confidence": "low"
+  },
+  {
+   "id": "agaricia-lamarcki",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Agaricia lamarcki",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Agaricia&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:ec2c0385-05c2-4591-9550-6e7a810b5d9f"
+   },
+   "package": "3d_package:ec2c0385-05c2-4591-9550-6e7a810b5d9f",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411899793-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/37d657fef-eacb-46f4-a9c2-d34150352b72",
+    "guid": "http://n2t.net/ark:/65665/37d657fef-eacb-46f4-a9c2-d34150352b72",
+    "title": "Agaricia lamarcki",
+    "usnm_number": "47581",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:ec2c0385-05c2-4591-9550-6e7a810b5d9f",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Agaricia_lamarcki-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:ec2c0385-05c2-4591-9550-6e7a810b5d9f/Agaricia_lamarcki-150k-1024-low.glb",
+     "bytes": 858756,
+     "sha256": "dc410820e75dad3e8fb920be2bb4fde723e1c352a1bbfbc15996c2e2a9e88d6c"
+    }
+   ],
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "growth_form": "foliose",
+   "up_confidence": "low"
+  },
+  {
+   "id": "pavona-cactus",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Pavona cactus",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Pavona&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9"
+   },
+   "package": "3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411912655-2",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3a956f15f-6219-4640-babb-9a425a2562e7",
+    "guid": "http://n2t.net/ark:/65665/3a956f15f-6219-4640-babb-9a425a2562e7",
+    "title": "Pavona cactus",
+    "usnm_number": "74851",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Pavona_cactus-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9/Pavona_cactus-150k-1024-low.glb",
+     "bytes": 1130428,
+     "sha256": "2bb14767b15862ff47017aeb429bd959991fa8ef05f0a38785d961428d0cd883"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "foliose",
+   "up_confidence": "low"
+  },
+  {
+   "id": "echinopora-reflexa",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Echinopora reflexa",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Echinopora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f"
+   },
+   "package": "3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411892733-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/34b2d6440-b952-4fd6-97e5-4a7a9934c757",
+    "guid": "http://n2t.net/ark:/65665/34b2d6440-b952-4fd6-97e5-4a7a9934c757",
+    "title": "Echinopora reflexa",
+    "usnm_number": "164",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_164-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f/USNM_164-150k-1024-low.glb",
+     "bytes": 1080580,
+     "sha256": "a2ef1f117585619c6657e7aa5f933373a9b78268e49dd58a66afd395550cf287"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "foliose",
+   "up_confidence": "medium",
+   "strip_mount": 1,
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
+  },
+  {
+   "id": "merulina-rigida",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Merulina rigida",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Merulina&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:43b6bd74-b625-4f52-8319-96398697825f"
+   },
+   "package": "3d_package:43b6bd74-b625-4f52-8319-96398697825f",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411891738-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/36a985e60-1822-484f-8cdd-f8902134e1a7",
+    "guid": "http://n2t.net/ark:/65665/36a985e60-1822-484f-8cdd-f8902134e1a7",
+    "title": "Merulina rigida",
+    "usnm_number": "148",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:43b6bd74-b625-4f52-8319-96398697825f",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_148-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:43b6bd74-b625-4f52-8319-96398697825f/USNM_148-150k-1024-low.glb",
+     "bytes": 1450992,
+     "sha256": "90c3e60e82cfb7ff9846330953d80fed16a14be0fd1d52ce441e15dbbd4c1c24"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "branching",
+   "up_confidence": "medium",
+   "strip_mount": 1,
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
+  },
+  {
+   "id": "pachyseris-torresiana",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Pachyseris torresiana",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Pachyseris&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:4155a754-0373-4806-b5cc-3b87cd1fe49c"
+   },
+   "package": "3d_package:4155a754-0373-4806-b5cc-3b87cd1fe49c",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411908725-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3e8971977-8a0a-43b6-8dbc-936c1a9afca0",
+    "guid": "http://n2t.net/ark:/65665/3e8971977-8a0a-43b6-8dbc-936c1a9afca0",
+    "title": "Pachyseris torresiana",
+    "usnm_number": "68298",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:4155a754-0373-4806-b5cc-3b87cd1fe49c",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Pachyseris_torresiana-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:4155a754-0373-4806-b5cc-3b87cd1fe49c/Pachyseris_torresiana-150k-1024-low.glb",
+     "bytes": 1063604,
+     "sha256": "a5dc8a8925e3b196927b3ba905c74b188ffce6eb1bc78438f0750c93b5bb7de7"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "plate",
+   "up_confidence": "low"
+  },
+  {
+   "id": "montipora-danae",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Montipora danae",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Montipora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:ff14a4a3-2c3b-4813-976d-b605e1040e80"
+   },
+   "package": "3d_package:ff14a4a3-2c3b-4813-976d-b605e1040e80",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411896005-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3f530c219-71bf-4aa0-8b00-79bbcd5d76f4",
+    "guid": "http://n2t.net/ark:/65665/3f530c219-71bf-4aa0-8b00-79bbcd5d76f4",
+    "title": "Montipora danae",
+    "usnm_number": "307",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:ff14a4a3-2c3b-4813-976d-b605e1040e80",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Montipora_danae-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:ff14a4a3-2c3b-4813-976d-b605e1040e80/Montipora_danae-150k-1024-low.glb",
+     "bytes": 997976,
+     "sha256": "a6b907481cf284701bd13ed7a00d9f0b88797785c022f5701e188ea6485f5c91"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "encrusting",
+   "up_confidence": "medium",
+   "strip_mount": 1
+  },
+  {
+   "id": "fungia-crassa",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Fungia crassa",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Fungia&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:d1343153-bcdf-497e-9667-fe4ea588b039"
+   },
+   "package": "3d_package:d1343153-bcdf-497e-9667-fe4ea588b039",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411891639-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3a18fc8ba-c5e2-4038-8258-7082f2026880",
+    "guid": "http://n2t.net/ark:/65665/3a18fc8ba-c5e2-4038-8258-7082f2026880",
+    "title": "Fungia crassa",
+    "usnm_number": "139",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:d1343153-bcdf-497e-9667-fe4ea588b039",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Fungia_crassa-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:d1343153-bcdf-497e-9667-fe4ea588b039/Fungia_crassa-150k-1024-low.glb",
+     "bytes": 1629852,
+     "sha256": "e4be28dec7a5f2ad2c1c0fb6cf6cc2a3d416cebd36f5aa50932f90dee117300c"
+    }
+   ],
+   "up": [
+    -37.5,
+    3.6,
+    -1.2
+   ],
+   "growth_form": "mushroom",
+   "up_confidence": "high"
+  },
+  {
+   "id": "fungia-papillosa",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Fungia papillosa",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Fungia&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:f109bba4-1915-4e77-bab7-ba14f482ce95"
+   },
+   "package": "3d_package:f109bba4-1915-4e77-bab7-ba14f482ce95",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411897022-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3057fefd5-2ba0-4697-975d-29845c93047f",
+    "guid": "http://n2t.net/ark:/65665/3057fefd5-2ba0-4697-975d-29845c93047f",
+    "title": "Fungia papillosa",
+    "usnm_number": "372",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:f109bba4-1915-4e77-bab7-ba14f482ce95",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Fungia_papillosa-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:f109bba4-1915-4e77-bab7-ba14f482ce95/Fungia_papillosa-150k-1024-low.glb",
+     "bytes": 1676992,
+     "sha256": "3d784c834455617d4cc4bb5baf50f5d4d6f0d71d4ebfb3982d3f6e229d451761"
+    }
+   ],
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "growth_form": "mushroom",
+   "up_confidence": "high",
+   "up_note": "a mushroom coral lies flat with its mouth to the light: candidate -Y of the orientation renders (the first build stood it on its edge)"
+  },
+  {
+   "id": "goniopora-columna",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Goniopora columna",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Goniopora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc"
+   },
+   "package": "3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411903286-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3c25bdf78-ebfa-43d3-8da7-041d9e69932c",
+    "guid": "http://n2t.net/ark:/65665/3c25bdf78-ebfa-43d3-8da7-041d9e69932c",
+    "title": "Goniopora columna",
+    "usnm_number": "5781",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_5781-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc/USNM_5781-150k-1024-low.glb",
+     "bytes": 1082404,
+     "sha256": "912c223c557501286371bec67d61df5070aa974b01c0b9dda5c8510ef3dc0e25"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": "columnar",
+   "up_confidence": "high",
+   "strip_mount": 1,
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
+  },
+  {
+   "id": "tubipora-musica",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Tubipora musica",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Tubipora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:6efd0a97-ef3c-4903-a48c-acb6055d5130"
+   },
+   "package": "3d_package:6efd0a97-ef3c-4903-a48c-acb6055d5130",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411902268-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/36cbbb20c-2717-4bbc-98cf-1d7e5a0c2dbe",
+    "guid": "http://n2t.net/ark:/65665/36cbbb20c-2717-4bbc-98cf-1d7e5a0c2dbe",
+    "title": "Tubipora musica",
+    "usnm_number": "558",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:6efd0a97-ef3c-4903-a48c-acb6055d5130",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_558-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:6efd0a97-ef3c-4903-a48c-acb6055d5130/USNM_558-150k-1024-low.glb",
+     "bytes": 1374372,
+     "sha256": "4273a42f2cc36256450b8b631f25bf745e1700b0c9397e2ff07a5f62e161e3d7"
+    }
+   ],
+   "up": [
+    -90,
+    0,
+    0
+   ],
+   "growth_form": "pipe",
+   "up_confidence": "medium",
+   "strip_mount": "flat",
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)",
+   "cut_below_frac": 0.2
+  },
+  {
+   "id": "heliopora-coerulea",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Heliopora coerulea",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Heliopora&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:ebea5b5f-5613-4d38-97a2-32e1b8e03ac4"
+   },
+   "package": "3d_package:ebea5b5f-5613-4d38-97a2-32e1b8e03ac4",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Heliopora+coerulea+3d&api_key=DEMO_KEY&rows=10",
+    "checked": "2026-12-08",
+    "passed": false,
+    "pending": "rate limited (HTTP 429, retry-after 17281 s)",
+    "error": "no Open Access record with this 3D package found in the cached searches"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "USNM_1145291-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:ebea5b5f-5613-4d38-97a2-32e1b8e03ac4/USNM_1145291-150k-1024-low.glb"
+    }
+   ],
+   "up": [
+    0,
+    0,
+    0
+   ],
+   "growth_form": null
+  },
+  {
+   "id": "mussa-costata",
+   "kind": "coral",
+   "source": "smithsonian",
+   "scientific_name": "Mussa costata",
+   "urls": {
+    "file_search": "https://3d-api.si.edu/api/v1.0/content/file/search?q=Mussa&file_type=glb",
+    "package": "https://3d-api.si.edu/voyager/3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760"
+   },
+   "package": "3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760",
+   "quality": "Low",
+   "licence": "CC0",
+   "licence_evidence": {
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
+    "checked": "2026-12-08",
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411896732-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3e0c0be23-88a1-44da-aee3-228f837f9241",
+    "guid": "http://n2t.net/ark:/65665/3e0c0be23-88a1-44da-aee3-228f837f9241",
+    "title": "Mussa costata",
+    "usnm_number": "43",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
+   },
+   "files": [
+    {
+     "role": "glb",
+     "name": "Mussa_costata-150k-1024-low.glb",
+     "url": "https://3d-api.si.edu/content/document/3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760/Mussa_costata-150k-1024-low.glb",
+     "bytes": 1209600,
+     "sha256": "67cc5d67e4df1f90e010109f0727808d8be463815d51f438e63fcb7a09ff9e7f"
+    }
+   ],
+   "up": [
+    180,
+    0,
+    0
+   ],
+   "growth_form": "foliose",
+   "up_confidence": "low"
+  }
+ ]
+}

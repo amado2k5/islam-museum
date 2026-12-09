@@ -1,0 +1,123 @@
+name: Upload DIVE's media
+
+# DIVE's media pack (scanned rock and coral, photographed materials, and the picture of the museum's "Dive in"
+# banner) is never in git. This workflow carries it from a draft release of this repository (where the founder's
+# machine put it, out of public view) into an environment's R2 bucket under dive/media/, where DIVE's host serves it
+# at /media/. Manual only, started by the owner, like every deployment here.
+#
+# It uploads only the files named in gaming/art/dive/manifest.json, each checked against the size and SHA-256
+# recorded there; a file already in the bucket is left alone if it is identical and refused if it is not (unless its
+# exact path is named in "replace", after a check has shown the difference is the intended one). It never deletes
+# anything and touches nothing outside dive/.
+#
+# A release has no folders, so each file is attached under a flat name, "/" written as "__"
+# (models/coral/x.glb is models__coral__x.glb); the manifest, which is in git, says where each belongs. To put the
+# pack where this workflow can find it, on the machine that has it (once, and again after the pack changes):
+#   cd gaming && python3 -I art/dive/manifest.py --check && python3 -I art/dive/stage.py <an empty folder>
+#   gh release create dive-media --draft --title "DIVE media (transport only)" --notes "Not a release of anything." <that folder>/*
+# Run it for uat first, look at https://uat-dive.islam.museum, then for production.
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Where it goes: uat first, then production."
+        required: true
+        type: choice
+        options: [uat, production]
+        default: uat
+      action:
+        description: "check: verify the files and say what would be uploaded, writing nothing. upload: put them in the bucket."
+        required: true
+        type: choice
+        options: [check, upload]
+        default: check
+      release_tag:
+        description: "The draft release that holds the files."
+        required: false
+        type: string
+        default: dive-media
+      replace:
+        description: "Exact comma-separated manifest paths an intentional correction may replace, after check (for example front/banner-1600.webp,front/banner-2560.webp when the banner's picture is retaken)."
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  # A draft release can be read only by a token allowed to write contents; this workflow writes nothing to the repository.
+  contents: write
+
+concurrency:
+  group: dive-media-${{ inputs.environment }}
+  cancel-in-progress: false
+
+jobs:
+  media:
+    name: ${{ inputs.action }} media (${{ inputs.environment }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    environment: ${{ inputs.environment }}
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Resolve the environment (and refuse a non-production run aimed at the production bucket)
+        id: env
+        env:
+          ENVIRONMENT: ${{ inputs.environment }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          HAS_R2_KEYS: ${{ secrets.R2_ACCESS_KEY_ID != '' && secrets.R2_SECRET_ACCESS_KEY != '' }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          [ -n "$R2_BUCKET" ] || fail "Environment \"$ENVIRONMENT\" has no variable R2_BUCKET."
+          [ "$HAS_R2_KEYS" = "true" ] || fail "Environment \"$ENVIRONMENT\" has no R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY."
+          if [ "$ENVIRONMENT" = "production" ]; then
+            [ "$R2_BUCKET" = "islam-museum-search" ] || fail "production publishes to islam-museum-search, not \"$R2_BUCKET\"."
+          else
+            [ "$R2_BUCKET" != "islam-museum-search" ] || fail "a $ENVIRONMENT run may not publish to the production bucket."
+          fi
+          echo "bucket=$R2_BUCKET" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Fetch the files from the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^[A-Za-z0-9._-]+$ ]] || { echo "::error::\"$TAG\" is not a release tag."; exit 1; }
+          mkdir -p media-in
+          gh release download "$TAG" --dir media-in --pattern "*.glb" --pattern "*.webp" --pattern "*.json"
+          echo "$(find media-in -type f | wc -l) files, $(du -sh media-in | cut -f1)"
+      - name: ${{ inputs.action == 'upload' && 'Upload the files and read them back' || 'Say what would be uploaded (writes nothing)' }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          ENDPOINT: https://${{ secrets.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          BUCKET: ${{ steps.env.outputs.bucket }}
+          ACTION: ${{ inputs.action }}
+          REPLACE: ${{ inputs.replace }}
+        run: |
+          set -euo pipefail
+          dry=""; [ "$ACTION" = "upload" ] || dry="--dry-run"
+          # shellcheck disable=SC2086
+          node workers/dive/publish.mjs media --bucket "$BUCKET" --endpoint "$ENDPOINT" --dir media-in --manifest gaming/art/dive/manifest.json --replace "$REPLACE" $dry | tee media.log
+          {
+            echo "### DIVE's media: $ACTION (${{ inputs.environment }})"
+            echo
+            echo '```'
+            tail -n 40 media.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

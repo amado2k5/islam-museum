@@ -162,6 +162,14 @@ test("body rewrites translate the listed hosts in addresses, and only in address
   const cspOut = rewriteBodyHosts(csp, map);
   assert.ok(cspOut.includes("img-src 'self' https://uat-games.islam.museum https://upload.wikimedia.org"));
   assert.ok(cspOut.includes("font-src 'self' https://uat-games.islam.museum"));
+  // The landing page's "Dive in" banner names DIVE's production host for its link and its picture (an inline style).
+  const withDive = parseHostRewrites("api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum,dive.islam.museum=uat-dive.islam.museum");
+  const banner = `<a class="dvf-box" href="https://dive.islam.museum/?lang=ar"><span class="dvf-pic" style="background-image:image-set(url(https://dive.islam.museum/media/front/banner-1600.webp) 1x)"></span></a><p>dive.islam.museum</p>`;
+  const bannerOut = rewriteBodyHosts(banner, withDive);
+  assert.ok(bannerOut.includes(`href="https://uat-dive.islam.museum/?lang=ar"`));
+  assert.ok(bannerOut.includes("url(https://uat-dive.islam.museum/media/front/banner-1600.webp)"));
+  assert.ok(bannerOut.includes("<p>dive.islam.museum</p>"));
+  assert.ok(rewriteBodyHosts("img-src 'self' https://games.islam.museum https://dive.islam.museum", withDive).includes("https://uat-games.islam.museum https://uat-dive.islam.museum"));
   // No rewrites configured (production): the text comes back byte for byte.
   assert.equal(rewriteBodyHosts(body, new Map()), body);
   assert.equal(rewriteBodyHosts(body, parseHostRewrites(undefined)), body);

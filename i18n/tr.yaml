@@ -13110,3 +13110,12 @@ numbers:
   method_title: Sayfanın yöntemi
   method_note: 'Her sayı, figure sınıfının sıradan bir müze kaydıdır ve derleme sırasında denetlenir: « tarihi itibarıyla » olmayan değişken sayı denetimden düşer, kaynaksız varyant düşer ve kaynaksız sayı hiç girmez. Aynı satırlar bu sayfayı, süzgeç dizinini ve API çıktısını besler.'
   api: 'Tüm küme şurada:'
+
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "Yeni bir sürükleyici deneyim"
+  title: "Derinlere dalın."
+  lede: "Su yüzeyinin altında bir İslam tarihi dünyasını keşfedin."
+  go: "Dalışa başlayın"
+  note: "Ön izleme: bazı bölümler henüz tamamlanmadı. dive.islam.museum adresinde açılır; Chrome veya Edge gibi WebGPU destekleyen güncel bir masaüstü tarayıcı gerektirir."

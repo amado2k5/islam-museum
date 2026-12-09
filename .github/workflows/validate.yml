@@ -9,6 +9,9 @@ on:
       - "workers/games/**"
       - "docs/gaming/**"
       - ".github/workflows/games-*.yml"
+      # DIVE likewise: its own suite (dive-build.yml), its own Worker and its own deploy (founder, 8 December 2026).
+      - "workers/dive/**"
+      - ".github/workflows/dive-*.yml"
 
 permissions:
   contents: read

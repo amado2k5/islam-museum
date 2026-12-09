@@ -1,0 +1,214 @@
+{
+ "taken": "2026-12-09T08:57:43.069Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  4.1,
+  4,
+  3.4
+ ],
+ "what": "Each animal picture was taken by going to the animal (tools/shot.ts --beside): from a viewpoint near where its kind lives, the camera is set down on the flank of the nearest one, so many metres off, in open water. `animal` is where it was (x, y, z, heading in degrees), `pose` where the camera stood (x, y, z, yaw, pitch).",
+ "note": "Retaken on 9 December 2026 after the turtle, the surgeonfish and the manta were rebuilt and every fish's fins were given their rays in relief (review of 8 December 2026, task 5); the manta and the far turtle are new pictures. The animals move, so each picture is of the nearest animal of its kind at that moment and not of the animal photographed before. pair-31 and pair-32 in ../pairs set the turtle at a metre and the surgeonfish at a metre beside the pictures these replace: the same kind at the same distance, not the same animal or place. Taken on a machine under other load: no frame rate was measured. Judged by the session that built them; no outside reviewer has seen these.",
+ "base_poses": "sohal=20,-4,436,180,-10;parrotfish=20,-4,436,180,-10;butterflyfish=20,-4,436,180,-10;sergeant=20,-4,436,180,-10;anthias=20,-4,436,180,-10;chromis=20,-4,436,180,-10;fusilier=20,-4,436,180,-10;fusilier-school=20,-4,436,180,-10;turtle=49.4,-10.88,284.62,-17.7,-8.2;turtle-near=49.4,-10.88,284.62,-17.7,-8.2;turtle-far=49.4,-10.88,284.62,-17.7,-8.2;manta=20,-8,505,0,-5;manta-near=20,-8,505,0,-5",
+ "beside": "sohal=sohal,1.0;parrotfish=parrot,1.2;butterflyfish=butterfly,0.6;sergeant=sergeant,0.6;anthias=anthias,0.45;chromis=chromis,0.5;fusilier=fusilier,0.9;fusilier-school=fusilier,5;turtle=turtle,2.2;turtle-near=turtle,1.0;turtle-far=turtle,22;manta=manta,7;manta-near=manta,3",
+ "views": {
+  "sohal": {
+   "animal": [
+    17.43,
+    -5.13,
+    426.35,
+    -138
+   ],
+   "pose": [
+    16.69,
+    -5.03,
+    425.68,
+    132,
+    -6
+   ]
+  },
+  "parrotfish": {
+   "animal": [
+    15.44,
+    -6.43,
+    455.47,
+    135
+   ],
+   "pose": [
+    14.64,
+    -6.02,
+    456.27,
+    45,
+    -20
+   ]
+  },
+  "butterflyfish": {
+   "animal": [
+    26.46,
+    -9.31,
+    442.28,
+    -102
+   ],
+   "pose": [
+    26.34,
+    -9.25,
+    441.7,
+    168,
+    -6
+   ]
+  },
+  "sergeant": {
+   "animal": [
+    12.24,
+    -2.04,
+    444.53,
+    2
+   ],
+   "pose": [
+    12.84,
+    -1.98,
+    444.55,
+    -88,
+    -6
+   ]
+  },
+  "anthias": {
+   "animal": [
+    15.91,
+    -5.61,
+    440.29,
+    138
+   ],
+   "pose": [
+    15.58,
+    -5.56,
+    440.59,
+    48,
+    -6
+   ]
+  },
+  "chromis": {
+   "animal": [
+    5.5,
+    -6.18,
+    414.89,
+    -14
+   ],
+   "pose": [
+    5.02,
+    -6.13,
+    415.01,
+    76,
+    -6
+   ]
+  },
+  "fusilier": {
+   "animal": [
+    44.79,
+    -3.25,
+    438.07,
+    -150
+   ],
+   "pose": [
+    44.01,
+    -3.16,
+    437.62,
+    120,
+    -6
+   ]
+  },
+  "fusilier-school": {
+   "animal": [
+    44.79,
+    -3.25,
+    438.07,
+    -150
+   ],
+   "pose": [
+    40.48,
+    -2.73,
+    435.58,
+    120,
+    -6
+   ]
+  },
+  "turtle": {
+   "animal": [
+    9.54,
+    -1.34,
+    393.18,
+    -30
+   ],
+   "pose": [
+    11.43,
+    -1.11,
+    392.09,
+    -120,
+    -6
+   ]
+  },
+  "turtle-near": {
+   "animal": [
+    9.54,
+    -1.34,
+    393.18,
+    -30
+   ],
+   "pose": [
+    10.4,
+    -1.24,
+    392.68,
+    -120,
+    -6
+   ]
+  },
+  "turtle-far": {
+   "animal": [
+    135.63,
+    -6.38,
+    386.39,
+    153
+   ],
+   "pose": [
+    116.14,
+    -4.08,
+    396.32,
+    63,
+    -6
+   ]
+  },
+  "manta": {
+   "animal": [
+    20.87,
+    -12.61,
+    534.6,
+    55
+   ],
+   "pose": [
+    24.86,
+    -11.88,
+    540.3,
+    -35,
+    -6
+   ]
+  },
+  "manta-near": {
+   "animal": [
+    20.87,
+    -12.61,
+    534.6,
+    55
+   ],
+   "pose": [
+    22.58,
+    -12.3,
+    537.04,
+    -35,
+    -6
+   ]
+  }
+ }
+}

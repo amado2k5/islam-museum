@@ -1860,4 +1860,16 @@ sources:
       note: "cite as {cite:quranenc-translations <translation key> v<version>}; trusted by the founder's decision of 2 Dec 2026 (authenticity ledger, T3, pointer/text/facts); verbatim text is confined to the four named translations in site/src/data/quran-translations/; Qur'an text comes only from the frozen Tanzil files and the API's Arabic text field is never a text source; per-aya audio is not taken"
     status: enabled
 
+  woking-islamic-review-archive:
+    name: The Islamic Review archive — Woking Muslim Mission, 1913-1971
+    url: https://www.wokingmuslim.org/work/islamic-review/index.htm
+    licence: "no licence or terms page found (read 8 Dec 2026) — facts-only in the museum's own words; scans and article text never republished"
+    layer: copyrighted-reference
+    method: "parse the public index once, then polite direct PDF downloads of the linked issue and annual-contents files into the harvest workspace only; extract text locally and cite issue plus printed page"
+    limits:
+      pause_seconds: 2
+      robots_txt: "read 8 Dec 2026: /robots.txt returns the site's HTML shell rather than robots directives; no crawl-delay or disallow rule found"
+      note: "cite as {cite:woking-islamic-review-archive 1913-02 p.N}; stop on the first 403 or 429; the journal is a Lahore Ahmadiyya community periodical, so positions are attributed and labelled"
+    status: enabled
+
 workspace: /Volumes/exmicroSD/islam-museum-harvest (symlinked from ~/islam-museum-harvest)

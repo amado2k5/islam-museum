@@ -12011,3 +12011,12 @@ numbers:
   method_title: منهج الصفحة
   method_note: 'كل عدد سجل عادي من صنف figure في المتحف، يُتحقق منه عند البناء: العدد المتغير بلا تاريخ «في تاريخ» يسقط في التحقق، والرواية بلا مصدر تسقط، والعدد بلا مصدر لا يدخل أصلًا. والأسطر نفسها تغذي هذه الصفحة وفهرس الترشيح وتصدير الواجهة البرمجية.'
   api: المجموعة كلها متاحة على
+
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "تجربة غامرة جديدة"
+  title: "غُصْ في الأعماق."
+  lede: "اكتشف عالمًا من التاريخ الإسلامي تحت سطح الماء."
+  go: "ابدأ الغوص"
+  note: "نسخة أولية لم تكتمل أجزاؤها بعد. تُفتح على dive.islam.museum، وتحتاج إلى متصفّح حديث على الحاسوب يدعم WebGPU مثل Chrome أو Edge."
