@@ -362,3 +362,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-97` (4 event pages).** Four more thin cards from their own sides and dates.
 - **9 Dec 2026, packet `deepseek-work-98` (4 event pages).** The Levant, Anatolia, Iraq and Libya.
 - **9 Dec 2026, packet `deepseek-work-99` (4 event pages).** The Malay world, Anatolia-Syria, the Sahel and the Morea.
+- **9 Dec 2026, packet `deepseek-work-100` (4 event pages).** The hundredth packet of this lane; the Red Sea, al-Andalus, the Balearics and Sumatra.
