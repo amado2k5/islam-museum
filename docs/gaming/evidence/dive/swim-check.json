@@ -1,0 +1,276 @@
+{
+ "taken": "2026-12-09T01:20:18.234Z",
+ "what": "The diver kicks forward from each viewpoint for some seconds (tools/shot.ts --swim) in the running page; where the diver came to, and in how many of the steps the mask itself was inside rock, masonry or the body of a coral colony (`entered`: it should be none). The court stands at (0, -10.95, 340): its far wall has its inner face at z = 334.7, its portico at z = 344.4; the passage at (-8.25, -12.4, 464). The last four swims go into the reef's growth: a coral colony is swum over, not through.",
+ "views": {
+  "to-wall": {
+   "from_x_y_z_yaw_pitch": [
+    4.0,
+    -9.6,
+    341.0,
+    0.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,8",
+   "came_to": {
+    "x": 4,
+    "y": -9.6,
+    "z": 335.12,
+    "speed": 0,
+    "floor": -10.950000000000001,
+    "entered": 0
+   }
+  },
+  "to-door": {
+   "from_x_y_z_yaw_pitch": [
+    0.0,
+    -9.9,
+    341.0,
+    0.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": 0,
+    "y": -9.544259433846548,
+    "z": 327.8402695755225,
+    "speed": 2.399997744625167,
+    "floor": -11.3,
+    "entered": 0
+   }
+  },
+  "over-door": {
+   "from_x_y_z_yaw_pitch": [
+    0.0,
+    -7.6,
+    341.0,
+    0.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": 0.0486888604392817,
+    "y": -7.6,
+    "z": 335.09279972349947,
+    "speed": 0.028960716497080374,
+    "floor": -10.950000000000001,
+    "entered": 0
+   }
+  },
+  "to-column": {
+   "from_x_y_z_yaw_pitch": [
+    4.2,
+    -9.6,
+    349.0,
+    0.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": 4.2,
+    "y": -9.6,
+    "z": 344.94,
+    "speed": 0,
+    "floor": -10.950000000000001,
+    "entered": 0
+   }
+  },
+  "to-arcade-head": {
+   "from_x_y_z_yaw_pitch": [
+    3.0,
+    -6.5,
+    349.0,
+    0.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": 3,
+    "y": -6.5,
+    "z": 344.97999999999996,
+    "speed": 0,
+    "floor": -10.950000000000001,
+    "entered": 0
+   }
+  },
+  "to-astro": {
+   "from_x_y_z_yaw_pitch": [
+    -5.0,
+    -9.65,
+    343.0,
+    0.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": -3.984072005581289,
+    "y": -9.65,
+    "z": 335.12,
+    "speed": 0.00043594673673997663,
+    "floor": -10.950000000000001,
+    "entered": 0
+   }
+  },
+  "down-passage": {
+   "from_x_y_z_yaw_pitch": [
+    -7.9,
+    -10.55,
+    452.0,
+    184.0,
+    2.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,9",
+   "came_to": {
+    "x": -9.336935334302535,
+    "y": -9.830656190165389,
+    "z": 472.5491326483369,
+    "speed": 2.399999998814502,
+    "floor": -12.43970008620128,
+    "entered": 0
+   }
+  },
+  "at-span": {
+   "from_x_y_z_yaw_pitch": [
+    -8.2,
+    -8.9,
+    452.0,
+    180.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,8",
+   "came_to": {
+    "x": -8.735449331769097,
+    "y": -9.670932660115007,
+    "z": 466.0027004212905,
+    "speed": 1.6285790724521334,
+    "floor": -12.19708259131948,
+    "entered": 0
+   }
+  },
+  "at-rock": {
+   "from_x_y_z_yaw_pitch": [
+    3.0,
+    -9.5,
+    372.0,
+    180.0,
+    -4.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,10,fast",
+   "came_to": {
+    "x": 0.01741400783391441,
+    "y": -3.4136794275886673,
+    "z": 424.86448122383507,
+    "speed": 5.57642830535624,
+    "floor": -5.81696418751438,
+    "entered": 0
+   }
+  },
+  "into-sand": {
+   "from_x_y_z_yaw_pitch": [
+    3.0,
+    -8.3,
+    362.0,
+    352.0,
+    -70.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": 2.5713119306992613,
+    "y": -10.641302632046418,
+    "z": 360.6721712388633,
+    "speed": 0.017944153763406388,
+    "floor": -11.3,
+    "entered": 0
+   }
+  },
+  "to-basin": {
+   "from_x_y_z_yaw_pitch": [
+    0.0,
+    -10.25,
+    344.0,
+    0.0,
+    0.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,5",
+   "came_to": {
+    "x": 0,
+    "y": -10.4,
+    "z": 340.97294402868806,
+    "speed": 0.05929456677807277,
+    "floor": -10.950000000000001,
+    "entered": 0
+   }
+  },
+  "into-head": {
+   "from_x_y_z_yaw_pitch": [
+    6.0,
+    -8.6,
+    266.0,
+    180.0,
+    -18.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": 6.718754497617111,
+    "y": -9.726280690987299,
+    "z": 276.4044057430999,
+    "speed": 1.8433725030729564,
+    "floor": -11.757532111599861,
+    "entered": 0
+   }
+  },
+  "into-thicket": {
+   "from_x_y_z_yaw_pitch": [
+    7.9,
+    -9.2,
+    269.5,
+    200.0,
+    -16.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,6",
+   "came_to": {
+    "x": 4.117166588269084,
+    "y": -10.929787084825879,
+    "z": 280.7220010304764,
+    "speed": 2.3062002108363773,
+    "floor": -11.47978708482588,
+    "entered": 0
+   }
+  },
+  "over-crest": {
+   "from_x_y_z_yaw_pitch": [
+    20.0,
+    -4.4,
+    436.0,
+    180.0,
+    -6.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,9",
+   "came_to": {
+    "x": 19.971485401831362,
+    "y": -5.461479548865587,
+    "z": 455.9497541266308,
+    "speed": 2.3903819871535505,
+    "floor": -6.837743668063455,
+    "entered": 0
+   }
+  },
+  "along-crest": {
+   "from_x_y_z_yaw_pitch": [
+    10.0,
+    -4.6,
+    430.0,
+    90.0,
+    -4.0
+   ],
+   "kick_forward_sideways_up_seconds": "1,0,0,10,fast",
+   "came_to": {
+    "x": 69.1434701299878,
+    "y": -4.516601758191299,
+    "z": 429.8422540560883,
+    "speed": 6.497965055044362,
+    "floor": -5.968778340766132,
+    "entered": 0
+   }
+  }
+ }
+}

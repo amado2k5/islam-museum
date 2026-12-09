@@ -1,0 +1,174 @@
+{
+ "taken": "2026-12-09T01:11:40.743Z",
+ "size": [
+  1920,
+  1080
+ ],
+ "tier": "ultra",
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [
+   1920,
+   1080
+  ],
+  "css": [
+   1920,
+   1080
+  ],
+  "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "views": {
+  "slice-arrival": {
+   "pose": {
+    "x": 3,
+    "y": -8.3,
+    "z": 362,
+    "yaw": 6.14355896702004,
+    "pitch": -0.017453292519943295
+   },
+   "framesPerSecond": 69.8,
+   "triangles": 18230140,
+   "drawCalls": 209,
+   "exposure": 1.042
+  },
+  "slice-court": {
+   "pose": {
+    "x": 2.5,
+    "y": -8.4,
+    "z": 351.5,
+    "yaw": 6.178465552059927,
+    "pitch": -0.03490658503988659
+   },
+   "framesPerSecond": 59.7,
+   "triangles": 17172828,
+   "drawCalls": 181,
+   "exposure": 1.035
+  },
+  "astro-close": {
+   "pose": {
+    "x": -4.34,
+    "y": -9.55,
+    "z": 339.28,
+    "yaw": 5.639158813193679,
+    "pitch": -0.08726646259971647
+   },
+   "framesPerSecond": 59.7,
+   "triangles": 16587269,
+   "drawCalls": 181,
+   "exposure": 0.989
+  },
+  "slice-head": {
+   "pose": {
+    "x": 6,
+    "y": -8.2,
+    "z": 268.5,
+    "yaw": 3.141592653589793,
+    "pitch": -0.3839724354387525
+   },
+   "framesPerSecond": 60,
+   "triangles": 15454553,
+   "drawCalls": 218,
+   "exposure": 1.106
+  },
+  "head-mid": {
+   "pose": {
+    "x": 6,
+    "y": -8.6,
+    "z": 270,
+    "yaw": 3.141592653589793,
+    "pitch": -0.4188790204786391
+   },
+   "framesPerSecond": 59.6,
+   "triangles": 15609637,
+   "drawCalls": 224,
+   "exposure": 1.071
+  },
+  "coral-arm-a": {
+   "pose": {
+    "x": 6,
+    "y": -10.2,
+    "z": 273.2,
+    "yaw": 3.141592653589793,
+    "pitch": -0.5585053606381855
+   },
+   "framesPerSecond": 62.7,
+   "triangles": 17327753,
+   "drawCalls": 246,
+   "exposure": 0.954
+  },
+  "coral-arm-b": {
+   "pose": {
+    "x": 7.2,
+    "y": -10,
+    "z": 272.6,
+    "yaw": 3.490658503988659,
+    "pitch": -0.5235987755982988
+   },
+   "framesPerSecond": 48.4,
+   "triangles": 17438297,
+   "drawCalls": 255,
+   "exposure": 1.023
+  },
+  "forereef": {
+   "pose": {
+    "x": 20,
+    "y": -4.6,
+    "z": 446,
+    "yaw": 3.141592653589793,
+    "pitch": -0.3490658503988659
+   },
+   "framesPerSecond": 58.3,
+   "triangles": 18642465,
+   "drawCalls": 177,
+   "exposure": 0.877
+  },
+  "passage-in": {
+   "pose": {
+    "x": -8.4,
+    "y": -10.9,
+    "z": 461.5,
+    "yaw": 3.01941960595019,
+    "pitch": 0.17453292519943295
+   },
+   "framesPerSecond": 52.1,
+   "triangles": 18161040,
+   "drawCalls": 155,
+   "exposure": 0.995
+  },
+  "wall-close": {
+   "pose": {
+    "x": 6,
+    "y": -22.5,
+    "z": 541,
+    "yaw": 0.3490658503988659,
+    "pitch": -0.10471975511965978
+   },
+   "framesPerSecond": 54.6,
+   "triangles": 21573827,
+   "drawCalls": 197,
+   "exposure": 1.404
+  },
+  "slice-up-sun": {
+   "pose": {
+    "x": 0,
+    "y": -8,
+    "z": 352,
+    "yaw": 2.4085543677521746,
+    "pitch": 0.7853981633974483
+   },
+   "framesPerSecond": 73.6,
+   "triangles": 17338257,
+   "drawCalls": 176,
+   "exposure": 1.045
+  }
+ },
+ "errors": []
+}

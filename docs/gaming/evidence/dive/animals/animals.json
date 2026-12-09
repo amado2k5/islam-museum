@@ -1,0 +1,143 @@
+{
+ "taken": "2026-12-09T01:23:19.447Z",
+ "what": "Each animal picture was taken by going to the animal (tools/shot.ts --beside): from a viewpoint near where its kind lives, the camera is set down on the flank of the nearest one, so many metres off, in open water. `animal` is where it was (x, y, z, heading in degrees), `pose` where the camera stood (x, y, z, yaw, pitch).",
+ "base_poses": "sohal=20,-4,436,180,-10;parrotfish=20,-4,436,180,-10;butterflyfish=20,-4,436,180,-10;sergeant=20,-4,436,180,-10;anthias=20,-4,436,180,-10;chromis=20,-4,436,180,-10;fusilier=20,-4,436,180,-10;fusilier-school=20,-4,436,180,-10;turtle=49.4,-10.88,284.62,-17.7,-8.2;turtle-near=49.4,-10.88,284.62,-17.7,-8.2",
+ "beside": "sohal=sohal,1.0;parrotfish=parrot,1.2;butterflyfish=butterfly,0.6;sergeant=sergeant,0.6;anthias=anthias,0.45;chromis=chromis,0.5;fusilier=fusilier,0.9;fusilier-school=fusilier,5;turtle=turtle,2.2;turtle-near=turtle,1.0",
+ "views": {
+  "sohal": {
+   "animal": [
+    17.43,
+    -4.71,
+    426.35,
+    -138
+   ],
+   "pose": [
+    16.69,
+    -4.61,
+    425.68,
+    132,
+    -6
+   ]
+  },
+  "parrotfish": {
+   "animal": [
+    17.01,
+    -4.98,
+    446.34,
+    91
+   ],
+   "pose": [
+    16.99,
+    -4.85,
+    447.53,
+    1,
+    -6
+   ]
+  },
+  "butterflyfish": {
+   "animal": [
+    24.92,
+    -6.18,
+    433.82,
+    -65
+   ],
+   "pose": [
+    25.12,
+    -5.81,
+    433.39,
+    -155,
+    -38
+   ]
+  },
+  "sergeant": {
+   "animal": [
+    15.08,
+    -2.05,
+    442.95,
+    128
+   ],
+   "pose": [
+    14.71,
+    -1.99,
+    443.42,
+    38,
+    -6
+   ]
+  },
+  "anthias": {
+   "animal": [
+    24.28,
+    -5.22,
+    435.14,
+    -118
+   ],
+   "pose": [
+    24.07,
+    -5.17,
+    434.74,
+    152,
+    -6
+   ]
+  },
+  "fusilier": {
+   "animal": [
+    32.4,
+    -3.74,
+    438.73,
+    -84
+   ],
+   "pose": [
+    32.49,
+    -3.65,
+    437.84,
+    -174,
+    -6
+   ]
+  },
+  "fusilier-school": {
+   "animal": [
+    29.79,
+    -4.34,
+    439.52,
+    -71
+   ],
+   "pose": [
+    31.41,
+    -3.82,
+    434.82,
+    -161,
+    -6
+   ]
+  },
+  "turtle": {
+   "animal": [
+    -60.93,
+    -2.21,
+    311.62,
+    18
+   ],
+   "pose": [
+    -58.85,
+    -1.98,
+    312.3,
+    -72,
+    -6
+   ]
+  },
+  "turtle-near": {
+   "animal": [
+    -60.69,
+    -3.5,
+    310.45,
+    32
+   ],
+   "pose": [
+    -59.85,
+    -3.4,
+    310.98,
+    -58,
+    -6
+   ]
+  }
+ }
+}

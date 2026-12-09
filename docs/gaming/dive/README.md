@@ -33,7 +33,7 @@ All commands from `gaming/`.
 |---|---|
 | Compile the world from the museum's graph (output git-ignored, `games/dive/data/generated/`) | `npm run dive:compile -- --cache <a cache folder>` |
 | Types | `npx tsc -p tsconfig.json --noEmit` |
-| DIVE's tests (47 on 8 December 2026: data, life, court, reef) | `npx vitest run games/dive` |
+| DIVE's tests (73 on 8 December 2026: data, life, court, reef, diver) | `npx vitest run games/dive` |
 | The whole games suite | `npm test` |
 | The strings in seven languages | `npm run strings` |
 | Pictures of the running page | `npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high\|ultra\|balanced\|mobile] [--w px] [--h px] [--pose "name=x,y,z,yawDeg,pitchDeg;..."] [--seq N:ms] [--fps] [--hud] [--query "..."]` |
@@ -49,7 +49,7 @@ The slice is the reef sector due south of the summit (+Z). Depths are metres bel
 
 | Place | Where | What is there |
 |---|---|---|
-| Lagoon floor and sea-grass meadow | z 260 to 330, about 10 m deep | photographed sand with ripples, shell skirt, sea grass in beds, six patch reefs crowned with scanned rock |
+| Lagoon floor and sea-grass meadow | z 260 to 330, about 10 m deep | photographed sand with ripples, shell skirt, sea grass in beds, patch reefs sown in fields and crowned with scanned rock, six heads of reef grown up beside the court |
 | **The court** (the landmark) | centre (0, −10.95, 340), turned to face north | a ruined Nasrid court after the Alhambra: four-bay arcade with muqarnas cornice, zellij dado, paving, fallen blocks, grown over |
 | **The astrolabe** (the artifact) | in the court, on its stand | a planispheric astrolabe laid out by true stereographic projection for the latitude of Granada; it opens into mater, plates, rete and rule as the diver comes close. No writing is cut on it |
 | Reef flat and crest | z 300 to 430 | coral in zones by depth and exposure |
@@ -60,19 +60,21 @@ What the directive asked of the slice, and where each stands (8 December 2026, t
 
 | Asked | State |
 |---|---|
-| Surface from below, sunlight in the water | Built: a spectral sea, Snell's window, shafts read from the same focused light as the floor's caustics. The bright sky seen through the surface breaks into blocky patches at some angles |
+| Surface from below, sunlight in the water | Built: a spectral sea, Snell's window with an edge as wide as the ripples a pixel cannot show, shafts read from the same focused light as the floor's caustics |
 | Geology | Built: lagoon, patch reefs, crest, spur and groove, wall; scanned rock; a swim-through. No cavern, no overhanging ledge on the wall |
 | Coral ecosystem | Built: 26 scanned coral skeletons (Smithsonian Open Access, CC0) in use, with grown tables, fans, whips, soft corals and sponges, placed by depth and exposure. Weak: the grown shapes beside the scans, repetition of single specimens in clusters |
-| Marine life | First pass integrated (reef fish in communities, a turtle, a manta, jellies); a second pass on anatomy at close range was in progress when this was written |
+| Marine life | Two passes: reef fish in communities (sea goldies, chromis, sergeants, butterflyfish, parrotfish, surgeonfish, fusilier schools), a turtle, a manta, jellies; no pause when the diver arrives somewhere. Weak at a metre: the turtle's flippers, scales in regular rows, flat pectoral fins. The humphead wrasse is held back from the sea (`HUMPHEAD_READY` in `life.ts`) until its body is right |
 | Motion | Sway of soft growth and grass, schools, drifting specks, the surface and its light |
 | Materials | Photographed ground and stone (Poly Haven, CC0), scanned rock and coral; sponge crust with relief |
 | Optics | Spectral absorption and scattering, the eye's exposure and white balance by depth, caustics with slight colour fringes, a lamp that restores colour |
-| Landmark | The court. Weak: the muqarnas cornice reads as a regular honeycomb; rubble blocks are boxy |
-| Artifact | The astrolabe. Weak: brass rather flat in colour |
+| Landmark | The court. The cornice is rebuilt as rows of pointed niches with drops; the marble is pitted, filmed and crusted. Weak: the stone is evenly pale; rubble blocks are boxy; the arcade is a thin wall standing alone |
+| Artifact | The astrolabe, with a tarnish film on the brass. Weak: the metal is still one even colour; it is a metre across, and nothing says it is a monument and not an instrument |
 | Knowledge connections | Four places in the court open a card from the museum's own records (building/alhambra, concept/islamic-geometric-patterns, invention/muqarnas, invention/ibn-al-saffar-astrolabe-manual), in seven languages, with sources, related records, a link to the museum page, and a plain line saying what is DIVE's own making |
 | Sound | Made in the page (no audio file): rumble, surge, surface wash, the diver's breath, reef crackle placed at the nearest coral heads. Measured by `tools/hear.ts`; **not judged by ear** |
 
-Not built at all yet: the four diver characters, swimming physics and collision, click-to-swim, labels, the inspector and evidence panel, search, settings, the full accessibility pass, registration in the games' build, the release path, the landing-page box.
+Built since the first version of this record: the diver moves as a body in water (inertia, glide) and the seabed, the reef's rocks, the court's masonry, the passage's spans and every coral colony from 0.3 m up are solid (`src/ui/diver.ts`, `src/view/reef/thicket.ts`; tried in the running page, `docs/gaming/evidence/dive/swim-check.json`). A rock or a wall stops the diver; a coral colony is swum over (a diver pressing into one is carried up its side), because a reef top that stopped a swimmer at every coral would be a maze. The fallen column and the loose rubble are not yet solid.
+
+Not built at all yet: the four diver characters, click-to-swim, labels, the inspector and evidence panel, search, settings, the full accessibility pass, registration in the games' build, the release path, the landing-page box.
 
 ## 5. Where the code is (`gaming/games/dive/`)
 
@@ -80,13 +82,13 @@ Not built at all yet: the four diver characters, swimming physics and collision,
 - `src/view/stage.ts`: renderer, lights, exposure and white balance, the diver's lamp, the composed picture (shafts, bloom, waterline).
 - `src/view/{optics,sea,waves,surface}.ts`: the water's optics, the wave cascade, caustics, the surface and backdrop.
 - `src/view/{floor,surfaces,media,motes}.ts`: the photographed ground, shared material rules, the media pack loader, what hangs in the water.
-- `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`.
+- `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`, `thicket.ts` (the bodies of the coral colonies, for the diver).
 - `src/view/court/`: `court.ts`, `patterns.ts`, `astrolabe.ts`.
 - `src/view/life/`: fish, schools, turtle, manta, jellies and their behaviour.
-- `src/ui/`: `plaques.ts` (the cards), `sound.ts`, `dive.css`.
+- `src/ui/`: `diver.ts` (how the diver moves and what is solid to them), `plaques.ts` (the cards), `sound.ts`, `dive.css`.
 - `i18n/`: seven tables. They are drafted by an AI agent and say so in `_meta`.
-- `test/`: `data`, `life`, `court`, `reef`.
-- `tools/`: `compile.ts`, `shot.ts`, `hear.ts`.
+- `test/`: `data`, `life`, `court`, `reef`, `diver`.
+- `tools/`: `compile.ts`, `shot.ts` (pictures, sequences, frame rates, `--swim` to have the diver kick from a viewpoint, `--beside` to go to an animal), `hear.ts`.
 
 ## 6. The media pack
 
@@ -102,11 +104,13 @@ Made by the scripts in `gaming/art/dive/` (its `README.md` has the method, the l
 
 `docs/gaming/evidence/dive/` holds the pictures of the running page and `docs/gaming/dive/visual-comparison-2026-12-08.md` reads them: the baseline of 8 December 2026 beside the slice from matching subjects, the three-distance sets, the measurements and the remaining weaknesses.
 
+Pictures of animals are taken by going to the animal, not to a place: `shot.ts --pose "sohal=20,-4,436,180,-10" --beside "sohal=sohal,1.0"` goes to that viewpoint (so that the animals of the place are made), then sets the camera down a metre off the flank of the nearest surgeonfish, in open water, looking at it. The kinds are the names in `info().life.species` (anthias, chromis, fusilier, sergeant, butterfly, sohal, parrot, napoleon) and `turtle`, `manta`, `jelly`. A viewpoint where an animal once was is worthless: the animals move, and the reef is planted afresh whenever the set of models changes. `animals/animals.json` beside the pictures has the poses used. `swim-check.json` records the diver kicking at the court's wall, doorway, columns and astrolabe, through the passage, into the sand and into the reef's growth, with the count of steps in which the mask was inside anything solid (none).
+
 ## 8. What is owed, in order
 
-1. The findings of the independent review (in the comparison document), then the weak points of section 4.
+1. The sixteen points of `visual-comparison-2026-12-08.md` section 9, in that order: scanned rock at arm's length first, then the grown corals, the capitals, the cornice's tiers, the plaster's motif from documented Nasrid forms, the astrolabe's metal and rete.
 2. *Heliopora coerulea* when the request limit lifts: `fetch.py --record`, choose its orientation from the preview renders, `build_models.py --only heliopora-coerulea`, add it to `SCANS` in `corals.ts`, `manifest.py`.
-3. Collision with rock, the court (`Court.solids()` exists) and the spans; swimming physics; the four modest divers.
+3. The four modest divers; the fallen column and loose rubble made solid; a viewpoint set down by coordinates kept out of rock; the pauses of 90 to 230 ms while reef cells are built during a swim.
 4. The standard of the slice carried to the other six sectors (their landmarks are still the first blockouts).
 5. Labels, inspector and evidence panel, search, settings, accessibility pass.
 6. Registration with status `prototype`, the release path, the games' gates, the `CANARY.md` entry, the pull request.

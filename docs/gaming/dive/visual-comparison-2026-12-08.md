@@ -1,0 +1,163 @@
+# DIVE: the baseline beside the vertical slice (8 December 2026)
+
+This reads the pictures in [`docs/gaming/evidence/dive/`](../evidence/dive/). Every picture there was taken from the running page by `gaming/games/dive/tools/shot.ts`, on the local host, with the media pack in place. Nothing in them is painted, composed or retouched; the before/after sheets only set two such pictures side by side with a label under each. The judgements below are the building session's own and one independent reviewer's (section 8). They are not the founder's, and no picture here has his approval.
+
+## 1. How the pictures were taken
+
+| | |
+|---|---|
+| Date | 8 December 2026 (evening, Cairo time; the tool's own stamps are in UTC) |
+| Code | branch `gaming/dive-claude-fable-5-2`, the commit that carries this file |
+| Browser and machine | Chrome with WebGPU on a MacBook; the adapter the browser reports is Apple, Metal 3, not a fallback adapter (`report-high.json`, `report-ultra.json`) |
+| Sizes | 1920×1080 at device pixel ratio 1 for `high/` and `ultra/`; 1280×720 for `baseline/`, `animals/` and the moving pictures in `motion/` (960×540 after assembly) |
+| Tiers | `high/` is the tier a capable laptop gets; `ultra/` is the highest the page offers, taken separately |
+| Time of the sea | frozen at 12 seconds for the stills, so that a view can be taken again and compared; running for the moving pictures and the frame rates |
+| Same world each time | two runs of four views were compared pixel by pixel after the model order was fixed (section 7): no pixel differed by more than 24 in 255 |
+
+The baseline (`baseline/`) is the state the founder called "early blockout and diagnostic quality", kept as it was photographed on 8 December 2026 before the correction began. The seabed was reshaped for the slice, so the baseline's own viewpoints now lie under the ground; the pairs are therefore matched **by subject**, not by coordinates.
+
+## 2. Before and after, by subject
+
+Each pair is one sheet in `pairs/`: baseline left, slice right.
+
+### 2.1 The reef and the first sight of the landmark (`pair-01-reef-and-landmark`)
+
+| | Baseline (`rosette-reef`) | Slice (`slice-arrival`, tier high) |
+|---|---|---|
+| Geometry | a ring of the same branching shape on the same dome, joined by straight beams of light into a star | a ruined court in the middle distance, reef heads to either side, sea grass in the foreground, the surface overhead |
+| Material | flat tints | photographed sand with ripples, scanned rock, carved plaster and tile |
+| Terrain | one flat floor | a terrace that falls away to the court and rises again to the crest behind it |
+| Marine life | none | present in the slice, but this view at this moment shows only a few small fish far off |
+| Density | eight objects on a plate | dense at the edges of the frame, open sand between |
+| Lighting | even | sun shafts, caustics on the sand, shadow under the arcade |
+| Colour | one blue | blue-green water, warm sand, pale stone, green grass |
+| Atmosphere | fog hides everything past 30 m | the court reads at about 22 m and the reef beyond it fades by absorption and scattering |
+| Architecture | none | the arcade with its cornice, the low walls, the platform |
+| Remaining weaknesses | | the arcade is a thin wall standing alone and reads a little like a stage flat; the stone is pale and even from here; the sand between the viewer and the court is bare; no animal of any size is in the frame |
+
+### 2.2 Coral at close range (`pair-02-coral-close`)
+
+| | Baseline (`close-coral`) | Slice (`coral-arm-a`, tier ultra) |
+|---|---|---|
+| Geometry | capsules with ring bands on a smooth dome, a glowing ball for a record | scanned coral skeletons of different families (a brain coral, foliose plates, a fan, a cluster) on scanned rock |
+| Material | flat tints with a banding line | the scans' own surface, coloured by DIVE as living tissue; rock from photogrammetry with sponge crust |
+| Marine life | none | a red sea fan; small fish elsewhere on the head |
+| Density | one object | a dozen colonies in the frame |
+| Lighting and colour | blue only | sunlit rock in warm greys and ochres, coral in green, violet and red |
+| Remaining weaknesses | | a faceted olive lump in the top left corner is a coarse model seen too near; the violet cluster reads as beads; the rock's photograph goes soft at arm's length; the fan is thin and flat |
+
+### 2.3 The reef itself (`pair-03-reef-garden`)
+
+| | Baseline (`garden-reef`) | Slice (`slice-crest`, tier high) |
+|---|---|---|
+| Geometry | lanterns on fans, set out on a flat floor | a spur and a groove of the fore-reef, rock from scans, coral of many forms on the spurs |
+| Terrain | flat | spurs 3 to 5 m apart with sand in the grooves; the ground is the subject |
+| Marine life | none | reef fish over the spurs |
+| Density | a field of the same marker | uneven, as a reef is: crowded on the left spur, thinner on the right |
+| Lighting | even | caustics running over rock and down the groove |
+| Remaining weaknesses | | on the steep groove walls the caustics stretch into streaks; the walls themselves are long even slabs; the right spur is thinly grown; the far reef is a low uniform band |
+
+### 2.4 and 2.5 The astrolabe (`pair-04-astrolabe`, `pair-05-astrolabe-close`)
+
+| | Baseline (`great-astrolabe`, `close-astrolabe`) | Slice (`astro-mid`, `astro-close`, tier high) |
+|---|---|---|
+| Geometry | a disc of glowing tubes many metres wide on a stepped plinth, stars as lit cones | a planispheric astrolabe with throne, mater, plate, rete and rule, laid out by true stereographic projection for the latitude of Granada, on a fluted marble stand |
+| Material | emissive lines | brass with a tarnish film and verdigris in the cut lines; marble with pits, film and crust |
+| Architecture | none: the instrument stood in open blue | it stands in the court, against the tile dado |
+| Lighting | self-lit | lit by the sun through the water; caustics cross the paving and the stand |
+| Remaining weaknesses | | the brass is one even yellow-olive and at some angles reads as tinted glass rather than old metal; the rule is a plain flat bar; the instrument is about a metre across, far larger than any astrolabe that was made (it is a monument, and nothing in the scene says so); no maker's marks or scales of degrees are cut on the rim, by decision (no writing is invented) |
+
+### 2.6 An arcade (`pair-06-arcade`)
+
+The baseline view is of the Andalus gardens' first blockout, which the slice does not replace; the pair shows what "an arcade" meant then and means now.
+
+| | Baseline (`close-arcade`) | Slice (`slice-court`, tier high) |
+|---|---|---|
+| Geometry | a wall of horizontal bands | four bays of lobed arches on marble columns with carved capitals, pierced sebka plaster above, a muqarnas cornice of pointed niches, a tile dado, patterned paving, a star basin |
+| Material | one tint | carved plaster with traces of paint, glazed tile, marble, terracotta paving |
+| Lighting | one patch of caustic | caustics over the whole floor, shadow under the arches |
+| Architecture | none that can be named | one tradition throughout (Nasrid Granada, after the Alhambra); no inscription bands, by decision |
+| Remaining weaknesses | | everything is evenly clean and pale; the capitals are soft shapes under plain blocks; the paving has sand in drifts but almost no growth; the arcade wall is thin; there is little fallen masonry for a building this broken |
+
+## 3. The three distances
+
+The founder's test: a thing that only looks right from far away is not finished.
+
+| Subject | Distant | Medium | Close |
+|---|---|---|---|
+| The court | `high/slice-arrival`: reads as a ruin in a reef; pale and regular | `high/slice-court`, `high/slice-capital`: arches, plaster net, capitals and paving hold | `high/dado-arm`, `high/cornice-near`, `high/col-arm`: the tile holds at arm's length (sharp, glazed, with chips); the cornice holds as niches with paint traces; the marble shows pits, a film and a dull crust with a ragged fringe, and still reads as clean stone from two metres |
+| The astrolabe | `high/astro-mid` | `high/astro-close`: the parts read | `high/astro-arm`: the engraved net of the plate holds; the metal between the lines is featureless |
+| Coral | `high/slice-crest`: a reef | `high/slice-head`, `ultra/head-mid`: a head with many forms | `ultra/coral-arm-a`, `ultra/coral-arm-b`: the scans hold; grown shapes beside them (flat fans, bead clusters) do not |
+| The passage | `high/arch-far` | `high/passage-mouth`, `high/passage-in`: reads as broken reef rock over a groove | `high/arch-skin`: crust, pits and knobs hold at a metre; the photograph of the rock goes soft nearer than that |
+| The wall | `high/slice-wall`: at 29 m without the lamp it is a dim blue mass with little to read | | `high/wall-close`: under the lamp the colour returns and the rock and a plate coral read |
+
+## 4. The highest tier, taken separately
+
+`ultra/` holds eleven views at the highest tier. Beside `high/` the difference is in the fineness of shadow edges, the count of specks in the water and the distance to which fine models are kept; no view changes character. A weakness on one tier is a weakness on the other.
+
+## 5. Motion
+
+`motion/` holds moving pictures (animated WebP: nine frames a quarter of a second apart for the four views of the place, seven for the animals) taken from the running page with the sea's clock running: `slice-arrival`, `slice-court`, `slice-crest`, `slice-up-sun`, and `sohal`, `parrotfish`, `butterflyfish`, `sergeant`, `anthias`, `fusilier`, `fusilier-school`, `turtle`, `turtle-near`. Between consecutive frames 16 to 63 per cent of the pixels change by more than 12 in 255 (`motion/motion.json` has each figure; a single fish against still coral moves least). Two seconds of each is enough to see that the light, the grass and the animals move; it is not enough to judge behaviour, and nobody has yet watched a long swim through for that.
+
+## 6. Measurements
+
+Frames per second are the page's own count of frames drawn in two seconds of running, in a visible Chrome window at 1920×1080; triangles and draw calls are the renderer's own count for a frame.
+
+| Tier | Views | Frames per second | Triangles (millions) | Draw calls |
+|---|---|---|---|---|
+| high | 24 | 68.9 to 77.6 | 12.6 to 20.5 | 146 to 238 |
+| ultra | 11 | 48.4 to 73.6 | 15.5 to 21.6 | 155 to 255 |
+| baseline (1280×720) | 6 | not measured at the time | 1.6 to 2.6 | 52 to 65 |
+
+The three slowest views on the highest tier are the ones with the eye nearest dense coral (`coral-arm-b` 48.4, `passage-in` 52.1, `wall-close` 54.6). An earlier run of the same tier the same evening, before the last fixes, gave 66.5 to 74.6 over twelve views; the difference has not been looked into (the machine had been drawing for some minutes by then), so the lower figures are the ones to go by. These are one machine's figures. Nothing has been measured on a phone, on Windows, on an integrated graphics chip or in Safari or Firefox. The animal worker measured two pauses of about 90 and 230 ms while swimming at 3 m/s which remain with the animals switched off; they come from building reef cells as the diver moves and are not yet fixed.
+
+The world is solid to the diver: `swim-check.json` records the diver kicking forward from fifteen places in the running page, and for each in how many steps the mask itself was inside rock, masonry or the body of a coral colony: none, in all fifteen. The diver stops with the mask 0.42 m from the court's wall, passes its doorway, stops under the head of the door and at the arcade above the columns, slides round the astrolabe, goes through the passage and under its span, and is held 0.55 m off the sand. Coral colonies from 0.3 m up have bodies too (about 53,000 of them stand within reach on the crest); a colony is swum over, not through: a diver pressing into one is carried up its side. Smaller growth is still brushed through, and a sea fan is thinner than its body.
+
+## 7. Technical acceptance and creative acceptance
+
+Kept apart, as the directive asks.
+
+**Technical (checked by tool):** type check clean; 73 tests of DIVE pass (world data, the animals' rules, the court's projection and records, the passage, the diver's movement and the bodies of the corals); no error or warning in the page's console in any evidence run; the same world on every run (a fault found while taking these pictures: the coral models were planted in the order their files arrived, so two runs could differ; they are now ordered by name); frame rates as above; nothing deployed and nothing uploaded.
+
+**Creative (judged by eye, and not accepted by the founder):** the slice is a different kind of thing from the baseline: a place with ground, growth, light and a building, where the baseline was objects on a plate. It is not yet at the standard the directive names. What stands between it and that standard is listed in section 9.
+
+## 8. Independent review
+
+A separate agent (Claude Sonnet) that did not build DIVE read the first evidence set (41 pictures on two tiers, the animal pictures and the six pairs), with the founder's standard in his own words and an instruction to find what is still wrong, give no scores and guess at no causes. It cropped details for a closer look and returned a report of ten ranked deficiencies, a reading of each subject at three distances, the repetition it could point to, the likely rendering faults and a sentence on each pair. On every pair it found the improvement real.
+
+Two things about that review, said plainly:
+
+- **Its reading of five animals is void, by the session's error, not its own.** The pictures given to the reviewer as butterflyfish, sergeant, anthias, surgeonfish and parrotfish were taken from viewpoints where those animals had been earlier: the animals had moved on (the reef had been planted afresh when the model order was fixed) and were not in the frame. The reviewer said so ("I found none"). The picture tool now goes to the animal itself (`--beside`: the camera is set down on the flank of the nearest one of a kind, in open water), and every picture in `animals/` was taken again that way; `animals/animals.json` records where each animal was and where the camera stood. The damselfish (chromis) is left out: at half a metre it could not be found in its own picture. No independent eye has yet judged these animals at close range; the session's own judgement of them is in section 9.
+- **It was shown one picture the session had already set aside** (the first fore-reef view, with the eye inside a coral colony). The fault it shows is real and heads the list below.
+
+Six of its findings were acted on the same evening, and the evidence set was then taken again from the corrected code, so the pictures in `high/`, `ultra/`, `animals/` and `motion/` show the state after these fixes:
+
+| Finding | What was done |
+|---|---|
+| The cornice read as rows of bulging scales, not as niches | the hollows are shaded as hollows; in the retaken views they read as cut into the wall |
+| The astrolabe's engraving read as pale ink on glass | the cut lines are an old green-black, darker than the metal |
+| The growth on the marble was a bright patch with a drawn edge, like a sticker | the crust is a dull grey rose in the stone's own tone with a ragged fringe |
+| Rainbow fringes on bright caustics | the fringes are slight |
+| (the session's own, same evening) fallen blocks were boxes; sea-grass blades were bright flat ribbons | chipped blocks with broken corners; straps of deep green with veins and brown tips |
+| The eye could swim inside a coral, where a scan is hollow shards (the first point of its list) | every colony from 0.3 m up has a body the diver is carried over; checked by fifteen swims in the running page (section 6). The stills were taken before this change; it alters nothing that is drawn |
+
+## 9. What is still wrong, most damaging first
+
+**R** marks what the reviewer raised, **S** what the session did, **R+S** both. Nothing in this list is fixed, except the part of point 1 that says so.
+
+1. **R+S. The eye could go inside the reef's growth: mended for the swimming diver, open at the edges.** Colonies from 0.3 m up now have bodies (see above). What remains: growth under 0.3 m is brushed through; a wide sea fan is thinner than its body, so the eye can pass through its edge; the fallen column and the loose rubble are not solid; and a viewpoint that is set down by coordinates (a teleport, a saved place, a test) can still be set inside a rock or a colony, where the picture is shards.
+2. **R+S. Scanned rock does not hold at arm's length.** The photograph on it goes soft and streaks across flat facets, and the blotches of colour on a boulder have nothing to do with its form: no crust following the hollows, no turf on the lit faces, no sediment in the pockets.
+3. **R+S. The corals DIVE grows by rule do not stand beside the scans.** The table coral is a flat shape with a smooth dark underside; sea fans are hairlines without flesh; a cluster reads as beads on a stalk; leaf-like plates are flat triangles; staghorn tips end in smooth grey cones where a living tip is pale and ringed with small cups. One foliose scan is repeated in near-identical clusters on a head.
+4. **R. The capitals are not Nasrid capitals.** Under two plain square slabs the capital is a soft wavy mass: no crisp ring of leaves, no carved cube, no decorated collar. The shafts are thin for the arcade they carry.
+5. **R. The cornice is niches now, but not yet muqarnas.** Its rows barely oversail one another and every cell is the same; real muqarnas steps outward tier over tier with facets between the niches.
+6. **R. The carved plaster is a flat picture with a faint relief**, and the motif at each knot of the net is DIVE's own simplification, not a form copied from documented Nasrid plaster. It is ornament and not writing, but it has to be redrawn from the real vocabulary before it can be called Nasrid. The traces of paint in it read as blotches.
+7. **R+S. The astrolabe is not yet old metal or a readable instrument.** The brass is one even yellow-olive; the rete's pointers are thick wedges, not openwork; the rule has no sights; nothing is cut on it that a visitor could read (no numbers, no names: by decision, since none may be invented, so the real ones must be brought from a documented instrument).
+8. **R+S. The sand is a flat bare plane** in the foreground of the first view: ripples and light, but no shells, burrows, mounds or drift; the sea grass stands in thin strips.
+9. **R. The sea has hardly touched the building.** A film and a few crust patches on the marble, a few small corals of one size along the wall tops; no growth thicker on top and on the sunlit side, no sand drifted against the walls, no tube worms or barnacles, and the tile and paving look newly cleaned. The court stands on its platform like a set: nothing ties it to the reef around it.
+10. **R+S. The groove of the passage is a trench.** Long, even, parallel walls with the same surface on both sides and a flat strip of sand between; no overhang, ledge, undercut or fallen block. The spans themselves hold.
+11. **R. The wall is a slope of mounds, not a wall**, and the diver's lamp is an even wash: no bright centre, no falling away, no shadow behind what it lights.
+12. **R+S. The surface from below still breaks into pale patches** with dark gaps at some angles, and the sun shafts are parallel and evenly spaced like a curtain.
+13. **R. Caustics on upright faces are thin vertical stripes**; the specks in the water are too few and too alike to give it depth.
+14. **S. The animals do not pass at a metre** (`animals/`). The turtle's shell is a thin lens with no depth of body under it, its fore flippers are flat blades with a drawn net of scales, and its neck is hardly there; the surgeonfish, the sergeant and the butterflyfish are clean and rightly marked but flat-lit, like an illustration: no sheen of scales, no translucent fin, no thickness at the head; the fusiliers of a school are all one pose and one blue (**R**); the parrotfish's beak and scales are drawn, not built. The humphead wrasse is held back from the sea until its body is right.
+15. **R. To be checked in motion:** a regular fine dot pattern on the cornice and capitals; a thin broken line across a capital's lower slab; faint banding in the deep water.
+16. **S. Outside the picture:** pauses of 90 to 230 ms while reef cells are built during a swim; without the media pack there is no reef at all; the sound has been measured and not listened to; nothing has been measured on any other machine or browser.
