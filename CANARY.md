@@ -17,6 +17,7 @@ open a new block on top with the new version and today's date.
 
 ### Added
 - Four event pages from the records' own sides and dates: Bolu (1423, the Jandarids and the Ottomans), Bosra (1147, the Crusaders and the Damascus army), Biskra (1401, the Hafsids and the Zab emirate) and Bizani (1913, the Greek and Ottoman armies).
+- **Open Islamic Education: a step-by-step reviewer guide.** A new page, `university/docs/authoring/reviewer-guide.md`, says exactly how a reviewer makes a key, how the founder enrols reviewers (himself included) in the trust root and sets the `OIE_TRUST_YAML` secret and `OIE_TRUST_SHA256` variable, and how a course is reviewed, signed and released. It also explains why the release build stops today: no reviewer is enrolled and nothing is approved.
 - Four event pages from the records' own sides and dates: Bir el-Abd (1916, the British forces and the Ottoman Canal campaign), Bitlis (1916, the Ottoman and Russian armies), Bizye (1256, the Cumans and the Empire of Nicaea) and Bodrum (1774, the Ottomans and the Russian Empire).
 - Four event pages from the records' own sides and dates: Belvoir (1182, Saladin's Ayyubids and the Crusaders), Beirut (1520, France and the Ottomans), Bileca (1388, the Kingdom of Bosnia and the Ottomans) and Bolvadin (1116, Byzantium and the Rum Seljuks).
 - Four event pages from the records' own sides and dates: Balanjar in 723 and 732 (the Umayyad army and the Khazars), Balkh (1602, the Safavids and the Bukhara Khanate) and Bakhtrioni (1659, the Safavids and the Georgians).
