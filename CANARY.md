@@ -31,6 +31,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four Hassan pages: the kamil elegy for Uthman reproaching those who left him besieged, the basit satire of al-Harith ibn Ka'b and al-Najashi's clan, the kamil verses on al-Harith ibn Hisham's flight at Badr, and the kamil verses to Quraysh on their dead in the well, each satire page carrying the museum's note.
 - Four final work pages: Hassan's tawil 'Wa-Inna Amran Yumsi', two al-Muti'i books (Husn al-Bayan, Cairo 1314; Tawfiq al-Rahman, Cairo 1341) and the Tabari web-text record, which states plainly that its 14:28-114:6 summaries are an unchecked web copy, unlike the sixteen Shakir volumes read from the printed scan.
 - Four Hassan pages: the wafir satire of Banu Abd al-Dar at Uhud (with the museum's note), the mutaqarib poem 'Alam Tadhir al-Ayn', the kamil verses on Quraysh that the edition counts as pre-Islamic, and the wafir 'Laqad Alimat Quraysh'.
 - Four poem pages: Hassan's tawil reply to Dirar ibn al-Khattab (the first poem he composed in Islam), his basit verses to Banu Sulaym on the conquest of Mecca, his basit poem recalling the Prophet and companions at Badr, and Mutanabbi's tawil ode praising Sayf al-Dawla in Shawwal 347.
