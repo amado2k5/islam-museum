@@ -2,7 +2,8 @@
 
 Nothing in this programme has been reviewed by a qualified person yet, and no reviewer is enrolled. This page says
 what review means here and how an approval is recorded, so that the release build can tell an approved unit from a
-draft without trusting anyone's word, an agent's included.
+draft without trusting anyone's word, an agent's included. The step-by-step version (making a key, enrolling, setting
+the secret, reviewing and signing a course) is [reviewer-guide.md](reviewer-guide.md).
 
 ## The states of a unit
 
