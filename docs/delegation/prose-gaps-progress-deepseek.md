@@ -316,3 +316,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-51` (4 event pages).** Two modern campaigns and two medieval battles.
 - **9 Dec 2026, packet `deepseek-work-52` (4 event pages).** Early conquest, crusade and two later wars.
 - **9 Dec 2026, packet `deepseek-work-53` (4 event pages).** The final train of this 100-round budget.
+- **9 Dec 2026, packet `deepseek-work-54` (4 event pages).** Resumed at the 120-round budget; Morocco, Egypt and the Caucasus.
