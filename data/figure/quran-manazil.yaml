@@ -1,0 +1,53 @@
+id: figure/quran-manazil
+class: figure
+label:
+  ar: منازل القرآن السبع
+  en: The seven manazil of the Qur'an
+  ur: قرآن کے سات منازل
+  fr: Les sept manazil du Coran
+  es: Las siete manazil del Corán
+  tr: Kur'an'ın yedi menzili
+  id: Tujuh manzilah Al-Qur'an
+summary:
+  ar: 'سبع منازل جزأ الصحابة القرآن إليها لختمه في كل أسبوع — كما في حديث أوس بن حذيفة عند أبي داود: سألت أصحاب رسول الله كيف تحزبون القرآن؟ قالوا: ثلاث وخمس وسبع وتسع وإحدى عشرة وثلاث عشرة وحزب المفصل وحده — فالأولى من الفاتحة إلى النساء، والأخيرة من ق إلى الناس.'
+  en: 'The Companions divided the Qur''an into seven manazil to finish it every week — as in the hadith of Aws ibn Hudhayfa in Abu Dawud: I asked the Companions of the Messenger of God how they divided the Qur''an; they said: three, five, seven, nine, eleven, thirteen, and the hizb of the mufassal on its own — the first from al-Fatiha to al-Nisa'', the last from Qaf to al-Nas.'
+  ur: 'صحابہ نے قرآن کو سات منازل میں تقسیم کیا تاکہ ہر ہفتے ختم کریں — جیسا کہ اوس بن حذیفہ کی حدیث میں ابو داود کے پاس ہے: میں نے رسول اللہ کے صحابہ سے پوچھا کہ قرآن کی تقسیم کیسے کرتے ہو؟ انہوں نے کہا: تین، پانچ، سات، نو، گیارہ، تیرہ اور مفصل کا حزب الگ سے — پہلی فاتحہ سے نساء تک، آخری ق سے ناس تک۔'
+  fr: 'Les Compagnons divisèrent le Coran en sept manazil pour l''achever chaque semaine — comme dans le hadith d''Aws ibn Hudhayfa chez Abu Dawud : je demandai aux Compagnons du Messager de Dieu comment ils divisaient le Coran ; ils dirent : trois, cinq, sept, neuf, onze, treize, et le hizb du mufassal à part — la première d''al-Fatiha à al-Nisa'', la dernière de Qaf à al-Nas.'
+  es: 'Los Compañeros dividieron el Corán en siete manazil para completarlo cada semana — como en el hadiz de Aws ibn Hudhayfa en Abu Dawud : pregunté a los Compañeros del Mensajero de Dios cómo dividían el Corán ; dijeron : tres, cinco, siete, nueve, once, trece, y el hizb del mufassal aparte — la primera de al-Fatiha a al-Nisa'', la última de Qaf a al-Nas.'
+  tr: 'Ashab, Kur''an''ı her hafta hatmetmek için yedi menzile böldü — Ebu Davud''daki Evs b. Huzeyfe hadisindeki gibi: Rasulullah''ın ashabına Kur''an''ı nasıl bölüyorsunuz diye sordum; dediler ki: üç, beş, yedi, dokuz, on bir, on üç ve mufassal hizbi kendi başına — ilki Fatiha''dan Nisa''ya, sonuncusu Kaf''tan Nas''a.'
+  id: 'Para sahabat membahagi Al-Qur''an kepada tujuh manzilah untuk mengkhatamkannya setiap minggu — seperti dalam hadis Aus bin Hudaifah dalam Abu Dawud: aku bertanya kepada sahabat Rasulullah bagaimana mereka membahagi Al-Qur''an; mereka berkata: tiga, lima, tujuh, sembilan, sebelas, tiga belas, dan hizb mufassal tersendiri — yang pertama dari al-Fatihah ke an-Nisa'', yang terakhir dari Qaf ke an-Nas.'
+unit:
+  ar: منزلة
+  en: manazil
+  ur: منزلے
+  fr: manazil
+  es: manazil
+  tr: menzil
+  id: manzilah
+nature: exact
+counted:
+  label:
+    ar: منازل ختم القرآن في الأسبوع
+    en: the manazil for finishing the Qur'an in a week
+    ur: ہفتے میں قرآن ختم کرنے کی منزلیں
+    fr: les manazil pour achever le Coran en une semaine
+    es: las manazil para completar el Corán en una semana
+    tr: bir haftada Kur'an'ı hatmetme menzilleri
+    id: manzilah mengkhatamkan Al-Qur'an dalam seminggu
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/sunan-abi-dawud
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 7

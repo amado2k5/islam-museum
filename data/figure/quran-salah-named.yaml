@@ -1,0 +1,64 @@
+id: figure/quran-salah-named
+class: figure
+label:
+  ar: كلمة «الصلاة» في المصحف
+  en: The word “al-salah” in the mushaf
+  ur: مصحف میں لفظ «صلوٰۃ»
+  fr: Le mot « al-salah » dans le mushaf
+  es: La palabra «al-salah» en el mushaf
+  tr: Mushafta “salât” kelimesi
+  id: Kata “al-salah” dalam mushaf
+summary:
+  ar: أربع وستون مرة ترد في المصحف كلمة «الصلاة» المعرفة بالألف واللام باحتسابها مفردة ومتصلة بأدوات الوصل — ومن عدّها مفردة بلغ ثمانية وخمسين.
+  en: Sixty-four times the definite word “al-salah” occurs in the mushaf, counted standalone and with attached particles — the standalone form alone gives fifty-eight.
+  ur: معرفہ لفظ «صلوٰۃ» مصحف میں چونسٹھ بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ شمار کی گئی — صرف تنہا صورت سے اٹھاون بنتا ہے۔
+  fr: Le mot défini « al-salah » apparaît soixante-quatre fois dans le mushaf, compté seul et avec particules attachées — la forme isolée donne cinquante-huit.
+  es: La palabra definida «al-salah» aparece sesenta y cuatro veces en el mushaf, contada sola y con partículas unidas — la forma aislada da cincuenta y ocho.
+  tr: Belirli “salât” kelimesi mushafta altmış dört kez geçer; tek başına ve bağlı edatlarıyla sayılmıştır — yalnız yalın biçim elli sekiz eder.
+  id: Kata tertentu “al-salah” muncul enam puluh empat kali dalam mushaf, dihitung berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya lima puluh lapan.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الصلاة المعرفة
+    en: the occurrences of the definite word al-salah
+    ur: معرفہ لفظ صلوٰۃ کے مواقع
+    fr: les occurrences du mot défini al-salah
+    es: las apariciones de la palabra definida al-salah
+    tr: belirli salât kelimesinin geçtiği yerler
+    id: kemunculan kata tertentu al-salah
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 64
+variants:
+- value: 58
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

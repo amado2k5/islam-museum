@@ -1,0 +1,64 @@
+id: figure/quran-yawm-named
+class: figure
+label:
+  ar: كلمة «يوم» في المصحف
+  en: The day-word “yawm” in the mushaf
+  ur: مصحف میں لفظ «دن»
+  fr: Le mot du jour « yawm » dans le mushaf
+  es: La palabra del día «yawm» en el mushaf
+  tr: Mushafta “yevm/gün” kelimesi
+  id: Kata hari “yaum” dalam mushaf
+summary:
+  ar: مئتان وأربع وسبعون مرة ترد كلمة «يوم» في المصحف مفردة ومتصلة بأدوات الوصل — ومن عدّها مفردة فقط بلغ مئتين وسبع عشرة. ويشتهر في الناس عدد ثلاثمئة وخمس وستون على عدد أيام السنة لا تثبت له منهجية معلنة، فلا يعتمد عليه.
+  en: The word “yawm” occurs two hundred and seventy-four times in the mushaf, standalone and with attached particles — counting the standalone form alone gives two hundred and seventeen. The widely circulated figure of three hundred and sixty-five, matching the days of the year, has no stated methodology and cannot be relied upon.
+  ur: لفظ «یوم» مصحف میں دو سو چوہتر بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ شمار کی گئی — صرف تنہا صورت سے دو سو ستّر بنتا ہے۔ سال کے دنوں سے مماثل مشہور عدد 365 کی کوئی معلوم منہج نہیں، اس پر اعتبار نہیں کیا جا سکتا۔
+  fr: Le mot « yawm » apparaît deux cent soixante-quatorze fois dans le mushaf, seul et avec particules attachées — la forme isolée donne deux cent dix-sept. Le nombre trois cent soixante-cinq largement diffusé, qui correspond aux jours de l'année, n'a pas de méthodologie déclarée et ne peut être retenu.
+  es: La palabra «yawm» aparece doscientas setenta y cuatro veces en el mushaf, sola y con partículas unidas — la forma aislada da doscientos diecisiete. La cifra trescientos sesenta y cinco muy difundida, que coincide con los días del año, carece de metodología declarada y no puede admitirse.
+  tr: “Yevm” kelimesi mushafta iki yüz yetmiş dört kez geçer; tek başına ve bağlı edatlarıyla sayılmıştır — yalnız yalın biçim iki yüz on yedi eder. Yılın günlerine denk gelen yaygın üç yüz altmış beş sayısının belirtilmiş bir yöntemi yoktur, güvenilemez.
+  id: Kata “yaum” muncul dua ratus tujuh puluh empat kali dalam mushaf, berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya dua ratus tujuh belas. Angka tiga ratus enam puluh lima yang tersebar luas, yang sepadan dengan hari dalam setahun, tidak mempunyai metodologi yang dinyatakan dan tidak boleh dipegang.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة يوم
+    en: the occurrences of the word yawm
+    ur: لفظ یوم کے مواقع
+    fr: les occurrences du mot yawm
+    es: las apariciones de la palabra yawm
+    tr: yevm kelimesinin geçtiği yerler
+    id: kemunculan kata yaum
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 274
+variants:
+- value: 217
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001
