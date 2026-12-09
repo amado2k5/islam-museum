@@ -1,0 +1,66 @@
+id: quote/abu-said-cave-no-come-out
+class: quote
+label:
+  ar: "لا أخرج وإن تدخل علي أقتلك"
+  en: "I will not come out; if you enter against me, I will kill you."
+  ur: "میں باہر نہیں نکلوں گا؛ اگر تم میرے پاس داخل ہوئے تو میں تمہیں قتل کر دوں گا۔"
+  fr: "Je ne sortirai pas; si tu entres contre moi, je te tuerai."
+  es: "No saldré; si entras contra mí, te mataré."
+  tr: "Dışarı çıkmayacağım; eğer üzerime girersen seni öldürürüm."
+  id: "Aku tidak akan keluar; jika engkau masuk menyerangku, aku akan membunuhmu."
+summary:
+  ar: "قالها لجندي شامي دخل عليه غارا أيام وقعة الحرة قبل أن يستسلم الجندي ويستغفر."
+  en: "He said it to a Syrian soldier who entered his cave in the days of al-Harra, before the soldier relented and asked forgiveness."
+  ur: "انہوں نے حرہ کے واقعہ کے دنوں اپنے غار میں داخل ہونے والے شامی فوجی سے کہا، اس سے پہلے کہ فوجی رک جائے اور معافی مانگے۔"
+  fr: "Il le dit à un soldat syrien entré dans sa grotte aux jours d’al-Harra, avant que celui-ci ne renonce et demande pardon."
+  es: "Lo dijo a un soldado sirio que entró en su cueva en los días de al-Harra, antes de que el soldado desistiera y pidiera perdón."
+  tr: "Harre günlerinde mağarasına giren bir Şam askerine, asker vazgeçip af dilemeden önce söyledi."
+  id: "Ia mengatakannya kepada seorang tentera Syam yang memasuki guanya pada peristiwa al-Harrah, sebelum tentera itu berhenti dan memohon ampun."
+text:
+  original:
+    lang: ar
+    text: "لا أخرج وإن تدخل علي أقتلك"
+  translations:
+    en:
+      text: "I will not come out; if you enter against me, I will kill you."
+      license: AI-GENERATED
+    ur:
+      text: "میں باہر نہیں نکلوں گا؛ اگر تم میرے پاس داخل ہوئے تو میں تمہیں قتل کر دوں گا۔"
+      license: AI-GENERATED
+    fr:
+      text: "Je ne sortirai pas; si tu entres contre moi, je te tuerai."
+      license: AI-GENERATED
+    es:
+      text: "No saldré; si entras contra mí, te mataré."
+      license: AI-GENERATED
+    tr:
+      text: "Dışarı çıkmayacağım; eğer üzerime girersen seni öldürürüm."
+      license: AI-GENERATED
+    id:
+      text: "Aku tidak akan keluar; jika engkau masuk menyerangku, aku akan membunuhmu."
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-said-al-khudri
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+delivery:
+  mode: spoken
+attestations:
+- source: source/tarikh-dimashq-ibn-asakir-fikr-1995
+  work: work/tarikh-dimashq
+  locator: "Tarikh Madinat Dimashq, vol. 20 printed p. 395 (OpenITI PageV20P395)"
+  form: verbatim
+  excerpt: "لا أخرج وإن تدخل علي أقتلك"
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+provenance:
+  layer: own-research
+  source: "source/tarikh-dimashq-ibn-asakir-fikr-1995 — Tarikh Madinat Dimashq, vol. 20 printed p. 395 (OpenITI PageV20P395), Tarikh Madinat Dimashq, OpenITI text checked against the local harvest"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-abu-said-al-khudri-2026-12-08
+status:
+  review: draft

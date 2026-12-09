@@ -1,0 +1,66 @@
+id: quote/abu-said-hadith-stirs-hadith
+class: quote
+label:
+  ar: "تحدثوا فإن الحديث يهيج الحديث"
+  en: "Talk over the reports, for one report stirs another."
+  ur: "حدیثیں بیان کرو، کیونکہ ایک حدیث دوسری حدیث کو جگاتی ہے۔"
+  fr: "Échangez les récits, car un récit en fait surgir un autre."
+  es: "Comentad los relatos, porque un relato suscita otro."
+  tr: "Hadisleri konuşun; çünkü hadis hadisi harekete geçirir."
+  id: "Berbincanglah tentang hadis, karena satu hadis membangkitkan hadis lain."
+summary:
+  ar: "يحث على مجالسة الحديث لأن بعضه يذكر ببعض."
+  en: "He encourages gathering around reports because one recalls another."
+  ur: "وہ حدیث کی مجلس کی ترغیب دیتے ہیں کیونکہ ایک دوسری کی یاد دلاتی ہے۔"
+  fr: "Il encourage les veillées de récits parce que l’un rappelle l’autre."
+  es: "Anima a reunirse en torno a los relatos porque uno recuerda a otro."
+  tr: "Biri diğerini hatırlattığı için hadis meclislerini teşvik eder."
+  id: "Ia menggalakkan majelis hadis karena satu mengingatkan yang lain."
+text:
+  original:
+    lang: ar
+    text: "تحدثوا فإن الحديث يهيج الحديث"
+  translations:
+    en:
+      text: "Talk over the reports, for one report stirs another."
+      license: AI-GENERATED
+    ur:
+      text: "حدیثیں بیان کرو، کیونکہ ایک حدیث دوسری حدیث کو جگاتی ہے۔"
+      license: AI-GENERATED
+    fr:
+      text: "Échangez les récits, car un récit en fait surgir un autre."
+      license: AI-GENERATED
+    es:
+      text: "Comentad los relatos, porque un relato suscita otro."
+      license: AI-GENERATED
+    tr:
+      text: "Hadisleri konuşun; çünkü hadis hadisi harekete geçirir."
+      license: AI-GENERATED
+    id:
+      text: "Berbincanglah tentang hadis, karena satu hadis membangkitkan hadis lain."
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-said-al-khudri
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tarikh-dimashq-ibn-asakir-fikr-1995
+delivery:
+  mode: spoken
+attestations:
+- source: source/tarikh-dimashq-ibn-asakir-fikr-1995
+  work: work/tarikh-dimashq
+  locator: "Tarikh Madinat Dimashq, vol. 20 printed p. 393 (OpenITI PageV20P393)"
+  form: verbatim
+  excerpt: "تحدثوا فإن الحديث يهيج الحديث"
+sources:
+- source/tarikh-dimashq-ibn-asakir-fikr-1995
+provenance:
+  layer: own-research
+  source: "source/tarikh-dimashq-ibn-asakir-fikr-1995 — Tarikh Madinat Dimashq, vol. 20 printed p. 393 (OpenITI PageV20P393), Tarikh Madinat Dimashq, OpenITI text checked against the local harvest"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-abu-said-al-khudri-2026-12-08
+status:
+  review: draft
