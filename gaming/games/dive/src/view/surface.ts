@@ -112,11 +112,21 @@ export class SeaSurface {
     const out = refract(ray, down, IOR);
     const trapped = dot(out, out).lessThan(0.25);
     const leaving = max(dot(out, n), 0);
-    const mirrorBelow = select(trapped, float(1), fresnel(leaving));
-    const sky = skyRadiance(m, normalize(vec3(out.x, max(out.y, 0.002), out.z)), true, detail.cloud);
+    // The edge of the window is where a facet's tilt passes the critical angle. On one smooth facet that is a
+    // knife edge; but a pixel holds many ripples too small to draw, some each side of it, so across the edge the
+    // pixel is part window and part mirror. `through` is how far inside the window this facet is (0 at the
+    // critical angle), and the width of the edge is the spread of the slopes the pixel has lost.
+    const cosIn = max(dot(ray, n), 0);
+    const inside = float(1).sub(float(IOR * IOR).mul(float(1).sub(cosIn.mul(cosIn))));
+    const edge = point.lost.max(0).sqrt().mul(2.6).add(0.035).min(0.5);
+    const open = smoothstep(edge.negate(), edge, inside);
+    const mirrorBelow = mix(float(1), select(trapped, float(1), fresnel(leaving)), open);
+    // (a facet just past the angle shows what the ones beside it show: the sky low on the horizon, that way)
+    const skyWay = select(trapped, normalize(vec3(ray.x, 0.03, ray.z)), normalize(vec3(out.x, max(out.y, 0.002), out.z)));
+    const sky = skyRadiance(m, skyWay, true, detail.cloud);
     const back = reflect(ray, down);
     const mirrored = openWater(m, float(0), normalize(vec3(back.x, back.y.min(-0.03), back.z)));
-    const under: V3 = mix(sky.mul(0.92), mirrored, mirrorBelow);
+    const under: V3 = mix(sky.mul(0.92), mirrored, select(trapped, float(1).sub(open.mul(0.5)), mirrorBelow));
     const depth0: F = max(crossingLevel(m).sub(m.eye.y), 0);
     const below = throughWater(m, under, dist, depth0, ray);
 
