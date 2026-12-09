@@ -348,3 +348,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-83` (4 event pages).** Two anachronistic source lists corrected to Wikidata.
 - **9 Dec 2026, packet `deepseek-work-84` (4 event pages).** Wallachia, India, Portugal and Georgia.
 - **9 Dec 2026, packet `deepseek-work-85` (4 event pages).** Khurasan, Ifriqiya and Azerbaijan.
+- **9 Dec 2026, packet `deepseek-work-86` (4 event pages).** Two more anachronistic source lists corrected to Wikidata.
