@@ -358,3 +358,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-93` (4 event pages).** Pages written from the records' sides and date fields where the card had no descriptive summary.
 - **9 Dec 2026, packet `deepseek-work-94` (4 event pages).** Same sides-and-date approach for four more thin cards.
 - **9 Dec 2026, packet `deepseek-work-95` (4 event pages).** The final train of the 140-round budget.
+- **9 Dec 2026, packet `deepseek-work-96` (4 event pages).** Resumed at the 160-round budget.
