@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- **Open Islamic Education: ARB101 module 6 written.** Four lessons on tanwin and its alif seat, the shadda, a workshop reading and proofreading words that carry every mark so far, and core vocabulary set 3 (forty-five terms of belief and worship). AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 5 written.** Four lessons on the long vowels, waw and ya' as consonants and diphthongs, the small upright alif, the madda and alif maqsura, and core vocabulary set 2 (forty-five words) with syllable length. AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 4 written.** Four lessons on the short vowels, the sukun and syllables, reading three-letter words, and the first core vocabulary set of forty words with a spaced review deck. AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: the course catalogue year by year, and the build-out of every lesson begins.** `university/docs/catalogue-by-year.md`, generated from the specifications by `node university/tools/catalogue-md.mjs`, lists all 102 courses (bridge units, then years 1 to 5 by semester) with each one's name, summary, description, hours and how many of its lessons are written. Lesson writing for every course has started, in programme order, with ARB101 3.4 (lam-alif, ta' marbuta and alif maqsura); like every lesson it is an AI draft that no qualified person has reviewed.
