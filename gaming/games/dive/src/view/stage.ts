@@ -9,12 +9,13 @@
 // of the water on the lens when the camera sits in the surface, and a last pinch of noise so that the long smooth
 // gradients of open water do not band.
 import * as THREE from "three/webgpu";
-import { Fn, Loop, dot, exp, float, getViewPosition, interleavedGradientNoise, max, min, mix, normalize, output, pass, positionWorld, pow, renderOutput, screenCoordinate, screenUV, select, smoothstep, uniform, vec2, vec3, vec4 } from "three/tsl";
+import { Fn, Loop, abs, dot, exp, float, getViewPosition, interleavedGradientNoise, max, min, mix, normalize, output, pass, positionWorld, pow, renderOutput, rtt, screenCoordinate, screenUV, select, smoothstep, uniform, vec2, vec3, vec4 } from "three/tsl";
 import { bloom } from "three/addons/tsl/display/BloomNode.js";
 import type { Terrain } from "../data/terrain";
 import { Floor } from "./floor";
 import type { Media } from "./media";
 import { Medium, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
+import { Motes } from "./motes";
 import { Caustics, RippleCascade, causticColour, causticLight } from "./sea";
 import { Backdrop, SeaSurface } from "./surface";
 import type { F, V3 } from "./tsl";
@@ -47,6 +48,9 @@ export const QUALITY: Record<Tier, Quality> = {
   mobile: { tier: "mobile", pixelRatio: 1, samples: 0, rings: 170, spokes: 200, ripple: 128, caustic: 256, causticGrid: 160, shafts: 0, cloud: 0, bloom: false, reach: 240, shadow: 0 },
 };
 
+/** How many specks hang in the cube of water that goes with the diver. */
+const MOTES: Record<Tier, number> = { ultra: 14000, high: 9000, balanced: 5000, mobile: 2000 };
+
 export interface StageOptions {
   quality: Quality;
   seed: number;
@@ -54,6 +58,8 @@ export interface StageOptions {
   comfort: boolean;
   /** the photographs and scans, when the page found them */
   media?: Media;
+  /** false leaves the water empty of its specks (for telling what they add) */
+  motes?: boolean;
 }
 export interface Pose {
   x: number;
@@ -88,6 +94,7 @@ export class Stage {
   time = 0;
   private readonly ripples: [RippleCascade, RippleCascade];
   private readonly caustics: Caustics;
+  private motes?: Motes;
   private readonly surface: SeaSurface;
   private readonly backdrop: Backdrop;
   private readonly pipeline: THREE.RenderPipeline;
@@ -100,6 +107,8 @@ export class Stage {
   private readonly balance = uniform(new THREE.Vector3(1, 1, 1));
   /** the angle one pixel of the picture covers, radians */
   private readonly pixel = uniform(0.001);
+  /** one step of the half-size picture the shafts are marched in, as a share of the screen */
+  private readonly shaftTexel = uniform(new THREE.Vector2(0.002, 0.002));
   /** false until the white balance has been set once; after that it is eased */
   private settled = false;
   private readonly waterFill = new THREE.AmbientLight(0xffffff, 1);
@@ -127,6 +136,11 @@ export class Stage {
     this.backdrop = new Backdrop(m, q.cloud);
     this.floor = new Floor(terrain, q.reach, options.media);
     this.scene.add(this.backdrop.mesh, this.surface.mesh, this.floor.group);
+    // what hangs in the water (not in the comfort setting: it is a field of small moving things)
+    if (options.motes !== false && !options.comfort) {
+      this.motes = new Motes(m, this.caustics.texture, q.caustic, MOTES[q.tier]);
+      this.scene.add(this.motes.mesh);
+    }
 
     // ---- light. Under water the sun comes from where refraction puts it, dimmed and coloured by the depth it has
     // crossed, and gathered into bright lines by the waves; the rest of the sky arrives as soft light from above.
@@ -168,8 +182,9 @@ export class Stage {
     // undersides of ledges, arches and coral tables (set each frame from the depth of the floor below the diver)
     this.scene.add(this.bounce);
     this.lamp.intensity = 0;
-    this.lamp.position.set(0.25, -0.2, 0.1);
-    this.lamp.target.position.set(0, -0.15, -10);
+    // (held out to one side at the shoulder, as a diver holds one: a lamp beside the eye lights everything flat)
+    this.lamp.position.set(0.46, 0.2, 0.05);
+    this.lamp.target.position.set(0, -0.12, -8);
     this.camera.add(this.lamp, this.lamp.target);
     this.scene.add(this.camera);
 
@@ -214,7 +229,7 @@ export class Stage {
       // ends on the patch of floor it lights.
       const caustic = this.caustics.texture;
       const steps = q.shafts;
-      const shafts = Fn(() => {
+      const marched = Fn(() => {
         const viewPos = getViewPosition(screenUV, depthTex, cameraProjectionMatrixInverse);
         const world = cameraWorldMatrix.mul(vec4(viewPos, 1)).xyz;
         const to = world.sub(cameraPosition);
@@ -242,7 +257,28 @@ export class Stage {
           const sunAt = exp(m.kd.mul(d.div(m.sunWater.y)).negate());
           sum.addAssign(sunAt.mul(exp(m.c.mul(t.sub(start)).negate())).mul(focused));
         });
-        return sum.mul(stepLen).mul(m.scatter).mul(m.sunColor).mul(phase).mul(this.shaftsOn).mul(2.2);
+        return vec4(sum.mul(stepLen).mul(m.scatter).mul(m.sunColor).mul(phase).mul(this.shaftsOn).mul(2.2), min(dist, 400));
+      });
+      // The march is made at half the picture's size and brought up to it by gathering the nine nearest results
+      // that lie at about this pixel's own distance. Each ray starts a different fraction of a step in, or the
+      // steps would show as bands; that leaves a fine weave in the light, which the gathering takes out, and the
+      // rule of distance keeps a shaft behind a fish from spilling over the fish's edge. (A quarter of the rays,
+      // too: the march is the dearest thing in the picture.)
+      const half = rtt(marched(), null, null, { resolutionScale: 0.5 } as never);
+      const texel = this.shaftTexel;
+      const shafts = Fn(() => {
+        const viewPos = getViewPosition(screenUV, depthTex, cameraProjectionMatrixInverse);
+        const here = min(viewPos.length(), 400);
+        const reach = here.mul(0.06).add(0.12);
+        const sum = vec4(0, 0, 0, 0).toVar();
+        for (let dy = -1; dy <= 1; dy++) {
+          for (let dx = -1; dx <= 1; dx++) {
+            const tap = half.sample(screenUV.add(vec2(dx, dy).mul(texel)));
+            const w = exp(abs(tap.a.sub(here)).div(reach).negate()).mul(Math.exp(-(dx * dx + dy * dy) / 2.2));
+            sum.addAssign(vec4(tap.rgb.mul(w), w));
+          }
+        }
+        return select(sum.a.greaterThan(1e-3), sum.rgb.div(max(sum.a, 1e-4)), half.sample(screenUV).rgb);
       });
       lit = max(lit.add(shafts()), vec3(0, 0, 0));
     }
@@ -286,6 +322,7 @@ export class Stage {
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
     this.medium.pixelAngle.value = (2 * Math.tan((FOV * Math.PI) / 360)) / (h * ratio);
+    this.shaftTexel.value.set(1 / Math.max(1, Math.floor(w * ratio * 0.5)), 1 / Math.max(1, Math.floor(h * ratio * 0.5)));
   }
 
   setPose(p: Pose): void {
@@ -324,6 +361,10 @@ export class Stage {
     const bl = 0.9 / Math.pow(Math.max(b.z, 0.2), 0.85);
     const top = Math.max(r, 0.96, bl);
     this.lamp.color.setRGB(r / top, 0.96 / top, bl / top);
+    if (this.motes) {
+      this.motes.lamp.value = this.lamp.intensity;
+      this.motes.lampColour.value.set(this.lamp.color.r, this.lamp.color.g, this.lamp.color.b);
+    }
   }
 
   private exposureAt(depth: number, floorDepth = 1e9): number {

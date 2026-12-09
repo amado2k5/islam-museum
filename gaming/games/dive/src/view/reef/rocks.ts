@@ -6,8 +6,9 @@
 // the faces of the wall are built of them too. Every rock is half in the ground, so none sits on the sand like a
 // thing put down. Where each stands comes from the seed and the place alone: the same reef on every machine.
 import * as THREE from "three/webgpu";
-import { attribute, cameraViewMatrix, cameraWorldMatrix, dot, float, max, mix, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalMap, normalize, normalWorld, positionWorld, smoothstep, sqrt, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
+import { attribute, cameraPosition, cameraViewMatrix, cameraWorldMatrix, dot, float, max, mix, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalMap, normalize, normalWorld, positionWorld, smoothstep, sqrt, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
 import { REEF, type Terrain, patchReefsIn, reefShare } from "../../data/terrain";
+import { bumped } from "../floor";
 import type { Model, Pair } from "../media";
 import { luma, reefGrowth, triplanar } from "../surfaces";
 import type { F, V3 } from "../tsl";
@@ -26,6 +27,33 @@ export function seeded(key: number): () => number {
 export const mixKey = (a: number, b: number, c = 0): number => (Math.imul(a | 0, 73856093) ^ Math.imul(b | 0, 19349663) ^ Math.imul(c | 0, 83492791)) >>> 0;
 
 const light = (photo: V3): F => smoothstep(0.015, 0.33, luma(photo)).mul(0.5).add(0.6);
+
+/**
+ * What crusts a living reef between its corals: sponge and crust-forming coral in patches a few hand-spans across,
+ * orange, wine, violet and ochre. A patch is a thing with a body, not a stain: a centimetre thick, so its broken
+ * edge catches the light, with a lumpy skin and the small dark mouths a sponge breathes out by. `amount` is how
+ * much of it this rock carries here, `tone` the light and shade of the rock beneath (its cracks stay dark).
+ * Past a few metres the relief is smaller than a pixel and is let go, so far rock does not glitter.
+ */
+function crusted(colour: V3, normal: V3, p: V3, amount: F, tone: F): { colour: V3; normal: V3 } {
+  const warp = mx_noise_vec3(p.mul(2.3)).mul(0.35).add(mx_noise_vec3(p.mul(7.3)).mul(0.13));
+  // (the edge of a patch is lobed and ragged: the same broken line at three sizes)
+  const cells = mx_worley_noise_float(p.mul(1.7).add(warp)).add(mx_noise_float(p.mul(11)).mul(0.085)).add(mx_noise_float(p.mul(37)).mul(0.04));
+  const which = mx_noise_float(p.mul(0.9).add(vec3(5.5, 1.2, 8.8)));
+  const body = smoothstep(0.33, 0.14, cells).mul(amount).min(1);
+  // thin at its margin, where the rock shows through it
+  const cover = smoothstep(0.02, 0.4, body);
+  const lumps = mx_noise_float(p.mul(29)).mul(0.5).add(0.5);
+  const blotch = mx_noise_float(p.mul(5.3).add(vec3(8.1, 2.2, 6.7))).mul(0.5).add(0.5);
+  const mouth = smoothstep(0.5, 0.72, mx_noise_float(p.mul(61).add(vec3(1.7, 3.1, 0.4)))).mul(cover);
+  const near = smoothstep(11, 3.5, p.sub(cameraPosition).length());
+  const height = body.mul(float(0.024).add(lumps.mul(0.014))).sub(mouth.mul(0.009)).mul(near);
+  const pure = mix(mix(mix(vec3(0.5, 0.17, 0.04), vec3(0.32, 0.05, 0.1), smoothstep(-0.3, 0.1, which)), vec3(0.2, 0.1, 0.34), smoothstep(0.15, 0.5, which)), vec3(0.46, 0.33, 0.07), smoothstep(-0.42, -0.62, which));
+  // (a living sponge is vivid, though not paint: a fifth of its colour is given up to grey, and no two hand-widths are one tone)
+  const hue = mix(pure, vec3(luma(pure)), 0.2);
+  const skin = hue.mul(lumps.mul(0.5).add(0.5)).mul(blotch.mul(0.6).add(0.62)).mul(float(1).sub(mouth.mul(0.66))).mul(tone);
+  return { colour: mix(colour, skin, cover.mul(0.92)), normal: bumped(normal, p, height) };
+}
 
 /**
  * Scanned rock, as it is on a reef. The scans were made on land (granite, lichen, dry earth), so only two things
@@ -50,19 +78,16 @@ export function rockMaterial(model: Model, stone: Pair): THREE.MeshStandardNodeM
   const grain = mix(near.colour, vec3(0.3, 0.285, 0.26), 0.42).max(vec3(0.1, 0.096, 0.088));
   const limestone: V3 = grain.mul(luma(far.colour).div(0.3).mul(0.5).add(0.5)).mul(shade).mul(vec3(1.5, 1.42, 1.3));
   let colour = reefGrowth(limestone, p, relief.y);
-  // what crusts a living reef between its corals: sponge and crust-forming coral in patches with sharp edges,
-  // orange, wine and violet, where the rock carries life (the instance's own measure of it)
+  // sponge and crust in patches, where the rock carries life (the instance's own measure of it)
   const life = (attribute("aux", "vec4") as unknown as { y: F }).y;
-  const cells = mx_worley_noise_float(p.mul(1.7).add(mx_noise_vec3(p.mul(2.3)).mul(0.35)));
-  const which = mx_noise_float(p.mul(0.9).add(vec3(5.5, 1.2, 8.8)));
-  const crust = smoothstep(0.3, 0.24, cells).mul(smoothstep(0.1, 0.3, mx_noise_float(p.mul(0.37).add(vec3(2.2, 9.1, 4.4))))).mul(life);
-  const crustColour = mix(mix(vec3(0.5, 0.17, 0.04), vec3(0.32, 0.05, 0.1), smoothstep(-0.3, 0.1, which)), vec3(0.2, 0.1, 0.34), smoothstep(0.15, 0.5, which)).mul(light(photo));
-  colour = mix(colour, crustColour, crust.mul(0.85));
+  const where = smoothstep(0.1, 0.3, mx_noise_float(p.mul(0.37).add(vec3(2.2, 9.1, 4.4)))).mul(life);
+  const grown = crusted(colour, normalize(mix(near.normal, far.normal, 0.25)), p, where, light(photo));
+  colour = grown.colour;
   // sand settles on what faces straight up
   const settled = smoothstep(0.86, 0.98, relief.y).mul(smoothstep(-0.2, 0.5, mx_noise_float(p.mul(0.9))));
   colour = mix(colour, vec3(0.78, 0.74, 0.64), settled.mul(0.5));
   material.colorNode = colour;
-  material.normalNode = transformNormalToView(normalize(mix(near.normal, far.normal, 0.25)));
+  material.normalNode = transformNormalToView(grown.normal);
   material.roughnessNode = near.rough.mul(0.3).add(0.64);
   material.metalnessNode = float(0);
   return material;
@@ -88,18 +113,14 @@ export function builtRockMaterial(stone: Pair, life: number): THREE.MeshStandard
   const shade = float(1.08).sub(cavity.mul(0.6)).mul(mix(float(1), float(0.6), under));
   const limestone: V3 = k.colour.mul(vec3(1.06, 1.02, 0.96)).mul(grain).mul(shade);
   let colour = reefGrowth(limestone, p, relief.y);
-  // sponge and crust in patches with broken edges; thickest in the shade, where no coral crowds them out
-  const warp = mx_noise_vec3(p.mul(2.3)).mul(0.35).add(mx_noise_vec3(p.mul(7.3)).mul(0.11));
-  const cells = mx_worley_noise_float(p.mul(1.7).add(warp)).add(mx_noise_float(p.mul(14)).mul(0.05));
-  const which = mx_noise_float(p.mul(0.9).add(vec3(5.5, 1.2, 8.8)));
-  const where = smoothstep(0.1, 0.3, mx_noise_float(p.mul(0.37).add(vec3(2.2, 9.1, 4.4)))).mul(under.mul(0.5).add(0.55));
-  const crust = smoothstep(0.31, 0.22, cells).mul(where).mul(life).min(1);
-  const crustColour = mix(mix(vec3(0.5, 0.17, 0.04), vec3(0.32, 0.05, 0.1), smoothstep(-0.3, 0.1, which)), vec3(0.2, 0.1, 0.34), smoothstep(0.15, 0.5, which)).mul(grain.mul(0.7).add(0.3)).mul(shade.mul(0.5).add(0.5));
-  colour = mix(colour, crustColour, crust.mul(0.82));
+  // sponge and crust in patches; thickest in the shade, where no coral crowds them out
+  const where = smoothstep(0.1, 0.3, mx_noise_float(p.mul(0.37).add(vec3(2.2, 9.1, 4.4)))).mul(under.mul(0.5).add(0.55)).mul(life);
+  const grown = crusted(colour, normalize(mix(k.normal, close.normal, 0.4)), p, where, grain.mul(0.7).add(0.3).mul(shade.mul(0.5).add(0.5)));
+  colour = grown.colour;
   const settled = smoothstep(0.86, 0.98, relief.y).mul(smoothstep(-0.2, 0.5, mx_noise_float(p.mul(0.9))));
   colour = mix(colour, vec3(0.78, 0.74, 0.64), settled.mul(0.5));
   material.colorNode = colour;
-  material.normalNode = (cameraViewMatrix as unknown as { transformDirection(v: V3): V3 }).transformDirection(normalize(mix(k.normal, close.normal, 0.4)));
+  material.normalNode = (cameraViewMatrix as unknown as { transformDirection(v: V3): V3 }).transformDirection(grown.normal);
   material.roughnessNode = k.rough.mul(0.3).add(0.62);
   material.metalnessNode = float(0);
   return material;

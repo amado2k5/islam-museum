@@ -430,7 +430,7 @@ export function coralSet(scans: readonly Model[], m: Medium, seed: number): Cora
   grown("soft", [softTree(7, 2, 8, 8, seed + 6), softTree(7, 1, 4, 5, seed + 6), softTree(5, 0, 2, 3, seed + 6)], softMaterial(m), [10, 60, 2500], [3, 10, 1e3], (c) => tissue(c, 1.1, 0.7), {
     size: [0.22, 0.6], along: 0.55, sink: 0.04, bulk: 1, foot: 0.6, palette: [[0.74, 0.25, 0.38], [0.8, 0.36, 0.14], [0.46, 0.2, 0.55], [0.82, 0.62, 0.66]], habit: "flank", zone: [0.05, 0.5, 1],
   });
-  grown("barrel", [barrel(56, seed + 7), barrel(20, seed + 7), barrel(9, seed + 7)], spongeMaterial(), [6, 30, 1500], [3, 10, 1e3], (c) => tissue(c, 1.2, 0.7), {
+  grown("barrel", [barrel(96, seed + 7), barrel(28, seed + 7), barrel(9, seed + 7)], spongeMaterial(), [6, 30, 1500], [3, 10, 1e3], (c) => tissue(c, 1.2, 0.7), {
     size: [0.35, 1.15], along: 0.25, sink: 0.06, bulk: 1, foot: 0.9, palette: [[0.36, 0.19, 0.14], [0.4, 0.25, 0.2], [0.3, 0.2, 0.22]], habit: "any", zone: [0.01, 0.12, 0.22],
   });
   grown("tubes", [tubes(5, 22, seed + 8), tubes(5, 10, seed + 8), tubes(3, 5, seed + 8)], spongeMaterial(), [8, 40, 2500], [3, 10, 1e3], (c) => tissue(c, 1.15, 0.62), {

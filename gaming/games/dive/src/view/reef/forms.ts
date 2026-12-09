@@ -372,11 +372,31 @@ function lathe(profile: readonly [number, number][], radial: number, rib: (a: nu
  */
 export function barrel(radial: number, seed: number): THREE.BufferGeometry {
   const rnd = seeded(seed * 32452843 + 19);
-  const ribs = 11 + Math.floor(rnd() * 6);
+  const ribs = 9 + Math.floor(rnd() * 5);
   const ph = rnd() * 6.283;
-  const profile: [number, number][] = [[0.24, -0.05], [0.33, 0.06], [0.42, 0.22], [0.47, 0.42], [0.48, 0.62], [0.45, 0.8], [0.4, 0.93], [0.36, 0.99], [0.31, 1.0], [0.27, 0.96], [0.24, 0.8], [0.2, 0.55], [0.12, 0.34], [0.0, 0.28]];
-  const outside = 7;
-  const g = lathe(profile, radial, (a, i, y) => (i <= outside ? 1 + 0.085 * Math.sin(a * ribs + ph + y * 2.5) * Math.min(1, y * 5 + 0.2) + 0.06 * (noise3(Math.cos(a) * 3, y * 5, Math.sin(a) * 3, seed) - 0.5) : 1 + 0.03 * Math.sin(a * ribs + ph)), () => [0, 0], (i) => (i <= outside ? (0.55 * i) / outside : 0.62 + (0.38 * (i - outside)) / (profile.length - 1 - outside)));
+  const base: [number, number][] = [[0.24, -0.05], [0.33, 0.06], [0.42, 0.22], [0.47, 0.42], [0.48, 0.62], [0.45, 0.8], [0.4, 0.93], [0.36, 0.99], [0.31, 1.0], [0.27, 0.96], [0.24, 0.8], [0.2, 0.55], [0.12, 0.34], [0.0, 0.28]];
+  // (a wall with seven rings up it cannot be rough: the close shapes are given more, so the ridges can wander and
+  // break into knobs as they climb)
+  const rows = radial >= 40 ? 4 : radial >= 16 ? 2 : 1;
+  const profile: [number, number][] = [];
+  for (let i = 0; i < base.length - 1; i++) {
+    for (let k = 0; k < rows; k++) {
+      const t = k / rows;
+      profile.push([base[i]![0] + (base[i + 1]![0] - base[i]![0]) * t, base[i]![1] + (base[i + 1]![1] - base[i]![1]) * t]);
+    }
+  }
+  profile.push(base[base.length - 1]!);
+  const outside = 7 * rows;
+  // A giant barrel sponge is not a ribbed pot: its wall stands out in sharp-crested ridges a hand deep that wander,
+  // fork and break into knobs, and between them it is pitted.
+  const wall = (a: number, y: number): number => {
+    const wander = noise3(Math.cos(a) * 1.5, y * 2.2, Math.sin(a) * 1.5, seed + 3) - 0.5;
+    const crest = Math.pow(1 - Math.abs(Math.sin(a * ribs * 0.5 + ph + y * 1.4 + wander * 2.6)), 1.7);
+    const knob = noise3(Math.cos(a) * 7, y * 9, Math.sin(a) * 7, seed + 5) - 0.5;
+    const pit = noise3(Math.cos(a) * 17, y * 21, Math.sin(a) * 17, seed + 9) - 0.5;
+    return 1 + (0.19 * crest - 0.06 + 0.13 * knob * (0.35 + crest) + 0.035 * pit) * Math.min(1, y * 4 + 0.25);
+  };
+  const g = lathe(profile, radial, (a, i, y) => (i <= outside ? wall(a, y) : 1 + 0.03 * Math.sin(a * ribs + ph)), () => [0, 0], (i) => (i <= outside ? (0.55 * i) / outside : 0.62 + (0.38 * (i - outside)) / (profile.length - 1 - outside)));
   return finish([g], true);
 }
 

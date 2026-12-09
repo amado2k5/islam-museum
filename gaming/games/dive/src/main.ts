@@ -60,7 +60,7 @@ async function start(): Promise<void> {
   // the photographs and scans, when this host has them (?media=off draws the fallback on purpose)
   const media = await Media.open(quality.tier === "ultra" || quality.tier === "high" ? "2k" : "1k", quality.tier === "mobile" ? 2 : 8, query.get("media") === "off" ? "about:blank/" : undefined);
   if (quality.tier !== "mobile") await media.loadPairs(GROUND_PHOTOGRAPHS);
-  const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: query.has("comfort"), media });
+  const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: query.has("comfort"), media, motes: query.get("motes") !== "off" });
   const index = (await (await fetch(`${DATA}index.json`)).json()) as WorldIndex;
   const sight = Math.min(190, stage.quality.reach * 0.45);
   const recordNo = new Map(index.ids.map((id, i) => [id, i]));
