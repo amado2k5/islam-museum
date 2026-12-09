@@ -31,6 +31,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four work pages: Brookes's Gardens of Paradise (the Islamic garden from al-Andalus to the Ottomans), al-Suyuti's Lubab al-Nuqul (asbab al-nuzul, sura by sura, with his isnad assessments), and two Hassan pieces — the basit verses comparing sweet-empty speech to a mirage and the wafir verses to Rabi'a against Amir ibn al-Tufayl.
 - Four Mutanabbi ode pages: the khafif ode said in Egypt (not recited to Kafur, not naming him), the wafir ode on the army drawn up at al-Sunbus, the tawil praise of Abu al-Qasim Tahir al-Alawi and the tawil ode on Sayf al-Dawla's rebuilding of al-Hadath (343).
 - A Hassan page (two ramal verses to his wife Amra bint Samit of the Aws) and three more al-Muti'i titles: Haqiqat al-Islam (Cairo 1344), Tanbih al-Uqul al-Insaniyya (Cairo, the register's '1924 AH') and Hall al-Ramz (1908), the last two with the register's silence on their subject noted.
 - Three Mufaddaliyyat pages — Salama's 'Youth has gone' (basit, ba), alqama's 'If you ask me about women' (tawil, ba) and al-Hadira's 'Sumayya set out early' (kamil, ayn) — and Hassan's kamil satire of al-Harith ibn Awf al-Murri, with the museum's note that the satire is reported as literature.
