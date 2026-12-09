@@ -31,6 +31,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four Hassan pages: the wafir satire of Banu Abd al-Dar at Uhud (with the museum's note), the mutaqarib poem 'Alam Tadhir al-Ayn', the kamil verses on Quraysh that the edition counts as pre-Islamic, and the wafir 'Laqad Alimat Quraysh'.
 - Four poem pages: Hassan's tawil reply to Dirar ibn al-Khattab (the first poem he composed in Islam), his basit verses to Banu Sulaym on the conquest of Mecca, his basit poem recalling the Prophet and companions at Badr, and Mutanabbi's tawil ode praising Sayf al-Dawla in Shawwal 347.
 - Four work pages: Brookes's Gardens of Paradise (the Islamic garden from al-Andalus to the Ottomans), al-Suyuti's Lubab al-Nuqul (asbab al-nuzul, sura by sura, with his isnad assessments), and two Hassan pieces — the basit verses comparing sweet-empty speech to a mirage and the wafir verses to Rabi'a against Amir ibn al-Tufayl.
 - Four Mutanabbi ode pages: the khafif ode said in Egypt (not recited to Kafur, not naming him), the wafir ode on the army drawn up at al-Sunbus, the tawil praise of Abu al-Qasim Tahir al-Alawi and the tawil ode on Sayf al-Dawla's rebuilding of al-Hadath (343).
