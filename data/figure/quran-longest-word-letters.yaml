@@ -1,0 +1,61 @@
+id: figure/quran-longest-word-letters
+class: figure
+label:
+  ar: أطول كلمة في القرآن
+  en: The longest word in the Qur'an
+  ur: قرآن کا سب سے طویل لفظ
+  fr: Le mot le plus long du Coran
+  es: La palabra más larga del Corán
+  tr: Kur'an'daki en uzun kelime
+  id: Kata terpanjang dalam Al-Qur'an
+summary:
+  ar: 'أطول كلمة في المصحف فأسقيناكموه في سورة الحجر، إحدى عشرة حرفًا في كلمة واحدة — قال ابن خالويه: ليس في كلام العرب ولا في القرآن
+    أطول منها.'
+  en: The longest word in the mushaf is fa-asqaynakumuhu in sura al-Hijr, eleven letters in a single word — Ibn Khalawayh held that
+    neither Arabic speech nor the Qur'an has a longer one.
+  ur: مصحف کا سب سے طویل لفظ سورہ حجر کا فأسقیناکموہ ہے، ایک ہی لفظ میں گیارہ حروف — ابن خالویہ کے نزدیک نہ عربی کلام میں نہ قرآن میں
+    اس سے طویل ہے۔
+  fr: Le mot le plus long du mushaf est fa-asqaynakumuhu dans la sourate al-Hijr, onze lettres en un seul mot — Ibn Khalawayh soutenait
+    que ni la langue arabe ni le Coran n'en ont de plus long.
+  es: La palabra más larga del mushaf es fa-asqaynakumuhu en la sura al-Hiyr, once letras en una sola palabra — Ibn Jalawayh sostenía
+    que ni la lengua árabe ni el Corán tienen una más larga.
+  tr: Mushaftaki en uzun kelime, Hicr suresindeki fe-eskeynakumuhu'dur; tek kelimede on bir harftir — İbn Haleveyh'e göre ne Arapçada
+    ne Kur'an'da daha uzunu yoktur.
+  id: Kata terpanjang dalam mushaf ialah fa-asqaynakumuhu dalam surah al-Hijr, sebelas huruf dalam satu kata — Ibn Khalawaih berpendapat
+    tiada yang lebih panjang dalam bahasa Arab mahupun Al-Qur'an.
+unit:
+  ar: حرفًا
+  en: letters
+  ur: حروف
+  fr: lettres
+  es: letras
+  tr: harf
+  id: huruf
+nature: enumeration
+counted:
+  label:
+    ar: حروف أطول كلمة في المصحف
+    en: the letters of the longest word in the mushaf
+    ur: مصحف کے سب سے طویل لفظ کے حروف
+    fr: les lettres du mot le plus long du mushaf
+    es: las letras de la palabra más larga del mushaf
+    tr: mushaftaki en uzun kelimenin harfleri
+    id: huruf kata terpanjang dalam mushaf
+  about:
+  - concept/mushaf
+  - passage/quran-15-22
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 11

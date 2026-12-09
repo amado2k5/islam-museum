@@ -1,0 +1,54 @@
+id: figure/quran-bakkah-named
+class: figure
+label:
+  ar: ذكر اسم «بكة» في المصحف
+  en: The name “Bakka” in the mushaf
+  ur: مصحف میں نام «بکّہ»
+  fr: Le nom « Bakka » dans le mushaf
+  es: El nombre «Bakka» en el mushaf
+  tr: Mushafta “Bekke” adı
+  id: Nama “Bakkah” dalam mushaf
+summary:
+  ar: 'مرة واحدة في المصحف كله يرد اسم «بكة» بالباء — في آل عمران: «إن أول بيت وضع للناس للذي ببكة مباركا وهدى للعالمين» — الاسم القديم لمكة كما يفسره المفسرون.'
+  en: 'Once in the whole mushaf the name “Bakka” occurs with the ba — in Al ''Imran: “The first House established for the people is the one at Bakka, blessed and a guidance for the worlds” — the ancient name of Mecca as the commentators explain it.'
+  ur: 'پورے مصحف میں صرف ایک بار نام «بکّہ» باء کے ساتھ آیا ہے — آل عمران میں: «بے شک پہلا گھر جو لوگوں کے لیے رکھا گیا بکّہ میں ہے، مبارک اور جہانوں کے لیے ہدایت» — مفسرین کی وضاحت کے مطابق مکہ کا قدیم نام۔'
+  fr: 'Une seule fois dans tout le mushaf le nom « Bakka » apparaît avec le ba — dans Al ''Imran : « La première Maison établie pour les gens est celle de Bakka, bénie et guidée pour les mondes » — l''ancien nom de La Mecque selon les commentateurs.'
+  es: 'Una sola vez en todo el mushaf aparece el nombre «Bakka» con la ba — en Al ''Imran: «La primera Casa establecida para la gente es la de Bakka, bendita y guía para los mundos» — el nombre antiguo de La Meca según los comentaristas.'
+  tr: 'Bütün mushafta “Bekke” adı be ile yalnız bir kez geçer — Âl-i İmran''da: “İnsanlar için kurulan ilk ev Bekke''dekidir; mübarek ve âlemler için hidayettir” — müfessirlerin açıkladığı Mekke''nin eski adı.'
+  id: 'Hanya sekali dalam seluruh mushaf nama “Bakkah” muncul dengan ba — dalam Ali ''Imran: “Sesungguhnya rumah pertama yang dibangun untuk manusia adalah yang di Bakkah, yang diberkati dan menjadi petunjuk bagi semesta alam” — nama lama Mekah menurut para mufasir.'
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: exact
+counted:
+  label:
+    ar: موارد اسم بكة
+    en: the occurrences of the name Bakka
+    ur: نام بکّہ کے مواقع
+    fr: les occurrences du nom Bakka
+    es: las apariciones del nombre Bakka
+    tr: Bekke adının geçtiği yerler
+    id: kemunculan nama Bakkah
+  about:
+  - concept/mushaf
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 1

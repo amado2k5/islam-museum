@@ -1,0 +1,99 @@
+id: figure/kaaba-height
+class: figure
+label:
+  ar: ارتفاع الكعبة المشرفة
+  en: The height of the Kaaba
+  ur: کعبہ کی اونچائی
+  fr: La hauteur de la Kaaba
+  es: La altura de la Kaaba
+  tr: Kabe'nin yüksekliği
+  id: Ketinggian Kaabah
+summary:
+  ar: اثنا عشر مترًا وخمسة وتسعون سنتيمترًا ارتفاع الكعبة على بناء عبد الله بن الزبير الذي أبقاه عبد الملك بن مروان بعد هدم الحجاج —
+    فاستقر على هذا الارتفاع إلى اليوم. وكان في بناء إبراهيم على القياس المحوَّل ٤٫٣٢ مترًا، وفي بناء قريش ٨٫٦٤ — فارتفاع
+    البيت الحرام تاريخ من القياسات.
+  en: Twelve meters and ninety-five centimeters — the height of the Kaaba in Abdullah ibn al-Zubayr's construction, which Abd al-Malik
+    ibn Marwan kept after al-Hajjaj's demolition, and at which it has stood ever since. In Abraham's construction it measured, by the
+    converted units, 4.32 meters, and in Quraysh's 8.64 — the height of the House being a history of measurements.
+  ur: بارہ میٹر پچانوے سینٹی میٹر — عبداللہ بن زبیر کی تعمیر میں کعبہ کی اونچائی جسے عبدالملک بن مروان نے حجاج کی مسمار کے بعد برقرار
+    رکھا اور وہ آج تک اسی پر ہے۔ ابراہیم ⁦علیہ السلام⁩ کی تعمیر میں محوّل پیمانوں پر 4.32 میٹر اور قریش کی تعمیر میں 8.64 تھی — بیتِ
+    حرام کی اونچائی پیمائشوں کی تاریخ ہے۔
+  fr: Douze mètres et quatre-vingt-quinze centimètres — la hauteur de la Kaaba dans la construction d'Abdullah ibn al-Zubayr, qu'Abd
+    al-Malik ibn Marwan conserva après la démolition d'al-Hajjaj, et à laquelle elle est restée depuis. Dans la construction d'Abraham
+    elle mesurait, selon les unités converties, 4,32 mètres, et dans celle de Quraysh 8,64 — la hauteur de la Maison est une histoire
+    de mesures.
+  es: Doce metros y noventa y cinco centímetros — la altura de la Kaaba en la construcción de Abdullah ibn al-Zubayr, que Abd al-Malik
+    ibn Marwan mantuvo tras la demolición de al-Hayyay, y en la que permanece hasta hoy. En la construcción de Abraham medía, en unidades
+    convertidas, 4,32 metros, y en la de Quraysh 8,64 — la altura de la Casa es una historia de medidas.
+  tr: On iki metre doksan beş santim — Abdullah bin Zübeyr'in inşasındaki Kabe'nin yüksekliği; Abdülmelik bin Mervan, Haccac'ın yıkımından
+    sonra bunu korudu ve Kabe o zamandan beri bu yüksekliktedir. İbrahim'in (a.s.) inşasında çevrilmiş birimlerle 4,32 metre, Kureyş'in
+    inşasında ise 8,64 idi — Beyt'in yüksekliği bir ölçümler tarihidir.
+  id: Dua belas meter sembilan puluh lima sentimeter — ketinggian Kaabah pada binaan Abdullah ibn al-Zubair yang dikekalkan Abdul Malik
+    bin Marwan selepas perobohan al-Hajjaj, dan ia kekal begitu hingga hari ini. Pada binaan Ibrahim a.s. ia berukuran, mengikut unit
+    yang ditukarkan, 4.32 meter, dan pada binaan Quraisy 8.64 — ketinggian Rumah itu adalah sejarah ukuran.
+unit:
+  ar: مترًا
+  en: meters
+  ur: میٹر
+  fr: mètres
+  es: metros
+  tr: metre
+  id: meter
+nature: exact
+counted:
+  label:
+    ar: ارتفاع جدار الكعبة من الأرض إلى السطح
+    en: the height of the Kaaba's wall from ground to roof
+    ur: کعبہ کی دیوار کی زمین سے چھت تک اونچائی
+    fr: la hauteur du mur de la Kaaba du sol au toit
+    es: la altura del muro de la Kaaba del suelo al techo
+    tr: Kabe duvarının yerden çatıya yüksekliği
+    id: ketinggian dinding Kaabah dari tanah ke bumbung
+  about:
+  - concept/kaaba
+tags:
+- numbers-browser
+- numbers-places
+sources: &id001
+- source/saudipedia-kaaba-dimensions
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch8-2026-12-08
+  source: numbers lane batch 8 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 12.95
+variants:
+- value: 4.32
+  note:
+    ar: في بناء إبراهيم بالقياس المحوَّل
+    en: in Abraham's construction, by the converted units
+    ur: ابراہیم ⁦علیہ السلام⁩ کی تعمیر میں، محوّل پیمانوں پر
+    fr: dans la construction d'Abraham, en unités converties
+    es: en la construcción de Abraham, en unidades convertidas
+    tr: İbrahim'in inşasında, çevrilmiş birimlerle
+    id: pada binaan Ibrahim, mengikut unit ditukar
+  sources: *id001
+- value: 8.64
+  note:
+    ar: في بناء قريش قبل الإسلام
+    en: in Quraysh's pre-Islamic construction
+    ur: اسلام سے قبل قریش کی تعمیر میں
+    fr: dans la construction préislamique de Quraysh
+    es: en la construcción preislámica de Quraysh
+    tr: İslam öncesi Kureyş inşasında
+    id: pada binaan Quraisy sebelum Islam
+  sources: *id001
+- value: 13.1
+  note:
+    ar: في القياس الحديث الأعظمي
+    en: in the maximal modern measurement
+    ur: جدید زیادہ سے زیادہ پیمائش میں
+    fr: dans la mesure moderne maximale
+    es: en la medición moderna máxima
+    tr: modern azami ölçümde
+    id: dalam ukuran moden maksimum
+  sources: *id001

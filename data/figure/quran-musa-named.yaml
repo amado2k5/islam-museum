@@ -1,0 +1,61 @@
+id: figure/quran-musa-named
+class: figure
+label:
+  ar: ذكر اسم موسى في القرآن
+  en: The name of Moses in the Qur'an
+  ur: قرآن میں موسیٰ کا نام
+  fr: Le nom de Moïse dans le Coran
+  es: El nombre de Moisés en el Corán
+  tr: Kur'an'da Musa'nın adı
+  id: Nama Musa dalam Al-Qur'an
+summary:
+  ar: ورد اسم موسى في المصحف مئة وستًا وثلاثين مرة، أكثر من أي نبي آخر — تعدادًا على مدونة المصحف نفسه، باحتساب الاسم مجردًا ومع حروف
+    الوصل.
+  en: The name of Moses occurs in the mushaf one hundred and thirty-six times, more than any other prophet — an enumeration over the
+    mushaf text itself, counting the bare name and its occurrences with attached clitics.
+  ur: موسیٰ کا نام مصحف میں ایک سو چھتیس بار آیا ہے، کسی بھی دوسرے نبی سے زیادہ — خود مصحف کے متن پر کی گئی شمار، اسم کو مجرد اور حروف
+    وصل کے ساتھ ملایا گیا ہے۔
+  fr: Le nom de Moïse apparaît cent trente-six fois dans le mushaf, plus que tout autre prophète — un dénombrement sur le texte du mushaf
+    lui-même, comptant le nom nu et ses occurrences avec clitiques attachés.
+  es: El nombre de Moisés aparece ciento treinta y seis veces en el mushaf, más que cualquier otro profeta — una enumeración sobre el
+    texto del propio mushaf, contando el nombre desnudo y sus ocurrencias con clíticos.
+  tr: Musa'nın adı mushafta yüz otuz altı kez geçer; hiçbir peygamberin adı bu kadar çok anılmamıştır — mushaf metni üzerinden yapılan
+    ve yalın adı ile eklenmiş edatlı hallerini birlikte sayan bir dökümdür.
+  id: Nama Musa disebut dalam mushaf seratus tiga puluh enam kali, lebih banyak daripada nabi lain mana pun — enumerasi atas teks mushaf
+    itu sendiri, menghitung nama polos dan bentuknya dengan partikel terikat.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد الاسم في المصحف
+    en: the occurrences of the name in the mushaf
+    ur: مصحف میں نام کے مقامات
+    fr: les occurrences du nom dans le mushaf
+    es: las apariciones del nombre en el mushaf
+    tr: mushaftaki ad geçme yerleri
+    id: kemunculan nama dalam mushaf
+  about:
+  - concept/mushaf
+  - person/musa
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 136

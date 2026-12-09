@@ -1,0 +1,65 @@
+id: figure/quran-zakat-named
+class: figure
+label:
+  ar: كلمة «الزكاة» في المصحف
+  en: The word “al-zakah” in the mushaf
+  ur: مصحف میں لفظ «زکوٰۃ»
+  fr: Le mot « al-zakah » dans le mushaf
+  es: La palabra «al-zakah» en el mushaf
+  tr: Mushafta “zekât” kelimesi
+  id: Kata “al-zakah” dalam mushaf
+summary:
+  ar: ثمان وعشرون مرة ترد في المصحف كلمة «الزكاة» المعرفة بالألف واللام باحتسابها مفردة ومتصلة بأدوات الوصل — ومن عدّها مفردة بلغ ستًا وعشرين.
+  en: Twenty-eight times the definite word “al-zakah” occurs in the mushaf, counted standalone and with attached particles — the standalone form alone gives twenty-six.
+  ur: معرفہ لفظ «زکوٰۃ» مصحف میں اٹھائس بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ شمار کی گئی — صرف تنہا صورت سے چھبیس بنتا ہے۔
+  fr: Le mot défini « al-zakah » apparaît vingt-huit fois dans le mushaf, compté seul et avec particules attachées — la forme isolée donne vingt-six.
+  es: La palabra definida «al-zakah» aparece veintiocho veces en el mushaf, contada sola y con partículas unidas — la forma aislada da veintiséis.
+  tr: Belirli “zekât” kelimesi mushafta yirmi sekiz kez geçer; tek başına ve bağlı edatlarıyla sayılmıştır — yalnız yalın biçim yirmi altı eder.
+  id: Kata tertentu “al-zakah” muncul dua puluh lapan kali dalam mushaf, dihitung berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya dua puluh enam.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الزكاة المعرفة
+    en: the occurrences of the definite word al-zakah
+    ur: معرفہ لفظ زکوٰۃ کے مواقع
+    fr: les occurrences du mot défini al-zakah
+    es: las apariciones de la palabra definida al-zakah
+    tr: belirli zekât kelimesinin geçtiği yerler
+    id: kemunculan kata tertentu al-zakah
+  about:
+  - concept/mushaf
+  - concept/zakat
+tags:
+- numbers-browser
+- numbers-quran-text
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 28
+variants:
+- value: 26
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

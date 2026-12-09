@@ -1,0 +1,56 @@
+id: figure/masjid-haram-capacity
+class: figure
+label:
+  ar: طاقة المسجد الحرام الاستيعابية
+  en: The capacity of the Grand Mosque
+  ur: مسجد الحرام کی گنجائش
+  fr: La capacité de la Grande Mosquée
+  es: La capacidad de la Gran Mezquita
+  tr: Mescid-i Haram'ın kapasitesi
+  id: Kapasitas Masjidil Haram
+summary:
+  ar: نحو ثلاثة ملايين مصلّ الطاقة التقديرية للمسجد الحرام في أكبر مساحات المساجد في العالم ⁦(نحو ١٫٥ مليون متر مربع)⁩ — بحسب صفحة المسجد الحرام في الموسوعة السعودية، والطاقة تتبدل مع مراحل التوسع الثالث الجارية فالعدد حينيّ.
+  en: About three million worshippers is the estimated capacity of the Grand Mosque, the world's largest mosque by area at about 1.5 million square metres — per the Saudipedia Grand Mosque page; the capacity keeps shifting with the ongoing phases of the Third Expansion, so the number is of this date.
+  ur: تقریباً تیس لاکھ نمازیوں کی گنجائش مسجد الحرام کی تخمینی طاقت ہے، جو رقبے کے اعتبار سے دنیا کی سب سے بڑی مسجد ہے ⁦(تقریباً ڈیڑھ ملین مربع میٹر)⁩ — سعودی دائرۃ المعارف کے صفحے کے مطابق؛ تیسری توسیع کے مراحل جاری ہیں اس لیے یہ عدد اسی تاریخ کا ہے۔
+  fr: 'Environ trois millions de fidèles : la capacité estimée de la Grande Mosquée, la plus grande mosquée du monde en superficie avec environ 1,5 million de mètres carrés — selon la page Saudipedia ; la capacité évolue avec les phases de la Troisième Extension, le nombre est donc à cette date.'
+  es: Unos tres millones de fieles es la capacidad estimada de la Gran Mezquita, la mayor del mundo en superficie con unos 1,5 millones de metros cuadrados — según la página de Saudipedia ; la capacidad sigue cambiando con las fases de la Tercera Expansión, por lo que la cifra es de esta fecha.
+  tr: Yaklaşık üç milyon kişi, alan itibarıyla dünyanın en büyük camii olan (yaklaşık 1,5 milyon m²) Mescid-i Haram'ın tahmini kapasitesidir — Saudipedia sayfasına göre; Üçüncü Genişletme etapları sürdüğünden sayı bu tarih içindir.
+  id: Sekitar tiga juta jemaah adalah kapasitas anggaran Masjidil Haram, masjid terluas di dunia dengan luas sekitar 1,5 juta meter persegi — menurut halaman Saudipedia ; kapasitas terus berubah dengan fase-fase Perluasan Ketiga, jadi angka ini setakat tarikh ini.
+unit:
+  ar: مصلّ
+  en: worshippers
+  ur: نمازی
+  fr: fidèles
+  es: fieles
+  tr: kişi
+  id: jemaah
+nature: estimate
+volatile: true
+as_of: '2023-02-14'
+counted:
+  label:
+    ar: طاقة المسجد الحرام اليوم
+    en: the Grand Mosque's capacity today
+    ur: آج مسجد الحرام کی گنجائش
+    fr: la capacité actuelle de la Grande Mosquée
+    es: la capacidad actual de la Gran Mezquita
+    tr: Mescid-i Haram'ın bugünkü kapasitesi
+    id: kapasitas Masjidil Haram hari ini
+  about:
+  - building/masjid-al-haram
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-grand-mosque
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 3000000

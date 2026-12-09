@@ -1,0 +1,76 @@
+id: figure/quran-qul-command
+class: figure
+label:
+  ar: أمر «قل» في المصحف
+  en: The command 'say' in the mushaf
+  ur: مصحف میں حکمِ ”کہہ دیجیے“
+  fr: L'injonction « dis » dans le mushaf
+  es: La orden « di » en el mushaf
+  tr: Mushaftaki 'de' emri
+  id: Perintah 'katakanlah' dalam mushaf
+summary:
+  ar: ثلاثمئة وثلاث وثلاثون مرة ورد فيها الأمر «قل» في المصحف — تعداد المتحف على النص المجمّد من تنزيل باحتساب الكلمة مفردة وبالفاء
+    والواو ⁦(فقل، وقل)⁩، وهي غالبًا خطاب للنبي أن يبلغ، حتى صارت «قل» علامة على منهج التبليغ في القرآن.
+  en: Three hundred and thirty-three times the command 'say' occurs in the mushaf — the museum's enumeration over the frozen Tanzil
+    text, counting the word standalone and with fa' and waw (fa-qul, wa-qul). Most often it addresses the Prophet, God bless him and
+    grant him peace, to convey — until 'say' became the mark of the Qur'an's method of proclamation.
+  ur: مصحف میں حکم ”کہہ“ تین سو تینتیس بار آیا — تنزیل کے منجمد متن پر عجائب گھر کی شمار، لفظ کو تنہا اور ف اور واو کے ساتھ ⁦(فقل، وقل)⁩
+    گنا گیا۔ زیادہ تر یہ خطاب نبی کو ہے کہ وہ پہنچا دے، یہاں تک کہ ”کہہ“ قرآن کے منہجِ تبلیغ کی علامت بن گئی۔
+  fr: Trois cent trente-trois fois l'injonction « dis » apparaît dans le mushaf — le dénombrement du musée sur le texte Tanzil gelé,
+    comptant le mot seul et avec fa' et waw (fa-qul, wa-qul). Le plus souvent elle s'adresse au Prophète, que Dieu le bénisse et lui
+    accorde la paix, pour qu'il transmette — au point que « dis » est devenue la marque de la méthode coranique de proclamation.
+  es: Trescientas treinta y tres veces aparece la orden 'di' en el mushaf — enumeración del museo sobre el texto Tanzil congelado, contando
+    la palabra sola y con fa' y waw (fa-qul, wa-qul). La mayoría de las veces se dirige al Profeta, que Dios lo bendiga y le conceda
+    la paz, para que transmita — hasta el punto de que 'di' se convirtió en la marca del método coránico de proclamación.
+  tr: '''De'' emri mushafta üç yüz otuz üç kez geçer — dondurulmuş Tanzil metni üzerinde müzenin dökümü; kelime tek başına ve fe/vav
+    ile (fe-kul, ve-kul) sayılmıştır. Çoğunlukla Peygamber''e (s.a.v.) tebliğ etmesi için hitap eder — öyle ki ''de'', Kur''an''ın tebliğ
+    yönteminin simgesi oldu.'
+  id: Tiga ratus tiga puluh tiga kali perintah 'katakanlah' disebut dalam mushaf — enumerasi muzium ke atas teks Tanzil beku, mengira
+    perkataan itu sendirian dan dengan fa' serta waw (faqul, waqul). Kebanyakannya ditujukan kepada Nabi untuk disampaikan — sehingga
+    'katakanlah' menjadi tanda kaedah penyampaian Al-Qur'an.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد الأمر «قل» في المصحف
+    en: the occurrences of the command 'say' in the mushaf
+    ur: مصحف میں حکم ”کہہ“ کے مقامات
+    fr: les occurrences de l'injonction « dis » dans le mushaf
+    es: las apariciones de la orden 'di' en el mushaf
+    tr: mushafta 'de' emrinin geçtiği yerler
+    id: kemunculan perintah 'katakanlah' dalam mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch7-2026-12-08
+  source: numbers lane batch 7 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 333
+variants:
+- value: 294
+  note:
+    ar: الكلمة مفردة بلا واو ولا فاء
+    en: the word standalone without waw or fa'
+    ur: بغیر واو اور ف کے تنہا لفظ
+    fr: le mot seul sans waw ni fa'
+    es: la palabra sola sin waw ni fa'
+    tr: vav ve fe olmadan tek başına kelime
+    id: perkataan sendirian tanpa waw atau fa'
+  sources: *id001

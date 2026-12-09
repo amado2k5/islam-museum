@@ -1,0 +1,84 @@
+id: figure/prophet-ghazawat
+class: figure
+label:
+  ar: غزوات النبي التي غزاها بنفسه
+  en: The expeditions the Prophet led in person
+  ur: غزوات جن کی قیادت خود نبی نے فرمائی
+  fr: Les expéditions que le Prophète mena en personne
+  es: Las expediciones que el Profeta dirigió en persona
+  tr: Peygamberin bizzat komuta ettiği gazveler
+  id: Ekspedisi yang dipimpin sendiri oleh Nabi
+summary:
+  ar: عدّ ابن القيم في زاد المعاد غزوات النبي التي غزاها بنفسه فكانت سبعًا وعشرين غزوة في عشر سنين من الهجرة، وقيل خمس وعشرين وقيل تسع
+    وعشرين — قاتل منها في تسع.
+  en: Ibn al-Qayyim counts in Zad al-Ma'ad the expeditions the Prophet led in person as twenty-seven in the ten years after the Hijra;
+    some said twenty-five and some twenty-nine — he himself fought in nine of them.
+  ur: ابن قیم نے زاد المعاد میں نبی کے ان غزوات کی گنتی کی جن کی قیادت انہوں نے خود فرمائی تو وہ ہجرت کے بعد دس سالوں میں ستائیس بنیں؛
+    بعض کے نزدیک پچیس اور بعض کے نزدیک انتیس — ان میں سے نو میں انہوں نے خود قتال فرمایا۔
+  fr: Ibn al-Qayyim dénombre dans Zad al-Ma'ad vingt-sept expéditions menées par le Prophète en personne dans les dix ans qui suivirent
+    l'Hégire ; certains en comptent vingt-cinq, d'autres vingt-neuf — il combattit lui-même en neuf d'entre elles.
+  es: Ibn al-Qayyim cuenta en Zad al-Ma'ad veintisiete expediciones dirigidas por el Profeta en persona en los diez años posteriores
+    a la Hégira; algunos dijeron veinticinco y otros veintinueve — él mismo combatió en nueve.
+  tr: İbn Kayyim, Zadü'l-Mead'de Peygamberin hicretten sonraki on yıl içinde bizzat komuta ettiği gazveleri yirmi yedi olarak sayar;
+    kimi yirmi beş kimi yirmi dokuz demiştir — bunların dokuzunda bizzat savaştı.
+  id: Ibn Qayyim dalam Zad al-Ma'ad menghitung dua puluh tujuh ekspedisi yang dipimpin sendiri oleh Nabi dalam sepuluh tahun selepas
+    Hijrah; ada yang mengatakan dua puluh lima dan ada yang mengatakan dua puluh sembilan — baginda sendiri berperang dalam sembilan
+    daripadanya.
+unit:
+  ar: غزوة
+  en: expeditions
+  ur: غزوے
+  fr: expéditions
+  es: expediciones
+  tr: gazve
+  id: ekspedisi
+nature: enumeration
+counted:
+  label:
+    ar: الغزوات التي قادها النبي بنفسه
+    en: the expeditions the Prophet led in person
+    ur: وہ غزوے جن کی قیادت خود نبی نے فرمائی
+    fr: les expéditions menées par le Prophète en personne
+    es: las expediciones dirigidas por el Profeta en persona
+    tr: Peygamberin bizzat komuta ettiği gazveler
+    id: ekspedisi yang dipimpin sendiri Nabi
+  about:
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/zad-al-maad-ibn-al-qayyim
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 27
+variants:
+- value: 25
+  note:
+    ar: قول من عدّها خمسًا وعشرين
+    en: the count of those who reckoned twenty-five
+    ur: پچیس کی گنتی کرنے والوں کا قول
+    fr: le compte de ceux qui en dénombraient vingt-cinq
+    es: el recuento de quienes contaban veinticinco
+    tr: yirmi beş sayanların görüşü
+    id: hitungan mereka yang membilang dua puluh lima
+  sources:
+  - source/zad-al-maad-ibn-al-qayyim
+- value: 29
+  note:
+    ar: قول من عدّها تسعًا وعشرين
+    en: the count of those who reckoned twenty-nine
+    ur: انتیس کی گنتی کرنے والوں کا قول
+    fr: le compte de ceux qui en dénombraient vingt-neuf
+    es: el recuento de quienes contaban veintinueve
+    tr: yirmi dokuz sayanların görüşü
+    id: hitungan mereka yang membilang dua puluh sembilan
+  sources:
+  - source/zad-al-maad-ibn-al-qayyim

@@ -1,0 +1,87 @@
+id: figure/bukhari-hadith-count
+class: figure
+label:
+  ar: أحاديث صحيح البخاري
+  en: The hadiths of Sahih al-Bukhari
+  ur: صحیح بخاری کی احادیث
+  fr: Les hadiths du Sahih d'al-Bukhari
+  es: Los hadices del Sahih de al-Bujari
+  tr: Sahih-i Buhari'nin hadisleri
+  id: Hadis-hadis Sahih al-Bukhari
+summary:
+  ar: 'أحاديث صحيح البخاري غير المكررة ألفان وستمئة واثنان كما عدّها ابن حجر في مقدمة فتح الباري — وهو نفسه الذي اختارها البخاري مما
+    روي عن النبي. أما بعدّ التكرار عبر الأبواب فالأعداد تختلف: أشهرها ٧٥٦٣ على ترقيم محمد فؤاد عبد الباقي.'
+  en: 'The un-repeated hadiths of Sahih al-Bukhari number two thousand six hundred and two as Ibn Hajar counted them in the introduction
+    to Fath al-Bari. Counting repetitions across the chapters the numbers differ: the most familiar is 7,563 in Muhammad Fu''ad Abd
+    al-Baqi''s numbering.'
+  ur: 'صحیح بخاری کی غیر مکرر احادیث دو ہزار چھ سو دو ہیں جیسا کہ ابن حجر نے فتح الباری کے مقدمے میں گنیں۔ ابواب میں تکرار ملا کر گننے
+    پر اعداد مختلف ہیں: سب سے مشہور محمد فؤاد عبدالباقی کی ترتیب سے ۷۵۶۳ ہے۔'
+  fr: 'Les hadiths non répétés du Sahih d''al-Bukhari sont au nombre de deux mille six cent deux selon le dénombrement d''Ibn Hajar
+    dans l''introduction du Fath al-Bari. En comptant les répétitions à travers les chapitres, les nombres varient : le plus connu est
+    7 563 dans la numérotation de Muhammad Fu''ad Abd al-Baqi.'
+  es: 'Los hadices no repetidos del Sahih de al-Bujari suman dos mil seiscientos dos según el recuento de Ibn Hajar en la introducción
+    del Fath al-Bari. Contando las repeticiones a lo largo de los capítulos las cifras difieren: la más conocida es 7.563 en la numeración
+    de Muhammad Fu''ad Abd al-Baqi.'
+  tr: 'Buhari''nin Sahih''indeki tekrarsız hadisler, İbn Hacer''in Fethü''l-Bari mukaddimesindeki sayımına göre iki bin altı yüz ikidir.
+    Bablar arasındaki tekrarlar da sayıldığında rakamlar değişir: en meşhuru Muhammed Fuad Abdulbaki''nin numaralandırmasındaki 7.563''tür.'
+  id: 'Hadis Sahih al-Bukhari yang tidak berulang berjumlah dua ribu enam ratus dua mengikut kiraan Ibn Hajar dalam pendahuluan Fath
+    al-Bari. Dengan mengira ulangan merentasi bab, angkanya berbeza: yang paling masyhur ialah 7,563 mengikut penomboran Muhammad Fuad
+    Abd al-Baqi.'
+unit:
+  ar: حديثًا
+  en: hadiths
+  ur: احادیث
+  fr: hadiths
+  es: hadices
+  tr: hadis
+  id: hadis
+nature: enumeration
+counted:
+  label:
+    ar: أحاديث الجامع الصحيح غير المكررة
+    en: the un-repeated hadiths of the authentic compendium
+    ur: جامع صحیح کی غیر مکرر احادیث
+    fr: les hadiths non répétés du recueil authentique
+    es: los hadices no repetidos del compendio auténtico
+    tr: sahih camideki tekrarsız hadisler
+    id: hadis tidak berulang dalam himpunan sahih
+  about:
+  - work/bukhari-encyclopedia
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/fath-al-bari
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch3-2026-12-08
+  source: numbers lane batch 3 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 2602
+variants:
+- value: 7563
+  note:
+    ar: باحتساب المكرر على ترقيم محمد فؤاد عبد الباقي المطبوع
+    en: counting repetitions, in Muhammad Fu'ad Abd al-Baqi's printed numbering
+    ur: مکرر کو ملا کر، محمد فؤاد عبدالباقی کی مطبوعہ ترتیب کے مطابق
+    fr: en comptant les répétitions, selon la numérotation imprimée de Muhammad Fu'ad Abd al-Baqi
+    es: contando repeticiones, según la numeración impresa de Muhammad Fu'ad Abd al-Baqi
+    tr: tekrarlar dahil, Muhammed Fuad Abdulbaki'nin matbu numaralandırmasına göre
+    id: dengan ulangan, mengikut penomboran cetakan Muhammad Fuad Abd al-Baqi
+  sources:
+  - source/fath-al-bari
+- value: 7275
+  note:
+    ar: عدد ابن الصلاح والنووي
+    en: the count of Ibn al-Salah and al-Nawawi
+    ur: ابن الصلاح اور نووی کی گنتی
+    fr: le compte d'Ibn al-Salah et al-Nawawi
+    es: el recuento de Ibn al-Salah y an-Nawawi
+    tr: İbn Salah ve Nevevi'nin sayımı
+    id: kiraan Ibn al-Salah dan al-Nawawi
+  sources:
+  - source/fath-al-bari

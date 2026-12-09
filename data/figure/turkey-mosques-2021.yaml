@@ -1,0 +1,67 @@
+id: figure/turkey-mosques-2021
+class: figure
+label:
+  ar: مساجد تركيا
+  en: The mosques of Turkey
+  ur: ترکی کی مسجدیں
+  fr: Les mosquées de Turquie
+  es: Las mezquitas de Turquía
+  tr: Türkiye'deki camiler
+  id: Masjid-masjid Turki
+summary:
+  ar: تسعة وثمانون ألفًا وثمانمئة وسبعة عشر مسجدًا في عموم تركيا بنهاية ٢٠٢١ على عدّ رئاسة الشؤون الدينية ⁦(ديانيت)⁩ في إحصاءاتها الرسمية — أكثرها إسطنبول ٣٬٥٥٥ ثم قونية ٣٬٢٥٥ — والعدد يتزايد كل عام فهو حينيّ.
+  en: Eighty-nine thousand eight hundred and seventeen mosques across Turkey at the end of 2021 on the count of the Presidency of Religious Affairs (Diyanet) in its official statistics — Istanbul leading with 3,555, then Konya with 3,255 — and the count rises every year, so it is of this date.
+  ur: نواسی ہزار آٹھ سو سترہ مسجدیں پورے ترکی میں ٢٠٢١ کے آخر تک، دائرة الشؤون الدينيہ ⁦(دیانت)⁩ کی سرکاری شماریات کے شمار پر — سب سے زیادہ استنبول میں ٣٬٥٥٥، پھر قونیہ میں ٣٬٢٥٥ — ہر سال تعداد بڑھتی ہے اس لیے یہ عدد اسی تاریخ کا ہے۔
+  fr: Quatre-vingt-neuf mille huit cent dix-sept mosquées dans toute la Turquie à la fin de 2021, d'après le dénombrement de la Présidence des Affaires religieuses (Diyanet) dans ses statistiques officielles — Istanbul en tête avec 3 555, puis Konya avec 3 255 — le total croît chaque année, il est donc à cette date.
+  es: Ochenta y nueve mil ochocientas diecisiete mezquitas en toda Turquía a finales de 2021 según el recuento de la Presidencia de Asuntos Religiosos (Diyanet) en sus estadísticas oficiales — Estambul a la cabeza con 3 555, luego Konya con 3 255 — la cifra crece cada año, por lo que es de esta fecha.
+  tr: Türkiye genelinde 2021 sonu itibarıyla Diyanet İşleri Başkanlığı'nın resmî istatistiklerindeki sayıya göre seksen dokuz bin sekiz yüz on yedi cami — en çok İstanbul'da 3.555, sonra Konya'da 3.255 — sayı her yıl arttığından bu tarih içindir.
+  id: Lapan puluh sembilan ribu lapan ratus tujuh belas masjid di seluruh Turki pada akhir 2021 mengikut banci Jabatan Hal Ehwal Agama (Diyanet) dalam statistik rasminya — Istanbul mendahului dengan 3.555, kemudian Konya 3.255 — bilangan bertambah setiap tahun, jadi angka ini setakat tarikh ini.
+unit:
+  ar: مسجد
+  en: mosques
+  ur: مسجدیں
+  fr: mosquées
+  es: mezquitas
+  tr: cami
+  id: masjid
+nature: enumeration
+volatile: true
+as_of: '2021-12-31'
+counted:
+  label:
+    ar: مساجد الجمهورية التركية في عدّ ديانيت
+    en: the Republic of Turkey's mosques on Diyanet's count
+    ur: دعائنت کی گنتی میں ترکی کی مسجدیں
+    fr: les mosquées de la République de Turquie au dénombrement de Diyanet
+    es: las mezquitas de la República de Turquía en el recuento de Diyanet
+    tr: Diyanet sayımına göre Türkiye Cumhuriyeti'nin camileri
+    id: masjid Republik Turki mengikut banci Diyanet
+  about:
+  - place/turkey
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/diyanet-istatistikler
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 89817
+variants:
+- value: 82693
+  note:
+    ar: عدّ السلسلة نفسها سنة ٢٠١١
+    en: the same series' 2011 count
+    ur: اسی سلسلے کی ٢٠١١ گنتی
+    fr: le dénombrement de 2011 de la même série
+    es: el recuento de 2011 de la misma serie
+    tr: aynı serinin 2011 sayımı
+    id: bancian 2011 siri yang sama
+  sources:
+  - source/diyanet-istatistikler

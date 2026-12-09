@@ -54,7 +54,7 @@ if (JSON.stringify(kinds.award) !== JSON.stringify(awardKinds)) {
 
 export const CLASSES = [
   "person", "group", "polity", "event", "period", "journey", "place", "building", "object",
-  "media", "work", "passage", "quote", "concept", "language", "practice", "exhibit", "question", "source", "dataset", "listing", "screen", "job", "invention", "award", "course", "sport",
+  "media", "work", "passage", "quote", "concept", "language", "practice", "exhibit", "question", "source", "dataset", "listing", "screen", "job", "invention", "award", "course", "sport", "figure",
 ] as const;
 
 const ref = (name: string) => ({ $ref: `_base.schema.json#/$defs/${name}` });
@@ -568,6 +568,37 @@ const classProps: Record<string, { properties: any; required?: string[]; defs?: 
       significance: L,
     },
     required: ["text", "attributions"],
+  },
+  figure: {
+    // Islam in Numbers Browser (docs/plan/98-numbers-browser.md): one sourced number per record. `value` or the
+    // `value_min`/`value_max` pair states the count; `nature` says whether the text states it exactly, it is an
+    // enumeration over a defined corpus, or a named source's estimate; a volatile figure carries `as_of`.
+    properties: {
+      value: { type: "number" },
+      value_min: { type: "number" },
+      value_max: { type: "number" },
+      unit: L,
+      nature: enm(["exact", "enumeration", "estimate"]),
+      volatile: { type: "boolean" },
+      as_of: str,
+      counted: { type: "object", additionalProperties: false, required: ["label"], properties: {
+        label: L,
+        about: entityRefs,
+      } },
+      scope: { type: "object", additionalProperties: false, properties: {
+        date: D,
+        places: entityRefs,
+      } },
+      variants: { type: "array", items: { type: "object", additionalProperties: false, required: ["sources"], properties: {
+        value: { type: "number" },
+        value_min: { type: "number" },
+        value_max: { type: "number" },
+        unit: L,
+        note: L,
+        sources: sourcesReq,
+      } } },
+    },
+    required: ["nature", "unit", "counted"],
   },
   concept: {
     properties: { ...kind("concept"), term: { type: "object", additionalProperties: str },

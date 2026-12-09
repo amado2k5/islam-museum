@@ -1,0 +1,53 @@
+id: figure/quran-surahs
+class: figure
+label:
+  ar: عدد سور القرآن
+  en: The surahs of the Qur'an
+  ur: قرآن کی سورتوں کی تعداد
+  fr: Le nombre de sourates du Coran
+  es: El número de suras del Corán
+  tr: Kur'an'daki sure sayısı
+  id: Jumlah surah dalam Al-Qur'an
+summary:
+  ar: سور القرآن الكريم 114 سورة، من الفاتحة إلى الناس — عدد مجمع عليه في مصاحف العالم الإسلامي كلها.
+  en: The Qur'an has 114 surahs, from al-Fatiha to al-Nas — a count agreed in every mushaf of the Muslim world.
+  ur: قرآن مجید کی سورتیں 114 ہیں، الفاتحہ سے الناس تک — تمام اسلامی مصاحف پر متفق گنتی۔
+  fr: Le Coran compte 114 sourates, d'al-Fatiha à an-Nas — un compte sur lequel tous les mushafs du monde musulman s'accordent.
+  es: El Corán tiene 114 suras, de al-Fatiha a an-Nas — un recuento en el que concuerdan todos los mushafs del mundo musulmán.
+  tr: Kur'an, Fatiha'dan Nas'a kadar 114 suredir — İslam dünyasının bütün mushaflarında üzerinde ittifak edilen bir sayı.
+  id: Al-Qur'an memiliki 114 surah, dari al-Fatihah hingga an-Nas — hitungan yang disepakati di seluruh mushaf dunia Muslim.
+unit:
+  ar: سورة
+  en: surahs
+  ur: سورتیں
+  fr: sourates
+  es: suras
+  tr: sure
+  id: surah
+nature: exact
+counted:
+  label:
+    ar: سور المصحف
+    en: the surahs of the mushaf
+    ur: مصحف کی سورتیں
+    fr: les sourates du mushaf
+    es: las suras del mushaf
+    tr: mushafın sureleri
+    id: surah-surah mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 114

@@ -1,0 +1,69 @@
+id: figure/cordoba-library-volumes
+class: figure
+label:
+  ar: كتب مكتبة الحكم الثاني بقرطبة
+  en: The books of al-Hakam II's library in Cordoba
+  ur: قرطبہ میں حکم ثانی کی کتب خانے کی کتابیں
+  fr: Les livres de la bibliothèque d'al-Hakam II à Cordoue
+  es: Los libros de la biblioteca de al-Hakam II en Córdoba
+  tr: Kurtuba'da II. el-Hakem'in kütüphanesindeki kitaplar
+  id: Kitab-kitab perpustakaan al-Hakam II di Kordoba
+summary:
+  ar: تروي المصادر الأندلسية منذ ابن حزم أن مكتبة الحكم المستنصر ⁦(ت 366هـ)⁩ ضمت نحو أربعمائة ألف كتاب ⁦(مجلد)⁩ وأن فهرسها وحده أربعة
+    وأربعون مجلدًا — تقدير منقول عن المؤرخين وقد نبّه علماء حديثون على مبالغته، وهو معروض كما ورد بلا ترجيح.
+  en: The Andalusi sources since Ibn Hazm report that the library of al-Hakam al-Mustansir (d. 366 AH) held some four hundred thousand
+    books (mujallad) and that its catalogue alone filled forty-four volumes — an estimate transmitted from the chroniclers which modern
+    scholars caution is hyperbole; it is shown as reported, with no verdict.
+  ur: اندلسی مآخذ ابن حزم سے روایت کرتے ہیں کہ حکم مستنصر ⁦(وفات 366ھ)⁩ کی کتب خانے میں تقریباً چار لاکھ کتابیں ⁦(مجلد)⁩ تھیں اور اس
+    کا فہرست اکیلا چوالیس جلدوں میں تھا — مؤرخین سے منقول تخمینہ جسے جدید علماء مبالغہ قرار دیتے ہیں؛ جیسا آیا ہے ویسا دکھایا گیا، بغیر
+    فیصلے کے۔
+  fr: Les sources andalouses depuis Ibn Hazm rapportent que la bibliothèque d'al-Hakam al-Mustansir (m. 366 H) comptait quelque quatre
+    cent mille livres (mujallad) et que son catalogue seul remplissait quarante-quatre volumes — une estimation transmise par les chroniqueurs
+    que les savants modernes jugent exagérée ; elle est montrée telle que rapportée, sans verdict.
+  es: Las fuentes andalusíes desde Ibn Hazm relatan que la biblioteca de al-Hakam al-Mustansir (m. 366 H) contenía unos cuatrocientos
+    mil libros (mujallad) y que su catálogo solo llenaba cuarenta y cuatro volúmenes — una estimación transmitida por los cronistas
+    que los estudiosos modernos consideran exagerada; se muestra tal como se transmitió, sin veredicto.
+  tr: Endülüs kaynakları İbn Hazm'dan beri el-Hakem el-Mustansır'ın (ö. 366 H) kütüphanesinin yaklaşık dört yüz bin kitap (mücelled)
+    barındırdığını ve yalnız kataloğunun kırk dört cilt tuttuğunu aktarır — modern âlimlerin abartılı bulduğu, vakayinüvislerden aktarılan
+    bir tahmin; aktarıldığı gibi gösterilir, hüküm verilmez.
+  id: Sumber-sumber Andalusia sejak Ibn Hazm melaporkan bahwa perpustakaan al-Hakam al-Mustansir (w. 366 H) memuat sekitar empat ratus
+    ribu kitab (mujallad) dan katalognya saja mengisi empat puluh empat jilid — estimasi yang diriwayatkan para penulis sejarah yang
+    oleh ulama modern dianggap berlebihan; ditampilkan sebagaimana diriwayatkan, tanpa putusan.
+unit:
+  ar: كتابًا
+  en: books (mujallad)
+  ur: کتابیں ⁦(مجلد)⁩
+  fr: livres (mujallad)
+  es: libros (mujallad)
+  tr: kitap (mücelled)
+  id: kitab (mujallad)
+nature: estimate
+counted:
+  label:
+    ar: مجلدات مكتبة قصر قرطبة
+    en: the volumes of the palace library of Cordoba
+    ur: قرطبہ کے شاہی کتب خانے کی جلدیں
+    fr: les volumes de la bibliothèque du palais de Cordoue
+    es: los volúmenes de la biblioteca del alcázar de Córdoba
+    tr: Kurtuba saray kütüphanesinin ciltleri
+    id: jilid-jilid perpustakaan istana Kordoba
+  about: []
+scope:
+  date:
+    edtf: 0961/0976
+    precision: year
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/wasserstein-hakam-library-2012
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 400000

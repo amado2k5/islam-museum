@@ -1,0 +1,53 @@
+id: figure/kaaba-hijr-wall
+class: figure
+label:
+  ar: ضلع الكعبة المواجه للحِجر
+  en: The Kaaba's wall facing the Hijr
+  ur: کعبہ کی حطیم کی طرف والی دیوار
+  fr: Le mur de la Kaaba face au Hijr
+  es: La pared de la Kaaba frente al Hijr
+  tr: Kâbe'nin Hicr'e bakan duvarı
+  id: Dinding Kaabah menghadap Hijir
+summary:
+  ar: تسعة أمتار وتسعون سنتيمترًا طول ضلع الكعبة الواقع بين الركن الشامي والركن الغربي — وهو الضلع المواجه للحِجر إسماعيل، على صفحة أبعاد الكعبة الموثقة في الموسوعة السعودية.
+  en: Nine metres and ninety centimetres is the length of the Kaaba's side between the Levantine corner and the Western corner — the side facing the Hijr of Isma'il, on the verified Kaaba-dimensions page of the Saudi encyclopaedia.
+  ur: نو میٹر نوے سینٹی میٹر کعبہ کے اس ضلع کی لمبائی ہے جو رکنِ شامی اور رکنِ غربی کے درمیان ہے — یہی وہ ضلع ہے جو حطیمِ اسماعیل کے سامنے ہے، سعودی دائرۃ المعارف کے مصدقہ صفحۂ ابعادِ کعبہ پر۔
+  fr: Neuf mètres quatre-vingt-dix centimètres mesure le côté de la Kaaba entre le coin levantin et le coin occidental — le côté faisant face au Hijr d'Isma'il, sur la page vérifiée des dimensions de la Kaaba de l'encyclopédie saoudienne.
+  es: Nueve metros noventa centímetros mide el lado de la Kaaba entre la esquina levantina y la esquina occidental — el lado que da al Hijr de Isma'il, en la página verificada de dimensiones de la enciclopedia saudí.
+  tr: Dokuz metre doksan santim, Kâbe'nin Şâmî köşesi ile Garbî köşesi arasındaki kenarının uzunluğudur — İsmail'in Hicr'ine bakan kenar; Suudi ansiklopedisinin doğrulanmış Kâbe boyutları sayfasına göre.
+  id: Sembilan meter sembilan puluh sentimeter panjang sisi Kaabah antara penjuru Syami dan penjuru Barat — sisi yang menghadap Hijir Ismail, pada halaman dimensi Kaabah yang disahkan dalam ensiklopedia Saudi.
+unit:
+  ar: متر
+  en: metres
+  ur: میٹر
+  fr: mètres
+  es: metros
+  tr: metre
+  id: meter
+nature: exact
+counted:
+  label:
+    ar: الضلع المواجه للحِجر بين الركنين الشامي والغربي
+    en: the Hijr-facing side between the Levantine and Western corners
+    ur: رکنِ شامی اور رکنِ غربی کے درمیان حطیم کی طرف والا ضلع
+    fr: le côté face au Hijr entre les coins levantin et occidental
+    es: el lado frente al Hijr entre las esquinas levantina y occidental
+    tr: Şâmî ve Garbî köşeleri arasında Hicr'e bakan kenar
+    id: sisi menghadap Hijir antara penjuru Syami dan Barat
+  about:
+  - building/kaaba
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-kaaba-dimensions
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 12 (docs/plan/98-numbers-browser.md); verified against registered sources
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 9.9

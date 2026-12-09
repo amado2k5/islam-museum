@@ -1,0 +1,61 @@
+id: figure/quran-ibrahim-named
+class: figure
+label:
+  ar: ذكر اسم إبراهيم في القرآن
+  en: The name of Abraham in the Qur'an
+  ur: قرآن میں ابراہیم کا نام
+  fr: Le nom d'Abraham dans le Coran
+  es: El nombre de Abraham en el Corán
+  tr: Kur'an'da İbrahim'in adı
+  id: Nama Ibrahim dalam Al-Qur'an
+summary:
+  ar: ورد اسم إبراهيم في المصحف تسعًا وستين مرة، ثاني الأنبياء بعد موسى — تعدادًا على مدونة المصحف نفسه، باحتساب الاسم مجردًا ومع حروف
+    الوصل.
+  en: The name of Abraham occurs in the mushaf sixty-nine times, second among the prophets after Moses — an enumeration over the mushaf
+    text itself, counting the bare name and its occurrences with attached clitics.
+  ur: ابراہیم کا نام مصحف میں انہتر بار آیا ہے، موسیٰ کے بعد دوسرے نمبر پر — خود مصحف کے متن پر کی گئی شمار، اسم کو مجرد اور حروف وصل
+    کے ساتھ ملایا گیا ہے۔
+  fr: Le nom d'Abraham apparaît soixante-neuf fois dans le mushaf, second parmi les prophètes après Moïse — un dénombrement sur le texte
+    du mushaf lui-même, comptant le nom nu et ses occurrences avec clitiques attachés.
+  es: El nombre de Abraham aparece sesenta y nueve veces en el mushaf, segundo entre los profetas tras Moisés — una enumeración sobre
+    el texto del propio mushaf, contando el nombre desnudo y sus ocurrencias con clíticos.
+  tr: İbrahim'in adı mushafta altmış dokuz kez geçer ve peygamberler arasında Musa'dan sonra ikinci sıradadır — mushaf metni üzerinden
+    yapılan ve yalın adı ile ekli edatlı hallerini birlikte sayan bir dökümdür.
+  id: Nama Ibrahim disebut dalam mushaf enam puluh sembilan kali, kedua di antara para nabi setelah Musa — enumerasi atas teks mushaf
+    itu sendiri, menghitung nama polos dan bentuknya dengan partikel terikat.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد الاسم في المصحف
+    en: the occurrences of the name in the mushaf
+    ur: مصحف میں نام کے مقامات
+    fr: les occurrences du nom dans le mushaf
+    es: las apariciones del nombre en el mushaf
+    tr: mushaftaki ad geçme yerleri
+    id: kemunculan nama dalam mushaf
+  about:
+  - concept/mushaf
+  - person/ibrahim
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 69

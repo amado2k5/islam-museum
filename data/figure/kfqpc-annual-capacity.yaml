@@ -1,0 +1,72 @@
+id: figure/kfqpc-annual-capacity
+class: figure
+label:
+  ar: طاقة مجمع الملك فهد السنوية
+  en: The King Fahd Complex's annual capacity
+  ur: شاہ فہد کمپلیکس کی سالانہ پیداواری طاقت
+  fr: La capacité annuelle du complexe du roi Fahd
+  es: La capacidad anual del complejo del Rey Fahd
+  tr: Kral Fahd Kompleksi'nin yıllık kapasitesi
+  id: Kapasiti tahunan Kompleks Raja Fahd
+summary:
+  ar: ثمانية عشر مليون نسخة في السنة متوسط الطاقة الإنتاجية لمجمع الملك فهد لطباعة المصحف الشريف كما في 2018 — ثم رفعت التقنيات الحديثة
+    الطاقة إلى عشرين مليون نسخة في السنة كما في 2023؛ وهو عدد متحرك لا يذكر بلا تاريخه.
+  en: Eighteen million copies a year — the average production capacity of the King Fahd Complex as of 2018; modern technology then raised
+    the capacity to twenty million copies a year as of 2023. A moving figure, never stated without its date.
+  ur: اٹھارہ ملین نسخے سالانہ — 2018 تک شاہ فہد کمپلیکس کی اوسط پیداواری طاقت؛ پھر جدید ٹیکنالوجی نے 2023 تک اسے بیس ملین تک پہنچا دیا۔
+    متحرک عدد ہے، تاریخ کے بغیر نہیں کہا جاتا۔
+  fr: Dix-huit millions de copies par an — la capacité moyenne de production du complexe du roi Fahd en 2018 ; la technologie moderne
+    l'a ensuite portée à vingt millions par an en 2023. Un chiffre mouvant, jamais énoncé sans sa date.
+  es: Dieciocho millones de copias al año — capacidad media de producción del complejo del Rey Fahd en 2018; la tecnología moderna la
+    elevó después a veinte millones al año en 2023. Una cifra móvil, nunca enunciada sin su fecha.
+  tr: Yılda on sekiz milyon nüsha — Kral Fahd Kompleksi'nin 2018'deki ortalama üretim kapasitesi; modern teknoloji 2023'te bunu yirmi
+    milyona çıkardı. Hareketli bir rakamdır, tarihi olmadan anılmaz.
+  id: Lapan belas juta naskhah setahun — kapasiti pengeluaran purata Kompleks Raja Fahd pada 2018; teknologi moden kemudian menaikkannya
+    kepada dua puluh juta setahun pada 2023. Angka bergerak, tidak disebut tanpa tarikhnya.
+unit:
+  ar: نسخة في السنة
+  en: copies per year
+  ur: نسخے فی سال
+  fr: copies par an
+  es: copias al año
+  tr: yılda nüsha
+  id: naskhah setahun
+nature: enumeration
+counted:
+  label:
+    ar: الطاقة الإنتاجية السنوية للمجمع
+    en: the complex's annual production capacity
+    ur: کمپلیکس کی سالانہ پیداواری طاقت
+    fr: la capacité annuelle de production du complexe
+    es: la capacidad anual de producción del complejo
+    tr: kompleksin yıllık üretim kapasitesi
+    id: kapasiti pengeluaran tahunan kompleks
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-today
+sources: &id001
+- source/saudipedia-kfqpc
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch9-2026-12-08
+  source: numbers lane batch 9 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 18000000
+as_of: '2018'
+variants:
+- value: 20000000
+  note:
+    ar: بعد رفع الطاقة بالتقنيات الحديثة كما في 2023
+    en: after the capacity increase with modern technology as of 2023
+    ur: جدید ٹیکنالوجی سے اضافے کے بعد، 2023 تک
+    fr: après l'augmentation de capacité par la technologie moderne, en 2023
+    es: tras el aumento de capacidad con tecnología moderna, en 2023
+    tr: modern teknolojiyle kapasite artışından sonra, 2023 itibarıyla
+    id: selepas peningkatan kapasiti dengan teknologi moden, pada 2023
+  sources: *id001

@@ -1,0 +1,62 @@
+id: figure/prophet-revelation-years
+class: figure
+label:
+  ar: سنوات الوحي الثلاث والعشرون
+  en: The twenty-three years of the revelation
+  ur: وحی کے تئیس سال
+  fr: Les vingt-trois années de la révélation
+  es: Los veintitrés años de la revelación
+  tr: Vahyin yirmi üç yılı
+  id: Dua puluh tiga tahun wahyu
+summary:
+  ar: 'نزل الوحي على محمد ثلاثًا وعشرين سنة: ثلاث عشرة في مكة قبل الهجرة وعشرًا في المدينة بعدها — العدد الذي عليه كتب السيرة.'
+  en: 'The revelation came down upon Muhammad for twenty-three years: thirteen in Mecca before the Hijra and ten in Medina after it
+    — the count the sira books give.'
+  ur: 'محمد پر وحی تئیس سال نازل ہوئی: ہجرت سے قبل مکہ میں تیرہ اور مدینہ میں بعد میں دس — سیرت کی کتابوں کی گنتی۔'
+  fr: 'La révélation descendit sur Muhammad pendant vingt-trois ans : treize à La Mecque avant l''Hégire et dix à Médine après — le
+    compte que donnent les livres de sira.'
+  es: 'La revelación descendió sobre Muhammad durante veintitrés años: trece en La Meca antes de la Hégira y diez en Medina después
+    — el recuento que dan los libros de sira.'
+  tr: 'Vahiy Muhammed''e (s.a.v.) yirmi üç yıl indi: hicretten önce Mekke''de on üç yıl, sonra Medine''de on yıl — siyer kitaplarının
+    verdiği sayım.'
+  id: 'Wahyu turun kepada Muhammad selama dua puluh tiga tahun: tiga belas di Mekah sebelum hijrah dan sepuluh di Madinah sesudahnya
+    — hitungan yang diberikan kitab-kitab sirah.'
+unit:
+  ar: سنة
+  en: years
+  ur: سال
+  fr: années
+  es: años
+  tr: yıl
+  id: tahun
+nature: exact
+counted:
+  label:
+    ar: سنوات نزول الوحي
+    en: the years of the revelation's descent
+    ur: وحی کے نزول کے سال
+    fr: les années de la descente de la révélation
+    es: los años del descenso de la revelación
+    tr: vahyin iniş yılları
+    id: tahun-tahun turunnya wahyu
+  about:
+  - person/muhammad
+scope:
+  date:
+    edtf: 0610/0632
+    precision: year
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 23

@@ -306,3 +306,7 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-41` (4 person pages).** Two Ottoman and two Mughal figures.
 - **8 Dec 2026, packet `deepseek-work-42` (4 pages).** Two princes, one Azhari logician and the Mudawwana.
 - **8 Dec 2026, packet `deepseek-work-43` (4 event pages).** The event card queue is next after persons and works.
+- **8 Dec 2026, packet `deepseek-work-44` (4 event pages).** Ottoman-Safavid, Mamluk-Portuguese and two battles.
+- **8 Dec 2026, packet `deepseek-work-45` (4 event pages).** Ottoman wars from the sixteenth to the twentieth century.
+- **9 Dec 2026, packet `deepseek-work-46` (4 event pages).** Ottoman risings and campaigns.
+- **9 Dec 2026, packet `deepseek-work-47` (4 event pages).** Battles from the twelfth to the twentieth century.

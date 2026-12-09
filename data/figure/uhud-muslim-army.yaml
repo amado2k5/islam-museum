@@ -1,0 +1,66 @@
+id: figure/uhud-muslim-army
+class: figure
+label:
+  ar: عدد المسلمين يوم أحد
+  en: The Muslim number at Uhud
+  ur: احد کے دن مسلمانوں کی تعداد
+  fr: Le nombre des musulmans à Uhud
+  es: El número de los musulmanes en Uhud
+  tr: Uhud'daki müslüman sayısı
+  id: Bilangan Muslimin pada perang Uhud
+summary:
+  ar: صفّ النبي بأحد سبعمئة رجل عليهم خمسون راميًا كما في السيرة، بعد أن انسحب عبد الله بن أبي بثلث الجيش.
+  en: The Prophet drew up seven hundred men at Uhud with fifty archers over them, as the sira records, after Abd Allah ibn Ubayy had
+    withdrawn with a third of the army.
+  ur: احد میں نبی نے سات سو آدمی صف باندھے جن پر پچاس تیر انداز تھے، جیسا کہ سیرت میں ہے، اس کے بعد کہ عبداللہ بن ابی فوج کے ایک تہائی
+    کو لے کر لوٹ گیا۔
+  fr: Le Prophète aligna sept cents hommes à Uhud, dont cinquante archers, comme le rapporte la sira, après qu'Abd Allah ibn Ubayy se
+    fut retiré avec un tiers de l'armée.
+  es: El Profeta alineó setecientos hombres en Uhud con cincuenta arqueros, como recoge la sira, después de que Abd Allah ibn Ubayy
+    se retirara con un tercio del ejército.
+  tr: Peygamber, Abdullah ibn Übeyy ordunun üçte biriyle çekildikten sonra, siyerin kaydına göre Uhud'da elli okçusu bulunan yedi yüz
+    kişiyi saf düzenine soktu.
+  id: Nabi menyusun tujuh ratus lelaki di Uhud dengan lima puluh pemanah, sebagaimana dicatatkan sirah, selepas Abdullah bin Ubayi berundur
+    dengan sepertiga tentera.
+unit:
+  ar: رجلًا
+  en: men
+  ur: آدمی
+  fr: hommes
+  es: hombres
+  tr: adam
+  id: lelaki
+nature: enumeration
+counted:
+  label:
+    ar: جيش المسلمين في غزوة أحد
+    en: the Muslim army at the battle of Uhud
+    ur: غزوہ احد میں مسلمانوں کی فوج
+    fr: l'armée musulmane à la bataille d'Uhud
+    es: el ejército musulmán en la batalla de Uhud
+    tr: Uhud muharebesindeki müslüman ordu
+    id: tentera Muslimin pada perang Uhud
+  about:
+  - event/battle-of-uhud
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 700
+scope:
+  date:
+    edtf: '0625'
+    hijri: '0003'
+    calendar: julian
+    precision: year
+    status: tradition

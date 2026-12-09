@@ -1,0 +1,59 @@
+id: figure/quran-muqattaat-suras
+class: figure
+label:
+  ar: السور المفتتحة بالحروف المقطعة
+  en: The suras opening with disconnected letters
+  ur: منقطع حروف سے شروع ہونے والی سورتیں
+  fr: Les sourates ouvrant par des lettres isolées
+  es: Las suras que abren con letras aisladas
+  tr: Mukatta harfleriyle başlayan sureler
+  id: Surah yang dibuka dengan huruf-huruf terpisah
+summary:
+  ar: تسع وعشرون سورة تفتتح بالحروف المقطعة، من الم إلى ن، فيها أربعة عشر حرفًا من أحرف الهجاء في أربع عشرة صيغة — تعدادًا على مدونة
+    المصحف نفسه.
+  en: Twenty-nine suras open with the disconnected letters, from alif-lam-mim to nun, drawing on fourteen letters of the alphabet in
+    fourteen combinations — an enumeration over the mushaf text itself.
+  ur: انتیس سورتیں منقطع حروف سے کھلتی ہیں، الم سے ن تک، حروف تہجی کے چودہ حروف چودہ ترکیبوں میں — خود مصحف کے متن پر کی گئی شمار۔
+  fr: Vingt-neuf sourates s'ouvrent par les lettres isolées, d'alif-lam-mim à nun, réunissant quatorze lettres de l'alphabet en quatorze
+    combinaisons — un dénombrement sur le texte du mushaf lui-même.
+  es: Veintinueve suras abren con las letras aisladas, de alif-lam-mim a nun, reuniendo catorce letras del alfabeto en catorce combinaciones
+    — una enumeración sobre el texto del propio mushaf.
+  tr: Yirmi dokuz sure mukatta harfleriyle başlar; elif-lam-mim'den nun'a kadar alfabedeki on dört harf on dört dizilişte kullanılır
+    — mushaf metni üzerinden yapılan bir dökümdür.
+  id: Dua puluh sembilan surah dibuka dengan huruf-huruf terpisah, dari alif-lam-mim hingga nun, memakai empat belas huruf hijaiyah
+    dalam empat belas susunan — enumerasi atas teks mushaf itu sendiri.
+unit:
+  ar: سورة
+  en: suras
+  ur: سورتیں
+  fr: sourates
+  es: suras
+  tr: sure
+  id: surah
+nature: enumeration
+counted:
+  label:
+    ar: السور ذوات الفواتح المقطعة
+    en: the suras with disconnected-letter openings
+    ur: منقطع فواتح والی سورتیں
+    fr: les sourates à ouverture en lettres isolées
+    es: las suras de apertura en letras aisladas
+    tr: mukatta açılışlı sureler
+    id: surah berpembuka huruf terpisah
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 29

@@ -1,0 +1,59 @@
+id: figure/birmingham-quran-folios
+class: figure
+label:
+  ar: ورقتا مخطوط برمنغهام
+  en: The Birmingham Qur'an's leaves
+  ur: برمنگھم قرآنی مخطوطے کے ورق
+  fr: Les feuillets du Coran de Birmingham
+  es: Los folios del Corán de Birmingham
+  tr: Birmingham Kur'an'ının varakları
+  id: Lembaran Al-Qur'an Birmingham
+summary:
+  ar: ورقتان من الرَّق ⁦(أربع صفحات)⁩ مخطوط برمنغهام المخطوط بالخط الحجازي من سور الكهف ومريم وطه — أرّخت جامعة أكسفورد رقّه بالكربون المشع إلى ما بين ٥٦٨ و٦٤٥م باحتمال ٩٥٫٤٪ — من أقدم ما بقي من مصاحف العالم، على صفحة مكتبة كادبري بجامعة برمنغهام.
+  en: Two parchment leaves (four pages) make up the Birmingham Qur'an, written in Hijazi script with parts of al-Kahf, Maryam and Ta-Ha — Oxford's laboratory radiocarbon-dated the parchment to between 568 and 645 CE at 95.4 per cent probability — among the earliest Qur'an manuscripts surviving, on the University of Birmingham's Cadbury Library page.
+  ur: دو چمڑے کے ورق ⁦(چار صفحات)⁩ پر مشتمل ہے برمنگھم قرآنی مخطوطہ، حجازی خط میں سورۂ کہف، مریم اور طٰہٰ کے اجزاء کے ساتھ — آکسفورڈ کی لیبارٹری نے چمڑے کی عمر کاربن ڈیٹنگ سے ٥٦٨ تا ٦٤٥ء ناپی، ٩٥٫٤ فیصد امکان کے ساتھ — بقا پانے والے قدیم ترین قرآنی مخطوطوں میں سے، جامعہ برمنگھم کی کیڈبری لائبریری کے صفحے پر۔
+  fr: Deux feuillets de parchemin (quatre pages) forment le Coran de Birmingham, écrit en écriture hijazi avec des passages d'al-Kahf, Maryam et Ta-Ha — le parchemin a été daté par le radiocarbone à Oxford entre 568 et 645 de notre ère avec 95,4 % de probabilité — l'un des plus anciens manuscrits coraniques subsistants, sur la page de la bibliothèque Cadbury de l'Université de Birmingham.
+  es: Dos hojas de pergamino (cuatro páginas) forman el Corán de Birmingham, escrito en escritura hiyazí con pasajes de al-Kahf, Maryam y Ta-Ha — el pergamino fue datado por radiocarbono en Oxford entre 568 y 645 d.C. con un 95,4 % de probabilidad — uno de los manuscritos coránicos más antiguos que sobreviven, en la página de la biblioteca Cadbury de la Universidad de Birmingham.
+  tr: İki parşömen varak (dört sayfa), Hicazî hattıyla Kehf, Meryem ve Tâ-Hâ surelerinden bölümler içeren Birmingham Kur'an'ını oluşturur — parşömen Oxford'da radyokarbonla %95,4 olasılıkla 568-645 arasına tarihlendi — dünyada kalan en eski mushaf parçalarından, Birmingham Üniversitesi Cadbury Kütüphanesi sayfasında.
+  id: Dua lembar parjemin (empat halaman) membentuk Al-Qur'an Birmingham, bertulisan khat Hijazi dengan sebagian al-Kahf, Maryam dan Ta-Ha — parjeminnya didetarikh radiokarbon oleh Oxford antara 568 dan 645 Masihi dengan kebarangkalian 95,4 peratus — antara manuskrip Al-Qur'an tertua yang masih wujud, pada halaman Perpustakaan Cadbury Universiti Birmingham.
+unit:
+  ar: ورقة
+  en: leaves
+  ur: ورق
+  fr: feuillets
+  es: folios
+  tr: varak
+  id: lembaran
+nature: exact
+counted:
+  label:
+    ar: ورقتا مخطوط برمنغهام من الرق
+    en: the Birmingham manuscript's two parchment leaves
+    ur: برمنگھم مخطوطے کے دو چمڑے کے ورق
+    fr: les deux feuillets de parchemin du manuscrit de Birmingham
+    es: los dos folios de pergamino del manuscrito de Birmingham
+    tr: Birmingham yazmasının iki parşömen varağı
+    id: dua lembar parjemin manuskrip Birmingham
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-through-time
+sources:
+- source/birmingham-cadbury-faq
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0568/0645'
+    calendar: julian
+    precision: year
+    status: historical
+value: 2
