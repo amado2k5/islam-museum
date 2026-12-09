@@ -331,3 +331,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-66` (4 event pages).** The Aegean, Spain, Sinai and Kandahar.
 - **9 Dec 2026, packet `deepseek-work-67` (4 event pages).** Mesopotamia, Macedonia, Iraq and the Maghreb.
 - **9 Dec 2026, packet `deepseek-work-68` (4 event pages).** Greece, Transylvania, Croatia and Nigeria.
+- **9 Dec 2026, packet `deepseek-work-69` (4 event pages).** Poland, the Caucasus, Armenia and al-Andalus.
