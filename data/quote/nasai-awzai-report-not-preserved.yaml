@@ -1,0 +1,74 @@
+id: quote/nasai-awzai-report-not-preserved
+class: quote
+label:
+  ar: "حديثُ الأوزاعيّ غيرُ محفوظ."
+  en: "The Awzaʿi hadith is not preserved."
+  ur: "اوزاعی کی حدیث محفوظ نہیں۔"
+  fr: "Le hadith d’al-Awzaʿi n’est pas préservé."
+  es: "El hadiz de al-Awzaʿi no está preservado."
+  tr: "Evzâî’nin bu hadisi korunmuş değildir."
+  id: "Hadis al-Auzaʿi ini tidak terjaga."
+summary:
+  ar: "قال النسائي عن رواية الأوزاعي في منزل مكة إنها غير محفوظة."
+  en: "al-Nasa’i said of al-Awzaʿi’s report about lodging in Mecca that it is not reliably preserved."
+  ur: "النسائی نے مکہ میں قیام کے بارے میں اوزاعی کی روایت کے لیے کہا کہ وہ محفوظ نہیں۔"
+  fr: "al-Nasa’i dit du rapport d’al-Awzaʿi sur le logement à La Mecque qu’il n’est pas préservé de manière fiable."
+  es: "al-Nasa’i dijo del informe de al-Awzaʿi sobre el alojamiento en La Meca que no está preservado de forma fiable."
+  tr: "Nesâî, Mekke’de konaklama hakkındaki Evzâî rivayeti için onun güvenilir şekilde korunmadığını söyledi."
+  id: "al-Nasa’i menyatakan bahwa riwayat al-Auzaʿi tentang tempat tinggal di Makkah tidak terjaga dengan sahih."
+text:
+  original:
+    lang: ar
+    text: "حديثُ الأوزاعيّ غيرُ محفوظ."
+  translations:
+    en:
+      text: "The Awzaʿi hadith is not preserved."
+      license: AI-GENERATED
+    ur:
+      text: "اوزاعی کی حدیث محفوظ نہیں۔"
+      license: AI-GENERATED
+    fr:
+      text: "Le hadith d’al-Awzaʿi n’est pas préservé."
+      license: AI-GENERATED
+    es:
+      text: "El hadiz de al-Awzaʿi no está preservado."
+      license: AI-GENERATED
+    tr:
+      text: "Evzâî’nin bu hadisi korunmuş değildir."
+      license: AI-GENERATED
+    id:
+      text: "Hadis al-Auzaʿi ini tidak terjaga."
+      license: AI-GENERATED
+attributions:
+- entity: person/al-nasai
+  standing: established
+  confidence: high
+  rank: 5
+  sources:
+  - source/sunan-al-kubra-nasai-arna-set
+delivery:
+  mode: written
+  occasion:
+    ar: "تعليق مكتوب على إسناد أو متن حديث داخل السنن الكبرى."
+    en: "A written comment on a hadith chain or text inside Sunan al-Kubra."
+    ur: "سنن الکبریٰ میں کسی حدیث کے سند یا متن پر تحریری تبصرہ۔"
+    fr: "Un commentaire écrit sur une chaîne ou un texte de hadith dans Sunan al-Kubra."
+    es: "Un comentario escrito sobre una cadena o un texto de hadiz en Sunan al-Kubra."
+    tr: "Sünenü’l-Kübrâ’da bir hadis isnadı veya metni üzerine yazılmış bir açıklama."
+    id: "Komentar tertulis tentang sanad atau teks hadis dalam Sunan al-Kubra."
+attestations:
+- source: source/sunan-al-kubra-nasai-arna-set
+  work: work/sunan-al-kubra-nasai
+  locator: "Sunan al-Kubra, scan p. 1754"
+  form: verbatim
+  excerpt: "حديثُ الأوزاعيّ غيرُ محفوظ."
+sources:
+- source/sunan-al-kubra-nasai-arna-set
+provenance:
+  layer: own-research
+  source: "source/sunan-al-kubra-nasai-arna-set — Sunan al-Kubra scan OCR, harvest SunanNissa3HassanHalabi, Sunan al-Kubra, scan p. 1754"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-al-nasai-2026-12-08
+status:
+  review: draft
