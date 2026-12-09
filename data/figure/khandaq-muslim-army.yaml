@@ -1,0 +1,61 @@
+id: figure/khandaq-muslim-army
+class: figure
+label:
+  ar: عدد المسلمين في غزوة الخندق
+  en: The Muslim army at the Trench
+  ur: غزوۂ خندق میں مسلمانوں کا عدد
+  fr: L'armée musulmane au Fossé
+  es: El ejército musulmán en el Foso
+  tr: Hendek'te Müslüman ordusu
+  id: Pasukan Muslim pada Perang Khandaq
+summary:
+  ar: ثلاثة آلاف عدد المسلمين الذين قاتلوا في غزوة الخندق سنة خمس من الهجرة — على رواية ابن إسحاق في السيرة؛ ويقول الواقدي كذلك ثلاثة آلاف.
+  en: Three thousand Muslims fought at the battle of the Trench in year five of the hijra — on Ibn Ishaq's account in the Sira; al-Waqidi likewise gives three thousand.
+  ur: تین ہزار مسلمانوں نے غزوۂ خندق میں لڑائی کی، ہجری کے پانچویں سال — ابن اسحاق کی سیرت کی روایت پر؛ واقدی بھی تین ہزار ہی کہتے ہیں۔
+  fr: Trois mille musulmans combattirent à la bataille du Fossé en l'an cinq de l'hégire — selon le récit d'Ibn Ishaq dans la Sira ; al-Waqidi donne également trois mille.
+  es: Tres mil musulmanes combatieron en la batalla del Foso en el año cinco de la hégira — según el relato de Ibn Ishaq en la Sira ; al-Waqidi da igualmente tres mil.
+  tr: Hicri beşinci yılda Hendek gazvesinde üç bin Müslüman savaştı — Siret'teki İbn İshak rivayetine göre; Vâkidî de üç bin verir.
+  id: Tiga ribu Muslim berperang pada Perang Khandaq pada tahun kelima hijrah — menurut riwayat Ibnu Ishaq dalam Sirah; al-Waqidi juga menyebut tiga ribu.
+unit:
+  ar: مقاتل
+  en: fighters
+  ur: جنگجو
+  fr: combattants
+  es: combatientes
+  tr: savaşçı
+  id: pejuang
+nature: enumeration
+counted:
+  label:
+    ar: جيش المسلمين يوم الخندق
+    en: the Muslim army on the day of the Trench
+    ur: خندق کے دن مسلمانوں کی فوج
+    fr: l'armée musulmane le jour du Fossé
+    es: el ejército musulmán el día del Foso
+    tr: Hendek günü Müslüman ordusu
+    id: pasukan Muslim pada hari Khandaq
+  about:
+  - event/battle-of-the-trench
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 12 (docs/plan/98-numbers-browser.md); verified against registered sources
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0627'
+    hijri: '0005'
+    calendar: julian
+    precision: year
+    status: tradition
+value: 3000

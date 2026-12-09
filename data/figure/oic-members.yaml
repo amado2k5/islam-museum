@@ -1,0 +1,55 @@
+id: figure/oic-members
+class: figure
+label:
+  ar: أعضاء منظمة التعاون الإسلامي
+  en: The members of the Organisation of Islamic Cooperation
+  ur: تنظیم تعاون اسلامی کے ارکان
+  fr: Les membres de l'Organisation de la coopération islamique
+  es: Los miembros de la Organización de Cooperación Islámica
+  tr: İslam İşbirliği Teşkilatı'nın üyeleri
+  id: Anggota Organisasi Kerjasama Islam
+summary:
+  ar: سبع وخمسون دولة عضو في منظمة التعاون الإسلامي اليوم — على عداد الأعضاء في موقع المنظمة الرسمي، وهي ثاني أكبر منظمة دولية بعد الأمم المتحدة بقولها؛ والعضوية تتغير فالعدد حينَيّ.
+  en: Fifty-seven states are members of the Organisation of Islamic Cooperation today — by the member counter on the organisation's official site, which calls it the second-largest international organisation after the United Nations; membership changes, so the number is of this date.
+  ur: ستاون ممالک آج تنظیم تعاون اسلامی کے رکن ہیں — تنظیم کی سرکاری ویب گاہ کے شمارِ ارکان کے مطابق، جو اسے اقوامِ متحدہ کے بعد دوسری بڑی بین الاقوامی تنظیم کہتی ہے؛ رکنیت بدلتی رہتی ہے اس لیے یہ عدد اسی تاریخ کا ہے۔
+  fr: Cinquante-sept États sont aujourd'hui membres de l'Organisation de la coopération islamique — d'après le compteur des membres sur le site officiel de l'organisation, qui la qualifie de deuxième organisation internationale après les Nations unies ; l'adhésion change, le nombre est donc à cette date.
+  es: Cincuenta y siete estados son hoy miembros de la Organización de Cooperación Islámica — según el contador de miembros en el sitio oficial de la organización, que la califica de segunda organización internacional tras las Naciones Unidas ; la membresía cambia, por lo que el número es de esta fecha.
+  tr: Bugün elli yedi devlet İslam İşbirliği Teşkilatı'na üyedir — teşkilatın resmî sitesindeki üye sayacına göre; site onu Birleşmiş Milletler'den sonraki ikinci büyük uluslararası kuruluş sayar; üyelik değişir, sayı bu tarih içindir.
+  id: Lima puluh tujuh negara menjadi anggota Organisasi Kerjasama Islam hari ini — menurut penghitung anggota di laman rasmi organisasi, yang menyebutnya organisasi antarabangsa kedua terbesar selepas Pertubuhan Bangsa-Bangsa Bersatu; keahlian berubah, jadi angka ini setakat tarikh ini.
+unit:
+  ar: دولة عضو
+  en: member states
+  ur: رکن ممالک
+  fr: États membres
+  es: estados miembros
+  tr: üye devlet
+  id: negara anggota
+nature: exact
+volatile: true
+as_of: '2026-12-08'
+counted:
+  label:
+    ar: أعضاء المنظمة اليوم
+    en: the organisation's member states today
+    ur: آج تنظیم کے رکن ممالک
+    fr: les États membres de l'organisation aujourd'hui
+    es: los estados miembros de la organización hoy
+    tr: teşkilatın bugünkü üye devletleri
+    id: negara anggota organisasi hari ini
+  about:
+  - group/organisation-of-islamic-cooperation
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/oic-official-site
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 12 (docs/plan/98-numbers-browser.md); verified against registered sources
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 57
