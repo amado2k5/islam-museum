@@ -304,3 +304,12 @@ here.
   a 1,719 count for qala. The museum's own frozen-text enumerations already landed or
   are being computed more rigorously; these stay leads unless reconciled with a defined
   methodology.
+## Batch 15 — landed (9 December 2026)
+
+Twenty further exact-form enumerations over the frozen Tanzil simple-clean text, each
+independently recomputed after generation with the batch-14 clitic rule: al-huda 30
+(22 standalone), al-nas 190 (182), al-siyam 3, al-hajj 9 (7), al-adl 6 (0), al-tawba 4,
+al-sabr 4 (0), al-adhab 92 (85), al-qulub 6, al-samʿ 11, al-basar 8 (6), al-fu’ad 2 (1),
+al-rusul 19 (18), al-anbiya’ 3, al-insan 58, al-jinn 22 (19), al-ins 15 (6),
+al-shayatin 15 (13), al-mu’minin 86 (78), al-kafirin 56 (52). These are orthographic
+exact-form counts only, never claims about every derivative or every semantic occurrence.
