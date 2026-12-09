@@ -39,6 +39,7 @@ import { AHKAM_TAG, ahkamCorpusOf, ahkamSignalsOf, ahkamTopicsOf, isAhkamPassage
 import { HUDUD_TAG, hududCorpusOf, hududKindOf, hududSignalsOf, hududTagSection, isHududPassage } from "./hudud.js";
 import { HISAB_TAG, hisabCorpusOf, hisabKindsOf, hisabSignalsOf, isHisabPassage, reckoningOf } from "./hisab.js";
 import { NUMBERS_TAG, figureSectionOf } from "./figures.js";
+import { MUQATTAAT_COMBINATIONS } from "./muqattaat.js";
 import { HASANAT_TAG, hasanatCorpusOf, hasanatKindOf, hasanatSignalsOf, hasanatTagSection, isHasanatPassage, type HasanatKind } from "./hasanat.js";
 import { JANNA_TAG, jannaCorpusOf, jannaKindOf, jannaSignalsOf, jannaTagSection, isJannaPassage, type JannaKind } from "./janna.js";
 import { MUKATABAT_TAG, mukatabatCorpusOf, mukatabatKindOf, mukatabatSenderOf, mukatabatSignalsOf, mukatabatTagSection, mukatabatTagSender, isMukatabatPassage } from "./mukatabat.js";
@@ -582,6 +583,10 @@ const FEATURE_EXPORTS: { file: string; feature: string; pick: (n: Node) => boole
       topics: n.class === "passage" ? bunuwwaTopicsOf(n) : [],
       signals: n.class === "passage" ? bunuwwaSignalsOf(n) : [],
     }) },
+  { file: "muqattaat.json", feature: "muqattaat-browser",
+    pick: (n) => n.class === "concept" && n.tags.includes("muqattaat-browser"),
+    fields: ["kind", "term", "parent_concept", "wings", "themes", "tags", "external_ids"],
+    extra: (n) => ({ combination: MUQATTAAT_COMBINATIONS.find((c) => c.concept === n.id) ?? null }) },
   { file: "numbers.json", feature: "numbers-browser",
     // Islam in Numbers (docs/plan/98-numbers-browser.md): every figure record — one sourced number each — with its
     // section, its nature (exact/enumeration/estimate), its variants and its as-of date where the figure is volatile.

@@ -7759,6 +7759,10 @@ explore:
       title: Islam dalam Angka
       desc: 'Setiap “berapa?” tentang Islam: jumlah surah, ayat dan kata dalam Al-Qur''an, tahun-tahun wahyu dan ekspedisi, ukuran Mekah, Madinah dan masjid-masjid, perbendaharaan dan kota kekhalifahan, umat hari ini, dan angka aneh yang tak disangka — masing-masing pada pelatnya dengan sumbernya.'
       menu: Telusuri hitungan mushaf, kehidupan Nabi, tempat-tempat, umat, peradaban dan keajaiban
+    muqattaat:
+      title: Huruf-huruf terputus
+      desc: 'Katalog museum dari empat belas pembuka huruf terputus dalam dua puluh sembilan surah dan upaya memahaminya — riwayat, retoris, esoteris, modern, akademik, dan numerik — masing-masing dengan atribusi dan tanpa vonis museum.'
+      menu: Penjelajah muqattaat
     aayad:
       title: Penjelajah Festival dan Momen Islam
       desc: Ramadan dan kedua Id, haji dan manasiknya, seremoni Ka'bah, ritus kelahiran,
@@ -13655,6 +13659,39 @@ dive:
   lede: "Temukan dunia sejarah Islam di bawah permukaan air."
   go: "Mulai menyelam"
   note: "Pratinjau awal: beberapa bagian belum selesai. Dibuka di dive.islam.museum dan memerlukan peramban desktop terbaru dengan WebGPU, seperti Chrome atau Edge."
+muqattaat:
+  badge: Penjelajah muqattaat
+  title: Huruf-huruf terputus
+  lede: Katalog museum dari empat belas pembuka huruf terputus dalam dua puluh sembilan surah dan upaya
+    memahaminya — riwayat, retoris, esoteris, modern, akademik, dan numerik — masing-masing dengan atribusi
+    dan tanpa vonis museum.
+  status: '{c} combinations · {s} surahs'
+  combinations_title: The fourteen combinations
+  surah_count: '{n} surah(s)'
+  method_title: Method
+  method: Occurrences are checked against the frozen Tanzil passage records. The verse text is never retyped
+    here; references link to the fixed passage records.
+  neutral: Interpretations are attributed to their authors and schools. Contested academic, esoteric and
+    numerical claims are labelled as such; the museum gives no verdict.
+  api: The machine-readable catalogue is available at
+  combination_label: Disjoined opening
+  occurrences_title: Occurrences
+  occurrences_note: 'Reference passages in the frozen mushaf data:'
+  interpretations_title: Interpretation attempts
+  interpretations_note: A chronological catalogue of major positions. Combination-specific reports are
+    added as their primary passages are verified.
+  sources_label: 'Sources:'
+  record_title: Graph record
+  record_link: Open the canonical museum record
+  translation_note: Arabic and English prose are landed first; the remaining museum languages are recorded
+    translation debt under the founder's December 2026 relaxation.
+  frames:
+    early: Early reports
+    classical: Classical tafsir and Qur'anic sciences
+    sufi: Sufi and letter-science traditions
+    modern-muslim: Modern Muslim writers
+    academic: Academic and textual-historical theories
+    numerical: Numerical claims
 
 # The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
 # open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are
