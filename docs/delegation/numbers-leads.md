@@ -313,3 +313,53 @@ al-sabr 4 (0), al-adhab 92 (85), al-qulub 6, al-samʿ 11, al-basar 8 (6), al-fu�
 al-rusul 19 (18), al-anbiya’ 3, al-insan 58, al-jinn 22 (19), al-ins 15 (6),
 al-shayatin 15 (13), al-mu’minin 86 (78), al-kafirin 56 (52). These are orthographic
 exact-form counts only, never claims about every derivative or every semantic occurrence.
+
+## Research round 4 — Gemini (9 December 2026, Mac browser)
+
+A fresh Gemini tab was opened, the prompt asked for twelve new quantitative facts with
+strong sources and excluded the already landed examples, the response table was harvested,
+and the tab was closed. Gemini was not signed in. These are LEADS only: even where a strong
+institution is named, no number below is a museum fact until the source itself is opened,
+the statement and units are checked, and a source record is written.
+
+- Minaret of Jam: 65 m above a 9 m octagonal base; inscription completion 1194 CE;
+  UNESCO WHC list 211rev, https://whc.unesco.org/en/list/211/ (high-confidence lead).
+- Kuwait Towers: tallest tower 185 m; late twentieth century, Aga Khan Award 1980;
+  UNESCO tentative listing 5933, https://whc.unesco.org/en/tentativelists/5933/ (high).
+- Great Mosque of Kairouan: minaret height 32 m; ninth-century Aghlabid rebuilding;
+  Museum With No Frontiers / Discover Islamic Art monument page (high).
+- Sultan Hasan complex, Cairo: polygonal footprint 7,906 m², south minaret 81.60 m,
+  mausoleum dome 48 m; completed AH 764 / 1362 CE; Museum With No Frontiers (high).
+- Roda Island Nilometer: central octagonal marble measuring pillar 16 cubits (10.50 m);
+  AH 247 / 861 CE, restored AH 259 / 873 CE; Museum With No Frontiers (high).
+- Museum of Islamic Art, Berlin inv. I.4465: marble gravestone fragment 56 × 106 cm,
+  deep-relief Kufic, AH third-fourth / ninth-tenth century CE; Museum With No Frontiers (high).
+- Topkapı Scroll MS H.1956: 114 individual geometric architectural ornament patterns;
+  late fifteenth-sixteenth century; Getty Publications, Gülru Necipoğlu edition (high).
+- al-Sufi's Book of Fixed Stars: 48 constellations (21 northern, 12 zodiac, 15 southern),
+  composed c.964 CE, oldest surviving copy dated 1125 CE; Hafez 2010 thesis edition (high,
+  but the thesis itself must be checked before use).
+- Taylor-Schechter Cairo Geniza Collection at Cambridge: about 190,000 manuscript and
+  document fragments, late ninth-nineteenth centuries; a BAM/Cambridge materials study is
+  the lead, but Cambridge University Library's own collection page would be stronger.
+- al-Biruni's Earth-radius measurement: horizon dip 34 arcminutes from a 652.1-cubit
+  mountain, derived radius about 12.85 million cubits (about 6,340 km on one cubit
+  conversion); only a secondary mathematical-geodesy article was named (medium-high; needs
+  Mercier or a critical edition).
+- Ottoman cash waqfs in Bursa court records: 1,559 of 1,563 evaluated waqfs returned
+  9-12% profit-to-capital, 1667-1805; archival-study PDF lead citing Çizakça 1993
+  (medium-high; inspect the study and edition).
+- Mimar Sinan mosques: 48 masonry domed mosques attributed to Sinan in a 2025
+  architectural-classification analysis of 107 mosque entries across three treatises
+  (medium-high; attribution sorting must be examined).
+
+## Batch 16 — prepared and verified (9 December 2026)
+
+Eight exact consecutive-phrase enumerations over the frozen Tanzil simple-clean text,
+each recomputed after generation against the YAML value: ya ayyuha al-nas 20;
+al-hamdu lillah 21 exactly as written (23 when two wa-initial occurrences are included);
+subhan Allah 5 exactly (9 including two wa-initial and two fa-initial occurrences);
+fa-bi-ayyi ala'i rabbikuma tukadhdhiban 31; sirat mustaqim 23; ʿadhab alim 37 exactly
+(46 including seven bi-initial and two wa-initial occurrences); ghafur rahim 42;
+al-ʿAziz al-Hakim 29. The primary count is the exact token sequence as written in
+simple-clean; broader clitic-inclusive totals are variants, not semantic claims.

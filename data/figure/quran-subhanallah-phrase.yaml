@@ -1,0 +1,80 @@
+id: figure/quran-subhanallah-phrase
+class: figure
+label:
+  ar: «سبحان الله» في المصحف
+  en: The exact phrase “subhan Allah” in the mushaf
+  ur: مصحف میں «سبحان الله»
+  fr: La formulation exacte « subhan Allah » dans le mushaf
+  es: La formulación exacta «subhan Allah» en el mushaf
+  tr: Muşaftaki tam “subhan Allah” ifadesi
+  id: Formulasi persis “subhan Allah” dalam mushaf
+summary:
+  ar: ٥ مرة يرد فيها التركيب المحدد «سبحان الله» في المصحف — تعداد المتحف على النص المجمد من تنزيل الإملائي، بعدّ
+    الكلمات المتتابعة كما كُتبت تمامًا، لا بكل تركيب قريب أو مكافئ.
+  en: 5 times the exact phrase “subhan Allah” occurs in the mushaf — the museum’s enumeration over the frozen Tanzil
+    simple-clean text, counting the consecutive words exactly as written, not every nearby or equivalent construction.
+  ur: مصحف میں «سبحان الله» کا مقررہ ترکیب ٥ بار آیا ہے — تنزیل کے منجمد سادہ متن پر عجائب گھر کی شمار، مسلسل کلمات
+    کو بالکل جوں کا توں گن کر، نہ کہ ہر قریب یا ہم معنی ترکیب کو۔
+  fr: 5 fois, la formulation exacte « subhan Allah » apparaît dans le mushaf — dénombrement du musée sur le texte
+    Tanzil simple-clean gelé, comptant les mots consécutifs exactement comme écrits, non toute construction voisine
+    ou équivalente.
+  es: 5 veces aparece la formulación exacta «subhan Allah» en el mushaf — enumeración del museo sobre el texto Tanzil
+    simple-clean congelado, contando las palabras consecutivas exactamente como están escritas, no toda construcción
+    cercana o equivalente.
+  tr: Tam “subhan Allah” ifadesi mushafta 5 kez geçer — dondurulmuş Tanzil simple-clean metni üzerinde müzenin sayımı;
+    art arda gelen kelimeler yazıldığı gibi sayıldı, yakın veya eşdeğer her yapı değil.
+  id: Formulasi persis “subhan Allah” muncul 5 kali dalam mushaf — enumerasi museum atas teks Tanzil simple-clean
+    yang dibekukan, menghitung kata-kata yang berurutan persis seperti tertulis, bukan setiap susunan yang dekat
+    atau setara.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد التركيب المحدد «سبحان الله»
+    en: occurrences of the exact phrase “subhan Allah”
+    ur: ترکیب «سبحان الله» کے مقررہ مواقع
+    fr: occurrences de la formulation exacte « subhan Allah »
+    es: apariciones de la formulación exacta «subhan Allah»
+    tr: tam “subhan Allah” ifadesinin geçtiği yerler
+    id: kemunculan formulasi persis “subhan Allah”
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch16-2026-12-09
+  source: numbers lane batch 16 (docs/plan/98-numbers-browser.md); exact consecutive-phrase counts reproduced programmatically
+    against the frozen Tanzil simple-clean text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 5
+variants:
+- value: 9
+  note:
+    ar: مع إضافة ٤ موضعًا يحمل أول كلماته حرف وصل متصلًا؛ أما العدد الأساسي فهو التتابع المكتوب تمامًا
+    en: including 4 occurrences whose first word carries an attached particle; the primary count is the sequence
+      exactly as written
+    ur: ٤ ایسے مواقع سمیت جن کے پہلے لفظ کے ساتھ ملحق حرف ہے؛ بنیادی گنتی تحریر کے مطابق مسلسل ترکیب کی ہے
+    fr: en y ajoutant 4 occurrences dont le premier mot porte une particule attachée ; le décompte principal est
+      la suite exactement écrite
+    es: incluyendo 4 apariciones cuyo primer término lleva una partícula unida; el recuento principal es la secuencia
+      exactamente escrita
+    tr: ilk kelimesinde bitişik bir edat taşıyan 4 kullanım dahil; ana sayım yazıldığı gibi art arda gelen dizidir
+    id: termasuk 4 kemunculan yang kata pertamanya memikul partikel terikat; bilangan utama ialah urutan persis
+      seperti tertulis
+  sources:
+  - source/tanzil-quran
