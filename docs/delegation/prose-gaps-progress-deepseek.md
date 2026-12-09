@@ -323,3 +323,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-58` (4 event pages).** Caucasus, Khwarazm and the Abbasid Jazira.
 - **9 Dec 2026, packet `deepseek-work-59` (4 event pages).** The Rif, Melilla, Mesopotamia and Upper Hungary.
 - **9 Dec 2026, packet `deepseek-work-60` (4 event pages).** Thessaly, Mesopotamia and Palestine.
+- **9 Dec 2026, packet `deepseek-work-61` (4 event pages).** Albania, Aragon, the Rif and Transjordan.
