@@ -3,7 +3,8 @@
 // the camera stands, and that each of the review's conditions has its light. Whether a kind passes is judged by eye.
 import { describe, expect, it } from "vitest";
 import type { Terrain } from "../src/data/terrain";
-import { DOWN, LIGHT_OF, Level, PICTURES, ROOM, THREE_AGES, VIEW_OF, standings, viewsOf } from "../src/room";
+import { DOWN, LIGHT_OF, Level, PICTURES, ROOM, THREE_AGES, VIEW_OF, pieceViews, standings, viewsOf } from "../src/room";
+import { PIECES } from "../src/view/court/court";
 
 describe("the test room's ground", () => {
   // (asked as the stage asks any ground)
@@ -106,4 +107,44 @@ describe("the conditions an asset is judged in", () => {
     expect(VIEW_OF.close).toBe("close");
     expect(VIEW_OF["close-studio"]).toBe("close");
   });
+});
+
+describe("where the camera stands for a piece of the court", () => {
+  // (a column: narrow and tall, its capital the detail; and a length of wall with a cornice that stands out from it)
+  const column = { wide: 0.5, tall: 2.66, detail: { y: 2.37, out: 0.18 }, aslant: { yaw: 38, pitch: 24, far: 0.75 } };
+  const cornice = { wide: 2.6, tall: 2.42, detail: { y: 1.9, out: 0.34 }, aslant: { yaw: 25, pitch: 48, far: 0.9 } };
+
+  it("names the four pieces the review asked for: a capital, a bay, a plaster panel and a run of muqarnas", () => {
+    expect([...PIECES]).toEqual(["court:capital", "court:bay", "court:panel", "court:muqarnas"]);
+  });
+
+  for (const [name, piece] of [["a column", column], ["a cornice", cornice]] as const) {
+    it(`takes in the whole of ${name}, and comes to its detail at an arm's length and at a hand's`, () => {
+      const views = pieceViews(piece, 16 / 9);
+      const fov = (62 * Math.PI) / 180;
+      // the whole: level with its middle, far enough that neither its height nor its breadth leaves the picture
+      const back = views.whole.z - ROOM.z - piece.detail.out;
+      expect(views.whole.y - ROOM.floor).toBeCloseTo(piece.tall / 2, 6);
+      expect(Math.tan(fov / 2) * back).toBeGreaterThan(piece.tall / 2);
+      expect(Math.tan(fov / 2) * (16 / 9) * back).toBeGreaterThan(piece.wide / 2);
+      // the detail: square on, level with it, from in front of its face
+      for (const [view, off] of [[views.arm, 0.7], [views.close, 0.3]] as const) {
+        expect(view.x).toBe(ROOM.x);
+        expect(view.y - ROOM.floor).toBeCloseTo(piece.detail.y, 6);
+        expect(view.z - ROOM.z - piece.detail.out).toBeCloseTo(off, 6);
+        expect(view.pitch).toBe(0);
+      }
+    });
+
+    it(`looks at the detail of ${name} aslant, from below, from as far off as it says`, () => {
+      const v = pieceViews(piece, 16 / 9).above;
+      const eye = [v.x - ROOM.x, v.y - ROOM.floor - piece.detail.y, v.z - ROOM.z - piece.detail.out];
+      expect(Math.hypot(...eye)).toBeCloseTo(piece.aslant.far, 6);
+      expect(eye[1]).toBeLessThan(0);
+      expect(eye[2]).toBeGreaterThan(0);
+      // the line it looks down passes through the detail
+      const look = [Math.sin(v.yaw) * Math.cos(v.pitch), Math.sin(v.pitch), -Math.cos(v.yaw) * Math.cos(v.pitch)];
+      for (let i = 0; i < 3; i++) expect(eye[i]! + look[i]! * piece.aslant.far).toBeCloseTo(0, 6);
+    });
+  }
 });

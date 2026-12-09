@@ -1,4 +1,4 @@
-// DIVE's test room: one asset alone, in the conditions it is judged in before it is trusted in the sea
+// DIVE's test room: one asset alone (a kind of coral, or a piece of the court), in the conditions it is judged in before it is trusted in the sea
 // (docs/gaming/dive/review-2026-12-08-chatgpt.md, section 4). In the sea the water, the haze and the waves' light
 // flatter a thing; here it stands by itself on level sand five metres down, and is seen in plain light with no
 // water, in the light of the shallows, by the diver's lamp alone, and from very close.
@@ -8,6 +8,7 @@
 // The picture tool `tools/room.ts` drives it through the page's test hook.
 import * as THREE from "three/webgpu";
 import { Terrain } from "./data/terrain";
+import { Court, PIECES, type Piece, type PieceName } from "./view/court/court";
 import type { WorldManifest } from "./data/types";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
 import { Media } from "./view/media";
@@ -98,13 +99,35 @@ export function viewsOf(stand: readonly Standing[], tall: number, aspect: number
     close: look(old.dx + old.wide * 0.12, old.wide / 2 + 0.3, Math.max(0.2, tall * 0.7), tall * 0.55),
   };
 }
+/**
+ * Where the camera stands for a picture of a piece of the court (a column, a bay, a length of wall). It faces the
+ * piece from the south, as it faces the corals. `whole` takes it in; `arm` and `close` are of the part named as
+ * its detail, from an arm's length and from as near as an eye can focus; and the picture that for a coral is taken
+ * from above is taken aslant, from where a diver sees masonry: from under a cornice, along a wall.
+ */
+export function pieceViews(piece: Pick<Piece, "wide" | "tall" | "detail" | "aslant">, aspect: number): Record<View, Pose> {
+  const half = Math.atan(Math.tan(FOV / 2) * aspect);
+  const back = Math.max((piece.wide / 2 / Math.tan(half)) * 1.15, (piece.tall / 2 / Math.tan(FOV / 2)) * 1.15) + piece.detail.out;
+  const at = (off: number): Pose => ({ x: ROOM.x, y: ROOM.floor + piece.detail.y, z: ROOM.z + piece.detail.out + off, yaw: 0, pitch: 0 });
+  const rad = Math.PI / 180;
+  const yaw = piece.aslant.yaw * rad;
+  const pitch = piece.aslant.pitch * rad;
+  // (the eye is set back from the detail along the line it looks down)
+  const far = piece.aslant.far;
+  return {
+    whole: { x: ROOM.x, y: ROOM.floor + piece.tall / 2, z: ROOM.z + back, yaw: 0, pitch: 0 },
+    arm: at(0.7),
+    close: at(0.3),
+    above: { x: ROOM.x - Math.sin(yaw) * Math.cos(pitch) * far, y: ROOM.floor + piece.detail.y - Math.sin(pitch) * far, z: ROOM.z + piece.detail.out + Math.cos(yaw) * Math.cos(pitch) * far, yaw, pitch },
+  };
+}
 export const VIEW_OF: Record<Picture, View> = { studio: "whole", shallow: "whole", lamp: "arm", close: "close", "close-studio": "close", above: "above" };
 
 export interface RoomHook {
   /** every kind the room can show, as the reef names them */
   list(): string[];
   /** put a kind in the room and set the light and the camera for one of its pictures; null if there is no such kind */
-  show(name: string, picture: Picture): { name: string; picture: Picture; light: Light; pose: number[]; wide: number[]; tall: number } | null;
+  show(name: string, picture: Picture): { name: string; picture: Picture; light: Light; pose: number[]; wide: number[]; tall: number; as?: string } | null;
 }
 
 /** Start the page as the test room. `shown` is called at the first frame. */
@@ -121,7 +144,13 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
   const set: CoralSet = coralSet(media.loaded("coral"), stage.medium, world.seed);
   const scatter = new Scatter(set.kinds, 60, 0.5);
   stage.scene.add(scatter.group);
-  const names = set.species.map((s) => set.kinds[s.kind]!.name);
+  // the court's pieces: each built once, and shown one at a time
+  const pieces = await Court.pieces(media, { x: ROOM.x, z: ROOM.z }, ROOM.floor, world.seed, quality.tier === "mobile" ? 1024 : 2048);
+  for (const piece of Object.values(pieces)) {
+    piece.group.visible = false;
+    stage.scene.add(piece.group);
+  }
+  const names = [...set.species.map((s) => set.kinds[s.kind]!.name), ...PIECES];
 
   const pose: Pose = { x: ROOM.x, y: ROOM.floor + 1, z: ROOM.z + 3, yaw: 0, pitch: -0.1 };
   let frozen: number | null = query.has("t") ? Number(query.get("t")) : null;
@@ -144,6 +173,23 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
   const room: RoomHook = {
     list: () => [...names],
     show: (name, picture) => {
+      const rad = Math.PI / 180;
+      const said = (): number[] => [+pose.x.toFixed(2), +pose.y.toFixed(2), +pose.z.toFixed(2), +(pose.yaw / rad).toFixed(1), +(pose.pitch / rad).toFixed(1)];
+      for (const piece of Object.values(pieces)) piece.group.visible = false;
+      const piece = (PIECES as readonly string[]).includes(name) ? pieces[name as PieceName] : undefined;
+      if (piece) {
+        scatter.remove("room");
+        shown = [];
+        piece.group.visible = true;
+        const light = LIGHT_OF[picture];
+        Object.assign(pose, pieceViews(piece, canvas.clientWidth / Math.max(1, canvas.clientHeight))[VIEW_OF[picture]]);
+        stage.setPose(pose);
+        stage.light(light);
+        scatter.update(pose.x, pose.y, pose.z, true);
+        stage.fillFloor();
+        stage.settle();
+        return { name, picture, light, pose: said(), wide: [+piece.wide.toFixed(2)], tall: +piece.tall.toFixed(2), ...(picture === "above" ? { as: "aslant" } : {}) };
+      }
       const sp = set.species.find((s) => set.kinds[s.kind]!.name === name);
       if (!sp) return null;
       // (made once where they are to be measured, then again where their widths say they should stand: a colony
@@ -163,8 +209,7 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
       scatter.update(pose.x, pose.y, pose.z, true);
       stage.fillFloor();
       stage.settle();
-      const rad = Math.PI / 180;
-      return { name, picture, light, pose: [+pose.x.toFixed(2), +pose.y.toFixed(2), +pose.z.toFixed(2), +(pose.yaw / rad).toFixed(1), +(pose.pitch / rad).toFixed(1)], wide: wide.map((n) => +n.toFixed(2)), tall: +tall.toFixed(2) };
+      return { name, picture, light, pose: said(), wide: wide.map((n) => +n.toFixed(2)), tall: +tall.toFixed(2) };
     },
   };
   stage.setPose(pose);

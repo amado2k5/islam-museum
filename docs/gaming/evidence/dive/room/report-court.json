@@ -1,0 +1,637 @@
+{
+ "taken": "2026-12-09T08:03:29.526Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  3,
+  2.5,
+  3.8
+ ],
+ "pictures": [
+  "studio",
+  "shallow",
+  "lamp",
+  "close",
+  "close-studio",
+  "aslant"
+ ],
+ "errors": [],
+ "note": "The court's four pieces alone in the test room (review of 8 December 2026, task 4): each sheet is its six pictures in the order of 'pictures', left to right and top to bottom. The sixth is taken aslant, from where a diver sees masonry, and not from above. Judged by the session that built them; no outside reviewer has seen these.",
+ "shown": {
+  "court:capital": {
+   "studio": {
+    "name": "court:capital",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.67,
+     364.72,
+     0,
+     0
+    ],
+    "wide": [
+     0.5
+    ],
+    "tall": 2.66,
+    "triangles": 1223132,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:capital",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.67,
+     364.72,
+     0,
+     0
+    ],
+    "wide": [
+     0.5
+    ],
+    "tall": 2.66,
+    "triangles": 1566220,
+    "drawCalls": 35,
+    "exposure": 0.858,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:capital",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -2.63,
+     362.88,
+     0,
+     0
+    ],
+    "wide": [
+     0.5
+    ],
+    "tall": 2.66,
+    "triangles": 1566220,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:capital",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -2.63,
+     362.48,
+     0,
+     0
+    ],
+    "wide": [
+     0.5
+    ],
+    "tall": 2.66,
+    "triangles": 1566220,
+    "drawCalls": 35,
+    "exposure": 0.895,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:capital",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -2.63,
+     362.48,
+     0,
+     0
+    ],
+    "wide": [
+     0.5
+    ],
+    "tall": 2.66,
+    "triangles": 1223132,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "above": {
+    "name": "court:capital",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     2.58,
+     -2.94,
+     362.72,
+     38,
+     24
+    ],
+    "wide": [
+     0.5
+    ],
+    "tall": 2.66,
+    "as": "aslant",
+    "triangles": 1566220,
+    "drawCalls": 35,
+    "exposure": 0.883,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:bay": {
+   "studio": {
+    "name": "court:bay",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -2.14,
+     367.63,
+     0,
+     0
+    ],
+    "wide": [
+     2.27
+    ],
+    "tall": 5.72,
+    "triangles": 1469242,
+    "drawCalls": 38,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:bay",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -2.14,
+     367.63,
+     0,
+     0
+    ],
+    "wide": [
+     2.27
+    ],
+    "tall": 5.72,
+    "triangles": 1812330,
+    "drawCalls": 41,
+    "exposure": 0.911,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:bay",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -0.69,
+     362.86,
+     0,
+     0
+    ],
+    "wide": [
+     2.27
+    ],
+    "tall": 5.72,
+    "triangles": 1585530,
+    "drawCalls": 40,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:bay",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -0.69,
+     362.46,
+     0,
+     0
+    ],
+    "wide": [
+     2.27
+    ],
+    "tall": 5.72,
+    "triangles": 1585530,
+    "drawCalls": 40,
+    "exposure": 0.953,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:bay",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -0.69,
+     362.46,
+     0,
+     0
+    ],
+    "wide": [
+     2.27
+    ],
+    "tall": 5.72,
+    "triangles": 1242442,
+    "drawCalls": 37,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "above": {
+    "name": "court:bay",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     1.45,
+     -1.66,
+     364.01,
+     40,
+     22
+    ],
+    "wide": [
+     2.27
+    ],
+    "tall": 5.72,
+    "as": "aslant",
+    "triangles": 1833130,
+    "drawCalls": 42,
+    "exposure": 0.923,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:panel": {
+   "studio": {
+    "name": "court:panel",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -2.94,
+     365.94,
+     0,
+     0
+    ],
+    "wide": [
+     3.2
+    ],
+    "tall": 4.12,
+    "triangles": 996356,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:panel",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -2.94,
+     365.94,
+     0,
+     0
+    ],
+    "wide": [
+     3.2
+    ],
+    "tall": 4.12,
+    "triangles": 1339444,
+    "drawCalls": 35,
+    "exposure": 0.883,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:panel",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -2.21,
+     362.7,
+     0,
+     0
+    ],
+    "wide": [
+     3.2
+    ],
+    "tall": 4.12,
+    "triangles": 1339444,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:panel",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -2.21,
+     362.3,
+     0,
+     0
+    ],
+    "wide": [
+     3.2
+    ],
+    "tall": 4.12,
+    "triangles": 1339444,
+    "drawCalls": 35,
+    "exposure": 0.908,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:panel",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -2.21,
+     362.3,
+     0,
+     0
+    ],
+    "wide": [
+     3.2
+    ],
+    "tall": 4.12,
+    "triangles": 996356,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "above": {
+    "name": "court:panel",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     2.03,
+     -2.29,
+     362.52,
+     62,
+     4
+    ],
+    "wide": [
+     3.2
+    ],
+    "tall": 4.12,
+    "as": "aslant",
+    "triangles": 1360244,
+    "drawCalls": 36,
+    "exposure": 0.903,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "court:muqarnas": {
+   "studio": {
+    "name": "court:muqarnas",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.79,
+     364.65,
+     0,
+     0
+    ],
+    "wide": [
+     2.6
+    ],
+    "tall": 2.42,
+    "triangles": 1020386,
+    "drawCalls": 34,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "court:muqarnas",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.79,
+     364.65,
+     0,
+     0
+    ],
+    "wide": [
+     2.6
+    ],
+    "tall": 2.42,
+    "triangles": 1363474,
+    "drawCalls": 37,
+    "exposure": 0.853,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "court:muqarnas",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3,
+     -3.11,
+     363.04,
+     0,
+     0
+    ],
+    "wide": [
+     2.6
+    ],
+    "tall": 2.42,
+    "triangles": 1363474,
+    "drawCalls": 37,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "court:muqarnas",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3,
+     -3.11,
+     362.64,
+     0,
+     0
+    ],
+    "wide": [
+     2.6
+    ],
+    "tall": 2.42,
+    "triangles": 1363474,
+    "drawCalls": 37,
+    "exposure": 0.878,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "court:muqarnas",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3,
+     -3.11,
+     362.64,
+     0,
+     0
+    ],
+    "wide": [
+     2.6
+    ],
+    "tall": 2.42,
+    "triangles": 1020386,
+    "drawCalls": 34,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "above": {
+    "name": "court:muqarnas",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     2.75,
+     -3.78,
+     362.88,
+     25,
+     48
+    ],
+    "wide": [
+     2.6
+    ],
+    "tall": 2.42,
+    "as": "aslant",
+    "triangles": 1359124,
+    "drawCalls": 34,
+    "exposure": 0.854,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}

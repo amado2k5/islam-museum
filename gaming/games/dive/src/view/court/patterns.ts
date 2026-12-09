@@ -8,8 +8,9 @@
 // corners apart, the squares a four-pointed star, and arrow-shaped pieces lie between: the dado of the court. Its
 // floor border is the same tiling at a shallower angle.
 //
-// The plaster lattice is a sebka: tiers of lobed arches, each tier springing from the crowns of the one below, so
-// that the wall becomes a net of lozenges. Nothing here is writing, and nothing imitates writing.
+// The carved plaster is drawn after two documents, each named where it is drawn: a diaper of pointed medallions
+// (`diaper`) and the pierced work that stands over the arches (`piercedWork`). Nothing here is writing, and nothing
+// imitates writing.
 import * as THREE from "three/webgpu";
 import type { Pair } from "../media";
 import { seeded } from "../reef/rocks";
@@ -230,36 +231,220 @@ export function merlons(size: number, count: number, seed: number): Pattern {
   });
 }
 
+const stucco = (v: number): string => css([0.83 * v, 0.79 * v, 0.69 * v]);
+/** Draw one thing on the three layers of a pattern: `level` is how proud it stands, from 0 (the deep ground) to 1. */
+function raise(d: Drawing, level: number, draw: (c: CanvasRenderingContext2D) => void): void {
+  for (const [ctx, style] of [[d.height, grey(level)], [d.colour, stucco(0.62 + 0.38 * level)], [d.rough, grey(0.86 - 0.1 * level)]] as const) {
+    ctx.fillStyle = style;
+    ctx.strokeStyle = style;
+    ctx.lineJoin = "round";
+    ctx.lineCap = "round";
+    draw(ctx);
+  }
+}
+/** The plaster's ground, and what is left of its paint in the deep of the carving: blue in one cell, red in the next. */
+function ground(d: Drawing, across: number, tiers: number, rnd: () => number): void {
+  const { size } = d;
+  const p = size / across;
+  const h = size / tiers;
+  d.colour.fillStyle = css([0.7, 0.66, 0.57]);
+  d.colour.fillRect(0, 0, size, size);
+  d.height.fillStyle = grey(0.06);
+  d.height.fillRect(0, 0, size, size);
+  d.rough.fillStyle = grey(0.86);
+  d.rough.fillRect(0, 0, size, size);
+  for (let j = -1; j <= tiers; j++)
+    for (let i = -1; i <= across; i++) {
+      if (rnd() < 0.45) continue;
+      const cx = (i + (j % 2 === 0 ? 0.5 : 0)) * p;
+      const cy = j * h;
+      const g = d.colour.createRadialGradient(cx, cy, 0, cx, cy, p * 0.5);
+      const pigment = (i + j) % 2 === 0 ? "62,92,150" : "156,64,44";
+      g.addColorStop(0, `rgba(${pigment},${0.35 + 0.45 * rnd()})`);
+      g.addColorStop(1, `rgba(${pigment},0)`);
+      d.colour.fillStyle = g;
+      d.colour.fillRect(cx - p, cy - h, 2 * p, 2 * h);
+    }
+}
+const oval = (c: CanvasRenderingContext2D, x: number, y: number, rx: number, ry: number, turn = 0): void => {
+  c.beginPath();
+  c.ellipse(x, y, rx, ry, turn, 0, Math.PI * 2);
+  c.fill();
+};
+/** A flower of six petals round a boss. */
+function flower(d: Drawing, x: number, y: number, r: number): void {
+  raise(d, 0.86, (c) => {
+    for (let k = 0; k < 6; k++) {
+      const a = (k / 6) * Math.PI * 2 + Math.PI / 6;
+      oval(c, x + Math.cos(a) * r * 0.6, y + Math.sin(a) * r * 0.6, r * 0.42, r * 0.26, a);
+    }
+  });
+  raise(d, 1, (c) => oval(c, x, y, r * 0.24, r * 0.24));
+}
+/** A cone: an oval whose face is cut by a net of crossed lines. */
+function cone(d: Drawing, x: number, y: number, rx: number, ry: number): void {
+  raise(d, 0.92, (c) => oval(c, x, y, rx, ry));
+  raise(d, 0.42, (c) => {
+    c.save();
+    c.beginPath();
+    c.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
+    c.clip();
+    c.lineWidth = Math.max(1.5, rx * 0.09);
+    const step = rx * 0.5;
+    for (let k = -8; k <= 8; k++)
+      for (const s of [-1, 1]) {
+        c.beginPath();
+        c.moveTo(x + k * step - s * ry, y - ry);
+        c.lineTo(x + k * step + s * ry, y + ry);
+        c.stroke();
+      }
+    c.restore();
+  });
+}
+/** A ribbed scroll: a band wound in on itself, `side` the way it winds. */
+function scroll(d: Drawing, x: number, y: number, r: number, side: number, from = 0.4): void {
+  const wind = (c: CanvasRenderingContext2D): void => {
+    c.beginPath();
+    for (let i = 0; i <= 70; i++) {
+      const q = i / 70;
+      const rr = r * Math.pow(1 - q, 0.8) + r * 0.1;
+      const a = from + q * 1.7 * Math.PI * 2;
+      const px = x + side * rr * Math.cos(a);
+      const py = y + rr * Math.sin(a);
+      if (i) c.lineTo(px, py);
+      else c.moveTo(px, py);
+    }
+    c.stroke();
+  };
+  raise(d, 0.88, (c) => {
+    c.lineWidth = r * 0.34;
+    wind(c);
+  });
+  raise(d, 0.6, (c) => {
+    c.lineWidth = r * 0.07;
+    wind(c);
+  });
+}
+
 /**
- * Carved plaster in a net of lozenges (sebka), `across` lozenges wide and `tiers` (an even number) of half-lozenges
- * tall, so that it repeats both ways. The height is what a material cuts by when the plaster is pierced: the net,
- * its stems and its leaves stand; the ground between them is deep.
+ * Carved plaster in a diaper of pointed medallions, `across` medallions wide and `tiers` (an even number) of
+ * half-medallions tall, so that it repeats both ways.
+ *
+ * The document is Owen Jones, "The Alhambra Court in the Crystal Palace" (London, 1854), page 61, "Diaper over the
+ * entrance to the Court of the Lions". What it shows, and what is drawn here: medallions that come to a point above
+ * and below, each row standing between the medallions of the row under it; a plain band round each, ending in a
+ * curl to either side where the points meet; the ground of one medallion cut deep and of the next cut in fine
+ * lines; and in each medallion a flower of six petals at the top, a hatched cone in a scalloped frame, a flower to
+ * either side, a bud in a cup over two parted leaves, and a ribbed scroll at each lower corner. The drawing of
+ * each part is DIVE's own, after his; nothing in it is writing or imitates writing.
  */
-export function sebka(size: number, across: number, tiers: number, seed: number): Pattern {
+export function diaper(size: number, across: number, tiers: number, seed: number): Pattern {
   return pattern(size, 0.03, (d) => {
     const rnd = seeded(seed);
     const p = size / across;
     const h = size / tiers;
-    // (the ground of the carving is the same plaster as its net: only deeper, and holding what is left of its paint)
-    d.colour.fillStyle = css([0.7, 0.66, 0.57]);
-    d.colour.fillRect(0, 0, size, size);
-    d.height.fillStyle = grey(0.06);
-    d.height.fillRect(0, 0, size, size);
-    d.rough.fillStyle = grey(0.86);
-    d.rough.fillRect(0, 0, size, size);
-    // what is left of the painted ground in the deep of the carving: blue in one lozenge, red in the next, in patches
-    for (let j = -1; j <= tiers; j++)
-      for (let i = -1; i <= across; i++) {
-        if (rnd() < 0.45) continue;
-        const cx = (i + (j % 2 === 0 ? 0.5 : 0)) * p;
-        const cy = j * h;
-        const g = d.colour.createRadialGradient(cx, cy, 0, cx, cy, p * 0.5);
-        const pigment = (i + j) % 2 === 0 ? "62,92,150" : "156,64,44";
-        g.addColorStop(0, `rgba(${pigment},${0.35 + 0.45 * rnd()})`);
-        g.addColorStop(1, `rgba(${pigment},0)`);
-        d.colour.fillStyle = g;
-        d.colour.fillRect(cx - p, cy - h, 2 * p, 2 * h);
+    ground(d, across, tiers, rnd);
+    // the side of a medallion: full width at its middle, a point at each end, and the same line as its neighbour's
+    const wide = (s: number): number => (p / 4) * (1 + Math.cos(Math.PI * Math.min(1, Math.abs(s))));
+    const outline = (cx: number, cy: number): P2[] => {
+      const pts: P2[] = [];
+      for (let k = -32; k <= 32; k++) pts.push([cx + wide(k / 32), cy + (k / 32) * h]);
+      for (let k = 32; k >= -32; k--) pts.push([cx - wide(k / 32), cy + (k / 32) * h]);
+      return pts;
+    };
+    const cells: [number, number, number][] = [];
+    for (let j = -1; j <= tiers + 1; j++) for (let i = -1; i <= across; i++) cells.push([(i + (j % 2 === 0 ? 0 : 0.5)) * p, j * h, ((j % 2) + 2) % 2]);
+    // the ground of every other row: cut in fine lines
+    for (const [cx, cy, odd] of cells) {
+      if (!odd) continue;
+      raise(d, 0.3, (c) => {
+        c.save();
+        trace(c, outline(cx, cy));
+        c.clip();
+        c.lineWidth = Math.max(1, p * 0.006);
+        for (let y = cy - h; y < cy + h; y += p * 0.022) {
+          c.beginPath();
+          c.moveTo(cx - p / 2, y);
+          c.lineTo(cx + p / 2, y);
+          c.stroke();
+        }
+        c.restore();
+      });
+    }
+    // the band round each
+    for (const [level, width] of [[0.74, 0.07], [1, 0.045]] as const)
+      for (const [cx, cy] of cells)
+        raise(d, level, (c) => {
+          c.lineWidth = p * width;
+          trace(c, outline(cx, cy));
+          c.stroke();
+        });
+    for (const [cx, cy] of cells) {
+      // where the points meet: a curl to either side, and three small leaves between
+      for (const s of [-1, 1]) scroll(d, cx + s * p * 0.075, cy - h * 0.9, p * 0.05, s, Math.PI * 0.5);
+      flower(d, cx, cy - h * 0.6, p * 0.072);
+      // the cone in its scalloped frame
+      raise(d, 0.8, (c) => {
+        for (let k = 0; k < 16; k++) {
+          const a = (k / 16) * Math.PI * 2;
+          oval(c, cx + Math.cos(a) * p * 0.125, cy - h * 0.2 + Math.sin(a) * h * 0.25, p * 0.026, p * 0.026);
+        }
+      });
+      cone(d, cx, cy - h * 0.2, p * 0.078, h * 0.19);
+      for (const s of [-1, 1]) {
+        flower(d, cx + s * p * 0.3, cy - h * 0.02, p * 0.068);
+        scroll(d, cx + s * p * 0.2, cy + h * 0.33, p * 0.075, s);
       }
+      // the bud: a pointed leaf with a slit, held in a cup, over two leaves that part at its foot
+      const by = cy + h * 0.36;
+      raise(d, 0.9, (c) => {
+        c.beginPath();
+        c.moveTo(cx, by - h * 0.2);
+        c.bezierCurveTo(cx + p * 0.085, by - h * 0.08, cx + p * 0.06, by + h * 0.02, cx, by + h * 0.03);
+        c.bezierCurveTo(cx - p * 0.06, by + h * 0.02, cx - p * 0.085, by - h * 0.08, cx, by - h * 0.2);
+        c.fill();
+      });
+      raise(d, 0.8, (c) => {
+        // the cup: a crescent close under the bud, thick in the middle
+        c.beginPath();
+        c.moveTo(cx - p * 0.085, by - h * 0.035);
+        c.quadraticCurveTo(cx, by + h * 0.13, cx + p * 0.085, by - h * 0.035);
+        c.quadraticCurveTo(cx, by + h * 0.25, cx - p * 0.085, by - h * 0.035);
+        c.fill();
+        // the two leaves at its foot, lying outward
+        for (const s of [-1, 1]) oval(c, cx + s * p * 0.05, by + h * 0.24, p * 0.05, p * 0.022, s * 0.45);
+        oval(c, cx, by + h * 0.2, p * 0.02, p * 0.02);
+      });
+      raise(d, 0.35, (c) => {
+        c.lineWidth = p * 0.012;
+        c.beginPath();
+        c.moveTo(cx, by - h * 0.15);
+        c.lineTo(cx, by - h * 0.01);
+        c.stroke();
+      });
+    }
+  });
+}
+
+/**
+ * Pierced plaster in a net of lozenges, `across` lozenges wide and `tiers` (an even number) of half-lozenges tall,
+ * so that it repeats both ways. The height is what a material cuts by: the net and its leafwork stand, and the
+ * ground between them is cut through.
+ *
+ * The document is Owen Jones, "The Alhambra Court in the Crystal Palace" (London, 1854), page 71, "Pierced Work of
+ * the Arches" (of the Court of the Lions), and page 63, which says where it stands: over the arches, against tiles
+ * set on the diagonal through the wall. What it shows, and what is drawn here: a net of a band of two lines, each
+ * mesh a pointed arch of lobes standing on the crowns of two below; and in each lozenge a hatched cone in a pointed
+ * frame on a calyx of three lobes, a ribbed half-leaf curling outward to either side, a small lozenge between them,
+ * a four-leaved flower under it and two leaves in a V at the foot. The drawing of each part is DIVE's own, after
+ * his; nothing in it is writing or imitates writing.
+ */
+export function piercedWork(size: number, across: number, tiers: number, seed: number): Pattern {
+  return pattern(size, 0.03, (d) => {
+    const rnd = seeded(seed);
+    const p = size / across;
+    const h = size / tiers;
+    ground(d, across, tiers, rnd);
     // one tier: a chain of lobed, pointed arches; the next tier stands on its crowns
     const arch = (u: number): number => {
       const t = 1 - Math.abs(2 * u - 1);
@@ -275,53 +460,82 @@ export function sebka(size: number, across: number, tiers: number, seed: number)
       }
       return pts;
     };
-    const stucco = (v: number): string => css([0.83 * v, 0.79 * v, 0.69 * v]);
-    for (let j = -1; j <= tiers; j++) {
-      const line = tierLine(j);
-      for (const [ctx, style, w] of [
-        [d.height, grey(0.72), p * 0.15], [d.height, grey(1), p * 0.1], [d.height, grey(0.8), p * 0.028],
-        [d.colour, stucco(0.8), p * 0.15], [d.colour, stucco(1), p * 0.1], [d.colour, stucco(0.9), p * 0.028],
-        [d.rough, grey(0.78), p * 0.15],
-      ] as const) {
-        ctx.lineJoin = "round";
-        ctx.lineCap = "round";
-        trace(ctx, line, false);
-        ctx.strokeStyle = style;
-        ctx.lineWidth = w;
-        ctx.stroke();
-      }
-    }
-    // in every lozenge a stem with a pair of split leaves and a bud: the plant that fills Nasrid plaster
-    const leaf = (ctx: CanvasRenderingContext2D, x: number, y: number, s: number, side: number, style: string): void => {
-      ctx.fillStyle = style;
-      ctx.beginPath();
-      ctx.moveTo(x, y);
-      ctx.bezierCurveTo(x + side * s * 0.9, y - s * 0.1, x + side * s * 1.1, y - s * 1.0, x + side * s * 0.25, y - s * 1.25);
-      ctx.bezierCurveTo(x + side * s * 0.55, y - s * 0.75, x + side * s * 0.3, y - s * 0.35, x, y - s * 0.22);
-      ctx.closePath();
-      ctx.fill();
+    // the band: two lines with a groove between
+    for (const [level, width] of [[0.78, 0.15], [1, 0.12], [0.5, 0.032]] as const)
+      for (let j = -1; j <= tiers; j++)
+        raise(d, level, (c) => {
+          c.lineWidth = p * width;
+          trace(c, tierLine(j), false);
+          c.stroke();
+        });
+    const leaf = (c: CanvasRenderingContext2D, x: number, y: number, s: number, side: number): void => {
+      c.beginPath();
+      c.moveTo(x, y);
+      c.bezierCurveTo(x + side * s * 0.9, y - s * 0.1, x + side * s * 1.1, y - s * 1.0, x + side * s * 0.25, y - s * 1.25);
+      c.bezierCurveTo(x + side * s * 0.55, y - s * 0.75, x + side * s * 0.3, y - s * 0.35, x, y - s * 0.22);
+      c.closePath();
+      c.fill();
     };
-    for (let j = -1; j <= tiers; j++)
+    for (let j = -1; j <= tiers + 1; j++)
       for (let i = -1; i <= across; i++) {
         const cx = (i + (j % 2 === 0 ? 0.5 : 0)) * p;
-        const cy = size - (j * h + h * 0.1);
-        const s = p * 0.2;
-        for (const [ctx, style, thin] of [[d.height, grey(0.82), grey(0.66)], [d.colour, stucco(0.97), stucco(0.86)], [d.rough, grey(0.76), grey(0.8)]] as const) {
-          ctx.strokeStyle = thin;
-          ctx.lineWidth = p * 0.045;
-          ctx.beginPath();
-          ctx.moveTo(cx, cy + h * 0.3);
-          ctx.lineTo(cx, cy - h * 1.55);
-          ctx.stroke();
-          leaf(ctx, cx, cy - h * 0.25, s, 1, style);
-          leaf(ctx, cx, cy - h * 0.25, s, -1, style);
-          leaf(ctx, cx, cy - h * 0.85, s * 0.72, 1, style);
-          leaf(ctx, cx, cy - h * 0.85, s * 0.72, -1, style);
-          ctx.fillStyle = style;
-          ctx.beginPath();
-          ctx.ellipse(cx, cy - h * 1.5, s * 0.2, s * 0.34, 0, 0, 6.283);
-          ctx.fill();
+        const cy = size - j * h;
+        // the stem that everything in the lozenge hangs on
+        raise(d, 0.7, (c) => {
+          c.lineWidth = p * 0.04;
+          c.beginPath();
+          c.moveTo(cx, cy + h * 0.86);
+          c.lineTo(cx, cy - h * 0.2);
+          c.stroke();
+        });
+        // two leaves in a V at the foot, and the four-leaved flower over them
+        raise(d, 0.85, (c) => {
+          leaf(c, cx, cy + h * 0.72, p * 0.12, 1);
+          leaf(c, cx, cy + h * 0.72, p * 0.12, -1);
+          for (let k = 0; k < 4; k++) {
+            const a = (k / 4) * Math.PI * 2 + Math.PI / 4;
+            oval(c, cx + Math.cos(a) * p * 0.045, cy + h * 0.36 + Math.sin(a) * p * 0.045, p * 0.04, p * 0.026, a);
+          }
+        });
+        // the two half-leaves, ribbed: each rises beside the stem and turns outward, a notch in its back
+        for (const s of [-1, 1]) {
+          const X = (f: number): number => cx + s * p * f;
+          const Yy = (f: number): number => cy + h * f;
+          raise(d, 0.9, (c) => {
+            c.beginPath();
+            c.moveTo(X(0.05), Yy(0.27));
+            c.bezierCurveTo(X(0.16), Yy(0.27), X(0.2), Yy(0.2), X(0.2), Yy(0.12));
+            c.lineTo(X(0.23), Yy(0.15));
+            c.bezierCurveTo(X(0.33), Yy(0.06), X(0.33), Yy(-0.2), X(0.24), Yy(-0.33));
+            c.bezierCurveTo(X(0.25), Yy(-0.16), X(0.2), Yy(0.0), X(0.05), Yy(0.08));
+            c.closePath();
+            c.fill();
+          });
+          raise(d, 0.55, (c) => {
+            c.lineWidth = p * 0.012;
+            for (const [x0, y0, x1, y1] of [[0.09, 0.25, 0.1, 0.07], [0.15, 0.22, 0.16, 0.03], [0.25, 0.1, 0.22, -0.05], [0.29, -0.04, 0.245, -0.16]] as const) {
+              c.beginPath();
+              c.moveTo(X(x0), Yy(y0));
+              c.lineTo(X(x1), Yy(y1));
+              c.stroke();
+            }
+          });
         }
+        raise(d, 1, (c) => {
+          trace(c, [[cx, cy + h * 0.2], [cx + p * 0.035, cy + h * 0.12], [cx, cy + h * 0.04], [cx - p * 0.035, cy + h * 0.12]]);
+          c.fill();
+        });
+        // the calyx of three lobes, the pointed frame, and the cone in it
+        raise(d, 0.85, (c) => {
+          for (const s of [-1, 0, 1]) oval(c, cx + s * p * 0.05, cy - h * 0.14, p * 0.026, h * 0.07, s * 0.5);
+          c.lineWidth = p * 0.03;
+          c.beginPath();
+          c.moveTo(cx, cy - h * 0.72);
+          c.bezierCurveTo(cx + p * 0.16, cy - h * 0.5, cx + p * 0.13, cy - h * 0.26, cx, cy - h * 0.2);
+          c.bezierCurveTo(cx - p * 0.13, cy - h * 0.26, cx - p * 0.16, cy - h * 0.5, cx, cy - h * 0.72);
+          c.stroke();
+        });
+        cone(d, cx, cy - h * 0.42, p * 0.06, h * 0.15);
       }
   });
 }

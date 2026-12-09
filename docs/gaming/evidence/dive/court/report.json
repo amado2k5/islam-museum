@@ -1,0 +1,275 @@
+{
+ "taken": "2026-12-09T08:02:22.169Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  2.2,
+  2.3,
+  3.8
+ ],
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [
+   1600,
+   900
+  ],
+  "css": [
+   1600,
+   900
+  ],
+  "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "errors": [],
+ "note": "The court after its capital, arcade, plaster and muqarnas were rebuilt from Owen Jones's drawings (review of 8 December 2026, task 4). Taken from the running page on a machine under other load: no frame rate was measured. 'pairs' gives, for each before/after sheet in ../pairs, the one viewpoint both halves were taken from; the capital's is the same distance and angle from another column, since the column it was taken at is gone. Judged by the session that built it; no outside reviewer has seen these.",
+ "views": {
+  "01-the-arcade-from-the-front": {
+   "view": "bay-front",
+   "pose": {
+    "x": 7.9,
+    "y": -7,
+    "z": 390.5,
+    "yaw": 0,
+    "pitch": 0.08726646259971647
+   },
+   "triangles": 19110639,
+   "drawCalls": 249,
+   "court": 1219573
+  },
+  "02-the-arcade-aslant": {
+   "view": "bay-side",
+   "pose": {
+    "x": 9.5,
+    "y": -6.6,
+    "z": 384.6,
+    "yaw": 0.8726646259971648,
+    "pitch": 0.13962634015954636
+   },
+   "triangles": 18665947,
+   "drawCalls": 229,
+   "court": 1219573
+  },
+  "03-a-capital-at-one-metre": {
+   "view": "cap-close",
+   "pose": {
+    "x": 11.9,
+    "y": -7.3,
+    "z": 383.15,
+    "yaw": 5.630432166933708,
+    "pitch": -0.17453292519943295
+   },
+   "triangles": 18830220,
+   "drawCalls": 242,
+   "court": 1219573
+  },
+  "04-the-pierced-work-at-one-metre": {
+   "view": "pierced-close",
+   "pose": {
+    "x": 12.07,
+    "y": -5.55,
+    "z": 383.6,
+    "yaw": 0,
+    "pitch": 0
+   },
+   "triangles": 18605781,
+   "drawCalls": 230,
+   "court": 1219573
+  },
+  "05-the-plaster-panel-at-one-metre": {
+   "view": "panel-close",
+   "pose": {
+    "x": 5.7,
+    "y": -7.1,
+    "z": 373.4,
+    "yaw": 0,
+    "pitch": 0
+   },
+   "triangles": 17032446,
+   "drawCalls": 212,
+   "court": 1219573
+  },
+  "06-through-the-arcade-from-inside": {
+   "view": "slice-court-through",
+   "pose": {
+    "x": 7.9,
+    "y": -8.2,
+    "z": 375.4,
+    "yaw": 3.141592653589793,
+    "pitch": 0.06981317007977318
+   },
+   "triangles": 19028830,
+   "drawCalls": 299,
+   "court": 1219573
+  },
+  "07-the-far-wall": {
+   "view": "slice-dado",
+   "pose": {
+    "x": 4.9,
+    "y": -8.5,
+    "z": 374.4,
+    "yaw": 0,
+    "pitch": 0.03490658503988659
+   },
+   "triangles": 16949929,
+   "drawCalls": 213,
+   "court": 1219573
+  }
+ },
+ "pairs": {
+  "pair-19-capital-from-the-document": {
+   "before": {
+    "view": "slice-capital",
+    "pose": {
+     "x": 11.3,
+     "y": -7,
+     "z": 383.4,
+     "yaw": 0.6283185307179586,
+     "pitch": -0.13962634015954636
+    },
+    "triangles": 18134890,
+    "drawCalls": 219,
+    "court": 965264,
+    "taken": "2026-12-09T07:37:26.700Z"
+   },
+   "after": {
+    "view": "slice-capital",
+    "pose": {
+     "x": 10.45,
+     "y": -7.05,
+     "z": 383.4,
+     "yaw": 0.6283185307179586,
+     "pitch": -0.13962634015954636
+    },
+    "triangles": 18657097,
+    "drawCalls": 222,
+    "court": 1219573
+   }
+  },
+  "pair-20-muqarnas-from-the-document": {
+   "before": {
+    "view": "slice-cornice",
+    "pose": {
+     "x": 6.9,
+     "y": -6.8,
+     "z": 376.3,
+     "yaw": 0.08726646259971647,
+     "pitch": 0.4537856055185257
+    },
+    "triangles": 16717356,
+    "drawCalls": 213,
+    "court": 965264,
+    "taken": "2026-12-09T07:37:26.700Z"
+   },
+   "after": {
+    "view": "slice-cornice",
+    "pose": {
+     "x": 6.9,
+     "y": -6.8,
+     "z": 376.3,
+     "yaw": 0.08726646259971647,
+     "pitch": 0.4537856055185257
+    },
+    "triangles": 17012577,
+    "drawCalls": 216,
+    "court": 1219573
+   }
+  },
+  "pair-21-plaster-panel": {
+   "before": {
+    "view": "panel",
+    "pose": {
+     "x": 5.7,
+     "y": -7.25,
+     "z": 374.3,
+     "yaw": 0,
+     "pitch": 0
+    },
+    "triangles": 16765426,
+    "drawCalls": 214,
+    "court": 965264,
+    "taken": "2026-12-09T07:37:26.700Z"
+   },
+   "after": {
+    "view": "panel",
+    "pose": {
+     "x": 5.7,
+     "y": -7.25,
+     "z": 374.3,
+     "yaw": 0,
+     "pitch": 0
+    },
+    "triangles": 17003054,
+    "drawCalls": 215,
+    "court": 1219573
+   }
+  },
+  "pair-22-pierced-work-over-the-arches": {
+   "before": {
+    "view": "pierced",
+    "pose": {
+     "x": 10.5,
+     "y": -5.95,
+     "z": 384.5,
+     "yaw": 0,
+     "pitch": 0
+    },
+    "triangles": 18128044,
+    "drawCalls": 234,
+    "court": 965264,
+    "taken": "2026-12-09T07:37:26.700Z"
+   },
+   "after": {
+    "view": "pierced",
+    "pose": {
+     "x": 10.5,
+     "y": -5.95,
+     "z": 384.5,
+     "yaw": 0,
+     "pitch": 0
+    },
+    "triangles": 18649078,
+    "drawCalls": 238,
+    "court": 1219573
+   }
+  },
+  "pair-23-the-arcade": {
+   "before": {
+    "view": "slice-court",
+    "pose": {
+     "x": 10.4,
+     "y": -7.3,
+     "z": 389.4,
+     "yaw": 6.178465552059927,
+     "pitch": -0.03490658503988659
+    },
+    "triangles": 18630678,
+    "drawCalls": 246,
+    "court": 965264,
+    "taken": "2026-12-09T07:37:26.700Z"
+   },
+   "after": {
+    "view": "slice-court",
+    "pose": {
+     "x": 10.4,
+     "y": -7.3,
+     "z": 389.4,
+     "yaw": 6.178465552059927,
+     "pitch": -0.03490658503988659
+    },
+    "triangles": 19122866,
+    "drawCalls": 247,
+    "court": 1219573
+   }
+  }
+ }
+}
