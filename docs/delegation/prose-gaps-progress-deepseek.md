@@ -298,3 +298,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-work-34` (4 work pages).** Four Hassan pieces, including the elegy for Uthman.
 - **8 Dec 2026, packet `deepseek-work-35` (4 work pages).** Four Hassan pieces.
 - **8 Dec 2026, packet `deepseek-fix-15` (4 pages).** Label fix plus four Hassan pages.
+- **8 Dec 2026, packet `deepseek-work-36` (4 person pages).** The works vein is exhausted; the person draft-card queue is next.

@@ -32,6 +32,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four person pages from the draft-card queue: Jabir ibn Aflah (the Andalusian astronomer known to the Latins as Geber, author of Islah al-Majisti), Shams al-Din al-Samarqandi (Ashkal al-Ta'sis), al-Fazari (al-Mansur's astrologer) and John of Damascus.
 - Four Hassan pages: the tawil answer to a Qurayshi poet after Uhud recalling Badr's dead, the tawil boast of the seven Sa'ds of the Ansar, the kamil verses on Amr ibn Abd Wudd at the Trench, from the Uhud reply to the Trench verses.
 - Four Hassan pages: the kamil elegy for Uthman reproaching those who left him besieged, the basit satire of al-Harith ibn Ka'b and al-Najashi's clan, the kamil verses on al-Harith ibn Hisham's flight at Badr, and the kamil verses to Quraysh on their dead in the well, each satire page carrying the museum's note.
 - Four final work pages: Hassan's tawil 'Wa-Inna Amran Yumsi', two al-Muti'i books (Husn al-Bayan, Cairo 1314; Tawfiq al-Rahman, Cairo 1341) and the Tabari web-text record, which states plainly that its 14:28-114:6 summaries are an unchecked web copy, unlike the sixteen Shakir volumes read from the printed scan.
