@@ -1,0 +1,18 @@
+---
+id: person/khwaja-kamal-ud-din
+lang: ar
+source_lang: ar
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin (SWE-2.1 Medium)", model: "swe-2.1-medium", run: "web-woking-islamic-review-3" }
+---
+## موجز
+
+تسمي أغلفة «ذي إسلاميك ريفيو» سنة 1913 خواجة كمال الدين محرراً للمجلة، وتذكر بعد اسمه الحرفين الدالين على بكالوريوس الآداب ودرجة الحقوق.{cite:woking-islamic-review-archive isrevconts-1913 p.1} وفي أبريل من تلك السنة كان مكتب المجلة في طريق كيو بريتشموند، ثم ظهر في يونيو بعنوان «المسجد، ووكينغ»، وهو انتقال يجعل التحرير مرتبطاً مباشرة بمركز البعثة في ووكينغ.{cite:woking-islamic-review-archive isrevconts-1913 p.3}
+
+وفي صفحة 12 من العدد الأول يوقّع مقال «Cross versus Crescent» باسم «Kwaja Kamal-ed-Din ⁦(Ahmidi)⁩، B.A., LL.B.»، فالوصف الأحمدي هنا لفظة المصدر نفسه لا حكم من المتحف، وهي واقعة في فبراير 1913 أي قبل انقسام الحركة الأحمدية اللاحق.{cite:woking-islamic-review-archive 1913-02 p.12} وتورد صفحة التأسيس في أرشيف البعثة إعلاناً نشرته «Review of Religions» في مارس 1913 بأن المجلة صدرت «under the editorship of Khwaja Kamal-ud-Din, Ahmadi, B.A., LL.B.»، فهو شاهد معاصر آخر منقول داخل أرشيف الجماعة نفسها.{cite:woking-islamic-review-archive founding.htm} ويقدّم أرشيف ووكينغ خواجة كمال الدين في موضع آخر بوصفه، مع اللورد هيدلي، من مؤسسي بعثة ووكينغ.{cite:wokingmuslim-lord-headley} ويظهر غلاف يناير 1943 المحفوظ ضمن ملف المحتويات السنوية عبارة «FOUNDED BY THE LATE AL-HAJJ KHWAJA KAMAL-UD-DIN»، ثم تعيد ترويسة يناير 1971 النسبة نفسها: «Founded by THE LATE AL-HAJJ KHWAJA KAMAL-UD-DIN»؛ فهي تنسب إليه تأسيس المجلة، وتدل كلمة «late» على أنه كان متوفى بحلول ذلك التاريخ، من غير أن تعطي يوماً أو سنة للوفاة.{cite:woking-islamic-review-archive isrevconts-1943 pdf p.1}{cite:woking-islamic-review-archive 1971-01 p.2} وهذا يثبت قيادته في البعثة ومكانته في تاريخ الصحافة الإسلامية البريطانية المبكرة. أما تاريخا ولادته ووفاته فلم يظهرا في الشواهد المقروءة لهذا السجل، لذلك لا تسجل البطاقة تاريخاً لهما.
+
+
+وفي تحرير «About Ourselves» لعدد يناير 1949، أول أعداد السلسلة الجديدة، تعود المجلة إلى بدايتها فتقول إنها بدأت «قبل ستة وثلاثين عاماً بيد ذلك الخادم النبيل للإسلام، المرحوم الحاج خواجة كمال الدين»، فتنسب إليه مجلتُه التأسيسَ مرة أخرى وتؤكد أن تقديمه بوصفه متوفى كان مستقراً قبل افتتاح السلسلة الجديدة.{cite:woking-islamic-review-archive 1949-01 pp.3-4} وتضيف الصفحات الإعلانية للعدد نفسه بعداً لاحقاً لوفاته: فقائمة كتب الترست تعرض مؤلفاته منشورة أو «قيد الطبع» — منها The Ideal Prophet وIslam and Civilization وThe Secret of Existence وThe Sources of Christianity وTowards Islam وThe Threshold of Truth وIslam to East and West وIslam and Zoroastrianism وMessage of Islam وIslam and Christianity وTable Talk وOpen Letters to the Bishops of Salisbury and London — ويعلن إعلانٌ بصفحة كاملة عن شرح جارٍ للقرآن الكريم أن «المرحوم خواجة كمال الدين، مؤسس بعثة ووكينغ الإسلامية، كان قد عزم في أواخر حياته على نشره»، وسعره 7 شلنات و6 بنسات على عنواني الترست في ووكينغ ولاهور. وتُسجَّل هذه هنا كما أعلنها الترست في يناير 1949، لا كتأكيد مستقل على نشرها فعلاً.{cite:woking-islamic-review-archive 1949-01 pdf pp.3-4}
+
+ويعيد غلاف ديسمبر 1948 وصف المجلة بأنها «FOUNDED BY THE LATE AL-HAJJ KHWAJA KAMAL-UD-DIN»، فيتصل تقديمه بوصفه متوفى في أعداد الأربعينيات المتأخرة.{cite:woking-islamic-review-archive 1948-12 pdf p.1} أما إعلان الطبعة المستنسخة في يناير 1971 فهو أدق لفظاً لكنه يظل شاهداً إشكالياً في سيرته: فهو يسميه في الصفحة المطبوعة 3 «the late Khwaja Kamál-ud-Dín ⁦(d. 1931)⁩» وهو يقدم استنساخ المجلدات 1-35. وهذه أول سنة وفاة صريحة وجدت في الأعداد المستخرجة في هذه الدفعة، لكنها مجرد قوس في إعلان مؤسسي متأخر، ولا يصاحبها يوم أو شهر أو شهادة سيرة مستقلة هنا. لذلك يُسجَّل اللفظ كما طُبع، ولا تُدخل السنة في هذه الدفعة بوصفها تاريخ وفاة محسوماً.{cite:woking-islamic-review-archive 1971-01 p.3}

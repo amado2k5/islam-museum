@@ -1,0 +1,63 @@
+id: dec-20261208-506
+kind: override
+date: '2026-12-08'
+expires_at: '2027-12-08'
+question_hash: f2e4e10e5a23
+lane: web-sources
+class: process
+modality: website
+domain: sources
+mode: conservative
+question: "Should the Woking Muslim Mission archive of The Islamic Review (wokingmuslim.org/work/islamic-review/index.htm — scanned PDF issues of the mission journal, 1913-1971) be registered for harvesting and mining as a citable web archive, and under what posture? Assessment 8 December 2026: authority strong for the mission's own publications because the host is the successor organisation; citability strong by year, issue file and printed page; terms unclear because no licence or terms page was found, so facts-only; structure moderate, with 646 unique PDF links (587 issue files and 59 annual contents files) and OCR quality still to test; coverage fit strong for modern British Islam, converts, Woking institutional history and the Lahore Ahmadiyya presentation of Islam; corroboration strong as primary community testimony but not independent corroboration; Arabic-language value low; longevity moderate-strong."
+options:
+  - "Register as a primary community-periodical archive, facts-only, cited by issue and printed page; mine with every doctrinal or polemical position attributed and labelled"
+  - "Use only the already registered per-page citations and do not harvest the archive"
+  - "Treat as a pointer only"
+evidence:
+  - "The founder instructed on 8 December 2026: harvest and mine https://www.wokingmuslim.org/work/islamic-review/index.htm into islam.museum"
+  - "The index read on 8 December 2026 links 646 unique PDFs: 587 issue files and 59 annual contents files over 1913-1971"
+  - "Existing repository records already cite the same mission archive through source/wokingmuslim-converts-islamic-review and source/wokingmuslim-lord-headley"
+status: decided
+step: override
+decision: "Register source/woking-islamic-review-archive as a citable facts-only primary community-periodical archive. Cite {cite:woking-islamic-review-archive 1913-02 p.N} by issue and printed page, using the PDF file name where no printed page is visible. Download scans only into the harvest workspace, never into git; extract text locally; republish neither scans nor article text. The journal is evidence of what the Woking/Lahore Ahmadiyya mission published and reported about itself; doctrinal, polemical and contested positions are attributed to the community or the named writer and labelled, never voiced. Statements about outsiders and wider events are community testimony and are corroborated when the museum makes contested claims."
+correct_outcome: woking-islamic-review-archive-registered-facts-only
+wrong_outcome: generic-inclusive-harvest-rule
+confidence: 1
+reversible: true
+rationale: "dec-20261208-505 matched rule-harvest-include because the question concerned harvesting, but that rule governs how intelligible material inside an approved harvest is handled, not whether a new source family is admitted or under what licence and reliability posture. The founder's explicit instruction authorises the harvest; the eight source-family criteria in docs/agents/source-families.md decide the registration posture. The archive is authoritative for the mission's own publication and institutional self-presentation, highly citable by issue and page, structurally harvestable as indexed PDFs, and valuable for modern British Islam. Its unclear licence requires facts-only use, and its Lahore Ahmadiyya provenance requires attribution and labelled perspectives rather than museum voice."
+supersedes: dec-20261208-505
+override_reason:
+  category: rule-false-positive
+  detail: "rule-harvest-include matched the word harvest in a source-family onboarding question. The question is about admission, licence posture and reliability, not about whether content inside an already approved harvest should be included. Same substring false-positive class as earlier source-family decisions."
+  overridden_by: devin-web-sources
+signals:
+  matched_rule_id: rule-harvest-include
+  question_domain: sources
+  expected_domain: sources
+induction:
+  candidate_rule_id: null
+  candidate_diff: null
+  replay: null
+  promoted: false
+review_sampled: false
+decided_by:
+  agent: devin-web-sources
+  pipeline: manual-override
+  ruleset: docs/decisions/rules.yaml
+state_chain:
+  current_state: applied
+  applied:
+    at: '2026-12-08'
+    by: devin-web-sources
+    note: override committed; registration and harvest-register claim are in the same lane branch
+calibration_log:
+  deterministic_gates_all_pass: true
+  fired_rule_count: 1
+  rule_ids_fired:
+    - rule-harvest-include
+  precedent_distance: null
+  top_precedent_id: null
+  top_precedent_status: null
+  founder_resolution: null
+  founder_override: false
+  calibration_weight: 1
