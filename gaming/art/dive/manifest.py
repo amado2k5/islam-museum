@@ -79,6 +79,10 @@ def main():
         rel = p.relative_to(PACK)
         if p.is_file() and rel.parts[0] not in SKIP and rel.as_posix() not in listed and p.name != ".DS_Store" and not p.name.startswith("_"):
             extra.append({"path": rel.as_posix(), "bytes": p.stat().st_size, "sha256": sha256(p)})
+    # the pack's index, which the page reads first (games/dive/src/view/media.ts): without it the page takes the
+    # whole pack as absent and draws its fallback
+    if info_path.exists():
+        extra.insert(0, {"path": "models/_info.json", "bytes": info_path.stat().st_size, "sha256": sha256(info_path)})
     total = sum(f["bytes"] for a in assets for f in a["files"]) + sum(f["bytes"] for f in extra)
     doc = {"format": "im.dive.media", "version": 1, "licence": "CC0 (every asset; evidence in sources.json)", "total_bytes": total,
            "counts": {k: sum(1 for a in assets if a["kind"] == k) for k in ("texture", "rock", "coral")}, "assets": assets, "other_files": extra}

@@ -1,0 +1,132 @@
+# DIVE: continuity record
+
+DIVE is a browser-native underwater world of the museum's knowledge graph: the records of the graph stand in a sea that a visitor swims through. It is to be served at `games.islam.museum/dive/` and `dive.islam.museum`.
+
+This file is where a new session starts. It says what exists, how to run it, what the founder asked for, what is done, what is owed and what only the founder may do. It is kept current by whoever works on DIVE; every figure in it carries its date.
+
+**State on 8 December 2026:** an unregistered prototype on the branch `gaming/dive-claude-fable-5-2`. It is not in the games' build list, not released, not deployed, and no pull request is open. It runs on the local development host only.
+
+## 1. What the founder asked for
+
+1. The hand-off of 8 December 2026 (`dive-brief/04-code-session-directive.txt`, thirty sections; the folder is the founder's and is never committed): build DIVE, report a verified baseline, carry on without waiting, ask only for a real permission, security, money, deployment or technical blocker.
+2. The diver: "diver character can be male adult, female adult, boy , girl, but all wearing modest full scooba gear and no body revealing clothes".
+3. The first critique of the pictures: not acceptable as final quality; a dedicated object-detail and landmark-detail pass with before and after; "If something only looks acceptable from far away, it is not finished".
+4. **The governing instruction: the "Fundamental environmental quality correction and AAA vertical slice directive"** (twenty-four sections, 8 December 2026). In his words: "You are currently rendering objects inside an underwater environment. I want you to create an underwater WORLD." and "I would rather have one magnificent coral reef and one breathtaking architectural landmark than twenty visually mediocre environments. Establish a production-quality vertical slice before expanding the world further." The slice must hold a convincing surface from below, sunlight in the water, real geology, a rich coral ecosystem, several species of marine life with true anatomy and behaviour, natural motion, photographic materials, underwater optics, one Islamic architectural landmark, one explorable historical artifact, real connections to the museum's records and spatial sound. Earlier pictures are "early blockout and diagnostic quality only"; silence about a picture is not approval. Professional, licence-verified assets are "a current requirement". Evidence comes only from the running application, at three distances, with before and after from matching viewpoints, and with independent review that names concrete deficiencies and gives no scores.
+5. Older, still owed, last: a full-width "Dive into Islam" box on the museum's landing page above the ten doors, in seven languages.
+
+## 2. Rules that bind this work
+
+- No agent deploys anything (the hard block of `AGENTS.md`, 28 November 2026). DIVE is tried only on the local host.
+- `main` takes pull requests only; no force-push; explicit paths in every commit; fetch and three-way merge `origin/main` before every push; the attribution trailers on every commit.
+- Media is never in git. The media pack is made locally (`gaming/art/dive/`) and reaches a release only through the founder's own upload (section 6).
+- Seven languages for anything a visitor reads (`games/dive/i18n/`), Arabic parentheticals isolated, no typed honorifics, no Qur'an text typed.
+- DIVE never makes an object of scripture, prophets, Companions or the Prophet's family, sanctuaries and mosques, rulings, sensitive records, war or living people; `src/data/policy.ts` holds the classes that are never placed.
+- Determinism (ADR G-0005): no `Math.random()` and no `Date.now()` in the world; `seeded(key)` and `mixKey(a, b, c)` in `src/view/reef/rocks.ts`.
+- The founder alone: Cloudflare DNS and the `dive.islam.museum` route, every deploy, the `submission-impacting` label, the release status (DIVE stays `prototype`), media uploads, any new media kind, any purchase.
+- Do not touch `docs/outreach/unesco-nomination-dossier.md`, `docs/outreach/dpga-evidence-map.md`, `docs/outreach/media-licence-audit.md`.
+
+## 3. Run it and check it
+
+All commands from `gaming/`.
+
+| What | Command |
+|---|---|
+| Compile the world from the museum's graph (output git-ignored, `games/dive/data/generated/`) | `npm run dive:compile -- --cache <a cache folder>` |
+| Types | `npx tsc -p tsconfig.json --noEmit` |
+| DIVE's tests (47 on 8 December 2026: data, life, court, reef) | `npx vitest run games/dive` |
+| The whole games suite | `npm test` |
+| The strings in seven languages | `npm run strings` |
+| Pictures of the running page | `npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high\|ultra\|balanced\|mobile] [--w px] [--h px] [--pose "name=x,y,z,yawDeg,pitchDeg;..."] [--seq N:ms] [--fps] [--hud] [--query "..."]` |
+| A recording and measurement of the page's own sound | `npx tsx --tsconfig tsconfig.json games/dive/tools/hear.ts <out dir> [--seconds 14]` |
+
+The page reads these from its address: `q=<tier>`, `t=<seconds>` (frozen time), `lang=<code>`, `comfort`, and `media=off`, `court=off`, `arch=off`, `life=off`, `motes=off`, `hud=off` to leave one thing out.
+
+The camera's yaw: looking along (sin ψ, 0, −cos ψ); 0 is north (−Z), 180° is south (+Z). The tool takes degrees.
+
+## 4. The vertical slice: the Rosette Reef
+
+The slice is the reef sector due south of the summit (+Z). Depths are metres below the surface.
+
+| Place | Where | What is there |
+|---|---|---|
+| Lagoon floor and sea-grass meadow | z 260 to 330, about 10 m deep | photographed sand with ripples, shell skirt, sea grass in beds, six patch reefs crowned with scanned rock |
+| **The court** (the landmark) | centre (0, −10.95, 340), turned to face north | a ruined Nasrid court after the Alhambra: four-bay arcade with muqarnas cornice, zellij dado, paving, fallen blocks, grown over |
+| **The astrolabe** (the artifact) | in the court, on its stand | a planispheric astrolabe laid out by true stereographic projection for the latitude of Granada; it opens into mater, plates, rete and rule as the diver comes close. No writing is cut on it |
+| Reef flat and crest | z 300 to 430 | coral in zones by depth and exposure |
+| Fore-reef, spurs and grooves | z 430 to 525 | radial grooves 3 to 5 m wide; **the passage**: two spans of rock over the groove near (−8.25, −12.4, 464) with open water between them |
+| The wall | z 525 to 580, falling to about 30 m | rock buttresses, sponges, sea whips; the diver's lamp comes on from about 13 m |
+
+What the directive asked of the slice, and where each stands (8 December 2026, the session's own judgement, not the founder's):
+
+| Asked | State |
+|---|---|
+| Surface from below, sunlight in the water | Built: a spectral sea, Snell's window, shafts read from the same focused light as the floor's caustics. The bright sky seen through the surface breaks into blocky patches at some angles |
+| Geology | Built: lagoon, patch reefs, crest, spur and groove, wall; scanned rock; a swim-through. No cavern, no overhanging ledge on the wall |
+| Coral ecosystem | Built: 26 scanned coral skeletons (Smithsonian Open Access, CC0) in use, with grown tables, fans, whips, soft corals and sponges, placed by depth and exposure. Weak: the grown shapes beside the scans, repetition of single specimens in clusters |
+| Marine life | First pass integrated (reef fish in communities, a turtle, a manta, jellies); a second pass on anatomy at close range was in progress when this was written |
+| Motion | Sway of soft growth and grass, schools, drifting specks, the surface and its light |
+| Materials | Photographed ground and stone (Poly Haven, CC0), scanned rock and coral; sponge crust with relief |
+| Optics | Spectral absorption and scattering, the eye's exposure and white balance by depth, caustics with slight colour fringes, a lamp that restores colour |
+| Landmark | The court. Weak: the muqarnas cornice reads as a regular honeycomb; rubble blocks are boxy |
+| Artifact | The astrolabe. Weak: brass rather flat in colour |
+| Knowledge connections | Four places in the court open a card from the museum's own records (building/alhambra, concept/islamic-geometric-patterns, invention/muqarnas, invention/ibn-al-saffar-astrolabe-manual), in seven languages, with sources, related records, a link to the museum page, and a plain line saying what is DIVE's own making |
+| Sound | Made in the page (no audio file): rumble, surge, surface wash, the diver's breath, reef crackle placed at the nearest coral heads. Measured by `tools/hear.ts`; **not judged by ear** |
+
+Not built at all yet: the four diver characters, swimming physics and collision, click-to-swim, labels, the inspector and evidence panel, search, settings, the full accessibility pass, registration in the games' build, the release path, the landing-page box.
+
+## 5. Where the code is (`gaming/games/dive/`)
+
+- `src/data/`: the compiler from the museum's graph to the world (`compile.ts`, `layout.ts`, `select.ts`, `policy.ts`, `terrain.ts`, `graph.ts`, `text.ts`, `store.ts`).
+- `src/view/stage.ts`: renderer, lights, exposure and white balance, the diver's lamp, the composed picture (shafts, bloom, waterline).
+- `src/view/{optics,sea,waves,surface}.ts`: the water's optics, the wave cascade, caustics, the surface and backdrop.
+- `src/view/{floor,surfaces,media,motes}.ts`: the photographed ground, shared material rules, the media pack loader, what hangs in the water.
+- `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`.
+- `src/view/court/`: `court.ts`, `patterns.ts`, `astrolabe.ts`.
+- `src/view/life/`: fish, schools, turtle, manta, jellies and their behaviour.
+- `src/ui/`: `plaques.ts` (the cards), `sound.ts`, `dive.css`.
+- `i18n/`: seven tables. They are drafted by an AI agent and say so in `_meta`.
+- `test/`: `data`, `life`, `court`, `reef`.
+- `tools/`: `compile.ts`, `shot.ts`, `hear.ts`.
+
+## 6. The media pack
+
+Made by the scripts in `gaming/art/dive/` (its `README.md` has the method, the licence checks and the founder's upload steps); listed with sizes and SHA-256 in `gaming/art/dive/manifest.json`. On 8 December 2026: 20 photographed materials and 14 scanned rocks from Poly Haven, 27 scanned coral skeletons from the Smithsonian's Open Access 3D collection, every one CC0 and verified per asset; 341 files with the pack's index, 168.0 MB.
+
+- **The pack exists only on the machine that made it**, in the git-ignored `gaming/media/dive/` of this worktree (758 MB with the originals). If that folder is lost it can be rebuilt from the scripts, but the Smithsonian's public key allows about ten requests an hour, so a rebuild takes hours.
+- One specimen, *Heliopora coerulea*, was still held by that request limit and is neither built nor used.
+- One specimen in the pack, *Lobophyllia wellsi*, is not used (a fragment that did not read as a colony).
+- The specimens are skeletons from museum drawers and **come from two oceans**: Caribbean species (*Acropora cervicornis*, *Diploria labyrinthiformis*, *Meandrina meandrites*, *Agaricia lamarcki*, *Mussa*, *Madracis*, *Millepora alcicornis*) stand beside Indo-Pacific ones. The Rosette Reef is therefore a reef of no one sea. Their living colours are DIVE's own, laid over the scanned form.
+- **Fallback and flagship.** Without the pack the page still runs, and it is a far poorer place: tried on 8 December 2026 with `?media=off`, it drew the sea, its light and the court on bare pale sand, and **no reef at all** (no rock, coral, sea grass or passage). A release without the pack would show an empty sea, so the pack goes up before any release, and a reef of grown shapes for the fallback is owed. `media.flagship` and `reef.built` in the capture tool's report say which of the two a picture was made with. Every picture in the evidence set was made with the pack.
+
+## 7. Evidence
+
+`docs/gaming/evidence/dive/` holds the pictures of the running page and `docs/gaming/dive/visual-comparison-2026-12-08.md` reads them: the baseline of 8 December 2026 beside the slice from matching subjects, the three-distance sets, the measurements and the remaining weaknesses.
+
+## 8. What is owed, in order
+
+1. The findings of the independent review (in the comparison document), then the weak points of section 4.
+2. *Heliopora coerulea* when the request limit lifts: `fetch.py --record`, choose its orientation from the preview renders, `build_models.py --only heliopora-coerulea`, add it to `SCANS` in `corals.ts`, `manifest.py`.
+3. Collision with rock, the court (`Court.solids()` exists) and the spans; swimming physics; the four modest divers.
+4. The standard of the slice carried to the other six sectors (their landmarks are still the first blockouts).
+5. Labels, inspector and evidence panel, search, settings, accessibility pass.
+6. Registration with status `prototype`, the release path, the games' gates, the `CANARY.md` entry, the pull request.
+7. The landing-page box, last.
+
+## 9. For the founder
+
+Only he can do these, and none is done:
+
+- Upload the media pack (341 files, 168.0 MB; the steps are in `gaming/art/dive/README.md`); it needs a new media kind, `dive`, in `games-media.yml`, which is his to approve.
+- Say whether DIVE's pull request is `submission-impacting` (a new game, a new hostname, a box on the landing page).
+- The `dive.islam.museum` route and every deploy.
+- Judge the pictures. Nothing in this record is his approval.
+
+## 10. Found in the museum's data and reported, not changed
+
+- `work/kitab-al-manazir` is labelled "Book of Debates" in Turkish and Indonesian.
+- Wrong class names in the root `i18n/tr.yaml`.
+- A doubtful `ruler_of place/siqilliya` edge on `person/al-idrisi-muhammad-ibn-abd-allah`.
+- 128 of 14,185 persons had Turkish and Indonesian labels when the world was compiled.
+- The plain `object/astrolabe` exists only as a stub.
+- Citation marks damaged in translation in 22 records (listed in the compiler's `report.json`); unclosed citation marks in `person/yazid-ibn-al-walid` and `event/mihna-of-the-quran`.
+- The label of `group/mutazila` in Arabic, Turkish and Indonesian is a paragraph with a citation.

@@ -44,3 +44,38 @@ media/dive/models/_info.json      triangles per LOD, bounding box, height, missi
 - Coral orientation is chosen by eye from preview renders and stored per specimen in `sources.json` (`up`, degrees, Blender XYZ euler; `up_confidence`). Scans of a display mount (`strip_mount`) have the mount removed by texture darkness and flat-face detection; scans not in metres carry `unit_scale`.
 
 Total size and counts: `manifest.json` (`total_bytes`, `counts`).
+
+## Flagship and fallback
+
+DIVE runs with or without this pack. With it (`Media.flagship` true) the ground, the rock and 26 of the corals are photographs and scans: this is the experience DIVE is meant to give, and every picture in `docs/gaming/evidence/dive/` was made with it.
+
+Without it the page does not fail, and it is a far poorer place. Tried on 8 December 2026 with `?media=off`: the sea, its light and the court are drawn, on bare pale sand; **the reef is not built at all** (no rock, no coral, no sea grass, no passage). The fallback is there so that a page never breaks; it is not what DIVE is judged by, and a release without the pack would show a visitor an empty sea. A reef of grown shapes for the fallback is owed. The capture tool's `report.json` records which of the two a picture was made with (`media.flagship`, `reef.built`).
+
+## Carrying the pack to a release (the founder's steps; nothing here is done)
+
+No agent uploads media or starts a workflow (`AGENTS.md`, the hard block of 28 November 2026). The pack is ready on the machine that made it; these are the steps, in order, for the founder.
+
+**What goes:** the 341 files of `manifest.json` (340 media files and the pack's index, `models/_info.json`), 168.0 MB, each with its size and SHA-256 recorded. One file is one write to the bucket: 341 writes for each environment, once. Nothing changes after that unless an asset is rebuilt.
+
+**What is needed first, and is his to approve:** `games-media.yml` carries two kinds today, `music` and `models`. DIVE's pack needs a third, `dive`:
+
+- manifest `gaming/art/dive/manifest.json` (its files are under `assets[].files[]` and `other_files[]`, each `{path, bytes, sha256}`);
+- destination `games/media/dive/<path>`, so the games host serves it at `/media/dive/<path>`;
+- the files fetched from the draft release are `*.glb`, `*.webp` and `*.json`, under the flat names this folder's `stage.py` writes (`dive__` in front, `/` written as `__`);
+- the same rules as the other kinds: refuse a file that is not byte for byte what the manifest records, leave an identical file alone, refuse a different one, delete nothing, read each back.
+
+That is a change to the workflow and to the publisher it calls. It is not made in this branch: a new media kind is the founder's decision. On his word it is a small change with its own tests.
+
+**Then:**
+
+1. On this machine, from `gaming/`: `python3 -I art/dive/fetch.py` (the originals still match `sources.json`), then `python3 -I art/dive/manifest.py --check` (the pack still matches `manifest.json`), then `python3 -I art/dive/stage.py <an empty folder>` (341 files under their flat names, each checked again).
+2. Attach the staged files to the draft release `games-media` (the same transport as the music and the models): `gh release upload games-media <the folder>/*`.
+3. Start **Upload the games' media** by hand from the Actions tab: kind `dive`, environment `uat`, action `check`; read what it says it would upload; then action `upload`. Then the same for `production`.
+4. A release of DIVE is then built with the pack's address beside the game on the games host (`VITE_DIVE_MEDIA=../media/dive/`), as the other games ask for their music and models.
+
+**Upload before you release.** A page that cannot fetch `models/_info.json` draws the fallback described above: the sea and the court, and no reef.
+
+## What the specimens are
+
+The corals are skeletons from the drawers of the Smithsonian's National Museum of Natural History, scanned and given to the public domain. They were not chosen as the fauna of one reef: Caribbean species (*Acropora cervicornis*, *Diploria labyrinthiformis*, *Meandrina meandrites*, *Agaricia lamarcki*, *Mussa*, *Madracis*, *Millepora alcicornis*) stand in DIVE beside Indo-Pacific ones. Each specimen's scientific name and record are in `sources.json`. Their colours in DIVE are DIVE's own, laid over the scanned form: a skeleton in a drawer is white.
+
