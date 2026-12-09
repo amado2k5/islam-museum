@@ -5,11 +5,13 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { ui, LANGS, type Lang } from "../../../lib/i18n";
 import { labelOf, summaryOf } from "../../../lib/graph";
 import { num } from "../../../lib/nav";
-import { muqattaat } from "../../../lib/muqattaat";
+import { muqattaat, MUQATTAAT_INTERPRETATIONS } from "../../../lib/muqattaat";
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
 const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang); const M = (T as any).muqattaat;
 const surahCount = new Set(muqattaat.flatMap((c) => c.surahs)).size;
+const frameOrder = ["early", "classical", "sufi", "modern-muslim", "academic", "numerical"];
+const frameCounts = frameOrder.map((f) => [f, MUQATTAAT_INTERPRETATIONS.filter((i) => i.frame === f).length] as const).filter(([, n]) => n > 0);
 ---
 <BaseLayout lang={lang} title={M.title} description={M.lede} path={`/${lang}/muqattaat/`}>
   <div class="wrap" style="padding-block:2rem">
@@ -34,6 +36,13 @@ const surahCount = new Set(muqattaat.flatMap((c) => c.surahs)).size;
           </li>
         ))}
       </ol>
+    </section>
+    <section style="max-width:var(--measure);margin-top:2rem" data-pagefind-body>
+      <h2>{M.interpretations_title}</h2>
+      <p>{M.interpretations_note}</p>
+      <ul class="ui">
+        {frameCounts.map(([f, n]) => <li>{M.frames[f] ?? f} — <bdi>{num(n, lang)}</bdi></li>)}
+      </ul>
     </section>
     <section style="max-width:var(--measure);margin-top:2rem" data-pagefind-body>
       <h2>{M.method_title}</h2>

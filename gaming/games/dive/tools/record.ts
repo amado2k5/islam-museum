@@ -2,7 +2,10 @@
 // it) and the page's own sound, while a script swims a fixed route.
 //
 //   npx tsx --tsconfig tsconfig.json games/dive/tools/record.ts <out dir> [--seconds 300] [--q high] [--w 1600] [--h 1024]
-//       [--route file.json] [--bits 8000000] [--query "lang=ar"]
+//       [--route file.json] [--bits 8000000] [--query "lang=ar"] [--no-film]
+//
+// --no-film swims the same route with the same pilot and takes no picture and no sound: the frame times are then the
+// page's own on this machine, without the cost of capturing and encoding its tab. Nothing but recording.json is written.
 //
 // What is and is not a visitor's here, so that nobody reads more into the recording than it holds:
 //   - The page is the page: no part of it is changed, frozen or set by the tool once it has opened. It opens at the
@@ -46,6 +49,7 @@ const seconds = Number(opt("seconds", "300"));
 const w = Number(opt("w", "1600"));
 const h = Number(opt("h", "1024"));
 
+const film = !args.includes("--no-film");
 const route: Route = opt("route", "") ? (JSON.parse(readFileSync(resolve(opt("route", "")), "utf8")) as Route) : REVIEW;
 
 const served = await serveWorkspace();
@@ -91,7 +95,7 @@ await page.addInitScript(`
   })();
 `);
 const file = resolve(out, "recording.webm");
-writeFileSync(file, "");
+if (film) writeFileSync(file, "");
 let bytes = 0;
 await page.exposeFunction("__chunk", (b64: string) => {
   const part = Buffer.from(b64, "base64");
@@ -122,9 +126,9 @@ const machine = await page.evaluate(async () => {
 // a moment for the place to fill (the reef about the diver, the animals), as a visitor waits before moving
 await page.waitForTimeout(4000);
 // as a visitor would: the button in the bar turns the sound on (and that press is what lets the tab be captured)
-await page.locator(".hud-button").first().click();
+if (film) await page.locator(".hud-button").first().click();
 // (given as text: a function with a name in it is rewritten by the tool that runs this file, and the page does not know the helper)
-const picture = (await page.evaluate(`(async (bits) => {
+const picture = !film ? ((await page.evaluate(`(() => { window.__began = performance.now(); return { how: "not filmed (--no-film)", type: "", soundLines: 0, video: {} }; })()`)) as { how: string; type: string; soundLines: number; video: Record<string, unknown> }) : (await page.evaluate(`(async (bits) => {
   let video;
   let how = "the tab";
   try {
@@ -171,6 +175,8 @@ const inner = (await page.evaluate("[innerWidth, innerHeight]")) as [number, num
 await page.mouse.move(inner[0] / 2, inner[1] / 2);
 await page.mouse.down();
 const before = loadavg().map((n) => Number(n.toFixed(1)));
+// the page's own account of its frames begins with the route (src/view/pace.ts)
+await page.evaluate("window.__DV__.pace && window.__DV__.pace(true)");
 
 // The pilot. It runs in the page beside it and touches nothing of it but what a visitor can: keys and a held mouse.
 const PILOT = `((route, seconds, at) => new Promise((finish) => {
@@ -178,6 +184,8 @@ const PILOT = `((route, seconds, at) => new Promise((finish) => {
   const canvas = document.getElementById("sea");
   const R = Math.PI / 180;
   const CRUISE = 2.4;
+  const TOW = 6.5;
+  let jumped = -1;
   const TURN = 0.004;
   const wrap = (a) => { a = (a + Math.PI) % (2 * Math.PI); if (a < 0) a += 2 * Math.PI; return a - Math.PI; };
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -229,6 +237,15 @@ const PILOT = `((route, seconds, at) => new Promise((finish) => {
     best = 1e9;
     bestAt = t;
     log.push({ t: r2(t), leg: k, part, phase, at: here() });
+    // a stress case: the diver is elsewhere at once, and the sea there is made as it comes
+    if (L.jump) {
+      window.__DV__.jump({ x: L.jump[0], y: L.jump[1], z: L.jump[2] });
+      x = L.jump[0]; y = L.jump[1]; z = L.jump[2]; vx = vy = vz = 0;
+      p = { x, y, z, yaw, pitch }; sampled = t; sampleT = t;
+      if (!L.to) target = [x, y, z];
+      jumped = t;
+      log.push({ t: r2(t), leg: k, jumpedTo: here() });
+    }
     // a key the visitor taps once as the stretch begins (H: the card of controls)
     if (L.tap) {
       dispatchEvent(new KeyboardEvent("keydown", { code: L.tap }));
@@ -323,9 +340,10 @@ const PILOT = `((route, seconds, at) => new Promise((finish) => {
     else want = dist > 0.08 ? Math.min(0.4, dist * 0.6) : 0;
     const k = dist > 0.01 ? want / dist : 0;
     const wx = dx * k, wy = dy * k, wz = dz * k;
-    let ax = (wx * 0.55) / CRUISE + (wx - vx) * 0.9;
-    let ay = (wy * 0.55) / CRUISE + (wy - vy) * 0.9;
-    let az = (wz * 0.55) / CRUISE + (wz - vz) * 0.9;
+    const top = phase === "go" && (L.speed || 1) > CRUISE ? TOW : CRUISE;
+    let ax = (wx * 0.55) / top + (wx - vx) * 0.9;
+    let ay = (wy * 0.55) / top + (wy - vy) * 0.9;
+    let az = (wz * 0.55) / top + (wz - vz) * 0.9;
     const push = Math.hypot(ax, ay, az);
     if (push > 1) { ax /= push; ay /= push; az /= push; }
     let sd = ax * Math.cos(yaw) + az * Math.sin(yaw);
@@ -341,6 +359,10 @@ const PILOT = `((route, seconds, at) => new Promise((finish) => {
       else if (t - bestAt > 4) { lift = t + 1.4; best = dist; bestAt = t; lifted++; log.push({ t: r2(t), leg, lifted: here() }); }
       if (t < lift) u = 1;
     }
+    // (faster than finning: the tow is held, as a visitor holds Shift)
+    key("ShiftLeft", phase === "go" && (L.speed || 1) > CRUISE);
+    // how long after a jump the sea there was whole
+    if (jumped >= 0 && t - jumped > 0.2 && !window.__DV__.making()) { log.push({ t: r2(t), leg, seaWholeAfterSeconds: r2(t - jumped) }); jumped = -1; }
     tap("f", f, "KeyW", "KeyS");
     tap("s", sd, "KeyD", "KeyA");
     tap("u", u, "KeyE", "KeyC");
@@ -366,7 +388,11 @@ const flown = (await page.evaluate(`${PILOT}(${JSON.stringify(route)}, ${seconds
 const innerAtEnd = (await page.evaluate("[innerWidth, innerHeight]")) as [number, number];
 // (the recorder was started a moment before the route: the film is that much longer at its head than the tool's clock)
 const lead = Number(((await page.evaluate("window.__lead")) as number).toFixed(2));
-const pictureSize = (await page.evaluate("window.__stop()")) as { width: number; height: number };
+// (what the page itself counted through the route: each long frame with the work that filled it)
+const pace = await page.evaluate("window.__DV__.pace ? window.__DV__.pace() : null");
+// what was drawn, and how the making of the reef kept up, as the page tells it when the route ends
+const atEnd = (await page.evaluate("(() => { const d = window.__DV__; const i = d.info(); return { reef: { late: i.reef.late, queue: i.reef.queue, levers: i.reef.levers, crust: i.reef.crust }, seabed: i.seabed, census: d.census ? d.census() : null, graphics: d.graphics ? d.graphics() : null }; })()")) as unknown;
+const pictureSize = film ? ((await page.evaluate("window.__stop()")) as { width: number; height: number }) : { width: innerAtEnd[0], height: innerAtEnd[1] };
 const whole = picture.how !== "the tab" || (Math.abs(pictureSize.width - innerAtEnd[0]) <= 1 && Math.abs(pictureSize.height - innerAtEnd[1]) <= 1);
 await page.mouse.up();
 const after = loadavg().map((n) => Number(n.toFixed(1)));
@@ -424,6 +450,8 @@ const report = {
   page: { canvasAfterTheCapture: canvasAtEnd, backend: told.backend, tier: told.tier, pixelRatio: told.pixelRatio, triangles: told.triangles, drawCalls: told.drawCalls, heapMB: flown.heap ? Math.round(flown.heap / 1048576) : null },
   memory,
   frameTimes: { whole: stats(frames), gapsByMs: Object.fromEntries(Object.entries(gaps).sort((a, b) => Number(a[0]) - Number(b[0])).filter(([, n]) => n >= 5)), parts: parts.map((p) => ({ part: p.part, from: clock(p.from), to: clock(p.to), ...stats(frames.filter((_, i) => times[i]! >= p.from && times[i]! < p.to)) })), tenthOfASecondOrMore: { frames: long.length, withTheReefChanging: long.filter((l) => l.reefChangedThen).length, timesTheReefChanged: flown.made.length, each: long } },
+  pace,
+  atEnd,
   pilot: { askedThePageWhereItIs: flown.asked, eachAskMs: flown.askedMsEach, wentToTheClosingFromLeg: flown.late || null, roseOverSomething: flown.lifted, ended: flown.ended },
   route: { start: route.start, legs: route.legs },
   log: flown.log,

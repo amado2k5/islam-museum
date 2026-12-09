@@ -352,3 +352,10 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-87` (4 event pages).** Ghazna, the Yamama, Georgia and the Sudan.
 - **9 Dec 2026, packet `deepseek-work-88` (4 event pages).** One more anachronistic source list corrected to Wikidata.
 - **9 Dec 2026, packet `deepseek-work-89` (4 event pages).** Palestine, Georgia, the Safavid frontier and Morocco.
+- **9 Dec 2026, packet `deepseek-work-90` (4 event pages).** Podolia, the Caucasus, Georgia and the Sudan border.
+- **9 Dec 2026, packet `deepseek-work-91` (4 event pages).** Podolia, the Caucasus, Mesopotamia and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-92` (4 event pages).** Azerbaijan, Morocco, Anatolia and Transcaucasia.
+- **9 Dec 2026, packet `deepseek-work-93` (4 event pages).** Pages written from the records' sides and date fields where the card had no descriptive summary.
+- **9 Dec 2026, packet `deepseek-work-94` (4 event pages).** Same sides-and-date approach for four more thin cards.
+- **9 Dec 2026, packet `deepseek-work-95` (4 event pages).** The final train of the 140-round budget.
+- **9 Dec 2026, packet `deepseek-work-96` (4 event pages).** Resumed at the 160-round budget.
