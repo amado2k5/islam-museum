@@ -6,6 +6,7 @@
 // metres every item in reach is given the fineness its apparent size calls for, and the instance buffers are
 // refilled. Nothing here knows what a rock or a coral is.
 import * as THREE from "three/webgpu";
+import type { Solid } from "../../ui/diver";
 
 export interface Kind {
   name: string;
@@ -33,6 +34,8 @@ export interface Item {
   aux?: readonly [number, number, number, number];
   /** a colour of its own for the material to use as it sees fit (the living tissue of a coral): attribute "tone" */
   tone?: readonly [number, number, number];
+  /** the body a diver cannot swim through, if it has one (the scatter itself does not read it) */
+  body?: Solid | null;
 }
 
 /** A square's worth of items with the ball that holds them all, so a whole square can be passed over at once. */

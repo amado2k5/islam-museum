@@ -3,6 +3,8 @@
 import { describe, expect, it } from "vitest";
 import { BODY, CRUISE, Diver, KEEL, TOW, type Heading, type Kick, type Solid, type Waters } from "../src/ui/diver";
 import { blocksOf } from "../src/view/court/court";
+import { seeded } from "../src/view/reef/rocks";
+import { colonyBody, Thicket, WIDEST } from "../src/view/reef/thicket";
 
 const still: Kick = { f: 0, s: 0, u: 0, fast: false };
 const ahead: Kick = { f: 1, s: 0, u: 0, fast: false };
@@ -179,5 +181,125 @@ describe("a wall's outline as blocks", () => {
     expect(area).toBeCloseTo(6 * 3 - 2, 1);
     // rows are joined: far fewer blocks than cells
     expect(blocks.length).toBeLessThan(30);
+  });
+});
+
+describe("what grows on the reef is solid too", () => {
+  it("gives a body to a colony big enough to stop a diver, and none to a small one", () => {
+    expect(colonyBody(0, -10, 0, 0, 1, 0, 0.2, 1, 0.2)).toBeNull();
+    const b = colonyBody(3, -10, 5, 0, 1, 0, 1, 1.3, 1.5)!;
+    // it stands on its foot and reaches nearly its own height
+    expect(b.x).toBe(3);
+    expect(b.z).toBe(5);
+    expect(b.y - b.ry).toBeCloseTo(-10, 6);
+    expect(b.y + b.ry).toBeGreaterThan(-10 + 0.9);
+    expect(b.y + b.ry).toBeLessThan(-10 + 1);
+  });
+
+  it("keeps the mask outside the ground the colony takes, whatever its size", () => {
+    for (const size of [0.3, 0.5, 0.85, 1.25, 1.5])
+      for (const foot of [0.25, 0.55, 1, 1.3, 1.75, 2.6]) {
+        const b = colonyBody(0, 0, 0, 0, 1, 0, size, foot, 1)!;
+        expect(b.rx).toBeLessThanOrEqual(WIDEST);
+        // (the ground a colony claims when it is planted is 0.36 of its size times its foot)
+        expect(BODY + b.rx).toBeGreaterThan(Math.min(size * foot * 0.36, WIDEST + BODY - 0.01));
+      }
+  });
+
+  it("lets a colony on a face reach out from it and not up", () => {
+    const up = colonyBody(0, 0, 0, 0, 1, 0, 1, 0.3, 1)!;
+    const out = colonyBody(0, 0, 0, 1, 0, 0, 1, 0.3, 1)!;
+    expect(up.ry).toBeGreaterThan(up.rx);
+    expect(out.rx).toBeGreaterThan(out.ry);
+    expect(out.x).toBeGreaterThan(0.4);
+    expect(out.y).toBe(0);
+  });
+
+  it("finds exactly the bodies within reach, and forgets a square that is taken away", () => {
+    const rnd = seeded(77);
+    const all: Solid[] = [];
+    const t = new Thicket();
+    for (const key of ["0,0", "1,0", "0,-1"]) {
+      const [ci, cj] = key.split(",").map(Number) as [number, number];
+      const cell: Solid[] = [];
+      for (let n = 0; n < 700; n++) {
+        const r = 0.08 + rnd() * (WIDEST - 0.08);
+        cell.push({ x: (ci + rnd()) * 48, y: -12 + rnd() * 6, z: (cj + rnd()) * 48, rx: r, ry: 0.1 + rnd() * 0.6, rz: r });
+      }
+      t.add(key, cell);
+      all.push(...cell);
+    }
+    expect(t.size).toBe(2100);
+    for (let q = 0; q < 60; q++) {
+      const x = -10 + rnd() * 110;
+      const y = -12 + rnd() * 6;
+      const z = -58 + rnd() * 110;
+      const found: Solid[] = [];
+      t.near(x, y, z, 2.5, found);
+      const want = all.filter((b) => Math.abs(b.x - x) < 2.5 + b.rx && Math.abs(b.y - y) < 2.5 + b.ry && Math.abs(b.z - z) < 2.5 + b.rz);
+      expect(new Set(found)).toEqual(new Set(want));
+      expect(found.length).toBe(want.length);
+    }
+    t.remove("1,0");
+    expect(t.size).toBe(1400);
+    const left: Solid[] = [];
+    t.near(72, -9, 24, 30, left);
+    expect(left.every((b) => b.x < 48)).toBe(true);
+  });
+
+  it("carries a diver up and over a colony met head-on, where a rock of the same shape stops them", () => {
+    const run = (over: boolean) => {
+      // (met exactly at its middle height: the hardest case, with no slope of its own to slide up)
+      const body: Solid = { x: 0, y: -11, z: -6, rx: 0.5, ry: 0.5, rz: 0.5, ...(over ? { over: true } : {}) };
+      const at = north(0, -11, 0);
+      const d = new Diver();
+      let entered = 0;
+      for (let n = 0; n < 60 * 6; n++) {
+        d.step(at, ahead, 1 / 60, { floor: () => -12, solids: () => [body] });
+        if (Math.hypot(at.x - body.x, at.y - body.y, at.z - body.z) < 0.5) entered++;
+      }
+      return { at, speed: d.speed, entered };
+    };
+    const rock = run(false);
+    expect(rock.at.z).toBeGreaterThan(-6);
+    expect(rock.speed).toBeLessThan(0.2);
+    const coral = run(true);
+    expect(coral.entered).toBe(0);
+    expect(coral.at.z).toBeLessThan(-9);
+    expect(coral.speed).toBeGreaterThan(CRUISE * 0.8);
+    // it went over, and no higher than it had to
+    expect(coral.at.y).toBeGreaterThan(-11);
+    expect(coral.at.y).toBeLessThan(-8.5);
+  });
+
+  it("turns a diver aside from a thicket: the mask never enters a colony", () => {
+    const rnd = seeded(5);
+    const t = new Thicket();
+    const colonies: { x: number; y: number; z: number; size: number; foot: number }[] = [];
+    const bodies: Solid[] = [];
+    for (let n = 0; n < 90; n++) {
+      const c = { x: -6 + rnd() * 12, y: -12, z: -14 + rnd() * 8, size: 0.35 + rnd() * 0.9, foot: 0.3 + rnd() * 1.2 };
+      colonies.push(c);
+      const b = colonyBody(c.x, c.y, c.z, 0, 1, 0, c.size, c.foot, c.size);
+      if (b) bodies.push(b);
+    }
+    t.add("0,0", bodies);
+    const close: Solid[] = [];
+    const at = north(0, -11.4, 0);
+    const w: Waters = { floor: () => -12, solids: () => close };
+    const d = new Diver();
+    let entered = 0;
+    for (let n = 0; n < 60 * 14; n++) {
+      close.length = 0;
+      t.near(at.x, at.y, at.z, 2.5, close);
+      d.step(at, { f: 1, s: n % 240 < 120 ? 0.3 : -0.3, u: 0, fast: n > 400 }, 1 / 60, w);
+      for (const c of colonies) {
+        const reach = c.size * c.foot * 0.36;
+        if (at.y < c.y + c.size && Math.hypot(at.x - c.x, at.z - c.z) < Math.min(reach, 0.2)) entered++;
+      }
+    }
+    expect(entered).toBe(0);
+    // and it came out the far side: a thicket is gone round or over, it is not a wall
+    expect(at.z).toBeLessThan(-14);
   });
 });

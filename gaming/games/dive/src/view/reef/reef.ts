@@ -12,6 +12,7 @@ import { Arch } from "./arch";
 import { type CoralContext, coralSet, coralsOfCell, samplesOf } from "./corals";
 import { ROCK_CELL, type RockContext, type RockPlacing, rockMaterial, rockSet, rocksOfCell } from "./rocks";
 import { Scatter } from "./scatter";
+import { Thicket } from "./thicket";
 
 const POSITION = new THREE.Vector3();
 const SCALE = new THREE.Vector3();
@@ -49,6 +50,8 @@ export class Reef {
   private coralCtx?: CoralContext;
   private readonly placed = new Map<string, RockPlacing[]>();
   private readonly hard = new WeakMap<RockPlacing, Solid | null>();
+  /** the bodies of the coral colonies, by the square they grew in */
+  private readonly thicket = new Thicket();
   /** the models that lie on the ground and are swum over, not round */
   private readonly loose = new Set<number>();
   private at = new THREE.Vector2(1e9, 1e9);
@@ -105,7 +108,8 @@ export class Reef {
 
   /**
    * What a diver cannot swim through near a place: each standing rock as the rounded body that fills its scan,
-   * turned as the rock is turned, and the spans of the passage. (Loose stones and the aprons of rubble are ground.)
+   * turned as the rock is turned, the spans of the passage, and the body of every coral colony big enough to stop
+   * a diver (thicket.ts). (Loose stones and the aprons of rubble are ground.)
    */
   solids(x: number, y: number, z: number, r: number, out: Solid[]): void {
     const set = this.ctx?.set;
@@ -129,6 +133,7 @@ export class Reef {
         }
     }
     if (this.arch) for (const s of this.arch.solids()) if (Math.abs(s.x - x) < r + s.rx && Math.abs(s.y - y) < r + s.ry && Math.abs(s.z - z) < r + s.rz) out.push(s);
+    this.thicket.near(x, y, z, r, out);
   }
 
   /** Every rock standing within a distance of a point, for whoever must not swim through them or lives on them. */
@@ -165,7 +170,13 @@ export class Reef {
           }
           if (corals && coralCtx && d <= lifeReach) {
             alive.add(key);
-            if (!corals.has(key)) corals.add(key, coralsOfCell(coralCtx, i, j, ROCK_CELL, this.placed.get(key) ?? []));
+            if (!corals.has(key)) {
+              const grown = coralsOfCell(coralCtx, i, j, ROCK_CELL, this.placed.get(key) ?? []);
+              corals.add(key, grown);
+              const bodies: Solid[] = [];
+              for (const g of grown) if (g.body) bodies.push(g.body);
+              this.thicket.add(key, bodies);
+            }
           }
         }
       for (const key of [...rocks.keys()])
@@ -173,7 +184,12 @@ export class Reef {
           rocks.remove(key);
           this.placed.delete(key);
         }
-      if (corals) for (const key of [...corals.keys()]) if (!alive.has(key)) corals.remove(key);
+      if (corals)
+        for (const key of [...corals.keys()])
+          if (!alive.has(key)) {
+            corals.remove(key);
+            this.thicket.remove(key);
+          }
     }
     rocks.update(x, y, z);
     corals?.update(x, y, z);
@@ -190,6 +206,6 @@ export class Reef {
     return {
       arch: this.arch?.info() ?? null,
       heads,
-      grass, built: this.built, rocks: this.rocks?.items ?? 0, rocksDrawn: this.rocks?.drawn ?? [], species: this.species, colonies: this.corals?.items ?? 0, coloniesDrawn: this.corals?.drawn ?? [] };
+      grass, built: this.built, rocks: this.rocks?.items ?? 0, rocksDrawn: this.rocks?.drawn ?? [], species: this.species, colonies: this.corals?.items ?? 0, bodies: this.thicket.size, coloniesDrawn: this.corals?.drawn ?? [] };
   }
 }

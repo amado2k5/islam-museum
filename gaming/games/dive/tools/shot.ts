@@ -1,7 +1,7 @@
 // Takes still pictures of DIVE in real Chrome, on this machine's GPU, from named viewpoints.
 //
 //   npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high] [--w 1920] [--h 1080] [--t 12] [--query "comfort=1"]
-//       [--pose "name=x,y,z,yaw,pitch;..."] [--seq 8:250] [--fps]
+//       [--pose "name=x,y,z,yaw,pitch;..."] [--beside "name=kind,metres[,nth];..."] [--seq 8:250] [--fps]
 //
 // Each viewpoint is a camera pose and a moment of sea time; the page's own test hook (window.__DV__) sets them, so
 // a picture can be taken again later and compared. Nothing is drawn by this tool: it only photographs the page.
@@ -116,6 +116,17 @@ for (const part of opt("swim", "").split(";").filter(Boolean)) {
   if (!name || [f, s, u, seconds].some((n) => n === undefined || Number.isNaN(Number(n)))) throw new Error(`--swim wants name=forward,sideways,up,seconds[,fast], got ${part}`);
   swims[name] = { f: Number(f), s: Number(s), u: Number(u), seconds: Number(seconds), fast: fast === "fast" };
 }
+// --beside "name=kind,metres[,nth];..." then moves the camera from that viewpoint to the flank of the nearest animal
+// of that kind (the nth nearest, from 0), so many metres off, in open water, looking at it. Animals move, and where
+// they are depends on what was visited before: a picture of one is taken by going to it, not to where it once was.
+// What was found is written beside the view as `beside` (null: no such animal near, or no open water beside it).
+const besides: Record<string, { kind: string; metres: number; nth: number }> = {};
+for (const part of opt("beside", "").split(";").filter(Boolean)) {
+  const [name, rest] = part.split("=");
+  const [kind, metres, nth] = (rest ?? "").split(",");
+  if (!name || !kind || Number.isNaN(Number(metres))) throw new Error(`--beside wants name=kind,metres[,nth], got ${part}`);
+  besides[name] = { kind, metres: Number(metres), nth: Number(nth ?? 0) };
+}
 const only = opt("only", "").split(",").filter(Boolean);
 const names = only.length ? only : Object.keys(VIEWS);
 // --seq 8:250 after each still lets the sea run and takes that many more pictures, that many milliseconds apart:
@@ -169,10 +180,18 @@ for (const name of names) {
   }, [{ x: v.x, y: v.y, z: v.z, yaw: v.yaw * deg, pitch: v.pitch * deg, ...(v.above !== undefined ? { above: v.above } : {}) }, v.t ?? t] as const);
   const swim = swims[name];
   const swam = swim ? await page.evaluate((k) => (window as unknown as { __DV__: { swim(kick: unknown, seconds: number): unknown } }).__DV__.swim({ f: k.f, s: k.s, u: k.u, fast: k.fast }, k.seconds), swim) : undefined;
+  const by = besides[name];
+  let found: unknown;
+  if (by) {
+    // (a moment first, so that the animals of the place are made and settled before one is looked for)
+    await page.waitForTimeout(1200);
+    found = await page.evaluate((b) => (window as unknown as { __DV__: { beside(kind: string, metres: number, nth: number): Promise<unknown> } }).__DV__.beside(b.kind, b.metres, b.nth), by);
+  }
   await page.waitForTimeout(900);
   await page.locator("#sea").screenshot({ path: resolve(out, `${name}.png`) });
   report[name] = await page.evaluate(() => (window as unknown as { __DV__: Hook }).__DV__.info());
   if (swam) (report[name] as Record<string, unknown>).swam = swam;
+  if (by) (report[name] as Record<string, unknown>).beside = found ?? null;
   if (seqCount || measure) {
     await page.evaluate(() => (window as unknown as { __DV__: Hook }).__DV__.freeze(null));
     for (let i = 1; i <= (seqCount ?? 0); i++) {

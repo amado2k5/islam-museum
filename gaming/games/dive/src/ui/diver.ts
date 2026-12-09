@@ -20,6 +20,11 @@ export interface Solid {
   rz: number;
   box?: boolean;
   yaw?: number;
+  /**
+   * something low that is swum over (a coral colony): a diver pressing into its side is carried up and over it,
+   * as over a rise in the ground, and is not stopped as by a wall
+   */
+  over?: boolean;
 }
 
 export interface Waters {
@@ -58,6 +63,22 @@ export const TOW = 6.5;
 /** seconds to gather most of that speed, and (longer) to lose it when the kicking stops */
 const GATHER = 0.42;
 const GLIDE = 1.15;
+
+/** Whether a ball of radius `r` at a point touches a solid (for whoever sets a camera down and must not set it in a rock). */
+export function touches(s: Solid, x: number, y: number, z: number, r: number): boolean {
+  const c = s.yaw ? Math.cos(s.yaw) : 1;
+  const sn = s.yaw ? Math.sin(s.yaw) : 0;
+  const wx = x - s.x;
+  const wz = z - s.z;
+  const lx = wx * c - wz * sn;
+  const ly = y - s.y;
+  const lz = wx * sn + wz * c;
+  if (s.box) return Math.hypot(lx - Math.max(-s.rx, Math.min(s.rx, lx)), ly - Math.max(-s.ry, Math.min(s.ry, ly)), lz - Math.max(-s.rz, Math.min(s.rz, lz))) < r;
+  return (lx / (s.rx + r)) ** 2 + (ly / (s.ry + r)) ** 2 + (lz / (s.rz + r)) ** 2 < 1;
+}
+
+/** how steeply a diver is carried up the side of something that is swum over (the upward part of the way out) */
+const OVER = 0.72;
 
 export class Diver {
   vx = 0;
@@ -232,6 +253,14 @@ export class Diver {
             const ty = (uy / d) * ry - ly;
             const tz = (uz / d) * rz - lz;
             by = tx * ox + ty * oy + tz * oz;
+            if (s.over && oy < OVER && uy > -0.35) {
+              // up its side: the way out leans upward, so the speed into the colony becomes speed over it
+              const flat = Math.hypot(ox, oz);
+              const k = flat > 1e-6 ? Math.sqrt(1 - OVER * OVER) / flat : 0;
+              ox *= k;
+              oz *= k;
+              oy = OVER;
+            }
           }
         }
         touched = true;

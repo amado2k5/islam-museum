@@ -23,6 +23,7 @@ import type { F, V3, V4 } from "../tsl";
 import { barrel, fanPicture, fanSheet, grassTuft, massive, noise3, plates, softTree, table, tubes, whips } from "./forms";
 import { type RockPlacing, type RockSet, mixKey, seeded } from "./rocks";
 import { type Item, type Kind, placing } from "./scatter";
+import { colonyBody } from "./thicket";
 
 type RGB = readonly [number, number, number];
 
@@ -558,7 +559,7 @@ function colony(sp: Species, s: Spot, size: number, colour: RGB, rnd: () => numb
   const j = 0.86 + 0.28 * rnd();
   const wide = 0.88 + 0.26 * rnd();
   const tall = 0.9 + 0.24 * rnd();
-  return { kind: sp.kind, matrix: placing(x, y, z, q, scale * wide, scale * tall, scale * wide), x: s.x, y: s.y, z: s.z, size: size * sp.bulk, tone: [colour[0] * j, colour[1] * j * (0.97 + 0.06 * rnd()), colour[2] * j * (0.95 + 0.1 * rnd())], aux: [rnd(), scale, variant, rnd() * 6.283] };
+  return { kind: sp.kind, matrix: placing(x, y, z, q, scale * wide, scale * tall, scale * wide), x: s.x, y: s.y, z: s.z, size: size * sp.bulk, body: colonyBody(x, y, z, up.x, up.y, up.z, size * tall, sp.foot, size * sp.bulk), tone: [colour[0] * j, colour[1] * j * (0.97 + 0.06 * rnd()), colour[2] * j * (0.95 + 0.1 * rnd())], aux: [rnd(), scale, variant, rnd() * 6.283] };
 }
 
 /**

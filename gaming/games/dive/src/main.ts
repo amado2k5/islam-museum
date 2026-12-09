@@ -11,7 +11,7 @@ import ur from "../i18n/ur.json";
 import { Store } from "./data/store";
 import { Terrain } from "./data/terrain";
 import { ECOS, LANGS, type Chunk, type Lang, type WorldIndex, type WorldManifest } from "./data/types";
-import { Diver, type Kick, type Solid, type Waters } from "./ui/diver";
+import { Diver, touches, type Kick, type Solid, type Waters } from "./ui/diver";
 import { Plaques, type Strings } from "./ui/plaques";
 import { Sound } from "./ui/sound";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
@@ -32,7 +32,8 @@ interface Hook {
   freeze(t: number | null): void;
   frame(): void;
   /** for checks: kick for so many seconds, in steps of a sixtieth, and say where the diver came to */
-  swim?(kick: Partial<Kick>, seconds: number): { x: number; y: number; z: number; speed: number; floor: number };
+  swim?(kick: Partial<Kick>, seconds: number): { x: number; y: number; z: number; speed: number; floor: number; entered: number };
+  beside?(kind: string, distance: number, nth?: number): Promise<{ animal: number[]; pose: number[] } | null>;
   info(): unknown;
 }
 declare global {
@@ -255,10 +256,49 @@ async function start(): Promise<void> {
     },
     frame: () => frame(performance.now()),
     swim: (kick, seconds) => {
-      for (let t = 0; t < seconds - 1e-9; t += 1 / 60) move({ f: 0, s: 0, u: 0, fast: false, ...kick }, 1 / 60);
+      // `entered`: in how many of the steps the mask itself was inside rock, masonry or a coral's body (it should be none)
+      let entered = 0;
+      for (let t = 0; t < seconds - 1e-9; t += 1 / 60) {
+        move({ f: 0, s: 0, u: 0, fast: false, ...kick }, 1 / 60);
+        if (close.some((s) => touches(s, pose.x, pose.y, pose.z, 0))) entered++;
+      }
       stage.setPose(pose);
       place();
-      return { x: pose.x, y: pose.y, z: pose.z, speed: diver.speed, floor: waters.floor(pose.x, pose.z) };
+      return { x: pose.x, y: pose.y, z: pose.z, speed: diver.speed, floor: waters.floor(pose.x, pose.z), entered };
+    },
+    // Sets the camera down beside the nth nearest animal of a kind: so many metres off, on its flank where there
+    // is open water, looking at it. (Animals move, and where they are depends on what was visited before: a
+    // picture of one is taken by going to the animal, not to where it once was.)
+    beside: async (kind, distance, nth = 0) => {
+      const told = (life?.info() ?? {}) as { species?: Record<string, { at?: number[][] }>; wanderers?: Record<string, unknown> };
+      const list = told.species?.[kind]?.at ?? (told.wanderers?.[kind] as { at?: number[][] } | undefined)?.at ?? [];
+      const rad = Math.PI / 180;
+      // (the one asked for, or failing open water beside it the next few of its kind)
+      for (const a of list.slice(nth, nth + 6)) {
+        const [ax, ay, az] = a as [number, number, number];
+        const bearing = a[3] ?? 0;
+        const reach = distance + 1.5;
+        const about: Solid[] = [];
+        for (const m of masonry) if (Math.abs(m.x - ax) < reach + m.rx + m.rz && Math.abs(m.y - ay) < reach + m.ry && Math.abs(m.z - az) < reach + m.rx + m.rz) about.push(m);
+        reef.solids(ax, ay, az, reach, about);
+        // the flank first (it is what shows an animal's build), then nearer its head or tail, then from higher up
+        for (const lift of [6, 20, 38])
+          for (const turn of [90, -90, 62, -62, 118, -118, 34, -34, 146, -146]) {
+            const way = (bearing + turn) * rad;
+            const level = distance * Math.cos(lift * rad);
+            const x = ax + Math.sin(way) * level;
+            const y = ay + distance * Math.sin(lift * rad);
+            const z = az - Math.cos(way) * level;
+            if (y > -0.4 || y < waters.floor(x, z) + 0.3) continue;
+            // open water where the camera stands and on the way to the animal
+            if (about.some((s) => touches(s, x, y, z, 0.3) || touches(s, (x + ax) / 2, (y + ay) / 2, (z + az) / 2, 0.05))) continue;
+            const yaw = Math.atan2(ax - x, z - az);
+            const pitch = Math.atan2(ay - y, level);
+            await window.__DV__!.setPose({ x, y, z, yaw, pitch });
+            return { animal: [ax, ay, az, bearing], pose: [+x.toFixed(2), +y.toFixed(2), +z.toFixed(2), +(yaw / rad).toFixed(1), +(pitch / rad).toFixed(1)] };
+          }
+      }
+      return null;
     },
     info: () => ({ ...stage.info(), lang, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
