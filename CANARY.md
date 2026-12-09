@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Nablus (1918, the city's fall in the Megiddo campaign), Garisi (1556, the Georgian victory over an Ottoman force), Kerh (1516, Selim I's war with the Safavids) and Oujda (1359, of the Marinid-Zayyanid wars).
 - Four event pages: the siege of Merv (1221, Tolui's destruction of the city), Amroha (1305, the Delhi Sultanate over the Mongols), the capture of Aleppo (1516, after Marj Dabiq) and Balkh (900, the Samanids over the Saffarids). Amroha cites Wikidata because the record's listed Ibn al-Athir predates it.
 - Four event pages: Ghazni (1117, Bahram-Shah over Arslan-Shah), Abraq (632, Ikrima's pursuit of Musaylima's men), Martqopi (1625, the Georgian victory over the Safavid army) and Kassala (1894, the Italian capture from the Mahdists).
 - Four event pages: Urmia (1605, Shah Abbas over the Ottoman army), Herat (1598, the Safavid retaking from the Uzbeks), Ochmatow (1644, the Polish victory over the Crimean Tatars) and Akhaltsikhe (1853, the Ottoman stand in the Crimean War). Urmia and Herat cite Wikidata because the record's listed Ibn al-Athir source predates the events.
