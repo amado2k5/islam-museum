@@ -66,7 +66,8 @@ export class Wanderers {
       { geometry: turtleGeometry(0), capacity: capT, shadow: shadows },
       { geometry: turtleGeometry(1), capacity: capT, shadow: shadows },
       { geometry: turtleGeometry(2), capacity: capT, shadow: false },
-    ], turtleMaterial(turtleSkin(seed + 101), ctx.medium));
+    // (the turtle's skin is painted at full size only where the machine has the time and memory for it)
+    ], turtleMaterial(turtleSkin(seed + 101, tier === "ultra" || tier === "high" ? 2048 : 1024), ctx.medium));
     this.herdM = new Herd("manta", [
       { geometry: mantaGeometry(0), capacity: capM, shadow: shadows },
       { geometry: mantaGeometry(1), capacity: capM, shadow: shadows },

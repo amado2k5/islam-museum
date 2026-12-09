@@ -3,7 +3,7 @@
 // the camera stands, and that each of the review's conditions has its light. Whether a kind passes is judged by eye.
 import { describe, expect, it } from "vitest";
 import type { Terrain } from "../src/data/terrain";
-import { DOWN, LIGHT_OF, Level, PICTURES, ROOM, THREE_AGES, VIEW_OF, pieceViews, standings, viewsOf } from "../src/room";
+import { CLOSEST, DOWN, LIGHT_OF, Level, PICTURES, ROOM, THREE_AGES, VIEW_OF, animalViews, hoverOf, nearOf, pieceViews, standings, viewsOf } from "../src/room";
 import { PIECES } from "../src/view/court/court";
 
 describe("the test room's ground", () => {
@@ -145,6 +145,65 @@ describe("where the camera stands for a piece of the court", () => {
       // the line it looks down passes through the detail
       const look = [Math.sin(v.yaw) * Math.cos(v.pitch), Math.sin(v.pitch), -Math.cos(v.yaw) * Math.cos(v.pitch)];
       for (let i = 0; i < 3; i++) expect(eye[i]! + look[i]! * piece.aslant.far).toBeCloseTo(0, 6);
+    });
+  }
+});
+
+describe("where the camera stands for an animal", () => {
+  // three animals of the sizes the room shows, each heading east from its own origin: a damselfish of eight
+  // centimetres, a surgeonfish of thirty, a turtle of a metre with its flippers out
+  const fish = (size: number) => ({ size, box: { fore: 0.36 * size, aft: 0.95 * size, half: 0.07 * size, up: 0.36 * size, down: 0.33 * size }, eye: { fore: 0.19 * size, up: 0.1 * size, out: 0.06 * size } });
+  const animals = { "a damselfish": fish(0.08), "a surgeonfish": fish(0.3), "a turtle": { size: 1, box: { fore: 0.72, aft: 0.62, half: 0.74, up: 0.2, down: 0.16 }, eye: { fore: 0.62, up: -0.01, out: 0.07 } } };
+  const fov = (62 * Math.PI) / 180;
+  const aspect = 16 / 9;
+  /** the sea's own camera draws nothing nearer than this (stage.ts) */
+  const NEAR = 0.12;
+
+  it("comes no nearer than a visitor can in the sea", () => {
+    expect(CLOSEST).toBeGreaterThan(NEAR);
+    expect(CLOSEST).toBeLessThanOrEqual(0.3);
+  });
+
+  for (const [name, a] of Object.entries(animals)) {
+    const v = animalViews(a, aspect);
+    const origin = { x: ROOM.x, y: ROOM.floor + hoverOf(a), z: ROOM.z };
+
+    it(`hangs ${name} clear of the sand`, () => {
+      expect(hoverOf(a) - a.box.down).toBeGreaterThanOrEqual(0.25 - 1e-9);
+    });
+
+    it(`takes in the whole of ${name} from its side, level with its middle`, () => {
+      const back = v.whole.z - (origin.z + a.box.half);
+      expect(back).toBeGreaterThanOrEqual(CLOSEST - 1e-9);
+      expect(Math.tan(fov / 2) * aspect * back).toBeGreaterThanOrEqual((a.box.fore + a.box.aft) / 2);
+      expect(Math.tan(fov / 2) * back).toBeGreaterThanOrEqual((a.box.up + a.box.down) / 2);
+      expect(v.whole.x).toBeCloseTo(origin.x + (a.box.fore - a.box.aft) / 2, 9);
+      expect(v.whole.y).toBeCloseTo(origin.y + (a.box.up - a.box.down) / 2, 9);
+      expect(v.whole.pitch).toBe(0);
+    });
+
+    it(`comes to the eye of ${name} at an arm's length, and then as near as the sea lets a visitor come`, () => {
+      for (const [view, off] of [[v.arm, 0.7], [v.close, nearOf(a)]] as const) {
+        expect(view.x).toBeCloseTo(origin.x + a.eye.fore, 9);
+        expect(view.y).toBeCloseTo(origin.y + a.eye.up, 9);
+        expect(view.z - (origin.z + a.eye.out)).toBeCloseTo(off, 9);
+      }
+      expect(nearOf(a)).toBeGreaterThanOrEqual(CLOSEST);
+      expect(nearOf(a)).toBeLessThanOrEqual(0.3);
+    });
+
+    it(`meets ${name} from ahead and above, looking back along it, its head not cut by the camera`, () => {
+      const c = v.above;
+      expect(c.x).toBeGreaterThan(origin.x + (a.box.fore - a.box.aft) / 2);
+      expect(c.y).toBeGreaterThan(origin.y);
+      expect(c.z).toBeGreaterThan(origin.z);
+      expect(c.pitch).toBeLessThan(0);
+      const look = [Math.sin(c.yaw) * Math.cos(c.pitch), Math.sin(c.pitch), -Math.cos(c.yaw) * Math.cos(c.pitch)];
+      // how far ahead of the camera, along its own line of sight, the animal's nose and its near flank are
+      for (const p of [[origin.x + a.box.fore, origin.y, origin.z], [origin.x + a.eye.fore, origin.y + a.eye.up, origin.z + a.box.half]] as const) {
+        const depth = (p[0] - c.x) * look[0]! + (p[1] - c.y) * look[1]! + (p[2] - c.z) * look[2]!;
+        expect(depth).toBeGreaterThan(NEAR);
+      }
     });
   }
 });

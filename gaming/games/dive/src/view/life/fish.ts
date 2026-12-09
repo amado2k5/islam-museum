@@ -19,6 +19,8 @@ export const ATLAS = 1024;
 export const BODY_PX = 768;
 export const FIN_PX = 256;
 export const FIN_TILES = 5;
+/** the margin left round each fin tile, as a share of the tile */
+export const FIN_PAD = 0.035;
 /** fin tiles, in the order they sit in a row */
 export const TILE = { dorsal: 0, anal: 1, caudal: 2, pectoral: 3, pelvic: 4 } as const;
 /** vertex part codes, read by the shader */
@@ -119,6 +121,27 @@ export function outline(s: FishShape): Outline {
   return { c, up, down, w, H: H * 1.04, section: s.section, lip };
 }
 const spow = (v: number, e: number) => Math.sign(v) * Math.abs(v) ** e;
+
+/**
+ * The free edge of the gill cover, as t at the height yr (−1 at the belly's line, 1 at the back's): furthest back
+ * at mid-height, coming forward toward the nape and toward the throat, as an operculum's edge curves.
+ */
+export const GILL = { curve: 0.055, lean: 0.012 } as const;
+export const gillAt = (gill: number, yr: number): number => gill - GILL.curve * yr * yr - GILL.lean * yr;
+/**
+ * Where u (along a median fin's base) falls among its rays: the spines share the front of the base evenly, the
+ * soft rays the rest. A ray stands at the middle of each whole number.
+ */
+export function rayAt(fin: MedianFin, u: number): number {
+  if (fin.spines <= 0) return u * fin.rays;
+  return u < fin.spineEnd ? (u / fin.spineEnd) * fin.spines : fin.spines + ((u - fin.spineEnd) / (1 - fin.spineEnd)) * fin.rays;
+}
+/** The same for any fin, by its tile: the dorsal and the anal by their spines and rays, the others by their rays. */
+export function rayOf(s: FishShape, tile: number, u: number): number {
+  if (tile === TILE.dorsal) return rayAt(s.dorsal, u);
+  if (tile === TILE.anal) return rayAt(s.anal, u);
+  return u * (tile === TILE.caudal ? s.caudal.rays : tile === TILE.pectoral ? s.pectoral.rays : s.pelvic.rays);
+}
 
 /** The surface point of the body at (t, angle round the body), angle 0 on the left flank (+x), π/2 on the back. */
 export function bodyPoint(o: Outline, t: number, a: number): [number, number, number] {
@@ -232,7 +255,7 @@ export class Builder {
 
 /** Where on the atlas a fin tile's (u along the base, v out to the margin) lands, for variant 0. */
 export function finUV(tile: number, u: number, v: number, variants: number): [number, number] {
-  const pad = 0.035;
+  const pad = FIN_PAD;
   const uu = (tile + pad + Math.max(0, Math.min(1, u)) * (1 - 2 * pad)) / FIN_TILES;
   const rowPx = FIN_PX / variants;
   const vv = (BODY_PX + (pad + Math.max(0, Math.min(1, v)) * (1 - 2 * pad)) * rowPx) / ATLAS;

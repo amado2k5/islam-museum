@@ -9,6 +9,7 @@
 import * as THREE from "three/webgpu";
 import { Terrain } from "./data/terrain";
 import { Court, PIECES, type Piece, type PieceName } from "./view/court/court";
+import { ANIMALS, type AnimalName, type Specimen, specimens } from "./view/life/specimens";
 import type { WorldManifest } from "./data/types";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
 import { Media } from "./view/media";
@@ -121,6 +122,41 @@ export function pieceViews(piece: Pick<Piece, "wide" | "tall" | "detail" | "asla
     above: { x: ROOM.x - Math.sin(yaw) * Math.cos(pitch) * far, y: ROOM.floor + piece.detail.y - Math.sin(pitch) * far, z: ROOM.z + piece.detail.out + Math.cos(yaw) * Math.cos(pitch) * far, yaw, pitch },
   };
 }
+/**
+ * The nearest the room's camera comes to an animal, metres: a little outside the nearest thing the sea's own camera
+ * can draw (its near plane, 0.12 m), so the room shows no animal closer than a visitor can ever see it.
+ */
+export const CLOSEST = 0.2;
+/** How high over the sand an animal's own origin hangs in the room: clear of the sand by half its depth, and by a hand at least. */
+export const hoverOf = (a: Pick<Specimen, "box">): number => a.box.down + Math.max(0.25, 0.5 * (a.box.up + a.box.down));
+/** How near the nearest picture of an animal is taken: a hand's breadth and a half for a small fish, 0.3 m for a large animal. */
+export const nearOf = (a: Pick<Specimen, "size">): number => Math.min(0.3, Math.max(CLOSEST, 0.6 * a.size));
+/**
+ * Where the camera stands for a picture of an animal. It heads east and the camera is south of it, so it is seen
+ * from its side. `whole` takes in its length; `arm` and `close` are of its eye, from an arm's length and from as
+ * near as the animal's size makes worth while; and the picture that for a coral is taken from above is taken from
+ * ahead of it and above, looking back along it, as a diver meets an animal that swims toward them.
+ */
+export function animalViews(a: Pick<Specimen, "size" | "box" | "eye">, aspect: number): Record<View, Pose> {
+  const half = Math.atan(Math.tan(FOV / 2) * aspect);
+  const hover = hoverOf(a);
+  const long = a.box.fore + a.box.aft;
+  const deep = a.box.up + a.box.down;
+  const mid = { x: ROOM.x + (a.box.fore - a.box.aft) / 2, y: ROOM.floor + hover + (a.box.up - a.box.down) / 2, z: ROOM.z };
+  const back = Math.max((long / 2 / Math.tan(half)) * 1.15, (deep / 2 / Math.tan(FOV / 2)) * 1.4, CLOSEST);
+  const at = (off: number): Pose => ({ x: ROOM.x + a.eye.fore, y: ROOM.floor + hover + a.eye.up, z: ROOM.z + a.eye.out + off, yaw: 0, pitch: 0 });
+  const rad = Math.PI / 180;
+  const yaw = -42 * rad;
+  const pitch = -24 * rad;
+  // (far enough ahead that the animal's own head is not nearer than the camera can see)
+  const far = Math.max((back + a.box.half) * 0.8, long / 2 + CLOSEST);
+  return {
+    whole: { x: mid.x, y: mid.y, z: ROOM.z + a.box.half + back, yaw: 0, pitch: 0 },
+    arm: at(0.7),
+    close: at(nearOf(a)),
+    above: { x: mid.x - Math.sin(yaw) * Math.cos(pitch) * far, y: mid.y - Math.sin(pitch) * far, z: mid.z + Math.cos(yaw) * Math.cos(pitch) * far, yaw, pitch },
+  };
+}
 export const VIEW_OF: Record<Picture, View> = { studio: "whole", shallow: "whole", lamp: "arm", close: "close", "close-studio": "close", above: "above" };
 
 export interface RoomHook {
@@ -150,7 +186,11 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
     piece.group.visible = false;
     stage.scene.add(piece.group);
   }
-  const names = [...set.species.map((s) => set.kinds[s.kind]!.name), ...PIECES];
+  // the animals: each built once, and shown one at a time, swimming in place
+  const animals = specimens(stage.medium, world.seed);
+  for (const animal of Object.values(animals)) stage.scene.add(animal.group);
+  let animal: Specimen | undefined;
+  const names = [...set.species.map((s) => set.kinds[s.kind]!.name), ...PIECES, ...ANIMALS];
 
   const pose: Pose = { x: ROOM.x, y: ROOM.floor + 1, z: ROOM.z + 3, yaw: 0, pitch: -0.1 };
   let frozen: number | null = query.has("t") ? Number(query.get("t")) : null;
@@ -168,6 +208,7 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
     else stage.time += dt;
     stage.setPose(pose);
     scatter.update(pose.x, pose.y, pose.z);
+    for (const a of Object.values(animals)) a.set(ROOM.x, ROOM.floor + hoverOf(a), ROOM.z, stage.time, a === animal);
     stage.render(dt);
   };
   const room: RoomHook = {
@@ -176,6 +217,20 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
       const rad = Math.PI / 180;
       const said = (): number[] => [+pose.x.toFixed(2), +pose.y.toFixed(2), +pose.z.toFixed(2), +(pose.yaw / rad).toFixed(1), +(pose.pitch / rad).toFixed(1)];
       for (const piece of Object.values(pieces)) piece.group.visible = false;
+      animal = (ANIMALS as readonly string[]).includes(name) ? animals[name as AnimalName] : undefined;
+      if (animal) {
+        scatter.remove("room");
+        shown = [];
+        const light = LIGHT_OF[picture];
+        Object.assign(pose, animalViews(animal, canvas.clientWidth / Math.max(1, canvas.clientHeight))[VIEW_OF[picture]]);
+        stage.setPose(pose);
+        stage.light(light);
+        scatter.update(pose.x, pose.y, pose.z, true);
+        stage.fillFloor();
+        stage.settle();
+        const b = animal.box;
+        return { name, picture, light, pose: said(), wide: [+(b.fore + b.aft).toFixed(2)], tall: +(b.up + b.down).toFixed(2), ...(picture === "above" ? { as: "ahead" } : {}) };
+      }
       const piece = (PIECES as readonly string[]).includes(name) ? pieces[name as PieceName] : undefined;
       if (piece) {
         scatter.remove("room");

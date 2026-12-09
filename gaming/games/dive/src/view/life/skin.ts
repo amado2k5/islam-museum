@@ -12,7 +12,7 @@
 // of the gill cover, the lips, and the eye (a dark pupil in a ring of coloured iris, a thin dark rim). What makes a
 // species is given by its painter.
 import * as THREE from "three/webgpu";
-import { ATLAS, BODY_PX, FIN_PX, FIN_TILES, type FishShape, type Outline, outline } from "./fish";
+import { ATLAS, BODY_PX, FIN_PAD, FIN_PX, FIN_TILES, type FishShape, type Outline, gillAt, outline, rayOf } from "./fish";
 import { noise2, smooth } from "./util";
 
 export type Rgb = readonly [number, number, number];
@@ -47,6 +47,11 @@ export function segDist(px: number, py: number, ax: number, ay: number, bx: numb
 export function rayLine(u: number, n: number, width = 0.12): number {
   const f = u * n - Math.floor(u * n) - 0.5;
   return 1 - smooth(width * 0.5, width, Math.abs(f));
+}
+/** The rays of a species' own fin, counted as the species has them: 1 on a ray, 0 between two. */
+export function finRayLine(shape: FishShape, tile: number, u: number, width = 0.12): number {
+  const k = rayOf(shape, tile, u);
+  return 1 - smooth(width * 0.5, width, Math.abs(k - Math.floor(k) - 0.5));
 }
 /**
  * The margin of a fin, as a membrane mask: the spines stand to the margin and the membrane between them is cut
@@ -133,7 +138,7 @@ export function paintSkin(shape: FishShape, p: Painter, variants: number, seed: 
         g *= k;
         b *= k;
         // the gill cover: a fine dark edge in a curve from the nape to the throat, a little shade behind it
-        const gx = shape.gill + 0.025 * (y / o.H) ** 2 - 0.012 * (y / o.H);
+        const gx = gillAt(shape.gill, y / o.H);
         const dg = t - gx;
         const inside = Math.abs(y - o.c(t)) < 0.92 * (y > o.c(t) ? o.up(t) : o.down(t));
         if (inside) {
@@ -189,7 +194,7 @@ export function paintSkin(shape: FishShape, p: Painter, variants: number, seed: 
   // the fins
   const rowPx = FIN_PX / variants;
   const tileW = ATLAS / FIN_TILES;
-  const pad = 0.035;
+  const pad = FIN_PAD;
   for (let variant = 0; variant < variants; variant++)
     for (let tile = 0; tile < FIN_TILES; tile++)
       for (let row = 0; row < rowPx; row++) {

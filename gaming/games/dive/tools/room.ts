@@ -1,13 +1,15 @@
-// Photographs DIVE's test room: every kind of coral and every piece of the court alone, in the conditions an
-// asset is judged in before it is trusted in the sea (docs/gaming/dive/review-2026-12-08-chatgpt.md, section 4;
-// src/room.ts).
+// Photographs DIVE's test room: every kind of coral, every piece of the court and every animal alone, in the
+// conditions an asset is judged in before it is trusted in the sea (docs/gaming/dive/review-2026-12-08-chatgpt.md,
+// section 4; src/room.ts).
 //
-//   npx tsx --tsconfig tsconfig.json games/dive/tools/room.ts <out dir> [--only coral:fan,court:capital] [--q high] [--w 1600] [--h 900] [--t 12]
+//   npx tsx --tsconfig tsconfig.json games/dive/tools/room.ts <out dir> [--only coral:fan,court:capital,animal:turtle] [--q high] [--w 1600] [--h 900] [--t 12]
 //
 // For each kind it writes <out dir>/<kind>/<picture>.png for the six pictures (plain studio light with no water;
 // the light of the shallows; the diver's lamp alone, from an arm's length; very close in the shallows; very close
-// in plain light; from above in the shallows, or for a piece of the court aslant), and one report.json for the
-// run. Nothing is drawn by this tool: it only photographs the page.
+// in plain light; and from above in the shallows, which for a piece of the court is taken aslant and filed as
+// aslant.png, and for an animal from ahead of it and filed as ahead.png), and one report.json for the run, in
+// which the sixth picture stands under the name of its view, "above", whatever it was filed as. Nothing is drawn
+// by this tool: it only photographs the page.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { loadavg } from "node:os";
 import { resolve } from "node:path";

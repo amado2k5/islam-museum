@@ -10,7 +10,7 @@ import * as THREE from "three/webgpu";
 import { Fn, abs, attribute, cos, cross, dFdx, dFdy, dot, float, floor, fract, fwidth, length, max, mix, normalLocal, normalView, normalize, positionGeometry, positionView, normalGeometry, sign, sin, smoothstep, step, texture, uniform, varying, vec2, vec3, vec4, positionWorld, reflect, normalWorld } from "three/tsl";
 import { type Medium, openWater } from "../optics";
 import type { F, V3, V4 } from "../tsl";
-import { ATLAS, BODY_PX, FIN_PX, NOSE_Z, outline } from "./fish";
+import { ATLAS, BODY_PX, FIN_PAD, FIN_PX, FIN_TILES, GILL, type MedianFin, NOSE_Z, outline } from "./fish";
 import { SCALE_TILT } from "./skin";
 import type { FishSpecies } from "./species";
 
@@ -130,12 +130,25 @@ export function fishMaterial(sp: FishSpecies, atlas: THREE.Texture, m: Medium): 
   // the gill cover: a thin plate whose free edge stands a little proud of the flank behind it
   const o = outline(sp.shape);
   const yr = vBody.y.div(o.H);
-  const dg = vBody.x.sub(float(sp.shape.gill).add(yr.mul(yr).mul(0.025)).sub(yr.mul(0.012)));
-  const operculum = smoothstep(-0.07, -0.003, dg).mul(float(1).sub(smoothstep(-0.003, 0.002, dg))).mul(0.006);
+  // (a low step, not a cliff: its edge is rounded, and the flank rises to meet it)
+  const dg = vBody.x.sub(float(sp.shape.gill).sub(yr.mul(yr).mul(GILL.curve)).sub(yr.mul(GILL.lean)));
+  const operculum = smoothstep(-0.09, -0.008, dg).mul(float(1).sub(smoothstep(-0.008, 0.01, dg))).mul(0.0036);
   // the eye bulges as a lens in its socket
   const lens = float(1).sub(smoothstep(0.0, 1.0, eyeD)).mul(eye.r * 0.35).mul(inEye);
-  const h = dome.mul(sz * 0.05 * sp.relief).mul(fade).mul(float(1).sub(inEye)).add(operculum).add(lens).mul(vBody.z).mul(body);
-  mat.normalNode = bumped(h, normalView);
+  const hBody = dome.mul(sz * 0.05 * sp.relief).mul(fade).mul(float(1).sub(inEye)).add(operculum).add(lens).mul(vBody.z).mul(body);
+  // the fins: every ray stands proud of the membrane between it and the next, thickest at its root. The rays are
+  // counted as the species has them (the spines sharing the front of a dorsal's or an anal's base, the soft rays the
+  // rest), by the rule the painter draws them with, so the painted ray and its relief are one.
+  const S = sp.shape;
+  const tileF = attribute("uv", "vec2").x.mul(FIN_TILES);
+  const vFin = varying(vec3(floor(tileF), fract(tileF).sub(FIN_PAD).div(1 - 2 * FIN_PAD), attribute("fin", "vec4").y), "vFishFin");
+  const fu = vFin.y;
+  const among = (f: MedianFin) => (f.spines > 0 ? mix(fu.div(f.spineEnd).mul(f.spines), fu.sub(f.spineEnd).div(1 - f.spineEnd).mul(f.rays).add(f.spines), step(f.spineEnd, fu)) : fu.mul(f.rays));
+  const kRay = mix(mix(mix(mix(fu.mul(S.pelvic.rays), fu.mul(S.pectoral.rays), step(vFin.x, 3.5)), fu.mul(S.caudal.rays), step(vFin.x, 2.5)), among(S.anal), step(vFin.x, 1.5)), among(S.dorsal), step(vFin.x, 0.5));
+  const ridge = cos(fract(kRay).sub(0.5).mul(Math.PI * 2)).mul(0.5).add(0.5);
+  const seen = float(1).sub(smoothstep(0.15, 0.4, fwidth(kRay)));
+  const hFin = ridge.mul(ridge).mul(ridge).mul(0.0024).mul(float(1).sub(vFin.z.mul(0.55))).mul(seen).mul(vBody.z).mul(float(1).sub(body));
+  mat.normalNode = bumped(hBody.add(hFin), normalView);
   // the body shades itself: the belly and the underside of the head see little of the light that comes down through
   // the water, and less of the light scattered from all round than the back does (indirect light only)
   const nWo = normalize(normalWorld);
