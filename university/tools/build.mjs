@@ -170,6 +170,13 @@ for (const st of studios) {
   for (const { code: lang } of P.LANGS) { page(`${lang}/studio/${st.slug}`, S.studioPage(site, lang, st)); page(`${lang}/studio/${st.slug}/sources`, S.sourcesPage(site, lang, st)); }
   write(`assets/studio/${st.slug}/key-${st.meta.form.toLowerCase()}.json`, JSON.stringify(S.formKey(st.bank, st.meta.form)));
 }
+// The pilot route: the four lessons in order, with goals and prerequisites (sixth review B2, task 11).
+const pilot = studios.length ? S.loadPilot() : null;
+if (pilot) {
+  const errs = S.checkPilot(pilot, studios);
+  if (errs.length) fail(1, "the pilot route fails its checks:\n  " + errs.join("\n  "));
+  for (const { code: lang } of P.LANGS) page(`${lang}/studio`, S.pilotPage(site, lang, pilot, studios));
+}
 
 // ---- data for the scripts
 const catalog = {

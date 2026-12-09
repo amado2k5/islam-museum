@@ -84,6 +84,15 @@ function feedback(ok: boolean, text: string, extra?: string | Node | null): HTML
   return box;
 }
 /** A single-answer question. `onCommit` runs only after the learner commits an answer. */
+/** Each choice item of the form this page carries, with its answer ids: what an imported draft may name (R6-22). */
+const formOptions = (): Record<string, string[]> => Object.fromEntries(((D.form?.items ?? []) as Any[]).filter((it) => it.kind === "choice").map((it) => [it.id, (it.options ?? []).map((o: Any) => o.id)]));
+/** What the offline manifest must say for this page (R6-23). */
+const packExpect = () => ({ target: D.target, locale_ui: D.lang, lesson_id: D.meta.lesson_id });
+/** A manifest from the cache is checked like a fetched one: a stale or foreign copy is not used (R6-28, in part). */
+async function cachedManifest(): Promise<Any | null> {
+  try { const c = await caches.match(D.packUrl); if (!c) return null; const m = await c.json(); return E.checkManifest(m, packExpect()).length ? null : m; } catch { return null; }
+}
+
 function choiceQ(name: string, prompt: string, options: { id: string; text: string }[], seed: string, onCommit: (sel: string, area: HTMLElement) => void): HTMLElement {
   const order = E.seededOrder(options.map((o) => o.id), seed);
   const fs = h("fieldset", { class: "ls-q" }, h("legend", {}, prompt));
@@ -118,8 +127,56 @@ function initS0(): void {
 }
 
 // ---------------------------------------------------------------- S1
+/**
+ * An ordering activity, by buttons only (never drag-only): each row has Move up and Move down, the list is announced
+ * after each move, and Check compares the order with the key in the page (practice, not assessment).
+ */
+function orderQ(o: Any, itemId: string, activity: string, onDone?: (ok: boolean) => void): HTMLElement {
+  const wrap = h("div", { class: "ls-order" });
+  const cur: string[] = (o.items as Any[]).map((x) => x.id);
+  const text = (id: string): string => o.items.find((x: Any) => x.id === id).text;
+  const list = h("ol", { class: "ls-order-list" });
+  const live = h("p", { class: "sr-only", "aria-live": "polite" });
+  const area = h("div", { class: "ls-fbarea" });
+  let locked = false;
+  const paint = (focusId?: string, dir?: string): void => {
+    list.replaceChildren(...cur.map((id, i) => {
+      const up = btn(t("studio.moveUp"), "btn ls-mv", { "aria-label": `${t("studio.moveUp")}: ${text(id)}` }) as HTMLButtonElement;
+      const down = btn(t("studio.moveDown"), "btn ls-mv", { "aria-label": `${t("studio.moveDown")}: ${text(id)}` }) as HTMLButtonElement;
+      up.disabled = locked || i === 0; down.disabled = locked || i === cur.length - 1;
+      up.addEventListener("click", () => { [cur[i - 1], cur[i]] = [cur[i], cur[i - 1]]; paint(id, "up"); });
+      down.addEventListener("click", () => { [cur[i + 1], cur[i]] = [cur[i], cur[i + 1]]; paint(id, "down"); });
+      return h("li", { "data-id": id }, h("span", { class: "ls-order-text" }, text(id)), h("span", { class: "ls-toolrow" }, up, down));
+    }));
+    if (focusId) {
+      const row = $(`li[data-id="${focusId}"]`, list);
+      const b = row ? $$<HTMLButtonElement>("button", row).find((x) => !x.disabled && x.textContent === t(dir === "up" ? "studio.moveUp" : "studio.moveDown")) ?? $$<HTMLButtonElement>("button", row).find((x) => !x.disabled) : null;
+      b?.focus();
+      live.textContent = t("studio.orderNow", { x: cur.map((id, i) => `${i + 1}. ${text(id)}`).join("; ") });
+    }
+  };
+  const check = btn(t("studio.check"));
+  check.addEventListener("click", () => {
+    const ok = cur.join() === (o.answer as string[]).join();
+    attempt({ attempt_type: "practice", activity, item_id: itemId, response: cur.join(","), score: ok ? 1 : 0, max: 1, scored_by: "automatic" });
+    locked = true; paint(); check.hidden = true;
+    const again = btn(t("studio.tryAgain")); again.addEventListener("click", () => { locked = false; check.hidden = false; area.replaceChildren(); paint(); });
+    area.replaceChildren(feedback(ok, o.explain, ok ? null : (o.answer as string[]).map((id, i) => `${i + 1}. ${text(id)}`).join("; ")), ok ? "" : again);
+    onDone?.(ok);
+  });
+  paint();
+  wrap.append(list, live, h("p", { class: "ls-toolrow" }, check), area);
+  return wrap;
+}
+
 function initS1(): void {
   const s = $("[data-step=S1]")!;
+  if (D.s1.kind === "explore") {
+    const act = $("[data-order]", s);
+    if (act && D.s1.order) { $(".ls-order-static", act)?.remove(); act.append(orderQ(D.s1.order, "S1-order", "S1")); }
+    s.append(stepNav("S1"));
+    return;
+  }
   const lay = $("[data-layers]", s)!;
   const root: string[] = D.s1.root || ["s", "l", "m"];
   const words = D.s1.words as { id: string; ar: string; tr: string; pattern: string; kind: string; gloss: string }[];
@@ -208,7 +265,7 @@ function initS2(): void {
   const part1 = h("div", { class: "ls-part", hidden: true });
   part1.append(h("h3", { ui: true }, t("studio.s2pick")));
   const fs = h("fieldset", { class: "ls-q" }, h("legend", { ui: true }, t("studio.s2pickLegend")));
-  for (const id of S2.entries) { const en = src.entries.find((x: Any) => x.id === id); fs.append(h("label", { class: "ls-opt" }, h("input", { type: "checkbox", value: id }), h("span", {}, ar(en.ar), " ", tr(en.form), ` (${en.label}), ${en.count}: `, h("small", {}, en.locator)))); }
+  for (const id of S2.entries) { const en = src.entries.find((x: Any) => x.id === id); fs.append(h("label", { class: "ls-opt" }, h("input", { type: "checkbox", value: id }), h("span", {}, en.ar ? ar(en.ar) : "", en.ar ? " " : "", en.form ? tr(en.form) : "", en.form ? " " : "", `(${en.label})`, en.count !== undefined && en.count !== null ? `, ${en.count}` : "", ": ", h("small", {}, en.locator)))); }
   const a1 = h("div", { class: "ls-fbarea" }); const c1 = btn(t("studio.check"));
   const part2 = h("div", { class: "ls-part", hidden: true });
   c1.addEventListener("click", () => {
@@ -288,6 +345,11 @@ function practiceCard(p: Any, i: number): HTMLElement {
       after(p, area, good === sels.length, p.explain, good === sels.length ? null : h("span", {}, U(t("studio.scoreLine", { n: good, of: sels.length })), " ", sels.filter((x) => x.s.value !== x.pr.right).map((x) => `${x.pr.left}: ${x.pr.right}`).join("; ")), reset);
     });
     card.append(fs, h("p", { class: "ls-toolrow" }, go, skip), area);
+  } else if (p.kind === "order") {
+    const holder = h("div");
+    const mount = (): void => { holder.replaceChildren(h("p", {}, p.prompt), orderQ(p, p.id, "S4", (ok) => after(p, area, ok, p.explain, null, mount))); };
+    mount();
+    card.append(holder, h("p", { class: "ls-toolrow" }, skip), area);
   } else if (p.kind === "choice") {
     const holder = h("div");
     const mount = (): void => holder.replaceChildren(choiceQ(`p-${p.id}-${Date.now()}`, p.prompt, p.options, p.id + Date.now(), (sel, a) => {
@@ -514,7 +576,7 @@ function initTools(): void {
   $("[data-export-text]", tools)!.addEventListener("click", () => download(`open-islamic-education-studio-${day}.txt`, E.exportText(store, (k) => t("studio.label." + k)), "text/plain"));
   const imp = $<HTMLInputElement>("[data-import]", tools)!;
   const importText = (text: string): void => {
-    const res = E.parseImport(text, [D.meta.lesson_id]);
+    const res = E.parseImport(text, [D.meta.lesson_id], formOptions());
     if (!res.ok) { const p = say(t("studio.msg.importBad"), "error", "import"); p.append(h("ul", {}, ...res.errors.slice(0, 8).map((x) => h("li", {}, x)))); return; }
     store = E.mergeStores(store, res.store); rec = store.records[D.meta.lesson_id] || rec; persist(); say(t("studio.msg.imported"), "ok", "import"); setTimeout(() => location.reload(), 600);
   };
@@ -537,8 +599,8 @@ async function initPack(tools: HTMLElement): Promise<void> {
   const offline = test === "offline" || !navigator.onLine;
   let manifest: E.PackManifest | null = null;
   const fetchManifest = async (): Promise<E.PackManifest | null> => {
-    if (offline) { const c = await caches.match(D.packUrl); return c ? c.json() : null; }
-    try { const r = await fetch(D.packUrl, { cache: "no-store" }); if (!r.ok) return null; const m = await r.json(); return E.checkManifest(m).length ? null : m; } catch { const c = await caches.match(D.packUrl); return c ? c.json() : null; }
+    if (offline) { return cachedManifest(); }
+    try { const r = await fetch(D.packUrl, { cache: "no-store" }); if (!r.ok) return null; const m = await r.json(); return E.checkManifest(m, packExpect()).length ? null : m; } catch { return cachedManifest(); }
   };
   const paint = (): void => {
     const s = E.packState(saved(), manifest?.version || saved()?.version || "");

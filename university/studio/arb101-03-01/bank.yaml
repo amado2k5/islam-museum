@@ -1,0 +1,409 @@
+# Item bank for ARB101-03-01, "Four positions, one letter" (the Arabic script clinic of the lesson studio).
+#
+# Status: DRAFT, written by the builder (AI draft, 9 December 2026). Forms A and B are parallel drafts and are NOT
+# psychometrically validated. A qualified Arabic teacher must confirm every letter form, spelling, transliteration,
+# distractor and the pedagogical equivalence of A and B before any real learner sees them. No real learner data is
+# collected.
+#
+# Every card below is fictional and labelled so. No item quotes a copyrighted text or a sacred text. The Arabic
+# words are ordinary vocabulary and single letters.
+#
+# The build splits this file: the page gets prompts and options (each option with a stable, neutral id, shown in a
+# shuffled order); the answer key, the explanations and the model answers go to a separate file the page fetches only
+# after the learner commits. Answers are compared by option id, never by position.
+bank_version: arb101-03-01-bank-0.1.0
+lesson_id: ARB101-03-01
+validated: false
+review: { status: draft, language_specialist: pending, subject_specialist: pending }
+# ARB101's own outcome ids (lesson.yaml outcomes), plus the shared evidence domain.
+outcomes: [ARB101.P1, ARB101.P2, ARB101.P3, evidence]
+
+rubrics:
+  r6-forms:
+    version: r6-forms-0.1.0
+    max: 6
+    note: "Each dimension 0 to 2: 2 = complete and accurate; 1 = partly correct with no contradictory assertion; 0 = absent or incorrect. Handwriting quality and English style are not graded."
+    dims:
+      - { id: forms, label: "Forms named and described", levels: ["The forms are missing or wrongly named.", "Some forms are named or described correctly, with one gap or slip.", "Every form asked for is named and described correctly in words: what is kept, what is dropped, where the joining lines are."] }
+      - { id: rule, label: "Joining rule applied", levels: ["No joining rule, or a wrong one (for example, that every letter joins forward).", "The rule is stated but not applied to the example, or applied with one slip.", "The rule is stated and applied correctly to the example, including what a non-joining letter does to the letter after it where relevant."] }
+      - { id: check, label: "Where it was checked", levels: ["No check named.", "A check named loosely (for example, 'a book').", "A specific check named: a grammar's alphabet table, the lesson's table, or the script trainer, with the letter looked up."] }
+  r6-record:
+    version: r6-record-0.1.0
+    max: 6
+    note: "Each dimension 0 to 2: 2 = complete and accurate; 1 = partly correct with no contradictory assertion; 0 = absent or incorrect. Not graded on English style."
+    dims:
+      - { id: claim, label: "Attributed claim within the record", levels: ["No source, or the claim goes beyond the record.", "The source is named but the locator or the scope is loose.", "Names the record and its locator and says only what it records, with its count and scope."] }
+      - { id: limit, label: "What the record does not show", levels: ["No limit given.", "A limit given, but vague.", "Names clearly what the record does not establish."] }
+      - { id: next, label: "How the second record changes the next check", levels: ["The second record is ignored.", "The second record is mentioned, with no next step.", "Says how the second record narrows the claim and names a concrete next check."] }
+
+# Fictional cards used by the items. Every one is invented for practice.
+cards:
+  copy-log:      { fictional: true, title: "Copybook Log", version: "version 1", locator: "entry 5", text: "Seven of twelve learners wrote the ba' of خبز with its full boat." }
+  copy-note:     { fictional: true, title: "Copybook Note", version: "version 1", locator: "entry 2", text: "The model sheet handed out that day may have printed the word with a gap after the kha'." }
+  stroke-sheet:  { fictional: true, title: "Stroke Sheet", version: "version 2", locator: "entry 3", text: "Five of fifteen learners left out the small tooth after the loop of the sad in صبح." }
+  stroke-note:   { fictional: true, title: "Stroke Note", version: "version 2", locator: "entry 8", text: "The sheets were scanned at low resolution, so a thin tooth may not show." }
+  chalk-board:   { fictional: true, title: "Chalkboard Record", version: "version 1", locator: "entry 2", text: "Eight of ten learners wrote درس in three separate pieces." }
+  practice-grid: { fictional: true, title: "Practice Grid", version: "version 3", locator: "cell 14", text: "Ten learners joined the ra' of ورد to the dal after it." }
+
+forms:
+  A: { purpose: pre_post, minutes: 25, note: "Counterbalance A and B as pre and post. No feedback on whichever is taken first until the other is submitted.", items: [A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, WA1, WA2] }
+  B: { purpose: pre_post, minutes: 25, note: "Parallel to A, not psychometrically equivalent.", items: [B1, B2, B3, B4, B5, B6, B7, B8, B9, B10, B11, B12, WB1, WB2] }
+  C: { purpose: lesson_check, minutes: 10, note: "The S5 mini-form, kept apart from A and B so learners do not meet their pre/post items.", items: [C1, C2, C3, C4, CW1] }
+  D: { purpose: delayed, minutes: 15, note: "Delayed form, 7 to 14 days later. Report objective domains and the written score separately; do not compare raw totals with A or B.", items: [D1, D2, D3, D4, D5, D6, DW1] }
+
+items:
+  # ---------------- Form A
+  - id: A1
+    outcome: ARB101.P1
+    prompt: "Which of these is the medial form of ba'?"
+    options:
+      - { id: o1, text: "ـب: a joining line from the right, then a full boat with one dot below", why: "A full boat joined only on the right is the final form." }
+      - { id: o2, text: "ـبـ: a single tooth with one dot below, joined on both sides", correct: true }
+      - { id: o3, text: "بـ: a single tooth with one dot below, joined on the left only", why: "Joined on the left only is the initial form." }
+      - { id: o4, text: "ب: a full boat with one dot below, joined to nothing", why: "Joined to nothing is the isolated form." }
+    explain: "The medial form is joined on both sides. The boat, ba's tail, is dropped because a letter follows; the tooth and the dot below are kept."
+  - id: A2
+    outcome: ARB101.P1
+    prompt: "A letter is joined to the letter after it but not to the letter before it. What is its form called?"
+    options:
+      - { id: o1, text: "Isolated", why: "An isolated letter is joined to nothing." }
+      - { id: o2, text: "Final", why: "A final letter is joined to the letter before it, not the one after." }
+      - { id: o3, text: "Medial", why: "A medial letter is joined on both sides." }
+      - { id: o4, text: "Initial", correct: true }
+    explain: "Joined only to the letter after it, on its left: the initial form."
+  - id: A3
+    outcome: ARB101.P1
+    prompt: "Which part of sin is dropped when another letter follows it?"
+    options:
+      - { id: o1, text: "The bowl.", correct: true }
+      - { id: o2, text: "The three teeth.", why: "The teeth are sin's head and are always kept." }
+      - { id: o3, text: "Nothing: sin looks the same in every position.", why: "That is true of heavy ta' and heavy za', which have no tail. Sin has a bowl." }
+      - { id: o4, text: "The first tooth only.", why: "All three teeth are kept; dropping one would make the letter unreadable." }
+    explain: "Sin's head is its three teeth and its tail is its bowl. Joined to a following letter it is three bare teeth on the line."
+  - id: A4
+    outcome: ARB101.P1
+    prompt: "In the middle of a word, how do you tell a joined sad from a joined heavy ta'?"
+    options:
+      - { id: o1, text: "Sad has a dot and heavy ta' has none.", why: "Neither letter has a dot. Their dotted partners are dad and heavy za'." }
+      - { id: o2, text: "Sad is written below the line.", why: "Both sit on the line; only a final tail drops below it." }
+      - { id: o3, text: "Sad keeps a small tooth after its loop; heavy ta' has a mast and no tooth.", correct: true }
+      - { id: o4, text: "They cannot be told apart once joined.", why: "The tooth and the mast tell them apart in every position." }
+    explain: "Joined sad is loop and tooth; joined heavy ta' is loop and mast."
+  - id: A5
+    outcome: ARB101.P2
+    prompt: "Which of these letters never joins to the letter after it?"
+    options:
+      - { id: o1, text: "ب ba'", why: "Ba' joins on both sides." }
+      - { id: o2, text: "ر ra'", correct: true }
+      - { id: o3, text: "ج jim", why: "Jim joins on both sides." }
+      - { id: o4, text: "س sin", why: "Sin joins on both sides." }
+    explain: "Ra' is one of the six letters that never join forward: alif, dal, dhal, ra', zay and waw."
+  - id: A6
+    outcome: ARB101.P2
+    prompt: "The word dars, 'lesson', is written درس. In how many separate pieces is it written?"
+    options:
+      - { id: o1, text: "One: all three letters are joined.", why: "Dal and ra' never join to the letter after them." }
+      - { id: o2, text: "Two: dal alone, then ra' and sin joined.", why: "Ra' never joins forward, so it cannot join the sin." }
+      - { id: o3, text: "Two: dal and ra' joined, then sin.", why: "Dal never joins forward, so it cannot join the ra'." }
+      - { id: o4, text: "Three: each letter stands on its own.", correct: true }
+    explain: "Dal does not join the ra', and ra' does not join the sin, so the word is three pieces, each an isolated form."
+  - id: A7
+    outcome: ARB101.P2
+    prompt: "In the word bāb, 'door', written باب, the last letter stands unjoined. Why?"
+    options:
+      - { id: o1, text: "Because alif never joins to the letter after it, so the ba' after it takes its isolated form.", correct: true }
+      - { id: o2, text: "Because ba' never joins to the letter before it.", why: "Ba' joins on both sides; the first ba' of this word joins the alif after it." }
+      - { id: o3, text: "Because the last letter of every word stands unjoined.", why: "Most last letters are final forms, joined to the letter before them." }
+      - { id: o4, text: "Because the last letter is a different letter from the first.", why: "Both are ba': one dot below. Only the form differs." }
+    explain: "Read from the right: ba', initial; alif, final; ba', isolated, because the alif before it does not join forward."
+  - id: A8
+    outcome: ARB101.P3
+    prompt: "In the word khubz, 'bread', written خبز, which form does ba' take?"
+    options:
+      - { id: o1, text: "Initial", why: "The kha' before it joins it on its right." }
+      - { id: o2, text: "Final", why: "Ba' joins the zay after it." }
+      - { id: o3, text: "Medial", correct: true }
+      - { id: o4, text: "Isolated", why: "Ba' is joined to both neighbours." }
+    explain: "Ba' is the single tooth with one dot below between kha' and zay, joined on both sides."
+  - id: A9
+    outcome: ARB101.P3
+    prompt: "Read the word سحب, saḥab, 'clouds', letter by letter from the right. Which letters is it made of, in reading order?"
+    options:
+      - { id: o1, text: "shin, deep ha', ba'", why: "The three teeth carry no dots, so the letter is sin." }
+      - { id: o2, text: "sin, deep ha', ba'", correct: true }
+      - { id: o3, text: "sin, kha', ba'", why: "The roof has no dot above it, so it is deep ha', not kha'." }
+      - { id: o4, text: "ba', deep ha', sin", why: "That reads from the left. Arabic is read from the right." }
+    explain: "Three bare teeth: sin, initial. A roof with no dot: deep ha', medial. A boat with one dot below: ba', final."
+  - id: A10
+    outcome: ARB101.P3
+    prompt: "In the word ḥajar, 'stone', written حجر, where is jim and in which form?"
+    options:
+      - { id: o1, text: "First, in its initial form.", why: "The first letter, on the right, is a roof with no dot: deep ha'." }
+      - { id: o2, text: "Last, in its final form.", why: "The last letter is ra', the short curve below the line." }
+      - { id: o3, text: "It is not in the word.", why: "The second roof has a dot beneath it: that is jim." }
+      - { id: o4, text: "In the middle, in its medial form: a roof with a dot beneath, joined on both sides.", correct: true }
+    explain: "Deep ha', initial; jim, medial; ra', final. Jim's dot moves from inside the belly to beneath the roof when it joins forward."
+  - id: A11
+    outcome: evidence
+    cards: [copy-log]
+    prompt: "The Copybook Log (fictional), version 1, entry 5, says: 'Seven of twelve learners wrote the ba' of خبز with its full boat.' Which claim fits the record?"
+    options:
+      - { id: o1, text: "This log records seven of twelve learners keeping the boat of the medial ba' in khubz.", correct: true }
+      - { id: o2, text: "Most learners of Arabic keep the boat of ba' in the middle of a word.", why: "The record speaks of twelve learners in one log, not all learners." }
+      - { id: o3, text: "The seven learners did not know the four forms of ba'.", why: "The record says what they wrote, not what they knew." }
+      - { id: o4, text: "Twelve learners wrote the ba' correctly.", why: "The record says seven kept the boat, which is the mistake." }
+    explain: "Say what the log records, with its count and scope, and no more."
+  - id: A12
+    outcome: evidence
+    prompt: "Two copybook websites both say that six letters never join to the letter after them. Both copy the same table from one grammar. A friend calls this two independent confirmations. What is the best response?"
+    options:
+      - { id: o1, text: "Agree: two websites are two independent sources.", why: "Both depend on one table; repetition is not independence." }
+      - { id: o2, text: "Conclude the rule is probably wrong.", why: "Dependence says nothing about whether the rule is true." }
+      - { id: o3, text: "They repeat one source; check the grammar's table itself.", correct: true }
+      - { id: o4, text: "Ignore them: a website can never be a source.", why: "A website can be a source; the question is what it depends on." }
+    explain: "Two copies of one table are one witness. Go to the table they copied."
+  - id: WA1
+    outcome: ARB101.P1
+    kind: written
+    rubric: r6-forms
+    prompt: "Name the four forms of jim. Describe each in words (what is kept, what is dropped, and where the joining lines are), and say where you would check your answer."
+    model: "Isolated, ج: a flat roof over a belly that hangs below the line, with a dot inside the belly, joined to nothing. Initial, جـ: the belly is dropped; a small roof on the line with the dot beneath it and a joining line on the left. Medial, ـجـ: the same roof and dot with joining lines on both sides. Final, ـج: joined from the right, and the belly returns below the line with the dot inside. I would check against the alphabet table in Wright's grammar or the lesson's table of the twelve letters."
+  - id: WA2
+    outcome: evidence
+    kind: written
+    rubric: r6-record
+    cards: [copy-log, copy-note]
+    prompt: "Write one claim the Copybook Log supports, say what it does not show, and say how the Copybook Note changes what you would check next."
+    model: "Copybook Log version 1 entry 5 records seven of twelve learners writing the ba' of khubz with its full boat. It does not show why they did so, or how other learners write. Copybook Note entry 2 says the model sheet may have printed the word with a gap after the kha', so the learners may have copied the sheet; the next check is the model sheet itself."
+
+  # ---------------- Form B
+  - id: B1
+    outcome: ARB101.P1
+    prompt: "Which of these is the final form of deep ha'?"
+    options:
+      - { id: o1, text: "حـ: a small roof, joined on the left only", why: "Joined on the left only is the initial form." }
+      - { id: o2, text: "ح: a roof and a full belly, joined to nothing", why: "Joined to nothing is the isolated form." }
+      - { id: o3, text: "ـح: a joining line from the right, then the roof and the full belly below the line", correct: true }
+      - { id: o4, text: "ـحـ: a roof joined on both sides, with no belly", why: "Joined on both sides is the medial form." }
+    explain: "The final form is joined only to the letter before it, and the tail, the belly, returns."
+  - id: B2
+    outcome: ARB101.P1
+    prompt: "A letter is joined both to the letter before it and to the letter after it. What is its form called?"
+    options:
+      - { id: o1, text: "Medial", correct: true }
+      - { id: o2, text: "Initial", why: "An initial letter is joined only to the letter after it." }
+      - { id: o3, text: "Final", why: "A final letter is joined only to the letter before it." }
+      - { id: o4, text: "Isolated", why: "An isolated letter is joined to nothing." }
+    explain: "Joined on both sides: the medial form."
+  - id: B3
+    outcome: ARB101.P1
+    prompt: "Which part of ba' is dropped when another letter follows it?"
+    options:
+      - { id: o1, text: "The dot.", why: "The dots are always kept, in number and side." }
+      - { id: o2, text: "Nothing: ba' looks the same in every position.", why: "Ba' loses its boat when a letter follows." }
+      - { id: o3, text: "The tooth.", why: "The tooth is what remains: it is the head." }
+      - { id: o4, text: "The long boat.", correct: true }
+    explain: "Ba's head becomes a tooth with its dot; its tail, the boat, is dropped when a letter follows."
+  - id: B4
+    outcome: ARB101.P1
+    prompt: "In the middle of a word, how do you tell a joined sin from a joined shin?"
+    options:
+      - { id: o1, text: "Sin has four teeth and shin has three.", why: "Both have three teeth." }
+      - { id: o2, text: "Shin carries three dots above its teeth; sin has none.", correct: true }
+      - { id: o3, text: "Shin keeps its bowl in the middle of a word.", why: "Both drop the bowl when a letter follows." }
+      - { id: o4, text: "They cannot be told apart once joined.", why: "The dots tell them apart in every position." }
+    explain: "Same skeleton, three teeth; the dots alone decide."
+  - id: B5
+    outcome: ARB101.P2
+    prompt: "Which of these letters never joins to the letter after it?"
+    options:
+      - { id: o1, text: "ت ta'", why: "Ta' joins on both sides." }
+      - { id: o2, text: "خ kha'", why: "Kha' joins on both sides." }
+      - { id: o3, text: "و waw", correct: true }
+      - { id: o4, text: "ص sad", why: "Sad joins on both sides." }
+    explain: "Waw is one of the six letters that never join forward: alif, dal, dhal, ra', zay and waw."
+  - id: B6
+    outcome: ARB101.P2
+    prompt: "The word ward, 'roses', is written ورد. In how many separate pieces is it written?"
+    options:
+      - { id: o1, text: "Three: each letter stands on its own.", correct: true }
+      - { id: o2, text: "One: all three letters are joined.", why: "Waw and ra' never join to the letter after them." }
+      - { id: o3, text: "Two: waw alone, then ra' and dal joined.", why: "Ra' never joins forward, so it cannot join the dal." }
+      - { id: o4, text: "Two: waw and ra' joined, then dal.", why: "Waw never joins forward, so it cannot join the ra'." }
+    explain: "All three letters are among the six, so none joins the next: three isolated forms."
+  - id: B7
+    outcome: ARB101.P2
+    prompt: "In the word tāj, 'crown', written تاج, the last letter stands unjoined. Why?"
+    options:
+      - { id: o1, text: "Because jim never joins to the letter before it.", why: "Jim joins on both sides; it is the alif before it that refuses to join." }
+      - { id: o2, text: "Because the last letter of every word stands unjoined.", why: "Most last letters are final forms, joined to the letter before them." }
+      - { id: o3, text: "Because jim has no final form.", why: "Jim has a final form; it is used when the letter before it joins." }
+      - { id: o4, text: "Because alif never joins to the letter after it, so the jim after it takes its isolated form.", correct: true }
+    explain: "Read from the right: ta', initial; alif, final; jim, isolated, because the alif does not join forward."
+  - id: B8
+    outcome: ARB101.P3
+    prompt: "In the word bashar, 'human beings', written بشر, which form does shin take?"
+    options:
+      - { id: o1, text: "Initial", why: "The ba' before it joins it on its right." }
+      - { id: o2, text: "Medial", correct: true }
+      - { id: o3, text: "Final", why: "Shin joins the ra' after it." }
+      - { id: o4, text: "Isolated", why: "Shin is joined to both neighbours." }
+    explain: "Shin is the three teeth with three dots above, between ba' and ra', joined on both sides."
+  - id: B9
+    outcome: ARB101.P3
+    prompt: "Read the word صبر, ṣabr, 'patience', letter by letter from the right. Which letters is it made of, in reading order?"
+    options:
+      - { id: o1, text: "dad, ba', ra'", why: "The loop has no dot above it, so it is sad." }
+      - { id: o2, text: "sad, ta', ra'", why: "The tooth has one dot below, so it is ba'." }
+      - { id: o3, text: "sad, ba', ra'", correct: true }
+      - { id: o4, text: "ra', ba', sad", why: "That reads from the left. Arabic is read from the right." }
+    explain: "A loop with a small tooth: sad, initial. A tooth with one dot below: ba', medial. A short curve below the line with no dot: ra', final."
+  - id: B10
+    outcome: ARB101.P3
+    prompt: "In the word jisr, 'bridge', written جسر, where is sin and in which form?"
+    options:
+      - { id: o1, text: "In the middle, in its medial form: three bare teeth joined on both sides.", correct: true }
+      - { id: o2, text: "First, in its initial form.", why: "The first letter, on the right, is a roof with a dot beneath: jim." }
+      - { id: o3, text: "Last, in its final form.", why: "The last letter is ra', the short curve below the line." }
+      - { id: o4, text: "It is not in the word.", why: "The three bare teeth in the middle are sin." }
+    explain: "Jim, initial; sin, medial; ra', final."
+  - id: B11
+    outcome: evidence
+    cards: [stroke-sheet]
+    prompt: "The Stroke Sheet (fictional), version 2, entry 3, says: 'Five of fifteen learners left out the small tooth after the loop of the sad in صبح.' Which claim fits the record?"
+    options:
+      - { id: o1, text: "Most learners of Arabic leave out the tooth of sad.", why: "The record speaks of fifteen learners on one sheet, not all learners." }
+      - { id: o2, text: "This sheet records five of fifteen learners leaving out the tooth of sad in ṣubḥ.", correct: true }
+      - { id: o3, text: "The five learners meant to write heavy ta'.", why: "The record says what they wrote, not what they meant." }
+      - { id: o4, text: "Fifteen learners wrote the sad correctly.", why: "The record says five left out the tooth." }
+    explain: "Say what the sheet records, with its count and scope, and no more."
+  - id: B12
+    outcome: evidence
+    prompt: "Three handouts each list the four forms of heavy ta'. Each says it copied them from the same alphabet chart. How many independent witnesses to the forms do you have?"
+    options:
+      - { id: o1, text: "Three.", why: "All three depend on the chart." }
+      - { id: o2, text: "Four, counting the chart.", why: "The handouts add no observation of their own." }
+      - { id: o3, text: "None.", why: "The chart itself is a witness." }
+      - { id: o4, text: "One, the chart, unless a handout checked another source.", correct: true }
+    explain: "Trace dependence before counting witnesses."
+  - id: WB1
+    outcome: ARB101.P1
+    kind: written
+    rubric: r6-forms
+    prompt: "Name the four forms of shin. Describe each in words (what is kept, what is dropped, and where the joining lines are), and say where you would check your answer."
+    model: "Isolated, ش: three teeth with three dots above, followed by a bowl, joined to nothing. Initial, شـ: the bowl is dropped; three teeth with three dots above and a joining line on the left. Medial, ـشـ: the same teeth and dots with joining lines on both sides. Final, ـش: joined from the right, and the bowl returns. I would check against the alphabet table in Haywood and Nahmad or the lesson's table of the twelve letters."
+  - id: WB2
+    outcome: evidence
+    kind: written
+    rubric: r6-record
+    cards: [stroke-sheet, stroke-note]
+    prompt: "Write one claim the Stroke Sheet supports, say what it does not show, and say how the Stroke Note changes what you would check next."
+    model: "Stroke Sheet version 2 entry 3 records five of fifteen learners leaving out the tooth after the loop of sad in ṣubḥ. It does not show why, or how other learners write. Stroke Note entry 8 says the scans were low resolution, so a thin tooth may not show; the next check is the learners' original paper sheets."
+
+  # ---------------- Form C (S5 of the lesson)
+  - id: C1
+    outcome: ARB101.P1
+    prompt: "Which of these is the initial form of sad?"
+    options:
+      - { id: o1, text: "ـص: a joining line from the right, then the loop, the tooth and the full bowl", why: "Joined only on the right, with the bowl: the final form." }
+      - { id: o2, text: "ص: loop, tooth and full bowl, joined to nothing", why: "Joined to nothing: the isolated form." }
+      - { id: o3, text: "ـصـ: loop and tooth, joined on both sides", why: "Joined on both sides: the medial form." }
+      - { id: o4, text: "صـ: loop and small tooth, joined on the left only, with no bowl", correct: true }
+    explain: "The initial form drops the bowl and joins the next letter on its left; the loop and tooth are kept."
+  - id: C2
+    outcome: ARB101.P2
+    prompt: "Which group lists only letters that never join to the letter after them?"
+    options:
+      - { id: o1, text: "ا, ب, د, ر", why: "Ba' joins on both sides." }
+      - { id: o2, text: "ا, د, ذ, ر, ز, و", correct: true }
+      - { id: o3, text: "د, ذ, ج, ح", why: "Jim and deep ha' join on both sides." }
+      - { id: o4, text: "و, ز, س, ش", why: "Sin and shin join on both sides." }
+    explain: "The six are alif, dal, dhal, ra', zay and waw."
+  - id: C3
+    outcome: ARB101.P3
+    prompt: "In the word jidār, 'wall', written جدار, which letters stand in their isolated form?"
+    options:
+      - { id: o1, text: "Alif and ra'", correct: true }
+      - { id: o2, text: "Jim only", why: "Jim joins the dal after it: it is initial." }
+      - { id: o3, text: "Dal and ra'", why: "Dal is joined to the jim before it: it is final." }
+      - { id: o4, text: "None of them", why: "Dal does not join forward, so the alif after it stands alone, and so does the ra' after the alif." }
+    explain: "Jim, initial; dal, final; alif, isolated (dal does not join it); ra', isolated (alif does not join it)."
+  - id: C4
+    outcome: evidence
+    cards: [chalk-board]
+    prompt: "The Chalkboard Record (fictional), version 1, entry 2, says: 'Eight of ten learners wrote درس in three separate pieces.' A student writes: 'So two learners in this class cannot read Arabic.' What is the student's statement?"
+    options:
+      - { id: o1, text: "A paraphrase of the record.", why: "The record says nothing about reading." }
+      - { id: o2, text: "An exact quotation.", why: "The record does not contain those words." }
+      - { id: o3, text: "An inference the record does not support.", correct: true }
+      - { id: o4, text: "A count taken from the record.", why: "The record counts how the word was written, not who can read." }
+    explain: "Writing a word joined is a handwriting record; it says nothing about whether a learner can read."
+  - id: CW1
+    outcome: ARB101.P1
+    kind: written
+    rubric: r6-forms
+    prompt: "Choose one letter of the ba', jim, sin, sad or heavy ta' families. Name its four forms and describe each in words, give one everyday word in which it is not the first letter and say its form there, and say where you checked."
+    model: "Ba': isolated ب, a long boat with one dot below; initial بـ, a single tooth with the dot below and a joining line on the left; medial ـبـ, the same tooth joined on both sides; final ـب, joined from the right with the boat back. In khubz, 'bread', ba' is the middle letter and medial, between kha' and zay. I checked against the lesson's table of the twelve letters, which follows Wright's alphabet table."
+
+  # ---------------- Form D (delayed)
+  - id: D1
+    outcome: ARB101.P1
+    prompt: "Which of these is the isolated form of heavy ta'?"
+    options:
+      - { id: o1, text: "ط: a loop with a mast, joined to nothing", correct: true }
+      - { id: o2, text: "طـ: a loop with a mast, joined on the left only", why: "Joined on the left only: the initial form." }
+      - { id: o3, text: "ـطـ: a loop with a mast, joined on both sides", why: "Joined on both sides: the medial form." }
+      - { id: o4, text: "ـط: a loop with a mast, joined on the right only", why: "Joined on the right only: the final form." }
+    explain: "Heavy ta' has no tail, so its shape is the same in every form; only the joining lines tell the forms apart."
+  - id: D2
+    outcome: ARB101.P2
+    prompt: "In the word dajāj, 'chickens', written دجاج, which form does the first jim take?"
+    options:
+      - { id: o1, text: "Medial", why: "Dal does not join forward, so nothing joins the jim on its right." }
+      - { id: o2, text: "Final", why: "The jim joins the alif after it." }
+      - { id: o3, text: "Initial", correct: true }
+      - { id: o4, text: "Isolated", why: "The jim joins the alif after it, so it is not alone." }
+    explain: "Dal, isolated; jim, initial (it starts afresh after the dal and joins the alif); alif, final; jim, isolated (after the alif)."
+  - id: D3
+    outcome: ARB101.P3
+    prompt: "Read the word حبر, ḥibr, 'ink', letter by letter from the right. Which letters is it made of, in reading order?"
+    options:
+      - { id: o1, text: "kha', ba', ra'", why: "The roof has no dot above it, so it is deep ha'." }
+      - { id: o2, text: "deep ha', nun, ra'", why: "The tooth has one dot below: ba'. A nun has its dot above." }
+      - { id: o3, text: "deep ha', ba', zay", why: "The last letter has no dot, so it is ra', not zay." }
+      - { id: o4, text: "deep ha', ba', ra'", correct: true }
+    explain: "A bare roof: deep ha', initial. A tooth with one dot below: ba', medial. A short curve below the line with no dot: ra', final."
+  - id: D4
+    outcome: ARB101.P1
+    prompt: "Which statement about a letter's dots is accurate?"
+    options:
+      - { id: o1, text: "They move to the other side of the letter when it joins.", why: "Ba's dot stays below, kha's stays above, in every form." }
+      - { id: o2, text: "They stay the same in number and side in every form.", correct: true }
+      - { id: o3, text: "They are dropped in the medial form.", why: "Without its dots a medial tooth could be any of several letters." }
+      - { id: o4, text: "Only the isolated form keeps them.", why: "Every form keeps them." }
+    explain: "The dots are part of the head and are always kept, in number and side. (Jim's dot moves from inside the belly to beneath the roof, but stays below.)"
+  - id: D5
+    outcome: ARB101.P3
+    prompt: "In the word ḥadath, 'event', written حدث, which form does tha' take?"
+    options:
+      - { id: o1, text: "Medial", why: "Nothing follows the tha', and the dal before it does not join it." }
+      - { id: o2, text: "Initial", why: "Nothing follows the tha' for it to join." }
+      - { id: o3, text: "Isolated", correct: true }
+      - { id: o4, text: "Final", why: "Dal does not join forward, so the tha' is not joined on its right." }
+    explain: "Deep ha', initial; dal, final; tha', isolated, a full boat with three dots above, because dal does not join forward."
+  - id: D6
+    outcome: evidence
+    cards: [practice-grid]
+    prompt: "The Practice Grid (fictional), version 3, cell 14, says: 'Ten learners joined the ra' of ورد to the dal after it.' Which claim fits the record?"
+    options:
+      - { id: o1, text: "This grid records ten learners joining ra' to the dal in ward.", correct: true }
+      - { id: o2, text: "Ten learners never learned the six non-joining letters.", why: "The record says what they wrote, not what they had learned." }
+      - { id: o3, text: "Joining ra' forward is the commonest mistake in Arabic handwriting.", why: "One cell of one grid cannot rank mistakes." }
+      - { id: o4, text: "The grid shows that the learners wrote the word correctly.", why: "Ra' never joins forward, so this is the mistake the grid records." }
+    explain: "Keep the record's count and scope."
+  - id: DW1
+    outcome: ARB101.P2
+    kind: written
+    rubric: r6-forms
+    prompt: "Name the two forms of dal and describe each in words. Then explain, with one everyday word of your choice, what happens to the letter after a dal, and say where you checked."
+    model: "Dal has only two forms: isolated د, a small angle open to the left, sitting on the line and joined to nothing; and final ـد, the same angle joined from the right. It never joins the letter after it, so that letter starts afresh: in ḥadath, 'event', the tha' after the dal stands in its isolated form, a full boat with three dots above. I checked against Wright's alphabet table, which gives dal no initial or medial form."

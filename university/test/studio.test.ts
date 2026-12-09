@@ -4,13 +4,15 @@
 import { describe, expect, it } from "vitest";
 import * as E from "../src/client/studio/engine";
 // @ts-expect-error: a plain module of the build tools, without types
-import { loadStudio, checkStudio, checkBank, publicForm, formKey, pageData, studioPage, sourcesPage, canonical } from "../tools/lib/studio.mjs";
+import { loadStudio, checkStudio, checkBank, publicForm, formKey, pageData, studioPage, sourcesPage, canonical, listStudios, loadPilot, checkPilot } from "../tools/lib/studio.mjs";
 
 const st = loadStudio("isl101-01-01");
 const NOW = "2026-12-09T10:00:00.000Z";
 const meta = { ...st.meta } as E.LessonMeta & { bank_version: string; source_packet_hash: string };
 const clone = <X>(x: X): X => structuredClone(x);
 type Item = { id: string; kind?: string; options?: { id: string; correct?: boolean; why?: string }[]; explain?: string; model?: string };
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type Any = any;
 
 describe("the studio packet and its item bank", () => {
   it("passes every check", () => expect(checkStudio(st)).toEqual([]));
@@ -224,6 +226,37 @@ describe("export, import and delete", () => {
   it("reports storage that cannot be kept", () => { expect(E.memoryKV().persistent).toBe(false); expect(E.browserKV().persistent).toBe(false); });
 });
 
+describe("sixth review: an imported record cannot claim more than happened (R6-21, R6-22, R6-24, R6-26)", () => {
+  const base = (): Record<string, any> => { const st0 = E.emptyStore(); st0.records[meta.lesson_id] = E.reduce(E.newRecord(meta, "en", NOW), { type: "start" }, NOW); return JSON.parse(E.exportJson(st0, NOW)); };
+  const tryImport = (f: Record<string, any>, opts?: Record<string, string[]>) => E.parseImport(JSON.stringify(f), [meta.lesson_id], opts);
+  it("R6-21: a paused record that would resume to human_scored is refused", () => {
+    const f = base(); Object.assign(f.store.records[meta.lesson_id], { progress: "paused", resume_to: "human_scored" });
+    const r = tryImport(f); expect(r.ok).toBe(false); if (!r.ok) expect(r.errors.join("; ")).toMatch(/human score cannot be imported/);
+  });
+  it("R6-22: a draft that names an answer or an order the form does not have is refused", () => {
+    const opts = { C1: ["fataha-fath", "x", "y"] };
+    const f = base(); f.store.records[meta.lesson_id].assessment = { form: "C", status: "draft", draft: { order: { C1: ["fataha-fath", "x", "y"] }, answers: { C1: "bogus" }, written: {}, started_at: NOW }, submitted_at: null, self_rated: false };
+    const r = tryImport(f, opts); expect(r.ok).toBe(false); if (!r.ok) expect(r.errors.join("; ")).toMatch(/not one of its answers/);
+    f.store.records[meta.lesson_id].assessment.draft.answers = { C1: "x" }; f.store.records[meta.lesson_id].assessment.draft.order = { C1: ["x", "x", "bogus"] };
+    const r2 = tryImport(f, opts); expect(r2.ok).toBe(false); if (!r2.ok) expect(r2.errors.join("; ")).toMatch(/not an order of its answers/);
+    f.store.records[meta.lesson_id].assessment.draft.order = { C1: ["y", "x", "fataha-fath"] };
+    expect(tryImport(f, opts).ok).toBe(true);
+  });
+  it("R6-26: an impossible score or a date that does not exist is refused", () => {
+    const att = { attempt_id: "at-9", attempt_type: "assessment", lesson_id: meta.lesson_id, lesson_version: meta.lesson_version, activity: "S5", activity_version: meta.activity_version, item_id: "C1", bank_version: meta.bank_version, form: "C", outcome: "O1", selected_answer_id: "fataha-fath", response: null, score: 1, max: 1, rubric_version: null, rubric_levels: null, scored_by: "automatic", assistance: [], duration_optional: null, committed_at: NOW, source_packet_hash: meta.source_packet_hash };
+    for (const bad of [{ score: 7, max: 1 }, { score: -1 }, { score: 0.5 }, { score: 1, max: null }, { committed_at: "2026-02-31" }]) {
+      const f = base(); f.store.attempts = [{ ...att, ...bad }];
+      expect(tryImport(f).ok).toBe(false);
+    }
+    const ok = base(); ok.store.attempts = [att]; expect(tryImport(ok).ok).toBe(true);
+  });
+  it("R6-24: a new activity version alone marks the record stale", () => {
+    const r = E.newRecord(meta, "en", NOW);
+    expect(E.isStale(r, { ...meta, activity_version: meta.activity_version + "-next" })).toBe(true);
+    expect(E.reduce(r, { type: "version", meta: { ...meta, activity_version: meta.activity_version + "-next" } }, NOW).superseded).toHaveLength(1);
+  });
+});
+
 describe("offline pack", () => {
   it("checks a manifest's shape and refuses paths that climb out", () => {
     const f = { path: "/en/studio/isl101-01-01/", sha256: "a".repeat(64), bytes: 1 };
@@ -232,6 +265,19 @@ describe("offline pack", () => {
     expect(E.checkManifest({ ...m, files: [{ ...f, path: "/assets/../../x" }] })).not.toEqual([]);
     expect(E.checkManifest({ ...m, files: [{ ...f, path: "https://elsewhere/x" }] })).not.toEqual([]);
     expect(E.checkManifest({ ...m, files: [{ ...f, sha256: "ABC" }] })).not.toEqual([]);
+  });
+  it("R6-23: refuses a foreign target, a wrong lesson or locale, a repeated path, a negative size and a protocol-relative path", () => {
+    const f = { path: "/en/studio/isl101-01-01/", sha256: "a".repeat(64), bytes: 1 };
+    const m = { pack: "p", version: "v", target: "preview", locale_ui: "en", locale_content: "en", lesson_id: "ISL101-01-01", files: [f] };
+    const want = { target: "preview", locale_ui: "en", lesson_id: "ISL101-01-01" };
+    expect(E.checkManifest(m, want)).toEqual([]);
+    expect(E.checkManifest({ ...m, target: "alien" }).join("; ")).toMatch(/preview or release/);
+    expect(E.checkManifest({ ...m, lesson_id: "ISL999-01-01" }, want).join("; ")).toMatch(/the page expects/);
+    expect(E.checkManifest({ ...m, locale_ui: "fr" }, want).join("; ")).toMatch(/the page expects/);
+    expect(E.checkManifest({ ...m, files: [f, f] }).join("; ")).toMatch(/twice/);
+    expect(E.checkManifest({ ...m, files: [{ ...f, bytes: -1 }] })).not.toEqual([]);
+    expect(E.checkManifest({ ...m, files: [{ ...f, path: "//elsewhere.example/x" }] })).not.toEqual([]);
+    expect(E.checkManifest({ ...m, extra: 1 }).join("; ")).toMatch(/unknown field/);
   });
   it("tells a partial, stale and complete download apart", () => {
     expect(E.packState(null, "v2")).toEqual({ status: "none" });
@@ -249,5 +295,31 @@ describe("page data", () => {
     expect(d.meta.source_packet_hash.slice(0, 12)).toBe(d.meta.source_packet_version);
     expect(d.lang).toBe("ur"); expect(d.meta.locale_content).toBe("en");
     expect(canonical({ b: 1, a: [2, { d: 1, c: 2 }] })).toBe('{"a":[2,{"c":2,"d":1}],"b":1}');
+  });
+});
+
+describe("the studio beyond lesson 1.1 (sixth review B2)", () => {
+  const explore = (order: unknown) => { const x = clone(st); const s1 = x.lesson.steps.find((s: Any) => s.id === "S1"); Object.assign(s1, { kind: "explore", terms: [{ term: "T", text: "A term (test fixture)." }], order }); return x; };
+  const good = { prompt: "Put these in order.", items: [{ id: "b", text: "second" }, { id: "a", text: "first" }, { id: "c", text: "third" }], answer: ["a", "b", "c"], explain: "First, second, third." };
+  it("accepts an explorer step with a well-formed ordering activity", () => { expect(checkStudio(explore(good))).toEqual([]); });
+  it("refuses an ordering activity that is already solved, misses an item or repeats one", () => {
+    expect(checkStudio(explore({ ...good, answer: ["b", "a", "c"] })).join("; ")).toMatch(/already solved/);
+    expect(checkStudio(explore({ ...good, answer: ["a", "b"] })).join("; ")).toMatch(/order of exactly its items/);
+    expect(checkStudio(explore({ ...good, answer: ["a", "a", "c"] })).join("; ")).toMatch(/order of exactly its items/);
+  });
+  it("lets a bank declare its own outcomes", () => {
+    const b = clone(st.bank); b.outcomes = ["X1"];
+    expect(checkBank(b).join("; ")).toMatch(/outcome/);
+    b.items.forEach((i: Any) => { i.outcome = "X1"; });
+    expect(checkBank(b).filter((e: string) => /outcome/.test(e))).toEqual([]);
+  });
+  it("the pilot route names only lessons that exist, puts prerequisites first and adds up to its minutes", () => {
+    const pilot = loadPilot();
+    expect(pilot?.minutes).toBe(280);
+    const studios = listStudios().map((slug: string) => loadStudio(slug));
+    if (studios.length === pilot.lessons.length) expect(checkPilot(pilot, studios)).toEqual([]);
+    const bad = { ...pilot, lessons: [{ slug: "isl101-05-04", goal: "g", after: ["isl101-01-01"] }, ...pilot.lessons.filter((l: Any) => l.slug !== "isl101-05-04")] };
+    if (studios.length === pilot.lessons.length) expect(checkPilot(bad, studios).join("; ")).toMatch(/does not come before it/);
+    expect(checkPilot({ minutes: 70, lessons: [{ slug: "nope", goal: "g", after: [] }] }, studios).join("; ")).toMatch(/no studio packet/);
   });
 });
