@@ -83,7 +83,7 @@ describe("inheritance lab: the fixed cases", () => {
     const awl = caseHtml(caseById("awl-24-27")!);
     expect(awl).toMatch(/Base of the case[\s\S]*<b>24<\/b>[\s\S]*Raised base, awl[\s\S]*<b>27<\/b>/);
     expect(awl).not.toMatch(/tashih|radd/);
-    expect(awl).toMatch(/no residue is left for him/);
+    expect(awl).toMatch(/he is eligible for the residue but none remains/);
     const radd = caseHtml(caseById("radd-mother-daughter")!);
     expect(radd).toMatch(/Base of the case[\s\S]*<b>6<\/b>[\s\S]*Recalculated for the return, radd[\s\S]*<b>4<\/b>/);
     expect(radd).toMatch(/needs named authorities/);
@@ -119,5 +119,14 @@ describe("inheritance lab: the fixed cases", () => {
     const t = heirsText(caseById("daughter-sister")!.heirs);
     for (const s of ["no other eligible heir", "debts", "bequests", "missing or unborn", "impediment"]) expect(t).toContain(s);
     for (const c of CASES) expect(caseHtml(c)).not.toMatch(/real estate/);
+  });
+});
+
+describe("fifth review: the shared case names who is in it", () => {
+  it("Profile 2 speaks of the full brothers this case has, and gives each share", () => {
+    const html = caseHtml(caseById("mushtaraka")!);
+    expect(html).toContain("Profile 2: the full brothers share the third with the maternal siblings");
+    expect(html).toContain("each receives 1/12");
+    expect(html).not.toMatch(/male and female alike|full siblings share/);
   });
 });

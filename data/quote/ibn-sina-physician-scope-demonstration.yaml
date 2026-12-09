@@ -1,0 +1,74 @@
+id: quote/ibn-sina-physician-scope-demonstration
+class: quote
+label:
+  ar: "والطبيب ليس عليه أن يتتبع المخرج إلى الحق من هذين الاختلافين بالبرهان فليس له إليه سبيل من جهة ما هو طبيب"
+  en: "The physician is not obliged to pursue the demonstrative resolution of the truth in these two disagreements; he has no way to it insofar as he is a physician."
+  ur: "معالج پر لازم نہیں کہ وہ ان دو اختلافات میں حق کے برہانی حل کا پیچھا کرے؛ بحیثیت معالج اس کا اس پر کوئی راستہ نہیں۔"
+  fr: "Le médecin n’est pas tenu de poursuivre la résolution démonstrative de la vérité dans ces deux désaccords; il n’y a pas accès en tant que médecin."
+  es: "El médico no está obligado a perseguir la resolución demostrativa de la verdad en estas dos discrepancias; no tiene acceso a ella en tanto que médico."
+  tr: "Hekim, bu iki ihtilafta hakkın burhanî çözümünün peşine düşmek zorunda değildir; hekim olarak ona giden bir yolu yoktur."
+  id: "Seorang tabib tidak wajib menelusuri pembuktian kebenaran dalam dua perselisihan ini; sebagai tabib ia tidak memiliki jalan ke sana."
+summary:
+  ar: "يرسم ابن سينا حدودا لمهنة الطبيب، إذ يفصل عمله عن بعض المباحث البرهانية."
+  en: "Ibn Sina delimits the physician’s profession, separating medical work from certain demonstrative inquiries."
+  ur: "ابن سینا معالج کے پیشے کی حد بندی کرتے ہیں اور طبی عمل کو بعض برہانی مباحث سے الگ رکھتے ہیں۔"
+  fr: "Ibn Sina délimite la profession médicale en séparant le travail du médecin de certaines recherches démonstratives."
+  es: "Ibn Sina delimita la profesión médica separando su trabajo de ciertas indagaciones demostrativas."
+  tr: "İbn Sînâ hekimlik mesleğinin sınırlarını çizer ve tıbbi çalışmayı bazı burhanî araştırmalardan ayırır."
+  id: "Ibn Sina menegaskan batas profesi tabib dengan memisahkan kerja medis dari sebagian penyelidikan demonstratif."
+text:
+  original:
+    lang: ar
+    text: "والطبيب ليس عليه أن يتتبع المخرج إلى الحق من هذين الاختلافين بالبرهان فليس له إليه سبيل من جهة ما هو طبيب"
+  translations:
+    en:
+      text: "The physician is not obliged to pursue the demonstrative resolution of the truth in these two disagreements; he has no way to it insofar as he is a physician."
+      license: AI-GENERATED
+    ur:
+      text: "معالج پر لازم نہیں کہ وہ ان دو اختلافات میں حق کے برہانی حل کا پیچھا کرے؛ بحیثیت معالج اس کا اس پر کوئی راستہ نہیں۔"
+      license: AI-GENERATED
+    fr:
+      text: "Le médecin n’est pas tenu de poursuivre la résolution démonstrative de la vérité dans ces deux désaccords; il n’y a pas accès en tant que médecin."
+      license: AI-GENERATED
+    es:
+      text: "El médico no está obligado a perseguir la resolución demostrativa de la verdad en estas dos discrepancias; no tiene acceso a ella en tanto que médico."
+      license: AI-GENERATED
+    tr:
+      text: "Hekim, bu iki ihtilafta hakkın burhanî çözümünün peşine düşmek zorunda değildir; hekim olarak ona giden bir yolu yoktur."
+      license: AI-GENERATED
+    id:
+      text: "Seorang tabib tidak wajib menelusuri pembuktian kebenaran dalam dua perselisihan ini; sebagai tabib ia tidak memiliki jalan ke sana."
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-sina
+  standing: established
+  confidence: high
+  rank: 10
+  sources:
+  - source/canon-ibn-sina-print-v1
+delivery:
+  mode: written
+  occasion:
+    ar: "من تأسيس ابن سينا لموضوعات علم الطب في الكتاب الأول من القانون."
+    en: "From Ibn Sina’s foundation of the subjects of medicine in Book I of the Canon."
+    ur: "قانون کی پہلی کتاب میں علمِ طب کے موضوعات کی ابن سینا کی بنیاد سے۔"
+    fr: "Extrait des fondements des objets de la médecine dans le Livre I du Canon."
+    es: "De la fundamentación de los temas de la medicina en el Libro I del Canon."
+    tr: "Kânûn’un birinci kitabında İbn Sînâ’nın tıp ilminin konularını temellendirmesinden."
+    id: "Dari pembahasan dasar Ibn Sina tentang objek ilmu kedokteran dalam Kitab I Canon."
+attestations:
+- source: source/canon-ibn-sina-print-v1
+  work: work/al-qanun-fi-al-tibb
+  locator: "scan p. 38"
+  form: verbatim
+  excerpt: "والطبيب ليس عليه أن يتتبع المخرج إلى الحق من هذين الاختلافين بالبرهان فليس له إليه سبيل من جهة ما هو طبيب"
+sources:
+- source/canon-ibn-sina-print-v1
+provenance:
+  layer: own-research
+  source: "source/canon-ibn-sina-print-v1 — Dar al-Kutub al-Ilmiyya scan OCR checked against rendered scan pages, Canon vol. 1, scan p. 38"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-sina-2026-12-08
+status:
+  review: draft

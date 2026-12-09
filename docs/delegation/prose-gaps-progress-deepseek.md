@@ -360,3 +360,9 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-95` (4 event pages).** The final train of the 140-round budget.
 - **9 Dec 2026, packet `deepseek-work-96` (4 event pages).** Resumed at the 160-round budget.
 - **9 Dec 2026, packet `deepseek-work-97` (4 event pages).** Four more thin cards from their own sides and dates.
+- **9 Dec 2026, packet `deepseek-work-98` (4 event pages).** The Levant, Anatolia, Iraq and Libya.
+- **9 Dec 2026, packet `deepseek-work-99` (4 event pages).** The Malay world, Anatolia-Syria, the Sahel and the Morea.
+- **9 Dec 2026, packet `deepseek-work-100` (4 event pages).** The hundredth packet of this lane; the Red Sea, al-Andalus, the Balearics and Sumatra.
+- **9 Dec 2026, packet `deepseek-work-101` (4 event pages).** Palestine, the Hijaz, Iraq and the Balkans.
+- **9 Dec 2026, packet `deepseek-work-102` (4 event pages).** Anatolia, northern Syria, Egypt and Palestine.
+- **9 Dec 2026, packet `deepseek-work-103` (4 event pages).** The Maghreb, Egypt and central Greece.
