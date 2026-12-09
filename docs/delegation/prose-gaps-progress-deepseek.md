@@ -333,3 +333,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-68` (4 event pages).** Greece, Transylvania, Croatia and Nigeria.
 - **9 Dec 2026, packet `deepseek-work-69` (4 event pages).** Poland, the Caucasus, Armenia and al-Andalus.
 - **9 Dec 2026, packet `deepseek-work-70` (4 event pages).** A travel account and three battles.
+- **9 Dec 2026, packet `deepseek-work-71` (4 event pages).** Anatolia, Georgia, Morocco and the Maghreb.
