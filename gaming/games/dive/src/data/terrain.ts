@@ -363,6 +363,13 @@ export function baseHeight(x: number, z: number, seed: number): number {
 }
 
 const CELL = 256;
+/**
+ * How far a landmark on the reef levels the ground about its middle, and where the reef's own ground is whole again,
+ * metres. The court of the Rosette Reef reaches 10.6 m from its middle to its corners; beyond that the reef comes
+ * up to it (it stood 30 and 54 m off until 9 December 2026, which made a parade ground of the reef flat).
+ */
+const COURT_LEVEL = 13;
+const COURT_EASED = 27;
 /** The ocean floor, with the levelled ground of every cluster. */
 export class Terrain {
   private readonly grid = new Map<string, Cluster[]>();
@@ -392,7 +399,7 @@ export class Terrain {
       // floor: a landmark keeps a level court at its heart and no more, and a garden only eases the ground it is on.
       if (c.e === "surface") continue;
       const sig = c.key.startsWith("sig:");
-      const w = c.e !== "reef" ? 1 - smooth(c.r * 0.92, c.r * 1.9, d) : sig ? 1 - smooth(Math.min(30, c.r * 0.5), Math.min(54, c.r * 0.9), d) : 0.55 * (1 - smooth(c.r * 0.6, c.r * 1.4, d));
+      const w = c.e !== "reef" ? 1 - smooth(c.r * 0.92, c.r * 1.9, d) : sig ? 1 - smooth(Math.min(COURT_LEVEL, c.r * 0.5), Math.min(COURT_EASED, c.r * 0.9), d) : 0.55 * (1 - smooth(c.r * 0.6, c.r * 1.4, d));
       if (w <= 0) continue;
       wMax = Math.max(wMax, w);
       wSum += w;

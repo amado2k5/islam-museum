@@ -25,6 +25,7 @@ import { Hoard } from "./view/court/hoard";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
 import { startRoom } from "./room";
+import { ARCH, ARRIVAL } from "./arrival";
 
 interface Hook {
   ready: boolean;
@@ -85,7 +86,7 @@ async function start(): Promise<void> {
   // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
   const courtAt = query.get("court") !== "off" ? world.signatures.find((s) => s.key === "rosette-reef") : undefined;
   const reef = await Reef.create(terrain, world.seed, media, stage.medium, {
-    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, arch: query.get("arch") !== "off" ? { x: 0.4, z: 444 } : undefined, crust: query.get("crust") === "off" ? false : undefined,
+    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, arch: query.get("arch") !== "off" ? { x: ARCH.x, z: ARCH.z } : undefined, crust: query.get("crust") === "off" ? false : undefined,
     rockReach: Math.min(130, stage.quality.reach * 0.4),
     lifeReach: quality.tier === "ultra" || quality.tier === "high" ? 70 : 45,
     clearings: world.signatures.filter((s) => s.e === "reef").map((s) => ({ x: s.p[0], z: s.p[2], r: 12.5 })),
@@ -160,14 +161,14 @@ async function start(): Promise<void> {
     reef.update(pose.x, pose.y, pose.z);
     void shelve(pose.x, pose.z);
   };
-  // a visitor arrives over the reef terrace, looking down the slope toward the court of the Rosette Reef
-  const pose: Pose = { x: 3, y: -8.3, z: 362, yaw: -0.14, pitch: -0.02 };
+  // a visitor arrives at the mouth of the groove that leads through the reef to the court (arrival.ts)
+  const pose: Pose = { x: ARRIVAL.x, y: ARRIVAL.y, z: ARRIVAL.z, yaw: 0, pitch: 0 };
   const num = (k: string, v: number) => (query.has(k) ? Number(query.get(k)) : v);
   pose.x = num("x", pose.x);
   pose.y = num("y", pose.y);
   pose.z = num("z", pose.z);
-  pose.yaw = (num("yaw", 180) * Math.PI) / 180;
-  pose.pitch = (num("pitch", -6) * Math.PI) / 180;
+  pose.yaw = (num("yaw", ARRIVAL.yaw) * Math.PI) / 180;
+  pose.pitch = (num("pitch", ARRIVAL.pitch) * Math.PI) / 180;
   // for telling causes apart (never for a picture that is shown as the game): ?water=clear takes the water's
   // absorption and scattering away, ?water=noscatter only its own light, ?water=noloss only the loss of daylight
   const water = query.get("water");

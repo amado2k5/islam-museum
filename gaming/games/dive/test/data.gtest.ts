@@ -269,7 +269,11 @@ describe("the shape of the ocean", () => {
     const court = { key: "sig:t", e: "reef" as const, x: 0, z: 340, y: -17, r: 95, n: 1 };
     const levelled = new Terrain(5, [court]);
     expect(levelled.height(0, 340)).toBeCloseTo(-17, 6);
-    expect(levelled.height(20, 350)).toBeCloseTo(-17, 6);
+    // (level to the corners of its court, 10.6 m from the middle, and no farther: since 9 December 2026 the reef's own
+    // ground is whole again 27 m off; it had been levelled to 30 m and eased to 54, a parade ground on the reef flat)
+    expect(levelled.height(8.6, 340 + 6.2)).toBeCloseTo(-17, 6);
+    expect(levelled.height(20, 350)).not.toBeCloseTo(-17, 1);
+    expect(levelled.height(0, 340 + 28)).toBe(baseHeight(0, 368, 5));
     expect(levelled.height(0, 340 + 60)).toBe(baseHeight(0, 400, 5));
     const eras = { key: "surface:eras", e: "surface" as const, x: 0, z: 0, y: -40, r: 96, n: 13 };
     expect(new Terrain(5, [eras]).height(10, 10)).toBe(baseHeight(10, 10, 5));

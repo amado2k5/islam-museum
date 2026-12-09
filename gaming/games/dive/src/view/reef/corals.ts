@@ -358,8 +358,10 @@ export function coralSet(scans: readonly Model[], m: Medium, seed: number): Cora
   grown("whips", [whips(12, 96, 8, seed + 5), whips(12, 10, 4, seed + 5), whips(7, 3, 3, seed + 5)], whipMaterial(m), [10, 50, 2500], [3, 10, 1e3], vivid, {
     size: [0.5, 1.2], along: 0.4, sink: 0.03, bulk: 1, foot: 0.3, palette: [[0.4, 0.2, 0.42], [0.46, 0.3, 0.18], [0.6, 0.24, 0.12]], habit: "any", zone: [0.03, 0.5, 1],
   });
+  // (a barrel sponge stands up from ground that faces up: until 9 December 2026 it took any footing, and one hung
+  // under the arch of the passage with its dark mouth to the diver)
   grown("barrel", [barrel(96, seed + 7), barrel(28, seed + 7), barrel(9, seed + 7)], spongeMaterial(), [6, 30, 1500], [3, 10, 1e3], (c) => tissue(c, 1.2, 0.7), {
-    size: [0.35, 1.15], along: 0.25, sink: 0.06, bulk: 1, foot: 0.9, palette: [[0.36, 0.19, 0.14], [0.4, 0.25, 0.2], [0.3, 0.2, 0.22]], habit: "any", zone: [0.01, 0.12, 0.22],
+    size: [0.35, 1.15], along: 0.25, sink: 0.06, bulk: 1, foot: 0.9, palette: [[0.36, 0.19, 0.14], [0.4, 0.25, 0.2], [0.3, 0.2, 0.22]], habit: "top", zone: [0.01, 0.12, 0.22],
   });
   kinds.push({ name: "grass", lods: [grassTuft(26, 6, seed + 9), grassTuft(18, 3, seed + 9), grassTuft(12, 1, seed + 9)], material: grassMaterial(m), capacity: [200, 3000, 60000], near: [5, 22, 1e3], shadow: [false, false, false] });
   return { kinds, species, grass: kinds.length - 1 };

@@ -406,6 +406,16 @@ const ramp = (t: number, a: number, b: number): number => Math.max(0, Math.min(1
 const ease = (t: number): number => t * t * (3 - 2 * t);
 
 /**
+ * The way in: what is left of a paved walk from the foot of the steps out toward the gap in the reef that the
+ * diver comes through. It is DIVE's own invention, as the court is. In the court's own measure: where the walk's
+ * middle lies at a share `t` of its length (0 at the steps, 1 at its far end, where it is lost under the sand).
+ */
+export const WAY = { from: HALF_D + 2.5, to: 23.5, wide: 2.5 } as const;
+export const wayAt = (t: number): [number, number] => [0.3 + 2.1 * t * t + 0.35 * Math.sin(t * 5.2), -(WAY.from + t * (WAY.to - WAY.from))];
+/** A column that fell beside the walk, far from the others: where its middle lies, and how it is turned. */
+const FAR_COLUMN = { x: -2.9, z: -16.2, turn: -0.95 } as const;
+
+/**
  * A column of the Nasrid kind, 2.95 m to the top of its impost: a square plinth, a low base, a slender shaft, the
  * rings at its neck, and the capital (capital.ts): a collar of upright leaves no wider than the shaft, a ring, a
  * block that swells from the ring and is square by a third of its height, each face a framed panel of leafwork
@@ -725,6 +735,8 @@ export class Court {
   /** the height of the paving in the world */
   readonly floor: number;
   triangles = 0;
+  /** Where worked stone lies outside the court, on the way in: [x, height over the floor, z] in the court's own measure, for whoever sets corals. */
+  readonly strewn: [number, number, number][] = [];
   /** the instrument that stands in the court, when the court has one */
   astrolabe?: Astrolabe;
   /** the standing masonry, as the court was built (before it is turned half round into the world) */
@@ -819,7 +831,11 @@ export class Court {
     const standing = COLUMNS.map((cx) => col.clone().translate(cx, 0, PORTICO_Z));
     // the fallen one: lying where the east bay stood, its foot toward the platform's edge
     const fallen = col.clone().rotateZ(-Math.PI / 2 + 0.05).rotateY(0.5).translate(5.4, 0.12, PORTICO_Z + 1.5);
-    add(join([...standing, fallen]), marbleMaterial(y0, carving.texture), "columns");
+    // and one more, beside the walk outside: half in the sand, the first worked stone a diver comes on
+    const out = (lx: number, lz: number): number => terrain.height(at.x - lx, at.z - lz) - y0;
+    const far = col.clone().translate(0, -1.5, 0).rotateZ(-Math.PI / 2 + 0.07).rotateY(FAR_COLUMN.turn).translate(FAR_COLUMN.x, out(FAR_COLUMN.x, FAR_COLUMN.z) + 0.03, FAR_COLUMN.z);
+    add(join([...standing, fallen, far]), marbleMaterial(y0, carving.texture), "columns");
+    for (const along of [-0.9, 0.2, 1.1]) court.strewn.push([FAR_COLUMN.x + Math.cos(FAR_COLUMN.turn) * along, out(FAR_COLUMN.x, FAR_COLUMN.z) + 0.15, FAR_COLUMN.z - Math.sin(FAR_COLUMN.turn) * along]);
     const west = COLUMNS[0] - 0.2;
     const east = COLUMNS[COLUMNS.length - 1]! + 0.2;
     const arcade: [number, number][] = [[west, IMPOST_Y]];
@@ -854,6 +870,39 @@ export class Court {
       rubble.push(g);
     }
     add(join(rubble), blocks, "rubble");
+
+    // ---- the way in: slabs of a paved walk, in runs with sand between, fewer the farther from the steps; a kerb
+    // stone here and there, tumbled. Each lies on the ground where it is, a little sunk and none quite level.
+    const walk: THREE.BufferGeometry[] = [];
+    const wr = seeded(seed + 913);
+    const rows = Math.round((WAY.to - WAY.from) / 0.92);
+    for (let r = 0; r < rows; r++) {
+      const t = (r + 0.5) / rows;
+      const [mx, mz] = wayAt(t);
+      for (let c = -1; c <= 1; c++) {
+        // (slabs are lost in patches, not one by one)
+        const kept = fbm3(r * 0.33, c * 0.8, 1.7, seed + 41, 2) > 0.33 + 0.26 * t;
+        const turn = (wr() - 0.5) * 0.09;
+        const tip = [(wr() - 0.5) * 0.11, (wr() - 0.5) * 0.11];
+        const sink = 0.02 + 0.05 * wr();
+        if (!kept) continue;
+        const g = chipped(0.8 + 0.06 * wr(), 0.15, 0.88 + 0.06 * wr(), seed + 500 + r * 5 + c);
+        g.rotateX(tip[0]!).rotateZ(tip[1]!).rotateY(turn);
+        const lx = mx + c * 0.84;
+        g.translate(lx, out(lx, mz) + sink, mz);
+        walk.push(g);
+        if (wr() < 0.16) court.strewn.push([lx + (wr() - 0.5) * 0.5, out(lx, mz) + sink + 0.09, mz + (wr() - 0.5) * 0.5]);
+      }
+      for (const side of [-1, 1]) {
+        if (wr() > 0.2) continue;
+        const g = chipped(0.3 + 0.2 * wr(), 0.24 + 0.1 * wr(), 0.42 + 0.3 * wr(), seed + 700 + r * 3 + side);
+        g.rotateX((wr() - 0.5) * 0.8).rotateY(wr() * 6.28).rotateZ((wr() - 0.5) * 0.6);
+        const lx = mx + side * (WAY.wide / 2 + 0.25 + 0.9 * wr() * wr());
+        g.translate(lx, out(lx, mz) + 0.07, mz + (wr() - 0.5) * 0.6);
+        walk.push(g);
+      }
+    }
+    add(join(walk), blocks, "walk");
 
     // ---- the astrolabe on its stand, east of the basin: its face to the way in and to the sun
     const stand = new THREE.Group();
@@ -927,14 +976,18 @@ export class Court {
   }
 
   /**
-   * The heads of reef that have grown up beside the court, in the world: two that the way in from the reef passes
-   * between, one at the fallen bay, one at each end and one behind the far wall, seen through its doorway.
+   * The heads of reef that have grown up beside the court, in the world. The first stands west of the way in,
+   * between the court and the gap in the reef: from that gap it hides the western bays, so that the court is not
+   * seen whole until a diver has come round it. Then one beyond it toward the court's west end, one east of the
+   * hoard, one at the foot of the eastern spur, one at each end and one behind the far wall, seen through its
+   * doorway.
    */
   static bommies(at: { x: number; z: number }): { x: number; z: number; r: number; h: number }[] {
     const local: [number, number, number, number][] = [
-      [9.5, -15.5, 3.6, 2.6],
+      [6.3, -19.3, 3.4, 3.2],
+      [12.6, -11.6, 3.2, 2.4],
       [-11.5, -12.6, 3.0, 2.2],
-      [-6.5, -24.5, 2.4, 1.7],
+      [-10.5, -25.5, 2.4, 1.7],
       [17.2, -1.0, 3.2, 2.4],
       [-15.6, 4.2, 3.0, 2.1],
       [-3.0, 17.4, 4.0, 3.0],
@@ -958,6 +1011,8 @@ export class Court {
     for (let i = 0; i < 30; i++) put(COLUMNS[0] + rnd() * (COLUMNS[4] - COLUMNS[0]), ARCADE_TOP + 0.12, PORTICO_Z - 0.4 + rnd() * 0.6, 0.7, 0.34);
     for (const side of [-1, 1]) for (let i = 0; i < 14; i++) put(side > 0 ? HALF_W + 0.25 : -HALF_W - 0.25, (side < 0 ? 1.75 : 2.3) + 0.1, -HALF_D + 1.6 + rnd() * (HALF_D + WALL_Z - 1.8), 0.6);
     for (let i = 0; i < 18; i++) put(5.2 + (rnd() - 0.3) * 4, 0.3 + 0.2 * rnd(), PORTICO_Z + (rnd() - 0.6) * 3, 0.7);
+    // on the stone that lies outside, along the way in (small: a slab is a narrow footing, and the walk is to be read)
+    for (const [lx, ly, lz] of this.strewn ?? []) put(lx, ly, lz, 0.6, 0.3);
     // in the sand of the basin
     for (let i = 0; i < 9; i++) {
       const a = rnd() * 6.283;

@@ -1,7 +1,7 @@
 // Takes still pictures of DIVE in real Chrome, on this machine's GPU, from named viewpoints.
 //
 //   npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high] [--w 1920] [--h 1080] [--t 12] [--query "comfort=1"]
-//       [--pose "name=x,y,z,yaw,pitch;..."] [--beside "name=kind,metres[,nth];..."] [--seq 8:250] [--fps]
+//       [--pose "name=x,y,z,yaw,pitch;..."] [--beside "name=kind,metres[,nth];..."] [--seq 8:250] [--fps] [--opening]
 //
 // Each viewpoint is a camera pose and a moment of sea time; the page's own test hook (window.__DV__) sets them, so
 // a picture can be taken again later and compared. Nothing is drawn by this tool: it only photographs the page.
@@ -10,6 +10,7 @@ import { loadavg } from "node:os";
 import { resolve } from "node:path";
 import { chromium } from "playwright-core";
 import { serveWorkspace } from "../../../tools/serve";
+import { ARRIVAL, GAP } from "../src/arrival";
 
 const args = process.argv.slice(2);
 const opt = (name: string, fallback: string): string => {
@@ -74,18 +75,28 @@ export const VIEWS: Record<string, View> = {
   eras: { x: 0, y: -9, z: 0, yaw: 0, pitch: 4 },
   // the vertical slice: the Rosette Reef, from arrival to the wall
   // the vertical slice: the Rosette Reef and its court, at the three distances
-  "slice-arrival": { x: 3, y: -8.3, z: 362, yaw: 352, pitch: -1 },
-  "slice-court": { x: 2.5, y: -8.4, z: 351.5, yaw: 354, pitch: -2 },
-  "slice-court-through": { x: 0, y: -9.3, z: 337.5, yaw: 180, pitch: 4 },
-  "slice-dado": { x: -3, y: -9.6, z: 336.5, yaw: 0, pitch: 2 },
-  "slice-cornice": { x: -1, y: -7.9, z: 338.4, yaw: 5, pitch: 26 },
-  "slice-capital": { x: 3.4, y: -8.1, z: 345.5, yaw: 36, pitch: -8 },
+  // (the arrival is the page's own: src/arrival.ts. The way from it to the court, in the order a diver meets it:
+  // the arch, the groove beyond it, the gap where the court is first seen whole, the paved way, the court's front.
+  // The court stands at 7.9, 377.9 with its floor at -9.85 since 9 December 2026; it stood at 0, 340, at -10.95.)
+  "slice-arrival": { x: ARRIVAL.x, y: ARRIVAL.y, z: ARRIVAL.z, yaw: ARRIVAL.yaw, pitch: ARRIVAL.pitch },
+  "slice-arch": { x: 1.4, y: -8.6, z: 451.5, yaw: 335, pitch: 0 },
+  "slice-groove": { x: -2.6, y: -9.2, z: 424, yaw: 10, pitch: 0 },
+  "slice-found": { x: -1, y: -9.2, z: 414, yaw: 15, pitch: 0 },
+  "slice-gap": { x: GAP.x, y: -9.2, z: GAP.z, yaw: 14, pitch: 0 },
+  "slice-way": { x: 5.6, y: -9.3, z: 402.5, yaw: 8, pitch: -5 },
+  "slice-front": { x: 7, y: -9.3, z: 397, yaw: 5, pitch: -2 },
+  "slice-across": { x: -6, y: -5.5, z: 408, yaw: 35, pitch: -18 },
+  "slice-court": { x: 10.4, y: -7.3, z: 389.4, yaw: 354, pitch: -2 },
+  "slice-court-through": { x: 7.9, y: -8.2, z: 375.4, yaw: 180, pitch: 4 },
+  "slice-dado": { x: 4.9, y: -8.5, z: 374.4, yaw: 0, pitch: 2 },
+  "slice-cornice": { x: 6.9, y: -6.8, z: 376.3, yaw: 5, pitch: 26 },
+  "slice-capital": { x: 11.3, y: -7, z: 383.4, yaw: 36, pitch: -8 },
   "slice-head": { x: 6, y: -8.2, z: 268.5, yaw: 180, pitch: -22 },
   "slice-head-close": { x: 6, y: -9, z: 271.6, yaw: 180, pitch: -28 },
   "slice-crest": { x: 10, y: -5.2, z: 418, yaw: 180, pitch: -16 },
   "slice-meadow": { x: -30, y: -9.5, z: 300, yaw: 200, pitch: -18 },
   "slice-channel": { x: 40, y: -8.5, z: 296, yaw: 215, pitch: -2 },
-  "slice-up-sun": { x: 0, y: -8, z: 352, yaw: 138, pitch: 45 },
+  "slice-up-sun": { x: 7.9, y: -6.9, z: 389.9, yaw: 138, pitch: 45 },
   "slice-forereef": { x: 20, y: -8, z: 462, yaw: 180, pitch: -12 },
   "slice-wall": { x: 14, y: -29, z: 588, yaw: 345, pitch: 2 },
   // the close-up test: what a diver sees from a few metres. A thing that only looks well from far away is not finished.
@@ -167,6 +178,13 @@ if (failed) {
   process.exit(1);
 }
 const report: Record<string, unknown> = {};
+// --opening first photographs the page as it opened, before any viewpoint is set: where a visitor really begins
+if (args.includes("--opening")) {
+  await page.evaluate((time) => (window as unknown as { __DV__: Hook }).__DV__.freeze(time), t);
+  await page.waitForTimeout(1500);
+  await page.locator("#sea").screenshot({ path: resolve(out, "opening.png") });
+  report.opening = await page.evaluate(() => (window as unknown as { __DV__: Hook }).__DV__.info());
+}
 // what these pictures were taken with: the graphics adapter the browser gave the page, and the page's own settings
 const machine = await page.evaluate(async () => {
   const gpu = (navigator as unknown as { gpu?: { requestAdapter(): Promise<{ info?: Record<string, unknown>; isFallbackAdapter?: boolean } | null> } }).gpu;
