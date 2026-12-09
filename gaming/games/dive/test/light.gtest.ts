@@ -6,7 +6,8 @@
 import { describe, expect, it } from "vitest";
 import { MATERIALS } from "../src/view/court/court";
 import { LAMP, lampBeam, lampEye, lampFalloff } from "../src/view/lamp";
-import { IOR, WINDOW } from "../src/view/optics";
+import { CAPILLARY, IOR, WINDOW } from "../src/view/optics";
+import { CAUSTIC } from "../src/view/sea";
 
 describe("the diver's lamp", () => {
   it("is stated for a thing four metres off, and falls with distance beyond it", () => {
@@ -85,5 +86,49 @@ describe("the row of materials in the room", () => {
     expect(MATERIALS.before - MATERIALS.ball).toBeGreaterThan(0.035);
     // and a ball is small enough to be seen whole at a hand's distance (0.3 m) in a view 62 degrees high
     expect(MATERIALS.ball).toBeLessThan(0.3 * Math.tan((31 * Math.PI) / 180));
+  });
+});
+
+describe("the waves' light, by stated numbers (review of 8 December 2026, D10 and D11)", () => {
+  it("smears a line of focused light by the sun's own breadth, and by a further smear that is the smaller of the two", () => {
+    // the sun is a disc 0.53 degrees across; in water its rays lie closer together by the water's index
+    const radius = (((0.53 / 2) * Math.PI) / 180 / IOR) * 1;
+    expect(CAUSTIC.sun).toBeCloseTo(radius, 4);
+    expect(CAUSTIC.scatter).toBeGreaterThan(0);
+    expect(CAUSTIC.scatter).toBeLessThan(CAUSTIC.sun);
+  });
+
+  it("fades the pattern with depth: about two thirds of its contrast at the court's floor, and not gone at thirty metres", () => {
+    const kept = (depth: number): number => Math.exp(-CAUSTIC.fade * depth);
+    // (the court's floor lies 9.85 m down)
+    expect(kept(9.85)).toBeGreaterThan(0.6);
+    expect(kept(9.85)).toBeLessThan(0.8);
+    expect(kept(30)).toBeGreaterThan(0.25);
+  });
+
+  it("keeps part of the pattern on a face that lies along the sun's ray, and all of it on one that faces the ray", () => {
+    expect(CAUSTIC.steep[0]).toBeGreaterThan(0);
+    expect(CAUSTIC.steep[0]).toBeLessThan(CAUSTIC.steep[1]);
+    expect(CAUSTIC.steep[1]).toBeLessThan(1);
+    expect(CAUSTIC.least).toBeGreaterThan(0);
+    expect(CAUSTIC.least).toBeLessThan(1);
+  });
+
+  it("gathers the light in patches: the floor's pattern a little stronger and weaker, a shaft there or all but gone", () => {
+    const [from, to, most] = CAUSTIC.gather.shaft;
+    expect(from).toBeLessThan(to);
+    expect(most).toBeGreaterThan(1);
+    expect(CAUSTIC.gather.floor).toBeGreaterThan(0);
+    expect(CAUSTIC.gather.floor).toBeLessThan(1);
+    // a patch is wider than the pattern's own lines by far, and smaller than the court
+    expect(CAUSTIC.gather.across).toBeGreaterThan(5);
+    expect(CAUSTIC.gather.across).toBeLessThan(60);
+  });
+
+  it("gives the ripples no texture carries a slope under what the whole sea has in a light wind", () => {
+    // Cox and Munk: the mean square slope of a sea under a wind of U metres a second is 0.003 + 0.00512 U
+    const whole = Math.sqrt(0.003 + 0.00512 * 4);
+    expect(CAPILLARY).toBeGreaterThan(0);
+    expect(CAPILLARY).toBeLessThan(whole / 2);
   });
 });

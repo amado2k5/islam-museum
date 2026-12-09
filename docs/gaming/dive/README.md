@@ -34,7 +34,7 @@ All commands from `gaming/`.
 |---|---|
 | Compile the world from the museum's graph (output git-ignored, `games/dive/data/generated/`) | `npm run dive:compile -- --cache <a cache folder>` |
 | Types | `npx tsc -p tsconfig.json --noEmit` |
-| DIVE's tests (191 on 9 December 2026: data, life, court, reef, crust, diver, room, arrival, light) | `npx vitest run games/dive` |
+| DIVE's tests (196 on 9 December 2026: data, life, court, reef, crust, diver, room, arrival, light) | `npx vitest run games/dive` |
 | The whole games suite | `npm test` |
 | The strings in seven languages | `npm run strings` |
 | The release: build, check, serve on the local host, open in Chrome | `npm run dive:build`, `npm run dive:check`, `npm run dive:serve`, `npm run dive:smoke` (`release-and-deploy.md`) |
@@ -66,7 +66,7 @@ What the directive asked of the slice, and where each stands (8 December 2026, t
 
 | Asked | State |
 |---|---|
-| Surface from below, sunlight in the water | Built: a spectral sea, Snell's window with an edge as wide as the ripples a pixel cannot show, shafts read from the same focused light as the floor's caustics |
+| Surface from below, sunlight in the water | Built: a spectral sea, Snell's window with an edge as wide as the ripples a pixel cannot show (and, since 9 December 2026, the ripples no texture carries), shafts read from the same focused light as the floor's caustics, standing where the longer waves gather it (`review-2026-12-08-chatgpt.md` section 5i says which of the numbers are physics and which are chosen) |
 | Geology | Built: lagoon, patch reefs, crest, spur and groove, wall; scanned rock; a swim-through. No cavern, no overhanging ledge on the wall |
 | Coral ecosystem | Built: 26 scanned coral skeletons (Smithsonian Open Access, CC0) in use, with a sea fan, sea whips and a barrel sponge grown by rule, placed by depth and exposure. Every kind was photographed alone in the test room on the night of 8 December 2026, and five grown kinds that read as made things (dome, table, plate, soft coral, tube sponge) were taken out (`review-2026-12-08-chatgpt.md` section 5b). Five scans that stood as museum specimens were re-stood as they grew on 9 December 2026, from the scans' own geometry (`gaming/art/dive/stand.py`). Weak: the scans' skin is one wash of colour with no living tissue; the reef has no table coral and its crest is barer for it; a fan's branch ends close into triangles; the barrel's skin is clay at arm's length; repetition of single specimens in clusters |
 | Marine life | Two passes: reef fish in communities (sea goldies, chromis, sergeants, butterflyfish, parrotfish, surgeonfish, fusilier schools), a turtle, a manta, jellies; no pause when the diver arrives somewhere. On 9 December 2026 the turtle, the sohal surgeonfish and the manta were rebuilt, each judged alone in the test room first (a deep shell with a plastron, a head with eyes in sockets and flippers with an arm; a steep forehead over a low mouth and thin level stripes; a blunt head with a mouth, rolled cephalic fins and eyes), and every fish's fins got their counted rays in relief. Still weak, and said in section 5e of the review record: the other six fish are as an outside review found them, flat-lit like an illustration; none of the three rebuilt animals holds at the nearest distance; a school is one pose and one blue; their characters were written from memory and every proportion is an estimate. The humphead wrasse is held back from the sea (`HUMPHEAD_READY` in `life.ts`) until its body is right |
