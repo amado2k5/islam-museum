@@ -1,0 +1,396 @@
+{
+ "taken": "2026-12-09T11:55:16.749Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [
+   1600,
+   900
+  ],
+  "css": [
+   1600,
+   900
+  ],
+  "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "errors": [],
+ "note": "The optics refined (review of 8 December 2026, task 9, findings D10 and D11). Seven pairs from fixed places, the left picture taken before the change and the right after it, both from the running page at the same pose, size and tier, all shown reduced to 1280 x 720. 'floor' gives, for three areas of plain floor in two of the views, the mean brightness (0 to 255) and the spread of brightness over the mean, before and after: the spread is how strong the waves' light is there. Every picture is taken at the same moment of the sea's clock, so the two of a pair show the same waves. No frame rate was measured.",
+ "pairs": {
+  "pair-56-surface-from-three-metres": {
+   "note": "The underside of the surface from three metres down, looking up at 40 degrees. Before: patches of window and mirror meet along knife edges and the cloud is a cut-out. After: the ripples no texture carries smear the edges and the cloud.",
+   "before": {
+    "taken": "2026-12-09T11:44:31.925Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -3,
+     "z": 396,
+     "yaw": 0,
+     "pitch": 0.6981317007977318
+    }
+   },
+   "after": {
+    "taken": "2026-12-09T11:55:16.749Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -3,
+     "z": 396,
+     "yaw": 0,
+     "pitch": 0.6981317007977318
+    }
+   }
+  },
+  "pair-57-surface-from-the-court": {
+   "note": "Looking up at 70 degrees from the court, eight metres down, through an arch of the arcade.",
+   "before": {
+    "taken": "2026-12-09T11:44:31.925Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -8,
+     "z": 384,
+     "yaw": 0,
+     "pitch": 1.2217304763960306
+    }
+   },
+   "after": {
+    "taken": "2026-12-09T11:55:16.749Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -8,
+     "z": 384,
+     "yaw": 0,
+     "pitch": 1.2217304763960306
+    }
+   }
+  },
+  "pair-58-shafts-toward-the-sun": {
+   "note": "Shafts of light, looking south and 28 degrees up from the way in. Before: a comb of beams of equal strength. After: beams stand where the longer waves gather the light and are all but gone between.",
+   "before": {
+    "taken": "2026-12-09T11:44:31.925Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -7.5,
+     "z": 392,
+     "yaw": 3.141592653589793,
+     "pitch": 0.4886921905584123
+    }
+   },
+   "after": {
+    "taken": "2026-12-09T11:55:16.749Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -7.5,
+     "z": 392,
+     "yaw": 3.141592653589793,
+     "pitch": 0.4886921905584123
+    }
+   }
+  },
+  "pair-59-shafts-away-from-the-sun": {
+   "note": "The same place, looking north over the court.",
+   "before": {
+    "taken": "2026-12-09T11:44:31.925Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -7.5,
+     "z": 392,
+     "yaw": 0,
+     "pitch": 0.4886921905584123
+    }
+   },
+   "after": {
+    "taken": "2026-12-09T11:55:16.749Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -7.5,
+     "z": 392,
+     "yaw": 0,
+     "pitch": 0.4886921905584123
+    }
+   }
+  },
+  "pair-60-waves-light-on-the-floor": {
+   "note": "The waves' light on the basin and the paving, on the court's floor 9.85 m down. The left picture is task 8's last of this view.",
+   "before": {
+    "taken": "2026-12-09T11:35:00.421Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 9.5,
+     "y": -8.4,
+     "z": 379.5,
+     "yaw": -0.5235987755982988,
+     "pitch": -0.6981317007977318
+    }
+   },
+   "after": {
+    "taken": "2026-12-09T11:55:16.749Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 9.5,
+     "y": -8.4,
+     "z": 379.5,
+     "yaw": -0.5235987755982988,
+     "pitch": -0.6981317007977318
+    }
+   }
+  },
+  "pair-61-waves-light-on-the-arcade": {
+   "note": "The arcade's upright face from below: the pattern drawn out into streaks on a face that lies nearly along the sun's ray. The left picture is task 8's last of this view.",
+   "before": {
+    "taken": "2026-12-09T11:35:00.421Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 9.5,
+     "y": -6.6,
+     "z": 384.6,
+     "yaw": 0.8726646259971648,
+     "pitch": 0.13962634015954636
+    }
+   },
+   "after": {
+    "taken": "2026-12-09T11:55:16.749Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 9.5,
+     "y": -6.6,
+     "z": 384.6,
+     "yaw": 0.8726646259971648,
+     "pitch": 0.13962634015954636
+    }
+   }
+  },
+  "pair-62-court-from-the-front-optics": {
+   "note": "The court from in front, 12.6 m from its middle. The left picture is task 8's last of this view.",
+   "before": {
+    "taken": "2026-12-09T11:35:00.421Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -7,
+     "z": 390.5,
+     "yaw": 0,
+     "pitch": 0.08726646259971647
+    }
+   },
+   "after": {
+    "taken": "2026-12-09T11:55:16.749Z",
+    "size": [
+     1600,
+     900
+    ],
+    "tier": "high",
+    "pose": {
+     "x": 7.9,
+     "y": -7,
+     "z": 390.5,
+     "yaw": 0,
+     "pitch": 0.08726646259971647
+    }
+   }
+  }
+ },
+ "floor": {
+  "floor: sand right of the basin": {
+   "before": {
+    "mean": 133.6,
+    "spread": 0.189
+   },
+   "after": {
+    "mean": 136.6,
+    "spread": 0.139
+   }
+  },
+  "floor: sand in the basin": {
+   "before": {
+    "mean": 102.3,
+    "spread": 0.4
+   },
+   "after": {
+    "mean": 109.0,
+    "spread": 0.348
+   }
+  },
+  "front: paving before the arcade": {
+   "before": {
+    "mean": 122.9,
+    "spread": 0.215
+   },
+   "after": {
+    "mean": 124.3,
+    "spread": 0.189
+   }
+  }
+ },
+ "views": {
+  "up": {
+   "pose": {
+    "x": 7.9,
+    "y": -8,
+    "z": 384,
+    "yaw": 0,
+    "pitch": 1.2217304763960306
+   },
+   "triangles": 19105266,
+   "drawCalls": 220
+  },
+  "shallowup": {
+   "pose": {
+    "x": 7.9,
+    "y": -3,
+    "z": 396,
+    "yaw": 0,
+    "pitch": 0.6981317007977318
+   },
+   "triangles": 19439977,
+   "drawCalls": 232
+  },
+  "sun-n": {
+   "pose": {
+    "x": 7.9,
+    "y": -7.5,
+    "z": 392,
+    "yaw": 0,
+    "pitch": 0.4886921905584123
+   },
+   "triangles": 19623432,
+   "drawCalls": 255
+  },
+  "sun-s": {
+   "pose": {
+    "x": 7.9,
+    "y": -7.5,
+    "z": 392,
+    "yaw": 3.141592653589793,
+    "pitch": 0.4886921905584123
+   },
+   "triangles": 20199691,
+   "drawCalls": 294
+  },
+  "floor": {
+   "pose": {
+    "x": 9.5,
+    "y": -8.4,
+    "z": 379.5,
+    "yaw": -0.5235987755982988,
+    "pitch": -0.6981317007977318
+   },
+   "triangles": 19196910,
+   "drawCalls": 236
+  },
+  "front": {
+   "pose": {
+    "x": 7.9,
+    "y": -7,
+    "z": 390.5,
+    "yaw": 0,
+    "pitch": 0.08726646259971647
+   },
+   "triangles": 19379710,
+   "drawCalls": 257
+  },
+  "aslant": {
+   "pose": {
+    "x": 9.5,
+    "y": -6.6,
+    "z": 384.6,
+    "yaw": 0.8726646259971648,
+    "pitch": 0.13962634015954636
+   },
+   "triangles": 19173818,
+   "drawCalls": 236
+  },
+  "farwall": {
+   "pose": {
+    "x": 4.9,
+    "y": -8.5,
+    "z": 374.4,
+    "yaw": 0,
+    "pitch": 0.03490658503988659
+   },
+   "triangles": 19045935,
+   "drawCalls": 248
+  },
+  "inside": {
+   "pose": {
+    "x": 7.9,
+    "y": -8.2,
+    "z": 375.4,
+    "yaw": 3.141592653589793,
+    "pitch": 0.06981317007977318
+   },
+   "triangles": 20359017,
+   "drawCalls": 315
+  }
+ }
+}

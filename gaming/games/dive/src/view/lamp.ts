@@ -31,10 +31,9 @@ export const LAMP = {
   eye: 3.4,
   /** how bright the view may be on the whole (1 is white) before the eye closes further on it */
   glare: 0.85,
-  /** the strength in the dark, in the deep where the red is gone, and by day as a small fill for what is in shade */
+  /** the strength in the dark, and in the deep where the red is gone (by day in the shallows the lamp is off) */
   night: 5,
   deep: 2.6,
-  fill: 0.06,
 } as const;
 /** How the lamp's light falls with distance (1 at `LAMP.far`). */
 export const lampFalloff = (d: number): number => ((LAMP.far ** 2 + LAMP.knee ** 2) / (d * d + LAMP.knee ** 2)) ** LAMP.power;

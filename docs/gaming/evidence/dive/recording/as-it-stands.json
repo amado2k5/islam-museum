@@ -1,0 +1,438 @@
+{
+ "taken": "2026-12-09T12:41:49.100Z",
+ "size": [1600, 900],
+ "tier": "high",
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [1600, 900],
+  "css": [1600, 900],
+  "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "errors": [],
+ "note": "Five runs of tools/shot.ts on 9 December 2026, put together: the slice as it stands, for the second outside review. A view whose colony was not found near the place it was looked for from is left out: coral-lobophyllia-wellsi.",
+ "loadAsTheFirstRunBegan": [14.7, 7.4, 6.5],
+ "world": "4168b44c8dd5f0c2",
+ "media": {
+  "flagship": true,
+  "base": "../../media/dive/",
+  "resolution": "2k",
+  "photographs": ["aerial_beach_01", "coral_mud_01", "sandstone_blocks_05", "shell_floor_01", "white_plaster_02"],
+  "rocks": ["boulder_01", "coast_land_rocks_03", "coast_land_rocks_04", "coast_rocks_05", "namaqualand_boulder_02", "namaqualand_cliff_02", "rock_09", "rock_moss_set_01", "rock_moss_set_02", "sand_rocks_small_01"],
+  "corals": ["acropora-cervicornis", "acropora-pagoensis", "acropora-tutuilensis", "agaricia-lamarcki", "astreopora-tabulata", "diploria-labyrinthiformis", "echinopora-reflexa", "favia-matthaii", "fungia-crassa", "fungia-papillosa", "goniastrea-favulus", "goniopora-columna", "lobophyllia-wellsi", "madracis-auretenra", "meandrina-meandrites", "merulina-rigida", "millepora-alcicornis", "montipora-danae", "mussa-costata", "pachyseris-torresiana", "pavona-cactus", "pocillopora-danae", "pocillopora-nobilis", "porites-andrewsi", "porites-evermanni", "seriatopora-hystrix", "tubipora-musica"],
+  "missing": []
+ },
+ "how": "tools/shot.ts --q high --w 1600 --h 900, the sea's clock held at 12 s for every picture. `pose` is where the eye stood (metres; y is height, the still surface at 0) and how it was turned (degrees: yaw 0 looks down the z axis, 90 toward +x; pitch up). `beside` is given where the tool went to the nearest colony or animal of a kind: where that stood, and its heading or its height.",
+ "views": {
+  "animal-anthias": {
+   "pose": [15.58, -5.56, 440.59, 48.0, -6.0],
+   "triangles": 23483011,
+   "drawCalls": 299,
+   "exposure": 0.849,
+   "beside": [15.91, -5.61, 440.29, 138]
+  },
+  "animal-butterflyfish": {
+   "pose": [26.34, -9.25, 441.7, 168.0, -6.0],
+   "triangles": 22083357,
+   "drawCalls": 308,
+   "exposure": 0.947,
+   "beside": [26.46, -9.31, 442.28, -102]
+  },
+  "animal-chromis": {
+   "pose": [5.02, -6.13, 415.01, 76.0, -6.0],
+   "triangles": 21874720,
+   "drawCalls": 308,
+   "exposure": 0.873,
+   "beside": [5.5, -6.18, 414.89, -14]
+  },
+  "animal-fusilier": {
+   "pose": [44.01, -3.16, 437.62, 120.0, -6.0],
+   "triangles": 20903973,
+   "drawCalls": 281,
+   "exposure": 1.015,
+   "beside": [44.79, -3.25, 438.07, -150]
+  },
+  "animal-fusilier-school": {
+   "pose": [40.48, -2.73, 435.58, 120.0, -6.0],
+   "triangles": 20763530,
+   "drawCalls": 296,
+   "exposure": 0.96,
+   "beside": [44.79, -3.25, 438.07, -150]
+  },
+  "animal-manta": {
+   "pose": [24.86, -11.88, 540.3, 325.0, -6.0],
+   "triangles": 22020975,
+   "drawCalls": 299,
+   "exposure": 1.245,
+   "beside": [20.87, -12.61, 534.6, 55]
+  },
+  "animal-manta-near": {
+   "pose": [22.58, -12.3, 537.04, 325.0, -6.0],
+   "triangles": 22561878,
+   "drawCalls": 306,
+   "exposure": 1.247,
+   "beside": [20.87, -12.61, 534.6, 55]
+  },
+  "animal-parrotfish": {
+   "pose": [14.64, -6.02, 456.27, 45.0, -20.0],
+   "triangles": 24182435,
+   "drawCalls": 325,
+   "exposure": 0.882,
+   "beside": [15.44, -6.43, 455.47, 135]
+  },
+  "animal-sergeant-major": {
+   "pose": [12.84, -1.98, 444.55, 272.0, -6.0],
+   "triangles": 21217163,
+   "drawCalls": 296,
+   "exposure": 0.967,
+   "beside": [12.24, -2.04, 444.53, 2]
+  },
+  "animal-sohal-surgeonfish": {
+   "pose": [16.69, -5.03, 425.68, 132.0, -6.0],
+   "triangles": 21975169,
+   "drawCalls": 309,
+   "exposure": 0.905,
+   "beside": [17.43, -5.13, 426.35, -138]
+  },
+  "animal-turtle": {
+   "pose": [11.43, -1.11, 392.09, 240.0, -6.0],
+   "triangles": 19207305,
+   "drawCalls": 255,
+   "exposure": 1.101,
+   "beside": [9.54, -1.34, 393.18, -30]
+  },
+  "animal-turtle-far": {
+   "pose": [116.14, -4.08, 396.32, 63.0, -6.0],
+   "triangles": 18855755,
+   "drawCalls": 267,
+   "exposure": 0.979,
+   "beside": [135.63, -6.38, 386.39, 153]
+  },
+  "animal-turtle-near": {
+   "pose": [10.4, -1.24, 392.68, 240.0, -6.0],
+   "triangles": 19211596,
+   "drawCalls": 254,
+   "exposure": 1.105,
+   "beside": [9.54, -1.34, 393.18, -30]
+  },
+  "astrolabe-back": {
+   "pose": [1.94, -8.5, 375.02, 143.1, -1.8],
+   "triangles": 22105524,
+   "drawCalls": 328,
+   "exposure": 0.972
+  },
+  "astrolabe-hands-breadth": {
+   "pose": [3.17, -8.5, 376.66, 323.1, -6.3],
+   "triangles": 18586133,
+   "drawCalls": 253,
+   "exposure": 0.972
+  },
+  "astrolabe-one-metre": {
+   "pose": [3.55, -8.45, 377.15, 322.6, -5.3],
+   "triangles": 18589191,
+   "drawCalls": 252,
+   "exposure": 0.975
+  },
+  "astrolabe-three-metres": {
+   "pose": [4.6, -8.45, 378.6, 323.5, -2.0],
+   "triangles": 19293258,
+   "drawCalls": 254,
+   "exposure": 0.976
+  },
+  "coral-acropora-cervicornis": {
+   "pose": [12.73, -9.38, 468.46, 0.0, -22.0],
+   "triangles": 25352955,
+   "drawCalls": 348,
+   "exposure": 1.033,
+   "beside": [12.73, -10.38, 466.71, 0.95]
+  },
+  "coral-barrel-sponge": {
+   "pose": [17.22, -14.82, 478.48, 180.0, -22.0],
+   "triangles": 23712973,
+   "drawCalls": 284,
+   "exposure": 1.11,
+   "beside": [17.22, -15.34, 479.4, 0.5]
+  },
+  "coral-diploria-labyrinthiformis": {
+   "pose": [12.24, -10.69, 466.74, 0.0, -22.0],
+   "triangles": 25815918,
+   "drawCalls": 372,
+   "exposure": 0.992,
+   "beside": [12.24, -11.25, 465.75, 0.53]
+  },
+  "coral-millepora-alcicornis": {
+   "pose": [11.43, -11.16, 467.16, 0.0, -22.0],
+   "triangles": 25937940,
+   "drawCalls": 372,
+   "exposure": 1.124,
+   "beside": [11.43, -12.26, 465.21, 1.05]
+  },
+  "coral-montipora-danae": {
+   "pose": [9.36, -13.52, 467.2, 240.0, -22.0],
+   "triangles": 24263537,
+   "drawCalls": 311,
+   "exposure": 1.035,
+   "beside": [8.43, -14.13, 467.74, 0.58]
+  },
+  "coral-pavona-cactus": {
+   "pose": [10.54, -10.45, 463.32, 330.0, -22.0],
+   "triangles": 26258102,
+   "drawCalls": 385,
+   "exposure": 1.068,
+   "beside": [10.02, -11.04, 462.42, 0.56]
+  },
+  "coral-pocillopora-danae": {
+   "pose": [9.65, -11.3, 464.26, 180.0, -22.0],
+   "triangles": 26247858,
+   "drawCalls": 352,
+   "exposure": 1.096,
+   "beside": [9.65, -11.85, 465.24, 0.53]
+  },
+  "coral-porites-evermanni": {
+   "pose": [9.13, -11.22, 466.13, 210.0, -22.0],
+   "triangles": 25026850,
+   "drawCalls": 335,
+   "exposure": 1.112,
+   "beside": [8.21, -12.25, 467.72, 0.99]
+  },
+  "coral-sea-fan": {
+   "pose": [10.82, -11.37, 465.28, 0.0, -22.0],
+   "triangles": 26226361,
+   "drawCalls": 383,
+   "exposure": 1.101,
+   "beside": [10.82, -12.21, 463.79, 0.8]
+  },
+  "coral-sea-whips": {
+   "pose": [11.13, -12.22, 466.1, 300.0, -22.0],
+   "triangles": 25333739,
+   "drawCalls": 352,
+   "exposure": 1.078,
+   "beside": [9.9, -13.02, 465.39, 0.77]
+  },
+  "coral-seriatopora-hystrix": {
+   "pose": [13.39, -9.76, 468.27, 180.0, -22.0],
+   "triangles": 24006158,
+   "drawCalls": 307,
+   "exposure": 0.968,
+   "beside": [13.39, -10.31, 469.25, 0.53]
+  },
+  "coral-tubipora-musica": {
+   "pose": [8.67, -11.12, 466.17, 330.0, -38.0],
+   "triangles": 24939420,
+   "drawCalls": 339,
+   "exposure": 1.112,
+   "beside": [8.21, -12.01, 465.37, 0.58]
+  },
+  "court-aslant": {
+   "pose": [9.5, -6.6, 384.6, 50.0, 8.0],
+   "triangles": 19378276,
+   "drawCalls": 236,
+   "exposure": 1.037
+  },
+  "court-broken-end": {
+   "pose": [10, -8.3, 376.5, 50.0, 0.0],
+   "triangles": 18504919,
+   "drawCalls": 237,
+   "exposure": 0.985
+  },
+  "court-dado-arm": {
+   "pose": [4.9, -9.15, 373.3, 0.0, 0.0],
+   "triangles": 19242329,
+   "drawCalls": 248,
+   "exposure": 0.952
+  },
+  "court-dado-close": {
+   "pose": [4.9, -9.15, 372.9, 0.0, 0.0],
+   "triangles": 19788789,
+   "drawCalls": 260,
+   "exposure": 0.953
+  },
+  "court-far-wall": {
+   "pose": [4.9, -8.5, 374.4, 0.0, 2.0],
+   "triangles": 19247731,
+   "drawCalls": 250,
+   "exposure": 0.978
+  },
+  "court-flank": {
+   "pose": [20, -8.6, 384, 325.0, -10.0],
+   "triangles": 20199859,
+   "drawCalls": 282,
+   "exposure": 0.967
+  },
+  "court-floor": {
+   "pose": [9.5, -8.4, 379.5, 330.0, -40.0],
+   "triangles": 19214722,
+   "drawCalls": 237,
+   "exposure": 0.983
+  },
+  "court-front": {
+   "pose": [7.9, -7, 390.5, 0.0, 5.0],
+   "triangles": 19600454,
+   "drawCalls": 257,
+   "exposure": 1.02
+  },
+  "court-inside": {
+   "pose": [7.9, -8.2, 375.4, 180.0, 4.0],
+   "triangles": 20264953,
+   "drawCalls": 303,
+   "exposure": 0.991
+  },
+  "court-shaft": {
+   "pose": [3.35, -8.6, 383.2, 20.0, 0.0],
+   "triangles": 19301388,
+   "drawCalls": 257,
+   "exposure": 0.967
+  },
+  "just-under-up": {
+   "pose": [0, -2.2, 40, 138.0, 62.0],
+   "triangles": 11567266,
+   "drawCalls": 119,
+   "exposure": 1.12
+  },
+  "slice-across": {
+   "pose": [-6, -5.5, 408, 35.0, -18.0],
+   "triangles": 22541198,
+   "drawCalls": 319,
+   "exposure": 0.999
+  },
+  "slice-arch": {
+   "pose": [1.4, -8.6, 451.5, 335.0, 0.0],
+   "triangles": 22306433,
+   "drawCalls": 311,
+   "exposure": 1.058
+  },
+  "slice-arrival": {
+   "pose": [10.5, -10.6, 466, 329.0, 2.0],
+   "triangles": 26012403,
+   "drawCalls": 374,
+   "exposure": 1.133
+  },
+  "slice-capital": {
+   "pose": [10.45, -7.05, 383.4, 36.0, -8.0],
+   "triangles": 19187220,
+   "drawCalls": 233,
+   "exposure": 1.025
+  },
+  "slice-channel": {
+   "pose": [40, -8.5, 296, 215.0, -2.0],
+   "triangles": 16067073,
+   "drawCalls": 252,
+   "exposure": 1.089
+  },
+  "slice-cornice": {
+   "pose": [6.9, -6.8, 376.3, 5.0, 26.0],
+   "triangles": 18143383,
+   "drawCalls": 228,
+   "exposure": 1.033
+  },
+  "slice-court": {
+   "pose": [10.4, -7.3, 389.4, 354.0, -2.0],
+   "triangles": 19438161,
+   "drawCalls": 257,
+   "exposure": 1.013
+  },
+  "slice-court-through": {
+   "pose": [7.9, -8.2, 375.4, 180.0, 4.0],
+   "triangles": 20396539,
+   "drawCalls": 319,
+   "exposure": 0.991
+  },
+  "slice-crest": {
+   "pose": [10, -5.2, 418, 180.0, -16.0],
+   "triangles": 21937250,
+   "drawCalls": 315,
+   "exposure": 0.899
+  },
+  "slice-dado": {
+   "pose": [4.9, -8.5, 374.4, 0.0, 2.0],
+   "triangles": 19037839,
+   "drawCalls": 245,
+   "exposure": 0.978
+  },
+  "slice-forereef": {
+   "pose": [20, -8, 462, 180.0, -12.0],
+   "triangles": 23493525,
+   "drawCalls": 308,
+   "exposure": 0.861
+  },
+  "slice-found": {
+   "pose": [-1, -9.2, 414, 15.0, 0.0],
+   "triangles": 22479036,
+   "drawCalls": 306,
+   "exposure": 0.968
+  },
+  "slice-front": {
+   "pose": [7, -9.3, 397, 5.0, -2.0],
+   "triangles": 20417861,
+   "drawCalls": 287,
+   "exposure": 0.963
+  },
+  "slice-gap": {
+   "pose": [3, -9.2, 405, 14.0, 0.0],
+   "triangles": 21408716,
+   "drawCalls": 301,
+   "exposure": 0.982
+  },
+  "slice-groove": {
+   "pose": [-2.6, -9.2, 424, 10.0, 0.0],
+   "triangles": 24129675,
+   "drawCalls": 338,
+   "exposure": 0.948
+  },
+  "slice-head": {
+   "pose": [6, -8.2, 268.5, 180.0, -22.0],
+   "triangles": 16240004,
+   "drawCalls": 293,
+   "exposure": 1.107
+  },
+  "slice-head-close": {
+   "pose": [6, -9, 271.6, 180.0, -28.0],
+   "triangles": 17072636,
+   "drawCalls": 320,
+   "exposure": 1.025
+  },
+  "slice-meadow": {
+   "pose": [-30, -9.5, 300, 200.0, -18.0],
+   "triangles": 16038627,
+   "drawCalls": 292,
+   "exposure": 0.974
+  },
+  "slice-up-sun": {
+   "pose": [7.9, -6.9, 389.9, 138.0, 45.0],
+   "triangles": 19498257,
+   "drawCalls": 240,
+   "exposure": 1.022
+  },
+  "slice-wall": {
+   "pose": [14, -29, 588, 345.0, 2.0],
+   "triangles": 15298394,
+   "drawCalls": 277,
+   "exposure": 1.497
+  },
+  "slice-way": {
+   "pose": [5.6, -9.3, 402.5, 8.0, -5.0],
+   "triangles": 21188954,
+   "drawCalls": 307,
+   "exposure": 0.99
+  },
+  "snell-window": {
+   "pose": [0, -7, 40, 138.0, 84.0],
+   "triangles": 12368673,
+   "drawCalls": 135,
+   "exposure": 1.172
+  },
+  "waterline-low": {
+   "pose": [0, 0.2, 40, 120.0, 2.0],
+   "triangles": 11672231,
+   "drawCalls": 137,
+   "exposure": 1.09
+  }
+ }
+}
