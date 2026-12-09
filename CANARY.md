@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Dervenakia (1822, the Greek destruction of Dramali Pasha's army), Brasov (1603, Mozes Szekely's defeat and death), Klis (1596, the fortress's recapture in the Long War) and Kwatarkwashi (1903, Sokoto's resistance to the British).
 - Four event pages: Shaiba (1915, the Ottoman assault near Basra), Oranik (1448, Skanderbeg's defeat in Macedonia), Samarra (1733, Nader Shah against Topal Osman) and Meskiana (698, the North African clash of Hassan's era).
 - Four event pages: Rhodes (1912, Italy's capture in the Tripolitanian war), the first siege of Coria (1138, Alfonso VII's failure against the Almoravids), Rafah (1917, the completion of the Sinai recapture) and the Mughal-Safavid war of 1637 over Kandahar.
 - Four event pages: Krithia Vineyard (1915, the Ottoman repulse at Gallipoli), Aga Cayiri (1488, the Ottomans and their Anatolian rivals), the 1906 Ottoman invasion of Persia and the Second Battle of Agordat (1893, the Italian victory in Eritrea).
