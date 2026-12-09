@@ -327,3 +327,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-62` (4 event pages).** Nigeria, Palestine, Gallipoli and Thessaly.
 - **9 Dec 2026, packet `deepseek-work-63` (4 event pages).** Greece, Palestine, Bosnia and Mallorca.
 - **9 Dec 2026, packet `deepseek-work-64` (4 event pages).** Greece, Anatolia, Borneo and Hungary.
+- **9 Dec 2026, packet `deepseek-work-65` (4 event pages).** Gallipoli, Anatolia, Azerbaijan and Eritrea.
