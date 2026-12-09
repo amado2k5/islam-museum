@@ -13,6 +13,7 @@ import { Fn, Loop, abs, clamp, dot, exp, float, getViewPosition, interleavedGrad
 import { bloom } from "three/addons/tsl/display/BloomNode.js";
 import type { Terrain } from "../data/terrain";
 import { Floor } from "./floor";
+import type { Quality } from "./quality";
 import { LAMP } from "./lamp";
 import type { Media } from "./media";
 import { Medium, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
@@ -22,35 +23,8 @@ import { Backdrop, SeaSurface } from "./surface";
 import type { F, V2, V3 } from "./tsl";
 import { CASCADE_TILE, type SeaState, crestLimit, makeSea, surfaceAt } from "./waves";
 
-export type Tier = "ultra" | "high" | "balanced" | "mobile";
-export interface Quality {
-  tier: Tier;
-  /** most backing-store pixels per CSS pixel */
-  pixelRatio: number;
-  samples: number;
-  rings: number;
-  spokes: number;
-  ripple: number;
-  caustic: number;
-  causticGrid: number;
-  /** steps of the march that draws the shafts of light; 0 for none */
-  shafts: number;
-  cloud: number;
-  bloom: boolean;
-  /** metres of floor drawn round the diver */
-  reach: number;
-  /** side of the sun's shadow map in texels; 0 for no shadows */
-  shadow: number;
-}
-export const QUALITY: Record<Tier, Quality> = {
-  ultra: { tier: "ultra", pixelRatio: 2, samples: 4, rings: 440, spokes: 540, ripple: 512, caustic: 1024, causticGrid: 640, shafts: 40, cloud: 4, bloom: true, reach: 520, shadow: 4096 },
-  high: { tier: "high", pixelRatio: 1.5, samples: 4, rings: 360, spokes: 448, ripple: 256, caustic: 1024, causticGrid: 448, shafts: 28, cloud: 3, bloom: true, reach: 420, shadow: 2048 },
-  balanced: { tier: "balanced", pixelRatio: 1.25, samples: 2, rings: 260, spokes: 320, ripple: 256, caustic: 512, causticGrid: 288, shafts: 18, cloud: 2, bloom: true, reach: 320, shadow: 1024 },
-  mobile: { tier: "mobile", pixelRatio: 1, samples: 0, rings: 170, spokes: 200, ripple: 128, caustic: 256, causticGrid: 160, shafts: 0, cloud: 0, bloom: false, reach: 240, shadow: 0 },
-};
-
-/** How many specks hang in the cube of water that goes with the diver. */
-const MOTES: Record<Tier, number> = { ultra: 14000, high: 9000, balanced: 5000, mobile: 2000 };
+// (the levels and what each draws: quality.ts)
+export { QUALITY, type Quality, type Tier } from "./quality";
 
 // (the same three rules, as the shaders read them)
 const falloffNode = (d: F): F => pow(float(LAMP.far ** 2 + LAMP.knee ** 2).div(d.mul(d).add(LAMP.knee ** 2)), LAMP.power) as unknown as F;
@@ -68,6 +42,8 @@ export interface StageOptions {
   media?: Media;
   /** false leaves the water empty of its specks (for telling what they add) */
   motes?: boolean;
+  /** true draws through the browser's older interface (WebGL 2) though WebGPU is there: for seeing what a browser without WebGPU is given */
+  webgl?: boolean;
 }
 export interface Pose {
   x: number;
@@ -150,9 +126,37 @@ export class Stage {
   private readonly crest: number;
   private width = 1;
   private height = 1;
+  private share = 1;
+  /** ms of this thread spent since last read: making floor, drawing the ripples and their light, and handing over the picture */
+  readonly parts = { floor: 0, light: 0, picture: 0 };
+  /** what the graphics chip was newly asked to build since this was last read: each thing and its material, and the ms the asking took */
+  private fresh: string[] = [];
+  private freshMs = 0;
 
   private constructor(readonly canvas: HTMLCanvasElement, private readonly terrain: Terrain, readonly options: StageOptions, renderer: THREE.WebGPURenderer) {
     this.renderer = renderer;
+    // A material is made ready for the graphics chip the first time a thing that wears it is drawn, and that can
+    // hold a frame up. Each such making is noted here, so that a long frame can name it (view/pace.ts).
+    const backend = renderer.backend as unknown as Record<string, unknown>;
+    for (const call of ["createProgram", "createRenderPipeline", "createTexture", "updateTexture", "generateMipmaps", "createAttribute", "createIndexAttribute", "createStorageAttribute", "updateAttribute", "createBindings", "createSampler"] as const) {
+      const original = backend[call] as ((...a: unknown[]) => unknown) | undefined;
+      if (typeof original !== "function") continue;
+      backend[call] = (...a: unknown[]): unknown => {
+        const t0 = performance.now();
+        try {
+          return original.apply(backend, a);
+        } finally {
+          const ms = performance.now() - t0;
+          this.freshMs += ms;
+          // (said by name only when it is new work of some size, or a material: the small calls of every frame are not)
+          if (this.fresh.length < 60 && (ms >= 1.5 || call === "createRenderPipeline")) {
+            const first = a[0] as { object?: { name?: string; type?: string }; material?: { name?: string; type?: string }; name?: string; image?: { width?: number; height?: number }; array?: { byteLength?: number } } | undefined;
+            const what = call === "createRenderPipeline" ? `${first?.object?.name || first?.object?.type || "?"} in ${first?.material?.name || first?.material?.type || "?"}` : first?.array?.byteLength ? `${(first.array.byteLength / 1048576).toFixed(1)} MB` : first?.image?.width ? `${first.name || "picture"} ${first.image.width}x${first.image.height ?? "?"}` : first?.name || "";
+            this.fresh.push(`${call} ${what} ${ms.toFixed(1)} ms`);
+          }
+        }
+      };
+    }
     const q = (this.quality = options.quality);
     const m = this.medium;
     this.sea = makeSea(options.seed, options.comfort ? 0.55 : 1);
@@ -168,8 +172,8 @@ export class Stage {
     this.floor = new Floor(terrain, q.reach, options.media);
     this.scene.add(this.backdrop.mesh, this.surface.mesh, this.floor.group);
     // what hangs in the water (not in the comfort setting: it is a field of small moving things)
-    if (options.motes !== false && !options.comfort) {
-      this.motes = new Motes(m, this.caustics.texture, q.caustic, MOTES[q.tier]);
+    if (options.motes !== false && !options.comfort && q.motes > 0) {
+      this.motes = new Motes(m, this.caustics.texture, q.caustic, q.motes);
       this.scene.add(this.motes.mesh);
     }
 
@@ -235,7 +239,7 @@ export class Stage {
   }
 
   static async create(canvas: HTMLCanvasElement, terrain: Terrain, options: StageOptions): Promise<Stage> {
-    const renderer = new THREE.WebGPURenderer({ canvas, antialias: false, powerPreference: "high-performance", forceWebGL: false });
+    const renderer = new THREE.WebGPURenderer({ canvas, antialias: false, powerPreference: "high-performance", forceWebGL: options.webgl === true });
     await renderer.init();
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1;
@@ -410,10 +414,22 @@ export class Stage {
     return pipeline;
   }
 
+  /** Draw a share of the level's pixels (1: all of them). Changed while the diver swims, by hand or by the governor (view/govern.ts). */
+  setScale(share: number): void {
+    const s = Math.min(1, Math.max(0.25, share));
+    if (s === this.share) return;
+    this.share = s;
+    this.resize();
+  }
+  get scale(): number {
+    return this.share;
+  }
+
   resize(): void {
     const w = Math.max(1, this.canvas.clientWidth);
     const h = Math.max(1, this.canvas.clientHeight);
-    const ratio = Math.min(globalThis.devicePixelRatio || 1, this.quality.pixelRatio);
+    // (the level's own pixels, and the share of them that is drawn: the page's words and buttons are not drawn here and stay sharp)
+    const ratio = Math.min(globalThis.devicePixelRatio || 1, this.quality.pixelRatio) * this.share;
     this.width = w;
     this.height = h;
     this.renderer.setPixelRatio(ratio);
@@ -616,13 +632,46 @@ export class Stage {
 
     this.surface.follow(cam);
     this.backdrop.follow(cam);
+    let t0 = performance.now();
     this.floor.update(cam.position.x, cam.position.z);
+    this.parts.floor += performance.now() - t0;
 
+    t0 = performance.now();
     this.ripples[0].render(this.renderer);
     this.ripples[1].render(this.renderer);
     if (depth < 110) this.caustics.render(this.renderer);
+    this.parts.light += performance.now() - t0;
     this.renderer.setRenderTarget(null);
+    t0 = performance.now();
     this.pipeline.render();
+    this.parts.picture += performance.now() - t0;
+  }
+
+  /**
+   * Draw one picture with nothing left out for being out of view, so that every material in the sea, its
+   * photographs and its shapes are made ready for the graphics chip now, while the page is still starting, and not
+   * the first time the diver turns toward them. (Measured on 9 December 2026: the court first coming into view cost
+   * seven frames of 50 to 190 ms, its pictures and buffers being handed over as they were first drawn.)
+   */
+  warm(): void {
+    const left: THREE.Object3D[] = [];
+    this.scene.traverse((o) => {
+      if ((o as THREE.Mesh).isMesh && o.frustumCulled) {
+        o.frustumCulled = false;
+        left.push(o);
+      }
+    });
+    this.render(0);
+    for (const o of left) o.frustumCulled = true;
+    this.takeFresh();
+  }
+
+  /** What was newly made ready for the graphics chip since this was last asked, and the ms the asking took. */
+  takeFresh(): { things: string[]; ms: number } {
+    const out = { things: this.fresh, ms: this.freshMs };
+    this.fresh = [];
+    this.freshMs = 0;
+    return out;
   }
 
   /** Jump the eye's adaptation to where it would settle: for a still picture taken at once. */
@@ -635,13 +684,46 @@ export class Stage {
   }
   /** Build every floor square in reach now (a still picture cannot wait for them to arrive one a frame). */
   fillFloor(): void {
-    for (let i = 0; i < 400 && this.floor.update(this.camera.position.x, this.camera.position.z); i++);
-    this.floor.update(this.camera.position.x, this.camera.position.z);
+    for (let i = 0; i < 400 && this.floor.update(this.camera.position.x, this.camera.position.z, true); i++);
+    this.floor.update(this.camera.position.x, this.camera.position.z, true);
   }
 
   info(): Record<string, unknown> {
     const r = this.renderer.info;
-    return { backend: this.backend, tier: this.quality.tier, size: [this.width, this.height], pixelRatio: this.renderer.getPixelRatio(), drawCalls: r.render.drawCalls, triangles: r.render.triangles, exposure: Number(this.exposureNow.toFixed(3)), crest: Number(this.crest.toFixed(3)), waves: this.sea.waves.length };
+    return { seabed: this.floor.info(), backend: this.backend, tier: this.quality.tier, size: [this.width, this.height], pixelRatio: this.renderer.getPixelRatio(), drawCalls: r.render.drawCalls, triangles: r.render.triangles, exposure: Number(this.exposureNow.toFixed(3)), crest: Number(this.crest.toFixed(3)), waves: this.sea.waves.length };
+  }
+
+  /**
+   * What is in the sea to be drawn, counted by what it is: triangles (a shape drawn many times counted as many
+   * times), how many of them belong to things that also throw a shadow (and so are drawn a second time into the
+   * sun's shadow), and draw calls. Counted from the scene itself, whether or not a thing is in view: it is what the
+   * graphics chip is given before it throws away what the camera does not see. (E02 of the review of 9 December 2026.)
+   */
+  census(): Record<string, { triangles: number; shadowed: number; draws: number }> {
+    const out: Record<string, { triangles: number; shadowed: number; draws: number }> = {};
+    const walk = (o: THREE.Object3D, layer: string): void => {
+      if (!o.visible) return;
+      const mesh = o as THREE.Mesh & { isMesh?: boolean; isInstancedMesh?: boolean; count?: number };
+      if (mesh.isMesh && mesh.geometry) {
+        // a thing is named by the layer it belongs to; the reef's rock and coral also by their fineness (0 the finest)
+        const scan = /^(rock|coral|grass)\b.*#(\d)$/.exec(o.name);
+        const crust = /^crust:(fine|coarse)/.exec(o.name);
+        const label = scan ? `${layer}: ${scan[1]}, fineness ${scan[2]}` : crust ? `${layer}: crust, ${crust[1]}` : layer;
+        const g = mesh.geometry;
+        const each = (g.index ? g.index.count : (g.getAttribute("position")?.count ?? 0)) / 3;
+        const times = mesh.isInstancedMesh ? (mesh.count ?? 0) : 1;
+        const t = Math.round(each * times);
+        if (t > 0) {
+          const row = (out[label] ??= { triangles: 0, shadowed: 0, draws: 0 });
+          row.triangles += t;
+          if (mesh.castShadow) row.shadowed += t;
+          row.draws++;
+        }
+      }
+      for (const c of o.children) walk(c, layer);
+    };
+    for (const c of this.scene.children) walk(c, c.name || c.type);
+    return out;
   }
 
   dispose(): void {
