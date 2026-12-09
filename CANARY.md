@@ -34,6 +34,7 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four final event pages: Niš (1689, the Imperial capture), Batočina (1689, the Austrian victory in the Great Turkish War), Es Sinn (1915, the Ottoman victory in Mesopotamia) and the defence of Jujar (1920, from the Iraqi revolt against the British occupation).
 - Four event pages: Tabarka (700, the Maghreb conquest), Laodicea (1147, the Seljuk defeat of the Second Crusade's German army), Qurna (1914, the British capture of the Tigris-Euphrates junction) and Saint Gotthard (1664, the Ottoman defeat by the Imperial coalition).
 - Four event pages: the fall of Baghdad (1917), the battle of Sharon (1918, part of Allenby's offensive), Ghazni (1151, Ala al-Din Husayn's capture and seven-day burning) and Erzincan (1507, Ismail's clash with the Ottomans).
 - Four event pages: the Battle of the River (633, Khalid's victory at the start of the Iraq conquest), Heliopolis (640, Amr ibn al-As opening the road into Egypt), Hermannstadt (1442, Hunyadi in Transylvania) and Megiddo (1918, Allenby's decisive victory).
