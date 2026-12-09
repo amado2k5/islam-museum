@@ -336,3 +336,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-71` (4 event pages).** Anatolia, Georgia, Morocco and the Maghreb.
 - **9 Dec 2026, packet `deepseek-work-72` (4 event pages).** Antioch, Murcia, Mount Lebanon and Macedonia.
 - **9 Dec 2026, packet `deepseek-work-73` (4 event pages).** Slavonia, Aragon, Iraq and Syria.
+- **9 Dec 2026, packet `deepseek-work-74` (4 event pages).** The final train of this 120-round budget.

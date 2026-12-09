@@ -9,7 +9,7 @@
 // of the water on the lens when the camera sits in the surface, and a last pinch of noise so that the long smooth
 // gradients of open water do not band.
 import * as THREE from "three/webgpu";
-import { Fn, Loop, abs, clamp, dot, exp, float, getViewPosition, interleavedGradientNoise, length, log, max, min, mix, normalize, output, pass, positionView, positionWorld, pow, renderOutput, rtt, screenCoordinate, screenUV, select, smoothstep, texture, uniform, vec2, vec3, vec4 } from "three/tsl";
+import { Fn, Loop, abs, clamp, dot, exp, float, getViewPosition, interleavedGradientNoise, length, log, max, min, mix, normalWorld, normalize, output, pass, positionView, positionWorld, pow, renderOutput, rtt, screenCoordinate, screenUV, select, smoothstep, texture, uniform, vec2, vec3, vec4 } from "three/tsl";
 import { bloom } from "three/addons/tsl/display/BloomNode.js";
 import type { Terrain } from "../data/terrain";
 import { Floor } from "./floor";
@@ -17,7 +17,7 @@ import { LAMP } from "./lamp";
 import type { Media } from "./media";
 import { Medium, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
 import { Motes } from "./motes";
-import { Caustics, RippleCascade, causticColour, causticLight } from "./sea";
+import { Caustics, RippleCascade, causticColour, causticLight, shaftGather } from "./sea";
 import { Backdrop, SeaSurface } from "./surface";
 import type { F, V2, V3 } from "./tsl";
 import { CASCADE_TILE, type SeaState, crestLimit, makeSea, surfaceAt } from "./waves";
@@ -179,7 +179,9 @@ export class Stage {
     const sunPath = depth.div(m.sunWater.y);
     // (the pattern is softened by the size of a pixel where it falls, so far ground does not sparkle)
     const pixelHere: F = positionWorld.sub(m.eye).length().mul(this.pixel).mul(2.2);
-    const sunHere: V3 = m.sunColor.mul(0.96).mul(exp(m.kd.mul(sunPath).negate())).mul(causticColour(m, this.caustics.texture, q.caustic, positionWorld, depth, pixelHere));
+    // (and it is told how the lit face lies to the sun's ray: along a face that lies nearly along it the pattern is drawn out into streaks)
+    const facing = abs(dot(normalWorld, m.sunWater)) as unknown as F;
+    const sunHere: V3 = m.sunColor.mul(0.96).mul(exp(m.kd.mul(sunPath).negate())).mul(causticColour(m, this.caustics.texture, q.caustic, positionWorld, depth, pixelHere, facing));
     (this.sun as unknown as { colorNode: V3 }).colorNode = sunHere;
     this.sun.target.position.set(0, 0, 0);
     if (q.shadow > 0) {
@@ -349,7 +351,8 @@ export class Stage {
           const t = start.add(stepLen.mul(float(i).add(jitter)));
           const at = cameraPosition.add(dir.mul(t));
           const d = max(level.sub(at.y), 0);
-          const focused = causticLight(m, caustic, q.caustic, at, d, t.mul(0.012).add(0.1)).sub(1);
+          // (a shaft stands where the longer waves gather the light, and is all but gone where they spread it)
+          const focused = causticLight(m, caustic, q.caustic, at, d, t.mul(0.012).add(0.1)).sub(1).mul(shaftGather(m, at, d));
           const sunAt = exp(m.kd.mul(d.div(m.sunWater.y)).negate());
           sum.addAssign(sunAt.mul(exp(m.c.mul(t.sub(start)).negate())).mul(focused));
         });
@@ -497,8 +500,9 @@ export class Stage {
     // metal or glaze answer.
     const depth = -this.camera.position.y;
     const lost = Math.min(1, Math.max(0, (depth - 13) / 11));
-    const under = Math.min(1, Math.max(0, (depth - 1.5) / 3));
-    const need = Math.max(dark * dark * (3 - 2 * dark) * LAMP.night, lost * lost * (3 - 2 * lost) * LAMP.deep, under * LAMP.fill);
+    // (by day in the shallows the lamp is off: a fill for what is in shade was tried, and at arm's length it showed
+    // as a glint on glazed tile in full sun)
+    const need = Math.max(dark * dark * (3 - 2 * dark) * LAMP.night, lost * lost * (3 - 2 * lost) * LAMP.deep);
     const level = this.lampOn && this.held === null ? need : 0;
     this.lampLevel.value = level;
     // (the strength is how the eye sees it: the exposure is taken out of the light itself)

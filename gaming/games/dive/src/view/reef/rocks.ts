@@ -247,6 +247,11 @@ export interface RockContext {
    * have grown up beside a ruin. Each is built as a patch reef is, by the same rule.
    */
   bommies?: readonly { x: number; z: number; r: number; h: number }[];
+  /**
+   * Rock that has grown against a ruin: each stands where it is told to, the clearing notwithstanding, as wide as
+   * it is told and with its top at the height it is told (a height in the world).
+   */
+  against?: readonly { x: number; z: number; wide: number; top: number; yaw: number }[];
 }
 
 const UP = new THREE.Vector3(0, 1, 0);
@@ -351,6 +356,13 @@ export function rocksOfCell(ctx: RockContext, cx: number, cz: number): RockPlaci
   const put = (model: number, x: number, z: number, how: How) => {
     if (!ctx.keepClear(x, z, how.wide * 0.5)) out.push(rock(ctx, model, x, z, how));
   };
+
+  // ---- rock told to stand against a ruin: one head each, three tenths of it in the ground
+  for (const a of (ctx.against ?? []).filter((m) => m.x >= x0 && m.x < x0 + ROCK_CELL && m.z >= z0 && m.z < z0 + ROCK_CELL)) {
+    const rnd = seeded(mixKey(Math.round(a.x * 10), Math.round(a.z * 10), ctx.seed + 5));
+    const high = Math.max(0.5, (a.top - ctx.terrain.height(a.x, a.z)) / 0.7);
+    out.push(rock(ctx, pick(crags, rnd()), a.x, a.z, { wide: a.wide, tall: 3, cap: high, sunk: 0.3, yaw: a.yaw, lean: 0, cover: 1, tint: rnd() }));
+  }
 
   // ---- patch reefs: a crown of broken rock, buttresses leaning on it, boulders and loose stones round its foot
   const told = (ctx.bommies ?? []).filter((m) => m.x >= x0 && m.x < x0 + ROCK_CELL && m.z >= z0 && m.z < z0 + ROCK_CELL);

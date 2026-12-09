@@ -12,6 +12,8 @@ import { Store } from "./data/store";
 import { Terrain } from "./data/terrain";
 import { ECOS, LANGS, type Chunk, type Lang, type WorldIndex, type WorldManifest } from "./data/types";
 import { Diver, touches, type Kick, type Solid, type Waters } from "./ui/diver";
+import { Help } from "./ui/help";
+import { does, kickOf } from "./ui/keys";
 import { Plaques, type Strings } from "./ui/plaques";
 import { Sound } from "./ui/sound";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
@@ -86,7 +88,7 @@ async function start(): Promise<void> {
   // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
   const courtAt = query.get("court") !== "off" ? world.signatures.find((s) => s.key === "rosette-reef") : undefined;
   const reef = await Reef.create(terrain, world.seed, media, stage.medium, {
-    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, arch: query.get("arch") !== "off" ? { x: ARCH.x, z: ARCH.z } : undefined, crust: query.get("crust") === "off" ? false : undefined,
+    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, against: courtAt ? Court.against(terrain, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed) : undefined, arch: query.get("arch") !== "off" ? { x: ARCH.x, z: ARCH.z } : undefined, crust: query.get("crust") === "off" ? false : undefined,
     rockReach: Math.min(130, stage.quality.reach * 0.4),
     lifeReach: quality.tier === "ultra" || quality.tier === "high" ? 70 : 45,
     clearings: world.signatures.filter((s) => s.e === "reef").map((s) => ({ x: s.p[0], z: s.p[2], r: 12.5 })),
@@ -131,9 +133,22 @@ async function start(): Promise<void> {
       if (on) sound.setHeads(reef.info().heads as [number, number, number, number][]);
     });
   };
-  soundButton.addEventListener("click", toggleSound);
-  bar.append(chip, soundButton);
-  hud.append(bar);
+  // (a press with the pointer gives the keyboard back to the sea: Space is the diver's, not the button's)
+  soundButton.addEventListener("click", (e) => {
+    toggleSound();
+    if (e.detail > 0) canvas.focus({ preventScroll: true });
+  });
+  // the card of controls and the "?" that brings it back (ui/help.ts). It opens by itself as the sea first shows
+  // and closes after a few seconds: not in a photograph (time frozen with ?t=) and not with ?help=off; ?help=open
+  // keeps it open, for a picture of it
+  const help = new Help(t, lang, live, canvas);
+  const greets = withHud && !query.has("t") && query.get("help") !== "off" && query.get("help") !== "open";
+  if (query.get("help") === "open") help.show();
+  bar.append(chip, soundButton, help.button);
+  const top = document.createElement("div");
+  top.className = "hud-top";
+  top.append(bar, help.card);
+  hud.append(top);
   // the animals: they are told where the rock is, and which rocks are homes (?life=off leaves the sea empty of them)
   const life = query.get("life") === "off" ? undefined : await Life.create({
     terrain,
@@ -180,12 +195,17 @@ async function start(): Promise<void> {
   let last = performance.now();
   const keys = new Set<string>();
   addEventListener("keydown", (e: KeyboardEvent) => {
-    keys.add(e.code);
+    // (on a button or a link, Space and Enter press it: they are not the diver's there)
+    const pressing = (e.code === "Space" || e.code === "Enter") && e.target instanceof Element && e.target.closest("button, a") !== null;
+    if (!pressing) keys.add(e.code);
     // (only from the sea itself: in the card, Enter is the card's own)
     if (e.target === canvas || e.target === document.body) {
-      if (e.code === "Enter" || e.code === "KeyF") plaques?.toggle();
-      if (e.code === "KeyM") toggleSound();
+      if (does("card", e.code, e.key)) plaques?.toggle();
+      if (does("sound", e.code, e.key)) toggleSound();
     }
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (does("help", e.code, e.key) || e.key === "?" || e.key === "؟") help.toggle();
+    else if (e.code === "Escape" && help.open) help.close();
   });
   addEventListener("keyup", (e: KeyboardEvent) => keys.delete(e.code));
   // (a key held when the window loses the keyboard is never seen to rise)
@@ -218,12 +238,8 @@ async function start(): Promise<void> {
     reef.solids(pose.x, pose.y, pose.z, reach, close);
     diver.step(pose, kick, dt, waters);
   };
-  const step = (dt: number) => {
-    const f = (keys.has("KeyW") || keys.has("ArrowUp") ? 1 : 0) - (keys.has("KeyS") || keys.has("ArrowDown") ? 1 : 0);
-    const s = (keys.has("KeyD") || keys.has("ArrowRight") ? 1 : 0) - (keys.has("KeyA") || keys.has("ArrowLeft") ? 1 : 0);
-    const u = (keys.has("Space") || keys.has("KeyE") ? 1 : 0) - (keys.has("KeyC") || keys.has("KeyQ") ? 1 : 0);
-    move({ f, s, u, fast: keys.has("ShiftLeft") || keys.has("ShiftRight") }, dt);
-  };
+  // (which key does what is one table, ui/keys.ts: the card of controls is written from the same one)
+  const step = (dt: number) => move(kickOf(keys), dt);
   const frame = (now: number) => {
     const dt = Math.min(0.1, (now - last) / 1000);
     last = now;
@@ -342,7 +358,7 @@ async function start(): Promise<void> {
       }
       return null;
     },
-    info: () => ({ ...stage.info(), lang, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
+    info: () => ({ ...stage.info(), lang, help: help.open, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   stage.renderer.setAnimationLoop((now: number) => {
     frame(now);
@@ -350,6 +366,7 @@ async function start(): Promise<void> {
       window.__DV__!.ready = true;
       boot.classList.add("leaving");
       setTimeout(() => (boot.hidden = true), 950);
+      if (greets) help.greet();
     }
   });
 }
