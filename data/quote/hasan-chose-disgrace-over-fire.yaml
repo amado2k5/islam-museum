@@ -1,0 +1,74 @@
+id: quote/hasan-chose-disgrace-over-fire
+class: quote
+label:
+  ar: "إني اخترت العار على النار"
+  en: "I chose disgrace over the Fire"
+  ur: "میں نے آگ پر رسوائی کو چنا"
+  fr: "J'ai choisi le déshonneur plutôt que le Feu"
+  es: "Elegí la ignominia antes que el Fuego"
+  tr: "Ben ateşe karşılık zilleti seçtim"
+  id: "Aku memilih kehinaan daripada api neraka"
+summary:
+  ar: "أجاب بها الحسن من عاب عليه أنه ترك الإمارة وسلمها لرجل من الطلقاء ودخل المدينة."
+  en: "Hasan answered with this when he was reproached for abandoning his rule, handing it to a man of the released ones, and entering Medina."
+  ur: "حسن نے اس کا جواب اس شخص کو دیا جس نے اسے حکمرانی چھوڑ کر طلقاء میں سے ایک شخص کو سونپنے اور مدینہ آنے پر ملامت کیا۔"
+  fr: "Al-Hasan répondit ainsi à qui lui reprochait d'avoir abandonné son commandement, de l'avoir remis à un homme des affranchis et d'être entré à Médine."
+  es: "Al-Hasan respondió así a quien le reprochaba haber abandonado su mando, haberlo entregado a un hombre de los liberados y haber entrado en Medina."
+  tr: "Hasan, hâkimiyeti bırakıp tulekâdan bir adama teslim ettiği ve Medine'ye girdiği için kınayan kişiye böyle cevap verdi."
+  id: "Al-Hasan menjawab demikian kepada orang yang mencelanya karena meninggalkan kekuasaannya, menyerahkannya kepada orang dari kaum yang dibebaskan, dan masuk ke Madinah."
+text:
+  original:
+    lang: ar
+    text: "إني اخترت العار على النار"
+  translations:
+    en:
+      text: "I chose disgrace over the Fire"
+      license: AI-GENERATED
+    ur:
+      text: "میں نے آگ پر رسوائی کو چنا"
+      license: AI-GENERATED
+    fr:
+      text: "J'ai choisi le déshonneur plutôt que le Feu"
+      license: AI-GENERATED
+    es:
+      text: "Elegí la ignominia antes que el Fuego"
+      license: AI-GENERATED
+    tr:
+      text: "Ben ateşe karşılık zilleti seçtim"
+      license: AI-GENERATED
+    id:
+      text: "Aku memilih kehinaan daripada api neraka"
+      license: AI-GENERATED
+attributions:
+- entity: person/hasan-ibn-ali
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  occasion:
+    ar: "قيل له: تركت إمارتك وسلمتها إلى رجل من الطلقاء وقدمت المدينة؟ فأجاب بها"
+    en: "He was told: you left your rule, handed it to one of the released ones and entered Medina — and he answered"
+    ur: "اس سے کہا گیا: تم نے اپنی امارت چھوڑ کر طلقاء میں سے ایک شخص کو سونپ دی اور مدینہ آ گئے؟ اس نے یہ جواب دیا"
+    fr: "On lui dit : tu as quitté ton commandement, l'as remis à un affranchi et es entré à Médine — et il répondit"
+    es: "Le dijeron: dejaste tu mando, se lo entregaste a un liberado y entraste en Medina — y él respondió"
+    tr: "Kendisine: hâkimiyetini bırakıp tulekâdan birine teslim ettin ve Medine'ye geldin, denildi; o da böyle cevap verdi"
+    id: "Dikatakan kepadanya: engkau meninggalkan kekuasaanmu, menyerahkannya kepada orang yang dibebaskan dan masuk Madinah — ia pun menjawab"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "al-Tabaqat al-Kubra, vol. 6, printed p. 384, hadith 7375 (OpenITI PageV markers; Khanji 2001 ed.)"
+  form: verbatim
+  excerpt: "قيل للحسن بن علي: تركت إمارتك, وسلمتها إلى رجل من الطلقاء, وقدمت المدينة؟! فقال: إني اخترت العار على النار"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 6, printed p. 384, hadith 7375, local OpenITI harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-hasan-ibn-ali-2026-12-08
+status:
+  review: draft
