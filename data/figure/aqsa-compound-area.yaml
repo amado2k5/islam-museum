@@ -1,0 +1,54 @@
+id: figure/aqsa-compound-area
+class: figure
+label:
+  ar: مساحة الحرم القدسي
+  en: The area of the al-Aqsa compound
+  ur: حرمِ اقصیٰ کا رقبہ
+  fr: La superficie du Haram al-Sharif
+  es: La superficie del Haram al-Sharif
+  tr: Mescid-i Aksa yerleşkesinin alanı
+  id: Luas kompleks al-Aqsa
+summary:
+  ar: مئة وأربعة وأربعون دونمًا — أي مئة وأربعة وأربعين ألف متر مربع — مساحة المسجد الأقصى ⁦/ الحرم الشريف⁩ بكل ما فيه من مصليات وأبنية وأسوار وساحات فوق الأرض وتحتها، كما يحددها الوقف الإسلامي بالقدس على صفحة الصندوق الهاشمي لإعمار الأقصى.
+  en: One hundred and forty-four dunams — one hundred and forty-four thousand square metres — is the area of the al-Aqsa Mosque / al-Haram al-Sharif with all its prayer halls, buildings, walls and courtyards above and below ground, as delimited by the Jerusalem Islamic Waqf on the Hashemite Fund's About Al-Aqsa page.
+  ur: ایک سو چوالیس دونم — یعنی ایک لاکھ چوالیس ہزار مربع میٹر — مسجدِ اقصیٰ ⁦/ حرم شریف⁩ کا رقبہ ہے، اپنی تمام مصلیٰ خانوں، عمارتوں، دیواروں اور صحنوں سمیت زمین کے اوپر اور نیچے، جیسا کہ قدس کے اسلامی وقف متعین کرتا ہے، ہاشمی فنڈ کے صفحۂ About Al-Aqsa پر۔
+  fr: Cent quarante-quatre dounams — cent quarante-quatre mille mètres carrés — la superficie du Haram al-Sharif / Mosquée al-Aqsa avec tous ses lieux de prière, bâtiments, murs et cours en surface et en sous-sol, telle que le Waqf islamique de Jérusalem la délimite sur la page About Al-Aqsa du Fonds hachémite.
+  es: Ciento cuarenta y cuatro dunams — ciento cuarenta y cuatro mil metros cuadrados — es la superficie del Haram al-Sharif / Mezquita de al-Aqsa con todas sus salas de oración, edificios, muros y patios sobre y bajo tierra, según la delimitación del Waqf islámico de Jerusalén en la página About Al-Aqsa del Fondo Hachemí.
+  tr: Yüz kırk dört dönüm — yüz kırk dört bin metrekare — Mescid-i Aksa / Harem-i Şerif'in bütün mescitleri, binaları, duvarları ve avlularıyla yer altı ve yer üstündeki alanıdır; Kudüs İslam Vakfı'nın sınırlamasıyla, Haşimi Fon'un About Al-Aqsa sayfasında.
+  id: Seratus empat puluh empat dunam — seratus empat puluh empat ribu meter persegi — adalah keluasan Masjid al-Aqsa / al-Haram al-Sharif dengan semua dewan solat, bangunan, tembok dan perkarangan di atas dan di bawah tanah, sebagaimana ditentukan Waqf Islam Baitulmaqdis pada halaman About Al-Aqsa Dana Hasyimi.
+unit:
+  ar: متر مربع
+  en: square metres
+  ur: مربع میٹر
+  fr: mètres carrés
+  es: metros cuadrados
+  tr: metrekare
+  id: meter persegi
+nature: exact
+counted:
+  label:
+    ar: مساحة الحرم الشريف الكلية
+    en: the compound's total area
+    ur: حرم کا کل رقبہ
+    fr: la superficie totale du complexe
+    es: la superficie total del complejo
+    tr: yerleşkenin toplam alanı
+    id: jumlah keluasan kompleks
+  about:
+  - building/al-haram-al-sharif
+  - place/jerusalem
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/haramalaqsa-about
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 144000

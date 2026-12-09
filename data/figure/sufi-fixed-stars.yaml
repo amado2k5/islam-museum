@@ -1,0 +1,72 @@
+id: figure/sufi-fixed-stars
+class: figure
+label:
+  ar: نجوم كتاب الصوفي
+  en: The stars of al-Sufi's book
+  ur: صوفی کی کتاب کے ستارے
+  fr: Les étoiles du livre d'al-Sufi
+  es: Las estrellas del libro de al-Sufi
+  tr: Sûfî'nin kitabının yıldızları
+  id: Bintang-bintang kitab al-Sufi
+summary:
+  ar: ألف وثمانية عشر نجمًا في كتاب «صور الكواكب الثابتة» لعبد الرحمن الصوفي ⁦(٩٦٤م)⁩ على العدّ المشهور — في ثمانٍ وأربعين مجموعة نجمية على نمط بطليموس ⁦(كتالوجه ١٬٠٢٢)⁩ — وفيه أول ذكر معروف لمجرة المرأة المسلسلة.
+  en: One thousand and eighteen stars are in Abd al-Rahman al-Sufi's Book of the Images of the Fixed Stars (964 CE) on the commonly published count — in forty-eight constellations on Ptolemy's pattern (whose catalogue held 1,022) — and in it the first known record of the Andromeda galaxy.
+  ur: ایک ہزار اٹھارہ ستارے عبدالرحمٰن صوفی کی کتاب «صور الکواکب الثابتہ» ⁦(٩٦٤ء)⁩ میں ہیں، عام شائع شدہ گنتی پر — بطلمیوس کے نقشے پر اڑتالیس تاریک خانوں میں ⁦(اس کی فہرست میں ١٬٠٢٢ تھے)⁩ — اس میں کہکشاں اینڈرومیڈا کا پہلا معلوم ذکر ہے۔
+  fr: Mille dix-huit étoiles figurent dans le Livre des figures des étoiles fixes d'Abd al-Rahman al-Sufi (964) selon le dénombrement communément publié — en quarante-huit constellations sur le modèle de Ptolémée (dont le catalogue en tenait 1 022) — et on y lit la première mention connue de la galaxie d'Andromède.
+  es: Mil dieciocho estrellas figuran en el Libro de las imágenes de las estrellas fijas de Abd al-Rahman al-Sufi (964) según el recuento comúnmente publicado — en cuarenta y ocho constelaciones sobre el modelo de Ptolomeo (cuyo catálogo tenía 1 022) — y en él se lee la primera mención conocida de la galaxia de Andrómeda.
+  tr: Abdürrahman es-Sûfî'nin Sabit Yıldızlar Suretleri Kitabı'nda (964) yaygın yayımlanan sayıma göre bin on sekiz yıldız vardır — Batlamyus örneğinde kırk sekiz takımyıldızda (onun kataloğu 1.022 idi) — ve kitapta Andromeda gökadasının bilinen ilk kaydı bulunur.
+  id: Seribu lapan belas bintang terdapat dalam Kitab Gambar Bintang-Bintang Tetap karya Abd al-Rahman al-Sufi (964) mengikut bancian yang lazim diterbitkan — dalam empat puluh lapan buruj mengikut pola Ptolemy (katalog beliau 1.022) — dan di dalamnya tercatat sebutan pertama galaksi Andromeda.
+unit:
+  ar: نجم
+  en: stars
+  ur: ستارے
+  fr: étoiles
+  es: estrellas
+  tr: yıldız
+  id: bintang
+nature: enumeration
+counted:
+  label:
+    ar: نجوم كتالوج الصوفي
+    en: the stars of al-Sufi's catalogue
+    ur: صوفی کی فہرست کے ستارے
+    fr: les étoiles du catalogue d'al-Sufi
+    es: las estrellas del catálogo de al-Sufi
+    tr: Sûfî'nin kataloğundaki yıldızlar
+    id: bintang dalam katalog al-Sufi
+  about:
+  - person/abd-al-rahman-al-sufi
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/enciklopedija-hr-al-sufi
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: 0964
+    hijri: '0353'
+    calendar: julian
+    precision: year
+    status: documented
+value: 1018
+variants:
+- value: 1022
+  note:
+    ar: كتالوج بطليموس الذي راجعه الصوفي
+    en: Ptolemy's catalogue which al-Sufi revised
+    ur: بطلمیوس کی فہرست جس کی صوفی نے نظرثانی کی
+    fr: le catalogue de Ptolémée qu'al-Sufi a révisé
+    es: el catálogo de Ptolomeo que al-Sufi revisó
+    tr: Sûfî'nin gözden geçirdiği Batlamyus kataloğu
+    id: katalog Ptolemy yang disemak al-Sufi
+  sources:
+  - source/qdl-sufi-ptolemy-catalogue
