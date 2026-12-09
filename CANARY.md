@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Azaz (1125, Baldwin II and Bursuqi's Seljuks), Bacente (1542, the Adal Sultanate and Portugal), Bagdoura (741, Kulthum ibn Iyad's Syrian army and the Berbers) and Baku (1918, the Ottoman-Azeri forces and the Baku Soviet and Armenian forces).
 - Four event pages from the records' own sides and dates: Araviana (1359, Aragon and Castile), Ardahan (1914, the Russian and Ottoman armies), Antipaxos (1537, Suleiman's forces and the island's garrison) and Badajoz (1134, the Almoravids and Castile).
 - Four event pages from the records' own sides and dates: Antioch on the Meander (1211, Kaykhusraw's Rum Seljuks and Nicaea), Ancyra (825, the Abbasid army and the Ankara garrison), Anandpur (1700, Mustafa II's forces and the Anandpur garrison) and Andros (1825, Mahmud II's forces and the Andros garrison).
 - Four event pages from the records' own sides and dates: Anusan (795, the Abbasid and Byzantine armies), Andrassos (960, Byzantium and the Hamdanids), Amritsar (1757, Ahmad Shah Durrani's Afghans and the Sikhs) and Antukyah (1531, the Adal Sultanate and the Ethiopian Empire).
