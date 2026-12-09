@@ -13,7 +13,7 @@
 // Everything is built here by rule, from measurements in metres; the stone is the pack's photographs where the
 // pack is present and plain colour where it is not.
 import * as THREE from "three/webgpu";
-import { abs, attribute, cameraPosition, cameraViewMatrix, cross, dot, float, length, max, min, mix, mx_fractal_noise_float, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalize, normalWorld, positionWorld, sin, smoothstep, step, texture, vec2, vec3 } from "three/tsl";
+import { abs, attribute, cameraPosition, cameraViewMatrix, cross, dot, float, fract, length, max, min, mix, mx_fractal_noise_float, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalize, normalWorld, positionWorld, sin, smoothstep, step, texture, vec2, vec3 } from "three/tsl";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
@@ -26,7 +26,7 @@ import { reefGrowth, triplanar } from "../surfaces";
 import type { F, V2, V3 } from "../tsl";
 import { Astrolabe, brass } from "./astrolabe";
 import { goldMaterial } from "./hoard";
-import { GLAZE, type Pattern, diaper, merlons, piercedWork, tilework } from "./patterns";
+import { GLAZE, type Pattern, REPEAT_CODE, diaper, merlons, piercedWork, tilework } from "./patterns";
 import { CAPITAL, type Carving, WIDE, capitalCarving, capitalProfile, capitalSquare, carvingPlace } from "./capital";
 import { muqarnasRun, reach } from "./muqarnas";
 
@@ -92,15 +92,36 @@ const band = (v: F, a: number, b: number, soft = 0.008): F => smoothstep(a - sof
 const SAND = vec3(0.27, 0.245, 0.2);
 
 /** What the sea has done, and only where it would: a film at the foot, growth and sand on what faces up. */
-function sea(colour: V3, rough: F, p: V3, up: F, y: F, amount = 1): { colour: V3; rough: F } {
+/** A place in the world turned off the world's axes, so that a noise read there shows none of its lattice along a wall. */
+const askew = (p: V3): V3 =>
+  vec3(p.x.mul(0.82).add(p.y.mul(0.41)).add(p.z.mul(0.39)), p.y.mul(0.83).sub(p.x.mul(0.47)).add(p.z.mul(0.3)), p.z.mul(0.86).sub(p.x.mul(0.32)).sub(p.y.mul(0.39))) as unknown as V3;
+
+function sea(colour: V3, rough: F, p: V3, up: F, y: F, amount = 1, grown: F | number = 0, footed: F | number = 1): { colour: V3; rough: F } {
   const patch = smoothstep(0.42, 0.66, mx_noise_float(p.mul(0.42).add(vec3(3.1, 7.7, 1.9))));
-  const foot = float(1).sub(smoothstep(0.0, 0.85, y)).mul(mx_noise_float(p.mul(1.3)).mul(0.5).add(0.6)).clamp(0, 1);
+  // (`footed`: whether the level `y` is measured from is a floor the face stands on; the back of a wall has none there)
+  const foot = float(1).sub(smoothstep(0.0, 0.85, y)).mul(mx_noise_float(p.mul(1.3)).mul(0.5).add(0.6)).clamp(0, 1).mul(footed);
   let c: V3 = mix(colour, colour.mul(vec3(0.5, 0.62, 0.46)), foot.mul(0.75 * amount));
   const ledge = smoothstep(0.55, 0.9, up);
   c = mix(c, reefGrowth(c, p, up), ledge.mul(patch).mul(amount).add(foot.mul(0.5 * amount)).clamp(0, 1));
   const drift = ledge.mul(smoothstep(0.38, 0.62, mx_fractal_noise_float(p.mul(0.55), 3, 2, 0.5).mul(0.5).add(0.5)));
   c = mix(c, SAND, drift.mul(0.8 * amount));
-  return { colour: c, rough: mix(rough, float(0.95), max(foot, drift).mul(amount)) };
+  const sunk = mix(rough, float(0.95), max(foot, drift).mul(amount)) as unknown as F;
+  if (grown === 0) return { colour: c, rough: sunk };
+  // What takes hold of a face that stands (review of 8 December 2026, D08: "little silt or growth"): a film of
+  // algae that lies thicker in runs down the wall, and coralline crust in ragged islands. `grown` is how much of
+  // it a surface holds: the bare render of a wall's back holds all of it, dressed plaster a third.
+  const stands = float(1).sub(smoothstep(0.35, 0.75, abs(up)));
+  const q = askew(p);
+  const run = mx_noise_float(vec3(p.x.mul(8), p.y.mul(0.6), p.z.mul(8))).mul(0.5).add(0.5);
+  const spread = mx_fractal_noise_float(q.mul(0.7).add(vec3(1.9, 6.4, 3.3)), 4, 2, 0.55).mul(0.5).add(0.5);
+  const film = smoothstep(0.32, 0.6, spread.add(run.sub(0.5).mul(0.32))).mul(stands).mul(grown);
+  // (and the whole of such a face is dulled a little: nothing under the sea for centuries is the colour it was made)
+  c = c.mul(mix(vec3(1, 1, 1), vec3(0.8, 0.84, 0.76), stands.mul(grown))) as unknown as V3;
+  c = mix(c, c.mul(mix(vec3(0.5, 0.56, 0.3), vec3(0.36, 0.44, 0.3), run)), film.mul(0.82));
+  const isle = mx_fractal_noise_float(q.mul(1.7).add(vec3(5.9, 0.4, 8.1)), 4, 2.1, 0.6).add(mx_noise_float(q.mul(31)).mul(0.06));
+  const crust = smoothstep(0.36, 0.52, isle).mul(stands).mul(grown);
+  c = mix(c, mix(vec3(0.22, 0.14, 0.155), vec3(0.3, 0.21, 0.22), mx_noise_float(q.mul(29)).mul(0.5).add(0.5)), crust.mul(0.7));
+  return { colour: c, rough: mix(sunk, float(0.95), max(film, crust)) as unknown as F };
 }
 
 /** Plaster or stone from a photograph, or a plain colour without the pack. */
@@ -109,6 +130,17 @@ function stone(pair: Pair | undefined, p: V3, n: V3, tiles: number, tint: readon
   const s = triplanar(pair, p.mul(tiles), n, 0.9);
   return { colour: s.colour.mul(vec3(tint[0], tint[1], tint[2])), normal: s.normal, rough: s.rough };
 }
+
+/** How many stars of the dado's pattern lie across one repeat of its picture (the repeat is 0.62 m on the wall). */
+const TILE_PERIODS = 4;
+/** How many merlons stand in one repeat of the crest's picture (the repeat is 0.9 m on the wall). */
+const MERLONS = 8;
+/**
+ * How the dado's pieces are lost: between `from` and `to` of a broad noise a piece's chance of being gone rises from
+ * none to all; the foot of the wall and the band under its crest lose more, and anywhere on the wall a piece in
+ * thirty is gone by itself.
+ */
+export const LOSS = { from: 0.22, to: 0.72, foot: 0.22, crest: 0.18, anywhere: 0.035 } as const;
 
 /** what the plaster's photograph (a mid grey) is multiplied by to be the ivory of lime plaster */
 const PLASTER: readonly [number, number, number] = [2.5, 2.36, 2.02];
@@ -163,6 +195,7 @@ function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [numbe
   let normal: V3 = plain.normal;
   let rough: F = plain.rough;
   let cut: F = float(1);
+  let lost: F = float(0);
   if (panel) {
     const net = lay(carving, vec2(u.div(1.5), y.sub(panel[0]).div(1.5)), n, t, b, 1.4);
     // the plaster's own grain over the drawn colour, dark in the deep of the carving where silt has settled
@@ -187,10 +220,64 @@ function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [numbe
     colour = mix(colour, crest.colour, inCrest);
     normal = normalize(mix(normal, crest.normal, inCrest));
     rough = mix(rough, crest.rough, inCrest);
+    // ---- Five centuries under the sea (review of 8 December 2026, D08: "perfect tiles"). Cut tile falls piece by
+    // piece and in patches, and a gap ends along the pieces' own edges: the pattern's picture says which piece
+    // each point belongs to, and each piece is whole or gone. More are gone toward the foot, where sand scours,
+    // and under the crest, where the wall above came down.
+    const tiled = max(inDado, inCrest) as unknown as F;
+    // (which way the wall faces, as a whole number: it goes into a lot that must not waver across the face)
+    const face = n.x.mul(2).add(0.5).floor().mul(7).add(n.z.mul(2).add(0.5).floor().mul(3));
+    const lot = (piece: F, rx: F, ry: F): F => fract(sin(piece.mul(12.9898).add(rx.mul(78.233)).add(ry.mul(37.719)).add(face.mul(17.7))).mul(43758.5453)) as unknown as F;
+    // (far off a piece is smaller than a pixel, and the wall shows the share that is gone and not which)
+    const farOff = smoothstep(10, 22, p.sub(cameraPosition).length());
+    // (`rise`: the same question asked a little way up the wall, metres)
+    const gone = (rise: number): F => {
+      const yy = y.add(rise) as unknown as F;
+      const patch = mx_fractal_noise_float(vec3(u.mul(0.85), yy.mul(0.85), face), 3, 2, 0.5);
+      const low = float(1).sub(smoothstep(0.0, 0.5, yy));
+      const high = smoothstep(dado - 0.25, dado + CREST, yy);
+      const chance = smoothstep(LOSS.from, LOSS.to, patch.add(low.mul(LOSS.foot)).add(high.mul(LOSS.crest))).mul(0.98).max(LOSS.anywhere);
+      // in the dado, the piece of cut tile the point falls in, in whichever repeat of the pattern; in the crest, the merlon
+      const at = vec2(u.div(0.62), yy.div(0.62));
+      const read = texture(k.tiles.id!, at);
+      const piece = read.r.mul(255) as unknown as F;
+      // (a piece that lies across the picture's edge is counted in one repeat: the picture says which)
+      const code = read.g.mul(255 / REPEAT_CODE).add(0.5).floor();
+      const along = code.div(3).floor();
+      const inWall = lot(piece, at.x.floor().add(along).sub(1) as unknown as F, at.y.floor().add(code.sub(along.mul(3))).sub(1) as unknown as F);
+      const onCrest = lot(u.div(0.9).mul(MERLONS).floor() as unknown as F, float(3), float(7));
+      const drawn = mix(inWall, onCrest, step(dado, yy));
+      return mix(step(drawn, chance), chance, farOff) as unknown as F;
+    };
+    lost = gone(0).mul(tiled) as unknown as F;
+    // the bed the pieces were set in: lime mortar, pocked, a finger's breadth back from the face (the piece above a
+    // gap throws its shadow into it)
+    // (it keeps the print of the pieces that were pressed into it, and algae has taken to it as it cannot to glaze)
+    const print = tile.height.mul(0.34).add(0.78);
+    const greened = smoothstep(-0.2, 0.5, mx_fractal_noise_float(askew(p).mul(2.1).add(vec3(8.2, 1.4, 3.9)), 3, 2, 0.5));
+    let bed: V3 = vec3(0.36, 0.32, 0.26).mul(mx_noise_float(p.mul(23)).mul(0.16).add(0.86)).mul(mx_fractal_noise_float(askew(p).mul(3.1), 3, 2, 0.5).mul(0.22).add(0.88)).mul(print) as unknown as V3;
+    bed = mix(bed, bed.mul(vec3(0.5, 0.62, 0.38)), greened.mul(0.6));
+    const lip = lost.mul(float(1).sub(gone(0.012)));
+    colour = mix(colour, bed.mul(float(1).sub(lip.mul(0.55))), lost);
+    normal = normalize(mix(normal, normalize(mix(bumped(n, p, mx_noise_float(p.mul(60)).mul(0.0012) as unknown as F), tile.normal, 0.35)), lost));
+    rough = mix(rough, float(0.93), lost);
+    // a veil of silt on the glaze that is left: thick at the foot, and in broad stains higher up
+    const whole = tiled.mul(float(1).sub(lost));
+    const stain = smoothstep(0.1, 0.55, mx_fractal_noise_float(askew(p).mul(1.2).add(vec3(2.2, 9.4, 4.1)), 3, 2, 0.5));
+    const veil = float(1).sub(smoothstep(0.0, 0.6, y)).mul(0.6).add(stain.mul(0.34)).clamp(0, 1).mul(whole);
+    colour = mix(colour, SAND.mul(0.92), veil.mul(0.5));
+    rough = mix(rough, float(0.86), veil.mul(0.75));
+    // and coralline crust on it in ragged islands, more of it low down
+    const q = askew(p);
+    const isle = mx_fractal_noise_float(q.mul(2.3).add(vec3(5.9, 0.4, 8.1)), 4, 2.1, 0.6).add(mx_noise_float(q.mul(33)).mul(0.07));
+    const crusted = smoothstep(0.4, 0.52, isle.add(float(1).sub(smoothstep(0.0, 0.8, y)).mul(0.12))).mul(whole);
+    colour = mix(colour, mix(vec3(0.22, 0.14, 0.155), vec3(0.3, 0.21, 0.22), mx_noise_float(p.mul(31)).mul(0.5).add(0.5)), crusted.mul(0.62));
+    rough = mix(rough, float(0.9), crusted);
   }
-  // glaze sheds growth; plaster and broken edges hold it
-  const glazed = dado > 0 ? band(y, 0.3, dado + CREST) : float(0);
-  const aged = sea(colour, rough, p, n.y, y, 1);
+  // glaze sheds growth; plaster, broken edges and the bed of a fallen piece hold it
+  // (and only the court's own faces are tiled: the back of a wall was counted as glazed too, and shed all growth)
+  const glazed = dado > 0 ? band(y, 0.3, dado + CREST).mul(float(1).sub(lost)).mul(dressed) : float(0);
+  const aged = sea(colour, rough, p, n.y, y, 1, mix(float(1), float(0.3), dressed) as unknown as F, inside ? (dressed as unknown as F) : 1);
   material.colorNode = mix(aged.colour, colour, glazed.mul(0.8));
   const roughness = mix(aged.rough, rough, glazed.mul(0.8));
   material.roughnessNode = roughness;
@@ -320,9 +407,12 @@ function marbleMaterial(y0: number, carving?: THREE.Texture): THREE.MeshStandard
   const spread = mx_fractal_noise_float(p.mul(1.15).add(vec3(1.9, 6.4, 3.3)), 4, 2, 0.55).mul(0.5).add(0.5);
   const film = smoothstep(0.45, 0.6, spread.add(run.sub(0.5).mul(0.3)).add(grain.mul(0.05)));
   // (coralline crust: ragged-edged patches, mottled, never round; it keeps to the shade more than to the sun)
-  const ragged = mx_fractal_noise_float(p.mul(2.6).add(vec3(5.9, 0.4, 8.1)), 5, 2.1, 0.62).add(mx_noise_float(p.mul(37)).mul(0.07));
+  // (read askew of the world's axes, and its finest part only as near as a pixel can hold it: read along the axes
+  // and at every distance, the crust's edge showed as steps a few metres off)
+  const pa = askew(p);
+  const ragged = mx_fractal_noise_float(pa.mul(2.6).add(vec3(5.9, 0.4, 8.1)), 5, 2.1, 0.62).add(mx_noise_float(pa.mul(37)).mul(0.07).mul(near));
   // (broken up by a finer grain, so that it ends in a ragged fringe of small islands and not in a drawn line)
-  const fringe = mx_noise_float(p.mul(58)).mul(0.5).add(mx_noise_float(p.mul(140)).mul(0.3));
+  const fringe = mx_noise_float(pa.mul(58)).mul(0.5).add(mx_noise_float(pa.mul(140)).mul(0.3)).mul(smoothstep(4.5, 1.6, p.sub(cameraPosition).length()));
   const crust = smoothstep(0.34, 0.5, ragged.add(fringe.mul(0.09))).mul(float(1).sub(smoothstep(0.3, 0.9, n.y)));
   // (no two stones of a court weather alike: the tone wanders from block to block of the sea's own making)
   const tone = mx_fractal_noise_float(p.mul(0.55).add(vec3(3.3, 9.1, 0.7)), 3, 2, 0.5).mul(0.16).add(0.95);
@@ -342,13 +432,28 @@ function marbleMaterial(y0: number, carving?: THREE.Texture): THREE.MeshStandard
   return material;
 }
 
+/** Sand the sea has banked against the walls: the paving's own drifts, with a shape. */
+function sandMaterial(): THREE.MeshStandardNodeMaterial {
+  const material = new THREE.MeshStandardNodeMaterial();
+  const p = positionWorld as unknown as V3;
+  const n = normalWorld as unknown as V3;
+  const rows = sin(p.x.mul(21).add(p.z.mul(9)).add(mx_noise_float(p.mul(1.7)).mul(5))).mul(0.5).add(0.5);
+  const sand = SAND.mul(mx_noise_float(p.mul(38)).mul(0.14).add(0.93)).mul(mx_fractal_noise_float(p.mul(2.3), 3, 2, 0.5).mul(0.16).add(0.92)).mul(rows.mul(0.1).add(0.92));
+  material.colorNode = sea(sand as unknown as V3, float(0.96), p, n.y, float(2), 0.3).colour;
+  material.normalNode = seen(bumped(n, p, rows.mul(0.006).add(mx_noise_float(p.mul(38)).mul(0.0015)) as unknown as F));
+  material.roughnessNode = float(0.96);
+  material.metalnessNode = float(0);
+  return material;
+}
+
 /** Dressed blocks of the platform and the fallen masonry. */
 function blockMaterial(k: Looks, y0: number): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const p = positionWorld as unknown as V3;
   const n = normalWorld as unknown as V3;
   const s = stone(k.blocks, p, n, 0.5, [1.0, 0.97, 0.9], [0.6, 0.55, 0.46]);
-  const aged = sea(s.colour, s.rough, p, n.y, p.y.sub(y0 - 1.0) as unknown as F, 1);
+  // (no film at a foot: these stones lie at every level, and the platform's flank has no floor a metre down it)
+  const aged = sea(s.colour, s.rough, p, n.y, p.y.sub(y0 - 1.0) as unknown as F, 1, 0.8, 0);
   material.colorNode = aged.colour;
   material.roughnessNode = aged.rough;
   material.normalNode = seen(s.normal);
@@ -640,6 +745,19 @@ function stair(x0: number, y0: number, x1: number, y1: number, seed: number): [n
   return out;
 }
 
+/** How high an outline stands at `x`: its highest edge over that place (none: the outline does not reach there). */
+export function topOf(outline: readonly (readonly [number, number])[], x: number): number | undefined {
+  let top: number | undefined;
+  for (let i = 0, j = outline.length - 1; i < outline.length; j = i++) {
+    const [ax, ay] = outline[j]!;
+    const [bx, by] = outline[i]!;
+    if (ax === bx || x < Math.min(ax, bx) || x > Math.max(ax, bx)) continue;
+    const y = ay + ((by - ay) * (x - ax)) / (bx - ax);
+    if (top === undefined || y > top) top = y;
+  }
+  return top;
+}
+
 /** The top of a wall that has lost its upper courses: from x0 to x1 it runs near one level, a stone higher here, a gap there. */
 function ragged(x0: number, x1: number, level: number, seed: number): [number, number][] {
   const rnd = seeded(seed);
@@ -803,9 +921,9 @@ async function looksOf(media: Media | undefined, seed: number, textureSize: numb
     medium,
     plaster: media?.pair("white_plaster_02"),
     blocks: media?.pair("sandstone_blocks_05"),
-    tiles: tilework(textureSize, 4, (67.5 * Math.PI) / 180, seed + 1, 0.05),
+    tiles: tilework(textureSize, TILE_PERIODS, (67.5 * Math.PI) / 180, seed + 1, 0.05, true),
     border: tilework(textureSize / 2, 4, (58 * Math.PI) / 180, seed + 2, 0.08),
-    crest: merlons(textureSize / 4, 8, seed + 3),
+    crest: merlons(textureSize / 4, MERLONS, seed + 3),
     net: diaper(textureSize, 5, 6, seed + 4),
     pierced: piercedWork(textureSize, 6, 6, seed + 5),
   };
@@ -845,6 +963,25 @@ function instrumentStand(): THREE.BufferGeometry {
   return join([drum, new THREE.CylinderGeometry(0.36, 0.36, 0.03, 96).translate(0, 0.815, 0), box(0.4, 0.04, 0.035, 0, 0.83, 0.04), box(0.4, 0.04, 0.035, 0, 0.83, -0.04)]);
 }
 /** the row of materials in the test room: a slab of each (wide by tall) a step apart, and a ball this far before it */
+/** What the walls have shed onto the paving: how many pieces are tried, and the smallest and largest, metres. */
+export const SHED = { pieces: 70, small: 0.07, large: 0.33 } as const;
+/**
+ * Rock set against the court's walls: how far it bites into a side wall, how far in from the platform's edge it comes
+ * behind the far wall (where the platform leaves a ledge), and half the gap left at the far wall's doorway, metres.
+ */
+export const AGAINST = { bite: 0.3, ledge: 1.0, door: 1.6 } as const;
+/** The half-breadth and half-depth of the court's floor, and how thick its side walls and its far wall are, metres. */
+export const PLAN = { halfWide: HALF_W, halfDeep: HALF_D, side: 0.5, far: WALL_T, farAt: WALL_Z } as const;
+/**
+ * How high sand is banked against a wall `s` metres along a foot `len` metres long: deepest in the corners, in
+ * drifts between, and never gone.
+ */
+export function bankHeight(s: number, len: number, key: number, seed: number): number {
+  const corner = Math.max(Math.exp(-s / 1.1), Math.exp(-(len - s) / 1.1));
+  const drift = fbm3(s * 0.55 + key, key * 1.7, 0.3, seed + 71, 3);
+  return 0.02 + (0.42 * Math.max(0, drift - 0.3)) / 0.7 + 0.22 * corner;
+}
+
 export const MATERIALS = { step: 0.62, wide: 0.46, tall: 0.72, ball: 0.15, before: 0.3 } as const;
 /** how high over the floor the instrument's middle stands on its stand, and how great it is made (a radius of half a metre) */
 const INSTRUMENT = { y: 0.83 + 0.5 - 0.03, scale: 0.5 } as const;
@@ -856,6 +993,10 @@ export class Court {
   triangles = 0;
   /** Where worked stone lies outside the court, on the way in: [x, height over the floor, z] in the court's own measure, for whoever sets corals. */
   readonly strewn: [number, number, number][] = [];
+  /** the tops of stones lying inside the court, where something small can take hold (the court's own frame) */
+  readonly perches: [number, number, number][] = [];
+  /** the two low side walls' outlines, as they are broken: along the wall (the court's z) and up from the floor */
+  readonly sideTops: { side: number; outline: [number, number][] }[] = [];
   /** the instrument that stands in the court, when the court has one */
   astrolabe?: Astrolabe;
   /** the standing masonry, as the court was built (before it is turned half round into the world) */
@@ -870,9 +1011,7 @@ export class Court {
   }
 
   static async create(terrain: Terrain, media: Media | undefined, medium: Medium, at: { x: number; z: number }, seed: number, textureSize = 2048): Promise<Court> {
-    let high = -1e9;
-    for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) high = Math.max(high, terrain.height(at.x + (i / 4) * (HALF_W + 1), at.z + (j / 4) * (HALF_D + 1)));
-    const court = new Court(at.x, at.z, high + 0.35);
+    const court = new Court(at.x, at.z, Court.floorOver(terrain, at));
     const y0 = court.floor;
     const looks = await looksOf(media, seed, textureSize, medium);
     const add = (geometry: THREE.BufferGeometry, material: THREE.Material, name: string): THREE.Mesh => {
@@ -933,6 +1072,7 @@ export class Court {
     for (const side of [-1, 1]) {
       const north = -HALF_D + 1.4;
       const outline: [number, number][] = [[north, -0.1], [WALL_Z, -0.1], ...ragged(WALL_Z, north, side < 0 ? 1.75 : 2.3, seed + 9 + side)];
+      court.sideTops.push({ side, outline });
       const g = slab(outline, 0, 0.5).rotateY(-Math.PI / 2).translate(side > 0 ? HALF_W + 0.5 : -HALF_W, 0, 0);
       add(g, wallMaterial(looks, y0, DADO, undefined, undefined, [side, 0]), side < 0 ? "west-wall" : "east-wall");
       for (const [a, b2, low, top] of blocksOf(outline)) upright(side > 0 ? HALF_W : -HALF_W - 0.5, side > 0 ? HALF_W + 0.5 : -HALF_W, low, top, a, b2);
@@ -974,7 +1114,75 @@ export class Court {
       g.translate(x, outside ? terrain.height(at.x - x, at.z - z) - y0 + 0.08 : 0.08 + 0.2 * rnd() * (1 - far), z);
       rubble.push(g);
     }
+    // ---- what the walls have shed and what the sea has brought in (review of 8 December 2026, D08: "bare
+    // floor"). Along the foot of each wall lie pieces of its plaster and masonry, in drifts; a few stones lie in
+    // the sand of the basin; and sand is banked against the walls, deepest in the corners.
+    const dr = seeded(seed + 1601);
+    const shed = (lx: number, lz: number, big: number): void => {
+      const w = big * (0.6 + 0.8 * dr());
+      const h = big * (0.35 + 0.5 * dr());
+      const g = chipped(w, h, big * (0.5 + 0.7 * dr()), seed + 1700 + rubble.length * 3);
+      g.rotateX((dr() - 0.5) * 0.9).rotateY(dr() * 6.28).rotateZ((dr() - 0.5) * 0.9);
+      g.translate(lx, h * 0.32, lz);
+      rubble.push(g);
+      if (big > 0.2 && dr() < 0.5) court.perches.push([lx, h * 0.75, lz]);
+    };
+    for (let i = 0; i < SHED.pieces; i++) {
+      const wall = Math.floor(dr() * 3);
+      const along = dr();
+      const off = 0.08 + 0.75 * dr() * dr();
+      const big = SHED.small + (SHED.large - SHED.small) * dr() * dr();
+      // (pieces lie in drifts along a wall, not evenly)
+      if (fbm3(along * 7, wall * 3.3, 0.5, seed + 61, 2) < 0.45) continue;
+      if (wall === 0) shed(-HALF_W + 0.3 + along * (HALF_W * 2 - 0.6), WALL_Z - off - big * 0.5, big);
+      else shed((wall === 1 ? -1 : 1) * (HALF_W - off - big * 0.5), -HALF_D + 1.6 + along * (HALF_D + WALL_Z - 1.9), big);
+    }
+    for (let i = 0; i < 6; i++) {
+      const a = dr() * 6.283;
+      const r = 0.5 + 0.7 * dr();
+      const before = court.perches.length;
+      shed(Math.cos(a) * r, Math.sin(a) * r, 0.2 + 0.14 * dr());
+      // (every stone in the basin carries something: nothing there stands on bare sand any more)
+      if (court.perches.length === before) court.perches.push([Math.cos(a) * r, 0.1, Math.sin(a) * r]);
+    }
     add(join(rubble), blocks, "rubble");
+    const bankPos: number[] = [];
+    const bankIdx: number[] = [];
+    const bank = (x0: number, z0: number, x1: number, z1: number, ox: number, oz: number, key: number): void => {
+      const len = Math.hypot(x1 - x0, z1 - z0);
+      const [dx, dz] = [(x1 - x0) / len, (z1 - z0) / len];
+      const nu = Math.max(2, Math.round(len / 0.14));
+      const nv = 9;
+      const first = bankPos.length / 3;
+      for (let i = 0; i <= nu; i++) {
+        const s = (i / nu) * len;
+        const high = bankHeight(s, len, key, seed);
+        const wide = 0.35 + 2.6 * high;
+        for (let j = 0; j <= nv; j++) {
+          const v = j / nv;
+          const far = v * wide;
+          const y = high * Math.pow(1 - v, 1.7) * (0.9 + 0.2 * fbm3(s * 2.3, far * 2.3, key, seed + 72, 2)) - 0.012 * v;
+          bankPos.push(x0 + dx * s + ox * far, y, z0 + dz * s + oz * far);
+        }
+      }
+      // (wound so that the sand faces up, whichever way the strip runs)
+      const up = oz * dx - ox * dz > 0;
+      for (let i = 0; i < nu; i++)
+        for (let j = 0; j < nv; j++) {
+          const p0 = first + i * (nv + 1) + j;
+          const p1 = p0 + nv + 1;
+          if (up) bankIdx.push(p0, p0 + 1, p1, p1, p0 + 1, p1 + 1);
+          else bankIdx.push(p0, p1, p0 + 1, p1, p1 + 1, p0 + 1);
+        }
+    };
+    bank(-HALF_W, WALL_Z, HALF_W, WALL_Z, 0, -1, 1);
+    bank(-HALF_W, -HALF_D + 1.4, -HALF_W, WALL_Z, 1, 0, 2);
+    bank(HALF_W, -HALF_D + 1.4, HALF_W, WALL_Z, -1, 0, 3);
+    const banks = new THREE.BufferGeometry();
+    banks.setAttribute("position", new THREE.Float32BufferAttribute(bankPos, 3));
+    banks.setIndex(bankIdx);
+    banks.computeVertexNormals();
+    add(banks, sandMaterial(), "sand-banks");
 
     // ---- the way in: slabs of a paved walk, in runs with sand between, fewer the farther from the steps; a kerb
     // stone here and there, tumbled. Each lies on the ground where it is, a little sunk and none quite level.
@@ -1177,6 +1385,63 @@ export class Court {
    * hoard, one at the foot of the eastern spur, one at each end and one behind the far wall, seen through its
    * doorway.
    */
+  /** The height of the court's floor where it stands: a step over the highest ground under it. */
+  static floorOver(terrain: Terrain, at: { x: number; z: number }): number {
+    let high = -1e9;
+    for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) high = Math.max(high, terrain.height(at.x + (i / 4) * (HALF_W + 1), at.z + (j / 4) * (HALF_D + 1)));
+    return high + 0.35;
+  }
+
+  /**
+   * The reef grown against the court (review of 8 December 2026, D08: "the court does not belong to the reef"). The
+   * reef keeps the court's ground clear, and that left a ring of bare sand round the masonry: a ruin set down on a
+   * beach. These are heads of rock that stand against the outside of its walls, the clearing notwithstanding: a
+   * broken line along each flank, lapping the low walls, and larger ones behind the far wall. None stands before
+   * the court, where the steps, the way in and the hoard are; none inside it; and the doorway in the far wall is
+   * left open to the water behind (the lower heads of the outer line may lie across it, further out). Each is set so
+ * far out that it bites into the wall by less than the wall is thick.
+   */
+  static against(terrain: Terrain, at: { x: number; z: number }, seed: number): { x: number; z: number; wide: number; top: number; yaw: number }[] {
+    const floor = Court.floorOver(terrain, at);
+    const rnd = seeded(seed + 1203);
+    const out: { x: number; z: number; wide: number; top: number; yaw: number }[] = [];
+    const put = (lx: number, lz: number, wide: number, over: number): void => {
+      out.push({ x: at.x - lx, z: at.z - lz, wide, top: floor + over, yaw: rnd() * 6.283 });
+    };
+    // Along each flank two lines. Against the wall, narrow steep heads: a head is a dome, and only a narrow one has
+    // its height where it meets the wall (a broad one set as far out touched the wall with its rim, and stood beside
+    // it as a mound). Outside them broader, lower ones that lap the first: the reef comes up to the wall in steps.
+    const flank = HALF_W + 0.5;
+    for (const side of [-1, 1]) {
+      let lz = -HALF_D + 0.6 + 1.2 * rnd();
+      while (lz < HALF_D + 1.0) {
+        const wide = 1.2 + 1.1 * rnd();
+        // (the low walls stand 1.75 m and 2.3 m over the floor: the rock comes part of the way up them)
+        put(side * (flank + wide * 0.5 - AGAINST.bite), lz + wide * 0.5, wide, 0.3 + (side < 0 ? 1.2 : 1.7) * rnd());
+        if (rnd() < 0.7) {
+          const outer = 2.0 + 1.6 * rnd();
+          put(side * (flank + wide * 0.6 + outer * 0.3 + 0.4 * rnd()), lz + wide * (0.2 + 0.6 * rnd()), outer, -0.6 + 0.9 * rnd());
+        }
+        lz += wide * (0.55 + 0.5 * rnd() * rnd());
+      }
+    }
+    // Behind the far wall the platform leaves a ledge, and the rock stands on it and against the wall's back, biting
+    // into the wall by less than a third of its thickness; lower heads outside, as on the flanks.
+    const back = HALF_D + 0.5;
+    let lx = -HALF_W - 0.5 + rnd();
+    while (lx < HALF_W + 0.5) {
+      const wide = 1.6 + 2.0 * rnd();
+      const open = Math.abs(lx + wide * 0.5) > AGAINST.door + wide * 0.5;
+      if (open) put(lx + wide * 0.5, back + wide * 0.5 - AGAINST.ledge, wide, 0.8 + 2.2 * rnd());
+      if (rnd() < 0.6) {
+        const outer = 2.2 + 1.8 * rnd();
+        put(lx + wide * (0.2 + 0.6 * rnd()), back + wide * 0.5 + outer * 0.3 + 0.5 * rnd(), outer, -0.5 + 0.9 * rnd());
+      }
+      lx += wide * (0.6 + 0.6 * rnd() * rnd());
+    }
+    return out;
+  }
+
   static bommies(at: { x: number; z: number }): { x: number; z: number; r: number; h: number }[] {
     const local: [number, number, number, number][] = [
       [6.3, -19.3, 3.4, 3.2],
@@ -1204,18 +1469,23 @@ export class Court {
     };
     for (let i = 0; i < 46; i++) put(-5 + rnd() * (HALF_W + 5), WALL_H + 0.12, WALL_Z - 0.5 + rnd() * (WALL_T + 0.5), 0.75);
     for (let i = 0; i < 30; i++) put(COLUMNS[0] + rnd() * (COLUMNS[COLUMNS.length - 1]! - 0.6 - COLUMNS[0]), ARCADE_TOP + 0.12, PORTICO_Z - 0.4 + rnd() * 0.6, 0.7, 0.34);
-    for (const side of [-1, 1]) for (let i = 0; i < 14; i++) put(side > 0 ? HALF_W + 0.25 : -HALF_W - 0.25, (side < 0 ? 1.75 : 2.3) + 0.1, -HALF_D + 1.6 + rnd() * (HALF_D + WALL_Z - 1.8), 0.6);
+    // on the low side walls: on the top each has where it is broken, and not at the height it once had (set at that
+    // height, a colony over a gap in the wall hung in the water)
+    for (const { side, outline } of this.sideTops)
+      for (let i = 0; i < 14; i++) {
+        const lz = -HALF_D + 1.6 + rnd() * (HALF_D + WALL_Z - 1.8);
+        const top = topOf(outline, lz);
+        // (nor astride a step in the wall's top)
+        if (top === undefined || topOf(outline, lz - 0.22) !== top || topOf(outline, lz + 0.22) !== top) continue;
+        put(side > 0 ? HALF_W + 0.25 : -HALF_W - 0.25, top - 0.02, lz, 0.6);
+      }
     for (let i = 0; i < 18; i++) put(5.9 + (rnd() - 0.3) * 3.6, 0.3 + 0.2 * rnd(), PORTICO_Z + (rnd() - 0.6) * 3, 0.7);
     // on the stone that lies outside, along the way in (small: a slab is a narrow footing, and the walk is to be read)
     for (const [lx, ly, lz] of this.strewn ?? []) put(lx, ly, lz, 0.6, 0.3);
-    // in the sand of the basin
-    for (let i = 0; i < 9; i++) {
-      const a = rnd() * 6.283;
-      const r = 0.45 + 0.8 * rnd();
-      put(Math.cos(a) * r, 0.04, Math.sin(a) * r, 0.8);
-    }
+    // on the stones that lie inside the court: at the walls' feet and in the basin (nothing is set on bare sand)
+    for (const [lx, ly, lz] of this.perches) put(lx, ly, lz, 0.9, 0.34);
     // round the foot of the platform, thickest behind the far wall and at the corners
-    for (let i = 0; i < 150; i++) {
+    for (let i = 0; i < 50; i++) {
       const a = rnd() * 6.283;
       const far = 0.4 + 1.6 * rnd();
       const lx = Math.max(-1, Math.min(1, Math.cos(a) * 1.5)) * (HALF_W + 0.5 + far);

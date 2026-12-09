@@ -39,6 +39,8 @@ export interface ReefOptions {
   corals?: boolean;
   /** heads of reef set where they are told to stand (beside a ruin) */
   bommies?: RockContext["bommies"];
+  /** rock set against a ruin, inside the ground the reef otherwise keeps clear */
+  against?: RockContext["against"];
   /** a place on the fore-reef: a way under the reef is built over the groove nearest to it (view/reef/arch.ts) */
   arch?: { x: number; z: number };
   /** false leaves the rocky ground as the painted slope it was (for telling what the crust adds); else how far it is made, metres */
@@ -87,7 +89,7 @@ export class Reef {
     }
     const cleared = (x: number, z: number, r: number) => options.clearings.some((c) => Math.hypot(c.x - x, c.z - z) < c.r + r);
     const keepClear = (x: number, z: number, r: number) => cleared(x, z, r) || (arch?.inWay(x, z, r) ?? false);
-    reef.ctx = { terrain, seed, set, keepClear, bommies: options.bommies };
+    reef.ctx = { terrain, seed, set, keepClear, bommies: options.bommies, against: options.against };
     if (options.crust !== false) {
       // (in the passage the walls keep their rock and lose their shelves: the way through stays as wide as it was made)
       reef.crust = new Crust(terrain, seed, stone, { clear: (x, z) => cleared(x, z, 0.6), calm: (x, z) => arch?.inWay(x, z, 1.2) ?? false }, options.crust ?? { fine: 22, coarse: 76, keep: 150 });
