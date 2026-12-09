@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Kobolkut (1663, the Ottoman victory over the Habsburgs in Hungary), Misrata (1912, the Italian capture in the Libyan war), El Burj (1917, the British campaign in Ottoman Palestine) and Tulkarm (1918, the British capture in the Palestine campaign).
 - Four event pages: Ghazni (1148, Bahram-Shah over Ala al-Din Husayn), the capture of Santarem (1111), the siege of Coimbra (1117) and Sheikh Sa'ad (1916, the first battle of the Kut relief attempt).
 - Four event pages: Vac (1684, the Holy League's victory in Hungary), Kassa (1685, the Austrians near Kosice), al-Kura (1251, an Ayyubid-Mamluk clash) and Fahs al-Riyah (907, the Fatimid da'wa over the Aghlabids).
 - Four event pages: Mokra (1445, Skanderbeg's victory in Macedonia), Marabda (1625, the Georgian-Safavid victory over the Ottomans), Haydaran (1052, the Fatimid-Zirid clash at Qayrawan) and Brest (1592, the Ottoman victory in Croatia).

@@ -342,3 +342,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-77` (4 event pages).** Macedonia, Georgia, Ifriqiya and Croatia.
 - **9 Dec 2026, packet `deepseek-work-78` (4 event pages).** Hungary, Syria and Ifriqiya.
 - **9 Dec 2026, packet `deepseek-work-79` (4 event pages).** Ghazna, Portugal and Mesopotamia.
+- **9 Dec 2026, packet `deepseek-work-80` (4 event pages).** Hungary, Libya and Palestine.
