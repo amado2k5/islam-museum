@@ -84,12 +84,14 @@ async function start(): Promise<void> {
   // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
   const courtAt = query.get("court") !== "off" ? world.signatures.find((s) => s.key === "rosette-reef") : undefined;
   const reef = await Reef.create(terrain, world.seed, media, stage.medium, {
-    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, arch: query.get("arch") !== "off" ? { x: -7.5, z: 464 } : undefined,
+    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, arch: query.get("arch") !== "off" ? { x: 0.4, z: 444 } : undefined, crust: query.get("crust") === "off" ? false : undefined,
     rockReach: Math.min(130, stage.quality.reach * 0.4),
     lifeReach: quality.tier === "ultra" || quality.tier === "high" ? 70 : 45,
     clearings: world.signatures.filter((s) => s.e === "reef").map((s) => ({ x: s.p[0], z: s.p[2], r: 12.5 })),
     corals: query.get("corals") !== "off",
   });
+  // where the reef's rock stands as a body of its own, the painted ground is sunk out of sight beneath it
+  if (reef.crust) stage.floor.setUnder(reef.crust.bounds);
   // the reef's landmark: the Court of Patterns, where the clearing was kept
   const court = courtAt ? await Court.create(terrain, media.flagship ? media : undefined, stage.medium, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed, quality.tier === "mobile" ? 1024 : 2048) : undefined;
   if (court) {
@@ -202,7 +204,7 @@ async function start(): Promise<void> {
   const masonry = [...(court?.solids() ?? []), ...(hoard?.solids() ?? [])];
   const close: Solid[] = [];
   const waters: Waters = {
-    floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9),
+    floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9, reef.floorAt(x, z)),
     solids: () => close,
   };
   const move = (kick: Kick, dt: number) => {
@@ -240,6 +242,7 @@ async function start(): Promise<void> {
   };
   stage.setPose(pose);
   place();
+  reef.fill(pose.x, pose.z);
   stage.fillFloor();
   stage.settle();
   window.__DV__ = {
@@ -253,6 +256,7 @@ async function start(): Promise<void> {
       if (above !== undefined) { stage.time = frozen ?? stage.time; pose.y = stage.surfaceAt(pose.x, pose.z).y + above; }
       stage.setPose(pose);
       place();
+      reef.fill(pose.x, pose.z);
       stage.fillFloor();
       stage.settle();
       return (shelve(pose.x, pose.z) ?? Promise.resolve()).then(() => place());

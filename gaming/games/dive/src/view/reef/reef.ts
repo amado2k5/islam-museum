@@ -10,6 +10,7 @@ import type { Media } from "../media";
 import type { Medium } from "../optics";
 import { Arch } from "./arch";
 import { type CoralContext, coralSet, coralsOfCell, samplesOf } from "./corals";
+import { Crust } from "./crust";
 import { ROCK_CELL, type RockContext, type RockPlacing, rockMaterial, rockSet, rocksOfCell } from "./rocks";
 import { type Item, Scatter } from "./scatter";
 import { Thicket } from "./thicket";
@@ -40,6 +41,8 @@ export interface ReefOptions {
   bommies?: RockContext["bommies"];
   /** a place on the fore-reef: a way under the reef is built over the groove nearest to it (view/reef/arch.ts) */
   arch?: { x: number; z: number };
+  /** false leaves the rocky ground as the painted slope it was (for telling what the crust adds); else how far it is made, metres */
+  crust?: false | { fine: number; coarse: number; keep: number };
 }
 
 export class Reef {
@@ -60,6 +63,8 @@ export class Reef {
   private at = new THREE.Vector2(1e9, 1e9);
   private species: string[] = [];
   arch?: Arch;
+  /** the rock of the reef as a body over its ground (crust.ts) */
+  crust?: Crust;
 
   private constructor(private readonly options: ReefOptions) {
     this.group.name = "reef";
@@ -80,8 +85,14 @@ export class Reef {
       reef.arch = arch;
       reef.group.add(arch.group);
     }
-    const keepClear = (x: number, z: number, r: number) => options.clearings.some((c) => Math.hypot(c.x - x, c.z - z) < c.r + r) || (arch?.inWay(x, z, r) ?? false);
+    const cleared = (x: number, z: number, r: number) => options.clearings.some((c) => Math.hypot(c.x - x, c.z - z) < c.r + r);
+    const keepClear = (x: number, z: number, r: number) => cleared(x, z, r) || (arch?.inWay(x, z, r) ?? false);
     reef.ctx = { terrain, seed, set, keepClear, bommies: options.bommies };
+    if (options.crust !== false) {
+      // (in the passage the walls keep their rock and lose their shelves: the way through stays as wide as it was made)
+      reef.crust = new Crust(terrain, seed, stone, { clear: (x, z) => cleared(x, z, 0.6), calm: (x, z) => arch?.inWay(x, z, 1.2) ?? false }, options.crust ?? { fine: 22, coarse: 76, keep: 150 });
+      reef.group.add(reef.crust.group);
+    }
     for (const i of [...set.by.stones, ...set.by.apron]) reef.loose.add(i);
     reef.rocks = new Scatter(
       models.map((m) => ({ name: `rock:${m.id}`, lods: m.lods, material: rockMaterial(m, stone), capacity: [8, 40, 240], near: [2.1, 7.5, 42], shadow: [true, true, true] })),
@@ -92,7 +103,7 @@ export class Reef {
     if (options.corals !== false) {
       const corals = coralSet(media.loaded("coral"), medium, seed);
       reef.species = corals.species.map((s) => s.name);
-      reef.coralCtx = { terrain, seed, rocks: set, samples: models.map((m, i) => samplesOf(m.lods[1] ?? m.lods[0]!, 2600, seed + i * 101)), set: corals, keepClear, footings: arch?.footings() };
+      reef.coralCtx = { terrain, seed, rocks: set, samples: models.map((m, i) => samplesOf(m.lods[1] ?? m.lods[0]!, 2600, seed + i * 101)), set: corals, keepClear, footings: arch?.footings(), crust: reef.crust };
       reef.corals = new Scatter(corals.kinds, options.lifeReach, 1.5);
       reef.kindNames = corals.kinds.map((k) => k.name);
       reef.group.add(reef.corals.group);
@@ -216,6 +227,17 @@ export class Reef {
     }
     rocks.update(x, y, z);
     corals?.update(x, y, z);
+    this.crust?.update(x, z);
+  }
+
+  /** Make all the rock wanted round a place at once (for a picture, or the first sight of the sea). */
+  fill(x: number, z: number): void {
+    this.crust?.fill(x, z);
+  }
+
+  /** No lower than this may a diver go over the reef's rock: the top of its crust, where it has one. */
+  floorAt(x: number, z: number): number {
+    return this.crust ? this.crust.floor(x, z) : -1e9;
   }
 
   info(): Record<string, unknown> {
@@ -228,6 +250,7 @@ export class Reef {
     const grass = this.corals?.group.children.filter((c) => c.name.startsWith("grass")).reduce((n, c) => n + (c as THREE.InstancedMesh).count, 0) ?? 0;
     return {
       arch: this.arch?.info() ?? null,
+      crust: this.crust?.info() ?? null,
       heads,
       grass, built: this.built, rocks: this.rocks?.items ?? 0, rocksDrawn: this.rocks?.drawn ?? [], species: this.species, colonies: this.corals?.items ?? 0, bodies: this.thicket.size, coloniesDrawn: this.corals?.drawn ?? [] };
   }

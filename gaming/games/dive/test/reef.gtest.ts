@@ -8,7 +8,7 @@ import { Arch } from "../src/view/reef/arch";
 import { type Item, Scatter, placing } from "../src/view/reef/scatter";
 
 const SEED = 20261208;
-const NEAR = { x: -7.5, z: 464 };
+const NEAR = { x: 0.4, z: 444 };
 
 function build(): { terrain: Terrain; arch: Arch } {
   // (the world's own seed; no gardens are levelled into this stretch of the fore-reef)
@@ -47,6 +47,23 @@ describe("the way under the reef", () => {
     const box = new THREE.Box3().setFromObject(arch.group);
     expect(box.max.y).toBeGreaterThan(arch.ceiling);
     expect(box.min.y).toBeLessThan(arch.ceiling);
+  });
+
+  it("is closed at the ends of its spans: no slit shows the sea through the rock", () => {
+    // a span is a sheet rolled into a tube, 197 points round and 57 along; at either end its outer and inner sides
+    // meet in a lip, where each place is two points that must stay in one spot after the rock is broken into lumps
+    const NU = 196;
+    const NV = 56;
+    for (const mesh of arch.group.children as THREE.Mesh[]) {
+      const p = mesh.geometry.getAttribute("position");
+      expect(p.count).toBe((NU + 1) * (NV + 1));
+      for (const j of [0, NV])
+        for (let i = 0; i <= NU / 2; i++) {
+          const a = j * (NU + 1) + i;
+          const b = j * (NU + 1) + NU - i;
+          expect(Math.hypot(p.getX(a) - p.getX(b), p.getY(a) - p.getY(b), p.getZ(a) - p.getZ(b))).toBeLessThan(1e-4);
+        }
+    }
   });
 
   it("keeps the reef's corals out of the swimmer's way and takes them on its own back", () => {

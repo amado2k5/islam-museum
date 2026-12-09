@@ -1,0 +1,500 @@
+{
+ "taken": "2026-12-09T04:28:39.640Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  8.5,
+  6.2,
+  6.9
+ ],
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [
+   1600,
+   900
+  ],
+  "css": [
+   1600,
+   900
+  ],
+  "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "errors": [],
+ "note": "Views of the fore-reef after its ground, walls and rims were rebuilt (review of 8 December 2026, task 1). Taken from the running page on a machine under other load: no frame rate was measured. 'crust' is the built rock of the walls: squares held and shown, triangles shown, squares made since the page opened, and the slowest of them in milliseconds.",
+ "views": {
+  "grooves-high": {
+   "pose": {
+    "x": 0,
+    "y": -2.6,
+    "z": 404,
+    "yaw": 3.141592653589793,
+    "pitch": -0.5235987755982988
+   },
+   "triangles": 19501114,
+   "drawCalls": 297,
+   "crust": {
+    "fine": 24,
+    "coarse": 83,
+    "fineShown": 22,
+    "coarseShown": 55,
+    "triangles": 503398,
+    "made": 145,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 137090
+  },
+  "wall-near": {
+   "pose": {
+    "x": 26.5,
+    "y": -8.9,
+    "z": 440,
+    "yaw": 2.530727415391778,
+    "pitch": -0.05235987755982989
+   },
+   "triangles": 20705579,
+   "drawCalls": 278,
+   "crust": {
+    "fine": 24,
+    "coarse": 93,
+    "fineShown": 24,
+    "coarseShown": 65,
+    "triangles": 607752,
+    "made": 171,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 138524
+  },
+  "wall-close": {
+   "pose": {
+    "x": 25.6,
+    "y": -9.3,
+    "z": 441,
+    "yaw": 3.5779249665883754,
+    "pitch": 0
+   },
+   "triangles": 20868675,
+   "drawCalls": 292,
+   "crust": {
+    "fine": 24,
+    "coarse": 93,
+    "fineShown": 24,
+    "coarseShown": 65,
+    "triangles": 607752,
+    "made": 171,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 138524
+  },
+  "wall-face": {
+   "pose": {
+    "x": 27.2,
+    "y": -8.6,
+    "z": 442,
+    "yaw": 1.5707963267948966,
+    "pitch": 0.08726646259971647
+   },
+   "triangles": 21228718,
+   "drawCalls": 272,
+   "crust": {
+    "fine": 24,
+    "coarse": 92,
+    "fineShown": 24,
+    "coarseShown": 65,
+    "triangles": 607752,
+    "made": 171,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 138524
+  },
+  "rim": {
+   "pose": {
+    "x": 31.5,
+    "y": -4.9,
+    "z": 436,
+    "yaw": 3.4033920413889427,
+    "pitch": -0.4886921905584123
+   },
+   "triangles": 20604419,
+   "drawCalls": 291,
+   "crust": {
+    "fine": 32,
+    "coarse": 92,
+    "fineShown": 32,
+    "coarseShown": 63,
+    "triangles": 668090,
+    "made": 179,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 138524
+  },
+  "slice-crest": {
+   "pose": {
+    "x": 10,
+    "y": -5.2,
+    "z": 418,
+    "yaw": 3.141592653589793,
+    "pitch": -0.2792526803190927
+   },
+   "triangles": 22063757,
+   "drawCalls": 313,
+   "crust": {
+    "fine": 32,
+    "coarse": 80,
+    "fineShown": 30,
+    "coarseShown": 46,
+    "triangles": 469028,
+    "made": 84,
+    "slowestMs": 48
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 142963
+  },
+  "arch-far": {
+   "pose": {
+    "x": -1.5,
+    "y": -6,
+    "z": 419,
+    "yaw": 3.141592653589793,
+    "pitch": -0.24434609527920614
+   },
+   "triangles": 21252343,
+   "drawCalls": 317,
+   "crust": {
+    "fine": 24,
+    "coarse": 79,
+    "fineShown": 22,
+    "coarseShown": 51,
+    "triangles": 458576,
+    "made": 110,
+    "slowestMs": 49
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 142963
+  },
+  "forereef": {
+   "pose": {
+    "x": 20,
+    "y": -4.6,
+    "z": 446,
+    "yaw": 3.141592653589793,
+    "pitch": -0.3490658503988659
+   },
+   "triangles": 20427914,
+   "drawCalls": 268,
+   "crust": {
+    "fine": 32,
+    "coarse": 79,
+    "fineShown": 32,
+    "coarseShown": 49,
+    "triangles": 544380,
+    "made": 100,
+    "slowestMs": 49
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 144045
+  },
+  "slice-arrival": {
+   "pose": {
+    "x": 3,
+    "y": -8.3,
+    "z": 362,
+    "yaw": 6.14355896702004,
+    "pitch": -0.017453292519943295
+   },
+   "triangles": 18496412,
+   "drawCalls": 261,
+   "crust": {
+    "fine": 24,
+    "coarse": 86,
+    "fineShown": 6,
+    "coarseShown": 58,
+    "triangles": 371458,
+    "made": 186,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 124773
+  },
+  "slice-court": {
+   "pose": {
+    "x": 2.5,
+    "y": -8.4,
+    "z": 351.5,
+    "yaw": 6.178465552059927,
+    "pitch": -0.03490658503988659
+   },
+   "triangles": 17237884,
+   "drawCalls": 230,
+   "crust": {
+    "fine": 16,
+    "coarse": 89,
+    "fineShown": 0,
+    "coarseShown": 57,
+    "triangles": 324474,
+    "made": 188,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 128351
+  },
+  "passage-mouth": {
+   "pose": {
+    "x": -1.1,
+    "y": -9.3,
+    "z": 435.5,
+    "yaw": 2.9670597283903604,
+    "pitch": 0.06981317007977318
+   },
+   "triangles": 20904309,
+   "drawCalls": 294,
+   "crust": {
+    "fine": 24,
+    "coarse": 83,
+    "fineShown": 24,
+    "coarseShown": 55,
+    "triangles": 532100,
+    "made": 122,
+    "slowestMs": 49
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 160893
+  },
+  "passage-in": {
+   "pose": {
+    "x": -0.3,
+    "y": -9.6,
+    "z": 441.5,
+    "yaw": 2.9670597283903604,
+    "pitch": 0.17453292519943295
+   },
+   "triangles": 19567908,
+   "drawCalls": 264,
+   "crust": {
+    "fine": 24,
+    "coarse": 82,
+    "fineShown": 24,
+    "coarseShown": 55,
+    "triangles": 532100,
+    "made": 122,
+    "slowestMs": 49
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 150825
+  },
+  "passage-swim": {
+   "pose": {
+    "x": 2.5574593260628715,
+    "y": -8.857475371536449,
+    "z": 454.4170679586446,
+    "yaw": 2.9670597283903604,
+    "pitch": 0
+   },
+   "triangles": 20909022,
+   "drawCalls": 281,
+   "crust": {
+    "fine": 24,
+    "coarse": 79,
+    "fineShown": 24,
+    "coarseShown": 54,
+    "triangles": 544898,
+    "made": 130,
+    "slowestMs": 62
+   },
+   "arch": {
+    "at": [
+     0.15,
+     -10.86,
+     444
+    ],
+    "along": [
+     0.17,
+     0.99
+    ],
+    "ceiling": -5.58,
+    "triangles": 43904,
+    "footings": 232
+   },
+   "colonies": 150825,
+   "swam": {
+    "x": 1.9792132694226645,
+    "y": -9.3,
+    "z": 452.7987271434112,
+    "speed": 2.399999998814501,
+    "floor": -11.902770186138941,
+    "entered": 0
+   }
+  }
+ }
+}

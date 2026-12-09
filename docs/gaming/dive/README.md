@@ -34,7 +34,7 @@ All commands from `gaming/`.
 |---|---|
 | Compile the world from the museum's graph (output git-ignored, `games/dive/data/generated/`) | `npm run dive:compile -- --cache <a cache folder>` |
 | Types | `npx tsc -p tsconfig.json --noEmit` |
-| DIVE's tests (75 on 8 December 2026: data, life, court, reef, diver) | `npx vitest run games/dive` |
+| DIVE's tests (91 on 8 December 2026: data, life, court, reef, crust, diver) | `npx vitest run games/dive` |
 | The whole games suite | `npm test` |
 | The strings in seven languages | `npm run strings` |
 | The release: build, check, serve on the local host, open in Chrome | `npm run dive:build`, `npm run dive:check`, `npm run dive:serve`, `npm run dive:smoke` (`release-and-deploy.md`) |
@@ -42,7 +42,7 @@ All commands from `gaming/`.
 | Pictures of the running page | `npx tsx --tsconfig tsconfig.json games/dive/tools/shot.ts <out dir> [--only a,b] [--q high\|ultra\|balanced\|mobile] [--w px] [--h px] [--pose "name=x,y,z,yawDeg,pitchDeg;..."] [--seq N:ms] [--fps] [--hud] [--query "..."]` |
 | A recording and measurement of the page's own sound | `npx tsx --tsconfig tsconfig.json games/dive/tools/hear.ts <out dir> [--seconds 14]` |
 
-The page reads these from its address: `q=<tier>`, `t=<seconds>` (frozen time), `lang=<code>`, `comfort`, and `media=off`, `court=off`, `hoard=off`, `arch=off`, `life=off`, `motes=off`, `hud=off` to leave one thing out.
+The page reads these from its address: `q=<tier>`, `t=<seconds>` (frozen time), `lang=<code>`, `comfort`, and `media=off`, `court=off`, `hoard=off`, `arch=off`, `crust=off` (the reef's walls as the painted slope they were, for telling what the built rock adds), `life=off`, `motes=off`, `hud=off` to leave one thing out.
 
 The camera's yaw: looking along (sin ψ, 0, −cos ψ); 0 is north (−Z), 180° is south (+Z). The tool takes degrees.
 
@@ -88,7 +88,7 @@ Not built at all yet: the four diver characters, click-to-swim, labels, the insp
 - `src/view/stage.ts`: renderer, lights, exposure and white balance, the diver's lamp, the composed picture (shafts, bloom, waterline).
 - `src/view/{optics,sea,waves,surface}.ts`: the water's optics, the wave cascade, caustics, the surface and backdrop.
 - `src/view/{floor,surfaces,media,motes}.ts`: the photographed ground, shared material rules, the media pack loader, what hangs in the water.
-- `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`, `thicket.ts` (the bodies of the coral colonies, for the diver).
+- `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`, `thicket.ts` (the bodies of the coral colonies, for the diver), `crust.ts` (the rock of the reef's walls and rims as a solid over the ground: shelves that overhang, the corals' footing on a wall, what stops a diver there). The plan of the fore-reef (spurs as lobes, grooves between them) is in `src/data/terrain.ts` (`spurAt`, `grooveAt`); `tools/relief.ts` draws it as a map and in section.
 - `src/view/court/`: `court.ts`, `patterns.ts`, `astrolabe.ts`, `hoard.ts`.
 - `src/view/life/`: fish, schools, turtle, manta, jellies and their behaviour.
 - `src/ui/`: `diver.ts` (how the diver moves and what is solid to them), `plaques.ts` (the cards), `sound.ts`, `dive.css`.
@@ -118,7 +118,7 @@ Pictures of animals are taken by going to the animal, not to a place: `shot.ts -
 
 ## 8. What is owed, in order
 
-**An outside review of 8 December 2026 did not approve the slice** (six blockers, seven major findings). Its findings, the builder's reading of each and the order of work that now leads are in `review-2026-12-08-chatgpt.md`: the reef's ground first, then the coral library, the arrival, Nasrid pieces from documents, the animals, one documented astrolabe, light and materials, the court made part of the reef, the optics, and a second outside review. No part of the sea is added and no species until the slice passes. The list below is what was owed before that review; its first point is replaced by the review's order and the rest wait behind it.
+**An outside review of 8 December 2026 did not approve the slice** (six blockers, seven major findings). Its findings, the builder's reading of each and the order of work that now leads are in `review-2026-12-08-chatgpt.md`: the reef's ground first, then the coral library, the arrival, Nasrid pieces from documents, the animals, one documented astrolabe, light and materials, the court made part of the reef, the optics, and a second outside review. No part of the sea is added and no species until the slice passes. The first of those tasks, the reef's ground, was done in its first form the same night (grooves that wind and fork, walls and rims of solid rock with shelves that overhang); what it shows and what is still wrong with it are in section 5a of that record, and no outside reviewer has seen it. The list below is what was owed before that review; its first point is replaced by the review's order and the rest wait behind it.
 
 1. The points of `visual-comparison-2026-12-08.md` section 9, in that order. Points 3 to 5 (grown corals, capitals, cornice) were reworked on the evening of 8 December 2026 and what remains of each is written under it; next come the plaster's motif and the capitals' leafwork from documented Nasrid forms, the astrolabe's metal and rete, and scanned rock at arm's length, which needs the media pack built again. No independent reviewer has yet seen the rework, and its frame rate is not measured.
 2. *Heliopora coerulea* when the request limit lifts: `fetch.py --record`, choose its orientation from the preview renders, `build_models.py --only heliopora-coerulea`, add it to `SCANS` in `corals.ts`, `manifest.py`.

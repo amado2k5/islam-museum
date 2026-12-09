@@ -7,6 +7,7 @@
 import * as THREE from "three/webgpu";
 import { attribute, cameraPosition, cross, dFdx, dFdy, dot, float, min, mix, mx_fractal_noise_float, mx_noise_float, normalize, normalWorld, positionWorld, sign, sin, smoothstep, texture, transformNormalToView, vec2, vec3, vertexColor } from "three/tsl";
 import { CHUNK_SIZE } from "../data/compile";
+import { crustShare, sunkAmong } from "./reef/crust";
 import { type Terrain, WORLD_RADIUS, sectorAt } from "../data/terrain";
 import type { Eco } from "../data/types";
 import type { Media } from "./media";
@@ -120,6 +121,8 @@ export class Floor {
   readonly group = new THREE.Group();
   private readonly squares = new Map<string, Square>();
   private readonly material: THREE.MeshStandardNodeMaterial;
+  /** where the reef's rock stands as a body over the ground (view/reef/crust.ts), the ground is sunk beneath it: all but where this says the rock is kept away */
+  private under?: { clear(x: number, z: number): boolean };
   /** `reach` is how many metres from the diver the floor is drawn. */
   constructor(private readonly terrain: Terrain, private reach: number, media?: Media) {
     this.material = floorMaterial(media);
@@ -127,6 +130,15 @@ export class Floor {
 
   setReach(reach: number): void {
     this.reach = reach;
+  }
+  /** Sink the ground under the reef's built rock from now on (what is already made is made again). */
+  setUnder(under: { clear(x: number, z: number): boolean } | undefined): void {
+    this.under = under;
+    for (const sq of this.squares.values()) {
+      this.group.remove(sq.mesh);
+      sq.mesh.geometry.dispose();
+    }
+    this.squares.clear();
   }
   /** Make at most one square a call (the nearest missing one), and let go of those out of reach. Returns true while work remains. */
   update(x: number, z: number): boolean {
@@ -183,6 +195,20 @@ export class Floor {
     const h = new Float32Array(w * w);
     for (let j = 0; j < w; j++) for (let i = 0; i < w; i++) h[j * w + i] = this.terrain.height(x0 + (i - 1) * step, z0 + (j - 1) * step);
     const ring = 4 * cells;
+    const under = this.under;
+    // the rock's share of every point, one past every edge as the heights are (asked for only where the ground is
+    // rock, and then for the four places the steepness is read from), and the ground's rock itself
+    const height = (x: number, z: number): number => this.terrain.height(x, z);
+    const rocks = new Float32Array(w * w);
+    const share = under ? new Float32Array(w * w) : undefined;
+    for (let j = 0; j < w; j++)
+      for (let i = 0; i < w; i++) {
+        const x = x0 + (i - 1) * step;
+        const z = z0 + (j - 1) * step;
+        const rocky = this.terrain.rock(x, z);
+        rocks[j * w + i] = rocky;
+        if (share && under && rocky > 0.3 && !under.clear(x, z)) share[j * w + i] = crustShare(height, rocky, x, z);
+      }
     const positions = new Float32Array((n * n + ring) * 3);
     const normals = new Float32Array((n * n + ring) * 3);
     const colours = new Float32Array((n * n + ring) * 3);
@@ -194,7 +220,9 @@ export class Floor {
         const o = (j * n + i) * 3;
         const x = x0 + i * step;
         const z = z0 + j * step;
-        const y = h[(j + 1) * w + i + 1]!;
+        let y = h[(j + 1) * w + i + 1]!;
+        const rocky = rocks[(j + 1) * w + i + 1]!;
+        if (share) y -= sunkAmong(share, w, i + 1, j + 1);
         positions[o] = x;
         positions[o + 1] = y;
         positions[o + 2] = z;
@@ -206,7 +234,7 @@ export class Floor {
         normals[o] = -dx / l;
         normals[o + 1] = (2 * step) / l;
         normals[o + 2] = -dz / l;
-        rock[j * n + i] = this.terrain.rock(x, z);
+        rock[j * n + i] = rocky;
         const s = sectorAt(x, z);
         const a = Math.hypot(x, z) < 150 ? GROUND.surface : GROUND[s.main.eco];
         const b = GROUND[s.other.eco];

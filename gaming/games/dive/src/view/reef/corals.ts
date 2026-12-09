@@ -586,6 +586,8 @@ export interface CoralContext {
   keepClear(x: number, z: number, r: number): boolean;
   /** places that are not rock of the reef but hold coral all the same (masonry); a height of 1e9 means "on the ground here" */
   footings?: readonly { x: number; y: number; z: number; nx: number; ny: number; nz: number; cover: number; most?: number }[];
+  /** the rock of the walls as a body of its own (crust.ts): where it stands, colonies take hold of its surface and not of the ground under it */
+  crust?: { covers(x: number, z: number): boolean; spots(x0: number, z0: number, x1: number, z1: number): readonly { x: number; y: number; z: number; nx: number; ny: number; nz: number }[] };
 }
 
 interface Spot {
@@ -600,6 +602,9 @@ interface Spot {
   taken: boolean;
   /** the largest colony this footing can carry, metres (masonry ledges are narrow) */
   most?: number;
+  /** which way a colony grows from it, where that is not straight out of the rock: on a sheer face a colony leans
+   * out and up toward the light, it does not stand flat against the wall */
+  grow?: [number, number, number];
 }
 const Y = new THREE.Vector3(0, 1, 0);
 const q = new THREE.Quaternion();
@@ -614,7 +619,8 @@ const smooth = (a: number, b: number, t: number): number => {
 
 /** One colony set on a spot. */
 function colony(sp: Species, s: Spot, size: number, colour: RGB, rnd: () => number, variant: number): Item {
-  up.set(s.nx * sp.along, s.ny * sp.along + (1 - sp.along), s.nz * sp.along).normalize();
+  const g = s.grow ?? [s.nx, s.ny, s.nz];
+  up.set(g[0] * sp.along, g[1] * sp.along + (1 - sp.along), g[2] * sp.along).normalize();
   q.setFromUnitVectors(Y, up);
   // a fan stands across the surge, which runs up and down the reef's slope
   const turn = sp.across ? Math.atan2(s.x, s.z) + (rnd() - 0.5) * 0.7 : rnd() * Math.PI * 2;
@@ -691,9 +697,17 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
       if (rockiness < 0.5 || rnd() > rockiness * 0.8 || ctx.keepClear(x, z, 0.5)) continue;
       const y = ctx.terrain.height(x, z);
       if (y > -3.6 || inside(x, y + 0.1, z, -1)) continue;
+      if (ctx.crust?.covers(x, z)) continue;
       const nn = ctx.terrain.normal(x, z, 0.8);
       spots.push({ x, y, z, nx: nn[0], ny: nn[1], nz: nn[2], cover: 0.8, taken: false });
     }
+  // the walls: their rock stands as a body over the ground, and a colony takes hold of that (two in five of its points)
+  for (const s of ctx.crust?.spots(x0, z0, x0 + cell, z0 + cell) ?? []) {
+    if (rnd() > 0.4 || s.ny < -0.25 || s.y > -3.6 || ctx.keepClear(s.x, s.z, 0.5) || inside(s.x, s.y + 0.1, s.z, -1)) continue;
+    // (out of a sheer face a colony grows up and outward, and no great one hangs there)
+    const l = Math.hypot(s.nx, s.ny + 0.8, s.nz);
+    spots.push({ x: s.x, y: s.y, z: s.z, nx: s.nx, ny: s.ny, nz: s.nz, cover: 0.8, taken: false, grow: [s.nx / l, (s.ny + 0.8) / l, s.nz / l], most: s.ny < 0.35 ? 0.8 : undefined });
+  }
 
   for (const f of ctx.footings ?? []) {
     if (f.x < x0 || f.x >= x0 + cell || f.z < z0 || f.z >= z0 + cell) continue;

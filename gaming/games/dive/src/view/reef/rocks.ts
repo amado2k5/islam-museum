@@ -114,9 +114,10 @@ export function rockMaterial(model: Model, stone: Pair): THREE.MeshStandardNodeM
 /**
  * The same reef rock on a shape that is not a scan (a span of rock built by rule, view/reef/arch.ts): its own
  * normal where a scan has its normal map, and the depth of its own hollows (the `cavity` its maker measured) where
- * a scan has the dark of its photographed cracks. `life` is how much of the reef's crust it carries.
+ * a scan has the dark of its photographed cracks. `life` is how much of the reef's crust it carries; `silt` how
+ * pale the fine sediment lies on what faces up (less on rock that runs on into the ground beside it).
  */
-export function builtRockMaterial(stone: Pair, life: number): THREE.MeshStandardNodeMaterial {
+export function builtRockMaterial(stone: Pair, life: number, silt = 0.5): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const relief = normalWorld;
   const p = positionWorld;
@@ -136,7 +137,7 @@ export function builtRockMaterial(stone: Pair, life: number): THREE.MeshStandard
   const grown = crusted(colour, normalize(mix(k.normal, close.normal, 0.4)), p, where, grain.mul(0.7).add(0.3).mul(shade.mul(0.5).add(0.5)));
   colour = grown.colour;
   const settled = smoothstep(0.86, 0.98, relief.y).mul(smoothstep(-0.2, 0.5, mx_noise_float(p.mul(0.9))));
-  colour = mix(colour, vec3(0.78, 0.74, 0.64), settled.mul(0.5));
+  colour = mix(colour, vec3(0.78, 0.74, 0.64), settled.mul(silt));
   material.colorNode = colour;
   material.normalNode = (cameraViewMatrix as unknown as { transformDirection(v: V3): V3 }).transformDirection(grown.normal);
   material.roughnessNode = k.rough.mul(0.3).add(0.62);

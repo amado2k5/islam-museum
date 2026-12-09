@@ -175,6 +175,108 @@ function patchReefs(x: number, z: number, seed: number): number {
 }
 
 /**
+ * The spurs of the fore-reef, each a body of its own. The reef front is divided among them as a field is among
+ * its neighbours: every spur has a seeded middle, a point belongs to the spur whose middle is nearest, and the
+ * grooves are the borders between them. Measured four times as long down the slope as across it, so a spur is a
+ * long lobe; the borders then fork, join, end blind against the next spur's head and leave no two spurs one
+ * width, which a row of parallel cuts never does. (It was one sine put through one step at first, and every groove
+ * was the same straight trench: the outside review of 8 December 2026, finding D01.)
+ */
+const SPURS = 156;
+/** metres from the summit at which a spur is SPUR_WIDE across, and how many times longer than wide it is */
+const SPUR_AT = 470;
+const SPUR_WIDE = (2 * Math.PI * SPUR_AT) / SPURS;
+const SPUR_LONG = 4.2;
+function spurAt(x: number, z: number, r: number, seed: number): { across: number; own: number } {
+  // (the field leans and wanders, so that no line of it is straight for long)
+  const u = ((Math.atan2(z, x) + Math.PI) / (2 * Math.PI)) * SPURS + (fbm(x * 0.012 + 1.7, z * 0.012 - 6.1, seed + 71, 3) - 0.5) * 1.5 + (fbm(x * 0.037 - 5.1, z * 0.037 + 2.4, seed + 74, 2) - 0.5) * 0.62;
+  const v = r / (SPUR_WIDE * SPUR_LONG) + (fbm(x * 0.01 - 3.3, z * 0.01 + 8.2, seed + 72, 2) - 0.5) * 0.7 + (fbm(x * 0.033 + 7.4, z * 0.033 - 0.8, seed + 76, 2) - 0.5) * 0.3;
+  const iu = Math.floor(u);
+  const iv = Math.floor(v);
+  const pu = SPUR_PU;
+  const pv = SPUR_PV;
+  let d1 = 1e9;
+  let mine = 0;
+  let own = 0;
+  for (let i = iu - 1, k = 0; i <= iu + 1; i++)
+    for (let j = iv - 1; j <= iv + 1; j++, k++) {
+      const wi = ((i % SPURS) + SPURS) % SPURS;
+      pu[k] = i + 0.15 + 0.7 * latticeHash(wi, j, seed + 211);
+      pv[k] = j + 0.15 + 0.7 * latticeHash(wi, j, seed + 213);
+      const d = (u - pu[k]!) * (u - pu[k]!) + (v - pv[k]!) * (v - pv[k]!);
+      if (d < d1) {
+        d1 = d;
+        mine = k;
+        own = latticeHash(wi, j, seed + 215);
+      }
+    }
+  // how far it is to the nearest border of this spur, in metres on the ground whichever way that border runs:
+  // the least over its neighbours of the distance to the line that lies midway between the two middles
+  const wide = (SPUR_WIDE * r) / SPUR_AT;
+  const long = SPUR_WIDE * SPUR_LONG;
+  // (a soft least, so the head of a spur is rounded where two borders meet and not a prow)
+  let sum = 0;
+  for (let k = 0; k < 9; k++) {
+    if (k === mine) continue;
+    const nu = pu[k]! - pu[mine]!;
+    const nv = pv[k]! - pv[mine]!;
+    const n = Math.hypot(nu, nv);
+    const d = (u - pu[k]!) * (u - pu[k]!) + (v - pv[k]!) * (v - pv[k]!);
+    sum += Math.exp(-0.8 * ((d - d1) / (2 * n) / Math.hypot(nu / n / wide, nv / n / long)));
+  }
+  return { across: Math.max(0, -Math.log(sum) / 0.8), own };
+}
+const SPUR_PU = new Float64Array(9);
+const SPUR_PV = new Float64Array(9);
+/**
+ * A groove of the fore-reef at a point, and the spur beside it. A groove is not a cut: it opens into bays of sand
+ * and closes to a cleft or to nothing where two spurs have grown together, each of its walls is the flank of a
+ * different spur and has that spur's own slope and ledge, and its rim is scalloped.
+ */
+export interface Groove {
+  /** metres from the middle of the groove's floor to here, measured across it */
+  across: number;
+  /** half the width of the sand floor, metres (0 where the groove has closed to a cleft) */
+  floor: number;
+  /** how far up from the floor to the spur's back this point is, 0..1 and a little over on a spur's crown */
+  rise: number;
+  /** how deep the groove is here, floor to rim, metres */
+  depth: number;
+  /** 0 on the sand of the floor, 1 on the rock of wall and spur */
+  rock: number;
+  /** a number of the spur's own, 0..1 */
+  own: number;
+}
+let lastGroove: { x: number; z: number; seed: number; g: Groove } | undefined;
+export function grooveAt(x: number, z: number, r: number, seed: number): Groove {
+  // (the ground asks twice at each point, once for its height and once for its rock)
+  if (lastGroove && lastGroove.x === x && lastGroove.z === z && lastGroove.seed === seed) return lastGroove.g;
+  const spur = spurAt(x, z, r, seed);
+  // the rim is scalloped: small bays and buttresses a few metres apart
+  const scallop = (fbm(x * 0.19 + 3.3, z * 0.19 - 1.4, seed + 83, 2) - 0.5) * 1.5 + (fbm(x * 0.43 - 6.2, z * 0.43 + 8.1, seed + 85, 2) - 0.5) * 0.45;
+  // (the middle of the groove keeps its line: a scallop there would dam the sand)
+  const across = Math.max(0, spur.across + scallop * smooth(0, 1.6, spur.across));
+  // how open it is: a bay of sand six metres wide in one place, a cleft or nothing at all in another
+  const open = 1.5 + (fbm(x * 0.021 + 4.4, z * 0.021 + 7.9, seed + 79, 3) - 0.5) * 5.2;
+  const floor = Math.max(0, open);
+  const depth = (5.2 + (fbm(x * 0.016 - 2.8, z * 0.016 + 5.5, seed + 87, 2) - 0.5) * 3.8) * smooth(-0.8, 0.5, open);
+  // each wall is one spur's flank: as wide and as ledged as that spur is
+  const own = spur.own * 61.7;
+  const wall = 1.6 + fbm(x * 0.031 + own, z * 0.031 - own, seed + 89, 2) * 2.0;
+  const ledge = fbm(x * 0.027 - own, z * 0.027 + own * 0.7, seed + 91, 2);
+  const t = clamp01((across - floor) / wall);
+  // a riser, a tread, a riser; where the ledge is faint the wall is one face
+  const level = 0.3 + 0.4 * ledge;
+  const stepped = level * smooth(0, 0.36, t) + (1 - level) * smooth(0.58, 1, t) + 0.05 * smooth(0.3, 0.64, t) * (1 - level);
+  const face = lerp(smooth(0, 1, t), stepped, smooth(0.35, 0.6, fbm(x * 0.05 + own * 2, z * 0.05 + 1.1, seed + 93, 2)));
+  // the back of the spur is not a table: it swells toward its middle
+  const crown = 0.16 * smooth(0, 5.5, across - floor - wall);
+  const g = { across, floor, rise: face + crown, depth, rock: smooth(-0.6, -0.1, across - floor), own: spur.own };
+  lastGroove = { x, z, seed, g };
+  return g;
+}
+
+/**
  * The relief of the reef, on top of its profile: sand channels and patch reefs on the terrace, spur and groove on
  * the fore-reef. Three scales on purpose: a diver reads the channels from far off, the mounds from thirty metres,
  * and their lumps from three.
@@ -187,17 +289,20 @@ function reefRelief(x: number, z: number, r: number, seed: number): number {
     y -= ch * 2.3 * terrace;
     y += patchReefs(x, z, seed) * terrace * (1 - ch);
   }
-  const fore = smooth(REEF.crest - 70, REEF.crest + 5, r) * (1 - smooth(REEF.foot - 15, REEF.foot + 45, r));
+  const fore = foreReef(r);
   if (fore > 0) {
-    // about a hundred and fifty spurs round the mountain: twenty metres from one to the next at the crest
-    const wob = (fbm(x * 0.012 + 1.7, z * 0.012 - 6.1, seed + 71, 3) - 0.5) * 2.6;
-    const u = Math.abs(Math.sin(Math.atan2(z, x) * 75 + wob));
-    const spur = smooth(0.1, 0.5, u);
-    y += fore * (spur * 5.6 - 1.7);
-    y += fore * spur * (fbm(x * 0.07 - 2.2, z * 0.07 + 4.4, seed + 99, 3) - 0.5) * 3.2;
+    const g = grooveAt(x, z, r, seed);
+    // the rim of a groove stands about three metres over the reef's profile and its floor as deep below the rim
+    // as the groove is there: where a groove closes, its floor comes up to the spurs and they are one
+    y += fore * (2.95 - g.depth * (1 - g.rise));
+    // the back of a spur: its own height, swells fourteen metres across, knolls five metres across; nothing on the sand
+    const back = smooth(0.55, 1, g.rise);
+    y += fore * back * ((g.own - 0.5) * 1.7 * smooth(0.5, 5, g.across - g.floor) + (fbm(x * 0.07 - 2.2, z * 0.07 + 4.4, seed + 99, 3) - 0.5) * 3.2 + (fbm(x * 0.19 + 6.6, z * 0.19 - 3.9, seed + 101, 2) - 0.5) * 1.3);
   }
   return y;
 }
+/** How much of the fore-reef's relief a ring at this distance from the summit carries: none on the flat, all of it between crest and wall. */
+const foreReef = (r: number): number => smooth(REEF.crest - 70, REEF.crest + 5, r) * (1 - smooth(REEF.foot - 15, REEF.foot + 45, r));
 
 /** How much of the ground at a point is reef (0..1): the reef's own slope, and the whole of the shallow platform round the summit. */
 export function reefShare(x: number, z: number): number {
@@ -215,11 +320,8 @@ export function reefRock(x: number, z: number, seed: number): number {
   let rock = 0;
   const terrace = 1 - smooth(REEF.crest - 40, REEF.crest + 30, r);
   if (terrace > 0) rock = Math.max(rock, terrace * smooth(0.1, 0.5, patchReefs(x, z, seed)) * (1 - sandChannel(x, z, seed)));
-  const fore = smooth(REEF.crest - 70, REEF.crest + 5, r) * (1 - smooth(REEF.foot - 15, REEF.foot + 45, r));
-  if (fore > 0) {
-    const wob = (fbm(x * 0.012 + 1.7, z * 0.012 - 6.1, seed + 71, 3) - 0.5) * 2.6;
-    rock = Math.max(rock, fore * smooth(0.2, 0.55, Math.abs(Math.sin(Math.atan2(z, x) * 75 + wob))));
-  }
+  const fore = foreReef(r);
+  if (fore > 0) rock = Math.max(rock, fore * grooveAt(x, z, r, seed).rock);
   rock = Math.max(rock, smooth(REEF.wall - 10, REEF.wall + 10, r) * (1 - smooth(REEF.foot + 20, REEF.foot + 120, r)) * 0.8);
   return rock * reef;
 }

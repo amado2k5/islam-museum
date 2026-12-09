@@ -7,7 +7,7 @@
 // reef's own limestone (rocks.ts), so a span and the spurs it stands on are one material; corals take the top of
 // it, and the things that like shade take its underside.
 //
-// Where it stands is found, not told: the lowest line of the groove nearest the place asked for.
+// Where it stands is found, not told: the middle of the floor of the groove nearest the place asked for.
 import * as THREE from "three/webgpu";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
@@ -49,17 +49,24 @@ export class Arch {
   static create(terrain: Terrain, stone: Pair, seed: number, near: { x: number; z: number }): Arch {
     const arch = new Arch();
     arch.group.name = "arch";
+    // (a groove has a floor of sand some metres wide, not a lowest line: its middle is the middle of that floor)
     const lowest = (z: number): number => {
-      let best = near.x;
+      const hs: number[] = [];
       let low = 1e9;
-      for (let x = near.x - 7; x <= near.x + 7; x += 0.25) {
-        const h = terrain.height(x, z);
+      let at = 0;
+      for (let k = 0; k <= 56; k++) {
+        const h = terrain.height(near.x - 7 + k * 0.25, z);
+        hs.push(h);
         if (h < low) {
           low = h;
-          best = x;
+          at = k;
         }
       }
-      return best;
+      let a = at;
+      let b = at;
+      while (a > 0 && hs[a - 1]! < low + 0.35) a--;
+      while (b < 56 && hs[b + 1]! < low + 0.35) b++;
+      return near.x - 7 + ((a + b) / 2) * 0.25;
     };
     const x0 = lowest(near.z - 7);
     const x1 = lowest(near.z + 7);
@@ -236,16 +243,24 @@ function span(terrain: Terrain, seed: number, cx: number, cz: number, dx: number
   return { geometry, under, balls };
 }
 
-/** The seam where the ring closes carries the same normal on both of its copies, so no line of light shows on it. */
+/**
+ * The seam where the ring closes carries the same normal on both of its copies, so no line of light shows on it.
+ * And at either end of the span, where its outer and inner sides come together in a lip, each place of the lip is
+ * two points (one of each side) in one spot: they are given one normal, so that when the rock is broken into
+ * lumps along its normals the two move as one and the lip does not open. (It did: the outside review of 8
+ * December 2026 saw the sea through the far span, a blue line along its end.)
+ */
 function weld(geometry: THREE.BufferGeometry, NU: number, NV: number): void {
   const n = geometry.getAttribute("normal") as THREE.BufferAttribute;
   const v = new THREE.Vector3();
-  for (let j = 0; j <= NV; j++) {
-    const a = j * (NU + 1);
-    const b = a + NU;
-    v.set(n.getX(a) + n.getX(b), n.getY(a) + n.getY(b), n.getZ(a) + n.getZ(b)).normalize();
+  const one = (a: number, b: number): void => {
+    v.set(n.getX(a) + n.getX(b), n.getY(a) + n.getY(b), n.getZ(a) + n.getZ(b));
+    if (v.lengthSq() < 1e-12) v.set(n.getX(a), n.getY(a), n.getZ(a));
+    v.normalize();
     n.setXYZ(a, v.x, v.y, v.z);
     n.setXYZ(b, v.x, v.y, v.z);
-  }
+  };
+  for (let j = 0; j <= NV; j++) one(j * (NU + 1), j * (NU + 1) + NU);
+  for (const j of [0, NV]) for (let i = 0; i <= NU / 2; i++) one(j * (NU + 1) + i, j * (NU + 1) + NU - i);
   n.needsUpdate = true;
 }
