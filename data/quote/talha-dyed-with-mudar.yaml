@@ -1,0 +1,74 @@
+id: quote/talha-dyed-with-mudar
+class: quote
+label:
+  ar: "يا أمير المؤمنين إنما صبغناه بمدر"
+  en: "Commander of the faithful, we only dyed it with mudar"
+  ur: "اے امیر المومنین، ہم نے اسے صرف مدر سے رنگا ہے"
+  fr: "Commandeur des croyants, nous ne l'avons teint qu'avec du mudar"
+  es: "Comandante de los creyentes, solo lo hemos teñido con mudar"
+  tr: "Emîrü'l-mü'minîn, biz onu ancak mudar ile boyadık"
+  id: "Wahai Amirul Mukminin, kami hanya mewarnainya dengan mudar"
+summary:
+  ar: "أجاب بها طلحة عمر بن الخطاب حين سأله عن ثوبين مصبوغين عليه وهو محرم؛ فذكره عمر بأنهم أئمة يقتدي بهم الناس."
+  en: "Talha answered Umar ibn al-Khattab with this when asked about two dyed garments he wore in ihram; Umar reminded him that they were leaders whose example people follow."
+  ur: "طلحہ نے عمر بن خطاب کو یہ جواب دیا جب انہوں نے احرام کی حالت میں ان کے دو رنگے کپڑوں کے بارے میں پوچھا؛ عمر نے یاد دلایا کہ وہ رہنما ہیں جن کی لوگ پیروی کرتے ہیں۔"
+  fr: "Talha répondit ainsi à 'Umar ibn al-Khattâb, qui lui demanda raison de deux vêtements teints qu'il portait en état d'ihrâm ; 'Umar lui rappela qu'ils étaient des guides que les gens imitent."
+  es: "Talha respondió así a 'Umar ibn al-Jattab, que le preguntó por dos prendas teñidas que llevaba en ihram; 'Umar le recordó que eran guías a quienes la gente imita."
+  tr: "Talha, ihramdayken üzerindeki boyalı iki elbiseyi soran Ömer b. el-Hattâb'a böyle cevap verdi; Ömer ona insanların örnek aldığı önderler olduklarını hatırlattı."
+  id: "Thalhah menjawab 'Umar bin al-Khaththab demikian ketika ditanya tentang dua pakaian berwarna yang dikenakannya dalam keadaan ihram; 'Umar mengingatkannya bahwa mereka para pemimpin yang diteladani orang."
+text:
+  original:
+    lang: ar
+    text: "يا أمير المؤمنين إنما صبغناه بمدر"
+  translations:
+    en:
+      text: "Commander of the faithful, we only dyed it with mudar"
+      license: AI-GENERATED
+    ur:
+      text: "اے امیر المومنین، ہم نے اسے صرف مدر سے رنگا ہے"
+      license: AI-GENERATED
+    fr:
+      text: "Commandeur des croyants, nous ne l'avons teint qu'avec du mudar"
+      license: AI-GENERATED
+    es:
+      text: "Comandante de los creyentes, solo lo hemos teñido con mudar"
+      license: AI-GENERATED
+    tr:
+      text: "Emîrü'l-mü'minîn, biz onu ancak mudar ile boyadık"
+      license: AI-GENERATED
+    id:
+      text: "Wahai Amirul Mukminin, kami hanya mewarnainya dengan mudar"
+      license: AI-GENERATED
+attributions:
+- entity: person/talha-ibn-ubaydullah
+  standing: traditional
+  confidence: high
+  rank: 10
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: conversation
+  occasion:
+    ar: "سأله عمر عن ثوبين مصبوغين عليه وهو محرم"
+    en: "Umar asked him about the two dyed garments he wore while in ihram"
+    ur: "عمر نے احرام کی حالت میں ان کے دو رنگے کپڑوں کے بارے میں پوچھا"
+    fr: "'Umar l'interrogea sur les deux vêtements teints qu'il portait en ihrâm"
+    es: "'Umar le preguntó por las dos prendas teñidas que llevaba en ihram"
+    tr: "Ömer ona ihramlıyken giydiği boyalı iki elbiseyi sordu"
+    id: "'Umar bertanya kepadanya tentang dua pakaian berwarna yang dikenakannya dalam keadaan ihram"
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "al-Tabaqat al-Kubra, vol. 3, printed p. 201, hadith 3594 (OpenITI PageV markers; Khanji 2001 ed.)"
+  form: verbatim
+  excerpt: "فقال: ما بال هذين الثوبين يا طلح؟ فقال: يا أمير المؤمنين، إنما صبغناه بمدر"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 3, printed p. 201, hadith 3594, local OpenITI harvest text"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-talha-ibn-ubaydullah-2026-12-08
+status:
+  review: draft

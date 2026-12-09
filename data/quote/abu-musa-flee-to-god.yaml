@@ -1,0 +1,66 @@
+id: quote/abu-musa-flee-to-god
+class: quote
+label:
+  ar: "إلى الله آبق لا إلى وابق"
+  en: "I flee to God, not to Wabiq"
+  ur: "میں اللہ کی طرف بھاگتا ہوں، وابق کی طرف نہیں"
+  fr: "Je fuis vers Dieu, non vers Wabiq"
+  es: "Huyo hacia Dios, no hacia Wabiq"
+  tr: "Ben Allah’a kaçarım, Vabık’a değil"
+  id: "Aku lari kepada Allah, bukan kepada Wabiq"
+summary:
+  ar: "رد على من دعاه إلى الخروج إلى قرية وابق عند وقوع الطاعون."
+  en: "His reply when urged to leave for the village of Wabiq during a plague."
+  ur: "طاعون کے دوران وابق گاؤں جانے کی ترغیب پر ان کا جواب۔"
+  fr: "Sa réponse lorsqu’on lui conseilla de partir pour le village de Wabiq pendant une peste."
+  es: "Su respuesta cuando le instaron a ir a la aldea de Wabiq durante una peste."
+  tr: "Veba sırasında Vabık köyüne gitmesi istenince verdiği cevap."
+  id: "Jawabannya ketika diminta pergi ke desa Wabiq saat wabah."
+text:
+  original:
+    lang: ar
+    text: "إلى الله آبق لا إلى وابق"
+  translations:
+    en:
+      text: "I flee to God, not to Wabiq"
+      license: AI-GENERATED
+    ur:
+      text: "میں اللہ کی طرف بھاگتا ہوں، وابق کی طرف نہیں"
+      license: AI-GENERATED
+    fr:
+      text: "Je fuis vers Dieu, non vers Wabiq"
+      license: AI-GENERATED
+    es:
+      text: "Huyo hacia Dios, no hacia Wabiq"
+      license: AI-GENERATED
+    tr:
+      text: "Ben Allah’a kaçarım, Vabık’a değil"
+      license: AI-GENERATED
+    id:
+      text: "Aku lari kepada Allah, bukan kepada Wabiq"
+      license: AI-GENERATED
+attributions:
+- entity: person/abu-musa-al-ashari
+  standing: traditional
+  confidence: high
+  rank: 1
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: conversation
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "al-Tabaqat al-Kubra, vol. 4 printed p. 105 (OpenITI PageV04P105)"
+  form: verbatim
+  excerpt: "إلى الله آبق لا إلى وابق"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — Tabaqat Ibn Saad OpenITI Khanji 2001 text, vol. 4 printed p. 105, local harvest verified"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-abu-musa-al-ashari-2026-12-08
+status:
+  review: draft
