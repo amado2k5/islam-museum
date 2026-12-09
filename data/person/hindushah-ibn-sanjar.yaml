@@ -1,0 +1,10 @@
+id: person/hindushah-ibn-sanjar
+class: person
+label: { ar: "هندوشاه بن سنجر", en: "Hindushah ibn Sanjar", ur: "ہندوشاہ بن سنجر" }
+summary:
+  ar: "هندوشاه بن سنجر، ترجم «الفخري» إلى الفارسية سنة 723-724هـ بعنوان «تجارب السلف» {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}."
+provenance: { layer: own-research, source: "Encyclopaedia of Islam, 2nd edition, vol. 3 p. 988", generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-new-9 }
+sources: [source/encyclopaedia-of-islam-2]
+status: { review: draft, completeness: 1 }
+relations:
+- { type: related_to, target: person/ibn-al-tiqtaqa, note: "ترجم «الفخري» إلى الفارسية", sources: [source/encyclopaedia-of-islam-2] }

@@ -247,3 +247,53 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **8 Dec 2026, packet `deepseek-new-6` (4 new records).** Sixth new-records batch; two Umari brothers wired to their father and to Shihab al-Din.
 - **8 Dec 2026, packet `deepseek-new-7` (4 new records).** Seventh new-records batch; al-Dhuhli and al-Saymari wired to al-Daraqutni and al-Kulayni.
 - **8 Dec 2026, packet `deepseek-new-8` (3 new records and 1 enrichment).** Eighth new-records batch; the Affan stub turned out to be the existing `afan-ibn-muslim`, so the fact was added there.
+- **8 Dec 2026, packet `deepseek-thin-11` (2 work pages and 1 new person).** First work-class pages in this stretch.
+- **8 Dec 2026, packet `deepseek-work-2` (3 work pages).** Continuing the works queue opened by Aja'ib al-Makhluqat.
+- **8 Dec 2026, packet `deepseek-work-3` (3 work pages).** Continuing the works queue.
+- **8 Dec 2026, packet `deepseek-event-1` (3 event pages).** Opening the event-class queue.
+- **8 Dec 2026, packet `deepseek-fix-7` (3 pages).** Corrections of three machine translations.
+- **8 Dec 2026, packet `deepseek-fix-8` (3 pages).** Corrections of three more machine translations.
+- **8 Dec 2026, packet `deepseek-fix-9` (1 page).** Final correction batch of the round budget.
+- **8 Dec 2026, packet `deepseek-new-9` (4 new records).** Resumed after the round-limit pause; ninth new-records batch.
+- **8 Dec 2026, packet `deepseek-new-10` (2 rewrites and 1 enrichment).** The two remaining cited stubs were duplicates of existing records; the Balban fact was added to his page.
+- **8 Dec 2026, packet `deepseek-work-4` (4 work pages).** A scientific treatise and three poem records.
+- **8 Dec 2026, packet `deepseek-work-5` (4 work pages).** Sira, tafsir, eulogy and kalam.
+- **8 Dec 2026, packet `deepseek-work-6` (3 work pages).** Gharib, dictionary and poem.
+- **8 Dec 2026, packet `deepseek-event-2` (4 event pages).** Continuing the event-class queue.
+- **8 Dec 2026, packet `deepseek-event-ar-3` (3 event pages).** The 1918 Palestine campaign.
+- **8 Dec 2026, packet `deepseek-event-ar-4` (4 event pages).** The Morean War and its battles.
+- **8 Dec 2026, packet `deepseek-event-ar-5` (4 event pages).** Wars of the Ottoman centuries.
+- **8 Dec 2026, packet `deepseek-work-7` (4 work pages).** Expanding thin work pages from their own data.
+- **8 Dec 2026, packet `deepseek-work-8` (4 work pages).** Expanding thin work pages from their own data.
+- **8 Dec 2026, packet `deepseek-work-9` (4 work pages).** A qira'at poem and three Hamasa poems.
+- **8 Dec 2026, packet `deepseek-work-10` (4 work pages).** Four Hamasa poems.
+- **8 Dec 2026, packet `deepseek-work-11` (4 work pages).** Four more Hamasa poems.
+- **8 Dec 2026, packet `deepseek-work-12` (4 work pages).** Four more Hamasa poems.
+- **8 Dec 2026, packet `deepseek-work-13` (4 work pages).** Three Hamasa poems and a Mutanabbi ode.
+- **8 Dec 2026, packet `deepseek-work-14` (4 work pages).** The last poem record and three creed/fiqh cards.
+- **8 Dec 2026, packet `deepseek-fix-10` (1 page).** Correction of the mistranslated Yazid ibn Hatim campaign page.
+- **8 Dec 2026, packet `deepseek-fix-11` (2 pages).** Corrections of the Rhodes and Uhud-farewell translations.
+- **8 Dec 2026, packet `deepseek-fix-12` (2 pages).** Corrections of the Khiwan and Sarajevo translations.
+- **8 Dec 2026, packet `deepseek-fix-13` (4 pages).** Corrections of the Yanbu, Safad, Tokat and Manisa translations.
+- **8 Dec 2026, packet `deepseek-fix-14` (3 pages).** Corrections of the Gibraltar, Muscat and Gelibolu translations.
+- **8 Dec 2026, packet `deepseek-work-15` (4 work pages).** Substantive works found deeper in the queue.
+- **8 Dec 2026, packet `deepseek-work-16` (4 work pages).** Astronomy, Qur'anic lexicography and two medical works.
+- **8 Dec 2026, packet `deepseek-work-17` (4 work pages).** Lexicography, kalam, chemistry and sira.
+- **8 Dec 2026, packet `deepseek-work-18` (4 work pages).** Four works of Muhammad Bakhit al-Muti'i from the al-Azhar register.
+- **8 Dec 2026, packet `deepseek-work-19` (4 work pages).** Two al-Muti'i works and two Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-20` (4 work pages).** Four Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-21` (4 work pages).** Four Hassan ibn Thabit satire pieces.
+- **8 Dec 2026, packet `deepseek-work-22` (4 work pages).** Four more al-Muti'i works on waqf, fiqh and glosses.
+- **8 Dec 2026, packet `deepseek-work-23` (4 work pages).** Two Mutanabbi odes, a Hassan piece and a Mufaddaliyya.
+- **8 Dec 2026, packet `deepseek-work-24` (4 work pages).** Four of the seven Mu'allaqat.
+- **8 Dec 2026, packet `deepseek-work-25` (4 work pages).** The remaining Mu'allaqat and a Hassan elegy.
+- **8 Dec 2026, packet `deepseek-work-26` (4 work pages).** Four Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-27` (4 work pages).** Three Mufaddaliyyat and a Hassan satire.
+- **8 Dec 2026, packet `deepseek-work-28` (4 work pages).** A Hassan piece and three al-Muti'i titles.
+- **8 Dec 2026, packet `deepseek-work-29` (4 work pages).** Four Mutanabbi odes.
+- **8 Dec 2026, packet `deepseek-work-30` (4 work pages).** A garden history, al-Suyuti's Lubab and two Hassan pieces.
+- **8 Dec 2026, packet `deepseek-work-31` (4 work pages).** Three Hassan pieces and a Mutanabbi ode.
+- **8 Dec 2026, packet `deepseek-work-32` (4 work pages).** Four Hassan pieces.
+- **8 Dec 2026, packet `deepseek-work-33` (4 work pages).** A Hassan poem, two al-Muti'i books and the Tabari web text.
+- **8 Dec 2026, packet `deepseek-work-34` (4 work pages).** Four Hassan pieces, including the elegy for Uthman.
+- **8 Dec 2026, packet `deepseek-work-35` (4 work pages).** Four Hassan pieces.

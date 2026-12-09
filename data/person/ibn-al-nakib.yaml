@@ -1,0 +1,10 @@
+id: person/ibn-al-nakib
+class: person
+label: { ar: "شهاب الدين ابن النقيب", en: "Shihab al-Din Ibn al-Nakib", ur: "شہاب الدین ابن نقیب" }
+summary:
+  ar: "شهاب الدين ابن النقيب، محدث دمشق ⁦(694-764هـ)⁩؛ أجاز لابن رجب الحنبلي {cite:encyclopaedia-of-islam-2 vol. 3 p. 933}."
+provenance: { layer: own-research, source: "Encyclopaedia of Islam, 2nd edition, vol. 3 p. 933", generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-new-9 }
+sources: [source/encyclopaedia-of-islam-2]
+status: { review: draft, completeness: 1 }
+relations:
+- { type: teacher_of, target: person/ibn-rajab, note: "أجاز له", sources: [source/encyclopaedia-of-islam-2] }
