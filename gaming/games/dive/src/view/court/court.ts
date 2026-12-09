@@ -13,14 +13,17 @@
 // Everything is built here by rule, from measurements in metres; the stone is the pack's photographs where the
 // pack is present and plain colour where it is not.
 import * as THREE from "three/webgpu";
-import { abs, attribute, cross, dot, float, max, mix, mx_fractal_noise_float, mx_noise_float, normalWorld, normalize, positionWorld, sin, smoothstep, step, texture, transformNormalToView, vec2, vec3 } from "three/tsl";
+import { abs, attribute, cameraViewMatrix, cross, dot, float, length, max, min, mix, mx_fractal_noise_float, mx_noise_float, normalWorld, normalize, positionWorld, sin, smoothstep, step, texture, vec2, vec3 } from "three/tsl";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import type { Terrain } from "../../data/terrain";
+import { bumped } from "../floor";
+import type { Medium } from "../optics";
 import type { Media, Pair } from "../media";
 import { seeded } from "../reef/rocks";
 import { reefGrowth, triplanar } from "../surfaces";
 import type { F, V2, V3 } from "../tsl";
-import { type Pattern, merlons, sebka, tilework } from "./patterns";
+import { Astrolabe } from "./astrolabe";
+import { GLAZE, type Pattern, merlons, sebka, tilework } from "./patterns";
 
 // ---------------------------------------------------------------------------------------------------------------
 // The measurements (metres; x east, z south, y up from the paving)
@@ -41,9 +44,18 @@ const COLUMNS = [-6.7, -4.2, -1.7, 1.7, 4.2] as const;
 const IMPOST_Y = 2.95;
 const ARCADE_TOP = 5.95;
 const PIERCED: readonly [number, number] = [4.86, 5.36];
+/** where the astrolabe stands (x, z) and the way its face looks (x, z) */
+const ASTROLABE: readonly [number, number, number, number] = [5.0, 1.6, -0.6, -0.8];
 
 // ---------------------------------------------------------------------------------------------------------------
 // Surfaces
+
+/**
+ * A normal worked out in the world, handed to the material as it wants it: in the eye's frame. (Not
+ * transformNormalToView: that takes a normal in the mesh's own frame, and the court is turned half round in the
+ * world, so its walls would be lit as though they faced the other way. They were, until this was found.)
+ */
+export const seen = (n: V3): V3 => (cameraViewMatrix as unknown as { transformDirection(v: V3): V3 }).transformDirection(n);
 
 interface Lay {
   colour: V3;
@@ -60,6 +72,9 @@ function lay(p: Pattern, uv: V2, n: V3, t: V3, b: V3, strength = 1): Lay {
 }
 const band = (v: F, a: number, b: number, soft = 0.008): F => smoothstep(a - soft, a + soft, v).mul(float(1).sub(smoothstep(b - soft, b + soft, v)));
 
+/** The sand the sea has laid on the court: in the range of the seabed's own, which is what the eye is set by. */
+const SAND = vec3(0.27, 0.245, 0.2);
+
 /** What the sea has done, and only where it would: a film at the foot, growth and sand on what faces up. */
 function sea(colour: V3, rough: F, p: V3, up: F, y: F, amount = 1): { colour: V3; rough: F } {
   const patch = smoothstep(0.42, 0.66, mx_noise_float(p.mul(0.42).add(vec3(3.1, 7.7, 1.9))));
@@ -68,7 +83,7 @@ function sea(colour: V3, rough: F, p: V3, up: F, y: F, amount = 1): { colour: V3
   const ledge = smoothstep(0.55, 0.9, up);
   c = mix(c, reefGrowth(c, p, up), ledge.mul(patch).mul(amount).add(foot.mul(0.5 * amount)).clamp(0, 1));
   const drift = ledge.mul(smoothstep(0.38, 0.62, mx_fractal_noise_float(p.mul(0.55), 3, 2, 0.5).mul(0.5).add(0.5)));
-  c = mix(c, vec3(0.6, 0.55, 0.44), drift.mul(0.8 * amount));
+  c = mix(c, SAND, drift.mul(0.8 * amount));
   return { colour: c, rough: mix(rough, float(0.95), max(foot, drift).mul(amount)) };
 }
 
@@ -84,7 +99,6 @@ const PLASTER: readonly [number, number, number] = [2.5, 2.36, 2.02];
 
 interface Looks {
   plaster?: Pair;
-  slabs?: Pair;
   blocks?: Pair;
   tiles: Pattern;
   border: Pattern;
@@ -142,7 +156,7 @@ function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [numbe
   const aged = sea(colour, rough, p, n.y, y, 1);
   material.colorNode = mix(aged.colour, colour, glazed.mul(0.8));
   material.roughnessNode = mix(aged.rough, rough, glazed.mul(0.8));
-  material.normalNode = transformNormalToView(normal);
+  material.normalNode = seen(normal);
   material.metalnessNode = float(0);
   if (pierce) {
     material.opacityNode = cut;
@@ -152,39 +166,76 @@ function wallMaterial(k: Looks, y0: number, dado: number, panel: readonly [numbe
   return material;
 }
 
-/** The paving: stone slabs, a border of cut tile round the basin and round the court, and sand in drifts. */
+/**
+ * The paving: fired tiles laid on the diagonal with their corners cut away for small glazed ones, a border of cut
+ * tile round the basin and round the court, and sand in drifts.
+ */
 function pavingMaterial(k: Looks, cx: number, cz: number): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const p = positionWorld as unknown as V3;
   const n = normalWorld as unknown as V3;
   const flat = smoothstep(0.7, 0.95, n.y);
-  const laid = stone(k.slabs, p, n, 0.42, [0.56, 0.535, 0.49], [0.4, 0.37, 0.33]);
-  // the joints of the slabs: courses a little over half a metre deep, the slabs in each of uneven length
-  const course = p.z.div(0.62);
-  const along = p.x.div(1.24).add(course.floor().mul(0.37));
-  const joint = float(1).sub(smoothstep(0.0, 0.012, abs(course.fract().sub(0.5)).sub(0.488).negate())).max(float(1).sub(smoothstep(0.0, 0.006, abs(along.fract().sub(0.5)).sub(0.494).negate())));
-  const slabTone = mx_noise_float(vec3(along.floor().mul(7.7), course.floor().mul(3.1), 1.5)).mul(0.1).add(1);
-  const slabs = { colour: laid.colour.mul(slabTone).mul(float(1).sub(joint.mul(0.6))), normal: laid.normal, rough: mix(laid.rough, float(0.95), joint) };
-  const lx = abs(p.x.sub(cx));
-  const lz = abs(p.z.sub(cz));
+  const TILE = 0.29;
+  const ox = p.x.sub(cx);
+  const oz = p.z.sub(cz);
+  const d = vec2(ox.add(oz), ox.sub(oz)).mul(0.70711 / TILE);
+  const cell = d.floor();
+  const f = d.fract();
+  // (how far from the tile's edge, and from its nearest corner, in tiles)
+  const edge = min(min(f.x, float(1).sub(f.x)), min(f.y, float(1).sub(f.y))) as unknown as F;
+  const g = float(0.5).sub(abs(f.sub(0.5)));
+  const corner = g.x.add(g.y) as unknown as F;
+  const INSET = 0.21;
+  const inset = float(1).sub(smoothstep(INSET - 0.012, INSET, corner));
+  const joint = float(1).sub(smoothstep(0.008, 0.028, min(edge, abs(corner.sub(INSET + 0.014)).add(0.006)) as unknown as F)).mul(float(1).sub(inset));
+  // each tile fired a little differently; some paler with lime, a few lost with the bed showing
+  const id = vec3(cell.x.mul(7.31), cell.y.mul(3.77), 2.2);
+  const fired = mx_noise_float(id);
+  const lime = smoothstep(0.1, 0.7, mx_fractal_noise_float(p.mul(1.3), 3, 2, 0.5));
+  const lost = step(0.78, mx_noise_float(id.add(vec3(11.1, 5.3, 8.8))));
+  let clay: V3 = mix(vec3(0.43, 0.24, 0.15), vec3(0.5, 0.33, 0.2), fired.mul(0.5).add(0.5));
+  clay = clay.mul(mx_noise_float(p.mul(55)).mul(0.07).add(0.97)) as unknown as V3;
+  clay = mix(clay, vec3(0.52, 0.47, 0.39), lime.mul(0.38));
+  const bed = vec3(0.4, 0.38, 0.32).mul(mx_noise_float(p.mul(21)).mul(0.14).add(0.92));
+  clay = mix(clay, bed, lost);
+  // the small glazed tile in each cut corner, in the colours of the dado
+  const cid = d.add(0.5).floor();
+  const pick = mx_noise_float(vec3(cid.x.mul(5.13), cid.y.mul(9.71), 6.6)).mul(0.5).add(0.5);
+  let glaze: V3 = vec3(GLAZE.blue[0], GLAZE.blue[1], GLAZE.blue[2]);
+  glaze = mix(glaze, vec3(GLAZE.green[0], GLAZE.green[1], GLAZE.green[2]), step(0.42, pick));
+  glaze = mix(glaze, vec3(GLAZE.white[0], GLAZE.white[1], GLAZE.white[2]).mul(0.8), step(0.55, pick));
+  glaze = mix(glaze, vec3(GLAZE.honey[0], GLAZE.honey[1], GLAZE.honey[2]), step(0.68, pick));
+  const insetLost = step(0.8, mx_noise_float(vec3(cid.x.mul(3.3), cid.y.mul(4.1), 1.7)));
+  glaze = mix(glaze, bed, insetLost);
+  let colour: V3 = mix(mix(clay, glaze, inset), vec3(0.3, 0.29, 0.25), joint.mul(0.85));
+  let rough: F = mix(mix(float(0.88), mix(float(0.42), float(0.9), insetLost), inset), float(0.95), joint);
+  const height = joint.mul(-0.004).add(lost.mul(float(1).sub(inset)).mul(-0.009)).add(insetLost.mul(inset).mul(-0.006));
+  let normal: V3 = bumped(n, p, height as unknown as F);
+  const lx = abs(ox);
+  const lz = abs(oz);
   const square = max(lx, lz) as unknown as F;
   const frame = max(lx.sub(HALF_W - 1.2), lz.sub(HALF_D - 3.1)) as unknown as F;
   const inBorder = band(square, 2.3, 2.72).add(band(frame, 0, 0.42)).clamp(0, 1).mul(flat);
   const tile = lay(k.border, vec2(p.x.div(0.7), p.z.negate().div(0.7)), vec3(0, 1, 0), vec3(1, 0, 0), vec3(0, 0, -1), 1);
-  let colour: V3 = mix(slabs.colour, tile.colour, inBorder);
-  let normal: V3 = normalize(mix(slabs.normal, tile.normal, inBorder));
-  let rough: F = mix(slabs.rough.mul(0.8), tile.rough, inBorder);
-  // sand: deep in the corners and against the walls, in tongues across the open floor
-  const corner = smoothstep(0.55, 1.0, max(lx.div(HALF_W), lz.div(HALF_D)));
-  const drift = smoothstep(0.47, 0.6, mx_fractal_noise_float(p.mul(0.33), 4, 2, 0.5).mul(0.5).add(0.5).add(corner.mul(0.2))).mul(flat);
-  const sand = vec3(0.6, 0.55, 0.44).mul(mx_noise_float(p.mul(9)).mul(0.08).add(0.96));
+  colour = mix(colour, tile.colour, inBorder);
+  normal = normalize(mix(normal, tile.normal, inBorder));
+  rough = mix(rough, tile.rough.max(0.4), inBorder);
+  // sand: deep in the corners and against the walls, in tongues across the open floor, and filling the basin
+  const edgeward = smoothstep(0.55, 1.0, max(lx.div(HALF_W), lz.div(HALF_D)));
+  const pool = float(1).sub(smoothstep(1.3, 1.5, length(vec2(ox, oz))));
+  const drift = smoothstep(0.55, 0.66, mx_fractal_noise_float(p.mul(0.33), 4, 2, 0.5).mul(0.5).add(0.5).add(edgeward.mul(0.22))).max(pool).mul(flat);
+  // (sand is never a flat colour: it lies in small rows, coarse grains and shell among the fine)
+  const rows = sin(p.x.mul(21).add(p.z.mul(9)).add(mx_noise_float(p.mul(1.7)).mul(5))).mul(0.5).add(0.5);
+  const sand = SAND.div(0.58).mul(mx_noise_float(p.mul(38)).mul(0.14).add(0.93)).mul(mx_fractal_noise_float(p.mul(2.3), 3, 2, 0.5).mul(0.16).add(0.92)).mul(rows.mul(0.1).add(0.92));
   colour = mix(colour, sand, drift);
-  normal = normalize(mix(normal, n, drift));
+  normal = normalize(mix(normal, bumped(n, p, rows.mul(0.006).add(mx_noise_float(p.mul(38)).mul(0.0015)) as unknown as F), drift));
   rough = mix(rough, float(0.96), drift);
-  const aged = sea(colour, rough, p, n.y, float(2), 0.3);
+  // (a floor lies open to the whole sun and its caustics: it is kept in the range of the sand beside it, which is
+  // what the eye is set by, or it burns out to white)
+  const aged = sea(colour.mul(0.58), rough, p, n.y, float(2), 0.3);
   material.colorNode = aged.colour;
   material.roughnessNode = aged.rough;
-  material.normalNode = transformNormalToView(normal);
+  material.normalNode = seen(normal);
   material.metalnessNode = float(0);
   return material;
 }
@@ -200,9 +251,13 @@ function marbleMaterial(y0: number): THREE.MeshStandardNodeMaterial {
   const cloud = mx_noise_float(p.mul(2.4)).mul(0.06).add(0.97);
   // (the hollows of the carving hold silt and a film of green; the proud parts are rubbed clean)
   const hollow = attribute("cavity", "float") as unknown as F;
-  const clean = mix(vec3(0.5, 0.48, 0.43).mul(cloud), vec3(0.3, 0.32, 0.34), vein.mul(0.5));
-  const white = mix(clean, vec3(0.2, 0.22, 0.15), hollow.mul(0.8));
-  const aged = sea(white, mix(float(0.34), float(0.9), hollow), p, n.y, y, 0.85);
+  // (a skin of lime and a warm stain here and there: marble long under the sea has no polish left)
+  const stain = smoothstep(-0.1, 0.5, mx_fractal_noise_float(p.mul(0.9).add(vec3(4.4, 1.1, 7.7)), 3, 2, 0.5));
+  // (what faces up takes the whole sun: it is held a little darker, as a film of silt would hold it)
+  const open = float(1).sub(smoothstep(0.5, 0.95, n.y).mul(0.3));
+  const clean = mix(mix(vec3(0.4, 0.385, 0.35).mul(cloud), vec3(0.37, 0.32, 0.24), stain.mul(0.32)), vec3(0.25, 0.27, 0.29), vein.mul(0.45)).mul(open);
+  const white = mix(clean, vec3(0.17, 0.19, 0.13), hollow.mul(0.85));
+  const aged = sea(white, mix(float(0.62), float(0.92), hollow), p, n.y, y, 0.85);
   material.colorNode = aged.colour;
   material.roughnessNode = aged.rough;
   material.metalnessNode = float(0);
@@ -218,7 +273,7 @@ function blockMaterial(k: Looks, y0: number): THREE.MeshStandardNodeMaterial {
   const aged = sea(s.colour, s.rough, p, n.y, p.y.sub(y0 - 1.0) as unknown as F, 1);
   material.colorNode = aged.colour;
   material.roughnessNode = aged.rough;
-  material.normalNode = transformNormalToView(s.normal);
+  material.normalNode = seen(s.normal);
   material.metalnessNode = float(0);
   return material;
 }
@@ -239,7 +294,7 @@ function corniceMaterial(k: Looks, y0: number): THREE.MeshStandardNodeMaterial {
   const aged = sea(mix(s.colour, paint, held).mul(depth), s.rough, p, n.y, p.y.sub(y0) as unknown as F, 0.8);
   material.colorNode = aged.colour;
   material.roughnessNode = aged.rough;
-  material.normalNode = transformNormalToView(s.normal);
+  material.normalNode = seen(s.normal);
   material.metalnessNode = float(0);
   return material;
 }
@@ -259,7 +314,7 @@ function box(w: number, h: number, d: number, x: number, y: number, z: number): 
 }
 
 /** A solid turned on an axis whose section may be round, square or anything between, and carved. */
-function turned(rings: number, around: number, y: (t: number) => number, r: (t: number) => number, square: (t: number) => number, carve: (a: number, t: number) => number): THREE.BufferGeometry {
+function turned(rings: number, around: number, y: (t: number) => number, r: (t: number) => number, square: (t: number) => number, carve: (a: number, t: number) => number, silt?: (t: number) => number): THREE.BufferGeometry {
   const pos: number[] = [];
   const idx: number[] = [];
   const cut: number[] = [];
@@ -288,7 +343,7 @@ function turned(rings: number, around: number, y: (t: number) => number, r: (t: 
   const g = new THREE.BufferGeometry();
   g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
   // how far each point is cut below the plain surface, 0 to 1: the hollows of the carving
-  g.setAttribute("cavity", new THREE.Float32BufferAttribute(cut.map((v) => Math.max(0, Math.min(1, (-v / deepest) * 1.6))), 1));
+  g.setAttribute("cavity", new THREE.Float32BufferAttribute(cut.map((v, i) => Math.max(silt ? silt(Math.floor(i / (around + 1)) / rings) : 0, Math.max(0, Math.min(1, (-v / deepest) * 1.6)))), 1));
   g.setIndex(idx);
   g.computeVertexNormals();
   return g;
@@ -353,8 +408,9 @@ function archLine(x0: number, x1: number, spring: number, stilt: number, lobes: 
 }
 
 /** A wall cut from its outline in elevation and given its thickness. The outline is in x and y; the wall faces north at z. */
-function slab(outline: [number, number][], z: number, thick: number): THREE.BufferGeometry {
+function slab(outline: [number, number][], z: number, thick: number, openings: [number, number][][] = []): THREE.BufferGeometry {
   const shape = new THREE.Shape(outline.map(([x, y]) => new THREE.Vector2(x, y)));
+  for (const o of openings) shape.holes.push(new THREE.Path(o.map(([x, y]) => new THREE.Vector2(x, y))));
   const g = new THREE.ExtrudeGeometry(shape, { depth: thick, bevelEnabled: false, curveSegments: 1 });
   g.translate(0, 0, z);
   return g;
@@ -480,6 +536,8 @@ export class Court {
   /** the height of the paving in the world */
   readonly floor: number;
   triangles = 0;
+  /** the instrument that stands in the court, when the court has one */
+  astrolabe?: Astrolabe;
 
   private constructor(readonly x: number, readonly z: number, floor: number) {
     this.floor = floor;
@@ -489,15 +547,14 @@ export class Court {
     this.group.rotation.y = Math.PI;
   }
 
-  static async create(terrain: Terrain, media: Media | undefined, at: { x: number; z: number }, seed: number, textureSize = 2048): Promise<Court> {
+  static async create(terrain: Terrain, media: Media | undefined, medium: Medium, at: { x: number; z: number }, seed: number, textureSize = 2048): Promise<Court> {
     let high = -1e9;
     for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) high = Math.max(high, terrain.height(at.x + (i / 4) * (HALF_W + 1), at.z + (j / 4) * (HALF_D + 1)));
     const court = new Court(at.x, at.z, high + 0.35);
     const y0 = court.floor;
-    await media?.loadPairs(["white_plaster_02", "marble_01", "sandstone_blocks_05"]);
+    await media?.loadPairs(["white_plaster_02", "sandstone_blocks_05"]);
     const looks: Looks = {
       plaster: media?.pair("white_plaster_02"),
-      slabs: media?.pair("marble_01"),
       blocks: media?.pair("sandstone_blocks_05"),
       tiles: tilework(textureSize, 4, (67.5 * Math.PI) / 180, seed + 1, 0.05),
       border: tilework(textureSize / 2, 4, (58 * Math.PI) / 180, seed + 2, 0.08),
@@ -527,20 +584,24 @@ export class Court {
     const kerb = new THREE.Shape(starPlan(1.62));
     kerb.holes.push(new THREE.Path(starPlan(1.42).reverse()));
     const kerbG = new THREE.ExtrudeGeometry(kerb, { depth: 0.3, bevelEnabled: true, bevelSize: 0.015, bevelThickness: 0.015, bevelSegments: 2, curveSegments: 1 }).rotateX(-Math.PI / 2);
-    const bowl = turned(90, 64, (t) => t * 0.86, (t) => {
+    // the bowl: twelve gadroons swelling from the stem to a scalloped rim
+    const gadroon = (a: number): number => 1 - Math.pow(Math.abs(Math.cos(a * 6)), 0.55);
+    const bowl = turned(96, 144, (t) => t * 0.86, (t) => {
       const yy = t * 0.86;
       if (yy < 0.08) return 0.26 - 0.06 * ease(yy / 0.08);
-      if (yy < 0.56) return 0.085 + 0.03 * Math.sin(ramp(yy, 0.08, 0.56) * Math.PI) + 0.02 * Math.exp(-(((yy - 0.3) / 0.03) ** 2));
-      return lerp(0.1, 0.62, Math.pow(ramp(yy, 0.56, 0.84), 0.55)) - (yy > 0.84 ? (yy - 0.84) * 8 * 0.05 : 0);
-    }, () => 0, (a, t) => (t > 0.66 ? 0.012 * Math.sin(a * 12) * ramp(t, 0.66, 0.9) : 0));
-    const dish = turned(12, 64, (t) => 0.86 - 0.11 * Math.sin(t * Math.PI * 0.5), (t) => 0.6 * (1 - t) + 0.001, () => 0, () => 0);
+      if (yy < 0.56) return 0.085 + 0.03 * Math.sin(ramp(yy, 0.08, 0.56) * Math.PI) + 0.02 * Math.exp(-(((yy - 0.3) / 0.03) ** 2)) + 0.014 * Math.exp(-(((yy - 0.52) / 0.012) ** 2));
+      return lerp(0.1, 0.64, Math.pow(ramp(yy, 0.56, 0.84), 0.55)) - (yy > 0.84 ? (yy - 0.84) * 8 * 0.05 : 0);
+    }, () => 0, (a, t) => (t > 0.66 ? -0.075 * gadroon(a) * ramp(t, 0.66, 0.92) : 0));
+    const dish = turned(16, 144, (t) => 0.86 - 0.12 * Math.sin(t * Math.PI * 0.5), (t) => 0.62 * (1 - t) + 0.001, () => 0, (a, t) => -0.075 * gadroon(a) * (1 - ramp(t, 0, 0.4)), (t) => ramp(t, 0.12, 0.5));
     add(join([kerbG, bowl, dish]), marble, "basin");
 
     // ---- the far wall: its doorway in the middle, its west end broken down
     const door = archLine(-0.9, 0.9, 2.05, 0.42, 9).reverse();
     const wall: [number, number][] = [[HALF_W, -0.1], [0.9, -0.1], ...door, [-0.9, -0.1], [-HALF_W, -0.1], ...ragged(-HALF_W, -6.4, 2.1, seed + 4), ...stair(-6.4, 2.1, -5.1, WALL_H, seed + 5), [HALF_W, WALL_H]];
     // (the court is turned half round in the world, so its inner faces look toward +z there)
-    add(slab(wall, WALL_Z, WALL_T), wallMaterial(looks, y0, DADO, PANEL, undefined, [0, 1]), "far-wall");
+    // three small windows high in the carved plaster, where the light of the rooms behind once came through
+    const windows = [-3.5, 3.5, 6.0].map((wx): [number, number][] => [[wx - 0.3, 2.25], [wx + 0.3, 2.25], ...archLine(wx - 0.3, wx + 0.3, 2.9, 0.12, 5).reverse()]);
+    add(slab(wall, WALL_Z, WALL_T, windows), wallMaterial(looks, y0, DADO, PANEL, undefined, [0, 1]), "far-wall");
     const cornice = corniceMaterial(looks, y0);
     add(muqarnas(HALF_W + 5.0, 4, 0.36, 0.22, 0.17).translate(-5.0, WALL_H - 0.88, WALL_Z), cornice, "far-cornice");
 
@@ -584,7 +645,55 @@ export class Court {
       rubble.push(g);
     }
     add(join(rubble), blocks, "rubble");
+
+    // ---- the astrolabe on its stand, east of the basin: its face to the way in and to the sun
+    const stand = new THREE.Group();
+    stand.name = "astrolabe-stand";
+    stand.position.set(ASTROLABE[0], 0, ASTROLABE[1]);
+    stand.rotation.y = Math.atan2(ASTROLABE[2], ASTROLABE[3]);
+    const flute = (a: number): number => 1 - Math.pow(Math.abs(Math.cos(a * 8)), 0.6);
+    const drum = turned(60, 96, (t) => t * 0.8, (t) => {
+      const yy = t * 0.8;
+      if (yy < 0.07) return 0.37;
+      if (yy < 0.14) return lerp(0.37, 0.285, ease(ramp(yy, 0.07, 0.14)));
+      if (yy < 0.64) return 0.285 - 0.015 * ramp(yy, 0.14, 0.64) + 0.012 * Math.exp(-(((yy - 0.17) / 0.012) ** 2)) + 0.012 * Math.exp(-(((yy - 0.61) / 0.012) ** 2));
+      if (yy < 0.73) return lerp(0.27, 0.35, ease(ramp(yy, 0.64, 0.73)));
+      return 0.36;
+    }, () => 0, (a, t) => (t > 0.25 && t < 0.72 ? -0.014 * flute(a) * Math.sin(ramp(t, 0.25, 0.72) * Math.PI) ** 0.5 : 0));
+    const standG = join([drum, new THREE.CylinderGeometry(0.36, 0.36, 0.03, 96).translate(0, 0.815, 0), box(0.4, 0.04, 0.035, 0, 0.83, 0.04), box(0.4, 0.04, 0.035, 0, 0.83, -0.04)]);
+    const standMesh = new THREE.Mesh(standG, marble);
+    standMesh.castShadow = standMesh.receiveShadow = true;
+    stand.add(standMesh);
+    court.triangles += standG.getAttribute("position").count / 3;
+    const astrolabe = new Astrolabe(medium, textureSize);
+    astrolabe.group.scale.setScalar(0.5);
+    astrolabe.group.position.set(0, 0.83 + 0.5 - 0.03, 0);
+    stand.add(astrolabe.group);
+    court.group.add(stand);
+    court.astrolabe = astrolabe;
+    court.triangles += astrolabe.triangles;
     return court;
+  }
+
+  /**
+   * Where the museum's records are met in the court: each a record the museum holds, a place in the world and a
+   * reach in metres. `note` names the line that says what is DIVE's own there; `also` are other records the place
+   * has to do with.
+   */
+  plaques(): { id: string; x: number; y: number; z: number; r: number; note: string; also: string[] }[] {
+    const at = (lx: number, ly: number, lz: number): { x: number; y: number; z: number } => ({ x: this.x - lx, y: this.floor + ly, z: this.z - lz });
+    return [
+      { id: "building/alhambra", ...at(0, 1.6, -6.4), r: 3.4, note: "own_court", also: ["place/granada", "polity/emirate-of-granada"] },
+      // (the group is turned half round: a place given here at x stands at −x in the world)
+      { id: "concept/islamic-geometric-patterns", ...at(3.0, 0.9, 3.9), r: 2.2, note: "own_tile", also: ["concept/zellij"] },
+      { id: "invention/muqarnas", ...at(0, 4.2, 4.2), r: 3.2, note: "own_muqarnas", also: ["invention/kashi-muqarnas-mensuration"] },
+      { id: "invention/ibn-al-saffar-astrolabe-manual", ...at(ASTROLABE[0] + ASTROLABE[2] * 1.2, 1.3, ASTROLABE[1] + ASTROLABE[3] * 1.2), r: 2.9, note: "own_astrolabe", also: ["object/astrolabe-umar-ibn-yusuf", "invention/universal-astrolabe-al-zarqali", "person/al-zarqali"] },
+    ];
+  }
+
+  /** Each frame: what moves in the court (the instrument opens as the diver comes to it, and its rete turns). */
+  update(time: number, eye: { x: number; y: number; z: number }): void {
+    this.astrolabe?.update(time, eye);
   }
 
   /** Where a diver cannot pass: balls that hold the standing masonry, in the world. */
@@ -596,7 +705,24 @@ export class Court {
       if (Math.abs(x) < 1.0) continue;
       for (let h = 0.3; h < WALL_H; h += 0.6) out.push({ x: this.x - x, y: y + h, z: this.z - WALL_Z - WALL_T / 2, r: 0.5 });
     }
+    out.push({ x: this.x - ASTROLABE[0], y: y + 0.45, z: this.z - ASTROLABE[1], r: 0.45 }, { x: this.x - ASTROLABE[0], y: y + 1.3, z: this.z - ASTROLABE[1], r: 0.5 });
     return out;
+  }
+
+  /**
+   * The heads of reef that have grown up beside the court, in the world: two that the way in from the reef passes
+   * between, one at the fallen bay, one at each end and one behind the far wall, seen through its doorway.
+   */
+  static bommies(at: { x: number; z: number }): { x: number; z: number; r: number; h: number }[] {
+    const local: [number, number, number, number][] = [
+      [9.5, -15.5, 3.6, 2.6],
+      [-11.5, -12.6, 3.0, 2.2],
+      [-6.5, -24.5, 2.4, 1.7],
+      [17.2, -1.0, 3.2, 2.4],
+      [-15.6, 4.2, 3.0, 2.1],
+      [-3.0, 17.4, 4.0, 3.0],
+    ];
+    return local.map(([lx, lz, r, h]) => ({ x: at.x - lx, z: at.z - lz, r, h }));
   }
 
   /**
@@ -604,16 +730,23 @@ export class Court {
    * Points in the world with the way each faces, for whoever sets corals (the glaze, the marble and the paving are
    * left clean: nothing settles on them so readily).
    */
-  footings(seed: number): { x: number; y: number; z: number; nx: number; ny: number; nz: number; cover: number }[] {
+  footings(seed: number): { x: number; y: number; z: number; nx: number; ny: number; nz: number; cover: number; most?: number }[] {
     const rnd = seeded(seed + 311);
-    const out: { x: number; y: number; z: number; nx: number; ny: number; nz: number; cover: number }[] = [];
-    const put = (lx: number, ly: number, lz: number, cover: number, ny = 1, nx = 0, nz = 0): void => {
-      out.push({ x: this.x - lx, y: this.floor + ly, z: this.z - lz, nx: -nx, ny, nz: -nz, cover });
+    const out: { x: number; y: number; z: number; nx: number; ny: number; nz: number; cover: number; most?: number }[] = [];
+    // (a ledge of masonry is narrow: what grows on it stays small)
+    const put = (lx: number, ly: number, lz: number, cover: number, most = 0.4): void => {
+      out.push({ x: this.x - lx, y: this.floor + ly, z: this.z - lz, nx: 0, ny: 1, nz: 0, cover, most });
     };
     for (let i = 0; i < 46; i++) put(-5 + rnd() * (HALF_W + 5), WALL_H + 0.12, WALL_Z - 0.5 + rnd() * (WALL_T + 0.5), 0.75);
-    for (let i = 0; i < 30; i++) put(COLUMNS[0] + rnd() * (COLUMNS[4] - COLUMNS[0]), ARCADE_TOP + 0.12, PORTICO_Z - 0.4 + rnd() * 0.6, 0.7);
+    for (let i = 0; i < 30; i++) put(COLUMNS[0] + rnd() * (COLUMNS[4] - COLUMNS[0]), ARCADE_TOP + 0.12, PORTICO_Z - 0.4 + rnd() * 0.6, 0.7, 0.34);
     for (const side of [-1, 1]) for (let i = 0; i < 14; i++) put(side > 0 ? HALF_W + 0.25 : -HALF_W - 0.25, (side < 0 ? 1.75 : 2.3) + 0.1, -HALF_D + 1.6 + rnd() * (HALF_D + WALL_Z - 1.8), 0.6);
     for (let i = 0; i < 18; i++) put(5.2 + (rnd() - 0.3) * 4, 0.3 + 0.2 * rnd(), PORTICO_Z + (rnd() - 0.6) * 3, 0.7);
+    // in the sand of the basin
+    for (let i = 0; i < 9; i++) {
+      const a = rnd() * 6.283;
+      const r = 0.45 + 0.8 * rnd();
+      put(Math.cos(a) * r, 0.04, Math.sin(a) * r, 0.8);
+    }
     // round the foot of the platform, thickest behind the far wall and at the corners
     for (let i = 0; i < 150; i++) {
       const a = rnd() * 6.283;
@@ -628,6 +761,6 @@ export class Court {
   }
 
   info(): Record<string, unknown> {
-    return { at: [this.x, Number(this.floor.toFixed(2)), this.z], triangles: Math.round(this.triangles) };
+    return { at: [this.x, Number(this.floor.toFixed(2)), this.z], triangles: Math.round(this.triangles), astrolabe: this.astrolabe ? { at: [this.x - ASTROLABE[0], Number((this.floor + 1.3).toFixed(2)), this.z - ASTROLABE[1]], open: Number(this.astrolabe.open.toFixed(2)), triangles: Math.round(this.astrolabe.triangles) } : null };
   }
 }

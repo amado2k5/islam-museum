@@ -73,7 +73,7 @@ export const VIEWS: Record<string, View> = {
   eras: { x: 0, y: -9, z: 0, yaw: 0, pitch: 4 },
   // the vertical slice: the Rosette Reef, from arrival to the wall
   // the vertical slice: the Rosette Reef and its court, at the three distances
-  "slice-arrival": { x: 7, y: -8.4, z: 363, yaw: 339, pitch: 1 },
+  "slice-arrival": { x: 3, y: -8.3, z: 362, yaw: 352, pitch: -1 },
   "slice-court": { x: 2.5, y: -8.4, z: 351.5, yaw: 354, pitch: -2 },
   "slice-court-through": { x: 0, y: -9.3, z: 337.5, yaw: 180, pitch: 4 },
   "slice-dado": { x: -3, y: -9.6, z: 336.5, yaw: 0, pitch: 2 },
@@ -122,7 +122,8 @@ page.on("console", (m) => {
   if (m.type() === "error" || m.type() === "warning") errors.push(`${m.type()}: ${m.text()}`);
 });
 const t = Number(opt("t", "12"));
-await page.goto(`${served.base}/games/dive/index.html?q=${opt("q", "high")}&t=${t}&${opt("query", "")}`);
+// (the sea is photographed without what is written over it, unless --hud asks for the page as a visitor has it)
+await page.goto(`${served.base}/games/dive/index.html?q=${opt("q", "high")}&t=${t}${args.includes("--hud") ? "" : "&hud=off"}&${opt("query", "")}`);
 type Hook = { ready?: boolean; error?: string; setPose(p: unknown): Promise<void> | void; freeze(t: number | null): void; info(): unknown };
 const hook = () => (window as unknown as { __DV__?: Hook }).__DV__;
 let failed = "";

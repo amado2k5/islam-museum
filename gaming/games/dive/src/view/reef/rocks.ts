@@ -158,6 +158,11 @@ export interface RockContext {
   set: RockSet;
   /** true where nothing may stand: a landmark's court, a path kept open */
   keepClear(x: number, z: number, r: number): boolean;
+  /**
+   * Heads of reef that stand where they are told to, on level ground the terrain made no mound for: the ones that
+   * have grown up beside a ruin. Each is built as a patch reef is, by the same rule.
+   */
+  bommies?: readonly { x: number; z: number; r: number; h: number }[];
 }
 
 const UP = new THREE.Vector3(0, 1, 0);
@@ -264,7 +269,8 @@ export function rocksOfCell(ctx: RockContext, cx: number, cz: number): RockPlaci
   };
 
   // ---- patch reefs: a crown of broken rock, buttresses leaning on it, boulders and loose stones round its foot
-  for (const mound of patchReefsIn(x0, z0, x0 + ROCK_CELL, z0 + ROCK_CELL, ctx.seed)) {
+  const told = (ctx.bommies ?? []).filter((m) => m.x >= x0 && m.x < x0 + ROCK_CELL && m.z >= z0 && m.z < z0 + ROCK_CELL);
+  for (const mound of [...patchReefsIn(x0, z0, x0 + ROCK_CELL, z0 + ROCK_CELL, ctx.seed), ...told]) {
     if (ctx.keepClear(mound.x, mound.z, mound.r)) continue;
     const rnd = seeded(mixKey(Math.round(mound.x * 10), Math.round(mound.z * 10), ctx.seed));
     put(pick(crags, rnd()), mound.x, mound.z, { wide: mound.r * (1.5 + 0.5 * rnd()), tall: 1 + 0.7 * rnd(), cap: 1.6 + mound.h * 1.05, sunk: 0.3, yaw: rnd() * TAU, lean: 0.2, cover: 1, tint: rnd() });

@@ -1,7 +1,18 @@
 // DIVE's page: loads the compiled ocean, starts the stage and hands the frame loop to the layers.
 // (First light: the sea, the floor and a free camera. The records, the instruments and the words come next.)
+import { resolveLang } from "@im/platform/host";
+import ar from "../i18n/ar.json";
+import en from "../i18n/en.json";
+import es from "../i18n/es.json";
+import fr from "../i18n/fr.json";
+import id from "../i18n/id.json";
+import tr from "../i18n/tr.json";
+import ur from "../i18n/ur.json";
+import { Store } from "./data/store";
 import { Terrain } from "./data/terrain";
-import { ECOS, type Chunk, type WorldIndex, type WorldManifest } from "./data/types";
+import { ECOS, LANGS, type Chunk, type Lang, type WorldIndex, type WorldManifest } from "./data/types";
+import { Plaques, type Strings } from "./ui/plaques";
+import { Sound } from "./ui/sound";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
 import { Media } from "./view/media";
 import { Life } from "./view/life/life";
@@ -28,6 +39,12 @@ declare global {
 }
 
 const query = new URLSearchParams(location.search);
+// the diver's language: the address, then the choice kept by the museum, then the browser's, then English
+const TABLES = { ar, en, ur, fr, es, tr, id } as unknown as Record<Lang, Strings>;
+const lang = resolveLang(LANGS) as Lang;
+const t = TABLES[lang];
+document.documentElement.lang = lang;
+document.documentElement.dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
 const boot = document.getElementById("boot")!;
 const bootText = document.getElementById("boot-text")!;
 const canvas = document.getElementById("sea") as HTMLCanvasElement;
@@ -58,19 +75,50 @@ async function start(): Promise<void> {
   const { index: furniture, gardens } = furnish(world.clusters.filter((c) => c.e !== "reef" && c.e !== "surface"), terrain, world.seed);
   const props = new Things(furniture, stage.medium, sight);
   // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
+  const courtAt = query.get("court") !== "off" ? world.signatures.find((s) => s.key === "rosette-reef") : undefined;
   const reef = await Reef.create(terrain, world.seed, media, stage.medium, {
+    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined,
     rockReach: Math.min(130, stage.quality.reach * 0.4),
     lifeReach: quality.tier === "ultra" || quality.tier === "high" ? 70 : 45,
     clearings: world.signatures.filter((s) => s.e === "reef").map((s) => ({ x: s.p[0], z: s.p[2], r: 12.5 })),
     corals: query.get("corals") !== "off",
   });
   // the reef's landmark: the Court of Patterns, where the clearing was kept
-  const courtAt = world.signatures.find((s) => s.key === "rosette-reef");
-  const court = courtAt && query.get("court") !== "off" ? await Court.create(terrain, media.flagship ? media : undefined, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed, quality.tier === "mobile" ? 1024 : 2048) : undefined;
+  const court = courtAt ? await Court.create(terrain, media.flagship ? media : undefined, stage.medium, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed, quality.tier === "mobile" ? 1024 : 2048) : undefined;
   if (court) {
     stage.scene.add(court.group);
     reef.settle(court.footings(world.seed));
   }
+  // ---- the words: the museum's records where the diver meets them, and the few controls there are so far
+  // (?hud=off leaves the sea alone, for photographs of it)
+  const hud = document.getElementById("hud")!;
+  const live = document.getElementById("live")!;
+  const withHud = query.get("hud") !== "off";
+  hud.hidden = !withHud;
+  const store = new Store(DATA, world, index);
+  await store.setLang(lang);
+  const plaques = court && withHud ? new Plaques(store, hud, live, t, court.plaques()) : undefined;
+  const sound = new Sound();
+  const bar = document.createElement("div");
+  bar.className = "hud-bar";
+  const chip = document.createElement("p");
+  chip.className = "hud-chip";
+  chip.textContent = `${t.title} · ${t.prototype}`;
+  const soundButton = document.createElement("button");
+  soundButton.type = "button";
+  soundButton.className = "hud-button";
+  soundButton.textContent = t.sound_on!;
+  soundButton.setAttribute("aria-pressed", "false");
+  const toggleSound = (): void => {
+    void sound.toggle().then((on) => {
+      soundButton.textContent = on ? t.sound_off! : t.sound_on!;
+      soundButton.setAttribute("aria-pressed", String(on));
+      if (on) sound.setHeads(reef.info().heads as [number, number, number, number][]);
+    });
+  };
+  soundButton.addEventListener("click", toggleSound);
+  bar.append(chip, soundButton);
+  hud.append(bar);
   // the animals: they are told where the rock is, and which rocks are homes (?life=off leaves the sea empty of them)
   const life = query.get("life") === "off" ? undefined : await Life.create({
     terrain,
@@ -99,7 +147,7 @@ async function start(): Promise<void> {
     void shelve(pose.x, pose.z);
   };
   // a visitor arrives over the reef terrace, looking down the slope toward the court of the Rosette Reef
-  const pose: Pose = { x: 7, y: -8.4, z: 363, yaw: -0.36, pitch: 0.02 };
+  const pose: Pose = { x: 3, y: -8.3, z: 362, yaw: -0.14, pitch: -0.02 };
   const num = (k: string, v: number) => (query.has(k) ? Number(query.get(k)) : v);
   pose.x = num("x", pose.x);
   pose.y = num("y", pose.y);
@@ -113,9 +161,17 @@ async function start(): Promise<void> {
   if (water === "noscatter") stage.medium.scatter.value.set(0, 0, 0);
   if (water === "noloss") stage.medium.kd.value.set(0, 0, 0);
   let frozen: number | null = query.has("t") ? Number(query.get("t")) : null;
+  let heard = 0;
   let last = performance.now();
   const keys = new Set<string>();
-  addEventListener("keydown", (e: KeyboardEvent) => keys.add(e.code));
+  addEventListener("keydown", (e: KeyboardEvent) => {
+    keys.add(e.code);
+    // (only from the sea itself: in the card, Enter is the card's own)
+    if (e.target === canvas || e.target === document.body) {
+      if (e.code === "Enter" || e.code === "KeyF") plaques?.toggle();
+      if (e.code === "KeyM") toggleSound();
+    }
+  });
   addEventListener("keyup", (e: KeyboardEvent) => keys.delete(e.code));
   let drag: { x: number; y: number } | null = null;
   canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY }; canvas.setPointerCapture(e.pointerId); });
@@ -147,6 +203,12 @@ async function start(): Promise<void> {
     stage.setPose(pose);
     place();
     const cp = Math.cos(pose.pitch);
+    court?.update(stage.time, pose);
+    plaques?.update(pose);
+    if (sound.on) {
+      sound.update({ x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
+      if (++heard % 90 === 0) sound.setHeads(reef.info().heads as [number, number, number, number][]);
+    }
     life?.update(frozen === null ? dt : 0, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
     stage.render(dt);
   };
@@ -173,7 +235,7 @@ async function start(): Promise<void> {
       last = performance.now();
     },
     frame: () => frame(performance.now()),
-    info: () => ({ ...stage.info(), media: media.describe(), reef: reef.info(), court: court?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
+    info: () => ({ ...stage.info(), lang, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   stage.renderer.setAnimationLoop((now: number) => {
     frame(now);

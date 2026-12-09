@@ -418,7 +418,7 @@ export interface CoralContext {
   set: CoralSet;
   keepClear(x: number, z: number, r: number): boolean;
   /** places that are not rock of the reef but hold coral all the same (masonry); a height of 1e9 means "on the ground here" */
-  footings?: readonly { x: number; y: number; z: number; nx: number; ny: number; nz: number; cover: number }[];
+  footings?: readonly { x: number; y: number; z: number; nx: number; ny: number; nz: number; cover: number; most?: number }[];
 }
 
 interface Spot {
@@ -431,6 +431,8 @@ interface Spot {
   /** how much life the rock under it carries */
   cover: number;
   taken: boolean;
+  /** the largest colony this footing can carry, metres (masonry ledges are narrow) */
+  most?: number;
 }
 const Y = new THREE.Vector3(0, 1, 0);
 const q = new THREE.Quaternion();
@@ -528,7 +530,7 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
 
   for (const f of ctx.footings ?? []) {
     if (f.x < x0 || f.x >= x0 + cell || f.z < z0 || f.z >= z0 + cell) continue;
-    spots.push({ x: f.x, y: f.y > 1e8 ? ctx.terrain.height(f.x, f.z) : f.y, z: f.z, nx: f.nx, ny: f.ny, nz: f.nz, cover: f.cover, taken: false });
+    spots.push({ x: f.x, y: f.y > 1e8 ? ctx.terrain.height(f.x, f.z) : f.y, z: f.z, nx: f.nx, ny: f.ny, nz: f.nz, cover: f.cover, taken: false, most: f.most });
   }
 
   // ---- the colonies. Each spot in turn: which species wins it, how large it has grown, what it claims round it.
@@ -599,7 +601,9 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
     // most colonies on a reef are young: a fifth are small recruits, a few have grown old and great
     const grownTo = rnd();
     const young = rnd() < 0.2;
-    const size = young ? sp.size[0] * (0.5 + 0.4 * rnd()) : sp.size[0] + (sp.size[1] - sp.size[0]) * Math.pow(grownTo, 1.6);
+    const grown = young ? sp.size[0] * (0.5 + 0.4 * rnd()) : sp.size[0] + (sp.size[1] - sp.size[0]) * Math.pow(grownTo, 1.6);
+    if (s.most !== undefined && sp.size[0] > s.most) continue;
+    const size = Math.min(grown, s.most ?? 1e9);
     const claim = size * sp.foot * 0.36;
     if (crowded(s, claim)) continue;
     const colour = sp.palette[Math.floor(rnd() * sp.palette.length)]!;

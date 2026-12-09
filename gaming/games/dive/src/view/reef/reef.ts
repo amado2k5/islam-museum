@@ -28,6 +28,8 @@ export interface ReefOptions {
   clearings: readonly Clearing[];
   /** false leaves the rock bare (for telling what the corals add) */
   corals?: boolean;
+  /** heads of reef set where they are told to stand (beside a ruin) */
+  bommies?: RockContext["bommies"];
 }
 
 export class Reef {
@@ -55,7 +57,7 @@ export class Reef {
     if (!models.length) return reef;
     const set = rockSet(models);
     const keepClear = (x: number, z: number, r: number) => options.clearings.some((c) => Math.hypot(c.x - x, c.z - z) < c.r + r);
-    reef.ctx = { terrain, seed, set, keepClear };
+    reef.ctx = { terrain, seed, set, keepClear, bommies: options.bommies };
     reef.rocks = new Scatter(
       models.map((m) => ({ name: `rock:${m.id}`, lods: m.lods, material: rockMaterial(m, stone), capacity: [8, 40, 240], near: [2.1, 7.5, 42], shadow: [true, true, true] })),
       options.rockReach,
