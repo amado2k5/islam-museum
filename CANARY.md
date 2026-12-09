@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Ayn Saylam (1086, the Seljuks over the Fatimids near Antioch), Fahs al-Jullab (1165, the Almohads over Ibn Mardanish), the Mount Lebanon revolts of 752 and 759 and Stip (1689, the crushing of Karposh's uprising).
 - Four event pages: Elbistan (1277, Baybars' great victory over the Ilkhanids), the siege of Tbilisi (1386, Timur capturing Georgia's capital and Bagrat V), Tangier (1437, the Portuguese defeat by the Marinids) and Wadi al-Laban (1558, the Saadian victory near Fez).
 - Four event pages: Ibn Jubayr at Baghdad (the Nizamiyya, Abd al-Qadir's quarter and the markets, from his Rihla), Perast (1654, the town's stand in the Cretan War), Kinburn (1787, Suvorov against the Ottoman landing) and Gargaresc (1912, the Italo-Turkish War).
 - Four event pages: Martynów (1624, Koniecpolski against the Crimean Tatars), Kara Killisse (1915, the Caucasus campaign), the Armenian revolt of 850-855 and San Esteban de Gormaz (917, Ordoño II's campaign).
