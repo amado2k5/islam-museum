@@ -1,0 +1,64 @@
+id: figure/quran-nisa-named
+class: figure
+label:
+  ar: كلمة «النساء» في المصحف
+  en: The word “al-nisa'” (women) in the mushaf
+  ur: مصحف میں لفظ «نساء»
+  fr: Le mot « al-nisa' » (les femmes) dans le mushaf
+  es: La palabra «al-nisa'» (las mujeres) en el mushaf
+  tr: Mushafta “nisâ” (kadınlar) kelimesi
+  id: Kata “al-nisa'” (perempuan) dalam mushaf
+summary:
+  ar: ست وعشرون مرة ترد في المصحف كلمة «النساء» باحتسابها مفردة ومتصلة بـ«و» الواصلة — ومن عدّها مفردة بلغ أربعًا وعشرين. ويشتهر في الناس أن الرجال والنساء يتساويان عددًا في الكتاب، والوجه الثاني لا يثبت بأي منهج معلن.
+  en: Twenty-six times the word “al-nisa'” occurs in the mushaf, counting it standalone and with the attached waw — the standalone form alone gives twenty-four. The widely circulated claim that men and women are named equally in the Book does not survive on the men's side under any stated method.
+  ur: لفظ «نساء» مصحف میں چھبیس بار آیا ہے، تنہا اور واؤِ وصل کے ساتھ شمار کی گئی — صرف تنہا صورت سے چوبیس بنتا ہے۔ لوگوں میں مشہور ہے کہ مرد اور عورتیں کتاب میں برابر گنی جاتی ہیں، مردوں والا پہلو کسی معلوم منہج سے ثابت نہیں ہوتا۔
+  fr: Le mot « al-nisa' » apparaît vingt-six fois dans le mushaf, compté seul et avec le waw attaché — la forme isolée donne vingt-quatre. L'affirmation largement diffusée selon laquelle les hommes et les femmes sont nommés en nombre égal dans le Livre ne survit pas du côté des hommes selon aucune méthode déclarée.
+  es: La palabra «al-nisa'» aparece veintiséis veces en el mushaf, contada sola y con el waw unido — la forma aislada da veinticuatro. La afirmación muy difundida de que hombres y mujeres son nombrados en número igual en el Libro no subsiste del lado de los hombres bajo ningún método declarado.
+  tr: “Nisâ” kelimesi mushafta yirmi altı kez geçer; tek başına ve bağlı vav ile sayılmıştır — yalın biçim yirmi dört eder. Erkekler ve kadınların Kitap'ta eşit sayıda anıldığı yaygın iddiası, erkek tarafında hiçbir belirtilmiş yöntemle doğrulanmaz.
+  id: Kata “al-nisa'” muncul dua puluh enam kali dalam mushaf, dihitung berdiri sendiri dan dengan wau terikat — bentuk tunggalnya dua puluh empat. Dakwaan tersebar luas bahawa lelaki dan perempuan disebut sama banyak dalam Kitab tidak terbukti di pihak lelaki dengan mana-mana metodologi dinyatakan.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة النساء
+    en: the occurrences of the word al-nisa'
+    ur: لفظ نساء کے مواقع
+    fr: les occurrences du mot al-nisa'
+    es: las apariciones de la palabra al-nisa'
+    tr: nisâ kelimesinin geçtiği yerler
+    id: kemunculan kata al-nisa'
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 26
+variants:
+- value: 24
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

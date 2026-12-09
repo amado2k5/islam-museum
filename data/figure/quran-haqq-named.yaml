@@ -1,0 +1,64 @@
+id: figure/quran-haqq-named
+class: figure
+label:
+  ar: كلمة «الحق» في المصحف
+  en: The word “al-haqq” in the mushaf
+  ur: مصحف میں لفظ «حق»
+  fr: Le mot « al-haqq » dans le mushaf
+  es: La palabra «al-haqq» en el mushaf
+  tr: Mushafta “hak” kelimesi
+  id: Kata “al-haqq” dalam mushaf
+summary:
+  ar: مئة وسبع وثمانون مرة ترد في المصحف كلمة «الحق» باحتسابها مفردة ومتصلة بأدوات الوصل — ومن عدّها مفردة بلغ مئة وتسعًا.
+  en: One hundred and eighty-seven times the word “al-haqq” occurs in the mushaf, counted standalone and with attached particles — the standalone form alone gives one hundred and nine.
+  ur: لفظ «حق» مصحف میں ایک سو ستّاسی بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ شمار کی گئی — صرف تنہا صورت سے ایک سو نو بنتا ہے۔
+  fr: Le mot « al-haqq » apparaît cent quatre-vingt-sept fois dans le mushaf, compté seul et avec particules attachées — la forme isolée donne cent neuf.
+  es: La palabra «al-haqq» aparece ciento ochenta y siete veces en el mushaf, contada sola y con partículas unidas — la forma aislada da ciento nueve.
+  tr: “Hak” kelimesi mushafta yüz seksen yedi kez geçer; tek başına ve bağlı edatlarıyla sayılmıştır — yalın biçim yüz dokuz eder.
+  id: Kata “al-haqq” muncul seratus lapan puluh tujuh kali dalam mushaf, dihitung berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya seratus sembilan.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الحق
+    en: the occurrences of the word al-haqq
+    ur: لفظ حق کے مواقع
+    fr: les occurrences du mot al-haqq
+    es: las apariciones de la palabra al-haqq
+    tr: hak kelimesinin geçtiği yerler
+    id: kemunculan kata al-haqq
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 187
+variants:
+- value: 109
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

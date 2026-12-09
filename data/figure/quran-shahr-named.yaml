@@ -1,0 +1,53 @@
+id: figure/quran-shahr-named
+class: figure
+label:
+  ar: كلمة «شهر» في المصحف
+  en: The month-word “shahr” in the mushaf
+  ur: مصحف میں لفظ «مہینہ»
+  fr: Le mot du mois « shahr » dans le mushaf
+  es: La palabra del mes «shahr» en el mushaf
+  tr: Mushafta “şehr/ay” kelimesi
+  id: Kata bulan “syahr” dalam mushaf
+summary:
+  ar: عشرون مرة ترد كلمة الشهر في المصحف في صورها كلها — شهرًا مفردًا أربعًا، و«الشهر» مع وصلاتها ستًا، و«أشهر» خمسًا و«الأشهر» مرة، و«شهرين» و«شهرًا» مرتين لكل — ويشتهر في الناس عدد اثني عشر لا تثبت له منهجية.
+  en: The month-word occurs twenty times in the mushaf in all its forms — bare “shahr” four times, “al-shahr” with its attached forms six, “ashhur” five and “al-ashhur” once, “shahrayn” and “shahran” twice each. The widely circulated figure of twelve has no reproducible methodology.
+  ur: لفظِ مہینہ مصحف میں اپنی تمام صورتوں میں بیس بار آیا ہے — «شہر» تنہا چار، «الشہر» اپنی وصل والی صورتوں سمیت چھ، «اَشہُر» پانچ اور «الأشهر» ایک، «شہرین» اور «شہرًا» دو دو بار۔ لوگوں میں مشہور عدد بارہ کی کوئی قابلِ اعتبار منہج نہیں۔
+  fr: Le mot du mois apparaît vingt fois dans le mushaf sous toutes ses formes — « shahr » nu quatre fois, « al-shahr » avec ses formes attachées six, « ashhur » cinq et « al-ashhur » une, « shahrayn » et « shahran » deux fois chacun. Le nombre douze largement diffusé n'a pas de méthodologie reproductible.
+  es: La palabra del mes aparece veinte veces en el mushaf en todas sus formas — «shahr» desnuda cuatro, «al-shahr» con sus formas unidas seis, «ashhur» cinco y «al-ashhur» una, «shahrayn» y «shahran» dos cada una. La cifra doce muy difundida carece de metodología reproducible.
+  tr: Ay kelimesi mushafta bütün biçimleriyle yirmi kez geçer — yalın “şehr” dört, “eş-şehr” bağlı biçimleriyle altı, “eşhür” beş ve “el-eşhür” bir, “şehreyn” ve “şehren” ikişer kez. Yaygın on iki sayısının tekrarlanabilir bir yöntemi yoktur.
+  id: Kata bulan muncul dua puluh kali dalam mushaf dalam segala bentuknya — “syahr” polos empat kali, “al-syahr” dengan bentuk terikatnya enam, “asyhur” lima dan “al-asyhur” satu, “syahrayn” dan “syahran” dua kali setiapnya. Angka dua belas yang tersebar luas tidak mempunyai metodologi boleh ulang.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الشهر في صورها
+    en: the occurrences of the month-word in its forms
+    ur: لفظِ مہینہ اپنی صورتوں میں
+    fr: les occurrences du mot du mois sous ses formes
+    es: las apariciones de la palabra del mes en sus formas
+    tr: ay kelimesinin bütün biçimlerinde geçişleri
+    id: kemunculan kata bulan dalam bentuk-bentuknya
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 20
