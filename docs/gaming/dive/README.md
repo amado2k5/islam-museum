@@ -118,6 +118,8 @@ Pictures of animals are taken by going to the animal, not to a place: `shot.ts -
 
 ## 8. What is owed, in order
 
+**An outside review of 8 December 2026 did not approve the slice** (six blockers, seven major findings). Its findings, the builder's reading of each and the order of work that now leads are in `review-2026-12-08-chatgpt.md`: the reef's ground first, then the coral library, the arrival, Nasrid pieces from documents, the animals, one documented astrolabe, light and materials, the court made part of the reef, the optics, and a second outside review. No part of the sea is added and no species until the slice passes. The list below is what was owed before that review; its first point is replaced by the review's order and the rest wait behind it.
+
 1. The points of `visual-comparison-2026-12-08.md` section 9, in that order. Points 3 to 5 (grown corals, capitals, cornice) were reworked on the evening of 8 December 2026 and what remains of each is written under it; next come the plaster's motif and the capitals' leafwork from documented Nasrid forms, the astrolabe's metal and rete, and scanned rock at arm's length, which needs the media pack built again. No independent reviewer has yet seen the rework, and its frame rate is not measured.
 2. *Heliopora coerulea* when the request limit lifts: `fetch.py --record`, choose its orientation from the preview renders, `build_models.py --only heliopora-coerulea`, add it to `SCANS` in `corals.ts`, `manifest.py`.
 3. The four modest divers; the fallen column and loose rubble made solid; a viewpoint set down by coordinates kept out of rock; the pauses of 90 to 230 ms while reef cells are built during a swim.

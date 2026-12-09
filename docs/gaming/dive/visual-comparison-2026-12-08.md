@@ -146,6 +146,8 @@ Its findings were acted on in order the same night as far as the night allowed, 
 
 ## 9. What is still wrong, most damaging first
 
+*A second outside review, by ChatGPT on the evening of 8 December 2026, read the pictures of this document and did not approve the slice. Its findings and the order of work that follows from them are in `review-2026-12-08-chatgpt.md`, and that order now leads; the list below is kept as it was written, and every point of it lies inside the review's.*
+
 **R** marks what the reviewer raised, **S** what the session did, **R+S** both. Nothing in this list is fixed, except the parts of points 1 and 2 that say so, and points 3, 4 and 5, which were reworked on the evening of 8 December 2026 (section 10): what stands under those three is what remains.
 
 1. **R+S. The eye could go inside the reef's growth: mended for the swimming diver, open at the edges.** Colonies from 0.3 m up now have bodies (see above). What remains: growth under 0.3 m is brushed through; a wide sea fan is thinner than its body, so the eye can pass through its edge; the fallen column and the loose rubble are not solid; and a viewpoint that is set down by coordinates (a teleport, a saved place, a test) can still be set inside a rock or a colony, where the picture is shards.
