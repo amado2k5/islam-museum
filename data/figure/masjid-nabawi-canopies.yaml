@@ -1,0 +1,61 @@
+id: figure/masjid-nabawi-canopies
+class: figure
+label:
+  ar: مظلات المسجد النبوي
+  en: The canopies of the Prophet's Mosque
+  ur: مسجدِ نبوی کے چھتارے
+  fr: Les dais de la Mosquée du Prophète
+  es: Los toldos de la Mezquita del Profeta
+  tr: Mescid-i Nebevî'nin şemsiyeleri
+  id: Kanopi-kanopi Masjid Nabawi
+summary:
+  ar: مئتان وخمسون مظلة تفتح وتغلق آليًا تظلل ساحات المسجد النبوي على مساحة نحو ١٤٤ ألف متر مربع — بعد أن أمر الملك سلمان بإضافة ثمانٍ وستين مظلة فاكتمل العدد سنة ٢٠١٥م — على صفحة ساحات المسجد النبوي في الموسوعة السعودية.
+  en: Two hundred and fifty automated canopies shade the courtyards of the Prophet's Mosque over about 144,000 square metres — after King Salman ordered sixty-eight more, completing the count in 2015 — on the Saudipedia courtyards page.
+  ur: دو سو پچاس خودکار چھتارے مسجدِ نبوی کی صحنوں کو سایہ دیتے ہیں، تقریباً ١٤٤ ہزار مربع میٹر پر — بادشاہ سلمان نے اٹھسٹھ مزید چھتاروں کا حکم دیا جس سے ٢٠١٥ میں یہ تعداد پوری ہوئی — سعودی دائرۃ المعارف کے صفحۂ صحنوں پر۔
+  fr: Deux cent cinquante dais automatisés ombragent les cours de la Mosquée du Prophète sur environ 144 000 mètres carrés — le roi Salman en ayant ordonné soixante-huit de plus, complétant le total en 2015 — sur la page des cours de Saudipedia.
+  es: Doscientos cincuenta toldos automatizados sombrean los patios de la Mezquita del Profeta sobre unos 144 000 metros cuadrados — tras ordenar el rey Salmán sesenta y ocho más, completando la cifra en 2015 — en la página de los patios de Saudipedia.
+  tr: İki yüz elli otomatik şemsiye, Mescid-i Nebevî'nin avlularını yaklaşık 144.000 metrekare gölgeler — Kral Selman'ın altmış sekiz şemsiye daha ekletmesiyle 2015'te tamamlanan sayı — Saudipedia'nın avlu sayfasına göre.
+  id: Dua ratus lima puluh kanopi automatik menaungi perkarangan Masjid Nabawi seluas kira-kira 144.000 meter persegi — selepas Raja Salman memerintahkan tambahan enam puluh lapan, melengkapkan bilangan pada 2015 — pada halaman perkarangan Saudipedia.
+unit:
+  ar: مظلة
+  en: canopies
+  ur: چھتارے
+  fr: dais
+  es: toldos
+  tr: şemsiye
+  id: kanopi
+nature: exact
+counted:
+  label:
+    ar: مظلات ساحات المسجد النبوي
+    en: the automated canopies of the mosque's courtyards
+    ur: مسجد کی صحنوں کے خودکار چھتارے
+    fr: les dais automatisés des cours de la mosquée
+    es: los toldos automatizados de los patios de la mezquita
+    tr: camii avlularının otomatik şemsiyeleri
+    id: kanopi automatik perkarangan masjid
+  about:
+  - building/prophets-mosque
+  - place/medina
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-prophets-mosque-courtyards
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '2015'
+    hijri: '1436'
+    calendar: julian
+    precision: year
+    status: documented
+value: 250

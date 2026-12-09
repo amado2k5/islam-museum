@@ -1,0 +1,64 @@
+id: figure/al-rahman-named
+class: figure
+label:
+  ar: «الرحمن» في المصحف
+  en: The word “al-Rahman” in the mushaf
+  ur: مصحف میں «رحمٰن»
+  fr: Le mot « al-Rahman » dans le mushaf
+  es: La palabra «al-Rahman» en el mushaf
+  tr: Mushafta “Rahmân”
+  id: Kata “al-Rahman” dalam mushaf
+summary:
+  ar: مئة وستون مرة يرد اسم «الرحمن» في المصحف مفردًا ومتصلًا بأدوات الوصل — ومفرده مئة وسبع وخمسون — تعدادًا على النص المجمد من تنزيل.
+  en: One hundred and sixty times the name “al-Rahman” occurs in the mushaf, standalone and with attached particles — the standalone form alone one hundred and fifty-seven — enumerated over the frozen Tanzil text.
+  ur: «رحمٰن» کا نام مصحف میں ایک سو ساٹھ بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ — صرف تنہا صورت ایک سو ستّاوَن — تنزیل کے منجمد متن پر شمار۔
+  fr: Cent soixante fois le nom « al-Rahman » apparaît dans le mushaf, seul et avec particules attachées — la forme isolée donne cent cinquante-sept — dénombrement sur le texte Tanzil gelé.
+  es: Ciento sesenta veces aparece el nombre «al-Rahman» en el mushaf, sola y con partículas unidas — la forma aislada ciento cincuenta y siete — enumeración sobre el texto Tanzil congelado.
+  tr: “Rahmân” adı mushafta yüz altmış kez geçer, yalın ve bağlı edatlarıyla — yalın biçim yüz elli yedi — dondurulmuş Tanzil metni üzerinde sayım.
+  id: Seratus enam puluh kali nama “al-Rahman” muncul dalam mushaf, berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya seratus lima puluh tujuh — bilangan atas teks Tanzil beku.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد اسم الرحمن
+    en: the occurrences of the name al-Rahman
+    ur: نام رحمٰن کے مواقع
+    fr: les occurrences du nom al-Rahman
+    es: las apariciones del nombre al-Rahman
+    tr: Rahmân adının geçtiği yerler
+    id: kemunculan nama al-Rahman
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 160
+variants:
+- value: 157
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

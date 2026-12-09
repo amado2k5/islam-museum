@@ -1,0 +1,64 @@
+id: figure/qamar-named
+class: figure
+label:
+  ar: «القمر» في المصحف
+  en: The word “al-qamar (the moon)” in the mushaf
+  ur: مصحف میں «قمر»
+  fr: Le mot « al-qamar (la lune) » dans le mushaf
+  es: La palabra «al-qamar (la luna)» en el mushaf
+  tr: Mushafta “kamer (ay)”
+  id: Kata “al-qamar (bulan)” dalam mushaf
+summary:
+  ar: خمس وعشرون مرة ترد كلمة «القمر» في المصحف مفردة ومتصلة بأدوات الوصل — ومفردها خمس فقط — تعدادًا على النص المجمد من تنزيل.
+  en: Twenty-five times the word “al-qamar” (the moon) occurs in the mushaf, standalone and with attached particles — the standalone form only five — enumerated over the frozen Tanzil text.
+  ur: «قمر» کا لفظ مصحف میں پچیس بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ — تنہا صورت صرف پانچ — تنزیل کے منجمد متن پر شمار۔
+  fr: Vingt-cinq fois le mot « al-qamar » (la lune) apparaît dans le mushaf, seul et avec particules attachées — la forme isolée seulement cinq — dénombrement sur le texte gelé.
+  es: Veinticinco veces aparece la palabra «al-qamar» (la luna) en el mushaf, sola y con partículas unidas — la forma aislada solo cinco — enumeración sobre el texto congelado.
+  tr: “Kamer” kelimesi mushafta yirmi beş kez geçer, yalın ve bağlı edatlarıyla — yalın biçim yalnız beş — dondurulmuş metin üzerinde sayım.
+  id: Dua puluh lima kali kata “al-qamar” (bulan) muncul dalam mushaf, berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya hanya lima — bilangan atas teks beku.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة القمر
+    en: the occurrences of the word al-qamar
+    ur: لفظ قمر کے مواقع
+    fr: les occurrences du mot al-qamar
+    es: las apariciones de la palabra al-qamar
+    tr: kamer kelimesinin geçtiği yerler
+    id: kemunculan kata al-qamar
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 25
+variants:
+- value: 5
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001
