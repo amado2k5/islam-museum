@@ -1,0 +1,278 @@
+id: LIF501
+kind: core
+title:
+  en: Cumulative mastery and lifelong study plan
+  ar: الإتقان التراكمي وخطة التعلم مدى الحياة
+short:
+  en: Bring five years back to mind, show what has stayed, and plan the study that comes next.
+  ar: استعد خمس سنوات من الدراسة، وأظهر ما بقي منها، وضع خطة لما بعدها.
+domain: research
+domains: [research, education]
+year: 5
+semester: 10
+hours: 80
+requires: []
+concurrent: [CAP502]
+description:
+  en: >-
+    This course adds no new subject. It asks what remains of the fifty-nine before it, strengthens what is
+    fading, and turns the result into a plan for the years ahead. You begin with how memory works: why
+    rereading feels like learning and is not, why recalling from a blank page is, and what al-Zarnuji and Ibn
+    Khaldun taught about repetition and gradual study. A diagnostic across every strand shows honestly what is
+    secure, what is fading and what was misunderstood. Eight modules then revisit the strands in turn: Arabic;
+    the Qur'an and its interpretation; hadith; law and legal theory; creed, logic and philosophy; the Prophet's
+    life and history; ethics and society; science, art and heritage. Each recalls the core without notes and
+    then applies it to material you have not seen. A module on transfer takes one question through many
+    disciplines at once. The last two modules study how scholars kept learning for a lifetime, state plainly
+    what a self-taught learner still needs from teachers, and produce your portfolio and personal study plan.
+why:
+  en: >-
+    Knowledge that is not revisited fades, and a programme that ended without checking would leave its learner
+    with a false sense of what remained. This course is the programme's last act of spaced, cumulative
+    retrieval. It runs beside Capstone II, which shows depth in one question, and supplies the other half:
+    breadth retained across all strands and an honest plan for continuing.
+outcomes:
+  - { id: LIF501.O1, level: apply, text: { en: "Demonstrate retention of the core knowledge and skills of every strand of the programme and transfer them to unseen problems, including problems that cross disciplines." } }
+  - { id: LIF501.O2, level: understand, text: { en: "Explain how retention and forgetting work, citing the evidence on retrieval and spacing, and how classical scholars described repetition, discussion and gradual learning." } }
+  - { id: LIF501.O3, level: remember, text: { en: "Recall without notes the central terms, names with death dates, classifications and chronology of each strand of the programme." } }
+  - { id: LIF501.O4, level: apply, text: { en: "Apply the working skills of each strand to unseen material: parse and translate a passage, read a commentary, describe a chain, trace a legal disagreement to its cause, map an argument and date a source." } }
+  - { id: LIF501.O5, level: analyze, text: { en: "Analyse one question through several disciplines, showing what each contributes and where each depends on the others." } }
+  - { id: LIF501.O6, level: evaluate, text: { en: "Evaluate one's own knowledge from diagnostic evidence, distinguishing what is secure, what is fading and what was misunderstood." } }
+  - { id: LIF501.O7, level: create, text: { en: "Design a personal study plan for the years after the programme and assemble a portfolio of evidence of learning, with an honest statement of what requires a teacher." } }
+modules:
+  - n: 1
+    title: { en: "Remembering and forgetting: how memory works and what you still know", ar: "التذكر والنسيان: كيف تعمل الذاكرة وماذا بقي معك" }
+    summary: { en: "The course begins with evidence. You review what experiments show about forgetting, retrieval and spacing, and why the methods that feel most comfortable teach least. You read al-Zarnuji's advice on repeating earlier lessons, written eight centuries ago. Then you sit an untimed diagnostic across every strand and read its results coldly: what is secure, what is fading, what was never right. The results set your review schedule for the course." }
+    outcomes: [LIF501.O2, LIF501.O6]
+    practice_minutes: 80
+    practice: { en: "Classify ten study habits as high or low in usefulness according to the review by Dunlosky and colleagues; lay al-Zarnuji's repetition scheme out as a calendar; sort your diagnostic errors into forgotten, confused and never understood, and schedule each group for review." }
+    primary_source: { en: "al-Zarnuji's chapter on the beginning of the lesson, its amount and its order in Ta'lim al-muta'allim, read in Arabic with support: the learner sets out his scheme for repeating earlier lessons and his advice on discussion, and compares both with the modern evidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Forgetting, retrieval and spacing: what the evidence says", ar: "النسيان والاسترجاع والمباعدة: ما تقوله الأدلة" }, objectives: ["Describe the forgetting curve that Ebbinghaus measured and what it does and does not show", "Explain the testing effect and the spacing effect with one study for each", "Explain why rereading and highlighting feel effective and rate low in the evidence"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Zarnuji on repetition and discussion", ar: "الزرنوجي في التكرار والمذاكرة" }, objectives: ["Read in Arabic al-Zarnuji's advice on how many times to repeat each earlier lesson", "Explain his terms for discussion, debate and the exchange of questions", "Compare his scheme with a modern schedule of spaced review"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The diagnostic: every strand, without notes", ar: "مختبر: الاختبار التشخيصي في كل المسارات بلا مذكرات" }, objectives: ["Answer the diagnostic for every strand without notes and without a time limit", "Mark your confidence beside each answer before checking it", "Check the answers against the key and record the result for each strand"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Reading your results and setting the review schedule", ar: "ورشة: قراءة النتائج ووضع جدول المراجعة" }, objectives: ["Sort your errors into forgotten, confused and never understood", "Compare confidence with correctness and find where you were sure and wrong", "Set a spaced review schedule for the course that returns most often to the weakest strands"] }
+  - n: 2
+    title: { en: "Arabic revisited", ar: "عودة إلى العربية" }
+    summary: { en: "Seven courses of Arabic are recalled in three sittings and then put to work. You rebuild from memory the map of grammar, the system of verb forms with the weak verbs, and the three branches of rhetoric, checking each against the summaries of the Arabic courses. Then you take a short classical passage you have not seen, without vowels, and vowel, parse and translate it." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Parse twenty words in context, giving case or mood and its cause; conjugate six weak verbs across past, present and imperative; identify the figure of speech in ten short examples; translate a second unseen passage and compare it with a model." }
+    primary_source: { en: "A short unvowelled passage from the Arabic Kalila wa-Dimna of Ibn al-Muqaffa' (d. c. 139/756), not met earlier in the programme: the learner vowels, parses and translates it with a dictionary and states the alternatives the grammar allows." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "The map of grammar, from memory", ar: "مراجعة: خريطة النحو من الذاكرة" }, objectives: ["Recall the three parts of speech and the signs by which each is known", "Recall the four states of inflection with their primary and secondary signs", "List the words that govern the accusative, the genitive, the subjunctive and the jussive"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "Roots, patterns and weak verbs", ar: "مراجعة: الجذور والأوزان والأفعال المعتلة" }, objectives: ["Recall the ten common verb forms with the usual sense of each", "Conjugate a hollow, a defective and a doubled verb in the past, the present and the imperative", "Derive the active participle, the passive participle and the verbal noun of a given verb"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Rhetoric and meaning", ar: "مراجعة: البلاغة والمعنى" }, objectives: ["Recall the three branches of rhetoric and what each studies", "Identify simile, metaphor and allusion in short examples", "Explain the effect of fronting, omission and restriction in a sentence"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "An unseen passage: vowel, parse, translate", ar: "ورشة: نص غير مشكول: ضبط وإعراب وترجمة" }, objectives: ["Vowel and parse an unseen passage of about eighty words with a dictionary", "Translate it and state two places where the grammar allows another reading", "Compare your work with the model and log your errors by kind"] }
+  - n: 3
+    title: { en: "The Qur'an, its sciences and its interpretation revisited", ar: "عودة إلى القرآن وعلومه وتفسيره" }
+    summary: { en: "You recall how the Qur'an is arranged and cited, what the sources report about its collection and its readings, the categories of the Qur'anic sciences, and the great commentators with their methods and dates. Then you read a passage of commentary you have not seen and say what the commentator is doing, with what sources. Verses are cited by number and shown from the fixed copy, never retyped." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Match twelve terms of the Qur'anic sciences to their definitions; place eight commentators in order with death dates and method; for three short commentary extracts, name the kind of evidence used in each sentence." }
+    primary_source: { en: "A passage from the Tafsir of Ibn Kathir (d. 774/1373) on a verse not studied in the tafsir seminars, read in Arabic: the learner identifies each source the commentator cites, the method he follows and the view he prefers." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "Text, arrangement and transmission", ar: "مراجعة: النص وترتيبه ونقله" }, objectives: ["Recall the number of suras and the convention of citing by sura and verse number", "Outline what the sources report of the collection under Abu Bakr and the copies sent out under 'Uthman", "Explain what a canonical reading is and name Ibn Mujahid (d. 324/936) and Ibn al-Jazari (d. 833/1429) with what each did"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "The Qur'anic sciences", ar: "مراجعة: علوم القرآن" }, objectives: ["Define Meccan and Medinan, occasion of revelation, abrogation, and the clear and the ambiguous", "State one question on which scholars of these sciences disagreed and attribute the views", "Name the compendia of al-Zarkashi (d. 794/1392) and al-Suyuti (d. 911/1505)"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Commentators and their methods", ar: "مراجعة: المفسرون ومناهجهم" }, objectives: ["Recall al-Tabari, al-Zamakhshari, al-Razi, al-Qurtubi and Ibn Kathir with their death dates", "Describe the characteristic method of each in one sentence", "Distinguish commentary by transmitted report from commentary by reasoned opinion and say why the line is not sharp"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "An unseen passage of commentary", ar: "ورشة: نص غير مدروس من كتب التفسير" }, objectives: ["Read an unseen commentary passage in Arabic and outline it", "Identify each source the commentator cites and what he does with it", "State his preferred view and his reason without adding a view of your own"] }
+  - n: 4
+    title: { en: "Hadith and its sciences revisited", ar: "عودة إلى الحديث وعلومه" }
+    summary: { en: "You recall the vocabulary by which reports are classified, the major collections with their compilers and dates, and the tools for identifying narrators and tracing a report through the books. Then you take one of the best-known reports, draw its chain, find where its transmission fans out, and record how scholars graded it. You report gradings with attribution; you do not issue them." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Define fifteen terms of hadith classification from memory; match eight collections to compilers and death dates; draw the chains of two supplied reports and mark where they meet; locate one report in three collections and note the variants." }
+    primary_source: { en: "The first report of al-Nawawi's Forty, on actions and intentions, as carried by al-Bukhari and Muslim: the learner draws its chain from 'Umar ibn al-Khattab down to Yahya ibn Sa'id al-Ansari and the transmitters after him, and records what scholars said of it." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "The vocabulary of classification", ar: "مراجعة: مصطلح الحديث" }, objectives: ["Recall the five conditions of a sound report in the standard definition", "Define sound, fair and weak, and widely transmitted and solitary", "Distinguish a report raised to the Prophet from one stopped at a Companion, and a connected chain from a broken one"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "The collections and their compilers", ar: "مراجعة: كتب الحديث ومصنفوها" }, objectives: ["Recall the six books with their compilers and death dates", "Place the Muwatta of Malik (d. 179/795) and the Musnad of Ahmad (d. 241/855) beside them", "Explain the difference between a collection arranged by topic and one arranged by Companion"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Narrators and the tracing of a report", ar: "مراجعة: الرواة والتخريج" }, objectives: ["Name the main biographical dictionaries of narrators and what an entry contains", "Recall the steps of tracing a report through the collections", "Explain why two narrators with one name must be told apart and how it is done"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "One report: chain, sources and attributed gradings", ar: "مختبر: حديث واحد: إسناده ومصادره وأحكام العلماء عليه" }, objectives: ["Draw the chain of the report on intentions and mark where its transmission fans out", "Locate the report in al-Bukhari and Muslim and note differences of wording", "Record what named scholars said of the report without grading it yourself"] }
+  - n: 5
+    title: { en: "Law and legal theory revisited", ar: "عودة إلى الفقه وأصوله" }
+    summary: { en: "You recall the working vocabulary of worship, the schools of law with their founders and how each is fairly described, and the outline of legal theory: sources, rulings, language, analogy, maxims and purposes. You read a page of Ibn Rushd, who traces each disagreement to its cause. Then you solve two fictional estates and take one fictional case back to its cause of disagreement. No ruling is issued." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Attribute the positions of the four Sunni schools on six standard questions; classify ten acts under the five rulings as a named school classifies them; state the maxim that applies in eight short fictional cases; solve three fictional inheritance problems and verify the arithmetic." }
+    primary_source: { en: "A passage from Bidayat al-mujtahid of Ibn Rushd (d. 595/1198) on a question of purification or prayer, read in Arabic: the learner lists the positions he reports, the evidence of each and the cause of disagreement he names." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "Worship: the working vocabulary", ar: "مراجعة: مصطلحات العبادات" }, objectives: ["Distinguish conditions, pillars and nullifiers of an act of worship", "Recall the outline of purification, prayer, fasting, zakat and pilgrimage", "State where the four Sunni schools differ on three standard questions and attribute each position"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "Schools, founders and the causes of disagreement", ar: "مراجعة: المذاهب وأئمتها وأسباب الاختلاف" }, objectives: ["Recall Abu Hanifa (d. 150/767), Malik (d. 179/795), al-Shafi'i (d. 204/820) and Ahmad ibn Hanbal (d. 241/855) and the regions where each school spread", "Describe the Ja'fari, Zaydi and Ibadi schools accurately in one sentence each", "List four causes of disagreement among jurists with an example of each"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Legal theory: sources, rulings, maxims and purposes", ar: "مراجعة: أصول الفقه: الأدلة والأحكام والقواعد والمقاصد" }, objectives: ["Recall the five rulings and the sources agreed and disputed among the Sunni schools", "Explain the general and the specific, the command and the prohibition, and the parts of an analogy", "Recall the five major legal maxims and the five necessities named in the theory of purposes"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Two fictional estates and one disagreement traced", ar: "مختبر: تركتان مفترضتان ومسألة خلافية تُردّ إلى سببها" }, objectives: ["Solve two fictional inheritance problems and verify that the shares sum to the estate", "Trace one fictional case to the cause of disagreement between two schools", "State why the result is an exercise and not a ruling for any real person"] }
+  - n: 6
+    title: { en: "Creed, logic and philosophy revisited", ar: "عودة إلى العقيدة والمنطق والفلسفة" }
+    summary: { en: "You recall the articles of faith and their vocabulary, then the theological traditions: the Athari, Ash'ari and Maturidi approaches within Sunni Islam, described without ranking, and the Mu'tazili, Twelver Shi'i and Ibadi positions described as their holders would recognise. You recall the tools of logic and the philosophers who used them. Then you map an argument you have not seen and state the replies fairly." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Match twelve theological terms to definitions; attribute eight short statements to the tradition that holds them; test six syllogisms for validity and name the fault in the invalid ones; write a fair 100-word statement of a position you do not hold." }
+    primary_source: { en: "The opening articles of the creed of al-Tahawi (d. 321/933), read in Arabic: the learner translates them, identifies which articles all the Sunni traditions share and which later commentators explained differently, and attributes each explanation." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "The articles of faith and their vocabulary", ar: "مراجعة: أركان الإيمان ومصطلحاتها" }, objectives: ["Recall the six articles of faith as the report of Jibril lists them", "Define islam, iman and ihsan as that report distinguishes them", "Explain the term tawhid and the ways scholars have divided its discussion"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "The theological traditions, described without ranking", ar: "مراجعة: المدارس الكلامية بلا مفاضلة" }, objectives: ["State how the Athari, Ash'ari and Maturidi approaches treat the divine attributes, in terms each would accept", "Recall al-Ash'ari (d. 324/936) and al-Maturidi (d. 333/944) and the five principles of the Mu'tazila", "Describe accurately the doctrine of the imamate in Twelver Shi'i theology and how Sunni theology differs"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Logic and the philosophers", ar: "مراجعة: المنطق والفلاسفة" }, objectives: ["Distinguish conception from assent, and a definition from a proof", "Recall the parts of a syllogism and three common fallacies", "Recall Ibn Sina (d. 428/1037), al-Ghazali (d. 505/1111) and Ibn Rushd and the dispute between the last two over the philosophers"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "An unseen argument mapped and answered fairly", ar: "ورشة: حجة غير مدروسة: خريطتها والجواب عنها بإنصاف" }, objectives: ["Map the premises and conclusion of an unseen theological argument", "State the reply two different traditions would give, each in its own terms", "Identify the premise on which the disagreement turns"] }
+  - n: 7
+    title: { en: "The Prophet's life and history revisited", ar: "عودة إلى السيرة والتاريخ" }
+    summary: { en: "You rebuild the chronology of the Prophet's life with its sources, then the sequence of caliphates and dynasties, then the early modern empires, colonial rule and the global present, giving dates in both calendars. The lab asks for a timeline drawn from memory and corrected, and for one popular historical claim tested against the sources in the way the history courses taught." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Place thirty events on a blank timeline and correct it; convert six dates between the Hijri and common-era calendars and check them; match ten historians to their works and death dates; say for four popular claims what evidence would settle each." }
+    primary_source: { en: "The document of Medina as Ibn Ishaq transmits it in the recension of Ibn Hisham, read in Arabic in extract: the learner identifies the parties named, recalls how the document reached us and states one question historians still dispute about it." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "The Prophet's life: sources and chronology", ar: "مراجعة: السيرة النبوية: مصادرها وتسلسلها" }, objectives: ["Recall the main events of the Meccan and Medinan periods in order, with the Hijra at 1/622 and the Prophet's death at 11/632", "Name Ibn Ishaq (d. 150/767), Ibn Hisham (d. 218/833), al-Waqidi (d. 207/823) and Ibn Sa'd (d. 230/845) and what each left", "Distinguish a report in the biographical tradition from a report in a hadith collection with a graded chain"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "Caliphates and the medieval world", ar: "مراجعة: الخلافة والعالم الوسيط" }, objectives: ["Recall the sequence of the first four caliphs, the Umayyads and the Abbasids, with the fall of Baghdad at 656/1258", "Place the Umayyads of al-Andalus, the Fatimids, the Seljuks, the Ayyubids and the Mamluks on a timeline and a map", "Describe three institutions that carried learning: the madrasa, the endowed library and the scholar's journey"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Empires, colonial rule and the global present", ar: "مراجعة: الدول الكبرى والاستعمار والحاضر العالمي" }, objectives: ["Recall the Ottoman, Safavid and Mughal empires with their regions and one feature of each", "Recall how Islam spread in West Africa, East Africa, Southeast Asia and China, from HIS501", "Outline the effects of colonial rule on law, education and endowments"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "A timeline from memory and a claim tested", ar: "مختبر: خط زمني من الذاكرة واختبار دعوى تاريخية" }, objectives: ["Draw a timeline of thirty events from memory and correct it against the atlas", "Convert dates between the two calendars and state the margin of error", "Test one popular historical claim against two sources and state what can be concluded"] }
+  - n: 8
+    title: { en: "Ethics and society revisited", ar: "عودة إلى الأخلاق والمجتمع" }
+    summary: { en: "You recall the vocabulary and the authors of the ethical and spiritual literature, the contemporary questions with the line the programme draws between education and advice, and the tools for describing societies, economies and other religions accurately. The seminar analyses one fictional case with attributed positions. As throughout the programme, reasoning is assessed and no one's piety is graded." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Match fifteen ethical terms to definitions and to the author who treats them; sort twelve sentences into description and prescription; read a table of survey data and state three things it does and does not show; rewrite an unfair description of another religion as a fair one." }
+    primary_source: { en: "A passage of al-Ghazali's letter Ayyuha al-walad on knowledge without action, read in Arabic: the learner translates it, states its argument and relates it to the aims of a programme of study that awards nothing." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "Ethics and spiritual literature", ar: "مراجعة: الأخلاق وأدب التزكية" }, objectives: ["Recall the core vocabulary: intention, sincerity, repentance, patience, gratitude, reliance and right conduct", "Name al-Muhasibi (d. 243/857), Miskawayh (d. 421/1030) and al-Ghazali with one work of each", "Explain why the programme assesses reasoning about ethics and never a learner's piety"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "Contemporary questions and the line between education and advice", ar: "مراجعة: القضايا المعاصرة والحد الفاصل بين التعليم والإفتاء" }, objectives: ["Recall the method for setting out a contemporary question: facts, attributed positions, evidence and uncertainty", "Distinguish explaining positions from advising a person", "State who is qualified to give a ruling and why a course of study does not qualify its learner"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Societies, economies, other religions and teaching", ar: "مراجعة: المجتمعات والاقتصاد والأديان الأخرى والتعليم" }, objectives: ["Distinguish description from prescription in writing about Muslim societies", "Recall what an endowment is and two ways endowments shaped economic life", "Describe another religious tradition in terms its adherents would accept"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "A fictional case with attributed positions", ar: "حلقة نقاش: حالة مفترضة ومواقف منسوبة إلى أصحابها" }, objectives: ["Set out the facts and the question of a fictional case", "Report at least three positions with their holders and their evidence", "State what remains uncertain and refer the real questioner to a qualified person"] }
+  - n: 9
+    title: { en: "Science, art and heritage revisited", ar: "عودة إلى العلوم والفنون والتراث" }
+    summary: { en: "You recall the scientists and mathematicians with what the sources document of their work, the vocabulary of art and architecture with its regional styles, and the evidence a manuscript carries beyond its text. You reproduce one documented method and weigh claims of the kind first to discover. The lab describes an object and a manuscript page you have not seen, stating what cannot be known from an image." }
+    outcomes: [LIF501.O3, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "Solve two quadratic problems by al-Khwarizmi's method; match ten scholars of science to fields and death dates; label the parts of a mosque plan and a manuscript page; assess four popular claims about discoveries as documented, overstated or unsupported." }
+    primary_source: { en: "The final page of a dated manuscript from an open digital collection, with its colophon and ownership notes: the learner transcribes the colophon, reads the date, lists the later owners and states what remains uncertain." }
+    lessons:
+      - { n: 1, kind: review, minutes: 70, title: { en: "Science and mathematics", ar: "مراجعة: العلوم والرياضيات" }, objectives: ["Recall al-Khwarizmi (d. c. 235/850), Ibn al-Haytham (d. c. 430/1040), al-Biruni (d. c. 440/1048) and Nasir al-Din al-Tusi (d. 672/1274) with the field of each", "Reproduce al-Khwarizmi's solution of a quadratic by completing the square", "Judge a claim that someone was first to discover something against what the sources document"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "Art, architecture and material culture", ar: "مراجعة: الفنون والعمارة والثقافة المادية" }, objectives: ["Recall the parts of a mosque and the main scripts of calligraphy", "Distinguish three regional styles of architecture by their features", "State what an inscription can and cannot tell about a patron"] }
+      - { n: 3, kind: review, minutes: 70, title: { en: "Manuscripts and their evidence", ar: "مراجعة: المخطوطات وما تحمله من قرائن" }, objectives: ["Recall what a colophon, an ownership note, an endowment note and an audition certificate each record", "Recall the fields of a manuscript description", "State the rights questions that arise when a digitised page is reused"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "An unseen object and an unseen page", ar: "مختبر: مقتنى وصفحة مخطوطة لم ترهما من قبل" }, objectives: ["Describe an unseen object from its image: material, technique, inscription and probable region", "Transcribe and date an unseen colophon", "State for each what cannot be determined from an image alone"] }
+  - n: 10
+    title: { en: "Transfer: one question through many disciplines", ar: "انتقال أثر التعلم: مسألة واحدة في علوم عدة" }
+    summary: { en: "Knowing each strand separately is not the same as using them together. You study what transfer is and why knowledge learned in one setting so often stays there, recall the research toolkit that every strand shares, and then take a single verse, the verse on recording a debt, through language, commentary, hadith, law, legal theory, history and ethics at once. A set of mixed problems follows." }
+    outcomes: [LIF501.O5, LIF501.O1, LIF501.O4]
+    practice_minutes: 80
+    practice: { en: "For eight mixed problems, name the strands each needs before attempting it; solve four of them in full; write a one-page plan showing how three disciplines would bear on a question of your own choosing." }
+    primary_source: { en: "Qur'an 2:282, the verse on recording a debt, cited by number and shown unaltered from the fixed copy, with the commentary of al-Qurtubi on it: the learner sets out what grammar, report, legal reasoning and historical practice each contribute to its reading." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What transfer is and why it fails", ar: "ما انتقال أثر التعلم ولماذا يتعثر" }, objectives: ["Define transfer and distinguish near transfer from far transfer", "Explain why knowledge learned in one setting often fails to appear in another", "Name two practices that help: varied practice and stating the principle behind a solution"] }
+      - { n: 2, kind: review, minutes: 70, title: { en: "The research toolkit that every strand shares", ar: "مراجعة: عُدّة البحث المشتركة بين المسارات" }, objectives: ["Recall the stages of a study from question to deposit", "Recall the rules of citation, attribution and honest uncertainty used throughout the programme", "State the rule on research with human participants and the reason for it"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "One verse through seven disciplines", ar: "ورشة: آية واحدة في سبعة علوم" }, objectives: ["Parse two constructions in Qur'an 2:282 and state how the grammar bears on the meaning", "Report with attribution how commentators and jurists read the command to write the debt down", "Add what hadith, the history of written documents and ethics each contribute, and show where one discipline depends on another"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A set of transfer problems", ar: "ورشة: مسائل في انتقال أثر التعلم" }, objectives: ["Solve six unseen problems that each need two or more strands", "Name for each the strands used and the principle carried across", "Add the problems you failed to your review schedule"] }
+  - n: 11
+    title: { en: "A lifetime of study: what the tradition teaches", ar: "طلب العلم مدى العمر في التراث" }
+    summary: { en: "The scholars you have studied did not stop learning, and they wrote about how to go on. You read Ibn Khaldun on the right way of teaching: gradual, in repeated passes, without overloading. You study review, discussion and travel as scholars practised them, the ladder of graded texts, and what a teacher gives that a book cannot. The seminar asks plainly what studying alone can and cannot do." }
+    outcomes: [LIF501.O2, LIF501.O7]
+    practice_minutes: 80
+    practice: { en: "Outline Ibn Khaldun's three passes and apply them to a subject you want to deepen; match eight terms of transmission to their definitions; list for three subjects a ladder of texts from primer to reference; write half a page on what in your own learning has most needed a teacher." }
+    primary_source: { en: "Ibn Khaldun's section on the right method of teaching the sciences in chapter six of the Muqaddima, read in Arabic with support, beside his remarks on abridgements: the learner outlines his three passes and his warnings and applies them to a plan of self-study." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn Khaldun on the right way of teaching", ar: "ابن خلدون ووجه الصواب في التعليم" }, objectives: ["Read in Arabic Ibn Khaldun's account of teaching a subject in three passes", "Explain his warnings against overloading a beginner, mixing two subjects and long interruptions", "Summarise his view that too many abridgements hinder learning"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How scholars kept what they learned: review, discussion and travel", ar: "كيف حفظ العلماء علمهم: المراجعة والمذاكرة والرحلة" }, objectives: ["Describe the practice of reviewing and of discussing reports among hadith scholars as al-Khatib al-Baghdadi presents it", "Explain why scholars travelled and what the journey added", "Choose two of these practices that a learner today can adopt and say how"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Texts, teachers and the record of study", ar: "المتون والشيوخ وسجل الدراسة" }, objectives: ["Explain the ladder of primer, commentary and gloss in the classical curriculum", "Define audition, reading before a teacher and the licence to transmit", "Describe the catalogue of one's studies as a genre, with Ibn Khayr al-Ishbili (d. 575/1179) as an example"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Studying alone: what it can and cannot give", ar: "الدراسة المنفردة: ما تعطيه وما لا تعطيه" }, objectives: ["State the classical warning against taking knowledge from pages alone and the reasons given for it", "List what this programme has and has not been able to give you", "Write a list of what in your future study needs a teacher and how you would look for a qualified one"] }
+  - n: 12
+    title: { en: "The study plan and the portfolio", ar: "خطة الدراسة وملف التعلم" }
+    summary: { en: "The course ends with two documents and one rehearsal. You decide where to deepen and what to maintain, write a plan for the next three years with texts, a weekly routine and a review system that will survive ordinary life, and assemble a portfolio that shows your learning and its limits honestly. You sit the diagnostic again, compare it with the first, and rehearse the cumulative examination." }
+    outcomes: [LIF501.O7, LIF501.O6, LIF501.O1]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all strands on the schedule set in module 1; a second sitting of the diagnostic with the results compared strand by strand; a check of the draft plan against a list of the common faults of study plans." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Choosing a direction: depth, breadth and upkeep", ar: "ورشة: اختيار الوجهة: التعمق والاتساع والمحافظة" }, objectives: ["Choose one or two strands to deepen and justify the choice from your diagnostic and your capstone", "Decide the minimum upkeep for every other strand", "State your aims for three years in terms that can be checked"] }
+      - { n: 2, kind: project, minutes: 70, title: { en: "Writing the personal study plan", ar: "مشروع: كتابة خطة الدراسة الشخصية" }, objectives: ["List the texts you will study, in order, with editions you can obtain", "Write a weekly routine and a review system that fit the time you really have", "State what needs a teacher, how you will seek one and how you will check your own progress"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Assembling the learning portfolio", ar: "مشروع: تجميع ملف التعلم" }, objectives: ["Select one piece of work from each year and write a commentary on what you would now correct", "Add the two diagnostics, the strand summaries and the transfer essay", "Write a statement of what the portfolio shows and what it does not"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Final cumulative review and rehearsal", ar: "مراجعة ختامية شاملة وتمرين على الاختبار" }, objectives: ["Recall the core of each strand in ten minutes per strand without notes", "Complete a half-length rehearsal of the cumulative examination and mark it", "State what the programme's record of your study says and what it must never be taken to say"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Zarnuji (d. c. 620/1223), Ta'lim al-muta'allim tariq al-ta'allum. English: Instruction of the Student: The Method of Learning, trans. G. E. von Grunebaum and Theodora M. Abel (King's Crown Press, 1947).", note: { en: "A short manual for students. The chapter on the lesson and its repetition is read in Arabic in module 1." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 6, the sections on the right method of teaching, on abridgements and on the great number of books. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "A historian's account of how learning succeeds and fails. Read in module 11. The translation is in copyright and is quoted only briefly." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Jami' li-akhlaq al-rawi wa-adab al-sami', the sections on memorising and on discussing reports.", note: { en: "How hadith scholars kept what they had heard. Summarised in module 11." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim.", note: { en: "On the conduct of teacher and student, including the ordering of one's study. Further reading for module 11." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Ghazali (d. 505/1111), Ayyuha al-walad.", note: { en: "A letter to a student on knowledge and action. A passage is read in module 8." } }
+  - { id: r6, kind: primary, access: library, cite: "Ibn Khayr al-Ishbili (d. 575/1179), Fahrasa.", note: { en: "A scholar's catalogue of the books he studied and from whom. The example of the genre in module 11." } }
+  - { id: r7, kind: primary, access: onsite, cite: "Ibn Ajurrum (d. 723/1323), al-Muqaddima al-Ajurrumiyya.", note: { en: "The grammar primer. Used as the checklist for the grammar review in module 2." } }
+  - { id: r8, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya.", note: { en: "The Forty. Its first report is the worked example of module 4 and its second is recalled in module 6." } }
+  - { id: r9, kind: primary, access: onsite, cite: "al-Tahawi (d. 321/933), al-'Aqida al-Tahawiyya.", note: { en: "A short creed accepted across the Sunni traditions. Its opening is read in module 6." } }
+  - { id: r10, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee (Garnet, 1994 to 1996).", note: { en: "Comparative law arranged by causes of disagreement. A passage is read in module 5." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn Hisham (d. 218/833), al-Sira al-nabawiyya. English: The Life of Muhammad: A Translation of Ibn Ishaq's Sirat Rasul Allah, trans. Alfred Guillaume (Oxford University Press, 1955).", note: { en: "The main early biography. The document of Medina is read from it in module 7." } }
+  - { id: r12, kind: secondary, access: purchase, cite: "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, Make It Stick: The Science of Successful Learning (Harvard University Press, 2014).", note: { en: "A readable account of retrieval, spacing and interleaving. The companion to module 1." } }
+  - { id: r13, kind: secondary, access: library, cite: "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan and Daniel T. Willingham, 'Improving Students' Learning With Effective Learning Techniques', Psychological Science in the Public Interest 14, no. 1 (2013), 4 to 58.", note: { en: "A review that rates ten study techniques by the evidence. Used in module 1." } }
+  - { id: r14, kind: secondary, access: library, cite: "Henry L. Roediger III and Jeffrey D. Karpicke, 'Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention', Psychological Science 17, no. 3 (2006), 249 to 255.", note: { en: "The study of the testing effect discussed in module 1." } }
+  - { id: r15, kind: secondary, access: library, cite: "Nicholas J. Cepeda, Harold Pashler, Edward Vul, John T. Wixted and Doug Rohrer, 'Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis', Psychological Bulletin 132, no. 3 (2006), 354 to 380.", note: { en: "The review of the spacing effect discussed in module 1." } }
+  - { id: r16, kind: secondary, access: public-domain, cite: "Hermann Ebbinghaus, Memory: A Contribution to Experimental Psychology, trans. Henry A. Ruger and Clara E. Bussenius (Teachers College, Columbia University, 1913; German original 1885).", note: { en: "The first experiments on forgetting. Background for module 1." } }
+  - { id: r17, kind: secondary, access: library, cite: "Susan M. Barnett and Stephen J. Ceci, 'When and Where Do We Apply What We Learn? A Taxonomy for Far Transfer', Psychological Bulletin 128, no. 4 (2002), 612 to 637.", note: { en: "What transfer is and why it is hard to show. Background for module 10." } }
+  - { id: r18, kind: secondary, access: library, cite: "Barry J. Zimmerman, 'Becoming a Self-Regulated Learner: An Overview', Theory Into Practice 41, no. 2 (2002), 64 to 70.", note: { en: "On planning, monitoring and judging one's own learning. Background for modules 1 and 12." } }
+  - { id: r19, kind: secondary, access: library, cite: "Jonathan Berkey, The Transmission of Knowledge in Medieval Cairo: A Social History of Islamic Education (Princeton University Press, 1992).", note: { en: "How learning passed from person to person. Background for module 11." } }
+  - { id: r20, kind: secondary, access: library, cite: "Michael Chamberlain, Knowledge and Social Practice in Medieval Damascus, 1190-1350 (Cambridge University Press, 1994).", note: { en: "What learning meant in the lives of scholars. Further reading for module 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "George Makdisi, The Rise of Colleges: Institutions of Learning in Islam and the West (Edinburgh University Press, 1981).", note: { en: "On the madrasa, its methods and the licence to teach. Further reading for module 11; some of its theses are disputed." } }
+  - { id: r22, kind: secondary, access: library, cite: "Franz Rosenthal, Knowledge Triumphant: The Concept of Knowledge in Medieval Islam (Brill, 1970).", note: { en: "The place of knowledge in classical Islamic thought. Further reading for module 11." } }
+terms:
+  - { term: retrieval practice, ar: التدرب على الاسترجاع, gloss: { en: "Recalling material from memory instead of rereading it." } }
+  - { term: testing effect, gloss: { en: "The finding that being tested on material strengthens memory of it more than restudying." } }
+  - { term: spacing, ar: المباعدة بين المراجعات, gloss: { en: "Spreading review over time instead of massing it in one sitting." } }
+  - { term: interleaving, gloss: { en: "Mixing different kinds of problem in one session of practice." } }
+  - { term: forgetting curve, ar: منحنى النسيان, gloss: { en: "The pattern by which unreviewed memory falls quickly and then more slowly." } }
+  - { term: illusion of knowing, gloss: { en: "Mistaking the ease of rereading for the ability to recall." } }
+  - { term: diagnostic, ar: الاختبار التشخيصي, gloss: { en: "A test taken to find out what one knows, not to be graded." } }
+  - { term: misconception, gloss: { en: "Something learned wrongly, as distinct from something forgotten." } }
+  - { term: transfer, ar: انتقال أثر التعلم, gloss: { en: "Using what was learned in one setting to solve a problem in another." } }
+  - { term: near and far transfer, gloss: { en: "Transfer to a similar task and to a very different one." } }
+  - { term: self-regulated learning, ar: التعلم المنظم ذاتيًا, gloss: { en: "Planning, monitoring and judging one's own study." } }
+  - { term: hifz, ar: الحفظ, gloss: { en: "Memorisation; holding a text or a body of knowledge in memory." } }
+  - { term: takrar, ar: التكرار, gloss: { en: "Repetition of a lesson until it settles." } }
+  - { term: muraja'a, ar: المراجعة, gloss: { en: "Review: going back over what was learned earlier." } }
+  - { term: mudhakara, ar: المذاكرة, gloss: { en: "Recalling and discussing what one has learned with others or alone." } }
+  - { term: mutala'a, ar: المطالعة, gloss: { en: "Private reading and study of a book." } }
+  - { term: sabaq, ar: السبق, gloss: { en: "The portion set for one lesson, in al-Zarnuji's usage." } }
+  - { term: tadarruj, ar: التدرج, gloss: { en: "Gradual progress from the simple to the complex." } }
+  - { term: malaka, ar: الملكة, gloss: { en: "A settled skill gained by practice, in Ibn Khaldun's account of learning." } }
+  - { term: matn, ar: المتن, gloss: { en: "A concise base text made to be memorised and explained." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary that explains a base text." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss written on a commentary." } }
+  - { term: mukhtasar, ar: المختصر, gloss: { en: "An abridgement of a longer work." } }
+  - { term: rihla, ar: الرحلة, gloss: { en: "A journey undertaken to study with scholars." } }
+  - { term: sama', ar: السماع, gloss: { en: "Audition: hearing a text read by or before its transmitter." } }
+  - { term: qira'a, ar: القراءة على الشيخ, gloss: { en: "Reading a text aloud before a teacher who corrects it." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "A licence to transmit or teach, granted by a teacher; not granted by this programme." } }
+  - { term: fahrasa, ar: الفهرسة, gloss: { en: "A scholar's catalogue of the works he studied and his teachers for each." } }
+  - { term: thabat, ar: الثبت, gloss: { en: "A record of a scholar's teachers and the texts received from them." } }
+  - { term: suhufi, ar: الصحفي, gloss: { en: "One who takes knowledge from pages alone without teachers; a classical term of warning." } }
+  - { term: wird, ar: الورد, gloss: { en: "A fixed portion of reading or review kept daily." } }
+  - { term: study plan, ar: خطة الدراسة, gloss: { en: "A written statement of aims, texts, routine and review for a set period." } }
+  - { term: learning portfolio, ar: ملف التعلم, gloss: { en: "A selection of one's work with commentary, showing learning and its limits." } }
+  - { term: review schedule, ar: جدول المراجعة, gloss: { en: "A calendar that brings each topic back at widening intervals." } }
+assessment:
+  formative: { en: "Every review lesson begins with recall onto a blank page before anything is reread, followed by correction against the summaries of the earlier courses. A spaced schedule set in module 1 brings each strand back at widening intervals. The diagnostic is sat at the start and again at the end. Nothing is timed; everything can be repeated." }
+  authentic:
+    title: { en: "A learning portfolio and a personal study plan" }
+    minutes: 300
+    brief: { en: "Submit one file in five parts. One: the diagnostic from module 1 and its second sitting from module 12, with a page analysing what changed and what did not. Two: one piece of your own work from each of the five years, each with a commentary of about 150 words saying what you would now correct. Three: eight one-page strand summaries written from memory and then corrected in a second colour, so that the errors stay visible. Four: a transfer essay of about 1,200 words that takes one question through at least four disciplines and shows where each depends on another. Five: a study plan for the next three years with checkable aims, texts in order with editions, a weekly routine, a review system, a list of what needs a teacher and how you will seek one, and the means by which you will check yourself. End with a statement of what this file shows and what it does not. Do not hide errors; an honest portfolio is the stronger one." }
+    rubric:
+      - { criterion: "Evidence of retention across strands", levels: ["Several strands are missing or copied from notes", "All strands present; summaries are thin or uncorrected", "All strands recalled from memory, corrected, and broadly accurate", "Accurate and well organised in every strand, with errors corrected and understood"] }
+      - { criterion: "Transfer across disciplines", levels: ["The essay stays within one discipline", "Several disciplines appear side by side without connection", "Four disciplines are brought to bear and their contributions distinguished", "The disciplines are shown to depend on one another, with sources attributed throughout"] }
+      - { criterion: "Honest self-assessment", levels: ["No analysis of the diagnostics", "Results are reported without interpretation", "Secure, fading and misunderstood knowledge are distinguished with evidence", "A precise account of strengths and gaps that the plan then acts upon"] }
+      - { criterion: "Quality of the study plan", levels: ["Aims are vague and no routine is given", "Texts are listed but the routine is unrealistic or review is absent", "Checkable aims, ordered texts, a realistic routine and a review system", "A plan that would survive ordinary life, with fallbacks and points at which it will be revised"] }
+      - { criterion: "Awareness of limits", levels: ["The record is presented as a qualification", "Limits are mentioned in passing", "States clearly what needs a teacher and what the record is not", "States the limits exactly and gives a credible way of seeking qualified teachers"] }
+  final:
+    minutes: 180
+    description: { en: "The cumulative examination, taken without notes in one or two sittings and without time pressure. Part one asks for recall across every strand. Part two sets unseen tasks: a passage to parse and translate, a commentary extract, a chain, a legal disagreement, an argument and a dated source. Part three is one integrative question across disciplines and a short planning task. It may be retaken after an interval with different material." }
+    blueprint:
+      - { outcome: LIF501.O1, weight: 20, demand: apply }
+      - { outcome: LIF501.O2, weight: 5, demand: understand }
+      - { outcome: LIF501.O3, weight: 20, demand: remember }
+      - { outcome: LIF501.O4, weight: 25, demand: apply }
+      - { outcome: LIF501.O5, weight: 15, demand: analyze }
+      - { outcome: LIF501.O6, weight: 5, demand: evaluate }
+      - { outcome: LIF501.O7, weight: 10, demand: create }
+labs: [arabic-parsing, tafsir-comparison, hadith-chain-explorer, inheritance-calculator, argument-map, timeline-atlas, artifact-inspection]
+scope_notes:
+  en: >-
+    This course teaches no new subject matter and cannot replace the courses it revisits. Its examination is a
+    check for the learner's own use; passing it qualifies no one to teach, to give rulings or to grade reports.
+    It assesses knowledge and reasoning, never piety. The programme supplies no teacher and grants no ijaza; the
+    course says honestly what study with qualified teachers adds and leaves the seeking of it to the learner.
+    The record of completion is a record of study, not a degree, a credit, an ijaza or a licence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

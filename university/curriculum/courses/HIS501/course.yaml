@@ -1,0 +1,281 @@
+id: HIS501
+kind: core
+title:
+  en: "Global Islamic civilization: comparative synthesis"
+  ar: "الحضارة الإسلامية في العالم: تركيب مقارن"
+short:
+  en: The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.
+  ar: الدول الكبرى في العصر الحديث المبكر، وأفريقيا وآسيا وأوروبا والأمريكتان، والاستعمار وما بعده، في مقارنة تستند إلى المصادر.
+domain: history
+domains: [history, sociology]
+year: 5
+semester: 9
+hours: 80
+requires: [HIS301, SOC301]
+concurrent: []
+description:
+  en: >-
+    The earlier history courses ended in the fifteenth century. This one carries the story to the present and
+    widens it to every continent where Muslims have lived. You start with method: what it means to write global
+    and comparative history, and what the familiar frames (decline, gunpowder empires, Islamicate civilisation)
+    explain and hide. You then study the Ottoman, Safavid and Mughal empires one by one and compare them with a
+    stated frame. Five regional modules follow: West Africa and the Sahara; East Africa, the Indian Ocean and
+    Southeast Asia; China, Central Asia and Russia; Europe from the Moriscos to modern migration; and the
+    Americas from enslaved African Muslims to the twentieth century. Each is read through a primary source: a
+    traveller, a memoir, a chronicle, a teaching poem, an autobiography written in Arabic in North Carolina. The
+    last modules treat colonial rule and the range of Muslim responses to it, the end of the empires and the
+    idea of a single Muslim world. You finish by writing a comparative essay across at least two continents.
+why:
+  en: >-
+    This is the last course of the history strand and the place where the programme's regional knowledge is
+    brought into one frame. It prepares the comparative work of the capstone, supports the history and
+    civilization specialization (especially CSP512, comparative global history), and gives SEM501 the historical
+    background of the debates it studies.
+outcomes:
+  - { id: HIS501.O1, level: create, text: { en: "Integrate African, Asian, European and American histories of Muslim societies from about 1450 to the present in a comparative account in which every claim is tied to evidence." } }
+  - { id: HIS501.O2, level: remember, text: { en: "Place the major states, movements and turning points of Muslim societies from about 1450 to the present on a timeline and a map, region by region." } }
+  - { id: HIS501.O3, level: analyze, text: { en: "Compare the Ottoman, Safavid and Mughal empires in their institutions, religious policies and economies, using a stated frame of comparison." } }
+  - { id: HIS501.O4, level: analyze, text: { en: "Analyse a primary source (chronicle, travel account, memoir, teaching poem or autobiography) for its author, purpose, audience and limits." } }
+  - { id: HIS501.O5, level: understand, text: { en: "Explain how Islam spread and took local form in West and East Africa, Southeast Asia and China through trade, scholarship, Sufi networks and states, as far as the evidence supports." } }
+  - { id: HIS501.O6, level: analyze, text: { en: "Distinguish the forms of European colonial rule over Muslim societies and the range of Muslim responses, keeping description apart from judgment." } }
+  - { id: HIS501.O7, level: understand, text: { en: "Describe from documented sources the history of Muslims in Europe and the Americas, including enslaved African Muslims, migration and conversion." } }
+  - { id: HIS501.O8, level: evaluate, text: { en: "Evaluate competing historical frameworks (decline, gunpowder empires, Islamicate, connected and global history) and say what each explains and what it hides." } }
+  - { id: HIS501.O9, level: apply, text: { en: "Design a comparison with chosen cases, a question and a frame, without treating any civilisation or region as one uniform thing." } }
+modules:
+  - n: 1
+    title: { en: "Thinking globally: frames and comparison", ar: "النظر العالمي: الأطر والمقارنة" }
+    summary: { en: "Before the content, the method. What changes when history is written across regions instead of inside one; what the well-known frames claim and who has criticised them; and how a comparison is built from cases, a question and a frame. You end by drawing the baseline: the Muslim world as it stood about 850/1450, where HIS202 left it." }
+    outcomes: [HIS501.O8, HIS501.O9, HIS501.O2]
+    practice_minutes: 80
+    practice: { en: "Match eight short passages of historical writing to the framework each assumes; turn three vague comparisons into comparisons with named cases, a question and a frame; label a blank map with fifteen states and cities of about 850/1450." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From regional to global history", ar: "من التاريخ الإقليمي إلى التاريخ العالمي" }, objectives: ["Distinguish comparative, connected and global history", "Explain what is lost when Muslim history is told only from its Arab and Persian centres", "Give one example of a connection that a regional history would miss"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Frameworks and their critics", ar: "الأطر التفسيرية ونقّادها" }, objectives: ["State what Hodgson meant by Islamicate and by gunpowder empires", "Summarise the thesis of decline after the classical age and two criticisms made of it", "Identify the framework assumed in a short passage of historical writing"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "How to compare: cases, question, frame", ar: "كيف نقارن: الحالات والسؤال والإطار" }, objectives: ["Choose cases that can be compared and say why", "Write a comparative question that the available sources could answer", "State the categories of the comparison before collecting evidence"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The baseline: the Muslim world about 850/1450", ar: "خريطة الأساس: العالم الإسلامي نحو سنة 850 للهجرة" }, objectives: ["Place fifteen states and cities of about 850/1450 on a map", "Mark the main routes of trade and pilgrimage that linked them", "Recall from HIS202 one development in each region that this course continues"] }
+  - n: 2
+    title: { en: "The Ottoman Empire", ar: "الدولة العثمانية" }
+    summary: { en: "The longest-lived of the three great empires: its growth from a frontier principality to a state on three continents, the institutions that held it together, the relation of sultanic law to the sharia, the ranked hierarchy of scholars, and the governing of Christian and Jewish subjects. You read a seventeenth-century Ottoman traveller describing a city and learn to separate what he saw from what he was told." }
+    outcomes: [HIS501.O2, HIS501.O3, HIS501.O4]
+    practice_minutes: 80
+    practice: { en: "Order twelve events of Ottoman history from 1300 to 1800; match eight institutions to their functions; annotate a passage of Evliya Çelebi, marking eyewitness report, hearsay and embellishment." }
+    primary_source: { en: "A city description from the Seyahatname of Evliya Çelebi, in English translation with key Ottoman terms glossed: the learner marks what the author saw, what he was told and what he embroidered, and says what the passage can be used for." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From frontier principality to empire", ar: "من إمارة ثغرية إلى دولة عظمى" }, objectives: ["Place the capture of Constantinople in 857/1453, the conquest of Syria and Egypt in 922 to 923/1516 to 1517 and the reign of Süleyman on a timeline", "Describe the extent of the empire at its height on a map", "Give two explanations historians offer for early Ottoman success"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Palace, army, land and law", ar: "القصر والجيش والأرض والقانون" }, objectives: ["Describe the devshirme, the janissary corps and the timar", "Explain how sultanic law and the sharia were related, with the work of Ebussuud (d. 982/1574) as an example", "Describe how the system changed in the seventeenth and eighteenth centuries"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The learned hierarchy and the religious communities", ar: "الهيئة العلمية والطوائف الدينية" }, objectives: ["Describe the ranked hierarchy of professors, judges and muftis headed by the shaykh al-islam", "Describe how Christian and Jewish communities were governed", "Explain why historians now doubt that a fixed millet system existed before the nineteenth century"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Evliya Çelebi describes a city", ar: "أوليا جلبي يصف مدينة" }, objectives: ["Identify the author, his patrons and his intended readers", "Separate eyewitness report, hearsay and embellishment in the passage", "State two questions the passage can answer and one it cannot"] }
+  - n: 3
+    title: { en: "Safavid Iran", ar: "إيران الصفوية" }
+    summary: { en: "How a Sufi order became a dynasty in 907/1501 and made Twelver Shi'ism the creed of a state, described accurately and in the terms of those involved. You study the Qizilbash and the scholars invited from abroad, the reign of Shah 'Abbas and his capital at Isfahan, the relation of jurists, philosophers and the court, and a court chronicle read as a court chronicle." }
+    outcomes: [HIS501.O2, HIS501.O3, HIS501.O4]
+    practice_minutes: 80
+    practice: { en: "Order ten events of Safavid history; explain in a paragraph how a court secretary's position shapes what he records; compare in a table the place of religious scholars under the Ottomans and the Safavids, with a source for each row." }
+    primary_source: { en: "Passages from Iskandar Beg Munshi's history of Shah 'Abbas in English translation: the learner identifies the author's office and patron, lists what the chronicle praises and omits, and tests one statement against a modern study." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From Sufi order to Twelver Shi'i state", ar: "من طريقة صوفية إلى دولة شيعية اثني عشرية" }, objectives: ["Explain how the Safavid order became a ruling house in 907/1501", "Describe the role of the Qizilbash and of the Twelver scholars invited from Jabal 'Amil, Iraq and Bahrain", "Place the battle of Chaldiran in 920/1514 and say what it settled"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Shah 'Abbas and Isfahan", ar: "الشاه عباس وأصفهان" }, objectives: ["Describe the reforms of Shah 'Abbas I (r. 996 to 1038/1588 to 1629) in army, trade and capital", "Read the plan of the royal square of Isfahan as a statement about rule", "Explain the place of silk and of Armenian merchants in the Safavid economy"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Scholars, philosophy and the state", ar: "العلماء والفلسفة والدولة" }, objectives: ["Describe how the relation between the shah and the jurists changed over two centuries", "Name Mulla Sadra (d. 1050/1640) and say what the term school of Isfahan refers to", "Describe from the evidence the position of Sunni communities and of other minorities under Safavid rule"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "A court chronicle: Iskandar Beg Munshi", ar: "تاريخ بلاط: إسكندر بيك منشي" }, objectives: ["Identify the author's office, patron and sources", "List what the chronicle praises, explains away and leaves out", "Test one of its statements against a modern study"] }
+  - n: 4
+    title: { en: "The Mughal Empire and South Asia", ar: "الدولة المغولية في الهند وجنوب آسيا" }
+    summary: { en: "A Muslim dynasty ruling a population that was mostly not Muslim. You read Babur in his own words, study Akbar's administration and religious policy with the praise and the criticism his contemporaries recorded, examine how Islam spread in Bengal as a case where the evidence overturned older theories, and weigh the arguments about Aurangzeb and the eighteenth century." }
+    outcomes: [HIS501.O2, HIS501.O3, HIS501.O4, HIS501.O5]
+    practice_minutes: 80
+    practice: { en: "Order ten events of Mughal history; set a courtier's praise of Akbar beside a critic's account and list where they differ in fact and where in judgment; summarise one theory of conversion and the evidence for and against it." }
+    primary_source: { en: "Passages from the Baburnama in the public-domain translation of Annette Beveridge: the learner analyses what a ruler's memoir can and cannot tell, and compares its voice with that of a court chronicle." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Babur in his own words", ar: "بابر بقلمه" }, objectives: ["Place Babur's victory at Panipat in 932/1526 and the lands he came from", "Analyse a passage of the Baburnama for what a memoir can and cannot tell", "Compare the voice of a memoir with that of a court chronicle"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Akbar: administration and religious policy", ar: "أكبر: الإدارة والسياسة الدينية" }, objectives: ["Describe the system of ranks and the revenue settlement of Akbar's reign", "Explain the policy of universal peace as Abu'l-Fazl presented it and the criticisms recorded by Bada'uni", "State the position of Ahmad Sirhindi (d. 1034/1624) in outline and how later writers used him"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Scholars, Sufis and conversion: the case of Bengal", ar: "العلماء والصوفية وانتشار الإسلام: حالة البنغال" }, objectives: ["Summarise Eaton's argument that Islam in Bengal grew with the agrarian frontier", "State two older theories of conversion and the evidence against them", "Distinguish what the evidence shows from what remains conjecture"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Aurangzeb and the eighteenth century: the argument about decline", ar: "أورنكزيب والقرن الثامن عشر: الجدل حول الانحطاط" }, objectives: ["Describe the reign of Aurangzeb (r. 1068 to 1118/1658 to 1707) from the record, including the legal compilation made under him", "Set out two explanations of the empire's weakening after 1118/1707 and the evidence for each", "Explain why the figure of Aurangzeb is disputed in modern public memory"] }
+  - n: 5
+    title: { en: "Comparing the three empires", ar: "مقارنة الدول الثلاث" }
+    summary: { en: "The first synthesis. With three cases known, you build a comparison frame and fill it: how each state was organised, how it treated religion and scholars, how it fed itself and traded. You study the shared Persianate high culture that linked the three and the flow of silver that tied them to a world economy, and you weigh the gunpowder empires thesis against the evidence." }
+    outcomes: [HIS501.O3, HIS501.O8, HIS501.O9, HIS501.O1]
+    practice_minutes: 80
+    practice: { en: "Complete a comparison table of nine cells (three empires, three categories) with a source for each cell; write a 300-word comparison of one row; list two respects in which the frame itself distorts." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "A comparison frame: state, religion, economy", ar: "ورشة: إطار للمقارنة: الدولة والدين والاقتصاد" }, objectives: ["Fill a comparison table for the three empires with a source for each cell", "Identify a likeness that is real and one that is only verbal", "State what the chosen categories leave out"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Persianate world and a shared high culture", ar: "عالم الثقافة الفارسية وثقافة النخبة المشتركة" }, objectives: ["Explain what Persianate means and where Persian served as a language of court and letters", "Give examples of scholars, poets and artists who moved between the three empires", "Describe the place of Arabic and of local languages beside Persian"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Trade, silver and the world economy", ar: "التجارة والفضة والاقتصاد العالمي" }, objectives: ["Describe the main exports of each empire and the routes they travelled", "Explain how American and Japanese silver reached the three empires", "Describe the role of the European trading companies before the age of conquest"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Were they gunpowder empires? Weighing a thesis", ar: "هل كانت دول بارود؟ وزن أطروحة" }, objectives: ["State the gunpowder empires thesis in its strongest form", "Set out the evidence for and against it for each empire", "Write a judgment that says what the thesis explains and what it does not"] }
+  - n: 6
+    title: { en: "West Africa and the Sahara", ar: "غرب أفريقيا والصحراء" }
+    summary: { en: "A region of states, scholars and books. You study Songhay and the scholarly families of Timbuktu, read a seventeenth-century chronicle written there, follow the reform movements of the eighteenth and nineteenth centuries and the Sokoto state in outline, and read Nana Asma'u, a scholar and poet who organised the teaching of women. The module treats West African scholarship as part of the Islamic tradition, not as its margin." }
+    outcomes: [HIS501.O5, HIS501.O4, HIS501.O2]
+    practice_minutes: 80
+    practice: { en: "Place twelve West African states, cities and scholars on a map and a timeline; annotate a passage of al-Sa'di for the author's position and sources; explain in a paragraph what a teaching poem shows that a chronicle does not." }
+    primary_source: { en: "A passage of al-Sa'di's Ta'rikh al-Sudan on the scholars of Timbuktu, in Arabic with Hunwick's translation alongside, and one poem of Nana Asma'u in translation: the learner identifies each author's position and purpose and what each source can establish." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Songhay and the scholars of Timbuktu", ar: "سنغاي وعلماء تنبكتو" }, objectives: ["Describe Songhay under Askiya Muhammad (r. 898 to 934/1493 to 1528)", "Describe the scholarly families and the teaching of Timbuktu, with Ahmad Baba (d. 1036/1627) as an example", "Explain what the Moroccan invasion of 999/1591 changed"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading al-Sa'di's Ta'rikh al-Sudan", ar: "قراءة في تاريخ السودان للسعدي" }, objectives: ["Identify the author as an imam and secretary writing after the conquest", "Read a passage in Arabic with support and summarise it", "List what the chronicle draws on: earlier writings, oral report and his own experience"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reform movements and new states: Sokoto in outline", ar: "حركات الإصلاح والدول الجديدة: صكتو في خطوطها العامة" }, objectives: ["Describe the movement led by 'Uthman dan Fodio (d. 1232/1817) from 1218/1804 and the state it founded", "Explain the roles of scholarship, Sufi affiliation and writing in Arabic and in local languages in Arabic script", "Name one other West African reform movement of the period and compare it in outline"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Nana Asma'u and the teaching of women", ar: "نانا أسماء وتعليم النساء" }, objectives: ["Describe the network of women teachers that Nana Asma'u organised", "Read one of her poems in translation as a teaching text", "Explain what her works add to a history written from chronicles"] }
+  - n: 7
+    title: { en: "East Africa, the Indian Ocean and Southeast Asia", ar: "شرق أفريقيا والمحيط الهندي وجنوب شرق آسيا" }
+    summary: { en: "The sea as a region. The Swahili towns, the Malay sultanates and the courts of Java were linked by the monsoon, by merchants and by scholars who studied in Makka and Madina and came home to teach. You read court literature as court literature, learn what the stories of saints can and cannot establish, and trace the networks that carried books and teachers across the ocean." }
+    outcomes: [HIS501.O5, HIS501.O4, HIS501.O2]
+    practice_minutes: 80
+    practice: { en: "Mark ten ports and the monsoon routes on a map; sort eight statements about the coming of Islam to Southeast Asia into supported by evidence, tradition and conjecture; trace one scholar's journey from the dates and places given." }
+    primary_source: { en: "A passage of the Malay Annals in John Leyden's public-domain translation of 1821: the learner reads it as court literature, identifies what it wants its audience to believe, and separates what a historian can use from what must be checked elsewhere." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Swahili coast and the monsoon world", ar: "الساحل السواحلي وعالم الرياح الموسمية" }, objectives: ["Describe Kilwa, Mombasa and Zanzibar as African Muslim trading towns", "Explain how the monsoon set the rhythm of trade and travel", "State what archaeology and written chronicles each contribute to Swahili history"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Melaka, Aceh and the Malay Annals", ar: "ملقا وآتشيه وحوليات الملايو" }, objectives: ["Place the sultanate of Melaka and its fall to the Portuguese in 917/1511", "Describe Aceh as a centre of learning, with al-Raniri (d. 1068/1658) and 'Abd al-Ra'uf al-Sinkili (d. 1105/1693)", "Read a passage of the Malay Annals as court literature and not as a neutral record"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Java: courts, saints and schools", ar: "جاوة: البلاط والأولياء والمدارس" }, objectives: ["Describe the coastal sultanates and the later court of Mataram", "Explain what the stories of the nine saints are as sources and how historians use them", "Describe the pesantren as an institution of learning"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Scholars in motion: the two sanctuaries and the Hadrami diaspora", ar: "علماء في حركة: الحرمان والمهجر الحضرمي" }, objectives: ["Summarise Azra's account of the networks linking Makka and Madina with the Malay world", "Describe the Hadrami diaspora around the Indian Ocean", "Trace one scholar's itinerary from documented dates and places"] }
+  - n: 8
+    title: { en: "China, Central Asia and Russia", ar: "الصين وآسيا الوسطى وروسيا" }
+    summary: { en: "Muslims as long-settled minorities and as subjects of non-Muslim empires. You follow the Muslims of China from early traders to the Hui scholars who wrote Islamic learning in Chinese, read Liu Zhi in translation, study the Central Asian khanates and the Russian conquests, and meet the Jadids, who tried to reform schooling from within and were opposed by other scholars for it." }
+    outcomes: [HIS501.O5, HIS501.O4, HIS501.O6]
+    practice_minutes: 80
+    practice: { en: "Distinguish six Muslim peoples of China, Central Asia and Russia by language, region and history; explain two of Liu Zhi's chosen terms and what each gains and risks; compare the Jadid school with one other school reform in a table." }
+    primary_source: { en: "Extracts from Liu Zhi in the translation of Murata, Chittick and Tu: the learner lists the Chinese terms chosen for key Islamic concepts and assesses what each choice carries over and what it changes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Muslims in China from the Tang to the Qing", ar: "المسلمون في الصين من عهد تانغ إلى عهد تشينغ" }, objectives: ["Outline the presence of Muslims in China from early traders to the Hui of the Ming and Qing", "Distinguish the Hui from the Turkic Muslim peoples of the north-west", "Describe scripture-hall education and what was taught in it"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Islamic learning in Chinese: Liu Zhi", ar: "العلم الإسلامي بالصينية: ليو تشي" }, objectives: ["Explain what the body of writing called the Han Kitab is", "Describe how Liu Zhi expressed Islamic teachings in the vocabulary of Confucian learning", "State what is gained and what is risked when concepts are translated in this way"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Central Asia between the khanates and Russia", ar: "آسيا الوسطى بين الخانيات وروسيا" }, objectives: ["Describe the khanates of Bukhara, Khiva and Kokand", "Outline the Russian conquest of Kazan in 959/1552 and of Central Asia in the nineteenth century", "Describe how Muslim institutions were administered under Russian rule"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The Jadids and the new-method school", ar: "الحركة الجديدية ومدارس الأصول الجديدة" }, objectives: ["Describe the new-method school and the newspaper of Ismail Gasprinski (d. 1332/1914)", "State what the Jadids' critics among the scholars objected to", "Compare the Jadid programme with one other school reform of the period"] }
+  - n: 9
+    title: { en: "Muslims in Europe: Iberia, the Balkans and after", ar: "المسلمون في أوروبا: الأندلس والبلقان وما بعدهما" }
+    summary: { en: "Europe has had Muslim populations for thirteen centuries. You study the Muslims who remained in Spain after 897/1492 and their expulsion, read a Morisco who escaped and travelled to France and the Netherlands, follow the growth of Muslim communities in the Ottoman Balkans, and outline the Tatars of the north-east and the migrations of the twentieth century. SOC301 owns the sociology of the present; this module supplies the history." }
+    outcomes: [HIS501.O7, HIS501.O4, HIS501.O2]
+    practice_minutes: 80
+    practice: { en: "Order ten events from 1492 to 1614; define Mudejar, Morisco and aljamiado with an example of each; describe in a paragraph how al-Hajari presents himself to his readers and why." }
+    primary_source: { en: "Passages from al-Hajari's Kitab Nasir al-din in Arabic with the published English translation alongside: the learner identifies the author's situation and audience and separates report from polemic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Mudejars and Moriscos", ar: "المدجّنون والموريسكيون" }, objectives: ["Distinguish Mudejar, Morisco and aljamiado", "Place the forced conversions and the expulsion of 1609 to 1614 on a timeline", "Describe the opinion of 910/1504 known as the Oran fatwa as a historical document, not as a ruling for anyone today"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A Morisco in Europe: al-Hajari's journey", ar: "موريسكي في أوروبا: رحلة الحجري" }, objectives: ["Outline al-Hajari's life from Spain to Morocco, France and the Netherlands", "Read a passage in Arabic with support and summarise it", "Separate what he reports from what he argues"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ottoman Europe: the Balkans", ar: "أوروبا العثمانية: البلقان" }, objectives: ["Describe how Islam spread in Bosnia and Albania according to current scholarship", "Describe the endowments, mosque complexes and Sufi lodges of the Balkan towns", "Explain what happened to Balkan Muslims as Ottoman rule receded"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Tatars, migrants and citizens", ar: "التتار والمهاجرون والمواطنون" }, objectives: ["Describe the Tatars of Poland and Lithuania as a long-settled European Muslim community", "Outline labour migration to western Europe after 1945 and the communities it formed", "State which questions about the present belong to SOC301 and why"] }
+  - n: 10
+    title: { en: "The Americas", ar: "الأمريكتان" }
+    summary: { en: "Muslims reached the Americas first in chains. You study the enslaved West African Muslims whose literacy in Arabic left a thin but real record, read an autobiography written in Arabic in 1831, follow the migrants who built the first lasting communities, and describe the African American movements of the twentieth century accurately, including where their teachings differed from Sunni doctrine and how many of their members later joined it." }
+    outcomes: [HIS501.O7, HIS501.O4, HIS501.O2]
+    practice_minutes: 80
+    practice: { en: "Order twelve events from 1730 to 1975; list the kinds of evidence that survive for enslaved Muslims and what each can show; annotate Omar ibn Said's text for audience, constraint and silence." }
+    primary_source: { en: "The Arabic autobiography of Omar ibn Said (1831), read in Arabic with Alryyes's translation alongside: the learner asks for whom an enslaved man wrote, what he could not say, and what the text nevertheless establishes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Enslaved African Muslims in the Americas", ar: "المسلمون الأفارقة المستعبَدون في الأمريكتين" }, objectives: ["Explain why estimates of the number of Muslims among enslaved Africans are uncertain", "Describe the cases of Ayuba Suleiman Diallo and of the Bahia revolt of 1835 from the record", "List the kinds of evidence that survive: Arabic manuscripts, court records and memoirs"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Arabic autobiography of Omar ibn Said", ar: "السيرة الذاتية العربية لعمر بن سعيد" }, objectives: ["Outline what is known of the author's life from Futa Toro to North Carolina", "Read the text in Arabic with support and summarise it", "Identify what an enslaved author could and could not write for his readers"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Migration and community building", ar: "الهجرة وبناء الجماعات" }, objectives: ["Describe migration from the Ottoman lands, South Asia and elsewhere from the 1870s", "Describe the first mosques and associations and who founded them", "Explain the effect of the change in United States immigration law in 1965"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "African American Muslim movements in the twentieth century", ar: "الحركات الإسلامية بين الأمريكيين الأفارقة في القرن العشرين" }, objectives: ["Describe the Moorish Science Temple and the Nation of Islam as movements and state how their teachings differed from Sunni doctrine", "Trace Malcolm X's path to Sunni Islam from his autobiography", "Describe the transition led by W. D. Mohammed from 1975"] }
+  - n: 11
+    title: { en: "Colonial rule and Muslim responses", ar: "الحكم الاستعماري واستجابات المسلمين" }
+    summary: { en: "By 1920 most Muslims lived under European rule. You distinguish the forms that rule took, from settler colony to protectorate, and what it did to law, schooling and knowledge. You read two Egyptian accounts of the French a generation apart. Then you map the range of responses, from armed resistance to new schools to accommodation, describing each in its own terms before any judgment." }
+    outcomes: [HIS501.O6, HIS501.O4, HIS501.O2]
+    practice_minutes: 80
+    practice: { en: "Classify eight colonial situations by form of rule; compare al-Jabarti and al-Tahtawi in a table of what each notices, admires and rejects; place ten responses to colonial rule on a map with dates and describe two of them in their holders' own terms." }
+    primary_source: { en: "Al-Jabarti's account of the French proclamation of 1213/1798 and a passage of al-Tahtawi's Takhlis al-ibriz on Paris, in Arabic with the published translations alongside: the learner compares what each author notices, admires and rejects, and why." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Forms of colonial rule over Muslim societies", ar: "صور الحكم الاستعماري للمجتمعات المسلمة" }, objectives: ["Distinguish settler colony, direct rule, indirect rule and protectorate with an example of each", "Place the main conquests from 1798 to 1920 on a map", "Explain how the Ottoman reforms of 1839 to 1876 answered the same pressures"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Law, schooling and knowledge under colonial rule", ar: "القانون والتعليم والمعرفة تحت الاستعمار" }, objectives: ["Describe how colonial courts and codes changed the working of Islamic law", "Describe what happened to endowments and to the schools they funded", "Explain how colonial scholarship described Muslims and why that description is studied critically"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Two Egyptian accounts of France: al-Jabarti and al-Tahtawi", ar: "روايتان مصريتان عن فرنسا: الجبرتي والطهطاوي" }, objectives: ["Summarise al-Jabarti's reading of the French proclamation of 1213/1798", "Summarise what al-Tahtawi reports of Paris between 1826 and 1831", "Compare what each notices, admires and rejects"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The range of responses", ar: "تنوع الاستجابات" }, objectives: ["Describe one case each of armed resistance, new schooling, legal and religious reform, and accommodation", "Describe the founding aims of Deoband (1283/1866) and of Aligarh (1875) in their founders' terms", "Explain why sorting responses into resisters and collaborators misreads the evidence"] }
+  - n: 12
+    title: { en: "After empire, and your synthesis", ar: "بعد الإمبراطوريات، وتركيبك المقارن" }
+    summary: { en: "The empires ended, the caliphate was abolished in 1342/1924 and new states took their place. You outline that change, then study the history of a concept you have been using all along: the Muslim world as a single thing. The course closes with the work it has prepared: a comparison of your own, across at least two continents, built from cases, a question and a frame." }
+    outcomes: [HIS501.O1, HIS501.O6, HIS501.O8, HIS501.O9]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules on a blank timeline and map; write a one-page plan for the comparative essay with cases, question, frame and source list, and check it against the common faults of comparison." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The end of the empires and the making of nation states", ar: "نهاية الإمبراطوريات ونشأة الدول القومية" }, objectives: ["Place the end of the Ottoman state, the abolition of the caliphate in 1342/1924 and the partition of India in 1947 on a timeline", "Outline the decolonisation of Muslim-majority countries by region", "Give one example of an institution that continued across the change of state"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "The idea of the Muslim world: the history of a concept", ar: "فكرة العالم الإسلامي: تاريخ مفهوم" }, objectives: ["Summarise Aydin's argument about when and why the idea of a single Muslim world took hold", "Set against it the older idea of the umma and say how the two differ", "State how the argument should change the wording of your own essay"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Building the comparative essay", ar: "ورشة: بناء المقالة المقارنة" }, objectives: ["Choose a theme and two or three cases from at least two continents", "Write the question, the frame and the source list", "Check the plan against four common faults of comparison"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review: one timeline, many regions", ar: "مراجعة: خط زمني واحد وأقاليم كثيرة" }, objectives: ["Recall the main states, dates and sources of every module without notes", "Explain one connection between each pair of neighbouring regions", "State what this course did not cover and where to read further"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Evliya Çelebi (d. c. 1095/1684), Seyahatname. English selections: An Ottoman Traveller: Selections from the Book of Travels of Evliya Çelebi, trans. Robert Dankoff and Sooyong Kim (Eland, 2010).", note: { en: "The great Ottoman travel account. A city description is read in module 2; the lessons quote short passages only." } }
+  - { id: r2, kind: primary, access: library, cite: "Iskandar Beg Munshi (d. c. 1043/1633), Tarikh-i 'alam-ara-yi 'Abbasi. English: History of Shah 'Abbas the Great, trans. Roger M. Savory (Westview Press, 1978).", note: { en: "The court chronicle of the Safavid high period, read critically in module 3." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Babur (d. 937/1530), Baburnama. English: The Babur-nama in English, trans. Annette Susannah Beveridge (London: Luzac, 1922).", note: { en: "The memoirs of the founder of the Mughal dynasty. Read in module 4 in the public-domain translation." } }
+  - { id: r4, kind: primary, access: library, cite: "'Abd al-Rahman al-Sa'di (d. after 1065/1655), Ta'rikh al-Sudan. English in John O. Hunwick, Timbuktu and the Songhay Empire: Al-Sa'di's Ta'rikh al-Sudan down to 1613 and Other Contemporary Documents (Brill, 1999).", note: { en: "A chronicle of Songhay and Timbuktu written in Arabic. Read in module 6." } }
+  - { id: r5, kind: primary, access: library, cite: "Nana Asma'u (d. 1280/1864), Collected Works of Nana Asma'u, Daughter of Usman dan Fodiyo (1793 to 1864), ed. Jean Boyd and Beverly B. Mack (Michigan State University Press, 1997).", note: { en: "Poems and prose of a West African scholar and teacher, in the original languages and English. One poem is read in module 6." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Sejarah Melayu. English: Malay Annals, trans. John Leyden (London: Longman, 1821).", note: { en: "The court history of the Malay sultans. A passage is read in module 7 in the old public-domain translation, with its faults noted." } }
+  - { id: r7, kind: primary, access: library, cite: "Liu Zhi (d. c. 1142/1730), Tianfang xingli, translated in Sachiko Murata, William C. Chittick and Tu Weiming, The Sage Learning of Liu Zhi: Islamic Thought in Confucian Terms (Harvard University Asia Center, 2009).", note: { en: "Islamic teaching written in classical Chinese. Extracts are discussed in module 8." } }
+  - { id: r8, kind: primary, access: library, cite: "Ahmad ibn Qasim al-Hajari (d. after 1050/1640), Kitab Nasir al-din 'ala al-qawm al-kafirin, ed. and trans. P. S. van Koningsveld, Q. al-Samarrai and G. A. Wiegers (Madrid: Consejo Superior de Investigaciones Científicas, 1997).", note: { en: "A Morisco's account of his escape from Spain and his travels in Europe. Read in module 9." } }
+  - { id: r9, kind: primary, access: library, cite: "Omar ibn Said (d. 1864), autobiography in Arabic (1831). Edition and translation: A Muslim American Slave: The Life of Omar Ibn Said, trans. and ed. Ala Alryyes (University of Wisconsin Press, 2011).", note: { en: "The only known surviving autobiography written in Arabic by a person enslaved in the United States. The manuscript is held by the Library of Congress. Read in module 10." } }
+  - { id: r10, kind: primary, access: library, cite: "'Abd al-Rahman al-Jabarti (d. 1240/1825), chronicle of the French occupation. English: Napoleon in Egypt: Al-Jabarti's Chronicle of the French Occupation, 1798, trans. Shmuel Moreh (Markus Wiener, 1993).", note: { en: "An Egyptian scholar's eyewitness account of 1213/1798. Read in module 11." } }
+  - { id: r11, kind: primary, access: library, cite: "Rifa'a Rafi' al-Tahtawi (d. 1290/1873), Takhlis al-ibriz fi talkhis Bariz. English: An Imam in Paris, trans. Daniel L. Newman (Saqi, 2004).", note: { en: "An Azhari scholar's account of Paris in 1826 to 1831. Read beside al-Jabarti in module 11." } }
+  - { id: r12, kind: secondary, access: library, cite: "Marshall G. S. Hodgson, The Venture of Islam: Conscience and History in a World Civilization, vol. 3: The Gunpowder Empires and Modern Times (University of Chicago Press, 1974).", note: { en: "The source of two frameworks the course examines. Read the introductions to each book of the volume." } }
+  - { id: r13, kind: secondary, access: library, cite: "Sebastian Conrad, What Is Global History? (Princeton University Press, 2016).", note: { en: "A clear statement of the method and its critics. Further reading for module 1." } }
+  - { id: r14, kind: secondary, access: library, cite: "Stephen F. Dale, The Muslim Empires of the Ottomans, Safavids, and Mughals (Cambridge University Press, 2010).", note: { en: "A comparative history of the three empires. The companion to modules 2 to 5." } }
+  - { id: r15, kind: secondary, access: library, cite: "Nehemia Levtzion and Randall L. Pouwels (eds), The History of Islam in Africa (Ohio University Press, 2000).", note: { en: "Chapters by specialists on every region of the continent. Further reading for modules 6 and 7." } }
+  - { id: r16, kind: secondary, access: library, cite: "Ousmane Oumar Kane, Beyond Timbuktu: An Intellectual History of Muslim West Africa (Harvard University Press, 2016).", note: { en: "West African scholarship as part of the Islamic intellectual tradition. Further reading for module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Azyumardi Azra, The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries (Allen and Unwin; University of Hawai'i Press, 2004).", note: { en: "The study of the scholarly networks discussed in module 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204 to 1760 (University of California Press, 1993).", note: { en: "The argument about conversion examined in module 4, and a model of reasoning from evidence." } }
+  - { id: r19, kind: secondary, access: library, cite: "Zvi Ben-Dor Benite, The Dao of Muhammad: A Cultural History of Muslims in Late Imperial China (Harvard University Asia Center, 2005).", note: { en: "The Hui scholars and their books. Further reading for module 8." } }
+  - { id: r20, kind: secondary, access: library, cite: "L. P. Harvey, Muslims in Spain, 1500 to 1614 (University of Chicago Press, 2005).", note: { en: "The standard history of the Moriscos in English. Further reading for module 9." } }
+  - { id: r21, kind: secondary, access: library, cite: "Kambiz GhaneaBassiri, A History of Islam in America: From the New World to the New World Order (Cambridge University Press, 2010).", note: { en: "A documented history from the colonial period to the present. Further reading for module 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Cemil Aydin, The Idea of the Muslim World: A Global Intellectual History (Harvard University Press, 2017).", note: { en: "The argument discussed in the seminar of module 12, and background for module 11." } }
+terms:
+  - { term: Islamicate, gloss: { en: "Hodgson's word for the culture associated with Muslim societies, shared by Muslims and others." } }
+  - { term: Persianate, gloss: { en: "Describing societies in which Persian was a language of court, letters and administration." } }
+  - { term: gunpowder empires, ar: دول البارود, gloss: { en: "A thesis that firearms explain the rise of the three early modern empires." } }
+  - { term: decline thesis, ar: مقولة الانحطاط, gloss: { en: "The claim that Muslim societies stagnated after a classical age; now widely criticised." } }
+  - { term: connected history, gloss: { en: "History that follows links between regions instead of comparing them as separate boxes." } }
+  - { term: devshirme, ar: الدوشرمة, gloss: { en: "The Ottoman levy of boys from Christian subjects for palace and army service." } }
+  - { term: janissaries, ar: الإنكشارية, gloss: { en: "The standing infantry corps of the Ottoman sultans." } }
+  - { term: timar, ar: التيمار, gloss: { en: "An Ottoman grant of revenue from land in return for military service." } }
+  - { term: kanun, ar: القانون, gloss: { en: "Law issued by the sultan, beside and in theory within the sharia." } }
+  - { term: shaykh al-islam, ar: شيخ الإسلام, gloss: { en: "In the Ottoman state, the chief mufti and head of the learned hierarchy." } }
+  - { term: millet, ar: الملّة, gloss: { en: "A religious community; later, a recognised non-Muslim community under its own leaders." } }
+  - { term: Qizilbash, ar: القزلباش, gloss: { en: "The Turkmen tribal followers who brought the Safavids to power." } }
+  - { term: Twelver Shi'ism, ar: الشيعة الاثنا عشرية, gloss: { en: "The Shi'i tradition that recognises twelve imams; the state creed of Safavid Iran." } }
+  - { term: mansabdar, ar: المنصبدار, gloss: { en: "A holder of numbered rank in the Mughal imperial service." } }
+  - { term: sulh-i kull, ar: صلح كل, gloss: { en: "Universal peace: the name given at Akbar's court to its policy toward all religions." } }
+  - { term: tariqa, ar: الطريقة, gloss: { en: "A Sufi order with its chain of masters and its discipline." } }
+  - { term: tajdid, ar: التجديد, gloss: { en: "Renewal: the restoring of religious practice, claimed by many reform movements." } }
+  - { term: "'ajami", ar: العجمي, gloss: { en: "The writing of African and other languages in the Arabic script." } }
+  - { term: Swahili, ar: السواحلية, gloss: { en: "The people, language and culture of the East African coast." } }
+  - { term: Jawi, ar: الجاوي, gloss: { en: "Malay written in the Arabic script; also a name for scholars from the Malay world." } }
+  - { term: pesantren, gloss: { en: "A boarding school of Islamic learning in Java and the wider Malay world." } }
+  - { term: Hui, gloss: { en: "Chinese-speaking Muslims of China, distinct from the Turkic Muslim peoples." } }
+  - { term: Han Kitab, gloss: { en: "Islamic works written in classical Chinese in the seventeenth and eighteenth centuries." } }
+  - { term: Jadid, ar: الجديدية, gloss: { en: "A movement for new-method schooling among the Muslims of the Russian empire." } }
+  - { term: Mudejar, ar: المدجّن, gloss: { en: "A Muslim living under Christian rule in medieval Iberia." } }
+  - { term: Morisco, ar: الموريسكي, gloss: { en: "A Muslim of Spain forcibly baptised, or a descendant of one." } }
+  - { term: aljamiado, gloss: { en: "Spanish or another Romance language written in the Arabic script." } }
+  - { term: diaspora, ar: الشتات, gloss: { en: "A people settled away from its homeland and still tied to it." } }
+  - { term: Tanzimat, ar: التنظيمات, gloss: { en: "The Ottoman reforms of law, army and administration between 1839 and 1876." } }
+  - { term: colonialism, ar: الاستعمار, gloss: { en: "Rule over a territory and people by a foreign power for its own ends." } }
+  - { term: protectorate, ar: الحماية, gloss: { en: "A form of colonial control that leaves a local ruler in place." } }
+  - { term: indirect rule, gloss: { en: "Colonial government exercised through existing local rulers and institutions." } }
+  - { term: caliphate, ar: الخلافة, gloss: { en: "The office of successor to the Prophet as head of the community; abolished in Turkey in 1342/1924." } }
+  - { term: nation state, ar: الدولة القومية, gloss: { en: "A state that claims to represent one people within fixed borders." } }
+  - { term: comparison frame, gloss: { en: "The stated categories by which two or more cases are compared." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on dates, places and terms and closes with practice that gives feedback on each answer. Each primary-source reading has guiding questions and a model annotation to compare with your own. Each module ends with a mixed practice set. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A comparative regional research essay" }
+    minutes: 300
+    brief: { en: "Write an essay of 2,500 to 3,000 words that compares one theme across two or three regions on at least two continents, between about 1450 and the present. Suitable themes include the schooling of scholars, the spread of Islam, the relation of scholars and rulers, long-distance trade, or responses to colonial rule. State your question, your cases and your frame of comparison in the first page. Use at least four primary sources, in Arabic where you can read them and otherwise in a named translation, and at least six secondary works. Tie every claim to a source with a full reference. Include a map or a timeline of your own making. End with a section that states what your comparison shows, what it cannot show, and what remains uncertain. Do not treat any region or civilisation as one uniform thing, and keep description apart from judgment." }
+    rubric:
+      - { criterion: "Comparison design", levels: ["Cases are set side by side with no question or frame", "A question is asked but the cases or categories do not fit it", "Question, cases and frame are stated and fit one another", "As before, and the limits and distortions of the frame are discussed"] }
+      - { criterion: "Use of primary sources", levels: ["Sources are quoted as plain fact", "Author and date are given but purpose and limits are ignored", "Each source is analysed for author, purpose, audience and limits", "Analysed throughout, with sources tested against one another and against scholarship"] }
+      - { criterion: "Accuracy and evidence", levels: ["Many claims are unsupported or wrong", "Mostly accurate; several claims lack a reference", "Accurate, with every substantive claim referenced", "Accurate and referenced, with the strength of the evidence weighed claim by claim"] }
+      - { criterion: "Integration across regions", levels: ["Regions are described in separate blocks", "Some cross-reference between the blocks", "The argument moves between regions point by point", "A single argument that explains likeness, difference and connection across continents"] }
+      - { criterion: "Fairness and uncertainty", levels: ["Sweeping generalisations or loaded labels", "Mostly careful; some generalisation and no statement of limits", "Careful labels and a clear statement of what is uncertain", "Careful throughout, with rival interpretations stated in their holders' terms"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: a blank timeline and map to fill for all regions; analysis of two unseen primary-source passages; and one extended comparative answer chosen from three questions. It is not timed. It can be retaken after review, with different passages and questions." }
+    blueprint:
+      - { outcome: HIS501.O1, weight: 15, demand: create }
+      - { outcome: HIS501.O2, weight: 10, demand: remember }
+      - { outcome: HIS501.O3, weight: 15, demand: analyze }
+      - { outcome: HIS501.O4, weight: 15, demand: analyze }
+      - { outcome: HIS501.O5, weight: 10, demand: understand }
+      - { outcome: HIS501.O6, weight: 10, demand: analyze }
+      - { outcome: HIS501.O7, weight: 10, demand: understand }
+      - { outcome: HIS501.O8, weight: 10, demand: evaluate }
+      - { outcome: HIS501.O9, weight: 5, demand: apply }
+labs: [timeline-atlas, source-comparison, intellectual-lineage]
+scope_notes:
+  en: >-
+    This course describes and compares; it passes no verdict on any dynasty, movement, school or community, and
+    it does not rank the Sunni schools or judge between Sunni, Shi'i and other traditions. It is a synthesis and
+    cannot be complete: each region is entered through selected cases and sources. Documents such as legal
+    opinions are read as historical evidence, never as rulings for anyone today. It does not cover present-day
+    politics. Completing it is a record of study, not a degree, a credit or an ijaza.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

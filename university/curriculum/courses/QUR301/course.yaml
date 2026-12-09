@@ -1,0 +1,269 @@
+id: QUR301
+kind: core
+title:
+  en: "Tafsir seminar I: selected classical texts"
+  ar: "حلقة التفسير ١: نصوص مختارة من كتب التفسير"
+short:
+  en: Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.
+  ar: قراءة متأنية بالعربية للطبري وابن كثير والقرطبي والبيضاوي في مواضع محددة، مع تمييز حجة كل مفسر.
+domain: quran
+domains: [quran, arabic]
+year: 3
+semester: 5
+hours: 80
+requires: [QUR202, ARB202]
+concurrent: []
+description:
+  en: >-
+    This is a reading seminar. Until now you have read about commentary and read the short Jalalayn. Now you read
+    four of the great commentaries themselves, in Arabic, on set passages. You first learn how a commentary page
+    works: lemma and comment, the formulas that introduce a report or a disagreement, and how to find a verse in a
+    work of many volumes. Then each commentator is taken in turn, first his method from his own introduction, then
+    a close reading. Al-Tabari is read on the opening sura and the first verse of al-Baqara; Ibn Kathir on the
+    same verses and on Qur'an 2:67 to 2:73, where he handles Israelite reports; al-Qurtubi on the fasting verses,
+    Qur'an 2:183 to 2:185, in his format of numbered questions; al-Baydawi on the opening sura and two short
+    suras, where a whole discussion is compressed into a line. From these readings you build a typology of
+    interpretive arguments, and you end by setting the four side by side on one passage. The verses are shown on
+    the site from its fixed copy. You report what each commentator argues and how. You add no interpretation of
+    your own.
+why:
+  en: >-
+    QUR401 requires this course and takes up the harder commentaries (al-Zamakhshari, al-Razi, Ibn 'Ashur) and the
+    legal and theological verses as problems of method. SYN501 depends on it through QUR401, and the Qur'an and
+    tafsir track (QSP410 to QSP512) is built on the reading habits formed here.
+outcomes:
+  - { id: QUR301.O1, level: analyze, text: { en: "Read a passage of classical commentary in Arabic with tools and distinguish the interpretive arguments in it: who is cited, what is claimed, on what kind of evidence, and what the commentator himself prefers." } }
+  - { id: QUR301.O2, level: remember, text: { en: "Identify the parts and formulas of a commentary page (lemma, report with its chain, statement of disagreement, preference, numbered question, objection and reply) and the commonly cited editions of the four commentaries." } }
+  - { id: QUR301.O3, level: understand, text: { en: "Describe the method of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi from each author's own introduction and practice." } }
+  - { id: QUR301.O4, level: apply, text: { en: "Locate the commentary on a given verse in each of the four works and summarise it accurately in English with a reference another reader can follow." } }
+  - { id: QUR301.O5, level: analyze, text: { en: "Classify an interpretive argument by type (transmitted report, language and poetry, grammar, reading, context, occasion of revelation, legal or theological premise) and state the weight the commentator gives it." } }
+  - { id: QUR301.O6, level: analyze, text: { en: "Compare the treatment of one passage in two or more commentaries, separating differences of emphasis from differences of substance." } }
+  - { id: QUR301.O7, level: evaluate, text: { en: "Assess whether a summary or translation of a commentator's position is accurate and complete, and correct it from the Arabic." } }
+  - { id: QUR301.O8, level: create, text: { en: "Write a parallel analysis of one passage in four commentaries, with a comparison table and attributed conclusions, adding no interpretation of your own." } }
+modules:
+  - n: 1
+    title: { en: "The commentary page: anatomy and navigation", ar: "صفحة التفسير: بنيتها وطريقة الوصول إليها" }
+    summary: { en: "In the Jalalayn, read in QUR102, the comment is woven into the verse. The large commentaries quote a phrase and then discuss it, sometimes for pages. Before reading any of them closely you learn the parts of the page, the formulas that tell you who is speaking, how to find a verse in a work of many volumes, and which tools to keep beside you." }
+    outcomes: [QUR301.O2, QUR301.O4]
+    practice_minutes: 60
+    practice: { en: "Label lemma, comment, chain and author's voice on six displayed pages; translate fifteen formulaic sentences; locate five verses in each of the four works and record a reference with edition, volume and page." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the Jalalayn to the large commentaries", ar: "من الجلالين إلى التفاسير المطوّلة" }, objectives: ["Describe how a woven commentary differs from a commentary of lemma and comment", "Identify lemma, comment and transition on a displayed page", "Recall the classification of commentaries from QUR202 and place the four works in it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Formulas of citation and disagreement", ar: "صيغ النقل والخلاف" }, objectives: ["Recognise the formulas that introduce a report, a chain, a variant view and the author's own view", "Distinguish a report traced to the Prophet from one that stops at a Companion or a Successor", "Translate ten formulaic sentences accurately"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Finding a verse in four multi-volume works", ar: "الوصول إلى الآية في أربعة تفاسير" }, objectives: ["Locate the comment on three verses in each of the four works by sura and verse", "Explain why page references differ between printings", "Record a reference that another reader can follow"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The tools beside you", ar: "الأدوات المساعدة" }, objectives: ["Use the Mufradat of al-Raghib and Lisan al-'Arab for a word a commentator glosses", "Use the Jalalayn as a baseline to check which phrase a comment is attached to", "Trace a hadith cited by a commentator to its collection with the skills of HAD101"] }
+  - n: 2
+    title: { en: "Al-Tabari: the book and its method", ar: "الطبري: كتابه ومنهجه" }
+    summary: { en: "The oldest of the four and the source the others draw on. You meet al-Tabari and the scale of his work, read in Arabic the part of his introduction that says how the meanings of the Qur'an are known, and learn the regular shape of his units: paraphrase, the views of the early interpreters with their chains, and the view he judges most correct, with his reason." }
+    outcomes: [QUR301.O2, QUR301.O3]
+    practice_minutes: 60
+    practice: { en: "Divide four displayed units of al-Tabari into their parts; match eight of his phrases of preference to their meanings; identify the ground of preference in six short excerpts." }
+    primary_source: { en: "Passages from the introduction of al-Tabari's Jami' al-bayan, in Arabic with a glossary: you outline his account of how the meanings of the Qur'an are known." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Tabari and Jami' al-bayan", ar: "الطبري وجامع البيان" }, objectives: ["Place al-Tabari in his time and name his history and his work on the disagreements of the jurists", "Describe the scale and sources of the commentary", "Explain why later commentators treat it as a storehouse of early opinion"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Reading the introduction: how the meanings are known", ar: "قراءة المقدمة: وجوه معرفة تأويل القرآن" }, objectives: ["Read passages of al-Tabari's introduction in Arabic with a glossary", "State his three kinds of meaning: what God alone knows, what is known only through the Prophet's explanation, and what anyone who knows the language knows", "Summarise his discussion of interpretation by mere opinion"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The shape of a unit in al-Tabari", ar: "بنية الوحدة التفسيرية عند الطبري" }, objectives: ["Identify the usual parts: heading, paraphrase, statement of disagreement, reports with chains, preference", "Recognise the phrases by which he states the view he prefers", "List the grounds on which he prefers: reports, language, context and the agreement of the interpreters"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Chains, poetry and readings in al-Tabari", ar: "الأسانيد والشواهد الشعرية والقراءات عند الطبري" }, objectives: ["Read a recurring chain and recognise it when it returns", "Explain what a line of poetry is doing when he cites it", "Describe how he discusses a variant reading, and report that later scholars criticised some of his remarks on readings"] }
+  - n: 3
+    title: { en: "Close reading: al-Tabari on al-Fatiha and the opening of al-Baqara", ar: "قراءة متأنية: الطبري في الفاتحة وأول البقرة" }
+    summary: { en: "Three sustained readings in Arabic. On the opening sura you see how al-Tabari gathers several early glosses of one phrase and treats them as pointing to one meaning. On the disconnected letters at Qur'an 2:1 you see him face a real range of views. In each unit you separate what he reports from what he endorses." }
+    outcomes: [QUR301.O1, QUR301.O4, QUR301.O5]
+    practice_minutes: 60
+    practice: { en: "Two further units of al-Tabari to read and map unaided: for each, list the views, their holders, the evidence by type and his preference, then write a summary of 150 words that adds nothing." }
+    primary_source: { en: "Al-Tabari's Jami' al-bayan on Qur'an 1:1 to 1:7 and Qur'an 2:1, in Arabic with a glossary and vowelling of hard phrases: you divide each unit into its parts and map views, holders and evidence." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Al-Tabari on Qur'an 1:1 to 1:4", ar: "الطبري في أول الفاتحة" }, objectives: ["Read the unit on Qur'an 1:2 in Arabic and divide it into its parts", "List the views he reports and who holds each", "State his preference and the ground he gives"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Tabari on Qur'an 1:5 to 1:7", ar: "الطبري في بقية الفاتحة" }, objectives: ["Read the unit on Qur'an 1:6 and list the glosses reported for the straight path", "Explain how he treats several glosses as pointing to one meaning", "Summarise the unit in 150 words without adding a view"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Al-Tabari on the disconnected letters, Qur'an 2:1", ar: "الطبري في الحروف المقطعة" }, objectives: ["List the range of early views he reports on the disconnected letters", "Describe how he weighs them and what he concludes", "Distinguish his report of a view from his endorsement of it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: mapping a unit", ar: "ورشة: رسم خريطة لوحدة من تفسير الطبري" }, objectives: ["Draw a map of one unit: views, holders, evidence, preference", "Mark each piece of evidence by type", "Check your map against a published translation and note the differences"] }
+  - n: 4
+    title: { en: "Ibn Kathir: the book and its method", ar: "ابن كثير: كتابه ومنهجه" }
+    summary: { en: "Four centuries after al-Tabari, a hadith scholar and historian of Damascus writes a commentary that states its order of sources at the outset and criticises the reports it cites. You read his introduction in Arabic, see its debt to Ibn Taymiyya's Muqaddima from QUR202, and learn his stated rule for Israelite reports. His gradings are reported as his." }
+    outcomes: [QUR301.O2, QUR301.O3]
+    practice_minutes: 60
+    practice: { en: "Order the sources of commentary as his introduction ranks them; pick out his critical remarks on chains in eight excerpts and report each as his grading with a reference; sort six Israelite reports into his three classes as he sorts them." }
+    primary_source: { en: "The passage of Ibn Kathir's introduction on the best ways of commentary and on Israelite reports, in Arabic with a glossary: you list the order of sources and the three classes of report." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn Kathir and his commentary", ar: "ابن كثير وتفسيره" }, objectives: ["Place Ibn Kathir in fourteenth-century Damascus and name his teachers al-Mizzi and Ibn Taymiyya", "Describe his training as a hadith scholar and historian and how it shows in the commentary", "Name his main sources, including al-Tabari and Ibn Abi Hatim"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Reading the introduction: the best ways of commentary", ar: "قراءة المقدمة: أحسن طرق التفسير" }, objectives: ["Read the passage of the introduction on the order of sources in Arabic", "State the order: the Qur'an by the Qur'an, then the Sunna, then the Companions, then the Successors", "Show its dependence on Ibn Taymiyya's Muqaddima, read in QUR202"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Hadith criticism inside a commentary", ar: "نقد الحديث داخل التفسير" }, objectives: ["Recognise his remarks on a chain or a report, such as gharib or munkar", "Report his grading as his, with the reference, and never as your own", "Explain how his practice differs from al-Tabari's citation of chains without comment"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Israelite reports: his stated rule", ar: "الإسرائيليات: قاعدته المعلنة" }, objectives: ["State the three classes of Israelite report he sets out: confirmed, contradicted and neither", "Explain what he says may be done with each class", "Recall how QUR202 introduced the question and say what is added here"] }
+  - n: 5
+    title: { en: "Close reading: Ibn Kathir on set passages", ar: "قراءة متأنية: ابن كثير في مواضع محددة" }
+    summary: { en: "You read Ibn Kathir on verses you have already read in al-Tabari, so that selection, addition and criticism become visible. Then you read him on the story of the cow, Qur'an 2:67 to 2:73, where he cites Israelite reports and comments on them. The module ends with the first side-by-side comparison of two commentators." }
+    outcomes: [QUR301.O1, QUR301.O5, QUR301.O6]
+    practice_minutes: 60
+    practice: { en: "One further passage of Ibn Kathir to read unaided: list each verse and hadith he brings and its role; then compare it with al-Tabari on the same verse in a table and classify each difference." }
+    primary_source: { en: "Ibn Kathir's Tafsir al-Qur'an al-'azim on Qur'an 1:5 to 1:7, 2:1 to 2:5 and 2:67 to 2:73, in Arabic with a glossary: you separate report from remark and compare with al-Tabari." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Ibn Kathir on al-Fatiha", ar: "ابن كثير في الفاتحة" }, objectives: ["Read his comment on Qur'an 1:5 to 1:7 in Arabic", "Identify each verse he brings to explain a verse and each hadith with its collection", "Compare the length and sources of his comment with al-Tabari's"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Ibn Kathir on Qur'an 2:1 to 2:5", ar: "ابن كثير في أول البقرة" }, objectives: ["Read his treatment of the disconnected letters and list the views he reports", "Identify what he takes from al-Tabari and what he adds", "State the view he inclines to and the ground he gives"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Ibn Kathir on the story of the cow, Qur'an 2:67 to 2:73", ar: "ابن كثير في قصة البقرة" }, objectives: ["Read his comment on the passage and separate report from remark", "Identify where he labels a report as Israelite and what he says of it", "Apply his three classes to two reports he cites, as he applies them"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: al-Tabari and Ibn Kathir side by side", ar: "ورشة: الطبري وابن كثير جنبًا إلى جنب" }, objectives: ["Tabulate both commentators on one verse: views, evidence, preference", "Classify each difference as selection, addition, criticism or preference", "Write an attributed comparison of 200 words"] }
+  - n: 6
+    title: { en: "Al-Qurtubi: the book and its method", ar: "القرطبي: كتابه ومنهجه" }
+    summary: { en: "An Andalusi Maliki jurist who settled in Egypt writes a commentary whose title announces the rulings of the Qur'an, though it treats language, readings and much else. You read the conditions he sets himself, above all that every statement be attributed to the one who said it, and learn his format of numbered questions and how he reports schools other than his own." }
+    outcomes: [QUR301.O2, QUR301.O3]
+    practice_minutes: 60
+    practice: { en: "Sort the numbered questions of three verses into language, readings, law and other; identify the school attributions in six excerpts; check two attributions against the primers used in FIQ101 and FIQ201." }
+    primary_source: { en: "The passage of al-Qurtubi's introduction to al-Jami' li-ahkam al-Qur'an in which he states his conditions, in Arabic with a glossary: you list the conditions and find one place where he keeps each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Qurtubi and al-Jami' li-ahkam al-Qur'an", ar: "القرطبي والجامع لأحكام القرآن" }, objectives: ["Place al-Qurtubi between Cordoba and Upper Egypt and in the Maliki school", "Describe the aim stated in his title and introduction", "Name his main sources, including Ibn al-'Arabi and Ibn 'Atiyya"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Reading the introduction: his conditions", ar: "قراءة المقدمة: شرطه في الكتاب" }, objectives: ["Read the passage in which he sets his rule of attributing statements to those who said them", "Explain his stated attitude to stories and to reports without a source", "Outline in headings the introductory chapters on the merits and etiquette of the Qur'an"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The format of numbered questions", ar: "طريقة المسائل" }, objectives: ["Recognise the heading that announces how many questions a verse contains", "Sort the questions of one verse into language, readings, law and other", "Explain what the format lets a reader do that al-Tabari's does not"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "A jurist reporting other schools", ar: "فقيه ينقل مذاهب غيره" }, objectives: ["Identify in a passage the views he attributes to Malik, Abu Hanifa, al-Shafi'i and Ahmad", "Recognise the phrases by which he signals his own preference", "Check one attribution against the school's own primer from FIQ201"] }
+  - n: 7
+    title: { en: "Close reading: al-Qurtubi on the fasting verses", ar: "قراءة متأنية: القرطبي في آيات الصيام" }
+    summary: { en: "You know the law of fasting from FIQ201, so the content will not distract you from the commentator. You read al-Qurtubi on Qur'an 2:183 to 2:185 for how he organises questions, attributes views and brings evidence. QUR401 treats legal verses as a problem of method; here they are material for reading. No ruling is drawn from the comparison." }
+    outcomes: [QUR301.O1, QUR301.O5, QUR301.O6]
+    practice_minutes: 60
+    practice: { en: "One further verse of al-Qurtubi to read unaided: summarise each question in a sentence, tabulate the views by school with the evidence he reports, and mark preference apart from report." }
+    primary_source: { en: "Al-Qurtubi's al-Jami' li-ahkam al-Qur'an on Qur'an 2:183 to 2:185, in Arabic with a glossary: you summarise each numbered question and tabulate views, holders and evidence." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Al-Qurtubi on Qur'an 2:183", ar: "القرطبي في الآية ١٨٣ من سورة البقرة" }, objectives: ["Read the questions on the verse in Arabic with a glossary", "Summarise each question in one sentence", "Identify the linguistic remarks and their sources"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Qurtubi on Qur'an 2:184", ar: "القرطبي في الآية ١٨٤ من سورة البقرة" }, objectives: ["Read the questions on travel and illness", "Tabulate the views he attributes to each school and the evidence he reports", "Mark where he states a preference and where he only reports"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Al-Qurtubi on Qur'an 2:185", ar: "القرطبي في الآية ١٨٥ من سورة البقرة" }, objectives: ["Read the questions on the month, the sighting and the completion of the count", "Identify the hadith he cites and trace two to their collections", "Identify one reading variant he discusses and what turns on it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: one legal verse in three commentaries", ar: "ورشة: آية من آيات الأحكام في ثلاثة تفاسير" }, objectives: ["Compare al-Tabari, Ibn Kathir and al-Qurtubi on Qur'an 2:184", "Describe what each includes and leaves out and relate it to his stated aim", "State why this comparison yields no ruling"] }
+  - n: 8
+    title: { en: "Al-Baydawi: the book and its method", ar: "البيضاوي: كتابه ومنهجه" }
+    summary: { en: "The commentary of al-Baydawi was a standard college text for centuries, from the Ottoman lands to India. It is short and very dense: grammar, rhetoric, readings and theology pass in a line. You learn how it relates to al-Zamakhshari's Kashshaf and to al-Razi, how to recognise its signals, and why it attracted glosses. Rhetorical terms are explained as they arise." }
+    outcomes: [QUR301.O2, QUR301.O3]
+    practice_minutes: 60
+    practice: { en: "Mark in six lines of al-Baydawi the signals of a second or weaker view; unpack four lines into the questions they answer; match five reading variants he mentions to the readers he names." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Baydawi and Anwar al-tanzil", ar: "البيضاوي وأنوار التنزيل" }, objectives: ["Place al-Baydawi in Shiraz and Tabriz, in the Shafi'i school and the Ash'ari tradition", "Explain why the work became a standard college text", "Describe its relation to al-Zamakhshari's Kashshaf and to al-Razi's commentary"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "A compressed style", ar: "أسلوب مضغوط" }, objectives: ["Recognise the words that signal a second or weaker view", "Unpack one line into the questions it answers", "Describe the order in which he usually treats grammar, meaning, readings and further points"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Readings and grammar in a line", ar: "القراءات والإعراب في سطر واحد" }, objectives: ["Identify a reading variant in his text and the reader it is attributed to", "Explain how a different parsing changes the sense in two examples he gives", "Recall from QUR202 what a reading is, and report his remark without judging the reading"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "The glosses: a first sight", ar: "الحواشي: نظرة أولى" }, objectives: ["Describe what a gloss does to a base commentary", "Name the glosses of Shaykh Zadah and al-Shihab al-Khafaji with their authors' death dates", "Read a short gloss on one line of al-Baydawi and say what problem it solves"] }
+  - n: 9
+    title: { en: "Close reading: al-Baydawi on al-Fatiha and two short suras", ar: "قراءة متأنية: البيضاوي في الفاتحة وسورتين قصيرتين" }
+    summary: { en: "Slow reading, a line at a time. On the opening sura you unpack al-Baydawi's grammatical alternatives and his remarks on the change of person and on word order. On Qur'an 103 and Qur'an 112 you meet his theological vocabulary, attributed to its tradition and not ranked. You also learn what hadith scholars said of the reports on the merits of suras that close each sura in his book." }
+    outcomes: [QUR301.O1, QUR301.O5, QUR301.O7]
+    practice_minutes: 60
+    practice: { en: "Expand six further lines of al-Baydawi into full questions and answers; label each answer by type of argument; check two expansions against a gloss and correct them." }
+    primary_source: { en: "Al-Baydawi's Anwar al-tanzil on Qur'an 1:1 to 1:7, Qur'an 103 and Qur'an 112, in Arabic with a glossary and excerpts from the glosses: you expand each compressed line into the questions it answers." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Al-Baydawi on Qur'an 1:1 to 1:4", ar: "البيضاوي في أول الفاتحة" }, objectives: ["Read his comment on Qur'an 1:2 in Arabic, line by line", "List the grammatical alternatives he mentions and what each implies", "Explain the rhetorical terms he uses, with the help of the glossary"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Baydawi on Qur'an 1:5 to 1:7", ar: "البيضاوي في بقية الفاتحة" }, objectives: ["Read his comment on the change of person at Qur'an 1:5", "State the explanation he gives for the fronting of the object", "Compare one line with al-Tabari's treatment of the same phrase"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "Al-Baydawi on Qur'an 103 and Qur'an 112", ar: "البيضاوي في سورتي العصر والإخلاص" }, objectives: ["Read his comment on Qur'an 103 and Qur'an 112", "Identify the theological vocabulary he uses on Qur'an 112 and attribute it to the Ash'ari tradition without ranking", "Report the hadith scholars' criticism of the reports on the merits of suras cited at the end of each sura"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: expanding a line of al-Baydawi", ar: "ورشة: بسط سطر من تفسير البيضاوي" }, objectives: ["Rewrite three compressed lines as full questions and answers", "Label each answer by type of argument", "Check your expansion against a gloss"] }
+  - n: 10
+    title: { en: "Types of interpretive argument", ar: "أنواع الحجج التفسيرية" }
+    summary: { en: "Having read the texts, you now classify what you saw. Commentators argue from transmitted reports, from language, from context and from positions in law and creed that they bring to the verse. You build a typology from your own notes on modules 3 to 9, and you learn to tell a difference of variety from a real contradiction, as Ibn Taymiyya's Muqaddima distinguishes them." }
+    outcomes: [QUR301.O5, QUR301.O6]
+    practice_minutes: 60
+    practice: { en: "Classify thirty arguments excerpted from the four commentaries by type; state for ten the weight the commentator gives the argument; classify ten reported disagreements as variety or contradiction with a reason." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Arguments from transmission", ar: "الاستدلال بالمأثور" }, objectives: ["Distinguish reports from the Prophet, the Companions and the Successors as the commentators weigh them", "Explain how an occasion of revelation is used as an argument", "Find one example of each in the passages already read"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Arguments from language", ar: "الاستدلال باللغة" }, objectives: ["Distinguish arguments from lexical meaning, from poetry, from grammar and from rhetoric", "Explain how a reading variant serves as an argument", "Find one example of each in the passages already read"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Arguments from context, and from law and creed", ar: "الاستدلال بالسياق وبالمقررات الفقهية والعقدية" }, objectives: ["Explain arguments from the surrounding verses and from parallel verses", "Recognise when a legal or theological position is a premise of an interpretation", "State such a premise in words its holder would accept"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Variety or contradiction? Weighing a disagreement", ar: "اختلاف التنوع واختلاف التضاد" }, objectives: ["Recall Ibn Taymiyya's distinction between difference of variety and difference of contradiction", "Classify ten reported disagreements from the passages read", "Describe how each of the four commentators handles a real contradiction"] }
+  - n: 11
+    title: { en: "Four commentators on one passage", ar: "أربعة مفسرين في موضع واحد" }
+    summary: { en: "A complete rehearsal of the final assignment on a short sura, Qur'an 93. You read all four commentaries on it in Arabic, align them phrase by phrase in the comparison tool, mark agreement, difference of emphasis and difference of substance, and write the comparison. Every sentence that adds a view of your own is removed." }
+    outcomes: [QUR301.O1, QUR301.O6, QUR301.O8]
+    practice_minutes: 60
+    practice: { en: "Repeat the full procedure on a second short sura, Qur'an 94: locate, read, align, classify the differences and write an attributed comparison of 300 words, then audit it for sentences that add a view." }
+    primary_source: { en: "The four commentaries on Qur'an 93, in Arabic with a glossary: you align them phrase by phrase and record views, holders, evidence and preference for each." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Qur'an 93 in al-Tabari and Ibn Kathir", ar: "سورة الضحى عند الطبري وابن كثير" }, objectives: ["Read both commentaries on Qur'an 93 in Arabic", "List the occasion reports each cites and what each says of them", "Tabulate views, evidence and preference"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Qur'an 93 in al-Qurtubi and al-Baydawi", ar: "سورة الضحى عند القرطبي والبيضاوي" }, objectives: ["Read both commentaries on Qur'an 93 in Arabic", "Identify al-Qurtubi's questions and al-Baydawi's grammatical points", "Add them to the table"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Comparison laboratory: building the table", ar: "مختبر المقارنة: بناء الجدول" }, objectives: ["Align the four commentaries phrase by phrase in the comparison tool", "Mark agreement, difference of emphasis and difference of substance", "Record what none of the four says"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing the comparison", ar: "كتابة المقارنة" }, objectives: ["Write an attributed comparison of 400 words from the table", "State each commentator's position in the terms he uses", "Remove every sentence that adds a view of your own"] }
+  - n: 12
+    title: { en: "The parallel analysis, and review", ar: "التحليل المقارن والمراجعة" }
+    summary: { en: "You prepare the final assignment: choose the passage, locate it in the four works, and plan the comparison. You practise checking a published English rendering of a commentary against the Arabic. You consider what a comparison of four Sunni commentaries can and cannot show about a tradition that includes many others. The course closes with cumulative review." }
+    outcomes: [QUR301.O4, QUR301.O7, QUR301.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval of the four methods and the formulas; four unseen passages to assign to their authors from style and format; one unseen passage to classify by type of argument; one summary to correct from the Arabic." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Choosing and preparing the passage", ar: "اختيار الموضع وتهيئته" }, objectives: ["Choose one of the three set passages and locate it in the four works with full references", "Divide the passage into phrases for comparison", "List the tools you will need for each commentary"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Checking summaries and translations", ar: "مراجعة الملخصات والترجمات" }, objectives: ["Compare a published English rendering of a commentary passage with the Arabic", "Identify omissions, additions and shifts of emphasis", "Correct an inaccurate summary from the Arabic"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What a comparison can and cannot show", ar: "ما تثبته المقارنة وما لا تثبته" }, objectives: ["Distinguish describing commentators from interpreting the Qur'an", "State what four Sunni commentaries do and do not represent of the whole tradition", "Name what QUR401 adds: al-Zamakhshari, al-Razi, Ibn 'Ashur and the hard passages"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Recall the method of each commentator with one example from the readings", "Identify the author of four unseen passages from style and format", "Classify the arguments in an unseen passage by type"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site verse by verse beside each commentary passage. The Arabic is displayed unaltered and is never retyped." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Tabari, Abu Ja'far Muhammad ibn Jarir (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an, ed. Mahmud Muhammad Shakir and Ahmad Muhammad Shakir, 16 vols, incomplete (Cairo: Dar al-Ma'arif).", note: { en: "Read in Arabic in modules 2, 3, 7 and 11. The site reproduces the set passages with a glossary; the Shakir edition covers the early suras with full notes." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Ibn Kathir, Isma'il ibn 'Umar (d. 774/1373), Tafsir al-Qur'an al-'azim.", note: { en: "Read in Arabic in modules 4, 5, 7 and 11. The site reproduces the set passages with a glossary." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Qurtubi, Muhammad ibn Ahmad (d. 671/1273), al-Jami' li-ahkam al-Qur'an.", note: { en: "Read in Arabic in modules 6, 7 and 11. The Cairo printing of Dar al-Kutub al-Misriyya in twenty volumes is the one most often cited." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Baydawi, Nasir al-Din 'Abd Allah ibn 'Umar (d. c. 685/1286), Anwar al-tanzil wa-asrar al-ta'wil.", note: { en: "Read in Arabic in modules 8, 9 and 11. The site reproduces the set passages with a glossary." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Shaykh Zadah (d. 951/1544), Hashiya 'ala Anwar al-tanzil; al-Shihab al-Khafaji (d. 1069/1659), 'Inayat al-qadi wa-kifayat al-radi.", note: { en: "Two of the many glosses on al-Baydawi. Short excerpts are read in modules 8 and 9 to show what a gloss does." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Jalal al-Din al-Mahalli (d. 864/1459) and Jalal al-Din al-Suyuti (d. 911/1505), Tafsir al-Jalalayn.", note: { en: "Known from QUR102. Used here as a baseline to check which phrase a longer comment is attached to." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Ibn Taymiyya (d. 728/1328), Muqaddima fi usul al-tafsir.", note: { en: "Known from QUR202. Ibn Kathir's introduction draws on it, and module 10 uses its distinction between kinds of disagreement." } }
+  - { id: r9, kind: reference, access: public-domain, cite: "al-Raghib al-Isfahani (d. c. 502/1108), Mufradat alfaz al-Qur'an.", note: { en: "A dictionary of Qur'anic vocabulary. Use it for any word a commentator glosses." } }
+  - { id: r10, kind: reference, access: public-domain, cite: "Ibn Manzur (d. 711/1311), Lisan al-'Arab.", note: { en: "The large classical dictionary. Use it to follow a commentator's lexical argument and the poetry he cites." } }
+  - { id: r11, kind: reference, access: library, cite: "Muhammad Husayn al-Dhahabi (d. 1977), al-Tafsir wa-l-mufassirun.", note: { en: "A modern Arabic survey of the commentators and their methods. Read its chapters on the four authors before modules 2, 4, 6 and 8." } }
+  - { id: r12, kind: secondary, access: library, cite: "J. Cooper (trans.), The Commentary on the Qur'an by Abu Ja'far Muhammad b. Jarir al-Tabari, being an abridged translation of Jami' al-bayan, vol. 1 (Oxford University Press, 1987).", note: { en: "An abridged English version of al-Tabari on the opening sura and the first part of al-Baqara. Use it to check your reading in module 3, after you have read the Arabic." } }
+  - { id: r13, kind: secondary, access: library, cite: "Norman Calder, 'Tafsir from Tabari to Ibn Kathir: Problems in the Description of a Genre, Illustrated with Reference to the Story of Abraham', in G. R. Hawting and Abdul-Kader A. Shareef (eds), Approaches to the Qur'an (Routledge, 1993).", note: { en: "An influential essay on how the genre works and how al-Tabari, al-Qurtubi and Ibn Kathir differ. Its judgments on Ibn Kathir are debated; read it for module 10." } }
+  - { id: r14, kind: secondary, access: library, cite: "Jane Dammen McAuliffe, Qur'anic Christians: An Analysis of Classical and Modern Exegesis (Cambridge University Press, 1991).", note: { en: "Its first part profiles the major commentators, including al-Tabari and Ibn Kathir, and their methods. Further reading for modules 2 and 4." } }
+  - { id: r15, kind: secondary, access: library, cite: "Walid A. Saleh, The Formation of the Classical Tafsir Tradition: The Qur'an Commentary of al-Tha'labi (d. 427/1035) (Brill, 2004).", note: { en: "A study of the genre between al-Tabari and the later commentators. Further reading for module 10." } }
+  - { id: r16, kind: secondary, access: library, cite: "Karen Bauer (ed.), Aims, Methods and Contexts of Qur'anic Exegesis (2nd/8th to 9th/15th c.) (Oxford University Press in association with the Institute of Ismaili Studies, 2013).", note: { en: "Essays on what commentators said they were doing and what they did. Further reading for modules 2 to 8." } }
+  - { id: r17, kind: secondary, access: library, cite: "Feras Hamza and Sajjad Rizvi with Farhana Mayer (eds), An Anthology of Qur'anic Commentaries, vol. 1: On the Nature of the Divine (Oxford University Press in association with the Institute of Ismaili Studies, 2008).", note: { en: "Translated parallel commentaries, Sunni, Shi'i and Sufi, on six verses. A model of parallel presentation, and a reminder of the traditions this seminar does not read." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "Gibril Fouad Haddad (ed. and trans.), The Lights of Revelation and the Secrets of Interpretation: Hizb One of the Commentary on the Qur'an by al-Baydawi (Beacon Books, 2016).", note: { en: "Arabic text and English translation of the first part of al-Baydawi with extensive notes. Use it to check your reading in module 9, after you have read the Arabic." } }
+  - { id: r19, kind: reference, access: library, cite: "Jane Dammen McAuliffe (ed.), Encyclopaedia of the Qur'an, 6 vols (Leiden: Brill, 2001 to 2006).", note: { en: "Articles on exegesis, its history and its terms. A place to check names, dates and concepts." } }
+terms:
+  - { term: tafsir, ar: التفسير, gloss: { en: "Commentary on the Qur'an; the discipline of explaining its meanings." } }
+  - { term: "ta'wil", ar: التأويل, gloss: { en: "In al-Tabari, simply interpretation; later, turning a word from its apparent sense on a proof." } }
+  - { term: mufassir, ar: المفسّر, gloss: { en: "A commentator on the Qur'an." } }
+  - { term: "tafsir bi-l-ma'thur", ar: التفسير بالمأثور, gloss: { en: "Commentary by transmitted reports from the Prophet, the Companions and the Successors." } }
+  - { term: "tafsir bi-l-ra'y", ar: التفسير بالرأي, gloss: { en: "Commentary by reasoned opinion, praised or blamed according to its grounding." } }
+  - { term: athar, ar: الأثر, gloss: { en: "A transmitted report, especially one from a Companion or a Successor." } }
+  - { term: "marfu'", ar: المرفوع, gloss: { en: "A report traced back to the Prophet." } }
+  - { term: mawquf, ar: الموقوف, gloss: { en: "A report that stops at a Companion." } }
+  - { term: "maqtu'", ar: المقطوع, gloss: { en: "A report that stops at a Successor." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "The chain of narrators by which a report reached the commentator." } }
+  - { term: sabab al-nuzul, ar: سبب النزول, gloss: { en: "The reported occasion on which a verse was revealed." } }
+  - { term: "isra'iliyyat", ar: الإسرائيليات, gloss: { en: "Reports taken from Jewish and Christian tradition, which Ibn Kathir sorts into three classes." } }
+  - { term: "qira'a", ar: القراءة, gloss: { en: "A transmitted reading of the Qur'anic text, attributed to a named reader." } }
+  - { term: "i'rab", ar: الإعراب, gloss: { en: "Parsing: the grammatical analysis of a phrase, on which the sense may turn." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "A line of early poetry or prose cited as evidence for a usage." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "A commentator's stated preference for one view over others, with its ground." } }
+  - { term: qawl, ar: القول, gloss: { en: "A reported view on the meaning of a phrase." } }
+  - { term: wajh, ar: الوجه, gloss: { en: "A possible construal or sense of a phrase; one of several ways of reading it." } }
+  - { term: "mas'ala", ar: المسألة, gloss: { en: "A numbered question; the unit of al-Qurtubi's commentary." } }
+  - { term: "ahkam al-Qur'an", ar: أحكام القرآن, gloss: { en: "The rulings of the Qur'an; a genre of commentary on the legal verses." } }
+  - { term: siyaq, ar: السياق, gloss: { en: "Context: the verses before and after, used as an argument for a reading." } }
+  - { term: munasaba, ar: المناسبة, gloss: { en: "The connection between one verse or sura and the next." } }
+  - { term: ikhtilaf al-tanawwu', ar: اختلاف التنوع, gloss: { en: "Difference of variety: views that word one meaning differently or give examples of it." } }
+  - { term: ikhtilaf al-tadadd, ar: اختلاف التضاد, gloss: { en: "Difference of contradiction: views that cannot both be held." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss: a commentary on a commentary, written to explain its difficulties." } }
+  - { term: iltifat, ar: الالتفات, gloss: { en: "A shift of grammatical person within a passage, noted by commentators as a rhetorical feature." } }
+  - { term: gharib, ar: الغريب, gloss: { en: "Of a word, rare; of a report, transmitted by a single narrator at some point in the chain." } }
+  - { term: fada'il al-suwar, ar: فضائل السور, gloss: { en: "Reports on the merits of particular suras, many of which hadith scholars criticised." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on formulas and methods already met, and every reading lesson closes with comprehension questions on the Arabic that give feedback on each answer. Every module ends with an unaided reading task. None of it is timed and all of it can be repeated on a different passage." }
+  authentic:
+    title: { en: "A parallel analysis of one passage in four commentaries" }
+    minutes: 330
+    brief: { en: "Choose one of three set passages: Qur'an 49:11 to 49:13, Qur'an 31:12 to 31:15, or Qur'an 17:23 to 17:25. Read the treatment of the passage in al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi in Arabic. Hand in five things. First, a reference to each treatment with edition, volume and page. Second, a comparison table, phrase by phrase, recording for each commentator the views reported, to whom they are attributed, the type of evidence and his own preference. Third, four short excerpts, one from each commentator, in your own English translation with the reference. Fourth, an analysis of 1,000 to 1,200 words: what each commentator does with the passage, where they agree, where they differ in emphasis and where in substance, and how the differences follow from each one's method. Fifth, a statement of limits in 150 words. Do not cite the Qur'anic text in Arabic: refer to it by number. Do not add an interpretation of your own and do not draw a ruling." }
+    rubric:
+      - { criterion: "Accuracy of reading", levels: ["The Arabic is misread in ways that change what a commentator says", "The main lines are right; details and attributions are sometimes wrong", "Each commentator is read accurately, with correct attributions", "Accurate throughout, including compressed or difficult lines, with doubtful readings flagged"] }
+      - { criterion: "Distinguishing arguments", levels: ["Views are listed without evidence or holder", "Views and holders are given; evidence is not classified", "Every view has its holder, its evidence by type and the commentator's preference", "As before, and the weight each commentator gives each argument is shown"] }
+      - { criterion: "Comparison", levels: ["Four summaries are set one after another with no comparison", "Some differences are noted but not classified", "Agreement, difference of emphasis and difference of substance are separated", "Differences are classified and explained from each commentator's stated method"] }
+      - { criterion: "References and translation", levels: ["References are missing; excerpts are paraphrase", "References are partial; translations are loose", "Full references; translations are accurate", "Full references, accurate translations, and alternatives noted where the Arabic allows them"] }
+      - { criterion: "Restraint", levels: ["The learner interprets the verses or draws a ruling", "Mostly descriptive, with some sentences that add a view", "Wholly descriptive and attributed", "Wholly descriptive, with a statement of limits specific to this passage and these four works"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: formulas, parts of the page and the method of each commentator; an unseen passage of one of the four commentaries to read, map and classify by type of argument; and a short comparison of two unseen treatments of one verse, with one summary to check against the Arabic. It is not timed and can be retaken with different passages." }
+    blueprint:
+      - { outcome: QUR301.O1, weight: 25, demand: analyze }
+      - { outcome: QUR301.O2, weight: 10, demand: remember }
+      - { outcome: QUR301.O3, weight: 10, demand: understand }
+      - { outcome: QUR301.O4, weight: 10, demand: apply }
+      - { outcome: QUR301.O5, weight: 15, demand: analyze }
+      - { outcome: QUR301.O6, weight: 15, demand: analyze }
+      - { outcome: QUR301.O7, weight: 10, demand: evaluate }
+      - { outcome: QUR301.O8, weight: 5, demand: create }
+labs: [tafsir-comparison, quran-word-explorer, source-comparison]
+scope_notes:
+  en: >-
+    This seminar reads four Sunni commentaries and reports what each argues. It produces no interpretation of the
+    Qur'an, draws no ruling from the legal passages and grades no report: Ibn Kathir's gradings are reported as
+    his. It does not rank the commentators or the theological traditions they belong to. Commentaries of other
+    traditions and kinds (Mu'tazili, Twelver Shi'i, Sufi, modern) are named and left to QUR401 and QSP410. The
+    Qur'anic text is never typed; it is shown from the site's fixed copy and cited by number. Recitation is not
+    taught or certified here.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

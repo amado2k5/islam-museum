@@ -1,0 +1,274 @@
+id: HSP512
+kind: elective
+track: hadith-transmission
+elective_index: 4
+title:
+  en: "Historical hadith research"
+  ar: "البحث التاريخي في الحديث"
+short:
+  en: "The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged."
+  ar: "تاريخ رواية الحديث ونقده ميدانًا للبحث، وينتهي بمقارنة قابلة للتحقق بين أحكام العلماء الموثّقة."
+domain: hadith
+domains: [hadith, history, research]
+year: 5
+semester: 10
+hours: 80
+requires: [HAD401, HSP410, HSP510, HSP511]
+concurrent: []
+description:
+  en: >-
+    This course closes the hadith track. It treats the transmission and criticism of hadith as a history that can
+    be researched from documents: the earliest written records and papyri, the statements of the critics of the
+    second and third centuries, the handbooks that systematised their work, the great source-tracing books of the
+    Mamluk period, and the editions of the last hundred years in which scholars such as Ahmad Shakir, al-Albani and
+    Shu'ayb al-Arna'ut printed their assessments beside the texts. You learn how the scholars themselves explained
+    why one of them accepted a report that another did not, and you learn the working habits of a researcher:
+    a fixed record for every item of evidence, verification of each quoted judgment at its source, and a method
+    another person could repeat. The course carries the track's culminating work. You choose one set of reports,
+    gather the documented assessments of named scholars from several periods, and compare them: where they agree,
+    where they differ, and the reasons they state. The comparison reports and explains. It does not decide, and at
+    no point do you grade a report on your own authority.
+why:
+  en: >-
+    The three earlier electives taught how compilers worked, how narrators are identified and how variant routes
+    are analysed. Here those skills serve one piece of documented research, which is the track's culminating work
+    and a rehearsal for the capstone CAP502, where the same standards of attribution and reproducibility apply.
+outcomes:
+  - { id: HSP512.O1, level: understand, text: { en: "Describe the main stages in the history of hadith transmission and criticism, from the earliest written records to modern published assessments." } }
+  - { id: HSP512.O2, level: remember, text: { en: "Recall the principal critics, source-tracing works and modern editions that carry assessments, with authors and death dates." } }
+  - { id: HSP512.O3, level: apply, text: { en: "Locate the assessment of a report by a named scholar at its source and record its exact Arabic term, work, edition and place." } }
+  - { id: HSP512.O4, level: analyze, text: { en: "Classify the reasons scholars state for their differing assessments of the same report, using the categories the tradition itself supplies." } }
+  - { id: HSP512.O5, level: evaluate, text: { en: "Assess a modern historical claim about early hadith transmission against the documentary evidence and the published scholarly arguments on each side." } }
+  - { id: HSP512.O6, level: apply, text: { en: "Design a data record and a research protocol that allow another reader to repeat a comparison of assessments." } }
+  - { id: HSP512.O7, level: evaluate, text: { en: "Audit a comparison of assessments for accuracy of quotation, completeness of attribution and neutrality of wording." } }
+  - { id: HSP512.O8, level: create, text: { en: "Produce a reproducible comparison of the documented assessments of one set of reports that issues no grading of its own." } }
+modules:
+  - n: 1
+    title: { en: "The research question in hadith history", ar: "سؤال البحث في تاريخ الحديث" }
+    summary: { en: "What can be researched, and what this course will not do. You distinguish three kinds of question: what happened in the history of transmission, what scholars judged about a report, and whether a report is sound. The first two can be answered from documents by a careful reader; the third belongs to qualified scholars and is not attempted here. You survey the kinds of evidence, read the track's boundary closely, and choose a provisional set of reports for the culminating work." }
+    outcomes: [HSP512.O1, HSP512.O6]
+    practice_minutes: 60
+    practice: { en: "Sort twenty questions about hadith into the three kinds and say what evidence would answer each; rewrite five questions that ask for a grading as questions about documented assessments; write a half-page proposal naming a provisional set of reports." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three kinds of question", ar: "ثلاثة أنواع من الأسئلة" }, objectives: ["Distinguish a historical question, a question about documented assessments and a question of grading", "Explain why this course answers only the first two", "Rewrite a grading question as a question about what scholars judged"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kinds of evidence", ar: "أنواع الأدلة والوثائق" }, objectives: ["List the kinds of evidence: collections, biographical dictionaries, books of defects, handbooks, manuscripts, certificates and papyri", "State what each kind can and cannot show", "Match six research questions to the evidence that bears on them"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Reporting, not grading: the boundary of the track", ar: "النقل لا الحكم: حدّ هذا المسار" }, objectives: ["Restate the boundary of the track in your own words", "Identify in five sample sentences the point at which a writer begins to grade", "Rewrite each sentence so that every judgment has a named owner"] }
+      - { n: 4, kind: project, minutes: 70, title: { en: "Choosing a set of reports", ar: "اختيار مجموعة الأحاديث" }, objectives: ["State four criteria for a workable set of eight to ten reports", "Check that at least five scholars from three periods have assessed the reports in print", "Write a provisional proposal for the culminating work"] }
+  - n: 2
+    title: { en: "The earliest written evidence", ar: "أقدم الشواهد المكتوبة" }
+    summary: { en: "How early was hadith written down, and how do we know? You read the reports for and against writing that al-Khatib collected, study the notebook of Hammam b. Munabbih as a test case, since its reports can be compared with their later appearance in the Musnad of Ahmad and the Sahihs, and examine the papyri Abbott published. You then follow the modern debate from Goldziher through Sezgin, Abbott and al-A'zami to Schoeler's account of notes for teaching and books for readers, and assess one claim against the evidence." }
+    outcomes: [HSP512.O1, HSP512.O5]
+    practice_minutes: 60
+    practice: { en: "Tabulate the reports for and against writing in al-Khatib's book by the authority each goes back to; compare ten reports of Hammam's notebook with their wording in a later collection; set out one modern claim about early writing with the evidence for and against it." }
+    primary_source: { en: "al-Khatib al-Baghdadi, Taqyid al-'ilm, a selection from each of its parts: read in Arabic, recording the reports against writing, the reports permitting it and how al-Khatib reconciles them." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "al-Khatib on the writing of knowledge", ar: "الخطيب وتقييد العلم" }, objectives: ["Read selected reports from each part of the book in Arabic", "State the reasons the reports themselves give for reluctance to write", "Summarise how al-Khatib reconciles the two groups of reports"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The notebook of Hammam b. Munabbih", ar: "صحيفة همّام بن منبّه" }, objectives: ["Describe the notebook, its transmission and its modern edition", "Compare the wording of five of its reports with a later collection", "State what the comparison suggests and what it cannot prove"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Papyri and early fragments", ar: "البرديات والقطع القديمة" }, objectives: ["Describe the hadith papyri Abbott published and their dates as she gives them", "State her conclusions about early written transmission", "Name two reservations later scholars have raised"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Oral and written: the modern debate", ar: "الشفاهة والكتابة: النقاش الحديث" }, objectives: ["State the positions of Goldziher, Sezgin, al-A'zami and Schoeler in terms each would accept", "Explain Schoeler's distinction between notes for teaching and books for readers", "Assess one claim against the evidence of this module"] }
+  - n: 3
+    title: { en: "The history of criticism I: the second and third centuries", ar: "تاريخ النقد: القرنان الثاني والثالث" }
+    summary: { en: "The critics whose statements fill the later dictionaries were people working in particular cities with particular teachers. You follow the line from Shu'ba and Malik through Yahya al-Qattan and Ibn Mahdi to the generation of Ibn Ma'in, Ibn al-Madini and Ahmad, and on to al-Bukhari, Abu Zur'a and Abu Hatim. You read Ibn Abi Hatim's portrait of them in his introduction, learn how their statements were recorded in question collections, and practise tracing one statement about a narrator back to its earliest record." }
+    outcomes: [HSP512.O1, HSP512.O2, HSP512.O3]
+    practice_minutes: 60
+    practice: { en: "Place twelve critics on a timeline with city and chief teachers; trace three statements about narrators quoted in Tahdhib al-Kamal back to the earliest work that records them, noting any change of wording on the way." }
+    primary_source: { en: "Ibn Abi Hatim, Taqdimat al-ma'rifa li-Kitab al-Jarh wa-l-ta'dil, the opening and the section on one critic: read in Arabic, listing the qualities he ascribes to the critic and the reports he cites for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From Shu'ba to Ibn Mahdi", ar: "من شعبة إلى ابن مهدي" }, objectives: ["Name the leading critics of the second century with their cities and death dates", "Describe what the sources say each contributed to the examination of narrators", "Explain how their judgments reached the later books"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The generation of Ibn Ma'in, Ibn al-Madini and Ahmad, and their students", ar: "طبقة ابن معين وابن المديني وأحمد وتلاميذهم" }, objectives: ["Name the critics of this generation and of the next with death dates", "Describe the question collections in which their statements are recorded", "Summarise Lucas's argument about the importance of this generation"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Ibn Abi Hatim's introduction", ar: "تقدمة الجرح والتعديل" }, objectives: ["Read the opening and one critic's section in Arabic", "List the qualities he ascribes to the critics", "Explain what the introduction is arguing for, following Dickinson"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Tracing a statement to its earliest record", ar: "تتبّع قول الناقد إلى أقدم مصدر" }, objectives: ["Find a critic's statement in Tahdhib al-Kamal and then in an earlier work", "Record any difference of wording or of transmitter between the two", "Explain why two transmitters from one critic sometimes report different statements"] }
+  - n: 4
+    title: { en: "The history of criticism II: from al-Daraqutni to Ibn al-Salah", ar: "تاريخ النقد: من الدارقطني إلى ابن الصلاح" }
+    summary: { en: "Between the fourth and seventh centuries the collections became a canon, the grades acquired fixed definitions, and criticism became a discipline taught from handbooks. You study the generation of al-Daraqutni and al-Hakim, the emergence of the threefold division into sound, fair and weak, and the line al-Dhahabi draws between earlier and later scholars. You then read Ibn al-Salah's view that independent authentication had become impracticable in his time, with the replies of al-Nawawi, al-'Iraqi and Ibn Hajar, a debate that bears directly on what a later scholar's assessment is." }
+    outcomes: [HSP512.O1, HSP512.O2, HSP512.O4]
+    practice_minutes: 60
+    practice: { en: "Set out Ibn al-Salah's view on later authentication and the three replies in a table with each scholar's reason; define sound, fair and weak with the scholar credited with each definition; place fifteen scholars on either side of al-Dhahabi's dividing line." }
+    primary_source: { en: "Ibn al-Salah, Ma'rifat anwa' 'ilm al-hadith, the passage in the first chapter on authentication in later times, with al-'Iraqi's note in al-Taqyid wa-l-idah: read in Arabic, stating his view, his reason and the objection." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "al-Daraqutni, al-Hakim and their age", ar: "الدارقطني والحاكم وعصرهما" }, objectives: ["Describe the critical works of al-Daraqutni and al-Hakim", "Report how later scholars assessed al-Hakim's Mustadrak and al-Dhahabi's abridgement of it", "Explain what Brown means by the canonisation of the two Sahihs"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How the grades were defined", ar: "كيف استقرّت مراتب الحديث" }, objectives: ["State al-Tirmidhi's account of what he means by fair", "State the threefold division credited to al-Khattabi", "Explain how Ibn al-Salah and Ibn Hajar refined the definition of fair into two kinds"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Ibn al-Salah on authentication in later times, and the replies", ar: "ابن الصلاح ومسألة التصحيح في الأعصار المتأخرة" }, objectives: ["Read the passage and al-'Iraqi's note in Arabic", "State al-Nawawi's reply and Ibn Hajar's discussion in al-Nukat", "Explain what each position implies about the status of a later assessment"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Earlier and later scholars", ar: "المتقدمون والمتأخرون" }, objectives: ["Report al-Dhahabi's remark placing the dividing line at the year 300", "Describe the modern discussion of a difference of method between earlier and later scholars", "State both sides of that discussion without preferring one"] }
+  - n: 5
+    title: { en: "The Mamluk synthesis and the books of source-tracing", ar: "العصر المملوكي وكتب التخريج" }
+    summary: { en: "From al-Mizzi and al-Dhahabi to Ibn Hajar, al-Sakhawi and al-Suyuti, scholars gathered the earlier material into the reference works still used, and wrote books that trace and assess every report cited in a famous text of law or piety. These books are the richest store of documented assessments. You learn to read al-Zayla'i on the Hidaya, Ibn Hajar on al-Rafi'i's commentary and al-'Iraqi on the Ihya', the books on reports current on people's tongues, and the literature on forged reports with its internal disputes." }
+    outcomes: [HSP512.O2, HSP512.O3, HSP512.O4]
+    practice_minutes: 60
+    practice: { en: "Record the assessments of five reports from three source-tracing books in the fixed form, with the Arabic term and the place; compare Ibn al-Jawzi's verdict on three reports with al-Suyuti's response and state the reason each gives." }
+    primary_source: { en: "al-Sakhawi, al-Maqasid al-hasana, five entries, and al-'Iraqi, al-Mughni 'an haml al-asfar, the notes on one chapter of the Ihya': read in Arabic, extracting for each report the sources named and the exact words of assessment." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Mamluk scholars and their reference works", ar: "علماء العصر المملوكي ومراجعهم" }, objectives: ["Name eight scholars from al-Mizzi to al-Suyuti with death dates and chief works", "Describe the teacher and student links among them", "Explain why later research depends so heavily on this period"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading a book of source-tracing", ar: "قراءة كتاب من كتب التخريج" }, objectives: ["Read the treatment of one report in Nasb al-raya or al-Talkhis al-habir in Arabic", "List the sources, the routes and the earlier critics the author cites", "Separate the author's own assessment from those he reports"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reports current on people's tongues", ar: "الأحاديث المشتهرة على الألسنة" }, objectives: ["Read five entries of al-Maqasid al-hasana in Arabic", "Explain the terms al-Sakhawi uses when a report has no known chain", "Describe how al-'Ajluni's later book builds on it"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The literature on forged reports and its disputes", ar: "كتب الموضوعات وما استُدرك عليها" }, objectives: ["Describe Ibn al-Jawzi's book and the criticism that he judged too readily", "Describe al-Suyuti's two responses and Ibn 'Arraq's later synthesis", "Report one case with the verdict and reason of each scholar"] }
+  - n: 6
+    title: { en: "Modern published assessments", ar: "الأحكام المنشورة في العصر الحديث" }
+    summary: { en: "Print changed how assessments are made and read. Editors began to grade every report in a collection in the footnotes, and series of volumes sorted reports into sound and weak for a wide public. You survey the principal modern assessors across regions and schools of thought, including Ahmad Shakir, al-Albani, Shu'ayb al-Arna'ut, the Ghumari brothers, al-Kawthari and the scholars of the Indian subcontinent, with the published criticisms each has received. Each is described in terms he and his students would accept, and none is ranked." }
+    outcomes: [HSP512.O2, HSP512.O3, HSP512.O4]
+    practice_minutes: 60
+    practice: { en: "Record the assessments of four reports in two editions of the Musnad of Ahmad and in one other modern work, with the exact wording; build a profile of two modern assessors from their own statements of method, with references." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Editors who grade: Ahmad Shakir and Shu'ayb al-Arna'ut", ar: "المحققون وأحكامهم: أحمد شاكر وشعيب الأرناؤوط" }, objectives: ["Describe the two editions of the Musnad of Ahmad and how each states its assessments", "State what each editor says of his own method in his introduction", "Record one report on which the two editions differ and the reason each gives"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "al-Albani's series and their reception", ar: "سلاسل الألباني وما كُتب حولها" }, objectives: ["Describe his two series, his source-tracing of a Hanbali law book and his division of the Sunan", "State his method as he describes it, including strengthening by multiple routes", "Summarise the criticisms published by scholars of several orientations and Amin's academic study"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Other voices: the Ghumaris, al-Kawthari and the Indian subcontinent", ar: "أصوات أخرى: الغماريون والكوثري وعلماء شبه القارة الهندية" }, objectives: ["Name the principal works of Ahmad and 'Abd Allah al-Ghumari and of al-Kawthari on hadith", "Describe the commentary of al-Mubarakfuri and the I'la' al-sunan of Zafar Ahmad al-'Uthmani with its introduction on method", "State how school affiliation is said to shape each, in terms each would accept"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Reading the modern apparatus", ar: "قراءة حواشي الطبعات الحديثة" }, objectives: ["Distinguish a judgment on the chain from a judgment on the report in an editor's note", "Record phrases such as sound by its supports exactly as printed", "Note where an editor reports an earlier scholar and where he judges himself"] }
+  - n: 7
+    title: { en: "Why documented assessments differ", ar: "لماذا تختلف أحكام العلماء على الحديث" }
+    summary: { en: "The scholars explained their own disagreements. One knew a route another did not, or identified a narrator differently; they weighed a narrator differently; or they held different principles on a report with a gap after the Successor, on a concealer's unclear wording, on strengthening weak routes by one another, and on reports about virtues as against rulings. You read al-Dhahabi's division of the critics into strict, moderate and lenient, build a typology of stated reasons, and practise assigning real disagreements to it without choosing a side." }
+    outcomes: [HSP512.O4, HSP512.O7]
+    practice_minutes: 60
+    practice: { en: "Assign twelve documented disagreements over a report to the typology, quoting the stated reason of each scholar; list the critics al-Dhahabi places in each of his three classes; mark the cases where no reason is stated and say how you will record them." }
+    primary_source: { en: "al-Dhahabi, Dhikr man yu'tamad qawluhu fi al-jarh wa-l-ta'dil, the opening section: read in Arabic, recording his three classes of critic, the names in each and the rule he draws for reading their statements." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Different information", ar: "اختلاف المعطيات" }, objectives: ["Explain how knowing a further route can change an assessment", "Explain how a different identification of a narrator can change it, recalling HSP510", "Explain how a variant can lie behind it, recalling HSP511"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Different weighing of narrators: strict, moderate and lenient critics", ar: "اختلاف النظر في الرواة: المتشدد والمعتدل والمتساهل" }, objectives: ["Read the opening of al-Dhahabi's treatise in Arabic", "List the critics he places in each class", "State his rule for cases where a strict critic praises or a lenient one faults"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Different principles", ar: "اختلاف القواعد" }, objectives: ["State the main positions on strengthening weak routes by one another", "State the positions on the report with a gap after the Successor and on the unknown narrator", "Report the early saying on strictness in rulings and leniency in virtues, with the later discussion of its conditions"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A typology of stated reasons", ar: "تصنيف أسباب الاختلاف المصرَّح بها" }, objectives: ["Build a typology of at least six kinds of stated reason", "Assign six documented disagreements to it with quotations", "Record separately the cases in which a scholar states no reason"] }
+  - n: 8
+    title: { en: "Research design and reproducibility", ar: "تصميم البحث وقابلية التحقق" }
+    summary: { en: "A comparison is only as good as its records. You design the record for one assessment: the report, the assessor, the work, the edition, the place, the Arabic term exactly as printed, the stated reason, and whether the scholar speaks for himself or reports another. You write the protocol that fixes which reports and assessors are included and how a term is recorded without being translated into another scholar's scale, set up the records in the research graph, and test the design on two reports." }
+    outcomes: [HSP512.O3, HSP512.O6]
+    practice_minutes: 60
+    practice: { en: "Write the data record with definitions for every field; write a one-page protocol with rules for inclusion; enter the assessments of two reports by five scholars and revise the record in the light of what did not fit." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What reproducible means for textual research", ar: "معنى قابلية التحقق في البحث النصي" }, objectives: ["Define a reproducible comparison of assessments", "List what a second reader needs in order to repeat each step", "Explain why a missing edition or page breaks the chain of verification"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The record for one assessment", ar: "بطاقة الحكم الواحد" }, objectives: ["Define each field of the record", "Explain why the Arabic term is recorded exactly and not converted to another scale", "Distinguish in the record a scholar's own assessment from one he reports"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The protocol: what is included and why", ar: "خطة العمل: ما يدخل في البحث ولماذا" }, objectives: ["Fix the set of reports and the list of assessors in advance", "State the rule for cases where a scholar assessed a report more than once", "State how silence and absence are recorded"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Research graph: a pilot on two reports", ar: "مختبر شبكة البحث: تجربة أولى على حديثين" }, objectives: ["Enter the reports, assessors, works and assessments as linked records", "Attach to each assessment its source reference", "List the changes the pilot requires in the record or the protocol"] }
+  - n: 9
+    title: { en: "Editions, manuscripts and the culture of transmission", ar: "الطبعات والمخطوطات والسماعات" }
+    summary: { en: "An assessment quoted at second hand is often altered: a judgment on a chain becomes a judgment on a report, a qualification drops away, or a scholar is credited with a view he was only reporting. You practise checking every quotation at its source and comparing editions where they differ. You also study how hadith books were transmitted after the collections were fixed: audition, licence, the audition certificates on manuscripts and what they tell a historian, following Davidson's account of transmission across a thousand years." }
+    outcomes: [HSP512.O1, HSP512.O3, HSP512.O7]
+    practice_minutes: 60
+    practice: { en: "Check ten assessments quoted in a secondary work against the source and classify each as exact, altered or not found; read one audition certificate from a published facsimile and list the reader, the hearing master, the listeners, the place and the date." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Checking a quoted assessment at its source", ar: "التحقق من الحكم المنقول في مصدره" }, objectives: ["Find the source of five assessments quoted at second hand", "Classify the kinds of alteration that occur in quotation", "Correct the record and note the secondary work in which the error appears"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "When editions differ", ar: "حين تختلف الطبعات" }, objectives: ["Explain how an assessment can be present in one edition and absent in another", "Recall the criteria for judging an edition from HAD401", "State the rule for citing the edition actually consulted"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Audition, licence and short chains after the canon", ar: "السماع والإجازة وطلب العلو بعد استقرار الكتب" }, objectives: ["Explain why transmission continued after the collections were fixed", "Define audition, licence and the short chain as later scholars valued them", "Summarise Davidson's account of the purposes of later transmission"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Manuscript workspace: reading an audition certificate", ar: "مختبر المخطوطات: قراءة طبقة سماع" }, objectives: ["Identify the parts of an audition certificate on a manuscript page", "Extract the persons, place and date", "State what the certificate shows about the copy and its users"] }
+  - n: 10
+    title: { en: "People and networks in the transmission", ar: "الناس والشبكات في تاريخ الرواية" }
+    summary: { en: "Transmission is a history of people. You study the place of women as transmitters across the centuries, following Sayeed's account of their early prominence, later decline and revival, with figures such as Karima al-Marwaziyya and Zaynab bint al-Kamal. You look at families, clients and cities as channels of transmission, and then at the assessors in your own dataset as people with teachers and settings, while learning why an assessment must never be explained away by its author's affiliation." }
+    outcomes: [HSP512.O1, HSP512.O2, HSP512.O5]
+    practice_minutes: 60
+    practice: { en: "Summarise Sayeed's four periods with one transmitter for each; chart the teacher and student links among the assessors in your dataset; rewrite three sentences that explain an assessment by its author's affiliation so that they report his stated reason instead." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Women transmitters across the centuries", ar: "المحدِّثات عبر القرون" }, objectives: ["State Sayeed's account of the changing participation of women in transmission", "Name four women transmitters with dates and what they transmitted", "Describe the biographical sources in which women transmitters are recorded"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Families, clients and cities", ar: "الأسر والموالي والأمصار" }, objectives: ["Give two examples of transmission within a family across generations", "Describe the place of clients among the early transmitters as the sources present it", "Explain how the centres of transmission shifted between the third and ninth centuries"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Research graph: the assessors as a network", ar: "مختبر شبكة البحث: شبكة أصحاب الأحكام" }, objectives: ["Add teachers, places and dates to the assessors in your dataset", "Chart the links among them", "Note which assessors depend on which earlier works"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Context is not a verdict", ar: "السياق ليس حكمًا" }, objectives: ["Explain why a scholar's affiliation does not settle whether his assessment is well founded", "Identify three sentences that reduce an assessment to its author's background", "Rewrite each to report the stated reason and leave the context as context"] }
+  - n: 11
+    title: { en: "Writing the comparison", ar: "كتابة المقارنة" }
+    summary: { en: "How to set differing assessments side by side without deciding among them. You learn to present agreement and difference in tables, to describe each difference by the reasons the scholars state, and to avoid the two commonest faults: counting heads, and wording that quietly prefers one side. You study how silence has been read, as in the discussions of Abu Dawud's silence and of al-Dhahabi's in his abridgement of the Mustadrak, and draft the central section of your own comparison." }
+    outcomes: [HSP512.O4, HSP512.O7, HSP512.O8]
+    practice_minutes: 60
+    practice: { en: "Build the summary table for your set of reports; write the comparison for two reports in 400 words each; mark every evaluative word in a sample paragraph and replace it with an attributed statement." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Tables of agreement and difference", ar: "جداول الاتفاق والاختلاف" }, objectives: ["Design a table of reports against assessors with the Arabic terms in the cells", "Mark agreement, difference and absence without ranking", "Explain why the terms of different scholars are not merged into one scale"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Describing a difference by its stated reasons", ar: "وصف الخلاف بأسبابه المصرَّح بها" }, objectives: ["Write a paragraph that states each scholar's assessment and reason in order of date", "Link each reason to the typology of module 7", "State what is not known when a scholar gives no reason"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How silence has been read", ar: "كيف فُهم السكوت" }, objectives: ["Report Abu Dawud's statement about what he passes over in silence and how later scholars read it", "Report the discussion of whether al-Dhahabi's silence in his abridgement of the Mustadrak is agreement", "Explain why absence of an assessment is recorded as absence"] }
+      - { n: 4, kind: project, minutes: 70, title: { en: "Neutral wording and the central section", ar: "حياد العبارة وصياغة القسم الرئيس" }, objectives: ["List ten words that carry a hidden verdict and a neutral alternative for each", "Explain why the number of scholars on each side is reported and not used to decide", "Draft the comparison for half of your reports"] }
+  - n: 12
+    title: { en: "Audit, revision and defence", ar: "التدقيق والمراجعة والمناقشة" }
+    summary: { en: "The last module turns the draft into work that can be checked. You audit your own dataset by returning to the sources for a sample of the records, test the wording for neutrality and the attributions for completeness, write the statement of scope and limits, and prepare answers to the questions a specialist reader would ask. The review looks back across the four electives of the track and forward to the capstone." }
+    outcomes: [HSP512.O6, HSP512.O7, HSP512.O8]
+    practice_minutes: 60
+    practice: { en: "Recheck one record in every four against its source and log every correction; run the neutrality check on the full draft; write answers to six questions a specialist reader might put to the comparison." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Auditing the dataset", ar: "تدقيق البيانات" }, objectives: ["Choose the sample of records to recheck by a stated rule", "Compare each with its source and log each correction", "Compute and report the rate of error found"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The fairness and attribution check", ar: "فحص الإنصاف والعزو" }, objectives: ["Confirm that every judgment in the text has a named owner and a reference", "Confirm that each scholar's view is stated in terms he would accept", "Remove any sentence that grades a report in the writer's voice"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Scope, limits and the reproducibility appendix", ar: "حدود البحث وملحق التحقق" }, objectives: ["Write the statement of what the comparison shows and does not show", "List the editions used and the assessments that could not be located", "Assemble the appendix that lets a reader repeat the work"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Defence, review and the road to the capstone", ar: "المناقشة والمراجعة والطريق إلى مشروع التخرج" }, objectives: ["Answer six specialist questions about your method in writing", "Recall the stages of the history of criticism and the principal works without notes", "State how the standards of this work carry into the capstone"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Ibn Abi Hatim al-Razi (d. 327/938), Taqdimat al-ma'rifa li-Kitab al-Jarh wa-l-ta'dil.", note: { en: "The earliest sustained portrait of the critics. Read in module 3." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), Taqyid al-'ilm, ed. Yusuf al-'Ishsh (Damascus, 1949).", note: { en: "The classical collection of reports for and against writing. Read in module 2." } }
+  - { id: r3, kind: primary, access: library, cite: "Hammam b. Munabbih (d. c. 131/749), Sahifat Hammam b. Munabbih, ed. Muhammad Hamidullah.", note: { en: "An early notebook used as a test case for written transmission in module 2." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, with al-'Iraqi (d. 806/1404), al-Taqyid wa-l-idah, and Ibn Hajar al-'Asqalani (d. 852/1449), al-Nukat 'ala Kitab Ibn al-Salah.", note: { en: "The passage on later authentication and its two sets of notes are read in module 4." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Suyuti (d. 911/1505), Tadrib al-rawi fi sharh Taqrib al-Nawawi.", note: { en: "Gathers al-Nawawi's text and the later discussion of each question. Reference throughout." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Sakhawi (d. 902/1497), Fath al-mughith bi-sharh Alfiyyat al-hadith, and al-Maqasid al-hasana.", note: { en: "The fullest late handbook, and the book on reports current on people's tongues read in module 5." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Dhahabi (d. 748/1348), al-Muqiza fi 'ilm mustalah al-hadith, and Dhikr man yu'tamad qawluhu fi al-jarh wa-l-ta'dil, in 'Abd al-Fattah Abu Ghudda (ed.), Arba' rasa'il fi 'ulum al-hadith.", note: { en: "The treatise on strict, moderate and lenient critics is read in module 7." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Ibn al-Jawzi (d. 597/1201), Kitab al-Mawdu'at, with al-Suyuti (d. 911/1505), al-La'ali al-masnu'a fi al-ahadith al-mawdu'a.", note: { en: "A verdict of forgery and a later scholar's response, compared in module 5." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "al-Zayla'i (d. 762/1360), Nasb al-raya li-ahadith al-Hidaya; Ibn Hajar al-'Asqalani (d. 852/1449), al-Talkhis al-habir; al-'Iraqi (d. 806/1404), al-Mughni 'an haml al-asfar.", note: { en: "Three books of source-tracing, on a Hanafi law book, a Shafi'i commentary and the Ihya'. Read in module 5." } }
+  - { id: r10, kind: primary, access: library, cite: "Ahmad b. Hanbal (d. 241/855), al-Musnad, ed. Shu'ayb al-Arna'ut and others, 50 vols (Beirut: Mu'assasat al-Risala, 1993 to 2001); and the unfinished edition of Ahmad Muhammad Shakir (Cairo: Dar al-Ma'arif).", note: { en: "Two modern editions with assessments in the notes, compared in module 6." } }
+  - { id: r11, kind: secondary, access: library, cite: "Muhammad Nasir al-Din al-Albani (d. 1420/1999), Silsilat al-ahadith al-sahiha and Silsilat al-ahadith al-da'ifa wa-l-mawdu'a.", note: { en: "The most widely cited modern series of assessments. Studied as documents in module 6." } }
+  - { id: r12, kind: secondary, access: library, cite: "'Abd al-Hayy al-Laknawi (d. 1304/1886), al-Raf' wa-l-takmil fi al-jarh wa-l-ta'dil, ed. 'Abd al-Fattah Abu Ghudda.", note: { en: "A late handbook on reading the critics' statements. Used in module 7." } }
+  - { id: r13, kind: secondary, access: library, cite: "Nabia Abbott, Studies in Arabic Literary Papyri, vol. 2: Qur'anic Commentary and Tradition (University of Chicago Press, 1967).", note: { en: "The publication of the early hadith papyri. Used in module 2." } }
+  - { id: r14, kind: secondary, access: library, cite: "Gregor Schoeler, The Oral and the Written in Early Islam, trans. Uwe Vagelpohl, ed. James E. Montgomery (Routledge, 2006).", note: { en: "On notes for teaching and books for readers. Read for module 2." } }
+  - { id: r15, kind: secondary, access: library, cite: "M. M. Azami, Studies in Early Hadith Literature (Beirut: al-Maktab al-Islami, 1968).", note: { en: "Argues from the sources for early and continuous writing. Read for module 2." } }
+  - { id: r16, kind: secondary, access: library, cite: "Harald Motzki (ed.), Hadith: Origins and Developments (Ashgate Variorum, 2004).", note: { en: "Collected studies with an introduction that surveys a century of debate." } }
+  - { id: r17, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Hadith: Muhammad's Legacy in the Medieval and Modern World (Oneworld, 2009; 2nd ed. 2017).", note: { en: "The standard English survey of the whole history covered by the course." } }
+  - { id: r18, kind: secondary, access: library, cite: "Jonathan A. C. Brown, 'Did the Prophet Say It or Not? The Literal, Historical, and Effective Truth of Hadiths in Early Sunnism', Journal of the American Oriental Society 129 (2009).", note: { en: "On what the scholars meant by calling a report sound. Read for module 4." } }
+  - { id: r19, kind: secondary, access: library, cite: "Scott C. Lucas, Constructive Critics, Hadith Literature, and the Articulation of Sunni Islam: The Legacy of the Generation of Ibn Sa'd, Ibn Ma'in, and Ibn Hanbal (Brill, 2004).", note: { en: "The main study of the third-century critics. Read for module 3." } }
+  - { id: r20, kind: secondary, access: library, cite: "Garrett A. Davidson, Carrying on the Tradition: A Social and Intellectual History of Hadith Transmission across a Thousand Years (Brill, 2020).", note: { en: "On transmission after the collections were fixed. Read for module 9." } }
+  - { id: r21, kind: secondary, access: library, cite: "Asma Sayeed, Women and the Transmission of Religious Knowledge in Islam (Cambridge University Press, 2013).", note: { en: "The main study of women transmitters. Read for module 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Kamaruddin Amin, 'Nasiruddin al-Albani on Muslim's Sahih: A Critical Study of His Method', Islamic Law and Society 11 (2004).", note: { en: "An academic study of one modern assessor's method. Read for module 6." } }
+terms:
+  - { term: takhrij, ar: التخريج, gloss: { en: "Tracing a report to its sources and stating what scholars judged of it." } }
+  - { term: hukm 'ala al-hadith, ar: الحكم على الحديث, gloss: { en: "A scholar's assessment of a report as sound, fair, weak or forged." } }
+  - { term: tashih, ar: التصحيح, gloss: { en: "A scholar's judgment that a report is sound." } }
+  - { term: tahsin, ar: التحسين, gloss: { en: "A scholar's judgment that a report is fair." } }
+  - { term: tad'if, ar: التضعيف, gloss: { en: "A scholar's judgment that a report is weak." } }
+  - { term: sahih, ar: الصحيح, gloss: { en: "Sound: the highest grade of an accepted report." } }
+  - { term: hasan, ar: الحسن, gloss: { en: "Fair: an accepted report below the sound, defined differently by different scholars." } }
+  - { term: da'if, ar: الضعيف, gloss: { en: "Weak: a report lacking a condition of acceptance." } }
+  - { term: mawdu', ar: الموضوع, gloss: { en: "Forged: a report judged to be fabricated." } }
+  - { term: sahih li-ghayrihi, ar: الصحيح لغيره, gloss: { en: "Sound by virtue of supporting routes." } }
+  - { term: hasan li-ghayrihi, ar: الحسن لغيره, gloss: { en: "Fair by virtue of several weak routes that support one another." } }
+  - { term: isnaduhu sahih, ar: إسناده صحيح, gloss: { en: "A judgment on the chain alone, which is narrower than a judgment on the report." } }
+  - { term: la asla lahu, ar: لا أصل له, gloss: { en: "A phrase meaning that no chain is known for a report." } }
+  - { term: mutashaddid, ar: المتشدد, gloss: { en: "A critic described as strict in faulting narrators." } }
+  - { term: mu'tadil, ar: المعتدل, gloss: { en: "A critic described as moderate in his judgments." } }
+  - { term: mutasahil, ar: المتساهل, gloss: { en: "A critic described as lenient in accepting narrators or reports." } }
+  - { term: mutaqaddimun, ar: المتقدمون, gloss: { en: "The earlier scholars, in al-Dhahabi's usage those before the year 300." } }
+  - { term: muta'akhkhirun, ar: المتأخرون, gloss: { en: "The later scholars, after that dividing line." } }
+  - { term: su'alat, ar: السؤالات, gloss: { en: "Collections of a student's questions to a critic about narrators." } }
+  - { term: sahifa, ar: الصحيفة, gloss: { en: "An early written notebook of reports." } }
+  - { term: taqyid al-'ilm, ar: تقييد العلم, gloss: { en: "Fixing knowledge in writing." } }
+  - { term: sama', ar: السماع, gloss: { en: "Audition: hearing a text read before its transmitter." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "A licence to transmit without audition of the whole text." } }
+  - { term: tibaq al-sama', ar: طباق السماع, gloss: { en: "Audition certificates written on a manuscript, naming those present." } }
+  - { term: "'uluww", ar: العلوّ, gloss: { en: "A short chain, with few links to the source." } }
+  - { term: mashyakha, ar: المشيخة, gloss: { en: "A scholar's catalogue of his teachers and what he heard from them." } }
+  - { term: fada'il al-a'mal, ar: فضائل الأعمال, gloss: { en: "Reports on the merits of deeds, over which many scholars were less strict." } }
+  - { term: sukut, ar: السكوت, gloss: { en: "A scholar's silence on a report, whose meaning later scholars debated." } }
+  - { term: tahqiq, ar: التحقيق, gloss: { en: "Critical editing of a text from its manuscripts." } }
+  - { term: reproducibility, gloss: { en: "The property that another reader can repeat each step from the records." } }
+  - { term: protocol, gloss: { en: "The rules fixed in advance for what a study includes and how it records it." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice on real sources, with feedback on each answer. Every module ends with a practice set. From module 8 the dataset for the culminating work grows week by week and is checked against the protocol at each stage. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A reproducible comparison of documented scholarly assessments of one set of reports" }
+    minutes: 540
+    brief: { en: "This is the culminating work of the hadith track. Choose a set of eight to ten reports from the course list, for example the reports of one chapter of a law book whose reports have been traced and assessed in print several times. Fix your protocol first. For each report, record the documented assessments of at least five named scholars drawn from at least three periods, including at least one early critic, one scholar of the Mamluk period and two modern assessors of different orientations. Record every assessment at its source in the fixed form: report, assessor, work, edition, place, the Arabic term exactly as printed, the stated reason, and whether the scholar judges himself or reports another. Present a table of agreement and difference. For each report on which the scholars differ, describe the difference by the reasons they state and assign it to the typology. Write 3,000 to 4,000 words, with a statement of scope and limits and an appendix that lets a reader repeat the work, including the log of your audit. Do not grade any report, do not say which scholar is right, and do not decide by counting. No ruling is drawn from any report." }
+    rubric:
+      - { criterion: "Accuracy of the records", levels: ["Assessments are quoted at second hand or misquoted", "Most are taken from the source; several lack edition or place", "Every assessment is recorded at its source with the exact Arabic term and full reference", "Every record is exact, an audit is logged with its error rate, and differences between editions are noted"] }
+      - { criterion: "Range and balance of assessors", levels: ["Fewer than five assessors or a single period", "Five assessors, with one period or orientation dominant", "Five or more assessors across three periods and differing orientations", "A well-justified selection, with assessors that could not be located listed and the effect of their absence stated"] }
+      - { criterion: "Analysis of the differences", levels: ["Differences are listed without reasons", "Reasons are given loosely or guessed", "Each difference is described by the scholars' stated reasons and assigned to the typology", "The analysis also shows where reasons are unstated, where a difference rests on a variant or an identification, and what cannot be known"] }
+      - { criterion: "Attribution and neutrality", levels: ["Grades reports or declares a scholar right", "Mostly attributed; some evaluative wording or head-counting", "Every judgment has a named owner; wording is neutral; nothing is decided", "Each scholar is represented in terms he would accept, and the statement of scope makes the limits of the work plain"] }
+      - { criterion: "Reproducibility", levels: ["The work cannot be checked", "Sources are listed but the steps cannot be repeated", "Protocol, dataset and references allow the work to be repeated", "A second reader could repeat every step from the appendix alone, and the protocol records each change made during the work"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall and explanation of the stages of the history, the principal scholars and their works; recording at source of the assessments of two unseen reports from supplied pages of four works; and a critical audit of a short sample comparison for accuracy, attribution and neutrality. It is not timed and can be retaken after review, with different material." }
+    blueprint:
+      - { outcome: HSP512.O1, weight: 15, demand: understand }
+      - { outcome: HSP512.O2, weight: 10, demand: remember }
+      - { outcome: HSP512.O3, weight: 20, demand: apply }
+      - { outcome: HSP512.O4, weight: 15, demand: analyze }
+      - { outcome: HSP512.O5, weight: 10, demand: evaluate }
+      - { outcome: HSP512.O6, weight: 10, demand: apply }
+      - { outcome: HSP512.O7, weight: 15, demand: evaluate }
+      - { outcome: HSP512.O8, weight: 5, demand: create }
+labs: [research-graph, source-comparison, manuscript-workspace]
+scope_notes:
+  en: >-
+    This course reports and compares the gradings of the scholars; it does not issue gradings of its own. No report
+    is declared sound, weak or forged in the learner's voice, no scholar is declared right against another, and no
+    difference is settled by counting names. Modern assessors of every orientation are described in terms they
+    would accept and none is ranked. Historical claims about early transmission are presented with the published
+    arguments on each side. No legal ruling is drawn from any report studied, and the work is training in research,
+    not a licence to transmit or to grade.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

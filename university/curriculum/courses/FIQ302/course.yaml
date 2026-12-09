@@ -1,0 +1,278 @@
+id: FIQ302
+kind: core
+title:
+  en: "Fiqh V: family and inheritance studies"
+  ar: "الفقه ٥: دراسات في فقه الأسرة والمواريث"
+short:
+  en: Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.
+  ar: النكاح والفرقة والمواريث مفاهيمَ فقهية، مع حساب دقيق للفرائض في تركات متخيَّلة. دراسة لا فتوى.
+domain: fiqh
+domains: [fiqh]
+year: 3
+semester: 6
+hours: 80
+requires: [FIQ301, USL301]
+concurrent: []
+description:
+  en: >-
+    This course studies two neighbouring fields of the classical law as bodies of concepts, and never as advice.
+    The first five modules cover family law: the marriage contract and what each school requires for it, the
+    impediments, the effects of marriage (dower, maintenance, filiation, fosterage, custody), the ways a marriage
+    ends and the waiting period, and how modern states turned all this into codes, read as dated documents. The
+    remaining modules cover inheritance, the most arithmetical chapter of fiqh. You read lines of the Rahbiyya of
+    al-Rahbi in Arabic and learn the order of rights on an estate, the bequest, the heirs, the six fixed shares,
+    the residuaries and the rules of exclusion. You then learn the arithmetic in exact fractions: the base of a
+    problem, correction to whole numbers, proportional reduction, the return, and the famous named cases, with
+    the schools' differences shown in the numbers. Every example is an invented family in an invented town. Every
+    calculation states the school it assumes and is verified by an independent check. The course gives no ruling,
+    and nothing in it may be used to divide a real estate or to decide a real family matter.
+why:
+  en: >-
+    FIQ302 completes the core sequence in fiqh and is a foundation course of the fiqh and usul track. It uses the
+    contract analysis of FIQ301, the causes of disagreement from USL301 and the exact arithmetic first practised
+    on zakat in FIQ201. Track courses build on it: CSP511 studies how marriage and divorce were practised, against
+    the concepts set out here, and SSP410 treats legacy problems as algebra and refers their law to this course.
+outcomes:
+  - { id: FIQ302.O1, level: understand, text: { en: "Explain the concepts of the classical law of marriage, its dissolution and inheritance, attributing each to its source and school, using clearly fictional examples only." } }
+  - { id: FIQ302.O2, level: remember, text: { en: "State the heirs, the six fixed shares with those who take each and their conditions, the residuaries in order and the rules of exclusion, as the Rahbiyya gives them." } }
+  - { id: FIQ302.O3, level: apply, text: { en: "Compute the division of a fictional estate in exact fractions under a stated school, with base, correction, proportional reduction or return as that school requires, and verify that the parts sum to the whole." } }
+  - { id: FIQ302.O4, level: analyze, text: { en: "Compare the positions of the four schools on a documented difference in family law or inheritance, and identify each side's proof and the cause of the difference." } }
+  - { id: FIQ302.O5, level: understand, text: { en: "Describe how modern states codified family and inheritance law, naming the documents, their dates and the drafters' techniques, without assessing them." } }
+  - { id: FIQ302.O6, level: analyze, text: { en: "Analyse a fictional family scenario by identifying the legal concepts it engages, the facts that are missing and what each school's texts say, without giving a ruling." } }
+  - { id: FIQ302.O7, level: evaluate, text: { en: "Audit a worked inheritance solution for errors, and judge what a calculation of this kind can and cannot establish and why a real estate needs a qualified specialist." } }
+  - { id: FIQ302.O8, level: apply, text: { en: "Read set lines of the Rahbiyya and set chapters of a primer in Arabic and restate each rule with its conditions." } }
+modules:
+  - n: 1
+    title: { en: "Family law as a field of study", ar: "فقه الأسرة ميدانًا للدراسة" }
+    summary: { en: "You begin with the line this course keeps. A student of law learns what the texts and the schools say; a mufti answers a person; a judge decides a case under the law of a country. This course does only the first. You locate the source texts by number, find the chapters in the four primers, and learn to read a fictional scenario by separating its facts from the concepts they engage and listing what is not known." }
+    outcomes: [FIQ302.O1, FIQ302.O6]
+    practice_minutes: 70
+    practice: { en: "Sort twelve sentences into study, fatwa and verdict; locate ten topics in the table of contents of each of the four primers; for three fictional scenarios from the invented town of Wadi al-Tin list the concepts engaged and five facts that are missing." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What this course studies and what it does not", ar: "ما يدرسه هذا المقرر وما لا يدرسه" }, objectives: ["Distinguish the study of law from a fatwa and from a judge's verdict, recalling USL301", "State why every example in this course is plainly fictional", "State where a person with a real family matter should go: a qualified scholar and the competent authorities"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The source texts, by number", ar: "النصوص الأصلية بأرقامها" }, objectives: ["Locate the main passages on marriage and its ending: Qur'an 2:221 to 2:242, 4:1 to 4:35 and 65:1 to 65:7", "Locate the three verses that fix the shares of inheritance: Qur'an 4:11, 4:12 and 4:176", "Name the books of marriage, divorce and shares in the Six Books, with the skills of HAD101"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Where the schools keep it: the chapters of the primers", ar: "مواضعه في المتون: أبواب الكتب" }, objectives: ["Find the chapters of marriage, divorce, maintenance, custody, bequests and shares in each of the four primers", "Read the chapter headings in Arabic and translate them", "Explain why inheritance is often taught as a separate science with its own short texts"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Reading a fictional scenario", ar: "قراءة حالة متخيَّلة" }, objectives: ["Separate the facts of a fictional scenario from the legal concepts they engage", "List the facts that are missing and would be needed before any jurist could answer", "Write a neutral summary that states what each school's primer says and gives no outcome"] }
+  - n: 2
+    title: { en: "The marriage contract", ar: "عقد النكاح" }
+    summary: { en: "Marriage in the manuals is a contract, and FIQ301 taught you how the jurists analyse a contract. You study what each school requires: offer and acceptance, the guardian, the witnesses, the dower and suitability. The best-known difference, whether an adult woman may contract her own marriage, is followed through its proofs with Ibn Rushd as guide, as an exercise in the causes of disagreement and not as a question to settle." }
+    outcomes: [FIQ302.O1, FIQ302.O4, FIQ302.O8]
+    practice_minutes: 70
+    practice: { en: "Tabulate from the four primers what each school requires for a valid contract; map the proofs on the question of the guardian as an argument with two sides; decide for ten fictional contracts which requirement of a named school is at issue." }
+    primary_source: { en: "The chapter of marriage in Matn Abi Shuja' and the opening of the chapter of marriage in al-Quduri's Mukhtasar, in Arabic with a glossary: you list what each requires for a valid contract and mark the points where they differ." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Offer, acceptance and the conditions of the contract", ar: "الإيجاب والقبول وشروط العقد" }, objectives: ["Recall the elements of a contract from FIQ301 and apply them to the marriage contract", "Distinguish pillars from conditions as each school draws the line", "List the conditions of the parties and of the wording as two primers give them"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The guardian and the witnesses", ar: "الولي والشهود" }, objectives: ["State the majority position that a guardian is required and the position of Abu Hanifa that an adult woman of sound mind may contract her own marriage", "Set out the verses, cited by number, and the reports each side relies on, following Ibn Rushd", "Compare the Hanafi, Shafi'i and Hanbali requirement of two witnesses at the contract with the Maliki requirement of publicity"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Dower and suitability", ar: "المهر والكفاءة" }, objectives: ["Define the dower as an effect of the contract and distinguish the named dower from the dower of the like", "Report the minimum each school sets or declines to set", "Define suitability and list the criteria each school counts"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Reading the chapter of marriage in a primer", ar: "قراءة كتاب النكاح في متن" }, objectives: ["Read the chapter of marriage in Matn Abi Shuja' in Arabic with a glossary", "Restate each rule with its conditions in a sentence of your own", "Mark three points where al-Quduri's primer states a different rule"] }
+  - n: 3
+    title: { en: "Impediments and effects of marriage", ar: "موانع النكاح وآثاره" }
+    summary: { en: "This module covers who may not marry whom and what a valid marriage brings about. The impediments are read from the verses, cited by number, and sorted into permanent and temporary. The effects are studied as the manuals state them: maintenance, filiation, fosterage, custody and guardianship. Several differences among the schools are numerical, such as the number of sucklings that creates a bar and the age at which a mother's custody ends, and you tabulate them from each school's own primer." }
+    outcomes: [FIQ302.O1, FIQ302.O4]
+    practice_minutes: 70
+    practice: { en: "Mark the prohibited degrees on five invented family trees; tabulate the four schools on the number of sucklings and on the end of custody, with a reference for each cell; match twelve statements about maintenance to the school that holds them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Permanent and temporary impediments", ar: "موانع النكاح المؤبدة والمؤقتة" }, objectives: ["Sort the impediments of Qur'an 4:22 to 4:24 into those of kinship, of affinity and of fosterage", "Distinguish permanent from temporary impediments with three examples of each", "Draw a fictional family tree and mark who is within the prohibited degrees"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Maintenance", ar: "النفقة" }, objectives: ["State who owes maintenance to whom in the manuals: spouse, children, parents and other relatives", "Report how the schools measure a wife's maintenance, by the husband's means or by the condition of both", "Identify what the manuals count as maintenance: food, clothing and housing"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Filiation and fosterage", ar: "النسب والرضاع" }, objectives: ["Define filiation and state the agreed minimum term of pregnancy with the verses from which it is derived, Qur'an 46:15 and 2:233", "State the maxim that the child belongs to the marriage bed and how the manuals apply it", "Report the positions on the number of sucklings that creates the bar of fosterage: any amount for the Hanafis and Malikis, five for the Shafi'is and Hanbalis"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Custody and guardianship", ar: "الحضانة والولاية" }, objectives: ["Distinguish custody of the child from guardianship of the person and of property", "Report the order of those entitled to custody, beginning with the mother, and the conditions of a custodian", "Tabulate from the four primers when a mother's custody ends and whether the child is given a choice"] }
+  - n: 4
+    title: { en: "The ending of marriage", ar: "الفرقة بين الزوجين" }
+    summary: { en: "The manuals give more pages to the ending of marriage than to its making. You learn the kinds of talaq and their effects, the positions on three pronouncements made at once, the dissolution sought by the wife, separation by a judge and the grounds each school admits, the three oaths treated in the Qur'an, and the waiting period. All of this is studied as doctrine with attribution. A real case goes to a qualified scholar and to a court." }
+    outcomes: [FIQ302.O1, FIQ302.O4, FIQ302.O6]
+    practice_minutes: 70
+    practice: { en: "Classify fifteen fictional pronouncements and separations by kind as a named primer would; tabulate the schools' positions on four differences with a reference for each; for two fictional scenarios list the concepts engaged and the facts a judge would need, without giving an outcome." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Talaq and its kinds", ar: "الطلاق وأقسامه" }, objectives: ["Distinguish revocable from irrevocable talaq, and the lesser from the greater irrevocability", "Distinguish talaq according to the sunna from innovated talaq as the manuals define them", "Distinguish explicit from allusive wording and state why intention matters for the second"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Three pronouncements at once: the positions", ar: "الطلاق الثلاث بلفظ واحد: الأقوال" }, objectives: ["State the position of the four schools that three pronouncements made at once count as three", "State the position of Ibn Taymiyya and Ibn al-Qayyim that they count as one, with the report in Sahih Muslim they cite", "Identify the position adopted by Egyptian Law 25 of 1929 and several later codes, as a fact about documents"] }
+      - { n: 3, kind: lesson, minutes: 80, title: { en: "Khul', separation by a judge, and the three oaths", ar: "الخلع والتفريق القضائي واللعان والإيلاء والظهار" }, objectives: ["Define khul' and report whether each school classes it as a talaq or as an annulment", "List the grounds for separation by a judge in each school, and note that the Maliki school admits harm as a ground", "Define li'an, ila' and zihar with the passages that treat each: Qur'an 24:6 to 24:9, 2:226 to 2:227 and 58:1 to 58:4"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The waiting period", ar: "العدة" }, objectives: ["State the kinds of waiting period with the verses cited by number: Qur'an 2:228, 2:234 and 65:4", "Explain the difference over the word qur' as a case of a word with two meanings, from USL301", "List the consequences of the waiting period for maintenance, housing and remarriage as one primer gives them"] }
+  - n: 5
+    title: { en: "Family law in the modern state", ar: "أحكام الأسرة في الدولة الحديثة" }
+    summary: { en: "From 1917 onward most states with Muslim majorities put family law into statutes. You study the codes as dated documents: what they took from the manuals, how drafters chose among the schools, and what they added by procedure, such as registration and minimum ages. You also note that Muslims in many countries live under civil family law. The module describes; it does not assess any reform, and it names each document so that you can find it." }
+    outcomes: [FIQ302.O4, FIQ302.O5]
+    practice_minutes: 70
+    practice: { en: "Place twelve statutes on a timeline by country and year; classify ten code provisions as restating a school, selecting among schools or adding procedure; write a neutral description of 150 words of one code article and its classical background." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From manuals to codes", ar: "من المتون إلى القوانين" }, objectives: ["Describe the Ottoman Law of Family Rights of 1917 and why it is taken as a starting point", "Define the drafters' techniques: selection among schools, combination, and procedural rules that leave doctrine untouched", "Explain why Hanafi lands drew on Maliki doctrine for separation by a judge"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Codes of the Arab countries", ar: "قوانين الأحوال الشخصية في البلاد العربية" }, objectives: ["Place on a timeline the Egyptian laws of 1920, 1929 and 2000, the Syrian law of 1953, the Tunisian code of 1956 and the Moroccan code of 1957 to 1958 with its reform of 2004", "State one provision of each as its text gives it", "Identify the school or the technique behind each provision named"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "South and Southeast Asia, and Muslim minorities", ar: "جنوب آسيا وجنوب شرقها والأقليات المسلمة" }, objectives: ["Describe the Muslim Personal Law (Shariat) Application Act 1937 and the Dissolution of Muslim Marriages Act 1939 of British India", "Describe the Muslim Family Laws Ordinance 1961 of Pakistan and the Indonesian Marriage Law of 1974", "State that Muslims in many countries live under civil family law, and why this course describes that fact without prescribing"] }
+      - { n: 4, kind: seminar, minutes: 80, title: { en: "Reading a code article beside the manuals", ar: "قراءة مادة قانونية بإزاء المتون" }, objectives: ["Read three code articles in translation beside the corresponding passage of a primer", "Identify for each whether it restates a school, selects among schools or adds procedure", "Summarise in 200 words how two historians describe codification, without taking a side"] }
+  - n: 6
+    title: { en: "From death to distribution", ar: "من الوفاة إلى القسمة" }
+    summary: { en: "Inheritance begins with a death and ends with a division, and several things come between. You learn what the science of the shares covers, the verses that fix the shares, cited by number, and the poem that will be your backbone. You learn the order of rights on an estate, the limits of the bequest, and the causes, conditions and impediments of inheritance, read from the opening of the Rahbiyya in Arabic." }
+    outcomes: [FIQ302.O1, FIQ302.O2, FIQ302.O8]
+    practice_minutes: 70
+    practice: { en: "Order the claims on six fictional estates before any heir is paid; decide in ten fictional cases whether a bequest stands, is reduced to a third or needs the heirs' consent, as a named primer states; recite and explain the set lines of the Rahbiyya." }
+    primary_source: { en: "The opening of the Rahbiyya of al-Rahbi, its lines on the causes and the impediments of inheritance, in Arabic with full vowelling and a glossary: you memorise them and state each rule in prose." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The science of the shares", ar: "علم الفرائض" }, objectives: ["Define the science of the shares and state why the tradition ranks it highly", "Recall the three verses that fix the shares: Qur'an 4:11, 4:12 and 4:176", "Describe the Rahbiyya: its author, its school, its length and what it omits, namely the return and the distant kindred"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Rights attached to the estate", ar: "الحقوق المتعلقة بالتركة" }, objectives: ["List the rights attached to an estate in order: preparation for burial, debts, bequests, then the heirs", "Report the difference over whether debts secured on a particular asset come before the cost of burial", "Explain why a calculation of shares always assumes that these prior rights have been settled"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The bequest", ar: "الوصية" }, objectives: ["Define the bequest and state its limit of one third from the report of Sa'd ibn Abi Waqqas in al-Bukhari and Muslim", "State the rule that there is no bequest to an heir unless the other heirs consent, with its source in the Sunan", "Distinguish a bequest from a gift made in the last illness, recalling gift from FIQ301"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Causes and impediments: the opening of the Rahbiyya", ar: "الأسباب والموانع: فاتحة الرحبية" }, objectives: ["Read in Arabic the lines of the Rahbiyya on the causes and the impediments of inheritance", "State the three causes: marriage, kinship and patronage", "State the three agreed impediments, slavery, homicide and difference of religion, and name one detail the schools dispute"] }
+  - n: 7
+    title: { en: "The heirs and the fixed shares", ar: "الورثة والفروض المقدّرة" }
+    summary: { en: "The Qur'an names six fractions. You learn who can inherit at all, then each fraction with the heirs who take it and the conditions under which they do, reading the Rahbiyya's lines on the shares in Arabic. By the end you can look at an invented family, strike out those who are not heirs, and write the correct fraction beside each sharer with the condition that justifies it." }
+    outcomes: [FIQ302.O2, FIQ302.O3, FIQ302.O8]
+    practice_minutes: 70
+    practice: { en: "Retrieval of who takes each of the six shares and under what condition; fifteen invented families in which to assign the shares with the condition stated; ten false statements about the shares to correct with a reference to the poem." }
+    primary_source: { en: "The chapter of the Rahbiyya on the fixed shares, in Arabic with full vowelling and a glossary: you list for each of the six fractions the heirs who take it and the conditions the poem gives." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Who inherits", ar: "الوارثون من الرجال والوارثات من النساء" }, objectives: ["List the male and the female heirs as the Rahbiyya counts them: ten men and seven women", "Distinguish heirs by fixed share, heirs by residue and heirs by both", "Strike out the non-heirs from five invented family trees"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "The half, the quarter and the eighth", ar: "النصف والربع والثمن" }, objectives: ["State the five who take the half and the conditions of each", "State who takes the quarter and who the eighth: the husband or the wife, according to whether there is a descendant", "Read the Rahbiyya's lines on the half, the quarter and the eighth in Arabic"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Two thirds, the third and the sixth", ar: "الثلثان والثلث والسدس" }, objectives: ["State the four who take two thirds and the two who take the third", "State the seven who take the sixth and the conditions of each", "Explain how a son's daughter takes the sixth beside one daughter to complete two thirds"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: assigning the shares", ar: "ورشة: تعيين الفروض" }, objectives: ["Assign the fixed shares in eight invented families and cite the condition for each", "Explain each assignment by the line of the Rahbiyya that states it", "Identify the families in which the shares fall short of the estate or exceed it, for later modules"] }
+  - n: 8
+    title: { en: "Residuaries and exclusion", ar: "التعصيب والحجب" }
+    summary: { en: "After the sharers come the residuaries, who take what is left and take everything when there are no sharers. You learn the three kinds, the order among them and the rules that decide between two claimants. Then exclusion: who shuts out whom entirely, who only reduces another's share, and the six heirs who are never shut out. A workshop solves invented families that combine sharers and residuaries." }
+    outcomes: [FIQ302.O2, FIQ302.O3]
+    practice_minutes: 70
+    practice: { en: "Rank the residuaries in ten invented families and name the rule that decides; mark in twelve families who is excluded, by whom and in which way; solve eight families with sharers and residuaries and check that each solution sums to one." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The residuary by himself", ar: "العصبة بالنفس" }, objectives: ["Define the residuary by himself and state the report in al-Bukhari and Muslim that grounds the rule: the shares to those entitled, and what remains to the nearest male", "List the classes in order: sons, fathers, brothers, uncles", "Decide between two residuaries by class, then by degree, then by strength of tie"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Residuaries through another and with another", ar: "العصبة بالغير ومع الغير" }, objectives: ["Define the residuary through another: the daughter with the son and the sister with the brother, the male taking twice the female's part", "Define the residuary with another: sisters beside daughters", "Solve four invented families that turn on these two rules"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Exclusion", ar: "الحجب" }, objectives: ["Distinguish total exclusion from reduction of a share", "State the six who are never totally excluded: father, mother, son, daughter, husband and wife", "Apply the main rules: the nearer excludes the more remote, and a person excludes those linked through him, with the exception of uterine siblings beside the mother"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: sharers and residuaries together", ar: "ورشة: أصحاب الفروض والعصبات معًا" }, objectives: ["Solve six invented families that combine sharers and residuaries, such as a wife, a mother and a full brother: 1/4, 1/3 and the remaining 5/12", "State for each relative whether the share is fixed, residual or nil, and why", "Check that the fractions in each solution sum to one"] }
+  - n: 9
+    title: { en: "Arithmetic I: the base and its correction", ar: "الحساب ١: أصل المسألة وتصحيحها" }
+    summary: { en: "Jurists divide an estate in whole parts, not decimals. You learn to find the base of a problem, the smallest number from which every share comes out whole; the four relations between two numbers that the method uses; and the correction of a problem when a share does not divide evenly among those who hold it. Every solution is verified: the parts must sum to the whole. FIQ201 first asked for this exactness with zakat." }
+    outcomes: [FIQ302.O3, FIQ302.O7]
+    practice_minutes: 70
+    practice: { en: "Find the base for fifteen sets of shares; classify twenty pairs of numbers by relation; correct ten invented problems to whole parts and verify each by summing; find the planted error in three worked solutions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The base of the problem", ar: "أصل المسألة" }, objectives: ["State the seven bases: 2, 3, 4, 6, 8, 12 and 24", "Find the base of a problem from the denominators of its shares", "Work the invented case of a wife, a mother and a son: base 24, parts 3, 4 and 17"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Four relations between numbers", ar: "النسب الأربع بين الأعداد" }, objectives: ["Define identity, inclusion, concordance and difference between two numbers, with the Arabic terms", "Classify ten pairs of numbers by relation", "Explain how each relation fixes the multiplier used in correction"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Correction to whole parts", ar: "تصحيح المسائل" }, objectives: ["Correct the case of a wife and three sons from 8 to 24: the wife 3, each son 7", "Correct the case of a husband, six daughters and a paternal uncle from 12 to 36: the husband 9, each daughter 4, the uncle 3", "State the rule for correction when two groups of heirs both fail to divide"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: checking by hand and by tool", ar: "مختبر: التحقق باليد وبالأداة" }, objectives: ["Solve five invented estates by hand in exact fractions", "Verify each by summing the parts and by recomputing from the corrected base", "Compare each result with the inheritance calculator and explain any difference before trusting either"] }
+  - n: 10
+    title: { en: "Arithmetic II: reduction, return and the named cases", ar: "الحساب ٢: العول والرد والمسائل الملقّبة" }
+    summary: { en: "Sometimes the fixed shares add up to more than the estate, and sometimes to less with no residuary to take the rest. The first is met by raising the base so that every share shrinks in proportion; the second by the return, on which the schools differ. You then work the famous named cases, where the same family gives different numbers under different schools. Each solution states the school it follows." }
+    outcomes: [FIQ302.O3, FIQ302.O4, FIQ302.O7]
+    practice_minutes: 70
+    practice: { en: "Ten invented estates that require proportional reduction or the return, each solved under a stated school and verified; the shared case and the Akdariyya recomputed under a second school; three flawed solutions to audit, naming the step that fails." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Proportional reduction", ar: "العول" }, objectives: ["Report the tradition that proportional reduction was first applied in the caliphate of 'Umar ibn al-Khattab, and the dissent attributed to Ibn 'Abbas", "State which bases can be raised and to what: 6 to 7, 8, 9 or 10; 12 to 13, 15 or 17; 24 to 27 only", "Work the invented case of a husband and two full sisters: base 6 raised to 7, giving 3/7 and 4/7"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The return", ar: "الرد" }, objectives: ["State the Hanafi and Hanbali position that the surplus returns to the sharers other than the spouses", "State the classical Maliki and Shafi'i position that it goes to the public treasury, and the later position reported in both schools when the treasury is not properly administered", "Work the invented case of a mother and one daughter under each position: 1/4 and 3/4 with the return; 1/6 and 1/2, with 1/3 to the treasury, without it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The two cases of 'Umar and the shared case", ar: "العمريتان والمشتركة" }, objectives: ["Work the two cases of 'Umar: husband, mother and father as 3, 1 and 2 of 6; wife, mother and father as 1, 1 and 2 of 4", "Report the view attributed to Ibn 'Abbas that the mother takes a full third in both", "Work the shared case of a husband, a mother, two uterine siblings and full brothers under the Shafi'i and Maliki rule and under the Hanafi and Hanbali rule"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: the Akdariyya and the pulpit case", ar: "ورشة: الأكدرية والمنبرية" }, objectives: ["Work the Akdariyya of a husband, a mother, a grandfather and a full sister under the Maliki, Shafi'i and Hanbali rule: 27 parts as 9, 6, 8 and 4", "Work the same family under the position of Abu Hanifa, in which the grandfather excludes the sister: 6 parts as 3, 2 and 1", "Work the pulpit case of a wife, two daughters, a father and a mother: base 24 raised to 27, as 3, 16, 4 and 4"] }
+  - n: 11
+    title: { en: "Special situations in outline", ar: "أحوال خاصة بإجمال" }
+    summary: { en: "Some chapters of inheritance are long and disputed, and this course gives them in outline only, so that you know they exist and where the schools part: the grandfather with siblings, the distant kindred, successive deaths before division, the unborn child and the missing person. A last lesson describes modern inheritance statutes as documents, including the obligatory bequest of Egyptian law. These chapters show why a real estate needs a specialist." }
+    outcomes: [FIQ302.O1, FIQ302.O4, FIQ302.O5]
+    practice_minutes: 70
+    practice: { en: "Attribute twelve statements on the grandfather, the distant kindred and the treasury to the school that holds them; work two simple invented cases of successive deaths in two steps; compare in a table the Egyptian and the Pakistani statutory provisions for orphaned grandchildren." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The grandfather with siblings", ar: "الجد مع الإخوة" }, objectives: ["State the position of Abu Hanifa that the grandfather excludes brothers and sisters as the father does", "State in outline the position of the other three schools, following Zayd ibn Thabit, that he shares with them and takes the best of several options", "Explain why the Akdariyya is an exception inside the second position"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Distant kindred and the treasury", ar: "ذوو الأرحام وبيت المال" }, objectives: ["Define the distant kindred with four examples", "State the Hanafi and Hanbali position that they inherit when there is no residuary and no sharer but a spouse, and the classical Maliki and Shafi'i position that the estate goes to the treasury", "Name the two methods of dividing among them, by nearness and by substitution, without working them"] }
+      - { n: 3, kind: lesson, minutes: 80, title: { en: "Successive deaths, the unborn and the missing", ar: "المناسخات والحمل والمفقود" }, objectives: ["Define successive deaths and work one simple invented case in two steps", "State the rule of caution for an unborn child and for a missing person: the least certain share is paid and the rest is held", "Report the majority position on relatives who die together with no known order, and the Hanbali position"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Inheritance statutes of the modern state", ar: "قوانين المواريث في الدولة الحديثة" }, objectives: ["Describe the Egyptian inheritance law of 1943 and the bequest law of 1946 with its obligatory bequest for orphaned grandchildren", "Describe the different route taken by section 4 of Pakistan's Muslim Family Laws Ordinance 1961", "State that in every country the division of a real estate is governed by its law and its courts"] }
+  - n: 12
+    title: { en: "Verified arithmetic and scope analysis, and review", ar: "الحساب المحقَّق وبيان الحدود والمراجعة" }
+    summary: { en: "The last module prepares the assessment and reviews the course. You learn a routine for verifying any solution: recompute independently, sum the parts, check with the tool, and recompute under a second school where the schools differ. You audit solutions that contain planted errors. You then write a scope analysis: what a calculation assumes, what it cannot know, and why it must never be used for a real estate." }
+    outcomes: [FIQ302.O3, FIQ302.O6, FIQ302.O7]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of the concepts of family law, the heirs, the shares, the residuaries and exclusion; four invented estates to solve and verify under a stated school; one flawed solution to audit; a practice scope analysis of 200 words." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "How to verify a solution", ar: "كيف تُحقَّق المسألة" }, objectives: ["Apply the routine: independent recomputation, sum of the parts, check with the tool", "Recompute under a second school where the schools differ and explain the difference", "Record each check so that another person can repeat it"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Auditing a flawed solution", ar: "تدقيق حل فيه خطأ" }, objectives: ["Find the planted error in six worked solutions", "Classify each error: a wrong heir, a wrong share, a missed exclusion, a wrong base or a failed correction", "Rewrite each solution correctly and verify it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Writing the scope analysis", ar: "كتابة بيان الحدود" }, objectives: ["List what a calculation assumes: settled debts and bequests, proven kinship, no impediment", "List what it cannot know: disputed facts, the law of the country, the school a court applies", "State in plain words why a fictional exercise must never be used to divide a real estate"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Explain six concepts of family law with their school attributions, without notes", "State who takes each of the six shares and under what condition", "Solve and verify two unseen invented estates, one of them under two schools"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Rahbi, Muwaffaq al-Din Muhammad ibn 'Ali (d. 577/1182), Bughyat al-bahith 'an jumal al-mawarith, known as al-Rahbiyya.", note: { en: "The backbone of modules 6 to 10: a Shafi'i teaching poem of about 175 lines on the shares. Set lines are read in Arabic with vowelling." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Sibt al-Maridini (d. 912/1506), Sharh al-Rahbiyya.", note: { en: "The standard short commentary on the poem. Use it when a line is not clear." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Siraj al-Din al-Sajawandi (fl. c. 600/1200), al-Sirajiyya fi al-fara'id. English: Al Sirajiyyah: or, the Mohammedan Law of Inheritance, trans. William Jones (Calcutta, 1792).", note: { en: "The standard Hanafi text on the shares. Consulted so that the Hanafi rules on the return and the grandfather come from a Hanafi source." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Abu Shuja' al-Isfahani (d. after 500/1107), Matn al-Ghaya wa-l-taqrib.", note: { en: "The Shafi'i primer of the fiqh courses. Its chapter of marriage is read in Arabic in module 2." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Quduri (d. 428/1037), al-Mukhtasar.", note: { en: "The Hanafi primer. Its chapters of marriage and divorce supply the Hanafi statement of each rule." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Ibn Abi Zayd al-Qayrawani (d. 386/996), al-Risala.", note: { en: "The Maliki primer. Its chapters on marriage, divorce and the shares supply the Maliki statement of each rule." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Ibn Qudama al-Maqdisi (d. 620/1223), 'Umdat al-fiqh.", note: { en: "The Hanbali primer. Its books of marriage and of the shares supply the Hanbali statement of each rule." } }
+  - { id: r8, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid, the books of marriage, divorce and the shares. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, vol. 2 (Reading: Garnet, 1996).", note: { en: "Sets out each disagreement with its cause. The guide for the comparisons of modules 2 to 4 and 10." } }
+  - { id: r9, kind: reference, access: public-domain, cite: "Ibn Qudama al-Maqdisi (d. 620/1223), al-Mughni.", note: { en: "A large comparative work. Use it to check how a position and its proof are reported across the schools." } }
+  - { id: r10, kind: reference, access: library, cite: "al-Mawsu'a al-fiqhiyya, 45 vols (Kuwait: Ministry of Awqaf and Islamic Affairs).", note: { en: "An encyclopaedia of fiqh arranged by term, giving the four schools' positions with references. Look up any term of the course here." } }
+  - { id: r11, kind: reference, access: library, cite: "Wahba al-Zuhayli (d. 1436/2015), al-Fiqh al-islami wa-adillatuhu (Damascus: Dar al-Fikr).", note: { en: "A modern comparative manual with the proofs of each school and notes on the modern codes. A second explanation for every module." } }
+  - { id: r12, kind: secondary, access: library, cite: "Muhammad Abu Zahra (d. 1394/1974), al-Ahwal al-shakhsiyya.", note: { en: "A twentieth-century Egyptian jurist's textbook of family law, comparing the schools and the Egyptian statutes. Further reading for modules 2 to 5." } }
+  - { id: r13, kind: secondary, access: library, cite: "Muhammad 'Ali al-Sabuni, al-Mawarith fi al-shari'a al-islamiyya fi daw' al-kitab wa-l-sunna.", note: { en: "A widely used modern textbook of the shares with worked tables. A second explanation for modules 6 to 11." } }
+  - { id: r14, kind: secondary, access: library, cite: "N. J. Coulson, Succession in the Muslim Family (Cambridge University Press, 1971).", note: { en: "The standard English account of the classical law of inheritance and its modern statutes, with worked examples. Read beside modules 6 to 11." } }
+  - { id: r15, kind: secondary, access: library, cite: "David S. Powers, Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance (University of California Press, 1986).", note: { en: "A debated historical thesis about how the law of inheritance took shape. Read as one scholar's argument, with its critics in mind." } }
+  - { id: r16, kind: secondary, access: library, cite: "Judith E. Tucker, Women, Family, and Gender in Islamic Law (Cambridge University Press, 2008).", note: { en: "A survey of the doctrine of marriage, divorce and property and of its practice and reform. Further reading for modules 2 to 5." } }
+  - { id: r17, kind: secondary, access: library, cite: "Kecia Ali, Marriage and Slavery in Early Islam (Harvard University Press, 2010).", note: { en: "A study of how the early jurists reasoned about the marriage contract. Read as a critical academic analysis for module 2." } }
+  - { id: r18, kind: secondary, access: library, cite: "John L. Esposito with Natana J. DeLong-Bas, Women in Muslim Family Law, 2nd ed. (Syracuse University Press, 2001).", note: { en: "A compact account of classical family law and of the reforms in Egypt and Pakistan. Read for module 5." } }
+  - { id: r19, kind: secondary, access: library, cite: "Lynn Welchman, Women and Muslim Family Laws in Arab States: A Comparative Overview of Textual Development and Advocacy (Amsterdam University Press, 2007).", note: { en: "Compares the texts of the Arab codes topic by topic. The reference for the documents of module 5." } }
+  - { id: r20, kind: secondary, access: library, cite: "Norman Anderson, Law Reform in the Muslim World (London: Athlone Press, 1976).", note: { en: "Describes the techniques of codification by a scholar who watched it happen. Read for modules 5 and 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "Wael B. Hallaq, Shari'a: Theory, Practice, Transformations (Cambridge University Press, 2009).", note: { en: "Its chapters on family law and on the modern state give a second, critical account of codification. Read for the seminar of module 5." } }
+terms:
+  - { term: nikah, ar: النكاح, gloss: { en: "Marriage; in the manuals, the marriage contract." } }
+  - { term: wali, ar: الولي, gloss: { en: "The guardian who, in the majority position, concludes a woman's marriage contract." } }
+  - { term: mahr, ar: المهر, gloss: { en: "The dower owed by the husband to the wife as an effect of the contract." } }
+  - { term: mahr al-mithl, ar: مهر المثل, gloss: { en: "The dower of the like: what a woman of similar standing would receive." } }
+  - { term: "kafa'a", ar: الكفاءة, gloss: { en: "Suitability of the husband, by criteria on which the schools differ." } }
+  - { term: mahram, ar: المَحرَم, gloss: { en: "A person one may never marry, by kinship, affinity or fosterage." } }
+  - { term: "rada'", ar: الرضاع, gloss: { en: "Fosterage: suckling that creates a bar to marriage." } }
+  - { term: nasab, ar: النسب, gloss: { en: "Filiation: the legal tie of a child to its parents." } }
+  - { term: nafaqa, ar: النفقة, gloss: { en: "Maintenance owed to a spouse or relative." } }
+  - { term: hadana, ar: الحضانة, gloss: { en: "Custody: the care and upbringing of a young child." } }
+  - { term: wilaya, ar: الولاية, gloss: { en: "Guardianship over a person or over property." } }
+  - { term: talaq, ar: الطلاق, gloss: { en: "Dissolution of marriage by the husband's pronouncement." } }
+  - { term: "raj'i", ar: الطلاق الرجعي, gloss: { en: "Revocable talaq: the husband may take his wife back during the waiting period." } }
+  - { term: "ba'in", ar: الطلاق البائن, gloss: { en: "Irrevocable talaq, of a lesser or a greater kind." } }
+  - { term: "khul'", ar: الخلع, gloss: { en: "Dissolution at the wife's request in return for compensation." } }
+  - { term: faskh, ar: الفسخ, gloss: { en: "Annulment of the contract, by a judge or by operation of law." } }
+  - { term: "'idda", ar: العدة, gloss: { en: "The waiting period a woman observes after divorce or the husband's death." } }
+  - { term: "li'an", ar: اللعان, gloss: { en: "Mutual oaths between spouses when the husband alleges adultery without witnesses." } }
+  - { term: takhayyur, ar: التخيّر, gloss: { en: "Selection among the views of the schools by modern legislators." } }
+  - { term: "fara'id", ar: الفرائض, gloss: { en: "The fixed shares; the science of dividing estates." } }
+  - { term: tarika, ar: التركة, gloss: { en: "The estate: what a person leaves at death." } }
+  - { term: wasiyya, ar: الوصية, gloss: { en: "A bequest, limited to one third of the estate." } }
+  - { term: warith, ar: الوارث, gloss: { en: "An heir entitled to a part of the estate." } }
+  - { term: fard, ar: الفرض, gloss: { en: "A fixed share named in the texts: one of six fractions." } }
+  - { term: ashab al-furud, ar: أصحاب الفروض, gloss: { en: "The sharers: heirs who take a fixed share." } }
+  - { term: "'asaba", ar: العصبة, gloss: { en: "Residuaries: heirs who take what remains after the sharers." } }
+  - { term: hajb, ar: الحجب, gloss: { en: "Exclusion of one heir by another, wholly or in part." } }
+  - { term: "asl al-mas'ala", ar: أصل المسألة, gloss: { en: "The base of the problem: the smallest number from which the shares come out whole." } }
+  - { term: tashih, ar: التصحيح, gloss: { en: "Correction: enlarging the base so that every heir receives whole parts." } }
+  - { term: "'awl", ar: العول, gloss: { en: "Proportional reduction: raising the base when the shares exceed the estate." } }
+  - { term: radd, ar: الرد, gloss: { en: "The return of a surplus to the sharers, on which the schools differ." } }
+  - { term: tamathul, ar: التماثل, gloss: { en: "Identity: the relation between two equal numbers." } }
+  - { term: tadakhul, ar: التداخل, gloss: { en: "Inclusion: the smaller number divides the larger." } }
+  - { term: tawafuq, ar: التوافق, gloss: { en: "Concordance: two numbers share a common factor greater than one." } }
+  - { term: tabayun, ar: التباين, gloss: { en: "Difference: two numbers share no common factor but one." } }
+  - { term: dhawu al-arham, ar: ذوو الأرحام, gloss: { en: "Distant kindred: relatives who are neither sharers nor residuaries." } }
+  - { term: munasakhat, ar: المناسخات, gloss: { en: "Successive deaths: an heir dies before the estate is divided." } }
+  - { term: bayt al-mal, ar: بيت المال, gloss: { en: "The public treasury, which receives an estate with no heir." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms, shares or conditions and closes with fictional families to classify or solve, with feedback that names the primer or the line of the Rahbiyya behind each answer. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated with different invented families." }
+  authentic:
+    title: { en: "Verified arithmetic and scope analysis on three invented estates. Not a ruling." }
+    minutes: 300
+    brief: { en: "Three invented estates from the invented town of Wadi al-Tin are set. Estate A: Salim leaves a wife, a mother, one son and two daughters. Estate B: Layla leaves a husband, a mother and two full sisters. Estate C: Bashir leaves a wife, a mother and one daughter, and no residuary. For each estate, state the school you assume; list the heirs with the share of each and the condition that justifies it; find the base; apply correction, proportional reduction or the return where your school requires it; and give every heir's part as an exact fraction and as a count of whole parts. Verify each result three ways: the parts sum to the whole, an independent recomputation, and the inheritance calculator. Recompute Estate C under a second school and explain the difference. Then write a scope analysis of 500 words: what your calculations assume about debts, bequests and facts; what they cannot know; where the schools and the laws of states differ; and why they must never be used to divide a real estate. Give no ruling and no advice." }
+    rubric:
+      - { criterion: "Heirs, shares and conditions", levels: ["Heirs or shares are misidentified", "Shares are mostly right; conditions are missing or wrong", "Every heir has the right share with its condition", "As before, with each share tied to a line of the Rahbiyya or to a primer of the stated school"] }
+      - { criterion: "Exact arithmetic", levels: ["Decimals or rounded figures; results do not sum to the whole", "Fractions are used, with errors in the base or the correction", "Exact fractions and whole parts, correct in all three estates", "Correct throughout, with each step shown so that another person can follow it"] }
+      - { criterion: "Verification", levels: ["No check is shown", "A sum check only", "Sum check, independent recomputation and tool check for each estate", "As before, with any mismatch between hand and tool explained and resolved"] }
+      - { criterion: "School attribution and comparison", levels: ["No school is stated", "A school is stated but its rule is misreported", "The school is stated and Estate C is correctly recomputed under a second school", "As before, with the reasoning of each school reported from a named source and no ranking"] }
+      - { criterion: "Scope and restraint", levels: ["The work reads as advice or refers to a real case", "Limits are mentioned in passing", "A clear scope analysis: assumptions, unknowns, differences of school and of state law", "As before, and explicit that a real estate requires a qualified specialist and the competent court"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: concepts of family law to explain with attribution, using supplied fictional scenarios; heirs, shares, residuaries and exclusion as the Rahbiyya gives them, with a set line to read in Arabic; and four invented estates to solve in exact fractions under a stated school and verify, one of them with a flawed solution to audit and one to recompute under a second school. It is not timed and can be retaken with different families." }
+    blueprint:
+      - { outcome: FIQ302.O1, weight: 15, demand: understand }
+      - { outcome: FIQ302.O2, weight: 15, demand: remember }
+      - { outcome: FIQ302.O3, weight: 25, demand: apply }
+      - { outcome: FIQ302.O4, weight: 15, demand: analyze }
+      - { outcome: FIQ302.O5, weight: 5, demand: understand }
+      - { outcome: FIQ302.O6, weight: 10, demand: analyze }
+      - { outcome: FIQ302.O7, weight: 10, demand: evaluate }
+      - { outcome: FIQ302.O8, weight: 5, demand: apply }
+labs: [inheritance-calculator, fiqh-comparison]
+scope_notes:
+  en: >-
+    This course gives no ruling, no legal advice and no counselling. Every family, contract and estate in it is
+    plainly fictional, and no calculation from it may be used to divide a real estate: that needs a qualified
+    specialist, the facts of the case and the law and courts of the country concerned. The course ranks neither
+    the schools nor the modern codes, and it describes reforms without assessing them. It does not work the long
+    chapters of the grandfather with siblings, the distant kindred or successive deaths beyond an outline. Family
+    life as people lived it belongs to CSP511. A learner facing a real family matter should go to a qualified
+    scholar and the competent authorities, and anyone at risk of harm should seek help at once.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]
