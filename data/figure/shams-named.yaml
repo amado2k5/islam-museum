@@ -1,0 +1,64 @@
+id: figure/shams-named
+class: figure
+label:
+  ar: «الشمس» في المصحف
+  en: The word “al-shams (the sun)” in the mushaf
+  ur: مصحف میں «شمس»
+  fr: Le mot « al-shams (le soleil) » dans le mushaf
+  es: La palabra «al-shams (el sol)» en el mushaf
+  tr: Mushafta “şems (güneş)”
+  id: Kata “al-syams (matahari)” dalam mushaf
+summary:
+  ar: ثلاثون مرة ترد كلمة «الشمس» في المصحف مفردة ومتصلة بأدوات الوصل — ومفردها عشرون — تعدادًا على النص المجمد من تنزيل.
+  en: Thirty times the word “al-shams” (the sun) occurs in the mushaf, standalone and with attached particles — the standalone form twenty — enumerated over the frozen Tanzil text.
+  ur: «شمس» کا لفظ مصحف میں تیس بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ — تنہا صورت بیس — تنزیل کے منجمد متن پر شمار۔
+  fr: Trente fois le mot « al-shams » (le soleil) apparaît dans le mushaf, seul et avec particules attachées — la forme isolée vingt — dénombrement sur le texte gelé.
+  es: Treinta veces aparece la palabra «al-shams» (el sol) en el mushaf, sola y con partículas unidas — la forma aislada veinte — enumeración sobre el texto congelado.
+  tr: “Şems” kelimesi mushafta otuz kez geçer, yalın ve bağlı edatlarıyla — yalın biçim yirmi — dondurulmuş metin üzerinde sayım.
+  id: Tiga puluh kali kata “al-syams” (matahari) muncul dalam mushaf, berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya dua puluh — bilangan atas teks beku.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الشمس
+    en: the occurrences of the word al-shams
+    ur: لفظ شمس کے مواقع
+    fr: les occurrences du mot al-shams
+    es: las apariciones de la palabra al-shams
+    tr: şems kelimesinin geçtiği yerler
+    id: kemunculan kata al-syams
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 30
+variants:
+- value: 20
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

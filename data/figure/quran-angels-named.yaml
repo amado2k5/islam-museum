@@ -1,0 +1,75 @@
+id: figure/quran-angels-named
+class: figure
+label:
+  ar: الملائكة المسمّون في القرآن
+  en: The angels named in the Qur'an
+  ur: قرآن میں نام لیے گئے فرشتے
+  fr: Les anges nommés dans le Coran
+  es: Los ángeles nombrados en el Corán
+  tr: Kur'an'da adı geçen melekler
+  id: Malaikat yang dinamai dalam Al-Qur'an
+summary:
+  ar: 'ملكان يذكرهما القرآن باسميهما صراحة: جبريل ثلاث مرات وميكال مرة — تعدادًا على مدونة المصحف نفسه. ومن وسّع العدد إلى هاروت وماروت
+    ومالك خازن النار بلغ خمسة، أما إسرافيل وملك الموت فلا يُسمّيان في القرآن أصلًا.'
+  en: 'Two angels the Qur''an calls explicitly by name: Gabriel three times and Michael once — an enumeration over the mushaf text itself.
+    Counting also Harut, Marut and Malik the keeper of the Fire brings the number to five; Israfil and the Angel of Death are never
+    named in the Qur''an at all.'
+  ur: 'قرآن دو فرشتوں کا صراحتہ نام لیتا ہے: جبریل تین بار اور میکال ایک بار — خود مصحف کے متن پر کی گئی شمار۔ ہاروت، ماروت اور مالک
+    خازن نار کو بھی ملا لیں تو عدد پانچ ہو جاتا ہے؛ اسرافیل اور ملک الموت کا نام قرآن میں کہیں نہیں۔'
+  fr: 'Deux anges que le Coran appelle explicitement par leur nom : Gabriel trois fois et Michel une fois — un dénombrement sur le texte
+    du mushaf lui-même. En y ajoutant Harut, Marut et Malik le gardien du Feu, le compte monte à cinq ; Israfil et l''Ange de la mort
+    ne sont jamais nommés dans le Coran.'
+  es: 'Dos ángeles son llamados explícitamente por su nombre en el Corán: Gabriel tres veces y Miguel una — una enumeración sobre el
+    texto del propio mushaf. Añadiendo a Harut, Marut y Malik el guardián del Fuego, la cifra sube a cinco; Israfil y el Ángel de la
+    Muerte nunca son nombrados en el Corán.'
+  tr: 'Kur''an iki meleği açıkça adıyla anar: Cebrail üç kez, Mikail bir kez — mushaf metni üzerinden yapılan bir dökümdür. Harut, Marut
+    ve ateşin bekçisi Malik de eklendiğinde sayı beşe çıkar; İsrafil ve Azrail ise Kur''an''da hiç adıyla anılmaz.'
+  id: 'Dua malaikat disebut Al-Qur''an dengan namanya secara jelas: Jibril tiga kali dan Mikail sekali — enumerasi atas teks mushaf
+    itu sendiri. Dengan turut mengira Harut, Marut dan Malik penjaga api neraka, bilangannya menjadi lima; Israfil dan Malaikatulmaut
+    tidak pernah dinamai dalam Al-Qur''an sama sekali.'
+unit:
+  ar: ملكًا
+  en: angels
+  ur: فرشتے
+  fr: anges
+  es: ángeles
+  tr: melek
+  id: malaikat
+nature: enumeration
+counted:
+  label:
+    ar: الملائكة المذكورون بأسمائهم في المصحف
+    en: the angels mentioned by name in the mushaf
+    ur: مصحف میں نام سے مذکور فرشتے
+    fr: les anges mentionnés par leur nom dans le mushaf
+    es: los ángeles mencionados por su nombre en el mushaf
+    tr: mushafta adıyla anılan melekler
+    id: malaikat yang disebut namanya dalam mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch5-2026-12-08
+  source: numbers lane batch 5 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 2
+variants:
+- value: 5
+  note:
+    ar: بإضافة هاروت وماروت ومالك خازن النار
+    en: adding Harut, Marut and Malik the keeper of the Fire
+    ur: ہاروت، ماروت اور مالک خازن نار کو ملا کر
+    fr: en ajoutant Harut, Marut et Malik le gardien du Feu
+    es: añadiendo a Harut, Marut y Malik el guardián del Fuego
+    tr: Harut, Marut ve ateşin bekçisi Malik eklendiğinde
+    id: dengan menambah Harut, Marut dan Malik penjaga api
+  sources: *id001

@@ -1,0 +1,58 @@
+id: figure/quran-maryam-named
+class: figure
+label:
+  ar: ذكر اسم مريم في القرآن
+  en: The name of Mary in the Qur'an
+  ur: قرآن میں مریم کا نام
+  fr: Le nom de Marie dans le Coran
+  es: El nombre de María en el Corán
+  tr: Kur'an'da Meryem'in adı
+  id: Nama Maryam dalam Al-Qur'an
+summary:
+  ar: ورد اسم مريم في المصحف أربعًا وثلاثين مرة، وهي المرأة الوحيدة التي سماها القرآن باسمها — تعدادًا على مدونة المصحف نفسه.
+  en: The name of Mary occurs in the mushaf thirty-four times; she is the only woman the Qur'an calls by her personal name — an enumeration
+    over the mushaf text itself.
+  ur: مریم کا نام مصحف میں چونتیس بار آیا ہے اور وہ واحد خاتون ہیں جنہیں قرآن نے نام لے کر یاد کیا — خود مصحف کے متن پر کی گئی شمار۔
+  fr: Le nom de Marie apparaît trente-quatre fois dans le mushaf ; elle est la seule femme que le Coran appelle par son nom propre —
+    un dénombrement sur le texte du mushaf lui-même.
+  es: El nombre de María aparece treinta y cuatro veces en el mushaf; es la única mujer a la que el Corán llama por su nombre propio
+    — una enumeración sobre el texto del propio mushaf.
+  tr: Meryem'in adı mushafta otuz dört kez geçer; Kur'an'ın kendi adıyla andığı tek kadındır — mushaf metni üzerinden yapılan bir dökümdür.
+  id: Nama Maryam disebut dalam mushaf tiga puluh empat kali; ia satu-satunya perempuan yang disebut Al-Qur'an dengan nama pribadinya
+    — enumerasi atas teks mushaf itu sendiri.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد الاسم في المصحف
+    en: the occurrences of the name in the mushaf
+    ur: مصحف میں نام کے مقامات
+    fr: les occurrences du nom dans le mushaf
+    es: las apariciones del nombre en el mushaf
+    tr: mushaftaki ad geçme yerleri
+    id: kemunculan nama dalam mushaf
+  about:
+  - concept/mushaf
+  - person/maryam
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 34

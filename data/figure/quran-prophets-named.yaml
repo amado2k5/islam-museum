@@ -1,0 +1,61 @@
+id: figure/quran-prophets-named
+class: figure
+label:
+  ar: الأنبياء المذكورون بأسمائهم في القرآن
+  en: The prophets named in the Qur'an
+  ur: قرآن میں نام سے مذکور انبیاء
+  fr: Les prophètes nommés dans le Coran
+  es: Los profetas nombrados en el Corán
+  tr: Kur'an'da adı geçen peygamberler
+  id: Para nabi yang disebut namanya dalam Al-Qur'an
+summary:
+  ar: خمسة وعشرون نبيًا وردت أسماؤهم في القرآن، من آدم إلى محمد عليهم السلام — تعداد على مدوَّنة المصحف نفسه، من غير من قيل في نبوته
+    خلاف كالخضر ولقمان.
+  en: Twenty-five prophets are named in the Qur'an, from Adam to Muhammad, peace upon them — an enumeration over the mushaf itself,
+    not counting those whose prophethood is debated, like al-Khidr and Luqman.
+  ur: پچیس انبیاء کے نام قرآن میں آئے ہیں، آدم سے محمد ⁦(علیہم السلام)⁩ تک — خود مصحف پر کی گئی شمار، جن کی نبوت میں اختلاف ہے جیسے
+    خضر اور لقمان ان میں نہیں۔
+  fr: Vingt-cinq prophètes sont nommés dans le Coran, d'Adam à Muhammad, paix sur eux — un dénombrement sur le mushaf lui-même, sans
+    ceux dont la prophétie est débattue, comme al-Khidr et Luqman.
+  es: Veinticinco profetas son nombrados en el Corán, de Adán a Muhammad, paz sobre ellos — una enumeración sobre el propio mushaf,
+    sin contar aquellos cuya profecía se debate, como al-Jidr y Luqman.
+  tr: Kur'an'da Âdem'den Muhammed'e (hepsine selam olsun) yirmi beş peygamberin adı geçer — mushafın kendisi üzerinden yapılan bir dökümdür;
+    Hızır ve Lokman gibi peygamberliği tartışılanlar dahil değildir.
+  id: Dua puluh lima nabi disebut namanya dalam Al-Qur'an, dari Adam hingga Muhammad, semoga salam atas mereka — enumerasi atas mushaf
+    itu sendiri, tidak termasuk yang kenabiannya diperdebatkan seperti Khidir dan Lukman.
+unit:
+  ar: نبيًا
+  en: prophets
+  ur: انبیاء
+  fr: prophètes
+  es: profetas
+  tr: peygamber
+  id: nabi
+nature: enumeration
+counted:
+  label:
+    ar: الأنبياء المسمّون في المصحف
+    en: the prophets named in the mushaf
+    ur: مصحف میں نام درج انبیاء
+    fr: les prophètes nommés dans le mushaf
+    es: los profetas nombrados en el mushaf
+    tr: mushafta adı geçen peygamberler
+    id: nabi-nabi yang dinamai dalam mushaf
+  about:
+  - concept/mushaf
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 25

@@ -1,0 +1,53 @@
+id: figure/quran-yathrib-named
+class: figure
+label:
+  ar: ذكر اسم «يثرب» في المصحف
+  en: The name “Yathrib” in the mushaf
+  ur: مصحف میں نام «یسرب»
+  fr: Le nom « Yathrib » dans le mushaf
+  es: El nombre «Yathrib» en el mushaf
+  tr: Mushafta “Yesrib” adı
+  id: Nama “Yatsrib” dalam mushaf
+summary:
+  ar: 'مرة واحدة في المصحف كله يرد اسم «يثرب»، الاسم الذي كان للمدينة قبل أن تسمى مدينة الرسول — في الأحزاب: «وإذ قالت طائفة منهم يا أهل يثرب لا مقام لكم فارجعوا» — تعدادًا على النص المجمّد من تنزيل.'
+  en: 'Once in the whole mushaf the name “Yathrib” occurs — the name the city bore before it was called the City of the Messenger — in al-Ahzab: “And when a faction of them said: O people of Yathrib! There is no stand for you, so turn back” — an enumeration over the frozen Tanzil text.'
+  ur: 'پورے مصحف میں صرف ایک بار نام «یسرب» آیا ہے — وہ نام جو شہر کا تھا اس سے پہلے کہ اسے رسول کا شہر کہا گیا — سورہ احزاب میں: «اور جب ان میں سے ایک گروہ نے کہا: اے یسرب والو! تمہارے لیے ٹھہرنے کی جگہ نہیں، پس لوٹ جاؤ» — تنزیل کے منجمد متن پر شمار۔'
+  fr: 'Une seule fois dans tout le mushaf le nom « Yathrib » apparaît — le nom que portait la ville avant d''être appelée la Ville du Messager — dans al-Ahzab : « Et quand une faction d''entre eux dit : Ô gens de Yathrib ! Il n''y a pas de position pour vous, alors retournez » — un dénombrement sur le texte Tanzil gelé.'
+  es: 'Una sola vez en todo el mushaf aparece el nombre «Yathrib» — el nombre que llevaba la ciudad antes de llamarse la Ciudad del Mensajero — en al-Ahzab: «Y cuando una facción de ellos dijo: ¡Oh gente de Yathrib! No hay lugar para vosotros, volved» — una enumeración sobre el texto Tanzil congelado.'
+  tr: 'Bütün mushafta “Yesrib” adı yalnız bir kez geçer — Rasul''ün Şehri denilmeden önce şehrin taşıdığı ad — Ahzâb''da: “Onlardan bir topluluk demişti ki: Ey Yesrib halkı! Sizin için duracak yer yok, dönün” — dondurulmuş Tanzil metni üzerinde döküm.'
+  id: 'Hanya sekali dalam seluruh mushaf nama “Yatsrib” muncul — nama yang dipakai kota itu sebelum dipanggil Kota Rasul — dalam al-Ahzab: “Dan ketika satu golongan daripada mereka berkata: Wahai penduduk Yatsrib! Tidak ada kedudukan bagi kamu, maka kembalilah” — enumerasi atas teks Tanzil beku.'
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: exact
+counted:
+  label:
+    ar: موارد اسم يثرب
+    en: the occurrences of the name Yathrib
+    ur: نام یسرب کے مواقع
+    fr: les occurrences du nom Yathrib
+    es: las apariciones del nombre Yathrib
+    tr: Yesrib adının geçtiği yerler
+    id: kemunculan nama Yatsrib
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 1

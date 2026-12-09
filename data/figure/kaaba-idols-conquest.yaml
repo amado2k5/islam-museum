@@ -1,0 +1,68 @@
+id: figure/kaaba-idols-conquest
+class: figure
+label:
+  ar: الأصنام حول الكعبة يوم الفتح
+  en: The idols around the Kaaba at the conquest
+  ur: فتح کے دن کعبہ کے گرد بت
+  fr: Les idoles autour de la Kaaba à la conquête
+  es: Los ídolos alrededor de la Kaaba en la conquista
+  tr: Fetih günü Kâbe'nin etrafındaki putlar
+  id: Berhala di sekitar Ka'bah saat penaklukan
+summary:
+  ar: روى ابن إسحاق أن حول الكعبة يوم فتح مكة ⁦(8هـ)⁩ ثلاثمائة وستين صنمًا، فجعل النبي يطعنها بقوسه وهي تخر لوجهها — العدد كما نصت
+    عليه السيرة.
+  en: Ibn Ishaq reports that around the Kaaba on the day of the conquest of Mecca (8 AH) stood three hundred and sixty idols, and the
+    Prophet struck them with his bow as they fell on their faces — the number as the sira states it.
+  ur: ابن اسحاق کی روایت کے مطابق فتح مکہ ⁦(8ھ)⁩ کے دن کعبہ کے گرد تین سو ساٹھبت تھے، اور نبی  اپنے دھنش سے انہیں ہیٹھتے تھے اور
+    وہ منہ کے بل گرتے تھے — عدد جیسا کہ سیرت میں ہے۔
+  fr: Ibn Ishaq rapporte qu'autour de la Kaaba, le jour de la conquête de La Mecque (8 H), se dressaient trois cent soixante idoles,
+    et que le Prophète les frappait de son arc tandis qu'elles tombaient sur leur face — le nombre tel que la sira l'énonce.
+  es: Ibn Ishaq relata que alrededor de la Kaaba, el día de la conquista de La Meca (8 H), había trescientos sesenta ídolos, y que el
+    Profeta los golpeaba con su arco mientras caían de bruces — el número tal como la sira lo enuncia.
+  tr: İbn İshak'a göre Mekke'nin fethi günü (hicri 8) Kâbe'nin çevresinde üç yüz altmış put vardı ve Peygamber (s.a.v.) onlara yayıyla
+    vururken yüzüstü düşüyorlardı — siyerin belirttiği sayı budur.
+  id: Ibn Ishaq meriwayatkan bahwa di sekitar Ka'bah pada hari penaklukan Mekah (8 H) terdapat tiga ratus enam puluh berhala, dan Nabi
+    memukulnya dengan busurnya sementara berhala-berhala itu jatuh tersungkur — jumlah sebagaimana dinyatakan sirah.
+unit:
+  ar: صنمًا
+  en: idols
+  ur: بت
+  fr: idoles
+  es: ídolos
+  tr: put
+  id: berhala
+nature: exact
+counted:
+  label:
+    ar: الأصنام المنصوبة حول الكعبة
+    en: the idols set up around the Kaaba
+    ur: کعبہ کے گرد نصب بت
+    fr: les idoles dressées autour de la Kaaba
+    es: los ídolos erigidos alrededor de la Kaaba
+    tr: Kâbe'nin çevresine dikilmiş putlar
+    id: berhala yang didirikan di sekitar Ka'bah
+  about:
+  - building/kaaba
+scope:
+  date:
+    edtf: '0630'
+    hijri: '0008'
+    precision: year
+  places:
+  - building/kaaba
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/ibn-ishaq-guillaume
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 360

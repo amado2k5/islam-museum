@@ -1,0 +1,82 @@
+id: figure/allah-named-quran
+class: figure
+label:
+  ar: اسم الله في المصحف
+  en: The name Allah in the mushaf
+  ur: مصحف میں اللہ کا نام
+  fr: Le nom Allah dans le mushaf
+  es: El nombre Allah en el mushaf
+  tr: Mushafta Allah adı
+  id: Nama Allah dalam mushaf
+summary:
+  ar: 'ألفان وسبعمئة وأربع مرات يذكر فيها المصحف اسم الله — تعداد المتحف على النص المجمّد من تنزيل ⁦الإملائي⁩ باحتساب الاسم مفردًا ومتصلًا
+    بأدواته: فالله وبالله ولله وتالله وآلله وأبالله ونداء «اللهم». ومن عدّ الاسم مفردًا وحده بلغ ٢٬١٥٣ — ويشتهر في الناس عدد ٢٬٦٩٩ لا
+    تثبت له منهجية، فلا يعتمد عليه.'
+  en: 'Two thousand seven hundred and four times the mushaf mentions the name Allah — the museum''s enumeration over the frozen Tanzil
+    text (imla''i), counting the name standalone and attached to its particles: fa-, bi-, li-, the oath ta-, the interrogative forms,
+    and the vocative Allahumma. Counting the standalone form alone yields 2,153 — while the number 2,699 popular among people has no
+    reproducible methodology and cannot be relied upon.'
+  ur: 'دو ہزار سات سو چار بار مصحف اللہ کا نام لیتا ہے — تنزیل کے منجمد متن ⁦(املائی)⁩ پر عجائب گھر کی شمار، نام کو تنہا اور اس کے حروف
+    کے ساتھ ملحق دونوں گنا گیا: ف، ب، ل، قسم کی ت، استفہامی صورتیں اور نداء اللہم۔ صرف تنہا صورت گننے پر 2,153 بنتا ہے — اور لوگوں میں
+    مشہور عدد 2,699 کی کوئی قابلِ اعتبار منہج نہیں۔'
+  fr: 'Deux mille sept cent quatre fois le mushaf mentionne le nom Allah — le dénombrement du musée sur le texte Tanzil gelé (imla''iyya),
+    comptant le nom seul et joint à ses particules : fa-, bi-, li-, le ta- du serment, les formes interrogatives et la vocative Allahumma.
+    Le seul compte de la forme isolée donne 2 153 — tandis que le nombre 2 699 répandu parmi les gens n''a pas de méthodologie reproductible
+    et ne peut être retenu.'
+  es: 'Dos mil setecientas cuatro veces menciona el mushaf el nombre Allah — la enumeración del museo sobre el texto Tanzil congelado
+    (imla''iyya), contando el nombre solo y unido a sus partículas: fa-, bi-, li-, la ta- del juramento, las formas interrogativas y
+    la vocativa Allahumma. Contar solo la forma aislada da 2.153 — mientras el número 2.699 popular entre la gente carece de metodología
+    reproducible y no puede admitirse.'
+  tr: 'Mushaf iki bin yedi yüz dört kez Allah adını anar — dondurulmuş Tanzil metni (imla) üzerinde müzenin dökümü; ad hem tek başına
+    hem edatlarına bitişik sayıldı: fe-, bi-, li-, yemin te''si, soru biçimleri ve ''Allahümme'' nidası. Yalnız tek başına biçim sayıldığında
+    2.153 bulunur — halk arasında yaygın 2.699 sayısının ise tekrarlanabilir bir yöntemi yoktur, güvenilemez.'
+  id: 'Dua ribu tujuh ratus empat kali mushaf menyebut nama Allah — enumerasi muzium ke atas teks Tanzil beku (imla''i), mengira nama
+    itu berdiri sendiri dan tersambung dengan partikelnya: fa-, bi-, li-, ta- sumpah, bentuk soalan, dan seruan Allahumma. Mengira bentuk
+    tunggal sahaja menghasilkan 2,153 — manakala angka 2,699 yang popular dalam kalangan orang ramai tidak mempunyai metodologi boleh
+    ulang dan tidak boleh dipegang.'
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد اسم الله في المصحف
+    en: the occurrences of the name Allah in the mushaf
+    ur: مصحف میں نامِ اللہ کے مقامات
+    fr: les occurrences du nom Allah dans le mushaf
+    es: las menciones del nombre Allah en el mushaf
+    tr: mushafta Allah adının geçtiği yerler
+    id: kemunculan nama Allah dalam mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch7-2026-12-08
+  source: numbers lane batch 7 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 2704
+variants:
+- value: 2153
+  note:
+    ar: عدّ الاسم مفردًا بلا أدوات متصلة
+    en: counting the standalone form without attached particles
+    ur: بغیر ملحق حروف کے تنہا صورت کی گنتی
+    fr: le compte de la forme isolée sans particules jointes
+    es: el recuento de la forma aislada sin partículas unidas
+    tr: bitişik edatlar olmadan tek başına biçimin sayımı
+    id: kiraan bentuk tunggal tanpa partikel bersambung
+  sources: *id001

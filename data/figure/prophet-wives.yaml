@@ -1,0 +1,60 @@
+id: figure/prophet-wives
+class: figure
+label:
+  ar: أزواج النبي
+  en: The wives of the Prophet
+  ur: نبی کی ازواج
+  fr: Les épouses du Prophète
+  es: Las esposas del Profeta
+  tr: Peygamberin eşleri
+  id: Isteri-isteri Nabi
+summary:
+  ar: عدّت الكتب أزواج النبي اللائي دخل بهن إحدى عشرة — بقي منهن بعده تسع فسمين أمهات المؤمنين، وكانت خديجة أولهن ولا زوجة له غيرها
+    في أول نكاحه ربع قرن.
+  en: The books count eleven wives whom the Prophet married and consummated; nine survived him and were named the Mothers of the Believers
+    — Khadija was the first of them and his only wife in the first years of his marriage.
+  ur: کتابوں میں نبی کی ان بیویوں کی گنتی گیارہ ہے جن سے نکاح ہوا؛ ان میں سے نو ان کے بعد زندہ رہیں اور امہات المومنین کہلائیں — خدیجہ
+    اول تھیں اور ابتدائی سالوں میں ان کی واحد زوجہ۔
+  fr: Les livres dénombrent onze épouses avec lesquelles le Prophète consomma le mariage ; neuf lui survécurent et furent nommées Mères
+    des Croyants — Khadija fut la première d'entre elles et sa seule épouse dans les premières années.
+  es: Los libros cuentan once esposas con las que el Profeta consumó el matrimonio; nueve le sobrevivieron y fueron llamadas las Madres
+    de los Creyentes — Jadiya fue la primera y su única esposa en los primeros años.
+  tr: Kitaplar, Peygamberin evlenip birlikte olduğu eşlerini on bir olarak sayar; dokuzu ondan sonra yaşadı ve müminlerin anneleri diye
+    anıldı — Hatice ilki ve ilk yıllarda tek eşiydi.
+  id: Kitab-kitab menghitung sebelas isteri yang dinikahi Nabi; sembilan hidup selepas baginda dan digelar Ummahatul Mukminin — Khadijah
+    yang pertama dan satu-satunya isteri pada tahun-tahun awal perkahwinan.
+unit:
+  ar: زوجة
+  en: wives
+  ur: ازواج
+  fr: épouses
+  es: esposas
+  tr: eş
+  id: isteri
+nature: enumeration
+counted:
+  label:
+    ar: أزواج النبي اللائي دخل بهن
+    en: the wives the Prophet married
+    ur: نبی کی وہ ازواج جن سے نکاح ہوا
+    fr: les épouses que le Prophète épousa
+    es: las esposas con las que el Profeta se casó
+    tr: Peygamberin evlendiği eşleri
+    id: isteri-isteri yang dinikahi Nabi
+  about:
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-sad-tabaqat-bewley
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 11

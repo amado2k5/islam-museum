@@ -1,0 +1,61 @@
+id: figure/khandaq-confederate-army
+class: figure
+label:
+  ar: عدد الأحزاب في غزوة الخندق
+  en: The confederate army at the Trench
+  ur: غزوۂ خندق میں احزاب کا عدد
+  fr: L'armée des coalisés au Fossé
+  es: El ejército de las confederadas en el Foso
+  tr: Hendek'te ahzâb ordusu
+  id: Pasukan aliansi pada Perang Khandaq
+summary:
+  ar: عشرة آلاف عدد الأحزاب الذين حاصروا المدينة في غزوة الخندق سنة خمس من الهجرة من قريش وغطفان ومن معهم — على رواية ابن إسحاق في السيرة.
+  en: Ten thousand was the number of the confederates who besieged Medina at the battle of the Trench in year five of the hijra — Quraysh and Ghatafan and those with them — on Ibn Ishaq's account in the Sira.
+  ur: دس ہزار احزاب تھے جنہوں نے ہجری کے پانچویں سال غزوۂ خندق میں مدینہ کا محاصرہ کیا — قریش اور غطفان اور ان کے ساتھ والے — ابن اسحاق کی سیرت کی روایت پر۔
+  fr: Dix mille était le nombre des coalisés qui assiégèrent Médine à la bataille du Fossé en l'an cinq de l'hégire — Quraysh, Ghatafan et leurs alliés — selon le récit d'Ibn Ishaq dans la Sira.
+  es: Diez mil era el número de los confederados que sitiaron Medina en la batalla del Foso en el año cinco de la hégira — Quraysh, Ghatafan y sus aliados — según el relato de Ibn Ishaq en la Sira.
+  tr: Hicri beşinci yılda Hendek gazvesinde Medine'yi kuşatan ahzâbın sayısı on bindi — Kureyş ve Gatafan ve onlarla beraber olanlar — Siret'teki İbn İshak rivayetine göre.
+  id: Sepuluh ribu bilangan pasukan aliansi yang mengepung Madinah pada Perang Khandaq tahun kelima hijrah — Quraisy dan Ghatafan serta sekutu mereka — menurut riwayat Ibnu Ishaq dalam Sirah.
+unit:
+  ar: مقاتل
+  en: fighters
+  ur: جنگجو
+  fr: combattants
+  es: combatientes
+  tr: savaşçı
+  id: pejuang
+nature: enumeration
+counted:
+  label:
+    ar: جيش الأحزاب يوم الخندق
+    en: the confederate army on the day of the Trench
+    ur: خندق کے دن احزاب کی فوج
+    fr: l'armée des coalisés le jour du Fossé
+    es: el ejército confederado el día del Foso
+    tr: Hendek günü ahzâb ordusu
+    id: pasukan aliansi pada hari Khandaq
+  about:
+  - event/battle-of-the-trench
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 12 (docs/plan/98-numbers-browser.md); verified against registered sources
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0627'
+    hijri: '0005'
+    calendar: julian
+    precision: year
+    status: tradition
+value: 10000

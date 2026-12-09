@@ -1,0 +1,65 @@
+id: figure/quran-akhira-named
+class: figure
+label:
+  ar: كلمة «الآخرة» في المصحف
+  en: The word “al-akhira” in the mushaf
+  ur: مصحف میں لفظ «آخرت»
+  fr: Le mot « al-akhira » dans le mushaf
+  es: La palabra «al-ajira» en el mushaf
+  tr: Mushafta “âhiret” kelimesi
+  id: Kata “al-akhirah” dalam mushaf
+summary:
+  ar: مئة واثنتا عشرة مرة ترد في المصحف كلمة «الآخرة» باحتسابها مفردة ومتصلة بـ«و» و«ب» الواصلة — ومن عدّها مفردة فقط بلغ إحدى وسبعين. ويشتهر في الناس عدد مئة وخمس عشرة مثل «الدنيا» لا يثبت له منهج معلن.
+  en: The word “al-akhira” occurs in the mushaf one hundred and twelve times counting its occurrences with the attached waw and ba — counting the standalone form alone gives seventy-one. The popular figure of one hundred and fifteen, paired with “al-dunya”, has no stated method to reproduce it.
+  ur: لفظ «آخرت» مصحف میں ایک سو بارہ بار آیا ہے، واؤ اور باءِ وصل کے ساتھ شمار کی گئی — صرف تنہا صورت سے اکہتر بنتا ہے۔ «دنیا» کے ساتھ جوڑ کر مشہور عدد 115 کی کوئی معلوم منہج نہیں۔
+  fr: Le mot « al-akhira » apparaît cent douze fois dans le mushaf en comptant ses formes avec le waw et le ba attachés — la forme seule donne soixante et onze. Le nombre populaire de cent quinze, apparié à « al-dunya », n'a pas de méthode déclarée pour le reproduire.
+  es: La palabra «al-ajira» aparece ciento doce veces en el mushaf contando sus formas con el waw y el ba unidos — la forma sola da setenta y uno. La cifra popular de ciento quince, emparejada con «al-dunya», carece de método declarado que la reproduzca.
+  tr: “Âhiret” kelimesi mushafta bağlı vav ve be ile yüz on iki kez geçer — yalnız yalın biçim sayılırsa yetmiş bir bulunur. “Dünya” ile eşleştirilen yaygın yüz on beş sayısının tekrarlanabilir bir yöntemi yoktur.
+  id: Kata “al-akhirah” muncul seratus dua belas kali dalam mushaf dengan menghitung bentuknya bersama wau dan ba terikat — bentuk tunggalnya menghasilkan tujuh puluh satu. Angka popular seratus lima belas, yang dipasangkan dengan “al-dunya”, tidak mempunyai metodologi yang dapat diulang.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الآخرة
+    en: the occurrences of the word al-akhira
+    ur: لفظ آخرت کے مواقع
+    fr: les occurrences du mot al-akhira
+    es: las apariciones de la palabra al-ajira
+    tr: âhiret kelimesinin geçtiği yerler
+    id: kemunculan kata al-akhirah
+  about:
+  - concept/mushaf
+  - concept/akhira
+tags:
+- numbers-browser
+- numbers-quran-text
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 112
+variants:
+- value: 71
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

@@ -1,0 +1,129 @@
+id: figure/quran-ayat
+class: figure
+label:
+  ar: عدد آيات القرآن على العد الكوفي
+  en: The verses of the Qur'an, Kufan count
+  ur: قرآن کی آیتوں کی تعداد، کوفی عد
+  fr: Le nombre de versets du Coran, compte de Koufa
+  es: El número de versículos del Corán, recuento de Kufa
+  tr: Kur'an'daki ayet sayısı, Kûfe sayımı
+  id: Jumlah ayat Al-Qur'an, hitungan Kufah
+summary:
+  ar: آيات القرآن 6236 آية على العد الكوفي، وهو العدّ الذي عليه مصحف المدينة برواية حفص؛ ومدارس العدّ تختلف في مواضع الفواصل لا في حرف
+    من النص، فالأعداد كلها معروضة في الفوارق.
+  en: The Qur'an has 6,236 verses on the Kufan count, the count of the Madinah mushaf in the riwaya of Hafs; the counting schools differ
+    on where verse-breaks fall, not on a single letter of the text, and every count is shown in the variants.
+  ur: قرآن کی آیتیں ۶۲۳۶ ہیں کوفی عد کے مطابق، جو مصحف مدینہ میں حفص کی روایت کا عد ہے؛ گنتی کے مکاتب آیت کے فاصلوں کی جگہ پر اختلاف
+    رکھتے ہیں، متن کے کسی حرف پر نہیں، اور ہر گنتی روایات میں دکھائی گئی ہے۔
+  fr: Le Coran compte 6 236 versets selon le compte de Koufa, le compte du mushaf de Médine dans la riwaya de Hafs ; les écoles de numérotation
+    diffèrent sur l'endroit où tombent les coupures de versets, pas sur une seule lettre du texte, et chaque compte est montré dans
+    les variantes.
+  es: El Corán tiene 6.236 versículos según el recuento de Kufa, el recuento del mushaf de Medina en la riwaya de Hafs; las escuelas
+    de numeración difieren en dónde caen las pausas de los versículos, no en una sola letra del texto, y cada recuento se muestra en
+    las variantes.
+  tr: Kur'an, Hafs rivayetindeki Medine mushafının esas aldığı Kûfe sayımına göre 6.236 ayettir; sayım mektepleri ayet sonlarının nereye
+    düştüğünde ayrışır, metnin tek harfinde değil; her sayım varyantlarda gösterilir.
+  id: Al-Qur'an memiliki 6.236 ayat menurut hitungan Kufah, hitungan mushaf Madinah dalam riwayat Hafs; mazhab penghitungan berbeda
+    tentang letak jeda ayat, bukan pada satu huruf pun dari teks, dan setiap hitungan ditampilkan dalam varian.
+unit:
+  ar: آية
+  en: verses
+  ur: آیتیں
+  fr: versets
+  es: versículos
+  tr: ayet
+  id: ayat
+nature: enumeration
+counted:
+  label:
+    ar: آيات المصحف على مذاهب العد
+    en: the verses of the mushaf, by the counting schools
+    ur: مصحف کی آیتیں، گنتی مکاتب کے مطابق
+    fr: les versets du mushaf, selon les écoles de compte
+    es: los versículos del mushaf, según las escuelas de recuento
+    tr: sayım mekteplerine göre mushafın ayetleri
+    id: ayat-ayat mushaf menurut mazhab hitungan
+  about:
+  - concept/mushaf
+variants:
+- value: 6204
+  note:
+    ar: العدد البصري
+    en: the Basran count
+    ur: بصری عد
+    fr: le compte de Basra
+    es: el recuento de Basora
+    tr: Basra sayımı
+    id: hitungan Basra
+  sources:
+  - source/farrin-verse-numbering-jiqsa-2019
+- value: 6214
+  note:
+    ar: العدد المدني الثاني
+    en: the Medina II count
+    ur: مدنی دوم عد
+    fr: le compte de Médine II
+    es: el recuento de Medina II
+    tr: Medine II sayımı
+    id: hitungan Madinah II
+  sources:
+  - source/farrin-verse-numbering-jiqsa-2019
+- value: 6217
+  note:
+    ar: العدد المدني الأول
+    en: the Medina I count
+    ur: مدنی اول عد
+    fr: le compte de Médine I
+    es: el recuento de Medina I
+    tr: Medine I sayımı
+    id: hitungan Madinah I
+  sources:
+  - source/farrin-verse-numbering-jiqsa-2019
+- value: 6219
+  note:
+    ar: العدد المكي
+    en: the Meccan count
+    ur: مکی عد
+    fr: le compte de La Mecque
+    es: el recuento de La Meca
+    tr: Mekke sayımı
+    id: hitungan Mekah
+  sources:
+  - source/farrin-verse-numbering-jiqsa-2019
+- value: 6226
+  note:
+    ar: العدد الدمشقي
+    en: the Damascene count
+    ur: دمشقی عد
+    fr: le compte de Damas
+    es: el recuento de Damasco
+    tr: Şam sayımı
+    id: hitungan Damaskus
+  sources:
+  - source/farrin-verse-numbering-jiqsa-2019
+- value: 6232
+  note:
+    ar: العدد الحمصي
+    en: the Hims count
+    ur: حمصی عد
+    fr: le compte de Homs
+    es: el recuento de Homs
+    tr: Humus sayımı
+    id: hitungan Homs
+  sources:
+  - source/farrin-verse-numbering-jiqsa-2019
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/farrin-verse-numbering-jiqsa-2019
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 6236

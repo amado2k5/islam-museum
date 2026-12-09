@@ -1,0 +1,54 @@
+id: figure/quran-iblis-named
+class: figure
+label:
+  ar: ذكر اسم إبليس في المصحف
+  en: The name of Iblis in the mushaf
+  ur: مصحف میں ابلیس کا نام
+  fr: Le nom d'Iblis dans le mushaf
+  es: El nombre de Iblis en el mushaf
+  tr: Mushafta İblis adı
+  id: Nama Iblis dalam mushaf
+summary:
+  ar: إحدى عشرة مرة يذكر المصحف اسم إبليس — تعدادًا على النص المجمّد من تنزيل، في سور البقرة والأعراف والحجر والإسراء والكهف وطه والشعراء وسبأ وص.
+  en: Eleven times the mushaf mentions the name Iblis — an enumeration over the frozen Tanzil text, in the suras of al-Baqara, al-A'raf, al-Hijr, al-Isra', al-Kahf, Ta-Ha, al-Shu'ara', Saba' and Sad.
+  ur: گیارہ بار مصحف ابلیس کا نام لیتا ہے — تنزیل کے منجمد متن پر شمار؛ سورہ بقرہ، اعراف، حجر، اسراء، کہف، طٰہٰ، شعراء، سبا اور ص میں۔
+  fr: Onze fois le mushaf mentionne le nom d'Iblis — un dénombrement sur le texte Tanzil gelé, dans les sourates al-Baqara, al-A'raf, al-Hijr, al-Isra', al-Kahf, Ta-Ha, al-Shu'ara', Saba' et Sad.
+  es: Once veces menciona el mushaf el nombre de Iblis — una enumeración sobre el texto Tanzil congelado, en las suras de al-Baqara, al-A'raf, al-Hiyr, al-Isra', al-Kahf, Ta-Ha, al-Shu'ara', Saba' y Sad.
+  tr: Mushaf on bir kez İblis adını anar — dondurulmuş Tanzil metni üzerinde döküm; Bakara, A'raf, Hicr, İsrâ, Kehf, Tâhâ, Şuarâ, Sebe' ve Sâd surelerinde.
+  id: Sebelas kali mushaf menyebut nama Iblis — enumerasi atas teks Tanzil beku, dalam surah al-Baqarah, al-A'raf, al-Hijr, al-Isra', al-Kahf, Ta-Ha, al-Syu'ara', Saba' dan Sad.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد اسم إبليس
+    en: the occurrences of the name Iblis
+    ur: نامِ ابلیس کے مواقع
+    fr: les occurrences du nom Iblis
+    es: las apariciones del nombre Iblis
+    tr: İblis adının geçtiği yerler
+    id: kemunculan nama Iblis
+  about:
+  - concept/mushaf
+  - person/iblis
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 11

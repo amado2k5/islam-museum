@@ -11,6 +11,7 @@ import edtf from "edtf";
 import { CLASSES, LANGS, PUBLISHED_LANGS, loadEntities, loadPredicates, loadProse, loadProseFor, loadStubs, p, readYaml, rel, resolvePredicate, type Prose } from "./lib.js";
 import { hijriToCivil, toJDN } from "./hijri/convert.js";
 import { inWindow } from "./modern/sections.js";
+import { figureErrors } from "./figures.js";
 import { parsePerspectiveLine } from "../site/src/lib/perspectives.js";
 
 export interface Issue { level: "error" | "warn"; file: string; msg: string }
@@ -630,6 +631,17 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
       if (!classes.includes(classOf(id))) err(file, `${where}: ${id} is not a ${classes.join(" or ")}`);
     };
     const list = (value: unknown): any[] => Array.isArray(value) ? value : [];
+    // Figures (docs/plan/98-numbers-browser.md): a number never stands without its source, and the count's shape is coherent.
+    if (entity.class === "figure") {
+      if (own.size === 0) err(file, "figure requires at least one defined source: a figure without a source does not exist");
+      for (const m of figureErrors(entity)) err(file, m);
+      for (const [i, v] of (entity.variants ?? []).entries()) sourceRefs(v.sources, `variants[${i}].sources`);
+      for (const a of entity.counted?.about ?? []) if (!resolves(a)) err(file, `counted.about: ${a} does not exist`);
+      for (const pl of entity.scope?.places ?? []) {
+        if (!/^(place|building)\//.test(pl)) err(file, `scope.places: "${pl}" is not a place/ or building/ id`);
+        else if (!resolves(pl)) err(file, `scope.places: ${pl} does not exist`);
+      }
+    }
     if (entity.class === "invention") {
       if (!entity.origin?.place && !entity.origin?.polity) err(file, "origin: place or polity is required");
       if (entity.origin?.place) expectedRefClass(entity.origin.place, "place", "origin.place");

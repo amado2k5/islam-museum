@@ -1,0 +1,67 @@
+id: figure/us-mosques-2020
+class: figure
+label:
+  ar: مساجد الولايات المتحدة
+  en: The mosques of the United States
+  ur: ریاستہائے متحدہ کی مسجدیں
+  fr: Les mosquées des États-Unis
+  es: Las mezquitas de Estados Unidos
+  tr: ABD'deki camiler
+  id: Masjid-masjid Amerika Syarikat
+summary:
+  ar: ألفان وسبعمئة وتسعة وستون مسجدًا أحصاها مسح المساجد الأمريكية لسنة ٢٠٢٠ ⁦(عدّ ميداني يونيو-نوفمبر ٢٠١٩)⁩ — بزيادة ٣١٪ عن ألفين ومئة وستة في عدّ ٢٠١٠ — في مسح ISPU العشري الذي يحصي كل تنظيم يقيم الجمعة.
+  en: Two thousand seven hundred and sixty-nine mosques did the US Mosque Survey count for 2020 (count fieldwork June-November 2019) — up thirty-one per cent from the 2,106 of the 2010 count — in ISPU's decadal survey enumerating every organization holding Friday prayers.
+  ur: دو ہزار سات سو انسٹر مسجدیں امریکی مسجد سروے ٢٠٢٠ نے گنیں ⁦(میدانی شمار جون-نومبر ٢٠١٩)⁩ — ٢٠١٠ کے دو ہزار ایک سو چھ سے اکتیس فیصد زیادہ — ISPU کے دہائی وار سروے میں جو ہر جمعہ قائم کرنے والی تنظیم شمار کرتا ہے۔
+  fr: Deux mille sept cent soixante-neuf mosquées a compté le US Mosque Survey pour 2020 (dénombrement sur le terrain juin-novembre 2019) — soit trente et un pour cent de plus que les 2 106 de 2010 — dans l'enquête décennale de l'ISPU qui dénombre toute organisation tenant la prière du vendredi.
+  es: Dos mil setecientas sesenta y nueve mezquitas contó el US Mosque Survey para 2020 (trabajo de campo del recuento junio-noviembre de 2019) — un treinta y uno por ciento más que las 2 106 del recuento de 2010 — en el estudio decenal de ISPU que enumera toda organización que celebra la oración del viernes.
+  tr: İki bin yedi yüz altmış dokuz cami, US Mosque Survey'in 2020 sayımında çıktı (saha çalışması Haziran-Kasım 2019) — 2010'daki 2.106'dan yüzde otuz bir fazla — ISPU'nun cuma namazı kılan her kuruluşu sayan on yıllık araştırmasında.
+  id: Dua ribu tujuh ratus enam puluh sembilan masjid dikira oleh US Mosque Survey bagi 2020 (kerja lapangan Jun-November 2019) — meningkat tiga puluh satu peratus daripada 2.106 pada 2010 — dalam tinjauan sedekad ISPU yang menyenaraikan setiap organisasi mengadakan solat Jumaat.
+unit:
+  ar: مسجد
+  en: mosques
+  ur: مسجدیں
+  fr: mosquées
+  es: mezquitas
+  tr: cami
+  id: masjid
+nature: enumeration
+volatile: true
+as_of: '2019-11-30'
+counted:
+  label:
+    ar: مساجد الولايات المتحدة في عدّ ٢٠٢٠
+    en: the United States' mosques in the 2020 count
+    ur: ٢٠٢٠ کے شمار میں امریکی مسجدیں
+    fr: les mosquées des États-Unis au recensement de 2020
+    es: las mezquitas de Estados Unidos en el recuento de 2020
+    tr: 2020 sayımında ABD'nin camileri
+    id: masjid Amerika Syarikat dalam bancian 2020
+  about:
+  - place/united-states
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/ispu-mosque-survey-2020
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 2769
+variants:
+- value: 2106
+  note:
+    ar: عدّ المسح العشري لسنة ٢٠١٠
+    en: the decadal survey's 2010 count
+    ur: دہائی وار سروے کی ٢٠١٠ گنتی
+    fr: le recensement décennal de 2010
+    es: el recuento decenal de 2010
+    tr: on yıllık araştırmanın 2010 sayımı
+    id: bancian sedekad 2010
+  sources:
+  - source/ispu-mosque-survey-2020

@@ -1,0 +1,53 @@
+id: figure/ramadan-named
+class: figure
+label:
+  ar: «رمضان» في المصحف
+  en: The word “Ramadan” in the mushaf
+  ur: مصحف میں «رمضان»
+  fr: Le mot « Ramadan » dans le mushaf
+  es: La palabra «Ramadan» en el mushaf
+  tr: Mushafta “Ramazan”
+  id: Kata “Ramadan” dalam mushaf
+summary:
+  ar: 'مرة واحدة في المصحف كله يذكر اسم «رمضان» بالاسم — في البقرة: «شهر رمضان الذي أنزل فيه القرآن» — فشهر القرآن شهر واحد مسمّى فيه — تعدادًا على النص المجمد من تنزيل.'
+  en: 'Once in the whole mushaf the name “Ramadan” is named — in al-Baqara: “the month of Ramadan in which the Qur''an was sent down” — the Qur''an''s own month is its one named month — an enumeration over the frozen Tanzil text.'
+  ur: 'پورے مصحف میں «رمضان» کا نام صرف ایک بار آیا ہے — سورۂ بقرہ میں: «رمضان کا مہینہ جس میں قرآن اتارا گیا» — قرآن کا اپنا مہینہ اس کا ایکماتر مسمّٰی مہینہ ہے — تنزیل کے منجمد متن پر شمار۔'
+  fr: 'Une seule fois dans tout le mushaf le nom « Ramadan » est nommé — dans al-Baqara : « le mois de Ramadan au cours duquel le Coran fut descendu » — le mois du Coran est son seul mois nommé — dénombrement sur le texte gelé.'
+  es: 'Una sola vez en todo el mushaf el nombre «Ramadán» es nombrado — en al-Baqara : «el mes de Ramadán en que fue revelado el Corán» — el mes del Corán es su único mes nombrado — enumeración sobre el texto congelado.'
+  tr: 'Bütün mushafta “Ramazan” adı yalnız bir kez anılır — Bakara''da: “Kur''an''ın indirildiği Ramazan ayı” — Kur''an''ın kendi ayı, adı geçen tek aydır — dondurulmuş metin üzerinde sayım.'
+  id: 'Hanya sekali dalam seluruh mushaf nama “Ramadan” disebut — dalam al-Baqarah: “bulan Ramadan yang padanya diturunkan Al-Qur''an” — bulan Al-Qur''an ialah satu-satunya bulan yang dinamakan — bilangan atas teks beku.'
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موضع اسم رمضان
+    en: the one place naming Ramadan
+    ur: رمضان کے نام کی جگہ
+    fr: l'unique mention du nom Ramadan
+    es: la única mención del nombre Ramadán
+    tr: Ramazan adının geçtiği tek yer
+    id: satu-satunya kemunculan nama Ramadan
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 1

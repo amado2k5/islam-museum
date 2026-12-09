@@ -1,0 +1,53 @@
+id: figure/seven-heavens-phrase
+class: figure
+label:
+  ar: «سبع سماوات» في المصحف
+  en: “Seven heavens” in the mushaf
+  ur: مصحف میں «سات آسمان»
+  fr: « Sept cieux » dans le mushaf
+  es: «Siete cielos» en el mushaf
+  tr: Mushafta “yedi kat gök”
+  id: “Tujuh langit” dalam mushaf
+summary:
+  ar: خمس مرات يقول القرآن «سبع سماوات» أو «سبع سماوات طباقًا» ⁦(والمرة الخامسة «سبع سماوات طباقا» في نوح مع لفظ آخر في سور أخرى)⁩ — تعدادًا على النص المجمد من تنزيل ؛ ويشتهر في الناس عدد سبع لا تثبت له منهجية معلنة.
+  en: Five times the Qur'an says “seven heavens” (with the fifth phrase “seven heavens in layers” in Nuh) — an enumeration over the frozen Tanzil text; the popular figure of seven has no stated methodology.
+  ur: پانچ بار قرآن «سات آسمان» کہتا ہے ⁦(پانچویں بار سورۂ نوح میں «سات آسمان طبقہ در طبقہ»)⁩ — تنزیل کے منجمد متن پر شمار؛ لوگوں میں مشہور عدد سات کی کوئی معلوم منہج نہیں۔
+  fr: Cinq fois le Coran dit « sept cieux » (dont la cinquième formule « sept cieux en couches » dans Nuh) — dénombrement sur le texte Tanzil gelé ; le nombre sept largement diffusé n'a pas de méthodologie déclarée.
+  es: Cinco veces dice el Corán «siete cielos» (con la quinta fórmula «siete cielos en capas» en Nuh) — enumeración sobre el texto Tanzil congelado ; el número siete muy difundido carece de metodología declarada.
+  tr: Kur'an beş kez “yedi kat gök” der (beşincisi Nûh suresinde “yedi kat gök tabaka tabaka”) — dondurulmuş Tanzil metni üzerinde sayım; yaygın yedi sayısının belirtilmiş bir yöntemi yoktur.
+  id: Lima kali Al-Qur'an menyebut “tujuh langit” (yang kelima dengan frasa “tujuh langit berlapis” dalam Nuh) — bilangan atas teks Tanzil beku ; angka tujuh yang tersebar tidak mempunyai metodologi dinyatakan.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد قوله «سبع سماوات»
+    en: the places where “seven heavens” is said
+    ur: «سات آسمان» کہنے کے مواقع
+    fr: les occurrences de « sept cieux »
+    es: las apariciones de «siete cielos»
+    tr: “yedi kat gök” denilen yerler
+    id: kemunculan “tujuh langit”
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 5
