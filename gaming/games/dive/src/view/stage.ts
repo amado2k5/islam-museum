@@ -82,7 +82,7 @@ export class Stage {
   readonly floor: Floor;
   readonly sun = new THREE.DirectionalLight(0xffffff, 1);
   /** the diver's lamp: lit by the layers above when the water is dark */
-  readonly lamp = new THREE.SpotLight(0xe6f4ff, 0, 60, 0.66, 0.95, 1);
+  readonly lamp = new THREE.SpotLight(0xfff1e0, 0, 60, 0.7, 0.95, 1);
   quality: Quality;
   /** seconds of sea time; the page advances it, a test freezes it */
   time = 0;
@@ -309,7 +309,21 @@ export class Stage {
     this.medium.glow.value = Math.min(1.5, 3.4 / e);
     const dark = Math.min(1, Math.max(0, (e - 2.2) / 3.5));
     // (a spot light takes no colour node in this renderer, so the water's toll on the way out is in its colour and reach)
-    this.lamp.intensity = this.lampOn ? (dark * dark * (3 - 2 * dark) * 21) / e : 0;
+    // The lamp is also what gives colour back. Twelve metres down the red of the sun is mostly gone and every
+    // sponge is blue-grey; a lamp held a few metres from one shows it as it is. So the lamp comes on as the red
+    // goes, well before the water is dark, and is strongest in the dark.
+    const depth = -this.camera.position.y;
+    const lost = Math.min(1, Math.max(0, (depth - 13) / 11));
+    const need = Math.max(dark * dark * (3 - 2 * dark) * 21, lost * lost * (3 - 2 * lost) * 11);
+    this.lamp.intensity = this.lampOn ? need / e : 0;
+    // The eye's white balance has already raised the red and lowered the blue against the water's colour; a lamp
+    // that is white would then show everything it lights as salmon. So the lamp's own colour leans the other way
+    // by most of that gain: what it lights is seen nearly as it is, a little warm, as a lamp's light is.
+    const b = this.balance.value;
+    const r = 1 / Math.pow(Math.max(b.x, 0.2), 0.85);
+    const bl = 0.9 / Math.pow(Math.max(b.z, 0.2), 0.85);
+    const top = Math.max(r, 0.96, bl);
+    this.lamp.color.setRGB(r / top, 0.96 / top, bl / top);
   }
 
   private exposureAt(depth: number, floorDepth = 1e9): number {

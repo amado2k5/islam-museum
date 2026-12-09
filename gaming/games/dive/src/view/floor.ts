@@ -5,7 +5,7 @@
 // ground that is drawn under it. Squares near the diver are finer than squares far away; each hangs a short skirt
 // below its edge so that no gap shows where a fine square meets a coarse one.
 import * as THREE from "three/webgpu";
-import { attribute, cameraPosition, cross, dFdx, dFdy, dot, float, mix, mx_fractal_noise_float, mx_noise_float, normalWorld, normalize, positionWorld, sin, smoothstep, texture, transformNormalToView, vec2, vec3, vertexColor } from "three/tsl";
+import { attribute, cameraPosition, cross, dFdx, dFdy, dot, float, min, mix, mx_fractal_noise_float, mx_noise_float, normalize, normalWorld, positionWorld, sign, sin, smoothstep, texture, transformNormalToView, vec2, vec3, vertexColor } from "three/tsl";
 import { CHUNK_SIZE } from "../data/compile";
 import { type Terrain, WORLD_RADIUS, sectorAt } from "../data/terrain";
 import type { Eco } from "../data/types";
@@ -54,7 +54,13 @@ function photographedFloor(media: Media): THREE.MeshStandardNodeMaterial | undef
   const near = smoothstep(46, 9, p.sub(cameraPosition).length());
   const fine = mx_noise_float(p.mul(0.37));
   const broad = mx_fractal_noise_float(p.mul(0.043), 3, 2, 0.5);
-  const raw = attribute("rock", "float").add(float(1).sub(n.y).mul(2.4)).add(fine.mul(0.1)).add(broad.mul(0.08));
+  // The ground is a field of heights a metre apart, and its normals are smoothed over two: across the lip of a
+  // groove the smoothed normal still looks up while the face is already a wall. The true face is read from the
+  // ground itself, and decides how steep the place is and from which side its photograph is laid.
+  const across = cross(dFdx(p), dFdy(p));
+  const face = normalize(across.mul(sign(across.y)));
+  const facing = normalize(mix(n, face, 0.8));
+  const raw = attribute("rock", "float").add(float(1).sub(min(n.y, face.y)).mul(2.4)).add(fine.mul(0.1)).add(broad.mul(0.08));
   const rock = smoothstep(0.4, 0.6, raw);
   // sand: the photograph for its grain, a far wider reading of the same photograph so no two metres are alike
   const s = planar(sandP, p.mul(0.52), n, 0.7);
@@ -69,7 +75,7 @@ function photographedFloor(media: Media): THREE.MeshStandardNodeMaterial | undef
   const small = sin(p.x.mul(31).add(p.z.mul(17)).add(fine.mul(5)).add(broad.mul(11))).mul(0.0016);
   const sandNormal = bumped(mix(s.normal, rubble.normal, skirt), p, rows.add(small).mul(near).mul(float(1).sub(skirt)));
   // rock
-  const k = triplanar(rockP, p.mul(0.23), n, 1.15);
+  const k = triplanar(rockP, p.mul(0.23), n, 1.15, 5, facing);
   const stone = reefGrowth(k.colour.mul(vec3(1.06, 1.02, 0.96)), p, k.normal.y);
   material.colorNode = mix(sand, stone, rock);
   material.roughnessNode = mix(mix(s.rough, rubble.rough, skirt).mul(0.2).add(0.78), k.rough.mul(0.3).add(0.62), rock);

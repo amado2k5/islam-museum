@@ -289,6 +289,84 @@ const SCANS: Record<string, { look: ScanLook; species: Omit<Species, "kind" | "u
     look: { tip: [0.96, 0.94, 0.86], tipShare: 0.9, polyp: 0.014 },
     species: { size: [0.4, 0.95], along: 0.35, sink: 0.08, bulk: 1.5, foot: 1.1, palette: [[0.58, 0.44, 0.13], [0.52, 0.4, 0.16]], habit: "any", zone: [1, 0.5, 0.05] },
   },
+  // ---- the second gathering of specimens (8 December 2026): the domes, the brains, the leaves and the small
+  // things that the first eight lacked. A dome is given as its height, and is wider than it is tall.
+  "porites-andrewsi": {
+    look: { tip: [0.9, 0.86, 0.7], tipShare: 0.55, polyp: 0.004 },
+    species: { size: [0.28, 0.6], along: 0.35, sink: 0.12, bulk: 1.2, foot: 0.8, palette: [[0.5, 0.46, 0.2], [0.42, 0.36, 0.5], [0.5, 0.4, 0.24]], habit: "top", zone: [0.8, 0.6, 0.1], patch: [0.5, 1.4] },
+  },
+  "porites-evermanni": {
+    look: { tip: [0.82, 0.8, 0.6], tipShare: 0.3, polyp: 0.004 },
+    species: { size: [0.35, 1.25], along: 0.7, sink: 0.2, bulk: 1.5, foot: 1.3, palette: [[0.5, 0.42, 0.2], [0.46, 0.4, 0.5], [0.36, 0.4, 0.24], [0.55, 0.46, 0.3]], habit: "any", zone: [0.55, 0.8, 0.45] },
+  },
+  "diploria-labyrinthiformis": {
+    look: { tip: [0.72, 0.74, 0.4], tipShare: 0.2, polyp: 0.02 },
+    species: { size: [0.3, 0.95], along: 0.8, sink: 0.24, bulk: 1.5, foot: 1.35, palette: [[0.5, 0.42, 0.16], [0.36, 0.42, 0.2], [0.5, 0.36, 0.22], [0.42, 0.4, 0.3]], habit: "any", zone: [0.5, 0.75, 0.3] },
+  },
+  "meandrina-meandrites": {
+    look: { tip: [0.85, 0.8, 0.62], tipShare: 0.25, polyp: 0.03 },
+    species: { size: [0.3, 0.8], along: 0.8, sink: 0.2, bulk: 1.5, foot: 1.45, palette: [[0.56, 0.47, 0.26], [0.5, 0.4, 0.2], [0.4, 0.42, 0.26]], habit: "any", zone: [0.35, 0.7, 0.45] },
+  },
+  // (Lobophyllia wellsi is in the pack and is left out: the specimen is a fragment, and grown to a colony's size
+  // it showed as a sheaf of flat blades)
+  "favia-matthaii": {
+    look: { tip: [0.7, 0.78, 0.5], tipShare: 0.25, polyp: 0.012 },
+    species: { size: [0.2, 0.55], along: 0.85, sink: 0.3, bulk: 1.4, foot: 1.5, palette: [[0.42, 0.4, 0.18], [0.3, 0.42, 0.26], [0.5, 0.38, 0.2]], habit: "any", zone: [0.5, 0.6, 0.3] },
+  },
+  "goniastrea-favulus": {
+    look: { tip: [0.74, 0.74, 0.5], tipShare: 0.2, polyp: 0.008 },
+    species: { size: [0.1, 0.3], along: 0.9, sink: 0.25, bulk: 2.2, foot: 2.6, palette: [[0.46, 0.4, 0.2], [0.34, 0.42, 0.3], [0.46, 0.34, 0.4]], habit: "any", zone: [0.6, 0.5, 0.2] },
+  },
+  "astreopora-tabulata": {
+    look: { tip: [0.8, 0.76, 0.7], tipShare: 0.25, polyp: 0.01 },
+    species: { size: [0.2, 0.6], along: 0.85, sink: 0.22, bulk: 1.4, foot: 1.5, palette: [[0.5, 0.4, 0.36], [0.4, 0.36, 0.5], [0.46, 0.42, 0.24]], habit: "any", zone: [0.4, 0.6, 0.4] },
+  },
+  "agaricia-lamarcki": {
+    look: { tip: [0.9, 0.86, 0.7], tipShare: 0.5, polyp: 0.01 },
+    species: { size: [0.1, 0.3], along: 0.6, sink: 0.1, bulk: 2.6, foot: 2.4, palette: [[0.5, 0.36, 0.2], [0.42, 0.32, 0.22], [0.36, 0.34, 0.42]], habit: "any", zone: [0, 0.25, 0.9] },
+  },
+  "pavona-cactus": {
+    look: { tip: [0.9, 0.86, 0.66], tipShare: 0.6, polyp: 0.006 },
+    species: { size: [0.25, 0.6], along: 0.3, sink: 0.1, bulk: 1.3, foot: 1.2, palette: [[0.5, 0.42, 0.24], [0.4, 0.44, 0.26], [0.54, 0.44, 0.34]], habit: "any", zone: [0.5, 0.8, 0.35], patch: [0.5, 1.6] },
+  },
+  "echinopora-reflexa": {
+    look: { tip: [0.84, 0.8, 0.7], tipShare: 0.4, polyp: 0.008 },
+    species: { size: [0.25, 0.6], along: 0.5, sink: 0.14, bulk: 1.2, foot: 1.0, palette: [[0.46, 0.36, 0.3], [0.4, 0.4, 0.26], [0.5, 0.36, 0.4]], habit: "any", zone: [0.2, 0.6, 0.6] },
+  },
+  "merulina-rigida": {
+    look: { tip: [0.92, 0.86, 0.8], tipShare: 0.6, polyp: 0.008 },
+    species: { size: [0.25, 0.55], along: 0.35, sink: 0.08, bulk: 1.4, foot: 1.5, palette: [[0.56, 0.4, 0.36], [0.5, 0.44, 0.26], [0.44, 0.36, 0.5]], habit: "any", zone: [0.5, 0.7, 0.3] },
+  },
+  "pachyseris-torresiana": {
+    look: { tip: [0.86, 0.8, 0.64], tipShare: 0.4, polyp: 0.012 },
+    species: { size: [0.2, 0.5], along: 0.55, sink: 0.12, bulk: 1.4, foot: 1.3, palette: [[0.44, 0.36, 0.22], [0.36, 0.38, 0.28], [0.5, 0.4, 0.3]], habit: "any", zone: [0.05, 0.4, 0.8] },
+  },
+  "montipora-danae": {
+    look: { tip: [0.82, 0.74, 0.86], tipShare: 0.45, polyp: 0.005 },
+    species: { size: [0.14, 0.4], along: 0.9, sink: 0.18, bulk: 1.8, foot: 1.8, palette: [[0.4, 0.34, 0.5], [0.46, 0.36, 0.26], [0.34, 0.42, 0.34], [0.5, 0.36, 0.44]], habit: "any", zone: [0.7, 0.6, 0.25] },
+  },
+  // (the mushroom corals are not fixed to the reef: they lie loose on it, each the size it was in life)
+  "fungia-crassa": {
+    look: { tip: [0.8, 0.7, 0.5], tipShare: 0.2, polyp: 0.05 },
+    species: { size: [0.09, 0.17], along: 1, sink: 0.12, bulk: 1.7, foot: 1.7, palette: [[0.5, 0.38, 0.22], [0.42, 0.4, 0.3], [0.5, 0.3, 0.36], [0.36, 0.44, 0.3]], habit: "top", zone: [0.12, 0.16, 0.1] },
+  },
+  "fungia-papillosa": {
+    look: { tip: [0.82, 0.74, 0.56], tipShare: 0.2, polyp: 0.05 },
+    species: { size: [0.04, 0.075], along: 1, sink: 0.1, bulk: 3, foot: 3, palette: [[0.52, 0.4, 0.24], [0.4, 0.42, 0.3], [0.5, 0.32, 0.4]], habit: "top", zone: [0.06, 0.09, 0.06] },
+  },
+  "goniopora-columna": {
+    look: { tip: [0.86, 0.82, 0.74], tipShare: 0.35, polyp: 0.012 },
+    species: { size: [0.3, 0.75], along: 0.25, sink: 0.12, bulk: 1.2, foot: 0.85, palette: [[0.5, 0.42, 0.3], [0.44, 0.4, 0.5], [0.4, 0.44, 0.3]], habit: "top", zone: [0.4, 0.8, 0.4], patch: [0.4, 1.0] },
+  },
+  // (the organ-pipe coral's skeleton is red, and shows at its rim; alive it is covered by grey-green polyps)
+  "tubipora-musica": {
+    look: { tip: [0.6, 0.13, 0.1], tipShare: 0.35, polyp: 0.006 },
+    species: { size: [0.14, 0.34], along: 0.8, sink: 0.15, bulk: 1.9, foot: 1.9, palette: [[0.46, 0.5, 0.36], [0.52, 0.46, 0.4]], habit: "any", zone: [0.6, 0.5, 0.15] },
+  },
+  "mussa-costata": {
+    look: { tip: [0.6, 0.8, 0.6], tipShare: 0.4, polyp: 0.04 },
+    species: { size: [0.2, 0.5], along: 0.6, sink: 0.14, bulk: 1.3, foot: 1.2, palette: [[0.36, 0.46, 0.34], [0.5, 0.3, 0.3], [0.42, 0.36, 0.5], [0.5, 0.42, 0.24]], habit: "any", zone: [0.15, 0.5, 0.7] },
+  },
 };
 
 export interface CoralSet {
@@ -322,9 +400,17 @@ export function coralSet(scans: readonly Model[], m: Medium, seed: number): Cora
     kinds.push({ name: `coral:${model.id}`, lods: model.lods, material: scanMaterial(model, s.look), capacity: four ? [6, 60, 420, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 1e3] : [2.3, 8, 70], shadow: [true, true, false, false] });
     species.push({ ...s.species, palette: s.species.palette.map((c) => tissue(c)), name: model.info.scientific_name ?? model.id, kind: kinds.length - 1, unit: model.info.height_m });
   }
+  // A shape grown by rule stands in for a kind of coral only while the pack has no specimen of that kind: where
+  // the scanned domes, brains and leaves are present, the grown dome and the grown plate are nearly gone.
+  const have = (...ids: string[]): boolean => ids.some((id) => scans.some((m) => m.id === id && SCANS[id]));
+  const yield_: Record<string, number> = {
+    massive: have("diploria-labyrinthiformis", "meandrina-meandrites", "porites-evermanni") ? 0.06 : 1,
+    plate: have("agaricia-lamarcki", "pachyseris-torresiana") ? 0.12 : 1,
+  };
   const grown = (name: string, lods: THREE.BufferGeometry[], material: THREE.Material, capacity: number[], near: number[], colour: (c: RGB) => RGB, sp: Omit<Species, "kind" | "name" | "unit">): void => {
     kinds.push({ name: `coral:${name}`, lods, material, capacity, near, shadow: [true, true, false, false] });
-    species.push({ ...sp, palette: sp.palette.map(colour), name, kind: kinds.length - 1, unit: 1 });
+    const share = yield_[name] ?? 1;
+    species.push({ ...sp, zone: [sp.zone[0] * share, sp.zone[1] * share, sp.zone[2] * share], palette: sp.palette.map(colour), name, kind: kinds.length - 1, unit: 1 });
   };
   grown("massive", [massive(48, seed + 1), massive(14, seed + 1), massive(5, seed + 1), massive(2, seed + 1)], massiveMaterial(), [10, 60, 400, 5000], [3.5, 12, 30, 1e3], (c) => tissue(c, 1.25, 0.55), {
     size: [0.2, 0.85], along: 0.8, sink: 0.26, bulk: 1.9, foot: 1.75, palette: [[0.46, 0.36, 0.17], [0.4, 0.3, 0.2], [0.4, 0.35, 0.42], [0.33, 0.36, 0.2], [0.5, 0.4, 0.24]], habit: "any", zone: [0.22, 0.5, 0.4], variants: 2,

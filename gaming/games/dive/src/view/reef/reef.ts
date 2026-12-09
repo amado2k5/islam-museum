@@ -7,6 +7,7 @@ import * as THREE from "three/webgpu";
 import type { Terrain } from "../../data/terrain";
 import type { Media } from "../media";
 import type { Medium } from "../optics";
+import { Arch } from "./arch";
 import { type CoralContext, coralSet, coralsOfCell, samplesOf } from "./corals";
 import { ROCK_CELL, type RockContext, type RockPlacing, rockMaterial, rockSet, rocksOfCell } from "./rocks";
 import { Scatter } from "./scatter";
@@ -30,6 +31,8 @@ export interface ReefOptions {
   corals?: boolean;
   /** heads of reef set where they are told to stand (beside a ruin) */
   bommies?: RockContext["bommies"];
+  /** a place on the fore-reef: a way under the reef is built over the groove nearest to it (view/reef/arch.ts) */
+  arch?: { x: number; z: number };
 }
 
 export class Reef {
@@ -41,6 +44,7 @@ export class Reef {
   private readonly placed = new Map<string, RockPlacing[]>();
   private at = new THREE.Vector2(1e9, 1e9);
   private species: string[] = [];
+  arch?: Arch;
 
   private constructor(private readonly options: ReefOptions) {
     this.group.name = "reef";
@@ -56,7 +60,12 @@ export class Reef {
     const models = ids.map((id) => media.model("rock", id)).filter((m): m is NonNullable<typeof m> => !!m);
     if (!models.length) return reef;
     const set = rockSet(models);
-    const keepClear = (x: number, z: number, r: number) => options.clearings.some((c) => Math.hypot(c.x - x, c.z - z) < c.r + r);
+    const arch = options.arch ? Arch.create(terrain, stone, seed, options.arch) : undefined;
+    if (arch) {
+      reef.arch = arch;
+      reef.group.add(arch.group);
+    }
+    const keepClear = (x: number, z: number, r: number) => options.clearings.some((c) => Math.hypot(c.x - x, c.z - z) < c.r + r) || (arch?.inWay(x, z, r) ?? false);
     reef.ctx = { terrain, seed, set, keepClear, bommies: options.bommies };
     reef.rocks = new Scatter(
       models.map((m) => ({ name: `rock:${m.id}`, lods: m.lods, material: rockMaterial(m, stone), capacity: [8, 40, 240], near: [2.1, 7.5, 42], shadow: [true, true, true] })),
@@ -67,7 +76,7 @@ export class Reef {
     if (options.corals !== false) {
       const corals = coralSet(media.loaded("coral"), medium, seed);
       reef.species = corals.species.map((s) => s.name);
-      reef.coralCtx = { terrain, seed, rocks: set, samples: models.map((m, i) => samplesOf(m.lods[1] ?? m.lods[0]!, 2600, seed + i * 101)), set: corals, keepClear };
+      reef.coralCtx = { terrain, seed, rocks: set, samples: models.map((m, i) => samplesOf(m.lods[1] ?? m.lods[0]!, 2600, seed + i * 101)), set: corals, keepClear, footings: arch?.footings() };
       reef.corals = new Scatter(corals.kinds, options.lifeReach, 1.5);
       reef.group.add(reef.corals.group);
     }
@@ -141,6 +150,7 @@ export class Reef {
       .map((p) => [Number(p.item.x.toFixed(1)), Number(p.top.toFixed(1)), Number(p.item.z.toFixed(1)), Number(p.wide.toFixed(1))]);
     const grass = this.corals?.group.children.filter((c) => c.name.startsWith("grass")).reduce((n, c) => n + (c as THREE.InstancedMesh).count, 0) ?? 0;
     return {
+      arch: this.arch?.info() ?? null,
       heads,
       grass, built: this.built, rocks: this.rocks?.items ?? 0, rocksDrawn: this.rocks?.drawn ?? [], species: this.species, colonies: this.corals?.items ?? 0, coloniesDrawn: this.corals?.drawn ?? [] };
   }

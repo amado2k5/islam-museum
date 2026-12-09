@@ -2475,16 +2475,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Porites+andrewsi+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429, retry-after 4704 s)"
+    "passed": true,
+    "pending": "rate limited (HTTP 429, retry-after 4704 s)",
+    "record_id": "ld1-1643411885645-1643411923618-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3f6f8839c-3959-4746-8cc1-c47f2ec154b7",
+    "guid": "http://n2t.net/ark:/65665/3f6f8839c-3959-4746-8cc1-c47f2ec154b7",
+    "title": "Porites andrewsi",
+    "usnm_number": "93924",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:be997b55-dd01-484f-9cdf-ed70082e9685",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Porites_andrewsi-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:be997b55-dd01-484f-9cdf-ed70082e9685/Porites_andrewsi-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:be997b55-dd01-484f-9cdf-ed70082e9685/Porites_andrewsi-150k-1024-low.glb",
+     "bytes": 947536,
+     "sha256": "cf5987337eedef3d232a2ad012842593db34c00185b298be3f10b27efe7b9501"
     }
    ],
    "up": [
@@ -2492,7 +2503,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "branching",
+   "up_confidence": "low"
   },
   {
    "id": "porites-evermanni",
@@ -2507,16 +2519,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Porites+evermanni+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411894035-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3db3950b3-c680-4f33-bdeb-cf6cf0a81345",
+    "guid": "http://n2t.net/ark:/65665/3db3950b3-c680-4f33-bdeb-cf6cf0a81345",
+    "title": "Porites evermanni",
+    "usnm_number": "21627",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Porites_evermanni-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d/Porites_evermanni-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d/Porites_evermanni-150k-1024-low.glb",
+     "bytes": 867564,
+     "sha256": "a22baca7198892856a4f739bd6ad8d3bc2ebc6cb81da1313da3e0d1e93470888"
     }
    ],
    "up": [
@@ -2524,7 +2547,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "columnar",
+   "up_confidence": "low"
   },
   {
    "id": "diploria-labyrinthiformis",
@@ -2539,24 +2563,36 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Diploria+labyrinthiformis+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411913321-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3043336fc-ef60-46be-b406-92f5e71c9f4e",
+    "guid": "http://n2t.net/ark:/65665/3043336fc-ef60-46be-b406-92f5e71c9f4e",
+    "title": "Diploria labyrinthiformis",
+    "usnm_number": "74947",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:87738412-3acd-45d1-bff4-3ab67093470e",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "USNM_74947-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:87738412-3acd-45d1-bff4-3ab67093470e/USNM_74947-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:87738412-3acd-45d1-bff4-3ab67093470e/USNM_74947-150k-1024-low.glb",
+     "bytes": 1416584,
+     "sha256": "ec0d683730943b40d75673d2ee3fec16d8c9c90e7d50fd88f50c1de5c64a4785"
     }
    ],
    "up": [
-    0,
+    -90,
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "brain",
+   "up_confidence": "medium"
   },
   {
    "id": "meandrina-meandrites",
@@ -2571,16 +2607,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Meandrina+meandrites+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411558713-1643411571031-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3d960a85a-776e-49bd-8ac0-150a1ba46e75",
+    "guid": "http://n2t.net/ark:/65665/3d960a85a-776e-49bd-8ac0-150a1ba46e75",
+    "title": "Meandrina meandrites",
+    "usnm_number": "1174917",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "USNM_1174917-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42/USNM_1174917-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42/USNM_1174917-150k-1024-low.glb",
+     "bytes": 1613548,
+     "sha256": "a82205bbfdd1293c8fd0e88a53222028b23d3b0528a142a1c9209e5f17a71efd"
     }
    ],
    "up": [
@@ -2588,7 +2635,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "brain",
+   "up_confidence": "medium"
   },
   {
    "id": "lobophyllia-wellsi",
@@ -2603,24 +2651,36 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Lobophyllia+wellsi+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411890887-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/36ce2f1a5-c16e-4995-bba1-e7b4bf6c6328",
+    "guid": "http://n2t.net/ark:/65665/36ce2f1a5-c16e-4995-bba1-e7b4bf6c6328",
+    "title": "Lobophyllia wellsi",
+    "usnm_number": "100258",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:1b636045-956c-44e3-a420-365b8394c74e",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Lobophyllia_wellsi-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:1b636045-956c-44e3-a420-365b8394c74e/Lobophyllia_wellsi-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:1b636045-956c-44e3-a420-365b8394c74e/Lobophyllia_wellsi-150k-1024-low.glb",
+     "bytes": 1143836,
+     "sha256": "18e7ee6b621bafcecd2d07dbf62c8a073ebda5851e4ed4c560bc0d58896385a4"
     }
    ],
    "up": [
-    0,
+    180,
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "foliose",
+   "up_confidence": "low"
   },
   {
    "id": "favia-matthaii",
@@ -2635,16 +2695,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Favia+matthaii+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411897054-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3ea1387e0-6166-444e-a45b-cf5724677baf",
+    "guid": "http://n2t.net/ark:/65665/3ea1387e0-6166-444e-a45b-cf5724677baf",
+    "title": "Favia matthaii",
+    "usnm_number": "38381",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:38525e39-31cd-484f-a09d-974eeeb54047",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Favia_matthaii-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:38525e39-31cd-484f-a09d-974eeeb54047/Favia_matthaii-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:38525e39-31cd-484f-a09d-974eeeb54047/Favia_matthaii-150k-1024-low.glb",
+     "bytes": 1283056,
+     "sha256": "04bb0e84e157600249ce9a66d8e9afa8e3cd8177956effe188247791544b81c8"
     }
    ],
    "up": [
@@ -2652,7 +2723,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "massive",
+   "up_confidence": "low"
   },
   {
    "id": "goniastrea-favulus",
@@ -2667,16 +2739,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Goniastrea+favulus+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411922270-2",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/382be60eb-bff9-45a8-8171-cc9d89cb83aa",
+    "guid": "http://n2t.net/ark:/65665/382be60eb-bff9-45a8-8171-cc9d89cb83aa",
+    "title": "Goniastrea favulus",
+    "usnm_number": "91201",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:009463d3-6f58-4f5b-8e60-915805a876ee",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "USNM_91201-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:009463d3-6f58-4f5b-8e60-915805a876ee/USNM_91201-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:009463d3-6f58-4f5b-8e60-915805a876ee/USNM_91201-150k-1024-low.glb",
+     "bytes": 1494240,
+     "sha256": "96e6ef26c450c583431c49997daaf6261c8badf185715e6b333f975d29b199ed"
     }
    ],
    "up": [
@@ -2684,7 +2767,10 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "massive",
+   "up_confidence": "low",
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
   },
   {
    "id": "astreopora-tabulata",
@@ -2699,16 +2785,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Astreopora+tabulata+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411898104-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3e0f1f4a0-6942-4050-b0a8-aef7c0b62363",
+    "guid": "http://n2t.net/ark:/65665/3e0f1f4a0-6942-4050-b0a8-aef7c0b62363",
+    "title": "Astreopora tabulata",
+    "usnm_number": "44698",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Astreopora_tabulata-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10/Astreopora_tabulata-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10/Astreopora_tabulata-150k-1024-low.glb",
+     "bytes": 1070440,
+     "sha256": "a1f6e064ee1ab96c7960f6571699aa06d4cc5f5ccc1d48c2a85416449d6b6851"
     }
    ],
    "up": [
@@ -2716,7 +2813,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "massive",
+   "up_confidence": "low"
   },
   {
    "id": "agaricia-lamarcki",
@@ -2731,24 +2829,36 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Agaricia+lamarcki+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411899793-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/37d657fef-eacb-46f4-a9c2-d34150352b72",
+    "guid": "http://n2t.net/ark:/65665/37d657fef-eacb-46f4-a9c2-d34150352b72",
+    "title": "Agaricia lamarcki",
+    "usnm_number": "47581",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:ec2c0385-05c2-4591-9550-6e7a810b5d9f",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Agaricia_lamarcki-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:ec2c0385-05c2-4591-9550-6e7a810b5d9f/Agaricia_lamarcki-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:ec2c0385-05c2-4591-9550-6e7a810b5d9f/Agaricia_lamarcki-150k-1024-low.glb",
+     "bytes": 858756,
+     "sha256": "dc410820e75dad3e8fb920be2bb4fde723e1c352a1bbfbc15996c2e2a9e88d6c"
     }
    ],
    "up": [
-    0,
+    -90,
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "foliose",
+   "up_confidence": "low"
   },
   {
    "id": "pavona-cactus",
@@ -2763,16 +2873,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Pavona+cactus+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411912655-2",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3a956f15f-6219-4640-babb-9a425a2562e7",
+    "guid": "http://n2t.net/ark:/65665/3a956f15f-6219-4640-babb-9a425a2562e7",
+    "title": "Pavona cactus",
+    "usnm_number": "74851",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Pavona_cactus-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9/Pavona_cactus-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9/Pavona_cactus-150k-1024-low.glb",
+     "bytes": 1130428,
+     "sha256": "2bb14767b15862ff47017aeb429bd959991fa8ef05f0a38785d961428d0cd883"
     }
    ],
    "up": [
@@ -2780,7 +2901,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "foliose",
+   "up_confidence": "low"
   },
   {
    "id": "echinopora-reflexa",
@@ -2795,16 +2917,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Echinopora+reflexa+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411892733-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/34b2d6440-b952-4fd6-97e5-4a7a9934c757",
+    "guid": "http://n2t.net/ark:/65665/34b2d6440-b952-4fd6-97e5-4a7a9934c757",
+    "title": "Echinopora reflexa",
+    "usnm_number": "164",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "USNM_164-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f/USNM_164-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f/USNM_164-150k-1024-low.glb",
+     "bytes": 1080580,
+     "sha256": "a2ef1f117585619c6657e7aa5f933373a9b78268e49dd58a66afd395550cf287"
     }
    ],
    "up": [
@@ -2812,7 +2945,11 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "foliose",
+   "up_confidence": "medium",
+   "strip_mount": 1,
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
   },
   {
    "id": "merulina-rigida",
@@ -2827,16 +2964,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Merulina+rigida+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411891738-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/36a985e60-1822-484f-8cdd-f8902134e1a7",
+    "guid": "http://n2t.net/ark:/65665/36a985e60-1822-484f-8cdd-f8902134e1a7",
+    "title": "Merulina rigida",
+    "usnm_number": "148",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:43b6bd74-b625-4f52-8319-96398697825f",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "USNM_148-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:43b6bd74-b625-4f52-8319-96398697825f/USNM_148-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:43b6bd74-b625-4f52-8319-96398697825f/USNM_148-150k-1024-low.glb",
+     "bytes": 1450992,
+     "sha256": "90c3e60e82cfb7ff9846330953d80fed16a14be0fd1d52ce441e15dbbd4c1c24"
     }
    ],
    "up": [
@@ -2844,7 +2992,11 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "branching",
+   "up_confidence": "medium",
+   "strip_mount": 1,
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
   },
   {
    "id": "pachyseris-torresiana",
@@ -2859,16 +3011,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Pachyseris+torresiana+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411908725-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3e8971977-8a0a-43b6-8dbc-936c1a9afca0",
+    "guid": "http://n2t.net/ark:/65665/3e8971977-8a0a-43b6-8dbc-936c1a9afca0",
+    "title": "Pachyseris torresiana",
+    "usnm_number": "68298",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:4155a754-0373-4806-b5cc-3b87cd1fe49c",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Pachyseris_torresiana-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:4155a754-0373-4806-b5cc-3b87cd1fe49c/Pachyseris_torresiana-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:4155a754-0373-4806-b5cc-3b87cd1fe49c/Pachyseris_torresiana-150k-1024-low.glb",
+     "bytes": 1063604,
+     "sha256": "a5dc8a8925e3b196927b3ba905c74b188ffce6eb1bc78438f0750c93b5bb7de7"
     }
    ],
    "up": [
@@ -2876,7 +3039,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "plate",
+   "up_confidence": "low"
   },
   {
    "id": "montipora-danae",
@@ -2891,16 +3055,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Montipora+danae+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411896005-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3f530c219-71bf-4aa0-8b00-79bbcd5d76f4",
+    "guid": "http://n2t.net/ark:/65665/3f530c219-71bf-4aa0-8b00-79bbcd5d76f4",
+    "title": "Montipora danae",
+    "usnm_number": "307",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:ff14a4a3-2c3b-4813-976d-b605e1040e80",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Montipora_danae-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:ff14a4a3-2c3b-4813-976d-b605e1040e80/Montipora_danae-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:ff14a4a3-2c3b-4813-976d-b605e1040e80/Montipora_danae-150k-1024-low.glb",
+     "bytes": 997976,
+     "sha256": "a6b907481cf284701bd13ed7a00d9f0b88797785c022f5701e188ea6485f5c91"
     }
    ],
    "up": [
@@ -2908,7 +3083,9 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "encrusting",
+   "up_confidence": "medium",
+   "strip_mount": 1
   },
   {
    "id": "fungia-crassa",
@@ -2923,16 +3100,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Fungia+crassa+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411891639-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3a18fc8ba-c5e2-4038-8258-7082f2026880",
+    "guid": "http://n2t.net/ark:/65665/3a18fc8ba-c5e2-4038-8258-7082f2026880",
+    "title": "Fungia crassa",
+    "usnm_number": "139",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:d1343153-bcdf-497e-9667-fe4ea588b039",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Fungia_crassa-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:d1343153-bcdf-497e-9667-fe4ea588b039/Fungia_crassa-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:d1343153-bcdf-497e-9667-fe4ea588b039/Fungia_crassa-150k-1024-low.glb",
+     "bytes": 1629852,
+     "sha256": "e4be28dec7a5f2ad2c1c0fb6cf6cc2a3d416cebd36f5aa50932f90dee117300c"
     }
    ],
    "up": [
@@ -2940,7 +3128,8 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "mushroom",
+   "up_confidence": "high"
   },
   {
    "id": "fungia-papillosa",
@@ -2955,24 +3144,37 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Fungia+papillosa+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411897022-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3057fefd5-2ba0-4697-975d-29845c93047f",
+    "guid": "http://n2t.net/ark:/65665/3057fefd5-2ba0-4697-975d-29845c93047f",
+    "title": "Fungia papillosa",
+    "usnm_number": "372",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:f109bba4-1915-4e77-bab7-ba14f482ce95",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Fungia_papillosa-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:f109bba4-1915-4e77-bab7-ba14f482ce95/Fungia_papillosa-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:f109bba4-1915-4e77-bab7-ba14f482ce95/Fungia_papillosa-150k-1024-low.glb",
+     "bytes": 1676992,
+     "sha256": "3d784c834455617d4cc4bb5baf50f5d4d6f0d71d4ebfb3982d3f6e229d451761"
     }
    ],
    "up": [
-    0,
+    -90,
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "mushroom",
+   "up_confidence": "high",
+   "up_note": "a mushroom coral lies flat with its mouth to the light: candidate -Y of the orientation renders (the first build stood it on its edge)"
   },
   {
    "id": "goniopora-columna",
@@ -2987,16 +3189,27 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Goniopora+columna+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411903286-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3c25bdf78-ebfa-43d3-8da7-041d9e69932c",
+    "guid": "http://n2t.net/ark:/65665/3c25bdf78-ebfa-43d3-8da7-041d9e69932c",
+    "title": "Goniopora columna",
+    "usnm_number": "5781",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "USNM_5781-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc/USNM_5781-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc/USNM_5781-150k-1024-low.glb",
+     "bytes": 1082404,
+     "sha256": "912c223c557501286371bec67d61df5070aa974b01c0b9dda5c8510ef3dc0e25"
     }
    ],
    "up": [
@@ -3004,7 +3217,11 @@
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "columnar",
+   "up_confidence": "high",
+   "strip_mount": 1,
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)"
   },
   {
    "id": "tubipora-musica",
@@ -3019,24 +3236,40 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Tubipora+musica+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411902268-0",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/36cbbb20c-2717-4bbc-98cf-1d7e5a0c2dbe",
+    "guid": "http://n2t.net/ark:/65665/36cbbb20c-2717-4bbc-98cf-1d7e5a0c2dbe",
+    "title": "Tubipora musica",
+    "usnm_number": "558",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:6efd0a97-ef3c-4903-a48c-acb6055d5130",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "USNM_558-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:6efd0a97-ef3c-4903-a48c-acb6055d5130/USNM_558-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:6efd0a97-ef3c-4903-a48c-acb6055d5130/USNM_558-150k-1024-low.glb",
+     "bytes": 1374372,
+     "sha256": "4273a42f2cc36256450b8b631f25bf745e1700b0c9397e2ff07a5f62e161e3d7"
     }
    ],
    "up": [
-    0,
+    -90,
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "pipe",
+   "up_confidence": "medium",
+   "strip_mount": "flat",
+   "unit_scale": 0.001,
+   "unit_note": "scan is in millimetres (bounding box 70-285 units)",
+   "cut_below_frac": 0.2
   },
   {
    "id": "heliopora-coerulea",
@@ -3054,7 +3287,7 @@
     "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Heliopora+coerulea+3d&api_key=DEMO_KEY&rows=10",
     "checked": "2026-12-08",
     "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "pending": "rate limited (HTTP 429, retry-after 17281 s)"
    },
    "files": [
     {
@@ -3083,24 +3316,36 @@
    "quality": "Low",
    "licence": "CC0",
    "licence_evidence": {
-    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=Mussa+costata+3d&api_key=DEMO_KEY&rows=10",
+    "api": "https://api.si.edu/openaccess/api/v1.0/search?q=%28Agaricia+OR+Astreopora+OR+Diploria+OR+Echinopora+OR+Favia+OR+Fungia+OR+Goniastrea+OR+Goniopora+OR+Heliopora+OR+Lobophyllia+OR+Meandrina+OR+Merulina+OR+Montipora+OR+Mussa+OR+Pachyseris+OR+Pavona+OR+Porites+OR+Tubipora%29+AND+3d&api_key=DEMO_KEY&rows=1000&start=0",
     "checked": "2026-12-08",
-    "passed": null,
-    "pending": "rate limited (HTTP 429) earlier in this run"
+    "passed": true,
+    "pending": "rate limited (HTTP 429) earlier in this run",
+    "record_id": "ld1-1643411885645-1643411896732-1",
+    "unitCode": "NMNHINV",
+    "record_link": "http://n2t.net/ark:/65665/3e0c0be23-88a1-44da-aee3-228f837f9241",
+    "guid": "http://n2t.net/ark:/65665/3e0c0be23-88a1-44da-aee3-228f837f9241",
+    "title": "Mussa costata",
+    "usnm_number": "43",
+    "media_content": "https://3d-api.si.edu/voyager/3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760",
+    "media_usage_access": "CC0",
+    "metadata_usage_access": "CC0"
    },
    "files": [
     {
      "role": "glb",
      "name": "Mussa_costata-150k-1024-low.glb",
-     "url": "https://3d-api.si.edu/content/document/3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760/Mussa_costata-150k-1024-low.glb"
+     "url": "https://3d-api.si.edu/content/document/3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760/Mussa_costata-150k-1024-low.glb",
+     "bytes": 1209600,
+     "sha256": "67cc5d67e4df1f90e010109f0727808d8be463815d51f438e63fcb7a09ff9e7f"
     }
    ],
    "up": [
-    0,
+    180,
     0,
     0
    ],
-   "growth_form": null
+   "growth_form": "foliose",
+   "up_confidence": "low"
   }
  ]
 }

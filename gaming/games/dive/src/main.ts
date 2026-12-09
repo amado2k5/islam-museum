@@ -77,7 +77,7 @@ async function start(): Promise<void> {
   // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
   const courtAt = query.get("court") !== "off" ? world.signatures.find((s) => s.key === "rosette-reef") : undefined;
   const reef = await Reef.create(terrain, world.seed, media, stage.medium, {
-    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined,
+    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, arch: query.get("arch") !== "off" ? { x: -7.5, z: 464 } : undefined,
     rockReach: Math.min(130, stage.quality.reach * 0.4),
     lifeReach: quality.tier === "ultra" || quality.tier === "high" ? 70 : 45,
     clearings: world.signatures.filter((s) => s.e === "reef").map((s) => ({ x: s.p[0], z: s.p[2], r: 12.5 })),

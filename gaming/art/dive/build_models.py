@@ -98,7 +98,7 @@ def blender_stage(asset_id):
     if kind == "coral" and a.get("strip_mount"):
         img = bpy.data.images.load(str(tex["colour"]))
         img.colorspace_settings.name = "sRGB"
-        stripped = strip_mounts(mesh, img)
+        stripped = strip_mounts(mesh, img, dark_ok=a["strip_mount"] != "flat", cut_below=a.get("cut_below_frac", 0.0))
     if stripped:
         # the mount sat under the specimen in the scan: the base of the coral is now the lowest point
         vs = [v.co for v in mesh.vertices]
@@ -173,7 +173,7 @@ def blender_stage(asset_id):
     print("BUILT", asset_id, info["triangles"], info["bbox_m"])
 
 
-def strip_mounts(mesh, image, threshold=0.10):
+def strip_mounts(mesh, image, threshold=0.10, dark_ok=True, cut_below=0.0):
     """Some scans carry their display mount, a black block joined to the specimen. Remove the faces whose texture
     (sampled at the face centre's UV) is nearly black, then keep only the largest connected piece. Only used for scans
     marked "strip_mount": true in sources.json, each checked by eye in the previews. Returns a report."""
@@ -195,6 +195,8 @@ def strip_mounts(mesh, image, threshold=0.10):
         c = px[min(h - 1, max(0, int(v * h))), min(w - 1, max(0, int(u * w))), :3]
         lum = 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]  # texture pixels are linear in Blender
         zc = sum(v.co.z for v in f.verts) / len(f.verts)
+        if not dark_ok:
+            continue
         if lum < threshold or (lum < 0.30 and zc < z_cut):  # black anywhere, or darkish in the lowest fifth (the block's rim)
             dark.append(f)
     n_dark = len(dark)
@@ -202,7 +204,7 @@ def strip_mounts(mesh, image, threshold=0.10):
     # the block's remaining walls are flat: flood-fill faces whose neighbours differ by under 3 degrees and drop big flat regions
     import math
     bm.faces.ensure_lookup_table()
-    cos_t = math.cos(math.radians(3.0))
+    cos_t = math.cos(math.radians(3.0 if dark_ok else 8.0))
     done, flat = set(), []
     for f0 in bm.faces:
         if f0.index in done:
@@ -217,9 +219,17 @@ def strip_mounts(mesh, image, threshold=0.10):
                     if g.index not in done and g.normal.dot(f0.normal) > cos_t and g.normal.dot(f.normal) > cos_t:
                         done.add(g.index)
                         stack.append(g)
-        if len(region) >= 120:
+        if len(region) >= (120 if dark_ok else 40):
             flat.extend(region)
     n_flat = len(flat)
+    if not dark_ok:  # also drop long thin slivers of the block's edges in the lowest third
+        for f in bm.faces:
+            if f.is_valid and sum(v.co.z for v in f.verts) / 3 < z_lo + 0.33 * (z_cut - z_lo) / 0.22 and max(e.calc_length() for e in f.edges) ** 2 > 12 * max(f.calc_area(), 1e-12):
+                flat.append(f)
+    if cut_below:  # `cut_below_frac` in sources.json: slice off the lowest part of the height (the block's remains)
+        zc_cut = z_lo + cut_below * (max(zs) - z_lo)
+        flat += [f for f in bm.faces if sum(v.co.z for v in f.verts) / len(f.verts) < zc_cut]
+    flat = list({f.index: f for f in flat}.values())
     bmesh.ops.delete(bm, geom=flat, context="FACES")
     bm.verts.ensure_lookup_table()
     seen, parts = set(), []

@@ -6,7 +6,7 @@
 // the faces of the wall are built of them too. Every rock is half in the ground, so none sits on the sand like a
 // thing put down. Where each stands comes from the seed and the place alone: the same reef on every machine.
 import * as THREE from "three/webgpu";
-import { attribute, cameraWorldMatrix, dot, float, max, mix, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalMap, normalize, positionWorld, smoothstep, sqrt, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
+import { attribute, cameraViewMatrix, cameraWorldMatrix, dot, float, max, mix, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, normalMap, normalize, normalWorld, positionWorld, smoothstep, sqrt, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
 import { REEF, type Terrain, patchReefsIn, reefShare } from "../../data/terrain";
 import type { Model, Pair } from "../media";
 import { luma, reefGrowth, triplanar } from "../surfaces";
@@ -64,6 +64,43 @@ export function rockMaterial(model: Model, stone: Pair): THREE.MeshStandardNodeM
   material.colorNode = colour;
   material.normalNode = transformNormalToView(normalize(mix(near.normal, far.normal, 0.25)));
   material.roughnessNode = near.rough.mul(0.3).add(0.64);
+  material.metalnessNode = float(0);
+  return material;
+}
+
+/**
+ * The same reef rock on a shape that is not a scan (a span of rock built by rule, view/reef/arch.ts): its own
+ * normal where a scan has its normal map, and the depth of its own hollows (the `cavity` its maker measured) where
+ * a scan has the dark of its photographed cracks. `life` is how much of the reef's crust it carries.
+ */
+export function builtRockMaterial(stone: Pair, life: number): THREE.MeshStandardNodeMaterial {
+  const material = new THREE.MeshStandardNodeMaterial();
+  const relief = normalWorld;
+  const p = positionWorld;
+  const cavity = attribute("cavity", "float") as unknown as F;
+  // the ground's own recipe for rock (view/floor.ts), so a span and the spur it springs from are one stone;
+  // a second, closer reading of the same photograph gives it grain at arm's length
+  const k = triplanar(stone, p.mul(0.23), relief, 1.3);
+  const close = triplanar(stone, p.mul(0.71).add(vec3(0.37, 0.11, 0.73)), relief, 1.1);
+  const grain = luma(close.colour).div(0.3).mul(0.45).add(0.55);
+  // the hollows are dark, and what looks down sees no sky at all
+  const under = smoothstep(0.3, -0.55, relief.y);
+  const shade = float(1.08).sub(cavity.mul(0.6)).mul(mix(float(1), float(0.6), under));
+  const limestone: V3 = k.colour.mul(vec3(1.06, 1.02, 0.96)).mul(grain).mul(shade);
+  let colour = reefGrowth(limestone, p, relief.y);
+  // sponge and crust in patches with broken edges; thickest in the shade, where no coral crowds them out
+  const warp = mx_noise_vec3(p.mul(2.3)).mul(0.35).add(mx_noise_vec3(p.mul(7.3)).mul(0.11));
+  const cells = mx_worley_noise_float(p.mul(1.7).add(warp)).add(mx_noise_float(p.mul(14)).mul(0.05));
+  const which = mx_noise_float(p.mul(0.9).add(vec3(5.5, 1.2, 8.8)));
+  const where = smoothstep(0.1, 0.3, mx_noise_float(p.mul(0.37).add(vec3(2.2, 9.1, 4.4)))).mul(under.mul(0.5).add(0.55));
+  const crust = smoothstep(0.31, 0.22, cells).mul(where).mul(life).min(1);
+  const crustColour = mix(mix(vec3(0.5, 0.17, 0.04), vec3(0.32, 0.05, 0.1), smoothstep(-0.3, 0.1, which)), vec3(0.2, 0.1, 0.34), smoothstep(0.15, 0.5, which)).mul(grain.mul(0.7).add(0.3)).mul(shade.mul(0.5).add(0.5));
+  colour = mix(colour, crustColour, crust.mul(0.82));
+  const settled = smoothstep(0.86, 0.98, relief.y).mul(smoothstep(-0.2, 0.5, mx_noise_float(p.mul(0.9))));
+  colour = mix(colour, vec3(0.78, 0.74, 0.64), settled.mul(0.5));
+  material.colorNode = colour;
+  material.normalNode = (cameraViewMatrix as unknown as { transformDirection(v: V3): V3 }).transformDirection(normalize(mix(k.normal, close.normal, 0.4)));
+  material.roughnessNode = k.rough.mul(0.3).add(0.62);
   material.metalnessNode = float(0);
   return material;
 }

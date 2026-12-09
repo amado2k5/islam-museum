@@ -22,8 +22,10 @@ function tangent(d: V3, strength: number): V3 {
 }
 
 /** Three projections, blended. `p` is the position already multiplied by tiles-per-metre. */
-export function triplanar(pair: Pair, p: V3, n: V3, strength = 1, sharp = 5): Surface {
-  const w0 = pow(abs(n), vec3(sharp, sharp, sharp));
+export function triplanar(pair: Pair, p: V3, n: V3, strength = 1, sharp = 5, facing: V3 = n): Surface {
+  // (`facing` chooses between the three projections; it is the true face of the surface where the shape's own
+  // normal has been smoothed across a steep step, or a wall would be painted from above and smear)
+  const w0 = pow(abs(facing), vec3(sharp, sharp, sharp));
   const w = w0.div(w0.x.add(w0.y).add(w0.z));
   const ux = vec2(p.z, p.y);
   const uy = vec2(p.x, p.z);

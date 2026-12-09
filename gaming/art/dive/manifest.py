@@ -43,7 +43,7 @@ def files_for(a):
     if a["kind"] == "texture":
         return [f"tex/{i}_{x}{s}.webp" for x in "cn" for s in ("", ".1k")]
     sub = "coral" if a["kind"] == "coral" else "rock"
-    out = [f"models/{sub}/{i}.lod{n}.glb" for n in range(3)]
+    out = [f"models/{sub}/{i}.lod{n}.glb" for n in range(4 if a["kind"] == "coral" else 3)]
     out += [f"models/{sub}/{i}_{x}{s}.webp" for x in "cn" for s in ("", ".1k")]
     return out
 
