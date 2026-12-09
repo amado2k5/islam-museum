@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.3.0 — 2026-12-08
 
 ### Added
+- Four event pages: Ghazni (1117, Bahram-Shah over Arslan-Shah), Abraq (632, Ikrima's pursuit of Musaylima's men), Martqopi (1625, the Georgian victory over the Safavid army) and Kassala (1894, the Italian capture from the Mahdists).
 - Four event pages: Urmia (1605, Shah Abbas over the Ottoman army), Herat (1598, the Safavid retaking from the Uzbeks), Ochmatow (1644, the Polish victory over the Crimean Tatars) and Akhaltsikhe (1853, the Ottoman stand in the Crimean War). Urmia and Herat cite Wikidata because the record's listed Ibn al-Athir source predates the events.
 - Four event pages: the siege of Taliqan (1221, Mongols and Khwarazmians), al-Qarn (742, the Umayyads suppressing the Berber revolt), the capture of Tabriz (1514, Selim I after Chaldiran) and Ghazdewan (1512, Babur and the Qizilbash against the Uzbeks).
 - Four event pages: Rovine (1394, Mircea the Elder against Bayezid I), the Ramganga (1020, Mahmud of Ghazna's Indian campaigns), Trancoso (1140, a Portuguese-Almoravid clash) and Nakhiduri (1599, an Ottoman-Georgian clash).
