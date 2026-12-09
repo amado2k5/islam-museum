@@ -1,0 +1,57 @@
+id: figure/muslim-births-share-2010-2015
+class: figure
+label:
+  ar: حصة المواليد المسلمين ٢٠١٠-٢٠١٥
+  en: The Muslim share of births, 2010-2015
+  ur: مسلمانوں کے نوزائیدہ بچوں کا حصہ، 2010-2015
+  fr: La part des naissances musulmanes, 2010-2015
+  es: La proporción de nacimientos musulmanes, 2010-2015
+  tr: Müslüman doğumlarının payı, 2010-2015
+  id: Bagian kelahiran Muslim, 2010-2015
+summary:
+  ar: واحد وثلاثون بالمئة من مواليد العالم بين ٢٠١٠ و٢٠١٥ قُدّروا لأمهات مسلمات في تقرير بيو ٢٠١٧ — نسبة أعلى من حصة المسلمين من مجموع السكان سنة ٢٠١٥ ⁦(٢٤٪)⁩، والفترات خمس سنوات من منتصف سنة إلى منتصف سنة.
+  en: Thirty-one percent of the world’s babies between 2010 and 2015 were estimated to have been born to Muslim mothers in Pew’s 2017 report — higher than the Muslim share of the whole population in 2015 (24%); the periods are five-year midyear-to-midyear spans.
+  ur: پیو کی 2017 رپورٹ میں 2010 اور 2015 کے درمیان دنیا کے نوزائیدہ بچوں میں سے اکتیس فیصد مسلمان ماؤں کے ہاں پیدا ہوئے — 2015 میں مجموعی آبادی میں مسلمانوں کے حصہ 24 فیصد سے زیادہ؛ مدتیں وسط سال سے وسط سال تک پانچ پانچ سال ہیں۔
+  fr: Trente et un pour cent des naissances mondiales entre 2010 et 2015 sont estimées être nées de mères musulmanes dans le rapport Pew 2017 — plus que la part musulmane de la population totale en 2015 (24 %) ; les périodes sont des intervalles de cinq ans de milieu d’année à milieu d’année.
+  es: El treinta y un por ciento de los bebés del mundo entre 2010 y 2015 se estima que nacieron de madres musulmanas en el informe Pew 2017 — más que la proporción musulmana de la población total en 2015 (24 %); los periodos son intervalos de cinco años de mediados de año a mediados de año.
+  tr: Pew’in 2017 raporuna göre 2010-2015 arasında dünyadaki bebeklerin yüzde otuz biri Müslüman annelerden doğdu — 2015’te toplam nüfus içindeki Müslüman payından (%24) yüksek; dönemler yıl ortasından yıl ortasına beşer yıllık aralıklardır.
+  id: Tiga puluh satu persen bayi dunia antara 2010 dan 2015 diperkirakan lahir dari ibu Muslim dalam laporan Pew 2017 — lebih tinggi daripada bagian Muslim dalam keseluruhan populasi pada 2015 (24%); periode tersebut rentang lima tahun dari pertengahan tahun ke pertengahan tahun.
+unit:
+  ar: بالمئة
+  en: percent
+  ur: فیصد
+  fr: pour cent
+  es: por ciento
+  tr: yüzde
+  id: persen
+nature: estimate
+counted:
+  label:
+    ar: مواليد العالم لأمهات مسلمات ٢٠١٠-٢٠١٥
+    en: the world’s babies born to Muslim mothers, 2010-2015
+    ur: دنیا کے وہ نوزائیدہ بچے جو مسلمان ماؤں کے ہاں پیدا ہوئے، 2010-2015
+    fr: les naissances mondiales de mères musulmanes, 2010-2015
+    es: los bebés del mundo nacidos de madres musulmanas, 2010-2015
+    tr: Müslüman annelerden doğan dünya bebekleri, 2010-2015
+    id: bayi dunia yang lahir dari ibu Muslim, 2010-2015
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/pew-changing-religious-landscape-2017
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch14-2026-12-09
+  source: numbers lane batch 14 (docs/plan/98-numbers-browser.md); exact-form counts reproduced programmatically against the frozen Tanzil text; structural metadata parsed from Tanzil quran-data.xml v1.0; demographic figures read from Pew 2017
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: 2010/2015
+    calendar: gregorian
+    precision: year
+    status: historical
+value: 31

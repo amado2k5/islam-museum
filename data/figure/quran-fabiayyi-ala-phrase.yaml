@@ -1,0 +1,66 @@
+id: figure/quran-fabiayyi-ala-phrase
+class: figure
+label:
+  ar: «فبأي آلاء ربكما تكذبان» في المصحف
+  en: The exact phrase “fa-bi-ayyi ala’i rabbikuma tukadhdhiban” in the mushaf
+  ur: مصحف میں «فبأي آلاء ربكما تكذبان»
+  fr: La formulation exacte « fa-bi-ayyi ala’i rabbikuma tukadhdhiban » dans le mushaf
+  es: La formulación exacta «fa-bi-ayyi ala’i rabbikuma tukadhdhiban» en el mushaf
+  tr: Muşaftaki tam “fa-bi-ayyi ala’i rabbikuma tukadhdhiban” ifadesi
+  id: Formulasi persis “fa-bi-ayyi ala’i rabbikuma tukadhdhiban” dalam mushaf
+summary:
+  ar: ٣١ مرة يرد فيها التركيب المحدد «فبأي آلاء ربكما تكذبان» في المصحف — تعداد المتحف على النص المجمد من تنزيل
+    الإملائي، بعدّ الكلمات المتتابعة كما كُتبت تمامًا، لا بكل تركيب قريب أو مكافئ.
+  en: 31 times the exact phrase “fa-bi-ayyi ala’i rabbikuma tukadhdhiban” occurs in the mushaf — the museum’s enumeration
+    over the frozen Tanzil simple-clean text, counting the consecutive words exactly as written, not every nearby
+    or equivalent construction.
+  ur: مصحف میں «فبأي آلاء ربكما تكذبان» کا مقررہ ترکیب ٣١ بار آیا ہے — تنزیل کے منجمد سادہ متن پر عجائب گھر کی شمار،
+    مسلسل کلمات کو بالکل جوں کا توں گن کر، نہ کہ ہر قریب یا ہم معنی ترکیب کو۔
+  fr: 31 fois, la formulation exacte « fa-bi-ayyi ala’i rabbikuma tukadhdhiban » apparaît dans le mushaf — dénombrement
+    du musée sur le texte Tanzil simple-clean gelé, comptant les mots consécutifs exactement comme écrits, non toute
+    construction voisine ou équivalente.
+  es: 31 veces aparece la formulación exacta «fa-bi-ayyi ala’i rabbikuma tukadhdhiban» en el mushaf — enumeración
+    del museo sobre el texto Tanzil simple-clean congelado, contando las palabras consecutivas exactamente como
+    están escritas, no toda construcción cercana o equivalente.
+  tr: Tam “fa-bi-ayyi ala’i rabbikuma tukadhdhiban” ifadesi mushafta 31 kez geçer — dondurulmuş Tanzil simple-clean
+    metni üzerinde müzenin sayımı; art arda gelen kelimeler yazıldığı gibi sayıldı, yakın veya eşdeğer her yapı
+    değil.
+  id: Formulasi persis “fa-bi-ayyi ala’i rabbikuma tukadhdhiban” muncul 31 kali dalam mushaf — enumerasi museum
+    atas teks Tanzil simple-clean yang dibekukan, menghitung kata-kata yang berurutan persis seperti tertulis, bukan
+    setiap susunan yang dekat atau setara.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد التركيب المحدد «فبأي آلاء ربكما تكذبان»
+    en: occurrences of the exact phrase “fa-bi-ayyi ala’i rabbikuma tukadhdhiban”
+    ur: ترکیب «فبأي آلاء ربكما تكذبان» کے مقررہ مواقع
+    fr: occurrences de la formulation exacte « fa-bi-ayyi ala’i rabbikuma tukadhdhiban »
+    es: apariciones de la formulación exacta «fa-bi-ayyi ala’i rabbikuma tukadhdhiban»
+    tr: tam “fa-bi-ayyi ala’i rabbikuma tukadhdhiban” ifadesinin geçtiği yerler
+    id: kemunculan formulasi persis “fa-bi-ayyi ala’i rabbikuma tukadhdhiban”
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch16-2026-12-09
+  source: numbers lane batch 16 (docs/plan/98-numbers-browser.md); exact consecutive-phrase counts reproduced programmatically
+    against the frozen Tanzil simple-clean text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 31

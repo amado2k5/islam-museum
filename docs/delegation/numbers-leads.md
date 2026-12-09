@@ -218,10 +218,148 @@ in bare+clitic counting vs the popular 43); the 2020 COVID Hajj figure (1,000 vs
 incompatible across sources); the 2,699 Allah count (frozen-text counting gives 2,265 bare /
 2,650 with clitics — the concordance methodology needs pinning down before writing).
 
-## Batch 4 — staged, awaiting the gate chain (8 December 2026)
+## Batch 4 — landed (8 December 2026)
 
 Three records written and verified verbatim against Sahih al-Bukhari (5003 and 4078 on
-sunnah.com), staged in `/tmp/numbers-batch4-staging/` because the gate chain
-(validate → build → test → coverage) is running and data/ must not change mid-build:
-quran-collectors-lifetime (4), bir-mauna-qurra (70), yamama-qurra (70 — the martyrdom
-that prompted Abu Bakr's compilation). Landing instructions in the staging README.
+sunnah.com) landed after the gate chain: quran-collectors-lifetime (4),
+bir-mauna-qurra (70), yamama-qurra (70 — the martyrdom that prompted Abu Bakr's
+compilation).
+
+## Research round 2 — browser fallback (9 December 2026)
+
+The founder's Mac browser workspace was again inaccessible to the browser tool
+("workspace is not on screen"), so no Gemini or ChatGPT tab was opened and none had to
+be closed. The round continued by direct web verification instead:
+
+- Tanzil's `quran-data.xml` v1.0 was downloaded and parsed directly: 86 suras marked
+  Meccan, 28 Medinan, 556 ruku rows, 240 hizb-quarter rows, 7 manazil rows, 604 page rows
+  and 15 sajda rows. Batch 14 lands the first three as dataset-scoped enumerations.
+- Pew's 2017 *Changing Global Religious Landscape* page was re-read directly: births to
+  Muslim mothers were an estimated 31% of world births in 2010-2015; projections are
+  225m Muslim births in 2030-2035 (against 224m Christian) and 232m in 2055-2060
+  (against 226m Christian). Batch 14 lands the three Muslim-side figures.
+- Corpus Coranicum's manuscripts page currently states more than 50,000 page entries,
+  more than 1,500 fragments, more than 95 collections and more than 30,000 images;
+  a 2025 article by Michael Marx states more than 50,000 images of more than 2,400
+  fragments. Because the live page says "more than" without a closed count, this stays
+  a lead for a ranged/variant card rather than being padded into an exact figure.
+
+Batch 14 also carries eighteen exact-form enumerations over the frozen Tanzil
+simple-clean text. Method: count the exact orthographic form standalone or with only
+the defined clitics wa/fa/bi/ka and their combinations when the exact spelling is
+preserved; li- is outside the exact-form count because it assimilates the definite
+article's alif (للكتاب rather than ل+الكتاب). Root derivatives and unrelated words are
+excluded. The counts were independently recomputed after generation, and then
+re-derived again in-session from the frozen `text_search` fields of all 6,236
+`data/passage/quran-*` records after the clitic wording was corrected:
+al-Islam 4, al-iman 14 (7 standalone), al-taqwa 9 (6), al-sabirin 14 (10), al-ilm 28,
+al-alamin 61, al-din 50 (47), al-kitab 176 (163), al-rasul 55 (45), al-ard 444 (287),
+al-sama 118 (109), al-samawat 185 (182), al-nur 13 (10), al-rahma 6, al-malaika 53 (38),
+al-shaytan 63, al-masjid 17 (15), al-Kaaba 2.
+## Batch 14 — landed (9 December 2026)
+
+Twenty-four figure records and one new source record (`source/tanzil-quran-metadata`):
+the Tanzil dataset-scoped structural counts (`quran-meccan-surahs` 86,
+`quran-medinan-surahs` 28, `quran-rukus` 556), the three Pew birth figures
+(`muslim-births-share-2010-2015` 31%, `muslim-births-projection-2030-2035` 225m,
+`muslim-births-projection-2055-2060` 232m), and the eighteen exact-form enumerations
+listed above (`quran-islam-named` through `quran-kaaba-named`). In-session verification
+before landing: every exact-form count was recomputed from the frozen Tanzil
+simple-clean text with the stated clitic rule; `quran-data.xml` v1.0 was fetched again
+and its rows recounted (86 Meccan, 28 Medinan, 556 ruku rows); the Pew page was re-read
+and the three demographic figures matched its text exactly. No honorifics found; every
+label, summary, unit and counted label carries all seven languages.
+
+## Research round 3 — Gemini (9 December 2026, Mac browser)
+
+A new Gemini tab was opened on the founder's Mac browser, the structured top-numbers
+prompt was sent, the response table was harvested, and the tab was closed. Gemini was
+not signed in, but did answer. A new ChatGPT tab was then opened only to check the
+composer: it held another lane's unsent Entering Islam draft, so it was closed untouched
+and the ChatGPT round remains deferred under the founder's tab-protection rule. These
+are LEADS only: several of Gemini's citations are weak or second-hand (Wikipedia,
+content farms, or unnamed pages), so nothing below is a fact for the museum until a
+defined source is checked. Leads that duplicate records already landed are not repeated
+here.
+
+- Qur'an/manuscripts: Sana'a palimpsest radiocarbon ranges and fragment/manuscript
+  assignment counts; the single surviving copy of the Paganini 1537-38 printed Qur'an;
+  Corpus Coranicum's open counts remain a ranged lead.
+- Prophet's life: lunar ages 40/53/63 in the classical sira; Badr's 313-317 men with
+  2 horses and 70 camels; the Trench's c.3,000 defenders against c.10,000 attackers
+  with Watt's lower variant.
+- Places: Zamzam well's documented depth and diameter (Saudipedia lead); Hajj 1447/2026
+  total 1,707,301 pilgrims per GASTAT (volatile, as_of); Hassan II Mosque's 210 m
+  minaret and capacity figures; Cordoba's 856 surviving columns against the reported
+  original 1,293.
+- Umma: current population estimates and regional shares (CrescentRating lead, weaker
+  than Pew); national mosque counts for Indonesia, Egypt and Turkey need official
+  registries, not the secondary page Gemini named.
+- Civilization and wonders: al-Qarawiyyin's traditional 859 founding with the modern
+  institutional caveat; al-Azhar's 970-972 foundation and c.988 teaching expansion;
+  al-Khwarizmi's algebra c.820-825; Ibn al-Haytham's seven books of Optics, 1011-1021;
+  al-Jazari's fifty devices completed 1206; al-Kindi's frequency-analysis manuscript
+  c.850; the Maragheh manuscript-rescue figure (contested chronicler tradition).
+- Qur'an-internal: Gemini repeated the popular 77,439/77,430 word-count variants and
+  a 1,719 count for qala. The museum's own frozen-text enumerations already landed or
+  are being computed more rigorously; these stay leads unless reconciled with a defined
+  methodology.
+## Batch 15 — landed (9 December 2026)
+
+Twenty further exact-form enumerations over the frozen Tanzil simple-clean text, each
+independently recomputed after generation with the batch-14 clitic rule: al-huda 30
+(22 standalone), al-nas 190 (182), al-siyam 3, al-hajj 9 (7), al-adl 6 (0), al-tawba 4,
+al-sabr 4 (0), al-adhab 92 (85), al-qulub 6, al-samʿ 11, al-basar 8 (6), al-fu’ad 2 (1),
+al-rusul 19 (18), al-anbiya’ 3, al-insan 58, al-jinn 22 (19), al-ins 15 (6),
+al-shayatin 15 (13), al-mu’minin 86 (78), al-kafirin 56 (52). These are orthographic
+exact-form counts only, never claims about every derivative or every semantic occurrence.
+
+## Research round 4 — Gemini (9 December 2026, Mac browser)
+
+A fresh Gemini tab was opened, the prompt asked for twelve new quantitative facts with
+strong sources and excluded the already landed examples, the response table was harvested,
+and the tab was closed. Gemini was not signed in. These are LEADS only: even where a strong
+institution is named, no number below is a museum fact until the source itself is opened,
+the statement and units are checked, and a source record is written.
+
+- Minaret of Jam: 65 m above a 9 m octagonal base; inscription completion 1194 CE;
+  UNESCO WHC list 211rev, https://whc.unesco.org/en/list/211/ (high-confidence lead).
+- Kuwait Towers: tallest tower 185 m; late twentieth century, Aga Khan Award 1980;
+  UNESCO tentative listing 5933, https://whc.unesco.org/en/tentativelists/5933/ (high).
+- Great Mosque of Kairouan: minaret height 32 m; ninth-century Aghlabid rebuilding;
+  Museum With No Frontiers / Discover Islamic Art monument page (high).
+- Sultan Hasan complex, Cairo: polygonal footprint 7,906 m², south minaret 81.60 m,
+  mausoleum dome 48 m; completed AH 764 / 1362 CE; Museum With No Frontiers (high).
+- Roda Island Nilometer: central octagonal marble measuring pillar 16 cubits (10.50 m);
+  AH 247 / 861 CE, restored AH 259 / 873 CE; Museum With No Frontiers (high).
+- Museum of Islamic Art, Berlin inv. I.4465: marble gravestone fragment 56 × 106 cm,
+  deep-relief Kufic, AH third-fourth / ninth-tenth century CE; Museum With No Frontiers (high).
+- Topkapı Scroll MS H.1956: 114 individual geometric architectural ornament patterns;
+  late fifteenth-sixteenth century; Getty Publications, Gülru Necipoğlu edition (high).
+- al-Sufi's Book of Fixed Stars: 48 constellations (21 northern, 12 zodiac, 15 southern),
+  composed c.964 CE, oldest surviving copy dated 1125 CE; Hafez 2010 thesis edition (high,
+  but the thesis itself must be checked before use).
+- Taylor-Schechter Cairo Geniza Collection at Cambridge: about 190,000 manuscript and
+  document fragments, late ninth-nineteenth centuries; a BAM/Cambridge materials study is
+  the lead, but Cambridge University Library's own collection page would be stronger.
+- al-Biruni's Earth-radius measurement: horizon dip 34 arcminutes from a 652.1-cubit
+  mountain, derived radius about 12.85 million cubits (about 6,340 km on one cubit
+  conversion); only a secondary mathematical-geodesy article was named (medium-high; needs
+  Mercier or a critical edition).
+- Ottoman cash waqfs in Bursa court records: 1,559 of 1,563 evaluated waqfs returned
+  9-12% profit-to-capital, 1667-1805; archival-study PDF lead citing Çizakça 1993
+  (medium-high; inspect the study and edition).
+- Mimar Sinan mosques: 48 masonry domed mosques attributed to Sinan in a 2025
+  architectural-classification analysis of 107 mosque entries across three treatises
+  (medium-high; attribution sorting must be examined).
+
+## Batch 16 — prepared and verified (9 December 2026)
+
+Eight exact consecutive-phrase enumerations over the frozen Tanzil simple-clean text,
+each recomputed after generation against the YAML value: ya ayyuha al-nas 20;
+al-hamdu lillah 21 exactly as written (23 when two wa-initial occurrences are included);
+subhan Allah 5 exactly (9 including two wa-initial and two fa-initial occurrences);
+fa-bi-ayyi ala'i rabbikuma tukadhdhiban 31; sirat mustaqim 23; ʿadhab alim 37 exactly
+(46 including seven bi-initial and two wa-initial occurrences); ghafur rahim 42;
+al-ʿAziz al-Hakim 29. The primary count is the exact token sequence as written in
+simple-clean; broader clitic-inclusive totals are variants, not semantic claims.

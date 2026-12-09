@@ -1,0 +1,74 @@
+id: quote/ibn-sina-requested-to-compose-canon
+class: quote
+label:
+  ar: "فقد التمس مني بعض خلص إخواني ... أن أصنف في الطب كتاباً مشتملاً على قوانينه الكلّية والجزئيّة ... فأسعفته بذلك"
+  en: "Some of my closest brothers asked me ... to compose in medicine a book comprising its universal and particular rules ... and I granted him that."
+  ur: "میرے بعض مخلص بھائیوں نے مجھ سے التجا کی ... کہ میں طب میں ایک ایسی کتاب تصنیف کروں جو اس کے کلی اور جزوی قوانین پر مشتمل ہو ... میں نے اس کی التجا پوری کی۔"
+  fr: "Certains de mes frères les plus proches m’ont demandé ... de composer en médecine un livre comprenant ses règles universelles et particulières ... et je le lui ai accordé."
+  es: "Algunos de mis hermanos más cercanos me pidieron ... que compusiera en medicina un libro que reuniera sus reglas universales y particulares ... y se lo concedí."
+  tr: "En yakın kardeşlerimden bazıları benden ... tıbbın genel ve özel kurallarını içeren bir kitap yazmamı istedi ... ben de bu isteğini yerine getirdim."
+  id: "Sebagian saudaraku yang paling dekat meminta kepadaku ... untuk menyusun sebuah kitab kedokteran yang memuat kaidah-kaidah umum dan khususnya ... dan aku memenuhi permintaannya."
+summary:
+  ar: "يذكر ابن سينا في خطبة القانون أن تأليف الكتاب جاء استجابة لطلب بعض إخوانه."
+  en: "In the preface to the Canon, Ibn Sina says that he wrote the book in response to a request from some of his companions."
+  ur: "قانون کے دیباچے میں ابن سینا بتاتے ہیں کہ یہ کتاب بعض رفیقوں کی درخواست پر تصنیف کی گئی۔"
+  fr: "Dans la préface du Canon, Ibn Sina dit avoir composé le livre en réponse à la demande de certains compagnons."
+  es: "En el prefacio del Canon, Ibn Sina afirma que compuso el libro en respuesta a la petición de algunos compañeros."
+  tr: "İbn Sînâ, Kânûn’un önsözünde kitabı bazı yakınlarının isteği üzerine yazdığını belirtir."
+  id: "Dalam pengantar Canon, Ibn Sina menyebut bahwa ia menyusun kitab itu sebagai jawaban atas permintaan sebagian sahabatnya."
+text:
+  original:
+    lang: ar
+    text: "فقد التمس مني بعض خلص إخواني ... أن أصنف في الطب كتاباً مشتملاً على قوانينه الكلّية والجزئيّة ... فأسعفته بذلك"
+  translations:
+    en:
+      text: "Some of my closest brothers asked me ... to compose in medicine a book comprising its universal and particular rules ... and I granted him that."
+      license: AI-GENERATED
+    ur:
+      text: "میرے بعض مخلص بھائیوں نے مجھ سے التجا کی ... کہ میں طب میں ایک ایسی کتاب تصنیف کروں جو اس کے کلی اور جزوی قوانین پر مشتمل ہو ... میں نے اس کی التجا پوری کی۔"
+      license: AI-GENERATED
+    fr:
+      text: "Certains de mes frères les plus proches m’ont demandé ... de composer en médecine un livre comprenant ses règles universelles et particulières ... et je le lui ai accordé."
+      license: AI-GENERATED
+    es:
+      text: "Algunos de mis hermanos más cercanos me pidieron ... que compusiera en medicina un libro que reuniera sus reglas universales y particulares ... y se lo concedí."
+      license: AI-GENERATED
+    tr:
+      text: "En yakın kardeşlerimden bazıları benden ... tıbbın genel ve özel kurallarını içeren bir kitap yazmamı istedi ... ben de bu isteğini yerine getirdim."
+      license: AI-GENERATED
+    id:
+      text: "Sebagian saudaraku yang paling dekat meminta kepadaku ... untuk menyusun sebuah kitab kedokteran yang memuat kaidah-kaidah umum dan khususnya ... dan aku memenuhi permintaannya."
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-sina
+  standing: established
+  confidence: high
+  rank: 1
+  sources:
+  - source/canon-ibn-sina-print-v1
+delivery:
+  mode: written
+  occasion:
+    ar: "من خطبة ابن سينا لكتاب القانون في الطب."
+    en: "From Ibn Sina’s preface to the Canon of Medicine."
+    ur: "ابن سینا کی کتاب القانون فی الطب کے دیباچے سے۔"
+    fr: "Extrait de la préface d’Ibn Sina au Canon de la médecine."
+    es: "Del prefacio de Ibn Sina al Canon de medicina."
+    tr: "İbn Sînâ’nın el-Kānûn fî’t-Tıb adlı eserinin önsözünden."
+    id: "Dari kata pengantar Ibn Sina untuk Canon of Medicine."
+attestations:
+- source: source/canon-ibn-sina-print-v1
+  work: work/al-qanun-fi-al-tibb
+  locator: "scan p. 9"
+  form: verbatim
+  excerpt: "فقد التمس مني بعض خلص إخواني ... أن أصنف في الطب كتاباً مشتملاً على قوانينه الكلّية والجزئيّة ... فأسعفته بذلك"
+sources:
+- source/canon-ibn-sina-print-v1
+provenance:
+  layer: own-research
+  source: "source/canon-ibn-sina-print-v1 — Dar al-Kutub al-Ilmiyya scan OCR checked against rendered scan pages, Canon vol. 1, scan p. 9"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-sina-2026-12-08
+status:
+  review: draft

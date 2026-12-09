@@ -1,0 +1,56 @@
+id: figure/muslim-births-projection-2055-2060
+class: figure
+label:
+  ar: توقع مواليد المسلمين ٢٠٥٥-٢٠٦٠
+  en: Projected Muslim births, 2055-2060
+  ur: مسلمانوں کے متوقع نوزائیدہ بچے، 2055-2060
+  fr: Naissances musulmanes projetées, 2055-2060
+  es: Nacimientos musulmanes proyectados, 2055-2060
+  tr: Öngörülen Müslüman doğumları, 2055-2060
+  id: Unjuran kelahiran Muslim, 2055-2060
+summary:
+  ar: مئتان واثنان وثلاثون مليون مولود لأمهات مسلمات في السنوات الخمس ٢٠٥٥-٢٠٦٠ توقعها تقرير بيو ٢٠١٧، مقابل ٢٢٦ مليونًا لأمهات مسيحيات — فجوة نحو ستة ملايين مولود في نموذج التقرير.
+  en: Two hundred and thirty-two million babies born to Muslim mothers in the five years 2055-2060 were projected by Pew’s 2017 report, against 226 million born to Christian mothers — a gap approaching six million births in the report’s model.
+  ur: پیو کی 2017 رپورٹ کے مطابق 2055-2060 کی پانچ سالہ مدت میں مسلمان ماؤں کے ہاں تئیس کروڑ بیس لاکھ بچے پیدا ہوں گے، مسیحی ماؤں کے بائیس کروڑ ساٹھ لاکھ کے مقابلے میں — رپورٹ کے نمونے میں تقریباً ساٹھ لاکھ کا فرق۔
+  fr: Deux cent trente-deux millions de naissances de mères musulmanes sont projetées pour les cinq années 2055-2060 par le rapport Pew 2017, contre 226 millions de mères chrétiennes — un écart approchant six millions dans son modèle.
+  es: Doscientos treinta y dos millones de bebés nacidos de madres musulmanas fueron proyectados para los cinco años 2055-2060 por el informe Pew 2017, frente a 226 millones de madres cristianas — una brecha cercana a seis millones en su modelo.
+  tr: Pew’in 2017 raporu 2055-2060 beş yılında Müslüman annelerden iki yüz otuz iki milyon bebek doğacağını öngörür; Hristiyan annelerde iki yüz yirmi altı milyon — modelinde altı milyona yaklaşan fark.
+  id: Dua ratus tiga puluh dua juta bayi yang lahir daripada ibu Muslim dalam tempoh lima tahun 2055-2060 diunjurkan oleh laporan Pew 2017, berbanding 226 juta daripada ibu Kristian — jurang hampir enam juta dalam model laporan itu.
+unit:
+  ar: مولود
+  en: babies
+  ur: نوزائیدہ
+  fr: naissances
+  es: bebés
+  tr: bebek
+  id: bayi
+nature: estimate
+counted:
+  label:
+    ar: المواليد المتوقعون لأمهات مسلمات ٢٠٥٥-٢٠٦٠
+    en: the projected babies born to Muslim mothers, 2055-2060
+    ur: مسلمان ماؤں کے متوقع نوزائیدہ بچے، 2055-2060
+    fr: les naissances projetées de mères musulmanes, 2055-2060
+    es: los bebés proyectados de madres musulmanas, 2055-2060
+    tr: Müslüman annelerden doğması öngörülen bebekler, 2055-2060
+    id: bayi yang diunjurkan lahir daripada ibu Muslim, 2055-2060
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/pew-changing-religious-landscape-2017
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch14-2026-12-09
+  source: numbers lane batch 14 (docs/plan/98-numbers-browser.md); exact-form counts reproduced programmatically against the frozen Tanzil text; structural metadata parsed from Tanzil quran-data.xml v1.0; demographic figures read from Pew 2017
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: 2055/2060
+    calendar: gregorian
+    precision: year
+value: 232000000
