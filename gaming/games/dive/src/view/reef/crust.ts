@@ -317,6 +317,19 @@ export class Crust {
     for (let i = 0; i < 600 && this.update(x, z, true); i++);
     this.update(x, z, true);
   }
+  /** The same as `fill`, the same squares in the same order, with a pause whenever a slice of the page's time is
+   * spent: the page's thread is given back between them, so the loading screen can move (ui/boot.ts). */
+  async fillGently(x: number, z: number, pause: () => Promise<void>, slice = 50): Promise<void> {
+    this.take();
+    let t0 = performance.now();
+    for (let i = 0; i < 600 && this.update(x, z, true); i++) {
+      if (performance.now() - t0 >= slice) {
+        await pause();
+        t0 = performance.now();
+      }
+    }
+    this.update(x, z, true);
+  }
 
   private drop(squares: Map<string, Square>, key: string, sq: Square): void {
     if (sq.mesh) {

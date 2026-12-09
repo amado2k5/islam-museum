@@ -112,6 +112,9 @@ export class Scatter {
     }
   }
 
+  /** each item's fineness at the last deal, in the order they were dealt (kept between deals, grown as needed) */
+  private levels = new Int8Array(0);
+
   setDetail(detail: number): void {
     if (detail === this.fine) return;
     this.fine = detail;
@@ -221,17 +224,26 @@ export class Scatter {
     // shapes and a colony at arm's length be left a coarse one. So those that call for a fine shape are dealt
     // first, the nearest (for its size) before all others; whatever a full fineness passes down still finds room
     // in the coarser ones, which are dealt after.
+    // (each item's fineness is worked out once, in the first pass, and kept for the second: there may be a
+    // hundred thousand items, and working it out twice was half the time of a deal)
     const close: { item: Item; level: number; ratio: number }[] = [];
+    let seen = 0;
+    for (const { cell } of order) seen += cell.items.length;
+    if (this.levels.length < seen) this.levels = new Int8Array(Math.ceil(seen * 1.25));
+    const levels = this.levels;
+    let n = 0;
     for (const { cell } of order)
       for (const item of cell.items) {
         const level = levelOf(item);
+        levels[n++] = level;
         if (level === 0 || level === 1) close.push({ item, level, ratio });
       }
     close.sort((a, b) => a.ratio - b.ratio);
     for (const c of close) put(c.item, c.level);
+    n = 0;
     for (const { cell } of order)
       for (const item of cell.items) {
-        const level = levelOf(item);
+        const level = levels[n++]!;
         if (level >= 2) put(item, level);
       }
     this.drawn = [];

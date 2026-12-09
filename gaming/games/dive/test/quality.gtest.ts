@@ -1,7 +1,7 @@
 // The graphics levels, the visitor's settings and the governor that keeps the picture smooth (view/quality.ts,
 // view/govern.ts): finding E02a of the outside review of 9 December 2026.
 import { describe, expect, it } from "vitest";
-import { Governor, LADDER, Screen, type Free } from "../src/view/govern";
+import { Governor, LADDER, Screen, snapRefresh, type Free } from "../src/view/govern";
 import { DENSITIES, DETAILS, QUALITY, RECOMMENDED, RECOVER_AFTER, SCALES, TIERS, above, below, learn, plan, rebuilds, recommend, rememberedOf, settingsOf, tierOf, type Device, type Quality } from "../src/view/quality";
 
 const DESK: Device = { webgpu: true, cores: 10, memory: 8, handheld: false };
@@ -198,6 +198,22 @@ describe("the screen's own interval", () => {
       for (let i = 0; i < 200; i++) s.tick((t += tick * 3));
       expect(s.refresh).toBeCloseTo(tick, 3);
     }
+  });
+
+  it("is heard true through the jitter of a real screen's ticks, early and late by turns", () => {
+    for (const hz of [60, 120, 144, 165]) {
+      const s = new Screen();
+      const tick = 1000 / hz;
+      let t = 0;
+      // (ticks a browser reports come up to a millisecond and a half early or late: the measured 120 a second read as 135)
+      for (let i = 0; i < 120; i++) {
+        t += tick;
+        s.tick(t + Math.sin(i * 2.3) * 1.5, true);
+      }
+      expect(s.refresh).toBeCloseTo(tick, 3);
+    }
+    expect(snapRefresh(1000 / 120 - 0.25)).toBeCloseTo(1000 / 120, 6);
+    expect(snapRefresh(18)).toBe(18);
   });
 
   it("is sixty a second until it has been heard, and is shortened by a frame that comes sooner", () => {

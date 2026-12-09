@@ -655,3 +655,53 @@ body {
   pointer-events: none;
   white-space: pre;
 }
+
+/* ---- the loading screen's account of itself (ui/boot.ts): the step under way, a bar with a percentage, and what
+   a visitor should know while they wait. The bar's movement is a transition run by the compositor. */
+.boot-progress {
+  inline-size: min(22rem, 70vw);
+  block-size: 0.4rem;
+  border-radius: 0.2rem;
+  background: rgb(127 196 216 / 0.18);
+  overflow: hidden;
+}
+.boot-progress[hidden],
+.boot-advice[hidden] {
+  display: none;
+}
+.boot-bar {
+  block-size: 100%;
+  inline-size: 0;
+  background: #e9c46a;
+  transition: inline-size 0.4s ease;
+}
+.boot p.boot-step {
+  padding: 0.5rem 1rem 0;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.boot-advice {
+  margin: 1.2rem 0 0;
+  padding: 0.8rem 1.2rem;
+  padding-inline-start: 2.2rem;
+  max-inline-size: min(36rem, 90vw);
+  border-radius: 0.5rem;
+  background: rgb(3 18 28 / 0.55);
+  color: var(--ink-dim);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: start;
+}
+.boot-advice li + li {
+  margin-block-start: 0.4rem;
+}
+.boot.failed .boot-progress,
+.boot.failed .boot-step,
+.boot.failed .boot-advice {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .boot-bar {
+    transition: none;
+  }
+}
