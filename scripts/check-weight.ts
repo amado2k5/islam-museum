@@ -67,6 +67,8 @@ export const BUDGETS: Budget[] = [
   // The A-to-Z roll, moved off the home on 13 November 2026: 291 KB for 604 Companions, about 0.32 KB a row. 350 KB leaves room
   // for some 180 more; when it is reached the roll is cut into letter pages (site/src/lib/paged.ts), the budget is not raised.
   { family: "browser listing", route: "/ar/companions/all/", html: 350 * KB, js: 14 * KB },
+  // 9 December 2026: the home reached 170.2 KB in CI (140.4 KB on 6 November); the header every page shares had grown about 27 KB,
+  // the page's own lists about 2 KB. The page's repeated inline styles became classes declared once (about 16 KB); not raised.
   { family: "browser home", route: "/ar/modern/", html: 170 * KB, js: 14 * KB },
   { family: "browser listing", route: "/ar/modern/figures/", html: 700 * KB, js: 14 * KB },
   { family: "browser section", route: "/ar/modern/film/", html: 400 * KB, js: 14 * KB },
