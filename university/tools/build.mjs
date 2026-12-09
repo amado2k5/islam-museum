@@ -51,6 +51,15 @@ const OUT = target === "release" ? `${FINAL}.staging-${process.pid}-${crypto.ran
 const LOCK = FINAL + ".lock";
 const t0 = Date.now();
 let locked = false, promoted = false;
+// R4-09: fault injection, for the tests only. OIE_BUILD_FAULT=<point> makes the build throw at that point (or, with
+// OIE_BUILD_FAULT_KILL=1, kill itself with no chance to clean up), so the tests can see what each failure leaves
+// behind. A fault can only stop a build; it can never make one succeed.
+const FAULT = process.env.OIE_BUILD_FAULT || "";
+const fault = (point) => {
+  if (FAULT !== point) return;
+  if (process.env.OIE_BUILD_FAULT_KILL === "1") process.kill(process.pid, "SIGKILL");
+  throw new Error(`injected fault at ${point}`);
+};
 /**
  * Stop the build. Before promotion a release removes its own staging folder and the output it emptied under its lock,
  * so nothing stale can be uploaded. Once its staging folder has been moved into place and the lock released, the
@@ -69,6 +78,7 @@ try { fs.writeFileSync(LOCK, String(process.pid), { flag: "wx" }); locked = true
   if (e?.code === "EEXIST") { let holder = "?"; try { holder = fs.readFileSync(LOCK, "utf8").trim(); } catch {} console.error(`${target}: another build holds ${LOCK} (process ${holder}); wait for it, or remove the file only once you are sure that process is no longer running`); process.exit(7); }
   console.error(`${target}: could not take the build lock ${LOCK}: ${e?.message || e}`); process.exit(1);
 }
+fault("after-lock");
 if (target === "release") fs.rmSync(FINAL, { recursive: true, force: true });
 
 // ---- interface text
@@ -99,6 +109,10 @@ if (target === "release") {
   const pin = process.env.OIE_TRUST_SHA256;
   if (!pin || !/^[0-9a-f]{64}$/.test(pin)) fail(6, "release: OIE_TRUST_SHA256 is not set; a release needs the trust root's SHA-256 pinned by the protected release environment");
   if (approval.trust.digest !== pin) fail(6, `release: the trust root's SHA-256 (${approval.trust.digest}) does not match the pinned value`);
+  // R4-03: the protected environment may also hold the newest trust epoch it has accepted; an older root is refused.
+  // (The release verifier keeps this state itself and refuses a replay whether or not the build was told.)
+  const floor = process.env.OIE_TRUST_EPOCH_FLOOR;
+  if (floor && !(/^[1-9]\d*$/.test(floor) && approval.trust.epoch >= Number(floor))) fail(6, `release: the trust root is at epoch ${approval.trust.epoch}, older than the newest accepted (${floor}); a replayed trust root approves nothing`);
   for (const c of cur.courses.values()) {
     // A canary: the first run of 60 or more plain letters, spaces and commas in the lesson's prose, so that HTML
     // escaping cannot hide it. A lesson with no such run is counted, not silently skipped.
@@ -213,14 +227,18 @@ if (target === "release") {
   const git = (...a) => { try { return execFileSync("git", a, { cwd: UNI, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim(); } catch { return null; } };
   const reg = approval.registry.records; const regHash = crypto.createHash("sha256").update([...reg.keys()].sort().map((u) => u + " " + JSON.stringify(reg.get(u))).join("\n")).digest("hex");
   fs.writeFileSync(path.join(OUT, "release-manifest.json"), JSON.stringify({
-    built: manifest.built, commit: git("rev-parse", "HEAD"), working_tree_clean: git("status", "--porcelain") === "", policy: approval.trust.policy, trust_sha256: approval.trust.digest, registry_sha256: regHash,
+    built: manifest.built, commit: git("rev-parse", "HEAD"), working_tree_clean: git("status", "--porcelain") === "", policy: approval.trust.policy, trust_epoch: approval.trust.epoch, trust_sha256: approval.trust.digest, registry_sha256: regHash,
     units, canaries_checked: canaries.length, lessons_without_canary: noCanary,
     note: "files lists every file of the release except this manifest. The manifest is not signed here: the protected release job verifies the build and signs this file before any deployment.",
     files: Object.fromEntries(files.map((p) => [path.relative(OUT, p).replace(/\\/g, "/"), hashFile(p)])) }, null, 1));
+  fault("before-promote");
   fs.rmSync(FINAL, { recursive: true, force: true });
   fs.renameSync(OUT, FINAL);
+  fault("after-rename"); // still under the lock and not yet marked promoted: a failure here removes FINAL, which is ours
   promoted = true; // from here on a failure must not touch FINAL: once the lock is gone it may be another build's
+  fault("after-promote");
   fs.rmSync(LOCK, { force: true }); locked = false;
+  fault("after-unlock");
   console.log(`release: ${units.length} approved units, ${files.length} files, ${canaries.length} canaries absent (${noCanary.length} unreleased lessons had none) -> ${path.relative(UNI, FINAL)}`);
 }
 // A preview releases its lock once everything is written.

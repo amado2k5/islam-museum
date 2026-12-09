@@ -24,7 +24,7 @@ teaches what it should. A drafted unit is not ready, finished or reviewed, and t
 **1. The trust root**, a file given by `--trust` or `OIE_TRUST_ROOT`. The founder enrols each reviewer with an
 Ed25519 public key, the person behind it, the roles and courses they may sign for and the dates their enrolment is
 valid. Revoked signatures and the units that need two subject reviews are listed here too. Every field shown is
-required, `schema: 2` included; `revoked` and `two_subject_reviews` may be empty lists but may not be left out, so
+required, `schema: 3` and `epoch` included; `revoked` and `two_subject_reviews` may be empty lists but may not be left out, so
 forgetting the sensitivity list is an error, never "no unit is sensitive". An unknown field, an impossible date, an
 empty or missing `name`, a revocation without a reason or a missing `courses` list is an error, never "any course".
 A release refuses a trust root inside the repository (compared by real path and whole path segments, so a folder
@@ -32,16 +32,25 @@ named `..cache` inside it still counts), and refuses one whose SHA-256 does not 
 the protected release environment sets; so enrolling a key in a file an author can edit approves nothing. The file
 is read once: the bytes parsed are the bytes hashed against the pin.
 
+`epoch` (schema 3, from 9 December 2026) is a whole number the founder raises with every new trust root: a revocation,
+a new reviewer, a withdrawn enrolment. The release build writes it into `release-manifest.json`; the release verifier
+(`verifier/README.md`) keeps the newest epoch it has accepted and refuses an older one, and a second root under an
+epoch already accepted, so a replayed older root (one from before a revocation) approves nothing even with its former,
+authentic pin (R4-03). A build may also be given `OIE_TRUST_EPOCH_FLOOR`, and then refuses a root below it. Schema 2
+roots had no epoch and are refused.
+
 `person` is an opaque private reference (`p-` then lower-case letters, digits and hyphens) that the founder or a
 registrar assigns after verifying the real person; it never changes for that person. One person may hold several
 enrolments (a rotated key, or a separate key per role), but every count of independent reviewers is a count of
 distinct `person` values, never of keys or ids: one person under three keys cannot fill subject, pedagogy and rights,
 and two subject keys of one person are one subject review. The same key under two ids is refused outright. A key is
 also refused if its encoding is not canonical or it is a point of small order (the identity among them), following
-RFC 8032; a key made by `keygen` is never one.
+RFC 8032, or if it lies on the curve outside the prime-order subgroup (a mixed-order point, which OpenSSL itself
+accepts); a key made by `keygen` is never one.
 
 ```yaml
-schema: 2
+schema: 3
+epoch: 1                           # raised with every new trust root; never reused, never lowered
 policy: 1
 two_subject_reviews: [ISL101, THE201, FIQ202, lab/inheritance-calculator]   # two different subject reviewers; [] if none
 reviewers:
@@ -143,10 +152,14 @@ And for the release as a whole:
   to another build. This is not a guarantee that nothing is ever left: a hard kill (SIGKILL), a power loss, a
   filesystem failure or a failure before the handlers are installed can leave a staging folder, a lock or a partial
   output. A folder existing is never authorisation to publish it; only the protected release job's own verification
-  is;
+  is. These outcomes are tested by fault injection (`OIE_BUILD_FAULT=<point>`, test only; it can stop a build, never
+  make one succeed): a failure after taking the lock, before the move, or between the move and the promoted mark
+  leaves no release, staging folder or lock; a failure after promotion keeps the release whole and frees the lock; a
+  hard kill before the move leaves a staging folder and a lock, the lock blocks the next build, and the staging folder
+  carries no deploy manifest or signed intent, so the release verifier refuses it;
 - after writing, the build scans every text file of the output (pages, scripts, data) for a run of plain prose from
   each lesson that is not released, and refuses if one is found; lessons with no such run are listed in the manifest;
-- `release/release-manifest.json` records the commit, whether the working tree was clean, the policy, the SHA-256
+- `release/release-manifest.json` records the commit, whether the working tree was clean, the policy, the trust epoch, the SHA-256
   of the trust root and of the registry, the approved units and the SHA-256 of every file shipped (all but itself).
   It is not signed by the build: the protected release job must verify the build and sign it before any deployment.
 
