@@ -368,3 +368,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-103` (4 event pages).** The Maghreb, Egypt and central Greece.
 - **9 Dec 2026, packet `deepseek-work-104` (4 event pages).** Anatolia, the Sudan, Algeria and Tripolitania.
 - **9 Dec 2026, packet `deepseek-work-105` (4 event pages).** The Rif, the Hijaz, Anatolia and northern Syria.
+- **9 Dec 2026, packet `deepseek-work-106` (4 event pages).** Anatolia, Cilicia, the Punjab and Ethiopia.
