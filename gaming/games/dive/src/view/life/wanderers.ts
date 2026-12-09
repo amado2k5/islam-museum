@@ -56,9 +56,9 @@ export class Wanderers {
     this.group.name = "wanderers";
     const tier = ctx.quality.tier;
     const shadows = ctx.quality.shadow > 0;
-    const capT = tier === "mobile" ? 2 : 4;
-    const capM = tier === "mobile" ? 2 : 4;
-    const capJ = tier === "mobile" ? 30 : tier === "balanced" ? 50 : 80;
+    const capT = tier === "low" ? 2 : 4;
+    const capM = tier === "low" ? 2 : 4;
+    const capJ = tier === "low" ? 30 : tier === "balanced" ? 50 : 80;
     this.turtles = new Pool(TURTLE, capT);
     this.mantas = new Pool(MANTA, capM);
     const seed = ctx.seed;
@@ -67,7 +67,7 @@ export class Wanderers {
       { geometry: turtleGeometry(1), capacity: capT, shadow: shadows },
       { geometry: turtleGeometry(2), capacity: capT, shadow: false },
     // (the turtle's skin is painted at full size only where the machine has the time and memory for it)
-    ], turtleMaterial(turtleSkin(seed + 101, tier === "ultra" || tier === "high" ? 2048 : 1024), ctx.medium));
+    ], turtleMaterial(turtleSkin(seed + 101, tier === "extreme" || tier === "ultra" || tier === "high" ? 2048 : 1024), ctx.medium));
     this.herdM = new Herd("manta", [
       { geometry: mantaGeometry(0), capacity: capM, shadow: shadows },
       { geometry: mantaGeometry(1), capacity: capM, shadow: shadows },

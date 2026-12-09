@@ -7,23 +7,13 @@
 import * as THREE from "three/webgpu";
 import { attribute, cameraPosition, cross, dFdx, dFdy, dot, float, min, mix, mx_fractal_noise_float, mx_noise_float, normalize, normalWorld, positionWorld, sign, sin, smoothstep, texture, transformNormalToView, vec2, vec3, vertexColor } from "three/tsl";
 import { CHUNK_SIZE } from "../data/compile";
-import { crustShare, sunkAmong } from "./reef/crust";
-import { type Terrain, WORLD_RADIUS, sectorAt } from "../data/terrain";
-import type { Eco } from "../data/types";
+import { type Terrain, WORLD_RADIUS } from "../data/terrain";
+import { type FloorShape, cellsAt, floorShape } from "./floor-field";
+import type { FloorAsk, FloorInit, FloorMade } from "./floor.worker";
+import type { BoundsData } from "./reef/crust-field";
 import type { Media } from "./media";
 import { luma, planar, reefGrowth, triplanar } from "./surfaces";
 import type { F, V3 } from "./tsl";
-
-/** The colour of the ground of each slope, before the water takes the red out of it. */
-const GROUND: Record<Eco, readonly [number, number, number]> = {
-  surface: [0.86, 0.81, 0.7],
-  reef: [0.86, 0.81, 0.7],
-  city: [0.74, 0.68, 0.56],
-  inv: [0.62, 0.6, 0.54],
-  lib: [0.44, 0.47, 0.5],
-  abyss: [0.2, 0.21, 0.25],
-  trade: [0.76, 0.64, 0.46],
-};
 
 /** A normal moved by a small height written in the shader: the gradient of the height across the surface. */
 export function bumped(normal: V3, world: V3, height: F): V3 {
@@ -117,47 +107,133 @@ interface Square {
 
 const key = (cx: number, cz: number) => `${cx},${cz}`;
 
+/** A square's numbers as the thing that is drawn. */
+function geometryOf(shape: FloorShape): THREE.BufferGeometry {
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.BufferAttribute(shape.position, 3));
+  g.setAttribute("normal", new THREE.BufferAttribute(shape.normal, 3));
+  g.setAttribute("color", new THREE.BufferAttribute(shape.colour, 3));
+  g.setAttribute("rock", new THREE.BufferAttribute(shape.rock, 1));
+  g.setIndex(new THREE.BufferAttribute(shape.index, 1));
+  g.boundingSphere = new THREE.Sphere(new THREE.Vector3(...shape.centre), shape.radius);
+  return g;
+}
+
 export class Floor {
   readonly group = new THREE.Group();
   private readonly squares = new Map<string, Square>();
   private readonly material: THREE.MeshStandardNodeMaterial;
   /** where the reef's rock stands as a body over the ground (view/reef/crust.ts), the ground is sunk beneath it: all but where this says the rock is kept away */
   private under?: { clear(x: number, z: number): boolean };
+  /** the same rule as plain numbers, for the worker */
+  private data?: BoundsData;
+  /** the worker that makes the squares off this thread, if there is one; what it was last asked for; what it has sent back */
+  private worker?: Worker;
+  private flying?: { id: number; key: string };
+  private readonly asked = new Map<number, { key: string; cx: number; cz: number; cells: number; era: number }>();
+  private readonly back: FloorMade[] = [];
+  private nextId = 1;
+  /** raised whenever the rule changes, so that a square asked for under the old rule is not taken */
+  private era = 0;
+  private made = 0;
+  private madeByWorker = 0;
+  private workerMs = 0;
+  private thisThreadMs = 0;
   /** `reach` is how many metres from the diver the floor is drawn. */
   constructor(private readonly terrain: Terrain, private reach: number, media?: Media) {
+    this.group.name = "seabed";
     this.material = floorMaterial(media);
   }
 
   setReach(reach: number): void {
     this.reach = reach;
   }
-  /** Sink the ground under the reef's built rock from now on (what is already made is made again). */
-  setUnder(under: { clear(x: number, z: number): boolean } | undefined): void {
+  /**
+   * Sink the ground under the reef's built rock from now on (what is already made is made again). `data` is the
+   * same rule as plain numbers: without it a worker cannot ask it, and the squares are made on this thread.
+   */
+  setUnder(under: { clear(x: number, z: number): boolean } | undefined, data?: BoundsData): void {
     this.under = under;
+    this.data = data;
+    this.era++;
     for (const sq of this.squares.values()) {
       this.group.remove(sq.mesh);
       sq.mesh.geometry.dispose();
     }
     this.squares.clear();
+    if (this.worker && under && !data) this.rest();
+    else this.tell();
   }
-  /** Make at most one square a call (the nearest missing one), and let go of those out of reach. Returns true while work remains. */
-  update(x: number, z: number): boolean {
+  /** Have the squares made off this thread from now on, while the diver swims (a picture's are still made at once: `update(x, z, true)`). */
+  work(start?: () => Worker): void {
+    if (this.worker || (this.under && !this.data)) return;
+    try {
+      const w = start ? start() : new Worker(new URL("./floor.worker.ts", import.meta.url), { type: "module" });
+      w.onmessage = (e: MessageEvent<FloorMade>) => this.back.push(e.data);
+      // (a worker that cannot run: the squares are made here, as they were)
+      w.onerror = () => this.rest();
+      this.worker = w;
+      this.tell();
+    } catch {
+      this.worker = undefined;
+    }
+  }
+  private tell(): void {
+    const init: FloorInit = { kind: "init", ground: this.terrain.seed, clusters: this.terrain.clusters, size: CHUNK_SIZE, bounds: this.under ? this.data : undefined };
+    this.worker?.postMessage(init);
+  }
+  private rest(): void {
+    this.worker?.terminate();
+    this.worker = undefined;
+    this.flying = undefined;
+    this.asked.clear();
+  }
+  private put(k: string, shape: FloorShape, cells: number): void {
+    const old = this.squares.get(k);
+    if (old) {
+      this.group.remove(old.mesh);
+      old.mesh.geometry.dispose();
+    }
+    const mesh = new THREE.Mesh(geometryOf(shape), this.material);
+    mesh.receiveShadow = true;
+    mesh.matrixAutoUpdate = false;
+    this.group.add(mesh);
+    this.squares.set(k, { mesh, cells });
+    this.made++;
+  }
+  /**
+   * Let go of the squares out of reach, take up what the worker has made, and see to the nearest square that is
+   * missing or too coarse: it is asked of the worker, or, with `now` or no worker, made here at once (one a call).
+   * Returns true while work remains.
+   */
+  update(x: number, z: number, now = false): boolean {
     const span = Math.ceil(this.reach / CHUNK_SIZE);
     const cx0 = Math.floor(x / CHUNK_SIZE);
     const cz0 = Math.floor(z / CHUNK_SIZE);
+    const away = (cx: number, cz: number): number => Math.max(Math.abs((cx + 0.5) * CHUNK_SIZE - x), Math.abs((cz + 0.5) * CHUNK_SIZE - z)) - CHUNK_SIZE / 2;
+    // what the worker has sent back: taken if it is still wanted and still finer than what is there
+    while (this.back.length) {
+      const m = this.back.shift()!;
+      const ask = this.asked.get(m.id);
+      this.asked.delete(m.id);
+      if (this.flying?.id === m.id) this.flying = undefined;
+      this.workerMs += m.ms;
+      if (!ask || ask.era !== this.era || away(ask.cx, ask.cz) > this.reach) continue;
+      const have = this.squares.get(ask.key);
+      if (have && have.cells >= ask.cells) continue;
+      this.put(ask.key, m.shape, ask.cells);
+      this.madeByWorker++;
+    }
     let best: { cx: number; cz: number; d: number; cells: number } | undefined;
     const wanted = new Set<string>();
     let pending = 0;
     for (let cx = cx0 - span; cx <= cx0 + span; cx++)
       for (let cz = cz0 - span; cz <= cz0 + span; cz++) {
-        const mx = (cx + 0.5) * CHUNK_SIZE;
-        const mz = (cz + 0.5) * CHUNK_SIZE;
-        const d = Math.max(Math.abs(mx - x), Math.abs(mz - z)) - CHUNK_SIZE / 2;
-        if (d > this.reach || Math.hypot(mx, mz) > WORLD_RADIUS + 420) continue;
+        const d = away(cx, cz);
+        if (d > this.reach || Math.hypot((cx + 0.5) * CHUNK_SIZE, (cz + 0.5) * CHUNK_SIZE) > WORLD_RADIUS + 420) continue;
         const k = key(cx, cz);
         wanted.add(k);
-        // a metre between samples under the diver, where a patch reef's flank and a groove's edge are read from close
-        const cells = d < 24 ? 200 : d < 90 ? 100 : d < 240 ? 50 : 25;
+        const cells = cellsAt(d);
         const have = this.squares.get(k);
         if (have && have.cells >= cells) continue;
         pending++;
@@ -169,121 +245,37 @@ export class Floor {
         sq.mesh.geometry.dispose();
         this.squares.delete(k);
       }
-    if (best) {
-      const k = key(best.cx, best.cz);
-      const old = this.squares.get(k);
-      if (old) {
-        this.group.remove(old.mesh);
-        old.mesh.geometry.dispose();
-      }
-      const mesh = new THREE.Mesh(this.build(best.cx, best.cz, best.cells), this.material);
-      mesh.receiveShadow = true;
-      mesh.matrixAutoUpdate = false;
-      this.group.add(mesh);
-      this.squares.set(k, { mesh, cells: best.cells });
+    if (!best) return false;
+    const k = key(best.cx, best.cz);
+    if (now || !this.worker) {
+      const t0 = performance.now();
+      this.put(k, floorShape(this.terrain, CHUNK_SIZE, best.cx, best.cz, best.cells, this.under), best.cells);
+      this.thisThreadMs += performance.now() - t0;
+      return pending > 1;
     }
-    return pending > 1;
+    if (!this.flying) {
+      const id = this.nextId++;
+      this.asked.set(id, { key: k, cx: best.cx, cz: best.cz, cells: best.cells, era: this.era });
+      this.flying = { id, key: k };
+      const ask: FloorAsk = { kind: "make", id, cx: best.cx, cz: best.cz, cells: best.cells };
+      this.worker.postMessage(ask);
+    }
+    return true;
   }
 
-  private build(cx: number, cz: number, cells: number): THREE.BufferGeometry {
-    const step = CHUNK_SIZE / cells;
-    const x0 = cx * CHUNK_SIZE;
-    const z0 = cz * CHUNK_SIZE;
-    const n = cells + 1;
-    // heights one sample past every edge, for the normals
-    const w = n + 2;
-    const h = new Float32Array(w * w);
-    for (let j = 0; j < w; j++) for (let i = 0; i < w; i++) h[j * w + i] = this.terrain.height(x0 + (i - 1) * step, z0 + (j - 1) * step);
-    const ring = 4 * cells;
-    const under = this.under;
-    // the rock's share of every point, one past every edge as the heights are (asked for only where the ground is
-    // rock, and then for the four places the steepness is read from), and the ground's rock itself
-    const height = (x: number, z: number): number => this.terrain.height(x, z);
-    const rocks = new Float32Array(w * w);
-    const share = under ? new Float32Array(w * w) : undefined;
-    for (let j = 0; j < w; j++)
-      for (let i = 0; i < w; i++) {
-        const x = x0 + (i - 1) * step;
-        const z = z0 + (j - 1) * step;
-        const rocky = this.terrain.rock(x, z);
-        rocks[j * w + i] = rocky;
-        if (share && under && rocky > 0.3 && !under.clear(x, z)) share[j * w + i] = crustShare(height, rocky, x, z);
-      }
-    const positions = new Float32Array((n * n + ring) * 3);
-    const normals = new Float32Array((n * n + ring) * 3);
-    const colours = new Float32Array((n * n + ring) * 3);
-    const rock = new Float32Array(n * n + ring);
-    let min = Infinity;
-    let max = -Infinity;
-    for (let j = 0; j < n; j++)
-      for (let i = 0; i < n; i++) {
-        const o = (j * n + i) * 3;
-        const x = x0 + i * step;
-        const z = z0 + j * step;
-        let y = h[(j + 1) * w + i + 1]!;
-        const rocky = rocks[(j + 1) * w + i + 1]!;
-        if (share) y -= sunkAmong(share, w, i + 1, j + 1);
-        positions[o] = x;
-        positions[o + 1] = y;
-        positions[o + 2] = z;
-        min = Math.min(min, y);
-        max = Math.max(max, y);
-        const dx = h[(j + 1) * w + i + 2]! - h[(j + 1) * w + i]!;
-        const dz = h[(j + 2) * w + i + 1]! - h[j * w + i + 1]!;
-        const l = Math.hypot(dx, 2 * step, dz);
-        normals[o] = -dx / l;
-        normals[o + 1] = (2 * step) / l;
-        normals[o + 2] = -dz / l;
-        rock[j * n + i] = rocky;
-        const s = sectorAt(x, z);
-        const a = Math.hypot(x, z) < 150 ? GROUND.surface : GROUND[s.main.eco];
-        const b = GROUND[s.other.eco];
-        const t = Math.hypot(x, z) < 150 ? 0 : s.blend;
-        colours[o] = a[0] + (b[0] - a[0]) * t;
-        colours[o + 1] = a[1] + (b[1] - a[1]) * t;
-        colours[o + 2] = a[2] + (b[2] - a[2]) * t;
-      }
-    const index: number[] = [];
-    for (let j = 0; j < cells; j++)
-      for (let i = 0; i < cells; i++) {
-        const a = j * n + i;
-        index.push(a, a + n, a + 1, a + 1, a + n, a + n + 1);
-      }
-    // the skirt: the edge again, a few metres lower, joined to the edge
-    const edge: number[] = [];
-    for (let i = 0; i < cells; i++) edge.push(i);
-    for (let j = 0; j < cells; j++) edge.push(j * n + cells);
-    for (let i = cells; i > 0; i--) edge.push(cells * n + i);
-    for (let j = cells; j > 0; j--) edge.push(j * n);
-    const drop = step * 1.6 + 1;
-    edge.forEach((v, e) => {
-      const o = (n * n + e) * 3;
-      positions[o] = positions[v * 3]!;
-      positions[o + 1] = positions[v * 3 + 1]! - drop;
-      positions[o + 2] = positions[v * 3 + 2]!;
-      normals.set(normals.subarray(v * 3, v * 3 + 3), o);
-      colours.set(colours.subarray(v * 3, v * 3 + 3), o);
-      rock[n * n + e] = rock[v]!;
-    });
-    for (let e = 0; e < ring; e++) {
-      const a = edge[e]!;
-      const b = edge[(e + 1) % ring]!;
-      const c = n * n + e;
-      const d = n * n + ((e + 1) % ring);
-      index.push(a, b, c, b, d, c);
-    }
-    const g = new THREE.BufferGeometry();
-    g.setAttribute("position", new THREE.BufferAttribute(positions, 3));
-    g.setAttribute("normal", new THREE.BufferAttribute(normals, 3));
-    g.setAttribute("color", new THREE.BufferAttribute(colours, 3));
-    g.setAttribute("rock", new THREE.BufferAttribute(rock, 1));
-    g.setIndex(index);
-    const centre = new THREE.Vector3(x0 + CHUNK_SIZE / 2, (min + max) / 2 - drop / 2, z0 + CHUNK_SIZE / 2);
-    g.boundingSphere = new THREE.Sphere(centre, Math.hypot(CHUNK_SIZE * 0.71, (max - min) / 2 + drop));
-    return g;
+  /** True while a square is with the worker. */
+  get waiting(): boolean {
+    return !!this.flying;
+  }
+
+  info(): Record<string, unknown> {
+    let triangles = 0;
+    for (const sq of this.squares.values()) triangles += (sq.mesh.geometry.index?.count ?? 0) / 3;
+    return { squares: this.squares.size, triangles, made: this.made, worker: !!this.worker, madeByWorker: this.madeByWorker, workerMs: Math.round(this.workerMs), thisThreadMs: Math.round(this.thisThreadMs) };
   }
 
   dispose(): void {
+    this.rest();
     for (const sq of this.squares.values()) sq.mesh.geometry.dispose();
     this.squares.clear();
     this.material.dispose();
