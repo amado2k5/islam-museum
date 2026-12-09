@@ -11,7 +11,10 @@
       "Bash(*wrangler pages deploy*)",
       "Bash(*wrangler r2 object put*)",
       "Bash(*r2-sync/batch/publish.mjs*)",
-      "Bash(*workers/games/publish.mjs*)"
+      "Bash(*workers/games/publish.mjs*)",
+      "Bash(*workers/dive/publish.mjs*)",
+      "Bash(gh workflow run *dive-media*)",
+      "Bash(gh workflow run *Upload DIVE*)"
     ]
   }
 }

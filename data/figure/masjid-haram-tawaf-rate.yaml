@@ -1,0 +1,56 @@
+id: figure/masjid-haram-tawaf-rate
+class: figure
+label:
+  ar: طاقة المطاف في الساعة
+  en: The Mataf's hourly capacity
+  ur: مطاف کی فی گھنٹہ گنجائش
+  fr: La capacité horaire du Mataf
+  es: La capacidad horaria del Mataf
+  tr: Metaf'ın saatlik kapasitesi
+  id: Kapasitas Mataf per jam
+summary:
+  ar: مئة وسبعة آلاف طائف في الساعة الطاقة المعلنة لمطاف المسجد الحرام — أي طواف هذا العدد حول الكعبة في الساعة الواحدة — على صفحة المسجد الحرام في الموسوعة السعودية.
+  en: One hundred and seven thousand per hour is the declared capacity of the Grand Mosque's Mataf — that many performing tawaf around the Kaaba in a single hour — on the Saudipedia Grand Mosque page.
+  ur: ایک لاکھ سات ہزار فی گھنٹہ مسجد الحرام کے مطاف کی اعلانیہ گنجائش ہے — اتنے لوگ ایک گھنٹے میں کعبہ کا طواف کرتے ہیں — سعودی دائرۃ المعارف کے صفحے پر۔
+  fr: 'Cent sept mille par heure : la capacité déclarée du Mataf de la Grande Mosquée — autant de fidèles accomplissant le tawaf autour de la Kaaba en une heure — sur la page Saudipedia.'
+  es: Ciento siete mil por hora es la capacidad declarada del Mataf de la Gran Mezquita — tantos peregrinos haciendo el tawaf alrededor de la Kaaba en una hora — en la página de Saudipedia.
+  tr: Saatte yüz yedi bin kişi, Mescid-i Haram'ın Metaf alanının ilan edilmiş kapasitesidir — bir saatte Kâbe çevresinde tavaf eden kişi sayısı — Saudipedia sayfasına göre.
+  id: Seratus tujuh ribu per jam adalah kapasitas yang diisytiharkan bagi Mataf Masjidil Haram — sejumlah itu melakukan tawaf mengelilingi Kaabah dalam satu jam — pada halaman Saudipedia.
+unit:
+  ar: طائف في الساعة
+  en: worshippers per hour
+  ur: فی گھنٹہ طواف کرنے والے
+  fr: fidèles par heure
+  es: fieles por hora
+  tr: saatte kişi
+  id: jemaah per jam
+nature: estimate
+volatile: true
+as_of: '2023-02-14'
+counted:
+  label:
+    ar: طاقة المطاف في الساعة
+    en: the Mataf's per-hour capacity
+    ur: مطاف کی فی گھنٹہ گنجائش
+    fr: la capacité du Mataf par heure
+    es: la capacidad del Mataf por hora
+    tr: Metaf'ın saatlik kapasitesi
+    id: kapasitas Mataf sejam
+  about:
+  - building/masjid-al-haram
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-grand-mosque
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 107000

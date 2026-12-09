@@ -1,0 +1,58 @@
+id: figure/quran-baqara-ayat
+class: figure
+label:
+  ar: آيات سورة البقرة
+  en: The verses of sura al-Baqara
+  ur: سورہ بقرہ کی آیات
+  fr: Les versets de la sourate al-Baqara
+  es: Los versículos de la sura al-Baqara
+  tr: Bakara suresinin ayetleri
+  id: Ayat-ayat surah al-Baqarah
+summary:
+  ar: سورة البقرة أطول سور القرآن، مئتان وست وثمانون آية على العدد الكوفي الذي عليه مصحف المدينة — تعدادًا على مدونة المصحف نفسه.
+  en: Sura al-Baqara is the longest sura of the Qur'an, two hundred and eighty-six verses on the Kufan count of the Medina mushaf —
+    an enumeration over the mushaf text itself.
+  ur: سورہ بقرہ قرآن کی سب سے طویل سورت ہے، مصحف مدینہ کے کوفی عدد پر دو سو چھیاسی آیات — خود مصحف کے متن پر کی گئی شمار۔
+  fr: La sourate al-Baqara est la plus longue du Coran, deux cent quatre-vingt-six versets selon le compte kufien du mushaf de Médine
+    — un dénombrement sur le texte du mushaf lui-même.
+  es: La sura al-Baqara es la más larga del Corán, doscientos ochenta y seis versículos según el recuento kufí del mushaf de Medina
+    — una enumeración sobre el texto del propio mushaf.
+  tr: Bakara suresi Kur'an'ın en uzun suresidir; Medine mushfındaki Kufe sayımına göre iki yüz seksen altı ayettir — mushaf metni üzerinden
+    yapılan bir dökümdür.
+  id: Surah al-Baqarah ialah surah terpanjang dalam Al-Qur'an, dua ratus lapan puluh enam ayat mengikut hitungan Kufah pada mushaf Madinah
+    — enumerasi atas teks mushaf itu sendiri.
+unit:
+  ar: آية
+  en: verses
+  ur: آیات
+  fr: versets
+  es: versículos
+  tr: ayet
+  id: ayat
+nature: enumeration
+counted:
+  label:
+    ar: آيات أطول سورة في المصحف
+    en: the verses of the longest sura in the mushaf
+    ur: مصحف کی سب سے طویل سورت کی آیات
+    fr: les versets de la plus longue sourate du mushaf
+    es: los versículos de la sura más larga del mushaf
+    tr: mushafın en uzun suresinin ayetleri
+    id: ayat surah terpanjang dalam mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 286

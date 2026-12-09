@@ -1,0 +1,64 @@
+id: figure/quran-shortest-verse
+class: figure
+label:
+  ar: أقصر آيات المصحف
+  en: The shortest verses of the mushaf
+  ur: مصحف کی مختصر ترین آیتیں
+  fr: Les plus courts versets du mushaf
+  es: Los versículos más cortos del mushaf
+  tr: Mushafın en kısa ayetleri
+  id: Ayat terpendek mushaf
+summary:
+  ar: 'أقصر آيات المصحف حرفان: طه ويس وحم في فواتح سبع سور — تسعة مواضع في المصحف كلها، تعدادًا على النص المجمّد من تنزيل. وأقصر آية
+    ليست من المقطّعات «ثُمَّ نَظَرَ» ⁦(المدثر ٢١)⁩ بخمسة أحرف.'
+  en: 'The shortest verses of the mushaf are two letters: Ta-Ha, Ya-Sin and Ha-Mim at the openings of seven suras — nine places in the
+    whole mushaf, enumerated over the frozen Tanzil text. And the shortest verse outside the disconnected letters is ''then he looked''
+    (al-Muddaththir 21) at five letters.'
+  ur: 'مصحف کی مختصر ترین آیتیں دو حروف کی ہیں: طہ، یس اور حم سات سورتوں کے اوائل میں — پورے مصحف میں نو مقامات، تنزیل کے منجمد متن
+    پر شمار شدہ۔ اور حروفِ مقطعات کے بغیر مختصر ترین آیت ”پھر اس نے دیکھا“ ⁦(مدثر 21)⁩ پانچ حروف کی ہے۔'
+  fr: 'Les plus courts versets du mushaf comptent deux lettres : Ta-Ha, Ya-Sin et Ha-Mim aux ouvertures de sept sourates — neuf endroits
+    dans tout le mushaf, dénombrés sur le texte Tanzil gelé. Et le plus court verset hors des lettres isolées est « puis il regarda
+    » (al-Muddaththir 21) avec cinq lettres.'
+  es: 'Los versículos más cortos del mushaf tienen dos letras: Ta-Ha, Ya-Sin y Ha-Mim en las aperturas de siete suras — nueve lugares
+    en todo el mushaf, enumerados sobre el texto Tanzil congelado. Y el versículo más corto fuera de las letras aisladas es ''luego
+    miró'' (al-Muddaththir 21) con cinco letras.'
+  tr: 'Mushafın en kısa ayetleri iki harftir: yedi surenin başındaki Ta-Ha, Ya-Sin ve Ha-Mim — dondurulmuş Tanzil metni üzerinden sayımla
+    tüm mushafta dokuz yer. Mukatta harfleri dışında en kısa ayet ise beş harfli ''sonra baktı'' (Müddessir 21) ayetidir.'
+  id: 'Ayat terpendek mushaf ialah dua huruf: Ta-Ha, Ya-Sin dan Ha-Mim di pembuka tujuh surah — sembilan tempat dalam seluruh mushaf,
+    dienumerasikan ke atas teks Tanzil beku. Ayat terpendek di luar huruf muqatta''at pula ialah ''kemudian dia memandang'' (al-Muddassir
+    21) dengan lima huruf.'
+unit:
+  ar: موضعًا بحرفين
+  en: two-letter verses
+  ur: دو حروف کی آیتیں
+  fr: versets de deux lettres
+  es: versículos de dos letras
+  tr: iki harfli ayet
+  id: ayat dua huruf
+nature: enumeration
+counted:
+  label:
+    ar: آيات المصحف المؤلفة من حرفين
+    en: the mushaf's verses of two letters
+    ur: مصحف کی دو حروف پر مشتمل آیتیں
+    fr: les versets de deux lettres du mushaf
+    es: los versículos de dos letras del mushaf
+    tr: mushafın iki harfli ayetleri
+    id: ayat dua huruf mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch6-2026-12-08
+  source: numbers lane batch 6 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 9

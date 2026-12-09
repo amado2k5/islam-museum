@@ -1,0 +1,53 @@
+id: figure/quran-mawt-named
+class: figure
+label:
+  ar: كلمة «الموت» في المصحف
+  en: The word “al-mawt” (death) in the mushaf
+  ur: مصحف میں لفظ «موت»
+  fr: Le mot « al-mawt » (la mort) dans le mushaf
+  es: La palabra «al-mawt» (la muerte) en el mushaf
+  tr: Mushafta “mevt” kelimesi
+  id: Kata “al-maut” (kematian) dalam mushaf
+summary:
+  ar: خمس وثلاثون مرة ترد في المصحف كلمة «الموت» المعرفة — وهي لا ترد إلا مفردة بلا أدوات وصل في كل مواضعها. ويشتهر في الناس عدد مئة وخمس وأربعين مثل «الحياة» لا تثبت له منهجية معلنة.
+  en: Thirty-five times the definite word “al-mawt” occurs in the mushaf — it occurs only as a standalone token in all its places. The widely circulated figure of one hundred and forty-five, paired with “al-hayah”, has no stated methodology.
+  ur: معرفہ لفظ «موت» مصحف میں پینتیس بار آیا ہے — یہ ہر مقام پر صرف تنہا ہی آیا ہے۔ «حیات» کے ساتھ جوڑ کر مشہور عدد 145 کی کوئی معلوم منہج نہیں۔
+  fr: Le mot défini « al-mawt » apparaît trente-cinq fois dans le mushaf — il n'apparaît que comme forme isolée en tous ses lieux. Le nombre cent quarante-cinq largement diffusé, apparié à « al-hayah », n'a pas de méthodologie déclarée.
+  es: La palabra definida «al-mawt» aparece treinta y cinco veces en el mushaf — aparece solo como forma aislada en todos sus lugares. La cifra ciento cuarenta y cinco muy difundida, emparejada con «al-hayah», carece de metodología declarada.
+  tr: Belirli “mevt” kelimesi mushafta otuz beş kez geçer — bütün yerlerinde yalnız yalın biçimde gelir. “Hayât” ile eşleştirilen yaygın yüz kırk beş sayısının belirtilmiş bir yöntemi yoktur.
+  id: Kata tertentu “al-maut” muncul tiga puluh lima kali dalam mushaf — ia muncul hanya sebagai bentuk tunggal dalam semua tempatnya. Angka seratus empat puluh lima yang tersebar luas, dipasangkan dengan “al-hayah”, tidak mempunyai metodologi yang dinyatakan.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة الموت المعرفة
+    en: the occurrences of the definite word al-mawt
+    ur: معرفہ لفظ موت کے مواقع
+    fr: les occurrences du mot défini al-mawt
+    es: las apariciones de la palabra definida al-mawt
+    tr: belirli mevt kelimesinin geçtiği yerler
+    id: kemunculan kata tertentu al-maut
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 11 (docs/plan/98-numbers-browser.md); verified programmatically against the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 35

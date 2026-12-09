@@ -362,6 +362,7 @@ class:
   job: Fungsi
   invention: penemuan
   award: Penghargaan
+  figure: Angka
 modernSections:
   web: Situs web, aplikasi, game, dan perangkat
   music: Musik dan Lagu
@@ -7754,6 +7755,10 @@ explore:
   related_card: Terkait
   font: Jalur
   pages:
+    numbers:
+      title: Islam dalam Angka
+      desc: 'Setiap “berapa?” tentang Islam: jumlah surah, ayat dan kata dalam Al-Qur''an, tahun-tahun wahyu dan ekspedisi, ukuran Mekah, Madinah dan masjid-masjid, perbendaharaan dan kota kekhalifahan, umat hari ini, dan angka aneh yang tak disangka — masing-masing pada pelatnya dengan sumbernya.'
+      menu: Telusuri hitungan mushaf, kehidupan Nabi, tempat-tempat, umat, peradaban dan keajaiban
     aayad:
       title: Penjelajah Festival dan Momen Islam
       desc: Ramadan dan kedua Id, haji dan manasiknya, seremoni Ka'bah, ritus kelahiran,
@@ -13590,3 +13595,63 @@ quote:
     translation: terjemahan
     paraphrase: parafrase
     report: laporan
+
+numbers:
+  title: Islam dalam Angka
+  badge: Hitungan agama, masing-masing dengan sumbernya
+  lede: 'Setiap “berapa?” yang dapat ditanyakan pengunjung tentang Islam — berapa surah, berapa ayat, berapa tahun, berapa kali — pada satu pelat untuk tiap angka: hitungan mushaf, tahun-tahun wahyu, ukuran tempat-tempat suci, umat hari ini, dan angka yang tak disangka siapa pun. Tak ada angka yang berdiri tanpa sumber yang dibacanya, tercantum di sisinya.'
+  status: Binaan ini memuat {n} angka dalam {s} bagian; setiap angka menyebut sumber yang dibacanya.
+  tour_title: Para penghitung — satu angka dari tiap bagian
+  sections_title: Bagian
+  sections:
+    quran-text:
+      title: Angka-angka mushaf
+      desc: 'Hitungan teks itu sendiri: surah, ayat, kata, huruf, ayat sajdah, nabi yang disebut, rentang waktu dalam teks.'
+    quran-through-time:
+      title: Al-Qur'an sepanjang zaman
+      desc: Penyalin, penghafal, naskah kompilasi, manuskrip, cetakan, hitungan terjemahan, penerbit.
+    quran-today:
+      title: Al-Qur'an hari ini
+      desc: 'Era digital dan siaran: qari, rekaman, kapasitas cetak — selalu per tanggal yang dinyatakan.'
+    prophet:
+      title: Kehidupan Nabi dalam angka
+      desc: Tahun-tahun wahyu, ekspedisi, surat kepada raja-raja, massa — varian ditampilkan bila riwayat berbeda.
+    places:
+      title: Tempat dalam angka
+      desc: 'Mekah, Madinah, Yerusalem dan tempat suci dan bersejarah: dimensi, kapasitas, perluasan, biaya.'
+    umma:
+      title: Umat dalam angka
+      desc: 'Komunitas hari ini: populasi, masjid, sekolah — dinyatakan per tanggalnya, tidak pernah sebagai klaim mengambang.'
+    civilization:
+      title: Peradaban dalam angka
+      desc: 'Perbendaharaan, pasukan, kota, ulama, kitab: ukuran kekhalifahan.'
+    wonders:
+      title: Keajaiban angka
+      desc: 'Yang ganjil dan tak terduga: hitungan yang tak pernah ditanyakan.'
+    curated:
+      title: Pilihan
+      desc: Angka di luar bagian yang dinamai.
+  nature:
+    exact: hitungan tepat
+    enumeration: enumerasi
+    estimate: estimasi
+  as_of: per
+  variants_label: 'Hitungan berbeda:'
+  source_label: 'Sumber:'
+  filter_label: Saring angka
+  empty: Belum ada angka di bagian ini.
+  about_title: Tentang halaman ini
+  rule_title: Tak ada angka yang berdiri tanpa sumbernya
+  rule: 'Setiap angka di sini dibaca dari sumber bernama, tertulis di sisinya. Bila sumber menghitung berbeda, semua varian ditampilkan, masing-masing dikutip, tanpa putusan. Angka yang berubah seiring waktu — cetakan, jumlah tayangan — membawa tanggal saat ia benar; tidak pernah dinyatakan abadi. Setiap rekaman menyatakan sifatnya: hitungan tepat yang dinyatakan teks, enumerasi atas korpus tertentu, atau estimasi sumber bernama.'
+  method_title: Metode halaman
+  method_note: 'Setiap angka adalah rekaman museum biasa dari kelas figure, diperiksa saat kompilasi: angka volatil tanpa tanggal « per » gagal validasi, varian tanpa sumber gagal, dan angka tanpa sumber tidak masuk sama sekali. Baris yang sama memberi makan halaman ini, indeks saringan dan ekspor API.'
+  api: Seluruh himpunan tersedia di
+
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "Pengalaman imersif baru"
+  title: "Menyelamlah."
+  lede: "Temukan dunia sejarah Islam di bawah permukaan air."
+  go: "Mulai menyelam"
+  note: "Pratinjau awal: beberapa bagian belum selesai. Dibuka di dive.islam.museum dan memerlukan peramban desktop terbaru dengan WebGPU, seperti Chrome atau Edge."

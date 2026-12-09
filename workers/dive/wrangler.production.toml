@@ -1,0 +1,37 @@
+# The DIVE host. Deployed by DIVE's own workflows (.github/workflows/dive-deploy*.yml), started by the founder, never
+# by the website's or the games' deploy and never by an agent. It reads objects under dive/ in the environment's bucket
+# and nothing else. DIVE is apart from the games: its own host, its own Worker, its own folder in the bucket.
+#
+# Production: https://dive.islam.museum, Worker islam-museum-dive, bucket islam-museum-search.
+# The Custom Domain is declared here, so the first production deploy creates the DNS record and the certificate for
+# dive.islam.museum in the islam.museum zone, and the first UAT deploy does the same for uat-dive.islam.museum.
+name = "islam-museum-dive"
+main = "src/index.js"
+compatibility_date = "2025-10-11"
+routes = [{ pattern = "dive.islam.museum", custom_domain = true }]
+
+[observability]
+enabled = false
+
+[[r2_buckets]]
+binding = "DIVE_BUCKET"
+bucket_name = "islam-museum-search"
+
+[vars]
+# DIVE is a prototype, so no page here is offered to a search engine until the founder releases it.
+ROBOTS = "disallow"
+
+# ---------------------------------------------------------------------------------------------
+# UAT: the same Worker code and the same release, deployed with the --env uat option as a second, independent
+# Worker islam-museum-dive-uat on the UAT bucket, reached at https://uat-dive.islam.museum. Bindings and vars are
+# not inherited by a wrangler environment, so they are stated again. Nothing in this section names a production
+# resource, so a UAT deploy cannot touch dive.islam.museum or islam-museum-search.
+[env.uat]
+routes = [{ pattern = "uat-dive.islam.museum", custom_domain = true }]
+
+[[env.uat.r2_buckets]]
+binding = "DIVE_BUCKET"
+bucket_name = "islam-museum-uat"
+
+[env.uat.vars]
+ROBOTS = "disallow"

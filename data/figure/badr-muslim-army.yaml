@@ -1,0 +1,81 @@
+id: figure/badr-muslim-army
+class: figure
+label:
+  ar: عدد المسلمين يوم بدر
+  en: The Muslim number at Badr
+  ur: بدر کے دن مسلمانوں کی تعداد
+  fr: Le nombre des musulmans à Badr
+  es: El número de los musulmanes en Badr
+  tr: Bedir'deki müslüman sayısı
+  id: Bilangan Muslimin pada perang Badar
+summary:
+  ar: 'كان المسلمون يوم بدر ثلاثمئة وأربعة عشر رجلًا كما عدّهم ابن إسحاق، وقال أهلها: كنا ثلاثمئة وبضعة عشر عدد أصحاب طالوت — فصار العدد
+    في الرواية نفسها يقيس قلة العدد بعِدّة الإيمان لا بعَدّد الرجال.'
+  en: 'The Muslims at Badr numbered three hundred and fourteen men as Ibn Ishaq counted them, while the men of Badr said of themselves:
+    we were three hundred and ten-odd, the number of the companions of Saul — the number itself becoming a measure of faith, not merely
+    a count of men.'
+  ur: 'بدر کے دن مسلمان ابن اسحاق کی گنتی سے تین سو چودہ آدمی تھے، اور اہل بدر خود کہتے ہیں: ہم تین سو اور کچھ زائد تھے یعنی اصحاب طالوت
+    کی تعداد — یہ تعداد رجال نہیں ایمان کی پیمائش بن گئی۔'
+  fr: 'Les musulmans de Badr étaient trois cent quatorze hommes selon le dénombrement d''Ibn Ishaq, tandis que les gens de Badr disaient
+    d''eux-mêmes : nous étions trois cents et quelques, le nombre des compagnons de Saül — le nombre devenant mesure de foi, non simple
+    compte d''hommes.'
+  es: 'Los musulmanes de Badr eran trescientos catorce hombres según el recuento de Ibn Ishaq, mientras los propios veteranos decían:
+    éramos trescientos y pico, el número de los compañeros de Saúl — el número convertido en medida de fe, no simple cuenta de hombres.'
+  tr: İbn İshak'ın sayımına göre Bedir'deki müslümanlar üç yüz on dört kişiydi; Bedir ehlinin kendi sözüyle ise Talut'un ashabının sayısı
+    kadar, üç yüz küsur idiler — sayı artık bir adam dökümü değil imanın ölçüsü oldu.
+  id: 'Bilangan Muslimin di Badar ialah tiga ratus empat belas menurut kiraan Ibn Ishaq, manakala para veteran berkata: kami tiga ratus
+    lebih sedikit, sebanyak bilangan sahabat Talut — angka itu menjadi ukuran iman, bukan sekadar kiraan.'
+unit:
+  ar: رجلًا
+  en: men
+  ur: آدمی
+  fr: hommes
+  es: hombres
+  tr: adam
+  id: lelaki
+nature: enumeration
+counted:
+  label:
+    ar: جيش المسلمين في غزوة بدر
+    en: the Muslim army at the battle of Badr
+    ur: غزوہ بدر میں مسلمانوں کی فوج
+    fr: l'armée musulmane à la bataille de Badr
+    es: el ejército musulmán en la batalla de Badr
+    tr: Bedir muharebesindeki müslüman ordu
+    id: tentera Muslimin pada perang Badar
+  about:
+  - event/badr-battle-day
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 314
+variants:
+- value: 310
+  note:
+    ar: ثلاثمئة وبضعة عشر على لسان أهلها في صحيح البخاري
+    en: three hundred and ten-odd in the veterans' own words in Sahih al-Bukhari
+    ur: صحیح بخاری میں اہل بدر کی اپنی روایت سے تین سو اور کچھ زائد
+    fr: trois cents et quelques dans les mots mêmes des vétérans dans le Sahih d'al-Bukhari
+    es: trescientos y pico en las propias palabras de los veteranos en el Sahih de al-Bujari
+    tr: Sahih-i Buhari'de Bedir ehlinin kendi ifadesiyle üç yüz küsur
+    id: tiga ratus lebih dalam riwayat para veteran dalam Sahih al-Bukhari
+  sources:
+  - source/ibn-hisham-sira
+scope:
+  date:
+    edtf: '0624'
+    hijri: '0002'
+    calendar: julian
+    precision: year
+    status: tradition

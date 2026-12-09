@@ -1,0 +1,59 @@
+id: figure/quran-uzayr-death-years
+class: figure
+label:
+  ar: سنوات أماتة صاحب القرية الخرابة
+  en: The years the man of the ruined town lay dead
+  ur: ویران بستی والے شخص کی موت کے سال
+  fr: Les années de mort de l'homme de la cité en ruines
+  es: Los años de muerte del hombre de la aldea en ruinas
+  tr: Harap belde adamının ölü kaldığı yıllar
+  id: Tahun kematian lelaki perkampungan yang runtuh
+summary:
+  ar: أمات الله الذي مر على قرية وهي خاوية مئة عام ثم بعثه، كما نصت سورة البقرة — فوجد طعامه وشرابه لم يتسنه وجد عمر أتانه.
+  en: God caused the man who passed by the ruined town to die for a hundred years, then raised him, as sura al-Baqara states — and he
+    found his food and drink unspoiled.
+  ur: اللہ نے ویران بستی پر سے گزرنے والے شخص کو سو سال مرتا رکھا پھر اٹھایا، جیسا کہ سورہ بقرہ میں نص ہے — اور اس نے اپنا کھانا پانی
+    بے اثر پایا۔
+  fr: Dieu fit mourir cent ans l'homme qui passa près de la cité en ruines, puis le ressuscita, comme le stipule la sourate de la Vache
+    — et il trouva sa nourriture et sa boisson intactes.
+  es: Dios hizo morir cien años al hombre que pasó junto a la aldea en ruinas y luego lo resucitó, como establece la sura de la Vaca
+    — y halló su comida y bebida intactas.
+  tr: Bakara suresinin bildirdiğine göre Allah harap beldenin yanından geçen adamı yüz yıl ölü tuttu sonra diriltti — yiyecek ve içeceğini
+    bozulmamış buldu.
+  id: Allah mematikan lelaki yang melalui perkampungan yang runtuh selama seratus tahun kemudian menghidupkannya, sebagaimana dinyatakan
+    surah al-Baqarah — dan didapatinya makanan dan minumannya tidak berubah.
+unit:
+  ar: عامًا
+  en: years
+  ur: سال
+  fr: ans
+  es: años
+  tr: yıl
+  id: tahun
+nature: exact
+counted:
+  label:
+    ar: مدة أماتة الرجل المنصوصة
+    en: the stated span of the man's death
+    ur: اس شخص کی موت کی منصوب مدت
+    fr: la durée stipulée de la mort de l'homme
+    es: la duración estipulada de la muerte del hombre
+    tr: adamın ölü kaldığı nass ile belirtilen süre
+    id: tempoh kematian lelaki itu yang dinyatakan
+  about:
+  - passage/quran-2-259
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch1-2026-12-08
+  source: numbers lane batch 1 (docs/plan/98-numbers-browser.md); the number is stated in the Qur'an text itself
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 100

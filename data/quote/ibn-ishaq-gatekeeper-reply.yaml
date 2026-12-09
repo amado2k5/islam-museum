@@ -1,0 +1,66 @@
+id: quote/ibn-ishaq-gatekeeper-reply
+class: quote
+label:
+  ar: "وهل يصل إليك أحد مع حاجبك؟"
+  en: "Can anyone reach you at all, with that gatekeeper of yours?"
+  ur: "کیا تمہارے دربان کی موجودگی میں کوئی تم تک پہنچ بھی سکتا ہے؟"
+  fr: "Quelqu'un peut-il donc vous atteindre, avec ce portier ?"
+  es: "¿Acaso puede alguien llegar hasta ti con ese portero tuyo?"
+  tr: "Bu kapıcın varken sana kim ulaşabilir ki?"
+  id: "Dapatkah seseorang menemuimu dengan penjaga pintu seperti itu?"
+summary:
+  ar: "أبطأ عنه الزهري ثم سأله أين كان، فأجابه بهذا الجواب اللاذع، فأمر الزهري حاجبه ألا يحجبه إذا جاء."
+  en: "Al-Zuhri had kept him waiting and asked where he had been; this sharp reply made al-Zuhri order his gatekeeper never to bar Ibn Ishaq again."
+  ur: "زہری نے انہیں انتظار کرایا اور پوچھا کہاں تھے؛ اس تیز جواب پر زہری نے اپنے دربان کو حکم دیا کہ ابن اسحاق کو دوبارہ کبھی نہ روکے۔"
+  fr: "Al-Zuhri l'avait fait attendre et lui demanda où il était ; cette réponse cinglante fit ordonner au portier de ne plus jamais lui en barrer l'accès."
+  es: "Al-Zuhri le había hecho esperar y le preguntó dónde había estado; esta respuesta mordaz hizo que ordenara a su portero no volver a impedirle el paso."
+  tr: "Zührî onu bekletmiş ve nerede olduğunu sormuştu; bu keskin cevap üzerine kapıcısına İbn İshak'ı bir daha engellememesini emretti."
+  id: "Al-Zuhri sempat membuatnya menunggu lalu bertanya di mana ia berada; jawaban tajam ini membuat al-Zuhri memerintahkan penjaganya untuk tidak lagi menghalangi Ibnu Ishaq."
+text:
+  original:
+    lang: ar
+    text: "وهل يصل إليك أحد مع حاجبك؟"
+  translations:
+    en:
+      text: "Can anyone reach you at all, with that gatekeeper of yours?"
+      license: AI-GENERATED
+    ur:
+      text: "کیا تمہارے دربان کی موجودگی میں کوئی تم تک پہنچ بھی سکتا ہے؟"
+      license: AI-GENERATED
+    fr:
+      text: "Quelqu'un peut-il donc vous atteindre, avec ce portier ?"
+      license: AI-GENERATED
+    es:
+      text: "¿Acaso puede alguien llegar hasta ti con ese portero tuyo?"
+      license: AI-GENERATED
+    tr:
+      text: "Bu kapıcın varken sana kim ulaşabilir ki?"
+      license: AI-GENERATED
+    id:
+      text: "Dapatkah seseorang menemuimu dengan penjaga pintu seperti itu?"
+      license: AI-GENERATED
+attributions:
+- entity: person/ibn-ishaq
+  standing: traditional
+  confidence: high
+  rank: 5
+  sources:
+  - source/tarikh-baghdad-khatib-gharb
+delivery:
+  mode: spoken
+attestations:
+- source: source/tarikh-baghdad-khatib-gharb
+  work: work/tarikh-baghdad-khatib
+  locator: "Tarikh Baghdad, vol. 2 printed p. 14 (OpenITI PageV02P014)"
+  form: verbatim
+  excerpt: "فقال له: أين كنت؟ فقال له محمد بن إسحاق: وهل يصل إليك أحد مع حاجبك؟"
+sources:
+- source/tarikh-baghdad-khatib-gharb
+provenance:
+  layer: own-research
+  source: "source/tarikh-baghdad-khatib-gharb — Tarikh Baghdad, vol. 2 printed p. 14 (OpenITI PageV02P014), Tarikh Baghdad of al-Khatib al-Baghdadi, OpenITI text (Shamela 736) checked against the local harvest"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-ibn-ishaq-2026-12-08
+status:
+  review: draft

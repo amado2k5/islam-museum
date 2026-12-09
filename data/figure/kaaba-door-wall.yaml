@@ -1,0 +1,53 @@
+id: figure/kaaba-door-wall
+class: figure
+label:
+  ar: ضلع الكعبة الذي فيه الباب
+  en: The Kaaba's door wall
+  ur: کعبہ کی دروازے والی دیوار
+  fr: Le mur de la porte de la Kaaba
+  es: La pared de la puerta de la Kaaba
+  tr: Kâbe'nin kapılı duvarı
+  id: Dinding berpintu Kaabah
+summary:
+  ar: أحد عشر مترًا وثمانية وستون سنتيمترًا طول ضلع الكعبة الواقع بين الركن الأسود والركن الشامي — وهو الضلع الذي فيه باب الكعبة، على صفحة أبعاد الكعبة الموثقة في الموسوعة السعودية.
+  en: Eleven metres and sixty-eight centimetres is the length of the Kaaba's side between the Black Stone corner and the Levantine corner — the side that carries the Kaaba's door, on the verified Kaaba-dimensions page of the Saudi encyclopaedia.
+  ur: گیارہ میٹر اٹھ سٹھ سینٹی میٹر کعبہ کے اس ضلع کی لمبائی ہے جو رکنِ اسود اور رکنِ شامی کے درمیان ہے — یہی وہ ضلع ہے جس میں کعبہ کا دروازہ ہے، سعودی دائرۃ المعارف کے مصدقہ صفحۂ ابعادِ کعبہ پر۔
+  fr: Onze mètres soixante-huit centimètres mesure le côté de la Kaaba entre le coin de la Pierre noire et le coin levantin — le côté qui porte la porte de la Kaaba, sur la page vérifiée des dimensions de la Kaaba de l'encyclopédie saoudienne.
+  es: Once metros sesenta y ocho centímetros mide el lado de la Kaaba entre la esquina de la Piedra Negra y la esquina levantina — el lado que lleva la puerta de la Kaaba, en la página verificada de dimensiones de la enciclopedia saudí.
+  tr: On bir metre altmış sekiz santim, Kâbe'nin Hacerü'l-Esved köşesi ile Şâmî köşesi arasındaki kenarının uzunluğudur — Kâbe'nin kapısını taşıyan kenar; Suudi ansiklopedisinin doğrulanmış Kâbe boyutları sayfasına göre.
+  id: Sebelas meter enam puluh lapan sentimeter panjang sisi Kaabah antara penjuru Batu Hitam dan penjuru Syami — sisi yang membawa pintu Kaabah, pada halaman dimensi Kaabah yang disahkan dalam ensiklopedia Saudi.
+unit:
+  ar: متر
+  en: metres
+  ur: میٹر
+  fr: mètres
+  es: metros
+  tr: metre
+  id: meter
+nature: exact
+counted:
+  label:
+    ar: ضلع الباب بين الركن الأسود والركن الشامي
+    en: the door side between the Black Stone and Levantine corners
+    ur: رکنِ اسود اور رکنِ شامی کے درمیان دروازے والا ضلع
+    fr: le côté de la porte entre les coins de la Pierre noire et levantin
+    es: el lado de la puerta entre las esquinas de la Piedra Negra y levantina
+    tr: Hacerü'l-Esved ve Şâmî köşeleri arasındaki kapılı kenar
+    id: sisi berpintu antara penjuru Batu Hitam dan Syami
+  about:
+  - building/kaaba
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-kaaba-dimensions
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 12 (docs/plan/98-numbers-browser.md); verified against registered sources
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 11.68

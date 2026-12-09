@@ -1,0 +1,1593 @@
+{
+ "taken": "2026-12-09T08:56:27.809Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  7.2,
+  4.2,
+  3.4
+ ],
+ "pictures": [
+  "studio",
+  "shallow",
+  "lamp",
+  "close",
+  "close-studio",
+  "ahead"
+ ],
+ "errors": [],
+ "note": "The nine animals alone in the test room (review of 8 December 2026, task 5): each sheet room/animal-<key>.webp is its six pictures in the order of 'pictures', left to right and top to bottom. An animal hangs over the sand heading east, held at one moment of its stroke; the first two pictures take it in whole from its side, the third is at an arm's length of its eye by the lamp alone, the fourth and fifth are as near its eye as the sea lets a visitor come (0.2 m at the nearest), and the sixth meets it from ahead and above. 'pairs' gives, for each before/after sheet in ../pairs, the room's view both halves were taken in; the view is worked out from the animal's own size, so the two cameras stand a little apart where the animal's reach changed, and for the fish the 'before' close and ahead views were taken nearer than the room now allows. Judged by the session that built them; no outside reviewer has seen these.",
+ "shown": {
+  "animal:turtle": {
+   "studio": {
+    "name": "animal:turtle",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     3.04,
+     -4.57,
+     363.45,
+     0,
+     0
+    ],
+    "wide": [
+     1.32
+    ],
+    "tall": 0.36,
+    "triangles": 1074044,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:turtle",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     3.04,
+     -4.57,
+     363.45,
+     0,
+     0
+    ],
+    "wide": [
+     1.32
+    ],
+    "tall": 0.36,
+    "triangles": 1417132,
+    "drawCalls": 35,
+    "exposure": 0.825,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:turtle",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.62,
+     -4.6,
+     362.78,
+     0,
+     0
+    ],
+    "wide": [
+     1.32
+    ],
+    "tall": 0.36,
+    "triangles": 1417132,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:turtle",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.62,
+     -4.6,
+     362.38,
+     0,
+     0
+    ],
+    "wide": [
+     1.32
+    ],
+    "tall": 0.36,
+    "triangles": 1417132,
+    "drawCalls": 35,
+    "exposure": 0.826,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:turtle",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.62,
+     -4.6,
+     362.38,
+     0,
+     0
+    ],
+    "wide": [
+     1.32
+    ],
+    "tall": 0.36,
+    "triangles": 1074044,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:turtle",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.75,
+     -4.1,
+     362.79,
+     -42,
+     -24
+    ],
+    "wide": [
+     1.32
+    ],
+    "tall": 0.36,
+    "as": "ahead",
+    "triangles": 1437932,
+    "drawCalls": 36,
+    "exposure": 0.845,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:sohal": {
+   "studio": {
+    "name": "animal:sohal",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.92,
+     -4.65,
+     362.27,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.2,
+    "triangles": 1004224,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:sohal",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.92,
+     -4.65,
+     362.27,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.2,
+    "triangles": 1347312,
+    "drawCalls": 35,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:sohal",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.06,
+     -4.62,
+     362.72,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.2,
+    "triangles": 1347312,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:sohal",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.06,
+     -4.62,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.2,
+    "triangles": 1347312,
+    "drawCalls": 35,
+    "exposure": 0.824,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:sohal",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.06,
+     -4.62,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.2,
+    "triangles": 1004224,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:sohal",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.16,
+     -4.49,
+     362.26,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.2,
+    "as": "ahead",
+    "triangles": 1368112,
+    "drawCalls": 36,
+    "exposure": 0.829,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:parrot": {
+   "studio": {
+    "name": "animal:parrot",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.9,
+     -4.65,
+     362.32,
+     0,
+     0
+    ],
+    "wide": [
+     0.46
+    ],
+    "tall": 0.19,
+    "triangles": 1003888,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:parrot",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.9,
+     -4.65,
+     362.32,
+     0,
+     0
+    ],
+    "wide": [
+     0.46
+    ],
+    "tall": 0.19,
+    "triangles": 1346976,
+    "drawCalls": 35,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:parrot",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.09,
+     -4.63,
+     362.73,
+     0,
+     0
+    ],
+    "wide": [
+     0.46
+    ],
+    "tall": 0.19,
+    "triangles": 1346976,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:parrot",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.09,
+     -4.63,
+     362.24,
+     0,
+     0
+    ],
+    "wide": [
+     0.46
+    ],
+    "tall": 0.19,
+    "triangles": 1346976,
+    "drawCalls": 35,
+    "exposure": 0.823,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:parrot",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.09,
+     -4.63,
+     362.24,
+     0,
+     0
+    ],
+    "wide": [
+     0.46
+    ],
+    "tall": 0.19,
+    "triangles": 1003888,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:parrot",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.16,
+     -4.48,
+     362.29,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.46
+    ],
+    "tall": 0.19,
+    "as": "ahead",
+    "triangles": 1367776,
+    "drawCalls": 36,
+    "exposure": 0.829,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:butterfly": {
+   "studio": {
+    "name": "animal:butterfly",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.96,
+     -4.67,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.16,
+    "triangles": 1004128,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:butterfly",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.96,
+     -4.67,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.16,
+    "triangles": 1347216,
+    "drawCalls": 35,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:butterfly",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.03,
+     -4.66,
+     362.71,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.16,
+    "triangles": 1347216,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:butterfly",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.03,
+     -4.66,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.16,
+    "triangles": 1347216,
+    "drawCalls": 35,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:butterfly",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.03,
+     -4.66,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.16,
+    "triangles": 1004128,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:butterfly",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.14,
+     -4.54,
+     362.21,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.16,
+    "as": "ahead",
+    "triangles": 1368016,
+    "drawCalls": 36,
+    "exposure": 0.827,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:sergeant": {
+   "studio": {
+    "name": "animal:sergeant",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.96,
+     -4.69,
+     362.23,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.12,
+    "triangles": 1003904,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:sergeant",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.96,
+     -4.69,
+     362.23,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.12,
+    "triangles": 1346992,
+    "drawCalls": 35,
+    "exposure": 0.821,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:sergeant",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.03,
+     -4.68,
+     362.71,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.12,
+    "triangles": 1346992,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:sergeant",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.03,
+     -4.68,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.12,
+    "triangles": 1346992,
+    "drawCalls": 35,
+    "exposure": 0.821,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:sergeant",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.03,
+     -4.68,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.12,
+    "triangles": 1003904,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:sergeant",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.14,
+     -4.57,
+     362.2,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.2
+    ],
+    "tall": 0.12,
+    "as": "ahead",
+    "triangles": 1367792,
+    "drawCalls": 36,
+    "exposure": 0.826,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:fusilier": {
+   "studio": {
+    "name": "animal:fusilier",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.91,
+     -4.67,
+     362.23,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1003840,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:fusilier",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.91,
+     -4.67,
+     362.23,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1346928,
+    "drawCalls": 35,
+    "exposure": 0.821,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:fusilier",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.07,
+     -4.66,
+     362.72,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1346928,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:fusilier",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.07,
+     -4.66,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1346928,
+    "drawCalls": 35,
+    "exposure": 0.822,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:fusilier",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.07,
+     -4.66,
+     362.22,
+     0,
+     0
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "triangles": 1003840,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:fusilier",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.15,
+     -4.51,
+     362.26,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.37
+    ],
+    "tall": 0.17,
+    "as": "ahead",
+    "triangles": 1367728,
+    "drawCalls": 36,
+    "exposure": 0.828,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:anthias": {
+   "studio": {
+    "name": "animal:anthias",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.97,
+     -4.72,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.11
+    ],
+    "tall": 0.07,
+    "triangles": 1003920,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:anthias",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.97,
+     -4.72,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.11
+    ],
+    "tall": 0.07,
+    "triangles": 1347008,
+    "drawCalls": 35,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:anthias",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.02,
+     -4.72,
+     362.7,
+     0,
+     0
+    ],
+    "wide": [
+     0.11
+    ],
+    "tall": 0.07,
+    "triangles": 1347008,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:anthias",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.02,
+     -4.72,
+     362.2,
+     0,
+     0
+    ],
+    "wide": [
+     0.11
+    ],
+    "tall": 0.07,
+    "triangles": 1347008,
+    "drawCalls": 35,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:anthias",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.02,
+     -4.72,
+     362.2,
+     0,
+     0
+    ],
+    "wide": [
+     0.11
+    ],
+    "tall": 0.07,
+    "triangles": 1003920,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:anthias",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.13,
+     -4.61,
+     362.17,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.11
+    ],
+    "tall": 0.07,
+    "as": "ahead",
+    "triangles": 1367808,
+    "drawCalls": 36,
+    "exposure": 0.824,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:chromis": {
+   "studio": {
+    "name": "animal:chromis",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.98,
+     -4.73,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.09
+    ],
+    "tall": 0.04,
+    "triangles": 1003920,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:chromis",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.98,
+     -4.73,
+     362.21,
+     0,
+     0
+    ],
+    "wide": [
+     0.09
+    ],
+    "tall": 0.04,
+    "triangles": 1347008,
+    "drawCalls": 35,
+    "exposure": 0.819,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:chromis",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.01,
+     -4.73,
+     362.7,
+     0,
+     0
+    ],
+    "wide": [
+     0.09
+    ],
+    "tall": 0.04,
+    "triangles": 1347008,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:chromis",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.01,
+     -4.73,
+     362.2,
+     0,
+     0
+    ],
+    "wide": [
+     0.09
+    ],
+    "tall": 0.04,
+    "triangles": 1347008,
+    "drawCalls": 35,
+    "exposure": 0.819,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:chromis",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.01,
+     -4.73,
+     362.2,
+     0,
+     0
+    ],
+    "wide": [
+     0.09
+    ],
+    "tall": 0.04,
+    "triangles": 1003920,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:chromis",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     3.13,
+     -4.63,
+     362.17,
+     -42,
+     -24
+    ],
+    "wide": [
+     0.09
+    ],
+    "tall": 0.04,
+    "as": "ahead",
+    "triangles": 1367808,
+    "drawCalls": 36,
+    "exposure": 0.824,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "animal:manta": {
+   "studio": {
+    "name": "animal:manta",
+    "picture": "studio",
+    "light": "studio",
+    "pose": [
+     2.63,
+     -4.59,
+     364.97,
+     0,
+     0
+    ],
+    "wide": [
+     2.73
+    ],
+    "tall": 0.32,
+    "triangles": 1007192,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "shallow": {
+    "name": "animal:manta",
+    "picture": "shallow",
+    "light": "sea",
+    "pose": [
+     2.63,
+     -4.59,
+     364.97,
+     0,
+     0
+    ],
+    "wide": [
+     2.73
+    ],
+    "tall": 0.32,
+    "triangles": 1350280,
+    "drawCalls": 35,
+    "exposure": 0.823,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lamp": {
+    "name": "animal:manta",
+    "picture": "lamp",
+    "light": "night",
+    "pose": [
+     3.59,
+     -4.62,
+     363,
+     0,
+     0
+    ],
+    "wide": [
+     2.73
+    ],
+    "tall": 0.32,
+    "triangles": 1350280,
+    "drawCalls": 35,
+    "exposure": 16,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close": {
+    "name": "animal:manta",
+    "picture": "close",
+    "light": "sea",
+    "pose": [
+     3.59,
+     -4.62,
+     362.6,
+     0,
+     0
+    ],
+    "wide": [
+     2.73
+    ],
+    "tall": 0.32,
+    "triangles": 1350280,
+    "drawCalls": 35,
+    "exposure": 0.825,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "close-studio": {
+    "name": "animal:manta",
+    "picture": "close-studio",
+    "light": "studio",
+    "pose": [
+     3.59,
+     -4.62,
+     362.6,
+     0,
+     0
+    ],
+    "wide": [
+     2.73
+    ],
+    "tall": 0.32,
+    "triangles": 1007192,
+    "drawCalls": 32,
+    "exposure": 0.82,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "ahead": {
+    "name": "animal:manta",
+    "picture": "above",
+    "light": "sea",
+    "pose": [
+     4.08,
+     -3.62,
+     363.61,
+     -42,
+     -24
+    ],
+    "wide": [
+     2.73
+    ],
+    "tall": 0.32,
+    "as": "ahead",
+    "triangles": 1371080,
+    "drawCalls": 36,
+    "exposure": 0.863,
+    "drawn": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "pair-24-turtle-in-the-room": {
+   "animal": "turtle",
+   "picture": "shallow",
+   "before": {
+    "pose": [
+     3.06,
+     -4.63,
+     363.29,
+     0,
+     0
+    ],
+    "triangles": 1364524,
+    "drawCalls": 35,
+    "taken": "2026-12-09T08:14:47.754Z"
+   },
+   "after": {
+    "pose": [
+     3.04,
+     -4.57,
+     363.45,
+     0,
+     0
+    ],
+    "triangles": 1417132,
+    "drawCalls": 35
+   }
+  },
+  "pair-25-turtle-head": {
+   "animal": "turtle",
+   "picture": "close",
+   "before": {
+    "pose": [
+     3.6,
+     -4.64,
+     362.34,
+     0,
+     0
+    ],
+    "triangles": 1364524,
+    "drawCalls": 35,
+    "taken": "2026-12-09T08:14:47.754Z"
+   },
+   "after": {
+    "pose": [
+     3.62,
+     -4.6,
+     362.38,
+     0,
+     0
+    ],
+    "triangles": 1417132,
+    "drawCalls": 35
+   }
+  },
+  "pair-26-turtle-from-ahead": {
+   "animal": "turtle",
+   "picture": "ahead",
+   "before": {
+    "pose": [
+     3.69,
+     -4.21,
+     362.7,
+     -42,
+     -24
+    ],
+    "triangles": 1385324,
+    "drawCalls": 36,
+    "taken": "2026-12-09T08:14:47.754Z"
+   },
+   "after": {
+    "pose": [
+     3.75,
+     -4.1,
+     362.79,
+     -42,
+     -24
+    ],
+    "triangles": 1437932,
+    "drawCalls": 36
+   }
+  },
+  "pair-27-surgeonfish-in-the-room": {
+   "animal": "sohal",
+   "picture": "shallow",
+   "before": {
+    "pose": [
+     2.92,
+     -4.65,
+     362.27,
+     0,
+     0
+    ],
+    "triangles": 1347312,
+    "drawCalls": 35,
+    "taken": "2026-12-09T08:14:47.754Z"
+   },
+   "after": {
+    "pose": [
+     2.92,
+     -4.65,
+     362.27,
+     0,
+     0
+    ],
+    "triangles": 1347312,
+    "drawCalls": 35
+   }
+  },
+  "pair-28-surgeonfish-close-in-plain-light": {
+   "animal": "sohal",
+   "picture": "close-studio",
+   "before": {
+    "pose": [
+     3.06,
+     -4.62,
+     362.32,
+     0,
+     0
+    ],
+    "triangles": 1004224,
+    "drawCalls": 32,
+    "taken": "2026-12-09T08:14:47.754Z"
+   },
+   "after": {
+    "pose": [
+     3.06,
+     -4.62,
+     362.22,
+     0,
+     0
+    ],
+    "triangles": 1004224,
+    "drawCalls": 32
+   }
+  },
+  "pair-29-manta-from-ahead": {
+   "animal": "manta",
+   "picture": "ahead",
+   "before": {
+    "pose": [
+     4.1,
+     -3.65,
+     363.62,
+     -42,
+     -24
+    ],
+    "triangles": 1369564,
+    "drawCalls": 36,
+    "taken": "2026-12-09T08:14:47.754Z"
+   },
+   "after": {
+    "pose": [
+     4.08,
+     -3.62,
+     363.61,
+     -42,
+     -24
+    ],
+    "triangles": 1371080,
+    "drawCalls": 36
+   }
+  },
+  "pair-30-manta-head": {
+   "animal": "manta",
+   "picture": "close",
+   "before": {
+    "pose": [
+     3.6,
+     -4.66,
+     362.6,
+     0,
+     0
+    ],
+    "triangles": 1348764,
+    "drawCalls": 35,
+    "taken": "2026-12-09T08:14:47.754Z"
+   },
+   "after": {
+    "pose": [
+     3.59,
+     -4.62,
+     362.6,
+     0,
+     0
+    ],
+    "triangles": 1350280,
+    "drawCalls": 35
+   }
+  }
+ }
+}

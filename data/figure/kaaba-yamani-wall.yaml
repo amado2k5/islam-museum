@@ -1,0 +1,53 @@
+id: figure/kaaba-yamani-wall
+class: figure
+label:
+  ar: الضلع اليماني من الكعبة
+  en: The Kaaba's Yamani wall
+  ur: کعبہ کی یمنی دیوار
+  fr: Le mur yamanite de la Kaaba
+  es: La pared yemení de la Kaaba
+  tr: Kâbe'nin Yemânî duvarı
+  id: Dinding Yamani Kaabah
+summary:
+  ar: عشرة أمتار وثمانية عشر سنتيمترًا طول ضلع الكعبة الواقع بين الركن اليماني والركن الأسود — على صفحة أبعاد الكعبة الموثقة في الموسوعة السعودية.
+  en: Ten metres and eighteen centimetres is the length of the Kaaba's side between the Yamani corner and the Black Stone corner, on the verified Kaaba-dimensions page of the Saudi encyclopaedia.
+  ur: دس میٹر اٹھارہ سینٹی میٹر کعبہ کے اس ضلع کی لمبائی ہے جو رکنِ یمانی اور رکنِ اسود کے درمیان ہے، سعودی دائرۃ المعارف کے مصدقہ صفحۂ ابعادِ کعبہ پر۔
+  fr: Dix mètres dix-huit centimètres mesure le côté de la Kaaba entre le coin yamanite et le coin de la Pierre noire, sur la page vérifiée des dimensions de la Kaaba de l'encyclopédie saoudienne.
+  es: Diez metros dieciocho centímetros mide el lado de la Kaaba entre la esquina yemení y la esquina de la Piedra Negra, en la página verificada de dimensiones de la enciclopedia saudí.
+  tr: On metre on sekiz santim, Kâbe'nin Yemânî köşesi ile Hacerü'l-Esved köşesi arasındaki kenarının uzunluğudur; Suudi ansiklopedisinin doğrulanmış Kâbe boyutları sayfasına göre.
+  id: Sepuluh meter lapan belas sentimeter panjang sisi Kaabah antara penjuru Yamani dan penjuru Batu Hitam, pada halaman dimensi Kaabah yang disahkan dalam ensiklopedia Saudi.
+unit:
+  ar: متر
+  en: metres
+  ur: میٹر
+  fr: mètres
+  es: metros
+  tr: metre
+  id: meter
+nature: exact
+counted:
+  label:
+    ar: الضلع اليماني بين الركنين اليماني والأسود
+    en: the Yamani side between the Yamani and Black Stone corners
+    ur: رکنِ یمانی اور رکنِ اسود کے درمیان یمانی ضلع
+    fr: le côté yamanite entre les coins yamanite et de la Pierre noire
+    es: el lado yemení entre las esquinas yemení y de la Piedra Negra
+    tr: Yemânî ve Hacerü'l-Esved köşeleri arasındaki Yemânî kenar
+    id: sisi Yamani antara penjuru Yamani dan Batu Hitam
+  about:
+  - building/kaaba
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-kaaba-dimensions
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 12 (docs/plan/98-numbers-browser.md); verified against registered sources
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 10.18

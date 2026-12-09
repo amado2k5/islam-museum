@@ -336,6 +336,7 @@ class:
   award: Premio
   course: Curso
   sport: Deporte
+  figure: Cifra
 modernSections:
   web: Sitios web, aplicaciones, juegos y dispositivos
   music: Música y nasheed
@@ -1914,6 +1915,10 @@ explore:
   related_card: Relacionado
   font: Fuente
   pages:
+    numbers:
+      title: El islam en cifras
+      desc: 'Cada «¿cuántos?» del islam: el número de suras, versículos y palabras del Corán, los años de la revelación y las expediciones, las medidas de La Meca, Medina y las mezquitas, los tesoros y las ciudades de los califatos, la umma hoy y las cifras extrañas que nadie espera — cada una en su placa con su fuente.'
+      menu: Recorrer los recuentos del mushaf, de la vida del Profeta, de los lugares, de la umma, de la civilización y de las maravillas
     aayad:
       title: Navegador de fiestas y ocasiones islámicas
       desc: Ramadán y las dos fiestas, el hajj y sus ritos, las ceremonias de la Kaaba,
@@ -13687,3 +13692,63 @@ quote:
     translation: traducción
     paraphrase: paráfrasis
     report: relato
+
+numbers:
+  title: El islam en cifras
+  badge: Las cuentas de la fe, cada una con su fuente
+  lede: 'Cada «¿cuántos?» que un visitante puede preguntar sobre el islam — cuántas suras, cuántos versículos, cuántos años, cuántas veces — en una placa por número: los recuentos del mushaf, los años de la revelación, las medidas de los lugares sagrados, la umma hoy y los números que nadie espera. Ningún número se sostiene sin la fuente de la que se lee, nombrada a su lado.'
+  status: Esta compilación contiene {n} cifras en {s} secciones; cada cifra nombra la fuente de la que se lee.
+  tour_title: Los contadores — una cifra por sección
+  sections_title: Secciones
+  sections:
+    quran-text:
+      title: Las cifras del mushaf
+      desc: 'Los recuentos del texto mismo: suras, versículos, palabras, letras, prosternaciones, profetas nombrados, duraciones del texto.'
+    quran-through-time:
+      title: El Corán a través del tiempo
+      desc: Escribas, memorizadores, las copias de la compilación, manuscritos, tiradas, recuentos de traducciones, las editoriales.
+    quran-today:
+      title: El Corán hoy
+      desc: 'La era digital y radiofónica: recitadores, grabaciones, capacidad de impresión — siempre a fecha indicada.'
+    prophet:
+      title: La vida del Profeta en cifras
+      desc: Los años de la revelación, las expediciones, las cartas a los reyes, las multitudes — variantes mostradas donde los relatos difieren.
+    places:
+      title: Los lugares en cifras
+      desc: 'La Meca, Medina, Jerusalén y los lugares sagrados e históricos: dimensiones, capacidades, ampliaciones, costos.'
+    umma:
+      title: La umma en cifras
+      desc: 'La comunidad hoy: poblaciones, mezquitas, escuelas — enunciadas a su fecha, nunca como afirmaciones flotantes.'
+    civilization:
+      title: La civilización en cifras
+      desc: 'Tesoros, ejércitos, ciudades, sabios, libros: las medidas de los califatos.'
+    wonders:
+      title: Maravillas de las cifras
+      desc: 'Lo extraño y lo inesperado: los recuentos que nadie pide.'
+    curated:
+      title: Selección
+      desc: Cifras fuera de las secciones nombradas.
+  nature:
+    exact: recuento exacto
+    enumeration: enumeración
+    estimate: estimación
+  as_of: a fecha de
+  variants_label: 'Los recuentos difieren:'
+  source_label: 'Fuente:'
+  filter_label: Filtrar las cifras
+  empty: Aún no hay cifras en esta sección.
+  about_title: Acerca de esta página
+  rule_title: Un número nunca se sostiene sin su fuente
+  rule: 'Cada cifra aquí se lee de una fuente nombrada, escrita a su lado. Donde las fuentes cuentan de forma distinta se muestran todas las variantes, cada una citada, sin veredicto. Una cifra que cambia con el tiempo — una tirada, un conteo de vistas — lleva la fecha en que era cierta; nunca se enuncia como atemporal. Cada registro declara su naturaleza: recuento exacto que el texto enuncia, enumeración hecha sobre un corpus definido, o estimación de una fuente nombrada.'
+  method_title: El método de la página
+  method_note: 'Cada cifra es un registro ordinario del museo de la clase figure, verificado en la compilación: una cifra volátil sin fecha « a fecha de » falla la validación, una variante sin fuentes falla, y una cifra sin fuente no entra en absoluto. Las mismas filas alimentan esta página, el índice del filtro y la exportación de la API.'
+  api: El conjunto completo está disponible en
+
+# The "Dive in" banner on the landing page (site/src/components/DiveFront.astro). DIVE is an immersive experience on
+# its own host, not one of the games; these strings are read by the landing page only.
+dive:
+  eyebrow: "Una nueva experiencia inmersiva"
+  title: "Sumérgete."
+  lede: "Descubre un mundo de historia islámica bajo la superficie."
+  go: "Empieza tu inmersión"
+  note: "Vista previa: hay partes sin terminar. Se abre en dive.islam.museum y necesita un navegador de escritorio reciente con WebGPU, como Chrome o Edge."

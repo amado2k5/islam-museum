@@ -1,0 +1,60 @@
+id: figure/hijri-year-months
+class: figure
+label:
+  ar: شهور السنة عند الله
+  en: The months of the year with Allah
+  ur: اللہ کے ہاں سال کے مہینے
+  fr: Les mois de l'année auprès d'Allah
+  es: Los meses del año ante Alá
+  tr: Allah katında yılın ayları
+  id: Bulan-bulan dalam setahun di sisi Allah
+summary:
+  ar: إن عدة الشهور عند الله اثنا عشر شهرًا في كتاب الله يوم خلق السماوات والأرض ⁦(التوبة 36)⁩ — العدد الذي بنيت عليه السنة القمرية
+    الهجرية كلها.
+  en: The count of the months with Allah is twelve months in the register of Allah, the day He created the heavens and the earth (al-Tawba
+    36) — the number on which the whole Hijri lunar year is built.
+  ur: اللہ کے ہاں مہینوں کی گنتی بارہ ہے، اللہ کی کتاب میں، جس دن اس نے آسمان اور زمین بنائے ⁦(التوبہ 36)⁩ — وہی گنتی جس پر پورا ہجری
+    قمری سال قائم ہے۔
+  fr: Le nombre des mois auprès d'Allah est de douze mois dans le registre d'Allah, le jour où Il créa les cieux et la terre (at-Tawba
+    36) — le nombre sur lequel toute l'année lunaire hégirienne est bâtie.
+  es: El número de los meses ante Alá es doce en el registro de Alá, el día en que creó los cielos y la tierra (at-Tawba 36) — el número
+    sobre el que se construye todo el año lunar de la Hégira.
+  tr: Allah katında ay sayısı, gökleri ve yeri yarattığı günden beri Allah'ın kitabında on ikidir (Tevbe 36) — bütün hicri kameri yılın
+    üzerine kurulduğu sayı.
+  id: Jumlah bulan di sisi Allah adalah dua belas bulan dalam ketetapan Allah, pada hari Dia menciptakan langit dan bumi (at-Taubah
+    36) — bilangan yang menjadi dasar seluruh tahun lunar hijriah.
+unit:
+  ar: شهرًا
+  en: months
+  ur: مہینے
+  fr: mois
+  es: meses
+  tr: ay
+  id: bulan
+nature: exact
+counted:
+  label:
+    ar: شهور السنة القمرية
+    en: the months of the lunar year
+    ur: قمری سال کے مہینے
+    fr: les mois de l'année lunaire
+    es: los meses del año lunar
+    tr: kameri yılın ayları
+    id: bulan-bulan tahun lunar
+  about:
+  - passage/quran-9-36
+tags:
+- numbers-browser
+- numbers-curated
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-pilot-2026-12-08
+  source: numbers lane pilot (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 12

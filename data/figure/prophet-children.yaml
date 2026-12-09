@@ -1,0 +1,60 @@
+id: figure/prophet-children
+class: figure
+label:
+  ar: أولاد النبي
+  en: The children of the Prophet
+  ur: نبی کی اولادیں
+  fr: Les enfants du Prophète
+  es: Los hijos del Profeta
+  tr: Peygamberin çocukları
+  id: Anak-anak Nabi
+summary:
+  ar: 'عدّ ابن سعد في طبقاته أولاد النبي سبعة: ثلاثة بنين ماتوا صغارًا هم القاسم وعبد الله وإبراهيم، وأربع بنات هن زينب ورقية وأم كلثوم
+    وفاطمة — ولم يعش منهم بعده إلا فاطمة ستة أشهر.'
+  en: 'Ibn Sa''d counts in his Tabaqat seven children of the Prophet: three sons who died young — al-Qasim, Abd Allah and Ibrahim —
+    and four daughters: Zaynab, Ruqayya, Umm Kulthum and Fatima; only Fatima outlived him, by six months.'
+  ur: 'ابن سعد نے طبقات میں نبی کی اولاد سات گنی: تین بیٹے جو بچپن میں چل بسے — قاسم، عبداللہ اور ابراہیم — اور چار بیٹیاں: زینب، رقیہ،
+    ام کلثوم اور فاطمہ؛ ان میں سے صرف فاطمہ چھ مہینے بعد تک زندہ رہیں۔'
+  fr: 'Ibn Sa''d dénombre dans ses Tabaqat sept enfants du Prophète : trois fils morts en bas âge — al-Qasim, Abd Allah et Ibrahim —
+    et quatre filles : Zaynab, Ruqayya, Umm Kulthum et Fatima ; seule Fatima lui survécut, de six mois.'
+  es: 'Ibn Sa''d cuenta en sus Tabaqat siete hijos del Profeta: tres varones muertos en la infancia — al-Qasim, Abd Allah e Ibrahim
+    — y cuatro hijas: Zaynab, Ruqayya, Umm Kulthum y Fátima; solo Fátima le sobrevivió, seis meses.'
+  tr: 'İbn Sa''d, Tabakat''ında Peygamberin yedi çocuğunu sayar: küçük yaşta ölen üç oğul — Kasım, Abdullah ve İbrahim — ve dört kız:
+    Zeynep, Rukiyye, Ümmü Gülsüm ve Fatıma; içlerinden yalnız Fatıma ondan sonra yaşadı, o da altı ay.'
+  id: 'Ibn Sa''d dalam Tabaqatnya menghitung tujuh anak Nabi: tiga lelaki yang meninggal semasa kecil — al-Qasim, Abdullah dan Ibrahim
+    — dan empat perempuan: Zainab, Ruqayyah, Ummu Kulsum dan Fatimah; hanya Fatimah hidup selepas baginda, selama enam bulan.'
+unit:
+  ar: ولدًا
+  en: children
+  ur: اولادیں
+  fr: enfants
+  es: hijos
+  tr: çocuk
+  id: anak
+nature: enumeration
+counted:
+  label:
+    ar: أولاد النبي من بنين وبنات
+    en: the Prophet's children, sons and daughters
+    ur: نبی کی اولادیں، بیٹے اور بیٹیاں
+    fr: les enfants du Prophète, fils et filles
+    es: los hijos del Profeta, varones y mujeres
+    tr: Peygamberin oğulları ve kızları
+    id: anak-anak Nabi, lelaki dan perempuan
+  about:
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-sad-tabaqat-bewley
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 7

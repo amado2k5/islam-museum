@@ -3,7 +3,9 @@ name: Build the games
 # The games' own test and build suite, completely separate from the website's (founder's instruction, 25 November
 # 2026). It runs only when something of the games changes: the gaming workspace, the games Worker, or one of the
 # games-*.yml workflows. It never builds a museum page, and the website's workflows (validate.yml, build.yml) ignore
-# these paths, so neither suite runs for the other's changes.
+# these paths, so neither suite runs for the other's changes. DIVE lives in the same workspace and is not one of the
+# games (founder's instruction, 8 December 2026): a change to DIVE's own folders alone does not start this workflow,
+# DIVE is not in the games' registry, and the release built here holds no page of it.
 #
 # What it does: installs the games' own pinned dependencies, type-checks, runs the games' unit and property tests,
 # checks the string tables (seven languages), runs the games Worker's and publisher's tests, makes the release build
@@ -16,12 +18,18 @@ on:
       - "gaming/**"
       - "workers/games/**"
       - ".github/workflows/games-*.yml"
+      # DIVE is not one of the games: it has its own build (dive-build.yml) and its own deploy.
+      - "!gaming/games/dive/**"
+      - "!gaming/art/dive/**"
   push:
     branches: [main]
     paths:
       - "gaming/**"
       - "workers/games/**"
       - ".github/workflows/games-*.yml"
+      # DIVE is not one of the games: it has its own build (dive-build.yml) and its own deploy.
+      - "!gaming/games/dive/**"
+      - "!gaming/art/dive/**"
   workflow_dispatch:
 
 permissions:

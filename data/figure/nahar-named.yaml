@@ -1,0 +1,64 @@
+id: figure/nahar-named
+class: figure
+label:
+  ar: «النهار» في المصحف
+  en: The word “al-nahar (the day)” in the mushaf
+  ur: مصحف میں «نهار»
+  fr: Le mot « al-nahar (le jour) » dans le mushaf
+  es: La palabra «al-nahar (el día)» en el mushaf
+  tr: Mushafta “nehâr (gündüz)”
+  id: Kata “an-nahar (siang)” dalam mushaf
+summary:
+  ar: ثلاث وخمسون مرة ترد كلمة «النهار» في المصحف مفردة ومتصلة بأدوات الوصل — ومفردها خمس وعشرون — تعدادًا على النص المجمد من تنزيل.
+  en: Fifty-three times the word “al-nahar” (the day) occurs in the mushaf, standalone and with attached particles — the standalone form twenty-five — enumerated over the frozen Tanzil text.
+  ur: «نهار» کا لفظ مصحف میں تریپن بار آیا ہے، تنہا اور وصل کے حروف کے ساتھ — تنہا صورت پچیس — تنزیل کے منجمد متن پر شمار۔
+  fr: Cinquante-trois fois le mot « al-nahar » (le jour) apparaît dans le mushaf, seul et avec particules attachées — la forme isolée vingt-cinq — dénombrement sur le texte gelé.
+  es: Cincuenta y tres veces aparece la palabra «al-nahar» (el día) en el mushaf, sola y con partículas unidas — la forma aislada veinticinco — enumeración sobre el texto congelado.
+  tr: “Nehâr” kelimesi mushafta elli üç kez geçer, yalın ve bağlı edatlarıyla — yalın biçim yirmi beş — dondurulmuş metin üzerinde sayım.
+  id: Lima puluh tiga kali kata “an-nahar” (siang) muncul dalam mushaf, berdiri sendiri dan dengan partikel terikat — bentuk tunggalnya dua puluh lima — bilangan atas teks beku.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد كلمة النهار
+    en: the occurrences of the word al-nahar
+    ur: لفظ نهار کے مواقع
+    fr: les occurrences du mot al-nahar
+    es: las apariciones de la palabra al-nahar
+    tr: nehâr kelimesinin geçtiği yerler
+    id: kemunculan kata an-nahar
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch13-2026-12-08
+  source: numbers lane batch 13 (docs/plan/98-numbers-browser.md); verified against registered sources and the frozen Tanzil text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 53
+variants:
+- value: 25
+  note:
+    ar: الصورة المفردة بلا أدوات وصل
+    en: the standalone form without attached particles
+    ur: بلا حروفِ وصل تنہا صورت
+    fr: la forme isolée sans particules attachées
+    es: la forma aislada sin partículas unidas
+    tr: bağlı edatsız yalın biçim
+    id: bentuk tunggal tanpa partikel terikat
+  sources: *id001

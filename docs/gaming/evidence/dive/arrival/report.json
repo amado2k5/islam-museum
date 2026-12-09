@@ -1,0 +1,145 @@
+{
+ "taken": "2026-12-09T08:02:22.169Z",
+ "size": [
+  1600,
+  900
+ ],
+ "tier": "high",
+ "load": [
+  2.2,
+  2.3,
+  3.8
+ ],
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [
+   1600,
+   900
+  ],
+  "css": [
+   1600,
+   900
+  ],
+  "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "errors": [],
+ "note": "The way in to the court of the Rosette Reef, in the order a diver meets it, retaken on 9 December 2026 after the court's arcade was rebuilt (review of 8 December 2026, tasks 3 and 4). The first picture is the page as it opened, before any viewpoint was set; the others are viewpoints of the picture tool (tools/shot.ts). Taken from the running page on a machine under other load: no frame rate was measured. Judged by the session that built it; no outside reviewer has seen these.",
+ "views": {
+  "01-the-page-as-it-opens": {
+   "view": "opening",
+   "pose": {
+    "x": 10.5,
+    "y": -10.6,
+    "z": 466,
+    "yaw": 5.742133239061344,
+    "pitch": 0.03490658503988659
+   },
+   "triangles": 25942467,
+   "drawCalls": 365
+  },
+  "02-the-arch": {
+   "view": "slice-arch",
+   "pose": {
+    "x": 1.4,
+    "y": -8.6,
+    "z": 451.5,
+    "yaw": 5.846852994181004,
+    "pitch": 0
+   },
+   "triangles": 22236968,
+   "drawCalls": 302
+  },
+  "03-in-the-groove": {
+   "view": "slice-groove",
+   "pose": {
+    "x": -2.6,
+    "y": -9.2,
+    "z": 424,
+    "yaw": 0.17453292519943295,
+    "pitch": 0
+   },
+   "triangles": 24234629,
+   "drawCalls": 322
+  },
+  "04-the-court-first-seen": {
+   "view": "slice-found",
+   "pose": {
+    "x": -1,
+    "y": -9.2,
+    "z": 414,
+    "yaw": 0.2617993877991494,
+    "pitch": 0
+   },
+   "triangles": 22475348,
+   "drawCalls": 294
+  },
+  "05-at-the-gap": {
+   "view": "slice-gap",
+   "pose": {
+    "x": 3,
+    "y": -9.2,
+    "z": 405,
+    "yaw": 0.24434609527920614,
+    "pitch": 0
+   },
+   "triangles": 21485630,
+   "drawCalls": 299
+  },
+  "06-the-paved-way": {
+   "view": "slice-way",
+   "pose": {
+    "x": 5.6,
+    "y": -9.3,
+    "z": 402.5,
+    "yaw": 0.13962634015954636,
+    "pitch": -0.08726646259971647
+   },
+   "triangles": 21609658,
+   "drawCalls": 294
+  },
+  "07-before-the-court": {
+   "view": "slice-front",
+   "pose": {
+    "x": 7,
+    "y": -9.3,
+    "z": 397,
+    "yaw": 0.08726646259971647,
+    "pitch": -0.03490658503988659
+   },
+   "triangles": 20200094,
+   "drawCalls": 275
+  },
+  "08-across-the-western-spur": {
+   "view": "slice-across",
+   "pose": {
+    "x": -6,
+    "y": -5.5,
+    "z": 408,
+    "yaw": 0.6108652381980153,
+    "pitch": -0.3141592653589793
+   },
+   "triangles": 22296850,
+   "drawCalls": 310
+  },
+  "09-the-arcade": {
+   "view": "slice-court",
+   "pose": {
+    "x": 10.4,
+    "y": -7.3,
+    "z": 389.4,
+    "yaw": 6.178465552059927,
+    "pitch": -0.03490658503988659
+   },
+   "triangles": 19122866,
+   "drawCalls": 247
+  }
+ }
+}

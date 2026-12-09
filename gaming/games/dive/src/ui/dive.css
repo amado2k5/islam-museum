@@ -1,0 +1,248 @@
+/* DIVE. The page is the sea: the canvas fills the window and everything else floats over it. */
+:root {
+  color-scheme: dark;
+  --ink: #eaf6fb;
+  --ink-dim: #a9c6d3;
+  --deep: #04141f;
+  --glass: rgb(6 26 38 / 0.72);
+  --card: rgb(4 20 31 / 0.86);
+  --line: rgb(160 214 232 / 0.28);
+  --gold: #e9c46a;
+  --focus: #ffd166;
+  font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans", "Noto Naskh Arabic", "Noto Nastaliq Urdu", sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--deep);
+  color: var(--ink);
+  overflow: hidden;
+}
+.dv {
+  position: fixed;
+  inset: 0;
+}
+#sea {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  outline: none;
+}
+#sea:focus-visible {
+  box-shadow: inset 0 0 0 3px var(--focus);
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: absolute;
+  inset-inline-start: 0.5rem;
+  top: -4rem;
+  z-index: 20;
+  padding: 0.6rem 0.9rem;
+  background: var(--deep);
+  color: var(--ink);
+  border: 2px solid var(--focus);
+  border-radius: 0.4rem;
+}
+.skip:focus {
+  top: 0.5rem;
+}
+.boot {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 20%, #0c4a66 0%, #062a3d 45%, #03121c 100%);
+  z-index: 10;
+  transition: opacity 0.9s ease;
+}
+.boot[hidden] {
+  display: none;
+}
+.boot.leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+.boot p {
+  margin: 0;
+  padding: 1rem 1.4rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--ink-dim);
+  max-width: 34rem;
+  text-align: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .boot {
+    transition: none;
+  }
+}
+
+/* ---- what is written over the sea: the bar of controls, and the card of a record met in the water */
+.hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+.hud[hidden] {
+  display: none;
+}
+.hud > * {
+  pointer-events: auto;
+}
+.hud-bar {
+  position: absolute;
+  inset-block-start: max(0.75rem, env(safe-area-inset-top));
+  inset-inline-end: max(0.75rem, env(safe-area-inset-right));
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.hud-chip,
+.hud-button {
+  margin: 0;
+  padding: 0.45rem 0.8rem;
+  font: inherit;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.hud-button {
+  cursor: pointer;
+  min-block-size: 2.75rem;
+}
+.hud-button:hover {
+  border-color: var(--gold);
+}
+.hud-button:focus-visible,
+.plaque a:focus-visible,
+.plaque button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.plaque {
+  --card: rgb(4 20 31 / 0.9);
+  position: absolute;
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  inset-inline-start: max(1rem, env(safe-area-inset-left));
+  inline-size: min(27rem, calc(100vw - 2rem));
+  max-block-size: min(72vh, 40rem);
+  overflow: auto;
+  padding: 1rem 1.15rem 0.9rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--gold);
+  border-radius: 0.6rem;
+  line-height: 1.55;
+}
+.plaque[hidden] {
+  display: none;
+}
+.plaque-kicker {
+  margin: 0 0 0.2rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+}
+:lang(ar) .plaque-kicker,
+:lang(ur) .plaque-kicker {
+  letter-spacing: 0;
+}
+.plaque-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+.plaque-draft {
+  margin: 0 0 0.5rem;
+  font-size: 0.82rem;
+  color: var(--ink-dim);
+}
+.plaque-summary {
+  margin: 0 0 0.6rem;
+  font-size: 0.98rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+}
+.plaque.open .plaque-summary {
+  display: block;
+}
+.plaque-note {
+  margin: 0 0 0.6rem;
+  padding-block-start: 0.55rem;
+  border-block-start: 1px solid var(--line);
+  font-size: 0.86rem;
+  color: var(--ink-dim);
+}
+.plaque-more {
+  display: none;
+}
+.plaque.open .plaque-more {
+  display: block;
+}
+.plaque-more h3 {
+  margin: 0.7rem 0 0.25rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+.plaque-more ul {
+  margin: 0;
+  padding-inline-start: 1.1rem;
+  font-size: 0.9rem;
+}
+.plaque a {
+  color: #9fe0f5;
+  text-underline-offset: 0.18em;
+}
+.plaque-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin: 0.7rem 0 0;
+}
+.plaque-toggle {
+  min-block-size: 2.5rem;
+  padding: 0.35rem 0.9rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* Arabic and Urdu are set in a plain reading hand, never whatever ornamental face a system falls back to */
+:lang(ar) .hud,
+:lang(ar) .boot {
+  font-family: "Geeza Pro", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
+}
+:lang(ur) .hud,
+:lang(ur) .boot {
+  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Geeza Pro", "Segoe UI", Tahoma, serif;
+  line-height: 2;
+}

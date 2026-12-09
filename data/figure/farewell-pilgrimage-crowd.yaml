@@ -1,0 +1,98 @@
+id: figure/farewell-pilgrimage-crowd
+class: figure
+label:
+  ar: عدد الحجاج مع النبي في حجة الوداع
+  en: The pilgrims with the Prophet at the Farewell Pilgrimage
+  ur: حجۃ الوداع میں نبی کے ساتھ حاجیوں کا عدد
+  fr: Les pèlerins avec le Prophète au pèlerinage d'adieu
+  es: Los peregrinos con el Profeta en la peregrinación de despedida
+  tr: Veda haccında Peygamber ile hacıların sayısı
+  id: Jumlah jemaah bersama Nabi pada Haji Wada'
+summary:
+  ar: 'من أربعين ألفًا إلى مئة وأربعة عشر ألفًا تروي الأخبار عدد من حج مع النبي في حجة الوداع سنة عشر من الهجرة — وروى جابر في صحيح مسلم من غير عدد «حج معنا الناس كثير»، وهذا مدار الأمر: حشد أكبر من جيش وأصغر من أمّة كاملة.'
+  en: 'From forty thousand to one hundred and fourteen thousand the reports carry the number of those who made the pilgrimage with the Prophet at the Farewell Pilgrimage in year ten of the hijra — Jabir''s account in Sahih Muslim gives no number, only “many people went with us”; that is the measure of it: a crowd larger than an army and smaller than a whole community.'
+  ur: 'چالیس ہزار سے ایک لاکھ چودہ ہزار تک اخبار میں حجۃ الوداع میں نبی کے ساتھ حج کرنے والوں کا عدد ہے، ہجری کے دسویں سال — صحیح مسلم میں جابر کی روایت میں عدد نہیں، صرف «ہمارے ساتھ بہت سے لوگوں نے حج کیا»؛ یہی اس کی مقدار ہے: فوج سے بڑا مجمع اور پوری امت سے کم۔'
+  fr: 'De quarante mille à cent quatorze mille les récits portent le nombre de ceux qui firent le pèlerinage avec le Prophète au pèlerinage d''adieu en l''an dix de l''hégire — le récit de Jabir dans Sahih Muslim ne donne pas de nombre, seulement « beaucoup de gens firent le pèlerinage avec nous » ; telle est la mesure : une foule plus grande qu''une armée et plus petite qu''une communauté entière.'
+  es: 'De cuarenta mil a ciento catorce mil llevan los relatos el número de los que peregrinaron con el Profeta en la peregrinación de despedida en el año diez de la hégira — el relato de Yabir en Sahih Muslim no da número, solo «mucha gente peregrinó con nosotros» ; tal es su medida : una multitud mayor que un ejército y menor que una comunidad entera.'
+  tr: 'Kırk binden yüz on dört bine rivayetler hicri onuncu yılda Veda haccında Peygamber ile hac edenlerin sayısını taşır — Müslim''deki Câbir rivayeti sayı vermez, yalnız “bizimle birlikte çok kişi hac yaptı”; ölçüsü budur: bir ordudan büyük, bütün ümmetten küçük bir kalabalık.'
+  id: 'Dari empat puluh ribu sampai seratus empat belas ribu riwayat membawa bilangan mereka yang menunaikan haji bersama Nabi pada Haji Wada'' tahun kesepuluh hijrah — riwayat Jabir dalam Sahih Muslim tidak memberi angka, hanya “ramai orang menunaikan haji bersama kami”; itulah ukurannya: kerumunan lebih besar daripada tentera dan lebih kecil daripada seluruh umat.'
+unit:
+  ar: حاج
+  en: pilgrims
+  ur: حاجی
+  fr: pèlerins
+  es: peregrinos
+  tr: hacı
+  id: jemaah
+nature: estimate
+counted:
+  label:
+    ar: من حج مع النبي حجة الوداع
+    en: those who performed the Farewell Pilgrimage with the Prophet
+    ur: حجۃ الوداع میں نبی کے ساتھ حج کرنے والے
+    fr: ceux qui firent le pèlerinage d'adieu avec le Prophète
+    es: los que hicieron la peregrinación de despedida con el Profeta
+    tr: Peygamber ile Veda haccını yapanlar
+    id: mereka yang menunaikan Haji Wada' bersama Nabi
+  about:
+  - event/farewell-pilgrimage
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/jami-akhlaq-rawi-abu-al-aynayn-2019
+- source/sharh-sahih-muslim-al-nawawi
+- source/sahih-muslim
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch11-2026-12-08
+  source: numbers lane batch 12 (docs/plan/98-numbers-browser.md); verified against registered sources
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0632'
+    hijri: '0010'
+    calendar: julian
+    precision: year
+    status: tradition
+value_min: 40000
+value_max: 114000
+variants:
+- value: 40000
+  note:
+    ar: رواية أربعين ألفًا في جامع أخلاق الراوي
+    en: the report of forty thousand in Jami' Akhlaq al-Rawi
+    ur: جامع اخلاق راوی میں چالیس ہزار کی روایت
+    fr: le récit de quarante mille dans Jami' Akhlaq al-Rawi
+    es: el relato de cuarenta mil en Jami' Ajlaaq al-Rawi
+    tr: Câmi'u Ahlâki'r-Râvî'deki kırk bin rivayeti
+    id: riwayat empat puluh ribu dalam Jami' Akhlaq ar-Rawi
+  sources:
+  - source/jami-akhlaq-rawi-abu-al-aynayn-2019
+- value: 90000
+  note:
+    ar: رواية تسعين ألفًا في جامع أخلاق الراوي
+    en: the report of ninety thousand in Jami' Akhlaq al-Rawi
+    ur: جامع اخلاق راوی میں نوے ہزار کی روایت
+    fr: le récit de quatre-vingt-dix mille dans Jami' Akhlaq al-Rawi
+    es: el relato de noventa mil en Jami' Ajlaaq al-Rawi
+    tr: Câmi'u Ahlâki'r-Râvî'deki doksan bin rivayeti
+    id: riwayat sembilan puluh ribu dalam Jami' Akhlaq ar-Rawi
+  sources:
+  - source/jami-akhlaq-rawi-abu-al-aynayn-2019
+- value: 114000
+  note:
+    ar: رواية مئة وأربعة عشر ألفًا عند النووي
+    en: the report of one hundred and fourteen thousand in al-Nawawi
+    ur: امام نووی کے ہاں ایک لاکھ چودہ ہزار کی روایت
+    fr: le récit de cent quatorze mille chez al-Nawawi
+    es: el relato de ciento catorce mil en al-Nawawi
+    tr: Nevevî'deki yüz on dört bin rivayeti
+    id: riwayat seratus empat belas ribu pada al-Nawawi
+  sources:
+  - source/sharh-sahih-muslim-al-nawawi

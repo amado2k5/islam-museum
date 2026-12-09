@@ -1,0 +1,92 @@
+id: figure/prophet-letters-to-kings
+class: figure
+label:
+  ar: كتب النبي إلى الملوك
+  en: The Prophet's letters to the kings
+  ur: نبی کے ملوک کے نام خطوط
+  fr: Les lettres du Prophète aux rois
+  es: Las cartas del Profeta a los reyes
+  tr: Peygamber'in krallara mektupları
+  id: Surat-surat Nabi kepada raja-raja
+summary:
+  ar: 'تسع كتب تعدها كتب السيرة في المشهور: إلى قيصر وكسرى والنجاشي والمقوقس والجلفرين ملكي عُمان وملوك اليمامة والمنذر بن ساوى بالبحرين
+    والحارث الغساني وملك حمير — مع أن ابن هشام نفسه قال في الباب «نسيت» بعضها فأدرجها، فالعدد نفسه شاهد على حال النقل. ويذكر ابن سعد
+    ستة رسل خرجوا في يوم واحد من المحرم سنة سبع.'
+  en: 'Nine letters the sira books count in the famous enumeration: to Caesar, Khosrow, the Negus, al-Muqawqis, the two Julanda brothers
+    of Oman, the kings of al-Yamama, al-Mundhir ibn Sawa of Bahrayn, al-Harith al-Ghassani and the king of Himyar — even as Ibn Hisham
+    himself said in the chapter ''I forgot'' some and inserted them, the count itself testifying to the state of the transmission. Ibn
+    Sa''d mentions six envoys who set out on a single day of Muharram in year seven.'
+  ur: 'نو خطوط سیرت کی کتابیں مشہور شمار میں گنتی ہیں: قیصر، کسری، نجاشی، مقوقس، عمان کے جلندا برادران، یمامہ کے بادشاہ، بحرین کے منذر
+    بن ساوی، حارث غسانی اور حمیر کے بادشاہ کے نام — حالانکہ خود ابن ہشام نے باب میں کہا کہ وہ کچھ بھول گیا تھا اور بعد میں شامل کیا،
+    تعداد خود نقل کی حالت کی گواہ ہے۔ اور ابن سعد چھ رسل بتاتے ہیں جو ساتویں سال محرم کے ایک ہی دن نکلے۔'
+  fr: 'Neuf lettres que comptent les livres de sira dans l''énumération fameuse : à César, Khosrow, le Négus, al-Muqawqis, les deux
+    frères Julanda d''Oman, les rois d''al-Yamama, al-Mundhir ibn Sawa de Bahrayn, al-Harith al-Ghassani et le roi de Himyar — alors
+    même qu''Ibn Hisham dit dans le chapitre « j''ai oublié » certaines et les inséra, le compte témoignant lui-même de l''état de la
+    transmission. Ibn Sa''d mentionne six envoyés partis un même jour de Muharram de l''an sept.'
+  es: 'Nueve cartas cuentan los libros de sira en la famosa enumeración: al César, Cosroes, el Negus, al-Muqawqis, los dos hermanos
+    Yulanda de Omán, los reyes de al-Yamama, al-Mundhir ibn Sawa de Bahréin, al-Harith al-Ghassani y el rey de Himyar — aunque el propio
+    Ibn Hisham dijo en el capítulo ''olvidé'' algunas y las insertó, el recuento mismo testimonia el estado de la transmisión. Ibn Sa''d
+    menciona seis enviados que partieron un mismo día de Muharram del año siete.'
+  tr: 'Siyer kitapları meşhur dökümde dokuz mektup sayar: Kayser''e, Kisra''ya, Necaşi''ye, Mukavkıs''a, Umman''ın iki Cülanda kardeşine,
+    Yemame krallarına, Bahreynli Münzir bin Sava''ya, Haris el-Gassani''ye ve Himyer kralına — öyle ki İbn Hişam''ın kendisi babda bazılarını
+    ''unuttum'' deyip sonradan ekledi; sayının kendisi naklin haline şahittir. İbn Sa''d ise yedinci yılın Muharrem ayında tek bir günde
+    yola çıkan altı elçiden bahseder.'
+  id: 'Sembilan surat dihitung dalam kitab-kitab sirah pada enumerasi masyhur: kepada Qaisar, Kisra, Najasyi, al-Muqawqis, dua beradik
+    Julanda Oman, raja-raja al-Yamamah, al-Mundhir ibn Sawa di Bahrain, al-Harith al-Ghassani dan raja Himyar — sedangkan Ibn Hisham
+    sendiri berkata dalam bab itu ''saya terlupa'' sebahagiannya lalu memasukkannya, bilangan itu sendiri menjadi saksi keadaan riwayat.
+    Ibn Sa''d pula menyebut enam utusan yang keluar pada satu hari Muharam tahun ketujuh.'
+unit:
+  ar: كتابًا
+  en: letters
+  ur: خطوط
+  fr: lettres
+  es: cartas
+  tr: mektup
+  id: surat
+nature: enumeration
+counted:
+  label:
+    ar: الكتب المدونة إلى الملوك والأمراء
+    en: the documented letters to the kings and rulers
+    ur: ملوک اور امراء کے نام مدون خطوط
+    fr: les lettres documentées aux rois et princes
+    es: las cartas documentadas a los reyes y príncipes
+    tr: krallara ve hükümdarlara yazılan belgeli mektuplar
+    id: surat-surat bertulis kepada raja-raja dan pemerintah
+  about:
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/sira-ibn-hisham
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch10-2026-12-08
+  source: numbers lane batch 10 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 9
+variants:
+- value: 6
+  note:
+    ar: رسل اليوم الواحد في المحرم سنة سبع عند ابن سعد
+    en: the envoys of the single day of Muharram in year seven in Ibn Sa'd
+    ur: ابن سعد کے نزدیک ساتویں سال محرم کے ایک دن کے رسل
+    fr: les envoyés du jour unique de Muharram de l'an sept chez Ibn Sa'd
+    es: los enviados del día único de Muharram del año siete en Ibn Sa'd
+    tr: İbn Sa'd'da yedinci yılın Muharrem'inde tek günde gönderilen elçiler
+    id: utusan satu hari Muharam tahun ketujuh menurut Ibn Sa'd
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+scope:
+  date:
+    edtf: '0628'
+    hijri: '0007'
+    calendar: julian
+    precision: year
+    status: tradition
+    derived: true

@@ -1,0 +1,125 @@
+id: figure/quran-letters
+class: figure
+label:
+  ar: حروف المصحف
+  en: The letters of the mushaf
+  ur: مصحف کے حروف
+  fr: Les lettres du mushaf
+  es: Las letras del mushaf
+  tr: Mushafın harfleri
+  id: Huruf-huruf mushaf
+summary:
+  ar: 'ثلاثمئة وثلاثون ألفًا وتسعمئة وثلاثة وعشرون حرفًا — تعداد المتحف على النص المجمّد من تنزيل ⁦الإملائي، بلا البسملات الافتتاحية
+    وبلا الحركات⁩. والعدّ عند السلف أقدم من التدوين المطبوع: في البيان للداني خمس روايات بأسانيدها، من ٣٢١٬٢٥٠ عند حمزة الزيات إلى ما
+    يزيد على ٣٦٠٬٠٠٠ — والمطبوعات الكويتية الحديثة تقول ٣٣٠٬٧٣٣، قريبًا من تعداد المتحف بفارق مئتي حرف.'
+  en: 'Three hundred and thirty thousand nine hundred and twenty-three letters — the museum''s own enumeration over the frozen Tanzil
+    text (the imla''i script, without the opening basmalas and without diacritics). The counting among the salaf predates print: al-Dani''s
+    al-Bayan transmits five chained counts, from Hamza al-Zayyat''s 321,250 to one above 360,000 — while modern Kuwaiti printings say
+    330,733, within two hundred letters of the museum''s count.'
+  ur: 'تین لاکھ تیس ہزار نو سو تئیس حروف — تنزیل کے منجمد متن ⁦(املائی، بغیر افتتاحی بسملوں اور بغیر اعراب کے)⁩ پر عجائب گھر کی اپنی
+    شمار۔ سلف کی گنتی طباعت سے قدیم ہے: دانی کے البیان میں پنج روایتیں اسانید کے ساتھ ہیں، حمزہ زیات کے 321,250 سے لے کر 360,000 سے
+    زائد تک — جبکہ جدید کویتی اشاعتیں 330,733 کہتی ہیں، عجائب گھر کی شمار سے صرف دو سو حروف کا فرق۔'
+  fr: 'Trois cent trente mille neuf cent vingt-trois lettres — le dénombrement propre du musée sur le texte Tanzil gelé (graphie imla''iyya,
+    sans les basmalas d''ouverture ni les signes diacritiques). Le comptage chez les salaf précède l''imprimerie : le Bayan d''al-Dani
+    transmet cinq comptes enchaînés, de 321 250 chez Hamza al-Zayyat à plus de 360 000 — tandis que les imprimés koweïtiens modernes
+    donnent 330 733, à deux cents lettres du compte du musée.'
+  es: 'Trescientas treinta mil novecientas veintitrés letras — enumeración propia del museo sobre el texto Tanzil congelado (grafía
+    imla''iyya, sin basmalas iniciales ni signos diacríticos). El recuento entre los salaf precede a la imprenta: el Bayan de al-Dani
+    transmite cinco recuentos con cadena, desde los 321.250 de Hamza al-Zayyat hasta uno por encima de 360.000 — mientras las publicaciones
+    kuwaitíes modernas dicen 330.733, a doscientas letras del recuento del museo.'
+  tr: 'Üç yüz otuz bin dokuz yüz yirmi üç harf — dondurulmuş Tanzil metni (imla yazımı, açılış besmeleleri ve harekeler hariç) üzerinde
+    müzenin kendi dökümü. Selefin sayımı matbaadan eskidir: ed-Dani''nin el-Beyan''ı senetli beş sayım nakleder, Hamze ez-Zeyyat''ın
+    321.250''sinden 360.000''in üzerinde bir sayıma kadar — modern Kuveyt yayınları ise 330.733 der, müzenin sayımından iki yüz harf
+    farkla.'
+  id: 'Tiga ratus tiga puluh ribu sembilan ratus dua puluh tiga huruf — enumerasi muzium sendiri ke atas teks Tanzil beku (tulisan imla''i,
+    tanpa basmalah pembuka dan tanpa baris). Pengiraan dalam kalangan salaf mendahului percetakan: al-Bayan al-Dani meriwayatkan lima
+    kiraan bersanad, daripada 321,250 oleh Hamzah al-Zayyat hingga melebihi 360,000 — manakala terbitan Kuwait moden menyatakan 330,733,
+    hanya dua ratus huruf berbeza dengan kiraan muzium.'
+unit:
+  ar: حرفًا
+  en: letters
+  ur: حروف
+  fr: lettres
+  es: letras
+  tr: harf
+  id: huruf
+nature: enumeration
+counted:
+  label:
+    ar: حروف المصحف كلها
+    en: all the letters of the mushaf
+    ur: مصحف کے تمام حروف
+    fr: toutes les lettres du mushaf
+    es: todas las letras del mushaf
+    tr: mushafın tüm harfleri
+    id: semua huruf mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch6-2026-12-08
+  source: numbers lane batch 6 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 330923
+variants:
+- value: 321250
+  note:
+    ar: عدّ حمزة الزيات، أملاه من كتابه كما في البيان
+    en: the count of Hamza al-Zayyat, dictated from his book, in al-Bayan
+    ur: حمزہ زیات کی گنتی، ان کی کتاب سے املا شدہ، البیان میں
+    fr: le compte de Hamza al-Zayyat, dicté de son livre, dans al-Bayan
+    es: el recuento de Hamza al-Zayyat, dictado de su libro, en al-Bayan
+    tr: el-Beyan'a göre Hamze ez-Zeyyat'ın kitabından imla edilen sayımı
+    id: kiraan Hamzah al-Zayyat, didiktekan daripada kitabnya, dalam al-Bayan
+  sources: &id001
+  - source/bayan-add-ayy-dani
+- value: 321533
+  note:
+    ar: عدّ يحيى بن الحارث الذماري عند البيان
+    en: the count of Yahya ibn al-Harith al-Dhimari in al-Bayan
+    ur: یحیی بن حارث ذماری کی گنتی، البیان میں
+    fr: le compte de Yahya ibn al-Harith al-Dhimari dans al-Bayan
+    es: el recuento de Yahya ibn al-Harith al-Dhimari en al-Bayan
+    tr: el-Beyan'da Yahya bin el-Haris ez-Zimari'nin sayımı
+    id: kiraan Yahya ibn al-Harith al-Dhimari dalam al-Bayan
+  sources: *id001
+- value: 323015
+  note:
+    ar: عدّ عطاء بن يسار عند البيان
+    en: the count of Ata' ibn Yasar in al-Bayan
+    ur: عطاء بن یسار کی گنتی، البیان میں
+    fr: le compte d'Ata' ibn Yasar dans al-Bayan
+    es: el recuento de Ata' ibn Yasar en al-Bayan
+    tr: el-Beyan'da Ata bin Yesar'ın sayımı
+    id: kiraan Ata' ibn Yasar dalam al-Bayan
+  sources: *id001
+- value: 323671
+  note:
+    ar: عدّ جماعة عرضوه على مجاهد وسعيد بن جبير، فيهم حميد بن قيس، عند البيان
+    en: the count of the group who presented it to Mujahid and Sa'id ibn Jubayr, among them Humayd ibn Qays, in al-Bayan
+    ur: اس جماعت کی گنتی جس نے اسے مجاہد اور سعید بن جبیر پر عرض کیا، جن میں حمید بن قیس تھے، البیان میں
+    fr: le compte du groupe qui le présenta à Mujahid et Sa'id ibn Jubayr, dont Humayd ibn Qays, dans al-Bayan
+    es: el recuento del grupo que lo presentó a Muyahid y Sa'id ibn Yubayr, entre ellos Humayd ibn Qays, en al-Bayan
+    tr: içlerinde Humeyd bin Kays'ın da bulunduğu, sayımı Mücahid ve Said bin Cübeyr'e arz eden cemaatin el-Beyan'daki sayımı
+    id: kiraan kumpulan yang menghadapkannya kepada Mujahid dan Sa'id ibn Jubair, antaranya Humaid ibn Qais, dalam al-Bayan
+  sources: *id001
+- value: 330733
+  note:
+    ar: في مطبوعات وزارة الأوقاف الكويتية
+    en: in the printings of the Kuwaiti Ministry of Awqaf
+    ur: کویتی وزارت اوقاف کی اشاعتوں میں
+    fr: dans les imprimés du ministère koweïtien des Awqaf
+    es: en las publicaciones del Ministerio kuwaití de Awqaf
+    tr: Kuveyt Evkaf Bakanlığı yayınlarında
+    id: dalam terbitan Kementerian Wakaf Kuwait
+  sources:
+  - source/awqaf-gov-kw

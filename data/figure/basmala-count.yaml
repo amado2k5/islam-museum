@@ -1,0 +1,60 @@
+id: figure/basmala-count
+class: figure
+label:
+  ar: البسملات في المصحف
+  en: The basmalas of the mushaf
+  ur: مصحف کی بسملیں
+  fr: Les basmalas du mushaf
+  es: Las basmalas del mushaf
+  tr: Mushaftaki besmeleler
+  id: Basmalah dalam mushaf
+summary:
+  ar: 'مئة وأربع عشرة بسملة في المصحف: بسملة على رأس كل سورة إلا التوبة، وبسملة الفاتحة آية أولى، وبسملة في كتاب سليمان إلى بلقيس ⁦(النمل
+    ٣٠)⁩ — تعدادًا على النص المجمّد من تنزيل.'
+  en: 'One hundred and fourteen basmalas in the mushaf: a basmala at the head of every sura except al-Tawba, the basmala of al-Fatiha
+    being its first verse, and a basmala in Solomon''s letter to Bilqis (al-Naml 30) — enumerated over the frozen Tanzil text.'
+  ur: 'مصحف میں ایک سو چودہ بسملیں ہیں: ہر سورہ کے سر پر بسم اللہ سوائے توبہ کے، فاتحہ کی بسم اللہ اس کی پہلی آیت ہے، اور سلیمان کے
+    بلقیس کے نام خط میں ایک بسم اللہ ⁦(نمل 30)⁩ — تنزیل کے منجمد متن پر شمار شدہ۔'
+  fr: 'Cent quatorze basmalas dans le mushaf : une basmala en tête de chaque sourate sauf al-Tawba, la basmala d''al-Fatiha étant son
+    premier verset, et une basmala dans la lettre de Salomon à Bilqis (al-Naml 30) — dénombrées sur le texte Tanzil gelé.'
+  es: 'Ciento catorce basmalas en el mushaf: una basmala a la cabeza de cada sura salvo at-Tawba, siendo la basmala de al-Fatiha su
+    primer versículo, y una basmala en la carta de Salomón a Bilqis (an-Naml 30) — enumeradas sobre el texto Tanzil congelado.'
+  tr: 'Mushafta yüz on dört besmele vardır: Tevbe hariç her surenin başında bir besmele, Fatiha''nın besmelesi ilk ayetidir ve Süleyman''ın
+    Belkıs''a mektubunda (Neml 30) bir besmele — dondurulmuş Tanzil metni üzerinden sayılmıştır.'
+  id: 'Seratus empat belas basmalah dalam mushaf: satu basmalah di kepala setiap surah kecuali at-Taubah, basmalah al-Fatihah ialah
+    ayat pertamanya, dan satu basmalah dalam surat Sulaiman kepada Balqis (an-Naml 30) — dienumerasikan ke atas teks Tanzil beku.'
+unit:
+  ar: بسملة
+  en: basmalas
+  ur: بسملیں
+  fr: basmalas
+  es: basmalas
+  tr: besmele
+  id: basmalah
+nature: enumeration
+counted:
+  label:
+    ar: البسملات المكتوبة في المصحف
+    en: the basmalas written in the mushaf
+    ur: مصحف میں لکھی گئی بسملیں
+    fr: les basmalas écrites dans le mushaf
+    es: las basmalas escritas en el mushaf
+    tr: mushafta yazılı besmeleler
+    id: basmalah yang tertulis dalam mushaf
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch7-2026-12-08
+  source: numbers lane batch 7 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 114

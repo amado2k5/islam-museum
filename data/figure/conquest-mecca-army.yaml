@@ -1,0 +1,66 @@
+id: figure/conquest-mecca-army
+class: figure
+label:
+  ar: جيش فتح مكة
+  en: The army of the conquest of Mecca
+  ur: فتح مکہ کی فوج
+  fr: L'armée de la conquête de La Mecque
+  es: El ejército de la conquista de La Meca
+  tr: Mekke'nin fethi ordusu
+  id: Tentera pembukaan Makkah
+summary:
+  ar: سار النبي إلى فتح مكة في عشرة آلاف مقاتل كما في السيرة — أكبر جيش قاده إلى يومه، دخل به مكة في رمضان سنة ثمان.
+  en: The Prophet marched to the conquest of Mecca with ten thousand fighters, as the sira records — the largest army he had led to
+    that day; he entered Mecca with it in Ramadan of year eight.
+  ur: نبی فتح مکہ کے لیے دس ہزار جنگجوؤں کے ساتھ چلے جیسا کہ سیرت میں ہے — اس دن تک کی سب سے بڑی فوج؛ اسی کے ساتھ رمضان سال آٹھ میں
+    مکہ میں داخل ہوئے۔
+  fr: Le Prophète marcha vers la conquête de La Mecque avec dix mille combattants, comme le rapporte la sira — la plus grande armée
+    qu'il eût menée jusque-là ; il entra avec elle à La Mecque en ramadan de l'an huit.
+  es: El Profeta marchó a la conquista de La Meca con diez mil combatientes, como recoge la sira — el mayor ejército que había dirigido
+    hasta entonces; entró con él en La Meca en ramadán del año ocho.
+  tr: Peygamber, siyerin kaydına göre Mekke'nin fethine on bin savaşçıyla yürüdü — o güne kadar komuta ettiği en büyük ordu; sekizinci
+    yılın Ramazan ayında onunla Mekke'ye girdi.
+  id: Nabi bergerak ke pembukaan Makkah dengan sepuluh ribu pejuang, sebagaimana dicatatkan sirah — tentera terbesar yang pernah dipimpinnya
+    setakat itu; baginda memasuki Makkah dengannya pada Ramadan tahun kelapan.
+unit:
+  ar: رجلًا
+  en: men
+  ur: آدمی
+  fr: hommes
+  es: hombres
+  tr: adam
+  id: lelaki
+nature: enumeration
+counted:
+  label:
+    ar: الجيش الذي دخل به النبي مكة
+    en: the army with which the Prophet entered Mecca
+    ur: وہ فوج جس کے ساتھ نبی مکہ داخل ہوئے
+    fr: l'armée avec laquelle le Prophète entra à La Mecque
+    es: el ejército con el que el Profeta entró en La Meca
+    tr: Peygamberin Mekke'ye girdiği ordu
+    id: tentera yang membawa Nabi memasuki Makkah
+  about:
+  - event/conquest-of-mecca
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/ibn-hisham-sira
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
+  run: numbers-batch2-2026-12-08
+  source: numbers lane batch 2 (docs/plan/98-numbers-browser.md)
+status:
+  review: draft
+  generated_by: Devin (SWE-2 High)
+value: 10000
+scope:
+  date:
+    edtf: '0630'
+    hijri: '0008'
+    calendar: julian
+    precision: year
+    status: tradition
